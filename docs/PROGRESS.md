@@ -1,6 +1,6 @@
 # Progress
 
-_Last updated 2026-12-05. Milestone 1 (Foundation) is complete and stopped for Rob's review._
+_Last updated 2026-12-05. M1 and the design-system redesign are approved; M2 is in progress._
 
 ## Done in M1
 
@@ -21,6 +21,16 @@ _Last updated 2026-12-05. Milestone 1 (Foundation) is complete and stopped for R
 | About our sources | The five labels with examples and requirements, a worked "How do we know?" example, the citation policy, the Bible texts | `/about/sources` |
 
 `npm run check` runs everything CI runs except the build. As of this commit: 101 tests pass, 0 validator errors, 0 license problems, and the build is clean.
+
+## Done after M1: design system v1 (approved 2026-12-05)
+
+| Area | What | Where |
+| --- | --- | --- |
+| Tokens | CSS and Tailwind theme generated from `docs/design-system/tokens.json`; stale-file test | `npm run tokens`, `src/styles/design-tokens.css` |
+| Home | Hero (5/12 text, 7/12 rotating scene), Path card beside one Did you know? card, drop-cap intro, four preview doors | `src/app/(site)/page.tsx`, `src/components/home/` |
+| Nav | Icons, hover hairline, My Journey as the ink CTA pill | `src/components/shell/nav-links.tsx` |
+| Map band | Faint line-art Mediterranean map with Jesus' and Paul's routes, below the ribbon, both themes. **Placeholder until the hand-drawn map** | `src/components/myrtle/map-band.tsx`, `npm run art:map` |
+| Did you know? | New content type with validator checks | `content/did-you-know/` |
 
 ## Content awaiting review (`status: draft`)
 
