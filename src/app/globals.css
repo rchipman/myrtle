@@ -141,3 +141,60 @@
     transition: none;
   }
 }
+
+/* ---------- Hero scenes ---------- */
+/* A band crop keeps the painted side edges and feathers top and bottom. */
+.scene-band {
+  mask-image: linear-gradient(
+    to bottom,
+    transparent,
+    #000 16%,
+    #000 84%,
+    transparent
+  );
+}
+/* Opening screen: crossfade + slow Ken Burns. The animation keeps running while
+   a scene fades out, so nothing snaps back mid-fade. */
+.opening .kb {
+  opacity: 0;
+  transition: opacity 1.8s ease-in-out;
+  transform-origin: 50% 50%;
+  will-change: opacity, transform;
+}
+.opening .kb[data-state="active"] {
+  opacity: 1;
+}
+.opening .kb[data-state="leaving"] {
+  opacity: 0;
+}
+.opening .kb:is([data-state="active"], [data-state="leaving"])[data-kb="a"] {
+  animation: kenburns-a 12s ease-in-out forwards;
+}
+.opening .kb:is([data-state="active"], [data-state="leaving"])[data-kb="b"] {
+  animation: kenburns-b 12s ease-in-out forwards;
+}
+.opening[data-paused="true"] .kb {
+  animation-play-state: paused;
+}
+@keyframes kenburns-a {
+  from {
+    transform: scale(1) translate(0, 0);
+  }
+  to {
+    transform: scale(1.06) translate(-1.2%, -0.6%);
+  }
+}
+@keyframes kenburns-b {
+  from {
+    transform: scale(1.06) translate(1%, 0.4%);
+  }
+  to {
+    transform: scale(1) translate(0, 0);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .opening .kb {
+    animation: none !important;
+    transition: none;
+  }
+}

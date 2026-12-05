@@ -197,6 +197,39 @@ describe("content validator", () => {
     expect(errs).toMatch(/unknown era "middle-ages"/);
     expect(errs).toMatch(/invalid JSON/);
   });
+  it("checks hero scenes and the opening rotation", () => {
+    const scene = (id: string, over: object = {}) => ({
+      id,
+      era: "patriarchs",
+      title: "A scene",
+      alt: "A painted scene described for screen readers.",
+      refs: ["Gen 15:5"],
+      source: `docs/art/scenes/${id}.png`,
+      focus: [0.5, 0.5],
+      calm: "top-left",
+      review: "approved",
+      ...over,
+    });
+    const good = { opening: ["a", "b"], scenes: [scene("a"), scene("b")] };
+    expect(run({ "art/scenes.json": good })).toEqual([]);
+    const errs = run({
+      "art/scenes.json": {
+        opening: ["a", "b", "c", "missing"].slice(0, 3),
+        scenes: [
+          scene("a", { era: "middle-ages", refs: ["Gen 99:1"] }),
+          scene("b", { calm: "top-right", review: "pending" }),
+          scene("c", { calm: "none" }),
+          scene("a"),
+        ],
+      },
+    }).join("\n");
+    expect(errs).toMatch(/duplicate scene id "a"/);
+    expect(errs).toMatch(/unknown era "middle-ages"/);
+    expect(errs).toMatch(/"Gen 99:1" is not a valid/);
+    expect(errs).toMatch(/"b" is not approved/);
+    expect(errs).toMatch(/"c" has no calm area/);
+    expect(errs).toMatch(/must share one calm area/);
+  });
   it("rejects arcs outside the book", () => {
     expect(
       run({

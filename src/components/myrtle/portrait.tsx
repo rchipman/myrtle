@@ -19,7 +19,7 @@ export function Portrait({
   accentRing = false,
   alt,
   className,
-  priority,
+  preload,
   readingScale = false,
 }: {
   id: string;
@@ -30,7 +30,7 @@ export function Portrait({
   accentRing?: boolean;
   alt?: string;
   className?: string;
-  priority?: boolean;
+  preload?: boolean;
   readingScale?: boolean;
 }) {
   const asset = getPortrait(id);
@@ -66,7 +66,7 @@ export function Portrait({
         alt={alt ?? ""}
         width={size}
         height={size}
-        priority={priority}
+        preload={preload}
         data-locked={locked}
         className="reveal block size-full rounded-full object-cover"
         sizes={`${readingScale ? Math.round(size * 1.5) : size}px`}

@@ -12,12 +12,16 @@ import { CollectionShelf } from "@/components/myrtle/collection-shelf";
 import { DropCapParagraph } from "@/components/myrtle/drop-cap";
 import { EntityChip } from "@/components/myrtle/entity-chip";
 import { IdeaCard } from "@/components/myrtle/idea-card";
+import { OpeningScenes } from "@/components/myrtle/opening-scenes";
 import { Portrait } from "@/components/myrtle/portrait";
+import { SceneVignette } from "@/components/myrtle/scene";
 import { QuizChoice } from "@/components/myrtle/quiz-choice";
 import { QuoteBlock } from "@/components/myrtle/quote-block";
 import { SourcesList } from "@/components/myrtle/sources-list";
 import { ThemeToggle } from "@/components/myrtle/theme-toggle";
 import { allPortraits } from "@/lib/art";
+import { allScenes, openingScenes, SCENE_SIZE, sceneSrc } from "@/lib/scenes";
+import { ERAS } from "@/lib/story";
 import { CERTAINTY_LEVELS } from "@/lib/content/schema";
 import { ENTITIES, IDEA, SHELF, SOURCES } from "./fixtures";
 import { MockMap } from "./mock-map";
@@ -100,6 +104,7 @@ const SECTIONS = [
   ["type", "Type & reading tokens"],
   ["dropcaps", "Drop caps"],
   ["portraits", "Portraits"],
+  ["scenes", "Hero scenes"],
   ["chips", "Entity chips & certainty"],
   ["idea", "Idea card"],
   ["quiz", "Quiz states"],
@@ -110,6 +115,8 @@ const SECTIONS = [
 export default function DesignPage() {
   if (process.env.NODE_ENV === "production") notFound();
   const portraits = allPortraits();
+  const scenes = allScenes();
+  const eraLabel = (id: string) => ERAS.find((e) => e.id === id)?.label ?? id;
   return (
     <main className="mx-auto max-w-[96rem] px-5 py-10 sm:px-8">
       <header className="mb-10 flex flex-wrap items-center justify-between gap-6 border-b border-rule pb-8">
@@ -158,7 +165,7 @@ export default function DesignPage() {
             </div>
             <div className="mt-8 flex flex-wrap items-center gap-10">
               <Lockup markSize={56} />
-              <Wordmark className="text-2xl" />
+              <Wordmark tagline={false} className="text-2xl" />
             </div>
           </Both>
         </Section>
@@ -276,6 +283,85 @@ export default function DesignPage() {
                   <Portrait id={p.id} size={32} />
                   <Portrait id={p.id} size={20} ring={false} />
                 </span>
+              ))}
+            </div>
+          </Both>
+        </Section>
+
+        <Section
+          id="scenes"
+          title="Hero scenes"
+          note="16:9 paintings, one or more per era. scripts/assets/process-scenes.ts turns the cream canvas into transparency, so the brushed edges fade into either theme. Opening screen: 2–3 scenes that share a calm area crossfade with a slow Ken Burns; reduced motion shows one still."
+        >
+          <h3 className="mb-3 font-sans text-sm font-semibold">
+            Opening screen
+          </h3>
+          <OpeningScenes
+            calm={
+              openingScenes()[0]?.calm === "top-right"
+                ? "top-right"
+                : "top-left"
+            }
+            slides={openingScenes().map((s) => ({
+              id: s.id,
+              src: sceneSrc(s.id),
+              alt: s.alt,
+              title: s.title,
+              ...SCENE_SIZE,
+            }))}
+            className="max-w-6xl"
+          >
+            <Wordmark tagline={false} className="text-2xl" />
+            <p className="mt-3 font-serif text-xl leading-snug font-medium text-balance">
+              The whole story, told clearly, with the evidence shown.
+            </p>
+            <div className="mt-4 flex flex-wrap gap-2.5 font-sans text-sm">
+              <span className="rounded-full bg-fill-strong px-4 py-2 font-medium text-fg-inverse">
+                Guide me
+              </span>
+              <span className="rounded-full border border-fg bg-bg px-4 py-2 font-medium">
+                Let me explore
+              </span>
+            </div>
+          </OpeningScenes>
+
+          <h3 className="mt-12 mb-3 font-sans text-sm font-semibold">
+            Era header (band crop around each scene&rsquo;s focus)
+          </h3>
+          <Both>
+            <p className="font-sans text-[0.6875rem] font-semibold tracking-[0.16em] text-fg-muted uppercase">
+              Era · Exodus
+            </p>
+            <SceneVignette
+              id="scene-red-sea"
+              variant="band"
+              sizes="(min-width: 80rem) 44rem, 100vw"
+              className="mt-2"
+            />
+            <h4 className="mt-3 font-serif text-3xl font-medium">
+              Out of Egypt
+            </h4>
+          </Both>
+
+          <h3 className="mt-12 mb-3 font-sans text-sm font-semibold">
+            All scenes ({scenes.length})
+          </h3>
+          <Both>
+            <div className="grid gap-x-4 gap-y-6 sm:grid-cols-2">
+              {scenes.map((s) => (
+                <div key={s.id}>
+                  <SceneVignette
+                    id={s.id}
+                    sizes="(min-width: 80rem) 22rem, (min-width: 40rem) 50vw, 100vw"
+                    caption={false}
+                  />
+                  <p className="mt-1 font-sans text-xs">
+                    <span className="font-semibold">{s.title}</span>{" "}
+                    <span className="text-fg-muted">
+                      · {eraLabel(s.era)} · {s.refs.join("; ")} · calm: {s.calm}
+                    </span>
+                  </p>
+                </div>
               ))}
             </div>
           </Both>

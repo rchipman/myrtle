@@ -17,6 +17,7 @@ _Last updated 2026-12-05. Milestone 1 (Foundation) is complete and stopped for R
 | CI | Format, lint, typecheck, tests, validate, licenses and build; gitleaks over the full history; weekly dead-link check | `.github/workflows/` |
 | Hooks | gitleaks pre-commit hook (`npm run hooks` once per clone) | `.githooks/pre-commit` |
 | Docs | Style guide, decisions, third-party licenses | `docs/STYLE_GUIDE.md`, `docs/DECISIONS.md`, `THIRD_PARTY_LICENSES.md` |
+| Hero scenes | All 10 scenes processed so their brushed edges fade into either theme. Opening screen on `/`: Abraham and the Sermon on the Mount crossfade with a slow Ken Burns behind the wordmark and "Guide me / Let me explore", with a Pause button and a still for reduced motion. On `/design`: the opening screen, an era-header band crop, and all 10 scenes in both themes | `content/art/scenes.json`, `scripts/assets/process-scenes.ts`, `src/components/myrtle/{scene,opening-scenes}.tsx` |
 | About our sources | The five labels with examples and requirements, a worked "How do we know?" example, the citation policy, the Bible texts | `/about/sources` |
 
 `npm run check` runs everything CI runs except the build. As of this commit: 100 tests pass, 0 validator errors, 0 license problems, and the build is clean.
@@ -45,7 +46,7 @@ To approve an item, change its `"status"` to `"approved"`, or tell me what to ch
 3. **Approve or adjust the draft Ruth content** listed above.
 4. **Logo M outlines.** The mark currently uses live IM Fell English text. The final SVGs in `docs/brand/` need the M converted to paths, in a font tool or Figma, before export.
 5. **Favicon and app icons.** These depend on the outlined small mark (item 4). Once the outlined SVG exists, I can generate `icon.svg` and `apple-icon.png`.
-6. **Your uncommitted art.** `docs/ILLUSTRATION_GUIDE.md` (3 new rows) and `docs/art/reference/{david-youth,joseph-nazareth,mary-magdalene}-v1.png` are in the working tree, and I haven't touched them. Commit them when ready. If you want them on `/design`, add them to `content/art/portraits.json` and run `npm run art:crop`.
+6. **Your uncommitted art.** `docs/ILLUSTRATION_GUIDE.md`, `docs/art/reference/{david-youth,joseph-nazareth,mary-magdalene}-v1.png` and `docs/art/scenes/` are in the working tree, and I haven't changed them. The processed scenes in `public/art/scenes/` are committed; `content/art/scenes.json` points at your source PNGs, so commit those too, or `npm run art:scenes` can't be re-run from a fresh clone. Commit them when ready. If you want them on `/design`, add them to `content/art/portraits.json` and run `npm run art:crop`.
 7. **Later (M7):** the Vercel project for myrtle.tinyforestlabs.com and its DNS record. Also the LICENSE files at release.
 
 ## Next (M2, after review)

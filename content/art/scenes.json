@@ -1,0 +1,121 @@
+{
+  "$comment": "Hero scenes (16:9). Every image is an AI-assisted illustration (Gemini 3 Pro Image) reviewed against docs/ILLUSTRATION_GUIDE.md; briefs in scripts/art/prompts.json → scenes. focus = where crops should centre. calm = a quiet area that can carry overlaid text. Run `npm run art:scenes` after editing.",
+  "opening": ["scene-abraham", "scene-sermon-mount"],
+  "scenes": [
+    {
+      "id": "scene-creation",
+      "era": "creation",
+      "title": "The garden at dawn",
+      "alt": "A painted river garden at sunrise: fruit trees, deer, lions and lambs drinking side by side, light breaking over the hills. No people.",
+      "refs": ["Genesis 2:8-10"],
+      "source": "docs/art/scenes/scene-creation-v1.png",
+      "focus": [0.62, 0.45],
+      "calm": "none",
+      "review": "approved",
+      "notes": "v2 rejected: houses in Eden."
+    },
+    {
+      "id": "scene-noah",
+      "era": "creation",
+      "title": "After the flood",
+      "alt": "Painted scene: Noah and his family on a rocky slope as animals leave the ark in pairs, a rainbow overhead and a dove carrying an olive leaf.",
+      "refs": ["Genesis 8:11-19", "Genesis 9:13"],
+      "source": "docs/art/scenes/scene-noah-v1.png",
+      "focus": [0.45, 0.5],
+      "calm": "none",
+      "review": "approved"
+    },
+    {
+      "id": "scene-abraham",
+      "era": "patriarchs",
+      "title": "Count the stars",
+      "alt": "Painted scene: Abraham outside his tents at night, one hand raised toward a sky full of stars.",
+      "refs": ["Genesis 15:5"],
+      "source": "docs/art/scenes/scene-abraham-v1.png",
+      "focus": [0.62, 0.5],
+      "calm": "top-left",
+      "review": "approved"
+    },
+    {
+      "id": "scene-red-sea",
+      "era": "exodus",
+      "title": "Through the sea",
+      "alt": "Painted scene: Moses with his staff raised on a rock as families and flocks cross on dry ground between towering walls of water, a pillar of fire and cloud behind them.",
+      "refs": ["Exodus 14:19-22"],
+      "source": "docs/art/scenes/scene-red-sea-v1.png",
+      "focus": [0.5, 0.5],
+      "calm": "none",
+      "review": "approved",
+      "notes": "Strong centre; good for narrow crops."
+    },
+    {
+      "id": "scene-david-goliath",
+      "era": "kingdom",
+      "title": "David and Goliath",
+      "alt": "Painted scene: the young shepherd David, sling in hand, faces the armoured Philistine Goliath in the Valley of Elah while two armies watch from the hillsides.",
+      "refs": ["1 Samuel 17:40-49"],
+      "source": "docs/art/scenes/scene-david-goliath-v1.png",
+      "focus": [0.5, 0.55],
+      "calm": "none",
+      "review": "approved",
+      "notes": "The sky above David is too small for overlaid text. Goliath's armour is generic Bronze Age; fine for v1 (see the guide's open notes)."
+    },
+    {
+      "id": "scene-exile",
+      "era": "exile",
+      "title": "By the rivers of Babylon",
+      "alt": "Painted scene: exiles sit by a river with harps hung in the trees above them, the walls and ziggurat of Babylon across the water.",
+      "refs": ["Psalm 137:1-2"],
+      "source": "docs/art/scenes/scene-exile-v1.png",
+      "focus": [0.35, 0.55],
+      "calm": "top-right",
+      "review": "approved"
+    },
+    {
+      "id": "scene-nativity",
+      "era": "jesus",
+      "title": "The shepherds come",
+      "alt": "Painted scene: in a lamplit cave-stable, Mary kneels by the manger with Joseph beside her as shepherds and their sheep arrive under a night sky.",
+      "refs": ["Luke 2:7", "Luke 2:15-16"],
+      "source": "docs/art/scenes/scene-nativity-v1.png",
+      "focus": [0.62, 0.55],
+      "calm": "none",
+      "review": "approved",
+      "notes": "v1 rejected: conflated Matthew's star with Luke's shepherds."
+    },
+    {
+      "id": "scene-sermon-mount",
+      "era": "jesus",
+      "title": "The Sermon on the Mount",
+      "alt": "Painted scene: Jesus sits teaching on a grassy hillside above the Sea of Galilee, Peter beside him, a large crowd of families listening.",
+      "refs": ["Matthew 5:1-2"],
+      "source": "docs/art/scenes/scene-sermon-mount-v1.png",
+      "focus": [0.6, 0.5],
+      "calm": "top-left",
+      "review": "approved"
+    },
+    {
+      "id": "scene-empty-tomb",
+      "era": "jesus",
+      "title": "The empty tomb",
+      "alt": "Painted scene at dawn: Mary Magdalene and two other women with spice jars stand before an open tomb, its round stone rolled away and the linen cloths lying inside.",
+      "refs": ["Mark 16:1-4", "John 20:1"],
+      "source": "docs/art/scenes/scene-empty-tomb-v1.png",
+      "focus": [0.55, 0.5],
+      "calm": "none",
+      "review": "approved"
+    },
+    {
+      "id": "scene-paul-voyage",
+      "era": "early-church",
+      "title": "To the nations",
+      "alt": "Painted scene: Paul stands at the bow of a sailing ship holding a letter, companions beside him, a harbour town on the far shore.",
+      "refs": ["Acts 27:1-2"],
+      "source": "docs/art/scenes/scene-paul-voyage-v1.png",
+      "focus": [0.4, 0.5],
+      "calm": "top-right",
+      "review": "approved",
+      "notes": "v2 rejected: included Peter, who wasn't on the voyage."
+    }
+  ]
+}

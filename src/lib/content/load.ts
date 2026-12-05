@@ -7,6 +7,7 @@
  *   content/books/<id>/ideas/<id>.json   KeyIdea
  *   content/books/<id>/quizzes/<id>.json Quiz
  *   content/art/portraits.json           PortraitAsset[]
+ *   content/art/scenes.json              SceneManifest
  *
  * Problems are collected rather than thrown, so the validator can report them all
  * at once; the app calls `loadContentOrThrow`.
@@ -14,7 +15,15 @@
 import { existsSync, readdirSync, readFileSync } from "node:fs";
 import { basename, join, relative } from "node:path";
 import { z } from "zod";
-import { Book, Entity, KeyIdea, PortraitAsset, Quiz, Source } from "./schema";
+import {
+  Book,
+  Entity,
+  KeyIdea,
+  PortraitAsset,
+  Quiz,
+  SceneManifest,
+  Source,
+} from "./schema";
 
 export type Located<T> = T & { file: string };
 export type Issue = {
@@ -31,6 +40,9 @@ export type Content = {
   ideas: Located<KeyIdea>[];
   quizzes: Located<Quiz>[];
   portraits: Located<PortraitAsset>[];
+  scenes: Located<SceneManifest["scenes"][number]>[];
+  /** Scene ids for the opening-screen rotation. */
+  openingScenes: string[];
 };
 
 const ENTITY_DIRS = {
@@ -52,6 +64,8 @@ export function loadContent(root = join(process.cwd(), "content")): {
     ideas: [],
     quizzes: [],
     portraits: [],
+    scenes: [],
+    openingScenes: [],
   };
   const rel = (f: string) => relative(process.cwd(), f);
 
@@ -125,6 +139,15 @@ export function loadContent(root = join(process.cwd(), "content")): {
           message: i.message,
           level: "error",
         });
+  }
+
+  const scenesFile = join(root, "art/scenes.json");
+  if (existsSync(scenesFile)) {
+    const m = read(scenesFile, SceneManifest);
+    if (m) {
+      content.scenes = m.scenes.map((s) => ({ ...s, file: rel(scenesFile) }));
+      content.openingScenes = m.opening;
+    }
   }
 
   for (const [dir, kind] of Object.entries(ENTITY_DIRS)) {

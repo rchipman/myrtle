@@ -269,3 +269,34 @@ export const PortraitAsset = z.object({
   notes: z.string().optional(),
 });
 export type PortraitAsset = z.infer<typeof PortraitAsset>;
+
+/**
+ * A 16:9 hero scene (content/art/scenes.json). One per era where we have one;
+ * reused for the opening screen, era headers, session headers and share images.
+ */
+export const SceneAsset = z.object({
+  id: Id,
+  /** Story-ribbon era (src/lib/story.ts) this scene signs. */
+  era: z.string(),
+  title: z.string(),
+  /** Describes the picture for screen readers. */
+  alt: z.string().min(20),
+  /** Passages the scene depicts. */
+  refs: z.array(z.string()),
+  source: z.string(),
+  /** Where the eye should stay when cropping (x, y as fractions). */
+  focus: z.tuple([z.number().min(0).max(1), z.number().min(0).max(1)]),
+  /** A quiet region that can carry overlaid text, if any. */
+  calm: z.enum(["top-left", "top-right", "none"]),
+  review: z.enum(["pending", "approved", "rejected"]),
+  notes: z.string().optional(),
+});
+export type SceneAsset = z.infer<typeof SceneAsset>;
+
+export const SceneManifest = z.object({
+  $comment: z.string().optional(),
+  /** Scenes that rotate on the opening screen, in order. They share a calm area. */
+  opening: z.array(Id).min(1).max(3),
+  scenes: z.array(SceneAsset),
+});
+export type SceneManifest = z.infer<typeof SceneManifest>;

@@ -20,6 +20,10 @@ These are choices the spec leaves open. Each entry gives the decision, the alter
 - **Drop caps use a float layout, sized from `--read-leading`**, so they always span 3 lines at any spacing setting. `initial-letter` is not supported widely enough.
 - **WCAG contrast is enforced by unit tests** (`src/styles/tokens.test.ts`). The tests parse `tokens.css` and check every text and non-text pair in all four themes. High-contrast themes must reach 7:1 or more.
 - **`/design` is dev-only.** It returns 404 in production. It is a review surface, not a product page.
+- **Hero scene edges are made transparent at build time, not masked in CSS.** `npm run art:scenes` un-mixes the cream canvas inside an edge band (colour-to-alpha, then a median filter to drop paper-texture specks), so each scene keeps its own painted brush edges and fades into Parchment and Ink alike. A single CSS mask would have given every scene the same generic edge. The middle of each painting stays fully opaque. next/image then serves AVIF (WebP fallback) at responsive sizes.
+- **The opening screen rotates two scenes, Abraham and the Sermon on the Mount.** The spec allows 2–3, but the text has to sit over a calm area, and only these two have a large quiet sky in the same place (top left). David and Goliath was tried third, but the panel covered David. The validator requires every opening scene to be approved and to share one calm area. The text sits on a translucent page-colour panel, so its contrast doesn't depend on the painting.
+- **The opening slideshow has a Pause button** (WCAG 2.2.2: anything that moves for more than 5 seconds needs one). It also stops while the tab is hidden. Reduced motion shows one still scene. Only the first scene is preloaded; the second mounts after the first has loaded.
+- **`priority` on images is replaced by `preload`**, as Next 16 deprecates `priority`.
 - **Visual checks use Playwright** (`playwright-core`) with screenshots, run ad hoc. A visual-regression suite can come later, once the design settles.
 
 ## App structure
