@@ -28,6 +28,8 @@
 
   /* portrait medallions keep the paintings' cream canvas in both themes */
   --medallion-canvas: #f4f0e6;
+  /* Parchment grain: SVG noise, at most 3% strength, no image download. */
+  --grain: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='180' height='180'><filter id='g'><feTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='3' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 0.18 0 0 0 0 0.13 0 0 0 0 0.1 1 0 0 0 0'/></filter><rect width='100%' height='100%' filter='url(%23g)' opacity='0.03'/></svg>");
   --medallion-ring: var(--rule-strong);
 }
 
@@ -46,6 +48,8 @@
   --map-label: var(--ink-muted);
 
   --medallion-canvas: #f4f0e6;
+  /* Grain at most 3%, light flecks on Ink. */
+  --grain: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='180' height='180'><filter id='g'><feTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='3' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 1 0 0 0 0'/></filter><rect width='100%' height='100%' filter='url(%23g)' opacity='0.03'/></svg>");
   --medallion-ring: var(--rule-strong);
 }
 
@@ -53,6 +57,7 @@
  * Not in the design system yet: the same roles pushed to 7:1 or more. */
 [data-theme="parchment"][data-contrast="high"],
 [data-contrast="high"] [data-theme="parchment"] {
+  --grain: none;
   --page: #fbf8f1;
   --surface-raised: #fdfbf6;
   --surface-sunken: #efe7d6;
@@ -67,6 +72,7 @@
 }
 [data-theme="ink"][data-contrast="high"],
 [data-contrast="high"] [data-theme="ink"] {
+  --grain: none;
   --page: #000000;
   --surface-raised: #141414;
   --surface-sunken: #1c1c1c;

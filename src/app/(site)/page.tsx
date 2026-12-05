@@ -4,6 +4,7 @@ import { DoorCards } from "@/components/home/door-cards";
 import { Hero } from "@/components/home/hero";
 import { PathCard } from "@/components/home/path-card";
 import { DropCapParagraph } from "@/components/myrtle/drop-cap";
+import { RuledHeading, SprigDivider } from "@/components/myrtle/ornament";
 import { formatRef } from "@/lib/bible/reference";
 import { isVisible, loadContentOrThrow } from "@/lib/content/load";
 import { JOURNEY } from "@/lib/story";
@@ -38,6 +39,7 @@ export default function Home() {
         aria-label="About Myrtle"
         className="mx-auto max-w-measure-reading"
       >
+        <SprigDivider className="mb-(--space-6)" />
         <div className="prose-myrtle">
           <DropCapParagraph>
             Myrtle walks through the Bible book by book: who the people were,
@@ -50,9 +52,7 @@ export default function Home() {
       </section>
 
       <section aria-labelledby="doors" className="space-y-(--space-5)">
-        <h2 id="doors" className="type-ui-overline text-ink-muted">
-          Four ways in
-        </h2>
+        <RuledHeading id="doors">Four ways in</RuledHeading>
         <DoorCards />
         <p className="type-ui-caption text-ink-muted">
           <Link
