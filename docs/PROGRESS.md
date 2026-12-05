@@ -20,7 +20,7 @@ _Last updated 2026-12-05. Milestone 1 (Foundation) is complete and stopped for R
 | Hero scenes | All 10 scenes processed so their brushed edges fade into either theme. Opening screen on `/`: Abraham and the Sermon on the Mount crossfade with a slow Ken Burns behind the wordmark and "Guide me / Let me explore", with a Pause button and a still for reduced motion. On `/design`: the opening screen, an era-header band crop, and all 10 scenes in both themes | `content/art/scenes.json`, `scripts/assets/process-scenes.ts`, `src/components/myrtle/{scene,opening-scenes}.tsx` |
 | About our sources | The five labels with examples and requirements, a worked "How do we know?" example, the citation policy, the Bible texts | `/about/sources` |
 
-`npm run check` runs everything CI runs except the build. As of this commit: 100 tests pass, 0 validator errors, 0 license problems, and the build is clean.
+`npm run check` runs everything CI runs except the build. As of this commit: 101 tests pass, 0 validator errors, 0 license problems, and the build is clean.
 
 ## Content awaiting review (`status: draft`)
 
@@ -35,19 +35,16 @@ To approve an item, change its `"status"` to `"approved"`, or tell me what to ch
 
 ## Needs me (Rob)
 
-1. **Create the GitHub repo and push.** My attempt was blocked by the permission system, so it needs you. `gh` is already logged in as `rchipman`. From the repo root, run:
-   ```sh
-   gh repo create myrtle --private --source=. --push
-   ```
-   CI then runs on the first push. Each new clone needs `npm run hooks` once.
-2. **Review M1**: `npm run dev`, then open:
+The repo is at github.com/rchipman/myrtle (private); CI passed on the first push. Each new clone needs `npm run hooks` once.
+
+1. **Review M1**: `npm run dev`, then open:
    - `/design` to see the art in app context. Check the chips, idea card, map pin, the locked (sepia) vs unlocked (color) journey station, and the plain and illuminated drop caps.
    - `/`, `/about/sources`, and the door pages.
-3. **Approve or adjust the draft Ruth content** listed above.
-4. **Logo M outlines.** The mark currently uses live IM Fell English text. The final SVGs in `docs/brand/` need the M converted to paths, in a font tool or Figma, before export.
-5. **Favicon and app icons.** These depend on the outlined small mark (item 4). Once the outlined SVG exists, I can generate `icon.svg` and `apple-icon.png`.
-6. **Your uncommitted art.** `docs/ILLUSTRATION_GUIDE.md`, `docs/art/reference/{david-youth,joseph-nazareth,mary-magdalene}-v1.png` and `docs/art/scenes/` are in the working tree, and I haven't changed them. The processed scenes in `public/art/scenes/` are committed; `content/art/scenes.json` points at your source PNGs, so commit those too, or `npm run art:scenes` can't be re-run from a fresh clone. Commit them when ready. If you want them on `/design`, add them to `content/art/portraits.json` and run `npm run art:crop`.
-7. **Later (M7):** the Vercel project for myrtle.tinyforestlabs.com and its DNS record. Also the LICENSE files at release.
+2. **Approve or adjust the draft Ruth content** listed above.
+3. **Logo M outlines.** The mark currently uses live IM Fell English text. The final SVGs in `docs/brand/` need the M converted to paths, in a font tool or Figma, before export.
+4. **Favicon and app icons.** These depend on the outlined small mark (item 3). Once the outlined SVG exists, I can generate `icon.svg` and `apple-icon.png`.
+5. **Your uncommitted art.** `docs/ILLUSTRATION_GUIDE.md`, `docs/art/reference/{david-youth,joseph-nazareth,mary-magdalene}-v1.png` and `docs/art/scenes/` are in the working tree, and I haven't changed them. The processed scenes in `public/art/scenes/` are committed; `content/art/scenes.json` points at your source PNGs, so commit those too, or `npm run art:scenes` can't be re-run from a fresh clone. Commit them when ready. If you want them on `/design`, add them to `content/art/portraits.json` and run `npm run art:crop`.
+6. **Later (M7):** the Vercel project for myrtle.tinyforestlabs.com and its DNS record. Also the LICENSE files at release.
 
 ## Next (M2, after review)
 
