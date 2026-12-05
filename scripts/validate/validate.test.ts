@@ -256,6 +256,114 @@ describe("content validator", () => {
     expect(errs).toMatch(/must cite at least one passage/);
     expect(errs).toMatch(/must match the file name/);
   });
+  it("checks Then & Now entries", () => {
+    const CUBIT = {
+      id: "cubit",
+      kind: "length",
+      term: "cubit",
+      forms: ["cubits"],
+      summary:
+        "Elbow to fingertip: about 45 cm, or about 52 cm for the long cubit.",
+      body: [
+        "A cubit is the length from the elbow to the tip of the middle finger.",
+      ],
+      modern: { quantity: "length", min: 0.44, max: 0.52, assumed: 0.45 },
+      refs: ["Gen 6:15"],
+      claims: [
+        {
+          text: "The common cubit was about 45 cm.",
+          certainty: "consensus",
+          sources: ["src-a"],
+        },
+      ],
+      status: "draft",
+    };
+    expect(run({ "reference/cubit.json": CUBIT })).toEqual([]);
+    const errs = run({
+      "reference/cubit.json": CUBIT,
+      "reference/span.json": {
+        ...CUBIT,
+        id: "span",
+        term: "span",
+        forms: [],
+        modern: { ...CUBIT.modern, assumed: 0.6 },
+      },
+      "reference/ell.json": {
+        ...CUBIT,
+        id: "ell",
+        term: "ell",
+        forms: ["cubits"],
+        refs: ["Gen 99:1"],
+      },
+    }).join("\n");
+    expect(errs).toMatch(/assumed must lie between/);
+    expect(errs).toMatch(/"cubits" is already a form of "cubit"/);
+    expect(errs).toMatch(/"Gen 99:1" is not a valid scripture reference/);
+  });
+  it("checks paths and sessions", () => {
+    const QUIZ = {
+      id: "loyal-quiz",
+      idea: "loyal",
+      book: "ruth",
+      questions: [
+        {
+          id: "q1",
+          prompt: "Who stayed with Naomi?",
+          choices: ["Ruth", "Orpah"],
+          answer: 0,
+          explanation: "Ruth refused to leave.",
+          ref: "Ruth 1:16",
+        },
+      ],
+      status: "draft",
+    };
+    const SESSION = {
+      id: "s1",
+      title: "Loyal love",
+      era: "conquest-judges",
+      recap: "Last time we met the judges and a land in trouble.",
+      ideas: ["loyal"],
+      seeIt: {
+        ref: "Ruth 1:1",
+        caption: "From Bethlehem across the Jordan to Moab.",
+      },
+      spotlight: { kind: "person", id: "ruth" },
+      quizzes: ["loyal-quiz"],
+      minutes: 15,
+    };
+    const PATH = {
+      id: "pilot",
+      title: "Pilot",
+      summary: "A short test path.",
+      kind: "short",
+      sessions: [SESSION],
+      status: "draft",
+    };
+    const base = { "books/ruth/quizzes/loyal-quiz.json": QUIZ };
+    expect(run({ ...base, "paths/pilot.json": PATH })).toEqual([]);
+    const errs = run({
+      ...base,
+      "paths/pilot.json": {
+        ...PATH,
+        status: "approved",
+        sessions: [
+          {
+            ...SESSION,
+            era: "nowhere",
+            quizzes: ["nope"],
+            spotlight: { kind: "place", id: "atlantis" },
+          },
+          { ...SESSION, ideas: ["missing"] },
+        ],
+      },
+    }).join("\n");
+    expect(errs).toMatch(/unknown era "nowhere"/);
+    expect(errs).toMatch(/unknown quiz "nope"/);
+    expect(errs).toMatch(/unknown place "atlantis"/);
+    expect(errs).toMatch(/duplicate session "s1"/);
+    expect(errs).toMatch(/unknown key idea "missing"/);
+    expect(errs).toMatch(/approved path uses draft idea "loyal"/);
+  });
   it("rejects arcs outside the book", () => {
     expect(
       run({

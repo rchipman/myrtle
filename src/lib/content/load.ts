@@ -9,6 +9,8 @@
  *   content/art/portraits.json           PortraitAsset[]
  *   content/art/scenes.json              SceneManifest
  *   content/did-you-know/<id>.json       DidYouKnow
+ *   content/reference/<id>.json          ThenNow
+ *   content/paths/<id>.json              Path
  *
  * Problems are collected rather than thrown, so the validator can report them all
  * at once; the app calls `loadContentOrThrow`.
@@ -21,10 +23,12 @@ import {
   DidYouKnow,
   Entity,
   KeyIdea,
+  Path,
   PortraitAsset,
   Quiz,
   SceneManifest,
   Source,
+  ThenNow,
 } from "./schema";
 
 export type Located<T> = T & { file: string };
@@ -46,6 +50,8 @@ export type Content = {
   /** Scene ids for the opening-screen rotation. */
   openingScenes: string[];
   facts: Located<DidYouKnow>[];
+  reference: Located<ThenNow>[];
+  paths: Located<Path>[];
 };
 
 const ENTITY_DIRS = {
@@ -70,6 +76,8 @@ export function loadContent(root = join(process.cwd(), "content")): {
     scenes: [],
     openingScenes: [],
     facts: [],
+    reference: [],
+    paths: [],
   };
   const rel = (f: string) => relative(process.cwd(), f);
 
@@ -159,6 +167,20 @@ export function loadContent(root = join(process.cwd(), "content")): {
     if (!f) continue;
     idMatchesFile(file, f.id);
     content.facts.push({ ...f, file: rel(file) });
+  }
+
+  for (const file of jsonFiles(join(root, "reference"))) {
+    const t = read(file, ThenNow);
+    if (!t) continue;
+    idMatchesFile(file, t.id);
+    content.reference.push({ ...t, file: rel(file) });
+  }
+
+  for (const file of jsonFiles(join(root, "paths"))) {
+    const p = read(file, Path);
+    if (!p) continue;
+    idMatchesFile(file, p.id);
+    content.paths.push({ ...p, file: rel(file) });
   }
 
   for (const [dir, kind] of Object.entries(ENTITY_DIRS)) {

@@ -44,6 +44,8 @@ export function validate(content: Content): Issue[] {
   content.ideas.forEach((k) => unique("idea", k.id, k.file));
   content.facts.forEach((f) => unique("did-you-know", f.id, f.file));
   content.quizzes.forEach((q) => unique("quiz", q.id, q.file));
+  content.reference.forEach((t) => unique("reference", t.id, t.file));
+  content.paths.forEach((p) => unique("path", p.id, p.file));
 
   const sourceIds = new Set(content.sources.map((s) => s.id));
   const portraitIds = new Set(content.portraits.map((p) => p.id));
@@ -263,6 +265,72 @@ export function validate(content: Content): Issue[] {
     if (q.idea && !ideaIds.has(q.idea))
       err(q.file, "idea", `unknown key idea "${q.idea}"`);
     q.questions.forEach((qq, i) => ref(q.file, `questions.${i}.ref`, qq.ref));
+    const qids = new Set<string>();
+    q.questions.forEach((qq, i) => {
+      if (qids.has(qq.id))
+        err(q.file, `questions.${i}.id`, `duplicate question id "${qq.id}"`);
+      qids.add(qq.id);
+    });
+    if (q.status === "approved" && q.idea) {
+      const k = content.ideas.find((x) => x.id === q.idea);
+      if (k?.status === "draft")
+        err(q.file, "status", `approved quiz for draft idea "${q.idea}"`);
+    }
+  }
+
+  // ---- then & now
+  const terms = new Map<string, string>();
+  for (const t of content.reference) {
+    t.refs.forEach((r, i) => ref(t.file, `refs.${i}`, r));
+    t.claims.forEach((c, i) => claim(t.file, `claims.${i}`, c));
+    prose(t.file, "body", t.body);
+    for (const f of [t.term, ...t.forms]) {
+      const key = f.toLowerCase();
+      const prev = terms.get(key);
+      if (prev && prev !== t.id)
+        err(t.file, "forms", `"${f}" is already a form of "${prev}"`);
+      terms.set(key, t.id);
+    }
+  }
+
+  // ---- paths
+  const quizIds = new Set(content.quizzes.map((q) => q.id));
+  const factIds = new Set(content.facts.map((f) => f.id));
+  const ideasById = new Map(content.ideas.map((k) => [k.id, k]));
+  for (const p of content.paths) {
+    const sids = new Set<string>();
+    p.sessions.forEach((s, i) => {
+      const at = `sessions.${i}`;
+      if (sids.has(s.id))
+        err(p.file, `${at}.id`, `duplicate session "${s.id}"`);
+      sids.add(s.id);
+      if (!eraIds.has(s.era))
+        err(p.file, `${at}.era`, `unknown era "${s.era}"`);
+      s.ideas.forEach((id, j) => {
+        const k = ideasById.get(id);
+        if (!k) err(p.file, `${at}.ideas.${j}`, `unknown key idea "${id}"`);
+        else if (p.status === "approved" && k.status === "draft")
+          err(
+            p.file,
+            `${at}.ideas.${j}`,
+            `approved path uses draft idea "${id}"`,
+          );
+      });
+      s.quizzes.forEach(
+        (id, j) =>
+          quizIds.has(id) ||
+          err(p.file, `${at}.quizzes.${j}`, `unknown quiz "${id}"`),
+      );
+      if (s.seeIt?.place && !places.has(s.seeIt.place))
+        err(p.file, `${at}.seeIt.place`, `unknown place "${s.seeIt.place}"`);
+      if (s.seeIt?.ref) ref(p.file, `${at}.seeIt.ref`, s.seeIt.ref);
+      if (s.spotlight) {
+        const { kind, id } = s.spotlight;
+        const known = kind === "fact" ? factIds.has(id) : ids(kind).has(id);
+        if (!known) err(p.file, `${at}.spotlight`, `unknown ${kind} "${id}"`);
+      }
+      prose(p.file, `${at}.recap`, [s.recap]);
+    });
   }
 
   return issues;
@@ -278,12 +346,15 @@ function main() {
     console.log(
       `${i.level === "error" ? "✗" : "!"} ${i.file}${i.path ? ` [${i.path}]` : ""}: ${i.message}`,
     );
-  const counts = `${content.sources.length} sources, ${content.entities.length} entities, ${content.books.length} books, ${content.ideas.length} key ideas, ${content.quizzes.length} quizzes`;
+  const counts = `${content.sources.length} sources, ${content.entities.length} entities, ${content.books.length} books, ${content.ideas.length} key ideas, ${content.quizzes.length} quizzes, ${content.reference.length} Then & Now entries, ${content.paths.length} paths`;
   const drafts = [
     ...content.entities,
     ...content.books,
     ...content.ideas,
     ...content.quizzes,
+    ...content.facts,
+    ...content.reference,
+    ...content.paths,
   ].filter((x) => x.status === "draft").length;
   console.log(`\n${counts}; ${drafts} awaiting approval (status: draft)`);
   console.log(`${errors.length} error(s), ${warnings.length} warning(s)`);

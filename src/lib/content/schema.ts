@@ -314,3 +314,108 @@ export const DidYouKnow = z.object({
   status: Status,
 });
 export type DidYouKnow = z.infer<typeof DidYouKnow>;
+
+// ---------- Then & Now ----------
+
+export const THEN_NOW_KINDS = [
+  "length",
+  "weight",
+  "money",
+  "volume",
+  "time",
+  "role",
+  "custom",
+] as const;
+
+/**
+ * A modern equivalent the reader can be shown in their preferred units. Ranges
+ * are honest: a cubit is 44–52 cm depending on which cubit. `assumed` is the
+ * value conversions use, and the entry's body says why.
+ *   length → metres, weight → kilograms, volume → litres,
+ *   money → days' wages for a labourer (never metal price), time → hours.
+ */
+export const ModernValue = z
+  .object({
+    quantity: z.enum(["length", "weight", "volume", "wage-days", "hours"]),
+    min: z.number().positive(),
+    max: z.number().positive(),
+    assumed: z.number().positive(),
+  })
+  .refine(
+    (m) => m.min <= m.assumed && m.assumed <= m.max,
+    "modern.assumed must lie between min and max",
+  );
+export type ModernValue = z.infer<typeof ModernValue>;
+
+/**
+ * A Then & Now reference entry (content/reference/<id>.json): one ancient unit,
+ * coin, hour, role or custom, explained in modern terms. Inline chips match its
+ * `term` and `forms` in content text and show `summary`.
+ */
+export const ThenNow = z.object({
+  id: Id,
+  kind: z.enum(THEN_NOW_KINDS),
+  /** As it appears in the BSB, singular, lower case unless a proper noun. */
+  term: z.string().min(2),
+  /** Other spellings and plurals the chip parser should match ("cubits"). */
+  forms: z.array(z.string().min(2)).default([]),
+  /** The one line shown on hover/tap; ≤ 160 characters. */
+  summary: z.string().min(10).max(160),
+  /** The Reference-area entry: 1–4 short paragraphs. */
+  body: z.array(z.string().min(20)).min(1).max(4),
+  modern: ModernValue.optional(),
+  /** Passages where readers meet it. */
+  refs: z.array(Ref).min(1),
+  claims: z.array(Claim).min(1),
+  status: Status,
+});
+export type ThenNow = z.infer<typeof ThenNow>;
+
+// ---------- Paths ----------
+
+/** What a Spotlight points at: an entity or a Did-you-know card. */
+export const SpotlightRef = z.object({
+  kind: z.enum(["person", "place", "object", "theme", "fact"]),
+  id: Id,
+});
+
+/**
+ * One Path session (~15–20 minutes), always in the same rhythm:
+ * where we are → read → see it → spotlight → check → reflect → next.
+ * Sessions only point at graph content; nothing is written twice.
+ */
+export const Session = z.object({
+  id: Id,
+  title: z.string().min(3).max(60),
+  /** Story-ribbon era (src/lib/story.ts). */
+  era: z.string(),
+  /** "Where we are": one paragraph recapping the last session. */
+  recap: z.string().min(20).max(600),
+  /** "Read": key-idea ids, in reading order. */
+  ideas: z.array(Id).min(1).max(5),
+  /** "See it": the Atlas moment. Stubbed until M3 draws the map. */
+  seeIt: z
+    .object({
+      place: Id.optional(),
+      ref: Ref.optional(),
+      caption: z.string().min(10).max(200),
+    })
+    .optional(),
+  spotlight: SpotlightRef.optional(),
+  /** "Check": quiz ids. Spaced review from earlier sessions is added at runtime. */
+  quizzes: z.array(Id).default([]),
+  /** "Reflect": one optional question; the answer stays in the browser. */
+  reflect: z.string().min(10).max(200).optional(),
+  minutes: z.number().int().min(5).max(30),
+});
+export type Session = z.infer<typeof Session>;
+
+export const Path = z.object({
+  id: Id,
+  title: z.string().min(3),
+  summary: z.string().min(10).max(240),
+  kind: z.enum(["whole-story", "book-by-book", "short"]),
+  sessions: z.array(Session).min(1),
+  status: Status,
+});
+export type Path = z.infer<typeof Path>;
