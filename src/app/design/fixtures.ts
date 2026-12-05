@@ -5,40 +5,24 @@
  */
 import type { IdeaCardView } from "@/components/myrtle/idea-card";
 import type { EntityView } from "@/components/myrtle/entity-chip";
-import type { Source } from "@/lib/content/schema";
+import { Source } from "@/lib/content/schema";
+import allSources from "../../../content/sources.json";
 import { getPortrait } from "@/lib/art";
 
 const accent = (id: string) => getPortrait(id)?.accent;
 
-export const SOURCES: Source[] = [
-  {
-    id: "bsb",
-    title: "The Holy Bible, Berean Standard Bible",
-    author: "Bible Hub / Berean Bible translation committee",
-    year: 2023,
-    url: "https://berean.bible/",
-    accessed: "2026-12-05",
-    type: "primary",
-    license: "Public domain (CC0)",
-  },
-  {
-    id: "kjv-ebible",
-    title: "King James Version (eBible.org edition)",
-    author: "eBible.org",
-    url: "https://ebible.org/kjv/",
-    accessed: "2026-12-05",
-    type: "primary",
-    license: "Public domain",
-  },
-  {
-    id: "fixture-reference",
-    title: "Ruth, Book of (fixture — replace with a verified reference work)",
-    author: "Example reference",
-    url: "https://example.org/ruth",
-    accessed: "2026-12-05",
-    type: "reference",
-  },
-];
+/** Verified sources from content/sources.json (the /design page shows real citations). */
+export const SOURCES: Source[] = Source.array()
+  .parse(allSources)
+  .filter((x) =>
+    [
+      "bsb",
+      "kjv-ebible",
+      "talmud-bava-batra-14b",
+      "mjl-ruth-shavuot",
+      "wikipedia-book-of-ruth",
+    ].includes(x.id),
+  );
 
 export const ENTITIES: EntityView[] = [
   {
@@ -92,12 +76,12 @@ export const ENTITIES: EntityView[] = [
   },
 ];
 
-const RUTH_BSB = {
+export const RUTH_BSB = {
   ref: "Ruth 1:16",
   translation: "BSB" as const,
   text: "But Ruth replied: “Do not urge me to leave you or to turn from following you. For wherever you go, I will go, and wherever you live, I will live; your people will be my people, and your God will be my God.",
 };
-const RUTH_KJV = {
+export const RUTH_KJV = {
   ref: "Ruth 1:16",
   translation: "KJV" as const,
   text: "And Ruth said, Intreat me not to leave thee, or to return from following after thee: for whither thou goest, I will go; and where thou lodgest, I will lodge: thy people shall be my people, and thy God my God:",
@@ -130,25 +114,25 @@ export const IDEA: IdeaCardView = {
       text: "When the book of Ruth was written.",
       certainty: "debated",
       refs: [],
-      sources: ["fixture-reference"],
+      sources: ["wikipedia-book-of-ruth", "talmud-bava-batra-14b"],
       positions: [
         {
-          label: "Monarchy era",
-          text: "Written during or soon after David's reign, given the genealogy's focus on him.",
-          sources: ["fixture-reference"],
+          label: "Traditional",
+          text: "The Talmud says Samuel wrote it, not long after the events it tells.",
+          sources: ["talmud-bava-batra-14b"],
         },
         {
-          label: "After the exile",
-          text: "Written after the return, perhaps as a voice for welcoming outsiders.",
-          sources: ["fixture-reference"],
+          label: "Persian period",
+          text: "Many scholars date it to about 550–330 BC, after the exile.",
+          sources: ["wikipedia-book-of-ruth"],
         },
       ],
     },
     {
-      text: "Jewish tradition reads Ruth at the festival of Shavuot (Weeks), the barley-to-wheat harvest season.",
+      text: "Jewish tradition reads Ruth at the festival of Shavuot (Weeks), at the time of the spring harvest.",
       certainty: "tradition",
       refs: [],
-      sources: ["fixture-reference"],
+      sources: ["mjl-ruth-shavuot"],
       positions: [],
     },
   ],

@@ -1,0 +1,57 @@
+# Progress
+
+_Last updated 2026-12-05. Milestone 1 (Foundation) is complete and stopped for Rob's review._
+
+## Done in M1
+
+| Area | What | Where |
+| --- | --- | --- |
+| Design tokens | Four themes: Parchment, Ink, and a high-contrast version of each. Gold is used only for the logo flower and illuminated initials. Contrast is tested | `src/styles/tokens.css`, `tokens.test.ts` |
+| Typography tokens | 7 size steps, leading, measure, faces (serif, legible, sans), scripture face, alignment, drop caps. Set with `data-read-*` attributes for the M2 panel | `src/app/globals.css`, `/design` → Reading tokens |
+| /design page | Brand marks, palette, type, drop caps (plain and illuminated), and every shared component with the real portraits: entity chips, idea card, quote block, certainty badges, sources list, map pin, locked and unlocked journey stations, quiz choice, collection shelf | `src/app/design/` (dev only) |
+| App shell | Header with the four doors and My Journey, theme toggle, story ribbon, footer, skip link, home page, placeholder pages for each door | `src/app/(site)/`, `src/components/shell/` |
+| Bible text | BSB and KJV imported from the official downloads (31,102 verses each), plus a checksummed, reproducible import | `data/bible/`, `scripts/import-bible.ts` |
+| References | Parse, validate, expand and format references. Look up passages. Check quotes verbatim | `src/lib/bible/` |
+| Content schema | Claims with certainty levels and sources, knowledge-graph tags, entities, books, arcs, key ideas, quizzes, portraits | `src/lib/content/schema.ts` |
+| Validators | References, verbatim quotes, unique ids, links that resolve, certainty rules, style lint. Each rule has a test with a bad fixture | `scripts/validate/`, `npm run validate` |
+| CI | Format, lint, typecheck, tests, validate, licenses and build; gitleaks over the full history; weekly dead-link check | `.github/workflows/` |
+| Hooks | gitleaks pre-commit hook (`npm run hooks` once per clone) | `.githooks/pre-commit` |
+| Docs | Style guide, decisions, third-party licenses | `docs/STYLE_GUIDE.md`, `docs/DECISIONS.md`, `THIRD_PARTY_LICENSES.md` |
+| About our sources | The five labels with examples and requirements, a worked "How do we know?" example, the citation policy, the Bible texts | `/about/sources` |
+
+`npm run check` runs everything CI runs except the build. As of this commit: 100 tests pass, 0 validator errors, 0 license problems, and the build is clean.
+
+## Content awaiting review (`status: draft`)
+
+These are seed content written to exercise the validators. All are drafts, so production won't show them.
+
+- `content/books/ruth/book.json`: big idea, context card (author is labelled Tradition; date is labelled Debated, with the traditional and Persian-period positions), 4 arcs.
+- `content/books/ruth/ideas/where-you-go.json`: key idea "Loyalty in a foreign land", quoting Ruth 1:16 (BSB).
+- People: `ruth`, `naomi`, `boaz`, `david`. Places: `moab`, `bethlehem`. Themes: `loyalty` (hesed), `redemption`.
+- `content/sources.json`: 6 sources, each one fetched and read: BSB, KJV, Talmud Bava Batra 14b (Sefaria), My Jewish Learning on Ruth and Shavuot, Jewish Virtual Library on Ruth, and Wikipedia "Book of Ruth" (cited only).
+
+To approve an item, change its `"status"` to `"approved"`, or tell me what to change.
+
+## Needs me (Rob)
+
+1. **Create the GitHub repo and push.** My attempt was blocked by the permission system, so it needs you. `gh` is already logged in as `rchipman`. From the repo root, run:
+   ```sh
+   gh repo create myrtle --private --source=. --push
+   ```
+   CI then runs on the first push. Each new clone needs `npm run hooks` once.
+2. **Review M1**: `npm run dev`, then open:
+   - `/design` to see the art in app context. Check the chips, idea card, map pin, the locked (sepia) vs unlocked (color) journey station, and the plain and illuminated drop caps.
+   - `/`, `/about/sources`, and the door pages.
+3. **Approve or adjust the draft Ruth content** listed above.
+4. **Logo M outlines.** The mark currently uses live IM Fell English text. The final SVGs in `docs/brand/` need the M converted to paths, in a font tool or Figma, before export.
+5. **Favicon and app icons.** These depend on the outlined small mark (item 4). Once the outlined SVG exists, I can generate `icon.svg` and `apple-icon.png`.
+6. **Your uncommitted art.** `docs/ILLUSTRATION_GUIDE.md` (3 new rows) and `docs/art/reference/{david-youth,joseph-nazareth,mary-magdalene}-v1.png` are in the working tree, and I haven't touched them. Commit them when ready. If you want them on `/design`, add them to `content/art/portraits.json` and run `npm run art:crop`.
+7. **Later (M7):** the Vercel project for myrtle.tinyforestlabs.com and its DNS record. Also the LICENSE files at release.
+
+## Next (M2, after review)
+
+- Pilot content: Genesis, Ruth, Mark and Romans (books, arcs, ideas, quizzes), drafted in batches by subagents and checked by the validators.
+- Reading view, quizzes, progress in the browser, XP, the first journey stations, streaks and awards.
+- The Path engine, Continue pill and first-visit mode choice.
+- The Reading Settings panel. It drives the `data-read-*` attributes already in place.
+- Quiz validator: an LLM-assisted check that each answer is supported by its passage, flagged for human review.
