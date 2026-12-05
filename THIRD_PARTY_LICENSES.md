@@ -40,3 +40,10 @@ covered by the automated license check in CI (`npm run check:licenses`).
 Portrait tokens in `public/art/` are AI-assisted illustrations made for Myrtle (see `docs/ILLUSTRATION_GUIDE.md`
 and `content/art/portraits.json`); they are labelled "illustration" in the UI and are never presented as
 historical likenesses.
+
+## Packages pulled in by Next.js
+
+These come with `next` and are covered by reviewed exceptions in `scripts/check/licenses.ts`:
+
+- **caniuse-lite**, browser-support data. © Alexis Deveria and contributors, CC BY 4.0. Next.js uses it at build time.
+- **@img/sharp-libvips-\*** and **@img/sharp-wasm32**. libvips is LGPL-3.0-or-later. These are prebuilt binaries for Next's optional image optimiser. They are shipped as a separate library and loaded at run time, and they are not modified.
