@@ -1,4 +1,4 @@
-# Natural Earth — Mediterranean crop
+# Natural Earth — eastern Mediterranean crop
 
 Public domain. "Made with Natural Earth." https://www.naturalearthdata.com/
 
@@ -8,13 +8,14 @@ https://github.com/nvkelso/natural-earth-vector (`geojson/`):
 | File | sha256 |
 | --- | --- |
 | `ne_50m_coastline.geojson` | `271f1c4c1908312bac6b29d158ea1356544beafc129f260005300913aa5ea283` |
-| `ne_50m_rivers_lake_centerlines.geojson` | `f286e0ce978fde999ca2d7a78c764be08542e19b63cded52b05c12d5173ccc51` |
-| `ne_50m_lakes.geojson` | `d350b75978b26fe839b797c2c529b2fb8f47fb3983c03f4964e36d5df9378a52` |
+| `ne_50m_land.geojson` | `e874b27a51d146452be360cafb3cc50c86001074a67d534113e6534682f9826b` |
 
-`mediterranean.json` is those lines clipped to lon 7–39.5, lat 29–44.5 by
-`scripts/assets/map-band.ts --from <dir>`. `npm run art:map` turns it into
-`src/components/myrtle/map-band.generated.ts` (projected and simplified SVG paths).
+`eastern-mediterranean.json` holds the coastlines (lines) and land (rings)
+clipped to lon 27.5–37.5, lat 30.5–36.6 by
+`scripts/assets/chart-flourish.ts --from <dir>`. `npm run art:chart` turns it
+into `src/components/home/chart-flourish.generated.ts` (projected, simplified
+SVG paths).
 
-The routes (Jesus in Galilee and Judea; Paul's voyage to Rome, Acts 27–28) and
-place labels are hand-placed in `src/components/myrtle/map-band.tsx`; their
-positions are approximate and the band is decorative.
+The coastlines are the only geography in the flourish. The compass rose, rhumb
+lines and the "Mare Internum" label are decoration; the rose and label are
+placed in open sea and mark no place or route.

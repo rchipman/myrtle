@@ -9,7 +9,7 @@
     "lint": "eslint .",
     "art:crop": "tsx scripts/assets/crop-portraits.ts",
     "art:scenes": "tsx scripts/assets/process-scenes.ts",
-    "art:map": "tsx scripts/assets/map-band.ts",
+    "art:chart": "tsx scripts/assets/chart-flourish.ts",
     "tokens": "tsx scripts/design/gen-tokens.ts",
     "tokens:check": "tsx scripts/design/gen-tokens.ts --check",
     "typecheck": "next typegen && tsc --noEmit",

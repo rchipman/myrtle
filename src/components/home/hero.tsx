@@ -1,5 +1,6 @@
 import { ButtonLink } from "@/components/myrtle/button";
 import { OpeningScenes } from "@/components/myrtle/opening-scenes";
+import { ChartFlourish } from "./chart-flourish";
 import { openingScenes, SCENE_SIZE, sceneSrc } from "@/lib/scenes";
 
 /**
@@ -26,17 +27,21 @@ export function Hero({ as: Heading = "h1" }: { as?: "h1" | "h2" }) {
           </ButtonLink>
         </div>
       </div>
-      <OpeningScenes
-        className="-mx-3 sm:mx-0 lg:col-span-7 lg:-mr-10"
-        sizes="(min-width: 64rem) 46rem, 100vw"
-        slides={openingScenes().map((s) => ({
-          id: s.id,
-          src: sceneSrc(s.id),
-          alt: s.alt,
-          title: s.title,
-          ...SCENE_SIZE,
-        }))}
-      />
+      {/* The chart sits behind the image's outer (top-right) edge, wide screens
+          only, so it never reaches the headline, buttons or cards. */}
+      <div className="relative isolate -mx-3 sm:mx-0 lg:col-span-7 lg:-mr-10">
+        <ChartFlourish className="pointer-events-none absolute -top-11 -right-32 -z-10 hidden w-[28.8rem] lg:block" />
+        <OpeningScenes
+          sizes="(min-width: 64rem) 46rem, 100vw"
+          slides={openingScenes().map((s) => ({
+            id: s.id,
+            src: sceneSrc(s.id),
+            alt: s.alt,
+            title: s.title,
+            ...SCENE_SIZE,
+          }))}
+        />
+      </div>
     </section>
   );
 }

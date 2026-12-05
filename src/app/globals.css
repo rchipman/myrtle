@@ -45,7 +45,7 @@
     border-radius: 4px;
   }
   [data-theme] {
-    background: var(--page);
+    background: var(--grain, none) var(--page);
     color: var(--ink);
   }
 }
@@ -186,12 +186,12 @@
   }
 }
 
-/* ---------- Map band ---------- */
-/* The line-art map behind the top of the page fades into the page downward and
-   toward the sides (both masks must pass). */
-.map-band {
+/* ---------- Hero chart flourish ---------- */
+/* Soft fades toward the headline (left), the header (top) and the cards (below),
+   so only the part around the image's outer corner shows. */
+.chart-flourish {
   mask-image:
-    linear-gradient(to bottom, #000 30%, transparent 100%),
-    linear-gradient(to right, transparent, #000 18%, #000 82%, transparent);
+    linear-gradient(to right, transparent, #000 22%),
+    linear-gradient(to bottom, transparent, #000 8%, #000 50%, transparent 92%);
   mask-composite: intersect;
 }
