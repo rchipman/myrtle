@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import { fontVariables } from "@/lib/fonts";
+import { readingBootScript } from "@/lib/reading-settings";
 import { themeBootScript } from "@/lib/theme";
 import "./globals.css";
 
@@ -17,7 +18,7 @@ export const viewport: Viewport = {
 };
 
 /*
- * data-theme (and, from M2, the Reading Settings attributes) are set by an inline
+ * data-theme and the Reading Settings attributes (data-read-*, data-contrast) are set by an inline
  * script before first paint, so there is no flash of the wrong theme. The server
  * renders data-theme="parchment"; suppressHydrationWarning covers the swap.
  */
@@ -30,7 +31,11 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       suppressHydrationWarning
     >
       <head>
-        <script dangerouslySetInnerHTML={{ __html: themeBootScript }} />
+        <script
+          dangerouslySetInnerHTML={{
+            __html: themeBootScript + readingBootScript,
+          }}
+        />
       </head>
       <body className="min-h-dvh">{children}</body>
     </html>

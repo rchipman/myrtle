@@ -94,13 +94,15 @@
   margin-left: 0.08em;
 }
 /* Drop caps off: the letter becomes ordinary text again; the sprig goes away. */
-[data-dropcaps="off"] .dropcap {
+[data-dropcaps="off"] .dropcap,
+[data-read-dropcaps="off"] .dropcap {
   float: none;
   font: inherit;
   margin: 0;
   padding: 0;
 }
-[data-dropcaps="off"] .dropcap-sprig {
+[data-dropcaps="off"] .dropcap-sprig,
+[data-read-dropcaps="off"] .dropcap-sprig {
   display: none;
 }
 .dropcap-sprig {
