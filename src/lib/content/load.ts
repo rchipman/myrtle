@@ -8,6 +8,7 @@
  *   content/books/<id>/quizzes/<id>.json Quiz
  *   content/art/portraits.json           PortraitAsset[]
  *   content/art/scenes.json              SceneManifest
+ *   content/did-you-know/<id>.json       DidYouKnow
  *
  * Problems are collected rather than thrown, so the validator can report them all
  * at once; the app calls `loadContentOrThrow`.
@@ -17,6 +18,7 @@ import { basename, join, relative } from "node:path";
 import { z } from "zod";
 import {
   Book,
+  DidYouKnow,
   Entity,
   KeyIdea,
   PortraitAsset,
@@ -43,6 +45,7 @@ export type Content = {
   scenes: Located<SceneManifest["scenes"][number]>[];
   /** Scene ids for the opening-screen rotation. */
   openingScenes: string[];
+  facts: Located<DidYouKnow>[];
 };
 
 const ENTITY_DIRS = {
@@ -66,6 +69,7 @@ export function loadContent(root = join(process.cwd(), "content")): {
     portraits: [],
     scenes: [],
     openingScenes: [],
+    facts: [],
   };
   const rel = (f: string) => relative(process.cwd(), f);
 
@@ -148,6 +152,13 @@ export function loadContent(root = join(process.cwd(), "content")): {
       content.scenes = m.scenes.map((s) => ({ ...s, file: rel(scenesFile) }));
       content.openingScenes = m.opening;
     }
+  }
+
+  for (const file of jsonFiles(join(root, "did-you-know"))) {
+    const f = read(file, DidYouKnow);
+    if (!f) continue;
+    idMatchesFile(file, f.id);
+    content.facts.push({ ...f, file: rel(file) });
   }
 
   for (const [dir, kind] of Object.entries(ENTITY_DIRS)) {

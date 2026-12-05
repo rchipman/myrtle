@@ -230,6 +230,32 @@ describe("content validator", () => {
     expect(errs).toMatch(/"c" has no calm area/);
     expect(errs).toMatch(/must share one calm area/);
   });
+  it("checks Did you know? cards", () => {
+    const FACT = {
+      id: "loyal-fact",
+      title: "Ruth stayed with Naomi",
+      claim: {
+        text: "Ruth stayed with Naomi.",
+        certainty: "scripture",
+        refs: ["Ruth 1:16"],
+      },
+      tags: { people: ["ruth"] },
+      status: "draft",
+    };
+    expect(run({ "did-you-know/loyal-fact.json": FACT })).toEqual([]);
+    const errs = run({
+      "did-you-know/loyal-fact.json": { ...FACT, tags: { people: ["nobody"] } },
+      "did-you-know/no-ref.json": {
+        ...FACT,
+        id: "no-ref",
+        claim: { text: "No ref.", certainty: "scripture" },
+      },
+      "did-you-know/other.json": FACT,
+    }).join("\n");
+    expect(errs).toMatch(/unknown person "nobody"/);
+    expect(errs).toMatch(/must cite at least one passage/);
+    expect(errs).toMatch(/must match the file name/);
+  });
   it("rejects arcs outside the book", () => {
     expect(
       run({

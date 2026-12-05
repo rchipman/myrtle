@@ -42,6 +42,7 @@ export function validate(content: Content): Issue[] {
   content.entities.forEach((e) => unique(e.kind, e.id, e.file));
   content.books.forEach((b) => unique("book", b.id, b.file));
   content.ideas.forEach((k) => unique("idea", k.id, k.file));
+  content.facts.forEach((f) => unique("did-you-know", f.id, f.file));
   content.quizzes.forEach((q) => unique("quiz", q.id, q.file));
 
   const sourceIds = new Set(content.sources.map((s) => s.id));
@@ -247,6 +248,13 @@ export function validate(content: Content): Issue[] {
     tags(k.file, k.tags);
     prose(k.file, "body", k.body);
     if (k.deeper.length) prose(k.file, "deeper", k.deeper);
+  }
+
+  // ---- did you know?
+  for (const f of content.facts) {
+    claim(f.file, "claim", f.claim);
+    tags(f.file, f.tags);
+    prose(f.file, "claim.text", [f.claim.text]);
   }
 
   // ---- quizzes

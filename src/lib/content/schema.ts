@@ -300,3 +300,17 @@ export const SceneManifest = z.object({
   scenes: z.array(SceneAsset),
 });
 export type SceneManifest = z.infer<typeof SceneManifest>;
+
+/**
+ * A "Did you know?" card: one short, sourced, certainty-labelled fact, tagged
+ * into the knowledge graph. Never more than one per screen.
+ */
+export const DidYouKnow = z.object({
+  id: Id,
+  /** A short hook, sentence case. */
+  title: z.string().min(5).max(70),
+  claim: Claim,
+  tags: Tags,
+  status: Status,
+});
+export type DidYouKnow = z.infer<typeof DidYouKnow>;

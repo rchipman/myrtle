@@ -1,26 +1,45 @@
 import Link from "next/link";
-import { Wordmark } from "@/components/myrtle/brand";
+import { DidYouKnowCard } from "@/components/home/did-you-know-card";
+import { DoorCards } from "@/components/home/door-cards";
+import { Hero } from "@/components/home/hero";
+import { PathCard } from "@/components/home/path-card";
 import { DropCapParagraph } from "@/components/myrtle/drop-cap";
-import { OpeningScenes } from "@/components/myrtle/opening-scenes";
-import { Portrait } from "@/components/myrtle/portrait";
-import { openingScenes, SCENE_SIZE, sceneSrc } from "@/lib/scenes";
-import { JOURNEY, NAV } from "@/lib/story";
+import { formatRef } from "@/lib/bible/reference";
+import { isVisible, loadContentOrThrow } from "@/lib/content/load";
+import { JOURNEY } from "@/lib/story";
+import { cn } from "@/lib/cn";
 
-const DOOR_ART: Record<string, string> = {
-  "/read": "ruth",
-  "/atlas": "jerusalem",
-  "/threads": "moses",
-  "/beyond": "paul",
-};
+/** Never more than one Did-you-know per screen: the first visible one. */
+function homeFact() {
+  const f = loadContentOrThrow().facts.find(isVisible);
+  return (
+    f && {
+      id: f.id,
+      title: f.title,
+      text: f.claim.text,
+      certainty: f.claim.certainty,
+      refs: f.claim.refs.map(formatRef),
+    }
+  );
+}
 
 export default function Home() {
+  const fact = homeFact();
   return (
-    <div className="space-y-16">
-      <OpeningScreen />
+    <div className="space-y-(--space-7) lg:space-y-(--space-8)">
+      <Hero />
 
-      <section className="max-w-3xl">
+      <div className={cn("grid gap-(--space-5)", fact && "lg:grid-cols-2")}>
+        <PathCard />
+        {fact && <DidYouKnowCard fact={fact} />}
+      </div>
+
+      <section
+        aria-label="About Myrtle"
+        className="mx-auto max-w-measure-reading"
+      >
         <div className="prose-myrtle">
-          <DropCapParagraph level="illuminated">
+          <DropCapParagraph>
             Myrtle walks through the Bible book by book: who the people were,
             where things happened, what the big ideas are, and how we know what
             we know. Everything is labelled — what scripture says, what
@@ -30,73 +49,21 @@ export default function Home() {
         </div>
       </section>
 
-      <section aria-labelledby="doors">
-        <h2 id="doors" className="sr-only">
-          Ways in
+      <section aria-labelledby="doors" className="space-y-(--space-5)">
+        <h2 id="doors" className="type-ui-overline text-ink-muted">
+          Four ways in
         </h2>
-        <ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-          {NAV.map((n) => (
-            <li key={n.href}>
-              <Link
-                href={n.href}
-                className="group flex h-full flex-col rounded-2xl border border-rule bg-surface-raised p-5 shadow-card transition-colors hover:border-rule-strong"
-              >
-                <Portrait id={DOOR_ART[n.href]} size={64} variant="medallion" />
-                <span className="mt-4 font-serif text-2xl">{n.label}</span>
-                <span className="mt-1 font-sans text-sm text-fg-muted">
-                  {n.blurb}
-                </span>
-              </Link>
-            </li>
-          ))}
-        </ul>
-        <p className="mt-6 font-sans text-sm text-fg-muted">
+        <DoorCards />
+        <p className="type-ui-caption text-ink-muted">
           <Link
             href={JOURNEY.href}
-            className="underline underline-offset-4 hover:text-fg"
+            className="text-ink underline decoration-rule-strong underline-offset-4 hover:decoration-ink"
           >
             {JOURNEY.label}
           </Link>{" "}
-          — {JOURNEY.blurb.toLowerCase()}
+          · {JOURNEY.blurb}
         </p>
       </section>
     </div>
-  );
-}
-
-/** First visit: painted scenes, the wordmark, and the first choice (no login in v1). */
-function OpeningScreen() {
-  const scenes = openingScenes();
-  const calm = scenes[0]?.calm === "top-right" ? "top-right" : "top-left";
-  return (
-    <OpeningScenes
-      calm={calm}
-      slides={scenes.map((s) => ({
-        id: s.id,
-        src: sceneSrc(s.id),
-        alt: s.alt,
-        title: s.title,
-        ...SCENE_SIZE,
-      }))}
-    >
-      <Wordmark tagline={false} className="text-2xl" />
-      <h1 className="mt-3 font-serif text-xl leading-snug font-medium text-balance">
-        The whole story, told clearly, with the evidence shown.
-      </h1>
-      <div className="mt-4 flex flex-wrap gap-2.5 font-sans text-sm">
-        <span
-          aria-disabled
-          className="cursor-not-allowed rounded-full bg-fill-strong px-4 py-2 font-medium text-fg-inverse opacity-60"
-        >
-          Guide me <span className="sr-only">(coming in M2)</span>
-        </span>
-        <Link
-          href="/read"
-          className="rounded-full border border-fg bg-bg px-4 py-2 font-medium hover:bg-surface-sunken"
-        >
-          Let me explore
-        </Link>
-      </div>
-    </OpeningScenes>
   );
 }
