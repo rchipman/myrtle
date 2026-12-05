@@ -2,6 +2,7 @@
  * Loads every content file under content/ and parses it against the schema.
  *
  *   content/sources.json                 Source[]
+ *   content/sources/<batch>.json         Source[] (one file per drafting batch)
  *   content/{people,places,objects,themes}/<id>.json   Entity
  *   content/books/<id>/book.json         Book
  *   content/books/<id>/ideas/<id>.json   KeyIdea
@@ -126,12 +127,13 @@ export function loadContent(root = join(process.cwd(), "content")): {
       });
   };
 
-  const sourcesFile = join(root, "sources.json");
-  if (existsSync(sourcesFile))
-    content.sources = (read(sourcesFile, z.array(Source)) ?? []).map((s) => ({
-      ...s,
-      file: rel(sourcesFile),
-    }));
+  const sourceFiles = [join(root, "sources.json")]
+    .filter(existsSync)
+    .concat(jsonFiles(join(root, "sources")));
+  for (const f of sourceFiles)
+    content.sources.push(
+      ...(read(f, z.array(Source)) ?? []).map((s) => ({ ...s, file: rel(f) })),
+    );
 
   const portraitsFile = join(root, "art/portraits.json");
   if (existsSync(portraitsFile)) {

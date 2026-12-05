@@ -21,7 +21,8 @@
     "hooks": "git config core.hooksPath .githooks",
     "check": "npm run lint && npm run typecheck && npm test && npm run validate && npm run check:licenses",
     "format:check": "prettier --check .",
-    "check:links": "tsx scripts/check/links.ts"
+    "check:links": "tsx scripts/check/links.ts",
+    "verse": "tsx scripts/bible/verse.ts"
   },
   "dependencies": {
     "bible-passage-reference-parser": "^4.0.0",

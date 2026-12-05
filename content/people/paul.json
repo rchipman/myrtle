@@ -1,0 +1,15 @@
+{
+  "kind": "person",
+  "id": "paul",
+  "name": "Paul",
+  "aliases": ["Saul"],
+  "summary": "A Pharisee from Tarsus who became a follower of Jesus and carried the message across the Roman world. He wrote the letter to the Romans.",
+  "claims": [
+    {
+      "text": "Paul introduces himself as a servant of Christ Jesus, called to be an apostle.",
+      "certainty": "scripture",
+      "refs": ["Rom 1:1"]
+    }
+  ],
+  "status": "draft"
+}

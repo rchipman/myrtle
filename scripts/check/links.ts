@@ -1,14 +1,12 @@
 /**
- * Dead-link check for every source URL in content/sources.json. Runs on a
+ * Dead-link check for every source URL (content/sources.json and
+ * content/sources/*.json). Runs on a
  * schedule in CI (not on every push: other sites' outages shouldn't block work).
  * Usage: npm run check:links
  */
-import { readFileSync } from "node:fs";
-import { join } from "node:path";
+import { loadContent } from "../../src/lib/content/load";
 
-const sources: Array<{ id: string; url: string }> = JSON.parse(
-  readFileSync(join(import.meta.dirname, "../../content/sources.json"), "utf8"),
-);
+const sources = loadContent().content.sources;
 
 async function check(url: string): Promise<string | null> {
   for (const method of ["HEAD", "GET"]) {

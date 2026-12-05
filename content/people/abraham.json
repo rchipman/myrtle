@@ -1,0 +1,20 @@
+{
+  "kind": "person",
+  "id": "abraham",
+  "name": "Abraham",
+  "aliases": ["Abram"],
+  "summary": "The patriarch called to leave his country for Canaan and promised many descendants. Jews, Christians and Muslims all honour him.",
+  "claims": [
+    {
+      "text": "God told Abram to leave his country and his father's household for a land God would show him.",
+      "certainty": "scripture",
+      "refs": ["Gen 12:1-3"]
+    },
+    {
+      "text": "God changed his name from Abram to Abraham.",
+      "certainty": "scripture",
+      "refs": ["Gen 17:5"]
+    }
+  ],
+  "status": "draft"
+}
