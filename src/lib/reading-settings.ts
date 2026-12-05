@@ -1,5 +1,3 @@
-import { useSyncExternalStore } from "react";
-
 /**
  * Reading Settings ("Aa" panel) store. Per-device, in localStorage under
  * `myrtle-reading`, every access guarded (private mode / blocked storage must
@@ -198,18 +196,4 @@ export function subscribeSettings(onChange: () => void) {
     window.removeEventListener(CHANGE_EVENT, onChange);
     window.removeEventListener("storage", onStorage);
   };
-}
-
-/** Defaults on the server and during hydration, the stored values afterwards. */
-export function useReadingSettings(): ReadingSettings {
-  return useSyncExternalStore(
-    subscribeSettings,
-    getSettings,
-    () => DEFAULT_SETTINGS,
-  );
-}
-
-/** Null until hydrated, so a surface renders no attributes (and inherits <html>'s) before then. */
-export function useReadingSettingsOrNull(): ReadingSettings | null {
-  return useSyncExternalStore(subscribeSettings, getSettings, () => null);
 }

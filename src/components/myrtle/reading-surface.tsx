@@ -2,7 +2,8 @@
 
 import type { ReactNode } from "react";
 import { cn } from "@/lib/cn";
-import { surfaceProps, useReadingSettingsOrNull } from "@/lib/reading-settings";
+import { surfaceProps } from "@/lib/reading-settings";
+import { useReadingSettingsOrNull } from "@/lib/use-reading-settings";
 
 /**
  * Wraps reading content (prose, quotes, idea cards, Path sessions) so it follows

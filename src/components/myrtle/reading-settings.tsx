@@ -7,7 +7,6 @@ import {
   SIZES,
   resetSettings,
   updateSettings,
-  useReadingSettings,
   type ReadingSettings,
 } from "@/lib/reading-settings";
 import {
@@ -16,6 +15,7 @@ import {
   subscribePreference,
   type ThemePreference,
 } from "@/lib/theme";
+import { useReadingSettings } from "@/lib/use-reading-settings";
 import { ReadingSurface } from "./reading-surface";
 
 type Option<T> = { value: T; label: string; style?: React.CSSProperties };
@@ -356,12 +356,19 @@ export function ReadingSettings({ className }: { className?: string }) {
     const btn = buttonRef.current;
     if (!dlg || !btn || dlg.open) return;
     const r = btn.getBoundingClientRect();
-    dlg.style.setProperty("--aa-top", `${Math.round(r.bottom + 8)}px`);
+    const vw = document.documentElement.clientWidth;
+    const vh = window.innerHeight;
+    // Wide screens: anchor under the button, right edges aligned, kept on screen.
     dlg.style.setProperty(
-      "--aa-right",
-      `${Math.max(8, Math.round(document.documentElement.clientWidth - r.right))}px`,
+      "--aa-top",
+      `${Math.round(Math.min(r.bottom + 8, Math.max(8, vh - 360)))}px`,
     );
     dlg.showModal();
+    const left = Math.min(
+      Math.max(8, r.right - dlg.offsetWidth),
+      Math.max(8, vw - dlg.offsetWidth - 8),
+    );
+    dlg.style.setProperty("--aa-left", `${Math.round(left)}px`);
     setOpen(true);
   }
 
@@ -393,7 +400,7 @@ export function ReadingSettings({ className }: { className?: string }) {
         }}
         className={cn(
           "fixed inset-x-0 top-auto bottom-0 m-0 max-h-[88dvh] w-full max-w-none flex-col overflow-hidden rounded-t-2xl border border-rule bg-surface-raised p-0 font-sans text-fg shadow-card open:flex backdrop:bg-black/20",
-          "sm:inset-auto sm:top-(--aa-top) sm:right-(--aa-right) sm:max-h-[calc(100dvh-var(--aa-top)-1rem)] sm:w-[26rem] sm:max-w-[calc(100vw-1rem)] sm:rounded-2xl sm:backdrop:bg-transparent",
+          "sm:inset-auto sm:top-(--aa-top) sm:left-(--aa-left) sm:max-h-[calc(100dvh-var(--aa-top)-1rem)] sm:w-[26rem] sm:max-w-[calc(100vw-1rem)] sm:rounded-2xl sm:backdrop:bg-transparent",
         )}
       >
         <div className="shrink-0 space-y-3 border-b border-rule px-4 pt-3 pb-3 sm:px-5">
