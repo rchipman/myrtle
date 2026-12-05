@@ -17,6 +17,8 @@ import { Portrait } from "@/components/myrtle/portrait";
 import { SceneVignette } from "@/components/myrtle/scene";
 import { QuizChoice } from "@/components/myrtle/quiz-choice";
 import { QuoteBlock } from "@/components/myrtle/quote-block";
+import { ReadingSettings } from "@/components/myrtle/reading-settings";
+import { ReadingSurface } from "@/components/myrtle/reading-surface";
 import { SourcesList } from "@/components/myrtle/sources-list";
 import { ThemeToggle } from "@/components/myrtle/theme-toggle";
 import { allPortraits } from "@/lib/art";
@@ -102,6 +104,7 @@ const SECTIONS = [
   ["brand", "Brand"],
   ["palette", "Palettes"],
   ["type", "Type & reading tokens"],
+  ["aa", "Reading settings (Aa)"],
   ["dropcaps", "Drop caps"],
   ["portraits", "Portraits"],
   ["scenes", "Hero scenes"],
@@ -220,6 +223,43 @@ export default function DesignPage() {
                 />
               </ReadingPreview>
             )}
+          </Both>
+        </Section>
+
+        <Section
+          id="aa"
+          title="Reading settings (Aa)"
+          note="The reader's panel: a popover on wide screens, a bottom sheet on phones. Settings are saved on this device and apply to every ReadingSurface at once. The theme control drives the page theme; the specimens below pin their own theme, so use the toggle in the header there."
+        >
+          <div className="mb-4 flex items-center gap-3 font-sans text-sm">
+            <ReadingSettings />
+            <span className="text-fg-muted">
+              Open it and change anything; both panels update live.
+            </span>
+          </div>
+          <Both>
+            <ReadingSurface>
+              <div className="prose-myrtle">
+                <DropCapParagraph>
+                  In the days when the judges ruled, a famine came on the land,
+                  and a family from Bethlehem crossed the Jordan to wait it out
+                  in Moab. Ten years later only the women were left, and Naomi
+                  set out for home with nothing but a daughter-in-law who would
+                  not let her go alone.
+                </DropCapParagraph>
+                <p>
+                  A second paragraph, to show line spacing, alignment and
+                  hyphenation at the chosen settings. Justified text turns
+                  hyphenation on, so long words break at the edge instead of
+                  leaving gaps.
+                </p>
+              </div>
+              <QuoteBlock
+                className="mt-6 max-w-[var(--read-measure)]"
+                quote={IDEA.quotes[0].quote}
+                alternate={IDEA.quotes[0].alternate}
+              />
+            </ReadingSurface>
           </Both>
         </Section>
 

@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { Lockup } from "@/components/myrtle/brand";
+import { ReadingSettings } from "@/components/myrtle/reading-settings";
 import { ThemeToggle } from "@/components/myrtle/theme-toggle";
 import { NavLinks } from "./nav-links";
 import { StoryRibbon } from "./story-ribbon";
@@ -23,7 +24,10 @@ export function SiteHeader() {
         >
           <NavLinks />
         </nav>
-        <ThemeToggle />
+        <div className="flex items-center gap-2">
+          <ReadingSettings />
+          <ThemeToggle />
+        </div>
       </div>
       <StoryRibbon />
     </header>
