@@ -1,0 +1,87 @@
+"use client";
+
+import { useId } from "react";
+import { Amphora, MapPin, User, Waypoints } from "lucide-react";
+import { Portrait } from "./portrait";
+import { CertaintyBadge } from "./certainty-badge";
+import type { Certainty, EntityKind } from "@/lib/content/schema";
+import { cn } from "@/lib/cn";
+
+export type EntityView = {
+  id: string;
+  kind: EntityKind;
+  name: string;
+  summary: string;
+  portrait?: string;
+  accent?: string;
+  dates?: string;
+  certainty?: Certainty;
+};
+
+const KIND_ICON = { person: User, place: MapPin, object: Amphora, theme: Waypoints };
+const KIND_LABEL = { person: "Person", place: "Place", object: "Object", theme: "Theme" };
+
+/**
+ * Person / place / object / theme chip — the same look and behavior everywhere.
+ * Hover or focus shows a preview; click opens the entity (side panel from M3).
+ * Color appears only in the subject's own portrait and accent ring.
+ */
+export function EntityChip({
+  entity,
+  onOpen,
+  size = "md",
+}: {
+  entity: EntityView;
+  onOpen?: (e: EntityView) => void;
+  size?: "sm" | "md";
+}) {
+  const tipId = useId();
+  const Icon = KIND_ICON[entity.kind];
+  const avatar = size === "sm" ? 20 : 26;
+  return (
+    <span className="group relative inline-flex align-middle">
+      <button
+        type="button"
+        aria-describedby={tipId}
+        onClick={() => onOpen?.(entity)}
+        className={cn(
+          "inline-flex items-center rounded-full border border-rule bg-surface font-sans text-fg transition-colors hover:border-fg-muted hover:bg-surface-raised",
+          size === "sm" ? "gap-1.5 py-0.5 pr-2.5 pl-0.5 text-[0.8125rem]" : "gap-2 py-0.5 pr-3 pl-0.5 text-sm",
+        )}
+      >
+        {entity.portrait ? (
+          <Portrait id={entity.portrait} size={avatar} variant="bust" ring={false} accentRing />
+        ) : (
+          <span
+            aria-hidden
+            className="inline-flex items-center justify-center rounded-full bg-surface-sunken text-fg-muted"
+            style={{ width: avatar, height: avatar }}
+          >
+            <Icon className="size-3.5" />
+          </span>
+        )}
+        <span className="font-medium">{entity.name}</span>
+      </button>
+      <span
+        id={tipId}
+        role="tooltip"
+        className="pointer-events-none invisible absolute bottom-full left-0 z-30 mb-2 w-72 translate-y-1 rounded-lg border border-rule bg-surface-raised p-3 font-sans text-sm opacity-0 shadow-card transition duration-150 group-focus-within:visible group-focus-within:translate-y-0 group-focus-within:opacity-100 group-hover:visible group-hover:translate-y-0 group-hover:opacity-100 motion-reduce:transition-none"
+      >
+        <span className="flex items-center gap-3">
+          {entity.portrait && <Portrait id={entity.portrait} size={48} variant="bust" />}
+          <span className="min-w-0">
+            <span className="block text-[0.6875rem] tracking-[0.12em] text-fg-muted uppercase">{KIND_LABEL[entity.kind]}</span>
+            <span className="block font-serif text-lg leading-tight font-medium">{entity.name}</span>
+          </span>
+        </span>
+        {(entity.dates || entity.certainty) && (
+          <span className="mt-2 flex flex-wrap items-center gap-2 text-xs text-fg-muted">
+            {entity.dates && <span>{entity.dates}</span>}
+            {entity.certainty && <CertaintyBadge level={entity.certainty} compact />}
+          </span>
+        )}
+        <span className="mt-1.5 block leading-snug text-fg-muted">{entity.summary}</span>
+      </span>
+    </span>
+  );
+}

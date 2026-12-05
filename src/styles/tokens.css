@@ -1,0 +1,202 @@
+/*
+ * Myrtle design tokens — the single source of every UI color.
+ *
+ * Rule: the interface is monochrome. Parchment uses a warm ramp (cream → deep
+ * brown); Ink uses a neutral grey ramp (near-black → off-white). The only
+ * non-ramp color is gold, reserved for the logo flower and illuminated initials.
+ * Color in the UI otherwise comes only from imagery of people, places and things.
+ *
+ * Ramp steps are raw values; components use the semantic roles below them.
+ * Contrast for every text/background pair is checked in src/styles/tokens.test.ts.
+ */
+
+/* ---------- Parchment (light) ---------- */
+:root,
+[data-theme="parchment"] {
+  color-scheme: light;
+
+  --ramp-0: #fcf9f2;
+  --ramp-50: #f8f3e8;
+  --ramp-100: #f3ecdd; /* paper */
+  --ramp-150: #ebe2cf;
+  --ramp-200: #d9cdb6; /* rules */
+  --ramp-300: #c2b396;
+  --ramp-400: #a3927a;
+  --ramp-500: #85725d;
+  --ramp-600: #6b5a48; /* secondary text */
+  --ramp-700: #54453a;
+  --ramp-800: #3f3229;
+  --ramp-900: #2e2219; /* ink */
+  --ramp-950: #1f1711;
+
+  /* semantic roles */
+  --bg: var(--ramp-100);
+  --surface: var(--ramp-50);
+  --surface-raised: var(--ramp-0);
+  --surface-sunken: var(--ramp-150);
+  --rule: var(--ramp-200);
+  --rule-strong: var(--ramp-300);
+  --fg: var(--ramp-900);
+  --fg-muted: var(--ramp-600);
+  --fg-subtle: var(--ramp-500); /* large text / icons only */
+  --fg-inverse: var(--ramp-100);
+  --fill-strong: var(--ramp-900);
+  --gold: #a07d38; /* brand gold #a8843c deepened to clear 3:1 on paper */
+  --selection: rgb(168 132 60 / 0.25);
+  --shadow: 0 1px 2px rgb(46 34 25 / 0.06), 0 4px 16px -4px rgb(46 34 25 / 0.12);
+
+  /* locked/undiscovered imagery: sepia on Parchment */
+  --locked-filter: grayscale(1) sepia(0.55) contrast(0.92) brightness(1.02);
+  --locked-opacity: 0.85;
+
+  /* map basemap tones */
+  --map-land: var(--ramp-150);
+  --map-water: var(--ramp-50);
+  --map-coast: var(--ramp-300);
+  --map-label: var(--ramp-600);
+
+  /* portrait medallions keep their cream canvas in both themes */
+  --medallion-canvas: #f4f0e6;
+  --medallion-ring: var(--ramp-300);
+}
+
+/* ---------- Ink (dark) ---------- */
+[data-theme="ink"] {
+  color-scheme: dark;
+
+  --ramp-0: #111111;
+  --ramp-50: #1e1e1e; /* raised */
+  --ramp-100: #161616; /* page */
+  --ramp-150: #262626; /* raised 2 */
+  --ramp-200: #2e2e2e; /* rules */
+  --ramp-300: #3d3d3c;
+  --ramp-400: #5b5a58;
+  --ramp-500: #8a8782;
+  --ramp-600: #a3a09a; /* secondary text */
+  --ramp-700: #c2bfb9;
+  --ramp-800: #d9d6d0;
+  --ramp-900: #eceae6; /* text */
+  --ramp-950: #f6f5f2;
+
+  --bg: var(--ramp-100);
+  --surface: var(--ramp-50);
+  --surface-raised: var(--ramp-150);
+  --surface-sunken: var(--ramp-0);
+  --rule: var(--ramp-200);
+  --rule-strong: var(--ramp-300);
+  --fg: var(--ramp-900);
+  --fg-muted: var(--ramp-600);
+  --fg-subtle: var(--ramp-500);
+  --fg-inverse: var(--ramp-100);
+  --fill-strong: var(--ramp-900);
+  --gold: #c49a4a;
+  --selection: rgb(196 154 74 / 0.3);
+  --shadow: 0 1px 2px rgb(0 0 0 / 0.4), 0 4px 16px -4px rgb(0 0 0 / 0.5);
+
+  /* locked/undiscovered imagery: grey on Ink */
+  --locked-filter: grayscale(1) contrast(0.9) brightness(0.8);
+  --locked-opacity: 0.8;
+
+  --map-land: var(--ramp-150);
+  --map-water: var(--ramp-0);
+  --map-coast: var(--ramp-400);
+  --map-label: var(--ramp-600);
+
+  --medallion-canvas: #f4f0e6;
+  --medallion-ring: var(--ramp-300);
+}
+
+/* ---------- High-contrast variants (Reading Settings → theme) ---------- */
+[data-theme="parchment"][data-contrast="high"],
+[data-contrast="high"] [data-theme="parchment"] {
+  --bg: #fbf8f1;
+  --surface: #fbf8f1;
+  --surface-raised: #ffffff;
+  --rule: #8a7860;
+  --rule-strong: #54453a;
+  --fg: #140d08;
+  --fg-muted: #3f3229;
+  --fg-subtle: #54453a;
+  --gold: #7d5f22;
+}
+[data-theme="ink"][data-contrast="high"],
+[data-contrast="high"] [data-theme="ink"] {
+  --bg: #000000;
+  --surface: #0b0b0b;
+  --surface-raised: #141414;
+  --rule: #6b6b69;
+  --rule-strong: #a3a09a;
+  --fg: #ffffff;
+  --fg-muted: #d9d6d0;
+  --fg-subtle: #c2bfb9;
+  --gold: #e0b862;
+}
+
+/* ---------- Reading tokens ----------
+ * Reading Settings (M2) drives these by setting data attributes on <html>, or on
+ * any container for a scoped preview (the /design page does this):
+ *   data-read-size="1".."7"                 body ≈16→28px at a 16px base
+ *   data-read-leading="compact|normal|relaxed"
+ *   data-read-measure="narrow|medium|wide"  ≈55 / 66 / 78 characters
+ *   data-read-face="serif|sans|legible"
+ *   data-scripture-face="classic|follow"    classic = scripture stays in the serif
+ *   data-read-align="left|justify"          justify turns on hyphenation
+ *   data-dropcaps="on|off"
+ * Everything is rem-based, so the browser/OS base font size still applies.
+ * Components read only the --read-* variables (via .prose-myrtle and the
+ * text-read-* / font-read utilities in globals.css), never the attributes.
+ */
+:root {
+  --read-size: 1.1875rem; /* step 3 */
+  --read-scale: 1; /* drop caps, medallions and other reading-surface art scale by this */
+  --read-leading: 1.65;
+  --read-leading-tight: 1.15;
+  --read-measure: 66ch;
+  --read-font: var(--font-garamond), "EB Garamond", Georgia, serif;
+  --scripture-font: var(--font-garamond), "EB Garamond", Georgia, serif;
+  --read-align: left;
+  --read-hyphens: manual;
+}
+
+/* Type scale (ratio 1.25 from the body size). Re-declared wherever the size can
+ * change, because var() inside a custom property resolves where it is declared. */
+:root,
+[data-read-size] {
+  --read-step--2: calc(var(--read-size) * 0.64);
+  --read-step--1: calc(var(--read-size) * 0.8);
+  --read-step-0: var(--read-size);
+  --read-step-1: calc(var(--read-size) * 1.25);
+  --read-step-2: calc(var(--read-size) * 1.5625);
+  --read-step-3: calc(var(--read-size) * 1.953);
+  --read-step-4: calc(var(--read-size) * 2.441);
+}
+
+[data-read-size="1"] { --read-size: 1rem; --read-scale: 0.84; }
+[data-read-size="2"] { --read-size: 1.09375rem; --read-scale: 0.92; }
+[data-read-size="3"] { --read-size: 1.1875rem; --read-scale: 1; }
+[data-read-size="4"] { --read-size: 1.3125rem; --read-scale: 1.1; }
+[data-read-size="5"] { --read-size: 1.4375rem; --read-scale: 1.21; }
+[data-read-size="6"] { --read-size: 1.59375rem; --read-scale: 1.34; }
+[data-read-size="7"] { --read-size: 1.75rem; --read-scale: 1.47; }
+
+[data-read-leading="compact"] { --read-leading: 1.45; }
+[data-read-leading="normal"] { --read-leading: 1.65; }
+[data-read-leading="relaxed"] { --read-leading: 1.85; }
+
+[data-read-measure="narrow"] { --read-measure: 55ch; }
+[data-read-measure="medium"] { --read-measure: 66ch; }
+[data-read-measure="wide"] { --read-measure: 78ch; }
+
+[data-read-face="serif"] { --read-font: var(--font-garamond), "EB Garamond", Georgia, serif; }
+[data-read-face="sans"] { --read-font: var(--font-geist), ui-sans-serif, system-ui, sans-serif; }
+[data-read-face="legible"] { --read-font: var(--font-legible), "Atkinson Hyperlegible Next", ui-sans-serif, sans-serif; }
+
+/* "follow" clears the override; consumers use var(--scripture-font, var(--read-font))
+ * so scripture picks up whatever reading face is in effect at that element. */
+[data-scripture-face="classic"] { --scripture-font: var(--font-garamond), "EB Garamond", Georgia, serif; }
+[data-scripture-face="follow"] { --scripture-font: initial; }
+
+[data-read-align="left"] { --read-align: left; --read-hyphens: manual; }
+[data-read-align="justify"] { --read-align: justify; --read-hyphens: auto; }
+/* data-dropcaps="off" is handled in globals.css: the cap is the paragraph's real
+ * first letter, so "off" returns it to normal inline text rather than hiding it. */

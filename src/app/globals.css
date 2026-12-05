@@ -1,26 +1,140 @@
 @import "tailwindcss";
+@import "../styles/tokens.css";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
+@custom-variant ink (&:where([data-theme="ink"], [data-theme="ink"] *));
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-surface-raised: var(--surface-raised);
+  --color-surface-sunken: var(--surface-sunken);
+  --color-rule: var(--rule);
+  --color-rule-strong: var(--rule-strong);
+  --color-fg: var(--fg);
+  --color-fg-muted: var(--fg-muted);
+  --color-fg-subtle: var(--fg-subtle);
+  --color-fg-inverse: var(--fg-inverse);
+  --color-fill-strong: var(--fill-strong);
+  --color-gold: var(--gold);
+
+  --font-sans: var(--font-geist), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-geist-mono), ui-monospace, monospace;
+  --font-serif: var(--font-garamond), Georgia, serif;
+  --font-fell: var(--font-im-fell), var(--font-garamond), Georgia, serif;
+  --font-fell-canon: var(--font-im-fell-canon), var(--font-im-fell), Georgia, serif;
+
+  --shadow-card: var(--shadow);
+
+  /* Reading Settings-driven utilities: font-read, font-scripture, text-read-*, leading-read */
+  --font-read: var(--read-font);
+  --font-scripture: var(--scripture-font, var(--read-font));
+  --text-read--1: var(--read-step--1);
+  --text-read-0: var(--read-step-0);
+  --text-read-1: var(--read-step-1);
+  --text-read-2: var(--read-step-2);
+  --text-read-3: var(--read-step-3);
+  --text-read-4: var(--read-step-4);
+  --leading-read: var(--read-leading);
+  --leading-read-tight: var(--read-leading-tight);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+@layer base {
+  html {
+    background: var(--bg);
+    color: var(--fg);
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+  body {
+    font-family: var(--font-sans);
+  }
+  ::selection {
+    background: var(--selection);
+  }
+  :focus-visible {
+    outline: 2px solid var(--fg);
+    outline-offset: 2px;
+    border-radius: 4px;
+  }
+  [data-theme] {
+    background: var(--bg);
+    color: var(--fg);
   }
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+/* ---------- Reading typography ---------- */
+/* Every reading surface uses these; Reading Settings changes only the variables. */
+.prose-myrtle {
+  font-family: var(--read-font);
+  font-size: var(--read-size);
+  line-height: var(--read-leading);
+  max-width: var(--read-measure);
+  text-align: var(--read-align);
+  hyphens: var(--read-hyphens);
+  -webkit-hyphens: var(--read-hyphens);
+  color: var(--fg);
+}
+.read-scripture {
+  font-family: var(--scripture-font, var(--read-font));
+}
+.prose-myrtle p + p {
+  margin-top: 0.9em;
+}
+
+/* ---------- Drop caps ----------
+ * The letter stays live text, floated to span three lines. (`initial-letter`
+ * was tried; browser support and metrics were too uneven to rely on.) Sizes
+ * are em-based, so caps scale with the Reading Settings text size. Illuminated
+ * caps carry a decorative, aria-hidden sprig positioned over the letter.
+ */
+.dropcap {
+  float: left;
+  font-family: var(--font-fell-canon);
+  font-weight: 400;
+  color: var(--fg);
+  font-size: calc(var(--read-leading, 1.65) * 2.64em); /* spans 3 lines at any line spacing */
+  line-height: 0.8;
+  margin: 0.06em 0.09em -0.05em -0.02em;
+  padding-top: 0.04em;
+}
+.dropcap[data-level="illuminated"] {
+  position: relative;
+  font-size: calc(var(--read-leading, 1.65) * 3.09em);
+  margin-right: 0.14em;
+  margin-left: 0.08em;
+}
+/* Drop caps off: the letter becomes ordinary text again; the sprig goes away. */
+[data-dropcaps="off"] .dropcap {
+  float: none;
+  font: inherit;
+  margin: 0;
+  padding: 0;
+}
+[data-dropcaps="off"] .dropcap-sprig {
+  display: none;
+}
+.dropcap-sprig {
+  position: absolute;
+  pointer-events: none;
+  left: -0.22em;
+  top: -0.12em;
+  width: 0.9em;
+  height: 1.05em;
+  overflow: visible;
+}
+
+/* ---------- Locked → unlocked color reveal ---------- */
+.reveal {
+  transition:
+    filter 900ms ease,
+    opacity 900ms ease;
+}
+.reveal[data-locked="true"] {
+  filter: var(--locked-filter);
+  opacity: var(--locked-opacity);
+}
+@media (prefers-reduced-motion: reduce) {
+  .reveal {
+    transition: none;
+  }
 }

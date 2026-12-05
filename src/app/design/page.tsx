@@ -1,0 +1,363 @@
+import type { Metadata } from "next";
+import { notFound } from "next/navigation";
+import type { ReactNode } from "react";
+import {
+  Lockup,
+  MyrtleMark,
+  MyrtleMarkSmall,
+  Wordmark,
+} from "@/components/myrtle/brand";
+import { CertaintyBadge } from "@/components/myrtle/certainty-badge";
+import { CollectionShelf } from "@/components/myrtle/collection-shelf";
+import { DropCapParagraph } from "@/components/myrtle/drop-cap";
+import { EntityChip } from "@/components/myrtle/entity-chip";
+import { IdeaCard } from "@/components/myrtle/idea-card";
+import { Portrait } from "@/components/myrtle/portrait";
+import { QuizChoice } from "@/components/myrtle/quiz-choice";
+import { QuoteBlock } from "@/components/myrtle/quote-block";
+import { SourcesList } from "@/components/myrtle/sources-list";
+import { ThemeToggle } from "@/components/myrtle/theme-toggle";
+import { allPortraits } from "@/lib/art";
+import { CERTAINTY_LEVELS } from "@/lib/content/schema";
+import { ENTITIES, IDEA, SHELF, SOURCES } from "./fixtures";
+import { MockMap } from "./mock-map";
+import { ReadingPreview } from "./reading-preview";
+import { Swatches } from "./swatches";
+import { UnlockDemo } from "./unlock-demo";
+
+export const metadata: Metadata = {
+  title: "Design system",
+  robots: { index: false },
+};
+
+const THEMES = ["parchment", "ink"] as const;
+type Theme = (typeof THEMES)[number];
+
+/** Renders its children once per theme, side by side. */
+function Both({
+  children,
+  className,
+}: {
+  children: ReactNode | ((theme: Theme) => ReactNode);
+  className?: string;
+}) {
+  return (
+    <div className="grid gap-px overflow-hidden rounded-2xl border border-rule bg-rule xl:grid-cols-2">
+      {THEMES.map((t) => (
+        <div
+          key={t}
+          data-theme={t}
+          className={`min-w-0 p-6 sm:p-8 ${className ?? ""}`}
+        >
+          <p className="mb-5 font-sans text-[0.6875rem] font-semibold tracking-[0.16em] text-fg-muted uppercase">
+            {t === "parchment" ? "Parchment" : "Ink"}
+          </p>
+          {typeof children === "function" ? children(t) : children}
+        </div>
+      ))}
+    </div>
+  );
+}
+
+function Section({
+  id,
+  title,
+  note,
+  children,
+}: {
+  id: string;
+  title: string;
+  note?: string;
+  children: ReactNode;
+}) {
+  return (
+    <section id={id} aria-labelledby={`${id}-h`} className="scroll-mt-6">
+      <h2 id={`${id}-h`} className="font-serif text-2xl font-medium">
+        {title}
+      </h2>
+      {note && (
+        <p className="mt-1 mb-4 max-w-3xl font-sans text-sm text-fg-muted">
+          {note}
+        </p>
+      )}
+      <div className={note ? "" : "mt-4"}>{children}</div>
+    </section>
+  );
+}
+
+const TYPE_SCALE: Array<[string, string, string]> = [
+  ["text-read-4", "font-read", "Display · step 4"],
+  ["text-read-3", "font-read", "Title · step 3"],
+  ["text-read-2", "font-read", "Heading · step 2"],
+  ["text-read-1", "font-read", "Subhead · step 1"],
+  ["text-read-0", "font-read", "Body · step 0 — the reading size"],
+  ["text-read--1", "font-sans", "UI small · step −1"],
+];
+
+const SECTIONS = [
+  ["brand", "Brand"],
+  ["palette", "Palettes"],
+  ["type", "Type & reading tokens"],
+  ["dropcaps", "Drop caps"],
+  ["portraits", "Portraits"],
+  ["chips", "Entity chips & certainty"],
+  ["idea", "Idea card"],
+  ["quiz", "Quiz states"],
+  ["map", "Map pins"],
+  ["journey", "Journey & collection"],
+] as const;
+
+export default function DesignPage() {
+  if (process.env.NODE_ENV === "production") notFound();
+  const portraits = allPortraits();
+  return (
+    <main className="mx-auto max-w-[96rem] px-5 py-10 sm:px-8">
+      <header className="mb-10 flex flex-wrap items-center justify-between gap-6 border-b border-rule pb-8">
+        <div>
+          <Lockup markSize={56} />
+          <h1 className="mt-6 font-serif text-4xl font-medium">
+            Design system
+          </h1>
+          <p className="mt-2 max-w-2xl font-sans text-sm text-fg-muted">
+            Development only — this route 404s in production. Every specimen
+            renders in both themes from the same tokens. The interface is
+            monochrome; color comes only from the illustrations.
+          </p>
+        </div>
+        <ThemeToggle />
+      </header>
+
+      <nav
+        aria-label="Sections"
+        className="mb-12 flex flex-wrap gap-x-4 gap-y-2 font-sans text-sm"
+      >
+        {SECTIONS.map(([id, label]) => (
+          <a
+            key={id}
+            href={`#${id}`}
+            className="text-fg-muted underline-offset-4 hover:text-fg hover:underline"
+          >
+            {label}
+          </a>
+        ))}
+      </nav>
+
+      <div className="space-y-16">
+        <Section
+          id="brand"
+          title="Brand"
+          note="Live-text drafts from docs/brand. Full mark at 96px and up; simplified mark below that."
+        >
+          <Both>
+            <div className="flex flex-wrap items-end gap-8">
+              <MyrtleMark size={160} />
+              <MyrtleMark size={96} />
+              <MyrtleMarkSmall size={64} />
+              <MyrtleMarkSmall size={32} />
+              <MyrtleMarkSmall size={16} />
+            </div>
+            <div className="mt-8 flex flex-wrap items-center gap-10">
+              <Lockup markSize={56} />
+              <Wordmark className="text-2xl" />
+            </div>
+          </Both>
+        </Section>
+
+        <Section
+          id="palette"
+          title="Palettes"
+          note="Ramp, semantic roles, and live WCAG contrast. fg-subtle and gold are for large text and icons only (3:1)."
+        >
+          <Both>
+            <Swatches />
+          </Both>
+        </Section>
+
+        <Section
+          id="type"
+          title="Type & reading tokens"
+          note="Reading surfaces read only the --read-* variables. These controls set the same data attributes the M2 Reading Settings panel will set on <html>."
+        >
+          <Both>
+            {(theme) => (
+              <ReadingPreview theme={theme}>
+                <div className="space-y-2">
+                  {TYPE_SCALE.map(([size, face, label]) => (
+                    <p
+                      key={size}
+                      className={`${size} ${face} leading-read-tight`}
+                    >
+                      {label}
+                    </p>
+                  ))}
+                </div>
+                <div className="prose-myrtle mt-8">
+                  <DropCapParagraph>
+                    In the days when the judges ruled, a famine came on the
+                    land, and a family from Bethlehem crossed the Jordan to wait
+                    it out in Moab. Ten years later only the women were left,
+                    and Naomi set out for home with nothing but a
+                    daughter-in-law who would not let her go alone.
+                  </DropCapParagraph>
+                  <p>
+                    This paragraph shows the measure, leading, alignment and
+                    hyphenation at the chosen settings. Turn on justification to
+                    see hyphenation take over the ragged edge, and try the
+                    largest size to check that nothing overflows its column.
+                  </p>
+                </div>
+                <QuoteBlock
+                  className="mt-6 max-w-[var(--read-measure)]"
+                  quote={IDEA.quotes[0].quote}
+                  alternate={IDEA.quotes[0].alternate}
+                />
+              </ReadingPreview>
+            )}
+          </Both>
+        </Section>
+
+        <Section
+          id="dropcaps"
+          title="Drop caps"
+          note="Plain (IM Fell French Canon) for content openers; illuminated, with the myrtle sprig and gilded flower, for chapter-level openers only."
+        >
+          <Both>
+            <div className="grid gap-10 lg:grid-cols-2">
+              <div className="prose-myrtle">
+                <p className="mb-2 font-sans text-xs font-semibold tracking-widest text-fg-muted uppercase">
+                  Plain
+                </p>
+                <DropCapParagraph>
+                  Abram was seventy-five years old when the call came to leave
+                  his country, his relatives and his father’s house, for a land
+                  he had never seen. He went, and the whole story of Israel
+                  begins with that departure.
+                </DropCapParagraph>
+              </div>
+              <div className="prose-myrtle">
+                <p className="mb-2 font-sans text-xs font-semibold tracking-widest text-fg-muted uppercase">
+                  Illuminated
+                </p>
+                <DropCapParagraph level="illuminated">
+                  Many readers come to the Bible expecting a rulebook and find a
+                  family story instead: sixty-six books, written across more
+                  than a thousand years, that keep returning to one promise and
+                  the people who carried it.
+                </DropCapParagraph>
+              </div>
+            </div>
+          </Both>
+        </Section>
+
+        <Section
+          id="portraits"
+          title="Portraits"
+          note="Approved reference art, circle-cropped by scripts/assets/crop-portraits.ts. Medallion (full painting) at 72px and up; face-centred bust below."
+        >
+          <Both>
+            <div className="flex flex-wrap gap-6">
+              {portraits.map((p) => (
+                <figure key={p.id} className="flex flex-col items-center gap-2">
+                  <Portrait
+                    id={p.id}
+                    size={112}
+                    alt={`Illustration: ${p.id}`}
+                  />
+                  <figcaption className="font-sans text-xs text-fg-muted capitalize">
+                    {p.id}
+                  </figcaption>
+                </figure>
+              ))}
+            </div>
+            <div className="mt-8 flex flex-wrap items-end gap-4">
+              {portraits.map((p) => (
+                <span key={p.id} className="flex items-end gap-2">
+                  <Portrait id={p.id} size={48} accentRing />
+                  <Portrait id={p.id} size={32} />
+                  <Portrait id={p.id} size={20} ring={false} />
+                </span>
+              ))}
+            </div>
+          </Both>
+        </Section>
+
+        <Section
+          id="chips"
+          title="Entity chips & certainty"
+          note="Hover or focus a chip for its preview. Certainty is shown by icon and border style, never by color."
+        >
+          <Both>
+            <div className="flex flex-wrap gap-2">
+              {ENTITIES.map((e) => (
+                <EntityChip key={e.id} entity={e} />
+              ))}
+            </div>
+            <div className="mt-8 flex flex-wrap gap-2">
+              {CERTAINTY_LEVELS.map((l) => (
+                <CertaintyBadge key={l} level={l} />
+              ))}
+            </div>
+            <div className="mt-3 flex flex-wrap gap-2">
+              {CERTAINTY_LEVELS.map((l) => (
+                <CertaintyBadge key={l} level={l} compact />
+              ))}
+            </div>
+            <div className="mt-8">
+              <SourcesList sources={SOURCES} />
+            </div>
+          </Both>
+        </Section>
+
+        <Section
+          id="idea"
+          title="Idea card"
+          note="Three depth layers; the opener takes a plain drop cap; 'How do we know?' opens the sources. Fixture content, not yet validated."
+        >
+          <Both>
+            <IdeaCard idea={IDEA} />
+          </Both>
+        </Section>
+
+        <Section
+          id="quiz"
+          title="Quiz states"
+          note="No green or red: fill, weight, icon and strike-through carry right and wrong."
+        >
+          <Both>
+            <p className="mb-3 font-serif text-lg">Where was Ruth from?</p>
+            <div className="max-w-md space-y-2">
+              <QuizChoice letter="A" label="Bethlehem" state="idle" />
+              <QuizChoice letter="B" label="Moab" state="selected" />
+              <QuizChoice letter="C" label="Egypt" state="incorrect" />
+              <QuizChoice letter="D" label="Moab" state="revealed" />
+              <QuizChoice letter="E" label="Moab" state="correct" />
+            </div>
+          </Both>
+        </Section>
+
+        <Section
+          id="map"
+          title="Map pins"
+          note="Mock basemap from the --map-* tokens. The real Atlas (MapLibre) arrives in M3."
+        >
+          <Both>
+            <MockMap />
+          </Both>
+        </Section>
+
+        <Section
+          id="journey"
+          title="Journey & collection"
+          note="Locked stations are sepia on Parchment and grey on Ink; unlocking reveals color (instant with reduced motion)."
+        >
+          <Both>
+            <UnlockDemo />
+            <div className="mt-8">
+              <CollectionShelf items={SHELF} />
+            </div>
+          </Both>
+        </Section>
+      </div>
+    </main>
+  );
+}
