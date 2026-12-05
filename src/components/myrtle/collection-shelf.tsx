@@ -23,11 +23,11 @@ export function CollectionShelf({
   return (
     <section
       aria-label={title}
-      className="rounded-xl border border-rule bg-surface p-5"
+      className="rounded-xl border border-rule bg-surface-raised p-5"
     >
-      <header className="mb-4 flex items-baseline justify-between font-sans">
+      <header className="mb-4 flex items-baseline justify-between font-ui">
         <h3 className="text-sm font-semibold">{title}</h3>
-        <span className="text-xs text-fg-muted">
+        <span className="text-xs text-ink-muted">
           {got} of {items.length} collected
         </span>
       </header>
@@ -49,7 +49,7 @@ export function CollectionShelf({
               <PortraitPlaceholder size={64} label={it.name} />
             )}
             <span
-              className={`mt-2 font-sans text-xs leading-tight ${it.collected ? "font-medium" : "text-fg-muted"}`}
+              className={`mt-2 font-ui text-xs leading-tight ${it.collected ? "font-medium" : "text-ink-muted"}`}
             >
               {it.name}
               <span className="sr-only">

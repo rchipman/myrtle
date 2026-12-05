@@ -33,7 +33,7 @@ export function CertaintyBadge({
     <span
       title={meta.description}
       className={cn(
-        "inline-flex items-center gap-1 rounded-full border-fg-muted bg-surface align-middle font-sans font-medium whitespace-nowrap text-fg",
+        "inline-flex items-center gap-1 rounded-full border-ink-muted bg-surface-raised align-middle font-ui font-medium whitespace-nowrap text-ink",
         level === "scripture" ? "border-[3px]" : "border",
         compact ? "px-1.5 py-px text-[0.6875rem]" : "px-2 py-0.5 text-xs",
         className,

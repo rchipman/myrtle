@@ -1,7 +1,7 @@
 "use client";
 
 import Image from "next/image";
-import { useEffect, useState, type ReactNode } from "react";
+import { useEffect, useState } from "react";
 import { cn } from "@/lib/cn";
 
 export type OpeningSlide = {
@@ -16,9 +16,8 @@ export type OpeningSlide = {
 const HOLD_MS = 9000;
 
 /**
- * The opening screen: 2–3 painted scenes that crossfade with a slow Ken Burns
- * pan/zoom, with `children` (wordmark and the first choice) over the scenes'
- * shared calm area.
+ * The opening screen's painted scenes: 2–3 that crossfade with a slow Ken Burns
+ * pan/zoom, brushed edges fading into the page.
  *
  * - Only the first scene is preloaded; the rest mount after it has loaded, so
  *   they never compete with first paint.
@@ -28,13 +27,11 @@ const HOLD_MS = 9000;
  */
 export function OpeningScenes({
   slides,
-  calm,
-  children,
+  sizes = "(min-width: 64rem) 40rem, 100vw",
   className,
 }: {
   slides: OpeningSlide[];
-  calm: "top-left" | "top-right";
-  children: ReactNode;
+  sizes?: string;
   className?: string;
 }) {
   const [active, setActive] = useState(0);
@@ -95,7 +92,7 @@ export function OpeningScenes({
               aria-hidden={state !== "active"}
               width={s.width}
               height={s.height}
-              sizes="(min-width: 72rem) 68rem, 100vw"
+              sizes={sizes}
               preload={i === 0}
               onLoad={i === 0 ? () => setFirstLoaded(true) : undefined}
               onTransitionEnd={
@@ -109,30 +106,18 @@ export function OpeningScenes({
         })}
       </div>
 
-      <div className="mt-1 flex items-center justify-center gap-3 font-sans text-xs text-fg-muted">
+      <div className="mt-1 flex items-center justify-center gap-3 font-ui text-xs text-ink-muted">
         <span>Illustration · {current.title}</span>
         {!reduced && slides.length > 1 && (
           <button
             type="button"
             onClick={() => setPaused((p) => !p)}
             aria-pressed={paused}
-            className="rounded-full border border-rule px-2.5 py-0.5 hover:border-rule-strong hover:text-fg"
+            className="rounded-full border border-rule px-2.5 py-0.5 hover:border-rule-strong hover:text-ink"
           >
             {paused ? "Play scenes" : "Pause scenes"}
           </button>
         )}
-      </div>
-      <div
-        className={cn(
-          "relative mt-5 lg:absolute lg:mt-0 lg:w-[20rem] lg:max-w-[36%]",
-          calm === "top-left"
-            ? "lg:top-[10%] lg:left-[7%]"
-            : "lg:top-[10%] lg:right-[7%]",
-        )}
-      >
-        <div className="rounded-[1.25rem] lg:bg-bg/88 lg:p-5 lg:shadow-card lg:backdrop-blur-sm">
-          {children}
-        </div>
       </div>
     </div>
   );

@@ -12,7 +12,7 @@ import { CollectionShelf } from "@/components/myrtle/collection-shelf";
 import { DropCapParagraph } from "@/components/myrtle/drop-cap";
 import { EntityChip } from "@/components/myrtle/entity-chip";
 import { IdeaCard } from "@/components/myrtle/idea-card";
-import { OpeningScenes } from "@/components/myrtle/opening-scenes";
+import { Hero } from "@/components/home/hero";
 import { Portrait } from "@/components/myrtle/portrait";
 import { SceneVignette } from "@/components/myrtle/scene";
 import { QuizChoice } from "@/components/myrtle/quiz-choice";
@@ -20,7 +20,7 @@ import { QuoteBlock } from "@/components/myrtle/quote-block";
 import { SourcesList } from "@/components/myrtle/sources-list";
 import { ThemeToggle } from "@/components/myrtle/theme-toggle";
 import { allPortraits } from "@/lib/art";
-import { allScenes, openingScenes, SCENE_SIZE, sceneSrc } from "@/lib/scenes";
+import { allScenes } from "@/lib/scenes";
 import { ERAS } from "@/lib/story";
 import { CERTAINTY_LEVELS } from "@/lib/content/schema";
 import { ENTITIES, IDEA, SHELF, SOURCES } from "./fixtures";
@@ -53,7 +53,7 @@ function Both({
           data-theme={t}
           className={`min-w-0 p-6 sm:p-8 ${className ?? ""}`}
         >
-          <p className="mb-5 font-sans text-[0.6875rem] font-semibold tracking-[0.16em] text-fg-muted uppercase">
+          <p className="mb-5 font-ui text-[0.6875rem] font-semibold tracking-[0.16em] text-ink-muted uppercase">
             {t === "parchment" ? "Parchment" : "Ink"}
           </p>
           {typeof children === "function" ? children(t) : children}
@@ -76,11 +76,11 @@ function Section({
 }) {
   return (
     <section id={id} aria-labelledby={`${id}-h`} className="scroll-mt-6">
-      <h2 id={`${id}-h`} className="font-serif text-2xl font-medium">
+      <h2 id={`${id}-h`} className="font-reading text-2xl font-medium">
         {title}
       </h2>
       {note && (
-        <p className="mt-1 mb-4 max-w-3xl font-sans text-sm text-fg-muted">
+        <p className="mt-1 mb-4 max-w-3xl font-ui text-sm text-ink-muted">
           {note}
         </p>
       )}
@@ -95,7 +95,7 @@ const TYPE_SCALE: Array<[string, string, string]> = [
   ["text-read-2", "font-read", "Heading · step 2"],
   ["text-read-1", "font-read", "Subhead · step 1"],
   ["text-read-0", "font-read", "Body · step 0 — the reading size"],
-  ["text-read--1", "font-sans", "UI small · step −1"],
+  ["text-read--1", "font-ui", "UI small · step −1"],
 ];
 
 const SECTIONS = [
@@ -122,10 +122,10 @@ export default function DesignPage() {
       <header className="mb-10 flex flex-wrap items-center justify-between gap-6 border-b border-rule pb-8">
         <div>
           <Lockup markSize={56} />
-          <h1 className="mt-6 font-serif text-4xl font-medium">
+          <h1 className="mt-6 font-reading text-4xl font-medium">
             Design system
           </h1>
-          <p className="mt-2 max-w-2xl font-sans text-sm text-fg-muted">
+          <p className="mt-2 max-w-2xl font-ui text-sm text-ink-muted">
             Development only — this route 404s in production. Every specimen
             renders in both themes from the same tokens. The interface is
             monochrome; color comes only from the illustrations.
@@ -136,13 +136,13 @@ export default function DesignPage() {
 
       <nav
         aria-label="Sections"
-        className="mb-12 flex flex-wrap gap-x-4 gap-y-2 font-sans text-sm"
+        className="mb-12 flex flex-wrap gap-x-4 gap-y-2 font-ui text-sm"
       >
         {SECTIONS.map(([id, label]) => (
           <a
             key={id}
             href={`#${id}`}
-            className="text-fg-muted underline-offset-4 hover:text-fg hover:underline"
+            className="text-ink-muted underline-offset-4 hover:text-ink hover:underline"
           >
             {label}
           </a>
@@ -173,7 +173,7 @@ export default function DesignPage() {
         <Section
           id="palette"
           title="Palettes"
-          note="Ramp, semantic roles, and live WCAG contrast. fg-subtle and gold are for large text and icons only (3:1)."
+          note="The design system’s colour roles (generated from tokens.json) and live WCAG contrast. ink-faint and gilt are decorative only."
         >
           <Both>
             <Swatches />
@@ -231,7 +231,7 @@ export default function DesignPage() {
           <Both>
             <div className="grid gap-10 lg:grid-cols-2">
               <div className="prose-myrtle">
-                <p className="mb-2 font-sans text-xs font-semibold tracking-widest text-fg-muted uppercase">
+                <p className="mb-2 font-ui text-xs font-semibold tracking-widest text-ink-muted uppercase">
                   Plain
                 </p>
                 <DropCapParagraph>
@@ -242,7 +242,7 @@ export default function DesignPage() {
                 </DropCapParagraph>
               </div>
               <div className="prose-myrtle">
-                <p className="mb-2 font-sans text-xs font-semibold tracking-widest text-fg-muted uppercase">
+                <p className="mb-2 font-ui text-xs font-semibold tracking-widest text-ink-muted uppercase">
                   Illuminated
                 </p>
                 <DropCapParagraph level="illuminated">
@@ -270,7 +270,7 @@ export default function DesignPage() {
                     size={112}
                     alt={`Illustration: ${p.id}`}
                   />
-                  <figcaption className="font-sans text-xs text-fg-muted capitalize">
+                  <figcaption className="font-ui text-xs text-ink-muted capitalize">
                     {p.id}
                   </figcaption>
                 </figure>
@@ -291,45 +291,16 @@ export default function DesignPage() {
         <Section
           id="scenes"
           title="Hero scenes"
-          note="16:9 paintings, one or more per era. scripts/assets/process-scenes.ts turns the cream canvas into transparency, so the brushed edges fade into either theme. Opening screen: 2–3 scenes that share a calm area crossfade with a slow Ken Burns; reduced motion shows one still."
+          note="16:9 paintings, one or more per era. scripts/assets/process-scenes.ts turns the cream canvas into transparency, so the brushed edges fade into either theme. Opening screen: the promise and first choice beside 2–3 scenes that crossfade with a slow Ken Burns; reduced motion shows one still."
         >
-          <h3 className="mb-3 font-sans text-sm font-semibold">
-            Opening screen
-          </h3>
-          <OpeningScenes
-            calm={
-              openingScenes()[0]?.calm === "top-right"
-                ? "top-right"
-                : "top-left"
-            }
-            slides={openingScenes().map((s) => ({
-              id: s.id,
-              src: sceneSrc(s.id),
-              alt: s.alt,
-              title: s.title,
-              ...SCENE_SIZE,
-            }))}
-            className="max-w-6xl"
-          >
-            <Wordmark tagline={false} className="text-2xl" />
-            <p className="mt-3 font-serif text-xl leading-snug font-medium text-balance">
-              The whole story, told clearly, with the evidence shown.
-            </p>
-            <div className="mt-4 flex flex-wrap gap-2.5 font-sans text-sm">
-              <span className="rounded-full bg-fill-strong px-4 py-2 font-medium text-fg-inverse">
-                Guide me
-              </span>
-              <span className="rounded-full border border-fg bg-bg px-4 py-2 font-medium">
-                Let me explore
-              </span>
-            </div>
-          </OpeningScenes>
+          <h3 className="mb-3 font-ui text-sm font-semibold">Opening screen</h3>
+          <Hero as="h2" />
 
-          <h3 className="mt-12 mb-3 font-sans text-sm font-semibold">
+          <h3 className="mt-12 mb-3 font-ui text-sm font-semibold">
             Era header (band crop around each scene&rsquo;s focus)
           </h3>
           <Both>
-            <p className="font-sans text-[0.6875rem] font-semibold tracking-[0.16em] text-fg-muted uppercase">
+            <p className="font-ui text-[0.6875rem] font-semibold tracking-[0.16em] text-ink-muted uppercase">
               Era · Exodus
             </p>
             <SceneVignette
@@ -338,12 +309,12 @@ export default function DesignPage() {
               sizes="(min-width: 80rem) 44rem, 100vw"
               className="mt-2"
             />
-            <h4 className="mt-3 font-serif text-3xl font-medium">
+            <h4 className="mt-3 font-reading text-3xl font-medium">
               Out of Egypt
             </h4>
           </Both>
 
-          <h3 className="mt-12 mb-3 font-sans text-sm font-semibold">
+          <h3 className="mt-12 mb-3 font-ui text-sm font-semibold">
             All scenes ({scenes.length})
           </h3>
           <Both>
@@ -355,9 +326,9 @@ export default function DesignPage() {
                     sizes="(min-width: 80rem) 22rem, (min-width: 40rem) 50vw, 100vw"
                     caption={false}
                   />
-                  <p className="mt-1 font-sans text-xs">
+                  <p className="mt-1 font-ui text-xs">
                     <span className="font-semibold">{s.title}</span>{" "}
-                    <span className="text-fg-muted">
+                    <span className="text-ink-muted">
                       · {eraLabel(s.era)} · {s.refs.join("; ")} · calm: {s.calm}
                     </span>
                   </p>
@@ -410,7 +381,7 @@ export default function DesignPage() {
           note="No green or red: fill, weight, icon and strike-through carry right and wrong."
         >
           <Both>
-            <p className="mb-3 font-serif text-lg">Where was Ruth from?</p>
+            <p className="mb-3 font-reading text-lg">Where was Ruth from?</p>
             <div className="max-w-md space-y-2">
               <QuizChoice letter="A" label="Bethlehem" state="idle" />
               <QuizChoice letter="B" label="Moab" state="selected" />

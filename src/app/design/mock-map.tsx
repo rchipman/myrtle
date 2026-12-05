@@ -75,13 +75,13 @@ export function MockMap() {
           <path
             d="M44 92 C58 80 76 74 88 58 C92 52 94 42 98 32"
             fill="none"
-            stroke="var(--fg-muted)"
+            stroke="var(--ink-muted)"
             strokeWidth={0.6}
             strokeDasharray="2 1.5"
           />
         </svg>
         <span
-          className="absolute top-[45%] left-[8%] font-serif text-sm tracking-[0.3em] uppercase italic"
+          className="absolute top-[45%] left-[8%] font-reading text-sm tracking-[0.3em] uppercase italic"
           style={{ color: "var(--map-label)" }}
         >
           Great Sea
@@ -101,7 +101,7 @@ export function MockMap() {
           </span>
         ))}
       </div>
-      <figcaption className="mt-2 font-sans text-xs text-fg-muted">
+      <figcaption className="mt-2 font-ui text-xs text-ink-muted">
         Ring style shows location certainty: solid = certain, dashed = likely,
         dotted = uncertain. Dashed route = traditional path.
       </figcaption>

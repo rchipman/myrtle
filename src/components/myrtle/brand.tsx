@@ -28,7 +28,7 @@ const STAMENS = [22, 67, 112, 157, 202, 247, 292, 337];
 function Flower({ detail = true }: { detail?: boolean }) {
   return (
     <g>
-      <g fill="var(--gold)" stroke="var(--fg)" strokeWidth={2}>
+      <g fill="var(--gilt)" stroke="var(--ink)" strokeWidth={2}>
         {PETALS.map((r) => (
           <ellipse
             key={r}
@@ -42,7 +42,7 @@ function Flower({ detail = true }: { detail?: boolean }) {
       </g>
       {detail && (
         <>
-          <g stroke="var(--fg)" strokeWidth={1.2}>
+          <g stroke="var(--ink)" strokeWidth={1.2}>
             {STAMENS.map((r) => (
               <line
                 key={r}
@@ -54,7 +54,7 @@ function Flower({ detail = true }: { detail?: boolean }) {
               />
             ))}
           </g>
-          <g fill="var(--fg)">
+          <g fill="var(--ink)">
             {STAMENS.map((r) => (
               <circle
                 key={r}
@@ -82,20 +82,20 @@ export function SprigPaths() {
       <path
         d="M60 350 C100 280 130 200 190 70"
         fill="none"
-        stroke="var(--bg)"
+        stroke="var(--page)"
         strokeWidth={10}
         strokeLinecap="round"
       />
       <path
         d="M60 350 C100 280 130 200 190 70"
         fill="none"
-        stroke="var(--fg)"
+        stroke="var(--ink)"
         strokeWidth={3.5}
         strokeLinecap="round"
       />
       <g
-        fill="var(--fg)"
-        stroke="var(--bg)"
+        fill="var(--ink)"
+        stroke="var(--page)"
         strokeWidth={3.5}
         style={{ paintOrder: "stroke" }}
       >
@@ -112,7 +112,7 @@ export function SprigPaths() {
       <path
         d="M95 285 Q108 293 115 300 M97 288 Q102 300 104 309"
         fill="none"
-        stroke="var(--fg)"
+        stroke="var(--ink)"
         strokeWidth={1.6}
       />
       <g transform="translate(194 62)">
@@ -144,7 +144,7 @@ export function MyrtleMark({
         y={282}
         textAnchor="middle"
         fontSize={250}
-        fill="var(--fg)"
+        fill="var(--ink)"
         style={{ fontFamily: "var(--font-im-fell), serif" }}
       >
         M
@@ -174,13 +174,13 @@ export function MyrtleMarkSmall({
         y={330}
         textAnchor="middle"
         fontSize={380}
-        fill="var(--fg)"
+        fill="var(--ink)"
         style={{ fontFamily: "var(--font-im-fell), serif" }}
       >
         M
       </text>
       <g transform="translate(318 78) scale(1.45)">
-        <g fill="var(--gold)" stroke="var(--fg)" strokeWidth={2}>
+        <g fill="var(--gilt)" stroke="var(--ink)" strokeWidth={2}>
           {PETALS.map((r) => (
             <ellipse
               key={r}
@@ -192,7 +192,7 @@ export function MyrtleMarkSmall({
             />
           ))}
         </g>
-        <circle cx={0} cy={0} r={4} fill="var(--fg)" />
+        <circle cx={0} cy={0} r={4} fill="var(--ink)" />
       </g>
     </svg>
   );
@@ -210,13 +210,13 @@ export function Wordmark({
 }) {
   return (
     <span className={cn("inline-flex flex-col leading-none", className)}>
-      <span className="font-fell text-[1.9em] italic tracking-[0.005em]">
+      <span className="font-display text-[1.9em] italic tracking-[0.005em]">
         Myrtle
       </span>
       {tagline && (
         <span
           className={cn(
-            "font-fell mt-[0.35em] text-[0.62em] tracking-[0.22em] text-fg-muted uppercase",
+            "font-display mt-[0.35em] text-[0.62em] tracking-[0.22em] text-ink-muted uppercase",
             taglineClassName,
           )}
         >

@@ -61,8 +61,8 @@ export default function Page() {
   return (
     <article className="max-w-3xl space-y-14 py-6">
       <header>
-        <h1 className="font-serif text-4xl font-medium">About our sources</h1>
-        <p className="mt-4 font-serif text-xl text-fg-muted">
+        <h1 className="font-reading text-4xl font-medium">About our sources</h1>
+        <p className="mt-4 font-reading text-xl text-ink-muted">
           You should always be able to tell what the Bible says, what historians
           broadly agree on, what is still debated, what comes from later
           tradition, and what is a reconstruction, and you should be able to
@@ -71,10 +71,10 @@ export default function Page() {
       </header>
 
       <section aria-labelledby="levels">
-        <h2 id="levels" className="font-serif text-2xl font-medium">
+        <h2 id="levels" className="font-reading text-2xl font-medium">
           Five labels
         </h2>
-        <p className="mt-3 max-w-prose font-sans text-fg-muted">
+        <p className="mt-3 max-w-prose font-ui text-ink-muted">
           Every factual statement that isn&rsquo;t a quotation carries one of
           these badges. Each has its own icon and border, so you can tell them
           apart without color.
@@ -88,20 +88,20 @@ export default function Page() {
               <dt>
                 <CertaintyBadge level={level} />
               </dt>
-              <dd className="space-y-2 font-sans text-sm leading-relaxed">
+              <dd className="space-y-2 font-ui text-sm leading-relaxed">
                 <p>{CERTAINTY[level].description}</p>
-                <p className="font-serif text-base text-fg-muted italic">
+                <p className="font-reading text-base text-ink-muted italic">
                   &ldquo;{EXAMPLES[level]}&rdquo;
                 </p>
-                <p className="text-fg-muted">
-                  <span className="font-medium text-fg">We require:</span>{" "}
+                <p className="text-ink-muted">
+                  <span className="font-medium text-ink">We require:</span>{" "}
                   {REQUIRES[level]}.
                 </p>
               </dd>
             </div>
           ))}
         </dl>
-        <p className="mt-4 max-w-prose font-sans text-sm text-fg-muted">
+        <p className="mt-4 max-w-prose font-ui text-sm text-ink-muted">
           &ldquo;Scripture says&rdquo; describes the text. It is not a verdict
           on history, in either direction. On maps the same idea shows in the
           lines: solid for well established, dashed for probable or debated,
@@ -110,14 +110,14 @@ export default function Page() {
       </section>
 
       <section aria-labelledby="how" className="space-y-4">
-        <h2 id="how" className="font-serif text-2xl font-medium">
+        <h2 id="how" className="font-reading text-2xl font-medium">
           &ldquo;How do we know?&rdquo;
         </h2>
-        <p className="max-w-prose font-sans text-fg-muted">
+        <p className="max-w-prose font-ui text-ink-muted">
           Each card has an expander that lists the claims behind it and where
           they come from. Here is what one looks like:
         </p>
-        <div className="space-y-4 rounded-md border border-rule bg-surface p-5">
+        <div className="space-y-4 rounded-md border border-rule bg-surface-raised p-5">
           <ClaimLine claim={EXAMPLE_CLAIM} />
           <SourcesList sources={exampleSources} heading="Sources" />
         </div>
@@ -125,9 +125,9 @@ export default function Page() {
 
       <section
         aria-labelledby="what"
-        className="max-w-prose space-y-3 font-sans leading-relaxed"
+        className="max-w-prose space-y-3 font-ui leading-relaxed"
       >
-        <h2 id="what" className="font-serif text-2xl font-medium">
+        <h2 id="what" className="font-reading text-2xl font-medium">
           What we cite
         </h2>
         <p>
@@ -147,10 +147,10 @@ export default function Page() {
       </section>
 
       <section aria-labelledby="bible" className="space-y-4">
-        <h2 id="bible" className="font-serif text-2xl font-medium">
+        <h2 id="bible" className="font-reading text-2xl font-medium">
           The Bible text
         </h2>
-        <p className="max-w-prose font-sans leading-relaxed">
+        <p className="max-w-prose font-ui leading-relaxed">
           Quotations come from two translations that anyone may use freely: the
           Berean Standard Bible (the default) and the King James Version. Every
           quotation is checked word for word against the published text before
@@ -161,9 +161,9 @@ export default function Page() {
 
       <section
         aria-labelledby="wrong"
-        className="max-w-prose font-sans leading-relaxed"
+        className="max-w-prose font-ui leading-relaxed"
       >
-        <h2 id="wrong" className="font-serif text-2xl font-medium">
+        <h2 id="wrong" className="font-reading text-2xl font-medium">
           Spotted a mistake?
         </h2>
         <p className="mt-3">

@@ -32,7 +32,7 @@ export function ThemeToggle({ className }: { className?: string }) {
       role="radiogroup"
       aria-label="Theme"
       className={cn(
-        "inline-flex rounded-full border border-rule p-0.5",
+        "inline-flex rounded-pill border border-rule bg-surface-raised p-0.5",
         className,
       )}
     >
@@ -45,10 +45,10 @@ export function ThemeToggle({ className }: { className?: string }) {
           title={label}
           onClick={() => applyPreference(value)}
           className={cn(
-            "inline-flex size-8 items-center justify-center rounded-full transition-colors",
+            "inline-flex size-8 items-center justify-center rounded-pill transition-colors",
             pref === value
-              ? "bg-fill-strong text-fg-inverse"
-              : "text-fg-muted hover:text-fg",
+              ? "bg-surface-sunken text-ink"
+              : "text-ink-muted hover:text-ink",
           )}
         >
           <Icon aria-hidden className="size-4" />

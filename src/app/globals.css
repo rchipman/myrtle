@@ -1,30 +1,17 @@
 @import "tailwindcss";
+/* Colour roles, families, radius, shadow, layout widths and type-* utilities are
+   generated from docs/design-system/tokens.json (npm run tokens). */
+@import "../styles/design-tokens.css";
+/* Hand-written extensions: high contrast, map, medallions, locked art, reading. */
 @import "../styles/tokens.css";
 
 @custom-variant ink (&:where([data-theme="ink"], [data-theme="ink"] *));
 
 @theme inline {
-  --color-bg: var(--bg);
-  --color-surface: var(--surface);
-  --color-surface-raised: var(--surface-raised);
-  --color-surface-sunken: var(--surface-sunken);
-  --color-rule: var(--rule);
-  --color-rule-strong: var(--rule-strong);
-  --color-fg: var(--fg);
-  --color-fg-muted: var(--fg-muted);
-  --color-fg-subtle: var(--fg-subtle);
-  --color-fg-inverse: var(--fg-inverse);
-  --color-fill-strong: var(--fill-strong);
-  --color-gold: var(--gold);
-
-  --font-sans: var(--font-geist), ui-sans-serif, system-ui, sans-serif;
   --font-mono: var(--font-geist-mono), ui-monospace, monospace;
-  --font-serif: var(--font-garamond), Georgia, serif;
-  --font-fell: var(--font-im-fell), var(--font-garamond), Georgia, serif;
-  --font-fell-canon:
+  /* French Canon: the larger-optical-size Fell, used for drop caps */
+  --font-display-canon:
     var(--font-im-fell-canon), var(--font-im-fell), Georgia, serif;
-
-  --shadow-card: var(--shadow);
 
   /* Reading Settings-driven utilities: font-read, font-scripture, text-read-*, leading-read */
   --font-read: var(--read-font);
@@ -41,25 +28,25 @@
 
 @layer base {
   html {
-    background: var(--bg);
-    color: var(--fg);
+    background: var(--page);
+    color: var(--ink);
     -webkit-font-smoothing: antialiased;
     text-rendering: optimizeLegibility;
   }
   body {
-    font-family: var(--font-sans);
+    font-family: var(--font-ui);
   }
   ::selection {
     background: var(--selection);
   }
   :focus-visible {
-    outline: 2px solid var(--fg);
+    outline: 2px solid var(--focus);
     outline-offset: 2px;
     border-radius: 4px;
   }
   [data-theme] {
-    background: var(--bg);
-    color: var(--fg);
+    background: var(--page);
+    color: var(--ink);
   }
 }
 
@@ -73,7 +60,7 @@
   text-align: var(--read-align);
   hyphens: var(--read-hyphens);
   -webkit-hyphens: var(--read-hyphens);
-  color: var(--fg);
+  color: var(--ink);
 }
 .read-scripture {
   font-family: var(--scripture-font, var(--read-font));
@@ -90,9 +77,9 @@
  */
 .dropcap {
   float: left;
-  font-family: var(--font-fell-canon);
+  font-family: var(--font-display-canon);
   font-weight: 400;
-  color: var(--fg);
+  color: var(--ink);
   font-size: calc(
     var(--read-leading, 1.65) * 2.64em
   ); /* spans 3 lines at any line spacing */
@@ -197,4 +184,14 @@
     animation: none !important;
     transition: none;
   }
+}
+
+/* ---------- Map band ---------- */
+/* The line-art map behind the top of the page fades into the page downward and
+   toward the sides (both masks must pass). */
+.map-band {
+  mask-image:
+    linear-gradient(to bottom, #000 30%, transparent 100%),
+    linear-gradient(to right, transparent, #000 18%, #000 82%, transparent);
+  mask-composite: intersect;
 }

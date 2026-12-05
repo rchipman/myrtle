@@ -19,7 +19,7 @@ export function QuizChoice({
   letter: string;
 }) {
   const icon = {
-    idle: <Circle aria-hidden className="size-4 text-fg-subtle" />,
+    idle: <Circle aria-hidden className="size-4 text-ink-faint" />,
     selected: <CircleDot aria-hidden className="size-4" />,
     correct: <Check aria-hidden className="size-4" strokeWidth={3} />,
     incorrect: <X aria-hidden className="size-4" strokeWidth={3} />,
@@ -35,14 +35,14 @@ export function QuizChoice({
   return (
     <div
       className={cn(
-        "flex items-center gap-3 rounded-lg border px-4 py-3 font-sans text-[0.9375rem]",
-        state === "idle" && "border-rule bg-surface",
-        state === "selected" && "border-fg bg-surface-raised font-medium",
-        state === "correct" &&
-          "border-fill-strong bg-fill-strong font-semibold text-fg-inverse",
+        "flex items-center gap-3 rounded-lg border px-4 py-3 font-ui text-[0.9375rem]",
+        state === "idle" && "border-rule bg-surface-raised",
+        state === "selected" && "border-ink bg-surface-raised font-medium",
+        state === "correct" && "border-ink bg-ink font-semibold text-on-ink",
         state === "incorrect" &&
-          "border-dashed border-fg-muted bg-surface text-fg-muted line-through decoration-1",
-        state === "revealed" && "border-2 border-fg bg-surface font-semibold",
+          "border-dashed border-ink-muted bg-surface-raised text-ink-muted line-through decoration-1",
+        state === "revealed" &&
+          "border-2 border-ink bg-surface-raised font-semibold",
       )}
     >
       <span className="w-4 text-xs font-semibold opacity-70 no-underline">

@@ -28,7 +28,7 @@ export function UnlockDemo() {
       <button
         type="button"
         onClick={() => setUnlocked((u) => !u)}
-        className="mt-4 rounded-full border border-fg px-4 py-1.5 font-sans text-sm font-medium hover:bg-fill-strong hover:text-fg-inverse"
+        className="mt-4 rounded-full border border-ink px-4 py-1.5 font-ui text-sm font-medium hover:bg-ink hover:text-on-ink"
       >
         {unlocked ? "Lock Jerusalem again" : "Unlock Jerusalem"}
       </button>

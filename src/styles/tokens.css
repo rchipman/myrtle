@@ -1,136 +1,83 @@
 /*
- * Myrtle design tokens — the single source of every UI color.
+ * Myrtle design tokens: the hand-written extensions.
  *
- * Rule: the interface is monochrome. Parchment uses a warm ramp (cream → deep
- * brown); Ink uses a neutral grey ramp (near-black → off-white). The only
- * non-ramp color is gold, reserved for the logo flower and illuminated initials.
- * Color in the UI otherwise comes only from imagery of people, places and things.
+ * The colour roles (page, surface-raised, surface-sunken, ink, ink-muted,
+ * ink-faint, rule, rule-strong, on-ink, gilt, sepia-veil, focus) come from
+ * docs/design-system/tokens.json via src/styles/design-tokens.css (generated;
+ * `npm run tokens`). This file adds only what the design system doesn't define,
+ * and builds it from those roles: map tones, medallion rings, locked-art filters,
+ * selection, the high-contrast variants, and the Reading Settings tokens.
  *
- * Ramp steps are raw values; components use the semantic roles below them.
  * Contrast for every text/background pair is checked in src/styles/tokens.test.ts.
  */
 
 /* ---------- Parchment (light) ---------- */
-:root,
 [data-theme="parchment"] {
   color-scheme: light;
+  --selection: color-mix(in srgb, var(--gilt) 25%, transparent);
 
-  --ramp-0: #fcf9f2;
-  --ramp-50: #f8f3e8;
-  --ramp-100: #f3ecdd; /* paper */
-  --ramp-150: #ebe2cf;
-  --ramp-200: #d9cdb6; /* rules */
-  --ramp-300: #c2b396;
-  --ramp-400: #a3927a;
-  --ramp-500: #85725d;
-  --ramp-600: #6b5a48; /* secondary text */
-  --ramp-700: #54453a;
-  --ramp-800: #3f3229;
-  --ramp-900: #2e2219; /* ink */
-  --ramp-950: #1f1711;
-
-  /* semantic roles */
-  --bg: var(--ramp-100);
-  --surface: var(--ramp-50);
-  --surface-raised: var(--ramp-0);
-  --surface-sunken: var(--ramp-150);
-  --rule: var(--ramp-200);
-  --rule-strong: var(--ramp-300);
-  --fg: var(--ramp-900);
-  --fg-muted: var(--ramp-600);
-  --fg-subtle: var(--ramp-500); /* large text / icons only */
-  --fg-inverse: var(--ramp-100);
-  --fill-strong: var(--ramp-900);
-  --gold: #a07d38; /* brand gold #a8843c deepened to clear 3:1 on paper */
-  --selection: rgb(168 132 60 / 0.25);
-  --shadow:
-    0 1px 2px rgb(46 34 25 / 0.06), 0 4px 16px -4px rgb(46 34 25 / 0.12);
-
-  /* locked/undiscovered imagery: sepia on Parchment */
+  /* locked/undiscovered imagery: sepia on Parchment (see sepia-veil) */
   --locked-filter: grayscale(1) sepia(0.55) contrast(0.92) brightness(1.02);
   --locked-opacity: 0.85;
 
   /* map basemap tones */
-  --map-land: var(--ramp-150);
-  --map-water: var(--ramp-50);
-  --map-coast: var(--ramp-300);
-  --map-label: var(--ramp-600);
+  --map-land: var(--surface-sunken);
+  --map-water: var(--surface-raised);
+  --map-coast: var(--rule-strong);
+  --map-label: var(--ink-muted);
 
-  /* portrait medallions keep their cream canvas in both themes */
+  /* portrait medallions keep the paintings' cream canvas in both themes */
   --medallion-canvas: #f4f0e6;
-  --medallion-ring: var(--ramp-300);
+  --medallion-ring: var(--rule-strong);
 }
 
 /* ---------- Ink (dark) ---------- */
 [data-theme="ink"] {
   color-scheme: dark;
-
-  --ramp-0: #111111;
-  --ramp-50: #1e1e1e; /* raised */
-  --ramp-100: #161616; /* page */
-  --ramp-150: #262626; /* raised 2 */
-  --ramp-200: #2e2e2e; /* rules */
-  --ramp-300: #3d3d3c;
-  --ramp-400: #5b5a58;
-  --ramp-500: #8a8782;
-  --ramp-600: #a3a09a; /* secondary text */
-  --ramp-700: #c2bfb9;
-  --ramp-800: #d9d6d0;
-  --ramp-900: #eceae6; /* text */
-  --ramp-950: #f6f5f2;
-
-  --bg: var(--ramp-100);
-  --surface: var(--ramp-50);
-  --surface-raised: var(--ramp-150);
-  --surface-sunken: var(--ramp-0);
-  --rule: var(--ramp-200);
-  --rule-strong: var(--ramp-300);
-  --fg: var(--ramp-900);
-  --fg-muted: var(--ramp-600);
-  --fg-subtle: var(--ramp-500);
-  --fg-inverse: var(--ramp-100);
-  --fill-strong: var(--ramp-900);
-  --gold: #c49a4a;
-  --selection: rgb(196 154 74 / 0.3);
-  --shadow: 0 1px 2px rgb(0 0 0 / 0.4), 0 4px 16px -4px rgb(0 0 0 / 0.5);
+  --selection: color-mix(in srgb, var(--gilt) 30%, transparent);
 
   /* locked/undiscovered imagery: grey on Ink */
   --locked-filter: grayscale(1) contrast(0.9) brightness(0.8);
   --locked-opacity: 0.8;
 
-  --map-land: var(--ramp-150);
-  --map-water: var(--ramp-0);
-  --map-coast: var(--ramp-400);
-  --map-label: var(--ramp-600);
+  --map-land: var(--surface-sunken);
+  --map-water: var(--page);
+  --map-coast: var(--rule-strong);
+  --map-label: var(--ink-muted);
 
   --medallion-canvas: #f4f0e6;
-  --medallion-ring: var(--ramp-300);
+  --medallion-ring: var(--rule-strong);
 }
 
-/* ---------- High-contrast variants (Reading Settings → theme) ---------- */
+/* ---------- High-contrast variants (Reading Settings → theme) ----------
+ * Not in the design system yet: the same roles pushed to 7:1 or more. */
 [data-theme="parchment"][data-contrast="high"],
 [data-contrast="high"] [data-theme="parchment"] {
-  --bg: #fbf8f1;
-  --surface: #fbf8f1;
-  --surface-raised: #ffffff;
+  --page: #fbf8f1;
+  --surface-raised: #fdfbf6;
+  --surface-sunken: #efe7d6;
   --rule: #8a7860;
   --rule-strong: #54453a;
-  --fg: #140d08;
-  --fg-muted: #3f3229;
-  --fg-subtle: #54453a;
-  --gold: #7d5f22;
+  --ink: #140d08;
+  --ink-muted: #3f3229;
+  --ink-faint: #54453a;
+  --on-ink: #fbf8f1;
+  --gilt: #7d5f22;
+  --focus: #5e3a12;
 }
 [data-theme="ink"][data-contrast="high"],
 [data-contrast="high"] [data-theme="ink"] {
-  --bg: #000000;
-  --surface: #0b0b0b;
+  --page: #000000;
   --surface-raised: #141414;
+  --surface-sunken: #1c1c1c;
   --rule: #6b6b69;
   --rule-strong: #a3a09a;
-  --fg: #ffffff;
-  --fg-muted: #d9d6d0;
-  --fg-subtle: #c2bfb9;
-  --gold: #e0b862;
+  --ink: #ffffff;
+  --ink-muted: #d9d6d0;
+  --ink-faint: #c2bfb9;
+  --on-ink: #000000;
+  --gilt: #e0b862;
+  --focus: #f0d48f;
 }
 
 /* ---------- Reading tokens ----------

@@ -29,7 +29,7 @@ export function JourneyStation({
       <span
         className={cn(
           "relative rounded-full",
-          current && "ring-2 ring-fg ring-offset-4 ring-offset-bg",
+          current && "ring-2 ring-ink ring-offset-4 ring-offset-page",
         )}
       >
         {portrait ? (
@@ -44,24 +44,24 @@ export function JourneyStation({
           <PortraitPlaceholder size={size} label={place} />
         )}
         {locked && (
-          <span className="absolute -right-0.5 -bottom-0.5 inline-flex size-7 items-center justify-center rounded-full border border-rule-strong bg-surface-raised text-fg-muted">
+          <span className="absolute -right-0.5 -bottom-0.5 inline-flex size-7 items-center justify-center rounded-full border border-rule-strong bg-surface-raised text-ink-muted">
             <Lock aria-hidden className="size-3.5" />
           </span>
         )}
       </span>
-      <figcaption className="mt-3 font-sans">
-        <span className="block text-[0.6875rem] tracking-[0.14em] text-fg-muted uppercase">
+      <figcaption className="mt-3 font-ui">
+        <span className="block text-[0.6875rem] tracking-[0.14em] text-ink-muted uppercase">
           Station {number}
         </span>
         <span
           className={cn(
-            "block font-serif text-lg leading-tight",
-            locked ? "text-fg-muted" : "text-fg",
+            "block font-reading text-lg leading-tight",
+            locked ? "text-ink-muted" : "text-ink",
           )}
         >
           {place}
         </span>
-        <span className="mt-0.5 block text-xs text-fg-muted">
+        <span className="mt-0.5 block text-xs text-ink-muted">
           {locked ? "Not yet reached" : title}
         </span>
       </figcaption>

@@ -1,5 +1,7 @@
 import Link from "next/link";
 import { MyrtleMarkSmall } from "@/components/myrtle/brand";
+import { cn } from "@/lib/cn";
+import { CONTAINER } from "@/lib/ui";
 
 const LINKS = [
   { href: "/about/sources", label: "About our sources" },
@@ -9,14 +11,19 @@ const LINKS = [
 
 export function SiteFooter() {
   return (
-    <footer className="mt-24 border-t border-rule">
-      <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-6 px-5 py-8 font-sans text-sm text-fg-muted sm:px-8">
+    <footer className="mt-(--space-7) border-t border-rule lg:mt-(--space-8)">
+      <div
+        className={cn(
+          CONTAINER,
+          "flex flex-wrap items-center justify-between gap-6 py-8 type-ui-caption text-ink-muted",
+        )}
+      >
         <div className="flex items-center gap-3">
           <MyrtleMarkSmall size={24} />
           <span>
             Myrtle, a Tiny Forest Labs project. Code MIT; original writing{" "}
             <a
-              className="underline underline-offset-2 hover:text-fg"
+              className="underline underline-offset-2 hover:text-ink"
               href="https://creativecommons.org/licenses/by/4.0/"
               rel="license"
             >
@@ -30,7 +37,7 @@ export function SiteFooter() {
             <li key={l.href}>
               <Link
                 href={l.href}
-                className="underline-offset-4 hover:text-fg hover:underline"
+                className="underline-offset-4 hover:text-ink hover:underline"
               >
                 {l.label}
               </Link>

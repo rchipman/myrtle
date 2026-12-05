@@ -47,13 +47,13 @@ export function IdeaCard({
   const [layer, setLayer] = useState<Layer>("short");
   const tabsId = useId();
   return (
-    <article className="relative overflow-visible rounded-2xl border border-rule bg-surface-raised shadow-card">
+    <article className="relative overflow-visible rounded-2xl border border-rule bg-surface-raised shadow-raised">
       <header className="flex items-start gap-5 px-7 pt-7">
         <div className="min-w-0 flex-1">
-          <p className="font-sans text-xs font-medium tracking-[0.14em] text-fg-muted uppercase">
+          <p className="font-ui text-xs font-medium tracking-[0.14em] text-ink-muted uppercase">
             {idea.eyebrow}
             {idea.draft && (
-              <span className="ml-2 rounded-sm border border-dashed border-fg-muted px-1 tracking-normal normal-case">
+              <span className="ml-2 rounded-sm border border-dashed border-ink-muted px-1 tracking-normal normal-case">
                 draft
               </span>
             )}
@@ -73,7 +73,7 @@ export function IdeaCard({
               readingScale
               alt={`Illustrated portrait of ${idea.hero.name}`}
             />
-            <figcaption className="font-sans text-[0.625rem] tracking-[0.12em] text-fg-subtle uppercase">
+            <figcaption className="font-ui text-[0.625rem] tracking-[0.12em] text-ink-faint uppercase">
               Illustration
             </figcaption>
           </figure>
@@ -83,7 +83,7 @@ export function IdeaCard({
       <div
         role="tablist"
         aria-label="Depth"
-        className="mt-5 flex gap-1 border-b border-rule px-6 font-sans text-sm"
+        className="mt-5 flex gap-1 border-b border-rule px-6 font-ui text-sm"
       >
         {LAYERS.map((l) => (
           <button
@@ -96,8 +96,8 @@ export function IdeaCard({
             className={cn(
               "-mb-px border-b-2 px-2 py-2 transition-colors",
               layer === l.key
-                ? "border-fg font-medium text-fg"
-                : "border-transparent text-fg-muted hover:text-fg",
+                ? "border-ink font-medium text-ink"
+                : "border-transparent text-ink-muted hover:text-ink",
             )}
           >
             {l.label}
@@ -138,9 +138,9 @@ export function IdeaCard({
                 <p key={i}>{p}</p>
               ))}
             </div>
-            <p className="font-sans text-sm">
+            <p className="font-ui text-sm">
               <span className="font-semibold">Where to read: </span>
-              <span className="text-fg-muted">
+              <span className="text-ink-muted">
                 {idea.whereToRead.join(" · ")}
               </span>
             </p>
@@ -166,7 +166,7 @@ export function IdeaCard({
         </div>
 
         {idea.sources.length > 0 && (
-          <details className="group mt-5 rounded-lg border border-rule bg-surface px-4 py-3 font-sans text-sm">
+          <details className="group mt-5 rounded-lg border border-rule bg-surface-raised px-4 py-3 font-ui text-sm">
             <summary className="flex cursor-pointer list-none items-center gap-2 font-medium [&::-webkit-details-marker]:hidden">
               <ChevronDown
                 aria-hidden

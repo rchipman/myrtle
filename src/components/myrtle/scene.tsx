@@ -61,7 +61,7 @@ export function SceneVignette({
 
 export function SceneCaption({ title }: { title: string }) {
   return (
-    <figcaption className="mt-1 text-center font-sans text-xs text-fg-muted">
+    <figcaption className="mt-1 text-center font-ui text-xs text-ink-muted">
       Illustration · {title}
     </figcaption>
   );

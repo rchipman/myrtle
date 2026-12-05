@@ -4,7 +4,7 @@ import type { Claim } from "@/lib/content/schema";
 /** A single labeled claim: badge inline, debated positions listed beneath. */
 export function ClaimLine({ claim }: { claim: Claim }) {
   return (
-    <div className="font-sans text-sm leading-relaxed">
+    <div className="font-ui text-sm leading-relaxed">
       <p>
         <CertaintyBadge
           level={claim.certainty}
@@ -13,14 +13,14 @@ export function ClaimLine({ claim }: { claim: Claim }) {
         />
         {claim.text}
         {claim.refs.length > 0 && (
-          <span className="text-fg-muted"> ({claim.refs.join("; ")})</span>
+          <span className="text-ink-muted"> ({claim.refs.join("; ")})</span>
         )}
       </p>
       {claim.positions.length > 0 && (
-        <ul className="mt-1.5 space-y-1 border-l border-dashed border-rule-strong pl-3 text-fg-muted">
+        <ul className="mt-1.5 space-y-1 pl-4 text-ink-muted">
           {claim.positions.map((p) => (
             <li key={p.label}>
-              <span className="font-medium text-fg">{p.label}:</span> {p.text}
+              <span className="font-medium text-ink">{p.label}:</span> {p.text}
             </li>
           ))}
         </ul>

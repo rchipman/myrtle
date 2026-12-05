@@ -89,7 +89,7 @@ export function PortraitPlaceholder({
     <span
       aria-hidden
       className={cn(
-        "inline-flex shrink-0 items-center justify-center rounded-full border border-rule-strong bg-surface-sunken font-fell text-fg-muted",
+        "inline-flex shrink-0 items-center justify-center rounded-full border border-rule-strong bg-surface-sunken font-display text-ink-muted",
         className,
       )}
       style={{ width: size, height: size, fontSize: size * 0.48 }}

@@ -29,16 +29,16 @@ export function QuoteBlock({
   const q = showAlt && alternate ? alternate : quote;
   return (
     <figure
-      className={cn("relative border-l-2 border-fg py-1 pl-5", className)}
+      className={cn("relative border-y border-rule py-4 pl-6", className)}
     >
       <blockquote
         lang="en"
-        className="read-scripture text-read-0 leading-read text-fg italic"
+        className="read-scripture text-read-0 leading-read text-ink italic"
       >
         <p>{q.text}</p>
       </blockquote>
-      <figcaption className="mt-2 flex flex-wrap items-center gap-x-3 gap-y-1 font-sans text-xs text-fg-muted">
-        <cite className="font-semibold tracking-wide text-fg not-italic">
+      <figcaption className="mt-2 flex flex-wrap items-center gap-x-3 gap-y-1 font-ui text-xs text-ink-muted">
+        <cite className="font-semibold tracking-wide text-ink not-italic">
           {q.ref}
         </cite>
         <span title={CREDIT[q.translation]}>{q.translation}</span>
@@ -58,9 +58,7 @@ export function QuoteBlock({
                   onClick={() => setShowAlt(i === 1)}
                   className={cn(
                     "px-2 py-0.5 transition-colors",
-                    active
-                      ? "bg-fill-strong text-fg-inverse"
-                      : "hover:bg-surface-sunken",
+                    active ? "bg-ink text-on-ink" : "hover:bg-surface-sunken",
                   )}
                 >
                   {v.translation}

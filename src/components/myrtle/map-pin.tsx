@@ -44,8 +44,8 @@ export function MapPin({
       <span
         className="relative rounded-full p-[3px]"
         style={{
-          border: `2px ${RING[confidence]} var(--fg)`,
-          background: "var(--bg)",
+          border: `2px ${RING[confidence]} var(--ink)`,
+          background: "var(--page)",
           opacity: confidence === "unknown" ? 0.7 : 1,
         }}
       >
@@ -56,10 +56,10 @@ export function MapPin({
         )}
         <span
           aria-hidden
-          className="absolute left-1/2 -bottom-[7px] size-0 -translate-x-1/2 border-x-[6px] border-t-[7px] border-x-transparent border-t-fg"
+          className="absolute left-1/2 -bottom-[7px] size-0 -translate-x-1/2 border-x-[6px] border-t-[7px] border-x-transparent border-t-ink"
         />
       </span>
-      <span className="mt-2 rounded-sm bg-bg/85 px-1 font-sans text-xs font-semibold text-fg">
+      <span className="mt-2 rounded-sm bg-page/85 px-1 font-ui text-xs font-semibold text-ink">
         {name}
       </span>
       <span className="sr-only">, {CONFIDENCE_LABEL[confidence]}</span>
