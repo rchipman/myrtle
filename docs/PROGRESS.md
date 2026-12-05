@@ -8,6 +8,7 @@ _Last updated 2026-12-05. M1 and the design-system redesign are approved; M2 is 
 | --- | --- | --- |
 | Design tokens | Four themes: Parchment, Ink, and a high-contrast version of each. Gold is used only for the logo flower and illuminated initials. Contrast is tested | `src/styles/tokens.css`, `tokens.test.ts` |
 | Typography tokens | 7 size steps, leading, measure, faces (serif, legible, sans), scripture face, alignment, drop caps. Set with `data-read-*` attributes for the M2 panel | `src/app/globals.css`, `/design` → Reading tokens |
+| Logo | Final marks: the full mark is the drop-cap composition and the small mark is "Apex". The M is outlined from the font, and the flower is dark gold on Ink. `npm run brand` exports `public/brand/*.svg`, `favicon.ico`, `icon.svg` (follows light/dark) and `apple-icon.png` | `src/components/myrtle/brand.tsx`, `scripts/assets/brand-icons.ts` |
 | /design page | Brand marks, palette, type, drop caps (plain and illuminated), and every shared component with the real portraits: entity chips, idea card, quote block, certainty badges, sources list, map pin, locked and unlocked journey stations, quiz choice, collection shelf | `src/app/design/` (dev only) |
 | App shell | Header with the four doors and My Journey, theme toggle, story ribbon, footer, skip link, home page, placeholder pages for each door | `src/app/(site)/`, `src/components/shell/` |
 | Bible text | BSB and KJV imported from the official downloads (31,102 verses each), plus a checksummed, reproducible import | `data/bible/`, `scripts/import-bible.ts` |
@@ -51,10 +52,8 @@ The repo is at github.com/rchipman/myrtle (private); CI passed on the first push
    - `/design` to see the art in app context. Check the chips, idea card, map pin, the locked (sepia) vs unlocked (color) journey station, and the plain and illuminated drop caps.
    - `/`, `/about/sources`, and the door pages.
 2. **Approve or adjust the draft Ruth content** listed above.
-3. **Logo M outlines.** The mark currently uses live IM Fell English text. The final SVGs in `docs/brand/` need the M converted to paths, in a font tool or Figma, before export.
-4. **Favicon and app icons.** These depend on the outlined small mark (item 3). Once the outlined SVG exists, I can generate `icon.svg` and `apple-icon.png`.
-5. **Your uncommitted art.** `docs/ILLUSTRATION_GUIDE.md`, `docs/art/reference/{david-youth,joseph-nazareth,mary-magdalene}-v1.png` and `docs/art/scenes/` are in the working tree, and I haven't changed them. The processed scenes in `public/art/scenes/` are committed; `content/art/scenes.json` points at your source PNGs, so commit those too, or `npm run art:scenes` can't be re-run from a fresh clone. Commit them when ready. If you want them on `/design`, add them to `content/art/portraits.json` and run `npm run art:crop`.
-6. **Later (M7):** the Vercel project for myrtle.tinyforestlabs.com and its DNS record. Also the LICENSE files at release.
+3. **Your uncommitted art.** `docs/ILLUSTRATION_GUIDE.md`, `docs/art/reference/{david-youth,joseph-nazareth,mary-magdalene}-v1.png` and `docs/art/scenes/` are in the working tree, and I haven't changed them. The processed scenes in `public/art/scenes/` are committed; `content/art/scenes.json` points at your source PNGs, so commit those too, or `npm run art:scenes` can't be re-run from a fresh clone. Commit them when ready. If you want them on `/design`, add them to `content/art/portraits.json` and run `npm run art:crop`.
+4. **Later (M7):** the Vercel project for myrtle.tinyforestlabs.com and its DNS record. Also the LICENSE files at release.
 
 ## Next (M2, after review)
 

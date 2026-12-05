@@ -22,7 +22,8 @@
     "check": "npm run lint && npm run typecheck && npm test && npm run validate && npm run check:licenses",
     "format:check": "prettier --check .",
     "check:links": "tsx scripts/check/links.ts",
-    "verse": "tsx scripts/bible/verse.ts"
+    "verse": "tsx scripts/bible/verse.ts",
+    "brand": "tsx scripts/assets/brand-icons.ts"
   },
   "dependencies": {
     "bible-passage-reference-parser": "^4.0.0",

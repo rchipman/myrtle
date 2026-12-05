@@ -1,10 +1,15 @@
 /**
  * Myrtle brand marks, drawn inline so they follow the active theme.
- * Geometry is taken from docs/brand/*.svg (concept C, "Illuminated initial").
- * The M is live IM Fell English text, as in the drafts; final exported assets
- * will outline it (see docs/PROGRESS.md).
+ * Geometry is taken from the final docs/brand/*.svg: the full mark is the
+ * drop-cap composition, the small mark is "Apex". The M is the IM Fell English
+ * glyph as a path (m-glyph.generated.ts), so it renders before the web font
+ * loads and in the static icons (scripts/assets/brand-icons.tsx).
+ * The flower's outline and heart use --flower-line / --flower-heart: ink on
+ * Parchment, dark gold on Ink (never a light outline).
  */
+import type { CSSProperties } from "react";
 import { cn } from "@/lib/cn";
+import { M_GLYPH } from "./m-glyph.generated";
 
 const LEAVES: Array<[number, number, number, number]> = [
   [77, 318, -115, 1.1],
@@ -24,11 +29,23 @@ const LEAF = "M0 0 C8 -8 22 -8 30 0 C22 8 8 8 0 0 Z";
 const PETALS = [0, 72, 144, 216, 288];
 const STAMENS = [22, 67, 112, 157, 202, 247, 292, 337];
 
+/** The M as a path: `x` is the left edge (start anchor), `y` the baseline. */
+function Letter({ x, y, size }: { x: number; y: number; size: number }) {
+  const k = size / M_GLYPH.unitsPerEm;
+  return (
+    <path
+      d={M_GLYPH.d}
+      fill="var(--ink)"
+      transform={`translate(${x} ${y}) scale(${k} ${-k})`}
+    />
+  );
+}
+
 /** Gilded five-petal myrtle flower, centred at 0,0, radius ≈ 22. */
 function Flower({ detail = true }: { detail?: boolean }) {
   return (
     <g>
-      <g fill="var(--gilt)" stroke="var(--ink)" strokeWidth={2}>
+      <g fill="var(--gilt)" stroke="var(--flower-line)" strokeWidth={2}>
         {PETALS.map((r) => (
           <ellipse
             key={r}
@@ -42,7 +59,7 @@ function Flower({ detail = true }: { detail?: boolean }) {
       </g>
       {detail && (
         <>
-          <g stroke="var(--ink)" strokeWidth={1.2}>
+          <g stroke="var(--flower-heart)" strokeWidth={1.2}>
             {STAMENS.map((r) => (
               <line
                 key={r}
@@ -54,7 +71,7 @@ function Flower({ detail = true }: { detail?: boolean }) {
               />
             ))}
           </g>
-          <g fill="var(--ink)">
+          <g fill="var(--flower-heart)">
             {STAMENS.map((r) => (
               <circle
                 key={r}
@@ -72,13 +89,21 @@ function Flower({ detail = true }: { detail?: boolean }) {
   );
 }
 
+/** Where the sprig sits in the full mark: crossing the M, flower above it. */
+const MARK_SPRIG = "translate(-34.5 -15) scale(1.08)";
+
 /**
- * The flowering branch, in the logo's 400×400 coordinate space.
- * `halo` paints a background-colored outline so the branch reads over a letter.
+ * The flowering branch, in the logo's 400×400 coordinate space. The stem and
+ * leaves carry a page-coloured halo so the branch reads over a letter.
+ * The default placement is the illuminated drop cap's.
  */
-export function SprigPaths() {
+export function SprigPaths({
+  transform = "translate(22 24) scale(0.88)",
+}: {
+  transform?: string;
+}) {
   return (
-    <g transform="translate(22 24) scale(0.88)">
+    <g transform={transform}>
       <path
         d="M60 350 C100 280 130 200 190 70"
         fill="none"
@@ -122,13 +147,19 @@ export function SprigPaths() {
   );
 }
 
-type MarkProps = { size?: number; className?: string; title?: string };
+type MarkProps = {
+  size?: number;
+  className?: string;
+  title?: string;
+  style?: CSSProperties;
+};
 
-/** Full mark — use at ≥ 96px. */
+/** Full mark, the drop-cap composition: use at ≥ 96px. */
 export function MyrtleMark({
   size = 120,
   className,
   title = "Myrtle",
+  style,
 }: MarkProps) {
   return (
     <svg
@@ -138,28 +169,38 @@ export function MyrtleMark({
       role="img"
       aria-label={title}
       className={className}
+      style={style}
     >
-      <text
-        x={200}
-        y={282}
-        textAnchor="middle"
-        fontSize={250}
-        fill="var(--ink)"
-        style={{ fontFamily: "var(--font-im-fell), serif" }}
-      >
-        M
-      </text>
-      <SprigPaths />
+      <Letter x={75} y={322} size={300} />
+      <SprigPaths transform={MARK_SPRIG} />
     </svg>
   );
 }
 
-/** Simplified mark — enlarged M + gilded flower, for 16–64px. */
+const APEX_SIZE = 360;
+
+/** Small mark, "Apex": a large gilded flower crowning the M's centre peak. For 16–64px. */
 export function MyrtleMarkSmall({
   size = 32,
   className,
   title = "Myrtle",
+  style,
 }: MarkProps) {
+  const left = 200 - (M_GLYPH.advance * APEX_SIZE) / M_GLYPH.unitsPerEm / 2;
+  const petals = (props: { fill: string; stroke: string; width: number }) => (
+    <g fill={props.fill} stroke={props.stroke} strokeWidth={props.width}>
+      {PETALS.map((r) => (
+        <ellipse
+          key={r}
+          cx={0}
+          cy={-16}
+          rx={11}
+          ry={16}
+          transform={`rotate(${r})`}
+        />
+      ))}
+    </g>
+  );
   return (
     <svg
       viewBox="0 0 400 400"
@@ -168,31 +209,22 @@ export function MyrtleMarkSmall({
       role="img"
       aria-label={title}
       className={className}
+      style={style}
     >
-      <text
-        x={190}
-        y={330}
-        textAnchor="middle"
-        fontSize={380}
-        fill="var(--ink)"
-        style={{ fontFamily: "var(--font-im-fell), serif" }}
-      >
-        M
-      </text>
-      <g transform="translate(318 78) scale(1.45)">
-        <g fill="var(--gilt)" stroke="var(--ink)" strokeWidth={2}>
-          {PETALS.map((r) => (
-            <ellipse
-              key={r}
-              cx={0}
-              cy={-11}
-              rx={7.5}
-              ry={11}
-              transform={`rotate(${r})`}
-            />
+      <Letter x={left} y={345} size={APEX_SIZE} />
+      <g transform="translate(200 92) scale(2)">
+        {petals({ fill: "var(--page)", stroke: "var(--page)", width: 9 })}
+        {petals({
+          fill: "var(--gilt)",
+          stroke: "var(--flower-line)",
+          width: 2.6,
+        })}
+        <g fill="var(--flower-heart)">
+          {[36, 108, 180, 252, 324].map((r) => (
+            <circle key={r} cx={0} cy={-9} r={1.7} transform={`rotate(${r})`} />
           ))}
+          <circle cx={0} cy={0} r={4.6} />
         </g>
-        <circle cx={0} cy={0} r={4} fill="var(--ink)" />
       </g>
     </svg>
   );

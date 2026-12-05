@@ -45,6 +45,10 @@ These are choices the spec leaves open. Each entry gives the decision, the alter
 - **Did you know? cards are their own content type** (`content/did-you-know/<id>.json`): a title, one claim with certainty and refs or sources, and knowledge-graph tags. The validator checks them like any other claim.
 - **Path progress lives in localStorage** (`src/lib/path-progress.ts`, key `myrtle-path`) because there are no accounts in v1. Until the M2 Path engine exists, the Path card's button opens `/read`.
 
+- **The logo's M is a path, outlined from IM Fell English Roman** (`scripts/assets/m-glyph.py`), not live text. The mark then renders the same before the web font loads and in the static icons. One set of components draws both the inline marks and the exported files (`npm run brand`), so they can't drift.
+- **Icons:** `icon.svg` is the transparent Apex mark, switching to the Ink colours under `prefers-color-scheme: dark`. `favicon.ico` (16/32/48) and `apple-icon.png` put the mark on a parchment tile, because a dark M would vanish on a dark tab bar or home screen.
+- **The logo flower's outline and heart are theme tokens** (`--flower-line`, `--flower-heart`): ink on Parchment, #7A5A22 and #4A3514 on Ink. The illuminated drop cap's flower uses them too.
+
 ## App structure
 
 - **Route group `(site)`** carries the shell: header, story ribbon and footer. `/design` sits outside it and stands alone.

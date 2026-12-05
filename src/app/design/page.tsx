@@ -153,7 +153,7 @@ export default function DesignPage() {
         <Section
           id="brand"
           title="Brand"
-          note="Live-text drafts from docs/brand. Full mark at 96px and up; simplified mark below that."
+          note="Final marks. The full mark is the drop-cap composition, for 96px and up; below that, the Apex mark."
         >
           <Both>
             <div className="flex flex-wrap items-end gap-8">
