@@ -1,0 +1,20 @@
+{
+  "$comment": "Asset manifest for canonical portrait tokens. focus = face centre as a fraction of the source image (x, y). Run `npm run art:crop` after editing. Every image is an AI-assisted illustration (Gemini 3 Pro Image), reviewed against docs/ILLUSTRATION_GUIDE.md.",
+  "defaults": {
+    "medallion": { "cx": 0.5, "cy": 0.5, "size": 0.8 },
+    "bust": { "size": 0.42, "dy": 0.07 }
+  },
+  "portraits": [
+    { "id": "jesus", "entity": "person:jesus", "kind": "person", "source": "docs/art/reference/jesus-v3.jpeg", "accent": "#3B4A8C", "accentName": "indigo", "focus": [0.5, 0.37], "review": "approved", "notes": "Fix tassels to mantle corners in a final pass." },
+    { "id": "moses", "entity": "person:moses", "kind": "person", "source": "docs/art/reference/moses-v1.jpg", "accent": "#A8482A", "accentName": "burnt terracotta", "focus": [0.5, 0.35], "review": "approved" },
+    { "id": "abraham", "entity": "person:abraham", "kind": "person", "source": "docs/art/reference/abraham-v2.jpeg", "accent": "#D9A021", "accentName": "saffron", "focus": [0.52, 0.37], "review": "approved" },
+    { "id": "david", "entity": "person:david", "kind": "person", "source": "docs/art/reference/david-king-v2.jpeg", "accent": "#9E1B2C", "accentName": "crimson", "focus": [0.51, 0.33], "review": "approved" },
+    { "id": "mary", "entity": "person:mary", "kind": "person", "source": "docs/art/reference/mary-v1.jpeg", "accent": "#7FA6CC", "accentName": "soft sky blue", "focus": [0.52, 0.33], "review": "approved" },
+    { "id": "paul", "entity": "person:paul", "kind": "person", "source": "docs/art/reference/paul-v1.jpeg", "accent": "#5D6B7A", "accentName": "slate blue-grey", "focus": [0.5, 0.37], "review": "approved" },
+    { "id": "peter", "entity": "person:peter", "kind": "person", "source": "docs/art/reference/peter-v1.png", "accent": "#2F7C7A", "accentName": "sea teal", "focus": [0.52, 0.3], "review": "approved", "notes": "Masts a bit tall." },
+    { "id": "noah", "entity": "person:noah", "kind": "person", "source": "docs/art/reference/noah-v1.png", "accent": "#6B7A2E", "accentName": "olive green", "focus": [0.41, 0.3], "review": "approved" },
+    { "id": "joseph", "entity": "person:joseph", "kind": "person", "source": "docs/art/reference/joseph-v1.png", "accent": "#B4562E", "accentName": "many-colored robe", "focus": [0.5, 0.27], "review": "approved" },
+    { "id": "ruth", "entity": "person:ruth", "kind": "person", "source": "docs/art/reference/ruth-v1.png", "accent": "#C9A13B", "accentName": "barley gold", "focus": [0.52, 0.3], "review": "approved" },
+    { "id": "jerusalem", "entity": "place:jerusalem", "kind": "place", "source": "docs/art/reference/jerusalem-v1.png", "accent": "#D8CDB4", "accentName": "limestone white", "focus": [0.58, 0.32], "review": "approved", "notes": "Place vignette; first-century city with Herod's Temple." }
+  ]
+}
