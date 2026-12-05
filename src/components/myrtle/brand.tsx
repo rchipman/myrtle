@@ -124,12 +124,20 @@ export function MyrtleMarkSmall({ size = 32, className, title = "Myrtle" }: Mark
 }
 
 /** "Myrtle" in IM Fell English italic, with the letter-spaced tagline. */
-export function Wordmark({ className, tagline = true }: { className?: string; tagline?: boolean }) {
+export function Wordmark({
+  className,
+  tagline = true,
+  taglineClassName,
+}: {
+  className?: string;
+  tagline?: boolean;
+  taglineClassName?: string;
+}) {
   return (
     <span className={cn("inline-flex flex-col leading-none", className)}>
       <span className="font-fell text-[1.9em] italic tracking-[0.005em]">Myrtle</span>
       {tagline && (
-        <span className="font-fell mt-[0.35em] text-[0.62em] tracking-[0.22em] text-fg-muted uppercase">
+        <span className={cn("font-fell mt-[0.35em] text-[0.62em] tracking-[0.22em] text-fg-muted uppercase", taglineClassName)}>
           A Tiny Forest Labs project
         </span>
       )}
@@ -138,11 +146,20 @@ export function Wordmark({ className, tagline = true }: { className?: string; ta
 }
 
 /** Mark + wordmark lockup. */
-export function Lockup({ markSize = 56, className }: { markSize?: number; className?: string }) {
+export function Lockup({
+  markSize = 56,
+  className,
+  taglineClassName,
+}: {
+  markSize?: number;
+  className?: string;
+  /** e.g. "max-sm:hidden" to drop the tagline on narrow headers */
+  taglineClassName?: string;
+}) {
   return (
     <span className={cn("inline-flex items-center gap-3", className)}>
       {markSize >= 96 ? <MyrtleMark size={markSize} /> : <MyrtleMarkSmall size={markSize} />}
-      <Wordmark />
+      <Wordmark taglineClassName={taglineClassName} />
     </span>
   );
 }

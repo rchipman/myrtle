@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // Generate Myrtle portrait candidates with the Gemini API (build-time only).
-// Usage: GEMINI_API_KEY=... node scripts/art/generate.mjs <figure> [count] [model]
+// Usage: node --env-file=.env scripts/art/generate.mjs <figure-or-scene> [count] [model]
 //   figure: a key in scripts/art/prompts.json (e.g. peter), count: candidates (default 2)
 //   model:  default gemini-3-pro-image-preview (Nano Banana Pro); cheaper drafts: gemini-3.1-flash-image-preview
 // Outputs: docs/art/candidates/<figure>-<n>.png  — review, then copy keepers to docs/art/reference/.
@@ -11,14 +11,19 @@ const key = process.env.GEMINI_API_KEY;
 if (!key) { console.error("Set GEMINI_API_KEY (from Google AI Studio). Never commit it."); process.exit(1); }
 const [figure, countArg, modelArg] = process.argv.slice(2);
 const cfg = JSON.parse(await readFile("scripts/art/prompts.json", "utf8"));
-const fig = cfg.figures[figure];
-if (!fig) { console.error(`Unknown figure. Options: ${Object.keys(cfg.figures).join(", ")}`); process.exit(1); }
+const isScene = Boolean(cfg.scenes?.[figure]);
+const fig = cfg.figures[figure] || cfg.scenes?.[figure];
+if (!fig) { console.error(`Unknown key. Figures: ${Object.keys(cfg.figures).join(", ")}\nScenes: ${Object.keys(cfg.scenes || {}).join(", ")}`); process.exit(1); }
 const count = Number(countArg || 2);
 const model = modelArg || "gemini-3-pro-image-preview";
-const prompt = `${fig.subject}\n${cfg.styleSuffix.replace("{ACCENT}", fig.accent)}`;
+const suffix = isScene ? cfg.sceneStyleSuffix : cfg.styleSuffix;
+const prompt = `${fig.subject}\n${suffix.replace("{ACCENT}", fig.accent)}`;
+const refPaths = fig.refs || cfg.references;
+const aspect = fig.aspect || "1:1";
+const mime = (p) => (p.endsWith(".png") ? "image/png" : "image/jpeg");
 
-const refs = await Promise.all(cfg.references.map(async (p) => ({
-  inline_data: { mime_type: "image/jpeg", data: (await readFile(p)).toString("base64") },
+const refs = await Promise.all(refPaths.map(async (p) => ({
+  inline_data: { mime_type: mime(p), data: (await readFile(p)).toString("base64") },
 })));
 
 await mkdir("docs/art/candidates", { recursive: true });
@@ -28,7 +33,7 @@ for (let i = 1; i <= count; i++) {
     headers: { "Content-Type": "application/json", "x-goog-api-key": key },
     body: JSON.stringify({
       contents: [{ parts: [{ text: prompt }, ...refs] }],
-      generationConfig: { responseModalities: ["TEXT", "IMAGE"], imageConfig: { aspectRatio: "1:1" } },
+      generationConfig: { responseModalities: ["TEXT", "IMAGE"], imageConfig: { aspectRatio: aspect } },
     }),
   });
   if (!res.ok) { console.error(`HTTP ${res.status}: ${await res.text()}`); process.exit(1); }

@@ -224,6 +224,12 @@ Goal: make it tangible that these were real places, many of which still exist. E
 - **Share:** each idea has a clean URL and Open Graph image (title + quote) for sharing.
 - **Accessibility:** WCAG AA, keyboard navigable, screen-reader friendly quizzes and map alternatives (list view of every map).
 
+## Hero Scenes & Opening Screen
+- **Opening screen (home/first visit — there is no login in v1):** a large wide painted scene in the same style as the portraits, inside a rectangular vignette whose brushed edges fade into the page (the medallion's rectangular sibling). 2–3 scenes rotate with a slow Ken Burns pan/zoom and gentle crossfade (≈8–10 s each), the Myrtle wordmark and the "Guide me / Let me explore" choice over a calm area. Reduced motion → a single still scene. Preload only the first image; serve AVIF/WebP at responsive sizes; never block first paint.
+- **A set of ~10 hero scenes that follow the story ribbon's eras**, so each era has a signature image: Creation (Eden at dawn, no deity figure), Noah and the ark, Abraham under the stars, the Red Sea crossing, David and Goliath (youth David), the Exile by the rivers of Babylon, the Nativity, the Sermon on the Mount, the empty tomb at dawn, Paul's voyage to the nations. Briefs live in `scripts/art/prompts.json` → `scenes` (16:9), each using the canonical portraits as character references so faces stay consistent.
+- **Reuse everywhere:** opening screen rotation, era headers on the story ribbon and Atlas, Path session and journey headers, share images, and empty states. **Book covers** (2:3) come later as a separate cover set using the same scene briefs recomposed for portrait orientation (one per book or per genre).
+- Same rules as portraits: illustrations labeled as such, respect rules (no God the Father figure; violence implied, never shown), review before use, manifest entry per image. Until generated, use public-domain historical paintings of the same scenes.
+
 ## Reading Settings ("Kindle-style" — this is a reading-heavy app)
 A reader's "Aa" panel available on every reading surface (idea cards, reading view, side panel, Path sessions), with live preview. Saved per device in the browser (localStorage, try/catch); later syncable with progress.
 - **Typeface:** Serif (default: EB Garamond-style old-style serif), Sans (Geist), and a high-legibility option (Atkinson Hyperlegible, OFL). Optional dyslexia-friendly font only if its license is verified compatible. Scripture quotes follow the chosen reading face unless the user keeps "classic serif for scripture" on.

@@ -1,11 +1,124 @@
 {
   "styleSuffix": "Style: hand-painted illustration with simplified, slightly stylized proportions and features; faces and clothing built from bold flat-to-soft painted planes with only 3–4 tone steps per color (no photographic skin detail or pores); strong clean silhouette with softened edges; rich warm saturated palette of ochre, terracotta, olive and gold with {ACCENT} as the single accent; soft directional light from the left. Bust framing, centered, background loosely painted inside a round circular medallion whose brushed edge fades into a plain off-white canvas, with the figure contained inside the circle. Dignified, reverent, not cartoonish. Historically grounded ancient Near Eastern clothing and features. No halo, no text, no frame, no logo. Square image.\nMatch the painting style, lighting, color palette, medallion shape and framing of the attached reference images exactly. References are for style only: give this figure their own distinct face, age, build, expression and pose, clearly different from every reference image.",
-  "references": ["docs/art/reference/mary-v1.jpeg", "docs/art/reference/jesus-v3.jpeg", "docs/art/reference/paul-v1.jpeg"],
+  "references": [
+    "docs/art/reference/mary-v1.jpeg",
+    "docs/art/reference/jesus-v3.jpeg",
+    "docs/art/reference/paul-v1.jpeg"
+  ],
   "figures": {
-    "peter": {"accent": "sea teal", "subject": "Stylized character portrait illustration of Simon Peter, a first-century Galilean Jewish fisherman around age 40, broad sun-weathered face with a strong nose and heavy brow, thick curly greying-black hair and a full bushy beard, powerful shoulders and forearms, an open, impulsive, warm expression with a slight grin, wearing a rough brown wool work tunic with a sea-teal outer garment knotted at the waist, sleeves pushed up. He is turned to a three-quarter view, a coiled fishing net slung over one shoulder and one hand gripping it. No keys. Background: wooden fishing boats pulled up on the pebbly shore of the Sea of Galilee at dawn, with soft mist on the water and hills beyond."},
-    "noah": {"accent": "olive green", "subject": "Stylized character portrait illustration of Noah, a very old man of the ancient Near East with a long, lean, deeply furrowed face, sun-browned skin, a long flowing silver beard and wild silver hair blown by the wind, wide awestruck eyes looking up and to the left at a clearing sky, wearing a rough undyed wool tunic with an olive-green mantle. A white dove holding a fresh olive leaf is landing on his raised open hand. Background: the great wooden ark resting on mountain slopes under breaking storm clouds with shafts of sunlight and a faint rainbow."},
-    "joseph": {"accent": "the many-colored robe (the one figure allowed several accent colors)", "subject": "Stylized character portrait illustration of Joseph son of Jacob, a slender young Hebrew man around age 17 in Canaan around 1900 BC, olive skin, smooth face with only the beginnings of a beard, dark wavy hair, bright dreamy far-seeing eyes and a hopeful half-smile, wearing a long richly ornamented robe with woven bands of many colors over a simple linen tunic. He is turned to a three-quarter view, one hand lightly touching the robe's edge. Background: rolling pastureland of Canaan with grazing sheep under a wide sky with a few stars appearing at dusk."},
-    "ruth": {"accent": "barley gold", "subject": "Stylized character portrait illustration of Ruth, a young Moabite woman of the ancient Near East around 1100 BC, warm brown skin, strong steady features, dark braided hair partly covered by a simple woven head scarf, a calm, loyal, determined expression looking directly at the viewer, wearing a plain earth-toned wool dress with a barley-gold shawl, holding a bundle of gleaned barley stalks against her shoulder. Background: golden barley fields with gleaners and the small hill village of Bethlehem at harvest, late afternoon."},
-    "jerusalem": {"accent": "limestone white", "subject": "Stylized landscape vignette illustration of Jerusalem in the first century AD: the city on its hills seen from the Mount of Olives, Herod's Temple gleaming white and gold on the Temple Mount, thick limestone city walls, the Kidron Valley below and olive trees in the foreground, warm early-morning light. No people in focus; architecture historically grounded for the first century."}
+    "peter": {
+      "accent": "sea teal",
+      "subject": "Stylized character portrait illustration of Simon Peter, a first-century Galilean Jewish fisherman around age 40, broad sun-weathered face with a strong nose and heavy brow, thick curly greying-black hair and a full bushy beard, powerful shoulders and forearms, an open, impulsive, warm expression with a slight grin, wearing a rough brown wool work tunic with a sea-teal outer garment knotted at the waist, sleeves pushed up. He is turned to a three-quarter view, a coiled fishing net slung over one shoulder and one hand gripping it. No keys. Background: wooden fishing boats pulled up on the pebbly shore of the Sea of Galilee at dawn, with soft mist on the water and hills beyond."
+    },
+    "noah": {
+      "accent": "olive green",
+      "subject": "Stylized character portrait illustration of Noah, a very old man of the ancient Near East with a long, lean, deeply furrowed face, sun-browned skin, a long flowing silver beard and wild silver hair blown by the wind, wide awestruck eyes looking up and to the left at a clearing sky, wearing a rough undyed wool tunic with an olive-green mantle. A white dove holding a fresh olive leaf is landing on his raised open hand. Background: the great wooden ark resting on mountain slopes under breaking storm clouds with shafts of sunlight and a faint rainbow."
+    },
+    "joseph": {
+      "accent": "the many-colored robe (the one figure allowed several accent colors)",
+      "subject": "Stylized character portrait illustration of Joseph son of Jacob, a slender young Hebrew man around age 17 in Canaan around 1900 BC, olive skin, smooth face with only the beginnings of a beard, dark wavy hair, bright dreamy far-seeing eyes and a hopeful half-smile, wearing a long richly ornamented robe with woven bands of many colors over a simple linen tunic. He is turned to a three-quarter view, one hand lightly touching the robe's edge. Background: rolling pastureland of Canaan with grazing sheep under a wide sky with a few stars appearing at dusk."
+    },
+    "ruth": {
+      "accent": "barley gold",
+      "subject": "Stylized character portrait illustration of Ruth, a young Moabite woman of the ancient Near East around 1100 BC, warm brown skin, strong steady features, dark braided hair partly covered by a simple woven head scarf, a calm, loyal, determined expression looking directly at the viewer, wearing a plain earth-toned wool dress with a barley-gold shawl, holding a bundle of gleaned barley stalks against her shoulder. Background: golden barley fields with gleaners and the small hill village of Bethlehem at harvest, late afternoon."
+    },
+    "jerusalem": {
+      "accent": "limestone white",
+      "subject": "Stylized landscape vignette illustration of Jerusalem in the first century AD: the city on its hills seen from the Mount of Olives, Herod's Temple gleaming white and gold on the Temple Mount, thick limestone city walls, the Kidron Valley below and olive trees in the foreground, warm early-morning light. No people in focus; architecture historically grounded for the first century."
+    }
+  },
+  "sceneStyleSuffix": "Style: hand-painted illustration matching the attached reference portraits exactly — simplified, slightly stylized figures built from bold flat-to-soft painted planes with only 3–4 tone steps per color, no photographic detail; strong clean silhouettes; rich warm saturated palette of ochre, terracotta, olive and gold with {ACCENT} as the focal accent; soft directional light. Composition: a wide cinematic scene with the key action centered and generous calm space around it (so it can be slowly panned and zoomed, and the center cropped), loosely painted inside a wide rectangular vignette whose brushed, painterly edges fade into a plain off-white canvas on all four sides. Characters who appear in the attached reference portraits must keep the same face, hair, clothing and accent color as in those references. Dignified, reverent, not cartoonish; historically grounded ancient Near Eastern settings, clothing and architecture. No halos, no text, no frame, no logo. Never depict God the Father as a figure.",
+  "scenes": {
+    "scene-creation": {
+      "accent": "dawn gold",
+      "aspect": "16:9",
+      "refs": [
+        "docs/art/reference/mary-v1.jpeg",
+        "docs/art/reference/jesus-v3.jpeg"
+      ],
+      "subject": "The garden of Eden at the dawn of creation: a lush river garden with fruit trees, animals at peace drinking from the water, light breaking over the horizon; no human figures, no deity figure — the presence of God suggested only by radiant morning light."
+    },
+    "scene-noah": {
+      "accent": "olive green and rainbow",
+      "aspect": "16:9",
+      "refs": [
+        "docs/art/reference/noah-v1.png",
+        "docs/art/reference/mary-v1.jpeg"
+      ],
+      "subject": "Noah (as in the reference portrait) stands with his family on a mountainside beside the great wooden ark as animals walk out in pairs onto fresh green slopes, storm clouds breaking, a rainbow arching across the sky, a dove overhead (Genesis 8–9)."
+    },
+    "scene-abraham": {
+      "accent": "saffron",
+      "aspect": "16:9",
+      "refs": [
+        "docs/art/reference/abraham-v2.jpeg",
+        "docs/art/reference/mary-v1.jpeg"
+      ],
+      "subject": "Abraham (as in the reference portrait) stands outside his goat-hair tents beneath the terebinths of Mamre at night, looking up at a vast sky full of stars, one hand raised, as God promises descendants as numerous as the stars (Genesis 15:5)."
+    },
+    "scene-red-sea": {
+      "accent": "burnt terracotta",
+      "aspect": "16:9",
+      "refs": [
+        "docs/art/reference/moses-v1.jpg",
+        "docs/art/reference/mary-v1.jpeg"
+      ],
+      "subject": "Moses (as in the reference portrait) stands on a rocky rise with his staff raised as the Israelites — families, elders, children, flocks — cross on dry ground between towering walls of water, a pillar of cloud and fire behind them (Exodus 14)."
+    },
+    "scene-david-goliath": {
+      "accent": "crimson",
+      "aspect": "16:9",
+      "refs": [
+        "docs/art/reference/david-king-v2.jpeg",
+        "docs/art/reference/mary-v1.jpeg"
+      ],
+      "subject": "The young shepherd David — a ruddy, auburn-haired youth of about sixteen, the boyhood version of the David in the reference portrait, beardless, in a simple shepherd's tunic with a crimson sash — faces the giant Philistine warrior Goliath in bronze armor across the Valley of Elah, sling in hand and five smooth stones in his pouch, the armies of Israel and the Philistines watching from the opposite hillsides (1 Samuel 17). The moment before the stone flies; no violence or blood."
+    },
+    "scene-exile": {
+      "accent": "deep blue",
+      "aspect": "16:9",
+      "refs": [
+        "docs/art/reference/mary-v1.jpeg",
+        "docs/art/reference/paul-v1.jpeg"
+      ],
+      "subject": "Judean exiles sitting by the rivers of Babylon beneath poplar trees, harps hung on the branches, the great walls and ziggurat of Babylon in the hazy distance, a mood of longing and quiet hope (Psalm 137)."
+    },
+    "scene-nativity": {
+      "accent": "soft sky blue",
+      "aspect": "16:9",
+      "refs": [
+        "docs/art/reference/mary-v1.jpeg",
+        "docs/art/reference/jesus-v3.jpeg"
+      ],
+      "subject": "Mary (as in the reference portrait) and Joseph of Nazareth, a quiet carpenter in his twenties, with the newborn Jesus in a manger inside a lamp-lit stone cave-stable in Bethlehem, shepherds arriving at the entrance with sheep, a clear starry night outside (Luke 2)."
+    },
+    "scene-sermon-mount": {
+      "accent": "indigo",
+      "aspect": "16:9",
+      "refs": [
+        "docs/art/reference/jesus-v3.jpeg",
+        "docs/art/reference/peter-v1.png",
+        "docs/art/reference/mary-v1.jpeg"
+      ],
+      "subject": "Jesus (as in the reference portrait) seated on a grassy hillside above the Sea of Galilee, teaching a large attentive crowd of first-century Galilean men, women and children; Peter (as in the reference portrait) among the disciples near him; spring wildflowers, morning light (Matthew 5)."
+    },
+    "scene-empty-tomb": {
+      "accent": "indigo and dawn gold",
+      "aspect": "16:9",
+      "refs": [
+        "docs/art/reference/jesus-v3.jpeg",
+        "docs/art/reference/mary-v1.jpeg"
+      ],
+      "subject": "Early dawn in a first-century garden outside Jerusalem: the large rolling stone pushed aside from an empty rock-cut tomb, linen grave cloths visible inside, women disciples carrying spices arriving and stopping in astonishment, first sunlight breaking over the garden (Luke 24:1–3). Hopeful and luminous; no gore."
+    },
+    "scene-paul-voyage": {
+      "accent": "slate blue-grey",
+      "aspect": "16:9",
+      "refs": [
+        "docs/art/reference/paul-v1.jpeg",
+        "docs/art/reference/peter-v1.png"
+      ],
+      "subject": "Paul (as in the reference portrait) standing at the bow of a Roman merchant sailing ship on the open Mediterranean, letter scroll in hand, companions beside him, the coast of a new land and a harbor city on the horizon, carrying the message to the nations (Acts 27–28)."
+    }
   }
 }
