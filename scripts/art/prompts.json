@@ -25,6 +25,23 @@
     "jerusalem": {
       "accent": "limestone white",
       "subject": "Stylized landscape vignette illustration of Jerusalem in the first century AD: the city on its hills seen from the Mount of Olives, Herod's Temple gleaming white and gold on the Temple Mount, thick limestone city walls, the Kidron Valley below and olive trees in the foreground, warm early-morning light. No people in focus; architecture historically grounded for the first century."
+    },
+    "joseph-nazareth": {
+      "accent": "warm umber brown",
+      "subject": "Stylized character portrait illustration of Joseph of Nazareth, a first-century Galilean Jewish craftsman (builder/carpenter) in his late twenties, quiet steady face with a short dark beard and close-cropped dark hair, calm protective expression, strong work-worn hands, wearing a plain undyed tunic with a warm umber-brown mantle, a simple carpenter's adze tucked in his belt, one hand resting on a wooden beam. He is turned to a three-quarter view, looking slightly away as if listening. Background: a modest stone-and-timber workshop in the village of Nazareth with olive trees and hills behind, soft late-afternoon light."
+    },
+    "mary-magdalene": {
+      "accent": "deep madder rose",
+      "subject": "Stylized character portrait illustration of Mary Magdalene, a first-century Galilean Jewish woman in her thirties from the lakeside town of Magdala, a woman of means who supported Jesus' ministry (Luke 8:2–3) and the first witness of the resurrection (John 20), dark eyes, strong intelligent features, dark hair under a fine woven head covering, a composed, luminous expression of wonder, wearing a well-made linen tunic with a deep madder-rose mantle, holding a small alabaster jar of spices at dawn. Not the later 'penitent' legend: no skull, no loose hair, no tears. Background: a garden of olive trees and rock outcrops outside Jerusalem at first light."
+    },
+    "david-youth": {
+      "accent": "crimson",
+      "refs": [
+        "docs/art/reference/david-king-v2.jpeg",
+        "docs/art/reference/mary-v1.jpeg",
+        "docs/art/reference/jesus-v3.jpeg"
+      ],
+      "subject": "Stylized character portrait illustration of David as a shepherd youth of about sixteen in Bethlehem around 1020 BC — the boyhood version of the King David in the first reference image: the same ruddy complexion, wavy auburn hair and bright lively eyes, but beardless with a youthful face and slight build; confident, fearless half-smile; wearing a simple undyed wool shepherd's tunic with a crimson sash, a leather sling looped over one shoulder and a small shepherd's pouch at his side, a lamb near his feet. Background: the hill pastures around Bethlehem with grazing sheep in warm morning light."
     }
   },
   "sceneStyleSuffix": "Style: hand-painted illustration matching the attached reference portraits exactly — simplified, slightly stylized figures built from bold flat-to-soft painted planes with only 3–4 tone steps per color, no photographic detail; strong clean silhouettes; rich warm saturated palette of ochre, terracotta, olive and gold with {ACCENT} as the focal accent; soft directional light. Composition: a wide cinematic scene with the key action centered and generous calm space around it (so it can be slowly panned and zoomed, and the center cropped), loosely painted inside a wide rectangular vignette whose brushed, painterly edges fade into a plain off-white canvas on all four sides. Characters who appear in the attached reference portraits must keep the same face, hair, clothing and accent color as in those references. Dignified, reverent, not cartoonish; historically grounded ancient Near Eastern settings, clothing and architecture. No halos, no text, no frame, no logo. Never depict God the Father as a figure.",
@@ -69,10 +86,11 @@
       "accent": "crimson",
       "aspect": "16:9",
       "refs": [
+        "docs/art/reference/david-youth-v1.png",
         "docs/art/reference/david-king-v2.jpeg",
         "docs/art/reference/mary-v1.jpeg"
       ],
-      "subject": "The young shepherd David — a ruddy, auburn-haired youth of about sixteen, the boyhood version of the David in the reference portrait, beardless, in a simple shepherd's tunic with a crimson sash — faces the giant Philistine warrior Goliath in bronze armor across the Valley of Elah, sling in hand and five smooth stones in his pouch, the armies of Israel and the Philistines watching from the opposite hillsides (1 Samuel 17). The moment before the stone flies; no violence or blood."
+      "subject": "The young shepherd David (as in the youth reference portrait, crimson sash and sling) — faces the giant Philistine warrior Goliath in bronze armor across the Valley of Elah, sling in hand and five smooth stones in his pouch, the armies of Israel and the Philistines watching from the opposite hillsides (1 Samuel 17). The moment before the stone flies; no violence or blood."
     },
     "scene-exile": {
       "accent": "deep blue",
@@ -88,9 +106,10 @@
       "aspect": "16:9",
       "refs": [
         "docs/art/reference/mary-v1.jpeg",
+        "docs/art/reference/joseph-nazareth-v1.png",
         "docs/art/reference/jesus-v3.jpeg"
       ],
-      "subject": "Mary (as in the reference portrait) and Joseph of Nazareth, a quiet carpenter in his twenties, with the newborn Jesus in a manger inside a lamp-lit stone cave-stable in Bethlehem, shepherds arriving at the entrance with sheep, a clear starry night outside (Luke 2)."
+      "subject": "Mary (as in the reference portrait) and Joseph of Nazareth (as in the reference portrait), with the newborn Jesus in a manger inside a lamp-lit stone cave-stable in Bethlehem, shepherds arriving at the entrance with sheep, a clear starry night outside (Luke 2)."
     },
     "scene-sermon-mount": {
       "accent": "indigo",
@@ -106,10 +125,11 @@
       "accent": "indigo and dawn gold",
       "aspect": "16:9",
       "refs": [
-        "docs/art/reference/jesus-v3.jpeg",
-        "docs/art/reference/mary-v1.jpeg"
+        "docs/art/reference/mary-magdalene-v1.png",
+        "docs/art/reference/mary-v1.jpeg",
+        "docs/art/reference/jesus-v3.jpeg"
       ],
-      "subject": "Early dawn in a first-century garden outside Jerusalem: the large rolling stone pushed aside from an empty rock-cut tomb, linen grave cloths visible inside, women disciples carrying spices arriving and stopping in astonishment, first sunlight breaking over the garden (Luke 24:1–3). Hopeful and luminous; no gore."
+      "subject": "Early dawn in a first-century garden outside Jerusalem: the large rolling stone pushed aside from an empty rock-cut tomb, linen grave cloths visible inside, Mary Magdalene (as in the reference portrait) and other women disciples carrying spices arriving and stopping in astonishment, first sunlight breaking over the garden (Luke 24:1–3). Hopeful and luminous; no gore."
     },
     "scene-paul-voyage": {
       "accent": "slate blue-grey",

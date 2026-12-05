@@ -1,0 +1,42 @@
+# Third-party licenses
+
+Myrtle's own code is MIT (see `LICENSE`) and its original writing is CC BY 4.0. This file lists
+everything we use that someone else made. The in-site Credits page (M7) is generated from the same list.
+
+CI policy: permissive code (MIT/BSD/Apache-2.0/ISC/0BSD/CC0) and permissive data (public domain, CC0,
+CC BY) are fine. CC BY-SA data only in its own folder with share-alike noted. No GPL/AGPL code,
+no non-commercial (NC) data.
+
+## Texts and data
+
+| What | Where | License | Credit |
+| --- | --- | --- | --- |
+| Berean Standard Bible | `data/third-party/bsb/` → `data/bible/bsb/` | Public domain | "Berean Standard Bible" — see `data/third-party/bsb/SOURCE.md` |
+| King James Version (1769) | `data/third-party/kjv/` → `data/bible/kjv/` | Public domain (US and most countries); Crown letters patent in the UK | eBible.org / CrossWire Bible Society — see `data/third-party/kjv/SOURCE.md` |
+
+## Fonts (self-hosted via `next/font`)
+
+| Font | License |
+| --- | --- |
+| EB Garamond (Georg Duffner, Octavio Pardo) | SIL Open Font License 1.1 |
+| IM Fell English and IM FELL French Canon (Igino Marini) | SIL Open Font License 1.1 |
+| Geist and Geist Mono (Vercel) | SIL Open Font License 1.1 |
+| Atkinson Hyperlegible Next (Braille Institute) | SIL Open Font License 1.1 |
+
+## Code (runtime dependencies)
+
+| Package | License |
+| --- | --- |
+| next, react, react-dom | MIT |
+| bible-passage-reference-parser (OpenBible.info, Stephen Smith) | MIT |
+| zod, clsx, tailwind-merge, server-only | MIT |
+| lucide-react | ISC |
+
+Development tooling (TypeScript, ESLint, Tailwind, Vitest, Playwright, sharp, tsx) is not shipped and is
+covered by the automated license check in CI (`npm run check:licenses`).
+
+## Imagery
+
+Portrait tokens in `public/art/` are AI-assisted illustrations made for Myrtle (see `docs/ILLUSTRATION_GUIDE.md`
+and `content/art/portraits.json`); they are labelled "illustration" in the UI and are never presented as
+historical likenesses.
