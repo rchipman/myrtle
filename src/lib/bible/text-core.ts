@@ -46,6 +46,10 @@ export function passageText(translation: Translation, ref: string | ParsedRef): 
     .join(" ");
 }
 
+/** Only whitespace and the style of quotation marks are normalised (per the spec). */
+export const normalizeForQuote = (s: string) =>
+  s.replace(/[\u201C\u201D\u201E\u201F\u2033]/g, '"').replace(/[\u2018\u2019\u201A\u201B\u2032]/g, "'").replace(/\s+/g, " ").trim();
+
 /**
  * Whether `quote` is a verbatim excerpt of the passage. An ellipsis (… or ...)
  * may mark omitted words; each piece must then appear, in order, exactly as printed.
@@ -54,9 +58,9 @@ export function passageText(translation: Translation, ref: string | ParsedRef): 
 export function findQuoteMismatch(translation: Translation, ref: string, quote: string): string | null {
   const parsed = parseRef(ref);
   if (!parsed) return `"${ref}" is not a valid reference`;
-  const text = passageText(translation, parsed);
+  const text = normalizeForQuote(passageText(translation, parsed));
   let from = 0;
-  for (const piece of quote.split(/\s*(?:…|\.\.\.)\s*/).map((s) => s.trim()).filter(Boolean)) {
+  for (const piece of normalizeForQuote(quote).split(/\s*(?:…|\.\.\.)\s*/).map((s) => s.trim()).filter(Boolean)) {
     const at = text.indexOf(piece, from);
     if (at < 0) return piece;
     from = at + piece.length;

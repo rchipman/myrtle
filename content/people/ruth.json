@@ -1,0 +1,13 @@
+{
+  "kind": "person",
+  "id": "ruth",
+  "name": "Ruth",
+  "summary": "A Moabite widow who stayed with her mother-in-law Naomi, settled in Bethlehem, married Boaz and became great-grandmother of King David.",
+  "portrait": "ruth",
+  "claims": [
+    { "text": "Ruth came from Moab and married into a family from Bethlehem.", "certainty": "scripture", "refs": ["Ruth 1:1-4"] },
+    { "text": "Ruth was the great-grandmother of King David.", "certainty": "scripture", "refs": ["Ruth 4:13-17"] }
+  ],
+  "tags": { "passages": ["Ruth 1-4", "Matt 1:5"], "people": ["naomi", "boaz", "david"], "places": ["moab", "bethlehem"], "themes": ["loyalty", "redemption"] },
+  "status": "draft"
+}

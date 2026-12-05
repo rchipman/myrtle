@@ -11,7 +11,8 @@
     "typecheck": "next typegen && tsc --noEmit",
     "test": "vitest run",
     "format": "prettier --write .",
-    "import:bible": "tsx scripts/import-bible.ts"
+    "import:bible": "tsx scripts/import-bible.ts",
+    "validate": "tsx scripts/validate/validate.ts"
   },
   "dependencies": {
     "bible-passage-reference-parser": "^4.0.0",

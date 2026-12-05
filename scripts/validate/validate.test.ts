@@ -1,0 +1,116 @@
+import { mkdirSync, mkdtempSync, writeFileSync } from "node:fs";
+import { tmpdir } from "node:os";
+import { join } from "node:path";
+import { describe, expect, it } from "vitest";
+import { loadContent } from "../../src/lib/content/load";
+import { gradeLevel, lintParagraph } from "../../src/lib/content/style";
+import { validate } from "./validate";
+
+type Files = Record<string, unknown>;
+const SOURCES = [{ id: "src-a", title: "A source", author: "Someone", url: "https://example.org/a", accessed: "2026-12-05", type: "reference" }];
+const BOOK = {
+  id: "ruth", osis: "Ruth", title: "Ruth", bigIdea: "A short book about loyal love in hard times.", genre: "history",
+  context: {
+    author: { text: "Unknown author.", certainty: "tradition", sources: ["src-a"] },
+    date: { text: "Debated date.", certainty: "debated", sources: ["src-a"], positions: [
+      { label: "Early", text: "An early date view.", sources: ["src-a"] },
+      { label: "Late", text: "A later date view.", sources: ["src-a"] },
+    ] },
+  },
+  storyPlace: "conquest-judges", readingMinutes: 10,
+  arcs: [{ id: "one", title: "One", range: "Ruth 1" }],
+  tags: { passages: ["Ruth 1"] }, status: "draft",
+};
+const IDEA = {
+  id: "loyal", book: "ruth", arc: "one", order: 1, title: "Loyalty",
+  body: ["Ruth chose to stay with Naomi when she could have gone home."],
+  quotes: [{ ref: "Ruth 1:16", translation: "BSB", text: "wherever you go, I will go" }],
+  whereToRead: ["Ruth 1"], tags: { people: ["ruth"] }, status: "draft",
+};
+const RUTH = { kind: "person", id: "ruth", name: "Ruth", summary: "A Moabite widow who stayed with Naomi.", status: "draft" };
+
+function run(over: Files = {}) {
+  const root = mkdtempSync(join(tmpdir(), "myrtle-content-"));
+  const files: Files = {
+    "sources.json": SOURCES, "people/ruth.json": RUTH, "books/ruth/book.json": BOOK, "books/ruth/ideas/loyal.json": IDEA, ...over,
+  };
+  for (const [p, body] of Object.entries(files)) {
+    if (body === undefined) continue;
+    mkdirSync(join(root, p, ".."), { recursive: true });
+    writeFileSync(join(root, p), typeof body === "string" ? body : JSON.stringify(body));
+  }
+  const { content, issues } = loadContent(root);
+  return [...issues, ...validate(content)].filter((i) => i.level === "error").map((i) => `${i.path ?? ""}: ${i.message}`);
+}
+
+describe("content validator", () => {
+  it("passes good content", () => expect(run()).toEqual([]));
+
+  it("rejects a quote that is not verbatim", () => {
+    const errs = run({ "books/ruth/ideas/loyal.json": { ...IDEA, quotes: [{ ref: "Ruth 1:16", translation: "BSB", text: "whither thou goest, I will go" }] } });
+    expect(errs.join()).toMatch(/quotes\.0\.text: not verbatim BSB/);
+  });
+  it("accepts curly/straight quote and whitespace differences, and ellipses", () => {
+    const text = "But Ruth replied: \"Do not urge me to leave you …   your people will be my people";
+    expect(run({ "books/ruth/ideas/loyal.json": { ...IDEA, quotes: [{ ref: "Ruth 1:16", translation: "BSB", text }] } })).toEqual([]);
+  });
+  it("checks KJV quotes against the KJV", () => {
+    const ok = { ...IDEA, quotes: [{ ref: "Ruth 1:16", translation: "KJV", text: "whither thou goest, I will go" }] };
+    expect(run({ "books/ruth/ideas/loyal.json": ok })).toEqual([]);
+  });
+  it("rejects references that do not exist", () => {
+    const errs = run({ "books/ruth/ideas/loyal.json": { ...IDEA, whereToRead: ["Ruth 5:1"] } });
+    expect(errs.join()).toMatch(/whereToRead\.0: "Ruth 5:1" is not a valid/);
+  });
+  it("rejects unknown tags, sources, arcs and books", () => {
+    const errs = run({
+      "books/ruth/ideas/loyal.json": { ...IDEA, arc: "nope", tags: { people: ["orpah"] }, claims: [{ text: "Some claim here.", certainty: "consensus", sources: ["missing"] }] },
+    }).join("\n");
+    expect(errs).toMatch(/arc: book "ruth" has no arc "nope"/);
+    expect(errs).toMatch(/tags\.people\.0: unknown person "orpah"/);
+    expect(errs).toMatch(/claims\.0\.sources\.0: unknown source "missing"/);
+  });
+  it("enforces certainty rules", () => {
+    const errs = run({
+      "books/ruth/ideas/loyal.json": { ...IDEA, claims: [
+        { text: "No source at all.", certainty: "consensus" },
+        { text: "One position only.", certainty: "debated", sources: ["src-a"], positions: [{ label: "Only", text: "A single view." }] },
+        { text: "Scripture with no ref.", certainty: "scripture" },
+      ] },
+    }).join("\n");
+    expect(errs).toMatch(/'consensus' claim must cite at least one source/);
+    expect(errs).toMatch(/at least two positions/);
+    expect(errs).toMatch(/must cite at least one passage/);
+  });
+  it("rejects duplicate ids and ids that don't match the file name", () => {
+    expect(run({ "people/naomi.json": RUTH }).join("\n")).toMatch(/must match the file name[\s\S]*duplicate person id "ruth"/);
+  });
+  it("rejects an entity filed in the wrong folder, an unknown era, and bad JSON", () => {
+    const errs = run({ "places/ruth.json": { ...RUTH }, "books/ruth/book.json": { ...BOOK, storyPlace: "middle-ages" }, "themes/broken.json": "{ nope" }).join("\n");
+    expect(errs).toMatch(/must have kind "place"/);
+    expect(errs).toMatch(/unknown era "middle-ages"/);
+    expect(errs).toMatch(/invalid JSON/);
+  });
+  it("rejects arcs outside the book", () => {
+    expect(run({ "books/ruth/book.json": { ...BOOK, arcs: [{ id: "one", title: "One", range: "Gen 1" }] } }).join()).toMatch(/outside Ruth/);
+  });
+  it("style-lints prose", () => {
+    const long = Array.from({ length: 95 }, () => "word").join(" ") + ".";
+    const errs = run({ "books/ruth/ideas/loyal.json": { ...IDEA, body: [long, "This undoubtedly proves that the story happened in 1100 BCE."] } }).join("\n");
+    expect(errs).toMatch(/paragraph is 95 words/);
+    expect(errs).toMatch(/overstates certainty/);
+    expect(errs).toMatch(/BC\/AD/);
+  });
+});
+
+describe("style lint", () => {
+  it("estimates reading level", () => {
+    const easy = "Ruth went with Naomi. They walked a long way. They came to Bethlehem. It was the start of the barley harvest. Ruth went out to the fields. She picked up grain. Boaz saw her there.";
+    const hard = "The intergenerational socioeconomic implications of levirate institutions necessitate considerable interpretative sophistication, particularly regarding the theological significance of covenantal faithfulness demonstrated through extraordinary interpersonal commitment and responsibility.";
+    expect(gradeLevel(easy)).toBeLessThan(6);
+    expect(gradeLevel(hard + " " + hard)).toBeGreaterThan(14);
+  });
+  it("flags loaded words as warnings, not errors", () => {
+    expect(lintParagraph("Some call it a legend.")).toEqual([expect.objectContaining({ level: "warning" })]);
+  });
+});

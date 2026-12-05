@@ -1,0 +1,51 @@
+{
+  "id": "ruth",
+  "osis": "Ruth",
+  "title": "Ruth",
+  "bigIdea": "In a dark time, ordinary loyalty and kindness carry a foreign widow into Israel's story, and into the family line of its greatest king.",
+  "genre": "history",
+  "context": {
+    "author": {
+      "text": "The book does not name its author. Jewish tradition in the Talmud credits the prophet Samuel.",
+      "certainty": "tradition",
+      "sources": ["talmud-bava-batra-14b", "wikipedia-book-of-ruth"]
+    },
+    "setting": {
+      "text": "The story is set in the days when the judges ruled, before Israel had kings.",
+      "certainty": "scripture",
+      "refs": ["Ruth 1:1"]
+    },
+    "date": {
+      "text": "When the book was written is debated.",
+      "certainty": "debated",
+      "sources": ["wikipedia-book-of-ruth", "talmud-bava-batra-14b"],
+      "positions": [
+        {
+          "label": "Traditional",
+          "text": "Written by Samuel, not long after the events it tells, around the 11th century BC.",
+          "sources": ["talmud-bava-batra-14b"]
+        },
+        {
+          "label": "Persian period",
+          "text": "Many scholars date it to about 550–330 BC, after the exile, reading its welcome of a foreign woman alongside the debates over intermarriage in Ezra and Nehemiah.",
+          "sources": ["wikipedia-book-of-ruth"]
+        }
+      ]
+    }
+  },
+  "storyPlace": "conquest-judges",
+  "readingMinutes": 10,
+  "arcs": [
+    { "id": "empty", "title": "Leaving Moab with nothing", "range": "Ruth 1" },
+    { "id": "gleaning", "title": "Gleaning in Boaz's field", "range": "Ruth 2" },
+    { "id": "threshing-floor", "title": "At the threshing floor", "range": "Ruth 3" },
+    { "id": "redeemed", "title": "Redeemed at the town gate", "range": "Ruth 4" }
+  ],
+  "tags": {
+    "passages": ["Ruth 1-4"],
+    "people": ["ruth", "naomi", "boaz", "david"],
+    "places": ["moab", "bethlehem"],
+    "themes": ["loyalty", "redemption"]
+  },
+  "status": "draft"
+}
