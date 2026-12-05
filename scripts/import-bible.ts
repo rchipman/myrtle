@@ -50,9 +50,22 @@ export function parseBsb(txt: string): Chapter[] {
     if (!book) throw new Error(`BSB: unknown book name "${m[1]}"`);
     const key = `${book.osis}.${m[2]}`;
     let ch = chapters.get(key);
-    if (!ch) chapters.set(key, (ch = { translation: "BSB", book: book.osis, chapter: Number(m[2]), verses: [] }));
+    if (!ch)
+      chapters.set(
+        key,
+        (ch = {
+          translation: "BSB",
+          book: book.osis,
+          chapter: Number(m[2]),
+          verses: [],
+        }),
+      );
     const text = tidy(m[4]);
-    ch.verses.push(text ? { v: Number(m[3]), text } : { v: Number(m[3]), text: "", omitted: true });
+    ch.verses.push(
+      text
+        ? { v: Number(m[3]), text }
+        : { v: Number(m[3]), text: "", omitted: true },
+    );
   }
   return [...chapters.values()];
 }
@@ -85,15 +98,22 @@ export function parseUsfmBook(usfm: string, book: BookInfo): Chapter[] {
     }
     const [, tag, rest] = marker;
     if (tag === "c") {
-      ch = { translation: "KJV", book: book.osis, chapter: Number(rest), verses: [] };
+      ch = {
+        translation: "KJV",
+        book: book.osis,
+        chapter: Number(rest),
+        verses: [],
+      };
       out.push(ch);
       verse = undefined;
     } else if (tag === "v") {
       const m = rest.match(/^(\d+)\s*(.*)$/);
-      if (!ch || !m) throw new Error(`KJV ${book.osis}: verse outside a chapter: ${line}`);
+      if (!ch || !m)
+        throw new Error(`KJV ${book.osis}: verse outside a chapter: ${line}`);
       verse = { v: Number(m[1]), text: m[2] };
       ch.verses.push(verse);
-      if (pendingHeading) (ch.headings ??= []).push({ before: verse.v, text: pendingHeading });
+      if (pendingHeading)
+        (ch.headings ??= []).push({ before: verse.v, text: pendingHeading });
       pendingHeading = undefined;
     } else if (tag === "d") {
       if (!ch) throw new Error(`KJV ${book.osis}: title outside a chapter`);
@@ -111,25 +131,42 @@ export function parseUsfmBook(usfm: string, book: BookInfo): Chapter[] {
   for (const c of out)
     for (const v of c.verses) {
       v.text = tidy(stripUsfm(v.text));
-      if (v.text.includes("\\")) throw new Error(`KJV ${book.osis} ${c.chapter}:${v.v}: markup left in "${v.text}"`);
-      if (!v.text) throw new Error(`KJV ${book.osis} ${c.chapter}:${v.v}: empty verse`);
+      if (v.text.includes("\\"))
+        throw new Error(
+          `KJV ${book.osis} ${c.chapter}:${v.v}: markup left in "${v.text}"`,
+        );
+      if (!v.text)
+        throw new Error(`KJV ${book.osis} ${c.chapter}:${v.v}: empty verse`);
     }
   return out;
 }
 
 // ---------- write ----------
 
-function write(translation: "bsb" | "kjv", chapters: Chapter[], source: Record<string, string>) {
+function write(
+  translation: "bsb" | "kjv",
+  chapters: Chapter[],
+  source: Record<string, string>,
+) {
   const dir = join(OUT, translation);
   rmSync(dir, { recursive: true, force: true });
   const counts: Record<string, number[]> = {};
   for (const b of BOOKS) {
-    const own = chapters.filter((c) => c.book === b.osis).sort((x, y) => x.chapter - y.chapter);
-    if (own.length !== b.chapters) throw new Error(`${translation} ${b.osis}: ${own.length} chapters, expected ${b.chapters}`);
+    const own = chapters
+      .filter((c) => c.book === b.osis)
+      .sort((x, y) => x.chapter - y.chapter);
+    if (own.length !== b.chapters)
+      throw new Error(
+        `${translation} ${b.osis}: ${own.length} chapters, expected ${b.chapters}`,
+      );
     counts[b.osis] = own.map((c, i) => {
-      if (c.chapter !== i + 1) throw new Error(`${translation} ${b.osis}: chapter ${i + 1} missing`);
+      if (c.chapter !== i + 1)
+        throw new Error(`${translation} ${b.osis}: chapter ${i + 1} missing`);
       c.verses.forEach((v, j) => {
-        if (v.v !== j + 1) throw new Error(`${translation} ${b.osis} ${c.chapter}: verse ${j + 1} missing (found ${v.v})`);
+        if (v.v !== j + 1)
+          throw new Error(
+            `${translation} ${b.osis} ${c.chapter}: verse ${j + 1} missing (found ${v.v})`,
+          );
       });
       mkdirSync(join(dir, b.osis), { recursive: true });
       // one verse per line keeps diffs readable
@@ -139,9 +176,16 @@ function write(translation: "bsb" | "kjv", chapters: Chapter[], source: Record<s
       return c.verses.length;
     });
   }
-  const total = Object.values(counts).flat().reduce((a, n) => a + n, 0);
-  writeFileSync(join(dir, "index.json"), `${JSON.stringify({ translation: translation.toUpperCase(), ...source, verses: total, chapters: counts }, null, 1)}\n`);
-  console.log(`${translation}: ${BOOKS.length} books, ${chapters.length} chapters, ${total} verses`);
+  const total = Object.values(counts)
+    .flat()
+    .reduce((a, n) => a + n, 0);
+  writeFileSync(
+    join(dir, "index.json"),
+    `${JSON.stringify({ translation: translation.toUpperCase(), ...source, verses: total, chapters: counts }, null, 1)}\n`,
+  );
+  console.log(
+    `${translation}: ${BOOKS.length} books, ${chapters.length} chapters, ${total} verses`,
+  );
 }
 
 function main() {
@@ -155,17 +199,28 @@ function main() {
 
   const zip = join(THIRD, "kjv/eng-kjv2006_usfm.zip");
   const zipBuf = readFileSync(zip);
-  const names = execFileSync("unzip", ["-Z1", zip], { encoding: "utf8" }).split("\n");
+  const names = execFileSync("unzip", ["-Z1", zip], { encoding: "utf8" }).split(
+    "\n",
+  );
   const kjv = BOOKS.flatMap((b) => {
-    const name = names.find((n) => new RegExp(`^\\d\\d-${b.usfm}.*\\.usfm$`).test(n));
+    const name = names.find((n) =>
+      new RegExp(`^\\d\\d-${b.usfm}.*\\.usfm$`).test(n),
+    );
     if (!name) throw new Error(`KJV: no USFM file for ${b.usfm}`);
-    return parseUsfmBook(execFileSync("unzip", ["-p", zip, name], { encoding: "utf8", maxBuffer: 64 << 20 }), b);
+    return parseUsfmBook(
+      execFileSync("unzip", ["-p", zip, name], {
+        encoding: "utf8",
+        maxBuffer: 64 << 20,
+      }),
+      b,
+    );
   });
   write("kjv", kjv, {
     source: "https://ebible.org/Scriptures/eng-kjv2006_usfm.zip",
     file: "data/third-party/kjv/eng-kjv2006_usfm.zip",
     sha256: sha256(zipBuf),
-    license: "Public domain (outside the UK; Crown letters patent apply in the UK)",
+    license:
+      "Public domain (outside the UK; Crown letters patent apply in the UK)",
   });
 }
 

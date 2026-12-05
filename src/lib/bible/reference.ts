@@ -47,11 +47,13 @@ export function parseRef(input: string): ParsedRef | null {
   const text = input.trim();
   if (!text) return null;
   const p = getParser().parse(text);
-  const found: Array<{ osis: string; indices: [number, number] }> = p.osis_and_indices();
+  const found: Array<{ osis: string; indices: [number, number] }> =
+    p.osis_and_indices();
   if (found.length === 0) return null;
   // Every character outside the recognised passages must be separators only.
   let rest = text;
-  for (const f of [...found].sort((a, b) => b.indices[0] - a.indices[0])) rest = rest.slice(0, f.indices[0]) + rest.slice(f.indices[1]);
+  for (const f of [...found].sort((a, b) => b.indices[0] - a.indices[0]))
+    rest = rest.slice(0, f.indices[0]) + rest.slice(f.indices[1]);
   if (/[^\s,;.]/.test(rest)) return null;
 
   const osis = found.map((f) => f.osis).join(",");
@@ -59,7 +61,8 @@ export function parseRef(input: string): ParsedRef | null {
     const [a, b = a] = part.split("-");
     return { start: toVerseId(a), end: toVerseId(b) };
   });
-  if (ranges.some((r) => !COUNTS[r.start.book] || !COUNTS[r.end.book])) return null;
+  if (ranges.some((r) => !COUNTS[r.start.book] || !COUNTS[r.end.book]))
+    return null;
   return { input: text, osis, ranges };
 }
 
@@ -75,15 +78,16 @@ export function expandRef(ref: ParsedRef | string): VerseId[] {
     let { book, chapter, verse } = start;
     for (;;) {
       out.push({ book, chapter, verse });
-      if (book === end.book && chapter === end.chapter && verse === end.verse) break;
+      if (book === end.book && chapter === end.chapter && verse === end.verse)
+        break;
       if (verse < COUNTS[book][chapter - 1]) verse++;
       else if (chapter < COUNTS[book].length) {
         chapter++;
         verse = 1;
-      }
-      else {
+      } else {
         const next = BOOKS[bookIndex(book) + 1];
-        if (!next) throw new Error(`range runs past Revelation: ${parsed.input}`);
+        if (!next)
+          throw new Error(`range runs past Revelation: ${parsed.input}`);
         book = next.osis;
         chapter = 1;
         verse = 1;
@@ -104,19 +108,32 @@ export function formatRef(ref: ParsedRef | string): string {
   let prevBook = "";
   let prevChapter = 0;
   for (const { start: s, end: e } of parsed.ranges) {
-    const wholeChapters = s.verse === 1 && e.verse === COUNTS[e.book][e.chapter - 1] && !singleChapter(s.book);
-    const cv = (v: VerseId) => (singleChapter(v.book) ? `${v.verse}` : `${v.chapter}:${v.verse}`);
+    const wholeChapters =
+      s.verse === 1 &&
+      e.verse === COUNTS[e.book][e.chapter - 1] &&
+      !singleChapter(s.book);
+    const cv = (v: VerseId) =>
+      singleChapter(v.book) ? `${v.verse}` : `${v.chapter}:${v.verse}`;
     let label: string;
-    if (s.book !== e.book) label = `${name(s.book)} ${cv(s)}–${name(e.book)} ${cv(e)}`;
-    else if (wholeChapters) label = s.chapter === e.chapter ? `${s.chapter}` : `${s.chapter}–${e.chapter}`;
+    if (s.book !== e.book)
+      label = `${name(s.book)} ${cv(s)}–${name(e.book)} ${cv(e)}`;
+    else if (wholeChapters)
+      label =
+        s.chapter === e.chapter ? `${s.chapter}` : `${s.chapter}–${e.chapter}`;
     else if (s.chapter !== e.chapter) label = `${cv(s)}–${cv(e)}`;
     else if (s.verse === e.verse) label = cv(s);
     else label = `${cv(s)}–${e.verse}`;
 
     if (s.book !== e.book) parts.push(`; ${label}`);
     else if (s.book !== prevBook) parts.push(`; ${name(s.book)} ${label}`);
-    else if (s.chapter === prevChapter && !wholeChapters && !label.includes(":")) parts.push(`, ${label}`);
-    else if (s.chapter === prevChapter && !wholeChapters) parts.push(`, ${label.slice(label.indexOf(":") + 1)}`);
+    else if (
+      s.chapter === prevChapter &&
+      !wholeChapters &&
+      !label.includes(":")
+    )
+      parts.push(`, ${label}`);
+    else if (s.chapter === prevChapter && !wholeChapters)
+      parts.push(`, ${label.slice(label.indexOf(":") + 1)}`);
     else parts.push(`; ${label}`);
     prevBook = e.book;
     prevChapter = e.chapter;
@@ -125,4 +142,5 @@ export function formatRef(ref: ParsedRef | string): string {
 }
 
 /** Sort key for ordering references canonically. */
-export const verseKey = (v: VerseId) => bookIndex(v.book) * 1e6 + v.chapter * 1e3 + v.verse;
+export const verseKey = (v: VerseId) =>
+  bookIndex(v.book) * 1e6 + v.chapter * 1e3 + v.verse;

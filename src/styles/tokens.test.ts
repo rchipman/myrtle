@@ -13,10 +13,16 @@ const css = readFileSync(join(__dirname, "tokens.css"), "utf8");
 function block(selector: string): Record<string, string> {
   const re = /([^{}]+)\{([^}]*)\}/g;
   for (const m of css.matchAll(re)) {
-    const sels = m[1].replace(/\/\*[\s\S]*?\*\//g, "").split(",").map((s) => s.trim());
+    const sels = m[1]
+      .replace(/\/\*[\s\S]*?\*\//g, "")
+      .split(",")
+      .map((s) => s.trim());
     if (sels.includes(selector)) {
       const out: Record<string, string> = {};
-      for (const d of m[2].replace(/\/\*[\s\S]*?\*\//g, "").matchAll(/--([\w-]+)\s*:\s*([^;]+);/g)) out[d[1]] = d[2].trim();
+      for (const d of m[2]
+        .replace(/\/\*[\s\S]*?\*\//g, "")
+        .matchAll(/--([\w-]+)\s*:\s*([^;]+);/g))
+        out[d[1]] = d[2].trim();
       return out;
     }
   }
@@ -35,8 +41,14 @@ function theme(base: string, high?: string) {
 const THEMES = {
   parchment: theme('[data-theme="parchment"]'),
   ink: theme('[data-theme="ink"]'),
-  "parchment-high": theme('[data-theme="parchment"]', '[data-theme="parchment"][data-contrast="high"]'),
-  "ink-high": theme('[data-theme="ink"]', '[data-theme="ink"][data-contrast="high"]'),
+  "parchment-high": theme(
+    '[data-theme="parchment"]',
+    '[data-theme="parchment"][data-contrast="high"]',
+  ),
+  "ink-high": theme(
+    '[data-theme="ink"]',
+    '[data-theme="ink"][data-contrast="high"]',
+  ),
 };
 
 // [foreground, background, minimum ratio]
@@ -70,21 +82,27 @@ describe("high-contrast variants", () => {
 });
 
 describe("reading tokens", () => {
-  const sizes = [1, 2, 3, 4, 5, 6, 7].map((n) => parseFloat(block(`[data-read-size="${n}"]`)["read-size"]));
+  const sizes = [1, 2, 3, 4, 5, 6, 7].map((n) =>
+    parseFloat(block(`[data-read-size="${n}"]`)["read-size"]),
+  );
   it("offer 7 rem-based sizes from ≈16px to ≈28px, strictly increasing", () => {
     expect(sizes[0]).toBe(1);
     expect(sizes[6]).toBe(1.75);
     sizes.slice(1).forEach((s, i) => expect(s).toBeGreaterThan(sizes[i]));
-    for (const n of [1, 7]) expect(block(`[data-read-size="${n}"]`)["read-size"]).toMatch(/rem$/);
+    for (const n of [1, 7])
+      expect(block(`[data-read-size="${n}"]`)["read-size"]).toMatch(/rem$/);
   });
   it("keep line length within 55–80 characters", () => {
     for (const m of ["narrow", "medium", "wide"]) {
-      const ch = parseFloat(block(`[data-read-measure="${m}"]`)["read-measure"]);
+      const ch = parseFloat(
+        block(`[data-read-measure="${m}"]`)["read-measure"],
+      );
       expect(ch).toBeGreaterThanOrEqual(55);
       expect(ch).toBeLessThanOrEqual(80);
     }
   });
   it("define every typeface option", () => {
-    for (const f of ["serif", "sans", "legible"]) expect(block(`[data-read-face="${f}"]`)["read-font"]).toBeTruthy();
+    for (const f of ["serif", "sans", "legible"])
+      expect(block(`[data-read-face="${f}"]`)["read-font"]).toBeTruthy();
   });
 });

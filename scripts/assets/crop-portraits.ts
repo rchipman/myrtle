@@ -9,14 +9,24 @@ import { readFileSync, mkdirSync } from "node:fs";
 import path from "node:path";
 import sharp from "sharp";
 
-type Entry = { id: string; source: string; focus: [number, number]; review: string };
+type Entry = {
+  id: string;
+  source: string;
+  focus: [number, number];
+  review: string;
+};
 type Manifest = {
-  defaults: { medallion: { cx: number; cy: number; size: number }; bust: { size: number; dy: number } };
+  defaults: {
+    medallion: { cx: number; cy: number; size: number };
+    bust: { size: number; dy: number };
+  };
   portraits: Entry[];
 };
 
 const root = process.cwd();
-const manifest = JSON.parse(readFileSync(path.join(root, "content/art/portraits.json"), "utf8")) as Manifest;
+const manifest = JSON.parse(
+  readFileSync(path.join(root, "content/art/portraits.json"), "utf8"),
+) as Manifest;
 const outDir = path.join(root, "public/art/portraits");
 mkdirSync(outDir, { recursive: true });
 

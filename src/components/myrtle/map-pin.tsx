@@ -37,10 +37,17 @@ export function MapPin({
   className?: string;
 }) {
   return (
-    <span className={cn("inline-flex flex-col items-center", className)} title={`${name} — ${CONFIDENCE_LABEL[confidence]}`}>
+    <span
+      className={cn("inline-flex flex-col items-center", className)}
+      title={`${name} — ${CONFIDENCE_LABEL[confidence]}`}
+    >
       <span
         className="relative rounded-full p-[3px]"
-        style={{ border: `2px ${RING[confidence]} var(--fg)`, background: "var(--bg)", opacity: confidence === "unknown" ? 0.7 : 1 }}
+        style={{
+          border: `2px ${RING[confidence]} var(--fg)`,
+          background: "var(--bg)",
+          opacity: confidence === "unknown" ? 0.7 : 1,
+        }}
       >
         {portrait ? (
           <Portrait id={portrait} size={size} variant="bust" locked={locked} />
@@ -52,7 +59,9 @@ export function MapPin({
           className="absolute left-1/2 -bottom-[7px] size-0 -translate-x-1/2 border-x-[6px] border-t-[7px] border-x-transparent border-t-fg"
         />
       </span>
-      <span className="mt-2 rounded-sm bg-bg/85 px-1 font-sans text-xs font-semibold text-fg">{name}</span>
+      <span className="mt-2 rounded-sm bg-bg/85 px-1 font-sans text-xs font-semibold text-fg">
+        {name}
+      </span>
       <span className="sr-only">, {CONFIDENCE_LABEL[confidence]}</span>
     </span>
   );

@@ -41,12 +41,55 @@ export const SOURCES: Source[] = [
 ];
 
 export const ENTITIES: EntityView[] = [
-  { id: "ruth", kind: "person", name: "Ruth", summary: "A Moabite widow who chose Naomi's people and God, and became great-grandmother of King David.", portrait: "ruth", accent: accent("ruth"), dates: "c. 1100 BC", certainty: "scripture" },
-  { id: "david", kind: "person", name: "David", summary: "Shepherd, poet and king of Israel; Ruth's great-grandson.", portrait: "david", accent: accent("david"), dates: "c. 1000 BC", certainty: "scripture" },
-  { id: "jerusalem", kind: "place", name: "Jerusalem", summary: "The city David made his capital; later the site of the Temple.", portrait: "jerusalem", accent: accent("jerusalem"), certainty: "consensus" },
-  { id: "moab", kind: "place", name: "Moab", summary: "Highlands east of the Dead Sea; Ruth's homeland.", certainty: "consensus" },
-  { id: "loyalty", kind: "theme", name: "Loyal love (hesed)", summary: "Steadfast, covenant kindness — love that keeps its promises." },
-  { id: "threshing-floor", kind: "object", name: "Threshing floor", summary: "Flat, hard ground where harvested grain was beaten and winnowed." },
+  {
+    id: "ruth",
+    kind: "person",
+    name: "Ruth",
+    summary:
+      "A Moabite widow who chose Naomi's people and God, and became great-grandmother of King David.",
+    portrait: "ruth",
+    accent: accent("ruth"),
+    dates: "c. 1100 BC",
+    certainty: "scripture",
+  },
+  {
+    id: "david",
+    kind: "person",
+    name: "David",
+    summary: "Shepherd, poet and king of Israel; Ruth's great-grandson.",
+    portrait: "david",
+    accent: accent("david"),
+    dates: "c. 1000 BC",
+    certainty: "scripture",
+  },
+  {
+    id: "jerusalem",
+    kind: "place",
+    name: "Jerusalem",
+    summary: "The city David made his capital; later the site of the Temple.",
+    portrait: "jerusalem",
+    accent: accent("jerusalem"),
+    certainty: "consensus",
+  },
+  {
+    id: "moab",
+    kind: "place",
+    name: "Moab",
+    summary: "Highlands east of the Dead Sea; Ruth's homeland.",
+    certainty: "consensus",
+  },
+  {
+    id: "loyalty",
+    kind: "theme",
+    name: "Loyal love (hesed)",
+    summary: "Steadfast, covenant kindness — love that keeps its promises.",
+  },
+  {
+    id: "threshing-floor",
+    kind: "object",
+    name: "Threshing floor",
+    summary: "Flat, hard ground where harvested grain was beaten and winnowed.",
+  },
 ];
 
 const RUTH_BSB = {
@@ -76,18 +119,38 @@ export const IDEA: IdeaCardView = {
   quotes: [{ quote: RUTH_BSB, alternate: RUTH_KJV }],
   whereToRead: ["Ruth 1:1-22", "Ruth 4:13-22"],
   claims: [
-    { text: "Ruth was from Moab and married into Naomi's family.", certainty: "scripture", refs: ["Ruth 1:4"], sources: [], positions: [] },
+    {
+      text: "Ruth was from Moab and married into Naomi's family.",
+      certainty: "scripture",
+      refs: ["Ruth 1:4"],
+      sources: [],
+      positions: [],
+    },
     {
       text: "When the book of Ruth was written.",
       certainty: "debated",
       refs: [],
       sources: ["fixture-reference"],
       positions: [
-        { label: "Monarchy era", text: "Written during or soon after David's reign, given the genealogy's focus on him.", sources: ["fixture-reference"] },
-        { label: "After the exile", text: "Written after the return, perhaps as a voice for welcoming outsiders.", sources: ["fixture-reference"] },
+        {
+          label: "Monarchy era",
+          text: "Written during or soon after David's reign, given the genealogy's focus on him.",
+          sources: ["fixture-reference"],
+        },
+        {
+          label: "After the exile",
+          text: "Written after the return, perhaps as a voice for welcoming outsiders.",
+          sources: ["fixture-reference"],
+        },
       ],
     },
-    { text: "Jewish tradition reads Ruth at the festival of Shavuot (Weeks), the barley-to-wheat harvest season.", certainty: "tradition", refs: [], sources: ["fixture-reference"], positions: [] },
+    {
+      text: "Jewish tradition reads Ruth at the festival of Shavuot (Weeks), the barley-to-wheat harvest season.",
+      certainty: "tradition",
+      refs: [],
+      sources: ["fixture-reference"],
+      positions: [],
+    },
   ],
   sources: SOURCES,
   entities: ENTITIES,
@@ -95,16 +158,51 @@ export const IDEA: IdeaCardView = {
 };
 
 export const STATIONS = [
-  { number: 1, place: "Ur", title: "A call to leave", portrait: "abraham", locked: false },
-  { number: 2, place: "Egypt", title: "Out of slavery", portrait: "moses", locked: false, current: true },
-  { number: 3, place: "Jerusalem", title: "The city of David", portrait: "jerusalem", locked: true },
-  { number: 4, place: "Galilee", title: "Follow me", portrait: "peter", locked: true },
+  {
+    number: 1,
+    place: "Ur",
+    title: "A call to leave",
+    portrait: "abraham",
+    locked: false,
+  },
+  {
+    number: 2,
+    place: "Egypt",
+    title: "Out of slavery",
+    portrait: "moses",
+    locked: false,
+    current: true,
+  },
+  {
+    number: 3,
+    place: "Jerusalem",
+    title: "The city of David",
+    portrait: "jerusalem",
+    locked: true,
+  },
+  {
+    number: 4,
+    place: "Galilee",
+    title: "Follow me",
+    portrait: "peter",
+    locked: true,
+  },
 ];
 
 export const SHELF = [
-  { id: "jerusalem", name: "Jerusalem", portrait: "jerusalem", collected: true },
+  {
+    id: "jerusalem",
+    name: "Jerusalem",
+    portrait: "jerusalem",
+    collected: true,
+  },
   { id: "ark", name: "Noah's ark", portrait: "noah", collected: true },
-  { id: "staff", name: "Shepherd's staff", portrait: "david", collected: false },
+  {
+    id: "staff",
+    name: "Shepherd's staff",
+    portrait: "david",
+    collected: false,
+  },
   { id: "scroll", name: "Dead Sea Scrolls", collected: false },
   { id: "cylinder", name: "Cyrus Cylinder", collected: false },
 ];

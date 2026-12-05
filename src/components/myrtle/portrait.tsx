@@ -34,17 +34,31 @@ export function Portrait({
   readingScale?: boolean;
 }) {
   const asset = getPortrait(id);
-  if (!asset) return <PortraitPlaceholder size={size} label={alt ?? id} className={className} />;
+  if (!asset)
+    return (
+      <PortraitPlaceholder
+        size={size}
+        label={alt ?? id}
+        className={className}
+      />
+    );
   const ringWidth = !ring ? 0 : Math.max(1.5, Math.round(size * 0.035));
   return (
     <span
       className={cn("relative inline-block shrink-0 rounded-full", className)}
       style={{
-        width: readingScale ? `calc(${size / 16}rem * var(--read-scale, 1))` : size,
-        height: readingScale ? `calc(${size / 16}rem * var(--read-scale, 1))` : size,
+        width: readingScale
+          ? `calc(${size / 16}rem * var(--read-scale, 1))`
+          : size,
+        height: readingScale
+          ? `calc(${size / 16}rem * var(--read-scale, 1))`
+          : size,
         padding: ringWidth,
         background: "var(--medallion-canvas)",
-        boxShadow: accentRing && !locked ? `0 0 0 ${Math.max(1.5, size * 0.03)}px ${asset.accent}` : undefined,
+        boxShadow:
+          accentRing && !locked
+            ? `0 0 0 ${Math.max(1.5, size * 0.03)}px ${asset.accent}`
+            : undefined,
       }}
     >
       <Image
@@ -62,7 +76,15 @@ export function Portrait({
 }
 
 /** Clean typographic placeholder for entities without art yet. */
-export function PortraitPlaceholder({ size, label, className }: { size: number; label: string; className?: string }) {
+export function PortraitPlaceholder({
+  size,
+  label,
+  className,
+}: {
+  size: number;
+  label: string;
+  className?: string;
+}) {
   return (
     <span
       aria-hidden

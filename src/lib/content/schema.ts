@@ -7,7 +7,9 @@
  */
 import { z } from "zod";
 
-export const Id = z.string().regex(/^[a-z0-9]+(?:-[a-z0-9]+)*$/, "ids are kebab-case");
+export const Id = z
+  .string()
+  .regex(/^[a-z0-9]+(?:-[a-z0-9]+)*$/, "ids are kebab-case");
 
 /** A human-readable scripture reference, e.g. "Ruth 1:16-17" or "Gen 12:1-3; 15:5". Parsed by src/lib/bible/reference.ts. */
 export const Ref = z.string().min(3);
@@ -17,16 +19,29 @@ export type Status = z.infer<typeof Status>;
 
 // ---------- Evidence ----------
 
-export const CERTAINTY_LEVELS = ["scripture", "consensus", "debated", "tradition", "speculative"] as const;
+export const CERTAINTY_LEVELS = [
+  "scripture",
+  "consensus",
+  "debated",
+  "tradition",
+  "speculative",
+] as const;
 export const Certainty = z.enum(CERTAINTY_LEVELS);
 export type Certainty = z.infer<typeof Certainty>;
 
-export const SourceType = z.enum(["primary", "scholarly", "museum", "reference"]);
+export const SourceType = z.enum([
+  "primary",
+  "scholarly",
+  "museum",
+  "reference",
+]);
 export const Source = z.object({
   id: Id,
   title: z.string().min(2),
   author: z.string().min(2), // person or organisation
-  year: z.union([z.number().int(), z.string().regex(/^\d{4}(–\d{4})?$/)]).optional(),
+  year: z
+    .union([z.number().int(), z.string().regex(/^\d{4}(–\d{4})?$/)])
+    .optional(),
   publisher: z.string().optional(),
   url: z.url(),
   accessed: z.iso.date(),
@@ -55,11 +70,20 @@ export const Claim = z
   })
   .superRefine((c, ctx) => {
     if (c.certainty === "scripture" && c.refs.length === 0)
-      ctx.addIssue({ code: "custom", message: "a 'scripture' claim must cite at least one passage (refs)" });
+      ctx.addIssue({
+        code: "custom",
+        message: "a 'scripture' claim must cite at least one passage (refs)",
+      });
     if (c.certainty !== "scripture" && c.sources.length === 0)
-      ctx.addIssue({ code: "custom", message: `a '${c.certainty}' claim must cite at least one source` });
+      ctx.addIssue({
+        code: "custom",
+        message: `a '${c.certainty}' claim must cite at least one source`,
+      });
     if (c.certainty === "debated" && c.positions.length < 2)
-      ctx.addIssue({ code: "custom", message: "a 'debated' claim must list at least two positions" });
+      ctx.addIssue({
+        code: "custom",
+        message: "a 'debated' claim must list at least two positions",
+      });
   });
 export type Claim = z.infer<typeof Claim>;
 
@@ -73,7 +97,10 @@ export const TimeRange = z
     note: z.string().optional(),
   })
   .refine((t) => t.from <= t.to, "time.from must be ≤ time.to")
-  .refine((t) => t.from !== 0 && t.to !== 0, "there is no year 0 (use -1 for 1 BC, 1 for AD 1)");
+  .refine(
+    (t) => t.from !== 0 && t.to !== 0,
+    "there is no year 0 (use -1 for 1 BC, 1 for AD 1)",
+  );
 
 /** Knowledge-graph tags carried by every content item. */
 export const Tags = z.object({
@@ -116,7 +143,12 @@ const entityBase = {
 };
 
 export const Person = z.object({ ...entityBase, kind: z.literal("person") });
-export const LocationConfidence = z.enum(["certain", "likely", "uncertain", "unknown"]);
+export const LocationConfidence = z.enum([
+  "certain",
+  "likely",
+  "uncertain",
+  "unknown",
+]);
 export const Place = z.object({
   ...entityBase,
   kind: z.literal("place"),
@@ -136,14 +168,27 @@ export const ObjectEntity = z.object({
 });
 export const Theme = z.object({ ...entityBase, kind: z.literal("theme") });
 
-export const Entity = z.discriminatedUnion("kind", [Person, Place, ObjectEntity, Theme]);
+export const Entity = z.discriminatedUnion("kind", [
+  Person,
+  Place,
+  ObjectEntity,
+  Theme,
+]);
 export type Entity = z.infer<typeof Entity>;
 export type Person = z.infer<typeof Person>;
 export type Place = z.infer<typeof Place>;
 
 // ---------- Books, arcs, ideas, quizzes ----------
 
-export const GENRES = ["law", "history", "wisdom", "prophets", "gospels-acts", "letters", "apocalypse"] as const;
+export const GENRES = [
+  "law",
+  "history",
+  "wisdom",
+  "prophets",
+  "gospels-acts",
+  "letters",
+  "apocalypse",
+] as const;
 
 export const Book = z.object({
   id: Id, // e.g. "ruth"

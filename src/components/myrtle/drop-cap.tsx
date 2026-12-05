@@ -27,7 +27,12 @@ export function DropCapParagraph({
     <p className={cn("dropcap-p", className)}>
       <span className="dropcap" data-level={level}>
         {level === "illuminated" && (
-          <svg aria-hidden className="dropcap-sprig" viewBox="40 40 170 320" preserveAspectRatio="xMidYMid meet">
+          <svg
+            aria-hidden
+            className="dropcap-sprig"
+            viewBox="40 40 170 320"
+            preserveAspectRatio="xMidYMid meet"
+          >
             <SprigPaths />
           </svg>
         )}

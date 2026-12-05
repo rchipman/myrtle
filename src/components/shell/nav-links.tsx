@@ -17,7 +17,9 @@ export function NavLinks() {
             aria-current={active(n.href) ? "page" : undefined}
             className={cn(
               "rounded-full px-2 py-1.5 transition-colors sm:px-3",
-              active(n.href) ? "bg-surface-sunken font-medium text-fg" : "text-fg-muted hover:text-fg",
+              active(n.href)
+                ? "bg-surface-sunken font-medium text-fg"
+                : "text-fg-muted hover:text-fg",
             )}
           >
             {n.label}
@@ -31,7 +33,9 @@ export function NavLinks() {
           aria-current={active(JOURNEY.href) ? "page" : undefined}
           className={cn(
             "rounded-full border px-2.5 py-1.5 transition-colors sm:px-3",
-            active(JOURNEY.href) ? "border-fg font-medium text-fg" : "border-rule text-fg-muted hover:border-fg-muted hover:text-fg",
+            active(JOURNEY.href)
+              ? "border-fg font-medium text-fg"
+              : "border-rule text-fg-muted hover:border-fg-muted hover:text-fg",
           )}
         >
           {JOURNEY.label}

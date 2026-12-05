@@ -16,7 +16,14 @@ describe("parseRef", () => {
     expect(parseRef(input)?.osis).toBe(osis);
   });
 
-  it.each(["Ruth 5:1", "John 3:99", "Hezekiah 1:1", "", "see Ruth 1:16 for more", "Ruth 1:16 and then"])("rejects %j", (input) => {
+  it.each([
+    "Ruth 5:1",
+    "John 3:99",
+    "Hezekiah 1:1",
+    "",
+    "see Ruth 1:16 for more",
+    "Ruth 1:16 and then",
+  ])("rejects %j", (input) => {
     expect(isValidRef(input)).toBe(false);
   });
 });
@@ -27,11 +34,19 @@ describe("expandRef", () => {
   });
   it("crosses chapter boundaries using real verse counts", () => {
     const vs = expandRef("Ruth 1:21-2:2");
-    expect(vs.map((v) => `${v.chapter}:${v.verse}`)).toEqual(["1:21", "1:22", "2:1", "2:2"]);
+    expect(vs.map((v) => `${v.chapter}:${v.verse}`)).toEqual([
+      "1:21",
+      "1:22",
+      "2:1",
+      "2:2",
+    ]);
   });
   it("crosses book boundaries", () => {
     const vs = expandRef("Mal 4:6-Matt 1:1");
-    expect(vs.map((v) => `${v.book}.${v.chapter}.${v.verse}`)).toEqual(["Mal.4.6", "Matt.1.1"]);
+    expect(vs.map((v) => `${v.book}.${v.chapter}.${v.verse}`)).toEqual([
+      "Mal.4.6",
+      "Matt.1.1",
+    ]);
   });
   it("covers a whole book", () => {
     expect(expandRef("Ruth")).toHaveLength(85);

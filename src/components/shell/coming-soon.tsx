@@ -1,7 +1,15 @@
 import Link from "next/link";
 
 /** Placeholder for a door that opens in a later milestone. */
-export function ComingSoon({ title, blurb, milestone }: { title: string; blurb: string; milestone: string }) {
+export function ComingSoon({
+  title,
+  blurb,
+  milestone,
+}: {
+  title: string;
+  blurb: string;
+  milestone: string;
+}) {
   return (
     <section className="max-w-2xl py-10">
       <h1 className="font-serif text-4xl font-medium">{title}</h1>

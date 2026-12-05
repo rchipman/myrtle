@@ -19,11 +19,20 @@ export type ChapterData = {
 const DATA = join(process.cwd(), "data/bible");
 const cache = new Map<string, ChapterData>();
 
-export function getChapter(translation: Translation, book: string, chapter: number): ChapterData {
+export function getChapter(
+  translation: Translation,
+  book: string,
+  chapter: number,
+): ChapterData {
   const key = `${translation}/${book}/${chapter}`;
   let ch = cache.get(key);
   if (!ch) {
-    ch = JSON.parse(readFileSync(join(DATA, translation.toLowerCase(), book, `${chapter}.json`), "utf8")) as ChapterData;
+    ch = JSON.parse(
+      readFileSync(
+        join(DATA, translation.toLowerCase(), book, `${chapter}.json`),
+        "utf8",
+      ),
+    ) as ChapterData;
     cache.set(key, ch);
   }
   return ch;
@@ -39,7 +48,10 @@ export function getPassage(translation: Translation, ref: string | ParsedRef) {
 }
 
 /** Plain text of a passage, verses joined by a space, omitted verses skipped. */
-export function passageText(translation: Translation, ref: string | ParsedRef): string {
+export function passageText(
+  translation: Translation,
+  ref: string | ParsedRef,
+): string {
   return getPassage(translation, ref)
     .filter((v) => !v.omitted)
     .map((v) => v.text)
@@ -48,19 +60,30 @@ export function passageText(translation: Translation, ref: string | ParsedRef): 
 
 /** Only whitespace and the style of quotation marks are normalised (per the spec). */
 export const normalizeForQuote = (s: string) =>
-  s.replace(/[\u201C\u201D\u201E\u201F\u2033]/g, '"').replace(/[\u2018\u2019\u201A\u201B\u2032]/g, "'").replace(/\s+/g, " ").trim();
+  s
+    .replace(/[\u201C\u201D\u201E\u201F\u2033]/g, '"')
+    .replace(/[\u2018\u2019\u201A\u201B\u2032]/g, "'")
+    .replace(/\s+/g, " ")
+    .trim();
 
 /**
  * Whether `quote` is a verbatim excerpt of the passage. An ellipsis (… or ...)
  * may mark omitted words; each piece must then appear, in order, exactly as printed.
  * Returns the first piece that doesn't match, or null when the quote is verbatim.
  */
-export function findQuoteMismatch(translation: Translation, ref: string, quote: string): string | null {
+export function findQuoteMismatch(
+  translation: Translation,
+  ref: string,
+  quote: string,
+): string | null {
   const parsed = parseRef(ref);
   if (!parsed) return `"${ref}" is not a valid reference`;
   const text = normalizeForQuote(passageText(translation, parsed));
   let from = 0;
-  for (const piece of normalizeForQuote(quote).split(/\s*(?:…|\.\.\.)\s*/).map((s) => s.trim()).filter(Boolean)) {
+  for (const piece of normalizeForQuote(quote)
+    .split(/\s*(?:…|\.\.\.)\s*/)
+    .map((s) => s.trim())
+    .filter(Boolean)) {
     const at = text.indexOf(piece, from);
     if (at < 0) return piece;
     from = at + piece.length;

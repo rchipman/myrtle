@@ -5,7 +5,8 @@ import "./globals.css";
 
 export const metadata: Metadata = {
   title: { default: "Myrtle", template: "%s · Myrtle" },
-  description: "The whole story of the Bible — its people, places and big ideas — told clearly, with the evidence shown.",
+  description:
+    "The whole story of the Bible — its people, places and big ideas — told clearly, with the evidence shown.",
 };
 
 export const viewport: Viewport = {
@@ -22,7 +23,12 @@ export const viewport: Viewport = {
  */
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
-    <html lang="en" data-theme="parchment" className={fontVariables} suppressHydrationWarning>
+    <html
+      lang="en"
+      data-theme="parchment"
+      className={fontVariables}
+      suppressHydrationWarning
+    >
       <head>
         <script dangerouslySetInnerHTML={{ __html: themeBootScript }} />
       </head>

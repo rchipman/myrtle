@@ -25,10 +25,22 @@ const DEFAULTS: Settings = {
   contrast: "normal",
 };
 
-const CONTROLS: Array<{ key: keyof Settings; label: string; options: string[] }> = [
+const CONTROLS: Array<{
+  key: keyof Settings;
+  label: string;
+  options: string[];
+}> = [
   { key: "size", label: "Size", options: ["1", "2", "3", "4", "5", "6", "7"] },
-  { key: "leading", label: "Line spacing", options: ["compact", "normal", "relaxed"] },
-  { key: "measure", label: "Line length", options: ["narrow", "medium", "wide"] },
+  {
+    key: "leading",
+    label: "Line spacing",
+    options: ["compact", "normal", "relaxed"],
+  },
+  {
+    key: "measure",
+    label: "Line length",
+    options: ["narrow", "medium", "wide"],
+  },
   { key: "face", label: "Typeface", options: ["serif", "sans", "legible"] },
   { key: "scripture", label: "Scripture", options: ["classic", "follow"] },
   { key: "align", label: "Alignment", options: ["left", "justify"] },
@@ -41,14 +53,22 @@ const CONTROLS: Array<{ key: keyof Settings; label: string; options: string[] }>
  * attributes on a scoped container, to prove every reading surface follows the
  * --read-* tokens.
  */
-export function ReadingPreview({ children, theme }: { children: ReactNode; theme: "parchment" | "ink" }) {
+export function ReadingPreview({
+  children,
+  theme,
+}: {
+  children: ReactNode;
+  theme: "parchment" | "ink";
+}) {
   const [s, set] = useState<Settings>(DEFAULTS);
   return (
     <div>
       <div className="mb-6 grid gap-x-6 gap-y-3 rounded-xl border border-rule bg-surface p-4 font-sans text-xs sm:grid-cols-2 lg:grid-cols-4">
         {CONTROLS.map((c) => (
           <fieldset key={c.key}>
-            <legend className="mb-1 font-semibold text-fg-muted">{c.label}</legend>
+            <legend className="mb-1 font-semibold text-fg-muted">
+              {c.label}
+            </legend>
             <div className="flex flex-wrap gap-1">
               {c.options.map((o) => (
                 <button
@@ -58,7 +78,9 @@ export function ReadingPreview({ children, theme }: { children: ReactNode; theme
                   onClick={() => set({ ...s, [c.key]: o })}
                   className={cn(
                     "rounded-full border px-2 py-0.5",
-                    s[c.key] === o ? "border-fill-strong bg-fill-strong text-fg-inverse" : "border-rule hover:border-fg-muted",
+                    s[c.key] === o
+                      ? "border-fill-strong bg-fill-strong text-fg-inverse"
+                      : "border-rule hover:border-fg-muted",
                   )}
                 >
                   {o}

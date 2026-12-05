@@ -6,9 +6,15 @@ export function ClaimLine({ claim }: { claim: Claim }) {
   return (
     <div className="font-sans text-sm leading-relaxed">
       <p>
-        <CertaintyBadge level={claim.certainty} compact className="mr-1.5 -translate-y-px" />
+        <CertaintyBadge
+          level={claim.certainty}
+          compact
+          className="mr-1.5 -translate-y-px"
+        />
         {claim.text}
-        {claim.refs.length > 0 && <span className="text-fg-muted"> ({claim.refs.join("; ")})</span>}
+        {claim.refs.length > 0 && (
+          <span className="text-fg-muted"> ({claim.refs.join("; ")})</span>
+        )}
       </p>
       {claim.positions.length > 0 && (
         <ul className="mt-1.5 space-y-1 border-l border-dashed border-rule-strong pl-3 text-fg-muted">

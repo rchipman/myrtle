@@ -26,9 +26,20 @@ export function JourneyStation({
 }) {
   return (
     <figure className="flex w-32 flex-col items-center text-center">
-      <span className={cn("relative rounded-full", current && "ring-2 ring-fg ring-offset-4 ring-offset-bg")}>
+      <span
+        className={cn(
+          "relative rounded-full",
+          current && "ring-2 ring-fg ring-offset-4 ring-offset-bg",
+        )}
+      >
         {portrait ? (
-          <Portrait id={portrait} size={size} variant="medallion" locked={locked} alt="" />
+          <Portrait
+            id={portrait}
+            size={size}
+            variant="medallion"
+            locked={locked}
+            alt=""
+          />
         ) : (
           <PortraitPlaceholder size={size} label={place} />
         )}
@@ -39,9 +50,20 @@ export function JourneyStation({
         )}
       </span>
       <figcaption className="mt-3 font-sans">
-        <span className="block text-[0.6875rem] tracking-[0.14em] text-fg-muted uppercase">Station {number}</span>
-        <span className={cn("block font-serif text-lg leading-tight", locked ? "text-fg-muted" : "text-fg")}>{place}</span>
-        <span className="mt-0.5 block text-xs text-fg-muted">{locked ? "Not yet reached" : title}</span>
+        <span className="block text-[0.6875rem] tracking-[0.14em] text-fg-muted uppercase">
+          Station {number}
+        </span>
+        <span
+          className={cn(
+            "block font-serif text-lg leading-tight",
+            locked ? "text-fg-muted" : "text-fg",
+          )}
+        >
+          {place}
+        </span>
+        <span className="mt-0.5 block text-xs text-fg-muted">
+          {locked ? "Not yet reached" : title}
+        </span>
       </figcaption>
     </figure>
   );

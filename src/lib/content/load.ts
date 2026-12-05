@@ -17,7 +17,12 @@ import { z } from "zod";
 import { Book, Entity, KeyIdea, PortraitAsset, Quiz, Source } from "./schema";
 
 export type Located<T> = T & { file: string };
-export type Issue = { file: string; path?: string; message: string; level: "error" | "warning" };
+export type Issue = {
+  file: string;
+  path?: string;
+  message: string;
+  level: "error" | "warning";
+};
 
 export type Content = {
   sources: Located<Source>[];
@@ -28,50 +33,111 @@ export type Content = {
   portraits: Located<PortraitAsset>[];
 };
 
-const ENTITY_DIRS = { people: "person", places: "place", objects: "object", themes: "theme" } as const;
+const ENTITY_DIRS = {
+  people: "person",
+  places: "place",
+  objects: "object",
+  themes: "theme",
+} as const;
 
-export function loadContent(root = join(process.cwd(), "content")): { content: Content; issues: Issue[] } {
+export function loadContent(root = join(process.cwd(), "content")): {
+  content: Content;
+  issues: Issue[];
+} {
   const issues: Issue[] = [];
-  const content: Content = { sources: [], entities: [], books: [], ideas: [], quizzes: [], portraits: [] };
+  const content: Content = {
+    sources: [],
+    entities: [],
+    books: [],
+    ideas: [],
+    quizzes: [],
+    portraits: [],
+  };
   const rel = (f: string) => relative(process.cwd(), f);
 
-  function read<S extends z.ZodType>(file: string, schema: S): z.infer<S> | undefined {
+  function read<S extends z.ZodType>(
+    file: string,
+    schema: S,
+  ): z.infer<S> | undefined {
     let raw: unknown;
     try {
       raw = JSON.parse(readFileSync(file, "utf8"));
     } catch (e) {
-      issues.push({ file: rel(file), message: `invalid JSON: ${(e as Error).message}`, level: "error" });
+      issues.push({
+        file: rel(file),
+        message: `invalid JSON: ${(e as Error).message}`,
+        level: "error",
+      });
       return;
     }
     const r = schema.safeParse(raw);
     if (!r.success) {
-      for (const i of r.error.issues) issues.push({ file: rel(file), path: i.path.join("."), message: i.message, level: "error" });
+      for (const i of r.error.issues)
+        issues.push({
+          file: rel(file),
+          path: i.path.join("."),
+          message: i.message,
+          level: "error",
+        });
       return;
     }
     return r.data;
   }
-  const jsonFiles = (dir: string) => (existsSync(dir) ? readdirSync(dir).filter((f) => f.endsWith(".json")).sort().map((f) => join(dir, f)) : []);
+  const jsonFiles = (dir: string) =>
+    existsSync(dir)
+      ? readdirSync(dir)
+          .filter((f) => f.endsWith(".json"))
+          .sort()
+          .map((f) => join(dir, f))
+      : [];
   const idMatchesFile = (file: string, id: string) => {
-    if (basename(file, ".json") !== id) issues.push({ file: rel(file), path: "id", message: `id "${id}" must match the file name`, level: "error" });
+    if (basename(file, ".json") !== id)
+      issues.push({
+        file: rel(file),
+        path: "id",
+        message: `id "${id}" must match the file name`,
+        level: "error",
+      });
   };
 
   const sourcesFile = join(root, "sources.json");
-  if (existsSync(sourcesFile)) content.sources = (read(sourcesFile, z.array(Source)) ?? []).map((s) => ({ ...s, file: rel(sourcesFile) }));
+  if (existsSync(sourcesFile))
+    content.sources = (read(sourcesFile, z.array(Source)) ?? []).map((s) => ({
+      ...s,
+      file: rel(sourcesFile),
+    }));
 
   const portraitsFile = join(root, "art/portraits.json");
   if (existsSync(portraitsFile)) {
     const raw = JSON.parse(readFileSync(portraitsFile, "utf8"));
     const list = Array.isArray(raw) ? raw : raw.portraits;
     const r = z.array(PortraitAsset).safeParse(list);
-    if (r.success) content.portraits = r.data.map((p) => ({ ...p, file: rel(portraitsFile) }));
-    else for (const i of r.error.issues) issues.push({ file: rel(portraitsFile), path: i.path.join("."), message: i.message, level: "error" });
+    if (r.success)
+      content.portraits = r.data.map((p) => ({
+        ...p,
+        file: rel(portraitsFile),
+      }));
+    else
+      for (const i of r.error.issues)
+        issues.push({
+          file: rel(portraitsFile),
+          path: i.path.join("."),
+          message: i.message,
+          level: "error",
+        });
   }
 
   for (const [dir, kind] of Object.entries(ENTITY_DIRS)) {
     for (const file of jsonFiles(join(root, dir))) {
       const e = read(file, Entity);
       if (!e) continue;
-      if (e.kind !== kind) issues.push({ file: rel(file), path: "kind", message: `a file in ${dir}/ must have kind "${kind}"`, level: "error" });
+      if (e.kind !== kind)
+        issues.push({
+          file: rel(file),
+          path: "kind",
+          message: `a file in ${dir}/ must have kind "${kind}"`,
+          level: "error",
+        });
       idMatchesFile(file, e.id);
       content.entities.push({ ...e, file: rel(file) });
     }
@@ -79,15 +145,29 @@ export function loadContent(root = join(process.cwd(), "content")): { content: C
 
   const booksDir = join(root, "books");
   if (existsSync(booksDir)) {
-    for (const dir of readdirSync(booksDir, { withFileTypes: true }).filter((d) => d.isDirectory()).map((d) => d.name).sort()) {
+    for (const dir of readdirSync(booksDir, { withFileTypes: true })
+      .filter((d) => d.isDirectory())
+      .map((d) => d.name)
+      .sort()) {
       const bookFile = join(booksDir, dir, "book.json");
       if (existsSync(bookFile)) {
         const b = read(bookFile, Book);
         if (b) {
-          if (b.id !== dir) issues.push({ file: rel(bookFile), path: "id", message: `id "${b.id}" must match the folder name "${dir}"`, level: "error" });
+          if (b.id !== dir)
+            issues.push({
+              file: rel(bookFile),
+              path: "id",
+              message: `id "${b.id}" must match the folder name "${dir}"`,
+              level: "error",
+            });
           content.books.push({ ...b, file: rel(bookFile) });
         }
-      } else issues.push({ file: rel(join(booksDir, dir)), message: "book folder has no book.json", level: "error" });
+      } else
+        issues.push({
+          file: rel(join(booksDir, dir)),
+          message: "book folder has no book.json",
+          level: "error",
+        });
       for (const file of jsonFiles(join(booksDir, dir, "ideas"))) {
         const k = read(file, KeyIdea);
         if (!k) continue;
@@ -108,6 +188,9 @@ export function loadContent(root = join(process.cwd(), "content")): { content: C
 export function loadContentOrThrow(root?: string): Content {
   const { content, issues } = loadContent(root);
   const errors = issues.filter((i) => i.level === "error");
-  if (errors.length) throw new Error(`content has ${errors.length} error(s); run npm run validate\n${errors.map((e) => `  ${e.file} ${e.path ?? ""}: ${e.message}`).join("\n")}`);
+  if (errors.length)
+    throw new Error(
+      `content has ${errors.length} error(s); run npm run validate\n${errors.map((e) => `  ${e.file} ${e.path ?? ""}: ${e.message}`).join("\n")}`,
+    );
   return content;
 }

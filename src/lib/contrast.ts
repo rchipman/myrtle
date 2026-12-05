@@ -17,7 +17,14 @@ export function contrast(a: string, b: string): number {
 export function toHex(color: string): string | null {
   const c = color.trim();
   if (/^#[0-9a-f]{6}$/i.test(c)) return c.toLowerCase();
-  if (/^#[0-9a-f]{3}$/i.test(c)) return ("#" + [...c.slice(1)].map((x) => x + x).join("")).toLowerCase();
+  if (/^#[0-9a-f]{3}$/i.test(c))
+    return ("#" + [...c.slice(1)].map((x) => x + x).join("")).toLowerCase();
   const m = c.match(/^rgba?\(\s*(\d+)[ ,]+(\d+)[ ,]+(\d+)/);
-  return m ? "#" + m.slice(1, 4).map((v) => Number(v).toString(16).padStart(2, "0")).join("") : null;
+  return m
+    ? "#" +
+        m
+          .slice(1, 4)
+          .map((v) => Number(v).toString(16).padStart(2, "0"))
+          .join("")
+    : null;
 }

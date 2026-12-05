@@ -12,8 +12,16 @@ export function UnlockDemo() {
       <ol className="flex flex-wrap items-start gap-2">
         {STATIONS.map((s, i) => (
           <li key={s.number} className="flex items-start">
-            <JourneyStation {...s} locked={s.place === "Jerusalem" ? !unlocked : s.locked} />
-            {i < STATIONS.length - 1 && <span aria-hidden className="mt-[2.875rem] h-px w-4 border-t-2 border-dashed border-rule-strong" />}
+            <JourneyStation
+              {...s}
+              locked={s.place === "Jerusalem" ? !unlocked : s.locked}
+            />
+            {i < STATIONS.length - 1 && (
+              <span
+                aria-hidden
+                className="mt-[2.875rem] h-px w-4 border-t-2 border-dashed border-rule-strong"
+              />
+            )}
           </li>
         ))}
       </ol>

@@ -7,7 +7,10 @@ export const themeBootScript = `(()=>{try{var p=localStorage.getItem("${THEME_ST
 
 export function resolveTheme(pref: ThemePreference): ThemeName {
   if (pref !== "system") return pref;
-  return typeof window !== "undefined" && window.matchMedia("(prefers-color-scheme: dark)").matches ? "ink" : "parchment";
+  return typeof window !== "undefined" &&
+    window.matchMedia("(prefers-color-scheme: dark)").matches
+    ? "ink"
+    : "parchment";
 }
 
 export function readPreference(): ThemePreference {

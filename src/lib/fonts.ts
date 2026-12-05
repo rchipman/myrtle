@@ -2,10 +2,25 @@
  * Fonts are downloaded at build time by next/font and served from our own
  * domain — visitors never make a request to Google. All faces are SIL OFL.
  */
-import { Atkinson_Hyperlegible_Next, EB_Garamond, Geist, Geist_Mono, IM_Fell_English, IM_Fell_French_Canon } from "next/font/google";
+import {
+  Atkinson_Hyperlegible_Next,
+  EB_Garamond,
+  Geist,
+  Geist_Mono,
+  IM_Fell_English,
+  IM_Fell_French_Canon,
+} from "next/font/google";
 
-export const geist = Geist({ subsets: ["latin"], variable: "--font-geist", display: "swap" });
-export const geistMono = Geist_Mono({ subsets: ["latin"], variable: "--font-geist-mono", display: "swap" });
+export const geist = Geist({
+  subsets: ["latin"],
+  variable: "--font-geist",
+  display: "swap",
+});
+export const geistMono = Geist_Mono({
+  subsets: ["latin"],
+  variable: "--font-geist-mono",
+  display: "swap",
+});
 export const garamond = EB_Garamond({
   subsets: ["latin"],
   style: ["normal", "italic"],
@@ -37,4 +52,13 @@ export const legible = Atkinson_Hyperlegible_Next({
   adjustFontFallback: false, // next/font has no metrics for this face
 });
 
-export const fontVariables = [geist, geistMono, garamond, imFell, imFellCanon, legible].map((f) => f.variable).join(" ");
+export const fontVariables = [
+  geist,
+  geistMono,
+  garamond,
+  imFell,
+  imFellCanon,
+  legible,
+]
+  .map((f) => f.variable)
+  .join(" ");

@@ -15,7 +15,11 @@ export function SiteFooter() {
           <MyrtleMarkSmall size={24} />
           <span>
             Myrtle, a Tiny Forest Labs project. Code MIT; original writing{" "}
-            <a className="underline underline-offset-2 hover:text-fg" href="https://creativecommons.org/licenses/by/4.0/" rel="license">
+            <a
+              className="underline underline-offset-2 hover:text-fg"
+              href="https://creativecommons.org/licenses/by/4.0/"
+              rel="license"
+            >
               CC BY 4.0
             </a>
             . Scripture: Berean Standard Bible (public domain).
@@ -24,7 +28,10 @@ export function SiteFooter() {
         <ul className="flex flex-wrap gap-x-5 gap-y-2">
           {LINKS.map((l) => (
             <li key={l.href}>
-              <Link href={l.href} className="underline-offset-4 hover:text-fg hover:underline">
+              <Link
+                href={l.href}
+                className="underline-offset-4 hover:text-fg hover:underline"
+              >
                 {l.label}
               </Link>
             </li>

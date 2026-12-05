@@ -21,7 +21,8 @@
   --font-mono: var(--font-geist-mono), ui-monospace, monospace;
   --font-serif: var(--font-garamond), Georgia, serif;
   --font-fell: var(--font-im-fell), var(--font-garamond), Georgia, serif;
-  --font-fell-canon: var(--font-im-fell-canon), var(--font-im-fell), Georgia, serif;
+  --font-fell-canon:
+    var(--font-im-fell-canon), var(--font-im-fell), Georgia, serif;
 
   --shadow-card: var(--shadow);
 
@@ -92,7 +93,9 @@
   font-family: var(--font-fell-canon);
   font-weight: 400;
   color: var(--fg);
-  font-size: calc(var(--read-leading, 1.65) * 2.64em); /* spans 3 lines at any line spacing */
+  font-size: calc(
+    var(--read-leading, 1.65) * 2.64em
+  ); /* spans 3 lines at any line spacing */
   line-height: 0.8;
   margin: 0.06em 0.09em -0.05em -0.02em;
   padding-top: 0.04em;

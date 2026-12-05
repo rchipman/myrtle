@@ -1,4 +1,10 @@
-import { BookOpen, CircleDashed, Landmark, ScrollText, Scale } from "lucide-react";
+import {
+  BookOpen,
+  CircleDashed,
+  Landmark,
+  ScrollText,
+  Scale,
+} from "lucide-react";
 import { CERTAINTY } from "@/lib/content/certainty";
 import type { Certainty } from "@/lib/content/schema";
 import { cn } from "@/lib/cn";
@@ -34,7 +40,11 @@ export function CertaintyBadge({
       )}
       style={{ borderStyle: meta.border }}
     >
-      <Icon aria-hidden className={compact ? "size-3" : "size-3.5"} strokeWidth={2} />
+      <Icon
+        aria-hidden
+        className={compact ? "size-3" : "size-3.5"}
+        strokeWidth={2}
+      />
       <span>{compact ? meta.short : meta.label}</span>
     </span>
   );

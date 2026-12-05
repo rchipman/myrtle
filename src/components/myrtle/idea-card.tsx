@@ -37,7 +37,13 @@ type Layer = (typeof LAYERS)[number]["key"];
  * The Idea Card: one big idea, boiled down, with depth on demand.
  * Opening paragraph takes a plain drop cap; quotes never do.
  */
-export function IdeaCard({ idea, onOpenEntity }: { idea: IdeaCardView; onOpenEntity?: (e: EntityView) => void }) {
+export function IdeaCard({
+  idea,
+  onOpenEntity,
+}: {
+  idea: IdeaCardView;
+  onOpenEntity?: (e: EntityView) => void;
+}) {
   const [layer, setLayer] = useState<Layer>("short");
   const tabsId = useId();
   return (
@@ -46,19 +52,39 @@ export function IdeaCard({ idea, onOpenEntity }: { idea: IdeaCardView; onOpenEnt
         <div className="min-w-0 flex-1">
           <p className="font-sans text-xs font-medium tracking-[0.14em] text-fg-muted uppercase">
             {idea.eyebrow}
-            {idea.draft && <span className="ml-2 rounded-sm border border-dashed border-fg-muted px-1 tracking-normal normal-case">draft</span>}
+            {idea.draft && (
+              <span className="ml-2 rounded-sm border border-dashed border-fg-muted px-1 tracking-normal normal-case">
+                draft
+              </span>
+            )}
           </p>
-          <h2 className="mt-2 font-read text-read-3 leading-read-tight font-medium text-balance">{idea.title}</h2>
+          <h2 className="mt-2 font-read text-read-3 leading-read-tight font-medium text-balance">
+            {idea.title}
+          </h2>
         </div>
         {idea.hero && (
-          <figure className="flex shrink-0 flex-col items-center gap-1" title="AI-assisted illustration — not a historical likeness">
-            <Portrait id={idea.hero.portrait} size={88} readingScale alt={`Illustrated portrait of ${idea.hero.name}`} />
-            <figcaption className="font-sans text-[0.625rem] tracking-[0.12em] text-fg-subtle uppercase">Illustration</figcaption>
+          <figure
+            className="flex shrink-0 flex-col items-center gap-1"
+            title="AI-assisted illustration — not a historical likeness"
+          >
+            <Portrait
+              id={idea.hero.portrait}
+              size={88}
+              readingScale
+              alt={`Illustrated portrait of ${idea.hero.name}`}
+            />
+            <figcaption className="font-sans text-[0.625rem] tracking-[0.12em] text-fg-subtle uppercase">
+              Illustration
+            </figcaption>
           </figure>
         )}
       </header>
 
-      <div role="tablist" aria-label="Depth" className="mt-5 flex gap-1 border-b border-rule px-6 font-sans text-sm">
+      <div
+        role="tablist"
+        aria-label="Depth"
+        className="mt-5 flex gap-1 border-b border-rule px-6 font-sans text-sm"
+      >
         {LAYERS.map((l) => (
           <button
             key={l.key}
@@ -69,7 +95,9 @@ export function IdeaCard({ idea, onOpenEntity }: { idea: IdeaCardView; onOpenEnt
             onClick={() => setLayer(l.key)}
             className={cn(
               "-mb-px border-b-2 px-2 py-2 transition-colors",
-              layer === l.key ? "border-fg font-medium text-fg" : "border-transparent text-fg-muted hover:text-fg",
+              layer === l.key
+                ? "border-fg font-medium text-fg"
+                : "border-transparent text-fg-muted hover:text-fg",
             )}
           >
             {l.label}
@@ -77,14 +105,29 @@ export function IdeaCard({ idea, onOpenEntity }: { idea: IdeaCardView; onOpenEnt
         ))}
       </div>
 
-      <div role="tabpanel" id={`${tabsId}-${layer}`} aria-labelledby={`${tabsId}-${layer}-tab`} className="px-7 pt-6 pb-7">
+      <div
+        role="tabpanel"
+        id={`${tabsId}-${layer}`}
+        aria-labelledby={`${tabsId}-${layer}-tab`}
+        className="px-7 pt-6 pb-7"
+      >
         {layer === "short" && (
           <div className="space-y-6">
             <div className="prose-myrtle">
-              {idea.body.map((p, i) => (i === 0 ? <DropCapParagraph key={i}>{p}</DropCapParagraph> : <p key={i}>{p}</p>))}
+              {idea.body.map((p, i) =>
+                i === 0 ? (
+                  <DropCapParagraph key={i}>{p}</DropCapParagraph>
+                ) : (
+                  <p key={i}>{p}</p>
+                ),
+              )}
             </div>
             {idea.quotes.map((q) => (
-              <QuoteBlock key={q.quote.ref} quote={q.quote} alternate={q.alternate} />
+              <QuoteBlock
+                key={q.quote.ref}
+                quote={q.quote}
+                alternate={q.alternate}
+              />
             ))}
           </div>
         )}
@@ -97,7 +140,9 @@ export function IdeaCard({ idea, onOpenEntity }: { idea: IdeaCardView; onOpenEnt
             </div>
             <p className="font-sans text-sm">
               <span className="font-semibold">Where to read: </span>
-              <span className="text-fg-muted">{idea.whereToRead.join(" · ")}</span>
+              <span className="text-fg-muted">
+                {idea.whereToRead.join(" · ")}
+              </span>
             </p>
           </div>
         )}
@@ -111,14 +156,22 @@ export function IdeaCard({ idea, onOpenEntity }: { idea: IdeaCardView; onOpenEnt
 
         <div className="mt-6 flex flex-wrap gap-2 border-t border-rule pt-5">
           {idea.entities.map((e) => (
-            <EntityChip key={`${e.kind}:${e.id}`} entity={e} onOpen={onOpenEntity} size="sm" />
+            <EntityChip
+              key={`${e.kind}:${e.id}`}
+              entity={e}
+              onOpen={onOpenEntity}
+              size="sm"
+            />
           ))}
         </div>
 
         {idea.sources.length > 0 && (
           <details className="group mt-5 rounded-lg border border-rule bg-surface px-4 py-3 font-sans text-sm">
             <summary className="flex cursor-pointer list-none items-center gap-2 font-medium [&::-webkit-details-marker]:hidden">
-              <ChevronDown aria-hidden className="size-4 transition-transform group-open:rotate-180 motion-reduce:transition-none" />
+              <ChevronDown
+                aria-hidden
+                className="size-4 transition-transform group-open:rotate-180 motion-reduce:transition-none"
+              />
               How do we know?
             </summary>
             <div className="mt-3">

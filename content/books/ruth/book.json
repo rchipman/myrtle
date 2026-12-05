@@ -37,9 +37,21 @@
   "readingMinutes": 10,
   "arcs": [
     { "id": "empty", "title": "Leaving Moab with nothing", "range": "Ruth 1" },
-    { "id": "gleaning", "title": "Gleaning in Boaz's field", "range": "Ruth 2" },
-    { "id": "threshing-floor", "title": "At the threshing floor", "range": "Ruth 3" },
-    { "id": "redeemed", "title": "Redeemed at the town gate", "range": "Ruth 4" }
+    {
+      "id": "gleaning",
+      "title": "Gleaning in Boaz's field",
+      "range": "Ruth 2"
+    },
+    {
+      "id": "threshing-floor",
+      "title": "At the threshing floor",
+      "range": "Ruth 3"
+    },
+    {
+      "id": "redeemed",
+      "title": "Redeemed at the town gate",
+      "range": "Ruth 4"
+    }
   ],
   "tags": {
     "passages": ["Ruth 1-4"],

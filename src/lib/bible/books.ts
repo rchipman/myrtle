@@ -6,9 +6,23 @@
  * `chapters` is checked against the imported text by src/lib/bible/books.test.ts.
  */
 export type Testament = "OT" | "NT";
-export type BookInfo = { osis: string; usfm: string; name: string; bsb: string; chapters: number; testament: Testament };
+export type BookInfo = {
+  osis: string;
+  usfm: string;
+  name: string;
+  bsb: string;
+  chapters: number;
+  testament: Testament;
+};
 
-const T = (osis: string, usfm: string, name: string, chapters: number, testament: Testament, bsb = name): BookInfo => ({
+const T = (
+  osis: string,
+  usfm: string,
+  name: string,
+  chapters: number,
+  testament: Testament,
+  bsb = name,
+): BookInfo => ({
   osis,
   usfm,
   name,
@@ -86,5 +100,8 @@ export const BOOKS: readonly BookInfo[] = [
   T("Rev", "REV", "Revelation", 22, "NT"),
 ];
 
-export const BOOK_BY_OSIS: ReadonlyMap<string, BookInfo> = new Map(BOOKS.map((b) => [b.osis, b]));
-export const bookIndex = (osis: string) => BOOKS.findIndex((b) => b.osis === osis);
+export const BOOK_BY_OSIS: ReadonlyMap<string, BookInfo> = new Map(
+  BOOKS.map((b) => [b.osis, b]),
+);
+export const bookIndex = (osis: string) =>
+  BOOKS.findIndex((b) => b.osis === osis);

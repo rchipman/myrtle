@@ -3,8 +3,33 @@
 import { useEffect, useRef, useState } from "react";
 import { contrast, toHex } from "@/lib/contrast";
 
-const ROLES = ["bg", "surface", "surface-raised", "surface-sunken", "rule", "rule-strong", "fg-subtle", "fg-muted", "fg", "gold"];
-const RAMP = ["0", "50", "100", "150", "200", "300", "400", "500", "600", "700", "800", "900", "950"];
+const ROLES = [
+  "bg",
+  "surface",
+  "surface-raised",
+  "surface-sunken",
+  "rule",
+  "rule-strong",
+  "fg-subtle",
+  "fg-muted",
+  "fg",
+  "gold",
+];
+const RAMP = [
+  "0",
+  "50",
+  "100",
+  "150",
+  "200",
+  "300",
+  "400",
+  "500",
+  "600",
+  "700",
+  "800",
+  "900",
+  "950",
+];
 const TEXT_PAIRS: Array<[string, string, number]> = [
   ["fg", "bg", 4.5],
   ["fg", "surface-raised", 4.5],
@@ -23,7 +48,12 @@ export function Swatches() {
     if (!ref.current) return;
     const cs = getComputedStyle(ref.current);
     const out: Record<string, string> = {};
-    for (const k of [...ROLES, "fg-inverse", "fill-strong", ...RAMP.map((r) => `ramp-${r}`)]) {
+    for (const k of [
+      ...ROLES,
+      "fg-inverse",
+      "fill-strong",
+      ...RAMP.map((r) => `ramp-${r}`),
+    ]) {
       out[k] = toHex(cs.getPropertyValue(`--${k}`)) ?? "";
     }
     setVals(out);
@@ -34,13 +64,18 @@ export function Swatches() {
         {RAMP.map((r) => (
           <div key={r} className="flex-1">
             <div className="h-10" style={{ background: `var(--ramp-${r})` }} />
-            <div className="px-1 py-1 text-center text-[0.625rem] text-fg-muted">{r}</div>
+            <div className="px-1 py-1 text-center text-[0.625rem] text-fg-muted">
+              {r}
+            </div>
           </div>
         ))}
       </div>
       <div className="grid grid-cols-2 gap-2 sm:grid-cols-5">
         {ROLES.map((r) => (
-          <div key={r} className="overflow-hidden rounded-md border border-rule">
+          <div
+            key={r}
+            className="overflow-hidden rounded-md border border-rule"
+          >
             <div className="h-9" style={{ background: `var(--${r})` }} />
             <div className="px-2 py-1">
               <div className="font-medium">{r}</div>
@@ -60,11 +95,15 @@ export function Swatches() {
         </thead>
         <tbody>
           {TEXT_PAIRS.map(([f, b, need]) => {
-            const ratio = vals[f] && vals[b] ? contrast(vals[f], vals[b]) : null;
+            const ratio =
+              vals[f] && vals[b] ? contrast(vals[f], vals[b]) : null;
             return (
               <tr key={f + b} className="border-t border-rule">
                 <td className="py-1">
-                  <span className="rounded px-1.5 py-0.5" style={{ color: `var(--${f})`, background: `var(--${b})` }}>
+                  <span
+                    className="rounded px-1.5 py-0.5"
+                    style={{ color: `var(--${f})`, background: `var(--${b})` }}
+                  >
                     {f} / {b}
                   </span>
                 </td>
