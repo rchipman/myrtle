@@ -29,7 +29,7 @@ _Last updated 2026-12-05. M1 and the design-system redesign are approved; M2 is 
 | Tokens | CSS and Tailwind theme generated from `docs/design-system/tokens.json`; stale-file test | `npm run tokens`, `src/styles/design-tokens.css` |
 | Home | Hero (5/12 text, 7/12 rotating scene), Path card beside one Did you know? card, drop-cap intro, four preview doors | `src/app/(site)/page.tsx`, `src/components/home/` |
 | Nav | Icons, hover hairline, My Journey as the ink CTA pill | `src/components/shell/nav-links.tsx` |
-| Background decoration | Map band removed. Hero-only engraved chart flourish (Natural Earth eastern Mediterranean, compass rose, rhumb lines, "Mare Internum"), 3% parchment grain, sprig and ruled-heading dividers | `src/components/home/chart-flourish.tsx`, `npm run art:chart`, `src/components/myrtle/ornament.tsx`, `--grain` |
+| Background decoration | Map band removed. Hero-only engraved chart flourish (Natural Earth eastern Mediterranean, compass rose, rhumb lines, "Mare Internum"), parchment grain (6%), sprig and ruled-heading dividers | `src/components/home/chart-flourish.tsx`, `npm run art:chart`, `src/components/myrtle/ornament.tsx`, `--grain` |
 | Did you know? | New content type with validator checks | `content/did-you-know/` |
 
 ## Content awaiting review (`status: draft`)
