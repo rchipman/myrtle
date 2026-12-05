@@ -1,0 +1,16 @@
+.env
+.env.local
+.caffeinate.pid
+docs/art/candidates/
+
+# deps / build
+/node_modules
+/.next/
+/out/
+/coverage
+*.tsbuildinfo
+next-env.d.ts
+.DS_Store
+.vercel
+/test-results
+/playwright-report
