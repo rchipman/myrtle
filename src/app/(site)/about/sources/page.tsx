@@ -1,0 +1,179 @@
+import type { Metadata } from "next";
+import Link from "next/link";
+import { CertaintyBadge } from "@/components/myrtle/certainty-badge";
+import { ClaimLine } from "@/components/myrtle/claim-line";
+import { SourcesList } from "@/components/myrtle/sources-list";
+import { CERTAINTY } from "@/lib/content/certainty";
+import { CERTAINTY_LEVELS, Claim, Source } from "@/lib/content/schema";
+import allSources from "../../../../../content/sources.json";
+
+export const metadata: Metadata = {
+  title: "About our sources",
+  description:
+    "How Myrtle labels what the Bible says, what historians agree on, what is debated, what comes from tradition, and what is a reconstruction.",
+};
+
+const SOURCES = Source.array().parse(allSources);
+const bibleSources = SOURCES.filter(
+  (s) => s.id === "bsb" || s.id === "kjv-ebible",
+);
+
+/** What each level asks of us before a claim can be published. */
+const REQUIRES: Record<(typeof CERTAINTY_LEVELS)[number], string> = {
+  scripture: "the passage it comes from",
+  consensus: "at least one source",
+  debated: "at least one source, and at least two positions set side by side",
+  tradition: "at least one source naming the tradition",
+  speculative: "at least one source, and a note on what is reconstructed",
+};
+
+const EXAMPLES: Record<(typeof CERTAINTY_LEVELS)[number], string> = {
+  scripture: "Ruth came from Moab and married into a family from Bethlehem.",
+  consensus: "Most archaeologists date this layer of the city to…",
+  debated: "When the book was written is debated.",
+  tradition: "Jewish tradition credits the prophet Samuel with the book.",
+  speculative:
+    "This route is a reconstruction; the text names only the start and end.",
+};
+
+const EXAMPLE_CLAIM = Claim.parse({
+  text: "When the book of Ruth was written is debated.",
+  certainty: "debated",
+  sources: ["wikipedia-book-of-ruth", "talmud-bava-batra-14b"],
+  positions: [
+    {
+      label: "Traditional",
+      text: "The Talmud says Samuel wrote it, not long after the events it tells.",
+      sources: ["talmud-bava-batra-14b"],
+    },
+    {
+      label: "Persian period",
+      text: "Many scholars date it to about 550–330 BC, after the exile.",
+      sources: ["wikipedia-book-of-ruth"],
+    },
+  ],
+});
+const exampleSources = SOURCES.filter((s) =>
+  EXAMPLE_CLAIM.sources.includes(s.id),
+);
+
+export default function Page() {
+  return (
+    <article className="max-w-3xl space-y-14 py-6">
+      <header>
+        <h1 className="font-serif text-4xl font-medium">About our sources</h1>
+        <p className="mt-4 font-serif text-xl text-fg-muted">
+          You should always be able to tell what the Bible says, what historians
+          broadly agree on, what is still debated, what comes from later
+          tradition, and what is a reconstruction, and you should be able to
+          check where each piece comes from.
+        </p>
+      </header>
+
+      <section aria-labelledby="levels">
+        <h2 id="levels" className="font-serif text-2xl font-medium">
+          Five labels
+        </h2>
+        <p className="mt-3 max-w-prose font-sans text-fg-muted">
+          Every factual statement that isn&rsquo;t a quotation carries one of
+          these badges. Each has its own icon and border, so you can tell them
+          apart without color.
+        </p>
+        <dl className="mt-6 divide-y divide-rule border-y border-rule">
+          {CERTAINTY_LEVELS.map((level) => (
+            <div
+              key={level}
+              className="grid gap-x-6 gap-y-2 py-5 sm:grid-cols-[11rem_1fr]"
+            >
+              <dt>
+                <CertaintyBadge level={level} />
+              </dt>
+              <dd className="space-y-2 font-sans text-sm leading-relaxed">
+                <p>{CERTAINTY[level].description}</p>
+                <p className="font-serif text-base text-fg-muted italic">
+                  &ldquo;{EXAMPLES[level]}&rdquo;
+                </p>
+                <p className="text-fg-muted">
+                  <span className="font-medium text-fg">We require:</span>{" "}
+                  {REQUIRES[level]}.
+                </p>
+              </dd>
+            </div>
+          ))}
+        </dl>
+        <p className="mt-4 max-w-prose font-sans text-sm text-fg-muted">
+          &ldquo;Scripture says&rdquo; describes the text. It is not a verdict
+          on history, in either direction. On maps the same idea shows in the
+          lines: solid for well established, dashed for probable or debated,
+          dotted for speculative.
+        </p>
+      </section>
+
+      <section aria-labelledby="how" className="space-y-4">
+        <h2 id="how" className="font-serif text-2xl font-medium">
+          &ldquo;How do we know?&rdquo;
+        </h2>
+        <p className="max-w-prose font-sans text-fg-muted">
+          Each card has an expander that lists the claims behind it and where
+          they come from. Here is what one looks like:
+        </p>
+        <div className="space-y-4 rounded-md border border-rule bg-surface p-5">
+          <ClaimLine claim={EXAMPLE_CLAIM} />
+          <SourcesList sources={exampleSources} heading="Sources" />
+        </div>
+      </section>
+
+      <section
+        aria-labelledby="what"
+        className="max-w-prose space-y-3 font-sans leading-relaxed"
+      >
+        <h2 id="what" className="font-serif text-2xl font-medium">
+          What we cite
+        </h2>
+        <p>
+          We prefer primary sources and careful scholarship: museum collection
+          pages, excavation reports, academic publishers, peer-reviewed articles
+          and university resources. After those come major encyclopedias and
+          reputable reference works. We avoid unsourced blogs.
+        </p>
+        <p>
+          We read every page we cite and record the date we checked it. Links
+          are tested regularly, and broken ones are fixed or replaced.
+        </p>
+        <p>
+          Where religious traditions see something differently, we describe each
+          view as its own followers would, and we don&rsquo;t take sides.
+        </p>
+      </section>
+
+      <section aria-labelledby="bible" className="space-y-4">
+        <h2 id="bible" className="font-serif text-2xl font-medium">
+          The Bible text
+        </h2>
+        <p className="max-w-prose font-sans leading-relaxed">
+          Quotations come from two translations that anyone may use freely: the
+          Berean Standard Bible (the default) and the King James Version. Every
+          quotation is checked word for word against the published text before
+          it can appear on the site, and it always shows its reference.
+        </p>
+        <SourcesList sources={bibleSources} heading={null} />
+      </section>
+
+      <section
+        aria-labelledby="wrong"
+        className="max-w-prose font-sans leading-relaxed"
+      >
+        <h2 id="wrong" className="font-serif text-2xl font-medium">
+          Spotted a mistake?
+        </h2>
+        <p className="mt-3">
+          Please{" "}
+          <Link href="/report" className="underline underline-offset-4">
+            tell us
+          </Link>
+          . Corrections are welcome, especially with a source.
+        </p>
+      </section>
+    </article>
+  );
+}

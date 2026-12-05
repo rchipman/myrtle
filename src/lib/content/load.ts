@@ -194,3 +194,7 @@ export function loadContentOrThrow(root?: string): Content {
     );
   return content;
 }
+
+/** Drafts are visible in development only; production shows approved content. */
+export const isVisible = (item: { status: "draft" | "approved" }) =>
+  item.status === "approved" || process.env.NODE_ENV !== "production";
