@@ -312,6 +312,8 @@ export function validate(
     if (k.deeper.length) prose(k.file, "deeper", k.deeper);
     emphasis(k.file, "body", k.body);
     emphasis(k.file, "deeper", k.deeper);
+    if (k.body[0]?.trimStart().startsWith("**"))
+      err(k.file, "body.0", "don't bold the drop-cap opening; bold later");
     if ([...k.body, ...k.deeper].flatMap(emphasisPhrases).length > 1)
       warn(k.file, "body", "more than one bold phrase; bold one key phrase");
     if (!k.card) {

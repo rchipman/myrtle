@@ -1,6 +1,7 @@
 import Image from "next/image";
 import { Fragment, type ReactNode } from "react";
 import { formatRef, isValidRef } from "@/lib/bible/reference";
+import { getPassage, quoteSegments } from "@/lib/bible/text-core";
 import type { KeyIdea, Source } from "@/lib/content/schema";
 import {
   assignCardImages,
@@ -14,9 +15,11 @@ import { ClaimLine } from "./claim-line";
 import { Disclosure } from "./disclosure";
 import { DropCapParagraph, splitDropCap } from "./drop-cap";
 import { PassageReader } from "./passage-reader";
+import { ProseText } from "./prose-text";
 import { QuoteBlock } from "./quote-block";
 import { ReadingSurface } from "./reading-surface";
 import { SourcesList } from "./sources-list";
+import { SPEECH_LEGEND } from "./speech-text";
 
 export type IdeaCardsProps = {
   idea: Pick<
@@ -63,12 +66,22 @@ export function IdeaCards({
     idea.deeper.length > 0 ||
     idea.claims.length > 0;
   const cards = buildCards(idea, { further });
+  const quoteSegs = idea.quotes.map((q) => quoteSegments(q));
+  // The passages show the words of Jesus in gold; if any do, say so by them.
+  // (A quote card with gold carries its own key: see QuoteBlock.)
+  const passagesSpeak = idea.whereToRead.some(
+    (r) => isValidRef(r) && getPassage("BSB", r).some((v) => v.wj?.length),
+  );
   const images = assignCardImages(cards, art);
 
   const body = (i: number) =>
-    chips?.body[i] ??
-    (i === 0 ? splitDropCap(idea.body[0]).rest : idea.body[i]);
-  const deeper = (i: number) => chips?.deeper[i] ?? idea.deeper[i];
+    chips?.body[i] ?? (
+      <ProseText
+        segments={i === 0 ? splitDropCap(idea.body[0]).rest : idea.body[i]}
+      />
+    );
+  const deeper = (i: number) =>
+    chips?.deeper[i] ?? <ProseText segments={idea.deeper[i]} />;
 
   const content = (card: CardSpec, image: CardImage | undefined, n: number) => {
     const picture = image && (
@@ -101,6 +114,7 @@ export function IdeaCards({
                 ref: isValidRef(q.ref) ? formatRef(q.ref) : q.ref,
                 translation: q.translation,
                 text: q.text,
+                segments: quoteSegs[card.index],
               }}
             />
           </>
@@ -114,6 +128,7 @@ export function IdeaCards({
             nested={nested}
             deeper={deeper}
             sources={sources}
+            legend={passagesSpeak}
           />
         );
     }
@@ -164,12 +179,15 @@ function GoFurther({
   nested,
   deeper,
   sources,
+  legend,
 }: {
   idea: IdeaCardsProps["idea"];
   idPrefix: string;
   nested: boolean;
   deeper: (i: number) => ReactNode;
   sources: Source[];
+  /** Show the key to the gold: a passage has words of Jesus. */
+  legend: boolean;
 }) {
   const h = (s: string) => `${idPrefix}-${s}`;
   const H = nested ? "h4" : "h2";
@@ -191,6 +209,11 @@ function GoFurther({
             Where to read
           </Sub>
           <PassageReader refs={idea.whereToRead} idPrefix={idPrefix} />
+          {legend && (
+            <p className="mt-2 font-ui text-xs text-ink-muted">
+              {SPEECH_LEGEND}
+            </p>
+          )}
         </section>
       )}
       {(idea.deeper.length > 0 || idea.claims.length > 0) && (

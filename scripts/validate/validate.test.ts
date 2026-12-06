@@ -224,6 +224,9 @@ describe("content validator", () => {
     expect(warnings(body(["Ruth **chose** to **stay**."])).join()).toMatch(
       /more than one bold phrase/,
     );
+    expect(run(body(["**Ruth** chose to stay with Naomi."])).join()).toMatch(
+      /body\.0: don.t bold the drop-cap opening/,
+    );
   });
   it("checks KJV quotes against the KJV", () => {
     const ok = {

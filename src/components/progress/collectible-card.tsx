@@ -2,6 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import type { CSSProperties } from "react";
 import { Sprig } from "@/components/myrtle/ornament";
+import { SpeechText } from "@/components/myrtle/speech-text";
 import type { CardFaceDisplay } from "@/lib/card-faces";
 import { MAX_STRENGTH } from "@/lib/progress/milestones";
 import { cn } from "@/lib/cn";
@@ -137,7 +138,9 @@ export function CollectibleCard({
           lang="en"
           className="read-scripture text-[1.0625rem] leading-relaxed text-ink italic"
         >
-          <p>{face.verse.text}</p>
+          <p>
+            <SpeechText text={face.verse.text} segments={face.verse.segments} />
+          </p>
         </blockquote>
         <figcaption className="mt-1.5 font-ui text-xs text-ink-muted">
           <cite className="font-semibold text-ink not-italic">

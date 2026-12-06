@@ -10,7 +10,7 @@ import { IdeaCards } from "@/components/myrtle/idea-cards";
 import { PathBridge } from "@/components/path/path-bridge";
 import { PassageReader } from "@/components/myrtle/passage-reader";
 import { ReadingSurface } from "@/components/myrtle/reading-surface";
-import { ChippedText } from "@/components/myrtle/then-now-chip";
+import { ProseText } from "@/components/myrtle/prose-text";
 import { Quiz } from "@/components/progress/quiz";
 import {
   ReadMark,
@@ -34,6 +34,7 @@ import {
   visibleReference,
 } from "@/lib/content/site-content";
 import { factsForIdea } from "@/lib/did-you-know";
+import { stripEmphasis } from "@/lib/emphasis";
 import { chipParagraphs } from "@/lib/then-now";
 
 /** With Cache Components a dynamic route needs at least one param; a placeholder 404s. */
@@ -60,7 +61,7 @@ export async function generateMetadata({
   return found
     ? {
         title: `${found.idea.title} · ${found.book.title}`,
-        description: found.idea.body[0].slice(0, 180),
+        description: stripEmphasis(found.idea.body[0]).slice(0, 180),
       }
     : {};
 }
@@ -96,12 +97,7 @@ export default async function Page({
   ];
   const chipped = chipParagraphs(prose, visibleReference());
   const chips = (i: number) => (
-    <ChippedText
-      key={i}
-      segments={chipped[i]}
-      views={views}
-      idPrefix={idea.id}
-    />
+    <ProseText key={i} segments={chipped[i]} views={views} idPrefix={idea.id} />
   );
   const deeperAt = idea.body.length;
   const facts = factsForIdea(visibleFacts(), idea).map(factView);

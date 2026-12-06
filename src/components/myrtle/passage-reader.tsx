@@ -6,7 +6,9 @@ import {
 } from "@/lib/bible/passage-view";
 import { formatRef, isValidRef } from "@/lib/bible/reference";
 import type { Translation } from "@/lib/content/schema";
+import { speechSegments } from "@/lib/speech";
 import { Disclosure } from "./disclosure";
+import { SpeechText } from "./speech-text";
 
 const TRANSLATIONS: Array<{ id: Translation; credit: string }> = [
   { id: "BSB", credit: "Berean Standard Bible" },
@@ -31,7 +33,20 @@ function Passage({ blocks }: { blocks: PassageBlock[] }) {
                 <sup className="mr-0.5 font-sans text-[0.6em] font-semibold text-fg-muted tabular-nums">
                   {v.label}
                 </sup>
-                {v.text}{" "}
+                <SpeechText
+                  text={v.text}
+                  segments={
+                    v.wj &&
+                    speechSegments(
+                      v.text,
+                      v.wj.map(([start, end]) => ({
+                        who: "jesus" as const,
+                        start,
+                        end,
+                      })),
+                    )
+                  }
+                />{" "}
               </span>
             ))}
           </p>

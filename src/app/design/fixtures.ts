@@ -88,6 +88,21 @@ export const RUTH_KJV = {
   text: "And Ruth said, Intreat me not to leave thee, or to return from following after thee: for whither thou goest, I will go; and where thou lodgest, I will lodge: thy people shall be my people, and thy God my God:",
 };
 
+/** Quotes with someone speaking, for the "Words of God and Jesus" specimens. */
+export const SPEECH_QUOTES = [
+  {
+    ref: "Genesis 1:3",
+    translation: "BSB" as const,
+    text: "And God said, “Let there be light,” and there was light.",
+    speech: [{ who: "god" as const, text: "“Let there be light,”" }],
+  },
+  {
+    ref: "Mark 2:5",
+    translation: "BSB" as const,
+    text: "When Jesus saw their faith, He said to the paralytic, “Son, your sins are forgiven.”",
+  },
+];
+
 export const IDEA: IdeaCardView = {
   id: "ruth-chooses-naomi",
   eyebrow: "Ruth · Loyalty in a foreign land",
@@ -95,7 +110,7 @@ export const IDEA: IdeaCardView = {
   draft: true,
   body: [
     "Naomi has lost her husband and both sons, and she tells her Moabite daughters-in-law to go home. Orpah does. Ruth refuses, binding herself to Naomi, to Naomi's people, and to Naomi's God.",
-    "It is a promise with no safety net. Ruth gives up her homeland for poverty in a country that may not want her, and the rest of the book turns on that single choice.",
+    "It is a promise with no safety net. Ruth gives up her homeland for poverty in a country that may not want her, and the rest of the book turns on **that single choice**.",
   ],
   deeper: [
     "The Hebrew word the book keeps returning to is hesed: loyal, covenant love that goes beyond what duty requires. Ruth shows it to Naomi, Boaz shows it to Ruth, and the narrator suggests that God's own hesed works quietly through both.",

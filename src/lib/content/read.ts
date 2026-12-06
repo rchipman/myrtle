@@ -3,6 +3,7 @@
  * content, so they are unit-tested and nothing in here is specific to one book.
  */
 import { bookIndex } from "@/lib/bible/books";
+import { stripEmphasis } from "@/lib/emphasis";
 import { GENRES, type Book, type Claim, type KeyIdea } from "./schema";
 
 export type Genre = (typeof GENRES)[number];
@@ -74,8 +75,9 @@ export function neighbours<T extends { id: string }>(list: T[], id: string) {
   };
 }
 
-/** The first sentence of a paragraph, for card teasers. Clipped at a word if still too long. */
-export function teaser(text: string, max = 160): string {
+/** The first sentence of a paragraph, for card teasers, without `**` emphasis markers. Clipped at a word if still too long. */
+export function teaser(marked: string, max = 160): string {
+  const text = stripEmphasis(marked);
   const first = text.match(/^[\s\S]*?[.!?](?=\s|$)/)?.[0] ?? text;
   if (first.length <= max) return first;
   return first.slice(0, max).replace(/\s+\S*$/, "") + "…";
