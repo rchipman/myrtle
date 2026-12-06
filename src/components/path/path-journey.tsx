@@ -4,7 +4,9 @@
  * chosen stop sits in the middle as a large medallion with its cards counted
  * underneath, and the stop's people, places, objects and ideas fan out from
  * behind it, sized by how much the stop is about them. Moving between stops
- * pans along the road. Opening a stop takes 80% of the one before; collecting
+ * is a camera move: the old medallion shrinks back to a token, the view
+ * zooms out (further for a longer trip), pans along the road and zooms back
+ * in, and only once it arrives does the new stop grow into the medallion. Opening a stop takes 80% of the one before; collecting
  * every card masters it (a gold ring crowned with a gold flower).
  *
  * It fills the screen under the focus bar, like a game board. The chart is a
@@ -57,8 +59,17 @@ const KIND_LABEL: Record<CloudKind, string> = {
   theme: "Idea",
 };
 
-/** Travel time between stops; the cloud fans out once the road is walked. */
-const TRAVEL_MS = 850;
+/** Travel time for one stop; longer trips take a little longer. */
+const TRAVEL_MS = 1100;
+
+/** A trip of `steps` stops: how long it takes and how far the view pulls back. */
+function trip(steps: number) {
+  const extra = Math.min(4, Math.max(0, steps - 1));
+  return {
+    ms: TRAVEL_MS + extra * 200,
+    out: Math.min(0.42, 0.16 + extra * 0.065),
+  };
+}
 
 function useReducedMotion() {
   const [reduced, setReduced] = useState(false);
@@ -142,7 +153,10 @@ export function PathJourney({
   const [chosen, setChosen] = useState<number | null>(null);
   const sel = chosen ?? current;
   const [fanned, setFanned] = useState<number | null>(null);
+  const [travelMs, setTravelMs] = useState(TRAVEL_MS);
   const timer = useRef<number | undefined>(undefined);
+  const zoom = useRef<HTMLDivElement>(null);
+  const chartZoom = useRef<HTMLDivElement>(null);
 
   // First paint: let the cloud fan out once the page has settled.
   useEffect(() => {
@@ -153,14 +167,29 @@ export function PathJourney({
   const go = (i: number) => {
     const next = Math.max(0, Math.min(stops.length - 1, i));
     if (next === sel) return;
+    const { ms, out } = trip(Math.abs(next - sel));
     setChosen(next);
     setFanned(null);
+    setTravelMs(ms);
+    if (!reduced) {
+      // Pull back, travel, close in again: the pan runs underneath.
+      const easing = "cubic-bezier(.45,0,.55,1)";
+      zoom.current?.animate(
+        [{ scale: 1 }, { scale: 1 - out, offset: 0.5 }, { scale: 1 }],
+        { duration: ms, easing },
+      );
+      chartZoom.current?.animate(
+        [{ scale: 1 }, { scale: 1 - out * 0.3, offset: 0.5 }, { scale: 1 }],
+        { duration: ms, easing },
+      );
+    }
     window.clearTimeout(timer.current);
     timer.current = window.setTimeout(
       () => setFanned(next),
-      reduced ? 0 : TRAVEL_MS - 150,
+      reduced ? 0 : ms - 120,
     );
   };
+  // The camera has arrived: the stop grows into the medallion, the cloud fans.
   const isFanned = fanned === -1 || fanned === sel;
 
   // Geometry, in stage pixels.
@@ -203,7 +232,7 @@ export function PathJourney({
   const drift = -panStep * sel;
   const travel = reduced
     ? "none"
-    : `transform ${TRAVEL_MS}ms cubic-bezier(.65,0,.35,1)`;
+    : `transform ${travelMs}ms cubic-bezier(.65,0,.35,1)`;
 
   const onKey = (e: KeyboardEvent) => {
     if (e.key === "ArrowRight") go(sel + 1);
@@ -231,57 +260,67 @@ export function PathJourney({
           translate: `calc(${drift}px + var(--px, 0) * -14px) calc(var(--py, 0) * -10px)`,
           transition: reduced
             ? "none"
-            : `translate ${TRAVEL_MS + 400}ms cubic-bezier(.33,1,.68,1)`,
+            : `translate ${travelMs + 400}ms cubic-bezier(.33,1,.68,1)`,
         }}
       >
-        {chart}
+        <div ref={chartZoom} className="size-full">
+          {chart}
+        </div>
       </div>
 
       <div ref={stageRef} className="relative min-h-0 flex-1">
-        {/* The road and every stop on it, panned so the chosen stop is centred. */}
+        {/* The road and every stop on it, panned so the chosen stop is centred,
+            inside the camera's zoom (about the medallion's spot). */}
         <div
-          className="absolute inset-y-0 left-0"
-          style={{
-            width: x(stops.length + 1),
-            transform: `translateX(${camera}px)`,
-            transition: travel,
-          }}
+          ref={zoom}
+          className="absolute inset-0"
+          style={{ transformOrigin: `${width / 2}px ${cy}px` }}
         >
-          <svg
-            aria-hidden
-            className="absolute inset-0 overflow-visible"
-            width={x(stops.length + 1)}
-            height={H}
-            fill="none"
-            strokeLinecap="round"
+          <div
+            className="absolute inset-y-0 left-0"
+            style={{
+              width: x(stops.length + 1),
+              transform: `translateX(${camera}px)`,
+              transition: travel,
+            }}
           >
-            <path d={road.all} stroke="var(--rule-strong)" strokeWidth={20} />
-            <path
-              d={road.all}
-              stroke="var(--surface-raised)"
-              strokeWidth={16}
-            />
-            <path
-              d={road.walked}
-              stroke="var(--ink-muted)"
-              strokeWidth={2}
-              strokeDasharray="2 9"
-            />
-          </svg>
-          {stops.map((s, i) => (
-            <StopToken
-              key={s.id}
-              stop={s}
-              state={states[i]}
-              selected={i === sel}
-              size={M}
-              small={narrow ? 44 : 56}
-              left={x(i)}
-              top={cy}
-              reduced={reduced}
-              onSelect={() => go(i)}
-            />
-          ))}
+            <svg
+              aria-hidden
+              className="absolute inset-0 overflow-visible"
+              width={x(stops.length + 1)}
+              height={H}
+              fill="none"
+              strokeLinecap="round"
+            >
+              <path d={road.all} stroke="var(--rule-strong)" strokeWidth={20} />
+              <path
+                d={road.all}
+                stroke="var(--surface-raised)"
+                strokeWidth={16}
+              />
+              <path
+                d={road.walked}
+                stroke="var(--ink-muted)"
+                strokeWidth={2}
+                strokeDasharray="2 9"
+              />
+            </svg>
+            {stops.map((s, i) => (
+              <StopToken
+                key={s.id}
+                stop={s}
+                state={states[i]}
+                selected={i === sel}
+                grown={i === sel && isFanned}
+                size={M}
+                small={narrow ? 44 : 56}
+                left={x(i)}
+                top={cy}
+                reduced={reduced}
+                onSelect={() => go(i)}
+              />
+            ))}
+          </div>
         </div>
 
         {/* The cloud: fans out from behind the chosen medallion. */}
@@ -337,6 +376,7 @@ function StopToken({
   stop,
   state,
   selected,
+  grown,
   size,
   small,
   left,
@@ -347,6 +387,8 @@ function StopToken({
   stop: PathStop;
   state: StopState;
   selected: boolean;
+  /** Grown into the medallion: the camera has arrived here. */
+  grown: boolean;
   size: number;
   small: number;
   left: number;
@@ -354,7 +396,7 @@ function StopToken({
   reduced: boolean;
   onSelect: () => void;
 }) {
-  const scale = selected ? 1 : small / size;
+  const scale = grown ? 1 : small / size;
   const label = `Stop ${stop.n}: ${stop.title}${
     state.mastered ? ", mastered" : state.open ? "" : ", not open yet"
   }`;
@@ -385,11 +427,11 @@ function StopToken({
           "absolute inset-0 overflow-hidden rounded-full bg-surface-raised shadow-raised",
           state.mastered
             ? "border-gilt"
-            : selected
+            : grown
               ? "border-surface-raised"
               : "border-rule-strong",
         )}
-        style={{ borderWidth: selected ? 7 : 7 * (size / small) * 0.35 }}
+        style={{ borderWidth: grown ? 7 : 7 * (size / small) * 0.35 }}
       >
         {stop.image.src && (
           // eslint-disable-next-line @next/next/no-img-element -- scaled by transform; next/image would refetch per size
@@ -408,7 +450,7 @@ function StopToken({
           />
         )}
       </span>
-      {state.mastered && selected && (
+      {state.mastered && grown && (
         // The medallion's own 400-unit box: a gold flower crowning the ring.
         <svg
           aria-hidden
@@ -420,7 +462,15 @@ function StopToken({
           </g>
         </svg>
       )}
-      {!selected && (
+      <span
+        aria-hidden
+        className="transition-opacity duration-300"
+        // The badge comes back once the medallion has shrunk to a token.
+        style={{
+          opacity: grown ? 0 : 1,
+          transitionDelay: grown || reduced ? "0ms" : "550ms",
+        }}
+      >
         <span
           aria-hidden
           className="absolute -top-[6%] -right-[6%] grid size-[46%] place-items-center rounded-full border-2 border-surface-raised bg-ink font-ui text-[3.25rem] font-semibold text-on-ink tabular-nums"
@@ -433,7 +483,7 @@ function StopToken({
             stop.n
           )}
         </span>
-      )}
+      </span>
     </button>
   );
 }
@@ -521,7 +571,7 @@ function CloudToken({
           : "translate(0, 0) scale(0.3)",
         transition: reduced
           ? "opacity 150ms"
-          : `transform 600ms cubic-bezier(.2,.8,.25,1.1) ${index * 45}ms, opacity 300ms ${index * 45}ms`,
+          : `transform 600ms cubic-bezier(.2,.8,.25,1.1) ${shown ? 250 + index * 45 : 0}ms, opacity 300ms ${shown ? 250 + index * 45 : 0}ms`,
       }}
     >
       <span
