@@ -179,6 +179,14 @@
     transparent
   );
 }
+/* A slot for a painting still to come: feathered on all four sides, like the
+   brushed edges of a painted scene (rounded corners are for outside media). */
+.scene-slot {
+  mask-image:
+    linear-gradient(to right, transparent, #000 8%, #000 92%, transparent),
+    linear-gradient(to bottom, transparent, #000 10%, #000 90%, transparent);
+  mask-composite: intersect;
+}
 /* Opening screen: crossfade + slow Ken Burns. The animation keeps running while
    a scene fades out, so nothing snaps back mid-fade. */
 .opening .kb {

@@ -15,6 +15,9 @@ import {
   NEVER_UNDERLINED,
   type NameEntry,
 } from "@/lib/bible/names";
+import type { LocatorPlace } from "@/components/myrtle/chart-locator";
+import { getPortrait } from "@/lib/art";
+import { allScenes } from "@/lib/scenes";
 import { isVisible } from "./load";
 import { visiblePath } from "./paths";
 import type { Entity } from "./schema";
@@ -37,6 +40,8 @@ export type CastMember = {
   verses: number[];
   /** Our own entry for them, where we wrote one. */
   ours?: { kind: string; id: string; name: string };
+  /** Our painted portrait, where there is one. */
+  portrait?: string;
   /** Where to go next for them: deep dive, glossary, Atlas. */
   links: ChapterLink[];
 };
@@ -52,6 +57,10 @@ export type ChapterLinks = {
   journeys: ChapterLink[];
   /** The book's own page in Read, when we have written it. */
   book?: ChapterLink;
+  /** A painted scene of this chapter, where we have one. */
+  scene?: string;
+  /** The first of the chapter's places we have located, for a small chart. */
+  map?: LocatorPlace;
 };
 
 /** True when a reference touches the given chapter. */
@@ -122,6 +131,7 @@ export function chapterLinks(osis: string, chapter: number): ChapterLinks {
         about: e.brief ?? e.about,
         verses: [v],
         ...(own && { ours: { kind: own.kind, id: own.id, name: own.name } }),
+        ...(own && getPortrait(own.portrait) && { portrait: own.portrait }),
         links,
       });
     }
@@ -154,7 +164,8 @@ export function chapterLinks(osis: string, chapter: number): ChapterLinks {
   const path = visiblePath();
   const ideaHit = new Set(ideas.map((i) => i.href.split("/").at(-1)!));
   const sessions: ChapterLink[] = (path?.sessions ?? []).flatMap((s, i) =>
-    s.ideas.some((id) => ideaHit.has(id)) || (s.seeIt?.ref !== undefined && touches(s.seeIt.ref))
+    s.ideas.some((id) => ideaHit.has(id)) ||
+    (s.seeIt?.ref !== undefined && touches(s.seeIt.ref))
       ? [
           {
             href: `/path/${s.id}`,
@@ -181,7 +192,23 @@ export function chapterLinks(osis: string, chapter: number): ChapterLinks {
           ];
     });
 
+  const scene = allScenes().find((s) => s.refs.some(touches))?.id;
+  let map: LocatorPlace | undefined;
+  for (const c of cast) {
+    if (c.kind !== "place" || !c.ours) continue;
+    const e = getContent().entities.find(
+      (x) => x.kind === "place" && x.id === c.ours!.id,
+    );
+    if (e?.kind === "place" && e.location) {
+      const { lat, lon, confidence } = e.location;
+      map = { id: e.id, name: e.name, lat, lon, confidence };
+      break;
+    }
+  }
+
   return {
+    ...(scene && { scene }),
+    ...(map && { map }),
     people: cast.filter((c) => c.kind !== "place"),
     places: cast.filter((c) => c.kind === "place"),
     ideas,

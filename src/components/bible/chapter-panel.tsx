@@ -1,5 +1,9 @@
+import { ImageIcon, MapPin } from "lucide-react";
 import Link from "next/link";
 import type { ReactNode } from "react";
+import { ChartLocator } from "@/components/myrtle/chart-locator";
+import { Portrait } from "@/components/myrtle/portrait";
+import { SceneVignette } from "@/components/myrtle/scene";
 import type {
   CastMember,
   ChapterLink,
@@ -53,30 +57,49 @@ function Links({ links }: { links: ChapterLink[] }) {
 const verseList = (v: number[]) =>
   `${v.length === 1 ? "Verse" : "Verses"} ${v.join(", ")}`;
 
+/** A person's medallion (painted, or the illuminated initial); a place's pin. */
+function Token({ m }: { m: CastMember }) {
+  if (m.kind === "place")
+    return (
+      <span
+        aria-hidden
+        className="grid size-10 shrink-0 place-items-center rounded-full border border-rule bg-surface-sunken text-ink-muted"
+      >
+        <MapPin className="size-4" />
+      </span>
+    );
+  return (
+    <Portrait id={m.portrait ?? ""} alt={m.portrait ? "" : m.name} size={40} />
+  );
+}
+
 function Member({ m }: { m: CastMember }) {
   return (
-    <li className="py-2">
-      <p className="type-ui-body text-ink">
-        {m.name}
-        <span className="ml-2 type-ui-caption text-ink-muted">
-          {KIND[m.kind]}
-        </span>
-      </p>
-      {m.about && <p className="type-ui-caption text-ink-muted">{m.about}</p>}
-      <p className="type-ui-caption text-ink-faint">{verseList(m.verses)}</p>
-      {m.links.length > 0 && (
-        <p className="mt-1 flex flex-wrap gap-x-4 type-ui-caption">
-          {m.links.map((l) => (
-            <Link
-              key={l.href}
-              href={l.href}
-              className="text-ink underline decoration-rule-strong underline-offset-4 hover:decoration-ink"
-            >
-              {l.title}
-            </Link>
-          ))}
+    <li className="flex gap-3 py-2">
+      <Token m={m} />
+      <div className="min-w-0">
+        <p className="type-ui-body text-ink">
+          {m.name}
+          <span className="ml-2 type-ui-caption text-ink-muted">
+            {KIND[m.kind]}
+          </span>
         </p>
-      )}
+        {m.about && <p className="type-ui-caption text-ink-muted">{m.about}</p>}
+        <p className="type-ui-caption text-ink-faint">{verseList(m.verses)}</p>
+        {m.links.length > 0 && (
+          <p className="mt-1 flex flex-wrap gap-x-4 type-ui-caption">
+            {m.links.map((l) => (
+              <Link
+                key={l.href}
+                href={l.href}
+                className="text-ink underline decoration-rule-strong underline-offset-4 hover:decoration-ink"
+              >
+                {l.title}
+              </Link>
+            ))}
+          </p>
+        )}
+      </div>
     </li>
   );
 }
@@ -121,6 +144,22 @@ export function ChapterPanel({ links }: { links: ChapterLinks }) {
   const myrtle = [...(links.book ? [links.book] : []), ...links.ideas];
   return (
     <div>
+      {links.scene ? (
+        <SceneVignette
+          id={links.scene}
+          sizes="(min-width: 80rem) 24rem, (min-width: 64rem) 22rem, 100vw"
+          className="-mx-2 mb-6"
+        />
+      ) : (
+        <figure className="mb-6">
+          <div className="art-placeholder scene-slot grid aspect-[1376/768] place-items-center">
+            <ImageIcon aria-hidden className="size-8 text-ink-muted/60" />
+          </div>
+          <figcaption className="pt-2 type-ui-caption text-ink-muted">
+            A painting of this chapter is to come.
+          </figcaption>
+        </figure>
+      )}
       {myrtle.length > 0 && (
         <Section title="Read more">
           <Links links={myrtle} />
@@ -150,6 +189,13 @@ export function ChapterPanel({ links }: { links: ChapterLinks }) {
       )}
       {links.places.length > 0 && (
         <Section title={`Where (${links.places.length})`}>
+          {links.map && (
+            <ChartLocator
+              place={links.map}
+              href={`/atlas?focus=${links.map.id}`}
+              className="mb-3"
+            />
+          )}
           <Cast members={links.places} />
         </Section>
       )}

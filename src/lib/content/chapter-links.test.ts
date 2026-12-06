@@ -22,4 +22,12 @@ describe("chapterLinks", () => {
     expect(l.people.some((p) => p.id === "lord")).toBe(false);
     expect(l.book?.href).toBe("/read/genesis");
   });
+
+  it("brings the chapter's painting, portraits and a chart", () => {
+    expect(chapterLinks("Gen", 15).scene).toBe("scene-abraham");
+    const g22 = chapterLinks("Gen", 22);
+    expect(g22.scene).toBeUndefined();
+    expect(g22.people[0].portrait).toBe("abraham");
+    expect(g22.map?.id).toBe("moriah");
+  });
 });
