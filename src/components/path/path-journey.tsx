@@ -182,7 +182,12 @@ export function PathJourney({
       for (let i = from; i < to; i++) d += seg(i);
       return d;
     };
-    return { all: run(-1, stops.length + 1), walked: run(-1, lastOpen) };
+    // The road begins at the first stop and ends at the last: no road runs on
+    // past either end.
+    return {
+      all: run(0, Math.max(0, stops.length - 1)),
+      walked: run(0, lastOpen),
+    };
     // x depends on S only
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [S, cy, A, stops.length, lastOpen]);
