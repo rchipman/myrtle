@@ -3,9 +3,15 @@
 import { useId } from "react";
 import { Amphora, MapPin, User, Waypoints } from "lucide-react";
 import { Portrait } from "./portrait";
+import { OriginalName, SayName, SpeakButton } from "./say-name";
 import { CertaintyBadge } from "./certainty-badge";
 import { SheetClose } from "./then-now-chip";
-import type { Certainty, EntityKind } from "@/lib/content/schema";
+import type {
+  Certainty,
+  EntityKind,
+  OriginalName as Original,
+  Say,
+} from "@/lib/content/schema";
 import { cn } from "@/lib/cn";
 import { KIND_LABEL } from "@/lib/entity-kind";
 
@@ -18,6 +24,8 @@ export type EntityView = {
   accent?: string;
   dates?: string;
   certainty?: Certainty;
+  say?: Say;
+  original?: Original;
 };
 
 const KIND_ICON = {
@@ -124,6 +132,17 @@ function Preview({ entity, large }: { entity: EntityView; large?: boolean }) {
           <span className="block font-reading text-lg leading-tight font-medium">
             {entity.name}
           </span>
+          {entity.say && (
+            <span className="block">
+              {large ? (
+                <SayName name={entity.name} say={entity.say} />
+              ) : (
+                <span className="font-ui text-xs text-ink-muted">
+                  {entity.say.respell}
+                </span>
+              )}
+            </span>
+          )}
         </span>
       </span>
       {(entity.dates || entity.certainty) && (
@@ -142,6 +161,9 @@ function Preview({ entity, large }: { entity: EntityView; large?: boolean }) {
       >
         {entity.summary}
       </span>
+      {large && entity.original && (
+        <OriginalName original={entity.original} className="mt-3" />
+      )}
     </>
   );
 }
@@ -156,11 +178,11 @@ function Preview({ entity, large }: { entity: EntityView; large?: boolean }) {
 export function EntityRow({ entity }: { entity: EntityView }) {
   const sheetId = `${useId().replace(/:/g, "")}-sheet`;
   return (
-    <>
+    <div className="relative">
       <button
         type="button"
         popoverTarget={sheetId}
-        className="-mx-2 flex w-full items-start gap-(--space-3) rounded-sm p-2 text-left hover:bg-surface-sunken/60 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus"
+        className="-mx-2 flex w-full items-start gap-(--space-3) rounded-sm p-2 pr-9 text-left hover:bg-surface-sunken/60 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus"
       >
         <Portrait
           id={entity.portrait ?? ""}
@@ -171,12 +193,25 @@ export function EntityRow({ entity }: { entity: EntityView }) {
         <span className="min-w-0">
           <span className="block font-reading text-[1.1875rem] leading-snug text-ink">
             {entity.name}
+            {entity.say && (
+              <span className="ml-2 font-ui text-xs text-ink-muted">
+                {entity.say.respell}
+              </span>
+            )}
           </span>
           <span className="mt-0.5 line-clamp-2 block font-reading text-[0.9375rem] leading-snug text-ink-muted">
             {entity.summary}
           </span>
         </span>
       </button>
+      {/* beside the row, not in it: a button can't hold a button */}
+      {entity.say && (
+        <SpeakButton
+          name={entity.name}
+          say={entity.say}
+          className="absolute top-2.5 right-0"
+        />
+      )}
       <span
         id={sheetId}
         popover="auto"
@@ -191,6 +226,6 @@ export function EntityRow({ entity }: { entity: EntityView }) {
           <SheetClose popId={sheetId} />
         </span>
       </span>
-    </>
+    </div>
   );
 }

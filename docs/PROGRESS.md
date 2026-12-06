@@ -101,6 +101,8 @@ Nothing is pushed since the last push. The repo is at github.com/rchipman/myrtle
 2. **Glossary:** done, at /glossary (linked from Read and the footer).
 3. **Mentions in the text:** done for tagged people, places, objects and concepts (dashed underline, card with portrait, links to the glossary); measures, money, time and roles were already marked by Then & Now. Still to do: dates, and unusual vocabulary (needs a word list).
 
-**Where I stopped (2026-12-05):** M3 items 1–3 committed. Next is the Atlas (item 4): start with a free, keyless approach (static SVG or self-hosted tiles) and ask Rob before any paid map service.
+3b. **Pronunciation and original names:** done (respelling, a speaker button using the browser's voice, Hebrew/Greek with transliteration and meaning) for all 38 people and 23 places. Drafted by Claude: needs Rob's content review. Real recorded audio would need spend approval.
+
+**Where I stopped (2026-12-05):** M3 items 1–3 and pronunciations committed and pushed. Next is the Atlas (item 4): start with a free, keyless approach (static SVG or self-hosted tiles) and ask Rob before any paid map service.
 
 4. **The Atlas:** map and time, place pins, routes, and the "See it" moments the Path sessions already point at. A paid map service or key needs Rob first.

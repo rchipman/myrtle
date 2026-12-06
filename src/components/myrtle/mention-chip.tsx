@@ -3,6 +3,7 @@ import type { CSSProperties } from "react";
 import { ArrowRight } from "lucide-react";
 import type { EntityView } from "./entity-chip";
 import { Portrait } from "./portrait";
+import { OriginalName, SayName } from "./say-name";
 import { SheetClose } from "./then-now-chip";
 import { KIND_LABEL } from "@/lib/entity-kind";
 
@@ -69,11 +70,17 @@ export function MentionChip({
             >
               {view.name}
             </span>
+            {view.say && (
+              <SayName name={view.name} say={view.say} className="mt-0.5" />
+            )}
           </span>
         </span>
         <span className="mt-2 block leading-snug text-ink-muted">
           {view.summary}
         </span>
+        {view.original && (
+          <OriginalName original={view.original} className="mt-2" />
+        )}
         <Link
           href={`/glossary#${view.key}`}
           className="mt-3 inline-flex items-center gap-1 font-medium underline decoration-rule-strong underline-offset-2 hover:decoration-ink"

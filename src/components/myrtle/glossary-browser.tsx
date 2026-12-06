@@ -1,14 +1,15 @@
 "use client";
 /**
  * The glossary's list: a search box, a row of group filters, an A–Z index
- * and the entries under their letters. Searching matches names, other names
- * and summaries, ignoring case and accents. An entry linked to directly
+ * and the entries under their letters. Searching matches names, other names,
+ * the original Hebrew or Greek (and its transliteration) and summaries, ignoring case and accents. An entry linked to directly
  * (/glossary#person-adam) is outlined, and the filters clear so it can show.
  */
 import Link from "next/link";
 import { ArrowRight, Search, X } from "lucide-react";
 import { useDeferredValue, useEffect, useMemo, useState } from "react";
 import { Portrait } from "./portrait";
+import { OriginalName, SayName } from "./say-name";
 import type { GlossaryEntry, GlossaryGroup } from "@/lib/glossary";
 import { cn } from "@/lib/cn";
 
@@ -58,6 +59,9 @@ export function GlossaryBrowser({
           (!q ||
             fold(e.name).includes(q) ||
             e.aliases.some((a) => fold(a).includes(q)) ||
+            (e.original &&
+              (fold(e.original.translit).includes(q) ||
+                e.original.text.includes(query.trim()))) ||
             fold(e.summary).includes(q)),
       ),
     [entries, group, q],
@@ -223,9 +227,11 @@ function Entry({ entry: e }: { entry: GlossaryEntry }) {
         <h3 className="font-reading text-[1.1875rem] leading-snug text-ink">
           {e.name}
         </h3>
+        {e.say && <SayName name={e.name} say={e.say} />}
         <p className="mt-0.5 font-reading text-[0.9375rem] leading-snug text-ink-muted">
           {e.summary}
         </p>
+        {e.original && <OriginalName original={e.original} className="mt-1" />}
         {e.appears.length > 0 && (
           <p className="mt-1.5 type-ui-caption text-ink-muted">
             Read in{" "}

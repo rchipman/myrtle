@@ -2,6 +2,15 @@
   "kind": "person",
   "id": "john-the-baptist",
   "name": "John the Baptist",
+  "say": {
+    "respell": "JON the BAP-tist"
+  },
+  "original": {
+    "lang": "greek",
+    "text": "Ἰωάννης ὁ βαπτιστής",
+    "translit": "Iōannēs ho baptistēs",
+    "meaning": "John the one who immerses"
+  },
   "aliases": ["John", "The Baptist"],
   "summary": "A preacher in the Judean wilderness who baptized people in the Jordan and called them to repent. Mark opens with him; the Jewish historian Josephus also writes of him.",
   "claims": [

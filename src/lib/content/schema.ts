@@ -144,9 +144,29 @@ export type Quote = z.infer<typeof Quote>;
 export const EntityKind = z.enum(["person", "place", "object", "theme"]);
 export type EntityKind = z.infer<typeof EntityKind>;
 
+/** How to say a name: a respelling to read ("AY-bruh-ham") and, when the
+ * browser's voice needs help, a spelling for it to speak ("Ay-bruh-ham"). */
+export const Say = z.object({
+  respell: z.string().min(1),
+  speak: z.string().min(1).optional(),
+});
+export type Say = z.infer<typeof Say>;
+
+/** The name in the language the Bible first gives it, with a transliteration
+ * and, where it is well known, what it means. */
+export const OriginalName = z.object({
+  lang: z.enum(["hebrew", "aramaic", "greek"]),
+  text: z.string().min(1),
+  translit: z.string().min(1),
+  meaning: z.string().min(1).optional(),
+});
+export type OriginalName = z.infer<typeof OriginalName>;
+
 const entityBase = {
   id: Id,
   name: z.string().min(1),
+  say: Say.optional(),
+  original: OriginalName.optional(),
   aliases: z.array(z.string()).default([]),
   summary: z.string().min(10).max(220), // the one line shown in tooltips
   portrait: Id.optional(), // id in content/art/portraits.json

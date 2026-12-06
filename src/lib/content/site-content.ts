@@ -64,6 +64,8 @@ function toEntityView(e: Entity): EntityView {
     kind: e.kind,
     name: e.name,
     summary: e.summary,
+    say: e.say,
+    original: e.original,
     // only pass a portrait id that exists in the art manifest
     portrait: getPortrait(e.portrait) ? e.portrait : undefined,
   };

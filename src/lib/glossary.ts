@@ -7,7 +7,7 @@
 import "server-only";
 import { getPortrait } from "@/lib/art";
 import { isVisible } from "@/lib/content/load";
-import type { ThenNow } from "@/lib/content/schema";
+import type { OriginalName, Say, ThenNow } from "@/lib/content/schema";
 import {
   getContent,
   visibleBooks,
@@ -38,6 +38,8 @@ export type GlossaryEntry = {
   aliases: string[];
   summary: string;
   portrait?: string;
+  say?: Say;
+  original?: OriginalName;
   /** The full Then & Now entry, for terms. */
   more?: string;
   /** Ideas that tag it, in book then reading order. */
@@ -81,6 +83,8 @@ export function glossaryEntries(): GlossaryEntry[] {
         name: e.name,
         aliases: e.aliases,
         summary: e.summary,
+        say: e.say,
+        original: e.original,
         portrait: getPortrait(e.portrait) ? e.portrait : undefined,
         appears: ideas
           .filter(({ idea }) => idea.tags[k.tag].includes(e.id))
