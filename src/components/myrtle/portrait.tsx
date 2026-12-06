@@ -1,6 +1,8 @@
 import Image from "next/image";
 import { getPortrait, portraitSrc } from "@/lib/art";
 import { cn } from "@/lib/cn";
+import { SprigPaths } from "./brand";
+import { sprigStyle } from "./drop-cap";
 
 /**
  * A circular portrait token. Medallion = the full painted circle (cards, stations);
@@ -75,7 +77,12 @@ export function Portrait({
   );
 }
 
-/** Clean typographic placeholder for entities without art yet. */
+/**
+ * For an entity without art yet. From 40px up it is a Myrtle medallion: the
+ * cream canvas and ring of a painted portrait, with the illuminated initial
+ * (the drop caps' letter crossed by a myrtle sprig, laid to suit the letter).
+ * Smaller, the sprig would be a smudge: a plain letter in a circle.
+ */
 export function PortraitPlaceholder({
   size,
   label,
@@ -85,6 +92,43 @@ export function PortraitPlaceholder({
   label: string;
   className?: string;
 }) {
+  const letter = label.slice(0, 1).toUpperCase();
+  if (size >= 40)
+    return (
+      <span
+        aria-hidden
+        className={cn(
+          "portrait-medallion inline-flex shrink-0 items-center justify-center rounded-full",
+          className,
+        )}
+        style={{
+          width: size,
+          height: size,
+          padding: Math.max(1.5, Math.round(size * 0.035)),
+        }}
+      >
+        <span className="flex size-full items-center justify-center rounded-full border border-rule">
+          <span
+            className="relative leading-none text-ink"
+            style={{
+              fontFamily: "var(--font-display-canon)",
+              fontSize: size * 0.5,
+              paddingTop: size * 0.03,
+            }}
+          >
+            <svg
+              className="dropcap-sprig"
+              style={sprigStyle(letter)}
+              viewBox="40 40 170 320"
+              preserveAspectRatio="xMidYMid meet"
+            >
+              <SprigPaths />
+            </svg>
+            <span className="relative">{letter}</span>
+          </span>
+        </span>
+      </span>
+    );
   return (
     <span
       aria-hidden
@@ -94,7 +138,7 @@ export function PortraitPlaceholder({
       )}
       style={{ width: size, height: size, fontSize: size * 0.48 }}
     >
-      {label.slice(0, 1).toUpperCase()}
+      {letter}
     </span>
   );
 }

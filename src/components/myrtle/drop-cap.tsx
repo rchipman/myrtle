@@ -50,7 +50,7 @@ export const SPRIG_PLACEMENT: Record<
   Z: [0.2, 0.12, 12, 0.6],
 };
 
-function sprigStyle(lead: string): CSSProperties {
+export function sprigStyle(lead: string): CSSProperties {
   const letter = lead
     .match(/\p{L}/u)?.[0]
     ?.normalize("NFD")

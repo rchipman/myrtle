@@ -139,6 +139,13 @@
   transform-origin: 50% 50%;
 }
 
+/* A medallion with no painting yet (PortraitPlaceholder): the portrait's
+   cream canvas, and the sprig's halo drawn in that canvas, not the page. */
+.portrait-medallion {
+  background: var(--medallion-canvas);
+  --page: var(--medallion-canvas);
+}
+
 /* ---------- Locked → unlocked color reveal ---------- */
 .reveal {
   transition:

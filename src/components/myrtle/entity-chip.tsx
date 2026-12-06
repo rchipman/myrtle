@@ -29,7 +29,7 @@ const KIND_LABEL = {
   person: "Person",
   place: "Place",
   object: "Object",
-  theme: "Theme",
+  theme: "Concept",
 };
 
 /**
@@ -116,13 +116,12 @@ function Preview({ entity, large }: { entity: EntityView; large?: boolean }) {
   return (
     <>
       <span className="flex items-center gap-3">
-        {entity.portrait && (
-          <Portrait
-            id={entity.portrait}
-            size={large ? 64 : 48}
-            variant="bust"
-          />
-        )}
+        <Portrait
+          id={entity.portrait ?? ""}
+          alt={entity.portrait ? "" : entity.name}
+          size={large ? 64 : 48}
+          variant="bust"
+        />
         <span className="min-w-0">
           <span className="block text-[0.6875rem] tracking-[0.12em] text-ink-muted uppercase">
             {KIND_LABEL[entity.kind]}
@@ -147,6 +146,55 @@ function Preview({ entity, large }: { entity: EntityView; large?: boolean }) {
         )}
       >
         {entity.summary}
+      </span>
+    </>
+  );
+}
+
+/**
+ * An entity as a row, in the style of the opened book's key players: a round
+ * Myrtle medallion (the painting, or the illuminated initial until there is
+ * one), the name and
+ * a two-line summary. Click opens the same sheet as a chip, with the whole
+ * entry.
+ */
+export function EntityRow({ entity }: { entity: EntityView }) {
+  const sheetId = `${useId().replace(/:/g, "")}-sheet`;
+  return (
+    <>
+      <button
+        type="button"
+        popoverTarget={sheetId}
+        className="-mx-2 flex w-full items-start gap-(--space-3) rounded-sm p-2 text-left hover:bg-surface-sunken/60 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus"
+      >
+        <Portrait
+          id={entity.portrait ?? ""}
+          // the name follows; a medallion without art takes its initial from it
+          alt={entity.portrait ? "" : entity.name}
+          size={48}
+        />
+        <span className="min-w-0">
+          <span className="block font-reading text-[1.1875rem] leading-snug text-ink">
+            {entity.name}
+          </span>
+          <span className="mt-0.5 line-clamp-2 block font-reading text-[0.9375rem] leading-snug text-ink-muted">
+            {entity.summary}
+          </span>
+        </span>
+      </button>
+      <span
+        id={sheetId}
+        popover="auto"
+        role="dialog"
+        aria-label={entity.name}
+        className="context-sheet border-rule bg-surface-raised font-ui text-ink"
+      >
+        <span className="flex items-start">
+          <span className="min-w-0 flex-1">
+            <Preview entity={entity} large />
+          </span>
+          <SheetClose popId={sheetId} />
+        </span>
       </span>
     </>
   );
