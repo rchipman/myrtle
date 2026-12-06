@@ -1,6 +1,6 @@
 # Progress
 
-_Last updated 2026-12-05. M1 and the design-system redesign are approved; M2 is in progress._
+_Last updated 2026-12-05. M1 and the design-system redesign are approved. M2 is built and waiting for Rob's review._
 
 ## Done in M1
 
@@ -41,30 +41,55 @@ _Last updated 2026-12-05. M1 and the design-system redesign are approved; M2 is 
 
 ## Content awaiting review (`status: draft`)
 
-These are seed content written to exercise the validators. All are drafts, so production won't show them.
+Everything below is a draft, so production won't show it. Nothing is approved yet (242 draft files).
 
-- `content/books/ruth/book.json`: big idea, context card (author is labelled Tradition; date is labelled Debated, with the traditional and Persian-period positions), 4 arcs.
-- `content/books/ruth/ideas/where-you-go.json`: key idea "Loyalty in a foreign land", quoting Ruth 1:16 (BSB).
-- People: `ruth`, `naomi`, `boaz`, `david`. Places: `moab`, `bethlehem`. Themes: `loyalty` (hesed), `redemption`.
-- `content/sources.json`: 6 sources, each one fetched and read: BSB, KJV, Talmud Bava Batra 14b (Sefaria), My Jewish Learning on Ruth and Shavuot, Jewish Virtual Library on Ruth, and Wikipedia "Book of Ruth" (cited only).
+- **Books:** Genesis, Mark and Romans (16 key ideas each) and Ruth (10), each with a book page, arcs, an idea quiz per idea and a book quiz. That makes 58 ideas, 262 questions and 58 card summaries with a verbatim BSB verse.
+- **The Whole Story path:** 16 pilot sessions (8 Genesis, 8 Mark) in `content/paths/whole-story.json`.
+- **Journey:** 17 stations and 9 awards in `content/journey/`. Station XP values are placeholders. Since reviews now gate stations, collecting session 1's two cards already reaches Ur and opens a review. Decide if that is too early.
+- **The rest:** people, places, themes, Then & Now entries, 8 Did-you-know cards, and sources.
+- **Card verses to check:** `names-in-rome` uses Rom 16:22 (Tertius), because Phoebe's verse is too long for a card. `adam-and-christ` uses Rom 5:12, which carries only the Adam half. The wording about the empty tomb, the Last Supper, justification and election is deliberately neutral; check it.
 
 To approve an item, change its `"status"` to `"approved"`, or tell me what to change.
 
-## Needs me (Rob)
+## Needs me (Rob): M2 review
 
-The repo is at github.com/rchipman/myrtle (private); CI passed on the first push. Each new clone needs `npm run hooks` once.
+Nothing is pushed since the last push. The repo is at github.com/rchipman/myrtle (private). Each new clone needs `npm run hooks` once.
 
-1. **Review M1**: `npm run dev`, then open:
-   - `/design` to see the art in app context. Check the chips, idea card, map pin, the locked (sepia) vs unlocked (color) journey station, and the plain and illuminated drop caps.
-   - `/`, `/about/sources`, and the door pages.
-2. **Approve or adjust the draft Ruth content** listed above.
-3. **Your uncommitted art.** `docs/ILLUSTRATION_GUIDE.md`, `docs/art/reference/{david-youth,joseph-nazareth,mary-magdalene}-v1.png` and `docs/art/scenes/` are in the working tree, and I haven't changed them. The processed scenes in `public/art/scenes/` are committed; `content/art/scenes.json` points at your source PNGs, so commit those too, or `npm run art:scenes` can't be re-run from a fresh clone. Commit them when ready. If you want them on `/design`, add them to `content/art/portraits.json` and run `npm run art:crop`.
-4. **Later (M7):** the Vercel project for myrtle.tinyforestlabs.com and its DNS record. Also the LICENSE files at release.
+1. **Walk through M2** on `npm run dev`:
+   - `/`: the first-visit choice, the Path card and the Continue pill.
+   - `/path` and a session such as `/path/in-the-beginning`: all seven steps, a detour, then "Return to Session 1".
+   - `/read/genesis/good-world`: idea cards, the quiz (collect the card) and the bridge to the path.
+   - `/journey`: XP, stations, the review queue, the Cards shelf, and the reading preferences.
+   - `/journey/review`: get a few wrong to see "Let's go over these once more", then pass.
+   - `/design#cards`: card specimens.
 
-## Next (M2, after review)
+   Screenshots from the agents' browser checks are in `scratchpad-cards/`.
+2. **Copy to approve:**
+   - "Four in five right opens the way"
+   - "You've collected N cards"
+   - "Before the next session, a short review of your cards"
+   - "This is part of Session 1 of The Whole Story. Start the path here?"
+   - "Not quite." (never "Wrong")
+3. **Spend approvals:**
+   - **Quiz checker run:** about $8.50 for all 262 questions (`npm run validate:quizzes`).
+   - **Card art:** first a 3-sheet test at about $0.50, then the full set at about $8–15 (2×2 sheets per idea, cut into tiles).
+4. **UI calls:**
+   - At 390px, a celebration toast covers the Continue pill until it is dismissed.
+   - Every card shows the same tagged portrait until the card art exists.
+   - The idea-card fade style.
+   - The idea-card header still uses the older `text-fg-muted` and `bg-surface` classes.
+5. **Your uncommitted art** (unchanged from M1): `docs/ILLUSTRATION_GUIDE.md`, `docs/art/reference/*-v1.png` and `docs/art/scenes/`. Commit them when ready.
+6. **Push permission** for the M2 commits.
+7. **Later (M7):** the Vercel project and DNS for myrtle.tinyforestlabs.com, and the LICENSE files.
 
-- Pilot content: Genesis, Ruth, Mark and Romans (books, arcs, ideas, quizzes), drafted in batches by subagents and checked by the validators.
-- Reading view, quizzes, progress in the browser, XP, the first journey stations, streaks and awards.
-- ~~The Path engine, Continue pill and first-visit mode choice.~~ Built as a draft (see above); the "See it" map waits for the Atlas, and era-end reviews on the Path are not wired yet.
-- The Reading Settings panel. It drives the `data-read-*` attributes already in place.
-- Quiz validator: an LLM-assisted check that each answer is supported by its passage, flagged for human review.
+## Deferred
+
+- **Accounts and cloud sync:** recommended Supabase, optional sign-in, local-first. Rob deferred it (2026-12-05).
+- **"See it" map moments** in Path sessions: they wait for the M3 Atlas.
+- **Era-end reviews on the Path:** not wired. Reviews come from journey milestones (station, every 10 cards, a book's cards).
+- **Familiarity:** it only opens "Go deeper" for newcomers so far.
+- **Ruth and Romans:** their ideas aren't on the Whole Story path yet (validator warnings). That waits for M4's path build-out.
+
+## Next (M3, after review)
+
+- The Atlas: map and time, place pins, routes, and the "See it" moments the Path sessions already point at.
