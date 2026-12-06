@@ -1,0 +1,71 @@
+import Link from "next/link";
+import { ImageIcon } from "lucide-react";
+import { SceneVignette } from "@/components/myrtle/scene";
+import { PathChoiceProgress } from "@/components/path/path-choice-progress";
+import { pathIndex, type VisiblePath } from "@/lib/content/paths";
+import type { Award } from "@/lib/content/schema";
+import { getScene } from "@/lib/scenes";
+import { pathHref } from "@/lib/path-href";
+import { CARD } from "@/lib/ui";
+import { cn } from "@/lib/cn";
+
+/**
+ * One path to walk: its painting (or a slot for one), how long it is, what
+ * walking it earns, and the reader's progress. Used on /paths and My Journey.
+ */
+export function PathChoiceCard({
+  path,
+  award,
+  sizes = "(min-width: 48rem) 30rem, 100vw",
+  headingLevel = 2,
+}: {
+  path: VisiblePath;
+  award?: Award;
+  sizes?: string;
+  headingLevel?: 2 | 3;
+}) {
+  const info = pathIndex(path.id);
+  const minutes = path.sessions.reduce((n, s) => n + s.minutes, 0);
+  const H = headingLevel === 2 ? "h2" : "h3";
+  return (
+    <Link
+      href={pathHref(path.id)}
+      className={cn(
+        CARD,
+        "group flex h-full flex-col gap-(--space-3) hover:border-rule-strong focus-visible:outline-2 focus-visible:outline-focus",
+      )}
+    >
+      {path.scene && getScene(path.scene) ? (
+        <SceneVignette id={path.scene} sizes={sizes} caption={false} />
+      ) : (
+        <div className="art-placeholder scene-slot grid aspect-[1376/768] place-items-center">
+          <ImageIcon aria-hidden className="size-8 text-ink-muted/60" />
+        </div>
+      )}
+      <p className="type-ui-overline text-ink-muted">
+        {path.id === "whole-story" ? "The whole Bible" : "One thread"} · about{" "}
+        {Math.round(minutes / 5) * 5} minutes in all
+        {path.status === "draft" && " · Draft"}
+      </p>
+      <H className="font-reading text-2xl font-medium group-hover:underline">
+        {path.title}
+      </H>
+      <p className="type-ui-body text-ink-muted">{path.summary}</p>
+      {award && (
+        <p className="type-ui-caption text-ink-muted">
+          Walk it all to earn <span className="text-ink">{award.title}</span>
+        </p>
+      )}
+      <div className="mt-auto">
+        {info && <PathChoiceProgress path={info} />}
+      </div>
+    </Link>
+  );
+}
+
+/** The path-complete award for a path, if it has one. */
+export function pathAward(awards: Award[], pathId: string) {
+  return awards.find(
+    (a) => a.rule.type === "path-complete" && a.rule.path === pathId,
+  );
+}

@@ -1,6 +1,6 @@
 "use client";
 import { Check, Flame } from "lucide-react";
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useRef, useState, type ReactNode } from "react";
 import { Button, ButtonLink } from "@/components/myrtle/button";
 import {
   CollectionShelf,
@@ -60,10 +60,13 @@ export function JourneyView({
   data,
   review,
   faces,
+  paths,
 }: {
   data: JourneyData;
   review: Record<string, ReviewQuestion>;
   faces: CardFaceDisplay[];
+  /** Every path to walk, as cards rendered on the server. */
+  paths?: ReactNode;
 }) {
   const j = useJourney(data);
   const ready = j !== null;
@@ -96,6 +99,7 @@ export function JourneyView({
         <div className="mt-10 space-y-14">
           <Where j={j} />
           <Road j={j} data={data} />
+          {paths}
           <ReviewNow j={j} review={review} />
           <Cards j={j} faces={faces} />
           <Books j={j} />

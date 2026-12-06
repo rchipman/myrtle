@@ -1,5 +1,9 @@
 import type { Metadata } from "next";
+import Link from "next/link";
+import { RuledHeading } from "@/components/myrtle/ornament";
+import { PathChoiceCard, pathAward } from "@/components/path/path-choice-card";
 import { displayFace } from "@/lib/card-faces";
+import { visiblePaths } from "@/lib/content/paths";
 import {
   cardFaces,
   cardTitles,
@@ -42,8 +46,39 @@ export default function Page() {
         };
     }
   }
+  const paths = visiblePaths();
+  const awards = journeyAwards();
   return (
     <JourneyView
+      paths={
+        paths.length > 0 && (
+          <section aria-labelledby="paths">
+            <RuledHeading id="paths">Paths</RuledHeading>
+            <p className="mt-3 max-w-2xl font-ui text-ink-muted">
+              Guided sessions, a few minutes each. Everything you read on one
+              counts on every other.{" "}
+              <Link
+                href="/paths"
+                className="text-ink underline decoration-rule-strong underline-offset-4 hover:decoration-ink"
+              >
+                All paths
+              </Link>
+            </p>
+            <ul className="mt-6 grid gap-(--space-5) md:grid-cols-2 lg:grid-cols-3">
+              {paths.map((p) => (
+                <li key={p.id}>
+                  <PathChoiceCard
+                    path={p}
+                    award={pathAward(awards, p.id)}
+                    sizes="(min-width: 64rem) 20rem, (min-width: 48rem) 30rem, 100vw"
+                    headingLevel={3}
+                  />
+                </li>
+              ))}
+            </ul>
+          </section>
+        )
+      }
       data={{
         catalog: journeyCatalog(),
         stations: journeyStations(),
