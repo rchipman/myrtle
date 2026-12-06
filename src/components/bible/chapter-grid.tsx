@@ -1,42 +1,148 @@
+"use client";
+/**
+ * A book's chapters as a grid of numbers, each opening it in the reader, and
+ * showing how far the reader has got: a chapter marked read is filled in, one
+ * opened but not yet marked has a firmer outline, and the one opened last is
+ * ringed. With `summary`, a line above counts them.
+ */
 import Link from "next/link";
-import { BOOK_BY_OSIS } from "@/lib/bible/books";
+import { ArrowRight } from "lucide-react";
+import { BOOK_BY_OSIS, bookSlug } from "@/lib/bible/books";
 import { bibleHref } from "@/lib/bible/bible-href";
+import { useProgress } from "@/lib/progress/hooks";
+import { chaptersRead, chaptersOpened } from "@/lib/progress/rules";
 import { cn } from "@/lib/cn";
 
-/** A book's chapters as a grid of numbers, each opening it in the reader. */
 export function ChapterGrid({
   osis,
   size = "sm",
+  summary = false,
   className,
 }: {
   osis: string;
   /** "sm" for the long list on /bible, "lg" inside a book. */
   size?: "sm" | "lg";
+  /** Count the chapters read and opened above the grid. */
+  summary?: boolean;
   className?: string;
 }) {
+  const { book, read, opened, last } = useChapterProgress(osis);
+  if (!book) return null;
+  const started = read.size > 0 || opened.size > 0;
+
+  return (
+    <div className={className}>
+      {summary && started && (
+        <p className="mb-(--space-3) flex flex-wrap items-center gap-x-4 gap-y-1 font-ui text-sm text-ink tabular-nums">
+          <span>
+            {read.size === book.chapters
+              ? `Every chapter read: ${read.size} of ${book.chapters}`
+              : `${read.size} of ${book.chapters} chapters read`}
+          </span>
+          {last > 0 && (
+            <Link
+              href={bibleHref(book.osis, last)}
+              className="text-ink-muted underline decoration-rule-strong underline-offset-4 hover:text-ink hover:decoration-ink"
+            >
+              Pick up at chapter {last}
+            </Link>
+          )}
+        </p>
+      )}
+      <ol aria-label={`${book.name} chapters`} className="flex flex-wrap gap-1">
+        {Array.from({ length: book.chapters }, (_, i) => {
+          const n = i + 1;
+          const state = read.has(n) ? "read" : opened.has(n) ? "opened" : "new";
+          return (
+            <li key={n}>
+              <Link
+                href={bibleHref(book.osis, n)}
+                aria-label={`${book.name} ${n}${
+                  state === "read"
+                    ? ", read"
+                    : state === "opened"
+                      ? ", opened"
+                      : ""
+                }${n === last ? ", opened last" : ""}`}
+                className={cn(
+                  "inline-flex items-center justify-center rounded-sm font-sans tabular-nums transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus",
+                  size === "lg" ? "size-10 border text-sm" : "size-7 text-xs",
+                  state === "read" &&
+                    "border-ink bg-ink text-on-ink hover:bg-ink/85",
+                  state === "opened" &&
+                    (size === "lg"
+                      ? "border-ink-muted bg-surface-raised text-ink hover:border-ink"
+                      : "bg-ink/10 text-ink hover:bg-ink/15"),
+                  state === "new" &&
+                    (size === "lg"
+                      ? "border-rule text-ink-muted hover:border-ink hover:bg-ink/5 hover:text-ink"
+                      : "text-ink-muted hover:bg-ink/5 hover:text-ink"),
+                  n === last &&
+                    "ring-2 ring-ink ring-offset-2 ring-offset-page",
+                )}
+              >
+                {n}
+              </Link>
+            </li>
+          );
+        })}
+      </ol>
+      {summary && started && (
+        <p
+          aria-hidden
+          className="mt-(--space-3) flex flex-wrap items-center gap-x-4 gap-y-1 font-ui text-xs text-ink-muted"
+        >
+          <Key className="border-ink bg-ink" label="Read" />
+          <Key className="border-ink-muted bg-surface-raised" label="Opened" />
+          <Key className="border-rule" label="Not yet" />
+        </p>
+      )}
+    </div>
+  );
+}
+
+/** A book's chapters read and opened, and the one opened last (0 if none). */
+function useChapterProgress(osis: string) {
+  const progress = useProgress();
   const book = BOOK_BY_OSIS.get(osis);
+  const slug = book ? bookSlug(book) : "";
+  const read: Set<number> =
+    (progress && chaptersRead(progress).get(slug)) || new Set();
+  const opened: Map<number, number> = progress
+    ? chaptersOpened(progress, slug)
+    : new Map();
+  let last = 0;
+  let lastAt = 0;
+  for (const [c, at] of opened) if (at > lastAt) [last, lastAt] = [c, at];
+  return { book, read, opened, last };
+}
+
+/**
+ * The way into a book's text: chapter 1 to begin with, then the chapter
+ * opened last ("Continue at chapter 6").
+ */
+export function ChapterStart({
+  osis,
+  className,
+}: {
+  osis: string;
+  className?: string;
+}) {
+  const { book, last } = useChapterProgress(osis);
   if (!book) return null;
   return (
-    <ol
-      aria-label={`${book.name} chapters`}
-      className={cn("flex flex-wrap gap-1", className)}
-    >
-      {Array.from({ length: book.chapters }, (_, i) => (
-        <li key={i}>
-          <Link
-            href={bibleHref(book.osis, i + 1)}
-            aria-label={`${book.name} ${i + 1}`}
-            className={cn(
-              "inline-flex items-center justify-center rounded-sm font-sans text-ink-muted tabular-nums hover:bg-ink/5 hover:text-ink focus-visible:outline-2 focus-visible:outline-focus",
-              size === "lg"
-                ? "size-10 border border-rule text-sm hover:border-ink"
-                : "size-7 text-xs",
-            )}
-          >
-            {i + 1}
-          </Link>
-        </li>
-      ))}
-    </ol>
+    <Link href={bibleHref(book.osis, last || 1)} className={className}>
+      {last ? `Continue at chapter ${last}` : "Start at chapter 1"}
+      <ArrowRight aria-hidden className="size-4" />
+    </Link>
+  );
+}
+
+function Key({ className, label }: { className: string; label: string }) {
+  return (
+    <span className="inline-flex items-center gap-1.5">
+      <span className={cn("size-3 rounded-[2px] border", className)} />
+      {label}
+    </span>
   );
 }

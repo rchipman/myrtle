@@ -11,7 +11,12 @@ import {
 import { EscapeTo } from "@/components/shell/escape-to";
 import { FocusBar } from "@/components/shell/focus-bar";
 import { openBook } from "@/lib/content/shelf";
-import { visibleBook, visibleBooks } from "@/lib/content/site-content";
+import {
+  cardFaces,
+  journeyCatalog,
+  visibleBook,
+  visibleBooks,
+} from "@/lib/content/site-content";
 import { FOCUS_QUIET } from "@/lib/ui";
 
 /** With Cache Components a dynamic route needs at least one param; a placeholder 404s. */
@@ -48,6 +53,13 @@ export default async function Page({ params }: PageProps<"/read/[book]/open">) {
   const prev = shelf[at - 1];
   const next = shelf[at + 1];
   const back = `/read#${book.id}`;
+  const faces = new Map(
+    cardFaces()
+      .filter((f) => f.book === book.id)
+      .map((f) => [f.idea, f.image]),
+  );
+  const deck = book.ideas.map((i) => ({ ...i, image: faces.get(i.id) }));
+  const catalog = journeyCatalog().books.find((b) => b.id === book.id);
 
   return (
     <div className="flex min-h-dvh flex-col">
@@ -81,7 +93,7 @@ export default async function Page({ params }: PageProps<"/read/[book]/open">) {
           {
             id: "dive-in",
             label: "How to dive in",
-            spread: <DiveInSpread book={book} />,
+            spread: <DiveInSpread book={book} deck={deck} catalog={catalog} />,
           },
         ]}
         after={

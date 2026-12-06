@@ -339,6 +339,25 @@ export function chaptersRead(state: ProgressState): Map<string, Set<number>> {
 export const reflectedSessions = (state: ProgressState) =>
   new Set(state.reflections.filter((r) => r.text.trim()).map((r) => r.session));
 
+/** The `seen` key a chapter is stamped with when it is first opened. */
+export const chapterOpenedKey = (book: string, chapter: number) =>
+  `opened:${book}:${chapter}`;
+
+/** A book's chapters opened in the reader, each with when it was opened last. */
+export function chaptersOpened(
+  state: ProgressState,
+  book: string,
+): Map<number, number> {
+  const prefix = `opened:${book}:`;
+  const out = new Map<number, number>();
+  for (const [k, at] of Object.entries(state.seen)) {
+    if (!k.startsWith(prefix)) continue;
+    const n = Number(k.slice(prefix.length));
+    if (Number.isInteger(n) && n > 0) out.set(n, at);
+  }
+  return out;
+}
+
 /** How many of chapters `from`–`to` are read. */
 const readIn = (read: Set<number> | undefined, from: number, to: number) =>
   read ? [...read].filter((c) => c >= from && c <= to).length : 0;

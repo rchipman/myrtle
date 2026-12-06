@@ -1,10 +1,11 @@
 import Link from "next/link";
 import { ArrowRight, BookOpen, Sparkles } from "lucide-react";
-import { ChapterGrid } from "@/components/bible/chapter-grid";
+import { ChapterGrid, ChapterStart } from "@/components/bible/chapter-grid";
 import { BOOK_BY_OSIS } from "@/lib/bible/books";
-import { bibleHref } from "@/lib/bible/bible-href";
 import { FOCUS_PRIMARY } from "@/lib/ui";
 import { FocusStart } from "./focus-start";
+import { IdeaDeck, type DeckIdea } from "@/components/progress/idea-deck";
+import type { CatalogBook } from "@/lib/progress/rules";
 import { DatedText } from "./date-chip";
 import { BookArt } from "./book-art";
 import { CertaintyBadge } from "./certainty-badge";
@@ -236,7 +237,16 @@ function CastList({ book, cast }: { book: string; cast: CastMember[] }) {
  * focus reading (or picks up at the next unread one); the right page opens
  * the book's own text in the reader, at chapter 1 or any chapter.
  */
-export function DiveInSpread({ book }: { book: OpenBook }) {
+export function DiveInSpread({
+  book,
+  deck,
+  catalog,
+}: {
+  book: OpenBook;
+  /** Each idea with its card picture, for the deck. */
+  deck: DeckIdea[];
+  catalog?: CatalogBook;
+}) {
   const chapters = BOOK_BY_OSIS.get(book.osis)?.chapters ?? 0;
   const n = book.ideas.length;
   return (
@@ -251,26 +261,9 @@ export function DiveInSpread({ book }: { book: OpenBook }) {
           Each has its passage, a few questions and a card to collect for your{" "}
           {book.title} deck.
         </p>
-        <ol className="mt-(--space-4) space-y-1 font-reading text-[1.0625rem] text-ink">
-          {book.ideas.slice(0, 6).map((idea, i) => (
-            <li key={idea.id} className="flex gap-3">
-              <span className="w-5 text-right text-ink-muted tabular-nums">
-                {i + 1}
-              </span>
-              <Link
-                href={`/read/${book.id}/open/${idea.id}`}
-                className="underline decoration-transparent underline-offset-4 hover:decoration-rule-strong"
-              >
-                {idea.title}
-              </Link>
-            </li>
-          ))}
-          {n > 6 && (
-            <li className="pl-8 type-ui-caption text-ink-muted">
-              and {n - 6} more
-            </li>
-          )}
-        </ol>
+        <div className="mt-(--space-5)">
+          <IdeaDeck book={book.id} ideas={deck} catalog={catalog} />
+        </div>
         <div className="mt-auto flex flex-wrap items-center gap-(--space-2) pt-(--space-5)">
           <Sparkles aria-hidden className="size-4 text-ink-muted" />
           <FocusStart book={book.id} ideas={book.ideas} />
@@ -285,13 +278,15 @@ export function DiveInSpread({ book }: { book: OpenBook }) {
           {chapters === 1 ? "chapter" : "chapters"}, with every person and place
           it names explained as you go.
         </p>
-        <ChapterGrid osis={book.osis} size="lg" className="mt-(--space-4)" />
+        <ChapterGrid
+          osis={book.osis}
+          size="lg"
+          summary
+          className="mt-(--space-4)"
+        />
         <div className="mt-auto flex flex-wrap items-center gap-(--space-2) pt-(--space-5)">
           <BookOpen aria-hidden className="size-4 text-ink-muted" />
-          <Link href={bibleHref(book.osis, 1)} className={FOCUS_PRIMARY}>
-            Start at chapter 1
-            <ArrowRight aria-hidden className="size-4" />
-          </Link>
+          <ChapterStart osis={book.osis} className={FOCUS_PRIMARY} />
         </div>
       </div>
     </section>

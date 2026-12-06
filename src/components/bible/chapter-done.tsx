@@ -11,7 +11,8 @@ import {
   chaptersRead,
   reflectedSessions,
 } from "@/lib/progress/rules";
-import { markChapter } from "@/lib/progress/store";
+import { markChapter, markOpened } from "@/lib/progress/store";
+import { useEffect } from "react";
 import { CARD } from "@/lib/ui";
 import { cn } from "@/lib/cn";
 
@@ -53,6 +54,8 @@ const LINK =
  */
 export function ChapterDone({ arcs = [], ...p }: ChapterDoneProps) {
   const progress = useProgress();
+  const { book, chapter } = p;
+  useEffect(() => markOpened(book, chapter), [book, chapter]);
   if (!progress) return <div className="min-h-11" />;
   const read = chaptersRead(progress).get(p.book) ?? new Set<number>();
   const notes = reflectedSessions(progress);

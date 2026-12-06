@@ -384,7 +384,12 @@ export default async function Page({ params }: PageProps<"/read/[book]">) {
           The whole text, chapter by chapter, with every person and place it
           names explained as you go.
         </p>
-        <ChapterGrid osis={book.osis} size="lg" className="mt-(--space-3)" />
+        <ChapterGrid
+          osis={book.osis}
+          size="lg"
+          summary
+          className="mt-(--space-3)"
+        />
       </section>
 
       {review && (

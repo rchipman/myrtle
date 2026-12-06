@@ -27,7 +27,7 @@ import {
   type ReflectionRecord,
   type ViewRecord,
 } from "./model";
-import { dueReviewsFor, type ReviewCard } from "./rules";
+import { chapterOpenedKey, dueReviewsFor, type ReviewCard } from "./rules";
 
 export const CORRUPT_BACKUP_KEY = "myrtle-progress-corrupt";
 const CHANGE_EVENT = "myrtle-progress-change";
@@ -182,6 +182,18 @@ export function lastViewed(): ViewRecord | null {
 /** Review questions due on `today` (the reader's local day by default). */
 export function dueReviews(today: Day = localDay(Date.now())): ReviewCard[] {
   return dueReviewsFor(getProgress(), today);
+}
+
+/**
+ * Stamps a chapter as opened in the reader (in `seen`, under
+ * chapterOpenedKey), with the latest time, so its book can show where the
+ * reader got to and where to pick up. At most once a minute per chapter.
+ */
+export function markOpened(book: string, chapter: number, at = Date.now()) {
+  const key = chapterOpenedKey(book, chapter);
+  const prev = getProgress().seen[key];
+  if (prev !== undefined && at - prev < 60_000) return;
+  update((p) => ({ ...p, seen: { ...p.seen, [key]: at } }));
 }
 
 /** Marks celebrations ("station:ur", "award:seven-days") as shown. */
