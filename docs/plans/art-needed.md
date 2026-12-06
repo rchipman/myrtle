@@ -41,8 +41,15 @@ the measure for lengths, a man for roles, harvest for customs) or their own
 `placeholder`; people in the chapter cast that Myrtle has not written up take
 a man or woman by the name index's gender, and places the setting of the book
 that first names them; journey stations take their era's setting. All fifteen
-are drafts awaiting Rob's review (docs/art/reference/placeholder-*-v1.png;
-22 images, about $2.95).
+are drafts awaiting Rob's review (docs/art/reference/placeholder-*-v1.png).
+
+Era dress (Rob, 2026-12-06: "era appropriate versions of the generic
+people"): a man, woman, boy and girl of the patriarchs' time (patterned wool,
+after the Beni Hasan tomb painting) and of the first century (striped tunic,
+tasselled mantle, veil), plus an Egyptian, a Babylonian/Persian and a Roman
+man. The plain set stays for Israelites between. The name index picks them for
+the chapter cast by nation and era. All 26 stand-ins together took 38 images,
+about $5.09 of a $6 cap.
 
 Add a row whenever new content wants a picture. When a picture is made and
 approved, move its row to **Done** with the file name.

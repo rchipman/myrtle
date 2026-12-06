@@ -57,15 +57,36 @@ const NT_BOOKS = new Set(
 
 /**
  * The stand-in kind for a name from the Bible's name index (one Myrtle has
- * not written up): a man or woman by gender; a place by the setting of the
- * book that first names it; anything else a concept.
+ * not written up). People: an Egyptian, Babylonian or Persian, or Roman man
+ * by the index's nation or description; otherwise a man or woman of the
+ * patriarchs' time, the first century, or (between) the plain Israelite set.
+ * Places: the setting of the book that first names them. Anything else: a
+ * concept.
  */
 export function nameStandInKind(e: {
   kind: string;
   gender?: "male" | "female";
   first?: string;
+  tribe?: string;
+  about?: string;
+  brief?: string;
 }): PlaceholderKind {
-  if (e.kind === "person") return e.gender === "female" ? "woman" : "man";
+  if (e.kind === "person") {
+    const woman = e.gender === "female";
+    const tribe = e.tribe ?? "";
+    if (!woman) {
+      if (tribe === "Egypt") return "egyptian";
+      if (/^(Mesopotamia|Persian?|Assyria)$/.test(tribe)) return "babylonian";
+      if (tribe === "Italy" || /\b(Roman|centurion)\b/i.test(e.brief ?? ""))
+        return "roman";
+    }
+    const about = e.about ?? "";
+    if (/New Testament/.test(about))
+      return woman ? "woman-first-century" : "man-first-century";
+    if (/Patriarchs/.test(about) || tribe === "Early Patriarch")
+      return woman ? "woman-patriarchs" : "man-patriarchs";
+    return woman ? "woman" : "man";
+  }
   if (e.kind !== "place") return "concept";
   const book = (e.first ?? "").split(/[.\s]/)[0];
   if (NT_BOOKS.has(book)) return "place-roman";

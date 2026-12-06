@@ -223,6 +223,171 @@
       "notes": "Stand-in, unfinished on purpose and faceless. A girl, where a person is known as a child."
     },
     {
+      "id": "placeholder-man-patriarchs",
+      "entity": "person:placeholder-man-patriarchs",
+      "kind": "person",
+      "source": "docs/art/reference/placeholder-man-patriarchs-v1.png",
+      "accent": "#C8A26B",
+      "accentName": "warm ochre",
+      "focus": [
+        0.5,
+        0.36
+      ],
+      "review": "pending",
+      "placeholder": true,
+      "notes": "Stand-in medallion. A man of the patriarchs' time, in striped and zigzag wool as in the Beni Hasan tomb painting."
+    },
+    {
+      "id": "placeholder-woman-patriarchs",
+      "entity": "person:placeholder-woman-patriarchs",
+      "kind": "person",
+      "source": "docs/art/reference/placeholder-woman-patriarchs-v1.png",
+      "accent": "#C8A26B",
+      "accentName": "warm ochre",
+      "focus": [
+        0.5,
+        0.36
+      ],
+      "review": "pending",
+      "placeholder": true,
+      "notes": "Stand-in medallion. A woman of the patriarchs' time, patterned wool dress, headband."
+    },
+    {
+      "id": "placeholder-boy-patriarchs",
+      "entity": "person:placeholder-boy-patriarchs",
+      "kind": "person",
+      "source": "docs/art/reference/placeholder-boy-patriarchs-v1.png",
+      "accent": "#C8A26B",
+      "accentName": "warm ochre",
+      "focus": [
+        0.5,
+        0.36
+      ],
+      "review": "pending",
+      "placeholder": true,
+      "notes": "Stand-in medallion. A boy of the patriarchs' time."
+    },
+    {
+      "id": "placeholder-girl-patriarchs",
+      "entity": "person:placeholder-girl-patriarchs",
+      "kind": "person",
+      "source": "docs/art/reference/placeholder-girl-patriarchs-v1.png",
+      "accent": "#C8A26B",
+      "accentName": "warm ochre",
+      "focus": [
+        0.5,
+        0.36
+      ],
+      "review": "pending",
+      "placeholder": true,
+      "notes": "Stand-in medallion. A girl of the patriarchs' time."
+    },
+    {
+      "id": "placeholder-man-first-century",
+      "entity": "person:placeholder-man-first-century",
+      "kind": "person",
+      "source": "docs/art/reference/placeholder-man-first-century-v1.png",
+      "accent": "#C8A26B",
+      "accentName": "warm ochre",
+      "focus": [
+        0.5,
+        0.36
+      ],
+      "review": "pending",
+      "placeholder": true,
+      "notes": "Stand-in medallion. A Jewish man of the first century: striped tunic, tasselled mantle."
+    },
+    {
+      "id": "placeholder-woman-first-century",
+      "entity": "person:placeholder-woman-first-century",
+      "kind": "person",
+      "source": "docs/art/reference/placeholder-woman-first-century-v1.png",
+      "accent": "#C8A26B",
+      "accentName": "warm ochre",
+      "focus": [
+        0.5,
+        0.36
+      ],
+      "review": "pending",
+      "placeholder": true,
+      "notes": "Stand-in medallion. A Jewish woman of the first century, mantle over the head."
+    },
+    {
+      "id": "placeholder-boy-first-century",
+      "entity": "person:placeholder-boy-first-century",
+      "kind": "person",
+      "source": "docs/art/reference/placeholder-boy-first-century-v1.png",
+      "accent": "#C8A26B",
+      "accentName": "warm ochre",
+      "focus": [
+        0.5,
+        0.36
+      ],
+      "review": "pending",
+      "placeholder": true,
+      "notes": "Stand-in medallion. A Jewish boy of the first century."
+    },
+    {
+      "id": "placeholder-girl-first-century",
+      "entity": "person:placeholder-girl-first-century",
+      "kind": "person",
+      "source": "docs/art/reference/placeholder-girl-first-century-v1.png",
+      "accent": "#C8A26B",
+      "accentName": "warm ochre",
+      "focus": [
+        0.5,
+        0.36
+      ],
+      "review": "pending",
+      "placeholder": true,
+      "notes": "Stand-in medallion. A Jewish girl of the first century."
+    },
+    {
+      "id": "placeholder-egyptian",
+      "entity": "person:placeholder-egyptian",
+      "kind": "person",
+      "source": "docs/art/reference/placeholder-egyptian-v1.png",
+      "accent": "#C8A26B",
+      "accentName": "warm ochre",
+      "focus": [
+        0.5,
+        0.36
+      ],
+      "review": "pending",
+      "placeholder": true,
+      "notes": "Stand-in medallion. An Egyptian man: linen, broad collar, wig."
+    },
+    {
+      "id": "placeholder-babylonian",
+      "entity": "person:placeholder-babylonian",
+      "kind": "person",
+      "source": "docs/art/reference/placeholder-babylonian-v1.png",
+      "accent": "#C8A26B",
+      "accentName": "warm ochre",
+      "focus": [
+        0.5,
+        0.36
+      ],
+      "review": "pending",
+      "placeholder": true,
+      "notes": "Stand-in medallion. A man of the Babylonian and Persian courts: curled beard, fluted cap."
+    },
+    {
+      "id": "placeholder-roman",
+      "entity": "person:placeholder-roman",
+      "kind": "person",
+      "source": "docs/art/reference/placeholder-roman-v1.png",
+      "accent": "#C8A26B",
+      "accentName": "warm ochre",
+      "focus": [
+        0.5,
+        0.36
+      ],
+      "review": "pending",
+      "placeholder": true,
+      "notes": "Stand-in medallion. A Roman man in a toga."
+    },
+    {
       "id": "placeholder-artifact",
       "entity": "object:placeholder-artifact",
       "kind": "object",

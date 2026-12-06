@@ -16,6 +16,8 @@ export type NameEntry = {
   about?: string;
   brief?: string;
   gender?: "male" | "female";
+  /** Nation or tribe, as the index gives it ("Egypt", "Tribe of Judah"). */
+  tribe?: string;
   location?: {
     lat: number;
     lon: number;
