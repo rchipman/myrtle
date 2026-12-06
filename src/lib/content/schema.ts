@@ -174,6 +174,11 @@ export const PLACEHOLDER_KINDS = [
   "boy",
   "girl",
   "artifact",
+  "artifact-coins",
+  "artifact-measure",
+  "artifact-scroll",
+  "artifact-altar",
+  "artifact-harvest",
   "concept",
   "place-patriarchs",
   "place-israel",
@@ -513,6 +518,8 @@ export type ModernValue = z.infer<typeof ModernValue>;
 export const ThenNow = z.object({
   id: Id,
   kind: z.enum(THEN_NOW_KINDS),
+  /** Its stand-in medallion, when not the one its kind gives (src/lib/art.ts). */
+  placeholder: z.enum(PLACEHOLDER_KINDS).optional(),
   /** As it appears in the BSB, singular, lower case unless a proper noun. */
   term: z.string().min(2),
   /** Other spellings and plurals the chip parser should match ("cubits"). */

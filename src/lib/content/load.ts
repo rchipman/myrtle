@@ -27,6 +27,7 @@
 import { existsSync, readdirSync, readFileSync } from "node:fs";
 import { basename, join, relative } from "node:path";
 import { z } from "zod";
+import { ERA_PLACE } from "../art";
 import {
   Award,
   Book,
@@ -376,6 +377,12 @@ function fillPlaceholders(content: Content) {
           : undefined);
     if (kind && ready.has(`placeholder-${kind}`))
       e.portrait = `placeholder-${kind}`;
+  }
+  // Journey stations without a painting show their era's setting.
+  for (const s of content.stations) {
+    const kind = ERA_PLACE[s.era];
+    if (!s.portrait && kind && ready.has(`placeholder-${kind}`))
+      s.portrait = `placeholder-${kind}`;
   }
 }
 

@@ -1,5 +1,5 @@
 import manifest from "../../content/art/portraits.json";
-import { PortraitAsset } from "./content/schema";
+import { PortraitAsset, type PlaceholderKind } from "./content/schema";
 
 const portraits = new Map(
   manifest.portraits.map((p) => {
@@ -22,3 +22,71 @@ export function portraitSrc(
 ) {
   return `/art/portraits/${id}-${variant}.webp`;
 }
+
+/**
+ * The stand-in medallion for a kind (an unfinished, faceless painting), or
+ * undefined if there is none. Stand-ins awaiting Rob's review show in
+ * development only, like drafts.
+ */
+export function standIn(kind: PlaceholderKind | undefined): string | undefined {
+  const p = kind && portraits.get(`placeholder-${kind}`);
+  return p && (p.review === "approved" || process.env.NODE_ENV !== "production")
+    ? p.id
+    : undefined;
+}
+
+/** A journey era's setting, for a place with no portrait of its own. */
+export const ERA_PLACE: Record<string, PlaceholderKind> = {
+  creation: "place-patriarchs",
+  patriarchs: "place-patriarchs",
+  exodus: "place-israel",
+  "conquest-judges": "place-israel",
+  kingdom: "place-israel",
+  exile: "place-exile",
+  return: "place-exile",
+  jesus: "place-roman",
+  "early-church": "place-roman",
+};
+
+const EXILE_BOOKS = new Set(["Ezra", "Neh", "Esth", "Dan", "Ezek"]);
+const NT_BOOKS = new Set(
+  "Matt Mark Luke John Acts Rom 1Cor 2Cor Gal Eph Phil Col 1Thess 2Thess 1Tim 2Tim Titus Phlm Heb Jas 1Pet 2Pet 1John 2John 3John Jude Rev".split(
+    " ",
+  ),
+);
+
+/**
+ * The stand-in kind for a name from the Bible's name index (one Myrtle has
+ * not written up): a man or woman by gender; a place by the setting of the
+ * book that first names it; anything else a concept.
+ */
+export function nameStandInKind(e: {
+  kind: string;
+  gender?: "male" | "female";
+  first?: string;
+}): PlaceholderKind {
+  if (e.kind === "person") return e.gender === "female" ? "woman" : "man";
+  if (e.kind !== "place") return "concept";
+  const book = (e.first ?? "").split(/[.\s]/)[0];
+  if (NT_BOOKS.has(book)) return "place-roman";
+  if (EXILE_BOOKS.has(book)) return "place-exile";
+  if (book === "Gen") return "place-patriarchs";
+  return "place-israel";
+}
+
+const TERM_KIND: Record<string, PlaceholderKind> = {
+  money: "artifact-coins",
+  weight: "artifact-coins",
+  length: "artifact-measure",
+  volume: "artifact-measure",
+  time: "concept",
+  role: "man",
+  custom: "artifact-harvest",
+  word: "concept",
+};
+
+/** The stand-in kind for a Then & Now term: its own choice, else by its kind. */
+export const termStandInKind = (t: {
+  kind: string;
+  placeholder?: PlaceholderKind;
+}): PlaceholderKind => t.placeholder ?? TERM_KIND[t.kind] ?? "concept";

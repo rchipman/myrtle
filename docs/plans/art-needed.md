@@ -33,8 +33,16 @@ stand-in medallion (Rob, 2026-12-06): the same style, unfinished as if the
 painter is still at work, faceless but clearly a man, woman, boy or girl; an
 artifact; a concept; or a place in one of four settings (the patriarchs'
 tents, an Israelite hill town, Babylon, Roman Galilee). Each entity names its
-stand-in in a `placeholder` field. The ten are drafts awaiting Rob's review
-(docs/art/reference/placeholder-*-v1.png; 17 images, about $2.28).
+stand-in in a `placeholder` field. Five more artifacts give variety (Rob,
+2026-12-06: "different types of artifacts for variety"): money and weights,
+measures, writing, an altar, and harvest. They replace the old initial-letter
+medallions everywhere: glossary terms take one by their kind (coins for money,
+the measure for lengths, a man for roles, harvest for customs) or their own
+`placeholder`; people in the chapter cast that Myrtle has not written up take
+a man or woman by the name index's gender, and places the setting of the book
+that first names them; journey stations take their era's setting. All fifteen
+are drafts awaiting Rob's review (docs/art/reference/placeholder-*-v1.png;
+22 images, about $2.95).
 
 Add a row whenever new content wants a picture. When a picture is made and
 approved, move its row to **Done** with the file name.

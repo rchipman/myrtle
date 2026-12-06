@@ -16,7 +16,7 @@ import {
   type NameEntry,
 } from "@/lib/bible/names";
 import type { LocatorPlace } from "@/components/myrtle/chart-locator";
-import { getPortrait } from "@/lib/art";
+import { getPortrait, nameStandInKind, standIn } from "@/lib/art";
 import { allScenes } from "@/lib/scenes";
 import { chapterArt } from "@/lib/chapter-art";
 import { isVisible } from "./load";
@@ -146,7 +146,9 @@ export function chapterLinks(osis: string, chapter: number): ChapterLinks {
         about: e.brief ?? e.about,
         verses: [v],
         ...(own && { ours: { kind: own.kind, id: own.id, name: own.name } }),
-        ...(own && getPortrait(own.portrait) && { portrait: own.portrait }),
+        ...(own && getPortrait(own.portrait)
+          ? { portrait: own.portrait }
+          : withPortrait(standIn(nameStandInKind(e)))),
         links,
       });
     }
@@ -251,3 +253,5 @@ export function chapterLinks(osis: string, chapter: number): ChapterLinks {
     ...(book && { book }),
   };
 }
+
+const withPortrait = (id: string | undefined) => (id ? { portrait: id } : {});

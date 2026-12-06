@@ -238,6 +238,81 @@
       "notes": "Stand-in, unfinished on purpose and faceless. Any object without its own picture."
     },
     {
+      "id": "placeholder-artifact-coins",
+      "entity": "object:placeholder-artifact-coins",
+      "kind": "object",
+      "source": "docs/art/reference/placeholder-artifact-coins-v1.png",
+      "accent": "#C8A26B",
+      "accentName": "warm ochre",
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "review": "pending",
+      "placeholder": true,
+      "notes": "Stand-in medallion. Money and weights: coins, a balance, stone weights."
+    },
+    {
+      "id": "placeholder-artifact-measure",
+      "entity": "object:placeholder-artifact-measure",
+      "kind": "object",
+      "source": "docs/art/reference/placeholder-artifact-measure-v1.png",
+      "accent": "#C8A26B",
+      "accentName": "warm ochre",
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "review": "pending",
+      "placeholder": true,
+      "notes": "Stand-in medallion. Measures: a measuring reed, a cord, a basket of grain."
+    },
+    {
+      "id": "placeholder-artifact-scroll",
+      "entity": "object:placeholder-artifact-scroll",
+      "kind": "object",
+      "source": "docs/art/reference/placeholder-artifact-scroll-v1.png",
+      "accent": "#C8A26B",
+      "accentName": "warm ochre",
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "review": "pending",
+      "placeholder": true,
+      "notes": "Stand-in medallion. Writing: a blank scroll, a reed pen, an inkpot."
+    },
+    {
+      "id": "placeholder-artifact-altar",
+      "entity": "object:placeholder-artifact-altar",
+      "kind": "object",
+      "source": "docs/art/reference/placeholder-artifact-altar-v1.png",
+      "accent": "#C8A26B",
+      "accentName": "warm ochre",
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "review": "pending",
+      "placeholder": true,
+      "notes": "Stand-in medallion. Worship: a horned stone altar, smoke, a horn of oil."
+    },
+    {
+      "id": "placeholder-artifact-harvest",
+      "entity": "object:placeholder-artifact-harvest",
+      "kind": "object",
+      "source": "docs/art/reference/placeholder-artifact-harvest-v1.png",
+      "accent": "#C8A26B",
+      "accentName": "warm ochre",
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "review": "pending",
+      "placeholder": true,
+      "notes": "Stand-in medallion. Fields and village life: sheaves, a sickle, a winnowing fork, sandals."
+    },
+    {
       "id": "placeholder-concept",
       "entity": "theme:placeholder-concept",
       "kind": "theme",

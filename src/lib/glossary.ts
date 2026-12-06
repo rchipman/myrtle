@@ -5,7 +5,7 @@
  * word to where it is read. Server only; the page passes it to the browser.
  */
 import "server-only";
-import { getPortrait } from "@/lib/art";
+import { getPortrait, standIn, termStandInKind } from "@/lib/art";
 import { isVisible } from "@/lib/content/load";
 import type { OriginalName, Say, ThenNow } from "@/lib/content/schema";
 import {
@@ -119,6 +119,7 @@ export function glossaryEntries(): GlossaryEntry[] {
     ],
     summary: t.summary,
     more: `/reference/${t.id}`,
+    portrait: standIn(termStandInKind(t)),
     appears: [],
   }));
 
