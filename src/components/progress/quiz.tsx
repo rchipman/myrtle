@@ -43,6 +43,7 @@ export function QuestionCard({
   refPanel,
   onAnswer,
   keys = false,
+  bare = false,
   className,
 }: {
   quiz: Pick<QuizView, "id" | "book" | "idea" | "dive">;
@@ -53,6 +54,9 @@ export function QuestionCard({
   /** Number and letter keys pick a choice while this card shows (one question
    * at a time, not a page of them). */
   keys?: boolean;
+  /** No frame of its own, the question in the reading face: for a question
+   * that already sits on a card (a Path session). */
+  bare?: boolean;
   className?: string;
 }) {
   const [picked, setPicked] = useState<number | null>(null);
@@ -93,15 +97,25 @@ export function QuestionCard({
       ref={group}
       role="group"
       aria-labelledby={promptId}
-      className={cn("rounded-xl border border-rule bg-surface p-5", className)}
+      className={cn(
+        !bare && "rounded-xl border border-rule bg-surface p-5",
+        className,
+      )}
     >
-      <p id={promptId} className="font-ui text-base leading-snug font-medium">
+      <p
+        id={promptId}
+        className={
+          bare
+            ? "font-reading text-[1.3125rem] leading-snug text-pretty"
+            : "font-ui text-base leading-snug font-medium"
+        }
+      >
         {number !== undefined && (
           <span className="mr-2 text-ink-muted tabular-nums">{number}.</span>
         )}
         {question.prompt}
       </p>
-      <ul className="mt-4 space-y-2">
+      <ul className={cn("space-y-2", bare ? "mt-5" : "mt-4")}>
         {question.choices.map((c, i) => (
           <li key={i}>
             <button

@@ -24,7 +24,6 @@ import {
   type QuizView,
 } from "@/components/progress/quiz";
 import { useFlowTarget } from "@/lib/flow";
-import { cn } from "@/lib/cn";
 
 export type CheckItem = {
   /** questionKey(quiz, question) */
@@ -144,39 +143,6 @@ function Round({
 
   return (
     <div ref={root} tabIndex={-1} className="outline-none">
-      {!atEnd && (
-        <ol
-          aria-label="Questions"
-          className="mb-(--space-4) flex flex-wrap gap-1.5"
-        >
-          {turns.map((t, i) => (
-            <li
-              key={i}
-              aria-current={i === pos ? "step" : undefined}
-              className={cn(
-                "size-2.5 rounded-full border transition-colors duration-300",
-                results[i] === undefined
-                  ? i === pos
-                    ? "border-ink bg-ink/25"
-                    : "border-rule-strong"
-                  : results[i]
-                    ? "border-ink bg-ink"
-                    : "border-ink-muted bg-transparent",
-              )}
-            >
-              <span className="sr-only">
-                Question {i + 1}
-                {results[i] === undefined
-                  ? ""
-                  : results[i]
-                    ? ": right"
-                    : ": not quite"}
-              </span>
-            </li>
-          ))}
-        </ol>
-      )}
-
       {turns.map((t, i) => (
         <section
           key={i}
@@ -207,6 +173,7 @@ function Round({
             quiz={t.quiz}
             question={t.question}
             keys={i === pos}
+            bare
             onAnswer={(ok) => answer(i, ok)}
             refPanel={
               results[i] === false ? (
