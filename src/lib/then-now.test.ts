@@ -1,0 +1,249 @@
+import { readdirSync, readFileSync } from "node:fs";
+import { join } from "node:path";
+import { describe, expect, it } from "vitest";
+import { ModernValue, ThenNow } from "./content/schema";
+import {
+  chipParagraphs,
+  chippedEntries,
+  clockRange,
+  clockTime,
+  describeModern,
+  entryCertainty,
+  findTerms,
+  toSegments,
+  type ChipEntry,
+} from "./then-now";
+
+/** The real entries in content/reference, so the tests track the content. */
+const ENTRIES: ThenNow[] = readdirSync(join(process.cwd(), "content/reference"))
+  .filter((f) => f.endsWith(".json"))
+  .map((f) =>
+    ThenNow.parse(
+      JSON.parse(
+        readFileSync(join(process.cwd(), "content/reference", f), "utf8"),
+      ),
+    ),
+  );
+
+/** "text" with each chip shown as [chip→entry]. */
+function marked(text: string, entries: ChipEntry[] = ENTRIES) {
+  return toSegments(text, findTerms(text, entries))
+    .map((s) => (typeof s === "string" ? s : `[${s.text}→${s.entry}]`))
+    .join("");
+}
+
+describe("findTerms", () => {
+  it("matches terms and forms on word boundaries", () => {
+    expect(marked("Joseph is sold for twenty shekels of silver.")).toBe(
+      "Joseph is sold for twenty [shekels→shekel] of silver.",
+    );
+    expect(marked("Then a scribe, an expert in the law, asks.")).toBe(
+      "Then a [scribe→scribe], an expert in the law, asks.",
+    );
+    expect(marked("into the high priest's courtyard")).toBe(
+      "into the [high priest→high-priest]'s courtyard",
+    );
+    expect(marked("The scribes’ question")).toBe(
+      "The [scribes→scribe]’ question",
+    );
+  });
+
+  it("is case-sensitive: Ephah the person is not an ephah of barley", () => {
+    expect(marked("The sons of Midian were Ephah, Epher and Hanoch.")).toBe(
+      "The sons of Midian were Ephah, Epher and Hanoch.",
+    );
+    expect(marked("She had about an ephah of barley.")).toBe(
+      "She had about an [ephah→ephah] of barley.",
+    );
+  });
+
+  it("does not chip 'span' as plain English", () => {
+    for (const text of [
+      "a short span of time",
+      "his life span was long",
+      "over a span of years",
+      "the span of a generation",
+      "the bridge has a wide span",
+      "a span of three days",
+    ])
+      expect(marked(text)).toBe(text);
+    expect(marked("Goliath was six cubits and a span in height.")).toBe(
+      "Goliath was six [cubits→cubit] and a [span→span] in height.",
+    );
+    expect(marked("ten shekels of silver a year")).toBe(
+      "ten [shekels→shekel] of silver a year",
+    );
+    expect(marked("a span long and a span wide")).toBe(
+      "a [span→span] long and a [span→span] wide",
+    );
+  });
+
+  it("does not chip 'talent' as plain English", () => {
+    expect(marked("She had a talent for music.")).toBe(
+      "She had a talent for music.",
+    );
+    expect(marked("His talent was obvious.")).toBe("His talent was obvious.");
+    expect(marked("One servant got five talents.")).toBe(
+      "One servant got five [talents→talent].",
+    );
+  });
+
+  it("matches 'city gates' whole, and not inside longer words", () => {
+    expect(marked("He is known at the city gates.")).toBe(
+      "He is known at the [city gates→city-gate].",
+    );
+    expect(marked("the elders at the city gate")).toBe(
+      "the elders at the [city gate→city-gate]",
+    );
+    expect(marked("past the city gatehouse and the city gateway")).toBe(
+      "past the city gatehouse and the city gateway",
+    );
+    // the town gate in Ruth is a gate, but not the entry's term
+    expect(marked("Boaz went to the town gate.")).toBe(
+      "Boaz went to the town gate.",
+    );
+  });
+
+  it("prefers the longest form where forms overlap", () => {
+    expect(marked("in the fourth watch of the night")).toBe(
+      "in the [fourth watch of the night→fourth-watch]",
+    );
+    expect(marked("two small copper coins")).toBe(
+      "two [small copper coins→widows-copper-coins]",
+    );
+    expect(marked("levirate marriage in Deuteronomy")).toBe(
+      "[levirate marriage→levirate-marriage] in Deuteronomy",
+    );
+  });
+
+  it("does not match a word joined by a hyphen, or a capitalised form it does not list", () => {
+    expect(marked("scholars call it levirate-like")).toBe(
+      "scholars call it levirate-like",
+    );
+    expect(marked("“Levirate” comes from the Latin")).toBe(
+      "“Levirate” comes from the Latin",
+    );
+    expect(marked("a kinsman-redeemer")).toBe(
+      "a [kinsman-redeemer→kinsman-redeemer]",
+    );
+  });
+
+  it("treats straight and curly apostrophes alike", () => {
+    expect(marked("to marry his brother's widow")).toBe(
+      "to [marry his brother's widow→levirate-marriage]",
+    );
+  });
+});
+
+describe("chipParagraphs", () => {
+  it("chips each entry only at its first match across the idea", () => {
+    const paras = chipParagraphs(
+      [
+        "Some scribes in the room think it is blasphemy.",
+        "The scribes and the Pharisees object. The scribes leave.",
+        "Later the Pharisees plot.",
+      ],
+      ENTRIES,
+    );
+    expect(chippedEntries(paras)).toEqual(["scribe", "pharisee"]);
+    expect(paras[1]).toEqual([
+      "The scribes and the ",
+      { text: "Pharisees", entry: "pharisee" },
+      " object. The scribes leave.",
+    ]);
+    expect(paras[2]).toEqual(["Later the Pharisees plot."]);
+  });
+
+  it("keeps the text unchanged", () => {
+    const text = "Ruth asked to go and glean. Gleaning means picking up grain.";
+    const [segs] = chipParagraphs([text], ENTRIES);
+    expect(segs.map((s) => (typeof s === "string" ? s : s.text)).join("")).toBe(
+      text,
+    );
+  });
+});
+
+describe("clock time", () => {
+  it("reads hours after midnight as clock time", () => {
+    expect(clockTime(9)).toBe("9 a.m.");
+    expect(clockTime(12)).toBe("noon");
+    expect(clockTime(15)).toBe("3 p.m.");
+    expect(clockTime(4.5)).toBe("4:30 a.m.");
+    expect(clockTime(0)).toBe("midnight");
+    expect(clockTime(24)).toBe("midnight");
+  });
+
+  it("shares the a.m./p.m. in a range when it can", () => {
+    expect(clockRange(8, 10)).toBe("8–10 a.m.");
+    expect(clockRange(14, 16)).toBe("2–4 p.m.");
+    expect(clockRange(11, 13)).toBe("11 a.m.–1 p.m.");
+    expect(clockRange(3, 6)).toBe("3–6 a.m.");
+  });
+});
+
+describe("describeModern", () => {
+  const m = (v: unknown) => describeModern(ModernValue.parse(v));
+
+  it("gives length, weight and volume in metric with US units alongside", () => {
+    expect(
+      m({ quantity: "length", min: 0.44, max: 0.525, assumed: 0.45 }),
+    ).toEqual({ assumed: "45 cm (18 in)", range: "44–52.5 cm (17–21 in)" });
+    expect(
+      m({ quantity: "weight", min: 30.3, max: 60.6, assumed: 33.9 }),
+    ).toEqual({
+      assumed: "33.9 kg (75 lb)",
+      range: "30.3–60.6 kg (67–130 lb)",
+    });
+    expect(
+      m({ quantity: "weight", min: 0.0084, max: 0.0168, assumed: 0.0113 }),
+    ).toEqual({
+      assumed: "11.3 g (0.4 oz)",
+      range: "8.4–16.8 g (0.3–0.59 oz)",
+    });
+    expect(m({ quantity: "volume", min: 22, max: 36.4, assumed: 22 })).toEqual({
+      assumed: "22 L (5.8 US gal)",
+      range: "22–36.4 L (5.8–9.6 US gal)",
+    });
+  });
+
+  it("gives money in days' wages, never metal price", () => {
+    expect(m({ quantity: "wage-days", min: 1, max: 1, assumed: 1 })).toEqual({
+      assumed: "1 day's wage",
+      range: undefined,
+    });
+    expect(
+      m({ quantity: "wage-days", min: 0.01, max: 0.02, assumed: 0.0167 }),
+    ).toEqual({
+      assumed: "1/60 of a day's wage",
+      range: "1/100 to 1/50 of a day's wage",
+    });
+    expect(
+      m({ quantity: "wage-days", min: 200, max: 200, assumed: 200 }).assumed,
+    ).toBe("200 days' wages");
+  });
+
+  it("gives hours as clock time", () => {
+    expect(m({ quantity: "hours", min: 8, max: 10, assumed: 9 })).toEqual({
+      assumed: "9 a.m.",
+      range: "8–10 a.m.",
+    });
+    expect(m({ quantity: "hours", min: 3, max: 6, assumed: 4.5 })).toEqual({
+      assumed: "4:30 a.m.",
+      range: "3–6 a.m.",
+    });
+  });
+
+  it("formats every real entry without throwing", () => {
+    for (const e of ENTRIES)
+      if (e.modern) expect(describeModern(e.modern).assumed).toBeTruthy();
+  });
+});
+
+describe("entryCertainty", () => {
+  it("uses the first claim that is not a scripture claim", () => {
+    const ephah = ENTRIES.find((e) => e.id === "ephah")!;
+    expect(entryCertainty(ephah)).toBe("debated");
+    const cubit = ENTRIES.find((e) => e.id === "cubit")!;
+    expect(entryCertainty(cubit)).toBe("consensus");
+  });
+});
