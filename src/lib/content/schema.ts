@@ -769,7 +769,7 @@ export const BookArtImage = z.object({
   src: z
     .string()
     .regex(
-      /^\/art\/books\/[a-z0-9/_-]+\.(?:webp|png|jpe?g|avif)$/,
+      /^\/art\/(?:books|chapters)\/[a-z0-9/_-]+\.(?:webp|png|jpe?g|avif)$/,
       'src is a path under public/, like "/art/books/ruth/hero.webp"',
     ),
   alt: z.string().trim().min(1, "alt text must not be empty"),
@@ -807,3 +807,20 @@ export const BookArtManifest = z.object({
   books: z.record(Id, z.partialRecord(z.enum(BOOK_ART_SLOTS), BookArtSlot)),
 });
 export type BookArtManifest = z.infer<typeof BookArtManifest>;
+
+/**
+ * An outside picture for one chapter of the Bible (content/art/chapters.json):
+ * a public-domain painting, a photo of a statue or a manuscript, shown in the
+ * reader's side panel when Myrtle has no painted scene for the chapter, and
+ * always cited there. Keyed by chapter, "Gen 22".
+ */
+export const ChapterArtManifest = z.object({
+  $comment: z.string().optional(),
+  chapters: z.record(
+    z
+      .string()
+      .regex(/^[1-3]?[A-Z][A-Za-z]+ [1-9][0-9]*$/, 'a chapter, like "Gen 22"'),
+    BookArtImage,
+  ),
+});
+export type ChapterArtManifest = z.infer<typeof ChapterArtManifest>;

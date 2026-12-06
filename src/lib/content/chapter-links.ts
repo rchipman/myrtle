@@ -18,9 +18,10 @@ import {
 import type { LocatorPlace } from "@/components/myrtle/chart-locator";
 import { getPortrait } from "@/lib/art";
 import { allScenes } from "@/lib/scenes";
+import { chapterArt } from "@/lib/chapter-art";
 import { isVisible } from "./load";
 import { visiblePaths } from "./paths";
-import type { Entity } from "./schema";
+import type { BookArtImage, Entity } from "./schema";
 import {
   getContent,
   visibleBooks,
@@ -59,6 +60,8 @@ export type ChapterLinks = {
   book?: ChapterLink;
   /** A painted scene of this chapter, where we have one. */
   scene?: string;
+  /** Otherwise an outside picture of it (a painting, statue or manuscript), always cited. */
+  media?: BookArtImage;
   /** The first of the chapter's places we have located, for a small chart. */
   map?: LocatorPlace;
 };
@@ -194,6 +197,7 @@ export function chapterLinks(osis: string, chapter: number): ChapterLinks {
     });
 
   const scene = allScenes().find((s) => s.refs.some(touches))?.id;
+  const media = scene ? undefined : chapterArt(osis, chapter);
   let map: LocatorPlace | undefined;
   for (const c of cast) {
     if (c.kind !== "place" || !c.ours) continue;
@@ -209,6 +213,7 @@ export function chapterLinks(osis: string, chapter: number): ChapterLinks {
 
   return {
     ...(scene && { scene }),
+    ...(media && { media }),
     ...(map && { map }),
     people: cast.filter((c) => c.kind !== "place"),
     places: cast.filter((c) => c.kind === "place"),

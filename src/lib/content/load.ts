@@ -11,6 +11,7 @@
  *   content/art/scenes.json              SceneManifest
  *   content/art/cards.json               CardArtManifest (idea-card tiles)
  *   content/art/books.json               BookArtManifest (opened-book pictures)
+ *   content/art/chapters.json            ChapterArtManifest (outside pictures for chapters)
  *   content/did-you-know/<id>.json       DidYouKnow
  *   content/reference/<id>.json          ThenNow
  *   content/paths/<id>.json              Path
@@ -30,6 +31,8 @@ import {
   Book,
   CardArtManifest,
   BookArtManifest,
+  ChapterArtManifest,
+  type BookArtImage,
   type CardTile,
   DidYouKnow,
   Entity,
@@ -67,6 +70,7 @@ export type Content = {
   cardArt: Located<{ key: string; tiles: CardTile[] }>[];
   /** Pictures for opened books, one entry per book (content/art/books.json). */
   bookArt: Located<{ book: string; slots: BookArtManifest["books"][string] }>[];
+  chapterArt: Located<{ chapter: string; image: BookArtImage }>[];
   facts: Located<DidYouKnow>[];
   reference: Located<ThenNow>[];
   paths: Located<Path>[];
@@ -100,6 +104,7 @@ export function loadContent(root = join(process.cwd(), "content")): {
     openingScenes: [],
     cardArt: [],
     bookArt: [],
+    chapterArt: [],
     facts: [],
     reference: [],
     paths: [],
@@ -212,6 +217,19 @@ export function loadContent(root = join(process.cwd(), "content")): {
         slots,
         file: rel(bookArtFile),
       }));
+  }
+
+  const chapterArtFile = join(root, "art/chapters.json");
+  if (existsSync(chapterArtFile)) {
+    const m = read(chapterArtFile, ChapterArtManifest);
+    if (m)
+      content.chapterArt = Object.entries(m.chapters).map(
+        ([chapter, image]) => ({
+          chapter,
+          image,
+          file: rel(chapterArtFile),
+        }),
+      );
   }
 
   for (const file of jsonFiles(join(root, "did-you-know"))) {

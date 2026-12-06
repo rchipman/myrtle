@@ -1,0 +1,95 @@
+{
+  "$comment": "An outside picture for a chapter of the Bible, shown in the reader's side panel when Myrtle has no painted scene for that chapter. Keyed by chapter ('Gen 22'). Every image is openly licensed and cited where it shows: title as a museum label, credit with its licence, and the page it came from. Drafts until Rob approves them.",
+  "chapters": {
+    "Gen 22": {
+      "src": "/art/chapters/gen-22.webp",
+      "alt": "An angel seizes Abraham's wrist from above; the knife falls from his hand as Isaac lies bound beneath him.",
+      "title": "Rembrandt, The Sacrifice of Isaac, 1635. Hermitage Museum, St Petersburg",
+      "credit": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rembrandt_-_Sacrifice_of_Isaac_-_WGA19096.jpg",
+      "focus": [0.5, 0.4],
+      "status": "draft"
+    },
+    "Gen 28": {
+      "src": "/art/chapters/gen-28.webp",
+      "alt": "Jacob sleeps at the foot of a spiral stair of light, with angels climbing it toward a bright sky full of stars.",
+      "title": "William Blake, Jacob's Dream, about 1805. British Museum, London",
+      "credit": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Blake_jacobsladder.jpg",
+      "focus": [0.5, 0.55],
+      "status": "draft"
+    },
+    "Ruth 1": {
+      "src": "/art/chapters/ruth-1.webp",
+      "alt": "On a dusty road, Ruth clings to Naomi while Orpah stands apart, about to turn back.",
+      "title": "Philip Hermogenes Calderon, Ruth and Naomi, 1886. Walker Art Gallery, Liverpool",
+      "credit": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Philip_Hermogenes_Calderon_(1833-1898)_-_Ruth_and_Naomi_-_WAG_114_-_Walker_Art_Gallery.jpg",
+      "focus": [0.4, 0.5],
+      "status": "draft"
+    },
+    "Isa 6": {
+      "src": "/art/chapters/isa-6.webp",
+      "alt": "The prophet Isaiah, seated with a book, turns his head as a child at his shoulder points and speaks to him.",
+      "title": "Michelangelo, The Prophet Isaiah, 1508 to 1512. Sistine Chapel ceiling, Vatican",
+      "credit": "Photo: Jörg Bittner Unna, CC BY 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%27Isaiah_Sistine_Chapel_ceiling%27_by_Michelangelo_JBU36.jpg",
+      "focus": [0.55, 0.3],
+      "status": "draft"
+    },
+    "Isa 53": {
+      "src": "/art/chapters/isa-53.webp",
+      "alt": "Hebrew handwriting in columns on worn leather: the part of the Great Isaiah Scroll that holds Isaiah 53.",
+      "title": "The Great Isaiah Scroll (1QIsaᵃ), found at Qumran, about 125 BC: the column with Isaiah 53. Israel Museum, Jerusalem",
+      "credit": "Public domain. Photo: Ardon Bar-Hama",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Great_Isaiah_Scroll_Ch53.jpg",
+      "focus": [0.5, 0.4],
+      "status": "draft"
+    },
+    "Matt 1": {
+      "src": "/art/chapters/matt-1.webp",
+      "alt": "By candlelight, a young angel raises a hand over the old Joseph, asleep in his chair.",
+      "title": "Georges de La Tour, The Dream of Saint Joseph, about 1640. Musée d'arts de Nantes",
+      "credit": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Georges_de_La_Tour_-_The_Dream_of_St_Joseph_-_WGA12344.jpg",
+      "focus": [0.5, 0.4],
+      "status": "draft"
+    },
+    "Matt 2": {
+      "src": "/art/chapters/matt-2.webp",
+      "alt": "A fresco: the wise men kneel before Mary and the child under a wooden shelter, with a blazing star like a comet overhead.",
+      "title": "Giotto, The Adoration of the Magi, about 1305. Scrovegni Chapel, Padua",
+      "credit": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Giotto_di_Bondone_-_No._18_Scenes_from_the_Life_of_Christ_-_2._Adoration_of_the_Magi_-_WGA09195.jpg",
+      "focus": [0.6, 0.55],
+      "status": "draft"
+    },
+    "Mark 4": {
+      "src": "/art/chapters/mark-4.webp",
+      "alt": "A fishing boat heels over in a storm, its sail torn, as the disciples struggle and wake Jesus in the stern.",
+      "title": "Rembrandt, The Storm on the Sea of Galilee, 1633. Stolen from the Isabella Stewart Gardner Museum, Boston, in 1990 and still missing",
+      "credit": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rembrandt_Christ_in_the_Storm_on_the_Lake_of_Galilee.jpg",
+      "focus": [0.5, 0.35],
+      "status": "draft"
+    },
+    "Luke 1": {
+      "src": "/art/chapters/luke-1.webp",
+      "alt": "Mary sits on the edge of her bed in a plain room, looking up at a tall column of golden light.",
+      "title": "Henry Ossawa Tanner, The Annunciation, 1898. Philadelphia Museum of Art",
+      "credit": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Henry_Ossawa_Tanner,_American_(active_France)_-_The_Annunciation_-_Google_Art_Project.jpg",
+      "focus": [0.45, 0.5],
+      "status": "draft"
+    },
+    "John 1": {
+      "src": "/art/chapters/john-1.webp",
+      "alt": "A thick stack of brown papyrus leaves, ragged at the edges, its top page closely written in Greek capitals.",
+      "title": "Papyrus 66, about AD 200, one of the oldest copies of John's Gospel: its first leaf on the pages that follow. Bodmer Library, Geneva",
+      "credit": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Geneva,_Bodmer_Lab_Ms_Papyrus_66_(P.Bodmer_II_-_PB_2)_fol._1r.jpg",
+      "focus": [0.5, 0.5],
+      "status": "draft"
+    }
+  }
+}

@@ -30,4 +30,14 @@ describe("chapterLinks", () => {
     expect(g22.people[0].portrait).toBe("abraham");
     expect(g22.map?.id).toBe("moriah");
   });
+
+  it("cites an outside picture where there is no painted scene", () => {
+    const g22 = chapterLinks("Gen", 22);
+    expect(g22.media?.src).toBe("/art/chapters/gen-22.webp");
+    expect(g22.media?.credit).toBeTruthy();
+    expect(g22.media?.sourceUrl).toMatch(/^https:\/\//);
+    // A painted scene comes first: no outside picture beside it.
+    expect(chapterLinks("Gen", 15).media).toBeUndefined();
+    expect(chapterLinks("Gen", 23).media).toBeUndefined();
+  });
 });

@@ -14,6 +14,7 @@
 import { existsSync } from "node:fs";
 import { join } from "node:path";
 import { findQuoteMismatch } from "../../src/lib/bible/text-core";
+import { BOOK_BY_OSIS } from "../../src/lib/bible/books";
 import { isValidRef, parseRef } from "../../src/lib/bible/reference";
 import {
   loadContent,
@@ -271,6 +272,35 @@ export function validate(
         );
       else bookSrcs.set(img.src, at);
     }
+  }
+
+  // ---- chapter pictures: a real chapter, the image exists, used once, never also a book's
+  for (const a of content.chapterArt) {
+    const [osis, n] = a.chapter.split(" ");
+    const info = BOOK_BY_OSIS.get(osis);
+    if (!info)
+      err(
+        a.file,
+        a.chapter,
+        `unknown book "${osis}" (use its OSIS id, like "Gen")`,
+      );
+    else if (Number(n) > info.chapters)
+      err(a.file, a.chapter, `${info.name} has ${info.chapters} chapters`);
+    const at = `chapters.${a.chapter}`;
+    if (!fileExists(a.image.src))
+      err(
+        a.file,
+        `${at}.src`,
+        `image "${a.image.src}" not found under public/`,
+      );
+    const prev = bookSrcs.get(a.image.src);
+    if (prev)
+      err(
+        a.file,
+        `${at}.src`,
+        `image "${a.image.src}" is already used (${prev})`,
+      );
+    else bookSrcs.set(a.image.src, at);
   }
 
   // ---- entities
