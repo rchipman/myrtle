@@ -150,3 +150,4 @@ Rob asked for bold to reinforce key points, and for the words of God and Jesus t
 
 
 - 2026-12-05 · Focus reading shows an idea's cards one at a time at every width (the Path session's deck, `.session-focus`). The bottom bar's main button turns the cards ("Next card · 3 of 7"), then goes on to the next idea; the quiet button turns back, then to the previous idea (FocusIdeaFlow, through lib/flow.ts).
+- 2026-12-05 · Illuminated drop caps get a sprig laid to suit each letter, A to Z (`SPRIG_PLACEMENT` in drop-cap.tsx: shift, turn and size per letter, so the sprig winds through the letter's open space and stays inside its edge rather than crossing into the text). Hand-built from the brand sprig, not painted (no spend); still for chapter openers only. The whole alphabet is on /design#dropcaps for review in both themes.

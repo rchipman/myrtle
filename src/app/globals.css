@@ -136,6 +136,7 @@
   width: 0.9em;
   height: 1.05em;
   overflow: visible;
+  transform-origin: 50% 50%;
 }
 
 /* ---------- Locked → unlocked color reveal ---------- */

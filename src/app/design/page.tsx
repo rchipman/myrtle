@@ -9,7 +9,10 @@ import {
 } from "@/components/myrtle/brand";
 import { CertaintyBadge } from "@/components/myrtle/certainty-badge";
 import { CollectionShelf } from "@/components/myrtle/collection-shelf";
-import { DropCapParagraph } from "@/components/myrtle/drop-cap";
+import {
+  DropCapParagraph,
+  SPRIG_PLACEMENT,
+} from "@/components/myrtle/drop-cap";
 import { EntityChip } from "@/components/myrtle/entity-chip";
 import { IdeaCard } from "@/components/myrtle/idea-card";
 import { IdeaCards } from "@/components/myrtle/idea-cards";
@@ -328,6 +331,19 @@ export default function DesignPage() {
                 </DropCapParagraph>
               </div>
             </div>
+            <p className="mt-10 mb-4 font-ui text-xs font-semibold tracking-widest text-ink-muted uppercase">
+              The illuminated alphabet
+            </p>
+            <ul
+              aria-label="Illuminated initials, A to Z"
+              className="grid grid-cols-3 gap-x-6 gap-y-10 sm:grid-cols-5 2xl:grid-cols-6"
+            >
+              {Object.keys(SPRIG_PLACEMENT).map((l) => (
+                <li key={l} className="prose-myrtle min-h-32 pt-4 pl-6">
+                  <DropCapParagraph level="illuminated">{l}</DropCapParagraph>
+                </li>
+              ))}
+            </ul>
           </Both>
         </Section>
 
