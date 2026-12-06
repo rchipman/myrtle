@@ -381,6 +381,35 @@ function Cards({ j, faces }: { j: Journey; faces: CardFaceDisplay[] }) {
     else books.push({ id: f.book, title: f.bookTitle, faces: [f] });
   }
   const n = j.collectedCount;
+  const hasCards = (b: (typeof books)[number]) =>
+    b.faces.some((f) => standing.has(f.idea));
+  // Books with collected cards come first; the rest fold away so a reader's
+  // own cards aren't buried under rows of blank backs.
+  const started = books.filter(hasCards);
+  const notYet = books.filter((b) => !hasCards(b));
+  const shelf = (b: (typeof books)[number]) => (
+    <section key={b.id} aria-labelledby={`cards-${b.id}`}>
+      <h3 id={`cards-${b.id}`} className="font-reading text-2xl leading-tight">
+        {b.title}
+      </h3>
+      <ul className="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-3 2xl:grid-cols-4">
+        {b.faces.map((f) => {
+          const c = standing.get(f.idea);
+          return (
+            <li key={f.idea}>
+              <CollectibleCard
+                face={f}
+                collected={!!c}
+                strength={c?.strength}
+                practice={c?.practice}
+                heading="h4"
+              />
+            </li>
+          );
+        })}
+      </ul>
+    </section>
+  );
   return (
     <section aria-labelledby="cards">
       <RuledHeading id="cards">Cards</RuledHeading>
@@ -395,32 +424,17 @@ function Cards({ j, faces }: { j: Journey; faces: CardFaceDisplay[] }) {
         </span>
       </p>
       <div className="mt-6 space-y-10">
-        {books.map((b) => (
-          <section key={b.id} aria-labelledby={`cards-${b.id}`}>
-            <h3
-              id={`cards-${b.id}`}
-              className="font-reading text-2xl leading-tight"
-            >
-              {b.title}
-            </h3>
-            <ul className="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-3 2xl:grid-cols-4">
-              {b.faces.map((f) => {
-                const c = standing.get(f.idea);
-                return (
-                  <li key={f.idea}>
-                    <CollectibleCard
-                      face={f}
-                      collected={!!c}
-                      strength={c?.strength}
-                      practice={c?.practice}
-                      heading="h4"
-                    />
-                  </li>
-                );
-              })}
-            </ul>
-          </section>
-        ))}
+        {started.map(shelf)}
+        {notYet.length > 0 && (
+          <details className="group">
+            <summary className="cursor-pointer font-ui text-ink-muted underline underline-offset-4">
+              {started.length > 0
+                ? `Cards still to find in ${notYet.length} more ${notYet.length === 1 ? "book" : "books"}`
+                : `See the cards in all ${notYet.length} books`}
+            </summary>
+            <div className="mt-6 space-y-10">{notYet.map(shelf)}</div>
+          </details>
+        )}
       </div>
     </section>
   );
