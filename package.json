@@ -17,6 +17,8 @@
     "format": "prettier --write .",
     "import:bible": "tsx scripts/import-bible.ts",
     "validate": "tsx scripts/validate/validate.ts",
+    "validate:quizzes": "tsx scripts/validate/quiz-llm.ts",
+    "quiz:decide": "tsx scripts/validate/quiz-decide.ts",
     "check:licenses": "tsx scripts/check/licenses.ts",
     "hooks": "git config core.hooksPath .githooks",
     "check": "npm run lint && npm run typecheck && npm test && npm run validate && npm run check:licenses",
@@ -37,6 +39,7 @@
     "zod": "^4.6.7"
   },
   "devDependencies": {
+    "@anthropic-ai/sdk": "^1.17.0",
     "@playwright/test": "^1.65.2",
     "@tailwindcss/turbopack": "4.3.3",
     "@types/node": "^22.20.7",
