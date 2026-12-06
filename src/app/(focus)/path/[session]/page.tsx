@@ -361,25 +361,23 @@ export default async function Page({ params }: PageProps<"/path/[session]">) {
 
   return (
     <SessionFrame session={session.id} n={n} title={session.title}>
-      <div className="pb-16">
-        <header className="mx-auto max-w-2xl">
-          <p className="flex flex-wrap items-center gap-x-2 gap-y-1 type-ui-overline text-ink-muted">
-            <span>
-              {path.title} · Session {n} of {total} · about {session.minutes}{" "}
-              minutes
-            </span>
-            {path.status === "draft" && <DraftTag />}
-          </p>
-          <h1 className="mt-(--space-1) type-headline-m text-balance md:type-headline-l">
-            {session.title}
-          </h1>
-          <p className="mt-(--space-1) min-h-6">
-            <SessionStatus session={session.id} />
-          </p>
-        </header>
-        <div className="mt-(--space-4)">
-          <SessionSteps steps={steps} backHref="/path" backLabel={path.title} />
-        </div>
+      <div>
+        <SessionSteps
+          steps={steps}
+          backHref="/path"
+          backLabel={path.title}
+          title={session.title}
+          overline={
+            <>
+              <span>
+                {path.title} · Session {n} of {total} · about {session.minutes}{" "}
+                minutes
+              </span>
+              {path.status === "draft" && <DraftTag />}
+            </>
+          }
+          status={<SessionStatus session={session.id} />}
+        />
       </div>
     </SessionFrame>
   );

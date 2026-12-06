@@ -1,6 +1,6 @@
 "use client";
 /**
- * The interactive parts of a Path session page (app/(site)/path/[session]):
+ * The interactive parts of a Path session page (app/(focus)/path/[session]):
  * the step indicator, the "way back" capture for links out, the session's
  * status line, the Check step, the Reflect step and the Next step.
  *

@@ -1,8 +1,8 @@
 "use client";
 
-import { ArrowLeft, ArrowRight, X } from "lucide-react";
-import Link from "next/link";
+import { ArrowLeft, ArrowRight } from "lucide-react";
 import { useEffect, useRef, useState, type ReactNode } from "react";
+import { FocusBar } from "@/components/shell/focus-bar";
 import { cn } from "@/lib/cn";
 import { FLOW_CHANGE, readFlow, sendFlow, type FlowSnapshot } from "@/lib/flow";
 
@@ -35,13 +35,20 @@ export function SessionSteps({
   steps,
   backHref,
   backLabel,
+  title,
+  overline,
+  status,
 }: {
   steps: SessionStep[];
   backHref: string;
   backLabel: string;
+  /** The session's title: the page's h1, large on the first step. */
+  title: string;
+  /** Above the title on the first step ("The Whole Story · Session 1 of 16"). */
+  overline: ReactNode;
+  status?: ReactNode;
 }) {
   const [index, setIndex] = useState(0);
-  const top = useRef<HTMLDivElement>(null);
   const headings = useRef<Array<HTMLHeadingElement | null>>([]);
   const moved = useRef(false);
   const total = steps.length;
@@ -64,9 +71,7 @@ export function SessionSteps({
 
   useEffect(() => {
     if (!moved.current) return;
-    const el = top.current;
-    if (el && el.getBoundingClientRect().top < 0)
-      el.scrollIntoView({ block: "start" });
+    window.scrollTo({ top: 0 });
     headings.current[index]?.focus({ preventScroll: true });
   }, [index]);
 
@@ -93,47 +98,65 @@ export function SessionSteps({
   const after = steps[index + 1];
 
   return (
-    <div ref={top} className="session-focus scroll-mt-4">
-      <div className="sticky top-0 z-30 -mx-6 border-b border-rule bg-page/95 px-6 py-2 backdrop-blur-sm md:-mx-12 md:px-12">
-        <div className="mx-auto flex max-w-2xl items-center gap-(--space-3)">
-          <Link
-            href={backHref}
-            aria-label={`Leave the session: back to ${backLabel}`}
-            className="grid size-11 shrink-0 place-items-center rounded-full text-ink-muted hover:bg-ink/5 hover:text-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus"
-          >
-            <X aria-hidden className="size-5" />
-          </Link>
-          <nav aria-label="Steps in this session" className="flex-1">
-            <ol className="flex gap-1">
-              {steps.map((s, i) => (
-                <li key={s.id} className="flex-1">
-                  <button
-                    type="button"
-                    onClick={() => go(i)}
-                    aria-current={i === index ? "step" : undefined}
-                    aria-label={`Step ${i + 1} of ${total}: ${s.label}`}
-                    className="group flex h-11 w-full items-center focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus"
-                  >
-                    <span
-                      className={cn(
-                        "block h-1.5 w-full rounded-pill transition-colors duration-300",
-                        i <= index
-                          ? "bg-ink"
-                          : "bg-rule-strong/60 group-hover:bg-rule-strong",
-                      )}
-                    />
-                  </button>
-                </li>
-              ))}
-            </ol>
-          </nav>
+    <div className="session-focus flex min-h-dvh flex-col">
+      <FocusBar
+        leaveHref={backHref}
+        leaveLabel={`Leave the session: back to ${backLabel}`}
+      >
+        <nav
+          aria-label="Steps in this session"
+          className="flex items-center gap-(--space-3)"
+        >
+          <ol className="flex flex-1 gap-1">
+            {steps.map((s, i) => (
+              <li key={s.id} className="flex-1">
+                <button
+                  type="button"
+                  onClick={() => go(i)}
+                  aria-current={i === index ? "step" : undefined}
+                  aria-label={`Step ${i + 1} of ${total}: ${s.label}`}
+                  className="group flex h-11 w-full items-center focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus"
+                >
+                  <span
+                    className={cn(
+                      "block h-1.5 w-full rounded-pill transition-colors duration-300",
+                      i <= index
+                        ? "bg-ink"
+                        : "bg-rule-strong/60 group-hover:bg-rule-strong",
+                    )}
+                  />
+                </button>
+              </li>
+            ))}
+          </ol>
           <p className="shrink-0 type-ui-caption text-ink-muted tabular-nums">
             {index + 1} / {total}
           </p>
-        </div>
-      </div>
+        </nav>
+      </FocusBar>
 
-      <div className="mx-auto max-w-2xl">
+      <header className="mx-auto max-w-2xl pt-(--space-5)">
+        {index === 0 && (
+          <p className="flex flex-wrap items-center gap-x-2 gap-y-1 type-ui-overline text-ink-muted">
+            {overline}
+          </p>
+        )}
+        <h1
+          className={cn(
+            "text-balance",
+            index === 0
+              ? "mt-(--space-1) type-headline-m md:type-headline-l"
+              : "type-ui-caption text-ink-muted",
+          )}
+        >
+          {title}
+        </h1>
+        {index === 0 && status && (
+          <p className="mt-(--space-1) min-h-6">{status}</p>
+        )}
+      </header>
+
+      <div className="mx-auto flex w-full max-w-2xl flex-1 flex-col">
         {steps.map((s, i) => (
           <section
             key={s.id}
@@ -144,7 +167,7 @@ export function SessionSteps({
             data-step
             hidden={i !== index}
             aria-labelledby={`${s.id}-h`}
-            className="step-in pt-(--space-6)"
+            className="step-in pt-(--space-4)"
           >
             <p className="flex flex-wrap items-center gap-x-2 gap-y-1 type-ui-overline text-ink-muted">
               {s.kicker ?? s.label}
@@ -163,7 +186,8 @@ export function SessionSteps({
           </section>
         ))}
 
-        <div className="sticky bottom-0 z-20 -mx-6 mt-(--space-8) flex items-center justify-between gap-(--space-3) border-t border-rule bg-page/95 px-6 py-(--space-3) backdrop-blur-sm sm:mx-0 sm:px-0">
+        <div aria-hidden className="h-(--space-8) shrink-0" />
+        <div className="sticky bottom-0 z-20 -mx-6 mt-auto flex items-center justify-between gap-(--space-3) border-t border-rule bg-page/95 px-6 py-(--space-3) backdrop-blur-sm sm:mx-0 sm:px-0">
           {index > 0 || backInside ? (
             <button
               type="button"
