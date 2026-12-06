@@ -61,8 +61,28 @@
     "author": "OpenBible.info (Stephen Smith)",
     "year": 2023,
     "url": "https://github.com/openbibleinfo/Bible-Geocoding-Data",
-    "accessed": "2026-12-05",
+    "accessed": "2026-12-06",
     "type": "reference",
     "license": "CC BY 4.0 (coordinates and identification confidence used; attributed on the Atlas)"
+  },
+  {
+    "id": "stepbible-tipnr",
+    "title": "TIPNR: Translators Individualised Proper Names with all References",
+    "author": "STEPBible.org (Tyndale House, Cambridge)",
+    "year": 2026,
+    "url": "https://github.com/STEPBible/STEPBible-Data",
+    "accessed": "2026-12-06",
+    "type": "reference",
+    "license": "CC BY 4.0 (names, family links and verse references used; attributed)"
+  },
+  {
+    "id": "openbible-crossrefs",
+    "title": "Cross References",
+    "author": "OpenBible.info",
+    "year": 2026,
+    "url": "https://www.openbible.info/labs/cross-references/",
+    "accessed": "2026-12-06",
+    "type": "reference",
+    "license": "CC BY 4.0 (the most-voted links used; attributed)"
   }
 ]

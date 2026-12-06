@@ -14,6 +14,9 @@ no non-commercial (NC) data.
 | Berean Standard Bible | `data/third-party/bsb/` → `data/bible/bsb/` | Public domain | "Berean Standard Bible" — see `data/third-party/bsb/SOURCE.md` |
 | King James Version (1769) | `data/third-party/kjv/` → `data/bible/kjv/` | Public domain (US and most countries); Crown letters patent in the UK | eBible.org / CrossWire Bible Society — see `data/third-party/kjv/SOURCE.md` |
 | Natural Earth 1:50m coastline and land | `data/third-party/natural-earth/` → `src/components/home/chart-flourish.generated.ts` | Public domain | Natural Earth (naturalearthdata.com) — see `data/third-party/natural-earth/SOURCE.md` |
+| STEPBible TIPNR (names and every verse they appear in) | `data/third-party/stepbible-tipnr/` → `data/names/` | CC BY 4.0 | STEPBible.org (Tyndale House, Cambridge) — see `data/third-party/stepbible-tipnr/SOURCE.md` |
+| OpenBible.info Bible Geocoding Data (ancient places) | `data/third-party/openbible-geocoding/` → `data/names/entities.json` | CC BY 4.0 | OpenBible.info — see `data/third-party/openbible-geocoding/SOURCE.md` |
+| OpenBible.info cross-references | `data/third-party/openbible-crossrefs/` → `data/xrefs/` | CC BY 4.0 | OpenBible.info — see `data/third-party/openbible-crossrefs/SOURCE.md` |
 
 ## Fonts (self-hosted via `next/font`)
 

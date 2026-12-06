@@ -1,0 +1,39 @@
+{
+ "sources": {
+  "tipnr": {
+   "file": "data/third-party/stepbible-tipnr/tipnr.txt.gz",
+   "sha256": "d595b9163d32a400bb0ef96b27a6de58335a63da840b82531fe9f5e1d16a318c",
+   "license": "CC BY 4.0, STEPBible.org (Tyndale House, Cambridge)"
+  },
+  "geocoding": {
+   "file": "data/third-party/openbible-geocoding/ancient.jsonl.gz",
+   "sha256": "b8187aa4737e8517ccc090f765d2be11da4c548cd2a59d3cdcb62e952cb8c0f2",
+   "license": "CC BY 4.0, OpenBible.info"
+  },
+  "crossReferences": {
+   "file": "data/third-party/openbible-crossrefs/cross-references.zip",
+   "sha256": "8cae7cab39c3b20d9dd3b109e30bb990bb48fe426148016300ed71a419f78daa",
+   "license": "CC BY 4.0, OpenBible.info",
+   "kept": "at least 10 votes, the 8 strongest per verse"
+  }
+ },
+ "counts": {
+  "person": 3054,
+  "being": 36,
+  "place": 1006,
+  "other": 54,
+  "group": 102
+ },
+ "mentions": 31770,
+ "places": {
+  "openbible": 910,
+  "tipnrOnly": 70,
+  "unlocated": 26
+ },
+ "crossReferences": 31911,
+ "dropped": {
+  "outsideVersification": 0,
+  "unknownBook": 28
+ },
+ "links": 60
+}
