@@ -507,7 +507,80 @@ describe("content validator", () => {
     expect(errs).toMatch(/unknown place "atlantis"/);
     expect(errs).toMatch(/duplicate session "s1"/);
     expect(errs).toMatch(/unknown key idea "missing"/);
-    expect(errs).toMatch(/approved path uses draft idea "loyal"/);
+    expect(errs).toMatch(/published session "s1" uses draft key idea "loyal"/);
+    expect(errs).toMatch(/published session "s1" uses draft quiz "loyal-quiz"/);
+    expect(errs).toMatch(/published session "s1" uses draft person "ruth"/);
+  });
+  it("lets a session in an approved path stay a draft", () => {
+    const QUIZ = {
+      id: "loyal-quiz",
+      idea: "loyal",
+      book: "ruth",
+      questions: [
+        {
+          id: "q1",
+          prompt: "Who stayed with Naomi?",
+          choices: ["Ruth", "Orpah"],
+          answer: 0,
+          explanation: "Ruth refused to leave.",
+          ref: "Ruth 1:16",
+        },
+      ],
+      status: "draft",
+    };
+    const session = (status?: string) => ({
+      id: "s1",
+      title: "Loyal love",
+      era: "conquest-judges",
+      recap: "Last time we met the judges and a land in trouble.",
+      ideas: ["loyal"],
+      quizzes: ["loyal-quiz"],
+      minutes: 15,
+      ...(status ? { status } : {}),
+    });
+    const path = (s: object, status = "approved") => ({
+      "books/ruth/quizzes/loyal-quiz.json": QUIZ,
+      "paths/pilot.json": {
+        id: "pilot",
+        title: "Pilot",
+        summary: "A short test path.",
+        kind: "short",
+        sessions: [s],
+        status,
+      },
+    });
+    expect(run(path(session("draft")))).toEqual([]);
+    expect(run(path(session()))).not.toEqual([]);
+    // A draft path keeps every session a draft, whatever the session says.
+    expect(run(path(session("approved"), "draft"))).toEqual([]);
+  });
+  it("warns about ideas on no path, once there is a path", () => {
+    expect(warnings()).toEqual([]);
+    const PATH = {
+      id: "pilot",
+      title: "Pilot",
+      summary: "A short test path.",
+      kind: "short",
+      sessions: [
+        {
+          id: "s1",
+          title: "Elsewhere",
+          era: "conquest-judges",
+          recap: "Last time we met the judges and a land in trouble.",
+          ideas: ["loyal"],
+          minutes: 15,
+        },
+      ],
+      status: "draft",
+    };
+    expect(warnings({ "paths/pilot.json": PATH })).toEqual([]);
+    const IDEA2 = { ...IDEA, id: "glean", title: "Gleaning" };
+    expect(
+      warnings({
+        "paths/pilot.json": PATH,
+        "books/ruth/ideas/glean.json": IDEA2,
+      }).join("\n"),
+    ).toMatch(/1 key idea is on no path: glean/);
   });
   it("checks idea-card tiles", () => {
     // Placeholder tiles for the fixture Ruth idea: a crop of a real portrait,

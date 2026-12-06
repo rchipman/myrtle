@@ -24,9 +24,11 @@ import {
   CARD_QUOTE_MAX,
   type Claim,
   type Quote,
+  type Status,
   type Tags,
 } from "../../src/lib/content/schema";
 import { lintProse } from "../../src/lib/content/style";
+import { sessionStatus } from "../../src/lib/progress/path";
 import { ERAS } from "../../src/lib/story";
 
 export function validate(
@@ -355,44 +357,75 @@ export function validate(
   }
 
   // ---- paths
-  const quizIds = new Set(content.quizzes.map((q) => q.id));
-  const factIds = new Set(content.facts.map((f) => f.id));
+  // A session's effective status follows sessionStatus (a draft path makes
+  // every session a draft). A published session may only point at published
+  // content, or a reader would meet a hole in production.
+  const quizzesById = new Map(content.quizzes.map((q) => [q.id, q]));
+  const factsById = new Map(content.facts.map((f) => [f.id, f]));
   const ideasById = new Map(content.ideas.map((k) => [k.id, k]));
+  const entitiesById = new Map(
+    content.entities.map((e) => [`${e.kind}:${e.id}`, e]),
+  );
+  const onPath = new Set<string>();
   for (const p of content.paths) {
     const sids = new Set<string>();
     p.sessions.forEach((s, i) => {
       const at = `sessions.${i}`;
+      const published = sessionStatus(p.status, s) === "approved";
+      const check = (
+        where: string,
+        what: string,
+        item: { status: Status } | undefined,
+      ) => {
+        if (!item) err(p.file, where, `unknown ${what}`);
+        else if (published && item.status === "draft")
+          err(p.file, where, `published session "${s.id}" uses draft ${what}`);
+      };
       if (sids.has(s.id))
         err(p.file, `${at}.id`, `duplicate session "${s.id}"`);
       sids.add(s.id);
       if (!eraIds.has(s.era))
         err(p.file, `${at}.era`, `unknown era "${s.era}"`);
       s.ideas.forEach((id, j) => {
-        const k = ideasById.get(id);
-        if (!k) err(p.file, `${at}.ideas.${j}`, `unknown key idea "${id}"`);
-        else if (p.status === "approved" && k.status === "draft")
-          err(
-            p.file,
-            `${at}.ideas.${j}`,
-            `approved path uses draft idea "${id}"`,
-          );
+        onPath.add(id);
+        check(`${at}.ideas.${j}`, `key idea "${id}"`, ideasById.get(id));
       });
-      s.quizzes.forEach(
-        (id, j) =>
-          quizIds.has(id) ||
-          err(p.file, `${at}.quizzes.${j}`, `unknown quiz "${id}"`),
+      s.quizzes.forEach((id, j) =>
+        check(`${at}.quizzes.${j}`, `quiz "${id}"`, quizzesById.get(id)),
       );
-      if (s.seeIt?.place && !places.has(s.seeIt.place))
-        err(p.file, `${at}.seeIt.place`, `unknown place "${s.seeIt.place}"`);
+      if (s.seeIt?.place)
+        check(
+          `${at}.seeIt.place`,
+          `place "${s.seeIt.place}"`,
+          entitiesById.get(`place:${s.seeIt.place}`),
+        );
       if (s.seeIt?.ref) ref(p.file, `${at}.seeIt.ref`, s.seeIt.ref);
       if (s.spotlight) {
         const { kind, id } = s.spotlight;
-        const known = kind === "fact" ? factIds.has(id) : ids(kind).has(id);
-        if (!known) err(p.file, `${at}.spotlight`, `unknown ${kind} "${id}"`);
+        check(
+          `${at}.spotlight`,
+          `${kind} "${id}"`,
+          kind === "fact"
+            ? factsById.get(id)
+            : entitiesById.get(`${kind}:${id}`),
+        );
       }
       prose(p.file, `${at}.recap`, [s.recap]);
     });
   }
+  // Coverage: once there is a path, name the ideas no session reaches yet.
+  if (content.paths.length > 0)
+    for (const b of content.books) {
+      const off = content.ideas
+        .filter((k) => k.book === b.id && !onPath.has(k.id))
+        .map((k) => k.id);
+      if (off.length)
+        warn(
+          b.file,
+          "",
+          `${off.length} key idea${off.length === 1 ? " is" : "s are"} on no path: ${off.join(", ")}`,
+        );
+    }
 
   // ---- journey stations: in order, XP rising from 0, quotes verbatim
   content.stations.forEach((s, i) => {
