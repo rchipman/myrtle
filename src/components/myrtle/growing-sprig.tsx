@@ -2,12 +2,14 @@ import { Flower, LEAF, LEAVES } from "./brand";
 import { cn } from "@/lib/cn";
 
 const STEM = "M60 350 C100 280 130 200 190 70";
+/** Fuller leaves than the brand mark's, so the sprig reads at badge size. */
+const LUSH = 1.8;
 
 /**
  * The myrtle sprig as a reward that grows: its leaves unfurl, pair by pair from
  * the foot of the stem, as `grown` goes from 0 to 1, and its gilt flower
  * blooms when `bloom` is set (a card collected). Leaves not yet grown show as
- * faint outlines, so the reader sees what is still to come. With reduced
+ * pale leaves, so the reader sees what is still to come. With reduced
  * motion the leaves and flower fade in instead (globals.css `.sprig-*`).
  */
 export function GrowingSprig({
@@ -35,17 +37,17 @@ export function GrowingSprig({
         d={STEM}
         fill="none"
         stroke="var(--ink)"
-        strokeWidth={4}
+        // About 1.75px on screen at any size, so a small sprig doesn't thin
+        // to a hairline.
+        strokeWidth={Math.max(4, (330 / size) * 1.75)}
         strokeLinecap="round"
       />
       {LEAVES.map(([x, y, r, s], i) => (
-        <g key={i} transform={`translate(${x} ${y}) rotate(${r}) scale(${s})`}>
-          <path
-            d={LEAF}
-            fill="none"
-            stroke="var(--rule-strong)"
-            strokeWidth={1.5}
-          />
+        <g
+          key={i}
+          transform={`translate(${x} ${y}) rotate(${r}) scale(${s * LUSH})`}
+        >
+          <path d={LEAF} fill="var(--rule-strong)" opacity={0.55} />
           <path
             d={LEAF}
             fill="var(--ink)"

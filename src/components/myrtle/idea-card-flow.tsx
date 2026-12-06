@@ -459,7 +459,10 @@ function QuestionPage({
             {question.prompt}
           </p>
         </div>
-        <GrowingSprig grown={solved / total} bloom={false} size={80} />
+        {/* The sprig in a medallion: a leaf pair for each right answer. */}
+        <div className="grid size-20 shrink-0 place-items-center rounded-full border border-rule bg-surface-sunken">
+          <GrowingSprig grown={solved / total} bloom={false} size={60} />
+        </div>
       </div>
       <ul className="mt-5 space-y-2">
         {question.choices.map((c, i) => (
