@@ -32,6 +32,7 @@ _Last updated 2026-12-05. M1 and the design-system redesign are approved; M2 is 
 | Nav | Icons, hover hairline, My Journey as the ink CTA pill | `src/components/shell/nav-links.tsx` |
 | Background decoration | Map band removed. Hero-only engraved chart flourish (Natural Earth eastern Mediterranean, compass rose, rhumb lines, "Mare Internum"), parchment grain (6%), sprig and ruled-heading dividers | `src/components/home/chart-flourish.tsx`, `npm run art:chart`, `src/components/myrtle/ornament.tsx`, `--grain` |
 | Did you know? | New content type with validator checks | `content/did-you-know/` |
+| Progress and journey (M2, draft) | Progress store in the browser with export and import; idea reads credited after 20 seconds; idea and book quizzes with feedback and passage; XP, 17 stations, streaks, 9 awards, review schedule; `/journey` page; quiet celebrations | `src/lib/progress/`, `src/components/progress/`, `/journey`, `content/journey/` |
 
 ## Content awaiting review (`status: draft`)
 

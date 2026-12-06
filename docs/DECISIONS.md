@@ -56,6 +56,13 @@ These are choices the spec leaves open. Each entry gives the decision, the alter
 
 - **Route group `(site)`** carries the shell: header, story ribbon and footer. `/design` sits outside it and stands alone.
 - **Dates use BC/AD** in prose and UI. The spec allows an optional BCE/CE display setting later. Data stores signed integers with no year 0. The style lint rejects BCE/CE in content.
+- **Progress lives in one localStorage key, `myrtle-progress`** (`src/lib/progress/`). It stores only raw records: idea reads, quiz answers, the last thing viewed and which celebrations have been seen. XP, stations, streaks, review boxes and awards are worked out from those records each time, so a rule change needs no migration, and merging two devices (or a future cloud copy) is a union of records. The value is Zod-checked and versioned (`v: 1`). Bad records are dropped. An unreadable value starts fresh and is first copied to `myrtle-progress-corrupt`, so nothing is lost silently.
+- **An idea counts as read after 20 seconds** with the text on screen, the tab visible and the window focused, counted in 1-second ticks. Without IntersectionObserver there is no credit. One read per idea per day is stored; XP counts each idea once.
+- **XP:** 10 per idea read, 5 per quiz question right on the first try, 4 per review answered right on time, 2 per active day, 25 per book with every idea read. Stations are XP thresholds in `content/journey/stations.json`.
+- **Review uses a Leitner schedule**: boxes 1 to 4 with gaps of 1, 3, 7 and 21 days. A wrong answer goes to box 1; a right review moves up one box. A review counts as on time if answered within 2 days of falling due (for the Faithful Reviewer award). A streak is consecutive days with a read or an answer, and stays alive until the end of the next day.
+- **No dates during prerender.** With Cache Components, progress hooks return null on the server and read the day only in the browser. Pages stay static and the browser fills in the reader's progress.
+- **Celebrations are a quiet note, not a dialog**: polite live region, never takes focus, dismissed by Escape, the close button or the journey link. Only the furthest new station is shown. Imports mark everything already reached as seen, so an import does not set off a run of celebrations.
+- **Import asks first, in the page**: combine with this browser's progress or replace it. The file is checked strictly (kind, version, size, every record), with a plain-English message if it fails.
 
 ## Bible text
 
@@ -73,3 +80,4 @@ These are choices the spec leaves open. Each entry gives the decision, the alter
 - **The style lint estimates reading level with Flesch–Kincaid** and raises a warning, not an error, above grade 10.5. Short texts under 30 words are skipped, because the estimate is noisy. Paragraph length, overclaiming phrases and BCE/CE are errors.
 - **Dead-link checks run weekly** (`.github/workflows/links.yml`), not on every push, so another site's outage doesn't block work.
 - **Sources must be fetched and read before they are cited.** Britannica returns 403 to automated fetches, so it is not cited, because we can't verify it. Wikipedia may be cited as a reference, but its prose (CC BY-SA) is never copied.
+- **Journey stations and awards are content** (`content/journey/stations.json`, `awards.json`), checked by Zod and the validator: station order and rising XP, known portraits, award rules, real book ids and BSB quotes that match the text. Like other drafts they show in development only, so the journey is empty in production until they are approved.
