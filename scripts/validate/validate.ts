@@ -253,10 +253,13 @@ export function validate(content: Content): Issue[] {
   }
 
   // ---- did you know?
+  const referenceIds = new Set(content.reference.map((t) => t.id));
   for (const f of content.facts) {
     claim(f.file, "claim", f.claim);
     tags(f.file, f.tags);
     prose(f.file, "claim.text", [f.claim.text]);
+    if (f.reference && !referenceIds.has(f.reference))
+      err(f.file, "reference", `unknown Then & Now entry "${f.reference}"`);
   }
 
   // ---- quizzes

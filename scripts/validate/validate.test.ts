@@ -251,7 +251,13 @@ describe("content validator", () => {
         claim: { text: "No ref.", certainty: "scripture" },
       },
       "did-you-know/other.json": FACT,
+      "did-you-know/linked.json": {
+        ...FACT,
+        id: "linked",
+        reference: "no-such-entry",
+      },
     }).join("\n");
+    expect(errs).toMatch(/unknown Then & Now entry "no-such-entry"/);
     expect(errs).toMatch(/unknown person "nobody"/);
     expect(errs).toMatch(/must cite at least one passage/);
     expect(errs).toMatch(/must match the file name/);
