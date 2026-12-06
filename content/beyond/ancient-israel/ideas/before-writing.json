@@ -1,0 +1,80 @@
+{
+  "id": "before-writing",
+  "era": "ancient-israel",
+  "order": 1,
+  "title": "Before writing: words carried in the heart",
+  "body": [
+    "Long before the Bible was a book, its stories were spoken. Families told of Abraham's journey, of the escape from Egypt and of the God who brought them out. Parents taught their children, and the children grew up to teach their own. Moses told Israel to keep God's words on their hearts and to talk about them at home and on the road, at bedtime and at daybreak.",
+    "In a world where few people could read, a story lived by being told again. Songs, lists of names and short sayings helped people remember. Some of the oldest parts of the Bible are poems, like the song Moses and Israel sang by the sea (Exodus 15) and the Song of Deborah (Judges 5). Many scholars think poems like these were passed on by mouth before they were written down.",
+    "Speaking did not replace writing, though. The Bible also says that Moses wrote down the words of the LORD, and that the Book of the Law was kept beside the ark of the covenant. Telling and writing worked side by side. The written words kept the record steady, and the telling kept it alive in every home."
+  ],
+  "heads": ["A memory kept together", "Written as well as spoken"],
+  "deeper": [
+    "How long were the stories passed on by mouth before they were written? Here readers differ. Some hold that much of the Law was written in Moses' own time, as Exodus and Deuteronomy describe. Others think the stories were told for centuries and gathered into books much later, under the kings or after the exile. The Bible names some moments of writing and leaves many others unnamed.",
+    "Notice the places in Deuteronomy 6: the house, the road, the bed, the morning. Learning God's words was not kept for a holy building. It belonged to ordinary days and to the family, long before anyone owned a copy."
+  ],
+  "quotes": [
+    {
+      "ref": "Deut 6:6-7",
+      "translation": "BSB",
+      "text": "These words I am commanding you today are to be upon your hearts. And you shall teach them diligently to your children and speak of them when you sit at home and when you walk along the road, when you lie down and when you get up."
+    },
+    {
+      "ref": "Exod 24:4",
+      "translation": "BSB",
+      "text": "And Moses wrote down all the words of the LORD. Early the next morning he got up and built an altar at the base of the mountain, along with twelve pillars for the twelve tribes of Israel."
+    },
+    {
+      "ref": "Deut 6:9",
+      "translation": "BSB",
+      "text": "Write them on the doorposts of your houses and on your gates."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Moses told Israel to keep God's words on their hearts, to teach them to their children and to talk of them at home and on the road.",
+      "certainty": "scripture",
+      "refs": ["Deut 6:6-7"]
+    },
+    {
+      "text": "Moses wrote down the words of the LORD, and the Book of the Law was placed beside the ark of the covenant.",
+      "certainty": "scripture",
+      "refs": ["Exod 24:4", "Deut 31:24-26"]
+    },
+    {
+      "text": "Many scholars think some of the Bible's oldest poems, such as the Song of the Sea and the Song of Deborah, were passed on by mouth before they were written down.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-song-of-the-sea", "wikipedia-song-of-deborah"]
+    },
+    {
+      "text": "How much of the Law was written in Moses' time, and how much was gathered later, is debated.",
+      "certainty": "debated",
+      "sources": [
+        "wikipedia-mosaic-authorship",
+        "wikipedia-composition-of-the-torah"
+      ],
+      "positions": [
+        {
+          "label": "Written early",
+          "text": "Much of the Law was written down in Moses' own time, as Exodus and Deuteronomy describe.",
+          "sources": ["wikipedia-mosaic-authorship"]
+        },
+        {
+          "label": "Gathered later",
+          "text": "The stories were told for centuries and gathered into books under the kings or after the exile.",
+          "sources": ["wikipedia-composition-of-the-torah"]
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "passages": ["Deut 6:4-9"],
+    "people": ["moses"],
+    "themes": ["law", "covenant"]
+  },
+  "card": {
+    "summary": "Before the Bible was a book, its stories were told aloud in families. Moses told Israel to keep God's words on their hearts and to talk about them every day.",
+    "quote": 2
+  },
+  "status": "draft"
+}

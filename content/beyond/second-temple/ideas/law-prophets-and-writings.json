@@ -1,0 +1,88 @@
+{
+  "id": "law-prophets-and-writings",
+  "era": "second-temple",
+  "order": 2,
+  "title": "The Law, the Prophets and the Writings",
+  "body": [
+    "By the time of Jesus, Jews spoke of their Scriptures in groups. First came the Law: the five books of Moses. Then came the Prophets, which held the histories from Joshua to Kings as well as Isaiah, Jeremiah, Ezekiel and the Twelve. Last came the other books, such as Psalms, Proverbs and Job.",
+    "Around 130 BC, a man in Egypt put his grandfather's book of wisdom from Hebrew into Greek. That book is Sirach. In his preface he named the law, the prophets and the other books that followed them. His grandfather, he said, had given himself to reading all three.",
+    "After he rose, Jesus told his disciples that everything written about him \"in the Law of Moses, the Prophets, and the Psalms\" must be fulfilled. The Psalms stood first in the third group, so many readers take his words as naming the whole Hebrew Bible.",
+    "Near the end of the first century AD, the Jewish historian Josephus wrote that his people had only twenty-two books, held to be from God. No one, he said, had dared to add to them or take from them. His count seems to match the books of the Protestant Old Testament, counted in a different way."
+  ],
+  "heads": ["A grandson's preface", "Jesus names them", "Twenty-two books"],
+  "deeper": [
+    "Jews today call the Hebrew Bible the Tanakh, from the first letters of its three parts: Torah (Law), Nevi'im (Prophets) and Ketuvim (Writings). It holds the same books as the Protestant Old Testament, in a different order and counted as twenty-four. Josephus's twenty-two may have joined Ruth to Judges and Lamentations to Jeremiah.",
+    "When the third group was closed is debated. Some think the Writings were settled by the second century BC. Others think a few books, such as Esther and the Song of Songs, were still discussed into the first centuries AD. Catholic and Orthodox Bibles also include books such as Sirach, which reached Christians through the Greek translation. A later step comes back to this."
+  ],
+  "quotes": [
+    {
+      "ref": "Luke 24:44",
+      "translation": "BSB",
+      "text": "Jesus said to them, “These are the words I spoke to you while I was still with you: Everything must be fulfilled that is written about Me in the Law of Moses, the Prophets, and the Psalms.”"
+    },
+    {
+      "kind": "writing",
+      "text": "My grandfather Jesus, when he had much given himself to the reading of the law, and the prophets, and other books of our fathers, and had gotten therein good judgment, was drawn on also himself to write something pertaining to learning and wisdom.",
+      "who": "The grandson of Jesus son of Sirach",
+      "work": "Prologue to Sirach",
+      "source": "wikisource-kjv-sirach-prologue"
+    },
+    {
+      "kind": "writing",
+      "text": "For we have not an innumerable multitude of books among us, disagreeing from and contradicting one another, [as the Greeks have,] but only twenty-two books, which contain the records of all the past times; which are justly believed to be divine.",
+      "who": "Josephus",
+      "work": "Against Apion",
+      "at": "1.8",
+      "source": "wikisource-whiston-against-apion-1"
+    }
+  ],
+  "claims": [
+    {
+      "text": "Sirach's grandson translated his grandfather's book into Greek in Egypt around 130 BC, and his preface speaks of the law, the prophets and the other books.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-sirach", "wikisource-kjv-sirach-prologue"]
+    },
+    {
+      "text": "Jesus said that everything written about him in the Law of Moses, the Prophets and the Psalms must be fulfilled.",
+      "certainty": "scripture",
+      "refs": ["Luke 24:44"]
+    },
+    {
+      "text": "Josephus, writing near the end of the first century AD, said the Jews had twenty-two books held to be divine, and that no one had dared to add to them or take from them.",
+      "certainty": "consensus",
+      "sources": ["wikisource-whiston-against-apion-1", "wikipedia-josephus"]
+    },
+    {
+      "text": "The Hebrew Bible, or Tanakh, has three parts, Torah, Nevi'im and Ketuvim, and holds the same books as the Protestant Old Testament, counted as twenty-four.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-tanakh"]
+    },
+    {
+      "text": "When the third group, the Writings, was closed is debated.",
+      "certainty": "debated",
+      "sources": ["wikipedia-hebrew-bible-canon"],
+      "positions": [
+        {
+          "label": "Early",
+          "text": "The Writings were largely settled by the second century BC.",
+          "sources": ["wikipedia-hebrew-bible-canon"]
+        },
+        {
+          "label": "Later",
+          "text": "A few books, such as Esther and the Song of Songs, were still discussed into the first centuries AD.",
+          "sources": ["wikipedia-hebrew-bible-canon"]
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "passages": ["Luke 24:44"],
+    "people": ["jesus"],
+    "themes": ["law"]
+  },
+  "card": {
+    "summary": "By the time of Jesus, the Scriptures were known in three groups: the Law, the Prophets and the other books, with the Psalms first among them.",
+    "quote": 0
+  },
+  "status": "draft"
+}

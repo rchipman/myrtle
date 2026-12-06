@@ -1,0 +1,47 @@
+{
+  "id": "read-aloud-and-explained-quiz",
+  "era": "second-temple",
+  "idea": "read-aloud-and-explained",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "How long did Ezra read the Law aloud at the Water Gate?",
+      "choices": [
+        "One hour",
+        "From daybreak until noon",
+        "Seven days without stopping"
+      ],
+      "answer": 1,
+      "explanation": "Ezra read it aloud from daybreak until noon (Neh 8:3).",
+      "ref": "Neh 8:3",
+      "page": 2
+    },
+    {
+      "id": "q2",
+      "prompt": "Why did the Levites explain the Law as it was read?",
+      "choices": [
+        "So the people could understand it",
+        "So the priests could rest",
+        "So it could be sent to Persia"
+      ],
+      "answer": 0,
+      "explanation": "They read it, explaining it and giving insight, so that the people could understand (Neh 8:8).",
+      "ref": "Neh 8:8",
+      "page": 3
+    },
+    {
+      "id": "q3",
+      "prompt": "Why did the people celebrate in the end?",
+      "choices": [
+        "The walls were finished",
+        "They understood the words made known to them",
+        "The king of Persia sent gifts"
+      ],
+      "answer": 1,
+      "explanation": "They rejoiced greatly because they understood the words that had been made known to them (Neh 8:12).",
+      "ref": "Neh 8:12",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

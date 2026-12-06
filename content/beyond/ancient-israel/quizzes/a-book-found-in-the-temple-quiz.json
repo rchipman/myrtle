@@ -1,0 +1,43 @@
+{
+  "id": "a-book-found-in-the-temple-quiz",
+  "era": "ancient-israel",
+  "idea": "a-book-found-in-the-temple",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Who found the Book of the Law in the temple?",
+      "choices": [
+        "Hilkiah the high priest",
+        "King Josiah",
+        "The prophet Jeremiah"
+      ],
+      "answer": 0,
+      "explanation": "Hilkiah the high priest said, \"I have found the Book of the Law in the house of the LORD!\" (2 Kgs 22:8).",
+      "ref": "2 Kgs 22:8",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What did Josiah do when he heard the book's words?",
+      "choices": ["He burned it", "He tore his clothes", "He sent it to Egypt"],
+      "answer": 1,
+      "explanation": "When the king heard the words of the Book of the Law, he tore his clothes (2 Kgs 22:11).",
+      "ref": "2 Kgs 22:11",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "Who heard Josiah read the whole book at the temple?",
+      "choices": [
+        "Only the priests",
+        "All the people, small and great",
+        "Only the king's officials"
+      ],
+      "answer": 1,
+      "explanation": "He read it in the hearing of all the people of Judah and Jerusalem, small and great (2 Kgs 23:2).",
+      "ref": "2 Kgs 23:2",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

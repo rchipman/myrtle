@@ -1,0 +1,82 @@
+{
+  "id": "read-aloud-and-explained",
+  "era": "second-temple",
+  "order": 1,
+  "title": "Read aloud and explained",
+  "body": [
+    "In 587 or 586 BC, Babylon destroyed Jerusalem and its temple, and many people of Judah were taken into exile. About fifty years later, Persia let them go home. They rebuilt the temple, and in the time of Nehemiah they rebuilt the city walls.",
+    "When the walls were done, the people gathered in the square before the Water Gate. They asked Ezra the scribe to bring the Book of the Law of Moses. Ezra stood on a high wooden platform and read aloud from daybreak until noon, to the men and women and all who could understand.",
+    "Reading was not enough. Levites helped the people understand, explaining the Law as it was read. Many wept as they listened. Nehemiah, Ezra and the Levites told them not to grieve, and the people went home to feast, because they understood the words that had been made known to them."
+  ],
+  "heads": ["Ezra at the Water Gate", "So the people understood"],
+  "deeper": [
+    "What did \"explaining\" mean? Some think the Levites put the Hebrew into Aramaic, the everyday language many of the returned exiles now spoke. Others think they explained its meaning in Hebrew. Either way, the scene shows Scripture read to a crowd and opened up for them. Later Jewish tradition remembered Ezra as a great teacher of the Law.",
+    "Aramaic versions of Scripture, called Targums, were later read in synagogues beside the Hebrew. They are some of the first Bible translations: the words put into the language people actually spoke, so that they could understand."
+  ],
+  "quotes": [
+    {
+      "ref": "Neh 8:3",
+      "translation": "BSB",
+      "text": "So Ezra read it aloud from daybreak until noon as he faced the square before the Water Gate, in front of the men and women and those who could understand. And all the people listened attentively to the Book of the Law."
+    },
+    {
+      "ref": "Neh 8:8",
+      "translation": "BSB",
+      "text": "So they read from the Book of the Law of God, explaining it and giving insight, so that the people could understand what was being read."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Babylon destroyed Jerusalem and the temple in 587 or 586 BC, and after Persia conquered Babylon in 539 BC the exiles were allowed to return.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-babylonian-captivity"]
+    },
+    {
+      "text": "Ezra read the Book of the Law aloud from daybreak until noon in the square before the Water Gate.",
+      "certainty": "scripture",
+      "refs": ["Neh 8:1-6"]
+    },
+    {
+      "text": "Levites explained the Law as it was read so that the people could understand.",
+      "certainty": "scripture",
+      "refs": ["Neh 8:7-8"]
+    },
+    {
+      "text": "The people wept, were told not to grieve, and celebrated because they understood the words.",
+      "certainty": "scripture",
+      "refs": ["Neh 8:9-12"]
+    },
+    {
+      "text": "What the Levites' \"explaining\" was is debated.",
+      "certainty": "debated",
+      "sources": ["wikipedia-targum", "wikipedia-ezra"],
+      "positions": [
+        {
+          "label": "Translating",
+          "text": "They put the Hebrew into Aramaic for people who now spoke it.",
+          "sources": ["wikipedia-targum"]
+        },
+        {
+          "label": "Explaining",
+          "text": "They explained the meaning of the Hebrew as it was read.",
+          "sources": ["wikipedia-ezra"]
+        }
+      ]
+    },
+    {
+      "text": "Aramaic versions of Scripture, called Targums, were later read in synagogues beside the Hebrew.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-targum"]
+    }
+  ],
+  "tags": {
+    "passages": ["Neh 8:1-12"],
+    "places": ["jerusalem"],
+    "themes": ["law"]
+  },
+  "card": {
+    "summary": "Home from exile, the people asked Ezra to read the Law. He read it aloud all morning, and Levites explained it so that everyone understood.",
+    "quote": 1
+  },
+  "status": "draft"
+}

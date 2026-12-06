@@ -1,0 +1,83 @@
+{
+  "id": "scrolls-ink-and-letters",
+  "era": "ancient-israel",
+  "order": 3,
+  "title": "Scrolls, ink and letters",
+  "body": [
+    "Ancient Israel wrote on whatever would hold words. Quick notes went on broken pieces of pottery. Some laws and treasured words were carved in stone. Longer works went on scrolls, made from papyrus reed or from animal skin scraped thin. Sheets were joined into a long strip and rolled up, with the writing set out in columns.",
+    "Ink was made from soot mixed with gum and water. A scribe wrote with a reed pen cut to a point. Baruch told the officials that Jeremiah spoke the words and he wrote them in ink on the scroll. Job wished for something harder: his words cut into rock with an iron tool, to last forever.",
+    "Hebrew was written with an alphabet of twenty-two letters, all of them consonants. Readers supplied the vowels as they read. The oldest known writing of Bible words is on two tiny silver scrolls found at Ketef Hinnom in Jerusalem, from about 600 BC. They carry the priestly blessing from Numbers 6.",
+    "Important papers were sealed and stored. When Jeremiah bought a field during a siege, God told him to put the deeds in a clay jar so they would last a long time. Centuries later, scrolls hidden in clay jars by the Dead Sea lasted for two thousand years."
+  ],
+  "heads": ["Ink and pen", "Letters without vowels", "Kept in jars"],
+  "deeper": [
+    "Before the exile, Hebrew was written in an older script, now called Paleo-Hebrew. After the exile, Jews took up the square letters used for Aramaic, and these became the Hebrew letters printed today. A few of the Dead Sea Scrolls still write God's name, YHWH, in the old letters, as a mark of reverence.",
+    "Writing without vowels sounds hard, but people who know a language manage well. Think of a text message with the vowels taken out. Context does most of the work. Much later, scribes called the Masoretes added small vowel marks above and below the letters, so the old way of reading would not be lost."
+  ],
+  "quotes": [
+    {
+      "ref": "Jer 36:18",
+      "translation": "BSB",
+      "text": "“It was at his dictation,” Baruch replied. “He recited all these words to me and I wrote them in ink on the scroll.”"
+    },
+    {
+      "ref": "Job 19:23-24",
+      "translation": "BSB",
+      "text": "I wish that my words were recorded and inscribed in a book, by an iron stylus on lead, or chiseled in stone forever."
+    },
+    {
+      "ref": "Jer 32:14",
+      "translation": "BSB",
+      "text": "“This is what the LORD of Hosts, the God of Israel, says: Take these deeds—both the sealed copy and the open copy of the deed of purchase—and put them in a clay jar to preserve them for a long time."
+    }
+  ],
+  "claims": [
+    {
+      "text": "In ancient Israel people wrote on pieces of pottery, on stone, and on scrolls of papyrus or of prepared animal skin.",
+      "certainty": "consensus",
+      "sources": [
+        "wikipedia-ostracon",
+        "wikipedia-papyrus",
+        "wikipedia-parchment"
+      ]
+    },
+    {
+      "text": "Baruch said Jeremiah recited the words and he wrote them in ink on the scroll.",
+      "certainty": "scripture",
+      "refs": ["Jer 36:18"]
+    },
+    {
+      "text": "Job wished his words were written in a book or cut in rock with an iron tool.",
+      "certainty": "scripture",
+      "refs": ["Job 19:23-24"]
+    },
+    {
+      "text": "Hebrew is written with an alphabet of twenty-two letters, all consonants; vowel marks were added much later.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-hebrew-alphabet"]
+    },
+    {
+      "text": "The two silver scrolls from Ketef Hinnom, from around 600 BC, carry the priestly blessing of Numbers 6 and are the oldest known writing of words from the Bible.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-ketef-hinnom"]
+    },
+    {
+      "text": "God told Jeremiah to put the deeds of the field he bought in a clay jar so they would last a long time.",
+      "certainty": "scripture",
+      "refs": ["Jer 32:6-15"]
+    },
+    {
+      "text": "After the exile, Jews took up the square Aramaic script in place of the older Paleo-Hebrew letters.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-paleo-hebrew-alphabet"]
+    }
+  ],
+  "tags": {
+    "passages": ["Jer 32:14", "Num 6:24-26"]
+  },
+  "card": {
+    "summary": "Israel wrote on pottery, stone and scrolls of papyrus or skin, in ink, with twenty-two letters and no written vowels.",
+    "quote": 0
+  },
+  "status": "draft"
+}

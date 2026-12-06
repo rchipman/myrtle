@@ -48,6 +48,8 @@ export const Source = z.object({
   accessed: z.iso.date(),
   type: SourceType,
   license: z.string().optional(),
+  /** How a quote from it is credited under the words: "tr. William Whiston". */
+  edition: z.string().optional(),
 });
 export type Source = z.infer<typeof Source>;
 

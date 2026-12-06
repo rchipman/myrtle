@@ -1,0 +1,46 @@
+{
+  "id": "before-writing-quiz",
+  "era": "ancient-israel",
+  "idea": "before-writing",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Where did Moses tell Israel to talk about God's words?",
+      "choices": [
+        "Only in the tabernacle",
+        "At home and on the road, lying down and getting up",
+        "Only on the Sabbath"
+      ],
+      "answer": 1,
+      "explanation": "Moses told them to speak of God's words when sitting at home, walking along the road, lying down and getting up (Deut 6:7).",
+      "ref": "Deut 6:6-7",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "Which of these is one of the Bible's oldest poems, likely passed on by mouth before it was written?",
+      "choices": [
+        "The Song of Deborah",
+        "The Lord's Prayer",
+        "The Book of Ruth"
+      ],
+      "answer": 0,
+      "explanation": "The Song of Deborah (Judges 5) and the Song of the Sea (Exodus 15) are among the oldest poems in the Bible.",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "What does Exodus say Moses did with the words of the LORD?",
+      "choices": [
+        "He kept them secret",
+        "He wrote them all down",
+        "He gave them to Aaron to remember"
+      ],
+      "answer": 1,
+      "explanation": "\"Moses wrote down all the words of the LORD\" (Exod 24:4).",
+      "ref": "Exod 24:4",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

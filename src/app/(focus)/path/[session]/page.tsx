@@ -101,10 +101,9 @@ export default async function Page({ params }: PageProps<"/path/[session]">) {
   const ideas = session.ideaViews;
   // Quotes from outside the Bible credit the edition they come from.
   const credits = Object.fromEntries(
-    content.sources.map((s) => [
-      s.id,
-      [s.title, s.year].filter(Boolean).join(", "),
-    ]),
+    content.sources.flatMap((s) =>
+      s.edition ? [[s.id, [s.edition, s.year].filter(Boolean).join(", ")]] : [],
+    ),
   );
   const place = session.seeIt?.place
     ? content.entities.find(

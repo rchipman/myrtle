@@ -1,0 +1,37 @@
+{
+  "id": "scrolls-ink-and-letters-quiz",
+  "era": "ancient-israel",
+  "idea": "scrolls-ink-and-letters",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What were longer works in ancient Israel usually written on?",
+      "choices": [
+        "Paper books",
+        "Scrolls of papyrus or animal skin",
+        "Wax tablets only"
+      ],
+      "answer": 1,
+      "explanation": "Longer works went on scrolls made from papyrus reed or prepared animal skin.",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What was missing from written Hebrew letters?",
+      "choices": ["Vowels", "Consonants", "Numbers"],
+      "answer": 0,
+      "explanation": "The Hebrew alphabet has twenty-two letters, all consonants. Readers supplied the vowels.",
+      "page": 3
+    },
+    {
+      "id": "q3",
+      "prompt": "What did God tell Jeremiah to put the deeds of his field in, to keep them a long time?",
+      "choices": ["A clay jar", "A silver box", "The temple treasury"],
+      "answer": 0,
+      "explanation": "\"Put them in a clay jar to preserve them for a long time\" (Jer 32:14).",
+      "ref": "Jer 32:14",
+      "page": 4
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "the-scroll-the-king-burned-quiz",
+  "era": "ancient-israel",
+  "idea": "the-scroll-the-king-burned",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Who wrote Jeremiah's words on the scroll?",
+      "choices": [
+        "Jeremiah himself",
+        "Baruch, his scribe",
+        "King Jehoiakim's secretary"
+      ],
+      "answer": 1,
+      "explanation": "Baruch wrote on a scroll at Jeremiah's dictation (Jer 36:4).",
+      "ref": "Jer 36:4",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What did King Jehoiakim do with the scroll?",
+      "choices": [
+        "He hid it in the temple",
+        "He cut it up and burned it as it was read",
+        "He sent it to Babylon"
+      ],
+      "answer": 1,
+      "explanation": "As each few columns were read, he cut them off and threw them into the firepot (Jer 36:23).",
+      "ref": "Jer 36:23",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "What happened after the scroll was burned?",
+      "choices": [
+        "Jeremiah gave up",
+        "The words were written again on a new scroll, with more added",
+        "Baruch fled to Egypt with the ashes"
+      ],
+      "answer": 1,
+      "explanation": "Baruch wrote all the words again at Jeremiah's dictation, and many similar words were added (Jer 36:32).",
+      "ref": "Jer 36:32",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,77 @@
+{
+  "id": "a-book-found-in-the-temple",
+  "era": "ancient-israel",
+  "order": 4,
+  "title": "A book found in the temple",
+  "body": [
+    "In the eighteenth year of his reign, about 622 BC, King Josiah of Judah sent money to repair the temple in Jerusalem. During the work, the high priest Hilkiah found the Book of the Law in the house of the LORD. He gave it to Shaphan the scribe, who read it and then read it aloud to the king.",
+    "When Josiah heard the words, he tore his clothes. The book showed how far Judah had drifted from the covenant. The king sent to the prophetess Huldah to ask what it meant. She said judgment would come, but not in his days, because his heart had been tender and he had humbled himself.",
+    "Josiah gathered all the people, small and great, and read the whole book to them at the temple. He made a covenant to keep its words, and he cleared idols and pagan shrines out of the land. A forgotten book had reshaped a kingdom."
+  ],
+  "heads": ["The king tears his clothes", "Read to everyone"],
+  "deeper": [
+    "Which book was it? Many scholars link it to Deuteronomy, or an early form of it. Josiah's reforms match Deuteronomy's commands closely, such as worship at one chosen place. Others take it to be the wider Law of Moses. Some think the story was told to support the reform, while others read it simply as the record of a lost book found again.",
+    "The story says something about how Scripture survives. A book can be kept and still be forgotten. Josiah's reform began not with a new law but with an old one read aloud again."
+  ],
+  "quotes": [
+    {
+      "ref": "2 Kgs 22:8",
+      "translation": "BSB",
+      "text": "Then Hilkiah the high priest said to Shaphan the scribe, “I have found the Book of the Law in the house of the LORD!” And he gave it to Shaphan, who read it."
+    },
+    {
+      "ref": "2 Kgs 23:2",
+      "translation": "BSB",
+      "text": "And he went up to the house of the LORD with all the people of Judah and Jerusalem, as well as the priests and the prophets—all the people small and great—and in their hearing he read all the words of the Book of the Covenant that had been found in the house of the LORD."
+    }
+  ],
+  "claims": [
+    {
+      "text": "In Josiah's eighteenth year, Hilkiah the high priest found the Book of the Law in the temple during repairs, and Shaphan the scribe read it to the king.",
+      "certainty": "scripture",
+      "refs": ["2 Kgs 22:3-10"]
+    },
+    {
+      "text": "Josiah's eighteenth year fell around 622 BC.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-josiah"]
+    },
+    {
+      "text": "Josiah tore his clothes, and the prophetess Huldah said judgment would come but not in his days, because he had humbled himself.",
+      "certainty": "scripture",
+      "refs": ["2 Kgs 22:11-20"]
+    },
+    {
+      "text": "Josiah read the book to all the people, made a covenant to keep it, and removed idols and shrines from the land.",
+      "certainty": "scripture",
+      "refs": ["2 Kgs 23:1-20"]
+    },
+    {
+      "text": "Which book Hilkiah found is debated.",
+      "certainty": "debated",
+      "sources": ["wikipedia-book-of-deuteronomy", "wikipedia-josiah"],
+      "positions": [
+        {
+          "label": "Deuteronomy",
+          "text": "It was Deuteronomy or an early form of it, since Josiah's reforms follow its commands closely.",
+          "sources": ["wikipedia-book-of-deuteronomy"]
+        },
+        {
+          "label": "The wider Law",
+          "text": "It was the Law of Moses more broadly, of which Deuteronomy is one part.",
+          "sources": ["wikipedia-josiah"]
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "passages": ["2 Kgs 22", "2 Kgs 23:1-3"],
+    "places": ["jerusalem-temple"],
+    "themes": ["covenant", "law"]
+  },
+  "card": {
+    "summary": "Repairing the temple, Josiah's priest found the Book of the Law. The king heard it, tore his clothes, and read it to all the people.",
+    "quote": 0
+  },
+  "status": "draft"
+}

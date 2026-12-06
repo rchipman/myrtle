@@ -1,0 +1,37 @@
+{
+  "id": "law-prophets-and-writings-quiz",
+  "era": "second-temple",
+  "idea": "law-prophets-and-writings",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What three groups did Jesus name in Luke 24:44?",
+      "choices": [
+        "The Law of Moses, the Prophets and the Psalms",
+        "The Gospels, the Letters and Revelation",
+        "Genesis, Kings and Isaiah"
+      ],
+      "answer": 0,
+      "explanation": "Jesus spoke of what was written about him in the Law of Moses, the Prophets and the Psalms (Luke 24:44).",
+      "ref": "Luke 24:44",
+      "page": 3
+    },
+    {
+      "id": "q2",
+      "prompt": "Who translated Sirach into Greek and wrote of \"the law, and the prophets, and other books\"?",
+      "choices": ["Moses", "The author's grandson", "Josephus"],
+      "answer": 1,
+      "explanation": "Sirach's grandson put the book into Greek in Egypt and wrote its preface.",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "How many books did Josephus say his people held to be from God?",
+      "choices": ["Twenty-two", "Seventy", "Five"],
+      "answer": 0,
+      "explanation": "Josephus wrote that there were only twenty-two books, justly believed to be divine (Against Apion 1.8).",
+      "page": 4
+    }
+  ],
+  "status": "draft"
+}
