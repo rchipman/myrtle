@@ -192,11 +192,7 @@ export default async function Page({ params }: PageProps<"/path/[session]">) {
         label: ideas.length > 1 ? `Check ${i + 1}` : "Check",
         quiz: true,
         title: "Earn the card",
-        kicker: (
-          <span>
-            Checkpoint · idea {i + 1} of {ideas.length} · {k.title}
-          </span>
-        ),
+        crumb: `Idea ${i + 1} of ${ideas.length} · Checkpoint`,
         content: (
           <IdeaCheckpoint
             session={session.id}
@@ -270,13 +266,18 @@ export default async function Page({ params }: PageProps<"/path/[session]">) {
         label: ideas.length > 1 ? `Read ${i + 1}` : "Read",
         title: k.title,
         backdrop: ideaArt(k),
-        kicker: (
-          <>
-            <span>
-              Read · idea {i + 1} of {ideas.length} · {k.bookTitle}
+        crumb: `Idea ${i + 1} of ${ideas.length} · ${k.bookTitle}`,
+        mark: <ReadMark idea={k.id} />,
+        foot: (
+          <Link
+            href={`/read/${k.book}/${k.id}`}
+            className="text-ink-muted underline decoration-rule-strong underline-offset-4 hover:text-ink hover:decoration-ink"
+          >
+            <span className="sm:hidden">Full idea</span>
+            <span className="max-sm:hidden">
+              Open the full idea in {k.bookTitle}
             </span>
-            <ReadMark idea={k.id} />
-          </>
+          </Link>
         ),
         content: (
           <>
@@ -291,14 +292,6 @@ export default async function Page({ params }: PageProps<"/path/[session]">) {
                 withFurther={false}
               />
             </ReadTracker>
-            <p className="mt-(--space-3) type-ui-caption">
-              <Link
-                href={`/read/${k.book}/${k.id}`}
-                className="text-ink underline decoration-rule-strong underline-offset-4 hover:decoration-ink"
-              >
-                Open the full idea in {k.bookTitle}
-              </Link>
-            </p>
           </>
         ),
       },

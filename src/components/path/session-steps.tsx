@@ -1,6 +1,6 @@
 "use client";
 
-import { ArrowLeft, ArrowRight } from "lucide-react";
+import { ArrowLeft, ArrowRight, ChevronRight } from "lucide-react";
 import { useEffect, useRef, useState, type ReactNode } from "react";
 import { FocusCard } from "@/components/myrtle/focus-card";
 import { cn } from "@/lib/cn";
@@ -13,8 +13,13 @@ export type SessionStep = {
   label: string;
   /** The step's heading. */
   title: string;
-  /** Overline above the heading, e.g. "Idea 1 of 2 · Genesis". */
-  kicker?: ReactNode;
+  /** Where the step sits, after the session's name at the top of the card,
+   * like a breadcrumb: "Idea 1 of 2 · Genesis". Defaults to the label. */
+  crumb?: string;
+  /** Beside the crumb: a mark such as "Read". */
+  mark?: ReactNode;
+  /** A quiet link in the middle of the footer, e.g. to the full idea. */
+  foot?: ReactNode;
   content: ReactNode;
   /** A picture to show faint behind the card on a wider screen; a step
    * without one keeps the picture before it. */
@@ -24,7 +29,7 @@ export type SessionStep = {
 };
 
 const PRIMARY =
-  "inline-flex min-h-11 items-center gap-2 rounded-pill border border-ink bg-ink px-5 type-ui-label text-on-ink shadow-raised transition duration-200 hover:bg-ink/85 hover:shadow-lift focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus motion-reduce:transition-none";
+  "inline-flex min-h-11 items-center gap-2 rounded-pill border border-ink bg-ink px-5 whitespace-nowrap type-ui-label text-on-ink shadow-raised transition duration-200 hover:bg-ink/85 hover:shadow-lift focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus motion-reduce:transition-none";
 const QUIET =
   "inline-flex min-h-11 items-center gap-2 rounded-pill px-4 type-ui-label text-ink-muted hover:bg-ink/5 hover:text-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus";
 
@@ -131,7 +136,19 @@ export function SessionSteps({
     <FocusCard
       className="session-focus"
       label={title}
-      caption={index === 0 ? backLabel : title}
+      caption={
+        <span className="flex min-w-0 items-center gap-1.5">
+          {/* On a phone the step alone: the session's name is a step away. */}
+          <span className="min-w-0 shrink-[3] truncate max-sm:hidden">
+            {index === 0 ? backLabel : title}
+          </span>
+          <ChevronRight aria-hidden className="size-3 shrink-0 max-sm:hidden" />
+          <span className="min-w-0 truncate text-ink">
+            {here.crumb ?? here.label}
+          </span>
+          {here.mark}
+        </span>
+      }
       status={`${here.label} · ${index + 1} of ${total}`}
       leave={{
         href: backHref,
@@ -157,7 +174,7 @@ export function SessionSteps({
       onBack={onBack}
       scroller={scroller}
       footer={
-        <>
+        <div className="grid w-full grid-cols-[auto_1fr_auto] items-center gap-2 sm:grid-cols-[1fr_auto_1fr]">
           {index > 0 || backInside ? (
             <button
               type="button"
@@ -167,12 +184,17 @@ export function SessionSteps({
               <ArrowLeft aria-hidden className="size-4" />
               Back
             </button>
-          ) : null}
+          ) : (
+            <span />
+          )}
+          <span className="justify-self-center type-ui-caption">
+            {here.foot}
+          </span>
           {waiting ? null : moreInside ? (
             <button
               type="button"
               onClick={() => turn(1)}
-              className={`${PRIMARY} ml-auto`}
+              className={`${PRIMARY} justify-self-end`}
             >
               <span>
                 {flow!.label}
@@ -190,7 +212,7 @@ export function SessionSteps({
               <button
                 type="button"
                 onClick={() => go(index + 1)}
-                className={`${PRIMARY} ml-auto`}
+                className={`${PRIMARY} justify-self-end`}
               >
                 <span>
                   Continue
@@ -200,7 +222,7 @@ export function SessionSteps({
               </button>
             )
           )}
-        </>
+        </div>
       }
     >
       <div className="mx-auto max-w-2xl px-5 pb-10 sm:px-7 md:px-0">
@@ -237,16 +259,13 @@ export function SessionSteps({
             aria-labelledby={`${s.id}-h`}
             className={cn("step-in", index === 0 && "pt-(--space-4)")}
           >
-            <p className="flex flex-wrap items-center gap-x-2 gap-y-1 type-ui-overline text-ink-muted">
-              {s.kicker ?? s.label}
-            </p>
             <h2
               id={`${s.id}-h`}
               ref={(el) => {
                 headings.current[i] = el;
               }}
               tabIndex={-1}
-              className="mt-(--space-1) type-headline-m text-balance outline-none"
+              className="type-headline-m text-balance outline-none"
             >
               {s.title}
             </h2>
