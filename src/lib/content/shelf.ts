@@ -5,8 +5,10 @@
 import { BOOKS } from "@/lib/bible/books";
 import { bookArt, type ArtSlot } from "@/lib/book-art";
 import { canonGenre, GENRE_LABEL, spineSize, type Genre } from "./read";
-import { GENRES, type Book, type Certainty } from "./schema";
-import { visibleBooks, visibleIdeas } from "./site-content";
+import { GENRES, type Book, type Certainty, type KeyIdea } from "./schema";
+import { formatRef } from "@/lib/bible/reference";
+import { getPortrait } from "@/lib/art";
+import { getContent, visibleBooks, visibleIdeas } from "./site-content";
 
 export type OpenBook = {
   id: string;
@@ -23,6 +25,36 @@ export type OpenBook = {
     art?: ArtSlot;
   }>;
   ideas: Array<{ id: string; title: string }>;
+  /** The people and places the ideas tag, most often first. */
+  people: CastMember[];
+  places: CastMember[];
+  /** The stories told, in book order, under the book's parts. */
+  parts: Array<{
+    id: string;
+    title: string;
+    range: string;
+    stories: Story[];
+  }>;
+};
+
+export type CastMember = {
+  id: string;
+  name: string;
+  summary: string;
+  /** Portrait id when there is art; else a lettered placeholder. */
+  portrait?: string;
+  /** How many of the book's ideas mention them. */
+  count: number;
+  /** Where they first appear: focus reading opens there. */
+  first: { id: string; title: string };
+};
+
+export type Story = {
+  id: string;
+  title: string;
+  /** The passage the idea tells, formatted ("Genesis 12:1–9"). */
+  passage: string;
+  people: Array<{ id: string; name: string; portrait?: string }>;
 };
 
 export type ShelfBook = {
@@ -59,6 +91,7 @@ export function shelfGroups(): ShelfGroup[] {
 }
 
 export function openBook(b: Book): OpenBook {
+  const ideas = visibleIdeas(b.id);
   return {
     id: b.id,
     title: b.title,
@@ -80,6 +113,61 @@ export function openBook(b: Book): OpenBook {
           ]
         : [];
     }),
-    ideas: visibleIdeas(b.id).map((i) => ({ id: i.id, title: i.title })),
+    ideas: ideas.map((i) => ({ id: i.id, title: i.title })),
+    people: cast(ideas, "person"),
+    places: cast(ideas, "place"),
+    parts: b.arcs.flatMap((a) => {
+      const stories = ideas
+        .filter((i) => i.arc === a.id)
+        .map((i) => ({
+          id: i.id,
+          title: i.title,
+          passage: formatRef(i.tags.passages[0] ?? i.whereToRead[0]),
+          people: i.tags.people.flatMap((id) => {
+            const e = entity("person", id);
+            return e
+              ? [{ id, name: e.name, portrait: portraitOf(e.portrait) }]
+              : [];
+          }),
+        }));
+      return stories.length > 0
+        ? [{ id: a.id, title: a.title, range: formatRef(a.range), stories }]
+        : [];
+    }),
   };
+}
+
+function entity(kind: "person" | "place", id: string) {
+  return getContent().entities.find((e) => e.kind === kind && e.id === id);
+}
+
+/** A portrait id only when the art exists. */
+function portraitOf(id: string | undefined) {
+  return getPortrait(id) ? id : undefined;
+}
+
+/** Who (or where) the book's ideas tag, most mentioned first, ties in order of appearance. */
+function cast(ideas: KeyIdea[], kind: "person" | "place"): CastMember[] {
+  const seen = new Map<string, CastMember>();
+  for (const idea of ideas) {
+    const ids = kind === "person" ? idea.tags.people : idea.tags.places;
+    for (const id of ids) {
+      const known = seen.get(id);
+      if (known) {
+        known.count++;
+        continue;
+      }
+      const e = entity(kind, id);
+      if (!e) continue;
+      seen.set(id, {
+        id,
+        name: e.name,
+        summary: e.summary,
+        portrait: portraitOf(e.portrait),
+        count: 1,
+        first: { id: idea.id, title: idea.title },
+      });
+    }
+  }
+  return [...seen.values()].sort((a, b) => b.count - a.count);
 }

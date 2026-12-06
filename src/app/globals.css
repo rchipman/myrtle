@@ -655,6 +655,41 @@
   }
 }
 
+/* The second spread arrives with the page, not with its own opening. */
+.book-spread-next {
+  margin-top: var(--space-5);
+}
+@media (prefers-reduced-motion: no-preference) {
+  .book-spread-next,
+  .book-spread-next .book-page {
+    animation: none !important;
+  }
+}
+/* The stories down a rail: a fine rule with a ring at each stop. */
+.timeline {
+  border-left: 1px solid var(--rule-strong);
+  margin-left: 0.3125rem;
+}
+.timeline-stop {
+  position: relative;
+  padding-left: var(--space-3);
+}
+.timeline-stop::before {
+  content: "";
+  position: absolute;
+  left: -0.3125rem;
+  top: 50%;
+  translate: 0 -50%;
+  width: 0.5625rem;
+  height: 0.5625rem;
+  border-radius: 999px;
+  border: 1px solid var(--ink);
+  background: var(--surface-raised);
+}
+.timeline-stop:hover::before {
+  background: var(--ink);
+}
+
 /* Opened-book pictures: the hero spans the spread; credits close it. */
 .book-hero,
 .book-credits {

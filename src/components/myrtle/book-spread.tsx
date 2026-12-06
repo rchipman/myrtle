@@ -2,7 +2,8 @@ import Link from "next/link";
 import { BookArt } from "./book-art";
 import { CertaintyBadge } from "./certainty-badge";
 import { DraftTag } from "./draft-tag";
-import type { OpenBook } from "@/lib/content/shelf";
+import { Portrait } from "./portrait";
+import type { CastMember, OpenBook } from "@/lib/content/shelf";
 
 /**
  * A book taken down from the Read shelf, open at its first spread: about the
@@ -67,28 +68,12 @@ export function BookSpread({ book }: { book: OpenBook }) {
           {book.ideas.length === 1 ? "idea" : "ideas"}
         </p>
 
-        {book.ideas.length > 0 && (
+        {book.parts.length > 0 && (
           <>
             <h2 className="mt-(--space-5) type-ui-overline text-ink-muted">
-              The ideas
+              The stories, in order
             </h2>
-            <ol className="mt-(--space-2) divide-y divide-rule border-y border-rule">
-              {book.ideas.map((idea, i) => (
-                <li key={idea.id}>
-                  <Link
-                    href={`/read/${book.id}/open/${idea.id}`}
-                    className="group flex items-baseline gap-3 py-2.5 font-reading text-[1.0625rem] leading-snug text-ink hover:bg-surface-sunken/60 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus"
-                  >
-                    <span className="w-5 shrink-0 text-right type-ui-caption text-ink-muted tabular-nums">
-                      {i + 1}
-                    </span>
-                    <span className="underline decoration-transparent underline-offset-4 group-hover:decoration-rule-strong">
-                      {idea.title}
-                    </span>
-                  </Link>
-                </li>
-              ))}
-            </ol>
+            <Timeline book={book} />
           </>
         )}
       </div>
@@ -112,5 +97,122 @@ export function BookSpread({ book }: { book: OpenBook }) {
         </footer>
       )}
     </article>
+  );
+}
+
+const ROW =
+  "rounded-sm hover:bg-surface-sunken/60 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus";
+
+/**
+ * The book's stories down a rail, part by part, each with its passage and the
+ * people in it. Every story opens in focus reading.
+ */
+function Timeline({ book }: { book: OpenBook }) {
+  let n = 0;
+  return (
+    <ol className="mt-(--space-3) space-y-(--space-4)">
+      {book.parts.map((part, p) => (
+        <li key={part.id}>
+          <p className="type-ui-caption text-ink-muted">
+            Part {p + 1} · {part.range}
+          </p>
+          <h3 className="font-reading text-[1.25rem] leading-snug text-ink">
+            {part.title}
+          </h3>
+          <ol className="timeline mt-(--space-2)">
+            {part.stories.map((story) => (
+              <li key={story.id} className="timeline-stop">
+                <Link
+                  href={`/read/${book.id}/open/${story.id}`}
+                  className={`group -mx-2 flex items-center gap-3 px-2 py-1.5 ${ROW}`}
+                >
+                  <span className="min-w-0 flex-1">
+                    <span className="block type-ui-caption text-ink-muted tabular-nums">
+                      {++n} · {story.passage}
+                    </span>
+                    <span className="block font-reading text-[1.0625rem] leading-snug text-ink underline decoration-transparent underline-offset-4 group-hover:decoration-rule-strong">
+                      {story.title}
+                    </span>
+                  </span>
+                  {story.people.length > 0 && (
+                    <span
+                      className="flex shrink-0 -space-x-2"
+                      aria-label={`With ${story.people.map((x) => x.name).join(", ")}`}
+                    >
+                      {story.people.slice(0, 3).map((x) => (
+                        <Portrait
+                          key={x.id}
+                          id={x.portrait ?? ""}
+                          alt={x.name}
+                          size={28}
+                          className="ring-2 ring-surface-raised"
+                        />
+                      ))}
+                    </span>
+                  )}
+                </Link>
+              </li>
+            ))}
+          </ol>
+        </li>
+      ))}
+    </ol>
+  );
+}
+
+/**
+ * The second spread: who the book is about on the left page, where it
+ * happens on the right. Each opens focus reading where they first appear.
+ */
+export function CastSpread({ book }: { book: OpenBook }) {
+  if (book.people.length === 0 && book.places.length === 0) return null;
+  return (
+    <section
+      aria-label={`People and places in ${book.title}`}
+      className="book-spread book-spread-next"
+    >
+      <div className="book-page book-page-left">
+        <h2 className="type-ui-overline text-ink-muted">Key players</h2>
+        <CastList book={book.id} cast={book.people} />
+      </div>
+      <div className="book-page book-page-right">
+        <h2 className="type-ui-overline text-ink-muted">Places</h2>
+        <CastList book={book.id} cast={book.places} />
+      </div>
+    </section>
+  );
+}
+
+function CastList({ book, cast }: { book: string; cast: CastMember[] }) {
+  return (
+    <ul className="mt-(--space-3) space-y-(--space-1)">
+      {cast.map((c) => (
+        <li key={c.id}>
+          <Link
+            href={`/read/${book}/open/${c.first.id}`}
+            className={`group -mx-2 flex items-start gap-(--space-3) p-2 ${ROW}`}
+          >
+            <Portrait
+              id={c.portrait ?? ""}
+              // the name follows; a placeholder takes its initial from it
+              alt={c.portrait ? "" : c.name}
+              size={56}
+            />
+            <span className="min-w-0">
+              <span className="block font-reading text-[1.1875rem] leading-snug text-ink">
+                {c.name}
+              </span>
+              <span className="block type-ui-caption text-ink-muted">
+                {c.count === 1 ? "In 1 story" : `In ${c.count} stories`} · first
+                in {c.first.title}
+              </span>
+              <span className="mt-0.5 line-clamp-2 block font-reading text-[0.9375rem] leading-snug text-ink-muted">
+                {c.summary}
+              </span>
+            </span>
+          </Link>
+        </li>
+      ))}
+    </ul>
   );
 }

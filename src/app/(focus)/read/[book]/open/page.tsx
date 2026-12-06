@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ArrowLeft, ArrowRight } from "lucide-react";
-import { BookSpread } from "@/components/myrtle/book-spread";
+import { BookSpread, CastSpread } from "@/components/myrtle/book-spread";
 import { EscapeTo } from "@/components/shell/escape-to";
 import { FocusBar } from "@/components/shell/focus-bar";
 import { openBook } from "@/lib/content/shelf";
@@ -59,6 +59,7 @@ export default async function Page({ params }: PageProps<"/read/[book]/open">) {
 
       <div className="mx-auto w-full max-w-6xl flex-1 py-(--space-5)">
         <BookSpread book={book} />
+        <CastSpread book={book} />
         <p className="mt-(--space-4) text-center type-ui-caption text-ink-muted">
           <Link
             href={`/read/${book.id}`}
