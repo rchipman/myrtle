@@ -1,0 +1,40 @@
+{
+  "id": "abrams-journey",
+  "title": "Abram's journey",
+  "people": ["abraham", "sarah"],
+  "era": "patriarchs",
+  "summary": "From Ur to Haran with his father, then on to the land God promised: down to Egypt in a famine, and back again.",
+  "stops": [
+    {
+      "place": "ur",
+      "ref": "Gen 11:31",
+      "note": "Terah sets out from Ur of the Chaldeans with Abram, Sarai and Lot."
+    },
+    {
+      "place": "haran",
+      "ref": "Gen 11:31-32",
+      "note": "They settle in Haran, and Terah dies there."
+    },
+    {
+      "place": "canaan",
+      "ref": "Gen 12:4-6",
+      "note": "At seventy-five Abram leaves Haran and comes into Canaan, as far as Shechem."
+    },
+    {
+      "place": "bethel",
+      "ref": "Gen 12:8",
+      "note": "He pitches his tent between Bethel and Ai and builds an altar."
+    },
+    {
+      "place": "egypt",
+      "ref": "Gen 12:10",
+      "note": "A famine drives him down to Egypt."
+    },
+    {
+      "place": "bethel",
+      "ref": "Gen 13:1-4",
+      "note": "He comes back up to the altar between Bethel and Ai."
+    }
+  ],
+  "status": "draft"
+}

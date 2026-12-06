@@ -1,18 +1,19 @@
 "use client";
 /**
  * The Atlas side panel: right of the map on wide screens, a sheet over its
- * lower part on phones. With nothing chosen it lists every place (and the
- * ones no one can locate); with a place chosen it shows that place, where it
- * is read, and a way back to the list.
+ * lower part on phones. With nothing chosen it lists the journeys and every
+ * place (and the ones no one can locate), narrowed to the era; with a journey
+ * chosen, its stops in order; with a place chosen, that place, where it is
+ * read, and a way back.
  */
 import Link from "next/link";
-import { ArrowLeft, ArrowRight } from "lucide-react";
+import { ArrowLeft, ArrowRight, Route } from "lucide-react";
 import { useEffect, useRef } from "react";
 import { Portrait } from "@/components/myrtle/portrait";
 import { OriginalName, SayName } from "@/components/myrtle/say-name";
 import type { LocationConfidence } from "@/lib/content/schema";
 import { cn } from "@/lib/cn";
-import { CONFIDENCE_LABEL, type AtlasPlace } from "./types";
+import { CONFIDENCE_LABEL, type AtlasJourney, type AtlasPlace } from "./types";
 import { ERAS, type EraId } from "@/lib/story";
 
 const RING: Record<LocationConfidence, string> = {
@@ -36,25 +37,33 @@ function Ring({ confidence }: { confidence: LocationConfidence }) {
 
 export function AtlasPanel({
   places,
+  journeys,
   era,
+  journey,
   chosen,
   onChoose,
+  onJourney,
 }: {
   places: AtlasPlace[];
+  journeys: AtlasJourney[];
   era: EraId | null;
+  journey: AtlasJourney | null;
   chosen: AtlasPlace | null;
   onChoose: (id: string | null) => void;
+  onJourney: (id: string | null) => void;
 }) {
   const heading = useRef<HTMLHeadingElement>(null);
   useEffect(() => {
-    if (chosen) heading.current?.focus({ preventScroll: true });
-  }, [chosen]);
+    if (chosen || journey) heading.current?.focus({ preventScroll: true });
+  }, [chosen, journey]);
 
   return (
     <aside
-      aria-label={chosen ? chosen.name : "Places"}
+      aria-label={chosen?.name ?? journey?.title ?? "Places"}
       onKeyDown={(e) => {
-        if (e.key === "Escape" && chosen) onChoose(null);
+        if (e.key !== "Escape") return;
+        if (chosen) onChoose(null);
+        else if (journey) onJourney(null);
       }}
       className="absolute inset-x-0 bottom-0 z-20 max-h-[40%] overflow-y-auto rounded-t-xl border-t border-rule bg-surface-raised/97 p-(--space-4) shadow-raised backdrop-blur-sm md:inset-x-auto md:top-3 md:right-3 md:bottom-3 md:max-h-none md:w-[23rem] md:rounded-lg md:border"
     >
@@ -62,10 +71,24 @@ export function AtlasPanel({
         <Chosen
           place={chosen}
           heading={heading}
+          back={journey?.title ?? "All places"}
           onBack={() => onChoose(null)}
         />
+      ) : journey ? (
+        <Journey
+          journey={journey}
+          heading={heading}
+          onBack={() => onJourney(null)}
+          onChoose={onChoose}
+        />
       ) : (
-        <List places={places} era={era} onChoose={onChoose} />
+        <List
+          places={places}
+          journeys={journeys}
+          era={era}
+          onChoose={onChoose}
+          onJourney={onJourney}
+        />
       )}
     </aside>
   );
@@ -73,13 +96,18 @@ export function AtlasPanel({
 
 function List({
   places,
+  journeys,
   era,
   onChoose,
+  onJourney,
 }: {
   places: AtlasPlace[];
+  journeys: AtlasJourney[];
   era: EraId | null;
   onChoose: (id: string) => void;
+  onJourney: (id: string) => void;
 }) {
+  const trips = journeys.filter((j) => !era || j.era === era);
   const here = era
     ? places.filter((p) => p.appears.some((a) => a.era === era))
     : places;
@@ -111,7 +139,41 @@ function List({
           </li>
         ))}
       </ul>
-      <ul className="mt-(--space-3) divide-y divide-rule/60">
+      {trips.length > 0 && (
+        <>
+          <h3 className="mt-(--space-3) type-ui-overline text-ink-muted">
+            Journeys
+          </h3>
+          <ul className="mt-1 divide-y divide-rule/60">
+            {trips.map((j) => (
+              <li key={j.id}>
+                <button
+                  type="button"
+                  onClick={() => onJourney(j.id)}
+                  className="flex w-full items-center gap-(--space-2) py-1.5 text-left hover:bg-surface-sunken/60 focus-visible:outline-2 focus-visible:outline-focus"
+                >
+                  <Route aria-hidden className="size-3.5 shrink-0 text-ink" />
+                  <span className="font-reading text-[1.0625rem] text-ink">
+                    {j.title}
+                  </span>
+                  <span className="ml-auto type-ui-caption text-ink-muted">
+                    {j.stops.length} stops
+                  </span>
+                </button>
+              </li>
+            ))}
+          </ul>
+          <h3 className="mt-(--space-3) type-ui-overline text-ink-muted">
+            Places
+          </h3>
+        </>
+      )}
+      <ul
+        className={cn(
+          "divide-y divide-rule/60",
+          trips.length ? "mt-1" : "mt-(--space-3)",
+        )}
+      >
         {mapped.map((p) => (
           <li key={p.id}>
             <button
@@ -163,14 +225,16 @@ function List({
   );
 }
 
-function Chosen({
-  place: p,
+function Journey({
+  journey: j,
   heading,
   onBack,
+  onChoose,
 }: {
-  place: AtlasPlace;
+  journey: AtlasJourney;
   heading: React.RefObject<HTMLHeadingElement | null>;
   onBack: () => void;
+  onChoose: (id: string) => void;
 }) {
   return (
     <>
@@ -181,6 +245,82 @@ function Chosen({
       >
         <ArrowLeft aria-hidden className="size-3.5" />
         All places
+      </button>
+      <p className="mt-(--space-2) flex items-center gap-1.5 type-ui-overline text-ink-muted">
+        <Route aria-hidden className="size-3.5" />
+        Journey · {j.people.join(" and ")}
+      </p>
+      <h2
+        ref={heading}
+        tabIndex={-1}
+        className="font-reading text-2xl leading-tight text-ink focus:outline-none"
+      >
+        {j.title}
+      </h2>
+      <p className="mt-(--space-2) font-reading text-[1.0625rem] leading-relaxed text-ink">
+        {j.summary}
+      </p>
+      <ol className="relative mt-(--space-3) space-y-(--space-3)">
+        {/* the thread joining the stops */}
+        <span
+          aria-hidden
+          className="absolute top-2 bottom-2 left-[0.5625rem] w-px border-l border-dashed border-ink/50"
+        />
+        {j.stops.map((st, i) => (
+          <li key={i} className="relative flex gap-(--space-2)">
+            <span
+              aria-hidden
+              className="z-10 mt-0.5 inline-flex size-[1.125rem] shrink-0 items-center justify-center rounded-full bg-ink font-ui text-[0.625rem] text-page tabular-nums"
+            >
+              {i + 1}
+            </span>
+            <div className="min-w-0">
+              <button
+                type="button"
+                onClick={() => onChoose(st.place)}
+                className="font-reading text-[1.0625rem] leading-snug text-ink underline decoration-rule-strong underline-offset-4 hover:decoration-ink"
+              >
+                <span className="sr-only">Stop {i + 1}: </span>
+                {st.name}
+              </button>
+              <span className="type-ui-caption text-ink-muted">
+                {" "}
+                · {st.refLabel}
+              </span>
+              <p className="type-ui-body text-ink-muted">{st.note}</p>
+            </div>
+          </li>
+        ))}
+      </ol>
+      <p className="mt-(--space-4) type-ui-caption text-ink-muted">
+        Scripture names the stops; the roads between them are not recorded, so
+        the line on the map only joins them in order.
+      </p>
+    </>
+  );
+}
+
+function Chosen({
+  place: p,
+  heading,
+  back,
+  onBack,
+}: {
+  place: AtlasPlace;
+  heading: React.RefObject<HTMLHeadingElement | null>;
+  /** Where the back button goes: the list, or the journey. */
+  back: string;
+  onBack: () => void;
+}) {
+  return (
+    <>
+      <button
+        type="button"
+        onClick={onBack}
+        className="-ml-1 inline-flex items-center gap-1 rounded-sm px-1 type-ui-caption text-ink-muted hover:text-ink"
+      >
+        <ArrowLeft aria-hidden className="size-3.5" />
+        {back}
       </button>
       <div className="mt-(--space-2) flex items-center gap-3">
         <Portrait

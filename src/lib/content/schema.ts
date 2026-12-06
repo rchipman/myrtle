@@ -518,6 +518,31 @@ export const Path = z.object({
 });
 export type Path = z.infer<typeof Path>;
 
+/**
+ * A journey on the Atlas: one person's (or family's) travels, as places in
+ * the order Scripture gives them. Only the stops are claimed; the roads taken
+ * between them are not recorded, so the map draws a plain line joining them.
+ */
+export const JourneyStop = z.object({
+  place: Id,
+  /** Where Scripture puts them there. */
+  ref: Ref,
+  /** What happens there, one short sentence. */
+  note: z.string().min(10).max(160),
+});
+export const Journey = z.object({
+  id: Id,
+  title: z.string().min(3).max(60),
+  /** Who travels: person ids. */
+  people: z.array(Id).min(1),
+  /** Story-ribbon era (src/lib/story.ts). */
+  era: z.string(),
+  summary: z.string().min(10).max(240),
+  stops: z.array(JourneyStop).min(2),
+  status: Status,
+});
+export type Journey = z.infer<typeof Journey>;
+
 // ---------- The Journey (progress layer) ----------
 
 /**

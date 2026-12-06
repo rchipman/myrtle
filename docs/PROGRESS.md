@@ -90,7 +90,7 @@ Nothing is pushed since the last push. The repo is at github.com/rchipman/myrtle
 ## Deferred
 
 - **Accounts and cloud sync:** recommended Supabase, optional sign-in, local-first. Rob deferred it (2026-12-05).
-- **"See it" map moments** in Path sessions: they wait for the M3 Atlas.
+- **"See it" map moments** in Path sessions: done in M3 (a small map of the place, linking into the Atlas).
 - **Era-end reviews on the Path:** not wired. Reviews come from journey milestones (station, every 10 cards, a book's cards).
 - **Familiarity:** it only opens "Go deeper" for newcomers so far.
 - **Ruth and Romans:** their ideas aren't on the Whole Story path yet (validator warnings). That waits for M4's path build-out.
@@ -103,6 +103,6 @@ Nothing is pushed since the last push. The repo is at github.com/rchipman/myrtle
 
 3b. **Pronunciation and original names:** done (respelling, a speaker button using the browser's voice, Hebrew/Greek with transliteration and meaning) for all 38 people and 23 places. Drafted by Claude: needs Rob's content review. Real recorded audio would need spend approval.
 
-**Where I stopped (2026-12-06):** Atlas timeline and See it committed and pushed (Path sessions show a small map of their place; the story ribbon links into the Atlas). Next on the Atlas: journeys (routes, e.g. Abraham from Ur to Canaan, Ruth from Moab to Bethlehem). Ask Rob before any paid map service.
+**Where I stopped (2026-12-06):** Atlas journeys committed and pushed: the Atlas (item 4) is functionally complete (map, timeline, See it, journeys). Awaiting Rob's content review of the four drafted journeys (content/journeys/), along with places, eras and pronunciations. Next in M3: dates and vocabulary in the mention cards (item 3 remainder).
 
-4. **The Atlas** (done: map, pins, panel, era timeline, See it; journeys still to come): map and time, place pins, routes, and the "See it" moments the Path sessions already point at. A paid map service or key needs Rob first.
+4. **The Atlas** (done: map, pins, panel, era timeline, See it, journeys; content awaiting review): map and time, place pins, routes, and the "See it" moments the Path sessions already point at. A paid map service or key needs Rob first.

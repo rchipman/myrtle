@@ -7,16 +7,18 @@
  * flies there and opens its panel (right on wide screens, a sheet below on
  * phones); `?focus=jerusalem` opens straight to it. The timeline along the
  * bottom (the top on phones) picks a part of the story: its places stay
- * bright, the rest fade, and the map frames them; `?era=patriarchs`.
+ * bright, the rest fade, and the map frames them; `?era=patriarchs`. A
+ * journey (from the panel, or `?journey=abrams-journey`) draws a dashed line
+ * through its stops in order and numbers them.
  */
 import "maplibre-gl/dist/maplibre-gl.css";
-import type { Map as MlMap, Marker } from "maplibre-gl";
+import type { GeoJSONSource, Map as MlMap, Marker } from "maplibre-gl";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { createPortal } from "react-dom";
 import { AtlasPanel } from "./atlas-panel";
-import { CREDIT, mapStyle, watchTheme } from "./map-style";
+import { CREDIT, NO_ROUTE, mapStyle, routeOf, watchTheme } from "./map-style";
 import { AtlasTimeline } from "./atlas-timeline";
-import type { AtlasPlace } from "./types";
+import type { AtlasJourney, AtlasPlace } from "./types";
 import { CONFIDENCE_LABEL } from "./types";
 import { cn } from "@/lib/cn";
 import { ERAS, type EraId } from "@/lib/story";
@@ -37,7 +39,13 @@ function metres(a: Pinned["at"], b: Pinned["at"]) {
 const reduceMotion = () =>
   matchMedia("(prefers-reduced-motion: reduce)").matches;
 
-export function AtlasMap({ places }: { places: AtlasPlace[] }) {
+export function AtlasMap({
+  places,
+  journeys,
+}: {
+  places: AtlasPlace[];
+  journeys: AtlasJourney[];
+}) {
   const pinned = useMemo(
     () => places.filter((p): p is Pinned => Boolean(p.at)),
     [places],
@@ -49,6 +57,18 @@ export function AtlasMap({ places }: { places: AtlasPlace[] }) {
   const [focus, setFocus] = useState<string | null>(null);
   const [failed, setFailed] = useState(false);
   const [era, setEra] = useState<EraId | null>(null);
+  const [journey, setJourney] = useState<string | null>(null);
+  const [ready, setReady] = useState(false);
+  const trip = journeys.find((j) => j.id === journey) ?? null;
+  // each place on the journey, with its stop numbers (Bethel is 4 and 6)
+  const stepsOf = useMemo(() => {
+    const m = new Map<string, number[]>();
+    trip?.stops.forEach((st, i) =>
+      m.set(st.place, [...(m.get(st.place) ?? []), i + 1]),
+    );
+    return m;
+  }, [trip]);
+  const route = useRef(NO_ROUTE);
 
   // The eras each place appears in, and how many mapped places each era has.
   const erasOf = useMemo(
@@ -66,6 +86,11 @@ export function AtlasMap({ places }: { places: AtlasPlace[] }) {
     (id: string, e: EraId | null = era) =>
       !e || Boolean(erasOf.get(id)?.has(e)),
     [era, erasOf],
+  );
+  /** Bright on the map: the journey's places, else the era's. */
+  const lit = useCallback(
+    (id: string) => (trip ? stepsOf.has(id) : inEra(id)),
+    [trip, stepsOf, inEra],
   );
 
   // Zoom for a place: close enough that its nearest neighbour sits apart.
@@ -155,9 +180,11 @@ export function AtlasMap({ places }: { places: AtlasPlace[] }) {
   const chooseEra = useCallback(
     (e: EraId | null) => {
       setEra(e);
+      setJourney(null);
       const url = new URL(location.href);
       if (e) url.searchParams.set("era", e);
       else url.searchParams.delete("era");
+      url.searchParams.delete("journey");
       if (focus && !inEra(focus, e)) {
         setFocus(null);
         url.searchParams.delete("focus");
@@ -168,19 +195,48 @@ export function AtlasMap({ places }: { places: AtlasPlace[] }) {
     [focus, inEra, frame, pinned],
   );
 
+  const chooseJourney = useCallback(
+    (id: string | null) => {
+      const j = journeys.find((q) => q.id === id);
+      setJourney(j?.id ?? null);
+      setFocus(null);
+      const url = new URL(location.href);
+      url.searchParams.delete("focus");
+      if (j) {
+        setEra(j.era);
+        url.searchParams.set("era", j.era);
+        url.searchParams.set("journey", j.id);
+      } else url.searchParams.delete("journey");
+      history.replaceState(history.state, "", url);
+      const stops = new Set(j?.stops.map((st) => st.place));
+      frame(pinned.filter((p) => (j ? stops.has(p.id) : inEra(p.id))));
+    },
+    [journeys, pinned, frame, inEra],
+  );
+
+  // Draw the journey's line (or none) once the map is ready.
+  useEffect(() => {
+    route.current = trip ? routeOf(trip.stops) : NO_ROUTE;
+    if (!ready) return;
+    (map.current?.getSource("route") as GeoJSONSource | undefined)?.setData(
+      route.current,
+    );
+  }, [trip, ready]);
+
   // Labels: show as many as fit, busiest places first, the chosen one always.
   const placeLabels = useCallback(() => {
     const m = map.current;
     if (!m) return;
     const order = pinned
-      .filter((p) => inEra(p.id) || p.id === focus)
+      .filter((p) => lit(p.id) || p.id === focus)
       .sort(
         (a, b) =>
           Number(b.id === focus) - Number(a.id === focus) ||
           b.appears.length - a.appears.length,
       );
-    // every dot is taken first, so no label covers another place's pin
-    const taken = pinned.map((p) => {
+    // every bright dot is taken first, so no label covers another place's
+    // pin (a faded one may sit under a label)
+    const taken = order.map((p) => {
       const { x, y } = m.project([p.at.lon, p.at.lat]);
       return { id: p.id, x1: x - 9, y1: y - 9, x2: x + 9, y2: y + 9 };
     });
@@ -204,7 +260,7 @@ export function AtlasMap({ places }: { places: AtlasPlace[] }) {
       next.add(p.id);
     }
     setShown(next);
-  }, [pinned, focus, inEra]);
+  }, [pinned, focus, lit]);
   const labelsRef = useRef(placeLabels);
   useEffect(() => {
     labelsRef.current = placeLabels;
@@ -275,6 +331,7 @@ export function AtlasMap({ places }: { places: AtlasPlace[] }) {
       setHosts(made);
       m.on("move", () => labelsRef.current());
       m.on("load", () => {
+        setReady(true);
         labelsRef.current();
         // the credit starts folded: the (i) opens it
         box.current
@@ -288,6 +345,18 @@ export function AtlasMap({ places }: { places: AtlasPlace[] }) {
         setEra(known.id);
         frame(
           pinned.filter((p) => erasOf.get(p.id)?.has(known.id)),
+          true,
+        );
+      }
+      const startTrip = journeys.find(
+        (j) => j.id === new URLSearchParams(location.search).get("journey"),
+      );
+      if (startTrip) {
+        setJourney(startTrip.id);
+        setEra(startTrip.era);
+        const stops = new Set(startTrip.stops.map((st) => st.place));
+        frame(
+          pinned.filter((p) => stops.has(p.id)),
           true,
         );
       }
@@ -305,7 +374,7 @@ export function AtlasMap({ places }: { places: AtlasPlace[] }) {
       }
 
       // The theme can change while the map is open.
-      observer = watchTheme(m);
+      observer = watchTheme(m, () => route.current);
     })().catch(() => setFailed(true));
     return () => {
       alive = false;
@@ -342,7 +411,8 @@ export function AtlasMap({ places }: { places: AtlasPlace[] }) {
             place={place}
             label={shown.has(place.id)}
             chosen={place.id === focus}
-            faded={!inEra(place.id) && place.id !== focus}
+            faded={!lit(place.id) && place.id !== focus}
+            steps={stepsOf.get(place.id)}
             onChoose={() => choose(place.id)}
           />,
           el,
@@ -355,7 +425,15 @@ export function AtlasMap({ places }: { places: AtlasPlace[] }) {
         onEra={chooseEra}
         className="absolute inset-x-2 top-2 z-20 md:inset-x-auto md:top-auto md:right-[calc(23rem+1.5rem)] md:bottom-3 md:left-3"
       />
-      <AtlasPanel places={places} era={era} chosen={chosen} onChoose={choose} />
+      <AtlasPanel
+        places={places}
+        journeys={journeys}
+        era={era}
+        journey={trip}
+        chosen={chosen}
+        onChoose={choose}
+        onJourney={chooseJourney}
+      />
     </div>
   );
 }
@@ -365,12 +443,15 @@ function Pin({
   label,
   chosen,
   faded,
+  steps,
   onChoose,
 }: {
   place: Pinned;
   label: boolean;
   chosen: boolean;
   faded: boolean;
+  /** Its stop numbers on the journey shown. */
+  steps?: number[];
   onChoose: () => void;
 }) {
   return (
@@ -398,6 +479,15 @@ function Pin({
           label || chosen ? "opacity-100" : "sr-only",
         )}
       >
+        {steps?.map((n) => (
+          <span
+            key={n}
+            className="mr-1 inline-block min-w-4 rounded-full bg-ink px-1 text-center text-[0.625rem] leading-4 text-page tabular-nums"
+          >
+            <span className="sr-only">stop </span>
+            {n}
+          </span>
+        ))}
         {place.name}
         <span className="sr-only">
           , {CONFIDENCE_LABEL[place.at.confidence].toLowerCase()}

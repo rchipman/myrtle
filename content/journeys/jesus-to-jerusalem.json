@@ -1,0 +1,50 @@
+{
+  "id": "jesus-to-jerusalem",
+  "title": "Jesus's road to Jerusalem",
+  "people": ["jesus"],
+  "era": "jesus",
+  "summary": "In Mark, from Nazareth and the Jordan through Galilee and the north, then one road up to Jerusalem and the cross.",
+  "stops": [
+    {
+      "place": "nazareth",
+      "ref": "Mark 1:9",
+      "note": "Jesus comes from Nazareth in Galilee."
+    },
+    {
+      "place": "jordan-river",
+      "ref": "Mark 1:9-11",
+      "note": "John baptizes him in the Jordan."
+    },
+    {
+      "place": "capernaum",
+      "ref": "Mark 1:21",
+      "note": "He teaches in the synagogue at Capernaum."
+    },
+    {
+      "place": "caesarea-philippi",
+      "ref": "Mark 8:27-29",
+      "note": "On the way to its villages, Peter says that Jesus is the Messiah."
+    },
+    {
+      "place": "bethany",
+      "ref": "Mark 11:1",
+      "note": "Near Jerusalem, at Bethphage and Bethany, he sends two disciples for a colt."
+    },
+    {
+      "place": "jerusalem",
+      "ref": "Mark 11:11",
+      "note": "He enters Jerusalem and goes into the temple."
+    },
+    {
+      "place": "gethsemane",
+      "ref": "Mark 14:32",
+      "note": "He prays in Gethsemane on the night he is arrested."
+    },
+    {
+      "place": "golgotha",
+      "ref": "Mark 15:22",
+      "note": "He is crucified at Golgotha, the Place of the Skull."
+    }
+  ],
+  "status": "draft"
+}

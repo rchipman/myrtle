@@ -66,6 +66,7 @@ export function validate(
   content.quizzes.forEach((q) => unique("quiz", q.id, q.file));
   content.reference.forEach((t) => unique("reference", t.id, t.file));
   content.paths.forEach((p) => unique("path", p.id, p.file));
+  content.journeys.forEach((j) => unique("journey", j.id, j.file));
   content.stations.forEach((s) => unique("station", s.id, s.file));
   content.awards.forEach((a) => unique("award", a.id, a.file));
 
@@ -469,6 +470,39 @@ export function validate(
       prose(p.file, `${at}.recap`, [s.recap]);
     });
   }
+  // ---- journeys (Atlas routes): a published journey may only use published
+  // places and people, and every stop needs a place on the map.
+  for (const j of content.journeys) {
+    const live = j.status === "approved";
+    if (!eraIds.has(j.era)) err(j.file, "era", `unknown era "${j.era}"`);
+    j.people.forEach((id, i) => {
+      const e = entitiesById.get(`person:${id}`);
+      if (!e) err(j.file, `people.${i}`, `unknown person "${id}"`);
+      else if (live && e.status === "draft")
+        err(
+          j.file,
+          `people.${i}`,
+          `published journey uses draft person "${id}"`,
+        );
+    });
+    j.stops.forEach((st, i) => {
+      const e = entitiesById.get(`place:${st.place}`);
+      if (!e) err(j.file, `stops.${i}.place`, `unknown place "${st.place}"`);
+      else {
+        if (e.kind === "place" && !e.location)
+          err(j.file, `stops.${i}.place`, `"${st.place}" has no location`);
+        if (live && e.status === "draft")
+          err(
+            j.file,
+            `stops.${i}.place`,
+            `published journey uses draft place "${st.place}"`,
+          );
+      }
+      ref(j.file, `stops.${i}.ref`, st.ref);
+    });
+    prose(j.file, "summary", [j.summary, ...j.stops.map((s) => s.note)]);
+  }
+
   // Coverage: once there is a path, name the ideas no session reaches yet.
   if (content.paths.length > 0)
     for (const b of content.books) {
@@ -534,7 +568,7 @@ function main() {
     console.log(
       `${i.level === "error" ? "✗" : "!"} ${i.file}${i.path ? ` [${i.path}]` : ""}: ${i.message}`,
     );
-  const counts = `${content.sources.length} sources, ${content.entities.length} entities, ${content.books.length} books, ${content.ideas.length} key ideas, ${content.quizzes.length} quizzes, ${content.reference.length} Then & Now entries, ${content.paths.length} paths, ${content.stations.length} journey stations, ${content.awards.length} awards`;
+  const counts = `${content.sources.length} sources, ${content.entities.length} entities, ${content.books.length} books, ${content.ideas.length} key ideas, ${content.quizzes.length} quizzes, ${content.reference.length} Then & Now entries, ${content.paths.length} paths, ${content.journeys.length} journeys, ${content.stations.length} journey stations, ${content.awards.length} awards`;
   const drafts = [
     ...content.entities,
     ...content.books,
@@ -543,6 +577,7 @@ function main() {
     ...content.facts,
     ...content.reference,
     ...content.paths,
+    ...content.journeys,
     ...content.stations,
     ...content.awards,
   ].filter((x) => x.status === "draft").length;

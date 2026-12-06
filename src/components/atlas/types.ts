@@ -15,3 +15,23 @@ export const CONFIDENCE_LABEL: Record<LocationConfidence, string> = {
   uncertain: "Location uncertain",
   unknown: "Location unknown",
 };
+
+/** A journey: places in the order Scripture gives them (content/journeys). */
+export type AtlasJourney = {
+  id: string;
+  title: string;
+  summary: string;
+  era: EraId;
+  /** Who travels, by name. */
+  people: string[];
+  stops: {
+    place: string;
+    name: string;
+    lat: number;
+    lon: number;
+    ref: string;
+    /** The reference written out (Genesis 11:31). */
+    refLabel: string;
+    note: string;
+  }[];
+};

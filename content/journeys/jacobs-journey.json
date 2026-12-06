@@ -1,0 +1,35 @@
+{
+  "id": "jacobs-journey",
+  "title": "Jacob's journey",
+  "people": ["jacob"],
+  "era": "patriarchs",
+  "summary": "Jacob runs from his brother to his uncle's house in Haran, comes home with a family, and ends his life in Egypt.",
+  "stops": [
+    {
+      "place": "bethel",
+      "ref": "Gen 28:10-19",
+      "note": "Running from Esau, Jacob dreams of a stairway to heaven and names the place Bethel."
+    },
+    {
+      "place": "haran",
+      "ref": "Gen 29:1-30",
+      "note": "He works for his uncle Laban and marries Leah and Rachel."
+    },
+    {
+      "place": "bethel",
+      "ref": "Gen 35:1-7",
+      "note": "Years later he comes back to Bethel and builds an altar."
+    },
+    {
+      "place": "bethlehem",
+      "ref": "Gen 35:16-20",
+      "note": "On the road to Ephrath, that is Bethlehem, Rachel dies giving birth to Benjamin."
+    },
+    {
+      "place": "egypt",
+      "ref": "Gen 46:5-7",
+      "note": "In old age he takes his whole family down to Egypt."
+    }
+  ],
+  "status": "draft"
+}

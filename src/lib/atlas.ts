@@ -13,7 +13,8 @@ import {
   visibleBooks,
   visibleIdeas,
 } from "@/lib/content/site-content";
-import type { AtlasPlace } from "@/components/atlas/types";
+import type { AtlasJourney, AtlasPlace } from "@/components/atlas/types";
+import { formatRef, isValidRef } from "@/lib/bible/reference";
 import type { EraId } from "@/lib/story";
 
 export function atlasPlaces(): AtlasPlace[] {
@@ -48,4 +49,43 @@ export function atlasPlaces(): AtlasPlace[] {
         })),
     }))
     .sort((a, b) => a.name.localeCompare(b.name, "en"));
+}
+
+/**
+ * The journeys whose stops are all visible places with a location (a journey
+ * with a hole in it is left out rather than drawn wrong).
+ */
+export function atlasJourneys(): AtlasJourney[] {
+  const content = getContent();
+  const entity = (kind: string, id: string) =>
+    content.entities.find(
+      (e) => e.kind === kind && e.id === id && isVisible(e),
+    );
+  return content.journeys.filter(isVisible).flatMap((j) => {
+    const stops = j.stops.map((st) => {
+      const p = entity("place", st.place) as Place | undefined;
+      return p?.location
+        ? {
+            place: p.id,
+            name: p.name,
+            lat: p.location.lat,
+            lon: p.location.lon,
+            ref: st.ref,
+            refLabel: isValidRef(st.ref) ? formatRef(st.ref) : st.ref,
+            note: st.note,
+          }
+        : null;
+    });
+    if (stops.some((s) => !s)) return [];
+    return [
+      {
+        id: j.id,
+        title: j.title,
+        summary: j.summary,
+        era: j.era as EraId,
+        people: j.people.map((id) => entity("person", id)?.name ?? id),
+        stops: stops as AtlasJourney["stops"],
+      },
+    ];
+  });
 }

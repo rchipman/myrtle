@@ -23,16 +23,32 @@ function themeColors() {
     water: read("--surface-sunken"),
     line: read("--rule"),
     strong: read("--rule-strong"),
+    ink: read("--ink"),
   };
   probe.remove();
   return c;
 }
 
-export function mapStyle(): StyleSpecification {
+/** No journey drawn. */
+export const NO_ROUTE: GeoJSON.FeatureCollection = {
+  type: "FeatureCollection",
+  features: [],
+};
+
+/**
+ * The style, with an optional journey route drawn over the land (the pins are
+ * HTML and sit above it).
+ */
+export function mapStyle(
+  route: GeoJSON.FeatureCollection = NO_ROUTE,
+): StyleSpecification {
   const c = themeColors();
   return {
     version: 8,
-    sources: { omt: { type: "vector", url: TILES } },
+    sources: {
+      omt: { type: "vector", url: TILES },
+      route: { type: "geojson", data: route },
+    },
     layers: [
       { id: "land", type: "background", paint: { "background-color": c.land } },
       {
@@ -77,16 +93,69 @@ export function mapStyle(): StyleSpecification {
           "line-dasharray": [3, 2],
         },
       },
+      {
+        // dashed: the stops are in Scripture, the roads between them are not
+        id: "route",
+        type: "line",
+        source: "route",
+        layout: { "line-cap": "round", "line-join": "round" },
+        paint: {
+          "line-color": c.ink,
+          "line-width": 2,
+          "line-opacity": 0.75,
+          "line-dasharray": [2, 2],
+        },
+      },
     ],
   };
 }
 
 /** Restyles a map when the reader switches theme; returns the observer. */
-export function watchTheme(m: MlMap) {
-  const o = new MutationObserver(() => m.setStyle(mapStyle()));
+export function watchTheme(
+  m: MlMap,
+  route: () => GeoJSON.FeatureCollection = () => NO_ROUTE,
+) {
+  const o = new MutationObserver(() => m.setStyle(mapStyle(route())));
   o.observe(document.documentElement, {
     attributes: true,
     attributeFilter: ["data-theme", "data-contrast"],
   });
   return o;
+}
+
+/**
+ * A journey as a line through its stops. Each leg bows gently to the right of
+ * the way of travel, so a road out and the road back (Bethel to Egypt and back)
+ * stay apart, and the line reads as a sketch rather than a surveyed road.
+ */
+export function routeOf(
+  stops: { lat: number; lon: number }[],
+): GeoJSON.FeatureCollection {
+  const coords: [number, number][] = [];
+  stops.slice(1).forEach((b, i) => {
+    const a = stops[i];
+    const dx = b.lon - a.lon,
+      dy = b.lat - a.lat;
+    // control point: the midpoint, pushed sideways by a sixth of the leg
+    const cx = (a.lon + b.lon) / 2 + dy / 6,
+      cy = (a.lat + b.lat) / 2 - dx / 6;
+    for (let k = i === 0 ? 0 : 1; k <= 24; k++) {
+      const t = k / 24,
+        u = 1 - t;
+      coords.push([
+        u * u * a.lon + 2 * u * t * cx + t * t * b.lon,
+        u * u * a.lat + 2 * u * t * cy + t * t * b.lat,
+      ]);
+    }
+  });
+  return {
+    type: "FeatureCollection",
+    features: [
+      {
+        type: "Feature",
+        properties: {},
+        geometry: { type: "LineString", coordinates: coords },
+      },
+    ],
+  };
 }

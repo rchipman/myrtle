@@ -14,6 +14,7 @@
  *   content/did-you-know/<id>.json       DidYouKnow
  *   content/reference/<id>.json          ThenNow
  *   content/paths/<id>.json              Path
+ *   content/journeys/<id>.json           Journey (Atlas routes)
  *   content/journey/stations.json        Station[]
  *   content/journey/awards.json          Award[]
  *
@@ -33,6 +34,7 @@ import {
   Entity,
   KeyIdea,
   Path,
+  Journey,
   PortraitAsset,
   Quiz,
   SceneManifest,
@@ -66,6 +68,7 @@ export type Content = {
   facts: Located<DidYouKnow>[];
   reference: Located<ThenNow>[];
   paths: Located<Path>[];
+  journeys: Located<Journey>[];
   /** Journey stations, in file order (the validator checks `order`). */
   stations: Located<Station>[];
   awards: Located<Award>[];
@@ -97,6 +100,7 @@ export function loadContent(root = join(process.cwd(), "content")): {
     facts: [],
     reference: [],
     paths: [],
+    journeys: [],
     stations: [],
     awards: [],
   };
@@ -225,6 +229,13 @@ export function loadContent(root = join(process.cwd(), "content")): {
     if (!p) continue;
     idMatchesFile(file, p.id);
     content.paths.push({ ...p, file: rel(file) });
+  }
+
+  for (const file of jsonFiles(join(root, "journeys"))) {
+    const j = read(file, Journey);
+    if (!j) continue;
+    idMatchesFile(file, j.id);
+    content.journeys.push({ ...j, file: rel(file) });
   }
 
   const stationsFile = join(root, "journey/stations.json");
