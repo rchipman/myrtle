@@ -30,6 +30,31 @@ export function DateChip({
 }) {
   const anchor = `--${popId}`;
   const { era, near, far } = yearsAgo(text, now);
+  const card = (h?: string) => (
+    <>
+      <span className="flex items-center gap-1.5 text-[0.6875rem] tracking-[0.12em] text-ink-muted uppercase">
+        <CalendarDays aria-hidden className="size-3.5" strokeWidth={1.75} />
+        Date
+        <SheetClose popId={popId} />
+      </span>
+      <span
+        id={h}
+        className="mt-1 block font-reading text-base leading-tight font-medium"
+      >
+        {text}
+      </span>
+      <span className="mt-2 block font-reading text-lg leading-snug text-ink">
+        About {near === far ? count(near) : `${count(near)} to ${count(far)}`}{" "}
+        years ago
+      </span>
+      <span className="mt-2 block leading-snug text-ink-muted">
+        {era === "AD"
+          ? "AD, “in the year of the Lord,” counts years from the traditional year of Jesus' birth."
+          : "BC, “before Christ,” counts back from the traditional year of Jesus' birth, so larger numbers are longer ago."}{" "}
+        There is no year 0.
+      </span>
+    </>
+  );
   return (
     <>
       <button
@@ -48,34 +73,21 @@ export function DateChip({
         <span className="sr-only"> (date)</span>
       </button>
       <span
+        aria-hidden
+        inert
+        className="then-now-pop rounded-lg border border-rule bg-surface-raised p-3 font-ui text-sm text-ink shadow-raised"
+        style={{ positionAnchor: anchor } as CSSProperties}
+      >
+        {card()}
+      </span>
+      <span
         id={popId}
         popover="auto"
         role="dialog"
         aria-labelledby={`${popId}-h`}
-        className="then-now-pop rounded-lg border border-rule bg-surface-raised p-3 font-ui text-sm text-ink shadow-raised"
-        style={{ positionAnchor: anchor } as CSSProperties}
+        className="context-sheet border-rule bg-surface-raised font-ui text-ink"
       >
-        <span className="flex items-center gap-1.5 text-[0.6875rem] tracking-[0.12em] text-ink-muted uppercase">
-          <CalendarDays aria-hidden className="size-3.5" strokeWidth={1.75} />
-          Date
-          <SheetClose popId={popId} />
-        </span>
-        <span
-          id={`${popId}-h`}
-          className="mt-1 block font-reading text-base leading-tight font-medium"
-        >
-          {text}
-        </span>
-        <span className="mt-2 block font-reading text-lg leading-snug text-ink">
-          About {near === far ? count(near) : `${count(near)} to ${count(far)}`}{" "}
-          years ago
-        </span>
-        <span className="mt-2 block leading-snug text-ink-muted">
-          {era === "AD"
-            ? "AD, “in the year of the Lord,” counts years from the traditional year of Jesus' birth."
-            : "BC, “before Christ,” counts back from the traditional year of Jesus' birth, so larger numbers are longer ago."}{" "}
-          There is no year 0.
-        </span>
+        {card(`${popId}-h`)}
       </span>
     </>
   );

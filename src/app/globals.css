@@ -293,7 +293,7 @@
   transition: background-color 150ms;
 }
 .then-now-chip:hover,
-.then-now-chip:has(+ :popover-open) {
+.then-now-chip:has(+ .then-now-pop + :popover-open) {
   background: var(--surface-sunken);
   text-decoration-color: var(--ink);
 }
@@ -331,7 +331,7 @@
   transition: background-color 150ms;
 }
 .mention-chip:hover,
-.mention-chip:has(+ :popover-open) {
+.mention-chip:has(+ .then-now-pop + :popover-open) {
   background: var(--surface-sunken);
   text-decoration-color: var(--ink);
 }
@@ -341,16 +341,25 @@
   }
 }
 
-/* The popover: centred by the browser by default; beside the word where CSS
- * anchor positioning is supported. */
+/* The hover card: on screens with a pointer, hovering a chip (or tabbing to
+ * it) shows its card beside the word, where CSS anchor positioning is
+ * supported. Clicking opens the same card as a context sheet (below), and the
+ * hover card steps aside while the sheet is open. */
 .then-now-pop {
+  display: none;
+  position: fixed;
+  z-index: 60;
   width: min(20rem, calc(100vw - 2rem));
   text-align: left;
-}
-.then-now-pop:popover-open {
-  display: block;
+  pointer-events: none;
 }
 @supports (position-area: block-end) {
+  @media (hover: hover) {
+    :is(.then-now-chip, .mention-chip):is(:hover, :focus-visible)
+      + .then-now-pop:not(:has(+ :popover-open)) {
+      display: block;
+    }
+  }
   .then-now-pop {
     inset: auto;
     margin: 0.375rem 0;
@@ -378,8 +387,7 @@
  * notes inside a Path session (focus mode). Native popovers: Escape, a tap
  * outside or the Close button dismisses them.
  */
-.context-sheet,
-.session-focus .then-now-pop {
+.context-sheet {
   position: fixed;
   inset: auto 0 0 0;
   position-area: none;
@@ -394,8 +402,7 @@
   font-size: 1rem;
   box-shadow: var(--shadow-lift);
 }
-.context-sheet::before,
-.session-focus .then-now-pop::before {
+.context-sheet::before {
   content: "";
   display: block;
   width: 2.5rem;
@@ -404,47 +411,40 @@
   border-radius: 999px;
   background: var(--rule-strong);
 }
-.context-sheet:popover-open,
-.session-focus .then-now-pop:popover-open {
+.context-sheet:popover-open {
   display: block;
 }
-.context-sheet::backdrop,
-.session-focus .then-now-pop::backdrop {
+.context-sheet::backdrop {
   background: color-mix(in srgb, var(--ink) 18%, transparent);
 }
 .sheet-close {
   display: none;
 }
-.context-sheet .sheet-close,
-.session-focus .then-now-pop .sheet-close {
+.context-sheet .sheet-close {
   display: inline-flex;
 }
 @media (prefers-reduced-motion: no-preference) {
-  .context-sheet,
-  .session-focus .then-now-pop {
+  .context-sheet {
     transition:
       translate 0.28s cubic-bezier(0.2, 0.8, 0.2, 1),
       overlay 0.28s allow-discrete,
       display 0.28s allow-discrete;
     translate: 0 100%;
   }
-  .context-sheet:popover-open,
-  .session-focus .then-now-pop:popover-open {
+  .context-sheet:popover-open {
     translate: 0 0;
     @starting-style {
       translate: 0 100%;
     }
   }
-  .context-sheet::backdrop,
-  .session-focus .then-now-pop::backdrop {
+  .context-sheet::backdrop {
     transition:
       opacity 0.28s,
       overlay 0.28s allow-discrete,
       display 0.28s allow-discrete;
     opacity: 0;
   }
-  .context-sheet:popover-open::backdrop,
-  .session-focus .then-now-pop:popover-open::backdrop {
+  .context-sheet:popover-open::backdrop {
     opacity: 1;
     @starting-style {
       opacity: 0;

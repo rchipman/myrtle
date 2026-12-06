@@ -38,6 +38,57 @@ export function MentionChip({
   popId: string;
 }) {
   const anchor = `--${popId}`;
+  const card = (h?: string) => (
+    <>
+      <span className="flex items-start gap-3">
+        <Portrait
+          id={view.portrait ?? ""}
+          alt={view.portrait ? "" : view.name}
+          size={48}
+          variant="bust"
+        />
+        <span className="min-w-0 flex-1">
+          <span className="flex items-center text-[0.6875rem] tracking-[0.12em] text-ink-muted uppercase">
+            {view.label ?? KIND_LABEL[view.kind]}
+            <SheetClose popId={popId} />
+          </span>
+          <span
+            id={h}
+            className="mt-0.5 block font-reading text-base leading-tight font-medium"
+          >
+            {view.name}
+          </span>
+          {view.say && (
+            <SayName name={view.name} say={view.say} className="mt-0.5" />
+          )}
+        </span>
+      </span>
+      <span className="mt-2 block leading-snug text-ink-muted">
+        {view.summary}
+      </span>
+      {view.original && (
+        <OriginalName original={view.original} className="mt-2" />
+      )}
+      {view.glossary !== false && (
+        <Link
+          href={`/glossary#${view.key}`}
+          className="mt-3 inline-flex items-center gap-1 font-medium underline decoration-rule-strong underline-offset-2 hover:decoration-ink"
+        >
+          In the glossary
+          <ArrowRight aria-hidden className="size-3.5" />
+        </Link>
+      )}
+      {view.dive && (
+        <Link
+          href={`/deep-dives/${view.dive}`}
+          className="mt-1.5 flex w-fit items-center gap-1 font-medium underline decoration-rule-strong underline-offset-2 hover:decoration-ink"
+        >
+          Take the deep dive
+          <ArrowRight aria-hidden className="size-3.5" />
+        </Link>
+      )}
+    </>
+  );
   return (
     <>
       <button
@@ -51,60 +102,21 @@ export function MentionChip({
         {text}
       </button>
       <span
+        aria-hidden
+        inert
+        className="then-now-pop rounded-lg border border-rule bg-surface-raised p-3 font-ui text-sm text-ink shadow-raised"
+        style={{ positionAnchor: anchor } as CSSProperties}
+      >
+        {card()}
+      </span>
+      <span
         id={popId}
         popover="auto"
         role="dialog"
         aria-labelledby={`${popId}-h`}
-        className="then-now-pop rounded-lg border border-rule bg-surface-raised p-3 font-ui text-sm text-ink shadow-raised"
-        style={{ positionAnchor: anchor } as CSSProperties}
+        className="context-sheet border-rule bg-surface-raised font-ui text-ink"
       >
-        <span className="flex items-start gap-3">
-          <Portrait
-            id={view.portrait ?? ""}
-            alt={view.portrait ? "" : view.name}
-            size={48}
-            variant="bust"
-          />
-          <span className="min-w-0 flex-1">
-            <span className="flex items-center text-[0.6875rem] tracking-[0.12em] text-ink-muted uppercase">
-              {view.label ?? KIND_LABEL[view.kind]}
-              <SheetClose popId={popId} />
-            </span>
-            <span
-              id={`${popId}-h`}
-              className="mt-0.5 block font-reading text-base leading-tight font-medium"
-            >
-              {view.name}
-            </span>
-            {view.say && (
-              <SayName name={view.name} say={view.say} className="mt-0.5" />
-            )}
-          </span>
-        </span>
-        <span className="mt-2 block leading-snug text-ink-muted">
-          {view.summary}
-        </span>
-        {view.original && (
-          <OriginalName original={view.original} className="mt-2" />
-        )}
-        {view.glossary !== false && (
-          <Link
-            href={`/glossary#${view.key}`}
-            className="mt-3 inline-flex items-center gap-1 font-medium underline decoration-rule-strong underline-offset-2 hover:decoration-ink"
-          >
-            In the glossary
-            <ArrowRight aria-hidden className="size-3.5" />
-          </Link>
-        )}
-        {view.dive && (
-          <Link
-            href={`/deep-dives/${view.dive}`}
-            className="mt-1.5 flex w-fit items-center gap-1 font-medium underline decoration-rule-strong underline-offset-2 hover:decoration-ink"
-          >
-            Take the deep dive
-            <ArrowRight aria-hidden className="size-3.5" />
-          </Link>
-        )}
+        {card(`${popId}-h`)}
       </span>
     </>
   );

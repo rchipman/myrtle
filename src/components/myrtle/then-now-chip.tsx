@@ -77,6 +77,34 @@ export function ThenNowChip({
 }) {
   const Icon = KIND_ICON[view.kind];
   const anchor = `--${popId}`;
+  const card = (h?: string) => (
+    <>
+      <span className="flex items-center gap-1.5 text-[0.6875rem] tracking-[0.12em] text-ink-muted uppercase">
+        <Icon aria-hidden className="size-3.5" strokeWidth={1.75} />
+        Then &amp; Now · {THEN_NOW_KIND_LABEL[view.kind]}
+        <SheetClose popId={popId} />
+      </span>
+      <span
+        id={h}
+        className="mt-1 block font-reading text-base leading-tight font-medium first-letter:uppercase"
+      >
+        {text}
+      </span>
+      {view.modern && <ModernLines modern={view.modern} />}
+      <span className="mt-2 block leading-snug text-ink-muted">
+        {view.summary}
+      </span>
+      <span className="mt-3 flex flex-wrap items-center justify-between gap-2">
+        <CertaintyBadge level={view.certainty} compact />
+        <Link
+          href={`/reference/${view.id}`}
+          className="font-medium underline decoration-rule-strong underline-offset-2 hover:decoration-ink"
+        >
+          Read the entry
+        </Link>
+      </span>
+    </>
+  );
   return (
     <>
       <button
@@ -92,37 +120,21 @@ export function ThenNowChip({
         <span className="sr-only"> (Then and Now)</span>
       </button>
       <span
+        aria-hidden
+        inert
+        className="then-now-pop rounded-lg border border-rule bg-surface-raised p-3 font-ui text-sm text-ink shadow-raised"
+        style={{ positionAnchor: anchor } as CSSProperties}
+      >
+        {card()}
+      </span>
+      <span
         id={popId}
         popover="auto"
         role="dialog"
         aria-labelledby={`${popId}-h`}
-        className="then-now-pop rounded-lg border border-rule bg-surface-raised p-3 font-ui text-sm text-ink shadow-raised"
-        style={{ positionAnchor: anchor } as CSSProperties}
+        className="context-sheet border-rule bg-surface-raised font-ui text-ink"
       >
-        <span className="flex items-center gap-1.5 text-[0.6875rem] tracking-[0.12em] text-ink-muted uppercase">
-          <Icon aria-hidden className="size-3.5" strokeWidth={1.75} />
-          Then &amp; Now · {THEN_NOW_KIND_LABEL[view.kind]}
-          <SheetClose popId={popId} />
-        </span>
-        <span
-          id={`${popId}-h`}
-          className="mt-1 block font-reading text-base leading-tight font-medium first-letter:uppercase"
-        >
-          {text}
-        </span>
-        {view.modern && <ModernLines modern={view.modern} />}
-        <span className="mt-2 block leading-snug text-ink-muted">
-          {view.summary}
-        </span>
-        <span className="mt-3 flex flex-wrap items-center justify-between gap-2">
-          <CertaintyBadge level={view.certainty} compact />
-          <Link
-            href={`/reference/${view.id}`}
-            className="font-medium underline decoration-rule-strong underline-offset-2 hover:decoration-ink"
-          >
-            Read the entry
-          </Link>
-        </span>
+        {card(`${popId}-h`)}
       </span>
     </>
   );
