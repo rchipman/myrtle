@@ -1,4 +1,5 @@
 import { BOOKS, BOOK_BY_OSIS } from "./books";
+import { parseRef } from "./reference";
 
 /** A chapter's address in the reader: /bible/gen/1. */
 export const bibleHref = (osis: string, chapter: number) =>
@@ -25,4 +26,18 @@ export function neighbours(osis: string, chapter: number) {
         ? { osis: BOOKS[i + 1].osis, chapter: 1 }
         : undefined;
   return { prev, next };
+}
+
+/**
+ * Where a quoted verse sits in the reader, landing on its first verse
+ * (/bible/gen/1#bsb-v31), and the book's name for the link: "Go to Genesis".
+ */
+export function verseHref(ref: string) {
+  const start = parseRef(ref)?.ranges[0]?.start;
+  const book = start && BOOK_BY_OSIS.get(start.book);
+  if (!start || !book) return undefined;
+  return {
+    href: `${bibleHref(start.book, start.chapter)}#bsb-v${start.verse}`,
+    book: book.name,
+  };
 }

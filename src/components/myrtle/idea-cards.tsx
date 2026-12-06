@@ -28,6 +28,7 @@ export type IdeaCardsProps = {
     | "title"
     | "body"
     | "verses"
+    | "heads"
     | "deeper"
     | "quotes"
     | "whereToRead"
@@ -51,9 +52,9 @@ export type IdeaCardsProps = {
   preloadFirst?: boolean;
   /** End the deck with the "Go further" card (the Path shows it after the checkpoint instead). */
   withFurther?: boolean;
-  /** Each summary card ends with its own verse (the idea's `verses`) in
-   * place of separate verse cards: a Path session. Ideas without `verses`
-   * keep their quote cards. */
+  /** A Path session: each summary card has its own heading (the idea's
+   * title, then its `heads`) and ends with its own verse (`verses`) in place
+   * of separate verse cards. Ideas without `verses` keep their quote cards. */
   paired?: boolean;
   className?: string;
 };
@@ -149,6 +150,13 @@ export function IdeaCards({
       case "body":
         return (
           <>
+            {paired && (
+              <h3 className="mb-(--space-4) type-headline-m text-balance">
+                {card.index === 0
+                  ? idea.title
+                  : (idea.heads?.[card.index - 1] ?? idea.title)}
+              </h3>
+            )}
             {picture}
             <div className="prose-myrtle">
               {card.index === 0 ? (

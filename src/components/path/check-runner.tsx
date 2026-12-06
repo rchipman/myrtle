@@ -24,6 +24,7 @@ import {
   type QuizView,
 } from "@/components/progress/quiz";
 import { useFlowTarget } from "@/lib/flow";
+import { VerseLink, VerseRule } from "@/components/myrtle/verse-rule";
 
 export type CheckItem = {
   /** questionKey(quiz, question) */
@@ -237,24 +238,34 @@ function Round({
 function Reinforce({ turn }: { turn: Turn }) {
   return (
     <div className="space-y-3">
-      {turn.verse && (
-        <blockquote className="border-l-2 border-rule-strong pl-4">
-          <p className="font-scripture text-[1.0625rem] leading-relaxed">
-            {turn.verse.text}
-          </p>
-          {turn.verse.refLabel !== turn.question.refLabel && (
-            <footer className="mt-1 text-sm text-ink-muted">
-              {turn.verse.refLabel}
-            </footer>
-          )}
-        </blockquote>
-      )}
+      <HoldVerse turn={turn} />
       <p className="text-sm text-ink-muted">
         {turn.again
           ? "Hold on to that one. It'll come round again in a later review."
           : "Hold on to that. It comes back once more before this step ends."}
       </p>
     </div>
+  );
+}
+
+/** The idea's verse after a miss: the thing to hold on to. */
+function HoldVerse({ turn }: { turn: Turn }) {
+  if (!turn.verse) return null;
+  return (
+    <figure className="relative border-b border-rule pt-5 pb-3 pl-4">
+      <VerseRule small />
+      <blockquote lang="en">
+        <p className="font-scripture text-[1.0625rem] leading-relaxed italic">
+          {turn.verse.text}
+        </p>
+      </blockquote>
+      <figcaption className="mt-1.5 flex flex-wrap items-center gap-x-3 gap-y-1 font-ui text-xs text-ink-muted">
+        <cite className="font-semibold text-ink not-italic">
+          {turn.verse.refLabel}
+        </cite>
+        <VerseLink reference={turn.verse.refLabel} />
+      </figcaption>
+    </figure>
   );
 }
 
@@ -276,18 +287,7 @@ function MissChoices({
 }) {
   return (
     <div className="space-y-3">
-      {turn.verse && (
-        <blockquote className="border-l-2 border-rule-strong pl-4">
-          <p className="font-scripture text-[1.0625rem] leading-relaxed">
-            {turn.verse.text}
-          </p>
-          {turn.verse.refLabel !== turn.question.refLabel && (
-            <footer className="mt-1 text-sm text-ink-muted">
-              {turn.verse.refLabel}
-            </footer>
-          )}
-        </blockquote>
-      )}
+      <HoldVerse turn={turn} />
       <p className="text-sm text-ink-muted">
         Get every question right to earn this idea&rsquo;s card. You can keep
         going, or put this one right first:

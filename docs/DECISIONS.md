@@ -246,3 +246,6 @@ Rob asked for bold to reinforce key points, and for the words of God and Jesus t
 - 2026-12-06: In a Path session each summary card ends with its own verse (an idea's new `verses`, one BSB ref per body paragraph, chosen by hand for the 32 Whole Story ideas, draft), and the separate verse-only cards go; the idea page keeps its quote cards. The validator checks the refs and that there are no more verses than paragraphs.
 - 2026-12-06: A session step sits vertically centred in the card when it is shorter than the card.
 - 2026-12-06: Every scripture quote's top rule breaks around a small open-book mark, so the Bible's own words read as such at a glance.
+- 2026-12-06: Session summary cards each have their own heading (`heads` on an idea: one per body paragraph after the first), so the title changes as the reader moves through.
+- 2026-12-06: Every verse cut out of the Bible (quote blocks, session verses, review prompts, collectible cards, a missed check's verse) has the open-book rule (VerseRule) above it, as a rule.
+- 2026-12-06: Every verse cut-out has "Go to {Book} →" beside its reference, opening the reader at that chapter on the verse (#bsb-vN), marked softly, so it can be read in context.

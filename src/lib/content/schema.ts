@@ -320,6 +320,9 @@ export const KeyIdea = z.object({
   /** One short BSB passage per `body` paragraph, in order, shown under it on
    * a Path session's cards (each summary reinforced by the text itself). */
   verses: z.array(Ref).max(5).optional(),
+  /** A short heading for each `body` paragraph after the first (the first
+   * card is headed by the idea's title): a Path session's cards. */
+  heads: z.array(z.string().min(2).max(60)).max(4).optional(),
   /** "Go deeper" layer. */
   deeper: z.array(z.string().min(20)).default([]),
   quotes: z.array(Quote).min(1).max(3),

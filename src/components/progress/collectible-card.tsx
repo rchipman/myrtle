@@ -1,4 +1,5 @@
 import Image from "next/image";
+import { VerseLink, VerseRule } from "@/components/myrtle/verse-rule";
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import type { CSSProperties } from "react";
@@ -129,7 +130,8 @@ export function CollectibleCard({
       <p className="mt-2 font-reading text-base leading-relaxed">
         {face.summary}
       </p>
-      <figure className="mt-4 border-t border-rule pt-3">
+      <figure className="relative mt-4 pt-4">
+        <VerseRule small />
         <blockquote
           lang="en"
           className="read-scripture text-[1.0625rem] leading-relaxed text-ink italic"
@@ -138,11 +140,18 @@ export function CollectibleCard({
             <SpeechText text={face.verse.text} segments={face.verse.segments} />
           </p>
         </blockquote>
-        <figcaption className="mt-1.5 font-ui text-xs text-ink-muted">
-          <cite className="font-semibold text-ink not-italic">
-            {face.verse.refLabel}
-          </cite>{" "}
-          ({face.translation})
+        <figcaption className="mt-1.5 flex flex-wrap items-center gap-x-3 gap-y-1 font-ui text-xs text-ink-muted">
+          <span>
+            <cite className="font-semibold text-ink not-italic">
+              {face.verse.refLabel}
+            </cite>{" "}
+            ({face.translation})
+          </span>
+          {/* Above the card's own link, which covers the card. */}
+          <VerseLink
+            reference={face.verse.refLabel}
+            className="relative z-10"
+          />
         </figcaption>
       </figure>
       <p className="mt-auto flex items-center gap-3 pt-4 font-ui text-xs text-ink-muted">

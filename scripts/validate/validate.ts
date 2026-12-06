@@ -416,6 +416,8 @@ export function validate(
     k.verses?.forEach((r, i) => ref(k.file, `verses.${i}`, r));
     if (k.verses && k.verses.length > k.body.length)
       err(k.file, "verses", "one verse per body paragraph, at most");
+    if (k.heads && k.heads.length !== k.body.length - 1)
+      err(k.file, "heads", "one heading per body paragraph after the first");
     k.claims.forEach((c, i) => claim(k.file, `claims.${i}`, c));
     tags(k.file, k.tags);
     prose(k.file, "body", k.body);

@@ -1142,3 +1142,13 @@
     }
   }
 }
+
+/* A verse opened from a quote ("Go to Genesis", /bible/gen/1#bsb-v31): marked
+   softly, with room above it under the reader's top bar. */
+[id^="bsb-v"]:target,
+[id^="kjv-v"]:target {
+  scroll-margin-top: 6rem;
+  background: color-mix(in srgb, var(--ink) 8%, transparent);
+  box-shadow: 0 0 0 0.2em color-mix(in srgb, var(--ink) 8%, transparent);
+  border-radius: 0.15em;
+}

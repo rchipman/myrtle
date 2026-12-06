@@ -268,6 +268,7 @@ export default async function Page({ params }: PageProps<"/path/[session]">) {
         id: `read-${i + 1}`,
         label: ideas.length > 1 ? `Read ${i + 1}` : "Read",
         title: k.title,
+        quietTitle: true,
         backdrop: ideaArt(k),
         crumb: `Idea ${i + 1} of ${ideas.length} · ${k.bookTitle}`,
         mark: <ReadMark idea={k.id} />,

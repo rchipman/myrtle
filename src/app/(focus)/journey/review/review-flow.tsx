@@ -1,4 +1,5 @@
 "use client";
+import { VerseLink, VerseRule } from "@/components/myrtle/verse-rule";
 import Link from "next/link";
 import { useEffect, useRef, useState, type ReactNode } from "react";
 import { Button, ButtonLink } from "@/components/myrtle/button";
@@ -397,7 +398,8 @@ function ItemStep({
           )}
         </h1>
         {item.kind === "verse" && (
-          <figure className="mt-4 border-y border-rule py-3 pl-5">
+          <figure className="relative mt-5 border-b border-rule pt-5 pb-3 pl-5">
+            <VerseRule />
             <blockquote
               lang="en"
               className="read-scripture text-read-0 leading-read text-ink italic"
@@ -407,8 +409,13 @@ function ItemStep({
               </p>
             </blockquote>
             {item.promptRef && (
-              <figcaption className="mt-1.5 font-ui text-xs font-semibold text-ink">
-                {item.promptRef}
+              <figcaption className="mt-1.5 flex flex-wrap items-center gap-x-3 gap-y-1 font-ui text-xs text-ink-muted">
+                <cite className="font-semibold text-ink not-italic">
+                  {item.promptRef}
+                </cite>
+                <VerseLink
+                  reference={item.promptRef.replace(/ \(\w+\)$/, "")}
+                />
               </figcaption>
             )}
           </figure>
