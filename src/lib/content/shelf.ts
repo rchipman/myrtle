@@ -3,6 +3,7 @@
  * every one of the 66 books as a spine, and a written book's two pages.
  */
 import { BOOKS } from "@/lib/bible/books";
+import { bookArt, type ArtSlot } from "@/lib/book-art";
 import { canonGenre, GENRE_LABEL, spineSize, type Genre } from "./read";
 import { GENRES, type Book, type Certainty } from "./schema";
 import { visibleBooks, visibleIdeas } from "./site-content";
@@ -14,7 +15,13 @@ export type OpenBook = {
   genre: string;
   bigIdea: string;
   readingMinutes: number;
-  context: Array<{ label: string; text: string; certainty: Certainty }>;
+  hero?: ArtSlot;
+  context: Array<{
+    label: string;
+    text: string;
+    certainty: Certainty;
+    art?: ArtSlot;
+  }>;
   ideas: Array<{ id: string; title: string }>;
 };
 
@@ -59,9 +66,19 @@ export function openBook(b: Book): OpenBook {
     genre: GENRE_LABEL[b.genre],
     bigIdea: b.bigIdea,
     readingMinutes: b.readingMinutes,
+    hero: bookArt(b.id, "hero"),
     context: CONTEXT.flatMap(([label, key]) => {
       const c = b.context[key];
-      return c ? [{ label, text: c.text, certainty: c.certainty }] : [];
+      return c
+        ? [
+            {
+              label,
+              text: c.text,
+              certainty: c.certainty,
+              art: bookArt(b.id, key),
+            },
+          ]
+        : [];
     }),
     ideas: visibleIdeas(b.id).map((i) => ({ id: i.id, title: i.title })),
   };

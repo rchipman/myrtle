@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { BookArt } from "./book-art";
 import { CertaintyBadge } from "./certainty-badge";
 import { DraftTag } from "./draft-tag";
 import type { OpenBook } from "@/lib/content/shelf";
@@ -10,8 +11,20 @@ import type { OpenBook } from "@/lib/content/shelf";
  * The left page swings open from the fold as it arrives (globals.css).
  */
 export function BookSpread({ book }: { book: OpenBook }) {
+  const credits = [book.hero, ...book.context.map((c) => c.art)].flatMap((a) =>
+    a?.image ? [a.image] : [],
+  );
   return (
     <article aria-labelledby="book-title" className="book-spread">
+      {book.hero && (
+        <BookArt
+          slot={book.hero}
+          shape="hero"
+          preload
+          sizes="(min-width: 72rem) 72rem, 100vw"
+          className="book-hero"
+        />
+      )}
       <div className="book-page book-page-left">
         <p className="type-ui-overline text-ink-muted">About the book</p>
         <h1
@@ -23,14 +36,24 @@ export function BookSpread({ book }: { book: OpenBook }) {
         </h1>
         <dl className="mt-(--space-5) space-y-(--space-4)">
           {book.context.map((c) => (
-            <div key={c.label}>
-              <dt className="flex flex-wrap items-center gap-2 type-ui-label text-ink">
-                {c.label}
-                <CertaintyBadge level={c.certainty} compact />
-              </dt>
-              <dd className="mt-1 font-reading text-[1.0625rem] leading-relaxed text-ink">
-                {c.text}
-              </dd>
+            <div
+              key={c.label}
+              className={
+                c.art
+                  ? "grid grid-cols-[4.5rem_1fr] gap-(--space-3) sm:grid-cols-[5.5rem_1fr]"
+                  : undefined
+              }
+            >
+              {c.art && <BookArt slot={c.art} shape="portrait" sizes="6rem" />}
+              <div>
+                <dt className="flex flex-wrap items-center gap-2 type-ui-label text-ink">
+                  {c.label}
+                  <CertaintyBadge level={c.certainty} compact />
+                </dt>
+                <dd className="mt-1 font-reading text-[1.0625rem] leading-relaxed text-ink">
+                  {c.text}
+                </dd>
+              </div>
             </div>
           ))}
         </dl>
@@ -69,6 +92,25 @@ export function BookSpread({ book }: { book: OpenBook }) {
           </>
         )}
       </div>
+
+      {credits.length > 0 && (
+        <footer className="book-credits type-ui-caption text-ink-muted">
+          <h2 className="sr-only">Picture credits</h2>
+          <ul className="flex flex-wrap gap-x-(--space-3) gap-y-1">
+            {credits.map((img) => (
+              <li key={img.src}>
+                {img.title} ·{" "}
+                <a
+                  href={img.sourceUrl}
+                  className="underline decoration-rule-strong underline-offset-2 hover:text-ink"
+                >
+                  {img.credit}
+                </a>
+              </li>
+            ))}
+          </ul>
+        </footer>
+      )}
     </article>
   );
 }

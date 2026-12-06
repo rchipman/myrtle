@@ -248,6 +248,28 @@ export function validate(
     });
   }
 
+  // ---- opened-book pictures: the book exists, every image exists, no image twice
+  const bookIds = new Set(content.books.map((b) => b.id));
+  const bookSrcs = new Map<string, string>();
+  for (const a of content.bookArt) {
+    if (!bookIds.has(a.book)) err(a.file, a.book, `unknown book "${a.book}"`);
+    for (const [slot, s] of Object.entries(a.slots)) {
+      const img = s?.image;
+      if (!img) continue;
+      const at = `${a.book}.${slot}.image`;
+      if (!fileExists(img.src))
+        err(a.file, `${at}.src`, `image "${img.src}" not found under public/`);
+      const prev = bookSrcs.get(img.src);
+      if (prev)
+        err(
+          a.file,
+          `${at}.src`,
+          `image "${img.src}" is already used (${prev})`,
+        );
+      else bookSrcs.set(img.src, at);
+    }
+  }
+
   // ---- entities
   for (const e of content.entities) {
     if (e.portrait && !portraitIds.has(e.portrait))

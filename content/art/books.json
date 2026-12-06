@@ -1,0 +1,343 @@
+{
+  "$comment": "Pictures for an opened book (/read/<book>/open): a hero across the spread and a portrait beside each context row (author, audience, setting, date, manuscripts). Each slot has a brief (what the picture should show); add `image` when one is chosen. Images are openly licensed: public-domain paintings and manuscripts, photos of statues and places under CC licences, credited on the page. Files live in public/art/books/<book>/. Draft images show in development only. `npm run validate` checks books, files and credits.",
+  "books": {
+    "genesis": {
+      "hero": {
+        "brief": "A garden landscape at first light: rivers, trees and animals, as in Thomas Cole's The Garden of Eden (1828). No figure of God.",
+        "image": {
+          "src": "/art/books/genesis/hero.webp",
+          "alt": "A green valley with palms, a lake and a distant peak in soft morning light.",
+          "title": "Thomas Cole, The Garden of Eden, 1828",
+          "credit": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Thomas_Cole_-_The_Garden_of_Eden_-_1828.jpg",
+          "focus": [
+            0.5,
+            0.5
+          ],
+          "status": "draft"
+        }
+      },
+      "author": {
+        "brief": "Moses, the traditional author: Rembrandt's Moses with the Ten Commandments (1659). Not Michelangelo's horned Moses.",
+        "image": {
+          "src": "/art/books/genesis/author.webp",
+          "alt": "Moses lifts two stone tablets above his head.",
+          "title": "Rembrandt, Moses with the Ten Commandments, 1659",
+          "credit": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rembrandt_-_Moses_with_the_Ten_Commandments_-_Google_Art_Project.jpg",
+          "focus": [
+            0.5,
+            0.3
+          ],
+          "status": "draft"
+        }
+      },
+      "setting": {
+        "brief": "A Semitic family entering Egypt: the procession of the Aamu from the tomb of Khnumhotep II at Beni Hasan, about 1890 BC.",
+        "image": {
+          "src": "/art/books/genesis/setting.webp",
+          "alt": "A line drawing of a procession of Semitic men, women and donkeys from an Egyptian tomb wall.",
+          "title": "The Aamu bring eye paint to Khnumhotep II, Beni Hasan, about 1890 BC (drawing, 1902)",
+          "credit": "Drawing 1902, CC BY-SA 2.5",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_deputation_of_thirty-seven_members_of_the_Aamu_people_bringing_eye_paint_to_Khnemu-hetep_II._In_the_reign_of_Usertsen_II._(1902)_-_TIMEA.jpg",
+          "focus": [
+            0.2,
+            0.5
+          ],
+          "status": "draft"
+        }
+      },
+      "date": {
+        "brief": "A scribe at work on the books of the law: Ezra in the Codex Amiatinus, about AD 700.",
+        "image": {
+          "src": "/art/books/genesis/date.webp",
+          "alt": "A scribe writes in a book before a cupboard full of books.",
+          "title": "Ezra the scribe, Codex Amiatinus, about AD 700",
+          "credit": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:CodxAmiatinusFolio5rEzra.jpg",
+          "focus": [
+            0.5,
+            0.55
+          ],
+          "status": "draft"
+        }
+      },
+      "manuscripts": {
+        "brief": "A page of the Leningrad Codex (AD 1008), the oldest complete Hebrew Bible.",
+        "image": {
+          "src": "/art/books/genesis/manuscripts.webp",
+          "alt": "A parchment page of Hebrew text in three columns.",
+          "title": "Leningrad Codex, AD 1008",
+          "credit": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Leningrad_Codex_Folio_008a.jpg",
+          "focus": [
+            0.5,
+            0.4
+          ],
+          "status": "draft"
+        }
+      }
+    },
+    "ruth": {
+      "hero": {
+        "brief": "The barley harvest at Bethlehem: Nicolas Poussin, Summer (Ruth and Boaz), 1660–64.",
+        "image": {
+          "src": "/art/books/ruth/hero.webp",
+          "alt": "Harvesters cut golden wheat while Ruth kneels before Boaz under a tree.",
+          "title": "Nicolas Poussin, Summer (Ruth and Boaz), 1660–64",
+          "credit": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nicolas_Poussin_-_L%27%C3%89t%C3%A9_ou_Ruth_et_Booz.jpg",
+          "focus": [
+            0.5,
+            0.6
+          ],
+          "status": "draft"
+        }
+      },
+      "author": {
+        "brief": "The prophet Samuel, credited by tradition: Samuel anointing David, wall painting from the Dura-Europos synagogue, about AD 245.",
+        "image": {
+          "src": "/art/books/ruth/author.webp",
+          "alt": "A wall painting: a man in white pours oil on the head of a young man in a row of brothers.",
+          "title": "Samuel anoints David, Dura-Europos synagogue, about AD 245",
+          "credit": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dura_Synagogue_WC3_David_anointed_by_Samuel.jpg",
+          "focus": [
+            0.12,
+            0.4
+          ],
+          "status": "draft"
+        }
+      },
+      "setting": {
+        "brief": "Ruth gleaning in Boaz's field in the days of the judges: Julius Schnorr von Carolsfeld, Ruth in Boaz's Field, 1828.",
+        "image": {
+          "src": "/art/books/ruth/setting.webp",
+          "alt": "Ruth holds gathered barley as Boaz and a servant speak with her in the field.",
+          "title": "Julius Schnorr von Carolsfeld, Ruth in Boaz's Field, 1828",
+          "credit": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Julius_Schnorr_von_Carolsfeld-_Ruth_im_Feld_des_Boaz.jpg",
+          "focus": [
+            0.75,
+            0.4
+          ],
+          "status": "draft"
+        }
+      },
+      "date": {
+        "brief": "A scroll being copied by hand: the date is debated, so a scribe rather than a scene.",
+        "image": {
+          "src": "/art/books/ruth/date.webp",
+          "alt": "A scribe in a dark robe bends over a scroll by lamplight.",
+          "title": "Maurycy Gottlieb, Torah Scribe, 1876",
+          "credit": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Maurycy_Gottlieb_-_Torah_Scribe.jpg",
+          "focus": [
+            0.55,
+            0.45
+          ],
+          "status": "draft"
+        }
+      },
+      "manuscripts": {
+        "brief": "The caves at Qumran above the Dead Sea, where four copies of Ruth were found.",
+        "image": {
+          "src": "/art/books/ruth/manuscripts.webp",
+          "alt": "Pale eroded rock with the dark mouth of a cave.",
+          "title": "A cave at Qumran above the Dead Sea",
+          "credit": "Photo: Peter van der Sluijs, CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cave_in_Qumran_historical_place_bible_scrolls.jpg",
+          "focus": [
+            0.45,
+            0.5
+          ],
+          "status": "draft"
+        }
+      }
+    },
+    "mark": {
+      "hero": {
+        "brief": "The women at the empty tomb, where Mark's oldest copies end (16:1–8): Duccio, The Holy Women at the Sepulchre, from the Maestà, 1308–11.",
+        "image": {
+          "src": "/art/books/mark/hero.webp",
+          "alt": "Three women in red and grey cloaks stand before an angel in white seated on the open tomb.",
+          "title": "Duccio, The Three Marys at the Tomb, from the Maestà, 1308–11",
+          "credit": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Duccio_di_Buoninsegna_-_The_Three_Marys_at_the_Tomb_-_WGA06817.jpg",
+          "focus": [
+            0.5,
+            0.42
+          ],
+          "status": "draft"
+        }
+      },
+      "author": {
+        "brief": "Mark the evangelist writing: a public-domain painting or an early Gospel-book portrait.",
+        "image": {
+          "src": "/art/books/mark/author.webp",
+          "alt": "Mark writes at a desk with a lion beside him.",
+          "title": "Jean Bourdichon, Saint Mark, Grandes Heures of Anne of Brittany, 1503–08",
+          "credit": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Grandes_Heures_Anne_de_Bretagne_Saint_Marc.jpg",
+          "focus": [
+            0.5,
+            0.45
+          ],
+          "status": "draft"
+        }
+      },
+      "audience": {
+        "brief": "Early Christians in Rome: a wall painting from the Catacomb of Priscilla, 3rd century.",
+        "image": {
+          "src": "/art/books/mark/audience.webp",
+          "alt": "A faded wall painting of a woman in a dark robe with her arms raised in prayer.",
+          "title": "A woman at prayer, Catacomb of Priscilla, Rome, 3rd century",
+          "credit": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Orante_(particolare),_catacombe_di_priscilla,_cubicolo_della_velatio,_roma_(met%C3%A0_III_secolo).jpg",
+          "focus": [
+            0.5,
+            0.3
+          ],
+          "status": "draft"
+        }
+      },
+      "setting": {
+        "brief": "The Pilate Stone from Caesarea, the inscription naming Pontius Pilate as prefect of Judea.",
+        "image": {
+          "src": "/art/books/mark/setting.webp",
+          "alt": "A worn limestone block carved with a Latin inscription naming Pontius Pilate.",
+          "title": "The Pilate Stone, Caesarea, about AD 26–36",
+          "credit": "Photo: BRBurton, CC0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pontius_Pilate_Inscription.JPG",
+          "focus": [
+            0.55,
+            0.5
+          ],
+          "status": "draft"
+        }
+      },
+      "date": {
+        "brief": "The spoils of the Jerusalem temple carried through Rome, AD 70: relief on the Arch of Titus.",
+        "image": {
+          "src": "/art/books/mark/date.webp",
+          "alt": "A marble relief of Roman soldiers carrying the temple menorah.",
+          "title": "The spoils of Jerusalem, Arch of Titus, Rome, after AD 81",
+          "credit": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Arch_of_Titus_Menorah.png",
+          "focus": [
+            0.3,
+            0.5
+          ],
+          "status": "draft"
+        }
+      },
+      "manuscripts": {
+        "brief": "A leaf of Papyrus 45 (early 3rd century), the oldest surviving copy of Mark.",
+        "image": {
+          "src": "/art/books/mark/manuscripts.webp",
+          "alt": "A narrow, ragged strip of papyrus written in Greek.",
+          "title": "Papyrus 45, a leaf of Matthew 25–26, 3rd century (Vienna)",
+          "credit": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vienna,_Austrian_National_Library_Pap._G._31974_(Papyrus_45)_recto_Matt_25,_41-26,_10.jpg",
+          "focus": [
+            0.5,
+            0.5
+          ],
+          "status": "draft"
+        }
+      }
+    },
+    "romans": {
+      "hero": {
+        "brief": "Paul writing his letters: Valentin de Boulogne, Saint Paul Writing His Epistles, about 1618–20.",
+        "image": {
+          "src": "/art/books/romans/hero.webp",
+          "alt": "Paul in a red cloak writes at a table spread with papers.",
+          "title": "Valentin de Boulogne, Saint Paul Writing His Epistles, about 1618–20",
+          "credit": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Probably_Valentin_de_Boulogne_-_Saint_Paul_Writing_His_Epistles_-_Google_Art_Project.jpg",
+          "focus": [
+            0.55,
+            0.35
+          ],
+          "status": "draft"
+        }
+      },
+      "author": {
+        "brief": "Paul: Rembrandt, The Apostle Paul, about 1657. No sword.",
+        "image": {
+          "src": "/art/books/romans/author.webp",
+          "alt": "Paul sits deep in thought, his head resting on his hand.",
+          "title": "Rembrandt and workshop, The Apostle Paul, about 1657",
+          "credit": "Photo: National Gallery of Art, CC0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rembrandt_van_Rijn_(and_Workshop%3F),_The_Apostle_Paul,_c._1657,_NGA_1198.jpg",
+          "focus": [
+            0.5,
+            0.3
+          ],
+          "status": "draft"
+        }
+      },
+      "audience": {
+        "brief": "Rome in the first century: the Forum, or an ancient view of the city.",
+        "image": {
+          "src": "/art/books/romans/audience.webp",
+          "alt": "The ruined columns of the Roman Forum with buildings beyond.",
+          "title": "Bernardo Bellotto, Ruins of the Forum, Rome, 1743",
+          "credit": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bernardo_Bellotto_-_Ruins_of_the_Forum,_Rome_-_Google_Art_Project.jpg",
+          "focus": [
+            0.2,
+            0.5
+          ],
+          "status": "draft"
+        }
+      },
+      "setting": {
+        "brief": "Corinth, where Paul most likely wrote: the Temple of Apollo with the Acrocorinth behind.",
+        "image": {
+          "src": "/art/books/romans/setting.webp",
+          "alt": "Seven Doric columns stand under a rocky hill and a blue sky.",
+          "title": "The Temple of Apollo, ancient Corinth",
+          "credit": "Photo: George E. Koronaios, CC0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Temple_of_Apollo_in_Ancient_Corinth_on_June_6,_2018.jpg",
+          "focus": [
+            0.5,
+            0.55
+          ],
+          "status": "draft"
+        }
+      },
+      "date": {
+        "brief": "The years of Nero's reign: a marble portrait bust of Nero.",
+        "image": {
+          "src": "/art/books/romans/date.webp",
+          "alt": "A white marble portrait bust of the emperor Nero.",
+          "title": "Nero, marble bust, Capitoline Museums",
+          "credit": "Photo: khs1959, CC0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nero_Musei_Capitolini.JPG",
+          "focus": [
+            0.5,
+            0.35
+          ],
+          "status": "draft"
+        }
+      },
+      "manuscripts": {
+        "brief": "A leaf of Papyrus 46 (about AD 200), a book of Paul's letters with much of Romans.",
+        "image": {
+          "src": "/art/books/romans/manuscripts.webp",
+          "alt": "Two damaged papyrus leaves written in Greek.",
+          "title": "Papyrus 46, two leaves of Romans, about AD 200 (Chester Beatty Library)",
+          "credit": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dublin,_Chester_Beatty_Ms_BP_II_fol._15%2690_Bifolio_from_Paul%27s_Letter_to_the_Romans,_the_end_of_Paul%27s_Letter_to_the_Philippians_and_the_beginning_of_Paul%27s_Letter_to_the_Colossians.jpg",
+          "focus": [
+            0.5,
+            0.5
+          ],
+          "status": "draft"
+        }
+      }
+    }
+  }
+}

@@ -575,3 +575,53 @@ export const Award = z.object({
   status: Status,
 });
 export type Award = z.infer<typeof Award>;
+
+/**
+ * A picture slot on an opened book (content/art/books.json): the hero across
+ * the spread, or a portrait beside one context row. `brief` says what the
+ * picture should show; until an image is chosen the slot shows a placeholder.
+ * Images are openly licensed (public-domain paintings, photos of statues and
+ * manuscripts), credited where they show.
+ */
+export const BookArtImage = z.object({
+  src: z
+    .string()
+    .regex(
+      /^\/art\/books\/[a-z0-9/_-]+\.(?:webp|png|jpe?g|avif)$/,
+      'src is a path under public/, like "/art/books/ruth/hero.webp"',
+    ),
+  alt: z.string().trim().min(1, "alt text must not be empty"),
+  /** What it is, as a museum label would say: "Nicolas Poussin, Summer (Ruth and Boaz), 1660–64". */
+  title: z.string().trim().min(1),
+  /** Who to credit and under what licence: "Public domain", "Photo: Name, CC BY-SA 4.0". */
+  credit: z.string().trim().min(1),
+  sourceUrl: z.string().url(),
+  /** Where crops should centre (x, y as fractions). */
+  focus: z
+    .tuple([z.number().min(0).max(1), z.number().min(0).max(1)])
+    .optional(),
+  status: Status,
+});
+export type BookArtImage = z.infer<typeof BookArtImage>;
+
+export const BookArtSlot = z.object({
+  brief: z.string().trim().min(10),
+  image: BookArtImage.optional(),
+});
+export type BookArtSlot = z.infer<typeof BookArtSlot>;
+
+export const BOOK_ART_SLOTS = [
+  "hero",
+  "author",
+  "audience",
+  "setting",
+  "date",
+  "manuscripts",
+] as const;
+export type BookArtSlotKey = (typeof BOOK_ART_SLOTS)[number];
+
+export const BookArtManifest = z.object({
+  $comment: z.string().optional(),
+  books: z.record(Id, z.partialRecord(z.enum(BOOK_ART_SLOTS), BookArtSlot)),
+});
+export type BookArtManifest = z.infer<typeof BookArtManifest>;

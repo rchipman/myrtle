@@ -10,6 +10,7 @@
  *   content/art/portraits.json           PortraitAsset[]
  *   content/art/scenes.json              SceneManifest
  *   content/art/cards.json               CardArtManifest (idea-card tiles)
+ *   content/art/books.json               BookArtManifest (opened-book pictures)
  *   content/did-you-know/<id>.json       DidYouKnow
  *   content/reference/<id>.json          ThenNow
  *   content/paths/<id>.json              Path
@@ -26,6 +27,7 @@ import {
   Award,
   Book,
   CardArtManifest,
+  BookArtManifest,
   type CardTile,
   DidYouKnow,
   Entity,
@@ -59,6 +61,8 @@ export type Content = {
   openingScenes: string[];
   /** Idea-card tiles, one entry per "<book>/<idea>" key. */
   cardArt: Located<{ key: string; tiles: CardTile[] }>[];
+  /** Pictures for opened books, one entry per book (content/art/books.json). */
+  bookArt: Located<{ book: string; slots: BookArtManifest["books"][string] }>[];
   facts: Located<DidYouKnow>[];
   reference: Located<ThenNow>[];
   paths: Located<Path>[];
@@ -89,6 +93,7 @@ export function loadContent(root = join(process.cwd(), "content")): {
     scenes: [],
     openingScenes: [],
     cardArt: [],
+    bookArt: [],
     facts: [],
     reference: [],
     paths: [],
@@ -187,6 +192,17 @@ export function loadContent(root = join(process.cwd(), "content")): {
         key,
         tiles,
         file: rel(cardsFile),
+      }));
+  }
+
+  const bookArtFile = join(root, "art/books.json");
+  if (existsSync(bookArtFile)) {
+    const m = read(bookArtFile, BookArtManifest);
+    if (m)
+      content.bookArt = Object.entries(m.books).map(([book, slots]) => ({
+        book,
+        slots,
+        file: rel(bookArtFile),
       }));
   }
 
