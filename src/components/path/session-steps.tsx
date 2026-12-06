@@ -55,7 +55,6 @@ export function SessionSteps({
   backLabel,
   title,
   overline,
-  status,
 }: {
   steps: SessionStep[];
   backHref: string;
@@ -64,7 +63,6 @@ export function SessionSteps({
   title: string;
   /** Above the title on the first step ("The Whole Story · Session 1 of 16"). */
   overline: ReactNode;
-  status?: ReactNode;
 }) {
   const [index, setIndex] = useState(0);
   const headings = useRef<Array<HTMLHeadingElement | null>>([]);
@@ -247,9 +245,6 @@ export function SessionSteps({
           >
             {title}
           </h1>
-          {index === 0 && status && (
-            <p className="mt-(--space-1) min-h-6">{status}</p>
-          )}
         </header>
 
         {steps.map((s, i) => (

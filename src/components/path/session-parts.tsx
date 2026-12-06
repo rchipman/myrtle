@@ -16,7 +16,7 @@ import {
   type MouseEvent,
   type ReactNode,
 } from "react";
-import { ArrowLeft, ArrowRight, Check, RotateCcw } from "lucide-react";
+import { ArrowLeft, ArrowRight, RotateCcw } from "lucide-react";
 import { Button, ButtonLink } from "@/components/myrtle/button";
 import { CollectibleCard } from "@/components/progress/collectible-card";
 import { countWord } from "@/components/progress/moments";
@@ -94,29 +94,6 @@ export function SessionFrame({
   }
 
   return <div onClickCapture={onClickCapture}>{children}</div>;
-}
-
-/* ---------- status line ---------- */
-
-/** "Done" for a finished session; otherwise what is done so far, counted kindly. */
-export function SessionStatus({ session }: { session: string }) {
-  const p = usePathProgress();
-  const s = p?.sessions.find((x) => x.id === session);
-  if (!s) return null;
-  if (s.complete)
-    return (
-      <span className="inline-flex items-center gap-1 rounded-pill border border-rule-strong px-2 py-0.5 type-ui-caption font-medium text-ink">
-        <Check aria-hidden className="size-3.5" /> Session done
-      </span>
-    );
-  if (!s.started) return null;
-  return (
-    <span className="type-ui-caption text-ink-muted">
-      {capital(count(s.read.length, "idea", "ideas"))} read
-      {s.collected.length > 0 &&
-        ` · ${count(s.collected.length, "card", "cards")} collected`}
-    </span>
-  );
 }
 
 /* ---------- checkpoint ---------- */

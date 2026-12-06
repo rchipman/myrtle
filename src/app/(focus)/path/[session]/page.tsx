@@ -17,7 +17,6 @@ import {
   Reflection,
   SessionCheck,
   SessionFrame,
-  SessionStatus,
   type ReviewPoolItem,
 } from "@/components/path/session-parts";
 import {
@@ -440,7 +439,6 @@ export default async function Page({ params }: PageProps<"/path/[session]">) {
                 {path.status === "draft" && <DraftTag />}
               </>
             }
-            status={<SessionStatus session={session.id} />}
           />
         </div>
       </SessionFrame>
