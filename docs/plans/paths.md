@@ -1,8 +1,8 @@
 # Plan: more paths
 
 Status: ideas agreed with Rob 2026-12-06 ("I love all those ideas"). First
-up: Jesus in the Old Testament, outline below, drafted for Rob's review before
-any session is written.
+up: Jesus in the Old Testament, outline below (trimmed to 16 stops), drafted
+for Rob's review before any session is written.
 
 Every path works like The Whole Story's front door: a road of stops over the
 chart, each stop's cards, 80% to unlock the next, gold mastery. Each is one
@@ -100,34 +100,38 @@ Fairness rules for this path:
 - No count of "how many prophecies he fulfilled": the popular numbers (300,
   456 and so on) depend on what is counted, and are not claims we can source.
 
-Stops, in Old Testament order, ending on the road to Emmaus:
+Stops, in Old Testament order, ending on the road to Emmaus (trimmed from 21
+to 16, 2026-12-06, for Rob's review):
 
 | # | Stop | Old Testament | Kind | Fulfilment |
 | - | ---- | ------------- | ---- | ---------- |
 | 1 | The first promise | Gen 3:15 | Promise (the messianic reading is early Christian tradition) | Gal 4:4; Rom 16:20 |
-| 2 | A priest-king from nowhere | Gen 14:18-20; Ps 110:4 | Picture | Heb 7 |
-| 3 | God will provide the lamb | Gen 22:1-14 | Picture | Heb 11:17-19; John 1:29 |
-| 4 | The Passover lamb | Exod 12 | Picture | 1 Cor 5:7; John 19:36 (Exod 12:46) |
-| 5 | Bread from heaven, water from the rock | Exod 16; 17:1-7 | Picture | John 6:31-35; 1 Cor 10:4 |
-| 6 | The Day of Atonement | Lev 16 | Picture | Heb 9:11-14, 24-28 |
-| 7 | The bronze serpent | Num 21:4-9 | Picture | John 3:14-15 |
-| 8 | A prophet like Moses | Deut 18:15-18 | Prophecy | Acts 3:22-23 |
-| 9 | David's son on David's throne | 2 Sam 7:12-16 | Promise | Luke 1:32-33; Acts 2:29-36 |
-| 10 | Forsaken and pierced | Ps 22 | Prophecy | Matt 27:35, 46; John 19:24 |
-| 11 | "The LORD said to my Lord" | Ps 110:1 | Prophecy | Mark 12:35-37; Acts 2:34-35 |
-| 12 | Immanuel | Isa 7:14 | Prophecy (the Hebrew *almah* and the Greek *parthenos* explained) | Matt 1:22-23 |
-| 13 | The suffering servant | Isa 52:13 to 53:12 | Prophecy | Acts 8:32-35; 1 Pet 2:22-25 |
-| 14 | The new covenant | Jer 31:31-34 | Promise | Luke 22:20; Heb 8:6-13 |
-| 15 | One like a son of man | Dan 7:13-14 | Prophecy | Mark 14:61-62 |
-| 16 | Out of Egypt | Hos 11:1 | Picture (first said of Israel; shows how Matthew reads) | Matt 2:15 |
-| 17 | Three days in the fish | Jonah 1:17 | Picture | Matt 12:39-41 |
-| 18 | From Bethlehem | Mic 5:2 | Prophecy | Matt 2:4-6 |
-| 19 | The king on a donkey; the one they pierced | Zech 9:9; 11:12-13; 12:10 | Prophecy | Matt 21:4-5; 27:9-10; John 19:37 |
-| 20 | Elijah comes first | Mal 3:1; 4:5-6 | Prophecy | Matt 11:10-14; Mark 9:11-13 |
-| 21 | Beginning with Moses | Luke 24:25-27, 44-47 | The finale: Jesus reads the whole story as his own | |
+| 2 | God will provide the lamb | Gen 22:1-14 | Picture | Heb 11:17-19; John 1:29 |
+| 3 | The Passover lamb | Exod 12 | Picture | 1 Cor 5:7; John 19:36 (Exod 12:46) |
+| 4 | In the wilderness | Exod 16; 17:1-7; Num 21:4-9 | Picture (bread from heaven, water from the rock, the bronze serpent) | John 6:31-35; 1 Cor 10:4; John 3:14-15 |
+| 5 | The Day of Atonement | Lev 16 | Picture | Heb 9:11-14, 24-28 |
+| 6 | A prophet like Moses | Deut 18:15-18 | Prophecy | Acts 3:22-23 |
+| 7 | David's son on David's throne | 2 Sam 7:12-16 | Promise | Luke 1:32-33; Acts 2:29-36 |
+| 8 | Forsaken and pierced | Ps 22 | Prophecy | Matt 27:35, 46; John 19:24 |
+| 9 | Priest and king | Ps 110:1, 4; Gen 14:18-20 | Prophecy ("The LORD said to my Lord") and picture (Melchizedek) | Mark 12:35-37; Acts 2:34-35; Heb 7 |
+| 10 | Immanuel, from Bethlehem | Isa 7:14; Mic 5:2 | Prophecy (the Hebrew *almah* and the Greek *parthenos* explained; Isaiah 7's sign in Ahaz's day) | Matt 1:22-23; 2:4-6 |
+| 11 | The suffering servant | Isa 52:13 to 53:12 | Prophecy | Acts 8:32-35; 1 Pet 2:22-25 |
+| 12 | The new covenant | Jer 31:31-34 | Promise | Luke 22:20; Heb 8:6-13 |
+| 13 | One like a son of man | Dan 7:13-14 | Prophecy | Mark 14:61-62 |
+| 14 | Three days in the fish | Jonah 1:17 | Picture (Jesus makes this link himself) | Matt 12:39-41 |
+| 15 | The king on a donkey; the one they pierced | Zech 9:9; 11:12-13; 12:10 | Prophecy | Matt 21:4-5; 27:9-10; John 19:37 |
+| 16 | Beginning with Moses | Luke 24:25-27, 44-47 | The finale: Jesus reads the whole story as his own | |
 
-21 stops is long for one path; it could be split into two (the Law and the
-history, then the Psalms and the Prophets), or trimmed to about 16.
+How the 21 became 16:
+
+- **Merged** (one story each): bread, water and the serpent are all
+  wilderness signs, now one stop; Melchizedek joins Psalm 110, which names
+  him (Ps 110:4), as "Priest and king"; Immanuel and Bethlehem share a stop,
+  as they share a session on the Christmas path (Micah steps a little out of
+  book order for it).
+- **Dropped**: "Out of Egypt" (Hos 11:1), the weakest as a link (first said
+  of Israel) and already told on the Christmas path; "Elijah comes first"
+  (Mal 3:1; 4:5-6), which is about John the Baptist more than Jesus.
 
 ## Path 15 outline: The Christmas story
 
@@ -182,7 +186,7 @@ Christmas (it didn't).
 
 ## Decided (Rob, 2026-12-06)
 
-- About 16 stops: trim the 21 to the strongest links.
+- About 16 stops: trim the 21 to the strongest links. Done above (2026-12-06), waiting on Rob's review.
 - Its key ideas are filed under their books, as the Christmas path's are, so Read gains them.
 - Pictures: existing Myrtle art where it fits, the feathered empty slot elsewhere; no new art until Rob says go.
 

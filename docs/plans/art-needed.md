@@ -66,11 +66,11 @@ today.
 | Rachel | Whole Story stop 6 (spotlight) | Shepherdess with flock (Gen 29:9) |
 | Judah | Whole Story stop 8 (spotlight) | Grown man pleading for Benjamin (Gen 44) |
 | John the Baptist | Whole Story stop 9 (spotlight); Christmas path | Camel's hair, leather belt, Jordan water; no halo |
-| Elijah | Whole Story stop 12 (spotlight); Jesus in the OT stop 20 | Hairy cloak (2 Kings 1:8); wilderness |
+| Elijah | Whole Story stop 12 (spotlight) | Hairy cloak (2 Kings 1:8); wilderness |
 | Joseph of Nazareth | Christmas stop 7 (spotlight) | Craftsman (*tekton*), young or middle-aged, not the old man of later art (note both views) |
 | Herod the Great | Christmas stop 12 (spotlight) | Old king, Roman-client dress; menace without gore |
-| Isaiah | Jesus in the OT (stops 12, 13); person page | Prophet in Jerusalem, 8th century BC; scroll |
-| Isaac | Jesus in the OT stop 3; person page | Young man carrying wood, or old and blind |
+| Isaiah | Jesus in the OT (stops 10, 11); person page | Prophet in Jerusalem, 8th century BC; scroll |
+| Isaac | Jesus in the OT stop 2; person page | Young man carrying wood, or old and blind |
 | Jacob | person page; Whole Story stop 6 | Limping, staff (Gen 32:31) |
 | Zechariah (father of John) | Christmas stops 3 and 6 | Old priest, incense altar; mute |
 | Elizabeth | Christmas stops 3 and 5 | Old woman, joy |
@@ -95,18 +95,16 @@ today.
 | Gabriel and Mary | Christmas stop 4; Luke 1 | **Commons**: Tanner's *Annunciation* is already used for Luke 1. Plain Nazareth house; Gabriel as a man in light; Mary young |
 | Zechariah in the temple | Christmas stop 3 | Incense altar, smoke, the angel at its right side (Luke 1:11) |
 | The Word became flesh | Christmas stop 13 | Abstract: light in darkness (John 1:5); no figure of God |
-| The Passover lamb | Jesus in the OT stop 4 | Blood on doorposts at dusk, family eating standing (Exod 12:11) |
-| Manna and water from the rock | Jesus in the OT stop 5 | Dawn, white flakes on the ground; Moses striking the rock |
-| The Day of Atonement | Jesus in the OT stop 6 | High priest in linen (Lev 16:4), the goat sent into the wilderness |
-| The bronze serpent | Jesus in the OT stop 7 | **Commons**: e.g. the Nebo serpent-cross sculpture (photo, check licence). Serpent on a pole above the camp; people looking up |
-| Jonah | Jesus in the OT stop 17 | **Commons**: e.g. Pieter Lastman, *Jonah and the Whale* (1621). Storm and the great fish; not a whale cartoon |
-| The king on a donkey | Jesus in the OT stop 19 | Palm branches, cloaks on the road, the Mount of Olives |
+| The Passover lamb | Jesus in the OT stop 3 | Blood on doorposts at dusk, family eating standing (Exod 12:11) |
+| In the wilderness | Jesus in the OT stop 4 | One scene for three signs: dawn, white flakes on the ground (manna); Moses striking the rock; the bronze serpent on a pole above the camp, people looking up. **Commons** for the serpent: e.g. the Nebo serpent-cross sculpture (photo, check licence) |
+| The Day of Atonement | Jesus in the OT stop 5 | High priest in linen (Lev 16:4), the goat sent into the wilderness |
+| Jonah | Jesus in the OT stop 14 | **Commons**: e.g. Pieter Lastman, *Jonah and the Whale* (1621). Storm and the great fish; not a whale cartoon |
+| The king on a donkey | Jesus in the OT stop 15 | Palm branches, cloaks on the road, the Mount of Olives |
 | The road to Emmaus | Jesus in the OT finale | **Commons**: e.g. Caravaggio, *Supper at Emmaus* (1601, National Gallery). Two travellers and a stranger at evening (Luke 24:13-32) |
-| Melchizedek meets Abram | Jesus in the OT stop 2 | **Commons**: e.g. Rubens, *The Meeting of Abraham and Melchizedek*. Bread and wine (Gen 14:18); Salem |
+| Melchizedek meets Abram | Jesus in the OT stop 9 (with Psalm 110) | **Commons**: e.g. Rubens, *The Meeting of Abraham and Melchizedek*. Bread and wine (Gen 14:18); Salem |
 
-Stop numbers for Jesus in the Old Testament follow the 21-stop draft. Rob chose
-about 16, so some of these will drop when the outline is trimmed; this log
-will be updated then.
+Stop numbers for Jesus in the Old Testament follow the 16-stop outline in
+docs/plans/paths.md (trimmed 2026-12-06).
 
 ## Deep dive: Abraham
 
