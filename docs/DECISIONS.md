@@ -242,3 +242,4 @@ Rob asked for bold to reinforce key points, and for the words of God and Jesus t
 - 2026-12-06: Session steps lose their overline inside the card; where the step sits shows as a breadcrumb after the session's name at the top (the step alone on a phone), with the Read mark beside it, and "Open the full idea" moves to the middle of the footer, so the card body is the idea alone.
 - 2026-12-06: A session's first step leads with its picture, then one condensed overline (session number, era, minutes), the title and the recap; the era heading is for screen readers only and the path's name lives in the breadcrumb.
 - 2026-12-06: The session's opening drops its status line ("One idea read", "Session done"); the bar and the steps already say where the reader is.
+- 2026-12-06: A session's opening reads like the first page of a story book: the picture, the title centred under it, then the story; the session number, era and minutes sit in the footer where Back would be.

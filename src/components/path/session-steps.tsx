@@ -61,7 +61,8 @@ export function SessionSteps({
   backLabel: string;
   /** The session's title: the page's h1, large on the first step. */
   title: string;
-  /** Above the title on the first step ("The Whole Story · Session 1 of 16"). */
+  /** In the footer on the first step, where Back would be ("Session 1 of 16"),
+   * so the card itself reads like the opening of a story book. */
   overline: ReactNode;
 }) {
   const [index, setIndex] = useState(0);
@@ -187,7 +188,9 @@ export function SessionSteps({
               Back
             </button>
           ) : (
-            <span />
+            <p className="flex min-w-0 flex-wrap items-center gap-x-2 gap-y-1 type-ui-caption text-ink-muted">
+              {overline}
+            </p>
           )}
           <span className="justify-self-center type-ui-caption">
             {here.foot}
@@ -232,15 +235,10 @@ export function SessionSteps({
           <div className="pt-(--space-3)">{steps[0].lead}</div>
         )}
         <header className="pt-(--space-3)">
-          {index === 0 && (
-            <p className="flex flex-wrap items-center gap-x-2 gap-y-1 type-ui-overline text-ink-muted">
-              {overline}
-            </p>
-          )}
           <h1
             className={cn(
               "text-balance",
-              index === 0 ? "mt-(--space-1) type-headline-m" : "sr-only",
+              index === 0 ? "text-center type-headline-m" : "sr-only",
             )}
           >
             {title}
@@ -257,11 +255,7 @@ export function SessionSteps({
             data-step
             hidden={i !== index}
             aria-labelledby={`${s.id}-h`}
-            className={cn(
-              "step-in",
-              index === 0 &&
-                (s.quietTitle ? "pt-(--space-2)" : "pt-(--space-4)"),
-            )}
+            className={cn("step-in", index === 0 && "pt-(--space-4)")}
           >
             <h2
               id={`${s.id}-h`}

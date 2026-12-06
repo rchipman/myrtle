@@ -432,9 +432,13 @@ export default async function Page({ params }: PageProps<"/path/[session]">) {
             overline={
               <>
                 <span>
-                  Session {n} of {total} · {eraLabel(session.era)} ·{" "}
-                  {session.link && `${linkLabel(session.link)} · `}about{" "}
-                  {session.minutes} minutes
+                  Session {n} of {total}
+                  <span className="max-sm:hidden">
+                    {" "}
+                    · {eraLabel(session.era)}
+                    {session.link && ` · ${linkLabel(session.link)}`}
+                  </span>{" "}
+                  · {session.minutes} min
                 </span>
                 {path.status === "draft" && <DraftTag />}
               </>
