@@ -6,6 +6,7 @@ import { useProgress } from "@/lib/progress/hooks";
 import { quizScore } from "@/lib/progress/rules";
 import { recordQuizAnswer } from "@/lib/progress/store";
 import { cn } from "@/lib/cn";
+import { useChoiceKeys } from "@/lib/choice-keys";
 
 export type QuestionView = {
   id: string;
@@ -41,6 +42,7 @@ export function QuestionCard({
   number,
   refPanel,
   onAnswer,
+  keys = false,
   className,
 }: {
   quiz: Pick<QuizView, "id" | "book" | "idea" | "dive">;
@@ -48,6 +50,9 @@ export function QuestionCard({
   number?: number;
   refPanel?: ReactNode;
   onAnswer?: (correct: boolean) => void;
+  /** Number and letter keys pick a choice while this card shows (one question
+   * at a time, not a page of them). */
+  keys?: boolean;
   className?: string;
 }) {
   const [picked, setPicked] = useState<number | null>(null);
@@ -55,6 +60,8 @@ export function QuestionCard({
   const promptId = useId();
   const answered = picked !== null;
   const correct = picked === question.answer;
+  const group = useRef<HTMLDivElement>(null);
+  useChoiceKeys(group, question.choices.length, choose, keys && !answered);
 
   function choose(i: number) {
     if (answered) return;
@@ -83,6 +90,7 @@ export function QuestionCard({
 
   return (
     <div
+      ref={group}
       role="group"
       aria-labelledby={promptId}
       className={cn("rounded-xl border border-rule bg-surface p-5", className)}

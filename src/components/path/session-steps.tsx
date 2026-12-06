@@ -33,11 +33,12 @@ const QUIET =
  * (IdeaCardFlow): full screen on a phone; on a wider screen a framed card
  * over the step's picture, faint across the screen. A progress bar that
  * fills as the reader moves on, the step on its own, then Back and Continue;
- * the arrow keys do the same. Every step is rendered (so quizzes and notes keep
+ * the arrow keys do the same. A question waits for its answer before
+ * Continue shows. Every step is rendered (so quizzes and notes keep
  * their state and a step reached by a link opens straight away); only the
  * current one shows. The step is kept in the URL hash, so "Return to Session
  * N" and reloads land on it. Moving focuses the new step's heading, so a
- * screen reader starts there. Reading is never gated: Continue is always on.
+ * screen reader starts there. Reading is never gated.
  */
 export function SessionSteps({
   steps,
@@ -99,6 +100,8 @@ export function SessionSteps({
 
   const turn = (dir: 1 | -1) => sendFlow(sections.current[index], dir);
   const moreInside = !!flow?.more;
+  // A question not yet answered: no Continue, as on an idea's questions.
+  const waiting = !!flow?.wait;
   const backInside = !!flow?.back;
 
   function go(i: number) {
@@ -111,11 +114,13 @@ export function SessionSteps({
   const here = steps[index];
   const after = steps[index + 1];
   // What the arrow keys do: the same as the buttons showing.
-  const onForward = moreInside
-    ? () => turn(1)
-    : after
-      ? () => go(index + 1)
-      : null;
+  const onForward = waiting
+    ? null
+    : moreInside
+      ? () => turn(1)
+      : after
+        ? () => go(index + 1)
+        : null;
   const onBack = backInside
     ? () => turn(-1)
     : index > 0
@@ -163,7 +168,7 @@ export function SessionSteps({
               Back
             </button>
           ) : null}
-          {moreInside ? (
+          {waiting ? null : moreInside ? (
             <button
               type="button"
               onClick={() => turn(1)}

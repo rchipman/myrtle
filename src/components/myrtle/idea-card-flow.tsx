@@ -9,6 +9,7 @@ import { ReadTracker } from "@/components/progress/reading";
 import type { CardFaceDisplay } from "@/lib/card-faces";
 import { markSeen, recordQuizAnswer } from "@/lib/progress/store";
 import { FOCUS_PRIMARY, FOCUS_QUIET } from "@/lib/ui";
+import { useChoiceKeys } from "@/lib/choice-keys";
 import { FocusCard } from "./focus-card";
 import { GrowingSprig } from "./growing-sprig";
 import { QuizChoice, type ChoiceState } from "./quiz-choice";
@@ -336,9 +337,13 @@ function QuestionPage({
   };
   const locked = (i: number) =>
     answer.solved || picked !== null || answer.tried.includes(i);
+  const root = useRef<HTMLDivElement>(null);
+  useChoiceKeys(root, question.choices.length, (i) => {
+    if (!locked(i)) onPick(i);
+  });
 
   return (
-    <div className="mx-auto max-w-[36rem] pt-2">
+    <div ref={root} className="mx-auto max-w-[36rem] pt-2">
       <div className="flex items-start gap-4">
         <div className="min-w-0 flex-1">
           <p className="type-ui-overline text-ink-muted">

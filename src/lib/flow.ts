@@ -11,6 +11,8 @@ import { useEffect, useRef, type RefObject } from "react";
 export type FlowState = {
   /** There is more inside this step: Continue moves within it. */
   more: boolean;
+  /** Continue waits: the reader has to do something first (answer). */
+  wait?: boolean;
   /** Back moves within it, not to the previous step. */
   back: boolean;
   /** Continue's label while there is more, e.g. "Next card". */
@@ -37,7 +39,7 @@ export function useFlowTarget(
   useEffect(() => {
     go.current = state.go;
   });
-  const { more, back, label, sub, at, count } = state;
+  const { more, wait, back, label, sub, at, count } = state;
   useEffect(() => {
     const el = root.current;
     if (!el) return;
@@ -45,13 +47,14 @@ export function useFlowTarget(
       el.setAttribute(`data-flow${name}`, value);
     set("", "");
     set("-more", more ? "1" : "");
+    set("-wait", wait ? "1" : "");
     set("-back", back ? "1" : "");
     set("-label", label);
     set("-sub", sub ?? "");
     set("-at", at === undefined ? "" : String(at));
     set("-count", count === undefined ? "" : String(count));
     el.dispatchEvent(new CustomEvent(FLOW_CHANGE, { bubbles: true }));
-  }, [root, more, back, label, sub, at, count]);
+  }, [root, more, wait, back, label, sub, at, count]);
   useEffect(() => {
     const el = root.current;
     if (!el) return;
@@ -70,6 +73,7 @@ export function readFlow(
   if (!el) return null;
   return {
     more: el.dataset.flowMore === "1",
+    wait: el.dataset.flowWait === "1",
     back: el.dataset.flowBack === "1",
     label: el.dataset.flowLabel ?? "",
     sub: el.dataset.flowSub || undefined,

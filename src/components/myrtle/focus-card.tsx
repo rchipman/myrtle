@@ -145,7 +145,9 @@ export function FocusCard({
           <span
             aria-hidden
             className={cn(
-              "absolute top-1/2 right-0 size-2 -translate-y-1/2 rotate-45 rounded-[1px] border-[1.5px] transition-colors duration-300",
+              "absolute top-1/2 right-0 -translate-y-1/2 rotate-45 rounded-[1px] border-[1.5px] transition-[width,height,background-color,border-color] duration-300 motion-reduce:transition-none",
+              // As big again as the bar is thick: it grows with the current step.
+              i === at ? "size-3" : "size-2",
               i < at
                 ? "border-ink-muted bg-ink-muted"
                 : i === at && (!parts || parts.at === parts.count - 1)

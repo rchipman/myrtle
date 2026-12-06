@@ -5,7 +5,8 @@
  * hold on to, and the question comes back once more at the end of the step
  * ("Let's go over this once more"), so the reader leaves on a right answer.
  * Back and Continue (session-steps) move through the questions via the flow
- * protocol in lib/flow.ts; a question can be skipped, nothing is gated.
+ * protocol in lib/flow.ts; Continue waits for an answer (no skipping), and
+ * keys 1 to 4 (or A to D) answer.
  *
  * As an idea's checkpoint on a Path (`checkpoint`), a miss doesn't come back
  * on its own: after the answer and why, the reader can go back to the idea,
@@ -131,11 +132,8 @@ function Round({
   useFlowTarget(root, {
     more: !atEnd,
     back: pos > 0,
-    label: answered
-      ? pos === turns.length - 1
-        ? "See how you did"
-        : "Next question"
-      : "Skip for now",
+    wait: !atEnd && !answered,
+    label: pos === turns.length - 1 ? "See how you did" : "Next question",
     sub: atEnd ? undefined : `${pos + 1} of ${turns.length}`,
     at: Math.min(pos, turns.length - 1),
     count: turns.length,
@@ -208,6 +206,7 @@ function Round({
           <QuestionCard
             quiz={t.quiz}
             question={t.question}
+            keys={i === pos}
             onAnswer={(ok) => answer(i, ok)}
             refPanel={
               results[i] === false ? (
