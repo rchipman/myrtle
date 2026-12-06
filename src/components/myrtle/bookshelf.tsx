@@ -3,8 +3,9 @@
  * The Read shelf: all 66 books as spines in Bible order, grouped by genre,
  * on one shelf that scrolls sideways. A book Myrtle has written is a link:
  * taking it slides the spine up off the shelf, then the book opens full
- * screen in focus mode (/read/[book]/open). Books not yet written stand quiet
- * on the shelf, so the whole Bible is always in view.
+ * screen in focus mode (/read/[book]/open), where the reader picks the key
+ * ideas or the Bible text. Books without key ideas yet stand quieter on the
+ * shelf and open straight into the Bible text, so the whole Bible is here.
  *
  * Coming back from a book (/read#mark) brings its spine into view.
  */
@@ -13,6 +14,7 @@ import { useRouter } from "next/navigation";
 import { ChevronLeft, ChevronRight } from "lucide-react";
 import { useEffect, useRef, useState } from "react";
 import type { ShelfGroup } from "@/lib/content/shelf";
+import { bibleHref } from "@/lib/bible/bible-href";
 import { cn } from "@/lib/cn";
 
 const TONES = ["spine-tone-0", "spine-tone-1", "spine-tone-2"];
@@ -106,14 +108,17 @@ export function Bookshelf({ groups }: { groups: ShelfGroup[] }) {
                     if (!id)
                       return (
                         <li key={b.osis}>
-                          <span
+                          <Link
+                            href={bibleHref(b.osis, 1)}
                             style={style}
-                            title={`${b.name}: not written yet`}
+                            title={`${b.name}: read the Bible text`}
                             className="spine spine-unwritten"
                           >
                             <span className="spine-title">{b.name}</span>
-                            <span className="sr-only">, not written yet</span>
-                          </span>
+                            <span className="sr-only">
+                              : no key ideas yet, read the Bible text
+                            </span>
+                          </Link>
                         </li>
                       );
                     const href = `/read/${id}/open`;
@@ -176,7 +181,8 @@ export function Bookshelf({ groups }: { groups: ShelfGroup[] }) {
         </div>
       </div>
       <p className="mt-(--space-5) type-ui-body text-ink-muted">
-        The darker spines are written. Pick one to take it off the shelf.
+        The darker books have key ideas as well as the Bible text. The lighter
+        ones open straight into the text.
       </p>
     </div>
   );

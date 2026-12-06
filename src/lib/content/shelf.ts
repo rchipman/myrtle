@@ -12,6 +12,8 @@ import { getContent, visibleBooks, visibleIdeas } from "./site-content";
 
 export type OpenBook = {
   id: string;
+  /** The book's OSIS id, for the reader: "Deut". */
+  osis: string;
   title: string;
   draft: boolean;
   genre: string;
@@ -94,6 +96,7 @@ export function openBook(b: Book): OpenBook {
   const ideas = visibleIdeas(b.id);
   return {
     id: b.id,
+    osis: b.osis,
     title: b.title,
     draft: b.status === "draft",
     genre: GENRE_LABEL[b.genre],

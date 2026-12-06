@@ -3,7 +3,11 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ArrowLeft, ArrowRight } from "lucide-react";
 import { BookPages } from "@/components/myrtle/book-pages";
-import { BookSpread, CastSpread } from "@/components/myrtle/book-spread";
+import {
+  BookSpread,
+  CastSpread,
+  DiveInSpread,
+} from "@/components/myrtle/book-spread";
 import { EscapeTo } from "@/components/shell/escape-to";
 import { FocusBar } from "@/components/shell/focus-bar";
 import { openBook } from "@/lib/content/shelf";
@@ -32,7 +36,8 @@ export const instant = false;
  * A book taken down from the Read shelf, open full screen in focus mode: the
  * top bar puts it back (X or Escape returns to its place on the shelf), the
  * spreads fill the page, and the bottom bar moves along the shelf, turns the
- * page, and on the last spread starts reading at the first idea.
+ * page, and the last spread offers the two ways in: the key ideas or the
+ * Bible text itself.
  */
 export default async function Page({ params }: PageProps<"/read/[book]/open">) {
   const found = visibleBook((await params).book);
@@ -43,7 +48,6 @@ export default async function Page({ params }: PageProps<"/read/[book]/open">) {
   const prev = shelf[at - 1];
   const next = shelf[at + 1];
   const back = `/read#${book.id}`;
-  const first = book.ideas[0];
 
   return (
     <div className="flex min-h-dvh flex-col">
@@ -59,7 +63,6 @@ export default async function Page({ params }: PageProps<"/read/[book]/open">) {
       </FocusBar>
 
       <BookPages
-        start={first ? `/read/${book.id}/open/${first.id}` : `/read/${book.id}`}
         pages={[
           {
             id: "about",
@@ -75,6 +78,11 @@ export default async function Page({ params }: PageProps<"/read/[book]/open">) {
                 },
               ]
             : []),
+          {
+            id: "dive-in",
+            label: "How to dive in",
+            spread: <DiveInSpread book={book} />,
+          },
         ]}
         after={
           <p className="mt-(--space-4) text-center type-ui-caption text-ink-muted">

@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { BOOKS, type Testament } from "@/lib/bible/books";
 import { bibleHref } from "@/lib/bible/bible-href";
+import { ChapterGrid } from "@/components/bible/chapter-grid";
 
 export const metadata: Metadata = {
   title: "The Bible",
@@ -40,22 +41,7 @@ export default function Page() {
                   {b.name}
                 </Link>
                 {b.chapters > 1 && (
-                  <ol
-                    aria-label={`${b.name} chapters`}
-                    className="mt-1.5 flex flex-wrap gap-1"
-                  >
-                    {Array.from({ length: b.chapters }, (_, i) => (
-                      <li key={i}>
-                        <Link
-                          href={bibleHref(b.osis, i + 1)}
-                          aria-label={`${b.name} ${i + 1}`}
-                          className="inline-flex size-7 items-center justify-center rounded-sm font-sans text-xs text-ink-muted tabular-nums hover:bg-ink/5 hover:text-ink focus-visible:outline-2 focus-visible:outline-focus"
-                        >
-                          {i + 1}
-                        </Link>
-                      </li>
-                    ))}
-                  </ol>
+                  <ChapterGrid osis={b.osis} className="mt-1.5" />
                 )}
               </li>
             ))}

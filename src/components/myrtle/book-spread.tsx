@@ -1,4 +1,10 @@
 import Link from "next/link";
+import { ArrowRight, BookOpen, Sparkles } from "lucide-react";
+import { ChapterGrid } from "@/components/bible/chapter-grid";
+import { BOOK_BY_OSIS } from "@/lib/bible/books";
+import { bibleHref } from "@/lib/bible/bible-href";
+import { FOCUS_PRIMARY } from "@/lib/ui";
+import { FocusStart } from "./focus-start";
 import { DatedText } from "./date-chip";
 import { BookArt } from "./book-art";
 import { CertaintyBadge } from "./certainty-badge";
@@ -68,6 +74,13 @@ export function BookSpread({ book }: { book: OpenBook }) {
           {book.readingMinutes} min read · {book.ideas.length}{" "}
           {book.ideas.length === 1 ? "idea" : "ideas"}
         </p>
+        <a
+          href="#dive-in"
+          className="mt-(--space-3) inline-flex min-h-10 items-center gap-2 rounded-pill border border-rule-strong px-4 type-ui-label text-ink hover:border-ink hover:bg-ink/5 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus"
+        >
+          Choose how to dive in: key ideas or the Bible text
+          <ArrowRight aria-hidden className="size-4" />
+        </a>
 
         {book.parts.length > 0 && (
           <>
@@ -215,5 +228,72 @@ function CastList({ book, cast }: { book: string; cast: CastMember[] }) {
         </li>
       ))}
     </ul>
+  );
+}
+
+/**
+ * The last spread: how to dive in. The left page starts the key ideas in
+ * focus reading (or picks up at the next unread one); the right page opens
+ * the book's own text in the reader, at chapter 1 or any chapter.
+ */
+export function DiveInSpread({ book }: { book: OpenBook }) {
+  const chapters = BOOK_BY_OSIS.get(book.osis)?.chapters ?? 0;
+  const n = book.ideas.length;
+  return (
+    <section aria-labelledby="dive-in" className="book-spread">
+      <div className="book-page book-page-left flex flex-col">
+        <p className="type-ui-overline text-ink-muted">How to dive in</p>
+        <h2 id="dive-in" className="mt-(--space-1) type-headline-l">
+          The key ideas
+        </h2>
+        <p className="mt-(--space-3) max-w-prose type-lead text-pretty text-ink-muted">
+          {book.title} told as {n} {n === 1 ? "idea" : "ideas"}, one at a time.
+          Each has its passage, a few questions and a card to collect for your{" "}
+          {book.title} deck.
+        </p>
+        <ol className="mt-(--space-4) space-y-1 font-reading text-[1.0625rem] text-ink">
+          {book.ideas.slice(0, 6).map((idea, i) => (
+            <li key={idea.id} className="flex gap-3">
+              <span className="w-5 text-right text-ink-muted tabular-nums">
+                {i + 1}
+              </span>
+              <Link
+                href={`/read/${book.id}/open/${idea.id}`}
+                className="underline decoration-transparent underline-offset-4 hover:decoration-rule-strong"
+              >
+                {idea.title}
+              </Link>
+            </li>
+          ))}
+          {n > 6 && (
+            <li className="pl-8 type-ui-caption text-ink-muted">
+              and {n - 6} more
+            </li>
+          )}
+        </ol>
+        <div className="mt-auto flex flex-wrap items-center gap-(--space-2) pt-(--space-5)">
+          <Sparkles aria-hidden className="size-4 text-ink-muted" />
+          <FocusStart book={book.id} ideas={book.ideas} />
+        </div>
+      </div>
+
+      <div className="book-page book-page-right flex flex-col">
+        <p className="type-ui-overline text-ink-muted">Or</p>
+        <h2 className="mt-(--space-1) type-headline-l">The Bible text</h2>
+        <p className="mt-(--space-3) max-w-prose type-lead text-pretty text-ink-muted">
+          Read {book.title} itself, {chapters}{" "}
+          {chapters === 1 ? "chapter" : "chapters"}, with every person and place
+          it names explained as you go.
+        </p>
+        <ChapterGrid osis={book.osis} size="lg" className="mt-(--space-4)" />
+        <div className="mt-auto flex flex-wrap items-center gap-(--space-2) pt-(--space-5)">
+          <BookOpen aria-hidden className="size-4 text-ink-muted" />
+          <Link href={bibleHref(book.osis, 1)} className={FOCUS_PRIMARY}>
+            Start at chapter 1
+            <ArrowRight aria-hidden className="size-4" />
+          </Link>
+        </div>
+      </div>
+    </section>
   );
 }

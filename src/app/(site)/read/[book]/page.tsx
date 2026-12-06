@@ -2,7 +2,8 @@ import type { Metadata } from "next";
 import { DatedText } from "@/components/myrtle/date-chip";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { ArrowRight, BookOpen } from "lucide-react";
+import { ArrowRight, BookOpen, ScrollText } from "lucide-react";
+import { ChapterGrid } from "@/components/bible/chapter-grid";
 import { BookArt } from "@/components/myrtle/book-art";
 import { CertaintyBadge } from "@/components/myrtle/certainty-badge";
 import { Disclosure } from "@/components/myrtle/disclosure";
@@ -165,6 +166,10 @@ export default async function Page({ params }: PageProps<"/read/[book]">) {
               <BookOpen aria-hidden className="size-4" />
               Open the book
             </Link>
+            <a href="#chapters" className={FOCUS_QUIET}>
+              <ScrollText aria-hidden className="size-4" />
+              Read the Bible text
+            </a>
           </div>
         </div>
       </header>
@@ -365,6 +370,22 @@ export default async function Page({ params }: PageProps<"/read/[book]">) {
           </section>
         ))}
       </div>
+
+      {/* The book's own text, chapter by chapter, in the reader. */}
+      <section
+        id="chapters"
+        aria-labelledby="chapters-title"
+        className="mt-(--space-7) scroll-mt-28"
+      >
+        <h2 id="chapters-title" className={OVERLINE}>
+          Read {book.title} itself
+        </h2>
+        <p className="mt-(--space-2) max-w-2xl font-read text-read--1 leading-read text-ink-muted">
+          The whole text, chapter by chapter, with every person and place it
+          names explained as you go.
+        </p>
+        <ChapterGrid osis={book.osis} size="lg" className="mt-(--space-3)" />
+      </section>
 
       {review && (
         <section aria-labelledby="book-review-open" className="mt-(--space-7)">

@@ -15,8 +15,8 @@ export default function Page() {
       <header className="max-w-2xl py-6">
         <h1 className="type-headline-l">Read</h1>
         <p className="mt-3 type-lead text-ink-muted">
-          The whole Bible on one shelf. Take a book down to see who wrote it,
-          when and where, the oldest copies we have, and its big ideas.
+          The whole Bible on one shelf. Take a book down, then choose how to
+          dive in: its key ideas one at a time, or the Bible text itself.
         </p>
         <p className="mt-3 type-ui-body text-ink-muted">
           Looking for a name or a word?{" "}

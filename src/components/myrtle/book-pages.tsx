@@ -1,5 +1,4 @@
 "use client";
-import Link from "next/link";
 import { ArrowLeft, ArrowRight } from "lucide-react";
 import { useEffect, useRef, useState, type ReactNode } from "react";
 import { cn } from "@/lib/cn";
@@ -7,21 +6,18 @@ import { FOCUS_PRIMARY, FOCUS_QUIET } from "@/lib/ui";
 
 /**
  * The opened book's spreads, one at a time, with the bottom bar that moves
- * through them. Its main button turns the page until the last spread, where
- * it becomes "Start reading"; past the first spread a quiet button turns
+ * through them. Its main button turns the page until the last spread, which
+ * holds its own ways in; past the first spread a quiet button turns
  * back. Turning forward, the new left page swings over from the fold;
  * turning back, the right page does. The page is kept in the hash (#people)
  * so a reload lands on it, and the arrow keys turn too.
  */
 export function BookPages({
   pages,
-  start,
   shelf,
   after,
 }: {
   pages: Array<{ id: string; label: string; spread: ReactNode }>;
-  /** Where "Start reading" goes: the first idea in focus. */
-  start: string;
   /** Previous and next book along the shelf, at the start of the bar. */
   shelf: ReactNode;
   /** Under the spread. */
@@ -79,9 +75,12 @@ export function BookPages({
         ref={top}
         tabIndex={-1}
         aria-label={`${pages[at].label}, page ${at + 1} of ${pages.length}`}
-        className="mx-auto w-full max-w-6xl flex-1 py-(--space-5) outline-none"
+        className="mx-auto flex w-full max-w-6xl flex-1 flex-col py-(--space-5) outline-none"
       >
-        <div key={at} className={cn(turn && `book-turn-${turn}`)}>
+        <div
+          key={at}
+          className={cn("flex flex-1 flex-col", turn && `book-turn-${turn}`)}
+        >
           {pages[at].spread}
         </div>
         {after}
@@ -105,7 +104,7 @@ export function BookPages({
                 <span className="max-sm:hidden">{prev.label}</span>
               </button>
             )}
-            {next ? (
+            {next && (
               <button
                 type="button"
                 onClick={() => go(at + 1)}
@@ -115,14 +114,6 @@ export function BookPages({
                 {next.label}
                 <ArrowRight aria-hidden className="size-4" />
               </button>
-            ) : (
-              <Link
-                href={start}
-                className={`${FOCUS_PRIMARY} whitespace-nowrap`}
-              >
-                Start reading
-                <ArrowRight aria-hidden className="size-4" />
-              </Link>
             )}
           </span>
         </nav>
