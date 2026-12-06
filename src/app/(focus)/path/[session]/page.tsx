@@ -7,11 +7,12 @@ import { DropCapParagraph, splitDropCap } from "@/components/myrtle/drop-cap";
 import { ProseText } from "@/components/myrtle/prose-text";
 import { ChartLocator } from "@/components/myrtle/chart-locator";
 import { EntityChip } from "@/components/myrtle/entity-chip";
-import { IdeaCards } from "@/components/myrtle/idea-cards";
+import { IdeaCards, IdeaFurther } from "@/components/myrtle/idea-cards";
 import { ideaProse } from "@/components/myrtle/idea-prose";
 import { PassageReader } from "@/components/myrtle/passage-reader";
 import { ReadMark, ReadTracker } from "@/components/progress/reading";
 import {
+  IdeaCheckpoint,
   NextStep,
   Reflection,
   SessionCheck,
@@ -27,7 +28,7 @@ import { SceneVignette } from "@/components/myrtle/scene";
 import { OutsidePicture } from "@/components/myrtle/outside-picture";
 import { formatRef, isValidRef } from "@/lib/bible/reference";
 import { ideaCardArt } from "@/lib/card-art";
-import { cardVerse, questionVerses } from "@/lib/check-items";
+import { cardVerse, ideaCheckItems, questionVerses } from "@/lib/check-items";
 import { displayFace } from "@/lib/card-faces";
 import { isVisible } from "@/lib/content/load";
 import { PathProvider } from "@/components/path/path-context";
@@ -146,20 +147,6 @@ export default async function Page({ params }: PageProps<"/path/[session]">) {
   const verseOf = (idea: string) => cardVerse(idea, allFaces);
   const versesFor = questionVerses;
 
-  // The quizzes for the session's ideas (the cards), in reading order.
-  const quizzes = ideas.flatMap((k) => {
-    const q = ideaQuiz(k.book, k.id);
-    return q && session.quizzes.includes(q.id)
-      ? [
-          {
-            quiz: quizView(q),
-            title: k.title,
-            verse: verseOf(k.id),
-            verses: versesFor(q),
-          },
-        ]
-      : [];
-  });
   const faces = allFaces
     .filter((f) => session.ideas.includes(f.idea))
     .map(displayFace);
@@ -188,6 +175,46 @@ export default async function Page({ params }: PageProps<"/path/[session]">) {
     title: nextSession.title,
     era: eraLabel(nextSession.era),
     minutes: nextSession.minutes,
+  };
+
+  // Each idea's checkpoint: its questions right after its cards. Every one
+  // right earns the card and opens Go further.
+  const checkpoint = (k: (typeof ideas)[number], i: number): SessionStep[] => {
+    const q = ideaQuiz(k.book, k.id);
+    if (!q || !session.quizzes.includes(q.id)) return [];
+    const items = ideaCheckItems(k.book, k);
+    if (items.length === 0) return [];
+    const prefix = `${session.id}-${k.id}`;
+    return [
+      {
+        id: `check-${i + 1}`,
+        label: ideas.length > 1 ? `Check ${i + 1}` : "Check",
+        title: "Earn the card",
+        kicker: (
+          <span>
+            Checkpoint · idea {i + 1} of {ideas.length} · {k.title}
+          </span>
+        ),
+        content: (
+          <IdeaCheckpoint
+            session={session.id}
+            idea={k.id}
+            items={items}
+            face={faces.find((f) => f.idea === k.id)}
+            ideaHref={`#read-${i + 1}`}
+            further={
+              <IdeaFurther
+                idea={k}
+                idPrefix={prefix}
+                chips={ideaProse(k, `${prefix}-further`)}
+                sources={sourcesById(claimSourceIds(k.claims))}
+                nested
+              />
+            }
+          />
+        ),
+      },
+    ];
   };
 
   const scene = eraSceneId(session.era);
@@ -226,41 +253,45 @@ export default async function Page({ params }: PageProps<"/path/[session]">) {
         </>
       ),
     },
-    ...ideas.map((k, i): SessionStep => ({
-      id: `read-${i + 1}`,
-      label: ideas.length > 1 ? `Read ${i + 1}` : "Read",
-      title: k.title,
-      kicker: (
-        <>
-          <span>
-            Read · idea {i + 1} of {ideas.length} · {k.bookTitle}
-          </span>
-          <ReadMark idea={k.id} />
-        </>
-      ),
-      content: (
-        <>
-          <ReadTracker idea={k.id} book={k.book}>
-            <IdeaCards
-              idea={k}
-              idPrefix={`${session.id}-${k.id}`}
-              chips={ideaProse(k, `${session.id}-${k.id}`)}
-              art={ideaCardArt(k.book, k.id, taggedEntities(k.tags))}
-              sources={sourcesById(claimSourceIds(k.claims))}
-              nested
-            />
-          </ReadTracker>
-          <p className="mt-(--space-3) type-ui-caption">
-            <Link
-              href={`/read/${k.book}/${k.id}`}
-              className="text-ink underline decoration-rule-strong underline-offset-4 hover:decoration-ink"
-            >
-              Open the full idea in {k.bookTitle}
-            </Link>
-          </p>
-        </>
-      ),
-    })),
+    ...ideas.flatMap((k, i): SessionStep[] => [
+      {
+        id: `read-${i + 1}`,
+        label: ideas.length > 1 ? `Read ${i + 1}` : "Read",
+        title: k.title,
+        kicker: (
+          <>
+            <span>
+              Read · idea {i + 1} of {ideas.length} · {k.bookTitle}
+            </span>
+            <ReadMark idea={k.id} />
+          </>
+        ),
+        content: (
+          <>
+            <ReadTracker idea={k.id} book={k.book}>
+              <IdeaCards
+                idea={k}
+                idPrefix={`${session.id}-${k.id}`}
+                chips={ideaProse(k, `${session.id}-${k.id}`)}
+                art={ideaCardArt(k.book, k.id, taggedEntities(k.tags))}
+                sources={sourcesById(claimSourceIds(k.claims))}
+                nested
+                withFurther={false}
+              />
+            </ReadTracker>
+            <p className="mt-(--space-3) type-ui-caption">
+              <Link
+                href={`/read/${k.book}/${k.id}`}
+                className="text-ink underline decoration-rule-strong underline-offset-4 hover:decoration-ink"
+              >
+                Open the full idea in {k.bookTitle}
+              </Link>
+            </p>
+          </>
+        ),
+      },
+      ...checkpoint(k, i),
+    ]),
     ...(seeIt
       ? [
           {
@@ -323,16 +354,16 @@ export default async function Page({ params }: PageProps<"/path/[session]">) {
           },
         ]
       : []),
-    ...(quizzes.length || faces.length
+    ...(Object.keys(pool).length || faces.length
       ? [
           {
-            id: "check",
-            label: "Check",
-            title: "Check your understanding",
+            id: "review",
+            label: "Review",
+            title: "Review",
             content: (
               <SessionCheck
                 session={session.id}
-                quizzes={quizzes}
+                quizzes={[]}
                 pool={pool}
                 faces={faces}
               />

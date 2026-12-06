@@ -42,6 +42,8 @@ export type IdeaCardsProps = {
   nested?: boolean;
   /** Preload the first card's image (when the cards are the top of the page). */
   preloadFirst?: boolean;
+  /** End the deck with the "Go further" card (the Path shows it after the checkpoint instead). */
+  withFurther?: boolean;
   className?: string;
 };
 
@@ -51,6 +53,44 @@ export type IdeaCardsProps = {
  * and the deck/stack switch is CSS (`.idea-deck`), so it can sit on the idea
  * page or inside a Path session. All text is inside one `ReadingSurface`.
  */
+/** Whether an idea has anything to go further with. */
+export const hasFurther = (idea: IdeaCardsProps["idea"]) =>
+  idea.whereToRead.length > 0 ||
+  idea.deeper.length > 0 ||
+  idea.claims.length > 0;
+
+/** The passages show the words of Jesus in gold. */
+const speaks = (idea: IdeaCardsProps["idea"]) =>
+  idea.whereToRead.some(
+    (r) => isValidRef(r) && getPassage("BSB", r).some((v) => v.wj?.length),
+  );
+
+/**
+ * An idea's Go further on its own, outside the deck: on the Path it opens
+ * after the idea's checkpoint, once the card is earned.
+ */
+export function IdeaFurther({
+  idea,
+  chips,
+  sources,
+  idPrefix = idea.id,
+  nested = false,
+}: Pick<IdeaCardsProps, "idea" | "chips" | "sources" | "idPrefix" | "nested">) {
+  if (!hasFurther(idea)) return null;
+  return (
+    <GoFurther
+      idea={idea}
+      idPrefix={idPrefix}
+      nested={nested}
+      deeper={(i) =>
+        chips?.deeper[i] ?? <ProseText segments={idea.deeper[i]} />
+      }
+      sources={sources}
+      legend={speaks(idea)}
+    />
+  );
+}
+
 export function IdeaCards({
   idea,
   chips,
@@ -59,19 +99,15 @@ export function IdeaCards({
   idPrefix = idea.id,
   preloadFirst = false,
   nested = false,
+  withFurther = true,
   className,
 }: IdeaCardsProps) {
-  const further =
-    idea.whereToRead.length > 0 ||
-    idea.deeper.length > 0 ||
-    idea.claims.length > 0;
+  const further = withFurther && hasFurther(idea);
   const cards = buildCards(idea, { further });
   const quoteSegs = idea.quotes.map((q) => quoteSegments(q));
   // The passages show the words of Jesus in gold; if any do, say so by them.
   // (A quote card with gold carries its own key: see QuoteBlock.)
-  const passagesSpeak = idea.whereToRead.some(
-    (r) => isValidRef(r) && getPassage("BSB", r).some((v) => v.wj?.length),
-  );
+  const passagesSpeak = speaks(idea);
   const images = assignCardImages(cards, art);
 
   const body = (i: number) =>

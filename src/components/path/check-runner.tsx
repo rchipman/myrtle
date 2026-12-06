@@ -7,12 +7,16 @@
  * Back and Continue (session-steps) move through the questions via the flow
  * protocol in lib/flow.ts; a question can be skipped, nothing is gated.
  *
+ * As an idea's checkpoint on a Path (`checkpoint`), a miss doesn't come back
+ * on its own: after the answer and why, the reader can go back to the idea,
+ * take the quiz again, or read the whole chapter the answer comes from.
+ *
  * Feedback tone (docs/STYLE_GUIDE.md): "Not quite.", never "Wrong"; count
  * what is done; nothing earned is taken away.
  */
 import Link from "next/link";
 import { useEffect, useRef, useState, type ReactNode } from "react";
-import { RotateCcw } from "lucide-react";
+import { ArrowLeft, BookOpen, RotateCcw } from "lucide-react";
 import {
   QuestionCard,
   type QuestionView,
@@ -32,7 +36,12 @@ export type CheckItem = {
   where?: { title: string; href: string };
   /** The idea card's verse: shown after a miss as the thing to remember. */
   verse?: { text: string; refLabel: string };
+  /** The whole chapter the answer comes from, in the Bible reader. */
+  chapter?: { label: string; href: string };
 };
+
+/** An idea's checkpoint: where "Back to the idea" goes. */
+export type Checkpoint = { ideaHref: string };
 
 type Turn = CheckItem & { again: boolean };
 
@@ -40,13 +49,19 @@ export function CheckRunner({
   items,
   earlier,
   done,
+  checkpoint,
 }: {
   /** This session's questions, then any due from earlier sessions. */
   items: CheckItem[];
   /** How many of `items` (at the end) are from earlier sessions. */
   earlier: number;
   /** Shown when the last question is answered: the score and the cards. */
-  done: (score: { right: number; total: number }) => ReactNode;
+  done: (score: {
+    right: number;
+    total: number;
+    restart: () => void;
+  }) => ReactNode;
+  checkpoint?: Checkpoint;
 }) {
   const [round, setRound] = useState(0);
   return (
@@ -55,6 +70,7 @@ export function CheckRunner({
       items={items}
       earlier={earlier}
       done={done}
+      checkpoint={checkpoint}
       restart={() => setRound((r) => r + 1)}
     />
   );
@@ -64,11 +80,13 @@ function Round({
   items,
   earlier,
   done,
+  checkpoint,
   restart,
 }: {
   items: CheckItem[];
   earlier: number;
-  done: (score: { right: number; total: number }) => ReactNode;
+  done: Parameters<typeof CheckRunner>[0]["done"];
+  checkpoint?: Checkpoint;
   restart: () => void;
 }) {
   const root = useRef<HTMLDivElement>(null);
@@ -96,7 +114,8 @@ function Round({
       return next;
     });
     const t = turns[i];
-    if (!ok && !t.again) setTurns((ts) => [...ts, { ...t, again: true }]);
+    if (!ok && !t.again && !checkpoint)
+      setTurns((ts) => [...ts, { ...t, again: true }]);
   }
 
   function go(dir: 1 | -1) {
@@ -169,13 +188,16 @@ function Round({
           aria-label={`Question ${i + 1} of ${turns.length}`}
           className="step-in outline-none"
         >
-          <p className="mb-(--space-2) type-ui-overline text-ink-muted">
-            {t.again
-              ? "Once more"
-              : i >= firstEarlier
-                ? "From an earlier session"
-                : t.from}
-          </p>
+          {/* At a checkpoint the step's heading already names the idea. */}
+          {!checkpoint && (
+            <p className="mb-(--space-2) type-ui-overline text-ink-muted">
+              {t.again
+                ? "Once more"
+                : i >= firstEarlier
+                  ? "From an earlier session"
+                  : t.from}
+            </p>
+          )}
           {t.again && (
             <p className="mb-(--space-3) font-reading text-lg leading-relaxed">
               Let&rsquo;s go over this once more.
@@ -187,7 +209,15 @@ function Round({
             onAnswer={(ok) => answer(i, ok)}
             refPanel={
               results[i] === false ? (
-                <Reinforce turn={t} />
+                checkpoint ? (
+                  <MissChoices
+                    turn={t}
+                    checkpoint={checkpoint}
+                    restart={restart}
+                  />
+                ) : (
+                  <Reinforce turn={t} />
+                )
               ) : results[i] && t.again ? (
                 <p className="text-sm text-ink-muted">
                   That one&rsquo;s yours now.
@@ -211,7 +241,7 @@ function Round({
 
       {atEnd && (
         <div className="step-in space-y-(--space-6)">
-          {firsts.length > 0 && (
+          {firsts.length > 0 && !checkpoint && (
             <div className="flex flex-wrap items-center gap-(--space-4)">
               <p className="font-reading text-lg leading-relaxed" role="status">
                 {right === firsts.length
@@ -228,7 +258,7 @@ function Round({
               </button>
             </div>
           )}
-          {done({ right, total: firsts.length })}
+          {done({ right, total: firsts.length, restart })}
         </div>
       )}
     </div>
@@ -256,6 +286,60 @@ function Reinforce({ turn }: { turn: Turn }) {
           ? "Hold on to that one. It'll come round again in a later review."
           : "Hold on to that. It comes back once more before this step ends."}
       </p>
+    </div>
+  );
+}
+
+const CHOICE =
+  "inline-flex min-h-11 items-center gap-2 rounded-pill border border-rule-strong px-4 type-ui-label text-ink hover:border-ink hover:bg-ink/5 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus";
+
+/**
+ * After a miss at a checkpoint: the verse to hold on to, then three ways to
+ * put it right: back to the idea, the quiz again, or the whole chapter.
+ */
+function MissChoices({
+  turn,
+  checkpoint,
+  restart,
+}: {
+  turn: Turn;
+  checkpoint: Checkpoint;
+  restart: () => void;
+}) {
+  return (
+    <div className="space-y-3">
+      {turn.verse && (
+        <blockquote className="border-l-2 border-rule-strong pl-4">
+          <p className="font-scripture text-[1.0625rem] leading-relaxed">
+            {turn.verse.text}
+          </p>
+          {turn.verse.refLabel !== turn.question.refLabel && (
+            <footer className="mt-1 text-sm text-ink-muted">
+              {turn.verse.refLabel}
+            </footer>
+          )}
+        </blockquote>
+      )}
+      <p className="text-sm text-ink-muted">
+        Get every question right to earn this idea&rsquo;s card. You can keep
+        going, or put this one right first:
+      </p>
+      <div className="flex flex-wrap gap-(--space-2)">
+        <a href={checkpoint.ideaHref} className={CHOICE}>
+          <ArrowLeft aria-hidden className="size-4" />
+          Back to the idea
+        </a>
+        <button type="button" onClick={restart} className={CHOICE}>
+          <RotateCcw aria-hidden className="size-4" />
+          Take the quiz again
+        </button>
+        {turn.chapter && (
+          <Link href={turn.chapter.href} className={CHOICE}>
+            <BookOpen aria-hidden className="size-4" />
+            Read {turn.chapter.label}
+          </Link>
+        )}
+      </div>
     </div>
   );
 }

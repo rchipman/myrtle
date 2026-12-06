@@ -2,7 +2,8 @@
 /**
  * The interactive parts of a Path session page (app/(focus)/path/[session]):
  * the step indicator, the "way back" capture for links out, the session's
- * status line, the Check step, the Reflect step and the Next step.
+ * status line, each idea's checkpoint, the Review step, the Reflect step and
+ * the Next step.
  *
  * Feedback tone (docs/STYLE_GUIDE.md): count what is done, never what is
  * missing as a fault; nothing earned is taken away; nothing is locked.
@@ -15,7 +16,7 @@ import {
   type MouseEvent,
   type ReactNode,
 } from "react";
-import { ArrowRight, Check } from "lucide-react";
+import { ArrowLeft, ArrowRight, Check, RotateCcw } from "lucide-react";
 import { Button, ButtonLink } from "@/components/myrtle/button";
 import { CollectibleCard } from "@/components/progress/collectible-card";
 import { countWord } from "@/components/progress/moments";
@@ -118,7 +119,119 @@ export function SessionStatus({ session }: { session: string }) {
   );
 }
 
-/* ---------- check ---------- */
+/* ---------- checkpoint ---------- */
+
+const QUIET =
+  "inline-flex min-h-11 items-center gap-2 rounded-pill border border-rule-strong px-4 type-ui-label text-ink hover:border-ink hover:bg-ink/5 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus";
+
+/**
+ * An idea's checkpoint on the Path: its questions one at a time, right after
+ * its cards. Every question right earns the idea's card for the deck, and
+ * opens Go further. A miss gives the answer and why, and offers the idea
+ * again, the quiz again, or the whole chapter (CheckRunner's checkpoint).
+ */
+export function IdeaCheckpoint({
+  session,
+  idea,
+  items,
+  face,
+  ideaHref,
+  further,
+}: {
+  session: string;
+  idea: string;
+  items: CheckItem[];
+  face?: CardFaceDisplay;
+  /** The idea's own step ("#read-1"). */
+  ideaHref: string;
+  /** The idea's Go further, opened once the card is earned. */
+  further?: ReactNode;
+}) {
+  const [fixed] = useState(items);
+  return (
+    <CheckRunner
+      items={fixed}
+      earlier={0}
+      checkpoint={{ ideaHref }}
+      done={({ right, total, restart }) => (
+        <CheckpointDone
+          session={session}
+          idea={idea}
+          face={face}
+          right={right}
+          total={total}
+          restart={restart}
+          ideaHref={ideaHref}
+          further={further}
+        />
+      )}
+    />
+  );
+}
+
+function CheckpointDone({
+  session,
+  idea,
+  face,
+  right,
+  total,
+  restart,
+  ideaHref,
+  further,
+}: {
+  session: string;
+  idea: string;
+  face?: CardFaceDisplay;
+  right: number;
+  total: number;
+  restart: () => void;
+  ideaHref: string;
+  further?: ReactNode;
+}) {
+  const p = usePathProgress();
+  const s = p?.sessions.find((x) => x.id === session);
+  // The card counts every question's latest answer, so a card earned on an
+  // earlier visit stays earned.
+  const earned =
+    !!s?.collected.includes(idea) || (total > 0 && right === total);
+  return (
+    <div className="space-y-(--space-6)">
+      <div role="status">
+        {earned ? (
+          <p className="font-reading text-lg leading-relaxed">
+            {right === total ? `Every one right: ${right} of ${total}. ` : ""}
+            This card is yours. It&rsquo;s in your deck in My Journey.
+          </p>
+        ) : (
+          <p className="font-reading text-lg leading-relaxed">
+            {right} of {total} right. Get every one right to earn this
+            idea&rsquo;s card.
+          </p>
+        )}
+      </div>
+      {!earned && (
+        <div className="flex flex-wrap gap-(--space-2)">
+          <button type="button" onClick={restart} className={QUIET}>
+            <RotateCcw aria-hidden className="size-4" />
+            Take the quiz again
+          </button>
+          <a href={ideaHref} className={QUIET}>
+            <ArrowLeft aria-hidden className="size-4" />
+            Back to the idea
+          </a>
+        </div>
+      )}
+      {face && (
+        <div className="max-w-xs">
+          <CollectibleCard face={face} collected={earned} heading="h4" />
+        </div>
+      )}
+      {earned && further && <div className={CARD}>{further}</div>}
+    </div>
+  );
+}
+
+/* ---------- review ---------- */
 
 export type ReviewPoolItem = {
   quiz: Pick<QuizView, "id" | "book" | "idea">;
@@ -128,9 +241,9 @@ export type ReviewPoolItem = {
 };
 
 /**
- * The session's questions one at a time (answer every question about an idea
- * right to collect its card), then up to three questions from earlier
- * sessions that are due for review, then the session's cards.
+ * The session's review: up to three questions from earlier sessions that are
+ * due, one at a time, then the session's cards. (Each idea's own questions
+ * are its checkpoint, right after its cards.)
  */
 export function SessionCheck({
   session,
@@ -177,6 +290,15 @@ export function SessionCheck({
     where: pool[k].where,
     verse: pool[k].verse,
   }));
+  if (own.length + due.length === 0)
+    return (
+      <>
+        <p className="mb-(--space-6) font-reading text-lg leading-relaxed">
+          Nothing from earlier sessions is due for review today.
+        </p>
+        <SessionCards session={session} faces={faces} />
+      </>
+    );
   return (
     <FixedCheck
       session={session}
