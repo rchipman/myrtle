@@ -13,7 +13,13 @@ export type ChapterData = {
   chapter: number;
   title?: string;
   headings?: Array<{ before: number; text: string }>;
-  verses: Array<{ v: number; text: string; omitted?: true }>;
+  /** `wj`: words of Jesus, [start, end) offsets into `text` (BSB only; see scripts/import-bible.ts). */
+  verses: Array<{
+    v: number;
+    text: string;
+    omitted?: true;
+    wj?: Array<[number, number]>;
+  }>;
 };
 
 const DATA = join(process.cwd(), "data/bible");
