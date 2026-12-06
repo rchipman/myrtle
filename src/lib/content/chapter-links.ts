@@ -8,6 +8,7 @@
 import "server-only";
 import { bookIndex } from "@/lib/bible/books";
 import { parseRef } from "@/lib/bible/reference";
+import { chapterXrefs, type CrossRef } from "@/lib/bible/xrefs";
 import {
   chapterNames,
   nameEntry,
@@ -67,6 +68,8 @@ export type ChapterLinks = {
   journeys: ChapterLink[];
   /** Where it echoes in films, books, songs and shows. */
   echoes: EchoView[];
+  /** The strongest cross-references out of the chapter (OpenBible.info). */
+  xrefs: CrossRef[];
   /** The book's own page in Read, when we have written it. */
   book?: ChapterLink;
   /** A painted scene of this chapter, where we have one. */
@@ -250,6 +253,7 @@ export function chapterLinks(osis: string, chapter: number): ChapterLinks {
     sessions,
     journeys,
     echoes,
+    xrefs: chapterXrefs(osis, chapter),
     ...(book && { book }),
   };
 }

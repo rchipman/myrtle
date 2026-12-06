@@ -11,6 +11,7 @@ import type {
   ChapterLinks,
   EchoView,
 } from "@/lib/content/chapter-links";
+import type { CrossRef } from "@/lib/bible/xrefs";
 
 const KIND: Record<CastMember["kind"], string> = {
   person: "Person",
@@ -104,6 +105,45 @@ function Echoes({ echoes }: { echoes: EchoView[] }) {
               </span>
             ))}
           </p>
+        </li>
+      ))}
+    </ul>
+  );
+}
+
+/**
+ * Where the chapter's verses lead elsewhere in the Bible: the passages readers
+ * most often link them to, grouped under the verse they start from, each with
+ * the opening of the verse it points to.
+ */
+function CrossRefs({ refs }: { refs: CrossRef[] }) {
+  const byVerse = new Map<number, CrossRef[]>();
+  for (const r of refs)
+    byVerse.set(r.from, [...(byVerse.get(r.from) ?? []), r]);
+  return (
+    <ul className="space-y-3">
+      {[...byVerse].map(([from, rs]) => (
+        <li key={from}>
+          <p className="type-ui-caption text-ink-muted tabular-nums">
+            Verse {from}
+          </p>
+          <ul className="mt-0.5 space-y-1">
+            {rs.map((r) => (
+              <li key={r.href}>
+                <Link
+                  href={r.href}
+                  className="-mx-2 block rounded-md px-2 py-1.5 hover:bg-ink/5 focus-visible:outline-2 focus-visible:outline-focus"
+                >
+                  <span className="type-ui-body text-ink underline decoration-rule-strong underline-offset-4">
+                    {r.label}
+                  </span>
+                  <span className="mt-0.5 block font-reading text-sm leading-snug text-ink-muted">
+                    {r.text}
+                  </span>
+                </Link>
+              </li>
+            ))}
+          </ul>
         </li>
       ))}
     </ul>
@@ -266,8 +306,15 @@ export function ChapterPanel({ links }: { links: ChapterLinks }) {
           <Cast members={links.places} />
         </Section>
       )}
+      {links.xrefs.length > 0 && (
+        <Section title="Elsewhere in the Bible">
+          <CrossRefs refs={links.xrefs} />
+        </Section>
+      )}
       <p className="mt-8 type-ui-caption text-ink-faint">
         Names from STEPBible.org (CC BY 4.0).
+        {links.xrefs.length > 0 &&
+          " Cross-references from OpenBible.info (CC BY 4.0), the ones its readers rate highest."}
       </p>
     </div>
   );
