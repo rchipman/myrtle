@@ -13,21 +13,28 @@ import { ReadingSurface } from "./reading-surface";
  */
 export function IdeaPage({
   picture,
+  stacked,
   children,
 }: {
   picture?: ReactNode;
+  /** The picture below the words at every width (the opening page, where
+   * there is no paragraph to sit beside). */
+  stacked?: boolean;
   children: ReactNode;
 }) {
   return (
     <ReadingSurface
       className={cn(
         picture &&
+          !stacked &&
           "md:grid md:grid-cols-[minmax(0,1fr)_minmax(0,20rem)] md:items-start md:gap-8",
       )}
     >
       <div className="min-w-0">{children}</div>
       {picture && (
-        <div className="mt-6 md:sticky md:top-2 md:mt-1">{picture}</div>
+        <div className={stacked ? "mt-6" : "mt-6 md:sticky md:top-2 md:mt-1"}>
+          {picture}
+        </div>
       )}
     </ReadingSurface>
   );
@@ -43,14 +50,20 @@ export function PagePicture({
   slot,
   tile,
   preload,
+  wide,
   className,
 }: {
   slot?: ArtSlot;
   tile?: CardImage;
   preload?: boolean;
+  /** Under the title on a wider screen: the painting kept whole, sized to fit the card. */
+  wide?: boolean;
   className?: string;
 }) {
-  const frame = "relative aspect-[16/11] w-full overflow-hidden rounded-md";
+  const frame = cn(
+    "relative aspect-[16/11] w-full overflow-hidden rounded-md",
+    wide && "md:aspect-[3/2] md:w-[min(100%,calc(min(26rem,38dvh)*1.5))]",
+  );
   const img = slot?.image;
   if (img) {
     const [fx, fy] = img.focus ?? [0.5, 0.5];
@@ -61,7 +74,11 @@ export function PagePicture({
             src={img.src}
             alt={img.alt}
             fill
-            sizes="(min-width: 48rem) 20rem, 100vw"
+            sizes={
+              wide
+                ? "(min-width: 48rem) 50rem, 100vw"
+                : "(min-width: 48rem) 20rem, 100vw"
+            }
             preload={preload}
             style={{ objectPosition: `${fx * 100}% ${fy * 100}%` }}
             className="object-cover"

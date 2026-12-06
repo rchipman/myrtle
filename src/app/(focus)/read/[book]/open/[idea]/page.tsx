@@ -80,12 +80,12 @@ export default async function Page({
   const prose = ideaProse(idea, idea.id);
   const slots = ideaPageArt(book.id, idea.id);
   const tiles = ideaCardArt(book.id, idea.id, taggedEntities(idea.tags)).tiles;
-  const picture = (n: number, preload = false) => {
+  const picture = (n: number, preload = false, wide = false) => {
     const slot = slots[n];
     // Without a manifest entry, the idea's own tiles stand in, in turn.
     const tile = slot?.image ? undefined : tiles[n % Math.max(tiles.length, 1)];
     return slot || tile ? (
-      <PagePicture slot={slot} tile={tile} preload={preload} />
+      <PagePicture slot={slot} tile={tile} preload={preload} wide={wide} />
     ) : null;
   };
 
@@ -140,7 +140,7 @@ export default async function Page({
   const questions = quiz?.questions.length ?? 0;
 
   const opening = (
-    <IdeaPage picture={picture(0, true)}>
+    <IdeaPage picture={picture(0, true, true)} stacked>
       <p className="type-ui-overline text-ink-muted">
         Idea {at} of {ideas.length} in {book.title}
       </p>
