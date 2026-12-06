@@ -22,6 +22,23 @@ review.
 - Marking a chapter read feeds progress, XP and streaks; a chapter read in a
   plan counts for the plan.
 
+## Highlights, saved verses and notes
+
+Rob's ask. Kept in the browser like progress (no accounts), carried by the
+progress export and import.
+
+- Select a verse (or a run of verses) to highlight it in one of a few quiet
+  tones from the theme (no raw colours; they must read in every theme and in
+  high contrast), save it, or add a note.
+- Notes are plain text, attached to a verse range, shown as a small marker
+  in the margin; tap it to read or edit.
+- A "Saved" shelf on My Journey: highlights and notes in Bible order, with
+  filters by book and tone, each opening the chapter at that verse.
+- Highlights and notes also work on the verses quoted in Read's idea cards
+  and Path sessions, since a quote is a verse range.
+- Keyed by translation-neutral verse references, so switching BSB and KJV
+  keeps them.
+
 ## X-ray, per chapter
 
 A panel beside the text (a sheet on phones), like Kindle's X-Ray:
@@ -77,5 +94,6 @@ hand for 31,000 verses: it comes from open datasets.
    cross-references) as a complete index.
 2. The chapter reader with underlines.
 3. X-ray (cast, places map, words, cross-references, go deeper).
-4. Reading plans and their progress.
-5. Study notes, book by book with M4.
+4. Highlights, saved verses and notes.
+5. Reading plans and their progress.
+6. Study notes, book by book with M4.
