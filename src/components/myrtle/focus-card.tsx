@@ -128,25 +128,29 @@ export function FocusCard({
       />
     </span>
   );
-  // The step being read through with parts inside it stays one segment,
-  // filled part of the way, with a dot under it for each part.
+  // Every segment has the same shape, so becoming the current one animates
+  // (wider, thicker, darker) rather than swapping in a new element. The step
+  // being read through with parts inside it stays one bar, filled part of the
+  // way, with a dot under it for each part.
   const segment = (i: number) => {
-    if (!part || i !== at) return bar(i <= at ? 1 : 0, i === at);
+    const parts = part && i === at ? part : null;
     return (
       <span className="relative block w-full">
-        {bar((part.at + 1) / part.count, true)}
-        <span aria-hidden className="absolute inset-x-0 top-full mt-1 flex">
-          {Array.from({ length: part.count }, (_, j) => (
-            <span key={j} className="flex flex-1 justify-center">
-              <span
-                className={cn(
-                  "size-1 rounded-full transition-colors duration-300",
-                  j === part.at ? "bg-ink" : "bg-rule-strong",
-                )}
-              />
-            </span>
-          ))}
-        </span>
+        {bar(parts ? (parts.at + 1) / parts.count : i <= at ? 1 : 0, i === at)}
+        {parts && (
+          <span aria-hidden className="absolute inset-x-0 top-full mt-1 flex">
+            {Array.from({ length: parts.count }, (_, j) => (
+              <span key={j} className="flex flex-1 justify-center">
+                <span
+                  className={cn(
+                    "size-1 rounded-full transition-colors duration-300",
+                    j === parts.at ? "bg-ink" : "bg-rule-strong",
+                  )}
+                />
+              </span>
+            ))}
+          </span>
+        )}
       </span>
     );
   };
