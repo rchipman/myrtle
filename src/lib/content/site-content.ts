@@ -355,6 +355,7 @@ export function quizView(quiz: Quiz): QuizView {
       answer: q.answer,
       explanation: q.explanation,
       refLabel: isValidRef(q.ref) ? formatRef(q.ref) : q.ref,
+      ...(q.page ? { page: q.page } : {}),
     })),
   };
 }

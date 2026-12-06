@@ -4,16 +4,17 @@
   "book": "ruth",
   "questions": [
     {
-      "id": "q1",
-      "prompt": "Why did Naomi urge her daughters-in-law to go back to their mothers' homes?",
+      "id": "q4",
+      "prompt": "What did Naomi urge Orpah and Ruth to do?",
       "choices": [
-        "She was angry with them for leaving Bethlehem",
-        "She had no more sons for them to marry and was too old to have another husband",
-        "She wanted to travel to Judah alone"
+        "Go back to their mothers' houses and start again",
+        "Come with her to Bethlehem and glean in the fields",
+        "Stay in Moab and keep their husbands' land"
       ],
-      "answer": 1,
-      "explanation": "Naomi says she has no sons in her womb to become their husbands and is too old to marry again (Ruth 1:11-13).",
-      "ref": "Ruth 1:11-13"
+      "answer": 0,
+      "explanation": "Naomi tells each of them to go back to her mother's house, and prays they will find rest in a new husband's home (Ruth 1:8-9).",
+      "ref": "Ruth 1:8-9",
+      "page": 2
     },
     {
       "id": "q2",
@@ -25,19 +26,21 @@
       ],
       "answer": 2,
       "explanation": "Ruth promises to go where Naomi goes, to take Naomi's people and God as her own, and to stay until death (Ruth 1:16-17).",
-      "ref": "Ruth 1:16-17"
+      "ref": "Ruth 1:16-17",
+      "page": 3
     },
     {
-      "id": "q3",
-      "prompt": "According to Naomi, where had Orpah gone?",
+      "id": "q5",
+      "prompt": "Why does Ruth's welcome in Israel stand out?",
       "choices": [
-        "To her people and her gods",
-        "To Bethlehem ahead of Naomi",
-        "To the household of a new husband in Judah"
+        "Moabites were Israel's closest allies at the time",
+        "Moab had a hard history with Israel, and Deuteronomy barred Moabites from the assembly",
+        "She was the first foreigner ever to live in Bethlehem"
       ],
-      "answer": 0,
-      "explanation": "Naomi tells Ruth that her sister-in-law has gone back to her people and her gods (Ruth 1:15).",
-      "ref": "Ruth 1:14-15"
+      "answer": 1,
+      "explanation": "Deuteronomy 23:3 barred Moabites from the assembly of the LORD, yet Ruth is welcomed and becomes David's great-grandmother.",
+      "ref": "Deut 23:3",
+      "page": 5
     }
   ],
   "status": "draft"

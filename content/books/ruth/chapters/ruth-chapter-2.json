@@ -5,39 +5,42 @@
   "questions": [
     {
       "id": "q1",
-      "prompt": "Whose field did Ruth happen to glean in?",
+      "prompt": "What did the foreman tell Boaz about Ruth?",
       "choices": [
-        "Naomi's own field",
-        "The field of Boaz, from the clan of Elimelech",
-        "A field belonging to the elders of Bethlehem"
+        "She was a widow of Bethlehem who had lost her land",
+        "She had asked to glean only at the edges, as the law allowed",
+        "She was a servant girl Naomi had sent out to earn wages",
+        "She was the Moabitess who came back with Naomi, and had worked since morning"
       ],
-      "answer": 1,
-      "explanation": "She happened to come to the part of the field belonging to Boaz, a relative from Elimelech's clan.",
-      "ref": "Ruth 2:3"
+      "answer": 3,
+      "explanation": "He said she was the Moabitess who returned with Naomi, that she had asked to glean among the sheaves, and that she had kept at it from morning with only a short rest.",
+      "ref": "Ruth 2:6-7"
     },
     {
       "id": "q2",
-      "prompt": "Why did Boaz say he had shown Ruth kindness?",
+      "prompt": "What did Boaz give Ruth at mealtime?",
       "choices": [
-        "He had heard all she had done for her mother-in-law",
-        "She was the daughter of a friend",
-        "She had paid to glean in his field"
+        "Bread and wine at his own table",
+        "Bread dipped in vinegar sauce, and roasted grain",
+        "Six measures of barley to take home",
+        "A share of the harvesters' wages"
       ],
-      "answer": 0,
-      "explanation": "Boaz had heard how she left her father, mother and homeland to stay with Naomi.",
-      "ref": "Ruth 2:11-12"
+      "answer": 1,
+      "explanation": "He invited her to dip her bread in the vinegar sauce and offered her roasted grain. She ate her fill and had some left over, which she took home to Naomi.",
+      "ref": "Ruth 2:14"
     },
     {
       "id": "q3",
-      "prompt": "What did Naomi tell Ruth when she heard the man's name was Boaz?",
+      "prompt": "How much barley did Ruth have after her first day of gleaning?",
       "choices": [
-        "That he was a stranger to their family",
-        "That Ruth should glean in another field",
-        "That he was a close relative, one of their kinsman-redeemers"
+        "About an ephah",
+        "Six measures",
+        "A single sheaf",
+        "About an omer"
       ],
-      "answer": 2,
-      "explanation": "Naomi blessed him and told Ruth he was one of their kinsman-redeemers.",
-      "ref": "Ruth 2:20"
+      "answer": 0,
+      "explanation": "When she beat out what she had gleaned, it came to about an ephah of barley, a large amount for one day. The six measures come later, at the threshing floor.",
+      "ref": "Ruth 2:17"
     }
   ],
   "status": "draft"

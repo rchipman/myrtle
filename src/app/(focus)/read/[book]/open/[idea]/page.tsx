@@ -1,18 +1,31 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { FocusIdeaFlow } from "@/components/myrtle/focus-idea-flow";
-import { IdeaReading } from "@/components/myrtle/idea-reading";
+import type { ReactNode } from "react";
+import { DropCapParagraph } from "@/components/myrtle/drop-cap";
+import { IdeaCardFlow } from "@/components/myrtle/idea-card-flow";
+import { PagePicture } from "@/components/myrtle/idea-page-parts";
+import { ideaProse } from "@/components/myrtle/idea-prose";
+import { QuoteBlock } from "@/components/myrtle/quote-block";
+import { ReadingSurface } from "@/components/myrtle/reading-surface";
 import { ViewRecorder } from "@/components/progress/reading";
 import { EscapeTo } from "@/components/shell/escape-to";
-import { FocusBar } from "@/components/shell/focus-bar";
-import { ideaCheckItems } from "@/lib/check-items";
+import { formatRef, isValidRef } from "@/lib/bible/reference";
+import { quoteSegments } from "@/lib/bible/text-core";
+import { displayFace } from "@/lib/card-faces";
+import { ideaCardArt } from "@/lib/card-art";
 import { neighbours } from "@/lib/content/read";
 import {
+  cardFaces,
+  ideaQuiz,
+  quizView,
+  taggedEntities,
   visibleBook,
   visibleBooks,
   visibleIdeas,
 } from "@/lib/content/site-content";
 import { stripEmphasis } from "@/lib/emphasis";
+import { ideaPageArt } from "@/lib/idea-art";
+import { quoteSlot } from "@/lib/idea-cards";
 
 /** With Cache Components a dynamic route needs at least one param; a placeholder 404s. */
 export function generateStaticParams() {
@@ -47,11 +60,11 @@ export async function generateMetadata({
 export const instant = false;
 
 /**
- * One idea read in focus mode: the book open at this idea, full screen. The
- * top bar leaves focus mode for the book overview at this idea (X or Escape).
- * The cards show one at a time, then the questions, one at a time; the
- * bottom bar carries the reader through them and on to the next idea, still
- * in focus (FocusIdeaFlow).
+ * One key idea read as a card, a page at a time (IdeaCardFlow): the opening
+ * page, a page for each paragraph of the body and of "Go deeper", each with
+ * its picture (content/art/ideas.json, else the idea's illustrated tiles,
+ * else a placeholder) and the passages quoted beside it, then the idea's
+ * questions and the card to collect. X or Escape goes back to the book.
  */
 export default async function Page({
   params,
@@ -60,13 +73,93 @@ export default async function Page({
   const found = find(p.book, p.idea);
   if (!found) notFound();
   const { book, ideas, idea } = found;
-  const { prev, next } = neighbours(ideas, idea.id);
+  const { next } = neighbours(ideas, idea.id);
   const open = `/read/${book.id}/open`;
   const leave = `/read/${book.id}#idea-${idea.id}`;
   const at = ideas.findIndex((i) => i.id === idea.id) + 1;
 
+  const prose = ideaProse(idea, idea.id);
+  const slots = ideaPageArt(book.id, idea.id);
+  const tiles = ideaCardArt(book.id, idea.id, taggedEntities(idea.tags)).tiles;
+  const picture = (n: number, preload = false) => {
+    const slot = slots[n];
+    // Without a manifest entry, the idea's own tiles stand in, in turn.
+    const tile = slot?.image ? undefined : tiles[n % Math.max(tiles.length, 1)];
+    return slot || tile ? (
+      <PagePicture slot={slot} tile={tile} preload={preload} className="mb-5" />
+    ) : null;
+  };
+
+  const quotes = (page: number) =>
+    idea.quotes.flatMap((q, i) =>
+      quoteSlot(i, idea.body.length) === page
+        ? [
+            <QuoteBlock
+              key={i}
+              className="mt-5"
+              quote={{
+                ref: isValidRef(q.ref) ? formatRef(q.ref) : q.ref,
+                translation: q.translation,
+                text: q.text,
+                segments: quoteSegments(q),
+              }}
+            />,
+          ]
+        : [],
+    );
+
+  const pages: ReactNode[] = [
+    ...prose.body.map((text, i) => (
+      <ReadingSurface key={`b${i}`}>
+        {picture(i + 1, i === 0)}
+        <div className="prose-myrtle">
+          {i === 0 ? (
+            <DropCapParagraph rest={text}>{idea.body[0]}</DropCapParagraph>
+          ) : (
+            <p>{text}</p>
+          )}
+        </div>
+        {quotes(i)}
+      </ReadingSurface>
+    )),
+    ...prose.deeper.map((text, i) => (
+      <ReadingSurface key={`d${i}`}>
+        {picture(idea.body.length + i + 1)}
+        {i === 0 && (
+          <p className="mb-2 type-ui-overline text-ink-muted">Go deeper</p>
+        )}
+        <div className="prose-myrtle">
+          <p>{text}</p>
+        </div>
+      </ReadingSurface>
+    )),
+  ];
+
+  const quiz = ideaQuiz(book.id, idea.id);
+  const face = cardFaces().find(
+    (f) => f.idea === idea.id && f.book === book.id,
+  );
+  const overline = `${book.title} · idea ${at} of ${ideas.length}`;
+  const questions = quiz?.questions.length ?? 0;
+
+  const opening = (
+    <div>
+      {picture(0, true)}
+      <p className="type-ui-overline text-ink-muted">
+        Idea {at} of {ideas.length} in {book.title}
+      </p>
+      <h1 className="mt-1 type-headline-l text-balance">{idea.title}</h1>
+      <p className="mt-3 type-ui-caption text-ink-muted">
+        {pages.length} short pages
+        {questions > 0 &&
+          `, then ${questions} ${questions === 1 ? "question" : "questions"}`}
+        {face && " and a card to collect"}.
+      </p>
+    </div>
+  );
+
   return (
-    <div className="flex min-h-dvh flex-col">
+    <>
       <EscapeTo href={leave} />
       <ViewRecorder
         kind="idea"
@@ -74,26 +167,22 @@ export default async function Page({
         title={idea.title}
         href={`/read/${book.id}/${idea.id}`}
       />
-      <FocusBar
-        leaveHref={leave}
-        leaveLabel={`Leave focus mode: back to the ${book.title} overview`}
-      >
-        <p className="truncate type-ui-caption text-ink-muted">
-          <span className="text-ink">{book.title}</span> · idea {at} of{" "}
-          {ideas.length}
-        </p>
-      </FocusBar>
-
-      <FocusIdeaFlow
-        check={ideaCheckItems(book.id, idea)}
-        bookTitle={book.title}
-        contents={open}
-        prev={prev && { href: `${open}/${prev.id}`, title: prev.title }}
+      <IdeaCardFlow
+        idea={idea.id}
+        book={book.id}
+        overline={overline}
+        opening={opening}
+        pages={pages}
+        quiz={quiz && quizView(quiz)}
+        face={face && displayFace(face)}
+        leave={leave}
         next={next && { href: `${open}/${next.id}`, title: next.title }}
-        finish={{ href: `/read/${book.id}`, title: `Finish ${book.title}` }}
-      >
-        <IdeaReading book={book} idea={idea} withQuiz={false} />
-      </FocusIdeaFlow>
-    </div>
+        finish={{
+          href: `/read/${book.id}#dive-in`,
+          title: `Back to ${book.title}`,
+        }}
+        readMore={`/read/${book.id}/${idea.id}`}
+      />
+    </>
   );
 }

@@ -46,7 +46,7 @@ export function IdeaReading({
   /** Under the title, e.g. the Path bridge on the idea page. */
   afterTitle?: ReactNode;
   /** Show the quiz after the cards. Focus reading asks it one question at a
-   * time as its own step instead (FocusIdeaFlow). */
+   * time as its own step instead (IdeaCardFlow). */
   withQuiz?: boolean;
 }) {
   const arc = book.arcs.find((a) => a.id === idea.arc);

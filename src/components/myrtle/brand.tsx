@@ -11,7 +11,7 @@ import type { CSSProperties } from "react";
 import { cn } from "@/lib/cn";
 import { M_GLYPH } from "./m-glyph.generated";
 
-const LEAVES: Array<[number, number, number, number]> = [
+export const LEAVES: Array<[number, number, number, number]> = [
   [77, 318, -115, 1.1],
   [77, 318, -12, 1.1],
   [94, 283, -110, 1.05],
@@ -25,7 +25,7 @@ const LEAVES: Array<[number, number, number, number]> = [
   [170, 115, -110, 0.75],
   [170, 115, -18, 0.75],
 ];
-const LEAF = "M0 0 C8 -8 22 -8 30 0 C22 8 8 8 0 0 Z";
+export const LEAF = "M0 0 C8 -8 22 -8 30 0 C22 8 8 8 0 0 Z";
 const PETALS = [0, 72, 144, 216, 288];
 const STAMENS = [22, 67, 112, 157, 202, 247, 292, 337];
 

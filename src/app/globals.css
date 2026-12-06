@@ -977,3 +977,74 @@
     animation: path-float 5.5s ease-in-out infinite;
   }
 }
+
+/* The growing sprig (growing-sprig.tsx): a leaf unfurls from its base, the
+ * flower opens with a slight turn. Reduced motion: both fade in. */
+.sprig-leaf,
+.sprig-flower {
+  opacity: 0;
+  transform: scale(0);
+  transform-box: fill-box;
+  transform-origin: 0% 50%;
+}
+.sprig-flower {
+  transform-origin: 50% 50%;
+}
+.sprig-leaf[data-open],
+.sprig-flower[data-open] {
+  opacity: 1;
+  transform: none;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .sprig-leaf {
+    transition:
+      transform 520ms cubic-bezier(0.34, 1.4, 0.64, 1),
+      opacity 200ms ease-out;
+  }
+  .sprig-flower {
+    transform: scale(0) rotate(-40deg);
+    transition:
+      transform 900ms cubic-bezier(0.34, 1.5, 0.64, 1) 250ms,
+      opacity 300ms ease-out 250ms;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .sprig-leaf,
+  .sprig-flower {
+    transform: none;
+    transition: opacity 400ms ease-out;
+  }
+}
+
+/* A key idea's pages (idea-card-flow.tsx): forward slides the next page up,
+ * back slides it down. Reduced motion: a fade. */
+@keyframes idea-page-up {
+  from {
+    opacity: 0;
+    transform: translateY(2.5rem);
+  }
+}
+@keyframes idea-page-down {
+  from {
+    opacity: 0;
+    transform: translateY(-2.5rem);
+  }
+}
+@keyframes idea-page-fade {
+  from {
+    opacity: 0;
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .idea-page[data-dir="up"] {
+    animation: idea-page-up 420ms cubic-bezier(0.22, 1, 0.36, 1);
+  }
+  .idea-page[data-dir="down"] {
+    animation: idea-page-down 420ms cubic-bezier(0.22, 1, 0.36, 1);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .idea-page {
+    animation: idea-page-fade 240ms ease-out;
+  }
+}

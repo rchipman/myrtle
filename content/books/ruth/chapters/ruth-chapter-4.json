@@ -5,35 +5,37 @@
   "questions": [
     {
       "id": "q1",
-      "prompt": "Where did Boaz settle the matter with the nearer redeemer?",
+      "prompt": "What did Boaz first tell the nearer redeemer was for sale?",
       "choices": [
-        "At the threshing floor",
-        "At the city gate, before ten elders",
-        "In the house of Naomi"
+        "The piece of land that had belonged to Elimelech",
+        "Naomi's house in Bethlehem",
+        "A field that had belonged to Ruth's family",
+        "The barley from Boaz's own harvest"
       ],
-      "answer": 1,
-      "explanation": "Boaz sat at the gate and called ten of the elders of the city to witness.",
-      "ref": "Ruth 4:1-2"
+      "answer": 0,
+      "explanation": "Boaz said Naomi was selling the land that had belonged to Elimelech. Only after the man agreed did Boaz add that whoever bought it must also take Ruth.",
+      "ref": "Ruth 4:3-4"
     },
     {
       "id": "q2",
-      "prompt": "How was the agreement made binding when the nearer redeemer gave up his right?",
+      "prompt": "Whom did the elders ask the LORD to make Ruth like?",
       "choices": [
-        "He removed his sandal and gave it over",
-        "He signed a scroll before a priest",
-        "He paid Boaz six measures of barley"
+        "Sarah and Rebekah",
+        "Tamar, who bore Perez to Judah",
+        "Rachel and Leah, who built up the house of Israel",
+        "Rahab, who sheltered the spies"
       ],
-      "answer": 0,
-      "explanation": "In Israel a man would remove his sandal and hand it over to confirm the exchange.",
-      "ref": "Ruth 4:7-8"
+      "answer": 2,
+      "explanation": "They prayed the LORD would make her like Rachel and Leah, who together built up the house of Israel. Tamar comes next, in the blessing on Boaz's house.",
+      "ref": "Ruth 4:11"
     },
     {
       "id": "q3",
-      "prompt": "Whose grandfather was Obed, the son of Ruth and Boaz?",
-      "choices": ["Saul", "Solomon", "David"],
-      "answer": 2,
-      "explanation": "Obed was the father of Jesse, the father of David.",
-      "ref": "Ruth 4:17"
+      "prompt": "In the family line at the end of the book, who was Boaz's father?",
+      "choices": ["Nahshon", "Salmon", "Elimelech", "Perez"],
+      "answer": 1,
+      "explanation": "The line runs Perez, Hezron, Ram, Amminadab, Nahshon, Salmon, Boaz, Obed, Jesse, David. Salmon was the father of Boaz.",
+      "ref": "Ruth 4:21"
     }
   ],
   "status": "draft"

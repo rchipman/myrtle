@@ -326,6 +326,29 @@ export function validate(
     else bookSrcs.set(a.image.src, at);
   }
 
+  // ---- key-idea page pictures: a real idea, every image exists, none twice among them
+  const ideaArtKeys = new Set(content.ideas.map((i) => `${i.book}/${i.id}`));
+  const ideaSrcs = new Map<string, string>();
+  for (const a of content.ideaArt) {
+    if (!ideaArtKeys.has(a.idea))
+      err(a.file, a.idea, `unknown idea "${a.idea}"`);
+    a.slots.forEach((s, n) => {
+      const img = s.image;
+      if (!img) return;
+      const at = `${a.idea}.${n}.image`;
+      if (!fileExists(img.src))
+        err(a.file, `${at}.src`, `image "${img.src}" not found under public/`);
+      const prev = ideaSrcs.get(img.src);
+      if (prev)
+        err(
+          a.file,
+          `${at}.src`,
+          `image "${img.src}" is already used (${prev})`,
+        );
+      else ideaSrcs.set(img.src, at);
+    });
+  }
+
   // ---- entities
   for (const e of content.entities) {
     if (e.portrait && !portraitIds.has(e.portrait))
@@ -471,6 +494,13 @@ export function validate(
     if (q.questions.length < 3 || q.questions.length > 4)
       err(q.file, "questions", "a chapter quiz has three or four questions");
     q.questions.forEach((qq, i) => {
+      // The Bible-text side is for study: four choices, all of them plausible.
+      if (qq.choices.length !== 4)
+        err(
+          q.file,
+          `questions.${i}.choices`,
+          "a chapter question has four choices",
+        );
       const p = parseRef(qq.ref);
       if (
         p &&
@@ -504,6 +534,25 @@ export function validate(
       qids.add(qq.id);
     });
     if (q.chapter !== undefined) chapterQuizChecks(q);
+    // A question's page is one of its idea's pages (body, then deeper).
+    const idea = q.idea
+      ? content.ideas.find((x) => x.id === q.idea && x.book === q.book)
+      : undefined;
+    q.questions.forEach((qq, i) => {
+      if (qq.page === undefined) return;
+      if (!idea)
+        err(
+          q.file,
+          `questions.${i}.page`,
+          "only a key idea's question has a page",
+        );
+      else if (qq.page > idea.body.length + idea.deeper.length)
+        err(
+          q.file,
+          `questions.${i}.page`,
+          `"${q.idea}" has ${idea.body.length + idea.deeper.length} pages`,
+        );
+    });
     if (q.status === "approved" && q.idea) {
       const k = content.ideas.find((x) => x.id === q.idea);
       if (k?.status === "draft")

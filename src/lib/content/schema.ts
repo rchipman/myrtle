@@ -337,6 +337,12 @@ export const QuizQuestion = z
     answer: z.number().int().nonnegative(),
     explanation: z.string().min(10),
     ref: Ref,
+    /**
+     * A key idea's question: the page of the idea that explains the answer,
+     * counting its body then its deeper paragraphs from 1. A miss offers to
+     * go back to it.
+     */
+    page: z.number().int().min(1).max(10).optional(),
   })
   .refine((q) => q.answer < q.choices.length, "answer index is out of range");
 
@@ -900,7 +906,7 @@ export const BookArtImage = z.object({
   src: z
     .string()
     .regex(
-      /^\/art\/(?:books|chapters|paths)\/[a-z0-9/_-]+\.(?:webp|png|jpe?g|avif)$/,
+      /^\/art\/(?:books|chapters|paths|ideas)\/[a-z0-9/_-]+\.(?:webp|png|jpe?g|avif)$/,
       'src is a path under public/, like "/art/books/ruth/hero.webp"',
     ),
   alt: z.string().trim().min(1, "alt text must not be empty"),
@@ -955,3 +961,19 @@ export const ChapterArtManifest = z.object({
   ),
 });
 export type ChapterArtManifest = z.infer<typeof ChapterArtManifest>;
+
+/**
+ * Pictures for the pages of each key idea (content/art/ideas.json), keyed
+ * "ruth/where-you-go": slot 0 is the opening page, then one per page of
+ * reading. A slot with no image shows a placeholder with its brief.
+ */
+export const IdeaArtManifest = z.object({
+  $comment: z.string().optional(),
+  ideas: z.record(
+    z
+      .string()
+      .regex(/^[a-z0-9-]+\/[a-z0-9-]+$/, 'a book and idea, like "ruth/hesed"'),
+    z.array(BookArtSlot).min(1).max(8),
+  ),
+});
+export type IdeaArtManifest = z.infer<typeof IdeaArtManifest>;

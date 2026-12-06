@@ -13,7 +13,8 @@
       ],
       "answer": 0,
       "explanation": "The nearest of kin may come and redeem what his brother has sold (Lev 25:25).",
-      "ref": "Lev 25:25"
+      "ref": "Lev 25:25",
+      "page": 1
     },
     {
       "id": "q2",
@@ -25,19 +26,8 @@
       ],
       "answer": 1,
       "explanation": "He says he is a kinsman-redeemer, but there is a redeemer nearer than he (Ruth 3:12).",
-      "ref": "Ruth 3:12"
-    },
-    {
-      "id": "q3",
-      "prompt": "What did Boaz promise if the nearer redeemer refused?",
-      "choices": [
-        "He would leave the matter to Naomi",
-        "He would redeem Ruth himself",
-        "He would send Ruth back to Moab"
-      ],
-      "answer": 1,
-      "explanation": "He says that if the other man will not redeem her, then as surely as the LORD lives, he will (Ruth 3:13).",
-      "ref": "Ruth 3:13"
+      "ref": "Ruth 3:12",
+      "page": 3
     },
     {
       "id": "q4",
@@ -49,7 +39,8 @@
       ],
       "answer": 0,
       "explanation": "The brother is to marry the widow, and the first son will carry on the dead brother's name (Deut 25:5-6).",
-      "ref": "Deut 25:5-6"
+      "ref": "Deut 25:5-6",
+      "page": 4
     }
   ],
   "status": "draft"

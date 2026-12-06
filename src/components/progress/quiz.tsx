@@ -15,6 +15,8 @@ export type QuestionView = {
   explanation: string;
   /** The reference, formatted for reading ("Ruth 1:20"). */
   refLabel: string;
+  /** A key idea's question: the page of the idea that explains it (from 1). */
+  page?: number;
 };
 
 export type QuizView = {

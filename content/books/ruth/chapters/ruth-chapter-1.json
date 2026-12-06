@@ -5,39 +5,42 @@
   "questions": [
     {
       "id": "q1",
-      "prompt": "Why did Elimelech take his family from Bethlehem to Moab?",
+      "prompt": "What news made Naomi set out from Moab for home?",
       "choices": [
-        "To trade in Moab",
-        "Because there was a famine in the land",
-        "To escape a war with the Philistines"
+        "That Elimelech's field in Bethlehem was being sold",
+        "That the famine had reached Moab as well",
+        "That the LORD had provided food for His people",
+        "That a relative in Bethlehem would take her in"
       ],
-      "answer": 1,
-      "explanation": "There was a famine in the land in the days when the judges ruled, so the family went to live in Moab.",
-      "ref": "Ruth 1:1"
+      "answer": 2,
+      "explanation": "Naomi heard in Moab that the LORD had attended to His people by providing them with food, so she set out for Judah.",
+      "ref": "Ruth 1:6"
     },
     {
       "id": "q2",
-      "prompt": "What did Ruth say when Naomi urged her to go back like Orpah?",
+      "prompt": "How does Ruth seal her promise to Naomi?",
       "choices": [
-        "That she would return once Naomi was settled",
-        "That she would stay in Moab with her mother",
-        "Wherever you go, I will go; your people will be my people, and your God my God"
+        "She asks the LORD to punish her if anything but death separates them",
+        "She swears by the gods of her own people",
+        "She asks Naomi to bless her in the LORD's name",
+        "She promises to return to Moab only if Naomi dies"
       ],
-      "answer": 2,
-      "explanation": "Ruth clung to Naomi and promised to go where she went and to take her people and her God as her own.",
-      "ref": "Ruth 1:16-17"
+      "answer": 0,
+      "explanation": "Ruth ends with an oath: “May the LORD punish me, and ever so severely, if anything but death separates you and me.” She swears by Naomi's God, not by the gods of Moab.",
+      "ref": "Ruth 1:17"
     },
     {
       "id": "q3",
-      "prompt": "What did Naomi ask the women of Bethlehem to call her, and why?",
+      "prompt": "When did Naomi and Ruth arrive in Bethlehem?",
       "choices": [
-        "Mara, because the Almighty had dealt bitterly with her",
-        "Ruth, because she had a new daughter",
-        "Naomi, because the LORD had blessed her"
+        "At the end of the wheat harvest",
+        "At the beginning of the barley harvest",
+        "At the start of the grape harvest",
+        "While the famine was at its worst"
       ],
-      "answer": 0,
-      "explanation": "Mara means bitter. She said she went away full and the LORD brought her back empty.",
-      "ref": "Ruth 1:20-21"
+      "answer": 1,
+      "explanation": "They arrived at the beginning of the barley harvest, which sets up Ruth's gleaning in chapter 2.",
+      "ref": "Ruth 1:22"
     }
   ],
   "status": "draft"

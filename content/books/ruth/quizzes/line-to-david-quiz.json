@@ -9,7 +9,8 @@
       "choices": ["His mother", "His great-grandmother", "His sister-in-law"],
       "answer": 1,
       "explanation": "Obed was the father of Jesse, and Jesse was the father of David, so Ruth, Obed's mother, was David's great-grandmother (Ruth 4:17).",
-      "ref": "Ruth 4:17"
+      "ref": "Ruth 4:17",
+      "page": 1
     },
     {
       "id": "q2",
@@ -21,7 +22,8 @@
       ],
       "answer": 0,
       "explanation": "Boaz was the father of Obed, Obed of Jesse, and Jesse of David (Ruth 4:21-22).",
-      "ref": "Ruth 4:21-22"
+      "ref": "Ruth 4:21-22",
+      "page": 1
     },
     {
       "id": "q3",
@@ -33,19 +35,8 @@
       ],
       "answer": 0,
       "explanation": "Matthew writes \"Boaz the father of Obed by Ruth\" in his list of Jesus's ancestors (Matt 1:5).",
-      "ref": "Matt 1:5"
-    },
-    {
-      "id": "q4",
-      "prompt": "What does the closing family tree of Ruth do for the story?",
-      "choices": [
-        "Ends the story with Naomi's death",
-        "Places Ruth, a woman from Moab, in the line that leads to David",
-        "Lists all the men who ever owned land in Bethlehem"
-      ],
-      "answer": 1,
-      "explanation": "It runs from Perez through Boaz and Obed to Jesse and David, and so includes Ruth's family in David's ancestry (Ruth 4:18-22).",
-      "ref": "Ruth 4:18-22"
+      "ref": "Matt 1:5",
+      "page": 3
     }
   ],
   "status": "draft"
