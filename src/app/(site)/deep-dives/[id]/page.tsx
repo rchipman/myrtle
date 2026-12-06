@@ -178,7 +178,7 @@ export default async function Page({ params }: PageProps<"/deep-dives/[id]">) {
             }
           >
             {portrait && (
-              <span className="relative z-10 -mt-14 ml-2 shrink-0 rounded-full bg-page p-1.5 shadow-md sm:-mt-16 md:ml-6">
+              <span className="relative z-10 -mt-14 ml-2 grid aspect-square shrink-0 place-items-center rounded-full bg-page p-1.5 shadow-md sm:-mt-16 md:ml-6">
                 <Portrait id={portrait} size={112} preload />
               </span>
             )}
