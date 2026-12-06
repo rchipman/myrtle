@@ -1,0 +1,22 @@
+{
+  "kind": "place",
+  "id": "rome",
+  "name": "Rome",
+  "summary": "The capital of the Roman Empire, and the home of the Christians to whom Paul wrote his letter.",
+  "claims": [
+    {
+      "text": "Paul addresses his letter to all in Rome who are loved by God and called to be saints.",
+      "certainty": "scripture",
+      "refs": ["Rom 1:7"]
+    },
+    {
+      "text": "The Roman writer Suetonius reports that the emperor Claudius expelled Jews from Rome after disturbances at the instigation of “Chrestus”.",
+      "certainty": "consensus",
+      "sources": ["suetonius-claudius"]
+    }
+  ],
+  "tags": {
+    "passages": ["Rom 1:7", "Rom 16:3-5"]
+  },
+  "status": "draft"
+}

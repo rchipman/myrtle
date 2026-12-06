@@ -1,0 +1,106 @@
+{
+  "id": "romans-review",
+  "book": "romans",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Who wrote down the letter to the Romans, according to the letter itself?",
+      "choices": ["Phoebe", "Tertius", "Aquila", "Timothy"],
+      "answer": 1,
+      "explanation": "Romans 16:22 reads “I, Tertius, who wrote down this letter, greet you in the Lord.”",
+      "ref": "Rom 16:22"
+    },
+    {
+      "id": "q2",
+      "prompt": "Which line best sums up Paul's theme in Romans 1:16-17?",
+      "choices": [
+        "The gospel is the power of God for salvation to everyone who believes",
+        "The law is the only path to God",
+        "Rome will rule the world",
+        "Only Israel can be saved"
+      ],
+      "answer": 0,
+      "explanation": "Paul says the gospel is the power of God for salvation “to everyone who believes, first to the Jew, then to the Greek”.",
+      "ref": "Rom 1:16-17"
+    },
+    {
+      "id": "q3",
+      "prompt": "What does Paul conclude about Jews and Greeks in Romans 3:9?",
+      "choices": [
+        "Jews have the advantage",
+        "Both are under sin",
+        "Greeks need no rescue",
+        "Neither needs the gospel"
+      ],
+      "answer": 1,
+      "explanation": "He says that “Jews and Greeks alike are all under sin”.",
+      "ref": "Rom 3:9-10"
+    },
+    {
+      "id": "q4",
+      "prompt": "Why does Paul say Abraham's faith matters for Gentiles as well as Jews?",
+      "choices": [
+        "Abraham was credited with righteousness before he was circumcised",
+        "Abraham was a Gentile",
+        "Abraham never heard the promise",
+        "The law was given to Abraham"
+      ],
+      "answer": 0,
+      "explanation": "Paul says Abraham's faith was credited to him before circumcision, so he is father of all who believe.",
+      "ref": "Rom 4:10-11"
+    },
+    {
+      "id": "q5",
+      "prompt": "What does Paul say in Romans 8:38-39 nothing can do?",
+      "choices": [
+        "Separate believers from the love of God in Christ",
+        "Stop believers from suffering",
+        "Change the law",
+        "Remove the church from Rome"
+      ],
+      "answer": 0,
+      "explanation": "Paul is convinced that nothing in all creation can separate believers from God's love in Christ Jesus our Lord.",
+      "ref": "Rom 8:38-39"
+    },
+    {
+      "id": "q6",
+      "prompt": "In Paul's picture of the olive tree, what does he warn the Gentile believers against?",
+      "choices": [
+        "Boasting over the branches that were broken off",
+        "Leaving the tree",
+        "Building a new tree",
+        "Cutting the root"
+      ],
+      "answer": 0,
+      "explanation": "Romans 11:18 says “do not boast over those branches... You do not support the root, but the root supports you.”",
+      "ref": "Rom 11:17-18"
+    },
+    {
+      "id": "q7",
+      "prompt": "How does Romans 12:21 tell believers to respond to evil?",
+      "choices": [
+        "Overcome it with good",
+        "Repay it in kind",
+        "Ignore it",
+        "Leave the city"
+      ],
+      "answer": 0,
+      "explanation": "Verse 21 says “Do not be overcome by evil, but overcome evil with good.”",
+      "ref": "Rom 12:21"
+    },
+    {
+      "id": "q8",
+      "prompt": "What does Paul ask the strong and the weak to do in Romans 15:7?",
+      "choices": [
+        "Accept one another as Christ accepted them",
+        "Avoid each other",
+        "Follow one set of food rules",
+        "Choose a single leader"
+      ],
+      "answer": 0,
+      "explanation": "Paul writes “Accept one another, then, just as Christ accepted you, in order to bring glory to God.”",
+      "ref": "Rom 15:7"
+    }
+  ],
+  "status": "draft"
+}

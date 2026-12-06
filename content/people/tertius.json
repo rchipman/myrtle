@@ -1,0 +1,22 @@
+{
+  "kind": "person",
+  "id": "tertius",
+  "name": "Tertius",
+  "summary": "The scribe who wrote down Paul's letter to the Romans and added his own greeting in Romans 16:22.",
+  "claims": [
+    {
+      "text": "Tertius says that he wrote down the letter and sends greetings in the Lord.",
+      "certainty": "scripture",
+      "refs": ["Rom 16:22"]
+    },
+    {
+      "text": "Later tradition names Tertius as a bishop of Iconium, though the New Testament says nothing about this.",
+      "certainty": "tradition",
+      "sources": ["wikipedia-tertius"]
+    }
+  ],
+  "tags": {
+    "passages": ["Rom 16:22"]
+  },
+  "status": "draft"
+}

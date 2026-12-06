@@ -1,0 +1,22 @@
+{
+  "kind": "theme",
+  "id": "law",
+  "name": "Law",
+  "summary": "God's instruction given through Moses. In Romans, Paul says the law shows what sin is but cannot give life, and that love is its fulfillment.",
+  "claims": [
+    {
+      "text": "Paul says love is the fulfillment of the law.",
+      "certainty": "scripture",
+      "refs": ["Rom 13:8-10"]
+    },
+    {
+      "text": "Paul says Christ is the end of the law, to bring righteousness to everyone who believes.",
+      "certainty": "scripture",
+      "refs": ["Rom 10:4"]
+    }
+  ],
+  "tags": {
+    "passages": ["Rom 3:20", "Rom 7:7-12", "Rom 13:8-10"]
+  },
+  "status": "draft"
+}

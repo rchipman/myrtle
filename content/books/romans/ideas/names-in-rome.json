@@ -1,0 +1,95 @@
+{
+  "id": "names-in-rome",
+  "book": "romans",
+  "arc": "living-it-out",
+  "order": 4,
+  "title": "Phoebe, Priscilla and Tertius: the names in Romans 16",
+  "body": [
+    "Romans ends with a long list of greetings. Paul names many people, women and men, Jews and Gentiles, some who meet in homes. It shows what a young church looked like: a network of friends and fellow workers.",
+    "Phoebe comes first. Paul calls her “a servant of the church in Cenchrea”, a port near Corinth, and “a great help to many people, including me”. Readers have long thought she carried the letter to Rome, but the text does not say so.",
+    "Next are “Prisca and Aquila”, Paul's “fellow workers in Christ Jesus”, who “risked their lives” for him and hosted a church in their house. Acts calls her Priscilla and says the couple had left Rome when Claudius ordered Jews to leave. Near the end, Tertius says he “wrote down this letter” and adds a greeting of his own."
+  ],
+  "deeper": [
+    "Paul calls Phoebe a diakonos, which many Bibles translate “deacon” and others “servant” or “minister”. He also calls her a prostatis, usually rendered “helper” or “patron”. Some writers read this as a sign of wealth and leadership. Churches that honour Phoebe on a feast day include the Catholic and Orthodox churches, who mark September 3.",
+    "Some scholars think chapter 16 was a separate note, perhaps sent to Ephesus, because it greets so many people Paul seems to know well. Other scholars hold that the 16-chapter form of the letter was written for Rome. Early copies of Romans end in different places, so the question is real, though the chapter is part of all standard Bibles."
+  ],
+  "quotes": [
+    {
+      "ref": "Rom 16:1-2",
+      "translation": "BSB",
+      "text": "I commend to you our sister Phoebe, a servant of the church in Cenchrea. Welcome her in the Lord in a manner worthy of the saints, and assist her with anything she may need from you. For she has been a great help to many people, including me."
+    },
+    {
+      "ref": "Rom 16:3-5",
+      "translation": "BSB",
+      "text": "Greet Prisca and Aquila, my fellow workers in Christ Jesus, who have risked their lives for me. Not only I but all the churches of the Gentiles are grateful to them. Greet also the church that meets at their house. Greet my beloved Epenetus, who was the first convert to Christ in the province of Asia."
+    },
+    {
+      "ref": "Rom 16:22",
+      "translation": "BSB",
+      "text": "I, Tertius, who wrote down this letter, greet you in the Lord."
+    }
+  ],
+  "whereToRead": ["Rom 16:1-27", "Acts 18:1-3", "Rom 15:22-33"],
+  "claims": [
+    {
+      "text": "Paul commends Phoebe, a servant of the church in Cenchrea, and greets Prisca (Priscilla) and Aquila, who hosted a church in their house.",
+      "certainty": "scripture",
+      "refs": ["Rom 16:1-5"]
+    },
+    {
+      "text": "Acts says that Aquila and Priscilla had recently come from Italy because Claudius had ordered all the Jews to leave Rome.",
+      "certainty": "scripture",
+      "refs": ["Acts 18:1-3"]
+    },
+    {
+      "text": "The Roman writer Suetonius reports that the emperor Claudius expelled Jews from Rome after disturbances at the instigation of “Chrestus”.",
+      "certainty": "consensus",
+      "sources": ["suetonius-claudius"]
+    },
+    {
+      "text": "Paul uses two Greek words for Phoebe, diakonos (servant, deacon or minister) and prostatis (helper or patron), which some writers read as marks of leadership and means.",
+      "certainty": "consensus",
+      "sources": ["bas-who-was-phoebe", "wikipedia-phoebe"]
+    },
+    {
+      "text": "The scribe Tertius wrote down the letter and added his own greeting.",
+      "certainty": "scripture",
+      "refs": ["Rom 16:22"]
+    },
+    {
+      "text": "Phoebe probably carried the letter to Rome. The text itself does not say so.",
+      "certainty": "speculative",
+      "sources": ["bas-who-was-phoebe", "wikipedia-phoebe"]
+    },
+    {
+      "text": "Whether Romans 16 was written to Rome or to Ephesus is debated.",
+      "certainty": "debated",
+      "sources": ["wikipedia-epistle-to-the-romans"],
+      "positions": [
+        {
+          "label": "Written to Rome",
+          "text": "The 16-chapter form is likely the earliest, and chapter 16 belongs with the rest of the letter, which Harry Gamble argues.",
+          "sources": ["wikipedia-epistle-to-the-romans"]
+        },
+        {
+          "label": "A separate note, perhaps to Ephesus",
+          "text": "Some scholars think chapter 16 was a separate letter, because the peace benediction at 15:33 sounds like a closing and Paul greets many people he seems to know.",
+          "sources": ["wikipedia-epistle-to-the-romans"]
+        }
+      ]
+    },
+    {
+      "text": "The Catholic Church, the Eastern Orthodox Church and the Episcopal Church commemorate Phoebe on September 3.",
+      "certainty": "tradition",
+      "sources": ["wikipedia-phoebe"]
+    }
+  ],
+  "tags": {
+    "passages": ["Rom 16:1-27"],
+    "people": ["phoebe", "priscilla", "aquila", "tertius", "paul"],
+    "places": ["rome", "corinth"],
+    "themes": ["jews-and-gentiles"]
+  },
+  "status": "draft"
+}

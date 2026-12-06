@@ -1,0 +1,22 @@
+{
+  "kind": "person",
+  "id": "aquila",
+  "name": "Aquila",
+  "summary": "A Jewish tentmaker from Pontus, husband of Priscilla. He and Priscilla worked with Paul and hosted a church in their house.",
+  "claims": [
+    {
+      "text": "Acts says Aquila was a native of Pontus who had come from Italy with his wife Priscilla, and that Paul stayed and worked with them as a tentmaker.",
+      "certainty": "scripture",
+      "refs": ["Acts 18:2-3"]
+    },
+    {
+      "text": "Paul greets Aquila and Prisca as his fellow workers in Christ Jesus.",
+      "certainty": "scripture",
+      "refs": ["Rom 16:3-5"]
+    }
+  ],
+  "tags": {
+    "passages": ["Rom 16:3-5", "Acts 18:2-3"]
+  },
+  "status": "draft"
+}

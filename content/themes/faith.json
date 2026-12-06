@@ -4,7 +4,37 @@
   "name": "Faith",
   "summary": "Trust in God and in what God has promised. Abraham's trust in Genesis 15 becomes a key example for Paul in Romans.",
   "tags": {
-    "passages": ["Gen 15:6", "Mark 5:34", "Rom 4:3", "Heb 11:1"]
+    "passages": [
+      "Gen 15:6",
+      "Heb 11:1",
+      "Mark 5:34",
+      "Rom 10:17",
+      "Rom 1:17",
+      "Rom 4:20-22",
+      "Rom 4:3"
+    ]
   },
-  "status": "draft"
+  "status": "draft",
+  "claims": [
+    {
+      "text": "Paul says the righteous will live by faith, quoting the prophet Habakkuk.",
+      "certainty": "scripture",
+      "refs": ["Rom 1:17", "Hab 2:4"]
+    },
+    {
+      "text": "Paul says Abraham believed God, and it was credited to him as righteousness, before he was circumcised.",
+      "certainty": "scripture",
+      "refs": ["Rom 4:3", "Rom 4:10", "Gen 15:6"]
+    },
+    {
+      "text": "Paul says faith comes by hearing, and hearing by the word of Christ.",
+      "certainty": "scripture",
+      "refs": ["Rom 10:17"]
+    },
+    {
+      "text": "The Joint Declaration on the Doctrine of Justification states that Lutherans and Catholics together confess faith that is active in love.",
+      "certainty": "consensus",
+      "sources": ["jddj-1999"]
+    }
+  ]
 }

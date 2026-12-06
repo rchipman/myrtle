@@ -1,0 +1,77 @@
+{
+  "id": "adam-and-christ",
+  "book": "romans",
+  "arc": "new-life",
+  "order": 2,
+  "title": "One man and one man: Adam and Christ",
+  "body": [
+    "Paul now steps back to the widest view. Sin and death entered the world through one man, he says, and spread to everyone. The man is Adam, the first man in the book of Genesis.",
+    "Then Paul sets Christ beside Adam. One man's act brought condemnation for all. One man's “act of righteousness” brought “justification and life for all men”. The comparison is deliberate, and it is not even. Where sin increased, “grace increased all the more”.",
+    "Paul does not stop to explain how one man's act affects the others, and Christians have explained it in different ways. Each reading holds that Paul presents Christ as the one who undoes what went wrong in Adam."
+  ],
+  "deeper": [
+    "Catholic teaching calls Adam's sin “original sin”. The Catechism says it is a sin “contracted” and not “committed”: a human nature that has lost original holiness, wounded and inclined to sin, but not a personal fault in each descendant. Baptism erases it, though its effects remain.",
+    "The Lutheran Augsburg Confession says people are born with a sin that it calls a vice of origin. The Reformed Westminster Confession teaches that the guilt of Adam's sin was imputed, meaning counted, to his descendants, along with a corrupted nature. Protestant churches have not all stated this in the same way.",
+    "Eastern Orthodox writers usually prefer the term “ancestral sin”. The Orthodox Church in America says everyone bears the consequences of Adam's sin, chiefly death, but only Adam and Eve are guilty of it. Orthodox writers also note that an old Latin rendering of 5:12 (“in whom all sinned”) shaped Western thought. They read the Greek as “because all sinned”, as the BSB does.",
+    "This idea does not settle how Genesis 1 to 11 should be read. Christians take those chapters in different ways, and Paul's point about Christ can be held within each of them."
+  ],
+  "quotes": [
+    {
+      "ref": "Rom 5:12",
+      "translation": "BSB",
+      "text": "Therefore, just as sin entered the world through one man, and death through sin, so also death was passed on to all men, because all sinned."
+    },
+    {
+      "ref": "Rom 5:18-19",
+      "translation": "BSB",
+      "text": "So then, just as one trespass brought condemnation for all men, so also one act of righteousness brought justification and life for all men. For just as through the disobedience of the one man the many were made sinners, so also through the obedience of the one man the many will be made righteous."
+    }
+  ],
+  "whereToRead": ["Rom 5:12-21", "Gen 3:1-24", "1 Cor 15:20-22"],
+  "claims": [
+    {
+      "text": "Paul says sin entered the world through one man and death spread to all, and that Christ's one act of righteousness brings justification and life.",
+      "certainty": "scripture",
+      "refs": ["Rom 5:12", "Rom 5:18-19"]
+    },
+    {
+      "text": "Paul says that where sin increased, grace increased all the more.",
+      "certainty": "scripture",
+      "refs": ["Rom 5:20-21"]
+    },
+    {
+      "text": "How Adam's sin affects his descendants is understood differently across Christian traditions.",
+      "certainty": "debated",
+      "sources": [
+        "ccc-original-sin",
+        "augsburg-confession-2",
+        "wcf-ch-6",
+        "oca-original-sin",
+        "pemptousia-ancestral-sin"
+      ],
+      "positions": [
+        {
+          "label": "Catholic",
+          "text": "Original sin is a state “contracted” and not “committed”. Human nature has lost original holiness and justice and is wounded, and baptism erases the sin.",
+          "sources": ["ccc-original-sin"]
+        },
+        {
+          "label": "Lutheran and Reformed confessions",
+          "text": "The Augsburg Confession calls the inherited condition a vice of origin that is truly sin. The Westminster Confession says the guilt of the sin was imputed to Adam's descendants, together with a corrupted nature.",
+          "sources": ["augsburg-confession-2", "wcf-ch-6"]
+        },
+        {
+          "label": "Orthodox",
+          "text": "Everyone inherits the consequences of Adam and Eve's sin, chiefly death and a weakened nature, but not their guilt. Writers prefer the term “ancestral sin”.",
+          "sources": ["oca-original-sin", "pemptousia-ancestral-sin"]
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "passages": ["Rom 5:12-21"],
+    "people": ["adam", "jesus"],
+    "themes": ["sin", "grace", "righteousness"]
+  },
+  "status": "draft"
+}

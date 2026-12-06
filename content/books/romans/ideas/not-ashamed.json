@@ -1,0 +1,75 @@
+{
+  "id": "not-ashamed",
+  "book": "romans",
+  "arc": "problem-and-answer",
+  "order": 1,
+  "title": "Not ashamed of the gospel",
+  "body": [
+    "Romans is a letter from Paul to Christians in Rome, a city he had never visited. He opens by saying who he is and what he hopes to do. Then he states his theme: the gospel, which means “good news”, is the power of God to rescue people.",
+    "Paul says this news is for everyone who believes, “first to the Jew, then to the Greek”. In his day “Greek” often meant any non-Jew. The church in Rome included both, and the whole letter is about how they belong together.",
+    "Verse 17 gives the key phrase: the gospel reveals “the righteousness of God”. Righteousness is a big word. It can describe God's own just and faithful character, and it can describe the right standing God gives to people. Paul backs it up with a line from the prophet Habakkuk: the righteous will live by faith."
+  ],
+  "deeper": [
+    "Few phrases in Romans have been discussed more than “the righteousness of God”. The Lutheran confessions take it as the right standing God gives to those who trust Christ. Catholic teaching adds that God's gift makes people inwardly just. N. T. Wright reads it mainly as God's faithfulness to his covenant promises. These readings overlap, and later ideas come back to them.",
+    "Romans is unusual among Paul's letters because he did not found the church in Rome. He hopes to visit on the way to Spain. So the letter works partly as an introduction to his message, laid out with great care for people who only knew him by reputation."
+  ],
+  "quotes": [
+    {
+      "ref": "Rom 1:16-17",
+      "translation": "BSB",
+      "text": "I am not ashamed of the gospel, because it is the power of God for salvation to everyone who believes, first to the Jew, then to the Greek. For the gospel reveals the righteousness of God that comes by faith from start to finish, just as it is written: “The righteous will live by faith.”"
+    }
+  ],
+  "whereToRead": ["Rom 1:1-17", "Hab 2:4", "Rom 15:22-24"],
+  "claims": [
+    {
+      "text": "Paul had not yet visited the church in Rome. He hoped to see the Christians there on his way to Spain.",
+      "certainty": "scripture",
+      "refs": ["Rom 1:10-13", "Rom 15:22-24"]
+    },
+    {
+      "text": "Paul's line “The righteous will live by faith” quotes the prophet Habakkuk.",
+      "certainty": "scripture",
+      "refs": ["Rom 1:17", "Hab 2:4"]
+    },
+    {
+      "text": "What “the righteousness of God” means in Romans is debated.",
+      "certainty": "debated",
+      "sources": [
+        "augsburg-confession-4",
+        "ccc-justification",
+        "wright-new-perspectives",
+        "breck-gods-righteousness"
+      ],
+      "positions": [
+        {
+          "label": "Lutheran confessions",
+          "text": "The Augsburg Confession teaches that people are freely justified for Christ's sake through faith, and that God counts this faith as righteousness.",
+          "sources": ["augsburg-confession-4"]
+        },
+        {
+          "label": "Catholic teaching",
+          "text": "The Catechism says the grace of the Holy Spirit gives “the righteousness of God” and makes people inwardly just.",
+          "sources": ["ccc-justification"]
+        },
+        {
+          "label": "Orthodox writing",
+          "text": "Fr John Breck of the Orthodox Church in America writes that the Greek Fathers read it as God's own righteousness, an expression of love and mercy.",
+          "sources": ["breck-gods-righteousness"]
+        },
+        {
+          "label": "N. T. Wright",
+          "text": "Wright reads it as God's own covenant faithfulness, and the status of “righteous” as a verdict that comes from God.",
+          "sources": ["wright-new-perspectives"]
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "passages": ["Rom 1:1-17"],
+    "people": ["paul"],
+    "places": ["rome"],
+    "themes": ["righteousness", "faith", "jews-and-gentiles"]
+  },
+  "status": "draft"
+}

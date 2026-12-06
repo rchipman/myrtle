@@ -1,0 +1,22 @@
+{
+  "kind": "theme",
+  "id": "sin",
+  "name": "Sin",
+  "summary": "Turning away from God, and the harm that follows. Romans says that Jews and Gentiles alike are under sin, and sets sin and death against grace and life.",
+  "claims": [
+    {
+      "text": "Paul says that Jews and Greeks alike are all under sin.",
+      "certainty": "scripture",
+      "refs": ["Rom 3:9"]
+    },
+    {
+      "text": "Paul says the wages of sin is death, but the gift of God is eternal life.",
+      "certainty": "scripture",
+      "refs": ["Rom 6:23"]
+    }
+  ],
+  "tags": {
+    "passages": ["Rom 3:9", "Rom 5:12", "Rom 6:23"]
+  },
+  "status": "draft"
+}

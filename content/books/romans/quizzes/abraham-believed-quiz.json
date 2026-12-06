@@ -1,0 +1,60 @@
+{
+  "id": "abraham-believed-quiz",
+  "idea": "abraham-believed",
+  "book": "romans",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Which verse from the Hebrew Bible does Paul quote to show how Abraham was put right with God?",
+      "choices": [
+        "“Abraham believed God, and it was credited to him as righteousness.”",
+        "“Honor your father and your mother.”",
+        "“The Lord is my shepherd.”",
+        "“In the beginning God created the heavens and the earth.”"
+      ],
+      "answer": 0,
+      "explanation": "Romans 4:3 quotes Genesis 15:6.",
+      "ref": "Rom 4:3"
+    },
+    {
+      "id": "q2",
+      "prompt": "Why does Paul say it matters that Abraham was credited with righteousness before he was circumcised?",
+      "choices": [
+        "It makes him father of all who believe, Jew and Gentile",
+        "It shows circumcision is forbidden",
+        "It shows only the uncircumcised can be saved",
+        "It proves Abraham never obeyed God"
+      ],
+      "answer": 0,
+      "explanation": "Paul says circumcision was a seal of faith Abraham already had, so he is “the father of all who believe but are not circumcised” (and, by extension, of those who are).",
+      "ref": "Rom 4:10-11"
+    },
+    {
+      "id": "q3",
+      "prompt": "What kind of trust does Paul say Abraham had?",
+      "choices": [
+        "He did not waver but was fully persuaded God could do what he promised",
+        "He doubted at first but then gave up",
+        "He trusted in his own strength",
+        "He trusted because he could see the result"
+      ],
+      "answer": 0,
+      "explanation": "Romans 4:20-21 says Abraham did not waver through disbelief and was fully persuaded God was able to do what he had promised.",
+      "ref": "Rom 4:20-22"
+    },
+    {
+      "id": "q4",
+      "prompt": "Which best describes how Paul contrasts faith with a worker's wages in Romans 4:4-5?",
+      "choices": [
+        "Wages are an obligation owed to the worker, while faith is credited as a gift",
+        "Faith and wages are the same thing",
+        "Workers are never paid",
+        "Faith must be paid for"
+      ],
+      "answer": 0,
+      "explanation": "Paul says a worker's wages are not credited as a gift but as an obligation, while faith is credited as righteousness.",
+      "ref": "Rom 4:4-5"
+    }
+  ],
+  "status": "draft"
+}

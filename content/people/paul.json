@@ -9,7 +9,25 @@
       "text": "Paul introduces himself as a servant of Christ Jesus, called to be an apostle.",
       "certainty": "scripture",
       "refs": ["Rom 1:1"]
+    },
+    {
+      "text": "Paul calls himself an Israelite, a descendant of Abraham from the tribe of Benjamin.",
+      "certainty": "scripture",
+      "refs": ["Rom 11:1"]
+    },
+    {
+      "text": "Paul writes that he plans to visit Rome on his way to Spain, after first going to Jerusalem to serve the saints there.",
+      "certainty": "scripture",
+      "refs": ["Rom 15:24-25"]
+    },
+    {
+      "text": "Paul wrote Romans, probably from Corinth, in the mid-50s AD. The date is debated.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-epistle-to-the-romans", "asbury-romans-origin"]
     }
   ],
-  "status": "draft"
+  "status": "draft",
+  "tags": {
+    "passages": ["Rom 1:1-7", "Rom 11:1", "Rom 15:22-33", "Rom 16:22"]
+  }
 }

@@ -1,0 +1,60 @@
+{
+  "id": "word-is-near-quiz",
+  "idea": "word-is-near",
+  "book": "romans",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "How does Paul describe the Israelites in Romans 10:2?",
+      "choices": [
+        "Zealous for God, but not on the basis of knowledge",
+        "Indifferent to God",
+        "Open to the gospel",
+        "Hostile to the law"
+      ],
+      "answer": 0,
+      "explanation": "Verse 2 says “they are zealous for God, but not on the basis of knowledge”.",
+      "ref": "Rom 10:1-3"
+    },
+    {
+      "id": "q2",
+      "prompt": "What does Paul say a person must do to be saved in Romans 10:9?",
+      "choices": [
+        "Confess that Jesus is Lord and believe God raised him from the dead",
+        "Keep every law of Moses",
+        "Travel to Jerusalem",
+        "Wait for a sign"
+      ],
+      "answer": 0,
+      "explanation": "Romans 10:9 says confess with your mouth that Jesus is Lord and believe in your heart that God raised him from the dead.",
+      "ref": "Rom 10:9-10"
+    },
+    {
+      "id": "q3",
+      "prompt": "What does Romans 10:12 say about Jew and Greek?",
+      "choices": [
+        "There is no difference, for the same Lord is Lord of all",
+        "Jews and Greeks are saved by different means",
+        "Greeks must become Jews first",
+        "Only Jews may call on the Lord"
+      ],
+      "answer": 0,
+      "explanation": "Paul writes that there is no difference between Jew and Greek because the same Lord is Lord of all.",
+      "ref": "Rom 10:12-13"
+    },
+    {
+      "id": "q4",
+      "prompt": "Which best describes what Romans 10:4 says about Christ and the law?",
+      "choices": [
+        "Christ is the end of the law, to bring righteousness to everyone who believes",
+        "Christ came to make the law harder",
+        "Christ has nothing to do with the law",
+        "The law saves those who keep it perfectly"
+      ],
+      "answer": 0,
+      "explanation": "Verse 4 states “Christ is the end of the law, to bring righteousness to everyone who believes.”",
+      "ref": "Rom 10:4"
+    }
+  ],
+  "status": "draft"
+}

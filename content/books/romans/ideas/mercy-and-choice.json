@@ -1,0 +1,92 @@
+{
+  "id": "mercy-and-choice",
+  "book": "romans",
+  "arc": "israel-and-nations",
+  "order": 2,
+  "title": "God's mercy and God's choice",
+  "body": [
+    "Paul says God's word has not failed, because not all who are descended from Israel are “Israel”. The promise ran through Isaac, not every child of Abraham, and through Jacob, not Esau. He adds that this was settled “before the twins were born or had done anything good or bad”.",
+    "Then he faces the obvious objection: is God unfair? He answers from the story of Moses: “I will have mercy on whom I have mercy.” So it does not depend on “man's desire or effort”, but on God's mercy. He ends with the picture of a potter and clay, and a warning against talking back to God.",
+    "Paul finishes the passage by saying that God bears with great patience, and that the vessels of mercy have been called “not only from the Jews, but also from the Gentiles”. Readers differ on how this passage fits with human choice, and the deeper layer sets out several readings."
+  ],
+  "deeper": [
+    "Reformed churches read this chapter alongside Romans 8:29-30. The Westminster Confession teaches that God chose some people for eternal life from before the world began, “without any foresight of faith or good works”, and that others were foreordained to everlasting death. In this view, God's foreknowledge means his loving commitment to particular people, not just knowing what they will do.",
+    "Wesleyan and Arminian writers read the same chapters differently. John Wesley taught that God's knowing does not cause what God knows, and that people are “as free in believing or not believing” as if he did not know it at all. On this view, God chooses those he foresees will believe.",
+    "The Catholic Catechism teaches that God “predestines no one to go to hell” and that God's eternal plan includes each person's free response to his grace. In the Orthodox tradition, John Chrysostom wrote on Romans 9 that the election was “according to foreknowledge”, and that Paul's potter image is not meant “to do away with free-will”."
+  ],
+  "quotes": [
+    {
+      "ref": "Rom 9:15-16",
+      "translation": "BSB",
+      "text": "For He says to Moses: “I will have mercy on whom I have mercy, and I will have compassion on whom I have compassion.” So then, it does not depend on man’s desire or effort, but on God’s mercy."
+    },
+    {
+      "ref": "Rom 9:20-21",
+      "translation": "BSB",
+      "text": "But who are you, O man, to talk back to God? Shall what is formed say to Him who formed it, “Why did You make me like this?” Does not the potter have the right to make from the same lump of clay one vessel for special occasions and another for common use?"
+    },
+    {
+      "ref": "Rom 9:22-24",
+      "translation": "BSB",
+      "text": "What if God, intending to show His wrath and make His power known, bore with great patience the vessels of His wrath, prepared for destruction? What if He did this to make the riches of His glory known to the vessels of His mercy, whom He prepared in advance for glory— including us, whom He has called not only from the Jews, but also from the Gentiles?"
+    }
+  ],
+  "whereToRead": ["Rom 9:6-24", "Rom 8:28-30", "Gen 25:21-26", "Exod 33:19"],
+  "claims": [
+    {
+      "text": "Paul says that before the twins Jacob and Esau were born, God told Rebecca that the older would serve the younger, and that God's mercy does not depend on human desire or effort.",
+      "certainty": "scripture",
+      "refs": ["Rom 9:10-16"]
+    },
+    {
+      "text": "Paul says God has called the vessels of his mercy not only from the Jews but also from the Gentiles.",
+      "certainty": "scripture",
+      "refs": ["Rom 9:24"]
+    },
+    {
+      "text": "How Romans 9 and 8:29-30 relate election to human choice is read differently across traditions.",
+      "certainty": "debated",
+      "sources": [
+        "wcf-ch-3",
+        "naselli-election",
+        "wesley-sermon-predestination",
+        "ccc-hell",
+        "ccc-predestination",
+        "chrysostom-romans-16"
+      ],
+      "positions": [
+        {
+          "label": "Reformed (Westminster Confession)",
+          "text": "God chose some for everlasting life before the world began, solely by his grace and not from any foreseen faith or good works. Others are foreordained to everlasting death.",
+          "sources": ["wcf-ch-3", "naselli-election"]
+        },
+        {
+          "label": "Wesleyan and Arminian",
+          "text": "God's foreknowledge does not cause human choices. Election is of those God foresees will believe. Wesley stresses that people are free in believing or not believing.",
+          "sources": ["wesley-sermon-predestination", "naselli-election"]
+        },
+        {
+          "label": "Catholic",
+          "text": "God predestines no one to hell, and his eternal plan includes each person's free response to his grace.",
+          "sources": ["ccc-hell", "ccc-predestination"]
+        },
+        {
+          "label": "Orthodox (John Chrysostom)",
+          "text": "Chrysostom reads the election of Jacob as made according to foreknowledge, and says the potter image does not remove free will.",
+          "sources": ["chrysostom-romans-16"]
+        }
+      ]
+    },
+    {
+      "text": "John Chrysostom, a fourth-century bishop honoured in the Orthodox Church, preached a series of homilies on Romans.",
+      "certainty": "tradition",
+      "sources": ["chrysostom-romans-16"]
+    }
+  ],
+  "tags": {
+    "passages": ["Rom 9:6-24"],
+    "people": ["paul", "moses", "abraham"],
+    "themes": ["grace", "covenant", "jews-and-gentiles"]
+  },
+  "status": "draft"
+}

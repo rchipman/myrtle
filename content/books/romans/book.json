@@ -1,0 +1,102 @@
+{
+  "id": "romans",
+  "osis": "Rom",
+  "title": "Romans",
+  "bigIdea": "Paul explains to the church in Rome how God puts the world right through Christ, and what that means for Jews, Gentiles and everyday life.",
+  "genre": "letters",
+  "context": {
+    "author": {
+      "text": "Paul wrote Romans, with a scribe named Tertius writing it down. The letter's Pauline authorship is accepted by almost all scholars.",
+      "certainty": "consensus",
+      "refs": ["Rom 1:1", "Rom 16:22"],
+      "sources": ["wikipedia-epistle-to-the-romans"]
+    },
+    "audience": {
+      "text": "Paul writes “to all in Rome who are loved by God”, a church he has not yet visited. It included both Jewish and Gentile believers.",
+      "certainty": "scripture",
+      "refs": ["Rom 1:7", "Rom 1:13", "Rom 11:13", "Rom 15:22-24"]
+    },
+    "setting": {
+      "text": "Paul most likely wrote from Corinth, in Greece, as he prepared to take a collection to Jerusalem and then visit Rome on his way to Spain.",
+      "certainty": "consensus",
+      "refs": ["Rom 15:24-26", "Rom 16:1", "Rom 16:23"],
+      "sources": ["wikipedia-epistle-to-the-romans", "asbury-romans-origin"]
+    },
+    "date": {
+      "text": "The exact date is debated, though it is placed in the mid-50s AD, in the years of Nero's reign.",
+      "certainty": "debated",
+      "sources": ["wikipedia-epistle-to-the-romans", "asbury-romans-origin"],
+      "positions": [
+        {
+          "label": "Late 55 to early 56",
+          "text": "Wikipedia's summary of the scholarship says most scholars favor either late 55 to early 56 or late 56 to early 57.",
+          "sources": ["wikipedia-epistle-to-the-romans"]
+        },
+        {
+          "label": "Late 56 to early 57",
+          "text": "The Asbury Bible Commentary dates the letter to early in AD 57, at the end of Paul's third missionary journey.",
+          "sources": ["asbury-romans-origin"]
+        }
+      ]
+    }
+  },
+  "storyPlace": "early-church",
+  "readingMinutes": 35,
+  "arcs": [
+    {
+      "id": "problem-and-answer",
+      "title": "The problem and God's answer",
+      "range": "Rom 1-4",
+      "summary": "Everyone, Jew and Gentile, is under sin. God's righteousness comes through faith in Jesus, as it did for Abraham."
+    },
+    {
+      "id": "new-life",
+      "title": "New life",
+      "range": "Rom 5-8",
+      "summary": "Peace with God, a new start in Christ instead of Adam, and life in the Spirit that nothing can take away."
+    },
+    {
+      "id": "israel-and-nations",
+      "title": "Israel and the nations",
+      "range": "Rom 9-11",
+      "summary": "Paul grieves for his own people and asks whether God's promises to Israel have failed."
+    },
+    {
+      "id": "living-it-out",
+      "title": "Living it out",
+      "range": "Rom 12-16",
+      "summary": "What a life shaped by God's mercy looks like in the church, in daily life, and in a community of different people."
+    }
+  ],
+  "tags": {
+    "passages": ["Rom 1-16"],
+    "people": [
+      "paul",
+      "phoebe",
+      "priscilla",
+      "aquila",
+      "tertius",
+      "jesus",
+      "abraham",
+      "adam"
+    ],
+    "places": ["rome", "corinth"],
+    "themes": [
+      "faith",
+      "grace",
+      "sin",
+      "righteousness",
+      "law",
+      "hope",
+      "jews-and-gentiles"
+    ],
+    "time": {
+      "from": 55,
+      "to": 57,
+      "certainty": "debated",
+      "sources": ["wikipedia-epistle-to-the-romans", "asbury-romans-origin"],
+      "note": "The mid-50s AD, written in Corinth."
+    }
+  },
+  "status": "draft"
+}

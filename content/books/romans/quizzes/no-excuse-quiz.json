@@ -1,0 +1,60 @@
+{
+  "id": "no-excuse-quiz",
+  "idea": "no-excuse",
+  "book": "romans",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "According to Romans 1:20, why are people “without excuse”?",
+      "choices": [
+        "They were never told anything about God",
+        "God's qualities can be seen and understood from creation",
+        "They have all read the Law of Moses",
+        "God hides himself from everyone"
+      ],
+      "answer": 1,
+      "explanation": "Paul says God's invisible qualities have been seen and understood from his workmanship since creation.",
+      "ref": "Rom 1:20"
+    },
+    {
+      "id": "q2",
+      "prompt": "Whom is Paul addressing in Romans 2:1, and what is his point?",
+      "choices": [
+        "Someone who judges others yet does the same things",
+        "A ruler who has not heard the gospel",
+        "Someone who has never done anything wrong",
+        "Someone who refuses to judge anyone"
+      ],
+      "answer": 0,
+      "explanation": "Romans 2:1 speaks to the one who passes judgment on another and then does the same things.",
+      "ref": "Rom 2:1"
+    },
+    {
+      "id": "q3",
+      "prompt": "What does Paul conclude about Jews and Greeks in Romans 3:9?",
+      "choices": [
+        "The Jews are in a better position",
+        "The Greeks are in a better position",
+        "Both are all under sin",
+        "Neither group has anything to do with God"
+      ],
+      "answer": 2,
+      "explanation": "Paul says he has already made the charge that Jews and Greeks alike are all under sin.",
+      "ref": "Rom 3:9-10"
+    },
+    {
+      "id": "q4",
+      "prompt": "What does this section show about why the gospel is needed?",
+      "choices": [
+        "Some people have earned God's favor",
+        "Everyone, Jew or Gentile, needs the same rescue",
+        "Only Gentiles need rescue",
+        "The law makes rescue unnecessary"
+      ],
+      "answer": 1,
+      "explanation": "Paul's charge covers Jews and Greeks alike, so the rest of the letter offers one answer for both.",
+      "ref": "Rom 3:9-10"
+    }
+  ],
+  "status": "draft"
+}
