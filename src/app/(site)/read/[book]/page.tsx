@@ -4,16 +4,27 @@ import { notFound } from "next/navigation";
 import { Disclosure } from "@/components/myrtle/disclosure";
 import { ClaimLine } from "@/components/myrtle/claim-line";
 import { DraftTag } from "@/components/myrtle/draft-tag";
+import { PassageReader } from "@/components/myrtle/passage-reader";
 import { ReadingSurface } from "@/components/myrtle/reading-surface";
+import { Quiz } from "@/components/progress/quiz";
+import {
+  BookProgressLine,
+  IdeaStatus,
+  ViewRecorder,
+} from "@/components/progress/reading";
 import { SourcesList } from "@/components/myrtle/sources-list";
 import { Breadcrumb } from "@/components/shell/breadcrumb";
 import { formatRef, isValidRef } from "@/lib/bible/reference";
 import { claimSourceIds, GENRE_LABEL, teaser } from "@/lib/content/read";
 import {
+  bookQuiz,
+  journeyCatalog,
+  quizView,
   sourcesById,
   visibleArcs,
   visibleBook,
   visibleBooks,
+  visibleQuizzes,
 } from "@/lib/content/site-content";
 import { ERAS } from "@/lib/story";
 
@@ -55,11 +66,26 @@ export default async function Page({ params }: PageProps<"/read/[book]">) {
   const contextClaims = contextRows.flatMap(([, c]) => (c ? [c] : []));
   const sources = sourcesById(claimSourceIds(contextClaims));
   let counter = 0;
+  const catalogBook = journeyCatalog().books.find((b) => b.id === book.id);
+  const quizzes = visibleQuizzes(book.id);
+  const quizFor = (ideaId: string) => {
+    const q = quizzes.find((x) => x.idea === ideaId);
+    return q
+      ? { id: q.id, questions: q.questions.map((x) => x.id) }
+      : undefined;
+  };
+  const review = bookQuiz(book.id);
 
   return (
     <div className="pb-16">
       <Breadcrumb
         items={[{ label: "Read", href: "/read" }, { label: book.title }]}
+      />
+      <ViewRecorder
+        kind="book"
+        id={book.id}
+        title={book.title}
+        href={`/read/${book.id}`}
       />
 
       <ReadingSurface as="header" className="mt-6 max-w-3xl">
@@ -81,6 +107,7 @@ export default async function Page({ params }: PageProps<"/read/[book]">) {
         <p className="mt-4 font-read text-read-1 leading-read text-fg-muted">
           {book.bigIdea}
         </p>
+        {catalogBook && <BookProgressLine book={catalogBook} />}
       </ReadingSurface>
 
       <section
@@ -159,6 +186,7 @@ export default async function Page({ params }: PageProps<"/read/[book]">) {
                         <span className="mt-2 font-read text-read--1 leading-snug text-fg-muted">
                           {teaser(idea.body[0])}
                         </span>
+                        <IdeaStatus idea={idea.id} quiz={quizFor(idea.id)} />
                       </ReadingSurface>
                     </Link>
                   </li>
@@ -168,6 +196,27 @@ export default async function Page({ params }: PageProps<"/read/[book]">) {
           </section>
         ))}
       </div>
+
+      {review && (
+        <div className="mt-16 border-t border-rule pt-10">
+          <Quiz
+            quiz={quizView(review)}
+            title={`${book.title} review`}
+            intro="Questions from across the whole book."
+            headingId="book-review"
+            refPanels={Object.fromEntries(
+              review.questions.map((q) => [
+                q.id,
+                <PassageReader
+                  key={q.id}
+                  refs={[q.ref]}
+                  idPrefix={`${review.id}-${q.id}`}
+                />,
+              ]),
+            )}
+          />
+        </div>
+      )}
     </div>
   );
 }
