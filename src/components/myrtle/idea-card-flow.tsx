@@ -95,6 +95,13 @@ export function IdeaCardFlow({
   const [layers, setLayers] = useState<string[]>(bg ? [bg] : []);
   if (bg && layers.at(-1) !== bg) setLayers([...layers.slice(-1), bg]);
 
+  // Empty on arrival, so the first segment fills in once the card is up.
+  const [arrived, setArrived] = useState(false);
+  useEffect(() => {
+    const id = requestAnimationFrame(() => setArrived(true));
+    return () => cancelAnimationFrame(id);
+  }, []);
+
   const router = useRouter();
   const keys = useRef<{ fwd: (() => void) | null; back: (() => void) | null }>({
     fwd: null,
@@ -357,18 +364,27 @@ export function IdeaCardFlow({
               <span
                 key={i}
                 className={cn(
-                  "h-1 flex-1 rounded-full transition-colors duration-300",
-                  i <= step || done ? "bg-ink" : "bg-rule",
+                  "h-1 flex-1 overflow-hidden rounded-full bg-rule",
                   i > P && "max-w-10",
                 )}
-              />
+              >
+                {/* Fills left to right as the reader moves on. */}
+                <span
+                  className={cn(
+                    "block h-full origin-left rounded-full bg-ink transition-transform duration-500 ease-out motion-reduce:transition-none",
+                    arrived && (i <= step || done)
+                      ? "scale-x-100"
+                      : "scale-x-0",
+                  )}
+                />
+              </span>
             ))}
           </div>
         </header>
 
         <div
           ref={scroller}
-          className="min-h-0 flex-1 overflow-y-auto overscroll-contain"
+          className="min-h-0 flex-1 overflow-y-auto overscroll-contain [container-type:size]"
         >
           <ReadTracker idea={idea} book={book}>
             <div

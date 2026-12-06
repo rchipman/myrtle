@@ -25,6 +25,7 @@ export function IdeaPage({
   return (
     <ReadingSurface
       className={cn(
+        stacked && "flex flex-col items-center text-center",
         picture &&
           !stacked &&
           "md:grid md:grid-cols-[minmax(0,1fr)_minmax(0,20rem)] md:items-start md:gap-8",
@@ -32,7 +33,13 @@ export function IdeaPage({
     >
       <div className="min-w-0">{children}</div>
       {picture && (
-        <div className={stacked ? "mt-6" : "mt-6 md:sticky md:top-2 md:mt-1"}>
+        <div
+          className={
+            stacked
+              ? "mt-6 flex w-full justify-center"
+              : "mt-6 md:sticky md:top-2 md:mt-1"
+          }
+        >
           {picture}
         </div>
       )}
@@ -56,19 +63,25 @@ export function PagePicture({
   slot?: ArtSlot;
   tile?: CardImage;
   preload?: boolean;
-  /** Under the title on a wider screen: the painting kept whole, sized to fit the card. */
+  /** Under the title on a wider screen: the painting kept whole, as large as the card's height allows. */
   wide?: boolean;
   className?: string;
 }) {
   const frame = cn(
     "relative aspect-[16/11] w-full overflow-hidden rounded-md",
-    wide && "md:aspect-[3/2] md:w-[min(100%,calc(min(26rem,38dvh)*1.5))]",
+    wide && "md:aspect-[3/2]",
   );
   const img = slot?.image;
   if (img) {
     const [fx, fy] = img.focus ?? [0.5, 0.5];
     return (
-      <figure className={className}>
+      <figure
+        className={cn(
+          // On the opening: as large as the card's height allows, kept whole.
+          wide && "w-full md:w-[clamp(14rem,calc((100cqh-21rem)*1.5),100%)]",
+          className,
+        )}
+      >
         <div className={cn(frame, "bg-surface-sunken")}>
           <Image
             src={img.src}
