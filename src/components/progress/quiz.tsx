@@ -195,7 +195,7 @@ export function Quiz({
             </span>{" "}
             {right === total
               ? "Every one right."
-              : "Missed questions come back for review tomorrow."}
+              : "The ones you missed come back tomorrow, so they stick."}
           </p>
           <Button
             variant="secondary"

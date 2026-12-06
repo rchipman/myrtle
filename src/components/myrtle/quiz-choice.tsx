@@ -6,7 +6,7 @@ export type ChoiceState =
 
 /**
  * Quiz answer states without color: icon, fill and weight carry the meaning.
- *  correct  → filled ink with a check; incorrect → struck through with a cross;
+ *  correct  → filled ink with a check; incorrect → dashed and quiet with a cross (no strike-through: mistakes are part of learning);
  *  revealed → the right answer shown (outlined check) after a miss.
  */
 export function QuizChoice({
@@ -29,7 +29,7 @@ export function QuizChoice({
     idle: "",
     selected: " (selected)",
     correct: " — correct",
-    incorrect: " — incorrect",
+    incorrect: " — not the answer",
     revealed: " — the correct answer",
   }[state];
   return (
@@ -40,7 +40,7 @@ export function QuizChoice({
         state === "selected" && "border-ink bg-surface-raised font-medium",
         state === "correct" && "border-ink bg-ink font-semibold text-on-ink",
         state === "incorrect" &&
-          "border-dashed border-ink-muted bg-surface-raised text-ink-muted line-through decoration-1",
+          "border-dashed border-ink-muted bg-surface-raised text-ink-muted",
         state === "revealed" &&
           "border-2 border-ink bg-surface-raised font-semibold",
       )}
