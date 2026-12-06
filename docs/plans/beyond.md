@@ -124,6 +124,34 @@ earn their keep.
 | Textual criticism | Modern | yes | A | How manuscripts are compared |
 | Word for word, thought for thought | Modern | yes | A | Translation approaches; ends with the BSB |
 
+## A second path: From Voice to Screen
+
+Rob, 2026-12-06, agreed: the technology of carrying the Bible is its own path,
+not a part of How We Got the Bible. That path asks what the Bible is and who
+decided; this one asks how the words travelled. Drafted after How We Got the
+Bible is done.
+
+Beyond ideas live by era, not by path, so both paths share ideas: "Scroll to
+codex" and "The printing press" are written once and used in each. How We Got
+the Bible keeps a light touch on technology (step 3 as it is, and a line where
+the codex and the press change the story).
+
+| Step | Idea | Era | Shared with How We Got the Bible | Commons pictures |
+| --- | --- | --- | --- | --- |
+| 1 | Spoken memory | Ancient Israel | yes (before-writing) | |
+| 2 | The alphabet | Ancient Israel | new | Proto-Sinaitic and Phoenician inscriptions, Gezer calendar |
+| 3 | Stone and clay | Ancient Israel | yes (scrolls-ink-and-letters) | Siloam inscription, Lachish ostraca |
+| 4 | Papyrus and parchment | Second Temple | new | Papyrus plants and sheets, Dead Sea Scroll leather |
+| 5 | Scroll to codex | Greek and the NT | yes | Papyrus 46, Codex Sinaiticus |
+| 6 | Paper | Middle Ages | new | Paper-making prints, early paper Bibles |
+| 7 | Scribes and scriptoria | Middle Ages | yes (copying by hand) | Manuscript miniatures of scribes |
+| 8 | Binding | Middle Ages | new | Medieval bindings, chained books |
+| 9 | The printing press | Print and Reformation | yes | Gutenberg Bible, press engravings |
+| 10 | Screens and the internet | Modern | new | Photos of manuscripts made digital (e.g. Codex Sinaiticus online) |
+
+New ideas: the alphabet, papyrus and parchment, paper, binding, screens and
+the internet. Each gets a quiz like the others.
+
 ## Events
 
 Deep dives today are about a person, place, object or theme
