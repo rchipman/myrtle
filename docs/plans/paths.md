@@ -8,6 +8,22 @@ Every path works like The Whole Story's front door: a road of stops over the
 chart, each stop's cards, 80% to unlock the next, gold mastery. Each is one
 file in `content/paths/`.
 
+## Path awards
+
+Every path has its own award (Rob), a new award kind, `path`, beside habit,
+book and deep-dive:
+
+- **Earned** by finishing the path: every stop reached and walked (80% of
+  each stop's cards). **Gilded** when every stop is mastered (all its cards,
+  gold ring), the same rule as a stop's own mastery.
+- Each has its own name, meaning card and verse, like the book awards. The
+  Whole Story gets one too. For path 1, for example: *Hearts burning*, with
+  Luke 24:32, "Were not our hearts burning within us while he talked with us
+  on the road and opened the Scriptures to us?" (wording checked against the
+  BSB when written).
+- Shown on My Journey with the other awards, and on the path's last stop as
+  the prize waiting at the end of the road.
+
 ## The paths
 
 1. **Jesus in the Old Testament** (first): prophecies, pictures and promises,
