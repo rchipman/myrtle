@@ -1,0 +1,141 @@
+[
+  {
+    "id": "seven-days",
+    "title": "Seven days on the road",
+    "kind": "habit",
+    "rule": { "type": "streak", "days": 7 },
+    "summary": "Read or answer a question on 7 days in a row.",
+    "meaning": [
+      "A week is the Bible's first rhythm: six days of work and a day of rest. A short visit each day for a week is a good start on any road."
+    ],
+    "quote": {
+      "ref": "Ps 119:105",
+      "translation": "BSB",
+      "text": "Your word is a lamp to my feet and a light to my path."
+    },
+    "status": "draft"
+  },
+  {
+    "id": "thirty-days",
+    "title": "Thirty days on the road",
+    "kind": "habit",
+    "rule": { "type": "streak", "days": 30 },
+    "summary": "Read or answer a question on 30 days in a row.",
+    "meaning": [
+      "A month of small visits adds up. Israel's old teaching pictures God's words kept close at home and on the road, at the start and end of each day."
+    ],
+    "quote": {
+      "ref": "Deut 6:6-7",
+      "translation": "BSB",
+      "text": "These words I am commanding you today are to be upon your hearts. And you shall teach them diligently to your children and speak of them when you sit at home and when you walk along the road, when you lie down and when you get up."
+    },
+    "status": "draft"
+  },
+  {
+    "id": "hundred-days",
+    "title": "A hundred days on the road",
+    "kind": "habit",
+    "rule": { "type": "streak", "days": 100 },
+    "summary": "Read or answer a question on 100 days in a row.",
+    "meaning": [
+      "A hundred days is a long walk. The first psalm pictures a person who keeps returning to God's words as a tree by a stream, steady through every season."
+    ],
+    "quote": {
+      "ref": "Ps 1:2-3",
+      "translation": "BSB",
+      "text": "But his delight is in the Law of the LORD, and on His law he meditates day and night. He is like a tree planted by streams of water, yielding its fruit in season, whose leaf does not wither"
+    },
+    "status": "draft"
+  },
+  {
+    "id": "steady-reader",
+    "title": "Steady Reader",
+    "kind": "habit",
+    "rule": { "type": "steady-reader", "weeks": 4, "daysPerWeek": 3 },
+    "summary": "Read on at least 3 days a week, 4 weeks in a row.",
+    "meaning": [
+      "This one isn't about speed. It marks a month of coming back to the story a few times each week, which is how most people come to know it well."
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "faithful-reviewer",
+    "title": "Faithful Reviewer",
+    "kind": "habit",
+    "rule": { "type": "faithful-reviewer", "reviews": 10 },
+    "summary": "Answer 10 review questions on time.",
+    "meaning": [
+      "Missed questions come back a day later, then after longer and longer gaps. Answering them when they come due is how things you once forgot stay with you."
+    ],
+    "quote": {
+      "ref": "Lam 3:22-23",
+      "translation": "BSB",
+      "text": "Because of the loving devotion of the LORD we are not consumed, for His mercies never fail. They are new every morning; great is Your faithfulness!"
+    },
+    "status": "draft"
+  },
+  {
+    "id": "genesis-complete",
+    "title": "Count the stars",
+    "kind": "book",
+    "rule": { "type": "book-complete", "book": "genesis" },
+    "summary": "Read every key idea in Genesis.",
+    "meaning": [
+      "Genesis runs from the first garden to a family settled in Egypt. At its center is a promise made to Abram under a night sky: more descendants than he could count."
+    ],
+    "quote": {
+      "ref": "Gen 15:5",
+      "translation": "BSB",
+      "text": "And the LORD took him outside and said, “Now look to the heavens and count the stars, if you are able.” Then He told him, “So shall your offspring be.”"
+    },
+    "status": "draft"
+  },
+  {
+    "id": "ruth-complete",
+    "title": "The gleaner's sheaf",
+    "kind": "book",
+    "rule": { "type": "book-complete", "book": "ruth" },
+    "summary": "Read every key idea in Ruth.",
+    "meaning": [
+      "Ruth gathered the grain the harvesters left behind, as Israel's law allowed the poor and the foreigner to do. A few handfuls in a field became the start of a family line that leads to David."
+    ],
+    "quote": {
+      "ref": "Ruth 2:2",
+      "translation": "BSB",
+      "text": "And Ruth the Moabitess said to Naomi, “Please let me go into the fields and glean heads of grain after someone in whose sight I may find favor.”"
+    },
+    "status": "draft"
+  },
+  {
+    "id": "mark-complete",
+    "title": "Along the road",
+    "kind": "book",
+    "rule": { "type": "book-complete", "book": "mark" },
+    "summary": "Read every key idea in Mark.",
+    "meaning": [
+      "Mark tells the story of Jesus at a quick pace, and much of it happens on the road. Bartimaeus, once blind, ends his story by following Jesus along the way to Jerusalem."
+    ],
+    "quote": {
+      "ref": "Mark 10:52",
+      "translation": "BSB",
+      "text": "“Go,” said Jesus, “your faith has healed you.” And immediately he received his sight and followed Jesus along the road."
+    },
+    "status": "draft"
+  },
+  {
+    "id": "romans-complete",
+    "title": "Grafted in",
+    "kind": "book",
+    "rule": { "type": "book-complete", "book": "romans" },
+    "summary": "Read every key idea in Romans.",
+    "meaning": [
+      "Paul wrote Romans to a church he had not yet visited. In one picture he describes people from the nations as wild olive shoots grafted into an old tree, fed by the same root."
+    ],
+    "quote": {
+      "ref": "Rom 11:17",
+      "translation": "BSB",
+      "text": "Now if some branches have been broken off, and you, a wild olive shoot, have been grafted in among the others to share in the nourishment of the olive root,"
+    },
+    "status": "draft"
+  }
+]

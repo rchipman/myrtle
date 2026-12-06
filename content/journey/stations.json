@@ -1,0 +1,299 @@
+[
+  {
+    "id": "eden",
+    "order": 1,
+    "place": "Eden",
+    "headline": "Where the story begins",
+    "traveler": "Wanderer",
+    "era": "creation",
+    "xp": 0,
+    "text": "Genesis opens in a garden. God plants it, places the first people there and gives them work and a choice. Every journey in the Bible starts from here.",
+    "refs": ["Gen 2:8-17"],
+    "quote": {
+      "ref": "Gen 2:8",
+      "translation": "BSB",
+      "text": "And the LORD God planted a garden in Eden, in the east, where He placed the man He had formed."
+    },
+    "status": "draft"
+  },
+  {
+    "id": "ur",
+    "order": 2,
+    "place": "Ur",
+    "headline": "A family sets out",
+    "traveler": "Wanderer",
+    "era": "patriarchs",
+    "xp": 40,
+    "text": "Abram's family leaves Ur of the Chaldeans, heading for Canaan. They stop at Haran for a while. Genesis later says it was God who brought Abram out of Ur.",
+    "refs": ["Gen 11:31", "Gen 15:7"],
+    "quote": {
+      "ref": "Gen 15:7",
+      "translation": "BSB",
+      "text": "The LORD also told him, “I am the LORD, who brought you out of Ur of the Chaldeans to give you this land to possess.”"
+    },
+    "portrait": "abraham",
+    "status": "draft"
+  },
+  {
+    "id": "canaan",
+    "order": 3,
+    "place": "Canaan",
+    "headline": "A promise of land",
+    "traveler": "Pilgrim",
+    "era": "patriarchs",
+    "xp": 100,
+    "text": "God tells Abram to leave his country and go to a land He will show him. In Canaan, God promises the land to Abram's offspring, and Abram builds an altar.",
+    "refs": ["Gen 12:1-7"],
+    "quote": {
+      "ref": "Gen 12:7",
+      "translation": "BSB",
+      "text": "Then the LORD appeared to Abram and said, “I will give this land to your offspring.” So Abram built an altar there to the LORD, who had appeared to him."
+    },
+    "status": "draft"
+  },
+  {
+    "id": "egypt",
+    "order": 4,
+    "place": "Egypt",
+    "headline": "A family in a foreign land",
+    "traveler": "Pilgrim",
+    "era": "patriarchs",
+    "xp": 180,
+    "text": "Joseph rises from slave to ruler in Egypt and saves his family from famine. God tells Jacob not to be afraid to go down to Egypt, because a nation will grow there.",
+    "refs": ["Gen 41:41-43", "Gen 46:1-4"],
+    "quote": {
+      "ref": "Gen 46:3",
+      "translation": "BSB",
+      "text": "“I am God,” He said, “the God of your father. Do not be afraid to go down to Egypt, for I will make you into a great nation there."
+    },
+    "portrait": "joseph",
+    "status": "draft"
+  },
+  {
+    "id": "wilderness",
+    "order": 5,
+    "place": "The Wilderness",
+    "headline": "Led by cloud and fire",
+    "traveler": "Pilgrim",
+    "era": "exodus",
+    "xp": 280,
+    "text": "Freed from slavery, Israel walks into the wilderness. Exodus says God went ahead of them in a pillar of cloud by day and a pillar of fire by night.",
+    "refs": ["Exod 13:17-22"],
+    "quote": {
+      "ref": "Exod 13:21",
+      "translation": "BSB",
+      "text": "And the LORD went before them in a pillar of cloud to guide their way by day, and in a pillar of fire to give them light by night, so that they could travel by day or night."
+    },
+    "portrait": "moses",
+    "status": "draft"
+  },
+  {
+    "id": "promised-land",
+    "order": 6,
+    "place": "The Promised Land",
+    "headline": "Promises kept",
+    "traveler": "Traveler",
+    "era": "conquest-judges",
+    "xp": 400,
+    "text": "Under Joshua, Israel crosses the Jordan and settles the land. The book of Joshua sums it up simply: not one of God's good promises had failed.",
+    "refs": ["Josh 21:43-45"],
+    "quote": {
+      "ref": "Josh 21:45",
+      "translation": "BSB",
+      "text": "Not one of all the LORD’s good promises to the house of Israel had failed; everything was fulfilled."
+    },
+    "status": "draft"
+  },
+  {
+    "id": "jerusalem",
+    "order": 7,
+    "place": "Jerusalem",
+    "headline": "The city of David",
+    "traveler": "Traveler",
+    "era": "kingdom",
+    "xp": 550,
+    "text": "David takes the fortress of Zion and makes Jerusalem his city. It becomes the place of the king, and later of the temple his son Solomon builds.",
+    "refs": ["2 Sam 5:6-10", "1 Kgs 6:1"],
+    "quote": {
+      "ref": "2 Sam 5:7",
+      "translation": "BSB",
+      "text": "Nevertheless, David captured the fortress of Zion (that is, the City of David)."
+    },
+    "portrait": "david",
+    "status": "draft"
+  },
+  {
+    "id": "babylon",
+    "order": 8,
+    "place": "Exile in Babylon",
+    "headline": "Far from home",
+    "traveler": "Traveler",
+    "era": "exile",
+    "xp": 720,
+    "text": "Jerusalem falls and many of its people are taken to Babylon. One psalm remembers sitting by its rivers and weeping for home.",
+    "refs": ["2 Kgs 25:8-11", "Ps 137:1-4"],
+    "quote": {
+      "ref": "Ps 137:1",
+      "translation": "BSB",
+      "text": "By the rivers of Babylon we sat and wept when we remembered Zion."
+    },
+    "status": "draft"
+  },
+  {
+    "id": "return",
+    "order": 9,
+    "place": "The Return",
+    "headline": "Building again",
+    "traveler": "Scribe",
+    "era": "return",
+    "xp": 920,
+    "text": "Cyrus of Persia lets the exiles go home to rebuild the house of the LORD. When the new foundation is laid, the people sing and shout for joy.",
+    "refs": ["Ezra 1:1-4", "Ezra 3:10-13"],
+    "quote": {
+      "ref": "Ezra 3:11",
+      "translation": "BSB",
+      "text": "And they sang responsively with praise and thanksgiving to the LORD: “For He is good; for His loving devotion to Israel endures forever.”"
+    },
+    "status": "draft"
+  },
+  {
+    "id": "bethlehem",
+    "order": 10,
+    "place": "Bethlehem",
+    "headline": "A child in the city of David",
+    "traveler": "Scribe",
+    "era": "jesus",
+    "xp": 1150,
+    "text": "Joseph and Mary travel to Bethlehem, the town of David's family, and Jesus is born there. It is the same small town where Ruth once gleaned.",
+    "refs": ["Luke 2:1-7", "Ruth 2:4"],
+    "quote": {
+      "ref": "Luke 2:4",
+      "translation": "BSB",
+      "text": "So Joseph also went up from Nazareth in Galilee to Judea, to the city of David called Bethlehem, since he was from the house and line of David."
+    },
+    "portrait": "mary",
+    "status": "draft"
+  },
+  {
+    "id": "galilee",
+    "order": 11,
+    "place": "Galilee",
+    "headline": "Come, follow me",
+    "traveler": "Scribe",
+    "era": "jesus",
+    "xp": 1400,
+    "text": "By the Sea of Galilee, Jesus calls fishermen to follow him. Most of his teaching and healing in Mark's Gospel happens in the towns around this lake.",
+    "refs": ["Mark 1:14-20"],
+    "quote": {
+      "ref": "Mark 1:16-17",
+      "translation": "BSB",
+      "text": "As Jesus was walking beside the Sea of Galilee, He saw Simon and his brother Andrew. They were casting a net into the sea, for they were fishermen. “Come, follow Me,” Jesus said, “and I will make you fishers of men.”"
+    },
+    "portrait": "peter",
+    "status": "draft"
+  },
+  {
+    "id": "cross-and-tomb",
+    "order": 12,
+    "place": "Jerusalem",
+    "headline": "The cross and the empty tomb",
+    "traveler": "Messenger",
+    "era": "jesus",
+    "xp": 1700,
+    "text": "Jesus is crucified outside Jerusalem and buried. On the first day of the week, the women find the tomb open, and a young man tells them he has risen.",
+    "refs": ["Mark 15:22-37", "Mark 16:1-8"],
+    "quote": {
+      "ref": "Mark 16:6",
+      "translation": "BSB",
+      "text": "But he said to them, “Do not be alarmed. You are looking for Jesus the Nazarene, who was crucified. He has risen! He is not here! See the place where they put Him."
+    },
+    "portrait": "jerusalem",
+    "status": "draft"
+  },
+  {
+    "id": "pentecost",
+    "order": 13,
+    "place": "Pentecost",
+    "headline": "Wind and fire",
+    "traveler": "Messenger",
+    "era": "early-church",
+    "xp": 2050,
+    "text": "At the feast of Pentecost, the disciples are gathered in Jerusalem. Acts describes a sound like wind and tongues like fire, and a crowd from many nations hears them in its own languages.",
+    "refs": ["Acts 2:1-12"],
+    "quote": {
+      "ref": "Acts 2:1-2",
+      "translation": "BSB",
+      "text": "When the day of Pentecost came, they were all together in one place. Suddenly a sound like a mighty rushing wind came from heaven and filled the whole house where they were sitting."
+    },
+    "status": "draft"
+  },
+  {
+    "id": "antioch",
+    "order": 14,
+    "place": "Antioch",
+    "headline": "A new name",
+    "traveler": "Messenger",
+    "era": "early-church",
+    "xp": 2450,
+    "text": "In Antioch, a mixed church of Jews and Greeks grows. Barnabas and Saul teach there for a year, and Acts says this is where the disciples were first called Christians.",
+    "refs": ["Acts 11:19-26"],
+    "quote": {
+      "ref": "Acts 11:26",
+      "translation": "BSB",
+      "text": "The disciples were first called Christians at Antioch."
+    },
+    "status": "draft"
+  },
+  {
+    "id": "ephesus",
+    "order": 15,
+    "place": "Ephesus",
+    "headline": "Two years of teaching",
+    "traveler": "Witness",
+    "era": "early-church",
+    "xp": 2900,
+    "text": "Paul stays in Ephesus for two years, teaching daily in a lecture hall. Acts says that people across the province of Asia heard the message.",
+    "refs": ["Acts 19:8-10"],
+    "quote": {
+      "ref": "Acts 19:10",
+      "translation": "BSB",
+      "text": "This continued for two years, so that everyone who lived in the province of Asia, Jews and Greeks alike, heard the word of the Lord."
+    },
+    "portrait": "paul",
+    "status": "draft"
+  },
+  {
+    "id": "rome",
+    "order": 16,
+    "place": "Rome",
+    "headline": "At the heart of the empire",
+    "traveler": "Witness",
+    "era": "early-church",
+    "xp": 3400,
+    "text": "Paul reaches Rome as a prisoner. Acts ends with him in a rented house for two years, welcoming visitors and teaching openly.",
+    "refs": ["Acts 28:16", "Acts 28:30-31"],
+    "quote": {
+      "ref": "Acts 28:30-31",
+      "translation": "BSB",
+      "text": "Paul stayed there two full years in his own rented house, welcoming all who came to visit him. Boldly and freely he proclaimed the kingdom of God and taught about the Lord Jesus Christ."
+    },
+    "status": "draft"
+  },
+  {
+    "id": "ends-of-the-earth",
+    "order": 17,
+    "place": "To the ends of the earth",
+    "headline": "The road goes on",
+    "traveler": "Storykeeper",
+    "era": "early-church",
+    "xp": 4000,
+    "text": "Before he leaves them, Jesus tells his followers the message will go from Jerusalem to the ends of the earth. The Bible's story ends, but this road keeps going into history.",
+    "refs": ["Acts 1:8"],
+    "quote": {
+      "ref": "Acts 1:8",
+      "translation": "BSB",
+      "text": "But you will receive power when the Holy Spirit comes upon you, and you will be My witnesses in Jerusalem, and in all Judea and Samaria, and to the ends of the earth."
+    },
+    "status": "draft"
+  }
+]

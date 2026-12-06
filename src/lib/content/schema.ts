@@ -419,3 +419,85 @@ export const Path = z.object({
   status: Status,
 });
 export type Path = z.infer<typeof Path>;
+
+// ---------- The Journey (progress layer) ----------
+
+/**
+ * Traveler titles only. Titles that claim spiritual status ("Prophet",
+ * "Apostle", "Saint", "Elder") are left out on purpose, so they can't be used.
+ */
+export const TRAVELER_TITLES = [
+  "Wanderer",
+  "Pilgrim",
+  "Traveler",
+  "Scribe",
+  "Messenger",
+  "Witness",
+  "Storykeeper",
+] as const;
+export const TravelerTitle = z.enum(TRAVELER_TITLES);
+
+/**
+ * A station on the great journey (content/journey/stations.json). Stations are
+ * the reader's levels: reaching `xp` unlocks the station and its short card.
+ */
+export const Station = z.object({
+  id: Id,
+  /** 1-based position on the journey. */
+  order: z.number().int().positive(),
+  /** The place, as the map would label it: "Ur", "the Wilderness". */
+  place: z.string().min(2).max(40),
+  /** A few words on what happened there: "A call to leave". */
+  headline: z.string().min(3).max(60),
+  /** The traveler title a reader holds while this is their current station. */
+  traveler: TravelerTitle,
+  /** Story-ribbon era (src/lib/story.ts). */
+  era: z.string(),
+  /** XP needed to reach this station. The first station is 0. */
+  xp: z.number().int().nonnegative(),
+  /** The unlock card: what happened there, in 1–3 sentences. */
+  text: z.string().min(20).max(420),
+  /** Passages the text describes. */
+  refs: z.array(Ref).min(1),
+  /** One verbatim quote, checked by the validator. */
+  quote: Quote,
+  /** Optional medallion from content/art/portraits.json. */
+  portrait: Id.optional(),
+  status: Status,
+});
+export type Station = z.infer<typeof Station>;
+
+/** How an award is earned. Every rule is computed from the progress records. */
+export const AwardRule = z.discriminatedUnion("type", [
+  /** Active on this many days in a row (a read or a quiz answer counts). */
+  z.object({ type: z.literal("streak"), days: z.number().int().min(2) }),
+  /** Reading credit on `daysPerWeek` different days in each of `weeks` weeks in a row. */
+  z.object({
+    type: z.literal("steady-reader"),
+    weeks: z.number().int().min(1),
+    daysPerWeek: z.number().int().min(1).max(7),
+  }),
+  /** This many spaced reviews answered on time. */
+  z.object({
+    type: z.literal("faithful-reviewer"),
+    reviews: z.number().int().min(1),
+  }),
+  /** Every key idea of the book read. */
+  z.object({ type: z.literal("book-complete"), book: Id }),
+]);
+export type AwardRule = z.infer<typeof AwardRule>;
+
+/** A collectible award (content/journey/awards.json) with a short meaning card. */
+export const Award = z.object({
+  id: Id,
+  title: z.string().min(3).max(40),
+  kind: z.enum(["habit", "book"]),
+  rule: AwardRule,
+  /** One line on how it is earned, shown before it is. */
+  summary: z.string().min(10).max(120),
+  /** The meaning card: 1–2 short paragraphs. */
+  meaning: z.array(z.string().min(20)).min(1).max(2),
+  quote: Quote.optional(),
+  status: Status,
+});
+export type Award = z.infer<typeof Award>;
