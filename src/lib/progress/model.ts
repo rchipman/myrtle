@@ -74,12 +74,27 @@ export const MilestoneRecord = z.object({
 });
 export type MilestoneRecord = z.infer<typeof MilestoneRecord>;
 
+/**
+ * A private note written in a Path session's Reflect step. It never leaves the
+ * browser except in an export the reader makes. Only the latest note for each
+ * session is kept; an empty note means the reader cleared it.
+ */
+export const ReflectionRecord = z.object({
+  session: Slug,
+  text: z.string().max(2000),
+  at: At,
+  day: Day,
+});
+export type ReflectionRecord = z.infer<typeof ReflectionRecord>;
+
 export const ProgressState = z.object({
   v: z.literal(PROGRESS_VERSION),
   reads: z.array(ReadRecord),
   answers: z.array(AnswerRecord),
   /** Added after v1 shipped as drafts; optional so earlier files still read. */
   milestones: z.array(MilestoneRecord).default([]),
+  /** Added with the Path engine; optional so earlier files still read. */
+  reflections: z.array(ReflectionRecord).default([]),
   lastViewed: ViewRecord.nullable(),
   /** Celebrations already shown: "station:ur", "award:seven-days" → when. */
   seen: z.record(z.string().max(80), At),
@@ -91,6 +106,7 @@ export const EMPTY_PROGRESS: ProgressState = Object.freeze({
   reads: [],
   answers: [],
   milestones: [],
+  reflections: [],
   lastViewed: null,
   seen: {},
 }) as ProgressState;
@@ -132,6 +148,7 @@ export function parseStored(raw: string | null | undefined): {
       reads: keepValid(ReadRecord, v.reads),
       answers: keepValid(AnswerRecord, v.answers),
       milestones: keepValid(MilestoneRecord, v.milestones),
+      reflections: keepValid(ReflectionRecord, v.reflections),
       lastViewed: lastViewed.success ? lastViewed.data : null,
       seen: seen.success ? seen.data : {},
     }),
@@ -156,12 +173,27 @@ export function normalize(s: ProgressState): ProgressState {
   const milestones = new Map<string, MilestoneRecord>();
   for (const m of s.milestones ?? [])
     milestones.set(`${m.milestone}|${m.at}`, m);
+  // The latest note per session (ties: the longer text, so merging is order-independent).
+  const reflections = new Map<string, ReflectionRecord>();
+  for (const r of s.reflections ?? []) {
+    const prev = reflections.get(r.session);
+    if (
+      !prev ||
+      r.at > prev.at ||
+      (r.at === prev.at && r.text.length > prev.text.length) ||
+      (r.at === prev.at &&
+        r.text.length === prev.text.length &&
+        r.text > prev.text)
+    )
+      reflections.set(r.session, r);
+  }
   const byTime = <T extends { at: number }>(a: T, b: T) => a.at - b.at;
   return {
     v: PROGRESS_VERSION,
     reads: [...reads.values()].sort(byTime),
     answers: [...answers.values()].sort(byTime),
     milestones: [...milestones.values()].sort(byTime),
+    reflections: [...reflections.values()].sort(byTime),
     lastViewed: s.lastViewed,
     seen: s.seen,
   };
@@ -188,6 +220,7 @@ export function mergeProgress(
     reads: [...a.reads, ...b.reads],
     answers: [...a.answers, ...b.answers],
     milestones: [...a.milestones, ...b.milestones],
+    reflections: [...a.reflections, ...b.reflections],
     lastViewed,
     seen,
   });
@@ -250,7 +283,8 @@ export function parseImportFile(text: string): ImportResult {
   if (
     (Array.isArray(p.reads) && p.reads.length > MAX_RECORDS) ||
     (Array.isArray(p.answers) && p.answers.length > MAX_RECORDS) ||
-    (Array.isArray(p.milestones) && p.milestones.length > MAX_RECORDS)
+    (Array.isArray(p.milestones) && p.milestones.length > MAX_RECORDS) ||
+    (Array.isArray(p.reflections) && p.reflections.length > MAX_RECORDS)
   )
     return { ok: false, error: "This file has too many records." };
   const r = ProgressState.safeParse(p);

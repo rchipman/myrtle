@@ -1,0 +1,142 @@
+/**
+ * How the reader likes to travel, per device, in localStorage under
+ * `myrtle-prefs`: guided Path or free explore, and how familiar they are with
+ * the Bible. Same shape as lib/reading-settings.ts: every access guarded, a
+ * referentially stable snapshot for useSyncExternalStore, a change event for
+ * this tab and the storage event for other tabs.
+ *
+ * Nothing here locks anything: the mode only decides what the Continue pill
+ * offers and whether the Path's "start here?" bridge shows; familiarity
+ * "new" opens the "Go deeper" layer by default.
+ */
+import { useSyncExternalStore } from "react";
+
+export const PREFS_KEY = "myrtle-prefs";
+
+export const MODES = ["path", "explore"] as const;
+export const FAMILIARITY = ["new", "basics", "well"] as const;
+export type Mode = (typeof MODES)[number];
+export type Familiarity = (typeof FAMILIARITY)[number];
+
+export type Prefs = {
+  mode: Mode | null;
+  familiarity: Familiarity | null;
+  /** When the reader made a choice (ms since epoch), or null if never. */
+  chosenAt: number | null;
+  /** When the reader closed the first-visit panel without choosing. */
+  dismissedAt: number | null;
+};
+
+export const DEFAULT_PREFS: Prefs = Object.freeze({
+  mode: null,
+  familiarity: null,
+  chosenAt: null,
+  dismissedAt: null,
+}) as Prefs;
+
+const pick = <T extends string>(allowed: readonly T[], v: unknown) =>
+  allowed.includes(v as T) ? (v as T) : null;
+const time = (v: unknown) =>
+  typeof v === "number" && Number.isFinite(v) && v >= 0 ? v : null;
+
+/** Parses a stored value field by field; anything malformed falls back to "not chosen". */
+export function parsePrefs(raw: string | null | undefined): Prefs {
+  if (!raw) return DEFAULT_PREFS;
+  let v: unknown;
+  try {
+    v = JSON.parse(raw);
+  } catch {
+    return DEFAULT_PREFS;
+  }
+  if (typeof v !== "object" || v === null || Array.isArray(v))
+    return DEFAULT_PREFS;
+  const o = v as Record<string, unknown>;
+  return {
+    mode: pick(MODES, o.mode),
+    familiarity: pick(FAMILIARITY, o.familiarity),
+    chosenAt: time(o.chosenAt),
+    dismissedAt: time(o.dismissedAt),
+  };
+}
+
+/** True once the reader has chosen or closed the first-visit panel. */
+export const hasAnswered = (p: Prefs) =>
+  p.chosenAt !== null || p.dismissedAt !== null;
+
+/* ---------- store ---------- */
+
+const CHANGE_EVENT = "myrtle-prefs-change";
+let memoryRaw: string | null = null;
+let storageBroken = false;
+let cachedRaw: string | null | undefined;
+let cached: Prefs = DEFAULT_PREFS;
+
+function readRaw(): string | null {
+  if (storageBroken || typeof window === "undefined") return memoryRaw;
+  try {
+    return localStorage.getItem(PREFS_KEY);
+  } catch {
+    storageBroken = true;
+    return memoryRaw;
+  }
+}
+
+export function getPrefs(): Prefs {
+  const raw = readRaw();
+  if (raw !== cachedRaw) {
+    cachedRaw = raw;
+    cached = parsePrefs(raw);
+  }
+  return cached;
+}
+
+function write(next: Prefs) {
+  const raw = JSON.stringify(next);
+  memoryRaw = raw;
+  if (!storageBroken) {
+    try {
+      localStorage.setItem(PREFS_KEY, raw);
+    } catch {
+      storageBroken = true;
+    }
+  }
+  window.dispatchEvent(new Event(CHANGE_EVENT));
+}
+
+/** Sets mode and/or familiarity; either counts as a choice. */
+export function choosePrefs(
+  patch: Partial<Pick<Prefs, "mode" | "familiarity">>,
+  at: number = Date.now(),
+) {
+  write(parsePrefs(JSON.stringify({ ...getPrefs(), ...patch, chosenAt: at })));
+}
+
+/** Closes the first-visit panel without choosing anything. */
+export function dismissFirstVisit(at: number = Date.now()) {
+  write({ ...getPrefs(), dismissedAt: at });
+}
+
+export function subscribePrefs(onChange: () => void) {
+  const onStorage = (e: StorageEvent) => {
+    if (e.key === null || e.key === PREFS_KEY) onChange();
+  };
+  window.addEventListener(CHANGE_EVENT, onChange);
+  window.addEventListener("storage", onStorage);
+  return () => {
+    window.removeEventListener(CHANGE_EVENT, onChange);
+    window.removeEventListener("storage", onStorage);
+  };
+}
+
+/** The reader's prefs, or null on the server and during hydration. */
+export function usePrefs(): Prefs | null {
+  return useSyncExternalStore(subscribePrefs, getPrefs, () => null);
+}
+
+/** For tests only. */
+export function _resetPrefsForTests() {
+  memoryRaw = null;
+  storageBroken = false;
+  cachedRaw = undefined;
+  cached = DEFAULT_PREFS;
+}

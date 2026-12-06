@@ -461,6 +461,11 @@ export const Session = z.object({
   /** "Reflect": one optional question; the answer stays in the browser. */
   reflect: z.string().min(10).max(200).optional(),
   minutes: z.number().int().min(5).max(30),
+  /**
+   * Optional: a session takes its path's status unless it sets its own. A
+   * session in a draft path is a draft whatever it says (see sessionStatus).
+   */
+  status: Status.optional(),
 });
 export type Session = z.infer<typeof Session>;
 

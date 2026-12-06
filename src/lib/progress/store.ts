@@ -23,6 +23,7 @@ import {
   type AnswerRecord,
   type MilestoneRecord,
   type ProgressState,
+  type ReflectionRecord,
   type ViewRecord,
 } from "./model";
 import { dueReviewsFor, type ReviewCard } from "./rules";
@@ -130,6 +131,24 @@ export function recordMilestoneReview(
   const at = sitting.at ?? Date.now();
   const record: MilestoneRecord = { ...sitting, at, day: localDay(at) };
   update((p) => ({ ...p, milestones: [...p.milestones, record] }));
+}
+
+/**
+ * Saves the reader's private note for a Path session (the latest replaces the
+ * last; at most 2000 characters, longer text is cut).
+ */
+export function saveReflection(
+  session: string,
+  text: string,
+  at: number = Date.now(),
+) {
+  const record: ReflectionRecord = {
+    session,
+    text: text.slice(0, 2000),
+    at,
+    day: localDay(at),
+  };
+  update((p) => normalize({ ...p, reflections: [...p.reflections, record] }));
 }
 
 /** Remembers the page the reader opened last, for "Continue where you left off". */

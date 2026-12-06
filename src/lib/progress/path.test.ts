@@ -1,0 +1,171 @@
+import { describe, expect, it } from "vitest";
+import { EMPTY_PROGRESS, type ProgressState } from "./model";
+import {
+  pathProgress,
+  sessionForIdea,
+  sessionStatus,
+  visibleSessions,
+  type PathInfo,
+} from "./path";
+
+const card = (idea: string, questions = ["q1", "q2"]) => ({
+  idea,
+  quiz: `${idea}-quiz`,
+  questions,
+});
+
+const PATH: PathInfo = {
+  id: "whole-story",
+  title: "The Whole Story",
+  summary: "A test path.",
+  sessions: [
+    {
+      id: "one",
+      title: "One",
+      era: "creation",
+      minutes: 15,
+      ideas: ["a", "b"],
+      cards: [card("a"), card("b")],
+    },
+    {
+      id: "two",
+      title: "Two",
+      era: "patriarchs",
+      minutes: 15,
+      ideas: ["c", "d"],
+      // "d" has no card: reading it is enough
+      cards: [card("c")],
+    },
+  ],
+};
+
+let clock = 1000;
+const read = (idea: string) => ({
+  idea,
+  book: "genesis",
+  at: clock++,
+  day: "2026-12-01",
+});
+const answer = (idea: string, q: string, correct = true) => ({
+  quiz: `${idea}-quiz`,
+  q,
+  book: "genesis",
+  idea,
+  choice: correct ? 0 : 1,
+  correct,
+  at: clock++,
+  day: "2026-12-01",
+});
+const state = (over: Partial<ProgressState>): ProgressState => ({
+  ...EMPTY_PROGRESS,
+  ...over,
+});
+/** Read the idea and answer both of its questions right. */
+const finish = (idea: string) => ({
+  reads: [read(idea)],
+  answers: [answer(idea, "q1"), answer(idea, "q2")],
+});
+
+describe("path progress", () => {
+  it("starts at session 1 with nothing done", () => {
+    const p = pathProgress(EMPTY_PROGRESS, PATH);
+    expect(p.current?.n).toBe(1);
+    expect(p.current?.questionsLeft).toBe(4);
+    expect(p.percent).toBe(0);
+    expect(p.started).toBe(false);
+    expect(p.finished).toBe(false);
+  });
+
+  it("credits what was done while exploring (auto-credit)", () => {
+    // An explorer read session 2's ideas and collected its card, in any order.
+    const s = state({
+      reads: [read("d"), read("c")],
+      answers: [answer("c", "q2"), answer("c", "q1")],
+    });
+    const p = pathProgress(s, PATH);
+    expect(p.sessions[1].complete).toBe(true);
+    // Session 1 is still the current one: it isn't done yet.
+    expect(p.current?.id).toBe("one");
+    expect(p.completed).toBe(1);
+    expect(p.started).toBe(true);
+    // 3 of 7 steps: c read, d read, c's card.
+    expect(p.percent).toBe(42);
+  });
+
+  it("describes a session that is partly done", () => {
+    const a = finish("a");
+    const s = state({
+      reads: [...a.reads, read("b")],
+      answers: [...a.answers, answer("b", "q1"), answer("b", "q2", false)],
+    });
+    const one = pathProgress(s, PATH).sessions[0];
+    expect(one.complete).toBe(false);
+    expect(one.started).toBe(true);
+    expect(one.read).toEqual(["a", "b"]);
+    expect(one.collected).toEqual(["a"]);
+    expect(one.toRead).toEqual([]);
+    expect(one.questionsLeft).toBe(1);
+  });
+
+  it("needs the reading as well as the card", () => {
+    const s = state({ answers: [answer("a", "q1"), answer("a", "q2")] });
+    const one = pathProgress(s, PATH).sessions[0];
+    expect(one.collected).toEqual(["a"]);
+    expect(one.toRead).toEqual(["a", "b"]);
+    expect(one.complete).toBe(false);
+  });
+
+  it("never takes a session away once its cards are collected", () => {
+    const a = finish("a");
+    const b = finish("b");
+    const s = state({
+      reads: [...a.reads, ...b.reads],
+      // a later miss on a's question doesn't uncollect a's card
+      answers: [...a.answers, ...b.answers, answer("a", "q1", false)],
+    });
+    expect(pathProgress(s, PATH).sessions[0].complete).toBe(true);
+  });
+
+  it("finishes the path", () => {
+    const parts = ["a", "b", "c"].map(finish);
+    const s = state({
+      reads: [...parts.flatMap((p) => p.reads), read("d")],
+      answers: parts.flatMap((p) => p.answers),
+    });
+    const p = pathProgress(s, PATH);
+    expect(p.finished).toBe(true);
+    expect(p.current).toBeNull();
+    expect(p.percent).toBe(100);
+    expect(p.completed).toBe(2);
+  });
+
+  it("finds the session an idea belongs to", () => {
+    expect(sessionForIdea(PATH, "c")?.n).toBe(2);
+    expect(sessionForIdea(PATH, "zzz")).toBeNull();
+  });
+});
+
+describe("session visibility", () => {
+  const sessions = [{ id: "x" }, { id: "y", status: "draft" as const }];
+  const production = (i: { status: string }) => i.status === "approved";
+  const development = () => true;
+
+  it("a draft path makes every session a draft", () => {
+    expect(sessionStatus("draft", { status: "approved" })).toBe("draft");
+    expect(visibleSessions({ status: "draft", sessions }, production)).toEqual(
+      [],
+    );
+  });
+
+  it("hides draft sessions of an approved path in production only", () => {
+    expect(sessionStatus("approved", {})).toBe("approved");
+    expect(
+      visibleSessions({ status: "approved", sessions }, production).map(
+        (s) => s.id,
+      ),
+    ).toEqual(["x"]);
+    expect(
+      visibleSessions({ status: "approved", sessions }, development),
+    ).toHaveLength(2);
+  });
+});

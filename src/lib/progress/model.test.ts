@@ -15,6 +15,7 @@ import {
   getProgress,
   recordIdeaRead,
   recordQuizAnswer,
+  saveReflection,
 } from "./store";
 
 const READ = { idea: "loyal", book: "ruth", at: 1000, day: "2026-12-01" };
@@ -28,11 +29,18 @@ const ANSWER = {
   at: 2000,
   day: "2026-12-01",
 };
+const NOTE = {
+  session: "in-the-beginning",
+  text: "Made to reflect someone.",
+  at: 2500,
+  day: "2026-12-01",
+};
 const GOOD: ProgressState = {
   v: 1,
   reads: [READ],
   answers: [ANSWER],
   milestones: [],
+  reflections: [NOTE],
   lastViewed: {
     kind: "idea",
     id: "ruth/loyal",
@@ -92,6 +100,41 @@ describe("merge", () => {
     expect(ab.lastViewed?.href).toBe("/read/ruth");
     expect(ab.seen).toEqual({ "station:ur": 100, "award:seven-days": 200 });
     expect(mergeProgress(GOOD, GOOD)).toEqual(GOOD);
+  });
+});
+
+describe("reflections", () => {
+  it("reads older values that have none", () => {
+    const old: Record<string, unknown> = { ...GOOD };
+    delete old.reflections;
+    expect(parseStored(JSON.stringify(old)).state.reflections).toEqual([]);
+    const file = JSON.stringify({ kind: "myrtle-progress", progress: old });
+    const r = parseImportFile(file);
+    expect(r.ok && r.state.reflections).toEqual([]);
+  });
+  it("drops a bad note and keeps the rest", () => {
+    const raw = JSON.stringify({
+      ...GOOD,
+      reflections: [NOTE, { ...NOTE, session: "x", text: "a".repeat(2001) }],
+    });
+    expect(parseStored(raw).state.reflections).toEqual([NOTE]);
+  });
+  it("keeps the latest note per session, and merges by union", () => {
+    const later = { ...NOTE, text: "Second thoughts.", at: 9000 };
+    const other: ProgressState = {
+      ...EMPTY_PROGRESS,
+      reflections: [later, { ...NOTE, session: "flood-and-tower" }],
+    };
+    const ab = mergeProgress(GOOD, other);
+    expect(ab).toEqual(mergeProgress(other, GOOD));
+    expect(ab.reflections).toHaveLength(2);
+    expect(
+      ab.reflections.find((r) => r.session === "in-the-beginning")?.text,
+    ).toBe("Second thoughts.");
+  });
+  it("travels in export and import", () => {
+    const r = parseImportFile(toExportFile(GOOD, 0));
+    expect(r.ok && r.state.reflections).toEqual([NOTE]);
   });
 });
 
@@ -159,6 +202,16 @@ describe("store", () => {
     expect(recordIdeaRead("loyal", "ruth", at + 86_400_000)).toBe(false);
     expect(getProgress().reads).toHaveLength(2);
     expect(JSON.parse(data.get(PROGRESS_KEY)!).reads).toHaveLength(2);
+  });
+  it("saves a session note, the latest replacing the last", () => {
+    const at = new Date(2026, 11, 1, 9).getTime();
+    saveReflection("in-the-beginning", "First", at);
+    saveReflection("in-the-beginning", "Second", at + 1000);
+    saveReflection("flood-and-tower", "x".repeat(3000), at + 2000);
+    const notes = getProgress().reflections;
+    expect(notes).toHaveLength(2);
+    expect(notes[0].text).toBe("Second");
+    expect(notes[1].text).toHaveLength(2000);
   });
   it("keeps a copy of unreadable data before overwriting it", () => {
     data.set(PROGRESS_KEY, "{broken");

@@ -1,0 +1,174 @@
+/**
+ * Progress along a Path, derived from the progress records (no stored
+ * "current session"), so whatever a reader did while exploring counts on the
+ * Path straight away and nothing is redone.
+ *
+ * The rules (recorded in docs/DECISIONS.md):
+ *  - A session is complete when every idea in it has a read record and every
+ *    idea's card is collected (collectedCards: every question of the idea's
+ *    quiz has a right latest answer, never taken away once held). An idea
+ *    without a card only needs reading.
+ *  - The current session is the first one not complete. When every session
+ *    is complete the path is finished and there is no current session.
+ *  - The percentage counts steps: one per idea read and one per card
+ *    collected, across the path's (visible) sessions.
+ *  - Sessions follow the draft rule: a session takes its path's status
+ *    unless it sets its own, and a session in a draft path is always a draft.
+ *
+ * All functions are pure.
+ */
+import type { Status } from "@/lib/content/schema";
+import { collectedCards } from "./milestones";
+import type { ProgressState } from "./model";
+import { latestAnswers, questionKey, type Catalog } from "./rules";
+
+/** What the path rules need about one session: ids, plus what the UI shows. */
+export type PathSessionInfo = {
+  id: string;
+  title: string;
+  era: string;
+  minutes: number;
+  /** Key-idea ids, in reading order. */
+  ideas: string[];
+  /** Collectible cards in the session: an idea, its quiz and that quiz's question ids. */
+  cards: Array<{ idea: string; quiz: string; questions: string[] }>;
+};
+
+export type PathInfo = {
+  id: string;
+  title: string;
+  summary: string;
+  sessions: PathSessionInfo[];
+};
+
+/** A session's effective status: a draft path makes every session a draft. */
+export function sessionStatus(
+  pathStatus: Status,
+  session: { status?: Status },
+): Status {
+  if (pathStatus === "draft") return "draft";
+  return session.status ?? pathStatus;
+}
+
+/**
+ * The sessions that may be shown, in order. `visible` is the draft rule
+ * (`isVisible` from the content loader), passed in so this stays pure.
+ */
+export function visibleSessions<S extends { status?: Status }>(
+  path: { status: Status; sessions: S[] },
+  visible: (item: { status: Status }) => boolean,
+): S[] {
+  return path.sessions.filter((s) =>
+    visible({ status: sessionStatus(path.status, s) }),
+  );
+}
+
+export type SessionProgress = {
+  id: string;
+  /** 1-based position on the path. */
+  n: number;
+  title: string;
+  /** Ideas with a read record. */
+  read: string[];
+  /** Ideas whose card is collected. */
+  collected: string[];
+  /** Questions still to answer right before this session's cards are all collected. */
+  questionsLeft: number;
+  /** Ideas not read yet. */
+  toRead: string[];
+  complete: boolean;
+  /** Something was done here (a read or a collected card). */
+  started: boolean;
+};
+
+export type PathProgress = {
+  sessions: SessionProgress[];
+  /** The first session not complete, or null when the path is finished. */
+  current: SessionProgress | null;
+  completed: number;
+  total: number;
+  /** Steps done (ideas read + cards collected) as a share of all steps, 0–100, rounded down. */
+  percent: number;
+  finished: boolean;
+  /** Anything on the path done at all. */
+  started: boolean;
+};
+
+const asCatalog = (path: PathInfo): Catalog => ({
+  books: [
+    {
+      id: path.id,
+      title: path.title,
+      ideas: [],
+      questions: [],
+      cards: path.sessions.flatMap((s) => s.cards),
+    },
+  ],
+});
+
+/** Every session's progress and the path's, from the reader's records. */
+export function pathProgress(
+  state: ProgressState,
+  path: PathInfo,
+): PathProgress {
+  const read = new Set(state.reads.map((r) => r.idea));
+  const collected = new Set(
+    collectedCards(state, asCatalog(path)).map((c) => c.idea),
+  );
+  const latest = latestAnswers(state.answers);
+  let steps = 0;
+  let done = 0;
+  const sessions = path.sessions.map((s, i): SessionProgress => {
+    const cardIdeas = new Set(s.cards.map((c) => c.idea));
+    const readHere = s.ideas.filter((id) => read.has(id));
+    const collectedHere = s.ideas.filter(
+      (id) => cardIdeas.has(id) && collected.has(id),
+    );
+    const questionsLeft = s.cards
+      .filter((c) => !collected.has(c.idea))
+      .reduce(
+        (n, c) =>
+          n +
+          c.questions.filter(
+            (q) => !latest.get(questionKey(c.quiz, q))?.correct,
+          ).length,
+        0,
+      );
+    steps += s.ideas.length + cardIdeas.size;
+    done += readHere.length + collectedHere.length;
+    const complete =
+      readHere.length === s.ideas.length &&
+      [...cardIdeas].every((id) => collected.has(id));
+    return {
+      id: s.id,
+      n: i + 1,
+      title: s.title,
+      read: readHere,
+      collected: collectedHere,
+      questionsLeft,
+      toRead: s.ideas.filter((id) => !read.has(id)),
+      complete,
+      started: readHere.length > 0 || collectedHere.length > 0,
+    };
+  });
+  const current = sessions.find((s) => !s.complete) ?? null;
+  const completed = sessions.filter((s) => s.complete).length;
+  return {
+    sessions,
+    current,
+    completed,
+    total: sessions.length,
+    percent: steps ? Math.floor((done / steps) * 100) : 0,
+    finished: sessions.length > 0 && current === null,
+    started: sessions.some((s) => s.started),
+  };
+}
+
+/** The session an idea belongs to (the first, if it is in more than one). */
+export function sessionForIdea(
+  path: Pick<PathInfo, "sessions">,
+  idea: string,
+): { n: number; session: PathSessionInfo } | null {
+  const i = path.sessions.findIndex((s) => s.ideas.includes(idea));
+  return i === -1 ? null : { n: i + 1, session: path.sessions[i] };
+}
