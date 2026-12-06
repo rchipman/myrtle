@@ -35,16 +35,20 @@ export function IdeaReading({
   book,
   idea,
   afterTitle,
+  withQuiz = true,
 }: {
   book: Book;
   idea: KeyIdea;
   /** Under the title, e.g. the Path bridge on the idea page. */
   afterTitle?: ReactNode;
+  /** Show the quiz after the cards. Focus reading asks it one question at a
+   * time as its own step instead (FocusIdeaFlow). */
+  withQuiz?: boolean;
 }) {
   const arc = book.arcs.find((a) => a.id === idea.arc);
   const entities = taggedEntities(idea.tags);
   const sources = sourcesById(claimSourceIds(idea.claims));
-  const quiz = ideaQuiz(book.id, idea.id);
+  const quiz = withQuiz ? ideaQuiz(book.id, idea.id) : undefined;
 
   // Then & Now chips: each entry at its first mention in the body, then "Go deeper".
   // The drop-cap initial is not part of the chippable text. Quotes are never chipped.

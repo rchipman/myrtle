@@ -5,6 +5,7 @@ import { IdeaReading } from "@/components/myrtle/idea-reading";
 import { ViewRecorder } from "@/components/progress/reading";
 import { EscapeTo } from "@/components/shell/escape-to";
 import { FocusBar } from "@/components/shell/focus-bar";
+import { ideaCheckItems } from "@/lib/check-items";
 import { neighbours } from "@/lib/content/read";
 import {
   visibleBook,
@@ -48,8 +49,9 @@ export const instant = false;
 /**
  * One idea read in focus mode: the book open at this idea, full screen. The
  * top bar leaves focus mode for the book overview at this idea (X or Escape).
- * The cards show one at a time; the bottom bar turns them, then goes on to
- * the next idea, still in focus (FocusIdeaFlow).
+ * The cards show one at a time, then the questions, one at a time; the
+ * bottom bar carries the reader through them and on to the next idea, still
+ * in focus (FocusIdeaFlow).
  */
 export default async function Page({
   params,
@@ -83,13 +85,14 @@ export default async function Page({
       </FocusBar>
 
       <FocusIdeaFlow
+        check={ideaCheckItems(book.id, idea)}
         bookTitle={book.title}
         contents={open}
         prev={prev && { href: `${open}/${prev.id}`, title: prev.title }}
         next={next && { href: `${open}/${next.id}`, title: next.title }}
         finish={{ href: `/read/${book.id}`, title: `Finish ${book.title}` }}
       >
-        <IdeaReading book={book} idea={idea} />
+        <IdeaReading book={book} idea={idea} withQuiz={false} />
       </FocusIdeaFlow>
     </div>
   );

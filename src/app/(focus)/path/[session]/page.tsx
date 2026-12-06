@@ -23,9 +23,9 @@ import {
   type SessionStep,
 } from "@/components/path/session-steps";
 import { SceneVignette } from "@/components/myrtle/scene";
-import { expandRef, formatRef, isValidRef } from "@/lib/bible/reference";
-import { passageText } from "@/lib/bible/text";
+import { formatRef, isValidRef } from "@/lib/bible/reference";
 import { ideaCardArt } from "@/lib/card-art";
+import { cardVerse, questionVerses } from "@/lib/check-items";
 import { displayFace } from "@/lib/card-faces";
 import { isVisible } from "@/lib/content/load";
 import { visiblePath } from "@/lib/content/paths";
@@ -160,21 +160,8 @@ export default async function Page({ params }: PageProps<"/path/[session]">) {
   // After a miss, the verse to remember: the question's own passage when it
   // is short (up to 3 verses), else the idea card's verse.
   const allFaces = cardFaces();
-  const verseOf = (idea: string) =>
-    allFaces.find((f) => f.idea === idea)?.verse;
-  const versesFor = (q: NonNullable<ReturnType<typeof ideaQuiz>>) =>
-    Object.fromEntries(
-      q.questions.flatMap((x) =>
-        isValidRef(x.ref) && expandRef(x.ref).length <= 3
-          ? [
-              [
-                x.id,
-                { text: passageText("BSB", x.ref), refLabel: formatRef(x.ref) },
-              ],
-            ]
-          : [],
-      ),
-    );
+  const verseOf = (idea: string) => cardVerse(idea, allFaces);
+  const versesFor = questionVerses;
 
   // The quizzes for the session's ideas (the cards), in reading order.
   const quizzes = ideas.flatMap((k) => {
