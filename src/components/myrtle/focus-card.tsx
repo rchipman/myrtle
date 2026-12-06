@@ -107,11 +107,23 @@ export function FocusCard({
   }, []);
 
   const { count, at, select, shortFrom, part } = progress;
-  // One segment: filled to `fill` (0 to 1), growing from the left.
-  const bar = (fill: number) => (
-    <span className="block h-1 w-full overflow-hidden rounded-full bg-rule group-hover:bg-rule-strong">
+  // One segment: filled to `fill` (0 to 1), growing from the left. Steps done
+  // are a softer ink; the one being read is full ink, a little thicker, on a
+  // darker track, so it stands out from both sides.
+  const bar = (fill: number, active = false) => (
+    <span
+      className={cn(
+        "block w-full overflow-hidden rounded-full transition-[height,background-color] duration-300 motion-reduce:transition-none",
+        active
+          ? "h-1.5 bg-rule-strong"
+          : "h-1 bg-rule group-hover:bg-rule-strong",
+      )}
+    >
       <span
-        className="block h-full origin-left rounded-full bg-ink transition-transform duration-500 ease-out motion-reduce:transition-none"
+        className={cn(
+          "block h-full origin-left rounded-full transition-[transform,background-color] duration-500 ease-out motion-reduce:transition-none",
+          active ? "bg-ink" : "bg-ink-muted/70",
+        )}
         style={{ transform: `scaleX(${arrived ? fill : 0})` }}
       />
     </span>
@@ -119,10 +131,10 @@ export function FocusCard({
   // The step being read through with parts inside it stays one segment,
   // filled part of the way, with a dot under it for each part.
   const segment = (i: number) => {
-    if (!part || i !== at) return bar(i <= at ? 1 : 0);
+    if (!part || i !== at) return bar(i <= at ? 1 : 0, i === at);
     return (
       <span className="relative block w-full">
-        {bar((part.at + 1) / part.count)}
+        {bar((part.at + 1) / part.count, true)}
         <span aria-hidden className="absolute inset-x-0 top-full mt-1 flex">
           {Array.from({ length: part.count }, (_, j) => (
             <span key={j} className="flex flex-1 justify-center">
