@@ -2,25 +2,33 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ArrowLeft, ArrowRight } from "lucide-react";
+import { DidYouKnowCard } from "@/components/home/did-you-know-card";
 import { ClaimLine } from "@/components/myrtle/claim-line";
 import { Disclosure } from "@/components/myrtle/disclosure";
 import { DraftTag } from "@/components/myrtle/draft-tag";
-import { DropCapParagraph } from "@/components/myrtle/drop-cap";
+import { DropCapParagraph, splitDropCap } from "@/components/myrtle/drop-cap";
 import { EntityChip } from "@/components/myrtle/entity-chip";
 import { PassageReader } from "@/components/myrtle/passage-reader";
 import { QuoteBlock } from "@/components/myrtle/quote-block";
 import { ReadingSurface } from "@/components/myrtle/reading-surface";
 import { SourcesList } from "@/components/myrtle/sources-list";
+import { ChippedText } from "@/components/myrtle/then-now-chip";
 import { Breadcrumb } from "@/components/shell/breadcrumb";
 import { formatRef, isValidRef } from "@/lib/bible/reference";
 import { claimSourceIds, neighbours } from "@/lib/content/read";
 import {
+  factView,
   sourcesById,
   taggedEntities,
+  thenNowViews,
   visibleBook,
   visibleBooks,
+  visibleFacts,
   visibleIdeas,
+  visibleReference,
 } from "@/lib/content/site-content";
+import { factsForIdea } from "@/lib/did-you-know";
+import { chipParagraphs } from "@/lib/then-now";
 
 /** With Cache Components a dynamic route needs at least one param; a placeholder 404s. */
 export function generateStaticParams() {
@@ -71,6 +79,21 @@ export default async function Page({
   const sources = sourcesById(claimSourceIds(idea.claims));
   const base = `/read/${book.id}`;
 
+  // Then & Now chips: each entry at its first mention in the body, then "Go deeper".
+  // The drop-cap initial is not part of the chippable text. Quotes are never chipped.
+  const views = thenNowViews();
+  const prose = [
+    splitDropCap(idea.body[0]).rest,
+    ...idea.body.slice(1),
+    ...idea.deeper,
+  ];
+  const chipped = chipParagraphs(prose, visibleReference());
+  const chips = (i: number) => (
+    <ChippedText segments={chipped[i]} views={views} idPrefix={idea.id} />
+  );
+  const deeperAt = idea.body.length;
+  const facts = factsForIdea(visibleFacts(), idea).map(factView);
+
   return (
     <div className="pb-16">
       <Breadcrumb
@@ -99,9 +122,11 @@ export default async function Page({
           <div className="prose-myrtle mt-6">
             {idea.body.map((text, i) =>
               i === 0 ? (
-                <DropCapParagraph key={i}>{text}</DropCapParagraph>
+                <DropCapParagraph key={i} rest={chips(0)}>
+                  {text}
+                </DropCapParagraph>
               ) : (
-                <p key={i}>{text}</p>
+                <p key={i}>{chips(i)}</p>
               ),
             )}
           </div>
@@ -137,8 +162,8 @@ export default async function Page({
             <Disclosure title="Go deeper">
               <ReadingSurface>
                 <div className="prose-myrtle">
-                  {idea.deeper.map((text, i) => (
-                    <p key={i}>{text}</p>
+                  {idea.deeper.map((_, i) => (
+                    <p key={i}>{chips(deeperAt + i)}</p>
                   ))}
                 </div>
               </ReadingSurface>
@@ -185,6 +210,12 @@ export default async function Page({
             Keep it after the idea content and before the previous/next links. */}
         <div data-slot="idea-quiz" className="mt-10" />
       </article>
+
+      {facts.length > 0 && (
+        <div className="mt-12 max-w-3xl">
+          <DidYouKnowCard facts={facts} />
+        </div>
+      )}
 
       <nav
         aria-label="Ideas in this book"
