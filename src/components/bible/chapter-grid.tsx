@@ -32,22 +32,35 @@ export function ChapterGrid({
 
   return (
     <div className={className}>
-      {summary && started && (
-        <p className="mb-(--space-3) flex flex-wrap items-center gap-x-4 gap-y-1 font-ui text-sm text-ink tabular-nums">
-          <span>
-            {read.size === book.chapters
-              ? `Every chapter read: ${read.size} of ${book.chapters}`
-              : `${read.size} of ${book.chapters} chapters read`}
-          </span>
-          {last > 0 && (
-            <Link
-              href={bibleHref(book.osis, last)}
-              className="text-ink-muted underline decoration-rule-strong underline-offset-4 hover:text-ink hover:decoration-ink"
-            >
-              Pick up at chapter {last}
-            </Link>
-          )}
-        </p>
+      {summary && (
+        <div className="mb-(--space-4) font-ui">
+          <p className="flex items-baseline justify-between gap-3 text-sm tabular-nums">
+            <span className="text-ink">
+              {read.size === 0
+                ? `${book.chapters} ${book.chapters === 1 ? "chapter" : "chapters"} to read`
+                : read.size === book.chapters
+                  ? `Every chapter read: ${read.size} of ${book.chapters}`
+                  : `${read.size} of ${book.chapters} chapters read`}
+            </span>
+            {last > 0 && (
+              <Link
+                href={bibleHref(book.osis, last)}
+                className="text-xs text-ink-muted underline decoration-rule-strong underline-offset-4 hover:text-ink hover:decoration-ink"
+              >
+                Pick up at chapter {last}
+              </Link>
+            )}
+          </p>
+          <div
+            aria-hidden
+            className="mt-1.5 h-1 overflow-hidden rounded-full bg-ink/10"
+          >
+            <div
+              className="h-full rounded-full bg-ink transition-[width] duration-500"
+              style={{ width: `${(read.size / book.chapters) * 100}%` }}
+            />
+          </div>
+        </div>
       )}
       <ol aria-label={`${book.name} chapters`} className="flex flex-wrap gap-1">
         {Array.from({ length: book.chapters }, (_, i) => {

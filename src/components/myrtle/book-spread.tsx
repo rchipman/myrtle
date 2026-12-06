@@ -282,7 +282,7 @@ export function DiveInSpread({
           osis={book.osis}
           size="lg"
           summary
-          className="mt-(--space-4)"
+          className="mt-(--space-5)"
         />
         <div className="mt-auto flex flex-wrap items-center gap-(--space-2) pt-(--space-5)">
           <BookOpen aria-hidden className="size-4 text-ink-muted" />
