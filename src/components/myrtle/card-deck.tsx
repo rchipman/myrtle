@@ -39,6 +39,9 @@ export function CardDeck({
   const root = useRef<HTMLElement>(null);
   const track = useRef<HTMLDivElement>(null);
   const [index, setIndex] = useState(0);
+  // The card last turned to by a button or key, inside a Path session: it
+  // jumps there and fades up, as a session step does, instead of sliding.
+  const [entered, setEntered] = useState<number | null>(null);
   const [announce, setAnnounce] = useState("");
   const total = cards.length;
 
@@ -114,11 +117,13 @@ export function CardDeck({
     const reduce = window.matchMedia(
       "(prefers-reduced-motion: reduce)",
     ).matches;
+    const inSession = !!el.closest(".session-focus");
     el.scrollTo({
       left: card.offsetLeft,
-      behavior: reduce ? "auto" : "smooth",
+      behavior: reduce || inSession ? "auto" : "smooth",
     });
     setIndex(i);
+    if (inSession) setEntered(i);
     if (focus) card.focus({ preventScroll: true });
   }, []);
 
@@ -141,6 +146,8 @@ export function CardDeck({
     back: index > 0,
     label: "Next card",
     sub: `${index + 2} of ${total}`,
+    at: index,
+    count: total,
     go: (dir) => go(index + dir, false),
   });
 
@@ -162,6 +169,7 @@ export function CardDeck({
             role="group"
             aria-label={`Card ${i + 1} of ${total}`}
             tabIndex={-1}
+            data-entered={i === entered ? "" : undefined}
             className={cn(
               CARD,
               "idea-card flow-root outline-none focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus",
@@ -169,7 +177,7 @@ export function CardDeck({
           >
             <p
               aria-hidden
-              className="mb-3 font-ui text-xs font-medium text-ink-muted tabular-nums"
+              className="idea-card-count mb-3 font-ui text-xs font-medium text-ink-muted tabular-nums"
             >
               {i + 1} / {total}
             </p>

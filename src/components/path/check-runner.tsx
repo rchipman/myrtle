@@ -137,6 +137,8 @@ function Round({
         : "Next question"
       : "Skip for now",
     sub: atEnd ? undefined : `${pos + 1} of ${turns.length}`,
+    at: Math.min(pos, turns.length - 1),
+    count: turns.length,
     go,
   });
 

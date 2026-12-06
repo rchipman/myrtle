@@ -523,6 +523,9 @@
 .session-focus .idea-deck-track {
   padding-bottom: 0;
 }
+.session-focus .idea-card-count {
+  display: none; /* the session's bar shows the cards */
+}
 .session-focus .idea-card {
   border: 0;
   background: transparent;
@@ -538,7 +541,8 @@
   }
 }
 @media (prefers-reduced-motion: no-preference) {
-  .step-in:not([hidden]) {
+  .step-in:not([hidden]),
+  .session-focus .idea-card[data-entered] {
     animation: step-in 280ms ease-out;
   }
 }

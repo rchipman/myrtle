@@ -17,6 +17,10 @@ export type FocusProgress = {
   shortFrom?: number;
   /** Segments that can be pressed to jump there, with their names. */
   select?: { go: (i: number) => void; name: (i: number) => string };
+  /** The current segment's own parts (a session step's cards or questions):
+   * it splits into that many short bars with a dot under each, filling as
+   * the reader moves through them. */
+  part?: { at: number; count: number };
 };
 
 /**
@@ -102,17 +106,50 @@ export function FocusCard({
     return () => window.removeEventListener("keydown", onKey);
   }, []);
 
-  const { count, at, select, shortFrom } = progress;
-  const segment = (i: number) => (
+  const { count, at, select, shortFrom, part } = progress;
+  const bar = (filled: boolean) => (
     <span className="block h-1 w-full overflow-hidden rounded-full bg-rule group-hover:bg-rule-strong">
       <span
         className={cn(
           "block h-full origin-left rounded-full bg-ink transition-transform duration-500 ease-out motion-reduce:transition-none",
-          arrived && i <= at ? "scale-x-100" : "scale-x-0",
+          arrived && filled ? "scale-x-100" : "scale-x-0",
         )}
       />
     </span>
   );
+  const segment = (i: number) => {
+    if (!part || i !== at) return bar(i <= at);
+    const parts = Array.from({ length: part.count }, (_, j) => j);
+    return (
+      <span className="relative block w-full">
+        <span className="flex gap-0.5">
+          {parts.map((j) => (
+            <span key={j} className="flex-1">
+              {bar(j <= part.at)}
+            </span>
+          ))}
+        </span>
+        <span
+          aria-hidden
+          className="absolute inset-x-0 top-full mt-1 flex gap-0.5"
+        >
+          {parts.map((j) => (
+            <span key={j} className="flex flex-1 justify-center">
+              <span
+                className={cn(
+                  "size-1 rounded-full transition-colors duration-300",
+                  j === part.at ? "bg-ink" : "bg-rule-strong",
+                )}
+              />
+            </span>
+          ))}
+        </span>
+      </span>
+    );
+  };
+  // The segment being read through widens with its parts, so each is a usable size.
+  const grow = (i: number) =>
+    part && i === at ? { flexGrow: Math.max(2, part.count) } : undefined;
   const short = (i: number) => shortFrom !== undefined && i >= shortFrom;
 
   return (
@@ -168,7 +205,14 @@ export function FocusCard({
             <nav aria-label={progress.label}>
               <ol className="flex gap-1">
                 {Array.from({ length: count }, (_, i) => (
-                  <li key={i} className={cn("flex-1", short(i) && "max-w-10")}>
+                  <li
+                    key={i}
+                    className={cn(
+                      "flex-1 transition-[flex-grow] duration-300 motion-reduce:transition-none",
+                      short(i) && "max-w-10",
+                    )}
+                    style={grow(i)}
+                  >
                     <button
                       type="button"
                       onClick={() => select.go(i)}
@@ -192,7 +236,14 @@ export function FocusCard({
               className="flex h-6 items-center gap-1"
             >
               {Array.from({ length: count }, (_, i) => (
-                <span key={i} className={cn("flex-1", short(i) && "max-w-10")}>
+                <span
+                  key={i}
+                  className={cn(
+                    "flex-1 transition-[flex-grow] duration-300 motion-reduce:transition-none",
+                    short(i) && "max-w-10",
+                  )}
+                  style={grow(i)}
+                >
                   {segment(i)}
                 </span>
               ))}

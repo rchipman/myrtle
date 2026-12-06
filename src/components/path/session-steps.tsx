@@ -134,6 +134,10 @@ export function SessionSteps({
         count: total,
         at: index,
         label: "Steps in this session",
+        part:
+          flow?.count && flow.count > 1 && flow.at !== undefined
+            ? { at: flow.at, count: flow.count }
+            : undefined,
         select: {
           go,
           name: (i) => `Step ${i + 1} of ${total}: ${steps[i].label}`,

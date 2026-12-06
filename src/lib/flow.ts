@@ -17,6 +17,10 @@ export type FlowState = {
   label: string;
   /** A quieter second part, e.g. "3 of 6". */
   sub?: string;
+  /** Where it is, counted from 0, and how many parts it has: the session's
+   * progress bar splits the step's segment into these. */
+  at?: number;
+  count?: number;
   go: (dir: 1 | -1) => void;
 };
 
@@ -33,7 +37,7 @@ export function useFlowTarget(
   useEffect(() => {
     go.current = state.go;
   });
-  const { more, back, label, sub } = state;
+  const { more, back, label, sub, at, count } = state;
   useEffect(() => {
     const el = root.current;
     if (!el) return;
@@ -44,8 +48,10 @@ export function useFlowTarget(
     set("-back", back ? "1" : "");
     set("-label", label);
     set("-sub", sub ?? "");
+    set("-at", at === undefined ? "" : String(at));
+    set("-count", count === undefined ? "" : String(count));
     el.dispatchEvent(new CustomEvent(FLOW_CHANGE, { bubbles: true }));
-  }, [root, more, back, label, sub]);
+  }, [root, more, back, label, sub, at, count]);
   useEffect(() => {
     const el = root.current;
     if (!el) return;
@@ -67,6 +73,8 @@ export function readFlow(
     back: el.dataset.flowBack === "1",
     label: el.dataset.flowLabel ?? "",
     sub: el.dataset.flowSub || undefined,
+    at: el.dataset.flowAt ? Number(el.dataset.flowAt) : undefined,
+    count: el.dataset.flowCount ? Number(el.dataset.flowCount) : undefined,
   };
 }
 
