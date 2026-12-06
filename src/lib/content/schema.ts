@@ -588,6 +588,12 @@ export const Session = z.object({
    * Testament quotes as fulfilled.
    */
   link: z.enum(["promise", "picture", "prophecy"]).optional(),
+  /**
+   * Optional: an outside picture for the stop (a public-domain painting,
+   * cited where it shows). It heads the session in place of the era's scene
+   * and fills the stop's medallion when there is no spotlight portrait.
+   */
+  picture: z.lazy(() => BookArtImage).optional(),
   /** "Check": quiz ids. Spaced review from earlier sessions is added at runtime. */
   quizzes: z.array(Id).default([]),
   /** "Reflect": one optional question; the answer stays in the browser. */
@@ -860,7 +866,7 @@ export const BookArtImage = z.object({
   src: z
     .string()
     .regex(
-      /^\/art\/(?:books|chapters)\/[a-z0-9/_-]+\.(?:webp|png|jpe?g|avif)$/,
+      /^\/art\/(?:books|chapters|paths)\/[a-z0-9/_-]+\.(?:webp|png|jpe?g|avif)$/,
       'src is a path under public/, like "/art/books/ruth/hero.webp"',
     ),
   alt: z.string().trim().min(1, "alt text must not be empty"),

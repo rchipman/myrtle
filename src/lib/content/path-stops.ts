@@ -36,7 +36,13 @@ export type PathStop = {
   /** Promise, Picture or Prophecy, where the path labels its stops. */
   linkLabel?: string;
   minutes: number;
-  image: { src: string; alt: string; kind: "portrait" | "tile" | "scene" };
+  image: {
+    src: string;
+    alt: string;
+    kind: "portrait" | "tile" | "scene";
+    /** Where a round crop should centre (x, y as fractions). */
+    focus?: [number, number];
+  };
   cards: string[];
   ideas: string[];
   cloud: CloudItem[];
@@ -104,11 +110,13 @@ export function pathStops(pathId?: string): PathStop[] {
       .sort((a, b) => b.value - a.value || a.e.name.localeCompare(b.e.name))
       .slice(0, CLOUD_MAX);
 
-    // The medallion: the spotlight's portrait, else the first idea's card
-    // art, else the stop's leading figure, else the era's scene.
-    const spotPortrait = usable(
-      spot ? entities.get(spot)?.portrait : undefined,
-    );
+    // The medallion: the spotlight's portrait, else the stop's own picture,
+    // else the first idea's card art, else the stop's leading figure, else
+    // the era's scene. A painting beats a stand-in: the spotlight's
+    // unfinished placeholder only shows when the stop has no picture.
+    const spotted = usable(spot ? entities.get(spot)?.portrait : undefined);
+    const spotPortrait =
+      s.picture && spotted?.id.startsWith("placeholder-") ? undefined : spotted;
     const face = s.ideas.map((id) => faces.get(id)?.image).find(Boolean);
     const lead = ranked.map(({ e }) => usable(e.portrait)).find(Boolean);
     const scene = eraSceneId(s.era);
@@ -118,19 +126,26 @@ export function pathStops(pathId?: string): PathStop[] {
           alt: entities.get(spot!)!.name,
           kind: "portrait" as const,
         }
-      : face
-        ? { src: face.src, alt: face.alt, kind: face.kind }
-        : lead
-          ? {
-              src: portraitSrc(lead.id, "medallion"),
-              alt: "",
-              kind: "portrait" as const,
-            }
-          : {
-              src: scene ? sceneSrc(scene) : "",
-              alt: "",
-              kind: "scene" as const,
-            };
+      : s.picture
+        ? {
+            src: s.picture.src,
+            alt: s.picture.alt,
+            kind: "scene" as const,
+            ...(s.picture.focus && { focus: s.picture.focus }),
+          }
+        : face
+          ? { src: face.src, alt: face.alt, kind: face.kind }
+          : lead
+            ? {
+                src: portraitSrc(lead.id, "medallion"),
+                alt: "",
+                kind: "portrait" as const,
+              }
+            : {
+                src: scene ? sceneSrc(scene) : "",
+                alt: "",
+                kind: "scene" as const,
+              };
 
     // The cloud, less whoever the medallion already shows.
     const shown = image.src.match(

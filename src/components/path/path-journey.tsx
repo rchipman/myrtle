@@ -387,6 +387,11 @@ function StopToken({
           <img
             src={stop.image.src}
             alt=""
+            style={
+              stop.image.focus && {
+                objectPosition: `${stop.image.focus[0] * 100}% ${stop.image.focus[1] * 100}%`,
+              }
+            }
             className={cn(
               "size-full object-cover",
               !state.open && "opacity-55 grayscale",

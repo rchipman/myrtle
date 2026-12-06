@@ -1,8 +1,8 @@
 import { ImageIcon, MapPin } from "lucide-react";
-import Image from "next/image";
 import Link from "next/link";
 import type { ReactNode } from "react";
 import { ChartLocator } from "@/components/myrtle/chart-locator";
+import { OutsidePicture } from "@/components/myrtle/outside-picture";
 import { Portrait } from "@/components/myrtle/portrait";
 import { SceneVignette } from "@/components/myrtle/scene";
 import type {
@@ -11,7 +11,6 @@ import type {
   ChapterLinks,
   EchoView,
 } from "@/lib/content/chapter-links";
-import type { BookArtImage } from "@/lib/content/schema";
 
 const KIND: Record<CastMember["kind"], string> = {
   person: "Person",
@@ -192,43 +191,6 @@ function Cast({ members }: { members: CastMember[] }) {
   );
 }
 
-/** "Wikimedia Commons" for a Commons page, else the site's own host name. */
-const sourceName = (url: string) => {
-  const host = new URL(url).hostname.replace(/^www\./, "");
-  return host === "commons.wikimedia.org" ? "Wikimedia Commons" : host;
-};
-
-/** An outside picture of the chapter: rounded, as outside media are, and cited under it. */
-function ChapterMedia({ img }: { img: BookArtImage }) {
-  const [fx, fy] = img.focus ?? [0.5, 0.5];
-  return (
-    <figure className="mb-6">
-      <div className="relative aspect-[4/3] w-full overflow-hidden rounded-md">
-        <Image
-          src={img.src}
-          alt={img.alt}
-          fill
-          sizes="(min-width: 80rem) 24rem, (min-width: 64rem) 22rem, 100vw"
-          style={{ objectPosition: `${fx * 100}% ${fy * 100}%` }}
-          className="object-cover"
-        />
-      </div>
-      <figcaption className="pt-2 type-ui-caption text-ink-muted">
-        <span className="text-ink">{img.title}.</span> {img.credit}, via{" "}
-        <a
-          href={img.sourceUrl}
-          className="underline decoration-rule-strong underline-offset-2 hover:text-ink hover:decoration-ink"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          {sourceName(img.sourceUrl)}
-        </a>
-        .
-      </figcaption>
-    </figure>
-  );
-}
-
 /**
  * The reader's side panel: where this chapter is in the rest of Myrtle (its
  * book in Read, key ideas, Path sessions, Atlas journeys), then who and
@@ -245,7 +207,11 @@ export function ChapterPanel({ links }: { links: ChapterLinks }) {
           className="-mx-2 mb-6"
         />
       ) : links.media ? (
-        <ChapterMedia img={links.media} />
+        <OutsidePicture
+          img={links.media}
+          sizes="(min-width: 80rem) 24rem, (min-width: 64rem) 22rem, 100vw"
+          className="mb-6"
+        />
       ) : (
         <figure className="mb-6">
           <div className="art-placeholder scene-slot grid aspect-[1376/768] place-items-center">

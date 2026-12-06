@@ -24,6 +24,7 @@ import {
   type SessionStep,
 } from "@/components/path/session-steps";
 import { SceneVignette } from "@/components/myrtle/scene";
+import { OutsidePicture } from "@/components/myrtle/outside-picture";
 import { formatRef, isValidRef } from "@/lib/bible/reference";
 import { ideaCardArt } from "@/lib/card-art";
 import { cardVerse, questionVerses } from "@/lib/check-items";
@@ -197,15 +198,25 @@ export default async function Page({ params }: PageProps<"/path/[session]">) {
       title: eraLabel(session.era),
       content: (
         <>
-          {scene && (
-            <SceneVignette
-              id={scene}
-              variant="band"
-              caption={false}
+          {session.picture ? (
+            <OutsidePicture
+              img={session.picture}
+              aspect="aspect-[16/9]"
               preload
               sizes="(min-width: 42rem) 42rem, 100vw"
-              className="mb-(--space-5) overflow-hidden rounded-md"
+              className="mb-(--space-5)"
             />
+          ) : (
+            scene && (
+              <SceneVignette
+                id={scene}
+                variant="band"
+                caption={false}
+                preload
+                sizes="(min-width: 42rem) 42rem, 100vw"
+                className="mb-(--space-5) overflow-hidden rounded-md"
+              />
+            )
           )}
           <div className="prose-myrtle">
             <DropCapParagraph level="illuminated">

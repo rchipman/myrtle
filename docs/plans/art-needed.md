@@ -88,20 +88,9 @@ today.
 
 | Scene | Where | Notes for the prompt |
 | --- | --- | --- |
-| Shepherds and angels | Christmas stop 9; Luke 2 in the reader | **Commons**: e.g. Govert Flinck, *Angels announcing the birth of Christ to the shepherds* (1639, Louvre). Night hillside, Bethlehem below; the angels as light, not winged babies |
-| Simeon and Anna | Christmas stop 10 | **Commons**: e.g. Rembrandt, *Simeon in the Temple* (1669 or 1631). Old man holding the baby in the temple courts; Herod's temple |
-| The wise men | Christmas stop 11 | **Commons**: Giotto's *Adoration* is already used for Matt 2; another, e.g. James Tissot's *Journey of the Magi*. Travellers on camels under a star; number unspecified (tradition, not text) |
-| The flight to Egypt | Christmas stop 12; Matt 2 | **Commons**: e.g. Giotto, *Flight into Egypt* (Scrovegni). Night road south, donkey; Joseph leading |
-| Gabriel and Mary | Christmas stop 4; Luke 1 | **Commons**: Tanner's *Annunciation* is already used for Luke 1. Plain Nazareth house; Gabriel as a man in light; Mary young |
 | Zechariah in the temple | Christmas stop 3 | Incense altar, smoke, the angel at its right side (Luke 1:11) |
-| The Word became flesh | Christmas stop 13 | Abstract: light in darkness (John 1:5); no figure of God |
-| The Passover lamb | Jesus in the OT stop 3 | Blood on doorposts at dusk, family eating standing (Exod 12:11) |
-| In the wilderness | Jesus in the OT stop 4 | One scene for three signs: dawn, white flakes on the ground (manna); Moses striking the rock; the bronze serpent on a pole above the camp, people looking up. **Commons** for the serpent: e.g. the Nebo serpent-cross sculpture (photo, check licence) |
-| The Day of Atonement | Jesus in the OT stop 5 | High priest in linen (Lev 16:4), the goat sent into the wilderness |
-| Jonah | Jesus in the OT stop 14 | **Commons**: e.g. Pieter Lastman, *Jonah and the Whale* (1621). Storm and the great fish; not a whale cartoon |
-| The king on a donkey | Jesus in the OT stop 15 | Palm branches, cloaks on the road, the Mount of Olives |
-| The road to Emmaus | Jesus in the OT finale | **Commons**: e.g. Caravaggio, *Supper at Emmaus* (1601, National Gallery). Two travellers and a stranger at evening (Luke 24:13-32) |
-| Melchizedek meets Abram | Jesus in the OT stop 9 (with Psalm 110) | **Commons**: e.g. Rubens, *The Meeting of Abraham and Melchizedek*. Bread and wine (Gen 14:18); Salem |
+
+The Commons paintings are drafts, cited where they show; a Myrtle painting can still replace any of them. A stop's `picture` heads its session and fills its medallion unless the spotlight has a real portrait (a stand-in gives way to the painting).
 
 Stop numbers for Jesus in the Old Testament follow the 16-stop outline in
 docs/plans/paths.md (trimmed 2026-12-06).
@@ -120,3 +109,19 @@ docs/plans/paths.md (trimmed 2026-12-06).
 | Picture | File |
 | --- | --- |
 | Mary's medallion now shows on her person page (it was approved but not linked) | public/art/portraits/mary-*.webp |
+| Shepherds and angels (Christmas 9; Luke 2): Govert Flinck, 1639 | public/art/chapters/luke-2.webp |
+| Simeon and Anna (Christmas 10): Rembrandt, about 1627 | public/art/paths/simeon-and-anna.webp |
+| The wise men (Christmas 11): James Tissot, *The Journey of the Magi* | public/art/paths/wise-men-and-a-star.webp |
+| The flight to Egypt (Christmas 12): Giotto, Scrovegni | public/art/paths/egypt-then-nazareth.webp |
+| Gabriel and Mary (Christmas 4): Tanner's *Annunciation*, reused from Luke 1 | public/art/chapters/luke-1.webp |
+| Joseph's dream (Christmas 7): La Tour, reused from Matt 1 | public/art/chapters/matt-1.webp |
+| The Word became flesh (Christmas 13): Papyrus 66, reused from John 1 | public/art/chapters/john-1.webp |
+| God will provide the lamb (Jesus in the OT 2): Rembrandt, reused from Gen 22 | public/art/chapters/gen-22.webp |
+| The Passover lamb (Jesus in the OT 3; Exod 12): Tissot, *The Signs on the Door* | public/art/chapters/exod-12.webp |
+| In the wilderness (Jesus in the OT 4; Num 21): Tissot, *The Brazen Serpent* (Moses' portrait still leads the stop) | public/art/chapters/num-21.webp |
+| The Day of Atonement (Jesus in the OT 5; Lev 16): Holman Hunt, *The Scapegoat* | public/art/chapters/lev-16.webp |
+| Melchizedek meets Abram (Jesus in the OT 9; Gen 14): Rubens, NGA, CC0 | public/art/chapters/gen-14.webp |
+| The suffering servant (Jesus in the OT 11): the Isaiah Scroll, reused from Isa 53 | public/art/chapters/isa-53.webp |
+| Jonah (Jesus in the OT 14; Jonah 2): Pieter Lastman, 1621 | public/art/chapters/jonah-2.webp |
+| The king on a donkey (Jesus in the OT 15; Matt 21): Giotto, Scrovegni, border trimmed (Jesus' portrait still leads the stop) | public/art/chapters/matt-21.webp |
+| The road to Emmaus (Jesus in the OT 16; Luke 24): Caravaggio, 1601 | public/art/chapters/luke-24.webp |

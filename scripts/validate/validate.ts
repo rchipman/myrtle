@@ -495,6 +495,20 @@ export function validate(
     p.sessions.forEach((s, i) => {
       const at = `sessions.${i}`;
       const published = sessionStatus(p.status, s) === "approved";
+      if (s.picture) {
+        if (!fileExists(s.picture.src))
+          err(
+            p.file,
+            `${at}.picture.src`,
+            `image "${s.picture.src}" not found under public/`,
+          );
+        if (published && s.picture.status === "draft")
+          err(
+            p.file,
+            `${at}.picture`,
+            `published session "${s.id}" uses a draft picture`,
+          );
+      }
       const check = (
         where: string,
         what: string,
