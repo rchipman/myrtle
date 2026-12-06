@@ -4,6 +4,7 @@ import { DoorCards } from "@/components/home/door-cards";
 import { Hero } from "@/components/home/hero";
 import { PathCard } from "@/components/home/path-card";
 import { DropCapParagraph } from "@/components/myrtle/drop-cap";
+import { FirstVisit } from "@/components/path/first-visit";
 import { RuledHeading, SprigDivider } from "@/components/myrtle/ornament";
 import { factView, visibleFacts } from "@/lib/content/site-content";
 import { JOURNEY } from "@/lib/story";
@@ -14,6 +15,7 @@ export default function Home() {
   const facts = visibleFacts().map(factView);
   return (
     <div className="space-y-(--space-7) lg:space-y-(--space-8)">
+      <FirstVisit />
       <Hero />
 
       <div

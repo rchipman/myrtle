@@ -188,7 +188,7 @@ function GoFurther({
       {(idea.deeper.length > 0 || idea.claims.length > 0) && (
         <div className="mt-5 space-y-3">
           {idea.deeper.length > 0 && (
-            <Disclosure title="Go deeper">
+            <Disclosure title="Go deeper" depth="deeper">
               <div className="prose-myrtle">
                 {idea.deeper.map((_, i) => (
                   <p key={i}>{deeper(i)}</p>

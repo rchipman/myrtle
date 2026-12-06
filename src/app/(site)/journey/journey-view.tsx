@@ -9,6 +9,7 @@ import {
 import { Disclosure } from "@/components/myrtle/disclosure";
 import { DraftTag } from "@/components/myrtle/draft-tag";
 import { JourneyStation } from "@/components/myrtle/journey-station";
+import { PrefsRow } from "@/components/path/first-visit";
 import { RuledHeading } from "@/components/myrtle/ornament";
 import { QuoteBlock } from "@/components/myrtle/quote-block";
 import {
@@ -82,6 +83,7 @@ export function JourneyView({
           From Eden to the ends of the earth, one idea at a time. Your progress
           is kept in this browser.
         </p>
+        <PrefsRow />
       </header>
 
       {data.stations.length === 0 ? (

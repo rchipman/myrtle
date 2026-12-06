@@ -1,6 +1,10 @@
+import { ContinuePill } from "@/components/path/continue-pill";
+import { DepthDefaults } from "@/components/path/depth-defaults";
+import { PathProvider } from "@/components/path/path-context";
 import { Celebrations } from "@/components/progress/celebration";
 import { SiteFooter } from "@/components/shell/site-footer";
 import { SiteHeader } from "@/components/shell/site-header";
+import { pathIndex } from "@/lib/content/paths";
 import {
   cardTitles,
   journeyAwards,
@@ -12,7 +16,7 @@ import { cn } from "@/lib/cn";
 
 export default function SiteLayout({ children }: LayoutProps<"/">) {
   return (
-    <>
+    <PathProvider path={pathIndex()}>
       <SiteHeader />
       {/* overflow-x: clip lets the hero chart bleed past the gutter without a scrollbar. */}
       <div className="overflow-x-clip">
@@ -24,6 +28,8 @@ export default function SiteLayout({ children }: LayoutProps<"/">) {
         </main>
         <SiteFooter />
       </div>
+      <ContinuePill />
+      <DepthDefaults />
       <Celebrations
         data={{
           catalog: journeyCatalog(),
@@ -32,6 +38,6 @@ export default function SiteLayout({ children }: LayoutProps<"/">) {
           cardTitles: cardTitles(),
         }}
       />
-    </>
+    </PathProvider>
   );
 }

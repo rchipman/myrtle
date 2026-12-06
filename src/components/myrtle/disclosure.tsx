@@ -13,6 +13,7 @@ export function Disclosure({
   children,
   className,
   defaultOpen = false,
+  depth,
 }: {
   title: ReactNode;
   /** Small muted text after the title, e.g. "3 claims". */
@@ -20,10 +21,16 @@ export function Disclosure({
   children: ReactNode;
   className?: string;
   defaultOpen?: boolean;
+  /**
+   * Marks a depth layer ("deeper") that opens by default for readers new to
+   * the Bible (see components/path/depth-defaults.tsx).
+   */
+  depth?: "deeper";
 }) {
   return (
     <details
       open={defaultOpen}
+      data-depth={depth}
       className={cn(
         "group rounded-xl border border-rule bg-surface font-sans",
         className,

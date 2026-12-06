@@ -1,0 +1,113 @@
+"use client";
+/**
+ * One small pill at the bottom left of site pages, offering the way on:
+ *
+ *  1. "Return to Session N" after the reader followed a link out of a session
+ *     (back to the exact step; see lib/path-return.ts);
+ *  2. otherwise, for a reader on the guided path, "Continue: Session N · title";
+ *  3. otherwise, for an explorer, the page they opened last.
+ *
+ * Hidden on the Path's own pages (they carry their own way on), when there is
+ * nothing to continue, and for the rest of the tab once closed.
+ */
+import Link from "next/link";
+import { usePathname } from "next/navigation";
+import { useSyncExternalStore } from "react";
+import { ArrowLeft, ArrowRight, X } from "lucide-react";
+import { usePath, usePathProgress } from "./path-context";
+import { useProgress } from "@/lib/progress/hooks";
+import { usePrefs } from "@/lib/prefs";
+import { clearReturn, returnHref, useReturn } from "@/lib/path-return";
+
+const HIDDEN_KEY = "myrtle-pill-hidden";
+const HIDDEN_EVENT = "myrtle-pill-hidden-change";
+
+function subscribeHidden(onChange: () => void) {
+  window.addEventListener(HIDDEN_EVENT, onChange);
+  return () => window.removeEventListener(HIDDEN_EVENT, onChange);
+}
+function getHidden() {
+  try {
+    return sessionStorage.getItem(HIDDEN_KEY) === "1";
+  } catch {
+    return false;
+  }
+}
+function hideForThisTab() {
+  try {
+    sessionStorage.setItem(HIDDEN_KEY, "1");
+  } catch {
+    // can't remember it: it hides until the next page instead
+  }
+  window.dispatchEvent(new Event(HIDDEN_EVENT));
+}
+
+const PILL =
+  "fixed bottom-(--space-4) left-(--space-4) z-40 flex max-w-[calc(100vw-2*var(--space-4))] items-center rounded-pill border border-rule-strong bg-surface-raised shadow-lift print:hidden";
+const LINK =
+  "flex min-h-11 min-w-0 items-center gap-2 rounded-pill py-2 pr-2 pl-4 type-ui-label text-ink hover:bg-ink/5 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus";
+const CLOSE =
+  "mr-1 grid size-9 shrink-0 cursor-pointer place-items-center rounded-full text-ink-muted hover:bg-ink/5 hover:text-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus";
+
+export function ContinuePill() {
+  const pathname = usePathname();
+  const back = useReturn();
+  const prefs = usePrefs();
+  const progress = useProgress();
+  const path = usePath();
+  const along = usePathProgress();
+  const hidden = useSyncExternalStore(subscribeHidden, getHidden, () => false);
+
+  if (back && pathname !== `/path/${back.session}`)
+    return (
+      <nav aria-label="Back to your session" className={PILL}>
+        <Link href={returnHref(back)} className={LINK}>
+          <ArrowLeft aria-hidden className="size-4 shrink-0" />
+          <span className="truncate">Return to Session {back.n}</span>
+        </Link>
+        <button
+          type="button"
+          onClick={clearReturn}
+          className={CLOSE}
+          aria-label="Close"
+        >
+          <X aria-hidden className="size-4" />
+        </button>
+      </nav>
+    );
+
+  if (hidden || !prefs || !progress || pathname.startsWith("/path"))
+    return null;
+
+  let label: string | null = null;
+  let href: string | null = null;
+  if (prefs.mode === "path") {
+    const current = along?.current;
+    const session = current && path?.sessions[current.n - 1];
+    if (session) {
+      label = `Continue: Session ${current.n} · ${session.title}`;
+      href = `/path/${session.id}`;
+    }
+  } else if (progress.lastViewed && progress.lastViewed.href !== pathname) {
+    label = `Continue: ${progress.lastViewed.title}`;
+    href = progress.lastViewed.href;
+  }
+  if (!label || !href) return null;
+
+  return (
+    <nav aria-label="Continue" className={PILL}>
+      <Link href={href} className={LINK}>
+        <span className="truncate">{label}</span>
+        <ArrowRight aria-hidden className="size-4 shrink-0" />
+      </Link>
+      <button
+        type="button"
+        onClick={hideForThisTab}
+        className={CLOSE}
+        aria-label="Hide for now"
+      >
+        <X aria-hidden className="size-4" />
+      </button>
+    </nav>
+  );
+}
