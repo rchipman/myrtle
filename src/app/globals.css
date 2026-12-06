@@ -513,13 +513,21 @@
   }
 }
 
-/* In a Path session the session's own Back / Continue turn the cards, so the
- * deck keeps only its progress dots (swipe and arrow keys still work). */
+/* In a Path session the session card is the frame and its own Back / Continue
+ * turn the cards ("Next card · 2 of 6"), so the deck inside is flat: pages
+ * without a card of their own, and no second row of controls (swipe and the
+ * arrow keys still work). */
 .session-focus .idea-deck-controls {
-  justify-content: center;
-}
-.session-focus [data-deck-button] {
   display: none;
+}
+.session-focus .idea-deck-track {
+  padding-bottom: 0;
+}
+.session-focus .idea-card {
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+  padding: 0;
 }
 
 /* A Path session step coming in (session-steps.tsx). */
