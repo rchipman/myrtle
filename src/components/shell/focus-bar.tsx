@@ -12,15 +12,20 @@ export function FocusBar({
   leaveHref,
   leaveLabel,
   children,
+  wide = false,
 }: {
   leaveHref: string;
   /** Read out for the X, e.g. "Leave the session: back to The Whole Story". */
   leaveLabel: string;
   children?: ReactNode;
+  /** Match a wide page (an open book) instead of the reading column. */
+  wide?: boolean;
 }) {
   return (
     <div className="sticky top-0 z-30 -mx-6 border-b border-rule bg-page/95 px-4 py-1.5 backdrop-blur-sm md:-mx-12 md:px-12">
-      <div className="mx-auto flex max-w-2xl items-center gap-(--space-2) sm:gap-(--space-3)">
+      <div
+        className={`mx-auto flex ${wide ? "max-w-6xl" : "max-w-2xl"} items-center gap-(--space-2) sm:gap-(--space-3)`}
+      >
         <Link
           href={leaveHref}
           aria-label={leaveLabel}
