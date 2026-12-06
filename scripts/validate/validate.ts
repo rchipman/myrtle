@@ -25,8 +25,10 @@ import {
   CARD_QUOTE_MAX,
   DEEP_DIVE_LENSES,
   PLACEHOLDER_KINDS,
+  isWorkQuote,
   type Claim,
   type Quote,
+  type WorkQuote,
   type Status,
   type Tags,
 } from "../../src/lib/content/schema";
@@ -68,6 +70,11 @@ export function validate(
   content.entities.forEach((e) => unique(e.kind, e.id, e.file));
   content.books.forEach((b) => unique("book", b.id, b.file));
   content.ideas.forEach((k) => unique("idea", k.id, k.file));
+  // Beyond ideas share the idea namespace (a path names either by id), and
+  // an era can't share a book's id (their quizzes name it in the same place).
+  content.beyondIdeas.forEach((k) => unique("idea", k.id, k.file));
+  content.beyondQuizzes.forEach((q) => unique("quiz", q.id, q.file));
+  content.eras.forEach((e) => unique("book", e.id, e.file));
   content.facts.forEach((f) => unique("did-you-know", f.id, f.file));
   content.echoes.forEach((e) => unique("echo", e.id, e.file));
   content.quizzes.forEach((q) => unique("quiz", q.id, q.file));
@@ -452,6 +459,76 @@ export function validate(
     }
   }
 
+  // ---- Beyond: eras, their ideas and quizzes
+  const erasById = new Map(content.eras.map((e) => [e.id, e]));
+  content.eras.forEach((e) => {
+    if (!eraIds.has(e.story))
+      err(e.file, "story", `unknown story era "${e.story}"`);
+    prose(e.file, "summary", [e.summary]);
+  });
+  /** A quote from outside the Bible: a known, public-domain source. */
+  const workQuote = (file: string, path: string, q: WorkQuote) => {
+    const src = content.sources.find((x) => x.id === q.source);
+    if (!src) err(file, `${path}.source`, `unknown source "${q.source}"`);
+    else if (!/public domain/i.test(src.license ?? ""))
+      err(
+        file,
+        `${path}.source`,
+        `source "${q.source}" isn't marked public domain; quote only public-domain texts and translations`,
+      );
+    if (q.person && !people.has(q.person))
+      err(file, `${path}.person`, `unknown person "${q.person}"`);
+  };
+  for (const k of content.beyondIdeas) {
+    const e = erasById.get(k.era);
+    if (!e) err(k.file, "era", `unknown Beyond era "${k.era}"`);
+    else if (!k.file.includes(`/beyond/${e.id}/`))
+      err(k.file, "era", `idea is filed outside content/beyond/${e.id}/`);
+    k.quotes.forEach((q, i) =>
+      isWorkQuote(q)
+        ? workQuote(k.file, `quotes.${i}`, q)
+        : quote(k.file, `quotes.${i}`, q),
+    );
+    if (k.heads && k.heads.length !== k.body.length - 1)
+      err(k.file, "heads", "one heading per body paragraph after the first");
+    k.claims.forEach((c, i) => claim(k.file, `claims.${i}`, c));
+    tags(k.file, k.tags);
+    prose(k.file, "body", k.body);
+    if (k.deeper.length) prose(k.file, "deeper", k.deeper);
+    emphasis(k.file, "body", k.body);
+    emphasis(k.file, "deeper", k.deeper);
+    if (k.card) {
+      const q = k.quotes[k.card.quote];
+      if (!q)
+        err(
+          k.file,
+          "card.quote",
+          `no quote ${k.card.quote} (the idea has ${k.quotes.length})`,
+        );
+      else if (q.text.replace(/\s+/g, " ").trim().length > CARD_QUOTE_MAX)
+        err(
+          k.file,
+          "card.quote",
+          `quote ${k.card.quote} is too long for a card (${CARD_QUOTE_MAX})`,
+        );
+      prose(k.file, "card.summary", [k.card.summary]);
+    } else if (k.status !== "draft")
+      warn(k.file, "card", "an approved idea should have a collectible card");
+  }
+  const beyondIdeasById = new Map(content.beyondIdeas.map((k) => [k.id, k]));
+  for (const q of content.beyondQuizzes) {
+    if (!erasById.has(q.era))
+      err(q.file, "era", `unknown Beyond era "${q.era}"`);
+    const k = beyondIdeasById.get(q.idea);
+    if (!k) err(q.file, "idea", `unknown Beyond idea "${q.idea}"`);
+    else if (k.era !== q.era)
+      err(q.file, "era", `idea "${q.idea}" is in era "${k.era}"`);
+    q.questions.forEach((x, i) => {
+      if (x.ref) ref(q.file, `questions.${i}.ref`, x.ref);
+      prose(q.file, `questions.${i}.explanation`, [x.explanation]);
+    });
+  }
+
   // ---- did you know?
   const referenceIds = new Set(content.reference.map((t) => t.id));
   for (const f of content.facts) {
@@ -584,9 +661,15 @@ export function validate(
   // A session's effective status follows sessionStatus (a draft path makes
   // every session a draft). A published session may only point at published
   // content, or a reader would meet a hole in production.
-  const quizzesById = new Map(content.quizzes.map((q) => [q.id, q]));
+  const quizzesById = new Map<string, { status: Status }>([
+    ...content.quizzes.map((q) => [q.id, q] as const),
+    ...content.beyondQuizzes.map((q) => [q.id, q] as const),
+  ]);
   const factsById = new Map(content.facts.map((f) => [f.id, f]));
-  const ideasById = new Map(content.ideas.map((k) => [k.id, k]));
+  const ideasById = new Map<string, { status: Status }>([
+    ...content.ideas.map((k) => [k.id, k] as const),
+    ...content.beyondIdeas.map((k) => [k.id, k] as const),
+  ]);
   const entitiesById = new Map(
     content.entities.map((e) => [`${e.kind}:${e.id}`, e]),
   );

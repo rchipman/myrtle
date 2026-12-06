@@ -39,10 +39,10 @@ import {
   cardFaces,
   factView,
   getContent,
-  ideaQuiz,
   journeyAwards,
   journeyCatalog,
   journeyStations,
+  quizForIdea,
   quizView,
   sourcesById,
   taggedEntities,
@@ -83,6 +83,10 @@ export async function generateMetadata({
 /** As for idea pages: the page is all URL-dependent, so `notFound()` gives a real 404. */
 export const instant = false;
 
+/** An idea's own page: a book's ideas have one; Beyond's don't yet. */
+const ideaHref = (k: { home: "book" | "beyond"; book: string; id: string }) =>
+  k.home === "book" ? `/read/${k.book}/${k.id}` : undefined;
+
 const eraLabel = (id: string) => ERAS.find((e) => e.id === id)?.label ?? id;
 const refLabel = (r: string) => (isValidRef(r) ? formatRef(r) : r);
 
@@ -95,6 +99,13 @@ export default async function Page({ params }: PageProps<"/path/[session]">) {
 
   // ---- what each step shows
   const ideas = session.ideaViews;
+  // Quotes from outside the Bible credit the edition they come from.
+  const credits = Object.fromEntries(
+    content.sources.map((s) => [
+      s.id,
+      [s.title, s.year].filter(Boolean).join(", "),
+    ]),
+  );
   const place = session.seeIt?.place
     ? content.entities.find(
         (e) =>
@@ -155,7 +166,7 @@ export default async function Page({ params }: PageProps<"/path/[session]">) {
   const pool: Record<string, ReviewPoolItem> = {};
   for (const earlier of path.sessions.slice(0, n - 1))
     for (const k of earlier.ideaViews) {
-      const q = ideaQuiz(k.book, k.id);
+      const q = quizForIdea(k);
       if (!q) continue;
       const view = quizView(q);
       const verses = versesFor(q);
@@ -163,7 +174,10 @@ export default async function Page({ params }: PageProps<"/path/[session]">) {
         pool[questionKey(q.id, question.id)] = {
           quiz: { id: view.id, book: view.book, idea: view.idea },
           question,
-          where: { title: k.title, href: `/read/${k.book}/${k.id}` },
+          from: k.title,
+          where: ideaHref(k)
+            ? { title: k.title, href: ideaHref(k)! }
+            : undefined,
           verse: verses[question.id] ?? verseOf(k.id),
         };
     }
@@ -180,7 +194,7 @@ export default async function Page({ params }: PageProps<"/path/[session]">) {
   // Each idea's checkpoint: its questions right after its cards. Every one
   // right earns the card and opens Go further.
   const checkpoint = (k: (typeof ideas)[number], i: number): SessionStep[] => {
-    const q = ideaQuiz(k.book, k.id);
+    const q = quizForIdea(k);
     if (!q || !session.quizzes.includes(q.id)) return [];
     const items = ideaCheckItems(k.book, k);
     if (items.length === 0) return [];
@@ -272,9 +286,9 @@ export default async function Page({ params }: PageProps<"/path/[session]">) {
         backdrop: ideaArt(k),
         crumb: `Idea ${i + 1} of ${ideas.length} · ${k.bookTitle}`,
         mark: <ReadMark idea={k.id} session={session.id} />,
-        foot: (
+        foot: ideaHref(k) && (
           <Link
-            href={`/read/${k.book}/${k.id}`}
+            href={ideaHref(k)!}
             className="text-ink-muted underline decoration-rule-strong underline-offset-4 hover:text-ink hover:decoration-ink"
           >
             <span className="sm:hidden">Full idea</span>
@@ -288,6 +302,7 @@ export default async function Page({ params }: PageProps<"/path/[session]">) {
             <ReadTracker idea={k.id} book={k.book} session={session.id}>
               <IdeaCards
                 idea={k}
+                credits={credits}
                 idPrefix={`${session.id}-${k.id}`}
                 chips={ideaProse(k, `${session.id}-${k.id}`)}
                 art={ideaCardArt(k.book, k.id, taggedEntities(k.tags))}

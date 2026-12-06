@@ -335,22 +335,28 @@ export const KeyIdea = z.object({
 });
 export type KeyIdea = z.infer<typeof KeyIdea>;
 
-export const QuizQuestion = z
-  .object({
-    id: Id,
-    prompt: z.string().min(5),
-    choices: z.array(z.string().min(1)).min(2).max(5),
-    answer: z.number().int().nonnegative(),
-    explanation: z.string().min(10),
-    ref: Ref,
-    /**
-     * A key idea's question: the page of the idea that explains the answer,
-     * counting its body then its deeper paragraphs from 1. A miss offers to
-     * go back to it.
-     */
-    page: z.number().int().min(1).max(10).optional(),
-  })
-  .refine((q) => q.answer < q.choices.length, "answer index is out of range");
+const QuestionFields = z.object({
+  id: Id,
+  prompt: z.string().min(5),
+  choices: z.array(z.string().min(1)).min(2).max(5),
+  answer: z.number().int().nonnegative(),
+  explanation: z.string().min(10),
+  ref: Ref,
+  /**
+   * A key idea's question: the page of the idea that explains the answer,
+   * counting its body then its deeper paragraphs from 1. A miss offers to
+   * go back to it.
+   */
+  page: z.number().int().min(1).max(10).optional(),
+});
+
+const answerInRange = (q: { answer: number; choices: string[] }) =>
+  q.answer < q.choices.length;
+
+export const QuizQuestion = QuestionFields.refine(
+  answerInRange,
+  "answer index is out of range",
+);
 
 export const Quiz = z.object({
   id: Id,
@@ -366,6 +372,97 @@ export const Quiz = z.object({
   status: Status,
 });
 export type Quiz = z.infer<typeof Quiz>;
+
+// ---------- Quotes from outside the Bible ----------
+
+/**
+ * Words quoted from outside the Bible, each kind with its own icon on the
+ * quote's rule (QUOTE_ICONS), so Scripture's open book is never borrowed:
+ * a named writer's work, a creed or council, a hymn or poem, or a record
+ * (an inscription, chronicle or scribe's note). Public-domain texts and
+ * translations only: `source` names an entry in content/sources whose
+ * license says so (the validator checks).
+ */
+export const WorkQuote = z.object({
+  kind: z.enum(["writing", "creed", "hymn", "record"]),
+  text: z.string().min(3),
+  /** Who said or wrote it, as shown: "Augustine", "Bede". */
+  who: z.string().min(2),
+  /** The work: "Confessions", "Festal Letter 39". */
+  work: z.string().min(2),
+  /** Where in the work: "1.1", "chapter 24". */
+  at: z.string().optional(),
+  /** The public-domain edition or translation quoted (content/sources). */
+  source: Id,
+  /** The writer's person page, for "About Augustine →". */
+  person: Id.optional(),
+});
+export type WorkQuote = z.infer<typeof WorkQuote>;
+
+/** Any quote: a Bible verse (Quote) or words from another writing (WorkQuote). */
+export const AnyQuote = z.union([WorkQuote, Quote]);
+export type AnyQuote = z.infer<typeof AnyQuote>;
+
+export const isWorkQuote = (q: AnyQuote): q is WorkQuote => "kind" in q;
+
+// ---------- Beyond ----------
+
+/**
+ * A Beyond era (content/beyond/<id>/era.json): the home for key ideas that
+ * aren't about one book of the Bible (how the Bible came to us, the early
+ * church, later history). Eras are history's, not one path's, so any path
+ * can use their ideas (Rob, 2026-12-06).
+ */
+export const BeyondEra = z.object({
+  id: Id,
+  title: z.string().min(3).max(60),
+  /** The years it covers, as shown: "c. 1400–400 BC". */
+  span: z.string().min(3),
+  summary: z.string().min(20).max(400),
+  /** Place among the eras, earliest first. */
+  order: z.number().int().nonnegative(),
+  /** Story-ribbon era it sits nearest (src/lib/story.ts). */
+  story: z.string(),
+  status: Status,
+});
+export type BeyondEra = z.infer<typeof BeyondEra>;
+
+/**
+ * A key idea in Beyond: shaped like a book's (body, headings, a verse or
+ * quote per card, a card and a quiz) but filed by era, and its quotes may come
+ * from outside the Bible.
+ */
+export const BeyondIdea = z.object({
+  id: Id,
+  era: Id,
+  order: z.number().int().nonnegative(),
+  title: z.string().min(3).max(90),
+  body: z.array(z.string().min(20)).min(1).max(5),
+  /** A short heading for each `body` paragraph after the first. */
+  heads: z.array(z.string().min(2).max(60)).max(4).optional(),
+  deeper: z.array(z.string().min(20)).default([]),
+  quotes: z.array(AnyQuote).min(1).max(3),
+  claims: z.array(Claim).default([]),
+  tags: Tags,
+  card: IdeaCard.optional(),
+  status: Status,
+});
+export type BeyondIdea = z.infer<typeof BeyondIdea>;
+
+/** A Beyond question: like a book's, but it may point at no Bible passage. */
+export const BeyondQuestion = QuestionFields.extend({
+  ref: Ref.optional(),
+}).refine(answerInRange, "answer index is out of range");
+
+/** A Beyond idea's quiz (content/beyond/<era>/quizzes/<id>.json). */
+export const BeyondQuiz = z.object({
+  id: Id,
+  era: Id,
+  idea: Id,
+  questions: z.array(BeyondQuestion).min(1),
+  status: Status,
+});
+export type BeyondQuiz = z.infer<typeof BeyondQuiz>;
 
 // ---------- Art ----------
 

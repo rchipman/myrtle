@@ -146,9 +146,11 @@ export function QuestionCard({
             <p className="mt-1 text-[0.9375rem] leading-relaxed">
               {question.explanation}
             </p>
-            <p className="mt-2 text-sm text-ink-muted">
-              See {question.refLabel}
-            </p>
+            {question.refLabel && (
+              <p className="mt-2 text-sm text-ink-muted">
+                See {question.refLabel}
+              </p>
+            )}
             {refPanel && <div className="mt-3">{refPanel}</div>}
           </div>
         )}

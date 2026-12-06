@@ -214,7 +214,10 @@ function CheckpointDone({
 export type ReviewPoolItem = {
   quiz: Pick<QuizView, "id" | "book" | "idea">;
   question: QuestionView;
-  where: { title: string; href: string };
+  /** The idea's title. */
+  from: string;
+  /** The idea to look back at, when it has a page of its own. */
+  where?: { title: string; href: string };
   verse?: { text: string; refLabel: string };
 };
 
@@ -264,7 +267,7 @@ export function SessionCheck({
     key: k,
     quiz: pool[k].quiz,
     question: pool[k].question,
-    from: pool[k].where.title,
+    from: pool[k].from,
     where: pool[k].where,
     verse: pool[k].verse,
   }));

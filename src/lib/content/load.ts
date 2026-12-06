@@ -8,6 +8,9 @@
  *   content/books/<id>/ideas/<id>.json   KeyIdea
  *   content/books/<id>/quizzes/<id>.json Quiz
  *   content/books/<id>/chapters/<id>.json Quiz (a chapter quiz, `chapter` set)
+ *   content/beyond/<era>/era.json        BeyondEra
+ *   content/beyond/<era>/ideas/<id>.json BeyondIdea
+ *   content/beyond/<era>/quizzes/<id>.json BeyondQuiz
  *   content/art/portraits.json           PortraitAsset[]
  *   content/art/scenes.json              SceneManifest
  *   content/art/cards.json               CardArtManifest (idea-card tiles)
@@ -32,6 +35,9 @@ import { z } from "zod";
 import { ERA_PLACE } from "../art";
 import {
   Award,
+  BeyondEra,
+  BeyondIdea,
+  BeyondQuiz,
   Book,
   CardArtManifest,
   BookArtManifest,
@@ -68,6 +74,10 @@ export type Content = {
   books: Located<Book>[];
   ideas: Located<KeyIdea>[];
   quizzes: Located<Quiz>[];
+  /** Beyond: eras, and their key ideas and quizzes (kept apart from the books'). */
+  eras: Located<BeyondEra>[];
+  beyondIdeas: Located<BeyondIdea>[];
+  beyondQuizzes: Located<BeyondQuiz>[];
   portraits: Located<PortraitAsset>[];
   scenes: Located<SceneManifest["scenes"][number]>[];
   /** Scene ids for the opening-screen rotation. */
@@ -110,6 +120,9 @@ export function loadContent(root = join(process.cwd(), "content")): {
     books: [],
     ideas: [],
     quizzes: [],
+    eras: [],
+    beyondIdeas: [],
+    beyondQuizzes: [],
     portraits: [],
     scenes: [],
     openingScenes: [],
@@ -365,6 +378,47 @@ export function loadContent(root = join(process.cwd(), "content")): {
           content.quizzes.push({ ...q, file: rel(file) });
         }
     }
+  }
+  const beyondDir = join(root, "beyond");
+  if (existsSync(beyondDir)) {
+    for (const dir of readdirSync(beyondDir, { withFileTypes: true })
+      .filter((d) => d.isDirectory())
+      .map((d) => d.name)
+      .sort()) {
+      const eraFile = join(beyondDir, dir, "era.json");
+      if (!existsSync(eraFile))
+        issues.push({
+          file: rel(join(beyondDir, dir)),
+          message: "era folder has no era.json",
+          level: "error",
+        });
+      else {
+        const e = read(eraFile, BeyondEra);
+        if (e) {
+          if (e.id !== dir)
+            issues.push({
+              file: rel(eraFile),
+              path: "id",
+              message: `id "${e.id}" must match the folder name "${dir}"`,
+              level: "error",
+            });
+          content.eras.push({ ...e, file: rel(eraFile) });
+        }
+      }
+      for (const file of jsonFiles(join(beyondDir, dir, "ideas"))) {
+        const k = read(file, BeyondIdea);
+        if (!k) continue;
+        idMatchesFile(file, k.id);
+        content.beyondIdeas.push({ ...k, file: rel(file) });
+      }
+      for (const file of jsonFiles(join(beyondDir, dir, "quizzes"))) {
+        const q = read(file, BeyondQuiz);
+        if (!q) continue;
+        idMatchesFile(file, q.id);
+        content.beyondQuizzes.push({ ...q, file: rel(file) });
+      }
+    }
+    content.eras.sort((a, b) => a.order - b.order);
   }
   fillPlaceholders(content);
   return { content, issues };

@@ -2,7 +2,12 @@ import Image from "next/image";
 import { Fragment, type ReactNode } from "react";
 import { formatRef, isValidRef } from "@/lib/bible/reference";
 import { getPassage, passageText, quoteSegments } from "@/lib/bible/text-core";
-import type { KeyIdea, Source } from "@/lib/content/schema";
+import {
+  isWorkQuote,
+  type AnyQuote,
+  type KeyIdea,
+  type Source,
+} from "@/lib/content/schema";
 import {
   assignCardImages,
   buildCards,
@@ -17,11 +22,13 @@ import { DropCapParagraph, splitDropCap } from "./drop-cap";
 import { PassageReader } from "./passage-reader";
 import { ProseText } from "./prose-text";
 import { QuoteBlock } from "./quote-block";
+import { WorkQuoteBlock } from "./work-quote";
 import { ReadingSurface } from "./reading-surface";
 import { SourcesList } from "./sources-list";
 import { SPEECH_LEGEND } from "./speech-text";
 
 export type IdeaCardsProps = {
+  /** A book's idea, or a Beyond idea whose quotes may come from outside the Bible. */
   idea: Pick<
     KeyIdea,
     | "id"
@@ -30,10 +37,11 @@ export type IdeaCardsProps = {
     | "verses"
     | "heads"
     | "deeper"
-    | "quotes"
     | "whereToRead"
     | "claims"
-  >;
+  > & { quotes: AnyQuote[] };
+  /** For quotes from outside the Bible: each source id's edition, as credited. */
+  credits?: Record<string, string>;
   /**
    * Prose with Then & Now chips, built on the server (`chipParagraphs` +
    * `ChippedText`). `body[0]` is the first paragraph *after* its drop-cap
@@ -105,6 +113,7 @@ export function IdeaFurther({
 
 export function IdeaCards({
   idea,
+  credits,
   chips,
   art,
   sources,
@@ -127,7 +136,9 @@ export function IdeaCards({
       segments: quoteSegments({ ref, translation: "BSB", text }),
     };
   };
-  const quoteSegs = idea.quotes.map((q) => quoteSegments(q));
+  const quoteSegs = idea.quotes.map((q) =>
+    isWorkQuote(q) ? undefined : quoteSegments(q),
+  );
   // The passages show the words of Jesus in gold; if any do, say so by them.
   // (A quote card with gold carries its own key: see QuoteBlock.)
   const passagesSpeak = speaks(idea);
@@ -177,6 +188,17 @@ export function IdeaCards({
         );
       case "quote": {
         const q = idea.quotes[card.index];
+        if (isWorkQuote(q))
+          return (
+            <>
+              {picture}
+              <WorkQuoteBlock
+                className="max-w-(--read-measure)"
+                quote={q}
+                credit={credits?.[q.source]}
+              />
+            </>
+          );
         return (
           <>
             {picture}

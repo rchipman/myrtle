@@ -7,8 +7,13 @@
 import "server-only";
 import { MAIN_PATH } from "@/lib/path-href";
 import { isVisible } from "./load";
-import type { KeyIdea, Path, Session } from "./schema";
-import { cardFaces, getContent, visibleIdeasByBook } from "./site-content";
+import type { AnyQuote, KeyIdea, Path, Session } from "./schema";
+import {
+  cardFaces,
+  getContent,
+  visibleBeyondIdeas,
+  visibleIdeasByBook,
+} from "./site-content";
 import {
   visibleSessions,
   type PathInfo,
@@ -18,15 +23,34 @@ import {
 /** The main path, The Whole Story: the one /path opens on. */
 export const PATH_ID = MAIN_PATH;
 
-export type SessionWithIdeas = Session & {
-  ideaViews: Array<KeyIdea & { bookTitle: string }>;
+/**
+ * A key idea on a path, wherever it lives: a book of the Bible, or an era in
+ * Beyond (`home`). A Beyond idea takes its era as its `book` (and title), has
+ * no arc or passages to read, and its quotes may come from outside the Bible.
+ */
+export type PathIdea = Omit<KeyIdea, "quotes"> & {
+  quotes: AnyQuote[];
+  bookTitle: string;
+  home: "book" | "beyond";
 };
 
-/** Visible key ideas by id, with their book's title. */
+export type SessionWithIdeas = Session & { ideaViews: PathIdea[] };
+
+/** Visible key ideas by id, from the books and from Beyond. */
 function ideasById() {
-  const out = new Map<string, KeyIdea & { bookTitle: string }>();
+  const out = new Map<string, PathIdea>();
   for (const { book, ideas } of visibleIdeasByBook())
-    for (const k of ideas) out.set(k.id, { ...k, bookTitle: book.title });
+    for (const k of ideas)
+      out.set(k.id, { ...k, bookTitle: book.title, home: "book" });
+  for (const { era, idea } of visibleBeyondIdeas())
+    out.set(idea.id, {
+      ...idea,
+      book: era.id,
+      arc: "",
+      whereToRead: [],
+      bookTitle: era.title,
+      home: "beyond",
+    });
   return out;
 }
 

@@ -714,6 +714,123 @@ describe("content validator", () => {
         .length,
     ).toBeGreaterThan(0);
   });
+  it("checks Beyond eras, their ideas, quotes and quizzes, and lets a path use them", () => {
+    const PD = {
+      id: "pd-text",
+      title: "An old translation",
+      author: "A translator",
+      url: "https://example.org/pd",
+      accessed: "2026-12-06",
+      type: "primary",
+      license: "Public domain",
+    };
+    const ERA = {
+      id: "early-church",
+      title: "The early church",
+      span: "AD 100–500",
+      summary: "From the apostles' students to the councils.",
+      order: 3,
+      story: "early-church",
+      status: "draft",
+    };
+    const BIDEA = {
+      id: "which-books",
+      era: "early-church",
+      order: 1,
+      title: "Which books?",
+      body: ["Churches compared the lists of books they read aloud."],
+      quotes: [
+        {
+          kind: "writing",
+          text: "Let no one add to these.",
+          who: "Athanasius",
+          work: "Festal Letter 39",
+          source: "pd-text",
+        },
+        { ref: "Ruth 1:16", text: "wherever you go, I will go" },
+      ],
+      tags: { people: ["ruth"] },
+      status: "draft",
+    };
+    const BQUIZ = {
+      id: "which-books-quiz",
+      era: "early-church",
+      idea: "which-books",
+      questions: [
+        {
+          id: "q1",
+          prompt: "Who listed the 27 books in 367?",
+          choices: ["Athanasius", "Jerome"],
+          answer: 0,
+          explanation: "Athanasius named them in a letter.",
+        },
+      ],
+      status: "draft",
+    };
+    const PATH = {
+      id: "bible-story",
+      title: "How we got the Bible",
+      summary: "A test path into Beyond.",
+      kind: "topic",
+      sessions: [
+        {
+          id: "b1",
+          title: "Which books?",
+          era: "early-church",
+          recap: "Last time the letters were copied and shared.",
+          ideas: ["which-books", "loyal"],
+          quizzes: ["which-books-quiz"],
+          minutes: 15,
+        },
+      ],
+      status: "draft",
+    };
+    const base = {
+      "sources.json": [...SOURCES, PD],
+      "beyond/early-church/era.json": ERA,
+      "beyond/early-church/ideas/which-books.json": BIDEA,
+      "beyond/early-church/quizzes/which-books-quiz.json": BQUIZ,
+      "paths/bible-story.json": PATH,
+    };
+    expect(run(base)).toEqual([]);
+    const errs = run({
+      ...base,
+      "sources.json": [...SOURCES, { ...PD, license: "All rights reserved" }],
+      "beyond/early-church/era.json": { ...ERA, story: "nowhere" },
+      "beyond/early-church/ideas/which-books.json": {
+        ...BIDEA,
+        era: "middle-ages",
+        quotes: [{ ...BIDEA.quotes[0], person: "nobody" }],
+      },
+      "beyond/early-church/quizzes/which-books-quiz.json": {
+        ...BQUIZ,
+        questions: [{ ...BQUIZ.questions[0], ref: "Nowhere 9:9" }],
+      },
+    }).join("\n");
+    expect(errs).toMatch(/isn't marked public domain/);
+    expect(errs).toMatch(/unknown story era "nowhere"/);
+    expect(errs).toMatch(/unknown Beyond era "middle-ages"/);
+    expect(errs).toMatch(/unknown person "nobody"/);
+    expect(errs).toMatch(/"Nowhere 9:9" is not a valid/);
+    // A Bible quote in a Beyond idea is still checked word for word.
+    expect(
+      run({
+        ...base,
+        "beyond/early-church/ideas/which-books.json": {
+          ...BIDEA,
+          quotes: [{ ref: "Ruth 1:16", text: "wherever you roam" }],
+        },
+      }).join("\n"),
+    ).toMatch(/quotes\.0/);
+    // Idea ids are shared with the books'.
+    expect(
+      run({
+        ...base,
+        "beyond/early-church/ideas/loyal.json": { ...BIDEA, id: "loyal" },
+      }).join("\n"),
+    ).toMatch(/duplicate idea id "loyal"/);
+  });
+
   it("checks paths and sessions", () => {
     const QUIZ = {
       id: "loyal-quiz",

@@ -22,6 +22,7 @@ import { visibleSessions } from "@/lib/progress/path";
 import type { Catalog } from "@/lib/progress/rules";
 import type {
   Award,
+  BeyondIdea,
   DeepDive,
   DidYouKnow,
   Entity,
@@ -343,7 +344,15 @@ export function journeyAwards(): Award[] {
 }
 
 /** A quiz as the client quiz component takes it, with readable references. */
-export function quizView(quiz: Quiz): QuizView {
+/**
+ * A quiz as the Path and the cards use it: a book's idea quiz, or a Beyond
+ * idea's (whose `book` is its era, and whose questions may name no passage).
+ */
+export type IdeaQuiz = Omit<Quiz, "questions" | "chapter"> & {
+  questions: Array<Omit<Quiz["questions"][number], "ref"> & { ref?: string }>;
+};
+
+export function quizView(quiz: IdeaQuiz): QuizView {
   return {
     id: quiz.id,
     book: quiz.book,
@@ -354,7 +363,7 @@ export function quizView(quiz: Quiz): QuizView {
       choices: q.choices,
       answer: q.answer,
       explanation: q.explanation,
-      refLabel: isValidRef(q.ref) ? formatRef(q.ref) : q.ref,
+      refLabel: !q.ref ? "" : isValidRef(q.ref) ? formatRef(q.ref) : q.ref,
       ...(q.page ? { page: q.page } : {}),
     })),
   };
@@ -387,4 +396,49 @@ export function cardFaces(): CardFaceView[] {
 /** Card titles by idea id, for the celebrations. */
 export function cardTitles(): Record<string, string> {
   return Object.fromEntries(cardFaces().map((f) => [f.idea, f.title]));
+}
+
+// ---------- Beyond ----------
+
+/** Beyond eras that may be shown, earliest first. */
+export function visibleEras() {
+  return getContent().eras.filter(isVisible).map(unlocate);
+}
+
+/** Visible Beyond ideas with their era, era by era, then in `order`. */
+export function visibleBeyondIdeas(): Array<{
+  era: ReturnType<typeof visibleEras>[number];
+  idea: BeyondIdea;
+}> {
+  const ideas = getContent().beyondIdeas.filter(isVisible);
+  return visibleEras().flatMap((era) =>
+    ideas
+      .filter((k) => k.era === era.id)
+      .sort((a, b) => a.order - b.order)
+      .map((k) => ({ era, idea: unlocate(k) })),
+  );
+}
+
+/** A Beyond idea's visible quiz, shaped like a book's (its era as `book`). */
+export function beyondQuiz(ideaId: string): IdeaQuiz | undefined {
+  const q = getContent().beyondQuizzes.find(
+    (x) => x.idea === ideaId && isVisible(x),
+  );
+  if (!q) return undefined;
+  return {
+    id: q.id,
+    book: q.era,
+    idea: q.idea,
+    questions: q.questions,
+    status: q.status,
+  };
+}
+
+/** The quiz for an idea wherever it lives: a book, or an era in Beyond. */
+export function quizForIdea(k: {
+  id: string;
+  book: string;
+  home?: "book" | "beyond";
+}): IdeaQuiz | undefined {
+  return k.home === "beyond" ? beyondQuiz(k.id) : ideaQuiz(k.book, k.id);
 }
