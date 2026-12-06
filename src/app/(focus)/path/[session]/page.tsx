@@ -220,12 +220,20 @@ export default async function Page({ params }: PageProps<"/path/[session]">) {
   };
 
   const scene = eraSceneId(session.era);
+  const sceneArt = scene ? sceneSrc(scene) : undefined;
+  // Behind the card, the picture changes as the session goes: the era, each
+  // idea's painting (its checkpoint keeps it), the place, back to the opening
+  // picture to reflect, and a glimpse of the next session's first idea.
+  const ideaArt = (k: { book: string; id: string }) =>
+    ideaPageArt(k.book, k.id).find((a) => a.image)?.image?.src;
+  const opening = session.picture?.src ?? sceneArt;
+  const nextIdea = nextSession?.ideaViews[0];
   const steps: SessionStep[] = [
     {
       id: "where",
       label: "Where we are",
       title: eraLabel(session.era),
-      backdrop: session.picture?.src ?? (scene ? sceneSrc(scene) : undefined),
+      backdrop: opening,
       content: (
         <>
           {session.picture ? (
@@ -261,7 +269,7 @@ export default async function Page({ params }: PageProps<"/path/[session]">) {
         id: `read-${i + 1}`,
         label: ideas.length > 1 ? `Read ${i + 1}` : "Read",
         title: k.title,
-        backdrop: ideaPageArt(k.book, k.id).find((a) => a.image)?.image?.src,
+        backdrop: ideaArt(k),
         kicker: (
           <>
             <span>
@@ -301,6 +309,7 @@ export default async function Page({ params }: PageProps<"/path/[session]">) {
           {
             id: "see-it",
             label: "See it",
+            backdrop: sceneArt,
             title: "Where it happened",
             content: (
               <div className={cn(CARD, "space-y-(--space-4)")}>
@@ -379,6 +388,7 @@ export default async function Page({ params }: PageProps<"/path/[session]">) {
     {
       id: "reflect",
       label: "Reflect",
+      backdrop: opening,
       title: "A moment to reflect",
       content: (
         <>
@@ -397,6 +407,7 @@ export default async function Page({ params }: PageProps<"/path/[session]">) {
     {
       id: "next",
       label: "Next",
+      backdrop: nextIdea ? ideaArt(nextIdea) : undefined,
       title: next ? "What comes next" : "The end of the path",
       content: (
         <NextStep
