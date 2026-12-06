@@ -62,6 +62,18 @@ book and deep-dive:
 16. **How we got our holidays, and our calendar** (Rob, 2026-12-06): the
     Christian marks on the year and the clock. Outline below.
 
+17. **Lives, in order** (Rob, 2026-12-06): one short path per person, their
+    life told chronologically from birth (or first mention) to death, each
+    stop a chapter of their life with its passages, places and the people
+    around them, ending with how the rest of the Bible remembers them. First
+    candidates: Abraham, Noah, Moses, David, Jesus (the Gospels harmonised
+    with the order debated where the Gospels differ), the apostles (Peter,
+    Paul, John, and what tradition says of the others, labelled tradition),
+    and the prophets (Elijah and Elisha, Isaiah, Jeremiah, Daniel, Jonah).
+    Each gets its own award, and its medallion is the person's portrait.
+    Where a life overlaps another path (Abraham and The Whole Story), the
+    stops share key ideas, so reading one counts on the other.
+
 ## Every path needs the same machinery first
 
 Built (6 December 2026): session ids are unique across every path, so sessions
