@@ -44,3 +44,9 @@ faces (`KeyIdea.card`) merge, before the Path engine.
   that needs practice gets a quiet "review" mark.
 - XP for passing a milestone review (rules in `src/lib/progress/rules.ts`),
   and the celebration names the milestone it marks.
+
+## Tone (Rob, 2026-12-05)
+Encouragement, never punishment: the app is happy the reader is learning.
+See "Feedback tone" in `docs/STYLE_GUIDE.md`; every screen in this plan
+follows it (an unpassed review is "Let's go over these once more", not a
+fail).

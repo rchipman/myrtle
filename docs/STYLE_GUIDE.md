@@ -53,6 +53,22 @@ Every non-scripture factual statement is a **claim** with a certainty level. Wri
 - Never paraphrase inside quotation marks. A long quoted run inside prose is flagged **(lint: warning)**; move it to a Quote block.
 - No other translations, because they are under copyright.
 
+## Feedback tone: encouragement, never punishment
+
+Myrtle is glad the reader is learning. It never scolds them for a mistake.
+This applies to quizzes, reviews, the journey, celebrations and errors.
+
+- A wrong answer is part of learning. Say "Not quite", then show the answer
+  and where it comes from. Never use "Wrong", "Failed" or "Incorrect" in
+  visible copy (screen-reader labels may say "not the answer").
+- Count what the reader has done ("You've collected 12 cards"), not what is
+  missing ("46 cards left"). Uncollected cards are invitations.
+- A review that isn't passed yet is "Let's go over these once more", not a
+  fail. Retakes are immediate, unlimited and never cost XP.
+- Nothing earned is ever taken away. No streak-loss guilt: a broken streak is
+  "Welcome back", and the longest streak stays on record.
+- No red alarm styling for mistakes; use the quiet ink and gilt palette.
+
 ## Mechanics
 
 - Dates use **BC / AD**: "about 1000 BC", "AD 30". **(lint: BCE/CE is an error)** An optional BCE/CE display setting comes later. Years in data are integers: negative for BC, positive for AD, and there is no year 0.
