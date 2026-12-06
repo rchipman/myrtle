@@ -26,9 +26,12 @@ export function JourneyStation({
 }) {
   return (
     <figure className="flex w-32 flex-col items-center text-center">
+      {/* Exactly the medallion's size, so the ring is a circle (an inline
+          image would add a line's descender below it). */}
       <span
+        style={{ width: size, height: size }}
         className={cn(
-          "relative rounded-full",
+          "relative flex shrink-0 rounded-full",
           current && "ring-2 ring-ink ring-offset-4 ring-offset-page",
         )}
       >
