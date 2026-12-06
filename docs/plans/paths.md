@@ -1,0 +1,99 @@
+# Plan: more paths
+
+Status: ideas agreed with Rob 2026-12-06 ("I love all those ideas"). First
+up: Jesus in the Old Testament, outline below, drafted for Rob's review before
+any session is written.
+
+Every path works like The Whole Story's front door: a road of stops over the
+chart, each stop's cards, 80% to unlock the next, gold mastery. Each is one
+file in `content/paths/`.
+
+## The paths
+
+1. **Jesus in the Old Testament** (first): prophecies, pictures and promises,
+   each stop ending at its fulfilment in the New Testament.
+2. **The spread of the church**: Acts, then Rome, Ethiopia, Persia and India,
+   Ireland, to the global church today. Its stops are the M5 timeline's events
+   (Nicaea among them).
+3. **The Reformation**: Wycliffe, Hus, Luther, Tyndale, Calvin, the
+   Anabaptists, the Catholic response.
+4. **Faith and power**: Constantine, the Crusades, Henry VIII, the Church of
+   England under George III, why America's founders kept church and state
+   apart; and the believers who stood up to power, from the early martyrs to
+   Bonhoeffer and the civil rights movement.
+5. **Heavenly armies and spiritual warfare**: angels, the LORD of hosts,
+   Elisha's chariots of fire, Daniel's princes, Ephesians 6, Revelation 12.
+6. **God's promises**: the covenants in order (Noah, Abraham, Moses, David,
+   the new covenant) and how each is kept.
+7. **How we got the Bible**: scrolls and scribes, the Dead Sea Scrolls, how
+   the books were recognised (and the Nicaea myth), Jerome, Tyndale, the King
+   James.
+8. **Israel's feasts**: Passover, Firstfruits, Pentecost, Tabernacles and what
+   each points to. Pairs with path 1.
+9. **Women of the Bible**: Sarah, Miriam, Deborah, Ruth, Esther, Mary, Mary
+   Magdalene, Lydia, Priscilla.
+10. **What's been found**: archaeology (Tel Dan Stele, Pilate Stone, Pool of
+    Siloam), with the Atlas's discoveries layer.
+11. **Suffering and doubt**: Job, Lamentations, the lament psalms, Habakkuk,
+    Gethsemane.
+12. **The parables** and **the miracles**: two short paths.
+13. **Exile and return**: Babylon, Daniel, Ezra and Nehemiah, and the theme in
+    the New Testament.
+14. **The end times**: Daniel and Revelation, with the main Christian readings
+    side by side rather than one chosen.
+
+## Path 1 outline: Jesus in the Old Testament
+
+Kinds of link, labelled on every stop so the reader can tell them apart:
+
+- **Prophecy**: a passage the New Testament quotes as fulfilled.
+- **Picture**: a person, event or ritual the New Testament reads as pointing
+  to Jesus (a "type").
+- **Promise**: a covenant promise the New Testament says Jesus keeps.
+
+Fairness rules for this path:
+
+- Say when the New Testament itself makes the link, and when the link comes
+  from later Christian reading (marked as tradition).
+- Where Jewish readers understand a passage differently, say so briefly and
+  respectfully (Isaiah 53's servant as Israel; Isaiah 7's sign in Ahaz's
+  day).
+- No count of "how many prophecies he fulfilled": the popular numbers (300,
+  456 and so on) depend on what is counted, and are not claims we can source.
+
+Stops, in Old Testament order, ending on the road to Emmaus:
+
+| # | Stop | Old Testament | Kind | Fulfilment |
+| - | ---- | ------------- | ---- | ---------- |
+| 1 | The first promise | Gen 3:15 | Promise (the messianic reading is early Christian tradition) | Gal 4:4; Rom 16:20 |
+| 2 | A priest-king from nowhere | Gen 14:18-20; Ps 110:4 | Picture | Heb 7 |
+| 3 | God will provide the lamb | Gen 22:1-14 | Picture | Heb 11:17-19; John 1:29 |
+| 4 | The Passover lamb | Exod 12 | Picture | 1 Cor 5:7; John 19:36 (Exod 12:46) |
+| 5 | Bread from heaven, water from the rock | Exod 16; 17:1-7 | Picture | John 6:31-35; 1 Cor 10:4 |
+| 6 | The Day of Atonement | Lev 16 | Picture | Heb 9:11-14, 24-28 |
+| 7 | The bronze serpent | Num 21:4-9 | Picture | John 3:14-15 |
+| 8 | A prophet like Moses | Deut 18:15-18 | Prophecy | Acts 3:22-23 |
+| 9 | David's son on David's throne | 2 Sam 7:12-16 | Promise | Luke 1:32-33; Acts 2:29-36 |
+| 10 | Forsaken and pierced | Ps 22 | Prophecy | Matt 27:35, 46; John 19:24 |
+| 11 | "The LORD said to my Lord" | Ps 110:1 | Prophecy | Mark 12:35-37; Acts 2:34-35 |
+| 12 | Immanuel | Isa 7:14 | Prophecy (the Hebrew *almah* and the Greek *parthenos* explained) | Matt 1:22-23 |
+| 13 | The suffering servant | Isa 52:13 to 53:12 | Prophecy | Acts 8:32-35; 1 Pet 2:22-25 |
+| 14 | The new covenant | Jer 31:31-34 | Promise | Luke 22:20; Heb 8:6-13 |
+| 15 | One like a son of man | Dan 7:13-14 | Prophecy | Mark 14:61-62 |
+| 16 | Out of Egypt | Hos 11:1 | Picture (first said of Israel; shows how Matthew reads) | Matt 2:15 |
+| 17 | Three days in the fish | Jonah 1:17 | Picture | Matt 12:39-41 |
+| 18 | From Bethlehem | Mic 5:2 | Prophecy | Matt 2:4-6 |
+| 19 | The king on a donkey; the one they pierced | Zech 9:9; 11:12-13; 12:10 | Prophecy | Matt 21:4-5; 27:9-10; John 19:37 |
+| 20 | Elijah comes first | Mal 3:1; 4:5-6 | Prophecy | Matt 11:10-14; Mark 9:11-13 |
+| 21 | Beginning with Moses | Luke 24:25-27, 44-47 | The finale: Jesus reads the whole story as his own | |
+
+21 stops is long for one path; it could be split into two (the Law and the
+history, then the Psalms and the Prophets), or trimmed to about 16.
+
+## Open questions for Rob
+
+- 21 stops, two paths, or about 16?
+- Where its ideas live: filed under their books (`content/books/isaiah/...`),
+  so Read gains them and M4 starts early (recommended), or owned by the path.
+- Pictures: each stop's medallion wants a portrait or scene. Existing art
+  where it fits; new art waits for Rob's go (spend).
