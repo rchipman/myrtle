@@ -7,16 +7,22 @@
  * pans along the road. Opening a stop takes 80% of the one before; collecting
  * every card masters it (a gold ring and the Myrtle sprig).
  *
+ * It fills the screen under the focus bar, like a game board. The chart
+ * drifts a little behind the road as you travel (parallax), and the cloud
+ * floats and leans gently toward the cursor, the nearer items more.
+ *
  * The rules live in lib/progress/stops.ts; the stops come from the server
  * (lib/content/path-stops.ts). Under reduced motion everything still moves
- * between states, just without travel or float.
+ * between states, just without travel, float or parallax.
  */
 import {
+  useCallback,
   useEffect,
   useMemo,
   useRef,
   useState,
   type KeyboardEvent,
+  type PointerEvent,
   type ReactNode,
 } from "react";
 import Link from "next/link";
@@ -31,7 +37,7 @@ import {
   MapPin,
   UserRound,
 } from "lucide-react";
-import { SprigPaths } from "@/components/myrtle/brand";
+import { Flower, SprigPaths } from "@/components/myrtle/brand";
 import type { CloudItem, CloudKind, PathStop } from "@/lib/content/path-stops";
 import { useProgress } from "@/lib/progress/hooks";
 import { latestAnswers } from "@/lib/progress/rules";
@@ -66,18 +72,50 @@ function useReducedMotion() {
   return reduced;
 }
 
-/** The stage's width, measured; a sensible desktop guess before it is. */
-function useWidth() {
+/** The stage's size, measured; a sensible desktop guess before it is. */
+function useSize() {
   const ref = useRef<HTMLDivElement>(null);
-  const [w, setW] = useState(960);
+  const [size, setSize] = useState({ w: 960, h: 560 });
   useEffect(() => {
     const el = ref.current;
     if (!el) return;
-    const ro = new ResizeObserver(([e]) => setW(e.contentRect.width));
+    const ro = new ResizeObserver(([e]) =>
+      setSize({ w: e.contentRect.width, h: e.contentRect.height }),
+    );
     ro.observe(el);
     return () => ro.disconnect();
   }, []);
-  return [ref, w] as const;
+  return [ref, size] as const;
+}
+
+/**
+ * The cursor's place over the stage, -1 to 1 each way, written to CSS
+ * variables (--px, --py) on the stage once a frame, so following the cursor
+ * never re-renders anything. Off under reduced motion and for touch.
+ */
+function usePointerLean(reduced: boolean) {
+  const frame = useRef(0);
+  const onPointerMove = useCallback(
+    (e: PointerEvent<HTMLElement>) => {
+      if (reduced || e.pointerType !== "mouse") return;
+      const el = e.currentTarget;
+      const r = el.getBoundingClientRect();
+      const px = ((e.clientX - r.left) / r.width) * 2 - 1;
+      const py = ((e.clientY - r.top) / r.height) * 2 - 1;
+      cancelAnimationFrame(frame.current);
+      frame.current = requestAnimationFrame(() => {
+        el.style.setProperty("--px", px.toFixed(3));
+        el.style.setProperty("--py", py.toFixed(3));
+      });
+    },
+    [reduced],
+  );
+  const onPointerLeave = useCallback((e: PointerEvent<HTMLElement>) => {
+    cancelAnimationFrame(frame.current);
+    e.currentTarget.style.setProperty("--px", "0");
+    e.currentTarget.style.setProperty("--py", "0");
+  }, []);
+  return { onPointerMove, onPointerLeave };
 }
 
 export function PathJourney({
@@ -90,8 +128,9 @@ export function PathJourney({
 }) {
   const progress = useProgress();
   const reduced = useReducedMotion();
-  const [stageRef, width] = useWidth();
+  const [stageRef, { w: width, h: height }] = useSize();
   const narrow = width < 640;
+  const { onPointerMove, onPointerLeave } = usePointerLean(reduced);
 
   const { stops: states, current } = useMemo(() => {
     const latest = latestAnswers(progress?.answers ?? []);
@@ -125,11 +164,12 @@ export function PathJourney({
   const isFanned = fanned === -1 || fanned === sel;
 
   // Geometry, in stage pixels.
-  const H = narrow ? 470 : 500;
-  const cy = narrow ? 185 : 215;
-  const M = narrow ? 132 : 184;
-  const S = Math.max(260, Math.min(560, width * 0.62));
-  const A = narrow ? 70 : 96;
+  const H = Math.max(400, height);
+  const M = narrow ? 132 : Math.round(Math.min(220, Math.max(160, H * 0.32)));
+  // The medallion a little above the middle, leaving room for the caption.
+  const cy = Math.round(Math.min(H * 0.44, H - M / 2 - 128));
+  const S = Math.max(260, Math.min(620, width * 0.6));
+  const A = Math.round(Math.min(narrow ? 70 : 110, H * 0.17));
   const x = (i: number) => (i + 1) * S;
   const lastOpen = states.reduce((n, s, i) => (s.open ? i : n), 0);
   const road = useMemo(() => {
@@ -151,6 +191,8 @@ export function PathJourney({
   const state = states[sel];
   if (!stop || !state) return null;
   const camera = width / 2 - x(sel);
+  // The chart drifts 80px over the whole road, slower than the road itself.
+  const drift = stops.length > 1 ? (0.5 - sel / (stops.length - 1)) * 80 : 0;
   const travel = reduced
     ? "none"
     : `transform ${TRAVEL_MS}ms cubic-bezier(.65,0,.35,1)`;
@@ -169,13 +211,24 @@ export function PathJourney({
       aria-label="The path, stop by stop"
       aria-roledescription="carousel"
       onKeyDown={onKey}
-      className="relative overflow-clip rounded-xl border border-rule bg-surface-sunken"
+      onPointerMove={onPointerMove}
+      onPointerLeave={onPointerLeave}
+      className="relative -mx-6 flex min-h-0 flex-1 flex-col overflow-clip bg-surface-sunken md:-mx-12"
     >
-      <div className="pointer-events-none absolute inset-0 opacity-60">
+      <div
+        aria-hidden
+        className="pointer-events-none absolute -inset-[70px] opacity-60"
+        style={{
+          translate: `calc(${drift}px + var(--px, 0) * -14px) calc(var(--py, 0) * -10px)`,
+          transition: reduced
+            ? "none"
+            : `translate ${TRAVEL_MS + 400}ms cubic-bezier(.33,1,.68,1)`,
+        }}
+      >
         {chart}
       </div>
 
-      <div ref={stageRef} className="relative" style={{ height: H }}>
+      <div ref={stageRef} className="relative min-h-0 flex-1">
         {/* The road and every stop on it, panned so the chosen stop is centred. */}
         <div
           className="absolute inset-y-0 left-0"
@@ -341,12 +394,17 @@ function StopToken({
         )}
       </span>
       {state.mastered && selected && (
+        // The medallion's own 400-unit box: the sprig over its lower right
+        // quadrant, a flower crowning the ring at the top.
         <svg
           aria-hidden
           viewBox="0 0 400 400"
-          className="pointer-events-none absolute -bottom-[24%] -left-[24%] w-full drop-shadow-sm"
+          className="pointer-events-none absolute inset-0 size-full overflow-visible drop-shadow-sm"
         >
-          <SprigPaths transform="rotate(-24 120 300) translate(10 -20) scale(1)" />
+          <SprigPaths transform="translate(178 410) rotate(22) scale(0.95) translate(-60 -350)" />
+          <g transform="translate(200 8) scale(1.35)">
+            <Flower />
+          </g>
         </svg>
       )}
       {!selected && (
@@ -434,6 +492,7 @@ function CloudToken({
     narrow,
   );
   const Icon = KIND_ICON[item.kind];
+  const depth = [0, 6, 10, 16][item.weight];
   return (
     <li
       className="absolute flex flex-col items-center"
@@ -453,28 +512,40 @@ function CloudToken({
       }}
     >
       <span
-        className="path-float flex flex-col items-center"
-        style={{ animationDelay: `${-index * 0.7}s` }}
+        className="flex flex-col items-center"
+        style={{
+          // Nearer (bigger) items lean further toward the cursor.
+          translate: `calc(var(--px, 0) * ${depth}px) calc(var(--py, 0) * ${depth * 0.7}px)`,
+          transition: "translate 900ms cubic-bezier(.33,1,.68,1)",
+        }}
       >
         <span
-          className="grid place-items-center overflow-hidden rounded-full border-2 border-surface-raised bg-surface shadow-raised"
-          style={{ width: size, height: size }}
+          className="path-float flex flex-col items-center"
+          style={{
+            animationDelay: `${-index * 0.9}s`,
+            animationDuration: `${5 + (index % 3) * 0.8}s`,
+          }}
         >
-          {item.src ? (
-            // eslint-disable-next-line @next/next/no-img-element -- small decorative crop
-            <img src={item.src} alt="" className="size-full object-cover" />
-          ) : (
-            <Icon aria-hidden className="size-[42%] text-ink-muted" />
-          )}
-        </span>
-        <span
-          className={cn(
-            "mt-1 rounded-sm bg-surface-raised/85 px-1.5 text-center font-ui leading-tight whitespace-nowrap text-ink",
-            item.weight === 3 ? "text-sm font-semibold" : "text-xs",
-          )}
-        >
-          <span className="sr-only">{KIND_LABEL[item.kind]}: </span>
-          {item.name}
+          <span
+            className="grid place-items-center overflow-hidden rounded-full border-2 border-surface-raised bg-surface shadow-raised"
+            style={{ width: size, height: size }}
+          >
+            {item.src ? (
+              // eslint-disable-next-line @next/next/no-img-element -- small decorative crop
+              <img src={item.src} alt="" className="size-full object-cover" />
+            ) : (
+              <Icon aria-hidden className="size-[42%] text-ink-muted" />
+            )}
+          </span>
+          <span
+            className={cn(
+              "mt-1 rounded-sm bg-surface-raised/85 px-1.5 text-center font-ui leading-tight whitespace-nowrap text-ink",
+              item.weight === 3 ? "text-sm font-semibold" : "text-xs",
+            )}
+          >
+            <span className="sr-only">{KIND_LABEL[item.kind]}: </span>
+            {item.name}
+          </span>
         </span>
       </span>
     </li>

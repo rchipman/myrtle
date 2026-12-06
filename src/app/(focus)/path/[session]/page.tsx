@@ -5,7 +5,7 @@ import { CertaintyBadge } from "@/components/myrtle/certainty-badge";
 import { DraftTag } from "@/components/myrtle/draft-tag";
 import { DropCapParagraph, splitDropCap } from "@/components/myrtle/drop-cap";
 import { ProseText } from "@/components/myrtle/prose-text";
-import { AtlasLocator } from "@/components/atlas/atlas-locator";
+import { ChartLocator } from "@/components/myrtle/chart-locator";
 import { EntityChip } from "@/components/myrtle/entity-chip";
 import { IdeaCards } from "@/components/myrtle/idea-cards";
 import { ideaProse } from "@/components/myrtle/idea-prose";
@@ -270,7 +270,7 @@ export default async function Page({ params }: PageProps<"/path/[session]">) {
                   </p>
                 )}
                 {seeIt.located && (
-                  <AtlasLocator
+                  <ChartLocator
                     place={seeIt.located}
                     href={`/atlas?era=${session.era}&focus=${seeIt.located.id}`}
                   />

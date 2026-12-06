@@ -1,4 +1,5 @@
 import { cn } from "@/lib/cn";
+import { Rose } from "@/components/myrtle/chart-rose";
 import { CHART } from "./chart-flourish.generated";
 
 /*
@@ -23,39 +24,6 @@ const P = (lon: number, lat: number): [number, number] => [
 // Lycian coast (between Rhodes and Cape Gelidonya).
 const ROSE = P(35.0, 35.0);
 const LABEL = P(30.2, 35.85);
-
-/** A small eight-point compass rose, engraved: each point half filled. */
-function Rose({ r = 30 }: { r?: number }) {
-  const point = (deg: number, len: number, w: number) => {
-    const rad = (deg * Math.PI) / 180;
-    const tip = [Math.sin(rad) * len, -Math.cos(rad) * len];
-    const side = (s: number) => [
-      Math.sin(rad + (s * Math.PI) / 2) * w,
-      -Math.cos(rad + (s * Math.PI) / 2) * w,
-    ];
-    const [l, rr] = [side(-1), side(1)];
-    return (
-      <g key={deg}>
-        <path d={`M0 0L${l}L${tip}Z`} fill="currentColor" />
-        <path d={`M0 0L${rr}L${tip}Z`} fill="none" />
-      </g>
-    );
-  };
-  return (
-    <g strokeWidth={0.7}>
-      <circle r={r * 0.78} />
-      <circle r={r * 0.7} strokeWidth={0.4} />
-      {[45, 135, 225, 315].map((d) => point(d, r * 0.62, r * 0.12))}
-      {[0, 90, 180, 270].map((d) => point(d, r, r * 0.16))}
-      <circle r={1.6} fill="currentColor" />
-      <path
-        d={`M0 ${-r - 4}l-3 -6l3 -5l3 5z`}
-        fill="currentColor"
-        stroke="none"
-      />
-    </g>
-  );
-}
 
 /**
  * `cover` fills its box instead (preserveAspectRatio slice), for a chart used

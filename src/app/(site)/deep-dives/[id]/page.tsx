@@ -10,7 +10,7 @@ import {
   Route,
   type LucideIcon,
 } from "lucide-react";
-import { AtlasLocator } from "@/components/atlas/atlas-locator";
+import { ChartLocator } from "@/components/myrtle/chart-locator";
 import { DiveArtFigure } from "@/components/deep-dive/dive-art";
 import { DiveTimelineView } from "@/components/deep-dive/dive-timeline";
 import { DiveViews } from "@/components/deep-dive/dive-views";
@@ -404,7 +404,7 @@ function DiveSection({
 
         {located && (
           <div className="mt-6">
-            <AtlasLocator place={located} href={`/atlas?focus=${located.id}`} />
+            <ChartLocator place={located} href={`/atlas?focus=${located.id}`} />
           </div>
         )}
 

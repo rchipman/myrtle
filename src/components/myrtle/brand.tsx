@@ -42,7 +42,7 @@ function Letter({ x, y, size }: { x: number; y: number; size: number }) {
 }
 
 /** Gilded five-petal myrtle flower, centred at 0,0, radius ≈ 22. */
-function Flower({ detail = true }: { detail?: boolean }) {
+export function Flower({ detail = true }: { detail?: boolean }) {
   return (
     <g>
       <g fill="var(--gilt)" stroke="var(--flower-line)" strokeWidth={2}>
