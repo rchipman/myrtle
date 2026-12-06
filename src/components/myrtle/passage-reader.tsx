@@ -22,7 +22,7 @@ function Passage({ blocks }: { blocks: PassageBlock[] }) {
         b.type === "heading" ? (
           <h4
             key={i}
-            className="pt-2 font-sans text-xs font-semibold tracking-[0.12em] text-fg-muted uppercase"
+            className="pt-2 font-sans text-xs font-semibold tracking-[0.12em] text-ink-muted uppercase"
           >
             {b.text}
           </h4>
@@ -30,7 +30,7 @@ function Passage({ blocks }: { blocks: PassageBlock[] }) {
           <p key={i}>
             {b.verses.map((v) => (
               <span key={`${v.chapter}:${v.verse}`}>
-                <sup className="mr-0.5 font-sans text-[0.6em] font-semibold text-fg-muted tabular-nums">
+                <sup className="mr-0.5 font-sans text-[0.6em] font-semibold text-ink-muted tabular-nums">
                   {v.label}
                 </sup>
                 <SpeechText
@@ -74,7 +74,7 @@ export function PassageReader({
       {refs.map((ref, i) => {
         if (!isValidRef(ref))
           return (
-            <li key={ref} className="font-sans text-sm text-fg-muted">
+            <li key={ref} className="font-sans text-sm text-ink-muted">
               {ref}
             </li>
           );
@@ -85,7 +85,7 @@ export function PassageReader({
             <Disclosure
               title={
                 <span className="inline-flex items-center gap-2">
-                  <BookOpen aria-hidden className="size-4 text-fg-muted" />
+                  <BookOpen aria-hidden className="size-4 text-ink-muted" />
                   Read the full passage
                 </span>
               }
@@ -106,7 +106,7 @@ export function PassageReader({
                         />
                         <span
                           title={t.credit}
-                          className="block px-3 py-1 transition-colors peer-checked:bg-fill-strong peer-checked:text-fg-inverse peer-focus-visible:outline-2 peer-focus-visible:-outline-offset-2 hover:bg-surface-sunken peer-checked:hover:bg-fill-strong"
+                          className="block px-3 py-1 transition-colors peer-checked:bg-ink peer-checked:text-on-ink peer-focus-visible:outline-2 peer-focus-visible:-outline-offset-2 hover:bg-surface-sunken peer-checked:hover:bg-ink"
                         >
                           {t.id}
                         </span>
@@ -126,7 +126,7 @@ export function PassageReader({
                         getChapter(t.id, book, ch),
                       )}
                     />
-                    <p className="mt-4 font-sans text-xs text-fg-muted">
+                    <p className="mt-4 font-sans text-xs text-ink-muted">
                       {t.credit} ({t.id})
                     </p>
                   </div>

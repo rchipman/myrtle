@@ -47,7 +47,7 @@ function Segmented<T extends string>({
         <span id={`${id}-l`} className="text-sm font-semibold">
           {label}
         </span>
-        <span aria-hidden className="text-xs text-fg-muted">
+        <span aria-hidden className="text-xs text-ink-muted">
           {valueLabel}
         </span>
       </div>
@@ -64,7 +64,7 @@ function Segmented<T extends string>({
             />
             <span
               style={o.style}
-              className="flex min-h-11 cursor-pointer items-center justify-center rounded-[0.6rem] px-2 text-center text-sm text-fg-muted transition-colors peer-checked:bg-fill-strong peer-checked:font-semibold peer-checked:text-fg-inverse peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-fg hover:text-fg peer-checked:hover:text-fg-inverse"
+              className="flex min-h-11 cursor-pointer items-center justify-center rounded-[0.6rem] px-2 text-center text-sm text-ink-muted transition-colors peer-checked:bg-ink peer-checked:font-semibold peer-checked:text-on-ink peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-fg hover:text-fg peer-checked:hover:text-on-ink"
             >
               {o.label}
             </span>
@@ -72,7 +72,7 @@ function Segmented<T extends string>({
         ))}
       </div>
       {hint && (
-        <p id={`${id}-h`} className="mt-1.5 text-xs text-fg-muted">
+        <p id={`${id}-h`} className="mt-1.5 text-xs text-ink-muted">
           {hint}
         </p>
       )}
@@ -106,30 +106,26 @@ function Switch({
         <span id={`${id}-l`} className="text-sm font-semibold">
           {label}
         </span>
-        <span className="flex items-center gap-2 text-xs text-fg-muted">
+        <span className="flex items-center gap-2 text-xs text-ink-muted">
           {checked ? "On" : "Off"}
           <span
             aria-hidden
             className={cn(
               "relative h-6 w-10 rounded-full border transition-colors",
-              checked
-                ? "border-fill-strong bg-fill-strong"
-                : "border-rule-strong bg-surface",
+              checked ? "border-ink bg-ink" : "border-rule-strong bg-surface",
             )}
           >
             <span
               className={cn(
                 "absolute top-0.5 size-4.5 rounded-full transition-[left]",
-                checked
-                  ? "left-[1.1rem] bg-fg-inverse"
-                  : "left-0.5 bg-fg-muted",
+                checked ? "left-[1.1rem] bg-on-ink" : "left-0.5 bg-ink-muted",
               )}
             />
           </span>
         </span>
       </button>
       {hint && (
-        <p id={`${id}-h`} className="mt-1.5 text-xs text-fg-muted">
+        <p id={`${id}-h`} className="mt-1.5 text-xs text-ink-muted">
           {hint}
         </p>
       )}
@@ -150,14 +146,14 @@ function SizeControl({
   const step = (d: number) =>
     onChange(Math.min(max, Math.max(min, size + d)) as ReadingSettings["size"]);
   const btn =
-    "inline-flex size-11 shrink-0 items-center justify-center rounded-xl border border-rule disabled:cursor-not-allowed disabled:opacity-40 enabled:hover:border-fg-muted";
+    "inline-flex size-11 shrink-0 items-center justify-center rounded-xl border border-rule disabled:cursor-not-allowed disabled:opacity-40 enabled:hover:border-ink-muted";
   return (
     <div role="group" aria-labelledby={`${id}-l`}>
       <div className="mb-1.5 flex items-baseline justify-between gap-3">
         <span id={`${id}-l`} className="text-sm font-semibold">
           Text size
         </span>
-        <span aria-live="polite" className="text-xs text-fg-muted">
+        <span aria-live="polite" className="text-xs text-ink-muted">
           {size} of {max}
         </span>
       </div>
@@ -178,9 +174,9 @@ function SizeControl({
               className={cn(
                 "rounded-full",
                 n === size
-                  ? "size-3 bg-fill-strong"
+                  ? "size-3 bg-ink"
                   : n < size
-                    ? "size-2 bg-fg-muted"
+                    ? "size-2 bg-ink-muted"
                     : "size-2 bg-rule-strong",
               )}
             />
@@ -381,7 +377,7 @@ export function ReadingSettings({ className }: { className?: string }) {
         aria-expanded={open}
         onClick={show}
         className={cn(
-          "inline-flex min-h-11 min-w-11 items-center justify-center rounded-full border border-rule px-3 transition-colors hover:border-fg-muted",
+          "inline-flex min-h-11 min-w-11 items-center justify-center rounded-full border border-rule px-3 transition-colors hover:border-ink-muted",
           className,
         )}
       >
@@ -412,7 +408,7 @@ export function ReadingSettings({ className }: { className?: string }) {
               <button
                 type="button"
                 onClick={resetAll}
-                className="inline-flex min-h-11 items-center rounded-lg px-3 text-sm underline underline-offset-4 hover:text-fg-muted"
+                className="inline-flex min-h-11 items-center rounded-lg px-3 text-sm underline underline-offset-4 hover:text-ink-muted"
               >
                 Reset
               </button>

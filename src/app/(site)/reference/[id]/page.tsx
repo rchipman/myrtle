@@ -37,7 +37,7 @@ export async function generateMetadata({
 export const instant = false;
 
 const HEADING =
-  "mb-3 font-sans text-xs font-semibold tracking-[0.14em] text-fg-muted uppercase";
+  "mb-3 font-sans text-xs font-semibold tracking-[0.14em] text-ink-muted uppercase";
 
 export default async function Page({ params }: PageProps<"/reference/[id]">) {
   const entry = visibleReferenceEntry((await params).id);
@@ -53,28 +53,28 @@ export default async function Page({ params }: PageProps<"/reference/[id]">) {
       <article className="mt-6 max-w-3xl">
         <ReadingSurface>
           <header>
-            <p className="flex flex-wrap items-center gap-x-2 gap-y-1 font-sans text-xs font-medium tracking-[0.14em] text-fg-muted uppercase">
+            <p className="flex flex-wrap items-center gap-x-2 gap-y-1 font-sans text-xs font-medium tracking-[0.14em] text-ink-muted uppercase">
               <span>Then &amp; Now · {THEN_NOW_KIND_LABEL[entry.kind]}</span>
               {entry.status === "draft" && <DraftTag />}
             </p>
             <h1 className="mt-2 font-read text-read-3 leading-read-tight font-medium text-balance first-letter:uppercase">
               {entry.term}
             </h1>
-            <p className="mt-3 font-sans text-base text-fg-muted">
+            <p className="mt-3 font-sans text-base text-ink-muted">
               {entry.summary}
             </p>
           </header>
 
           {modern && (
             <dl className="mt-6 rounded-xl border border-rule bg-surface p-4 font-sans">
-              <dt className="text-xs tracking-[0.12em] text-fg-muted uppercase">
+              <dt className="text-xs tracking-[0.12em] text-ink-muted uppercase">
                 Today, about
               </dt>
               <dd className="mt-1 font-read text-2xl leading-snug">
                 {modern.assumed}
               </dd>
               {modern.range && (
-                <dd className="mt-1 text-sm text-fg-muted">
+                <dd className="mt-1 text-sm text-ink-muted">
                   {rangeSentence(modern.range)}
                 </dd>
               )}

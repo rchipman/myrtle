@@ -271,7 +271,7 @@ export default function DesignPage() {
         >
           <div className="mb-4 flex items-center gap-3 font-sans text-sm">
             <ReadingSettings />
-            <span className="text-fg-muted">
+            <span className="text-ink-muted">
               Open it and change anything; both panels update live.
             </span>
           </div>

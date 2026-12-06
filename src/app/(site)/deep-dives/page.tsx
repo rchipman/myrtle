@@ -37,7 +37,7 @@ export default function Page() {
         <h1 className="font-read text-read-3 leading-read-tight font-medium">
           Deep dives
         </h1>
-        <p className="mt-3 font-sans text-base text-fg-muted">
+        <p className="mt-3 font-sans text-base text-ink-muted">
           One subject, all the way down: what the Bible says, what history can
           and cannot tell us, where it happened, and what it has meant since.
           Short checks run all the way through. Get every one right to earn the
@@ -56,7 +56,7 @@ export default function Page() {
           <li key={dive.id}>
             <Link
               href={`/deep-dives/${dive.id}`}
-              className="block rounded-xl border border-rule bg-surface transition-colors hover:border-fg-muted"
+              className="block rounded-xl border border-rule bg-surface transition-colors hover:border-ink-muted"
             >
               <DiveArtFigure art={dive.hero} shape="card" />
               <span className="flex items-start gap-4 p-5">
@@ -70,7 +70,7 @@ export default function Page() {
                     </span>
                     {dive.status === "draft" && <DraftTag />}
                   </span>
-                  <span className="mt-1 block font-sans text-[0.9375rem] text-fg-muted">
+                  <span className="mt-1 block font-sans text-[0.9375rem] text-ink-muted">
                     {dive.dek}
                   </span>
                   <span className="mt-2 block font-ui text-sm text-ink-muted">

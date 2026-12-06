@@ -8,7 +8,13 @@ import { SheetClose } from "./then-now-chip";
 import { KIND_LABEL } from "@/lib/entity-kind";
 
 /** An entity as a mention card shows it; `key` is its glossary anchor. */
-export type MentionView = EntityView & { key: string };
+export type MentionView = EntityView & {
+  key: string;
+  /** What it is, when the kind's own label doesn't fit ("People", "Spirit or god"). */
+  label?: string;
+  /** Whether it has a glossary entry to link to (default yes). */
+  glossary?: boolean;
+};
 
 /**
  * A name in the prose (a person, place, object or concept the idea is
@@ -61,7 +67,7 @@ export function MentionChip({
           />
           <span className="min-w-0 flex-1">
             <span className="flex items-center text-[0.6875rem] tracking-[0.12em] text-ink-muted uppercase">
-              {KIND_LABEL[view.kind]}
+              {view.label ?? KIND_LABEL[view.kind]}
               <SheetClose popId={popId} />
             </span>
             <span
@@ -81,13 +87,15 @@ export function MentionChip({
         {view.original && (
           <OriginalName original={view.original} className="mt-2" />
         )}
-        <Link
-          href={`/glossary#${view.key}`}
-          className="mt-3 inline-flex items-center gap-1 font-medium underline decoration-rule-strong underline-offset-2 hover:decoration-ink"
-        >
-          In the glossary
-          <ArrowRight aria-hidden className="size-3.5" />
-        </Link>
+        {view.glossary !== false && (
+          <Link
+            href={`/glossary#${view.key}`}
+            className="mt-3 inline-flex items-center gap-1 font-medium underline decoration-rule-strong underline-offset-2 hover:decoration-ink"
+          >
+            In the glossary
+            <ArrowRight aria-hidden className="size-3.5" />
+          </Link>
+        )}
         {view.dive && (
           <Link
             href={`/deep-dives/${view.dive}`}

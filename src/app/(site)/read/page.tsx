@@ -26,7 +26,14 @@ export default function Page() {
           >
             The glossary
           </Link>{" "}
-          has everyone and everything, A to Z.
+          has everyone and everything, A to Z. Or read{" "}
+          <Link
+            href="/bible"
+            className="text-ink underline decoration-rule-strong underline-offset-4 hover:decoration-ink"
+          >
+            the Bible itself
+          </Link>
+          , chapter by chapter.
         </p>
       </header>
       <Bookshelf groups={shelfGroups()} />

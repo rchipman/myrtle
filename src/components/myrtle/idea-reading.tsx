@@ -61,7 +61,7 @@ export function IdeaReading({
       <article className="mt-6">
         <ReadingSurface>
           <header className="max-w-3xl">
-            <p className="flex flex-wrap items-center gap-x-2 gap-y-1 font-sans text-xs font-medium tracking-[0.14em] text-fg-muted uppercase">
+            <p className="flex flex-wrap items-center gap-x-2 gap-y-1 font-sans text-xs font-medium tracking-[0.14em] text-ink-muted uppercase">
               <span>
                 {book.title}
                 {arc && ` · ${arc.title}`}
@@ -92,7 +92,7 @@ export function IdeaReading({
           <section aria-labelledby="tagged" className="mt-10 max-w-3xl">
             <h2
               id="tagged"
-              className="font-sans text-xs font-semibold tracking-[0.14em] text-fg-muted uppercase"
+              className="font-sans text-xs font-semibold tracking-[0.14em] text-ink-muted uppercase"
             >
               In this idea
             </h2>

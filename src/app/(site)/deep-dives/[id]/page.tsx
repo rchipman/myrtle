@@ -104,7 +104,7 @@ export async function generateMetadata({
 export const instant = false;
 
 const OVERLINE =
-  "flex flex-wrap items-center gap-x-2 gap-y-1 font-sans text-xs font-medium tracking-[0.14em] text-fg-muted uppercase";
+  "flex flex-wrap items-center gap-x-2 gap-y-1 font-sans text-xs font-medium tracking-[0.14em] text-ink-muted uppercase";
 
 export default async function Page({ params }: PageProps<"/deep-dives/[id]">) {
   const found = find((await params).id);
@@ -200,7 +200,7 @@ export default async function Page({ params }: PageProps<"/deep-dives/[id]">) {
                   )}
                 </p>
               )}
-              <p className="mt-3 font-sans text-base text-fg-muted">
+              <p className="mt-3 font-sans text-base text-ink-muted">
                 {dive.dek}
               </p>
               {award && (
@@ -216,7 +216,7 @@ export default async function Page({ params }: PageProps<"/deep-dives/[id]">) {
           <nav aria-labelledby="dive-contents" className="mt-8">
             <h2
               id="dive-contents"
-              className="font-sans text-xs font-semibold tracking-[0.14em] text-fg-muted uppercase"
+              className="font-sans text-xs font-semibold tracking-[0.14em] text-ink-muted uppercase"
             >
               In this deep dive
             </h2>

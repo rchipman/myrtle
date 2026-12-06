@@ -55,7 +55,7 @@ const refLabel = (ref: string) => (isValidRef(ref) ? formatRef(ref) : ref);
 const verses = (ref: string) => (isValidRef(ref) ? expandRef(ref).length : 1);
 
 const OVERLINE =
-  "font-sans text-xs font-semibold tracking-[0.14em] text-fg-muted uppercase";
+  "font-sans text-xs font-semibold tracking-[0.14em] text-ink-muted uppercase";
 
 /**
  * The whole page depends on the URL, so there is no shared shell to prefetch; opting out
@@ -132,7 +132,7 @@ export default async function Page({ params }: PageProps<"/read/[book]">) {
         )}
         <div className="mt-(--space-5) grid gap-(--space-5) lg:grid-cols-[minmax(0,1fr)_auto] lg:items-end">
           <div className="max-w-3xl">
-            <p className="flex flex-wrap items-center gap-x-2 gap-y-1 font-sans text-xs font-medium tracking-[0.14em] text-fg-muted uppercase">
+            <p className="flex flex-wrap items-center gap-x-2 gap-y-1 font-sans text-xs font-medium tracking-[0.14em] text-ink-muted uppercase">
               <span>{GENRE_LABEL[book.genre]}</span>
               <span aria-hidden>·</span>
               <span>{book.readingMinutes} min read</span>
@@ -151,7 +151,7 @@ export default async function Page({ params }: PageProps<"/read/[book]">) {
             <h1 className="mt-2 font-read text-read-4 leading-read-tight font-medium text-balance">
               {book.title}
             </h1>
-            <p className="mt-3 font-read text-read-1 leading-read text-pretty text-fg-muted">
+            <p className="mt-3 font-read text-read-1 leading-read text-pretty text-ink-muted">
               {book.bigIdea}
             </p>
             {catalogBook && <BookProgressLine book={catalogBook} />}
@@ -305,7 +305,7 @@ export default async function Page({ params }: PageProps<"/read/[book]">) {
                 {arc.title}
               </h2>
               {arc.summary && (
-                <p className="mt-2 font-read text-read--1 leading-read text-fg-muted">
+                <p className="mt-2 font-read text-read--1 leading-read text-ink-muted">
                   {arc.summary}
                 </p>
               )}
@@ -321,7 +321,7 @@ export default async function Page({ params }: PageProps<"/read/[book]">) {
             </div>
 
             {partIdeas.length === 0 ? (
-              <p className="font-sans text-sm text-fg-muted">
+              <p className="font-sans text-sm text-ink-muted">
                 Ideas for this part are on the way.
               </p>
             ) : (
@@ -337,7 +337,7 @@ export default async function Page({ params }: PageProps<"/read/[book]">) {
                       aria-label={`${idea.title}: read in focus mode`}
                       className="idea-row group grid grid-cols-[2.25rem_minmax(0,1fr)_auto] items-baseline gap-x-(--space-3) rounded-sm px-2 py-(--space-3) transition-colors hover:bg-surface-sunken/60 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus"
                     >
-                      <span className="text-right font-read text-read-1 text-fg-muted tabular-nums">
+                      <span className="text-right font-read text-read-1 text-ink-muted tabular-nums">
                         {++counter}
                       </span>
                       <span>
@@ -345,7 +345,7 @@ export default async function Page({ params }: PageProps<"/read/[book]">) {
                           {idea.title}
                           {idea.status === "draft" && <DraftTag />}
                         </span>
-                        <span className="mt-1 block font-read text-read--1 leading-snug text-fg-muted">
+                        <span className="mt-1 block font-read text-read--1 leading-snug text-ink-muted">
                           {teaser(idea.body[0])}
                         </span>
                         <IdeaStatus idea={idea.id} quiz={quizFor(idea.id)} />

@@ -10,7 +10,7 @@ export function DiveViews({
 }) {
   return (
     <div className="mt-8">
-      <p className="font-sans text-xs font-semibold tracking-[0.14em] text-fg-muted uppercase">
+      <p className="font-sans text-xs font-semibold tracking-[0.14em] text-ink-muted uppercase">
         How traditions read it
       </p>
       <ul className="mt-3 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">

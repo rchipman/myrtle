@@ -43,7 +43,7 @@ export function Disclosure({
         />
         <span>{title}</span>
         {hint && (
-          <span className="ml-auto text-sm font-normal text-fg-muted">
+          <span className="ml-auto text-sm font-normal text-ink-muted">
             {hint}
           </span>
         )}

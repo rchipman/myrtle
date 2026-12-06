@@ -59,7 +59,7 @@ export function sourcesById(ids: string[]): Source[] {
   return ids.flatMap((id) => all.get(id) ?? []);
 }
 
-function toEntityView(e: Entity): EntityView {
+export function toEntityView(e: Entity): EntityView {
   return {
     id: e.id,
     kind: e.kind,

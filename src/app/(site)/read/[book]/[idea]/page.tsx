@@ -90,11 +90,11 @@ export default async function Page({
           <Link
             href={`${base}/${prev.id}`}
             rel="prev"
-            className="group flex items-start gap-3 rounded-xl border border-rule bg-surface p-4 transition-colors hover:border-fg-muted"
+            className="group flex items-start gap-3 rounded-xl border border-rule bg-surface p-4 transition-colors hover:border-ink-muted"
           >
             <ArrowLeft aria-hidden className="mt-1 size-4 shrink-0" />
             <span>
-              <span className="block font-sans text-xs tracking-[0.12em] text-fg-muted uppercase">
+              <span className="block font-sans text-xs tracking-[0.12em] text-ink-muted uppercase">
                 Previous idea
               </span>
               <span className="mt-0.5 block font-serif text-lg leading-snug">
@@ -109,10 +109,10 @@ export default async function Page({
           <Link
             href={`${base}/${next.id}`}
             rel="next"
-            className="group flex items-start justify-end gap-3 rounded-xl border border-rule bg-surface p-4 text-right transition-colors hover:border-fg-muted"
+            className="group flex items-start justify-end gap-3 rounded-xl border border-rule bg-surface p-4 text-right transition-colors hover:border-ink-muted"
           >
             <span>
-              <span className="block font-sans text-xs tracking-[0.12em] text-fg-muted uppercase">
+              <span className="block font-sans text-xs tracking-[0.12em] text-ink-muted uppercase">
                 Next idea
               </span>
               <span className="mt-0.5 block font-serif text-lg leading-snug">
@@ -124,10 +124,10 @@ export default async function Page({
         ) : (
           <Link
             href={base}
-            className="flex items-start justify-end gap-3 rounded-xl border border-rule bg-surface p-4 text-right transition-colors hover:border-fg-muted"
+            className="flex items-start justify-end gap-3 rounded-xl border border-rule bg-surface p-4 text-right transition-colors hover:border-ink-muted"
           >
             <span>
-              <span className="block font-sans text-xs tracking-[0.12em] text-fg-muted uppercase">
+              <span className="block font-sans text-xs tracking-[0.12em] text-ink-muted uppercase">
                 The last idea in this book
               </span>
               <span className="mt-0.5 block font-serif text-lg leading-snug">

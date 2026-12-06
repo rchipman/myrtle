@@ -291,15 +291,20 @@ function main() {
     const kind = kindOf(h[8] ?? "");
     const refs = refsOf.get(r.key)!;
     const name = displayName(r.key);
+    // The text often names a mountain alone ("the land of Moriah").
+    const bare =
+      /_Mount@/.test(r.key) && !name.startsWith("Mount of")
+        ? [r.key.split("_Mount@")[0].replace(/_/g, " ")]
+        : [];
     const aliases = [
-      ...new Set(
-        r.subs
+      ...new Set([
+        ...r.subs
           .filter((s) => !/alt\.? (meaning|Tags)/.test(s[0]))
           .map((s) => (s[1]?.includes("|") ? s[1].split("|")[0].trim() : ""))
-          .map(displayName)
-          .filter((a) => a && a !== name),
-      ),
-    ];
+          .map(displayName),
+        ...bare,
+      ]),
+    ].filter((a) => a && a !== name);
     const named = r.subs.find((s) => /«.+=/.test(s[2] ?? ""));
     const e: NameEntity = {
       id: r.key,

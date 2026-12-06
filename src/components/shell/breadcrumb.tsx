@@ -8,7 +8,7 @@ export function Breadcrumb({
   items: Array<{ label: string; href?: string }>;
 }) {
   return (
-    <nav aria-label="Breadcrumb" className="font-sans text-sm text-fg-muted">
+    <nav aria-label="Breadcrumb" className="font-sans text-sm text-ink-muted">
       <ol className="flex flex-wrap items-center gap-x-2 gap-y-1">
         {items.map((item, i) => {
           const last = i === items.length - 1;
@@ -29,7 +29,7 @@ export function Breadcrumb({
                 )}
               </li>
               {!last && (
-                <li aria-hidden className="text-fg-subtle">
+                <li aria-hidden className="text-ink-faint">
                   /
                 </li>
               )}
