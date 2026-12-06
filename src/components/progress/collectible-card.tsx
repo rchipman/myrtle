@@ -1,5 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
+import { ArrowRight } from "lucide-react";
 import type { CSSProperties } from "react";
 import { Sprig } from "@/components/myrtle/ornament";
 import { SpeechText } from "@/components/myrtle/speech-text";
@@ -26,12 +27,6 @@ function edge(strength: number): CSSProperties | undefined {
   };
 }
 
-/** Manuscript ruling: faint hairlines, as a scribe rules a page before writing. */
-const RULED: CSSProperties = {
-  backgroundImage:
-    "repeating-linear-gradient(to bottom, transparent 0 1.75rem, color-mix(in srgb, var(--rule) 60%, transparent) 1.75rem calc(1.75rem + 1px))",
-};
-
 const HEADING = {
   h2: "h2",
   h3: "h3",
@@ -47,8 +42,9 @@ const HEADING = {
  * quiet ink dot, never red. The title links to the idea and the link covers
  * the whole card, so a tap anywhere opens it.
  *
- * Not yet collected, it shows a quiet ruled back with its title and an
- * invitation to answer the idea's questions.
+ * Not yet collected, it shows a quiet plain back with its title and an
+ * invitation to answer the idea's questions, opening the idea in focus
+ * reading (its cards, then its questions).
  */
 export function CollectibleCard({
   face,
@@ -69,13 +65,12 @@ export function CollectibleCard({
   if (!collected)
     return (
       <article
-        style={RULED}
         className={cn(
-          "flex h-full flex-col items-center justify-center gap-3 rounded-md border border-dashed border-rule-strong bg-surface px-5 py-6 text-center",
+          "flex h-full flex-col items-center justify-center gap-2 rounded-md border border-dashed border-rule-strong bg-surface-sunken/40 px-5 py-6 text-center",
           className,
         )}
       >
-        <Sprig className="opacity-70" />
+        <Sprig className="opacity-60" />
         <H className="font-reading text-lg leading-snug text-ink-muted">
           {face.title}
           <span className="sr-only"> (not yet collected)</span>
@@ -84,10 +79,11 @@ export function CollectibleCard({
           Answer this idea&apos;s questions to collect it.
         </p>
         <Link
-          href={face.href}
-          className="font-ui text-sm underline underline-offset-4 hover:text-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus"
+          href={`/read/${face.book}/open/${face.idea}`}
+          className="mt-2 inline-flex min-h-10 items-center gap-1.5 rounded-pill border border-rule-strong px-4 font-ui text-sm text-ink transition-colors hover:border-ink hover:bg-ink/5 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus"
         >
           Open the idea
+          <ArrowRight aria-hidden className="size-3.5" />
           <span className="sr-only">: {face.title}</span>
         </Link>
       </article>

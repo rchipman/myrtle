@@ -294,7 +294,7 @@ function Road({ j, data }: { j: Journey; data: JourneyData }) {
     <section aria-labelledby="road">
       <RuledHeading id="road">The road</RuledHeading>
       <ol
-        className="mt-6 flex gap-2 overflow-x-auto pb-4"
+        className="mt-6 -mx-2 flex gap-2 overflow-x-auto px-2 pt-2 pb-4"
         tabIndex={0}
         aria-label="Stations"
       >
