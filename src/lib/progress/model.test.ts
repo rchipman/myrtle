@@ -32,6 +32,7 @@ const GOOD: ProgressState = {
   v: 1,
   reads: [READ],
   answers: [ANSWER],
+  milestones: [],
   lastViewed: {
     kind: "idea",
     id: "ruth/loyal",

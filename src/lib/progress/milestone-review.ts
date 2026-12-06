@@ -1,0 +1,223 @@
+/**
+ * Builds one milestone review sitting from the reader's collected cards,
+ * weighted to the weakest. Pure and seeded: the same seed gives the same
+ * sitting, and each retake uses a new seed for a fresh draw.
+ *
+ * Three item shapes, all from existing content:
+ *  - verse:    the card's verse; which idea is it from?
+ *  - summary:  the card's summary; which verse goes with it?
+ *  - question: one question from the idea's own quiz.
+ */
+
+export type CardFace = {
+  idea: string;
+  book: string;
+  bookTitle: string;
+  title: string;
+  summary: string;
+  verse: { text: string; refLabel: string };
+  href: string;
+  questions: Array<{
+    quiz: string;
+    id: string;
+    prompt: string;
+    choices: string[];
+    answer: number;
+    explanation: string;
+    refLabel: string;
+  }>;
+};
+
+export type ReviewItem = {
+  key: string;
+  idea: string;
+  kind: "verse" | "summary" | "question";
+  prompt: string;
+  /** For "verse" items, the verse's reference under the prompt. */
+  promptRef?: string;
+  choices: string[];
+  answer: number;
+  /** Shown after answering: where the answer comes from. */
+  explanation: string;
+  /** Set for "question" items, so the answer also feeds spaced review. */
+  quiz?: { quiz: string; q: string };
+};
+
+export const REVIEW_MIN_ITEMS = 5;
+export const REVIEW_MAX_ITEMS = 8;
+
+/** A small seeded PRNG (mulberry32 over a string hash). */
+export function seeded(seed: string): () => number {
+  let h = 1779033703 ^ seed.length;
+  for (let i = 0; i < seed.length; i++) {
+    h = Math.imul(h ^ seed.charCodeAt(i), 3432918353);
+    h = (h << 13) | (h >>> 19);
+  }
+  let a = h >>> 0;
+  return () => {
+    a = (a + 0x6d2b79f5) | 0;
+    let t = Math.imul(a ^ (a >>> 15), 1 | a);
+    t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
+    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+  };
+}
+
+function shuffle<T>(xs: T[], rand: () => number): T[] {
+  const a = [...xs];
+  for (let i = a.length - 1; i > 0; i--) {
+    const j = Math.floor(rand() * (i + 1));
+    [a[i], a[j]] = [a[j], a[i]];
+  }
+  return a;
+}
+
+/** Weighted order without replacement: heavier items tend to come first. */
+function weightedOrder<T>(
+  xs: T[],
+  weight: (x: T) => number,
+  rand: () => number,
+): T[] {
+  return xs
+    .map((x) => ({ x, k: Math.pow(rand(), 1 / Math.max(0.01, weight(x))) }))
+    .sort((a, b) => b.k - a.k)
+    .map((e) => e.x);
+}
+
+/** Three other cards for wrong choices: collected ones first, then any. */
+function distractors(
+  card: CardFace,
+  collected: CardFace[],
+  all: CardFace[],
+  rand: () => number,
+): CardFace[] {
+  const others = (list: CardFace[]) => list.filter((c) => c.idea !== card.idea);
+  const pool = [
+    ...shuffle(others(collected), rand),
+    ...shuffle(
+      others(all).filter((c) => !collected.some((x) => x.idea === c.idea)),
+      rand,
+    ),
+  ];
+  return pool.slice(0, 3);
+}
+
+function withChoices(
+  right: string,
+  wrong: string[],
+  rand: () => number,
+): { choices: string[]; answer: number } {
+  const choices = shuffle([right, ...wrong], rand);
+  return { choices, answer: choices.indexOf(right) };
+}
+
+/**
+ * One sitting: between REVIEW_MIN_ITEMS and REVIEW_MAX_ITEMS items (fewer only
+ * when the cards can't make that many different items). `weakness` maps idea
+ * to weight (from cardStandings); `all` supplies wrong choices.
+ */
+export function buildReview({
+  collected,
+  all,
+  weakness,
+  seed,
+}: {
+  collected: CardFace[];
+  all: CardFace[];
+  weakness: Map<string, number>;
+  seed: string;
+}): ReviewItem[] {
+  const rand = seeded(seed);
+  const size = Math.min(
+    REVIEW_MAX_ITEMS,
+    Math.max(REVIEW_MIN_ITEMS, collected.length),
+  );
+  const order = weightedOrder(
+    collected,
+    (c) => weakness.get(c.idea) ?? 1,
+    rand,
+  );
+  const used = new Set<string>();
+  const items: ReviewItem[] = [];
+  const make = (
+    card: CardFace,
+    kind: ReviewItem["kind"],
+  ): ReviewItem | null => {
+    if (kind === "question") {
+      const q = shuffle(card.questions, rand).find(
+        (x) => !used.has(`${card.idea}|q|${x.id}`),
+      );
+      if (!q) return null;
+      return {
+        key: `${card.idea}|q|${q.id}`,
+        idea: card.idea,
+        kind,
+        prompt: q.prompt,
+        choices: q.choices,
+        answer: q.answer,
+        explanation: `${q.explanation} See ${q.refLabel}.`,
+        quiz: { quiz: q.quiz, q: q.id },
+      };
+    }
+    const key = `${card.idea}|${kind}`;
+    if (used.has(key)) return null;
+    const wrong = distractors(card, collected, all, rand);
+    if (wrong.length === 0) return null;
+    if (kind === "verse")
+      return {
+        key,
+        idea: card.idea,
+        kind,
+        prompt: card.verse.text,
+        promptRef: `${card.verse.refLabel} (BSB)`,
+        ...withChoices(
+          card.title,
+          wrong.map((c) => c.title),
+          rand,
+        ),
+        explanation: `This verse is on the card “${card.title}” (${card.bookTitle}).`,
+      };
+    return {
+      key,
+      idea: card.idea,
+      kind,
+      prompt: card.summary,
+      ...withChoices(
+        `${card.verse.text} (${card.verse.refLabel})`,
+        wrong.map((c) => `${c.verse.text} (${c.verse.refLabel})`),
+        rand,
+      ),
+      explanation: `That's the verse on the card “${card.title}”, ${card.verse.refLabel}.`,
+    };
+  };
+  const kinds: ReviewItem["kind"][] = ["verse", "summary", "question"];
+  for (let round = 0; round < kinds.length && items.length < size; round++) {
+    for (const card of order) {
+      if (items.length >= size) break;
+      const start = Math.floor(rand() * kinds.length);
+      for (let k = 0; k < kinds.length; k++) {
+        const kind = kinds[(start + k + round) % kinds.length];
+        const item = make(card, kind);
+        if (!item) continue;
+        used.add(item.key);
+        items.push(item);
+        break;
+      }
+    }
+  }
+  return items;
+}
+
+/** The ideas shown and missed in a finished sitting, for its record. */
+export function sittingResult(
+  items: ReviewItem[],
+  picked: Record<string, number>,
+) {
+  const shown = [...new Set(items.map((i) => i.idea))];
+  const missed = [
+    ...new Set(
+      items.filter((i) => picked[i.key] !== i.answer).map((i) => i.idea),
+    ),
+  ];
+  const right = items.filter((i) => picked[i.key] === i.answer).length;
+  return { shown, missed, right, total: items.length };
+}

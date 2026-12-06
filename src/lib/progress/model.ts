@@ -53,10 +53,33 @@ export const ViewRecord = z.object({
 });
 export type ViewRecord = z.infer<typeof ViewRecord>;
 
+/**
+ * One sitting of a milestone review ("station:ur", "cards:10", "book:ruth").
+ * Kept for every sitting, passed or not: the latest pass opens the way on,
+ * and `shown`/`missed` drive each card's strength and "practice" mark.
+ */
+export const MilestoneRecord = z.object({
+  milestone: z
+    .string()
+    .regex(/^[a-z]+:[a-z0-9-]+$/)
+    .max(80),
+  right: z.number().int().nonnegative(),
+  total: z.number().int().positive(),
+  /** Ideas whose cards were in this sitting. */
+  shown: z.array(Slug).max(40),
+  /** Ideas with at least one item answered wrong. */
+  missed: z.array(Slug).max(40),
+  at: At,
+  day: Day,
+});
+export type MilestoneRecord = z.infer<typeof MilestoneRecord>;
+
 export const ProgressState = z.object({
   v: z.literal(PROGRESS_VERSION),
   reads: z.array(ReadRecord),
   answers: z.array(AnswerRecord),
+  /** Added after v1 shipped as drafts; optional so earlier files still read. */
+  milestones: z.array(MilestoneRecord).default([]),
   lastViewed: ViewRecord.nullable(),
   /** Celebrations already shown: "station:ur", "award:seven-days" → when. */
   seen: z.record(z.string().max(80), At),
@@ -67,6 +90,7 @@ export const EMPTY_PROGRESS: ProgressState = Object.freeze({
   v: PROGRESS_VERSION,
   reads: [],
   answers: [],
+  milestones: [],
   lastViewed: null,
   seen: {},
 }) as ProgressState;
@@ -107,6 +131,7 @@ export function parseStored(raw: string | null | undefined): {
       v: PROGRESS_VERSION,
       reads: keepValid(ReadRecord, v.reads),
       answers: keepValid(AnswerRecord, v.answers),
+      milestones: keepValid(MilestoneRecord, v.milestones),
       lastViewed: lastViewed.success ? lastViewed.data : null,
       seen: seen.success ? seen.data : {},
     }),
@@ -128,11 +153,15 @@ export function normalize(s: ProgressState): ProgressState {
   }
   const answers = new Map<string, AnswerRecord>();
   for (const a of s.answers) answers.set(`${a.quiz}|${a.q}|${a.at}`, a);
+  const milestones = new Map<string, MilestoneRecord>();
+  for (const m of s.milestones ?? [])
+    milestones.set(`${m.milestone}|${m.at}`, m);
   const byTime = <T extends { at: number }>(a: T, b: T) => a.at - b.at;
   return {
     v: PROGRESS_VERSION,
     reads: [...reads.values()].sort(byTime),
     answers: [...answers.values()].sort(byTime),
+    milestones: [...milestones.values()].sort(byTime),
     lastViewed: s.lastViewed,
     seen: s.seen,
   };
@@ -158,6 +187,7 @@ export function mergeProgress(
     v: PROGRESS_VERSION,
     reads: [...a.reads, ...b.reads],
     answers: [...a.answers, ...b.answers],
+    milestones: [...a.milestones, ...b.milestones],
     lastViewed,
     seen,
   });
@@ -219,7 +249,8 @@ export function parseImportFile(text: string): ImportResult {
   const p = v.progress;
   if (
     (Array.isArray(p.reads) && p.reads.length > MAX_RECORDS) ||
-    (Array.isArray(p.answers) && p.answers.length > MAX_RECORDS)
+    (Array.isArray(p.answers) && p.answers.length > MAX_RECORDS) ||
+    (Array.isArray(p.milestones) && p.milestones.length > MAX_RECORDS)
   )
     return { ok: false, error: "This file has too many records." };
   const r = ProgressState.safeParse(p);

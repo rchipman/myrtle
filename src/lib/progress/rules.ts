@@ -14,6 +14,7 @@
  *    schedule. Each right answer to a due question earns XP.review.
  *  - Active days: a day with any read credit or answer. XP.activeDay each.
  *  - Book complete: every key idea in the book read. XP.bookComplete.
+ *  - Milestone review passed (see milestones.ts): XP.milestone, first pass only.
  */
 import type { Award, Station } from "@/lib/content/schema";
 import { addDays, daysBetween, weekStart, type Day } from "./dates";
@@ -27,7 +28,11 @@ export const XP = {
   review: 4,
   activeDay: 2,
   bookComplete: 25,
+  milestone: 15,
 } as const;
+
+/** A milestone review is passed with at least this share right. */
+export const PASS_SHARE = 0.8;
 
 /** Days until the next review, for boxes 1–4. */
 export const REVIEW_INTERVALS = [1, 3, 7, 21] as const;
@@ -41,6 +46,8 @@ export type CatalogBook = {
   ideas: string[];
   /** Every question in the book's quizzes, idea quizzes and the review quiz. */
   questions: Array<{ quiz: string; q: string }>;
+  /** Collectible cards: ideas with an idea quiz, and that quiz's question ids. */
+  cards?: Array<{ idea: string; quiz: string; questions: string[] }>;
 };
 export type Catalog = { books: CatalogBook[] };
 
@@ -258,8 +265,13 @@ export type XpBreakdown = {
   reviews: number;
   days: number;
   books: number;
+  milestones: number;
   total: number;
 };
+
+/** A milestone review sitting that passed. */
+export const isPass = (m: { right: number; total: number }) =>
+  m.total > 0 && m.right / m.total >= PASS_SHARE;
 
 export function xpBreakdown(
   state: ProgressState,
@@ -283,10 +295,13 @@ export function xpBreakdown(
     reviews: correctReviews * XP.review,
     days: days * XP.activeDay,
     books: booksDone * XP.bookComplete,
+    milestones:
+      new Set(state.milestones.filter(isPass).map((m) => m.milestone)).size *
+      XP.milestone,
   };
   return {
     ...x,
-    total: x.reads + x.quizzes + x.reviews + x.days + x.books,
+    total: x.reads + x.quizzes + x.reviews + x.days + x.books + x.milestones,
   };
 }
 

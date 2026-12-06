@@ -172,6 +172,18 @@ export function journeyCatalog(): Catalog {
       questions: visibleQuizzes(b.id).flatMap((q) =>
         q.questions.map((x) => ({ quiz: q.id, q: x.id })),
       ),
+      cards: visibleIdeas(b.id).flatMap((i) => {
+        const quiz = ideaQuiz(b.id, i.id);
+        return i.card && quiz
+          ? [
+              {
+                idea: i.id,
+                quiz: quiz.id,
+                questions: quiz.questions.map((x) => x.id),
+              },
+            ]
+          : [];
+      }),
     })),
   };
 }

@@ -21,6 +21,7 @@ import {
   serialize,
   toExportFile,
   type AnswerRecord,
+  type MilestoneRecord,
   type ProgressState,
   type ViewRecord,
 } from "./model";
@@ -120,6 +121,15 @@ export function recordQuizAnswer(
   const at = answer.at ?? Date.now();
   const record: AnswerRecord = { ...answer, at, day: localDay(at) };
   update((p) => ({ ...p, answers: [...p.answers, record] }));
+}
+
+/** Records one sitting of a milestone review, passed or not. */
+export function recordMilestoneReview(
+  sitting: Omit<MilestoneRecord, "at" | "day"> & { at?: number },
+) {
+  const at = sitting.at ?? Date.now();
+  const record: MilestoneRecord = { ...sitting, at, day: localDay(at) };
+  update((p) => ({ ...p, milestones: [...p.milestones, record] }));
 }
 
 /** Remembers the page the reader opened last, for "Continue where you left off". */
