@@ -21,6 +21,13 @@ Two kinds:
   nativity, Sermon on the Mount, empty tomb, Paul's voyage). Used as heroes,
   in the reader panel, and on stops with no person to show.
 
+Openly licensed art from Wikimedia Commons is also fine where a good example
+exists (Rob, 2026-12-06): a public-domain painting, statue, manuscript or
+photo, cited where it shows, with rounded corners (outside media), as the
+chapter pictures are. That is free, so it can go in without waiting. Rows
+marked **Commons** below have a strong known candidate; a Myrtle painting
+can still replace it later.
+
 Add a row whenever new content wants a picture. When a picture is made and
 approved, move its row to **Done** with the file name.
 
@@ -58,21 +65,21 @@ today.
 
 | Scene | Where | Notes for the prompt |
 | --- | --- | --- |
-| Shepherds and angels | Christmas stop 9; Luke 2 in the reader | Night hillside, Bethlehem below; the angels as light, not winged babies |
-| Simeon and Anna | Christmas stop 10 | Old man holding the baby in the temple courts; Herod's temple |
-| The wise men | Christmas stop 11 | Travellers on camels under a star; number unspecified (tradition, not text) |
-| The flight to Egypt | Christmas stop 12; Matt 2 | Night road south, donkey; Joseph leading |
-| Gabriel and Mary | Christmas stop 4; Luke 1 | Plain Nazareth house; Gabriel as a man in light; Mary young |
+| Shepherds and angels | Christmas stop 9; Luke 2 in the reader | **Commons**: e.g. Govert Flinck, *Angels announcing the birth of Christ to the shepherds* (1639, Louvre). Night hillside, Bethlehem below; the angels as light, not winged babies |
+| Simeon and Anna | Christmas stop 10 | **Commons**: e.g. Rembrandt, *Simeon in the Temple* (1669 or 1631). Old man holding the baby in the temple courts; Herod's temple |
+| The wise men | Christmas stop 11 | **Commons**: Giotto's *Adoration* is already used for Matt 2; another, e.g. James Tissot's *Journey of the Magi*. Travellers on camels under a star; number unspecified (tradition, not text) |
+| The flight to Egypt | Christmas stop 12; Matt 2 | **Commons**: e.g. Giotto, *Flight into Egypt* (Scrovegni). Night road south, donkey; Joseph leading |
+| Gabriel and Mary | Christmas stop 4; Luke 1 | **Commons**: Tanner's *Annunciation* is already used for Luke 1. Plain Nazareth house; Gabriel as a man in light; Mary young |
 | Zechariah in the temple | Christmas stop 3 | Incense altar, smoke, the angel at its right side (Luke 1:11) |
 | The Word became flesh | Christmas stop 13 | Abstract: light in darkness (John 1:5); no figure of God |
 | The Passover lamb | Jesus in the OT stop 4 | Blood on doorposts at dusk, family eating standing (Exod 12:11) |
 | Manna and water from the rock | Jesus in the OT stop 5 | Dawn, white flakes on the ground; Moses striking the rock |
 | The Day of Atonement | Jesus in the OT stop 6 | High priest in linen (Lev 16:4), the goat sent into the wilderness |
-| The bronze serpent | Jesus in the OT stop 7 | Serpent on a pole above the camp; people looking up |
-| Jonah | Jesus in the OT stop 17 | Storm and the great fish; not a whale cartoon |
+| The bronze serpent | Jesus in the OT stop 7 | **Commons**: e.g. the Nebo serpent-cross sculpture (photo, check licence). Serpent on a pole above the camp; people looking up |
+| Jonah | Jesus in the OT stop 17 | **Commons**: e.g. Pieter Lastman, *Jonah and the Whale* (1621). Storm and the great fish; not a whale cartoon |
 | The king on a donkey | Jesus in the OT stop 19 | Palm branches, cloaks on the road, the Mount of Olives |
-| The road to Emmaus | Jesus in the OT finale | Two travellers and a stranger at evening (Luke 24:13-32) |
-| Melchizedek meets Abram | Jesus in the OT stop 2 | Bread and wine (Gen 14:18); Salem |
+| The road to Emmaus | Jesus in the OT finale | **Commons**: e.g. Caravaggio, *Supper at Emmaus* (1601, National Gallery). Two travellers and a stranger at evening (Luke 24:13-32) |
+| Melchizedek meets Abram | Jesus in the OT stop 2 | **Commons**: e.g. Rubens, *The Meeting of Abraham and Melchizedek*. Bread and wine (Gen 14:18); Salem |
 
 Stop numbers for Jesus in the Old Testament follow the 21-stop draft. Rob chose
 about 16, so some of these will drop when the outline is trimmed; this log
@@ -83,9 +90,9 @@ will be updated then.
 | Slot | Brief (in content/deep-dives/abraham.json) |
 | --- | --- |
 | Section 1 | A caravan leaving Haran at dawn, heading southwest |
-| Section 2 | The ruined ziggurat of Ur as it stands today (a photo may suit better: cited outside media) |
+| Section 2 | **Commons**: photo of the Ziggurat of Ur. The ruined ziggurat of Ur as it stands today (a photo may suit better: cited outside media) |
 | Section 5 | Abraham and Isaac from behind, climbing; the boy carries the wood. Quiet |
-| Section 8 | The Cave of the Patriarchs enclosure in Hebron (a photo may suit better) |
+| Section 8 | **Commons**: photo of the Cave of the Patriarchs. The Cave of the Patriarchs enclosure in Hebron (a photo may suit better) |
 
 ## Done
 
