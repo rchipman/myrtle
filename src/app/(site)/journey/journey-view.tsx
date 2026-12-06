@@ -1,10 +1,10 @@
 "use client";
-import Image from "next/image";
 import Link from "next/link";
 import { Check, Flame } from "lucide-react";
 import { useEffect, useRef, useState, type ReactNode } from "react";
 import { Bookmark } from "@/components/myrtle/bookmark";
 import { Carousel, SLIDE } from "@/components/myrtle/carousel";
+import { Deck } from "@/components/myrtle/deck";
 import { Button, ButtonLink } from "@/components/myrtle/button";
 import {
   CollectionShelf,
@@ -112,8 +112,8 @@ export function JourneyView({
           <Cards j={j} faces={faces} />
           <Books j={j} />
           <Streak j={j} />
-          <Awards j={j} data={data} faces={faces} />
-          <Bookmarks j={j} data={data} />
+          <Awards j={j} data={data} />
+          <Bookmarks j={j} data={data} faces={faces} />
           <YourData data={data} />
         </div>
       )}
@@ -617,7 +617,6 @@ function AwardOverline({ a, got }: { a: Award; got: boolean }) {
 const AWARD_ROWS: Array<{ kind: Award["kind"]; label: string }> = [
   { kind: "path", label: "Paths" },
   { kind: "deep-dive", label: "People" },
-  { kind: "book", label: "Key-idea decks" },
   { kind: "habit", label: "Habits" },
 ];
 
@@ -625,16 +624,8 @@ const AWARD_ROWS: Array<{ kind: Award["kind"]; label: string }> = [
  * The trophy shelf: one sideways row per kind of award, earned ones first,
  * then the nearest to earning.
  */
-function Awards({
-  j,
-  data,
-  faces,
-}: {
-  j: Journey;
-  data: JourneyData;
-  faces: CardFaceDisplay[];
-}) {
-  const awards = data.awards.filter((a) => !isBookmark(a));
+function Awards({ j, data }: { j: Journey; data: JourneyData }) {
+  const awards = data.awards.filter((a) => !isBookmark(a) && a.kind !== "book");
   if (awards.length === 0) return null;
   const earned = new Set(j.earned.map((a) => a.id));
   const share = (a: Award) => {
@@ -659,13 +650,7 @@ function Awards({
             tally={`${r.awards.filter((a) => earned.has(a.id)).length} of ${r.awards.length} earned`}
           >
             {r.awards.map((a) => (
-              <AwardCard
-                key={a.id}
-                a={a}
-                got={earned.has(a.id)}
-                j={j}
-                faces={faces}
-              />
+              <AwardCard key={a.id} a={a} got={earned.has(a.id)} j={j} />
             ))}
           </Carousel>
         ))}
@@ -674,22 +659,8 @@ function Awards({
   );
 }
 
-function AwardCard({
-  a,
-  got,
-  j,
-  faces,
-}: {
-  a: Award;
-  got: boolean;
-  j: Journey;
-  faces: CardFaceDisplay[];
-}) {
+function AwardCard({ a, got, j }: { a: Award; got: boolean; j: Journey }) {
   const p = awardProgress(a.rule, j.facts);
-  const deck =
-    a.rule.type === "book-complete"
-      ? faces.filter((f) => f.book === (a.rule as { book: string }).book)
-      : [];
   return (
     <li className={cn(CARD, SLIDE, "flex flex-col", !got && "shadow-none")}>
       <div className="flex items-start justify-between gap-3">
@@ -704,12 +675,6 @@ function AwardCard({
             {a.title}
           </h4>
         </div>
-        {deck.length > 0 && (
-          <DeckFan
-            faces={deck}
-            share={got ? 1 : p.need ? p.have / p.need : 0}
-          />
-        )}
       </div>
       <p className="mt-1 font-ui text-sm">{a.summary}</p>
       {!got && p.need > 0 && (
@@ -721,49 +686,6 @@ function AwardCard({
         <AwardMeaning a={a} />
       </div>
     </li>
-  );
-}
-
-/**
- * The key-idea award's picture: three of the book's cards fanned out, coming
- * into colour one by one as its key ideas are read. The whole deck is the
- * reward, as the bookmark is for reading the book itself.
- */
-function DeckFan({
-  faces,
-  share,
-}: {
-  faces: CardFaceDisplay[];
-  share: number;
-}) {
-  const shown = faces.filter((f) => f.image).slice(0, 3);
-  if (shown.length === 0) return null;
-  const lit = Math.round(share * shown.length);
-  const tilt = [-10, 0, 10].slice(3 - shown.length);
-  return (
-    <span aria-hidden className="relative -mr-1 flex h-16 shrink-0 pl-3">
-      {shown.map((f, i) => (
-        <span
-          key={f.idea}
-          className="-ml-3 flex h-16 w-11 origin-bottom items-center justify-center rounded-sm border border-rule bg-surface-raised shadow-raised"
-          style={{ transform: `rotate(${tilt[i]}deg)` }}
-        >
-          <span className="relative size-9">
-            <Image
-              src={f.image!.src}
-              alt=""
-              fill
-              sizes="36px"
-              className={cn("object-cover", i >= lit && "opacity-40 grayscale")}
-              style={{
-                maskImage:
-                  "radial-gradient(closest-side, #000 70%, transparent 100%)",
-              }}
-            />
-          </span>
-        </span>
-      ))}
-    </span>
   );
 }
 
@@ -780,34 +702,52 @@ const stretchSteps = (p: {
 type BookShelf = {
   book: BibleBookProgress;
   info: (typeof BOOKS)[number];
+  /** The bookmark: every chapter read, then a closing reflection. */
   award?: Award;
+  /** The deck: every key idea read (only books with key ideas have one). */
+  deck?: Award;
   arcs: Award[];
+  /** The deck's back, until each book has its own: see Deck. */
+  back?: { src: string; focus: number };
 };
 
 /**
- * Bookmarks for reading the Bible itself: one ribbon per book, filling as
- * its chapters are marked read and turning solid once its closing reflection
- * is written. Long books also have bookmarks for their natural arcs, each
- * with its own reflection, so the journey through Psalms or Isaiah has
- * places to pause along the way.
+ * The books of the Bible, each with one award that grows. Its deck of
+ * key-idea cards comes into colour as the book's ideas are read; reading
+ * every chapter and writing a closing reflection tucks its bookmark into the
+ * deck. Long books also have bookmarks for their arcs along the way. One
+ * sideways row per section of the Bible, as on the Read shelf.
  */
-function Bookmarks({ j, data }: { j: Journey; data: JourneyData }) {
+function Bookmarks({
+  j,
+  data,
+  faces,
+}: {
+  j: Journey;
+  data: JourneyData;
+  faces: CardFaceDisplay[];
+}) {
   const marks = data.awards.filter(isBookmark);
   if (marks.length === 0) return null;
   const earned = new Set(j.earned.map((a) => a.id));
   const shelf: BookShelf[] = BOOKS.map((info) => {
     const id = bookSlug(info);
-    const of = marks.filter((a) => "book" in a.rule && a.rule.book === id);
+    const of = data.awards.filter(
+      (a) => "book" in a.rule && a.rule.book === id,
+    );
+    const award = of.find((a) => a.rule.type === "bible-book");
+    const card = faces.find((f) => f.book === id && f.image)?.image;
     return {
       info,
       book: j.bible.find((b) => b.id === id)!,
-      award: of.find((a) => a.rule.type === "bible-book"),
+      award,
+      deck: of.find((a) => a.rule.type === "book-complete"),
       arcs: of.filter((a) => a.rule.type === "bible-arc"),
+      back: award?.art ?? (card && { src: card.src, focus: 50 }),
     };
   }).filter((s) => s.award || s.arcs.length > 0);
   const got = (s: BookShelf) => !!s.award && earned.has(s.award.id);
   const done = shelf.filter(got).length;
-  // One row per section of the Bible, in canon order, as on the Read shelf.
   const sections = Object.entries(GENRE_LABEL)
     .map(([genre, label]) => ({
       genre,
@@ -817,12 +757,12 @@ function Bookmarks({ j, data }: { j: Journey; data: JourneyData }) {
     .filter((g) => g.books.length > 0);
   return (
     <section aria-labelledby="bookmarks">
-      <RuledHeading id="bookmarks">Bookmarks</RuledHeading>
+      <RuledHeading id="bookmarks">Books of the Bible</RuledHeading>
       <p className="mt-4 max-w-prose font-ui text-sm text-ink-muted">
-        Every book of the Bible has a bookmark. Mark its chapters read in the
-        Bible reader, then write a short closing reflection. Long books have
-        bookmarks for their arcs along the way.{" "}
-        {done > 0 && `${done} of ${shelf.length} finished.`}
+        Each book has a deck of key-idea cards to collect. Read the whole book
+        in the Bible reader and write a short closing reflection, and its
+        bookmark joins the deck. Long books have bookmarks for their arcs along
+        the way. {done > 0 && `${done} of ${shelf.length} books read.`}
       </p>
       <div className="mt-6 space-y-8">
         {sections.map((g) => (
@@ -832,7 +772,7 @@ function Bookmarks({ j, data }: { j: Journey; data: JourneyData }) {
             tally={`${g.books.filter(got).length} of ${g.books.length} read`}
           >
             {g.books.map((s) => (
-              <BookmarkCard key={s.book.id} s={s} j={j} earned={earned} />
+              <BookAwardCard key={s.book.id} s={s} j={j} earned={earned} />
             ))}
           </Carousel>
         ))}
@@ -841,7 +781,7 @@ function Bookmarks({ j, data }: { j: Journey; data: JourneyData }) {
   );
 }
 
-function BookmarkCard({
+function BookAwardCard({
   s,
   j,
   earned,
@@ -850,82 +790,160 @@ function BookmarkCard({
   j: Journey;
   earned: Set<string>;
 }) {
-  const { award, book, info, arcs } = s;
-  const got = !!award && earned.has(award.id);
+  const { award, deck, book, info, arcs } = s;
+  const gotMark = !!award && earned.has(award.id);
+  const gotDeck = !!deck && earned.has(deck.id);
+  // The cards are the book's key ideas (when it has any written yet); the
+  // deck award is every one of them read.
+  const ideas = j.books.find((b) => b.id === book.id);
+  const cards = ideas && ideas.ideasTotal > 0 ? ideas : undefined;
+  const gotCards = gotDeck || !!cards?.complete;
   const read = j.facts.chapters.get(book.id);
   const next =
     Array.from({ length: info.chapters }, (_, i) => i + 1).find(
       (c) => !read?.has(c),
     ) ?? 1;
+  const begun = book.have > 0 || (cards?.ideasRead ?? 0) > 0;
+  const lead = deck ?? award;
   return (
     <li
-      className={cn(CARD, SLIDE, "flex gap-4", !got && "shadow-none")}
+      className={cn(
+        CARD,
+        SLIDE,
+        "flex flex-col",
+        !gotMark && !gotDeck && "shadow-none",
+      )}
       aria-label={info.name}
     >
-      <Link
-        href={bibleHref(info.osis, next)}
-        aria-label={`Read ${info.name} ${next}`}
-        className="self-start rounded-sm transition motion-safe:hover:-translate-y-0.5 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus"
-      >
-        <Bookmark
-          size="md"
-          label={info.name}
-          fill={book.chaptersRead / book.chaptersTotal}
-          earned={got}
-          art={award?.art}
-        />
-      </Link>
-      <div className="flex min-w-0 flex-1 flex-col">
-        {award && <AwardOverline a={award} got={got} />}
-        <h4
-          className={cn(
-            "mt-1 font-reading text-xl leading-tight",
-            !got && book.have === 0 && "text-ink-muted",
-          )}
+      <div className="flex items-start gap-3">
+        <Link
+          href={bibleHref(info.osis, next)}
+          aria-label={`Read ${info.name} ${next}`}
+          className="-ml-1 rounded-sm transition motion-safe:hover:-translate-y-0.5 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus"
         >
-          {award?.title ?? info.name}
-        </h4>
-        {award && <p className="mt-1 font-ui text-sm">{award.summary}</p>}
-        {!got && (
-          <p className="mt-2 font-ui text-xs text-ink-muted tabular-nums">
-            {stretchSteps(book)}
+          <Deck
+            name={info.name}
+            art={s.back}
+            share={
+              cards
+                ? gotCards
+                  ? 1
+                  : cards.ideasRead / cards.ideasTotal
+                : undefined
+            }
+            bookmark={{
+              fill: book.chaptersRead / book.chaptersTotal,
+              earned: gotMark,
+              art: award?.art,
+            }}
+          />
+        </Link>
+        <div className="min-w-0 pt-2">
+          <p className="flex flex-wrap items-center gap-x-2 gap-y-1 type-ui-overline text-ink-muted">
+            {info.name}
+            {lead?.status === "draft" && <DraftTag />}
           </p>
+          <h4
+            className={cn(
+              "mt-1 font-reading text-xl leading-tight",
+              !begun && "text-ink-muted",
+            )}
+          >
+            {lead?.title ?? info.name}
+          </h4>
+        </div>
+      </div>
+      <dl className="mt-3 space-y-1 font-ui text-xs tabular-nums">
+        <Step
+          label="Cards"
+          got={gotCards}
+          text={
+            !cards
+              ? "coming soon"
+              : gotCards
+                ? `all ${cards.ideasTotal} key ideas read`
+                : `${cards.ideasRead} of ${cards.ideasTotal} key ideas read`
+          }
+        />
+        <Step
+          label="Bookmark"
+          got={gotMark}
+          text={gotMark ? "the whole book read" : stretchSteps(book)}
+        />
+      </dl>
+      {arcs.length > 0 && (
+        <ul aria-label={`Arcs of ${info.name}`} className="mt-4 space-y-2">
+          {arcs.map((a) => {
+            if (a.rule.type !== "bible-arc") return null;
+            const p = awardProgress(a.rule, j.facts);
+            const gotArc = earned.has(a.id);
+            const { from, to } = a.rule;
+            return (
+              <li key={a.id} className="flex items-center gap-3">
+                <Bookmark
+                  size="xs"
+                  label=""
+                  fill={p.have / p.need}
+                  earned={gotArc}
+                  art={a.art}
+                />
+                <Link
+                  href={bibleHref(info.osis, from)}
+                  className="min-w-0 font-ui text-sm underline decoration-rule-strong underline-offset-4 hover:decoration-ink"
+                >
+                  <span className="font-medium">{a.title}</span>
+                  <span className="text-ink-muted tabular-nums">
+                    {" "}
+                    · {from}–{to}
+                    {gotArc && " · earned"}
+                  </span>
+                </Link>
+              </li>
+            );
+          })}
+        </ul>
+      )}
+      <div className="mt-auto">
+        {(deck || award) && (
+          <Disclosure title="What it means" className="mt-4">
+            <div className="space-y-2 font-reading leading-relaxed">
+              {[...(deck?.meaning ?? []), ...(award?.meaning ?? [])].map(
+                (m, i) => (
+                  <p key={i}>{m}</p>
+                ),
+              )}
+            </div>
+            {(deck?.quote ?? award?.quote) && (
+              <QuoteBlock
+                quote={quoteView((deck?.quote ?? award?.quote)!)}
+                className="mt-3"
+              />
+            )}
+          </Disclosure>
         )}
-        {arcs.length > 0 && (
-          <ul aria-label={`Arcs of ${info.name}`} className="mt-4 space-y-2">
-            {arcs.map((a) => {
-              if (a.rule.type !== "bible-arc") return null;
-              const p = awardProgress(a.rule, j.facts);
-              const gotArc = earned.has(a.id);
-              const { from, to } = a.rule;
-              return (
-                <li key={a.id} className="flex items-center gap-3">
-                  <Bookmark
-                    size="xs"
-                    label=""
-                    fill={p.have / p.need}
-                    earned={gotArc}
-                    art={a.art}
-                  />
-                  <Link
-                    href={bibleHref(info.osis, from)}
-                    className="min-w-0 font-ui text-sm underline decoration-rule-strong underline-offset-4 hover:decoration-ink"
-                  >
-                    <span className="font-medium">{a.title}</span>
-                    <span className="text-ink-muted tabular-nums">
-                      {" "}
-                      · {from}–{to}
-                      {gotArc && " · earned"}
-                    </span>
-                  </Link>
-                </li>
-              );
-            })}
-          </ul>
-        )}
-        <div className="mt-auto">{award && <AwardMeaning a={award} />}</div>
       </div>
     </li>
+  );
+}
+
+/** One half of a book's award: its cards, or its bookmark. */
+function Step({
+  label,
+  got,
+  text,
+}: {
+  label: string;
+  got: boolean;
+  text: string;
+}) {
+  return (
+    <div className="flex gap-2">
+      <dt className="w-16 shrink-0 font-medium">{label}</dt>
+      <dd className={cn("flex items-center gap-1", !got && "text-ink-muted")}>
+        {got && <Check aria-hidden className="size-3" strokeWidth={3} />}
+        {text}
+      </dd>
+    </div>
   );
 }
 

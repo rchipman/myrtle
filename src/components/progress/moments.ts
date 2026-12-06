@@ -173,7 +173,10 @@ export function nextMoment(
       title: a.title,
       text: a.summary,
       placeholder: a.title,
-      href: a.kind === "bookmark" ? "/journey#bookmarks" : "/journey#awards",
+      href:
+        a.kind === "bookmark" || a.kind === "book"
+          ? "/journey#bookmarks"
+          : "/journey#awards",
     };
   }
   return null;

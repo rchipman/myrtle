@@ -125,7 +125,7 @@ Each book of the Bible has a bookmark for reading it all (66), and long books ha
 
 **To generate (needs Rob's go-ahead, beyond the current Gemini cap):** one tall painted ribbon per book, in the scenes' style, aspect about 1:4, the book's central image at the top third so it reads in the 26px shelf slice. About $0.30 a keeper: the 66 book bookmarks come to about $20, all 143 with arcs about $43. Roughly $0.91 is left under the $6 cap.
 
-The key-idea ("book") awards need no new art: their card shows a fan of three of that book's own card paintings, coming into colour as its key ideas are read.
+**Card backs (deferred by Rob, 2026-12-06):** a book's award is its deck of key-idea cards seen from the back, with the bookmark tucked in once the whole book is read. Each book should have its own painted card back (66, portrait, about 5:7, a simple framed emblem of the book that still reads at 72px wide). Until then a back shows the bookmark's scene slice, else the book's first card painting, else the book's name as a monogram (`src/components/myrtle/deck.tsx`).
 
 ## Done
 
