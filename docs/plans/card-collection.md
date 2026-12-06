@@ -27,10 +27,20 @@ faces (`KeyIdea.card`) merge, before the Path engine.
   1. Verse to card: show the card's verse, pick the idea it belongs to.
   2. Summary to verse: show the summary, pick its verse.
   3. A question from the idea's own quiz.
-- Answers feed the same Leitner review records. Never blocks progress: the
-  reader can start it now or later, and it waits on My Journey.
+- Answers feed the same Leitner review records.
+- **The review is a gate (Rob, 2026-12-05): passing it is how the reader
+  progresses.** Until it is passed, the next journey station is not unlocked
+  and the Path does not open the next session or era. Passing means at least
+  80% right (tunable in the rules).
+- What it never gates: free reading. Read, Atlas, Threads and Beyond stay
+  open, every idea page and its quiz stay available, and a reader can still
+  collect cards while a review waits (the spec: choices "never lock anything").
+- A failed review is a lesson, not a wall: the cards behind the missed items
+  are shown again (face and idea link), then the reader can retake at once
+  with a fresh draw, weighted to the missed cards. No limit, no cooldown, no
+  XP penalty.
 - A card is never taken away. Reinforcement is shown instead: a card's gilt
   edge strengthens with each successful review (e.g. three steps), and a card
   that needs practice gets a quiet "review" mark.
-- XP for finishing a milestone review (rules in `src/lib/progress/rules.ts`),
+- XP for passing a milestone review (rules in `src/lib/progress/rules.ts`),
   and the celebration names the milestone it marks.
