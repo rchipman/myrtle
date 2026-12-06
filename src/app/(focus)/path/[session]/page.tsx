@@ -5,6 +5,7 @@ import { CertaintyBadge } from "@/components/myrtle/certainty-badge";
 import { DraftTag } from "@/components/myrtle/draft-tag";
 import { DropCapParagraph, splitDropCap } from "@/components/myrtle/drop-cap";
 import { ProseText } from "@/components/myrtle/prose-text";
+import { AtlasLocator } from "@/components/atlas/atlas-locator";
 import { EntityChip } from "@/components/myrtle/entity-chip";
 import { IdeaCards } from "@/components/myrtle/idea-cards";
 import { ideaProse } from "@/components/myrtle/idea-prose";
@@ -106,7 +107,17 @@ export default async function Page({ params }: PageProps<"/path/[session]">) {
         themes: [],
       })[0]
     : undefined;
-  const seeIt = session.seeIt && { ...session.seeIt, placeView };
+  const located =
+    place?.kind === "place" && place.location
+      ? {
+          id: place.id,
+          name: place.name,
+          lat: place.location.lat,
+          lon: place.location.lon,
+          confidence: place.location.confidence,
+        }
+      : undefined;
+  const seeIt = session.seeIt && { ...session.seeIt, placeView, located };
 
   const spot = session.spotlight;
   const fact =
@@ -258,15 +269,18 @@ export default async function Page({ params }: PageProps<"/path/[session]">) {
                     {seeIt.ref && <span>{refLabel(seeIt.ref)}</span>}
                   </p>
                 )}
+                {seeIt.located && (
+                  <AtlasLocator
+                    place={seeIt.located}
+                    href={`/atlas?era=${session.era}&focus=${seeIt.located.id}`}
+                  />
+                )}
                 {seeIt.ref && (
                   <PassageReader
                     refs={[seeIt.ref]}
                     idPrefix={`${session.id}-see`}
                   />
                 )}
-                <p className="type-ui-caption text-ink-muted">
-                  The map for this opens with the Atlas.
-                </p>
               </div>
             ),
           },

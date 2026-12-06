@@ -10,10 +10,11 @@
  * bright, the rest fade, and the map frames them; `?era=patriarchs`.
  */
 import "maplibre-gl/dist/maplibre-gl.css";
-import type { Map as MlMap, Marker, StyleSpecification } from "maplibre-gl";
+import type { Map as MlMap, Marker } from "maplibre-gl";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { createPortal } from "react-dom";
 import { AtlasPanel } from "./atlas-panel";
+import { CREDIT, mapStyle, watchTheme } from "./map-style";
 import { AtlasTimeline } from "./atlas-timeline";
 import type { AtlasPlace } from "./types";
 import { CONFIDENCE_LABEL } from "./types";
@@ -21,81 +22,6 @@ import { cn } from "@/lib/cn";
 import { ERAS, type EraId } from "@/lib/story";
 
 type Pinned = AtlasPlace & { at: NonNullable<AtlasPlace["at"]> };
-
-const TILES = "https://tiles.openfreemap.org/planet";
-const CREDIT =
-  'Places: <a href="https://www.openbible.info/geo/">OpenBible.info</a> (CC BY)';
-
-/** Reads the theme's colors as rgb() strings MapLibre understands. */
-function themeColors() {
-  const probe = document.createElement("span");
-  document.body.append(probe);
-  const read = (token: string) => {
-    probe.style.color = `var(${token})`;
-    return getComputedStyle(probe).color;
-  };
-  const c = {
-    land: read("--page"),
-    water: read("--surface-sunken"),
-    line: read("--rule"),
-    strong: read("--rule-strong"),
-  };
-  probe.remove();
-  return c;
-}
-
-function mapStyle(): StyleSpecification {
-  const c = themeColors();
-  return {
-    version: 8,
-    sources: { omt: { type: "vector", url: TILES } },
-    layers: [
-      { id: "land", type: "background", paint: { "background-color": c.land } },
-      {
-        id: "water",
-        type: "fill",
-        source: "omt",
-        "source-layer": "water",
-        paint: { "fill-color": c.water },
-      },
-      {
-        id: "coast",
-        type: "line",
-        source: "omt",
-        "source-layer": "water",
-        paint: { "line-color": c.line, "line-width": 0.6, "line-opacity": 0.6 },
-      },
-      {
-        id: "rivers",
-        type: "line",
-        source: "omt",
-        "source-layer": "waterway",
-        filter: ["==", ["get", "class"], "river"],
-        paint: {
-          "line-color": c.line,
-          "line-width": ["interpolate", ["linear"], ["zoom"], 5, 0.5, 10, 1.4],
-        },
-      },
-      {
-        id: "borders",
-        type: "line",
-        source: "omt",
-        "source-layer": "boundary",
-        filter: [
-          "all",
-          ["==", ["get", "admin_level"], 2],
-          ["!=", ["get", "maritime"], 1],
-        ],
-        paint: {
-          "line-color": c.strong,
-          "line-width": 0.6,
-          "line-opacity": 0.35,
-          "line-dasharray": [3, 2],
-        },
-      },
-    ],
-  };
-}
 
 /** Metres between two points (haversine). */
 function metres(a: Pinned["at"], b: Pinned["at"]) {
@@ -379,11 +305,7 @@ export function AtlasMap({ places }: { places: AtlasPlace[] }) {
       }
 
       // The theme can change while the map is open.
-      observer = new MutationObserver(() => m.setStyle(mapStyle()));
-      observer.observe(document.documentElement, {
-        attributes: true,
-        attributeFilter: ["data-theme", "data-contrast"],
-      });
+      observer = watchTheme(m);
     })().catch(() => setFailed(true));
     return () => {
       alive = false;
@@ -399,7 +321,7 @@ export function AtlasMap({ places }: { places: AtlasPlace[] }) {
   const chosen = places.find((p) => p.id === focus) ?? null;
 
   return (
-    <div className="atlas relative h-[calc(100dvh-10rem)] min-h-[30rem] overflow-hidden border-y border-rule md:rounded-lg md:border">
+    <div className="atlas atlas-full relative h-[calc(100dvh-10rem)] min-h-[30rem] overflow-hidden border-y border-rule md:rounded-lg md:border">
       {/* MapLibre makes its container position: relative, so it fills a box */}
       <div className="absolute inset-0">
         <div

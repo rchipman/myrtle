@@ -103,6 +103,6 @@ Nothing is pushed since the last push. The repo is at github.com/rchipman/myrtle
 
 3b. **Pronunciation and original names:** done (respelling, a speaker button using the browser's voice, Hebrew/Greek with transliteration and meaning) for all 38 people and 23 places. Drafted by Claude: needs Rob's content review. Real recorded audio would need spend approval.
 
-**Where I stopped (2026-12-06):** Atlas timeline (era scrubber) committed and pushed. Next on the Atlas: journeys (routes, e.g. Abraham from Ur to Canaan, Ruth from Moab to Bethlehem) and the Path's "See it" moments linking into `/atlas?focus=…&era=…`. Ask Rob before any paid map service.
+**Where I stopped (2026-12-06):** Atlas timeline and See it committed and pushed (Path sessions show a small map of their place; the story ribbon links into the Atlas). Next on the Atlas: journeys (routes, e.g. Abraham from Ur to Canaan, Ruth from Moab to Bethlehem). Ask Rob before any paid map service.
 
-4. **The Atlas** (done: map, pins, panel, era timeline; journeys and See it still to come): map and time, place pins, routes, and the "See it" moments the Path sessions already point at. A paid map service or key needs Rob first.
+4. **The Atlas** (done: map, pins, panel, era timeline, See it; journeys still to come): map and time, place pins, routes, and the "See it" moments the Path sessions already point at. A paid map service or key needs Rob first.

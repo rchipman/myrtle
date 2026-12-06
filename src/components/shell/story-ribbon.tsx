@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { usePath, usePathProgress } from "@/components/path/path-context";
 import { ERAS } from "@/lib/story";
 import { cn } from "@/lib/cn";
@@ -9,8 +10,8 @@ import { CONTAINER } from "@/lib/ui";
  * Thin breadcrumb of the grand story, on every page: a surface-sunken strip,
  * eras in ui-caption, the reader's place on the path in ink with a small gilt
  * marker: the era of their current session (the start, until they begin, and
- * the last session's era once the path is finished). In M3 each era links to
- * that moment in the Atlas.
+ * the last session's era once the path is finished). Each era opens that part
+ * of the story in the Atlas.
  */
 export function StoryRibbon() {
   const path = usePath();
@@ -40,10 +41,11 @@ export function StoryRibbon() {
               {i > 0 && (
                 <span aria-hidden className="mx-2.5 h-px w-3 bg-rule-strong" />
               )}
-              <span
+              <Link
+                href={`/atlas?era=${e.id}`}
                 aria-current={here ? "step" : undefined}
                 className={cn(
-                  "flex items-center gap-1.5",
+                  "flex items-center gap-1.5 rounded-sm underline-offset-4 hover:text-ink hover:underline focus-visible:outline-2 focus-visible:outline-focus",
                   here && "font-medium text-ink",
                 )}
               >
@@ -55,7 +57,7 @@ export function StoryRibbon() {
                 )}
                 {e.label}
                 {here && <span className="sr-only"> (you are here)</span>}
-              </span>
+              </Link>
             </li>
           );
         })}
