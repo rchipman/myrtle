@@ -5,7 +5,7 @@
  * underneath, and the stop's people, places, objects and ideas fan out from
  * behind it, sized by how much the stop is about them. Moving between stops
  * pans along the road. Opening a stop takes 80% of the one before; collecting
- * every card masters it (a gold ring and the Myrtle sprig).
+ * every card masters it (a gold ring crowned with a gold flower).
  *
  * It fills the screen under the focus bar, like a game board. The chart
  * drifts a little behind the road as you travel (parallax), and the cloud
@@ -37,7 +37,7 @@ import {
   MapPin,
   UserRound,
 } from "lucide-react";
-import { Flower, SprigPaths } from "@/components/myrtle/brand";
+import { Flower } from "@/components/myrtle/brand";
 import type { CloudItem, CloudKind, PathStop } from "@/lib/content/path-stops";
 import { useProgress } from "@/lib/progress/hooks";
 import { latestAnswers } from "@/lib/progress/rules";
@@ -394,14 +394,12 @@ function StopToken({
         )}
       </span>
       {state.mastered && selected && (
-        // The medallion's own 400-unit box: the sprig over its lower right
-        // quadrant, a flower crowning the ring at the top.
+        // The medallion's own 400-unit box: a gold flower crowning the ring.
         <svg
           aria-hidden
           viewBox="0 0 400 400"
           className="pointer-events-none absolute inset-0 size-full overflow-visible drop-shadow-sm"
         >
-          <SprigPaths transform="translate(178 410) rotate(22) scale(0.95) translate(-60 -350)" />
           <g transform="translate(200 8) scale(1.35)">
             <Flower />
           </g>
