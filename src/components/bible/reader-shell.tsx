@@ -109,11 +109,11 @@ export function ReaderShell({
           "fixed z-50 overflow-y-auto overscroll-contain bg-page",
           // phones: a sheet from the bottom
           "inset-x-0 bottom-0 max-h-[80dvh] rounded-t-2xl border-t border-rule-strong shadow-lift",
-          // wide: a column on the right, under the top bar
-          "lg:top-14 lg:right-0 lg:bottom-0 lg:left-auto lg:max-h-none lg:w-[22rem] lg:rounded-none lg:border-t-0 lg:border-l lg:border-rule lg:shadow-none xl:w-[24rem]",
+          // wide: a full-height column on the right, its heading level with the top bar
+          "lg:top-0 lg:right-0 lg:bottom-0 lg:left-auto lg:max-h-none lg:w-[22rem] lg:rounded-none lg:border-t-0 lg:border-l lg:border-rule lg:shadow-none xl:w-[24rem]",
         )}
       >
-        <div className="sticky top-0 z-10 flex items-center justify-between gap-2 border-b border-rule bg-page/95 px-5 py-2 backdrop-blur-sm">
+        <div className="sticky top-0 z-10 flex items-center justify-between gap-2 border-b border-rule bg-page/95 px-5 py-2 backdrop-blur-sm lg:py-1.5">
           <h2
             id={`${id}-title`}
             ref={heading}
