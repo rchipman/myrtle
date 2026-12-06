@@ -19,6 +19,16 @@ review.
   bottom, Reading Settings), BSB by default with KJV switchable.
 - The same dashed underlines in the scripture text: every person and place
   named, plus Then & Now terms and dates. Tap one for its card.
+- Built 2026-12-06 in focus mode (Rob: "full screen with fixed nav, you
+  can slide out additional info"): fixed top bar (leave, chapter, BSB/KJV,
+  settings) and bottom bar (previous, "In this chapter", next). The panel
+  slides from the right on wide screens and up from the bottom on phones.
+- Tie it together (Rob: "jump to path or atlas or other parts of the app
+  where appropriate"): the panel links each chapter to its book in Read, our
+  key ideas on it (from any book), the Path sessions that read it, Atlas
+  journeys with a stop in it, and for each person or place we wrote, their
+  deep dive, glossary entry and Atlas pin. These grow by themselves as the
+  66 books are written.
 - Marking a chapter read feeds progress, XP and streaks; a chapter read in a
   plan counts for the plan.
 

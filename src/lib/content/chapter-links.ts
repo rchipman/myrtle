@@ -1,0 +1,192 @@
+/**
+ * What the rest of Myrtle has to say about one chapter of the Bible: the
+ * reader's side panel. Its cast and places in order of appearance (from the
+ * names index), and links out to our key ideas, Path sessions, Atlas journeys
+ * and places, and deep dives that cover the chapter, so reading the Bible and
+ * exploring Myrtle are one place, not two.
+ */
+import "server-only";
+import { bookIndex } from "@/lib/bible/books";
+import { parseRef } from "@/lib/bible/reference";
+import {
+  chapterNames,
+  nameEntry,
+  nameLinks,
+  NEVER_UNDERLINED,
+  type NameEntry,
+} from "@/lib/bible/names";
+import { isVisible } from "./load";
+import { visiblePath } from "./paths";
+import type { Entity } from "./schema";
+import {
+  getContent,
+  visibleBooks,
+  visibleDives,
+  visibleIdeas,
+} from "./site-content";
+
+export type ChapterLink = { href: string; title: string; note?: string };
+
+export type CastMember = {
+  id: string;
+  name: string;
+  kind: NameEntry["kind"];
+  /** One line on who or what this is. */
+  about?: string;
+  /** Verses of this chapter that name them. */
+  verses: number[];
+  /** Our own entry for them, where we wrote one. */
+  ours?: { kind: string; id: string; name: string };
+  /** Where to go next for them: deep dive, glossary, Atlas. */
+  links: ChapterLink[];
+};
+
+export type ChapterLinks = {
+  people: CastMember[];
+  places: CastMember[];
+  /** Our key ideas whose passages fall in this chapter. */
+  ideas: ChapterLink[];
+  /** Path sessions that read this chapter. */
+  sessions: ChapterLink[];
+  /** Atlas journeys with a stop in this chapter. */
+  journeys: ChapterLink[];
+  /** The book's own page in Read, when we have written it. */
+  book?: ChapterLink;
+};
+
+/** True when a reference touches the given chapter. */
+export function touchesChapter(
+  ref: string,
+  osis: string,
+  chapter: number,
+): boolean {
+  const parsed = parseRef(ref);
+  if (!parsed) return false;
+  const at = bookIndex(osis) * 1000 + chapter;
+  return parsed.ranges.some(
+    ({ start, end }) =>
+      bookIndex(start.book) * 1000 + start.chapter <= at &&
+      at <= bookIndex(end.book) * 1000 + end.chapter,
+  );
+}
+
+/** Our visible entities, keyed by the index id they are joined to. */
+function oursByIndexId(): Map<string, Entity> {
+  const links = nameLinks();
+  const out = new Map<string, Entity>();
+  for (const e of getContent().entities) {
+    if (!isVisible(e)) continue;
+    const to = links[e.id];
+    if (to && !out.has(to)) out.set(to, e);
+  }
+  return out;
+}
+
+export function chapterLinks(osis: string, chapter: number): ChapterLinks {
+  const touches = (ref: string) => touchesChapter(ref, osis, chapter);
+
+  // Cast and places, in order of first appearance.
+  const byId = new Map<string, CastMember>();
+  const verses = chapterNames(osis, chapter);
+  const ours = oursByIndexId();
+  const dives = new Map(visibleDives().map((d) => [d.entity, d]));
+  for (const v of Object.keys(verses)
+    .map(Number)
+    .sort((a, b) => a - b)) {
+    for (const id of verses[String(v)] ?? []) {
+      if (NEVER_UNDERLINED.has(id)) continue;
+      const known = byId.get(id);
+      if (known) {
+        if (known.verses.at(-1) !== v) known.verses.push(v);
+        continue;
+      }
+      const e = nameEntry(id);
+      if (!e) continue;
+      const own = ours.get(id);
+      const links: ChapterLink[] = [];
+      if (own) {
+        const dive = dives.get(`${own.kind}:${own.id}`);
+        if (dive)
+          links.push({ href: `/deep-dives/${dive.id}`, title: "Deep dive" });
+        if (own.kind === "place")
+          links.push({ href: `/atlas?focus=${own.id}`, title: "On the Atlas" });
+        links.push({
+          href: `/glossary#${own.kind}-${own.id}`,
+          title: "In the glossary",
+        });
+      }
+      byId.set(id, {
+        id,
+        name: own?.name ?? e.name,
+        kind: e.kind,
+        about: e.brief ?? e.about,
+        verses: [v],
+        ...(own && { ours: { kind: own.kind, id: own.id, name: own.name } }),
+        links,
+      });
+    }
+  }
+  const cast = [...byId.values()];
+
+  // Key ideas whose passages touch this chapter.
+  const ideas: ChapterLink[] = [];
+  let book: ChapterLink | undefined;
+  for (const b of visibleBooks()) {
+    if (b.osis !== osis) continue;
+    book = { href: `/read/${b.id}`, title: b.title, note: b.bigIdea };
+    for (const k of visibleIdeas(b.id))
+      if ([...k.whereToRead, ...k.tags.passages].some(touches))
+        ideas.push({ href: `/read/${b.id}/${k.id}`, title: k.title });
+  }
+  // Ideas from other books can quote this chapter too (Romans on Abraham).
+  for (const b of visibleBooks()) {
+    if (b.osis === osis) continue;
+    for (const k of visibleIdeas(b.id))
+      if (k.tags.passages.some(touches))
+        ideas.push({
+          href: `/read/${b.id}/${k.id}`,
+          title: k.title,
+          note: b.title,
+        });
+  }
+
+  // Path sessions that read it: one of their ideas, or their map moment.
+  const path = visiblePath();
+  const ideaHit = new Set(ideas.map((i) => i.href.split("/").at(-1)!));
+  const sessions: ChapterLink[] = (path?.sessions ?? []).flatMap((s, i) =>
+    s.ideas.some((id) => ideaHit.has(id)) || (s.seeIt?.ref !== undefined && touches(s.seeIt.ref))
+      ? [
+          {
+            href: `/path/${s.id}`,
+            title: s.title,
+            note: `${path!.title}, session ${i + 1}`,
+          },
+        ]
+      : [],
+  );
+
+  // Atlas journeys with a stop here.
+  const journeys: ChapterLink[] = getContent()
+    .journeys.filter(isVisible)
+    .flatMap((j) => {
+      const n = j.stops.findIndex((s) => touches(s.ref));
+      return n < 0
+        ? []
+        : [
+            {
+              href: `/atlas?journey=${j.id}&stop=${n + 1}`,
+              title: j.title,
+              note: j.stops[n].note,
+            },
+          ];
+    });
+
+  return {
+    people: cast.filter((c) => c.kind !== "place"),
+    places: cast.filter((c) => c.kind === "place"),
+    ideas,
+    sessions,
+    journeys,
+    ...(book && { book }),
+  };
+}

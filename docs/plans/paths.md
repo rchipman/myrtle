@@ -57,6 +57,17 @@ book and deep-dive:
     the New Testament.
 14. **The end times**: Daniel and Revelation, with the main Christian readings
     side by side rather than one chosen.
+15. **The Christmas story** (Rob, 2026-12-06: "since it's Christmas soon"):
+    outline below. Wanted before 25 December, so it goes ahead of path 1.
+16. **How we got our holidays, and our calendar** (Rob, 2026-12-06): the
+    Christian marks on the year and the clock. Outline below.
+
+## Every path needs the same machinery first
+
+Today the site has one path, hard-wired (`PATH_ID = "whole-story"`). Before
+a second path can ship: paths keyed by id (`/path/<path>/<session>`, with The
+Whole Story keeping its URLs), progress per path, a path chooser on the Path
+page, and the `path` award kind. Built once, for the Christmas story.
 
 ## Path 1 outline: Jesus in the Old Testament
 
@@ -105,6 +116,57 @@ Stops, in Old Testament order, ending on the road to Emmaus:
 
 21 stops is long for one path; it could be split into two (the Law and the
 history, then the Psalms and the Prophets), or trimmed to about 16.
+
+## Path 15 outline: The Christmas story
+
+Matthew 1 to 2 and Luke 1 to 2 read together, in story order, with the
+promises behind them first and John 1 to close. About 12 short sessions, so a
+reader starting in early December finishes by Christmas Day.
+
+| # | Session | Passages | Notes |
+| - | ------- | -------- | ----- |
+| 1 | A child is promised | Isa 9:2-7; 2 Sam 7:12-16 | The king from David's line |
+| 2 | Immanuel, and Bethlehem | Isa 7:14; Mic 5:2 | Shared with path 1; Jewish readings noted |
+| 3 | A priest and a silent year | Luke 1:5-25 | Zechariah and Elizabeth |
+| 4 | "Let it be to me" | Luke 1:26-38 | Gabriel and Mary in Nazareth |
+| 5 | Two mothers and a song | Luke 1:39-56 | Mary visits Elizabeth; the Magnificat |
+| 6 | His name is John | Luke 1:57-80 | Zechariah's song |
+| 7 | Joseph's dream | Matt 1:18-25 | The genealogy (Matt 1:1-17) as a "go deeper" |
+| 8 | No room | Luke 2:1-7 | The census under Quirinius (date debated); "inn" or guest room (debated) |
+| 9 | Shepherds and angels | Luke 2:8-20 | "Glory to God in the highest" |
+| 10 | Simeon and Anna | Luke 2:21-38 | The presentation at the temple |
+| 11 | Wise men and a star | Matt 2:1-12 | How many and "kings" are tradition, not text |
+| 12 | Egypt, then Nazareth | Matt 2:13-23 | Herod; out of Egypt |
+| 13 | The Word became flesh | John 1:1-14 | The finale: what the story means |
+
+Things to label carefully: the year (most date the birth about 6 to 4 BC,
+before Herod's death; debated), 25 December (tradition from the 4th century,
+not in the text), three wise men and their names (tradition), the ox and the
+donkey (tradition, from Isa 1:3), the star (explanations debated).
+
+Award: *Glory in the highest* (Luke 2:14), checked against the BSB when
+written. Places already on the Atlas: Bethlehem, Nazareth, Jerusalem, Egypt;
+a "journey to Bethlehem" and "flight to Egypt" pair of Atlas journeys.
+
+## Path 16 outline: How we got our holidays, and our calendar
+
+| # | Session | What |
+| - | ------- | ---- |
+| 1 | Seven days | The week and the Sabbath (Gen 2:2-3; Exod 20:8-11) |
+| 2 | The first day | Sunday as the Lord's Day (Acts 20:7; Rev 1:10); Constantine's day of rest (321) |
+| 3 | Passover to Easter | The Last Supper at Passover; how the date of Easter was set, and what Nicaea (325) did and didn't decide |
+| 4 | Fifty days | Pentecost (Acts 2), and Whitsun |
+| 5 | Why 25 December | The earliest record (the Chronograph of 354); the two main theories side by side |
+| 6 | Advent, Epiphany, Lent | The seasons of the church year |
+| 7 | Saints' days | Valentine, Patrick, Nicholas (and how he became Santa Claus), All Saints and Halloween |
+| 8 | Holy days | "Holiday" from "holy day"; Christmas, Easter and Boxing Day as public holidays |
+| 9 | Anno Domini | Dionysius Exiguus (525), Bede, and why Jesus was born "BC" |
+| 10 | Julian to Gregorian | 1582, Britain's lost eleven days (1752), and why Orthodox Christmas falls on 7 January |
+
+These are mostly events after the Bible, so they share the M5 timeline's
+events with path 2. Myths to label: that Christmas was simply a pagan
+festival renamed (debated, both views shown), that Nicaea set the date of
+Christmas (it didn't).
 
 ## Open questions for Rob
 

@@ -1,0 +1,25 @@
+import { describe, expect, it, vi } from "vitest";
+
+vi.mock("server-only", () => ({}));
+import { chapterLinks, touchesChapter } from "./chapter-links";
+
+describe("touchesChapter", () => {
+  it("matches a reference inside, across or outside the chapter", () => {
+    expect(touchesChapter("Gen 22:1-14", "Gen", 22)).toBe(true);
+    expect(touchesChapter("Gen 21:33-22:2", "Gen", 22)).toBe(true);
+    expect(touchesChapter("Gen 21:1-7", "Gen", 22)).toBe(false);
+    expect(touchesChapter("Exod 22:1", "Gen", 22)).toBe(false);
+    expect(touchesChapter("not a ref", "Gen", 22)).toBe(false);
+  });
+});
+
+describe("chapterLinks", () => {
+  it("lists Genesis 22's cast in order, ours first linked out", () => {
+    const l = chapterLinks("Gen", 22);
+    expect(l.people[0].name).toBe("Abraham");
+    expect(l.people[0].ours?.id).toBe("abraham");
+    expect(l.people[0].links.map((x) => x.title)).toContain("In the glossary");
+    expect(l.people.some((p) => p.id === "lord")).toBe(false);
+    expect(l.book?.href).toBe("/read/genesis");
+  });
+});

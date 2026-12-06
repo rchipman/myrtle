@@ -7,6 +7,7 @@ const LINKS = [
   { href: "/glossary", label: "Glossary" },
   { href: "/deep-dives", label: "Deep dives" },
   { href: "/about/sources", label: "About our sources" },
+  { href: "/about/how-we-built-this", label: "How we built this" },
   { href: "/credits", label: "Credits" },
   { href: "/report", label: "Report a problem" },
 ];
