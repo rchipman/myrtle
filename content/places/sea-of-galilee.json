@@ -29,5 +29,11 @@
     "people": ["peter", "jesus"],
     "places": ["capernaum", "galilee"]
   },
+  "location": {
+    "lat": 32.818906,
+    "lon": 35.590033,
+    "confidence": "certain",
+    "sources": ["openbible-geocoding"]
+  },
   "status": "draft"
 }

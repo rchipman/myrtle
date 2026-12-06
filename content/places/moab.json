@@ -28,5 +28,11 @@
     "passages": ["Ruth 1:1-6", "Deut 23:3"],
     "people": ["ruth", "naomi", "orpah", "elimelech"]
   },
+  "location": {
+    "lat": 31.180556,
+    "lon": 35.701389,
+    "confidence": "certain",
+    "sources": ["openbible-geocoding"]
+  },
   "status": "draft"
 }

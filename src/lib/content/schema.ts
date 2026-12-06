@@ -210,6 +210,7 @@ export const Entity = z.discriminatedUnion("kind", [
 export type Entity = z.infer<typeof Entity>;
 export type Person = z.infer<typeof Person>;
 export type Place = z.infer<typeof Place>;
+export type LocationConfidence = z.infer<typeof LocationConfidence>;
 
 // ---------- Books, arcs, ideas, quizzes ----------
 

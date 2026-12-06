@@ -103,6 +103,6 @@ Nothing is pushed since the last push. The repo is at github.com/rchipman/myrtle
 
 3b. **Pronunciation and original names:** done (respelling, a speaker button using the browser's voice, Hebrew/Greek with transliteration and meaning) for all 38 people and 23 places. Drafted by Claude: needs Rob's content review. Real recorded audio would need spend approval.
 
-**Where I stopped (2026-12-05):** M3 items 1–3 and pronunciations committed and pushed. Next is the Atlas (item 4): start with a free, keyless approach (static SVG or self-hosted tiles) and ask Rob before any paid map service.
+**Where I stopped (2026-12-05):** Atlas first cut committed and pushed: map, place pins with confidence rings, side panel, `?focus=` links (see DECISIONS). Next on the Atlas: dated events for the timeline scrubber, then journeys and the Path's "See it" moments. Ask Rob before any paid map service.
 
-4. **The Atlas:** map and time, place pins, routes, and the "See it" moments the Path sessions already point at. A paid map service or key needs Rob first.
+4. **The Atlas** (first cut done: map, pins, panel; timeline, journeys and See it still to come): map and time, place pins, routes, and the "See it" moments the Path sessions already point at. A paid map service or key needs Rob first.

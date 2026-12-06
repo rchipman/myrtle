@@ -24,5 +24,11 @@
   "tags": {
     "people": ["jesus", "peter", "judas-iscariot"]
   },
+  "location": {
+    "lat": 31.779419,
+    "lon": 35.239425,
+    "confidence": "likely",
+    "sources": ["openbible-geocoding"]
+  },
   "status": "draft"
 }

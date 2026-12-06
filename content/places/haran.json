@@ -28,5 +28,11 @@
     "passages": ["Gen 11:31-12:5", "Gen 28:10-31:55"],
     "people": ["abraham", "jacob", "laban"]
   },
+  "location": {
+    "lat": 36.864444,
+    "lon": 39.032778,
+    "confidence": "certain",
+    "sources": ["openbible-geocoding"]
+  },
   "status": "draft"
 }

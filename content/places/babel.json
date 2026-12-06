@@ -30,5 +30,11 @@
     "passages": ["Gen 11:1-9"],
     "themes": ["nations"]
   },
+  "location": {
+    "lat": 32.543333,
+    "lon": 44.422222,
+    "confidence": "likely",
+    "sources": ["openbible-geocoding"]
+  },
   "status": "draft"
 }

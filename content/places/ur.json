@@ -24,5 +24,11 @@
     "people": ["abraham"],
     "places": ["haran", "canaan"]
   },
+  "location": {
+    "lat": 30.962222,
+    "lon": 46.104444,
+    "confidence": "certain",
+    "sources": ["openbible-geocoding"]
+  },
   "status": "draft"
 }

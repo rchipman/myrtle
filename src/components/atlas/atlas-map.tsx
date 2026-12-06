@@ -1,0 +1,392 @@
+"use client";
+/**
+ * The Atlas map: free, keyless vector tiles (OpenFreeMap, from OpenStreetMap)
+ * drawn in the page's own monochrome, with the places from the books as pins.
+ * A pin's ring shows how sure the identification is (solid certain, dashed
+ * likely, dotted uncertain). Choosing a place, on the map or in the list,
+ * flies there and opens its panel (right on wide screens, a sheet below on
+ * phones); `?focus=jerusalem` opens straight to it.
+ */
+import "maplibre-gl/dist/maplibre-gl.css";
+import type { Map as MlMap, Marker, StyleSpecification } from "maplibre-gl";
+import { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import { createPortal } from "react-dom";
+import { AtlasPanel } from "./atlas-panel";
+import type { AtlasPlace } from "./types";
+import { CONFIDENCE_LABEL } from "./types";
+import { cn } from "@/lib/cn";
+
+type Pinned = AtlasPlace & { at: NonNullable<AtlasPlace["at"]> };
+
+const TILES = "https://tiles.openfreemap.org/planet";
+const CREDIT =
+  'Places: <a href="https://www.openbible.info/geo/">OpenBible.info</a> (CC BY)';
+
+/** Reads the theme's colors as rgb() strings MapLibre understands. */
+function themeColors() {
+  const probe = document.createElement("span");
+  document.body.append(probe);
+  const read = (token: string) => {
+    probe.style.color = `var(${token})`;
+    return getComputedStyle(probe).color;
+  };
+  const c = {
+    land: read("--page"),
+    water: read("--surface-sunken"),
+    line: read("--rule"),
+    strong: read("--rule-strong"),
+  };
+  probe.remove();
+  return c;
+}
+
+function mapStyle(): StyleSpecification {
+  const c = themeColors();
+  return {
+    version: 8,
+    sources: { omt: { type: "vector", url: TILES } },
+    layers: [
+      { id: "land", type: "background", paint: { "background-color": c.land } },
+      {
+        id: "water",
+        type: "fill",
+        source: "omt",
+        "source-layer": "water",
+        paint: { "fill-color": c.water },
+      },
+      {
+        id: "coast",
+        type: "line",
+        source: "omt",
+        "source-layer": "water",
+        paint: { "line-color": c.line, "line-width": 0.6, "line-opacity": 0.6 },
+      },
+      {
+        id: "rivers",
+        type: "line",
+        source: "omt",
+        "source-layer": "waterway",
+        filter: ["==", ["get", "class"], "river"],
+        paint: {
+          "line-color": c.line,
+          "line-width": ["interpolate", ["linear"], ["zoom"], 5, 0.5, 10, 1.4],
+        },
+      },
+      {
+        id: "borders",
+        type: "line",
+        source: "omt",
+        "source-layer": "boundary",
+        filter: [
+          "all",
+          ["==", ["get", "admin_level"], 2],
+          ["!=", ["get", "maritime"], 1],
+        ],
+        paint: {
+          "line-color": c.strong,
+          "line-width": 0.6,
+          "line-opacity": 0.35,
+          "line-dasharray": [3, 2],
+        },
+      },
+    ],
+  };
+}
+
+/** Metres between two points (haversine). */
+function metres(a: Pinned["at"], b: Pinned["at"]) {
+  const r = Math.PI / 180;
+  const dLat = (b.lat - a.lat) * r;
+  const dLon = (b.lon - a.lon) * r;
+  const h =
+    Math.sin(dLat / 2) ** 2 +
+    Math.cos(a.lat * r) * Math.cos(b.lat * r) * Math.sin(dLon / 2) ** 2;
+  return 2 * 6371000 * Math.asin(Math.sqrt(h));
+}
+
+const reduceMotion = () =>
+  matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+export function AtlasMap({ places }: { places: AtlasPlace[] }) {
+  const pinned = useMemo(
+    () => places.filter((p): p is Pinned => Boolean(p.at)),
+    [places],
+  );
+  const box = useRef<HTMLDivElement>(null);
+  const map = useRef<MlMap | null>(null);
+  const [hosts, setHosts] = useState<{ place: Pinned; el: HTMLElement }[]>([]);
+  const [shown, setShown] = useState<Set<string>>(new Set());
+  const [focus, setFocus] = useState<string | null>(null);
+  const [failed, setFailed] = useState(false);
+
+  // Zoom for a place: close enough that its nearest neighbour sits apart.
+  const zoomFor = useCallback(
+    (p: Pinned) => {
+      const near = Math.min(
+        ...pinned
+          .filter((q) => q.id !== p.id)
+          .map((q) => metres(p.at, q.at))
+          .filter((d) => d > 50),
+      );
+      const perPx = 156543 * Math.cos((p.at.lat * Math.PI) / 180);
+      return Math.max(5, Math.min(15, Math.log2((perPx * 70) / near)));
+    },
+    [pinned],
+  );
+
+  const wide = () => matchMedia("(min-width: 768px)").matches;
+  const padding = useCallback(
+    () =>
+      wide()
+        ? { top: 48, bottom: 48, left: 48, right: 420 }
+        : {
+            top: 32,
+            bottom: Math.round(innerHeight * 0.4),
+            left: 24,
+            right: 24,
+          },
+    [],
+  );
+
+  const choose = useCallback(
+    (id: string | null) => {
+      setFocus(id);
+      const url = new URL(location.href);
+      if (id) url.searchParams.set("focus", id);
+      else url.searchParams.delete("focus");
+      history.replaceState(history.state, "", url);
+      const p = pinned.find((q) => q.id === id);
+      const m = map.current;
+      if (!p || !m) return;
+      const to = {
+        center: [p.at.lon, p.at.lat] as [number, number],
+        zoom: zoomFor(p),
+        padding: padding(),
+      };
+      if (reduceMotion()) m.jumpTo(to);
+      else m.flyTo({ ...to, speed: 1.4 });
+    },
+    [pinned, zoomFor, padding],
+  );
+
+  // Labels: show as many as fit, busiest places first, the chosen one always.
+  const placeLabels = useCallback(() => {
+    const m = map.current;
+    if (!m) return;
+    const order = [...pinned].sort(
+      (a, b) =>
+        Number(b.id === focus) - Number(a.id === focus) ||
+        b.appears.length - a.appears.length,
+    );
+    // every dot is taken first, so no label covers another place's pin
+    const taken = pinned.map((p) => {
+      const { x, y } = m.project([p.at.lon, p.at.lat]);
+      return { id: p.id, x1: x - 9, y1: y - 9, x2: x + 9, y2: y + 9 };
+    });
+    const next = new Set<string>();
+    for (const p of order) {
+      const { x, y } = m.project([p.at.lon, p.at.lat]);
+      const w = p.name.length * 7 + 16;
+      const r = { x1: x + 8, y1: y - 9, x2: x + 8 + w, y2: y + 9 };
+      if (
+        taken.some(
+          (t) =>
+            t.id !== p.id &&
+            r.x1 < t.x2 &&
+            r.x2 > t.x1 &&
+            r.y1 < t.y2 &&
+            r.y2 > t.y1,
+        )
+      )
+        continue;
+      taken.push({ id: p.id, ...r });
+      next.add(p.id);
+    }
+    setShown(next);
+  }, [pinned, focus]);
+  const labelsRef = useRef(placeLabels);
+  useEffect(() => {
+    labelsRef.current = placeLabels;
+    placeLabels();
+  }, [placeLabels]);
+
+  useEffect(() => {
+    let alive = true;
+    const markers: Marker[] = [];
+    let observer: MutationObserver | undefined;
+    (async () => {
+      const ml = await import("maplibre-gl");
+      if (!alive || !box.current) return;
+      const m = new ml.Map({
+        container: box.current,
+        style: mapStyle(),
+        bounds: [
+          [
+            Math.min(...pinned.map((p) => p.at.lon)),
+            Math.min(...pinned.map((p) => p.at.lat)),
+          ],
+          [
+            Math.max(...pinned.map((p) => p.at.lon)),
+            Math.max(...pinned.map((p) => p.at.lat)),
+          ],
+        ],
+        fitBoundsOptions: { padding: padding() },
+        attributionControl: false,
+        dragRotate: false,
+        pitchWithRotate: false,
+        renderWorldCopies: false,
+      });
+      m.touchZoomRotate.disableRotation();
+      // bottom left: the place panel covers the right
+      m.addControl(
+        new ml.AttributionControl({ compact: true, customAttribution: CREDIT }),
+        "bottom-left",
+      );
+      m.addControl(
+        new ml.NavigationControl({ showCompass: false }),
+        "top-left",
+      );
+      m.on("error", (e) => {
+        // tiles that fail to load leave the pins usable; only a dead style is fatal
+        if (!m.isStyleLoaded() && /style|source/i.test(String(e.error)))
+          setFailed(true);
+      });
+      map.current = m;
+
+      // Places that share a spot (Moriah and the temple) sit side by side.
+      const seen = new Map<string, number>();
+      const made = pinned.map((place) => {
+        const key = `${place.at.lat.toFixed(3)},${place.at.lon.toFixed(3)}`;
+        const n = seen.get(key) ?? 0;
+        seen.set(key, n + 1);
+        const el = document.createElement("div");
+        markers.push(
+          new ml.Marker({
+            element: el,
+            anchor: "left",
+            offset: [n * 16 - 8, 0],
+          })
+            .setLngLat([place.at.lon, place.at.lat])
+            .addTo(m),
+        );
+        return { place, el };
+      });
+      setHosts(made);
+      m.on("move", () => labelsRef.current());
+      m.on("load", () => {
+        labelsRef.current();
+        // the credit starts folded: the (i) opens it
+        box.current
+          ?.querySelector(".maplibregl-compact-show")
+          ?.classList.remove("maplibregl-compact-show");
+      });
+
+      const start = new URLSearchParams(location.search).get("focus");
+      if (start && pinned.some((p) => p.id === start)) {
+        setFocus(start);
+        const p = pinned.find((q) => q.id === start)!;
+        m.jumpTo({
+          center: [p.at.lon, p.at.lat],
+          zoom: zoomFor(p),
+          padding: padding(),
+        });
+      } else if (start && places.some((p) => p.id === start)) {
+        setFocus(start);
+      }
+
+      // The theme can change while the map is open.
+      observer = new MutationObserver(() => m.setStyle(mapStyle()));
+      observer.observe(document.documentElement, {
+        attributes: true,
+        attributeFilter: ["data-theme", "data-contrast"],
+      });
+    })().catch(() => setFailed(true));
+    return () => {
+      alive = false;
+      observer?.disconnect();
+      markers.forEach((k) => k.remove());
+      map.current?.remove();
+      map.current = null;
+    };
+    // the map is made once; places come from the server and do not change
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
+
+  const chosen = places.find((p) => p.id === focus) ?? null;
+
+  return (
+    <div className="atlas relative h-[calc(100dvh-10rem)] min-h-[30rem] overflow-hidden border-y border-rule md:rounded-lg md:border">
+      {/* MapLibre makes its container position: relative, so it fills a box */}
+      <div className="absolute inset-0">
+        <div
+          ref={box}
+          className="size-full"
+          role="region"
+          aria-label="Map of the places in the books so far"
+        />
+      </div>
+      {failed && (
+        <p className="absolute inset-x-0 top-1/3 mx-auto max-w-sm rounded-md bg-surface-raised p-4 text-center type-ui-body text-ink-muted shadow-raised">
+          The map could not load. The places are all in the list.
+        </p>
+      )}
+      {hosts.map(({ place, el }) =>
+        createPortal(
+          <Pin
+            place={place}
+            label={shown.has(place.id)}
+            chosen={place.id === focus}
+            onChoose={() => choose(place.id)}
+          />,
+          el,
+          place.id,
+        ),
+      )}
+      <AtlasPanel places={places} chosen={chosen} onChoose={choose} />
+    </div>
+  );
+}
+
+function Pin({
+  place,
+  label,
+  chosen,
+  onChoose,
+}: {
+  place: Pinned;
+  label: boolean;
+  chosen: boolean;
+  onChoose: () => void;
+}) {
+  return (
+    <button
+      type="button"
+      onClick={onChoose}
+      aria-pressed={chosen}
+      className={cn(
+        "atlas-pin group flex items-center gap-1.5 rounded-full focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus",
+        chosen && "z-10",
+      )}
+      data-confidence={place.at.confidence}
+    >
+      <span
+        aria-hidden
+        className={cn(
+          "atlas-dot block size-4 shrink-0 rounded-full border-2 border-ink",
+          chosen ? "bg-ink" : "bg-page",
+        )}
+      />
+      <span
+        className={cn(
+          "rounded-sm bg-page/85 px-1 font-ui text-xs leading-5 font-semibold whitespace-nowrap text-ink transition-opacity",
+          label || chosen ? "opacity-100" : "sr-only",
+        )}
+      >
+        {place.name}
+        <span className="sr-only">
+          , {CONFIDENCE_LABEL[place.at.confidence].toLowerCase()}
+        </span>
+      </span>
+    </button>
+  );
+}

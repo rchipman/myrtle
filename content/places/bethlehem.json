@@ -29,5 +29,11 @@
     "passages": ["Ruth 1:1", "Ruth 1:19", "1 Sam 16:1"],
     "people": ["naomi", "ruth", "boaz", "david", "elimelech", "obed"]
   },
+  "location": {
+    "lat": 31.704306,
+    "lon": 35.207639,
+    "confidence": "certain",
+    "sources": ["openbible-geocoding"]
+  },
   "status": "draft"
 }

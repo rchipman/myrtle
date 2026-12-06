@@ -28,5 +28,11 @@
     "people": ["jesus"],
     "places": ["galilee"]
   },
+  "location": {
+    "lat": 32.70214,
+    "lon": 35.29769,
+    "confidence": "certain",
+    "sources": ["openbible-geocoding"]
+  },
   "status": "draft"
 }

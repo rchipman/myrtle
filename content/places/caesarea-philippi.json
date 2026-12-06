@@ -24,5 +24,11 @@
   "tags": {
     "people": ["peter", "jesus"]
   },
+  "location": {
+    "lat": 33.246111,
+    "lon": 35.693333,
+    "confidence": "certain",
+    "sources": ["openbible-geocoding"]
+  },
   "status": "draft"
 }

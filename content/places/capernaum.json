@@ -47,5 +47,11 @@
     "people": ["peter", "jesus"],
     "places": ["sea-of-galilee", "galilee"]
   },
+  "location": {
+    "lat": 32.881111,
+    "lon": 35.575,
+    "confidence": "likely",
+    "sources": ["openbible-geocoding"]
+  },
   "status": "draft"
 }

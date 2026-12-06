@@ -28,5 +28,11 @@
     "people": ["jesus"],
     "places": ["jerusalem"]
   },
+  "location": {
+    "lat": 31.771661,
+    "lon": 35.255903,
+    "confidence": "likely",
+    "sources": ["openbible-geocoding"]
+  },
   "status": "draft"
 }

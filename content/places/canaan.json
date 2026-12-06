@@ -29,5 +29,11 @@
     "people": ["abraham"],
     "themes": ["promise"]
   },
+  "location": {
+    "lat": 32.766667,
+    "lon": 35.333333,
+    "confidence": "certain",
+    "sources": ["openbible-geocoding"]
+  },
   "status": "draft"
 }

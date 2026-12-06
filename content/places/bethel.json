@@ -24,5 +24,11 @@
     "people": ["jacob"],
     "themes": ["promise"]
   },
+  "location": {
+    "lat": 31.922778,
+    "lon": 35.241389,
+    "confidence": "certain",
+    "sources": ["openbible-geocoding"]
+  },
   "status": "draft"
 }

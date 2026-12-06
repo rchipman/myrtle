@@ -29,5 +29,11 @@
     "people": ["abraham", "isaac"],
     "themes": ["faith"]
   },
+  "location": {
+    "lat": 31.777778,
+    "lon": 35.235556,
+    "confidence": "uncertain",
+    "sources": ["openbible-geocoding"]
+  },
   "status": "draft"
 }

@@ -28,5 +28,11 @@
     "people": ["joseph", "jacob"],
     "themes": ["providence"]
   },
+  "location": {
+    "lat": 30.129444,
+    "lon": 31.3075,
+    "confidence": "certain",
+    "sources": ["openbible-geocoding"]
+  },
   "status": "draft"
 }

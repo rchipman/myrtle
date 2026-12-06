@@ -32,6 +32,7 @@ no non-commercial (NC) data.
 | bible-passage-reference-parser (OpenBible.info, Stephen Smith) | MIT |
 | zod, clsx, tailwind-merge, server-only | MIT |
 | lucide-react | ISC |
+| maplibre-gl (the Atlas map) | BSD-3-Clause |
 
 Development tooling (TypeScript, ESLint, Tailwind, Vitest, Playwright, sharp, tsx) is not shipped and is
 covered by the automated license check in CI (`npm run check:licenses`).
@@ -48,3 +49,11 @@ These come with `next` and are covered by reviewed exceptions in `scripts/check/
 
 - **caniuse-lite**, browser-support data. © Alexis Deveria and contributors, CC BY 4.0. Next.js uses it at build time.
 - **@img/sharp-libvips-\*** and **@img/sharp-wasm32**. libvips is LGPL-3.0-or-later. These are prebuilt binaries for Next's optional image optimiser. They are shipped as a separate library and loaded at run time, and they are not modified.
+
+## Maps and place data
+
+- **Map tiles**: OpenFreeMap (free, no key), built on OpenMapTiles (BSD-3-Clause code, CC BY 4.0 schema) and
+  OpenStreetMap data, © OpenStreetMap contributors, ODbL 1.0. Credited on the map itself.
+- **Place coordinates**: OpenBible.info Bible Geocoding Data, CC BY 4.0
+  (github.com/openbibleinfo/Bible-Geocoding-Data). Credited on the map and listed in `content/sources.json`.
+  Myrtle maps OpenBible's confidence scores onto its own certain / likely / uncertain scale.

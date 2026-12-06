@@ -1,14 +1,29 @@
 import type { Metadata } from "next";
-import { ComingSoon } from "@/components/shell/coming-soon";
+import { AtlasMap } from "@/components/atlas/atlas-map";
+import { atlasPlaces } from "@/lib/atlas";
 
-export const metadata: Metadata = { title: "Atlas" };
+export const metadata: Metadata = {
+  title: "Atlas",
+  description:
+    "The places in the books so far on a map, each marked with how sure its location is.",
+};
 
+/**
+ * The Atlas, first cut: the places from the books on a real map, with how
+ * sure each location is. The timeline, journeys and "See it" moments build on
+ * this same map (M3).
+ */
 export default function Page() {
   return (
-    <ComingSoon
-      title="Atlas"
-      blurb="The whole story on a map, moving through time, with every place's certainty shown."
-      milestone="M3"
-    />
+    <>
+      <header className="mb-(--space-4) max-w-2xl">
+        <h1 className="font-display text-4xl text-ink md:text-5xl">Atlas</h1>
+        <p className="mt-(--space-2) type-lead text-ink-muted">
+          Where the stories happened. Choose a place to see what happened there
+          and where to read about it.
+        </p>
+      </header>
+      <AtlasMap places={atlasPlaces()} />
+    </>
   );
 }

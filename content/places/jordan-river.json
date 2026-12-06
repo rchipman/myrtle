@@ -28,5 +28,11 @@
   "tags": {
     "people": ["john-the-baptist", "jesus"]
   },
+  "location": {
+    "lat": 31.761389,
+    "lon": 35.558333,
+    "confidence": "certain",
+    "sources": ["openbible-geocoding"]
+  },
   "status": "draft"
 }

@@ -804,3 +804,50 @@
   background: color-mix(in srgb, var(--surface-sunken) 80%, transparent);
   box-shadow: inset 3px 0 0 var(--ink);
 }
+
+/* ---------- Atlas ---------- */
+/* A pin's ring shows how sure the location is, like the certainty badges. */
+.atlas-pin[data-confidence="likely"] .atlas-dot {
+  border-style: dashed;
+}
+.atlas-pin[data-confidence="uncertain"] .atlas-dot,
+.atlas-pin[data-confidence="unknown"] .atlas-dot {
+  border-style: dotted;
+}
+.atlas .maplibregl-ctrl-group {
+  background: var(--surface-raised);
+  border: 1px solid var(--rule);
+  box-shadow: none;
+}
+.atlas .maplibregl-ctrl-group button + button {
+  border-top-color: var(--rule);
+}
+.atlas .maplibregl-ctrl-group .maplibregl-ctrl-icon {
+  filter: var(--atlas-icon-filter, none);
+}
+[data-theme="ink"] .atlas {
+  --atlas-icon-filter: invert(1);
+}
+.atlas .maplibregl-ctrl-attrib,
+.atlas .maplibregl-ctrl-attrib-inner {
+  background: color-mix(in oklab, var(--page) 85%, transparent);
+  color: var(--ink-muted);
+  font-family: var(--font-ui);
+}
+.atlas .maplibregl-ctrl-attrib a {
+  color: var(--ink);
+}
+.atlas .maplibregl-ctrl-attrib.maplibregl-compact {
+  background-color: var(--surface-raised);
+}
+/* the (i) is a background image: invert it alone, over the folded box's fill */
+.atlas .maplibregl-ctrl-attrib-button {
+  background-color: transparent;
+  filter: var(--atlas-icon-filter, none);
+}
+/* On phones the place sheet covers the lower map: keep the credit above it. */
+@media (max-width: 767px) {
+  .atlas .maplibregl-ctrl-bottom-left {
+    bottom: 40%;
+  }
+}

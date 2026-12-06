@@ -28,5 +28,11 @@
   "tags": {
     "places": ["capernaum", "nazareth", "sea-of-galilee"]
   },
+  "location": {
+    "lat": 32.76,
+    "lon": 35.527,
+    "confidence": "certain",
+    "sources": ["openbible-geocoding"]
+  },
   "status": "draft"
 }
