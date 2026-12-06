@@ -1,8 +1,7 @@
 "use client";
-import Image from "next/image";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
-import { ArrowLeft, ArrowRight, RotateCcw, X } from "lucide-react";
+import { ArrowLeft, ArrowRight, RotateCcw } from "lucide-react";
 import { useEffect, useRef, useState, type ReactNode } from "react";
 import { CollectibleCard } from "@/components/progress/collectible-card";
 import type { QuizView } from "@/components/progress/quiz";
@@ -10,7 +9,7 @@ import { ReadTracker } from "@/components/progress/reading";
 import type { CardFaceDisplay } from "@/lib/card-faces";
 import { markSeen, recordQuizAnswer } from "@/lib/progress/store";
 import { FOCUS_PRIMARY, FOCUS_QUIET } from "@/lib/ui";
-import { cn } from "@/lib/cn";
+import { FocusCard } from "./focus-card";
 import { GrowingSprig } from "./growing-sprig";
 import { QuizChoice, type ChoiceState } from "./quiz-choice";
 
@@ -91,47 +90,7 @@ export function IdeaCardFlow({
   // holds its answer; the opening's picture otherwise.
   const bgStep = isPage ? step : (questions[qi]?.page ?? 0);
   const bg = backdrops[bgStep] ?? backdrops[0];
-  // The last two, so the new one fades in over the old.
-  const [layers, setLayers] = useState<string[]>(bg ? [bg] : []);
-  if (bg && layers.at(-1) !== bg) setLayers([...layers.slice(-1), bg]);
-
-  // Empty on arrival, so the first segment fills in once the card is up.
-  const [arrived, setArrived] = useState(false);
-  useEffect(() => {
-    const id = requestAnimationFrame(() => setArrived(true));
-    return () => cancelAnimationFrame(id);
-  }, []);
-
   const router = useRouter();
-  const keys = useRef<{ fwd: (() => void) | null; back: (() => void) | null }>({
-    fwd: null,
-    back: null,
-  });
-  useEffect(() => {
-    const onKey = (e: KeyboardEvent) => {
-      if (
-        e.defaultPrevented ||
-        e.altKey ||
-        e.ctrlKey ||
-        e.metaKey ||
-        e.shiftKey
-      )
-        return;
-      const t = e.target as HTMLElement | null;
-      if (t?.closest("input, textarea, select, [contenteditable]")) return;
-      const act =
-        e.key === "ArrowRight"
-          ? keys.current.fwd
-          : e.key === "ArrowLeft"
-            ? keys.current.back
-            : null;
-      if (!act) return;
-      e.preventDefault();
-      act();
-    };
-    window.addEventListener("keydown", onKey);
-    return () => window.removeEventListener("keydown", onKey);
-  }, []);
 
   useEffect(() => {
     // Not on arrival: only when the reader moves through the idea.
@@ -303,112 +262,42 @@ export function IdeaCardFlow({
       ? "Done"
       : `Question ${qi + 1} of ${Q}`;
 
-  const fwdNow = onForward as (() => void) | null;
-  const backNow = onBack as (() => void) | null;
-  useEffect(() => {
-    keys.current = { fwd: fwdNow, back: backNow };
-  });
-
   return (
-    <div className="-mx-6 flex min-h-dvh flex-col md:mx-0 md:items-center md:justify-center md:py-6">
-      {layers.length > 0 && (
-        <div
-          aria-hidden
-          className="idea-backdrop pointer-events-none fixed inset-0 -z-10 hidden overflow-hidden md:block"
-        >
-          {layers.map((src) => (
-            <Image
-              key={src}
-              src={src}
-              alt=""
-              fill
-              sizes="100vw"
-              quality={60}
-              className="object-cover"
-            />
-          ))}
-        </div>
-      )}
-      <section
-        aria-label={overline}
-        className="flex h-dvh w-full flex-col overflow-hidden bg-page md:h-[min(86dvh,48rem)] md:max-w-[54rem] md:rounded-xl md:border md:border-rule md:bg-surface-raised md:shadow-raised"
-      >
-        <header className="shrink-0 px-4 pt-2 pb-3">
-          <div className="flex items-center gap-2">
-            <Link
-              href={leave}
-              aria-label="Close the idea"
-              className="-ml-2 grid size-11 place-items-center rounded-full text-ink-muted hover:bg-ink/5 hover:text-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus"
-            >
-              <X aria-hidden className="size-5" />
-            </Link>
-            <p className="min-w-0 flex-1 truncate type-ui-caption text-ink-muted">
-              {overline}
-            </p>
-            <p
-              className="type-ui-caption text-ink-muted tabular-nums"
-              aria-live="polite"
-            >
-              {label}
-            </p>
-          </div>
-          <div
-            role="progressbar"
-            aria-label="Through the idea"
-            aria-valuemin={0}
-            aria-valuemax={segments}
-            aria-valuenow={done ? segments : step + 1}
-            className="mt-1 flex gap-1"
-          >
-            {Array.from({ length: segments }, (_, i) => (
-              <span
-                key={i}
-                className={cn(
-                  "h-1 flex-1 overflow-hidden rounded-full bg-rule",
-                  i > P && "max-w-10",
-                )}
-              >
-                {/* Fills left to right as the reader moves on. */}
-                <span
-                  className={cn(
-                    "block h-full origin-left rounded-full bg-ink transition-transform duration-500 ease-out motion-reduce:transition-none",
-                    arrived && (i <= step || done)
-                      ? "scale-x-100"
-                      : "scale-x-0",
-                  )}
-                />
-              </span>
-            ))}
-          </div>
-        </header>
-
-        <div
-          ref={scroller}
-          className="min-h-0 flex-1 overflow-y-auto overscroll-contain [container:idea-card/size]"
-        >
-          <ReadTracker idea={idea} book={book}>
-            <div
-              key={step}
-              data-dir={dir}
-              className="idea-page px-5 pt-2 pb-8 sm:px-7 md:px-10 md:pt-4"
-            >
-              <h2 ref={heading} tabIndex={-1} className="sr-only">
-                {label}
-              </h2>
-              {content}
-            </div>
-          </ReadTracker>
-        </div>
-
-        <nav
-          aria-label="Through the idea"
-          className="flex shrink-0 items-center gap-2 border-t border-rule px-4 py-3"
-        >
+    <FocusCard
+      label={overline}
+      caption={overline}
+      status={label}
+      leave={{ href: leave, label: "Close the idea" }}
+      progress={{
+        count: segments,
+        at: step,
+        label: "Through the idea",
+        shortFrom: P + 1,
+      }}
+      backdrop={bg}
+      onForward={onForward}
+      onBack={onBack}
+      scroller={scroller}
+      footer={
+        <>
           {back}
           {forward}
-        </nav>
-      </section>
-    </div>
+        </>
+      }
+    >
+      <ReadTracker idea={idea} book={book}>
+        <div
+          key={step}
+          data-dir={dir}
+          className="idea-page px-5 pt-2 pb-8 sm:px-7 md:px-10 md:pt-4"
+        >
+          <h2 ref={heading} tabIndex={-1} className="sr-only">
+            {label}
+          </h2>
+          {content}
+        </div>
+      </ReadTracker>
+    </FocusCard>
   );
 }
 

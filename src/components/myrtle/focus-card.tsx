@@ -1,0 +1,219 @@
+"use client";
+import Image from "next/image";
+import Link from "next/link";
+import { X } from "lucide-react";
+import { useEffect, useRef, useState, type ReactNode, type Ref } from "react";
+import { cn } from "@/lib/cn";
+import { ReadingSettings } from "./reading-settings";
+
+export type FocusProgress = {
+  /** How many segments the bar has. */
+  count: number;
+  /** Segments up to and including this one are filled. */
+  at: number;
+  /** Read out for the bar, e.g. "Through the idea". */
+  label: string;
+  /** Segments from here on are short (an idea's questions). */
+  shortFrom?: number;
+  /** Segments that can be pressed to jump there, with their names. */
+  select?: { go: (i: number) => void; name: (i: number) => string };
+};
+
+/**
+ * The frame shared by an idea read as a card (IdeaCardFlow) and a Path
+ * session (SessionSteps). Full screen on a phone; on a wider screen a framed
+ * card over a picture, faint across the screen, that fades to the next as the
+ * reader moves on. At the top: the way out, a caption, where the reader is,
+ * the reading settings (Aa), and a segmented bar that fills left to right. Only
+ * the middle scrolls; the controls stay at the foot, and the arrow keys do
+ * what they do (unless something with focus, such as a deck of cards, has
+ * already handled the key).
+ */
+export function FocusCard({
+  label,
+  caption,
+  status,
+  leave,
+  progress,
+  backdrop,
+  onForward,
+  onBack,
+  scroller,
+  footer,
+  className,
+  children,
+}: {
+  /** The card's accessible name. */
+  label: string;
+  /** Small text beside the close button. */
+  caption: ReactNode;
+  /** Where the reader is ("Page 2 of 5"), read out when it changes. */
+  status: ReactNode;
+  leave: { href: string; label: string };
+  progress: FocusProgress;
+  backdrop?: string;
+  onForward: (() => void) | null;
+  onBack: (() => void) | null;
+  scroller?: Ref<HTMLDivElement>;
+  footer: ReactNode;
+  className?: string;
+  children: ReactNode;
+}) {
+  // The last two pictures, so the new one fades in over the old.
+  const [layers, setLayers] = useState<string[]>(backdrop ? [backdrop] : []);
+  if (backdrop && layers.at(-1) !== backdrop)
+    setLayers([...layers.slice(-1), backdrop]);
+
+  // Empty on arrival, so the bar fills in once the card is up.
+  const [arrived, setArrived] = useState(false);
+  useEffect(() => {
+    const id = requestAnimationFrame(() => setArrived(true));
+    return () => cancelAnimationFrame(id);
+  }, []);
+
+  const keys = useRef({ fwd: onForward, back: onBack });
+  useEffect(() => {
+    keys.current = { fwd: onForward, back: onBack };
+  });
+  useEffect(() => {
+    const onKey = (e: KeyboardEvent) => {
+      if (
+        e.defaultPrevented ||
+        e.altKey ||
+        e.ctrlKey ||
+        e.metaKey ||
+        e.shiftKey
+      )
+        return;
+      const t = e.target as HTMLElement | null;
+      if (t?.closest("input, textarea, select, [contenteditable], dialog"))
+        return;
+      const act =
+        e.key === "ArrowRight"
+          ? keys.current.fwd
+          : e.key === "ArrowLeft"
+            ? keys.current.back
+            : null;
+      if (!act) return;
+      e.preventDefault();
+      act();
+    };
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  }, []);
+
+  const { count, at, select, shortFrom } = progress;
+  const segment = (i: number) => (
+    <span className="block h-1 w-full overflow-hidden rounded-full bg-rule group-hover:bg-rule-strong">
+      <span
+        className={cn(
+          "block h-full origin-left rounded-full bg-ink transition-transform duration-500 ease-out motion-reduce:transition-none",
+          arrived && i <= at ? "scale-x-100" : "scale-x-0",
+        )}
+      />
+    </span>
+  );
+  const short = (i: number) => shortFrom !== undefined && i >= shortFrom;
+
+  return (
+    <div
+      className={cn(
+        "-mx-6 flex min-h-dvh flex-col md:mx-0 md:items-center md:justify-center md:py-6",
+        className,
+      )}
+    >
+      {layers.length > 0 && (
+        <div
+          aria-hidden
+          className="idea-backdrop pointer-events-none fixed inset-0 -z-10 hidden overflow-hidden md:block"
+        >
+          {layers.map((src) => (
+            <Image
+              key={src}
+              src={src}
+              alt=""
+              fill
+              sizes="100vw"
+              quality={60}
+              className="object-cover"
+            />
+          ))}
+        </div>
+      )}
+      <section
+        aria-label={label}
+        className="flex h-dvh w-full flex-col overflow-hidden bg-page md:h-[min(88dvh,50rem)] md:max-w-[54rem] md:rounded-xl md:border md:border-rule md:bg-surface-raised md:shadow-raised"
+      >
+        <header className="shrink-0 px-4 pt-2 pb-2">
+          <div className="flex items-center gap-2">
+            <Link
+              href={leave.href}
+              aria-label={leave.label}
+              className="-ml-2 grid size-11 shrink-0 place-items-center rounded-full text-ink-muted hover:bg-ink/5 hover:text-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus"
+            >
+              <X aria-hidden className="size-5" />
+            </Link>
+            <p className="min-w-0 flex-1 truncate type-ui-caption text-ink-muted">
+              {caption}
+            </p>
+            <p
+              className="shrink-0 type-ui-caption text-ink-muted tabular-nums"
+              aria-live="polite"
+            >
+              {status}
+            </p>
+            <ReadingSettings />
+          </div>
+          {select ? (
+            <nav aria-label={progress.label}>
+              <ol className="flex gap-1">
+                {Array.from({ length: count }, (_, i) => (
+                  <li key={i} className={cn("flex-1", short(i) && "max-w-10")}>
+                    <button
+                      type="button"
+                      onClick={() => select.go(i)}
+                      aria-current={i === at ? "step" : undefined}
+                      aria-label={select.name(i)}
+                      className="group flex h-6 w-full items-center focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus"
+                    >
+                      {segment(i)}
+                    </button>
+                  </li>
+                ))}
+              </ol>
+            </nav>
+          ) : (
+            <div
+              role="progressbar"
+              aria-label={progress.label}
+              aria-valuemin={0}
+              aria-valuemax={count}
+              aria-valuenow={Math.min(at + 1, count)}
+              className="flex h-6 items-center gap-1"
+            >
+              {Array.from({ length: count }, (_, i) => (
+                <span key={i} className={cn("flex-1", short(i) && "max-w-10")}>
+                  {segment(i)}
+                </span>
+              ))}
+            </div>
+          )}
+        </header>
+
+        <div
+          ref={scroller}
+          className="min-h-0 flex-1 overflow-y-auto overscroll-contain [container:idea-card/size]"
+        >
+          {children}
+        </div>
+
+        <nav
+          aria-label="Move through"
+          className="flex shrink-0 items-center gap-2 border-t border-rule px-4 py-3"
+        >
+          {footer}
+        </nav>
+      </section>
+    </div>
+  );
+}

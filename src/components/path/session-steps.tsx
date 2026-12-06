@@ -2,7 +2,7 @@
 
 import { ArrowLeft, ArrowRight } from "lucide-react";
 import { useEffect, useRef, useState, type ReactNode } from "react";
-import { FocusBar } from "@/components/shell/focus-bar";
+import { FocusCard } from "@/components/myrtle/focus-card";
 import { cn } from "@/lib/cn";
 import { FLOW_CHANGE, readFlow, sendFlow, type FlowSnapshot } from "@/lib/flow";
 
@@ -16,6 +16,9 @@ export type SessionStep = {
   /** Overline above the heading, e.g. "Idea 1 of 2 · Genesis". */
   kicker?: ReactNode;
   content: ReactNode;
+  /** A picture to show faint behind the card on a wider screen; a step
+   * without one keeps the picture before it. */
+  backdrop?: string;
 };
 
 const PRIMARY =
@@ -24,8 +27,11 @@ const QUIET =
   "inline-flex min-h-11 items-center gap-2 rounded-pill px-4 type-ui-label text-ink-muted hover:bg-ink/5 hover:text-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus";
 
 /**
- * A Path session, one step at a time: a progress bar, the step on its own,
- * then Back and Continue. Every step is rendered (so quizzes and notes keep
+ * A Path session, one step at a time, on a card like an idea's
+ * (IdeaCardFlow): full screen on a phone; on a wider screen a framed card
+ * over the step's picture, faint across the screen. A progress bar that
+ * fills as the reader moves on, the step on its own, then Back and Continue;
+ * the arrow keys do the same. Every step is rendered (so quizzes and notes keep
  * their state and a step reached by a link opens straight away); only the
  * current one shows. The step is kept in the URL hash, so "Return to Session
  * N" and reloads land on it. Moving focuses the new step's heading, so a
@@ -50,12 +56,18 @@ export function SessionSteps({
 }) {
   const [index, setIndex] = useState(0);
   const headings = useRef<Array<HTMLHeadingElement | null>>([]);
+  const scroller = useRef<HTMLDivElement>(null);
   const moved = useRef(false);
   const total = steps.length;
   // A sequence inside the step showing (cards, questions): Continue moves
   // through it first (lib/flow.ts).
   const [flow, setFlow] = useState<FlowSnapshot | null>(null);
   const sections = useRef<Array<HTMLElement | null>>([]);
+
+  // Behind the card: this step's picture, or the last one before it.
+  const backdrop = steps
+    .slice(0, index + 1)
+    .findLast((st) => st.backdrop)?.backdrop;
 
   // Open on the step named in the hash, and follow later hash changes.
   useEffect(() => {
@@ -71,7 +83,7 @@ export function SessionSteps({
 
   useEffect(() => {
     if (!moved.current) return;
-    window.scrollTo({ top: 0 });
+    scroller.current?.scrollTo({ top: 0 });
     headings.current[index]?.focus({ preventScroll: true });
   }, [index]);
 
@@ -96,67 +108,110 @@ export function SessionSteps({
 
   const here = steps[index];
   const after = steps[index + 1];
+  // What the arrow keys do: the same as the buttons showing.
+  const onForward = moreInside
+    ? () => turn(1)
+    : after
+      ? () => go(index + 1)
+      : null;
+  const onBack = backInside
+    ? () => turn(-1)
+    : index > 0
+      ? () => go(index - 1)
+      : null;
 
   return (
-    <div className="session-focus flex min-h-dvh flex-col">
-      <FocusBar
-        leaveHref={backHref}
-        leaveLabel={`Leave the session: back to ${backLabel}`}
-      >
-        <nav
-          aria-label="Steps in this session"
-          className="flex items-center gap-(--space-3)"
-        >
-          <ol className="flex flex-1 gap-1">
-            {steps.map((s, i) => (
-              <li key={s.id} className="flex-1">
-                <button
-                  type="button"
-                  onClick={() => go(i)}
-                  aria-current={i === index ? "step" : undefined}
-                  aria-label={`Step ${i + 1} of ${total}: ${s.label}`}
-                  className="group flex h-11 w-full items-center focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus"
-                >
-                  <span
-                    className={cn(
-                      "block h-1.5 w-full rounded-pill transition-colors duration-300",
-                      i <= index
-                        ? "bg-ink"
-                        : "bg-rule-strong/60 group-hover:bg-rule-strong",
-                    )}
-                  />
-                </button>
-              </li>
-            ))}
-          </ol>
-          <p className="shrink-0 type-ui-caption text-ink-muted tabular-nums">
-            {index + 1} / {total}
-          </p>
-        </nav>
-      </FocusBar>
-
-      <header className="mx-auto max-w-2xl pt-(--space-5)">
-        {index === 0 && (
-          <p className="flex flex-wrap items-center gap-x-2 gap-y-1 type-ui-overline text-ink-muted">
-            {overline}
-          </p>
-        )}
-        <h1
-          className={cn(
-            "text-balance",
-            index === 0
-              ? "mt-(--space-1) type-headline-m md:type-headline-l"
-              : "type-ui-caption text-ink-muted",
+    <FocusCard
+      className="session-focus"
+      label={title}
+      caption={index === 0 ? backLabel : title}
+      status={`${here.label} · ${index + 1} of ${total}`}
+      leave={{
+        href: backHref,
+        label: `Leave the session: back to ${backLabel}`,
+      }}
+      progress={{
+        count: total,
+        at: index,
+        label: "Steps in this session",
+        select: {
+          go,
+          name: (i) => `Step ${i + 1} of ${total}: ${steps[i].label}`,
+        },
+      }}
+      backdrop={backdrop}
+      onForward={onForward}
+      onBack={onBack}
+      scroller={scroller}
+      footer={
+        <>
+          {index > 0 || backInside ? (
+            <button
+              type="button"
+              onClick={() => (backInside ? turn(-1) : go(index - 1))}
+              className={QUIET}
+            >
+              <ArrowLeft aria-hidden className="size-4" />
+              Back
+            </button>
+          ) : null}
+          {moreInside ? (
+            <button
+              type="button"
+              onClick={() => turn(1)}
+              className={`${PRIMARY} ml-auto`}
+            >
+              <span>
+                {flow!.label}
+                {flow!.sub && (
+                  <span className="text-on-ink/70 tabular-nums">
+                    {" "}
+                    · {flow!.sub}
+                  </span>
+                )}
+              </span>
+              <ArrowRight aria-hidden className="size-4" />
+            </button>
+          ) : (
+            after && (
+              <button
+                type="button"
+                onClick={() => go(index + 1)}
+                className={`${PRIMARY} ml-auto`}
+              >
+                <span>
+                  Continue
+                  <span className="max-sm:sr-only">: {after.label}</span>
+                </span>
+                <ArrowRight aria-hidden className="size-4" />
+              </button>
+            )
           )}
-        >
-          {title}
-        </h1>
-        {index === 0 && status && (
-          <p className="mt-(--space-1) min-h-6">{status}</p>
-        )}
-      </header>
+        </>
+      }
+    >
+      <div className="mx-auto max-w-2xl px-5 pb-10 sm:px-7 md:px-0">
+        <header className="pt-(--space-3)">
+          {index === 0 && (
+            <p className="flex flex-wrap items-center gap-x-2 gap-y-1 type-ui-overline text-ink-muted">
+              {overline}
+            </p>
+          )}
+          <h1
+            className={cn(
+              "text-balance",
+              index === 0
+                ? "mt-(--space-1) type-headline-m md:type-headline-l"
+                : "sr-only",
+            )}
+          >
+            {title}
+          </h1>
+          {index === 0 && status && (
+            <p className="mt-(--space-1) min-h-6">{status}</p>
+          )}
+        </header>
 
-      <div className="mx-auto flex w-full max-w-2xl flex-1 flex-col">
         {steps.map((s, i) => (
           <section
             key={s.id}
@@ -167,7 +222,7 @@ export function SessionSteps({
             data-step
             hidden={i !== index}
             aria-labelledby={`${s.id}-h`}
-            className="step-in pt-(--space-4)"
+            className={cn("step-in", index === 0 && "pt-(--space-4)")}
           >
             <p className="flex flex-wrap items-center gap-x-2 gap-y-1 type-ui-overline text-ink-muted">
               {s.kicker ?? s.label}
@@ -185,54 +240,10 @@ export function SessionSteps({
             <div className="mt-(--space-5)">{s.content}</div>
           </section>
         ))}
-
-        <div aria-hidden className="h-(--space-8) shrink-0" />
-        <div className="sticky bottom-0 z-20 -mx-6 mt-auto flex items-center justify-between gap-(--space-3) border-t border-rule bg-page/95 px-6 py-(--space-3) backdrop-blur-sm sm:mx-0 sm:px-0">
-          {index > 0 || backInside ? (
-            <button
-              type="button"
-              onClick={() => (backInside ? turn(-1) : go(index - 1))}
-              className={QUIET}
-            >
-              <ArrowLeft aria-hidden className="size-4" />
-              Back
-            </button>
-          ) : (
-            <span />
-          )}
-          {moreInside ? (
-            <button type="button" onClick={() => turn(1)} className={PRIMARY}>
-              <span>
-                {flow!.label}
-                {flow!.sub && (
-                  <span className="text-on-ink/70 tabular-nums">
-                    {" "}
-                    · {flow!.sub}
-                  </span>
-                )}
-              </span>
-              <ArrowRight aria-hidden className="size-4" />
-            </button>
-          ) : (
-            after && (
-              <button
-                type="button"
-                onClick={() => go(index + 1)}
-                className={PRIMARY}
-              >
-                <span>
-                  Continue
-                  <span className="max-sm:sr-only">: {after.label}</span>
-                </span>
-                <ArrowRight aria-hidden className="size-4" />
-              </button>
-            )
-          )}
-        </div>
         <p aria-live="polite" className="sr-only">
           Step {index + 1} of {total}: {here.label}
         </p>
       </div>
-    </div>
+    </FocusCard>
   );
 }

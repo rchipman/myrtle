@@ -52,7 +52,8 @@ import {
   visibleReference,
 } from "@/lib/content/site-content";
 import { questionKey } from "@/lib/progress/rules";
-import { eraSceneId } from "@/lib/scenes";
+import { eraSceneId, sceneSrc } from "@/lib/scenes";
+import { ideaPageArt } from "@/lib/idea-art";
 import { ERAS } from "@/lib/story";
 import { CARD } from "@/lib/ui";
 import { cn } from "@/lib/cn";
@@ -223,6 +224,7 @@ export default async function Page({ params }: PageProps<"/path/[session]">) {
       id: "where",
       label: "Where we are",
       title: eraLabel(session.era),
+      backdrop: session.picture?.src ?? (scene ? sceneSrc(scene) : undefined),
       content: (
         <>
           {session.picture ? (
@@ -258,6 +260,7 @@ export default async function Page({ params }: PageProps<"/path/[session]">) {
         id: `read-${i + 1}`,
         label: ideas.length > 1 ? `Read ${i + 1}` : "Read",
         title: k.title,
+        backdrop: ideaPageArt(k.book, k.id).find((a) => a.image)?.image?.src,
         kicker: (
           <>
             <span>
