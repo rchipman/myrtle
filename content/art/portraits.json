@@ -1,5 +1,5 @@
 {
-  "$comment": "Asset manifest for canonical portrait tokens. focus = face centre as a fraction of the source image (x, y). Run `npm run art:crop` after editing. Every image is an AI-assisted illustration (Gemini 3 Pro Image), reviewed against docs/ILLUSTRATION_GUIDE.md.",
+  "$comment": "Asset manifest for canonical portrait tokens. focus = the subject's centre as a fraction of the source image (x, y): the tip of the nose for a person, the middle of the group for an object or place. scale (default 1) widens the bust and face crops, for paintings whose subject is drawn larger (the stand-ins) or is a whole scene. Run `npm run art:crop` after editing. Every image is an AI-assisted illustration (Gemini 3 Pro Image), reviewed against docs/ILLUSTRATION_GUIDE.md.",
   "defaults": {
     "medallion": {
       "cx": 0.5,
@@ -24,8 +24,8 @@
       "accent": "#3B4A8C",
       "accentName": "indigo",
       "focus": [
-        0.5,
-        0.37
+        0.49,
+        0.33
       ],
       "review": "approved",
       "notes": "Fix tassels to mantle corners in a final pass."
@@ -39,7 +39,7 @@
       "accentName": "burnt terracotta",
       "focus": [
         0.5,
-        0.35
+        0.33
       ],
       "review": "approved"
     },
@@ -51,8 +51,8 @@
       "accent": "#D9A021",
       "accentName": "saffron",
       "focus": [
-        0.52,
-        0.37
+        0.51,
+        0.34
       ],
       "review": "approved"
     },
@@ -65,7 +65,7 @@
       "accentName": "crimson",
       "focus": [
         0.51,
-        0.33
+        0.34
       ],
       "review": "approved"
     },
@@ -77,8 +77,8 @@
       "accent": "#7FA6CC",
       "accentName": "soft sky blue",
       "focus": [
-        0.52,
-        0.33
+        0.55,
+        0.36
       ],
       "review": "approved"
     },
@@ -90,8 +90,8 @@
       "accent": "#5D6B7A",
       "accentName": "slate blue-grey",
       "focus": [
-        0.5,
-        0.37
+        0.54,
+        0.38
       ],
       "review": "approved"
     },
@@ -103,8 +103,8 @@
       "accent": "#2F7C7A",
       "accentName": "sea teal",
       "focus": [
-        0.52,
-        0.3
+        0.5,
+        0.32
       ],
       "review": "approved",
       "notes": "Masts a bit tall."
@@ -117,8 +117,8 @@
       "accent": "#6B7A2E",
       "accentName": "olive green",
       "focus": [
-        0.41,
-        0.3
+        0.43,
+        0.34
       ],
       "review": "approved"
     },
@@ -130,8 +130,8 @@
       "accent": "#B4562E",
       "accentName": "many-colored robe",
       "focus": [
-        0.5,
-        0.27
+        0.51,
+        0.31
       ],
       "review": "approved"
     },
@@ -143,8 +143,8 @@
       "accent": "#C9A13B",
       "accentName": "barley gold",
       "focus": [
-        0.52,
-        0.3
+        0.5,
+        0.33
       ],
       "review": "approved"
     },
@@ -157,8 +157,9 @@
       "accentName": "limestone white",
       "focus": [
         0.58,
-        0.32
+        0.4
       ],
+      "scale": 1.5,
       "review": "approved",
       "notes": "Place vignette; first-century city with Herod's Temple."
     },
@@ -170,9 +171,10 @@
       "accent": "#C8A26B",
       "accentName": "warm ochre",
       "focus": [
-        0.5,
-        0.36
+        0.49,
+        0.32
       ],
+      "scale": 1.55,
       "review": "pending",
       "placeholder": true,
       "notes": "Stand-in, unfinished on purpose and faceless. Any man without his own portrait."
@@ -186,8 +188,9 @@
       "accentName": "warm ochre",
       "focus": [
         0.5,
-        0.36
+        0.34
       ],
+      "scale": 1.55,
       "review": "pending",
       "placeholder": true,
       "notes": "Stand-in, unfinished on purpose and faceless. Any woman without her own portrait."
@@ -201,8 +204,9 @@
       "accentName": "warm ochre",
       "focus": [
         0.5,
-        0.36
+        0.34
       ],
+      "scale": 1.55,
       "review": "pending",
       "placeholder": true,
       "notes": "Stand-in, unfinished on purpose and faceless. A boy, where a person is known as a child."
@@ -215,9 +219,10 @@
       "accent": "#C8A26B",
       "accentName": "warm ochre",
       "focus": [
-        0.5,
-        0.36
+        0.49,
+        0.34
       ],
+      "scale": 1.55,
       "review": "pending",
       "placeholder": true,
       "notes": "Stand-in, unfinished on purpose and faceless. A girl, where a person is known as a child."
@@ -233,6 +238,7 @@
         0.5,
         0.36
       ],
+      "scale": 1.55,
       "review": "pending",
       "placeholder": true,
       "notes": "Stand-in medallion. A man of the patriarchs' time, in striped and zigzag wool as in the Beni Hasan tomb painting."
@@ -246,8 +252,9 @@
       "accentName": "warm ochre",
       "focus": [
         0.5,
-        0.36
+        0.35
       ],
+      "scale": 1.55,
       "review": "pending",
       "placeholder": true,
       "notes": "Stand-in medallion. A woman of the patriarchs' time, patterned wool dress, headband."
@@ -260,9 +267,10 @@
       "accent": "#C8A26B",
       "accentName": "warm ochre",
       "focus": [
-        0.5,
-        0.36
+        0.49,
+        0.38
       ],
+      "scale": 1.55,
       "review": "pending",
       "placeholder": true,
       "notes": "Stand-in medallion. A boy of the patriarchs' time."
@@ -278,6 +286,7 @@
         0.5,
         0.36
       ],
+      "scale": 1.55,
       "review": "pending",
       "placeholder": true,
       "notes": "Stand-in medallion. A girl of the patriarchs' time."
@@ -291,8 +300,9 @@
       "accentName": "warm ochre",
       "focus": [
         0.5,
-        0.36
+        0.32
       ],
+      "scale": 1.55,
       "review": "pending",
       "placeholder": true,
       "notes": "Stand-in medallion. A Jewish man of the first century: striped tunic, tasselled mantle."
@@ -305,9 +315,10 @@
       "accent": "#C8A26B",
       "accentName": "warm ochre",
       "focus": [
-        0.5,
-        0.36
+        0.49,
+        0.33
       ],
+      "scale": 1.55,
       "review": "pending",
       "placeholder": true,
       "notes": "Stand-in medallion. A Jewish woman of the first century, mantle over the head."
@@ -321,8 +332,9 @@
       "accentName": "warm ochre",
       "focus": [
         0.5,
-        0.36
+        0.34
       ],
+      "scale": 1.55,
       "review": "pending",
       "placeholder": true,
       "notes": "Stand-in medallion. A Jewish boy of the first century."
@@ -336,8 +348,9 @@
       "accentName": "warm ochre",
       "focus": [
         0.5,
-        0.36
+        0.31
       ],
+      "scale": 1.55,
       "review": "pending",
       "placeholder": true,
       "notes": "Stand-in medallion. A Jewish girl of the first century."
@@ -350,9 +363,10 @@
       "accent": "#C8A26B",
       "accentName": "warm ochre",
       "focus": [
-        0.5,
-        0.36
+        0.49,
+        0.37
       ],
+      "scale": 1.55,
       "review": "pending",
       "placeholder": true,
       "notes": "Stand-in medallion. An Egyptian man: linen, broad collar, wig."
@@ -368,6 +382,7 @@
         0.5,
         0.36
       ],
+      "scale": 1.55,
       "review": "pending",
       "placeholder": true,
       "notes": "Stand-in medallion. A man of the Babylonian and Persian courts: curled beard, fluted cap."
@@ -383,6 +398,7 @@
         0.5,
         0.36
       ],
+      "scale": 1.55,
       "review": "pending",
       "placeholder": true,
       "notes": "Stand-in medallion. A Roman man in a toga."
@@ -395,9 +411,10 @@
       "accent": "#C8A26B",
       "accentName": "warm ochre",
       "focus": [
-        0.5,
-        0.5
+        0.45,
+        0.55
       ],
+      "scale": 1.5,
       "review": "pending",
       "placeholder": true,
       "notes": "Stand-in, unfinished on purpose and faceless. Any object without its own picture."
@@ -410,9 +427,10 @@
       "accent": "#C8A26B",
       "accentName": "warm ochre",
       "focus": [
-        0.5,
-        0.5
+        0.52,
+        0.52
       ],
+      "scale": 1.5,
       "review": "pending",
       "placeholder": true,
       "notes": "Stand-in medallion. Money and weights: coins, a balance, stone weights."
@@ -425,9 +443,10 @@
       "accent": "#C8A26B",
       "accentName": "warm ochre",
       "focus": [
-        0.5,
-        0.5
+        0.53,
+        0.55
       ],
+      "scale": 1.5,
       "review": "pending",
       "placeholder": true,
       "notes": "Stand-in medallion. Measures: a measuring reed, a cord, a basket of grain."
@@ -440,9 +459,10 @@
       "accent": "#C8A26B",
       "accentName": "warm ochre",
       "focus": [
-        0.5,
-        0.5
+        0.48,
+        0.58
       ],
+      "scale": 1.5,
       "review": "pending",
       "placeholder": true,
       "notes": "Stand-in medallion. Writing: a blank scroll, a reed pen, an inkpot."
@@ -455,9 +475,10 @@
       "accent": "#C8A26B",
       "accentName": "warm ochre",
       "focus": [
-        0.5,
-        0.5
+        0.48,
+        0.55
       ],
+      "scale": 1.5,
       "review": "pending",
       "placeholder": true,
       "notes": "Stand-in medallion. Worship: a horned stone altar, smoke, a horn of oil."
@@ -470,9 +491,10 @@
       "accent": "#C8A26B",
       "accentName": "warm ochre",
       "focus": [
-        0.5,
-        0.5
+        0.52,
+        0.55
       ],
+      "scale": 1.5,
       "review": "pending",
       "placeholder": true,
       "notes": "Stand-in medallion. Fields and village life: sheaves, a sickle, a winnowing fork, sandals."
@@ -488,6 +510,7 @@
         0.5,
         0.5
       ],
+      "scale": 1.5,
       "review": "pending",
       "placeholder": true,
       "notes": "Stand-in, unfinished on purpose and faceless. Any theme or idea."
@@ -501,8 +524,9 @@
       "accentName": "warm ochre",
       "focus": [
         0.5,
-        0.5
+        0.57
       ],
+      "scale": 1.5,
       "review": "pending",
       "placeholder": true,
       "notes": "Stand-in, unfinished on purpose and faceless. Places of the patriarchs and the wilderness: tents, flocks, open hills."
@@ -515,9 +539,10 @@
       "accent": "#C8A26B",
       "accentName": "warm ochre",
       "focus": [
-        0.5,
-        0.5
+        0.55,
+        0.45
       ],
+      "scale": 1.5,
       "review": "pending",
       "placeholder": true,
       "notes": "Stand-in, unfinished on purpose and faceless. Places of Israel and Judah from the judges to the kings: an Iron Age hill town."
@@ -531,8 +556,9 @@
       "accentName": "warm ochre",
       "focus": [
         0.5,
-        0.5
+        0.48
       ],
+      "scale": 1.5,
       "review": "pending",
       "placeholder": true,
       "notes": "Stand-in, unfinished on purpose and faceless. Places of Mesopotamia, Babylon and Persia."
@@ -548,6 +574,7 @@
         0.5,
         0.5
       ],
+      "scale": 1.5,
       "review": "pending",
       "placeholder": true,
       "notes": "Stand-in, unfinished on purpose and faceless. Places of the New Testament: first-century Galilee and the Roman world."

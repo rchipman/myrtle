@@ -15,6 +15,7 @@ type Entry = {
   id: string;
   source: string;
   focus: [number, number];
+  scale?: number;
   review: string;
   kind?: string;
   placeholder?: boolean;
@@ -42,14 +43,29 @@ function box(w: number, h: number, cx: number, cy: number, size: number) {
   return { left, top, width: side, height: side };
 }
 
+// The medallion keeps the whole painted circle, so it can only lean a little
+// toward a subject who sits off-centre before the brushed edge shows.
+const LEAN = 0.03;
+const lean = (f: number, c: number) =>
+  c + Math.max(-LEAN, Math.min(LEAN, f - c));
+
 for (const p of manifest.portraits) {
   if (p.review !== "approved" && !p.placeholder) continue;
   const src = path.join(root, p.source);
   const { width = 0, height = 0 } = await sharp(src).metadata();
   const m = manifest.defaults.medallion;
-  const b = manifest.defaults.bust;
+  const person = p.kind === "person";
+  const scale = p.scale ?? 1;
+  // A person's crop sits a little below the nose, to frame the head and
+  // shoulders; an object or place is cropped around its middle.
+  const b = {
+    size: manifest.defaults.bust.size * scale,
+    dy: person ? manifest.defaults.bust.dy * scale : 0,
+  };
   await sharp(src)
-    .extract(box(width, height, m.cx, m.cy, m.size))
+    .extract(
+      box(width, height, person ? lean(p.focus[0], m.cx) : m.cx, m.cy, m.size),
+    )
     .resize(640, 640)
     .webp({ quality: 82 })
     .toFile(path.join(outDir, `${p.id}-medallion.webp`));
@@ -58,7 +74,12 @@ for (const p of manifest.portraits) {
     .resize(256, 256)
     .webp({ quality: 82 })
     .toFile(path.join(outDir, `${p.id}-bust.webp`));
-  const f = p.kind === "person" ? manifest.defaults.face : b;
+  const f = person
+    ? {
+        size: manifest.defaults.face.size * scale,
+        dy: manifest.defaults.face.dy * scale,
+      }
+    : b;
   await sharp(src)
     .extract(box(width, height, p.focus[0], p.focus[1] + f.dy, f.size))
     .resize(128, 128)

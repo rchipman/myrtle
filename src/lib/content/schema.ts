@@ -358,7 +358,10 @@ export const PortraitAsset = z.object({
   source: z.string(),
   accent: z.string().regex(/^#[0-9a-fA-F]{6}$/),
   accentName: z.string(),
+  /** The subject's centre (x, y): the nose for a person, else the middle. */
   focus: z.tuple([z.number().min(0).max(1), z.number().min(0).max(1)]),
+  /** Widens the bust and face crops for a subject drawn larger (default 1). */
+  scale: z.number().min(0.5).max(2.4).optional(),
   review: z.enum(["pending", "approved", "rejected"]),
   /** A stand-in medallion, not anyone's portrait (see PLACEHOLDER_KINDS). */
   placeholder: z.boolean().optional(),
