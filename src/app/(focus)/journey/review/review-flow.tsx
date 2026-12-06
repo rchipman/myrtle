@@ -4,6 +4,7 @@ import { useEffect, useRef, useState, type ReactNode } from "react";
 import { Button, ButtonLink } from "@/components/myrtle/button";
 import { Portrait, PortraitPlaceholder } from "@/components/myrtle/portrait";
 import { QuizChoice, type ChoiceState } from "@/components/myrtle/quiz-choice";
+import { SpeechText } from "@/components/myrtle/speech-text";
 import { CollectibleCard } from "@/components/progress/collectible-card";
 import { milestoneReason } from "@/components/progress/moments";
 import { displayFace, type CardFaceView } from "@/lib/card-faces";
@@ -401,7 +402,9 @@ function ItemStep({
               lang="en"
               className="read-scripture text-read-0 leading-read text-ink italic"
             >
-              <p>{item.prompt}</p>
+              <p>
+                <SpeechText text={item.prompt} segments={item.promptSegments} />
+              </p>
             </blockquote>
             {item.promptRef && (
               <figcaption className="mt-1.5 font-ui text-xs font-semibold text-ink">

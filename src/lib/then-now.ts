@@ -72,9 +72,10 @@ function passesGuards(
   end: number,
 ) {
   if (!MEASURE_KINDS.has(entry.kind)) return true;
+  // `**` emphasis markers (src/lib/emphasis.ts) don't break the count: "twenty **shekels**".
   return (
-    COUNT_BEFORE.test(text.slice(0, start)) &&
-    !PLAIN_ENGLISH_AFTER.test(text.slice(end))
+    COUNT_BEFORE.test(text.slice(0, start).replace(/\*+$/, "")) &&
+    !PLAIN_ENGLISH_AFTER.test(text.slice(end).replace(/^\*+/, ""))
   );
 }
 

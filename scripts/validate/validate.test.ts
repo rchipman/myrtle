@@ -190,6 +190,44 @@ describe("content validator", () => {
       }),
     ).toEqual([]);
   });
+  it("checks that speech spans are excerpts of the quote", () => {
+    const quote = (speech: unknown) => ({
+      "books/ruth/ideas/loyal.json": {
+        ...IDEA,
+        quotes: [{ ...IDEA.quotes[0], speech }],
+      },
+    });
+    expect(run(quote([{ who: "god", text: "I will go" }]))).toEqual([]);
+    expect(run(quote([{ who: "god", text: "I will stay" }])).join()).toMatch(
+      /quotes\.0\.speech\.0\.text: “I will stay” is not an exact excerpt/,
+    );
+    expect(run(quote([{ who: "moses", text: "I will go" }])).join()).toMatch(
+      /quotes\.0\.speech\.0\.who/,
+    );
+  });
+  it("checks **emphasis** in body and deeper", () => {
+    const body = (b: string[], deeper: string[] = []) => ({
+      "books/ruth/ideas/loyal.json": { ...IDEA, body: b, deeper },
+    });
+    expect(run(body(["Ruth chose to **stay with Naomi**."]))).toEqual([]);
+    expect(run(body(["Ruth chose to **stay with Naomi."])).join()).toMatch(
+      /body\.0: unbalanced \*\* emphasis marker/,
+    );
+    expect(
+      run(
+        body(
+          ["Ruth chose to stay with Naomi."],
+          ["Then she **chose again, and stayed."],
+        ),
+      ).join(),
+    ).toMatch(/deeper\.0: unbalanced/);
+    expect(warnings(body(["Ruth **chose** to **stay**."])).join()).toMatch(
+      /more than one bold phrase/,
+    );
+    expect(run(body(["**Ruth** chose to stay with Naomi."])).join()).toMatch(
+      /body\.0: don.t bold the drop-cap opening/,
+    );
+  });
   it("checks KJV quotes against the KJV", () => {
     const ok = {
       ...IDEA,
@@ -691,6 +729,11 @@ describe("style lint", () => {
       "The intergenerational socioeconomic implications of levirate institutions necessitate considerable interpretative sophistication, particularly regarding the theological significance of covenantal faithfulness demonstrated through extraordinary interpersonal commitment and responsibility.";
     expect(gradeLevel(easy)).toBeLessThan(6);
     expect(gradeLevel(hard + " " + hard)).toBeGreaterThan(14);
+  });
+  it("ignores ** emphasis markers when counting and matching", () => {
+    expect(lintParagraph("Ruth stayed. **It mattered.**")).toEqual([]);
+    const ninety = Array.from({ length: 90 }, () => "word").join(" ");
+    expect(lintParagraph(`**${ninety}**`)).toEqual([]);
   });
   it("flags loaded words as warnings, not errors", () => {
     expect(lintParagraph("Some call it a legend.")).toEqual([

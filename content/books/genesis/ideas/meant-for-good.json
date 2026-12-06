@@ -6,7 +6,7 @@
   "title": "What you meant for evil: Genesis ends in Egypt",
   "body": [
     "Jacob and his family move to Egypt. Before he leaves, God tells him in a night vision not to be afraid to go down, because God will make Jacob a great nation there, go with him, and bring him back. Pharaoh lets the family settle in the land of Goshen.",
-    "When Jacob dies, the brothers fear that Joseph will finally pay them back. Joseph weeps. He says he is not in the place of God, and that what they intended for evil, God intended for good, to keep many people alive. He promises to provide for them and speaks kindly to them.",
+    "When Jacob dies, the brothers fear that Joseph will finally pay them back. Joseph weeps. He says he is not in the place of God, and that what they intended for evil, **God intended for good**, to keep many people alive. He promises to provide for them and speaks kindly to them.",
     "The book ends with Joseph's death at 110, in a coffin in Egypt. He makes the sons of Israel promise to carry his bones to the land God promised to Abraham, Isaac and Jacob. Genesis ends with the family in Egypt and the promise still unfulfilled, which leads straight into Exodus."
   ],
   "deeper": [
@@ -17,7 +17,14 @@
     {
       "ref": "Gen 46:3-4",
       "translation": "BSB",
-      "text": "“I am God,” He said, “the God of your father. Do not be afraid to go down to Egypt, for I will make you into a great nation there. I will go down with you to Egypt, and I will surely bring you back. And Joseph’s own hands will close your eyes.”"
+      "text": "“I am God,” He said, “the God of your father. Do not be afraid to go down to Egypt, for I will make you into a great nation there. I will go down with you to Egypt, and I will surely bring you back. And Joseph’s own hands will close your eyes.”",
+      "speech": [
+        { "who": "god", "text": "“I am God,”" },
+        {
+          "who": "god",
+          "text": "“the God of your father. Do not be afraid to go down to Egypt, for I will make you into a great nation there. I will go down with you to Egypt, and I will surely bring you back. And Joseph’s own hands will close your eyes.”"
+        }
+      ]
     },
     {
       "ref": "Gen 50:19-20",

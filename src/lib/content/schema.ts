@@ -6,6 +6,7 @@
  * quotes match the Bible text, references exist, tags and source ids resolve).
  */
 import { z } from "zod";
+import { SPEAKERS } from "../speech";
 
 export const Id = z
   .string()
@@ -118,11 +119,23 @@ export type Tags = z.infer<typeof Tags>;
 export const Translation = z.enum(["BSB", "KJV"]);
 export type Translation = z.infer<typeof Translation>;
 
+/**
+ * Words spoken by God (or Jesus) inside a quote, shown in the speech colour.
+ * `text` is an exact excerpt of the quote's text: the words inside the speech
+ * marks, not the "God said" frame. Jesus' words come from the BSB's own markup
+ * (src/lib/speech.ts), so authored spans are mostly God's.
+ */
+export const SpeechSpan = z.object({
+  who: z.enum(SPEAKERS),
+  text: z.string().min(1),
+});
+
 /** Verbatim quote; checked against data/bible/<translation> by the validator. 1–3 verses. */
 export const Quote = z.object({
   ref: Ref,
   translation: Translation.default("BSB"),
   text: z.string().min(3),
+  speech: z.array(SpeechSpan).optional(),
 });
 export type Quote = z.infer<typeof Quote>;
 

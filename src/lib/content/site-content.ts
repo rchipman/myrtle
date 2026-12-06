@@ -12,6 +12,7 @@ import type { EntityView } from "@/components/myrtle/entity-chip";
 import type { ThenNowView } from "@/components/myrtle/then-now-chip";
 import type { DidYouKnowView } from "@/components/home/did-you-know-card";
 import { formatRef, isValidRef } from "@/lib/bible/reference";
+import { quoteSegments } from "@/lib/bible/text-core";
 import { describeModern, entryCertainty } from "@/lib/then-now";
 import { isVisible, loadContentOrThrow } from "./load";
 import { arcsWithIdeas, canonicalOrder, ideasInReadingOrder } from "./read";
@@ -238,6 +239,7 @@ export function cardFaces(): CardFaceView[] {
         book,
         idea,
         quiz: quiz && quizView(quiz),
+        speech: quoteSegments,
         art: idea.card
           ? ideaCardArt(book.id, idea.id, taggedEntities(idea.tags))
           : undefined,

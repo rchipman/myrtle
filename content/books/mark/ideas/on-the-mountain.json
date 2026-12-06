@@ -7,7 +7,7 @@
   "body": [
     "Six days later Jesus takes three disciples, Peter, James and John, up a high mountain, away from the others. There he is transfigured before them: his clothes become dazzling white, brighter than anyone could make them.",
     "Elijah and Moses appear and talk with him. Many readers take Moses to stand for the law and Elijah for the prophets, so that the whole Hebrew Bible seems to gather around Jesus. Peter, terrified, offers to put up three shelters.",
-    "A cloud covers them, and a voice says, “This is My beloved Son. Listen to Him!” It echoes the voice at the baptism, but this time it speaks to the disciples. When the cloud lifts they see only Jesus. He tells them to say nothing until the Son of Man has risen."
+    "A cloud covers them, and a voice says, “This is My beloved Son. Listen to Him!” It echoes the voice at the baptism, but **this time it speaks to the disciples**. When the cloud lifts they see only Jesus. He tells them to say nothing until the Son of Man has risen."
   ],
   "deeper": [
     "Mark does not name the mountain. Early Christian tradition points to Mount Tabor in Lower Galilee, and some scholars suggest Mount Hermon, which is near Caesarea Philippi. The true site is unknown.",
@@ -22,7 +22,10 @@
     {
       "ref": "Mark 9:7",
       "translation": "BSB",
-      "text": "Then a cloud appeared and enveloped them, and a voice came from the cloud: “This is My beloved Son. Listen to Him!”"
+      "text": "Then a cloud appeared and enveloped them, and a voice came from the cloud: “This is My beloved Son. Listen to Him!”",
+      "speech": [
+        { "who": "god", "text": "“This is My beloved Son. Listen to Him!”" }
+      ]
     }
   ],
   "whereToRead": ["Mark 9:2-13", "Exod 24:15-18"],

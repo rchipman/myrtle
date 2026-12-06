@@ -5,7 +5,7 @@
   "order": 1,
   "title": "Two sons, a birthright and a stolen blessing",
   "body": [
-    "Isaac and Rebekah have twin sons, Esau and Jacob. While they are still unborn, God tells Rebekah that two nations are in her womb and that the older will serve the younger.",
+    "Isaac and Rebekah have twin sons, Esau and Jacob. While they are still unborn, God tells Rebekah that two nations are in her womb and that **the older will serve the younger**.",
     "The brothers grow up very different. Esau, the hunter, sells his birthright, the firstborn's special share, to Jacob for a bowl of stew. Years later Rebekah and Jacob trick the old, blind Isaac so that Jacob receives the blessing meant for Esau.",
     "The text does not excuse the deceit. Esau cries out in anger and grief, the family splits, and Jacob has to flee. Yet the promise made to Abraham still moves forward, now through a flawed family and a younger son."
   ],
@@ -17,7 +17,13 @@
     {
       "ref": "Gen 25:23",
       "translation": "BSB",
-      "text": "and He declared to her: “Two nations are in your womb, and two peoples from within you will be separated; one people will be stronger than the other, and the older will serve the younger.”"
+      "text": "and He declared to her: “Two nations are in your womb, and two peoples from within you will be separated; one people will be stronger than the other, and the older will serve the younger.”",
+      "speech": [
+        {
+          "who": "god",
+          "text": "“Two nations are in your womb, and two peoples from within you will be separated; one people will be stronger than the other, and the older will serve the younger.”"
+        }
+      ]
     },
     {
       "ref": "Gen 25:33-34",

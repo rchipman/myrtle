@@ -3,8 +3,16 @@
 import { useState } from "react";
 import type { Translation } from "@/lib/content/schema";
 import { cn } from "@/lib/cn";
+import { hasSpeech, type SpeechSegment } from "@/lib/speech";
+import { SPEECH_LEGEND, SpeechText } from "./speech-text";
 
-export type QuoteView = { ref: string; translation: Translation; text: string };
+export type QuoteView = {
+  ref: string;
+  translation: Translation;
+  text: string;
+  /** Words of God and of Jesus, from quoteSegments (server-side). */
+  segments?: SpeechSegment[];
+};
 
 const CREDIT: Record<Translation, string> = {
   BSB: "Berean Standard Bible",
@@ -35,7 +43,9 @@ export function QuoteBlock({
         lang="en"
         className="read-scripture text-read-0 leading-read text-ink italic"
       >
-        <p>{q.text}</p>
+        <p>
+          <SpeechText text={q.text} segments={q.segments} />
+        </p>
       </blockquote>
       <figcaption className="mt-2 flex flex-wrap items-center gap-x-3 gap-y-1 font-ui text-xs text-ink-muted">
         <cite className="font-semibold tracking-wide text-ink not-italic">
@@ -66,6 +76,9 @@ export function QuoteBlock({
               );
             })}
           </span>
+        )}
+        {hasSpeech(q.segments) && (
+          <span className="basis-full">{SPEECH_LEGEND}</span>
         )}
       </figcaption>
     </figure>

@@ -3,9 +3,10 @@
 import { useId, useState } from "react";
 import { ChevronDown } from "lucide-react";
 import type { Claim, Source } from "@/lib/content/schema";
-import { DropCapParagraph } from "./drop-cap";
+import { DropCapParagraph, splitDropCap } from "./drop-cap";
 import { EntityChip, type EntityView } from "./entity-chip";
 import { Portrait } from "./portrait";
+import { ProseText } from "./prose-text";
 import { QuoteBlock, type QuoteView } from "./quote-block";
 import { ClaimLine } from "./claim-line";
 import { SourcesList } from "./sources-list";
@@ -116,9 +117,16 @@ export function IdeaCard({
             <div className="prose-myrtle">
               {idea.body.map((p, i) =>
                 i === 0 ? (
-                  <DropCapParagraph key={i}>{p}</DropCapParagraph>
+                  <DropCapParagraph
+                    key={i}
+                    rest={<ProseText segments={splitDropCap(p).rest} />}
+                  >
+                    {p}
+                  </DropCapParagraph>
                 ) : (
-                  <p key={i}>{p}</p>
+                  <p key={i}>
+                    <ProseText segments={p} />
+                  </p>
                 ),
               )}
             </div>
@@ -135,7 +143,9 @@ export function IdeaCard({
           <div className="space-y-5">
             <div className="prose-myrtle">
               {idea.deeper.map((p, i) => (
-                <p key={i}>{p}</p>
+                <p key={i}>
+                  <ProseText segments={p} />
+                </p>
               ))}
             </div>
             <p className="font-ui text-sm">

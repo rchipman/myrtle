@@ -63,6 +63,7 @@ describe("reading order", () => {
 describe("teaser", () => {
   it("returns the first sentence", () => {
     expect(teaser("First one. Second one.")).toBe("First one.");
+    expect(teaser("A **bold** start. Then more.")).toBe("A bold start.");
   });
   it("does not split on a dot inside a number", () => {
     expect(teaser("Version 1.5 is out. Next.")).toBe("Version 1.5 is out.");

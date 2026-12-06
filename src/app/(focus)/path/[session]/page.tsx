@@ -4,7 +4,7 @@ import { notFound } from "next/navigation";
 import { CertaintyBadge } from "@/components/myrtle/certainty-badge";
 import { DraftTag } from "@/components/myrtle/draft-tag";
 import { DropCapParagraph, splitDropCap } from "@/components/myrtle/drop-cap";
-import { ChippedText } from "@/components/myrtle/then-now-chip";
+import { ProseText } from "@/components/myrtle/prose-text";
 import { chipParagraphs } from "@/lib/then-now";
 import { EntityChip } from "@/components/myrtle/entity-chip";
 import { IdeaCards } from "@/components/myrtle/idea-cards";
@@ -96,7 +96,7 @@ function ideaChips(
   ];
   const chipped = chipParagraphs(prose, visibleReference());
   const chips = (i: number) => (
-    <ChippedText
+    <ProseText
       key={i}
       segments={chipped[i]}
       views={views}

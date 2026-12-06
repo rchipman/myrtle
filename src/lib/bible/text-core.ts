@@ -6,6 +6,14 @@ import { readFileSync } from "node:fs";
 import { join } from "node:path";
 import type { Translation } from "@/lib/content/schema";
 import { expandRef, parseRef, type ParsedRef, type VerseId } from "./reference";
+import {
+  findSpeechRanges,
+  hasSpeech,
+  speechSegments,
+  wjQuoteRanges,
+  type SpeechSegment,
+  type SpeechSpan,
+} from "../speech";
 
 export type ChapterData = {
   translation: Translation;
@@ -13,7 +21,13 @@ export type ChapterData = {
   chapter: number;
   title?: string;
   headings?: Array<{ before: number; text: string }>;
-  verses: Array<{ v: number; text: string; omitted?: true }>;
+  /** `wj`: words of Jesus, [start, end) offsets into `text` (BSB only; see scripts/import-bible.ts). */
+  verses: Array<{
+    v: number;
+    text: string;
+    omitted?: true;
+    wj?: Array<[number, number]>;
+  }>;
 };
 
 const DATA = join(process.cwd(), "data/bible");
@@ -89,4 +103,28 @@ export function findQuoteMismatch(
     from = at + piece.length;
   }
   return null;
+}
+
+/**
+ * A quote split into plain runs and the words of God and Jesus, or undefined
+ * when nobody in it is marked as speaking. Authored `speech` spans come first;
+ * BSB quotes add the words of Jesus from the imported `wj` ranges.
+ */
+export function quoteSegments(q: {
+  ref: string;
+  translation: Translation;
+  text: string;
+  speech?: SpeechSpan[];
+}): SpeechSegment[] | undefined {
+  const ranges = findSpeechRanges(q.text, q.speech ?? []);
+  const parsed = q.translation === "BSB" ? parseRef(q.ref) : null;
+  if (parsed)
+    ranges.push(
+      ...wjQuoteRanges(
+        q.text,
+        getPassage(q.translation, parsed).filter((v) => !v.omitted),
+      ),
+    );
+  const segments = speechSegments(q.text, ranges);
+  return hasSpeech(segments) ? segments : undefined;
 }

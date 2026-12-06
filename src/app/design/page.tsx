@@ -17,6 +17,7 @@ import { Hero } from "@/components/home/hero";
 import { Portrait } from "@/components/myrtle/portrait";
 import { SceneVignette } from "@/components/myrtle/scene";
 import { QuizChoice } from "@/components/myrtle/quiz-choice";
+import { ProseText } from "@/components/myrtle/prose-text";
 import { QuoteBlock } from "@/components/myrtle/quote-block";
 import { ReadingSettings } from "@/components/myrtle/reading-settings";
 import { ReadingSurface } from "@/components/myrtle/reading-surface";
@@ -26,6 +27,7 @@ import { allPortraits } from "@/lib/art";
 import { allScenes } from "@/lib/scenes";
 import { fallbackPortrait } from "@/lib/card-art";
 import { claimSourceIds } from "@/lib/content/read";
+import { quoteSegments } from "@/lib/bible/text-core";
 import { CollectibleCard } from "@/components/progress/collectible-card";
 import { displayFace } from "@/lib/card-faces";
 import {
@@ -36,7 +38,14 @@ import {
 } from "@/lib/content/site-content";
 import { ERAS } from "@/lib/story";
 import { CERTAINTY_LEVELS } from "@/lib/content/schema";
-import { CARD_TILES, ENTITIES, IDEA, SHELF, SOURCES } from "./fixtures";
+import {
+  CARD_TILES,
+  ENTITIES,
+  IDEA,
+  SHELF,
+  SOURCES,
+  SPEECH_QUOTES,
+} from "./fixtures";
 import { MockMap } from "./mock-map";
 import { ReadingPreview } from "./reading-preview";
 import { Swatches } from "./swatches";
@@ -117,6 +126,7 @@ const SECTIONS = [
   ["type", "Type & reading tokens"],
   ["aa", "Reading settings (Aa)"],
   ["dropcaps", "Drop caps"],
+  ["speech", "Speech & key phrases"],
   ["portraits", "Portraits"],
   ["scenes", "Hero scenes"],
   ["chips", "Entity chips & certainty"],
@@ -316,6 +326,29 @@ export default function DesignPage() {
                   than a thousand years, that keep returning to one promise and
                   the people who carried it.
                 </DropCapParagraph>
+              </div>
+            </div>
+          </Both>
+        </Section>
+
+        <Section
+          id="speech"
+          title="Words of God and Jesus; key phrases"
+          note="Inside scripture, the words of God (authored spans on a quote) and of Jesus (the BSB's own markup) are semibold in --speech, a gold that passes 4.5:1 as body text (7:1 in high contrast). A legend sits by the gold wherever it shows. In our own prose, one **key phrase** per idea is semibold in ink."
+        >
+          <Both>
+            <div className="space-y-6">
+              {SPEECH_QUOTES.map((q) => (
+                <QuoteBlock
+                  key={q.ref}
+                  className="max-w-[var(--read-measure)]"
+                  quote={{ ...q, segments: quoteSegments(q) }}
+                />
+              ))}
+              <div className="prose-myrtle">
+                <p>
+                  <ProseText segments="God speaks, and the world comes to be. The first chapter of the Bible is built on **a voice that makes things**, one day at a time." />
+                </p>
               </div>
             </div>
           </Both>

@@ -69,6 +69,19 @@
   margin-top: 0.9em;
 }
 
+/* ---------- Emphasis and speech ----------
+ * `.key-phrase`: the one **key phrase** of an idea (src/lib/emphasis.ts).
+ * `.speech-divine`: the words of God and of Jesus in scripture, in gold ink
+ * (src/lib/speech.ts). The colour is a second cue; the weight carries it in
+ * high contrast, and a legend says what gold means. */
+.key-phrase {
+  font-weight: 600;
+}
+.speech-divine {
+  font-weight: 600;
+  color: var(--speech);
+}
+
 /* ---------- Passage translation switch ----------
  * Two radio buttons choose BSB or KJV with no JavaScript: the unchecked
  * translation is hidden. See src/components/myrtle/passage-reader.tsx. */

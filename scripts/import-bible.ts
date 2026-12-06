@@ -3,17 +3,24 @@
  * data/third-party/) into per-chapter JSON under data/bible/<translation>/.
  *
  *   BSB: data/third-party/bsb/bsb.txt                    (berean.bible, tab-separated)
+ *        data/third-party/bsb/bsb_usfm.zip               (berean.bible USFM: words of Jesus only)
  *   KJV: data/third-party/kjv/eng-kjv2006_usfm.zip       (eBible.org USFM, 1769 text)
  *
  * Output (deterministic, committed; re-run with `npm run import:bible`):
  *   data/bible/<t>/index.json            source, checksum, verse counts per chapter
- *   data/bible/<t>/<OSIS>/<chapter>.json { translation, book, chapter, title?, headings?, verses: [{ v, text, omitted? }] }
+ *   data/bible/<t>/<OSIS>/<chapter>.json { translation, book, chapter, title?, headings?, verses: [{ v, text, omitted?, wj? }] }
  *
  * Verse text is kept verbatim apart from markup: USFM word/character markers are
  * unwrapped, footnotes dropped, and the KJV paragraph sign (¶) removed. KJV psalm
  * superscriptions (\d) become the chapter `title`; the BSB prints them inside verse 1,
  * so they stay there. Verses a translation omits (e.g. Matt 17:21 in the BSB) are kept
  * with `omitted: true` and empty text so verse numbering lines up across translations.
+ *
+ * Words of Jesus (BSB only): the plain text stays bsb.txt's. The BSB's own USFM
+ * edition marks Jesus' words with \wj; we rebuild each verse's plain text from it,
+ * and where that equals the bsb.txt verse exactly we keep the marked character
+ * ranges as `wj: [[start, end], …]` (UTF-16 offsets into `text`, end exclusive).
+ * Where the two differ, the verse gets no ranges and the import reports it.
  */
 import { createHash } from "node:crypto";
 import { execFileSync } from "node:child_process";
@@ -25,7 +32,13 @@ const ROOT = join(import.meta.dirname, "..");
 const THIRD = join(ROOT, "data/third-party");
 const OUT = join(ROOT, "data/bible");
 
-export type Verse = { v: number; text: string; omitted?: true };
+/** `wj`: words-of-Jesus ranges, [start, end) offsets into `text` (BSB only). */
+export type Verse = {
+  v: number;
+  text: string;
+  omitted?: true;
+  wj?: Array<[number, number]>;
+};
 export type Chapter = {
   translation: "BSB" | "KJV";
   book: string;
@@ -68,6 +81,141 @@ export function parseBsb(txt: string): Chapter[] {
     );
   }
   return [...chapters.values()];
+}
+
+// ---------- BSB words of Jesus (USFM) ----------
+
+/** A verse rebuilt from the BSB USFM: its plain text and the \wj ranges in it. */
+export type WjVerse = { text: string; wj: Array<[number, number]> };
+
+/** USFM markers whose line holds no verse text (titles, headings, cross-reference lines). */
+const BSB_SKIP = /^(id|h|toc\d|mt\d?|ms\d?|mr|s\d?|r|qa|rem|usfm)$/;
+/** Paragraph and poetry markers: their text carries the current verse on. */
+const BSB_FLOW = /^(p|m|b|d|q\d?|qr|pc|pmo|li\d?|lf|nb|mi|pi\d?)$/;
+/** Character styles unwrapped to their text (translators' additions, divine name…). */
+const CHAR_STYLES = /^(add|nd|tl|it|bk|qt|sc)$/;
+/**
+ * Inline tokens: a verse number, a closing marker (the space after it is text),
+ * or an opening marker (the one space after it belongs to the marker).
+ */
+const TOKEN = /\\v (\d+) ?|\\\+?([a-z]+\d?)\*|\\\+?([a-z]+\d?) ?/g;
+
+/**
+ * Parses one book of the BSB USFM into verses keyed "chapter:verse", each with
+ * its plain text (markup unwrapped, footnotes dropped, whitespace collapsed the
+ * way `tidy` does) and the character ranges inside \wj … \wj*.
+ */
+export function parseBsbWj(usfm: string, osis: string): Map<string, WjVerse> {
+  // Characters of each verse, each flagged as words of Jesus or not.
+  const raw = new Map<string, Array<{ c: string; wj: boolean }>>();
+  let chapter = 0;
+  let current: Array<{ c: string; wj: boolean }> | undefined;
+  let inWj = false;
+  const push = (s: string) => {
+    if (current) for (const c of s) current.push({ c, wj: inWj });
+  };
+  for (const rawLine of usfm.split(/\r?\n/)) {
+    const line = rawLine.trim();
+    if (!line) continue;
+    const marker = line.match(/^\\([a-z]+\d?)(?:\s+|$)(.*)$/);
+    if (!marker) {
+      push(` ${line}`);
+      continue;
+    }
+    const [, tag, rest] = marker;
+    if (tag === "c") {
+      chapter = Number(rest);
+      current = undefined;
+      continue;
+    }
+    if (BSB_SKIP.test(tag)) continue;
+    if (tag !== "v" && !BSB_FLOW.test(tag))
+      throw new Error(`BSB USFM ${osis}: unhandled marker \\${tag}`);
+    push(" ");
+    // Footnotes and cross references are dropped whole.
+    const body = (tag === "v" ? line : rest)
+      .replace(/\\f .*?\\f\*/g, "")
+      .replace(/\\x .*?\\x\*/g, "");
+    let at = 0;
+    for (const m of body.matchAll(TOKEN)) {
+      push(body.slice(at, m.index));
+      at = m.index + m[0].length;
+      const [, verse, closer, opener] = m;
+      if (verse) {
+        const key = `${chapter}:${verse}`;
+        if (raw.has(key))
+          throw new Error(`BSB USFM ${osis} ${key}: verse appears twice`);
+        raw.set(key, (current = []));
+        continue;
+      }
+      const name = closer ?? opener;
+      if (name === "wj") inWj = !closer;
+      else if (!CHAR_STYLES.test(name))
+        throw new Error(`BSB USFM ${osis}: unhandled marker \\${name}`);
+    }
+    push(body.slice(at));
+  }
+  if (inWj) throw new Error(`BSB USFM ${osis}: \\wj left open`);
+
+  const out = new Map<string, WjVerse>();
+  for (const [key, chars] of raw) {
+    // Collapse whitespace runs to one space and trim, as `tidy` does, keeping the flags.
+    const kept: Array<{ c: string; wj: boolean }> = [];
+    for (const ch of chars) {
+      if (!/\s/.test(ch.c)) kept.push({ ...ch });
+      else if (kept.length && kept.at(-1)!.c !== " ")
+        kept.push({ c: " ", wj: ch.wj });
+      else if (kept.length) kept.at(-1)!.wj &&= ch.wj;
+    }
+    if (kept.at(-1)?.c === " ") kept.pop();
+    const text = kept.map((k) => k.c).join("");
+    if (text.includes("\\"))
+      throw new Error(`BSB USFM ${osis} ${key}: markup left in "${text}"`);
+    // Runs of flagged characters, never starting or ending on a space.
+    const wj: Array<[number, number]> = [];
+    let start = -1;
+    kept.forEach((k, i) => {
+      const on = k.wj && k.c !== " ";
+      if (on && start < 0) start = i;
+      if (!k.wj && start >= 0) {
+        let end = i;
+        while (kept[end - 1].c === " ") end--;
+        wj.push([start, end]);
+        start = -1;
+      }
+    });
+    if (start >= 0) wj.push([start, kept.length]);
+    out.set(key, { text, wj });
+  }
+  return out;
+}
+
+/**
+ * Adds `wj` ranges to the BSB chapters where the USFM verse text equals the
+ * bsb.txt verse exactly, so the printed text is always bsb.txt's. Returns the
+ * count of verses given ranges and the verses skipped because the texts differ.
+ */
+export function addWordsOfJesus(
+  chapters: Chapter[],
+  usfmBooks: Map<string, Map<string, WjVerse>>,
+): { withWj: number; mismatched: string[] } {
+  let withWj = 0;
+  const mismatched: string[] = [];
+  for (const ch of chapters) {
+    const book = usfmBooks.get(ch.book);
+    if (!book) throw new Error(`BSB USFM: no book ${ch.book}`);
+    for (const v of ch.verses) {
+      const u = book.get(`${ch.chapter}:${v.v}`);
+      if (!u || u.wj.length === 0) continue;
+      if (u.text !== v.text) {
+        mismatched.push(`${ch.book} ${ch.chapter}:${v.v}`);
+        continue;
+      }
+      v.wj = u.wj;
+      withWj++;
+    }
+  }
+  return { withWj, mismatched };
 }
 
 // ---------- KJV (USFM) ----------
@@ -146,7 +294,7 @@ export function parseUsfmBook(usfm: string, book: BookInfo): Chapter[] {
 function write(
   translation: "bsb" | "kjv",
   chapters: Chapter[],
-  source: Record<string, string>,
+  source: Record<string, string | number>,
 ) {
   const dir = join(OUT, translation);
   rmSync(dir, { recursive: true, force: true });
@@ -188,32 +336,51 @@ function write(
   );
 }
 
+const zipNames = (zip: string) =>
+  execFileSync("unzip", ["-Z1", zip], { encoding: "utf8" }).split("\n");
+const unzipText = (zip: string, name: string) =>
+  execFileSync("unzip", ["-p", zip, name], {
+    encoding: "utf8",
+    maxBuffer: 64 << 20,
+  });
+
 function main() {
   const bsbBuf = readFileSync(join(THIRD, "bsb/bsb.txt"));
-  write("bsb", parseBsb(bsbBuf.toString("utf8")), {
+  const bsb = parseBsb(bsbBuf.toString("utf8"));
+  const wjZip = join(THIRD, "bsb/bsb_usfm.zip");
+  const wjNames = zipNames(wjZip);
+  const wjBooks = new Map(
+    BOOKS.map((b) => {
+      const name = wjNames.find((n) => n === `${b.usfm}.usfm`);
+      if (!name) throw new Error(`BSB USFM: no file for ${b.usfm}`);
+      return [b.osis, parseBsbWj(unzipText(wjZip, name), b.osis)];
+    }),
+  );
+  const { withWj, mismatched } = addWordsOfJesus(bsb, wjBooks);
+  console.log(
+    `bsb: words of Jesus marked in ${withWj} verses; ${mismatched.length} skipped (USFM text differs from bsb.txt)${mismatched.length ? `: ${mismatched.join(", ")}` : ""}`,
+  );
+  write("bsb", bsb, {
     source: "https://bereanbible.com/bsb.txt",
     file: "data/third-party/bsb/bsb.txt",
     sha256: sha256(bsbBuf),
     license: "Public domain (dedicated April 30, 2023)",
+    wjSource: "https://bereanbible.com/bsb_usfm.zip",
+    wjFile: "data/third-party/bsb/bsb_usfm.zip",
+    wjSha256: sha256(readFileSync(wjZip)),
+    wjVerses: withWj,
+    wjSkipped: mismatched.length,
   });
 
   const zip = join(THIRD, "kjv/eng-kjv2006_usfm.zip");
   const zipBuf = readFileSync(zip);
-  const names = execFileSync("unzip", ["-Z1", zip], { encoding: "utf8" }).split(
-    "\n",
-  );
+  const names = zipNames(zip);
   const kjv = BOOKS.flatMap((b) => {
     const name = names.find((n) =>
       new RegExp(`^\\d\\d-${b.usfm}.*\\.usfm$`).test(n),
     );
     if (!name) throw new Error(`KJV: no USFM file for ${b.usfm}`);
-    return parseUsfmBook(
-      execFileSync("unzip", ["-p", zip, name], {
-        encoding: "utf8",
-        maxBuffer: 64 << 20,
-      }),
-      b,
-    );
+    return parseUsfmBook(unzipText(zip, name), b);
   });
   write("kjv", kjv, {
     source: "https://ebible.org/Scriptures/eng-kjv2006_usfm.zip",

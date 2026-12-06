@@ -6,9 +6,10 @@
  */
 import { formatRef, isValidRef } from "@/lib/bible/reference";
 import type { QuizView } from "@/components/progress/quiz";
-import type { KeyIdea, Translation } from "@/lib/content/schema";
+import type { KeyIdea, Quote, Translation } from "@/lib/content/schema";
 import type { CardFace } from "@/lib/progress/milestone-review";
 import type { CardImage, IdeaArt } from "./idea-cards";
+import type { SpeechSegment } from "./speech";
 
 export type CardFaceView = CardFace & {
   /** The arc's title, for "Ruth · At the threshing floor". */
@@ -36,7 +37,10 @@ export function buildCardFace({
   idea,
   quiz,
   art,
+  speech,
 }: {
+  /** Splits the verse for the words of God and Jesus (`quoteSegments`, server-side). */
+  speech?: (quote: Quote) => SpeechSegment[] | undefined;
   book: {
     id: string;
     title: string;
@@ -49,6 +53,7 @@ export function buildCardFace({
   if (!idea.card || !quiz || quiz.questions.length === 0) return null;
   const quote = idea.quotes[idea.card.quote] ?? idea.quotes[0];
   const image = art ? faceImage(art) : undefined;
+  const segments = speech?.(quote);
   return {
     idea: idea.id,
     book: book.id,
@@ -56,7 +61,11 @@ export function buildCardFace({
     arcTitle: book.arcs.find((a) => a.id === idea.arc)?.title,
     title: idea.title,
     summary: idea.card.summary,
-    verse: { text: quote.text, refLabel: refLabel(quote.ref) },
+    verse: {
+      text: quote.text,
+      refLabel: refLabel(quote.ref),
+      ...(segments && { segments }),
+    },
     translation: quote.translation,
     href: `/read/${book.id}/${idea.id}`,
     questions: quiz.questions.map((q) => ({ ...q, quiz: quiz.id })),

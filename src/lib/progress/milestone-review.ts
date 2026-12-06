@@ -9,13 +9,20 @@
  *  - question: one question from the idea's own quiz.
  */
 
+import type { SpeechSegment } from "@/lib/speech";
+
 export type CardFace = {
   idea: string;
   book: string;
   bookTitle: string;
   title: string;
   summary: string;
-  verse: { text: string; refLabel: string };
+  verse: {
+    text: string;
+    refLabel: string;
+    /** Words of God and of Jesus in the verse, for the gold. */
+    segments?: SpeechSegment[];
+  };
   href: string;
   questions: Array<{
     quiz: string;
@@ -35,6 +42,8 @@ export type ReviewItem = {
   prompt: string;
   /** For "verse" items, the verse's reference under the prompt. */
   promptRef?: string;
+  /** For "verse" items, the prompt split for the words of God and Jesus. */
+  promptSegments?: SpeechSegment[];
   choices: string[];
   answer: number;
   /** Shown after answering: where the answer comes from. */
@@ -169,6 +178,7 @@ export function buildReview({
         kind,
         prompt: card.verse.text,
         promptRef: `${card.verse.refLabel} (BSB)`,
+        ...(card.verse.segments && { promptSegments: card.verse.segments }),
         ...withChoices(
           card.title,
           wrong.map((c) => c.title),

@@ -15,6 +15,9 @@
 [data-theme="parchment"] {
   color-scheme: light;
   --selection: color-mix(in srgb, var(--gilt) 25%, transparent);
+  /* words of God and of Jesus (.speech-divine): a darker gilt that reads as
+   * body text, 5.42:1 on surface-raised. Gilt itself is 2.96:1, decorative only. */
+  --speech: #7d5f22;
 
   /* locked/undiscovered imagery: sepia on Parchment (see sepia-veil) */
   --locked-filter: grayscale(1) sepia(0.55) contrast(0.92) brightness(1.02);
@@ -41,6 +44,8 @@
 [data-theme="ink"] {
   color-scheme: dark;
   --selection: color-mix(in srgb, var(--gilt) 30%, transparent);
+  /* words of God and of Jesus: Ink's gilt already reads as text (6.41:1 on surface-raised) */
+  --speech: var(--gilt);
 
   /* locked/undiscovered imagery: grey on Ink */
   --locked-filter: grayscale(1) contrast(0.9) brightness(0.8);
@@ -77,6 +82,8 @@
   --on-ink: #fbf8f1;
   --gilt: #7d5f22;
   --focus: #5e3a12;
+  /* gilt is under 7:1 here, so speech falls back to ink; bold still marks it */
+  --speech: var(--ink);
 }
 [data-theme="ink"][data-contrast="high"],
 [data-contrast="high"] [data-theme="ink"] {
@@ -92,6 +99,7 @@
   --on-ink: #000000;
   --gilt: #e0b862;
   --focus: #f0d48f;
+  --speech: var(--gilt); /* 9.1:1 or more on every surface */
 }
 
 /* ---------- Reading tokens ----------

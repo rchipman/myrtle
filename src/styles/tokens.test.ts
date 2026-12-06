@@ -68,6 +68,9 @@ const PAIRS: Array<[string, string, number]> = [
   ["focus", "page", 3], // focus ring
   ["focus", "surface-raised", 3],
   ["map-label", "map-land", 4.5],
+  ["speech", "page", 4.5], // words of God and of Jesus, in quote text
+  ["speech", "surface-raised", 4.5],
+  ["speech", "surface-sunken", 4.5],
 ];
 // Not tested, by design-system rule: ink-faint ("never for text that must be
 // read") and gilt ("decorative/large only"; Parchment gilt is 2.96:1). Nor
@@ -85,6 +88,8 @@ describe("high-contrast variants", () => {
     for (const t of [THEMES["parchment-high"], THEMES["ink-high"]]) {
       expect(contrast(t("ink"), t("page"))).toBeGreaterThanOrEqual(7);
       expect(contrast(t("ink-muted"), t("page"))).toBeGreaterThanOrEqual(7);
+      for (const bg of ["page", "surface-raised", "surface-sunken"])
+        expect(contrast(t("speech"), t(bg))).toBeGreaterThanOrEqual(7);
     }
   });
 });

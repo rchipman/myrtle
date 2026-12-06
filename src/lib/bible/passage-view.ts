@@ -11,6 +11,8 @@ export type PassageVerse = {
   /** What to print as the superscript: "16", or "2:1" where the chapter changes. */
   label: string;
   text: string;
+  /** Words of Jesus, as [start, end) ranges of `text` (BSB only). */
+  wj?: Array<[number, number]>;
 };
 
 export type PassageBlock =
@@ -19,7 +21,12 @@ export type PassageBlock =
 
 type ChapterLike = {
   headings?: Array<{ before: number; text: string }>;
-  verses: Array<{ v: number; text: string; omitted?: true }>;
+  verses: Array<{
+    v: number;
+    text: string;
+    omitted?: true;
+    wj?: Array<[number, number]>;
+  }>;
 };
 
 export function buildPassageBlocks(
@@ -62,6 +69,7 @@ export function buildPassageBlocks(
           ? `${id.chapter}:${id.verse}`
           : String(id.verse),
       text: verse.text,
+      ...(verse.wj && { wj: verse.wj }),
     });
     lastChapter = id.chapter;
   }
