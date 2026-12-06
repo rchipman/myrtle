@@ -410,6 +410,109 @@ describe("content validator", () => {
     expect(errs).toMatch(/"cubits" is already a form of "cubit"/);
     expect(errs).toMatch(/"Gen 99:1" is not a valid scripture reference/);
   });
+  it("checks deep dives and their awards", () => {
+    const Q = {
+      id: "q1",
+      prompt: "Who stayed with Naomi?",
+      choices: ["Ruth", "Orpah"],
+      answer: 0,
+      explanation: "Ruth stayed; Orpah went home.",
+      ref: "Ruth 1:16",
+    };
+    const section = (id: string, lens: string, extra = {}) => ({
+      id,
+      lens,
+      title: `About ${id}`,
+      body: ["Ruth chose to stay with Naomi when she could have gone home."],
+      questions: [{ ...Q, id: `${id}-q` }],
+      ...extra,
+    });
+    const DIVE = {
+      id: "ruth",
+      entity: "person:ruth",
+      dek: "A Moabite widow whose loyalty changed a family's story.",
+      sections: [
+        section("story", "biblical", {
+          quotes: [
+            {
+              ref: "Ruth 1:16",
+              translation: "BSB",
+              text: "wherever you go, I will go",
+            },
+          ],
+          ideas: ["ruth/loyal"],
+        }),
+        section("history", "historical", {
+          claims: [
+            {
+              text: "A claim with a source.",
+              certainty: "consensus",
+              sources: ["src-a"],
+            },
+          ],
+        }),
+        section("map", "geographical"),
+        section("since", "impact"),
+      ],
+      status: "draft",
+    };
+    const AWARD = {
+      id: "deep-dive-ruth",
+      title: "Gleaner",
+      kind: "deep-dive",
+      rule: { type: "deep-dive-complete", dive: "ruth" },
+      summary: "Answer every question in the Ruth deep dive right.",
+      meaning: ["Ruth went further than she had to."],
+      status: "draft",
+    };
+    expect(
+      run({
+        "deep-dives/ruth.json": DIVE,
+        "journey/awards.json": [AWARD],
+      }),
+    ).toEqual([]);
+
+    const errs = run({
+      "deep-dives/ruth.json": {
+        ...DIVE,
+        entity: "person:orpah",
+        sections: [
+          DIVE.sections[0],
+          { ...DIVE.sections[1], id: "story" },
+          section("map", "geographical", {
+            place: "atlantis",
+            journey: "nowhere",
+            ideas: ["ruth/missing"],
+            questions: [{ ...Q, id: "story-q" }],
+          }),
+          section("more", "biblical"),
+        ],
+      },
+      "journey/awards.json": [
+        {
+          ...AWARD,
+          id: "dive-a",
+          rule: { type: "deep-dive-complete", dive: "jonah" },
+        },
+        { ...AWARD, id: "dive-b", kind: "book" },
+      ],
+    }).join("\n");
+    expect(errs).toMatch(/unknown entity "person:orpah"/);
+    expect(errs).toMatch(/no section looks at it through the impact lens/);
+    expect(errs).toMatch(/duplicate section id "story"/);
+    expect(errs).toMatch(/duplicate question id "story-q"/);
+    expect(errs).toMatch(/unknown place "atlantis"/);
+    expect(errs).toMatch(/unknown journey "nowhere"/);
+    expect(errs).toMatch(/unknown idea "ruth\/missing"/);
+    expect(errs).toMatch(/unknown deep dive "jonah"/);
+    expect(errs).toMatch(/kind "book" doesn't match rule "deep-dive-complete"/);
+    // dive-b is the only award for "ruth", so it still counts as its one award
+    expect(errs).not.toMatch(/needs exactly one award/);
+    expect(run({ "deep-dives/ruth.json": DIVE }).join("\n")).toMatch(
+      /needs exactly one award with rule deep-dive-complete \(found 0\)/,
+    );
+  });
+
   it("checks journey stations and awards", () => {
     const STATION = {
       id: "bethlehem",

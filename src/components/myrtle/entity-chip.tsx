@@ -26,6 +26,8 @@ export type EntityView = {
   certainty?: Certainty;
   say?: Say;
   original?: Original;
+  /** Its deep dive's id, if it has one. */
+  dive?: string;
 };
 
 const KIND_ICON = {

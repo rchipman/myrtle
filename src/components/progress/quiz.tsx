@@ -19,8 +19,10 @@ export type QuestionView = {
 
 export type QuizView = {
   id: string;
-  book: string;
+  /** A book's quiz carries its book; a deep dive's check carries its dive. */
+  book?: string;
   idea?: string;
+  dive?: string;
   questions: QuestionView[];
 };
 
@@ -39,7 +41,7 @@ export function QuestionCard({
   onAnswer,
   className,
 }: {
-  quiz: Pick<QuizView, "id" | "book" | "idea">;
+  quiz: Pick<QuizView, "id" | "book" | "idea" | "dive">;
   question: QuestionView;
   number?: number;
   refPanel?: ReactNode;
@@ -59,8 +61,9 @@ export function QuestionCard({
     recordQuizAnswer({
       quiz: quiz.id,
       q: question.id,
-      book: quiz.book,
+      ...(quiz.book ? { book: quiz.book } : {}),
       ...(quiz.idea ? { idea: quiz.idea } : {}),
+      ...(quiz.dive ? { dive: quiz.dive } : {}),
       choice: i,
       correct: ok,
     });

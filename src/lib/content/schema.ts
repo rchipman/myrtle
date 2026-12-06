@@ -545,6 +545,63 @@ export const Journey = z.object({
 });
 export type Journey = z.infer<typeof Journey>;
 
+// ---------- Deep dives ----------
+
+/**
+ * The four ways a deep dive looks at its subject: what the Bible says, what
+ * history and archaeology can add, where it happened, and what it has meant
+ * since. Every dive covers all four.
+ */
+export const DEEP_DIVE_LENSES = [
+  "biblical",
+  "historical",
+  "geographical",
+  "impact",
+] as const;
+export const DeepDiveLens = z.enum(DEEP_DIVE_LENSES);
+export type DeepDiveLens = z.infer<typeof DeepDiveLens>;
+
+/** One section of a deep dive, ending in a short check. */
+export const DeepDiveSection = z.object({
+  /** Its anchor on the page, unique within the dive. */
+  id: Id,
+  lens: DeepDiveLens,
+  title: z.string().min(3).max(80),
+  body: z.array(z.string().min(20)).min(1).max(8),
+  /** Scripture quoted in full, verbatim. */
+  quotes: z.array(Quote).max(3).default([]),
+  /** The section's factual claims, shown under "How we know". */
+  claims: z.array(Claim).default([]),
+  /** A place to show on a small map (geographical sections). */
+  place: Id.optional(),
+  /** An Atlas journey to follow. */
+  journey: Id.optional(),
+  /** Key ideas to read next, as "<book>/<idea>". */
+  ideas: z.array(z.string().regex(/^[a-z0-9-]+\/[a-z0-9-]+$/)).default([]),
+  /** The check: question ids are unique within the whole dive. */
+  questions: z.array(QuizQuestion).min(1).max(4),
+});
+export type DeepDiveSection = z.infer<typeof DeepDiveSection>;
+
+/**
+ * A long, section-by-section look at one person, place, object or concept
+ * (content/deep-dives/<id>.json), gathering what the site knows about it into
+ * one page, with a short check after each section. Answering every question
+ * right earns the dive's award (an award with a `deep-dive-complete` rule).
+ */
+export const DeepDive = z.object({
+  id: Id,
+  /** The subject, as "<kind>:<id>" ("person:abraham"). */
+  entity: z.string().regex(/^(?:person|place|object|theme):[a-z0-9-]+$/),
+  /** One or two sentences under the title: why this subject matters. */
+  dek: z.string().min(20).max(240),
+  /** Who and what else to mark in the prose (the subject is always marked). */
+  tags: Tags.default(Tags.parse({})),
+  sections: z.array(DeepDiveSection).min(4),
+  status: Status,
+});
+export type DeepDive = z.infer<typeof DeepDive>;
+
 // ---------- The Journey (progress layer) ----------
 
 /**
@@ -609,6 +666,8 @@ export const AwardRule = z.discriminatedUnion("type", [
   }),
   /** Every key idea of the book read. */
   z.object({ type: z.literal("book-complete"), book: Id }),
+  /** Every question in the deep dive answered right (latest answer to each). */
+  z.object({ type: z.literal("deep-dive-complete"), dive: Id }),
 ]);
 export type AwardRule = z.infer<typeof AwardRule>;
 
@@ -616,7 +675,7 @@ export type AwardRule = z.infer<typeof AwardRule>;
 export const Award = z.object({
   id: Id,
   title: z.string().min(3).max(40),
-  kind: z.enum(["habit", "book"]),
+  kind: z.enum(["habit", "book", "deep-dive"]),
   rule: AwardRule,
   /** One line on how it is earned, shown before it is. */
   summary: z.string().min(10).max(120),

@@ -204,6 +204,7 @@ function XpTable({ j }: { j: Journey }) {
     ["Each day you read or answer", `${XP.activeDay}`, j.xp.days],
     ["Finishing a book's key ideas", `${XP.bookComplete}`, j.xp.books],
     ["Passing a milestone review", `${XP.milestone}`, j.xp.milestones],
+    ["Completing a deep dive", `${XP.deepDive}`, j.xp.dives],
   ];
   return (
     <table className="w-full font-ui text-sm">
@@ -560,6 +561,12 @@ function Streak({ j }: { j: Journey }) {
 
 /* ---------- awards ---------- */
 
+const AWARD_KIND: Record<Award["kind"], string> = {
+  habit: "Habit",
+  book: "Book",
+  "deep-dive": "Deep dive",
+};
+
 function Awards({ j, data }: { j: Journey; data: JourneyData }) {
   if (data.awards.length === 0) return null;
   const earned = new Set(j.earned.map((a) => a.id));
@@ -580,7 +587,7 @@ function Awards({ j, data }: { j: Journey; data: JourneyData }) {
               )}
             >
               <p className="flex items-center gap-2 type-ui-overline text-ink-muted">
-                {a.kind === "book" ? "Book" : "Habit"}
+                {AWARD_KIND[a.kind]}
                 {got && (
                   <span className="inline-flex items-center gap-1 text-ink">
                     <Check aria-hidden className="size-3" strokeWidth={3} />

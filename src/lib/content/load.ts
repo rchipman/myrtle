@@ -15,6 +15,7 @@
  *   content/reference/<id>.json          ThenNow
  *   content/paths/<id>.json              Path
  *   content/journeys/<id>.json           Journey (Atlas routes)
+ *   content/deep-dives/<id>.json         DeepDive
  *   content/journey/stations.json        Station[]
  *   content/journey/awards.json          Award[]
  *
@@ -35,6 +36,7 @@ import {
   KeyIdea,
   Path,
   Journey,
+  DeepDive,
   PortraitAsset,
   Quiz,
   SceneManifest,
@@ -69,6 +71,7 @@ export type Content = {
   reference: Located<ThenNow>[];
   paths: Located<Path>[];
   journeys: Located<Journey>[];
+  deepDives: Located<DeepDive>[];
   /** Journey stations, in file order (the validator checks `order`). */
   stations: Located<Station>[];
   awards: Located<Award>[];
@@ -101,6 +104,7 @@ export function loadContent(root = join(process.cwd(), "content")): {
     reference: [],
     paths: [],
     journeys: [],
+    deepDives: [],
     stations: [],
     awards: [],
   };
@@ -236,6 +240,13 @@ export function loadContent(root = join(process.cwd(), "content")): {
     if (!j) continue;
     idMatchesFile(file, j.id);
     content.journeys.push({ ...j, file: rel(file) });
+  }
+
+  for (const file of jsonFiles(join(root, "deep-dives"))) {
+    const d = read(file, DeepDive);
+    if (!d) continue;
+    idMatchesFile(file, d.id);
+    content.deepDives.push({ ...d, file: rel(file) });
   }
 
   const stationsFile = join(root, "journey/stations.json");

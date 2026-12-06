@@ -21,6 +21,7 @@ import type { QuizView } from "@/components/progress/quiz";
 import type { Catalog } from "@/lib/progress/rules";
 import type {
   Award,
+  DeepDive,
   DidYouKnow,
   Entity,
   Quiz,
@@ -68,6 +69,7 @@ function toEntityView(e: Entity): EntityView {
     original: e.original,
     // only pass a portrait id that exists in the art manifest
     portrait: getPortrait(e.portrait) ? e.portrait : undefined,
+    dive: diveFor(e.kind, e.id)?.id,
   };
 }
 
@@ -200,9 +202,34 @@ export function bookQuiz(bookId: string): Quiz | undefined {
   return visibleQuizzes(bookId).find((q) => q.idea === undefined);
 }
 
+/** Deep dives that may be shown (drafts in development only), A–Z by subject. */
+export function visibleDives(): DeepDive[] {
+  return getContent()
+    .deepDives.filter(isVisible)
+    .map(unlocate)
+    .sort((a, b) => a.id.localeCompare(b.id));
+}
+
+export function visibleDive(id: string): DeepDive | undefined {
+  return visibleDives().find((d) => d.id === id);
+}
+
+/** The deep dive about an entity, if there is one to show. */
+export function diveFor(kind: string, id: string): DeepDive | undefined {
+  return visibleDives().find((d) => d.entity === `${kind}:${id}`);
+}
+
+/** The quiz id a deep dive's answers are recorded under (one per dive). */
+export const diveQuizId = (dive: string) => `deep-dive-${dive}`;
+
 /** Ids of everything the progress rules count: visible books, their ideas and quiz questions. */
 export function journeyCatalog(): Catalog {
   return {
+    dives: visibleDives().map((d) => ({
+      id: d.id,
+      quiz: diveQuizId(d.id),
+      questions: d.sections.flatMap((s) => s.questions.map((q) => q.id)),
+    })),
     books: visibleBooks().map((b) => ({
       id: b.id,
       title: b.title,
@@ -231,14 +258,16 @@ export function journeyStations(): Station[] {
   return getContent().stations.filter(isVisible).map(unlocate);
 }
 
-/** Awards (drafts in development only); book awards only for visible books. */
+/** Awards (drafts in development only); book and deep-dive awards only when those show. */
 export function journeyAwards(): Award[] {
   const books = new Set(visibleBooks().map((b) => b.id));
+  const dives = new Set(visibleDives().map((d) => d.id));
   return getContent()
     .awards.filter(
       (a) =>
         isVisible(a) &&
-        (a.rule.type !== "book-complete" || books.has(a.rule.book)),
+        (a.rule.type !== "book-complete" || books.has(a.rule.book)) &&
+        (a.rule.type !== "deep-dive-complete" || dives.has(a.rule.dive)),
     )
     .map(unlocate);
 }

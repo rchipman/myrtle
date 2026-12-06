@@ -258,6 +258,15 @@ function Entry({ entry: e }: { entry: GlossaryEntry }) {
             <ArrowRight aria-hidden className="size-3.5" />
           </Link>
         )}
+        {e.dive && (
+          <Link
+            href={e.dive}
+            className="mt-1.5 inline-flex items-center gap-1 type-ui-caption text-ink underline decoration-rule-strong underline-offset-4 hover:decoration-ink"
+          >
+            Take the deep dive
+            <ArrowRight aria-hidden className="size-3.5" />
+          </Link>
+        )}
       </div>
     </article>
   );

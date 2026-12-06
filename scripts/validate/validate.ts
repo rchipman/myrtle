@@ -22,6 +22,7 @@ import {
 } from "../../src/lib/content/load";
 import {
   CARD_QUOTE_MAX,
+  DEEP_DIVE_LENSES,
   type Claim,
   type Quote,
   type Status,
@@ -67,6 +68,7 @@ export function validate(
   content.reference.forEach((t) => unique("reference", t.id, t.file));
   content.paths.forEach((p) => unique("path", p.id, p.file));
   content.journeys.forEach((j) => unique("journey", j.id, j.file));
+  content.deepDives.forEach((d) => unique("deep-dive", d.id, d.file));
   content.stations.forEach((s) => unique("station", s.id, s.file));
   content.awards.forEach((a) => unique("award", a.id, a.file));
 
@@ -503,6 +505,70 @@ export function validate(
     prose(j.file, "summary", [j.summary, ...j.stops.map((s) => s.note)]);
   }
 
+  // ---- deep dives: all four lenses, everything they point at exists, quotes
+  // verbatim, question ids unique across the dive, and exactly one award.
+  const journeyIds = new Set(content.journeys.map((j) => j.id));
+  for (const d of content.deepDives) {
+    const live = d.status === "approved";
+    const subject = entitiesById.get(d.entity);
+    if (!subject) err(d.file, "entity", `unknown entity "${d.entity}"`);
+    else if (live && subject.status === "draft")
+      err(d.file, "entity", `published deep dive about draft "${d.entity}"`);
+    tags(d.file, d.tags);
+    prose(d.file, "dek", [d.dek]);
+    const lenses = new Set(d.sections.map((s) => s.lens));
+    for (const lens of DEEP_DIVE_LENSES)
+      if (!lenses.has(lens))
+        err(
+          d.file,
+          "sections",
+          `no section looks at it through the ${lens} lens`,
+        );
+    const sectionIds = new Set<string>();
+    const questionIds = new Set<string>();
+    d.sections.forEach((s, i) => {
+      const at = `sections.${i}`;
+      if (sectionIds.has(s.id))
+        err(d.file, `${at}.id`, `duplicate section id "${s.id}"`);
+      sectionIds.add(s.id);
+      prose(d.file, `${at}.body`, s.body);
+      emphasis(d.file, `${at}.body`, s.body);
+      s.quotes.forEach((q, j) => quote(d.file, `${at}.quotes.${j}`, q));
+      s.claims.forEach((c, j) => claim(d.file, `${at}.claims.${j}`, c));
+      if (s.place) {
+        const p = entitiesById.get(`place:${s.place}`);
+        if (!p) err(d.file, `${at}.place`, `unknown place "${s.place}"`);
+        else if (p.kind === "place" && !p.location)
+          err(d.file, `${at}.place`, `"${s.place}" has no location`);
+      }
+      if (s.journey && !journeyIds.has(s.journey))
+        err(d.file, `${at}.journey`, `unknown journey "${s.journey}"`);
+      s.ideas.forEach((key, j) => {
+        if (!ideaKeys.has(key))
+          err(d.file, `${at}.ideas.${j}`, `unknown idea "${key}"`);
+      });
+      s.questions.forEach((q, j) => {
+        if (questionIds.has(q.id))
+          err(
+            d.file,
+            `${at}.questions.${j}.id`,
+            `duplicate question id "${q.id}" (unique across the dive)`,
+          );
+        questionIds.add(q.id);
+        ref(d.file, `${at}.questions.${j}.ref`, q.ref);
+      });
+    });
+    const awards = content.awards.filter(
+      (a) => a.rule.type === "deep-dive-complete" && a.rule.dive === d.id,
+    );
+    if (awards.length !== 1)
+      err(
+        d.file,
+        "",
+        `a deep dive needs exactly one award with rule deep-dive-complete (found ${awards.length})`,
+      );
+  }
+
   // Coverage: once there is a path, name the ideas no session reaches yet.
   if (content.paths.length > 0)
     for (const b of content.books) {
@@ -545,7 +611,18 @@ export function validate(
     const at = `${i}`;
     if (a.rule.type === "book-complete" && !books.has(a.rule.book))
       err(a.file, `${at}.rule.book`, `unknown book "${a.rule.book}"`);
-    if ((a.rule.type === "book-complete") !== (a.kind === "book"))
+    if (
+      a.rule.type === "deep-dive-complete" &&
+      !content.deepDives.some(
+        (d) => a.rule.type === "deep-dive-complete" && d.id === a.rule.dive,
+      )
+    )
+      err(a.file, `${at}.rule.dive`, `unknown deep dive "${a.rule.dive}"`);
+    const kindFor = {
+      "book-complete": "book",
+      "deep-dive-complete": "deep-dive",
+    };
+    if ((kindFor[a.rule.type as keyof typeof kindFor] ?? "habit") !== a.kind)
       err(
         a.file,
         `${at}.kind`,
@@ -568,7 +645,7 @@ function main() {
     console.log(
       `${i.level === "error" ? "✗" : "!"} ${i.file}${i.path ? ` [${i.path}]` : ""}: ${i.message}`,
     );
-  const counts = `${content.sources.length} sources, ${content.entities.length} entities, ${content.books.length} books, ${content.ideas.length} key ideas, ${content.quizzes.length} quizzes, ${content.reference.length} Then & Now entries, ${content.paths.length} paths, ${content.journeys.length} journeys, ${content.stations.length} journey stations, ${content.awards.length} awards`;
+  const counts = `${content.sources.length} sources, ${content.entities.length} entities, ${content.books.length} books, ${content.ideas.length} key ideas, ${content.quizzes.length} quizzes, ${content.reference.length} Then & Now entries, ${content.paths.length} paths, ${content.journeys.length} journeys, ${content.deepDives.length} deep dives, ${content.stations.length} journey stations, ${content.awards.length} awards`;
   const drafts = [
     ...content.entities,
     ...content.books,
@@ -578,6 +655,7 @@ function main() {
     ...content.reference,
     ...content.paths,
     ...content.journeys,
+    ...content.deepDives,
     ...content.stations,
     ...content.awards,
   ].filter((x) => x.status === "draft").length;

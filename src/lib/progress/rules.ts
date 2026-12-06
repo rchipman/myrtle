@@ -15,6 +15,8 @@
  *  - Active days: a day with any read credit or answer. XP.activeDay each.
  *  - Book complete: every key idea in the book read. XP.bookComplete.
  *  - Milestone review passed (see milestones.ts): XP.milestone, first pass only.
+ *  - Deep dive complete: the latest answer to every one of its questions is
+ *    right (misses can be answered again). XP.deepDive.
  */
 import type { Award, Station } from "@/lib/content/schema";
 import { addDays, daysBetween, weekStart, type Day } from "./dates";
@@ -29,6 +31,7 @@ export const XP = {
   activeDay: 2,
   bookComplete: 25,
   milestone: 15,
+  deepDive: 25,
 } as const;
 
 /** A milestone review is passed with at least this share right. */
@@ -49,7 +52,9 @@ export type CatalogBook = {
   /** Collectible cards: ideas with an idea quiz, and that quiz's question ids. */
   cards?: Array<{ idea: string; quiz: string; questions: string[] }>;
 };
-export type Catalog = { books: CatalogBook[] };
+/** A deep dive: its quiz id (one per dive) and every question id in it. */
+export type CatalogDive = { id: string; quiz: string; questions: string[] };
+export type Catalog = { books: CatalogBook[]; dives?: CatalogDive[] };
 
 export const questionKey = (quiz: string, q: string) => `${quiz}/${q}`;
 
@@ -120,7 +125,7 @@ export function steadyWeeks(state: ProgressState, perWeek: number): number {
 export type ReviewCard = {
   quiz: string;
   q: string;
-  book: string;
+  book?: string;
   idea?: string;
   /** 1–4. */
   box: number;
@@ -212,6 +217,44 @@ export function quizScore(
   return { answered, correct, total: questionIds.length };
 }
 
+// ---------- deep dives ----------
+
+export type DiveProgress = {
+  id: string;
+  /** Questions whose latest answer is right. */
+  right: number;
+  /** Questions answered at least once. */
+  answered: number;
+  total: number;
+  complete: boolean;
+};
+
+/** How far through each deep dive the reader is. */
+export function diveProgress(
+  state: ProgressState,
+  catalog: Catalog,
+): DiveProgress[] {
+  const latest = latestAnswers(state.answers);
+  return (catalog.dives ?? []).map((d) => {
+    let right = 0;
+    let answered = 0;
+    for (const q of d.questions) {
+      const a = latest.get(questionKey(d.quiz, q));
+      if (!a) continue;
+      answered++;
+      if (a.correct) right++;
+    }
+    const total = d.questions.length;
+    return {
+      id: d.id,
+      right,
+      answered,
+      total,
+      complete: total > 0 && right === total,
+    };
+  });
+}
+
 // ---------- books ----------
 
 export type BookProgress = {
@@ -266,6 +309,7 @@ export type XpBreakdown = {
   days: number;
   books: number;
   milestones: number;
+  dives: number;
   total: number;
 };
 
@@ -289,7 +333,11 @@ export function xpBreakdown(
   const booksDone = bookProgress(state, catalog).filter(
     (b) => b.complete,
   ).length;
+  const divesDone = diveProgress(state, catalog).filter(
+    (d) => d.complete,
+  ).length;
   const x = {
+    dives: divesDone * XP.deepDive,
     reads: ideasRead * XP.read,
     quizzes: firstTryRight * XP.firstTry,
     reviews: correctReviews * XP.review,
@@ -301,7 +349,14 @@ export function xpBreakdown(
   };
   return {
     ...x,
-    total: x.reads + x.quizzes + x.reviews + x.days + x.books + x.milestones,
+    total:
+      x.reads +
+      x.quizzes +
+      x.reviews +
+      x.days +
+      x.books +
+      x.milestones +
+      x.dives,
   };
 }
 
@@ -347,6 +402,8 @@ export type AwardFacts = {
   steady: (perWeek: number) => number;
   onTimeReviews: number;
   completeBooks: Set<string>;
+  /** Each deep dive's questions answered right, of its total. */
+  dives: Map<string, { right: number; total: number }>;
 };
 
 export function isEarned(rule: Award["rule"], f: AwardFacts): boolean {
@@ -359,6 +416,10 @@ export function isEarned(rule: Award["rule"], f: AwardFacts): boolean {
       return f.onTimeReviews >= rule.reviews;
     case "book-complete":
       return f.completeBooks.has(rule.book);
+    case "deep-dive-complete": {
+      const d = f.dives.get(rule.dive);
+      return d !== undefined && d.total > 0 && d.right === d.total;
+    }
   }
 }
 
@@ -384,6 +445,10 @@ export function awardProgress(
     case "book-complete": {
       const b = books.find((x) => x.id === rule.book);
       return { have: b?.ideasRead ?? 0, need: b?.ideasTotal ?? 0 };
+    }
+    case "deep-dive-complete": {
+      const d = f.dives.get(rule.dive);
+      return { have: d?.right ?? 0, need: d?.total ?? 0 };
     }
   }
 }
@@ -428,6 +493,12 @@ export function summarize<
     },
     onTimeReviews: reviewLog(state.answers).onTime,
     completeBooks: new Set(books.filter((b) => b.complete).map((b) => b.id)),
+    dives: new Map(
+      diveProgress(state, catalog).map((d) => [
+        d.id,
+        { right: d.right, total: d.total },
+      ]),
+    ),
   };
   return {
     xp,

@@ -34,8 +34,10 @@ export const AnswerRecord = z.object({
   quiz: Slug,
   /** Question id, unique within its quiz. */
   q: Slug,
-  book: Slug,
+  /** The book, for a book's quizzes; a deep dive's questions have `dive` instead. */
+  book: Slug.optional(),
   idea: Slug.optional(),
+  dive: Slug.optional(),
   choice: z.number().int().nonnegative(),
   correct: z.boolean(),
   at: At,

@@ -5,6 +5,7 @@ import { CONTAINER } from "@/lib/ui";
 
 const LINKS = [
   { href: "/glossary", label: "Glossary" },
+  { href: "/deep-dives", label: "Deep dives" },
   { href: "/about/sources", label: "About our sources" },
   { href: "/credits", label: "Credits" },
   { href: "/report", label: "Report a problem" },

@@ -4,7 +4,9 @@ import { EMPTY_PROGRESS, type AnswerRecord, type ProgressState } from "./model";
 import {
   XP,
   activeDays,
+  awardProgress,
   bookProgress,
+  diveProgress,
   dueReviewsFor,
   isEarned,
   pendingCelebrations,
@@ -326,5 +328,74 @@ describe("scores, books and awards", () => {
     expect(
       isEarned({ type: "steady-reader", weeks: 1, daysPerWeek: 3 }, sum.facts),
     ).toBe(true);
+  });
+});
+
+describe("deep dives", () => {
+  const withDive: Catalog = {
+    ...catalog,
+    dives: [
+      { id: "abraham", quiz: "deep-dive-abraham", questions: ["a", "b", "c"] },
+    ],
+  };
+  const dive = (q: string, correct: boolean, day = "2026-12-01") => ({
+    ...ans(q, correct, day, "deep-dive-abraham"),
+    book: undefined,
+    idea: undefined,
+    dive: "abraham",
+  });
+  const award = {
+    id: "deep-dive-abraham",
+    rule: { type: "deep-dive-complete", dive: "abraham" } as const,
+  };
+
+  it("counts a dive complete only when every question's latest answer is right", () => {
+    const partial = state({ answers: [dive("a", true), dive("b", false)] });
+    expect(diveProgress(partial, withDive)).toEqual([
+      { id: "abraham", right: 1, answered: 2, total: 3, complete: false },
+    ]);
+    // a miss answered again counts once it is right
+    const fixed = state({
+      answers: [
+        dive("a", true),
+        dive("b", false),
+        dive("b", true, "2026-12-02"),
+        dive("c", true),
+      ],
+    });
+    expect(diveProgress(fixed, withDive)[0].complete).toBe(true);
+    // and a later miss takes it away again until it is put right
+    const slipped = state({
+      answers: [...fixed.answers, dive("c", false, "2026-12-03")],
+    });
+    expect(diveProgress(slipped, withDive)[0].complete).toBe(false);
+  });
+
+  it("earns the dive's award and its XP once complete", () => {
+    const done = state({
+      answers: [dive("a", true), dive("b", true), dive("c", true)],
+    });
+    const sum = summarize(done, withDive, [], [award], "2026-12-01");
+    expect(sum.earned.map((a) => a.id)).toEqual(["deep-dive-abraham"]);
+    expect(xpBreakdown(done, withDive).dives).toBe(XP.deepDive);
+
+    const half = state({ answers: [dive("a", true)] });
+    const s2 = summarize(half, withDive, [], [award], "2026-12-01");
+    expect(s2.earned).toEqual([]);
+    expect(awardProgress(award.rule, s2.facts, [])).toMatchObject({
+      have: 1,
+      need: 3,
+    });
+    expect(xpBreakdown(half, withDive).dives).toBe(0);
+  });
+
+  it("does not count a dive the catalog no longer has", () => {
+    const done = state({
+      answers: [dive("a", true), dive("b", true), dive("c", true)],
+    });
+    expect(xpBreakdown(done, catalog).dives).toBe(0);
+    expect(summarize(done, catalog, [], [award], "2026-12-01").earned).toEqual(
+      [],
+    );
   });
 });

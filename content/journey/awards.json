@@ -3,7 +3,10 @@
     "id": "seven-days",
     "title": "Seven days on the road",
     "kind": "habit",
-    "rule": { "type": "streak", "days": 7 },
+    "rule": {
+      "type": "streak",
+      "days": 7
+    },
     "summary": "Read or answer a question on 7 days in a row.",
     "meaning": [
       "A week is the Bible's first rhythm: six days of work and a day of rest. A short visit each day for a week is a good start on any road."
@@ -19,7 +22,10 @@
     "id": "thirty-days",
     "title": "Thirty days on the road",
     "kind": "habit",
-    "rule": { "type": "streak", "days": 30 },
+    "rule": {
+      "type": "streak",
+      "days": 30
+    },
     "summary": "Read or answer a question on 30 days in a row.",
     "meaning": [
       "A month of small visits adds up. Israel's old teaching pictures God's words kept close at home and on the road, at the start and end of each day."
@@ -35,7 +41,10 @@
     "id": "hundred-days",
     "title": "A hundred days on the road",
     "kind": "habit",
-    "rule": { "type": "streak", "days": 100 },
+    "rule": {
+      "type": "streak",
+      "days": 100
+    },
     "summary": "Read or answer a question on 100 days in a row.",
     "meaning": [
       "A hundred days is a long walk. The first psalm pictures a person who keeps returning to God's words as a tree by a stream, steady through every season."
@@ -51,7 +60,11 @@
     "id": "steady-reader",
     "title": "Steady Reader",
     "kind": "habit",
-    "rule": { "type": "steady-reader", "weeks": 4, "daysPerWeek": 3 },
+    "rule": {
+      "type": "steady-reader",
+      "weeks": 4,
+      "daysPerWeek": 3
+    },
     "summary": "Read on at least 3 days a week, 4 weeks in a row.",
     "meaning": [
       "This one isn't about speed. It marks a month of coming back to the story a few times each week, which is how most people come to know it well."
@@ -62,7 +75,10 @@
     "id": "faithful-reviewer",
     "title": "Faithful Reviewer",
     "kind": "habit",
-    "rule": { "type": "faithful-reviewer", "reviews": 10 },
+    "rule": {
+      "type": "faithful-reviewer",
+      "reviews": 10
+    },
     "summary": "Answer 10 review questions on time.",
     "meaning": [
       "Missed questions come back a day later, then after longer and longer gaps. Answering them when they come due is how things you once forgot stay with you."
@@ -78,7 +94,10 @@
     "id": "genesis-complete",
     "title": "Count the stars",
     "kind": "book",
-    "rule": { "type": "book-complete", "book": "genesis" },
+    "rule": {
+      "type": "book-complete",
+      "book": "genesis"
+    },
     "summary": "Read every key idea in Genesis.",
     "meaning": [
       "Genesis runs from the first garden to a family settled in Egypt. At its center is a promise made to Abram under a night sky: more descendants than he could count."
@@ -94,7 +113,10 @@
     "id": "ruth-complete",
     "title": "The gleaner's sheaf",
     "kind": "book",
-    "rule": { "type": "book-complete", "book": "ruth" },
+    "rule": {
+      "type": "book-complete",
+      "book": "ruth"
+    },
     "summary": "Read every key idea in Ruth.",
     "meaning": [
       "Ruth gathered the grain the harvesters left behind, as Israel's law allowed the poor and the foreigner to do. A few handfuls in a field became the start of a family line that leads to David."
@@ -110,7 +132,10 @@
     "id": "mark-complete",
     "title": "Along the road",
     "kind": "book",
-    "rule": { "type": "book-complete", "book": "mark" },
+    "rule": {
+      "type": "book-complete",
+      "book": "mark"
+    },
     "summary": "Read every key idea in Mark.",
     "meaning": [
       "Mark tells the story of Jesus at a quick pace, and much of it happens on the road. Bartimaeus, once blind, ends his story by following Jesus along the way to Jerusalem."
@@ -126,7 +151,10 @@
     "id": "romans-complete",
     "title": "Grafted in",
     "kind": "book",
-    "rule": { "type": "book-complete", "book": "romans" },
+    "rule": {
+      "type": "book-complete",
+      "book": "romans"
+    },
     "summary": "Read every key idea in Romans.",
     "meaning": [
       "Paul wrote Romans to a church he had not yet visited. In one picture he describes people from the nations as wild olive shoots grafted into an old tree, fed by the same root."
@@ -135,6 +163,25 @@
       "ref": "Rom 11:17",
       "translation": "BSB",
       "text": "Now if some branches have been broken off, and you, a wild olive shoot, have been grafted in among the others to share in the nourishment of the olive root,"
+    },
+    "status": "draft"
+  },
+  {
+    "id": "deep-dive-abraham",
+    "title": "Friend of God",
+    "kind": "deep-dive",
+    "rule": {
+      "type": "deep-dive-complete",
+      "dive": "abraham"
+    },
+    "summary": "Answer every question in the Abraham deep dive right.",
+    "meaning": [
+      "The Bible twice calls Abraham God's friend, once in Isaiah and again in James. The name came from trusting and going, not from knowing everything. Going deeper into his story is a small journey of its own."
+    ],
+    "quote": {
+      "ref": "Isa 41:8",
+      "translation": "BSB",
+      "text": "“But you, O Israel, My servant, Jacob, whom I have chosen, descendant of Abraham My friend—"
     },
     "status": "draft"
   }

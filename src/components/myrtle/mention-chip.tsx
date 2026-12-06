@@ -88,6 +88,15 @@ export function MentionChip({
           In the glossary
           <ArrowRight aria-hidden className="size-3.5" />
         </Link>
+        {view.dive && (
+          <Link
+            href={`/deep-dives/${view.dive}`}
+            className="mt-1.5 flex w-fit items-center gap-1 font-medium underline decoration-rule-strong underline-offset-2 hover:decoration-ink"
+          >
+            Take the deep dive
+            <ArrowRight aria-hidden className="size-3.5" />
+          </Link>
+        )}
       </span>
     </>
   );

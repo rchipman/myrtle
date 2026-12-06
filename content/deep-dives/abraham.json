@@ -1,0 +1,545 @@
+{
+  "id": "abraham",
+  "entity": "person:abraham",
+  "dek": "A man from Mesopotamia who left home on a promise. Three faiths trace themselves back to him, and his story runs from Genesis to the letters of the New Testament.",
+  "tags": {
+    "passages": ["Gen 11:27-25:18"],
+    "people": ["sarah", "isaac", "hagar", "paul"],
+    "places": ["ur", "haran", "canaan", "egypt", "bethel", "moriah"],
+    "objects": [],
+    "themes": [
+      "covenant",
+      "promise",
+      "faith",
+      "blessing",
+      "righteousness",
+      "nations"
+    ]
+  },
+  "sections": [
+    {
+      "id": "the-call",
+      "lens": "biblical",
+      "title": "Leave your country",
+      "body": [
+        "Abraham's story begins with a family on the move. Genesis says his father Terah took Abram, his wife Sarai and his nephew Lot from Ur of the Chaldeans, heading for Canaan, but they stopped at Haran and settled there.",
+        "In Haran God speaks. The call asks Abram to give up three things at once: his country, his kindred and his father's household. In return God makes promises: a great nation, a great name, and a blessing that reaches **all the families of the earth**.",
+        "Abram is seventy-five. He has no children, and the land is one he has never seen. Genesis records no argument and no question. It says simply that he went."
+      ],
+      "quotes": [
+        {
+          "ref": "Gen 12:1-3",
+          "translation": "BSB",
+          "text": "Then the LORD said to Abram, “Leave your country, your kindred, and your father’s household, and go to the land I will show you. I will make you into a great nation, and I will bless you; I will make your name great, so that you will be a blessing. I will bless those who bless you and curse those who curse you; and all the families of the earth will be blessed through you.”"
+        },
+        {
+          "ref": "Gen 12:4",
+          "translation": "BSB",
+          "text": "So Abram departed, as the LORD had directed him, and Lot went with him. Abram was seventy-five years old when he left Haran."
+        }
+      ],
+      "claims": [
+        {
+          "text": "Terah took Abram, Sarai and Lot from Ur of the Chaldeans toward Canaan, and they settled in Haran.",
+          "certainty": "scripture",
+          "refs": ["Gen 11:31"]
+        },
+        {
+          "text": "Abram was seventy-five years old when he left Haran.",
+          "certainty": "scripture",
+          "refs": ["Gen 12:4"]
+        }
+      ],
+      "place": "haran",
+      "ideas": ["genesis/leave-your-country"],
+      "questions": [
+        {
+          "id": "call-three-things",
+          "prompt": "What did God ask Abram to leave behind?",
+          "choices": [
+            "His country, his kindred and his father's household",
+            "His flocks and his servants",
+            "His name and his gods",
+            "Only the city of Ur"
+          ],
+          "answer": 0,
+          "explanation": "God's call names three things: country, kindred and father's household. Abram went to a land he had not yet seen.",
+          "ref": "Gen 12:1"
+        },
+        {
+          "id": "call-age",
+          "prompt": "How old was Abram when he left Haran?",
+          "choices": ["Forty", "Seventy-five", "Ninety-nine", "A hundred"],
+          "answer": 1,
+          "explanation": "Genesis 12:4 gives his age as seventy-five. He was a hundred when Isaac was born.",
+          "ref": "Gen 12:4"
+        }
+      ]
+    },
+    {
+      "id": "the-road",
+      "lens": "geographical",
+      "title": "From Ur to Haran to Canaan",
+      "body": [
+        "Ur sat near the Euphrates in what is now southern Iraq. Haran lies far to the northwest, in what is now southern Turkey. Going from one to the other follows the curve of the Fertile Crescent, the band of watered land that bends around the Syrian desert.",
+        "From Haran the road turns south into Canaan. Genesis follows Abram to Shechem and Bethel, down into Egypt during a famine, and back again. Follow the whole route on the Atlas, stop by stop.",
+        "Ur and Haran are real places with long histories. Ur's ruins were dug up in the twentieth century. Haran is still a town. Whether the Ur of Genesis is the famous southern city is a separate question, and the next lens takes it up."
+      ],
+      "claims": [
+        {
+          "text": "Ur was a major Sumerian city near the Euphrates, in what is now southern Iraq. Its site is Tell el-Muqayyar.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-ur"]
+        },
+        {
+          "text": "Harran is in southeastern Turkey, near the Syrian border. Both Ur and Harran were centers of worship of the moon god Sin.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-harran", "wikipedia-ur"]
+        },
+        {
+          "text": "After Haran, Abram travels through Canaan to Shechem and Bethel, and goes down to Egypt during a famine.",
+          "certainty": "scripture",
+          "refs": ["Gen 12:5-10"]
+        }
+      ],
+      "place": "ur",
+      "journey": "abrams-journey",
+      "questions": [
+        {
+          "id": "road-ur-today",
+          "prompt": "In which modern country are the ruins of Ur?",
+          "choices": ["Egypt", "Turkey", "Iraq", "Israel"],
+          "answer": 2,
+          "explanation": "Ur's ruins are at Tell el-Muqayyar in southern Iraq. Haran, the family's stop on the way, is in southern Turkey.",
+          "ref": "Gen 11:31"
+        },
+        {
+          "id": "road-famine",
+          "prompt": "Where did Abram go when famine struck Canaan?",
+          "choices": ["Haran", "Egypt", "Ur", "Moab"],
+          "answer": 1,
+          "explanation": "Genesis 12:10 says he went down to Egypt to live there for a while, because the famine was severe.",
+          "ref": "Gen 12:10"
+        }
+      ]
+    },
+    {
+      "id": "covenant",
+      "lens": "biblical",
+      "title": "Stars, a covenant and a new name",
+      "body": [
+        "Years pass and there is still no child. In Genesis 15 God takes Abram outside and tells him to count the stars: so shall your offspring be. Abram believes, and Genesis adds a line the rest of the Bible keeps returning to: **it was credited to him as righteousness**.",
+        "Genesis 17 renews the promise as a covenant. God gives Abram a new name, Abraham, explained as father of many nations, and Sarai becomes Sarah. The covenant has a sign, circumcision, and a promise of land: all of Canaan, to Abraham's descendants."
+      ],
+      "quotes": [
+        {
+          "ref": "Gen 15:5-6",
+          "translation": "BSB",
+          "text": "And the LORD took him outside and said, “Now look to the heavens and count the stars, if you are able.” Then He told him, “So shall your offspring be.” Abram believed the LORD, and it was credited to him as righteousness."
+        },
+        {
+          "ref": "Gen 17:5",
+          "translation": "BSB",
+          "text": "No longer will you be called Abram, but your name will be Abraham, for I have made you a father of many nations."
+        }
+      ],
+      "claims": [
+        {
+          "text": "God changed Abram's name to Abraham, 'father of many nations', and gave circumcision as the sign of the covenant.",
+          "certainty": "scripture",
+          "refs": ["Gen 17:5", "Gen 17:10"]
+        },
+        {
+          "text": "The name Abraham is explained in Genesis 17 as 'father of many nations'. Some scholars think its original meaning was 'father is exalted'.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-abraham"]
+        }
+      ],
+      "ideas": ["genesis/counted-as-righteous"],
+      "questions": [
+        {
+          "id": "covenant-stars",
+          "prompt": "What did God tell Abram to count?",
+          "choices": [
+            "The sand on the shore",
+            "The stars",
+            "His flocks",
+            "The tribes of Canaan"
+          ],
+          "answer": 1,
+          "explanation": "In Genesis 15:5 God says: count the stars, if you are able. So shall your offspring be.",
+          "ref": "Gen 15:5"
+        },
+        {
+          "id": "covenant-credited",
+          "prompt": "What was credited to Abram as righteousness?",
+          "choices": [
+            "His journey from Haran",
+            "His sacrifice on the altar",
+            "Believing the LORD",
+            "Keeping the law"
+          ],
+          "answer": 2,
+          "explanation": "Abram believed the LORD, and it was credited to him as righteousness (Genesis 15:6). Paul quotes this line in Romans 4.",
+          "ref": "Gen 15:6"
+        },
+        {
+          "id": "covenant-name",
+          "prompt": "What does Genesis say the name Abraham means?",
+          "choices": [
+            "Exalted father",
+            "Father of many nations",
+            "Friend of God",
+            "He laughs"
+          ],
+          "answer": 1,
+          "explanation": "Genesis 17:5 explains it as father of many nations. Some scholars think the older meaning was 'father is exalted'. 'He laughs' is the meaning of Isaac.",
+          "ref": "Gen 17:5"
+        }
+      ]
+    },
+    {
+      "id": "two-sons",
+      "lens": "biblical",
+      "title": "Sarah, Hagar and two sons",
+      "body": [
+        "The promise of a child is slow, and the family tries another way. Sarai gives Abram her Egyptian servant Hagar, and Hagar bears **Ishmael** when Abram is eighty-six. The household is not a happy one, and Genesis does not pretend it is.",
+        "Then the promise comes true in a way that makes Sarah laugh. **Isaac** is born when Abraham is a hundred. His name means he laughs.",
+        "Genesis keeps both sons in view. Through Isaac the covenant line goes on, but God also promises to make Ishmael a great nation. Later the two brothers stand together at their father's grave."
+      ],
+      "quotes": [
+        {
+          "ref": "Gen 21:5-6",
+          "translation": "BSB",
+          "text": "Abraham was a hundred years old when his son Isaac was born to him. Then Sarah said, “God has made me laugh, and everyone who hears of this will laugh with me.”"
+        },
+        {
+          "ref": "Gen 21:12-13",
+          "translation": "BSB",
+          "text": "But God said to Abraham, “Do not be distressed about the boy and your maidservant. Listen to everything that Sarah tells you, for through Isaac your offspring will be reckoned. But I will also make a nation of the slave woman’s son, because he is your offspring.”"
+        }
+      ],
+      "claims": [
+        {
+          "text": "Hagar bore Ishmael when Abram was eighty-six; Isaac was born when Abraham was a hundred.",
+          "certainty": "scripture",
+          "refs": ["Gen 16:15-16", "Gen 21:5"]
+        },
+        {
+          "text": "God promised to make Ishmael a great nation too.",
+          "certainty": "scripture",
+          "refs": ["Gen 21:13", "Gen 21:18"]
+        }
+      ],
+      "ideas": ["genesis/laughter-in-the-tent"],
+      "questions": [
+        {
+          "id": "sons-ishmael",
+          "prompt": "Who was the mother of Ishmael?",
+          "choices": ["Sarah", "Rebekah", "Hagar", "Keturah"],
+          "answer": 2,
+          "explanation": "Hagar, Sarai's Egyptian servant, bore Ishmael when Abram was eighty-six (Genesis 16:15-16).",
+          "ref": "Gen 16:15"
+        },
+        {
+          "id": "sons-laugh",
+          "prompt": "What did Sarah say when Isaac was born?",
+          "choices": [
+            "God has made me laugh",
+            "The LORD has remembered me",
+            "Now my husband will love me",
+            "This is the son of the promise"
+          ],
+          "answer": 0,
+          "explanation": "Sarah said: God has made me laugh, and everyone who hears of this will laugh with me (Genesis 21:6).",
+          "ref": "Gen 21:6"
+        }
+      ]
+    },
+    {
+      "id": "moriah",
+      "lens": "biblical",
+      "title": "The test on Moriah",
+      "body": [
+        "Genesis 22 is one of the hardest chapters in the Bible. God tells Abraham to take Isaac, his only son, whom he loves, to the land of Moriah and offer him there. Abraham goes. On the way Isaac asks where the lamb is, and Abraham answers that **God Himself will provide**.",
+        "At the last moment the angel of the LORD stops him, and a ram caught in a thicket is offered instead. Abraham names the place The LORD Will Provide. Readers in every generation have wrestled with this story, and Jewish and Christian writers read it in different ways.",
+        "2 Chronicles places Mount Moriah in Jerusalem, as the site of Solomon's temple."
+      ],
+      "quotes": [
+        {
+          "ref": "Gen 22:2",
+          "translation": "BSB",
+          "text": "“Take your son,” God said, “your only son Isaac, whom you love, and go to the land of Moriah. Offer him there as a burnt offering on one of the mountains, which I will show you.”"
+        },
+        {
+          "ref": "Gen 22:8",
+          "translation": "BSB",
+          "text": "Abraham answered, “God Himself will provide the lamb for the burnt offering, my son.” And the two walked on together."
+        },
+        {
+          "ref": "2 Chr 3:1",
+          "translation": "BSB",
+          "text": "Then Solomon began to build the house of the LORD in Jerusalem on Mount Moriah, where the LORD had appeared to his father David. This was the place that David had prepared on the threshing floor of Ornan the Jebusite."
+        }
+      ],
+      "claims": [
+        {
+          "text": "God told Abraham to offer Isaac in the land of Moriah, and then stopped him.",
+          "certainty": "scripture",
+          "refs": ["Gen 22:1-14"]
+        },
+        {
+          "text": "Solomon built the temple in Jerusalem on Mount Moriah.",
+          "certainty": "scripture",
+          "refs": ["2 Chr 3:1"]
+        }
+      ],
+      "place": "moriah",
+      "ideas": ["genesis/binding-of-isaac"],
+      "questions": [
+        {
+          "id": "moriah-provide",
+          "prompt": "What did Abraham tell Isaac when he asked where the lamb was?",
+          "choices": [
+            "We will find one on the way",
+            "God Himself will provide the lamb",
+            "You are the lamb",
+            "The servants will bring it"
+          ],
+          "answer": 1,
+          "explanation": "Abraham answered: God Himself will provide the lamb for the burnt offering, my son (Genesis 22:8).",
+          "ref": "Gen 22:8"
+        },
+        {
+          "id": "moriah-temple",
+          "prompt": "Which later building does 2 Chronicles place on Mount Moriah?",
+          "choices": [
+            "The tower of Babel",
+            "Solomon's temple",
+            "Herod's palace",
+            "The tabernacle"
+          ],
+          "answer": 1,
+          "explanation": "2 Chronicles 3:1 says Solomon began to build the house of the LORD in Jerusalem on Mount Moriah.",
+          "ref": "2 Chr 3:1"
+        }
+      ]
+    },
+    {
+      "id": "history",
+      "lens": "historical",
+      "title": "Can we date Abraham?",
+      "body": [
+        "Genesis gives ages and family trees but no kings or events that history outside the Bible can check. No inscription or document from the ancient world names Abraham.",
+        "Scholars have read the evidence in two broad ways. Some set the patriarchs in the early second millennium BC, pointing to names and customs that fit that time. Others argue the stories took shape much later, in the first millennium BC, and say no setting can be recovered that would let us date them.",
+        "One small detail shows how the debate works. Genesis calls the city **Ur of the Chaldeans**, but the Chaldeans only appear in the region in the first millennium BC. Some read this as an updated name, others as a sign of when the text was written. Ur's own ruins were excavated by Leonard Woolley in the 1920s and 1930s, and he linked them to Abraham. Others have looked for Abraham's Ur further north, near Haran."
+      ],
+      "claims": [
+        {
+          "text": "Whether Abraham was a historical figure, and when he lived, is debated.",
+          "certainty": "debated",
+          "sources": ["wikipedia-abraham", "wikipedia-patriarchal-age"],
+          "positions": [
+            {
+              "label": "Second-millennium setting",
+              "text": "John Bright and Kenneth Kitchen defend a setting in the early second millennium BC for the patriarchs.",
+              "sources": ["wikipedia-patriarchal-age"]
+            },
+            {
+              "label": "Later literary construction",
+              "text": "Thomas Thompson and John Van Seters argued that the stories fit first-millennium conditions, and many archaeologists say no context can be recovered that would make the patriarchs datable.",
+              "sources": ["wikipedia-patriarchal-age", "wikipedia-abraham"]
+            }
+          ]
+        },
+        {
+          "text": "The Chaldeans are not found in southern Mesopotamia before the first millennium BC, so the name 'Ur of the Chaldeans' is usually taken as later than any second-millennium Abraham.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-ur-kasdim"]
+        },
+        {
+          "text": "Leonard Woolley excavated Ur from 1922 to 1934 and identified it with the Ur of Genesis. Other proposals place Abraham's Ur in the north, near Harran.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-ur", "wikipedia-ur-kasdim"]
+        }
+      ],
+      "questions": [
+        {
+          "id": "history-evidence",
+          "prompt": "Has an inscription from the ancient world been found that names Abraham?",
+          "choices": [
+            "Yes, at Ur",
+            "Yes, in Egypt",
+            "No, none is known",
+            "Yes, at Haran"
+          ],
+          "answer": 2,
+          "explanation": "No ancient inscription or document outside the Bible names him, which is one reason dating him is debated.",
+          "ref": "Gen 11:27"
+        },
+        {
+          "id": "history-chaldeans",
+          "prompt": "Why does the phrase 'Ur of the Chaldeans' matter to historians?",
+          "choices": [
+            "The Chaldeans appear in the region only in the first millennium BC",
+            "Chaldea was in Egypt",
+            "The Chaldeans built Haran",
+            "It proves Abraham's date"
+          ],
+          "answer": 0,
+          "explanation": "The Chaldeans are not found there until the first millennium BC. Some read the name as updated, others as a clue to when Genesis was written.",
+          "ref": "Gen 11:31"
+        }
+      ]
+    },
+    {
+      "id": "hebron",
+      "lens": "geographical",
+      "title": "A cave at Hebron",
+      "body": [
+        "For all the land he is promised, Abraham owns almost none of it. When Sarah dies he calls himself a foreigner and an outsider and has to buy a burial place: the cave of Machpelah, near Mamre, that is, Hebron. He pays four hundred shekels of silver.",
+        "Abraham is buried there too, by both his sons. Later Genesis says Isaac, Rebekah, Jacob and Leah were laid there as well.",
+        "The site traditionally identified as the cave is in Hebron, in the West Bank. A great stone enclosure built in Herod's time stands over it, and today it is shared, uneasily, as a synagogue and a mosque."
+      ],
+      "quotes": [
+        {
+          "ref": "Gen 23:4",
+          "translation": "BSB",
+          "text": "“I am a foreigner and an outsider among you. Give me a burial site among you so that I can bury my dead.”"
+        },
+        {
+          "ref": "Gen 25:9",
+          "translation": "BSB",
+          "text": "His sons Isaac and Ishmael buried him in the cave of Machpelah near Mamre, in the field of Ephron son of Zohar the Hittite."
+        }
+      ],
+      "claims": [
+        {
+          "text": "Abraham bought the cave of Machpelah near Mamre, at Hebron, for four hundred shekels of silver and buried Sarah there.",
+          "certainty": "scripture",
+          "refs": ["Gen 23:16-19"]
+        },
+        {
+          "text": "Isaac and Ishmael buried Abraham in the cave of Machpelah.",
+          "certainty": "scripture",
+          "refs": ["Gen 25:9"]
+        },
+        {
+          "text": "The traditional Cave of the Patriarchs in Hebron lies under an enclosure from the Herodian period and is holy to Jews, Christians and Muslims. Part is a synagogue and part the Ibrahimi Mosque.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-cave-of-the-patriarchs"]
+        }
+      ],
+      "questions": [
+        {
+          "id": "hebron-cave",
+          "prompt": "Where did Abraham bury Sarah?",
+          "choices": [
+            "At Bethel",
+            "In the cave of Machpelah",
+            "On Mount Moriah",
+            "In Haran"
+          ],
+          "answer": 1,
+          "explanation": "He bought the cave of Machpelah near Mamre, at Hebron, and buried her there (Genesis 23:19).",
+          "ref": "Gen 23:19"
+        },
+        {
+          "id": "hebron-buried",
+          "prompt": "Who buried Abraham?",
+          "choices": [
+            "Isaac alone",
+            "Isaac and Ishmael",
+            "Jacob and Esau",
+            "Lot"
+          ],
+          "answer": 1,
+          "explanation": "Genesis 25:9 says his sons Isaac and Ishmael buried him, together.",
+          "ref": "Gen 25:9"
+        }
+      ]
+    },
+    {
+      "id": "father-of-many",
+      "lens": "impact",
+      "title": "Father of many",
+      "body": [
+        "The promise that all the families of the earth would be blessed through Abraham has been read in more than one way, and today Judaism, Christianity and Islam are often called the **Abrahamic religions**.",
+        "In Judaism he is Avraham Avinu, our father Abraham, the first to keep the covenant. In the New Testament Paul makes Abraham's faith the model for everyone who believes: he trusted God before he was circumcised, so Paul calls him the father of us all. James calls him the friend of God.",
+        "In Islam he is Ibrahim, a prophet who turned from idols to the one God. The Quran says he and his son Ishmael raised the foundations of the Kaaba in Mecca, and every year Eid al-Adha remembers his readiness to give up his son. Each faith tells his story its own way, and each claims him as an ancestor in faith."
+      ],
+      "quotes": [
+        {
+          "ref": "Rom 4:16",
+          "translation": "BSB",
+          "text": "Therefore, the promise comes by faith, so that it may rest on grace and may be guaranteed to all Abraham’s offspring—not only to those who are of the law, but also to those who are of the faith of Abraham. He is the father of us all."
+        },
+        {
+          "ref": "Jas 2:23",
+          "translation": "BSB",
+          "text": "And the Scripture was fulfilled that says, “Abraham believed God, and it was credited to him as righteousness,” and he was called a friend of God."
+        }
+      ],
+      "claims": [
+        {
+          "text": "Judaism, Christianity and Islam all honor Abraham and are often called the Abrahamic religions.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-abrahamic-religions"]
+        },
+        {
+          "text": "Paul calls Abraham the father of all who believe, and James calls him a friend of God.",
+          "certainty": "scripture",
+          "refs": ["Rom 4:16", "Jas 2:23"]
+        },
+        {
+          "text": "In Islam, Ibrahim is a prophet; the Quran says he and Ishmael raised the foundations of the Kaaba.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-abraham-in-islam"]
+        },
+        {
+          "text": "Eid al-Adha, the Feast of Sacrifice, remembers Ibrahim's willingness to sacrifice his son.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-eid-al-adha"]
+        }
+      ],
+      "ideas": ["romans/abraham-believed"],
+      "questions": [
+        {
+          "id": "impact-friend",
+          "prompt": "Which letter calls Abraham a friend of God?",
+          "choices": ["Romans", "Hebrews", "James", "Galatians"],
+          "answer": 2,
+          "explanation": "James 2:23 says he was called a friend of God. Isaiah 41:8 has God call him 'Abraham My friend'.",
+          "ref": "Jas 2:23"
+        },
+        {
+          "id": "impact-father",
+          "prompt": "Why does Paul call Abraham 'the father of us all'?",
+          "choices": [
+            "He is the ancestor of every nation",
+            "The promise rests on faith, so all who share his faith are his offspring",
+            "He wrote the first law",
+            "He built the first temple"
+          ],
+          "answer": 1,
+          "explanation": "In Romans 4:16 the promise comes by faith, to all who share the faith of Abraham.",
+          "ref": "Rom 4:16"
+        },
+        {
+          "id": "impact-families",
+          "prompt": "In God's first promise to Abram, who would be blessed through him?",
+          "choices": [
+            "Only his own descendants",
+            "All the families of the earth",
+            "The kings of Canaan",
+            "Those who lived in Haran"
+          ],
+          "answer": 1,
+          "explanation": "Genesis 12:3 ends: all the families of the earth will be blessed through you. Paul quotes it in Galatians 3:8 as the gospel told in advance.",
+          "ref": "Gen 12:3"
+        }
+      ]
+    }
+  ],
+  "status": "draft"
+}

@@ -9,6 +9,7 @@ import { getPortrait } from "@/lib/art";
 import { isVisible } from "@/lib/content/load";
 import type { OriginalName, Say, ThenNow } from "@/lib/content/schema";
 import {
+  diveFor,
   getContent,
   visibleBooks,
   visibleIdeas,
@@ -43,6 +44,8 @@ export type GlossaryEntry = {
   original?: OriginalName;
   /** The full Then & Now entry, for terms. */
   more?: string;
+  /** Its deep dive, if it has one. */
+  dive?: string;
   /** Ideas that tag it, in book then reading order. */
   appears: { href: string; title: string; book: string }[];
 };
@@ -78,7 +81,9 @@ export function glossaryEntries(): GlossaryEntry[] {
     .entities.filter(isVisible)
     .map((e): GlossaryEntry => {
       const k = ENTITY[e.kind];
+      const dive = diveFor(e.kind, e.id);
       return {
+        ...(dive ? { dive: `/deep-dives/${dive.id}` } : {}),
         key: glossaryKey(e.kind, e.id),
         group: k.group,
         label: k.label,
