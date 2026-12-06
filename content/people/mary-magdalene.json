@@ -1,0 +1,24 @@
+{
+  "kind": "person",
+  "id": "mary-magdalene",
+  "name": "Mary Magdalene",
+  "aliases": ["Mary of Magdala"],
+  "summary": "A follower of Jesus who watched the crucifixion and the burial, and who came to the tomb on Sunday morning. Mark names her first among the women there.",
+  "claims": [
+    {
+      "text": "Mary Magdalene watched the crucifixion from a distance and saw where Jesus was buried.",
+      "certainty": "scripture",
+      "refs": ["Mark 15:40", "Mark 15:47"]
+    },
+    {
+      "text": "She went to the tomb with Mary the mother of James and Salome, and found the stone rolled away.",
+      "certainty": "scripture",
+      "refs": ["Mark 16:1-4"]
+    }
+  ],
+  "tags": {
+    "passages": ["Mark 16:1-8"],
+    "people": ["jesus"]
+  },
+  "status": "draft"
+}

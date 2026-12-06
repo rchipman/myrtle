@@ -1,0 +1,29 @@
+{
+  "kind": "place",
+  "id": "jerusalem-temple",
+  "name": "The temple in Jerusalem",
+  "aliases": ["Second Temple", "Herod's temple"],
+  "summary": "The center of Jewish worship in Jesus' day, rebuilt and enlarged by Herod. Roman forces destroyed it in the Jewish revolt, about forty years after Jesus' death.",
+  "claims": [
+    {
+      "text": "Herod began rebuilding and enlarging the temple around 20 or 19 BC, and work continued for decades.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-second-temple"]
+    },
+    {
+      "text": "Roman forces under Titus destroyed the temple in AD 70, during the First Jewish-Roman War.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-second-temple"]
+    },
+    {
+      "text": "In Mark, Jesus drove traders out of the temple courts and said not one stone of its buildings would be left on another.",
+      "certainty": "scripture",
+      "refs": ["Mark 11:15-17", "Mark 13:1-2"]
+    }
+  ],
+  "tags": {
+    "people": ["jesus"],
+    "places": ["jerusalem"]
+  },
+  "status": "draft"
+}

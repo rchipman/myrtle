@@ -1,0 +1,23 @@
+{
+  "kind": "place",
+  "id": "galilee",
+  "name": "Galilee",
+  "aliases": ["Galilee of the Gentiles"],
+  "summary": "The northern region around the Sea of Galilee. Most of Jesus' ministry in Mark happens here, and the risen Jesus is said to go ahead of his disciples into it.",
+  "claims": [
+    {
+      "text": "After John's arrest Jesus went into Galilee and proclaimed the good news.",
+      "certainty": "scripture",
+      "refs": ["Mark 1:14-15"]
+    },
+    {
+      "text": "At the tomb a messenger tells the disciples that Jesus is going ahead of them into Galilee.",
+      "certainty": "scripture",
+      "refs": ["Mark 16:7"]
+    }
+  ],
+  "tags": {
+    "places": ["capernaum", "nazareth", "sea-of-galilee"]
+  },
+  "status": "draft"
+}

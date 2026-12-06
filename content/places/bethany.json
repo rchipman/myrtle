@@ -1,0 +1,24 @@
+{
+  "kind": "place",
+  "id": "bethany",
+  "name": "Bethany",
+  "aliases": [],
+  "summary": "A village near the Mount of Olives, close to Jerusalem. During his last week Jesus lodges here, and a woman anoints him here.",
+  "claims": [
+    {
+      "text": "Jesus went out to Bethany with the Twelve in the evening and came back to Jerusalem the next day.",
+      "certainty": "scripture",
+      "refs": ["Mark 11:11-12"]
+    },
+    {
+      "text": "A woman poured perfume on Jesus' head at a meal in Bethany.",
+      "certainty": "scripture",
+      "refs": ["Mark 14:3"]
+    }
+  ],
+  "tags": {
+    "people": ["jesus"],
+    "places": ["jerusalem"]
+  },
+  "status": "draft"
+}

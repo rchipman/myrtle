@@ -1,0 +1,24 @@
+{
+  "kind": "place",
+  "id": "sea-of-galilee",
+  "name": "Sea of Galilee",
+  "aliases": ["Lake Tiberias", "Lake of Gennesaret", "Kinneret"],
+  "summary": "A freshwater lake in northern Israel about 13 miles long. Several of Jesus' first disciples fished here, and Mark sets a storm and several crossings on it.",
+  "claims": [
+    {
+      "text": "The Sea of Galilee is a freshwater lake about 21 km long and 13 km wide, lying more than 200 metres below sea level.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-sea-of-galilee"]
+    },
+    {
+      "text": "Mark tells of Jesus calming a storm on the sea, and the disciples asking who he is.",
+      "certainty": "scripture",
+      "refs": ["Mark 4:35-41"]
+    }
+  ],
+  "tags": {
+    "people": ["peter", "jesus"],
+    "places": ["capernaum", "galilee"]
+  },
+  "status": "draft"
+}

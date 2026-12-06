@@ -1,0 +1,24 @@
+{
+  "kind": "theme",
+  "id": "passover",
+  "name": "Passover",
+  "aliases": [],
+  "summary": "The spring festival that remembers Israel's escape from Egypt. Mark places Jesus' last meal with his disciples at Passover.",
+  "claims": [
+    {
+      "text": "Mark says the disciples prepared the Passover meal on the first day of the Feast of Unleavened Bread.",
+      "certainty": "scripture",
+      "refs": ["Mark 14:12-16"]
+    },
+    {
+      "text": "The Passover and the festival of unleavened bread commemorate the exodus from Egypt.",
+      "certainty": "scripture",
+      "refs": ["Exod 12:1-14"]
+    }
+  ],
+  "tags": {
+    "passages": ["Mark 14:12-26", "Exod 12:1-14"],
+    "people": ["jesus", "moses"]
+  },
+  "status": "draft"
+}

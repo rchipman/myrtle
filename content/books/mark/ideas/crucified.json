@@ -1,0 +1,81 @@
+{
+  "id": "crucified",
+  "book": "mark",
+  "arc": "passion-resurrection",
+  "order": 3,
+  "title": "The crucifixion",
+  "body": [
+    "Mark tells the end quickly and plainly. In the morning the chief priests and the whole council hand Jesus over to Pilate, the Roman governor. Pilate asks if he is the King of the Jews. Jesus answers, “You have said so,” and then says little more.",
+    "Pilate sees that the chief priests acted out of envy, but he wants to satisfy the crowd. He releases a prisoner named Barabbas, has Jesus flogged, and hands him over to be crucified. At Golgotha, which Mark says means the Place of the Skull, Jesus is crucified between two robbers. The charge on his cross reads, “The King of the Jews.”",
+    "From noon until three, darkness covers the land. Then Jesus cries out in Aramaic, “Eloi, Eloi, lema sabachthani?” which Mark translates, “My God, My God, why have You forsaken Me?” He breathes his last. The temple curtain is torn in two, and a Roman centurion says, “Truly this man was the Son of God!”"
+  ],
+  "deeper": [
+    "Historians widely accept that Jesus was crucified under Pontius Pilate. The Roman historian Tacitus writes that Christus was executed under Tiberius by Pilate, and Josephus mentions it too, though his text has probably been altered by later copyists. In 1961 a stone found at Caesarea named Pilate as prefect of Judea. The year is debated: most proposals fall on one of two dates in the early 30s.",
+    "Jesus' cry quotes Psalm 22:1, which begins with the same words. Readers take it in different ways. Some hear real abandonment. Others point out that the psalm moves from distress toward trust, and hear a prayer. Mark gives no comment. The centurion's words are the first time in Mark that a human being calls Jesus God's Son aloud and means it."
+  ],
+  "quotes": [
+    {
+      "ref": "Mark 15:33-34",
+      "translation": "BSB",
+      "text": "From the sixth hour until the ninth hour darkness came over all the land. At the ninth hour, Jesus cried out in a loud voice, “Eloi, Eloi, lema sabachthani?” which means, “My God, My God, why have You forsaken Me?”"
+    },
+    {
+      "ref": "Mark 15:37-39",
+      "translation": "BSB",
+      "text": "But Jesus let out a loud cry and breathed His last. And the veil of the temple was torn in two from top to bottom. When the centurion standing there in front of Jesus saw how He had breathed His last, he said, “Truly this man was the Son of God!”"
+    }
+  ],
+  "whereToRead": ["Mark 15:1-47", "Ps 22:1-5"],
+  "claims": [
+    {
+      "text": "Jesus was crucified in Judea under the Roman prefect Pontius Pilate.",
+      "certainty": "consensus",
+      "sources": [
+        "tacitus-annals-15",
+        "wikipedia-crucifixion-of-jesus",
+        "wikipedia-pontius-pilate"
+      ]
+    },
+    {
+      "text": "A fragmentary inscription found at Caesarea in 1961 names Pontius Pilate as prefect of Judea.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-pilate-stone"]
+    },
+    {
+      "text": "Mark says Pilate had Jesus flogged and handed him over to be crucified, and that Jesus died at the ninth hour.",
+      "certainty": "scripture",
+      "refs": ["Mark 15:15", "Mark 15:34-37"]
+    },
+    {
+      "text": "The year of the crucifixion is debated.",
+      "certainty": "debated",
+      "sources": ["wikipedia-crucifixion-of-jesus"],
+      "positions": [
+        {
+          "label": "AD 30",
+          "text": "Some scholars, for example Rainer Riesner, favour Friday 7 April AD 30.",
+          "sources": ["wikipedia-crucifixion-of-jesus"]
+        },
+        {
+          "label": "AD 33",
+          "text": "Others prefer Friday 3 April AD 33.",
+          "sources": ["wikipedia-crucifixion-of-jesus"]
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "passages": ["Mark 15:1-47"],
+    "people": ["jesus", "pontius-pilate"],
+    "places": ["golgotha", "jerusalem"],
+    "themes": ["messiah"],
+    "time": {
+      "from": 30,
+      "to": 33,
+      "certainty": "debated",
+      "sources": ["wikipedia-crucifixion-of-jesus"],
+      "note": "Most proposals for the year of the crucifixion are AD 30 or AD 33."
+    }
+  },
+  "status": "draft"
+}

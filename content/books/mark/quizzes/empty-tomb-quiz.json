@@ -1,0 +1,68 @@
+{
+  "id": "empty-tomb-quiz",
+  "idea": "empty-tomb",
+  "book": "mark",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Why do the women go to the tomb on Sunday morning?",
+      "choices": [
+        "To bring spices to anoint the body",
+        "To guard the tomb",
+        "To meet the disciples"
+      ],
+      "answer": 0,
+      "explanation": "Mark 16:1 says they bought spices so they could go and anoint Jesus' body.",
+      "ref": "Mark 16:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "What do they find when they arrive?",
+      "choices": [
+        "Soldiers guarding the tomb",
+        "The stone already rolled away",
+        "The disciples waiting"
+      ],
+      "answer": 1,
+      "explanation": "Mark 16:4 says they looked up and saw that the stone had been rolled away.",
+      "ref": "Mark 16:4"
+    },
+    {
+      "id": "q3",
+      "prompt": "What does the young man in the tomb say?",
+      "choices": [
+        "“Wait here for the disciples.”",
+        "“Go home and say nothing.”",
+        "“He has risen! He is not here!”"
+      ],
+      "answer": 2,
+      "explanation": "Mark 16:6 says, “He has risen! He is not here!”",
+      "ref": "Mark 16:6"
+    },
+    {
+      "id": "q4",
+      "prompt": "Where does the young man say Jesus is going?",
+      "choices": [
+        "Into Galilee, ahead of the disciples",
+        "To the temple",
+        "Back to Capernaum, alone"
+      ],
+      "answer": 0,
+      "explanation": "Mark 16:7 says to tell his disciples and Peter that he is going ahead of them into Galilee.",
+      "ref": "Mark 16:7"
+    },
+    {
+      "id": "q5",
+      "prompt": "What does Mark 16:8 say the women did at the end of this passage?",
+      "choices": [
+        "They told the disciples at once.",
+        "They ran away trembling and said nothing to anyone, because they were afraid.",
+        "They stayed to guard the tomb."
+      ],
+      "answer": 1,
+      "explanation": "Mark 16:8 says they ran away, trembling and bewildered, and in fear did not say a word to anyone. The oldest manuscripts end here.",
+      "ref": "Mark 16:8"
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,48 @@
+{
+  "id": "stories-of-the-kingdom-quiz",
+  "idea": "stories-of-the-kingdom",
+  "book": "mark",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "In the short parable in Mark 4:30-32, what is the mustard seed compared to?",
+      "choices": ["The kingdom of God", "The temple", "The law of Moses"],
+      "answer": 0,
+      "explanation": "Jesus asks what to compare the kingdom of God to, and says it is like a mustard seed.",
+      "ref": "Mark 4:30-31"
+    },
+    {
+      "id": "q2",
+      "prompt": "What happens to the mustard seed after it is planted?",
+      "choices": [
+        "It withers in the sun.",
+        "It grows into the largest of the garden plants.",
+        "It stays the smallest of all seeds."
+      ],
+      "answer": 1,
+      "explanation": "Mark 4:32 says it grows to be the largest of all garden plants, and birds nest in its shade.",
+      "ref": "Mark 4:32"
+    },
+    {
+      "id": "q3",
+      "prompt": "Which best describes the point of the mustard seed story?",
+      "choices": [
+        "The kingdom arrives suddenly with armies.",
+        "The kingdom is for the wealthy only.",
+        "The kingdom may begin small and grow large."
+      ],
+      "answer": 2,
+      "explanation": "The seed is the smallest, yet becomes the largest plant. The story contrasts a small start with a large result.",
+      "ref": "Mark 4:30-32"
+    },
+    {
+      "id": "q4",
+      "prompt": "In the story of the sower, where does the seed bear a great crop?",
+      "choices": ["On good soil", "Along the path", "Among thorns"],
+      "answer": 0,
+      "explanation": "Mark 4:8 says seed that fell on good soil sprouted, grew and produced a crop, thirtyfold, sixtyfold or a hundredfold.",
+      "ref": "Mark 4:8"
+    }
+  ],
+  "status": "draft"
+}

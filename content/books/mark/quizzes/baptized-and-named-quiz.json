@@ -1,0 +1,48 @@
+{
+  "id": "baptized-and-named-quiz",
+  "idea": "baptized-and-named",
+  "book": "mark",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "According to Mark, who baptized Jesus?",
+      "choices": ["Peter", "John the Baptist", "Andrew"],
+      "answer": 1,
+      "explanation": "Mark 1:4-9 says John the Baptist appeared in the wilderness and that Jesus was baptized by John in the Jordan.",
+      "ref": "Mark 1:4-9"
+    },
+    {
+      "id": "q2",
+      "prompt": "What does the voice from heaven say about Jesus?",
+      "choices": [
+        "He is God's beloved Son.",
+        "He must stop John's baptizing.",
+        "He should return to Nazareth."
+      ],
+      "answer": 0,
+      "explanation": "The voice says, “You are My beloved Son; in You I am well pleased.”",
+      "ref": "Mark 1:11"
+    },
+    {
+      "id": "q3",
+      "prompt": "Where does the Spirit send Jesus right after the baptism?",
+      "choices": ["To Jerusalem", "Back to his family", "Into the wilderness"],
+      "answer": 2,
+      "explanation": "Mark 1:12-13 says the Spirit drove Jesus into the wilderness, where he stayed forty days.",
+      "ref": "Mark 1:12-13"
+    },
+    {
+      "id": "q4",
+      "prompt": "Which best describes where Mark starts the story of Jesus?",
+      "choices": [
+        "With his birth in Bethlehem",
+        "With John's preaching and Jesus' baptism as an adult",
+        "With his trial before Pilate"
+      ],
+      "answer": 1,
+      "explanation": "Mark's first scene is John in the wilderness and Jesus coming to be baptized. It has no birth story.",
+      "ref": "Mark 1:1-11"
+    }
+  ],
+  "status": "draft"
+}

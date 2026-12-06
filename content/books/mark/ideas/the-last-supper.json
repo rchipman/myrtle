@@ -1,0 +1,91 @@
+{
+  "id": "the-last-supper",
+  "book": "mark",
+  "arc": "passion-resurrection",
+  "order": 1,
+  "title": "The last supper",
+  "body": [
+    "On the first day of the Feast of Unleavened Bread, when the Passover lamb is sacrificed, the disciples ask where to prepare the Passover meal. Jesus sends two of them into the city to follow a man carrying a jug of water, who will lead them to a large upper room.",
+    "At the meal Jesus says that one of the Twelve, one who is eating with him, will betray him. Then he takes bread, blesses and breaks it, and gives it to them: “Take it; this is My body.” He takes a cup, gives thanks, and they all drink from it: “This is My blood of the covenant.”",
+    "He adds that he will not drink the fruit of the vine again until the day he drinks it new in the kingdom of God. They sing a hymn, and go out to the Mount of Olives."
+  ],
+  "deeper": [
+    "Christians have understood these words differently. Catholics hold that the bread and wine become the body and blood of Christ in substance, which the Church calls transubstantiation. Orthodox Christians affirm his real presence, as a mystery they do not explain in detail. Lutherans say his body and blood are truly present “in, with and under” the bread and wine. Reformed Christians speak of a spiritual presence received by faith. Others see the meal mainly as a memorial.",
+    "Mark treats the supper as a Passover meal, and John's Gospel dates the crucifixion before the Passover meal, so scholars debate how to line the accounts up. Jesus' words about a covenant of blood recall Exodus 24, where Moses sealed the covenant at Sinai with blood."
+  ],
+  "quotes": [
+    {
+      "ref": "Mark 14:22-24",
+      "translation": "BSB",
+      "text": "While they were eating, Jesus took bread, spoke a blessing and broke it, and gave it to the disciples, saying, “Take it; this is My body.” Then He took the cup, gave thanks, and gave it to them, and they all drank from it. He said to them, “This is My blood of the covenant, which is poured out for many."
+    }
+  ],
+  "whereToRead": ["Mark 14:12-26", "Exod 24:6-8", "Mark 14:17-21"],
+  "claims": [
+    {
+      "text": "Mark says the disciples prepared the Passover meal, Jesus gave them bread and a cup, and spoke of his body and the blood of the covenant.",
+      "certainty": "scripture",
+      "refs": ["Mark 14:12-24"]
+    },
+    {
+      "text": "After Moses sealed the covenant at Sinai he sprinkled the people with blood and called it the blood of the covenant.",
+      "certainty": "scripture",
+      "refs": ["Exod 24:8"]
+    },
+    {
+      "text": "Whether John's Gospel agrees with the other three that the last supper was a Passover meal is debated. Mark, Matthew and Luke describe it as one; John places Jesus' death before the Passover meal.",
+      "certainty": "debated",
+      "sources": ["wikipedia-last-supper"],
+      "positions": [
+        {
+          "label": "A Passover meal",
+          "text": "The three Synoptic Gospels, Matthew, Mark and Luke, describe the meal as a Passover.",
+          "sources": ["wikipedia-last-supper"]
+        },
+        {
+          "label": "Reconciling John",
+          "text": "Some scholars, such as Brant Pitre, try to harmonize John with the Synoptics. Others, such as Stéphane Saulnier, hold that the accounts disagree.",
+          "sources": ["wikipedia-last-supper"]
+        }
+      ]
+    },
+    {
+      "text": "Christian traditions understand the Eucharist differently.",
+      "certainty": "debated",
+      "sources": [
+        "wikipedia-eucharistic-theology",
+        "ccc-eucharist",
+        "oca-holy-eucharist"
+      ],
+      "positions": [
+        {
+          "label": "Catholic",
+          "text": "The whole substance of the bread and wine is changed into the body and blood of Christ, which the Catholic Church calls transubstantiation.",
+          "sources": ["ccc-eucharist"]
+        },
+        {
+          "label": "Orthodox",
+          "text": "Christ's true Body and Blood are mystically present in the bread and wine, a mystery that defies purely rational explanation.",
+          "sources": ["oca-holy-eucharist"]
+        },
+        {
+          "label": "Lutheran and Reformed",
+          "text": "Lutherans teach that Christ's body and blood are present 'in, with and under' the elements. Reformed churches teach a spiritual presence received through faith.",
+          "sources": ["wikipedia-eucharistic-theology"]
+        },
+        {
+          "label": "Memorial",
+          "text": "Some Protestants, following Zwingli, see the bread and wine as symbols that commemorate Christ's death.",
+          "sources": ["wikipedia-eucharistic-theology"]
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "passages": ["Mark 14:12-26"],
+    "people": ["jesus", "judas-iscariot"],
+    "places": ["jerusalem"],
+    "themes": ["passover", "covenant", "kingdom-of-god"]
+  },
+  "status": "draft"
+}

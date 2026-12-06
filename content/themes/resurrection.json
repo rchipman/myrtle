@@ -1,0 +1,24 @@
+{
+  "kind": "theme",
+  "id": "resurrection",
+  "name": "Resurrection",
+  "aliases": [],
+  "summary": "The Christian claim that God raised Jesus from the dead. Mark reports an empty tomb and the message 'He has risen', and its oldest manuscripts stop before any appearance.",
+  "claims": [
+    {
+      "text": "Mark reports that a young man at the empty tomb said Jesus had risen.",
+      "certainty": "scripture",
+      "refs": ["Mark 16:6"]
+    },
+    {
+      "text": "Mark's Jesus predicts three times that he will rise after three days.",
+      "certainty": "scripture",
+      "refs": ["Mark 8:31", "Mark 9:31", "Mark 10:34"]
+    }
+  ],
+  "tags": {
+    "passages": ["Mark 16:1-8"],
+    "people": ["jesus", "mary-magdalene"]
+  },
+  "status": "draft"
+}

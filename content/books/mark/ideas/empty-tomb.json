@@ -1,0 +1,72 @@
+{
+  "id": "empty-tomb",
+  "book": "mark",
+  "arc": "passion-resurrection",
+  "order": 4,
+  "title": "The empty tomb, and the ending of Mark",
+  "body": [
+    "On Sunday morning, Mary Magdalene, Mary the mother of James, and Salome go to the tomb with spices. Two days earlier Joseph of Arimathea, a council member, had laid Jesus there. They wonder who will roll the stone away, but find it already rolled back.",
+    "Inside, a young man in a white robe is sitting. He says that Jesus the Nazarene, who was crucified, has risen and is not here. He tells them to go and tell the disciples and Peter that Jesus is going ahead of them into Galilee, as he had told them. This is what Mark reports. The Gospel does not describe the resurrection itself.",
+    "Then the oldest manuscripts of Mark end, in verse 8. The women flee, trembling and bewildered, and in their fear say nothing to anyone. Verses 9 to 20, with appearances of Jesus and a commission to preach, are not in the oldest manuscripts.",
+    "Most modern Bibles still print those verses, usually in brackets or with a note. Readers differ on whether Mark meant to end at verse 8 or the real ending was lost."
+  ],
+  "deeper": [
+    "Two Greek codices of the 300s, Sinaiticus and Vaticanus, end at 16:8. Vaticanus leaves a blank column after it. Eusebius, in the 300s, says accurate copies end there. A short alternative ending appears in a few manuscripts. The longer ending, verses 9 to 20, appears in many other manuscripts, including the Latin Vulgate and the Byzantine tradition, and writers of the 100s such as Irenaeus seem to know it.",
+    "Why would Mark stop at fear? Some scholars, such as Richard Burridge, think the abrupt ending is deliberate and leaves the reader to decide what to do next. Others, such as C. H. Turner and Robert Gundry, think the last page was lost or the Gospel was never finished. The promise of Galilee in 16:7 echoes 14:28, so either way the story points beyond the tomb.",
+    "Christians confess the resurrection as the center of their faith. Others read the text differently. Here we describe what Mark reports and does not report, and how its ending is handled in the manuscripts."
+  ],
+  "quotes": [
+    {
+      "ref": "Mark 16:5-7",
+      "translation": "BSB",
+      "text": "When they entered the tomb, they saw a young man dressed in a white robe sitting on the right side, and they were alarmed. But he said to them, “Do not be alarmed. You are looking for Jesus the Nazarene, who was crucified. He has risen! He is not here! See the place where they put Him. But go, tell His disciples and Peter, ‘He is going ahead of you into Galilee. There you will see Him, just as He told you.’”"
+    },
+    {
+      "ref": "Mark 16:8",
+      "translation": "BSB",
+      "text": "So the women left the tomb and ran away, trembling and bewildered. And in their fear they did not say a word to anyone."
+    }
+  ],
+  "whereToRead": ["Mark 16:1-8", "Mark 14:28", "Mark 16:9-20"],
+  "claims": [
+    {
+      "text": "Mark reports that women found the tomb empty, and that a young man there said Jesus had risen and would go ahead of the disciples into Galilee.",
+      "certainty": "scripture",
+      "refs": ["Mark 16:1-7"]
+    },
+    {
+      "text": "The oldest Greek manuscripts of Mark, Codex Sinaiticus and Codex Vaticanus, both from the 300s, end at 16:8 and omit 16:9-20.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-mark-16", "wikipedia-gospel-of-mark"]
+    },
+    {
+      "text": "The longer ending, Mark 16:9-20, appears in later manuscripts such as Codex Alexandrinus and Codex Bezae, in the Vulgate and in the Byzantine text. Second-century writers such as Irenaeus are cited as using it. Modern versions generally include it but bracket it or mark it as not part of the original.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-mark-16", "wikipedia-gospel-of-mark"]
+    },
+    {
+      "text": "Whether Mark meant to end at 16:8 is debated.",
+      "certainty": "debated",
+      "sources": ["wikipedia-mark-16"],
+      "positions": [
+        {
+          "label": "A deliberate ending",
+          "text": "Richard Burridge holds that leaving open whether it all comes right in the end is deliberate. Many recent scholars regard 16:8 as the original ending.",
+          "sources": ["wikipedia-mark-16", "wikipedia-gospel-of-mark"]
+        },
+        {
+          "label": "A lost or unwritten ending",
+          "text": "C. H. Turner suggested a damaged last page of a codex. Robert Gundry thinks a resurrection narrative was either written and lost or never written.",
+          "sources": ["wikipedia-mark-16"]
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "passages": ["Mark 16:1-8"],
+    "people": ["jesus", "mary-magdalene", "peter"],
+    "places": ["galilee", "jerusalem"],
+    "themes": ["resurrection"]
+  },
+  "status": "draft"
+}

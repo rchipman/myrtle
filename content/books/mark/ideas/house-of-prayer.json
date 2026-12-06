@@ -1,0 +1,69 @@
+{
+  "id": "house-of-prayer",
+  "book": "mark",
+  "arc": "jerusalem",
+  "order": 2,
+  "title": "The temple and the fig tree",
+  "body": [
+    "The next day Jesus returns to the temple, the center of Jewish worship in Jerusalem, where pilgrims came to offer sacrifices. He drives out those buying and selling and overturns the tables of the money changers and the seats of the dove sellers.",
+    "He then teaches, quoting scripture: the temple is to be “a house of prayer for all the nations,” words from Isaiah. But, he says, you have made it “a den of robbers,” words from Jeremiah. The chief priests and scribes hear this and look for a way to kill him.",
+    "Mark wraps this story inside another. Before it, Jesus finds a fig tree with leaves but no fruit and says no one will eat from it again. Afterward, the tree is found withered. Many readers take the two stories together, as a sign that the temple's leaders are under judgment."
+  ],
+  "deeper": [
+    "People disagree about what Jesus meant. Some call it a cleansing, a protest against cheating or exploitation. Others, such as Ben Witherington and Craig Keener, read it as a short, symbolic act that points to judgment. John Dominic Crossan sees a protest against animal sacrifice itself. Most agree that Jesus did something dramatic in the temple.",
+    "The temple Jesus entered was Herod's rebuilding of the Second Temple, a huge project that continued for decades. A few chapters later Jesus says it will be torn down. Mark's readers knew the temple had fallen, so the scene held extra weight for them."
+  ],
+  "quotes": [
+    {
+      "ref": "Mark 11:15-17",
+      "translation": "BSB",
+      "text": "When they arrived in Jerusalem, Jesus entered the temple courts and began to drive out those who were buying and selling there. He overturned the tables of the money changers and the seats of those selling doves. And He would not allow anyone to carry merchandise through the temple courts. Then Jesus began to teach them, and He declared, “Is it not written: ‘My house will be called a house of prayer for all the nations’? But you have made it ‘a den of robbers.’”"
+    }
+  ],
+  "whereToRead": ["Mark 11:12-25", "Isa 56:7", "Jer 7:11"],
+  "claims": [
+    {
+      "text": "Mark sets the story of the temple between two scenes of a fig tree that bears no fruit and then withers.",
+      "certainty": "scripture",
+      "refs": ["Mark 11:12-14", "Mark 11:20-21"]
+    },
+    {
+      "text": "'A house of prayer for all the nations' echoes Isaiah, and 'a den of robbers' echoes Jeremiah.",
+      "certainty": "scripture",
+      "refs": ["Isa 56:7", "Jer 7:11"]
+    },
+    {
+      "text": "The temple was rebuilt and enlarged by Herod from around 20 or 19 BC, with work continuing for decades.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-second-temple"]
+    },
+    {
+      "text": "What Jesus meant by his action in the temple is debated.",
+      "certainty": "debated",
+      "sources": ["wikipedia-cleansing-of-the-temple"],
+      "positions": [
+        {
+          "label": "Cleansing or protest",
+          "text": "Jesus objected to cheating or the exploitation of the poor in the temple system.",
+          "sources": ["wikipedia-cleansing-of-the-temple"]
+        },
+        {
+          "label": "A symbolic sign of judgment",
+          "text": "Ben Witherington and Craig Keener read it as a brief, symbolic act pointing to judgment on the temple.",
+          "sources": ["wikipedia-cleansing-of-the-temple"]
+        },
+        {
+          "label": "A protest against sacrifice",
+          "text": "John Dominic Crossan reads it as a radical protest against animal sacrifice itself, not a call to purify it.",
+          "sources": ["wikipedia-cleansing-of-the-temple"]
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "passages": ["Mark 11:12-25"],
+    "people": ["jesus"],
+    "places": ["jerusalem-temple", "jerusalem"]
+  },
+  "status": "draft"
+}

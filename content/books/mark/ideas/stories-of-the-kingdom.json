@@ -1,0 +1,82 @@
+{
+  "id": "stories-of-the-kingdom",
+  "book": "mark",
+  "arc": "galilee-ministry",
+  "order": 4,
+  "title": "Stories about God's kingdom",
+  "body": [
+    "From his first words in Galilee, Mark's Jesus says that the kingdom of God is near. In chapter 4 he explains it with parables, short stories drawn from farming and gardening.",
+    "In the story of the sower, a farmer scatters seed. Some falls on the path and birds eat it. Some falls on rock or among thorns and does not last. Some lands on good soil and bears a great crop. Jesus later says the seed is God's word and the soils are different ways people hear it.",
+    "The mustard seed makes a different point. It is tiny, yet it grows into the largest of the garden plants, and birds nest in its shade. Like the seed, the kingdom may start small and unnoticed, and grow beyond what anyone expects."
+  ],
+  "deeper": [
+    "Mark gives a puzzling reason for parables. Jesus says the mystery of the kingdom has been given to the disciples, while to those outside everything comes in parables. Readers take this in different ways. Some hear a judgment on people who refuse to listen. Others see a teaching method that makes hearers think and ask for more.",
+    "Christian traditions also describe the kingdom differently. Catholic teaching ties it closely to Christ and the church. Orthodox Christians speak of it as present in the church's life. Protestant views vary, from equating it with the church to seeing it as a future event. Mark does not settle the question."
+  ],
+  "quotes": [
+    {
+      "ref": "Mark 4:30-32",
+      "translation": "BSB",
+      "text": "Then He asked, “To what can we compare the kingdom of God? With what parable shall we present it? It is like a mustard seed, which is the smallest of all seeds sown upon the earth. But after it is planted, it grows to be the largest of all garden plants and puts forth great branches, so that the birds of the air nest in its shade.”"
+    }
+  ],
+  "whereToRead": ["Mark 4:1-34", "Mark 1:14-15", "Mark 4:35-41"],
+  "claims": [
+    {
+      "text": "Mark says Jesus proclaimed that the time was fulfilled and the kingdom of God was near.",
+      "certainty": "scripture",
+      "refs": ["Mark 1:14-15"]
+    },
+    {
+      "text": "Jesus told the disciples that the mystery of the kingdom was given to them, while to those outside everything was in parables.",
+      "certainty": "scripture",
+      "refs": ["Mark 4:11-12"]
+    },
+    {
+      "text": "Why Jesus spoke in parables is debated.",
+      "certainty": "debated",
+      "sources": ["wikipedia-parables-of-jesus"],
+      "positions": [
+        {
+          "label": "Revealing and concealing",
+          "text": "Parables reveal the kingdom's secrets to insiders and hide them from outsiders, as Mark 4:11-12 suggests.",
+          "sources": ["wikipedia-parables-of-jesus"]
+        },
+        {
+          "label": "A teaching method",
+          "text": "Some modern scholars, such as Stephen Harris, read parables mainly as a way of teaching, not a way of hiding.",
+          "sources": ["wikipedia-parables-of-jesus"]
+        }
+      ]
+    },
+    {
+      "text": "Christian traditions describe the relation of the kingdom to the church and the future in different ways.",
+      "certainty": "debated",
+      "sources": ["wikipedia-kingdom-of-god-christianity"],
+      "positions": [
+        {
+          "label": "Catholic",
+          "text": "The Vatican document Dominus Iesus says the kingdom cannot be separated from Christ or from the church.",
+          "sources": ["wikipedia-kingdom-of-god-christianity"]
+        },
+        {
+          "label": "Orthodox",
+          "text": "Orthodox Christians hold that the kingdom is present within the church and reaches believers through their life in it.",
+          "sources": ["wikipedia-kingdom-of-god-christianity"]
+        },
+        {
+          "label": "Protestant",
+          "text": "Protestant views vary, from equating the kingdom with the church to seeing it as a future event.",
+          "sources": ["wikipedia-kingdom-of-god-christianity"]
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "passages": ["Mark 4:1-34"],
+    "people": ["jesus"],
+    "places": ["galilee"],
+    "themes": ["kingdom-of-god"]
+  },
+  "status": "draft"
+}

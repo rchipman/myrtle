@@ -1,0 +1,29 @@
+{
+  "kind": "theme",
+  "id": "discipleship",
+  "name": "Discipleship",
+  "aliases": [],
+  "summary": "Following Jesus: leaving old securities, learning from him, and taking up his way of service and suffering. Mark shows the disciples following, and often failing.",
+  "claims": [
+    {
+      "text": "Jesus called Simon and Andrew to follow him, and they left their nets at once.",
+      "certainty": "scripture",
+      "refs": ["Mark 1:16-18"]
+    },
+    {
+      "text": "Jesus said that anyone who wants to follow him must deny himself and take up his cross.",
+      "certainty": "scripture",
+      "refs": ["Mark 8:34-35"]
+    },
+    {
+      "text": "When Jesus was arrested, everyone deserted him and fled.",
+      "certainty": "scripture",
+      "refs": ["Mark 14:50"]
+    }
+  ],
+  "tags": {
+    "passages": ["Mark 1:16-20", "Mark 8:34-38", "Mark 10:35-45"],
+    "people": ["peter"]
+  },
+  "status": "draft"
+}

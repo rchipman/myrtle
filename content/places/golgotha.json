@@ -1,0 +1,36 @@
+{
+  "kind": "place",
+  "id": "golgotha",
+  "name": "Golgotha",
+  "aliases": ["Calvary", "The Place of the Skull"],
+  "summary": "The place where Jesus was crucified. Mark says the name means 'The Place of the Skull'. Its exact location is debated.",
+  "claims": [
+    {
+      "text": "Mark says Jesus was crucified at a place called Golgotha, which means The Place of the Skull.",
+      "certainty": "scripture",
+      "refs": ["Mark 15:22"]
+    },
+    {
+      "text": "The exact site of Golgotha is debated.",
+      "certainty": "debated",
+      "sources": ["wikipedia-crucifixion-of-jesus"],
+      "positions": [
+        {
+          "label": "Church of the Holy Sepulchre",
+          "text": "The traditional site, inside the Church of the Holy Sepulchre in Jerusalem, has been identified since the 4th century.",
+          "sources": ["wikipedia-crucifixion-of-jesus"]
+        },
+        {
+          "label": "Gordon's Calvary",
+          "text": "Some Protestants since the 19th century have favoured a hill near the Garden Tomb.",
+          "sources": ["wikipedia-crucifixion-of-jesus"]
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "people": ["jesus"],
+    "places": ["jerusalem"]
+  },
+  "status": "draft"
+}

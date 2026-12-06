@@ -1,0 +1,23 @@
+{
+  "kind": "place",
+  "id": "jordan-river",
+  "name": "Jordan River",
+  "aliases": ["The Jordan"],
+  "summary": "The river that runs south from Galilee to the Dead Sea. In Mark, John baptized people in it, and Jesus was baptized here.",
+  "claims": [
+    {
+      "text": "People from Judea and Jerusalem were baptized by John in the Jordan River.",
+      "certainty": "scripture",
+      "refs": ["Mark 1:5"]
+    },
+    {
+      "text": "Jesus was baptized by John in the Jordan.",
+      "certainty": "scripture",
+      "refs": ["Mark 1:9"]
+    }
+  ],
+  "tags": {
+    "people": ["john-the-baptist", "jesus"]
+  },
+  "status": "draft"
+}

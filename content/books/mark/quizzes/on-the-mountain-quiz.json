@@ -1,0 +1,56 @@
+{
+  "id": "on-the-mountain-quiz",
+  "idea": "on-the-mountain",
+  "book": "mark",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Which disciples does Jesus take up the mountain?",
+      "choices": [
+        "Peter, James and John",
+        "Andrew, Philip and Thomas",
+        "All twelve disciples"
+      ],
+      "answer": 0,
+      "explanation": "Mark 9:2 says he took Peter, James and John up a high mountain by themselves.",
+      "ref": "Mark 9:2"
+    },
+    {
+      "id": "q2",
+      "prompt": "Who appears and talks with Jesus?",
+      "choices": [
+        "Abraham and David",
+        "Elijah and Moses",
+        "John the Baptist and Isaiah"
+      ],
+      "answer": 1,
+      "explanation": "Mark 9:4 says Elijah and Moses appeared and talked with Jesus.",
+      "ref": "Mark 9:4"
+    },
+    {
+      "id": "q3",
+      "prompt": "What does the voice from the cloud say?",
+      "choices": [
+        "“Go down and tell no one.”",
+        "“Build a temple on this mountain.”",
+        "“This is My beloved Son. Listen to Him!”"
+      ],
+      "answer": 2,
+      "explanation": "Mark 9:7 gives the voice's words: “This is My beloved Son. Listen to Him!”",
+      "ref": "Mark 9:7"
+    },
+    {
+      "id": "q4",
+      "prompt": "What does Jesus tell the three disciples as they come down?",
+      "choices": [
+        "Not to tell anyone until the Son of Man has risen from the dead",
+        "To announce it in the next town",
+        "To return and build the shelters"
+      ],
+      "answer": 0,
+      "explanation": "Mark 9:9 says he told them not to tell anyone what they had seen until the Son of Man had risen from the dead.",
+      "ref": "Mark 9:9"
+    }
+  ],
+  "status": "draft"
+}

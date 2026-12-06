@@ -1,0 +1,114 @@
+{
+  "id": "mark",
+  "osis": "Mark",
+  "title": "Mark",
+  "bigIdea": "Mark tells the story of Jesus fast: a healer and teacher his followers struggle to grasp, until a cross and an empty tomb show who he is.",
+  "genre": "gospels-acts",
+  "context": {
+    "author": {
+      "text": "The Gospel does not name its author. Tradition, going back to Papias as quoted by Eusebius, says Mark wrote down what Peter taught, as Peter's interpreter. Many modern scholars regard the author as unknown.",
+      "certainty": "tradition",
+      "sources": [
+        "eusebius-church-history-3",
+        "wikipedia-mark-the-evangelist",
+        "wikipedia-gospel-of-mark"
+      ],
+      "positions": [
+        {
+          "label": "Traditional",
+          "text": "The author was Mark, Peter's companion and interpreter, usually identified with the John Mark of Acts. Papias, as quoted by Eusebius, says Mark wrote accurately but not in order.",
+          "sources": ["eusebius-church-history-3"]
+        },
+        {
+          "label": "Author uncertain",
+          "text": "The text is anonymous. Some scholars accept an author named Mark, some deny any link to Peter or John Mark, and the identification remains inconclusive.",
+          "sources": [
+            "wikipedia-mark-the-evangelist",
+            "wikipedia-gospel-of-mark"
+          ]
+        }
+      ]
+    },
+    "audience": {
+      "text": "Mark was written in Greek for readers who were mostly not Jewish. Where they lived is debated.",
+      "certainty": "debated",
+      "sources": ["wikipedia-gospel-of-mark"],
+      "positions": [
+        {
+          "label": "Rome",
+          "text": "Rome is the setting most often proposed, supported by a report from Clement of Alexandria.",
+          "sources": ["wikipedia-gospel-of-mark"]
+        },
+        {
+          "label": "Syria",
+          "text": "A growing number of scholars favour Syria, for example Antioch.",
+          "sources": ["wikipedia-gospel-of-mark"]
+        }
+      ]
+    },
+    "setting": {
+      "text": "The story is set in Galilee and Judea in the early first century, under Roman rule, with Pontius Pilate as prefect of Judea.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-pontius-pilate", "tacitus-annals-15"]
+    },
+    "date": {
+      "text": "When Mark was written is debated, but most proposals cluster around the Jewish revolt against Rome, which began in AD 66, and the destruction of the temple in AD 70.",
+      "certainty": "debated",
+      "sources": ["wikipedia-gospel-of-mark", "wikipedia-olivet-discourse"],
+      "positions": [
+        {
+          "label": "Shortly before AD 70",
+          "text": "Some scholars date it to about AD 65-70, during the build-up to the war. They read Jesus' words about the temple in chapter 13 as looking ahead to it.",
+          "sources": ["wikipedia-gospel-of-mark"]
+        },
+        {
+          "label": "Shortly after AD 70",
+          "text": "Others date it to about AD 71-75, after the temple fell. They read chapter 13 as shaped by those events, though they do not all deny that Jesus could foresee them.",
+          "sources": ["wikipedia-gospel-of-mark", "wikipedia-olivet-discourse"]
+        }
+      ]
+    }
+  },
+  "storyPlace": "jesus",
+  "readingMinutes": 45,
+  "arcs": [
+    {
+      "id": "galilee-ministry",
+      "title": "Ministry in Galilee",
+      "range": "Mark 1:1-8:26",
+      "summary": "Jesus is baptized, calls his first followers, heals and teaches, and the crowds and his own disciples start asking who he is."
+    },
+    {
+      "id": "way-to-jerusalem",
+      "title": "On the way to Jerusalem",
+      "range": "Mark 8:27-10:52",
+      "summary": "Peter says Jesus is the Christ. Jesus then speaks of suffering and service, and sets his face toward Jerusalem."
+    },
+    {
+      "id": "jerusalem",
+      "title": "Jerusalem",
+      "range": "Mark 11-13",
+      "summary": "Jesus enters the city, acts in the temple, faces questions from the authorities, and speaks about what lies ahead."
+    },
+    {
+      "id": "passion-resurrection",
+      "title": "Passion and resurrection",
+      "range": "Mark 14-16",
+      "summary": "The last supper, arrest, trial and crucifixion, then the empty tomb. The oldest manuscripts of Mark end at 16:8, with the women afraid and silent. Verses 9-20 appear in later manuscripts."
+    }
+  ],
+  "tags": {
+    "passages": ["Mark 1-16"],
+    "people": [
+      "jesus",
+      "peter",
+      "john-the-baptist",
+      "john-mark",
+      "pontius-pilate",
+      "mary-magdalene"
+    ],
+    "places": ["galilee", "jerusalem", "capernaum", "golgotha"],
+    "themes": ["kingdom-of-god", "discipleship", "messiah", "resurrection"]
+  },
+  "status": "draft"
+}

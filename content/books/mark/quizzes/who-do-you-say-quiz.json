@@ -1,0 +1,56 @@
+{
+  "id": "who-do-you-say-quiz",
+  "idea": "who-do-you-say",
+  "book": "mark",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What do people say about Jesus when he asks the disciples?",
+      "choices": [
+        "He is the Roman governor's spy.",
+        "He is John the Baptist, Elijah, or one of the prophets.",
+        "He is the new high priest."
+      ],
+      "answer": 1,
+      "explanation": "Mark 8:28 gives the crowd's answers: John the Baptist, Elijah, or one of the prophets.",
+      "ref": "Mark 8:28"
+    },
+    {
+      "id": "q2",
+      "prompt": "How does Peter answer Jesus' question?",
+      "choices": [
+        "“You are the Christ.”",
+        "“You are Elijah.”",
+        "“I do not know.”"
+      ],
+      "answer": 0,
+      "explanation": "Mark 8:29 gives Peter's answer: “You are the Christ.”",
+      "ref": "Mark 8:29"
+    },
+    {
+      "id": "q3",
+      "prompt": "What does Jesus do right after Peter's answer?",
+      "choices": [
+        "He tells the whole crowd.",
+        "He warns them not to tell anyone about him.",
+        "He leaves Galilee and goes home."
+      ],
+      "answer": 1,
+      "explanation": "Mark 8:30 says Jesus warned them not to tell anyone about him.",
+      "ref": "Mark 8:30"
+    },
+    {
+      "id": "q4",
+      "prompt": "Which best describes the 'messianic secret' in Mark?",
+      "choices": [
+        "A pattern in which Jesus often asks people to keep quiet about who he is",
+        "A code hidden in the Gospel's Greek",
+        "A secret meeting of Jesus' followers"
+      ],
+      "answer": 0,
+      "explanation": "Here and elsewhere Mark shows Jesus warning people to be silent about him. Scholars call this pattern the messianic secret.",
+      "ref": "Mark 8:29-30"
+    }
+  ],
+  "status": "draft"
+}

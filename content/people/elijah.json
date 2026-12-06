@@ -1,0 +1,23 @@
+{
+  "kind": "person",
+  "id": "elijah",
+  "name": "Elijah",
+  "aliases": ["Elias"],
+  "summary": "A prophet of Israel in the days of the kings, who went up to heaven in a whirlwind. In Mark, people wonder if Jesus is Elijah, and he appears on the mountain.",
+  "claims": [
+    {
+      "text": "The Book of Kings says Elijah went up into heaven in a whirlwind.",
+      "certainty": "scripture",
+      "refs": ["2Kgs 2:11"]
+    },
+    {
+      "text": "In Mark, some say Jesus is Elijah, and Elijah appears with Moses talking to Jesus on the mountain.",
+      "certainty": "scripture",
+      "refs": ["Mark 8:28", "Mark 9:4"]
+    }
+  ],
+  "tags": {
+    "people": ["moses"]
+  },
+  "status": "draft"
+}

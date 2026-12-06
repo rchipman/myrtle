@@ -1,0 +1,91 @@
+{
+  "id": "mark-review",
+  "book": "mark",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Who baptizes Jesus at the start of Mark?",
+      "choices": ["John the Baptist", "Peter", "Elijah"],
+      "answer": 0,
+      "explanation": "Mark 1:9 says Jesus was baptized by John in the Jordan.",
+      "ref": "Mark 1:9"
+    },
+    {
+      "id": "q2",
+      "prompt": "What does Jesus tell Simon and Andrew they will become?",
+      "choices": ["Priests", "Fishers of men", "Judges"],
+      "answer": 1,
+      "explanation": "Mark 1:17 says, “I will make you fishers of men.”",
+      "ref": "Mark 1:17"
+    },
+    {
+      "id": "q3",
+      "prompt": "What does Peter say when Jesus asks who the disciples think he is?",
+      "choices": [
+        "“You are Elijah.”",
+        "“You are a prophet.”",
+        "“You are the Christ.”"
+      ],
+      "answer": 2,
+      "explanation": "Mark 8:29 gives Peter's answer: “You are the Christ.”",
+      "ref": "Mark 8:29"
+    },
+    {
+      "id": "q4",
+      "prompt": "Which best sums up Jesus' teaching on greatness?",
+      "choices": [
+        "Whoever wants to be great must be a servant.",
+        "The strongest should rule.",
+        "Only the wise can be first."
+      ],
+      "answer": 0,
+      "explanation": "Mark 10:43-44 says whoever wants to be great must be a servant, and whoever wants to be first must be the slave of all.",
+      "ref": "Mark 10:43-44"
+    },
+    {
+      "id": "q5",
+      "prompt": "What does Jesus do in the temple courts?",
+      "choices": [
+        "He reads from the scroll.",
+        "He overturns the tables of the money changers.",
+        "He offers a sacrifice for the people."
+      ],
+      "answer": 1,
+      "explanation": "Mark 11:15 says he began to drive out those buying and selling and overturned the money changers' tables.",
+      "ref": "Mark 11:15"
+    },
+    {
+      "id": "q6",
+      "prompt": "What two commandments does Jesus call the greatest?",
+      "choices": [
+        "Keep the Sabbath and honor your parents",
+        "Do not steal and do not murder",
+        "Love God with everything, and love your neighbor as yourself"
+      ],
+      "answer": 2,
+      "explanation": "Mark 12:29-31 names the Shema's call to love the Lord and the command to love your neighbor as yourself.",
+      "ref": "Mark 12:29-31"
+    },
+    {
+      "id": "q7",
+      "prompt": "Who says “Truly this man was the Son of God!” when Jesus dies?",
+      "choices": ["A Roman centurion", "Pilate", "A disciple"],
+      "answer": 0,
+      "explanation": "Mark 15:39 says the centurion standing in front of Jesus said it when he saw how Jesus died.",
+      "ref": "Mark 15:39"
+    },
+    {
+      "id": "q8",
+      "prompt": "What does Mark 16:8, the last verse in the oldest manuscripts, say about the women?",
+      "choices": [
+        "They spread the news at once.",
+        "They ran away afraid and told no one.",
+        "They went to look for the disciples."
+      ],
+      "answer": 1,
+      "explanation": "Mark 16:8 says they ran away, trembling and bewildered, and in their fear did not say a word to anyone.",
+      "ref": "Mark 16:8"
+    }
+  ],
+  "status": "draft"
+}

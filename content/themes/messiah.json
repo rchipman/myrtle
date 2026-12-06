@@ -1,0 +1,24 @@
+{
+  "kind": "theme",
+  "id": "messiah",
+  "name": "Messiah",
+  "aliases": [],
+  "summary": "The 'anointed one': in Jewish expectation, a coming king from David's line. 'Christ' is the Greek word. Mark asks what kind of Messiah Jesus is.",
+  "claims": [
+    {
+      "text": "'Messiah' comes from the Hebrew mashiach, 'anointed'; the Greek Christos gives us 'Christ'.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-messiah"]
+    },
+    {
+      "text": "In Mark, Peter answers Jesus' question about who he is with the words 'You are the Christ.'",
+      "certainty": "scripture",
+      "refs": ["Mark 8:29"]
+    }
+  ],
+  "tags": {
+    "passages": ["Mark 8:27-33"],
+    "people": ["jesus", "peter", "david"]
+  },
+  "status": "draft"
+}

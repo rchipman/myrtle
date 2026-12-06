@@ -1,0 +1,56 @@
+{
+  "id": "house-of-prayer-quiz",
+  "idea": "house-of-prayer",
+  "book": "mark",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What does Jesus do when he enters the temple courts?",
+      "choices": [
+        "He offers a sacrifice.",
+        "He heals the priests.",
+        "He drives out those buying and selling and overturns the money changers' tables."
+      ],
+      "answer": 2,
+      "explanation": "Mark 11:15 says he began to drive out those buying and selling, and overturned the tables of the money changers.",
+      "ref": "Mark 11:15"
+    },
+    {
+      "id": "q2",
+      "prompt": "What does Jesus say the temple should be called?",
+      "choices": [
+        "A house of prayer for all the nations",
+        "A place of sacrifice for Israel alone",
+        "A fortress for the city"
+      ],
+      "answer": 0,
+      "explanation": "In Mark 11:17 he quotes: “My house will be called a house of prayer for all the nations.”",
+      "ref": "Mark 11:17"
+    },
+    {
+      "id": "q3",
+      "prompt": "What does he say the people have made it?",
+      "choices": [
+        "A marketplace of honest trade",
+        "A den of robbers",
+        "A school for scribes"
+      ],
+      "answer": 1,
+      "explanation": "Mark 11:17 says, “But you have made it ‘a den of robbers.’”",
+      "ref": "Mark 11:17"
+    },
+    {
+      "id": "q4",
+      "prompt": "How do the chief priests and scribes respond?",
+      "choices": [
+        "They welcome his teaching.",
+        "They look for a way to kill him.",
+        "They ask him to lead the temple."
+      ],
+      "answer": 1,
+      "explanation": "Mark 11:18 says they looked for a way to kill him, because they feared him and the crowd was amazed at his teaching.",
+      "ref": "Mark 11:18"
+    }
+  ],
+  "status": "draft"
+}

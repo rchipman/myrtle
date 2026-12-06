@@ -1,0 +1,56 @@
+{
+  "id": "follow-me-quiz",
+  "idea": "follow-me",
+  "book": "mark",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What were Simon and Andrew doing when Jesus called them?",
+      "choices": [
+        "Teaching in a synagogue",
+        "Casting a net into the sea",
+        "Collecting taxes"
+      ],
+      "answer": 1,
+      "explanation": "Mark 1:16 says they were casting a net into the sea, for they were fishermen.",
+      "ref": "Mark 1:16"
+    },
+    {
+      "id": "q2",
+      "prompt": "What did Jesus say he would make them?",
+      "choices": [
+        "Priests in the temple",
+        "Judges over Israel",
+        "Fishers of men"
+      ],
+      "answer": 2,
+      "explanation": "Jesus said, “Come, follow Me, and I will make you fishers of men.”",
+      "ref": "Mark 1:17"
+    },
+    {
+      "id": "q3",
+      "prompt": "How did Simon and Andrew respond?",
+      "choices": [
+        "They left their nets at once and followed him.",
+        "They asked for time to finish the catch.",
+        "They refused and went home."
+      ],
+      "answer": 0,
+      "explanation": "Mark 1:18 says that at once they left their nets and followed him.",
+      "ref": "Mark 1:18"
+    },
+    {
+      "id": "q4",
+      "prompt": "What does Mark say about James and John when Jesus called them?",
+      "choices": [
+        "They brought their father along.",
+        "They left their father in the boat with the hired men.",
+        "They waited until the fishing season ended."
+      ],
+      "answer": 1,
+      "explanation": "Mark 1:20 says they left their father Zebedee in the boat with the hired men and followed Jesus.",
+      "ref": "Mark 1:19-20"
+    }
+  ],
+  "status": "draft"
+}

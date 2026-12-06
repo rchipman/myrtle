@@ -1,0 +1,18 @@
+{
+  "kind": "place",
+  "id": "caesarea-philippi",
+  "name": "Caesarea Philippi",
+  "aliases": [],
+  "summary": "A city in the far north of the Holy Land. In its villages Peter says Jesus is the Christ, in the middle of Mark's Gospel.",
+  "claims": [
+    {
+      "text": "On the way to the villages around Caesarea Philippi, Jesus asked who people said he was.",
+      "certainty": "scripture",
+      "refs": ["Mark 8:27-29"]
+    }
+  ],
+  "tags": {
+    "people": ["peter", "jesus"]
+  },
+  "status": "draft"
+}

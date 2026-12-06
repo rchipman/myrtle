@@ -1,0 +1,29 @@
+{
+  "kind": "person",
+  "id": "peter",
+  "name": "Peter",
+  "aliases": ["Simon", "Simon Peter", "Cephas"],
+  "summary": "A Galilean fisherman, first of the Twelve in Mark's list. He says Jesus is the Christ, then denies him three times. Tradition links him to Mark's Gospel.",
+  "claims": [
+    {
+      "text": "Mark lists Simon first among the twelve Jesus appointed and says Jesus gave him the name Peter.",
+      "certainty": "scripture",
+      "refs": ["Mark 3:16"]
+    },
+    {
+      "text": "Peter denied Jesus three times on the night of the arrest.",
+      "certainty": "scripture",
+      "refs": ["Mark 14:66-72"]
+    },
+    {
+      "text": "Papias, quoted by Eusebius, says Mark was Peter's interpreter and wrote down what he remembered.",
+      "certainty": "tradition",
+      "sources": ["eusebius-church-history-3"]
+    }
+  ],
+  "tags": {
+    "passages": ["Mark 1:16-18", "Mark 8:27-33"],
+    "people": ["jesus", "john-mark"]
+  },
+  "status": "draft"
+}

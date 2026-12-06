@@ -1,0 +1,30 @@
+{
+  "kind": "person",
+  "id": "john-the-baptist",
+  "name": "John the Baptist",
+  "aliases": ["John", "The Baptist"],
+  "summary": "A preacher in the Judean wilderness who baptized people in the Jordan and called them to repent. Mark opens with him; the Jewish historian Josephus also writes of him.",
+  "claims": [
+    {
+      "text": "John preached a baptism of repentance in the wilderness and baptized people in the Jordan River.",
+      "certainty": "scripture",
+      "refs": ["Mark 1:4-5"]
+    },
+    {
+      "text": "Mark says Herod had John imprisoned for criticising his marriage, and later had him beheaded.",
+      "certainty": "scripture",
+      "refs": ["Mark 6:17-28"]
+    },
+    {
+      "text": "Josephus writes that Herod Antipas had John, called the Baptist, put to death.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-john-the-baptist"]
+    }
+  ],
+  "tags": {
+    "passages": ["Mark 1:1-13", "Mark 6:14-29"],
+    "people": ["jesus"],
+    "places": ["jordan-river"]
+  },
+  "status": "draft"
+}

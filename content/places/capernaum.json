@@ -1,0 +1,41 @@
+{
+  "kind": "place",
+  "id": "capernaum",
+  "name": "Capernaum",
+  "aliases": ["Kfar Nahum", "Tell Hum"],
+  "summary": "A fishing village on the northern shore of the Sea of Galilee. In Mark it is the base for much of Jesus' early ministry. Excavations have found a later synagogue and older houses.",
+  "claims": [
+    {
+      "text": "Capernaum lay on the northern shore of the Sea of Galilee; the site is now called Tell Hum and has been excavated, notably by Franciscan archaeologists.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-capernaum"]
+    },
+    {
+      "text": "Mark places Jesus teaching in the synagogue and healing a paralytic in Capernaum.",
+      "certainty": "scripture",
+      "refs": ["Mark 1:21-28", "Mark 2:1-12"]
+    },
+    {
+      "text": "Whether an excavated first-century house was Peter's home, later made a house church, is debated.",
+      "certainty": "debated",
+      "sources": ["wikipedia-capernaum"],
+      "positions": [
+        {
+          "label": "Linked to Peter",
+          "text": "Some excavators and scholars read the first-century house under the octagonal church as a gathering place for early believers, perhaps Peter's house.",
+          "sources": ["wikipedia-capernaum"]
+        },
+        {
+          "label": "Not demonstrated",
+          "text": "Other scholars point out that few legible graffiti name Peter, so the identification is not shown.",
+          "sources": ["wikipedia-capernaum"]
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "people": ["peter", "jesus"],
+    "places": ["sea-of-galilee", "galilee"]
+  },
+  "status": "draft"
+}

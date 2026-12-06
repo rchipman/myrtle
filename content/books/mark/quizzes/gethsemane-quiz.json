@@ -1,0 +1,48 @@
+{
+  "id": "gethsemane-quiz",
+  "idea": "gethsemane",
+  "book": "mark",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Who does Jesus take with him into Gethsemane?",
+      "choices": [
+        "Peter, James and John",
+        "Judas and Thomas",
+        "All the women who followed him"
+      ],
+      "answer": 0,
+      "explanation": "Mark 14:33 says he took Peter, James and John with him, and then spoke of his sorrow.",
+      "ref": "Mark 14:33-34"
+    },
+    {
+      "id": "q2",
+      "prompt": "What does Jesus pray?",
+      "choices": [
+        "That the disciples would not fall asleep",
+        "That God would take the cup from him, yet not his will but God's",
+        "That the crowd would go home"
+      ],
+      "answer": 1,
+      "explanation": "Mark 14:36 gives his prayer: “Take this cup from Me. Yet not what I will, but what You will.”",
+      "ref": "Mark 14:36"
+    },
+    {
+      "id": "q3",
+      "prompt": "What does Jesus find when he returns to the disciples?",
+      "choices": ["They are praying.", "They have left.", "They are asleep."],
+      "answer": 2,
+      "explanation": "Mark 14:37 says Jesus returned and found them sleeping.",
+      "ref": "Mark 14:37"
+    },
+    {
+      "id": "q4",
+      "prompt": "How does Judas identify Jesus to the crowd?",
+      "choices": ["With a kiss", "By pointing", "By calling his name aloud"],
+      "answer": 0,
+      "explanation": "Mark 14:44-45 says Judas had arranged a signal, the one he would kiss, and kissed Jesus saying “Rabbi!”",
+      "ref": "Mark 14:44-45"
+    }
+  ],
+  "status": "draft"
+}

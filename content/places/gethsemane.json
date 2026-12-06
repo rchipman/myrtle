@@ -1,0 +1,18 @@
+{
+  "kind": "place",
+  "id": "gethsemane",
+  "name": "Gethsemane",
+  "aliases": [],
+  "summary": "A place near the Mount of Olives where Jesus prayed on the night he was arrested. Mark gives its name but no description.",
+  "claims": [
+    {
+      "text": "After the supper Jesus went to a place called Gethsemane, prayed, and was arrested there.",
+      "certainty": "scripture",
+      "refs": ["Mark 14:26", "Mark 14:32-46"]
+    }
+  ],
+  "tags": {
+    "people": ["jesus", "peter", "judas-iscariot"]
+  },
+  "status": "draft"
+}

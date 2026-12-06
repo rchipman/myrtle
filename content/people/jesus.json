@@ -9,7 +9,49 @@
       "text": "Jesus came from Nazareth in Galilee.",
       "certainty": "scripture",
       "refs": ["Mark 1:9"]
+    },
+    {
+      "text": "Mark says Jesus was baptized by John in the Jordan, then began to proclaim that the kingdom of God was near.",
+      "certainty": "scripture",
+      "refs": ["Mark 1:9", "Mark 1:14-15"]
+    },
+    {
+      "text": "Jesus was crucified in Judea under the Roman prefect Pontius Pilate.",
+      "certainty": "consensus",
+      "sources": [
+        "tacitus-annals-15",
+        "wikipedia-crucifixion-of-jesus",
+        "wikipedia-pontius-pilate"
+      ]
+    },
+    {
+      "text": "The year of the crucifixion is debated; most proposals fall on either AD 30 or AD 33.",
+      "certainty": "debated",
+      "sources": ["wikipedia-crucifixion-of-jesus"],
+      "positions": [
+        {
+          "label": "AD 30",
+          "text": "Some scholars, for example Rainer Riesner, favour Friday 7 April AD 30 as the date.",
+          "sources": ["wikipedia-crucifixion-of-jesus"]
+        },
+        {
+          "label": "AD 33",
+          "text": "Others prefer Friday 3 April AD 33, which also fits Pilate's years in office.",
+          "sources": ["wikipedia-crucifixion-of-jesus"]
+        }
+      ]
+    },
+    {
+      "text": "Mark reports that women found Jesus' tomb empty and that a young man there said he had risen.",
+      "certainty": "scripture",
+      "refs": ["Mark 16:1-8"]
     }
   ],
+  "tags": {
+    "passages": ["Mark 1:1", "Mark 8:27-29", "Mark 15:39"],
+    "people": ["peter", "john-the-baptist", "pontius-pilate"],
+    "places": ["nazareth", "galilee", "jerusalem"],
+    "themes": ["kingdom-of-god", "messiah"]
+  },
   "status": "draft"
 }

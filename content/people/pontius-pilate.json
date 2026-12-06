@@ -1,0 +1,36 @@
+{
+  "kind": "person",
+  "id": "pontius-pilate",
+  "name": "Pontius Pilate",
+  "aliases": ["Pilate", "Pontius Pilatus"],
+  "summary": "The Roman prefect of Judea who handed Jesus over to be crucified. A Roman historian, Josephus and a stone inscription found in 1961 all mention him.",
+  "claims": [
+    {
+      "text": "Pilate served as prefect of Judea from about AD 26 to 36.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-pontius-pilate"]
+    },
+    {
+      "text": "A fragmentary inscription found at Caesarea in 1961 names Pontius Pilate as prefect of Judea.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-pilate-stone", "wikipedia-pontius-pilate"]
+    },
+    {
+      "text": "Mark says Pilate questioned Jesus, released Barabbas, had Jesus flogged and handed him over to be crucified.",
+      "certainty": "scripture",
+      "refs": ["Mark 15:1-15"]
+    }
+  ],
+  "tags": {
+    "passages": ["Mark 15:1-15"],
+    "people": ["jesus"],
+    "time": {
+      "from": 26,
+      "to": 36,
+      "certainty": "consensus",
+      "sources": ["wikipedia-pontius-pilate"],
+      "note": "Years in office, approximate."
+    }
+  },
+  "status": "draft"
+}

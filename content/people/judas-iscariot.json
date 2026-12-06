@@ -1,0 +1,24 @@
+{
+  "kind": "person",
+  "id": "judas-iscariot",
+  "name": "Judas Iscariot",
+  "aliases": ["Judas"],
+  "summary": "One of the Twelve who agreed to hand Jesus over to the chief priests and identified him with a kiss in Gethsemane.",
+  "claims": [
+    {
+      "text": "Judas Iscariot, one of the Twelve, went to the chief priests to betray Jesus.",
+      "certainty": "scripture",
+      "refs": ["Mark 14:10-11"]
+    },
+    {
+      "text": "He led an armed crowd to Jesus and identified him with a kiss.",
+      "certainty": "scripture",
+      "refs": ["Mark 14:43-46"]
+    }
+  ],
+  "tags": {
+    "passages": ["Mark 14:10-11", "Mark 14:43-46"],
+    "people": ["jesus"]
+  },
+  "status": "draft"
+}

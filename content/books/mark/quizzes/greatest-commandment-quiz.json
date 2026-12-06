@@ -1,0 +1,56 @@
+{
+  "id": "greatest-commandment-quiz",
+  "idea": "greatest-commandment",
+  "book": "mark",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What does the scribe ask Jesus?",
+      "choices": [
+        "Which commandment is the most important of all",
+        "Whether to pay taxes to Caesar",
+        "Who will rise at the end of days"
+      ],
+      "answer": 0,
+      "explanation": "Mark 12:28 says he asked, “Which commandment is the most important of all?”",
+      "ref": "Mark 12:28"
+    },
+    {
+      "id": "q2",
+      "prompt": "What is the first commandment Jesus names?",
+      "choices": [
+        "Keep the Sabbath day.",
+        "Hear, O Israel: the Lord our God, the Lord is One, and love him with all your heart, soul, mind and strength.",
+        "Honor your father and mother."
+      ],
+      "answer": 1,
+      "explanation": "Mark 12:29-30 gives the Shema and the call to love the Lord with all your heart, soul, mind and strength.",
+      "ref": "Mark 12:29-30"
+    },
+    {
+      "id": "q3",
+      "prompt": "What is the second commandment?",
+      "choices": [
+        "Offer the required sacrifices.",
+        "Give a tenth of your income.",
+        "Love your neighbor as yourself."
+      ],
+      "answer": 2,
+      "explanation": "Mark 12:31 says, “The second is this: ‘Love your neighbor as yourself.’”",
+      "ref": "Mark 12:31"
+    },
+    {
+      "id": "q4",
+      "prompt": "What does Jesus tell the scribe who agrees with him?",
+      "choices": [
+        "“You are not far from the kingdom of God.”",
+        "“You must leave your work.”",
+        "“You are mistaken about the law.”"
+      ],
+      "answer": 0,
+      "explanation": "Mark 12:34 says that when Jesus saw the man answer wisely, he said, “You are not far from the kingdom of God.”",
+      "ref": "Mark 12:34"
+    }
+  ],
+  "status": "draft"
+}

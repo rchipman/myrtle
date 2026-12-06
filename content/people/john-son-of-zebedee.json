@@ -1,0 +1,23 @@
+{
+  "kind": "person",
+  "id": "john-son-of-zebedee",
+  "name": "John son of Zebedee",
+  "aliases": ["John"],
+  "summary": "A Galilean fisherman and brother of James. He is one of the three disciples closest to Jesus in Mark. This page is about the disciple in Mark's story.",
+  "claims": [
+    {
+      "text": "John and his brother James were called by Jesus beside the Sea of Galilee.",
+      "certainty": "scripture",
+      "refs": ["Mark 1:19-20"]
+    },
+    {
+      "text": "With Peter and James, John was present at the Transfiguration and in Gethsemane.",
+      "certainty": "scripture",
+      "refs": ["Mark 9:2", "Mark 14:33"]
+    }
+  ],
+  "tags": {
+    "people": ["james-son-of-zebedee", "peter"]
+  },
+  "status": "draft"
+}

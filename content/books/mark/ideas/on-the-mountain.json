@@ -1,0 +1,71 @@
+{
+  "id": "on-the-mountain",
+  "book": "mark",
+  "arc": "way-to-jerusalem",
+  "order": 3,
+  "title": "On the mountain",
+  "body": [
+    "Six days later Jesus takes three disciples, Peter, James and John, up a high mountain, away from the others. There he is transfigured before them: his clothes become dazzling white, brighter than anyone could make them.",
+    "Elijah and Moses appear and talk with him. Many readers take Moses to stand for the law and Elijah for the prophets, so that the whole Hebrew Bible seems to gather around Jesus. Peter, terrified, offers to put up three shelters.",
+    "A cloud covers them, and a voice says, “This is My beloved Son. Listen to Him!” It echoes the voice at the baptism, but this time it speaks to the disciples. When the cloud lifts they see only Jesus. He tells them to say nothing until the Son of Man has risen."
+  ],
+  "deeper": [
+    "Mark does not name the mountain. Early Christian tradition points to Mount Tabor in Lower Galilee, and some scholars suggest Mount Hermon, which is near Caesarea Philippi. The true site is unknown.",
+    "The cloud and the voice recall Mount Sinai, where God's glory covered the mountain in a cloud while Moses was there. Mark sets the scene six days after Jesus first spoke of his death, so many readers see it as a glimpse of glory for those who will soon watch him suffer."
+  ],
+  "quotes": [
+    {
+      "ref": "Mark 9:2-4",
+      "translation": "BSB",
+      "text": "After six days Jesus took with Him Peter, James, and John, and led them up a high mountain by themselves. There He was transfigured before them. His clothes became radiantly white, brighter than any launderer on earth could bleach them. And Elijah and Moses appeared before them, talking with Jesus."
+    },
+    {
+      "ref": "Mark 9:7",
+      "translation": "BSB",
+      "text": "Then a cloud appeared and enveloped them, and a voice came from the cloud: “This is My beloved Son. Listen to Him!”"
+    }
+  ],
+  "whereToRead": ["Mark 9:2-13", "Exod 24:15-18"],
+  "claims": [
+    {
+      "text": "Jesus took Peter, James and John up a high mountain, where Elijah and Moses appeared with him and a voice spoke from a cloud.",
+      "certainty": "scripture",
+      "refs": ["Mark 9:2-8"]
+    },
+    {
+      "text": "When Moses went up Mount Sinai, a cloud covered the mountain.",
+      "certainty": "scripture",
+      "refs": ["Exod 24:15-16"]
+    },
+    {
+      "text": "Which mountain Mark means is uncertain.",
+      "certainty": "debated",
+      "sources": ["wikipedia-mount-of-transfiguration"],
+      "positions": [
+        {
+          "label": "Mount Tabor",
+          "text": "A tradition going back to Origen in the 3rd century, and found in Cyril of Jerusalem and Jerome, names Mount Tabor.",
+          "sources": ["wikipedia-mount-of-transfiguration"]
+        },
+        {
+          "label": "Mount Hermon",
+          "text": "Some scholars propose Mount Hermon, the highest peak near Caesarea Philippi, where the previous scene is set.",
+          "sources": ["wikipedia-mount-of-transfiguration"]
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "passages": ["Mark 9:2-13"],
+    "people": [
+      "jesus",
+      "peter",
+      "james-son-of-zebedee",
+      "john-son-of-zebedee",
+      "moses",
+      "elijah"
+    ],
+    "themes": ["messiah"]
+  },
+  "status": "draft"
+}

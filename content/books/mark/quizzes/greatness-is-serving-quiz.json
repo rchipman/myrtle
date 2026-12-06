@@ -1,0 +1,52 @@
+{
+  "id": "greatness-is-serving-quiz",
+  "idea": "greatness-is-serving",
+  "book": "mark",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What do James and John ask Jesus for?",
+      "choices": [
+        "To sit at his right and left in his glory",
+        "To be sent back to Galilee",
+        "To heal their father"
+      ],
+      "answer": 0,
+      "explanation": "Mark 10:37 says they asked to sit at Jesus' right hand and left hand in his glory.",
+      "ref": "Mark 10:35-37"
+    },
+    {
+      "id": "q2",
+      "prompt": "How do the other ten disciples react?",
+      "choices": [
+        "They are glad.",
+        "They become indignant with James and John.",
+        "They ask for the same thing."
+      ],
+      "answer": 1,
+      "explanation": "Mark 10:41 says that when the ten heard, they became indignant with James and John.",
+      "ref": "Mark 10:41"
+    },
+    {
+      "id": "q3",
+      "prompt": "What does Jesus say a person must do to become great?",
+      "choices": ["Gain wealth", "Win the crowd's favor", "Be a servant"],
+      "answer": 2,
+      "explanation": "Mark 10:43-44 says whoever wants to be great must be your servant, and whoever wants to be first must be the slave of all.",
+      "ref": "Mark 10:43-44"
+    },
+    {
+      "id": "q4",
+      "prompt": "What does Jesus say he came to do?",
+      "choices": [
+        "To serve, and to give his life as a ransom for many",
+        "To rule from Jerusalem",
+        "To teach the law to the priests"
+      ],
+      "answer": 0,
+      "explanation": "Mark 10:45 says the Son of Man did not come to be served, but to serve, and to give his life as a ransom for many.",
+      "ref": "Mark 10:45"
+    }
+  ],
+  "status": "draft"
+}

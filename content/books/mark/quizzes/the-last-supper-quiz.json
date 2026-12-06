@@ -1,0 +1,52 @@
+{
+  "id": "the-last-supper-quiz",
+  "idea": "the-last-supper",
+  "book": "mark",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What meal do the disciples prepare in Mark 14?",
+      "choices": ["A wedding feast", "The Passover", "A harvest festival"],
+      "answer": 1,
+      "explanation": "Mark 14:12-16 says the disciples prepared the Passover.",
+      "ref": "Mark 14:12-16"
+    },
+    {
+      "id": "q2",
+      "prompt": "What does Jesus say about one of the Twelve at the table?",
+      "choices": [
+        "He will betray Jesus.",
+        "He will lead the others.",
+        "He will leave for Galilee."
+      ],
+      "answer": 0,
+      "explanation": "Mark 14:18 says, “one of you who is eating with Me will betray Me.”",
+      "ref": "Mark 14:18"
+    },
+    {
+      "id": "q3",
+      "prompt": "What does Jesus say as he gives the disciples the bread?",
+      "choices": [
+        "“Keep this for the poor.”",
+        "“Remember the manna.”",
+        "“Take it; this is My body.”"
+      ],
+      "answer": 2,
+      "explanation": "Mark 14:22 says he gave them the bread and said, “Take it; this is My body.”",
+      "ref": "Mark 14:22"
+    },
+    {
+      "id": "q4",
+      "prompt": "What does Jesus call the contents of the cup?",
+      "choices": [
+        "The blood of the covenant, poured out for many",
+        "A sign of the harvest",
+        "The wine of Galilee"
+      ],
+      "answer": 0,
+      "explanation": "Mark 14:24 says, “This is My blood of the covenant, which is poured out for many.”",
+      "ref": "Mark 14:24"
+    }
+  ],
+  "status": "draft"
+}

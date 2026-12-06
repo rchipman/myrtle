@@ -1,0 +1,28 @@
+{
+  "kind": "person",
+  "id": "james-son-of-zebedee",
+  "name": "James son of Zebedee",
+  "aliases": ["James"],
+  "summary": "A Galilean fisherman and brother of John. Called with Simon and Andrew, he belongs with them to the closest circle around Jesus in Mark.",
+  "claims": [
+    {
+      "text": "James and his brother John left their father Zebedee in the boat to follow Jesus.",
+      "certainty": "scripture",
+      "refs": ["Mark 1:19-20"]
+    },
+    {
+      "text": "Jesus named James and John Boanerges, meaning Sons of Thunder.",
+      "certainty": "scripture",
+      "refs": ["Mark 3:17"]
+    },
+    {
+      "text": "Jesus took only Peter, James and John with him at Jairus' house and on the mountain.",
+      "certainty": "scripture",
+      "refs": ["Mark 5:37", "Mark 9:2"]
+    }
+  ],
+  "tags": {
+    "people": ["john-son-of-zebedee", "peter"]
+  },
+  "status": "draft"
+}

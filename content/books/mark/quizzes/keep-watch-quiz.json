@@ -1,0 +1,52 @@
+{
+  "id": "keep-watch-quiz",
+  "idea": "keep-watch",
+  "book": "mark",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What does Jesus say about the temple buildings?",
+      "choices": [
+        "They will be rebuilt larger.",
+        "Not one stone will be left on another.",
+        "They will stand until the end of the age."
+      ],
+      "answer": 1,
+      "explanation": "Mark 13:2 says, “Not one stone here will be left on another; every one will be thrown down.”",
+      "ref": "Mark 13:1-2"
+    },
+    {
+      "id": "q2",
+      "prompt": "Which disciples ask him privately when these things will happen?",
+      "choices": [
+        "Peter, James, John and Andrew",
+        "Matthew, Thomas, Philip and Judas",
+        "All the women who followed him"
+      ],
+      "answer": 0,
+      "explanation": "Mark 13:3 names Peter, James, John and Andrew.",
+      "ref": "Mark 13:3-4"
+    },
+    {
+      "id": "q3",
+      "prompt": "According to Jesus, who knows the day or hour?",
+      "choices": ["The angels", "Only the Father", "The disciples"],
+      "answer": 1,
+      "explanation": "Mark 13:32 says no one knows, not even the angels or the Son, but only the Father.",
+      "ref": "Mark 13:32"
+    },
+    {
+      "id": "q4",
+      "prompt": "What does Jesus tell the disciples to do?",
+      "choices": [
+        "Work out the date from the signs.",
+        "Leave Galilee at once.",
+        "Be on guard and stay alert."
+      ],
+      "answer": 2,
+      "explanation": "Mark 13:33 says, “Be on your guard and stay alert! For you do not know when the appointed time will come.”",
+      "ref": "Mark 13:33"
+    }
+  ],
+  "status": "draft"
+}

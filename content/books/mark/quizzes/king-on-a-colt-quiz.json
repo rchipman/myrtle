@@ -1,0 +1,48 @@
+{
+  "id": "king-on-a-colt-quiz",
+  "idea": "king-on-a-colt",
+  "book": "mark",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What does Jesus ride into Jerusalem?",
+      "choices": ["A war horse", "A colt that no one had ridden", "A chariot"],
+      "answer": 1,
+      "explanation": "Mark 11:2-7 says the disciples brought a colt on which no one had sat, and Jesus sat on it.",
+      "ref": "Mark 11:2-7"
+    },
+    {
+      "id": "q2",
+      "prompt": "What does the crowd do along the road?",
+      "choices": [
+        "They spread cloaks and branches and shout Hosanna.",
+        "They stay silent and watch.",
+        "They block the road."
+      ],
+      "answer": 0,
+      "explanation": "Mark 11:8-9 says many spread their cloaks, others spread branches, and the crowd shouted “Hosanna!”",
+      "ref": "Mark 11:8-9"
+    },
+    {
+      "id": "q3",
+      "prompt": "Whose kingdom does the crowd say is coming?",
+      "choices": ["Caesar's", "Moses'", "Our father David's"],
+      "answer": 2,
+      "explanation": "Mark 11:10 says, “Blessed is the coming kingdom of our father David!”",
+      "ref": "Mark 11:10"
+    },
+    {
+      "id": "q4",
+      "prompt": "What does Jesus do after he enters the temple on this first day?",
+      "choices": [
+        "He looks around at everything and leaves for Bethany since it is late.",
+        "He overturns the money changers' tables at once.",
+        "He preaches to the crowd until night."
+      ],
+      "answer": 0,
+      "explanation": "Mark 11:11 says he looked around at everything and, since it was already late, went out to Bethany with the Twelve.",
+      "ref": "Mark 11:11"
+    }
+  ],
+  "status": "draft"
+}

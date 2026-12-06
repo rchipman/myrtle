@@ -1,0 +1,40 @@
+{
+  "kind": "theme",
+  "id": "kingdom-of-god",
+  "name": "Kingdom of God",
+  "aliases": [],
+  "summary": "God's rule, which Jesus announces as near in Mark 1:15. Christians understand it as present in Jesus, in the church, and still to come, in different proportions.",
+  "claims": [
+    {
+      "text": "Mark's Jesus proclaims that the time is fulfilled and the kingdom of God is near.",
+      "certainty": "scripture",
+      "refs": ["Mark 1:14-15"]
+    },
+    {
+      "text": "Christian traditions describe the kingdom's relation to the church and to the future in different ways.",
+      "certainty": "debated",
+      "sources": ["wikipedia-kingdom-of-god-christianity"],
+      "positions": [
+        {
+          "label": "Catholic",
+          "text": "The Vatican document Dominus Iesus says the kingdom cannot be separated from Christ or from the church.",
+          "sources": ["wikipedia-kingdom-of-god-christianity"]
+        },
+        {
+          "label": "Orthodox",
+          "text": "Orthodox Christians hold that the kingdom is present within the church and reaches believers through their life in it.",
+          "sources": ["wikipedia-kingdom-of-god-christianity"]
+        },
+        {
+          "label": "Protestant",
+          "text": "Protestant views vary, from equating the kingdom with the church to seeing it as a future event.",
+          "sources": ["wikipedia-kingdom-of-god-christianity"]
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "passages": ["Mark 1:14-15", "Mark 4:26-32"]
+  },
+  "status": "draft"
+}

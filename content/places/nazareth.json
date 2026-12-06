@@ -1,0 +1,24 @@
+{
+  "kind": "place",
+  "id": "nazareth",
+  "name": "Nazareth",
+  "aliases": ["Jesus of Nazareth's hometown"],
+  "summary": "A small Jewish village in Lower Galilee, where Jesus grew up. Archaeology shows only a modest settlement in his day.",
+  "claims": [
+    {
+      "text": "Mark calls Jesus 'of Nazareth in Galilee' at his baptism.",
+      "certainty": "scripture",
+      "refs": ["Mark 1:9"]
+    },
+    {
+      "text": "Excavations indicate a small Jewish village at Nazareth in the early Roman period.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-nazareth"]
+    }
+  ],
+  "tags": {
+    "people": ["jesus"],
+    "places": ["galilee"]
+  },
+  "status": "draft"
+}

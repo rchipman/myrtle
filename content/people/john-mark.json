@@ -1,0 +1,28 @@
+{
+  "kind": "person",
+  "id": "john-mark",
+  "name": "John Mark",
+  "aliases": ["Mark", "Mark the Evangelist"],
+  "summary": "Named by tradition as the author of the second Gospel and Peter's interpreter. Whether he is the John Mark of Acts is debated.",
+  "claims": [
+    {
+      "text": "Acts mentions a John, also called Mark, whose mother Mary had a house in Jerusalem where believers prayed.",
+      "certainty": "scripture",
+      "refs": ["Acts 12:12"]
+    },
+    {
+      "text": "First Peter sends greetings from 'my son Mark', in a letter said to be written from Babylon.",
+      "certainty": "scripture",
+      "refs": ["1Pet 5:13"]
+    },
+    {
+      "text": "Early Christian tradition names Mark, Peter's interpreter, as the author of the Gospel; many modern scholars regard the author's identity as uncertain.",
+      "certainty": "tradition",
+      "sources": ["eusebius-church-history-3", "wikipedia-mark-the-evangelist"]
+    }
+  ],
+  "tags": {
+    "people": ["peter"]
+  },
+  "status": "draft"
+}

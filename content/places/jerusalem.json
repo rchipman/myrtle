@@ -1,0 +1,23 @@
+{
+  "kind": "place",
+  "id": "jerusalem",
+  "name": "Jerusalem",
+  "aliases": ["Zion", "The Holy City"],
+  "summary": "The holy city of the Jewish people and the site of the temple. Mark's Gospel moves toward it from chapter 10, and Jesus is arrested, tried and crucified there.",
+  "claims": [
+    {
+      "text": "Jesus told the Twelve on the road that they were going up to Jerusalem, where the Son of Man would be handed over.",
+      "certainty": "scripture",
+      "refs": ["Mark 10:32-34"]
+    },
+    {
+      "text": "Mark sets the last week of Jesus' life in and around Jerusalem.",
+      "certainty": "scripture",
+      "refs": ["Mark 11:1-16:8"]
+    }
+  ],
+  "tags": {
+    "places": ["jerusalem-temple", "bethany", "gethsemane", "golgotha"]
+  },
+  "status": "draft"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "pilate-stone",
+  "title": "A stone in Caesarea names Pontius Pilate",
+  "claim": {
+    "text": "In 1961, diggers at Caesarea found a damaged stone block with writing on it. It names Pontius Pilate as the Roman prefect of Judea. The original is now in the Israel Museum in Jerusalem.",
+    "certainty": "consensus",
+    "sources": ["wikipedia-pilate-stone", "wikipedia-pontius-pilate"]
+  },
+  "tags": {
+    "passages": ["Mark 15:1-15"],
+    "people": ["pontius-pilate", "jesus"],
+    "time": {
+      "from": 26,
+      "to": 36,
+      "certainty": "consensus",
+      "sources": ["wikipedia-pontius-pilate"],
+      "note": "Pilate's years as prefect, approximate."
+    }
+  },
+  "status": "draft"
+}

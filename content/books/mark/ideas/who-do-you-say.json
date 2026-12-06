@@ -1,0 +1,87 @@
+{
+  "id": "who-do-you-say",
+  "book": "mark",
+  "arc": "way-to-jerusalem",
+  "order": 1,
+  "title": "“Who do you say I am?”",
+  "body": [
+    "About halfway through Mark, Jesus and his disciples are in the villages near Caesarea Philippi, a city in the far north. On the road he asks two questions. First: who do people say I am? Then: who do you say I am?",
+    "The crowds' answers are John the Baptist, Elijah, or one of the prophets. All treat Jesus as a great messenger from God. Peter answers, “You are the Christ.” Christ is the Greek word for Messiah, the anointed one, the long-awaited king from David's line.",
+    "Right after, Jesus warns them not to tell anyone about him. Silence is a pattern in Mark. People he heals, demons who name him, and now the disciples are told to keep quiet. Scholars call this the messianic secret and debate why it is there."
+  ],
+  "deeper": [
+    "The messianic secret was named by William Wrede in 1901. He argued that Mark invented it to explain why Jesus was not widely seen as Messiah in his lifetime. Others disagree. Some think the commands to be silent were real, to keep Jesus from being swamped by crowds. Others think Mark means that Jesus' identity could only be understood after the cross.",
+    "Peter's place in the Church is read differently by the traditions. In Matthew's version of this scene, Jesus adds words about building his church on “this rock” (Matthew 16:18). Mark does not. Catholics read Matthew as giving Peter a lasting leadership that passes to the bishops of Rome. Orthodox Christians honor Peter as first among the apostles, but not as ruling over other bishops. Many Protestants read the rock as Peter's confession, or as Christ."
+  ],
+  "quotes": [
+    {
+      "ref": "Mark 8:27-29",
+      "translation": "BSB",
+      "text": "Then Jesus and His disciples went on to the villages around Caesarea Philippi. On the way, He questioned His disciples: “Who do people say I am?” They replied, “Some say John the Baptist; others say Elijah; and still others, one of the prophets.” “But what about you?” Jesus asked. “Who do you say I am?” Peter answered, “You are the Christ.”"
+    }
+  ],
+  "whereToRead": ["Mark 8:27-33", "Mark 3:16", "Matt 16:13-20"],
+  "claims": [
+    {
+      "text": "Peter answered Jesus' question about who he was with the words 'You are the Christ', and Jesus then warned the disciples not to tell anyone about him.",
+      "certainty": "scripture",
+      "refs": ["Mark 8:29-30"]
+    },
+    {
+      "text": "'Christ' translates the Hebrew mashiach, 'anointed one'.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-messiah"]
+    },
+    {
+      "text": "Why Mark stresses secrecy about Jesus' identity is debated.",
+      "certainty": "debated",
+      "sources": ["wikipedia-messianic-secret"],
+      "positions": [
+        {
+          "label": "A literary device",
+          "text": "William Wrede (1901) argued that Mark created the secret to explain why Jesus was not recognized as Messiah during his life.",
+          "sources": ["wikipedia-messianic-secret"]
+        },
+        {
+          "label": "A historical memory",
+          "text": "Some scholars, such as W. R. Telford, take Mark as historical and think Jesus really gave these commands, for example to avoid becoming a celebrity.",
+          "sources": ["wikipedia-messianic-secret"]
+        },
+        {
+          "label": "A theological point",
+          "text": "Others hold that Jesus' mission could only be understood through the cross, so his identity had to wait.",
+          "sources": ["wikipedia-messianic-secret"]
+        }
+      ]
+    },
+    {
+      "text": "Christian traditions read Peter's role differently.",
+      "certainty": "debated",
+      "sources": ["wikipedia-primacy-of-peter"],
+      "positions": [
+        {
+          "label": "Catholic",
+          "text": "Peter's primacy among the Twelve is the basis for the primacy of the bishop of Rome, which Catholics hold Christ instituted in Peter.",
+          "sources": ["wikipedia-primacy-of-peter"]
+        },
+        {
+          "label": "Orthodox",
+          "text": "Peter is honored as a leading apostle, but his primacy is generally understood as one of honor, not of jurisdiction over other bishops.",
+          "sources": ["wikipedia-primacy-of-peter"]
+        },
+        {
+          "label": "Protestant",
+          "text": "Many Protestants read 'rock' as Peter's confession of faith or as Christ. Some accept that it means Peter, but deny any line of successors.",
+          "sources": ["wikipedia-primacy-of-peter"]
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "passages": ["Mark 8:27-33"],
+    "people": ["jesus", "peter", "john-the-baptist", "elijah"],
+    "places": ["caesarea-philippi"],
+    "themes": ["messiah"]
+  },
+  "status": "draft"
+}
