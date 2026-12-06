@@ -17,7 +17,8 @@
 - **Downloaded:** 2026-12-05
 - **SHA-256:** `be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d`
 - **License:** public domain, as `bsb.txt` above (same publisher, same dedication).
-- **Used for:** the words of Jesus only. Its `\wj … \wj*` markers become `wj` character ranges on the
+- **Used for:** the words of Jesus, and the BSB's section headings (`\s1`, and `\s2` where no `\s1` stands before the same verse) shown as eyebrows in the reader; the KJV view borrows them, since its verse numbers match.
+  For the words of Jesus, its `\wj … \wj*` markers become `wj` character ranges on the
   `data/bible/bsb/` verses; the printed text still comes from `bsb.txt`. The import rebuilds each verse's
   plain text from the USFM and takes ranges only where it equals the `bsb.txt` verse exactly. On this
   download 1,991 verses are marked and 56 are skipped because the two texts differ slightly (spacing round

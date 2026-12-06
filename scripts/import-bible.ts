@@ -218,6 +218,56 @@ export function addWordsOfJesus(
   return { withWj, mismatched };
 }
 
+// ---------- BSB section headings (USFM) ----------
+
+/**
+ * The BSB's own section headings (\s1, and the few \s2 under them), keyed by
+ * chapter, each placed before the verse that follows it. Where two stand
+ * before one verse, the first (the larger) is kept. Cross-reference lines
+ * (\r) and the Psalter's book divisions (\ms) are left out.
+ */
+export function parseBsbHeadings(
+  usfm: string,
+): Map<number, Array<{ before: number; text: string }>> {
+  const out = new Map<number, Array<{ before: number; text: string }>>();
+  let chapter = 0;
+  let pending: string | undefined;
+  for (const raw of usfm.split(/\r?\n/)) {
+    const line = raw.trim();
+    const c = line.match(/^\\c (\d+)/);
+    if (c) chapter = Number(c[1]);
+    const s = line.match(/^\\s[12] (.+)$/);
+    if (s) pending ??= tidy(stripUsfm(s[1]));
+    const v = line.match(/\\v (\d+)/);
+    if (v && pending) {
+      if (!out.has(chapter)) out.set(chapter, []);
+      out.get(chapter)!.push({ before: Number(v[1]), text: pending });
+      pending = undefined;
+    }
+  }
+  return out;
+}
+
+/**
+ * Gives each chapter the BSB's headings. KJV chapters borrow them too (the
+ * verse numbers match), unless the KJV has its own (Psalm 119's letters).
+ */
+export function addHeadings(
+  chapters: Chapter[],
+  headings: Map<string, Map<number, Array<{ before: number; text: string }>>>,
+): number {
+  let n = 0;
+  for (const ch of chapters) {
+    if (ch.headings) continue;
+    const own = headings.get(ch.book)?.get(ch.chapter);
+    if (!own?.length) continue;
+    const last = ch.verses.length;
+    ch.headings = own.filter((h) => h.before <= last);
+    n += ch.headings.length;
+  }
+  return n;
+}
+
 // ---------- KJV (USFM) ----------
 
 /** Unwraps USFM character markup, leaving the printed words. */
@@ -356,6 +406,13 @@ function main() {
       return [b.osis, parseBsbWj(unzipText(wjZip, name), b.osis)];
     }),
   );
+  const headingBooks = new Map(
+    BOOKS.map((b) => [
+      b.osis,
+      parseBsbHeadings(unzipText(wjZip, `${b.usfm}.usfm`)),
+    ]),
+  );
+  console.log(`bsb: ${addHeadings(bsb, headingBooks)} section headings`);
   const { withWj, mismatched } = addWordsOfJesus(bsb, wjBooks);
   console.log(
     `bsb: words of Jesus marked in ${withWj} verses; ${mismatched.length} skipped (USFM text differs from bsb.txt)${mismatched.length ? `: ${mismatched.join(", ")}` : ""}`,
@@ -382,6 +439,9 @@ function main() {
     if (!name) throw new Error(`KJV: no USFM file for ${b.usfm}`);
     return parseUsfmBook(unzipText(zip, name), b);
   });
+  console.log(
+    `kjv: ${addHeadings(kjv, headingBooks)} section headings borrowed from the BSB`,
+  );
   write("kjv", kjv, {
     source: "https://ebible.org/Scriptures/eng-kjv2006_usfm.zip",
     file: "data/third-party/kjv/eng-kjv2006_usfm.zip",

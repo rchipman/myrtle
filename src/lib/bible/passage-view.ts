@@ -48,7 +48,10 @@ export function buildPassageBlocks(
       prev.book === id.book &&
       ((prev.chapter === id.chapter && prev.verse + 1 === id.verse) ||
         (prev.chapter + 1 === id.chapter && id.verse === 1));
-    const heading = chapter.headings?.find((h) => h.before === id.verse);
+    // Only a heading inside a run: one on a range's first verse would repeat the passage's own title.
+    const heading = contiguous
+      ? chapter.headings?.find((h) => h.before === id.verse)
+      : undefined;
 
     // A gap or a section heading starts a new run of verses.
     if (!contiguous || heading) current = null;

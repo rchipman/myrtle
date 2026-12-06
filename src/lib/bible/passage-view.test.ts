@@ -28,7 +28,8 @@ describe("buildPassageBlocks", () => {
   it("skips verses omitted in a translation but keeps the run going", () => {
     const blocks = buildPassageBlocks("Matt 17:20-22", bsb);
     expect(versesOf(blocks).map((v) => v.verse)).toEqual([20, 22]);
-    expect(blocks).toHaveLength(1);
+    // 22 opens a new BSB section, so the run breaks there, not at the gap.
+    expect(blocks.map((b) => b.type)).toEqual(["verses", "heading", "verses"]);
   });
 
   it("starts a new block at a section heading", () => {
@@ -41,6 +42,15 @@ describe("buildPassageBlocks", () => {
     };
     const blocks = buildPassageBlocks("Ruth 1:1-2", () => chapter);
     expect(blocks.map((b) => b.type)).toEqual(["verses", "heading", "verses"]);
+  });
+
+  it("leaves out a heading on the passage's first verse", () => {
+    const chapter = {
+      headings: [{ before: 1, text: "A heading" }],
+      verses: [{ v: 1, text: "One." }],
+    };
+    const blocks = buildPassageBlocks("Ruth 1:1", () => chapter);
+    expect(blocks.map((b) => b.type)).toEqual(["verses"]);
   });
 
   it("rejects a reference that does not parse", () => {

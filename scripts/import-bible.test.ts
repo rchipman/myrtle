@@ -2,7 +2,9 @@ import { readdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import { describe, expect, it } from "vitest";
 import {
+  addHeadings,
   addWordsOfJesus,
+  parseBsbHeadings,
   parseBsbWj,
   type Chapter,
   type Verse,
@@ -98,5 +100,66 @@ describe("imported words of Jesus", () => {
       }
     }
     expect(n).toBe(index.wjVerses);
+  });
+});
+
+describe("BSB section headings", () => {
+  const usfm = String.raw`\c 1
+\s1 The Creation
+\r (\ref John 1:1–5|JHN 1:1-5\ref*)
+\p \v 1 In the beginning \v 2 Now the earth
+\s2 The First Day
+\p \v 3 And God said
+\c 2
+\ms BOOK I
+\s1 The Seventh Day
+\s2 Rest
+\p \v 1 Thus the heavens`;
+
+  it("places each heading before the verse that follows it", () => {
+    const h = parseBsbHeadings(usfm);
+    expect(h.get(1)).toEqual([
+      { before: 1, text: "The Creation" },
+      { before: 3, text: "The First Day" },
+    ]);
+    // Two before one verse: the larger is kept; book divisions are not headings.
+    expect(h.get(2)).toEqual([{ before: 1, text: "The Seventh Day" }]);
+  });
+
+  it("keeps a chapter's own headings", () => {
+    const own = { before: 1, text: "ALEPH" };
+    const chapters = [
+      {
+        translation: "KJV",
+        book: "Gen",
+        chapter: 1,
+        verses: [
+          { v: 1, text: "a" },
+          { v: 2, text: "b" },
+          { v: 3, text: "c" },
+        ],
+      },
+      {
+        translation: "KJV",
+        book: "Gen",
+        chapter: 2,
+        headings: [own],
+        verses: [{ v: 1, text: "a" }],
+      },
+    ] as Chapter[];
+    expect(
+      addHeadings(chapters, new Map([["Gen", parseBsbHeadings(usfm)]])),
+    ).toBe(2);
+    expect(chapters[1].headings).toEqual([own]);
+  });
+
+  it("gives the imported chapters the BSB's headings", () => {
+    const luke2 = JSON.parse(
+      readFileSync(join(process.cwd(), "data/bible/bsb/Luke/2.json"), "utf8"),
+    );
+    expect(luke2.headings[1]).toEqual({
+      before: 8,
+      text: "The Shepherds and the Angels",
+    });
   });
 });
