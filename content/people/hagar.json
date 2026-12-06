@@ -1,0 +1,29 @@
+{
+  "kind": "person",
+  "id": "hagar",
+  "name": "Hagar",
+  "summary": "Sarah's Egyptian servant, who bears Abraham's son Ishmael. In the wilderness she names God as the one who sees her.",
+  "claims": [
+    {
+      "text": "Hagar was Sarai's Egyptian maidservant and bore Abram a son, Ishmael.",
+      "certainty": "scripture",
+      "refs": ["Gen 16:1-4", "Gen 16:15"]
+    },
+    {
+      "text": "Hagar named the LORD 'the God who sees me'.",
+      "certainty": "scripture",
+      "refs": ["Gen 16:13"]
+    },
+    {
+      "text": "God heard the voice of Hagar's son in the wilderness and promised to make him a great nation.",
+      "certainty": "scripture",
+      "refs": ["Gen 21:14-21"]
+    }
+  ],
+  "tags": {
+    "passages": ["Gen 16:1-16", "Gen 21:8-21"],
+    "people": ["abraham", "sarah"],
+    "themes": ["promise"]
+  },
+  "status": "draft"
+}

@@ -1,0 +1,55 @@
+{
+  "id": "counted-as-righteous-quiz",
+  "idea": "counted-as-righteous",
+  "book": "genesis",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What does God tell Abram to do in Genesis 15:5?",
+      "choices": [
+        "Offer a lamb",
+        "Build a tower",
+        "Count the stars if he is able",
+        "Go back to Ur"
+      ],
+      "answer": 2,
+      "explanation": "Genesis 15:5 says God told Abram to look at the heavens and count the stars, and said that his offspring would be that many.",
+      "ref": "Gen 15:5"
+    },
+    {
+      "id": "q2",
+      "prompt": "What does Genesis 15:6 say about Abram's response?",
+      "choices": [
+        "He believed the LORD, and it was credited to him as righteousness",
+        "He demanded a sign",
+        "He refused to leave Canaan",
+        "He laughed"
+      ],
+      "answer": 0,
+      "explanation": "Genesis 15:6 says Abram believed the LORD, and it was credited to him as righteousness.",
+      "ref": "Gen 15:6"
+    },
+    {
+      "id": "q3",
+      "prompt": "What new name does Abram receive in Genesis 17?",
+      "choices": ["Israel", "Eliezer", "Isaac", "Abraham"],
+      "answer": 3,
+      "explanation": "Genesis 17:5 says his name will be Abraham, because God has made him a father of many nations.",
+      "ref": "Gen 17:5"
+    },
+    {
+      "id": "q4",
+      "prompt": "Which statement best fits how Paul and James use Abraham?",
+      "choices": [
+        "Neither mentions Abraham",
+        "Both use Abraham and Genesis 15:6 in their arguments",
+        "Only James mentions Genesis 15:6",
+        "Only Paul mentions Abraham"
+      ],
+      "answer": 1,
+      "explanation": "Romans 4:3 and James 2:23 both quote Genesis 15:6.",
+      "ref": "Jas 2:23"
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,30 @@
+{
+  "kind": "person",
+  "id": "isaac",
+  "name": "Isaac",
+  "summary": "Abraham and Sarah's promised son, tested on Moriah. He marries Rebekah and is the father of Esau and Jacob.",
+  "claims": [
+    {
+      "text": "Abraham named the son Sarah bore him Isaac.",
+      "certainty": "scripture",
+      "refs": ["Gen 21:1-3"]
+    },
+    {
+      "text": "Isaac was forty when he married Rebekah.",
+      "certainty": "scripture",
+      "refs": ["Gen 25:20"]
+    },
+    {
+      "text": "Isaac's sons were the twins Esau and Jacob.",
+      "certainty": "scripture",
+      "refs": ["Gen 25:21-26"]
+    }
+  ],
+  "tags": {
+    "passages": ["Gen 21:1-35:29"],
+    "people": ["abraham", "sarah", "rebekah", "jacob", "esau"],
+    "places": ["moriah"],
+    "themes": ["promise"]
+  },
+  "status": "draft"
+}

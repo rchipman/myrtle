@@ -1,0 +1,84 @@
+{
+  "id": "good-world",
+  "book": "genesis",
+  "arc": "beginnings",
+  "order": 1,
+  "title": "A good world, and people made in God's image",
+  "body": [
+    "Genesis opens with God speaking, and the world taking shape: light, sky, sea, land, plants and animals. Again and again the text says that God saw it was good. The account is arranged as six days of work, followed by a day of rest.",
+    "People come last. Humans are made in God's image, male and female together, and are given care of the earth. They are not servants of the gods or an afterthought. They are blessed and trusted with a task.",
+    "The chapter makes a few large claims. One God made everything. The world is not an accident or a battlefield. Every person carries real worth. It does not read like a science textbook, and readers have taken it in different ways."
+  ],
+  "deeper": [
+    "Readers take Genesis 1 in several ways. Some read the six days as ordinary days. Some read them as long ages. Others read the days as a literary frame that arranges creation by theme, not by clock. Many in each group share the belief that God is the maker. This page does not rank them.",
+    "Chapter 2 gives a second account, where God forms a man from the dust and plants a garden. Many readers see two angles on one story: the first looks at the whole cosmos, the second at people in a garden. Babylonian texts such as the Enuma Elish also begin with order coming out of chaos, but they speak of many gods. Genesis speaks of one."
+  ],
+  "quotes": [
+    {
+      "ref": "Gen 1:1-3",
+      "translation": "BSB",
+      "text": "In the beginning God created the heavens and the earth. Now the earth was formless and void, and darkness was over the surface of the deep. And the Spirit of God was hovering over the surface of the waters. And God said, “Let there be light,” and there was light."
+    },
+    {
+      "ref": "Gen 1:26-27",
+      "translation": "BSB",
+      "text": "Then God said, “Let Us make man in Our image, after Our likeness, to rule over the fish of the sea and the birds of the air, over the livestock, and over all the earth itself and every creature that crawls upon it.” So God created man in His own image; in the image of God He created him; male and female He created them."
+    },
+    {
+      "ref": "Gen 1:31",
+      "translation": "BSB",
+      "text": "And God looked upon all that He had made, and indeed, it was very good. And there was evening, and there was morning—the sixth day."
+    }
+  ],
+  "whereToRead": ["Gen 1:1-2:3", "Gen 2:4-25", "Ps 8"],
+  "claims": [
+    {
+      "text": "Genesis describes God creating in six days and resting on the seventh.",
+      "certainty": "scripture",
+      "refs": ["Gen 1:1-2:3"]
+    },
+    {
+      "text": "Genesis says people are made in God's image, male and female.",
+      "certainty": "scripture",
+      "refs": ["Gen 1:26-27"]
+    },
+    {
+      "text": "In Hebrew the book is called Bereshit, 'In the beginning', after its first word. The English name Genesis comes from a Greek word meaning 'origin'.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-book-of-genesis"]
+    },
+    {
+      "text": "How to read the six days of Genesis 1 is debated among readers who hold it as Scripture.",
+      "certainty": "debated",
+      "sources": ["gospel-coalition-genesis-1-2"],
+      "positions": [
+        {
+          "label": "Ordinary days",
+          "text": "The six days are normal days with no gaps between them. This is often called the young-earth view.",
+          "sources": ["gospel-coalition-genesis-1-2"]
+        },
+        {
+          "label": "Long periods",
+          "text": "The days are long ages, akin to geologic ages, so Genesis can sit alongside an old earth (the day-age view).",
+          "sources": ["gospel-coalition-genesis-1-2"]
+        },
+        {
+          "label": "Literary framework",
+          "text": "The structure of days is a literary framework and implies no particular chronology: days 1–3 form, days 4–6 fill.",
+          "sources": ["gospel-coalition-genesis-1-2"]
+        }
+      ]
+    },
+    {
+      "text": "Genesis 1 shares some features with Mesopotamian creation texts such as the Enuma Elish, including a beginning in watery chaos. It differs in telling of one God, without a battle between gods.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-genesis-creation-narrative"]
+    }
+  ],
+  "tags": {
+    "passages": ["Gen 1:1-2:3"],
+    "people": ["adam"],
+    "themes": ["creation", "image-of-god"]
+  },
+  "status": "draft"
+}

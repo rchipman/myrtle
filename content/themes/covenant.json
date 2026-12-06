@@ -3,14 +3,33 @@
   "id": "covenant",
   "name": "Covenant",
   "summary": "A binding agreement with promises and obligations. In the Bible, God makes covenants with Noah, Abraham, Israel at Sinai and David, and Jesus speaks of a new covenant.",
+  "claims": [
+    {
+      "text": "God made a covenant with Noah, his descendants and every living creature, with the rainbow as its sign.",
+      "certainty": "scripture",
+      "refs": ["Gen 9:8-17"]
+    },
+    {
+      "text": "God made a covenant with Abram, promising land to his descendants.",
+      "certainty": "scripture",
+      "refs": ["Gen 15:18"]
+    },
+    {
+      "text": "God established his covenant with Abraham and his descendants, with circumcision as its sign.",
+      "certainty": "scripture",
+      "refs": ["Gen 17:1-14"]
+    }
+  ],
   "tags": {
     "passages": [
       "Gen 9:8-17",
       "Gen 15:18",
+      "Gen 17:1-14",
       "Exod 24:7-8",
       "Jer 31:31-34",
       "Luke 22:20"
-    ]
+    ],
+    "people": ["noah", "abraham"]
   },
   "status": "draft"
 }

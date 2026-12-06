@@ -3,7 +3,7 @@
   "id": "abraham",
   "name": "Abraham",
   "aliases": ["Abram"],
-  "summary": "The patriarch called to leave his country for Canaan and promised many descendants. Jews, Christians and Muslims all honour him.",
+  "summary": "The patriarch called to leave his country for Canaan and promised many descendants. Jews, Christians and Muslims all honor him.",
   "claims": [
     {
       "text": "God told Abram to leave his country and his father's household for a land God would show him.",
@@ -14,7 +14,50 @@
       "text": "God changed his name from Abram to Abraham.",
       "certainty": "scripture",
       "refs": ["Gen 17:5"]
+    },
+    {
+      "text": "Abraham believed the LORD, and it was credited to him as righteousness.",
+      "certainty": "scripture",
+      "refs": ["Gen 15:6"]
+    },
+    {
+      "text": "Abraham lived 175 years, and his sons Isaac and Ishmael buried him in the cave of Machpelah.",
+      "certainty": "scripture",
+      "refs": ["Gen 25:7-10"]
+    },
+    {
+      "text": "Abraham is honored in Judaism, Christianity and Islam. Paul calls him the father of all who believe.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-abraham"]
+    },
+    {
+      "text": "The name Abraham is explained in Genesis 17 as 'father of many nations'. Some scholars think its original meaning was 'father is exalted'.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-abraham"]
+    },
+    {
+      "text": "Whether Abraham was a historical figure, and when he lived, is debated.",
+      "certainty": "debated",
+      "sources": ["wikipedia-abraham", "wikipedia-patriarchal-age"],
+      "positions": [
+        {
+          "label": "Second-millennium setting",
+          "text": "John Bright and Kenneth Kitchen defend a setting in the early second millennium BC for the patriarchs.",
+          "sources": ["wikipedia-patriarchal-age"]
+        },
+        {
+          "label": "Later literary construction",
+          "text": "Thomas Thompson and John Van Seters argued that the stories fit first-millennium conditions, and many archaeologists say no context can be recovered that would make the patriarchs datable.",
+          "sources": ["wikipedia-patriarchal-age", "wikipedia-abraham"]
+        }
+      ]
     }
   ],
+  "tags": {
+    "passages": ["Gen 11:27-25:18"],
+    "people": ["sarah", "isaac"],
+    "places": ["ur", "haran", "canaan", "moriah"],
+    "themes": ["covenant", "promise", "blessing", "faith"]
+  },
   "status": "draft"
 }

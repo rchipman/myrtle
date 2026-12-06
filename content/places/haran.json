@@ -1,0 +1,23 @@
+{
+  "kind": "place",
+  "id": "haran",
+  "name": "Haran",
+  "summary": "The city where Terah's family settled and where Abram received God's call. Jacob later flees there to his uncle Laban.",
+  "claims": [
+    {
+      "text": "Terah's family settled in Haran, and Terah died there.",
+      "certainty": "scripture",
+      "refs": ["Gen 11:31-32"]
+    },
+    {
+      "text": "Jacob set out for Haran and worked for his uncle Laban there.",
+      "certainty": "scripture",
+      "refs": ["Gen 28:10", "Gen 29:1-30"]
+    }
+  ],
+  "tags": {
+    "passages": ["Gen 11:31-12:5", "Gen 28:10-31:55"],
+    "people": ["abraham", "jacob", "laban"]
+  },
+  "status": "draft"
+}

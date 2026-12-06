@@ -1,0 +1,106 @@
+{
+  "id": "genesis-review",
+  "book": "genesis",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Which statement best sums up the picture of creation in Genesis 1?",
+      "choices": [
+        "God made a good world and made people in his own image",
+        "The world was made by many rival gods",
+        "The world was made by chance",
+        "People were made last and were not special"
+      ],
+      "answer": 0,
+      "explanation": "Genesis 1:27 and 1:31 say people are made in God's image and that all God made was very good.",
+      "ref": "Gen 1:31"
+    },
+    {
+      "id": "q2",
+      "prompt": "What is the one limit God sets for the man in the garden of Eden?",
+      "choices": [
+        "Do not leave the garden",
+        "Do not speak to the animals",
+        "Do not eat from the tree of the knowledge of good and evil",
+        "Do not work the ground"
+      ],
+      "answer": 2,
+      "explanation": "Genesis 2:16-17 allows every tree except the tree of the knowledge of good and evil.",
+      "ref": "Gen 2:16-17"
+    },
+    {
+      "id": "q3",
+      "prompt": "What sign does God give Noah of his covenant never to flood the earth again?",
+      "choices": ["A stone altar", "A star", "A tower", "A rainbow"],
+      "answer": 3,
+      "explanation": "Genesis 9:13 says God set his rainbow in the clouds as the sign of the covenant.",
+      "ref": "Gen 9:13"
+    },
+    {
+      "id": "q4",
+      "prompt": "What three things does God promise Abram in Genesis 12:2-3?",
+      "choices": [
+        "A palace, a crown and an army",
+        "A great nation, a great name and blessing",
+        "Rain, grain and sheep",
+        "Wisdom, wealth and long life"
+      ],
+      "answer": 1,
+      "explanation": "Genesis 12:2 promises a great nation, a great name and blessing.",
+      "ref": "Gen 12:2"
+    },
+    {
+      "id": "q5",
+      "prompt": "What does Genesis 15:6 say about Abram?",
+      "choices": [
+        "He refused the promise",
+        "He built an altar and left",
+        "He believed the LORD, and it was credited to him as righteousness",
+        "He asked for a sign and received none"
+      ],
+      "answer": 2,
+      "explanation": "Genesis 15:6 says Abram believed the LORD, and it was credited to him as righteousness.",
+      "ref": "Gen 15:6"
+    },
+    {
+      "id": "q6",
+      "prompt": "How does Jacob get his new name, Israel?",
+      "choices": [
+        "A man wrestles with him until daybreak and renames him",
+        "An angel visits him in a dream at Bethel",
+        "Isaac gives him the name when blessing him",
+        "Esau gives him the name at their meeting"
+      ],
+      "answer": 0,
+      "explanation": "Genesis 32:24-28 describes a man wrestling with Jacob and giving him the name Israel.",
+      "ref": "Gen 32:24-28"
+    },
+    {
+      "id": "q7",
+      "prompt": "What does Joseph say to his brothers about their act of selling him?",
+      "choices": [
+        "It was Pharaoh's fault",
+        "They must repay him",
+        "They had not really done it",
+        "God intended it for good, to keep many people alive"
+      ],
+      "answer": 3,
+      "explanation": "Genesis 50:20 says that what they intended for evil, God intended for good.",
+      "ref": "Gen 50:20"
+    },
+    {
+      "id": "q8",
+      "prompt": "Where does the book of Genesis end?",
+      "choices": [
+        "With the flood",
+        "With Joseph's death and the family in Egypt",
+        "With Abraham in Canaan",
+        "With the crossing of the Red Sea"
+      ],
+      "answer": 1,
+      "explanation": "Genesis 50:26 says Joseph died at 110 and was placed in a coffin in Egypt.",
+      "ref": "Gen 50:26"
+    }
+  ],
+  "status": "draft"
+}

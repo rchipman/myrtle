@@ -1,0 +1,24 @@
+{
+  "kind": "person",
+  "id": "laban",
+  "name": "Laban",
+  "summary": "Rebekah's brother and Jacob's uncle in Haran, father of Leah and Rachel. He tricks Jacob over his marriage.",
+  "claims": [
+    {
+      "text": "Laban gave Jacob Leah instead of Rachel and then gave him Rachel for seven more years of work.",
+      "certainty": "scripture",
+      "refs": ["Gen 29:18-30"]
+    },
+    {
+      "text": "Jacob served in Laban's household for twenty years.",
+      "certainty": "scripture",
+      "refs": ["Gen 31:41"]
+    }
+  ],
+  "tags": {
+    "passages": ["Gen 24:29-31:55"],
+    "people": ["jacob", "leah", "rachel", "rebekah"],
+    "places": ["haran"]
+  },
+  "status": "draft"
+}

@@ -2,13 +2,52 @@
   "kind": "person",
   "id": "adam",
   "name": "Adam",
+  "aliases": ["the man"],
   "summary": "The first man in Genesis, formed from the dust and placed in the garden of Eden. Paul sets him beside Christ in Romans 5.",
   "claims": [
     {
       "text": "God formed the man from the dust of the ground and placed him in the garden of Eden.",
       "certainty": "scripture",
       "refs": ["Gen 2:7-8"]
+    },
+    {
+      "text": "Adam lived 930 years, and then he died.",
+      "certainty": "scripture",
+      "refs": ["Gen 5:5"]
+    },
+    {
+      "text": "Paul compares Adam and Christ.",
+      "certainty": "scripture",
+      "refs": ["Rom 5:12-21"]
+    },
+    {
+      "text": "The Hebrew word adam means 'man' or 'humankind'. In Genesis 2 it is wordplay with adamah, 'ground', the soil from which the man is formed.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-adam-and-eve"]
+    },
+    {
+      "text": "How to read Adam is debated: as a single historical person, or in a more symbolic or representative way.",
+      "certainty": "debated",
+      "sources": ["vatican-catechism-fall", "wikipedia-adam-and-eve"],
+      "positions": [
+        {
+          "label": "Historical individual",
+          "text": "Catholic teaching holds that the first humans were real people, and the Catechism says Genesis 3 uses figurative language but affirms a real event at the start of human history.",
+          "sources": ["vatican-catechism-fall", "wikipedia-adam-and-eve"]
+        },
+        {
+          "label": "Symbolic or representative",
+          "text": "Some Christians, some Jewish readers and many scholars read Adam and Eve as symbolic of humanity, and some Eastern Orthodox thinkers read the fall as an atemporal event.",
+          "sources": ["wikipedia-adam-and-eve"]
+        }
+      ]
     }
   ],
+  "tags": {
+    "passages": ["Gen 1:26-27", "Gen 2:7-25", "Gen 3:1-24", "Gen 5:1-5"],
+    "people": ["eve"],
+    "places": ["eden"],
+    "themes": ["creation", "the-fall", "image-of-god"]
+  },
   "status": "draft"
 }

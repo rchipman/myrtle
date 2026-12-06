@@ -1,0 +1,83 @@
+{
+  "id": "flood-and-covenant",
+  "book": "genesis",
+  "arc": "beginnings",
+  "order": 3,
+  "title": "Noah, the flood and a promise to all creation",
+  "body": [
+    "After Eden the story shows harm spreading. The first brothers, Cain and Abel, end in murder. By Genesis 6 the text says the earth is full of violence, and God is grieved. Noah is the exception: he finds favor with God and walks with him.",
+    "Noah is told to build an ark. He, his family and pairs of animals ride out a flood. When the water goes down, he builds an altar and offers a sacrifice. God then promises never again to destroy all life with a flood.",
+    "God seals the promise with a covenant, a binding agreement with promises attached, and gives the rainbow as its sign. This covenant is made with Noah, his descendants and every living creature, not just one people."
+  ],
+  "deeper": [
+    "Readers take the flood in different ways. Some read it as a flood over the whole earth. Some read it as a flood over a large region, seen from the point of view of the people living in it. Others read it as a carefully told story whose main purpose is to teach about God, justice and mercy. This page does not rank them.",
+    "Older flood stories survive from Mesopotamia, including one in the Epic of Gilgamesh, and scholars discuss how they relate to Genesis. The Noah covenant is the first in a series: the Bible later tells of covenants with Abraham, with Israel at Sinai, and with David. Christians read 1 Peter 3:20-21 as linking the ark to baptism."
+  ],
+  "quotes": [
+    {
+      "ref": "Gen 6:5-6",
+      "translation": "BSB",
+      "text": "Then the LORD saw that the wickedness of man was great upon the earth, and that every inclination of the thoughts of his heart was altogether evil all the time. And the LORD regretted that He had made man on the earth, and He was grieved in His heart."
+    },
+    {
+      "ref": "Gen 9:13-15",
+      "translation": "BSB",
+      "text": "I have set My rainbow in the clouds, and it will be a sign of the covenant between Me and the earth. Whenever I form clouds over the earth and the rainbow appears in the clouds, I will remember My covenant between Me and you and every living creature of every kind. Never again will the waters become a flood to destroy all life."
+    }
+  ],
+  "whereToRead": ["Gen 6:9-9:17", "1Pet 3:20-21"],
+  "claims": [
+    {
+      "text": "Noah found favor with the LORD and was told to build an ark.",
+      "certainty": "scripture",
+      "refs": ["Gen 6:8", "Gen 6:13-14"]
+    },
+    {
+      "text": "God made a covenant with Noah, his descendants and every living creature, with the rainbow as its sign.",
+      "certainty": "scripture",
+      "refs": ["Gen 9:8-17"]
+    },
+    {
+      "text": "How to read the flood narrative is debated.",
+      "certainty": "debated",
+      "sources": ["wikipedia-genesis-flood-narrative", "wikipedia-noahs-ark"],
+      "positions": [
+        {
+          "label": "Worldwide flood",
+          "text": "Biblical literalists hold that the flood and the ark were historical, and early Jewish and Christian writers such as Josephus took the story that way.",
+          "sources": [
+            "wikipedia-noahs-ark",
+            "wikipedia-genesis-flood-narrative"
+          ]
+        },
+        {
+          "label": "Regional flood",
+          "text": "Some readers propose a real but local flood, such as one in the Black Sea or Persian Gulf region, behind the account.",
+          "sources": [
+            "wikipedia-genesis-flood-narrative",
+            "wikipedia-noahs-ark"
+          ]
+        },
+        {
+          "label": "Literary or symbolic",
+          "text": "Others read the account as allegory or as a literary composition with a theological purpose. Christian writers from early on gave the ark symbolic meaning, as 1 Peter does with baptism.",
+          "sources": [
+            "wikipedia-genesis-flood-narrative",
+            "wikipedia-noahs-ark"
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Flood stories from ancient Mesopotamia survive in the Sumerian Ziusudra epic and in the Akkadian Atrahasis and Gilgamesh epics. Scholars study the similarities to Genesis.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-genesis-flood-narrative"]
+    }
+  ],
+  "tags": {
+    "passages": ["Gen 6:9-9:17"],
+    "people": ["noah"],
+    "themes": ["covenant", "promise"]
+  },
+  "status": "draft"
+}

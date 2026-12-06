@@ -1,0 +1,25 @@
+{
+  "kind": "person",
+  "id": "eve",
+  "name": "Eve",
+  "summary": "The first woman in Genesis, whom Adam names Eve because she would be the mother of all the living.",
+  "claims": [
+    {
+      "text": "Adam named his wife Eve, because she would be the mother of all the living.",
+      "certainty": "scripture",
+      "refs": ["Gen 3:20"]
+    },
+    {
+      "text": "Eve gave birth to Cain and later to Abel.",
+      "certainty": "scripture",
+      "refs": ["Gen 4:1-2"]
+    }
+  ],
+  "tags": {
+    "passages": ["Gen 2:18-3:24"],
+    "people": ["adam"],
+    "places": ["eden"],
+    "themes": ["the-fall"]
+  },
+  "status": "draft"
+}

@@ -1,0 +1,24 @@
+{
+  "kind": "theme",
+  "id": "nations",
+  "name": "Nations",
+  "summary": "The peoples of the earth, listed in Genesis 10 and scattered at Babel, for whom Abraham's family is to be a blessing.",
+  "claims": [
+    {
+      "text": "Genesis 10 lists the nations descended from Noah's sons.",
+      "certainty": "scripture",
+      "refs": ["Gen 10:1-32"]
+    },
+    {
+      "text": "All the families of the earth are to be blessed through Abram.",
+      "certainty": "scripture",
+      "refs": ["Gen 12:3"]
+    }
+  ],
+  "tags": {
+    "passages": ["Gen 10:1-32", "Gen 11:1-9", "Gen 12:3"],
+    "people": ["noah"],
+    "places": ["babel"]
+  },
+  "status": "draft"
+}

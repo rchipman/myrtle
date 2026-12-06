@@ -1,0 +1,42 @@
+{
+  "id": "wrestling-at-the-jabbok-quiz",
+  "idea": "wrestling-at-the-jabbok",
+  "book": "genesis",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What does Jacob say to the man in Genesis 32:26?",
+      "choices": [
+        "Let me go",
+        "Who are you?",
+        "I will not let you go unless you bless me",
+        "Take my gifts"
+      ],
+      "answer": 2,
+      "explanation": "Genesis 32:26 says Jacob refused to let go unless he was blessed.",
+      "ref": "Gen 32:26"
+    },
+    {
+      "id": "q2",
+      "prompt": "What new name is Jacob given in Genesis 32:28?",
+      "choices": ["Israel", "Edom", "Peniel", "Isaac"],
+      "answer": 0,
+      "explanation": "Genesis 32:28 says his name will be Israel, because he has struggled with God and with men and prevailed.",
+      "ref": "Gen 32:28"
+    },
+    {
+      "id": "q3",
+      "prompt": "How does Esau greet Jacob in Genesis 33:4?",
+      "choices": [
+        "He attacks him",
+        "He demands the birthright",
+        "He turns away",
+        "He runs to him, embraces and kisses him, and they both weep"
+      ],
+      "answer": 3,
+      "explanation": "Genesis 33:4 says Esau ran to meet Jacob and embraced him, and they both wept.",
+      "ref": "Gen 33:4"
+    }
+  ],
+  "status": "draft"
+}

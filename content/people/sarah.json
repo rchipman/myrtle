@@ -1,0 +1,30 @@
+{
+  "kind": "person",
+  "id": "sarah",
+  "name": "Sarah",
+  "aliases": ["Sarai"],
+  "summary": "Abraham's wife, first called Sarai. Long childless, she bears Isaac in old age, and God says she will be the mother of nations.",
+  "claims": [
+    {
+      "text": "Sarai's name was changed to Sarah, and God said she would be the mother of nations.",
+      "certainty": "scripture",
+      "refs": ["Gen 17:15-16"]
+    },
+    {
+      "text": "Sarah bore Isaac at the time God had promised.",
+      "certainty": "scripture",
+      "refs": ["Gen 21:1-3"]
+    },
+    {
+      "text": "Sarah lived to be 127 years old.",
+      "certainty": "scripture",
+      "refs": ["Gen 23:1"]
+    }
+  ],
+  "tags": {
+    "passages": ["Gen 11:27-23:20"],
+    "people": ["abraham", "isaac", "hagar"],
+    "themes": ["promise"]
+  },
+  "status": "draft"
+}

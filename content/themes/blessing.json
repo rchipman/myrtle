@@ -1,0 +1,23 @@
+{
+  "kind": "theme",
+  "id": "blessing",
+  "name": "Blessing",
+  "summary": "In Genesis, the gift of God's favor, passed from God to people and from parent to child. Abraham is to be a blessing to all families of the earth.",
+  "claims": [
+    {
+      "text": "God said that all the families of the earth would be blessed through Abram.",
+      "certainty": "scripture",
+      "refs": ["Gen 12:3"]
+    },
+    {
+      "text": "Jacob received his father's blessing by deceit.",
+      "certainty": "scripture",
+      "refs": ["Gen 27:35-36"]
+    }
+  ],
+  "tags": {
+    "passages": ["Gen 1:28", "Gen 12:1-3", "Gen 27:1-45", "Gen 48:14-19"],
+    "people": ["abraham", "jacob", "esau"]
+  },
+  "status": "draft"
+}

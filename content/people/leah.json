@@ -1,0 +1,23 @@
+{
+  "kind": "person",
+  "id": "leah",
+  "name": "Leah",
+  "summary": "Jacob's first wife and Laban's older daughter. Genesis says God saw she was unloved. She is the mother of Judah.",
+  "claims": [
+    {
+      "text": "The LORD saw that Leah was unloved and opened her womb.",
+      "certainty": "scripture",
+      "refs": ["Gen 29:31"]
+    },
+    {
+      "text": "Leah's sons were Reuben, Simeon, Levi, Judah, Issachar and Zebulun.",
+      "certainty": "scripture",
+      "refs": ["Gen 35:23"]
+    }
+  ],
+  "tags": {
+    "passages": ["Gen 29:16-35:26"],
+    "people": ["jacob", "rachel", "laban", "judah"]
+  },
+  "status": "draft"
+}

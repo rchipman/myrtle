@@ -1,0 +1,17 @@
+{
+  "kind": "theme",
+  "id": "creation",
+  "name": "Creation",
+  "summary": "The Bible's opening claim that God made the heavens and the earth, and that the world he made is good.",
+  "claims": [
+    {
+      "text": "God created the heavens and the earth, and looked at all he had made and saw that it was very good.",
+      "certainty": "scripture",
+      "refs": ["Gen 1:1", "Gen 1:31"]
+    }
+  ],
+  "tags": {
+    "passages": ["Gen 1:1-2:3", "Ps 8:3-8", "Ps 104"]
+  },
+  "status": "draft"
+}

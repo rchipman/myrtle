@@ -1,0 +1,104 @@
+{
+  "id": "genesis",
+  "osis": "Gen",
+  "title": "Genesis",
+  "bigIdea": "Genesis tells how God makes a good world, how people break it, and how one chosen family is called to bring blessing to every nation.",
+  "genre": "law",
+  "context": {
+    "author": {
+      "text": "The book does not name its author. Jewish and Christian tradition credit Moses, while many modern scholars see several authors and editors at work over a long time.",
+      "certainty": "debated",
+      "sources": [
+        "talmud-bava-batra-14b",
+        "wikipedia-documentary-hypothesis",
+        "wikipedia-book-of-genesis"
+      ],
+      "positions": [
+        {
+          "label": "Traditional (Moses)",
+          "text": "Moses wrote Genesis as the first book of the Torah. The Talmud says that Moses wrote his own book, meaning the Torah, and Jewish and Christian tradition have long held this view.",
+          "sources": ["talmud-bava-batra-14b", "wikipedia-book-of-genesis"]
+        },
+        {
+          "label": "Documentary hypothesis",
+          "text": "The Torah combines several older sources, traditionally labeled J, E, D and P, joined by later editors. This model dominated scholarship from the late 19th century.",
+          "sources": ["wikipedia-documentary-hypothesis"]
+        },
+        {
+          "label": "Supplementary and fragmentary models",
+          "text": "Other scholars say the Torah grew by additions to an early core, or from short independent stories gathered over time. Many scholars now mix these models with some documentary ideas.",
+          "sources": ["wikipedia-documentary-hypothesis"]
+        }
+      ]
+    },
+    "setting": {
+      "text": "The book begins with creation and ends with Joseph's death in Egypt. Its first eleven chapters tell of the world's beginnings, and chapters 12 to 50 follow one family through Canaan, Haran and Egypt.",
+      "certainty": "scripture",
+      "refs": ["Gen 1:1", "Gen 12:1-3", "Gen 50:26"]
+    },
+    "date": {
+      "text": "When Genesis was written is debated.",
+      "certainty": "debated",
+      "sources": [
+        "wikipedia-book-of-genesis",
+        "wikipedia-documentary-hypothesis",
+        "talmud-bava-batra-14b"
+      ],
+      "positions": [
+        {
+          "label": "Traditional",
+          "text": "If Moses wrote Genesis, it dates to about the 13th century BC, long after the events of the patriarchs' stories and before Israel's kings.",
+          "sources": ["wikipedia-book-of-genesis", "talmud-bava-batra-14b"]
+        },
+        {
+          "label": "Persian period",
+          "text": "Most scholars in the 21st century hold that Genesis reached its final form after the Babylonian exile, possibly in the fifth century BC, from older sources that may reach back to the time of the kings.",
+          "sources": [
+            "wikipedia-book-of-genesis",
+            "wikipedia-documentary-hypothesis"
+          ]
+        },
+        {
+          "label": "Earlier final form",
+          "text": "Some scholars, including Ronald Hendel and Aaron Hornkohl, argue for a form of the text before 550 BC.",
+          "sources": ["wikipedia-book-of-genesis"]
+        }
+      ]
+    }
+  },
+  "storyPlace": "creation",
+  "readingMinutes": 150,
+  "arcs": [
+    {
+      "id": "beginnings",
+      "title": "Primeval history",
+      "range": "Gen 1-11",
+      "summary": "Creation, the garden, the flood and Babel. This part sits at the start of the whole story, in the era of creation. It does not give dates, and readers take these chapters in different ways."
+    },
+    {
+      "id": "abraham",
+      "title": "Abraham",
+      "range": "Gen 12:1-25:18",
+      "summary": "God calls Abram and promises him land, descendants and blessing for all nations. With this arc the book moves from creation to the era of the patriarchs, the first families of Israel."
+    },
+    {
+      "id": "isaac-and-jacob",
+      "title": "Isaac and Jacob",
+      "range": "Gen 25:19-36:43",
+      "summary": "Twin sons, a stolen blessing, a dream at Bethel and a new name. The promise passes to Jacob, who is renamed Israel."
+    },
+    {
+      "id": "joseph",
+      "title": "Joseph",
+      "range": "Gen 37-50",
+      "summary": "Jacob's favorite son is sold into Egypt and later saves his family from famine. The book ends with Israel in Egypt."
+    }
+  ],
+  "tags": {
+    "passages": ["Gen 1-50"],
+    "people": ["adam", "noah", "abraham", "isaac", "jacob", "joseph"],
+    "places": ["eden", "canaan", "egypt"],
+    "themes": ["creation", "covenant", "promise"]
+  },
+  "status": "draft"
+}

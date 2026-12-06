@@ -1,0 +1,60 @@
+{
+  "id": "prison-to-palace-quiz",
+  "idea": "prison-to-palace",
+  "book": "genesis",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What does Genesis 39:2 say about Joseph in Potiphar's house?",
+      "choices": [
+        "He was angry with God",
+        "The LORD was with Joseph, and he became a successful man",
+        "He stole from Potiphar",
+        "He was freed at once"
+      ],
+      "answer": 1,
+      "explanation": "Genesis 39:2 says the LORD was with Joseph and he became successful.",
+      "ref": "Gen 39:2"
+    },
+    {
+      "id": "q2",
+      "prompt": "What happens to Joseph in Genesis 39:20?",
+      "choices": [
+        "He is sent home",
+        "He is made vizier",
+        "He is thrown into prison",
+        "He flees Egypt"
+      ],
+      "answer": 2,
+      "explanation": "Genesis 39:20 says Potiphar took him and had him thrown into the prison.",
+      "ref": "Gen 39:20"
+    },
+    {
+      "id": "q3",
+      "prompt": "What does Pharaoh say to Joseph in Genesis 41:39-41?",
+      "choices": [
+        "That Joseph is in charge of his house and over all Egypt",
+        "That he must stay in prison",
+        "That Joseph should return to Canaan",
+        "That Joseph is his enemy"
+      ],
+      "answer": 0,
+      "explanation": "Genesis 41:41 says Pharaoh placed Joseph over all the land of Egypt.",
+      "ref": "Gen 41:41"
+    },
+    {
+      "id": "q4",
+      "prompt": "Why does Pharaoh say Joseph is wise in Genesis 41:39?",
+      "choices": [
+        "Because he studied in Egypt",
+        "Because he is Pharaoh's cousin",
+        "Because of his noble birth",
+        "Because God has made all this known to him"
+      ],
+      "answer": 3,
+      "explanation": "Genesis 41:39 says Pharaoh reasoned that God had made all this known to Joseph.",
+      "ref": "Gen 41:39"
+    }
+  ],
+  "status": "draft"
+}

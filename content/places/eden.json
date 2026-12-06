@@ -1,0 +1,19 @@
+{
+  "kind": "place",
+  "id": "eden",
+  "name": "Eden",
+  "summary": "The garden in Genesis 2–3 where God places the first man and woman. The text describes four rivers but gives no clear modern location.",
+  "claims": [
+    {
+      "text": "God planted a garden in Eden and placed the man there.",
+      "certainty": "scripture",
+      "refs": ["Gen 2:8-15"]
+    }
+  ],
+  "tags": {
+    "passages": ["Gen 2:8-3:24"],
+    "people": ["adam", "eve"],
+    "themes": ["the-fall", "creation"]
+  },
+  "status": "draft"
+}

@@ -1,0 +1,19 @@
+{
+  "kind": "theme",
+  "id": "providence",
+  "name": "Providence",
+  "summary": "The belief that God works through human choices, even harmful ones, to carry out his purposes. Joseph states it in Genesis 50:20.",
+  "claims": [
+    {
+      "text": "Joseph said that what his brothers intended for evil, God intended for good.",
+      "certainty": "scripture",
+      "refs": ["Gen 50:20"]
+    }
+  ],
+  "tags": {
+    "passages": ["Gen 39:2-4", "Gen 45:4-8", "Gen 50:19-20"],
+    "people": ["joseph"],
+    "places": ["egypt"]
+  },
+  "status": "draft"
+}

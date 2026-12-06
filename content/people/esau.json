@@ -1,0 +1,30 @@
+{
+  "kind": "person",
+  "id": "esau",
+  "name": "Esau",
+  "aliases": ["Edom"],
+  "summary": "Jacob's twin brother, a hunter who sells his birthright for stew. Genesis names him Edom and treats him as the ancestor of the Edomites.",
+  "claims": [
+    {
+      "text": "Esau sold his birthright to Jacob for bread and lentil stew.",
+      "certainty": "scripture",
+      "refs": ["Gen 25:29-34"]
+    },
+    {
+      "text": "Esau is also called Edom, the ancestor of the Edomites.",
+      "certainty": "scripture",
+      "refs": ["Gen 36:1"]
+    },
+    {
+      "text": "Esau ran to meet Jacob, embraced him and wept.",
+      "certainty": "scripture",
+      "refs": ["Gen 33:4"]
+    }
+  ],
+  "tags": {
+    "passages": ["Gen 25:19-36:43"],
+    "people": ["jacob", "isaac", "rebekah"],
+    "themes": ["blessing"]
+  },
+  "status": "draft"
+}

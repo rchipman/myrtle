@@ -1,0 +1,23 @@
+{
+  "kind": "theme",
+  "id": "forgiveness",
+  "name": "Forgiveness",
+  "summary": "In Genesis, the reconciliation of Jacob and Esau and of Joseph and his brothers, after real wrongs and changed hearts.",
+  "claims": [
+    {
+      "text": "Esau embraced Jacob and they wept.",
+      "certainty": "scripture",
+      "refs": ["Gen 33:4"]
+    },
+    {
+      "text": "Joseph reassured his brothers and spoke kindly to them.",
+      "certainty": "scripture",
+      "refs": ["Gen 50:19-21"]
+    }
+  ],
+  "tags": {
+    "passages": ["Gen 33:1-17", "Gen 45:1-15", "Gen 50:15-21"],
+    "people": ["jacob", "esau", "joseph", "judah"]
+  },
+  "status": "draft"
+}

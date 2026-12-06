@@ -1,0 +1,23 @@
+{
+  "kind": "theme",
+  "id": "promise",
+  "name": "Promise",
+  "summary": "God's pledge to Abraham and his family of land, descendants and blessing, repeated to Isaac, Jacob and Joseph.",
+  "claims": [
+    {
+      "text": "God promised Abram a great nation, blessing and a land.",
+      "certainty": "scripture",
+      "refs": ["Gen 12:1-3", "Gen 12:7"]
+    },
+    {
+      "text": "God renewed the promise to Jacob at Bethel.",
+      "certainty": "scripture",
+      "refs": ["Gen 28:13-15"]
+    }
+  ],
+  "tags": {
+    "passages": ["Gen 12:1-3", "Gen 15:1-21", "Gen 22:15-18", "Gen 28:13-15"],
+    "people": ["abraham", "isaac", "jacob"]
+  },
+  "status": "draft"
+}

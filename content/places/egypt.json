@@ -1,0 +1,24 @@
+{
+  "kind": "place",
+  "id": "egypt",
+  "name": "Egypt",
+  "summary": "The land along the Nile where Joseph rises to power. Genesis ends with Jacob's family settled there, in Goshen.",
+  "claims": [
+    {
+      "text": "Pharaoh placed Joseph over all the land of Egypt.",
+      "certainty": "scripture",
+      "refs": ["Gen 41:41"]
+    },
+    {
+      "text": "Pharaoh let Jacob's family live in the land of Goshen.",
+      "certainty": "scripture",
+      "refs": ["Gen 47:5-6"]
+    }
+  ],
+  "tags": {
+    "passages": ["Gen 37:36-50:26"],
+    "people": ["joseph", "jacob"],
+    "themes": ["providence"]
+  },
+  "status": "draft"
+}

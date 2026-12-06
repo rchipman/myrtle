@@ -1,0 +1,19 @@
+{
+  "kind": "theme",
+  "id": "the-fall",
+  "name": "The Fall",
+  "summary": "The term many Christians use for Adam and Eve's disobedience in Genesis 3. Jewish and Christian traditions read its effects differently.",
+  "claims": [
+    {
+      "text": "The man and woman ate from the tree and were sent out of the garden.",
+      "certainty": "scripture",
+      "refs": ["Gen 3:1-24"]
+    }
+  ],
+  "tags": {
+    "passages": ["Gen 3:1-24", "Rom 5:12-21"],
+    "people": ["adam", "eve"],
+    "places": ["eden"]
+  },
+  "status": "draft"
+}

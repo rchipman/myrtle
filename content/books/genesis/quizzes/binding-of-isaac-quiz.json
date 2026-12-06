@@ -1,0 +1,55 @@
+{
+  "id": "binding-of-isaac-quiz",
+  "idea": "binding-of-isaac",
+  "book": "genesis",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What does the text say God was doing in Genesis 22:1?",
+      "choices": [
+        "Punishing Abraham",
+        "Teaching Isaac",
+        "Testing Abraham",
+        "Judging Sarah"
+      ],
+      "answer": 2,
+      "explanation": "Genesis 22:1 says God tested Abraham.",
+      "ref": "Gen 22:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "What stops Abraham from harming Isaac in Genesis 22:11-12?",
+      "choices": [
+        "The angel of the LORD calls to him from heaven",
+        "Isaac runs away",
+        "Sarah arrives",
+        "A storm breaks out"
+      ],
+      "answer": 0,
+      "explanation": "Genesis 22:11-12 says the angel of the LORD called to Abraham and told him not to lay a hand on the boy.",
+      "ref": "Gen 22:11-12"
+    },
+    {
+      "id": "q3",
+      "prompt": "What does Abraham offer in Isaac's place?",
+      "choices": [
+        "A lamb from his flock",
+        "Grain",
+        "A dove",
+        "A ram caught in a thicket"
+      ],
+      "answer": 3,
+      "explanation": "Genesis 22:13 says Abraham saw a ram caught by its horns in a thicket and offered it as a burnt offering.",
+      "ref": "Gen 22:13"
+    },
+    {
+      "id": "q4",
+      "prompt": "What name does Abraham give the place in Genesis 22:14?",
+      "choices": ["Bethel", "The LORD Will Provide", "Babel", "Peniel"],
+      "answer": 1,
+      "explanation": "Genesis 22:14 says Abraham called that place The LORD Will Provide.",
+      "ref": "Gen 22:14"
+    }
+  ],
+  "status": "draft"
+}

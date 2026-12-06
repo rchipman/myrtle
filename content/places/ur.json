@@ -1,0 +1,19 @@
+{
+  "kind": "place",
+  "id": "ur",
+  "name": "Ur",
+  "summary": "Ur of the Chaldeans, the city from which Genesis says Terah's family set out for Canaan. The text gives no further details about it.",
+  "claims": [
+    {
+      "text": "Terah took Abram, Sarai and Lot from Ur of the Chaldeans toward Canaan.",
+      "certainty": "scripture",
+      "refs": ["Gen 11:31"]
+    }
+  ],
+  "tags": {
+    "passages": ["Gen 11:27-32"],
+    "people": ["abraham"],
+    "places": ["haran", "canaan"]
+  },
+  "status": "draft"
+}

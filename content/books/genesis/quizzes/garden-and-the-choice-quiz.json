@@ -1,0 +1,60 @@
+{
+  "id": "garden-and-the-choice-quiz",
+  "idea": "garden-and-the-choice",
+  "book": "genesis",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What single limit did God set for the man in the garden?",
+      "choices": [
+        "He must not leave the garden",
+        "He must not name the animals",
+        "He must not eat from the tree of the knowledge of good and evil",
+        "He must not speak to the woman"
+      ],
+      "answer": 2,
+      "explanation": "Genesis 2:16-17 says the man could eat freely from every tree except the tree of the knowledge of good and evil.",
+      "ref": "Gen 2:16-17"
+    },
+    {
+      "id": "q2",
+      "prompt": "What happens when God calls out, 'Where are you?' in the garden?",
+      "choices": [
+        "They had hidden themselves from God among the trees",
+        "The man and woman come out gladly",
+        "They leave Eden at once",
+        "They ask God for more fruit"
+      ],
+      "answer": 0,
+      "explanation": "Genesis 3:8-9 says they hid among the trees when they heard God walking in the garden.",
+      "ref": "Gen 3:8-9"
+    },
+    {
+      "id": "q3",
+      "prompt": "According to Genesis 3:24, what guards the way to the tree of life after the man is sent out?",
+      "choices": [
+        "An army of soldiers",
+        "A river",
+        "A high wall",
+        "Cherubim and a whirling sword of flame"
+      ],
+      "answer": 3,
+      "explanation": "Genesis 3:24 says God stationed cherubim and a whirling sword of flame to guard the way.",
+      "ref": "Gen 3:24"
+    },
+    {
+      "id": "q4",
+      "prompt": "Which statement is true about how the traditions read the Fall?",
+      "choices": [
+        "All traditions teach exactly the same thing",
+        "Catholic, Orthodox, Protestant and Jewish readers differ on what is inherited",
+        "Only Jewish readers think Adam is mentioned",
+        "No tradition reads it as a serious event"
+      ],
+      "answer": 1,
+      "explanation": "Genesis 3 describes the disobedience, but the traditions differ on how its effects pass to later people.",
+      "ref": "Gen 3:1-24"
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,60 @@
+{
+  "id": "meant-for-good-quiz",
+  "idea": "meant-for-good",
+  "book": "genesis",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What does Joseph say about his brothers' actions in Genesis 50:20?",
+      "choices": [
+        "That it was an accident",
+        "That they must be punished",
+        "That God did not care",
+        "That they intended evil but God intended good"
+      ],
+      "answer": 3,
+      "explanation": "Genesis 50:20 says what they intended for evil, God intended for good, to preserve many lives.",
+      "ref": "Gen 50:20"
+    },
+    {
+      "id": "q2",
+      "prompt": "What does God promise Jacob about Egypt in Genesis 46:3-4?",
+      "choices": [
+        "He will keep Jacob in Egypt forever",
+        "He will make Jacob a great nation there and bring him back",
+        "He will end the famine at once",
+        "He will make Egypt his enemy"
+      ],
+      "answer": 1,
+      "explanation": "Genesis 46:3-4 says God will make a great nation there and bring Jacob back.",
+      "ref": "Gen 46:3-4"
+    },
+    {
+      "id": "q3",
+      "prompt": "What does Joseph ask the sons of Israel to do in Genesis 50:25?",
+      "choices": [
+        "To build a pyramid",
+        "To forgive Pharaoh",
+        "To carry his bones up from Egypt",
+        "To stay in Egypt"
+      ],
+      "answer": 2,
+      "explanation": "Genesis 50:25 says Joseph made the sons of Israel swear to carry his bones up from that place.",
+      "ref": "Gen 50:25"
+    },
+    {
+      "id": "q4",
+      "prompt": "How does Genesis end?",
+      "choices": [
+        "With the family in Egypt and the promise not yet fulfilled",
+        "With the family back in Canaan",
+        "With the flood",
+        "With Pharaoh's death"
+      ],
+      "answer": 0,
+      "explanation": "Genesis 50:24-26 ends with Joseph's death in Egypt and his words that God will bring Israel up to the land he promised.",
+      "ref": "Gen 50:24-26"
+    }
+  ],
+  "status": "draft"
+}

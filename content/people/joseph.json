@@ -1,0 +1,30 @@
+{
+  "kind": "person",
+  "id": "joseph",
+  "name": "Joseph",
+  "summary": "Jacob's favorite son, sold by his brothers into Egypt. He rises to rule under Pharaoh and saves his family from famine.",
+  "claims": [
+    {
+      "text": "Joseph's brothers sold him for twenty shekels of silver, and he was taken to Egypt.",
+      "certainty": "scripture",
+      "refs": ["Gen 37:28"]
+    },
+    {
+      "text": "Pharaoh placed Joseph over all the land of Egypt.",
+      "certainty": "scripture",
+      "refs": ["Gen 41:41"]
+    },
+    {
+      "text": "Joseph died in Egypt at the age of 110.",
+      "certainty": "scripture",
+      "refs": ["Gen 50:26"]
+    }
+  ],
+  "tags": {
+    "passages": ["Gen 37:1-50:26"],
+    "people": ["jacob", "judah", "rachel"],
+    "places": ["egypt", "canaan"],
+    "themes": ["providence", "forgiveness"]
+  },
+  "status": "draft"
+}

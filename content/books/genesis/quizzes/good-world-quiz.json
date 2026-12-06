@@ -1,0 +1,60 @@
+{
+  "id": "good-world-quiz",
+  "idea": "good-world",
+  "book": "genesis",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "According to Genesis 1, what did God say about the world after making it?",
+      "choices": [
+        "It was very good",
+        "It was in need of repair",
+        "It was a gift for kings only",
+        "It was a test for people"
+      ],
+      "answer": 0,
+      "explanation": "Genesis 1:31 says God looked at all he had made, and it was very good.",
+      "ref": "Gen 1:31"
+    },
+    {
+      "id": "q2",
+      "prompt": "What does Genesis 1:27 say makes human beings special?",
+      "choices": [
+        "They were made from the stars",
+        "They were made before the animals",
+        "They were made in God's image",
+        "They were made to serve other gods"
+      ],
+      "answer": 2,
+      "explanation": "Genesis 1:27 says God created man in his own image, male and female.",
+      "ref": "Gen 1:27"
+    },
+    {
+      "id": "q3",
+      "prompt": "Which statement best describes how readers take the six days of Genesis 1?",
+      "choices": [
+        "Everyone reads them the same way",
+        "They are never read as days at all",
+        "Only one reading is allowed in every tradition",
+        "Readers differ: ordinary days, long ages, or a literary frame"
+      ],
+      "answer": 3,
+      "explanation": "Genesis itself describes six days and a seventh of rest (Gen 1:1-2:3), and believing readers understand the days in different ways.",
+      "ref": "Gen 1:1-2:3"
+    },
+    {
+      "id": "q4",
+      "prompt": "What does Genesis 1:1-3 show about how God creates?",
+      "choices": [
+        "God fights a rival god of the sea",
+        "God speaks and things come to be",
+        "God uses ready-made materials from other gods",
+        "God creates in secret"
+      ],
+      "answer": 1,
+      "explanation": "Genesis 1:3 says God said, 'Let there be light,' and there was light.",
+      "ref": "Gen 1:3"
+    }
+  ],
+  "status": "draft"
+}

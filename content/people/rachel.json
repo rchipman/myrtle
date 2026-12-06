@@ -1,0 +1,23 @@
+{
+  "kind": "person",
+  "id": "rachel",
+  "name": "Rachel",
+  "summary": "Jacob's beloved wife and Laban's younger daughter. She is the mother of Joseph and Benjamin and dies giving birth to Benjamin.",
+  "claims": [
+    {
+      "text": "Jacob served seven years for Rachel.",
+      "certainty": "scripture",
+      "refs": ["Gen 29:18-20"]
+    },
+    {
+      "text": "Rachel gave birth to Joseph, and later died giving birth to Benjamin.",
+      "certainty": "scripture",
+      "refs": ["Gen 30:22-24", "Gen 35:16-19"]
+    }
+  ],
+  "tags": {
+    "passages": ["Gen 29:6-35:20"],
+    "people": ["jacob", "leah", "laban", "joseph"]
+  },
+  "status": "draft"
+}

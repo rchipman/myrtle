@@ -1,0 +1,40 @@
+{
+  "kind": "person",
+  "id": "jacob",
+  "name": "Jacob",
+  "aliases": ["Israel"],
+  "summary": "Isaac's younger son, renamed Israel after wrestling at the Jabbok. His twelve sons are the ancestors of the tribes of Israel.",
+  "claims": [
+    {
+      "text": "Jacob was renamed Israel after wrestling by the Jabbok.",
+      "certainty": "scripture",
+      "refs": ["Gen 32:24-28"]
+    },
+    {
+      "text": "God confirmed the name Israel to Jacob.",
+      "certainty": "scripture",
+      "refs": ["Gen 35:9-12"]
+    },
+    {
+      "text": "Jacob had twelve sons.",
+      "certainty": "scripture",
+      "refs": ["Gen 35:22-26"]
+    }
+  ],
+  "tags": {
+    "passages": ["Gen 25:19-50:14"],
+    "people": [
+      "isaac",
+      "rebekah",
+      "esau",
+      "leah",
+      "rachel",
+      "laban",
+      "joseph",
+      "judah"
+    ],
+    "places": ["bethel", "haran", "egypt"],
+    "themes": ["blessing", "promise"]
+  },
+  "status": "draft"
+}

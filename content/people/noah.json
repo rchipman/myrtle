@@ -1,0 +1,23 @@
+{
+  "kind": "person",
+  "id": "noah",
+  "name": "Noah",
+  "summary": "The man who, in Genesis 6–9, builds the ark and survives the flood. God makes a covenant with him and with every living creature.",
+  "claims": [
+    {
+      "text": "Noah was a righteous man who walked with God and found favor in the LORD's eyes.",
+      "certainty": "scripture",
+      "refs": ["Gen 6:8-9"]
+    },
+    {
+      "text": "God made a covenant with Noah and every living creature, with the rainbow as its sign.",
+      "certainty": "scripture",
+      "refs": ["Gen 9:8-17"]
+    }
+  ],
+  "tags": {
+    "passages": ["Gen 6:9-9:17"],
+    "themes": ["covenant"]
+  },
+  "status": "draft"
+}

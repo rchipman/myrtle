@@ -1,0 +1,60 @@
+{
+  "id": "leave-your-country-quiz",
+  "idea": "leave-your-country",
+  "book": "genesis",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What does God command Abram in Genesis 12:1?",
+      "choices": [
+        "To leave his country and his father's household for a land God will show him",
+        "To build an ark",
+        "To stay in Haran",
+        "To offer a sacrifice"
+      ],
+      "answer": 0,
+      "explanation": "Genesis 12:1 says the LORD told Abram to leave his country, his kindred and his father's household.",
+      "ref": "Gen 12:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "According to Genesis 12:2-3, what is the purpose of Abram's blessing?",
+      "choices": [
+        "That Abram alone will be rich",
+        "That his enemies will be destroyed",
+        "That all the families of the earth will be blessed through him",
+        "That Canaan will become empty"
+      ],
+      "answer": 2,
+      "explanation": "Genesis 12:3 ends with 'all the families of the earth will be blessed through you.'",
+      "ref": "Gen 12:3"
+    },
+    {
+      "id": "q3",
+      "prompt": "How old was Abram when he left Haran?",
+      "choices": [
+        "Forty",
+        "One hundred and twenty",
+        "Ninety-nine",
+        "Seventy-five"
+      ],
+      "answer": 3,
+      "explanation": "Genesis 12:4 says Abram was seventy-five when he left Haran.",
+      "ref": "Gen 12:4"
+    },
+    {
+      "id": "q4",
+      "prompt": "What does this call show about how Genesis tells its story?",
+      "choices": [
+        "It drops the story of all nations",
+        "It moves from all nations to one family, so that blessing can reach all",
+        "It ignores promises",
+        "It makes one nation the enemy of others"
+      ],
+      "answer": 1,
+      "explanation": "Genesis 12:3 narrows the story to Abram's family while keeping every nation in view.",
+      "ref": "Gen 12:3"
+    }
+  ],
+  "status": "draft"
+}

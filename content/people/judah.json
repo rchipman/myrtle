@@ -1,0 +1,34 @@
+{
+  "kind": "person",
+  "id": "judah",
+  "name": "Judah",
+  "summary": "Jacob's fourth son, by Leah. He proposed selling Joseph, and later offered himself in Benjamin's place. David and Jesus descend from his line.",
+  "claims": [
+    {
+      "text": "Judah proposed selling Joseph to the Ishmaelites.",
+      "certainty": "scripture",
+      "refs": ["Gen 37:26-27"]
+    },
+    {
+      "text": "Judah offered to stay as Joseph's slave in place of Benjamin.",
+      "certainty": "scripture",
+      "refs": ["Gen 44:33-34"]
+    },
+    {
+      "text": "Jacob blessed Judah, saying the scepter would not depart from him.",
+      "certainty": "scripture",
+      "refs": ["Gen 49:8-10"]
+    },
+    {
+      "text": "Matthew's genealogy traces Jesus through Judah.",
+      "certainty": "scripture",
+      "refs": ["Matt 1:1-3"]
+    }
+  ],
+  "tags": {
+    "passages": ["Gen 37:26-44:34", "Gen 49:8-12"],
+    "people": ["jacob", "leah", "joseph"],
+    "themes": ["forgiveness"]
+  },
+  "status": "draft"
+}

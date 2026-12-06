@@ -1,0 +1,24 @@
+{
+  "kind": "place",
+  "id": "canaan",
+  "name": "Canaan",
+  "summary": "The land God promises to Abraham's descendants, between the Jordan and the Mediterranean. It is the setting of most of Genesis 12–50.",
+  "claims": [
+    {
+      "text": "Abram and his household traveled into the land of Canaan.",
+      "certainty": "scripture",
+      "refs": ["Gen 12:5"]
+    },
+    {
+      "text": "God said he would give the land to Abram's offspring.",
+      "certainty": "scripture",
+      "refs": ["Gen 12:7"]
+    }
+  ],
+  "tags": {
+    "passages": ["Gen 12:5-9"],
+    "people": ["abraham"],
+    "themes": ["promise"]
+  },
+  "status": "draft"
+}

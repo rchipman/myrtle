@@ -1,0 +1,70 @@
+{
+  "id": "leave-your-country",
+  "book": "genesis",
+  "arc": "abraham",
+  "order": 1,
+  "title": "Leave your country: the call of Abram",
+  "body": [
+    "Genesis 11 ends with Terah's family leaving Ur and settling in Haran. In chapter 12 God speaks to Abram and gives him a command and a promise. He is to leave his country, his relatives and his father's house, and go to a land God will show him.",
+    "God promises a great nation, a great name and blessing. Abram will be a blessing, and all the families of the earth will be blessed through him. He sets out at seventy-five, with his wife Sarai and his nephew Lot. They have no children yet.",
+    "This is the hinge of Genesis. After eleven chapters about all humanity, the story narrows to one family, so that it can reach everyone. The rest of the Bible keeps returning to this call."
+  ],
+  "deeper": [
+    "Jews, Christians and Muslims all honor Abraham, and each reads him in its own way. In Judaism he is Avraham Avinu, \"our father Abraham,\" who began the covenant between God and the Jewish people. Paul writes that Abraham is the father of all who believe, Jews and non-Jews alike. In Islam he is a prophet and the Friend of God.",
+    "When Abraham lived, and whether his stories record a real person, is debated. The Bible gives its own chain of dates. Some scholars place the stories in the early second millennium BC, and others see them as later literary creations. The evidence notes below give both views."
+  ],
+  "quotes": [
+    {
+      "ref": "Gen 12:1-3",
+      "translation": "BSB",
+      "text": "Then the LORD said to Abram, “Leave your country, your kindred, and your father’s household, and go to the land I will show you. I will make you into a great nation, and I will bless you; I will make your name great, so that you will be a blessing. I will bless those who bless you and curse those who curse you; and all the families of the earth will be blessed through you.”"
+    }
+  ],
+  "whereToRead": ["Gen 11:27-12:9", "Rom 4:11-12", "Gal 3:7-9"],
+  "claims": [
+    {
+      "text": "Terah took Abram, Sarai and Lot from Ur of the Chaldeans toward Canaan, and they settled in Haran.",
+      "certainty": "scripture",
+      "refs": ["Gen 11:31"]
+    },
+    {
+      "text": "Abram left Haran at age seventy-five, as the LORD had directed, with Lot.",
+      "certainty": "scripture",
+      "refs": ["Gen 12:4"]
+    },
+    {
+      "text": "Abraham is honored in Judaism, Christianity and Islam. Judaism calls him Avraham Avinu, 'our father Abraham', and Islam names him a prophet and the Friend of God.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-abraham"]
+    },
+    {
+      "text": "Paul calls Abraham the father of all who believe, whether circumcised or not.",
+      "certainty": "scripture",
+      "refs": ["Rom 4:11-12", "Gal 3:7-9"]
+    },
+    {
+      "text": "When the patriarchs lived, and whether Abraham was a historical person, is debated.",
+      "certainty": "debated",
+      "sources": ["wikipedia-abraham", "wikipedia-patriarchal-age"],
+      "positions": [
+        {
+          "label": "Second-millennium setting",
+          "text": "The Bible's own chronology and some scholars, such as John Bright and Kenneth Kitchen, place the patriarchs in the early second millennium BC and hold that the stories record real people.",
+          "sources": ["wikipedia-patriarchal-age"]
+        },
+        {
+          "label": "Later literary construction",
+          "text": "Thomas Thompson and John Van Seters argued from the 1970s that the stories fit first-millennium conditions, and many archaeologists now say the stories cannot be tied to a datable context.",
+          "sources": ["wikipedia-patriarchal-age", "wikipedia-abraham"]
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "passages": ["Gen 11:27-12:9"],
+    "people": ["abraham", "sarah"],
+    "places": ["ur", "haran", "canaan"],
+    "themes": ["promise", "blessing"]
+  },
+  "status": "draft"
+}

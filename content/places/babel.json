@@ -1,0 +1,24 @@
+{
+  "kind": "place",
+  "id": "babel",
+  "name": "Babel",
+  "aliases": ["Babylon"],
+  "summary": "The place in the land of Shinar where Genesis 11 says people built a city and tower and God confused their language.",
+  "claims": [
+    {
+      "text": "The city was called Babel because there the LORD confused the language of the whole world.",
+      "certainty": "scripture",
+      "refs": ["Gen 11:9"]
+    },
+    {
+      "text": "Babel is the Hebrew form of Babylon. The Akkadian name Bab-ilim can mean 'gate of God'.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-tower-of-babel"]
+    }
+  ],
+  "tags": {
+    "passages": ["Gen 11:1-9"],
+    "themes": ["nations"]
+  },
+  "status": "draft"
+}

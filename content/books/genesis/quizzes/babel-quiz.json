@@ -1,0 +1,47 @@
+{
+  "id": "babel-quiz",
+  "idea": "babel",
+  "book": "genesis",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What do the people of Babel say they want to build?",
+      "choices": [
+        "A great fortress with high walls",
+        "A new ark",
+        "A city with a tower that reaches the heavens",
+        "A temple for Noah"
+      ],
+      "answer": 2,
+      "explanation": "Genesis 11:4 says they wanted a city with a tower reaching the heavens.",
+      "ref": "Gen 11:4"
+    },
+    {
+      "id": "q2",
+      "prompt": "According to Genesis 11:4, why do they want to build it?",
+      "choices": [
+        "To make a name for themselves and avoid being scattered",
+        "To honor Noah",
+        "To find a way to heaven for their dead",
+        "To store grain for a famine"
+      ],
+      "answer": 0,
+      "explanation": "Genesis 11:4 says they wanted to make a name for themselves so they would not be scattered.",
+      "ref": "Gen 11:4"
+    },
+    {
+      "id": "q3",
+      "prompt": "What does God do in response, according to Genesis 11:7-9?",
+      "choices": [
+        "Sends a second flood",
+        "Gives them a new king",
+        "Destroys the tower with fire",
+        "Confuses their language and scatters them"
+      ],
+      "answer": 3,
+      "explanation": "Genesis 11:7-9 says the LORD confused their language and scattered them over the face of all the earth.",
+      "ref": "Gen 11:7-9"
+    }
+  ],
+  "status": "draft"
+}
