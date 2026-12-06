@@ -204,7 +204,7 @@ export function chapterLinks(osis: string, chapter: number): ChapterLinks {
             {
               href: `/path/${s.id}`,
               title: s.title,
-              note: `${path.title}, session ${i + 1}`,
+              note: `${path.title}, step ${i + 1}`,
             },
           ]
         : [],

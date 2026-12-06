@@ -77,7 +77,7 @@ export function SessionFrame({
     recordView({
       kind: "page",
       id: `path/${session}`,
-      title: `Session ${n} · ${title}`,
+      title: `Step ${n} · ${title}`,
       href: `/path/${session}`,
     });
   }, [session, n, title]);
@@ -272,7 +272,7 @@ export function SessionCheck({
     return (
       <>
         <p className="mb-(--space-6) font-reading text-lg leading-relaxed">
-          Nothing from earlier sessions is due for review today.
+          Nothing from earlier steps is due for review today.
         </p>
         <SessionCards session={session} faces={faces} />
       </>
@@ -335,7 +335,7 @@ function SessionCards({
   return (
     <section aria-labelledby="session-cards">
       <h3 id="session-cards" className="type-headline-s">
-        Your cards from this session
+        Your cards from this step
       </h3>
       <p className="mt-1 type-ui-caption text-ink-muted" role="status">
         {s
@@ -343,7 +343,7 @@ function SessionCards({
             ? faces.length === 1
               ? "Collected. It's on your shelf in My Journey."
               : "All collected. They're on your shelf in My Journey."
-            : `${capital(count(s.questionsLeft, "question", "questions"))} left to collect ${faces.length === 1 ? "this session's card" : "this session's cards"}. Go through them again whenever you like.`
+            : `${capital(count(s.questionsLeft, "question", "questions"))} left to collect ${faces.length === 1 ? "this step's card" : "this step's cards"}. Go through them again whenever you like.`
           : "Answer every question about an idea right to collect its card."}
       </p>
       <ul className="mt-(--space-4) grid gap-(--space-4) sm:grid-cols-2">
@@ -474,19 +474,19 @@ export function NextStep({
       left.push(`${capital(count(s.toRead.length, "idea", "ideas"))} to read`);
     if (s.questionsLeft)
       left.push(
-        `${left.length ? count(s.questionsLeft, "question", "questions") : capital(count(s.questionsLeft, "question", "questions"))} left to collect this session's cards`,
+        `${left.length ? count(s.questionsLeft, "question", "questions") : capital(count(s.questionsLeft, "question", "questions"))} left to collect this step's cards`,
       );
   }
   const nextHref = next ? `/path/${next.id}` : "/journey";
-  const nextLabel = next ? `Session ${next.n}: ${next.title}` : "My Journey";
+  const nextLabel = next ? `Step ${next.n}: ${next.title}` : "My Journey";
 
   return (
     <div className="space-y-(--space-5)">
       {s?.complete && (
         <p className="font-reading text-lg leading-relaxed">
           {p?.finished
-            ? "That's the whole path walked. Every session stays open to read again."
-            : "This session is done."}
+            ? "That's the whole path walked. Every step stays open to read again."
+            : "This step is done."}
         </p>
       )}
       {left.length > 0 && (
@@ -498,7 +498,7 @@ export function NextStep({
       {next && (
         <div className={cn(CARD, "max-w-xl")}>
           <p className="type-ui-overline text-ink-muted">
-            Next · Session {next.n} · {next.era}
+            Next · Step {next.n} · {next.era}
           </p>
           <p className="mt-(--space-1) type-headline-s">{next.title}</p>
           <p className="mt-(--space-1) type-ui-caption text-ink-muted">
@@ -518,12 +518,12 @@ export function NextStep({
       {review ? (
         <div className="space-y-(--space-3)">
           <p className="font-ui text-[0.9375rem]">
-            Before the next session, a short review of your cards.
+            Before the next step, a short review of your cards.
           </p>
           <div className="flex flex-wrap items-center gap-(--space-3)">
             <ButtonLink href="/journey/review">Review your cards</ButtonLink>
             <ButtonLink href={nextHref} variant="secondary">
-              {next ? "Go on to the next session" : "My Journey"}
+              {next ? "Go on to the next step" : "My Journey"}
             </ButtonLink>
           </div>
         </div>
@@ -537,7 +537,7 @@ export function NextStep({
             href="/path"
             className="type-ui-caption text-ink-muted underline decoration-rule-strong underline-offset-4 hover:text-ink hover:decoration-ink"
           >
-            All sessions
+            All steps
           </Link>
         </div>
       )}

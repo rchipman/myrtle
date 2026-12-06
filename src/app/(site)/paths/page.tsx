@@ -23,8 +23,8 @@ export default function Page() {
       <header className="max-w-2xl">
         <h1 className="font-reading text-4xl font-medium">Paths</h1>
         <p className="mt-4 font-reading text-xl text-ink-muted">
-          Guided sessions, a few minutes each. The Whole Story walks the Bible
-          from beginning to end; the shorter paths follow one thread through it.
+          Guided steps, a few minutes each. The Whole Story walks the Bible from
+          beginning to end; the shorter paths follow one thread through it.
           Everything you read on one counts on every other.
         </p>
       </header>

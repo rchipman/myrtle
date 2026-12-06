@@ -7,10 +7,10 @@ export function PathChoiceProgress({ path }: { path: PathInfo }) {
   const state = useProgress();
   const p = state ? pathProgress(state, path) : null;
   const label = !p?.started
-    ? `${p?.total ?? path.sessions.length} sessions`
+    ? `${p?.total ?? path.sessions.length} steps`
     : p.finished
-      ? "Walked: every session complete"
-      : `${p.completed} of ${p.total} sessions complete`;
+      ? "Walked: every step complete"
+      : `${p.completed} of ${p.total} steps complete`;
   return (
     <div className="space-y-2">
       <p className="type-ui-caption text-ink-muted">{label}</p>

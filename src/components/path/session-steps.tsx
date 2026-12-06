@@ -155,12 +155,12 @@ export function SessionSteps({
       status={`${here.label} · ${index + 1} of ${total}`}
       leave={{
         href: backHref,
-        label: `Leave the session: back to ${backLabel}`,
+        label: `Leave this step: back to ${backLabel}`,
       }}
       progress={{
         count: total,
         at: index,
-        label: "Steps in this session",
+        label: "Parts of this step",
         part:
           flow?.count && flow.count > 1 && flow.at !== undefined
             ? { at: flow.at, count: flow.count }
@@ -168,7 +168,7 @@ export function SessionSteps({
         select: {
           go,
           name: (i) =>
-            `Step ${i + 1} of ${total}: ${steps[i].label}${steps[i].quiz ? " (questions)" : ""}`,
+            `Part ${i + 1} of ${total}: ${steps[i].label}${steps[i].quiz ? " (questions)" : ""}`,
         },
         marked: (i) => !!steps[i].quiz,
       }}
@@ -277,7 +277,7 @@ export function SessionSteps({
           </section>
         ))}
         <p aria-live="polite" className="sr-only">
-          Step {index + 1} of {total}: {here.label}
+          Part {index + 1} of {total}: {here.label}
         </p>
       </div>
     </FocusCard>

@@ -91,7 +91,7 @@ export function FirstVisit() {
             Guide me through the Bible
           </span>
           <span className="type-ui-caption text-ink-muted">
-            Short sessions in story order, from Creation on.
+            Short steps in story order, from Creation on.
           </span>
         </button>
         <button type="button" onClick={() => go("explore")} className={OPTION}>

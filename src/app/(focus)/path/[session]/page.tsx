@@ -74,7 +74,7 @@ export async function generateMetadata({
   const found = find((await params).session);
   return found
     ? {
-        title: `Session ${found.n}: ${found.session.title} · ${found.path.title}`,
+        title: `Step ${found.n}: ${found.session.title} · ${found.path.title}`,
         description: found.session.recap.slice(0, 180),
       }
     : {};
@@ -395,9 +395,7 @@ export default async function Page({ params }: PageProps<"/path/[session]">) {
           </p>
           <Reflection
             session={session.id}
-            prompt={
-              session.reflect ?? "What stayed with you from this session?"
-            }
+            prompt={session.reflect ?? "What stayed with you from this step?"}
           />
         </>
       ),
@@ -434,7 +432,7 @@ export default async function Page({ params }: PageProps<"/path/[session]">) {
             overline={
               <>
                 <span>
-                  Session {n} of {total}
+                  Step {n} of {total}
                   <span className="max-sm:hidden">
                     {" "}
                     · {eraLabel(session.era)}

@@ -58,7 +58,7 @@ export function PathBridge({ idea }: { idea: string }) {
       className="mt-(--space-5) flex max-w-3xl items-start gap-(--space-3) rounded-md border border-rule-strong bg-surface-sunken py-(--space-3) pr-(--space-2) pl-(--space-4)"
     >
       <p className="flex-1 py-1 type-ui-label leading-relaxed text-ink">
-        This is part of Session {n} of {path.title}.{" "}
+        This is part of Step {n} of {path.title}.{" "}
         <Link
           href={`/path/${session.id}`}
           className="underline decoration-rule-strong underline-offset-4 hover:decoration-ink"

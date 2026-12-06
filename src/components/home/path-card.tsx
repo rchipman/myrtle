@@ -31,15 +31,15 @@ export function PathCard() {
     : p?.finished
       ? "The whole story, walked"
       : started && current
-        ? `Continue: Session ${current.n}`
+        ? `Continue: Step ${current.n}`
         : "Start the story";
   const caption = !path
-    ? "Guided sessions open soon; for now, begin with the books."
+    ? "The guided steps open soon; for now, begin with the books."
     : p?.finished
-      ? `All ${total} sessions done. Every one stays open to read again.`
+      ? `All ${total} steps done. Every one stays open to read again.`
       : session &&
         [
-          `Session ${current!.n} of ${total}`,
+          `Step ${current!.n} of ${total}`,
           session.title,
           started
             ? `${p!.percent}% of the path`
@@ -80,7 +80,7 @@ export function PathCard() {
             href="/path"
             className="type-ui-caption text-ink-muted underline decoration-rule-strong underline-offset-4 hover:text-ink hover:decoration-ink"
           >
-            All {total} sessions
+            All {total} steps
           </Link>
         )}
       </div>

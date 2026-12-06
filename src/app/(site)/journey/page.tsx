@@ -55,7 +55,7 @@ export default function Page() {
           <section aria-labelledby="paths">
             <RuledHeading id="paths">Paths</RuledHeading>
             <p className="mt-3 max-w-2xl font-ui text-ink-muted">
-              Guided sessions, a few minutes each. Everything you read on one
+              Guided steps, a few minutes each. Everything you read on one
               counts on every other.{" "}
               <Link
                 href="/paths"

@@ -167,7 +167,7 @@ function Round({
               {t.again
                 ? "Once more"
                 : i >= firstEarlier
-                  ? "From an earlier session"
+                  ? "From an earlier step"
                   : t.from}
             </p>
           )}

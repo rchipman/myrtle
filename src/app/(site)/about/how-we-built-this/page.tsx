@@ -25,7 +25,7 @@ const MODELS: Array<{
   {
     name: "Claude Opus 5.5",
     maker: "Anthropic",
-    did: "Planning, the content schema and the checks that guard it, most of the code, and first drafts of the writing (key ideas, quizzes, deep dives, Path sessions). It also reviews the other models' work before anything is kept.",
+    did: "Planning, the content schema and the checks that guard it, most of the code, and first drafts of the writing (key ideas, quizzes, deep dives, Path steps). It also reviews the other models' work before anything is kept.",
     effort:
       "High effort: the model is asked to think at length before it answers, which costs more and is slower, and is worth it for work where a small mistake in a verse or a date matters.",
   },
