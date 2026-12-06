@@ -1,0 +1,169 @@
+import { afterEach, beforeEach, describe, expect, it } from "vitest";
+import {
+  EMPTY_PROGRESS,
+  PROGRESS_KEY,
+  mergeProgress,
+  parseImportFile,
+  parseStored,
+  serialize,
+  toExportFile,
+  type ProgressState,
+} from "./model";
+import {
+  CORRUPT_BACKUP_KEY,
+  _resetStoreForTests,
+  getProgress,
+  recordIdeaRead,
+  recordQuizAnswer,
+} from "./store";
+
+const READ = { idea: "loyal", book: "ruth", at: 1000, day: "2026-12-01" };
+const ANSWER = {
+  quiz: "loyal-quiz",
+  q: "q1",
+  book: "ruth",
+  idea: "loyal",
+  choice: 2,
+  correct: true,
+  at: 2000,
+  day: "2026-12-01",
+};
+const GOOD: ProgressState = {
+  v: 1,
+  reads: [READ],
+  answers: [ANSWER],
+  lastViewed: {
+    kind: "idea",
+    id: "ruth/loyal",
+    title: "Loyalty",
+    href: "/read/ruth/loyal",
+    at: 3000,
+  },
+  seen: { "station:ur": 4000 },
+};
+
+describe("stored progress", () => {
+  it("round-trips", () => {
+    expect(parseStored(serialize(GOOD))).toEqual({
+      state: GOOD,
+      corrupt: false,
+    });
+  });
+  it("starts fresh on missing, unreadable or unknown-version data", () => {
+    expect(parseStored(null)).toEqual({
+      state: EMPTY_PROGRESS,
+      corrupt: false,
+    });
+    expect(parseStored("{not json").corrupt).toBe(true);
+    expect(parseStored("[]").corrupt).toBe(true);
+    expect(parseStored(JSON.stringify({ ...GOOD, v: 99 })).corrupt).toBe(true);
+  });
+  it("drops single bad records and keeps the rest", () => {
+    const raw = JSON.stringify({
+      ...GOOD,
+      reads: [READ, { ...READ, idea: "Bad Id" }, "nope"],
+      answers: [{ ...ANSWER, day: "yesterday" }, ANSWER],
+      lastViewed: { ...GOOD.lastViewed, href: "https://evil.example" },
+      seen: "nope",
+    });
+    const { state, corrupt } = parseStored(raw);
+    expect(corrupt).toBe(false);
+    expect(state.reads).toEqual([READ]);
+    expect(state.answers).toEqual([ANSWER]);
+    expect(state.lastViewed).toBeNull();
+    expect(state.seen).toEqual({});
+  });
+});
+
+describe("merge", () => {
+  it("unions records without duplicates and is order-independent", () => {
+    const other: ProgressState = {
+      ...EMPTY_PROGRESS,
+      reads: [READ, { ...READ, idea: "glean", at: 5000 }],
+      answers: [ANSWER, { ...ANSWER, at: 6000, correct: false }],
+      lastViewed: { ...GOOD.lastViewed!, at: 9000, href: "/read/ruth" },
+      seen: { "station:ur": 100, "award:seven-days": 200 },
+    };
+    const ab = mergeProgress(GOOD, other);
+    expect(ab).toEqual(mergeProgress(other, GOOD));
+    expect(ab.reads).toHaveLength(2);
+    expect(ab.answers).toHaveLength(2);
+    expect(ab.lastViewed?.href).toBe("/read/ruth");
+    expect(ab.seen).toEqual({ "station:ur": 100, "award:seven-days": 200 });
+    expect(mergeProgress(GOOD, GOOD)).toEqual(GOOD);
+  });
+});
+
+describe("import", () => {
+  it("accepts an exported file", () => {
+    const r = parseImportFile(toExportFile(GOOD, Date.UTC(2026, 11, 5)));
+    expect(r).toMatchObject({
+      ok: true,
+      state: GOOD,
+      exportedAt: "2026-12-05T00:00:00.000Z",
+      counts: { reads: 1, answers: 1 },
+    });
+  });
+  it("rejects anything that isn't a valid progress file, with a plain reason", () => {
+    const bad = (text: string) => {
+      const r = parseImportFile(text);
+      expect(r.ok).toBe(false);
+      return r.ok ? "" : r.error;
+    };
+    expect(bad("hello")).toMatch(/isn't readable JSON/);
+    expect(bad(JSON.stringify(GOOD))).toMatch(/doesn't look like/);
+    expect(
+      bad(JSON.stringify({ kind: "myrtle-progress", progress: { v: 2 } })),
+    ).toMatch(/version/);
+    expect(
+      bad(
+        JSON.stringify({
+          kind: "myrtle-progress",
+          progress: { ...GOOD, reads: [{ ...READ, at: -1 }] },
+        }),
+      ),
+    ).toMatch(/damaged/);
+  });
+});
+
+describe("store", () => {
+  let data: Map<string, string>;
+  beforeEach(() => {
+    data = new Map();
+    const g = globalThis as Record<string, unknown>;
+    g.localStorage = {
+      getItem: (k: string) => data.get(k) ?? null,
+      setItem: (k: string, v: string) => void data.set(k, v),
+    };
+    g.window = {
+      dispatchEvent: () => true,
+      addEventListener: () => {},
+      removeEventListener: () => {},
+    };
+    g.Event = class {
+      constructor(public type: string) {}
+    };
+    _resetStoreForTests();
+  });
+  afterEach(() => {
+    const g = globalThis as Record<string, unknown>;
+    delete g.localStorage;
+    delete g.window;
+  });
+
+  it("credits a read once per idea per day", () => {
+    const at = new Date(2026, 11, 1, 9).getTime();
+    expect(recordIdeaRead("loyal", "ruth", at)).toBe(true);
+    expect(recordIdeaRead("loyal", "ruth", at + 60_000)).toBe(false);
+    expect(recordIdeaRead("loyal", "ruth", at + 86_400_000)).toBe(false);
+    expect(getProgress().reads).toHaveLength(2);
+    expect(JSON.parse(data.get(PROGRESS_KEY)!).reads).toHaveLength(2);
+  });
+  it("keeps a copy of unreadable data before overwriting it", () => {
+    data.set(PROGRESS_KEY, "{broken");
+    expect(getProgress()).toEqual(EMPTY_PROGRESS);
+    recordQuizAnswer({ ...ANSWER, at: 5000 });
+    expect(data.get(CORRUPT_BACKUP_KEY)).toBe("{broken");
+    expect(getProgress().answers).toHaveLength(1);
+  });
+});

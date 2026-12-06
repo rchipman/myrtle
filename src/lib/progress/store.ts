@@ -1,0 +1,176 @@
+/**
+ * The browser side of the progress store: one localStorage value under
+ * `myrtle-progress`, every access guarded so private mode or blocked storage
+ * never breaks reading (progress then lasts for the page view only).
+ *
+ * Same shape as lib/reading-settings.ts: a referentially stable snapshot for
+ * useSyncExternalStore, a change event for this tab and the storage event for
+ * other tabs. Nothing here imports React; the hooks live in hooks.ts.
+ *
+ * If the stored value can't be read at all, the reader starts fresh and the
+ * old value is copied to `myrtle-progress-corrupt` before anything overwrites
+ * it, so it can still be recovered by hand.
+ */
+import { localDay, type Day } from "./dates";
+import {
+  EMPTY_PROGRESS,
+  PROGRESS_KEY,
+  mergeProgress,
+  normalize,
+  parseStored,
+  serialize,
+  toExportFile,
+  type AnswerRecord,
+  type ProgressState,
+  type ViewRecord,
+} from "./model";
+import { dueReviewsFor, type ReviewCard } from "./rules";
+
+export const CORRUPT_BACKUP_KEY = "myrtle-progress-corrupt";
+const CHANGE_EVENT = "myrtle-progress-change";
+
+let memoryRaw: string | null = null;
+let storageBroken = false;
+let cachedRaw: string | null | undefined;
+let cached: ProgressState = EMPTY_PROGRESS;
+let cachedCorrupt = false;
+
+const hasWindow = () => typeof window !== "undefined";
+
+function readRaw(): string | null {
+  if (storageBroken || !hasWindow()) return memoryRaw;
+  try {
+    return localStorage.getItem(PROGRESS_KEY);
+  } catch {
+    storageBroken = true;
+    return memoryRaw;
+  }
+}
+
+/** The reader's progress. Referentially stable between changes. Empty on the server. */
+export function getProgress(): ProgressState {
+  const raw = readRaw();
+  if (raw !== cachedRaw) {
+    cachedRaw = raw;
+    const parsed = parseStored(raw);
+    cached = parsed.state;
+    cachedCorrupt = parsed.corrupt;
+  }
+  return cached;
+}
+
+function write(next: ProgressState) {
+  if (!hasWindow()) return;
+  getProgress();
+  const raw = serialize(next);
+  memoryRaw = raw;
+  if (!storageBroken) {
+    try {
+      if (cachedCorrupt && cachedRaw) {
+        if (localStorage.getItem(CORRUPT_BACKUP_KEY) === null)
+          localStorage.setItem(CORRUPT_BACKUP_KEY, cachedRaw);
+      }
+      localStorage.setItem(PROGRESS_KEY, raw);
+    } catch {
+      storageBroken = true;
+    }
+  }
+  window.dispatchEvent(new Event(CHANGE_EVENT));
+}
+
+function update(fn: (s: ProgressState) => ProgressState) {
+  write(fn(getProgress()));
+}
+
+export function subscribeProgress(onChange: () => void) {
+  const onStorage = (e: StorageEvent) => {
+    if (e.key === null || e.key === PROGRESS_KEY) onChange();
+  };
+  window.addEventListener(CHANGE_EVENT, onChange);
+  window.addEventListener("storage", onStorage);
+  return () => {
+    window.removeEventListener(CHANGE_EVENT, onChange);
+    window.removeEventListener("storage", onStorage);
+  };
+}
+
+/**
+ * Credits a read of one key idea. Call it once the reader has spent the credit
+ * time on the idea (`useReadCredit` does this). At most one record per idea
+ * per local day is kept, so calling it again the same day changes nothing.
+ * Returns true if this was the first credit for the idea ever.
+ */
+export function recordIdeaRead(
+  idea: string,
+  book: string,
+  at: number = Date.now(),
+): boolean {
+  const day = localDay(at);
+  const s = getProgress();
+  if (s.reads.some((r) => r.idea === idea && r.day === day)) return false;
+  const first = !s.reads.some((r) => r.idea === idea);
+  update((p) => ({ ...p, reads: [...p.reads, { idea, book, at, day }] }));
+  return first;
+}
+
+/** Records one answer to one quiz question. Every answer is kept. */
+export function recordQuizAnswer(
+  answer: Omit<AnswerRecord, "at" | "day"> & { at?: number },
+) {
+  const at = answer.at ?? Date.now();
+  const record: AnswerRecord = { ...answer, at, day: localDay(at) };
+  update((p) => ({ ...p, answers: [...p.answers, record] }));
+}
+
+/** Remembers the page the reader opened last, for "Continue where you left off". */
+export function recordView(view: Omit<ViewRecord, "at"> & { at?: number }) {
+  const at = view.at ?? Date.now();
+  const prev = getProgress().lastViewed;
+  if (prev && prev.href === view.href && at - prev.at < 60_000) return;
+  update((p) => ({ ...p, lastViewed: { ...view, at } }));
+}
+
+/** The last page the reader opened, or null. */
+export function lastViewed(): ViewRecord | null {
+  return getProgress().lastViewed;
+}
+
+/** Review questions due on `today` (the reader's local day by default). */
+export function dueReviews(today: Day = localDay(Date.now())): ReviewCard[] {
+  return dueReviewsFor(getProgress(), today);
+}
+
+/** Marks celebrations ("station:ur", "award:seven-days") as shown. */
+export function markSeen(keys: string[], at: number = Date.now()) {
+  const s = getProgress();
+  const fresh = keys.filter((k) => !(k in s.seen));
+  if (fresh.length === 0) return;
+  update((p) => ({
+    ...p,
+    seen: { ...p.seen, ...Object.fromEntries(fresh.map((k) => [k, at])) },
+  }));
+}
+
+/** Adds an imported copy to what's here (records are combined, nothing is lost). */
+export function combineProgress(incoming: ProgressState) {
+  update((p) => mergeProgress(p, incoming));
+}
+
+/** Replaces this browser's progress with an imported copy. */
+export function replaceProgress(incoming: ProgressState) {
+  write(normalize(incoming));
+}
+
+/** Everything this browser has stored, as a downloadable JSON file's text. */
+export function exportProgress(now: number = Date.now()): string {
+  return toExportFile(getProgress(), now);
+}
+
+/** For tests only. */
+export function _resetStoreForTests() {
+  memoryRaw = null;
+  storageBroken = false;
+  cachedRaw = undefined;
+  cached = EMPTY_PROGRESS;
+  cachedCorrupt = false;
+}

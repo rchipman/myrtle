@@ -1,0 +1,466 @@
+/**
+ * Everything the Journey shows is derived here from the progress records:
+ * XP, the current station, streaks, the spaced-review schedule, quiz scores,
+ * book completion and awards. All functions are pure; `today` is passed in.
+ *
+ * The rules (recorded in docs/DECISIONS.md):
+ *  - Reading credit: READ_CREDIT_SECONDS of the idea on screen in a focused,
+ *    visible tab (counted by `useReadCredit`). First credit per idea: XP.read.
+ *  - Quizzes: XP.firstTry for each question answered right on its first try.
+ *    Retakes never earn quiz XP, so fast clicking earns nothing.
+ *  - Spaced review (Leitner): a miss puts the question in box 1. A right answer
+ *    on or after its due day moves it up a box; right answers before the due day
+ *    change nothing; any miss sends it back to box 1. After box 4 it leaves the
+ *    schedule. Each right answer to a due question earns XP.review.
+ *  - Active days: a day with any read credit or answer. XP.activeDay each.
+ *  - Book complete: every key idea in the book read. XP.bookComplete.
+ */
+import type { Award, Station } from "@/lib/content/schema";
+import { addDays, daysBetween, weekStart, type Day } from "./dates";
+import type { AnswerRecord, ProgressState } from "./model";
+
+export const READ_CREDIT_SECONDS = 20;
+
+export const XP = {
+  read: 10,
+  firstTry: 5,
+  review: 4,
+  activeDay: 2,
+  bookComplete: 25,
+} as const;
+
+/** Days until the next review, for boxes 1–4. */
+export const REVIEW_INTERVALS = [1, 3, 7, 21] as const;
+/** A review answered up to this many days after it fell due is "on time". */
+export const ON_TIME_GRACE_DAYS = 2;
+
+/** What the rules need to know about the content: ids only. */
+export type CatalogBook = {
+  id: string;
+  title: string;
+  ideas: string[];
+  /** Every question in the book's quizzes, idea quizzes and the review quiz. */
+  questions: Array<{ quiz: string; q: string }>;
+};
+export type Catalog = { books: CatalogBook[] };
+
+export const questionKey = (quiz: string, q: string) => `${quiz}/${q}`;
+
+// ---------- days and streaks ----------
+
+/** Every local day with a read credit or an answer, oldest first. */
+export function activeDays(state: ProgressState): Day[] {
+  const days = new Set<Day>();
+  for (const r of state.reads) days.add(r.day);
+  for (const a of state.answers) days.add(a.day);
+  return [...days].sort();
+}
+
+/**
+ * The current streak counts back from today, or from yesterday if today has no
+ * activity yet (a streak isn't broken until a whole day is missed).
+ */
+export function streaks(
+  days: Day[],
+  today: Day,
+): { current: number; longest: number } {
+  const set = new Set(days);
+  let longest = 0;
+  let run = 0;
+  let prev: Day | null = null;
+  for (const d of [...set].sort()) {
+    run = prev !== null && daysBetween(prev, d) === 1 ? run + 1 : 1;
+    longest = Math.max(longest, run);
+    prev = d;
+  }
+  let current = 0;
+  let cursor = set.has(today) ? today : addDays(today, -1);
+  while (set.has(cursor)) {
+    current++;
+    cursor = addDays(cursor, -1);
+  }
+  return { current, longest };
+}
+
+/**
+ * The longest run of consecutive weeks (Monday to Sunday) that each have read
+ * credit on at least `perWeek` different days.
+ */
+export function steadyWeeks(state: ProgressState, perWeek: number): number {
+  const perWeekDays = new Map<Day, Set<Day>>();
+  for (const r of state.reads) {
+    const w = weekStart(r.day);
+    if (!perWeekDays.has(w)) perWeekDays.set(w, new Set());
+    perWeekDays.get(w)!.add(r.day);
+  }
+  const weeks = [...perWeekDays]
+    .filter(([, days]) => days.size >= perWeek)
+    .map(([w]) => w)
+    .sort();
+  let best = 0;
+  let run = 0;
+  let prev: Day | null = null;
+  for (const w of weeks) {
+    run = prev !== null && daysBetween(prev, w) === 7 ? run + 1 : 1;
+    best = Math.max(best, run);
+    prev = w;
+  }
+  return best;
+}
+
+// ---------- spaced review ----------
+
+export type ReviewCard = {
+  quiz: string;
+  q: string;
+  book: string;
+  idea?: string;
+  /** 1–4. */
+  box: number;
+  due: Day;
+};
+
+export type ReviewLog = {
+  /** Questions still in the schedule, by questionKey. */
+  cards: Map<string, ReviewCard>;
+  /** Answers to due questions (right or wrong) given within the grace period. */
+  onTime: number;
+  /** Right answers to due questions; each earns XP.review. */
+  correctReviews: number;
+};
+
+/** Replays every answer in time order to build the Leitner schedule. */
+export function reviewLog(answers: AnswerRecord[]): ReviewLog {
+  const cards = new Map<string, ReviewCard>();
+  let onTime = 0;
+  let correctReviews = 0;
+  const ordered = [...answers].sort((a, b) => a.at - b.at);
+  for (const a of ordered) {
+    const key = questionKey(a.quiz, a.q);
+    const card = cards.get(key);
+    const isDue = card !== undefined && daysBetween(card.due, a.day) >= 0;
+    if (isDue && daysBetween(card.due, a.day) <= ON_TIME_GRACE_DAYS) onTime++;
+    if (!a.correct) {
+      cards.set(key, {
+        quiz: a.quiz,
+        q: a.q,
+        book: a.book,
+        idea: a.idea,
+        box: 1,
+        due: addDays(a.day, REVIEW_INTERVALS[0]),
+      });
+      continue;
+    }
+    if (!card || !isDue) continue;
+    correctReviews++;
+    const box = card.box + 1;
+    if (box > REVIEW_INTERVALS.length) cards.delete(key);
+    else
+      cards.set(key, {
+        ...card,
+        box,
+        due: addDays(a.day, REVIEW_INTERVALS[box - 1]),
+      });
+  }
+  return { cards, onTime, correctReviews };
+}
+
+/** Questions due today or earlier, the longest-waiting first. */
+export function dueReviewsFor(state: ProgressState, today: Day): ReviewCard[] {
+  return [...reviewLog(state.answers).cards.values()]
+    .filter((c) => daysBetween(c.due, today) >= 0)
+    .sort((a, b) => (a.due < b.due ? -1 : a.due > b.due ? 1 : 0));
+}
+
+// ---------- quiz scores ----------
+
+/** The latest answer to each question, by questionKey. */
+export function latestAnswers(
+  answers: AnswerRecord[],
+): Map<string, AnswerRecord> {
+  const latest = new Map<string, AnswerRecord>();
+  for (const a of answers) {
+    const key = questionKey(a.quiz, a.q);
+    const prev = latest.get(key);
+    if (!prev || a.at >= prev.at) latest.set(key, a);
+  }
+  return latest;
+}
+
+/** A quiz's score from the latest answer to each of its questions. */
+export function quizScore(
+  state: ProgressState,
+  quiz: string,
+  questionIds: string[],
+): { answered: number; correct: number; total: number } {
+  const latest = latestAnswers(state.answers);
+  let answered = 0;
+  let correct = 0;
+  for (const q of questionIds) {
+    const a = latest.get(questionKey(quiz, q));
+    if (!a) continue;
+    answered++;
+    if (a.correct) correct++;
+  }
+  return { answered, correct, total: questionIds.length };
+}
+
+// ---------- books ----------
+
+export type BookProgress = {
+  id: string;
+  title: string;
+  ideasRead: number;
+  ideasTotal: number;
+  /** 0–100, whole numbers. */
+  percent: number;
+  complete: boolean;
+  /** Questions whose latest answer is right. */
+  mastered: number;
+  questionsTotal: number;
+  /** 0–100, whole numbers. */
+  mastery: number;
+};
+
+const pct = (n: number, of: number) =>
+  of === 0 ? 0 : Math.floor((n / of) * 100);
+
+export function bookProgress(
+  state: ProgressState,
+  catalog: Catalog,
+): BookProgress[] {
+  const read = new Set(state.reads.map((r) => r.idea));
+  const latest = latestAnswers(state.answers);
+  return catalog.books.map((b) => {
+    const ideasRead = b.ideas.filter((i) => read.has(i)).length;
+    const mastered = b.questions.filter(
+      (x) => latest.get(questionKey(x.quiz, x.q))?.correct,
+    ).length;
+    return {
+      id: b.id,
+      title: b.title,
+      ideasRead,
+      ideasTotal: b.ideas.length,
+      percent: pct(ideasRead, b.ideas.length),
+      complete: b.ideas.length > 0 && ideasRead === b.ideas.length,
+      mastered,
+      questionsTotal: b.questions.length,
+      mastery: pct(mastered, b.questions.length),
+    };
+  });
+}
+
+// ---------- XP ----------
+
+export type XpBreakdown = {
+  reads: number;
+  quizzes: number;
+  reviews: number;
+  days: number;
+  books: number;
+  total: number;
+};
+
+export function xpBreakdown(
+  state: ProgressState,
+  catalog: Catalog,
+): XpBreakdown {
+  const ideasRead = new Set(state.reads.map((r) => r.idea)).size;
+  const firstTry = new Map<string, AnswerRecord>();
+  for (const a of [...state.answers].sort((x, y) => x.at - y.at)) {
+    const key = questionKey(a.quiz, a.q);
+    if (!firstTry.has(key)) firstTry.set(key, a);
+  }
+  const firstTryRight = [...firstTry.values()].filter((a) => a.correct).length;
+  const { correctReviews } = reviewLog(state.answers);
+  const days = activeDays(state).length;
+  const booksDone = bookProgress(state, catalog).filter(
+    (b) => b.complete,
+  ).length;
+  const x = {
+    reads: ideasRead * XP.read,
+    quizzes: firstTryRight * XP.firstTry,
+    reviews: correctReviews * XP.review,
+    days: days * XP.activeDay,
+    books: booksDone * XP.bookComplete,
+  };
+  return {
+    ...x,
+    total: x.reads + x.quizzes + x.reviews + x.days + x.books,
+  };
+}
+
+// ---------- stations ----------
+
+export type StationPosition<S extends Pick<Station, "xp">> = {
+  /** Index into the stations list (stations are in journey order). */
+  index: number;
+  current: S;
+  next: S | null;
+  /** XP still needed for the next station. */
+  toNext: number;
+  /** 0–100 through the stretch between the current and next station. */
+  along: number;
+};
+
+/** The furthest station whose XP the reader has reached. */
+export function stationFor<S extends Pick<Station, "xp">>(
+  xp: number,
+  stations: S[],
+): StationPosition<S> | null {
+  if (stations.length === 0) return null;
+  let index = 0;
+  stations.forEach((s, i) => {
+    if (xp >= s.xp) index = i;
+  });
+  const current = stations[index];
+  const next = stations[index + 1] ?? null;
+  return {
+    index,
+    current,
+    next,
+    toNext: next ? next.xp - xp : 0,
+    along: next ? pct(xp - current.xp, next.xp - current.xp) : 100,
+  };
+}
+
+// ---------- awards ----------
+
+export type AwardFacts = {
+  longestStreak: number;
+  /** steadyWeeks for each daysPerWeek asked for. */
+  steady: (perWeek: number) => number;
+  onTimeReviews: number;
+  completeBooks: Set<string>;
+};
+
+export function isEarned(rule: Award["rule"], f: AwardFacts): boolean {
+  switch (rule.type) {
+    case "streak":
+      return f.longestStreak >= rule.days;
+    case "steady-reader":
+      return f.steady(rule.daysPerWeek) >= rule.weeks;
+    case "faithful-reviewer":
+      return f.onTimeReviews >= rule.reviews;
+    case "book-complete":
+      return f.completeBooks.has(rule.book);
+  }
+}
+
+/** How far along an award is, for a quiet "4 of 7 days" under unearned awards. */
+export function awardProgress(
+  rule: Award["rule"],
+  f: AwardFacts,
+  books: BookProgress[],
+): { have: number; need: number } {
+  switch (rule.type) {
+    case "streak":
+      return { have: Math.min(f.longestStreak, rule.days), need: rule.days };
+    case "steady-reader":
+      return {
+        have: Math.min(f.steady(rule.daysPerWeek), rule.weeks),
+        need: rule.weeks,
+      };
+    case "faithful-reviewer":
+      return {
+        have: Math.min(f.onTimeReviews, rule.reviews),
+        need: rule.reviews,
+      };
+    case "book-complete": {
+      const b = books.find((x) => x.id === rule.book);
+      return { have: b?.ideasRead ?? 0, need: b?.ideasTotal ?? 0 };
+    }
+  }
+}
+
+// ---------- the whole journey ----------
+
+export type JourneySummary<
+  S extends Pick<Station, "id" | "xp">,
+  A extends Pick<Award, "id" | "rule">,
+> = {
+  xp: XpBreakdown;
+  station: StationPosition<S> | null;
+  streak: { current: number; longest: number };
+  days: Day[];
+  books: BookProgress[];
+  due: ReviewCard[];
+  earned: A[];
+  facts: AwardFacts;
+};
+
+export function summarize<
+  S extends Pick<Station, "id" | "xp">,
+  A extends Pick<Award, "id" | "rule">,
+>(
+  state: ProgressState,
+  catalog: Catalog,
+  stations: S[],
+  awards: A[],
+  today: Day,
+): JourneySummary<S, A> {
+  const xp = xpBreakdown(state, catalog);
+  const days = activeDays(state);
+  const streak = streaks(days, today);
+  const books = bookProgress(state, catalog);
+  const steadyCache = new Map<number, number>();
+  const facts: AwardFacts = {
+    longestStreak: streak.longest,
+    steady: (perWeek) => {
+      if (!steadyCache.has(perWeek))
+        steadyCache.set(perWeek, steadyWeeks(state, perWeek));
+      return steadyCache.get(perWeek)!;
+    },
+    onTimeReviews: reviewLog(state.answers).onTime,
+    completeBooks: new Set(books.filter((b) => b.complete).map((b) => b.id)),
+  };
+  return {
+    xp,
+    station: stationFor(xp.total, stations),
+    streak,
+    days,
+    books,
+    due: dueReviewsFor(state, today),
+    earned: awards.filter((a) => isEarned(a.rule, facts)),
+    facts,
+  };
+}
+
+/** Celebration keys for what's been reached but not yet celebrated. The first station is never celebrated. */
+export function pendingCelebrations(
+  summary: {
+    station: { index: number } | null;
+    earned: Array<{ id: string }>;
+  },
+  stations: Array<{ id: string }>,
+  seen: Record<string, number>,
+): { stations: string[]; awards: string[] } {
+  const reached = summary.station
+    ? stations.slice(1, summary.station.index + 1)
+    : [];
+  return {
+    stations: reached
+      .map((s) => s.id)
+      .filter((id) => !(`station:${id}` in seen)),
+    awards: summary.earned
+      .map((a) => a.id)
+      .filter((id) => !(`award:${id}` in seen)),
+  };
+}
+
+/** Every celebration key the summary has reached, for marking an import as already seen. */
+export function reachedKeys(
+  summary: {
+    station: { index: number } | null;
+    earned: Array<{ id: string }>;
+  },
+  stations: Array<{ id: string }>,
+): string[] {
+  const reached = summary.station
+    ? stations.slice(0, summary.station.index + 1)
+    : [];
+  return [
+    ...reached.map((s) => `station:${s.id}`),
+    ...summary.earned.map((a) => `award:${a.id}`),
+  ];
+}
