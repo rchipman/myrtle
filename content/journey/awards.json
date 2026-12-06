@@ -98,11 +98,10 @@
       "type": "book-complete",
       "book": "genesis"
     },
-    "summary": "Read all 50 chapters of Genesis and its key ideas, answer its quizzes, then reflect.",
+    "summary": "Read every key idea in Genesis.",
     "meaning": [
       "Genesis runs from the first garden to a family settled in Egypt. At its center is a promise made to Abram under a night sky: more descendants than he could count."
     ],
-    "reflect": "Genesis runs from creation to a family in Egypt. Where did you see God keep his promises along the way?",
     "quote": {
       "ref": "Gen 15:5",
       "translation": "BSB",
@@ -111,14 +110,210 @@
     "status": "draft"
   },
   {
-    "id": "exodus-complete",
-    "title": "Be still",
+    "id": "ruth-complete",
+    "title": "The gleaner's sheaf",
     "kind": "book",
     "rule": {
       "type": "book-complete",
+      "book": "ruth"
+    },
+    "summary": "Read every key idea in Ruth.",
+    "meaning": [
+      "Ruth gathered the grain the harvesters left behind, as Israel's law allowed the poor and the foreigner to do. A few handfuls in a field became the start of a family line that leads to David."
+    ],
+    "quote": {
+      "ref": "Ruth 2:2",
+      "translation": "BSB",
+      "text": "And Ruth the Moabitess said to Naomi, “Please let me go into the fields and glean heads of grain after someone in whose sight I may find favor.”"
+    },
+    "status": "draft"
+  },
+  {
+    "id": "mark-complete",
+    "title": "Along the road",
+    "kind": "book",
+    "rule": {
+      "type": "book-complete",
+      "book": "mark"
+    },
+    "summary": "Read every key idea in Mark.",
+    "meaning": [
+      "Mark tells the story of Jesus at a quick pace, and much of it happens on the road. Bartimaeus, once blind, ends his story by following Jesus along the way to Jerusalem."
+    ],
+    "quote": {
+      "ref": "Mark 10:52",
+      "translation": "BSB",
+      "text": "“Go,” said Jesus, “your faith has healed you.” And immediately he received his sight and followed Jesus along the road."
+    },
+    "status": "draft"
+  },
+  {
+    "id": "romans-complete",
+    "title": "Grafted in",
+    "kind": "book",
+    "rule": {
+      "type": "book-complete",
+      "book": "romans"
+    },
+    "summary": "Read every key idea in Romans.",
+    "meaning": [
+      "Paul wrote Romans to a church he had not yet visited. In one picture he describes people from the nations as wild olive shoots grafted into an old tree, fed by the same root."
+    ],
+    "quote": {
+      "ref": "Rom 11:17",
+      "translation": "BSB",
+      "text": "Now if some branches have been broken off, and you, a wild olive shoot, have been grafted in among the others to share in the nourishment of the olive root,"
+    },
+    "status": "draft"
+  },
+  {
+    "id": "genesis-1-11",
+    "title": "Beginnings",
+    "kind": "bookmark",
+    "rule": {
+      "type": "bible-arc",
+      "book": "genesis",
+      "from": 1,
+      "to": 11
+    },
+    "summary": "Read Genesis 1–11, then reflect.",
+    "meaning": [
+      "Creation, the fall, the flood and the tower of Babel. God makes a good world, and people turn away from him."
+    ],
+    "reflect": "Genesis begins with a world God called very good. Where do you still see that goodness?",
+    "status": "draft"
+  },
+  {
+    "id": "genesis-12-25",
+    "title": "Abraham's journey",
+    "kind": "bookmark",
+    "rule": {
+      "type": "bible-arc",
+      "book": "genesis",
+      "from": 12,
+      "to": 25
+    },
+    "summary": "Read Genesis 12–25, then reflect.",
+    "meaning": [
+      "God calls Abraham to leave home and promises to bless every nation through his family."
+    ],
+    "reflect": "Abraham set out without knowing where he was going. Where is God asking you to trust him with the next step?",
+    "status": "draft"
+  },
+  {
+    "id": "genesis-26-36",
+    "title": "Isaac and Jacob",
+    "kind": "bookmark",
+    "rule": {
+      "type": "bible-arc",
+      "book": "genesis",
+      "from": 26,
+      "to": 36
+    },
+    "summary": "Read Genesis 26–36, then reflect.",
+    "meaning": [
+      "The promise passes to Isaac, then to Jacob, a schemer who wrestles with God and is given a new name."
+    ],
+    "reflect": "Jacob wrestled with God and came away with a new name. What are you wrestling with God about?",
+    "status": "draft"
+  },
+  {
+    "id": "genesis-37-50",
+    "title": "Joseph",
+    "kind": "bookmark",
+    "rule": {
+      "type": "bible-arc",
+      "book": "genesis",
+      "from": 37,
+      "to": 50
+    },
+    "summary": "Read Genesis 37–50, then reflect.",
+    "meaning": [
+      "Sold by his brothers, Joseph rises in Egypt and saves the family who wronged him."
+    ],
+    "reflect": "Joseph told his brothers that God meant it for good. Where have you seen God bring good out of something hard?",
+    "status": "draft"
+  },
+  {
+    "id": "genesis-read",
+    "title": "In the beginning",
+    "kind": "bookmark",
+    "rule": {
+      "type": "bible-book",
+      "book": "genesis"
+    },
+    "summary": "Read all 50 chapters of Genesis, then write a closing reflection.",
+    "meaning": [
+      "Genesis runs from the creation of the world to one family in Egypt. Again and again people fail, and again and again God keeps his promise to bless all nations through Abraham's family."
+    ],
+    "reflect": "Genesis runs from creation to a family in Egypt. Where did you see God keep his promises along the way?",
+    "quote": {
+      "ref": "Genesis 1:1",
+      "translation": "BSB",
+      "text": "In the beginning God created the heavens and the earth."
+    },
+    "status": "draft"
+  },
+  {
+    "id": "exodus-1-15",
+    "title": "Out of Egypt",
+    "kind": "bookmark",
+    "rule": {
+      "type": "bible-arc",
+      "book": "exodus",
+      "from": 1,
+      "to": 15
+    },
+    "summary": "Read Exodus 1–15, then reflect.",
+    "meaning": [
+      "God hears his people's cry, calls Moses from a burning bush, and leads Israel out through the sea."
+    ],
+    "reflect": "God told Moses he had heard his people's cry. What would you like God to hear from you?",
+    "status": "draft"
+  },
+  {
+    "id": "exodus-16-24",
+    "title": "At the mountain",
+    "kind": "bookmark",
+    "rule": {
+      "type": "bible-arc",
+      "book": "exodus",
+      "from": 16,
+      "to": 24
+    },
+    "summary": "Read Exodus 16–24, then reflect.",
+    "meaning": [
+      "In the wilderness God feeds his people, then meets them at Sinai and gives the Ten Commandments."
+    ],
+    "reflect": "The commandments came after the rescue, not before. Why do you think that order matters?",
+    "status": "draft"
+  },
+  {
+    "id": "exodus-25-40",
+    "title": "A dwelling place",
+    "kind": "bookmark",
+    "rule": {
+      "type": "bible-arc",
+      "book": "exodus",
+      "from": 25,
+      "to": 40
+    },
+    "summary": "Read Exodus 25–40, then reflect.",
+    "meaning": [
+      "God gives plans for the tabernacle, forgives the golden calf, and fills the tent with his glory."
+    ],
+    "reflect": "God chose to live among his people even after the golden calf. What does that show you about him?",
+    "status": "draft"
+  },
+  {
+    "id": "exodus-read",
+    "title": "Be still",
+    "kind": "bookmark",
+    "rule": {
+      "type": "bible-book",
       "book": "exodus"
     },
-    "summary": "Read all 40 chapters of Exodus and its key ideas, answer its quizzes, then reflect.",
+    "summary": "Read all 40 chapters of Exodus, then write a closing reflection.",
     "meaning": [
       "Exodus is the story of a people carried out of slavery by a God who hears their cry, then taught at Sinai how to live as his own. At the sea, God makes a way where there was none."
     ],
@@ -131,14 +326,48 @@
     "status": "draft"
   },
   {
-    "id": "leviticus-complete",
-    "title": "Set apart",
-    "kind": "book",
+    "id": "leviticus-1-16",
+    "title": "Offerings and atonement",
+    "kind": "bookmark",
     "rule": {
-      "type": "book-complete",
+      "type": "bible-arc",
+      "book": "leviticus",
+      "from": 1,
+      "to": 16
+    },
+    "summary": "Read Leviticus 1–16, then reflect.",
+    "meaning": [
+      "Offerings, priests, clean and unclean, and at the centre the Day of Atonement."
+    ],
+    "reflect": "Leviticus shows that coming near to God needs a way to deal with sin. How does that help you understand Jesus?",
+    "status": "draft"
+  },
+  {
+    "id": "leviticus-17-27",
+    "title": "A holy life",
+    "kind": "bookmark",
+    "rule": {
+      "type": "bible-arc",
+      "book": "leviticus",
+      "from": 17,
+      "to": 27
+    },
+    "summary": "Read Leviticus 17–27, then reflect.",
+    "meaning": [
+      "God calls Israel to be holy in daily life, from feast days to love for their neighbour."
+    ],
+    "reflect": "Love your neighbour as yourself first appears here. Who is the neighbour you find hardest to love?",
+    "status": "draft"
+  },
+  {
+    "id": "leviticus-read",
+    "title": "Set apart",
+    "kind": "bookmark",
+    "rule": {
+      "type": "bible-book",
       "book": "leviticus"
     },
-    "summary": "Read all 27 chapters of Leviticus and its key ideas, answer its quizzes, then reflect.",
+    "summary": "Read all 27 chapters of Leviticus, then write a closing reflection.",
     "meaning": [
       "Leviticus teaches a forgiven people how to live near a holy God: offerings for sin, a Day of Atonement, and a call to love your neighbour as yourself. Every ritual asks how God can dwell among his people."
     ],
@@ -151,11 +380,62 @@
     "status": "draft"
   },
   {
-    "id": "numbers-complete",
-    "title": "The blessing",
-    "kind": "book",
+    "id": "numbers-1-10",
+    "title": "Around the tent",
+    "kind": "bookmark",
     "rule": {
-      "type": "book-complete",
+      "type": "bible-arc",
+      "book": "numbers",
+      "from": 1,
+      "to": 10
+    },
+    "summary": "Read Numbers 1–10, then reflect.",
+    "meaning": [
+      "Israel is counted and camps around the tabernacle, ready to set out from Sinai."
+    ],
+    "reflect": "Israel camped with God's tent at the centre. What sits at the centre of your days?",
+    "status": "draft"
+  },
+  {
+    "id": "numbers-11-25",
+    "title": "Wandering",
+    "kind": "bookmark",
+    "rule": {
+      "type": "bible-arc",
+      "book": "numbers",
+      "from": 11,
+      "to": 25
+    },
+    "summary": "Read Numbers 11–25, then reflect.",
+    "meaning": [
+      "The people grumble, refuse to enter the land, and wander for forty years."
+    ],
+    "reflect": "Israel turned back at the edge of the promised land out of fear. Where does fear hold you back?",
+    "status": "draft"
+  },
+  {
+    "id": "numbers-26-36",
+    "title": "A new generation",
+    "kind": "bookmark",
+    "rule": {
+      "type": "bible-arc",
+      "book": "numbers",
+      "from": 26,
+      "to": 36
+    },
+    "summary": "Read Numbers 26–36, then reflect.",
+    "meaning": [
+      "A new generation is counted and made ready to enter the land."
+    ],
+    "reflect": "A new generation got a fresh start. Where would you like a fresh start?",
+    "status": "draft"
+  },
+  {
+    "id": "numbers-read",
+    "title": "The blessing",
+    "kind": "bookmark",
+    "rule": {
+      "type": "bible-book",
       "book": "numbers"
     },
     "summary": "Read all 36 chapters of Numbers, then write a closing reflection.",
@@ -171,14 +451,65 @@
     "status": "draft"
   },
   {
-    "id": "deuteronomy-complete",
-    "title": "With all your heart",
-    "kind": "book",
+    "id": "deuteronomy-1-11",
+    "title": "Remember",
+    "kind": "bookmark",
     "rule": {
-      "type": "book-complete",
+      "type": "bible-arc",
+      "book": "deuteronomy",
+      "from": 1,
+      "to": 11
+    },
+    "summary": "Read Deuteronomy 1–11, then reflect.",
+    "meaning": [
+      "Moses retells the journey and calls Israel to love the LORD with all their heart."
+    ],
+    "reflect": "Moses keeps saying remember. What do you most need to remember about God this week?",
+    "status": "draft"
+  },
+  {
+    "id": "deuteronomy-12-26",
+    "title": "Life in the land",
+    "kind": "bookmark",
+    "rule": {
+      "type": "bible-arc",
+      "book": "deuteronomy",
+      "from": 12,
+      "to": 26
+    },
+    "summary": "Read Deuteronomy 12–26, then reflect.",
+    "meaning": [
+      "Laws for life in the land: worship, justice, and care for the poor and the stranger."
+    ],
+    "reflect": "Many of these laws protect the poor, the widow and the stranger. Who could you care for this week?",
+    "status": "draft"
+  },
+  {
+    "id": "deuteronomy-27-34",
+    "title": "Choose life",
+    "kind": "bookmark",
+    "rule": {
+      "type": "bible-arc",
+      "book": "deuteronomy",
+      "from": 27,
+      "to": 34
+    },
+    "summary": "Read Deuteronomy 27–34, then reflect.",
+    "meaning": [
+      "Blessings and curses, a call to choose life, and the death of Moses within sight of the land."
+    ],
+    "reflect": "Moses tells Israel to choose life. What choice in front of you would choose life?",
+    "status": "draft"
+  },
+  {
+    "id": "deuteronomy-read",
+    "title": "With all your heart",
+    "kind": "bookmark",
+    "rule": {
+      "type": "bible-book",
       "book": "deuteronomy"
     },
-    "summary": "Read all 34 chapters of Deuteronomy and its key ideas, answer its quizzes, then reflect.",
+    "summary": "Read all 34 chapters of Deuteronomy, then write a closing reflection.",
     "meaning": [
       "On the edge of the promised land, Moses reminds a new generation who God is and what he has done, and calls them to love him with everything. Jesus named this the greatest commandment."
     ],
@@ -191,11 +522,45 @@
     "status": "draft"
   },
   {
-    "id": "joshua-complete",
-    "title": "Strong and courageous",
-    "kind": "book",
+    "id": "joshua-1-12",
+    "title": "Into the land",
+    "kind": "bookmark",
     "rule": {
-      "type": "book-complete",
+      "type": "bible-arc",
+      "book": "joshua",
+      "from": 1,
+      "to": 12
+    },
+    "summary": "Read Joshua 1–12, then reflect.",
+    "meaning": [
+      "Israel crosses the Jordan, the walls of Jericho fall, and the land is won."
+    ],
+    "reflect": "The walls of Jericho fell after the people simply obeyed. Where is God asking for simple obedience from you?",
+    "status": "draft"
+  },
+  {
+    "id": "joshua-13-24",
+    "title": "Every promise kept",
+    "kind": "bookmark",
+    "rule": {
+      "type": "bible-arc",
+      "book": "joshua",
+      "from": 13,
+      "to": 24
+    },
+    "summary": "Read Joshua 13–24, then reflect.",
+    "meaning": [
+      "The land is shared among the tribes, and Joshua calls Israel to serve the LORD."
+    ],
+    "reflect": "Joshua said that he and his house would serve the LORD. What would that look like in your home?",
+    "status": "draft"
+  },
+  {
+    "id": "joshua-read",
+    "title": "Strong and courageous",
+    "kind": "bookmark",
+    "rule": {
+      "type": "bible-book",
       "book": "joshua"
     },
     "summary": "Read all 24 chapters of Joshua, then write a closing reflection.",
@@ -211,11 +576,45 @@
     "status": "draft"
   },
   {
-    "id": "judges-complete",
-    "title": "No king in Israel",
-    "kind": "book",
+    "id": "judges-1-16",
+    "title": "Deliverers",
+    "kind": "bookmark",
     "rule": {
-      "type": "book-complete",
+      "type": "bible-arc",
+      "book": "judges",
+      "from": 1,
+      "to": 16
+    },
+    "summary": "Read Judges 1–16, then reflect.",
+    "meaning": [
+      "Israel forgets God and is rescued again and again, through Deborah, Gideon and Samson."
+    ],
+    "reflect": "God used fearful Gideon and flawed Samson. What does that tell you about who God can use?",
+    "status": "draft"
+  },
+  {
+    "id": "judges-17-21",
+    "title": "In their own eyes",
+    "kind": "bookmark",
+    "rule": {
+      "type": "bible-arc",
+      "book": "judges",
+      "from": 17,
+      "to": 21
+    },
+    "summary": "Read Judges 17–21, then reflect.",
+    "meaning": [
+      "The book ends in chaos, with everyone doing what seemed right to them."
+    ],
+    "reflect": "Judges ends with everyone doing what seemed right to them. Where do you need God's wisdom more than your own?",
+    "status": "draft"
+  },
+  {
+    "id": "judges-read",
+    "title": "No king in Israel",
+    "kind": "bookmark",
+    "rule": {
+      "type": "bible-book",
       "book": "judges"
     },
     "summary": "Read all 21 chapters of Judges, then write a closing reflection.",
@@ -231,31 +630,82 @@
     "status": "draft"
   },
   {
-    "id": "ruth-complete",
-    "title": "The gleaner's sheaf",
-    "kind": "book",
+    "id": "ruth-read",
+    "title": "Wherever you go",
+    "kind": "bookmark",
     "rule": {
-      "type": "book-complete",
+      "type": "bible-book",
       "book": "ruth"
     },
-    "summary": "Read all 4 chapters of Ruth and its key ideas, answer its quizzes, then reflect.",
+    "summary": "Read all 4 chapters of Ruth, then write a closing reflection.",
     "meaning": [
-      "Ruth gathered the grain the harvesters left behind, as Israel's law allowed the poor and the foreigner to do. A few handfuls in a field became the start of a family line that leads to David."
+      "In four short chapters, a widow from Moab chooses Naomi's people and Naomi's God. Her loyalty leads to a barley field, a kinsman-redeemer, and a baby who will be King David's grandfather."
     ],
     "reflect": "Ruth's quiet loyalty became part of a much bigger story. Where might small faithfulness matter in your life?",
     "quote": {
-      "ref": "Ruth 2:2",
+      "ref": "Ruth 1:16",
       "translation": "BSB",
-      "text": "And Ruth the Moabitess said to Naomi, “Please let me go into the fields and glean heads of grain after someone in whose sight I may find favor.”"
+      "text": "wherever you go, I will go"
     },
     "status": "draft"
   },
   {
-    "id": "1-samuel-complete",
-    "title": "The Lord sees the heart",
-    "kind": "book",
+    "id": "1-samuel-1-7",
+    "title": "Speak, LORD",
+    "kind": "bookmark",
     "rule": {
-      "type": "book-complete",
+      "type": "bible-arc",
+      "book": "1-samuel",
+      "from": 1,
+      "to": 7
+    },
+    "summary": "Read 1 Samuel 1–7, then reflect.",
+    "meaning": [
+      "Hannah prays for a son, the boy Samuel hears God's voice, and the ark is lost and returned."
+    ],
+    "reflect": "Samuel said, Speak, for Your servant is listening. How could you listen for God this week?",
+    "status": "draft"
+  },
+  {
+    "id": "1-samuel-8-15",
+    "title": "A king like the nations",
+    "kind": "bookmark",
+    "rule": {
+      "type": "bible-arc",
+      "book": "1-samuel",
+      "from": 8,
+      "to": 15
+    },
+    "summary": "Read 1 Samuel 8–15, then reflect.",
+    "meaning": [
+      "Israel asks for a king, and Saul is chosen, then rejected for not obeying."
+    ],
+    "reflect": "Saul cared more about what people thought than what God said. When do you feel that pull?",
+    "status": "draft"
+  },
+  {
+    "id": "1-samuel-16-31",
+    "title": "David and Saul",
+    "kind": "bookmark",
+    "rule": {
+      "type": "bible-arc",
+      "book": "1-samuel",
+      "from": 16,
+      "to": 31
+    },
+    "summary": "Read 1 Samuel 16–31, then reflect.",
+    "meaning": [
+      "David is anointed, defeats Goliath, and runs from a jealous Saul whom he refuses to harm."
+    ],
+    "reflect": "David spared Saul twice when he could have taken revenge. Is there anyone you need to leave to God?",
+    "status": "draft"
+  },
+  {
+    "id": "1-samuel-read",
+    "title": "The Lord sees the heart",
+    "kind": "bookmark",
+    "rule": {
+      "type": "bible-book",
       "book": "1-samuel"
     },
     "summary": "Read all 31 chapters of 1 Samuel, then write a closing reflection.",
@@ -271,14 +721,48 @@
     "status": "draft"
   },
   {
-    "id": "2-samuel-complete",
-    "title": "A house forever",
-    "kind": "book",
+    "id": "2-samuel-1-10",
+    "title": "David's kingdom",
+    "kind": "bookmark",
     "rule": {
-      "type": "book-complete",
+      "type": "bible-arc",
+      "book": "2-samuel",
+      "from": 1,
+      "to": 10
+    },
+    "summary": "Read 2 Samuel 1–10, then reflect.",
+    "meaning": [
+      "David becomes king of all Israel, brings the ark to Jerusalem, and receives God's promise."
+    ],
+    "reflect": "God promised David a house that would last forever. Which of God's promises do you lean on?",
+    "status": "draft"
+  },
+  {
+    "id": "2-samuel-11-24",
+    "title": "You are the man",
+    "kind": "bookmark",
+    "rule": {
+      "type": "bible-arc",
+      "book": "2-samuel",
+      "from": 11,
+      "to": 24
+    },
+    "summary": "Read 2 Samuel 11–24, then reflect.",
+    "meaning": [
+      "David sins with Bathsheba, repents, and lives with the grief that follows in his family."
+    ],
+    "reflect": "Nathan's words brought David to repentance. How do you respond when someone shows you a wrong?",
+    "status": "draft"
+  },
+  {
+    "id": "2-samuel-read",
+    "title": "A house forever",
+    "kind": "bookmark",
+    "rule": {
+      "type": "bible-book",
       "book": "2-samuel"
     },
-    "summary": "Read all 24 chapters of 2 Samuel and its key ideas, answer its quizzes, then reflect.",
+    "summary": "Read all 24 chapters of 2 Samuel, then write a closing reflection.",
     "meaning": [
       "David becomes king, brings the ark to Jerusalem, and receives God's promise of a kingdom that will last forever. He also falls badly, and the book is honest about the cost. The promise holds anyway, and points ahead to Jesus."
     ],
@@ -291,11 +775,62 @@
     "status": "draft"
   },
   {
-    "id": "1-kings-complete",
-    "title": "A still, small voice",
-    "kind": "book",
+    "id": "1-kings-1-11",
+    "title": "Solomon",
+    "kind": "bookmark",
     "rule": {
-      "type": "book-complete",
+      "type": "bible-arc",
+      "book": "1-kings",
+      "from": 1,
+      "to": 11
+    },
+    "summary": "Read 1 Kings 1–11, then reflect.",
+    "meaning": [
+      "Solomon asks for wisdom, builds the temple, then turns his heart to other gods."
+    ],
+    "reflect": "Solomon asked God for wisdom above riches. What would you ask God for?",
+    "status": "draft"
+  },
+  {
+    "id": "1-kings-12-16",
+    "title": "A kingdom divided",
+    "kind": "bookmark",
+    "rule": {
+      "type": "bible-arc",
+      "book": "1-kings",
+      "from": 12,
+      "to": 16
+    },
+    "summary": "Read 1 Kings 12–16, then reflect.",
+    "meaning": [
+      "The kingdom splits in two, and king after king leads the people astray."
+    ],
+    "reflect": "One harsh answer split the kingdom. Where could a gentle answer make a difference for you?",
+    "status": "draft"
+  },
+  {
+    "id": "1-kings-17-22",
+    "title": "Elijah",
+    "kind": "bookmark",
+    "rule": {
+      "type": "bible-arc",
+      "book": "1-kings",
+      "from": 17,
+      "to": 22
+    },
+    "summary": "Read 1 Kings 17–22, then reflect.",
+    "meaning": [
+      "Elijah is fed by ravens, faces the prophets of Baal, and hears God's quiet voice."
+    ],
+    "reflect": "After his great victory, Elijah was tired and afraid, and God fed him and let him rest. How do you rest?",
+    "status": "draft"
+  },
+  {
+    "id": "1-kings-read",
+    "title": "A still, small voice",
+    "kind": "bookmark",
+    "rule": {
+      "type": "bible-book",
       "book": "1-kings"
     },
     "summary": "Read all 22 chapters of 1 Kings, then write a closing reflection.",
@@ -311,11 +846,62 @@
     "status": "draft"
   },
   {
-    "id": "2-kings-complete",
-    "title": "Open his eyes",
-    "kind": "book",
+    "id": "2-kings-1-13",
+    "title": "Elisha",
+    "kind": "bookmark",
     "rule": {
-      "type": "book-complete",
+      "type": "bible-arc",
+      "book": "2-kings",
+      "from": 1,
+      "to": 13
+    },
+    "summary": "Read 2 Kings 1–13, then reflect.",
+    "meaning": [
+      "Elisha takes up Elijah's cloak and shows God's care in miracles great and small."
+    ],
+    "reflect": "Many of Elisha's miracles meet ordinary needs: oil, bread, a lost axe head. What ordinary need could you bring to God?",
+    "status": "draft"
+  },
+  {
+    "id": "2-kings-14-17",
+    "title": "The fall of Israel",
+    "kind": "bookmark",
+    "rule": {
+      "type": "bible-arc",
+      "book": "2-kings",
+      "from": 14,
+      "to": 17
+    },
+    "summary": "Read 2 Kings 14–17, then reflect.",
+    "meaning": [
+      "The northern kingdom keeps turning from God and is carried away by Assyria."
+    ],
+    "reflect": "Israel was warned again and again. What warning have you been slow to listen to?",
+    "status": "draft"
+  },
+  {
+    "id": "2-kings-18-25",
+    "title": "The fall of Judah",
+    "kind": "bookmark",
+    "rule": {
+      "type": "bible-arc",
+      "book": "2-kings",
+      "from": 18,
+      "to": 25
+    },
+    "summary": "Read 2 Kings 18–25, then reflect.",
+    "meaning": [
+      "Hezekiah and Josiah turn back to God, but Judah falls and Jerusalem goes into exile."
+    ],
+    "reflect": "Josiah heard God's word read and tore his robes. How does reading Scripture move you?",
+    "status": "draft"
+  },
+  {
+    "id": "2-kings-read",
+    "title": "Open his eyes",
+    "kind": "bookmark",
+    "rule": {
+      "type": "bible-book",
       "book": "2-kings"
     },
     "summary": "Read all 25 chapters of 2 Kings, then write a closing reflection.",
@@ -331,11 +917,45 @@
     "status": "draft"
   },
   {
-    "id": "1-chronicles-complete",
-    "title": "His love endures",
-    "kind": "book",
+    "id": "1-chronicles-1-9",
+    "title": "Every name",
+    "kind": "bookmark",
     "rule": {
-      "type": "book-complete",
+      "type": "bible-arc",
+      "book": "1-chronicles",
+      "from": 1,
+      "to": 9
+    },
+    "summary": "Read 1 Chronicles 1–9, then reflect.",
+    "meaning": [
+      "Long family lines run from Adam to the exiles who came home."
+    ],
+    "reflect": "These lists remember thousands of names. What does it mean to you to be known by name?",
+    "status": "draft"
+  },
+  {
+    "id": "1-chronicles-10-29",
+    "title": "David and worship",
+    "kind": "bookmark",
+    "rule": {
+      "type": "bible-arc",
+      "book": "1-chronicles",
+      "from": 10,
+      "to": 29
+    },
+    "summary": "Read 1 Chronicles 10–29, then reflect.",
+    "meaning": [
+      "David's reign, told with a focus on the ark, worship and plans for the temple."
+    ],
+    "reflect": "David gave freely for God's house and said everything comes from God. What has God given you to share?",
+    "status": "draft"
+  },
+  {
+    "id": "1-chronicles-read",
+    "title": "His love endures",
+    "kind": "bookmark",
+    "rule": {
+      "type": "bible-book",
       "book": "1-chronicles"
     },
     "summary": "Read all 29 chapters of 1 Chronicles, then write a closing reflection.",
@@ -351,11 +971,45 @@
     "status": "draft"
   },
   {
-    "id": "2-chronicles-complete",
-    "title": "Humble themselves and pray",
-    "kind": "book",
+    "id": "2-chronicles-1-9",
+    "title": "Solomon's temple",
+    "kind": "bookmark",
     "rule": {
-      "type": "book-complete",
+      "type": "bible-arc",
+      "book": "2-chronicles",
+      "from": 1,
+      "to": 9
+    },
+    "summary": "Read 2 Chronicles 1–9, then reflect.",
+    "meaning": [
+      "Solomon builds the temple, and God's glory fills it."
+    ],
+    "reflect": "Solomon prayed that God would hear every prayer made toward his house. Where do you go to pray?",
+    "status": "draft"
+  },
+  {
+    "id": "2-chronicles-10-36",
+    "title": "The kings of Judah",
+    "kind": "bookmark",
+    "rule": {
+      "type": "bible-arc",
+      "book": "2-chronicles",
+      "from": 10,
+      "to": 36
+    },
+    "summary": "Read 2 Chronicles 10–36, then reflect.",
+    "meaning": [
+      "Each king of Judah is measured by whether he seeks God, until the exile and the call to return."
+    ],
+    "reflect": "Kings who sought God found help. What does seeking God look like for you today?",
+    "status": "draft"
+  },
+  {
+    "id": "2-chronicles-read",
+    "title": "Humble themselves and pray",
+    "kind": "bookmark",
+    "rule": {
+      "type": "bible-book",
       "book": "2-chronicles"
     },
     "summary": "Read all 36 chapters of 2 Chronicles, then write a closing reflection.",
@@ -371,11 +1025,11 @@
     "status": "draft"
   },
   {
-    "id": "ezra-complete",
+    "id": "ezra-read",
     "title": "Set his heart",
-    "kind": "book",
+    "kind": "bookmark",
     "rule": {
-      "type": "book-complete",
+      "type": "bible-book",
       "book": "ezra"
     },
     "summary": "Read all 10 chapters of Ezra, then write a closing reflection.",
@@ -391,11 +1045,11 @@
     "status": "draft"
   },
   {
-    "id": "nehemiah-complete",
+    "id": "nehemiah-read",
     "title": "The joy of the LORD",
-    "kind": "book",
+    "kind": "bookmark",
     "rule": {
-      "type": "book-complete",
+      "type": "bible-book",
       "book": "nehemiah"
     },
     "summary": "Read all 13 chapters of Nehemiah, then write a closing reflection.",
@@ -411,11 +1065,11 @@
     "status": "draft"
   },
   {
-    "id": "esther-complete",
+    "id": "esther-read",
     "title": "For such a time as this",
-    "kind": "book",
+    "kind": "bookmark",
     "rule": {
-      "type": "book-complete",
+      "type": "bible-book",
       "book": "esther"
     },
     "summary": "Read all 10 chapters of Esther, then write a closing reflection.",
@@ -431,11 +1085,62 @@
     "status": "draft"
   },
   {
-    "id": "job-complete",
-    "title": "My Redeemer lives",
-    "kind": "book",
+    "id": "job-1-3",
+    "title": "Everything lost",
+    "kind": "bookmark",
     "rule": {
-      "type": "book-complete",
+      "type": "bible-arc",
+      "book": "job",
+      "from": 1,
+      "to": 3
+    },
+    "summary": "Read Job 1–3, then reflect.",
+    "meaning": [
+      "Job loses his children, his wealth and his health, and sits in grief."
+    ],
+    "reflect": "Job grieved honestly before God. What do you need to be honest with God about?",
+    "status": "draft"
+  },
+  {
+    "id": "job-4-37",
+    "title": "The friends speak",
+    "kind": "bookmark",
+    "rule": {
+      "type": "bible-arc",
+      "book": "job",
+      "from": 4,
+      "to": 37
+    },
+    "summary": "Read Job 4–37, then reflect.",
+    "meaning": [
+      "Job's friends say suffering must be punishment, and Job protests that he is innocent."
+    ],
+    "reflect": "Job's friends had easy answers that were wrong. How can you comfort someone without easy answers?",
+    "status": "draft"
+  },
+  {
+    "id": "job-38-42",
+    "title": "Out of the whirlwind",
+    "kind": "bookmark",
+    "rule": {
+      "type": "bible-arc",
+      "book": "job",
+      "from": 38,
+      "to": 42
+    },
+    "summary": "Read Job 38–42, then reflect.",
+    "meaning": [
+      "God answers Job from the storm, and Job's fortunes are restored."
+    ],
+    "reflect": "God answered Job with himself, not an explanation. What does it mean to trust God without every answer?",
+    "status": "draft"
+  },
+  {
+    "id": "job-read",
+    "title": "My Redeemer lives",
+    "kind": "bookmark",
+    "rule": {
+      "type": "bible-book",
       "book": "job"
     },
     "summary": "Read all 42 chapters of Job, then write a closing reflection.",
@@ -451,14 +1156,99 @@
     "status": "draft"
   },
   {
-    "id": "psalms-complete",
-    "title": "My shepherd",
-    "kind": "book",
+    "id": "psalms-1-41",
+    "title": "Book One",
+    "kind": "bookmark",
     "rule": {
-      "type": "book-complete",
+      "type": "bible-arc",
+      "book": "psalms",
+      "from": 1,
+      "to": 41
+    },
+    "summary": "Read Psalms 1–41, then reflect.",
+    "meaning": [
+      "The first book of Psalms, mostly David's prayers, including the shepherd psalm."
+    ],
+    "reflect": "Which psalm in Book One gave you words for your own prayer?",
+    "status": "draft"
+  },
+  {
+    "id": "psalms-42-72",
+    "title": "Book Two",
+    "kind": "bookmark",
+    "rule": {
+      "type": "bible-arc",
+      "book": "psalms",
+      "from": 42,
+      "to": 72
+    },
+    "summary": "Read Psalms 42–72, then reflect.",
+    "meaning": [
+      "Psalms of longing and repentance, including David's prayer after his sin."
+    ],
+    "reflect": "Psalm 42 longs for God like a deer longs for water. When have you felt that longing?",
+    "status": "draft"
+  },
+  {
+    "id": "psalms-73-89",
+    "title": "Book Three",
+    "kind": "bookmark",
+    "rule": {
+      "type": "bible-arc",
+      "book": "psalms",
+      "from": 73,
+      "to": 89
+    },
+    "summary": "Read Psalms 73–89, then reflect.",
+    "meaning": [
+      "Psalms that wrestle with exile and ask why the wicked seem to do well."
+    ],
+    "reflect": "Psalm 73 found clarity in God's presence. Where do you go when life feels unfair?",
+    "status": "draft"
+  },
+  {
+    "id": "psalms-90-106",
+    "title": "Book Four",
+    "kind": "bookmark",
+    "rule": {
+      "type": "bible-arc",
+      "book": "psalms",
+      "from": 90,
+      "to": 106
+    },
+    "summary": "Read Psalms 90–106, then reflect.",
+    "meaning": [
+      "Psalms that begin with Moses' prayer and sing of the LORD as king."
+    ],
+    "reflect": "Psalm 90 asks God to teach us to number our days. How do you want to spend yours?",
+    "status": "draft"
+  },
+  {
+    "id": "psalms-107-150",
+    "title": "Book Five",
+    "kind": "bookmark",
+    "rule": {
+      "type": "bible-arc",
+      "book": "psalms",
+      "from": 107,
+      "to": 150
+    },
+    "summary": "Read Psalms 107–150, then reflect.",
+    "meaning": [
+      "Songs of thanks, songs for the road to Jerusalem, and a final burst of praise."
+    ],
+    "reflect": "The Psalms end in praise. What would you like to thank God for today?",
+    "status": "draft"
+  },
+  {
+    "id": "psalms-read",
+    "title": "My shepherd",
+    "kind": "bookmark",
+    "rule": {
+      "type": "bible-book",
       "book": "psalms"
     },
-    "summary": "Read all 150 chapters of Psalms and its key ideas, answer its quizzes, then reflect.",
+    "summary": "Read all 150 chapters of Psalms, then write a closing reflection.",
     "meaning": [
       "The Psalms are Israel's songbook and prayer book: praise, lament, confession, thanks and longing. Every feeling is brought to God here, which shows that we can bring ours too."
     ],
@@ -471,11 +1261,62 @@
     "status": "draft"
   },
   {
-    "id": "proverbs-complete",
-    "title": "Trust with all your heart",
-    "kind": "book",
+    "id": "proverbs-1-9",
+    "title": "Wisdom calls",
+    "kind": "bookmark",
     "rule": {
-      "type": "book-complete",
+      "type": "bible-arc",
+      "book": "proverbs",
+      "from": 1,
+      "to": 9
+    },
+    "summary": "Read Proverbs 1–9, then reflect.",
+    "meaning": [
+      "A father urges his son to listen to wisdom, who calls out in the streets."
+    ],
+    "reflect": "Wisdom calls out in the streets. Where do you hear wisdom calling you?",
+    "status": "draft"
+  },
+  {
+    "id": "proverbs-10-24",
+    "title": "Solomon's sayings",
+    "kind": "bookmark",
+    "rule": {
+      "type": "bible-arc",
+      "book": "proverbs",
+      "from": 10,
+      "to": 24
+    },
+    "summary": "Read Proverbs 10–24, then reflect.",
+    "meaning": [
+      "Short sayings on words, work, money and friendship."
+    ],
+    "reflect": "Which of Solomon's short sayings hit home for you?",
+    "status": "draft"
+  },
+  {
+    "id": "proverbs-25-31",
+    "title": "A word fitly spoken",
+    "kind": "bookmark",
+    "rule": {
+      "type": "bible-arc",
+      "book": "proverbs",
+      "from": 25,
+      "to": 31
+    },
+    "summary": "Read Proverbs 25–31, then reflect.",
+    "meaning": [
+      "More sayings, ending with a portrait of a woman of strength."
+    ],
+    "reflect": "Proverbs ends with a portrait of a strong, faithful woman. Who in your life does that bring to mind?",
+    "status": "draft"
+  },
+  {
+    "id": "proverbs-read",
+    "title": "Trust with all your heart",
+    "kind": "bookmark",
+    "rule": {
+      "type": "bible-book",
       "book": "proverbs"
     },
     "summary": "Read all 31 chapters of Proverbs, then write a closing reflection.",
@@ -491,11 +1332,11 @@
     "status": "draft"
   },
   {
-    "id": "ecclesiastes-complete",
+    "id": "ecclesiastes-read",
     "title": "A time for everything",
-    "kind": "book",
+    "kind": "bookmark",
     "rule": {
-      "type": "book-complete",
+      "type": "bible-book",
       "book": "ecclesiastes"
     },
     "summary": "Read all 12 chapters of Ecclesiastes, then write a closing reflection.",
@@ -511,11 +1352,11 @@
     "status": "draft"
   },
   {
-    "id": "song-of-songs-complete",
+    "id": "song-of-songs-read",
     "title": "Mighty waters",
-    "kind": "book",
+    "kind": "bookmark",
     "rule": {
-      "type": "book-complete",
+      "type": "bible-book",
       "book": "song-of-songs"
     },
     "summary": "Read all 8 chapters of Song of Songs, then write a closing reflection.",
@@ -531,14 +1372,82 @@
     "status": "draft"
   },
   {
-    "id": "isaiah-complete",
-    "title": "Wings like eagles",
-    "kind": "book",
+    "id": "isaiah-1-12",
+    "title": "Here am I",
+    "kind": "bookmark",
     "rule": {
-      "type": "book-complete",
+      "type": "bible-arc",
+      "book": "isaiah",
+      "from": 1,
+      "to": 12
+    },
+    "summary": "Read Isaiah 1–12, then reflect.",
+    "meaning": [
+      "Isaiah sees the LORD high and lifted up, warns Judah, and promises a child who will be king."
+    ],
+    "reflect": "Isaiah said, Here am I. Send me! Where might God be sending you?",
+    "status": "draft"
+  },
+  {
+    "id": "isaiah-13-39",
+    "title": "Judgment and trust",
+    "kind": "bookmark",
+    "rule": {
+      "type": "bible-arc",
+      "book": "isaiah",
+      "from": 13,
+      "to": 39
+    },
+    "summary": "Read Isaiah 13–39, then reflect.",
+    "meaning": [
+      "Words against the nations, then King Hezekiah trusts God when Assyria comes."
+    ],
+    "reflect": "Hezekiah spread the enemy's letter out before the LORD. What could you spread out before God?",
+    "status": "draft"
+  },
+  {
+    "id": "isaiah-40-55",
+    "title": "Comfort my people",
+    "kind": "bookmark",
+    "rule": {
+      "type": "bible-arc",
+      "book": "isaiah",
+      "from": 40,
+      "to": 55
+    },
+    "summary": "Read Isaiah 40–55, then reflect.",
+    "meaning": [
+      "Comfort for the exiles, and songs of a servant who suffers for others."
+    ],
+    "reflect": "Isaiah 53 says the servant was pierced for our sins. How does that change how you see the cross?",
+    "status": "draft"
+  },
+  {
+    "id": "isaiah-56-66",
+    "title": "New heavens and earth",
+    "kind": "bookmark",
+    "rule": {
+      "type": "bible-arc",
+      "book": "isaiah",
+      "from": 56,
+      "to": 66
+    },
+    "summary": "Read Isaiah 56–66, then reflect.",
+    "meaning": [
+      "Hope for every nation, and a vision of all things made new."
+    ],
+    "reflect": "Isaiah looks ahead to new heavens and a new earth. What part of that hope means most to you?",
+    "status": "draft"
+  },
+  {
+    "id": "isaiah-read",
+    "title": "Wings like eagles",
+    "kind": "bookmark",
+    "rule": {
+      "type": "bible-book",
       "book": "isaiah"
     },
-    "summary": "Read all 66 chapters of Isaiah and its key ideas, answer its quizzes, then reflect.",
+    "summary": "Read all 66 chapters of Isaiah, then write a closing reflection.",
     "meaning": [
       "Isaiah warns of judgment and sings of comfort: a holy God, a coming king, and a suffering servant who carries our sin. Its last chapters look ahead to new heavens and a new earth."
     ],
@@ -551,14 +1460,65 @@
     "status": "draft"
   },
   {
-    "id": "jeremiah-complete",
-    "title": "A hope and a future",
-    "kind": "book",
+    "id": "jeremiah-1-25",
+    "title": "Call and warning",
+    "kind": "bookmark",
     "rule": {
-      "type": "book-complete",
+      "type": "bible-arc",
+      "book": "jeremiah",
+      "from": 1,
+      "to": 25
+    },
+    "summary": "Read Jeremiah 1–25, then reflect.",
+    "meaning": [
+      "Jeremiah is called as a young man and warns Judah to turn back."
+    ],
+    "reflect": "Jeremiah thought he was too young. What makes you feel unready for what God asks?",
+    "status": "draft"
+  },
+  {
+    "id": "jeremiah-26-45",
+    "title": "A new covenant",
+    "kind": "bookmark",
+    "rule": {
+      "type": "bible-arc",
+      "book": "jeremiah",
+      "from": 26,
+      "to": 45
+    },
+    "summary": "Read Jeremiah 26–45, then reflect.",
+    "meaning": [
+      "Jeremiah suffers for his message, writes to the exiles, and hears God's promise of a new covenant."
+    ],
+    "reflect": "God promised to write his law on hearts. What would you like written on yours?",
+    "status": "draft"
+  },
+  {
+    "id": "jeremiah-46-52",
+    "title": "The city falls",
+    "kind": "bookmark",
+    "rule": {
+      "type": "bible-arc",
+      "book": "jeremiah",
+      "from": 46,
+      "to": 52
+    },
+    "summary": "Read Jeremiah 46–52, then reflect.",
+    "meaning": [
+      "Words to the nations, and the fall of Jerusalem."
+    ],
+    "reflect": "Jeremiah ends with a captive king given a seat at the table. Where do you see small signs of hope?",
+    "status": "draft"
+  },
+  {
+    "id": "jeremiah-read",
+    "title": "A hope and a future",
+    "kind": "bookmark",
+    "rule": {
+      "type": "bible-book",
       "book": "jeremiah"
     },
-    "summary": "Read all 52 chapters of Jeremiah and its key ideas, answer its quizzes, then reflect.",
+    "summary": "Read all 52 chapters of Jeremiah, then write a closing reflection.",
     "meaning": [
       "Jeremiah warns Judah for forty years and watches Jerusalem fall. Even then, God promises a new covenant, with his law written on his people's hearts."
     ],
@@ -571,11 +1531,11 @@
     "status": "draft"
   },
   {
-    "id": "lamentations-complete",
+    "id": "lamentations-read",
     "title": "New every morning",
-    "kind": "book",
+    "kind": "bookmark",
     "rule": {
-      "type": "book-complete",
+      "type": "bible-book",
       "book": "lamentations"
     },
     "summary": "Read all 5 chapters of Lamentations, then write a closing reflection.",
@@ -591,11 +1551,62 @@
     "status": "draft"
   },
   {
-    "id": "ezekiel-complete",
-    "title": "A heart of flesh",
-    "kind": "book",
+    "id": "ezekiel-1-24",
+    "title": "The glory departs",
+    "kind": "bookmark",
     "rule": {
-      "type": "book-complete",
+      "type": "bible-arc",
+      "book": "ezekiel",
+      "from": 1,
+      "to": 24
+    },
+    "summary": "Read Ezekiel 1–24, then reflect.",
+    "meaning": [
+      "Ezekiel sees God's glory, acts out warnings, and watches the glory leave the temple."
+    ],
+    "reflect": "God's glory came to Ezekiel far from home. Where have you met God where you didn't expect him?",
+    "status": "draft"
+  },
+  {
+    "id": "ezekiel-25-39",
+    "title": "Dry bones live",
+    "kind": "bookmark",
+    "rule": {
+      "type": "bible-arc",
+      "book": "ezekiel",
+      "from": 25,
+      "to": 39
+    },
+    "summary": "Read Ezekiel 25–39, then reflect.",
+    "meaning": [
+      "Words to the nations, a promised shepherd, and a valley of dry bones brought to life."
+    ],
+    "reflect": "God asked, Can these bones live? What feels lifeless that you would like to bring to God?",
+    "status": "draft"
+  },
+  {
+    "id": "ezekiel-40-48",
+    "title": "The river of life",
+    "kind": "bookmark",
+    "rule": {
+      "type": "bible-arc",
+      "book": "ezekiel",
+      "from": 40,
+      "to": 48
+    },
+    "summary": "Read Ezekiel 40–48, then reflect.",
+    "meaning": [
+      "A vision of a new temple, God's glory returning, and a river flowing out."
+    ],
+    "reflect": "Ezekiel's river brings life wherever it flows. Where would you like God's life to flow through you?",
+    "status": "draft"
+  },
+  {
+    "id": "ezekiel-read",
+    "title": "A heart of flesh",
+    "kind": "bookmark",
+    "rule": {
+      "type": "bible-book",
       "book": "ezekiel"
     },
     "summary": "Read all 48 chapters of Ezekiel, then write a closing reflection.",
@@ -611,14 +1622,14 @@
     "status": "draft"
   },
   {
-    "id": "daniel-complete",
+    "id": "daniel-read",
     "title": "Out of the lions' den",
-    "kind": "book",
+    "kind": "bookmark",
     "rule": {
-      "type": "book-complete",
+      "type": "bible-book",
       "book": "daniel"
     },
-    "summary": "Read all 12 chapters of Daniel and its key ideas, answer its quizzes, then reflect.",
+    "summary": "Read all 12 chapters of Daniel, then write a closing reflection.",
     "meaning": [
       "Daniel and his friends stay faithful to God in a foreign empire, through a fiery furnace and a den of lions. His visions show kingdoms rising and falling, and one kingdom that will never end."
     ],
@@ -631,11 +1642,11 @@
     "status": "draft"
   },
   {
-    "id": "hosea-complete",
+    "id": "hosea-read",
     "title": "Cords of kindness",
-    "kind": "book",
+    "kind": "bookmark",
     "rule": {
-      "type": "book-complete",
+      "type": "bible-book",
       "book": "hosea"
     },
     "summary": "Read all 14 chapters of Hosea, then write a closing reflection.",
@@ -651,11 +1662,11 @@
     "status": "draft"
   },
   {
-    "id": "joel-complete",
+    "id": "joel-read",
     "title": "Rend your hearts",
-    "kind": "book",
+    "kind": "bookmark",
     "rule": {
-      "type": "book-complete",
+      "type": "bible-book",
       "book": "joel"
     },
     "summary": "Read all 3 chapters of Joel, then write a closing reflection.",
@@ -671,11 +1682,11 @@
     "status": "draft"
   },
   {
-    "id": "amos-complete",
+    "id": "amos-read",
     "title": "Like a river",
-    "kind": "book",
+    "kind": "bookmark",
     "rule": {
-      "type": "book-complete",
+      "type": "bible-book",
       "book": "amos"
     },
     "summary": "Read all 9 chapters of Amos, then write a closing reflection.",
@@ -691,11 +1702,11 @@
     "status": "draft"
   },
   {
-    "id": "obadiah-complete",
+    "id": "obadiah-read",
     "title": "As you have done",
-    "kind": "book",
+    "kind": "bookmark",
     "rule": {
-      "type": "book-complete",
+      "type": "bible-book",
       "book": "obadiah"
     },
     "summary": "Read the one chapter of Obadiah, then write a closing reflection.",
@@ -711,14 +1722,14 @@
     "status": "draft"
   },
   {
-    "id": "jonah-complete",
+    "id": "jonah-read",
     "title": "Salvation is from the LORD",
-    "kind": "book",
+    "kind": "bookmark",
     "rule": {
-      "type": "book-complete",
+      "type": "bible-book",
       "book": "jonah"
     },
-    "summary": "Read all 4 chapters of Jonah and its key ideas, answer its quizzes, then reflect.",
+    "summary": "Read all 4 chapters of Jonah, then write a closing reflection.",
     "meaning": [
       "Jonah runs from God's call, is swallowed by a great fish, and at last preaches to Nineveh, which turns to God. The book ends with a question about how wide God's mercy reaches."
     ],
@@ -731,11 +1742,11 @@
     "status": "draft"
   },
   {
-    "id": "micah-complete",
+    "id": "micah-read",
     "title": "Walk humbly",
-    "kind": "book",
+    "kind": "bookmark",
     "rule": {
-      "type": "book-complete",
+      "type": "bible-book",
       "book": "micah"
     },
     "summary": "Read all 7 chapters of Micah, then write a closing reflection.",
@@ -751,11 +1762,11 @@
     "status": "draft"
   },
   {
-    "id": "nahum-complete",
+    "id": "nahum-read",
     "title": "A stronghold",
-    "kind": "book",
+    "kind": "bookmark",
     "rule": {
-      "type": "book-complete",
+      "type": "bible-book",
       "book": "nahum"
     },
     "summary": "Read all 3 chapters of Nahum, then write a closing reflection.",
@@ -771,11 +1782,11 @@
     "status": "draft"
   },
   {
-    "id": "habakkuk-complete",
+    "id": "habakkuk-read",
     "title": "Yet I will rejoice",
-    "kind": "book",
+    "kind": "bookmark",
     "rule": {
-      "type": "book-complete",
+      "type": "bible-book",
       "book": "habakkuk"
     },
     "summary": "Read all 3 chapters of Habakkuk, then write a closing reflection.",
@@ -791,11 +1802,11 @@
     "status": "draft"
   },
   {
-    "id": "zephaniah-complete",
+    "id": "zephaniah-read",
     "title": "Rejoicing over you",
-    "kind": "book",
+    "kind": "bookmark",
     "rule": {
-      "type": "book-complete",
+      "type": "bible-book",
       "book": "zephaniah"
     },
     "summary": "Read all 3 chapters of Zephaniah, then write a closing reflection.",
@@ -811,11 +1822,11 @@
     "status": "draft"
   },
   {
-    "id": "haggai-complete",
+    "id": "haggai-read",
     "title": "Consider your ways",
-    "kind": "book",
+    "kind": "bookmark",
     "rule": {
-      "type": "book-complete",
+      "type": "bible-book",
       "book": "haggai"
     },
     "summary": "Read all 2 chapters of Haggai, then write a closing reflection.",
@@ -831,14 +1842,14 @@
     "status": "draft"
   },
   {
-    "id": "zechariah-complete",
+    "id": "zechariah-read",
     "title": "Your King comes",
-    "kind": "book",
+    "kind": "bookmark",
     "rule": {
-      "type": "book-complete",
+      "type": "bible-book",
       "book": "zechariah"
     },
-    "summary": "Read all 14 chapters of Zechariah and its key ideas, answer its quizzes, then reflect.",
+    "summary": "Read all 14 chapters of Zechariah, then write a closing reflection.",
     "meaning": [
       "Zechariah encourages the rebuilders with night visions and the promise of a coming king, humble and riding on a donkey. The gospels saw it fulfilled when Jesus rode into Jerusalem."
     ],
@@ -851,11 +1862,11 @@
     "status": "draft"
   },
   {
-    "id": "malachi-complete",
+    "id": "malachi-read",
     "title": "Healing in its wings",
-    "kind": "book",
+    "kind": "bookmark",
     "rule": {
-      "type": "book-complete",
+      "type": "bible-book",
       "book": "malachi"
     },
     "summary": "Read all 4 chapters of Malachi, then write a closing reflection.",
@@ -871,14 +1882,65 @@
     "status": "draft"
   },
   {
-    "id": "matthew-complete",
-    "title": "With you always",
-    "kind": "book",
+    "id": "matthew-1-7",
+    "title": "The King's teaching",
+    "kind": "bookmark",
     "rule": {
-      "type": "book-complete",
+      "type": "bible-arc",
+      "book": "matthew",
+      "from": 1,
+      "to": 7
+    },
+    "summary": "Read Matthew 1–7, then reflect.",
+    "meaning": [
+      "Jesus' birth and baptism, and the Sermon on the Mount."
+    ],
+    "reflect": "Which words from the Sermon on the Mount stay with you?",
+    "status": "draft"
+  },
+  {
+    "id": "matthew-8-18",
+    "title": "The kingdom spreads",
+    "kind": "bookmark",
+    "rule": {
+      "type": "bible-arc",
+      "book": "matthew",
+      "from": 8,
+      "to": 18
+    },
+    "summary": "Read Matthew 8–18, then reflect.",
+    "meaning": [
+      "Miracles, parables and the twelve sent out, until Peter says Jesus is the Christ."
+    ],
+    "reflect": "Jesus asks, Who do you say I am? How would you answer?",
+    "status": "draft"
+  },
+  {
+    "id": "matthew-19-28",
+    "title": "To Jerusalem",
+    "kind": "bookmark",
+    "rule": {
+      "type": "bible-arc",
+      "book": "matthew",
+      "from": 19,
+      "to": 28
+    },
+    "summary": "Read Matthew 19–28, then reflect.",
+    "meaning": [
+      "Jesus goes to Jerusalem, dies, rises and sends his followers to all nations."
+    ],
+    "reflect": "Jesus promised to be with us always. Where do you need that promise?",
+    "status": "draft"
+  },
+  {
+    "id": "matthew-read",
+    "title": "With you always",
+    "kind": "bookmark",
+    "rule": {
+      "type": "bible-book",
       "book": "matthew"
     },
-    "summary": "Read all 28 chapters of Matthew and its key ideas, answer its quizzes, then reflect.",
+    "summary": "Read all 28 chapters of Matthew, then write a closing reflection.",
     "meaning": [
       "Matthew shows Jesus as the promised King, the son of David, fulfilling the Scriptures. He teaches on a mountain, dies, rises, and sends his followers to all nations with a promise."
     ],
@@ -891,34 +1953,119 @@
     "status": "draft"
   },
   {
-    "id": "mark-complete",
-    "title": "Along the road",
-    "kind": "book",
+    "id": "mark-1-8",
+    "title": "Who is this?",
+    "kind": "bookmark",
     "rule": {
-      "type": "book-complete",
+      "type": "bible-arc",
+      "book": "mark",
+      "from": 1,
+      "to": 8
+    },
+    "summary": "Read Mark 1–8, then reflect.",
+    "meaning": [
+      "Jesus heals, teaches and calms the storm, and Peter names him the Christ."
+    ],
+    "reflect": "The disciples asked who Jesus was after he calmed the storm. What has surprised you about Jesus?",
+    "status": "draft"
+  },
+  {
+    "id": "mark-9-16",
+    "title": "The way of the cross",
+    "kind": "bookmark",
+    "rule": {
+      "type": "bible-arc",
+      "book": "mark",
+      "from": 9,
+      "to": 16
+    },
+    "summary": "Read Mark 9–16, then reflect.",
+    "meaning": [
+      "Jesus heads to Jerusalem to serve, suffer, die and rise."
+    ],
+    "reflect": "Jesus came to serve, not to be served. Where could you serve this week?",
+    "status": "draft"
+  },
+  {
+    "id": "mark-read",
+    "title": "Follow me",
+    "kind": "bookmark",
+    "rule": {
+      "type": "bible-book",
       "book": "mark"
     },
-    "summary": "Read all 16 chapters of Mark and its key ideas, answer its quizzes, then reflect.",
+    "summary": "Read all 16 chapters of Mark, then write a closing reflection.",
     "meaning": [
-      "Mark tells the story of Jesus at a quick pace, and much of it happens on the road. Bartimaeus, once blind, ends his story by following Jesus along the way to Jerusalem."
+      "Mark's gospel moves fast, from Jesus' baptism to an empty tomb. At its centre is the question Jesus asks his friends: who do you say that I am?"
     ],
     "reflect": "Mark's gospel moves fast. What did you notice about the way Jesus treated people along the road?",
     "quote": {
-      "ref": "Mark 10:52",
+      "ref": "Mark 1:17",
       "translation": "BSB",
-      "text": "“Go,” said Jesus, “your faith has healed you.” And immediately he received his sight and followed Jesus along the road."
+      "text": "“Come, follow Me,” Jesus said, “and I will make you fishers of men.”"
     },
     "status": "draft"
   },
   {
-    "id": "luke-complete",
-    "title": "To seek and to save",
-    "kind": "book",
+    "id": "luke-1-9",
+    "title": "Good news of great joy",
+    "kind": "bookmark",
     "rule": {
-      "type": "book-complete",
+      "type": "bible-arc",
+      "book": "luke",
+      "from": 1,
+      "to": 9
+    },
+    "summary": "Read Luke 1–9, then reflect.",
+    "meaning": [
+      "Jesus' birth, his first sermon in Nazareth, and his work in Galilee."
+    ],
+    "reflect": "Jesus said he came to bring good news to the poor. Who around you needs good news?",
+    "status": "draft"
+  },
+  {
+    "id": "luke-10-19",
+    "title": "On the road",
+    "kind": "bookmark",
+    "rule": {
+      "type": "bible-arc",
+      "book": "luke",
+      "from": 10,
+      "to": 19
+    },
+    "summary": "Read Luke 10–19, then reflect.",
+    "meaning": [
+      "On the way to Jerusalem, Jesus tells of the good Samaritan and the lost son."
+    ],
+    "reflect": "The father ran to meet his lost son. What does that picture tell you about God?",
+    "status": "draft"
+  },
+  {
+    "id": "luke-20-24",
+    "title": "The road to Emmaus",
+    "kind": "bookmark",
+    "rule": {
+      "type": "bible-arc",
+      "book": "luke",
+      "from": 20,
+      "to": 24
+    },
+    "summary": "Read Luke 20–24, then reflect.",
+    "meaning": [
+      "Jesus dies, rises, and opens the Scriptures to two friends on the road."
+    ],
+    "reflect": "The friends' hearts burned as Jesus explained the Scriptures. When has a passage come alive for you?",
+    "status": "draft"
+  },
+  {
+    "id": "luke-read",
+    "title": "To seek and to save",
+    "kind": "bookmark",
+    "rule": {
+      "type": "bible-book",
       "book": "luke"
     },
-    "summary": "Read all 24 chapters of Luke and its key ideas, answer its quizzes, then reflect.",
+    "summary": "Read all 24 chapters of Luke, then write a closing reflection.",
     "meaning": [
       "Luke, a careful doctor, writes an orderly account of Jesus with a special eye for outsiders: shepherds, women, the poor, tax collectors and a thief on a cross."
     ],
@@ -931,14 +2078,48 @@
     "status": "draft"
   },
   {
-    "id": "john-complete",
-    "title": "That you may believe",
-    "kind": "book",
+    "id": "john-1-12",
+    "title": "Signs",
+    "kind": "bookmark",
     "rule": {
-      "type": "book-complete",
+      "type": "bible-arc",
+      "book": "john",
+      "from": 1,
+      "to": 12
+    },
+    "summary": "Read John 1–12, then reflect.",
+    "meaning": [
+      "Seven signs, from water made wine to Lazarus raised, show who Jesus is."
+    ],
+    "reflect": "Jesus said, I am the bread of life. Which of his I am sayings means most to you?",
+    "status": "draft"
+  },
+  {
+    "id": "john-13-21",
+    "title": "The hour has come",
+    "kind": "bookmark",
+    "rule": {
+      "type": "bible-arc",
+      "book": "john",
+      "from": 13,
+      "to": 21
+    },
+    "summary": "Read John 13–21, then reflect.",
+    "meaning": [
+      "The last supper, Jesus' prayer for his friends, the cross and the empty tomb."
+    ],
+    "reflect": "Jesus washed his friends' feet. What would humble service look like for you?",
+    "status": "draft"
+  },
+  {
+    "id": "john-read",
+    "title": "That you may believe",
+    "kind": "bookmark",
+    "rule": {
+      "type": "bible-book",
       "book": "john"
     },
-    "summary": "Read all 21 chapters of John and its key ideas, answer its quizzes, then reflect.",
+    "summary": "Read all 21 chapters of John, then write a closing reflection.",
     "meaning": [
       "John tells of signs and sayings that reveal who Jesus is: the Word made flesh, full of grace and truth. Near the end he says plainly why he wrote."
     ],
@@ -951,11 +2132,62 @@
     "status": "draft"
   },
   {
-    "id": "acts-complete",
-    "title": "To the ends of the earth",
-    "kind": "book",
+    "id": "acts-1-7",
+    "title": "In Jerusalem",
+    "kind": "bookmark",
     "rule": {
-      "type": "book-complete",
+      "type": "bible-arc",
+      "book": "acts",
+      "from": 1,
+      "to": 7
+    },
+    "summary": "Read Acts 1–7, then reflect.",
+    "meaning": [
+      "The Spirit comes at Pentecost, and the church grows in Jerusalem."
+    ],
+    "reflect": "The first believers shared what they had. What could you share with others?",
+    "status": "draft"
+  },
+  {
+    "id": "acts-8-12",
+    "title": "Judea and Samaria",
+    "kind": "bookmark",
+    "rule": {
+      "type": "bible-arc",
+      "book": "acts",
+      "from": 8,
+      "to": 12
+    },
+    "summary": "Read Acts 8–12, then reflect.",
+    "meaning": [
+      "Believers scatter, Saul meets Jesus, and the good news reaches the Gentiles."
+    ],
+    "reflect": "Saul's life turned around on the road to Damascus. Who do you think is beyond God's reach?",
+    "status": "draft"
+  },
+  {
+    "id": "acts-13-28",
+    "title": "To the ends of the earth",
+    "kind": "bookmark",
+    "rule": {
+      "type": "bible-arc",
+      "book": "acts",
+      "from": 13,
+      "to": 28
+    },
+    "summary": "Read Acts 13–28, then reflect.",
+    "meaning": [
+      "Paul's journeys carry the good news across the Roman world, all the way to Rome."
+    ],
+    "reflect": "Paul kept preaching even in chains. What keeps you going when things are hard?",
+    "status": "draft"
+  },
+  {
+    "id": "acts-read",
+    "title": "To the ends of the earth",
+    "kind": "bookmark",
+    "rule": {
+      "type": "bible-book",
       "book": "acts"
     },
     "summary": "Read all 28 chapters of Acts, then write a closing reflection.",
@@ -971,31 +2203,133 @@
     "status": "draft"
   },
   {
-    "id": "romans-complete",
-    "title": "Grafted in",
-    "kind": "book",
+    "id": "romans-1-8",
+    "title": "Made right with God",
+    "kind": "bookmark",
     "rule": {
-      "type": "book-complete",
+      "type": "bible-arc",
+      "book": "romans",
+      "from": 1,
+      "to": 8
+    },
+    "summary": "Read Romans 1–8, then reflect.",
+    "meaning": [
+      "All have sinned, and all can be made right with God through faith in Jesus."
+    ],
+    "reflect": "Romans 8 says there is no condemnation for those in Christ. How does that change how you see yourself?",
+    "status": "draft"
+  },
+  {
+    "id": "romans-9-11",
+    "title": "Mercy for all",
+    "kind": "bookmark",
+    "rule": {
+      "type": "bible-arc",
+      "book": "romans",
+      "from": 9,
+      "to": 11
+    },
+    "summary": "Read Romans 9–11, then reflect.",
+    "meaning": [
+      "Paul wrestles with Israel's unbelief and God's mercy to Jews and Gentiles."
+    ],
+    "reflect": "Paul ends this section praising the depth of God's wisdom. What about God still makes you wonder?",
+    "status": "draft"
+  },
+  {
+    "id": "romans-12-16",
+    "title": "Living sacrifices",
+    "kind": "bookmark",
+    "rule": {
+      "type": "bible-arc",
+      "book": "romans",
+      "from": 12,
+      "to": 16
+    },
+    "summary": "Read Romans 12–16, then reflect.",
+    "meaning": [
+      "What life looks like for people shaped by mercy: love, humility and welcome."
+    ],
+    "reflect": "Paul says to be changed by the renewing of your mind. Where would you like your thinking renewed?",
+    "status": "draft"
+  },
+  {
+    "id": "romans-read",
+    "title": "Nothing can separate",
+    "kind": "bookmark",
+    "rule": {
+      "type": "bible-book",
       "book": "romans"
     },
-    "summary": "Read all 16 chapters of Romans and its key ideas, answer its quizzes, then reflect.",
+    "summary": "Read all 16 chapters of Romans, then write a closing reflection.",
     "meaning": [
-      "Paul wrote Romans to a church he had not yet visited. In one picture he describes people from the nations as wild olive shoots grafted into an old tree, fed by the same root."
+      "Paul's letter to the church in Rome sets out the good news step by step. All have sinned, all can be made right with God through faith in Jesus, and nothing can separate us from his love."
     ],
     "reflect": "Romans says nothing can separate us from the love of God. What does that mean for you today?",
     "quote": {
-      "ref": "Rom 11:17",
+      "ref": "Romans 8:38-39",
       "translation": "BSB",
-      "text": "Now if some branches have been broken off, and you, a wild olive shoot, have been grafted in among the others to share in the nourishment of the olive root,"
+      "text": "For I am convinced that neither death nor life, neither angels nor principalities, neither the present nor the future, nor any powers, neither height nor depth, nor anything else in all creation, will be able to separate us from the love of God that is in Christ Jesus our Lord."
     },
     "status": "draft"
   },
   {
-    "id": "1-corinthians-complete",
-    "title": "The greatest is love",
-    "kind": "book",
+    "id": "1-corinthians-1-6",
+    "title": "The wisdom of the cross",
+    "kind": "bookmark",
     "rule": {
-      "type": "book-complete",
+      "type": "bible-arc",
+      "book": "1-corinthians",
+      "from": 1,
+      "to": 6
+    },
+    "summary": "Read 1 Corinthians 1–6, then reflect.",
+    "meaning": [
+      "Paul answers division and pride in Corinth with the message of the cross."
+    ],
+    "reflect": "Paul says God chose the weak things of the world. How does that encourage you?",
+    "status": "draft"
+  },
+  {
+    "id": "1-corinthians-7-11",
+    "title": "Free to serve",
+    "kind": "bookmark",
+    "rule": {
+      "type": "bible-arc",
+      "book": "1-corinthians",
+      "from": 7,
+      "to": 11
+    },
+    "summary": "Read 1 Corinthians 7–11, then reflect.",
+    "meaning": [
+      "Paul answers questions about marriage, food offered to idols, and worship."
+    ],
+    "reflect": "Paul gave up his rights to win others. What might you give up out of love?",
+    "status": "draft"
+  },
+  {
+    "id": "1-corinthians-12-16",
+    "title": "The greatest is love",
+    "kind": "bookmark",
+    "rule": {
+      "type": "bible-arc",
+      "book": "1-corinthians",
+      "from": 12,
+      "to": 16
+    },
+    "summary": "Read 1 Corinthians 12–16, then reflect.",
+    "meaning": [
+      "Gifts of the Spirit, the chapter on love, and the hope of resurrection."
+    ],
+    "reflect": "Love is patient and kind. Which line of 1 Corinthians 13 do you most want to grow in?",
+    "status": "draft"
+  },
+  {
+    "id": "1-corinthians-read",
+    "title": "The greatest is love",
+    "kind": "bookmark",
+    "rule": {
+      "type": "bible-book",
       "book": "1-corinthians"
     },
     "summary": "Read all 16 chapters of 1 Corinthians, then write a closing reflection.",
@@ -1011,11 +2345,11 @@
     "status": "draft"
   },
   {
-    "id": "2-corinthians-complete",
+    "id": "2-corinthians-read",
     "title": "Grace is sufficient",
-    "kind": "book",
+    "kind": "bookmark",
     "rule": {
-      "type": "book-complete",
+      "type": "bible-book",
       "book": "2-corinthians"
     },
     "summary": "Read all 13 chapters of 2 Corinthians, then write a closing reflection.",
@@ -1031,11 +2365,11 @@
     "status": "draft"
   },
   {
-    "id": "galatians-complete",
+    "id": "galatians-read",
     "title": "Set free",
-    "kind": "book",
+    "kind": "bookmark",
     "rule": {
-      "type": "book-complete",
+      "type": "bible-book",
       "book": "galatians"
     },
     "summary": "Read all 6 chapters of Galatians, then write a closing reflection.",
@@ -1051,11 +2385,11 @@
     "status": "draft"
   },
   {
-    "id": "ephesians-complete",
+    "id": "ephesians-read",
     "title": "By grace",
-    "kind": "book",
+    "kind": "bookmark",
     "rule": {
-      "type": "book-complete",
+      "type": "bible-book",
       "book": "ephesians"
     },
     "summary": "Read all 6 chapters of Ephesians, then write a closing reflection.",
@@ -1071,11 +2405,11 @@
     "status": "draft"
   },
   {
-    "id": "philippians-complete",
+    "id": "philippians-read",
     "title": "Rejoice always",
-    "kind": "book",
+    "kind": "bookmark",
     "rule": {
-      "type": "book-complete",
+      "type": "bible-book",
       "book": "philippians"
     },
     "summary": "Read all 4 chapters of Philippians, then write a closing reflection.",
@@ -1091,11 +2425,11 @@
     "status": "draft"
   },
   {
-    "id": "colossians-complete",
+    "id": "colossians-read",
     "title": "All things hold together",
-    "kind": "book",
+    "kind": "bookmark",
     "rule": {
-      "type": "book-complete",
+      "type": "bible-book",
       "book": "colossians"
     },
     "summary": "Read all 4 chapters of Colossians, then write a closing reflection.",
@@ -1111,11 +2445,11 @@
     "status": "draft"
   },
   {
-    "id": "1-thessalonians-complete",
+    "id": "1-thessalonians-read",
     "title": "Pray without ceasing",
-    "kind": "book",
+    "kind": "bookmark",
     "rule": {
-      "type": "book-complete",
+      "type": "bible-book",
       "book": "1-thessalonians"
     },
     "summary": "Read all 5 chapters of 1 Thessalonians, then write a closing reflection.",
@@ -1131,11 +2465,11 @@
     "status": "draft"
   },
   {
-    "id": "2-thessalonians-complete",
+    "id": "2-thessalonians-read",
     "title": "Do not grow weary",
-    "kind": "book",
+    "kind": "bookmark",
     "rule": {
-      "type": "book-complete",
+      "type": "bible-book",
       "book": "2-thessalonians"
     },
     "summary": "Read all 3 chapters of 2 Thessalonians, then write a closing reflection.",
@@ -1151,11 +2485,11 @@
     "status": "draft"
   },
   {
-    "id": "1-timothy-complete",
+    "id": "1-timothy-read",
     "title": "Set an example",
-    "kind": "book",
+    "kind": "bookmark",
     "rule": {
-      "type": "book-complete",
+      "type": "bible-book",
       "book": "1-timothy"
     },
     "summary": "Read all 6 chapters of 1 Timothy, then write a closing reflection.",
@@ -1171,11 +2505,11 @@
     "status": "draft"
   },
   {
-    "id": "2-timothy-complete",
+    "id": "2-timothy-read",
     "title": "Finished the race",
-    "kind": "book",
+    "kind": "bookmark",
     "rule": {
-      "type": "book-complete",
+      "type": "bible-book",
       "book": "2-timothy"
     },
     "summary": "Read all 4 chapters of 2 Timothy, then write a closing reflection.",
@@ -1191,11 +2525,11 @@
     "status": "draft"
   },
   {
-    "id": "titus-complete",
+    "id": "titus-read",
     "title": "According to His mercy",
-    "kind": "book",
+    "kind": "bookmark",
     "rule": {
-      "type": "book-complete",
+      "type": "bible-book",
       "book": "titus"
     },
     "summary": "Read all 3 chapters of Titus, then write a closing reflection.",
@@ -1211,11 +2545,11 @@
     "status": "draft"
   },
   {
-    "id": "philemon-complete",
+    "id": "philemon-read",
     "title": "A beloved brother",
-    "kind": "book",
+    "kind": "bookmark",
     "rule": {
-      "type": "book-complete",
+      "type": "bible-book",
       "book": "philemon"
     },
     "summary": "Read the one chapter of Philemon, then write a closing reflection.",
@@ -1231,11 +2565,11 @@
     "status": "draft"
   },
   {
-    "id": "hebrews-complete",
+    "id": "hebrews-read",
     "title": "Eyes on Jesus",
-    "kind": "book",
+    "kind": "bookmark",
     "rule": {
-      "type": "book-complete",
+      "type": "bible-book",
       "book": "hebrews"
     },
     "summary": "Read all 13 chapters of Hebrews, then write a closing reflection.",
@@ -1251,11 +2585,11 @@
     "status": "draft"
   },
   {
-    "id": "james-complete",
+    "id": "james-read",
     "title": "Doers of the word",
-    "kind": "book",
+    "kind": "bookmark",
     "rule": {
-      "type": "book-complete",
+      "type": "bible-book",
       "book": "james"
     },
     "summary": "Read all 5 chapters of James, then write a closing reflection.",
@@ -1271,11 +2605,11 @@
     "status": "draft"
   },
   {
-    "id": "1-peter-complete",
+    "id": "1-peter-read",
     "title": "He cares for you",
-    "kind": "book",
+    "kind": "bookmark",
     "rule": {
-      "type": "book-complete",
+      "type": "bible-book",
       "book": "1-peter"
     },
     "summary": "Read all 5 chapters of 1 Peter, then write a closing reflection.",
@@ -1291,11 +2625,11 @@
     "status": "draft"
   },
   {
-    "id": "2-peter-complete",
+    "id": "2-peter-read",
     "title": "Grow in grace",
-    "kind": "book",
+    "kind": "bookmark",
     "rule": {
-      "type": "book-complete",
+      "type": "bible-book",
       "book": "2-peter"
     },
     "summary": "Read all 3 chapters of 2 Peter, then write a closing reflection.",
@@ -1311,11 +2645,11 @@
     "status": "draft"
   },
   {
-    "id": "1-john-complete",
+    "id": "1-john-read",
     "title": "He first loved us",
-    "kind": "book",
+    "kind": "bookmark",
     "rule": {
-      "type": "book-complete",
+      "type": "bible-book",
       "book": "1-john"
     },
     "summary": "Read all 5 chapters of 1 John, then write a closing reflection.",
@@ -1331,11 +2665,11 @@
     "status": "draft"
   },
   {
-    "id": "2-john-complete",
+    "id": "2-john-read",
     "title": "Walk in love",
-    "kind": "book",
+    "kind": "bookmark",
     "rule": {
-      "type": "book-complete",
+      "type": "bible-book",
       "book": "2-john"
     },
     "summary": "Read the one chapter of 2 John, then write a closing reflection.",
@@ -1351,11 +2685,11 @@
     "status": "draft"
   },
   {
-    "id": "3-john-complete",
+    "id": "3-john-read",
     "title": "Imitate what is good",
-    "kind": "book",
+    "kind": "bookmark",
     "rule": {
-      "type": "book-complete",
+      "type": "bible-book",
       "book": "3-john"
     },
     "summary": "Read the one chapter of 3 John, then write a closing reflection.",
@@ -1371,11 +2705,11 @@
     "status": "draft"
   },
   {
-    "id": "jude-complete",
+    "id": "jude-read",
     "title": "Able to keep you",
-    "kind": "book",
+    "kind": "bookmark",
     "rule": {
-      "type": "book-complete",
+      "type": "bible-book",
       "book": "jude"
     },
     "summary": "Read the one chapter of Jude, then write a closing reflection.",
@@ -1391,11 +2725,62 @@
     "status": "draft"
   },
   {
-    "id": "revelation-complete",
-    "title": "All things new",
-    "kind": "book",
+    "id": "revelation-1-3",
+    "title": "Seven churches",
+    "kind": "bookmark",
     "rule": {
-      "type": "book-complete",
+      "type": "bible-arc",
+      "book": "revelation",
+      "from": 1,
+      "to": 3
+    },
+    "summary": "Read Revelation 1–3, then reflect.",
+    "meaning": [
+      "The risen Jesus appears to John and speaks to seven churches."
+    ],
+    "reflect": "Jesus told the church in Ephesus they had left their first love. How is your love for him?",
+    "status": "draft"
+  },
+  {
+    "id": "revelation-4-18",
+    "title": "The Lamb on the throne",
+    "kind": "bookmark",
+    "rule": {
+      "type": "bible-arc",
+      "book": "revelation",
+      "from": 4,
+      "to": 18
+    },
+    "summary": "Read Revelation 4–18, then reflect.",
+    "meaning": [
+      "Visions of heaven's throne, judgment, and evil brought down."
+    ],
+    "reflect": "In every vision the Lamb who was slain is on the throne. How does that help when the world feels out of control?",
+    "status": "draft"
+  },
+  {
+    "id": "revelation-19-22",
+    "title": "The holy city",
+    "kind": "bookmark",
+    "rule": {
+      "type": "bible-arc",
+      "book": "revelation",
+      "from": 19,
+      "to": 22
+    },
+    "summary": "Read Revelation 19–22, then reflect.",
+    "meaning": [
+      "The Lamb's victory, and a new heaven and earth where God lives with his people."
+    ],
+    "reflect": "God will wipe away every tear. Which tear do you long for him to wipe away?",
+    "status": "draft"
+  },
+  {
+    "id": "revelation-read",
+    "title": "All things new",
+    "kind": "bookmark",
+    "rule": {
+      "type": "bible-book",
       "book": "revelation"
     },
     "summary": "Read all 22 chapters of Revelation, then write a closing reflection.",

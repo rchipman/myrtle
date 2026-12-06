@@ -665,26 +665,50 @@ describe("content validator", () => {
     expect(errs).toMatch(/not verbatim BSB Ruth 1:16/);
     expect(errs).toMatch(/unknown book "hezekiah"/);
     expect(errs).toMatch(/kind "book" doesn't match rule "streak"/);
-    const twice = run({
-      "journey/awards.json": [AWARD, { ...AWARD, id: "again" }],
+    const MARK = {
+      ...AWARD,
+      id: "ruth-read",
+      kind: "bookmark",
+      rule: { type: "bible-book", book: "ruth" },
+    };
+    const arc = (from: number, to: number) => ({
+      ...MARK,
+      id: `ruth-${from}-${to}`,
+      rule: { type: "bible-arc", book: "ruth", from, to },
     });
-    expect(twice.join("\n")).toMatch(
-      /ruth needs exactly one book award \(found 2\)/,
-    );
+    expect(
+      run({ "journey/awards.json": [MARK, arc(1, 2), arc(3, 4)] }),
+    ).toEqual([]);
+    const marks = run({
+      "journey/awards.json": [
+        MARK,
+        { ...MARK, id: "again" },
+        { ...MARK, id: "nope", rule: { type: "bible-book", book: "hezekiah" } },
+        { ...MARK, id: "quiet", reflect: undefined },
+        arc(1, 1),
+        arc(3, 3),
+      ],
+    }).join("\n");
+    expect(marks).toMatch(/ruth needs exactly one bookmark \(found 3\)/);
+    expect(marks).toMatch(/unknown book "hezekiah"/);
+    expect(marks).toMatch(/a bookmark needs its reflection question/);
+    expect(marks).toMatch(/an arc needs at least two chapters/);
+    expect(marks).toMatch(/arcs should continue at chapter 2, not 3/);
+    expect(marks).toMatch(/arcs should end at chapter 4, not 3/);
+    expect(
+      run({
+        "journey/awards.json": [MARK, { ...arc(1, 4), kind: "book" }],
+      }).join("\n"),
+    ).toMatch(/kind "book" doesn't match rule "bible-arc"/);
     const missing = issuesFor(
-      { "journey/awards.json": [AWARD] },
+      { "journey/awards.json": [MARK] },
       undefined,
       true,
     )
       .map((i) => i.message)
       .join("\n");
-    expect(missing).toMatch(/genesis needs exactly one book award \(found 0\)/);
+    expect(missing).toMatch(/genesis needs exactly one bookmark \(found 0\)/);
     expect(missing).not.toMatch(/^ruth needs/m);
-    expect(
-      run({ "journey/awards.json": [{ ...AWARD, reflect: undefined }] }).join(
-        "\n",
-      ),
-    ).toMatch(/reflect/);
     expect(
       run({ "journey/stations.json": [{ ...STATION, traveler: "Wizard" }] })
         .length,

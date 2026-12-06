@@ -750,29 +750,72 @@ export function validate(
     prose(s.file, `${at}.text`, [s.text]);
   });
 
-  // ---- awards: one per book of the Bible, plus the rest
-  const bibleBooks = new Set(BOOKS.map(bookSlug));
-  const awarded = new Map<string, number>();
-  for (const a of content.awards)
-    if (a.rule.type === "book-complete")
-      awarded.set(a.rule.book, (awarded.get(a.rule.book) ?? 0) + 1);
-  for (const b of bibleBooks)
-    if ((awarded.get(b) ?? 0) > 1 || (requireBookAwards && !awarded.get(b)))
+  // ---- awards. Every book of the Bible has one bookmark; a long book may
+  // also have arc bookmarks, which then cover it in order with no gaps.
+  const bibleBooks = new Map(BOOKS.map((b) => [bookSlug(b), b]));
+  const bookmarked = new Map<string, number>();
+  const arcs = new Map<string, { from: number; to: number }[]>();
+  for (const a of content.awards) {
+    if (a.rule.type === "bible-book")
+      bookmarked.set(a.rule.book, (bookmarked.get(a.rule.book) ?? 0) + 1);
+    if (a.rule.type === "bible-arc")
+      arcs.set(a.rule.book, [...(arcs.get(a.rule.book) ?? []), a.rule]);
+  }
+  for (const b of bibleBooks.keys())
+    if (
+      (bookmarked.get(b) ?? 0) > 1 ||
+      (requireBookAwards && !bookmarked.get(b))
+    )
       err(
         "content/journey/awards.json",
         "",
-        `${b} needs exactly one book award (found ${awarded.get(b) ?? 0})`,
+        `${b} needs exactly one bookmark (found ${bookmarked.get(b) ?? 0})`,
       );
+  for (const [b, list] of arcs) {
+    const info = bibleBooks.get(b);
+    if (!info) continue;
+    let next = 1;
+    for (const r of [...list].sort((x, y) => x.from - y.from)) {
+      if (r.from !== next)
+        err(
+          "content/journey/awards.json",
+          "",
+          `${b}'s arcs should continue at chapter ${next}, not ${r.from}`,
+        );
+      next = r.to + 1;
+    }
+    if (next !== info.chapters + 1)
+      err(
+        "content/journey/awards.json",
+        "",
+        `${b}'s arcs should end at chapter ${info.chapters}, not ${next - 1}`,
+      );
+  }
   content.awards.forEach((a, i) => {
     const at = `${i}`;
-    if (a.rule.type === "book-complete" && !bibleBooks.has(a.rule.book))
+    if (a.rule.type === "book-complete" && !books.has(a.rule.book))
       err(a.file, `${at}.rule.book`, `unknown book "${a.rule.book}"`);
-    if (a.rule.type === "book-complete" && !a.reflect)
-      err(
-        a.file,
-        `${at}.reflect`,
-        "a book award needs its reflection question",
-      );
+    if (a.rule.type === "bible-book" || a.rule.type === "bible-arc") {
+      const info = bibleBooks.get(a.rule.book);
+      if (!info)
+        err(a.file, `${at}.rule.book`, `unknown book "${a.rule.book}"`);
+      if (
+        info &&
+        a.rule.type === "bible-arc" &&
+        (a.rule.from >= a.rule.to || a.rule.to > info.chapters)
+      )
+        err(
+          a.file,
+          `${at}.rule`,
+          `an arc needs at least two chapters within ${info.name}'s ${info.chapters}`,
+        );
+      if (!a.reflect)
+        err(
+          a.file,
+          `${at}.reflect`,
+          "a bookmark needs its reflection question",
+        );
+    }
     if (a.reflect) prose(a.file, `${at}.reflect`, [a.reflect]);
     if (
       a.rule.type === "deep-dive-complete" &&
@@ -790,6 +833,8 @@ export function validate(
       err(a.file, `${at}.rule.path`, `unknown path "${a.rule.path}"`);
     const kindFor = {
       "book-complete": "book",
+      "bible-book": "bookmark",
+      "bible-arc": "bookmark",
       "deep-dive-complete": "deep-dive",
       "path-complete": "path",
     };

@@ -14,6 +14,8 @@ export type Moment = {
   title: string;
   text: string;
   portrait?: string;
+  /** Drawn as a bookmark ribbon (a book of the Bible read), not a portrait. */
+  bookmark?: boolean;
   placeholder: string;
   /** Where "See your journey" goes. */
   href: string;
@@ -30,7 +32,7 @@ type StationInfo = {
 
 export type MomentData = {
   stations: StationInfo[];
-  awards: Array<{ id: string; title: string; summary: string }>;
+  awards: Array<{ id: string; title: string; summary: string; kind?: string }>;
   catalog: { books: Array<{ id: string; title: string }> };
   cardTitles?: Record<string, string>;
 };
@@ -160,11 +162,12 @@ export function nextMoment(
     const a = data.awards.find((x) => x.id === pending.awards[0])!;
     return {
       keys: [`award:${a.id}`],
-      overline: "New award",
+      overline: a.kind === "bookmark" ? "New bookmark" : "New award",
+      bookmark: a.kind === "bookmark" || undefined,
       title: a.title,
       text: a.summary,
       placeholder: a.title,
-      href: "/journey",
+      href: a.kind === "bookmark" ? "/journey#bookmarks" : "/journey#awards",
     };
   }
   return null;

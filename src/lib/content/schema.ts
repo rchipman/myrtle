@@ -831,12 +831,24 @@ export const AwardRule = z.discriminatedUnion("type", [
     type: z.literal("faithful-reviewer"),
     reviews: z.number().int().min(1),
   }),
-  /**
-   * A book of the Bible finished (`book` is its slug: "genesis", "1-samuel"):
-   * every chapter marked read, every key idea read and quiz question answered
-   * right where Myrtle has written the book, and the end-of-book reflection.
-   */
+  /** Every key idea of the book read. */
   z.object({ type: z.literal("book-complete"), book: Id }),
+  /**
+   * A bookmark: a book of the Bible read in full (`book` is its slug,
+   * "genesis", "1-samuel"): every chapter marked read in the Bible reader,
+   * then the closing reflection.
+   */
+  z.object({ type: z.literal("bible-book"), book: Id }),
+  /**
+   * A bookmark for one arc of a long book (chapters `from` to `to`): those
+   * chapters marked read, then the arc's reflection.
+   */
+  z.object({
+    type: z.literal("bible-arc"),
+    book: Id,
+    from: z.number().int().min(1),
+    to: z.number().int().min(1),
+  }),
   /** Every question in the deep dive answered right (latest answer to each). */
   z.object({ type: z.literal("deep-dive-complete"), dive: Id }),
   /** Every session of the path complete (every idea read, every card collected). */
@@ -848,13 +860,13 @@ export type AwardRule = z.infer<typeof AwardRule>;
 export const Award = z.object({
   id: Id,
   title: z.string().min(3).max(40),
-  kind: z.enum(["habit", "book", "deep-dive", "path"]),
+  kind: z.enum(["habit", "book", "deep-dive", "path", "bookmark"]),
   rule: AwardRule,
   /** One line on how it is earned, shown before it is. */
   summary: z.string().min(10).max(120),
   /** The meaning card: 1–2 short paragraphs. */
   meaning: z.array(z.string().min(20)).min(1).max(2),
-  /** A book award's end-of-book reflection question (required for books). */
+  /** A bookmark's reflection question (required for bookmarks). */
   reflect: z.string().min(10).max(200).optional(),
   quote: Quote.optional(),
   status: Status,

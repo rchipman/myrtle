@@ -1,58 +1,74 @@
 "use client";
 import Link from "next/link";
 import { Check } from "lucide-react";
+import { Bookmark } from "@/components/myrtle/bookmark";
 import { Button } from "@/components/myrtle/button";
 import { Reflection } from "@/components/path/session-parts";
 import { useProgress } from "@/lib/progress/hooks";
 import {
-  bookProgress,
+  arcReflectionKey,
   bookReflectionKey,
   chaptersRead,
-  type CatalogBook,
+  reflectedSessions,
 } from "@/lib/progress/rules";
 import { markChapter } from "@/lib/progress/store";
 import { CARD } from "@/lib/ui";
 import { cn } from "@/lib/cn";
 
+/** One arc of a long book: its chapters, its bookmark's title and question. */
+export type ArcMark = {
+  from: number;
+  to: number;
+  title: string;
+  reflect: string;
+};
+
 export type ChapterDoneProps = {
-  /** The book's slug ("1-samuel"), as chapter marks and its award name it. */
+  /** The book's slug ("1-samuel"), as chapter marks and bookmarks name it. */
   book: string;
   name: string;
   chapter: number;
   chapters: number;
-  /** Myrtle's key ideas and quizzes for the book, where it has written it. */
-  written?: CatalogBook;
-  /** The book's award, where it shows: its title and closing question. */
-  award?: { title: string; reflect: string };
+  /** The book's bookmark: its title and closing question. */
+  mark?: { title: string; reflect: string };
+  /** Bookmarks for the book's arcs, in order, where it is long enough to have them. */
+  arcs?: ArcMark[];
 };
 
 const plural = (n: number, one: string, many = `${one}s`) =>
   `${n} ${n === 1 ? one : many}`;
 
+const LINK =
+  "underline decoration-rule-strong underline-offset-4 hover:decoration-ink";
+
 /**
- * The foot of a chapter: mark it read (or undo), how far through the book
- * the reader is, and, once every chapter is read, what's left for the book's
- * award: its key ideas and quizzes where Myrtle has them, then one closing
- * reflection. Nothing shows until the browser's progress has loaded.
+ * The foot of a chapter: mark it read (or undo) and see how far through the
+ * book, and through the arc this chapter belongs to, the reader is. When an
+ * arc's chapters are all read, its bookmark asks for a short reflection;
+ * when the whole book is read, the book's bookmark asks for a closing one.
+ * Nothing shows until the browser's progress has loaded.
  */
-export function ChapterDone(p: ChapterDoneProps) {
+export function ChapterDone({ arcs = [], ...p }: ChapterDoneProps) {
   const progress = useProgress();
   if (!progress) return <div className="min-h-11" />;
   const read = chaptersRead(progress).get(p.book) ?? new Set<number>();
+  const notes = reflectedSessions(progress);
+  const readIn = (from: number, to: number) =>
+    [...read].filter((c) => c >= from && c <= to).length;
   const here = read.has(p.chapter);
-  const count = [...read].filter((c) => c >= 1 && c <= p.chapters).length;
+  const count = readIn(1, p.chapters);
   const all = count === p.chapters;
   const title = `${p.name} ${p.chapter}`;
-  const w = p.written
-    ? bookProgress(progress, { books: [p.written] })[0]
-    : undefined;
-  const ideasLeft = w ? w.ideasTotal - w.ideasRead : 0;
-  const questionsLeft = w ? w.questionsTotal - w.mastered : 0;
-  const note = progress.reflections.find(
-    (r) => r.session === bookReflectionKey(p.book),
-  );
-  const earned =
-    all && ideasLeft === 0 && questionsLeft === 0 && !!note?.text.trim();
+
+  const arc = arcs.find((a) => a.from <= p.chapter && p.chapter <= a.to);
+  const arcLen = arc ? arc.to - arc.from + 1 : 0;
+  const arcCount = arc ? readIn(arc.from, arc.to) : 0;
+  const arcKey = arc ? arcReflectionKey(p.book, arc.from) : "";
+  const arcDone = arc && arcCount === arcLen;
+  // An arc's card waits at its last chapter, and anywhere in the arc until its
+  // reflection is written, so finishing out of order still finds it.
+  const showArc =
+    arc && arcDone && (p.chapter === arc.to || !notes.has(arcKey));
 
   return (
     <section aria-label={`Reading ${p.name}`} className="mt-10">
@@ -71,97 +87,86 @@ export function ChapterDone(p: ChapterDoneProps) {
             ? p.chapters === 1
               ? `You've read ${p.name}.`
               : `All ${p.chapters} chapters of ${p.name} read.`
-            : `${count} of ${plural(p.chapters, "chapter")} of ${p.name} read.`}
+            : `${count} of ${plural(p.chapters, "chapter")} of ${p.name} read`}
+          {!all && arc && !arcDone
+            ? `, ${arcCount} of ${arcLen} in ${arc.title}.`
+            : !all && "."}
           {here && " Tap again to unmark."}
         </p>
       </div>
-      {all && p.award && (
-        <div className={cn(CARD, "mt-6")}>
-          <p className="type-ui-overline text-ink-muted">
-            {earned ? "Award earned" : `Finishing ${p.name}`}
-          </p>
-          <h2 className="mt-1 font-reading text-xl leading-tight">
-            {p.award.title}
-          </h2>
-          {earned ? (
-            <p className="mt-2 font-ui text-sm">
-              You&apos;ve finished {p.name}.{" "}
-              <Link
-                href="/journey#awards"
-                className="underline decoration-rule-strong underline-offset-4 hover:decoration-ink"
-              >
-                See it on your journey
-              </Link>
-              .
-            </p>
-          ) : (
-            <ul className="mt-2 space-y-1 font-ui text-sm">
-              <Step done>
-                {p.chapters === 1
-                  ? "Its chapter read"
-                  : `All ${p.chapters} chapters read`}
-              </Step>
-              {w && w.ideasTotal > 0 && (
-                <Step done={ideasLeft === 0}>
-                  {ideasLeft === 0 ? (
-                    "Every key idea read"
-                  ) : (
-                    <>
-                      {plural(ideasLeft, "key idea")} still to read in{" "}
-                      <Link
-                        href={`/read/${p.book}`}
-                        className="underline decoration-rule-strong underline-offset-4 hover:decoration-ink"
-                      >
-                        {p.name}
-                      </Link>
-                    </>
-                  )}
-                </Step>
-              )}
-              {w && w.questionsTotal > 0 && (
-                <Step done={questionsLeft === 0}>
-                  {questionsLeft === 0
-                    ? "Every quiz question answered right"
-                    : `${plural(questionsLeft, "quiz question")} still to answer right`}
-                </Step>
-              )}
-              <Step done={!!note?.text.trim()}>A closing reflection</Step>
-            </ul>
-          )}
-          <div className="mt-6 border-t border-rule pt-6">
-            <Reflection
-              session={bookReflectionKey(p.book)}
-              prompt={p.award.reflect}
-            />
-          </div>
-        </div>
+      {showArc && (
+        <MarkCard
+          overline={
+            notes.has(arcKey)
+              ? "Bookmark earned"
+              : `${p.name} ${arc.from}–${arc.to} read`
+          }
+          title={arc.title}
+          label={`${arc.from}–${arc.to}`}
+          earned={notes.has(arcKey)}
+          session={arcKey}
+          reflect={arc.reflect}
+          done={`You've read ${p.name} ${arc.from}–${arc.to}.`}
+          todo="Write a short reflection to keep this bookmark."
+        />
+      )}
+      {all && p.mark && (
+        <MarkCard
+          overline={
+            notes.has(bookReflectionKey(p.book))
+              ? "Bookmark earned"
+              : `Finishing ${p.name}`
+          }
+          title={p.mark.title}
+          label={p.name}
+          earned={notes.has(bookReflectionKey(p.book))}
+          session={bookReflectionKey(p.book)}
+          reflect={p.mark.reflect}
+          done={`You've finished ${p.name}.`}
+          todo={`${
+            p.chapters === 1
+              ? "Its chapter is read."
+              : `All ${p.chapters} chapters are read.`
+          } A closing reflection finishes the bookmark.`}
+        />
       )}
     </section>
   );
 }
 
-function Step({
-  done = false,
-  children,
-}: {
-  done?: boolean;
-  children: React.ReactNode;
+function MarkCard(c: {
+  overline: string;
+  title: string;
+  label: string;
+  earned: boolean;
+  session: string;
+  reflect: string;
+  done: string;
+  todo: string;
 }) {
   return (
-    <li className={cn("flex items-start gap-2", done && "text-ink-muted")}>
-      <span
-        aria-hidden
-        className={cn(
-          "mt-0.5 inline-flex size-4 shrink-0 items-center justify-center rounded-full border",
-          done ? "border-ink bg-ink text-on-ink" : "border-rule-strong",
-        )}
-      >
-        {done && <Check className="size-3" strokeWidth={3} />}
-      </span>
-      <span>
-        <span className="sr-only">{done ? "Done: " : "To do: "}</span>
-        {children}
-      </span>
-    </li>
+    <div className={cn(CARD, "mt-6 flex gap-4 sm:gap-5")}>
+      <Bookmark size="md" label={c.label} fill={1} earned={c.earned} />
+      <div className="min-w-0 flex-1">
+        <p className="type-ui-overline text-ink-muted">{c.overline}</p>
+        <h2 className="mt-1 font-reading text-xl leading-tight">{c.title}</h2>
+        <p className="mt-2 font-ui text-sm">
+          {c.earned ? (
+            <>
+              {c.done}{" "}
+              <Link href="/journey#bookmarks" className={LINK}>
+                See your bookmarks
+              </Link>
+              .
+            </>
+          ) : (
+            c.todo
+          )}
+        </p>
+        <div className="mt-5 border-t border-rule pt-5">
+          <Reflection session={c.session} prompt={c.reflect} />
+        </div>
+      </div>
+    </div>
   );
 }

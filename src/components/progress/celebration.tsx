@@ -2,6 +2,7 @@
 import Link from "next/link";
 import { X } from "lucide-react";
 import { useEffect, useState } from "react";
+import { Bookmark } from "@/components/myrtle/bookmark";
 import { Portrait, PortraitPlaceholder } from "@/components/myrtle/portrait";
 import { useJourney, type JourneyData } from "@/lib/progress/hooks";
 import { markSeen } from "@/lib/progress/store";
@@ -59,8 +60,10 @@ function MomentCard({ moment }: { moment: Moment }) {
         revealed ? "translate-y-0 opacity-100" : "translate-y-2 opacity-0",
       )}
     >
-      <span className="shrink-0">
-        {moment.portrait ? (
+      <span className="flex w-16 shrink-0 justify-center">
+        {moment.bookmark ? (
+          <Bookmark size="toast" label="" earned />
+        ) : moment.portrait ? (
           <Portrait
             id={moment.portrait}
             size={64}
