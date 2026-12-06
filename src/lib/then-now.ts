@@ -28,6 +28,23 @@ export type TermMatch = {
 /** A run of plain text, or the text of a chip and the entry it points at. */
 export type Segment = string | { text: string; entry: string };
 
+/**
+ * A person, place, object or concept an idea is tagged with, to be marked
+ * where the prose names it. `key` is its glossary anchor (`person-adam`).
+ */
+export type Mention = { key: string; forms: string[] };
+
+/** Mentions ride in the same segments as terms, their entry prefixed with "@". */
+const MENTION = "@";
+export const isMention = (entry: string) => entry.startsWith(MENTION);
+export const mentionKey = (entry: string) => entry.slice(MENTION.length);
+const mentionEntry = (m: Mention): ChipEntry => ({
+  id: MENTION + m.key,
+  kind: "custom", // no count guard: a name is a name
+  term: m.forms[0],
+  forms: m.forms.slice(1),
+});
+
 const MEASURE_KINDS = new Set<ChipEntry["kind"]>([
   "length",
   "weight",
@@ -120,8 +137,10 @@ export function toSegments(text: string, matches: TermMatch[]): Segment[] {
  */
 export function chipParagraphs(
   paragraphs: string[],
-  entries: ChipEntry[],
+  terms: ChipEntry[],
+  mentions: Mention[] = [],
 ): Segment[][] {
+  const entries = [...terms, ...mentions.map(mentionEntry)];
   const seen = new Set<string>();
   return paragraphs.map((text) => {
     const first = findTerms(text, entries).filter((m) => {
@@ -133,10 +152,12 @@ export function chipParagraphs(
   });
 }
 
-/** Entry ids chipped anywhere in the segments, in order of appearance. */
+/** Then & Now entry ids chipped anywhere in the segments, in order of appearance. */
 export function chippedEntries(paragraphs: Segment[][]): string[] {
   return paragraphs.flatMap((p) =>
-    p.flatMap((s) => (typeof s === "string" ? [] : [s.entry])),
+    p.flatMap((s) =>
+      typeof s === "string" || isMention(s.entry) ? [] : [s.entry],
+    ),
   );
 }
 

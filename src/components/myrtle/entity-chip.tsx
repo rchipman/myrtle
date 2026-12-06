@@ -7,6 +7,7 @@ import { CertaintyBadge } from "./certainty-badge";
 import { SheetClose } from "./then-now-chip";
 import type { Certainty, EntityKind } from "@/lib/content/schema";
 import { cn } from "@/lib/cn";
+import { KIND_LABEL } from "@/lib/entity-kind";
 
 export type EntityView = {
   id: string;
@@ -24,12 +25,6 @@ const KIND_ICON = {
   place: MapPin,
   object: Amphora,
   theme: Waypoints,
-};
-const KIND_LABEL = {
-  person: "Person",
-  place: "Place",
-  object: "Object",
-  theme: "Concept",
 };
 
 /**

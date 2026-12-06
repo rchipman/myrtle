@@ -1,11 +1,10 @@
 import type { ReactNode } from "react";
 import { DidYouKnowCard } from "@/components/home/did-you-know-card";
 import { DraftTag } from "./draft-tag";
-import { splitDropCap } from "./drop-cap";
 import { EntityRow } from "./entity-chip";
 import { IdeaCards } from "./idea-cards";
+import { ideaProse } from "./idea-prose";
 import { PassageReader } from "./passage-reader";
-import { ProseText } from "./prose-text";
 import { ReadingSurface } from "./reading-surface";
 import { Quiz } from "@/components/progress/quiz";
 import { ReadMark, ReadTracker } from "@/components/progress/reading";
@@ -18,12 +17,9 @@ import {
   quizView,
   sourcesById,
   taggedEntities,
-  thenNowViews,
   visibleFacts,
-  visibleReference,
 } from "@/lib/content/site-content";
 import { factsForIdea } from "@/lib/did-you-know";
-import { chipParagraphs } from "@/lib/then-now";
 
 /**
  * One key idea, read: its header, the cards (with Then & Now chips and
@@ -58,19 +54,6 @@ export function IdeaReading({
   const sources = sourcesById(claimSourceIds(idea.claims));
   const quiz = withQuiz ? ideaQuiz(book.id, idea.id) : undefined;
 
-  // Then & Now chips: each entry at its first mention in the body, then "Go deeper".
-  // The drop-cap initial is not part of the chippable text. Quotes are never chipped.
-  const views = thenNowViews();
-  const prose = [
-    splitDropCap(idea.body[0]).rest,
-    ...idea.body.slice(1),
-    ...idea.deeper,
-  ];
-  const chipped = chipParagraphs(prose, visibleReference());
-  const chips = (i: number) => (
-    <ProseText key={i} segments={chipped[i]} views={views} idPrefix={idea.id} />
-  );
-  const deeperAt = idea.body.length;
   const facts = factsForIdea(visibleFacts(), idea).map(factView);
 
   return (
@@ -98,10 +81,7 @@ export function IdeaReading({
           <IdeaCards
             className="mt-6 max-w-3xl"
             idea={idea}
-            chips={{
-              body: idea.body.map((_, i) => chips(i)),
-              deeper: idea.deeper.map((_, i) => chips(deeperAt + i)),
-            }}
+            chips={ideaProse(idea, idea.id)}
             art={ideaCardArt(book.id, idea.id, entities)}
             sources={sources}
             preloadFirst

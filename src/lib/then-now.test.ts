@@ -10,6 +10,7 @@ import {
   describeModern,
   entryCertainty,
   findTerms,
+  isMention,
   rangeSentence,
   toSegments,
   type ChipEntry,
@@ -257,5 +258,43 @@ describe("entryCertainty", () => {
     expect(entryCertainty(ephah)).toBe("debated");
     const cubit = ENTRIES.find((e) => e.id === "cubit")!;
     expect(entryCertainty(cubit)).toBe("consensus");
+  });
+});
+
+describe("mentions", () => {
+  const mentions = [
+    { key: "person-abraham", forms: ["Abraham", "Abram"] },
+    { key: "theme-covenant", forms: ["Covenant", "covenant"] },
+  ];
+
+  it("marks each name once, at its first form, across paragraphs", () => {
+    const paras = chipParagraphs(
+      ["God calls Abram out of Ur.", "Abraham trusts the covenant."],
+      [],
+      mentions,
+    );
+    expect(paras[0]).toEqual([
+      "God calls ",
+      { text: "Abram", entry: "@person-abraham" },
+      " out of Ur.",
+    ]);
+    expect(paras[1]).toEqual([
+      "Abraham trusts the ",
+      { text: "covenant", entry: "@theme-covenant" },
+      ".",
+    ]);
+  });
+
+  it("does not mark a name inside another word", () => {
+    const [p] = chipParagraphs(["Abrahamic faith"], [], mentions);
+    expect(p).toEqual(["Abrahamic faith"]);
+  });
+
+  it("keeps mentions out of the Then & Now list", () => {
+    const paras = chipParagraphs(["Abram"], [], mentions);
+    expect(
+      paras[0].some((s) => typeof s !== "string" && isMention(s.entry)),
+    ).toBe(true);
+    expect(chippedEntries(paras)).toEqual([]);
   });
 });

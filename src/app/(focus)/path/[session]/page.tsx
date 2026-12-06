@@ -5,9 +5,9 @@ import { CertaintyBadge } from "@/components/myrtle/certainty-badge";
 import { DraftTag } from "@/components/myrtle/draft-tag";
 import { DropCapParagraph, splitDropCap } from "@/components/myrtle/drop-cap";
 import { ProseText } from "@/components/myrtle/prose-text";
-import { chipParagraphs } from "@/lib/then-now";
 import { EntityChip } from "@/components/myrtle/entity-chip";
 import { IdeaCards } from "@/components/myrtle/idea-cards";
+import { ideaProse } from "@/components/myrtle/idea-prose";
 import { PassageReader } from "@/components/myrtle/passage-reader";
 import { ReadMark, ReadTracker } from "@/components/progress/reading";
 import {
@@ -79,35 +79,6 @@ export async function generateMetadata({
 
 /** As for idea pages: the page is all URL-dependent, so `notFound()` gives a real 404. */
 export const instant = false;
-
-/**
- * Then & Now chips for an idea's prose, as on the idea page: each entry at
- * its first mention. In a session their notes slide up from the bottom.
- */
-function ideaChips(
-  idea: { body: string[]; deeper: string[] },
-  idPrefix: string,
-) {
-  const views = thenNowViews();
-  const prose = [
-    splitDropCap(idea.body[0]).rest,
-    ...idea.body.slice(1),
-    ...idea.deeper,
-  ];
-  const chipped = chipParagraphs(prose, visibleReference());
-  const chips = (i: number) => (
-    <ProseText
-      key={i}
-      segments={chipped[i]}
-      views={views}
-      idPrefix={idPrefix}
-    />
-  );
-  return {
-    body: idea.body.map((_, i) => chips(i)),
-    deeper: idea.deeper.map((_, i) => chips(idea.body.length + i)),
-  };
-}
 
 const eraLabel = (id: string) => ERAS.find((e) => e.id === id)?.label ?? id;
 const refLabel = (r: string) => (isValidRef(r) ? formatRef(r) : r);
@@ -251,7 +222,7 @@ export default async function Page({ params }: PageProps<"/path/[session]">) {
             <IdeaCards
               idea={k}
               idPrefix={`${session.id}-${k.id}`}
-              chips={ideaChips(k, `${session.id}-${k.id}`)}
+              chips={ideaProse(k, `${session.id}-${k.id}`)}
               art={ideaCardArt(k.book, k.id, taggedEntities(k.tags))}
               sources={sourcesById(claimSourceIds(k.claims))}
               nested

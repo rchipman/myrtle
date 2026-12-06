@@ -99,5 +99,8 @@ Nothing is pushed since the last push. The repo is at github.com/rchipman/myrtle
 
 1. **Sprig in the medallions:** done. The sprig stands left of the letter in every medallion; small portraits use a face crop.
 2. **Glossary:** done, at /glossary (linked from Read and the footer).
-3. **Mentions in the text:** a dashed underline on people, places, objects, dates, measurements and unusual words, with a portaled, edge-aware tooltip (medallion, kind, name, summary) that links to the glossary.
+3. **Mentions in the text:** done for tagged people, places, objects and concepts (dashed underline, card with portrait, links to the glossary); measures, money, time and roles were already marked by Then & Now. Still to do: dates, and unusual vocabulary (needs a word list).
+
+**Where I stopped (2026-12-05):** M3 items 1–3 committed. Next is the Atlas (item 4): start with a free, keyless approach (static SVG or self-hosted tiles) and ask Rob before any paid map service.
+
 4. **The Atlas:** map and time, place pins, routes, and the "See it" moments the Path sessions already point at. A paid map service or key needs Rob first.

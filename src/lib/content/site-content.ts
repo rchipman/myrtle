@@ -9,11 +9,12 @@ import { getPortrait } from "@/lib/art";
 import { ideaCardArt } from "@/lib/card-art";
 import { buildCardFace, type CardFaceView } from "@/lib/card-faces";
 import type { EntityView } from "@/components/myrtle/entity-chip";
+import type { MentionView } from "@/components/myrtle/mention-chip";
 import type { ThenNowView } from "@/components/myrtle/then-now-chip";
 import type { DidYouKnowView } from "@/components/home/did-you-know-card";
 import { formatRef, isValidRef } from "@/lib/bible/reference";
 import { quoteSegments } from "@/lib/bible/text-core";
-import { describeModern, entryCertainty } from "@/lib/then-now";
+import { describeModern, entryCertainty, type Mention } from "@/lib/then-now";
 import { isVisible, loadContentOrThrow } from "./load";
 import { arcsWithIdeas, canonicalOrder, ideasInReadingOrder } from "./read";
 import type { QuizView } from "@/components/progress/quiz";
@@ -112,6 +113,38 @@ export function thenNowViews(): Map<string, ThenNowView> {
       },
     ]),
   );
+}
+
+/**
+ * The people, places, objects and concepts an idea is tagged with, as
+ * mentions to mark in its prose and the cards they open. A concept is also
+ * found in lower case mid-sentence ("Creation" → "creation").
+ */
+export function ideaMentions(tags: {
+  people: string[];
+  places: string[];
+  objects: string[];
+  themes: string[];
+}): { mentions: Mention[]; views: Map<string, MentionView> } {
+  const all = getContent().entities.filter(isVisible);
+  const mentions: Mention[] = [];
+  const views = new Map<string, MentionView>();
+  for (const v of taggedEntities(tags)) {
+    const e = all.find((x) => x.kind === v.kind && x.id === v.id);
+    if (!e) continue;
+    const key = `${e.kind}-${e.id}`; // the glossary's anchor (glossaryKey)
+    const names = [e.name, ...e.aliases];
+    const forms =
+      e.kind === "theme"
+        ? [
+            ...names,
+            ...names.map((n) => n.charAt(0).toLowerCase() + n.slice(1)),
+          ]
+        : names;
+    mentions.push({ key, forms: [...new Set(forms)] });
+    views.set(key, { ...v, key });
+  }
+  return { mentions, views };
 }
 
 /** Did-you-know cards that may be shown (drafts in development only). */

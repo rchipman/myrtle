@@ -275,6 +275,36 @@
   }
 }
 
+/* Mentions: a person, place, object or concept named in the prose, with a
+ * dashed underline (Then & Now terms are dotted and carry a glyph). Pressing
+ * it opens the same popover. See src/components/myrtle/mention-chip.tsx. */
+.mention-chip {
+  display: inline;
+  padding: 0 0.08em;
+  margin: 0 -0.08em;
+  border-radius: 3px;
+  font: inherit;
+  color: inherit;
+  text-align: inherit;
+  cursor: pointer;
+  text-decoration-line: underline;
+  text-decoration-style: dashed;
+  text-decoration-color: var(--ink-muted);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.24em;
+  transition: background-color 150ms;
+}
+.mention-chip:hover,
+.mention-chip:has(+ :popover-open) {
+  background: var(--surface-sunken);
+  text-decoration-color: var(--ink);
+}
+@media (prefers-reduced-motion: reduce) {
+  .mention-chip {
+    transition: none;
+  }
+}
+
 /* The popover: centred by the browser by default; beside the word where CSS
  * anchor positioning is supported. */
 .then-now-pop {

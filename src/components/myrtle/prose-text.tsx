@@ -1,21 +1,24 @@
 import type { ReactNode } from "react";
 import { emphasise, markDialogue } from "@/lib/emphasis";
-import type { Segment } from "@/lib/then-now";
+import { isMention, mentionKey, type Segment } from "@/lib/then-now";
+import { MentionChip, type MentionView } from "./mention-chip";
 import { ThenNowChip, type ThenNowView } from "./then-now-chip";
 
 /**
  * An idea paragraph as the reader sees it: its one `**key phrase**` in bold
  * (`.key-phrase`), its dialogue in bold (`.dialogue`: what someone says, in
- * curly quotes) and, when given, its Then & Now chips. A chip inside a bold
- * run is bold with it. Without chips, pass the paragraph as one string.
+ * curly quotes) and, when given, its Then & Now chips and its mentions (names
+ * with a card). A chip inside a bold run is bold with it. Without chips, pass the paragraph as one string.
  */
 export function ProseText({
   segments,
   views,
+  mentions,
   idPrefix = "",
 }: {
   segments: Segment[] | string;
   views?: Map<string, ThenNowView>;
+  mentions?: Map<string, MentionView>;
   idPrefix?: string;
 }) {
   const runs = markDialogue(
@@ -26,6 +29,19 @@ export function ProseText({
     r.strong ? "key-phrase" : r.dialogue ? "dialogue" : "";
   const render = (s: Segment, key: number): ReactNode => {
     if (typeof s === "string") return s;
+    if (isMention(s.entry)) {
+      const key = mentionKey(s.entry);
+      const m = mentions?.get(key);
+      if (!m) return s.text;
+      return (
+        <MentionChip
+          key={key}
+          text={s.text}
+          view={m}
+          popId={`${idPrefix}-m-${key}`}
+        />
+      );
+    }
     const view = views?.get(s.entry);
     if (!view) return s.text;
     return (
