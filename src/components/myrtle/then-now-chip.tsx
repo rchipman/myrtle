@@ -8,6 +8,7 @@ import {
   UsersRound,
   Weight,
   Wheat,
+  X,
 } from "lucide-react";
 import { CertaintyBadge } from "./certainty-badge";
 import type { Certainty, ThenNow } from "@/lib/content/schema";
@@ -99,6 +100,7 @@ export function ThenNowChip({
         <span className="flex items-center gap-1.5 text-[0.6875rem] tracking-[0.12em] text-ink-muted uppercase">
           <Icon aria-hidden className="size-3.5" strokeWidth={1.75} />
           Then &amp; Now · {THEN_NOW_KIND_LABEL[view.kind]}
+          <SheetClose popId={popId} />
         </span>
         <span
           id={`${popId}-h`}
@@ -121,6 +123,21 @@ export function ThenNowChip({
         </span>
       </span>
     </>
+  );
+}
+
+/** Close for a popover shown as a bottom sheet (globals.css: context sheets). */
+export function SheetClose({ popId }: { popId: string }) {
+  return (
+    <button
+      type="button"
+      popoverTarget={popId}
+      popoverTargetAction="hide"
+      className="sheet-close -my-2 -mr-2 ml-auto size-11 shrink-0 items-center justify-center rounded-full text-ink-muted normal-case hover:bg-ink/5 hover:text-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus"
+    >
+      <X aria-hidden className="size-5" />
+      <span className="sr-only">Close</span>
+    </button>
   );
 }
 

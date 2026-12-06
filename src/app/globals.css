@@ -277,6 +277,86 @@
   justify-self: center;
 }
 
+/* ---------- Context sheets ----------
+ * Context that slides up from the bottom of the screen, like a footnote, so
+ * the reader never leaves the page: entity chips everywhere, and Then & Now
+ * notes inside a Path session (focus mode). Native popovers: Escape, a tap
+ * outside or the Close button dismisses them.
+ */
+.context-sheet,
+.session-focus .then-now-pop {
+  position: fixed;
+  inset: auto 0 0 0;
+  position-area: none;
+  position-try-fallbacks: none;
+  margin: 0 auto;
+  width: min(40rem, 100%);
+  max-height: 75dvh;
+  overflow-y: auto;
+  border-width: 1px 1px 0;
+  border-radius: 1rem 1rem 0 0;
+  padding: 0.75rem 1.5rem calc(1.5rem + env(safe-area-inset-bottom));
+  font-size: 1rem;
+  box-shadow: var(--shadow-lift);
+}
+.context-sheet::before,
+.session-focus .then-now-pop::before {
+  content: "";
+  display: block;
+  width: 2.5rem;
+  height: 0.25rem;
+  margin: 0 auto 0.875rem;
+  border-radius: 999px;
+  background: var(--rule-strong);
+}
+.context-sheet:popover-open,
+.session-focus .then-now-pop:popover-open {
+  display: block;
+}
+.context-sheet::backdrop,
+.session-focus .then-now-pop::backdrop {
+  background: color-mix(in srgb, var(--ink) 18%, transparent);
+}
+.sheet-close {
+  display: none;
+}
+.context-sheet .sheet-close,
+.session-focus .then-now-pop .sheet-close {
+  display: inline-flex;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .context-sheet,
+  .session-focus .then-now-pop {
+    transition:
+      translate 0.28s cubic-bezier(0.2, 0.8, 0.2, 1),
+      overlay 0.28s allow-discrete,
+      display 0.28s allow-discrete;
+    translate: 0 100%;
+  }
+  .context-sheet:popover-open,
+  .session-focus .then-now-pop:popover-open {
+    translate: 0 0;
+    @starting-style {
+      translate: 0 100%;
+    }
+  }
+  .context-sheet::backdrop,
+  .session-focus .then-now-pop::backdrop {
+    transition:
+      opacity 0.28s,
+      overlay 0.28s allow-discrete,
+      display 0.28s allow-discrete;
+    opacity: 0;
+  }
+  .context-sheet:popover-open::backdrop,
+  .session-focus .then-now-pop:popover-open::backdrop {
+    opacity: 1;
+    @starting-style {
+      opacity: 0;
+    }
+  }
+}
+
 /* ---------- Idea cards ----------
  * One point per card (components/myrtle/idea-cards.tsx and card-deck.tsx).
  * Stack: distinct cards one under another (wide screens, "scroll" layout).
