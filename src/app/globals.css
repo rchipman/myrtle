@@ -71,10 +71,12 @@
 
 /* ---------- Emphasis and speech ----------
  * `.key-phrase`: the one **key phrase** of an idea (src/lib/emphasis.ts).
+ * `.dialogue`: what someone says in idea prose, in curly quotes (same file).
  * `.speech-divine`: the words of God and of Jesus in scripture, in gold ink
  * (src/lib/speech.ts). The colour is a second cue; the weight carries it in
  * high contrast, and a legend says what gold means. */
-.key-phrase {
+.key-phrase,
+.dialogue {
   font-weight: 600;
 }
 .speech-divine {

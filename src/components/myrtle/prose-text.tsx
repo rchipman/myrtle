@@ -1,12 +1,13 @@
 import type { ReactNode } from "react";
-import { emphasise } from "@/lib/emphasis";
+import { emphasise, markDialogue } from "@/lib/emphasis";
 import type { Segment } from "@/lib/then-now";
 import { ThenNowChip, type ThenNowView } from "./then-now-chip";
 
 /**
  * An idea paragraph as the reader sees it: its one `**key phrase**` in bold
- * (`.key-phrase`) and, when given, its Then & Now chips. A chip inside the
- * phrase is bold with it. Without chips, pass the paragraph as one string.
+ * (`.key-phrase`), its dialogue in bold (`.dialogue`: what someone says, in
+ * curly quotes) and, when given, its Then & Now chips. A chip inside a bold
+ * run is bold with it. Without chips, pass the paragraph as one string.
  */
 export function ProseText({
   segments,
@@ -17,7 +18,12 @@ export function ProseText({
   views?: Map<string, ThenNowView>;
   idPrefix?: string;
 }) {
-  const runs = emphasise(typeof segments === "string" ? [segments] : segments);
+  const runs = markDialogue(
+    emphasise(typeof segments === "string" ? [segments] : segments),
+    (s) => s.text,
+  );
+  const kind = (r: (typeof runs)[number]) =>
+    r.strong ? "key-phrase" : r.dialogue ? "dialogue" : "";
   const render = (s: Segment, key: number): ReactNode => {
     if (typeof s === "string") return s;
     const view = views?.get(s.entry);
@@ -31,22 +37,23 @@ export function ProseText({
       />
     );
   };
-  // Group neighbouring runs so a bold phrase is one <strong>.
+  // Group neighbouring runs of the same kind, so a bold run is one <strong>.
   const out: ReactNode[] = [];
   for (let i = 0; i < runs.length;) {
-    if (!runs[i].strong) {
+    const k = kind(runs[i]);
+    if (!k) {
       out.push(render(runs[i].part, i));
       i++;
       continue;
     }
     const start = i;
     const inner: ReactNode[] = [];
-    while (i < runs.length && runs[i].strong) {
+    while (i < runs.length && kind(runs[i]) === k) {
       inner.push(render(runs[i].part, i));
       i++;
     }
     out.push(
-      <strong key={`s${start}`} className="key-phrase">
+      <strong key={`s${start}`} className={k}>
         {inner}
       </strong>,
     );

@@ -56,3 +56,84 @@ export function emphasise<T>(
   }
   return out;
 }
+
+/**
+ * Dialogue in idea prose: words in curly double quotes that someone says,
+ * shown in bold so speech stands out from narration. A quote counts when it
+ * reads as an utterance: four words or more, ending in "!" or "?", or two
+ * words or more ending in a comma (speech the sentence carries on around:
+ * prays to “Abba, Father,” asking…). A short quote ("deacon", "propitiation")
+ * is a word being discussed and stays plain.
+ * The range includes the quote marks.
+ */
+export function isUtterance(inner: string): boolean {
+  const t = inner.trim();
+  if (!t) return false;
+  const words = t.split(/\s+/).length;
+  return (
+    words >= 4 || /[!?][’']?[,.]?$/.test(t) || (words >= 2 && t.endsWith(","))
+  );
+}
+
+/** `[start, end)` ranges of the dialogue in a paragraph's plain text. */
+export function dialogueRanges(text: string): Array<[number, number]> {
+  const out: Array<[number, number]> = [];
+  let open = -1;
+  for (let i = 0; i < text.length; i++) {
+    const c = text[i];
+    if (c === "“") {
+      if (open >= 0) return []; // nested or unbalanced: leave it plain
+      open = i;
+    } else if (c === "”") {
+      if (open < 0) return [];
+      if (isUtterance(text.slice(open + 1, i))) out.push([open, i + 1]);
+      open = -1;
+    }
+  }
+  return open >= 0 ? [] : out;
+}
+
+/** A run of an emphasised paragraph, with whether it is dialogue. */
+export type Marked<T> = Emphasised<T> & { dialogue: boolean };
+
+/**
+ * Marks the dialogue in runs from `emphasise`. String runs are cut at the
+ * edges of each quote; any other part (a Then & Now chip) is dialogue when it
+ * starts inside one. `textOf` gives such a part's text, for the offsets.
+ */
+export function markDialogue<T>(
+  runs: ReadonlyArray<Emphasised<string | T>>,
+  textOf: (part: T) => string,
+): Array<Marked<string | T>> {
+  const len = (p: string | T) => (typeof p === "string" ? p : textOf(p)).length;
+  const ranges = dialogueRanges(
+    runs
+      .map((r) => (typeof r.part === "string" ? r.part : textOf(r.part)))
+      .join(""),
+  );
+  const inside = (at: number) => ranges.some(([s, e]) => at >= s && at < e);
+  const out: Array<Marked<string | T>> = [];
+  let at = 0;
+  for (const r of runs) {
+    const n = len(r.part);
+    if (typeof r.part !== "string") {
+      out.push({ ...r, dialogue: inside(at) });
+    } else {
+      // Cut at every range edge that falls inside this run.
+      const cuts = [0, n];
+      for (const [s, e] of ranges)
+        for (const x of [s - at, e - at]) if (x > 0 && x < n) cuts.push(x);
+      cuts.sort((a, b) => a - b);
+      for (let i = 0; i < cuts.length - 1; i++) {
+        if (cuts[i] === cuts[i + 1]) continue;
+        out.push({
+          part: r.part.slice(cuts[i], cuts[i + 1]),
+          strong: r.strong,
+          dialogue: inside(at + cuts[i]),
+        });
+      }
+    }
+    at += n;
+  }
+  return out;
+}
