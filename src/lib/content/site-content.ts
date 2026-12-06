@@ -7,9 +7,13 @@ import "server-only";
 import { cache } from "react";
 import { getPortrait } from "@/lib/art";
 import type { EntityView } from "@/components/myrtle/entity-chip";
+import type { ThenNowView } from "@/components/myrtle/then-now-chip";
+import type { DidYouKnowView } from "@/components/home/did-you-know-card";
+import { formatRef } from "@/lib/bible/reference";
+import { describeModern, entryCertainty } from "@/lib/then-now";
 import { isVisible, loadContentOrThrow } from "./load";
 import { arcsWithIdeas, canonicalOrder, ideasInReadingOrder } from "./read";
-import type { Entity, Source } from "./schema";
+import type { DidYouKnow, Entity, Source } from "./schema";
 
 export const getContent = cache(() => loadContentOrThrow());
 
@@ -71,4 +75,47 @@ export function taggedEntities(tags: {
     ...pick("object", tags.objects),
     ...pick("theme", tags.themes),
   ];
+}
+
+/** Then & Now entries that may be shown (drafts in development only). */
+export function visibleReference() {
+  return getContent().reference.filter(isVisible);
+}
+
+export function visibleReferenceEntry(id: string) {
+  return visibleReference().find((t) => t.id === id);
+}
+
+/** What a Then & Now chip shows, keyed by entry id. */
+export function thenNowViews(): Map<string, ThenNowView> {
+  return new Map(
+    visibleReference().map((t) => [
+      t.id,
+      {
+        id: t.id,
+        kind: t.kind,
+        summary: t.summary,
+        certainty: entryCertainty(t),
+        modern: t.modern ? describeModern(t.modern) : undefined,
+      },
+    ]),
+  );
+}
+
+/** Did-you-know cards that may be shown (drafts in development only). */
+export function visibleFacts() {
+  return getContent().facts.filter(isVisible);
+}
+
+/** What a Did-you-know card shows, with its Reference link when the entry is visible. */
+export function factView(f: DidYouKnow): DidYouKnowView {
+  const entry = f.reference ? visibleReferenceEntry(f.reference) : undefined;
+  return {
+    id: f.id,
+    title: f.title,
+    text: f.claim.text,
+    certainty: f.claim.certainty,
+    refs: f.claim.refs.map(formatRef),
+    reference: entry && { href: `/reference/${entry.id}`, term: entry.term },
+  };
 }

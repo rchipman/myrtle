@@ -205,3 +205,74 @@
     linear-gradient(to bottom, transparent, #000 8%, #000 50%, transparent 92%);
   mask-composite: intersect;
 }
+
+/* ---------- Then & Now chips ----------
+ * A word in the prose, not a pill: a dotted underline and a small engraved glyph,
+ * so it reads as "this has a modern equivalent" rather than "this is a person or
+ * place" (those are the rounded Entity Chips). Monochrome in every theme.
+ * See src/components/myrtle/then-now-chip.tsx. */
+.then-now-chip {
+  display: inline;
+  padding: 0 0.08em;
+  margin: 0 -0.08em;
+  border-radius: 3px;
+  font: inherit;
+  color: inherit;
+  text-align: inherit;
+  cursor: pointer;
+  text-decoration-line: underline;
+  text-decoration-style: dotted;
+  text-decoration-color: var(--ink-muted);
+  text-decoration-thickness: 1.5px;
+  text-underline-offset: 0.22em;
+  transition: background-color 150ms;
+}
+.then-now-chip:hover,
+.then-now-chip:has(+ :popover-open) {
+  background: var(--surface-sunken);
+  text-decoration-color: var(--ink);
+}
+.then-now-glyph {
+  display: inline-block;
+  width: 0.62em;
+  height: 0.62em;
+  margin-left: 0.12em;
+  vertical-align: 0.5em;
+  color: var(--ink-muted);
+}
+@media (prefers-reduced-motion: reduce) {
+  .then-now-chip {
+    transition: none;
+  }
+}
+
+/* The popover: centred by the browser by default; beside the word where CSS
+ * anchor positioning is supported. */
+.then-now-pop {
+  width: min(20rem, calc(100vw - 2rem));
+  text-align: left;
+}
+.then-now-pop:popover-open {
+  display: block;
+}
+@supports (position-area: block-end) {
+  .then-now-pop {
+    inset: auto;
+    margin: 0.375rem 0;
+    position-area: block-end span-inline-end;
+    position-try-fallbacks:
+      flip-inline,
+      --then-now-below,
+      flip-block,
+      flip-block flip-inline,
+      --then-now-above;
+  }
+}
+@position-try --then-now-below {
+  position-area: block-end span-all;
+  justify-self: center;
+}
+@position-try --then-now-above {
+  position-area: block-start span-all;
+  justify-self: center;
+}

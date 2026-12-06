@@ -311,6 +311,8 @@ export const DidYouKnow = z.object({
   title: z.string().min(5).max(70),
   claim: Claim,
   tags: Tags,
+  /** The Then & Now entry (content/reference/<id>.json) the card links to, if any. */
+  reference: Id.optional(),
   status: Status,
 });
 export type DidYouKnow = z.infer<typeof DidYouKnow>;

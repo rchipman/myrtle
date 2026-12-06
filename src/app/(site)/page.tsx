@@ -5,34 +5,22 @@ import { Hero } from "@/components/home/hero";
 import { PathCard } from "@/components/home/path-card";
 import { DropCapParagraph } from "@/components/myrtle/drop-cap";
 import { RuledHeading, SprigDivider } from "@/components/myrtle/ornament";
-import { formatRef } from "@/lib/bible/reference";
-import { isVisible, loadContentOrThrow } from "@/lib/content/load";
+import { factView, visibleFacts } from "@/lib/content/site-content";
 import { JOURNEY } from "@/lib/story";
 import { cn } from "@/lib/cn";
 
-/** Never more than one Did-you-know per screen: the first visible one. */
-function homeFact() {
-  const f = loadContentOrThrow().facts.find(isVisible);
-  return (
-    f && {
-      id: f.id,
-      title: f.title,
-      text: f.claim.text,
-      certainty: f.claim.certainty,
-      refs: f.claim.refs.map(formatRef),
-    }
-  );
-}
-
 export default function Home() {
-  const fact = homeFact();
+  // One card at a time: the first visible fact the reader has not hidden.
+  const facts = visibleFacts().map(factView);
   return (
     <div className="space-y-(--space-7) lg:space-y-(--space-8)">
       <Hero />
 
-      <div className={cn("grid gap-(--space-5)", fact && "lg:grid-cols-2")}>
+      <div
+        className={cn("grid gap-(--space-5)", facts.length && "lg:grid-cols-2")}
+      >
         <PathCard />
-        {fact && <DidYouKnowCard fact={fact} />}
+        {facts.length > 0 && <DidYouKnowCard facts={facts} />}
       </div>
 
       <section

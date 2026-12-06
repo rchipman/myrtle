@@ -33,6 +33,7 @@ _Last updated 2026-12-05. M1 and the design-system redesign are approved; M2 is 
 | Background decoration | Map band removed. Hero-only engraved chart flourish (Natural Earth eastern Mediterranean, compass rose, rhumb lines, "Mare Internum"), parchment grain (6%), sprig and ruled-heading dividers | `src/components/home/chart-flourish.tsx`, `npm run art:chart`, `src/components/myrtle/ornament.tsx`, `--grain` |
 | Did you know? | New content type with validator checks | `content/did-you-know/` |
 | Quiz checker | Claude Opus 5.5 checks each quiz answer against the BSB text of its `ref`; reports per book, a human decision for every question, cached re-runs, `--dry-run` cost estimate. Built and tested with a fake client; not run against the API yet (needs Rob's go-ahead: about $8.50 for all 262 questions) | `scripts/validate/quiz-llm.ts`, `npm run validate:quizzes`, `npm run quiz:decide`, `reports/quiz-llm/` |
+| Then & Now in reading | Inline chips with a popover in idea prose (first mention per idea), `/reference/[id]` pages, a Did-you-know footer on idea pages chosen by passages and tags, dismissals remembered | `src/lib/then-now.ts`, `src/components/myrtle/then-now-chip.tsx`, `src/app/(site)/reference/[id]/`, `src/lib/did-you-know.ts` |
 
 ## Content awaiting review (`status: draft`)
 
