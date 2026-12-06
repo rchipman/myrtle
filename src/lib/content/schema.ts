@@ -217,6 +217,21 @@ export const Book = z.object({
 });
 export type Book = z.infer<typeof Book>;
 
+/** Longest quote (characters, whitespace collapsed) that fits on a collectible card face: "about 220". */
+export const CARD_QUOTE_MAX = 225;
+
+/**
+ * The collectible card a reader earns by passing the idea's quiz: the title,
+ * a plain summary, and one verbatim verse picked from `quotes`.
+ */
+export const IdeaCard = z.object({
+  /** One or two plain sentences: the heart of the idea, not a teaser. */
+  summary: z.string().min(60).max(200),
+  /** Index into the idea's `quotes`; the verse shown on the card face. */
+  quote: z.number().int().nonnegative().default(0),
+});
+export type IdeaCard = z.infer<typeof IdeaCard>;
+
 export const KeyIdea = z.object({
   id: Id,
   book: Id,
@@ -231,6 +246,8 @@ export const KeyIdea = z.object({
   whereToRead: z.array(Ref).min(1),
   claims: z.array(Claim).default([]),
   tags: Tags,
+  /** Collectible card face. Optional for now; the validator warns when an approved idea lacks one. */
+  card: IdeaCard.optional(),
   status: Status,
 });
 export type KeyIdea = z.infer<typeof KeyIdea>;

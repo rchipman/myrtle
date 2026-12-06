@@ -17,7 +17,12 @@ import {
   type Content,
   type Issue,
 } from "../../src/lib/content/load";
-import type { Claim, Quote, Tags } from "../../src/lib/content/schema";
+import {
+  CARD_QUOTE_MAX,
+  type Claim,
+  type Quote,
+  type Tags,
+} from "../../src/lib/content/schema";
 import { lintProse } from "../../src/lib/content/style";
 import { ERAS } from "../../src/lib/story";
 
@@ -252,6 +257,28 @@ export function validate(content: Content): Issue[] {
     tags(k.file, k.tags);
     prose(k.file, "body", k.body);
     if (k.deeper.length) prose(k.file, "deeper", k.deeper);
+    if (!k.card) {
+      if (k.status !== "draft")
+        warn(k.file, "card", "an approved idea should have a collectible card");
+    } else {
+      const q = k.quotes[k.card.quote];
+      if (!q)
+        err(
+          k.file,
+          "card.quote",
+          `no quote ${k.card.quote} (the idea has ${k.quotes.length})`,
+        );
+      else {
+        const len = q.text.replace(/\s+/g, " ").trim().length;
+        if (len > CARD_QUOTE_MAX)
+          err(
+            k.file,
+            "card.quote",
+            `quote ${k.card.quote} is ${len} characters; a card fits ${CARD_QUOTE_MAX} (add a shorter, trimmed quote)`,
+          );
+      }
+      prose(k.file, "card.summary", [k.card.summary]);
+    }
   }
 
   // ---- did you know?

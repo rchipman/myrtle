@@ -71,7 +71,7 @@ const RUTH = {
   status: "draft",
 };
 
-function run(over: Files = {}) {
+function issuesFor(over: Files = {}) {
   const root = mkdtempSync(join(tmpdir(), "myrtle-content-"));
   const files: Files = {
     "sources.json": SOURCES,
@@ -89,13 +89,74 @@ function run(over: Files = {}) {
     );
   }
   const { content, issues } = loadContent(root);
-  return [...issues, ...validate(content)]
-    .filter((i) => i.level === "error")
-    .map((i) => `${i.path ?? ""}: ${i.message}`);
+  return [...issues, ...validate(content)];
 }
+const only = (level: "error" | "warning", over: Files = {}) =>
+  issuesFor(over)
+    .filter((i) => i.level === level)
+    .map((i) => `${i.path ?? ""}: ${i.message}`);
+const run = (over: Files = {}) => only("error", over);
+const warnings = (over: Files = {}) => only("warning", over);
 
 describe("content validator", () => {
   it("passes good content", () => expect(run()).toEqual([]));
+
+  describe("collectible cards", () => {
+    const CARD = {
+      summary:
+        "Ruth chose to stay with Naomi, binding herself to Naomi's people and God.",
+      quote: 0,
+    };
+    const idea = (over: object) => ({
+      "books/ruth/ideas/loyal.json": { ...IDEA, ...over },
+    });
+    it("accepts a card, and defaults its quote to the first", () => {
+      const { quote, ...noIndex } = CARD;
+      void quote;
+      expect(run(idea({ card: CARD }))).toEqual([]);
+      expect(run(idea({ card: noIndex }))).toEqual([]);
+      expect(warnings(idea({ card: CARD }))).toEqual([]);
+    });
+    it("warns only when an approved idea has no card", () => {
+      expect(warnings()).toEqual([]);
+      expect(warnings(idea({ status: "approved" })).join()).toMatch(
+        /card: an approved idea should have a collectible card/,
+      );
+      expect(warnings(idea({ status: "approved", card: CARD }))).toEqual([]);
+    });
+    it("rejects a quote index that doesn't exist", () => {
+      expect(run(idea({ card: { ...CARD, quote: 1 } })).join()).toMatch(
+        /card\.quote: no quote 1 \(the idea has 1\)/,
+      );
+    });
+    it("rejects a card quote too long for the card face", () => {
+      const text =
+        "But Ruth replied: “Do not urge me to leave you or to turn from following you. For wherever you go, I will go, and wherever you live, I will live; your people will be my people, and your God will be my God. Where you die, I will die, and there I will be buried.";
+      expect(text.length).toBeGreaterThan(220);
+      const errs = run(
+        idea({
+          quotes: [{ ref: "Ruth 1:16-17", translation: "BSB", text }],
+          card: CARD,
+        }),
+      ).join();
+      expect(errs).toMatch(/card\.quote: quote 0 is \d+ characters/);
+    });
+    it("checks the summary's length and lints it like body text", () => {
+      expect(run(idea({ card: { summary: "Too short." } })).join()).toMatch(
+        /card\.summary/,
+      );
+      const errs = run(
+        idea({
+          card: {
+            summary:
+              "Ruth's choice obviously proves that loyalty matters more than anything else.",
+          },
+        }),
+      ).join("\n");
+      expect(errs).toMatch(/card\.summary: 'proves' overstates/);
+      expect(errs).toMatch(/card\.summary: talks down/);
+    });
+  });
 
   it("rejects a quote that is not verbatim", () => {
     const errs = run({
