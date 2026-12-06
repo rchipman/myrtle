@@ -13,10 +13,18 @@ import { QuoteBlock } from "@/components/myrtle/quote-block";
 import { ReadingSurface } from "@/components/myrtle/reading-surface";
 import { SourcesList } from "@/components/myrtle/sources-list";
 import { ChippedText } from "@/components/myrtle/then-now-chip";
+import { Quiz } from "@/components/progress/quiz";
+import {
+  ReadMark,
+  ReadTracker,
+  ViewRecorder,
+} from "@/components/progress/reading";
 import { Breadcrumb } from "@/components/shell/breadcrumb";
 import { formatRef, isValidRef } from "@/lib/bible/reference";
 import { claimSourceIds, neighbours } from "@/lib/content/read";
 import {
+  ideaQuiz,
+  quizView,
   factView,
   sourcesById,
   taggedEntities,
@@ -78,6 +86,7 @@ export default async function Page({
   const entities = taggedEntities(idea.tags);
   const sources = sourcesById(claimSourceIds(idea.claims));
   const base = `/read/${book.id}`;
+  const quiz = ideaQuiz(book.id, idea.id);
 
   // Then & Now chips: each entry at its first mention in the body, then "Go deeper".
   // The drop-cap initial is not part of the chippable text. Quotes are never chipped.
@@ -104,58 +113,67 @@ export default async function Page({
         ]}
       />
 
+      <ViewRecorder
+        kind="idea"
+        id={`${book.id}/${idea.id}`}
+        title={idea.title}
+        href={`${base}/${idea.id}`}
+      />
       <article className="mt-6">
-        <ReadingSurface>
-          <header className="max-w-3xl">
-            <p className="flex flex-wrap items-center gap-x-2 gap-y-1 font-sans text-xs font-medium tracking-[0.14em] text-fg-muted uppercase">
-              <span>
-                {book.title}
-                {arc && ` · ${arc.title}`}
-              </span>
-              {idea.status === "draft" && <DraftTag />}
-            </p>
-            <h1 className="mt-2 font-read text-read-3 leading-read-tight font-medium text-balance">
-              {idea.title}
-            </h1>
-          </header>
+        <ReadTracker idea={idea.id} book={book.id}>
+          <ReadingSurface>
+            <header className="max-w-3xl">
+              <p className="flex flex-wrap items-center gap-x-2 gap-y-1 font-sans text-xs font-medium tracking-[0.14em] text-fg-muted uppercase">
+                <span>
+                  {book.title}
+                  {arc && ` · ${arc.title}`}
+                </span>
+                {idea.status === "draft" && <DraftTag />}
+                <ReadMark idea={idea.id} />
+              </p>
+              <h1 className="mt-2 font-read text-read-3 leading-read-tight font-medium text-balance">
+                {idea.title}
+              </h1>
+            </header>
 
-          <div className="prose-myrtle mt-6">
-            {idea.body.map((text, i) =>
-              i === 0 ? (
-                <DropCapParagraph key={i} rest={chips(0)}>
-                  {text}
-                </DropCapParagraph>
-              ) : (
-                <p key={i}>{chips(i)}</p>
-              ),
-            )}
-          </div>
-
-          <div className="mt-8 max-w-[var(--read-measure)] space-y-6">
-            {idea.quotes.map((q) => (
-              <QuoteBlock
-                key={q.ref}
-                quote={{
-                  ref: isValidRef(q.ref) ? formatRef(q.ref) : q.ref,
-                  translation: q.translation,
-                  text: q.text,
-                }}
-              />
-            ))}
-          </div>
-
-          <section aria-labelledby="where-to-read" className="mt-10">
-            <h2
-              id="where-to-read"
-              className="mb-3 font-sans text-xs font-semibold tracking-[0.14em] text-fg-muted uppercase"
-            >
-              Where to read
-            </h2>
-            <div className="max-w-3xl">
-              <PassageReader refs={idea.whereToRead} idPrefix={idea.id} />
+            <div className="prose-myrtle mt-6">
+              {idea.body.map((text, i) =>
+                i === 0 ? (
+                  <DropCapParagraph key={i} rest={chips(0)}>
+                    {text}
+                  </DropCapParagraph>
+                ) : (
+                  <p key={i}>{chips(i)}</p>
+                ),
+              )}
             </div>
-          </section>
-        </ReadingSurface>
+
+            <div className="mt-8 max-w-[var(--read-measure)] space-y-6">
+              {idea.quotes.map((q) => (
+                <QuoteBlock
+                  key={q.ref}
+                  quote={{
+                    ref: isValidRef(q.ref) ? formatRef(q.ref) : q.ref,
+                    translation: q.translation,
+                    text: q.text,
+                  }}
+                />
+              ))}
+            </div>
+
+            <section aria-labelledby="where-to-read" className="mt-10">
+              <h2
+                id="where-to-read"
+                className="mb-3 font-sans text-xs font-semibold tracking-[0.14em] text-fg-muted uppercase"
+              >
+                Where to read
+              </h2>
+              <div className="max-w-3xl">
+                <PassageReader refs={idea.whereToRead} idPrefix={idea.id} />
+              </div>
+            </section>
+          </ReadingSurface>
+        </ReadTracker>
 
         <div className="mt-10 max-w-3xl space-y-3">
           {idea.deeper.length > 0 && (
@@ -206,9 +224,26 @@ export default async function Page({
           </section>
         )}
 
-        {/* QUIZ SLOT: the idea quiz (3-5 questions) mounts here in a later task.
-            Keep it after the idea content and before the previous/next links. */}
-        <div data-slot="idea-quiz" className="mt-10" />
+        {/* The idea quiz: after the idea content, before the previous/next links. */}
+        <div data-slot="idea-quiz" className="mt-12">
+          {quiz && (
+            <Quiz
+              quiz={quizView(quiz)}
+              title="Check your understanding"
+              headingId="idea-quiz"
+              refPanels={Object.fromEntries(
+                quiz.questions.map((q) => [
+                  q.id,
+                  <PassageReader
+                    key={q.id}
+                    refs={[q.ref]}
+                    idPrefix={`${quiz.id}-${q.id}`}
+                  />,
+                ]),
+              )}
+            />
+          )}
+        </div>
       </article>
 
       {facts.length > 0 && (

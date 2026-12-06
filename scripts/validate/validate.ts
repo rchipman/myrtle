@@ -17,7 +17,7 @@ import {
   type Content,
   type Issue,
 } from "../../src/lib/content/load";
-import type { Claim, Tags } from "../../src/lib/content/schema";
+import type { Claim, Quote, Tags } from "../../src/lib/content/schema";
 import { lintProse } from "../../src/lib/content/style";
 import { ERAS } from "../../src/lib/story";
 
@@ -46,6 +46,8 @@ export function validate(content: Content): Issue[] {
   content.quizzes.forEach((q) => unique("quiz", q.id, q.file));
   content.reference.forEach((t) => unique("reference", t.id, t.file));
   content.paths.forEach((p) => unique("path", p.id, p.file));
+  content.stations.forEach((s) => unique("station", s.id, s.file));
+  content.awards.forEach((a) => unique("award", a.id, a.file));
 
   const sourceIds = new Set(content.sources.map((s) => s.id));
   const portraitIds = new Set(content.portraits.map((p) => p.id));
@@ -114,6 +116,24 @@ export function validate(content: Content): Issue[] {
     t.time?.sources.forEach((s, i) =>
       source(file, `tags.time.sources.${i}`, s),
     );
+  };
+  const quote = (file: string, path: string, q: Quote) => {
+    if (!isValidRef(q.ref))
+      return err(
+        file,
+        `${path}.ref`,
+        `"${q.ref}" is not a valid scripture reference`,
+      );
+    const n = parseRef(q.ref)!.ranges.length;
+    if (n > 1)
+      warn(file, `${path}.ref`, "a quote should be one continuous passage");
+    const bad = findQuoteMismatch(q.translation, q.ref, q.text);
+    if (bad !== null)
+      err(
+        file,
+        `${path}.text`,
+        `not verbatim ${q.translation} ${q.ref}; first mismatch near “${bad.slice(0, 60)}”`,
+      );
   };
   const prose = (file: string, path: string, paragraphs: string[]) => {
     for (const i of lintProse(paragraphs))
@@ -226,25 +246,7 @@ export function validate(content: Content): Issue[] {
       if (!b.arcs.some((a) => a.id === k.arc))
         err(k.file, "arc", `book "${b.id}" has no arc "${k.arc}"`);
     }
-    k.quotes.forEach((q, i) => {
-      const path = `quotes.${i}`;
-      if (!isValidRef(q.ref))
-        return err(
-          k.file,
-          `${path}.ref`,
-          `"${q.ref}" is not a valid scripture reference`,
-        );
-      const n = parseRef(q.ref)!.ranges.length;
-      if (n > 1)
-        warn(k.file, `${path}.ref`, "a quote should be one continuous passage");
-      const bad = findQuoteMismatch(q.translation, q.ref, q.text);
-      if (bad !== null)
-        err(
-          k.file,
-          `${path}.text`,
-          `not verbatim ${q.translation} ${q.ref}; first mismatch near “${bad.slice(0, 60)}”`,
-        );
-    });
+    k.quotes.forEach((q, i) => quote(k.file, `quotes.${i}`, q));
     k.whereToRead.forEach((r, i) => ref(k.file, `whereToRead.${i}`, r));
     k.claims.forEach((c, i) => claim(k.file, `claims.${i}`, c));
     tags(k.file, k.tags);
@@ -336,6 +338,44 @@ export function validate(content: Content): Issue[] {
     });
   }
 
+  // ---- journey stations: in order, XP rising from 0, quotes verbatim
+  content.stations.forEach((s, i) => {
+    const at = `${i}`;
+    if (s.order !== i + 1)
+      err(s.file, `${at}.order`, `station "${s.id}" should be number ${i + 1}`);
+    const prev = content.stations[i - 1];
+    if (i === 0 && s.xp !== 0)
+      err(s.file, `${at}.xp`, "the first station must need 0 XP");
+    if (prev && s.xp <= prev.xp)
+      err(
+        s.file,
+        `${at}.xp`,
+        `station "${s.id}" must need more XP than "${prev.id}"`,
+      );
+    if (!eraIds.has(s.era))
+      err(s.file, `${at}.era`, `unknown era "${s.era}" (see src/lib/story.ts)`);
+    s.refs.forEach((r, j) => ref(s.file, `${at}.refs.${j}`, r));
+    quote(s.file, `${at}.quote`, s.quote);
+    if (s.portrait && !portraitIds.has(s.portrait))
+      err(s.file, `${at}.portrait`, `unknown portrait "${s.portrait}"`);
+    prose(s.file, `${at}.text`, [s.text]);
+  });
+
+  // ---- awards
+  content.awards.forEach((a, i) => {
+    const at = `${i}`;
+    if (a.rule.type === "book-complete" && !books.has(a.rule.book))
+      err(a.file, `${at}.rule.book`, `unknown book "${a.rule.book}"`);
+    if ((a.rule.type === "book-complete") !== (a.kind === "book"))
+      err(
+        a.file,
+        `${at}.kind`,
+        `kind "${a.kind}" doesn't match rule "${a.rule.type}"`,
+      );
+    if (a.quote) quote(a.file, `${at}.quote`, a.quote);
+    prose(a.file, `${at}.meaning`, a.meaning);
+  });
+
   return issues;
 }
 
@@ -349,7 +389,7 @@ function main() {
     console.log(
       `${i.level === "error" ? "✗" : "!"} ${i.file}${i.path ? ` [${i.path}]` : ""}: ${i.message}`,
     );
-  const counts = `${content.sources.length} sources, ${content.entities.length} entities, ${content.books.length} books, ${content.ideas.length} key ideas, ${content.quizzes.length} quizzes, ${content.reference.length} Then & Now entries, ${content.paths.length} paths`;
+  const counts = `${content.sources.length} sources, ${content.entities.length} entities, ${content.books.length} books, ${content.ideas.length} key ideas, ${content.quizzes.length} quizzes, ${content.reference.length} Then & Now entries, ${content.paths.length} paths, ${content.stations.length} journey stations, ${content.awards.length} awards`;
   const drafts = [
     ...content.entities,
     ...content.books,
@@ -358,6 +398,8 @@ function main() {
     ...content.facts,
     ...content.reference,
     ...content.paths,
+    ...content.stations,
+    ...content.awards,
   ].filter((x) => x.status === "draft").length;
   console.log(`\n${counts}; ${drafts} awaiting approval (status: draft)`);
   console.log(`${errors.length} error(s), ${warnings.length} warning(s)`);

@@ -1,0 +1,119 @@
+"use client";
+/**
+ * React hooks over the progress store. Every hook returns null on the server
+ * and during hydration, and the real values afterwards, so pages prerender the
+ * same for everyone and never read the clock or storage at build time (which
+ * cacheComponents forbids outside Suspense).
+ */
+import {
+  useEffect,
+  useMemo,
+  useRef,
+  useState,
+  useSyncExternalStore,
+  type RefObject,
+} from "react";
+import type { Award, Station } from "@/lib/content/schema";
+import { localDay, type Day } from "./dates";
+import type { ProgressState } from "./model";
+import { READ_CREDIT_SECONDS, summarize, type Catalog } from "./rules";
+import { getProgress, recordIdeaRead, subscribeProgress } from "./store";
+
+/** The reader's progress, or null before hydration. */
+export function useProgress(): ProgressState | null {
+  return useSyncExternalStore(subscribeProgress, getProgress, () => null);
+}
+
+function subscribeDay(onChange: () => void) {
+  const tick = window.setInterval(onChange, 60_000);
+  document.addEventListener("visibilitychange", onChange);
+  window.addEventListener("focus", onChange);
+  return () => {
+    window.clearInterval(tick);
+    document.removeEventListener("visibilitychange", onChange);
+    window.removeEventListener("focus", onChange);
+  };
+}
+
+/** The reader's local day ("2026-12-05"), or null before hydration. Rolls over at midnight. */
+export function useToday(): Day | null {
+  return useSyncExternalStore(
+    subscribeDay,
+    () => localDay(Date.now()),
+    () => null,
+  );
+}
+
+export type JourneyData = {
+  catalog: Catalog;
+  stations: Station[];
+  awards: Award[];
+};
+
+/** Everything derived from progress (XP, station, streaks, reviews, awards), or null before hydration. */
+export function useJourney(data: JourneyData) {
+  const progress = useProgress();
+  const today = useToday();
+  return useMemo(() => {
+    if (!progress || !today) return null;
+    return {
+      progress,
+      today,
+      ...summarize(progress, data.catalog, data.stations, data.awards, today),
+    };
+  }, [progress, today, data]);
+}
+
+/**
+ * Counts the seconds a key idea is actually being read: the tab visible, the
+ * window focused and the article on screen. After READ_CREDIT_SECONDS it
+ * records the read. Seconds are counted on a 1-second tick, so opening and
+ * leaving ideas quickly earns nothing. Returns true once credited today.
+ */
+export function useReadCredit(
+  target: RefObject<Element | null>,
+  idea: string,
+  book: string,
+): boolean {
+  const progress = useProgress();
+  const today = useToday();
+  const creditedToday =
+    !!progress &&
+    !!today &&
+    progress.reads.some((r) => r.idea === idea && r.day === today);
+  const hydrated = progress !== null;
+  const [inView, setInView] = useState(false);
+  const seconds = useRef(0);
+
+  useEffect(() => {
+    const el = target.current;
+    // Every supported browser has IntersectionObserver; without it, no credit.
+    if (!el || typeof IntersectionObserver === "undefined") return;
+    const io = new IntersectionObserver(
+      ([e]) => setInView(e.isIntersecting && e.intersectionRatio > 0),
+      { threshold: [0, 0.01] },
+    );
+    io.observe(el);
+    return () => io.disconnect();
+  }, [target]);
+
+  useEffect(() => {
+    seconds.current = 0;
+  }, [idea]);
+
+  useEffect(() => {
+    if (creditedToday || !inView || !hydrated) return;
+    const id = window.setInterval(() => {
+      if (document.visibilityState !== "visible" || !document.hasFocus())
+        return;
+      seconds.current += 1;
+      if (seconds.current >= READ_CREDIT_SECONDS) {
+        window.clearInterval(id);
+        recordIdeaRead(idea, book);
+      }
+    }, 1000);
+    return () => window.clearInterval(id);
+  }, [creditedToday, inView, idea, book, hydrated]);
+
+  return creditedToday;
+}

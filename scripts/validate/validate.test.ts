@@ -306,6 +306,79 @@ describe("content validator", () => {
     expect(errs).toMatch(/"cubits" is already a form of "cubit"/);
     expect(errs).toMatch(/"Gen 99:1" is not a valid scripture reference/);
   });
+  it("checks journey stations and awards", () => {
+    const STATION = {
+      id: "bethlehem",
+      order: 1,
+      place: "Bethlehem",
+      headline: "A small town",
+      traveler: "Wanderer",
+      era: "conquest-judges",
+      xp: 0,
+      text: "Ruth and Naomi arrive in Bethlehem at the start of the barley harvest.",
+      refs: ["Ruth 1:22"],
+      quote: {
+        ref: "Ruth 1:16",
+        translation: "BSB",
+        text: "wherever you go, I will go",
+      },
+      status: "draft",
+    };
+    const AWARD = {
+      id: "ruth-complete",
+      title: "The gleaner's sheaf",
+      kind: "book",
+      rule: { type: "book-complete", book: "ruth" },
+      summary: "Read every key idea in Ruth.",
+      meaning: ["Ruth gathered grain the harvesters left behind."],
+      status: "draft",
+    };
+    const STREAK = {
+      ...AWARD,
+      id: "seven-days",
+      kind: "habit",
+      rule: { type: "streak", days: 7 },
+    };
+    expect(
+      run({
+        "journey/stations.json": [
+          STATION,
+          { ...STATION, id: "moab", order: 2, xp: 50 },
+        ],
+        "journey/awards.json": [AWARD, STREAK],
+      }),
+    ).toEqual([]);
+    const errs = run({
+      "journey/stations.json": [
+        { ...STATION, xp: 10 },
+        {
+          ...STATION,
+          id: "moab",
+          order: 3,
+          xp: 5,
+          era: "nowhere",
+          portrait: "nobody",
+          quote: { ...STATION.quote, text: "wherever you run, I will run" },
+        },
+      ],
+      "journey/awards.json": [
+        { ...AWARD, rule: { type: "book-complete", book: "obadiah" } },
+        { ...STREAK, kind: "book" },
+      ],
+    }).join("\n");
+    expect(errs).toMatch(/the first station must need 0 XP/);
+    expect(errs).toMatch(/station "moab" should be number 2/);
+    expect(errs).toMatch(/must need more XP than "bethlehem"/);
+    expect(errs).toMatch(/unknown era "nowhere"/);
+    expect(errs).toMatch(/unknown portrait "nobody"/);
+    expect(errs).toMatch(/not verbatim BSB Ruth 1:16/);
+    expect(errs).toMatch(/unknown book "obadiah"/);
+    expect(errs).toMatch(/kind "book" doesn't match rule "streak"/);
+    expect(
+      run({ "journey/stations.json": [{ ...STATION, traveler: "Wizard" }] })
+        .length,
+    ).toBeGreaterThan(0);
+  });
   it("checks paths and sessions", () => {
     const QUIZ = {
       id: "loyal-quiz",

@@ -20,3 +20,24 @@ export function ButtonLink({
 }: ComponentProps<typeof Link> & { variant?: keyof typeof VARIANTS }) {
   return <Link className={cn(BASE, VARIANTS[variant], className)} {...props} />;
 }
+
+/** The same pill as a <button>, for actions that don't navigate. */
+export function Button({
+  variant = "primary",
+  className,
+  type = "button",
+  ...props
+}: ComponentProps<"button"> & { variant?: keyof typeof VARIANTS }) {
+  return (
+    <button
+      type={type}
+      className={cn(
+        BASE,
+        VARIANTS[variant],
+        "cursor-pointer disabled:cursor-not-allowed disabled:opacity-50",
+        className,
+      )}
+      {...props}
+    />
+  );
+}

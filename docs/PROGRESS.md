@@ -34,6 +34,7 @@ _Last updated 2026-12-05. M1 and the design-system redesign are approved; M2 is 
 | Did you know? | New content type with validator checks | `content/did-you-know/` |
 | Quiz checker | Claude Opus 5.5 checks each quiz answer against the BSB text of its `ref`; reports per book, a human decision for every question, cached re-runs, `--dry-run` cost estimate. Built and tested with a fake client; not run against the API yet (needs Rob's go-ahead: about $8.50 for all 262 questions) | `scripts/validate/quiz-llm.ts`, `npm run validate:quizzes`, `npm run quiz:decide`, `reports/quiz-llm/` |
 | Then & Now in reading | Inline chips with a popover in idea prose (first mention per idea), `/reference/[id]` pages, a Did-you-know footer on idea pages chosen by passages and tags, dismissals remembered | `src/lib/then-now.ts`, `src/components/myrtle/then-now-chip.tsx`, `src/app/(site)/reference/[id]/`, `src/lib/did-you-know.ts` |
+| Progress and journey (M2, draft) | Progress store in the browser with export and import; idea reads credited after 20 seconds; idea and book quizzes with feedback and passage; XP, 17 stations, streaks, 9 awards, review schedule; `/journey` page; quiet celebrations | `src/lib/progress/`, `src/components/progress/`, `/journey`, `content/journey/` |
 
 ## Content awaiting review (`status: draft`)
 

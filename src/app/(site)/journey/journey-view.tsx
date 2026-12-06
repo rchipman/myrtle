@@ -1,0 +1,624 @@
+"use client";
+import { Check, Flame } from "lucide-react";
+import { useRef, useState } from "react";
+import { Button, ButtonLink } from "@/components/myrtle/button";
+import {
+  CollectionShelf,
+  type ShelfItem,
+} from "@/components/myrtle/collection-shelf";
+import { Disclosure } from "@/components/myrtle/disclosure";
+import { DraftTag } from "@/components/myrtle/draft-tag";
+import { JourneyStation } from "@/components/myrtle/journey-station";
+import { RuledHeading } from "@/components/myrtle/ornament";
+import { QuoteBlock } from "@/components/myrtle/quote-block";
+import {
+  QuestionCard,
+  type QuestionView,
+  type QuizView,
+} from "@/components/progress/quiz";
+import { formatRef, isValidRef } from "@/lib/bible/reference";
+import type { Award } from "@/lib/content/schema";
+import { addDays, localDay, weekStart, type Day } from "@/lib/progress/dates";
+import { useJourney, type JourneyData } from "@/lib/progress/hooks";
+import { parseImportFile, type ImportResult } from "@/lib/progress/model";
+import {
+  awardProgress,
+  questionKey,
+  reachedKeys,
+  summarize,
+  XP,
+} from "@/lib/progress/rules";
+import {
+  combineProgress,
+  exportProgress,
+  getProgress,
+  markSeen,
+  replaceProgress,
+} from "@/lib/progress/store";
+import { CARD } from "@/lib/ui";
+import { cn } from "@/lib/cn";
+
+export type ReviewQuestion = {
+  quiz: Pick<QuizView, "id" | "book" | "idea">;
+  question: QuestionView;
+  bookTitle: string;
+  where: { title: string; href: string };
+};
+
+type Journey = NonNullable<ReturnType<typeof useJourney>>;
+
+const refLabel = (ref: string) => (isValidRef(ref) ? formatRef(ref) : ref);
+const quoteView = (q: NonNullable<Award["quote"]>) => ({
+  ...q,
+  ref: refLabel(q.ref),
+});
+
+export function JourneyView({
+  data,
+  review,
+}: {
+  data: JourneyData;
+  review: Record<string, ReviewQuestion>;
+}) {
+  const j = useJourney(data);
+
+  return (
+    <div className="pb-16">
+      <header className="max-w-2xl">
+        <h1 className="type-headline-l">My Journey</h1>
+        <p className="mt-2 type-lead text-ink-muted">
+          From Eden to the ends of the earth, one idea at a time. Your progress
+          is kept in this browser.
+        </p>
+      </header>
+
+      {data.stations.length === 0 ? (
+        <p className="mt-10 font-ui text-ink-muted">The journey opens soon.</p>
+      ) : !j ? (
+        <p className="mt-10 font-ui text-ink-muted" aria-busy="true">
+          Loading your journey…
+        </p>
+      ) : (
+        <div className="mt-10 space-y-14">
+          <Where j={j} />
+          <Road j={j} data={data} />
+          <ReviewNow j={j} review={review} />
+          <Books j={j} />
+          <Streak j={j} />
+          <Awards j={j} data={data} />
+          <YourData data={data} />
+        </div>
+      )}
+    </div>
+  );
+}
+
+/* ---------- where you are ---------- */
+
+function Where({ j }: { j: Journey }) {
+  const pos = j.station!;
+  const s = pos.current;
+  const last = j.progress.lastViewed;
+  return (
+    <section
+      aria-labelledby="where"
+      className="grid gap-6 lg:grid-cols-[1fr_20rem]"
+    >
+      <div className={cn(CARD, "flex flex-col gap-6 sm:flex-row")}>
+        <div className="flex justify-center sm:block">
+          <JourneyStation
+            number={s.order}
+            place={s.place}
+            title={s.traveler}
+            portrait={s.portrait}
+            locked={false}
+            current
+            size={112}
+          />
+        </div>
+        <div className="min-w-0 flex-1">
+          <h2 id="where" className="type-ui-overline text-ink-muted">
+            You are here {s.status === "draft" && <DraftTag />}
+          </h2>
+          <p className="mt-1 type-headline-s">{s.headline}</p>
+          <p className="mt-2 font-reading text-lg leading-relaxed">{s.text}</p>
+          <QuoteBlock quote={quoteView(s.quote)} className="mt-4" />
+        </div>
+      </div>
+
+      <div className="space-y-4">
+        <div className={CARD}>
+          <p className="type-ui-overline text-ink-muted">Experience</p>
+          <p className="mt-1 font-reading text-4xl tabular-nums">
+            {j.xp.total} <span className="text-xl text-ink-muted">XP</span>
+          </p>
+          <p className="mt-1 font-ui text-sm">
+            Traveler title: <strong>{s.traveler}</strong>
+          </p>
+          {pos.next ? (
+            <div className="mt-4 font-ui">
+              <p className="text-sm">
+                {pos.toNext} XP to <strong>{pos.next.place}</strong>
+              </p>
+              <Bar
+                percent={pos.along}
+                label={`Progress to ${pos.next.place}`}
+              />
+            </div>
+          ) : (
+            <p className="mt-4 font-ui text-sm">
+              You&apos;ve reached the last station. The road goes on.
+            </p>
+          )}
+          <Disclosure title="How XP is earned" className="mt-4">
+            <XpTable j={j} />
+          </Disclosure>
+        </div>
+        {last && (
+          <div className={CARD}>
+            <p className="type-ui-overline text-ink-muted">
+              Pick up where you left off
+            </p>
+            <p className="mt-1 font-reading text-lg leading-snug">
+              {last.title}
+            </p>
+            <ButtonLink href={last.href} className="mt-3">
+              Continue reading
+            </ButtonLink>
+          </div>
+        )}
+      </div>
+    </section>
+  );
+}
+
+function XpTable({ j }: { j: Journey }) {
+  const rows: Array<[string, string, number]> = [
+    ["Reading a key idea (first time)", `${XP.read}`, j.xp.reads],
+    ["Quiz question right first try", `${XP.firstTry}`, j.xp.quizzes],
+    ["Review answered right when due", `${XP.review}`, j.xp.reviews],
+    ["Each day you read or answer", `${XP.activeDay}`, j.xp.days],
+    ["Finishing a book's key ideas", `${XP.bookComplete}`, j.xp.books],
+  ];
+  return (
+    <table className="w-full font-ui text-sm">
+      <thead className="sr-only">
+        <tr>
+          <th>Activity</th>
+          <th>XP each</th>
+          <th>Your XP</th>
+        </tr>
+      </thead>
+      <tbody>
+        {rows.map(([what, each, got]) => (
+          <tr key={what} className="border-b border-rule last:border-0">
+            <td className="py-1.5 pr-2">{what}</td>
+            <td className="py-1.5 pr-2 text-ink-muted tabular-nums">+{each}</td>
+            <td className="py-1.5 text-right tabular-nums">{got}</td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  );
+}
+
+function Bar({ percent, label }: { percent: number; label: string }) {
+  return (
+    <div
+      role="progressbar"
+      aria-label={label}
+      aria-valuemin={0}
+      aria-valuemax={100}
+      aria-valuenow={percent}
+      className="mt-2 h-1.5 overflow-hidden rounded-full bg-rule"
+    >
+      <div className="h-full bg-ink" style={{ width: `${percent}%` }} />
+    </div>
+  );
+}
+
+/* ---------- the road ---------- */
+
+function Road({ j, data }: { j: Journey; data: JourneyData }) {
+  const at = j.station!.index;
+  const shelf: ShelfItem[] = data.stations.map((s, i) => ({
+    id: s.id,
+    name: s.place,
+    portrait: s.portrait,
+    collected: i <= at,
+  }));
+  return (
+    <section aria-labelledby="road">
+      <RuledHeading id="road">The road</RuledHeading>
+      <ol
+        className="mt-6 flex gap-2 overflow-x-auto pb-4"
+        tabIndex={0}
+        aria-label="Stations"
+      >
+        {data.stations.map((s, i) => (
+          <li key={s.id} className="shrink-0">
+            <JourneyStation
+              number={s.order}
+              place={s.place}
+              title={`${s.traveler} · ${s.xp} XP`}
+              portrait={s.portrait}
+              locked={i > at}
+              current={i === at}
+              size={72}
+            />
+          </li>
+        ))}
+      </ol>
+      <div className="mt-4">
+        <CollectionShelf items={shelf} title="Places visited" />
+      </div>
+    </section>
+  );
+}
+
+/* ---------- review ---------- */
+
+function ReviewNow({
+  j,
+  review,
+}: {
+  j: Journey;
+  review: Record<string, ReviewQuestion>;
+}) {
+  // The set is fixed when the section mounts, so a question answered right
+  // (and so no longer due) stays on screen with its feedback.
+  const [keys] = useState(() =>
+    j.due
+      .map((c) => questionKey(c.quiz, c.q))
+      .filter((k) => k in review)
+      .slice(0, 10),
+  );
+  const waiting = j.due.filter(
+    (c) => questionKey(c.quiz, c.q) in review,
+  ).length;
+  return (
+    <section aria-labelledby="review">
+      <RuledHeading id="review">Review now</RuledHeading>
+      {keys.length === 0 ? (
+        <p className="mt-6 max-w-2xl font-ui text-ink-muted">
+          Nothing to review today. Questions you miss in a quiz come back here
+          the next day, then again after longer gaps.
+        </p>
+      ) : (
+        <>
+          <p className="mt-6 max-w-2xl font-ui">
+            {keys.length === 1
+              ? "One question is ready for review."
+              : `${keys.length} questions are ready for review.`}{" "}
+            {waiting > keys.length && (
+              <span className="text-ink-muted">
+                {waiting - keys.length} more after these.
+              </span>
+            )}
+          </p>
+          <ol className="mt-4 max-w-3xl space-y-4">
+            {keys.map((k) => {
+              const r = review[k];
+              return (
+                <li key={k}>
+                  <p className="mb-1.5 font-ui text-xs text-ink-muted">
+                    {r.bookTitle} ·{" "}
+                    <a
+                      href={r.where.href}
+                      className="underline underline-offset-4"
+                    >
+                      {r.where.title}
+                    </a>
+                  </p>
+                  <QuestionCard quiz={r.quiz} question={r.question} />
+                </li>
+              );
+            })}
+          </ol>
+        </>
+      )}
+    </section>
+  );
+}
+
+/* ---------- books ---------- */
+
+function Books({ j }: { j: Journey }) {
+  return (
+    <section aria-labelledby="books">
+      <RuledHeading id="books">Books</RuledHeading>
+      <ul className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+        {j.books.map((b) => (
+          <li key={b.id} className={CARD}>
+            <a
+              href={`/read/${b.id}`}
+              className="font-reading text-xl underline-offset-4 hover:underline"
+            >
+              {b.title}
+            </a>
+            {b.complete && (
+              <span className="ml-2 inline-flex items-center gap-1 align-middle font-ui text-xs font-semibold">
+                <Check aria-hidden className="size-3" strokeWidth={3} />
+                Done
+              </span>
+            )}
+            <p className="mt-3 flex justify-between font-ui text-sm">
+              <span>Read</span>
+              <span className="tabular-nums">{b.percent}%</span>
+            </p>
+            <Bar percent={b.percent} label={`${b.title}: ideas read`} />
+            <p className="mt-1 font-ui text-xs text-ink-muted">
+              {b.ideasRead} of {b.ideasTotal} key ideas
+            </p>
+            <p className="mt-3 flex justify-between font-ui text-sm">
+              <span>Quiz mastery</span>
+              <span className="tabular-nums">{b.mastery}%</span>
+            </p>
+            <Bar percent={b.mastery} label={`${b.title}: quiz mastery`} />
+            <p className="mt-1 font-ui text-xs text-ink-muted">
+              {b.mastered} of {b.questionsTotal} questions right
+            </p>
+          </li>
+        ))}
+      </ul>
+    </section>
+  );
+}
+
+/* ---------- streak ---------- */
+
+const WEEKS = 6;
+const WEEKDAYS = ["M", "T", "W", "T", "F", "S", "S"];
+
+function Streak({ j }: { j: Journey }) {
+  const active = new Set(j.days);
+  const first = addDays(weekStart(j.today), -7 * (WEEKS - 1));
+  const days: Day[] = Array.from({ length: WEEKS * 7 }, (_, i) =>
+    addDays(first, i),
+  );
+  const shown = days.filter((d) => d <= j.today && active.has(d)).length;
+  return (
+    <section aria-labelledby="streak">
+      <RuledHeading id="streak">Streak</RuledHeading>
+      <div className="mt-6 flex flex-wrap items-start gap-8">
+        <div className="font-ui">
+          <p className="flex items-center gap-2 font-reading text-4xl tabular-nums">
+            <Flame aria-hidden className="size-7" />
+            {j.streak.current}
+            <span className="font-ui text-base text-ink-muted">
+              {j.streak.current === 1 ? "day" : "days"} in a row
+            </span>
+          </p>
+          <p className="mt-1 text-sm text-ink-muted">
+            Longest: {j.streak.longest}{" "}
+            {j.streak.longest === 1 ? "day" : "days"}. A day counts when you
+            read an idea or answer a question.
+          </p>
+        </div>
+        <div>
+          <div
+            role="img"
+            aria-label={`Active on ${shown} of the last ${WEEKS} weeks' days`}
+            className="grid grid-cols-7 gap-1.5"
+          >
+            {WEEKDAYS.map((w, i) => (
+              <span
+                key={i}
+                aria-hidden
+                className="text-center font-ui text-[0.6875rem] text-ink-muted"
+              >
+                {w}
+              </span>
+            ))}
+            {days.map((d) => {
+              const future = d > j.today;
+              return (
+                <span
+                  key={d}
+                  aria-hidden
+                  title={d}
+                  className={cn(
+                    "size-6 rounded-sm border",
+                    future
+                      ? "border-dashed border-rule"
+                      : active.has(d)
+                        ? "border-ink bg-ink"
+                        : "border-rule bg-surface-raised",
+                    d === j.today &&
+                      "ring-2 ring-ink ring-offset-2 ring-offset-page",
+                  )}
+                />
+              );
+            })}
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+}
+
+/* ---------- awards ---------- */
+
+function Awards({ j, data }: { j: Journey; data: JourneyData }) {
+  if (data.awards.length === 0) return null;
+  const earned = new Set(j.earned.map((a) => a.id));
+  return (
+    <section aria-labelledby="awards">
+      <RuledHeading id="awards">Awards</RuledHeading>
+      <ul className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+        {data.awards.map((a) => {
+          const got = earned.has(a.id);
+          const p = awardProgress(a.rule, j.facts, j.books);
+          return (
+            <li
+              key={a.id}
+              className={cn(
+                CARD,
+                "flex flex-col",
+                !got && "border-dashed bg-surface shadow-none",
+              )}
+            >
+              <p className="flex items-center gap-2 type-ui-overline text-ink-muted">
+                {a.kind === "book" ? "Book" : "Habit"}
+                {got && (
+                  <span className="inline-flex items-center gap-1 text-ink">
+                    <Check aria-hidden className="size-3" strokeWidth={3} />
+                    Earned
+                  </span>
+                )}
+                {a.status === "draft" && <DraftTag />}
+              </p>
+              <h3
+                className={cn(
+                  "mt-1 font-reading text-xl leading-tight",
+                  !got && "text-ink-muted",
+                )}
+              >
+                {a.title}
+              </h3>
+              <p className="mt-1 font-ui text-sm">{a.summary}</p>
+              {!got && p.need > 0 && (
+                <p className="mt-2 font-ui text-xs text-ink-muted tabular-nums">
+                  {p.have} of {p.need}
+                </p>
+              )}
+              <Disclosure title="What it means" className="mt-4">
+                <div className="space-y-2 font-reading leading-relaxed">
+                  {a.meaning.map((m, i) => (
+                    <p key={i}>{m}</p>
+                  ))}
+                </div>
+                {a.quote && (
+                  <QuoteBlock quote={quoteView(a.quote)} className="mt-3" />
+                )}
+              </Disclosure>
+            </li>
+          );
+        })}
+      </ul>
+    </section>
+  );
+}
+
+/* ---------- export and import ---------- */
+
+type Pending = Extract<ImportResult, { ok: true }>;
+
+function YourData({ data }: { data: JourneyData }) {
+  const input = useRef<HTMLInputElement>(null);
+  const [pending, setPending] = useState<Pending | null>(null);
+  const [message, setMessage] = useState<{
+    error: boolean;
+    text: string;
+  } | null>(null);
+
+  function download() {
+    const now = Date.now();
+    const blob = new Blob([exportProgress(now)], { type: "application/json" });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement("a");
+    a.href = url;
+    a.download = `myrtle-progress-${localDay(now)}.json`;
+    a.click();
+    URL.revokeObjectURL(url);
+    setMessage({ error: false, text: "Your progress file is downloading." });
+  }
+
+  async function choose(file: File | undefined) {
+    if (!file) return;
+    setPending(null);
+    const r = parseImportFile(await file.text());
+    if (input.current) input.current.value = "";
+    if (!r.ok) setMessage({ error: true, text: r.error });
+    else {
+      setMessage(null);
+      setPending(r);
+    }
+  }
+
+  function apply(mode: "combine" | "replace") {
+    if (!pending) return;
+    if (mode === "combine") combineProgress(pending.state);
+    else replaceProgress(pending.state);
+    // What the imported file had already reached isn't celebrated again.
+    const s = getProgress();
+    const today = localDay(Date.now());
+    const sum = summarize(s, data.catalog, data.stations, data.awards, today);
+    markSeen(reachedKeys(sum, data.stations));
+    setPending(null);
+    setMessage({
+      error: false,
+      text:
+        mode === "combine"
+          ? "Imported. The file's progress was added to this browser's."
+          : "Imported. This browser now has the file's progress.",
+    });
+  }
+
+  const plural = (n: number, one: string, many: string) =>
+    `${n} ${n === 1 ? one : many}`;
+
+  return (
+    <section aria-labelledby="your-data">
+      <RuledHeading id="your-data">Your progress file</RuledHeading>
+      <div className="mt-6 max-w-2xl font-ui">
+        <p className="text-[0.9375rem] leading-relaxed">
+          Your progress lives only in this browser. Download a copy to keep it
+          safe or to move it to another device, then import it there.
+        </p>
+        <div className="mt-4 flex flex-wrap gap-3">
+          <Button onClick={download}>Download my progress</Button>
+          <Button variant="secondary" onClick={() => input.current?.click()}>
+            Import a progress file
+          </Button>
+          <input
+            ref={input}
+            type="file"
+            accept="application/json,.json"
+            className="sr-only"
+            tabIndex={-1}
+            aria-hidden
+            onChange={(e) => void choose(e.target.files?.[0])}
+          />
+        </div>
+
+        {pending && (
+          <div
+            role="region"
+            aria-label="Confirm import"
+            className="mt-5 rounded-xl border border-rule-strong bg-surface-raised p-5"
+          >
+            <p className="font-semibold">Import this file?</p>
+            <p className="mt-1 text-sm">
+              It has {plural(pending.counts.reads, "read", "reads")} and{" "}
+              {plural(pending.counts.answers, "quiz answer", "quiz answers")}
+              {pending.exportedAt &&
+                `, saved ${new Date(pending.exportedAt).toLocaleDateString()}`}
+              .
+            </p>
+            <p className="mt-2 text-sm text-ink-muted">
+              Combine keeps everything from both. Replace removes this
+              browser&apos;s progress first.
+            </p>
+            <div className="mt-4 flex flex-wrap gap-3">
+              <Button onClick={() => apply("combine")}>Combine</Button>
+              <Button variant="secondary" onClick={() => apply("replace")}>
+                Replace
+              </Button>
+              <Button variant="secondary" onClick={() => setPending(null)}>
+                Cancel
+              </Button>
+            </div>
+          </div>
+        )}
+
+        <p
+          role={message?.error ? "alert" : "status"}
+          className={cn("mt-4 text-sm", message?.error && "font-semibold")}
+        >
+          {message?.text}
+        </p>
+      </div>
+    </section>
+  );
+}

@@ -1,0 +1,293 @@
+import { describe, expect, it } from "vitest";
+import { addDays, daysBetween, weekStart } from "./dates";
+import { EMPTY_PROGRESS, type AnswerRecord, type ProgressState } from "./model";
+import {
+  XP,
+  activeDays,
+  bookProgress,
+  dueReviewsFor,
+  isEarned,
+  pendingCelebrations,
+  quizScore,
+  reviewLog,
+  stationFor,
+  steadyWeeks,
+  streaks,
+  summarize,
+  xpBreakdown,
+  type Catalog,
+} from "./rules";
+
+const T0 = Date.UTC(2026, 11, 1, 12); // a Tuesday
+const DAY_MS = 86_400_000;
+
+const catalog: Catalog = {
+  books: [
+    {
+      id: "ruth",
+      title: "Ruth",
+      ideas: ["loyal", "glean"],
+      questions: [
+        { quiz: "loyal-quiz", q: "q1" },
+        { quiz: "loyal-quiz", q: "q2" },
+      ],
+    },
+  ],
+};
+
+function state(over: Partial<ProgressState> = {}): ProgressState {
+  return { ...EMPTY_PROGRESS, ...over };
+}
+const read = (idea: string, day: string, at = T0) => ({
+  idea,
+  book: "ruth",
+  day,
+  at,
+});
+let clock = T0;
+function ans(
+  q: string,
+  correct: boolean,
+  day: string,
+  quiz = "loyal-quiz",
+): AnswerRecord {
+  clock += 1000;
+  return {
+    quiz,
+    q,
+    book: "ruth",
+    idea: "loyal",
+    choice: correct ? 0 : 1,
+    correct,
+    at: clock,
+    day,
+  };
+}
+
+describe("dates", () => {
+  it("does day arithmetic across months and years", () => {
+    expect(addDays("2026-12-31", 1)).toBe("2027-01-01");
+    expect(addDays("2024-03-01", -1)).toBe("2024-02-29");
+    expect(daysBetween("2026-03-07", "2026-03-09")).toBe(2);
+  });
+  it("finds the Monday a week starts on", () => {
+    expect(weekStart("2026-12-01")).toBe("2026-11-30");
+    expect(weekStart("2026-11-30")).toBe("2026-11-30");
+    expect(weekStart("2026-12-06")).toBe("2026-11-30");
+  });
+});
+
+describe("XP", () => {
+  it("credits the first read of each idea once, however often it's reread", () => {
+    const s = state({
+      reads: [
+        read("loyal", "2026-12-01"),
+        read("loyal", "2026-12-02"),
+        read("glean", "2026-12-02"),
+      ],
+    });
+    const x = xpBreakdown(s, catalog);
+    expect(x.reads).toBe(2 * XP.read);
+    expect(x.days).toBe(2 * XP.activeDay);
+    expect(x.books).toBe(XP.bookComplete);
+    expect(x.total).toBe(x.reads + x.days + x.books);
+  });
+  it("gives quiz XP only for questions right on the first try", () => {
+    const s = state({
+      answers: [
+        ans("q1", true, "2026-12-01"),
+        ans("q1", true, "2026-12-01"),
+        ans("q2", false, "2026-12-01"),
+        ans("q2", true, "2026-12-01"),
+      ],
+    });
+    expect(xpBreakdown(s, catalog).quizzes).toBe(XP.firstTry);
+  });
+  it("gives review XP for right answers to due questions only", () => {
+    const s = state({
+      answers: [
+        ans("q1", false, "2026-12-01"),
+        ans("q1", true, "2026-12-01"), // not due yet
+        ans("q1", true, "2026-12-02"), // due: box 1 -> 2
+        ans("q1", true, "2026-12-03"), // not due (box 2 waits 3 days)
+      ],
+    });
+    expect(xpBreakdown(s, catalog).reviews).toBe(XP.review);
+  });
+});
+
+describe("stations", () => {
+  const stations = [
+    { id: "eden", xp: 0 },
+    { id: "ur", xp: 40 },
+    { id: "canaan", xp: 100 },
+  ];
+  it("places the reader at the furthest station reached", () => {
+    expect(stationFor(0, stations)?.current.id).toBe("eden");
+    expect(stationFor(39, stations)?.current.id).toBe("eden");
+    const p = stationFor(70, stations)!;
+    expect(p.current.id).toBe("ur");
+    expect(p.next?.id).toBe("canaan");
+    expect(p.toNext).toBe(30);
+    expect(p.along).toBe(50);
+    const end = stationFor(500, stations)!;
+    expect(end.current.id).toBe("canaan");
+    expect(end.next).toBeNull();
+    expect(end.along).toBe(100);
+  });
+  it("celebrates each station after the first once", () => {
+    const summary = { station: stationFor(120, stations), earned: [] };
+    expect(pendingCelebrations(summary, stations, {}).stations).toEqual([
+      "ur",
+      "canaan",
+    ]);
+    expect(
+      pendingCelebrations(summary, stations, { "station:ur": 1 }).stations,
+    ).toEqual(["canaan"]);
+  });
+});
+
+describe("streaks", () => {
+  it("counts the current streak through today or yesterday", () => {
+    const days = ["2026-12-01", "2026-12-02", "2026-12-03"];
+    expect(streaks(days, "2026-12-03")).toEqual({ current: 3, longest: 3 });
+    expect(streaks(days, "2026-12-04")).toEqual({ current: 3, longest: 3 });
+    expect(streaks(days, "2026-12-05")).toEqual({ current: 0, longest: 3 });
+  });
+  it("keeps the longest run after a break", () => {
+    const days = ["2026-11-01", "2026-11-02", "2026-11-03", "2026-11-10"];
+    expect(streaks(days, "2026-11-10")).toEqual({ current: 1, longest: 3 });
+  });
+  it("counts answers as activity as well as reads", () => {
+    const s = state({
+      reads: [read("loyal", "2026-12-01")],
+      answers: [ans("q1", true, "2026-12-02")],
+    });
+    expect(activeDays(s)).toEqual(["2026-12-01", "2026-12-02"]);
+  });
+  it("finds consecutive steady weeks", () => {
+    const reads = [];
+    // 4 weeks starting Monday 2026-11-02, reading Mon/Wed/Fri.
+    for (let w = 0; w < 4; w++)
+      for (const d of [0, 2, 4])
+        reads.push(read(`i${w}${d}`, addDays("2026-11-02", w * 7 + d)));
+    expect(steadyWeeks(state({ reads }), 3)).toBe(4);
+    // Drop one day from week 3: the run breaks into 2 + 1.
+    const gap = reads.filter((r) => r.day !== addDays("2026-11-02", 16));
+    expect(steadyWeeks(state({ reads: gap }), 3)).toBe(2);
+  });
+});
+
+describe("spaced review", () => {
+  it("schedules a missed question for tomorrow", () => {
+    const s = state({ answers: [ans("q1", false, "2026-12-01")] });
+    expect(dueReviewsFor(s, "2026-12-01")).toEqual([]);
+    const due = dueReviewsFor(s, "2026-12-02");
+    expect(due).toHaveLength(1);
+    expect(due[0]).toMatchObject({ q: "q1", box: 1, due: "2026-12-02" });
+  });
+  it("moves up a box on each on-time right answer and graduates after box 4", () => {
+    const days = ["2026-12-01"];
+    const answers = [ans("q1", false, days[0])];
+    let day = days[0];
+    for (const gap of [1, 3, 7]) {
+      day = addDays(day, gap);
+      answers.push(ans("q1", true, day));
+    }
+    let log = reviewLog(answers);
+    expect(log.cards.get("loyal-quiz/q1")).toMatchObject({
+      box: 4,
+      due: addDays(day, 21),
+    });
+    answers.push(ans("q1", true, addDays(day, 21)));
+    log = reviewLog(answers);
+    expect(log.cards.size).toBe(0);
+    expect(log.correctReviews).toBe(4);
+    expect(log.onTime).toBe(4);
+  });
+  it("sends a missed review back to box 1", () => {
+    const answers = [
+      ans("q1", false, "2026-12-01"),
+      ans("q1", true, "2026-12-02"),
+      ans("q1", false, "2026-12-05"),
+    ];
+    expect(reviewLog(answers).cards.get("loyal-quiz/q1")).toMatchObject({
+      box: 1,
+      due: "2026-12-06",
+    });
+  });
+  it("counts late reviews, but not as on time", () => {
+    const answers = [
+      ans("q1", false, "2026-12-01"),
+      ans("q1", true, "2026-12-10"),
+    ];
+    const log = reviewLog(answers);
+    expect(log.correctReviews).toBe(1);
+    expect(log.onTime).toBe(0);
+  });
+  it("never schedules a question answered right the first time", () => {
+    const s = state({ answers: [ans("q1", true, "2026-12-01")] });
+    expect(dueReviewsFor(s, "2027-01-01")).toEqual([]);
+  });
+});
+
+describe("scores, books and awards", () => {
+  it("scores a quiz from the latest answer to each question", () => {
+    const s = state({
+      answers: [
+        ans("q1", false, "2026-12-01"),
+        ans("q1", true, "2026-12-01"),
+        ans("q2", false, "2026-12-01"),
+      ],
+    });
+    expect(quizScore(s, "loyal-quiz", ["q1", "q2", "q3"])).toEqual({
+      answered: 2,
+      correct: 1,
+      total: 3,
+    });
+  });
+  it("reports per-book reading and mastery", () => {
+    const s = state({
+      reads: [read("loyal", "2026-12-01")],
+      answers: [ans("q1", true, "2026-12-01")],
+    });
+    expect(bookProgress(s, catalog)[0]).toMatchObject({
+      ideasRead: 1,
+      ideasTotal: 2,
+      percent: 50,
+      complete: false,
+      mastered: 1,
+      mastery: 50,
+    });
+  });
+  it("earns awards from the derived facts", () => {
+    const reads = Array.from({ length: 7 }, (_, i) =>
+      read("loyal", addDays("2026-11-01", i), T0 + i * DAY_MS),
+    );
+    const s = state({ reads: [...reads, read("glean", "2026-11-07")] });
+    const awards = [
+      { id: "seven", rule: { type: "streak", days: 7 } as const },
+      { id: "thirty", rule: { type: "streak", days: 30 } as const },
+      {
+        id: "ruth-done",
+        rule: { type: "book-complete", book: "ruth" } as const,
+      },
+      {
+        id: "faithful",
+        rule: { type: "faithful-reviewer", reviews: 10 } as const,
+      },
+    ];
+    const sum = summarize(
+      s,
+      catalog,
+      [{ id: "eden", xp: 0 }],
+      awards,
+      "2026-11-20",
+    );
+    expect(sum.earned.map((a) => a.id)).toEqual(["seven", "ruth-done"]);
+    expect(sum.streak).toEqual({ current: 0, longest: 7 });
+    expect(
+      isEarned({ type: "steady-reader", weeks: 1, daysPerWeek: 3 }, sum.facts),
+    ).toBe(true);
+  });
+});

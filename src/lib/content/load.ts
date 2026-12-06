@@ -12,6 +12,8 @@
  *   content/did-you-know/<id>.json       DidYouKnow
  *   content/reference/<id>.json          ThenNow
  *   content/paths/<id>.json              Path
+ *   content/journey/stations.json        Station[]
+ *   content/journey/awards.json          Award[]
  *
  * Problems are collected rather than thrown, so the validator can report them all
  * at once; the app calls `loadContentOrThrow`.
@@ -20,6 +22,7 @@ import { existsSync, readdirSync, readFileSync } from "node:fs";
 import { basename, join, relative } from "node:path";
 import { z } from "zod";
 import {
+  Award,
   Book,
   DidYouKnow,
   Entity,
@@ -29,6 +32,7 @@ import {
   Quiz,
   SceneManifest,
   Source,
+  Station,
   ThenNow,
 } from "./schema";
 
@@ -53,6 +57,9 @@ export type Content = {
   facts: Located<DidYouKnow>[];
   reference: Located<ThenNow>[];
   paths: Located<Path>[];
+  /** Journey stations, in file order (the validator checks `order`). */
+  stations: Located<Station>[];
+  awards: Located<Award>[];
 };
 
 const ENTITY_DIRS = {
@@ -79,6 +86,8 @@ export function loadContent(root = join(process.cwd(), "content")): {
     facts: [],
     reference: [],
     paths: [],
+    stations: [],
+    awards: [],
   };
   const rel = (f: string) => relative(process.cwd(), f);
 
@@ -184,6 +193,18 @@ export function loadContent(root = join(process.cwd(), "content")): {
     idMatchesFile(file, p.id);
     content.paths.push({ ...p, file: rel(file) });
   }
+
+  const stationsFile = join(root, "journey/stations.json");
+  if (existsSync(stationsFile))
+    content.stations = (read(stationsFile, z.array(Station)) ?? []).map(
+      (s) => ({ ...s, file: rel(stationsFile) }),
+    );
+  const awardsFile = join(root, "journey/awards.json");
+  if (existsSync(awardsFile))
+    content.awards = (read(awardsFile, z.array(Award)) ?? []).map((a) => ({
+      ...a,
+      file: rel(awardsFile),
+    }));
 
   for (const [dir, kind] of Object.entries(ENTITY_DIRS)) {
     for (const file of jsonFiles(join(root, dir))) {

@@ -1,0 +1,239 @@
+/**
+ * The progress model: what the browser remembers about a reader, stored as one
+ * versioned JSON value under `myrtle-progress`.
+ *
+ * It holds timestamped records, never counters. XP, stations, streaks, review
+ * schedules and awards are all derived from the records (see rules.ts), so
+ * nothing can be counted twice and the rules can change without a migration.
+ * Records are append-only and keyed, so two copies (this browser and a future
+ * cloud copy, or an imported file) merge by union: see `mergeProgress`.
+ */
+import { z } from "zod";
+import { DAY_RE } from "./dates";
+
+export const PROGRESS_KEY = "myrtle-progress";
+export const PROGRESS_VERSION = 1;
+/** The `kind` written into exported files, so an import can recognise one. */
+export const EXPORT_KIND = "myrtle-progress";
+
+const Slug = z.string().regex(/^[a-z0-9]+(?:-[a-z0-9]+)*$/);
+const Day = z.string().regex(DAY_RE);
+const At = z.number().int().nonnegative();
+
+/** An idea read with enough time on the card to earn credit. At most one per idea per day. */
+export const ReadRecord = z.object({
+  idea: Slug,
+  book: Slug,
+  at: At,
+  day: Day,
+});
+export type ReadRecord = z.infer<typeof ReadRecord>;
+
+/** One answer to one quiz question. Every answer is kept; rules.ts decides what counts. */
+export const AnswerRecord = z.object({
+  quiz: Slug,
+  /** Question id, unique within its quiz. */
+  q: Slug,
+  book: Slug,
+  idea: Slug.optional(),
+  choice: z.number().int().nonnegative(),
+  correct: z.boolean(),
+  at: At,
+  day: Day,
+});
+export type AnswerRecord = z.infer<typeof AnswerRecord>;
+
+/** The last thing the reader opened, for the Continue pill. Only site-internal links. */
+export const ViewRecord = z.object({
+  kind: z.enum(["idea", "book", "page"]),
+  id: z.string().min(1).max(120),
+  title: z.string().min(1).max(200),
+  href: z.string().regex(/^\/(?!\/)[^\s]*$/, "must be a site path"),
+  at: At,
+});
+export type ViewRecord = z.infer<typeof ViewRecord>;
+
+export const ProgressState = z.object({
+  v: z.literal(PROGRESS_VERSION),
+  reads: z.array(ReadRecord),
+  answers: z.array(AnswerRecord),
+  lastViewed: ViewRecord.nullable(),
+  /** Celebrations already shown: "station:ur", "award:seven-days" → when. */
+  seen: z.record(z.string().max(80), At),
+});
+export type ProgressState = z.infer<typeof ProgressState>;
+
+export const EMPTY_PROGRESS: ProgressState = Object.freeze({
+  v: PROGRESS_VERSION,
+  reads: [],
+  answers: [],
+  lastViewed: null,
+  seen: {},
+}) as ProgressState;
+
+const isObject = (v: unknown): v is Record<string, unknown> =>
+  typeof v === "object" && v !== null && !Array.isArray(v);
+
+function keepValid<T>(schema: z.ZodType<T>, list: unknown): T[] {
+  if (!Array.isArray(list)) return [];
+  return list.flatMap((item) => {
+    const r = schema.safeParse(item);
+    return r.success ? [r.data] : [];
+  });
+}
+
+/**
+ * Reads the stored value. Never throws: unreadable JSON or an unknown version
+ * is a fresh start (`corrupt: true`), and a single bad record is dropped
+ * rather than losing the rest.
+ */
+export function parseStored(raw: string | null | undefined): {
+  state: ProgressState;
+  corrupt: boolean;
+} {
+  if (!raw) return { state: EMPTY_PROGRESS, corrupt: false };
+  let v: unknown;
+  try {
+    v = JSON.parse(raw);
+  } catch {
+    return { state: EMPTY_PROGRESS, corrupt: true };
+  }
+  if (!isObject(v) || v.v !== PROGRESS_VERSION)
+    return { state: EMPTY_PROGRESS, corrupt: true };
+  const lastViewed = ViewRecord.safeParse(v.lastViewed);
+  const seen = z.record(z.string().max(80), At).safeParse(v.seen);
+  return {
+    state: normalize({
+      v: PROGRESS_VERSION,
+      reads: keepValid(ReadRecord, v.reads),
+      answers: keepValid(AnswerRecord, v.answers),
+      lastViewed: lastViewed.success ? lastViewed.data : null,
+      seen: seen.success ? seen.data : {},
+    }),
+    corrupt: false,
+  };
+}
+
+export function serialize(state: ProgressState): string {
+  return JSON.stringify(state);
+}
+
+/** Sorted by time and de-duplicated by record key, so equal states serialize equally. */
+export function normalize(s: ProgressState): ProgressState {
+  const reads = new Map<string, ReadRecord>();
+  for (const r of s.reads) {
+    const key = `${r.idea}|${r.day}`;
+    const prev = reads.get(key);
+    if (!prev || r.at < prev.at) reads.set(key, r);
+  }
+  const answers = new Map<string, AnswerRecord>();
+  for (const a of s.answers) answers.set(`${a.quiz}|${a.q}|${a.at}`, a);
+  const byTime = <T extends { at: number }>(a: T, b: T) => a.at - b.at;
+  return {
+    v: PROGRESS_VERSION,
+    reads: [...reads.values()].sort(byTime),
+    answers: [...answers.values()].sort(byTime),
+    lastViewed: s.lastViewed,
+    seen: s.seen,
+  };
+}
+
+/**
+ * Combines two copies of a reader's progress: the union of their records,
+ * the later "last viewed", and the earlier time each celebration was seen.
+ * Merging is order-independent and merging a copy with itself changes nothing.
+ */
+export function mergeProgress(
+  a: ProgressState,
+  b: ProgressState,
+): ProgressState {
+  const seen: Record<string, number> = { ...a.seen };
+  for (const [k, at] of Object.entries(b.seen))
+    seen[k] = k in seen ? Math.min(seen[k], at) : at;
+  const lastViewed =
+    !a.lastViewed || (b.lastViewed && b.lastViewed.at > a.lastViewed.at)
+      ? b.lastViewed
+      : a.lastViewed;
+  return normalize({
+    v: PROGRESS_VERSION,
+    reads: [...a.reads, ...b.reads],
+    answers: [...a.answers, ...b.answers],
+    lastViewed,
+    seen,
+  });
+}
+
+/** The file a reader downloads: the state wrapped with what it is and when it was made. */
+export function toExportFile(state: ProgressState, now: number): string {
+  return JSON.stringify(
+    {
+      kind: EXPORT_KIND,
+      exportedAt: new Date(now).toISOString(),
+      progress: state,
+    },
+    null,
+    2,
+  );
+}
+
+/** Generous limits, so a hostile file can't fill storage or hang the page. */
+const MAX_IMPORT_BYTES = 5_000_000;
+const MAX_RECORDS = 100_000;
+
+export type ImportResult =
+  | {
+      ok: true;
+      state: ProgressState;
+      exportedAt: string | null;
+      counts: { reads: number; answers: number };
+    }
+  | { ok: false; error: string };
+
+/**
+ * Checks a file before import. Unlike `parseStored`, it is strict: the whole
+ * file must be a valid Myrtle progress file, or nothing is imported. The
+ * error is plain English for the reader.
+ */
+export function parseImportFile(text: string): ImportResult {
+  if (text.length > MAX_IMPORT_BYTES)
+    return {
+      ok: false,
+      error: "This file is too large to be a progress file.",
+    };
+  let v: unknown;
+  try {
+    v = JSON.parse(text);
+  } catch {
+    return { ok: false, error: "This file isn't readable JSON." };
+  }
+  if (!isObject(v) || v.kind !== EXPORT_KIND || !isObject(v.progress))
+    return {
+      ok: false,
+      error: "This doesn't look like a Myrtle progress file.",
+    };
+  if (v.progress.v !== PROGRESS_VERSION)
+    return {
+      ok: false,
+      error: "This progress file is from a version of Myrtle we can't read.",
+    };
+  const p = v.progress;
+  if (
+    (Array.isArray(p.reads) && p.reads.length > MAX_RECORDS) ||
+    (Array.isArray(p.answers) && p.answers.length > MAX_RECORDS)
+  )
+    return { ok: false, error: "This file has too many records." };
+  const r = ProgressState.safeParse(p);
+  if (!r.success)
+    return {
+      ok: false,
+      error:
+        "Some of the records in this file are damaged, so it wasn't imported.",
+    };
+  const state = normalize(r.data);
+  return {
+    ok: true,
+    state,
+    exportedAt: typeof v.exportedAt === "string" ? v.exportedAt : null,
+    counts: { reads: state.reads.length, answers: state.answers.length },
+  };
+}

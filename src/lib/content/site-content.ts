@@ -9,11 +9,20 @@ import { getPortrait } from "@/lib/art";
 import type { EntityView } from "@/components/myrtle/entity-chip";
 import type { ThenNowView } from "@/components/myrtle/then-now-chip";
 import type { DidYouKnowView } from "@/components/home/did-you-know-card";
-import { formatRef } from "@/lib/bible/reference";
+import { formatRef, isValidRef } from "@/lib/bible/reference";
 import { describeModern, entryCertainty } from "@/lib/then-now";
 import { isVisible, loadContentOrThrow } from "./load";
 import { arcsWithIdeas, canonicalOrder, ideasInReadingOrder } from "./read";
-import type { DidYouKnow, Entity, Source } from "./schema";
+import type { QuizView } from "@/components/progress/quiz";
+import type { Catalog } from "@/lib/progress/rules";
+import type {
+  Award,
+  DidYouKnow,
+  Entity,
+  Quiz,
+  Source,
+  Station,
+} from "./schema";
 
 export const getContent = cache(() => loadContentOrThrow());
 
@@ -117,5 +126,86 @@ export function factView(f: DidYouKnow): DidYouKnowView {
     certainty: f.claim.certainty,
     refs: f.claim.refs.map(formatRef),
     reference: entry && { href: `/reference/${entry.id}`, term: entry.term },
+  };
+}
+
+/* ---------- quizzes and the journey ---------- */
+
+/** Drops the content file path before data goes to the client. */
+function unlocate<T extends { file: string }>(item: T): Omit<T, "file"> {
+  const rest: Partial<T> = { ...item };
+  delete rest.file;
+  return rest as Omit<T, "file">;
+}
+
+/** Quizzes for a visible book; an idea quiz only when its idea is visible. */
+export function visibleQuizzes(bookId: string): Quiz[] {
+  if (!visibleBook(bookId)) return [];
+  const ideas = new Set(visibleIdeas(bookId).map((i) => i.id));
+  return getContent()
+    .quizzes.filter(
+      (q) =>
+        q.book === bookId &&
+        isVisible(q) &&
+        (q.idea === undefined || ideas.has(q.idea)),
+    )
+    .map(unlocate);
+}
+
+/** The quiz for one key idea, if there is a visible one. */
+export function ideaQuiz(bookId: string, ideaId: string): Quiz | undefined {
+  return visibleQuizzes(bookId).find((q) => q.idea === ideaId);
+}
+
+/** The book's review quiz (the quiz with no idea), if there is a visible one. */
+export function bookQuiz(bookId: string): Quiz | undefined {
+  return visibleQuizzes(bookId).find((q) => q.idea === undefined);
+}
+
+/** Ids of everything the progress rules count: visible books, their ideas and quiz questions. */
+export function journeyCatalog(): Catalog {
+  return {
+    books: visibleBooks().map((b) => ({
+      id: b.id,
+      title: b.title,
+      ideas: visibleIdeas(b.id).map((i) => i.id),
+      questions: visibleQuizzes(b.id).flatMap((q) =>
+        q.questions.map((x) => ({ quiz: q.id, q: x.id })),
+      ),
+    })),
+  };
+}
+
+/** Journey stations in order (drafts show in development only). */
+export function journeyStations(): Station[] {
+  return getContent().stations.filter(isVisible).map(unlocate);
+}
+
+/** Awards (drafts in development only); book awards only for visible books. */
+export function journeyAwards(): Award[] {
+  const books = new Set(visibleBooks().map((b) => b.id));
+  return getContent()
+    .awards.filter(
+      (a) =>
+        isVisible(a) &&
+        (a.rule.type !== "book-complete" || books.has(a.rule.book)),
+    )
+    .map(unlocate);
+}
+
+/** A quiz as the client quiz component takes it, with readable references. */
+export function quizView(quiz: Quiz): QuizView {
+  return {
+    id: quiz.id,
+    book: quiz.book,
+    ...(quiz.idea ? { idea: quiz.idea } : {}),
+    questions: quiz.questions.map((q) => ({
+      id: q.id,
+      prompt: q.prompt,
+      choices: q.choices,
+      answer: q.answer,
+      explanation: q.explanation,
+      refLabel: isValidRef(q.ref) ? formatRef(q.ref) : q.ref,
+    })),
   };
 }
