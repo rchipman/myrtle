@@ -6,23 +6,28 @@ import {
   Landmark,
   Music,
   ScrollText,
+  UserRound,
   type LucideIcon,
 } from "lucide-react";
 import { verseHref } from "@/lib/bible/bible-href";
 import { cn } from "@/lib/cn";
+import { Portrait } from "./portrait";
 
 /**
  * What a quote is, so each kind reads as such at a glance. Scripture always
  * has the open book and nothing else does (Rob, 2026-12-06): a reader never
  * mistakes another writer's words for the Bible's.
  *  - bible: a verse cut out of the Bible
- *  - writing: a letter, sermon, history or book by a named writer (Augustine, Eusebius, Tyndale)
+ *  - person: a named person's own words, spoken or written (Josephus, Luther): their
+ *    medallion when they have a portrait, else a person
+ *  - writing: a work whose writer is unnamed or beside the point (a preface, a letter of the church)
  *  - creed: a creed, council or church statement, said by many together
  *  - hymn: a hymn, psalm setting or poem
  *  - record: an inscription, chronicle or document of record (a scribe's note, a decree)
  */
 export const QUOTE_KINDS = [
   "bible",
+  "person",
   "writing",
   "creed",
   "hymn",
@@ -32,6 +37,7 @@ export type QuoteKind = (typeof QUOTE_KINDS)[number];
 
 export const QUOTE_ICONS: Record<QuoteKind, LucideIcon> = {
   bible: BookOpen,
+  person: UserRound,
   writing: Feather,
   creed: Landmark,
   hymn: Music,
@@ -47,9 +53,13 @@ export const QUOTE_ICONS: Record<QuoteKind, LucideIcon> = {
 export function VerseRule({
   small = false,
   kind = "bible",
+  portrait,
 }: {
   small?: boolean;
   kind?: QuoteKind;
+  /** A person's quote: their portrait id, shown as a medallion in place of
+   * the icon. */
+  portrait?: string;
 }) {
   const Icon = QUOTE_ICONS[kind];
   return (
@@ -58,10 +68,14 @@ export function VerseRule({
       className="absolute inset-x-0 top-0 flex -translate-y-1/2 items-center gap-3"
     >
       <span className="h-px flex-1 bg-rule" />
-      <Icon
-        className={cn("text-ink-muted", small ? "size-4" : "size-5")}
-        strokeWidth={1.5}
-      />
+      {portrait && kind === "person" ? (
+        <Portrait id={portrait} size={small ? 28 : 36} variant="bust" />
+      ) : (
+        <Icon
+          className={cn("text-ink-muted", small ? "size-4" : "size-5")}
+          strokeWidth={1.5}
+        />
+      )}
       <span className="h-px flex-1 bg-rule" />
     </span>
   );

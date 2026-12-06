@@ -42,6 +42,8 @@ export type IdeaCardsProps = {
   > & { quotes: AnyQuote[] };
   /** For quotes from outside the Bible: each source id's edition, as credited. */
   credits?: Record<string, string>;
+  /** Person id to portrait id, for a person's quote's medallion. */
+  portraits?: Record<string, string>;
   /**
    * Prose with Then & Now chips, built on the server (`chipParagraphs` +
    * `ChippedText`). `body[0]` is the first paragraph *after* its drop-cap
@@ -114,6 +116,7 @@ export function IdeaFurther({
 export function IdeaCards({
   idea,
   credits,
+  portraits,
   chips,
   art,
   sources,
@@ -192,10 +195,13 @@ export function IdeaCards({
           return (
             <>
               {picture}
+              {/* The rule's icon or medallion rises above the figure; the
+                  deck's track clips above its cards, so leave it room. */}
               <WorkQuoteBlock
-                className="max-w-(--read-measure)"
+                className="mt-5 max-w-(--read-measure)"
                 quote={q}
                 credit={credits?.[q.source]}
+                portrait={q.person ? portraits?.[q.person] : undefined}
               />
             </>
           );
@@ -203,7 +209,7 @@ export function IdeaCards({
           <>
             {picture}
             <QuoteBlock
-              className="max-w-(--read-measure)"
+              className="mt-5 max-w-(--read-measure)"
               quote={{
                 ref: isValidRef(q.ref) ? formatRef(q.ref) : q.ref,
                 translation: q.translation,

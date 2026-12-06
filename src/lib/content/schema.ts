@@ -386,7 +386,7 @@ export type Quiz = z.infer<typeof Quiz>;
  * license says so (the validator checks).
  */
 export const WorkQuote = z.object({
-  kind: z.enum(["writing", "creed", "hymn", "record"]),
+  kind: z.enum(["person", "writing", "creed", "hymn", "record"]),
   text: z.string().min(3),
   /** Who said or wrote it, as shown: "Augustine", "Bede". */
   who: z.string().min(2),
@@ -396,7 +396,8 @@ export const WorkQuote = z.object({
   at: z.string().optional(),
   /** The public-domain edition or translation quoted (content/sources). */
   source: Id,
-  /** The writer's person page, for "About Augustine →". */
+  /** The person (content/people): needed for a person's quote; their
+   * portrait shows as a medallion on the rule. */
   person: Id.optional(),
 });
 export type WorkQuote = z.infer<typeof WorkQuote>;

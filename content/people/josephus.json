@@ -1,0 +1,19 @@
+{
+  "kind": "person",
+  "id": "josephus",
+  "name": "Josephus",
+  "say": {
+    "respell": "joh-SEE-fus"
+  },
+  "aliases": ["Flavius Josephus", "Yosef ben Matityahu"],
+  "placeholder": "man-first-century",
+  "summary": "A Jewish priest and historian of the first century AD, who wrote the history of his people for readers in Rome.",
+  "claims": [
+    {
+      "text": "Josephus wrote The Jewish War, Antiquities of the Jews and Against Apion in Rome, late in the first century AD.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-josephus"]
+    }
+  ],
+  "status": "draft"
+}

@@ -105,6 +105,17 @@ export default async function Page({ params }: PageProps<"/path/[session]">) {
       s.edition ? [[s.id, [s.edition, s.year].filter(Boolean).join(", ")]] : [],
     ),
   );
+  // A person's quote shows their medallion when they have a portrait of
+  // their own; a stand-in face would pass for theirs, so they get the icon.
+  const portraits = Object.fromEntries(
+    content.entities.flatMap((e) =>
+      e.kind === "person" &&
+      e.portrait &&
+      !e.portrait.startsWith("placeholder-")
+        ? [[e.id, e.portrait]]
+        : [],
+    ),
+  );
   const place = session.seeIt?.place
     ? content.entities.find(
         (e) =>
@@ -302,6 +313,7 @@ export default async function Page({ params }: PageProps<"/path/[session]">) {
               <IdeaCards
                 idea={k}
                 credits={credits}
+                portraits={portraits}
                 idPrefix={`${session.id}-${k.id}`}
                 chips={ideaProse(k, `${session.id}-${k.id}`)}
                 art={ideaCardArt(k.book, k.id, taggedEntities(k.tags))}

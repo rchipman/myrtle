@@ -334,7 +334,11 @@ export function validate(
   }
 
   // ---- key-idea page pictures: a real idea, every image exists, none twice among them
-  const ideaArtKeys = new Set(content.ideas.map((i) => `${i.book}/${i.id}`));
+  const ideaArtKeys = new Set([
+    ...content.ideas.map((i) => `${i.book}/${i.id}`),
+    // Beyond ideas are keyed by their era: "second-temple/read-aloud-and-explained".
+    ...content.beyondIdeas.map((i) => `${i.era}/${i.id}`),
+  ]);
   const ideaSrcs = new Map<string, string>();
   for (const a of content.ideaArt) {
     if (!ideaArtKeys.has(a.idea))
@@ -478,6 +482,8 @@ export function validate(
       );
     if (q.person && !people.has(q.person))
       err(file, `${path}.person`, `unknown person "${q.person}"`);
+    if (q.kind === "person" && !q.person)
+      err(file, `${path}.person`, "a person's quote names the person");
   };
   for (const k of content.beyondIdeas) {
     const e = erasById.get(k.era);

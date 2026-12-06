@@ -1,0 +1,147 @@
+# Beyond: candidates for medallions, deep dives and scenes
+
+Beyond holds the key ideas that aren't about one book of the Bible, filed by
+era (content/beyond/). The first path to use it is How We Got the Bible.
+Rob, 2026-12-06: "For beyond let's identify deep dive and medallion
+candidates for historical figures places concepts and artifacts as well. And
+scene candidates. Needs images. For the background at least."
+
+This is the list, by kind and then by era. For each:
+
+- **Medallion**: a round Myrtle portrait. It also shows on that person's
+  quotes (a person's quote carries their medallion on its rule; without a
+  portrait of their own, a person icon).
+- **Deep dive**: a long page like Abraham's (content/deep-dives/).
+- **Commons**: a strong public-domain picture exists now, free to use before
+  any painting is made.
+
+Priority: **A** = needed by the path's own steps; **B** = would deepen it;
+**C** = later.
+
+Nothing here is generated until Rob says go (docs/plans/art-needed.md has the
+costs). Backgrounds come first from Commons, so every step has a picture
+behind it.
+
+## People
+
+| Person | Era | Medallion | Deep dive | Pri | Notes |
+| --- | --- | --- | --- | --- | --- |
+| Moses | Ancient Israel | done | yes | A | Already painted. The lawgiver who wrote (Exod 24:4) |
+| Jeremiah | Ancient Israel | yes | yes | A | Prophet who dictated to Baruch, and whose scroll was burned (Jer 36). Commons: Rembrandt, *Jeremiah Lamenting*, 1630 |
+| Baruch | Ancient Israel | yes | | A | Scribe with pen and scroll; a clay seal bearing his name is claimed but debated |
+| Josiah | Ancient Israel | yes | | A | Boy-king who heard the found book read (2 Kgs 22) |
+| Ezra | Second Temple | yes | yes | A | Priest and scribe at the Water Gate (Neh 8). Commons: Doré, *Ezra Reads the Law* |
+| Josephus | Second Temple | yes | yes | A | Quoted in step 6. Commons: the Whiston frontispiece engraving |
+| Ben Sira and his grandson | Second Temple | | | C | The prologue's writer |
+| Ptolemy II and "the Seventy" | Greek and the NT | yes (Ptolemy) | | B | The Letter of Aristeas legend of the Septuagint |
+| Luke | Greek and the NT | yes | | B | Gospel writer who "investigated everything carefully" (Luke 1:3) |
+| Tertius | Greek and the NT | yes | | B | Paul's scribe (Rom 16:22); already in art-needed |
+| Marcion | Early church | | | B | His shortened canon pushed the church to name its own; no portrait survives, use the stand-in |
+| Irenaeus | Early church | yes | | B | Four Gospels, no more and no fewer |
+| Origen | Early church | yes | yes | B | The Hexapla; Caesarea's library |
+| Eusebius | Early church | yes | | A | Church historian; sorted books into accepted and disputed |
+| Athanasius | Early church | yes | yes | A | Festal Letter 39 (367): the first list of exactly our 27 |
+| Jerome | Early church | yes | yes | A | The Vulgate, in Bethlehem. Commons: many (Caravaggio, Dürer, Antonello da Messina) |
+| Augustine | Early church | yes | | B | Councils of Hippo and Carthage |
+| Aaron ben Asher | Middle Ages | | | B | Masorete of Tiberias; the Aleppo Codex. No likeness, so a stand-in |
+| Bede | Middle Ages | yes | | B | Translated John on his deathbed (735) |
+| Stephen Langton | Middle Ages | | | C | Chapter divisions, about 1200 |
+| John Wycliffe | Middle Ages | yes | yes | A | First whole Bible in English, 1380s. Commons: portraits after Kirby |
+| Johannes Gutenberg | Print and Reformation | yes | | A | The press and the 42-line Bible (about 1455) |
+| Erasmus | Print and Reformation | yes | | A | Greek New Testament, 1516. Commons: Holbein, Dürer |
+| Martin Luther | Print and Reformation | yes | yes | A | German New Testament, 1522. Commons: Cranach |
+| William Tyndale | Print and Reformation | yes | yes | A | English New Testament from Greek, 1526; died 1536 |
+| Miles Coverdale | Print and Reformation | | | C | First printed whole English Bible, 1535 |
+| Robert Estienne | Print and Reformation | | | C | Verse numbers, 1551 |
+| Lancelot Andrewes | Print and Reformation | | | C | Led a King James company |
+| Constantin von Tischendorf | Modern | yes | yes | A | Codex Sinaiticus, 1844 and 1859. Commons: photographs |
+| Muhammed edh-Dhib | Modern | | | B | The young Bedouin shepherd at Qumran, 1946–47. Show from behind or far off; no stand-in face |
+| Westcott and Hort | Modern | | | C | Greek text of 1881 |
+
+## Places
+
+| Place | Era | Medallion | Deep dive | Pri | Notes |
+| --- | --- | --- | --- | --- | --- |
+| Jerusalem, the temple | Ancient Israel | done | yes | A | Already painted. Where the book was found |
+| Babylon | Ancient Israel | stand-in | | B | The exile; scene-exile exists |
+| Jerusalem, the Water Gate | Second Temple | | | B | Neh 8 |
+| Alexandria | Greek and the NT | yes | yes | A | The Septuagint, the great library. Commons: Lighthouse reconstructions |
+| Caesarea Maritima | Early church | yes | | B | Origen and Eusebius's library |
+| Bethlehem, Jerome's cell | Early church | | | B | Under the Church of the Nativity |
+| Tiberias | Middle Ages | yes | | B | The Masoretes |
+| Lindisfarne | Middle Ages | yes | | B | The Lindisfarne Gospels. Commons: priory photos |
+| Mainz | Print and Reformation | | | C | Gutenberg's workshop |
+| Wittenberg and the Wartburg | Print and Reformation | yes | | B | Luther translating in hiding, 1521–22. Commons: Wartburg room photos |
+| Vilvoorde | Print and Reformation | | | C | Where Tyndale was killed |
+| St Catherine's Monastery, Sinai | Modern | yes | yes | A | Where Sinaiticus was found. Commons: photos |
+| Qumran | Modern | yes | yes | A | The caves. Commons: photos of Cave 4 |
+
+## Artifacts
+
+The best of these are real objects with public-domain photos (Commons), so
+they need no painting: a photo can fill their medallion and background.
+
+| Artifact | Era | Medallion | Deep dive | Pri | Notes |
+| --- | --- | --- | --- | --- | --- |
+| Ketef Hinnom silver scrolls | Ancient Israel | Commons? | | A | The priestly blessing, about 600 BC. Check the photo's licence before use |
+| Siloam inscription | Ancient Israel | Commons | | A | Paleo-Hebrew letters, about 700 BC |
+| Lachish letters | Ancient Israel | Commons? | | B | Ink on potsherds (ostraca), 588 BC |
+| Scribe's palette and reed pens | Ancient Israel | Commons | | A | Egyptian, but the same tools |
+| Great Isaiah Scroll | Modern (found) | Commons | yes | A | Already used for Isa 53 |
+| Nash Papyrus | Second Temple | Commons | | C | Ten Commandments and Shema |
+| Septuagint fragments | Greek and the NT | Commons | | B | e.g. Rylands 458 |
+| Papyrus 52 (Rylands) | Greek and the NT | Commons | | A | The earliest scrap of John, debated dates |
+| Papyrus 46 | Greek and the NT | Commons | | B | Paul's letters, about 200 |
+| Codex Sinaiticus | Early church / Modern | Commons | yes | A | Both its making and its finding |
+| Codex Vaticanus | Early church | Commons | | B | |
+| Muratorian fragment | Early church | Commons | | B | An early list of New Testament books |
+| Aleppo Codex | Middle Ages | Commons | yes | A | The Masoretes' best book, partly lost in 1947 |
+| Leningrad Codex | Middle Ages | Commons | | B | The oldest whole Hebrew Bible, 1008 |
+| Codex Amiatinus | Middle Ages | Commons | | C | Oldest whole Vulgate; Ezra frontispiece is a gift for step 5 |
+| Lindisfarne Gospels | Middle Ages | Commons | | A | |
+| Book of Kells | Middle Ages | Commons | | B | |
+| Wycliffe Bible manuscript | Middle Ages | Commons | | A | |
+| Gutenberg Bible | Print and Reformation | Commons | yes | A | |
+| Luther's September Testament | Print and Reformation | Commons | | A | |
+| Tyndale's 1526 New Testament | Print and Reformation | Commons | | A | |
+| Geneva Bible | Print and Reformation | Commons | | B | First with verse numbers in English |
+| King James Bible, 1611 | Print and Reformation | Commons | yes | A | |
+
+## Concepts
+
+Concepts take the concept stand-in medallion; a deep dive is where they
+earn their keep.
+
+| Concept | Era | Deep dive | Pri | Notes |
+| --- | --- | --- | --- | --- |
+| Scroll to codex | Greek and the NT | yes | A | Why Christians took to the book with pages |
+| The canon | Early church | yes | A | How the lists formed; debated views side by side |
+| The Apocrypha (Deuterocanon) | Second Temple to Reformation | yes | A | Who includes which books, and why |
+| The Septuagint | Greek and the NT | yes | A | |
+| Copying by hand | Every era | yes | B | Scribes, errors, care, counting letters |
+| Vowel points and the Masorah | Middle Ages | | B | |
+| Chapters and verses | Middle Ages to Reformation | | B | Langton and Estienne |
+| Textual criticism | Modern | yes | A | How manuscripts are compared |
+| Word for word, thought for thought | Modern | yes | A | Translation approaches; ends with the BSB |
+
+## Scenes
+
+Wide painted moments in the style of the existing ten. Until one is made, the
+step behind it shows a Commons picture (below).
+
+| Scene | Step | Notes for the prompt | Commons until then |
+| --- | --- | --- | --- |
+| Families telling the story at evening | 1 | A father and children by a lamp, Deut 6:7; no text visible | Rembrandt, *Moses with the Ten Commandments* |
+| Jeremiah dictating to Baruch | 2 | Prison courtyard (Jer 36:5); Baruch writing on a scroll | Doré, *Baruch Writing Jeremiah's Prophecies* |
+| Jehoiakim burns the scroll | 2 | Winter house, a brazier, cut columns (Jer 36:22–23); no gore | Rijksmuseum print of the scene |
+| The book found in the temple | 4 | Hilkiah hands a scroll to Shaphan amid repair work | Schnorr von Carolsfeld woodcut |
+| Ezra at the Water Gate | 5 | Wooden platform, crowd standing, Levites explaining (Neh 8:4–8) | Doré, *Ezra Reads the Law to the People* |
+| The translators at Alexandria | 7–11 | Scholars, scrolls, the harbour | |
+| A letter read in a house church | 7–11 | Paul's letter read aloud by lamplight | |
+| Jerome at work in Bethlehem | 12–18 | A cell, lamp, Hebrew scrolls; the lion of later art left out | Many paintings |
+| A monastery scriptorium | 19–21 | Monks copying and illuminating | Medieval manuscript miniatures |
+| Gutenberg's press | 22 | Pulling a sheet; type cases | 19th-century engravings |
+| Tyndale's Testaments smuggled | 23 | Bales of cloth with books hidden, a quay | |
+| Tischendorf at St Catherine's | 26 | Lamplit library, the monastery walls | |
+| The shepherd at the cave | 27 | A boy throws a stone into a cave mouth, cliffs of Qumran | Photos of the caves |
+| A translation team today | 28 | People round a table with Greek and Hebrew texts | |
