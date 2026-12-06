@@ -845,6 +845,29 @@
   background-color: transparent;
   filter: var(--atlas-icon-filter, none);
 }
+/* The timeline scrolls where the eras don't fit: soften its ends. */
+.atlas-timeline {
+  scrollbar-width: none;
+  mask-image: linear-gradient(
+    to right,
+    transparent,
+    black 1.25rem,
+    black calc(100% - 1.25rem),
+    transparent
+  );
+}
+/* Wide screens: the timeline runs along the bottom, the credit sits above it. */
+@media (min-width: 768px) {
+  .atlas .maplibregl-ctrl-bottom-left {
+    bottom: 5.25rem;
+  }
+}
+/* Phones: the timeline takes the top (pinch to zoom), the sheet the bottom. */
+@media (max-width: 767px) {
+  .atlas .maplibregl-ctrl-top-left {
+    display: none;
+  }
+}
 /* On phones the place sheet covers the lower map: keep the credit above it. */
 @media (max-width: 767px) {
   .atlas .maplibregl-ctrl-bottom-left {

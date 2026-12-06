@@ -13,6 +13,7 @@ import { OriginalName, SayName } from "@/components/myrtle/say-name";
 import type { LocationConfidence } from "@/lib/content/schema";
 import { cn } from "@/lib/cn";
 import { CONFIDENCE_LABEL, type AtlasPlace } from "./types";
+import { ERAS, type EraId } from "@/lib/story";
 
 const RING: Record<LocationConfidence, string> = {
   certain: "border-solid",
@@ -35,10 +36,12 @@ function Ring({ confidence }: { confidence: LocationConfidence }) {
 
 export function AtlasPanel({
   places,
+  era,
   chosen,
   onChoose,
 }: {
   places: AtlasPlace[];
+  era: EraId | null;
   chosen: AtlasPlace | null;
   onChoose: (id: string | null) => void;
 }) {
@@ -62,7 +65,7 @@ export function AtlasPanel({
           onBack={() => onChoose(null)}
         />
       ) : (
-        <List places={places} onChoose={onChoose} />
+        <List places={places} era={era} onChoose={onChoose} />
       )}
     </aside>
   );
@@ -70,19 +73,32 @@ export function AtlasPanel({
 
 function List({
   places,
+  era,
   onChoose,
 }: {
   places: AtlasPlace[];
+  era: EraId | null;
   onChoose: (id: string) => void;
 }) {
-  const mapped = places.filter((p) => p.at);
-  const lost = places.filter((p) => !p.at);
+  const here = era
+    ? places.filter((p) => p.appears.some((a) => a.era === era))
+    : places;
+  const mapped = here.filter((p) => p.at);
+  const lost = here.filter((p) => !p.at);
+  const label = ERAS.find((e) => e.id === era)?.label;
+  // ideas in this part of the story (all of them with no era chosen)
+  const count = (p: AtlasPlace) =>
+    p.appears.filter((a) => !era || a.era === era).length;
   return (
     <>
-      <h2 className="font-reading text-xl text-ink">Places</h2>
+      <h2 className="font-reading text-xl text-ink">
+        Places{label && <span className="text-ink-muted"> · {label}</span>}
+      </h2>
       <p className="mt-1 type-ui-caption text-ink-muted">
-        {mapped.length} places from the books so far. The ring shows how sure
-        the location is.
+        {label
+          ? `${mapped.length} ${mapped.length === 1 ? "place" : "places"} in this part of the story.`
+          : `${mapped.length} places from the books so far.`}{" "}
+        The ring shows how sure the location is.
       </p>
       <ul
         aria-label="Key"
@@ -110,9 +126,9 @@ function List({
               <span className="sr-only">
                 , {CONFIDENCE_LABEL[p.at!.confidence].toLowerCase()}
               </span>
-              {p.appears.length > 0 && (
+              {count(p) > 0 && (
                 <span className="ml-auto type-ui-caption text-ink-muted">
-                  {p.appears.length} {p.appears.length === 1 ? "idea" : "ideas"}
+                  {count(p)} {count(p) === 1 ? "idea" : "ideas"}
                 </span>
               )}
             </button>

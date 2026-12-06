@@ -297,6 +297,12 @@ export function validate(
       if (c) claim(b.file, `context.${k}`, c);
     const arcIds = new Set<string>();
     b.arcs.forEach((a, i) => {
+      if (a.era && !eraIds.has(a.era))
+        err(
+          b.file,
+          `arcs[${i}].era`,
+          `unknown era "${a.era}" (see src/lib/story.ts)`,
+        );
       if (arcIds.has(a.id))
         err(b.file, `arcs.${i}.id`, `duplicate arc id "${a.id}"`);
       arcIds.add(a.id);

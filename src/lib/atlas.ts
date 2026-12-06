@@ -1,6 +1,7 @@
 /**
  * The Atlas's data: every visible place, with where it is (when that is
- * known), how sure the identification is, and the ideas that tag it. Server
+ * known), how sure the identification is, and the ideas that tag it, each
+ * with its era on the story ribbon (the Atlas's timeline). Server
  * only; the page hands it to the map.
  */
 import "server-only";
@@ -13,6 +14,7 @@ import {
   visibleIdeas,
 } from "@/lib/content/site-content";
 import type { AtlasPlace } from "@/components/atlas/types";
+import type { EraId } from "@/lib/story";
 
 export function atlasPlaces(): AtlasPlace[] {
   const ideas = visibleBooks().flatMap((b) =>
@@ -40,6 +42,9 @@ export function atlasPlaces(): AtlasPlace[] {
           href: `/read/${book.id}/${idea.id}`,
           title: idea.title,
           book: book.title,
+          // the arc's era where it has one (Genesis), else the book's
+          era: (book.arcs.find((a) => a.id === idea.arc)?.era ??
+            book.storyPlace) as EraId,
         })),
     }))
     .sort((a, b) => a.name.localeCompare(b.name, "en"));

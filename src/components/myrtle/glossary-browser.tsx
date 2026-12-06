@@ -64,7 +64,7 @@ export function GlossaryBrowser({
                 e.original.text.includes(query.trim()))) ||
             fold(e.summary).includes(q)),
       ),
-    [entries, group, q],
+    [entries, group, q, query],
   );
 
   const letters = useMemo(() => {

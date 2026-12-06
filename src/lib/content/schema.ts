@@ -246,6 +246,9 @@ export const Book = z.object({
       title: z.string(),
       range: Ref,
       summary: z.string().optional(),
+      /** Story-ribbon era when it differs from the book's storyPlace
+       * (Genesis moves from Creation to the Patriarchs). */
+      era: z.string().optional(),
     }),
   ),
   tags: Tags.default(Tags.parse({})),

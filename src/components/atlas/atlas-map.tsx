@@ -5,16 +5,20 @@
  * A pin's ring shows how sure the identification is (solid certain, dashed
  * likely, dotted uncertain). Choosing a place, on the map or in the list,
  * flies there and opens its panel (right on wide screens, a sheet below on
- * phones); `?focus=jerusalem` opens straight to it.
+ * phones); `?focus=jerusalem` opens straight to it. The timeline along the
+ * bottom (the top on phones) picks a part of the story: its places stay
+ * bright, the rest fade, and the map frames them; `?era=patriarchs`.
  */
 import "maplibre-gl/dist/maplibre-gl.css";
 import type { Map as MlMap, Marker, StyleSpecification } from "maplibre-gl";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { createPortal } from "react-dom";
 import { AtlasPanel } from "./atlas-panel";
+import { AtlasTimeline } from "./atlas-timeline";
 import type { AtlasPlace } from "./types";
 import { CONFIDENCE_LABEL } from "./types";
 import { cn } from "@/lib/cn";
+import { ERAS, type EraId } from "@/lib/story";
 
 type Pinned = AtlasPlace & { at: NonNullable<AtlasPlace["at"]> };
 
@@ -118,6 +122,25 @@ export function AtlasMap({ places }: { places: AtlasPlace[] }) {
   const [shown, setShown] = useState<Set<string>>(new Set());
   const [focus, setFocus] = useState<string | null>(null);
   const [failed, setFailed] = useState(false);
+  const [era, setEra] = useState<EraId | null>(null);
+
+  // The eras each place appears in, and how many mapped places each era has.
+  const erasOf = useMemo(
+    () =>
+      new Map(places.map((p) => [p.id, new Set(p.appears.map((a) => a.era))])),
+    [places],
+  );
+  const counts = useMemo(() => {
+    const c = new Map<EraId, number>();
+    for (const p of pinned)
+      for (const e of erasOf.get(p.id) ?? []) c.set(e, (c.get(e) ?? 0) + 1);
+    return c;
+  }, [pinned, erasOf]);
+  const inEra = useCallback(
+    (id: string, e: EraId | null = era) =>
+      !e || Boolean(erasOf.get(id)?.has(e)),
+    [era, erasOf],
+  );
 
   // Zoom for a place: close enough that its nearest neighbour sits apart.
   const zoomFor = useCallback(
@@ -138,9 +161,9 @@ export function AtlasMap({ places }: { places: AtlasPlace[] }) {
   const padding = useCallback(
     () =>
       wide()
-        ? { top: 48, bottom: 48, left: 48, right: 420 }
+        ? { top: 48, bottom: 120, left: 48, right: 420 }
         : {
-            top: 32,
+            top: 100,
             bottom: Math.round(innerHeight * 0.4),
             left: 24,
             right: 24,
@@ -169,15 +192,67 @@ export function AtlasMap({ places }: { places: AtlasPlace[] }) {
     [pinned, zoomFor, padding],
   );
 
+  /** Frames a set of places (all of them when empty). */
+  const frame = useCallback(
+    (set: Pinned[], jump = false) => {
+      const m = map.current;
+      const ps = set.length ? set : pinned;
+      if (!m || !ps.length) return;
+      if (ps.length === 1) {
+        const to = {
+          center: [ps[0].at.lon, ps[0].at.lat] as [number, number],
+          zoom: 7,
+          padding: padding(),
+        };
+        if (jump || reduceMotion()) m.jumpTo(to);
+        else m.flyTo({ ...to, speed: 1.4 });
+        return;
+      }
+      const lons = ps.map((p) => p.at.lon);
+      const lats = ps.map((p) => p.at.lat);
+      m.fitBounds(
+        [
+          [Math.min(...lons), Math.min(...lats)],
+          [Math.max(...lons), Math.max(...lats)],
+        ],
+        {
+          // a little more on the right: labels run that way
+          padding: { ...padding(), right: padding().right + 72 },
+          maxZoom: 10,
+          duration: jump || reduceMotion() ? 0 : 1200,
+        },
+      );
+    },
+    [pinned, padding],
+  );
+
+  const chooseEra = useCallback(
+    (e: EraId | null) => {
+      setEra(e);
+      const url = new URL(location.href);
+      if (e) url.searchParams.set("era", e);
+      else url.searchParams.delete("era");
+      if (focus && !inEra(focus, e)) {
+        setFocus(null);
+        url.searchParams.delete("focus");
+      }
+      history.replaceState(history.state, "", url);
+      frame(pinned.filter((p) => inEra(p.id, e)));
+    },
+    [focus, inEra, frame, pinned],
+  );
+
   // Labels: show as many as fit, busiest places first, the chosen one always.
   const placeLabels = useCallback(() => {
     const m = map.current;
     if (!m) return;
-    const order = [...pinned].sort(
-      (a, b) =>
-        Number(b.id === focus) - Number(a.id === focus) ||
-        b.appears.length - a.appears.length,
-    );
+    const order = pinned
+      .filter((p) => inEra(p.id) || p.id === focus)
+      .sort(
+        (a, b) =>
+          Number(b.id === focus) - Number(a.id === focus) ||
+          b.appears.length - a.appears.length,
+      );
     // every dot is taken first, so no label covers another place's pin
     const taken = pinned.map((p) => {
       const { x, y } = m.project([p.at.lon, p.at.lat]);
@@ -203,7 +278,7 @@ export function AtlasMap({ places }: { places: AtlasPlace[] }) {
       next.add(p.id);
     }
     setShown(next);
-  }, [pinned, focus]);
+  }, [pinned, focus, inEra]);
   const labelsRef = useRef(placeLabels);
   useEffect(() => {
     labelsRef.current = placeLabels;
@@ -281,6 +356,15 @@ export function AtlasMap({ places }: { places: AtlasPlace[] }) {
           ?.classList.remove("maplibregl-compact-show");
       });
 
+      const startEra = new URLSearchParams(location.search).get("era");
+      const known = ERAS.find((e) => e.id === startEra && counts.get(e.id));
+      if (known) {
+        setEra(known.id);
+        frame(
+          pinned.filter((p) => erasOf.get(p.id)?.has(known.id)),
+          true,
+        );
+      }
       const start = new URLSearchParams(location.search).get("focus");
       if (start && pinned.some((p) => p.id === start)) {
         setFocus(start);
@@ -336,13 +420,20 @@ export function AtlasMap({ places }: { places: AtlasPlace[] }) {
             place={place}
             label={shown.has(place.id)}
             chosen={place.id === focus}
+            faded={!inEra(place.id) && place.id !== focus}
             onChoose={() => choose(place.id)}
           />,
           el,
           place.id,
         ),
       )}
-      <AtlasPanel places={places} chosen={chosen} onChoose={choose} />
+      <AtlasTimeline
+        counts={counts}
+        era={era}
+        onEra={chooseEra}
+        className="absolute inset-x-2 top-2 z-20 md:inset-x-auto md:top-auto md:right-[calc(23rem+1.5rem)] md:bottom-3 md:left-3"
+      />
+      <AtlasPanel places={places} era={era} chosen={chosen} onChoose={choose} />
     </div>
   );
 }
@@ -351,11 +442,13 @@ function Pin({
   place,
   label,
   chosen,
+  faded,
   onChoose,
 }: {
   place: Pinned;
   label: boolean;
   chosen: boolean;
+  faded: boolean;
   onChoose: () => void;
 }) {
   return (
@@ -366,6 +459,7 @@ function Pin({
       className={cn(
         "atlas-pin group flex items-center gap-1.5 rounded-full focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus",
         chosen && "z-10",
+        faded && "opacity-30 hover:opacity-100 focus-visible:opacity-100",
       )}
       data-confidence={place.at.confidence}
     >
@@ -385,6 +479,7 @@ function Pin({
         {place.name}
         <span className="sr-only">
           , {CONFIDENCE_LABEL[place.at.confidence].toLowerCase()}
+          {faded && ", outside this part of the story"}
         </span>
       </span>
     </button>
