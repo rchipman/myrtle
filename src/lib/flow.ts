@@ -1,0 +1,77 @@
+/**
+ * A small protocol between a Path session's Back / Continue (session-steps)
+ * and a step that has its own sequence inside it (the idea cards, the Check
+ * questions). The inner part marks its root with `data-flow` and keeps its
+ * place in data attributes; the session reads them on "flow-change" and asks
+ * it to move with "flow-go" (detail +1 or -1). So one Continue button carries
+ * the reader through cards and questions, then on to the next step.
+ */
+import { useEffect, useRef, type RefObject } from "react";
+
+export type FlowState = {
+  /** There is more inside this step: Continue moves within it. */
+  more: boolean;
+  /** Back moves within it, not to the previous step. */
+  back: boolean;
+  /** Continue's label while there is more, e.g. "Next card". */
+  label: string;
+  /** A quieter second part, e.g. "3 of 6". */
+  sub?: string;
+  go: (dir: 1 | -1) => void;
+};
+
+export type FlowSnapshot = Omit<FlowState, "go">;
+
+export const FLOW_CHANGE = "flow-change";
+export const FLOW_GO = "flow-go";
+
+export function useFlowTarget(
+  root: RefObject<HTMLElement | null>,
+  state: FlowState,
+) {
+  const go = useRef(state.go);
+  useEffect(() => {
+    go.current = state.go;
+  });
+  const { more, back, label, sub } = state;
+  useEffect(() => {
+    const el = root.current;
+    if (!el) return;
+    const set = (name: string, value: string) =>
+      el.setAttribute(`data-flow${name}`, value);
+    set("", "");
+    set("-more", more ? "1" : "");
+    set("-back", back ? "1" : "");
+    set("-label", label);
+    set("-sub", sub ?? "");
+    el.dispatchEvent(new CustomEvent(FLOW_CHANGE, { bubbles: true }));
+  }, [root, more, back, label, sub]);
+  useEffect(() => {
+    const el = root.current;
+    if (!el) return;
+    const onGo = (e: Event) =>
+      go.current(Number((e as CustomEvent).detail) as 1 | -1);
+    el.addEventListener(FLOW_GO, onGo);
+    return () => el.removeEventListener(FLOW_GO, onGo);
+  }, [root]);
+}
+
+/** The flow inside an element (a session step), as last published. */
+export function readFlow(
+  scope: HTMLElement | null | undefined,
+): FlowSnapshot | null {
+  const el = scope?.querySelector<HTMLElement>("[data-flow]");
+  if (!el) return null;
+  return {
+    more: el.dataset.flowMore === "1",
+    back: el.dataset.flowBack === "1",
+    label: el.dataset.flowLabel ?? "",
+    sub: el.dataset.flowSub || undefined,
+  };
+}
+
+export function sendFlow(scope: HTMLElement | null | undefined, dir: 1 | -1) {
+  scope
+    ?.querySelector("[data-flow]")
+    ?.dispatchEvent(new CustomEvent(FLOW_GO, { detail: dir }));
+}

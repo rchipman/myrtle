@@ -4,6 +4,7 @@ import { ArrowLeft, ArrowRight, X } from "lucide-react";
 import Link from "next/link";
 import { useEffect, useRef, useState, type ReactNode } from "react";
 import { cn } from "@/lib/cn";
+import { FLOW_CHANGE, readFlow, sendFlow, type FlowSnapshot } from "@/lib/flow";
 
 export type SessionStep = {
   /** The step's anchor ("where", "read-1", "check"…), kept in the URL hash. */
@@ -44,10 +45,9 @@ export function SessionSteps({
   const headings = useRef<Array<HTMLHeadingElement | null>>([]);
   const moved = useRef(false);
   const total = steps.length;
-  // The idea cards in the step showing, if any: Continue turns them first.
-  const [deck, setDeck] = useState<{ index: number; total: number } | null>(
-    null,
-  );
+  // A sequence inside the step showing (cards, questions): Continue moves
+  // through it first (lib/flow.ts).
+  const [flow, setFlow] = useState<FlowSnapshot | null>(null);
   const sections = useRef<Array<HTMLElement | null>>([]);
 
   // Open on the step named in the hash, and follow later hash changes.
@@ -72,28 +72,15 @@ export function SessionSteps({
 
   useEffect(() => {
     const sec = sections.current[index];
-    const read = () => {
-      const d = sec?.querySelector<HTMLElement>("[data-deck-total]");
-      setDeck(
-        d
-          ? {
-              index: Number(d.dataset.deckIndex),
-              total: Number(d.dataset.deckTotal),
-            }
-          : null,
-      );
-    };
+    const read = () => setFlow(readFlow(sec));
     read();
-    sec?.addEventListener("deck-change", read);
-    return () => sec?.removeEventListener("deck-change", read);
+    sec?.addEventListener(FLOW_CHANGE, read);
+    return () => sec?.removeEventListener(FLOW_CHANGE, read);
   }, [index]);
 
-  const turn = (dir: 1 | -1) =>
-    sections.current[index]
-      ?.querySelector("[data-deck-total]")
-      ?.dispatchEvent(new CustomEvent("deck-go", { detail: dir }));
-  const moreCards = !!deck && deck.index < deck.total - 1;
-  const earlierCards = !!deck && deck.index > 0;
+  const turn = (dir: 1 | -1) => sendFlow(sections.current[index], dir);
+  const moreInside = !!flow?.more;
+  const backInside = !!flow?.back;
 
   function go(i: number) {
     const next = Math.max(0, Math.min(total - 1, i));
@@ -177,10 +164,10 @@ export function SessionSteps({
         ))}
 
         <div className="sticky bottom-0 z-20 -mx-6 mt-(--space-8) flex items-center justify-between gap-(--space-3) border-t border-rule bg-page/95 px-6 py-(--space-3) backdrop-blur-sm sm:mx-0 sm:px-0">
-          {index > 0 || earlierCards ? (
+          {index > 0 || backInside ? (
             <button
               type="button"
-              onClick={() => (earlierCards ? turn(-1) : go(index - 1))}
+              onClick={() => (backInside ? turn(-1) : go(index - 1))}
               className={QUIET}
             >
               <ArrowLeft aria-hidden className="size-4" />
@@ -189,14 +176,16 @@ export function SessionSteps({
           ) : (
             <span />
           )}
-          {moreCards ? (
+          {moreInside ? (
             <button type="button" onClick={() => turn(1)} className={PRIMARY}>
               <span>
-                Next card
-                <span className="text-on-ink/70 tabular-nums">
-                  {" "}
-                  · {deck.index + 2} of {deck.total}
-                </span>
+                {flow!.label}
+                {flow!.sub && (
+                  <span className="text-on-ink/70 tabular-nums">
+                    {" "}
+                    · {flow!.sub}
+                  </span>
+                )}
               </span>
               <ArrowRight aria-hidden className="size-4" />
             </button>

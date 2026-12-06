@@ -21,7 +21,8 @@ import {
   type SessionStep,
 } from "@/components/path/session-steps";
 import { SceneVignette } from "@/components/myrtle/scene";
-import { formatRef, isValidRef } from "@/lib/bible/reference";
+import { expandRef, formatRef, isValidRef } from "@/lib/bible/reference";
+import { passageText } from "@/lib/bible/text";
 import { ideaCardArt } from "@/lib/card-art";
 import { displayFace } from "@/lib/card-faces";
 import { isVisible } from "@/lib/content/load";
@@ -123,14 +124,40 @@ export default async function Page({ params }: PageProps<"/path/[session]">) {
       })[0]
     : undefined;
 
+  // After a miss, the verse to remember: the question's own passage when it
+  // is short (up to 3 verses), else the idea card's verse.
+  const allFaces = cardFaces();
+  const verseOf = (idea: string) =>
+    allFaces.find((f) => f.idea === idea)?.verse;
+  const versesFor = (q: NonNullable<ReturnType<typeof ideaQuiz>>) =>
+    Object.fromEntries(
+      q.questions.flatMap((x) =>
+        isValidRef(x.ref) && expandRef(x.ref).length <= 3
+          ? [
+              [
+                x.id,
+                { text: passageText("BSB", x.ref), refLabel: formatRef(x.ref) },
+              ],
+            ]
+          : [],
+      ),
+    );
+
   // The quizzes for the session's ideas (the cards), in reading order.
   const quizzes = ideas.flatMap((k) => {
     const q = ideaQuiz(k.book, k.id);
     return q && session.quizzes.includes(q.id)
-      ? [{ quiz: quizView(q), title: k.title }]
+      ? [
+          {
+            quiz: quizView(q),
+            title: k.title,
+            verse: verseOf(k.id),
+            verses: versesFor(q),
+          },
+        ]
       : [];
   });
-  const faces = cardFaces()
+  const faces = allFaces
     .filter((f) => session.ideas.includes(f.idea))
     .map(displayFace);
 
@@ -141,11 +168,13 @@ export default async function Page({ params }: PageProps<"/path/[session]">) {
       const q = ideaQuiz(k.book, k.id);
       if (!q) continue;
       const view = quizView(q);
+      const verses = versesFor(q);
       for (const question of view.questions)
         pool[questionKey(q.id, question.id)] = {
           quiz: { id: view.id, book: view.book, idea: view.idea },
           question,
           where: { title: k.title, href: `/read/${k.book}/${k.id}` },
+          verse: verses[question.id] ?? verseOf(k.id),
         };
     }
 

@@ -19,12 +19,8 @@ import { ArrowRight, Check } from "lucide-react";
 import { Button, ButtonLink } from "@/components/myrtle/button";
 import { CollectibleCard } from "@/components/progress/collectible-card";
 import { countWord } from "@/components/progress/moments";
-import {
-  Quiz,
-  QuestionCard,
-  type QuestionView,
-  type QuizView,
-} from "@/components/progress/quiz";
+import type { QuestionView, QuizView } from "@/components/progress/quiz";
+import { CheckRunner, type CheckItem } from "./check-runner";
 import type { CardFaceDisplay } from "@/lib/card-faces";
 import { clearReturn, getReturn, setReturn } from "@/lib/path-return";
 import {
@@ -128,12 +124,13 @@ export type ReviewPoolItem = {
   quiz: Pick<QuizView, "id" | "book" | "idea">;
   question: QuestionView;
   where: { title: string; href: string };
+  verse?: { text: string; refLabel: string };
 };
 
 /**
- * The session's quizzes (answer every question right to collect the idea's
- * card), then up to three questions from earlier sessions that are due for
- * review, then the session's cards: collected faces, or quiet backs.
+ * The session's questions one at a time (answer every question about an idea
+ * right to collect its card), then up to three questions from earlier
+ * sessions that are due for review, then the session's cards.
  */
 export function SessionCheck({
   session,
@@ -142,63 +139,74 @@ export function SessionCheck({
   faces,
 }: {
   session: string;
-  quizzes: Array<{ quiz: QuizView; title: string }>;
+  quizzes: Array<{
+    quiz: QuizView;
+    title: string;
+    /** The idea card's verse. */
+    verse?: { text: string; refLabel: string };
+    /** Each question's own short passage, by question id. */
+    verses?: Record<string, { text: string; refLabel: string }>;
+  }>;
   /** Questions from earlier sessions' quizzes, by questionKey. */
   pool: Record<string, ReviewPoolItem>;
   faces: CardFaceDisplay[];
 }) {
-  const p = usePathProgress();
-  const s = p?.sessions.find((x) => x.id === session);
-  const collected = new Set(s?.collected ?? []);
+  const progress = useProgress();
+  const today = useToday();
+  // Wait for the reader's records: which earlier questions are due.
+  if (!progress || !today)
+    return (
+      <p className="type-ui-caption text-ink-muted">
+        Getting the questions ready…
+      </p>
+    );
+  const own: CheckItem[] = quizzes.flatMap(({ quiz, title, verse, verses }) =>
+    quiz.questions.map((question) => ({
+      key: questionKey(quiz.id, question.id),
+      quiz: { id: quiz.id, book: quiz.book, idea: quiz.idea },
+      question,
+      from: title,
+      verse: verses?.[question.id] ?? verse,
+    })),
+  );
+  const due: CheckItem[] = pickDue(pool, progress, today).map((k) => ({
+    key: k,
+    quiz: pool[k].quiz,
+    question: pool[k].question,
+    from: pool[k].where.title,
+    where: pool[k].where,
+    verse: pool[k].verse,
+  }));
   return (
-    <div className="space-y-(--space-7)">
-      {quizzes.map(({ quiz, title }) => (
-        <Quiz
-          key={quiz.id}
-          quiz={quiz}
-          title={title}
-          headingId={`check-${quiz.id}`}
-          headingLevel="h3"
-        />
-      ))}
-      <DueReviews pool={pool} />
-      {faces.length > 0 && (
-        <section aria-labelledby="session-cards">
-          <h3 id="session-cards" className="type-headline-s">
-            Your cards from this session
-          </h3>
-          <p className="mt-1 type-ui-caption text-ink-muted" role="status">
-            {s
-              ? s.questionsLeft === 0
-                ? faces.length === 1
-                  ? "Collected. It's on your shelf in My Journey."
-                  : "All collected. They're on your shelf in My Journey."
-                : `${capital(count(s.questionsLeft, "question", "questions"))} left to collect ${faces.length === 1 ? "this session's card" : "this session's cards"}.`
-              : "Answer every question about an idea right to collect its card."}
-          </p>
-          <ul className="mt-(--space-4) grid gap-(--space-4) sm:grid-cols-2">
-            {faces.map((f) => (
-              <li key={f.idea}>
-                <CollectibleCard
-                  face={f}
-                  collected={collected.has(f.idea)}
-                  heading="h4"
-                />
-              </li>
-            ))}
-          </ul>
-        </section>
-      )}
-    </div>
+    <FixedCheck
+      session={session}
+      items={[...own, ...due]}
+      earlier={due.length}
+      faces={faces}
+    />
   );
 }
 
-/** Up to three due questions from earlier sessions, chosen once when the step opens. */
-function DueReviews({ pool }: { pool: Record<string, ReviewPoolItem> }) {
-  const progress = useProgress();
-  const today = useToday();
-  if (!progress || !today) return null;
-  return <DueReviewList pool={pool} keys={pickDue(pool, progress, today)} />;
+/** Fixed for this visit: answering doesn't swap the due questions under the reader. */
+function FixedCheck({
+  session,
+  items,
+  earlier,
+  faces,
+}: {
+  session: string;
+  items: CheckItem[];
+  earlier: number;
+  faces: CardFaceDisplay[];
+}) {
+  const [fixed] = useState({ items, earlier });
+  return (
+    <CheckRunner
+      items={fixed.items}
+      earlier={fixed.earlier}
+      done={() => <SessionCards session={session} faces={faces} />}
+    />
+  );
 }
 
 function pickDue(
@@ -212,47 +220,42 @@ function pickDue(
     .slice(0, 3);
 }
 
-function DueReviewList({
-  pool,
-  keys,
+function SessionCards({
+  session,
+  faces,
 }: {
-  pool: Record<string, ReviewPoolItem>;
-  keys: string[];
+  session: string;
+  faces: CardFaceDisplay[];
 }) {
-  // Fixed for this visit: answering a question doesn't swap the list under the reader.
-  const [fixed] = useState(keys);
-  if (fixed.length === 0) return null;
+  const p = usePathProgress();
+  const s = p?.sessions.find((x) => x.id === session);
+  const collected = new Set(s?.collected ?? []);
+  if (faces.length === 0) return null;
   return (
-    <section aria-labelledby="from-earlier">
-      <h3 id="from-earlier" className="type-headline-s">
-        From earlier sessions
+    <section aria-labelledby="session-cards">
+      <h3 id="session-cards" className="type-headline-s">
+        Your cards from this session
       </h3>
-      <p className="mt-1 type-ui-caption text-ink-muted">
-        A few questions coming round again, so they stick.
+      <p className="mt-1 type-ui-caption text-ink-muted" role="status">
+        {s
+          ? s.questionsLeft === 0
+            ? faces.length === 1
+              ? "Collected. It's on your shelf in My Journey."
+              : "All collected. They're on your shelf in My Journey."
+            : `${capital(count(s.questionsLeft, "question", "questions"))} left to collect ${faces.length === 1 ? "this session's card" : "this session's cards"}. Go through them again whenever you like.`
+          : "Answer every question about an idea right to collect its card."}
       </p>
-      <ol className="mt-(--space-4) space-y-4">
-        {fixed.map((k, i) => {
-          const item = pool[k];
-          return (
-            <li key={k}>
-              <QuestionCard
-                quiz={item.quiz}
-                question={item.question}
-                number={i + 1}
-              />
-              <p className="mt-2 type-ui-caption text-ink-muted">
-                From{" "}
-                <Link
-                  href={item.where.href}
-                  className="text-ink underline decoration-rule-strong underline-offset-4 hover:decoration-ink"
-                >
-                  {item.where.title}
-                </Link>
-              </p>
-            </li>
-          );
-        })}
-      </ol>
+      <ul className="mt-(--space-4) grid gap-(--space-4) sm:grid-cols-2">
+        {faces.map((f) => (
+          <li key={f.idea}>
+            <CollectibleCard
+              face={f}
+              collected={collected.has(f.idea)}
+              heading="h4"
+            />
+          </li>
+        ))}
+      </ul>
     </section>
   );
 }
