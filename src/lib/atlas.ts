@@ -13,7 +13,12 @@ import {
   visibleBooks,
   visibleIdeas,
 } from "@/lib/content/site-content";
-import type { AtlasJourney, AtlasPlace } from "@/components/atlas/types";
+import type {
+  AtlasJourney,
+  AtlasMoment,
+  AtlasPlace,
+} from "@/components/atlas/types";
+import { visiblePath } from "@/lib/content/paths";
 import { formatRef, isValidRef } from "@/lib/bible/reference";
 import type { EraId } from "@/lib/story";
 
@@ -88,4 +93,23 @@ export function atlasJourneys(): AtlasJourney[] {
       },
     ];
   });
+}
+
+/**
+ * The moments on each era's own timeline: The Whole Story's sessions in
+ * story order, each with the mapped places its ideas name. A session whose
+ * places no one can locate (Eden) stays on the line with none.
+ */
+export function atlasMoments(): AtlasMoment[] {
+  const mapped = new Set(atlasPlaces().flatMap((p) => (p.at ? [p.id] : [])));
+  return (visiblePath()?.sessions ?? []).map((s) => ({
+    id: s.id,
+    title: s.title,
+    era: s.era as EraId,
+    recap: s.recap,
+    href: `/path/${s.id}`,
+    places: [...new Set(s.ideaViews.flatMap((k) => k.tags.places))].filter(
+      (id) => mapped.has(id),
+    ),
+  }));
 }

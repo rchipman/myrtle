@@ -1,27 +1,48 @@
 "use client";
 /**
- * The Atlas map: free, keyless vector tiles (OpenFreeMap, from OpenStreetMap)
- * drawn in the page's own monochrome, with the places from the books as pins.
- * A pin's ring shows how sure the identification is (solid certain, dashed
- * likely, dotted uncertain). Choosing a place, on the map or in the list,
- * flies there and opens its panel (right on wide screens, a sheet below on
- * phones); `?focus=jerusalem` opens straight to it. The timeline along the
- * bottom (the top on phones) picks a part of the story: its places stay
- * bright, the rest fade, and the map frames them; `?era=patriarchs`. A
- * journey (from the panel, or `?journey=abrams-journey`) draws a dashed line
- * through its stops in order and numbers them. Stepping through it (Prev,
- * Next, the arrow keys, or Play; `&stop=3`) flies from stop to stop, the legs
- * ahead faint until they are walked.
+ * The Atlas: a map that fills the screen, with free, keyless vector tiles
+ * (OpenFreeMap, from OpenStreetMap) drawn in the page's own monochrome, and
+ * the places from the books as pins. A pin's ring shows how sure the
+ * identification is (solid certain, dashed likely, dotted uncertain).
+ * Pointing at a pin shows a card; choosing it, on the map or in the list,
+ * flies there and slides its details out on the right (a sheet on phones);
+ * `?focus=jerusalem` opens straight to it. The list of places and journeys
+ * slides out on the left.
+ *
+ * The timeline docked along the bottom picks a part of the story: its places
+ * stay bright, the rest fade, and the map frames them; `?era=patriarchs`.
+ * An era with a story of its own opens its own timeline above the eras: its
+ * moments (The Whole Story's sessions) and journeys. A moment lights and
+ * frames its places; `&moment=abrams-call`. A journey (`?journey=`) draws a
+ * dashed line through its stops in order and numbers them. Stepping through
+ * it (Prev, Next, the arrow keys, or Play; `&stop=3`) flies from stop to
+ * stop, the legs ahead faint until they are walked.
  */
 import "maplibre-gl/dist/maplibre-gl.css";
 import type { GeoJSONSource, Map as MlMap, Marker } from "maplibre-gl";
-import { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import { List, X } from "lucide-react";
+import Link from "next/link";
+import {
+  useCallback,
+  useEffect,
+  useMemo,
+  useRef,
+  useState,
+  type ReactNode,
+} from "react";
 import { createPortal } from "react-dom";
-import { AtlasPanel } from "./atlas-panel";
+import {
+  JourneyDetail,
+  MomentDetail,
+  PlaceDetail,
+  PlaceList,
+} from "./atlas-panel";
 import { CREDIT, NO_ROUTE, mapStyle, routeOf, watchTheme } from "./map-style";
 import { AtlasTimeline } from "./atlas-timeline";
-import type { AtlasJourney, AtlasPlace } from "./types";
+import type { AtlasJourney, AtlasMoment, AtlasPlace } from "./types";
 import { CONFIDENCE_LABEL } from "./types";
+import { Portrait } from "@/components/myrtle/portrait";
+import { ThemeToggle } from "@/components/myrtle/theme-toggle";
 import { cn } from "@/lib/cn";
 import { ERAS, type EraId } from "@/lib/story";
 
@@ -44,9 +65,11 @@ const reduceMotion = () =>
 export function AtlasMap({
   places,
   journeys,
+  moments,
 }: {
   places: AtlasPlace[];
   journeys: AtlasJourney[];
+  moments: AtlasMoment[];
 }) {
   const pinned = useMemo(
     () => places.filter((p): p is Pinned => Boolean(p.at)),
@@ -54,6 +77,8 @@ export function AtlasMap({
   );
   const box = useRef<HTMLDivElement>(null);
   const map = useRef<MlMap | null>(null);
+  /** Each marker's own element (MapLibre places it, not React), by place. */
+  const pinEls = useRef(new Map<string, HTMLElement>());
   const [hosts, setHosts] = useState<{ place: Pinned; el: HTMLElement }[]>([]);
   const [shown, setShown] = useState<Set<string>>(new Set());
   const [focus, setFocus] = useState<string | null>(null);
@@ -61,6 +86,14 @@ export function AtlasMap({
   const [era, setEra] = useState<EraId | null>(null);
   const [journey, setJourney] = useState<string | null>(null);
   const [ready, setReady] = useState(false);
+  const [listOpen, setListOpen] = useState(false);
+  /** The moment chosen on an era's timeline, and the one pointed at. */
+  const [moment, setMoment] = useState<string | null>(null);
+  const [preview, setPreview] = useState<string | null>(null);
+  const [hover, setHover] = useState<string | null>(null);
+  const beat = moments.find((m) => m.id === moment) ?? null;
+  const dock = useRef<HTMLDivElement>(null);
+  const [dockH, setDockH] = useState(96);
   const trip = journeys.find((j) => j.id === journey) ?? null;
   /** The stop being shown (an index), or null for the whole journey. */
   const [step, setStep] = useState<number | null>(null);
@@ -93,10 +126,17 @@ export function AtlasMap({
       !e || Boolean(erasOf.get(id)?.has(e)),
     [era, erasOf],
   );
-  /** Bright on the map: the journey's places, else the era's. */
+  /** Bright on the map: a moment pointed at, the journey's places, the
+   * moment's, else the era's. */
   const lit = useCallback(
-    (id: string) => (trip ? stepsOf.has(id) : inEra(id)),
-    [trip, stepsOf, inEra],
+    (id: string) => {
+      const peek = moments.find((m) => m.id === preview);
+      if (peek) return peek.places.includes(id);
+      if (trip) return stepsOf.has(id);
+      if (beat) return beat.places.includes(id);
+      return inEra(id);
+    },
+    [moments, preview, trip, stepsOf, beat, inEra],
   );
 
   // Zoom for a place: close enough that its nearest neighbour sits apart.
@@ -115,22 +155,33 @@ export function AtlasMap({
   );
 
   const wide = () => matchMedia("(min-width: 768px)").matches;
-  const padding = useCallback(
-    () =>
-      wide()
-        ? { top: 48, bottom: 120, left: 48, right: 420 }
-        : {
-            top: 100,
-            bottom: Math.round(innerHeight * 0.4),
-            left: 24,
-            right: 24,
-          },
-    [],
-  );
+  // What covers the map, for framing: read when the camera moves.
+  const cover = useRef({ list: false, detail: false, dock: 96 });
+  const padding = useCallback(() => {
+    const c = cover.current;
+    // the dock grows when an era opens its own timeline: measure it now
+    if (dock.current) c.dock = dock.current.offsetHeight;
+    return wide()
+      ? {
+          top: 80,
+          bottom: c.dock + 40,
+          left: c.list ? 400 : 48,
+          right: c.detail ? 440 : 64,
+        }
+      : {
+          top: 80,
+          bottom:
+            c.detail || c.list ? Math.round(innerHeight * 0.55) : c.dock + 24,
+          left: 24,
+          right: 24,
+        };
+  }, []);
 
   const choose = useCallback(
     (id: string | null) => {
       setFocus(id);
+      if (id && !wide()) setListOpen(false);
+      cover.current.detail = Boolean(id) || cover.current.detail;
       const url = new URL(location.href);
       if (id) url.searchParams.set("focus", id);
       else url.searchParams.delete("focus");
@@ -151,35 +202,40 @@ export function AtlasMap({
 
   /** Frames a set of places (all of them when empty). */
   const frame = useCallback(
-    (set: Pinned[], jump = false) => {
-      const m = map.current;
-      const ps = set.length ? set : pinned;
-      if (!m || !ps.length) return;
-      if (ps.length === 1) {
-        const to = {
-          center: [ps[0].at.lon, ps[0].at.lat] as [number, number],
-          zoom: 7,
-          padding: padding(),
-        };
-        if (jump || reduceMotion()) m.jumpTo(to);
-        else m.flyTo({ ...to, speed: 1.4 });
-        return;
-      }
-      const lons = ps.map((p) => p.at.lon);
-      const lats = ps.map((p) => p.at.lat);
-      m.fitBounds(
-        [
-          [Math.min(...lons), Math.min(...lats)],
-          [Math.max(...lons), Math.max(...lats)],
-        ],
-        {
-          // a little more on the right: labels run that way
-          padding: { ...padding(), right: padding().right + 72 },
-          maxZoom: 10,
-          duration: jump || reduceMotion() ? 0 : 1200,
-        },
-      );
-    },
+    (set: Pinned[], jump = false) =>
+      // after React has drawn what changed (an era's timeline in the dock,
+      // a slide-out), so the padding sees the map as it will be
+      requestAnimationFrame(() =>
+        requestAnimationFrame(() => {
+          const m = map.current;
+          const ps = set.length ? set : pinned;
+          if (!m || !ps.length) return;
+          if (ps.length === 1) {
+            const to = {
+              center: [ps[0].at.lon, ps[0].at.lat] as [number, number],
+              zoom: 7,
+              padding: padding(),
+            };
+            if (jump || reduceMotion()) m.jumpTo(to);
+            else m.flyTo({ ...to, speed: 1.4 });
+            return;
+          }
+          const lons = ps.map((p) => p.at.lon);
+          const lats = ps.map((p) => p.at.lat);
+          m.fitBounds(
+            [
+              [Math.min(...lons), Math.min(...lats)],
+              [Math.max(...lons), Math.max(...lats)],
+            ],
+            {
+              // a little more on the right: labels run that way
+              padding: { ...padding(), right: padding().right + 72 },
+              maxZoom: 10,
+              duration: jump || reduceMotion() ? 0 : 1200,
+            },
+          );
+        }),
+      ),
     [pinned, padding],
   );
 
@@ -187,12 +243,15 @@ export function AtlasMap({
     (e: EraId | null) => {
       setEra(e);
       setJourney(null);
+      setMoment(null);
+      setPreview(null);
       setStep(null);
       setPlaying(false);
       const url = new URL(location.href);
       if (e) url.searchParams.set("era", e);
       else url.searchParams.delete("era");
       url.searchParams.delete("journey");
+      url.searchParams.delete("moment");
       url.searchParams.delete("stop");
       if (focus && !inEra(focus, e)) {
         setFocus(null);
@@ -208,12 +267,16 @@ export function AtlasMap({
     (id: string | null) => {
       const j = journeys.find((q) => q.id === id);
       setJourney(j?.id ?? null);
+      setMoment(null);
       setFocus(null);
       setStep(null);
       setPlaying(false);
+      if (j && !wide()) setListOpen(false);
+      cover.current.detail = Boolean(j);
       const url = new URL(location.href);
       url.searchParams.delete("focus");
       url.searchParams.delete("stop");
+      url.searchParams.delete("moment");
       if (j) {
         setEra(j.era);
         url.searchParams.set("era", j.era);
@@ -225,6 +288,56 @@ export function AtlasMap({
     },
     [journeys, pinned, frame, inEra],
   );
+
+  /** Chooses a moment of the era's timeline: lights and frames its places. */
+  const chooseMoment = useCallback(
+    (id: string | null) => {
+      const b = moments.find((m) => m.id === id) ?? null;
+      setMoment(b?.id ?? null);
+      setPreview(null);
+      setJourney(null);
+      setFocus(null);
+      setStep(null);
+      setPlaying(false);
+      if (b && !wide()) setListOpen(false);
+      cover.current.detail = Boolean(b);
+      const url = new URL(location.href);
+      url.searchParams.delete("focus");
+      url.searchParams.delete("journey");
+      url.searchParams.delete("stop");
+      if (b) url.searchParams.set("moment", b.id);
+      else url.searchParams.delete("moment");
+      history.replaceState(history.state, "", url);
+      const set = b
+        ? pinned.filter((p) => b.places.includes(p.id))
+        : pinned.filter((p) => inEra(p.id));
+      // a moment no one can map leaves the map where it is
+      if (!b || set.length) frame(set);
+    },
+    [moments, pinned, inEra, frame],
+  );
+
+  /** Closes the detail: the place, journey or moment shown. */
+  const closeDetail = useCallback(() => {
+    cover.current.detail = false;
+    setFocus(null);
+    setJourney(null);
+    setMoment(null);
+    setStep(null);
+    setPlaying(false);
+    const url = new URL(location.href);
+    for (const k of ["focus", "journey", "moment", "stop"])
+      url.searchParams.delete(k);
+    history.replaceState(history.state, "", url);
+  }, []);
+
+  /** Back from a place to the journey or moment it was chosen from. */
+  const back = useCallback(() => {
+    setFocus(null);
+    const url = new URL(location.href);
+    url.searchParams.delete("focus");
+    history.replaceState(history.state, "", url);
+  }, []);
 
   /** Shows one stop of the journey (null: the whole of it). */
   const goStep = useCallback(
@@ -379,14 +492,14 @@ export function AtlasMap({
         renderWorldCopies: false,
       });
       m.touchZoomRotate.disableRotation();
-      // bottom left: the place panel covers the right
-      m.addControl(
-        new ml.AttributionControl({ compact: true, customAttribution: CREDIT }),
-        "bottom-left",
-      );
+      // top right, under the theme switch: the dock takes the bottom
       m.addControl(
         new ml.NavigationControl({ showCompass: false }),
-        "top-left",
+        "top-right",
+      );
+      m.addControl(
+        new ml.AttributionControl({ compact: true, customAttribution: CREDIT }),
+        "top-right",
       );
       m.on("error", (e) => {
         // tiles that fail to load leave the pins usable; only a dead style is fatal
@@ -414,6 +527,7 @@ export function AtlasMap({
         return { place, el };
       });
       setHosts(made);
+      for (const { place, el } of made) pinEls.current.set(place.id, el);
       m.on("move", () => labelsRef.current());
       m.on("load", () => {
         setReady(true);
@@ -452,7 +566,20 @@ export function AtlasMap({
           );
         }
       }
+      const startBeat = moments.find(
+        (b) => b.id === new URLSearchParams(location.search).get("moment"),
+      );
+      if (startBeat && !startTrip) {
+        setMoment(startBeat.id);
+        setEra(startBeat.era);
+        cover.current.detail = true;
+        const set = pinned.filter((p) => startBeat.places.includes(p.id));
+        if (set.length) frame(set, true);
+      }
+      if (startTrip) cover.current.detail = true;
       const start = new URLSearchParams(location.search).get("focus");
+      if (start && places.some((p) => p.id === start))
+        cover.current.detail = true;
       if (start && pinned.some((p) => p.id === start)) {
         setFocus(start);
         const p = pinned.find((q) => q.id === start)!;
@@ -480,9 +607,50 @@ export function AtlasMap({
   }, []);
 
   const chosen = places.find((p) => p.id === focus) ?? null;
+  const detail = Boolean(chosen || trip || beat);
+  const heading = useRef<HTMLHeadingElement>(null);
+
+  // Keep what covers the map in step, for framing.
+  useEffect(() => {
+    cover.current.list = listOpen;
+  }, [listOpen]);
+  useEffect(() => {
+    const d = dock.current;
+    if (!d) return;
+    const o = new ResizeObserver(() => {
+      cover.current.dock = d.offsetHeight;
+      setDockH(d.offsetHeight);
+    });
+    o.observe(d);
+    return () => o.disconnect();
+  }, []);
+  // A detail that opens takes the focus to its heading.
+  useEffect(() => {
+    if (chosen || trip || beat) heading.current?.focus({ preventScroll: true });
+  }, [chosen, trip, beat]);
+  // The hovered pin rides above its neighbours.
+  useEffect(() => {
+    stack(pinEls.current, hover, focus);
+  }, [hosts, hover, focus]);
+
+  const toggleList = () => {
+    // phones have room for one sheet: the list replaces the detail
+    if (!listOpen && !wide() && detail) closeDetail();
+    setListOpen(!listOpen);
+  };
 
   return (
-    <div className="atlas atlas-full relative h-[calc(100dvh-10rem)] min-h-[30rem] overflow-hidden border-y border-rule md:rounded-lg md:border">
+    <div
+      className="atlas atlas-full fixed inset-0 overflow-hidden bg-page"
+      data-detail={detail || undefined}
+      style={{ "--dock": `${dockH}px` } as React.CSSProperties}
+      onKeyDown={(e) => {
+        if (e.key !== "Escape") return;
+        if (focus && (trip || beat)) back();
+        else if (detail) closeDetail();
+        else if (listOpen) setListOpen(false);
+      }}
+    >
       {/* MapLibre makes its container position: relative, so it fills a box */}
       <div className="absolute inset-0">
         <div
@@ -493,7 +661,7 @@ export function AtlasMap({
         />
       </div>
       {failed && (
-        <p className="absolute inset-x-0 top-1/3 mx-auto max-w-sm rounded-md bg-surface-raised p-4 text-center type-ui-body text-ink-muted shadow-raised">
+        <p className="absolute inset-x-0 top-1/3 z-10 mx-auto max-w-sm rounded-md bg-surface-raised p-4 text-center type-ui-body text-ink-muted shadow-raised">
           The map could not load. The places are all in the list.
         </p>
       )}
@@ -506,32 +674,171 @@ export function AtlasMap({
             here={place.id === current}
             faded={!lit(place.id) && place.id !== focus}
             steps={stepsOf.get(place.id)}
-            onChoose={() => choose(place.id)}
+            stops={trip?.stops.filter((st) => st.place === place.id)}
+            hovered={place.id === hover}
+            onHover={(on) => setHover(on ? place.id : null)}
+            onChoose={() => {
+              setHover(null);
+              choose(place.id);
+            }}
           />,
           el,
           place.id,
         ),
       )}
-      <AtlasTimeline
-        counts={counts}
-        era={era}
-        onEra={chooseEra}
-        className="absolute inset-x-2 top-2 z-20 md:inset-x-auto md:top-auto md:right-[calc(23rem+1.5rem)] md:bottom-3 md:left-3"
-      />
-      <AtlasPanel
-        places={places}
-        journeys={journeys}
-        era={era}
-        journey={trip}
-        step={step}
-        playing={playing}
-        chosen={chosen}
-        onChoose={choose}
-        onJourney={chooseJourney}
-        onStep={userStep}
-        onPlay={togglePlay}
-      />
+
+      {/* top left: the way out, the title, and the list */}
+      <div className="absolute top-3 left-3 z-30 flex items-center gap-1.5 rounded-full border border-rule bg-surface-raised/95 p-1 shadow-raised backdrop-blur-sm">
+        <Link
+          href="/"
+          aria-label="Leave the Atlas: back to Myrtle"
+          className="grid size-9 place-items-center rounded-full text-ink-muted hover:bg-ink/5 hover:text-ink focus-visible:outline-2 focus-visible:outline-focus"
+        >
+          <X aria-hidden className="size-4.5" />
+        </Link>
+        <h1 className="pr-1 font-display text-xl leading-none text-ink">
+          Atlas
+        </h1>
+        <button
+          type="button"
+          onClick={toggleList}
+          aria-expanded={listOpen}
+          aria-controls="atlas-list"
+          className={cn(
+            "inline-flex h-9 items-center gap-1.5 rounded-full px-3 type-ui-caption focus-visible:outline-2 focus-visible:outline-focus",
+            listOpen
+              ? "bg-ink text-page"
+              : "border border-rule-strong text-ink hover:bg-surface-sunken",
+          )}
+        >
+          <List aria-hidden className="size-4" />
+          Places and journeys
+        </button>
+      </div>
+      <div className="absolute top-3 right-3 z-30">
+        <ThemeToggle />
+      </div>
+
+      <Slide
+        id="atlas-list"
+        side="left"
+        open={listOpen && (!detail || wideNow())}
+        label="Places and journeys"
+        onClose={() => setListOpen(false)}
+      >
+        <p className="mb-(--space-3) type-ui-body text-ink-muted">
+          Where the stories happened. Choose a place to see what happened there
+          and where to read about it, or follow a journey.
+        </p>
+        <PlaceList
+          places={places}
+          journeys={journeys}
+          era={era}
+          onChoose={choose}
+          onJourney={chooseJourney}
+        />
+      </Slide>
+
+      <Slide
+        side="right"
+        open={detail}
+        label={chosen?.name ?? trip?.title ?? beat?.title ?? "Details"}
+        onClose={closeDetail}
+      >
+        {chosen ? (
+          <PlaceDetail
+            place={chosen}
+            heading={heading}
+            back={trip?.title ?? beat?.title}
+            onBack={back}
+          />
+        ) : trip ? (
+          <JourneyDetail
+            journey={trip}
+            step={step}
+            playing={playing}
+            heading={heading}
+            onChoose={choose}
+            onStep={userStep}
+            onPlay={togglePlay}
+          />
+        ) : beat ? (
+          <MomentDetail
+            moment={beat}
+            places={places}
+            heading={heading}
+            onChoose={choose}
+          />
+        ) : null}
+      </Slide>
+
+      <div
+        ref={dock}
+        className="absolute inset-x-2 bottom-2 z-20 md:inset-x-3 md:bottom-3"
+      >
+        <AtlasTimeline
+          counts={counts}
+          era={era}
+          onEra={chooseEra}
+          moments={moments}
+          moment={moment}
+          onMoment={chooseMoment}
+          onPreview={setPreview}
+          journeys={journeys}
+          journey={journey}
+          onJourney={chooseJourney}
+          className="mx-auto max-w-6xl"
+        />
+      </div>
     </div>
+  );
+}
+
+const wideNow = () =>
+  typeof window !== "undefined" && matchMedia("(min-width: 768px)").matches;
+
+/**
+ * A panel that slides out over the map: from the left or right on wide
+ * screens, stopping above the timeline; a sheet over the lower map on
+ * phones (over the timeline too, until it is closed).
+ */
+function Slide({
+  id,
+  side,
+  open,
+  label,
+  onClose,
+  children,
+}: {
+  id?: string;
+  side: "left" | "right";
+  open: boolean;
+  label: string;
+  onClose: () => void;
+  children: ReactNode;
+}) {
+  return (
+    <aside
+      id={id}
+      aria-label={label}
+      hidden={!open}
+      className={cn(
+        "atlas-slide absolute inset-x-0 bottom-0 z-40 max-h-[55%] overflow-y-auto rounded-t-xl border-t border-rule bg-surface-raised/97 p-(--space-4) pt-(--space-3) shadow-raised backdrop-blur-sm",
+        "md:top-[4.25rem] md:bottom-[calc(var(--dock)+1.5rem)] md:z-30 md:max-h-none md:w-[23rem] md:rounded-xl md:border",
+        side === "left" ? "md:right-auto md:left-3" : "md:right-3 md:left-auto",
+        side === "left" ? "atlas-slide-left" : "atlas-slide-right",
+      )}
+    >
+      <button
+        type="button"
+        onClick={onClose}
+        aria-label={`Close ${label}`}
+        className="float-right -mt-1 -mr-2 ml-2 grid size-9 place-items-center rounded-full text-ink-muted hover:bg-ink/5 hover:text-ink focus-visible:outline-2 focus-visible:outline-focus"
+      >
+        <X aria-hidden className="size-4.5" />
+      </button>
+      {children}
+    </aside>
   );
 }
 
@@ -542,6 +849,9 @@ function Pin({
   here,
   faded,
   steps,
+  stops,
+  hovered,
+  onHover,
   onChoose,
 }: {
   place: Pinned;
@@ -552,48 +862,128 @@ function Pin({
   faded: boolean;
   /** Its stop numbers on the journey shown. */
   steps?: number[];
+  /** Its stops on the journey shown, for the card. */
+  stops?: AtlasJourney["stops"];
+  hovered: boolean;
+  onHover: (on: boolean) => void;
   onChoose: () => void;
 }) {
+  /** Where the card opens: below a pin near the top, leftward near the right. */
+  const [at, setAt] = useState({ below: false, left: false });
+  const show = (el: HTMLElement) => {
+    const r = el.getBoundingClientRect();
+    setAt({ below: r.top < 260, left: r.left > innerWidth - 320 });
+    onHover(true);
+  };
+  const eras = [
+    ...new Set(
+      place.appears.map((a) => ERAS.find((e) => e.id === a.era)?.label),
+    ),
+  ].filter(Boolean);
   return (
-    <button
-      type="button"
-      onClick={onChoose}
-      aria-pressed={chosen}
-      className={cn(
-        "atlas-pin group flex items-center gap-1.5 rounded-full focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus",
-        (chosen || here) && "z-10",
-        faded && "opacity-30 hover:opacity-100 focus-visible:opacity-100",
-      )}
-      data-confidence={place.at.confidence}
-    >
-      <span
-        aria-hidden
+    <div className="relative">
+      <button
+        type="button"
+        onClick={onChoose}
+        onPointerEnter={(e) =>
+          e.pointerType === "mouse" && show(e.currentTarget)
+        }
+        onPointerLeave={() => onHover(false)}
+        onFocus={(e) => show(e.currentTarget)}
+        onBlur={() => onHover(false)}
+        aria-pressed={chosen}
         className={cn(
-          "atlas-dot block size-4 shrink-0 rounded-full border-2 border-ink",
-          chosen || here ? "bg-ink" : "bg-page",
+          "atlas-pin group flex items-center gap-1.5 rounded-full focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus",
+          faded && !hovered && "opacity-30",
         )}
-      />
-      <span
-        className={cn(
-          "rounded-sm bg-page/85 px-1 font-ui text-xs leading-5 font-semibold whitespace-nowrap text-ink transition-opacity",
-          label || chosen || here ? "opacity-100" : "sr-only",
-        )}
+        data-confidence={place.at.confidence}
       >
-        {steps?.map((n) => (
-          <span
-            key={n}
-            className="mr-1 inline-block min-w-4 rounded-full bg-ink px-1 text-center text-[0.625rem] leading-4 text-page tabular-nums"
-          >
-            <span className="sr-only">stop </span>
-            {n}
+        <span
+          aria-hidden
+          className={cn(
+            "atlas-dot block size-4 shrink-0 rounded-full border-2 border-ink transition-transform",
+            chosen || here ? "bg-ink" : "bg-page",
+            hovered && "scale-125",
+          )}
+        />
+        <span
+          className={cn(
+            "rounded-sm bg-page/85 px-1 font-ui text-xs leading-5 font-semibold whitespace-nowrap text-ink transition-opacity",
+            label || chosen || here || hovered ? "opacity-100" : "sr-only",
+          )}
+        >
+          {steps?.map((n) => (
+            <span
+              key={n}
+              className="mr-1 inline-block min-w-4 rounded-full bg-ink px-1 text-center text-[0.625rem] leading-4 text-page tabular-nums"
+            >
+              <span className="sr-only">stop </span>
+              {n}
+            </span>
+          ))}
+          {place.name}
+          <span className="sr-only">
+            , {CONFIDENCE_LABEL[place.at.confidence].toLowerCase()}
+            {faded && ", outside this part of the story"}
           </span>
-        ))}
-        {place.name}
-        <span className="sr-only">
-          , {CONFIDENCE_LABEL[place.at.confidence].toLowerCase()}
-          {faded && ", outside this part of the story"}
         </span>
-      </span>
-    </button>
+      </button>
+      {hovered && !chosen && (
+        <div
+          aria-hidden
+          className={cn(
+            "pointer-events-none absolute z-10 w-72 rounded-lg border border-rule bg-surface-raised p-3 text-left shadow-raised",
+            at.below ? "top-full mt-3" : "bottom-full mb-3",
+            at.left ? "right-0" : "-left-2",
+          )}
+        >
+          <div className="flex items-center gap-2.5">
+            <Portrait
+              id={place.portrait ?? ""}
+              alt=""
+              size={44}
+              variant="bust"
+            />
+            <div className="min-w-0">
+              <p className="type-ui-overline text-ink-muted">
+                {CONFIDENCE_LABEL[place.at.confidence]}
+              </p>
+              <p className="font-reading text-lg leading-tight text-ink">
+                {place.name}
+              </p>
+            </div>
+          </div>
+          {stops?.length ? (
+            <ul className="mt-2 space-y-1">
+              {stops.map((st) => (
+                <li key={st.ref} className="type-ui-caption text-ink">
+                  <span className="text-ink-muted">{st.refLabel}: </span>
+                  {st.note}
+                </li>
+              ))}
+            </ul>
+          ) : (
+            <p className="mt-2 line-clamp-3 type-ui-caption text-ink">
+              {place.summary}
+            </p>
+          )}
+          <p className="mt-2 type-ui-caption text-ink-muted">
+            {place.appears.length > 0
+              ? `${place.appears.length} ${place.appears.length === 1 ? "idea" : "ideas"} · ${eras.join(", ")}`
+              : "Not in an idea yet"}
+          </p>
+        </div>
+      )}
+    </div>
   );
+}
+
+/** The pointed-at pin rides above its neighbours, then the chosen one. */
+function stack(
+  els: Map<string, HTMLElement>,
+  hover: string | null,
+  focus: string | null,
+) {
+  for (const [id, el] of els)
+    el.style.zIndex = id === hover ? "30" : id === focus ? "20" : "";
 }

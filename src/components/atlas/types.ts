@@ -35,3 +35,18 @@ export type AtlasJourney = {
     note: string;
   }[];
 };
+
+/**
+ * A moment on an era's own timeline: a session of The Whole Story, in story
+ * order, with the places its ideas name.
+ */
+export type AtlasMoment = {
+  id: string;
+  title: string;
+  era: EraId;
+  recap: string;
+  /** The session, to read it. */
+  href: string;
+  /** Its places on the map, in the order its ideas name them. */
+  places: string[];
+};

@@ -1,10 +1,10 @@
 "use client";
 /**
- * The Atlas side panel: right of the map on wide screens, a sheet over its
- * lower part on phones. With nothing chosen it lists the journeys and every
- * place (and the ones no one can locate), narrowed to the era; with a journey
- * chosen, its stops in order; with a place chosen, that place, where it is
- * read, and a way back.
+ * What the Atlas's slide-outs hold. The list (left on wide screens): the
+ * journeys and every place (and the ones no one can locate), narrowed to the
+ * era. The detail (right): a chosen place, where it is read; a journey, its
+ * stops in order to step through; or a moment of an era's own timeline, its
+ * recap and places. On phones either one is a sheet over the lower map.
  */
 import Link from "next/link";
 import {
@@ -17,6 +17,7 @@ import {
   Route,
 } from "lucide-react";
 import { useEffect, useRef } from "react";
+import type { AtlasMoment } from "./types";
 import { Portrait } from "@/components/myrtle/portrait";
 import { OriginalName, SayName } from "@/components/myrtle/say-name";
 import type { LocationConfidence } from "@/lib/content/schema";
@@ -31,7 +32,7 @@ const RING: Record<LocationConfidence, string> = {
   unknown: "border-dotted",
 };
 
-function Ring({ confidence }: { confidence: LocationConfidence }) {
+export function Ring({ confidence }: { confidence: LocationConfidence }) {
   return (
     <span
       aria-hidden
@@ -43,79 +44,7 @@ function Ring({ confidence }: { confidence: LocationConfidence }) {
   );
 }
 
-export function AtlasPanel({
-  places,
-  journeys,
-  era,
-  journey,
-  step,
-  playing,
-  chosen,
-  onChoose,
-  onJourney,
-  onStep,
-  onPlay,
-}: {
-  places: AtlasPlace[];
-  journeys: AtlasJourney[];
-  era: EraId | null;
-  journey: AtlasJourney | null;
-  /** The journey's stop being shown, or null for all of it. */
-  step: number | null;
-  playing: boolean;
-  chosen: AtlasPlace | null;
-  onChoose: (id: string | null) => void;
-  onJourney: (id: string | null) => void;
-  onStep: (i: number | null) => void;
-  onPlay: () => void;
-}) {
-  const heading = useRef<HTMLHeadingElement>(null);
-  useEffect(() => {
-    if (chosen || journey) heading.current?.focus({ preventScroll: true });
-  }, [chosen, journey]);
-
-  return (
-    <aside
-      aria-label={chosen?.name ?? journey?.title ?? "Places"}
-      onKeyDown={(e) => {
-        if (e.key !== "Escape") return;
-        if (chosen) onChoose(null);
-        else if (journey) onJourney(null);
-      }}
-      className="absolute inset-x-0 bottom-0 z-20 max-h-[40%] overflow-y-auto rounded-t-xl border-t border-rule bg-surface-raised/97 p-(--space-4) shadow-raised backdrop-blur-sm md:inset-x-auto md:top-3 md:right-3 md:bottom-3 md:max-h-none md:w-[23rem] md:rounded-lg md:border"
-    >
-      {chosen ? (
-        <Chosen
-          place={chosen}
-          heading={heading}
-          back={journey?.title ?? "All places"}
-          onBack={() => onChoose(null)}
-        />
-      ) : journey ? (
-        <Journey
-          journey={journey}
-          step={step}
-          playing={playing}
-          heading={heading}
-          onBack={() => onJourney(null)}
-          onChoose={onChoose}
-          onStep={onStep}
-          onPlay={onPlay}
-        />
-      ) : (
-        <List
-          places={places}
-          journeys={journeys}
-          era={era}
-          onChoose={onChoose}
-          onJourney={onJourney}
-        />
-      )}
-    </aside>
-  );
-}
-
-function List({
+export function PlaceList({
   places,
   journeys,
   era,
@@ -246,12 +175,11 @@ function List({
   );
 }
 
-function Journey({
+export function JourneyDetail({
   journey: j,
   step,
   playing,
   heading,
-  onBack,
   onChoose,
   onStep,
   onPlay,
@@ -260,7 +188,6 @@ function Journey({
   step: number | null;
   playing: boolean;
   heading: React.RefObject<HTMLHeadingElement | null>;
-  onBack: () => void;
   onChoose: (id: string) => void;
   onStep: (i: number | null) => void;
   onPlay: () => void;
@@ -292,15 +219,7 @@ function Journey({
         e.preventDefault();
       }}
     >
-      <button
-        type="button"
-        onClick={onBack}
-        className="-ml-1 inline-flex items-center gap-1 rounded-sm px-1 type-ui-caption text-ink-muted hover:text-ink"
-      >
-        <ArrowLeft aria-hidden className="size-3.5" />
-        All places
-      </button>
-      <p className="mt-(--space-2) flex items-center gap-1.5 type-ui-overline text-ink-muted">
+      <p className="flex items-center gap-1.5 type-ui-overline text-ink-muted">
         <Route aria-hidden className="size-3.5" />
         Journey · {j.people.join(" and ")}
       </p>
@@ -443,7 +362,7 @@ function Journey({
   );
 }
 
-function Chosen({
+export function PlaceDetail({
   place: p,
   heading,
   back,
@@ -451,21 +370,14 @@ function Chosen({
 }: {
   place: AtlasPlace;
   heading: React.RefObject<HTMLHeadingElement | null>;
-  /** Where the back button goes: the list, or the journey. */
-  back: string;
+  /** Where the back button goes (the journey or moment it was chosen from). */
+  back?: string;
   onBack: () => void;
 }) {
   return (
     <>
-      <button
-        type="button"
-        onClick={onBack}
-        className="-ml-1 inline-flex items-center gap-1 rounded-sm px-1 type-ui-caption text-ink-muted hover:text-ink"
-      >
-        <ArrowLeft aria-hidden className="size-3.5" />
-        {back}
-      </button>
-      <div className="mt-(--space-2) flex items-center gap-3">
+      {back && <Back label={back} onBack={onBack} />}
+      <div className={cn("flex items-center gap-3", back && "mt-(--space-2)")}>
         <Portrait
           id={p.portrait ?? ""}
           alt={p.portrait ? "" : p.name}
@@ -525,6 +437,88 @@ function Chosen({
         className="mt-(--space-4) inline-flex items-center gap-1 type-ui-caption text-ink underline decoration-rule-strong underline-offset-4 hover:decoration-ink"
       >
         In the glossary
+        <ArrowRight aria-hidden className="size-3.5" />
+      </Link>
+    </>
+  );
+}
+
+function Back({ label, onBack }: { label: string; onBack: () => void }) {
+  return (
+    <button
+      type="button"
+      onClick={onBack}
+      className="-ml-1 inline-flex items-center gap-1 rounded-sm px-1 type-ui-caption text-ink-muted hover:text-ink"
+    >
+      <ArrowLeft aria-hidden className="size-3.5" />
+      {label}
+    </button>
+  );
+}
+
+/** A moment of an era's timeline: its recap, its places, and where to read it. */
+export function MomentDetail({
+  moment: m,
+  places,
+  heading,
+  onChoose,
+}: {
+  moment: AtlasMoment;
+  places: AtlasPlace[];
+  heading: React.RefObject<HTMLHeadingElement | null>;
+  onChoose: (id: string) => void;
+}) {
+  const era = ERAS.find((e) => e.id === m.era)?.label;
+  const here = m.places.flatMap((id) => places.find((p) => p.id === id) ?? []);
+  return (
+    <>
+      <p className="type-ui-overline text-ink-muted">{era} · The Whole Story</p>
+      <h2
+        ref={heading}
+        tabIndex={-1}
+        className="font-reading text-2xl leading-tight text-ink focus:outline-none"
+      >
+        {m.title}
+      </h2>
+      <p className="mt-(--space-2) font-reading text-[1.0625rem] leading-relaxed text-ink">
+        {m.recap}
+      </p>
+      {here.length > 0 ? (
+        <>
+          <h3 className="mt-(--space-4) type-ui-overline text-ink-muted">
+            Where it happened
+          </h3>
+          <ul className="mt-1 divide-y divide-rule/60">
+            {here.map((p) => (
+              <li key={p.id}>
+                <button
+                  type="button"
+                  onClick={() => onChoose(p.id)}
+                  className="flex w-full items-center gap-(--space-2) py-1.5 text-left hover:bg-surface-sunken/60 focus-visible:outline-2 focus-visible:outline-focus"
+                >
+                  {p.at && <Ring confidence={p.at.confidence} />}
+                  <span className="font-reading text-[1.0625rem] text-ink">
+                    {p.name}
+                  </span>
+                  <ArrowRight
+                    aria-hidden
+                    className="ml-auto size-3.5 text-ink-muted"
+                  />
+                </button>
+              </li>
+            ))}
+          </ul>
+        </>
+      ) : (
+        <p className="mt-(--space-3) type-ui-caption text-ink-muted">
+          No one can put this one on a map.
+        </p>
+      )}
+      <Link
+        href={m.href}
+        className="mt-(--space-4) inline-flex items-center gap-1 type-ui-caption text-ink underline decoration-rule-strong underline-offset-4 hover:decoration-ink"
+      >
+        Read it in The Whole Story
         <ArrowRight aria-hidden className="size-3.5" />
       </Link>
     </>

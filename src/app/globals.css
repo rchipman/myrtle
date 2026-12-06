@@ -864,22 +864,56 @@
     transparent
   );
 }
-/* Wide screens: the timeline runs along the bottom, the credit sits above it. */
+/* The zoom and credit sit under the theme switch, top right. */
+.atlas-full .maplibregl-ctrl-top-right {
+  top: 3.5rem;
+  right: 0.25rem;
+}
+/* With the detail out, they step left of it. */
 @media (min-width: 768px) {
-  .atlas-full .maplibregl-ctrl-bottom-left {
-    bottom: 5.25rem;
+  .atlas-full[data-detail] .maplibregl-ctrl-top-right {
+    right: 24.25rem;
   }
 }
-/* Phones: the timeline takes the top (pinch to zoom), the sheet the bottom. */
+/* Phones pinch to zoom: no buttons for it. */
 @media (max-width: 767px) {
-  .atlas-full .maplibregl-ctrl-top-left {
+  .atlas-full .maplibregl-ctrl-top-right .maplibregl-ctrl-group {
     display: none;
   }
 }
-/* On phones the place sheet covers the lower map: keep the credit above it. */
-@media (max-width: 767px) {
-  .atlas-full .maplibregl-ctrl-bottom-left {
-    bottom: 40%;
+/* The slide-outs come in from their side (from below on phones). */
+@keyframes atlas-up {
+  from {
+    transform: translateY(1.5rem);
+    opacity: 0;
+  }
+}
+@keyframes atlas-from-left {
+  from {
+    transform: translateX(-1.5rem);
+    opacity: 0;
+  }
+}
+@keyframes atlas-from-right {
+  from {
+    transform: translateX(1.5rem);
+    opacity: 0;
+  }
+}
+.atlas-slide:not([hidden]) {
+  animation: atlas-up 220ms ease-out;
+}
+@media (min-width: 768px) {
+  .atlas-slide-left:not([hidden]) {
+    animation-name: atlas-from-left;
+  }
+  .atlas-slide-right:not([hidden]) {
+    animation-name: atlas-from-right;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .atlas-slide:not([hidden]) {
+    animation: none;
   }
 }
 
