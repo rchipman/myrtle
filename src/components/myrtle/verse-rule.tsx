@@ -1,22 +1,64 @@
 import Link from "next/link";
-import { ArrowRight, BookOpen } from "lucide-react";
+import {
+  ArrowRight,
+  BookOpen,
+  Feather,
+  Landmark,
+  Music,
+  ScrollText,
+  type LucideIcon,
+} from "lucide-react";
 import { verseHref } from "@/lib/bible/bible-href";
 import { cn } from "@/lib/cn";
 
 /**
- * The rule over a verse cut out of the Bible, broken in the middle by an open
- * book, so the Bible's own words read as such at a glance. The rule for every
- * quoted verse (not whole passages or chapters). Place it in a `relative`
- * box: it sits on that box's top edge.
+ * What a quote is, so each kind reads as such at a glance. Scripture always
+ * has the open book and nothing else does (Rob, 2026-12-06): a reader never
+ * mistakes another writer's words for the Bible's.
+ *  - bible: a verse cut out of the Bible
+ *  - writing: a letter, sermon, history or book by a named writer (Augustine, Eusebius, Tyndale)
+ *  - creed: a creed, council or church statement, said by many together
+ *  - hymn: a hymn, psalm setting or poem
+ *  - record: an inscription, chronicle or document of record (a scribe's note, a decree)
  */
-export function VerseRule({ small = false }: { small?: boolean }) {
+export const QUOTE_KINDS = [
+  "bible",
+  "writing",
+  "creed",
+  "hymn",
+  "record",
+] as const;
+export type QuoteKind = (typeof QUOTE_KINDS)[number];
+
+export const QUOTE_ICONS: Record<QuoteKind, LucideIcon> = {
+  bible: BookOpen,
+  writing: Feather,
+  creed: Landmark,
+  hymn: Music,
+  record: ScrollText,
+};
+
+/**
+ * The rule over a quote, broken in the middle by its kind's icon: an open
+ * book for Scripture, a quill for a writer, and so on (QUOTE_ICONS). The
+ * rule for every quoted verse (not whole passages or chapters). Place it in
+ * a `relative` box: it sits on that box's top edge.
+ */
+export function VerseRule({
+  small = false,
+  kind = "bible",
+}: {
+  small?: boolean;
+  kind?: QuoteKind;
+}) {
+  const Icon = QUOTE_ICONS[kind];
   return (
     <span
       aria-hidden
       className="absolute inset-x-0 top-0 flex -translate-y-1/2 items-center gap-3"
     >
       <span className="h-px flex-1 bg-rule" />
-      <BookOpen
+      <Icon
         className={cn("text-ink-muted", small ? "size-4" : "size-5")}
         strokeWidth={1.5}
       />
