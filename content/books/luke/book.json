@@ -1,0 +1,121 @@
+{
+  "id": "luke",
+  "osis": "Luke",
+  "title": "Luke",
+  "genre": "gospels-acts",
+  "bigIdea": "Luke writes an orderly account of Jesus for Theophilus: good news for the poor, the outsider and the lost, from a manger in Bethlehem to an empty tomb.",
+  "context": {
+    "author": {
+      "text": "The Gospel does not name its author. Tradition from the 2nd century names Luke, a physician and companion of Paul, who also wrote Acts.",
+      "certainty": "debated",
+      "sources": [
+        "wikipedia-gospel-of-luke",
+        "wikipedia-luke-the-evangelist"
+      ],
+      "positions": [
+        {
+          "label": "Traditional",
+          "text": "Luke, the doctor Paul calls a fellow worker, wrote both the Gospel and Acts; the “we” passages in Acts are his own travels.",
+          "sources": [
+            "wikipedia-luke-the-evangelist"
+          ]
+        },
+        {
+          "label": "Author unknown",
+          "text": "Many scholars accept that one person wrote Luke and Acts but doubt that he was Paul’s companion.",
+          "sources": [
+            "wikipedia-gospel-of-luke"
+          ]
+        }
+      ]
+    },
+    "audience": {
+      "text": "Luke addresses his account to “most excellent Theophilus,” so that he may know the certainty of what he was taught.",
+      "certainty": "scripture",
+      "refs": [
+        "Luke 1:1-4"
+      ]
+    },
+    "setting": {
+      "text": "The story is set in Galilee and Judea under Roman rule, from the reign of Herod the Great to the governorship of Pontius Pilate.",
+      "certainty": "consensus",
+      "sources": [
+        "wikipedia-gospel-of-luke"
+      ]
+    },
+    "date": {
+      "text": "When Luke was written is debated.",
+      "certainty": "debated",
+      "sources": [
+        "wikipedia-gospel-of-luke"
+      ],
+      "positions": [
+        {
+          "label": "About AD 80 to 90",
+          "text": "Most scholars date it after AD 70, because it seems to know of the fall of Jerusalem and to use Mark.",
+          "sources": [
+            "wikipedia-gospel-of-luke"
+          ]
+        },
+        {
+          "label": "Before AD 70",
+          "text": "Some date it to the early 60s, since Acts ends with Paul still alive in Rome.",
+          "sources": [
+            "wikipedia-gospel-of-luke"
+          ]
+        }
+      ]
+    }
+  },
+  "storyPlace": "jesus",
+  "readingMinutes": 130,
+  "arcs": [
+    {
+      "id": "birth-and-childhood",
+      "title": "Birth and childhood",
+      "range": "Luke 1-2",
+      "summary": "Two births foretold, songs of praise, shepherds and angels, and the child Jesus in the temple."
+    },
+    {
+      "id": "galilee",
+      "title": "Ministry in Galilee",
+      "range": "Luke 3:1-9:50",
+      "summary": "John’s preaching, Jesus’ baptism, and his teaching and healing in Galilee."
+    },
+    {
+      "id": "road-to-jerusalem",
+      "title": "The road to Jerusalem",
+      "range": "Luke 9:51-19:27",
+      "summary": "A long journey full of parables: the good Samaritan, the lost son, and more."
+    },
+    {
+      "id": "jerusalem",
+      "title": "Jerusalem",
+      "range": "Luke 19:28-24:53",
+      "summary": "The entry into the city, the cross, the empty tomb and the road to Emmaus."
+    }
+  ],
+  "tags": {
+    "passages": [
+      "Luke 1-24"
+    ],
+    "people": [
+      "jesus",
+      "mary-mother-of-jesus",
+      "john-the-baptist",
+      "peter"
+    ],
+    "places": [
+      "galilee",
+      "jerusalem",
+      "bethlehem",
+      "nazareth"
+    ],
+    "themes": [
+      "kingdom-of-god",
+      "grace",
+      "nations"
+    ]
+  },
+  "status": "draft"
+}

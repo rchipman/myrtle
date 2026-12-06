@@ -1,0 +1,109 @@
+{
+  "id": "matthew",
+  "osis": "Matt",
+  "title": "Matthew",
+  "genre": "gospels-acts",
+  "bigIdea": "Matthew shows Jesus as the promised king of David’s line, the fulfilment of Israel’s Scriptures, who teaches with authority and sends his followers to all nations.",
+  "context": {
+    "author": {
+      "text": "The Gospel does not name its author. From the 2nd century it was credited to Matthew, the tax collector who became one of the Twelve.",
+      "certainty": "debated",
+      "sources": [
+        "wikipedia-gospel-of-matthew"
+      ],
+      "positions": [
+        {
+          "label": "Traditional",
+          "text": "Matthew the apostle wrote it; Papias, quoted by Eusebius, says Matthew set down the sayings in the Hebrew language.",
+          "sources": [
+            "wikipedia-gospel-of-matthew",
+            "eusebius-church-history-3"
+          ]
+        },
+        {
+          "label": "Author unknown",
+          "text": "Most scholars think an unnamed Jewish Christian wrote it in Greek, drawing on Mark.",
+          "sources": [
+            "wikipedia-gospel-of-matthew"
+          ]
+        }
+      ]
+    },
+    "audience": {
+      "text": "Matthew seems to write for Jewish Christians, quoting Israel’s Scriptures often and explaining Jesus in their terms.",
+      "certainty": "consensus",
+      "sources": [
+        "wikipedia-gospel-of-matthew"
+      ]
+    },
+    "date": {
+      "text": "When Matthew was written is debated.",
+      "certainty": "debated",
+      "sources": [
+        "wikipedia-gospel-of-matthew"
+      ],
+      "positions": [
+        {
+          "label": "About AD 80 to 90",
+          "text": "Most scholars date it after AD 70 and after Mark.",
+          "sources": [
+            "wikipedia-gospel-of-matthew"
+          ]
+        },
+        {
+          "label": "Before AD 70",
+          "text": "Some date it earlier, before the fall of Jerusalem.",
+          "sources": [
+            "wikipedia-gospel-of-matthew"
+          ]
+        }
+      ]
+    }
+  },
+  "storyPlace": "jesus",
+  "readingMinutes": 120,
+  "arcs": [
+    {
+      "id": "birth-of-the-king",
+      "title": "The birth of the king",
+      "range": "Matt 1-2",
+      "summary": "The family line from Abraham through David, Joseph’s dreams, the Magi and the flight to Egypt."
+    },
+    {
+      "id": "teaching-and-mighty-works",
+      "title": "Teaching and mighty works",
+      "range": "Matt 3-25",
+      "summary": "The Sermon on the Mount, parables of the kingdom, and the road to Jerusalem."
+    },
+    {
+      "id": "death-and-resurrection",
+      "title": "Death and resurrection",
+      "range": "Matt 26-28",
+      "summary": "The last supper, the cross, the empty tomb, and the sending to all nations."
+    }
+  ],
+  "tags": {
+    "passages": [
+      "Matt 1-28"
+    ],
+    "people": [
+      "jesus",
+      "joseph-of-nazareth",
+      "mary-mother-of-jesus",
+      "herod-the-great"
+    ],
+    "places": [
+      "bethlehem",
+      "egypt",
+      "nazareth",
+      "jerusalem",
+      "galilee"
+    ],
+    "themes": [
+      "messiah",
+      "kingdom-of-god",
+      "promise"
+    ]
+  },
+  "status": "draft"
+}

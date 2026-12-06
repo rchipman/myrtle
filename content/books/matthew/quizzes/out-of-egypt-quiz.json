@@ -1,0 +1,56 @@
+{
+  "id": "out-of-egypt-quiz",
+  "idea": "out-of-egypt",
+  "book": "matthew",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Where did the angel tell Joseph to take the family?",
+      "choices": [
+        "Babylon",
+        "Egypt",
+        "Rome"
+      ],
+      "answer": 1,
+      "explanation": "“Take the Child and His mother and flee to Egypt.”",
+      "ref": "Matt 2:13"
+    },
+    {
+      "id": "q2",
+      "prompt": "How long did they stay there?",
+      "choices": [
+        "Until the death of Herod",
+        "Forty years",
+        "Seven days"
+      ],
+      "answer": 0,
+      "explanation": "He stayed there until the death of Herod.",
+      "ref": "Matt 2:15"
+    },
+    {
+      "id": "q3",
+      "prompt": "Which prophet's words about Rachel weeping does Matthew quote?",
+      "choices": [
+        "Isaiah",
+        "Jeremiah",
+        "Micah"
+      ],
+      "answer": 1,
+      "explanation": "Matthew says what was spoken through the prophet Jeremiah was fulfilled.",
+      "ref": "Matt 2:17-18"
+    },
+    {
+      "id": "q4",
+      "prompt": "Where did the family settle in the end?",
+      "choices": [
+        "Bethlehem",
+        "Jerusalem",
+        "Nazareth"
+      ],
+      "answer": 2,
+      "explanation": "Joseph withdrew to Galilee and lived in a town called Nazareth.",
+      "ref": "Matt 2:22-23"
+    }
+  ],
+  "status": "draft"
+}

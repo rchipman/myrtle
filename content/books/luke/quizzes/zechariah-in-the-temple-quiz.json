@@ -1,0 +1,56 @@
+{
+  "id": "zechariah-in-the-temple-quiz",
+  "idea": "zechariah-in-the-temple",
+  "book": "luke",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What was Zechariah doing when the angel appeared?",
+      "choices": [
+        "Burning incense in the temple",
+        "Teaching in a synagogue",
+        "Travelling to Bethlehem"
+      ],
+      "answer": 0,
+      "explanation": "He was chosen by lot to enter the temple and burn incense, and the angel stood by the altar of incense.",
+      "ref": "Luke 1:9-11"
+    },
+    {
+      "id": "q2",
+      "prompt": "What name did the angel say to give the son?",
+      "choices": [
+        "Zechariah",
+        "Elijah",
+        "John"
+      ],
+      "answer": 2,
+      "explanation": "“You are to give him the name John.”",
+      "ref": "Luke 1:13"
+    },
+    {
+      "id": "q3",
+      "prompt": "In whose spirit and power would the child go before the Lord?",
+      "choices": [
+        "Moses'",
+        "Elijah's",
+        "David's"
+      ],
+      "answer": 1,
+      "explanation": "He will go on before the Lord “in the spirit and power of Elijah.”",
+      "ref": "Luke 1:17"
+    },
+    {
+      "id": "q4",
+      "prompt": "What happened to Zechariah because he did not believe?",
+      "choices": [
+        "He was struck blind",
+        "He could not speak",
+        "He was sent from the temple"
+      ],
+      "answer": 1,
+      "explanation": "Gabriel said he would be silent and unable to speak until it came to pass.",
+      "ref": "Luke 1:20"
+    }
+  ],
+  "status": "draft"
+}

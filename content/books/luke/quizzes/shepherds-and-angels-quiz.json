@@ -1,0 +1,56 @@
+{
+  "id": "shepherds-and-angels-quiz",
+  "idea": "shepherds-and-angels",
+  "book": "luke",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What were the shepherds doing when the angel came?",
+      "choices": [
+        "Sleeping in the town",
+        "Keeping watch over their flocks by night",
+        "Travelling to Jerusalem"
+      ],
+      "answer": 1,
+      "explanation": "They were in the fields, keeping watch over their flocks by night.",
+      "ref": "Luke 2:8"
+    },
+    {
+      "id": "q2",
+      "prompt": "What sign did the angel give the shepherds?",
+      "choices": [
+        "A star over the house",
+        "A baby wrapped in swaddling cloths and lying in a manger",
+        "A voice from heaven"
+      ],
+      "answer": 1,
+      "explanation": "“You will find a baby wrapped in swaddling cloths and lying in a manger.”",
+      "ref": "Luke 2:12"
+    },
+    {
+      "id": "q3",
+      "prompt": "How does the angels' song begin?",
+      "choices": [
+        "“Glory to God in the highest”",
+        "“Holy, holy, holy”",
+        "“My soul magnifies the Lord”"
+      ],
+      "answer": 0,
+      "explanation": "The heavenly host praised God: “Glory to God in the highest.”",
+      "ref": "Luke 2:14"
+    },
+    {
+      "id": "q4",
+      "prompt": "What did Mary do with all these things?",
+      "choices": [
+        "She told the whole town",
+        "She treasured them up and pondered them in her heart",
+        "She wrote them in a book"
+      ],
+      "answer": 1,
+      "explanation": "Mary treasured up all these things and pondered them in her heart.",
+      "ref": "Luke 2:19"
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,70 @@
+{
+  "kind": "person",
+  "id": "herod-the-great",
+  "name": "Herod the Great",
+  "say": {
+    "respell": "HAIR-ud"
+  },
+  "original": {
+    "lang": "greek",
+    "text": "Ἡρῴδης",
+    "translit": "Hērōdēs"
+  },
+  "aliases": [
+    "King Herod",
+    "Herod"
+  ],
+  "summary": "King of Judea under Rome, a great builder who rebuilt the temple, and ruthless with any rival. He died about 4 BC.",
+  "claims": [
+    {
+      "text": "Matthew says Herod was troubled by the Magi’s question and later ordered the killing of the boys of Bethlehem.",
+      "certainty": "scripture",
+      "refs": [
+        "Matt 2:3",
+        "Matt 2:16"
+      ]
+    },
+    {
+      "text": "Herod ruled Judea as a client king of Rome from about 37 BC, rebuilt the Jerusalem temple on a grand scale, and had members of his own family executed.",
+      "certainty": "consensus",
+      "sources": [
+        "wikipedia-herod-the-great"
+      ]
+    },
+    {
+      "text": "Herod’s death is usually dated to 4 BC.",
+      "certainty": "debated",
+      "sources": [
+        "wikipedia-herod-the-great"
+      ],
+      "positions": [
+        {
+          "label": "4 BC",
+          "text": "Most historians, following Josephus’ account of a lunar eclipse and the reigns of Herod’s sons, date his death to 4 BC.",
+          "sources": [
+            "wikipedia-herod-the-great"
+          ]
+        },
+        {
+          "label": "1 BC",
+          "text": "A minority argue for 1 BC, reading the eclipse and the chronology differently.",
+          "sources": [
+            "wikipedia-herod-the-great"
+          ]
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "passages": [
+      "Matt 2:1-22",
+      "Luke 1:5"
+    ],
+    "places": [
+      "jerusalem",
+      "bethlehem",
+      "jerusalem-temple"
+    ]
+  },
+  "status": "draft"
+}

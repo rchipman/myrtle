@@ -1,0 +1,100 @@
+{
+  "id": "john",
+  "osis": "John",
+  "title": "John",
+  "genre": "gospels-acts",
+  "bigIdea": "John tells of Jesus as the Word made flesh, through signs and long conversations, written so that readers may believe and have life in his name.",
+  "context": {
+    "author": {
+      "text": "The Gospel names its source as “the disciple whom Jesus loved” but not by name. Tradition identifies him as John, son of Zebedee.",
+      "certainty": "debated",
+      "sources": [
+        "wikipedia-gospel-of-john",
+        "wikipedia-johannine-authorship"
+      ],
+      "positions": [
+        {
+          "label": "Traditional",
+          "text": "John the apostle, the beloved disciple, wrote it in old age at Ephesus, as Irenaeus reports.",
+          "sources": [
+            "wikipedia-johannine-authorship"
+          ]
+        },
+        {
+          "label": "Author uncertain",
+          "text": "Many scholars think it took shape in a community that looked to the beloved disciple, written down by others.",
+          "sources": [
+            "wikipedia-johannine-authorship",
+            "wikipedia-gospel-of-john"
+          ]
+        }
+      ]
+    },
+    "date": {
+      "text": "Most date John last of the four Gospels.",
+      "certainty": "debated",
+      "sources": [
+        "wikipedia-gospel-of-john"
+      ],
+      "positions": [
+        {
+          "label": "About AD 90 to 110",
+          "text": "Most scholars place it near the end of the 1st century.",
+          "sources": [
+            "wikipedia-gospel-of-john"
+          ]
+        },
+        {
+          "label": "Earlier",
+          "text": "A minority argue it could be as early as the 60s.",
+          "sources": [
+            "wikipedia-gospel-of-john"
+          ]
+        }
+      ]
+    }
+  },
+  "storyPlace": "jesus",
+  "readingMinutes": 100,
+  "arcs": [
+    {
+      "id": "the-word",
+      "title": "The Word",
+      "range": "John 1:1-18",
+      "summary": "A hymn-like opening: the Word who was with God from the beginning became flesh."
+    },
+    {
+      "id": "signs",
+      "title": "The book of signs",
+      "range": "John 1:19-12:50",
+      "summary": "Seven signs, from water turned to wine to Lazarus raised, and the talks that explain them."
+    },
+    {
+      "id": "glory",
+      "title": "The book of glory",
+      "range": "John 13-21",
+      "summary": "The last evening with the disciples, the cross, and the risen Jesus."
+    }
+  ],
+  "tags": {
+    "passages": [
+      "John 1-21"
+    ],
+    "people": [
+      "jesus",
+      "john-son-of-zebedee",
+      "peter",
+      "john-the-baptist"
+    ],
+    "places": [
+      "galilee",
+      "jerusalem"
+    ],
+    "themes": [
+      "love",
+      "faith",
+      "resurrection"
+    ]
+  },
+  "status": "draft"
+}

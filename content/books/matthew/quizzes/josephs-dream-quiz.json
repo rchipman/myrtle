@@ -1,0 +1,56 @@
+{
+  "id": "josephs-dream-quiz",
+  "idea": "josephs-dream",
+  "book": "matthew",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What did Joseph first plan to do?",
+      "choices": [
+        "Marry Mary at once",
+        "Divorce her quietly",
+        "Take her to Egypt"
+      ],
+      "answer": 1,
+      "explanation": "Unwilling to disgrace her publicly, he resolved to divorce her quietly.",
+      "ref": "Matt 1:19"
+    },
+    {
+      "id": "q2",
+      "prompt": "How did the angel speak to Joseph?",
+      "choices": [
+        "In the temple",
+        "In a dream",
+        "Through a prophet"
+      ],
+      "answer": 1,
+      "explanation": "An angel of the Lord appeared to him in a dream.",
+      "ref": "Matt 1:20"
+    },
+    {
+      "id": "q3",
+      "prompt": "Why was the child to be named Jesus?",
+      "choices": [
+        "Because he would save his people from their sins",
+        "Because he was born in Bethlehem",
+        "Because it was Joseph's father's name"
+      ],
+      "answer": 0,
+      "explanation": "“You are to give Him the name Jesus, because He will save His people from their sins.”",
+      "ref": "Matt 1:21"
+    },
+    {
+      "id": "q4",
+      "prompt": "How many sets of fourteen generations does Matthew count?",
+      "choices": [
+        "Two",
+        "Three",
+        "Seven"
+      ],
+      "answer": 1,
+      "explanation": "From Abraham to David, David to the exile, and the exile to the Christ.",
+      "ref": "Matt 1:17"
+    }
+  ],
+  "status": "draft"
+}

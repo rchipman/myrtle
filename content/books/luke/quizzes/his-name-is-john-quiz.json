@@ -1,0 +1,56 @@
+{
+  "id": "his-name-is-john-quiz",
+  "idea": "his-name-is-john",
+  "book": "luke",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What name did the relatives expect the baby to have?",
+      "choices": [
+        "Zechariah",
+        "Abraham",
+        "Elijah"
+      ],
+      "answer": 0,
+      "explanation": "They were going to name him after his father Zechariah.",
+      "ref": "Luke 1:59"
+    },
+    {
+      "id": "q2",
+      "prompt": "How did Zechariah tell them the name?",
+      "choices": [
+        "He whispered it",
+        "He wrote it on a tablet",
+        "He sent a letter to the temple"
+      ],
+      "answer": 1,
+      "explanation": "He asked for a tablet and wrote, “His name is John.”",
+      "ref": "Luke 1:63"
+    },
+    {
+      "id": "q3",
+      "prompt": "What did Zechariah do as soon as he could speak?",
+      "choices": [
+        "He praised God",
+        "He left for Jerusalem",
+        "He named the child Zechariah"
+      ],
+      "answer": 0,
+      "explanation": "His tongue was released and he began to speak, praising God.",
+      "ref": "Luke 1:64"
+    },
+    {
+      "id": "q4",
+      "prompt": "Where did John live as he grew up?",
+      "choices": [
+        "In the temple",
+        "In Nazareth",
+        "In the wilderness"
+      ],
+      "answer": 2,
+      "explanation": "He lived in the wilderness until his public appearance to Israel.",
+      "ref": "Luke 1:80"
+    }
+  ],
+  "status": "draft"
+}

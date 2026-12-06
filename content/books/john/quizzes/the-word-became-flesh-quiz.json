@@ -1,0 +1,56 @@
+{
+  "id": "the-word-became-flesh-quiz",
+  "idea": "the-word-became-flesh",
+  "book": "john",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "How does John's Gospel begin?",
+      "choices": [
+        "“In the beginning was the Word”",
+        "“This is the record of the genealogy of Jesus”",
+        "“In those days a decree went out”"
+      ],
+      "answer": 0,
+      "explanation": "John 1:1: “In the beginning was the Word.”",
+      "ref": "John 1:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "What does John say the darkness has not done to the light?",
+      "choices": [
+        "Seen it",
+        "Overcome it",
+        "Named it"
+      ],
+      "answer": 1,
+      "explanation": "“The Light shines in the darkness, and the darkness has not overcome it.”",
+      "ref": "John 1:5"
+    },
+    {
+      "id": "q3",
+      "prompt": "What did the Word become?",
+      "choices": [
+        "A prophet",
+        "Flesh",
+        "A king in Jerusalem"
+      ],
+      "answer": 1,
+      "explanation": "“The Word became flesh and made His dwelling among us.”",
+      "ref": "John 1:14"
+    },
+    {
+      "id": "q4",
+      "prompt": "Which details of the birth does John tell?",
+      "choices": [
+        "The shepherds",
+        "The Magi",
+        "None of them: he begins before creation"
+      ],
+      "answer": 2,
+      "explanation": "John's opening goes back to the beginning and tells no birth scenes.",
+      "ref": "John 1:1-14"
+    }
+  ],
+  "status": "draft"
+}

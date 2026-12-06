@@ -1,0 +1,56 @@
+{
+  "id": "unto-us-a-child-quiz",
+  "idea": "unto-us-a-child",
+  "book": "isaiah",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What does Isaiah say the people walking in darkness have seen?",
+      "choices": [
+        "A great light",
+        "A pillar of cloud",
+        "A new temple"
+      ],
+      "answer": 0,
+      "explanation": "Isaiah 9:2 says they “have seen a great light.”",
+      "ref": "Isa 9:2"
+    },
+    {
+      "id": "q2",
+      "prompt": "Which is one of the names Isaiah gives the child?",
+      "choices": [
+        "Prince of Peace",
+        "Son of Thunder",
+        "Lion of Judah"
+      ],
+      "answer": 0,
+      "explanation": "Isaiah 9:6 calls him Wonderful Counselor, Mighty God, Everlasting Father, Prince of Peace.",
+      "ref": "Isa 9:6"
+    },
+    {
+      "id": "q3",
+      "prompt": "On whose throne will the child reign?",
+      "choices": [
+        "Saul's",
+        "David's",
+        "Pharaoh's"
+      ],
+      "answer": 1,
+      "explanation": "Isaiah 9:7 says he will reign on the throne of David and over his kingdom.",
+      "ref": "Isa 9:7"
+    },
+    {
+      "id": "q4",
+      "prompt": "What did God promise David through Nathan?",
+      "choices": [
+        "His throne would be established forever",
+        "He would build the temple himself",
+        "He would never face war"
+      ],
+      "answer": 0,
+      "explanation": "God said David's house, kingdom and throne would be established forever.",
+      "ref": "2 Sam 7:12-16"
+    }
+  ],
+  "status": "draft"
+}

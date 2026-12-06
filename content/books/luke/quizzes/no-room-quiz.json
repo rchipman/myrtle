@@ -1,0 +1,56 @@
+{
+  "id": "no-room-quiz",
+  "idea": "no-room",
+  "book": "luke",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Who ordered the census?",
+      "choices": [
+        "Herod",
+        "Caesar Augustus",
+        "Quirinius"
+      ],
+      "answer": 1,
+      "explanation": "A decree went out from Caesar Augustus that a census should be taken.",
+      "ref": "Luke 2:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "Why did Joseph go to Bethlehem?",
+      "choices": [
+        "He was of the house and line of David",
+        "He had work there",
+        "Mary's family lived there"
+      ],
+      "answer": 0,
+      "explanation": "He went to Bethlehem since he was from the house and line of David.",
+      "ref": "Luke 2:4"
+    },
+    {
+      "id": "q3",
+      "prompt": "Where did Mary lay the baby?",
+      "choices": [
+        "In a cradle",
+        "In a manger",
+        "In the temple"
+      ],
+      "answer": 1,
+      "explanation": "She laid him in a manger, because there was no room for them in the inn.",
+      "ref": "Luke 2:7"
+    },
+    {
+      "id": "q4",
+      "prompt": "Where do the Gospels give the date 25 December?",
+      "choices": [
+        "In Luke 2",
+        "In Matthew 2",
+        "Nowhere: it comes from later tradition"
+      ],
+      "answer": 2,
+      "explanation": "Luke's account gives no date. Keeping the birth on 25 December is first recorded in the 4th century.",
+      "ref": "Luke 2:1-7"
+    }
+  ],
+  "status": "draft"
+}

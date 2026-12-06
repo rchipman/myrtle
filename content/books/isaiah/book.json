@@ -1,0 +1,112 @@
+{
+  "id": "isaiah",
+  "osis": "Isa",
+  "title": "Isaiah",
+  "genre": "prophets",
+  "bigIdea": "Isaiah warns Jerusalem of judgement and holds out hope beyond it: a king from David’s line, a servant who suffers, and a new creation.",
+  "context": {
+    "author": {
+      "text": "The book is named for Isaiah of Jerusalem, an 8th-century prophet. How much of it he wrote is debated.",
+      "certainty": "debated",
+      "sources": [
+        "wikipedia-book-of-isaiah"
+      ],
+      "positions": [
+        {
+          "label": "One prophet",
+          "text": "Isaiah himself is the source of the whole book, foreseeing later events such as the return from exile; this was the general view until modern times and is still held by many.",
+          "sources": [
+            "wikipedia-book-of-isaiah"
+          ]
+        },
+        {
+          "label": "Several hands",
+          "text": "Most modern scholars see chapters 1 to 39 as rooted in Isaiah’s own time, with chapters 40 to 55 and 56 to 66 from writers during and after the exile in Babylon.",
+          "sources": [
+            "wikipedia-book-of-isaiah"
+          ]
+        }
+      ]
+    },
+    "setting": {
+      "text": "Isaiah’s own ministry was in Jerusalem in the late 8th century BC, as Assyria swallowed the northern kingdom of Israel and threatened Judah.",
+      "certainty": "consensus",
+      "sources": [
+        "wikipedia-isaiah"
+      ]
+    },
+    "date": {
+      "text": "When the book reached its final form is debated.",
+      "certainty": "debated",
+      "sources": [
+        "wikipedia-book-of-isaiah"
+      ],
+      "positions": [
+        {
+          "label": "8th century BC",
+          "text": "Those who hold to one author date the book to Isaiah’s lifetime.",
+          "sources": [
+            "wikipedia-book-of-isaiah"
+          ]
+        },
+        {
+          "label": "Exile and after",
+          "text": "Most scholars think the book grew over two centuries or more, reaching its present shape after the exile.",
+          "sources": [
+            "wikipedia-book-of-isaiah"
+          ]
+        }
+      ]
+    },
+    "manuscripts": {
+      "text": "The Great Isaiah Scroll, found among the Dead Sea Scrolls at Qumran, contains the whole book and dates to about the 2nd century BC.",
+      "certainty": "consensus",
+      "sources": [
+        "wikipedia-great-isaiah-scroll",
+        "wikipedia-dead-sea-scrolls"
+      ]
+    }
+  },
+  "storyPlace": "divided-kingdom",
+  "readingMinutes": 200,
+  "arcs": [
+    {
+      "id": "judgement-and-hope",
+      "title": "Judgement and hope",
+      "range": "Isa 1-39",
+      "summary": "Warnings to Jerusalem and the nations, threaded with promises of a coming king of David’s line."
+    },
+    {
+      "id": "comfort",
+      "title": "Comfort for the exiles",
+      "range": "Isa 40-55",
+      "era": "exile",
+      "summary": "God will bring the exiles home; the servant of the LORD suffers for many."
+    },
+    {
+      "id": "new-creation",
+      "title": "New heavens and a new earth",
+      "range": "Isa 56-66",
+      "era": "return",
+      "summary": "Life after the return, and the hope of a renewed creation."
+    }
+  ],
+  "tags": {
+    "passages": [
+      "Isa 1-66"
+    ],
+    "people": [
+      "isaiah",
+      "david"
+    ],
+    "places": [
+      "jerusalem"
+    ],
+    "themes": [
+      "messiah",
+      "hope",
+      "promise"
+    ]
+  },
+  "status": "draft"
+}

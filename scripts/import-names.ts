@@ -684,6 +684,7 @@ const OVERRIDES: Record<string, string | null> = {
   "jordan-river": "jordan",
   moriah: "mount-moriah",
   "sea-of-galilee": "chinnereth",
+  "joseph-of-nazareth": "joseph-matt-1-16",
   // Not a name in TIPNR: the temple is a building, not a place name.
   "jerusalem-temple": null,
 };

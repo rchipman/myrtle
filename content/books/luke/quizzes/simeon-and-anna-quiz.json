@@ -1,0 +1,56 @@
+{
+  "id": "simeon-and-anna-quiz",
+  "idea": "simeon-and-anna",
+  "book": "luke",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What did Mary and Joseph offer at the temple?",
+      "choices": [
+        "A lamb",
+        "A pair of turtledoves or two young pigeons",
+        "A bull"
+      ],
+      "answer": 1,
+      "explanation": "They offered “a pair of turtledoves or two young pigeons,” as the Law specified.",
+      "ref": "Luke 2:24"
+    },
+    {
+      "id": "q2",
+      "prompt": "What had the Holy Spirit revealed to Simeon?",
+      "choices": [
+        "He would not die before seeing the Lord's Christ",
+        "He would become high priest",
+        "He would travel to Egypt"
+      ],
+      "answer": 0,
+      "explanation": "He would not see death before he had seen the Lord's Christ.",
+      "ref": "Luke 2:26"
+    },
+    {
+      "id": "q3",
+      "prompt": "Simeon calls the child a light for whom?",
+      "choices": [
+        "Only the priests",
+        "Revelation to the Gentiles, and glory to Israel",
+        "The Romans alone"
+      ],
+      "answer": 1,
+      "explanation": "“A light for revelation to the Gentiles, and for glory to Your people Israel.”",
+      "ref": "Luke 2:32"
+    },
+    {
+      "id": "q4",
+      "prompt": "Who was Anna?",
+      "choices": [
+        "Mary's mother",
+        "A widowed prophetess who worshiped in the temple night and day",
+        "Simeon's wife"
+      ],
+      "answer": 1,
+      "explanation": "Anna was a prophetess and widow who never left the temple, worshiping night and day.",
+      "ref": "Luke 2:36-37"
+    }
+  ],
+  "status": "draft"
+}

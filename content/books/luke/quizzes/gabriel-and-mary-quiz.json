@@ -1,0 +1,56 @@
+{
+  "id": "gabriel-and-mary-quiz",
+  "idea": "gabriel-and-mary",
+  "book": "luke",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "To which town was Gabriel sent to find Mary?",
+      "choices": [
+        "Bethlehem",
+        "Nazareth",
+        "Jerusalem"
+      ],
+      "answer": 1,
+      "explanation": "God sent Gabriel to a town in Galilee called Nazareth.",
+      "ref": "Luke 1:26-27"
+    },
+    {
+      "id": "q2",
+      "prompt": "Whose throne would Mary's son be given?",
+      "choices": [
+        "David's",
+        "Herod's",
+        "Caesar's"
+      ],
+      "answer": 0,
+      "explanation": "“The Lord God will give Him the throne of His father David.”",
+      "ref": "Luke 1:32"
+    },
+    {
+      "id": "q3",
+      "prompt": "What did Mary ask the angel?",
+      "choices": [
+        "How she could be sure",
+        "How this could be, since she was a virgin",
+        "When the child would be born"
+      ],
+      "answer": 1,
+      "explanation": "“How can this be,” Mary asked, “since I am a virgin?”",
+      "ref": "Luke 1:34"
+    },
+    {
+      "id": "q4",
+      "prompt": "How did Mary answer at the end?",
+      "choices": [
+        "“I am the Lord's servant. May it happen to me according to your word.”",
+        "“Give me a sign first.”",
+        "“Let me ask Joseph.”"
+      ],
+      "answer": 0,
+      "explanation": "Mary said yes: “I am the Lord's servant.”",
+      "ref": "Luke 1:38"
+    }
+  ],
+  "status": "draft"
+}

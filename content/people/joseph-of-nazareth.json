@@ -1,0 +1,59 @@
+{
+  "kind": "person",
+  "id": "joseph-of-nazareth",
+  "name": "Joseph of Nazareth",
+  "say": {
+    "respell": "JOH-sef"
+  },
+  "original": {
+    "lang": "greek",
+    "text": "Ἰωσήφ",
+    "translit": "Iōsēph"
+  },
+  "aliases": [
+    "Joseph, husband of Mary",
+    "Saint Joseph"
+  ],
+  "summary": "Mary’s husband, of the house of David, who took her as his wife after a dream and brought up Jesus. Matthew tells the story largely through his eyes.",
+  "claims": [
+    {
+      "text": "Matthew calls Joseph a righteous man who planned to divorce Mary quietly, until an angel spoke to him in a dream.",
+      "certainty": "scripture",
+      "refs": [
+        "Matt 1:19-20"
+      ]
+    },
+    {
+      "text": "Joseph took the child and his mother to Egypt, and later settled in Nazareth.",
+      "certainty": "scripture",
+      "refs": [
+        "Matt 2:13-14",
+        "Matt 2:19-23"
+      ]
+    },
+    {
+      "text": "Elsewhere Jesus is called “the carpenter’s son.”",
+      "certainty": "scripture",
+      "refs": [
+        "Matt 13:55"
+      ]
+    }
+  ],
+  "tags": {
+    "passages": [
+      "Matt 1:18-2:23",
+      "Luke 2:1-51"
+    ],
+    "people": [
+      "jesus",
+      "mary-mother-of-jesus",
+      "david"
+    ],
+    "places": [
+      "nazareth",
+      "bethlehem",
+      "egypt"
+    ]
+  },
+  "status": "draft"
+}

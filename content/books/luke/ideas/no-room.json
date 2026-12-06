@@ -1,0 +1,165 @@
+{
+  "id": "no-room",
+  "book": "luke",
+  "arc": "birth-and-childhood",
+  "order": 5,
+  "title": "No room",
+  "body": [
+    "Luke sets the birth against the whole Roman world. Caesar Augustus ordered a census, and everyone went to his own town to register. Joseph, of David's line, went up from Nazareth to Bethlehem, the city of David, with Mary, who was expecting a child.",
+    "While they were there, Mary gave birth to her firstborn son. She wrapped him in swaddling cloths and laid him in a manger, a feeding trough for animals, “because there was no room for them in the inn.”",
+    "**An emperor signs a decree** in Rome, and without knowing it moves a family to the town where Micah said Israel's ruler would come from. The king of David's line begins life in a borrowed corner among the animals."
+  ],
+  "deeper": [
+    "Luke's word for the inn, kataluma, is the same word he uses later for the guest room where Jesus ate the last supper (Luke 22:11). Many scholars now picture a crowded family house, with the animals kept in its lower room, rather than an innkeeper turning them away.",
+    "Luke links the census to Quirinius, governor of Syria. The census of Judea under Quirinius known from Josephus was in AD 6, about ten years after Herod's death, yet both Gospels set the birth under Herod. Several solutions have been proposed; none is agreed.",
+    "The ox and donkey of Christmas scenes are not in the Gospels. They came in later, from Isaiah 1:3, where the ox knows its owner and the donkey its master's manger. Nor do the Gospels give a date: 25 December comes from the 4th century."
+  ],
+  "quotes": [
+    {
+      "ref": "Luke 2:7",
+      "translation": "BSB",
+      "text": "And she gave birth to her firstborn, a Son. She wrapped Him in swaddling cloths and laid Him in a manger, because there was no room for them in the inn."
+    },
+    {
+      "ref": "Luke 2:4",
+      "translation": "BSB",
+      "text": "So Joseph also went up from Nazareth in Galilee to Judea, to the city of David called Bethlehem, since he was from the house and line of David."
+    }
+  ],
+  "whereToRead": [
+    "Luke 2:1-7",
+    "Mic 5:2"
+  ],
+  "claims": [
+    {
+      "text": "Caesar Augustus decreed a census, and Joseph went to Bethlehem because he was of the house of David.",
+      "certainty": "scripture",
+      "refs": [
+        "Luke 2:1-5"
+      ]
+    },
+    {
+      "text": "Mary laid her son in a manger because there was no room for them in the inn.",
+      "certainty": "scripture",
+      "refs": [
+        "Luke 2:7"
+      ]
+    },
+    {
+      "text": "Whether Luke's kataluma was an inn or a guest room is debated.",
+      "certainty": "debated",
+      "sources": [
+        "wikipedia-nativity-of-jesus"
+      ],
+      "positions": [
+        {
+          "label": "An inn",
+          "text": "The traditional reading: a lodging place for travellers was full, so the family sheltered where animals were kept.",
+          "sources": [
+            "wikipedia-nativity-of-jesus"
+          ]
+        },
+        {
+          "label": "A guest room",
+          "text": "The family's guest room was full, so the birth took place in the main room of a house, where animals were brought in at night.",
+          "sources": [
+            "wikipedia-nativity-of-jesus"
+          ]
+        }
+      ]
+    },
+    {
+      "text": "How Luke's census fits with the dates is debated.",
+      "certainty": "debated",
+      "sources": [
+        "wikipedia-census-of-quirinius"
+      ],
+      "positions": [
+        {
+          "label": "A mistake in dating",
+          "text": "Most historians think Luke has linked the birth to the AD 6 census, a decade after Herod died.",
+          "sources": [
+            "wikipedia-census-of-quirinius"
+          ]
+        },
+        {
+          "label": "Reconcilable",
+          "text": "Others propose an earlier registration, an earlier term for Quirinius, or read Luke as “before Quirinius was governor.”",
+          "sources": [
+            "wikipedia-census-of-quirinius"
+          ]
+        }
+      ]
+    },
+    {
+      "text": "The year of Jesus' birth is not certain.",
+      "certainty": "debated",
+      "sources": [
+        "wikipedia-date-of-birth-of-jesus"
+      ],
+      "positions": [
+        {
+          "label": "About 6 to 4 BC",
+          "text": "Most scholars place it before Herod's death, usually dated 4 BC.",
+          "sources": [
+            "wikipedia-date-of-birth-of-jesus"
+          ]
+        },
+        {
+          "label": "About 3 to 2 BC",
+          "text": "Those who date Herod's death to 1 BC place the birth a little later.",
+          "sources": [
+            "wikipedia-date-of-birth-of-jesus"
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Celebrating the birth on 25 December is first recorded in Rome in the 4th century; the Gospels give no date.",
+      "certainty": "tradition",
+      "sources": [
+        "wikipedia-christmas"
+      ]
+    },
+    {
+      "text": "The ox and donkey at the manger come from later tradition, drawing on Isaiah 1:3.",
+      "certainty": "tradition",
+      "sources": [
+        "wikipedia-nativity-of-jesus"
+      ]
+    }
+  ],
+  "tags": {
+    "passages": [
+      "Luke 2:1-7"
+    ],
+    "people": [
+      "joseph-of-nazareth",
+      "mary-mother-of-jesus",
+      "jesus",
+      "david"
+    ],
+    "places": [
+      "nazareth",
+      "bethlehem",
+      "galilee"
+    ],
+    "themes": [
+      "messiah"
+    ],
+    "time": {
+      "from": -6,
+      "to": -4,
+      "certainty": "debated",
+      "sources": [
+        "wikipedia-date-of-birth-of-jesus"
+      ],
+      "note": "Most scholars date the birth to about 6 to 4 BC."
+    }
+  },
+  "card": {
+    "summary": "A census brings Joseph and Mary to Bethlehem, where she lays her newborn son in a manger, because there was no room for them.",
+    "quote": 0
+  },
+  "status": "draft"
+}

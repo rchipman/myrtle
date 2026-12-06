@@ -1,0 +1,56 @@
+{
+  "id": "sign-of-immanuel-quiz",
+  "idea": "sign-of-immanuel",
+  "book": "isaiah",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Which king of Judah did Isaiah offer a sign?",
+      "choices": [
+        "Hezekiah",
+        "Ahaz",
+        "Uzziah"
+      ],
+      "answer": 1,
+      "explanation": "The LORD spoke to Ahaz and told him to ask for a sign.",
+      "ref": "Isa 7:10-12"
+    },
+    {
+      "id": "q2",
+      "prompt": "What does the name Immanuel mean, according to Matthew?",
+      "choices": [
+        "God saves",
+        "God with us",
+        "Prince of peace"
+      ],
+      "answer": 1,
+      "explanation": "Matthew adds, “which means, God with us.”",
+      "ref": "Matt 1:23"
+    },
+    {
+      "id": "q3",
+      "prompt": "What did Ahaz say when told to ask for a sign?",
+      "choices": [
+        "“I will not ask; I will not test the LORD.”",
+        "“Show me a sign in the heavens.”",
+        "“Send me a prophet from Bethlehem.”"
+      ],
+      "answer": 0,
+      "explanation": "Ahaz refused: “I will not ask; I will not test the LORD.”",
+      "ref": "Isa 7:12"
+    },
+    {
+      "id": "q4",
+      "prompt": "Which town does Micah say the ruler of Israel will come from?",
+      "choices": [
+        "Nazareth",
+        "Jerusalem",
+        "Bethlehem Ephrathah"
+      ],
+      "answer": 2,
+      "explanation": "Micah 5:2: “But you, Bethlehem Ephrathah... out of you will come forth for Me One to be ruler over Israel.”",
+      "ref": "Mic 5:2"
+    }
+  ],
+  "status": "draft"
+}

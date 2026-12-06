@@ -1,0 +1,56 @@
+{
+  "id": "marys-song-quiz",
+  "idea": "marys-song",
+  "book": "luke",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What happened when Elizabeth heard Mary's greeting?",
+      "choices": [
+        "The baby leaped in her womb",
+        "She fainted",
+        "Zechariah spoke again"
+      ],
+      "answer": 0,
+      "explanation": "When Elizabeth heard Mary's greeting, the baby leaped in her womb.",
+      "ref": "Luke 1:41"
+    },
+    {
+      "id": "q2",
+      "prompt": "How does Mary's song begin?",
+      "choices": [
+        "“My soul magnifies the Lord”",
+        "“Glory to God in the highest”",
+        "“Blessed be the Lord, the God of Israel”"
+      ],
+      "answer": 0,
+      "explanation": "Mary said: “My soul magnifies the Lord.”",
+      "ref": "Luke 1:46"
+    },
+    {
+      "id": "q3",
+      "prompt": "According to the song, what has God done for the hungry?",
+      "choices": [
+        "Sent them away",
+        "Filled them with good things",
+        "Told them to wait"
+      ],
+      "answer": 1,
+      "explanation": "“He has filled the hungry with good things, but has sent the rich away empty.”",
+      "ref": "Luke 1:53"
+    },
+    {
+      "id": "q4",
+      "prompt": "About how long did Mary stay with Elizabeth?",
+      "choices": [
+        "Three days",
+        "Three months",
+        "A year"
+      ],
+      "answer": 1,
+      "explanation": "Mary stayed with Elizabeth for about three months.",
+      "ref": "Luke 1:56"
+    }
+  ],
+  "status": "draft"
+}
