@@ -11,6 +11,9 @@ import {
   type LucideIcon,
 } from "lucide-react";
 import { AtlasLocator } from "@/components/atlas/atlas-locator";
+import { DiveArtFigure } from "@/components/deep-dive/dive-art";
+import { DiveTimelineView } from "@/components/deep-dive/dive-timeline";
+import { DiveViews } from "@/components/deep-dive/dive-views";
 import {
   DiveFinish,
   DiveProgressLine,
@@ -32,7 +35,11 @@ import { getPortrait } from "@/lib/art";
 import { formatRef, isValidRef } from "@/lib/bible/reference";
 import { quoteSegments } from "@/lib/bible/text-core";
 import { claimSourceIds } from "@/lib/content/read";
-import type { DeepDiveLens, DeepDiveSection } from "@/lib/content/schema";
+import type {
+  DeepDiveLens,
+  DeepDiveSection,
+  Source,
+} from "@/lib/content/schema";
 import {
   diveQuizId,
   getContent,
@@ -141,6 +148,9 @@ export default async function Page({ params }: PageProps<"/deep-dives/[id]">) {
   );
 
   const portrait = getPortrait(subject.portrait) ? subject.portrait : undefined;
+  const allSources = new Map<string, Source>(
+    getContent().sources.map((x) => [x.id, x]),
+  );
 
   return (
     <div className="pb-16">
@@ -151,11 +161,28 @@ export default async function Page({ params }: PageProps<"/deep-dives/[id]">) {
         ]}
       />
 
-      <article className="mt-6 max-w-3xl">
+      <DiveArtFigure
+        art={dive.hero}
+        shape="hero"
+        preload
+        className="mt-6 max-w-5xl"
+      />
+
+      <article className="max-w-3xl">
         <ReadingSurface>
-          <header className="flex flex-col items-start gap-x-6 gap-y-4 sm:flex-row">
-            {portrait && <Portrait id={portrait} size={96} preload />}
-            <div className="w-full min-w-0 flex-1">
+          <header
+            className={
+              portrait
+                ? "flex flex-col items-start gap-x-6 gap-y-3 sm:flex-row"
+                : "mt-8"
+            }
+          >
+            {portrait && (
+              <span className="relative z-10 -mt-14 ml-2 shrink-0 rounded-full bg-page p-1.5 shadow-md sm:-mt-16 md:ml-6">
+                <Portrait id={portrait} size={112} preload />
+              </span>
+            )}
+            <div className="mt-4 w-full min-w-0 flex-1 sm:mt-6">
               <p className={OVERLINE}>
                 <span>Deep dive · {KIND_LABEL[kind]}</span>
                 {dive.status === "draft" && <DraftTag />}
@@ -237,6 +264,7 @@ export default async function Page({ params }: PageProps<"/deep-dives/[id]">) {
             section={s}
             number={i + 1}
             body={bodies[i]}
+            sources={allSources}
           />
         ))}
 
@@ -274,12 +302,14 @@ function DiveSection({
   section: s,
   number,
   body,
+  sources: allSources,
 }: {
   diveId: string;
   quiz: string;
   section: DeepDiveSection;
   number: number;
   body: React.ReactNode[];
+  sources: Map<string, Source>;
 }) {
   const lens = LENS[s.lens];
   const content = getContent();
@@ -317,24 +347,43 @@ function DiveSection({
       className="mt-16 scroll-mt-20 border-t border-rule pt-10"
     >
       <ReadingSurface>
-        <p className={OVERLINE}>
-          <lens.icon aria-hidden className="size-3.5" />
-          <span>
-            {number} · {lens.label}
+        <div className="flex items-center gap-4">
+          <span
+            aria-hidden
+            className="grid size-12 shrink-0 place-items-center rounded-full border border-rule-strong bg-surface"
+          >
+            <lens.icon className="size-5 text-ink" />
           </span>
-        </p>
-        <h2
-          id={headingId}
-          className="mt-2 font-read text-read-2 leading-read-tight font-medium text-balance"
-        >
-          {s.title}
-        </h2>
+          <div className="min-w-0">
+            <p className={OVERLINE}>
+              <span>
+                Part {number} · {lens.label}
+              </span>
+            </p>
+            <h2
+              id={headingId}
+              className="mt-1 font-read text-read-2 leading-read-tight font-medium text-balance"
+            >
+              {s.title}
+            </h2>
+          </div>
+        </div>
+
+        {s.art && <DiveArtFigure art={s.art} shape="banner" className="mt-6" />}
 
         <div className="mt-5 max-w-(--read-measure) space-y-4 font-read text-read-1 leading-read">
           {body.map((p, i) => (
             <p key={i}>{p}</p>
           ))}
         </div>
+
+        {s.timeline && (
+          <DiveTimelineView timeline={s.timeline} sources={allSources} />
+        )}
+
+        {s.views && s.views.length > 0 && (
+          <DiveViews views={s.views} sources={allSources} />
+        )}
 
         {s.quotes.length > 0 && (
           <div className="mt-6 space-y-4">

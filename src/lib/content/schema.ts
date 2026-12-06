@@ -561,6 +561,66 @@ export const DEEP_DIVE_LENSES = [
 export const DeepDiveLens = z.enum(DEEP_DIVE_LENSES);
 export type DeepDiveLens = z.infer<typeof DeepDiveLens>;
 
+/**
+ * A picture slot on a deep dive: `brief` says what it should show; `scene`
+ * names an image in content/art/scenes.json. Until that scene exists and is
+ * approved, the page shows a hatched placeholder with the brief.
+ */
+export const DiveArt = z.object({
+  brief: z.string().trim().min(10),
+  scene: Id.optional(),
+});
+export type DiveArt = z.infer<typeof DiveArt>;
+
+/**
+ * One moment in a subject's story through time. `year` orders the events
+ * (negative for BC; a midpoint for a range); `when` is what the page shows
+ * ("c. 2000 to 1800 BC", "1922 to 1934", "Today"). Like a claim, a scripture
+ * event cites passages and anything else cites sources.
+ */
+export const TimelineEvent = z
+  .object({
+    year: z.number().int(),
+    when: z.string().min(2).max(40),
+    title: z.string().min(3).max(80),
+    text: z.string().min(10).max(320),
+    certainty: Certainty,
+    refs: z.array(Ref).default([]),
+    sources: z.array(Id).default([]),
+  })
+  .superRefine((e, ctx) => {
+    if (e.certainty === "scripture" && e.refs.length === 0)
+      ctx.addIssue({
+        code: "custom",
+        message: "a 'scripture' event must cite at least one passage (refs)",
+      });
+    if (e.certainty !== "scripture" && e.sources.length === 0)
+      ctx.addIssue({
+        code: "custom",
+        message: `a '${e.certainty}' event must cite at least one source`,
+      });
+  });
+export type TimelineEvent = z.infer<typeof TimelineEvent>;
+
+/**
+ * The subject's story from its beginning to now. It runs to the present day
+ * (`ends: "today"`) unless the subject is lost to history (`ends: "lost"`,
+ * as for the Ark), in which case the last event is where the trail goes cold.
+ */
+export const DiveTimeline = z.object({
+  events: z.array(TimelineEvent).min(4).max(14),
+  ends: z.enum(["today", "lost"]),
+});
+export type DiveTimeline = z.infer<typeof DiveTimeline>;
+
+/** How one tradition reads the subject, in its own terms, with a source. */
+export const TraditionView = z.object({
+  tradition: z.string().min(3).max(60),
+  text: z.string().min(20).max(400),
+  sources: z.array(Id).min(1),
+});
+export type TraditionView = z.infer<typeof TraditionView>;
+
 /** One section of a deep dive, ending in a short check. */
 export const DeepDiveSection = z.object({
   /** Its anchor on the page, unique within the dive. */
@@ -578,6 +638,12 @@ export const DeepDiveSection = z.object({
   journey: Id.optional(),
   /** Key ideas to read next, as "<book>/<idea>". */
   ideas: z.array(z.string().regex(/^[a-z0-9-]+\/[a-z0-9-]+$/)).default([]),
+  /** A picture for the section (a placeholder until generated). */
+  art: DiveArt.optional(),
+  /** The subject through time; exactly one section of each dive has it. */
+  timeline: DiveTimeline.optional(),
+  /** How traditions read it; a concept's dive needs at least three. */
+  views: z.array(TraditionView).max(8).optional(),
   /** The check: question ids are unique within the whole dive. */
   questions: z.array(QuizQuestion).min(1).max(4),
 });
@@ -595,6 +661,8 @@ export const DeepDive = z.object({
   entity: z.string().regex(/^(?:person|place|object|theme):[a-z0-9-]+$/),
   /** One or two sentences under the title: why this subject matters. */
   dek: z.string().min(20).max(240),
+  /** The wide picture across the top of the page. */
+  hero: DiveArt,
   /** Who and what else to mark in the prose (the subject is always marked). */
   tags: Tags.default(Tags.parse({})),
   sections: z.array(DeepDiveSection).min(4),

@@ -2,6 +2,10 @@
   "id": "abraham",
   "entity": "person:abraham",
   "dek": "A man from Mesopotamia who left home on a promise. Three faiths trace themselves back to him, and his story runs from Genesis to the letters of the New Testament.",
+  "hero": {
+    "scene": "scene-abraham",
+    "brief": "Abraham outside his tents at night, one hand raised toward a sky full of stars."
+  },
   "tags": {
     "passages": ["Gen 11:27-25:18"],
     "people": ["sarah", "isaac", "hagar", "paul"],
@@ -74,7 +78,10 @@
           "explanation": "Genesis 12:4 gives his age as seventy-five. He was a hundred when Isaac was born.",
           "ref": "Gen 12:4"
         }
-      ]
+      ],
+      "art": {
+        "brief": "A small caravan leaving the walls of Haran at dawn: Abram, Sarai and Lot with donkeys and flocks, heading southwest toward Canaan."
+      }
     },
     {
       "id": "the-road",
@@ -121,7 +128,10 @@
           "explanation": "Genesis 12:10 says he went down to Egypt to live there for a while, because the famine was severe.",
           "ref": "Gen 12:10"
         }
-      ]
+      ],
+      "art": {
+        "brief": "The ruined ziggurat of Ur rising out of the flat plain of southern Iraq, as it stands today."
+      }
     },
     {
       "id": "covenant",
@@ -323,7 +333,10 @@
           "explanation": "2 Chronicles 3:1 says Solomon began to build the house of the LORD in Jerusalem on Mount Moriah.",
           "ref": "2 Chr 3:1"
         }
-      ]
+      ],
+      "art": {
+        "brief": "Abraham and Isaac seen from behind, climbing a rocky hillside: the boy carries the wood, the father the fire. Quiet, not violent."
+      }
     },
     {
       "id": "history",
@@ -393,6 +406,123 @@
       ]
     },
     {
+      "id": "through-time",
+      "lens": "historical",
+      "title": "Abraham through time",
+      "body": [
+        "Abraham's own life cannot be dated, but his story has a long life after him. It is retold in prayer after the exile, argued over by Paul, honored in the Quran, built over at Hebron, and dug for at Ur. Here it is in order, up to today."
+      ],
+      "timeline": {
+        "ends": "today",
+        "events": [
+          {
+            "year": -1900,
+            "when": "Date debated",
+            "title": "Abram leaves Haran",
+            "text": "At seventy-five Abram sets out for Canaan with Sarai and Lot. Genesis gives no date that outside history can check.",
+            "certainty": "scripture",
+            "refs": ["Gen 12:4"]
+          },
+          {
+            "year": -1850,
+            "when": "Date debated",
+            "title": "A grave at Machpelah",
+            "text": "Abraham buys the cave at Hebron to bury Sarah. Isaac and Ishmael later bury him there too.",
+            "certainty": "scripture",
+            "refs": ["Gen 23:19", "Gen 25:9"]
+          },
+          {
+            "year": -445,
+            "when": "5th century BC",
+            "title": "Remembered after the exile",
+            "text": "Back in Jerusalem, the Levites pray through Israel's whole story and begin with God choosing Abram and bringing him out of Ur.",
+            "certainty": "scripture",
+            "refs": ["Neh 9:7"]
+          },
+          {
+            "year": -18,
+            "when": "31 to 4 BC",
+            "title": "Herod builds over the cave",
+            "text": "Herod the Great raises a great stone enclosure over the traditional cave at Hebron. Its walls still stand.",
+            "certainty": "consensus",
+            "sources": ["wikipedia-cave-of-the-patriarchs"]
+          },
+          {
+            "year": 56,
+            "when": "c. AD 55 to 57",
+            "title": "Paul writes Romans",
+            "text": "Writing from Corinth, Paul makes Abraham's faith the center of Romans 4: Abraham believed God, and it was credited to him as righteousness.",
+            "certainty": "consensus",
+            "refs": ["Rom 4:3"],
+            "sources": ["wikipedia-epistle-to-the-romans"]
+          },
+          {
+            "year": 620,
+            "when": "7th century AD",
+            "title": "Ibrahim in the Quran",
+            "text": "The Quran honors Ibrahim as a prophet who turned from idols, and tells how he and Ishmael raised the foundations of the Kaaba.",
+            "certainty": "consensus",
+            "sources": ["wikipedia-abraham-in-islam"]
+          },
+          {
+            "year": 1144,
+            "when": "1100 to 1188",
+            "title": "Church, then mosque again",
+            "text": "After the Crusaders take the area in 1100, the building over the cave becomes a church. In 1188 Saladin makes it a mosque again.",
+            "certainty": "consensus",
+            "sources": ["wikipedia-cave-of-the-patriarchs"]
+          },
+          {
+            "year": 1928,
+            "when": "1922 to 1934",
+            "title": "Woolley digs at Ur",
+            "text": "Leonard Woolley excavates Ur in southern Iraq and links it to the Ur of Genesis.",
+            "certainty": "consensus",
+            "sources": ["wikipedia-ur"]
+          },
+          {
+            "year": 1967,
+            "when": "After 1967",
+            "title": "A divided building",
+            "text": "After the Six-Day War, part of the mosque at the cave becomes a synagogue. The building is still divided between the two.",
+            "certainty": "consensus",
+            "sources": ["wikipedia-cave-of-the-patriarchs"]
+          },
+          {
+            "year": 2026,
+            "when": "Today",
+            "title": "Father to billions",
+            "text": "Jews, Christians and Muslims, billions of people between them, still call Abraham their father in faith.",
+            "certainty": "consensus",
+            "sources": ["wikipedia-abrahamic-religions"]
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "time-nehemiah",
+          "prompt": "After the exile, how does the Levites' prayer in Nehemiah 9 begin Abram's story?",
+          "choices": [
+            "God chose him and brought him out of Ur",
+            "He built an altar at Bethel",
+            "He returned from Egypt rich",
+            "He bought a field at Hebron"
+          ],
+          "answer": 0,
+          "explanation": "Nehemiah 9:7 praises the God who chose Abram, brought him out of Ur of the Chaldeans and named him Abraham.",
+          "ref": "Neh 9:7"
+        },
+        {
+          "id": "time-herod",
+          "prompt": "Who built the great stone enclosure that still stands over the cave at Hebron?",
+          "choices": ["Solomon", "Herod the Great", "Saladin", "The Crusaders"],
+          "answer": 1,
+          "explanation": "Herod the Great built it, between 31 and 4 BC. The Crusaders and Saladin later changed how it was used, but the walls are his.",
+          "ref": "Gen 23:19"
+        }
+      ]
+    },
+    {
       "id": "hebron",
       "lens": "geographical",
       "title": "A cave at Hebron",
@@ -457,7 +587,10 @@
           "explanation": "Genesis 25:9 says his sons Isaac and Ishmael buried him, together.",
           "ref": "Gen 25:9"
         }
-      ]
+      ],
+      "art": {
+        "brief": "The great stone enclosure over the Cave of the Patriarchs in Hebron, its walls of huge fitted blocks from Herod's time."
+      }
     },
     {
       "id": "father-of-many",
@@ -465,8 +598,7 @@
       "title": "Father of many",
       "body": [
         "The promise that all the families of the earth would be blessed through Abraham has been read in more than one way, and today Judaism, Christianity and Islam are often called the **Abrahamic religions**.",
-        "In Judaism he is Avraham Avinu, our father Abraham, the first to keep the covenant. In the New Testament Paul makes Abraham's faith the model for everyone who believes: he trusted God before he was circumcised, so Paul calls him the father of us all. James calls him the friend of God.",
-        "In Islam he is Ibrahim, a prophet who turned from idols to the one God. The Quran says he and his son Ishmael raised the foundations of the Kaaba in Mecca, and every year Eid al-Adha remembers his readiness to give up his son. Each faith tells his story its own way, and each claims him as an ancestor in faith."
+        "Each faith tells his story in its own way, and each claims him as an ancestor in faith. Side by side, the three readings show both how much they share and where they part."
       ],
       "quotes": [
         {
@@ -537,6 +669,23 @@
           "answer": 1,
           "explanation": "Genesis 12:3 ends: all the families of the earth will be blessed through you. Paul quotes it in Galatians 3:8 as the gospel told in advance.",
           "ref": "Gen 12:3"
+        }
+      ],
+      "views": [
+        {
+          "tradition": "Judaism",
+          "text": "Avraham Avinu, our father Abraham. He was the first to keep the covenant with the one God. The Jewish people come from him through Isaac and Jacob, and his faith was tested and held.",
+          "sources": ["wikipedia-abraham", "wikipedia-abrahamic-religions"]
+        },
+        {
+          "tradition": "Christianity",
+          "text": "Paul reads Abraham's trust as the pattern of faith for everyone, Jew or Gentile: he believed God before he was circumcised, so he is the father of all who believe. James adds that his faith showed in what he did.",
+          "sources": ["wikipedia-epistle-to-the-romans", "wikipedia-abraham"]
+        },
+        {
+          "tradition": "Islam",
+          "text": "Ibrahim is a prophet who turned from idols to the one God. With Ishmael he raised the foundations of the Kaaba in Mecca, and every year Eid al-Adha remembers his readiness to give up his son.",
+          "sources": ["wikipedia-abraham-in-islam", "wikipedia-eid-al-adha"]
         }
       ]
     }

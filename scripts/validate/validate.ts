@@ -516,6 +516,28 @@ export function validate(
       err(d.file, "entity", `published deep dive about draft "${d.entity}"`);
     tags(d.file, d.tags);
     prose(d.file, "dek", [d.dek]);
+    const art = (at: string, a: { brief: string; scene?: string }) => {
+      prose(d.file, `${at}.brief`, [a.brief]);
+      if (a.scene && !scenes.has(a.scene))
+        err(d.file, `${at}.scene`, `unknown scene "${a.scene}"`);
+    };
+    art("hero", d.hero);
+    const timelines = d.sections.filter((s) => s.timeline);
+    if (timelines.length !== 1)
+      err(
+        d.file,
+        "sections",
+        `a deep dive needs exactly one section with a timeline (found ${timelines.length})`,
+      );
+    if (
+      subject?.kind === "theme" &&
+      !d.sections.some((s) => (s.views?.length ?? 0) >= 3)
+    )
+      err(
+        d.file,
+        "sections",
+        "a concept's deep dive needs a section showing how at least three traditions read it (views)",
+      );
     const lenses = new Set(d.sections.map((s) => s.lens));
     for (const lens of DEEP_DIVE_LENSES)
       if (!lenses.has(lens))
@@ -535,6 +557,37 @@ export function validate(
       emphasis(d.file, `${at}.body`, s.body);
       s.quotes.forEach((q, j) => quote(d.file, `${at}.quotes.${j}`, q));
       s.claims.forEach((c, j) => claim(d.file, `${at}.claims.${j}`, c));
+      if (s.art) art(`${at}.art`, s.art);
+      if (s.timeline) {
+        const ev = s.timeline.events;
+        ev.forEach((e, j) => {
+          const eat = `${at}.timeline.events.${j}`;
+          if (j > 0 && e.year < ev[j - 1].year)
+            err(
+              d.file,
+              `${eat}.year`,
+              `"${e.title}" is out of order (${e.year} before ${ev[j - 1].year})`,
+            );
+          prose(d.file, eat, [e.title, e.text]);
+          e.refs.forEach((r, k) => ref(d.file, `${eat}.refs.${k}`, r));
+          e.sources.forEach((id, k) =>
+            source(d.file, `${eat}.sources.${k}`, id),
+          );
+        });
+        const last = ev[ev.length - 1];
+        if (s.timeline.ends === "today" && last.year < 1900)
+          err(
+            d.file,
+            `${at}.timeline`,
+            `a timeline that ends "today" must come up to modern times (last event is ${last.year}); if the trail goes cold, use ends: "lost"`,
+          );
+      }
+      s.views?.forEach((v, j) => {
+        prose(d.file, `${at}.views.${j}`, [v.text]);
+        v.sources.forEach((id, k) =>
+          source(d.file, `${at}.views.${j}.sources.${k}`, id),
+        );
+      });
       if (s.place) {
         const p = entitiesById.get(`place:${s.place}`);
         if (!p) err(d.file, `${at}.place`, `unknown place "${s.place}"`);

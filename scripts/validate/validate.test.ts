@@ -427,10 +427,48 @@ describe("content validator", () => {
       questions: [{ ...Q, id: `${id}-q` }],
       ...extra,
     });
+    const TIMELINE = {
+      ends: "today",
+      events: [
+        {
+          year: -1100,
+          when: "Judges era",
+          title: "Ruth stays",
+          text: "Ruth goes with Naomi to Bethlehem.",
+          certainty: "scripture",
+          refs: ["Ruth 1:16"],
+        },
+        {
+          year: -1000,
+          when: "c. 1000 BC",
+          title: "David is born",
+          text: "Her great-grandson becomes king.",
+          certainty: "scripture",
+          refs: ["Ruth 4:17"],
+        },
+        {
+          year: 1500,
+          when: "1500s",
+          title: "Painted often",
+          text: "Painters return to her story often.",
+          certainty: "consensus",
+          sources: ["src-a"],
+        },
+        {
+          year: 2026,
+          when: "Today",
+          title: "Read at Shavuot",
+          text: "Her book is read at the feast of weeks.",
+          certainty: "consensus",
+          sources: ["src-a"],
+        },
+      ],
+    };
     const DIVE = {
       id: "ruth",
       entity: "person:ruth",
       dek: "A Moabite widow whose loyalty changed a family's story.",
+      hero: { brief: "Ruth gleaning barley at the edge of a field." },
       sections: [
         section("story", "biblical", {
           quotes: [
@@ -443,6 +481,7 @@ describe("content validator", () => {
           ideas: ["ruth/loyal"],
         }),
         section("history", "historical", {
+          timeline: TIMELINE,
           claims: [
             {
               text: "A claim with a source.",
@@ -511,6 +550,45 @@ describe("content validator", () => {
     expect(run({ "deep-dives/ruth.json": DIVE }).join("\n")).toMatch(
       /needs exactly one award with rule deep-dive-complete \(found 0\)/,
     );
+
+    // a timeline in order, up to today unless lost; art scenes must exist
+    const tl = TIMELINE;
+    const withTimeline = (timeline: typeof tl, extra = {}) => ({
+      ...DIVE,
+      ...extra,
+      sections: DIVE.sections.map((x, i) => (i === 1 ? { ...x, timeline } : x)),
+    });
+    const timelineErrs = run({
+      "deep-dives/ruth.json": withTimeline(
+        {
+          ends: "today",
+          events: [
+            tl.events[1],
+            tl.events[0],
+            tl.events[2],
+            { ...tl.events[2], year: 1600 },
+          ],
+        },
+        { hero: { ...DIVE.hero, scene: "scene-nowhere" } },
+      ),
+      "journey/awards.json": [AWARD],
+    }).join("\n");
+    expect(timelineErrs).toMatch(/unknown scene "scene-nowhere"/);
+    expect(timelineErrs).toMatch(/"Ruth stays" is out of order/);
+    expect(timelineErrs).toMatch(/must come up to modern times/);
+    const early = tl.events.slice(0, 2);
+    expect(
+      run({
+        "deep-dives/ruth.json": withTimeline({
+          ends: "lost",
+          events: [
+            ...early,
+            ...early.map((e, k) => ({ ...e, year: -900 + k })),
+          ],
+        }),
+        "journey/awards.json": [AWARD],
+      }),
+    ).toEqual([]);
   });
 
   it("checks journey stations and awards", () => {
