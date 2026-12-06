@@ -23,7 +23,8 @@ import { PathHud } from "./path-hud";
 import { PathJourney } from "./path-journey";
 
 /** The chart behind the road: Egypt to Babylon, the Path's whole world. */
-const PATH_CHART = { west: 24, east: 50, south: 24.5, north: 40 };
+/** Wide, for the panorama behind the road: from Italy's heel to Persia. */
+const PATH_CHART = { west: 10, east: 54, south: 24.5, north: 40 };
 
 export function PathBoard({ path }: { path: VisiblePath }) {
   const stations = journeyStations();

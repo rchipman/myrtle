@@ -7,8 +7,8 @@
  * pans along the road. Opening a stop takes 80% of the one before; collecting
  * every card masters it (a gold ring crowned with a gold flower).
  *
- * It fills the screen under the focus bar, like a game board. The chart
- * drifts a little behind the road as you travel (parallax), and the cloud
+ * It fills the screen under the focus bar, like a game board. The chart is a
+ * panorama that slides a step along behind the road at each stop (parallax), and the cloud
  * floats and leans gently toward the cursor, the nearer items more.
  *
  * The rules live in lib/progress/stops.ts; the stops come from the server
@@ -196,8 +196,11 @@ export function PathJourney({
   const state = states[sel];
   if (!stop || !state) return null;
   const camera = width / 2 - x(sel);
-  // The chart drifts 80px over the whole road, slower than the road itself.
-  const drift = stops.length > 1 ? (0.5 - sel / (stops.length - 1)) * 80 : 0;
+  // The chart is a panorama, wider than the screen by a pan step per stop:
+  // each stop slides it one step along, far slower than the road (parallax).
+  const panStep = Math.round(Math.min(56, Math.max(24, width * 0.04)));
+  const pan = panStep * Math.max(0, stops.length - 1);
+  const drift = -panStep * sel;
   const travel = reduced
     ? "none"
     : `transform ${TRAVEL_MS}ms cubic-bezier(.65,0,.35,1)`;
@@ -222,8 +225,9 @@ export function PathJourney({
     >
       <div
         aria-hidden
-        className="pointer-events-none absolute -inset-[70px] opacity-60"
+        className="pointer-events-none absolute -top-[70px] -bottom-[70px] -left-[70px] opacity-60"
         style={{
+          width: `calc(100% + 140px + ${pan}px)`,
           translate: `calc(${drift}px + var(--px, 0) * -14px) calc(var(--py, 0) * -10px)`,
           transition: reduced
             ? "none"
