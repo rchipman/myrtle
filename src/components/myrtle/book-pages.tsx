@@ -1,0 +1,132 @@
+"use client";
+import Link from "next/link";
+import { ArrowLeft, ArrowRight } from "lucide-react";
+import { useEffect, useRef, useState, type ReactNode } from "react";
+import { cn } from "@/lib/cn";
+import { FOCUS_PRIMARY, FOCUS_QUIET } from "@/lib/ui";
+
+/**
+ * The opened book's spreads, one at a time, with the bottom bar that moves
+ * through them. Its main button turns the page until the last spread, where
+ * it becomes "Start reading"; past the first spread a quiet button turns
+ * back. Turning forward, the new left page swings over from the fold;
+ * turning back, the right page does. The page is kept in the hash (#people)
+ * so a reload lands on it, and the arrow keys turn too.
+ */
+export function BookPages({
+  pages,
+  start,
+  shelf,
+  after,
+}: {
+  pages: Array<{ id: string; label: string; spread: ReactNode }>;
+  /** Where "Start reading" goes: the first idea in focus. */
+  start: string;
+  /** Previous and next book along the shelf, at the start of the bar. */
+  shelf: ReactNode;
+  /** Under the spread. */
+  after?: ReactNode;
+}) {
+  const [at, setAt] = useState(0);
+  const [turn, setTurn] = useState<"forward" | "back" | null>(null);
+  const top = useRef<HTMLDivElement>(null);
+
+  // Open on the spread named in the hash, and follow later hash changes.
+  useEffect(() => {
+    const fromHash = () => {
+      const i = pages.findIndex((p) => `#${p.id}` === location.hash);
+      setAt(Math.max(0, i));
+    };
+    fromHash();
+    window.addEventListener("hashchange", fromHash);
+    return () => window.removeEventListener("hashchange", fromHash);
+  }, [pages]);
+
+  function go(i: number) {
+    if (i < 0 || i >= pages.length || i === at) return;
+    setTurn(i > at ? "forward" : "back");
+    setAt(i);
+    history.replaceState(
+      history.state,
+      "",
+      i === 0 ? location.pathname : `#${pages[i].id}`,
+    );
+    window.scrollTo({ top: 0 });
+    top.current?.focus({ preventScroll: true });
+  }
+
+  useEffect(() => {
+    const onKey = (e: KeyboardEvent) => {
+      if (e.metaKey || e.ctrlKey || e.altKey || e.defaultPrevented) return;
+      const t = e.target as HTMLElement;
+      if (
+        t.closest("input, textarea, select, [contenteditable], [role=dialog]")
+      )
+        return;
+      if (e.key === "ArrowRight") go(at + 1);
+      if (e.key === "ArrowLeft") go(at - 1);
+    };
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  });
+
+  const prev = pages[at - 1];
+  const next = pages[at + 1];
+
+  return (
+    <>
+      <div
+        ref={top}
+        tabIndex={-1}
+        aria-label={`${pages[at].label}, page ${at + 1} of ${pages.length}`}
+        className="mx-auto w-full max-w-6xl flex-1 py-(--space-5) outline-none"
+      >
+        <div key={at} className={cn(turn && `book-turn-${turn}`)}>
+          {pages[at].spread}
+        </div>
+        {after}
+      </div>
+
+      <div className="sticky bottom-0 z-20 -mx-6 border-t border-rule bg-page/95 px-6 py-(--space-3) backdrop-blur-sm md:-mx-12 md:px-12">
+        <nav
+          aria-label="Along the shelf, and through the book"
+          className="mx-auto flex max-w-6xl items-center gap-(--space-2)"
+        >
+          {shelf}
+          <span className="ml-auto flex items-center gap-(--space-2)">
+            {prev && (
+              <button
+                type="button"
+                onClick={() => go(at - 1)}
+                aria-label={`Turn back: ${prev.label}`}
+                className={FOCUS_QUIET}
+              >
+                <ArrowLeft aria-hidden className="size-4" />
+                <span className="max-sm:hidden">{prev.label}</span>
+              </button>
+            )}
+            {next ? (
+              <button
+                type="button"
+                onClick={() => go(at + 1)}
+                className={`${FOCUS_PRIMARY} whitespace-nowrap`}
+              >
+                <span className="max-sm:hidden">Turn the page:</span>{" "}
+                {next.label}
+                <ArrowRight aria-hidden className="size-4" />
+              </button>
+            ) : (
+              <Link
+                href={start}
+                className={`${FOCUS_PRIMARY} whitespace-nowrap`}
+              >
+                Start reading
+                <ArrowRight aria-hidden className="size-4" />
+              </Link>
+            )}
+          </span>
+        </nav>
+      </div>
+    </>
+  );
+}

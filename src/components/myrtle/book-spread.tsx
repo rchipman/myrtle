@@ -169,7 +169,7 @@ export function CastSpread({ book }: { book: OpenBook }) {
   return (
     <section
       aria-label={`People and places in ${book.title}`}
-      className="book-spread book-spread-next"
+      className="book-spread"
     >
       <div className="book-page book-page-left">
         <h2 className="type-ui-overline text-ink-muted">Key players</h2>

@@ -655,14 +655,48 @@
   }
 }
 
-/* The second spread arrives with the page, not with its own opening. */
-.book-spread-next {
-  margin-top: var(--space-5);
+/* Turning a page of the opened book: the spread stays put and the leaf
+   that lands swings over from the fold (forward: the left page; back: the
+   right). Narrow screens and reduced motion just fade. */
+.book-turn-forward .book-spread,
+.book-turn-back .book-spread {
+  animation: book-page-in 260ms ease-out both;
 }
-@media (prefers-reduced-motion: no-preference) {
-  .book-spread-next,
-  .book-spread-next .book-page {
-    animation: none !important;
+@media (prefers-reduced-motion: no-preference) and (min-width: 48rem) {
+  .book-turn-forward .book-spread,
+  .book-turn-back .book-spread {
+    animation: none;
+  }
+  .book-turn-forward .book-page-left {
+    animation: book-leaf-from-right 560ms cubic-bezier(0.2, 0.7, 0.2, 1) both;
+  }
+  .book-turn-forward .book-page-right {
+    animation: book-page-in 300ms ease-out both;
+  }
+  .book-turn-back .book-page-right {
+    transform-origin: left center;
+    animation: book-leaf-from-left 560ms cubic-bezier(0.2, 0.7, 0.2, 1) both;
+  }
+  .book-turn-back .book-page-left {
+    animation: book-page-in 300ms ease-out both;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .book-turn-forward .book-spread,
+  .book-turn-back .book-spread {
+    animation: none;
+  }
+}
+@keyframes book-leaf-from-right {
+  from {
+    transform: rotateY(-100deg);
+    opacity: 0.3;
+  }
+}
+@keyframes book-leaf-from-left {
+  from {
+    transform: rotateY(100deg);
+    opacity: 0.3;
   }
 }
 /* The stories down a rail: a fine rule with a ring at each stop. */
