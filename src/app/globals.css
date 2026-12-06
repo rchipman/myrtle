@@ -477,3 +477,180 @@
     margin: 0 0 0.75rem 1.5rem;
   }
 }
+
+/* The Read shelf (bookshelf.tsx): 66 spines on one shelf. Written books are
+ * ink spines that slide up when hovered and stand out when taken; books not
+ * yet written are quiet outlines. The taken book opens below as a spread. */
+.bookshelf {
+  scrollbar-width: thin;
+  scrollbar-color: var(--rule-strong) transparent;
+  padding-bottom: var(--space-2);
+}
+.spine {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.85rem 0 0.7rem;
+  border-radius: 3px 3px 1px 1px;
+  overflow: hidden;
+}
+.spine-title {
+  writing-mode: vertical-rl;
+  font-family: var(--font-reading);
+  font-size: 0.9375rem;
+  line-height: 1;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  min-height: 0;
+}
+.spine-unwritten {
+  background: var(--surface-sunken);
+  border: 1px solid var(--rule-strong);
+  border-bottom: 0;
+  color: var(--ink-muted);
+}
+.spine-written {
+  --spine-bg: var(--ink);
+  background: var(--spine-bg);
+  color: var(--on-ink);
+  cursor: pointer;
+  box-shadow:
+    inset 2px 0 0 rgb(255 255 255 / 0.07),
+    inset -3px 0 0 rgb(0 0 0 / 0.18);
+  transition:
+    translate 320ms cubic-bezier(0.2, 0.8, 0.2, 1),
+    box-shadow 320ms ease;
+}
+.spine-tone-1 {
+  --spine-bg: color-mix(in srgb, var(--ink) 92%, var(--page));
+}
+.spine-tone-2 {
+  --spine-bg: color-mix(in srgb, var(--ink) 84%, var(--page));
+}
+/* Two bands across the spine, top and bottom, like a bound book. */
+.spine-written::before,
+.spine-written::after {
+  content: "";
+  position: absolute;
+  inset-inline: 0;
+  height: 1px;
+  background: color-mix(in srgb, var(--on-ink) 35%, transparent);
+}
+.spine-written::before {
+  top: 0.45rem;
+}
+.spine-written::after {
+  bottom: 0.4rem;
+}
+.spine-mark {
+  flex: none;
+  width: 0.375rem;
+  height: 0.375rem;
+  margin-top: 0.5rem;
+  border: 1px solid color-mix(in srgb, var(--on-ink) 60%, transparent);
+  rotate: 45deg;
+}
+.spine-written:hover {
+  translate: 0 -0.375rem;
+}
+.spine-written.is-out {
+  translate: 0 -1.5rem;
+  box-shadow:
+    inset 2px 0 0 rgb(255 255 255 / 0.07),
+    inset -3px 0 0 rgb(0 0 0 / 0.18),
+    var(--shadow-lift);
+}
+.spine-written:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 2px;
+}
+.shelf-arrow {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.75rem;
+  height: 2.75rem;
+  border-radius: 9999px;
+  border: 1px solid var(--rule-strong);
+  background: var(--surface-raised);
+  color: var(--ink);
+  box-shadow: var(--shadow-raised);
+}
+.shelf-arrow:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 2px;
+}
+
+.book-spread {
+  display: grid;
+  border: 1px solid var(--rule);
+  border-radius: var(--radius-md);
+  background: var(--surface-raised);
+  box-shadow: var(--shadow-raised);
+  perspective: 1800px;
+}
+.book-page {
+  padding: var(--space-6) var(--space-5);
+}
+.book-page-right {
+  border-top: 1px solid var(--rule);
+}
+@media (min-width: 48rem) {
+  .book-spread {
+    grid-template-columns: 1fr 1fr;
+  }
+  .book-page {
+    padding: var(--space-6);
+  }
+  /* The gutter: each page darkens a little toward the fold. */
+  .book-page-left {
+    transform-origin: right center;
+    background: linear-gradient(
+      to left,
+      color-mix(in srgb, var(--ink) 7%, transparent),
+      transparent 3rem
+    );
+  }
+  .book-page-right {
+    border-top: 0;
+    border-left: 1px solid var(--rule);
+    background: linear-gradient(
+      to right,
+      color-mix(in srgb, var(--ink) 7%, transparent),
+      transparent 3rem
+    );
+  }
+}
+@keyframes book-rise {
+  from {
+    opacity: 0;
+    translate: 0 -1rem;
+  }
+}
+@keyframes book-cover-open {
+  from {
+    transform: rotateY(80deg);
+    opacity: 0.2;
+  }
+}
+@keyframes book-page-in {
+  from {
+    opacity: 0;
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .book-spread {
+    animation: book-rise 360ms cubic-bezier(0.2, 0.8, 0.2, 1) 120ms both;
+  }
+  @media (min-width: 48rem) {
+    .book-page-left {
+      animation: book-cover-open 620ms cubic-bezier(0.2, 0.7, 0.2, 1) 220ms both;
+    }
+    .book-page-right {
+      animation: book-page-in 400ms ease-out 360ms both;
+    }
+  }
+}

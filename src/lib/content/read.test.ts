@@ -1,5 +1,7 @@
 import { describe, expect, it } from "vitest";
 import {
+  canonGenre,
+  spineSize,
   arcsWithIdeas,
   claimSourceIds,
   groupByGenre,
@@ -90,5 +92,32 @@ describe("claimSourceIds", () => {
       },
     ] as Claim[];
     expect(claimSourceIds(claims)).toEqual(["a", "b", "c"]);
+  });
+});
+
+describe("the shelf", () => {
+  it("puts every book in its genre", () => {
+    expect(canonGenre("Gen")).toBe("law");
+    expect(canonGenre("Deut")).toBe("law");
+    expect(canonGenre("Josh")).toBe("history");
+    expect(canonGenre("Esth")).toBe("history");
+    expect(canonGenre("Job")).toBe("wisdom");
+    expect(canonGenre("Song")).toBe("wisdom");
+    expect(canonGenre("Lam")).toBe("prophets");
+    expect(canonGenre("Mal")).toBe("prophets");
+    expect(canonGenre("Acts")).toBe("gospels-acts");
+    expect(canonGenre("Rom")).toBe("letters");
+    expect(canonGenre("Jude")).toBe("letters");
+    expect(canonGenre("Rev")).toBe("apocalypse");
+  });
+
+  it("sizes spines by length, within bounds", () => {
+    const jude = spineSize(1);
+    const mark = spineSize(16);
+    const psalms = spineSize(150);
+    expect(jude.height).toBeLessThan(mark.height);
+    expect(mark.height).toBeLessThan(psalms.height);
+    expect(psalms).toEqual({ height: 15, width: 3.75 });
+    expect(spineSize(500)).toEqual(psalms);
   });
 });

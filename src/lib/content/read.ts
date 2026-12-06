@@ -18,6 +18,35 @@ export const GENRE_LABEL: Record<Genre, string> = {
   apocalypse: "Apocalypse",
 };
 
+/** Where each genre starts in the canon: every book up to the next start belongs to it. */
+const GENRE_STARTS: ReadonlyArray<[osis: string, genre: Genre]> = [
+  ["Gen", "law"],
+  ["Josh", "history"],
+  ["Job", "wisdom"],
+  ["Isa", "prophets"],
+  ["Matt", "gospels-acts"],
+  ["Rom", "letters"],
+  ["Rev", "apocalypse"],
+];
+
+/** The shelf genre of any of the 66 books, written in Myrtle or not. */
+export function canonGenre(osis: string): Genre {
+  const i = bookIndex(osis);
+  let genre: Genre = "law";
+  for (const [start, g] of GENRE_STARTS) if (i >= bookIndex(start)) genre = g;
+  return genre;
+}
+
+/**
+ * A spine's size on the Read shelf, in rem: taller and thicker for longer
+ * books (by chapters, on a square-root scale so Psalms doesn't dwarf Jude).
+ */
+export function spineSize(chapters: number): { height: number; width: number } {
+  const t = Math.sqrt(Math.min(Math.max(chapters, 1), 150) / 150);
+  const round = (n: number) => Math.round(n * 100) / 100;
+  return { height: round(9.5 + t * 5.5), width: round(2.25 + t * 1.5) };
+}
+
 /** Books in canonical (Bible) order. */
 export function canonicalOrder<T extends Pick<Book, "osis">>(books: T[]): T[] {
   return [...books].sort((a, b) => bookIndex(a.osis) - bookIndex(b.osis));

@@ -62,6 +62,7 @@ export default async function Page({ params }: PageProps<"/read/[book]">) {
     ["Audience", book.context.audience],
     ["Setting", book.context.setting],
     ["Date", book.context.date],
+    ["Earliest copies", book.context.manuscripts],
   ] as const;
   const contextClaims = contextRows.flatMap(([, c]) => (c ? [c] : []));
   const sources = sourcesById(claimSourceIds(contextClaims));

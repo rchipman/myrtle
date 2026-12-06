@@ -214,6 +214,8 @@ export const Book = z.object({
     audience: Claim.optional(),
     setting: Claim.optional(),
     date: Claim,
+    /** The oldest surviving copies of the text: scrolls, papyri, codices. */
+    manuscripts: Claim.optional(),
   }),
   storyPlace: z.string(), // where it fits in the grand story
   readingMinutes: z.number().int().positive(),
