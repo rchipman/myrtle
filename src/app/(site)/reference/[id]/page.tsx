@@ -1,0 +1,124 @@
+import type { Metadata } from "next";
+import { notFound } from "next/navigation";
+import { ClaimLine } from "@/components/myrtle/claim-line";
+import { DraftTag } from "@/components/myrtle/draft-tag";
+import { ReadingSurface } from "@/components/myrtle/reading-surface";
+import { SourcesList } from "@/components/myrtle/sources-list";
+import { Breadcrumb } from "@/components/shell/breadcrumb";
+import { formatRef, isValidRef } from "@/lib/bible/reference";
+import { claimSourceIds } from "@/lib/content/read";
+import {
+  sourcesById,
+  visibleReference,
+  visibleReferenceEntry,
+} from "@/lib/content/site-content";
+import {
+  describeModern,
+  rangeSentence,
+  THEN_NOW_KIND_LABEL,
+} from "@/lib/then-now";
+
+/** With Cache Components a dynamic route needs at least one param; a placeholder 404s. */
+export function generateStaticParams() {
+  const params = visibleReference().map((t) => ({ id: t.id }));
+  return params.length > 0 ? params : [{ id: "__none__" }];
+}
+
+export async function generateMetadata({
+  params,
+}: PageProps<"/reference/[id]">): Promise<Metadata> {
+  const entry = visibleReferenceEntry((await params).id);
+  return entry
+    ? { title: `${entry.term} · Then & Now`, description: entry.summary }
+    : {};
+}
+
+/** The page depends wholly on the URL; opting out lets `notFound()` return a real 404. */
+export const instant = false;
+
+const HEADING =
+  "mb-3 font-sans text-xs font-semibold tracking-[0.14em] text-fg-muted uppercase";
+
+export default async function Page({ params }: PageProps<"/reference/[id]">) {
+  const entry = visibleReferenceEntry((await params).id);
+  if (!entry) notFound();
+
+  const modern = entry.modern && describeModern(entry.modern);
+  const sources = sourcesById(claimSourceIds(entry.claims));
+
+  return (
+    <div className="pb-16">
+      <Breadcrumb items={[{ label: "Then & Now" }, { label: entry.term }]} />
+
+      <article className="mt-6 max-w-3xl">
+        <ReadingSurface>
+          <header>
+            <p className="flex flex-wrap items-center gap-x-2 gap-y-1 font-sans text-xs font-medium tracking-[0.14em] text-fg-muted uppercase">
+              <span>Then &amp; Now · {THEN_NOW_KIND_LABEL[entry.kind]}</span>
+              {entry.status === "draft" && <DraftTag />}
+            </p>
+            <h1 className="mt-2 font-read text-read-3 leading-read-tight font-medium text-balance first-letter:uppercase">
+              {entry.term}
+            </h1>
+            <p className="mt-3 font-sans text-base text-fg-muted">
+              {entry.summary}
+            </p>
+          </header>
+
+          {modern && (
+            <dl className="mt-6 rounded-xl border border-rule bg-surface p-4 font-sans">
+              <dt className="text-xs tracking-[0.12em] text-fg-muted uppercase">
+                Today, about
+              </dt>
+              <dd className="mt-1 font-read text-2xl leading-snug">
+                {modern.assumed}
+              </dd>
+              {modern.range && (
+                <dd className="mt-1 text-sm text-fg-muted">
+                  {rangeSentence(modern.range)}
+                </dd>
+              )}
+            </dl>
+          )}
+
+          <div className="prose-myrtle mt-6">
+            {entry.body.map((text, i) => (
+              <p key={i}>{text}</p>
+            ))}
+          </div>
+        </ReadingSurface>
+
+        {entry.claims.length > 0 && (
+          <section aria-labelledby="how-we-know" className="mt-10">
+            <h2 id="how-we-know" className={HEADING}>
+              How we know
+            </h2>
+            <div className="space-y-4">
+              {entry.claims.map((c) => (
+                <ClaimLine key={c.text} claim={c} />
+              ))}
+            </div>
+            {sources.length > 0 && (
+              <div className="mt-5 border-t border-rule pt-4">
+                <SourcesList sources={sources} />
+              </div>
+            )}
+          </section>
+        )}
+
+        {entry.refs.length > 0 && (
+          <section aria-labelledby="passages" className="mt-10">
+            <h2 id="passages" className={HEADING}>
+              Where it comes up
+            </h2>
+            <ul className="flex flex-wrap gap-x-4 gap-y-1 font-sans text-sm">
+              {entry.refs.map((r) => (
+                <li key={r}>{isValidRef(r) ? formatRef(r) : r}</li>
+              ))}
+            </ul>
+          </section>
+        )}
+      </article>
+    </div>
+  );
+}
