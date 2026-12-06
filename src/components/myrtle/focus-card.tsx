@@ -107,33 +107,24 @@ export function FocusCard({
   }, []);
 
   const { count, at, select, shortFrom, part } = progress;
-  const bar = (filled: boolean) => (
+  // One segment: filled to `fill` (0 to 1), growing from the left.
+  const bar = (fill: number) => (
     <span className="block h-1 w-full overflow-hidden rounded-full bg-rule group-hover:bg-rule-strong">
       <span
-        className={cn(
-          "block h-full origin-left rounded-full bg-ink transition-transform duration-500 ease-out motion-reduce:transition-none",
-          arrived && filled ? "scale-x-100" : "scale-x-0",
-        )}
+        className="block h-full origin-left rounded-full bg-ink transition-transform duration-500 ease-out motion-reduce:transition-none"
+        style={{ transform: `scaleX(${arrived ? fill : 0})` }}
       />
     </span>
   );
+  // The step being read through with parts inside it stays one segment,
+  // filled part of the way, with a dot under it for each part.
   const segment = (i: number) => {
-    if (!part || i !== at) return bar(i <= at);
-    const parts = Array.from({ length: part.count }, (_, j) => j);
+    if (!part || i !== at) return bar(i <= at ? 1 : 0);
     return (
       <span className="relative block w-full">
-        <span className="flex gap-0.5">
-          {parts.map((j) => (
-            <span key={j} className="flex-1">
-              {bar(j <= part.at)}
-            </span>
-          ))}
-        </span>
-        <span
-          aria-hidden
-          className="absolute inset-x-0 top-full mt-1 flex gap-0.5"
-        >
-          {parts.map((j) => (
+        {bar((part.at + 1) / part.count)}
+        <span aria-hidden className="absolute inset-x-0 top-full mt-1 flex">
+          {Array.from({ length: part.count }, (_, j) => (
             <span key={j} className="flex flex-1 justify-center">
               <span
                 className={cn(
