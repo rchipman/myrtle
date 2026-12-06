@@ -34,6 +34,41 @@ export type Segment = string | { text: string; entry: string };
  */
 export type Mention = { key: string; forms: string[] };
 
+/** Dates ride in them too, their entry "~" and the date as written ("~AD 70"). */
+const DATE = "~";
+export const isDate = (entry: string) => entry.startsWith(DATE);
+
+/**
+ * A year or a span of years with its era: "AD 70", "550 BC", "20 or 19 BC",
+ * "AD 65-70", "550–330 BC", "AD 26 to 36". "About" stays outside the mark.
+ */
+const DATE_PATTERN =
+  /(?<![\p{L}\p{N}])(?:AD\s?(\d{1,4})(?:\s?(?:[-–]|or|to)\s?(\d{1,4}))?|(\d{1,4})(?:\s?(?:[-–]|or|to)\s?(\d{1,4}))?\s?BC)(?![\p{L}\p{N}])/gu;
+
+/** Every date in `text`, left to right. */
+export function findDates(text: string): TermMatch[] {
+  return [...text.matchAll(DATE_PATTERN)].map((m) => ({
+    start: m.index,
+    end: m.index + m[0].length,
+    entry: DATE + m[0],
+  }));
+}
+
+/**
+ * How long ago a date was, from `now` (a year AD): the nearest and furthest
+ * ends of its span. There is no year 0, so 1 BC is followed by AD 1.
+ */
+export function yearsAgo(
+  date: string,
+  now: number,
+): { era: "AD" | "BC"; near: number; far: number } {
+  const text = date.startsWith(DATE) ? date.slice(DATE.length) : date;
+  const era = text.startsWith("AD") ? "AD" : "BC";
+  const years = (text.match(/\d{1,4}/g) ?? []).map(Number);
+  const ago = years.map((y) => (era === "AD" ? now - y : now + y - 1));
+  return { era, near: Math.min(...ago), far: Math.max(...ago) };
+}
+
 /** Mentions ride in the same segments as terms, their entry prefixed with "@". */
 const MENTION = "@";
 export const isMention = (entry: string) => entry.startsWith(MENTION);
@@ -131,9 +166,22 @@ export function toSegments(text: string, matches: TermMatch[]): Segment[] {
   return out;
 }
 
+/** Terms and dates together, left to right, the longest first where they overlap. */
+function marksIn(text: string, entries: ChipEntry[]): TermMatch[] {
+  const all = [...findTerms(text, entries), ...findDates(text)].sort(
+    (a, b) => a.start - b.start || b.end - a.end,
+  );
+  const out: TermMatch[] = [];
+  for (const c of all) {
+    const last = out.at(-1);
+    if (!last || c.start >= last.end) out.push(c);
+  }
+  return out;
+}
+
 /**
  * Chip a run of paragraphs (an idea's body, then its "Go deeper" layer) so each
- * entry is chipped only at its first match across all of them.
+ * entry (and each date) is chipped only at its first match across all of them.
  */
 export function chipParagraphs(
   paragraphs: string[],
@@ -143,7 +191,7 @@ export function chipParagraphs(
   const entries = [...terms, ...mentions.map(mentionEntry)];
   const seen = new Set<string>();
   return paragraphs.map((text) => {
-    const first = findTerms(text, entries).filter((m) => {
+    const first = marksIn(text, entries).filter((m) => {
       if (seen.has(m.entry)) return false;
       seen.add(m.entry);
       return true;
@@ -156,7 +204,9 @@ export function chipParagraphs(
 export function chippedEntries(paragraphs: Segment[][]): string[] {
   return paragraphs.flatMap((p) =>
     p.flatMap((s) =>
-      typeof s === "string" || isMention(s.entry) ? [] : [s.entry],
+      typeof s === "string" || isMention(s.entry) || isDate(s.entry)
+        ? []
+        : [s.entry],
     ),
   );
 }
@@ -316,6 +366,7 @@ export const THEN_NOW_KIND_LABEL: Record<ThenNow["kind"], string> = {
   time: "Time",
   role: "Role",
   custom: "Custom",
+  word: "Word",
 };
 
 /** "Estimates range from 8–10 a.m." — one full stop, even after "a.m.". */

@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { DatedText } from "./date-chip";
 import { BookArt } from "./book-art";
 import { CertaintyBadge } from "./certainty-badge";
 import { DraftTag } from "./draft-tag";
@@ -52,7 +53,7 @@ export function BookSpread({ book }: { book: OpenBook }) {
                   <CertaintyBadge level={c.certainty} compact />
                 </dt>
                 <dd className="mt-1 font-reading text-[1.0625rem] leading-relaxed text-ink">
-                  {c.text}
+                  <DatedText text={c.text} />
                 </dd>
               </div>
             </div>

@@ -1,0 +1,30 @@
+{
+  "id": "altar",
+  "kind": "word",
+  "term": "altar",
+  "forms": ["altars", "Altar"],
+  "summary": "A raised place of earth or stones where offerings were made to God. Noah builds one after the flood, and Abram at his stops in Canaan.",
+  "body": [
+    "An altar was a raised place, often a heap of earth or uncut stones, where people made offerings to God. After the flood Noah built an altar and offered burnt offerings on it (Genesis 8:20).",
+    "Abram marks the land God promised by building altars as he goes, first at Shechem and then between Bethel and Ai (Genesis 12:7-8). Later, Israel's law asks for an altar of earth, or of stones left uncut (Exodus 20:24-25)."
+  ],
+  "refs": ["Gen 8:20", "Gen 12:7-8", "Exod 20:24-25"],
+  "claims": [
+    {
+      "text": "Noah built an altar after the flood, and Abram built altars at Shechem and near Bethel.",
+      "certainty": "scripture",
+      "refs": ["Gen 8:20", "Gen 12:7-8"]
+    },
+    {
+      "text": "Israel's law called for an altar of earth, or of uncut stones.",
+      "certainty": "scripture",
+      "refs": ["Exod 20:24-25"]
+    },
+    {
+      "text": "An altar is a platform for presenting religious offerings and sacrifices.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-altar"]
+    }
+  ],
+  "status": "draft"
+}

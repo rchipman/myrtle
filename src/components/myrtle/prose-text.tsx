@@ -1,6 +1,7 @@
 import type { ReactNode } from "react";
 import { emphasise, markDialogue } from "@/lib/emphasis";
-import { isMention, mentionKey, type Segment } from "@/lib/then-now";
+import { isDate, isMention, mentionKey, type Segment } from "@/lib/then-now";
+import { DateChip } from "./date-chip";
 import { MentionChip, type MentionView } from "./mention-chip";
 import { ThenNowChip, type ThenNowView } from "./then-now-chip";
 
@@ -29,6 +30,14 @@ export function ProseText({
     r.strong ? "key-phrase" : r.dialogue ? "dialogue" : "";
   const render = (s: Segment, key: number): ReactNode => {
     if (typeof s === "string") return s;
+    if (isDate(s.entry))
+      return (
+        <DateChip
+          key={key}
+          text={s.text}
+          popId={`${idPrefix}-d-${s.text.replace(/\W+/g, "-")}`}
+        />
+      );
     if (isMention(s.entry)) {
       const key = mentionKey(s.entry);
       const m = mentions?.get(key);

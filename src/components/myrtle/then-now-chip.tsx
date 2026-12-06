@@ -3,6 +3,7 @@ import type { CSSProperties } from "react";
 import {
   Clock,
   Coins,
+  BookA,
   Handshake,
   Ruler,
   UsersRound,
@@ -35,6 +36,7 @@ const KIND_ICON = {
   time: Clock,
   role: UsersRound,
   custom: Handshake,
+  word: BookA,
 } satisfies Record<ThenNow["kind"], unknown>;
 
 /** "About 9 a.m." / "About 45 cm (18 in)": the value conversions assume. */

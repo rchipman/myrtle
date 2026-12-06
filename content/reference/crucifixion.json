@@ -1,0 +1,33 @@
+{
+  "id": "crucifixion",
+  "kind": "word",
+  "term": "crucify",
+  "forms": [
+    "crucifies",
+    "crucified",
+    "crucifying",
+    "crucifixion",
+    "Crucify",
+    "Crucified",
+    "Crucifixion"
+  ],
+  "summary": "Execution by fixing a person to a wooden cross to die slowly in public. It is how the Romans put Jesus to death.",
+  "body": [
+    "Crucifixion was execution by tying or nailing a person to a wooden cross or stake and leaving them to die, which could take hours or days. It was meant to be slow, public and shameful.",
+    "The crowd shouts “Crucify Him!”, Pilate hands Jesus over, and Roman soldiers crucify him with two robbers at the third hour (Mark 15:13-27). Paul's letters make this shameful death the centre of the message."
+  ],
+  "refs": ["Mark 15:13-27", "Rom 6:6"],
+  "claims": [
+    {
+      "text": "Pilate handed Jesus over to be crucified, and the soldiers crucified him between two robbers.",
+      "certainty": "scripture",
+      "refs": ["Mark 15:13-27"]
+    },
+    {
+      "text": "Crucifixion is a method of execution in which the condemned is tied or nailed to a cross or stake and left to hang until death.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-crucifixion"]
+    }
+  ],
+  "status": "draft"
+}

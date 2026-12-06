@@ -1,0 +1,30 @@
+{
+  "id": "apostle",
+  "kind": "word",
+  "term": "apostle",
+  "forms": ["apostles", "Apostle", "Apostles"],
+  "summary": "One who is sent with a message. Jesus chose twelve and sent them out to preach; Paul calls himself the apostle to the Gentiles.",
+  "body": [
+    "The Greek word means someone sent off, an envoy. Jesus chose twelve and “designated as apostles” to be with him and to be sent out to preach (Mark 3:14).",
+    "Paul was not one of the Twelve, but he opens Romans by calling himself “called to be an apostle,” and later “the apostle to the Gentiles” (Romans 1:1; 11:13)."
+  ],
+  "refs": ["Mark 3:14", "Mark 6:30", "Rom 1:1", "Rom 11:13"],
+  "claims": [
+    {
+      "text": "Jesus designated twelve as apostles, to be with him and to be sent out to preach.",
+      "certainty": "scripture",
+      "refs": ["Mark 3:14"]
+    },
+    {
+      "text": "Paul calls himself an apostle, and the apostle to the Gentiles.",
+      "certainty": "scripture",
+      "refs": ["Rom 1:1", "Rom 11:13"]
+    },
+    {
+      "text": "The word apostle comes from the Greek apostolos, one who is sent off.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-apostle"]
+    }
+  ],
+  "status": "draft"
+}

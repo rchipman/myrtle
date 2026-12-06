@@ -1,0 +1,38 @@
+{
+  "id": "baptism",
+  "kind": "word",
+  "term": "baptism",
+  "forms": [
+    "baptize",
+    "baptized",
+    "baptizes",
+    "baptizing",
+    "baptisms",
+    "Baptism",
+    "Baptized"
+  ],
+  "summary": "Washing in water as a sign. John baptized people who turned from their sins, Jesus was baptized by him, and Christians baptize new believers.",
+  "body": [
+    "To baptize is to wash or dip in water. John the Baptist preached “a baptism of repentance for the forgiveness of sins,” and people came from all over Judea to be baptized by him in the Jordan (Mark 1:4-5). Jesus was baptized by John too (Mark 1:9).",
+    "For Paul, baptism joins a believer to Jesus' death and new life: buried with him, to walk in newness of life (Romans 6:3-4). Churches still baptize, some by pouring or sprinkling, some by going under the water."
+  ],
+  "refs": ["Mark 1:4-9", "Rom 6:3-4"],
+  "claims": [
+    {
+      "text": "John preached a baptism of repentance and baptized people, Jesus among them, in the Jordan.",
+      "certainty": "scripture",
+      "refs": ["Mark 1:4-9"]
+    },
+    {
+      "text": "Paul describes baptism as being buried with Christ and raised to new life.",
+      "certainty": "scripture",
+      "refs": ["Rom 6:3-4"]
+    },
+    {
+      "text": "Baptism is a Christian rite of initiation with water, by sprinkling, pouring or immersion.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-baptism"]
+    }
+  ],
+  "status": "draft"
+}

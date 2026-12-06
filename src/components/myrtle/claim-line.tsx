@@ -1,4 +1,5 @@
 import { CertaintyBadge } from "./certainty-badge";
+import { DatedText } from "./date-chip";
 import { formatRef, isValidRef } from "@/lib/bible/reference";
 import type { Claim } from "@/lib/content/schema";
 
@@ -20,7 +21,7 @@ export function ClaimLine({ claim }: { claim: Claim }) {
         )}
       </p>
       <p className="mt-2 font-reading text-[1.0625rem] leading-relaxed text-ink">
-        {claim.text}
+        <DatedText text={claim.text} />
       </p>
       {claim.positions.length > 0 && (
         <dl className="mt-3 space-y-3 border-l-2 border-rule pl-4">
@@ -30,7 +31,7 @@ export function ClaimLine({ claim }: { claim: Claim }) {
                 {p.label}
               </dt>
               <dd className="mt-0.5 font-reading text-base leading-relaxed text-ink-muted">
-                {p.text}
+                <DatedText text={p.text} />
               </dd>
             </div>
           ))}

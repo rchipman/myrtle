@@ -1,0 +1,30 @@
+{
+  "id": "ransom",
+  "kind": "word",
+  "term": "ransom",
+  "forms": ["ransoms", "ransomed", "Ransom"],
+  "summary": "The price paid to set a captive or slave free. Jesus says he came “to give His life as a ransom for many.”",
+  "body": [
+    "A ransom is the price paid to free someone held captive or in slavery. Israel's law let a relative buy back a family member who had sold himself into slavery (Leviticus 25:47-49).",
+    "Jesus uses the word of his own death: he came “to serve, and to give His life as a ransom for many” (Mark 10:45)."
+  ],
+  "refs": ["Lev 25:47-49", "Mark 10:45"],
+  "claims": [
+    {
+      "text": "A relative could redeem a family member sold into slavery.",
+      "certainty": "scripture",
+      "refs": ["Lev 25:47-49"]
+    },
+    {
+      "text": "Jesus says he came to give his life as a ransom for many.",
+      "certainty": "scripture",
+      "refs": ["Mark 10:45"]
+    },
+    {
+      "text": "A ransom is a sum paid to secure a captive's freedom.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-ransom"]
+    }
+  ],
+  "status": "draft"
+}

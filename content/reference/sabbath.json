@@ -1,0 +1,30 @@
+{
+  "id": "sabbath",
+  "kind": "word",
+  "term": "Sabbath",
+  "forms": ["Sabbaths", "sabbath"],
+  "summary": "The seventh day, set apart for rest from work and kept holy to God. Jesus says “the Sabbath was made for man, not man for the Sabbath.”",
+  "body": [
+    "The Sabbath is the seventh day of the week (from Friday sunset to Saturday sunset), when Israel stopped all work and kept the day holy. The commandment ties it to creation, when God rested on the seventh day (Exodus 20:8-11; Genesis 2:2-3).",
+    "In Mark, Jesus is challenged for healing and for letting his disciples pick grain on the Sabbath. He answers, “The Sabbath was made for man, not man for the Sabbath” (Mark 2:27)."
+  ],
+  "refs": ["Gen 2:2-3", "Exod 20:8-11", "Mark 2:23-28"],
+  "claims": [
+    {
+      "text": "The Sabbath commandment forbids work on the seventh day, because God rested on the seventh day of creation.",
+      "certainty": "scripture",
+      "refs": ["Exod 20:8-11", "Gen 2:2-3"]
+    },
+    {
+      "text": "Jesus says the Sabbath was made for man.",
+      "certainty": "scripture",
+      "refs": ["Mark 2:27"]
+    },
+    {
+      "text": "The Sabbath is a day set aside for rest and worship in the Abrahamic religions.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-sabbath"]
+    }
+  ],
+  "status": "draft"
+}

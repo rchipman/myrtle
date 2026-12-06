@@ -3,6 +3,8 @@ import { join } from "node:path";
 import { describe, expect, it } from "vitest";
 import { ModernValue, ThenNow } from "./content/schema";
 import {
+  findDates,
+  yearsAgo,
   chipParagraphs,
   chippedEntries,
   clockRange,
@@ -166,6 +168,50 @@ describe("chipParagraphs", () => {
     expect(segs.map((s) => (typeof s === "string" ? s : s.text)).join("")).toBe(
       text,
     );
+  });
+});
+
+describe("dates", () => {
+  const dates = (t: string) => findDates(t).map((m) => t.slice(m.start, m.end));
+  it("finds years and spans with their era, leaving 'about' outside", () => {
+    expect(
+      dates(
+        "In AD 70 the temple fell; about 550–330 BC; around 20 or 19 BC; AD 65-70; AD 26 to 36.",
+      ),
+    ).toEqual([
+      "AD 70",
+      "550–330 BC",
+      "20 or 19 BC",
+      "AD 65-70",
+      "AD 26 to 36",
+    ]);
+  });
+  it("leaves numbers without an era, and words that contain AD or BC", () => {
+    expect(dates("Forty days. ADAM, ABC 12, the 12 BCs, BAD 70")).toEqual([]);
+  });
+  it("counts years ago with no year 0", () => {
+    expect(yearsAgo("AD 70", 2026)).toEqual({
+      era: "AD",
+      near: 1956,
+      far: 1956,
+    });
+    expect(yearsAgo("1 BC", 2026)).toEqual({
+      era: "BC",
+      near: 2026,
+      far: 2026,
+    });
+    expect(yearsAgo("~550–330 BC", 2026)).toEqual({
+      era: "BC",
+      near: 2355,
+      far: 2575,
+    });
+  });
+  it("marks a date once per idea, and never as a Then & Now entry", () => {
+    const paras = chipParagraphs(["In AD 70, and again AD 70.", "AD 70."], []);
+    expect(paras.flat().filter((s) => typeof s !== "string")).toEqual([
+      { text: "AD 70", entry: "~AD 70" },
+    ]);
+    expect(chippedEntries(paras)).toEqual([]);
   });
 });
 

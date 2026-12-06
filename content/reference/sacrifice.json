@@ -1,0 +1,25 @@
+{
+  "id": "sacrifice",
+  "kind": "word",
+  "term": "sacrifice",
+  "forms": ["sacrifices", "sacrificed", "sacrificing", "Sacrifice"],
+  "summary": "Something given up to God, often an animal killed and burned on an altar. The New Testament uses it for Jesus' death and for a life given to God.",
+  "body": [
+    "A sacrifice is something offered to God, most often an animal killed and burned on an altar, or grain, wine or oil. God tests Abraham by asking him to sacrifice his son Isaac, and then provides a ram instead (Genesis 22).",
+    "The New Testament takes up the word. Paul calls Jesus “an atoning sacrifice” (Romans 3:25) and urges believers to offer their bodies “as living sacrifices” (Romans 12:1). A scribe agrees with Jesus that loving God and neighbour matter more than all sacrifices (Mark 12:33)."
+  ],
+  "refs": ["Gen 22:1-14", "Mark 12:33", "Rom 3:25", "Rom 12:1"],
+  "claims": [
+    {
+      "text": "God asked Abraham to sacrifice Isaac and provided a ram in his place.",
+      "certainty": "scripture",
+      "refs": ["Gen 22:1-14"]
+    },
+    {
+      "text": "Paul calls Jesus an atoning sacrifice and urges believers to be living sacrifices.",
+      "certainty": "scripture",
+      "refs": ["Rom 3:25", "Rom 12:1"]
+    }
+  ],
+  "status": "draft"
+}

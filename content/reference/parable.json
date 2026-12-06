@@ -1,0 +1,25 @@
+{
+  "id": "parable",
+  "kind": "word",
+  "term": "parable",
+  "forms": ["parables", "Parable", "Parables"],
+  "summary": "A short story or comparison from everyday life, told to teach. In Mark, Jesus teaches the crowds “many things in parables.”",
+  "body": [
+    "A parable is a short story or picture drawn from ordinary life, a farmer sowing, a lamp, a mustard seed, that carries a lesson about God. “He taught them many things in parables” (Mark 4:2).",
+    "In Mark the parables both show and hide. Jesus explains them privately to his disciples, and says they keep outsiders from understanding (Mark 4:10-12, 33-34)."
+  ],
+  "refs": ["Mark 4:2", "Mark 4:10-12", "Mark 4:33-34"],
+  "claims": [
+    {
+      "text": "Jesus taught the crowds in parables and explained them privately to his disciples.",
+      "certainty": "scripture",
+      "refs": ["Mark 4:2", "Mark 4:33-34"]
+    },
+    {
+      "text": "A parable is a short teaching story with human characters, unlike a fable.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-parable"]
+    }
+  ],
+  "status": "draft"
+}

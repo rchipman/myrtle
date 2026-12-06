@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { DatedText } from "@/components/myrtle/date-chip";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ArrowRight, BookOpen } from "lucide-react";
@@ -192,7 +193,7 @@ export default async function Page({ params }: PageProps<"/read/[book]">) {
                   <CertaintyBadge level={claim.certainty} compact />
                 </dt>
                 <dd className="mt-1.5 font-reading text-base leading-relaxed text-ink">
-                  {claim.text}
+                  <DatedText text={claim.text} />
                 </dd>
               </div>
             </div>
@@ -222,7 +223,7 @@ export default async function Page({ params }: PageProps<"/read/[book]">) {
                           {p.label}
                         </dt>
                         <dd className="mt-0.5 font-reading text-base leading-relaxed text-ink-muted">
-                          {p.text}
+                          <DatedText text={p.text} />
                         </dd>
                       </div>
                     ))}

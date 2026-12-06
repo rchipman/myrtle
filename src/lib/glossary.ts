@@ -24,6 +24,7 @@ export const GLOSSARY_GROUPS = [
   "Concepts",
   "Measures and money",
   "Roles and customs",
+  "Words",
 ] as const;
 export type GlossaryGroup = (typeof GLOSSARY_GROUPS)[number];
 
@@ -61,6 +62,7 @@ const TERM_GROUP: Record<ThenNow["kind"], GlossaryGroup> = {
   time: "Measures and money",
   role: "Roles and customs",
   custom: "Roles and customs",
+  word: "Words",
 };
 
 /** The anchor for an entity or term, so other pages can link straight to it. */
@@ -102,7 +104,14 @@ export function glossaryEntries(): GlossaryEntry[] {
     label: THEN_NOW_KIND_LABEL[t.kind],
     // "cubit" → "Cubit": the list is alphabetical by its first letter
     name: t.term.charAt(0).toUpperCase() + t.term.slice(1),
-    aliases: t.forms,
+    // "Birthright" (a form for the start of a sentence) is not another name
+    aliases: [
+      ...new Map(
+        t.forms
+          .filter((f) => f.toLowerCase() !== t.term.toLowerCase())
+          .map((f) => [f.toLowerCase(), f]),
+      ).values(),
+    ],
     summary: t.summary,
     more: `/reference/${t.id}`,
     appears: [],

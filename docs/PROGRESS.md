@@ -99,10 +99,10 @@ Nothing is pushed since the last push. The repo is at github.com/rchipman/myrtle
 
 1. **Sprig in the medallions:** done. The sprig stands left of the letter in every medallion; small portraits use a face crop.
 2. **Glossary:** done, at /glossary (linked from Read and the footer).
-3. **Mentions in the text:** done for tagged people, places, objects and concepts (dashed underline, card with portrait, links to the glossary); measures, money, time and roles were already marked by Then & Now. Still to do: dates, and unusual vocabulary (needs a word list).
+3. **Mentions in the text:** done. Tagged people, places, objects and concepts get a dashed underline and a card (portrait, links to the glossary); measures, money, time and roles were already marked by Then & Now. Unusual words are a new Then & Now kind, "word" (21 drafted: altar, baptism, Sabbath, Son of Man and so on; need Rob's content review). Dates ("AD 70", "550–330 BC") are marked in prose and in the claims of "Before you read" and Evidence, with a card saying how long ago that was and what BC and AD mean.
 
 3b. **Pronunciation and original names:** done (respelling, a speaker button using the browser's voice, Hebrew/Greek with transliteration and meaning) for all 38 people and 23 places. Drafted by Claude: needs Rob's content review. Real recorded audio would need spend approval.
 
-**Where I stopped (2026-12-06):** Atlas journeys now step through stop by stop (Prev, Next, arrow keys, Play; `&stop=n` links), committed and pushed. The Atlas (item 4) is functionally complete (map, timeline, See it, journeys). Awaiting Rob's content review of the four drafted journeys (content/journeys/), along with places, eras and pronunciations. Next in M3: dates and vocabulary in the mention cards (item 3 remainder).
+**Where I stopped (2026-12-06):** M3 item 3 is finished: unusual words (21 drafted "word" entries, a Words filter in the glossary) and dates (a date card on every "AD 70" or "20 or 19 BC" in prose and claims), committed and pushed. Awaiting Rob's content review of the word entries, the four journeys, places, eras and pronunciations. M3 items 1 to 4 are now all functionally done.
 
 4. **The Atlas** (done: map, pins, panel, era timeline, See it, journeys with step-through; content awaiting review): map and time, place pins, routes, and the "See it" moments the Path sessions already point at. A paid map service or key needs Rob first.

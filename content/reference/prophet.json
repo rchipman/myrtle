@@ -1,0 +1,32 @@
+{
+  "id": "prophet",
+  "kind": "word",
+  "term": "prophet",
+  "forms": [
+    "prophets",
+    "prophecy",
+    "prophesy",
+    "prophesied",
+    "Prophet",
+    "Prophets"
+  ],
+  "summary": "Someone God sends to speak his message to people and kings. Jesus says a prophet is without honour in his own hometown.",
+  "body": [
+    "A prophet speaks for God, bringing his word to the people, and often to kings who did not want to hear it. Moses promised God would raise up a prophet like him (Deuteronomy 18:18).",
+    "Much of what prophets say is warning and promise about their own day, not prediction. Jesus is called a prophet, and says one is not honoured in his hometown (Mark 6:4, 15)."
+  ],
+  "refs": ["Deut 18:18", "Mark 6:4", "Mark 6:15"],
+  "claims": [
+    {
+      "text": "God promised to raise up a prophet who would speak his words, and Jesus says a prophet is without honour at home.",
+      "certainty": "scripture",
+      "refs": ["Deut 18:18", "Mark 6:4"]
+    },
+    {
+      "text": "A prophet is regarded as a messenger who delivers a divine being's message to people.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-prophet"]
+    }
+  ],
+  "status": "draft"
+}

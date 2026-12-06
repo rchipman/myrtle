@@ -418,6 +418,8 @@ export const THEN_NOW_KINDS = [
   "time",
   "role",
   "custom",
+  /** An unusual word a newcomer may not know ("birthright", "Abba"). */
+  "word",
 ] as const;
 
 /**
@@ -442,7 +444,7 @@ export type ModernValue = z.infer<typeof ModernValue>;
 
 /**
  * A Then & Now reference entry (content/reference/<id>.json): one ancient unit,
- * coin, hour, role or custom, explained in modern terms. Inline chips match its
+ * coin, hour, role, custom or unusual word, explained in modern terms. Inline chips match its
  * `term` and `forms` in content text and show `summary`.
  */
 export const ThenNow = z.object({

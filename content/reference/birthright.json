@@ -1,0 +1,30 @@
+{
+  "id": "birthright",
+  "kind": "word",
+  "term": "birthright",
+  "forms": ["birthrights", "Birthright"],
+  "summary": "What belonged to the firstborn son by right: a double share of the estate and the place of head of the family. Esau sells his for a bowl of stew.",
+  "body": [
+    "A birthright was what the firstborn son had a right to, chiefly a double share of his father's estate (Deuteronomy 21:17).",
+    "Esau comes in hungry from the field and trades his birthright to his younger twin Jacob for bread and lentil stew. Genesis sums it up: “Thus Esau despised his birthright” (Genesis 25:29-34)."
+  ],
+  "refs": ["Gen 25:29-34", "Deut 21:17"],
+  "claims": [
+    {
+      "text": "Esau sold his birthright to Jacob for bread and lentil stew.",
+      "certainty": "scripture",
+      "refs": ["Gen 25:29-34"]
+    },
+    {
+      "text": "The right of the firstborn included a double portion of his father's estate.",
+      "certainty": "scripture",
+      "refs": ["Deut 21:17"]
+    },
+    {
+      "text": "A birthright is what is due to a person by their birth or their order of birth.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-birthright"]
+    }
+  ],
+  "status": "draft"
+}
