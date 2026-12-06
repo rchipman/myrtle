@@ -105,3 +105,7 @@ export const BOOK_BY_OSIS: ReadonlyMap<string, BookInfo> = new Map(
 );
 export const bookIndex = (osis: string) =>
   BOOKS.findIndex((b) => b.osis === osis);
+
+/** A book's slug in Myrtle's ids: "genesis", "1-samuel", "song-of-songs". */
+export const bookSlug = (b: Pick<BookInfo, "name">) =>
+  b.name.toLowerCase().replace(/ /g, "-");

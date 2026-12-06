@@ -13,6 +13,7 @@ import {
   CORRUPT_BACKUP_KEY,
   _resetStoreForTests,
   getProgress,
+  markChapter,
   recordIdeaRead,
   recordQuizAnswer,
   saveReflection,
@@ -35,12 +36,20 @@ const NOTE = {
   at: 2500,
   day: "2026-12-01",
 };
+const CHAPTER = {
+  book: "ruth",
+  chapter: 4,
+  read: true,
+  at: 2600,
+  day: "2026-12-01",
+};
 const GOOD: ProgressState = {
   v: 1,
   reads: [READ],
   answers: [ANSWER],
   milestones: [],
   reflections: [NOTE],
+  chapters: [CHAPTER],
   lastViewed: {
     kind: "idea",
     id: "ruth/loyal",
@@ -170,6 +179,46 @@ describe("import", () => {
   });
 });
 
+describe("chapters", () => {
+  it("reads older values that have none", () => {
+    const old: Record<string, unknown> = { ...GOOD };
+    delete old.chapters;
+    expect(parseStored(JSON.stringify(old)).state.chapters).toEqual([]);
+  });
+  it("drops a bad mark and keeps the rest", () => {
+    const raw = JSON.stringify({
+      ...GOOD,
+      chapters: [
+        CHAPTER,
+        { ...CHAPTER, chapter: 0 },
+        { ...CHAPTER, book: "X" },
+      ],
+    });
+    expect(parseStored(raw).state.chapters).toEqual([CHAPTER]);
+  });
+  it("keeps the latest mark per chapter, order-independent", () => {
+    const unmark = { ...CHAPTER, read: false, at: 9000 };
+    const tie = { ...CHAPTER, read: false, at: CHAPTER.at };
+    const other: ProgressState = {
+      ...EMPTY_PROGRESS,
+      chapters: [unmark, { ...CHAPTER, chapter: 1 }],
+    };
+    const ab = mergeProgress(GOOD, other);
+    expect(ab).toEqual(mergeProgress(other, GOOD));
+    expect(ab.chapters).toHaveLength(2);
+    expect(ab.chapters.find((c) => c.chapter === 4)?.read).toBe(false);
+    const t = mergeProgress(GOOD, { ...EMPTY_PROGRESS, chapters: [tie] });
+    expect(t).toEqual(
+      mergeProgress({ ...EMPTY_PROGRESS, chapters: [tie] }, GOOD),
+    );
+    expect(t.chapters[0].read).toBe(true);
+  });
+  it("travels in export and import", () => {
+    const r = parseImportFile(toExportFile(GOOD, 0));
+    expect(r.ok && r.state.chapters).toEqual([CHAPTER]);
+  });
+});
+
 describe("store", () => {
   let data: Map<string, string>;
   beforeEach(() => {
@@ -212,6 +261,15 @@ describe("store", () => {
     expect(notes).toHaveLength(2);
     expect(notes[0].text).toBe("Second");
     expect(notes[1].text).toHaveLength(2000);
+  });
+  it("marks a chapter read and unmarks it", () => {
+    const at = new Date(2026, 11, 1, 9).getTime();
+    markChapter("ruth", 1, true, at);
+    markChapter("ruth", 2, true, at + 1000);
+    markChapter("ruth", 1, false, at + 2000);
+    const marks = getProgress().chapters;
+    expect(marks).toHaveLength(2);
+    expect(marks.find((c) => c.chapter === 1)?.read).toBe(false);
   });
   it("keeps a copy of unreadable data before overwriting it", () => {
     data.set(PROGRESS_KEY, "{broken");

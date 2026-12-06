@@ -289,9 +289,11 @@ export function journeyStations(): Station[] {
   return getContent().stations.filter(isVisible).map(unlocate);
 }
 
-/** Awards (drafts in development only); book and deep-dive awards only when those show. */
+/**
+ * Awards (drafts in development only). Every book of the Bible has one; deep
+ * dive and path awards show only when those do.
+ */
 export function journeyAwards(): Award[] {
-  const books = new Set(visibleBooks().map((b) => b.id));
   const dives = new Set(visibleDives().map((d) => d.id));
   const paths = new Set(
     journeyCatalog()
@@ -302,7 +304,6 @@ export function journeyAwards(): Award[] {
     .awards.filter(
       (a) =>
         isVisible(a) &&
-        (a.rule.type !== "book-complete" || books.has(a.rule.book)) &&
         (a.rule.type !== "deep-dive-complete" || dives.has(a.rule.dive)) &&
         (a.rule.type !== "path-complete" || paths.has(a.rule.path)),
     )

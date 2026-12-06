@@ -1,4 +1,5 @@
 "use client";
+import Link from "next/link";
 import { Check, Flame } from "lucide-react";
 import { useEffect, useRef, useState, type ReactNode } from "react";
 import { Button, ButtonLink } from "@/components/myrtle/button";
@@ -17,6 +18,8 @@ import {
   type QuestionView,
   type QuizView,
 } from "@/components/progress/quiz";
+import { bibleHref } from "@/lib/bible/bible-href";
+import { BOOKS, bookSlug } from "@/lib/bible/books";
 import { formatRef, isValidRef } from "@/lib/bible/reference";
 import type { Award } from "@/lib/content/schema";
 import { addDays, localDay, weekStart, type Day } from "@/lib/progress/dates";
@@ -30,6 +33,7 @@ import {
   questionKey,
   reachedKeys,
   XP,
+  type BibleBookProgress,
 } from "@/lib/progress/rules";
 import {
   combineProgress,
@@ -575,13 +579,20 @@ const AWARD_KIND: Record<Award["kind"], string> = {
 function Awards({ j, data }: { j: Journey; data: JourneyData }) {
   if (data.awards.length === 0) return null;
   const earned = new Set(j.earned.map((a) => a.id));
+  // Book awards get a full card once begun; the rest wait in a compact grid.
+  const begun = (a: Award) =>
+    a.rule.type !== "book-complete" ||
+    earned.has(a.id) ||
+    awardProgress(a.rule, j.facts).have > 0;
+  const cards = data.awards.filter(begun);
+  const waiting = data.awards.filter((a) => !begun(a));
   return (
     <section aria-labelledby="awards">
       <RuledHeading id="awards">Awards</RuledHeading>
       <ul className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-        {data.awards.map((a) => {
+        {cards.map((a) => {
           const got = earned.has(a.id);
-          const p = awardProgress(a.rule, j.facts, j.books);
+          const p = awardProgress(a.rule, j.facts);
           return (
             <li
               key={a.id}
@@ -612,7 +623,7 @@ function Awards({ j, data }: { j: Journey; data: JourneyData }) {
               <p className="mt-1 font-ui text-sm">{a.summary}</p>
               {!got && p.need > 0 && (
                 <p className="mt-2 font-ui text-xs text-ink-muted tabular-nums">
-                  {p.have} of {p.need}
+                  {bookStepsFor(a, j.bible) ?? `${p.have} of ${p.need}`}
                 </p>
               )}
               <Disclosure title="What it means" className="mt-4">
@@ -629,7 +640,61 @@ function Awards({ j, data }: { j: Journey; data: JourneyData }) {
           );
         })}
       </ul>
+      {waiting.length > 0 && <BookAwardsWaiting awards={waiting} />}
     </section>
+  );
+}
+
+/** "12 of 50 chapters · 3 of 9 key ideas · 4 of 20 questions right · reflection to write" */
+function bookSteps(b: BibleBookProgress | undefined): string {
+  if (!b) return "";
+  const steps = [`${b.chaptersRead} of ${b.chaptersTotal} chapters`];
+  if (b.ideasTotal) steps.push(`${b.ideasRead} of ${b.ideasTotal} key ideas`);
+  if (b.questionsTotal)
+    steps.push(`${b.mastered} of ${b.questionsTotal} questions right`);
+  steps.push(b.reflected ? "reflection written" : "reflection to write");
+  return steps.join(" · ");
+}
+
+const bookStepsFor = (a: Award, bible: BibleBookProgress[]) => {
+  const rule = a.rule;
+  return rule.type === "book-complete"
+    ? bookSteps(bible.find((b) => b.id === rule.book))
+    : null;
+};
+
+/**
+ * Book awards not yet begun, as a quiet grid of book names. Each opens the
+ * book in the Bible reader, where marking chapters read begins its award.
+ */
+function BookAwardsWaiting({ awards }: { awards: Award[] }) {
+  const books = new Map(BOOKS.map((b) => [bookSlug(b), b]));
+  const items = awards.flatMap((a) => {
+    const b = a.rule.type === "book-complete" && books.get(a.rule.book);
+    return b ? [{ award: a, book: b }] : [];
+  });
+  return (
+    <div className="mt-8">
+      <h3 className="type-ui-label">Books of the Bible</h3>
+      <p className="mt-1 max-w-prose font-ui text-sm text-ink-muted">
+        Every book has an award. Read all its chapters in the Bible reader,
+        finish any key ideas and quizzes Myrtle has for it, then write a short
+        reflection. {items.length} still to begin.
+      </p>
+      <ul className="mt-4 flex flex-wrap gap-2">
+        {items.map(({ award, book }) => (
+          <li key={award.id}>
+            <Link
+              href={bibleHref(book.osis, 1)}
+              title={`${award.title}: ${award.summary}`}
+              className="inline-flex min-h-9 items-center rounded-pill border border-dashed border-rule-strong px-3 font-ui text-sm text-ink-muted transition-colors hover:border-ink hover:text-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus"
+            >
+              {book.name}
+            </Link>
+          </li>
+        ))}
+      </ul>
+    </div>
   );
 }
 

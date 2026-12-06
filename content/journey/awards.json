@@ -98,14 +98,135 @@
       "type": "book-complete",
       "book": "genesis"
     },
-    "summary": "Read every key idea in Genesis.",
+    "summary": "Read all 50 chapters of Genesis and its key ideas, answer its quizzes, then reflect.",
     "meaning": [
       "Genesis runs from the first garden to a family settled in Egypt. At its center is a promise made to Abram under a night sky: more descendants than he could count."
     ],
+    "reflect": "Genesis runs from creation to a family in Egypt. Where did you see God keep his promises along the way?",
     "quote": {
       "ref": "Gen 15:5",
       "translation": "BSB",
       "text": "And the LORD took him outside and said, “Now look to the heavens and count the stars, if you are able.” Then He told him, “So shall your offspring be.”"
+    },
+    "status": "draft"
+  },
+  {
+    "id": "exodus-complete",
+    "title": "Be still",
+    "kind": "book",
+    "rule": {
+      "type": "book-complete",
+      "book": "exodus"
+    },
+    "summary": "Read all 40 chapters of Exodus and its key ideas, answer its quizzes, then reflect.",
+    "meaning": [
+      "Exodus is the story of a people carried out of slavery by a God who hears their cry, then taught at Sinai how to live as his own. At the sea, God makes a way where there was none."
+    ],
+    "reflect": "Where have you seen God make a way where there seemed to be none?",
+    "quote": {
+      "ref": "Exodus 14:14",
+      "translation": "BSB",
+      "text": "The LORD will fight for you; you need only to be still.”"
+    },
+    "status": "draft"
+  },
+  {
+    "id": "leviticus-complete",
+    "title": "Set apart",
+    "kind": "book",
+    "rule": {
+      "type": "book-complete",
+      "book": "leviticus"
+    },
+    "summary": "Read all 27 chapters of Leviticus and its key ideas, answer its quizzes, then reflect.",
+    "meaning": [
+      "Leviticus teaches a forgiven people how to live near a holy God: offerings for sin, a Day of Atonement, and a call to love your neighbour as yourself. Every ritual asks how God can dwell among his people."
+    ],
+    "reflect": "What does being set apart for God look like on an ordinary day?",
+    "quote": {
+      "ref": "Leviticus 19:2",
+      "translation": "BSB",
+      "text": "Be holy because I, the LORD your God, am holy."
+    },
+    "status": "draft"
+  },
+  {
+    "id": "numbers-complete",
+    "title": "The blessing",
+    "kind": "book",
+    "rule": {
+      "type": "book-complete",
+      "book": "numbers"
+    },
+    "summary": "Read all 36 chapters of Numbers, then write a closing reflection.",
+    "meaning": [
+      "Numbers follows Israel through forty years in the wilderness: counted, complaining and carried. Even when the people grumble and turn back, God goes on giving manna, water and his blessing."
+    ],
+    "reflect": "Numbers is full of grumbling in the wilderness. What helps you trust God when the journey is long?",
+    "quote": {
+      "ref": "Numbers 6:24-26",
+      "translation": "BSB",
+      "text": "‘May the LORD bless you and keep you; may the LORD cause His face to shine upon you and be gracious to you; may the LORD lift up His countenance toward you and give you peace.’"
+    },
+    "status": "draft"
+  },
+  {
+    "id": "deuteronomy-complete",
+    "title": "With all your heart",
+    "kind": "book",
+    "rule": {
+      "type": "book-complete",
+      "book": "deuteronomy"
+    },
+    "summary": "Read all 34 chapters of Deuteronomy and its key ideas, answer its quizzes, then reflect.",
+    "meaning": [
+      "On the edge of the promised land, Moses reminds a new generation who God is and what he has done, and calls them to love him with everything. Jesus named this the greatest commandment."
+    ],
+    "reflect": "Moses tells Israel again and again to remember. What has God done for you that you want to keep remembering?",
+    "quote": {
+      "ref": "Deuteronomy 6:5",
+      "translation": "BSB",
+      "text": "And you shall love the LORD your God with all your heart and with all your soul and with all your strength."
+    },
+    "status": "draft"
+  },
+  {
+    "id": "joshua-complete",
+    "title": "Strong and courageous",
+    "kind": "book",
+    "rule": {
+      "type": "book-complete",
+      "book": "joshua"
+    },
+    "summary": "Read all 24 chapters of Joshua, then write a closing reflection.",
+    "meaning": [
+      "Joshua leads Israel across the Jordan and into the land God promised Abraham. Jericho's walls fall to trust, not strength, and the book ends with every one of God's promises kept."
+    ],
+    "reflect": "Not one of God's promises failed, Joshua says. Which of his promises do you most want to hold on to?",
+    "quote": {
+      "ref": "Joshua 1:9",
+      "translation": "BSB",
+      "text": "Have I not commanded you to be strong and courageous? Do not be afraid; do not be discouraged, for the LORD your God is with you wherever you go.”"
+    },
+    "status": "draft"
+  },
+  {
+    "id": "judges-complete",
+    "title": "No king in Israel",
+    "kind": "book",
+    "rule": {
+      "type": "book-complete",
+      "book": "judges"
+    },
+    "summary": "Read all 21 chapters of Judges, then write a closing reflection.",
+    "meaning": [
+      "Judges turns in a circle: Israel forgets God, falls into trouble, cries out, and is rescued by an unlikely deliverer, then forgets again. It shows how much God's people need a faithful king."
+    ],
+    "reflect": "Judges repeats a cycle of forgetting and rescue. Where do you notice that pattern in your own life?",
+    "quote": {
+      "ref": "Judges 21:25",
+      "translation": "BSB",
+      "text": "In those days there was no king in Israel; everyone did what was right in his own eyes."
     },
     "status": "draft"
   },
@@ -117,14 +238,655 @@
       "type": "book-complete",
       "book": "ruth"
     },
-    "summary": "Read every key idea in Ruth.",
+    "summary": "Read all 4 chapters of Ruth and its key ideas, answer its quizzes, then reflect.",
     "meaning": [
       "Ruth gathered the grain the harvesters left behind, as Israel's law allowed the poor and the foreigner to do. A few handfuls in a field became the start of a family line that leads to David."
     ],
+    "reflect": "Ruth's quiet loyalty became part of a much bigger story. Where might small faithfulness matter in your life?",
     "quote": {
       "ref": "Ruth 2:2",
       "translation": "BSB",
       "text": "And Ruth the Moabitess said to Naomi, “Please let me go into the fields and glean heads of grain after someone in whose sight I may find favor.”"
+    },
+    "status": "draft"
+  },
+  {
+    "id": "1-samuel-complete",
+    "title": "The Lord sees the heart",
+    "kind": "book",
+    "rule": {
+      "type": "book-complete",
+      "book": "1-samuel"
+    },
+    "summary": "Read all 31 chapters of 1 Samuel, then write a closing reflection.",
+    "meaning": [
+      "Israel asks for a king like the other nations. Saul looks the part and falls away; the shepherd boy David is chosen, because God looks at the heart."
+    ],
+    "reflect": "God looked past David's size to his heart. What would change if you saw people the way God does?",
+    "quote": {
+      "ref": "1 Samuel 16:7",
+      "translation": "BSB",
+      "text": "For man sees the outward appearance, but the LORD sees the heart."
+    },
+    "status": "draft"
+  },
+  {
+    "id": "2-samuel-complete",
+    "title": "A house forever",
+    "kind": "book",
+    "rule": {
+      "type": "book-complete",
+      "book": "2-samuel"
+    },
+    "summary": "Read all 24 chapters of 2 Samuel and its key ideas, answer its quizzes, then reflect.",
+    "meaning": [
+      "David becomes king, brings the ark to Jerusalem, and receives God's promise of a kingdom that will last forever. He also falls badly, and the book is honest about the cost. The promise holds anyway, and points ahead to Jesus."
+    ],
+    "reflect": "David failed badly, yet God kept his promise to him. What does that tell you about grace?",
+    "quote": {
+      "ref": "2 Samuel 7:16",
+      "translation": "BSB",
+      "text": "Your house and kingdom will endure forever before Me, and your throne will be established forever.”"
+    },
+    "status": "draft"
+  },
+  {
+    "id": "1-kings-complete",
+    "title": "A still, small voice",
+    "kind": "book",
+    "rule": {
+      "type": "book-complete",
+      "book": "1-kings"
+    },
+    "summary": "Read all 22 chapters of 1 Kings, then write a closing reflection.",
+    "meaning": [
+      "Solomon builds the temple and is given great wisdom, then the kingdom splits in two. Elijah stands against Baal on Mount Carmel, and afterwards meets God in a quiet voice."
+    ],
+    "reflect": "Elijah heard God in a quiet voice, not in the earthquake or the fire. Where do you find quiet to listen?",
+    "quote": {
+      "ref": "1 Kings 19:12",
+      "translation": "BSB",
+      "text": "After the earthquake there was a fire, but the LORD was not in the fire. And after the fire came a still, small voice."
+    },
+    "status": "draft"
+  },
+  {
+    "id": "2-kings-complete",
+    "title": "Open his eyes",
+    "kind": "book",
+    "rule": {
+      "type": "book-complete",
+      "book": "2-kings"
+    },
+    "summary": "Read all 25 chapters of 2 Kings, then write a closing reflection.",
+    "meaning": [
+      "Kings rise and fall in Israel and Judah, most of them turning from God, until both kingdoms go into exile. Through it all, Elisha shows a God whose help is near even when it is unseen."
+    ],
+    "reflect": "Elisha prayed for his servant's eyes to be opened. What would you like God to help you see?",
+    "quote": {
+      "ref": "2 Kings 6:17",
+      "translation": "BSB",
+      "text": "O LORD, please open his eyes that he may see."
+    },
+    "status": "draft"
+  },
+  {
+    "id": "1-chronicles-complete",
+    "title": "His love endures",
+    "kind": "book",
+    "rule": {
+      "type": "book-complete",
+      "book": "1-chronicles"
+    },
+    "summary": "Read all 29 chapters of 1 Chronicles, then write a closing reflection.",
+    "meaning": [
+      "Chronicles retells Israel's story for people home from exile, starting with long family lines and centring on David and worship. It tells them they still belong to this story, and God has not forgotten them."
+    ],
+    "reflect": "Chronicles begins with long lists of names. What does it mean to you that God remembers every name?",
+    "quote": {
+      "ref": "1 Chronicles 16:34",
+      "translation": "BSB",
+      "text": "Give thanks to the LORD, for He is good; His loving devotion endures forever."
+    },
+    "status": "draft"
+  },
+  {
+    "id": "2-chronicles-complete",
+    "title": "Humble themselves and pray",
+    "kind": "book",
+    "rule": {
+      "type": "book-complete",
+      "book": "2-chronicles"
+    },
+    "summary": "Read all 36 chapters of 2 Chronicles, then write a closing reflection.",
+    "meaning": [
+      "Solomon's temple is filled with God's glory, and each king of Judah after him is measured by whether he seeks God. Again and again, turning back to God brings healing."
+    ],
+    "reflect": "Chronicles shows kings who turned back to God and found mercy. Is there anything you want to turn back from?",
+    "quote": {
+      "ref": "2 Chronicles 7:14",
+      "translation": "BSB",
+      "text": "and if My people who are called by My name humble themselves and pray and seek My face and turn from their wicked ways, then I will hear from heaven, forgive their sin, and heal their land."
+    },
+    "status": "draft"
+  },
+  {
+    "id": "ezra-complete",
+    "title": "Set his heart",
+    "kind": "book",
+    "rule": {
+      "type": "book-complete",
+      "book": "ezra"
+    },
+    "summary": "Read all 10 chapters of Ezra, then write a closing reflection.",
+    "meaning": [
+      "The exiles come home to Jerusalem, rebuild the temple, and are taught God's law again by Ezra the scribe. It is a story of starting over with God's word at the centre."
+    ],
+    "reflect": "Ezra set his heart to study God's word, to live it and to teach it. Which of those three do you want to grow in?",
+    "quote": {
+      "ref": "Ezra 7:10",
+      "translation": "BSB",
+      "text": "For Ezra had set his heart to study the Law of the LORD, to practice it, and to teach its statutes and ordinances in Israel."
+    },
+    "status": "draft"
+  },
+  {
+    "id": "nehemiah-complete",
+    "title": "The joy of the LORD",
+    "kind": "book",
+    "rule": {
+      "type": "book-complete",
+      "book": "nehemiah"
+    },
+    "summary": "Read all 13 chapters of Nehemiah, then write a closing reflection.",
+    "meaning": [
+      "Nehemiah prays, plans and rebuilds Jerusalem's broken walls in fifty-two days, despite opposition. When the law is read aloud the people weep, and are told that God's joy is their strength."
+    ],
+    "reflect": "Nehemiah prayed before he acted. What would you like to bring to God before you begin it?",
+    "quote": {
+      "ref": "Nehemiah 8:10",
+      "translation": "BSB",
+      "text": "the joy of the LORD is your strength."
+    },
+    "status": "draft"
+  },
+  {
+    "id": "esther-complete",
+    "title": "For such a time as this",
+    "kind": "book",
+    "rule": {
+      "type": "book-complete",
+      "book": "esther"
+    },
+    "summary": "Read all 10 chapters of Esther, then write a closing reflection.",
+    "meaning": [
+      "God is never named in Esther, yet his care runs through every turn. A young Jewish queen risks her life to save her people, and a day planned for destruction becomes a day of celebration."
+    ],
+    "reflect": "God is never named in Esther, but he is at work everywhere in it. Where have you seen God at work quietly?",
+    "quote": {
+      "ref": "Esther 4:14",
+      "translation": "BSB",
+      "text": "And who knows if perhaps you have come to the kingdom for such a time as this?"
+    },
+    "status": "draft"
+  },
+  {
+    "id": "job-complete",
+    "title": "My Redeemer lives",
+    "kind": "book",
+    "rule": {
+      "type": "book-complete",
+      "book": "job"
+    },
+    "summary": "Read all 42 chapters of Job, then write a closing reflection.",
+    "meaning": [
+      "Job loses everything and wrestles honestly with why. His friends give easy answers that turn out to be wrong. God answers from the whirlwind, not with an explanation but with himself."
+    ],
+    "reflect": "Job brought his honest questions to God. What question would you bring to God today?",
+    "quote": {
+      "ref": "Job 19:25",
+      "translation": "BSB",
+      "text": "But I know that my Redeemer lives, and in the end He will stand upon the earth."
+    },
+    "status": "draft"
+  },
+  {
+    "id": "psalms-complete",
+    "title": "My shepherd",
+    "kind": "book",
+    "rule": {
+      "type": "book-complete",
+      "book": "psalms"
+    },
+    "summary": "Read all 150 chapters of Psalms and its key ideas, answer its quizzes, then reflect.",
+    "meaning": [
+      "The Psalms are Israel's songbook and prayer book: praise, lament, confession, thanks and longing. Every feeling is brought to God here, which shows that we can bring ours too."
+    ],
+    "reflect": "The Psalms bring every feeling to God. Which psalm put words to something you feel?",
+    "quote": {
+      "ref": "Psalms 23:1",
+      "translation": "BSB",
+      "text": "A Psalm of David. The LORD is my shepherd; I shall not want."
+    },
+    "status": "draft"
+  },
+  {
+    "id": "proverbs-complete",
+    "title": "Trust with all your heart",
+    "kind": "book",
+    "rule": {
+      "type": "book-complete",
+      "book": "proverbs"
+    },
+    "summary": "Read all 31 chapters of Proverbs, then write a closing reflection.",
+    "meaning": [
+      "Proverbs gathers short, sharp sayings about wisdom for everyday life: words, work, money, friendship and family. Its starting point is that the fear of the LORD is the beginning of knowledge."
+    ],
+    "reflect": "Which proverb do you most want to carry with you, and why?",
+    "quote": {
+      "ref": "Proverbs 3:5",
+      "translation": "BSB",
+      "text": "Trust in the LORD with all your heart, and lean not on your own understanding;"
+    },
+    "status": "draft"
+  },
+  {
+    "id": "ecclesiastes-complete",
+    "title": "A time for everything",
+    "kind": "book",
+    "rule": {
+      "type": "book-complete",
+      "book": "ecclesiastes"
+    },
+    "summary": "Read all 12 chapters of Ecclesiastes, then write a closing reflection.",
+    "meaning": [
+      "The Teacher looks for meaning in work, pleasure and wisdom, and finds it all like a breath that vanishes. His conclusion is simple: enjoy God's gifts, fear God and keep his commandments."
+    ],
+    "reflect": "Ecclesiastes says everything has its season. What season are you in right now?",
+    "quote": {
+      "ref": "Ecclesiastes 3:1",
+      "translation": "BSB",
+      "text": "To everything there is a season, and a time for every purpose under heaven:"
+    },
+    "status": "draft"
+  },
+  {
+    "id": "song-of-songs-complete",
+    "title": "Mighty waters",
+    "kind": "book",
+    "rule": {
+      "type": "book-complete",
+      "book": "song-of-songs"
+    },
+    "summary": "Read all 8 chapters of Song of Songs, then write a closing reflection.",
+    "meaning": [
+      "The Song of Songs is a poem celebrating the joy of love between a bride and her groom. Christians have long read it as a picture of the love between God and his people too."
+    ],
+    "reflect": "The Song celebrates a love that cannot be quenched. How has someone's faithful love shaped you?",
+    "quote": {
+      "ref": "Song of Songs 8:7",
+      "translation": "BSB",
+      "text": "Mighty waters cannot quench love; rivers cannot sweep it away."
+    },
+    "status": "draft"
+  },
+  {
+    "id": "isaiah-complete",
+    "title": "Wings like eagles",
+    "kind": "book",
+    "rule": {
+      "type": "book-complete",
+      "book": "isaiah"
+    },
+    "summary": "Read all 66 chapters of Isaiah and its key ideas, answer its quizzes, then reflect.",
+    "meaning": [
+      "Isaiah warns of judgment and sings of comfort: a holy God, a coming king, and a suffering servant who carries our sin. Its last chapters look ahead to new heavens and a new earth."
+    ],
+    "reflect": "Isaiah promises new strength to those who wait on the LORD. Where do you need that strength?",
+    "quote": {
+      "ref": "Isaiah 40:31",
+      "translation": "BSB",
+      "text": "But those who wait upon the LORD will renew their strength; they will mount up with wings like eagles; they will run and not grow weary, they will walk and not faint."
+    },
+    "status": "draft"
+  },
+  {
+    "id": "jeremiah-complete",
+    "title": "A hope and a future",
+    "kind": "book",
+    "rule": {
+      "type": "book-complete",
+      "book": "jeremiah"
+    },
+    "summary": "Read all 52 chapters of Jeremiah and its key ideas, answer its quizzes, then reflect.",
+    "meaning": [
+      "Jeremiah warns Judah for forty years and watches Jerusalem fall. Even then, God promises a new covenant, with his law written on his people's hearts."
+    ],
+    "reflect": "Jeremiah wrote of hope to people in exile. Where do you need to hear that God has not forgotten you?",
+    "quote": {
+      "ref": "Jeremiah 29:11",
+      "translation": "BSB",
+      "text": "For I know the plans I have for you, declares the LORD, plans to prosper you and not to harm you, to give you a future and a hope."
+    },
+    "status": "draft"
+  },
+  {
+    "id": "lamentations-complete",
+    "title": "New every morning",
+    "kind": "book",
+    "rule": {
+      "type": "book-complete",
+      "book": "lamentations"
+    },
+    "summary": "Read all 5 chapters of Lamentations, then write a closing reflection.",
+    "meaning": [
+      "Lamentations is five poems of grief over Jerusalem's fall. At its very centre, in the darkest place, comes a line of hope: God's mercies are new every morning."
+    ],
+    "reflect": "Lamentations finds hope in the middle of grief. What helps you hold on to hope when things are hard?",
+    "quote": {
+      "ref": "Lamentations 3:22-23",
+      "translation": "BSB",
+      "text": "Because of the loving devotion of the LORD we are not consumed, for His mercies never fail. They are new every morning; great is Your faithfulness!"
+    },
+    "status": "draft"
+  },
+  {
+    "id": "ezekiel-complete",
+    "title": "A heart of flesh",
+    "kind": "book",
+    "rule": {
+      "type": "book-complete",
+      "book": "ezekiel"
+    },
+    "summary": "Read all 48 chapters of Ezekiel, then write a closing reflection.",
+    "meaning": [
+      "Ezekiel sees dazzling visions among the exiles in Babylon: God's glory leaving the temple, dry bones coming to life, and a river of life flowing from a new temple."
+    ],
+    "reflect": "God promised to trade hearts of stone for hearts of flesh. Where would you like God to soften your heart?",
+    "quote": {
+      "ref": "Ezekiel 36:26",
+      "translation": "BSB",
+      "text": "I will give you a new heart and put a new spirit within you; I will remove your heart of stone and give you a heart of flesh."
+    },
+    "status": "draft"
+  },
+  {
+    "id": "daniel-complete",
+    "title": "Out of the lions' den",
+    "kind": "book",
+    "rule": {
+      "type": "book-complete",
+      "book": "daniel"
+    },
+    "summary": "Read all 12 chapters of Daniel and its key ideas, answer its quizzes, then reflect.",
+    "meaning": [
+      "Daniel and his friends stay faithful to God in a foreign empire, through a fiery furnace and a den of lions. His visions show kingdoms rising and falling, and one kingdom that will never end."
+    ],
+    "reflect": "Daniel stayed faithful far from home. What helps you stay faithful when it isn't easy?",
+    "quote": {
+      "ref": "Daniel 6:22",
+      "translation": "BSB",
+      "text": "My God sent His angel and shut the mouths of the lions."
+    },
+    "status": "draft"
+  },
+  {
+    "id": "hosea-complete",
+    "title": "Cords of kindness",
+    "kind": "book",
+    "rule": {
+      "type": "book-complete",
+      "book": "hosea"
+    },
+    "summary": "Read all 14 chapters of Hosea, then write a closing reflection.",
+    "meaning": [
+      "God tells Hosea to marry Gomer and to keep loving her when she is unfaithful. Their marriage becomes a living picture of God's unfailing love for a wandering people."
+    ],
+    "reflect": "Hosea shows God's love going after a wandering people. How have you known God's love coming after you?",
+    "quote": {
+      "ref": "Hosea 11:4",
+      "translation": "BSB",
+      "text": "I led them with cords of kindness, with ropes of love; I lifted the yoke from their necks and bent down to feed them."
+    },
+    "status": "draft"
+  },
+  {
+    "id": "joel-complete",
+    "title": "Rend your hearts",
+    "kind": "book",
+    "rule": {
+      "type": "book-complete",
+      "book": "joel"
+    },
+    "summary": "Read all 3 chapters of Joel, then write a closing reflection.",
+    "meaning": [
+      "A plague of locusts becomes Joel's call to return to God with the whole heart. He promises that God will pour out his Spirit on all people, which Peter saw happen at Pentecost."
+    ],
+    "reflect": "Joel calls people to return to God with their whole heart. What does returning to God look like for you?",
+    "quote": {
+      "ref": "Joel 2:13",
+      "translation": "BSB",
+      "text": "So rend your hearts and not your garments, and return to the LORD your God."
+    },
+    "status": "draft"
+  },
+  {
+    "id": "amos-complete",
+    "title": "Like a river",
+    "kind": "book",
+    "rule": {
+      "type": "book-complete",
+      "book": "amos"
+    },
+    "summary": "Read all 9 chapters of Amos, then write a closing reflection.",
+    "meaning": [
+      "Amos, a shepherd and a tender of fig trees, tells a comfortable nation that God cares how they treat the poor. Worship without justice, he says, is only noise."
+    ],
+    "reflect": "Amos says God cares about justice for the poor. Where could you help justice roll on near you?",
+    "quote": {
+      "ref": "Amos 5:24",
+      "translation": "BSB",
+      "text": "But let justice roll on like a river, and righteousness like an ever-flowing stream."
+    },
+    "status": "draft"
+  },
+  {
+    "id": "obadiah-complete",
+    "title": "As you have done",
+    "kind": "book",
+    "rule": {
+      "type": "book-complete",
+      "book": "obadiah"
+    },
+    "summary": "Read the one chapter of Obadiah, then write a closing reflection.",
+    "meaning": [
+      "The shortest book of the Old Testament, Obadiah speaks against Edom, who cheered when Jerusalem fell. It ends with a promise: the kingdom will be the LORD's."
+    ],
+    "reflect": "Obadiah warns against gloating over someone else's trouble. How could you answer another's trouble with kindness?",
+    "quote": {
+      "ref": "Obadiah 1:15",
+      "translation": "BSB",
+      "text": "As you have done, it will be done to you;"
+    },
+    "status": "draft"
+  },
+  {
+    "id": "jonah-complete",
+    "title": "Salvation is from the LORD",
+    "kind": "book",
+    "rule": {
+      "type": "book-complete",
+      "book": "jonah"
+    },
+    "summary": "Read all 4 chapters of Jonah and its key ideas, answer its quizzes, then reflect.",
+    "meaning": [
+      "Jonah runs from God's call, is swallowed by a great fish, and at last preaches to Nineveh, which turns to God. The book ends with a question about how wide God's mercy reaches."
+    ],
+    "reflect": "Jonah ends with God's question about mercy. Who do you find it hard to want God to show mercy to?",
+    "quote": {
+      "ref": "Jonah 2:9",
+      "translation": "BSB",
+      "text": "Salvation is from the LORD!"
+    },
+    "status": "draft"
+  },
+  {
+    "id": "micah-complete",
+    "title": "Walk humbly",
+    "kind": "book",
+    "rule": {
+      "type": "book-complete",
+      "book": "micah"
+    },
+    "summary": "Read all 7 chapters of Micah, then write a closing reflection.",
+    "meaning": [
+      "Micah speaks against injustice and empty worship, and promises a ruler from little Bethlehem. In one verse he sums up what God asks of his people."
+    ],
+    "reflect": "Micah asks us to act justly, love mercy and walk humbly. Which of these is God inviting you to grow in?",
+    "quote": {
+      "ref": "Micah 6:8",
+      "translation": "BSB",
+      "text": "He has shown you, O man, what is good. And what does the LORD require of you but to act justly, to love mercy, and to walk humbly with your God?"
+    },
+    "status": "draft"
+  },
+  {
+    "id": "nahum-complete",
+    "title": "A stronghold",
+    "kind": "book",
+    "rule": {
+      "type": "book-complete",
+      "book": "nahum"
+    },
+    "summary": "Read all 3 chapters of Nahum, then write a closing reflection.",
+    "meaning": [
+      "A century after Jonah, Nineveh has gone back to cruelty, and Nahum announces its fall. For the peoples Assyria crushed, that is good news: God sees injustice, and he is a refuge."
+    ],
+    "reflect": "Nahum calls God a stronghold in the day of trouble. When have you needed God as a refuge?",
+    "quote": {
+      "ref": "Nahum 1:7",
+      "translation": "BSB",
+      "text": "The LORD is good, a stronghold in the day of distress; He cares for those who trust in Him."
+    },
+    "status": "draft"
+  },
+  {
+    "id": "habakkuk-complete",
+    "title": "Yet I will rejoice",
+    "kind": "book",
+    "rule": {
+      "type": "book-complete",
+      "book": "habakkuk"
+    },
+    "summary": "Read all 3 chapters of Habakkuk, then write a closing reflection.",
+    "meaning": [
+      "Habakkuk argues with God about injustice and waits for an answer. He ends with a song: even if the fig tree does not bud and the fields are empty, he will rejoice in God."
+    ],
+    "reflect": "Habakkuk chose to rejoice even with empty fields. What could you thank God for in a hard season?",
+    "quote": {
+      "ref": "Habakkuk 3:18",
+      "translation": "BSB",
+      "text": "yet I will exult in the LORD; I will rejoice in the God of my salvation!"
+    },
+    "status": "draft"
+  },
+  {
+    "id": "zephaniah-complete",
+    "title": "Rejoicing over you",
+    "kind": "book",
+    "rule": {
+      "type": "book-complete",
+      "book": "zephaniah"
+    },
+    "summary": "Read all 3 chapters of Zephaniah, then write a closing reflection.",
+    "meaning": [
+      "Zephaniah warns of the day of the LORD, then ends with one of the tenderest pictures in the Bible: God singing over his people with joy."
+    ],
+    "reflect": "Zephaniah pictures God singing over his people. What is it like to think of God delighting in you?",
+    "quote": {
+      "ref": "Zephaniah 3:17",
+      "translation": "BSB",
+      "text": "The LORD your God is among you; He is mighty to save. He will rejoice over you with gladness; He will quiet you with His love; He will rejoice over you with singing.”"
+    },
+    "status": "draft"
+  },
+  {
+    "id": "haggai-complete",
+    "title": "Consider your ways",
+    "kind": "book",
+    "rule": {
+      "type": "book-complete",
+      "book": "haggai"
+    },
+    "summary": "Read all 2 chapters of Haggai, then write a closing reflection.",
+    "meaning": [
+      "The returned exiles have built their own houses but left God's temple in ruins. Haggai stirs them to rebuild, and promises that its later glory will be greater than the former."
+    ],
+    "reflect": "Haggai asked the people to consider their ways. What might God be asking you to put first?",
+    "quote": {
+      "ref": "Haggai 1:5",
+      "translation": "BSB",
+      "text": "Now this is what the LORD of Hosts says: “Consider carefully your ways."
+    },
+    "status": "draft"
+  },
+  {
+    "id": "zechariah-complete",
+    "title": "Your King comes",
+    "kind": "book",
+    "rule": {
+      "type": "book-complete",
+      "book": "zechariah"
+    },
+    "summary": "Read all 14 chapters of Zechariah and its key ideas, answer its quizzes, then reflect.",
+    "meaning": [
+      "Zechariah encourages the rebuilders with night visions and the promise of a coming king, humble and riding on a donkey. The gospels saw it fulfilled when Jesus rode into Jerusalem."
+    ],
+    "reflect": "Zechariah's king comes humbly on a donkey. What does a humble king mean for how you follow him?",
+    "quote": {
+      "ref": "Zechariah 9:9",
+      "translation": "BSB",
+      "text": "See, your King comes to you, righteous and victorious, humble and riding on a donkey,"
+    },
+    "status": "draft"
+  },
+  {
+    "id": "malachi-complete",
+    "title": "Healing in its wings",
+    "kind": "book",
+    "rule": {
+      "type": "book-complete",
+      "book": "malachi"
+    },
+    "summary": "Read all 4 chapters of Malachi, then write a closing reflection.",
+    "meaning": [
+      "The last book of the Old Testament asks hard questions of a tired people and promises a messenger who will prepare the way. Four hundred years later, John the Baptist came."
+    ],
+    "reflect": "Malachi ends the Old Testament waiting for God's messenger. What are you waiting on God for?",
+    "quote": {
+      "ref": "Malachi 4:2",
+      "translation": "BSB",
+      "text": "“But for you who fear My name, the sun of righteousness will rise with healing in its wings, and you will go out and leap like calves from the stall."
+    },
+    "status": "draft"
+  },
+  {
+    "id": "matthew-complete",
+    "title": "With you always",
+    "kind": "book",
+    "rule": {
+      "type": "book-complete",
+      "book": "matthew"
+    },
+    "summary": "Read all 28 chapters of Matthew and its key ideas, answer its quizzes, then reflect.",
+    "meaning": [
+      "Matthew shows Jesus as the promised King, the son of David, fulfilling the Scriptures. He teaches on a mountain, dies, rises, and sends his followers to all nations with a promise."
+    ],
+    "reflect": "Jesus promised to be with his followers always. How does that promise change the way you face this week?",
+    "quote": {
+      "ref": "Matthew 28:20",
+      "translation": "BSB",
+      "text": "And surely I am with you always, even to the end of the age."
     },
     "status": "draft"
   },
@@ -136,14 +898,75 @@
       "type": "book-complete",
       "book": "mark"
     },
-    "summary": "Read every key idea in Mark.",
+    "summary": "Read all 16 chapters of Mark and its key ideas, answer its quizzes, then reflect.",
     "meaning": [
       "Mark tells the story of Jesus at a quick pace, and much of it happens on the road. Bartimaeus, once blind, ends his story by following Jesus along the way to Jerusalem."
     ],
+    "reflect": "Mark's gospel moves fast. What did you notice about the way Jesus treated people along the road?",
     "quote": {
       "ref": "Mark 10:52",
       "translation": "BSB",
       "text": "“Go,” said Jesus, “your faith has healed you.” And immediately he received his sight and followed Jesus along the road."
+    },
+    "status": "draft"
+  },
+  {
+    "id": "luke-complete",
+    "title": "To seek and to save",
+    "kind": "book",
+    "rule": {
+      "type": "book-complete",
+      "book": "luke"
+    },
+    "summary": "Read all 24 chapters of Luke and its key ideas, answer its quizzes, then reflect.",
+    "meaning": [
+      "Luke, a careful doctor, writes an orderly account of Jesus with a special eye for outsiders: shepherds, women, the poor, tax collectors and a thief on a cross."
+    ],
+    "reflect": "Luke shows Jesus welcoming outsiders. Who in your life might need that kind of welcome?",
+    "quote": {
+      "ref": "Luke 19:10",
+      "translation": "BSB",
+      "text": "For the Son of Man came to seek and to save the lost.”"
+    },
+    "status": "draft"
+  },
+  {
+    "id": "john-complete",
+    "title": "That you may believe",
+    "kind": "book",
+    "rule": {
+      "type": "book-complete",
+      "book": "john"
+    },
+    "summary": "Read all 21 chapters of John and its key ideas, answer its quizzes, then reflect.",
+    "meaning": [
+      "John tells of signs and sayings that reveal who Jesus is: the Word made flesh, full of grace and truth. Near the end he says plainly why he wrote."
+    ],
+    "reflect": "John wrote so that his readers would believe. What in his gospel has helped you believe?",
+    "quote": {
+      "ref": "John 20:31",
+      "translation": "BSB",
+      "text": "But these are written so that you may believe that Jesus is the Christ, the Son of God, and that by believing you may have life in His name."
+    },
+    "status": "draft"
+  },
+  {
+    "id": "acts-complete",
+    "title": "To the ends of the earth",
+    "kind": "book",
+    "rule": {
+      "type": "book-complete",
+      "book": "acts"
+    },
+    "summary": "Read all 28 chapters of Acts, then write a closing reflection.",
+    "meaning": [
+      "Acts follows the good news of Jesus from Jerusalem to Rome as the Holy Spirit fills ordinary people. Peter, Stephen, Philip and Paul carry it across every border."
+    ],
+    "reflect": "Acts shows ordinary people sharing Jesus. Who could you share something of your faith with?",
+    "quote": {
+      "ref": "Acts 1:8",
+      "translation": "BSB",
+      "text": "But you will receive power when the Holy Spirit comes upon you, and you will be My witnesses in Jerusalem, and in all Judea and Samaria, and to the ends of the earth.”"
     },
     "status": "draft"
   },
@@ -155,14 +978,435 @@
       "type": "book-complete",
       "book": "romans"
     },
-    "summary": "Read every key idea in Romans.",
+    "summary": "Read all 16 chapters of Romans and its key ideas, answer its quizzes, then reflect.",
     "meaning": [
       "Paul wrote Romans to a church he had not yet visited. In one picture he describes people from the nations as wild olive shoots grafted into an old tree, fed by the same root."
     ],
+    "reflect": "Romans says nothing can separate us from the love of God. What does that mean for you today?",
     "quote": {
       "ref": "Rom 11:17",
       "translation": "BSB",
       "text": "Now if some branches have been broken off, and you, a wild olive shoot, have been grafted in among the others to share in the nourishment of the olive root,"
+    },
+    "status": "draft"
+  },
+  {
+    "id": "1-corinthians-complete",
+    "title": "The greatest is love",
+    "kind": "book",
+    "rule": {
+      "type": "book-complete",
+      "book": "1-corinthians"
+    },
+    "summary": "Read all 16 chapters of 1 Corinthians, then write a closing reflection.",
+    "meaning": [
+      "Paul writes to a gifted but divided church about pride, worship and the resurrection. In the middle he describes a love that is patient and kind, and never fails."
+    ],
+    "reflect": "Paul says love is patient and kind. Where could you show that kind of love this week?",
+    "quote": {
+      "ref": "1 Corinthians 13:13",
+      "translation": "BSB",
+      "text": "And now these three remain: faith, hope, and love; but the greatest of these is love."
+    },
+    "status": "draft"
+  },
+  {
+    "id": "2-corinthians-complete",
+    "title": "Grace is sufficient",
+    "kind": "book",
+    "rule": {
+      "type": "book-complete",
+      "book": "2-corinthians"
+    },
+    "summary": "Read all 13 chapters of 2 Corinthians, then write a closing reflection.",
+    "meaning": [
+      "Paul opens his heart to the Corinthians and defends his work, boasting not in his strength but in his weakness. Treasure in jars of clay, he says, shows that the power is God's."
+    ],
+    "reflect": "God's power is made perfect in weakness. What weakness could you offer to God?",
+    "quote": {
+      "ref": "2 Corinthians 12:9",
+      "translation": "BSB",
+      "text": "My grace is sufficient for you, for My power is perfected in weakness."
+    },
+    "status": "draft"
+  },
+  {
+    "id": "galatians-complete",
+    "title": "Set free",
+    "kind": "book",
+    "rule": {
+      "type": "book-complete",
+      "book": "galatians"
+    },
+    "summary": "Read all 6 chapters of Galatians, then write a closing reflection.",
+    "meaning": [
+      "Paul writes urgently to churches tempted to add rules to the gospel. We are made right with God by faith in Christ, not by keeping the law, and the Spirit grows his fruit in us."
+    ],
+    "reflect": "Galatians is about freedom in Christ. What does that freedom mean for you day to day?",
+    "quote": {
+      "ref": "Galatians 5:1",
+      "translation": "BSB",
+      "text": "It is for freedom that Christ has set us free."
+    },
+    "status": "draft"
+  },
+  {
+    "id": "ephesians-complete",
+    "title": "By grace",
+    "kind": "book",
+    "rule": {
+      "type": "book-complete",
+      "book": "ephesians"
+    },
+    "summary": "Read all 6 chapters of Ephesians, then write a closing reflection.",
+    "meaning": [
+      "Ephesians lifts our eyes to every blessing we have in Christ. Then it shows what that means for a church of Jews and Gentiles together, for families, and for the battles we face."
+    ],
+    "reflect": "Ephesians says salvation is a gift. How does knowing it is a gift change the way you live?",
+    "quote": {
+      "ref": "Ephesians 2:8",
+      "translation": "BSB",
+      "text": "For it is by grace you have been saved through faith, and this not from yourselves; it is the gift of God,"
+    },
+    "status": "draft"
+  },
+  {
+    "id": "philippians-complete",
+    "title": "Rejoice always",
+    "kind": "book",
+    "rule": {
+      "type": "book-complete",
+      "book": "philippians"
+    },
+    "summary": "Read all 4 chapters of Philippians, then write a closing reflection.",
+    "meaning": [
+      "Writing from prison, Paul is full of joy. He thanks the Philippians for their partnership and points them to Christ, who humbled himself and was lifted up."
+    ],
+    "reflect": "Paul wrote about joy from a prison. What gives you joy that doesn't depend on your circumstances?",
+    "quote": {
+      "ref": "Philippians 4:4",
+      "translation": "BSB",
+      "text": "Rejoice in the Lord always. I will say it again: Rejoice!"
+    },
+    "status": "draft"
+  },
+  {
+    "id": "colossians-complete",
+    "title": "All things hold together",
+    "kind": "book",
+    "rule": {
+      "type": "book-complete",
+      "book": "colossians"
+    },
+    "summary": "Read all 4 chapters of Colossians, then write a closing reflection.",
+    "meaning": [
+      "Paul writes that Christ is over all creation and that everything holds together in him. Nothing needs adding to him, so set your heart on things above."
+    ],
+    "reflect": "Colossians says all things hold together in Christ. What part of your life needs holding together?",
+    "quote": {
+      "ref": "Colossians 1:17",
+      "translation": "BSB",
+      "text": "He is before all things, and in Him all things hold together."
+    },
+    "status": "draft"
+  },
+  {
+    "id": "1-thessalonians-complete",
+    "title": "Pray without ceasing",
+    "kind": "book",
+    "rule": {
+      "type": "book-complete",
+      "book": "1-thessalonians"
+    },
+    "summary": "Read all 5 chapters of 1 Thessalonians, then write a closing reflection.",
+    "meaning": [
+      "Paul encourages a young church facing hardship, and comforts them about believers who have died: the Lord will come again, and we will be with him forever."
+    ],
+    "reflect": "Paul says to give thanks in every circumstance. What can you give thanks for today?",
+    "quote": {
+      "ref": "1 Thessalonians 5:16-18",
+      "translation": "BSB",
+      "text": "Rejoice at all times. Pray without ceasing. Give thanks in every circumstance, for this is God’s will for you in Christ Jesus."
+    },
+    "status": "draft"
+  },
+  {
+    "id": "2-thessalonians-complete",
+    "title": "Do not grow weary",
+    "kind": "book",
+    "rule": {
+      "type": "book-complete",
+      "book": "2-thessalonians"
+    },
+    "summary": "Read all 3 chapters of 2 Thessalonians, then write a closing reflection.",
+    "meaning": [
+      "Some in Thessalonica thought the Lord had already come, and stopped working. Paul steadies them: keep standing firm, keep working, keep doing good."
+    ],
+    "reflect": "Paul says not to grow weary in doing good. Where do you need encouragement to keep going?",
+    "quote": {
+      "ref": "2 Thessalonians 3:13",
+      "translation": "BSB",
+      "text": "But as for you, brothers, do not grow weary in well-doing."
+    },
+    "status": "draft"
+  },
+  {
+    "id": "1-timothy-complete",
+    "title": "Set an example",
+    "kind": "book",
+    "rule": {
+      "type": "book-complete",
+      "book": "1-timothy"
+    },
+    "summary": "Read all 6 chapters of 1 Timothy, then write a closing reflection.",
+    "meaning": [
+      "Paul writes to his young friend Timothy, leading the church in Ephesus: guard the truth, pray for everyone, choose leaders with care, and fight the good fight of faith."
+    ],
+    "reflect": "Paul told Timothy to set an example. In what way would you like your life to be an example?",
+    "quote": {
+      "ref": "1 Timothy 4:12",
+      "translation": "BSB",
+      "text": "Let no one despise your youth, but set an example for the believers in speech, in conduct, in love, in faith, in purity."
+    },
+    "status": "draft"
+  },
+  {
+    "id": "2-timothy-complete",
+    "title": "Finished the race",
+    "kind": "book",
+    "rule": {
+      "type": "book-complete",
+      "book": "2-timothy"
+    },
+    "summary": "Read all 4 chapters of 2 Timothy, then write a closing reflection.",
+    "meaning": [
+      "Paul's last letter, written from prison near the end of his life, urges Timothy to keep going: hold on to Scripture, don't be ashamed, and pass the faith on."
+    ],
+    "reflect": "Paul finished his race faithfully. What would you like to be true of your faith at the end?",
+    "quote": {
+      "ref": "2 Timothy 4:7",
+      "translation": "BSB",
+      "text": "I have fought the good fight, I have finished the race, I have kept the faith."
+    },
+    "status": "draft"
+  },
+  {
+    "id": "titus-complete",
+    "title": "According to His mercy",
+    "kind": "book",
+    "rule": {
+      "type": "book-complete",
+      "book": "titus"
+    },
+    "summary": "Read all 3 chapters of Titus, then write a closing reflection.",
+    "meaning": [
+      "Paul writes to Titus on the island of Crete about good leaders and good lives. God's grace has appeared, he says, and it teaches us how to live."
+    ],
+    "reflect": "Titus says God saved us by mercy, not by our good deeds. How does mercy shape the way you treat others?",
+    "quote": {
+      "ref": "Titus 3:5",
+      "translation": "BSB",
+      "text": "He saved us, not by the righteous deeds we had done, but according to His mercy,"
+    },
+    "status": "draft"
+  },
+  {
+    "id": "philemon-complete",
+    "title": "A beloved brother",
+    "kind": "book",
+    "rule": {
+      "type": "book-complete",
+      "book": "philemon"
+    },
+    "summary": "Read the one chapter of Philemon, then write a closing reflection.",
+    "meaning": [
+      "Paul's shortest letter asks Philemon to welcome back Onesimus, who had run away, as a brother in Christ. It shows the gospel remaking ordinary relationships."
+    ],
+    "reflect": "Paul asks Philemon to welcome someone back. Is there a relationship where you could offer a fresh welcome?",
+    "quote": {
+      "ref": "Philemon 1:16",
+      "translation": "BSB",
+      "text": "no longer as a slave, but better than a slave, as a beloved brother. He is especially beloved to me, but even more so to you, both in person and in the Lord."
+    },
+    "status": "draft"
+  },
+  {
+    "id": "hebrews-complete",
+    "title": "Eyes on Jesus",
+    "kind": "book",
+    "rule": {
+      "type": "book-complete",
+      "book": "hebrews"
+    },
+    "summary": "Read all 13 chapters of Hebrews, then write a closing reflection.",
+    "meaning": [
+      "Hebrews shows Jesus as greater than angels, Moses, and every priest and sacrifice. It honours a great cloud of faithful witnesses and calls us to run with endurance."
+    ],
+    "reflect": "Hebrews says to fix our eyes on Jesus. What helps you keep your eyes on him?",
+    "quote": {
+      "ref": "Hebrews 12:2",
+      "translation": "BSB",
+      "text": "Let us fix our eyes on Jesus, the author and perfecter of our faith, who for the joy set before Him endured the cross, scorning its shame, and sat down at the right hand of the throne of God."
+    },
+    "status": "draft"
+  },
+  {
+    "id": "james-complete",
+    "title": "Doers of the word",
+    "kind": "book",
+    "rule": {
+      "type": "book-complete",
+      "book": "james"
+    },
+    "summary": "Read all 5 chapters of James, then write a closing reflection.",
+    "meaning": [
+      "James writes practical wisdom about trials, the tongue, money and prayer. Real faith, he says, shows itself in what we do."
+    ],
+    "reflect": "James says to be doers of the word. What have you read that you want to put into practice?",
+    "quote": {
+      "ref": "James 1:22",
+      "translation": "BSB",
+      "text": "Be doers of the word, and not hearers only. Otherwise, you are deceiving yourselves."
+    },
+    "status": "draft"
+  },
+  {
+    "id": "1-peter-complete",
+    "title": "He cares for you",
+    "kind": "book",
+    "rule": {
+      "type": "book-complete",
+      "book": "1-peter"
+    },
+    "summary": "Read all 5 chapters of 1 Peter, then write a closing reflection.",
+    "meaning": [
+      "Peter writes to scattered Christians facing suffering. They have a living hope through the resurrection, and they can trust God, who cares for them."
+    ],
+    "reflect": "Peter says to cast your anxieties on God. What worry would you like to hand to him?",
+    "quote": {
+      "ref": "1 Peter 5:7",
+      "translation": "BSB",
+      "text": "Cast all your anxiety on Him, because He cares for you."
+    },
+    "status": "draft"
+  },
+  {
+    "id": "2-peter-complete",
+    "title": "Grow in grace",
+    "kind": "book",
+    "rule": {
+      "type": "book-complete",
+      "book": "2-peter"
+    },
+    "summary": "Read all 3 chapters of 2 Peter, then write a closing reflection.",
+    "meaning": [
+      "In his last letter, Peter warns against false teachers and reminds his readers that God is patient, not slow. Until the Lord comes, keep growing."
+    ],
+    "reflect": "Peter ends by urging us to grow in grace. Where would you like to grow next?",
+    "quote": {
+      "ref": "2 Peter 3:18",
+      "translation": "BSB",
+      "text": "But grow in the grace and knowledge of our Lord and Savior Jesus Christ."
+    },
+    "status": "draft"
+  },
+  {
+    "id": "1-john-complete",
+    "title": "He first loved us",
+    "kind": "book",
+    "rule": {
+      "type": "book-complete",
+      "book": "1-john"
+    },
+    "summary": "Read all 5 chapters of 1 John, then write a closing reflection.",
+    "meaning": [
+      "John writes like a father to his children: God is light, God is love, and those who know him walk in the light and love one another."
+    ],
+    "reflect": "John says we love because God first loved us. How has God's love made you more loving?",
+    "quote": {
+      "ref": "1 John 4:19",
+      "translation": "BSB",
+      "text": "We love because He first loved us."
+    },
+    "status": "draft"
+  },
+  {
+    "id": "2-john-complete",
+    "title": "Walk in love",
+    "kind": "book",
+    "rule": {
+      "type": "book-complete",
+      "book": "2-john"
+    },
+    "summary": "Read the one chapter of 2 John, then write a closing reflection.",
+    "meaning": [
+      "A short letter to the chosen lady and her children, urging them to keep loving one another and to hold on to the truth about Jesus."
+    ],
+    "reflect": "2 John holds love and truth together. Why do you think both matter?",
+    "quote": {
+      "ref": "2 John 1:6",
+      "translation": "BSB",
+      "text": "And this is love, that we walk according to His commandments. This is the very commandment you have heard from the beginning, that you must walk in love."
+    },
+    "status": "draft"
+  },
+  {
+    "id": "3-john-complete",
+    "title": "Imitate what is good",
+    "kind": "book",
+    "rule": {
+      "type": "book-complete",
+      "book": "3-john"
+    },
+    "summary": "Read the one chapter of 3 John, then write a closing reflection.",
+    "meaning": [
+      "John praises Gaius for welcoming travelling teachers, and warns about Diotrephes, who loves to be first. Welcoming others, it turns out, is a way to work for the truth."
+    ],
+    "reflect": "3 John praises welcoming others. Who could you show hospitality to?",
+    "quote": {
+      "ref": "3 John 1:11",
+      "translation": "BSB",
+      "text": "Beloved, do not imitate what is evil, but what is good."
+    },
+    "status": "draft"
+  },
+  {
+    "id": "jude-complete",
+    "title": "Able to keep you",
+    "kind": "book",
+    "rule": {
+      "type": "book-complete",
+      "book": "jude"
+    },
+    "summary": "Read the one chapter of Jude, then write a closing reflection.",
+    "meaning": [
+      "Jude warns against people who twist grace into an excuse, and urges his readers to contend for the faith. He ends with one of the Bible's great blessings."
+    ],
+    "reflect": "Jude says God is able to keep you from stumbling. Where do you need to trust God to keep you?",
+    "quote": {
+      "ref": "Jude 1:24",
+      "translation": "BSB",
+      "text": "Now to Him who is able to keep you from stumbling"
+    },
+    "status": "draft"
+  },
+  {
+    "id": "revelation-complete",
+    "title": "All things new",
+    "kind": "book",
+    "rule": {
+      "type": "book-complete",
+      "book": "revelation"
+    },
+    "summary": "Read all 22 chapters of Revelation, then write a closing reflection.",
+    "meaning": [
+      "John's vision pulls back the curtain on heaven: the Lamb who was slain is on the throne. The story that began in a garden ends in a city where God lives with his people."
+    ],
+    "reflect": "Revelation ends with God making all things new. What are you most looking forward to in the new creation?",
+    "quote": {
+      "ref": "Revelation 21:4",
+      "translation": "BSB",
+      "text": "‘He will wipe away every tear from their eyes,’ and there will be no more death or mourning or crying or pain, for the former things have passed away.”"
     },
     "status": "draft"
   },

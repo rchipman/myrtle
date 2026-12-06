@@ -12,13 +12,19 @@
  *    on or after its due day moves it up a box; right answers before the due day
  *    change nothing; any miss sends it back to box 1. After box 4 it leaves the
  *    schedule. Each right answer to a due question earns XP.review.
- *  - Active days: a day with any read credit or answer. XP.activeDay each.
+ *  - Active days: a day with any read credit, answer or chapter marked read.
+ *    XP.activeDay each.
  *  - Book complete: every key idea in the book read. XP.bookComplete.
+ *  - Book of the Bible finished (its award): every chapter marked read, and,
+ *    where Myrtle has written the book, every key idea read and the latest
+ *    answer to every quiz question right; then the end-of-book reflection
+ *    written. No XP: the award is the reward, so tapping chapters earns none.
  *  - Milestone review passed (see milestones.ts): XP.milestone, first pass only.
  *  - Deep dive complete: the latest answer to every one of its questions is
  *    right (misses can be answered again). XP.deepDive.
  */
 import type { Award, Station } from "@/lib/content/schema";
+import { BOOKS, bookSlug } from "@/lib/bible/books";
 import { addDays, daysBetween, weekStart, type Day } from "./dates";
 import type { AnswerRecord, ProgressState } from "./model";
 
@@ -74,6 +80,7 @@ export function activeDays(state: ProgressState): Day[] {
   const days = new Set<Day>();
   for (const r of state.reads) days.add(r.day);
   for (const a of state.answers) days.add(a.day);
+  for (const c of state.chapters) if (c.read) days.add(c.day);
   return [...days].sort();
 }
 
@@ -309,6 +316,85 @@ export function bookProgress(
   });
 }
 
+// ---------- books of the Bible ----------
+
+/** The key a book's end-of-book reflection is saved under (see store.ts). */
+export const bookReflectionKey = (book: string) => `book-${book}`;
+
+/** Chapters of each book whose latest mark is "read". */
+export function chaptersRead(state: ProgressState): Map<string, Set<number>> {
+  const out = new Map<string, Set<number>>();
+  for (const c of state.chapters) {
+    if (!out.has(c.book)) out.set(c.book, new Set());
+    const set = out.get(c.book)!;
+    if (c.read) set.add(c.chapter);
+    else set.delete(c.chapter);
+  }
+  return out;
+}
+
+export type BibleBookProgress = {
+  /** The book's slug, as book awards name it. */
+  id: string;
+  name: string;
+  chaptersRead: number;
+  chaptersTotal: number;
+  /** Myrtle's key ideas and quiz questions, where it has written the book (else 0). */
+  ideasRead: number;
+  ideasTotal: number;
+  mastered: number;
+  questionsTotal: number;
+  /** The end-of-book reflection has been written. */
+  reflected: boolean;
+  /** Everything above done: the book's award is earned. */
+  complete: boolean;
+  /** Steps done of steps needed, for a quiet "12 of 60". */
+  have: number;
+  need: number;
+};
+
+/**
+ * All 66 books, for their awards. `books` is bookProgress for the same state
+ * (the books Myrtle has written); `chapters` is chaptersRead.
+ */
+export function bibleBookProgress(
+  state: ProgressState,
+  books: BookProgress[],
+  chapters: Map<string, Set<number>> = chaptersRead(state),
+): BibleBookProgress[] {
+  const written = new Map(books.map((b) => [b.id, b]));
+  const notes = new Map(state.reflections.map((r) => [r.session, r.text]));
+  return BOOKS.map((info) => {
+    const id = bookSlug(info);
+    const read = chapters.get(id);
+    const chaptersRead = read
+      ? [...read].filter((c) => c >= 1 && c <= info.chapters).length
+      : 0;
+    const w = written.get(id);
+    const ideasRead = w?.ideasRead ?? 0;
+    const ideasTotal = w?.ideasTotal ?? 0;
+    const mastered = w?.mastered ?? 0;
+    const questionsTotal = w?.questionsTotal ?? 0;
+    const reflected = !!notes.get(bookReflectionKey(id))?.trim();
+    const have = chaptersRead + ideasRead + mastered + (reflected ? 1 : 0);
+    const need = info.chapters + ideasTotal + questionsTotal + 1;
+    return {
+      id,
+      name: info.name,
+      chaptersRead,
+      chaptersTotal: info.chapters,
+      ideasRead,
+      ideasTotal,
+      mastered,
+      questionsTotal,
+      reflected,
+      complete: have === need,
+      have,
+      need,
+    };
+  });
+}
+
 // ---------- XP ----------
 
 export type XpBreakdown = {
@@ -447,7 +533,10 @@ export type AwardFacts = {
   /** steadyWeeks for each daysPerWeek asked for. */
   steady: (perWeek: number) => number;
   onTimeReviews: number;
+  /** Books of the Bible whose award is earned (see bibleBookProgress). */
   completeBooks: Set<string>;
+  /** Each book of the Bible's steps done, of steps needed. */
+  bibleBooks: Map<string, { have: number; need: number }>;
   /** Each deep dive's questions answered right, of its total. */
   dives: Map<string, { right: number; total: number }>;
   /** Each path's sessions complete, of its total (the Path's own rule). */
@@ -479,7 +568,6 @@ export function isEarned(rule: Award["rule"], f: AwardFacts): boolean {
 export function awardProgress(
   rule: Award["rule"],
   f: AwardFacts,
-  books: BookProgress[],
 ): { have: number; need: number } {
   switch (rule.type) {
     case "streak":
@@ -495,8 +583,8 @@ export function awardProgress(
         need: rule.reviews,
       };
     case "book-complete": {
-      const b = books.find((x) => x.id === rule.book);
-      return { have: b?.ideasRead ?? 0, need: b?.ideasTotal ?? 0 };
+      const b = f.bibleBooks.get(rule.book);
+      return { have: b?.have ?? 0, need: b?.need ?? 0 };
     }
     case "deep-dive-complete": {
       const d = f.dives.get(rule.dive);
@@ -545,6 +633,8 @@ export type JourneySummary<
   streak: { current: number; longest: number };
   days: Day[];
   books: BookProgress[];
+  /** All 66 books of the Bible, for their awards. */
+  bible: BibleBookProgress[];
   due: ReviewCard[];
   earned: A[];
   facts: AwardFacts;
@@ -564,6 +654,7 @@ export function summarize<
   const days = activeDays(state);
   const streak = streaks(days, today);
   const books = bookProgress(state, catalog);
+  const bible = bibleBookProgress(state, books);
   const steadyCache = new Map<number, number>();
   const facts: AwardFacts = {
     longestStreak: streak.longest,
@@ -573,7 +664,8 @@ export function summarize<
       return steadyCache.get(perWeek)!;
     },
     onTimeReviews: reviewLog(state.answers).onTime,
-    completeBooks: new Set(books.filter((b) => b.complete).map((b) => b.id)),
+    completeBooks: new Set(bible.filter((b) => b.complete).map((b) => b.id)),
+    bibleBooks: new Map(bible.map((b) => [b.id, b])),
     dives: new Map(
       diveProgress(state, catalog).map((d) => [
         d.id,
@@ -588,6 +680,7 @@ export function summarize<
     streak,
     days,
     books,
+    bible,
     due: dueReviewsFor(state, today),
     earned: awards.filter((a) => isEarned(a.rule, facts)),
     facts,

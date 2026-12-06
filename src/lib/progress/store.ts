@@ -21,6 +21,7 @@ import {
   serialize,
   toExportFile,
   type AnswerRecord,
+  type ChapterRecord,
   type MilestoneRecord,
   type ProgressState,
   type ReflectionRecord,
@@ -149,6 +150,20 @@ export function saveReflection(
     day: localDay(at),
   };
   update((p) => normalize({ ...p, reflections: [...p.reflections, record] }));
+}
+
+/**
+ * Marks one chapter of the Bible read, or unmarks it (`read: false`). Only the
+ * latest mark for a chapter counts.
+ */
+export function markChapter(
+  book: string,
+  chapter: number,
+  read: boolean,
+  at: number = Date.now(),
+) {
+  const record: ChapterRecord = { book, chapter, read, at, day: localDay(at) };
+  update((p) => normalize({ ...p, chapters: [...p.chapters, record] }));
 }
 
 /** Remembers the page the reader opened last, for "Continue where you left off". */

@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ArrowLeft, ArrowRight } from "lucide-react";
+import { ChapterDone } from "@/components/bible/chapter-done";
 import { ChapterPanel } from "@/components/bible/chapter-panel";
 import { PanelToggle, ReaderShell } from "@/components/bible/reader-shell";
 import { ChapterText } from "@/components/myrtle/chapter-text";
@@ -9,11 +10,17 @@ import { EscapeTo } from "@/components/shell/escape-to";
 import { FocusBar } from "@/components/shell/focus-bar";
 import { ReadingSurface } from "@/components/myrtle/reading-surface";
 import { SPEECH_LEGEND } from "@/components/myrtle/speech-text";
-import { BOOK_BY_OSIS, BOOKS, type BookInfo } from "@/lib/bible/books";
+import {
+  BOOK_BY_OSIS,
+  BOOKS,
+  bookSlug,
+  type BookInfo,
+} from "@/lib/bible/books";
 import { bibleHref, bookFromSlug, neighbours } from "@/lib/bible/bible-href";
 import { chapterView } from "@/lib/content/bible-chapter";
 import { chapterLinks } from "@/lib/content/chapter-links";
 import type { Translation } from "@/lib/content/schema";
+import { journeyAwards, journeyCatalog } from "@/lib/content/site-content";
 import { FOCUS_QUIET } from "@/lib/ui";
 
 const TRANSLATIONS: Array<{ id: Translation; credit: string }> = [
@@ -130,6 +137,11 @@ export default async function Page({
   const [book, chapter] = at;
   const back = `/bible#book-${book.osis.toLowerCase()}`;
   const title = `${book.name} ${chapter}`;
+  const id = bookSlug(book);
+  const written = journeyCatalog().books.find((b) => b.id === id);
+  const award = journeyAwards().find(
+    (a) => a.rule.type === "book-complete" && a.rule.book === id,
+  );
   return (
     <ReaderShell
       title={`In ${title}`}
@@ -179,6 +191,18 @@ export default async function Page({
             </ReadingSurface>
           );
         })}
+        <ChapterDone
+          book={id}
+          name={book.name}
+          chapter={chapter}
+          chapters={book.chapters}
+          written={written}
+          award={
+            award?.reflect
+              ? { title: award.title, reflect: award.reflect }
+              : undefined
+          }
+        />
       </article>
       <ChapterNav osis={book.osis} chapter={chapter} />
     </ReaderShell>

@@ -77,8 +77,9 @@ export const MilestoneRecord = z.object({
 export type MilestoneRecord = z.infer<typeof MilestoneRecord>;
 
 /**
- * A private note written in a Path session's Reflect step. It never leaves the
- * browser except in an export the reader makes. Only the latest note for each
+ * A private note written in a Path session's Reflect step, or at the end of a
+ * book of the Bible (session "book-<slug>"). It never leaves the browser
+ * except in an export the reader makes. Only the latest note for each
  * session is kept; an empty note means the reader cleared it.
  */
 export const ReflectionRecord = z.object({
@@ -89,6 +90,21 @@ export const ReflectionRecord = z.object({
 });
 export type ReflectionRecord = z.infer<typeof ReflectionRecord>;
 
+/**
+ * A chapter of the Bible marked read (or unmarked) in the reader. Only the
+ * latest mark for each chapter counts, so a mis-tap can be undone and two
+ * copies still merge by keeping the later mark.
+ */
+export const ChapterRecord = z.object({
+  /** The book's slug: "genesis", "1-samuel", "song-of-songs". */
+  book: Slug,
+  chapter: z.number().int().min(1).max(150),
+  read: z.boolean(),
+  at: At,
+  day: Day,
+});
+export type ChapterRecord = z.infer<typeof ChapterRecord>;
+
 export const ProgressState = z.object({
   v: z.literal(PROGRESS_VERSION),
   reads: z.array(ReadRecord),
@@ -97,6 +113,8 @@ export const ProgressState = z.object({
   milestones: z.array(MilestoneRecord).default([]),
   /** Added with the Path engine; optional so earlier files still read. */
   reflections: z.array(ReflectionRecord).default([]),
+  /** Added with book awards; optional so earlier files still read. */
+  chapters: z.array(ChapterRecord).default([]),
   lastViewed: ViewRecord.nullable(),
   /** Celebrations already shown: "station:ur", "award:seven-days" → when. */
   seen: z.record(z.string().max(80), At),
@@ -109,6 +127,7 @@ export const EMPTY_PROGRESS: ProgressState = Object.freeze({
   answers: [],
   milestones: [],
   reflections: [],
+  chapters: [],
   lastViewed: null,
   seen: {},
 }) as ProgressState;
@@ -151,6 +170,7 @@ export function parseStored(raw: string | null | undefined): {
       answers: keepValid(AnswerRecord, v.answers),
       milestones: keepValid(MilestoneRecord, v.milestones),
       reflections: keepValid(ReflectionRecord, v.reflections),
+      chapters: keepValid(ChapterRecord, v.chapters),
       lastViewed: lastViewed.success ? lastViewed.data : null,
       seen: seen.success ? seen.data : {},
     }),
@@ -189,6 +209,14 @@ export function normalize(s: ProgressState): ProgressState {
     )
       reflections.set(r.session, r);
   }
+  // The latest mark per chapter (ties: "read" wins, so merging is order-independent).
+  const chapters = new Map<string, ChapterRecord>();
+  for (const c of s.chapters ?? []) {
+    const key = `${c.book}|${c.chapter}`;
+    const prev = chapters.get(key);
+    if (!prev || c.at > prev.at || (c.at === prev.at && c.read && !prev.read))
+      chapters.set(key, c);
+  }
   const byTime = <T extends { at: number }>(a: T, b: T) => a.at - b.at;
   return {
     v: PROGRESS_VERSION,
@@ -196,6 +224,7 @@ export function normalize(s: ProgressState): ProgressState {
     answers: [...answers.values()].sort(byTime),
     milestones: [...milestones.values()].sort(byTime),
     reflections: [...reflections.values()].sort(byTime),
+    chapters: [...chapters.values()].sort(byTime),
     lastViewed: s.lastViewed,
     seen: s.seen,
   };
@@ -223,6 +252,7 @@ export function mergeProgress(
     answers: [...a.answers, ...b.answers],
     milestones: [...a.milestones, ...b.milestones],
     reflections: [...a.reflections, ...b.reflections],
+    chapters: [...a.chapters, ...b.chapters],
     lastViewed,
     seen,
   });
@@ -286,7 +316,8 @@ export function parseImportFile(text: string): ImportResult {
     (Array.isArray(p.reads) && p.reads.length > MAX_RECORDS) ||
     (Array.isArray(p.answers) && p.answers.length > MAX_RECORDS) ||
     (Array.isArray(p.milestones) && p.milestones.length > MAX_RECORDS) ||
-    (Array.isArray(p.reflections) && p.reflections.length > MAX_RECORDS)
+    (Array.isArray(p.reflections) && p.reflections.length > MAX_RECORDS) ||
+    (Array.isArray(p.chapters) && p.chapters.length > MAX_RECORDS)
   )
     return { ok: false, error: "This file has too many records." };
   const r = ProgressState.safeParse(p);

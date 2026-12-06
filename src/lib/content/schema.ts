@@ -831,7 +831,11 @@ export const AwardRule = z.discriminatedUnion("type", [
     type: z.literal("faithful-reviewer"),
     reviews: z.number().int().min(1),
   }),
-  /** Every key idea of the book read. */
+  /**
+   * A book of the Bible finished (`book` is its slug: "genesis", "1-samuel"):
+   * every chapter marked read, every key idea read and quiz question answered
+   * right where Myrtle has written the book, and the end-of-book reflection.
+   */
   z.object({ type: z.literal("book-complete"), book: Id }),
   /** Every question in the deep dive answered right (latest answer to each). */
   z.object({ type: z.literal("deep-dive-complete"), dive: Id }),
@@ -850,6 +854,8 @@ export const Award = z.object({
   summary: z.string().min(10).max(120),
   /** The meaning card: 1–2 short paragraphs. */
   meaning: z.array(z.string().min(20)).min(1).max(2),
+  /** A book award's end-of-book reflection question (required for books). */
+  reflect: z.string().min(10).max(200).optional(),
   quote: Quote.optional(),
   status: Status,
 });

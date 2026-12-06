@@ -14,7 +14,7 @@
 import { existsSync } from "node:fs";
 import { join } from "node:path";
 import { findQuoteMismatch } from "../../src/lib/bible/text-core";
-import { BOOK_BY_OSIS } from "../../src/lib/bible/books";
+import { BOOK_BY_OSIS, BOOKS, bookSlug } from "../../src/lib/bible/books";
 import { isValidRef, parseRef } from "../../src/lib/bible/reference";
 import {
   loadContent,
@@ -39,9 +39,12 @@ export function validate(
   content: Content,
   {
     publicDir = join(process.cwd(), "public"),
+    requireBookAwards = true,
   }: {
     /** Where served images live (card tiles are checked against it). */
     publicDir?: string;
+    /** Every book of the Bible must have its award (off for small fixtures). */
+    requireBookAwards?: boolean;
   } = {},
 ): Issue[] {
   const issues: Issue[] = [];
@@ -525,6 +528,12 @@ export function validate(
           `duplicate session "${s.id}" (session ids are shared by every path)`,
         );
       sids.add(s.id);
+      if (s.id.startsWith("book-"))
+        err(
+          p.file,
+          `${at}.id`,
+          `session ids can't start with "book-" (end-of-book reflections use those keys)`,
+        );
       if (!eraIds.has(s.era))
         err(p.file, `${at}.era`, `unknown era "${s.era}"`);
       s.ideas.forEach((id, j) => {
@@ -741,11 +750,30 @@ export function validate(
     prose(s.file, `${at}.text`, [s.text]);
   });
 
-  // ---- awards
+  // ---- awards: one per book of the Bible, plus the rest
+  const bibleBooks = new Set(BOOKS.map(bookSlug));
+  const awarded = new Map<string, number>();
+  for (const a of content.awards)
+    if (a.rule.type === "book-complete")
+      awarded.set(a.rule.book, (awarded.get(a.rule.book) ?? 0) + 1);
+  for (const b of bibleBooks)
+    if ((awarded.get(b) ?? 0) > 1 || (requireBookAwards && !awarded.get(b)))
+      err(
+        "content/journey/awards.json",
+        "",
+        `${b} needs exactly one book award (found ${awarded.get(b) ?? 0})`,
+      );
   content.awards.forEach((a, i) => {
     const at = `${i}`;
-    if (a.rule.type === "book-complete" && !books.has(a.rule.book))
+    if (a.rule.type === "book-complete" && !bibleBooks.has(a.rule.book))
       err(a.file, `${at}.rule.book`, `unknown book "${a.rule.book}"`);
+    if (a.rule.type === "book-complete" && !a.reflect)
+      err(
+        a.file,
+        `${at}.reflect`,
+        "a book award needs its reflection question",
+      );
+    if (a.reflect) prose(a.file, `${at}.reflect`, [a.reflect]);
     if (
       a.rule.type === "deep-dive-complete" &&
       !content.deepDives.some(

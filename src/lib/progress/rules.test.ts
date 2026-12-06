@@ -5,7 +5,10 @@ import {
   XP,
   activeDays,
   awardProgress,
+  bibleBookProgress,
   bookProgress,
+  bookReflectionKey,
+  chaptersRead,
   diveProgress,
   dueReviewsFor,
   isEarned,
@@ -323,11 +326,110 @@ describe("scores, books and awards", () => {
       awards,
       "2026-11-20",
     );
-    expect(sum.earned.map((a) => a.id)).toEqual(["seven", "ruth-done"]);
+    // Ruth's ideas are read, but its chapters, quiz and reflection aren't done.
+    expect(sum.earned.map((a) => a.id)).toEqual(["seven"]);
     expect(sum.streak).toEqual({ current: 0, longest: 7 });
     expect(
       isEarned({ type: "steady-reader", weeks: 1, daysPerWeek: 3 }, sum.facts),
     ).toBe(true);
+  });
+});
+
+describe("books of the Bible", () => {
+  const mark = (book: string, chapter: number, read = true, at = T0) => ({
+    book,
+    chapter,
+    read,
+    at,
+    day: "2026-12-01",
+  });
+  const note = (book: string, text: string) => ({
+    session: bookReflectionKey(book),
+    text,
+    at: T0,
+    day: "2026-12-01",
+  });
+  const award = {
+    id: "ruth-complete",
+    rule: { type: "book-complete", book: "ruth" } as const,
+  };
+  const jude = {
+    id: "jude-complete",
+    rule: { type: "book-complete", book: "jude" } as const,
+  };
+  const allRuth = [1, 2, 3, 4].map((c) => mark("ruth", c));
+
+  it("covers all 66 books, unmarking a chapter takes it back", () => {
+    const s = state({
+      chapters: [
+        mark("ruth", 1),
+        mark("ruth", 2),
+        mark("ruth", 1, false, T0 + 1),
+      ],
+    });
+    expect(chaptersRead(s).get("ruth")).toEqual(new Set([2]));
+    const all = bibleBookProgress(s, bookProgress(s, catalog));
+    expect(all).toHaveLength(66);
+    expect(all.find((b) => b.id === "song-of-songs")?.chaptersTotal).toBe(8);
+    expect(all.find((b) => b.id === "ruth")).toMatchObject({
+      chaptersRead: 1,
+      chaptersTotal: 4,
+      ideasTotal: 2,
+      questionsTotal: 2,
+      have: 1,
+      need: 4 + 2 + 2 + 1,
+      complete: false,
+    });
+  });
+
+  it("asks only chapters and a reflection of a book Myrtle hasn't written", () => {
+    const s = state({ chapters: [mark("jude", 1)] });
+    const s1 = summarize(s, catalog, [], [jude], "2026-12-01");
+    expect(s1.earned).toEqual([]);
+    expect(awardProgress(jude.rule, s1.facts)).toEqual({
+      have: 1,
+      need: 2,
+    });
+    const blank = state({ ...s, reflections: [note("jude", "   ")] });
+    expect(summarize(blank, catalog, [], [jude], "2026-12-01").earned).toEqual(
+      [],
+    );
+    const done = state({
+      ...s,
+      reflections: [note("jude", "Keep yourselves.")],
+    });
+    const s2 = summarize(done, catalog, [], [jude], "2026-12-01");
+    expect(s2.earned.map((a) => a.id)).toEqual(["jude-complete"]);
+  });
+
+  it("needs every chapter, idea, right answer and the reflection", () => {
+    const steps = {
+      chapters: allRuth,
+      reads: [read("loyal", "2026-12-01"), read("glean", "2026-12-01")],
+      answers: [ans("q1", true, "2026-12-01"), ans("q2", true, "2026-12-01")],
+      reflections: [note("ruth", "Loyalty that costs something.")],
+    };
+    const earned = (over: Partial<ProgressState>) =>
+      summarize(state(over), catalog, [], [award], "2026-12-01").earned.length;
+    expect(earned(steps)).toBe(1);
+    expect(earned({ ...steps, chapters: allRuth.slice(1) })).toBe(0);
+    expect(earned({ ...steps, reads: steps.reads.slice(1) })).toBe(0);
+    expect(
+      earned({
+        ...steps,
+        answers: [...steps.answers, ans("q2", false, "2026-12-02")],
+      }),
+    ).toBe(0);
+    expect(earned({ ...steps, reflections: [] })).toBe(0);
+  });
+
+  it("counts a marked chapter as an active day, and gives no XP for it", () => {
+    const s = state({ chapters: [mark("ruth", 1)] });
+    expect(activeDays(s)).toEqual(["2026-12-01"]);
+    expect(activeDays(state({ chapters: [mark("ruth", 1, false)] }))).toEqual(
+      [],
+    );
+    expect(xpBreakdown(s, catalog).total).toBe(XP.activeDay);
   });
 });
 
@@ -382,7 +484,7 @@ describe("deep dives", () => {
     const half = state({ answers: [dive("a", true)] });
     const s2 = summarize(half, withDive, [], [award], "2026-12-01");
     expect(s2.earned).toEqual([]);
-    expect(awardProgress(award.rule, s2.facts, [])).toMatchObject({
+    expect(awardProgress(award.rule, s2.facts)).toMatchObject({
       have: 1,
       need: 3,
     });
@@ -429,7 +531,7 @@ describe("path awards", () => {
     });
     const s1 = summarize(readOnly, withPath, [], [award], "2026-12-01");
     expect(s1.earned).toEqual([]);
-    expect(awardProgress(award.rule, s1.facts, [])).toEqual({
+    expect(awardProgress(award.rule, s1.facts)).toEqual({
       have: 1,
       need: 2,
     });

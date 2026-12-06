@@ -72,7 +72,11 @@ const RUTH = {
   status: "draft",
 };
 
-function issuesFor(over: Files = {}, publicDir?: string) {
+function issuesFor(
+  over: Files = {},
+  publicDir?: string,
+  requireBookAwards = false,
+) {
   const root = mkdtempSync(join(tmpdir(), "myrtle-content-"));
   const files: Files = {
     "sources.json": SOURCES,
@@ -90,7 +94,7 @@ function issuesFor(over: Files = {}, publicDir?: string) {
     );
   }
   const { content, issues } = loadContent(root);
-  return [...issues, ...validate(content, { publicDir })];
+  return [...issues, ...validate(content, { publicDir, requireBookAwards })];
 }
 const only = (
   level: "error" | "warning",
@@ -616,6 +620,7 @@ describe("content validator", () => {
       kind: "book",
       rule: { type: "book-complete", book: "ruth" },
       summary: "Read every key idea in Ruth.",
+      reflect: "Where might small faithfulness matter for you?",
       meaning: ["Ruth gathered grain the harvesters left behind."],
       status: "draft",
     };
@@ -648,7 +653,7 @@ describe("content validator", () => {
         },
       ],
       "journey/awards.json": [
-        { ...AWARD, rule: { type: "book-complete", book: "obadiah" } },
+        { ...AWARD, rule: { type: "book-complete", book: "hezekiah" } },
         { ...STREAK, kind: "book" },
       ],
     }).join("\n");
@@ -658,8 +663,28 @@ describe("content validator", () => {
     expect(errs).toMatch(/unknown era "nowhere"/);
     expect(errs).toMatch(/unknown portrait "nobody"/);
     expect(errs).toMatch(/not verbatim BSB Ruth 1:16/);
-    expect(errs).toMatch(/unknown book "obadiah"/);
+    expect(errs).toMatch(/unknown book "hezekiah"/);
     expect(errs).toMatch(/kind "book" doesn't match rule "streak"/);
+    const twice = run({
+      "journey/awards.json": [AWARD, { ...AWARD, id: "again" }],
+    });
+    expect(twice.join("\n")).toMatch(
+      /ruth needs exactly one book award \(found 2\)/,
+    );
+    const missing = issuesFor(
+      { "journey/awards.json": [AWARD] },
+      undefined,
+      true,
+    )
+      .map((i) => i.message)
+      .join("\n");
+    expect(missing).toMatch(/genesis needs exactly one book award \(found 0\)/);
+    expect(missing).not.toMatch(/^ruth needs/m);
+    expect(
+      run({ "journey/awards.json": [{ ...AWARD, reflect: undefined }] }).join(
+        "\n",
+      ),
+    ).toMatch(/reflect/);
     expect(
       run({ "journey/stations.json": [{ ...STATION, traveler: "Wizard" }] })
         .length,
