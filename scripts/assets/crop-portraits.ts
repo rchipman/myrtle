@@ -1,7 +1,9 @@
 /**
  * Crops each approved portrait into two web tokens:
  *   {id}-medallion.webp  (640px) — the painted circle, trimmed inside the brushed edge
- *   {id}-bust.webp       (256px) — face-centred bust for chips, pins and small tokens
+ *   {id}-bust.webp       (256px) — face-centred bust for rows, cards and pins
+ *   {id}-face.webp       (128px) — the face alone, for tokens of 40px and under,
+ *                        where a bust leaves the face too small (places: the bust)
  * The circle itself is applied in CSS (border-radius), so crops stay square.
  * Usage: npm run art:crop
  */
@@ -14,11 +16,13 @@ type Entry = {
   source: string;
   focus: [number, number];
   review: string;
+  kind?: string;
 };
 type Manifest = {
   defaults: {
     medallion: { cx: number; cy: number; size: number };
     bust: { size: number; dy: number };
+    face: { size: number; dy: number };
   };
   portraits: Entry[];
 };
@@ -53,5 +57,11 @@ for (const p of manifest.portraits) {
     .resize(256, 256)
     .webp({ quality: 82 })
     .toFile(path.join(outDir, `${p.id}-bust.webp`));
+  const f = p.kind === "person" ? manifest.defaults.face : b;
+  await sharp(src)
+    .extract(box(width, height, p.focus[0], p.focus[1] + f.dy, f.size))
+    .resize(128, 128)
+    .webp({ quality: 82 })
+    .toFile(path.join(outDir, `${p.id}-face.webp`));
   console.log(`cropped ${p.id}`);
 }

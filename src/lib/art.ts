@@ -16,6 +16,9 @@ export function allPortraits(): PortraitAsset[] {
   return [...portraits.values()];
 }
 
-export function portraitSrc(id: string, variant: "medallion" | "bust") {
+export function portraitSrc(
+  id: string,
+  variant: "medallion" | "bust" | "face",
+) {
   return `/art/portraits/${id}-${variant}.webp`;
 }

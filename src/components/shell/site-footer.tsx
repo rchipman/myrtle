@@ -4,6 +4,7 @@ import { cn } from "@/lib/cn";
 import { CONTAINER } from "@/lib/ui";
 
 const LINKS = [
+  { href: "/glossary", label: "Glossary" },
   { href: "/about/sources", label: "About our sources" },
   { href: "/credits", label: "Credits" },
   { href: "/report", label: "Report a problem" },

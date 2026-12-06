@@ -1,0 +1,110 @@
+/**
+ * The glossary: every person, place, object and concept in the content graph,
+ * and every Then & Now term (measures, money, time, roles, customs), as one
+ * A–Z list. Each entry knows the ideas that tag it, so a reader can go from a
+ * word to where it is read. Server only; the page passes it to the browser.
+ */
+import "server-only";
+import { getPortrait } from "@/lib/art";
+import { isVisible } from "@/lib/content/load";
+import type { ThenNow } from "@/lib/content/schema";
+import {
+  getContent,
+  visibleBooks,
+  visibleIdeas,
+  visibleReference,
+} from "@/lib/content/site-content";
+import { THEN_NOW_KIND_LABEL } from "@/lib/then-now";
+
+/** The filter groups, in the order the page offers them. */
+export const GLOSSARY_GROUPS = [
+  "People",
+  "Places",
+  "Objects",
+  "Concepts",
+  "Measures and money",
+  "Roles and customs",
+] as const;
+export type GlossaryGroup = (typeof GLOSSARY_GROUPS)[number];
+
+export type GlossaryEntry = {
+  /** Anchor on the glossary page: `person-adam`, `term-cubit`. */
+  key: string;
+  group: GlossaryGroup;
+  /** Shown above the name: "Person", "Concept", "Length". */
+  label: string;
+  name: string;
+  /** Other names a search should find ("Abram", "cubits"). */
+  aliases: string[];
+  summary: string;
+  portrait?: string;
+  /** The full Then & Now entry, for terms. */
+  more?: string;
+  /** Ideas that tag it, in book then reading order. */
+  appears: { href: string; title: string; book: string }[];
+};
+
+const ENTITY = {
+  person: { group: "People", label: "Person", tag: "people" },
+  place: { group: "Places", label: "Place", tag: "places" },
+  object: { group: "Objects", label: "Object", tag: "objects" },
+  theme: { group: "Concepts", label: "Concept", tag: "themes" },
+} as const;
+
+const TERM_GROUP: Record<ThenNow["kind"], GlossaryGroup> = {
+  length: "Measures and money",
+  weight: "Measures and money",
+  money: "Measures and money",
+  volume: "Measures and money",
+  time: "Measures and money",
+  role: "Roles and customs",
+  custom: "Roles and customs",
+};
+
+/** The anchor for an entity or term, so other pages can link straight to it. */
+export const glossaryKey = (kind: string, id: string) =>
+  `${kind in ENTITY ? kind : "term"}-${id}`;
+
+export function glossaryEntries(): GlossaryEntry[] {
+  const ideas = visibleBooks().flatMap((b) =>
+    visibleIdeas(b.id).map((i) => ({ book: b, idea: i })),
+  );
+
+  const entities = getContent()
+    .entities.filter(isVisible)
+    .map((e): GlossaryEntry => {
+      const k = ENTITY[e.kind];
+      return {
+        key: glossaryKey(e.kind, e.id),
+        group: k.group,
+        label: k.label,
+        name: e.name,
+        aliases: e.aliases,
+        summary: e.summary,
+        portrait: getPortrait(e.portrait) ? e.portrait : undefined,
+        appears: ideas
+          .filter(({ idea }) => idea.tags[k.tag].includes(e.id))
+          .map(({ book, idea }) => ({
+            href: `/read/${book.id}/${idea.id}`,
+            title: idea.title,
+            book: book.title,
+          })),
+      };
+    });
+
+  const terms = visibleReference().map((t): GlossaryEntry => ({
+    key: glossaryKey("term", t.id),
+    group: TERM_GROUP[t.kind],
+    label: THEN_NOW_KIND_LABEL[t.kind],
+    // "cubit" → "Cubit": the list is alphabetical by its first letter
+    name: t.term.charAt(0).toUpperCase() + t.term.slice(1),
+    aliases: t.forms,
+    summary: t.summary,
+    more: `/reference/${t.id}`,
+    appears: [],
+  }));
+
+  return [...entities, ...terms].sort((a, b) =>
+    a.name.localeCompare(b.name, "en", { sensitivity: "base" }),
+  );
+}

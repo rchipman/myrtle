@@ -146,6 +146,12 @@
   --page: var(--medallion-canvas);
 }
 
+/* A glossary entry linked to directly (/glossary#person-adam). */
+.glossary-entry:target {
+  background: var(--surface-sunken);
+  outline: 1px solid var(--rule-strong);
+}
+
 /* ---------- Locked → unlocked color reveal ---------- */
 .reveal {
   transition:

@@ -95,6 +95,9 @@ Nothing is pushed since the last push. The repo is at github.com/rchipman/myrtle
 - **Familiarity:** it only opens "Go deeper" for newcomers so far.
 - **Ruth and Romans:** their ideas aren't on the Whole Story path yet (validator warnings). That waits for M4's path build-out.
 
-## Next (M3, after review)
+## M3 (started 2026-12-05; Rob accepted M2 as is, tweaks later)
 
-- The Atlas: map and time, place pins, routes, and the "See it" moments the Path sessions already point at.
+1. **Sprig in the medallions:** done. The sprig stands left of the letter in every medallion; small portraits use a face crop.
+2. **Glossary:** done, at /glossary (linked from Read and the footer).
+3. **Mentions in the text:** a dashed underline on people, places, objects, dates, measurements and unusual words, with a portaled, edge-aware tooltip (medallion, kind, name, summary) that links to the glossary.
+4. **The Atlas:** map and time, place pins, routes, and the "See it" moments the Path sessions already point at. A paid map service or key needs Rob first.

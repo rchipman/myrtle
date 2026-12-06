@@ -2,7 +2,8 @@
   "$comment": "Asset manifest for canonical portrait tokens. focus = face centre as a fraction of the source image (x, y). Run `npm run art:crop` after editing. Every image is an AI-assisted illustration (Gemini 3 Pro Image), reviewed against docs/ILLUSTRATION_GUIDE.md.",
   "defaults": {
     "medallion": { "cx": 0.5, "cy": 0.5, "size": 0.8 },
-    "bust": { "size": 0.42, "dy": 0.07 }
+    "bust": { "size": 0.42, "dy": 0.07 },
+    "face": { "size": 0.3, "dy": 0.02 }
   },
   "portraits": [
     { "id": "jesus", "entity": "person:jesus", "kind": "person", "source": "docs/art/reference/jesus-v3.jpeg", "accent": "#3B4A8C", "accentName": "indigo", "focus": [0.5, 0.37], "review": "approved", "notes": "Fix tassels to mantle corners in a final pass." },

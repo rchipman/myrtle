@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { Bookshelf } from "@/components/myrtle/bookshelf";
 import { shelfGroups } from "@/lib/content/shelf";
 
@@ -16,6 +17,16 @@ export default function Page() {
         <p className="mt-3 type-lead text-ink-muted">
           The whole Bible on one shelf. Take a book down to see who wrote it,
           when and where, the oldest copies we have, and its big ideas.
+        </p>
+        <p className="mt-3 type-ui-body text-ink-muted">
+          Looking for a name or a word?{" "}
+          <Link
+            href="/glossary"
+            className="text-ink underline decoration-rule-strong underline-offset-4 hover:decoration-ink"
+          >
+            The glossary
+          </Link>{" "}
+          has everyone and everything, A to Z.
         </p>
       </header>
       <Bookshelf groups={shelfGroups()} />

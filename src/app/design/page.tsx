@@ -17,7 +17,7 @@ import { EntityChip } from "@/components/myrtle/entity-chip";
 import { IdeaCard } from "@/components/myrtle/idea-card";
 import { IdeaCards } from "@/components/myrtle/idea-cards";
 import { Hero } from "@/components/home/hero";
-import { Portrait } from "@/components/myrtle/portrait";
+import { Portrait, PortraitPlaceholder } from "@/components/myrtle/portrait";
 import { SceneVignette } from "@/components/myrtle/scene";
 import { QuizChoice } from "@/components/myrtle/quiz-choice";
 import { ProseText } from "@/components/myrtle/prose-text";
@@ -344,6 +344,20 @@ export default function DesignPage() {
                 </li>
               ))}
             </ul>
+            <p className="mt-10 mb-4 font-ui text-xs font-semibold tracking-widest text-ink-muted uppercase">
+              Medallions without a painting yet
+            </p>
+            <ul
+              aria-label="Medallion initials, A to Z"
+              className="grid grid-cols-6 gap-4 sm:grid-cols-9 2xl:grid-cols-13"
+            >
+              {Object.keys(SPRIG_PLACEMENT).map((l) => (
+                <li key={l} className="flex flex-col items-center gap-2">
+                  <PortraitPlaceholder size={96} label={l} />
+                  <PortraitPlaceholder size={48} label={l} />
+                </li>
+              ))}
+            </ul>
           </Both>
         </Section>
 
@@ -373,7 +387,7 @@ export default function DesignPage() {
         <Section
           id="portraits"
           title="Portraits"
-          note="Approved reference art, circle-cropped by scripts/assets/crop-portraits.ts. Medallion (full painting) at 72px and up; face-centred bust below."
+          note="Approved reference art, circle-cropped by scripts/assets/crop-portraits.ts. Medallion (full painting) at 72px and up; face-centred bust below; the face alone at 40px and under."
         >
           <Both>
             <div className="flex flex-wrap gap-6">

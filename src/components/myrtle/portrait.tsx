@@ -2,11 +2,11 @@ import Image from "next/image";
 import { getPortrait, portraitSrc } from "@/lib/art";
 import { cn } from "@/lib/cn";
 import { SprigPaths } from "./brand";
-import { sprigStyle } from "./drop-cap";
 
 /**
  * A circular portrait token. Medallion = the full painted circle (cards, stations);
- * bust = face-centred crop (chips, pins). The cream medallion canvas shows as a
+ * bust = face-centred crop (chips, pins); at 40px and under it becomes the
+ * tighter face crop, so the subject stays in frame. The cream medallion canvas shows as a
  * thin ring in both themes, so on Ink it reads as a small parchment card.
  * `locked` renders it in the theme's monochrome (sepia / grey); unlocking reveals color.
  * `readingScale` makes it grow with the Reading Settings text size (--read-scale),
@@ -64,7 +64,11 @@ export function Portrait({
       }}
     >
       <Image
-        src={portraitSrc(id, variant)}
+        // at 40px and under a bust leaves the face too small: the face crop
+        src={portraitSrc(
+          id,
+          variant === "bust" && size <= 40 ? "face" : variant,
+        )}
         alt={alt ?? ""}
         width={size}
         height={size}
@@ -107,24 +111,33 @@ export function PortraitPlaceholder({
           padding: Math.max(1.5, Math.round(size * 0.035)),
         }}
       >
-        <span className="flex size-full items-center justify-center rounded-full border border-rule">
+        <span className="relative flex size-full items-center justify-center overflow-hidden rounded-full border border-rule">
+          {/* The sprig rises in the open left of the circle, the same for
+              every letter, so no letter's strokes swallow it. */}
+          <svg
+            className="absolute"
+            style={{
+              left: "15%",
+              top: "16%",
+              width: "28%",
+              height: "62%",
+              transform: "rotate(-14deg)",
+            }}
+            viewBox="40 40 170 320"
+            preserveAspectRatio="xMidYMid meet"
+          >
+            <SprigPaths />
+          </svg>
           <span
             className="relative leading-none text-ink"
             style={{
               fontFamily: "var(--font-display-canon)",
-              fontSize: size * 0.5,
+              fontSize: size * 0.46,
               paddingTop: size * 0.03,
+              marginLeft: size * 0.16,
             }}
           >
-            <svg
-              className="dropcap-sprig"
-              style={sprigStyle(letter)}
-              viewBox="40 40 170 320"
-              preserveAspectRatio="xMidYMid meet"
-            >
-              <SprigPaths />
-            </svg>
-            <span className="relative">{letter}</span>
+            {letter}
           </span>
         </span>
       </span>
