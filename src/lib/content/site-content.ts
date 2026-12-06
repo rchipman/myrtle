@@ -18,6 +18,7 @@ import { describeModern, entryCertainty, type Mention } from "@/lib/then-now";
 import { isVisible, loadContentOrThrow } from "./load";
 import { arcsWithIdeas, canonicalOrder, ideasInReadingOrder } from "./read";
 import type { QuizView } from "@/components/progress/quiz";
+import { visibleSessions } from "@/lib/progress/path";
 import type { Catalog } from "@/lib/progress/rules";
 import type {
   Award,
@@ -224,33 +225,47 @@ export const diveQuizId = (dive: string) => `deep-dive-${dive}`;
 
 /** Ids of everything the progress rules count: visible books, their ideas and quiz questions. */
 export function journeyCatalog(): Catalog {
-  return {
-    dives: visibleDives().map((d) => ({
-      id: d.id,
-      quiz: diveQuizId(d.id),
-      questions: d.sections.flatMap((s) => s.questions.map((q) => q.id)),
-    })),
-    books: visibleBooks().map((b) => ({
-      id: b.id,
-      title: b.title,
-      ideas: visibleIdeas(b.id).map((i) => i.id),
-      questions: visibleQuizzes(b.id).flatMap((q) =>
-        q.questions.map((x) => ({ quiz: q.id, q: x.id })),
-      ),
-      cards: visibleIdeas(b.id).flatMap((i) => {
-        const quiz = ideaQuiz(b.id, i.id);
-        return i.card && quiz
-          ? [
-              {
-                idea: i.id,
-                quiz: quiz.id,
-                questions: quiz.questions.map((x) => x.id),
-              },
-            ]
+  const dives = visibleDives().map((d) => ({
+    id: d.id,
+    quiz: diveQuizId(d.id),
+    questions: d.sections.flatMap((s) => s.questions.map((q) => q.id)),
+  }));
+  const books = visibleBooks().map((b) => ({
+    id: b.id,
+    title: b.title,
+    ideas: visibleIdeas(b.id).map((i) => i.id),
+    questions: visibleQuizzes(b.id).flatMap((q) =>
+      q.questions.map((x) => ({ quiz: q.id, q: x.id })),
+    ),
+    cards: visibleIdeas(b.id).flatMap((i) => {
+      const quiz = ideaQuiz(b.id, i.id);
+      return i.card && quiz
+        ? [
+            {
+              idea: i.id,
+              quiz: quiz.id,
+              questions: quiz.questions.map((x) => x.id),
+            },
+          ]
+        : [];
+    }),
+  }));
+  // Paths, for their awards: the same sessions visiblePath shows (visible
+  // ideas only; a session left with none drops out).
+  const ideas = new Set(books.flatMap((b) => b.ideas));
+  const cards = new Set(books.flatMap((b) => b.cards.map((c) => c.idea)));
+  const paths = getContent()
+    .paths.filter(isVisible)
+    .map((p) => ({
+      id: p.id,
+      sessions: visibleSessions(p, isVisible).flatMap((s) => {
+        const here = s.ideas.filter((id) => ideas.has(id));
+        return here.length
+          ? [{ ideas: here, cards: here.filter((id) => cards.has(id)) }]
           : [];
       }),
-    })),
-  };
+    }));
+  return { dives, books, paths };
 }
 
 /** Journey stations in order (drafts show in development only). */
@@ -262,12 +277,18 @@ export function journeyStations(): Station[] {
 export function journeyAwards(): Award[] {
   const books = new Set(visibleBooks().map((b) => b.id));
   const dives = new Set(visibleDives().map((d) => d.id));
+  const paths = new Set(
+    journeyCatalog()
+      .paths?.filter((p) => p.sessions.length)
+      .map((p) => p.id),
+  );
   return getContent()
     .awards.filter(
       (a) =>
         isVisible(a) &&
         (a.rule.type !== "book-complete" || books.has(a.rule.book)) &&
-        (a.rule.type !== "deep-dive-complete" || dives.has(a.rule.dive)),
+        (a.rule.type !== "deep-dive-complete" || dives.has(a.rule.dive)) &&
+        (a.rule.type !== "path-complete" || paths.has(a.rule.path)),
     )
     .map(unlocate);
 }

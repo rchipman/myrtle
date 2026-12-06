@@ -426,8 +426,9 @@ export function validate(
     content.entities.map((e) => [`${e.kind}:${e.id}`, e]),
   );
   const onPath = new Set<string>();
+  // Session ids are unique across every path: a session's URL is /path/<id>.
+  const sids = new Set<string>();
   for (const p of content.paths) {
-    const sids = new Set<string>();
     p.sessions.forEach((s, i) => {
       const at = `sessions.${i}`;
       const published = sessionStatus(p.status, s) === "approved";
@@ -441,7 +442,11 @@ export function validate(
           err(p.file, where, `published session "${s.id}" uses draft ${what}`);
       };
       if (sids.has(s.id))
-        err(p.file, `${at}.id`, `duplicate session "${s.id}"`);
+        err(
+          p.file,
+          `${at}.id`,
+          `duplicate session "${s.id}" (session ids are shared by every path)`,
+        );
       sids.add(s.id);
       if (!eraIds.has(s.era))
         err(p.file, `${at}.era`, `unknown era "${s.era}"`);
@@ -671,9 +676,17 @@ export function validate(
       )
     )
       err(a.file, `${at}.rule.dive`, `unknown deep dive "${a.rule.dive}"`);
+    if (
+      a.rule.type === "path-complete" &&
+      !content.paths.some(
+        (p) => a.rule.type === "path-complete" && p.id === a.rule.path,
+      )
+    )
+      err(a.file, `${at}.rule.path`, `unknown path "${a.rule.path}"`);
     const kindFor = {
       "book-complete": "book",
       "deep-dive-complete": "deep-dive",
+      "path-complete": "path",
     };
     if ((kindFor[a.rule.type as keyof typeof kindFor] ?? "habit") !== a.kind)
       err(

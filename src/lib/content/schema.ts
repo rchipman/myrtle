@@ -514,7 +514,9 @@ export const Path = z.object({
   id: Id,
   title: z.string().min(3),
   summary: z.string().min(10).max(240),
-  kind: z.enum(["whole-story", "book-by-book", "short"]),
+  kind: z.enum(["whole-story", "book-by-book", "short", "topic"]),
+  /** A painted scene (content/art/scenes.json) for the path's card. */
+  scene: Id.optional(),
   sessions: z.array(Session).min(1),
   status: Status,
 });
@@ -736,6 +738,8 @@ export const AwardRule = z.discriminatedUnion("type", [
   z.object({ type: z.literal("book-complete"), book: Id }),
   /** Every question in the deep dive answered right (latest answer to each). */
   z.object({ type: z.literal("deep-dive-complete"), dive: Id }),
+  /** Every session of the path complete (every idea read, every card collected). */
+  z.object({ type: z.literal("path-complete"), path: Id }),
 ]);
 export type AwardRule = z.infer<typeof AwardRule>;
 
@@ -743,7 +747,7 @@ export type AwardRule = z.infer<typeof AwardRule>;
 export const Award = z.object({
   id: Id,
   title: z.string().min(3).max(40),
-  kind: z.enum(["habit", "book", "deep-dive"]),
+  kind: z.enum(["habit", "book", "deep-dive", "path"]),
   rule: AwardRule,
   /** One line on how it is earned, shown before it is. */
   summary: z.string().min(10).max(120),

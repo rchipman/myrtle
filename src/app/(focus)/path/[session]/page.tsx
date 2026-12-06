@@ -29,7 +29,9 @@ import { ideaCardArt } from "@/lib/card-art";
 import { cardVerse, questionVerses } from "@/lib/check-items";
 import { displayFace } from "@/lib/card-faces";
 import { isVisible } from "@/lib/content/load";
-import { visiblePath } from "@/lib/content/paths";
+import { PathProvider } from "@/components/path/path-context";
+import { findSession, pathIndex, visiblePaths } from "@/lib/content/paths";
+import { pathHref } from "@/lib/path-href";
 import { claimSourceIds } from "@/lib/content/read";
 import {
   cardFaces,
@@ -54,17 +56,14 @@ import { cn } from "@/lib/cn";
 
 /** With Cache Components a dynamic route needs at least one param; a placeholder 404s. */
 export function generateStaticParams() {
-  const params = (visiblePath()?.sessions ?? []).map((s) => ({
-    session: s.id,
-  }));
+  const params = visiblePaths().flatMap((p) =>
+    p.sessions.map((s) => ({ session: s.id })),
+  );
   return params.length > 0 ? params : [{ session: "__none__" }];
 }
 
-function find(id: string) {
-  const path = visiblePath();
-  const i = path?.sessions.findIndex((s) => s.id === id) ?? -1;
-  return path && i >= 0 ? { path, session: path.sessions[i], n: i + 1 } : null;
-}
+/** Session ids are unique across paths, so the session names its path. */
+const find = findSession;
 
 export async function generateMetadata({
   params,
@@ -365,27 +364,30 @@ export default async function Page({ params }: PageProps<"/path/[session]">) {
     },
   ];
 
+  // The session's own path, for its progress (the layout hands down the main one).
   return (
-    <SessionFrame session={session.id} n={n} title={session.title}>
-      <div>
-        <SessionSteps
-          steps={steps}
-          backHref="/path"
-          backLabel={path.title}
-          title={session.title}
-          overline={
-            <>
-              <span>
-                {path.title} · Session {n} of {total} · about {session.minutes}{" "}
-                minutes
-              </span>
-              {path.status === "draft" && <DraftTag />}
-            </>
-          }
-          status={<SessionStatus session={session.id} />}
-        />
-      </div>
-    </SessionFrame>
+    <PathProvider path={pathIndex(path.id)}>
+      <SessionFrame session={session.id} n={n} title={session.title}>
+        <div>
+          <SessionSteps
+            steps={steps}
+            backHref={pathHref(path.id)}
+            backLabel={path.title}
+            title={session.title}
+            overline={
+              <>
+                <span>
+                  {path.title} · Session {n} of {total} · about{" "}
+                  {session.minutes} minutes
+                </span>
+                {path.status === "draft" && <DraftTag />}
+              </>
+            }
+            status={<SessionStatus session={session.id} />}
+          />
+        </div>
+      </SessionFrame>
+    </PathProvider>
   );
 }
 

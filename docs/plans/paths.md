@@ -64,10 +64,10 @@ book and deep-dive:
 
 ## Every path needs the same machinery first
 
-Today the site has one path, hard-wired (`PATH_ID = "whole-story"`). Before
-a second path can ship: paths keyed by id (`/path/<path>/<session>`, with The
-Whole Story keeping its URLs), progress per path, a path chooser on the Path
-page, and the `path` award kind. Built once, for the Christmas story.
+Built (6 December 2026): session ids are unique across every path, so sessions
+keep `/path/<session>`; The Whole Story stays at `/path`, every other path is
+at `/paths/<id>`, `/paths` lists them all, progress is per path, and a path
+earns an award with the `path-complete` rule (kind `path`).
 
 ## Path 1 outline: Jesus in the Old Testament
 

@@ -19,6 +19,8 @@ import type { Station } from "@/lib/content/schema";
 import { daysBetween, type Day } from "./dates";
 import type { ProgressState } from "./model";
 import {
+  allCards,
+  collectedCards,
   dueReviewsFor,
   isPass,
   questionKey,
@@ -27,6 +29,7 @@ import {
   summarize,
   xpBreakdown,
   type Catalog,
+  type CollectedCard,
   type StationPosition,
 } from "./rules";
 
@@ -35,40 +38,7 @@ export const MIN_CARDS_FOR_REVIEW = 3;
 /** Card strength steps shown as the gilt edge: 0 (just collected) to 3. */
 export const MAX_STRENGTH = 3;
 
-export type CollectedCard = { idea: string; book: string; at: number };
-
-const allCards = (catalog: Catalog) =>
-  catalog.books.flatMap((b) =>
-    (b.cards ?? []).map((c) => ({ ...c, book: b.id })),
-  );
-
-/** Collected cards in the order they were collected. */
-export function collectedCards(
-  state: ProgressState,
-  catalog: Catalog,
-): CollectedCard[] {
-  const cards = allCards(catalog).filter((c) => c.questions.length > 0);
-  const byKey = new Map<string, typeof cards>();
-  for (const c of cards)
-    for (const q of c.questions) {
-      const k = questionKey(c.quiz, q);
-      byKey.set(k, [...(byKey.get(k) ?? []), c]);
-    }
-  const right = new Set<string>();
-  const got = new Map<string, CollectedCard>();
-  for (const a of [...state.answers].sort((x, y) => x.at - y.at)) {
-    const k = questionKey(a.quiz, a.q);
-    if (a.correct) right.add(k);
-    else right.delete(k);
-    if (!a.correct) continue;
-    for (const c of byKey.get(k) ?? []) {
-      if (got.has(c.idea)) continue;
-      if (c.questions.every((q) => right.has(questionKey(c.quiz, q))))
-        got.set(c.idea, { idea: c.idea, book: c.book, at: a.at });
-    }
-  }
-  return [...got.values()];
-}
+export { collectedCards, type CollectedCard } from "./rules";
 
 /** Only the records up to and including time `t`. */
 export function asOf(state: ProgressState, t: number): ProgressState {

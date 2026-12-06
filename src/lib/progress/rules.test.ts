@@ -399,3 +399,45 @@ describe("deep dives", () => {
     );
   });
 });
+
+describe("path awards", () => {
+  const withPath: Catalog = {
+    books: [
+      {
+        ...catalog.books[0],
+        cards: [{ idea: "loyal", quiz: "loyal-quiz", questions: ["q1", "q2"] }],
+      },
+    ],
+    paths: [
+      {
+        id: "pilot",
+        sessions: [
+          { ideas: ["loyal"], cards: ["loyal"] },
+          { ideas: ["glean"], cards: [] },
+        ],
+      },
+    ],
+  };
+  const award = {
+    id: "pilot-walked",
+    rule: { type: "path-complete", path: "pilot" } as const,
+  };
+
+  it("is earned when every session is read and its cards collected", () => {
+    const readOnly = state({
+      reads: [read("loyal", "2026-12-01"), read("glean", "2026-12-01")],
+    });
+    const s1 = summarize(readOnly, withPath, [], [award], "2026-12-01");
+    expect(s1.earned).toEqual([]);
+    expect(awardProgress(award.rule, s1.facts, [])).toEqual({
+      have: 1,
+      need: 2,
+    });
+    const done = state({
+      ...readOnly,
+      answers: [ans("q1", true, "2026-12-01"), ans("q2", true, "2026-12-01")],
+    });
+    const s2 = summarize(done, withPath, [], [award], "2026-12-01");
+    expect(s2.earned.map((a) => a.id)).toEqual(["pilot-walked"]);
+  });
+});

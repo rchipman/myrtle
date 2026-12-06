@@ -5,6 +5,7 @@
  * a session left with no visible idea drops out of the path.
  */
 import "server-only";
+import { MAIN_PATH } from "@/lib/path-href";
 import { isVisible } from "./load";
 import type { KeyIdea, Path, Session } from "./schema";
 import {
@@ -19,8 +20,8 @@ import {
   type PathSessionInfo,
 } from "@/lib/progress/path";
 
-/** The one path there is for now: The Whole Story. */
-export const PATH_ID = "whole-story";
+/** The main path, The Whole Story: the one /path opens on. */
+export const PATH_ID = MAIN_PATH;
 
 export type SessionWithIdeas = Session & {
   ideaViews: Array<KeyIdea & { bookTitle: string }>;
@@ -35,10 +36,13 @@ function ideasById() {
   return out;
 }
 
-/** The path with its visible sessions (each with its visible ideas), or null. */
-export function visiblePath():
-  (Omit<Path, "sessions"> & { sessions: SessionWithIdeas[] }) | null {
-  const path = getContent().paths.find((p) => p.id === PATH_ID);
+export type VisiblePath = Omit<Path, "sessions"> & {
+  sessions: SessionWithIdeas[];
+};
+
+/** A path with its visible sessions (each with its visible ideas), or null. */
+export function visiblePath(id: string = PATH_ID): VisiblePath | null {
+  const path = getContent().paths.find((p) => p.id === id);
   if (!path || !isVisible(path)) return null;
   const ideas = ideasById();
   const sessions = visibleSessions(path, isVisible).flatMap((s) => {
@@ -54,13 +58,33 @@ export function visiblePath():
     summary: path.summary,
     kind: path.kind,
     status: path.status,
+    ...(path.scene && { scene: path.scene }),
     sessions,
   };
 }
 
+/** Every path that can be shown, The Whole Story first. */
+export function visiblePaths(): VisiblePath[] {
+  const ids = getContent().paths.map((p) => p.id);
+  return [PATH_ID, ...ids.filter((id) => id !== PATH_ID)].flatMap(
+    (id) => visiblePath(id) ?? [],
+  );
+}
+
+/** The visible session with this id, its path and its place on it. */
+export function findSession(
+  id: string,
+): { path: VisiblePath; session: SessionWithIdeas; n: number } | null {
+  for (const path of visiblePaths()) {
+    const i = path.sessions.findIndex((s) => s.id === id);
+    if (i >= 0) return { path, session: path.sessions[i], n: i + 1 };
+  }
+  return null;
+}
+
 /** What the client needs to work out path progress (no prose beyond titles). */
-export function pathIndex(): PathInfo | null {
-  const path = visiblePath();
+export function pathIndex(id: string = PATH_ID): PathInfo | null {
+  const path = visiblePath(id);
   if (!path) return null;
   const faces = new Map(cardFaces().map((f) => [f.idea, f]));
   return {

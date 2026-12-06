@@ -729,6 +729,40 @@ describe("content validator", () => {
     expect(errs).toMatch(/published session "s1" uses draft key idea "loyal"/);
     expect(errs).toMatch(/published session "s1" uses draft quiz "loyal-quiz"/);
     expect(errs).toMatch(/published session "s1" uses draft person "ruth"/);
+
+    // Session ids are shared by every path; a path award names a real path.
+    const AWARD = {
+      id: "pilot-walked",
+      title: "Pilot walked",
+      kind: "path",
+      rule: { type: "path-complete", path: "pilot" },
+      summary: "Walk every session of the pilot path.",
+      meaning: ["Every session of the pilot path is complete."],
+      status: "draft",
+    };
+    const two = {
+      ...base,
+      "paths/pilot.json": PATH,
+      "paths/other.json": { ...PATH, id: "other", title: "Other" },
+    };
+    expect(run(two).join("\n")).toMatch(/duplicate session "s1"/);
+    expect(
+      run({
+        ...base,
+        "paths/pilot.json": PATH,
+        "journey/awards.json": [AWARD],
+      }),
+    ).toEqual([]);
+    const bad = run({
+      ...base,
+      "paths/pilot.json": PATH,
+      "journey/awards.json": [
+        { ...AWARD, rule: { type: "path-complete", path: "nowhere" } },
+        { ...AWARD, id: "wrong-kind", kind: "book" },
+      ],
+    }).join("\n");
+    expect(bad).toMatch(/unknown path "nowhere"/);
+    expect(bad).toMatch(/kind "book" doesn't match rule "path-complete"/);
   });
   it("lets a session in an approved path stay a draft", () => {
     const QUIZ = {

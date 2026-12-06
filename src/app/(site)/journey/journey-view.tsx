@@ -565,6 +565,7 @@ const AWARD_KIND: Record<Award["kind"], string> = {
   habit: "Habit",
   book: "Book",
   "deep-dive": "Deep dive",
+  path: "Path",
 };
 
 function Awards({ j, data }: { j: Journey; data: JourneyData }) {

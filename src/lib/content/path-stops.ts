@@ -60,8 +60,8 @@ function mentions(text: string, name: string) {
   return (text.match(new RegExp(`\\b${bare}\\b`, "gi")) ?? []).length;
 }
 
-export function pathStops(): PathStop[] {
-  const path = visiblePath();
+export function pathStops(pathId?: string): PathStop[] {
+  const path = visiblePath(pathId);
   if (!path) return [];
   const content = getContent();
   const entities = new Map<string, (typeof content.entities)[number]>(

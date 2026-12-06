@@ -54,7 +54,16 @@ export type CatalogBook = {
 };
 /** A deep dive: its quiz id (one per dive) and every question id in it. */
 export type CatalogDive = { id: string; quiz: string; questions: string[] };
-export type Catalog = { books: CatalogBook[]; dives?: CatalogDive[] };
+/** A path, for its award: each session's ideas, and the ids of those with a card. */
+export type CatalogPath = {
+  id: string;
+  sessions: Array<{ ideas: string[]; cards: string[] }>;
+};
+export type Catalog = {
+  books: CatalogBook[];
+  dives?: CatalogDive[];
+  paths?: CatalogPath[];
+};
 
 export const questionKey = (quiz: string, q: string) => `${quiz}/${q}`;
 
@@ -394,6 +403,43 @@ export function stationFor<S extends Pick<Station, "xp">>(
   };
 }
 
+// ---------- collected cards ----------
+
+export type CollectedCard = { idea: string; book: string; at: number };
+
+export const allCards = (catalog: Catalog) =>
+  catalog.books.flatMap((b) =>
+    (b.cards ?? []).map((c) => ({ ...c, book: b.id })),
+  );
+
+/** Collected cards in the order they were collected. */
+export function collectedCards(
+  state: ProgressState,
+  catalog: Catalog,
+): CollectedCard[] {
+  const cards = allCards(catalog).filter((c) => c.questions.length > 0);
+  const byKey = new Map<string, typeof cards>();
+  for (const c of cards)
+    for (const q of c.questions) {
+      const k = questionKey(c.quiz, q);
+      byKey.set(k, [...(byKey.get(k) ?? []), c]);
+    }
+  const right = new Set<string>();
+  const got = new Map<string, CollectedCard>();
+  for (const a of [...state.answers].sort((x, y) => x.at - y.at)) {
+    const k = questionKey(a.quiz, a.q);
+    if (a.correct) right.add(k);
+    else right.delete(k);
+    if (!a.correct) continue;
+    for (const c of byKey.get(k) ?? []) {
+      if (got.has(c.idea)) continue;
+      if (c.questions.every((q) => right.has(questionKey(c.quiz, q))))
+        got.set(c.idea, { idea: c.idea, book: c.book, at: a.at });
+    }
+  }
+  return [...got.values()];
+}
+
 // ---------- awards ----------
 
 export type AwardFacts = {
@@ -404,6 +450,8 @@ export type AwardFacts = {
   completeBooks: Set<string>;
   /** Each deep dive's questions answered right, of its total. */
   dives: Map<string, { right: number; total: number }>;
+  /** Each path's sessions complete, of its total (the Path's own rule). */
+  paths: Map<string, { done: number; total: number }>;
 };
 
 export function isEarned(rule: Award["rule"], f: AwardFacts): boolean {
@@ -419,6 +467,10 @@ export function isEarned(rule: Award["rule"], f: AwardFacts): boolean {
     case "deep-dive-complete": {
       const d = f.dives.get(rule.dive);
       return d !== undefined && d.total > 0 && d.right === d.total;
+    }
+    case "path-complete": {
+      const p = f.paths.get(rule.path);
+      return p !== undefined && p.total > 0 && p.done === p.total;
     }
   }
 }
@@ -450,7 +502,36 @@ export function awardProgress(
       const d = f.dives.get(rule.dive);
       return { have: d?.right ?? 0, need: d?.total ?? 0 };
     }
+    case "path-complete": {
+      const p = f.paths.get(rule.path);
+      return { have: p?.done ?? 0, need: p?.total ?? 0 };
+    }
   }
+}
+
+/**
+ * Sessions complete on each path: every idea read and every card collected,
+ * the same rule as lib/progress/path.ts.
+ */
+export function pathsDone(
+  state: ProgressState,
+  catalog: Catalog,
+): Map<string, { done: number; total: number }> {
+  const read = new Set(state.reads.map((r) => r.idea));
+  const got = new Set(collectedCards(state, catalog).map((c) => c.idea));
+  return new Map(
+    (catalog.paths ?? []).map((p) => [
+      p.id,
+      {
+        done: p.sessions.filter(
+          (s) =>
+            s.ideas.every((id) => read.has(id)) &&
+            s.cards.every((id) => got.has(id)),
+        ).length,
+        total: p.sessions.length,
+      },
+    ]),
+  );
 }
 
 // ---------- the whole journey ----------
@@ -499,6 +580,7 @@ export function summarize<
         { right: d.right, total: d.total },
       ]),
     ),
+    paths: pathsDone(state, catalog),
   };
   return {
     xp,

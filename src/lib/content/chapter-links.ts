@@ -19,7 +19,7 @@ import type { LocatorPlace } from "@/components/myrtle/chart-locator";
 import { getPortrait } from "@/lib/art";
 import { allScenes } from "@/lib/scenes";
 import { isVisible } from "./load";
-import { visiblePath } from "./paths";
+import { visiblePaths } from "./paths";
 import type { Entity } from "./schema";
 import {
   getContent,
@@ -160,20 +160,21 @@ export function chapterLinks(osis: string, chapter: number): ChapterLinks {
         });
   }
 
-  // Path sessions that read it: one of their ideas, or their map moment.
-  const path = visiblePath();
+  // Path sessions that read it, on every path: one of their ideas, or their map moment.
   const ideaHit = new Set(ideas.map((i) => i.href.split("/").at(-1)!));
-  const sessions: ChapterLink[] = (path?.sessions ?? []).flatMap((s, i) =>
-    s.ideas.some((id) => ideaHit.has(id)) ||
-    (s.seeIt?.ref !== undefined && touches(s.seeIt.ref))
-      ? [
-          {
-            href: `/path/${s.id}`,
-            title: s.title,
-            note: `${path!.title}, session ${i + 1}`,
-          },
-        ]
-      : [],
+  const sessions: ChapterLink[] = visiblePaths().flatMap((path) =>
+    path.sessions.flatMap((s, i) =>
+      s.ideas.some((id) => ideaHit.has(id)) ||
+      (s.seeIt?.ref !== undefined && touches(s.seeIt.ref))
+        ? [
+            {
+              href: `/path/${s.id}`,
+              title: s.title,
+              note: `${path.title}, session ${i + 1}`,
+            },
+          ]
+        : [],
+    ),
   );
 
   // Atlas journeys with a stop here.
