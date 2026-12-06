@@ -1,4 +1,4 @@
-# Beyond: candidates for medallions, deep dives and scenes
+# Beyond: candidates for medallions, deep dives, events and scenes
 
 Beyond holds the key ideas that aren't about one book of the Bible, filed by
 era (content/beyond/). The first path to use it is How We Got the Bible.
@@ -123,6 +123,44 @@ earn their keep.
 | Chapters and verses | Middle Ages to Reformation | | B | Langton and Estienne |
 | Textual criticism | Modern | yes | A | How manuscripts are compared |
 | Word for word, thought for thought | Modern | yes | A | Translation approaches; ends with the BSB |
+
+## Events
+
+Deep dives today are about a person, place, object or theme
+(`entity: "person:abraham"`). An event's deep dive needs a new entity kind,
+`event`, with a date (or a range, with its certainty) and the place it
+happened. Rob, 2026-12-06: "Also events for the deep dives."
+
+Several of these are where the path corrects a common myth, so their deep
+dives say plainly what we know, what is debated and what is legend.
+
+| Event | When | Era | Deep dive | Pri | Notes |
+| --- | --- | --- | --- | --- | --- |
+| The scroll burned and rewritten | 605–604 BC | Ancient Israel | | B | Jer 36; part of Jeremiah's dive |
+| Josiah's reform | 622 BC | Ancient Israel | yes | A | The book found in the temple (2 Kgs 22–23); what the book was is debated |
+| The fall of Jerusalem and the exile | 586 BC | Ancient Israel | yes | A | How Scripture was kept without a temple |
+| The return, and Ezra's reading | 538–about 445 BC | Second Temple | yes | A | Neh 8; the start of reading aloud and explaining |
+| The Septuagint made | 3rd–2nd century BC | Greek and the NT | yes | A | The Letter of Aristeas legend beside what's known |
+| The temple destroyed | AD 70 | Greek and the NT | yes | B | Josephus saw it; Judaism around the Scriptures after it |
+| "The Council of Jamnia" | about AD 90 | Greek and the NT | | B | A myth to correct: no council closed the Hebrew canon |
+| Marcion's canon | about 144 | Early church | | B | One man's shortened Bible, and the church's answer |
+| "Nicaea chose the books" | 325 | Early church | yes | A | A myth to correct: Nicaea did not decide the canon. Its real business was the creed |
+| Athanasius's Easter letter | 367 | Early church | yes | A | Festal Letter 39: the first list of exactly our 27 |
+| Hippo and Carthage | 393, 397 | Early church | | B | Councils that listed the books in the West |
+| Jerome's Vulgate | 382–405 | Early church | yes | A | From Damasus's request to the finished Latin Bible |
+| The Masoretic text fixed | 7th–10th century | Middle Ages | | B | Tiberias, vowel points, the Aleppo Codex |
+| Wycliffe's Bible, and the Oxford ban | 1380s, 1409 | Middle Ages | yes | A | English Scripture outlawed without a bishop's licence |
+| Gutenberg prints the Bible | about 1455 | Print and Reformation | yes | A | The 42-line Bible, Mainz |
+| Erasmus's Greek New Testament | 1516 | Print and Reformation | | A | The text behind Luther and Tyndale |
+| Luther at the Wartburg | 1521–22 | Print and Reformation | yes | A | The New Testament in German in eleven weeks |
+| Tyndale's New Testament smuggled in | 1526 | Print and Reformation | yes | A | Printed at Worms, bought up and burned in London |
+| Tyndale killed | 1536 | Print and Reformation | | A | "Lord, open the King of England's eyes" |
+| The Council of Trent's list | 1546 | Print and Reformation | yes | A | Why Catholic and Protestant Bibles differ; told fairly from both sides |
+| Hampton Court and the King James Bible | 1604–1611 | Print and Reformation | yes | A | Six companies of translators |
+| Tischendorf at St Catherine's | 1844, 1859 | Modern | yes | A | Sinaiticus found; how it left the monastery is disputed |
+| The Dead Sea Scrolls found | 1946–56 | Modern | yes | A | A thousand years older than the Hebrew Bibles we had |
+| The Aleppo Codex damaged | 1947 | Modern | | B | Riots in Aleppo; pages still missing |
+| Modern translations | 1881 to today | Modern | | B | The Revised Version to the BSB |
 
 ## Scenes
 
