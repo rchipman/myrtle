@@ -295,3 +295,8 @@ export const THEN_NOW_KIND_LABEL: Record<ThenNow["kind"], string> = {
   role: "Role",
   custom: "Custom",
 };
+
+/** "Estimates range from 8–10 a.m." — one full stop, even after "a.m.". */
+export function rangeSentence(range: string): string {
+  return `Estimates range from ${range}${range.endsWith(".") ? "" : "."}`;
+}

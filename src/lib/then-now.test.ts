@@ -10,6 +10,7 @@ import {
   describeModern,
   entryCertainty,
   findTerms,
+  rangeSentence,
   toSegments,
   type ChipEntry,
 } from "./then-now";
@@ -231,6 +232,13 @@ describe("describeModern", () => {
       assumed: "4:30 a.m.",
       range: "3–6 a.m.",
     });
+  });
+
+  it("ends the range sentence with one full stop", () => {
+    expect(rangeSentence("8–10 a.m.")).toBe("Estimates range from 8–10 a.m.");
+    expect(rangeSentence("44–52.5 cm (17–21 in)")).toBe(
+      "Estimates range from 44–52.5 cm (17–21 in).",
+    );
   });
 
   it("formats every real entry without throwing", () => {

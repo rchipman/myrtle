@@ -1,5 +1,15 @@
+import type { ReactNode } from "react";
 import { SprigPaths } from "./brand";
 import { cn } from "@/lib/cn";
+
+/** Splits a paragraph into its drop-cap initial (with any opening punctuation) and the rest. */
+export function splitDropCap(text: string): { lead: string; rest: string } {
+  const t = text.trimStart();
+  // Keep opening punctuation (e.g. a quotation mark) with the initial.
+  const match = t.match(/^([“"‘'(]?)(\p{L})/u);
+  const lead = match ? match[0] : t.slice(0, 1);
+  return { lead, rest: t.slice(lead.length) };
+}
 
 /**
  * A paragraph that opens with an IM Fell drop cap.
@@ -11,18 +21,18 @@ import { cn } from "@/lib/cn";
  */
 export function DropCapParagraph({
   children,
+  rest: restNode,
   level = "plain",
   className,
 }: {
   children: string;
+  /** Rendered after the initial in place of the plain rest of `children`
+   * (e.g. the same text with Then & Now chips). Use `splitDropCap` to get it. */
+  rest?: ReactNode;
   level?: "plain" | "illuminated";
   className?: string;
 }) {
-  const text = children.trimStart();
-  // Keep opening punctuation (e.g. a quotation mark) with the initial.
-  const match = text.match(/^([“"‘'(]?)(\p{L})/u);
-  const lead = match ? match[0] : text.slice(0, 1);
-  const rest = text.slice(lead.length);
+  const { lead, rest } = splitDropCap(children);
   return (
     <p className={cn("dropcap-p", className)}>
       <span className="dropcap" data-level={level}>
@@ -38,7 +48,7 @@ export function DropCapParagraph({
         )}
         {lead}
       </span>
-      {rest}
+      {restNode ?? rest}
     </p>
   );
 }
