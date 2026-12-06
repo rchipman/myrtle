@@ -1,0 +1,6 @@
+# Logos
+The Myrtle mark: a manuscript capital M (IM Fell English) crossed diagonally by a slender myrtle sprig — paired leaves and berries low on the left, the stem rising through the letter — whose gilded flower blooms just above the M's top (the same composition as the illuminated drop cap). Source geometry: `src/components/myrtle/brand.tsx` SprigPaths, placed at translate(-34.5 -15) scale(1.08) over an M at x=75, y=322, size 300 in a 400×400 box (see docs/brand/*.svg).
+- `myrtle-mark-parchment.svg` / `myrtle-mark-ink.svg` — full mark, use at 96px and up.
+- `myrtle-mark-small-*.svg` — simplified mark ("Apex": a large gilded flower crowning the M's centre peak, cut into the letter with a background-colored halo; no branch) for favicons and app icons at 64/32/16px.
+- **Flower colors per theme:** Parchment — petals gilt #A8843C outlined and centered in ink #2E2219. Ink (dark) — petals gilt #C49A4A outlined in dark gold #7A5A22 with a deep-brown #4A3514 heart and stamens. Never outline the flower in the light text color on dark backgrounds.
+Clear space: at least the width of the flower on every side. Never recolor the flower except to the theme's `gilt`; never place the mark on a painting; never add a frame or outline.

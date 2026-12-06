@@ -51,6 +51,9 @@ Manifest structure: entity → canonical + variants[] + scenes[], each with prom
 | Joseph (youth) | joseph-v1.png | many-colored robe | dreamy gaze, flocks at dusk with first stars | approved (API) |
 | Ruth | ruth-v1.png | barley gold | gleaned barley, gleaners, Bethlehem fields | approved (API) |
 | Jerusalem (1st c.) | jerusalem-v1.png | limestone white | Herod's Temple from the Mount of Olives | approved (API) — place vignette |
+| David (youth, ~16) | david-youth-v1.png | crimson | shepherd's staff, sling with stone, lamb — life-stage variant generated from the king portrait | approved (API) — same face/hair carries across ages |
+| Joseph of Nazareth | joseph-nazareth-v1.png | warm umber brown | leaning on a beam in his Nazareth workshop, adze in belt | approved (API) |
+| Mary Magdalene | mary-magdalene-v1.png | deep madder rose | alabaster spice jar at dawn, gazing toward first light (John 20) | approved (API) |
 
 **Rule for every new prompt:** references are for style only — each figure must have a clearly distinct face, age, build, expression and pose from the reference images; vary props and pose so no two figures mirror each other.
 
@@ -71,3 +74,18 @@ Each brief in `scripts/art/prompts.json` = who/era/age; distinct face & build; e
 - **Batch 3 — kings, prophets, women of faith:** Samuel, Saul, Solomon, Elijah, Elisha, Isaiah, Jeremiah, Daniel, Esther, Deborah, Hannah, Jonah, Nehemiah, Ezra.
 - **Batch 4 — New Testament & early church:** James, John, Andrew, Thomas, Matthew, Martha & Mary of Bethany, Lazarus, Stephen, Barnabas, Lydia, Priscilla & Aquila, Timothy, Luke.
 - Life-stage variants and scenes come after canonical portraits (see Asset tiers).
+
+## Hero scenes — status (16:9, in docs/art/scenes/)
+| Scene | File | Notes |
+|---|---|---|
+| Creation | scene-creation-v1.png | Eden at dawn, animals at peace, no figures (#2 rejected: houses in Eden) |
+| Noah | scene-noah-v1.png | family, ark, animals, rainbow, dove |
+| Abraham | scene-abraham-v1.png | under the stars at Mamre |
+| Red Sea | scene-red-sea-v1.png | central Moses, pillar of fire, walls of water — good for center crops |
+| David & Goliath | scene-david-goliath-v1.png | youth David mid-swing, armies on hillsides; Goliath's height modest — fits the "four cubits" reading |
+| Exile | scene-exile-v1.png | harps on the trees, Babylon and ziggurat |
+| Nativity | scene-nativity-v1.png | cave-stable, shepherds, no Magi star (#1 rejected: conflates Matthew's star with Luke's shepherds) |
+| Sermon on the Mount | scene-sermon-mount-v1.png | Jesus with Peter (net) beside, crowd, Sea of Galilee |
+| Empty tomb | scene-empty-tomb-v1.png | Mary Magdalene (rose) leading the women, stone rolled away, linen cloths |
+| Paul's voyage | scene-paul-voyage-v1.png | Paul with letter at the bow (#2 rejected: included Peter, who wasn't on the voyage) |
+Open notes: Goliath's armor is generic Bronze Age/Greek — fine for v1; a Goliath portrait (if wanted) should use 1 Sam 17:5–7 armor (bronze helmet, scale armor, greaves, javelin) and avoid a Greek hoplite crest.
