@@ -1,0 +1,74 @@
+/**
+ * The Path's front door: each session is a stop, and its cards are the
+ * questions in its checks. A card is collected while its latest answer is
+ * right (misses can be answered again, so nothing is lost for good).
+ *
+ * The rules (recorded in docs/DECISIONS.md):
+ *  - The first stop is always open. Every other stop opens once the stop
+ *    before it has at least 80% of its cards (PASS_SHARE, rounded up), or as
+ *    soon as anything has been done at the stop itself (a card or a read), so
+ *    work done elsewhere on Myrtle is never locked away.
+ *  - A stop is mastered when every one of its cards is collected.
+ *  - The current stop is the first open stop not mastered, else the last stop.
+ *
+ * Pure: the page passes the reader's latest answers and reads.
+ */
+import { PASS_SHARE, questionKey } from "./rules";
+import type { AnswerRecord } from "./model";
+
+/** What the rules need about a stop: its question keys and ideas. */
+export type StopKeys = {
+  id: string;
+  /** questionKey(quiz, q) for every question in the stop's checks. */
+  cards: string[];
+  ideas: string[];
+};
+
+export type StopState = {
+  id: string;
+  collected: number;
+  total: number;
+  /** Cards needed to open the next stop. */
+  toOpenNext: number;
+  open: boolean;
+  mastered: boolean;
+};
+
+/** Cards a stop needs before the next one opens: 80%, rounded up. */
+export const cardsToPass = (total: number) => Math.ceil(total * PASS_SHARE);
+
+export function stopStates(
+  stops: StopKeys[],
+  latest: Map<string, Pick<AnswerRecord, "correct">>,
+  read: Set<string>,
+): { stops: StopState[]; current: number } {
+  const out: StopState[] = [];
+  stops.forEach((s, i) => {
+    const collected = s.cards.filter((k) => latest.get(k)?.correct).length;
+    const total = s.cards.length;
+    const prev = out[i - 1];
+    const touched =
+      collected > 0 ||
+      s.ideas.some((id) => read.has(id)) ||
+      s.cards.some((k) => latest.has(k));
+    const open =
+      i === 0 ||
+      touched ||
+      (prev !== undefined && prev.collected >= cardsToPass(prev.total));
+    out.push({
+      id: s.id,
+      collected,
+      total,
+      toOpenNext: Math.max(0, cardsToPass(total) - collected),
+      open,
+      mastered: total > 0 && collected === total,
+    });
+  });
+  const first = out.findIndex((s) => s.open && !s.mastered);
+  return { stops: out, current: first === -1 ? out.length - 1 : first };
+}
+
+/** questionKey for every question of the given quizzes. */
+export const stopCards = (
+  quizzes: Array<{ id: string; questions: Array<{ id: string }> }>,
+) => quizzes.flatMap((z) => z.questions.map((q) => questionKey(z.id, q.id)));

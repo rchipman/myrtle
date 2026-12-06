@@ -1,23 +1,18 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { DraftTag } from "@/components/myrtle/draft-tag";
-import { SceneVignette } from "@/components/myrtle/scene";
-import {
-  PathOverview,
-  PathSummaryLine,
-  type SessionArt,
-} from "@/components/path/path-overview";
+import { ChartFlourish } from "@/components/home/chart-flourish";
+import { PathJourney } from "@/components/path/path-journey";
+import { PathSummaryLine } from "@/components/path/path-overview";
+import { pathStops } from "@/lib/content/path-stops";
 import { visiblePath } from "@/lib/content/paths";
-import { cardFaces } from "@/lib/content/site-content";
-import { eraSceneId as eraScene } from "@/lib/scenes";
-import { ERAS } from "@/lib/story";
 
 export const metadata: Metadata = { title: "The Path" };
 
 /**
- * The guided path: every session, grouped by era and marked from the reader's
- * own records (done, where they are, still ahead). All of them open; the path
- * suggests an order and never enforces it.
+ * The guided path's front door: every session is a stop on a winding road
+ * (PathJourney). A stop opens at 80% of the cards of the one before; the
+ * sessions themselves stay reachable by link, so nothing read is locked away.
  */
 export default function Page() {
   const path = visiblePath();
@@ -39,20 +34,6 @@ export default function Page() {
         </p>
       </section>
     );
-  // Each session card shows its ideas' portraits (distinct) and titles.
-  const faces = new Map(cardFaces().map((f) => [f.idea, f]));
-  const art: Record<string, SessionArt> = {};
-  for (const sn of path.sessions) {
-    const images = [
-      ...new Map(
-        sn.ideas.flatMap((id) => {
-          const img = faces.get(id)?.image;
-          return img ? [[img.src, img] as const] : [];
-        }),
-      ).values(),
-    ].slice(0, 3);
-    art[sn.id] = { images, ideas: sn.ideaViews.map((k) => k.title) };
-  }
   return (
     <div className="pb-16">
       <header className="max-w-2xl">
@@ -65,25 +46,10 @@ export default function Page() {
         </p>
         <PathSummaryLine />
       </header>
-      <div className="mt-(--space-7)">
-        <PathOverview
-          art={art}
-          eras={ERAS.map((e) => {
-            const scene = eraScene(e.id);
-            return {
-              id: e.id,
-              label: e.label,
-              scene: scene ? (
-                <SceneVignette
-                  id={scene}
-                  variant="band"
-                  caption={false}
-                  sizes="(min-width: 72rem) 68rem, 100vw"
-                  className="overflow-hidden rounded-md"
-                />
-              ) : null,
-            };
-          })}
+      <div className="mt-(--space-6)">
+        <PathJourney
+          stops={pathStops()}
+          chart={<ChartFlourish cover id="path-chart-sea" />}
         />
       </div>
       <p className="mt-(--space-7) max-w-2xl type-ui-caption text-ink-muted">

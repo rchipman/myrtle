@@ -1,0 +1,160 @@
+/**
+ * The Path front door's stops: one per visible session, each with its cards
+ * (every question in its checks), a medallion picture, and the cloud of the
+ * people, places, objects and ideas it is about, each weighted by how much
+ * the stop leans on it (see `cloudFor`).
+ */
+import "server-only";
+import { getPortrait, portraitSrc } from "@/lib/art";
+import { stopCards } from "@/lib/progress/stops";
+import { eraSceneId, sceneSrc } from "@/lib/scenes";
+import { ERAS } from "@/lib/story";
+import { visiblePath } from "./paths";
+import type { Tags } from "./schema";
+import { cardFaces, getContent } from "./site-content";
+
+export type CloudKind = "person" | "place" | "object" | "theme";
+
+export type CloudItem = {
+  key: string;
+  kind: CloudKind;
+  name: string;
+  /** 3 = what the stop is most about, 1 = a passing part. */
+  weight: 1 | 2 | 3;
+  /** A face-centred portrait, when the entity has one. */
+  src?: string;
+};
+
+export type PathStop = {
+  id: string;
+  n: number;
+  title: string;
+  eraLabel: string;
+  minutes: number;
+  image: { src: string; alt: string; kind: "portrait" | "tile" | "scene" };
+  cards: string[];
+  ideas: string[];
+  cloud: CloudItem[];
+};
+
+const TAG_KINDS: Array<[keyof Tags, CloudKind]> = [
+  ["people", "person"],
+  ["places", "place"],
+  ["objects", "object"],
+  ["themes", "theme"],
+];
+
+/** Most a cloud shows: more would crowd the medallion. */
+const CLOUD_MAX = 10;
+
+const usable = (id: string | undefined) => {
+  const p = getPortrait(id);
+  return p && p.review !== "rejected" ? p : undefined;
+};
+
+/** How many times a name appears in the text, as a whole word, any case. */
+function mentions(text: string, name: string) {
+  const bare = name
+    .replace(/^the /i, "")
+    .replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+  return (text.match(new RegExp(`\\b${bare}\\b`, "gi")) ?? []).length;
+}
+
+export function pathStops(): PathStop[] {
+  const path = visiblePath();
+  if (!path) return [];
+  const content = getContent();
+  const entities = new Map<string, (typeof content.entities)[number]>(
+    content.entities.map((e) => [`${e.kind}:${e.id}`, e]),
+  );
+  const quizzes = new Map(content.quizzes.map((q) => [q.id, q] as const));
+  const faces = new Map(cardFaces().map((f) => [f.idea, f]));
+
+  return path.sessions.map((s, i) => {
+    const qs = s.quizzes.flatMap((id) => quizzes.get(id) ?? []);
+    const text = [
+      s.recap,
+      ...s.ideaViews.flatMap((k) => [k.title, ...k.body, ...k.deeper]),
+      ...qs.flatMap((q) =>
+        q.questions.flatMap((x) => [x.prompt, x.explanation]),
+      ),
+    ].join("\n");
+
+    // Every tagged entity: tags count twice (the idea is about it), each
+    // mention in the stop's text once, and the session's spotlight gets 3.
+    const score = new Map<string, number>();
+    for (const k of s.ideaViews)
+      for (const [field, kind] of TAG_KINDS)
+        for (const id of k.tags[field] as string[]) {
+          const key = `${kind}:${id}`;
+          score.set(key, (score.get(key) ?? 0) + 2);
+        }
+    const spot = s.spotlight && `${s.spotlight.kind}:${s.spotlight.id}`;
+    if (spot && entities.has(spot)) score.set(spot, (score.get(spot) ?? 0) + 3);
+    const ranked = [...score]
+      .flatMap(([key, base]) => {
+        const e = entities.get(key);
+        return e ? [{ e, key, value: base + mentions(text, e.name) }] : [];
+      })
+      .sort((a, b) => b.value - a.value || a.e.name.localeCompare(b.e.name))
+      .slice(0, CLOUD_MAX);
+
+    // The medallion: the spotlight's portrait, else the first idea's card
+    // art, else the stop's leading figure, else the era's scene.
+    const spotPortrait = usable(
+      spot ? entities.get(spot)?.portrait : undefined,
+    );
+    const face = s.ideas.map((id) => faces.get(id)?.image).find(Boolean);
+    const lead = ranked.map(({ e }) => usable(e.portrait)).find(Boolean);
+    const scene = eraSceneId(s.era);
+    const image = spotPortrait
+      ? {
+          src: portraitSrc(spotPortrait.id, "medallion"),
+          alt: entities.get(spot!)!.name,
+          kind: "portrait" as const,
+        }
+      : face
+        ? { src: face.src, alt: face.alt, kind: face.kind }
+        : lead
+          ? {
+              src: portraitSrc(lead.id, "medallion"),
+              alt: "",
+              kind: "portrait" as const,
+            }
+          : {
+              src: scene ? sceneSrc(scene) : "",
+              alt: "",
+              kind: "scene" as const,
+            };
+
+    // The cloud, less whoever the medallion already shows.
+    const shown = image.src.match(
+      /\/art\/portraits\/(.+)-medallion\.webp$/,
+    )?.[1];
+    const top = ranked[0]?.value ?? 1;
+    const cloud = ranked
+      .filter(({ e }) => !shown || e.portrait !== shown)
+      .map(({ e, key, value }): CloudItem => {
+        const p = usable(e.portrait);
+        return {
+          key,
+          kind: e.kind as CloudKind,
+          name: e.name,
+          weight: value >= top * 0.6 ? 3 : value >= top * 0.3 ? 2 : 1,
+          src: p ? portraitSrc(p.id, "bust") : undefined,
+        };
+      });
+
+    return {
+      id: s.id,
+      n: i + 1,
+      title: s.title,
+      eraLabel: ERAS.find((e) => e.id === s.era)?.label ?? s.era,
+      minutes: s.minutes,
+      image,
+      cards: stopCards(qs),
+      ideas: s.ideas,
+      cloud,
+    };
+  });
+}

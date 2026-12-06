@@ -57,7 +57,19 @@ function Rose({ r = 30 }: { r?: number }) {
   );
 }
 
-export function ChartFlourish({ className }: { className?: string }) {
+/**
+ * `cover` fills its box instead (preserveAspectRatio slice), for a chart used
+ * as a background; give each chart on a page its own `id` (the sea mask's).
+ */
+export function ChartFlourish({
+  className,
+  cover = false,
+  id = "chart-sea",
+}: {
+  className?: string;
+  cover?: boolean;
+  id?: string;
+}) {
   const [rx, ry] = ROSE;
   const span = CHART.width + CHART.height;
   return (
@@ -67,7 +79,8 @@ export function ChartFlourish({ className }: { className?: string }) {
     >
       <svg
         viewBox={`0 0 ${CHART.width} ${CHART.height}`}
-        className="block h-auto w-full"
+        preserveAspectRatio={cover ? "xMidYMid slice" : undefined}
+        className={cover ? "block size-full" : "block h-auto w-full"}
         fill="none"
         stroke="currentColor"
         strokeLinecap="round"
@@ -75,7 +88,7 @@ export function ChartFlourish({ className }: { className?: string }) {
       >
         <defs>
           <mask
-            id="chart-sea"
+            id={id}
             maskUnits="userSpaceOnUse"
             x={0}
             y={0}
@@ -100,7 +113,7 @@ export function ChartFlourish({ className }: { className?: string }) {
         </g>
         <path
           d={CHART.coast}
-          mask="url(#chart-sea)"
+          mask={`url(#${id})`}
           strokeWidth={9}
           strokeDasharray="0.55 2.6"
           strokeLinecap="butt"

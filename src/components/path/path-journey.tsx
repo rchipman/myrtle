@@ -1,0 +1,613 @@
+"use client";
+/**
+ * The Path's front door. A white road winds across an antique chart; the
+ * chosen stop sits in the middle as a large medallion with its cards counted
+ * underneath, and the stop's people, places, objects and ideas fan out from
+ * behind it, sized by how much the stop is about them. Moving between stops
+ * pans along the road. Opening a stop takes 80% of the one before; collecting
+ * every card masters it (a gold ring and the Myrtle sprig).
+ *
+ * The rules live in lib/progress/stops.ts; the stops come from the server
+ * (lib/content/path-stops.ts). Under reduced motion everything still moves
+ * between states, just without travel or float.
+ */
+import {
+  useEffect,
+  useMemo,
+  useRef,
+  useState,
+  type KeyboardEvent,
+  type ReactNode,
+} from "react";
+import Link from "next/link";
+import {
+  ArrowRight,
+  Box,
+  Check,
+  ChevronLeft,
+  ChevronRight,
+  Lightbulb,
+  Lock,
+  MapPin,
+  UserRound,
+} from "lucide-react";
+import { SprigPaths } from "@/components/myrtle/brand";
+import type { CloudItem, CloudKind, PathStop } from "@/lib/content/path-stops";
+import { useProgress } from "@/lib/progress/hooks";
+import { latestAnswers } from "@/lib/progress/rules";
+import { stopStates, type StopState } from "@/lib/progress/stops";
+import { cn } from "@/lib/cn";
+
+const KIND_ICON: Record<CloudKind, typeof MapPin> = {
+  person: UserRound,
+  place: MapPin,
+  object: Box,
+  theme: Lightbulb,
+};
+const KIND_LABEL: Record<CloudKind, string> = {
+  person: "Person",
+  place: "Place",
+  object: "Object",
+  theme: "Idea",
+};
+
+/** Travel time between stops; the cloud fans out once the road is walked. */
+const TRAVEL_MS = 850;
+
+function useReducedMotion() {
+  const [reduced, setReduced] = useState(false);
+  useEffect(() => {
+    const m = window.matchMedia("(prefers-reduced-motion: reduce)");
+    const on = () => setReduced(m.matches);
+    on();
+    m.addEventListener("change", on);
+    return () => m.removeEventListener("change", on);
+  }, []);
+  return reduced;
+}
+
+/** The stage's width, measured; a sensible desktop guess before it is. */
+function useWidth() {
+  const ref = useRef<HTMLDivElement>(null);
+  const [w, setW] = useState(960);
+  useEffect(() => {
+    const el = ref.current;
+    if (!el) return;
+    const ro = new ResizeObserver(([e]) => setW(e.contentRect.width));
+    ro.observe(el);
+    return () => ro.disconnect();
+  }, []);
+  return [ref, w] as const;
+}
+
+export function PathJourney({
+  stops,
+  chart,
+}: {
+  stops: PathStop[];
+  /** The antique chart, rendered on the server, laid behind the road. */
+  chart: ReactNode;
+}) {
+  const progress = useProgress();
+  const reduced = useReducedMotion();
+  const [stageRef, width] = useWidth();
+  const narrow = width < 640;
+
+  const { stops: states, current } = useMemo(() => {
+    const latest = latestAnswers(progress?.answers ?? []);
+    const read = new Set((progress?.reads ?? []).map((r) => r.idea));
+    return stopStates(stops, latest, read);
+  }, [progress, stops]);
+
+  // null follows the reader's current stop until they choose one.
+  const [chosen, setChosen] = useState<number | null>(null);
+  const sel = chosen ?? current;
+  const [fanned, setFanned] = useState<number | null>(null);
+  const timer = useRef<number | undefined>(undefined);
+
+  // First paint: let the cloud fan out once the page has settled.
+  useEffect(() => {
+    timer.current = window.setTimeout(() => setFanned(-1), 250);
+    return () => window.clearTimeout(timer.current);
+  }, []);
+
+  const go = (i: number) => {
+    const next = Math.max(0, Math.min(stops.length - 1, i));
+    if (next === sel) return;
+    setChosen(next);
+    setFanned(null);
+    window.clearTimeout(timer.current);
+    timer.current = window.setTimeout(
+      () => setFanned(next),
+      reduced ? 0 : TRAVEL_MS - 150,
+    );
+  };
+  const isFanned = fanned === -1 || fanned === sel;
+
+  // Geometry, in stage pixels.
+  const H = narrow ? 470 : 500;
+  const cy = narrow ? 185 : 215;
+  const M = narrow ? 132 : 184;
+  const S = Math.max(260, Math.min(560, width * 0.62));
+  const A = narrow ? 70 : 96;
+  const x = (i: number) => (i + 1) * S;
+  const lastOpen = states.reduce((n, s, i) => (s.open ? i : n), 0);
+  const road = useMemo(() => {
+    const seg = (i: number) => {
+      const up = i % 2 === 0 ? -1 : 1;
+      return `C${x(i) + S * 0.45} ${cy + A * up} ${x(i + 1) - S * 0.45} ${cy + A * up} ${x(i + 1)} ${cy}`;
+    };
+    const run = (from: number, to: number) => {
+      let d = `M${x(from)} ${cy}`;
+      for (let i = from; i < to; i++) d += seg(i);
+      return d;
+    };
+    return { all: run(-1, stops.length + 1), walked: run(-1, lastOpen) };
+    // x depends on S only
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [S, cy, A, stops.length, lastOpen]);
+
+  const stop = stops[sel];
+  const state = states[sel];
+  if (!stop || !state) return null;
+  const camera = width / 2 - x(sel);
+  const travel = reduced
+    ? "none"
+    : `transform ${TRAVEL_MS}ms cubic-bezier(.65,0,.35,1)`;
+
+  const onKey = (e: KeyboardEvent) => {
+    if (e.key === "ArrowRight") go(sel + 1);
+    else if (e.key === "ArrowLeft") go(sel - 1);
+    else return;
+    e.preventDefault();
+  };
+
+  const cloud = narrow ? stop.cloud.slice(0, 7) : stop.cloud;
+
+  return (
+    <section
+      aria-label="The path, stop by stop"
+      aria-roledescription="carousel"
+      onKeyDown={onKey}
+      className="relative overflow-clip rounded-xl border border-rule bg-surface-sunken"
+    >
+      <div className="pointer-events-none absolute inset-0 opacity-60">
+        {chart}
+      </div>
+
+      <div ref={stageRef} className="relative" style={{ height: H }}>
+        {/* The road and every stop on it, panned so the chosen stop is centred. */}
+        <div
+          className="absolute inset-y-0 left-0"
+          style={{
+            width: x(stops.length + 1),
+            transform: `translateX(${camera}px)`,
+            transition: travel,
+          }}
+        >
+          <svg
+            aria-hidden
+            className="absolute inset-0 overflow-visible"
+            width={x(stops.length + 1)}
+            height={H}
+            fill="none"
+            strokeLinecap="round"
+          >
+            <path d={road.all} stroke="var(--rule-strong)" strokeWidth={20} />
+            <path
+              d={road.all}
+              stroke="var(--surface-raised)"
+              strokeWidth={16}
+            />
+            <path
+              d={road.walked}
+              stroke="var(--ink-muted)"
+              strokeWidth={2}
+              strokeDasharray="2 9"
+            />
+          </svg>
+          {stops.map((s, i) => (
+            <StopToken
+              key={s.id}
+              stop={s}
+              state={states[i]}
+              selected={i === sel}
+              size={M}
+              small={narrow ? 44 : 56}
+              left={x(i)}
+              top={cy}
+              reduced={reduced}
+              onSelect={() => go(i)}
+            />
+          ))}
+        </div>
+
+        {/* The cloud: fans out from behind the chosen medallion. */}
+        <ul
+          aria-label={`Who and what “${stop.title}” is about`}
+          className="pointer-events-none absolute inset-0"
+        >
+          {cloud.map((item, k) => (
+            <CloudToken
+              key={`${stop.id}-${item.key}`}
+              item={item}
+              index={k}
+              count={cloud.length}
+              shown={isFanned}
+              center={[width / 2, cy]}
+              medallion={M}
+              bounds={[width, H]}
+              narrow={narrow}
+              reduced={reduced}
+            />
+          ))}
+        </ul>
+
+        {/* What sits under the medallion: where, what, and the cards. */}
+        <div
+          className="absolute inset-x-0 px-4 text-center"
+          style={{ top: cy + M / 2 + 18 }}
+          aria-live="polite"
+        >
+          <p className="type-ui-overline text-ink-muted">
+            Stop {stop.n} of {stops.length} · {stop.eraLabel}
+          </p>
+          <h2 className="mt-1 font-read text-2xl leading-tight font-medium text-ink sm:text-3xl">
+            {stop.title}
+          </h2>
+          <CardPips state={state} />
+        </div>
+      </div>
+
+      <Controls
+        stops={stops}
+        states={states}
+        sel={sel}
+        go={go}
+        narrow={narrow}
+      />
+    </section>
+  );
+}
+
+function StopToken({
+  stop,
+  state,
+  selected,
+  size,
+  small,
+  left,
+  top,
+  reduced,
+  onSelect,
+}: {
+  stop: PathStop;
+  state: StopState;
+  selected: boolean;
+  size: number;
+  small: number;
+  left: number;
+  top: number;
+  reduced: boolean;
+  onSelect: () => void;
+}) {
+  const scale = selected ? 1 : small / size;
+  const label = `Stop ${stop.n}: ${stop.title}${
+    state.mastered ? ", mastered" : state.open ? "" : ", not open yet"
+  }`;
+  return (
+    <button
+      type="button"
+      onClick={onSelect}
+      aria-label={label}
+      aria-current={selected ? "step" : undefined}
+      tabIndex={selected ? -1 : 0}
+      className={cn(
+        "group absolute rounded-full focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-ink",
+        selected ? "z-10 cursor-default" : "z-0",
+      )}
+      style={{
+        left,
+        top,
+        width: size,
+        height: size,
+        transform: `translate(-50%, -50%) scale(${scale})`,
+        transition: reduced
+          ? "none"
+          : "transform 700ms cubic-bezier(.65,0,.35,1)",
+      }}
+    >
+      <span
+        className={cn(
+          "absolute inset-0 overflow-hidden rounded-full bg-surface-raised shadow-raised",
+          state.mastered
+            ? "border-gilt"
+            : selected
+              ? "border-surface-raised"
+              : "border-rule-strong",
+        )}
+        style={{ borderWidth: selected ? 7 : 7 * (size / small) * 0.35 }}
+      >
+        {stop.image.src && (
+          // eslint-disable-next-line @next/next/no-img-element -- scaled by transform; next/image would refetch per size
+          <img
+            src={stop.image.src}
+            alt=""
+            className={cn(
+              "size-full object-cover",
+              !state.open && "opacity-55 grayscale",
+            )}
+          />
+        )}
+      </span>
+      {state.mastered && selected && (
+        <svg
+          aria-hidden
+          viewBox="0 0 400 400"
+          className="pointer-events-none absolute -bottom-[24%] -left-[24%] w-full drop-shadow-sm"
+        >
+          <SprigPaths transform="rotate(-24 120 300) translate(10 -20) scale(1)" />
+        </svg>
+      )}
+      {!selected && (
+        <span
+          aria-hidden
+          className="absolute -top-[6%] -right-[6%] grid size-[46%] place-items-center rounded-full border-2 border-surface-raised bg-ink font-ui text-[3.25rem] font-semibold text-on-ink tabular-nums"
+        >
+          {state.mastered ? (
+            <Check className="size-[60%]" strokeWidth={3} />
+          ) : !state.open ? (
+            <Lock className="size-[50%]" strokeWidth={2.5} />
+          ) : (
+            stop.n
+          )}
+        </span>
+      )}
+    </button>
+  );
+}
+
+/** Where cloud item k of n sits: around the medallion, clear of the caption below. */
+function placement(
+  k: number,
+  n: number,
+  size: number,
+  center: [number, number],
+  medallion: number,
+  bounds: [number, number],
+  narrow: boolean,
+) {
+  // Angles run clockwise from lower left, over the top, to lower right,
+  // leaving a wedge open below for the title.
+  const gap = narrow ? 70 : 56;
+  const from = 90 + gap;
+  const span = 360 - gap * 2;
+  const angle =
+    ((from + (n === 1 ? span / 2 : (span * k) / (n - 1))) * Math.PI) / 180;
+  const ring =
+    medallion / 2 +
+    size / 2 +
+    (narrow ? 22 : 34) +
+    (k % 2) * (narrow ? 26 : 46);
+  const rx = ring * (narrow ? 1.05 : 1.55);
+  let dx = Math.cos(angle) * rx;
+  let dy = Math.sin(angle) * ring;
+  const [w, h] = bounds;
+  const m = 8;
+  dx = Math.max(-w / 2 + size / 2 + m, Math.min(w / 2 - size / 2 - m, dx));
+  dy = Math.max(
+    -center[1] + size / 2 + m,
+    Math.min(h - center[1] - size - 40, dy),
+  );
+  return [dx, dy] as const;
+}
+
+function CloudToken({
+  item,
+  index,
+  count,
+  shown,
+  center,
+  medallion,
+  bounds,
+  narrow,
+  reduced,
+}: {
+  item: CloudItem;
+  index: number;
+  count: number;
+  shown: boolean;
+  center: [number, number];
+  medallion: number;
+  bounds: [number, number];
+  narrow: boolean;
+  reduced: boolean;
+}) {
+  const size = (narrow ? [0, 34, 42, 52] : [0, 44, 56, 70])[item.weight];
+  const [dx, dy] = placement(
+    index,
+    count,
+    size,
+    center,
+    medallion,
+    bounds,
+    narrow,
+  );
+  const Icon = KIND_ICON[item.kind];
+  return (
+    <li
+      className="absolute flex flex-col items-center"
+      style={{
+        left: center[0],
+        top: center[1],
+        width: size,
+        marginLeft: -size / 2,
+        marginTop: -size / 2,
+        opacity: shown ? 1 : 0,
+        transform: shown
+          ? `translate(${dx}px, ${dy}px) scale(1)`
+          : "translate(0, 0) scale(0.3)",
+        transition: reduced
+          ? "opacity 150ms"
+          : `transform 600ms cubic-bezier(.2,.8,.25,1.1) ${index * 45}ms, opacity 300ms ${index * 45}ms`,
+      }}
+    >
+      <span
+        className="path-float flex flex-col items-center"
+        style={{ animationDelay: `${-index * 0.7}s` }}
+      >
+        <span
+          className="grid place-items-center overflow-hidden rounded-full border-2 border-surface-raised bg-surface shadow-raised"
+          style={{ width: size, height: size }}
+        >
+          {item.src ? (
+            // eslint-disable-next-line @next/next/no-img-element -- small decorative crop
+            <img src={item.src} alt="" className="size-full object-cover" />
+          ) : (
+            <Icon aria-hidden className="size-[42%] text-ink-muted" />
+          )}
+        </span>
+        <span
+          className={cn(
+            "mt-1 rounded-sm bg-surface-raised/85 px-1.5 text-center font-ui leading-tight whitespace-nowrap text-ink",
+            item.weight === 3 ? "text-sm font-semibold" : "text-xs",
+          )}
+        >
+          <span className="sr-only">{KIND_LABEL[item.kind]}: </span>
+          {item.name}
+        </span>
+      </span>
+    </li>
+  );
+}
+
+/** The stop's cards as a row of small card shapes, filled when collected. */
+function CardPips({ state }: { state: StopState }) {
+  return (
+    <div className="mt-2 flex flex-col items-center gap-1.5">
+      <span aria-hidden className="flex gap-1">
+        {Array.from({ length: state.total }, (_, i) => (
+          <span
+            key={i}
+            className={cn(
+              "h-4 w-3 rounded-[3px] border",
+              i < state.collected
+                ? "border-ink bg-ink"
+                : "border-rule-strong bg-surface-raised",
+            )}
+          />
+        ))}
+      </span>
+      <span className="type-ui-label text-ink">
+        {state.collected} of {state.total} cards collected
+        {state.mastered && " · mastered"}
+      </span>
+    </div>
+  );
+}
+
+function Controls({
+  stops,
+  states,
+  sel,
+  go,
+  narrow,
+}: {
+  stops: PathStop[];
+  states: StopState[];
+  sel: number;
+  go: (i: number) => void;
+  narrow: boolean;
+}) {
+  const stop = stops[sel];
+  const state = states[sel];
+  const prev = states[sel - 1];
+  const arrow =
+    "grid size-10 shrink-0 place-items-center rounded-full border border-rule-strong bg-surface-raised text-ink transition-colors hover:border-ink disabled:opacity-40 disabled:hover:border-rule-strong";
+  return (
+    <div className="relative border-t border-rule bg-surface-raised/90 px-4 py-4 backdrop-blur-sm sm:px-6">
+      <div className="flex items-center gap-3">
+        <button
+          type="button"
+          className={arrow}
+          onClick={() => go(sel - 1)}
+          disabled={sel === 0}
+          aria-label="Previous stop"
+        >
+          <ChevronLeft className="size-5" />
+        </button>
+        <ol className="flex min-w-0 flex-1 items-center justify-center gap-1 overflow-x-auto py-1 sm:gap-1.5">
+          {stops.map((s, i) => {
+            const st = states[i];
+            return (
+              <li key={s.id}>
+                <button
+                  type="button"
+                  onClick={() => go(i)}
+                  aria-label={`Stop ${s.n}: ${s.title}`}
+                  aria-current={i === sel ? "step" : undefined}
+                  title={s.title}
+                  className={cn(
+                    "grid place-items-center rounded-full border transition-all",
+                    narrow ? "size-5" : "size-7",
+                    i === sel
+                      ? "scale-125 border-ink bg-ink text-on-ink"
+                      : st.mastered
+                        ? "border-ink bg-surface text-ink"
+                        : st.open
+                          ? "border-ink-muted bg-surface-raised text-ink-muted"
+                          : "border-dashed border-rule-strong bg-transparent text-ink-muted",
+                  )}
+                >
+                  {st.mastered ? (
+                    <Check
+                      className={narrow ? "size-3" : "size-3.5"}
+                      strokeWidth={3}
+                    />
+                  ) : (
+                    !narrow && (
+                      <span className="font-ui text-[0.6875rem] tabular-nums">
+                        {s.n}
+                      </span>
+                    )
+                  )}
+                </button>
+              </li>
+            );
+          })}
+        </ol>
+        <button
+          type="button"
+          className={arrow}
+          onClick={() => go(sel + 1)}
+          disabled={sel === stops.length - 1}
+          aria-label="Next stop"
+        >
+          <ChevronRight className="size-5" />
+        </button>
+      </div>
+      <div className="mt-4 flex justify-center">
+        {state.open ? (
+          <Link
+            href={`/path/${stop.id}`}
+            className="inline-flex items-center gap-2 rounded-full bg-ink px-6 py-3 font-ui text-base font-medium text-on-ink shadow-raised transition-transform hover:-translate-y-0.5"
+          >
+            {state.mastered
+              ? "Walk it again"
+              : state.collected > 0
+                ? "Keep walking"
+                : "Walk the path"}
+            <ArrowRight className="size-4" />
+          </Link>
+        ) : (
+          <p className="inline-flex items-center gap-2 rounded-full border border-dashed border-rule-strong px-5 py-3 text-center font-ui text-sm text-ink-muted">
+            <Lock className="size-4 shrink-0" />
+            {prev
+              ? `Collect ${prev.toOpenNext} more ${prev.toOpenNext === 1 ? "card" : "cards"} at “${stops[sel - 1].title}” to open this stop.`
+              : "Not open yet."}
+          </p>
+        )}
+      </div>
+    </div>
+  );
+}
