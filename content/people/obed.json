@@ -1,0 +1,25 @@
+{
+  "kind": "person",
+  "id": "obed",
+  "name": "Obed",
+  "summary": "The son of Ruth and Boaz, whom Naomi took in her arms; he became the father of Jesse and the grandfather of King David.",
+  "claims": [
+    {
+      "text": "Obed was born to Ruth and Boaz, and became the father of Jesse and grandfather of David.",
+      "certainty": "scripture",
+      "refs": ["Ruth 4:13-17", "Ruth 4:21-22"]
+    },
+    {
+      "text": "The neighbor women named Obed and said that a son had been born to Naomi.",
+      "certainty": "scripture",
+      "refs": ["Ruth 4:17"]
+    }
+  ],
+  "tags": {
+    "passages": ["Ruth 4:13-22", "Matt 1:5"],
+    "people": ["ruth", "boaz", "naomi", "david"],
+    "places": ["bethlehem"],
+    "themes": []
+  },
+  "status": "draft"
+}

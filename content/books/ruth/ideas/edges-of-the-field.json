@@ -1,0 +1,58 @@
+{
+  "book": "ruth",
+  "status": "draft",
+  "id": "edges-of-the-field",
+  "arc": "gleaning",
+  "order": 3,
+  "title": "Gleaning: the law that left the edges for the poor",
+  "body": [
+    "Ruth and Naomi arrived at the start of the barley harvest, and Ruth asked to go and glean. Gleaning means picking up the grain the reapers leave behind. This was not begging. It was a practice written into Israel's law.",
+    "Leviticus told landowners not to reap to the very edges of the field or gather every last stalk. Those were to be left “for the poor and the foreigner.” Deuteronomy added that a forgotten sheaf must stay where it fell, for the foreigner, the fatherless and the widow.",
+    "Ruth was a foreigner and a widow, exactly the people the law had in mind. But a law only helps if people keep it. She still had to walk into a field of strangers and hope the owner would. Naomi later told her to stay with Boaz's young women, so that nothing would happen to her in another field (Ruth 2:22)."
+  ],
+  "deeper": [
+    "Later Jewish law named the uncut edge of a field pe'ah and the dropped stalks leket, and treated them as the poor's due. One modern Jewish writer, Noam Zion, notes that this makes them legal rights, not acts of generosity. That matters for Boaz, who goes well beyond what the law asked of him.",
+    "The same two laws appear in Leviticus 19 and 23, each time closing with “I am the LORD your God”, which ties the gift to the poor to God's own character. Ruth's story is often read as showing how that law worked in practice, in the days of the judges."
+  ],
+  "quotes": [
+    {
+      "ref": "Lev 19:9-10",
+      "translation": "BSB",
+      "text": "When you reap the harvest of your land, you are not to reap to the very edges of your field or gather the gleanings of your harvest. You must not strip your vineyard bare or gather its fallen grapes. Leave them for the poor and the foreigner. I am the LORD your God."
+    },
+    {
+      "ref": "Deut 24:19",
+      "translation": "BSB",
+      "text": "If you are harvesting in your field and forget a sheaf there, do not go back to get it. It is to be left for the foreigner, the fatherless, and the widow, so that the LORD your God may bless you in all the work of your hands."
+    }
+  ],
+  "whereToRead": ["Ruth 2:1-3", "Lev 19:9-10", "Lev 23:22", "Deut 24:19-21"],
+  "claims": [
+    {
+      "text": "Israel's law told landowners to leave the edges of the field and the gleanings of the harvest for the poor and the foreigner.",
+      "certainty": "scripture",
+      "refs": ["Lev 19:9-10", "Lev 23:22"]
+    },
+    {
+      "text": "Deuteronomy told harvesters to leave a forgotten sheaf, and what remained after beating olive trees and gathering grapes, for the foreigner, the fatherless and the widow.",
+      "certainty": "scripture",
+      "refs": ["Deut 24:19-21"]
+    },
+    {
+      "text": "Ruth, a Moabite widow, went to glean behind the harvesters in a field that belonged to Boaz.",
+      "certainty": "scripture",
+      "refs": ["Ruth 1:4-5", "Ruth 2:2-3"]
+    },
+    {
+      "text": "Jewish tradition calls the part of the field left uncut for the poor pe'ah, and treats the portion of the harvest left for the poor as their due, not as charity.",
+      "certainty": "tradition",
+      "sources": ["mjl-peah", "hartman-zion-hesed"]
+    }
+  ],
+  "tags": {
+    "passages": ["Ruth 2:1-3", "Lev 19:9-10", "Deut 24:19"],
+    "people": ["ruth", "naomi", "boaz"],
+    "places": ["bethlehem"],
+    "themes": ["loyalty"]
+  }
+}

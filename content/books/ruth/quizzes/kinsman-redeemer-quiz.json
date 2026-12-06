@@ -1,0 +1,56 @@
+{
+  "id": "kinsman-redeemer-quiz",
+  "idea": "kinsman-redeemer",
+  "book": "ruth",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What does Leviticus 25:25 say a nearest relative may do?",
+      "choices": [
+        "Redeem property that a poor relative had to sell",
+        "Take back a gift he had given",
+        "Collect a debt from the poor man"
+      ],
+      "answer": 0,
+      "explanation": "The nearest of kin may come and redeem what his brother has sold (Lev 25:25).",
+      "ref": "Lev 25:25"
+    },
+    {
+      "id": "q2",
+      "prompt": "What problem did Boaz raise when Ruth called him a redeemer?",
+      "choices": [
+        "He had no land to offer",
+        "There was a redeemer nearer in kinship than he",
+        "He was already married"
+      ],
+      "answer": 1,
+      "explanation": "He says he is a kinsman-redeemer, but there is a redeemer nearer than he (Ruth 3:12).",
+      "ref": "Ruth 3:12"
+    },
+    {
+      "id": "q3",
+      "prompt": "What did Boaz promise if the nearer redeemer refused?",
+      "choices": [
+        "He would leave the matter to Naomi",
+        "He would redeem Ruth himself",
+        "He would send Ruth back to Moab"
+      ],
+      "answer": 1,
+      "explanation": "He says that if the other man will not redeem her, then as surely as the LORD lives, he will (Ruth 3:13).",
+      "ref": "Ruth 3:13"
+    },
+    {
+      "id": "q4",
+      "prompt": "In Deuteronomy 25:5-6, what is a brother's duty to a widow whose husband died without a son?",
+      "choices": [
+        "To take her as his wife, so the first son carries on the dead man's name",
+        "To send her back to her father's house",
+        "To give her the family land and have no further duty"
+      ],
+      "answer": 0,
+      "explanation": "The brother is to marry the widow, and the first son will carry on the dead brother's name (Deut 25:5-6).",
+      "ref": "Deut 25:5-6"
+    }
+  ],
+  "status": "draft"
+}

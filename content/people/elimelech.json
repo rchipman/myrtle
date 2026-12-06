@@ -1,0 +1,30 @@
+{
+  "kind": "person",
+  "id": "elimelech",
+  "name": "Elimelech",
+  "summary": "Naomi's husband, a man of Bethlehem who took his family to Moab in a famine and died there; Boaz was a relative of his clan.",
+  "claims": [
+    {
+      "text": "Elimelech, from Bethlehem in Judah, moved with his wife Naomi and two sons to Moab during a famine, and died there.",
+      "certainty": "scripture",
+      "refs": ["Ruth 1:1-3"]
+    },
+    {
+      "text": "Boaz bought the property that had belonged to Elimelech, Chilion and Mahlon.",
+      "certainty": "scripture",
+      "refs": ["Ruth 4:9"]
+    },
+    {
+      "text": "The name Elimelech is usually explained as meaning “My God is King”.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-book-of-ruth"]
+    }
+  ],
+  "tags": {
+    "passages": ["Ruth 1:1-5", "Ruth 4:3-9"],
+    "people": ["naomi", "boaz"],
+    "places": ["bethlehem", "moab"],
+    "themes": []
+  },
+  "status": "draft"
+}

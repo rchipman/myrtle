@@ -4,8 +4,21 @@
   "name": "Loyal love",
   "aliases": ["hesed", "kindness", "faithfulness"],
   "summary": "Steadfast, costly faithfulness to someone, beyond what duty requires. The book of Ruth is built around it.",
+  "claims": [
+    {
+      "text": "The Hebrew word hesed stands behind “loving devotion” and “kindness” in Ruth 1:8, 2:20 and 3:10.",
+      "certainty": "scripture",
+      "refs": ["Ruth 1:8", "Ruth 2:20", "Ruth 3:10"],
+      "sources": ["sefaria-ruth-hebrew"]
+    },
+    {
+      "text": "Hesed is usually understood as loyal love given freely, without obligation or expectation of return.",
+      "certainty": "consensus",
+      "sources": ["hartman-zion-hesed"]
+    }
+  ],
   "tags": {
-    "passages": ["Ruth 1:8", "Ruth 2:20", "Ruth 3:10"],
+    "passages": ["Ruth 1:8", "Ruth 1:16-17", "Ruth 2:20", "Ruth 3:10"],
     "people": ["ruth", "boaz", "naomi"]
   },
   "status": "draft"

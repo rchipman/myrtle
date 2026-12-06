@@ -4,9 +4,21 @@
   "name": "Bethlehem",
   "aliases": ["Bethlehem in Judah", "Ephrathah"],
   "summary": "A town in the hills of Judah south of Jerusalem: Naomi's home, where Ruth gleaned, and David's birthplace.",
+  "claims": [
+    {
+      "text": "Elimelech and Naomi came from Bethlehem in Judah, and Naomi returned there with Ruth at the beginning of the barley harvest.",
+      "certainty": "scripture",
+      "refs": ["Ruth 1:1-2", "Ruth 1:19-22"]
+    },
+    {
+      "text": "Jesse, David's father, lived in Bethlehem, and the LORD sent Samuel there to choose a king.",
+      "certainty": "scripture",
+      "refs": ["1 Sam 16:1"]
+    }
+  ],
   "tags": {
     "passages": ["Ruth 1:1", "Ruth 1:19", "1 Sam 16:1"],
-    "people": ["naomi", "ruth", "boaz", "david"]
+    "people": ["naomi", "ruth", "boaz", "david", "elimelech", "obed"]
   },
   "status": "draft"
 }

@@ -8,13 +8,23 @@
       "text": "Boaz was a relative of Naomi's husband, Elimelech.",
       "certainty": "scripture",
       "refs": ["Ruth 2:1"]
+    },
+    {
+      "text": "Boaz protected Ruth in his field, took on the role of kinsman-redeemer at the town gate, and married her.",
+      "certainty": "scripture",
+      "refs": ["Ruth 2:8-16", "Ruth 4:1-13"]
+    },
+    {
+      "text": "Matthew's genealogy of Jesus lists Boaz as the father of Obed by Ruth.",
+      "certainty": "scripture",
+      "refs": ["Matt 1:5"]
     }
   ],
   "tags": {
-    "passages": ["Ruth 2-4"],
-    "people": ["ruth", "naomi"],
+    "passages": ["Ruth 2-4", "Matt 1:5"],
+    "people": ["ruth", "naomi", "elimelech", "obed"],
     "places": ["bethlehem"],
-    "themes": ["redemption"]
+    "themes": ["loyalty", "redemption"]
   },
   "status": "draft"
 }

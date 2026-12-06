@@ -11,14 +11,34 @@
       "refs": ["Ruth 1:1-4"]
     },
     {
+      "text": "Ruth went with Naomi to Bethlehem, gleaned in Boaz's field, and married Boaz.",
+      "certainty": "scripture",
+      "refs": ["Ruth 1:16-19", "Ruth 2:2-3", "Ruth 4:13"]
+    },
+    {
+      "text": "Boaz said the whole town knew Ruth to be a woman of noble character.",
+      "certainty": "scripture",
+      "refs": ["Ruth 3:11"]
+    },
+    {
       "text": "Ruth was the great-grandmother of King David.",
       "certainty": "scripture",
       "refs": ["Ruth 4:13-17"]
+    },
+    {
+      "text": "Matthew's genealogy of Jesus names Ruth as the mother of Obed by Boaz.",
+      "certainty": "scripture",
+      "refs": ["Matt 1:5"]
+    },
+    {
+      "text": "In Jewish tradition Ruth is honoured as the model convert to Judaism.",
+      "certainty": "tradition",
+      "sources": ["jvl-ruth", "wikipedia-book-of-ruth"]
     }
   ],
   "tags": {
     "passages": ["Ruth 1-4", "Matt 1:5"],
-    "people": ["naomi", "boaz", "david"],
+    "people": ["naomi", "boaz", "david", "obed", "orpah"],
     "places": ["moab", "bethlehem"],
     "themes": ["loyalty", "redemption"]
   },

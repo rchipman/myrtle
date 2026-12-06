@@ -1,0 +1,52 @@
+{
+  "id": "line-to-david-quiz",
+  "idea": "line-to-david",
+  "book": "ruth",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "How was Ruth related to King David?",
+      "choices": ["His mother", "His great-grandmother", "His sister-in-law"],
+      "answer": 1,
+      "explanation": "Obed was the father of Jesse, and Jesse was the father of David, so Ruth, Obed's mother, was David's great-grandmother (Ruth 4:17).",
+      "ref": "Ruth 4:17"
+    },
+    {
+      "id": "q2",
+      "prompt": "Which line of descent does Ruth 4:21-22 give?",
+      "choices": [
+        "Boaz, Obed, Jesse, David",
+        "Obed, Boaz, David, Jesse",
+        "Jesse, Obed, Boaz, David"
+      ],
+      "answer": 0,
+      "explanation": "Boaz was the father of Obed, Obed of Jesse, and Jesse of David (Ruth 4:21-22).",
+      "ref": "Ruth 4:21-22"
+    },
+    {
+      "id": "q3",
+      "prompt": "What does Matthew 1:5 say about Ruth?",
+      "choices": [
+        "That she was the mother of Obed by Boaz, so she appears in Jesus's family tree",
+        "That she left Bethlehem for Moab",
+        "That she was the wife of Salmon"
+      ],
+      "answer": 0,
+      "explanation": "Matthew writes \"Boaz the father of Obed by Ruth\" in his list of Jesus's ancestors (Matt 1:5).",
+      "ref": "Matt 1:5"
+    },
+    {
+      "id": "q4",
+      "prompt": "What does the closing family tree of Ruth do for the story?",
+      "choices": [
+        "Ends the story with Naomi's death",
+        "Places Ruth, a woman from Moab, in the line that leads to David",
+        "Lists all the men who ever owned land in Bethlehem"
+      ],
+      "answer": 1,
+      "explanation": "It runs from Perez through Boaz and Obed to Jesse and David, and so includes Ruth's family in David's ancestry (Ruth 4:18-22).",
+      "ref": "Ruth 4:18-22"
+    }
+  ],
+  "status": "draft"
+}

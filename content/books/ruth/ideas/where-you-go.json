@@ -36,11 +36,21 @@
       "text": "In Jewish tradition Ruth is honoured as the model convert to Judaism.",
       "certainty": "tradition",
       "sources": ["jvl-ruth", "wikipedia-book-of-ruth"]
+    },
+    {
+      "text": "Deuteronomy said that no Ammonite or Moabite could enter the assembly of the LORD, even to the tenth generation.",
+      "certainty": "scripture",
+      "refs": ["Deut 23:3"]
+    },
+    {
+      "text": "The Talmud reads the Deuteronomy ban on Moabites as applying to Moabite men, not to Moabite women.",
+      "certainty": "tradition",
+      "sources": ["talmud-yevamot-76b"]
     }
   ],
   "tags": {
     "passages": ["Ruth 1:1-22"],
-    "people": ["ruth", "naomi"],
+    "people": ["ruth", "naomi", "orpah"],
     "places": ["moab", "bethlehem"],
     "themes": ["loyalty"]
   },

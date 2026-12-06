@@ -2,18 +2,35 @@
   "kind": "person",
   "id": "naomi",
   "name": "Naomi",
+  "aliases": ["Mara"],
   "summary": "A woman of Bethlehem who lost her husband and both sons in Moab and came home with her daughter-in-law Ruth.",
   "claims": [
     {
       "text": "Naomi asked to be called Mara, meaning bitter, when she came home.",
       "certainty": "scripture",
       "refs": ["Ruth 1:20"]
+    },
+    {
+      "text": "Naomi's husband Elimelech and her two sons died in Moab, and she returned to Bethlehem with Ruth.",
+      "certainty": "scripture",
+      "refs": ["Ruth 1:3-5", "Ruth 1:19-22"]
+    },
+    {
+      "text": "Naomi took Ruth's son Obed on her lap and nursed him.",
+      "certainty": "scripture",
+      "refs": ["Ruth 4:16"]
+    },
+    {
+      "text": "The name Naomi is usually explained as meaning “pleasing” or “pleasant”.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-book-of-ruth"]
     }
   ],
   "tags": {
     "passages": ["Ruth 1-4"],
-    "people": ["ruth", "boaz"],
-    "places": ["bethlehem", "moab"]
+    "people": ["ruth", "boaz", "elimelech", "orpah", "obed"],
+    "places": ["bethlehem", "moab"],
+    "themes": ["loyalty"]
   },
   "status": "draft"
 }

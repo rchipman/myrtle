@@ -1,0 +1,71 @@
+{
+  "book": "ruth",
+  "status": "draft",
+  "id": "line-to-david",
+  "arc": "redeemed",
+  "order": 10,
+  "title": "From Ruth to David, and to Matthew's family tree",
+  "body": [
+    "The book ends with a family tree. Obed was the father of Jesse, and Jesse was the father of David. That makes Ruth, a woman from Moab, the great-grandmother of Israel's greatest king. The list begins with Perez, the son of Tamar and Judah, and names ten people down to David.",
+    "Many readers think this ending is the point. A small story about loyalty in a hard time turns out to matter for the whole nation. Deuteronomy 23:3 bars Moabites from the assembly of the LORD, yet this Moabite woman ends up in the royal line. Jewish tradition reads that ban as covering Moabite men only.",
+    "Matthew's Gospel carries the line further. In its list of Jesus's ancestors it says “Boaz the father of Obed by Ruth” (Matthew 1:5). Ruth is one of five women Matthew names. Christians read the list as placing Jesus in David's line."
+  ],
+  "deeper": [
+    "Readers differ on why Matthew names five women in his list. One view is that he wants to show God's promises reaching beyond Israel, since Ruth came from Moab. Another is that the women's unusual circumstances prepare the reader for the unusual story of Mary. Some readers hold both. The Gospel does not say.",
+    "Jewish tradition took David's Moabite ancestry seriously too. The Talmud tells of Doeg the Edomite asking whether David, descended from Ruth the Moabite, could even enter the congregation. The answer it records is that the ban in Deuteronomy 23:3 covers Moabite men, not women. If the book was written after the exile, as many scholars think, its welcome to Ruth would also speak to the debates of that time."
+  ],
+  "quotes": [
+    {
+      "ref": "Ruth 4:21-22",
+      "translation": "BSB",
+      "text": "Salmon was the father of Boaz, Boaz was the father of Obed, Obed was the father of Jesse, and Jesse was the father of David."
+    },
+    {
+      "ref": "Matt 1:5",
+      "translation": "BSB",
+      "text": "Salmon was the father of Boaz by Rahab, Boaz the father of Obed by Ruth, Obed the father of Jesse,"
+    }
+  ],
+  "whereToRead": ["Ruth 4:17-22", "Matt 1:1-17", "1 Sam 16:1-13"],
+  "claims": [
+    {
+      "text": "Ruth's son Obed was the father of Jesse and the grandfather of David, so Ruth was David's great-grandmother.",
+      "certainty": "scripture",
+      "refs": ["Ruth 4:17", "Ruth 4:21-22"]
+    },
+    {
+      "text": "Matthew's genealogy names Ruth as the mother of Obed by Boaz, and names five women in all: Tamar, Rahab, Ruth, the wife of Uriah, and Mary.",
+      "certainty": "scripture",
+      "refs": ["Matt 1:3", "Matt 1:5-6", "Matt 1:16"]
+    },
+    {
+      "text": "Readers explain Matthew's choice of women in different ways.",
+      "certainty": "debated",
+      "refs": ["Matt 1:1-17"],
+      "sources": ["crossway-guthrie-family-history"],
+      "positions": [
+        {
+          "label": "God's blessing reaches outsiders",
+          "text": "Matthew names women from outside Israel, such as Ruth the Moabite, to show that God's promises were never limited by blood.",
+          "sources": ["crossway-guthrie-family-history"]
+        },
+        {
+          "label": "Preparing for Mary",
+          "text": "The women's unusual and irregular circumstances prepare readers for the unusual circumstances of Mary's pregnancy.",
+          "sources": ["crossway-guthrie-family-history"]
+        }
+      ]
+    },
+    {
+      "text": "In the Talmud, Doeg questions whether David, who descends from Ruth the Moabite, is fit to enter the congregation. The answer given is that the ban applies to Moabite men, not women.",
+      "certainty": "tradition",
+      "sources": ["talmud-yevamot-76b"]
+    }
+  ],
+  "tags": {
+    "passages": ["Ruth 4:17-22", "Matt 1:5"],
+    "people": ["ruth", "boaz", "obed", "david", "jesus"],
+    "places": ["bethlehem", "moab"],
+    "themes": ["redemption"]
+  }
+}

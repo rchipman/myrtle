@@ -3,6 +3,21 @@
   "id": "moab",
   "name": "Moab",
   "summary": "A kingdom east of the Dead Sea, often at odds with Israel; Ruth's homeland, where Naomi's family went during a famine.",
-  "tags": { "passages": ["Ruth 1:1-6"], "people": ["ruth", "naomi"] },
+  "claims": [
+    {
+      "text": "A famine in Judah drove Elimelech's family to live in Moab, where Naomi's sons married Moabite women.",
+      "certainty": "scripture",
+      "refs": ["Ruth 1:1-4"]
+    },
+    {
+      "text": "Deuteronomy barred Moabites and Ammonites from the assembly of the LORD, to the tenth generation.",
+      "certainty": "scripture",
+      "refs": ["Deut 23:3"]
+    }
+  ],
+  "tags": {
+    "passages": ["Ruth 1:1-6", "Deut 23:3"],
+    "people": ["ruth", "naomi", "orpah", "elimelech"]
+  },
   "status": "draft"
 }

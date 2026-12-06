@@ -5,9 +5,18 @@
   "aliases": ["King David"],
   "summary": "The shepherd from Bethlehem who became Israel's second king; the book of Ruth ends with his family line.",
   "portrait": "david",
+  "claims": [
+    {
+      "text": "David was the son of Jesse of Bethlehem and the grandson of Obed, so Ruth was his great-grandmother.",
+      "certainty": "scripture",
+      "refs": ["Ruth 4:17", "Ruth 4:22", "1 Sam 16:1"]
+    }
+  ],
   "tags": {
     "passages": ["Ruth 4:17-22", "1 Sam 16:1-13"],
-    "places": ["bethlehem"]
+    "people": ["ruth", "boaz", "obed"],
+    "places": ["bethlehem"],
+    "themes": []
   },
   "status": "draft"
 }

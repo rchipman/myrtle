@@ -1,0 +1,56 @@
+{
+  "id": "call-me-mara-quiz",
+  "idea": "call-me-mara",
+  "book": "ruth",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Why did Naomi ask to be called Mara?",
+      "choices": [
+        "She believed the Almighty had dealt bitterly with her",
+        "The women of Bethlehem had insulted her",
+        "She was ashamed of having lived in Moab"
+      ],
+      "answer": 0,
+      "explanation": "Naomi says the Almighty has dealt quite bitterly with her, so she wants a name that fits (Ruth 1:20).",
+      "ref": "Ruth 1:20"
+    },
+    {
+      "id": "q2",
+      "prompt": "What did Naomi mean when she said she went away full but came back empty?",
+      "choices": [
+        "She left with a husband and two sons and came back without them",
+        "She left Bethlehem with plenty of food and returned in a famine",
+        "She felt Ruth had abandoned her on the road"
+      ],
+      "answer": 0,
+      "explanation": "Naomi lost her husband and both sons in Moab, and only Ruth came back with her (Ruth 1:3-5).",
+      "ref": "Ruth 1:3-5"
+    },
+    {
+      "id": "q3",
+      "prompt": "Which best shows how the book later answers Naomi's word \"empty\"?",
+      "choices": [
+        "She moved back to Moab to be with Orpah",
+        "The women said a son had been born to Naomi, and she held the child",
+        "Boaz gave her his field to farm alone"
+      ],
+      "answer": 1,
+      "explanation": "After Ruth's son is born, Naomi takes him on her lap and the women say a son has been born to her (Ruth 4:16-17).",
+      "ref": "Ruth 4:14-17"
+    },
+    {
+      "id": "q4",
+      "prompt": "Why did Boaz give Ruth six measures of barley to take home?",
+      "choices": [
+        "Because the field's owner paid every gleaner that much",
+        "So that she would not go back to her mother-in-law empty-handed",
+        "As payment for the night's work on the threshing floor"
+      ],
+      "answer": 1,
+      "explanation": "Ruth reports that Boaz said not to go back to her mother-in-law empty-handed (Ruth 3:17).",
+      "ref": "Ruth 3:15-17"
+    }
+  ],
+  "status": "draft"
+}

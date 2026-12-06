@@ -1,0 +1,63 @@
+{
+  "book": "ruth",
+  "status": "draft",
+  "id": "kinsman-redeemer",
+  "arc": "threshing-floor",
+  "order": 7,
+  "title": "The kinsman-redeemer: a relative who steps in",
+  "body": [
+    "Ruth called Boaz a kinsman-redeemer. In Hebrew the word is go'el (say GO-ale): a close male relative whose duty was to protect a family member in trouble. Leviticus gave one example. If a man became poor and sold some of his land, his “nearest of kin” could come and redeem it, meaning buy it back.",
+    "In Ruth's story the family land was at stake, and so was its future. Naomi's husband and both sons were dead. Redeeming the family meant buying the field back and making sure the dead man's name did not vanish from Israel.",
+    "Boaz said yes, with a catch: “there is a redeemer nearer than I.” Under the law the nearest relative came first. Boaz promised that if the nearer man refused, he would do it himself, and Naomi was sure he would not rest until it was settled."
+  ],
+  "deeper": [
+    "Two laws meet in Ruth. One is the land law in Leviticus 25. The other is levirate marriage in Deuteronomy 25: when a married man died without a son, his brother was to marry the widow, and the first son would carry on the dead man's name. “Levirate” comes from the Latin for brother-in-law. Boaz was a relative, but not a brother, so scholars describe Ruth's case as levirate-like.",
+    "Later writers also used redeemer language for God. In Exodus God promises to redeem Israel from slavery, and Isaiah calls the Holy One of Israel Israel's Redeemer. Many Christians read Boaz as a picture of Christ the Redeemer. That is a later reading, and the book of Ruth itself does not say it."
+  ],
+  "quotes": [
+    {
+      "ref": "Lev 25:25",
+      "translation": "BSB",
+      "text": "If your brother becomes impoverished and sells some of his property, his nearest of kin may come and redeem what his brother has sold."
+    },
+    {
+      "ref": "Ruth 3:12-13",
+      "translation": "BSB",
+      "text": "Yes, it is true that I am a kinsman-redeemer, but there is a redeemer nearer than I. Stay here tonight, and in the morning, if he wants to redeem you, good. Let him redeem you. But if he does not want to redeem you, as surely as the LORD lives, I will. Now lie here until morning.”"
+    }
+  ],
+  "whereToRead": ["Ruth 3:9-13", "Lev 25:25", "Deut 25:5-10", "Ruth 4:1-6"],
+  "claims": [
+    {
+      "text": "Leviticus said a poor man's nearest relative could redeem property that he had been forced to sell.",
+      "certainty": "scripture",
+      "refs": ["Lev 25:25"]
+    },
+    {
+      "text": "Deuteronomy said that if a married man died without a son, his brother was to marry the widow, so that the dead man's name would not be blotted out from Israel.",
+      "certainty": "scripture",
+      "refs": ["Deut 25:5-6"]
+    },
+    {
+      "text": "Boaz was not Mahlon's brother, so his marriage to Ruth does not fit the strict terms of Deuteronomy 25:5-10, and scholars describe it as levirate-like.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-book-of-ruth"]
+    },
+    {
+      "text": "Boaz told Ruth there was a redeemer nearer than he, and promised to redeem her himself if that man refused.",
+      "certainty": "scripture",
+      "refs": ["Ruth 3:12-13"]
+    },
+    {
+      "text": "Later biblical writers describe God as Israel's redeemer.",
+      "certainty": "scripture",
+      "refs": ["Exod 6:6", "Isa 41:14"]
+    }
+  ],
+  "tags": {
+    "passages": ["Ruth 3:9-13", "Lev 25:25", "Deut 25:5-10"],
+    "people": ["boaz", "ruth", "naomi", "elimelech"],
+    "places": [],
+    "themes": ["redemption"]
+  }
+}
