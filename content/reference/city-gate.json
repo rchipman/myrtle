@@ -1,0 +1,31 @@
+{
+  "id": "city-gate",
+  "kind": "custom",
+  "term": "city gate",
+  "forms": ["city gates"],
+  "summary": "The gate of a walled town was its meeting place and court. Elders sat there to settle cases and witness deals, as in Ruth 4.",
+  "body": [
+    "In a walled town the gate was the busiest spot, and it served as meeting place, market and court. In Ruth 4:1-2 Boaz “went to the gate and sat down there.” Then he took “ten of the elders of the city” to witness the land deal.",
+    "Legal cases came to the gate too. Deuteronomy 21:19 brings a rebellious son to “the gate of his hometown,” and Deuteronomy 25:7 sends a widow to “the elders at the city gate.” Proverbs 31:23 pictures a respected man as one who “is known at the city gates” and “sits among the elders of the land.”",
+    "Think of a town hall, a courthouse and a notary's office in one open place. The limits: the “court” was a gathering of the town's elders, and everything happened in public."
+  ],
+  "refs": ["Ruth 4:1-2", "Deut 25:7", "Deut 21:19", "Prov 31:23", "Gen 34:24"],
+  "claims": [
+    {
+      "text": "Boaz goes to the gate, sits there and takes ten elders of the city to witness the matter.",
+      "certainty": "scripture",
+      "refs": ["Ruth 4:1-2"]
+    },
+    {
+      "text": "Deuteronomy sends cases involving a rebellious son and a widow to the elders at the gate.",
+      "certainty": "scripture",
+      "refs": ["Deut 21:19", "Deut 25:7"]
+    },
+    {
+      "text": "The city gate was where the elders of a town sat to administer justice.",
+      "certainty": "consensus",
+      "sources": ["eotb-gate"]
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,26 @@
+{
+  "id": "scribe",
+  "kind": "role",
+  "term": "scribe",
+  "forms": ["scribes"],
+  "summary": "A trained writer and expert in the Law of Moses. In the Gospels, scribes teach and interpret Scripture, often alongside priests and Pharisees.",
+  "body": [
+    "The word first meant someone who could write, such as a royal secretary. Over time it came to mean a learned person who copied the Scriptures and explained them. The Jewish Encyclopedia describes them as teachers whose office was “to interpret the Law to the people.”",
+    "In Mark, scribes are respected teachers of the law. The crowd notes that Jesus taught with authority, “and not as the scribes” (Mark 1:22). Some are Pharisees, and some sit with the chief priests and elders (Mark 2:16; 14:53).",
+    "Think of a law professor and a Bible teacher in one person. There was no single office, though, and scribes were not all alike, so any one comparison fits some of them better than others."
+  ],
+  "refs": ["Mark 1:22", "Mark 2:16", "Mark 14:53"],
+  "claims": [
+    {
+      "text": "Mark's scribes appear as teachers whom the crowd compares with Jesus, as men who are Pharisees, and as members of the group that meets after Jesus' arrest.",
+      "certainty": "scripture",
+      "refs": ["Mark 1:22", "Mark 2:16", "Mark 14:53"]
+    },
+    {
+      "text": "Scribes were a class of scholars who explained the Torah to the people.",
+      "certainty": "consensus",
+      "sources": ["je-scribes", "ej-soferim"]
+    }
+  ],
+  "status": "draft"
+}

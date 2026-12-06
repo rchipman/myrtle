@@ -1,0 +1,37 @@
+{
+  "id": "fourth-watch",
+  "kind": "time",
+  "term": "fourth watch of the night",
+  "forms": ["fourth watch"],
+  "summary": "The last part of the night, about 3 to 6 a.m. Mark uses the Roman four-watch night, not the older Jewish three watches.",
+  "body": [
+    "Night was divided into watches, named for the shifts of guards. “About the fourth watch of the night,” Mark says, Jesus went out to the disciples, walking on the sea (Mark 6:48).",
+    "The older Jewish system had three watches of the night. Under Roman rule, four watches were used, matching the changes of the Roman guard, and Mark counts the Roman way. The fourth watch was the last stretch before dawn, roughly 3 to 6 a.m.",
+    "Because the night is longer in winter, the watches shifted with the season. We assume the middle of the fourth watch, about 4:30 a.m., within a range of 3 to 6 a.m."
+  ],
+  "modern": {
+    "quantity": "hours",
+    "min": 3,
+    "max": 6,
+    "assumed": 4.5
+  },
+  "refs": ["Mark 6:48", "Matt 14:25"],
+  "claims": [
+    {
+      "text": "Mark and Matthew place Jesus' walk on the sea at about the fourth watch of the night.",
+      "certainty": "scripture",
+      "refs": ["Mark 6:48", "Matt 14:25"]
+    },
+    {
+      "text": "Under Roman rule the night was divided into four watches, with the fourth running from about 3 a.m. to about 6 a.m.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-watches-of-the-night", "je-horology"]
+    },
+    {
+      "text": "Jewish tradition from before the Roman period counts three watches of the night; a Talmud-era teaching says the night consists of three watches.",
+      "certainty": "tradition",
+      "sources": ["wikipedia-watches-of-the-night"]
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "kinsman-redeemer",
+  "kind": "custom",
+  "term": "kinsman-redeemer",
+  "forms": ["kinsman-redeemers"],
+  "summary": "A close relative with a duty to protect family land and freedom. In Ruth, Boaz buys back Naomi's land and marries Ruth.",
+  "body": [
+    "The kinsman-redeemer (Hebrew go'el, “redeemer”) was a close male relative whose duty was to rescue family members in trouble. If someone sold family land from poverty, his nearest relative “may come and redeem” it (Leviticus 25:25). A relative could also buy back a family member who had sold himself into servitude (Leviticus 25:47-49).",
+    "In Ruth, Naomi calls Boaz “one of our kinsman-redeemers” (Ruth 2:20). He tells Ruth there is a nearer redeemer (Ruth 3:12). At the city gate that man declines, so Boaz buys the land and marries Ruth (Ruth 4:1-10).",
+    "No modern job matches it. It combined part guardian, part family lawyer and part rescuer, and it rested on family duty, not a public office."
+  ],
+  "refs": [
+    "Ruth 2:20",
+    "Ruth 3:9",
+    "Ruth 3:12",
+    "Ruth 4:1-10",
+    "Lev 25:25",
+    "Lev 25:47-49"
+  ],
+  "claims": [
+    {
+      "text": "Naomi calls Boaz one of their kinsman-redeemers, and Boaz says a nearer redeemer exists.",
+      "certainty": "scripture",
+      "refs": ["Ruth 2:20", "Ruth 3:12"]
+    },
+    {
+      "text": "Leviticus says a close relative may redeem land a poor man has sold.",
+      "certainty": "scripture",
+      "refs": ["Lev 25:25"]
+    },
+    {
+      "text": "The go'el's duties included buying back a relative's land, freeing a relative sold into servitude, and avenging a relative's killing.",
+      "certainty": "consensus",
+      "sources": ["je-goel"]
+    }
+  ],
+  "status": "draft"
+}

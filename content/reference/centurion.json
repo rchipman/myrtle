@@ -1,0 +1,26 @@
+{
+  "id": "centurion",
+  "kind": "role",
+  "term": "centurion",
+  "forms": ["centurions"],
+  "summary": "A Roman army officer who led a unit of about 80 men. Roughly a company commander with a sergeant-major's experience.",
+  "body": [
+    "A centurion was a Roman army officer. In Mark, the centurion at the cross says, “Truly this man was the Son of God!” (Mark 15:39). Later Pilate asks a centurion to confirm that Jesus has died (Mark 15:44-45).",
+    "The name suggests a hundred men, but a century in this period usually held about 80. Six centuries made a cohort. Centurions were pivotal leaders in the Roman army.",
+    "One reference compares the centurion to a modern company commander and sergeant-major in one. The comparison is loose, because Roman ranks do not match modern ones. One view calls the post a blend of non-commissioned and commissioned officer."
+  ],
+  "refs": ["Mark 15:39", "Mark 15:44-45"],
+  "claims": [
+    {
+      "text": "A centurion stands in front of Jesus at the cross and speaks, and Pilate later asks a centurion whether Jesus is dead.",
+      "certainty": "scripture",
+      "refs": ["Mark 15:39", "Mark 15:44-45"]
+    },
+    {
+      "text": "A century was typically about 80 men, and the centurion's rank blended non-commissioned and commissioned officer status.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-centurion"]
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,31 @@
+{
+  "id": "sandal-custom",
+  "kind": "custom",
+  "term": "remove his sandal",
+  "forms": ["removed his sandal"],
+  "summary": "In Ruth's day, handing over a sandal sealed a property deal, like signing a contract. Deuteronomy uses a sandal differently, to shame a refusal.",
+  "body": [
+    "Ruth 4:7 explains an old custom to its readers. To make a matter “legally binding,” a man “would remove his sandal and give it to the other party.” In Ruth 4:8 the nearer kinsman-redeemer does this, and so gives up his claim to Naomi's land. The narrator says “in former times in Israel,” so the custom was already old when the story was written.",
+    "The Jewish Encyclopedia reads the sandal as “a symbol for a transfer of rights,” with no shame attached. Boaz makes sure the deal is witnessed (Ruth 4:9-10).",
+    "Do not confuse it with Deuteronomy 25:9. There a widow removes the sandal of a man who refuses to marry her, a public mark of shame. A modern parallel is a signature or handshake on a contract. The difference is that a sandal was a physical token, handed over in front of witnesses."
+  ],
+  "refs": ["Ruth 4:7-8", "Deut 25:9"],
+  "claims": [
+    {
+      "text": "The narrator says a man would remove his sandal and give it to the other party to make a matter legally binding, and the kinsman-redeemer does so.",
+      "certainty": "scripture",
+      "refs": ["Ruth 4:7-8"]
+    },
+    {
+      "text": "Scholars read the sandal in Ruth 4 as a symbol of transferring rights, without the disgrace of the ceremony in Deuteronomy 25.",
+      "certainty": "consensus",
+      "sources": ["je-halizah"]
+    },
+    {
+      "text": "In Jewish law the sandal ceremony of Deuteronomy 25:9 continued as halitzah, in which the widow removes the brother-in-law's shoe.",
+      "certainty": "tradition",
+      "sources": ["ej-levirate-halizah"]
+    }
+  ],
+  "status": "draft"
+}

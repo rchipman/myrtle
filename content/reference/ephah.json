@@ -1,0 +1,49 @@
+{
+  "id": "ephah",
+  "kind": "volume",
+  "term": "ephah",
+  "forms": ["ephahs"],
+  "summary": "A dry measure for grain: about 22 litres (5.8 US gal) on the best archaeological estimate. Older tables say up to 36 litres.",
+  "body": [
+    "The ephah was the main dry measure for grain. In Ruth 2:17, after a day in the field, Ruth beats out what she has gleaned, and it comes to “about an ephah of barley.”",
+    "The ephah matched the bath, the liquid measure of the same size. Archaeologists estimate the bath at about 22 litres, or 5.8 US gallons. Older reference tables give about 36 litres. We assume 22 litres and show the range.",
+    "So Ruth carried home roughly a five-gallon bucket of barley. A smaller measure, the omer, was a tenth of an ephah (Exodus 16:36), a little over two litres."
+  ],
+  "modern": {
+    "quantity": "volume",
+    "min": 22,
+    "max": 36.4,
+    "assumed": 22
+  },
+  "refs": ["Ruth 2:17", "Exod 16:36"],
+  "claims": [
+    {
+      "text": "Ruth gleaned about an ephah of barley in one day.",
+      "certainty": "scripture",
+      "refs": ["Ruth 2:17"]
+    },
+    {
+      "text": "An omer is a tenth of an ephah.",
+      "certainty": "scripture",
+      "refs": ["Exod 16:36"]
+    },
+    {
+      "text": "Estimates of the ephah's size differ.",
+      "certainty": "debated",
+      "sources": ["ej-weights-and-measures", "je-weights-and-measures"],
+      "positions": [
+        {
+          "label": "About 22 litres",
+          "text": "The Encyclopaedia Judaica gives the ephah and the bath as about 22 litres, following W. F. Albright's calculations.",
+          "sources": ["ej-weights-and-measures"]
+        },
+        {
+          "label": "About 36 litres",
+          "text": "The 1906 Jewish Encyclopedia lists the biblical ephah as 36.44 litres, in a table of biblical measures.",
+          "sources": ["je-weights-and-measures"]
+        }
+      ]
+    }
+  ],
+  "status": "draft"
+}

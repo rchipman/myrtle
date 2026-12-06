@@ -1,0 +1,43 @@
+{
+  "id": "levirate-marriage",
+  "kind": "custom",
+  "term": "duty of a brother-in-law",
+  "forms": ["duty as her brother-in-law", "marry his brother’s widow"],
+  "summary": "If a man died without a son, his brother was to marry the widow so the dead man's name would continue (Deuteronomy 25:5-10).",
+  "body": [
+    "Levirate marriage was the duty of a man to marry the childless widow of his brother. Deuteronomy 25:6 says the first son she bears “will carry on the name of the dead brother.” The BSB calls this “the duty of a brother-in-law.”",
+    "The man could refuse, but not quietly. The widow brought the matter to the elders at the city gate, and she could remove his sandal in front of them. His family would be called “The House of the Unsandaled” (Deuteronomy 25:7-10).",
+    "In Mark 12:18-23 the Sadducees use this law to test Jesus about the resurrection, with the case of a woman who married seven brothers in turn. Ruth's story is related. Boaz marries Ruth “to raise up the name of the deceased” (Ruth 4:10), but Boaz is not described as Mahlon's brother, and scholars disagree about how closely it follows the law."
+  ],
+  "refs": ["Deut 25:5-10", "Gen 38:8", "Mark 12:19", "Ruth 4:10"],
+  "claims": [
+    {
+      "text": "Deuteronomy tells a man to marry his brother's childless widow, and the first son carries on the dead man's name.",
+      "certainty": "scripture",
+      "refs": ["Deut 25:5-10"]
+    },
+    {
+      "text": "The Sadducees cite the law of a man marrying his brother's widow when they question Jesus.",
+      "certainty": "scripture",
+      "refs": ["Mark 12:19"]
+    },
+    {
+      "text": "Whether the marriage of Boaz and Ruth is a levirate marriage is debated.",
+      "certainty": "debated",
+      "sources": ["ej-levirate-halizah"],
+      "positions": [
+        {
+          "label": "A form of levirate marriage",
+          "text": "Some scholars read Ruth 4 as a levirate marriage, since Boaz marries the widow to raise up the dead man's name.",
+          "sources": ["ej-levirate-halizah"]
+        },
+        {
+          "label": "Mainly about redeeming property",
+          "text": "The Encyclopaedia Judaica treats the episode as mainly about redeeming property, with the duty to marry Ruth incidental to it, which explains why the details differ from the law.",
+          "sources": ["ej-levirate-halizah"]
+        }
+      ]
+    }
+  ],
+  "status": "draft"
+}

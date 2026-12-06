@@ -1,0 +1,32 @@
+{
+  "id": "talent",
+  "kind": "weight",
+  "term": "talent",
+  "forms": ["talents"],
+  "summary": "The largest biblical weight: 3,000 shekels, about 34 kg (75 lb). Heavier standards reach 60 kg. We assume 34 kg.",
+  "body": [
+    "A talent was the largest unit of weight in the Bible. It was used for silver, gold and bronze, and it equalled 3,000 shekels. In Exodus 38:25-26 the silver from a census is 100 talents and 1,775 shekels. Those figures add up only if a talent is 3,000 shekels.",
+    "With an Israelite shekel of about 11.3 g, a talent weighs about 34 kg (75 lb). Heavier Babylonian standards give about 60 kg, and a light talent about 30 kg. We assume 34 kg and show the range.",
+    "In Jesus' parables, talents are large sums of money, not abilities (Matthew 18:24; 25:15). In English, “talent” now usually means a skill. In the Bible it is a weight or a large sum of money."
+  ],
+  "modern": {
+    "quantity": "weight",
+    "min": 30.3,
+    "max": 60.6,
+    "assumed": 33.9
+  },
+  "refs": ["Exod 38:25-26", "Matt 25:15", "Matt 18:24"],
+  "claims": [
+    {
+      "text": "The Exodus census total of 100 talents and 1,775 shekels of silver fits a talent of 3,000 shekels.",
+      "certainty": "scripture",
+      "refs": ["Exod 38:25-26"]
+    },
+    {
+      "text": "A talent equalled 3,000 shekels; heavier Babylonian standards put it near 60 kg and a light talent near 30 kg.",
+      "certainty": "consensus",
+      "sources": ["ej-weights-and-measures", "je-weights-and-measures"]
+    }
+  ],
+  "status": "draft"
+}

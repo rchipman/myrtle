@@ -1,0 +1,32 @@
+{
+  "id": "shekel",
+  "kind": "weight",
+  "term": "shekel",
+  "forms": ["shekels"],
+  "summary": "A weight of silver, not a coin: about 11 g (0.4 oz). Abraham weighs out 400 of them, about 4.5 kg of silver.",
+  "body": [
+    "A shekel was a weight. In Genesis it is silver measured on a scale. When Abraham buys a burial field from Ephron, he “weighed out” four hundred shekels of silver (Genesis 23:16).",
+    "Reference works put the Israelite shekel at about 11 g, a little under half an ounce. Other standards were lighter or heavier, from about 8 g to about 17 g. We assume 11.3 g. On that scale 400 shekels is about 4.5 kg (10 lb) of silver, within a range of about 3.4 to 6.7 kg.",
+    "We do not convert shekels into days of pay. The standard changed over the centuries, and few prices survive from this period. Joseph's brothers sold him for twenty shekels of silver (Genesis 37:28), roughly 230 g of silver."
+  ],
+  "modern": {
+    "quantity": "weight",
+    "min": 0.0084,
+    "max": 0.0168,
+    "assumed": 0.0113
+  },
+  "refs": ["Gen 23:15-16", "Gen 37:28", "Exod 38:25-26"],
+  "claims": [
+    {
+      "text": "Abraham weighed out four hundred shekels of silver for a burial place, “according to the standard of the merchants.”",
+      "certainty": "scripture",
+      "refs": ["Gen 23:15-16"]
+    },
+    {
+      "text": "The royal shekel of ancient Israel is fixed at about 11.3 g in the Encyclopaedia Judaica, and other standards ranged from about 8.4 g to about 16.8 g.",
+      "certainty": "consensus",
+      "sources": ["ej-weights-and-measures", "je-weights-and-measures"]
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,36 @@
+{
+  "id": "sadducee",
+  "kind": "role",
+  "term": "Sadducees",
+  "forms": ["Sadducee"],
+  "summary": "A priestly and aristocratic Jewish group tied to the Temple. They accepted only the written Torah and denied the resurrection.",
+  "body": [
+    "The Sadducees were a Jewish group of the Second Temple period linked to the priests and wealthier families, with the Temple as their base. They accepted only what rested directly on the written Torah, and they rejected the Pharisees' oral tradition. Mark says they “say there is no resurrection” (Mark 12:18).",
+    "In Mark 12:18-27 they ask Jesus about a woman who married seven brothers in turn, using the law of a brother's widow to mock the idea of resurrection. Jesus answers from the books of Moses, the text they accepted (Mark 12:26).",
+    "Later rabbis portray them as rejecting the oral law, but they had their own ways of reading Scripture, so some details are uncertain. They faded after Rome destroyed the Temple. A rough modern parallel is a priestly and political establishment, but they were also a school with their own views."
+  ],
+  "refs": ["Mark 12:18-27"],
+  "claims": [
+    {
+      "text": "Mark says the Sadducees deny the resurrection, and they question Jesus with the case of seven brothers.",
+      "certainty": "scripture",
+      "refs": ["Mark 12:18-27"]
+    },
+    {
+      "text": "The Sadducees were largely priests and aristocrats based at the Temple, who accepted only the written Torah and denied the resurrection.",
+      "certainty": "consensus",
+      "sources": ["ej-sadducees", "cojs-schiffman-pharisees-sadducees"]
+    },
+    {
+      "text": "Later rabbinic sources portray the Sadducees as rejecting the oral law, though they had their own methods of interpreting the Bible.",
+      "certainty": "consensus",
+      "sources": ["cojs-schiffman-pharisees-sadducees"]
+    },
+    {
+      "text": "The Sadducees ceased to exist as a group after the Temple was destroyed in AD 70.",
+      "certainty": "consensus",
+      "sources": ["ej-sadducees", "cojs-schiffman-pharisees-sadducees"]
+    }
+  ],
+  "status": "draft"
+}

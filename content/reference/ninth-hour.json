@@ -1,0 +1,31 @@
+{
+  "id": "ninth-hour",
+  "kind": "time",
+  "term": "ninth hour",
+  "forms": [],
+  "summary": "About 3 p.m. Counted from sunrise, the ninth hour is mid-afternoon, and a time of prayer at the Temple.",
+  "body": [
+    "The “ninth hour” is mid-afternoon, about 3 p.m. In Mark 15:34, “At the ninth hour, Jesus cried out in a loud voice.” The ninth hour was also known as a time of prayer. Acts 3:1 calls it “the hour of prayer, the ninth hour.”",
+    "The Jewish Encyclopedia sets the ninth hour at 3 p.m. We use 3 p.m., within a range of about 2 to 4, because the length of an hour changed with the season."
+  ],
+  "modern": {
+    "quantity": "hours",
+    "min": 14,
+    "max": 16,
+    "assumed": 15
+  },
+  "refs": ["Mark 15:34", "Acts 3:1"],
+  "claims": [
+    {
+      "text": "Jesus cried out at the ninth hour, and Acts calls the ninth hour the hour of prayer.",
+      "certainty": "scripture",
+      "refs": ["Mark 15:34", "Acts 3:1"]
+    },
+    {
+      "text": "The Jewish Encyclopedia equates the ninth hour with 3 p.m.",
+      "certainty": "consensus",
+      "sources": ["je-horology"]
+    }
+  ],
+  "status": "draft"
+}

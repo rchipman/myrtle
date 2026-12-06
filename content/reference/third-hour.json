@@ -1,0 +1,36 @@
+{
+  "id": "third-hour",
+  "kind": "time",
+  "term": "third hour",
+  "forms": [],
+  "summary": "About 9 a.m. Daytime hours were counted from about sunrise, so the third hour is mid-morning.",
+  "body": [
+    "In the Bible's world, daylight was divided into twelve hours counted from about sunrise. The “third hour” is therefore mid-morning. Mark 15:25 says, “It was the third hour when they crucified Him.”",
+    "The Jewish Encyclopedia sets the third hour at about 9 a.m. We use 9 a.m., within a range of about 8 to 10. These were not clock minutes. Daylight is longer in summer, so each hour was longer in summer than in winter."
+  ],
+  "modern": {
+    "quantity": "hours",
+    "min": 8,
+    "max": 10,
+    "assumed": 9
+  },
+  "refs": ["Mark 15:25"],
+  "claims": [
+    {
+      "text": "Mark places the crucifixion at the third hour.",
+      "certainty": "scripture",
+      "refs": ["Mark 15:25"]
+    },
+    {
+      "text": "The Jewish Encyclopedia equates the third hour with 9 a.m., the sixth with noon and the ninth with 3 p.m.",
+      "certainty": "consensus",
+      "sources": ["je-horology"]
+    },
+    {
+      "text": "Jewish reckoning divided the daytime into twelve relative hours, so the length of an hour changed with the season.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-relative-hour"]
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,43 @@
+{
+  "id": "pharisee",
+  "kind": "role",
+  "term": "Pharisee",
+  "forms": ["Pharisees"],
+  "summary": "A member of a popular Jewish lay movement that taught how to live the Torah daily. Later rabbinic Judaism grew from their tradition.",
+  "body": [
+    "The Pharisees were a Jewish movement of the Second Temple period, the centuries when the Temple stood in Jerusalem. Historians describe them as lay teachers and interpreters of the law, not priests. Most came from the middle and lower classes, and they were widely respected. They wanted ordinary Jews to keep the Torah, including its purity laws, in daily life.",
+    "They honoured a “tradition of the elders” alongside the written Torah (Mark 7:3). It later became the oral law of the rabbis. They believed in resurrection and in angels.",
+    "In Mark, Pharisees question Jesus about the Sabbath, fasting and washing (Mark 2:18, 24; 7:5), disputes about how to keep the same law. Jesus calls some of them “hypocrites” (Mark 7:6), and the Encyclopaedia Judaica argues that the label was mistakenly applied to the whole movement. No modern group matches them closely."
+  ],
+  "refs": ["Mark 2:16", "Mark 2:24", "Mark 7:1-5", "Mark 12:13"],
+  "claims": [
+    {
+      "text": "In Mark, Pharisees question Jesus about eating with sinners, the Sabbath and ceremonial washing, and they hold to the tradition of the elders.",
+      "certainty": "scripture",
+      "refs": ["Mark 2:16", "Mark 2:24", "Mark 7:3"]
+    },
+    {
+      "text": "The Pharisees were mostly non-priestly lay teachers with wide popular support, who held the oral law as authoritative and believed in resurrection.",
+      "certainty": "consensus",
+      "sources": ["ej-pharisees", "cojs-schiffman-pharisees-sadducees"]
+    },
+    {
+      "text": "How far the Gospels' picture of the Pharisees matches the movement as a whole is debated.",
+      "certainty": "debated",
+      "sources": ["ej-pharisees", "wikipedia-pharisees"],
+      "positions": [
+        {
+          "label": "The Gospel label is too broad",
+          "text": "The Encyclopaedia Judaica argues that labels such as “hypocrites” are mistakenly applied to the whole group, and that Pharisaic leaders themselves knew insincere members existed.",
+          "sources": ["ej-pharisees"]
+        },
+        {
+          "label": "Every source is partial",
+          "text": "Wikipedia's summary of the evidence notes that no source is an eyewitness account and that Josephus, the Gospels and the rabbis each give one limited view of a changing movement.",
+          "sources": ["wikipedia-pharisees"]
+        }
+      ]
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,31 @@
+{
+  "id": "high-priest",
+  "kind": "role",
+  "term": "high priest",
+  "forms": ["high priests"],
+  "summary": "The chief priest of the Temple in Jerusalem. By Jesus' day Rome influenced who held the office, and he led the council that questioned Jesus.",
+  "body": [
+    "The high priest was the chief priest at the Temple in Jerusalem. Leviticus 16 shows Aaron, the first high priest, entering the Most Holy Place only once a year, to make atonement (Leviticus 16:2, 34).",
+    "By Jesus' day the office had become political. The Encyclopaedia Judaica says the office became a political tool in the hands of the administration, and high priests continued as presidents of the Sanhedrin, the Jewish council. In Mark 14:53-64 Jesus is brought to the high priest, who tears his clothes at the answer (Mark 14:63).",
+    "The closest modern comparison is a state-church archbishop who is also a government figure. The limits: the office was hereditary and tied to sacrifice at one Temple, and it lost its prominence when Rome destroyed the Temple. Mark also names the chief priests separately; they are not covered here."
+  ],
+  "refs": ["Mark 14:53-64", "Mark 2:26", "Lev 16:2"],
+  "claims": [
+    {
+      "text": "Jesus is led to the high priest, who tears his clothes.",
+      "certainty": "scripture",
+      "refs": ["Mark 14:53", "Mark 14:63"]
+    },
+    {
+      "text": "Only the high priest entered the Most Holy Place, once a year, to make atonement.",
+      "certainty": "scripture",
+      "refs": ["Lev 16:2", "Lev 16:34"]
+    },
+    {
+      "text": "In the Second Temple period the high priest was a religious functionary under the ruling power and continued to preside over the Sanhedrin.",
+      "certainty": "consensus",
+      "sources": ["ej-high-priest"]
+    }
+  ],
+  "status": "draft"
+}

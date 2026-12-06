@@ -1,0 +1,32 @@
+{
+  "id": "span",
+  "kind": "length",
+  "term": "span",
+  "forms": ["spans"],
+  "summary": "The stretched-out hand, thumb tip to little-finger tip. Half a cubit: about 22 cm (9 in). We assume 22.5 cm.",
+  "body": [
+    "A span was the width of an outstretched hand, from the tip of the thumb to the tip of the little finger. It counted as half a cubit. Goliath was “six cubits and a span in height” (1 Samuel 17:4), and a priest's breastpiece was “a span long and a span wide” (Exodus 28:16).",
+    "Because a span is half a cubit, its size depends on which cubit is meant. With the common cubit of 45 cm it is about 22.5 cm (9 in). With the long cubit it is about 26 cm. We assume 22.5 cm.",
+    "On that scale, six cubits and a span comes to about 2.9 m (a little over 9 ft). The Bible uses the span only a few times. In Isaiah 40:12, God measures the heavens with the span of his hand."
+  ],
+  "modern": {
+    "quantity": "length",
+    "min": 0.22,
+    "max": 0.2625,
+    "assumed": 0.225
+  },
+  "refs": ["1 Sam 17:4", "Exod 28:16", "Isa 40:12"],
+  "claims": [
+    {
+      "text": "Goliath is described as six cubits and a span tall, and a priest's breastpiece as a span long and a span wide.",
+      "certainty": "scripture",
+      "refs": ["1 Sam 17:4", "Exod 28:16"]
+    },
+    {
+      "text": "A span was counted as half a cubit.",
+      "certainty": "consensus",
+      "sources": ["je-weights-and-measures"]
+    }
+  ],
+  "status": "draft"
+}

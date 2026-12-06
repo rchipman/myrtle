@@ -1,0 +1,31 @@
+{
+  "id": "gleaning",
+  "kind": "custom",
+  "term": "glean",
+  "forms": ["gleans", "gleaned", "gleaning", "gleanings"],
+  "summary": "Picking up grain the harvesters left behind. Israel's law reserved it for the poor and foreigners, and it is how Ruth feeds Naomi.",
+  "body": [
+    "Gleaning meant gathering the grain that harvesters left behind. Israel's law told farmers not to reap “to the very edges of your field” or gather “the gleanings of your harvest,” but to leave them for the poor and the foreigner (Leviticus 19:9-10). A forgotten sheaf was left for the widow too (Deuteronomy 24:19).",
+    "In Ruth, gleaning is how a widowed foreigner feeds her family. Ruth asks to “glean heads of grain” behind the harvesters (Ruth 2:2). Many readers see Boaz as going beyond the law: he tells his workers to pull out stalks on purpose and leave them for her (Ruth 2:15-16).",
+    "A loose modern parallel is a food bank. The limits are real. Gleaners did the harvesting work themselves, in someone else's field, and had to rely on the owner's goodwill as well as the law."
+  ],
+  "refs": ["Ruth 2:2-3", "Ruth 2:15-17", "Lev 19:9-10", "Deut 24:19"],
+  "claims": [
+    {
+      "text": "Israel's law left the edges of fields, fallen grapes and forgotten sheaves for the poor, the foreigner, the fatherless and the widow.",
+      "certainty": "scripture",
+      "refs": ["Lev 19:9-10", "Deut 24:19"]
+    },
+    {
+      "text": "Ruth gleaned barley in Boaz's field, and he told his workers to leave extra stalks for her.",
+      "certainty": "scripture",
+      "refs": ["Ruth 2:2", "Ruth 2:15-17"]
+    },
+    {
+      "text": "Jewish law called the grain that falls during reaping leket and set it aside for the poor and the stranger.",
+      "certainty": "consensus",
+      "sources": ["ej-leket-shikhhah-peah"]
+    }
+  ],
+  "status": "draft"
+}
