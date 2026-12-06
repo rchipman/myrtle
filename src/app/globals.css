@@ -168,6 +168,18 @@
   }
 }
 
+/* The Atlas's land: the page, lifted a step on Ink so the sea can sit below
+   it (map-style.ts mixes the same 10%). Pins and labels sit on it. */
+@theme inline {
+  --color-map-land: var(--map-land, var(--page));
+}
+.atlas-full {
+  --map-land: var(--page);
+}
+[data-theme="ink"] .atlas-full {
+  --map-land: color-mix(in srgb, var(--page) 90%, var(--ink));
+}
+
 /* The Atlas's era medallions: monochrome until chosen or pointed at. */
 .atlas-era-art {
   transition:

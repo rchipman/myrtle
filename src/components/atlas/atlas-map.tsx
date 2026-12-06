@@ -649,7 +649,7 @@ export function AtlasMap({
 
   return (
     <div
-      className="atlas atlas-full fixed inset-0 overflow-hidden bg-page"
+      className="atlas atlas-full fixed inset-0 overflow-hidden bg-map-land"
       data-detail={detail || undefined}
       style={{ "--dock": `${dockH}px` } as React.CSSProperties}
       onKeyDown={(e) => {
@@ -910,13 +910,13 @@ function Pin({
           aria-hidden
           className={cn(
             "atlas-dot block size-4 shrink-0 rounded-full border-2 border-ink transition-transform",
-            chosen || here ? "bg-ink" : "bg-page",
+            chosen || here ? "bg-ink" : "bg-map-land",
             hovered && "scale-125",
           )}
         />
         <span
           className={cn(
-            "rounded-sm bg-page/85 px-1 font-ui text-xs leading-5 font-semibold whitespace-nowrap text-ink transition-opacity",
+            "rounded-sm bg-map-land/85 px-1 font-ui text-xs leading-5 font-semibold whitespace-nowrap text-ink transition-opacity",
             label || chosen || here || hovered ? "opacity-100" : "sr-only",
           )}
         >

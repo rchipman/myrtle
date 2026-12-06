@@ -42,22 +42,27 @@ function themeColors() {
     probe.style.color = `var(${token})`;
     return rgbOf(getComputedStyle(probe).color);
   };
-  const land = read("--page");
+  const page = read("--page");
   const ink = read("--ink");
   const strong = read("--rule-strong");
   probe.remove();
-  const dark = land[0] + land[1] + land[2] < 384;
+  const dark = page[0] + page[1] + page[2] < 384;
+  // On Ink the land is lifted to a dark grey and the sea sunk below it, so
+  // the hills have room to cast shadow and the sea reads as the deep.
+  const land = dark ? mix(page, ink, 0.1) : page;
   return {
     dark,
     land: css(land),
-    water: css(mix(land, ink, dark ? 0.07 : 0.1)),
+    water: css(dark ? mix(page, [0, 0, 0], 0.35) : mix(page, ink, 0.1)),
+    /** How strongly the sea's ruling and coast lining are drawn. */
+    rule: dark ? 0.55 : 1,
     ink: css(ink),
     inkRgb: ink,
     faint: (a: number) => css(ink, a),
     strong: css(strong),
     // hill shading: shadows fall toward black, light toward white
-    shadow: dark ? "rgba(0, 0, 0, 0.55)" : css(mix(land, ink, 0.6), 0.45),
-    light: dark ? css(ink, 0.1) : "rgba(255, 255, 255, 0.35)",
+    shadow: dark ? "rgba(0, 0, 0, 0.6)" : css(mix(land, ink, 0.6), 0.45),
+    light: dark ? css(ink, 0.14) : "rgba(255, 255, 255, 0.35)",
   };
 }
 
@@ -84,7 +89,7 @@ export function addPatterns(m: MlMap) {
       data[i] = r;
       data[i + 1] = g;
       data[i + 2] = b;
-      data[i + 3] = c.dark ? 56 : 46;
+      data[i + 3] = c.dark ? 30 : 46;
     }
     m.addImage(e.id, { width: px, height: px, data }, { pixelRatio: ratio });
   });
@@ -126,7 +131,7 @@ export function mapStyle(
       "line-color": c.ink,
       "line-width": 0.7,
       "line-offset": offset,
-      "line-opacity": [0.32, 0.2, 0.1][i],
+      "line-opacity": [0.32, 0.2, 0.1][i] * c.rule,
     },
   }));
   return {
@@ -181,7 +186,11 @@ export function mapStyle(
         type: "line",
         source: "omt",
         "source-layer": "water",
-        paint: { "line-color": c.ink, "line-width": 0.9, "line-opacity": 0.55 },
+        paint: {
+          "line-color": c.ink,
+          "line-width": 0.9,
+          "line-opacity": c.dark ? 0.4 : 0.55,
+        },
       },
       {
         id: "rivers",
