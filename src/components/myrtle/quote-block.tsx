@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import { BookOpen } from "lucide-react";
 import type { Translation } from "@/lib/content/schema";
 import { cn } from "@/lib/cn";
 import { hasSpeech, type SpeechSegment } from "@/lib/speech";
@@ -37,8 +38,17 @@ export function QuoteBlock({
   const q = showAlt && alternate ? alternate : quote;
   return (
     <figure
-      className={cn("relative border-y border-rule py-4 pl-6", className)}
+      className={cn("relative border-b border-rule pt-6 pb-4 pl-6", className)}
     >
+      {/* The top rule, broken by an open book: this is the Bible's own text. */}
+      <span
+        aria-hidden
+        className="absolute inset-x-0 top-0 flex -translate-y-1/2 items-center gap-3"
+      >
+        <span className="h-px flex-1 bg-rule" />
+        <BookOpen className="size-5 text-ink-muted" strokeWidth={1.5} />
+        <span className="h-px flex-1 bg-rule" />
+      </span>
       <blockquote
         lang="en"
         className="read-scripture text-read-0 leading-read text-ink italic"

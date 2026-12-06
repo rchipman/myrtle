@@ -31,11 +31,19 @@ export function quoteSlot(q: number, bodyCount: number): number {
 
 export function buildCards(
   idea: { body: readonly unknown[]; quotes: readonly unknown[] },
-  { further = true }: { further?: boolean } = {},
+  {
+    further = true,
+    paired = false,
+  }: {
+    further?: boolean;
+    /** Each paragraph carries its own verse (`verses`): no quote cards. */
+    paired?: boolean;
+  } = {},
 ): CardSpec[] {
   const cards: CardSpec[] = [];
   for (let b = 0; b < idea.body.length; b++) {
     cards.push({ kind: "body", index: b });
+    if (paired) continue;
     for (let q = 0; q < idea.quotes.length; q++)
       if (quoteSlot(q, idea.body.length) === b)
         cards.push({ kind: "quote", index: q });

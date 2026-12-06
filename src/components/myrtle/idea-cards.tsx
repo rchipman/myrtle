@@ -1,7 +1,7 @@
 import Image from "next/image";
 import { Fragment, type ReactNode } from "react";
 import { formatRef, isValidRef } from "@/lib/bible/reference";
-import { getPassage, quoteSegments } from "@/lib/bible/text-core";
+import { getPassage, passageText, quoteSegments } from "@/lib/bible/text-core";
 import type { KeyIdea, Source } from "@/lib/content/schema";
 import {
   assignCardImages,
@@ -24,7 +24,14 @@ import { SPEECH_LEGEND } from "./speech-text";
 export type IdeaCardsProps = {
   idea: Pick<
     KeyIdea,
-    "id" | "title" | "body" | "deeper" | "quotes" | "whereToRead" | "claims"
+    | "id"
+    | "title"
+    | "body"
+    | "verses"
+    | "deeper"
+    | "quotes"
+    | "whereToRead"
+    | "claims"
   >;
   /**
    * Prose with Then & Now chips, built on the server (`chipParagraphs` +
@@ -44,6 +51,10 @@ export type IdeaCardsProps = {
   preloadFirst?: boolean;
   /** End the deck with the "Go further" card (the Path shows it after the checkpoint instead). */
   withFurther?: boolean;
+  /** Each summary card ends with its own verse (the idea's `verses`) in
+   * place of separate verse cards: a Path session. Ideas without `verses`
+   * keep their quote cards. */
+  paired?: boolean;
   className?: string;
 };
 
@@ -100,10 +111,21 @@ export function IdeaCards({
   preloadFirst = false,
   nested = false,
   withFurther = true,
+  paired = false,
   className,
 }: IdeaCardsProps) {
   const further = withFurther && hasFurther(idea);
-  const cards = buildCards(idea, { further });
+  const verses = paired ? idea.verses : undefined;
+  const cards = buildCards(idea, { further, paired: !!verses });
+  const verseView = (ref: string) => {
+    const text = passageText("BSB", ref);
+    return {
+      ref: formatRef(ref),
+      translation: "BSB" as const,
+      text,
+      segments: quoteSegments({ ref, translation: "BSB", text }),
+    };
+  };
   const quoteSegs = idea.quotes.map((q) => quoteSegments(q));
   // The passages show the words of Jesus in gold; if any do, say so by them.
   // (A quote card with gold carries its own key: see QuoteBlock.)
@@ -137,6 +159,12 @@ export function IdeaCards({
                 <p>{body(card.index)}</p>
               )}
             </div>
+            {verses?.[card.index] && (
+              <QuoteBlock
+                className="mt-(--space-5) max-w-(--read-measure)"
+                quote={verseView(verses[card.index])}
+              />
+            )}
           </>
         );
       case "quote": {

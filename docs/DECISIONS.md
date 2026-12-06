@@ -243,3 +243,6 @@ Rob asked for bold to reinforce key points, and for the words of God and Jesus t
 - 2026-12-06: A session's first step leads with its picture, then one condensed overline (session number, era, minutes), the title and the recap; the era heading is for screen readers only and the path's name lives in the breadcrumb.
 - 2026-12-06: The session's opening drops its status line ("One idea read", "Session done"); the bar and the steps already say where the reader is.
 - 2026-12-06: A session's opening reads like the first page of a story book: the picture, the title centred under it, then the story; the session number, era and minutes sit in the footer where Back would be.
+- 2026-12-06: In a Path session each summary card ends with its own verse (an idea's new `verses`, one BSB ref per body paragraph, chosen by hand for the 32 Whole Story ideas, draft), and the separate verse-only cards go; the idea page keeps its quote cards. The validator checks the refs and that there are no more verses than paragraphs.
+- 2026-12-06: A session step sits vertically centred in the card when it is shorter than the card.
+- 2026-12-06: Every scripture quote's top rule breaks around a small open-book mark, so the Bible's own words read as such at a glance.

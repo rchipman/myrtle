@@ -317,6 +317,9 @@ export const KeyIdea = z.object({
   title: z.string().min(3).max(90),
   /** The 2-minute version. */
   body: z.array(z.string().min(20)).min(1).max(5),
+  /** One short BSB passage per `body` paragraph, in order, shown under it on
+   * a Path session's cards (each summary reinforced by the text itself). */
+  verses: z.array(Ref).max(5).optional(),
   /** "Go deeper" layer. */
   deeper: z.array(z.string().min(20)).default([]),
   quotes: z.array(Quote).min(1).max(3),

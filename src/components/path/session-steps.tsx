@@ -230,7 +230,8 @@ export function SessionSteps({
         </div>
       }
     >
-      <div className="mx-auto max-w-2xl px-5 pb-10 sm:px-7 md:px-0">
+      {/* Centred in the card when the step is shorter than the card. */}
+      <div className="mx-auto flex min-h-full max-w-2xl flex-col justify-center px-5 pb-10 sm:px-7 md:px-0">
         {index === 0 && steps[0].lead && (
           <div className="pt-(--space-3)">{steps[0].lead}</div>
         )}

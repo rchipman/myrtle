@@ -293,6 +293,7 @@ export default async function Page({ params }: PageProps<"/path/[session]">) {
                 sources={sourcesById(claimSourceIds(k.claims))}
                 nested
                 withFurther={false}
+                paired
               />
             </ReadTracker>
           </>

@@ -413,6 +413,9 @@ export function validate(
     }
     k.quotes.forEach((q, i) => quote(k.file, `quotes.${i}`, q));
     k.whereToRead.forEach((r, i) => ref(k.file, `whereToRead.${i}`, r));
+    k.verses?.forEach((r, i) => ref(k.file, `verses.${i}`, r));
+    if (k.verses && k.verses.length > k.body.length)
+      err(k.file, "verses", "one verse per body paragraph, at most");
     k.claims.forEach((c, i) => claim(k.file, `claims.${i}`, c));
     tags(k.file, k.tags);
     prose(k.file, "body", k.body);
