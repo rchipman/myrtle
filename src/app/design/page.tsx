@@ -12,6 +12,7 @@ import { CollectionShelf } from "@/components/myrtle/collection-shelf";
 import { DropCapParagraph } from "@/components/myrtle/drop-cap";
 import { EntityChip } from "@/components/myrtle/entity-chip";
 import { IdeaCard } from "@/components/myrtle/idea-card";
+import { IdeaCards } from "@/components/myrtle/idea-cards";
 import { Hero } from "@/components/home/hero";
 import { Portrait } from "@/components/myrtle/portrait";
 import { SceneVignette } from "@/components/myrtle/scene";
@@ -23,9 +24,16 @@ import { SourcesList } from "@/components/myrtle/sources-list";
 import { ThemeToggle } from "@/components/myrtle/theme-toggle";
 import { allPortraits } from "@/lib/art";
 import { allScenes } from "@/lib/scenes";
+import { fallbackPortrait } from "@/lib/card-art";
+import { claimSourceIds } from "@/lib/content/read";
+import {
+  sourcesById,
+  taggedEntities,
+  visibleIdeas,
+} from "@/lib/content/site-content";
 import { ERAS } from "@/lib/story";
 import { CERTAINTY_LEVELS } from "@/lib/content/schema";
-import { ENTITIES, IDEA, SHELF, SOURCES } from "./fixtures";
+import { CARD_TILES, ENTITIES, IDEA, SHELF, SOURCES } from "./fixtures";
 import { MockMap } from "./mock-map";
 import { ReadingPreview } from "./reading-preview";
 import { Swatches } from "./swatches";
@@ -110,16 +118,30 @@ const SECTIONS = [
   ["scenes", "Hero scenes"],
   ["chips", "Entity chips & certainty"],
   ["idea", "Idea card"],
+  ["idea-cards", "Idea cards"],
   ["quiz", "Quiz states"],
   ["map", "Map pins"],
   ["journey", "Journey & collection"],
 ] as const;
+
+/** A real idea (and what its cards need) for the "Idea cards" specimens. */
+function designIdea(book: string, id: string) {
+  const idea = visibleIdeas(book).find((i) => i.id === id);
+  if (!idea) return undefined;
+  return {
+    idea,
+    entities: taggedEntities(idea.tags),
+    sources: sourcesById(claimSourceIds(idea.claims)),
+  };
+}
 
 export default function DesignPage() {
   if (process.env.NODE_ENV === "production") notFound();
   const portraits = allPortraits();
   const scenes = allScenes();
   const eraLabel = (id: string) => ERAS.find((e) => e.id === id)?.label ?? id;
+  const withArt = designIdea("ruth", "line-to-david");
+  const noArt = designIdea("genesis", "babel");
   return (
     <main className="mx-auto max-w-[96rem] px-5 py-10 sm:px-8">
       <header className="mb-10 flex flex-wrap items-center justify-between gap-6 border-b border-rule pb-8">
@@ -413,6 +435,42 @@ export default function DesignPage() {
           <Both>
             <IdeaCard idea={IDEA} />
           </Both>
+        </Section>
+
+        <Section
+          id="idea-cards"
+          title="Idea cards"
+          note="One point per card: each paragraph, each quote, then 'Go further'. A deck under md and in the Paged layout, a stack otherwise. Card n takes tile n, else a tagged portrait, never the same image twice; a card without one is still complete. Placeholder tiles."
+        >
+          {withArt && (
+            <Both>
+              {(t) => (
+                <IdeaCards
+                  idea={withArt.idea}
+                  art={{
+                    tiles: CARD_TILES,
+                    portrait: fallbackPortrait(withArt.entities),
+                  }}
+                  sources={withArt.sources}
+                  idPrefix={`design-${t}-art`}
+                />
+              )}
+            </Both>
+          )}
+          {noArt && (
+            <div className="mt-8">
+              <Both>
+                {(t) => (
+                  <IdeaCards
+                    idea={noArt.idea}
+                    art={{ tiles: [] }}
+                    sources={noArt.sources}
+                    idPrefix={`design-${t}-plain`}
+                  />
+                )}
+              </Both>
+            </div>
+          )}
         </Section>
 
         <Section

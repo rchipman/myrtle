@@ -1,4 +1,4 @@
-import { mkdirSync, mkdtempSync, writeFileSync } from "node:fs";
+import { copyFileSync, mkdirSync, mkdtempSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { describe, expect, it } from "vitest";
@@ -71,7 +71,7 @@ const RUTH = {
   status: "draft",
 };
 
-function issuesFor(over: Files = {}) {
+function issuesFor(over: Files = {}, publicDir?: string) {
   const root = mkdtempSync(join(tmpdir(), "myrtle-content-"));
   const files: Files = {
     "sources.json": SOURCES,
@@ -89,13 +89,18 @@ function issuesFor(over: Files = {}) {
     );
   }
   const { content, issues } = loadContent(root);
-  return [...issues, ...validate(content)];
+  return [...issues, ...validate(content, { publicDir })];
 }
-const only = (level: "error" | "warning", over: Files = {}) =>
-  issuesFor(over)
+const only = (
+  level: "error" | "warning",
+  over: Files = {},
+  publicDir?: string,
+) =>
+  issuesFor(over, publicDir)
     .filter((i) => i.level === level)
     .map((i) => `${i.path ?? ""}: ${i.message}`);
-const run = (over: Files = {}) => only("error", over);
+const run = (over: Files = {}, publicDir?: string) =>
+  only("error", over, publicDir);
 const warnings = (over: Files = {}) => only("warning", over);
 
 describe("content validator", () => {
@@ -504,6 +509,80 @@ describe("content validator", () => {
     expect(errs).toMatch(/unknown key idea "missing"/);
     expect(errs).toMatch(/approved path uses draft idea "loyal"/);
   });
+  it("checks idea-card tiles", () => {
+    // Placeholder tiles for the fixture Ruth idea: a crop of a real portrait,
+    // written to a throwaway public/ folder (never into the real one).
+    const pub = mkdtempSync(join(tmpdir(), "myrtle-public-"));
+    mkdirSync(join(pub, "art/cards/ruth"), { recursive: true });
+    copyFileSync(
+      join(process.cwd(), "public/art/portraits/ruth-bust.webp"),
+      join(pub, "art/cards/ruth/loyal-1.webp"),
+    );
+    const tile = (n: number, over: object = {}) => ({
+      src: `/art/cards/ruth/loyal-${n}.webp`,
+      alt: "Ruth gathering barley at the edge of a field.",
+      status: "draft",
+      prompt: "A 2×2 sheet of medallion paintings for the idea.",
+      model: "gemini-3-pro-image",
+      ...over,
+    });
+    expect(
+      run({ "art/cards.json": { ideas: { "ruth/loyal": [tile(1)] } } }, pub),
+    ).toEqual([]);
+
+    const errs = run(
+      {
+        "art/cards.json": {
+          ideas: {
+            "ruth/loyal": [tile(1), tile(2), tile(1)],
+            "ruth/missing": [tile(1, { src: "/art/cards/ruth/other.webp" })],
+            "genesis/loyal": [tile(3)],
+          },
+        },
+      },
+      pub,
+    ).join("\n");
+    expect(errs).toMatch(/"\/art\/cards\/ruth\/loyal-2.webp" not found/);
+    expect(errs).toMatch(/"\/art\/cards\/ruth\/loyal-1.webp" is already used/);
+    expect(errs).toMatch(/unknown idea "ruth\/missing"/);
+    expect(errs).toMatch(/unknown idea "genesis\/loyal"/);
+
+    // Schema: alt text, status and src shape on each tile...
+    const tiles = run(
+      {
+        "art/cards.json": {
+          ideas: {
+            "ruth/loyal": [
+              tile(1, { alt: "  " }),
+              tile(2, { status: "maybe" }),
+              tile(3, { src: "art/cards/x.webp" }),
+            ],
+          },
+        },
+      },
+      pub,
+    ).join("\n");
+    expect(tiles).toMatch(
+      /ideas\.ruth\/loyal\.0\.alt: alt text must not be empty/,
+    );
+    expect(tiles).toMatch(/ideas\.ruth\/loyal\.1\.status/);
+    expect(tiles).toMatch(/src is a path under public/);
+    // ...and at most 4 tiles under a "<book>/<idea>" key.
+    const shape = run(
+      {
+        "art/cards.json": {
+          ideas: {
+            "ruth/loyal": [1, 2, 3, 4, 5].map((n) => tile(n)),
+            loyal: [tile(1)],
+          },
+        },
+      },
+      pub,
+    ).join("\n");
+    expect(shape).toMatch(/ideas\.ruth\/loyal: Too big: .*<=4 items/);
+    expect(shape).toMatch(/ideas\.loyal: Invalid key/);
+  });
+
   it("rejects arcs outside the book", () => {
     expect(
       run({

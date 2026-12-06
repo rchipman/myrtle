@@ -9,6 +9,7 @@
  *   content/books/<id>/quizzes/<id>.json Quiz
  *   content/art/portraits.json           PortraitAsset[]
  *   content/art/scenes.json              SceneManifest
+ *   content/art/cards.json               CardArtManifest (idea-card tiles)
  *   content/did-you-know/<id>.json       DidYouKnow
  *   content/reference/<id>.json          ThenNow
  *   content/paths/<id>.json              Path
@@ -24,6 +25,8 @@ import { z } from "zod";
 import {
   Award,
   Book,
+  CardArtManifest,
+  type CardTile,
   DidYouKnow,
   Entity,
   KeyIdea,
@@ -54,6 +57,8 @@ export type Content = {
   scenes: Located<SceneManifest["scenes"][number]>[];
   /** Scene ids for the opening-screen rotation. */
   openingScenes: string[];
+  /** Idea-card tiles, one entry per "<book>/<idea>" key. */
+  cardArt: Located<{ key: string; tiles: CardTile[] }>[];
   facts: Located<DidYouKnow>[];
   reference: Located<ThenNow>[];
   paths: Located<Path>[];
@@ -83,6 +88,7 @@ export function loadContent(root = join(process.cwd(), "content")): {
     portraits: [],
     scenes: [],
     openingScenes: [],
+    cardArt: [],
     facts: [],
     reference: [],
     paths: [],
@@ -171,6 +177,17 @@ export function loadContent(root = join(process.cwd(), "content")): {
       content.scenes = m.scenes.map((s) => ({ ...s, file: rel(scenesFile) }));
       content.openingScenes = m.opening;
     }
+  }
+
+  const cardsFile = join(root, "art/cards.json");
+  if (existsSync(cardsFile)) {
+    const m = read(cardsFile, CardArtManifest);
+    if (m)
+      content.cardArt = Object.entries(m.ideas).map(([key, tiles]) => ({
+        key,
+        tiles,
+        file: rel(cardsFile),
+      }));
   }
 
   for (const file of jsonFiles(join(root, "did-you-know"))) {

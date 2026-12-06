@@ -104,7 +104,7 @@
  *   data-scripture-face="classic|follow"    classic = scripture stays in the serif
  *   data-read-align="left|justify"          justify turns on hyphenation
  *   data-dropcaps="on|off"  (data-read-dropcaps is the same switch; the panel sets it)
- *   data-read-layout="scroll|paged"  stored; the paged view is not built yet
+ *   data-read-layout="scroll|paged"  paged shows idea cards one at a time (globals.css)
  * Everything is rem-based, so the browser/OS base font size still applies.
  * Components read only the --read-* variables (via .prose-myrtle and the
  * text-read-* / font-read utilities in globals.css), never the attributes.

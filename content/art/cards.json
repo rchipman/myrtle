@@ -1,0 +1,4 @@
+{
+  "$comment": "Idea-card art: \"<book>/<idea>\" → up to 4 tiles in card order (tile n shows on content card n; see src/lib/idea-cards.ts). Each tile is cut from the idea's 2×2 sprite sheet into public/art/cards/<book>/<idea>-<n>.webp. Fields: src, alt, status (draft | approved), prompt, model, and optional sheet (source path) and cell (1–4). `npm run validate` checks that the ideas exist, the files exist and the alt text is not empty.",
+  "ideas": {}
+}

@@ -6,10 +6,13 @@
  *   - every quote is verbatim from its translation (only whitespace and
  *     quotation-mark style are normalised)
  *   - ids are unique; tags, sources, portraits, books and arcs resolve
+ *   - idea-card tiles point at real ideas and at images that exist in public/
  *   - original prose passes the style lint (docs/STYLE_GUIDE.md)
  *
  * Usage: npm run validate [-- --strict]   (--strict turns warnings into failures)
  */
+import { existsSync } from "node:fs";
+import { join } from "node:path";
 import { findQuoteMismatch } from "../../src/lib/bible/text-core";
 import { isValidRef, parseRef } from "../../src/lib/bible/reference";
 import {
@@ -26,8 +29,17 @@ import {
 import { lintProse } from "../../src/lib/content/style";
 import { ERAS } from "../../src/lib/story";
 
-export function validate(content: Content): Issue[] {
+export function validate(
+  content: Content,
+  {
+    publicDir = join(process.cwd(), "public"),
+  }: {
+    /** Where served images live (card tiles are checked against it). */
+    publicDir?: string;
+  } = {},
+): Issue[] {
   const issues: Issue[] = [];
+  const fileExists = (src: string) => existsSync(join(publicDir, src));
   const err = (file: string, path: string, message: string) =>
     issues.push({ file, path, message, level: "error" });
   const warn = (file: string, path: string, message: string) =>
@@ -194,6 +206,23 @@ export function validate(content: Content): Issue[] {
       "opening",
       "opening scenes must share one calm area, so the text doesn't jump",
     );
+
+  // ---- idea-card tiles: the idea exists, every image exists, no image twice
+  const ideaKeys = new Set(content.ideas.map((k) => `${k.book}/${k.id}`));
+  const tileSrcs = new Map<string, string>();
+  for (const a of content.cardArt) {
+    if (!ideaKeys.has(a.key))
+      err(a.file, a.key, `unknown idea "${a.key}" (keys are "<book>/<idea>")`);
+    a.tiles.forEach((t, i) => {
+      const at = `${a.key}.${i}`;
+      if (!fileExists(t.src))
+        err(a.file, `${at}.src`, `image "${t.src}" not found under public/`);
+      const prev = tileSrcs.get(t.src);
+      if (prev)
+        err(a.file, `${at}.src`, `image "${t.src}" is already used (${prev})`);
+      else tileSrcs.set(t.src, at);
+    });
+  }
 
   // ---- entities
   for (const e of content.entities) {

@@ -299,7 +299,7 @@ export function ReadingSettingsControls() {
       />
       <Segmented
         label="Layout"
-        hint="Paged reading is coming. Your choice is saved for when it arrives."
+        hint="Paged shows idea cards one at a time. Small screens always page."
         value={s.layout}
         valueLabel={cap(s.layout)}
         onChange={(layout) => set({ layout })}

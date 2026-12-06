@@ -1,0 +1,220 @@
+import Image from "next/image";
+import { Fragment, type ReactNode } from "react";
+import { formatRef, isValidRef } from "@/lib/bible/reference";
+import type { KeyIdea, Source } from "@/lib/content/schema";
+import {
+  assignCardImages,
+  buildCards,
+  type CardImage,
+  type CardSpec,
+  type IdeaArt,
+} from "@/lib/idea-cards";
+import { CardDeck } from "./card-deck";
+import { ClaimLine } from "./claim-line";
+import { Disclosure } from "./disclosure";
+import { DropCapParagraph, splitDropCap } from "./drop-cap";
+import { PassageReader } from "./passage-reader";
+import { QuoteBlock } from "./quote-block";
+import { ReadingSurface } from "./reading-surface";
+import { SourcesList } from "./sources-list";
+
+export type IdeaCardsProps = {
+  idea: Pick<
+    KeyIdea,
+    "id" | "title" | "body" | "deeper" | "quotes" | "whereToRead" | "claims"
+  >;
+  /**
+   * Prose with Then & Now chips, built on the server (`chipParagraphs` +
+   * `ChippedText`). `body[0]` is the first paragraph *after* its drop-cap
+   * initial. Leave out to show the plain text.
+   */
+  chips?: { body: ReactNode[]; deeper: ReactNode[] };
+  /** The idea's tiles and fallback portrait (`ideaCardArt` in lib/card-art). */
+  art: IdeaArt;
+  /** Sources cited by the idea's claims, for "Evidence". */
+  sources: Source[];
+  /** Makes ids unique when one page shows the same idea twice. */
+  idPrefix?: string;
+  /** Preload the first card's image (when the cards are the top of the page). */
+  preloadFirst?: boolean;
+  className?: string;
+};
+
+/**
+ * A key idea as a sequence of cards, one point per card (see lib/idea-cards.ts
+ * for the order and the image rule). Layout-agnostic: it fills its container,
+ * and the deck/stack switch is CSS (`.idea-deck`), so it can sit on the idea
+ * page or inside a Path session. All text is inside one `ReadingSurface`.
+ */
+export function IdeaCards({
+  idea,
+  chips,
+  art,
+  sources,
+  idPrefix = idea.id,
+  preloadFirst = false,
+  className,
+}: IdeaCardsProps) {
+  const further =
+    idea.whereToRead.length > 0 ||
+    idea.deeper.length > 0 ||
+    idea.claims.length > 0;
+  const cards = buildCards(idea, { further });
+  const images = assignCardImages(cards, art);
+
+  const body = (i: number) =>
+    chips?.body[i] ??
+    (i === 0 ? splitDropCap(idea.body[0]).rest : idea.body[i]);
+  const deeper = (i: number) => chips?.deeper[i] ?? idea.deeper[i];
+
+  const content = (card: CardSpec, image: CardImage | undefined, n: number) => {
+    const picture = image && (
+      <CardPicture image={image} preload={preloadFirst && n === 0} />
+    );
+    switch (card.kind) {
+      case "body":
+        return (
+          <>
+            {picture}
+            <div className="prose-myrtle">
+              {card.index === 0 ? (
+                <DropCapParagraph rest={body(0)}>
+                  {idea.body[0]}
+                </DropCapParagraph>
+              ) : (
+                <p>{body(card.index)}</p>
+              )}
+            </div>
+          </>
+        );
+      case "quote": {
+        const q = idea.quotes[card.index];
+        return (
+          <>
+            {picture}
+            <QuoteBlock
+              className="max-w-(--read-measure)"
+              quote={{
+                ref: isValidRef(q.ref) ? formatRef(q.ref) : q.ref,
+                translation: q.translation,
+                text: q.text,
+              }}
+            />
+          </>
+        );
+      }
+      case "further":
+        return (
+          <GoFurther
+            idea={idea}
+            idPrefix={idPrefix}
+            deeper={deeper}
+            sources={sources}
+          />
+        );
+    }
+  };
+
+  return (
+    <ReadingSurface className={className}>
+      <CardDeck
+        label={`${idea.title}: idea cards`}
+        cards={cards.map((c, i) => (
+          <Fragment key={i}>{content(c, images[i], i)}</Fragment>
+        ))}
+      />
+    </ReadingSurface>
+  );
+}
+
+/**
+ * A card's painting: a square medallion beside the text on wide screens and
+ * above it on narrow ones, growing with the reading size. Its edge fades out
+ * (globals.css `.card-art`), so on Ink it keeps the transparent brushed fade of
+ * the hero scenes rather than showing a cream square.
+ */
+function CardPicture({
+  image,
+  preload,
+}: {
+  image: CardImage;
+  preload: boolean;
+}) {
+  return (
+    <div className="card-art" data-kind={image.kind}>
+      <Image
+        src={image.src}
+        alt={image.alt}
+        fill
+        sizes="(min-width: 48rem) 240px, 216px"
+        preload={preload}
+        className="object-cover"
+      />
+    </div>
+  );
+}
+
+function GoFurther({
+  idea,
+  idPrefix,
+  deeper,
+  sources,
+}: {
+  idea: IdeaCardsProps["idea"];
+  idPrefix: string;
+  deeper: (i: number) => ReactNode;
+  sources: Source[];
+}) {
+  const h = (s: string) => `${idPrefix}-${s}`;
+  return (
+    <div>
+      <h2
+        id={h("further")}
+        className="font-read text-read-1 leading-read-tight font-medium"
+      >
+        Go further
+      </h2>
+      {idea.whereToRead.length > 0 && (
+        <section aria-labelledby={h("where-to-read")} className="mt-5">
+          <h3
+            id={h("where-to-read")}
+            className="mb-3 font-ui text-xs font-semibold tracking-[0.14em] text-ink-muted uppercase"
+          >
+            Where to read
+          </h3>
+          <PassageReader refs={idea.whereToRead} idPrefix={idPrefix} />
+        </section>
+      )}
+      {(idea.deeper.length > 0 || idea.claims.length > 0) && (
+        <div className="mt-5 space-y-3">
+          {idea.deeper.length > 0 && (
+            <Disclosure title="Go deeper">
+              <div className="prose-myrtle">
+                {idea.deeper.map((_, i) => (
+                  <p key={i}>{deeper(i)}</p>
+                ))}
+              </div>
+            </Disclosure>
+          )}
+          {idea.claims.length > 0 && (
+            <Disclosure
+              title="Evidence"
+              hint={`${idea.claims.length} ${idea.claims.length === 1 ? "claim" : "claims"}`}
+            >
+              <div className="space-y-4">
+                {idea.claims.map((c) => (
+                  <ClaimLine key={c.text} claim={c} />
+                ))}
+              </div>
+              {sources.length > 0 && (
+                <div className="mt-5 border-t border-rule pt-4">
+                  <SourcesList sources={sources} />
+                </div>
+              )}
+            </Disclosure>
+          )}
+        </div>
+      )}
+    </div>
+  );
+}

@@ -276,3 +276,87 @@
   position-area: block-start span-all;
   justify-self: center;
 }
+
+/* ---------- Idea cards ----------
+ * One point per card (components/myrtle/idea-cards.tsx and card-deck.tsx).
+ * Stack: distinct cards one under another (wide screens, "scroll" layout).
+ * Deck: one card at a time on a horizontal scroll-snap track, so native swipe
+ * works. Used under md, and on wide screens when Reading Settings say "paged".
+ * Pure CSS from data-read-layout (set on <html> before paint), so the layout
+ * never jumps at hydration. card-deck.tsx reads flex-direction to know which. */
+.idea-deck-track {
+  position: relative; /* cards' offsetLeft is measured from the track */
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+.idea-deck-controls {
+  display: none;
+}
+@media (width < 48rem) {
+  .idea-deck-track {
+    flex-direction: row;
+    gap: 1rem;
+    overflow-x: auto;
+    overflow-y: hidden; /* the track is fitted to the card showing (card-deck.tsx) */
+    align-items: flex-start;
+    overscroll-behavior-x: contain;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: none;
+    padding-bottom: 0.75rem; /* room for the card shadow */
+  }
+  .idea-deck-track > * {
+    flex: 0 0 100%;
+    min-width: 0;
+    scroll-snap-align: start;
+    scroll-snap-stop: always;
+  }
+  .idea-deck-controls {
+    display: flex;
+  }
+}
+@media (width >= 48rem) {
+  [data-read-layout="paged"] .idea-deck-track {
+    flex-direction: row;
+    gap: 1.5rem;
+    overflow-x: auto;
+    overflow-y: hidden; /* the track is fitted to the card showing (card-deck.tsx) */
+    align-items: flex-start;
+    overscroll-behavior-x: contain;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: none;
+    padding-bottom: 0.75rem;
+  }
+  [data-read-layout="paged"] .idea-deck-track > * {
+    flex: 0 0 100%;
+    min-width: 0;
+    scroll-snap-align: start;
+    scroll-snap-stop: always;
+  }
+  [data-read-layout="paged"] .idea-deck-controls {
+    display: flex;
+  }
+}
+
+/* A card's painting: centred above the text on narrow screens, floated beside it
+ * on wide ones; grows with the reading size. The edge fades to transparent in
+ * both themes, so a tile's cream canvas or a medallion's corners never show as a
+ * square on Ink (the same brushed fade as the hero scenes). */
+.card-art {
+  --card-art-size: 9rem;
+  position: relative;
+  width: calc(var(--card-art-size) * var(--read-scale, 1));
+  max-width: 100%;
+  aspect-ratio: 1;
+  margin: 0 auto 1.25rem;
+}
+.card-art img {
+  mask-image: radial-gradient(closest-side, #000 72%, transparent 100%);
+}
+@media (width >= 48rem) {
+  .card-art {
+    --card-art-size: 10rem;
+    float: right;
+    margin: 0 0 0.75rem 1.5rem;
+  }
+}

@@ -319,6 +319,41 @@ export const SceneManifest = z.object({
 export type SceneManifest = z.infer<typeof SceneManifest>;
 
 /**
+ * One idea-card image (content/art/cards.json): a tile cut from the idea's 2×2
+ * sprite sheet. Tiles are shown in order, tile n on card n (src/lib/idea-cards.ts).
+ */
+export const CardTile = z.object({
+  /** Served path under public/, e.g. "/art/cards/ruth/where-you-go-1.webp". */
+  src: z
+    .string()
+    .regex(
+      /^\/art\/[a-z0-9/_-]+\.(?:webp|png|jpe?g|avif)$/,
+      'src is a path under public/, like "/art/cards/<book>/<idea>-1.webp"',
+    ),
+  /** Describes the picture for screen readers. */
+  alt: z.string().trim().min(1, "alt text must not be empty"),
+  /** Drafts show in development only, like content. */
+  status: Status,
+  /** The prompt and model that made the sheet this tile was cut from. */
+  prompt: z.string().trim().min(1),
+  model: z.string().trim().min(1),
+  /** Optional provenance: the source sheet (repo path) and the tile's place in it. */
+  sheet: z.string().optional(),
+  cell: z.number().int().min(1).max(4).optional(),
+});
+export type CardTile = z.infer<typeof CardTile>;
+
+/** Card art per idea, keyed "<book>/<idea>", each an ordered list of up to 4 tiles. */
+export const CardArtManifest = z.object({
+  $comment: z.string().optional(),
+  ideas: z.record(
+    z.string().regex(/^[a-z0-9-]+\/[a-z0-9-]+$/, 'keys are "<book>/<idea>"'),
+    z.array(CardTile).min(1).max(4),
+  ),
+});
+export type CardArtManifest = z.infer<typeof CardArtManifest>;
+
+/**
  * A "Did you know?" card: one short, sourced, certainty-labelled fact, tagged
  * into the knowledge graph. Never more than one per screen.
  */

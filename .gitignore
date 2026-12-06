@@ -14,3 +14,7 @@ next-env.d.ts
 .vercel
 /test-results
 /playwright-report
+
+# Local agent working files
+.claude/
+scratchpad-cards/
