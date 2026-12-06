@@ -232,11 +232,13 @@ function GoFurther({
               title="Evidence"
               hint={`${idea.claims.length} ${idea.claims.length === 1 ? "claim" : "claims"}`}
             >
-              <div className="space-y-4">
+              <ul className="divide-y divide-rule">
                 {idea.claims.map((c) => (
-                  <ClaimLine key={c.text} claim={c} />
+                  <li key={c.text} className="py-4 first:pt-0 last:pb-0">
+                    <ClaimLine claim={c} />
+                  </li>
                 ))}
-              </div>
+              </ul>
               {sources.length > 0 && (
                 <div className="mt-5 border-t border-rule pt-4">
                   <SourcesList sources={sources} />
