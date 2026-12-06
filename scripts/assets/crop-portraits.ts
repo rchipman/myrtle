@@ -1,5 +1,5 @@
 /**
- * Crops each approved portrait into two web tokens:
+ * Crops each approved portrait, and every stand-in placeholder, into web tokens:
  *   {id}-medallion.webp  (640px) — the painted circle, trimmed inside the brushed edge
  *   {id}-bust.webp       (256px) — face-centred bust for rows, cards and pins
  *   {id}-face.webp       (128px) — the face alone, for tokens of 40px and under,
@@ -17,6 +17,7 @@ type Entry = {
   focus: [number, number];
   review: string;
   kind?: string;
+  placeholder?: boolean;
 };
 type Manifest = {
   defaults: {
@@ -42,7 +43,7 @@ function box(w: number, h: number, cx: number, cy: number, size: number) {
 }
 
 for (const p of manifest.portraits) {
-  if (p.review !== "approved") continue;
+  if (p.review !== "approved" && !p.placeholder) continue;
   const src = path.join(root, p.source);
   const { width = 0, height = 0 } = await sharp(src).metadata();
   const m = manifest.defaults.medallion;

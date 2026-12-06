@@ -24,7 +24,9 @@ if (!fig) {
 }
 const count = Number(countArg || 2);
 const model = modelArg || "gemini-3-pro-image-preview";
-const suffix = isScene ? cfg.sceneStyleSuffix : cfg.styleSuffix;
+const suffix =
+  (fig.style && cfg[fig.style]) ||
+  (isScene ? cfg.sceneStyleSuffix : cfg.styleSuffix);
 const prompt = `${fig.subject}\n${suffix.replace("{ACCENT}", fig.accent)}`;
 const refPaths = fig.refs || cfg.references;
 const aspect = fig.aspect || "1:1";

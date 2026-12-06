@@ -162,6 +162,26 @@ export const OriginalName = z.object({
 });
 export type OriginalName = z.infer<typeof OriginalName>;
 
+/**
+ * Unfinished, faceless stand-in medallions (content/art/portraits.json,
+ * ids "placeholder-<kind>"), shown until an entity has its own portrait.
+ * Objects default to artifact and themes to concept; people and places say
+ * which one they want.
+ */
+export const PLACEHOLDER_KINDS = [
+  "man",
+  "woman",
+  "boy",
+  "girl",
+  "artifact",
+  "concept",
+  "place-patriarchs",
+  "place-israel",
+  "place-exile",
+  "place-roman",
+] as const;
+export type PlaceholderKind = (typeof PLACEHOLDER_KINDS)[number];
+
 const entityBase = {
   id: Id,
   name: z.string().min(1),
@@ -170,6 +190,8 @@ const entityBase = {
   aliases: z.array(z.string()).default([]),
   summary: z.string().min(10).max(220), // the one line shown in tooltips
   portrait: Id.optional(), // id in content/art/portraits.json
+  /** Which stand-in medallion to show while there is no portrait. */
+  placeholder: z.enum(PLACEHOLDER_KINDS).optional(),
   claims: z.array(Claim).default([]),
   tags: Tags.default(Tags.parse({})),
   status: Status,
@@ -322,6 +344,8 @@ export const PortraitAsset = z.object({
   accentName: z.string(),
   focus: z.tuple([z.number().min(0).max(1), z.number().min(0).max(1)]),
   review: z.enum(["pending", "approved", "rejected"]),
+  /** A stand-in medallion, not anyone's portrait (see PLACEHOLDER_KINDS). */
+  placeholder: z.boolean().optional(),
   notes: z.string().optional(),
 });
 export type PortraitAsset = z.infer<typeof PortraitAsset>;

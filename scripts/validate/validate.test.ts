@@ -67,6 +67,7 @@ const RUTH = {
   kind: "person",
   id: "ruth",
   name: "Ruth",
+  placeholder: "woman",
   summary: "A Moabite widow who stayed with Naomi.",
   status: "draft",
 };

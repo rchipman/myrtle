@@ -345,7 +345,38 @@ export function loadContent(root = join(process.cwd(), "content")): {
       }
     }
   }
+  fillPlaceholders(content);
   return { content, issues };
+}
+
+/**
+ * An entity with no portrait of its own shows its stand-in medallion
+ * (PLACEHOLDER_KINDS): objects an artifact, themes a concept, people and
+ * places the one they name. Stand-ins still awaiting Rob's review show in
+ * development only, like drafts.
+ */
+function fillPlaceholders(content: Content) {
+  const ready = new Set(
+    content.portraits
+      .filter(
+        (p) =>
+          p.placeholder &&
+          (p.review === "approved" || process.env.NODE_ENV !== "production"),
+      )
+      .map((p) => p.id),
+  );
+  for (const e of content.entities) {
+    if (e.portrait) continue;
+    const kind =
+      e.placeholder ??
+      (e.kind === "object"
+        ? "artifact"
+        : e.kind === "theme"
+          ? "concept"
+          : undefined);
+    if (kind && ready.has(`placeholder-${kind}`))
+      e.portrait = `placeholder-${kind}`;
+  }
 }
 
 export function loadContentOrThrow(root?: string): Content {

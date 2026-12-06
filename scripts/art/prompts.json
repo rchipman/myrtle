@@ -42,6 +42,99 @@
         "docs/art/reference/jesus-v3.jpeg"
       ],
       "subject": "Stylized character portrait illustration of David as a shepherd youth of about sixteen in Bethlehem around 1020 BC — the boyhood version of the King David in the first reference image: the same ruddy complexion, wavy auburn hair and bright lively eyes, but beardless with a youthful face and slight build; confident, fearless half-smile; wearing a simple undyed wool shepherd's tunic with a crimson sash, a leather sling looped over one shoulder and a small shepherd's pouch at his side, a lamb near his feet. Background: the hill pastures around Bethlehem with grazing sheep in warm morning light."
+    },
+    "placeholder-man": {
+      "accent": "warm ochre",
+      "style": "placeholderStyleSuffix",
+      "subject": "Unfinished bust of an anonymous adult man of the ancient Near East, clearly male: broad shoulders, a short dark beard blocked in as one soft mass along the jaw (the beard is the only feature on the face), simple head covering, plain robe and mantle. Background barely started: a loose warm wash. The face is completely featureless, like a smooth wooden artist's mannequin or an egg: one even oval of skin tone with gentle shading only, no nose ridge, no nostrils, no lips, no eye sockets, no eyes, no eyebrows. Hair, head covering and clothing are blocked in normally.",
+      "refs": [
+        "docs/art/reference/mary-v1.jpeg",
+        "docs/art/reference/paul-v1.jpeg",
+        "docs/art/reference/ruth-v1.png"
+      ]
+    },
+    "placeholder-woman": {
+      "accent": "warm ochre",
+      "style": "placeholderStyleSuffix",
+      "subject": "Unfinished bust of an anonymous adult woman of the ancient Near East, clearly female: slender neck and shoulders, long hair under a draped head scarf falling to the shoulder, simple dress. Background barely started: a loose warm wash. The face is completely featureless, like a smooth wooden artist's mannequin or an egg: one even oval of skin tone with gentle shading only, no nose ridge, no nostrils, no lips, no eye sockets, no eyes, no eyebrows. Hair, head covering and clothing are blocked in normally.",
+      "refs": [
+        "docs/art/reference/mary-v1.jpeg",
+        "docs/art/reference/paul-v1.jpeg",
+        "docs/art/reference/ruth-v1.png"
+      ]
+    },
+    "placeholder-boy": {
+      "accent": "warm ochre",
+      "style": "placeholderStyleSuffix",
+      "subject": "Unfinished bust of an anonymous boy of about ten in the ancient Near East, clearly a boy: small frame, short cropped hair, simple tunic. Background barely started: a loose warm wash. The face is completely featureless, like a smooth wooden artist's mannequin or an egg: one even oval of skin tone with gentle shading only, no nose ridge, no nostrils, no lips, no eye sockets, no eyes, no eyebrows. Hair, head covering and clothing are blocked in normally. Do not paint a blurred or smudged face: paint no face at all, a clean smooth blank oval.",
+      "refs": [
+        "docs/art/candidates/placeholder-girl-1796576465290-1.png",
+        "docs/art/candidates/placeholder-man-1796576433413-1.png",
+        "docs/art/reference/paul-v1.jpeg"
+      ]
+    },
+    "placeholder-girl": {
+      "accent": "warm ochre",
+      "style": "placeholderStyleSuffix",
+      "subject": "Unfinished bust of an anonymous girl of about ten in the ancient Near East, clearly a girl: small frame, long hair in a single braid over one shoulder, simple dress. Background barely started: a loose warm wash. The face is completely featureless, like a smooth wooden artist's mannequin or an egg: one even oval of skin tone with gentle shading only, no nose ridge, no nostrils, no lips, no eye sockets, no eyes, no eyebrows. Hair, head covering and clothing are blocked in normally.",
+      "refs": [
+        "docs/art/reference/mary-v1.jpeg",
+        "docs/art/reference/paul-v1.jpeg",
+        "docs/art/reference/ruth-v1.png"
+      ]
+    },
+    "placeholder-artifact": {
+      "accent": "warm ochre",
+      "style": "placeholderStyleSuffix",
+      "subject": "Unfinished still life of an anonymous ancient object: a clay storage jar beside a partly unrolled scroll and an oil lamp on a ledge, only blocked in. No writing on the scroll. Background barely started.",
+      "refs": [
+        "docs/art/reference/mary-v1.jpeg",
+        "docs/art/reference/paul-v1.jpeg",
+        "docs/art/reference/ruth-v1.png"
+      ]
+    },
+    "placeholder-concept": {
+      "accent": "warm ochre",
+      "style": "placeholderStyleSuffix",
+      "subject": "Unfinished abstract painting suggesting an idea rather than a thing: soft rays of warm light breaking through loosely brushed clouds above a low horizon, blocked in with broad strokes. No figures, no symbols, no letters. Absolutely no people, no heads, no faces, no silhouettes: sky and light only.",
+      "refs": [
+        "docs/art/reference/mary-v1.jpeg",
+        "docs/art/reference/paul-v1.jpeg",
+        "docs/art/reference/ruth-v1.png"
+      ]
+    },
+    "placeholder-place-patriarchs": {
+      "accent": "olive",
+      "style": "placeholderStyleSuffix",
+      "subject": "Unfinished landscape vignette: a few black goat-hair tents and grazing flocks under a wide sky in dry hill country of Canaan, around 1800 BC, only blocked in. No people at all: only tents, flocks and hills.",
+      "refs": ["docs/art/reference/jerusalem-v1.png"]
+    },
+    "placeholder-place-israel": {
+      "accent": "olive",
+      "style": "placeholderStyleSuffix",
+      "subject": "Unfinished landscape vignette: a small walled Iron Age Israelite hill town of flat-roofed stone houses among terraced olive groves, around 900 BC, only blocked in. No people in focus.",
+      "refs": ["docs/art/reference/jerusalem-v1.png"]
+    },
+    "placeholder-place-exile": {
+      "accent": "lapis blue",
+      "style": "placeholderStyleSuffix",
+      "subject": "Unfinished landscape vignette: a great Mesopotamian city on a river plain, a stepped ziggurat and mudbrick walls with date palms, around 550 BC, only blocked in. No people in focus.",
+      "refs": ["docs/art/reference/jerusalem-v1.png"]
+    },
+    "placeholder-place-roman": {
+      "accent": "sea blue",
+      "style": "placeholderStyleSuffix",
+      "subject": "Unfinished landscape vignette: a first-century Judean town by the Sea of Galilee, stone houses, fishing boats on the shore and green hills, Roman era, only blocked in. No people in focus.",
+      "refs": ["docs/art/reference/jerusalem-v1.png"]
+    },
+    "placeholder-boy-edit": {
+      "accent": "",
+      "style": "editSuffix",
+      "subject": "Edit the attached painting: paint over the face so it is completely smooth and blank, one even oval of skin tone with soft shading, with no nose, no nostrils, no mouth, no lips, no eye shapes, exactly like the blank face of the girl in the second attached image.",
+      "refs": [
+        "docs/art/candidates/placeholder-boy-1796576515888-1.png",
+        "docs/art/candidates/placeholder-girl-1796576465290-1.png"
+      ]
     }
   },
   "sceneStyleSuffix": "Style: hand-painted illustration matching the attached reference portraits exactly — simplified, slightly stylized figures built from bold flat-to-soft painted planes with only 3–4 tone steps per color, no photographic detail; strong clean silhouettes; rich warm saturated palette of ochre, terracotta, olive and gold with {ACCENT} as the focal accent; soft directional light. Composition: a wide cinematic scene with the key action centered and generous calm space around it (so it can be slowly panned and zoomed, and the center cropped), loosely painted inside a wide rectangular vignette whose brushed, painterly edges fade into a plain off-white canvas on all four sides. Characters who appear in the attached reference portraits must keep the same face, hair, clothing and accent color as in those references. Dignified, reverent, not cartoonish; historically grounded ancient Near Eastern settings, clothing and architecture. No halos, no text, no frame, no logo. Never depict God the Father as a figure.",
@@ -140,5 +233,7 @@
       ],
       "subject": "Paul (as in the reference portrait) standing at the bow of a Roman merchant sailing ship on the open Mediterranean, letter scroll in hand, companions beside him, the coast of a new land and a harbor city on the horizon, carrying the message to the nations (Acts 27–28)."
     }
-  }
+  },
+  "placeholderStyleSuffix": "Style: the SAME hand-painted medallion style as the attached references (flat-to-soft painted planes, rich warm ochre, terracotta, olive and gold palette, soft light from the left, round medallion with a brushed edge fading into plain off-white canvas, subject contained inside the circle), but this painting is UNFINISHED, as if the painter is still at work on it: loose blocked-in underpainting in warm sepia and ochre, visible charcoal drawing lines and construction marks, broad flat masses not yet refined, some areas of bare primed canvas left showing, edges sketchy. Muted, with {ACCENT} only as a faint first wash. No face details at all: where a face would be, only a smooth blank softly shaded oval with no eyes, no nose, no mouth, no eyebrows. Generic and anonymous, not any particular person. Dignified and calm, never eerie or creepy. No halo, no text, no frame, no logo. Square image.",
+  "editSuffix": "Keep everything else in the attached image exactly the same: composition, brushwork, colours, hair, clothing, background. Square image."
 }

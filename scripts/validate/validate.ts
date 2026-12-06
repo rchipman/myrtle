@@ -24,6 +24,7 @@ import {
 import {
   CARD_QUOTE_MAX,
   DEEP_DIVE_LENSES,
+  PLACEHOLDER_KINDS,
   type Claim,
   type Quote,
   type Status,
@@ -202,6 +203,24 @@ export function validate(
       );
     void id; // portraits may be drawn ahead of the entity's content file
   }
+  for (const p of content.portraits.filter((p) => p.placeholder))
+    if (
+      !(PLACEHOLDER_KINDS as readonly string[]).includes(
+        p.id.replace(/^placeholder-/, ""),
+      )
+    )
+      err(
+        p.file,
+        p.id,
+        `a placeholder's id must be placeholder-<kind>, one of ${PLACEHOLDER_KINDS.join(", ")}`,
+      );
+  for (const e of content.entities)
+    if ((e.kind === "person" || e.kind === "place") && !e.placeholder)
+      err(
+        e.file,
+        "placeholder",
+        `say which stand-in medallion shows until there is a portrait: one of ${PLACEHOLDER_KINDS.join(", ")}`,
+      );
 
   // ---- hero scenes
   for (const s of content.scenes) {

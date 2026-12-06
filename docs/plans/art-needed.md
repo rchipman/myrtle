@@ -28,6 +28,14 @@ chapter pictures are. That is free, so it can go in without waiting. Rows
 marked **Commons** below have a strong known candidate; a Myrtle painting
 can still replace it later.
 
+Meanwhile every person, place, object and theme without a portrait shows a
+stand-in medallion (Rob, 2026-12-06): the same style, unfinished as if the
+painter is still at work, faceless but clearly a man, woman, boy or girl; an
+artifact; a concept; or a place in one of four settings (the patriarchs'
+tents, an Israelite hill town, Babylon, Roman Galilee). Each entity names its
+stand-in in a `placeholder` field. The ten are drafts awaiting Rob's review
+(docs/art/reference/placeholder-*-v1.png; 17 images, about $2.28).
+
 Add a row whenever new content wants a picture. When a picture is made and
 approved, move its row to **Done** with the file name.
 
