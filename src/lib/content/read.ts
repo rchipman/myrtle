@@ -76,7 +76,7 @@ export function neighbours<T extends { id: string }>(list: T[], id: string) {
 
 /** The first sentence of a paragraph, for card teasers. Clipped at a word if still too long. */
 export function teaser(text: string, max = 160): string {
-  const first = text.match(/^.*?[.!?](?=\s|$)/s)?.[0] ?? text;
+  const first = text.match(/^[\s\S]*?[.!?](?=\s|$)/)?.[0] ?? text;
   if (first.length <= max) return first;
   return first.slice(0, max).replace(/\s+\S*$/, "") + "…";
 }
