@@ -18,17 +18,33 @@
     {
       "ref": "Gen 15:5-6",
       "translation": "BSB",
-      "text": "And the LORD took him outside and said, “Now look to the heavens and count the stars, if you are able.” Then He told him, “So shall your offspring be.” Abram believed the LORD, and it was credited to him as righteousness."
+      "text": "And the LORD took him outside and said, “Now look to the heavens and count the stars, if you are able.” Then He told him, “So shall your offspring be.” Abram believed the LORD, and it was credited to him as righteousness.",
+      "speech": [
+        {
+          "who": "god",
+          "text": "“Now look to the heavens and count the stars, if you are able.”"
+        },
+        { "who": "god", "text": "“So shall your offspring be.”" }
+      ]
     },
     {
       "ref": "Gen 15:18",
       "translation": "BSB",
-      "text": "On that day the LORD made a covenant with Abram, saying, “To your descendants I have given this land…"
+      "text": "On that day the LORD made a covenant with Abram, saying, “To your descendants I have given this land…",
+      "speech": [
+        { "who": "god", "text": "“To your descendants I have given this land…" }
+      ]
     },
     {
       "ref": "Gen 17:4-5",
       "translation": "BSB",
-      "text": "“As for Me, this is My covenant with you: You will be the father of many nations. No longer will you be called Abram, but your name will be Abraham, for I have made you a father of many nations."
+      "text": "“As for Me, this is My covenant with you: You will be the father of many nations. No longer will you be called Abram, but your name will be Abraham, for I have made you a father of many nations.",
+      "speech": [
+        {
+          "who": "god",
+          "text": "“As for Me, this is My covenant with you: You will be the father of many nations. No longer will you be called Abram, but your name will be Abraham, for I have made you a father of many nations."
+        }
+      ]
     }
   ],
   "whereToRead": ["Gen 15:1-21", "Gen 17:1-14", "Rom 4:1-25", "Jas 2:21-24"],

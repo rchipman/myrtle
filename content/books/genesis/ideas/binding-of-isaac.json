@@ -17,7 +17,15 @@
     {
       "ref": "Gen 22:1-2",
       "translation": "BSB",
-      "text": "Some time later God tested Abraham and said to him, “Abraham!” “Here I am,” he answered. “Take your son,” God said, “your only son Isaac, whom you love, and go to the land of Moriah. Offer him there as a burnt offering on one of the mountains, which I will show you.”"
+      "text": "Some time later God tested Abraham and said to him, “Abraham!” “Here I am,” he answered. “Take your son,” God said, “your only son Isaac, whom you love, and go to the land of Moriah. Offer him there as a burnt offering on one of the mountains, which I will show you.”",
+      "speech": [
+        { "who": "god", "text": "“Abraham!”" },
+        { "who": "god", "text": "“Take your son,”" },
+        {
+          "who": "god",
+          "text": "“your only son Isaac, whom you love, and go to the land of Moriah. Offer him there as a burnt offering on one of the mountains, which I will show you.”"
+        }
+      ]
     },
     {
       "ref": "Gen 22:11-12",
