@@ -21,6 +21,8 @@ export type FocusProgress = {
    * it splits into that many short bars with a dot under each, filling as
    * the reader moves through them. */
   part?: { at: number; count: number };
+  /** Segments that end in a small diamond: a step with questions. */
+  marked?: (i: number) => boolean;
 };
 
 /**
@@ -106,7 +108,7 @@ export function FocusCard({
     return () => window.removeEventListener("keydown", onKey);
   }, []);
 
-  const { count, at, select, shortFrom, part } = progress;
+  const { count, at, select, shortFrom, part, marked } = progress;
   // One segment: filled to `fill` (0 to 1), growing from the left. Steps done
   // are a softer ink; the one being read is full ink, a little thicker, on a
   // darker track, so it stands out from both sides.
@@ -137,6 +139,20 @@ export function FocusCard({
     return (
       <span className="relative block w-full">
         {bar(parts ? (parts.at + 1) / parts.count : i <= at ? 1 : 0, i === at)}
+        {marked?.(i) && (
+          // A milestone at the segment's end: outlined ahead, filled once passed.
+          <span
+            aria-hidden
+            className={cn(
+              "absolute top-1/2 right-0 size-2 -translate-y-1/2 rotate-45 rounded-[1px] border-[1.5px] transition-colors duration-300",
+              i < at
+                ? "border-ink-muted bg-ink-muted"
+                : i === at
+                  ? "border-ink bg-surface-raised"
+                  : "border-rule-strong bg-surface-raised",
+            )}
+          />
+        )}
         {parts && (
           <span aria-hidden className="absolute inset-x-0 top-full mt-1 flex">
             {Array.from({ length: parts.count }, (_, j) => (

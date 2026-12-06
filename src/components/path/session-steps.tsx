@@ -19,6 +19,8 @@ export type SessionStep = {
   /** A picture to show faint behind the card on a wider screen; a step
    * without one keeps the picture before it. */
   backdrop?: string;
+  /** The step asks questions: its segment of the bar ends in a diamond. */
+  quiz?: boolean;
 };
 
 const PRIMARY =
@@ -140,8 +142,10 @@ export function SessionSteps({
             : undefined,
         select: {
           go,
-          name: (i) => `Step ${i + 1} of ${total}: ${steps[i].label}`,
+          name: (i) =>
+            `Step ${i + 1} of ${total}: ${steps[i].label}${steps[i].quiz ? " (questions)" : ""}`,
         },
+        marked: (i) => !!steps[i].quiz,
       }}
       backdrop={backdrop}
       onForward={onForward}

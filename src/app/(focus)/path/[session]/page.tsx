@@ -190,6 +190,7 @@ export default async function Page({ params }: PageProps<"/path/[session]">) {
       {
         id: `check-${i + 1}`,
         label: ideas.length > 1 ? `Check ${i + 1}` : "Check",
+        quiz: true,
         title: "Earn the card",
         kicker: (
           <span>
@@ -362,6 +363,7 @@ export default async function Page({ params }: PageProps<"/path/[session]">) {
           {
             id: "review",
             label: "Review",
+            quiz: true,
             title: "Review",
             content: (
               <SessionCheck
