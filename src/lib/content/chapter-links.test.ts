@@ -49,4 +49,14 @@ describe("chapterLinks", () => {
     expect(chapterLinks("Gen", 15).media).toBeUndefined();
     expect(chapterLinks("Gen", 23).media).toBeUndefined();
   });
+
+  it("lists the measures, hours and roles a chapter uses, in order", () => {
+    const words = chapterLinks("Mark", 15).words;
+    const ids = words.map((w) => w.term);
+    expect(ids).toContain("third hour");
+    expect(ids.indexOf("third hour")).toBeLessThan(ids.indexOf("ninth hour"));
+    const ninth = words.find((w) => w.term === "ninth hour")!;
+    expect(ninth.verses).toEqual([33, 34]);
+    expect(ninth.kind).toBe("Time");
+  });
 });

@@ -9,6 +9,7 @@ import type {
   CastMember,
   ChapterLink,
   ChapterLinks,
+  ChapterWord,
   EchoView,
 } from "@/lib/content/chapter-links";
 import type { CrossRef } from "@/lib/bible/xrefs";
@@ -104,6 +105,31 @@ function Echoes({ echoes }: { echoes: EchoView[] }) {
                 </a>
               </span>
             ))}
+          </p>
+        </li>
+      ))}
+    </ul>
+  );
+}
+
+/** The chapter's measures, money, hours, roles, customs and words, in today's terms. */
+function Words({ words }: { words: ChapterWord[] }) {
+  return (
+    <ul className="space-y-3">
+      {words.map((w) => (
+        <li key={w.id}>
+          <p className="flex flex-wrap items-baseline gap-x-2">
+            <Link
+              href={`/reference/${w.id}`}
+              className="type-ui-body text-ink underline decoration-rule-strong underline-offset-4 hover:decoration-ink"
+            >
+              {w.term}
+            </Link>
+            <span className="type-ui-caption text-ink-muted">{w.kind}</span>
+          </p>
+          <p className="mt-0.5 type-ui-caption text-ink">{w.summary}</p>
+          <p className="type-ui-caption text-ink-muted tabular-nums">
+            {verseList(w.verses)}
           </p>
         </li>
       ))}
@@ -304,6 +330,11 @@ export function ChapterPanel({ links }: { links: ChapterLinks }) {
             />
           )}
           <Cast members={links.places} />
+        </Section>
+      )}
+      {links.words.length > 0 && (
+        <Section title="Words and measures">
+          <Words words={links.words} />
         </Section>
       )}
       {links.xrefs.length > 0 && (

@@ -9,6 +9,8 @@ import "server-only";
 import { bookIndex } from "@/lib/bible/books";
 import { parseRef } from "@/lib/bible/reference";
 import { chapterXrefs, type CrossRef } from "@/lib/bible/xrefs";
+import { getChapter } from "@/lib/bible/text";
+import { findTerms, THEN_NOW_KIND_LABEL } from "@/lib/then-now";
 import {
   chapterNames,
   nameEntry,
@@ -57,6 +59,16 @@ export type EchoView = {
   sources: { title: string; url: string }[];
 };
 
+/** A Then & Now entry the chapter's text uses: a measure, coin, hour, role, custom or word. */
+export type ChapterWord = {
+  id: string;
+  term: string;
+  kind: string;
+  /** One line, with its modern value where it has one. */
+  summary: string;
+  verses: number[];
+};
+
 export type ChapterLinks = {
   people: CastMember[];
   places: CastMember[];
@@ -68,6 +80,8 @@ export type ChapterLinks = {
   journeys: ChapterLink[];
   /** Where it echoes in films, books, songs and shows. */
   echoes: EchoView[];
+  /** The measures, money, hours, roles, customs and words it uses, in order. */
+  words: ChapterWord[];
   /** The strongest cross-references out of the chapter (OpenBible.info). */
   xrefs: CrossRef[];
   /** The book's own page in Read, when we have written it. */
@@ -253,9 +267,35 @@ export function chapterLinks(osis: string, chapter: number): ChapterLinks {
     sessions,
     journeys,
     echoes,
+    words: chapterWords(osis, chapter),
     xrefs: chapterXrefs(osis, chapter),
     ...(book && { book }),
   };
 }
 
 const withPortrait = (id: string | undefined) => (id ? { portrait: id } : {});
+
+/** The Then & Now entries a chapter's BSB text uses, by first appearance. */
+function chapterWords(osis: string, chapter: number): ChapterWord[] {
+  const entries = getContent().reference.filter(isVisible);
+  const found = new Map<string, ChapterWord>();
+  for (const v of getChapter("BSB", osis, chapter).verses) {
+    if (!v.text) continue;
+    for (const m of findTerms(v.text, entries)) {
+      const known = found.get(m.entry);
+      if (known) {
+        if (known.verses.at(-1) !== v.v) known.verses.push(v.v);
+        continue;
+      }
+      const t = entries.find((e) => e.id === m.entry)!;
+      found.set(t.id, {
+        id: t.id,
+        term: t.term,
+        kind: THEN_NOW_KIND_LABEL[t.kind],
+        summary: t.summary,
+        verses: [v.v],
+      });
+    }
+  }
+  return [...found.values()];
+}
