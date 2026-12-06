@@ -9,7 +9,9 @@
  * bottom (the top on phones) picks a part of the story: its places stay
  * bright, the rest fade, and the map frames them; `?era=patriarchs`. A
  * journey (from the panel, or `?journey=abrams-journey`) draws a dashed line
- * through its stops in order and numbers them.
+ * through its stops in order and numbers them. Stepping through it (Prev,
+ * Next, the arrow keys, or Play; `&stop=3`) flies from stop to stop, the legs
+ * ahead faint until they are walked.
  */
 import "maplibre-gl/dist/maplibre-gl.css";
 import type { GeoJSONSource, Map as MlMap, Marker } from "maplibre-gl";
@@ -60,6 +62,10 @@ export function AtlasMap({
   const [journey, setJourney] = useState<string | null>(null);
   const [ready, setReady] = useState(false);
   const trip = journeys.find((j) => j.id === journey) ?? null;
+  /** The stop being shown (an index), or null for the whole journey. */
+  const [step, setStep] = useState<number | null>(null);
+  const [playing, setPlaying] = useState(false);
+  const current = trip && step !== null ? trip.stops[step].place : null;
   // each place on the journey, with its stop numbers (Bethel is 4 and 6)
   const stepsOf = useMemo(() => {
     const m = new Map<string, number[]>();
@@ -181,10 +187,13 @@ export function AtlasMap({
     (e: EraId | null) => {
       setEra(e);
       setJourney(null);
+      setStep(null);
+      setPlaying(false);
       const url = new URL(location.href);
       if (e) url.searchParams.set("era", e);
       else url.searchParams.delete("era");
       url.searchParams.delete("journey");
+      url.searchParams.delete("stop");
       if (focus && !inEra(focus, e)) {
         setFocus(null);
         url.searchParams.delete("focus");
@@ -200,8 +209,11 @@ export function AtlasMap({
       const j = journeys.find((q) => q.id === id);
       setJourney(j?.id ?? null);
       setFocus(null);
+      setStep(null);
+      setPlaying(false);
       const url = new URL(location.href);
       url.searchParams.delete("focus");
+      url.searchParams.delete("stop");
       if (j) {
         setEra(j.era);
         url.searchParams.set("era", j.era);
@@ -214,14 +226,86 @@ export function AtlasMap({
     [journeys, pinned, frame, inEra],
   );
 
+  /** Shows one stop of the journey (null: the whole of it). */
+  const goStep = useCallback(
+    (i: number | null) => {
+      if (!trip) return;
+      setStep(i);
+      setFocus(null);
+      const url = new URL(location.href);
+      url.searchParams.delete("focus");
+      if (i === null) url.searchParams.delete("stop");
+      else url.searchParams.set("stop", String(i + 1));
+      history.replaceState(history.state, "", url);
+      const m = map.current;
+      if (!m) return;
+      if (i === null) {
+        const stops = new Set(trip.stops.map((st) => st.place));
+        frame(pinned.filter((p) => stops.has(p.id)));
+        return;
+      }
+      // frame the leg just walked: the stop before and this one
+      const b = trip.stops[i];
+      const a = trip.stops[Math.max(0, i - 1)];
+      const duration = reduceMotion() ? 0 : 1600;
+      if (i === 0 || (a.lat === b.lat && a.lon === b.lon))
+        m.easeTo({
+          center: [b.lon, b.lat],
+          zoom: Math.max(m.getZoom(), 6),
+          padding: padding(),
+          duration,
+        });
+      else
+        m.fitBounds(
+          [
+            [Math.min(a.lon, b.lon), Math.min(a.lat, b.lat)],
+            [Math.max(a.lon, b.lon), Math.max(a.lat, b.lat)],
+          ],
+          {
+            padding: { ...padding(), right: padding().right + 72 },
+            maxZoom: 8,
+            duration,
+          },
+        );
+    },
+    [trip, frame, pinned, padding],
+  );
+  /** A step the reader asked for stops Play. */
+  const userStep = useCallback(
+    (i: number | null) => {
+      setPlaying(false);
+      goStep(i);
+    },
+    [goStep],
+  );
+  const togglePlay = useCallback(() => {
+    if (!trip) return;
+    if (playing) return setPlaying(false);
+    setPlaying(true);
+    // from the start, unless partway through
+    if (step === null || step === trip.stops.length - 1) goStep(0);
+  }, [trip, playing, step, goStep]);
+
+  // Play: on to the next stop after a pause long enough to read it.
+  useEffect(() => {
+    if (!playing || !trip || step === null) return;
+    const last = trip.stops.length - 1;
+    if (step >= last) return;
+    const t = setTimeout(() => {
+      goStep(step + 1);
+      if (step + 1 >= last) setPlaying(false);
+    }, 4000);
+    return () => clearTimeout(t);
+  }, [playing, trip, step, goStep]);
+
   // Draw the journey's line (or none) once the map is ready.
   useEffect(() => {
-    route.current = trip ? routeOf(trip.stops) : NO_ROUTE;
+    route.current = trip ? routeOf(trip.stops, step ?? undefined) : NO_ROUTE;
     if (!ready) return;
     (map.current?.getSource("route") as GeoJSONSource | undefined)?.setData(
       route.current,
     );
-  }, [trip, ready]);
+  }, [trip, step, ready]);
 
   // Labels: show as many as fit, busiest places first, the chosen one always.
   const placeLabels = useCallback(() => {
@@ -232,6 +316,7 @@ export function AtlasMap({
       .sort(
         (a, b) =>
           Number(b.id === focus) - Number(a.id === focus) ||
+          Number(b.id === current) - Number(a.id === current) ||
           b.appears.length - a.appears.length,
       );
     // every bright dot is taken first, so no label covers another place's
@@ -260,7 +345,7 @@ export function AtlasMap({
       next.add(p.id);
     }
     setShown(next);
-  }, [pinned, focus, lit]);
+  }, [pinned, focus, current, lit]);
   const labelsRef = useRef(placeLabels);
   useEffect(() => {
     labelsRef.current = placeLabels;
@@ -354,11 +439,18 @@ export function AtlasMap({
       if (startTrip) {
         setJourney(startTrip.id);
         setEra(startTrip.era);
-        const stops = new Set(startTrip.stops.map((st) => st.place));
-        frame(
-          pinned.filter((p) => stops.has(p.id)),
-          true,
-        );
+        const n = Number(new URLSearchParams(location.search).get("stop"));
+        const at = startTrip.stops[n - 1];
+        if (Number.isInteger(n) && at) {
+          setStep(n - 1);
+          m.jumpTo({ center: [at.lon, at.lat], zoom: 7, padding: padding() });
+        } else {
+          const stops = new Set(startTrip.stops.map((st) => st.place));
+          frame(
+            pinned.filter((p) => stops.has(p.id)),
+            true,
+          );
+        }
       }
       const start = new URLSearchParams(location.search).get("focus");
       if (start && pinned.some((p) => p.id === start)) {
@@ -411,6 +503,7 @@ export function AtlasMap({
             place={place}
             label={shown.has(place.id)}
             chosen={place.id === focus}
+            here={place.id === current}
             faded={!lit(place.id) && place.id !== focus}
             steps={stepsOf.get(place.id)}
             onChoose={() => choose(place.id)}
@@ -430,9 +523,13 @@ export function AtlasMap({
         journeys={journeys}
         era={era}
         journey={trip}
+        step={step}
+        playing={playing}
         chosen={chosen}
         onChoose={choose}
         onJourney={chooseJourney}
+        onStep={userStep}
+        onPlay={togglePlay}
       />
     </div>
   );
@@ -442,6 +539,7 @@ function Pin({
   place,
   label,
   chosen,
+  here,
   faded,
   steps,
   onChoose,
@@ -449,6 +547,8 @@ function Pin({
   place: Pinned;
   label: boolean;
   chosen: boolean;
+  /** The journey's current stop. */
+  here: boolean;
   faded: boolean;
   /** Its stop numbers on the journey shown. */
   steps?: number[];
@@ -461,7 +561,7 @@ function Pin({
       aria-pressed={chosen}
       className={cn(
         "atlas-pin group flex items-center gap-1.5 rounded-full focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus",
-        chosen && "z-10",
+        (chosen || here) && "z-10",
         faded && "opacity-30 hover:opacity-100 focus-visible:opacity-100",
       )}
       data-confidence={place.at.confidence}
@@ -470,13 +570,13 @@ function Pin({
         aria-hidden
         className={cn(
           "atlas-dot block size-4 shrink-0 rounded-full border-2 border-ink",
-          chosen ? "bg-ink" : "bg-page",
+          chosen || here ? "bg-ink" : "bg-page",
         )}
       />
       <span
         className={cn(
           "rounded-sm bg-page/85 px-1 font-ui text-xs leading-5 font-semibold whitespace-nowrap text-ink transition-opacity",
-          label || chosen ? "opacity-100" : "sr-only",
+          label || chosen || here ? "opacity-100" : "sr-only",
         )}
       >
         {steps?.map((n) => (

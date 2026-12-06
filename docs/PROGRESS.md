@@ -103,6 +103,6 @@ Nothing is pushed since the last push. The repo is at github.com/rchipman/myrtle
 
 3b. **Pronunciation and original names:** done (respelling, a speaker button using the browser's voice, Hebrew/Greek with transliteration and meaning) for all 38 people and 23 places. Drafted by Claude: needs Rob's content review. Real recorded audio would need spend approval.
 
-**Where I stopped (2026-12-06):** Atlas journeys committed and pushed: the Atlas (item 4) is functionally complete (map, timeline, See it, journeys). Awaiting Rob's content review of the four drafted journeys (content/journeys/), along with places, eras and pronunciations. Next in M3: dates and vocabulary in the mention cards (item 3 remainder).
+**Where I stopped (2026-12-06):** Atlas journeys now step through stop by stop (Prev, Next, arrow keys, Play; `&stop=n` links), committed and pushed. The Atlas (item 4) is functionally complete (map, timeline, See it, journeys). Awaiting Rob's content review of the four drafted journeys (content/journeys/), along with places, eras and pronunciations. Next in M3: dates and vocabulary in the mention cards (item 3 remainder).
 
-4. **The Atlas** (done: map, pins, panel, era timeline, See it, journeys; content awaiting review): map and time, place pins, routes, and the "See it" moments the Path sessions already point at. A paid map service or key needs Rob first.
+4. **The Atlas** (done: map, pins, panel, era timeline, See it, journeys with step-through; content awaiting review): map and time, place pins, routes, and the "See it" moments the Path sessions already point at. A paid map service or key needs Rob first.

@@ -102,7 +102,8 @@ export function mapStyle(
         paint: {
           "line-color": c.ink,
           "line-width": 2,
-          "line-opacity": 0.75,
+          // legs not yet walked, when stepping through, are faint
+          "line-opacity": ["case", ["get", "ahead"], 0.2, 0.75],
           "line-dasharray": [2, 2],
         },
       },
@@ -124,22 +125,24 @@ export function watchTheme(
 }
 
 /**
- * A journey as a line through its stops. Each leg bows gently to the right of
- * the way of travel, so a road out and the road back (Bethel to Egypt and back)
- * stay apart, and the line reads as a sketch rather than a surveyed road.
+ * A journey as lines through its stops, one per leg. Each leg bows gently to
+ * the right of the way of travel, so a road out and the road back (Bethel to
+ * Egypt and back) stay apart, and the line reads as a sketch rather than a
+ * surveyed road. With `at` (a stop index), the legs after it are "ahead".
  */
 export function routeOf(
   stops: { lat: number; lon: number }[],
+  at?: number,
 ): GeoJSON.FeatureCollection {
-  const coords: [number, number][] = [];
-  stops.slice(1).forEach((b, i) => {
+  const legs = stops.slice(1).map((b, i) => {
+    const coords: [number, number][] = [];
     const a = stops[i];
     const dx = b.lon - a.lon,
       dy = b.lat - a.lat;
     // control point: the midpoint, pushed sideways by a sixth of the leg
     const cx = (a.lon + b.lon) / 2 + dy / 6,
       cy = (a.lat + b.lat) / 2 - dx / 6;
-    for (let k = i === 0 ? 0 : 1; k <= 24; k++) {
+    for (let k = 0; k <= 24; k++) {
       const t = k / 24,
         u = 1 - t;
       coords.push([
@@ -147,15 +150,11 @@ export function routeOf(
         u * u * a.lat + 2 * u * t * cy + t * t * b.lat,
       ]);
     }
+    return {
+      type: "Feature" as const,
+      properties: { ahead: at !== undefined && i >= at },
+      geometry: { type: "LineString" as const, coordinates: coords },
+    };
   });
-  return {
-    type: "FeatureCollection",
-    features: [
-      {
-        type: "Feature",
-        properties: {},
-        geometry: { type: "LineString", coordinates: coords },
-      },
-    ],
-  };
+  return { type: "FeatureCollection", features: legs };
 }

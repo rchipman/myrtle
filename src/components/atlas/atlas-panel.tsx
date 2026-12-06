@@ -7,7 +7,15 @@
  * read, and a way back.
  */
 import Link from "next/link";
-import { ArrowLeft, ArrowRight, Route } from "lucide-react";
+import {
+  ArrowLeft,
+  ArrowRight,
+  ChevronLeft,
+  ChevronRight,
+  Pause,
+  Play,
+  Route,
+} from "lucide-react";
 import { useEffect, useRef } from "react";
 import { Portrait } from "@/components/myrtle/portrait";
 import { OriginalName, SayName } from "@/components/myrtle/say-name";
@@ -40,17 +48,26 @@ export function AtlasPanel({
   journeys,
   era,
   journey,
+  step,
+  playing,
   chosen,
   onChoose,
   onJourney,
+  onStep,
+  onPlay,
 }: {
   places: AtlasPlace[];
   journeys: AtlasJourney[];
   era: EraId | null;
   journey: AtlasJourney | null;
+  /** The journey's stop being shown, or null for all of it. */
+  step: number | null;
+  playing: boolean;
   chosen: AtlasPlace | null;
   onChoose: (id: string | null) => void;
   onJourney: (id: string | null) => void;
+  onStep: (i: number | null) => void;
+  onPlay: () => void;
 }) {
   const heading = useRef<HTMLHeadingElement>(null);
   useEffect(() => {
@@ -77,9 +94,13 @@ export function AtlasPanel({
       ) : journey ? (
         <Journey
           journey={journey}
+          step={step}
+          playing={playing}
           heading={heading}
           onBack={() => onJourney(null)}
           onChoose={onChoose}
+          onStep={onStep}
+          onPlay={onPlay}
         />
       ) : (
         <List
@@ -227,17 +248,50 @@ function List({
 
 function Journey({
   journey: j,
+  step,
+  playing,
   heading,
   onBack,
   onChoose,
+  onStep,
+  onPlay,
 }: {
   journey: AtlasJourney;
+  step: number | null;
+  playing: boolean;
   heading: React.RefObject<HTMLHeadingElement | null>;
   onBack: () => void;
   onChoose: (id: string) => void;
+  onStep: (i: number | null) => void;
+  onPlay: () => void;
 }) {
+  const last = j.stops.length - 1;
+  const prev = () =>
+    onStep(step === null ? null : step === 0 ? null : step - 1);
+  const next = () => onStep(step === null ? 0 : Math.min(last, step + 1));
+  const items = useRef(new Map<number, HTMLLIElement>());
+  useEffect(() => {
+    if (step === null) return;
+    items.current.get(step)?.scrollIntoView({
+      block: "nearest",
+      behavior: matchMedia("(prefers-reduced-motion: reduce)").matches
+        ? "auto"
+        : "smooth",
+    });
+  }, [step]);
+  const at = step === null ? null : j.stops[step];
+  const control =
+    "inline-flex h-8 items-center gap-1 rounded-full border border-rule-strong px-2.5 type-ui-caption text-ink hover:bg-surface-sunken focus-visible:outline-2 focus-visible:outline-focus disabled:cursor-default disabled:opacity-40 disabled:hover:bg-transparent";
+
   return (
-    <>
+    <div
+      onKeyDown={(e) => {
+        if (e.key === "ArrowRight") next();
+        else if (e.key === "ArrowLeft") prev();
+        else return;
+        e.preventDefault();
+      }}
+    >
       <button
         type="button"
         onClick={onBack}
@@ -260,43 +314,132 @@ function Journey({
       <p className="mt-(--space-2) font-reading text-[1.0625rem] leading-relaxed text-ink">
         {j.summary}
       </p>
-      <ol className="relative mt-(--space-3) space-y-(--space-3)">
+      <div
+        role="group"
+        aria-label="Step through the journey"
+        className="mt-(--space-3) flex items-center gap-1.5"
+      >
+        <button
+          type="button"
+          onClick={prev}
+          disabled={step === null}
+          className={control}
+          aria-label="Previous stop"
+        >
+          <ChevronLeft aria-hidden className="size-4" />
+        </button>
+        <button
+          type="button"
+          onClick={onPlay}
+          className={cn(
+            control,
+            "border-ink bg-ink px-3 text-page hover:bg-ink/85",
+          )}
+        >
+          {playing ? (
+            <Pause aria-hidden className="size-3.5" />
+          ) : (
+            <Play aria-hidden className="size-3.5" />
+          )}
+          {playing
+            ? "Pause"
+            : step === null || step === last
+              ? "Play"
+              : "Play on"}
+        </button>
+        <button
+          type="button"
+          onClick={next}
+          disabled={step === last}
+          className={control}
+          aria-label="Next stop"
+        >
+          <ChevronRight aria-hidden className="size-4" />
+        </button>
+        <span className="ml-auto type-ui-caption text-ink-muted tabular-nums">
+          {step === null
+            ? `${j.stops.length} stops`
+            : `Stop ${step + 1} of ${j.stops.length}`}
+        </span>
+      </div>
+      <p className="sr-only" aria-live="polite">
+        {at && `Stop ${step! + 1} of ${j.stops.length}: ${at.name}. ${at.note}`}
+      </p>
+      <ol className="relative mt-(--space-3) space-y-(--space-1)">
         {/* the thread joining the stops */}
         <span
           aria-hidden
-          className="absolute top-2 bottom-2 left-[0.5625rem] w-px border-l border-dashed border-ink/50"
+          className="absolute top-3 bottom-3 left-[1.0625rem] w-px border-l border-dashed border-ink/50"
         />
-        {j.stops.map((st, i) => (
-          <li key={i} className="relative flex gap-(--space-2)">
-            <span
-              aria-hidden
-              className="z-10 mt-0.5 inline-flex size-[1.125rem] shrink-0 items-center justify-center rounded-full bg-ink font-ui text-[0.625rem] text-page tabular-nums"
+        {j.stops.map((st, i) => {
+          const here = i === step;
+          return (
+            <li
+              key={i}
+              ref={(el) => {
+                if (el) items.current.set(i, el);
+              }}
+              aria-current={here ? "step" : undefined}
+              className={cn(
+                "relative flex gap-(--space-2) rounded-md px-2 py-1.5",
+                here && "bg-surface-sunken",
+              )}
             >
-              {i + 1}
-            </span>
-            <div className="min-w-0">
-              <button
-                type="button"
-                onClick={() => onChoose(st.place)}
-                className="font-reading text-[1.0625rem] leading-snug text-ink underline decoration-rule-strong underline-offset-4 hover:decoration-ink"
+              <span
+                aria-hidden
+                className={cn(
+                  "z-10 mt-0.5 inline-flex size-[1.125rem] shrink-0 items-center justify-center rounded-full font-ui text-[0.625rem] tabular-nums",
+                  step === null || i <= step
+                    ? "bg-ink text-page"
+                    : "border border-ink bg-surface-raised text-ink",
+                )}
               >
-                <span className="sr-only">Stop {i + 1}: </span>
-                {st.name}
-              </button>
-              <span className="type-ui-caption text-ink-muted">
-                {" "}
-                · {st.refLabel}
+                {i + 1}
               </span>
-              <p className="type-ui-body text-ink-muted">{st.note}</p>
-            </div>
-          </li>
-        ))}
+              <div className="min-w-0">
+                <button
+                  type="button"
+                  onClick={() => onStep(i)}
+                  className={cn(
+                    "font-reading text-[1.0625rem] leading-snug text-ink underline decoration-rule-strong underline-offset-4 hover:decoration-ink",
+                    here && "font-semibold",
+                  )}
+                >
+                  <span className="sr-only">Stop {i + 1}: </span>
+                  {st.name}
+                </button>
+                <span className="type-ui-caption text-ink-muted">
+                  {" "}
+                  · {st.refLabel}
+                </span>
+                <p
+                  className={cn(
+                    "type-ui-body",
+                    here ? "text-ink" : "text-ink-muted",
+                  )}
+                >
+                  {st.note}
+                </p>
+                {here && (
+                  <button
+                    type="button"
+                    onClick={() => onChoose(st.place)}
+                    className="mt-1 inline-flex items-center gap-1 type-ui-caption text-ink underline decoration-rule-strong underline-offset-4 hover:decoration-ink"
+                  >
+                    More about {st.name}
+                    <ArrowRight aria-hidden className="size-3.5" />
+                  </button>
+                )}
+              </div>
+            </li>
+          );
+        })}
       </ol>
       <p className="mt-(--space-4) type-ui-caption text-ink-muted">
         Scripture names the stops; the roads between them are not recorded, so
         the line on the map only joins them in order.
       </p>
-    </>
+    </div>
   );
 }
 
