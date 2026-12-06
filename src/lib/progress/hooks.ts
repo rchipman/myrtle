@@ -16,7 +16,8 @@ import {
 import type { Award, Station } from "@/lib/content/schema";
 import { localDay, type Day } from "./dates";
 import type { ProgressState } from "./model";
-import { READ_CREDIT_SECONDS, summarize, type Catalog } from "./rules";
+import { journeySummary } from "./milestones";
+import { READ_CREDIT_SECONDS, type Catalog } from "./rules";
 import { getProgress, recordIdeaRead, subscribeProgress } from "./store";
 
 /** The reader's progress, or null before hydration. */
@@ -48,9 +49,14 @@ export type JourneyData = {
   catalog: Catalog;
   stations: Station[];
   awards: Award[];
+  /** Card titles by idea id, for celebrations ("Card collected: …"). */
+  cardTitles?: Record<string, string>;
 };
 
-/** Everything derived from progress (XP, station, streaks, reviews, awards), or null before hydration. */
+/**
+ * Everything derived from progress (XP, station with the review gates applied,
+ * streaks, reviews, awards, cards and milestones), or null before hydration.
+ */
 export function useJourney(data: JourneyData) {
   const progress = useProgress();
   const today = useToday();
@@ -59,7 +65,13 @@ export function useJourney(data: JourneyData) {
     return {
       progress,
       today,
-      ...summarize(progress, data.catalog, data.stations, data.awards, today),
+      ...journeySummary(
+        progress,
+        data.catalog,
+        data.stations,
+        data.awards,
+        today,
+      ),
     };
   }, [progress, today, data]);
 }

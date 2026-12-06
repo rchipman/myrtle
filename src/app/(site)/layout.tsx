@@ -2,6 +2,7 @@ import { Celebrations } from "@/components/progress/celebration";
 import { SiteFooter } from "@/components/shell/site-footer";
 import { SiteHeader } from "@/components/shell/site-header";
 import {
+  cardTitles,
   journeyAwards,
   journeyCatalog,
   journeyStations,
@@ -28,6 +29,7 @@ export default function SiteLayout({ children }: LayoutProps<"/">) {
           catalog: journeyCatalog(),
           stations: journeyStations(),
           awards: journeyAwards(),
+          cardTitles: cardTitles(),
         }}
       />
     </>

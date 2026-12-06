@@ -441,15 +441,31 @@ export function summarize<
   };
 }
 
-/** Celebration keys for what's been reached but not yet celebrated. The first station is never celebrated. */
+/** What a celebration can be for: stations, awards, collected cards, passed milestone reviews. */
+export type CelebrationSource = {
+  station: { index: number } | null;
+  earned: Array<{ id: string }>;
+  /** Collected cards (journeySummary's `cards`). */
+  cards?: Array<{ idea: string }>;
+  /** Milestone review ids passed at least once (journeySummary's `passed`). */
+  passed?: string[];
+};
+
+/**
+ * Celebration keys for what's been reached but not yet celebrated. The first
+ * station is never celebrated. Keys: "station:<id>", "award:<id>",
+ * "card:<idea>", "milestone:<id>".
+ */
 export function pendingCelebrations(
-  summary: {
-    station: { index: number } | null;
-    earned: Array<{ id: string }>;
-  },
+  summary: CelebrationSource,
   stations: Array<{ id: string }>,
   seen: Record<string, number>,
-): { stations: string[]; awards: string[] } {
+): {
+  stations: string[];
+  awards: string[];
+  cards: string[];
+  milestones: string[];
+} {
   const reached = summary.station
     ? stations.slice(1, summary.station.index + 1)
     : [];
@@ -460,15 +476,18 @@ export function pendingCelebrations(
     awards: summary.earned
       .map((a) => a.id)
       .filter((id) => !(`award:${id}` in seen)),
+    cards: (summary.cards ?? [])
+      .map((c) => c.idea)
+      .filter((id) => !(`card:${id}` in seen)),
+    milestones: (summary.passed ?? []).filter(
+      (id) => !(`milestone:${id}` in seen),
+    ),
   };
 }
 
 /** Every celebration key the summary has reached, for marking an import as already seen. */
 export function reachedKeys(
-  summary: {
-    station: { index: number } | null;
-    earned: Array<{ id: string }>;
-  },
+  summary: CelebrationSource,
   stations: Array<{ id: string }>,
 ): string[] {
   const reached = summary.station
@@ -477,5 +496,7 @@ export function reachedKeys(
   return [
     ...reached.map((s) => `station:${s.id}`),
     ...summary.earned.map((a) => `award:${a.id}`),
+    ...(summary.cards ?? []).map((c) => `card:${c.idea}`),
+    ...(summary.passed ?? []).map((id) => `milestone:${id}`),
   ];
 }

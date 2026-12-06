@@ -9,6 +9,7 @@ import {
   isEarned,
   pendingCelebrations,
   quizScore,
+  reachedKeys,
   reviewLog,
   stationFor,
   steadyWeeks,
@@ -144,6 +145,42 @@ describe("stations", () => {
     expect(
       pendingCelebrations(summary, stations, { "station:ur": 1 }).stations,
     ).toEqual(["canaan"]);
+  });
+  it("celebrates new cards and passed milestone reviews once", () => {
+    const summary = {
+      station: stationFor(0, stations),
+      earned: [],
+      cards: [{ idea: "loyal" }, { idea: "redeemer" }],
+      passed: ["station:ur"],
+    };
+    const p = pendingCelebrations(summary, stations, { "card:loyal": 1 });
+    expect(p.cards).toEqual(["redeemer"]);
+    expect(p.milestones).toEqual(["station:ur"]);
+    expect(
+      pendingCelebrations(summary, stations, { "milestone:station:ur": 1 })
+        .milestones,
+    ).toEqual([]);
+  });
+  it("marks cards and passed reviews as reached, so an import is quiet", () => {
+    const summary = {
+      station: stationFor(50, stations),
+      earned: [{ id: "seven-days" }],
+      cards: [{ idea: "loyal" }],
+      passed: ["cards:10"],
+    };
+    const keys = reachedKeys(summary, stations);
+    expect(keys).toEqual([
+      "station:eden",
+      "station:ur",
+      "award:seven-days",
+      "card:loyal",
+      "milestone:cards:10",
+    ]);
+    const seen = Object.fromEntries(keys.map((k) => [k, 1]));
+    const p = pendingCelebrations(summary, stations, seen);
+    expect([...p.stations, ...p.awards, ...p.cards, ...p.milestones]).toEqual(
+      [],
+    );
   });
 });
 

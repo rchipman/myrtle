@@ -217,6 +217,19 @@ describe("milestone gates", () => {
     expect(j.cardsTotal).toBe(12);
     expect(j.canReview).toBe(true);
   });
+
+  it("the summary lists the reviews passed, each once, for celebrations", () => {
+    const s = state({
+      answers: collectN(3),
+      milestones: [
+        sitting("station:ur", 2, 5, T0 + 5 * MIN),
+        sitting("station:ur", 5, 5, T0 + 6 * MIN),
+        sitting("station:ur", 4, 5, T0 + 7 * MIN),
+      ],
+    });
+    const j = journeySummary(s, catalog, stations, [], localDay(T0));
+    expect(j.passed).toEqual(["station:ur"]);
+  });
 });
 
 describe("card standing", () => {

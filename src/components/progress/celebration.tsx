@@ -4,22 +4,14 @@ import { X } from "lucide-react";
 import { useEffect, useState } from "react";
 import { Portrait, PortraitPlaceholder } from "@/components/myrtle/portrait";
 import { useJourney, type JourneyData } from "@/lib/progress/hooks";
-import { pendingCelebrations } from "@/lib/progress/rules";
 import { markSeen } from "@/lib/progress/store";
 import { CARD } from "@/lib/ui";
 import { cn } from "@/lib/cn";
-
-type Moment = {
-  keys: string[];
-  overline: string;
-  title: string;
-  text: string;
-  portrait?: string;
-  placeholder: string;
-};
+import { nextMoment, type Moment } from "./moments";
 
 /**
- * A short, quiet note when the reader reaches a new station or earns an award.
+ * A short, quiet note when the reader reaches a new station, collects a card,
+ * passes a milestone review or earns an award (wording in moments.ts).
  * Not a dialog: it sits at the bottom of the screen, is announced politely,
  * never takes focus and stays until dismissed. The station's portrait turns
  * from monochrome to color (instantly under reduced motion). Several at once
@@ -28,7 +20,7 @@ type Moment = {
  */
 export function Celebrations({ data }: { data: JourneyData }) {
   const j = useJourney(data);
-  const moment = j ? nextMoment(j, data) : null;
+  const moment = j ? nextMoment(j, j.progress.seen, data) : null;
   return (
     <div
       aria-live="polite"
@@ -37,36 +29,6 @@ export function Celebrations({ data }: { data: JourneyData }) {
       {moment && <MomentCard key={moment.keys.join()} moment={moment} />}
     </div>
   );
-}
-
-function nextMoment(
-  j: NonNullable<ReturnType<typeof useJourney>>,
-  data: JourneyData,
-): Moment | null {
-  const pending = pendingCelebrations(j, data.stations, j.progress.seen);
-  if (pending.stations.length > 0) {
-    const id = pending.stations[pending.stations.length - 1];
-    const s = data.stations.find((x) => x.id === id)!;
-    return {
-      keys: pending.stations.map((x) => `station:${x}`),
-      overline: `Station ${s.order} reached`,
-      title: s.place,
-      text: `${s.headline}. You travel on as a ${s.traveler}.`,
-      portrait: s.portrait,
-      placeholder: s.place,
-    };
-  }
-  if (pending.awards.length > 0) {
-    const a = data.awards.find((x) => x.id === pending.awards[0])!;
-    return {
-      keys: [`award:${a.id}`],
-      overline: "New award",
-      title: a.title,
-      text: a.summary,
-      placeholder: a.title,
-    };
-  }
-  return null;
 }
 
 function MomentCard({ moment }: { moment: Moment }) {
@@ -121,7 +83,7 @@ function MomentCard({ moment }: { moment: Moment }) {
           {moment.text}
         </span>
         <Link
-          href="/journey"
+          href={moment.href}
           onClick={dismiss}
           className="mt-2 inline-block font-ui text-sm underline underline-offset-4"
         >

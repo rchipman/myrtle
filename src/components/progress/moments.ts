@@ -1,0 +1,171 @@
+/**
+ * What the quiet celebrations say, and why a milestone review opened. Pure, so
+ * the wording and the order are tested (moments.test.ts). Tone: warm and short,
+ * glad the reader is learning (docs/STYLE_GUIDE.md, "Feedback tone").
+ */
+import {
+  pendingCelebrations,
+  type CelebrationSource,
+} from "@/lib/progress/rules";
+
+export type Moment = {
+  keys: string[];
+  overline: string;
+  title: string;
+  text: string;
+  portrait?: string;
+  placeholder: string;
+  /** Where "See your journey" goes. */
+  href: string;
+};
+
+type StationInfo = {
+  id: string;
+  order: number;
+  place: string;
+  headline: string;
+  traveler: string;
+  portrait?: string;
+};
+
+export type MomentData = {
+  stations: StationInfo[];
+  awards: Array<{ id: string; title: string; summary: string }>;
+  catalog: { books: Array<{ id: string; title: string }> };
+  cardTitles?: Record<string, string>;
+};
+
+const TENS = [
+  "",
+  "Ten",
+  "Twenty",
+  "Thirty",
+  "Forty",
+  "Fifty",
+  "Sixty",
+  "Seventy",
+  "Eighty",
+  "Ninety",
+];
+
+/** "Ten", "Twenty", … for round tens under 100; digits otherwise. */
+export function countWord(n: number): string {
+  return n > 0 && n < 100 && n % 10 === 0 ? TENS[n / 10] : String(n);
+}
+
+/** Why a milestone review opened: "You've reached Ur", "Ten cards collected", "Every card in Ruth". */
+export function milestoneReason(
+  m: { kind: string; of: string },
+  data: Pick<MomentData, "stations" | "catalog">,
+): string {
+  if (m.kind === "station") {
+    const s = data.stations.find((x) => x.id === m.of);
+    return `You've reached ${s?.place ?? "a new station"}`;
+  }
+  if (m.kind === "cards") return `${countWord(Number(m.of))} cards collected`;
+  const b = data.catalog.books.find((x) => x.id === m.of);
+  return `Every card in ${b?.title ?? "this book"}`;
+}
+
+/** Splits "station:ur" into its kind and subject. */
+export function parseMilestoneId(id: string): { kind: string; of: string } {
+  const i = id.indexOf(":");
+  return { kind: id.slice(0, i), of: id.slice(i + 1) };
+}
+
+/**
+ * The station the road opened to when a station's review was passed, if the
+ * reader has moved past it since: passing Ur's review opens the road to the
+ * station after Ur.
+ */
+export function openedBy(
+  milestone: string,
+  stationIndex: number | null,
+  stations: StationInfo[],
+): StationInfo | null {
+  const m = parseMilestoneId(milestone);
+  if (m.kind !== "station" || stationIndex === null) return null;
+  const at = stations.findIndex((s) => s.id === m.of);
+  if (at < 0 || stationIndex <= at) return null;
+  return stations[at + 1] ?? null;
+}
+
+/**
+ * The next celebration to show, or null. Order: a passed review, then the
+ * furthest new station, then new cards (several at once are one note, never a
+ * burst), then awards.
+ */
+export function nextMoment(
+  summary: CelebrationSource,
+  seen: Record<string, number>,
+  data: MomentData,
+): Moment | null {
+  const pending = pendingCelebrations(summary, data.stations, seen);
+  const stationIndex = summary.station?.index ?? null;
+
+  if (pending.milestones.length > 0) {
+    const id = pending.milestones[0];
+    const opened = openedBy(id, stationIndex, data.stations);
+    const m = parseMilestoneId(id);
+    const subject =
+      m.kind === "cards"
+        ? `${countWord(Number(m.of))} cards`
+        : m.kind === "book"
+          ? (data.catalog.books.find((b) => b.id === m.of)?.title ?? "A book")
+          : (data.stations.find((s) => s.id === m.of)?.place ?? "A station");
+    return {
+      keys: [`milestone:${id}`],
+      overline: "Review complete",
+      title: opened ? `The road to ${opened.place} is open` : subject,
+      text: opened
+        ? "Your cards held, and the journey goes on."
+        : "Your cards are stronger for it.",
+      placeholder: opened?.place ?? subject,
+      href: "/journey",
+    };
+  }
+
+  if (pending.stations.length > 0) {
+    const id = pending.stations[pending.stations.length - 1];
+    const s = data.stations.find((x) => x.id === id)!;
+    return {
+      keys: pending.stations.map((x) => `station:${x}`),
+      overline: `Station ${s.order} reached`,
+      title: s.place,
+      text: `${s.headline}. You travel on as a ${s.traveler}.`,
+      portrait: s.portrait,
+      placeholder: s.place,
+      href: "/journey",
+    };
+  }
+
+  if (pending.cards.length > 0) {
+    const n = pending.cards.length;
+    const latest = pending.cards[n - 1];
+    const title = data.cardTitles?.[latest] ?? "A new card";
+    return {
+      keys: pending.cards.map((x) => `card:${x}`),
+      overline: n === 1 ? "Card collected" : "Cards collected",
+      title: n === 1 ? title : `${n} new cards`,
+      text:
+        n === 1
+          ? "It's on your shelf in My Journey."
+          : `The latest is ${title}. They're on your shelf in My Journey.`,
+      placeholder: title,
+      href: "/journey#cards",
+    };
+  }
+
+  if (pending.awards.length > 0) {
+    const a = data.awards.find((x) => x.id === pending.awards[0])!;
+    return {
+      keys: [`award:${a.id}`],
+      overline: "New award",
+      title: a.title,
+      text: a.summary,
+      placeholder: a.title,
+      href: "/journey",
+    };
+  }
+  return null;
+}

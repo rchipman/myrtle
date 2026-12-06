@@ -299,6 +299,10 @@ export function journeySummary<
     cardsTotal: allCards(catalog).filter((c) => c.questions.length > 0).length,
     collectedCount: collected.length,
     pending: pendingMilestones(state, catalog, stations),
+    /** Milestone review ids passed at least once, in the order first passed. */
+    passed: [
+      ...new Set(state.milestones.filter(isPass).map((m) => m.milestone)),
+    ],
     canReview: collected.length >= MIN_CARDS_FOR_REVIEW,
   };
 }

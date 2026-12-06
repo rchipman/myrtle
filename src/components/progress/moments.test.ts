@@ -1,0 +1,130 @@
+import { describe, expect, it } from "vitest";
+import {
+  countWord,
+  milestoneReason,
+  nextMoment,
+  openedBy,
+  type MomentData,
+} from "./moments";
+
+const station = (id: string, order: number, place: string) => ({
+  id,
+  order,
+  place,
+  headline: `Arrive at ${place}`,
+  traveler: "Wanderer",
+});
+const data: MomentData = {
+  stations: [
+    station("eden", 1, "Eden"),
+    station("ur", 2, "Ur"),
+    station("haran", 3, "Haran"),
+  ],
+  awards: [{ id: "seven-days", title: "Seven days", summary: "A week." }],
+  catalog: { books: [{ id: "ruth", title: "Ruth" }] },
+  cardTitles: { a: "The first card", b: "The kinsman-redeemer" },
+};
+const at = (index: number) => ({ index });
+
+describe("milestoneReason", () => {
+  it("says why the review opened", () => {
+    expect(milestoneReason({ kind: "station", of: "ur" }, data)).toBe(
+      "You've reached Ur",
+    );
+    expect(milestoneReason({ kind: "cards", of: "10" }, data)).toBe(
+      "Ten cards collected",
+    );
+    expect(milestoneReason({ kind: "cards", of: "30" }, data)).toBe(
+      "Thirty cards collected",
+    );
+    expect(milestoneReason({ kind: "book", of: "ruth" }, data)).toBe(
+      "Every card in Ruth",
+    );
+  });
+  it("writes round tens as words", () => {
+    expect(countWord(20)).toBe("Twenty");
+    expect(countWord(100)).toBe("100");
+    expect(countWord(12)).toBe("12");
+  });
+});
+
+describe("openedBy", () => {
+  it("names the station after the reviewed one once the reader is past it", () => {
+    expect(openedBy("station:ur", 2, data.stations)?.place).toBe("Haran");
+    expect(openedBy("station:ur", 1, data.stations)).toBeNull();
+    expect(openedBy("cards:10", 2, data.stations)).toBeNull();
+  });
+});
+
+describe("nextMoment", () => {
+  const none = { station: at(0), earned: [] };
+
+  it("is quiet when everything is seen", () => {
+    expect(nextMoment(none, {}, data)).toBeNull();
+    expect(
+      nextMoment(
+        { ...none, cards: [{ idea: "a" }], passed: ["cards:10"] },
+        { "card:a": 1, "milestone:cards:10": 1 },
+        data,
+      ),
+    ).toBeNull();
+  });
+
+  it("names one new card", () => {
+    const m = nextMoment({ ...none, cards: [{ idea: "b" }] }, {}, data)!;
+    expect(m.keys).toEqual(["card:b"]);
+    expect(`${m.overline}: ${m.title}`).toBe(
+      "Card collected: The kinsman-redeemer",
+    );
+    expect(m.href).toBe("/journey#cards");
+  });
+
+  it("gathers several new cards into one note, never a burst", () => {
+    const m = nextMoment(
+      { ...none, cards: [{ idea: "a" }, { idea: "b" }] },
+      {},
+      data,
+    )!;
+    expect(m.keys).toEqual(["card:a", "card:b"]);
+    expect(m.title).toBe("2 new cards");
+    expect(m.text).toContain("The kinsman-redeemer");
+  });
+
+  it("celebrates a passed review and the road it opened, first", () => {
+    const m = nextMoment(
+      {
+        station: at(2),
+        earned: [],
+        cards: [{ idea: "a" }],
+        passed: ["station:ur"],
+      },
+      { "station:ur": 1 },
+      data,
+    )!;
+    expect(m.keys).toEqual(["milestone:station:ur"]);
+    expect(`${m.overline}. ${m.title}.`).toBe(
+      "Review complete. The road to Haran is open.",
+    );
+  });
+
+  it("then the station, then cards, then awards", () => {
+    const summary = {
+      station: at(1),
+      earned: [{ id: "seven-days" }],
+      cards: [{ idea: "a" }],
+    };
+    expect(nextMoment(summary, {}, data)!.keys).toEqual(["station:ur"]);
+    expect(nextMoment(summary, { "station:ur": 1 }, data)!.keys).toEqual([
+      "card:a",
+    ]);
+    expect(
+      nextMoment(summary, { "station:ur": 1, "card:a": 1 }, data)!.keys,
+    ).toEqual(["award:seven-days"]);
+  });
+
+  it("never says fail or wrong", () => {
+    const m = nextMoment({ ...none, passed: ["book:ruth"] }, {}, data)!;
+    expect(`${m.overline} ${m.title} ${m.text}`).not.toMatch(/fail|wrong/i);
+    expect(m.title).toBe("Ruth");
+  });
+});

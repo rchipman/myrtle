@@ -6,6 +6,8 @@
 import "server-only";
 import { cache } from "react";
 import { getPortrait } from "@/lib/art";
+import { ideaCardArt } from "@/lib/card-art";
+import { buildCardFace, type CardFaceView } from "@/lib/card-faces";
 import type { EntityView } from "@/components/myrtle/entity-chip";
 import type { ThenNowView } from "@/components/myrtle/then-now-chip";
 import type { DidYouKnowView } from "@/components/home/did-you-know-card";
@@ -220,4 +222,32 @@ export function quizView(quiz: Quiz): QuizView {
       refLabel: isValidRef(q.ref) ? formatRef(q.ref) : q.ref,
     })),
   };
+}
+
+/**
+ * Collectible card faces for every visible idea that has a `card` and an idea
+ * quiz, in canonical book and reading order (the same cards journeyCatalog
+ * counts). Art: tile 1 of the idea's sheet, else the medallion of the first
+ * tagged person or place with an approved portrait.
+ */
+export function cardFaces(): CardFaceView[] {
+  return visibleBooks().flatMap((book) =>
+    visibleIdeas(book.id).flatMap((idea) => {
+      const quiz = ideaQuiz(book.id, idea.id);
+      const face = buildCardFace({
+        book,
+        idea,
+        quiz: quiz && quizView(quiz),
+        art: idea.card
+          ? ideaCardArt(book.id, idea.id, taggedEntities(idea.tags))
+          : undefined,
+      });
+      return face ? [face] : [];
+    }),
+  );
+}
+
+/** Card titles by idea id, for the celebrations. */
+export function cardTitles(): Record<string, string> {
+  return Object.fromEntries(cardFaces().map((f) => [f.idea, f.title]));
 }
