@@ -138,12 +138,15 @@ export function Quiz({
   intro,
   refPanels = {},
   headingId,
+  headingLevel: H = "h2",
 }: {
   quiz: QuizView;
   title: string;
   intro?: string;
   refPanels?: Record<string, ReactNode>;
   headingId: string;
+  /** h3 when the quiz sits in a section with its own h2 (a Path session step). */
+  headingLevel?: "h2" | "h3";
 }) {
   const progress = useProgress();
   const [attempt, setAttempt] = useState(0);
@@ -162,9 +165,9 @@ export function Quiz({
   return (
     <section aria-labelledby={headingId} className="max-w-3xl">
       <header className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1">
-        <h2 id={headingId} className="type-headline-s">
+        <H id={headingId} className="type-headline-s">
           {title}
-        </h2>
+        </H>
         {stored && stored.answered > 0 && done === 0 && (
           <p className="font-ui text-sm text-ink-muted">
             Your score: {stored.correct} of {stored.total}

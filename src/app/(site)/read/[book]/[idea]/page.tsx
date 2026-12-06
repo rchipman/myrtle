@@ -7,6 +7,7 @@ import { DraftTag } from "@/components/myrtle/draft-tag";
 import { splitDropCap } from "@/components/myrtle/drop-cap";
 import { EntityChip } from "@/components/myrtle/entity-chip";
 import { IdeaCards } from "@/components/myrtle/idea-cards";
+import { PathBridge } from "@/components/path/path-bridge";
 import { PassageReader } from "@/components/myrtle/passage-reader";
 import { ReadingSurface } from "@/components/myrtle/reading-surface";
 import { ChippedText } from "@/components/myrtle/then-now-chip";
@@ -135,6 +136,7 @@ export default async function Page({
             <h1 className="mt-2 font-read text-read-3 leading-read-tight font-medium text-balance">
               {idea.title}
             </h1>
+            <PathBridge idea={idea.id} />
           </header>
         </ReadingSurface>
 
