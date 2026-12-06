@@ -32,6 +32,7 @@ _Last updated 2026-12-05. M1 and the design-system redesign are approved; M2 is 
 | Nav | Icons, hover hairline, My Journey as the ink CTA pill | `src/components/shell/nav-links.tsx` |
 | Background decoration | Map band removed. Hero-only engraved chart flourish (Natural Earth eastern Mediterranean, compass rose, rhumb lines, "Mare Internum"), parchment grain (6%), sprig and ruled-heading dividers | `src/components/home/chart-flourish.tsx`, `npm run art:chart`, `src/components/myrtle/ornament.tsx`, `--grain` |
 | Did you know? | New content type with validator checks | `content/did-you-know/` |
+| Then & Now in reading | Inline chips with a popover in idea prose (first mention per idea), `/reference/[id]` pages, a Did-you-know footer on idea pages chosen by passages and tags, dismissals remembered | `src/lib/then-now.ts`, `src/components/myrtle/then-now-chip.tsx`, `src/app/(site)/reference/[id]/`, `src/lib/did-you-know.ts` |
 
 ## Content awaiting review (`status: draft`)
 
