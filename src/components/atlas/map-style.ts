@@ -1,33 +1,102 @@
 /**
  * The Atlas's map style, shared by the full map and the small locator maps in
  * Path sessions: OpenFreeMap's free, keyless vector tiles (OpenStreetMap
- * data) drawn in the theme's own tokens, so the map is monochrome in Paper and
- * Ink. Client only: it reads the tokens from the page.
+ * data) and the open Terrain Tiles for relief, drawn in the theme's own
+ * tokens, so the map is monochrome in Paper and Ink. Client only: it reads
+ * the tokens from the page.
  */
-import type { Map as MlMap, StyleSpecification } from "maplibre-gl";
+import type {
+  ExpressionSpecification,
+  LineLayerSpecification,
+  Map as MlMap,
+  StyleSpecification,
+} from "maplibre-gl";
 
 export const TILES = "https://tiles.openfreemap.org/planet";
 export const CREDIT =
   'Places: <a href="https://www.openbible.info/geo/">OpenBible.info</a> (CC BY)';
 
-/** Reads the theme's colors as rgb() strings MapLibre understands. */
+type Rgb = [number, number, number];
+const rgbOf = (css: string): Rgb => {
+  const n = css.match(/[\d.]+/g)?.map(Number) ?? [0, 0, 0];
+  return [n[0], n[1], n[2]];
+};
+const css = ([r, g, b]: Rgb, a = 1) =>
+  `rgba(${Math.round(r)}, ${Math.round(g)}, ${Math.round(b)}, ${a})`;
+/** a, moved t of the way to b. */
+const mix = (a: Rgb, b: Rgb, t: number): Rgb => [
+  a[0] + (b[0] - a[0]) * t,
+  a[1] + (b[1] - a[1]) * t,
+  a[2] + (b[2] - a[2]) * t,
+];
+
+/**
+ * The theme's colors, and the map's own drawn from them. The sea sits a step
+ * darker than the land in both themes, ruled with fine hatching like an old
+ * chart, so land and water never read alike.
+ */
 function themeColors() {
   const probe = document.createElement("span");
   document.body.append(probe);
   const read = (token: string) => {
     probe.style.color = `var(${token})`;
-    return getComputedStyle(probe).color;
+    return rgbOf(getComputedStyle(probe).color);
   };
-  const c = {
-    land: read("--page"),
-    water: read("--surface-sunken"),
-    line: read("--rule"),
-    strong: read("--rule-strong"),
-    ink: read("--ink"),
-  };
+  const land = read("--page");
+  const ink = read("--ink");
+  const strong = read("--rule-strong");
   probe.remove();
-  return c;
+  const dark = land[0] + land[1] + land[2] < 384;
+  return {
+    dark,
+    land: css(land),
+    water: css(mix(land, ink, dark ? 0.07 : 0.1)),
+    ink: css(ink),
+    inkRgb: ink,
+    faint: (a: number) => css(ink, a),
+    strong: css(strong),
+    // hill shading: shadows fall toward black, light toward white
+    shadow: dark ? "rgba(0, 0, 0, 0.55)" : css(mix(land, ink, 0.6), 0.45),
+    light: dark ? css(ink, 0.1) : "rgba(255, 255, 255, 0.35)",
+  };
 }
+
+/** The hatching that rules the sea, one image per theme. */
+const hatchId = (dark: boolean) => (dark ? "hatch-ink" : "hatch-paper");
+
+/**
+ * Draws the sea's hatching when the style asks for it (on first load and
+ * after every theme change). Call once, right after making the map.
+ */
+export function addPatterns(m: MlMap) {
+  m.on("styleimagemissing", (e: { id: string }) => {
+    if (e.id !== hatchId(true) && e.id !== hatchId(false)) return;
+    if (m.hasImage(e.id)) return;
+    const c = themeColors();
+    const size = 6;
+    const ratio = 2;
+    const px = size * ratio;
+    const data = new Uint8Array(px * px * 4);
+    const [r, g, b] = c.inkRgb;
+    // one fine horizontal rule per tile
+    for (let x = 0; x < px; x++) {
+      const i = (px * (px - 1) + x) * 4;
+      data[i] = r;
+      data[i + 1] = g;
+      data[i + 2] = b;
+      data[i + 3] = c.dark ? 56 : 46;
+    }
+    m.addImage(e.id, { width: px, height: px, data }, { pixelRatio: ratio });
+  });
+}
+
+/** English names where the map has them. */
+const NAME: ExpressionSpecification = [
+  "coalesce",
+  ["get", "name_en"],
+  ["get", "name:en"],
+  ["get", "name"],
+];
 
 /** No journey drawn. */
 export const NO_ROUTE: GeoJSON.FeatureCollection = {
@@ -37,20 +106,61 @@ export const NO_ROUTE: GeoJSON.FeatureCollection = {
 
 /**
  * The style, with an optional journey route drawn over the land (the pins are
- * HTML and sit above it).
+ * HTML and sit above it). Hill shading from the open Terrain Tiles shows the
+ * lie of the land: the hills of Judah, the Jordan's rift, Sinai, the Zagros.
+ * No modern labels beyond the seas and rivers: the pins name the places.
  */
 export function mapStyle(
   route: GeoJSON.FeatureCollection = NO_ROUTE,
 ): StyleSpecification {
   const c = themeColors();
+  // lines just off the coast, fading out to sea, as engravers drew them
+  const lining = [3, 7, 12].map((offset, i): LineLayerSpecification => ({
+    id: `coast-${i}`,
+    type: "line",
+    source: "omt",
+    "source-layer": "water",
+    filter: ["!=", ["get", "class"], "river"],
+    maxzoom: 10,
+    paint: {
+      "line-color": c.ink,
+      "line-width": 0.7,
+      "line-offset": offset,
+      "line-opacity": [0.32, 0.2, 0.1][i],
+    },
+  }));
   return {
     version: 8,
+    glyphs: "https://tiles.openfreemap.org/fonts/{fontstack}/{range}.pbf",
     sources: {
       omt: { type: "vector", url: TILES },
+      relief: {
+        type: "raster-dem",
+        tiles: [
+          "https://elevation-tiles-prod.s3.amazonaws.com/terrarium/{z}/{x}/{y}.png",
+        ],
+        encoding: "terrarium",
+        tileSize: 256,
+        maxzoom: 12,
+        attribution:
+          'Relief: <a href="https://github.com/tilezen/joerd/blob/master/docs/attribution.md">Terrain Tiles</a>',
+      },
       route: { type: "geojson", data: route },
     },
     layers: [
       { id: "land", type: "background", paint: { "background-color": c.land } },
+      {
+        id: "relief",
+        type: "hillshade",
+        source: "relief",
+        paint: {
+          "hillshade-exaggeration": 0.45,
+          "hillshade-shadow-color": c.shadow,
+          "hillshade-highlight-color": c.light,
+          "hillshade-accent-color": c.shadow,
+          "hillshade-illumination-direction": 315,
+        },
+      },
       {
         id: "water",
         type: "fill",
@@ -59,11 +169,19 @@ export function mapStyle(
         paint: { "fill-color": c.water },
       },
       {
+        id: "water-hatch",
+        type: "fill",
+        source: "omt",
+        "source-layer": "water",
+        paint: { "fill-pattern": hatchId(c.dark) },
+      },
+      ...lining,
+      {
         id: "coast",
         type: "line",
         source: "omt",
         "source-layer": "water",
-        paint: { "line-color": c.line, "line-width": 0.6, "line-opacity": 0.6 },
+        paint: { "line-color": c.ink, "line-width": 0.9, "line-opacity": 0.55 },
       },
       {
         id: "rivers",
@@ -71,9 +189,11 @@ export function mapStyle(
         source: "omt",
         "source-layer": "waterway",
         filter: ["==", ["get", "class"], "river"],
+        layout: { "line-cap": "round", "line-join": "round" },
         paint: {
-          "line-color": c.line,
-          "line-width": ["interpolate", ["linear"], ["zoom"], 5, 0.5, 10, 1.4],
+          "line-color": c.ink,
+          "line-opacity": 0.5,
+          "line-width": ["interpolate", ["linear"], ["zoom"], 4, 0.6, 10, 1.8],
         },
       },
       {
@@ -89,8 +209,55 @@ export function mapStyle(
         paint: {
           "line-color": c.strong,
           "line-width": 0.6,
-          "line-opacity": 0.35,
+          "line-opacity": 0.3,
           "line-dasharray": [3, 2],
+        },
+      },
+      {
+        // seas, gulfs and lakes, in spaced italic, as on a chart
+        id: "water-names",
+        type: "symbol",
+        source: "omt",
+        "source-layer": "water_name",
+        layout: {
+          "text-field": NAME,
+          "text-font": ["Noto Sans Italic"],
+          "text-size": [
+            "interpolate",
+            ["linear"],
+            ["zoom"],
+            3,
+            ["match", ["get", "class"], ["ocean", "sea"], 12, 10],
+            8,
+            ["match", ["get", "class"], ["ocean", "sea"], 15, 12],
+          ],
+          "text-letter-spacing": 0.18,
+          "text-max-width": 7,
+        },
+        paint: {
+          "text-color": c.faint(0.6),
+          "text-halo-color": c.water,
+          "text-halo-width": 1,
+        },
+      },
+      {
+        id: "river-names",
+        type: "symbol",
+        source: "omt",
+        "source-layer": "waterway",
+        minzoom: 6,
+        filter: ["==", ["get", "class"], "river"],
+        layout: {
+          "symbol-placement": "line",
+          "text-field": NAME,
+          "text-font": ["Noto Sans Italic"],
+          "text-size": 11,
+          "text-letter-spacing": 0.1,
+        },
+        paint: {
+          "text-color": c.faint(0.55),
+          "text-halo-color": c.land,
+          "text-halo-width": 1.2,
         },
       },
       {

@@ -168,6 +168,22 @@
   }
 }
 
+/* The Atlas's era medallions: monochrome until chosen or pointed at. */
+.atlas-era-art {
+  transition:
+    filter 200ms ease,
+    opacity 200ms ease;
+}
+.atlas-era-art:not([data-on]) {
+  filter: var(--locked-filter);
+  opacity: var(--locked-opacity);
+}
+.group:hover .atlas-era-art,
+.group:focus-visible .atlas-era-art {
+  filter: none;
+  opacity: 1;
+}
+
 /* ---------- Hero scenes ---------- */
 /* A band crop keeps the painted side edges and feathers top and bottom. */
 .scene-band {

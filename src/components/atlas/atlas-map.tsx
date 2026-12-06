@@ -37,7 +37,14 @@ import {
   PlaceDetail,
   PlaceList,
 } from "./atlas-panel";
-import { CREDIT, NO_ROUTE, mapStyle, routeOf, watchTheme } from "./map-style";
+import {
+  CREDIT,
+  NO_ROUTE,
+  addPatterns,
+  mapStyle,
+  routeOf,
+  watchTheme,
+} from "./map-style";
 import { AtlasTimeline } from "./atlas-timeline";
 import type { AtlasJourney, AtlasMoment, AtlasPlace } from "./types";
 import { CONFIDENCE_LABEL } from "./types";
@@ -492,6 +499,7 @@ export function AtlasMap({
         renderWorldCopies: false,
       });
       m.touchZoomRotate.disableRotation();
+      addPatterns(m);
       // top right, under the theme switch: the dock takes the bottom
       m.addControl(
         new ml.NavigationControl({ showCompass: false }),

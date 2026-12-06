@@ -14,13 +14,88 @@
  * moment lights its places on the map and shows its recap; choosing it
  * frames them and opens it in the side panel.
  */
+import Image from "next/image";
 import { Route } from "lucide-react";
 import { useEffect, useRef, useState } from "react";
+import { portraitSrc } from "@/lib/art";
+import { getScene, sceneSrc } from "@/lib/scenes";
 import { ERAS, type EraId } from "@/lib/story";
 import { cn } from "@/lib/cn";
 import type { AtlasJourney, AtlasMoment } from "./types";
 
 type Stop = { id: EraId | null; label: string; count: number };
+
+/**
+ * Each era's medallion: the portrait of the person who leads it where there
+ * is one, else a circle cut from the era's scene. In the theme's monochrome
+ * until chosen or pointed at, then in colour.
+ */
+const ERA_ART: Partial<
+  Record<EraId, { portrait: string } | { scene: string }>
+> = {
+  creation: { scene: "scene-creation" },
+  patriarchs: { portrait: "abraham" },
+  exodus: { portrait: "moses" },
+  "conquest-judges": { portrait: "ruth" },
+  kingdom: { portrait: "david" },
+  "divided-kingdom": { portrait: "placeholder-place-israel" },
+  exile: { scene: "scene-exile" },
+  return: { portrait: "jerusalem" },
+  jesus: { portrait: "jesus" },
+  "early-church": { portrait: "paul" },
+};
+
+function EraArt({ era, on }: { era: EraId | null; on: boolean }) {
+  const art = era ? ERA_ART[era] : null;
+  const scene = art && "scene" in art ? getScene(art.scene) : undefined;
+  const src = !art
+    ? null
+    : "portrait" in art
+      ? portraitSrc(art.portrait, "face")
+      : scene
+        ? sceneSrc(scene.id)
+        : null;
+  return (
+    <span
+      aria-hidden
+      className={cn(
+        "relative block size-9 shrink-0 rounded-full bg-[var(--medallion-canvas)] p-[2px] transition-shadow",
+        on
+          ? "shadow-[0_0_0_2px_var(--surface-raised),0_0_0_4px_var(--ink)]"
+          : "shadow-[0_0_0_1px_var(--rule-strong)]",
+      )}
+    >
+      {src ? (
+        <Image
+          src={src}
+          alt=""
+          width={36}
+          height={36}
+          sizes="40px"
+          data-on={on || undefined}
+          style={
+            scene
+              ? {
+                  objectPosition: `${scene.focus[0] * 100}% ${scene.focus[1] * 100}%`,
+                }
+              : undefined
+          }
+          className="atlas-era-art block size-full rounded-full object-cover"
+        />
+      ) : (
+        // "All": the whole story, a plain ring
+        <span className="grid size-full place-items-center rounded-full bg-surface-sunken">
+          <span
+            className={cn(
+              "block size-2.5 rounded-full",
+              on ? "bg-ink" : "border-2 border-ink",
+            )}
+          />
+        </span>
+      )}
+    </span>
+  );
+}
 
 /** Eras with a timeline of their own: enough moments, or a journey. */
 export function hasTrack(
@@ -141,7 +216,7 @@ export function AtlasTimeline({
           {/* the line the stops sit on, from the first dot to the last */}
           <span
             aria-hidden
-            className="absolute top-[1.0625rem] right-10 left-8 h-px bg-rule-strong"
+            className="absolute top-[1.75rem] right-10 left-8 h-px bg-rule-strong"
           />
           {stops.map((s) => {
             const on = s.id === era;
@@ -169,17 +244,16 @@ export function AtlasTimeline({
                     s.id === null && "w-14",
                   )}
                 >
-                  <span
-                    aria-hidden
-                    className={cn(
-                      "block rounded-full border-2 transition-[width,height]",
-                      on
-                        ? "size-3.5 border-ink bg-ink"
-                        : empty
-                          ? "mt-0.5 size-2.5 border-rule-strong bg-surface-raised"
-                          : "size-3.5 border-ink bg-surface-raised group-hover:bg-surface-sunken",
-                    )}
-                  />
+                  {empty ? (
+                    <span
+                      aria-hidden
+                      className="grid size-9 place-items-center"
+                    >
+                      <span className="block size-3 rounded-full border border-dashed border-rule-strong bg-surface-raised" />
+                    </span>
+                  ) : (
+                    <EraArt era={s.id} on={on} />
+                  )}
                   <span
                     className={cn(
                       "text-center font-ui text-[0.6875rem] leading-tight text-balance",
