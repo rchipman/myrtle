@@ -8,6 +8,7 @@ import type { EntityView } from "@/components/myrtle/entity-chip";
 import { Source } from "@/lib/content/schema";
 import allSources from "../../../content/sources.json";
 import { getPortrait } from "@/lib/art";
+import type { CardImage } from "@/lib/idea-cards";
 
 const accent = (id: string) => getPortrait(id)?.accent;
 
@@ -189,4 +190,22 @@ export const SHELF = [
   },
   { id: "scroll", name: "Dead Sea Scrolls", collected: false },
   { id: "cylinder", name: "Cyrus Cylinder", collected: false },
+];
+
+/**
+ * Placeholder idea-card tiles (design page only; content/art/cards.json holds
+ * the real ones). Two medallions stand in for sprite-sheet tiles. The second is
+ * also the idea's fallback portrait, so the deck shows the no-repeat rule.
+ */
+export const CARD_TILES: CardImage[] = [
+  {
+    src: "/art/portraits/david-medallion.webp",
+    alt: "Placeholder tile: painted portrait of David.",
+    kind: "tile",
+  },
+  {
+    src: "/art/portraits/ruth-medallion.webp",
+    alt: "Placeholder tile: painted portrait of Ruth.",
+    kind: "tile",
+  },
 ];
