@@ -1,0 +1,81 @@
+# Plan: the Bible, start to finish
+
+Status: Rob's ask 2026-12-06 ("reading the bible start to finish with
+different plans", "dashed underline tooltips", "chapter by chapter Xray like
+Amazon with cast and locations, maps", "like study bible"). Proposal, for
+review.
+
+## What exists
+
+- The full text of all 66 books, BSB and KJV, verse by verse in
+  `data/bible/` (public domain), including the BSB's words of Jesus.
+- Mention underlines and cards for tagged people, places, objects, concepts,
+  measures, money, time, unusual words and dates (Read's idea cards).
+- The Atlas, the engraved chart locator, journeys, glossary, deep dives.
+
+## The reader
+
+- `/bible/<book>/<chapter>`, in focus mode (full screen, controls at top and
+  bottom, Reading Settings), BSB by default with KJV switchable.
+- The same dashed underlines in the scripture text: every person and place
+  named, plus Then & Now terms and dates. Tap one for its card.
+- Marking a chapter read feeds progress, XP and streaks; a chapter read in a
+  plan counts for the plan.
+
+## X-ray, per chapter
+
+A panel beside the text (a sheet on phones), like Kindle's X-Ray:
+
+- **Cast:** everyone in the chapter, in order of appearance, with portrait
+  (where we have one), one line on who they are, the verses they appear in,
+  and links to their journey and deep dive.
+- **Places:** a small engraved chart with every place in the chapter pinned,
+  each with its certainty ring and a link into the Atlas.
+- **Words and measures:** the chapter's Then & Now entries.
+- **Events:** what happens, linked to the timeline.
+- **Cross-references:** the passages this chapter echoes and quotes, and the
+  ones that quote it (Jesus in the Old Testament links land here too).
+- **Go deeper:** our key ideas, paths and deep dives that cover this chapter.
+
+## Study notes
+
+Our own, never copied from a commercial study Bible. Short notes on hard
+verses, written like the rest of Myrtle's content: each a claim with its
+certainty and source, views side by side where traditions differ. Written
+book by book with M4, after the reader and X-ray work.
+
+## Reading plans
+
+- **Straight through**, Genesis to Revelation, at a pace the reader picks
+  (1 year, 2 years, 90 days).
+- **Chronological**: in the order things happened, the same order as The
+  Whole Story path.
+- **M'Cheyne** (1842, public domain): four chapters a day from two places,
+  the whole Bible in a year with the New Testament and Psalms twice.
+- **Short plans**: the Gospels in 30 days, the life of Moses in two weeks,
+  Paul's letters in a month.
+- A plan sets the day's chapters and drives the streak; missed days roll
+  forward without guilt (encouragement, not penalties).
+
+## Data
+
+The X-ray needs to know who and where is in each verse. Nobody tags that by
+hand for 31,000 verses: it comes from open datasets.
+
+- **TIPNR** (Tyndale House): every person and place, with every verse they
+  appear in. This is the import already proposed; it powers the cast,
+  places and underlines in scripture.
+- **OpenBible.info geocoding**: coordinates and confidence for the places.
+- **OpenBible.info cross-references**: about 340,000 links between verses,
+  ranked by votes (cross-references in the X-ray, keep only the strongest).
+- Licences checked before each import and recorded in
+  `data/third-party/<source>/SOURCE.md`, as for the BSB and Natural Earth.
+
+## Order
+
+1. Import TIPNR and OpenBible (people, places, coordinates,
+   cross-references) as a complete index.
+2. The chapter reader with underlines.
+3. X-ray (cast, places map, words, cross-references, go deeper).
+4. Reading plans and their progress.
+5. Study notes, book by book with M4.
