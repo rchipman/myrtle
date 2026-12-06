@@ -181,6 +181,10 @@
       "Creation, the fall, the flood and the tower of Babel. God makes a good world, and people turn away from him."
     ],
     "reflect": "Genesis begins with a world God called very good. Where do you still see that goodness?",
+    "art": {
+      "src": "/art/scenes/scene-noah.webp",
+      "focus": 50
+    },
     "status": "draft"
   },
   {
@@ -198,6 +202,10 @@
       "God calls Abraham to leave home and promises to bless every nation through his family."
     ],
     "reflect": "Abraham set out without knowing where he was going. Where is God asking you to trust him with the next step?",
+    "art": {
+      "src": "/art/scenes/scene-abraham.webp",
+      "focus": 66
+    },
     "status": "draft"
   },
   {
@@ -252,6 +260,10 @@
       "translation": "BSB",
       "text": "In the beginning God created the heavens and the earth."
     },
+    "art": {
+      "src": "/art/scenes/scene-creation.webp",
+      "focus": 52
+    },
     "status": "draft"
   },
   {
@@ -269,6 +281,10 @@
       "God hears his people's cry, calls Moses from a burning bush, and leads Israel out through the sea."
     ],
     "reflect": "God told Moses he had heard his people's cry. What would you like God to hear from you?",
+    "art": {
+      "src": "/art/scenes/scene-red-sea.webp",
+      "focus": 47
+    },
     "status": "draft"
   },
   {
@@ -322,6 +338,10 @@
       "ref": "Exodus 14:14",
       "translation": "BSB",
       "text": "The LORD will fight for you; you need only to be still.”"
+    },
+    "art": {
+      "src": "/art/scenes/scene-red-sea.webp",
+      "focus": 47
     },
     "status": "draft"
   },
@@ -698,6 +718,10 @@
       "David is anointed, defeats Goliath, and runs from a jealous Saul whom he refuses to harm."
     ],
     "reflect": "David spared Saul twice when he could have taken revenge. Is there anyone you need to leave to God?",
+    "art": {
+      "src": "/art/scenes/scene-david-goliath.webp",
+      "focus": 60
+    },
     "status": "draft"
   },
   {
@@ -717,6 +741,10 @@
       "ref": "1 Samuel 16:7",
       "translation": "BSB",
       "text": "For man sees the outward appearance, but the LORD sees the heart."
+    },
+    "art": {
+      "src": "/art/scenes/scene-david-goliath.webp",
+      "focus": 30
     },
     "status": "draft"
   },
@@ -894,6 +922,10 @@
       "Hezekiah and Josiah turn back to God, but Judah falls and Jerusalem goes into exile."
     ],
     "reflect": "Josiah heard God's word read and tore his robes. How does reading Scripture move you?",
+    "art": {
+      "src": "/art/scenes/scene-exile.webp",
+      "focus": 60
+    },
     "status": "draft"
   },
   {
@@ -927,9 +959,7 @@
       "to": 9
     },
     "summary": "Read 1 Chronicles 1–9, then reflect.",
-    "meaning": [
-      "Long family lines run from Adam to the exiles who came home."
-    ],
+    "meaning": ["Long family lines run from Adam to the exiles who came home."],
     "reflect": "These lists remember thousands of names. What does it mean to you to be known by name?",
     "status": "draft"
   },
@@ -981,9 +1011,7 @@
       "to": 9
     },
     "summary": "Read 2 Chronicles 1–9, then reflect.",
-    "meaning": [
-      "Solomon builds the temple, and God's glory fills it."
-    ],
+    "meaning": ["Solomon builds the temple, and God's glory fills it."],
     "reflect": "Solomon prayed that God would hear every prayer made toward his house. Where do you go to pray?",
     "status": "draft"
   },
@@ -1288,9 +1316,7 @@
       "to": 24
     },
     "summary": "Read Proverbs 10–24, then reflect.",
-    "meaning": [
-      "Short sayings on words, work, money and friendship."
-    ],
+    "meaning": ["Short sayings on words, work, money and friendship."],
     "reflect": "Which of Solomon's short sayings hit home for you?",
     "status": "draft"
   },
@@ -1305,9 +1331,7 @@
       "to": 31
     },
     "summary": "Read Proverbs 25–31, then reflect.",
-    "meaning": [
-      "More sayings, ending with a portrait of a woman of strength."
-    ],
+    "meaning": ["More sayings, ending with a portrait of a woman of strength."],
     "reflect": "Proverbs ends with a portrait of a strong, faithful woman. Who in your life does that bring to mind?",
     "status": "draft"
   },
@@ -1433,9 +1457,7 @@
       "to": 66
     },
     "summary": "Read Isaiah 56–66, then reflect.",
-    "meaning": [
-      "Hope for every nation, and a vision of all things made new."
-    ],
+    "meaning": ["Hope for every nation, and a vision of all things made new."],
     "reflect": "Isaiah looks ahead to new heavens and a new earth. What part of that hope means most to you?",
     "status": "draft"
   },
@@ -1504,9 +1526,7 @@
       "to": 52
     },
     "summary": "Read Jeremiah 46–52, then reflect.",
-    "meaning": [
-      "Words to the nations, and the fall of Jerusalem."
-    ],
+    "meaning": ["Words to the nations, and the fall of Jerusalem."],
     "reflect": "Jeremiah ends with a captive king given a seat at the table. Where do you see small signs of hope?",
     "status": "draft"
   },
@@ -1547,6 +1567,10 @@
       "ref": "Lamentations 3:22-23",
       "translation": "BSB",
       "text": "Because of the loving devotion of the LORD we are not consumed, for His mercies never fail. They are new every morning; great is Your faithfulness!"
+    },
+    "art": {
+      "src": "/art/scenes/scene-exile.webp",
+      "focus": 28
     },
     "status": "draft"
   },
@@ -1892,10 +1916,12 @@
       "to": 7
     },
     "summary": "Read Matthew 1–7, then reflect.",
-    "meaning": [
-      "Jesus' birth and baptism, and the Sermon on the Mount."
-    ],
+    "meaning": ["Jesus' birth and baptism, and the Sermon on the Mount."],
     "reflect": "Which words from the Sermon on the Mount stay with you?",
+    "art": {
+      "src": "/art/scenes/scene-sermon-mount.webp",
+      "focus": 55
+    },
     "status": "draft"
   },
   {
@@ -1950,6 +1976,10 @@
       "translation": "BSB",
       "text": "And surely I am with you always, even to the end of the age."
     },
+    "art": {
+      "src": "/art/scenes/scene-sermon-mount.webp",
+      "focus": 55
+    },
     "status": "draft"
   },
   {
@@ -1980,9 +2010,7 @@
       "to": 16
     },
     "summary": "Read Mark 9–16, then reflect.",
-    "meaning": [
-      "Jesus heads to Jerusalem to serve, suffer, die and rise."
-    ],
+    "meaning": ["Jesus heads to Jerusalem to serve, suffer, die and rise."],
     "reflect": "Jesus came to serve, not to be served. Where could you serve this week?",
     "status": "draft"
   },
@@ -2021,6 +2049,10 @@
       "Jesus' birth, his first sermon in Nazareth, and his work in Galilee."
     ],
     "reflect": "Jesus said he came to bring good news to the poor. Who around you needs good news?",
+    "art": {
+      "src": "/art/scenes/scene-nativity.webp",
+      "focus": 55
+    },
     "status": "draft"
   },
   {
@@ -2055,6 +2087,10 @@
       "Jesus dies, rises, and opens the Scriptures to two friends on the road."
     ],
     "reflect": "The friends' hearts burned as Jesus explained the Scriptures. When has a passage come alive for you?",
+    "art": {
+      "src": "/art/scenes/scene-empty-tomb.webp",
+      "focus": 37
+    },
     "status": "draft"
   },
   {
@@ -2074,6 +2110,10 @@
       "ref": "Luke 19:10",
       "translation": "BSB",
       "text": "For the Son of Man came to seek and to save the lost.”"
+    },
+    "art": {
+      "src": "/art/scenes/scene-nativity.webp",
+      "focus": 55
     },
     "status": "draft"
   },
@@ -2109,6 +2149,10 @@
       "The last supper, Jesus' prayer for his friends, the cross and the empty tomb."
     ],
     "reflect": "Jesus washed his friends' feet. What would humble service look like for you?",
+    "art": {
+      "src": "/art/scenes/scene-empty-tomb.webp",
+      "focus": 70
+    },
     "status": "draft"
   },
   {
@@ -2128,6 +2172,10 @@
       "ref": "John 20:31",
       "translation": "BSB",
       "text": "But these are written so that you may believe that Jesus is the Christ, the Son of God, and that by believing you may have life in His name."
+    },
+    "art": {
+      "src": "/art/scenes/scene-empty-tomb.webp",
+      "focus": 37
     },
     "status": "draft"
   },
@@ -2180,6 +2228,10 @@
       "Paul's journeys carry the good news across the Roman world, all the way to Rome."
     ],
     "reflect": "Paul kept preaching even in chains. What keeps you going when things are hard?",
+    "art": {
+      "src": "/art/scenes/scene-paul-voyage.webp",
+      "focus": 37
+    },
     "status": "draft"
   },
   {
@@ -2199,6 +2251,10 @@
       "ref": "Acts 1:8",
       "translation": "BSB",
       "text": "But you will receive power when the Holy Spirit comes upon you, and you will be My witnesses in Jerusalem, and in all Judea and Samaria, and to the ends of the earth.”"
+    },
+    "art": {
+      "src": "/art/scenes/scene-paul-voyage.webp",
+      "focus": 37
     },
     "status": "draft"
   },
@@ -2752,9 +2808,7 @@
       "to": 18
     },
     "summary": "Read Revelation 4–18, then reflect.",
-    "meaning": [
-      "Visions of heaven's throne, judgment, and evil brought down."
-    ],
+    "meaning": ["Visions of heaven's throne, judgment, and evil brought down."],
     "reflect": "In every vision the Lamb who was slain is on the throne. How does that help when the world feels out of control?",
     "status": "draft"
   },

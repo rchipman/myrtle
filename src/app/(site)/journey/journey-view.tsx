@@ -1,4 +1,5 @@
 "use client";
+import Image from "next/image";
 import Link from "next/link";
 import { Check, Flame } from "lucide-react";
 import { useEffect, useRef, useState, type ReactNode } from "react";
@@ -110,7 +111,7 @@ export function JourneyView({
           <Books j={j} />
           <Streak j={j} />
           <Bookmarks j={j} data={data} />
-          <Awards j={j} data={data} />
+          <Awards j={j} data={data} faces={faces} />
           <YourData data={data} />
         </div>
       )}
@@ -610,7 +611,15 @@ function AwardOverline({ a, got }: { a: Award; got: boolean }) {
   );
 }
 
-function Awards({ j, data }: { j: Journey; data: JourneyData }) {
+function Awards({
+  j,
+  data,
+  faces,
+}: {
+  j: Journey;
+  data: JourneyData;
+  faces: CardFaceDisplay[];
+}) {
   const awards = data.awards.filter((a) => !isBookmark(a));
   if (awards.length === 0) return null;
   const earned = new Set(j.earned.map((a) => a.id));
@@ -626,15 +635,29 @@ function Awards({ j, data }: { j: Journey; data: JourneyData }) {
               key={a.id}
               className={cn(CARD, "flex flex-col", !got && "shadow-none")}
             >
-              <AwardOverline a={a} got={got} />
-              <h3
-                className={cn(
-                  "mt-1 font-reading text-xl leading-tight",
-                  !got && "text-ink-muted",
+              <div className="flex items-start justify-between gap-3">
+                <div className="min-w-0">
+                  <AwardOverline a={a} got={got} />
+                  <h3
+                    className={cn(
+                      "mt-1 font-reading text-xl leading-tight",
+                      !got && "text-ink-muted",
+                    )}
+                  >
+                    {a.title}
+                  </h3>
+                </div>
+                {a.rule.type === "book-complete" && (
+                  <DeckFan
+                    faces={faces.filter(
+                      (f) =>
+                        a.rule.type === "book-complete" &&
+                        f.book === a.rule.book,
+                    )}
+                    share={got ? 1 : p.need ? p.have / p.need : 0}
+                  />
                 )}
-              >
-                {a.title}
-              </h3>
+              </div>
               <p className="mt-1 font-ui text-sm">{a.summary}</p>
               {!got && p.need > 0 && (
                 <p className="mt-2 font-ui text-xs text-ink-muted tabular-nums">
@@ -647,6 +670,49 @@ function Awards({ j, data }: { j: Journey; data: JourneyData }) {
         })}
       </ul>
     </section>
+  );
+}
+
+/**
+ * The key-idea award's picture: three of the book's cards fanned out, coming
+ * into colour one by one as its key ideas are read. The whole deck is the
+ * reward, as the bookmark is for reading the book itself.
+ */
+function DeckFan({
+  faces,
+  share,
+}: {
+  faces: CardFaceDisplay[];
+  share: number;
+}) {
+  const shown = faces.filter((f) => f.image).slice(0, 3);
+  if (shown.length === 0) return null;
+  const lit = Math.round(share * shown.length);
+  const tilt = [-10, 0, 10].slice(3 - shown.length);
+  return (
+    <span aria-hidden className="relative -mr-1 flex h-16 shrink-0 pl-3">
+      {shown.map((f, i) => (
+        <span
+          key={f.idea}
+          className="-ml-3 flex h-16 w-11 origin-bottom items-center justify-center rounded-sm border border-rule bg-surface-raised shadow-raised"
+          style={{ transform: `rotate(${tilt[i]}deg)` }}
+        >
+          <span className="relative size-9">
+            <Image
+              src={f.image!.src}
+              alt=""
+              fill
+              sizes="36px"
+              className={cn("object-cover", i >= lit && "opacity-40 grayscale")}
+              style={{
+                maskImage:
+                  "radial-gradient(closest-side, #000 70%, transparent 100%)",
+              }}
+            />
+          </span>
+        </span>
+      ))}
+    </span>
   );
 }
 
@@ -721,6 +787,7 @@ function Bookmarks({ j, data }: { j: Journey; data: JourneyData }) {
                   label={info.name}
                   fill={book.chaptersRead / book.chaptersTotal}
                   earned={got}
+                  art={award?.art}
                 />
               </Link>
             </li>
@@ -756,6 +823,7 @@ function BookmarkCard({
         label={info.name}
         fill={book.chaptersRead / book.chaptersTotal}
         earned={got}
+        art={award?.art}
       />
       <div className="min-w-0 flex-1">
         {award && <AwardOverline a={award} got={got} />}
@@ -782,6 +850,7 @@ function BookmarkCard({
                     label=""
                     fill={p.have / p.need}
                     earned={gotArc}
+                    art={a.art}
                   />
                   <Link
                     href={bibleHref(info.osis, from)}

@@ -16,7 +16,10 @@ import { CARD } from "@/lib/ui";
 import { cn } from "@/lib/cn";
 
 /** One arc of a long book: its chapters, its bookmark's title and question. */
+type Art = { src: string; focus: number };
+
 export type ArcMark = {
+  art?: Art;
   from: number;
   to: number;
   title: string;
@@ -30,7 +33,7 @@ export type ChapterDoneProps = {
   chapter: number;
   chapters: number;
   /** The book's bookmark: its title and closing question. */
-  mark?: { title: string; reflect: string };
+  mark?: { title: string; reflect: string; art?: Art };
   /** Bookmarks for the book's arcs, in order, where it is long enough to have them. */
   arcs?: ArcMark[];
 };
@@ -102,6 +105,7 @@ export function ChapterDone({ arcs = [], ...p }: ChapterDoneProps) {
               : `${p.name} ${arc.from}–${arc.to} read`
           }
           title={arc.title}
+          art={arc.art}
           label={`${arc.from}–${arc.to}`}
           earned={notes.has(arcKey)}
           session={arcKey}
@@ -118,6 +122,7 @@ export function ChapterDone({ arcs = [], ...p }: ChapterDoneProps) {
               : `Finishing ${p.name}`
           }
           title={p.mark.title}
+          art={p.mark.art}
           label={p.name}
           earned={notes.has(bookReflectionKey(p.book))}
           session={bookReflectionKey(p.book)}
@@ -135,6 +140,7 @@ export function ChapterDone({ arcs = [], ...p }: ChapterDoneProps) {
 }
 
 function MarkCard(c: {
+  art?: Art;
   overline: string;
   title: string;
   label: string;
@@ -146,7 +152,13 @@ function MarkCard(c: {
 }) {
   return (
     <div className={cn(CARD, "mt-6 flex gap-4 sm:gap-5")}>
-      <Bookmark size="md" label={c.label} fill={1} earned={c.earned} />
+      <Bookmark
+        size="md"
+        label={c.label}
+        fill={1}
+        earned={c.earned}
+        art={c.art}
+      />
       <div className="min-w-0 flex-1">
         <p className="type-ui-overline text-ink-muted">{c.overline}</p>
         <h2 className="mt-1 font-reading text-xl leading-tight">{c.title}</h2>

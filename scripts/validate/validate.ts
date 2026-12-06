@@ -817,6 +817,8 @@ export function validate(
         );
     }
     if (a.reflect) prose(a.file, `${at}.reflect`, [a.reflect]);
+    if (a.art && !fileExists(a.art.src))
+      err(a.file, `${at}.art.src`, `no file at public${a.art.src}`);
     if (
       a.rule.type === "deep-dive-complete" &&
       !content.deepDives.some(

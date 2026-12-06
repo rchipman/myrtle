@@ -2,7 +2,11 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ArrowLeft, ArrowRight } from "lucide-react";
-import { ChapterDone, type ArcMark } from "@/components/bible/chapter-done";
+import {
+  ChapterDone,
+  type ArcMark,
+  type ChapterDoneProps,
+} from "@/components/bible/chapter-done";
 import { ChapterPanel } from "@/components/bible/chapter-panel";
 import { PanelToggle, ReaderShell } from "@/components/bible/reader-shell";
 import { ChapterText } from "@/components/myrtle/chapter-text";
@@ -139,18 +143,19 @@ export default async function Page({
   const title = `${book.name} ${chapter}`;
   const id = bookSlug(book);
   // The book's bookmark and its arcs' bookmarks, as the reader shows them.
-  let mark: { title: string; reflect: string } | undefined;
+  let mark: ChapterDoneProps["mark"];
   const arcs: ArcMark[] = [];
   for (const a of journeyAwards()) {
     if (!a.reflect) continue;
     if (a.rule.type === "bible-book" && a.rule.book === id)
-      mark = { title: a.title, reflect: a.reflect };
+      mark = { title: a.title, reflect: a.reflect, art: a.art };
     if (a.rule.type === "bible-arc" && a.rule.book === id)
       arcs.push({
         from: a.rule.from,
         to: a.rule.to,
         title: a.title,
         reflect: a.reflect,
+        art: a.art,
       });
   }
   arcs.sort((a, b) => a.from - b.from);

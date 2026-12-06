@@ -869,6 +869,16 @@ export const Award = z.object({
   /** A bookmark's reflection question (required for bookmarks). */
   reflect: z.string().min(10).max(200).optional(),
   quote: Quote.optional(),
+  /**
+   * Optional: a bookmark's painting, under public/. The ribbon shows a tall
+   * slice of it, centred `focus` percent of the way across.
+   */
+  art: z
+    .object({
+      src: z.string().startsWith("/art/"),
+      focus: z.number().min(0).max(100).default(50),
+    })
+    .optional(),
   status: Status,
 });
 export type Award = z.infer<typeof Award>;

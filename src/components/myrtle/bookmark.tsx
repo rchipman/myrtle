@@ -16,17 +16,22 @@ const SIZES = {
  * A ribbon bookmark with a swallow-tail foot: the reward for reading a book
  * of the Bible (or one arc of a long book). Distinct from cards (key ideas)
  * and medallions (journey stations). Unbegun, it is a cream outline; begun,
- * it fills from the top as chapters are read; earned, it is solid ink. The
- * label runs down the ribbon like a book spine.
+ * it fills from the top as chapters are read; earned, it is solid. With a
+ * painting, the ribbon is a tall slice of it: faded until begun, coming into
+ * full colour from the top as chapters are read. The label runs down the
+ * ribbon like a book spine.
  */
 export function Bookmark({
   label,
   size = "sm",
   fill = 0,
   earned = false,
+  art,
   className,
 }: {
   label: string;
+  /** The bookmark's painting and where across it the slice is centred (0–100). */
+  art?: { src: string; focus: number };
   size?: keyof typeof SIZES;
   /** Share of chapters read, 0–1 (ignored once earned). */
   fill?: number;
@@ -38,6 +43,12 @@ export function Bookmark({
   const notch = Math.round(w * 0.45);
   const shape = `M0.5 0.5 H${w - 0.5} V${h - 0.5} L${w / 2} ${h - notch} L0.5 ${h - 0.5} Z`;
   const level = earned ? 1 : Math.max(0, Math.min(1, fill));
+  const painted = art && {
+    clipPath: `polygon(0 0, 100% 0, 100% 100%, 50% calc(100% - ${notch}px), 0 100%)`,
+    backgroundImage: `url(${art.src})`,
+    backgroundSize: "auto 125%",
+    backgroundPosition: `${art.focus}% 50%`,
+  };
   return (
     <span
       aria-hidden
@@ -56,7 +67,7 @@ export function Bookmark({
           </clipPath>
         </defs>
         <path d={shape} fill="var(--surface-raised)" />
-        {level > 0 && (
+        {!art && level > 0 && (
           <rect
             width={w}
             height={earned ? h : (h - notch) * level}
@@ -65,6 +76,35 @@ export function Bookmark({
             clipPath={`url(#${clip})`}
           />
         )}
+      </svg>
+      {painted && (
+        <>
+          {!earned && (
+            <span
+              className="absolute inset-0 opacity-40 grayscale"
+              style={painted}
+            />
+          )}
+          {level > 0 && (
+            // Full colour down to the share read; the ribbon's foot counts as
+            // the last stretch, so it only colours once every chapter is read.
+            <span
+              className="absolute inset-0"
+              style={{
+                clipPath: `inset(0 0 ${earned ? 0 : (1 - level) * 100}% 0)`,
+              }}
+            >
+              <span className="absolute inset-0" style={painted} />
+            </span>
+          )}
+        </>
+      )}
+      <svg
+        width={w}
+        height={h}
+        viewBox={`0 0 ${w} ${h}`}
+        className="absolute inset-0 overflow-visible"
+      >
         <path
           d={shape}
           fill="none"
@@ -77,8 +117,14 @@ export function Bookmark({
           x2={w - 3}
           y1={5}
           y2={5}
-          stroke={earned ? "var(--on-ink)" : "var(--rule-strong)"}
-          strokeOpacity={0.6}
+          stroke={
+            art
+              ? "var(--surface-raised)"
+              : earned
+                ? "var(--on-ink)"
+                : "var(--rule-strong)"
+          }
+          strokeOpacity={art ? 0.9 : 0.6}
           strokeDasharray="2 1.5"
         />
       </svg>
@@ -87,11 +133,19 @@ export function Bookmark({
           className={cn(
             "absolute inset-x-0 top-2.5 flex justify-center font-ui leading-none font-medium whitespace-nowrap [writing-mode:vertical-rl]",
             text,
-            earned ? "text-on-ink" : "text-ink-muted",
+            art ? "items-start" : earned ? "text-on-ink" : "text-ink-muted",
           )}
           style={{ bottom: notch + 4 }}
         >
-          <span className="overflow-hidden text-ellipsis">{label}</span>
+          <span
+            className={cn(
+              "overflow-hidden text-ellipsis",
+              // On a painting the name sits on a cream tab so it stays legible.
+              art && "rounded-sm bg-surface-raised/90 px-px py-1 text-ink",
+            )}
+          >
+            {label}
+          </span>
         </span>
       ) : null}
     </span>

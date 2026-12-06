@@ -62,7 +62,7 @@ function MomentCard({ moment }: { moment: Moment }) {
     >
       <span className="flex w-16 shrink-0 justify-center">
         {moment.bookmark ? (
-          <Bookmark size="toast" label="" earned />
+          <Bookmark size="toast" label="" earned art={moment.bookmark.art} />
         ) : moment.portrait ? (
           <Portrait
             id={moment.portrait}
