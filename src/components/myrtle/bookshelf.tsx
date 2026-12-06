@@ -26,6 +26,11 @@ export function Bookshelf({ groups }: { groups: ShelfGroup[] }) {
   const spines = useRef(new Map<string, HTMLAnchorElement>());
   const [edges, setEdges] = useState({ start: true, end: false });
 
+  // Next keeps this page alive (hidden) while a book is open, so its state
+  // survives the trip. Put the pulled spine back when the shelf is hidden,
+  // or it stays raised and blocks taking another book.
+  useEffect(() => () => setPulled(null), []);
+
   // Back from a book: bring its spine into view and give it focus.
   useEffect(() => {
     const id = decodeURIComponent(location.hash.slice(1));

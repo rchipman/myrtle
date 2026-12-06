@@ -7,6 +7,7 @@ import { EscapeTo } from "@/components/shell/escape-to";
 import { FocusBar } from "@/components/shell/focus-bar";
 import { openBook } from "@/lib/content/shelf";
 import { visibleBook, visibleBooks } from "@/lib/content/site-content";
+import { FOCUS_PRIMARY, FOCUS_QUIET } from "@/lib/ui";
 
 /** With Cache Components a dynamic route needs at least one param; a placeholder 404s. */
 export function generateStaticParams() {
@@ -25,11 +26,6 @@ export async function generateMetadata({
 
 /** Lets `notFound()` return a real 404 status (see /read/[book]). */
 export const instant = false;
-
-const PRIMARY =
-  "inline-flex min-h-11 items-center gap-2 rounded-pill border border-ink bg-ink px-5 type-ui-label text-on-ink shadow-raised transition duration-200 hover:bg-ink/85 hover:shadow-lift focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus motion-reduce:transition-none";
-const QUIET =
-  "inline-flex min-h-11 items-center gap-2 rounded-pill px-3 type-ui-label text-ink-muted hover:bg-ink/5 hover:text-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus";
 
 /**
  * A book taken down from the Read shelf, open full screen in focus mode: the
@@ -82,7 +78,7 @@ export default async function Page({ params }: PageProps<"/read/[book]/open">) {
             <Link
               href={`/read/${prev.id}/open`}
               aria-label={`Previous book: ${prev.title}`}
-              className={QUIET}
+              className={FOCUS_QUIET}
             >
               <ArrowLeft aria-hidden className="size-4" />
               <span className="max-sm:hidden">{prev.title}</span>
@@ -92,15 +88,17 @@ export default async function Page({ params }: PageProps<"/read/[book]/open">) {
             <Link
               href={`/read/${next.id}/open`}
               aria-label={`Next book: ${next.title}`}
-              className={QUIET}
+              className={FOCUS_QUIET}
             >
               <span className="max-sm:hidden">{next.title}</span>
               <ArrowRight aria-hidden className="size-4" />
             </Link>
           )}
           <Link
-            href={first ? `/read/${book.id}/${first.id}` : `/read/${book.id}`}
-            className={`${PRIMARY} ml-auto whitespace-nowrap`}
+            href={
+              first ? `/read/${book.id}/open/${first.id}` : `/read/${book.id}`
+            }
+            className={`${FOCUS_PRIMARY} ml-auto whitespace-nowrap`}
           >
             Start reading
             <ArrowRight aria-hidden className="size-4" />

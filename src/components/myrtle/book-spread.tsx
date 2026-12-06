@@ -76,7 +76,7 @@ export function BookSpread({ book }: { book: OpenBook }) {
               {book.ideas.map((idea, i) => (
                 <li key={idea.id}>
                   <Link
-                    href={`/read/${book.id}/${idea.id}`}
+                    href={`/read/${book.id}/open/${idea.id}`}
                     className="group flex items-baseline gap-3 py-2.5 font-reading text-[1.0625rem] leading-snug text-ink hover:bg-surface-sunken/60 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus"
                   >
                     <span className="w-5 shrink-0 text-right type-ui-caption text-ink-muted tabular-nums">

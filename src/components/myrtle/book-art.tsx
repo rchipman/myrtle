@@ -3,6 +3,12 @@ import { ImageIcon } from "lucide-react";
 import type { ArtSlot } from "@/lib/book-art";
 import { cn } from "@/lib/cn";
 
+const caption = (shape: "hero" | "banner") =>
+  cn(
+    "pt-2 type-ui-caption text-ink-muted",
+    shape === "hero" && "px-(--space-5) md:px-(--space-6)",
+  );
+
 /**
  * A picture on an opened book: the hero across the spread or a portrait
  * beside a context row. A chosen image shows (the hero with its label; every
@@ -16,7 +22,8 @@ export function BookArt({
   className,
 }: {
   slot: ArtSlot;
-  shape: "hero" | "portrait";
+  /** hero: across the top of the opened spread; banner: a free-standing wide picture; card: the top of a card; portrait: beside a row. */
+  shape: "hero" | "banner" | "card" | "portrait";
   sizes: string;
   preload?: boolean;
   className?: string;
@@ -24,9 +31,12 @@ export function BookArt({
   const img = slot.image;
   const frame = cn(
     "relative w-full overflow-hidden",
-    shape === "hero"
-      ? "aspect-[16/9] rounded-t-[calc(var(--radius-md)-1px)] md:aspect-[3/1]"
-      : "aspect-[3/4] rounded-sm",
+    {
+      hero: "aspect-[16/9] rounded-t-[calc(var(--radius-md)-1px)] md:aspect-[3/1]",
+      banner: "aspect-[16/9] rounded-md md:aspect-[5/2]",
+      card: "aspect-[4/3] rounded-t-[calc(var(--radius-md)-1px)]",
+      portrait: "aspect-[3/4] rounded-sm",
+    }[shape],
   );
 
   if (!img)
@@ -40,12 +50,12 @@ export function BookArt({
             aria-hidden
             className={cn(
               "text-ink-muted/60",
-              shape === "hero" ? "size-8" : "size-5",
+              shape === "portrait" ? "size-5" : "size-8",
             )}
           />
         </div>
-        {shape === "hero" && (
-          <figcaption className="px-(--space-5) pt-2 type-ui-caption text-ink-muted md:px-(--space-6)">
+        {(shape === "hero" || shape === "banner") && (
+          <figcaption className={caption(shape)}>
             <span className="text-ink">Picture to come.</span> {slot.brief}
           </figcaption>
         )}
@@ -66,10 +76,8 @@ export function BookArt({
           className="object-cover"
         />
       </div>
-      {shape === "hero" && (
-        <figcaption className="px-(--space-5) pt-2 type-ui-caption text-ink-muted md:px-(--space-6)">
-          {img.title}
-        </figcaption>
+      {(shape === "hero" || shape === "banner") && (
+        <figcaption className={caption(shape)}>{img.title}</figcaption>
       )}
     </figure>
   );

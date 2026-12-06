@@ -2,40 +2,17 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ArrowLeft, ArrowRight } from "lucide-react";
-import { DidYouKnowCard } from "@/components/home/did-you-know-card";
-import { DraftTag } from "@/components/myrtle/draft-tag";
-import { splitDropCap } from "@/components/myrtle/drop-cap";
-import { EntityChip } from "@/components/myrtle/entity-chip";
-import { IdeaCards } from "@/components/myrtle/idea-cards";
+import { IdeaReading } from "@/components/myrtle/idea-reading";
 import { PathBridge } from "@/components/path/path-bridge";
-import { PassageReader } from "@/components/myrtle/passage-reader";
-import { ReadingSurface } from "@/components/myrtle/reading-surface";
-import { ProseText } from "@/components/myrtle/prose-text";
-import { Quiz } from "@/components/progress/quiz";
-import {
-  ReadMark,
-  ReadTracker,
-  ViewRecorder,
-} from "@/components/progress/reading";
+import { ViewRecorder } from "@/components/progress/reading";
 import { Breadcrumb } from "@/components/shell/breadcrumb";
-import { ideaCardArt } from "@/lib/card-art";
-import { claimSourceIds, neighbours } from "@/lib/content/read";
+import { neighbours } from "@/lib/content/read";
 import {
-  ideaQuiz,
-  quizView,
-  factView,
-  sourcesById,
-  taggedEntities,
-  thenNowViews,
   visibleBook,
   visibleBooks,
-  visibleFacts,
   visibleIdeas,
-  visibleReference,
 } from "@/lib/content/site-content";
-import { factsForIdea } from "@/lib/did-you-know";
 import { stripEmphasis } from "@/lib/emphasis";
-import { chipParagraphs } from "@/lib/then-now";
 
 /** With Cache Components a dynamic route needs at least one param; a placeholder 404s. */
 export function generateStaticParams() {
@@ -80,27 +57,8 @@ export default async function Page({
   if (!found) notFound();
   const { book, ideas, idea } = found;
 
-  const arc = book.arcs.find((a) => a.id === idea.arc);
   const { prev, next } = neighbours(ideas, idea.id);
-  const entities = taggedEntities(idea.tags);
-  const sources = sourcesById(claimSourceIds(idea.claims));
   const base = `/read/${book.id}`;
-  const quiz = ideaQuiz(book.id, idea.id);
-
-  // Then & Now chips: each entry at its first mention in the body, then "Go deeper".
-  // The drop-cap initial is not part of the chippable text. Quotes are never chipped.
-  const views = thenNowViews();
-  const prose = [
-    splitDropCap(idea.body[0]).rest,
-    ...idea.body.slice(1),
-    ...idea.deeper,
-  ];
-  const chipped = chipParagraphs(prose, visibleReference());
-  const chips = (i: number) => (
-    <ProseText key={i} segments={chipped[i]} views={views} idPrefix={idea.id} />
-  );
-  const deeperAt = idea.body.length;
-  const facts = factsForIdea(visibleFacts(), idea).map(factView);
 
   return (
     <div className="pb-16">
@@ -118,84 +76,11 @@ export default async function Page({
         title={idea.title}
         href={`${base}/${idea.id}`}
       />
-      <article className="mt-6">
-        <ReadingSurface>
-          <header className="max-w-3xl">
-            <p className="flex flex-wrap items-center gap-x-2 gap-y-1 font-sans text-xs font-medium tracking-[0.14em] text-fg-muted uppercase">
-              <span>
-                {book.title}
-                {arc && ` · ${arc.title}`}
-              </span>
-              {idea.status === "draft" && <DraftTag />}
-              <ReadMark idea={idea.id} />
-            </p>
-            <h1 className="mt-2 font-read text-read-3 leading-read-tight font-medium text-balance">
-              {idea.title}
-            </h1>
-            <PathBridge idea={idea.id} />
-          </header>
-        </ReadingSurface>
-
-        {/* Reading credit counts while the cards are on screen. */}
-        <ReadTracker idea={idea.id} book={book.id}>
-          <IdeaCards
-            className="mt-6 max-w-3xl"
-            idea={idea}
-            chips={{
-              body: idea.body.map((_, i) => chips(i)),
-              deeper: idea.deeper.map((_, i) => chips(deeperAt + i)),
-            }}
-            art={ideaCardArt(book.id, idea.id, entities)}
-            sources={sources}
-            preloadFirst
-          />
-        </ReadTracker>
-
-        {entities.length > 0 && (
-          <section aria-labelledby="tagged" className="mt-8 max-w-3xl">
-            <h2
-              id="tagged"
-              className="mb-3 font-sans text-xs font-semibold tracking-[0.14em] text-fg-muted uppercase"
-            >
-              In this idea
-            </h2>
-            <ul className="flex flex-wrap gap-2">
-              {entities.map((e) => (
-                <li key={`${e.kind}:${e.id}`}>
-                  <EntityChip entity={e} size="sm" />
-                </li>
-              ))}
-            </ul>
-          </section>
-        )}
-
-        {/* The idea quiz: after the idea content, before the previous/next links. */}
-        <div data-slot="idea-quiz" className="mt-12">
-          {quiz && (
-            <Quiz
-              quiz={quizView(quiz)}
-              title="Check your understanding"
-              headingId="idea-quiz"
-              refPanels={Object.fromEntries(
-                quiz.questions.map((q) => [
-                  q.id,
-                  <PassageReader
-                    key={q.id}
-                    refs={[q.ref]}
-                    idPrefix={`${quiz.id}-${q.id}`}
-                  />,
-                ]),
-              )}
-            />
-          )}
-        </div>
-      </article>
-
-      {facts.length > 0 && (
-        <div className="mt-12 max-w-3xl">
-          <DidYouKnowCard facts={facts} />
-        </div>
-      )}
+      <IdeaReading
+        book={book}
+        idea={idea}
+        afterTitle={<PathBridge idea={idea.id} />}
+      />
 
       <nav
         aria-label="Ideas in this book"

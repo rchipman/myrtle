@@ -605,23 +605,23 @@
   .book-page {
     padding: var(--space-6);
   }
-  /* The gutter: each page darkens a little toward the fold. */
+  /* The gutter: each page darkens a little toward the fold. Ink is the dark
+     on parchment, but light in ink mode, where the deeper page colour is the
+     shadow instead. */
+  .book-spread {
+    --fold: color-mix(in srgb, var(--ink) 7%, transparent);
+  }
+  [data-theme="ink"] .book-spread {
+    --fold: color-mix(in srgb, var(--page) 85%, transparent);
+  }
   .book-page-left {
     transform-origin: right center;
-    background: linear-gradient(
-      to left,
-      color-mix(in srgb, var(--ink) 7%, transparent),
-      transparent 3rem
-    );
+    background: linear-gradient(to left, var(--fold), transparent 3rem);
   }
   .book-page-right {
     border-top: 0;
     border-left: 1px solid var(--rule);
-    background: linear-gradient(
-      to right,
-      color-mix(in srgb, var(--ink) 7%, transparent),
-      transparent 3rem
-    );
+    background: linear-gradient(to right, var(--fold), transparent 3rem);
   }
 }
 @keyframes book-rise {
@@ -683,4 +683,11 @@
     ),
     var(--surface-sunken);
   box-shadow: inset 0 0 0 1px var(--rule);
+}
+
+/* Back from focus mode (/read/genesis#idea-…): the idea you were reading. */
+[data-here] > .idea-row,
+:target > .idea-row {
+  background: color-mix(in srgb, var(--surface-sunken) 80%, transparent);
+  box-shadow: inset 3px 0 0 var(--ink);
 }

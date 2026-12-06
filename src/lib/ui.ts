@@ -13,3 +13,10 @@ export const CARD =
 
 /** A clickable card: lifts 2px to shadow-lift on hover (200ms). */
 export const CARD_LINK = `${CARD} block transition duration-200 hover:shadow-lift motion-safe:hover:-translate-y-0.5 motion-reduce:transition-none`;
+
+/** The main action in a focus-mode bottom bar (Start reading, Next). */
+export const FOCUS_PRIMARY =
+  "inline-flex min-h-11 items-center gap-2 rounded-pill border border-ink bg-ink px-5 type-ui-label text-on-ink shadow-raised transition duration-200 hover:bg-ink/85 hover:shadow-lift focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus motion-reduce:transition-none";
+/** A quiet action beside it (previous, contents). */
+export const FOCUS_QUIET =
+  "inline-flex min-h-11 items-center gap-2 rounded-pill px-3 type-ui-label text-ink-muted hover:bg-ink/5 hover:text-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus";
