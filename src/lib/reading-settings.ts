@@ -25,7 +25,7 @@ export type ReadingSettings = {
   leading: (typeof LEADINGS)[number];
   measure: (typeof MEASURES)[number];
   align: (typeof ALIGNS)[number];
-  /** "paged" is stored and exposed as data-read-layout; the paged view itself is a follow-up. */
+  /** Exposed as data-read-layout; "paged" shows idea cards one at a time on wide screens too. */
   layout: (typeof LAYOUTS)[number];
   /** For Then & Now (modern vs. ancient units). Stored only, for now. */
   units: (typeof UNITS)[number];
