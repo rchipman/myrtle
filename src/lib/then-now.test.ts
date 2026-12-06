@@ -38,6 +38,10 @@ describe("findTerms", () => {
     expect(marked("Joseph is sold for twenty shekels of silver.")).toBe(
       "Joseph is sold for twenty [shekels→shekel] of silver.",
     );
+    // `**` emphasis markers don't break a unit's count.
+    expect(marked("sold for **twenty shekels** of silver.")).toBe(
+      "sold for **twenty [shekels→shekel]** of silver.",
+    );
     expect(marked("Then a scribe, an expert in the law, asks.")).toBe(
       "Then a [scribe→scribe], an expert in the law, asks.",
     );

@@ -28,6 +28,7 @@ import {
   type Tags,
 } from "../../src/lib/content/schema";
 import { lintProse } from "../../src/lib/content/style";
+import { emphasisBalanced, emphasisPhrases } from "../../src/lib/emphasis";
 import { sessionStatus } from "../../src/lib/progress/path";
 import { ERAS } from "../../src/lib/story";
 
@@ -153,7 +154,28 @@ export function validate(
         `${path}.text`,
         `not verbatim ${q.translation} ${q.ref}; first mismatch near “${bad.slice(0, 60)}”`,
       );
+    q.speech?.forEach((s, i) => {
+      if (!q.text.includes(s.text))
+        err(
+          file,
+          `${path}.speech.${i}.text`,
+          `“${s.text.slice(0, 60)}” is not an exact excerpt of the quote text`,
+        );
+    });
   };
+  /** `**key phrase**` emphasis: markers in pairs, short phrases. */
+  const emphasis = (file: string, path: string, paragraphs: string[]) =>
+    paragraphs.forEach((p, i) => {
+      if (!emphasisBalanced(p))
+        err(file, `${path}.${i}`, "unbalanced ** emphasis marker");
+      for (const phrase of emphasisPhrases(p))
+        if (phrase.trim().split(/\s+/).length > 8)
+          warn(
+            file,
+            `${path}.${i}`,
+            `bold phrase is long; keep it to a few words: “${phrase.slice(0, 40)}”`,
+          );
+    });
   const prose = (file: string, path: string, paragraphs: string[]) => {
     for (const i of lintProse(paragraphs))
       issues.push({
@@ -288,6 +310,10 @@ export function validate(
     tags(k.file, k.tags);
     prose(k.file, "body", k.body);
     if (k.deeper.length) prose(k.file, "deeper", k.deeper);
+    emphasis(k.file, "body", k.body);
+    emphasis(k.file, "deeper", k.deeper);
+    if ([...k.body, ...k.deeper].flatMap(emphasisPhrases).length > 1)
+      warn(k.file, "body", "more than one bold phrase; bold one key phrase");
     if (!k.card) {
       if (k.status !== "draft")
         warn(k.file, "card", "an approved idea should have a collectible card");

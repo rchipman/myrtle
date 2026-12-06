@@ -2,6 +2,8 @@
  * Style lint for original prose (docs/STYLE_GUIDE.md): paragraph length,
  * approximate reading level, and phrasings that overstate certainty.
  */
+import { stripEmphasis } from "../emphasis";
+
 export const MAX_PARAGRAPH_WORDS = 90;
 export const MAX_GRADE = 10.5;
 
@@ -87,7 +89,9 @@ export type StyleIssue = {
   excerpt?: string;
 };
 
-export function lintParagraph(p: string): StyleIssue[] {
+/** Lints a paragraph as the reader sees it: `**emphasis**` markers don't count. */
+export function lintParagraph(marked: string): StyleIssue[] {
+  const p = stripEmphasis(marked);
   const out: StyleIssue[] = [];
   const n = words(p).length;
   if (n > MAX_PARAGRAPH_WORDS)
@@ -112,7 +116,7 @@ export function lintParagraph(p: string): StyleIssue[] {
 
 export function lintProse(paragraphs: string[]): StyleIssue[] {
   const out = paragraphs.flatMap(lintParagraph);
-  const g = gradeLevel(paragraphs.join(" "));
+  const g = gradeLevel(stripEmphasis(paragraphs.join(" ")));
   if (g > MAX_GRADE)
     out.push({
       message: `reading level ≈ grade ${g.toFixed(1)} (aim for 8–10)`,
