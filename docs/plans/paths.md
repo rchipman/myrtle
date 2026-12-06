@@ -168,7 +168,13 @@ events with path 2. Myths to label: that Christmas was simply a pagan
 festival renamed (debated, both views shown), that Nicaea set the date of
 Christmas (it didn't).
 
-## Open questions for Rob
+## Decided (Rob, 2026-12-06)
+
+- About 16 stops: trim the 21 to the strongest links.
+- Its key ideas are filed under their books, as the Christmas path's are, so Read gains them.
+- Pictures: existing Myrtle art where it fits, the feathered empty slot elsewhere; no new art until Rob says go.
+
+## Earlier open questions (now decided)
 
 - 21 stops, two paths, or about 16?
 - Where its ideas live: filed under their books (`content/books/isaiah/...`),
