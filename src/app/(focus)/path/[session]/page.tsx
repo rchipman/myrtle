@@ -230,7 +230,8 @@ export default async function Page({ params }: PageProps<"/path/[session]">) {
       label: "Where we are",
       title: eraLabel(session.era),
       backdrop: opening,
-      content: (
+      quietTitle: true,
+      lead: (
         <>
           {session.picture ? (
             <OutsidePicture
@@ -238,7 +239,6 @@ export default async function Page({ params }: PageProps<"/path/[session]">) {
               aspect="aspect-[16/9]"
               preload
               sizes="(min-width: 42rem) 42rem, 100vw"
-              className="mb-(--space-5)"
             />
           ) : (
             scene && (
@@ -248,10 +248,14 @@ export default async function Page({ params }: PageProps<"/path/[session]">) {
                 caption={false}
                 preload
                 sizes="(min-width: 42rem) 42rem, 100vw"
-                className="mb-(--space-5) overflow-hidden rounded-md"
+                className="overflow-hidden rounded-md"
               />
             )
           )}
+        </>
+      ),
+      content: (
+        <>
           <div className="prose-myrtle">
             <DropCapParagraph level="illuminated">
               {session.recap}
@@ -429,7 +433,7 @@ export default async function Page({ params }: PageProps<"/path/[session]">) {
             overline={
               <>
                 <span>
-                  {path.title} · Session {n} of {total} ·{" "}
+                  Session {n} of {total} · {eraLabel(session.era)} ·{" "}
                   {session.link && `${linkLabel(session.link)} · `}about{" "}
                   {session.minutes} minutes
                 </span>

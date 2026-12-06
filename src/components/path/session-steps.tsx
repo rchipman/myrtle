@@ -20,6 +20,10 @@ export type SessionStep = {
   mark?: ReactNode;
   /** A quiet link in the middle of the footer, e.g. to the full idea. */
   foot?: ReactNode;
+  /** On the first step: a picture above the session's title. */
+  lead?: ReactNode;
+  /** The heading is for screen readers only (the session's title says it). */
+  quietTitle?: boolean;
   content: ReactNode;
   /** A picture to show faint behind the card on a wider screen; a step
    * without one keeps the picture before it. */
@@ -226,6 +230,9 @@ export function SessionSteps({
       }
     >
       <div className="mx-auto max-w-2xl px-5 pb-10 sm:px-7 md:px-0">
+        {index === 0 && steps[0].lead && (
+          <div className="pt-(--space-3)">{steps[0].lead}</div>
+        )}
         <header className="pt-(--space-3)">
           {index === 0 && (
             <p className="flex flex-wrap items-center gap-x-2 gap-y-1 type-ui-overline text-ink-muted">
@@ -235,9 +242,7 @@ export function SessionSteps({
           <h1
             className={cn(
               "text-balance",
-              index === 0
-                ? "mt-(--space-1) type-headline-m md:type-headline-l"
-                : "sr-only",
+              index === 0 ? "mt-(--space-1) type-headline-m" : "sr-only",
             )}
           >
             {title}
@@ -257,7 +262,11 @@ export function SessionSteps({
             data-step
             hidden={i !== index}
             aria-labelledby={`${s.id}-h`}
-            className={cn("step-in", index === 0 && "pt-(--space-4)")}
+            className={cn(
+              "step-in",
+              index === 0 &&
+                (s.quietTitle ? "pt-(--space-2)" : "pt-(--space-4)"),
+            )}
           >
             <h2
               id={`${s.id}-h`}
@@ -265,11 +274,16 @@ export function SessionSteps({
                 headings.current[i] = el;
               }}
               tabIndex={-1}
-              className="type-headline-m text-balance outline-none"
+              className={cn(
+                "type-headline-m text-balance outline-none",
+                s.quietTitle && "sr-only",
+              )}
             >
               {s.title}
             </h2>
-            <div className="mt-(--space-5)">{s.content}</div>
+            <div className={s.quietTitle ? undefined : "mt-(--space-5)"}>
+              {s.content}
+            </div>
           </section>
         ))}
         <p aria-live="polite" className="sr-only">
