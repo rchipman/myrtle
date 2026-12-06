@@ -44,16 +44,16 @@
     },
     {
       "id": "q4",
-      "prompt": "Which statement is true about how the traditions read the Fall?",
+      "prompt": "According to Genesis 3:17-19, what does God tell the man will happen to the ground?",
       "choices": [
-        "All traditions teach exactly the same thing",
-        "Catholic, Orthodox, Protestant and Jewish readers differ on what is inherited",
-        "Only Jewish readers think Adam is mentioned",
-        "No tradition reads it as a serious event"
+        "It will be cursed, and he will eat from it through toil",
+        "It will give food without any work",
+        "It will be taken away from him",
+        "It will be given to the animals"
       ],
-      "answer": 1,
-      "explanation": "Genesis 3 describes the disobedience, but the traditions differ on how its effects pass to later people.",
-      "ref": "Gen 3:1-24"
+      "answer": 0,
+      "explanation": "Genesis 3:17 says the ground is cursed because of the man, and through toil he will eat of it all his life.",
+      "ref": "Gen 3:17-19"
     }
   ],
   "status": "draft"

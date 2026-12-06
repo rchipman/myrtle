@@ -6,7 +6,7 @@
   "order": 10,
   "title": "From Ruth to David, and to Matthew's family tree",
   "body": [
-    "The book ends with a family tree. Obed was the father of Jesse, and Jesse was the father of David. That makes Ruth, a woman from Moab, the great-grandmother of Israel's greatest king. The list begins with Perez, the son of Tamar and Judah, and names ten people down to David.",
+    "The book ends with a family tree. Obed was the father of Jesse, and Jesse was the father of David. That makes Ruth, a woman from Moab, the great-grandmother of King David. The list begins with Perez, the son of Tamar and Judah, and names ten people down to David.",
     "Many readers think this ending is the point. A small story about loyalty in a hard time turns out to matter for the whole nation. Deuteronomy 23:3 bars Moabites from the assembly of the LORD, yet this Moabite woman ends up in the royal line. Jewish tradition reads that ban as covering Moabite men only.",
     "Matthew's Gospel carries the line further. In its list of Jesus's ancestors it says “Boaz the father of Obed by Ruth” (Matthew 1:5). Ruth is one of five women Matthew names. Christians read the list as placing Jesus in David's line."
   ],
@@ -42,17 +42,28 @@
       "text": "Readers explain Matthew's choice of women in different ways.",
       "certainty": "debated",
       "refs": ["Matt 1:1-17"],
-      "sources": ["crossway-guthrie-family-history"],
+      "sources": [
+        "crossway-guthrie-family-history",
+        "wikipedia-genealogy-of-jesus"
+      ],
       "positions": [
         {
           "label": "God's blessing reaches outsiders",
-          "text": "Matthew names women from outside Israel, such as Ruth the Moabite, to show that God's promises were never limited by blood.",
-          "sources": ["crossway-guthrie-family-history"]
+          "text": "Matthew names women from outside Israel, such as Ruth the Moabite, to show that God's promises were never limited by blood. Some, such as the NIV Cultural Backgrounds Study Bible, see a link with Gentiles as the common thread.",
+          "sources": [
+            "crossway-guthrie-family-history",
+            "wikipedia-genealogy-of-jesus"
+          ]
         },
         {
           "label": "Preparing for Mary",
           "text": "The women's unusual and irregular circumstances prepare readers for the unusual circumstances of Mary's pregnancy.",
           "sources": ["crossway-guthrie-family-history"]
+        },
+        {
+          "label": "The known women in David's line",
+          "text": "John Nolland suggests simply that these were the women already known to be attached to David's family tree, as in the Book of Ruth.",
+          "sources": ["wikipedia-genealogy-of-jesus"]
         }
       ]
     },

@@ -55,7 +55,10 @@
       "sources": [
         "wikipedia-eucharistic-theology",
         "ccc-eucharist",
-        "oca-holy-eucharist"
+        "oca-holy-eucharist",
+        "augsburg-confession-10",
+        "wcf-ch-29",
+        "lifeway-bfm-article-7"
       ],
       "positions": [
         {
@@ -69,14 +72,22 @@
           "sources": ["oca-holy-eucharist"]
         },
         {
-          "label": "Lutheran and Reformed",
-          "text": "Lutherans teach that Christ's body and blood are present 'in, with and under' the elements. Reformed churches teach a spiritual presence received through faith.",
-          "sources": ["wikipedia-eucharistic-theology"]
+          "label": "Lutheran",
+          "text": "The Augsburg Confession teaches that the body and blood of Christ are truly present and are given to those who eat the Lord's Supper. Lutherans often say Christ is present 'in, with and under' the bread and wine.",
+          "sources": [
+            "augsburg-confession-10",
+            "wikipedia-eucharistic-theology"
+          ]
+        },
+        {
+          "label": "Reformed",
+          "text": "The Westminster Confession rejects transubstantiation and teaches that Christ's body and blood are present not bodily but 'really, but spiritually' to the faith of believers.",
+          "sources": ["wcf-ch-29", "wikipedia-eucharistic-theology"]
         },
         {
           "label": "Memorial",
-          "text": "Some Protestants, following Zwingli, see the bread and wine as symbols that commemorate Christ's death.",
-          "sources": ["wikipedia-eucharistic-theology"]
+          "text": "Some Protestants, following Zwingli, see the bread and wine as symbols that commemorate Christ's death. The Southern Baptist Baptist Faith and Message calls the Lord's Supper a symbolic act in which the church remembers Christ's death and looks for his return.",
+          "sources": ["lifeway-bfm-article-7", "wikipedia-eucharistic-theology"]
         }
       ]
     }

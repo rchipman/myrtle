@@ -52,22 +52,35 @@
     {
       "text": "Christian traditions describe the relation of the kingdom to the church and the future in different ways.",
       "certainty": "debated",
-      "sources": ["wikipedia-kingdom-of-god-christianity"],
+      "sources": [
+        "wikipedia-kingdom-of-god-christianity",
+        "dominus-iesus",
+        "ccc-kingdom-and-return",
+        "oca-kingdom-of-god",
+        "wcf-ch-25"
+      ],
       "positions": [
         {
           "label": "Catholic",
-          "text": "The Vatican document Dominus Iesus says the kingdom cannot be separated from Christ or from the church.",
-          "sources": ["wikipedia-kingdom-of-god-christianity"]
+          "text": "The Vatican document Dominus Iesus says the kingdom cannot be separated from Christ or from the church. The Catechism calls the Church on earth “the seed and the beginning” of the kingdom.",
+          "sources": [
+            "dominus-iesus",
+            "ccc-kingdom-and-return",
+            "wikipedia-kingdom-of-god-christianity"
+          ]
         },
         {
           "label": "Orthodox",
-          "text": "Orthodox Christians hold that the kingdom is present within the church and reaches believers through their life in it.",
-          "sources": ["wikipedia-kingdom-of-god-christianity"]
+          "text": "Orthodox Christians hold that the kingdom is present within the church and reaches believers through their life in it. An Orthodox Church in America text calls the Church the kingdom of God on earth, and says spiritual life is life in the kingdom already now.",
+          "sources": [
+            "oca-kingdom-of-god",
+            "wikipedia-kingdom-of-god-christianity"
+          ]
         },
         {
           "label": "Protestant",
-          "text": "Protestant views vary, from equating the kingdom with the church to seeing it as a future event.",
-          "sources": ["wikipedia-kingdom-of-god-christianity"]
+          "text": "Protestant views vary, from equating the kingdom with the church to seeing it as a future event. The Westminster Confession, for example, calls the visible church “the kingdom of the Lord Jesus Christ”.",
+          "sources": ["wcf-ch-25", "wikipedia-kingdom-of-god-christianity"]
         }
       ]
     }

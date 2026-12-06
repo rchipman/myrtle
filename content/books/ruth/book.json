@@ -2,7 +2,7 @@
   "id": "ruth",
   "osis": "Ruth",
   "title": "Ruth",
-  "bigIdea": "In a dark time, ordinary loyalty and kindness carry a foreign widow into Israel's story, and into the family line of its greatest king.",
+  "bigIdea": "In a dark time, ordinary loyalty and kindness carry a foreign widow into Israel's story, and into the family line of King David.",
   "genre": "history",
   "context": {
     "author": {
@@ -18,12 +18,21 @@
     "date": {
       "text": "When the book was written is debated.",
       "certainty": "debated",
-      "sources": ["wikipedia-book-of-ruth", "talmud-bava-batra-14b"],
+      "sources": [
+        "wikipedia-book-of-ruth",
+        "talmud-bava-batra-14b",
+        "asbury-ruth-date"
+      ],
       "positions": [
         {
           "label": "Traditional",
           "text": "Written by Samuel, not long after the events it tells, around the 11th century BC.",
           "sources": ["talmud-bava-batra-14b"]
+        },
+        {
+          "label": "Monarchy period",
+          "text": "Some scholars, such as Edward Campbell, argue from the book's language that it was written before the exile, in the time of Israel's kings.",
+          "sources": ["asbury-ruth-date"]
         },
         {
           "label": "Persian period",
@@ -36,7 +45,11 @@
   "storyPlace": "conquest-judges",
   "readingMinutes": 10,
   "arcs": [
-    { "id": "empty", "title": "Leaving Moab with nothing", "range": "Ruth 1" },
+    {
+      "id": "empty",
+      "title": "Leaving Moab with nothing",
+      "range": "Ruth 1"
+    },
     {
       "id": "gleaning",
       "title": "Gleaning in Boaz's field",

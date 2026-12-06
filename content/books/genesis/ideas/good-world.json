@@ -10,7 +10,7 @@
     "The chapter makes a few large claims. One God made everything. The world is not an accident or a battlefield. Every person carries real worth. It does not read like a science textbook, and readers have taken it in different ways."
   ],
   "deeper": [
-    "Readers take Genesis 1 in several ways. Some read the six days as ordinary days. Some read them as long ages. Others read the days as a literary frame that arranges creation by theme, not by clock. Many in each group share the belief that God is the maker. This page does not rank them.",
+    "Readers take Genesis 1 in several ways. Some, such as Answers in Genesis, read the six days as ordinary days. Some, such as Reasons to Believe, read them as long ages. Others read the days as a literary frame, arranged by theme. John Walton reads the chapter as God setting up the world as his temple. The Catholic Catechism calls the six days a symbolic picture, and the Jewish commentator Rashi says the first verse does not set out the order of creation. This page does not rank them.",
     "Chapter 2 gives a second account, where God forms a man from the dust and plants a garden. Many readers see two angles on one story: the first looks at the whole cosmos, the second at people in a garden. Babylonian texts such as the Enuma Elish also begin with order coming out of chaos, but they speak of many gods. Genesis speaks of one."
   ],
   "quotes": [
@@ -48,24 +48,46 @@
       "sources": ["wikipedia-book-of-genesis"]
     },
     {
-      "text": "How to read the six days of Genesis 1 is debated among readers who hold it as Scripture.",
+      "text": "The six days of Genesis 1 are read in different ways, both among Christians and by Jewish readers.",
       "certainty": "debated",
-      "sources": ["gospel-coalition-genesis-1-2"],
+      "sources": [
+        "gospel-coalition-genesis-1-2",
+        "aig-six-literal-days",
+        "rtb-days-of-creation",
+        "leithart-walton-genesis-1",
+        "ccc-creation-days",
+        "rashi-genesis-1-1"
+      ],
       "positions": [
         {
           "label": "Ordinary days",
-          "text": "The six days are normal days with no gaps between them. This is often called the young-earth view.",
-          "sources": ["gospel-coalition-genesis-1-2"]
+          "text": "The six days are ordinary days of about 24 hours, with no gaps between them. This is often called the young-earth view, and it is held by groups such as Answers in Genesis.",
+          "sources": ["aig-six-literal-days", "gospel-coalition-genesis-1-2"]
         },
         {
           "label": "Long periods",
-          "text": "The days are long ages, akin to geologic ages, so Genesis can sit alongside an old earth (the day-age view).",
-          "sources": ["gospel-coalition-genesis-1-2"]
+          "text": "The days are long but finite ages, so Genesis can sit alongside an old earth. This day-age view is held by groups such as Reasons to Believe.",
+          "sources": ["rtb-days-of-creation", "gospel-coalition-genesis-1-2"]
         },
         {
           "label": "Literary framework",
-          "text": "The structure of days is a literary framework and implies no particular chronology: days 1–3 form, days 4–6 fill.",
+          "text": "The structure of days is a literary framework and implies no particular chronology: days 1–3 form, days 4–6 fill. Vern Poythress lists it among evangelical readings.",
           "sources": ["gospel-coalition-genesis-1-2"]
+        },
+        {
+          "label": "Cosmic temple",
+          "text": "John Walton reads Genesis 1 against its ancient Near Eastern setting, as God ordering the world and giving things their roles, with the cosmos as his temple.",
+          "sources": ["leithart-walton-genesis-1"]
+        },
+        {
+          "label": "Symbolic days (Catholic teaching)",
+          "text": "The Catechism says Scripture presents the Creator's work symbolically as six days of work and a seventh of rest, and that the text teaches truths revealed for our salvation.",
+          "sources": ["ccc-creation-days"]
+        },
+        {
+          "label": "Not a sequence (Rashi)",
+          "text": "The medieval Jewish commentator Rashi says the opening verse does not intend to teach the order in which things were created.",
+          "sources": ["rashi-genesis-1-1"]
         }
       ]
     },

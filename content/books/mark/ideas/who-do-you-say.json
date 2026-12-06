@@ -57,22 +57,27 @@
     {
       "text": "Christian traditions read Peter's role differently.",
       "certainty": "debated",
-      "sources": ["wikipedia-primacy-of-peter"],
+      "sources": [
+        "wikipedia-primacy-of-peter",
+        "ccc-peter-primacy",
+        "oca-kishkovsky-primacy",
+        "treatise-power-primacy"
+      ],
       "positions": [
         {
           "label": "Catholic",
-          "text": "Peter's primacy among the Twelve is the basis for the primacy of the bishop of Rome, which Catholics hold Christ instituted in Peter.",
-          "sources": ["wikipedia-primacy-of-peter"]
+          "text": "Peter's primacy among the Twelve is the basis for the primacy of the bishop of Rome, which Catholics hold Christ instituted in Peter. The Catechism says the Lord made Simon alone the “rock” of his Church, and that the Pope, as Peter's successor, has full and universal power over the whole Church.",
+          "sources": ["wikipedia-primacy-of-peter", "ccc-peter-primacy"]
         },
         {
           "label": "Orthodox",
-          "text": "Peter is honored as a leading apostle, but his primacy is generally understood as one of honor, not of jurisdiction over other bishops.",
-          "sources": ["wikipedia-primacy-of-peter"]
+          "text": "Peter is honored as a leading apostle, but his primacy is generally understood as one of honor, not of jurisdiction over other bishops. An Orthodox Church in America statement says the Orthodox have long agreed that the bishop of Rome holds a primacy of honor in an undivided church, and that for them unity comes before primacy.",
+          "sources": ["wikipedia-primacy-of-peter", "oca-kishkovsky-primacy"]
         },
         {
           "label": "Protestant",
-          "text": "Many Protestants read 'rock' as Peter's confession of faith or as Christ. Some accept that it means Peter, but deny any line of successors.",
-          "sources": ["wikipedia-primacy-of-peter"]
+          "text": "Many Protestants read 'rock' as Peter's confession of faith or as Christ. Some accept that it means Peter, but deny any line of successors. The Lutheran Treatise on the Power and Primacy of the Pope says the Church is built not on the authority of a man but on the confession Peter made.",
+          "sources": ["wikipedia-primacy-of-peter", "treatise-power-primacy"]
         }
       ]
     }

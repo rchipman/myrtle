@@ -35,22 +35,30 @@
     {
       "text": "Christian traditions understand the 'ransom' of Jesus' death in different ways.",
       "certainty": "debated",
-      "sources": ["wikipedia-atonement-in-christianity"],
+      "sources": [
+        "wikipedia-atonement-in-christianity",
+        "oca-redemption",
+        "ccc-redemptive-death",
+        "wcf-ch-8"
+      ],
       "positions": [
         {
           "label": "Ransom and victory",
-          "text": "Christ frees humanity from sin, death and the power of evil. This view dominated the first thousand years of Christian thought and is emphasized in Eastern Orthodoxy.",
-          "sources": ["wikipedia-atonement-in-christianity"]
+          "text": "Christ frees humanity from sin, death and the power of evil. This view dominated the first thousand years of Christian thought and is emphasized in Eastern Orthodoxy. An Orthodox Church in America text treats “ransom” as a picture, not a payment made to the Father or to the devil.",
+          "sources": ["wikipedia-atonement-in-christianity", "oca-redemption"]
         },
         {
           "label": "Satisfaction",
-          "text": "Anselm of Canterbury, in the 11th century, taught that Christ's death repays the honor humanity owed to God. Catholic theology has drawn on this idea.",
-          "sources": ["wikipedia-atonement-in-christianity"]
+          "text": "Anselm of Canterbury, in the 11th century, taught that Christ's death repays the honor humanity owed to God. Catholic theology has drawn on this idea. The Catechism says Jesus “made satisfaction for our sins to the Father”.",
+          "sources": [
+            "wikipedia-atonement-in-christianity",
+            "ccc-redemptive-death"
+          ]
         },
         {
           "label": "Penal substitution",
-          "text": "Many Protestants hold that Christ took on himself the penalty for sin, in humanity's place.",
-          "sources": ["wikipedia-atonement-in-christianity"]
+          "text": "Many Protestants hold that Christ took on himself the penalty for sin, in humanity's place. The Westminster Confession says Christ, by his obedience and sacrifice, “fully satisfied the justice of his Father”.",
+          "sources": ["wikipedia-atonement-in-christianity", "wcf-ch-8"]
         }
       ]
     }

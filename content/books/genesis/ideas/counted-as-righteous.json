@@ -11,6 +11,7 @@
   ],
   "deeper": [
     "Paul quotes Genesis 15:6 in Romans 4 to say that Abraham was counted righteous by trust, before the law of Moses. James quotes it in James 2 and says Abraham's faith was working together with his actions. Traditions weigh these passages differently. Lutheran and Reformed Christians stress faith alone, with works as its fruit. Catholic and Orthodox Christians link faith and works more closely.",
+    "Jewish readers have their own debates. The verb for “believed” shares a root with emunah, which means trust or faithfulness. Rashi says God counted Abram's trust to him as merit. Ramban reads it the other way round: Abram counted God's promise as an act of God's own righteousness, sure to be kept.",
     "The ritual with the animals matches a practice that Jeremiah 34 describes, where those who made a covenant passed between the halves of a cut calf. Here only the flaming torch and firepot pass between the pieces, which some readers take as a sign that God alone binds himself to the promise."
   ],
   "quotes": [
@@ -55,19 +56,36 @@
     {
       "text": "How faith and works relate in Abraham's case is read differently by Christian traditions.",
       "certainty": "debated",
-      "sources": ["wikipedia-justification-theology"],
+      "sources": [
+        "augsburg-confession-4",
+        "ccc-justification",
+        "ccc-merit",
+        "wikipedia-justification-theology"
+      ],
       "positions": [
         {
           "label": "Faith alone",
-          "text": "Lutheran and Reformed traditions teach that justification comes by faith alone, with good works as the fruit of it.",
-          "sources": ["wikipedia-justification-theology"]
+          "text": "The Lutheran Augsburg Confession teaches that people are justified freely for Christ's sake through faith, not by their own merits or works. Lutheran and Reformed traditions see good works as the fruit of that faith.",
+          "sources": [
+            "augsburg-confession-4",
+            "wikipedia-justification-theology"
+          ]
         },
         {
           "label": "Faith and works together",
-          "text": "Catholic teaching holds that faith without works is dead and that works perfect faith. Orthodox theology says faith must express itself in love and works.",
-          "sources": ["wikipedia-justification-theology"]
+          "text": "The Catholic Catechism teaches that justification makes a person inwardly just, and that good works done in grace have merit, a merit owed first to God's grace. Orthodox theology says faith must express itself in love and works.",
+          "sources": [
+            "ccc-justification",
+            "ccc-merit",
+            "wikipedia-justification-theology"
+          ]
         }
       ]
+    },
+    {
+      "text": "Jewish commentators differ on Genesis 15:6. Rashi says God counted Abram's faith to him as merit. Ramban says Abram counted God's promise as God's righteousness, which would not be withdrawn.",
+      "certainty": "tradition",
+      "sources": ["rashi-genesis-15-6", "ramban-genesis-15-6"]
     }
   ],
   "tags": {

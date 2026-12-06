@@ -12,9 +12,21 @@
       "sources": ["sefaria-ruth-hebrew"]
     },
     {
-      "text": "Hesed is usually understood as loyal love given freely, without obligation or expectation of return.",
-      "certainty": "consensus",
-      "sources": ["hartman-zion-hesed"]
+      "text": "Writers describe hesed in different ways: as kindness given freely beyond duty, or as loyal love within a covenant bond.",
+      "certainty": "debated",
+      "sources": ["hartman-zion-hesed", "wikipedia-chesed"],
+      "positions": [
+        {
+          "label": "Freely given",
+          "text": "Noam Zion describes hesed as loyal love given freely, without obligation or expectation of return. A person of hesed goes beyond what is normally required.",
+          "sources": ["hartman-zion-hesed", "wikipedia-chesed"]
+        },
+        {
+          "label": "Covenant loyalty",
+          "text": "Others stress its link to covenant. The political theorist Daniel Elazar said it means something like “loving covenant obligation”.",
+          "sources": ["wikipedia-chesed"]
+        }
+      ]
     }
   ],
   "tags": {
