@@ -1,6 +1,6 @@
 "use client";
 
-import type { ReactNode } from "react";
+import type { ElementType, ReactNode } from "react";
 import { cn } from "@/lib/cn";
 import { surfaceProps } from "@/lib/reading-settings";
 import { useReadingSettingsOrNull } from "@/lib/use-reading-settings";
@@ -16,18 +16,20 @@ import { useReadingSettingsOrNull } from "@/lib/use-reading-settings";
  */
 export function ReadingSurface({
   children,
+  as: Tag = "div",
   className,
 }: {
   children: ReactNode;
+  as?: ElementType;
   className?: string;
 }) {
   const settings = useReadingSettingsOrNull();
   return (
-    <div
+    <Tag
       className={cn(className)}
       {...(settings ? surfaceProps(settings) : undefined)}
     >
       {children}
-    </div>
+    </Tag>
   );
 }

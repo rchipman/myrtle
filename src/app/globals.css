@@ -69,6 +69,14 @@
   margin-top: 0.9em;
 }
 
+/* ---------- Passage translation switch ----------
+ * Two radio buttons choose BSB or KJV with no JavaScript: the unchecked
+ * translation is hidden. See src/components/myrtle/passage-reader.tsx. */
+.passage-switch:has(input[value="KJV"]:checked) [data-tr="BSB"],
+.passage-switch:has(input[value="BSB"]:checked) [data-tr="KJV"] {
+  display: none;
+}
+
 /* ---------- Drop caps ----------
  * The letter stays live text, floated to span three lines. (`initial-letter`
  * was tried; browser support and metrics were too uneven to rely on.) Sizes
