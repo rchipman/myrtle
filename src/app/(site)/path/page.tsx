@@ -9,19 +9,10 @@ import {
 } from "@/components/path/path-overview";
 import { visiblePath } from "@/lib/content/paths";
 import { cardFaces } from "@/lib/content/site-content";
-import { allScenes } from "@/lib/scenes";
+import { eraSceneId as eraScene } from "@/lib/scenes";
 import { ERAS } from "@/lib/story";
 
 export const metadata: Metadata = { title: "The Path" };
-
-/** The scene that heads each era's sessions; else the era's first scene. */
-const ERA_SCENE: Record<string, string> = {
-  creation: "scene-creation",
-  patriarchs: "scene-abraham",
-  jesus: "scene-sermon-mount",
-};
-const eraScene = (era: string) =>
-  ERA_SCENE[era] ?? allScenes().find((sc) => sc.era === era)?.id;
 
 /**
  * The guided path: every session, grouped by era and marked from the reader's

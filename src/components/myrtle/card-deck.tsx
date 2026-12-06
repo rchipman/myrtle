@@ -35,6 +35,7 @@ export function CardDeck({
   label: string;
   className?: string;
 }) {
+  const root = useRef<HTMLElement>(null);
   const track = useRef<HTMLDivElement>(null);
   const [index, setIndex] = useState(0);
   const [announce, setAnnounce] = useState("");
@@ -132,11 +133,33 @@ export function CardDeck({
     go(next, !onButton);
   };
 
+  // An outer frame (a Path session's Continue / Back) can turn the cards: it
+  // sends "deck-go" (detail +1 or -1) and hears "deck-change" with the place.
+  useEffect(() => {
+    const el = root.current;
+    if (!el) return;
+    el.dataset.deckIndex = String(index);
+    el.dataset.deckTotal = String(total);
+    el.dispatchEvent(
+      new CustomEvent("deck-change", {
+        bubbles: true,
+        detail: { index, total },
+      }),
+    );
+    const onGo = (e: Event) => {
+      const to = index + Number((e as CustomEvent<number>).detail);
+      if (to >= 0 && to < total) go(to, false);
+    };
+    el.addEventListener("deck-go", onGo);
+    return () => el.removeEventListener("deck-go", onGo);
+  }, [index, total, go]);
+
   const atStart = index === 0;
   const atEnd = index === total - 1;
 
   return (
     <section
+      ref={root}
       aria-label={label}
       aria-roledescription="card deck"
       className={cn("idea-deck", className)}

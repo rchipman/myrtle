@@ -316,7 +316,7 @@
   }
 }
 @media (width >= 48rem) {
-  [data-read-layout="paged"] .idea-deck-track {
+  :is([data-read-layout="paged"], .session-focus) .idea-deck-track {
     flex-direction: row;
     gap: 1.5rem;
     overflow-x: auto;
@@ -327,14 +327,36 @@
     scrollbar-width: none;
     padding-bottom: 0.75rem;
   }
-  [data-read-layout="paged"] .idea-deck-track > * {
+  :is([data-read-layout="paged"], .session-focus) .idea-deck-track > * {
     flex: 0 0 100%;
     min-width: 0;
     scroll-snap-align: start;
     scroll-snap-stop: always;
   }
-  [data-read-layout="paged"] .idea-deck-controls {
+  :is([data-read-layout="paged"], .session-focus) .idea-deck-controls {
     display: flex;
+  }
+}
+
+/* In a Path session the session's own Back / Continue turn the cards, so the
+ * deck keeps only its progress dots (swipe and arrow keys still work). */
+.session-focus .idea-deck-controls {
+  justify-content: center;
+}
+.session-focus [data-deck-button] {
+  display: none;
+}
+
+/* A Path session step coming in (session-steps.tsx). */
+@keyframes step-in {
+  from {
+    opacity: 0;
+    transform: translateY(0.5rem);
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .step-in:not([hidden]) {
+    animation: step-in 280ms ease-out;
   }
 }
 

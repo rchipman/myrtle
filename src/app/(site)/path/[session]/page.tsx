@@ -14,10 +14,13 @@ import {
   SessionCheck,
   SessionFrame,
   SessionStatus,
-  StepNav,
   type ReviewPoolItem,
-  type Step,
 } from "@/components/path/session-parts";
+import {
+  SessionSteps,
+  type SessionStep,
+} from "@/components/path/session-steps";
+import { SceneVignette } from "@/components/myrtle/scene";
 import { formatRef, isValidRef } from "@/lib/bible/reference";
 import { ideaCardArt } from "@/lib/card-art";
 import { displayFace } from "@/lib/card-faces";
@@ -38,6 +41,7 @@ import {
   visibleFacts,
 } from "@/lib/content/site-content";
 import { questionKey } from "@/lib/progress/rules";
+import { eraSceneId } from "@/lib/scenes";
 import { ERAS } from "@/lib/story";
 import { CARD } from "@/lib/ui";
 import { cn } from "@/lib/cn";
@@ -73,38 +77,6 @@ export const instant = false;
 
 const eraLabel = (id: string) => ERAS.find((e) => e.id === id)?.label ?? id;
 const refLabel = (r: string) => (isValidRef(r) ? formatRef(r) : r);
-
-/** A step: an anchored section with a numbered overline and its own heading. */
-function StepSection({
-  id,
-  n,
-  label,
-  title,
-  children,
-}: {
-  id: string;
-  n: number;
-  label: string;
-  title: string;
-  children: React.ReactNode;
-}) {
-  return (
-    <section
-      id={id}
-      data-step
-      aria-labelledby={`${id}-h`}
-      className="scroll-mt-20 border-t border-rule pt-(--space-6)"
-    >
-      <p className="type-ui-overline text-ink-muted">
-        Step {n} · {label}
-      </p>
-      <h2 id={`${id}-h`} className="mt-(--space-1) type-headline-s">
-        {title}
-      </h2>
-      <div className="mt-(--space-5)">{children}</div>
-    </section>
-  );
-}
 
 export default async function Page({ params }: PageProps<"/path/[session]">) {
   const found = find((await params).session);
@@ -186,122 +158,73 @@ export default async function Page({ params }: PageProps<"/path/[session]">) {
     minutes: nextSession.minutes,
   };
 
-  const steps: Array<Step & { title: string }> = [
-    { id: "where", label: "Where we are", title: eraLabel(session.era) },
+  const scene = eraSceneId(session.era);
+  const steps: SessionStep[] = [
     {
-      id: "read",
-      label: "Read",
-      title: ideas.length === 1 ? "One key idea" : `${ideas.length} key ideas`,
+      id: "where",
+      label: "Where we are",
+      title: eraLabel(session.era),
+      content: (
+        <>
+          {scene && (
+            <SceneVignette
+              id={scene}
+              variant="band"
+              caption={false}
+              preload
+              sizes="(min-width: 42rem) 42rem, 100vw"
+              className="mb-(--space-5) overflow-hidden rounded-md"
+            />
+          )}
+          <div className="prose-myrtle">
+            <DropCapParagraph level="illuminated">
+              {session.recap}
+            </DropCapParagraph>
+          </div>
+        </>
+      ),
     },
+    ...ideas.map((k, i): SessionStep => ({
+      id: `read-${i + 1}`,
+      label: ideas.length > 1 ? `Read ${i + 1}` : "Read",
+      title: k.title,
+      kicker: (
+        <>
+          <span>
+            Read · idea {i + 1} of {ideas.length} · {k.bookTitle}
+          </span>
+          <ReadMark idea={k.id} />
+        </>
+      ),
+      content: (
+        <>
+          <ReadTracker idea={k.id} book={k.book}>
+            <IdeaCards
+              idea={k}
+              idPrefix={`${session.id}-${k.id}`}
+              art={ideaCardArt(k.book, k.id, taggedEntities(k.tags))}
+              sources={sourcesById(claimSourceIds(k.claims))}
+              nested
+            />
+          </ReadTracker>
+          <p className="mt-(--space-3) type-ui-caption">
+            <Link
+              href={`/read/${k.book}/${k.id}`}
+              className="text-ink underline decoration-rule-strong underline-offset-4 hover:decoration-ink"
+            >
+              Open the full idea in {k.bookTitle}
+            </Link>
+          </p>
+        </>
+      ),
+    })),
     ...(seeIt
-      ? [{ id: "see-it", label: "See it", title: "Where it happened" }]
-      : []),
-    ...(fact || entityView
       ? [
           {
-            id: "spotlight",
-            label: "Spotlight",
-            title: fact ? "Did you know?" : entityView!.name,
-          },
-        ]
-      : []),
-    ...(quizzes.length || faces.length
-      ? [{ id: "check", label: "Check", title: "Check your understanding" }]
-      : []),
-    { id: "reflect", label: "Reflect", title: "A moment to reflect" },
-    {
-      id: "next",
-      label: "Next",
-      title: next ? "What comes next" : "The end of the path",
-    },
-  ];
-  const step = (id: string) => {
-    const i = steps.findIndex((s) => s.id === id);
-    return { id, n: i + 1, label: steps[i].label, title: steps[i].title };
-  };
-
-  return (
-    <SessionFrame session={session.id} n={n} title={session.title}>
-      <div className="pb-16">
-        <nav aria-label="Breadcrumb" className="type-ui-caption text-ink-muted">
-          <Link
-            href="/path"
-            className="underline decoration-rule-strong underline-offset-4 hover:text-ink hover:decoration-ink"
-          >
-            {path.title}
-          </Link>{" "}
-          <span aria-hidden>/</span> Session {n}
-        </nav>
-        <header className="mt-(--space-4) max-w-3xl">
-          <p className="flex flex-wrap items-center gap-x-2 gap-y-1 type-ui-overline text-ink-muted">
-            <span>
-              Session {n} of {total} · about {session.minutes} minutes
-            </span>
-            {path.status === "draft" && <DraftTag />}
-          </p>
-          <h1 className="mt-(--space-1) type-headline-l text-balance">
-            {session.title}
-          </h1>
-          <p className="mt-(--space-2) min-h-6">
-            <SessionStatus session={session.id} />
-          </p>
-        </header>
-
-        <div className="sticky top-0 z-30 mt-(--space-5)">
-          <StepNav steps={steps.map(({ id, label }) => ({ id, label }))} />
-        </div>
-
-        <div className="mt-(--space-6) max-w-3xl space-y-(--space-8)">
-          <StepSection {...step("where")}>
-            <div className="prose-myrtle">
-              <DropCapParagraph level="illuminated">
-                {session.recap}
-              </DropCapParagraph>
-            </div>
-          </StepSection>
-
-          <StepSection {...step("read")}>
-            <div className="space-y-(--space-8)">
-              {ideas.map((k, i) => (
-                <article key={k.id} aria-labelledby={`idea-${k.id}`}>
-                  <p className="flex flex-wrap items-center gap-x-2 gap-y-1 type-ui-overline text-ink-muted">
-                    <span>
-                      {i + 1} of {ideas.length} · {k.bookTitle}
-                    </span>
-                    <ReadMark idea={k.id} />
-                  </p>
-                  <h3
-                    id={`idea-${k.id}`}
-                    className="mt-(--space-1) font-reading text-2xl leading-snug font-medium"
-                  >
-                    {k.title}
-                  </h3>
-                  <ReadTracker idea={k.id} book={k.book}>
-                    <IdeaCards
-                      className="mt-(--space-4)"
-                      idea={k}
-                      idPrefix={`${session.id}-${k.id}`}
-                      art={ideaCardArt(k.book, k.id, taggedEntities(k.tags))}
-                      sources={sourcesById(claimSourceIds(k.claims))}
-                      preloadFirst={i === 0}
-                      nested
-                    />
-                  </ReadTracker>
-                  <p className="mt-(--space-3) type-ui-caption">
-                    <Link
-                      href={`/read/${k.book}/${k.id}`}
-                      className="text-ink underline decoration-rule-strong underline-offset-4 hover:decoration-ink"
-                    >
-                      Open the full idea in {k.bookTitle}
-                    </Link>
-                  </p>
-                </article>
-              ))}
-            </div>
-          </StepSection>
-
-          {seeIt && (
-            <StepSection {...step("see-it")}>
+            id: "see-it",
+            label: "See it",
+            title: "Where it happened",
+            content: (
               <div className={cn(CARD, "space-y-(--space-4)")}>
                 <p className="font-reading text-lg leading-relaxed">
                   {seeIt.caption}
@@ -324,65 +247,109 @@ export default async function Page({ params }: PageProps<"/path/[session]">) {
                   The map for this opens with the Atlas.
                 </p>
               </div>
-            </StepSection>
-          )}
-
-          {(fact || entityView) && (
-            <StepSection {...step("spotlight")}>
-              {fact ? (
-                <FactSpotlight view={factView(fact)} />
-              ) : (
-                <div className={CARD}>
-                  <p className="type-ui-overline text-ink-muted">
-                    {entityView!.kind === "theme"
-                      ? "A theme to follow"
-                      : `A ${entityView!.kind} to know`}
-                  </p>
-                  <p className="mt-(--space-2) font-reading text-lg leading-relaxed">
-                    {entityView!.summary}
-                  </p>
-                  <p className="mt-(--space-3)">
-                    <EntityChip entity={entityView!} size="sm" />
-                  </p>
-                </div>
-              )}
-            </StepSection>
-          )}
-
-          {(quizzes.length > 0 || faces.length > 0) && (
-            <StepSection {...step("check")}>
+            ),
+          },
+        ]
+      : []),
+    ...(fact || entityView
+      ? [
+          {
+            id: "spotlight",
+            label: "Spotlight",
+            title: fact ? "Did you know?" : entityView!.name,
+            content: fact ? (
+              <FactSpotlight view={factView(fact)} />
+            ) : (
+              <div className={CARD}>
+                <p className="type-ui-overline text-ink-muted">
+                  {entityView!.kind === "theme"
+                    ? "A theme to follow"
+                    : `A ${entityView!.kind} to know`}
+                </p>
+                <p className="mt-(--space-2) font-reading text-lg leading-relaxed">
+                  {entityView!.summary}
+                </p>
+                <p className="mt-(--space-3)">
+                  <EntityChip entity={entityView!} size="sm" />
+                </p>
+              </div>
+            ),
+          },
+        ]
+      : []),
+    ...(quizzes.length || faces.length
+      ? [
+          {
+            id: "check",
+            label: "Check",
+            title: "Check your understanding",
+            content: (
               <SessionCheck
                 session={session.id}
                 quizzes={quizzes}
                 pool={pool}
                 faces={faces}
               />
-            </StepSection>
-          )}
+            ),
+          },
+        ]
+      : []),
+    {
+      id: "reflect",
+      label: "Reflect",
+      title: "A moment to reflect",
+      content: (
+        <>
+          <p className="mb-(--space-4) type-ui-caption text-ink-muted">
+            Optional. Write as much or as little as you like.
+          </p>
+          <Reflection
+            session={session.id}
+            prompt={
+              session.reflect ?? "What stayed with you from this session?"
+            }
+          />
+        </>
+      ),
+    },
+    {
+      id: "next",
+      label: "Next",
+      title: next ? "What comes next" : "The end of the path",
+      content: (
+        <NextStep
+          session={session.id}
+          next={next ?? null}
+          data={{
+            catalog: journeyCatalog(),
+            stations: journeyStations(),
+            awards: journeyAwards(),
+          }}
+        />
+      ),
+    },
+  ];
 
-          <StepSection {...step("reflect")}>
-            <p className="mb-(--space-4) type-ui-caption text-ink-muted">
-              Optional. Write as much or as little as you like.
-            </p>
-            <Reflection
-              session={session.id}
-              prompt={
-                session.reflect ?? "What stayed with you from this session?"
-              }
-            />
-          </StepSection>
-
-          <StepSection {...step("next")}>
-            <NextStep
-              session={session.id}
-              next={next ?? null}
-              data={{
-                catalog: journeyCatalog(),
-                stations: journeyStations(),
-                awards: journeyAwards(),
-              }}
-            />
-          </StepSection>
+  return (
+    <SessionFrame session={session.id} n={n} title={session.title}>
+      <div className="pb-16">
+        <header className="mx-auto max-w-2xl">
+          <p className="flex flex-wrap items-center gap-x-2 gap-y-1 type-ui-overline text-ink-muted">
+            <span>
+              {path.title} · Session {n} of {total} · about {session.minutes}{" "}
+              minutes
+            </span>
+            {path.status === "draft" && <DraftTag />}
+          </p>
+          <h1 className="mt-(--space-1) type-headline-m text-balance md:type-headline-l">
+            {session.title}
+          </h1>
+          <p className="mt-(--space-1) min-h-6">
+            <SessionStatus session={session.id} />
+          </p>
+        </header>
+        <div className="mt-(--space-4)">
+          <SessionSteps steps={steps} backHref="/path" backLabel={path.title} />
         </div>
       </div>
     </SessionFrame>

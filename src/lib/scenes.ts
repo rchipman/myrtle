@@ -28,6 +28,16 @@ export function scenesForEra(era: EraId): SceneAsset[] {
   return allScenes().filter((s) => s.era === era);
 }
 
+/** The scene that heads an era on the Path: a chosen one, else its first. */
+const ERA_LEAD: Partial<Record<string, string>> = {
+  creation: "scene-creation",
+  patriarchs: "scene-abraham",
+  jesus: "scene-sermon-mount",
+};
+export function eraSceneId(era: string): string | undefined {
+  return ERA_LEAD[era] ?? allScenes().find((s) => s.era === era)?.id;
+}
+
 export function sceneSrc(id: string) {
   return `/art/scenes/${id}.webp`;
 }

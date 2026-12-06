@@ -39,8 +39,6 @@ import { usePathProgress } from "./path-context";
 import { CARD } from "@/lib/ui";
 import { cn } from "@/lib/cn";
 
-export type Step = { id: string; label: string };
-
 /** "two questions", "one idea": small counts in words, as the copy reads. */
 const SMALL = [
   "no",
@@ -57,66 +55,6 @@ const SMALL = [
 const count = (n: number, one: string, many: string) =>
   `${n < SMALL.length ? SMALL[n] : countWord(n)} ${n === 1 ? one : many}`;
 const capital = (s: string) => s.charAt(0).toUpperCase() + s.slice(1);
-
-/* ---------- the step indicator ---------- */
-
-/**
- * The session's steps as anchor links, with the step in view marked
- * (aria-current="step"). Sticky under the header so the way around is always
- * one tap away.
- */
-export function StepNav({ steps }: { steps: Step[] }) {
-  const [here, setHere] = useState(steps[0]?.id);
-  useEffect(() => {
-    if (typeof IntersectionObserver === "undefined") return;
-    const seen = new Map<string, boolean>();
-    const io = new IntersectionObserver(
-      (entries) => {
-        for (const e of entries) seen.set(e.target.id, e.isIntersecting);
-        const first = steps.find((s) => seen.get(s.id));
-        if (first) setHere(first.id);
-      },
-      { rootMargin: "-20% 0px -55% 0px" },
-    );
-    for (const s of steps) {
-      const el = document.getElementById(s.id);
-      if (el) io.observe(el);
-    }
-    return () => io.disconnect();
-  }, [steps]);
-  return (
-    <nav
-      aria-label="Steps in this session"
-      className="-mx-6 border-b border-rule bg-page/95 px-6 backdrop-blur-sm md:-mx-12 md:px-12 lg:mx-0 lg:px-0"
-    >
-      <ol className="flex gap-1 overflow-x-auto py-2 [scrollbar-width:none]">
-        {steps.map((s, i) => (
-          <li key={s.id} className="shrink-0">
-            <a
-              href={`#${s.id}`}
-              aria-current={here === s.id ? "step" : undefined}
-              className={cn(
-                "flex min-h-11 items-center gap-2 rounded-pill px-3 type-ui-caption whitespace-nowrap text-ink-muted hover:bg-ink/5 hover:text-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus",
-                here === s.id && "bg-ink/5 font-medium text-ink",
-              )}
-            >
-              <span
-                aria-hidden
-                className={cn(
-                  "grid size-6 place-items-center rounded-full border text-[0.75rem] tabular-nums",
-                  here === s.id ? "border-ink" : "border-rule-strong",
-                )}
-              >
-                {i + 1}
-              </span>
-              {s.label}
-            </a>
-          </li>
-        ))}
-      </ol>
-    </nav>
-  );
-}
 
 /* ---------- the way back ---------- */
 
