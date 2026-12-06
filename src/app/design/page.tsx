@@ -26,7 +26,10 @@ import { allPortraits } from "@/lib/art";
 import { allScenes } from "@/lib/scenes";
 import { fallbackPortrait } from "@/lib/card-art";
 import { claimSourceIds } from "@/lib/content/read";
+import { CollectibleCard } from "@/components/progress/collectible-card";
+import { displayFace } from "@/lib/card-faces";
 import {
+  cardFaces,
   sourcesById,
   taggedEntities,
   visibleIdeas,
@@ -491,6 +494,16 @@ export default function DesignPage() {
         </Section>
 
         <Section
+          id="cards"
+          title="Collectible cards"
+          note="Face: art, book and arc, title, summary and verse. The gilt edge strengthens with each review the card comes through (0, 1, 3 shown); a card ready for practice carries a quiet ink dot, never red. Back: a ruled card with its title and an invitation."
+        >
+          <Both>
+            <CardSpecimens />
+          </Both>
+        </Section>
+
+        <Section
           id="map"
           title="Map pins"
           note="Mock basemap from the --map-* tokens. The real Atlas (MapLibre) arrives in M3."
@@ -514,5 +527,31 @@ export default function DesignPage() {
         </Section>
       </div>
     </main>
+  );
+}
+
+function CardSpecimens() {
+  const faces = cardFaces().map(displayFace);
+  const withArt = faces.find((f) => f.image) ?? faces[0];
+  const plain = faces.find((f) => !f.image && f !== withArt) ?? faces[1];
+  const other = faces.find((f) => f !== withArt && f !== plain) ?? faces[2];
+  if (!withArt) return <p className="font-ui text-sm">No card faces yet.</p>;
+  return (
+    <div className="grid gap-4 md:grid-cols-2">
+      <CollectibleCard face={withArt} collected strength={0} heading="h4" />
+      {plain && (
+        <CollectibleCard face={plain} collected strength={1} heading="h4" />
+      )}
+      {other && (
+        <CollectibleCard
+          face={other}
+          collected
+          strength={3}
+          practice
+          heading="h4"
+        />
+      )}
+      {plain && <CollectibleCard face={plain} collected={false} heading="h4" />}
+    </div>
   );
 }
