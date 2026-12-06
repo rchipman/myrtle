@@ -13,6 +13,7 @@
  *   content/art/books.json               BookArtManifest (opened-book pictures)
  *   content/art/chapters.json            ChapterArtManifest (outside pictures for chapters)
  *   content/did-you-know/<id>.json       DidYouKnow
+ *   content/echoes/<id>.json             Echo (modern media asides)
  *   content/reference/<id>.json          ThenNow
  *   content/paths/<id>.json              Path
  *   content/journeys/<id>.json           Journey (Atlas routes)
@@ -35,6 +36,7 @@ import {
   type BookArtImage,
   type CardTile,
   DidYouKnow,
+  Echo,
   Entity,
   KeyIdea,
   Path,
@@ -72,6 +74,7 @@ export type Content = {
   bookArt: Located<{ book: string; slots: BookArtManifest["books"][string] }>[];
   chapterArt: Located<{ chapter: string; image: BookArtImage }>[];
   facts: Located<DidYouKnow>[];
+  echoes: Located<Echo>[];
   reference: Located<ThenNow>[];
   paths: Located<Path>[];
   journeys: Located<Journey>[];
@@ -106,6 +109,7 @@ export function loadContent(root = join(process.cwd(), "content")): {
     bookArt: [],
     chapterArt: [],
     facts: [],
+    echoes: [],
     reference: [],
     paths: [],
     journeys: [],
@@ -237,6 +241,13 @@ export function loadContent(root = join(process.cwd(), "content")): {
     if (!f) continue;
     idMatchesFile(file, f.id);
     content.facts.push({ ...f, file: rel(file) });
+  }
+
+  for (const file of jsonFiles(join(root, "echoes"))) {
+    const e = read(file, Echo);
+    if (!e) continue;
+    idMatchesFile(file, e.id);
+    content.echoes.push({ ...e, file: rel(file) });
   }
 
   for (const file of jsonFiles(join(root, "reference"))) {

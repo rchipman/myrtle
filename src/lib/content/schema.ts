@@ -408,6 +408,45 @@ export const DidYouKnow = z.object({
 });
 export type DidYouKnow = z.infer<typeof DidYouKnow>;
 
+export const ECHO_KINDS = [
+  "film",
+  "tv",
+  "novel",
+  "song",
+  "music",
+  "comic",
+  "play",
+  "game",
+] as const;
+
+/** How a work echoes the passage: it retells it, quotes it, takes its name from it, or runs parallel to it without saying so. */
+export const ECHO_LINKS = ["retells", "quotes", "named", "parallel"] as const;
+
+/**
+ * An echo (content/echoes/<id>.json): a neat aside on where a passage shows
+ * up in modern media and entertainment, the Bethlehem boys in Legend of the
+ * Seeker or Linus reading Luke 2. Shown beside the chapters it echoes. Only
+ * when it can be sourced: the claim cites what the work does, and a
+ * "parallel" says plainly that the work itself does not claim the link.
+ */
+export const Echo = z.object({
+  id: Id,
+  work: z.object({
+    title: z.string().min(1),
+    kind: z.enum(ECHO_KINDS),
+    year: z.number().int().min(1000),
+    /** Who made it: author, director, songwriter. */
+    by: z.string().min(2).optional(),
+  }),
+  link: z.enum(ECHO_LINKS),
+  /** The passages it echoes; it shows beside each of their chapters. */
+  refs: z.array(Ref).min(1),
+  /** The aside itself, one to three sentences, sourced. */
+  claim: Claim,
+  status: Status,
+});
+export type Echo = z.infer<typeof Echo>;
+
 // ---------- Then & Now ----------
 
 export const THEN_NOW_KINDS = [

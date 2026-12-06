@@ -9,6 +9,7 @@ import type {
   CastMember,
   ChapterLink,
   ChapterLinks,
+  EchoView,
 } from "@/lib/content/chapter-links";
 import type { BookArtImage } from "@/lib/content/schema";
 
@@ -50,6 +51,60 @@ function Links({ links }: { links: ChapterLink[] }) {
               </span>
             )}
           </Link>
+        </li>
+      ))}
+    </ul>
+  );
+}
+
+const KIND_LABEL: Record<EchoView["work"]["kind"], string> = {
+  film: "Film",
+  tv: "TV series",
+  novel: "Novel",
+  song: "Song",
+  music: "Music",
+  comic: "Comic",
+  play: "Play",
+  game: "Game",
+};
+
+const LINK_LABEL: Record<EchoView["link"], string> = {
+  retells: "Retells it",
+  quotes: "Quotes it",
+  named: "Named for it",
+  parallel: "A parallel",
+};
+
+/** Asides on where the chapter turns up in films, books, songs and shows, each with its source. */
+function Echoes({ echoes }: { echoes: EchoView[] }) {
+  return (
+    <ul className="space-y-4">
+      {echoes.map((e) => (
+        <li key={e.id}>
+          <p className="type-ui-caption text-ink-muted">
+            {KIND_LABEL[e.work.kind]}, {e.work.year}
+            {e.work.by && <> · {e.work.by}</>} · {LINK_LABEL[e.link]}
+          </p>
+          <p className="type-headline-s text-ink">
+            <cite className="not-italic">{e.work.title}</cite>
+          </p>
+          <p className="mt-1 type-ui-caption text-ink-muted">{e.text}</p>
+          <p className="mt-1 type-ui-caption text-ink-muted">
+            Source:{" "}
+            {e.sources.map((s, i) => (
+              <span key={s.url}>
+                {i > 0 && "; "}
+                <a
+                  href={s.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="underline decoration-rule-strong underline-offset-2 hover:text-ink hover:decoration-ink"
+                >
+                  {s.title}
+                </a>
+              </span>
+            ))}
+          </p>
         </li>
       ))}
     </ul>
@@ -214,6 +269,11 @@ export function ChapterPanel({ links }: { links: ChapterLinks }) {
       {links.journeys.length > 0 && (
         <Section title="On the Atlas">
           <Links links={links.journeys} />
+        </Section>
+      )}
+      {links.echoes.length > 0 && (
+        <Section title="In films, books and songs">
+          <Echoes echoes={links.echoes} />
         </Section>
       )}
       {myrtle.length + links.sessions.length + links.journeys.length === 0 && (

@@ -65,6 +65,7 @@ export function validate(
   content.books.forEach((b) => unique("book", b.id, b.file));
   content.ideas.forEach((k) => unique("idea", k.id, k.file));
   content.facts.forEach((f) => unique("did-you-know", f.id, f.file));
+  content.echoes.forEach((e) => unique("echo", e.id, e.file));
   content.quizzes.forEach((q) => unique("quiz", q.id, q.file));
   content.reference.forEach((t) => unique("reference", t.id, t.file));
   content.paths.forEach((p) => unique("path", p.id, p.file));
@@ -411,6 +412,19 @@ export function validate(
       err(f.file, "reference", `unknown Then & Now entry "${f.reference}"`);
   }
 
+  // ---- echoes in modern media: sourced, and passages that parse
+  for (const e of content.echoes) {
+    if (e.claim.certainty === "scripture")
+      err(
+        e.file,
+        "claim.certainty",
+        "an echo is a claim about the work: cite a source, not scripture",
+      );
+    claim(e.file, "claim", e.claim);
+    e.refs.forEach((r, i) => ref(e.file, `refs.${i}`, r));
+    prose(e.file, "claim.text", [e.claim.text]);
+  }
+
   // ---- quizzes
   for (const q of content.quizzes) {
     if (!books.has(q.book)) err(q.file, "book", `unknown book "${q.book}"`);
@@ -741,13 +755,14 @@ function main() {
     console.log(
       `${i.level === "error" ? "✗" : "!"} ${i.file}${i.path ? ` [${i.path}]` : ""}: ${i.message}`,
     );
-  const counts = `${content.sources.length} sources, ${content.entities.length} entities, ${content.books.length} books, ${content.ideas.length} key ideas, ${content.quizzes.length} quizzes, ${content.reference.length} Then & Now entries, ${content.paths.length} paths, ${content.journeys.length} journeys, ${content.deepDives.length} deep dives, ${content.stations.length} journey stations, ${content.awards.length} awards`;
+  const counts = `${content.sources.length} sources, ${content.entities.length} entities, ${content.books.length} books, ${content.ideas.length} key ideas, ${content.quizzes.length} quizzes, ${content.reference.length} Then & Now entries, ${content.echoes.length} echoes, ${content.paths.length} paths, ${content.journeys.length} journeys, ${content.deepDives.length} deep dives, ${content.stations.length} journey stations, ${content.awards.length} awards`;
   const drafts = [
     ...content.entities,
     ...content.books,
     ...content.ideas,
     ...content.quizzes,
     ...content.facts,
+    ...content.echoes,
     ...content.reference,
     ...content.paths,
     ...content.journeys,

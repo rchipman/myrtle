@@ -31,6 +31,15 @@ describe("chapterLinks", () => {
     expect(g22.map?.id).toBe("moriah");
   });
 
+  it("lists sourced echoes in modern media, oldest first", () => {
+    const m2 = chapterLinks("Matt", 2).echoes.map((e) => e.id);
+    expect(m2).toEqual(["ben-hur-magi", "legend-of-the-seeker-firstborn"]);
+    const seeker = chapterLinks("Matt", 2).echoes[1];
+    expect(seeker.link).toBe("parallel");
+    expect(seeker.sources[0].url).toMatch(/^https:\/\/en.wikipedia.org/);
+    expect(chapterLinks("Gen", 23).echoes).toEqual([]);
+  });
+
   it("cites an outside picture where there is no painted scene", () => {
     const g22 = chapterLinks("Gen", 22);
     expect(g22.media?.src).toBe("/art/chapters/gen-22.webp");

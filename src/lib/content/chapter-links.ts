@@ -21,9 +21,10 @@ import { allScenes } from "@/lib/scenes";
 import { chapterArt } from "@/lib/chapter-art";
 import { isVisible } from "./load";
 import { visiblePaths } from "./paths";
-import type { BookArtImage, Entity } from "./schema";
+import type { BookArtImage, Echo, Entity } from "./schema";
 import {
   getContent,
+  sourcesById,
   visibleBooks,
   visibleDives,
   visibleIdeas,
@@ -47,6 +48,15 @@ export type CastMember = {
   links: ChapterLink[];
 };
 
+/** An aside on where the chapter shows up in modern media, with its sources. */
+export type EchoView = {
+  id: string;
+  work: Echo["work"];
+  link: Echo["link"];
+  text: string;
+  sources: { title: string; url: string }[];
+};
+
 export type ChapterLinks = {
   people: CastMember[];
   places: CastMember[];
@@ -56,6 +66,8 @@ export type ChapterLinks = {
   sessions: ChapterLink[];
   /** Atlas journeys with a stop in this chapter. */
   journeys: ChapterLink[];
+  /** Where it echoes in films, books, songs and shows. */
+  echoes: EchoView[];
   /** The book's own page in Read, when we have written it. */
   book?: ChapterLink;
   /** A painted scene of this chapter, where we have one. */
@@ -196,6 +208,21 @@ export function chapterLinks(osis: string, chapter: number): ChapterLinks {
           ];
     });
 
+  // Echoes in modern media, oldest work first.
+  const echoes: EchoView[] = getContent()
+    .echoes.filter((e) => isVisible(e) && e.refs.some(touches))
+    .sort((a, b) => a.work.year - b.work.year)
+    .map((e) => ({
+      id: e.id,
+      work: e.work,
+      link: e.link,
+      text: e.claim.text,
+      sources: sourcesById(e.claim.sources).map((s) => ({
+        title: s.publisher ? `${s.title} (${s.publisher})` : s.title,
+        url: s.url,
+      })),
+    }));
+
   const scene = allScenes().find((s) => s.refs.some(touches))?.id;
   const media = scene ? undefined : chapterArt(osis, chapter);
   let map: LocatorPlace | undefined;
@@ -220,6 +247,7 @@ export function chapterLinks(osis: string, chapter: number): ChapterLinks {
     ideas,
     sessions,
     journeys,
+    echoes,
     ...(book && { book }),
   };
 }
