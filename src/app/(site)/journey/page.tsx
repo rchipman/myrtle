@@ -1,5 +1,8 @@
 import type { Metadata } from "next";
+import { displayFace } from "@/lib/card-faces";
 import {
+  cardFaces,
+  cardTitles,
   journeyAwards,
   journeyCatalog,
   journeyStations,
@@ -45,8 +48,10 @@ export default function Page() {
         catalog: journeyCatalog(),
         stations: journeyStations(),
         awards: journeyAwards(),
+        cardTitles: cardTitles(),
       }}
       review={review}
+      faces={cardFaces().map(displayFace)}
     />
   );
 }

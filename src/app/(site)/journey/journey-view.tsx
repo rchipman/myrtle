@@ -1,6 +1,6 @@
 "use client";
 import { Check, Flame } from "lucide-react";
-import { useRef, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { Button, ButtonLink } from "@/components/myrtle/button";
 import {
   CollectionShelf,
@@ -19,13 +19,15 @@ import {
 import { formatRef, isValidRef } from "@/lib/bible/reference";
 import type { Award } from "@/lib/content/schema";
 import { addDays, localDay, weekStart, type Day } from "@/lib/progress/dates";
+import { CollectibleCard } from "@/components/progress/collectible-card";
+import type { CardFaceDisplay } from "@/lib/card-faces";
 import { useJourney, type JourneyData } from "@/lib/progress/hooks";
+import { journeySummary } from "@/lib/progress/milestones";
 import { parseImportFile, type ImportResult } from "@/lib/progress/model";
 import {
   awardProgress,
   questionKey,
   reachedKeys,
-  summarize,
   XP,
 } from "@/lib/progress/rules";
 import {
@@ -56,11 +58,21 @@ const quoteView = (q: NonNullable<Award["quote"]>) => ({
 export function JourneyView({
   data,
   review,
+  faces,
 }: {
   data: JourneyData;
   review: Record<string, ReviewQuestion>;
+  faces: CardFaceDisplay[];
 }) {
   const j = useJourney(data);
+  const ready = j !== null;
+
+  // The sections render after hydration, so a link to "#cards" lands here
+  // before its target exists: scroll once they are in.
+  useEffect(() => {
+    if (!ready || !location.hash) return;
+    document.getElementById(location.hash.slice(1))?.scrollIntoView();
+  }, [ready]);
 
   return (
     <div className="pb-16">
@@ -83,6 +95,7 @@ export function JourneyView({
           <Where j={j} />
           <Road j={j} data={data} />
           <ReviewNow j={j} review={review} />
+          <Cards j={j} faces={faces} />
           <Books j={j} />
           <Streak j={j} />
           <Awards j={j} data={data} />
@@ -138,7 +151,15 @@ function Where({ j }: { j: Journey }) {
           {pos.next ? (
             <div className="mt-4 font-ui">
               <p className="text-sm">
-                {pos.toNext} XP to <strong>{pos.next.place}</strong>
+                {j.waiting && pos.toNext === 0 ? (
+                  <>
+                    You have the XP for <strong>{pos.next.place}</strong>
+                  </>
+                ) : (
+                  <>
+                    {pos.toNext} XP to <strong>{pos.next.place}</strong>
+                  </>
+                )}
               </p>
               <Bar
                 percent={pos.along}
@@ -150,6 +171,7 @@ function Where({ j }: { j: Journey }) {
               You&apos;ve reached the last station. The road goes on.
             </p>
           )}
+          <GateNotice j={j} />
           <Disclosure title="How XP is earned" className="mt-4">
             <XpTable j={j} />
           </Disclosure>
@@ -179,6 +201,7 @@ function XpTable({ j }: { j: Journey }) {
     ["Review answered right when due", `${XP.review}`, j.xp.reviews],
     ["Each day you read or answer", `${XP.activeDay}`, j.xp.days],
     ["Finishing a book's key ideas", `${XP.bookComplete}`, j.xp.books],
+    ["Passing a milestone review", `${XP.milestone}`, j.xp.milestones],
   ];
   return (
     <table className="w-full font-ui text-sm">
@@ -213,6 +236,30 @@ function Bar({ percent, label }: { percent: number; label: string }) {
       className="mt-2 h-1.5 overflow-hidden rounded-full bg-rule"
     >
       <div className="h-full bg-ink" style={{ width: `${percent}%` }} />
+    </div>
+  );
+}
+
+/**
+ * A gentle word by the station when a milestone review is waiting. It never
+ * blocks anything: reading, quizzes and collecting cards carry on regardless.
+ */
+function GateNotice({ j }: { j: Journey }) {
+  if (!j.waiting && j.pending.length === 0) return null;
+  return (
+    <div
+      role="note"
+      aria-labelledby="gate-notice"
+      className="mt-4 rounded-md border border-rule-strong bg-surface-sunken p-4 font-ui"
+    >
+      <p id="gate-notice" className="text-sm leading-relaxed">
+        {j.waiting
+          ? "Your next stop is ready. A short review of your cards opens the way."
+          : "A short review of your cards is ready whenever you are."}
+      </p>
+      <ButtonLink href="/journey/review" variant="secondary" className="mt-3">
+        Review your cards
+      </ButtonLink>
     </div>
   );
 }
@@ -317,6 +364,64 @@ function ReviewNow({
           </ol>
         </>
       )}
+    </section>
+  );
+}
+
+/* ---------- cards ---------- */
+
+function Cards({ j, faces }: { j: Journey; faces: CardFaceDisplay[] }) {
+  if (faces.length === 0) return null;
+  const standing = new Map(j.cards.map((c) => [c.idea, c]));
+  const books: Array<{ id: string; title: string; faces: CardFaceDisplay[] }> =
+    [];
+  for (const f of faces) {
+    const b = books.at(-1);
+    if (b && b.id === f.book) b.faces.push(f);
+    else books.push({ id: f.book, title: f.bookTitle, faces: [f] });
+  }
+  const n = j.collectedCount;
+  return (
+    <section aria-labelledby="cards">
+      <RuledHeading id="cards">Cards</RuledHeading>
+      <p className="mt-6 max-w-2xl font-ui">
+        {n === 0
+          ? "Answer the questions at the end of a key idea to collect its card."
+          : n === 1
+            ? "You've collected your first card."
+            : `You've collected ${n} cards.`}{" "}
+        <span className="text-ink-muted">
+          Each review you come through gilds a card&apos;s edge a little more.
+        </span>
+      </p>
+      <div className="mt-6 space-y-10">
+        {books.map((b) => (
+          <section key={b.id} aria-labelledby={`cards-${b.id}`}>
+            <h3
+              id={`cards-${b.id}`}
+              className="font-reading text-2xl leading-tight"
+            >
+              {b.title}
+            </h3>
+            <ul className="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-3 2xl:grid-cols-4">
+              {b.faces.map((f) => {
+                const c = standing.get(f.idea);
+                return (
+                  <li key={f.idea}>
+                    <CollectibleCard
+                      face={f}
+                      collected={!!c}
+                      strength={c?.strength}
+                      practice={c?.practice}
+                      heading="h4"
+                    />
+                  </li>
+                );
+              })}
+            </ul>
+          </section>
+        ))}
+      </div>
     </section>
   );
 }
@@ -543,7 +648,13 @@ function YourData({ data }: { data: JourneyData }) {
     // What the imported file had already reached isn't celebrated again.
     const s = getProgress();
     const today = localDay(Date.now());
-    const sum = summarize(s, data.catalog, data.stations, data.awards, today);
+    const sum = journeySummary(
+      s,
+      data.catalog,
+      data.stations,
+      data.awards,
+      today,
+    );
     markSeen(reachedKeys(sum, data.stations));
     setPending(null);
     setMessage({
