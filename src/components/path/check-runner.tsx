@@ -51,11 +51,14 @@ export function CheckRunner({
   earlier,
   done,
   checkpoint,
+  session,
 }: {
   /** This session's questions, then any due from earlier sessions. */
   items: CheckItem[];
   /** How many of `items` (at the end) are from earlier sessions. */
   earlier: number;
+  /** The session: answers here count for it, apart from the books' quizzes. */
+  session: string;
   /** Shown when the last question is answered: the score and the cards. */
   done: (score: {
     right: number;
@@ -72,6 +75,7 @@ export function CheckRunner({
       earlier={earlier}
       done={done}
       checkpoint={checkpoint}
+      session={session}
       restart={() => setRound((r) => r + 1)}
     />
   );
@@ -82,12 +86,14 @@ function Round({
   earlier,
   done,
   checkpoint,
+  session,
   restart,
 }: {
   items: CheckItem[];
   earlier: number;
   done: Parameters<typeof CheckRunner>[0]["done"];
   checkpoint?: Checkpoint;
+  session: string;
   restart: () => void;
 }) {
   const root = useRef<HTMLDivElement>(null);
@@ -171,7 +177,7 @@ function Round({
             </p>
           )}
           <QuestionCard
-            quiz={t.quiz}
+            quiz={{ ...t.quiz, session }}
             question={t.question}
             keys={i === pos}
             bare

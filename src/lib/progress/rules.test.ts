@@ -542,7 +542,10 @@ describe("path awards", () => {
 
   it("is earned when every session is read and its cards collected", () => {
     const readOnly = state({
-      reads: [read("loyal", "2026-12-01"), read("glean", "2026-12-01")],
+      // Done inside the path's sessions: the book's own pages don't count.
+      reads: [read("loyal", "2026-12-01"), read("glean", "2026-12-01")].map(
+        (r) => ({ ...r, session: "s" }),
+      ),
     });
     const s1 = summarize(readOnly, withPath, [], [award], "2026-12-01");
     expect(s1.earned).toEqual([]);
@@ -552,7 +555,10 @@ describe("path awards", () => {
     });
     const done = state({
       ...readOnly,
-      answers: [ans("q1", true, "2026-12-01"), ans("q2", true, "2026-12-01")],
+      answers: [
+        ans("q1", true, "2026-12-01"),
+        ans("q2", true, "2026-12-01"),
+      ].map((x) => ({ ...x, session: "s" })),
     });
     const s2 = summarize(done, withPath, [], [award], "2026-12-01");
     expect(s2.earned.map((a) => a.id)).toEqual(["pilot-walked"]);

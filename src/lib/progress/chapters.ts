@@ -12,7 +12,7 @@
  *    (latest answers) and 80% or more on the test earns bronze, 90% silver,
  *    100% gold. The lower of the two decides.
  */
-import type { ProgressState } from "./model";
+import { bookSide, type ProgressState } from "./model";
 import { seeded } from "./milestone-review";
 import { latestAnswers, questionKey } from "./rules";
 
@@ -44,6 +44,7 @@ export function passedChapters(
   state: ProgressState,
   chapters: ChapterQuizRef[],
 ): Map<number, number> {
+  state = bookSide(state);
   const byKey = new Map<string, ChapterQuizRef>();
   for (const c of chapters)
     for (const q of c.questions) byKey.set(questionKey(c.quiz, q), c);
@@ -70,6 +71,7 @@ export function chapterQuestions(
   state: ProgressState,
   chapters: ChapterQuizRef[],
 ) {
+  state = bookSide(state);
   const latest = latestAnswers(state.answers);
   let answered = 0;
   let right = 0;

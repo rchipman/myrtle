@@ -42,7 +42,7 @@ import {
 import { Flower } from "@/components/myrtle/brand";
 import type { CloudItem, CloudKind, PathStop } from "@/lib/content/path-stops";
 import { useProgress } from "@/lib/progress/hooks";
-import { latestAnswers } from "@/lib/progress/rules";
+import { latestAnswers, sessionSide } from "@/lib/progress/rules";
 import { stopStates, type StopState } from "@/lib/progress/stops";
 import { cn } from "@/lib/cn";
 
@@ -144,8 +144,9 @@ export function PathJourney({
   const { onPointerMove, onPointerLeave } = usePointerLean(reduced);
 
   const { stops: states, current } = useMemo(() => {
-    const latest = latestAnswers(progress?.answers ?? []);
-    const read = new Set((progress?.reads ?? []).map((r) => r.idea));
+    const own = progress && sessionSide(progress);
+    const latest = latestAnswers(own?.answers ?? []);
+    const read = new Set((own?.reads ?? []).map((r) => r.idea));
     return stopStates(stops, latest, read);
   }, [progress, stops]);
 

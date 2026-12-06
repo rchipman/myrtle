@@ -271,7 +271,7 @@ export default async function Page({ params }: PageProps<"/path/[session]">) {
         quietTitle: true,
         backdrop: ideaArt(k),
         crumb: `Idea ${i + 1} of ${ideas.length} · ${k.bookTitle}`,
-        mark: <ReadMark idea={k.id} />,
+        mark: <ReadMark idea={k.id} session={session.id} />,
         foot: (
           <Link
             href={`/read/${k.book}/${k.id}`}
@@ -285,7 +285,7 @@ export default async function Page({ params }: PageProps<"/path/[session]">) {
         ),
         content: (
           <>
-            <ReadTracker idea={k.id} book={k.book}>
+            <ReadTracker idea={k.id} book={k.book} session={session.id}>
               <IdeaCards
                 idea={k}
                 idPrefix={`${session.id}-${k.id}`}

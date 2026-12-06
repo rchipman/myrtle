@@ -30,7 +30,13 @@ import {
 import type { Award, Station } from "@/lib/content/schema";
 import { BOOKS, bookSlug } from "@/lib/bible/books";
 import { addDays, daysBetween, weekStart, type Day } from "./dates";
-import type { AnswerRecord, ProgressState } from "./model";
+import {
+  bookSide,
+  sessionSide,
+  type AnswerRecord,
+  type ProgressState,
+} from "./model";
+export { bookSide, sessionSide };
 
 export const READ_CREDIT_SECONDS = 20;
 
@@ -227,6 +233,7 @@ export function quizScore(
   quiz: string,
   questionIds: string[],
 ): { answered: number; correct: number; total: number } {
+  state = bookSide(state);
   const latest = latestAnswers(state.answers);
   let answered = 0;
   let correct = 0;
@@ -256,6 +263,7 @@ export function diveProgress(
   state: ProgressState,
   catalog: Catalog,
 ): DiveProgress[] {
+  state = bookSide(state);
   const latest = latestAnswers(state.answers);
   return (catalog.dives ?? []).map((d) => {
     let right = 0;
@@ -301,6 +309,7 @@ export function bookProgress(
   state: ProgressState,
   catalog: Catalog,
 ): BookProgress[] {
+  state = bookSide(state);
   const read = new Set(state.reads.map((r) => r.idea));
   const latest = latestAnswers(state.answers);
   return catalog.books.map((b) => {
@@ -669,6 +678,7 @@ export function pathsDone(
   state: ProgressState,
   catalog: Catalog,
 ): Map<string, { done: number; total: number }> {
+  state = sessionSide(state);
   const read = new Set(state.reads.map((r) => r.idea));
   const got = new Set(collectedCards(state, catalog).map((c) => c.idea));
   return new Map(

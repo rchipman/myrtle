@@ -129,6 +129,7 @@ export function IdeaCheckpoint({
     <CheckRunner
       items={fixed}
       earlier={0}
+      session={session}
       checkpoint={{ ideaHref }}
       done={({ right, total, restart }) => (
         <CheckpointDone
@@ -303,6 +304,7 @@ function FixedCheck({
     <CheckRunner
       items={fixed.items}
       earlier={fixed.earlier}
+      session={session}
       done={() => <SessionCards session={session} faces={faces} />}
     />
   );

@@ -24,6 +24,7 @@ import {
   type ChapterRecord,
   type MilestoneRecord,
   type ProgressState,
+  type ReadRecord,
   type ReflectionRecord,
   type ViewRecord,
 } from "./model";
@@ -107,12 +108,18 @@ export function recordIdeaRead(
   idea: string,
   book: string,
   at: number = Date.now(),
+  /** Read inside this Path session: kept apart from the book's own reads. */
+  session?: string,
 ): boolean {
   const day = localDay(at);
   const s = getProgress();
-  if (s.reads.some((r) => r.idea === idea && r.day === day)) return false;
-  const first = !s.reads.some((r) => r.idea === idea);
-  update((p) => ({ ...p, reads: [...p.reads, { idea, book, at, day }] }));
+  const same = (r: ReadRecord) => r.idea === idea && r.session === session;
+  if (s.reads.some((r) => same(r) && r.day === day)) return false;
+  const first = !s.reads.some(same);
+  update((p) => ({
+    ...p,
+    reads: [...p.reads, { idea, book, ...(session && { session }), at, day }],
+  }));
   return first;
 }
 

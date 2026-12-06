@@ -183,7 +183,10 @@ export function BookTest({
   if (!s.open) {
     const next = refs.find((c) =>
       c.questions.some(
-        (id) => !progress.answers.some((a) => a.quiz === c.quiz && a.q === id),
+        (id) =>
+          !progress.answers.some(
+            (a) => !a.session && a.quiz === c.quiz && a.q === id,
+          ),
       ),
     );
     return (

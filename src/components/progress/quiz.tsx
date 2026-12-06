@@ -26,6 +26,8 @@ export type QuizView = {
   book?: string;
   idea?: string;
   dive?: string;
+  /** Asked inside a Path session: the answer counts for the session. */
+  session?: string;
   questions: QuestionView[];
 };
 
@@ -46,7 +48,7 @@ export function QuestionCard({
   bare = false,
   className,
 }: {
-  quiz: Pick<QuizView, "id" | "book" | "idea" | "dive">;
+  quiz: Pick<QuizView, "id" | "book" | "idea" | "dive" | "session">;
   question: QuestionView;
   number?: number;
   refPanel?: ReactNode;
@@ -77,6 +79,7 @@ export function QuestionCard({
       ...(quiz.book ? { book: quiz.book } : {}),
       ...(quiz.idea ? { idea: quiz.idea } : {}),
       ...(quiz.dive ? { dive: quiz.dive } : {}),
+      ...(quiz.session ? { session: quiz.session } : {}),
       choice: i,
       correct: ok,
     });

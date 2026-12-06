@@ -18,7 +18,9 @@ export function FocusStart({
 }) {
   const progress = useProgress();
   if (ideas.length === 0) return null;
-  const read = new Set(progress?.reads.map((r) => r.idea));
+  const read = new Set(
+    progress?.reads.filter((r) => !r.session).map((r) => r.idea),
+  );
   const begun = ideas.some((i) => read.has(i.id));
   const next = ideas.find((i) => !read.has(i.id));
   const target = next ?? ideas[0];

@@ -86,13 +86,17 @@ export function useReadCredit(
   target: RefObject<Element | null>,
   idea: string,
   book: string,
+  /** Inside a Path session: credited to the session, apart from the book. */
+  session?: string,
 ): boolean {
   const progress = useProgress();
   const today = useToday();
   const creditedToday =
     !!progress &&
     !!today &&
-    progress.reads.some((r) => r.idea === idea && r.day === today);
+    progress.reads.some(
+      (r) => r.idea === idea && r.session === session && r.day === today,
+    );
   const hydrated = progress !== null;
   const [inView, setInView] = useState(false);
   const seconds = useRef(0);
@@ -121,11 +125,11 @@ export function useReadCredit(
       seconds.current += 1;
       if (seconds.current >= READ_CREDIT_SECONDS) {
         window.clearInterval(id);
-        recordIdeaRead(idea, book);
+        recordIdeaRead(idea, book, Date.now(), session);
       }
     }, 1000);
     return () => window.clearInterval(id);
-  }, [creditedToday, inView, idea, book, hydrated]);
+  }, [creditedToday, inView, idea, book, session, hydrated]);
 
   return creditedToday;
 }

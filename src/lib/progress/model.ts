@@ -24,6 +24,8 @@ const At = z.number().int().nonnegative();
 export const ReadRecord = z.object({
   idea: Slug,
   book: Slug,
+  /** Read inside a Path session: counts for that session, not for the book. */
+  session: Slug.optional(),
   at: At,
   day: Day,
 });
@@ -38,6 +40,9 @@ export const AnswerRecord = z.object({
   book: Slug.optional(),
   idea: Slug.optional(),
   dive: Slug.optional(),
+  /** Answered inside a Path session: counts for that session, not for the
+   * book's quizzes (the card and reviews count either way). */
+  session: Slug.optional(),
   choice: z.number().int().nonnegative(),
   correct: z.boolean(),
   at: At,
@@ -121,6 +126,32 @@ export const ProgressState = z.object({
 });
 export type ProgressState = z.infer<typeof ProgressState>;
 
+// ---------- the book's records and a session's ----------
+
+/**
+ * Three kinds of progress are kept apart: a book's key ideas (reads and quiz
+ * answers on the book's own pages), the Bible's chapters (marked read), and
+ * the Path's sessions (reads and answers made inside a session). The card
+ * shelf, reviews, streaks and XP count everything.
+ */
+export const bookSide = (s: ProgressState): ProgressState => ({
+  ...s,
+  reads: s.reads.filter((r) => !r.session),
+  answers: s.answers.filter((a) => !a.session),
+});
+
+/** Only what was done inside Path sessions (or inside one, if named). */
+export const sessionSide = (
+  s: ProgressState,
+  session?: string,
+): ProgressState => ({
+  ...s,
+  reads: s.reads.filter((r) => (session ? r.session === session : !!r.session)),
+  answers: s.answers.filter((a) =>
+    session ? a.session === session : !!a.session,
+  ),
+});
+
 export const EMPTY_PROGRESS: ProgressState = Object.freeze({
   v: PROGRESS_VERSION,
   reads: [],
@@ -186,7 +217,7 @@ export function serialize(state: ProgressState): string {
 export function normalize(s: ProgressState): ProgressState {
   const reads = new Map<string, ReadRecord>();
   for (const r of s.reads) {
-    const key = `${r.idea}|${r.day}`;
+    const key = `${r.idea}|${r.session ?? ""}|${r.day}`;
     const prev = reads.get(key);
     if (!prev || r.at < prev.at) reads.set(key, r);
   }

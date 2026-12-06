@@ -40,17 +40,25 @@ const PATH: PathInfo = {
 };
 
 let clock = 1000;
-const read = (idea: string) => ({
+// Done inside a session, unless `session` is null (the book's own pages).
+const read = (idea: string, session: string | null = "s") => ({
   idea,
   book: "genesis",
+  ...(session && { session }),
   at: clock++,
   day: "2026-12-01",
 });
-const answer = (idea: string, q: string, correct = true) => ({
+const answer = (
+  idea: string,
+  q: string,
+  correct = true,
+  session: string | null = "s",
+) => ({
   quiz: `${idea}-quiz`,
   q,
   book: "genesis",
   idea,
+  ...(session && { session }),
   choice: correct ? 0 : 1,
   correct,
   at: clock++,
@@ -76,8 +84,19 @@ describe("path progress", () => {
     expect(p.finished).toBe(false);
   });
 
-  it("credits what was done while exploring (auto-credit)", () => {
-    // An explorer read session 2's ideas and collected its card, in any order.
+  it("doesn't count the book's own reading and quizzes (Rob, 2026-12-06)", () => {
+    // Read and quizzed on the book's pages: the book's progress, not the path's.
+    const book = state({
+      reads: [read("d", null), read("c", null)],
+      answers: [answer("c", "q2", true, null), answer("c", "q1", true, null)],
+    });
+    const none = pathProgress(book, PATH);
+    expect(none.started).toBe(false);
+    expect(none.completed).toBe(0);
+  });
+
+  it("credits a later session done first", () => {
+    // Session 2 done inside the session, before session 1.
     const s = state({
       reads: [read("d"), read("c")],
       answers: [answer("c", "q2"), answer("c", "q1")],

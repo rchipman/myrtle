@@ -1,7 +1,8 @@
 /**
  * Progress along a Path, derived from the progress records (no stored
- * "current session"), so whatever a reader did while exploring counts on the
- * Path straight away and nothing is redone.
+ * "current session"). Only reads and answers made inside a session count
+ * (sessionSide): session progress is its own, apart from a book's key ideas
+ * and the Bible's chapters (Rob, 2026-12-06). The card shelf is shared.
  *
  * The rules (recorded in docs/DECISIONS.md):
  *  - A session is complete when every idea in it has a read record and every
@@ -19,7 +20,7 @@
  */
 import type { Status } from "@/lib/content/schema";
 import { collectedCards } from "./milestones";
-import type { ProgressState } from "./model";
+import { sessionSide, type ProgressState } from "./model";
 import { latestAnswers, questionKey, type Catalog } from "./rules";
 
 /** What the path rules need about one session: ids, plus what the UI shows. */
@@ -111,6 +112,8 @@ export function pathProgress(
   state: ProgressState,
   path: PathInfo,
 ): PathProgress {
+  // Only what was done inside the sessions: the books keep their own.
+  state = sessionSide(state);
   const read = new Set(state.reads.map((r) => r.idea));
   const collected = new Set(
     collectedCards(state, asCatalog(path)).map((c) => c.idea),

@@ -27,7 +27,10 @@ export function IdeaDeck({
   catalog?: CatalogBook;
 }) {
   const progress = useProgress();
-  const read = new Set(progress?.reads.map((r) => r.idea));
+  // The book's own reads: a read inside a Path session counts for the session.
+  const read = new Set(
+    progress?.reads.filter((r) => !r.session).map((r) => r.idea),
+  );
   const got = new Set(
     progress && catalog
       ? collectedCards(progress, { books: [catalog] }).map((c) => c.idea)

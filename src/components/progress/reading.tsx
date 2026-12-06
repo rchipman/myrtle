@@ -26,21 +26,32 @@ export function ViewRecorder(view: Omit<ViewRecord, "at">) {
 export function ReadTracker({
   idea,
   book,
+  session,
   children,
 }: {
   idea: string;
   book: string;
+  /** Inside a Path session: the read counts for the session, not the book. */
+  session?: string;
   children: ReactNode;
 }) {
   const ref = useRef<HTMLDivElement>(null);
-  useReadCredit(ref, idea, book);
+  useReadCredit(ref, idea, book, session);
   return <div ref={ref}>{children}</div>;
 }
 
-/** A quiet "Read" mark for an idea the reader has been credited for. Nothing otherwise. */
-export function ReadMark({ idea }: { idea: string }) {
+/** A quiet "Read" mark for an idea the reader has been credited for (in this
+ * session, if one is named; otherwise on the book's own pages). Nothing otherwise. */
+export function ReadMark({
+  idea,
+  session,
+}: {
+  idea: string;
+  session?: string;
+}) {
   const progress = useProgress();
-  if (!progress?.reads.some((r) => r.idea === idea)) return null;
+  if (!progress?.reads.some((r) => r.idea === idea && r.session === session))
+    return null;
   return (
     <span className="inline-flex items-center gap-1 rounded-full border border-rule-strong px-2 py-0.5 font-ui text-[0.6875rem] font-semibold tracking-[0.08em] text-ink uppercase">
       <Check aria-hidden className="size-3" strokeWidth={3} />
@@ -59,7 +70,7 @@ export function IdeaStatus({
 }) {
   const progress = useProgress();
   if (!progress) return null;
-  const read = progress.reads.some((r) => r.idea === idea);
+  const read = progress.reads.some((r) => r.idea === idea && !r.session);
   const score = quiz ? quizScore(progress, quiz.id, quiz.questions) : null;
   const scored = score && score.answered > 0;
   if (!read && !scored) return null;
