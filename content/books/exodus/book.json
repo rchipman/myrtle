@@ -1,0 +1,60 @@
+{
+  "id": "exodus",
+  "osis": "Exod",
+  "title": "Exodus",
+  "genre": "law",
+  "bigIdea": "God hears his people's cry in Egypt, sets them free, and meets them at Sinai to make them his own.",
+  "context": {
+    "author": {
+      "text": "Tradition names Moses as the author of Exodus. Most modern scholars think the Torah grew over centuries from earlier sources.",
+      "certainty": "debated",
+      "sources": ["wikipedia-book-of-exodus"],
+      "positions": [
+        {
+          "label": "Moses",
+          "text": "Jewish and Christian tradition holds that Moses wrote the five books of the Torah.",
+          "sources": ["wikipedia-book-of-exodus"]
+        },
+        {
+          "label": "Many hands",
+          "text": "Most modern scholars see the Torah as drawn from older written and oral sources and edited over a long period.",
+          "sources": ["wikipedia-book-of-exodus"]
+        }
+      ]
+    },
+    "date": {
+      "text": "Most scholars think the Torah reached its final form in the Persian period, after the exile (5th to 4th century BC).",
+      "certainty": "consensus",
+      "sources": ["wikipedia-book-of-exodus"]
+    }
+  },
+  "storyPlace": "exodus",
+  "readingMinutes": 150,
+  "arcs": [
+    {
+      "id": "out-of-egypt",
+      "title": "Out of Egypt",
+      "range": "Exod 1-15",
+      "summary": "Slavery, the burning bush, the plagues, the Passover and the Red Sea."
+    },
+    {
+      "id": "wilderness",
+      "title": "Into the wilderness",
+      "range": "Exod 16-18",
+      "summary": "Bread from heaven and water from the rock on the way to Sinai."
+    },
+    {
+      "id": "sinai",
+      "title": "At Mount Sinai",
+      "range": "Exod 19-40",
+      "summary": "The covenant, the law and the tabernacle, where God dwells among his people."
+    }
+  ],
+  "tags": {
+    "passages": ["Exod 1-40"],
+    "people": ["moses"],
+    "places": ["egypt"],
+    "themes": ["passover", "redemption", "covenant", "law"]
+  },
+  "status": "draft"
+}

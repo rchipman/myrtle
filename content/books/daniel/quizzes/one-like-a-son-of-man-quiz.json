@@ -1,0 +1,52 @@
+{
+  "id": "one-like-a-son-of-man-quiz",
+  "idea": "one-like-a-son-of-man",
+  "book": "daniel",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What rises from the sea in Daniel's vision?",
+      "choices": ["Four great beasts", "Seven ships", "A great fish"],
+      "answer": 0,
+      "explanation": "Each one different from the others.",
+      "ref": "Dan 7:3"
+    },
+    {
+      "id": "q2",
+      "prompt": "How does the one like a son of man come?",
+      "choices": [
+        "Riding a donkey",
+        "Out of the sea",
+        "With the clouds of heaven"
+      ],
+      "answer": 2,
+      "explanation": "He approaches the Ancient of Days.",
+      "ref": "Dan 7:13"
+    },
+    {
+      "id": "q3",
+      "prompt": "What is he given?",
+      "choices": [
+        "A palace in Babylon",
+        "A kingdom that will never be destroyed",
+        "The scrolls of the law"
+      ],
+      "answer": 1,
+      "explanation": "His dominion will not pass away.",
+      "ref": "Dan 7:14"
+    },
+    {
+      "id": "q4",
+      "prompt": "When did Jesus speak of this vision about himself?",
+      "choices": [
+        "In the Sermon on the Mount",
+        "At the wedding in Cana",
+        "At his trial before the high priest"
+      ],
+      "answer": 2,
+      "explanation": "You will see the Son of Man coming with the clouds of heaven.",
+      "ref": "Mark 14:61-62"
+    }
+  ],
+  "status": "draft"
+}

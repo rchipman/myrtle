@@ -1,0 +1,48 @@
+{
+  "id": "jonah",
+  "osis": "Jonah",
+  "title": "Jonah",
+  "genre": "prophets",
+  "bigIdea": "A prophet runs from God's call to his enemies, and learns how wide God's mercy is.",
+  "context": {
+    "author": {
+      "text": "The book does not name its author.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-book-of-jonah"]
+    },
+    "date": {
+      "text": "When Jonah was written is debated.",
+      "certainty": "debated",
+      "sources": ["wikipedia-book-of-jonah"],
+      "positions": [
+        {
+          "label": "After the exile",
+          "text": "Most scholars think it was written long after Jonah's time (8th century BC), because of words and motifs found in later sources; many read it as a story with irony and satire.",
+          "sources": ["wikipedia-book-of-jonah"]
+        },
+        {
+          "label": "Earlier, and historical",
+          "text": "Some scholars dispute the late date and read the book as an account of real events.",
+          "sources": ["wikipedia-book-of-jonah"]
+        }
+      ]
+    }
+  },
+  "storyPlace": "divided-kingdom",
+  "readingMinutes": 10,
+  "arcs": [
+    {
+      "id": "jonah-and-nineveh",
+      "title": "Jonah and Nineveh",
+      "range": "Jonah 1-4",
+      "summary": "The storm, the great fish, a city that repents, and an angry prophet."
+    }
+  ],
+  "tags": {
+    "passages": ["Jonah 1-4"],
+    "people": [],
+    "places": [],
+    "themes": ["nations", "grace"]
+  },
+  "status": "draft"
+}

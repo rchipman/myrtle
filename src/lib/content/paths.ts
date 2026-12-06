@@ -8,12 +8,7 @@ import "server-only";
 import { MAIN_PATH } from "@/lib/path-href";
 import { isVisible } from "./load";
 import type { KeyIdea, Path, Session } from "./schema";
-import {
-  cardFaces,
-  getContent,
-  visibleBooks,
-  visibleIdeas,
-} from "./site-content";
+import { cardFaces, getContent, visibleIdeasByBook } from "./site-content";
 import {
   visibleSessions,
   type PathInfo,
@@ -30,9 +25,8 @@ export type SessionWithIdeas = Session & {
 /** Visible key ideas by id, with their book's title. */
 function ideasById() {
   const out = new Map<string, KeyIdea & { bookTitle: string }>();
-  for (const b of visibleBooks())
-    for (const k of visibleIdeas(b.id))
-      out.set(k.id, { ...k, bookTitle: b.title });
+  for (const { book, ideas } of visibleIdeasByBook())
+    for (const k of ideas) out.set(k.id, { ...k, bookTitle: book.title });
   return out;
 }
 

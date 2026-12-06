@@ -1,0 +1,44 @@
+{
+  "id": "three-days-in-the-fish-quiz",
+  "idea": "three-days-in-the-fish",
+  "book": "jonah",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Where did God send Jonah?",
+      "choices": ["Babylon", "Damascus", "Nineveh"],
+      "answer": 2,
+      "explanation": "Nineveh, the great city.",
+      "ref": "Jonah 1:2"
+    },
+    {
+      "id": "q2",
+      "prompt": "How long was Jonah inside the fish?",
+      "choices": ["Forty days", "Three days and three nights", "One night"],
+      "answer": 1,
+      "explanation": "The LORD had appointed a great fish.",
+      "ref": "Jonah 1:17"
+    },
+    {
+      "id": "q3",
+      "prompt": "What did Nineveh do when Jonah preached?",
+      "choices": ["Threw him out", "Ignored him", "Repented"],
+      "answer": 2,
+      "explanation": "They believed God and proclaimed a fast.",
+      "ref": "Jonah 3:5"
+    },
+    {
+      "id": "q4",
+      "prompt": "What did Jesus call the only sign his generation would get?",
+      "choices": [
+        "The sign of Jonah",
+        "The sign of Moses",
+        "The sign of the dove"
+      ],
+      "answer": 0,
+      "explanation": "None will be given except the sign of the prophet Jonah.",
+      "ref": "Matt 12:39"
+    }
+  ],
+  "status": "draft"
+}

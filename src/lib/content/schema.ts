@@ -578,6 +578,13 @@ export const Session = z.object({
     })
     .optional(),
   spotlight: SpotlightRef.optional(),
+  /**
+   * Optional: on a themed path, what kind of link the stop makes to Jesus, so
+   * the kinds are never blurred: a covenant promise he keeps, a picture (a
+   * person, event or ritual read as pointing to him) or a prophecy the New
+   * Testament quotes as fulfilled.
+   */
+  link: z.enum(["promise", "picture", "prophecy"]).optional(),
   /** "Check": quiz ids. Spaced review from earlier sessions is added at runtime. */
   quizzes: z.array(Id).default([]),
   /** "Reflect": one optional question; the answer stays in the browser. */

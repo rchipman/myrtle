@@ -1,0 +1,66 @@
+{
+  "id": "leviticus",
+  "osis": "Lev",
+  "title": "Leviticus",
+  "genre": "law",
+  "bigIdea": "How a holy God can live among an unholy people: sacrifices, priests, and the call to be holy as he is holy.",
+  "context": {
+    "author": {
+      "text": "Tradition names Moses as the author of Leviticus; most modern scholars think it grew over a long period.",
+      "certainty": "debated",
+      "sources": ["wikipedia-book-of-leviticus"],
+      "positions": [
+        {
+          "label": "Moses",
+          "text": "Jewish and Christian tradition holds that Moses wrote the five books of the Torah.",
+          "sources": ["wikipedia-book-of-leviticus"]
+        },
+        {
+          "label": "Priestly writers",
+          "text": "Most modern scholars see Leviticus as the work of priestly writers, developed over a long time.",
+          "sources": ["wikipedia-book-of-leviticus"]
+        }
+      ]
+    },
+    "date": {
+      "text": "Most scholars think Leviticus reached its present form in the Persian period (538 to 332 BC), though this is disputed.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-book-of-leviticus"]
+    }
+  },
+  "storyPlace": "exodus",
+  "readingMinutes": 110,
+  "arcs": [
+    {
+      "id": "offerings-and-priests",
+      "title": "Offerings and priests",
+      "range": "Lev 1-10",
+      "summary": "The sacrifices, and the ordaining of Aaron and his sons."
+    },
+    {
+      "id": "clean-and-unclean",
+      "title": "Clean and unclean",
+      "range": "Lev 11-15",
+      "summary": "Food, sickness and purity in daily life."
+    },
+    {
+      "id": "day-of-atonement",
+      "title": "The Day of Atonement",
+      "range": "Lev 16",
+      "summary": "Once a year the high priest enters the Most Holy Place for the whole people."
+    },
+    {
+      "id": "be-holy",
+      "title": "Be holy",
+      "range": "Lev 17-27",
+      "summary": "Holiness in worship, family, justice and the yearly feasts."
+    }
+  ],
+  "tags": {
+    "passages": ["Lev 1-27"],
+    "people": ["moses"],
+    "places": [],
+    "themes": ["law", "forgiveness", "sin"]
+  },
+  "status": "draft"
+}

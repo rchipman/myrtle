@@ -1,0 +1,54 @@
+{
+  "id": "daniel",
+  "osis": "Dan",
+  "title": "Daniel",
+  "genre": "prophets",
+  "bigIdea": "Faithful in a foreign court, Daniel sees that God rules over every empire, and that his kingdom will never end.",
+  "context": {
+    "author": {
+      "text": "Who wrote Daniel, and when, is debated.",
+      "certainty": "debated",
+      "sources": ["wikipedia-book-of-daniel"],
+      "positions": [
+        {
+          "label": "Daniel in Babylon",
+          "text": "Read as Daniel's own record, the book dates to the 6th century BC, the time it describes.",
+          "sources": ["wikipedia-book-of-daniel"]
+        },
+        {
+          "label": "The 160s BC",
+          "text": "Mainstream scholars think it was written in the 2nd century BC, when the Greek king Antiochus IV persecuted the Jews.",
+          "sources": ["wikipedia-book-of-daniel"]
+        }
+      ]
+    },
+    "date": {
+      "text": "The book is set in the 6th century BC; mainstream scholars date its writing to the 2nd century BC.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-book-of-daniel"]
+    }
+  },
+  "storyPlace": "exile",
+  "readingMinutes": 50,
+  "arcs": [
+    {
+      "id": "court-tales",
+      "title": "Stories from the court",
+      "range": "Dan 1-6",
+      "summary": "The fiery furnace, the writing on the wall and the lions' den."
+    },
+    {
+      "id": "visions",
+      "title": "Visions of the end",
+      "range": "Dan 7-12",
+      "summary": "Beasts and empires, and a kingdom given to one like a son of man."
+    }
+  ],
+  "tags": {
+    "passages": ["Dan 1-12"],
+    "people": [],
+    "places": [],
+    "themes": ["kingdom-of-god", "faith", "hope"]
+  },
+  "status": "draft"
+}

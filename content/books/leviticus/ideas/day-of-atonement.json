@@ -1,0 +1,67 @@
+{
+  "id": "day-of-atonement",
+  "book": "leviticus",
+  "arc": "day-of-atonement",
+  "order": 1,
+  "title": "The Day of Atonement",
+  "body": [
+    "Once a year, on one day only, Israel's high priest went behind the curtain into the Most Holy Place. He went in with blood and a cloud of incense, to make atonement for himself, for the priests, and for the whole people.",
+    "Two goats had a part. One was offered as a sin offering. Over the other the high priest laid both hands and confessed all Israel's sins. Then it was led away into the wilderness, carrying them off to a solitary place.",
+    "The letter to the Hebrews reads this day as a picture of Jesus. He is the high priest who **entered once for all**, not with the blood of goats and calves but with his own blood. He does not go in again year after year: his one offering was enough."
+  ],
+  "deeper": [
+    "The Hebrew word behind “scapegoat” is azazel, and its meaning is uncertain. Many modern Bibles leave it as a name, “for Azazel.” Choosing the two goats by lot gave English the word scapegoat.",
+    "Jews still keep the day as Yom Kippur, the holiest day of the Jewish year, with fasting, prayer and confession of sin."
+  ],
+  "quotes": [
+    {
+      "ref": "Lev 16:21",
+      "translation": "BSB",
+      "text": "Then he is to lay both hands on the head of the live goat and confess over it all the iniquities and rebellious acts of the Israelites in regard to all their sins."
+    },
+    {
+      "ref": "Heb 9:12",
+      "translation": "BSB",
+      "text": "He did not enter by the blood of goats and calves, but He entered the Most Holy Place once for all by His own blood, thus securing eternal redemption."
+    }
+  ],
+  "whereToRead": ["Lev 16:1-34", "Heb 9:6-14", "Heb 9:24-28"],
+  "claims": [
+    {
+      "text": "Once a year the high priest entered the Most Holy Place with blood and incense to make atonement.",
+      "certainty": "scripture",
+      "refs": ["Lev 16:2-17", "Lev 16:34"]
+    },
+    {
+      "text": "Lots were cast for two goats: one was a sin offering, and the other carried Israel's confessed sins into the wilderness.",
+      "certainty": "scripture",
+      "refs": ["Lev 16:7-10", "Lev 16:20-22"]
+    },
+    {
+      "text": "Hebrews says Christ entered the Most Holy Place once for all by his own blood, offered once to bear the sins of many.",
+      "certainty": "scripture",
+      "refs": ["Heb 9:11-12", "Heb 9:24-28"]
+    },
+    {
+      "text": "The Hebrew word azazel in Leviticus 16 is translated “scapegoat” in some Bibles and left as a name in many modern ones.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-scapegoat"]
+    },
+    {
+      "text": "Yom Kippur is the holiest day of the year in Judaism, kept with fasting, prayer and confession.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-yom-kippur"]
+    }
+  ],
+  "tags": {
+    "passages": ["Lev 16", "Heb 9:11-28"],
+    "people": ["jesus"],
+    "places": [],
+    "themes": ["forgiveness", "sin", "redemption"]
+  },
+  "card": {
+    "summary": "Once a year the high priest carried blood into the Most Holy Place. Hebrews says Jesus went in once, for all.",
+    "quote": 1
+  },
+  "status": "draft"
+}

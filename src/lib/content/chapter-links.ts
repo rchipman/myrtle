@@ -25,9 +25,8 @@ import type { BookArtImage, Echo, Entity } from "./schema";
 import {
   getContent,
   sourcesById,
-  visibleBooks,
   visibleDives,
-  visibleIdeas,
+  visibleIdeasByBook,
 } from "./site-content";
 
 export type ChapterLink = { href: string; title: string; note?: string };
@@ -158,17 +157,18 @@ export function chapterLinks(osis: string, chapter: number): ChapterLinks {
   // Key ideas whose passages touch this chapter.
   const ideas: ChapterLink[] = [];
   let book: ChapterLink | undefined;
-  for (const b of visibleBooks()) {
+  const byBook = visibleIdeasByBook();
+  for (const { book: b, ideas: bookIdeas } of byBook) {
     if (b.osis !== osis) continue;
     book = { href: `/read/${b.id}`, title: b.title, note: b.bigIdea };
-    for (const k of visibleIdeas(b.id))
+    for (const k of bookIdeas)
       if ([...k.whereToRead, ...k.tags.passages].some(touches))
         ideas.push({ href: `/read/${b.id}/${k.id}`, title: k.title });
   }
   // Ideas from other books can quote this chapter too (Romans on Abraham).
-  for (const b of visibleBooks()) {
+  for (const { book: b, ideas: bookIdeas } of byBook) {
     if (b.osis === osis) continue;
-    for (const k of visibleIdeas(b.id))
+    for (const k of bookIdeas)
       if (k.tags.passages.some(touches))
         ideas.push({
           href: `/read/${b.id}/${k.id}`,

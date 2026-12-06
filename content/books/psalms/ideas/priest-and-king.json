@@ -1,0 +1,105 @@
+{
+  "id": "priest-and-king",
+  "book": "psalms",
+  "arc": "book-five",
+  "order": 1,
+  "title": "Priest and king",
+  "body": [
+    "Psalm 110 is a short royal psalm with a puzzle in its first line: “The LORD said to my Lord.” God invites the king to sit at his right hand until every enemy is under his feet.",
+    "Then comes a surprising oath: the king will be “a priest forever in the order of Melchizedek.” Melchizedek appears only briefly in Genesis. He was king of Salem and priest of God Most High, and he brought out bread and wine and blessed Abram. In Israel kings came from Judah and priests from Levi; here one figure is both.",
+    "The New Testament quotes Psalm 110 again and again. Jesus asks how the Christ can be David's son if David calls him Lord. Peter quotes it at Pentecost, and Hebrews builds its picture of Jesus as **a priest forever** on its fourth verse."
+  ],
+  "deeper": [
+    "Jewish readers have heard the psalm in more than one way. The Talmud and the Midrash on Psalms read it as speaking of Abraham, while another early rabbinic work reads it of the Messiah. Many scholars see a psalm for a king's coronation in Jerusalem."
+  ],
+  "quotes": [
+    {
+      "ref": "Ps 110:1",
+      "translation": "BSB",
+      "text": "The LORD said to my Lord: “Sit at My right hand until I make Your enemies a footstool for Your feet.”"
+    },
+    {
+      "ref": "Ps 110:4",
+      "translation": "BSB",
+      "text": "The LORD has sworn and will not change His mind: “You are a priest forever in the order of Melchizedek.”"
+    },
+    {
+      "ref": "Gen 14:18",
+      "translation": "BSB",
+      "text": "Then Melchizedek king of Salem brought out bread and wine—since he was priest of God Most High—"
+    }
+  ],
+  "whereToRead": ["Ps 110", "Gen 14:17-20", "Mark 12:35-37", "Heb 7:1-17"],
+  "claims": [
+    {
+      "text": "Psalm 110 invites “my Lord” to sit at God's right hand, and swears he is a priest forever in the order of Melchizedek.",
+      "certainty": "scripture",
+      "refs": ["Ps 110:1", "Ps 110:4"]
+    },
+    {
+      "text": "Melchizedek, king of Salem and priest of God Most High, brought bread and wine and blessed Abram.",
+      "certainty": "scripture",
+      "refs": ["Gen 14:18-20"]
+    },
+    {
+      "text": "Jesus asks how the Christ can be David's son when David calls him Lord.",
+      "certainty": "scripture",
+      "refs": ["Mark 12:35-37"]
+    },
+    {
+      "text": "Verse 1 is quoted in Matthew, Mark, Luke, Acts and Hebrews; verse 4 in Hebrews.",
+      "certainty": "scripture",
+      "refs": [
+        "Matt 22:44",
+        "Mark 12:36",
+        "Luke 20:42-43",
+        "Acts 2:34-35",
+        "Heb 1:13",
+        "Heb 7:17"
+      ]
+    },
+    {
+      "text": "Hebrews notes that Jesus was from Judah, a tribe Moses never linked with priests.",
+      "certainty": "scripture",
+      "refs": ["Heb 7:14-17"]
+    },
+    {
+      "text": "Whom Psalm 110 speaks of is read in different ways.",
+      "certainty": "debated",
+      "sources": ["wikipedia-psalm-110"],
+      "positions": [
+        {
+          "label": "The Messiah",
+          "text": "The New Testament reads it of Jesus, and one early rabbinic work, Avot de-Rabbi Natan, of the Messiah.",
+          "sources": ["wikipedia-psalm-110"]
+        },
+        {
+          "label": "Abraham",
+          "text": "The Talmud and the Midrash on Psalms read it as speaking of Abraham.",
+          "sources": ["wikipedia-psalm-110"]
+        },
+        {
+          "label": "A king of Judah",
+          "text": "Some scholars see a coronation psalm for a king in Jerusalem.",
+          "sources": ["wikipedia-psalm-110"]
+        }
+      ]
+    },
+    {
+      "text": "Hebrews presents Jesus as high priest forever in the order of Melchizedek.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-melchizedek"]
+    }
+  ],
+  "tags": {
+    "passages": ["Ps 110", "Gen 14:18-20", "Mark 12:35-37", "Heb 7"],
+    "people": ["abraham", "david", "jesus", "peter"],
+    "places": ["jerusalem"],
+    "themes": ["messiah", "kingdom-of-god"]
+  },
+  "card": {
+    "summary": "Psalm 110 crowns a king who is also a priest forever, like Melchizedek. The New Testament quotes it of Jesus again and again.",
+    "quote": 0
+  },
+  "status": "draft"
+}

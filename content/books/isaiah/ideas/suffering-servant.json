@@ -1,0 +1,83 @@
+{
+  "id": "suffering-servant",
+  "book": "isaiah",
+  "arc": "comfort",
+  "order": 1,
+  "title": "The suffering servant",
+  "body": [
+    "In the second half of Isaiah, God speaks comfort to his people in exile, and four songs describe a mysterious figure: the servant of the LORD. The last and longest begins with the servant raised, lifted up and highly exalted.",
+    "Then it turns to his suffering. He was despised and rejected, and people thought God had struck him. **But he was pierced for our transgressions** and crushed for our iniquities, led like a lamb to the slaughter. He bore the sin of many, and after the anguish of his soul he will see the light of life.",
+    "The New Testament reads this song as the story of Jesus. An Ethiopian official reading it asked Philip whom the prophet meant, and Philip began with this very passage and told him the good news about Jesus. Peter quotes it too: by his stripes you are healed."
+  ],
+  "deeper": [
+    "Jewish readers have long understood the servant as the people of Israel, suffering among the nations. The reading was known in Origen's time, and since the Middle Ages, with the great commentator Rashi, it has been the main Jewish view. Isaiah itself calls Israel God's servant (Isa 49:3)."
+  ],
+  "quotes": [
+    {
+      "ref": "Isa 53:5",
+      "translation": "BSB",
+      "text": "But He was pierced for our transgressions, He was crushed for our iniquities; the punishment that brought us peace was upon Him, and by His stripes we are healed."
+    },
+    {
+      "ref": "Isa 52:13",
+      "translation": "BSB",
+      "text": "Behold, My Servant will prosper; He will be raised and lifted up and highly exalted."
+    },
+    {
+      "ref": "Acts 8:34-35",
+      "translation": "BSB",
+      "text": "“Tell me,” said the eunuch, “who is the prophet talking about, himself or someone else?” Then Philip began with this very Scripture and told him the good news about Jesus."
+    }
+  ],
+  "whereToRead": ["Isa 52:13-53:12", "Acts 8:26-35", "1Pet 2:21-25"],
+  "claims": [
+    {
+      "text": "The servant is exalted, despised, pierced for others' transgressions, and bears the sin of many.",
+      "certainty": "scripture",
+      "refs": ["Isa 52:13-53:12"]
+    },
+    {
+      "text": "Philip explained Isaiah 53 to an Ethiopian official as the good news about Jesus.",
+      "certainty": "scripture",
+      "refs": ["Acts 8:32-35"]
+    },
+    {
+      "text": "Peter applies the song to Christ's suffering.",
+      "certainty": "scripture",
+      "refs": ["1Pet 2:22-25"]
+    },
+    {
+      "text": "Isaiah contains four servant songs: 42:1-4, 49:1-6, 50:4-11 and 52:13-53:12.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-servant-songs"]
+    },
+    {
+      "text": "Who the servant is has been read in different ways.",
+      "certainty": "debated",
+      "sources": ["wikipedia-isaiah-53"],
+      "positions": [
+        {
+          "label": "Jesus",
+          "text": "The New Testament and Christian tradition read the servant as Jesus, who suffered and rose.",
+          "sources": ["wikipedia-isaiah-53"]
+        },
+        {
+          "label": "Israel",
+          "text": "Since the Middle Ages (Rashi) the main Jewish reading is that the servant is the people of Israel; the view was known as early as Origen's time.",
+          "sources": ["wikipedia-isaiah-53"]
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "passages": ["Isa 52:13-53:12", "Acts 8:32-35", "1Pet 2:22-25"],
+    "people": ["isaiah", "jesus"],
+    "places": [],
+    "themes": ["sin", "forgiveness", "redemption"]
+  },
+  "card": {
+    "summary": "Isaiah's servant is pierced for others' sins and lifted up. Philip told the good news about Jesus from this song.",
+    "quote": 0
+  },
+  "status": "draft"
+}

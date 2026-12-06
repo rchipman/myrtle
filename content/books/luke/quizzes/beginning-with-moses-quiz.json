@@ -1,0 +1,48 @@
+{
+  "id": "beginning-with-moses-quiz",
+  "idea": "beginning-with-moses",
+  "book": "luke",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Where were the two followers walking?",
+      "choices": ["To Galilee", "To Bethany", "To Emmaus"],
+      "answer": 2,
+      "explanation": "A village about seven miles from Jerusalem.",
+      "ref": "Luke 24:13"
+    },
+    {
+      "id": "q2",
+      "prompt": "What was the name of one of them?",
+      "choices": ["Cleopas", "Nicodemus", "Thomas"],
+      "answer": 0,
+      "explanation": "Cleopas asks if he is the only visitor who hasn't heard.",
+      "ref": "Luke 24:18"
+    },
+    {
+      "id": "q3",
+      "prompt": "When did they recognise Jesus?",
+      "choices": [
+        "When he broke the bread",
+        "When he showed his hands",
+        "When he called their names"
+      ],
+      "answer": 0,
+      "explanation": "Then their eyes were opened.",
+      "ref": "Luke 24:30-31"
+    },
+    {
+      "id": "q4",
+      "prompt": "What three parts of Scripture did Jesus say were about him?",
+      "choices": [
+        "Genesis, Kings and Chronicles",
+        "Proverbs, Job and Ecclesiastes",
+        "The Law of Moses, the Prophets and the Psalms"
+      ],
+      "answer": 2,
+      "explanation": "Everything written about him must be fulfilled.",
+      "ref": "Luke 24:44"
+    }
+  ],
+  "status": "draft"
+}

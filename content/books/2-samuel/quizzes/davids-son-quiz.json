@@ -1,0 +1,40 @@
+{
+  "id": "davids-son-quiz",
+  "idea": "davids-son",
+  "book": "2-samuel",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What did David want to build?",
+      "choices": ["A house for God", "A new palace", "A city wall"],
+      "answer": 0,
+      "explanation": "He was troubled that the ark was kept in a tent.",
+      "ref": "2Sam 7:1-2"
+    },
+    {
+      "id": "q2",
+      "prompt": "Which prophet brought God's answer?",
+      "choices": ["Nathan", "Samuel", "Gad"],
+      "answer": 0,
+      "explanation": "The word of the LORD came to Nathan that night.",
+      "ref": "2Sam 7:4-5"
+    },
+    {
+      "id": "q3",
+      "prompt": "What does God promise will be established forever?",
+      "choices": ["The tabernacle", "The city of Hebron", "David's throne"],
+      "answer": 2,
+      "explanation": "Your throne will be established forever.",
+      "ref": "2Sam 7:16"
+    },
+    {
+      "id": "q4",
+      "prompt": "Who tells Mary her son will have the throne of his father David?",
+      "choices": ["Elizabeth", "Gabriel", "Simeon"],
+      "answer": 1,
+      "explanation": "The angel Gabriel, in Nazareth.",
+      "ref": "Luke 1:26-33"
+    }
+  ],
+  "status": "draft"
+}

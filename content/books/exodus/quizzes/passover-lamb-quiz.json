@@ -1,0 +1,44 @@
+{
+  "id": "passover-lamb-quiz",
+  "idea": "passover-lamb",
+  "book": "exodus",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Where did Israelite families put the lamb's blood?",
+      "choices": ["On the doorposts", "On the altar", "On their foreheads"],
+      "answer": 0,
+      "explanation": "They put it on the sides and tops of the doorframes.",
+      "ref": "Exod 12:7"
+    },
+    {
+      "id": "q2",
+      "prompt": "What were they told about the lamb's bones?",
+      "choices": [
+        "Burn them at dawn",
+        "Bury them by the door",
+        "Break none of them"
+      ],
+      "answer": 2,
+      "explanation": "John sees this fulfilled at the cross.",
+      "ref": "Exod 12:46"
+    },
+    {
+      "id": "q3",
+      "prompt": "Who calls Jesus “the Lamb of God”?",
+      "choices": ["Peter", "John the Baptist", "Paul"],
+      "answer": 1,
+      "explanation": "He says it when he sees Jesus coming toward him.",
+      "ref": "John 1:29"
+    },
+    {
+      "id": "q4",
+      "prompt": "Who writes, “Christ, our Passover lamb, has been sacrificed”?",
+      "choices": ["John", "Luke", "Paul"],
+      "answer": 2,
+      "explanation": "Paul writes it to the church in Corinth.",
+      "ref": "1Cor 5:7"
+    }
+  ],
+  "status": "draft"
+}

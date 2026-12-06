@@ -1,0 +1,48 @@
+{
+  "id": "priest-and-king-quiz",
+  "idea": "priest-and-king",
+  "book": "psalms",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What does the LORD tell “my Lord” to do?",
+      "choices": [
+        "Build a temple",
+        "Lead the army out",
+        "Sit at his right hand"
+      ],
+      "answer": 2,
+      "explanation": "Sit at my right hand until I make your enemies a footstool.",
+      "ref": "Ps 110:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "In whose order is the king a priest forever?",
+      "choices": ["Aaron", "Melchizedek", "Levi"],
+      "answer": 1,
+      "explanation": "The LORD has sworn and will not change his mind.",
+      "ref": "Ps 110:4"
+    },
+    {
+      "id": "q3",
+      "prompt": "What did Melchizedek bring out to Abram?",
+      "choices": ["Gold and silver", "Bread and wine", "A lamb"],
+      "answer": 1,
+      "explanation": "He was priest of God Most High.",
+      "ref": "Gen 14:18"
+    },
+    {
+      "id": "q4",
+      "prompt": "What question does Jesus ask about Psalm 110?",
+      "choices": [
+        "How the Christ can be David's son",
+        "Who wrote it",
+        "Why it mentions Salem"
+      ],
+      "answer": 0,
+      "explanation": "David himself calls him Lord.",
+      "ref": "Mark 12:35-37"
+    }
+  ],
+  "status": "draft"
+}

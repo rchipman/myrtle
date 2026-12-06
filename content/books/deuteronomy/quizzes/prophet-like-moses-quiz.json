@@ -1,0 +1,52 @@
+{
+  "id": "prophet-like-moses-quiz",
+  "idea": "prophet-like-moses",
+  "book": "deuteronomy",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Why did the people ask not to hear God's voice again?",
+      "choices": [
+        "They were tired of the law",
+        "They wanted a king",
+        "They were afraid of the fire"
+      ],
+      "answer": 2,
+      "explanation": "They feared they would die.",
+      "ref": "Deut 18:16"
+    },
+    {
+      "id": "q2",
+      "prompt": "Where would the promised prophet come from?",
+      "choices": [
+        "From among their brothers",
+        "From Egypt",
+        "From the line of Aaron"
+      ],
+      "answer": 0,
+      "explanation": "He would be one of their own people.",
+      "ref": "Deut 18:15"
+    },
+    {
+      "id": "q3",
+      "prompt": "What does Deuteronomy's last chapter say about prophets like Moses?",
+      "choices": [
+        "None had yet arisen",
+        "Joshua was one",
+        "There had been seven"
+      ],
+      "answer": 0,
+      "explanation": "No prophet had risen like Moses, whom the LORD knew face to face.",
+      "ref": "Deut 34:10"
+    },
+    {
+      "id": "q4",
+      "prompt": "Who told the crowd at the temple that Moses spoke of Jesus?",
+      "choices": ["Stephen", "Paul", "Peter"],
+      "answer": 2,
+      "explanation": "Peter spoke after healing a lame man at the temple gate.",
+      "ref": "Acts 3:12-22"
+    }
+  ],
+  "status": "draft"
+}

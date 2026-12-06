@@ -304,6 +304,7 @@ export function PathJourney({
         >
           <p className="type-ui-overline text-ink-muted">
             Stop {stop.n} of {stops.length} · {stop.eraLabel}
+            {stop.linkLabel && ` · ${stop.linkLabel}`}
           </p>
           <h2 className="mt-1 font-read text-2xl leading-tight font-medium text-ink sm:text-3xl">
             {stop.title}

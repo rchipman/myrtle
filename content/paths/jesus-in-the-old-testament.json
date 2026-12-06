@@ -1,0 +1,303 @@
+{
+  "id": "jesus-in-the-old-testament",
+  "title": "Jesus in the Old Testament",
+  "summary": "Sixteen stops through the Old Testament, from the first promise in Eden to the road to Emmaus, where Jesus explained what all the Scriptures said about himself.",
+  "kind": "topic",
+  "scene": "scene-empty-tomb",
+  "status": "draft",
+  "sessions": [
+    {
+      "id": "the-first-promise",
+      "title": "The first promise",
+      "era": "creation",
+      "recap": "The road starts in Eden. On the day everything went wrong, God promised that a child of the woman would crush the serpent. Christians have called it the first gospel ever since.",
+      "ideas": ["first-promise"],
+      "link": "promise",
+      "seeIt": {
+        "place": "eden",
+        "ref": "Gen 3:15",
+        "caption": "Eden, the garden God planted in the east, where the first promise was spoken."
+      },
+      "spotlight": {
+        "kind": "theme",
+        "id": "promise"
+      },
+      "quizzes": ["first-promise-quiz"],
+      "reflect": "What does it tell you about God that the first promise comes on the worst day?",
+      "minutes": 10
+    },
+    {
+      "id": "god-will-provide-the-lamb",
+      "title": "God will provide the lamb",
+      "era": "patriarchs",
+      "recap": "Abraham climbs Moriah with his son and the wood, and tells Isaac that God will provide the lamb. The New Testament hears it again when John calls Jesus the Lamb of God.",
+      "ideas": ["binding-of-isaac"],
+      "link": "picture",
+      "seeIt": {
+        "place": "moriah",
+        "ref": "Gen 22:2",
+        "caption": "The land of Moriah, where Abraham went with Isaac and the wood for the offering."
+      },
+      "spotlight": {
+        "kind": "person",
+        "id": "isaac"
+      },
+      "quizzes": ["binding-of-isaac-quiz"],
+      "reflect": "Where have you had to trust that God would provide before you could see how?",
+      "minutes": 11
+    },
+    {
+      "id": "the-passover-lamb",
+      "title": "The Passover lamb",
+      "era": "exodus",
+      "recap": "On the night of freedom, the blood of a lamb marked every Israelite door, and the LORD passed over. Paul calls Christ our Passover lamb.",
+      "ideas": ["passover-lamb"],
+      "link": "picture",
+      "seeIt": {
+        "place": "egypt",
+        "ref": "Exod 12:13",
+        "caption": "Egypt, where Israel ate the first Passover dressed for the road."
+      },
+      "spotlight": {
+        "kind": "theme",
+        "id": "passover"
+      },
+      "quizzes": ["passover-lamb-quiz"],
+      "reflect": "Israel told the story every year so their children would ask. What story of God's rescue would you want to pass on?",
+      "minutes": 11
+    },
+    {
+      "id": "in-the-wilderness",
+      "title": "In the wilderness",
+      "era": "exodus",
+      "recap": "In the wilderness God gave bread from heaven, water from a rock and a bronze serpent to look at and live. Jesus says he is the bread of life, and that he too would be lifted up.",
+      "ideas": ["in-the-wilderness"],
+      "link": "picture",
+      "seeIt": {
+        "ref": "Num 21:8",
+        "caption": "The bronze serpent on its pole, which anyone bitten could look at and live."
+      },
+      "spotlight": {
+        "kind": "person",
+        "id": "moses"
+      },
+      "quizzes": ["in-the-wilderness-quiz"],
+      "reflect": "Which of the three, bread, water or the lifted serpent, speaks most to where you are now?",
+      "minutes": 12
+    },
+    {
+      "id": "the-day-of-atonement",
+      "title": "The Day of Atonement",
+      "era": "exodus",
+      "recap": "Once a year the high priest went behind the curtain with blood, and a goat carried Israel's sins away. Hebrews says Jesus went in once, for all.",
+      "ideas": ["day-of-atonement"],
+      "link": "picture",
+      "spotlight": {
+        "kind": "theme",
+        "id": "forgiveness"
+      },
+      "quizzes": ["day-of-atonement-quiz"],
+      "reflect": "What would it mean for you to believe that what Jesus did was enough, once for all?",
+      "minutes": 11
+    },
+    {
+      "id": "a-prophet-like-moses",
+      "title": "A prophet like Moses",
+      "era": "exodus",
+      "recap": "Moses promised that God would raise up a prophet like him, and Israel would listen to him. Peter told the crowds at the temple that the prophet had come.",
+      "ideas": ["prophet-like-moses"],
+      "link": "prophecy",
+      "seeIt": {
+        "place": "moab",
+        "ref": "Deut 18:15",
+        "caption": "The plains of Moab, where Moses spoke his last words to Israel before they crossed the Jordan."
+      },
+      "spotlight": {
+        "kind": "person",
+        "id": "moses"
+      },
+      "quizzes": ["prophet-like-moses-quiz"],
+      "reflect": "God promised a prophet to speak his words. How do you listen for them today?",
+      "minutes": 10
+    },
+    {
+      "id": "davids-son-on-davids-throne",
+      "title": "David's son on David's throne",
+      "era": "kingdom",
+      "recap": "David wanted to build God a house, and God promised to build David one: a son on his throne forever. Gabriel told Mary that her son would sit on it.",
+      "ideas": ["davids-son"],
+      "link": "promise",
+      "seeIt": {
+        "place": "jerusalem",
+        "ref": "2Sam 7:16",
+        "caption": "Jerusalem, David's city, where Nathan brought God's promise to the king."
+      },
+      "spotlight": {
+        "kind": "person",
+        "id": "david"
+      },
+      "quizzes": ["davids-son-quiz"],
+      "reflect": "David's plan was turned into God's bigger promise. When has God answered you with something better than you asked?",
+      "minutes": 11
+    },
+    {
+      "id": "forsaken-and-pierced",
+      "title": "Forsaken and pierced",
+      "era": "kingdom",
+      "recap": "Psalm 22 cries out to a God who seems far away, and ends with the nations turning to him. Jesus prayed its first line on the cross.",
+      "ideas": ["forsaken-and-pierced"],
+      "link": "prophecy",
+      "seeIt": {
+        "place": "golgotha",
+        "ref": "Matt 27:46",
+        "caption": "Golgotha, outside the walls of Jerusalem, where Jesus prayed the psalm's first line."
+      },
+      "spotlight": {
+        "kind": "person",
+        "id": "jesus"
+      },
+      "quizzes": ["forsaken-and-pierced-quiz"],
+      "reflect": "Psalm 22 shows it is right to bring even a cry of abandonment to God. What would you bring him today?",
+      "minutes": 11
+    },
+    {
+      "id": "priest-and-king",
+      "title": "Priest and king",
+      "era": "kingdom",
+      "recap": "Psalm 110 crowns a king who is also a priest forever, in the order of Melchizedek. Jesus, Peter and Hebrews all read it of him.",
+      "ideas": ["priest-and-king"],
+      "link": "prophecy",
+      "spotlight": {
+        "kind": "theme",
+        "id": "messiah"
+      },
+      "quizzes": ["priest-and-king-quiz"],
+      "reflect": "A king rules for you, a priest stands before God for you. Which do you need more today?",
+      "minutes": 11
+    },
+    {
+      "id": "immanuel-from-bethlehem",
+      "title": "Immanuel, from Bethlehem",
+      "era": "divided-kingdom",
+      "recap": "Isaiah gave a frightened king a sign: a child called Immanuel, God with us. Micah named the little town his ruler would come from. Matthew hears both at Christmas.",
+      "ideas": ["sign-of-immanuel"],
+      "link": "prophecy",
+      "seeIt": {
+        "place": "bethlehem",
+        "ref": "Mic 5:2",
+        "caption": "Bethlehem, a few miles south of Jerusalem: too small to count among the clans of Judah, Micah says."
+      },
+      "spotlight": {
+        "kind": "person",
+        "id": "isaiah"
+      },
+      "quizzes": ["sign-of-immanuel-quiz"],
+      "reflect": "Isaiah's sign came to a king who refused to ask for one. Where do you need to hear “God with us” right now?",
+      "minutes": 11
+    },
+    {
+      "id": "the-suffering-servant",
+      "title": "The suffering servant",
+      "era": "exile",
+      "recap": "Isaiah's servant is despised, pierced for others' transgressions, and lifted up. Philip began with this song and told an Ethiopian traveller the good news about Jesus.",
+      "ideas": ["suffering-servant"],
+      "link": "prophecy",
+      "spotlight": {
+        "kind": "theme",
+        "id": "redemption"
+      },
+      "quizzes": ["suffering-servant-quiz"],
+      "reflect": "Read Isaiah 53:4-6 slowly. Which line do you most need to hear about yourself?",
+      "minutes": 12
+    },
+    {
+      "id": "the-new-covenant",
+      "title": "The new covenant",
+      "era": "exile",
+      "recap": "As Jerusalem fell, Jeremiah promised a new covenant written on the heart, with sins remembered no more. At the Last Supper Jesus said, this cup is that covenant in my blood.",
+      "ideas": ["new-covenant"],
+      "link": "promise",
+      "seeIt": {
+        "place": "jerusalem",
+        "ref": "Jer 31:31",
+        "caption": "Jerusalem, besieged by Babylon while Jeremiah spoke of a new covenant."
+      },
+      "spotlight": {
+        "kind": "theme",
+        "id": "covenant"
+      },
+      "quizzes": ["new-covenant-quiz"],
+      "reflect": "What is the difference between a law on stone and a law written on your heart?",
+      "minutes": 11
+    },
+    {
+      "id": "one-like-a-son-of-man",
+      "title": "One like a son of man",
+      "era": "exile",
+      "recap": "In Daniel's vision, empires rise like beasts, and then one like a son of man receives a kingdom that never ends. At his trial, Jesus claimed the vision as his own.",
+      "ideas": ["one-like-a-son-of-man"],
+      "link": "prophecy",
+      "spotlight": {
+        "kind": "theme",
+        "id": "kingdom-of-god"
+      },
+      "quizzes": ["one-like-a-son-of-man-quiz"],
+      "reflect": "Daniel saw beasts rise and fall. What helps you remember whose kingdom lasts?",
+      "minutes": 11
+    },
+    {
+      "id": "three-days-in-the-fish",
+      "title": "Three days in the fish",
+      "era": "divided-kingdom",
+      "recap": "Jonah ran from God, spent three days in a great fish, and watched Nineveh repent. Jesus called his own death and rising the sign of Jonah.",
+      "ideas": ["three-days-in-the-fish"],
+      "link": "picture",
+      "spotlight": {
+        "kind": "theme",
+        "id": "resurrection"
+      },
+      "quizzes": ["three-days-in-the-fish-quiz"],
+      "reflect": "Jonah was angry that God spared his enemies. Is there anyone you would rather God didn't forgive?",
+      "minutes": 10
+    },
+    {
+      "id": "the-king-on-a-donkey",
+      "title": "The king on a donkey",
+      "era": "return",
+      "recap": "Zechariah saw Jerusalem's king coming humble, on a donkey, and a people mourning the one they pierced. The Gospels see both in Jesus' last week.",
+      "ideas": ["king-on-a-donkey"],
+      "link": "prophecy",
+      "seeIt": {
+        "place": "jerusalem",
+        "ref": "Zech 9:9",
+        "caption": "Jerusalem, where the crowds spread cloaks on the road for a king on a donkey."
+      },
+      "spotlight": {
+        "kind": "person",
+        "id": "jesus"
+      },
+      "quizzes": ["king-on-a-donkey-quiz"],
+      "reflect": "Jesus came humble, not as a warrior. What does that tell you about the kind of king he is?",
+      "minutes": 11
+    },
+    {
+      "id": "beginning-with-moses-and-the-prophets",
+      "title": "Beginning with Moses and the Prophets",
+      "era": "jesus",
+      "recap": "On the road to Emmaus, the risen Jesus walked two sad friends through the Scriptures, beginning with Moses. It is the road this path has walked.",
+      "ideas": ["beginning-with-moses"],
+      "seeIt": {
+        "place": "jerusalem",
+        "ref": "Luke 24:13",
+        "caption": "The road from Jerusalem to Emmaus, about seven miles, walked on the first Easter evening."
+      },
+      "spotlight": {
+        "kind": "theme",
+        "id": "hope"
+      },
+      "quizzes": ["beginning-with-moses-quiz"],
+      "reflect": "Of all the stops on this road, which one made your heart burn, and why?",
+      "minutes": 12
+    }
+  ]
+}

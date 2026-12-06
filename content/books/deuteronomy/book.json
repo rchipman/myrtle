@@ -1,0 +1,60 @@
+{
+  "id": "deuteronomy",
+  "osis": "Deut",
+  "title": "Deuteronomy",
+  "genre": "law",
+  "bigIdea": "On the edge of the promised land, Moses retells the law and calls Israel to love the LORD with all their heart.",
+  "context": {
+    "author": {
+      "text": "Tradition names Moses as the author of Deuteronomy; most modern scholars date it centuries later.",
+      "certainty": "debated",
+      "sources": ["wikipedia-book-of-deuteronomy"],
+      "positions": [
+        {
+          "label": "Moses",
+          "text": "Jewish and Christian tradition holds that Moses wrote the five books of the Torah.",
+          "sources": ["wikipedia-book-of-deuteronomy"]
+        },
+        {
+          "label": "Later writers",
+          "text": "Most modern scholars think it was written between the 7th and 5th centuries BC, probably by Levites.",
+          "sources": ["wikipedia-book-of-deuteronomy"]
+        }
+      ]
+    },
+    "date": {
+      "text": "Most modern scholars date Deuteronomy between the 7th and 5th centuries BC.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-book-of-deuteronomy"]
+    }
+  },
+  "storyPlace": "exodus",
+  "readingMinutes": 130,
+  "arcs": [
+    {
+      "id": "looking-back",
+      "title": "Looking back",
+      "range": "Deut 1-4",
+      "summary": "Moses retells the forty years in the wilderness."
+    },
+    {
+      "id": "the-law-retold",
+      "title": "The law retold",
+      "range": "Deut 5-26",
+      "summary": "The Ten Commandments, the Shema, and laws for life in the land."
+    },
+    {
+      "id": "farewell",
+      "title": "Blessings and farewell",
+      "range": "Deut 27-34",
+      "summary": "Blessings and curses, Moses' song, and his death on Mount Nebo."
+    }
+  ],
+  "tags": {
+    "passages": ["Deut 1-34"],
+    "people": ["moses"],
+    "places": ["moab"],
+    "themes": ["law", "covenant", "love"]
+  },
+  "status": "draft"
+}

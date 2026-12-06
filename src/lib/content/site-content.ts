@@ -50,6 +50,22 @@ export function visibleIdeas(bookId: string) {
   );
 }
 
+/**
+ * Every visible book with its visible ideas in reading order, from one read of
+ * the content: for loops over all books, where visibleIdeas per book would
+ * reload it each time outside a request (React `cache` only holds within one).
+ */
+export function visibleIdeasByBook() {
+  const content = getContent();
+  return canonicalOrder(content.books.filter(isVisible)).map((book) => ({
+    book,
+    ideas: ideasInReadingOrder(
+      book,
+      content.ideas.filter((i) => i.book === book.id && isVisible(i)),
+    ),
+  }));
+}
+
 export function visibleArcs(bookId: string) {
   const book = visibleBook(bookId);
   return book ? arcsWithIdeas(book, visibleIdeas(bookId)) : [];

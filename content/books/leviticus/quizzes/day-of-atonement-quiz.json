@@ -1,0 +1,44 @@
+{
+  "id": "day-of-atonement-quiz",
+  "idea": "day-of-atonement",
+  "book": "leviticus",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "How often did the high priest enter the Most Holy Place to make atonement?",
+      "choices": ["Every Sabbath", "Once a year", "At every feast"],
+      "answer": 1,
+      "explanation": "It was a permanent statute, once a year.",
+      "ref": "Lev 16:34"
+    },
+    {
+      "id": "q2",
+      "prompt": "What happened to the live goat?",
+      "choices": [
+        "It was sold at the temple",
+        "It was set free in Jerusalem",
+        "It was sent into the wilderness"
+      ],
+      "answer": 2,
+      "explanation": "It carried Israel's sins to a solitary place.",
+      "ref": "Lev 16:21-22"
+    },
+    {
+      "id": "q3",
+      "prompt": "According to Hebrews, by whose blood did Jesus enter?",
+      "choices": ["His own", "Goats and calves", "A Passover lamb"],
+      "answer": 0,
+      "explanation": "Not the blood of goats and calves, but his own.",
+      "ref": "Heb 9:12"
+    },
+    {
+      "id": "q4",
+      "prompt": "What English word comes from the goat sent away?",
+      "choices": ["Scapegoat", "Shepherd", "Sabbath"],
+      "answer": 0,
+      "explanation": "Some Bibles call it the scapegoat; many modern ones say Azazel.",
+      "ref": "Lev 16:8-10"
+    }
+  ],
+  "status": "draft"
+}

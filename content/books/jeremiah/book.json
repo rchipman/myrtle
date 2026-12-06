@@ -1,0 +1,61 @@
+{
+  "id": "jeremiah",
+  "osis": "Jer",
+  "title": "Jeremiah",
+  "genre": "prophets",
+  "bigIdea": "A reluctant prophet warns Jerusalem of its fall, weeps when it comes, and holds out a new covenant beyond it.",
+  "context": {
+    "author": {
+      "text": "The book gives “the words of Jeremiah son of Hilkiah”; most scholars think his followers, perhaps including his scribe Baruch, edited and added to it.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-book-of-jeremiah"]
+    },
+    "setting": {
+      "text": "Jeremiah prophesied in Jerusalem in the last decades before it fell to Babylon in 587 BC.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-book-of-jeremiah"]
+    },
+    "date": {
+      "text": "The book survives in two versions, a longer Hebrew one and a shorter Greek one, edited over a long period.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-book-of-jeremiah"]
+    }
+  },
+  "storyPlace": "divided-kingdom",
+  "readingMinutes": 220,
+  "arcs": [
+    {
+      "id": "warnings",
+      "title": "Warnings to Jerusalem",
+      "range": "Jer 1-29",
+      "summary": "Jeremiah's call, and his warnings that Judah has broken the covenant."
+    },
+    {
+      "id": "consolation",
+      "title": "Comfort beyond the fall",
+      "range": "Jer 30-33",
+      "era": "exile",
+      "summary": "God will bring his people home and make a new covenant."
+    },
+    {
+      "id": "the-fall",
+      "title": "The fall of Jerusalem",
+      "range": "Jer 34-45",
+      "era": "exile",
+      "summary": "Siege, prison, the city's fall, and the flight to Egypt."
+    },
+    {
+      "id": "the-nations",
+      "title": "To the nations",
+      "range": "Jer 46-52",
+      "era": "exile"
+    }
+  ],
+  "tags": {
+    "passages": ["Jer 1-52"],
+    "people": [],
+    "places": ["jerusalem"],
+    "themes": ["covenant", "hope"]
+  },
+  "status": "draft"
+}

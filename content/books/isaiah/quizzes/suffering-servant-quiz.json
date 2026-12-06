@@ -1,0 +1,40 @@
+{
+  "id": "suffering-servant-quiz",
+  "idea": "suffering-servant",
+  "book": "isaiah",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "How many servant songs are there in Isaiah?",
+      "choices": ["Two", "Four", "Seven"],
+      "answer": 1,
+      "explanation": "The last is Isaiah 52:13 to 53:12.",
+      "ref": "Isa 52:13"
+    },
+    {
+      "id": "q2",
+      "prompt": "What was the servant pierced for?",
+      "choices": ["His own sins", "Our transgressions", "The temple"],
+      "answer": 1,
+      "explanation": "He was pierced for our transgressions.",
+      "ref": "Isa 53:5"
+    },
+    {
+      "id": "q3",
+      "prompt": "Who was reading this passage when Philip met him?",
+      "choices": ["An Ethiopian official", "A Roman centurion", "A Pharisee"],
+      "answer": 0,
+      "explanation": "He was reading in his chariot on the road to Gaza.",
+      "ref": "Acts 8:27-32"
+    },
+    {
+      "id": "q4",
+      "prompt": "How has Jewish tradition mostly understood the servant since the Middle Ages?",
+      "choices": ["As King Hezekiah", "As an angel", "As the people of Israel"],
+      "answer": 2,
+      "explanation": "Isaiah itself calls Israel God's servant.",
+      "ref": "Isa 49:3"
+    }
+  ],
+  "status": "draft"
+}

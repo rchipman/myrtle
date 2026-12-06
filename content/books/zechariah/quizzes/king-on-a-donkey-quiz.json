@@ -1,0 +1,48 @@
+{
+  "id": "king-on-a-donkey-quiz",
+  "idea": "king-on-a-donkey",
+  "book": "zechariah",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "How does Zechariah's king come to Jerusalem?",
+      "choices": [
+        "In a chariot of war",
+        "Humble, riding on a donkey",
+        "On foot at night"
+      ],
+      "answer": 1,
+      "explanation": "Righteous and victorious, humble and riding on a donkey.",
+      "ref": "Zech 9:9"
+    },
+    {
+      "id": "q2",
+      "prompt": "What price is thrown to the potter?",
+      "choices": [
+        "Ten talents of gold",
+        "Forty shekels",
+        "Thirty pieces of silver"
+      ],
+      "answer": 2,
+      "explanation": "This magnificent price, the prophet says with irony.",
+      "ref": "Zech 11:13"
+    },
+    {
+      "id": "q3",
+      "prompt": "What did the chief priests buy with Judas' money?",
+      "choices": ["The potter's field", "A tomb", "A field of barley"],
+      "answer": 0,
+      "explanation": "It became a burial place for foreigners.",
+      "ref": "Matt 27:7"
+    },
+    {
+      "id": "q4",
+      "prompt": "Which Gospel quotes “They will look on the One they have pierced”?",
+      "choices": ["John", "Mark", "Luke"],
+      "answer": 0,
+      "explanation": "John quotes it after the soldier's spear.",
+      "ref": "John 19:37"
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,48 @@
+{
+  "id": "forsaken-and-pierced-quiz",
+  "idea": "forsaken-and-pierced",
+  "book": "psalms",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What are Psalm 22's opening words?",
+      "choices": [
+        "“My God, my God, why have you forsaken me?”",
+        "“The LORD is my shepherd”",
+        "“Out of the depths I cry to you”"
+      ],
+      "answer": 0,
+      "explanation": "Jesus cried out the same words on the cross.",
+      "ref": "Ps 22:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "What do the people do with the singer's clothing?",
+      "choices": ["Burn it", "Give it back to his family", "Cast lots for it"],
+      "answer": 2,
+      "explanation": "They divide his garments and cast lots.",
+      "ref": "Ps 22:18"
+    },
+    {
+      "id": "q3",
+      "prompt": "How does Psalm 22 end?",
+      "choices": [
+        "In silence and despair",
+        "With the nations turning to the LORD",
+        "With a curse on enemies"
+      ],
+      "answer": 1,
+      "explanation": "All the families of the nations will bow down before him.",
+      "ref": "Ps 22:27-31"
+    },
+    {
+      "id": "q4",
+      "prompt": "Which Gospel says the soldiers' lots fulfilled the psalm?",
+      "choices": ["Mark", "John", "Luke"],
+      "answer": 1,
+      "explanation": "John quotes the verse as fulfilled.",
+      "ref": "John 19:24"
+    }
+  ],
+  "status": "draft"
+}

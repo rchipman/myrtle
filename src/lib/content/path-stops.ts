@@ -25,11 +25,16 @@ export type CloudItem = {
   src?: string;
 };
 
+export const linkLabel = (link: string) =>
+  link.charAt(0).toUpperCase() + link.slice(1);
+
 export type PathStop = {
   id: string;
   n: number;
   title: string;
   eraLabel: string;
+  /** Promise, Picture or Prophecy, where the path labels its stops. */
+  linkLabel?: string;
   minutes: number;
   image: { src: string; alt: string; kind: "portrait" | "tile" | "scene" };
   cards: string[];
@@ -150,6 +155,7 @@ export function pathStops(pathId?: string): PathStop[] {
       n: i + 1,
       title: s.title,
       eraLabel: ERAS.find((e) => e.id === s.era)?.label ?? s.era,
+      ...(s.link && { linkLabel: linkLabel(s.link) }),
       minutes: s.minutes,
       image,
       cards: stopCards(qs),

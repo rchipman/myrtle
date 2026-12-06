@@ -1,0 +1,48 @@
+{
+  "id": "in-the-wilderness-quiz",
+  "idea": "in-the-wilderness",
+  "book": "exodus",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What did the Israelites call the bread from heaven?",
+      "choices": ["Matzah", "Showbread", "Manna"],
+      "answer": 2,
+      "explanation": "It was white like coriander seed and tasted like honey wafers.",
+      "ref": "Exod 16:31"
+    },
+    {
+      "id": "q2",
+      "prompt": "How did water come from the rock at Horeb?",
+      "choices": [
+        "Aaron prayed over it",
+        "Moses struck it",
+        "An earthquake split it"
+      ],
+      "answer": 1,
+      "explanation": "Moses struck it in the sight of the elders.",
+      "ref": "Exod 17:6"
+    },
+    {
+      "id": "q3",
+      "prompt": "What happened to anyone bitten who looked at the bronze serpent?",
+      "choices": [
+        "They were healed after a week",
+        "They were sent out of the camp",
+        "They lived"
+      ],
+      "answer": 2,
+      "explanation": "Looking at it, as God said, was enough.",
+      "ref": "Num 21:8-9"
+    },
+    {
+      "id": "q4",
+      "prompt": "Which king later broke the bronze serpent in pieces?",
+      "choices": ["Hezekiah", "David", "Josiah"],
+      "answer": 0,
+      "explanation": "People had been burning incense to it.",
+      "ref": "2Kgs 18:4"
+    }
+  ],
+  "status": "draft"
+}

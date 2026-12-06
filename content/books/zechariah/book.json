@@ -1,0 +1,47 @@
+{
+  "id": "zechariah",
+  "osis": "Zech",
+  "title": "Zechariah",
+  "genre": "prophets",
+  "bigIdea": "To exiles home in a ruined city, Zechariah promises that God will return, and that their king is coming.",
+  "context": {
+    "author": {
+      "text": "Most modern scholars think the book comes from at least two writers.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-book-of-zechariah"]
+    },
+    "setting": {
+      "text": "Chapters 1 to 8 come from the prophet Zechariah himself, in the reign of Darius the Great of Persia (around 520 BC), when the temple was being rebuilt.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-book-of-zechariah"]
+    },
+    "date": {
+      "text": "Most scholars date chapters 9 to 14, called Second Zechariah, to the 5th century BC.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-book-of-zechariah"]
+    }
+  },
+  "storyPlace": "return",
+  "readingMinutes": 40,
+  "arcs": [
+    {
+      "id": "visions",
+      "title": "Night visions",
+      "range": "Zech 1-8",
+      "summary": "Eight visions and a call to return to the LORD."
+    },
+    {
+      "id": "the-coming-king",
+      "title": "The coming king",
+      "range": "Zech 9-14",
+      "summary": "A humble king, a rejected shepherd, and the day of the LORD."
+    }
+  ],
+  "tags": {
+    "passages": ["Zech 1-14"],
+    "people": [],
+    "places": ["jerusalem"],
+    "themes": ["messiah", "hope"]
+  },
+  "status": "draft"
+}

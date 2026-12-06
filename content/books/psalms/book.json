@@ -1,0 +1,57 @@
+{
+  "id": "psalms",
+  "osis": "Ps",
+  "title": "Psalms",
+  "genre": "wisdom",
+  "bigIdea": "Israel's songbook: praise, lament, thanks and longing, prayed to God in every season of life.",
+  "context": {
+    "author": {
+      "text": "Many psalms carry David's name; others name Asaph, the sons of Korah, Moses or Solomon. Modern scholars do not take the headings as proof of authorship.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-psalms"]
+    },
+    "date": {
+      "text": "The psalms were written over at least five centuries, from around the 10th century BC to after the exile.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-psalms"]
+    }
+  },
+  "storyPlace": "kingdom",
+  "readingMinutes": 280,
+  "arcs": [
+    {
+      "id": "book-one",
+      "title": "Book One",
+      "range": "Ps 1-41",
+      "summary": "Mostly psalms of David: trouble, trust and praise."
+    },
+    {
+      "id": "book-two",
+      "title": "Book Two",
+      "range": "Ps 42-72"
+    },
+    {
+      "id": "book-three",
+      "title": "Book Three",
+      "range": "Ps 73-89"
+    },
+    {
+      "id": "book-four",
+      "title": "Book Four",
+      "range": "Ps 90-106"
+    },
+    {
+      "id": "book-five",
+      "title": "Book Five",
+      "range": "Ps 107-150",
+      "summary": "Songs of ascent, royal psalms and a closing burst of praise."
+    }
+  ],
+  "tags": {
+    "passages": ["Ps 1-150"],
+    "people": ["david"],
+    "places": ["jerusalem"],
+    "themes": ["hope", "faith", "messiah"]
+  },
+  "status": "draft"
+}

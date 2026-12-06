@@ -31,6 +31,7 @@ import { displayFace } from "@/lib/card-faces";
 import { isVisible } from "@/lib/content/load";
 import { PathProvider } from "@/components/path/path-context";
 import { findSession, pathIndex, visiblePaths } from "@/lib/content/paths";
+import { linkLabel } from "@/lib/content/path-stops";
 import { pathHref } from "@/lib/path-href";
 import { claimSourceIds } from "@/lib/content/read";
 import {
@@ -377,7 +378,8 @@ export default async function Page({ params }: PageProps<"/path/[session]">) {
             overline={
               <>
                 <span>
-                  {path.title} · Session {n} of {total} · about{" "}
+                  {path.title} · Session {n} of {total} ·{" "}
+                  {session.link && `${linkLabel(session.link)} · `}about{" "}
                   {session.minutes} minutes
                 </span>
                 {path.status === "draft" && <DraftTag />}

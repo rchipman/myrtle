@@ -1,0 +1,54 @@
+{
+  "id": "2-samuel",
+  "osis": "2Sam",
+  "title": "2 Samuel",
+  "genre": "history",
+  "bigIdea": "David becomes king, God promises him an everlasting throne, and David's own sin brings sorrow on his house.",
+  "context": {
+    "author": {
+      "text": "Who wrote the books of Samuel is not known.",
+      "certainty": "debated",
+      "sources": ["wikipedia-books-of-samuel"],
+      "positions": [
+        {
+          "label": "Samuel, Gad and Nathan",
+          "text": "Jewish tradition says Samuel wrote it, with additions by the prophets Gad and Nathan.",
+          "sources": ["wikipedia-books-of-samuel"]
+        },
+        {
+          "label": "Later historians",
+          "text": "Most modern scholars see it as part of a longer history (Joshua to Kings) compiled from older sources around 630 to 540 BC.",
+          "sources": ["wikipedia-books-of-samuel"]
+        }
+      ]
+    },
+    "date": {
+      "text": "1 and 2 Samuel were one book until the Greek translation divided it in two.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-books-of-samuel"]
+    }
+  },
+  "storyPlace": "kingdom",
+  "readingMinutes": 100,
+  "arcs": [
+    {
+      "id": "david-king",
+      "title": "David is king",
+      "range": "2Sam 1-10",
+      "summary": "David becomes king, takes Jerusalem, and receives God's promise."
+    },
+    {
+      "id": "davids-troubles",
+      "title": "David's troubles",
+      "range": "2Sam 11-24",
+      "summary": "Bathsheba, Absalom's revolt, and the cost of David's sin."
+    }
+  ],
+  "tags": {
+    "passages": ["2Sam 1-24"],
+    "people": ["david"],
+    "places": ["jerusalem"],
+    "themes": ["covenant", "kingdom-of-god", "messiah"]
+  },
+  "status": "draft"
+}

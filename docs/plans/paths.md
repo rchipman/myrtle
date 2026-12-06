@@ -1,8 +1,11 @@
 # Plan: more paths
 
 Status: ideas agreed with Rob 2026-12-06 ("I love all those ideas"). First
-up: Jesus in the Old Testament, outline below (trimmed to 16 stops), drafted
-for Rob's review before any session is written.
+up: Jesus in the Old Testament, outline below (trimmed to 16 stops). Rob
+approved the stops 2026-12-06 ("Stops look good"); all 16 sessions are now
+written as drafts (content/paths/jesus-in-the-old-testament.json), with 14 new
+key ideas filed under their books, a quiz each, nine new book pages, and the
+"Hearts burning" award. Awaiting Rob's read-through.
 
 Every path works like The Whole Story's front door: a road of stops over the
 chart, each stop's cards, 80% to unlock the next, gold mastery. Each is one
@@ -101,7 +104,8 @@ Fairness rules for this path:
   456 and so on) depend on what is counted, and are not claims we can source.
 
 Stops, in Old Testament order, ending on the road to Emmaus (trimmed from 21
-to 16, 2026-12-06, for Rob's review):
+to 16, 2026-12-06; approved). Each session carries its kind in a `link`
+field, shown in its overline:
 
 | # | Stop | Old Testament | Kind | Fulfilment |
 | - | ---- | ------------- | ---- | ---------- |
