@@ -178,6 +178,10 @@ export default async function Page({
           title: `Back to ${book.title}`,
         }}
         readMore={`/read/${book.id}/${idea.id}`}
+        backdrops={Array.from(
+          { length: pages.length + 1 },
+          (_, n) => slots[n]?.image?.src,
+        )}
       />
     </>
   );

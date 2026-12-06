@@ -1048,3 +1048,24 @@
     animation: idea-page-fade 240ms ease-out;
   }
 }
+
+/* An idea card's picture, faint behind the card across the screen
+   (IdeaCardFlow). The newest layer fades in over the one before it. */
+.idea-backdrop {
+  opacity: 0.2;
+  filter: blur(3px) saturate(0.8);
+  transform: scale(1.04);
+}
+.idea-backdrop > img:last-child:not(:first-child) {
+  animation: idea-backdrop-in 700ms ease both;
+}
+@keyframes idea-backdrop-in {
+  from {
+    opacity: 0;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .idea-backdrop > img:last-child {
+    animation: none;
+  }
+}

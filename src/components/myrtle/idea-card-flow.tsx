@@ -1,5 +1,7 @@
 "use client";
+import Image from "next/image";
 import Link from "next/link";
+import { useRouter } from "next/navigation";
 import { ArrowLeft, ArrowRight, RotateCcw, X } from "lucide-react";
 import { useEffect, useRef, useState, type ReactNode } from "react";
 import { CollectibleCard } from "@/components/progress/collectible-card";
@@ -39,6 +41,7 @@ export function IdeaCardFlow({
   next,
   finish,
   readMore,
+  backdrops = [],
 }: {
   idea: string;
   book: string;
@@ -58,6 +61,11 @@ export function IdeaCardFlow({
   finish: Step;
   /** The idea on one page, with its passage, sources and people. */
   readMore: string;
+  /**
+   * The painting or photo behind each page (opening first), shown faintly
+   * across the screen behind the card on a wider screen.
+   */
+  backdrops?: (string | undefined)[];
 }) {
   const questions = quiz?.questions ?? [];
   const P = pages.length;
@@ -78,6 +86,45 @@ export function IdeaCardFlow({
   const isPage = step <= P;
   const qi = step - P - 1;
   const done = step === DONE;
+
+  // Behind the card: this page's picture; a question shows the page that
+  // holds its answer; the opening's picture otherwise.
+  const bgStep = isPage ? step : (questions[qi]?.page ?? 0);
+  const bg = backdrops[bgStep] ?? backdrops[0];
+  // The last two, so the new one fades in over the old.
+  const [layers, setLayers] = useState<string[]>(bg ? [bg] : []);
+  if (bg && layers.at(-1) !== bg) setLayers([...layers.slice(-1), bg]);
+
+  const router = useRouter();
+  const keys = useRef<{ fwd: (() => void) | null; back: (() => void) | null }>({
+    fwd: null,
+    back: null,
+  });
+  useEffect(() => {
+    const onKey = (e: KeyboardEvent) => {
+      if (
+        e.defaultPrevented ||
+        e.altKey ||
+        e.ctrlKey ||
+        e.metaKey ||
+        e.shiftKey
+      )
+        return;
+      const t = e.target as HTMLElement | null;
+      if (t?.closest("input, textarea, select, [contenteditable]")) return;
+      const act =
+        e.key === "ArrowRight"
+          ? keys.current.fwd
+          : e.key === "ArrowLeft"
+            ? keys.current.back
+            : null;
+      if (!act) return;
+      e.preventDefault();
+      act();
+    };
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  }, []);
 
   useEffect(() => {
     // Not on arrival: only when the reader moves through the idea.
@@ -136,22 +183,31 @@ export function IdeaCardFlow({
   // ---- the controls at the foot
   let back: ReactNode = null;
   let forward: ReactNode = null;
-  const primary = (label: ReactNode, onClick: () => void) => (
-    <button
-      type="button"
-      onClick={onClick}
-      className={`${FOCUS_PRIMARY} ml-auto whitespace-nowrap`}
-    >
-      {label}
-      <ArrowRight aria-hidden className="size-4" />
-    </button>
-  );
-  const quiet = (label: string, onClick: () => void) => (
-    <button type="button" onClick={onClick} className={FOCUS_QUIET}>
-      <ArrowLeft aria-hidden className="size-4" />
-      <span className="max-sm:sr-only">{label}</span>
-    </button>
-  );
+  // What the arrow keys do: the same as the buttons showing.
+  let onForward: (() => void) | null = null;
+  let onBack: (() => void) | null = null;
+  const primary = (label: ReactNode, onClick: () => void) => {
+    onForward = onClick;
+    return (
+      <button
+        type="button"
+        onClick={onClick}
+        className={`${FOCUS_PRIMARY} ml-auto whitespace-nowrap`}
+      >
+        {label}
+        <ArrowRight aria-hidden className="size-4" />
+      </button>
+    );
+  };
+  const quiet = (label: string, onClick: () => void) => {
+    onBack = onClick;
+    return (
+      <button type="button" onClick={onClick} className={FOCUS_QUIET}>
+        <ArrowLeft aria-hidden className="size-4" />
+        <span className="max-sm:sr-only">{label}</span>
+      </button>
+    );
+  };
 
   if (isPage && returnTo !== null) {
     forward = primary("Back to the question", () => {
@@ -181,6 +237,7 @@ export function IdeaCardFlow({
       );
   } else {
     const to = next ?? finish;
+    onForward = () => router.push(to.href);
     forward = (
       <Link
         href={to.href}
@@ -239,8 +296,32 @@ export function IdeaCardFlow({
       ? "Done"
       : `Question ${qi + 1} of ${Q}`;
 
+  const fwdNow = onForward as (() => void) | null;
+  const backNow = onBack as (() => void) | null;
+  useEffect(() => {
+    keys.current = { fwd: fwdNow, back: backNow };
+  });
+
   return (
     <div className="-mx-6 flex min-h-dvh flex-col md:mx-0 md:items-center md:justify-center md:py-6">
+      {layers.length > 0 && (
+        <div
+          aria-hidden
+          className="idea-backdrop pointer-events-none fixed inset-0 -z-10 hidden overflow-hidden md:block"
+        >
+          {layers.map((src) => (
+            <Image
+              key={src}
+              src={src}
+              alt=""
+              fill
+              sizes="100vw"
+              quality={60}
+              className="object-cover"
+            />
+          ))}
+        </div>
+      )}
       <section
         aria-label={overline}
         className="flex h-dvh w-full flex-col overflow-hidden bg-page md:h-[min(86dvh,48rem)] md:max-w-[54rem] md:rounded-xl md:border md:border-rule md:bg-surface-raised md:shadow-raised"
