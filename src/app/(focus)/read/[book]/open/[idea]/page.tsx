@@ -3,10 +3,9 @@ import { notFound } from "next/navigation";
 import type { ReactNode } from "react";
 import { DropCapParagraph } from "@/components/myrtle/drop-cap";
 import { IdeaCardFlow } from "@/components/myrtle/idea-card-flow";
-import { PagePicture } from "@/components/myrtle/idea-page-parts";
+import { IdeaPage, PagePicture } from "@/components/myrtle/idea-page-parts";
 import { ideaProse } from "@/components/myrtle/idea-prose";
 import { QuoteBlock } from "@/components/myrtle/quote-block";
-import { ReadingSurface } from "@/components/myrtle/reading-surface";
 import { ViewRecorder } from "@/components/progress/reading";
 import { EscapeTo } from "@/components/shell/escape-to";
 import { formatRef, isValidRef } from "@/lib/bible/reference";
@@ -86,7 +85,7 @@ export default async function Page({
     // Without a manifest entry, the idea's own tiles stand in, in turn.
     const tile = slot?.image ? undefined : tiles[n % Math.max(tiles.length, 1)];
     return slot || tile ? (
-      <PagePicture slot={slot} tile={tile} preload={preload} className="mb-5" />
+      <PagePicture slot={slot} tile={tile} preload={preload} />
     ) : null;
   };
 
@@ -110,8 +109,7 @@ export default async function Page({
 
   const pages: ReactNode[] = [
     ...prose.body.map((text, i) => (
-      <ReadingSurface key={`b${i}`}>
-        {picture(i + 1, i === 0)}
+      <IdeaPage key={`b${i}`} picture={picture(i + 1, i === 0)}>
         <div className="prose-myrtle">
           {i === 0 ? (
             <DropCapParagraph rest={text}>{idea.body[0]}</DropCapParagraph>
@@ -120,18 +118,17 @@ export default async function Page({
           )}
         </div>
         {quotes(i)}
-      </ReadingSurface>
+      </IdeaPage>
     )),
     ...prose.deeper.map((text, i) => (
-      <ReadingSurface key={`d${i}`}>
-        {picture(idea.body.length + i + 1)}
+      <IdeaPage key={`d${i}`} picture={picture(idea.body.length + i + 1)}>
         {i === 0 && (
           <p className="mb-2 type-ui-overline text-ink-muted">Go deeper</p>
         )}
         <div className="prose-myrtle">
           <p>{text}</p>
         </div>
-      </ReadingSurface>
+      </IdeaPage>
     )),
   ];
 
@@ -143,8 +140,7 @@ export default async function Page({
   const questions = quiz?.questions.length ?? 0;
 
   const opening = (
-    <div>
-      {picture(0, true)}
+    <IdeaPage picture={picture(0, true)}>
       <p className="type-ui-overline text-ink-muted">
         Idea {at} of {ideas.length} in {book.title}
       </p>
@@ -155,7 +151,7 @@ export default async function Page({
           `, then ${questions} ${questions === 1 ? "question" : "questions"}`}
         {face && " and a card to collect"}.
       </p>
-    </div>
+    </IdeaPage>
   );
 
   return (

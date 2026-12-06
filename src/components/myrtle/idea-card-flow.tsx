@@ -243,7 +243,7 @@ export function IdeaCardFlow({
     <div className="-mx-6 flex min-h-dvh flex-col md:mx-0 md:items-center md:justify-center md:py-6">
       <section
         aria-label={overline}
-        className="flex h-dvh w-full flex-col overflow-hidden bg-page md:h-[min(86dvh,48rem)] md:max-w-[34rem] md:rounded-xl md:border md:border-rule md:bg-surface-raised md:shadow-raised"
+        className="flex h-dvh w-full flex-col overflow-hidden bg-page md:h-[min(86dvh,48rem)] md:max-w-[54rem] md:rounded-xl md:border md:border-rule md:bg-surface-raised md:shadow-raised"
       >
         <header className="shrink-0 px-4 pt-2 pb-3">
           <div className="flex items-center gap-2">
@@ -293,7 +293,7 @@ export function IdeaCardFlow({
             <div
               key={step}
               data-dir={dir}
-              className="idea-page px-5 pt-2 pb-8 sm:px-7"
+              className="idea-page px-5 pt-2 pb-8 sm:px-7 md:px-10 md:pt-4"
             >
               <h2 ref={heading} tabIndex={-1} className="sr-only">
                 {label}
@@ -352,7 +352,7 @@ function QuestionPage({
     answer.solved || picked !== null || answer.tried.includes(i);
 
   return (
-    <div className="pt-2">
+    <div className="mx-auto max-w-[36rem] pt-2">
       <div className="flex items-start gap-4">
         <div className="min-w-0 flex-1">
           <p className="type-ui-overline text-ink-muted">
@@ -448,7 +448,7 @@ function DonePage({
     return () => window.clearTimeout(t);
   }, []);
   return (
-    <div className="flex flex-col items-center pt-4 text-center">
+    <div className="mx-auto flex max-w-[36rem] flex-col items-center pt-4 text-center">
       <GrowingSprig
         grown={total ? solved / total : 1}
         bloom={bloom}

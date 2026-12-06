@@ -1,8 +1,37 @@
 import Image from "next/image";
 import { ImageIcon } from "lucide-react";
+import type { ReactNode } from "react";
 import type { ArtSlot } from "@/lib/book-art";
 import type { CardImage } from "@/lib/idea-cards";
 import { cn } from "@/lib/cn";
+import { ReadingSurface } from "./reading-surface";
+
+/**
+ * One page of an idea card: the words first, at the top; the picture below
+ * them on a phone and beside them on a wider screen, where it stays in view
+ * while a long page scrolls.
+ */
+export function IdeaPage({
+  picture,
+  children,
+}: {
+  picture?: ReactNode;
+  children: ReactNode;
+}) {
+  return (
+    <ReadingSurface
+      className={cn(
+        picture &&
+          "md:grid md:grid-cols-[minmax(0,1fr)_minmax(0,20rem)] md:items-start md:gap-8",
+      )}
+    >
+      <div className="min-w-0">{children}</div>
+      {picture && (
+        <div className="mt-6 md:sticky md:top-2 md:mt-1">{picture}</div>
+      )}
+    </ReadingSurface>
+  );
+}
 
 /**
  * A page's picture inside the idea card: a painting or photo across the top
@@ -32,7 +61,7 @@ export function PagePicture({
             src={img.src}
             alt={img.alt}
             fill
-            sizes="(min-width: 48rem) 32rem, 100vw"
+            sizes="(min-width: 48rem) 20rem, 100vw"
             preload={preload}
             style={{ objectPosition: `${fx * 100}% ${fy * 100}%` }}
             className="object-cover"
