@@ -140,14 +140,15 @@ export function FocusCard({
       <span className="relative block w-full">
         {bar(parts ? (parts.at + 1) / parts.count : i <= at ? 1 : 0, i === at)}
         {marked?.(i) && (
-          // A milestone at the segment's end: outlined ahead, filled once passed.
+          // A milestone at the segment's end: pale until the reader is on the
+          // step's last part, then ink; filled once passed.
           <span
             aria-hidden
             className={cn(
               "absolute top-1/2 right-0 size-2 -translate-y-1/2 rotate-45 rounded-[1px] border-[1.5px] transition-colors duration-300",
               i < at
                 ? "border-ink-muted bg-ink-muted"
-                : i === at
+                : i === at && (!parts || parts.at === parts.count - 1)
                   ? "border-ink bg-surface-raised"
                   : "border-rule-strong bg-surface-raised",
             )}
