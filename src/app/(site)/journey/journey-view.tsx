@@ -4,6 +4,7 @@ import Link from "next/link";
 import { Check, Flame } from "lucide-react";
 import { useEffect, useRef, useState, type ReactNode } from "react";
 import { Bookmark } from "@/components/myrtle/bookmark";
+import { Carousel, SLIDE } from "@/components/myrtle/carousel";
 import { Button, ButtonLink } from "@/components/myrtle/button";
 import {
   CollectionShelf,
@@ -23,6 +24,7 @@ import {
 import { bibleHref } from "@/lib/bible/bible-href";
 import { BOOKS, bookSlug } from "@/lib/bible/books";
 import { formatRef, isValidRef } from "@/lib/bible/reference";
+import { canonGenre, GENRE_LABEL } from "@/lib/content/read";
 import type { Award } from "@/lib/content/schema";
 import { addDays, localDay, weekStart, type Day } from "@/lib/progress/dates";
 import { CollectibleCard } from "@/components/progress/collectible-card";
@@ -110,8 +112,8 @@ export function JourneyView({
           <Cards j={j} faces={faces} />
           <Books j={j} />
           <Streak j={j} />
-          <Bookmarks j={j} data={data} />
           <Awards j={j} data={data} faces={faces} />
+          <Bookmarks j={j} data={data} />
           <YourData data={data} />
         </div>
       )}
@@ -611,6 +613,18 @@ function AwardOverline({ a, got }: { a: Award; got: boolean }) {
   );
 }
 
+/** The rows of the awards shelf, in the order they stand. */
+const AWARD_ROWS: Array<{ kind: Award["kind"]; label: string }> = [
+  { kind: "path", label: "Paths" },
+  { kind: "deep-dive", label: "People" },
+  { kind: "book", label: "Key-idea decks" },
+  { kind: "habit", label: "Habits" },
+];
+
+/**
+ * The trophy shelf: one sideways row per kind of award, earned ones first,
+ * then the nearest to earning.
+ */
 function Awards({
   j,
   data,
@@ -623,53 +637,90 @@ function Awards({
   const awards = data.awards.filter((a) => !isBookmark(a));
   if (awards.length === 0) return null;
   const earned = new Set(j.earned.map((a) => a.id));
+  const share = (a: Award) => {
+    if (earned.has(a.id)) return 2;
+    const p = awardProgress(a.rule, j.facts);
+    return p.need ? p.have / p.need : 0;
+  };
+  const rows = AWARD_ROWS.map((r) => ({
+    ...r,
+    awards: awards
+      .filter((a) => a.kind === r.kind)
+      .sort((x, y) => share(y) - share(x)),
+  })).filter((r) => r.awards.length > 0);
   return (
     <section aria-labelledby="awards">
       <RuledHeading id="awards">Awards</RuledHeading>
-      <ul className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-        {awards.map((a) => {
-          const got = earned.has(a.id);
-          const p = awardProgress(a.rule, j.facts);
-          return (
-            <li
-              key={a.id}
-              className={cn(CARD, "flex flex-col", !got && "shadow-none")}
-            >
-              <div className="flex items-start justify-between gap-3">
-                <div className="min-w-0">
-                  <AwardOverline a={a} got={got} />
-                  <h3
-                    className={cn(
-                      "mt-1 font-reading text-xl leading-tight",
-                      !got && "text-ink-muted",
-                    )}
-                  >
-                    {a.title}
-                  </h3>
-                </div>
-                {a.rule.type === "book-complete" && (
-                  <DeckFan
-                    faces={faces.filter(
-                      (f) =>
-                        a.rule.type === "book-complete" &&
-                        f.book === a.rule.book,
-                    )}
-                    share={got ? 1 : p.need ? p.have / p.need : 0}
-                  />
-                )}
-              </div>
-              <p className="mt-1 font-ui text-sm">{a.summary}</p>
-              {!got && p.need > 0 && (
-                <p className="mt-2 font-ui text-xs text-ink-muted tabular-nums">
-                  {p.have} of {p.need}
-                </p>
-              )}
-              <AwardMeaning a={a} />
-            </li>
-          );
-        })}
-      </ul>
+      <div className="mt-6 space-y-8">
+        {rows.map((r) => (
+          <Carousel
+            key={r.kind}
+            label={r.label}
+            tally={`${r.awards.filter((a) => earned.has(a.id)).length} of ${r.awards.length} earned`}
+          >
+            {r.awards.map((a) => (
+              <AwardCard
+                key={a.id}
+                a={a}
+                got={earned.has(a.id)}
+                j={j}
+                faces={faces}
+              />
+            ))}
+          </Carousel>
+        ))}
+      </div>
     </section>
+  );
+}
+
+function AwardCard({
+  a,
+  got,
+  j,
+  faces,
+}: {
+  a: Award;
+  got: boolean;
+  j: Journey;
+  faces: CardFaceDisplay[];
+}) {
+  const p = awardProgress(a.rule, j.facts);
+  const deck =
+    a.rule.type === "book-complete"
+      ? faces.filter((f) => f.book === (a.rule as { book: string }).book)
+      : [];
+  return (
+    <li className={cn(CARD, SLIDE, "flex flex-col", !got && "shadow-none")}>
+      <div className="flex items-start justify-between gap-3">
+        <div className="min-w-0">
+          <AwardOverline a={a} got={got} />
+          <h4
+            className={cn(
+              "mt-1 font-reading text-xl leading-tight",
+              !got && "text-ink-muted",
+            )}
+          >
+            {a.title}
+          </h4>
+        </div>
+        {deck.length > 0 && (
+          <DeckFan
+            faces={deck}
+            share={got ? 1 : p.need ? p.have / p.need : 0}
+          />
+        )}
+      </div>
+      <p className="mt-1 font-ui text-sm">{a.summary}</p>
+      {!got && p.need > 0 && (
+        <p className="mt-2 font-ui text-xs text-ink-muted tabular-nums">
+          {p.have} of {p.need}
+        </p>
+      )}
+      <div className="mt-auto">
+        <AwardMeaning a={a} />
+      </div>
+    </li>
   );
 }
 
@@ -754,8 +805,16 @@ function Bookmarks({ j, data }: { j: Journey; data: JourneyData }) {
       arcs: of.filter((a) => a.rule.type === "bible-arc"),
     };
   }).filter((s) => s.award || s.arcs.length > 0);
-  const begun = shelf.filter((s) => s.book.have > 0);
-  const done = shelf.filter((s) => s.award && earned.has(s.award.id)).length;
+  const got = (s: BookShelf) => !!s.award && earned.has(s.award.id);
+  const done = shelf.filter(got).length;
+  // One row per section of the Bible, in canon order, as on the Read shelf.
+  const sections = Object.entries(GENRE_LABEL)
+    .map(([genre, label]) => ({
+      genre,
+      label,
+      books: shelf.filter((s) => canonGenre(s.info.osis) === genre),
+    }))
+    .filter((g) => g.books.length > 0);
   return (
     <section aria-labelledby="bookmarks">
       <RuledHeading id="bookmarks">Bookmarks</RuledHeading>
@@ -765,42 +824,19 @@ function Bookmarks({ j, data }: { j: Journey; data: JourneyData }) {
         bookmarks for their arcs along the way.{" "}
         {done > 0 && `${done} of ${shelf.length} finished.`}
       </p>
-      <ul
-        aria-label="Books of the Bible"
-        className="mt-6 flex flex-wrap gap-x-1.5 gap-y-3"
-      >
-        {shelf.map(({ info, book, award }) => {
-          const got = !!award && earned.has(award.id);
-          const next =
-            [...Array(info.chapters).keys()]
-              .map((i) => i + 1)
-              .find((c) => !j.facts.chapters.get(book.id)?.has(c)) ?? 1;
-          return (
-            <li key={book.id}>
-              <Link
-                href={bibleHref(info.osis, next)}
-                aria-label={`${info.name}: ${got ? "bookmark earned" : stretchSteps(book)}`}
-                title={`${info.name}: ${got ? "bookmark earned" : stretchSteps(book)}`}
-                className="block rounded-sm transition motion-safe:hover:-translate-y-0.5 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus"
-              >
-                <Bookmark
-                  label={info.name}
-                  fill={book.chaptersRead / book.chaptersTotal}
-                  earned={got}
-                  art={award?.art}
-                />
-              </Link>
-            </li>
-          );
-        })}
-      </ul>
-      {begun.length > 0 && (
-        <ul className="mt-8 grid items-start gap-4 sm:grid-cols-2">
-          {begun.map((s) => (
-            <BookmarkCard key={s.book.id} s={s} j={j} earned={earned} />
-          ))}
-        </ul>
-      )}
+      <div className="mt-6 space-y-8">
+        {sections.map((g) => (
+          <Carousel
+            key={g.genre}
+            label={g.label}
+            tally={`${g.books.filter(got).length} of ${g.books.length} read`}
+          >
+            {g.books.map((s) => (
+              <BookmarkCard key={s.book.id} s={s} j={j} earned={earned} />
+            ))}
+          </Carousel>
+        ))}
+      </div>
     </section>
   );
 }
@@ -816,20 +852,39 @@ function BookmarkCard({
 }) {
   const { award, book, info, arcs } = s;
   const got = !!award && earned.has(award.id);
+  const read = j.facts.chapters.get(book.id);
+  const next =
+    Array.from({ length: info.chapters }, (_, i) => i + 1).find(
+      (c) => !read?.has(c),
+    ) ?? 1;
   return (
-    <li className={cn(CARD, "flex gap-4", !got && "shadow-none")}>
-      <Bookmark
-        size="md"
-        label={info.name}
-        fill={book.chaptersRead / book.chaptersTotal}
-        earned={got}
-        art={award?.art}
-      />
-      <div className="min-w-0 flex-1">
+    <li
+      className={cn(CARD, SLIDE, "flex gap-4", !got && "shadow-none")}
+      aria-label={info.name}
+    >
+      <Link
+        href={bibleHref(info.osis, next)}
+        aria-label={`Read ${info.name} ${next}`}
+        className="self-start rounded-sm transition motion-safe:hover:-translate-y-0.5 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus"
+      >
+        <Bookmark
+          size="md"
+          label={info.name}
+          fill={book.chaptersRead / book.chaptersTotal}
+          earned={got}
+          art={award?.art}
+        />
+      </Link>
+      <div className="flex min-w-0 flex-1 flex-col">
         {award && <AwardOverline a={award} got={got} />}
-        <h3 className="mt-1 font-reading text-xl leading-tight">
+        <h4
+          className={cn(
+            "mt-1 font-reading text-xl leading-tight",
+            !got && book.have === 0 && "text-ink-muted",
+          )}
+        >
           {award?.title ?? info.name}
-        </h3>
+        </h4>
         {award && <p className="mt-1 font-ui text-sm">{award.summary}</p>}
         {!got && (
           <p className="mt-2 font-ui text-xs text-ink-muted tabular-nums">
@@ -868,7 +923,7 @@ function BookmarkCard({
             })}
           </ul>
         )}
-        {award && <AwardMeaning a={award} />}
+        <div className="mt-auto">{award && <AwardMeaning a={award} />}</div>
       </div>
     </li>
   );
