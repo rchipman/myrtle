@@ -22,6 +22,11 @@
  *  - Deep dive complete: the latest answer to every one of its questions is
  *    right (misses can be answered again). XP.deepDive.
  */
+import {
+  bookTestStanding,
+  type BookTestStanding,
+  type ChapterQuizRef,
+} from "./chapters";
 import type { Award, Station } from "@/lib/content/schema";
 import { BOOKS, bookSlug } from "@/lib/bible/books";
 import { addDays, daysBetween, weekStart, type Day } from "./dates";
@@ -56,6 +61,8 @@ export type CatalogBook = {
   questions: Array<{ quiz: string; q: string }>;
   /** Collectible cards: ideas with an idea quiz, and that quiz's question ids. */
   cards?: Array<{ idea: string; quiz: string; questions: string[] }>;
+  /** Chapter quizzes on the Bible text, in chapter order (chapters.ts). */
+  chapters?: ChapterQuizRef[];
 };
 /** A deep dive: its quiz id (one per dive) and every question id in it. */
 export type CatalogDive = { id: string; quiz: string; questions: string[] };
@@ -557,6 +564,8 @@ export type AwardFacts = {
   chapters: Map<string, Set<number>>;
   /** Reflection sessions written (bookmarks). */
   notes: Set<string>;
+  /** Books whose every chapter has a quiz: their test standing (tiered bookmarks). */
+  bookTests?: Map<string, BookTestStanding>;
   /** Each deep dive's questions answered right, of its total. */
   dives: Map<string, { right: number; total: number }>;
   /** Each path's sessions complete, of its total (the Path's own rule). */
@@ -613,6 +622,18 @@ export function awardProgress(
     case "bible-book": {
       const info = BOOKS.find((b) => bookSlug(b) === rule.book);
       if (!info) return { have: 0, need: 0 };
+      const test = f.bookTests?.get(rule.book);
+      if (test) {
+        // A tested book: 80% of the chapter questions right, 80% on the
+        // test, then the closing reflection.
+        const q = test.questions;
+        const steps = [
+          q.total > 0 && q.right / q.total >= PASS_SHARE,
+          (test.best?.share ?? 0) >= PASS_SHARE,
+          f.notes.has(bookReflectionKey(rule.book)),
+        ];
+        return { have: steps.filter(Boolean).length, need: steps.length };
+      }
       return stretchProgress(
         f.chapters.get(rule.book),
         1,
@@ -714,6 +735,14 @@ export function summarize<
     ),
     chapters,
     notes,
+    bookTests: new Map(
+      catalog.books.flatMap((b) => {
+        const info = BOOKS.find((x) => bookSlug(x) === b.id);
+        return b.chapters?.length && info && b.chapters.length === info.chapters
+          ? [[b.id, bookTestStanding(state, b.id, b.chapters)] as const]
+          : [];
+      }),
+    ),
     dives: new Map(
       diveProgress(state, catalog).map((d) => [
         d.id,

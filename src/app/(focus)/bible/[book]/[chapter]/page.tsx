@@ -24,7 +24,13 @@ import { bibleHref, bookFromSlug, neighbours } from "@/lib/bible/bible-href";
 import { chapterView } from "@/lib/content/bible-chapter";
 import { chapterLinks } from "@/lib/content/chapter-links";
 import type { Translation } from "@/lib/content/schema";
-import { journeyAwards } from "@/lib/content/site-content";
+import {
+  chapterQuiz,
+  chapterQuizzes,
+  journeyAwards,
+  quizView,
+} from "@/lib/content/site-content";
+import { Quiz } from "@/components/progress/quiz";
 import { FOCUS_QUIET } from "@/lib/ui";
 
 const TRANSLATIONS: Array<{ id: Translation; credit: string }> = [
@@ -159,6 +165,17 @@ export default async function Page({
       });
   }
   arcs.sort((a, b) => a.from - b.from);
+  const quiz = chapterQuiz(id, chapter);
+  // Every chapter checked: the bookmark is earned by the questions and the test.
+  const all = chapterQuizzes(id);
+  const test =
+    all.length === book.chapters
+      ? all.map((q) => ({
+          chapter: q.chapter!,
+          quiz: q.id,
+          questions: q.questions.map((x) => x.id),
+        }))
+      : undefined;
   return (
     <ReaderShell
       title={`In ${title}`}
@@ -208,7 +225,18 @@ export default async function Page({
             </ReadingSurface>
           );
         })}
+        {quiz && (
+          <div className="mt-10 border-t border-rule pt-8">
+            <Quiz
+              quiz={quizView(quiz)}
+              title={`Check ${title}`}
+              intro="A few questions on what you've just read. Get them all right to pass the chapter."
+              headingId="chapter-check"
+            />
+          </div>
+        )}
         <ChapterDone
+          test={test}
           book={id}
           name={book.name}
           chapter={chapter}

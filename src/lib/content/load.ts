@@ -7,6 +7,7 @@
  *   content/books/<id>/book.json         Book
  *   content/books/<id>/ideas/<id>.json   KeyIdea
  *   content/books/<id>/quizzes/<id>.json Quiz
+ *   content/books/<id>/chapters/<id>.json Quiz (a chapter quiz, `chapter` set)
  *   content/art/portraits.json           PortraitAsset[]
  *   content/art/scenes.json              SceneManifest
  *   content/art/cards.json               CardArtManifest (idea-card tiles)
@@ -338,12 +339,13 @@ export function loadContent(root = join(process.cwd(), "content")): {
         idMatchesFile(file, k.id);
         content.ideas.push({ ...k, file: rel(file) });
       }
-      for (const file of jsonFiles(join(booksDir, dir, "quizzes"))) {
-        const q = read(file, Quiz);
-        if (!q) continue;
-        idMatchesFile(file, q.id);
-        content.quizzes.push({ ...q, file: rel(file) });
-      }
+      for (const sub of ["quizzes", "chapters"])
+        for (const file of jsonFiles(join(booksDir, dir, sub))) {
+          const q = read(file, Quiz);
+          if (!q) continue;
+          idMatchesFile(file, q.id);
+          content.quizzes.push({ ...q, file: rel(file) });
+        }
     }
   }
   fillPlaceholders(content);

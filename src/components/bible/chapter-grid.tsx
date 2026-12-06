@@ -6,20 +6,24 @@
  * ringed. With `summary`, a line above counts them.
  */
 import Link from "next/link";
-import { ArrowRight } from "lucide-react";
+import { ArrowRight, Check } from "lucide-react";
 import { BOOK_BY_OSIS, bookSlug } from "@/lib/bible/books";
 import { bibleHref } from "@/lib/bible/bible-href";
 import { useProgress } from "@/lib/progress/hooks";
 import { chaptersRead, chaptersOpened } from "@/lib/progress/rules";
+import { passedChapters, type ChapterQuizRef } from "@/lib/progress/chapters";
 import { cn } from "@/lib/cn";
 
 export function ChapterGrid({
   osis,
   size = "sm",
   summary = false,
+  quizzes,
   className,
 }: {
   osis: string;
+  /** The book's chapter quizzes: a chapter whose quiz is passed gets a tick. */
+  quizzes?: ChapterQuizRef[];
   /** "sm" for the long list on /bible, "lg" inside a book. */
   size?: "sm" | "lg";
   /** Count the chapters read and opened above the grid. */
@@ -27,6 +31,11 @@ export function ChapterGrid({
   className?: string;
 }) {
   const { book, read, opened, last } = useChapterProgress(osis);
+  const progress = useProgress();
+  const passed =
+    progress && quizzes?.length
+      ? passedChapters(progress, quizzes)
+      : new Map<number, number>();
   if (!book) return null;
   const started = read.size > 0 || opened.size > 0;
 
@@ -42,6 +51,11 @@ export function ChapterGrid({
                   ? `Every chapter read: ${read.size} of ${book.chapters}`
                   : `${read.size} of ${book.chapters} chapters read`}
             </span>
+            {quizzes?.length ? (
+              <span className="ml-auto text-xs text-ink-muted">
+                {passed.size} of {quizzes.length} checks passed
+              </span>
+            ) : null}
             {last > 0 && (
               <Link
                 href={bibleHref(book.osis, last)}
@@ -76,9 +90,11 @@ export function ChapterGrid({
                     : state === "opened"
                       ? ", opened"
                       : ""
-                }${n === last ? ", opened last" : ""}`}
+                }${passed.has(n) ? ", check passed" : ""}${
+                  n === last ? ", opened last" : ""
+                }`}
                 className={cn(
-                  "inline-flex items-center justify-center rounded-sm font-sans tabular-nums transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus",
+                  "relative inline-flex items-center justify-center rounded-sm font-sans tabular-nums transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus",
                   size === "lg" ? "size-10 border text-sm" : "size-7 text-xs",
                   state === "read" &&
                     "border-ink bg-ink text-on-ink hover:bg-ink/85",
@@ -95,6 +111,20 @@ export function ChapterGrid({
                 )}
               >
                 {n}
+                {passed.has(n) && (
+                  <span
+                    aria-hidden
+                    className={cn(
+                      "absolute -top-1 -right-1 grid place-items-center rounded-full bg-page text-ink ring-1 ring-ink",
+                      size === "lg" ? "size-4" : "size-3",
+                    )}
+                  >
+                    <Check
+                      className={size === "lg" ? "size-3" : "size-2"}
+                      strokeWidth={3}
+                    />
+                  </span>
+                )}
               </Link>
             </li>
           );
@@ -108,6 +138,14 @@ export function ChapterGrid({
           <Key className="border-ink bg-ink" label="Read" />
           <Key className="border-ink-muted bg-surface-raised" label="Opened" />
           <Key className="border-rule" label="Not yet" />
+          {quizzes?.length ? (
+            <span className="inline-flex items-center gap-1.5">
+              <span className="grid size-3 place-items-center rounded-full ring-1 ring-ink">
+                <Check className="size-2" strokeWidth={3} />
+              </span>
+              Check passed
+            </span>
+          ) : null}
         </p>
       )}
     </div>

@@ -1,0 +1,44 @@
+{
+  "id": "ruth-chapter-3",
+  "book": "ruth",
+  "chapter": 3,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Where did Naomi send Ruth to find Boaz?",
+      "choices": [
+        "To the city gate",
+        "To the threshing floor where he was winnowing barley",
+        "To his house in Bethlehem"
+      ],
+      "answer": 1,
+      "explanation": "Boaz was winnowing barley on the threshing floor that night, and Naomi sent Ruth there.",
+      "ref": "Ruth 3:2-3"
+    },
+    {
+      "id": "q2",
+      "prompt": "What did Ruth ask Boaz to do, since he was a kinsman-redeemer?",
+      "choices": [
+        "Spread the corner of his garment over her",
+        "Give her a field of her own",
+        "Take her back to Moab"
+      ],
+      "answer": 0,
+      "explanation": "She asked him to spread the corner of his garment over her, asking him to redeem and marry her.",
+      "ref": "Ruth 3:9"
+    },
+    {
+      "id": "q3",
+      "prompt": "Why did Boaz not promise to redeem Ruth straight away?",
+      "choices": [
+        "He was already married",
+        "He thought she should marry a younger man",
+        "There was a redeemer nearer than he was"
+      ],
+      "answer": 2,
+      "explanation": "Another relative was nearer, so that man had the first right to redeem her.",
+      "ref": "Ruth 3:12-13"
+    }
+  ],
+  "status": "draft"
+}

@@ -448,7 +448,51 @@ export function validate(
   }
 
   // ---- quizzes
+  /**
+   * A chapter quiz: its file under chapters/, its id <book>-chapter-<n>, a
+   * chapter the book has, no idea, three or four questions, and every
+   * question's ref inside that chapter (so the test draws fairly).
+   */
+  function chapterQuizChecks(q: (typeof content.quizzes)[number]) {
+    const n = q.chapter!;
+    const b = books.get(q.book);
+    if (!q.file.includes("/chapters/"))
+      err(
+        q.file,
+        "chapter",
+        "chapter quizzes live in the book's chapters/ folder",
+      );
+    if (q.id !== `${q.book}-chapter-${n}`)
+      err(q.file, "id", `a chapter quiz's id is "${q.book}-chapter-${n}"`);
+    if (q.idea) err(q.file, "idea", "a chapter quiz has no idea");
+    const info = b && BOOK_BY_OSIS.get(b.osis);
+    if (info && n > info.chapters)
+      err(q.file, "chapter", `${info.name} has ${info.chapters} chapters`);
+    if (q.questions.length < 3 || q.questions.length > 4)
+      err(q.file, "questions", "a chapter quiz has three or four questions");
+    q.questions.forEach((qq, i) => {
+      const p = parseRef(qq.ref);
+      if (
+        p &&
+        b &&
+        !p.ranges.every(
+          (r) =>
+            r.start.book === b.osis &&
+            r.end.book === b.osis &&
+            r.start.chapter === n &&
+            r.end.chapter === n,
+        )
+      )
+        err(
+          q.file,
+          `questions.${i}.ref`,
+          `"${qq.ref}" is outside chapter ${n}`,
+        );
+    });
+  }
   for (const q of content.quizzes) {
+    if (q.file.includes("/chapters/") && q.chapter === undefined)
+      err(q.file, "chapter", "a quiz in chapters/ needs its chapter number");
     if (!books.has(q.book)) err(q.file, "book", `unknown book "${q.book}"`);
     if (q.idea && !ideaIds.has(q.idea))
       err(q.file, "idea", `unknown key idea "${q.idea}"`);
@@ -459,6 +503,7 @@ export function validate(
         err(q.file, `questions.${i}.id`, `duplicate question id "${qq.id}"`);
       qids.add(qq.id);
     });
+    if (q.chapter !== undefined) chapterQuizChecks(q);
     if (q.status === "approved" && q.idea) {
       const k = content.ideas.find((x) => x.id === q.idea);
       if (k?.status === "draft")

@@ -1,0 +1,40 @@
+{
+  "id": "ruth-chapter-4",
+  "book": "ruth",
+  "chapter": 4,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Where did Boaz settle the matter with the nearer redeemer?",
+      "choices": [
+        "At the threshing floor",
+        "At the city gate, before ten elders",
+        "In the house of Naomi"
+      ],
+      "answer": 1,
+      "explanation": "Boaz sat at the gate and called ten of the elders of the city to witness.",
+      "ref": "Ruth 4:1-2"
+    },
+    {
+      "id": "q2",
+      "prompt": "How was the agreement made binding when the nearer redeemer gave up his right?",
+      "choices": [
+        "He removed his sandal and gave it over",
+        "He signed a scroll before a priest",
+        "He paid Boaz six measures of barley"
+      ],
+      "answer": 0,
+      "explanation": "In Israel a man would remove his sandal and hand it over to confirm the exchange.",
+      "ref": "Ruth 4:7-8"
+    },
+    {
+      "id": "q3",
+      "prompt": "Whose grandfather was Obed, the son of Ruth and Boaz?",
+      "choices": ["Saul", "Solomon", "David"],
+      "answer": 2,
+      "explanation": "Obed was the father of Jesse, the father of David.",
+      "ref": "Ruth 4:17"
+    }
+  ],
+  "status": "draft"
+}

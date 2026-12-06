@@ -1,0 +1,44 @@
+{
+  "id": "ruth-chapter-2",
+  "book": "ruth",
+  "chapter": 2,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Whose field did Ruth happen to glean in?",
+      "choices": [
+        "Naomi's own field",
+        "The field of Boaz, from the clan of Elimelech",
+        "A field belonging to the elders of Bethlehem"
+      ],
+      "answer": 1,
+      "explanation": "She happened to come to the part of the field belonging to Boaz, a relative from Elimelech's clan.",
+      "ref": "Ruth 2:3"
+    },
+    {
+      "id": "q2",
+      "prompt": "Why did Boaz say he had shown Ruth kindness?",
+      "choices": [
+        "He had heard all she had done for her mother-in-law",
+        "She was the daughter of a friend",
+        "She had paid to glean in his field"
+      ],
+      "answer": 0,
+      "explanation": "Boaz had heard how she left her father, mother and homeland to stay with Naomi.",
+      "ref": "Ruth 2:11-12"
+    },
+    {
+      "id": "q3",
+      "prompt": "What did Naomi tell Ruth when she heard the man's name was Boaz?",
+      "choices": [
+        "That he was a stranger to their family",
+        "That Ruth should glean in another field",
+        "That he was a close relative, one of their kinsman-redeemers"
+      ],
+      "answer": 2,
+      "explanation": "Naomi blessed him and told Ruth he was one of their kinsman-redeemers.",
+      "ref": "Ruth 2:20"
+    }
+  ],
+  "status": "draft"
+}

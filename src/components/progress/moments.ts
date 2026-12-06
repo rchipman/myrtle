@@ -72,6 +72,7 @@ export function milestoneReason(
   }
   if (m.kind === "cards") return `${countWord(Number(m.of))} cards collected`;
   const b = data.catalog.books.find((x) => x.id === m.of);
+  if (m.kind === "test") return `You passed the ${b?.title ?? "book"} test`;
   return `Every card in ${b?.title ?? "this book"}`;
 }
 

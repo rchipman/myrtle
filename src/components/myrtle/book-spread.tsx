@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { ArrowRight, BookOpen, Sparkles } from "lucide-react";
 import { ChapterGrid, ChapterStart } from "@/components/bible/chapter-grid";
+import { BookTestLink } from "@/components/bible/book-test-link";
 import { BOOK_BY_OSIS } from "@/lib/bible/books";
 import { FOCUS_PRIMARY } from "@/lib/ui";
 import { FocusStart } from "./focus-start";
@@ -282,8 +283,17 @@ export function DiveInSpread({
           osis={book.osis}
           size="lg"
           summary
+          quizzes={catalog?.chapters}
           className="mt-(--space-5)"
         />
+        {catalog?.chapters?.length === chapters && (
+          <BookTestLink
+            book={book.id}
+            title={book.title}
+            chapters={catalog.chapters}
+            className="mt-(--space-4)"
+          />
+        )}
         <div className="mt-auto flex flex-wrap items-center gap-(--space-2) pt-(--space-5)">
           <BookOpen aria-hidden className="size-4 text-ink-muted" />
           <ChapterStart osis={book.osis} className={FOCUS_PRIMARY} />

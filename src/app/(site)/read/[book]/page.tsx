@@ -4,6 +4,8 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ArrowRight, BookOpen, ScrollText } from "lucide-react";
 import { ChapterGrid } from "@/components/bible/chapter-grid";
+import { BookTestLink } from "@/components/bible/book-test-link";
+import { BOOK_BY_OSIS } from "@/lib/bible/books";
 import { BookArt } from "@/components/myrtle/book-art";
 import { CertaintyBadge } from "@/components/myrtle/certainty-badge";
 import { Disclosure } from "@/components/myrtle/disclosure";
@@ -388,8 +390,19 @@ export default async function Page({ params }: PageProps<"/read/[book]">) {
           osis={book.osis}
           size="lg"
           summary
+          quizzes={catalogBook?.chapters}
           className="mt-(--space-3)"
         />
+        {catalogBook?.chapters?.length &&
+        catalogBook.chapters.length ===
+          BOOK_BY_OSIS.get(book.osis)?.chapters ? (
+          <BookTestLink
+            book={book.id}
+            title={book.title}
+            chapters={catalogBook.chapters}
+            className="mt-(--space-4) max-w-xl"
+          />
+        ) : null}
       </section>
 
       {review && (

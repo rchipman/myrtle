@@ -195,7 +195,12 @@ function unlocate<T extends { file: string }>(item: T): Omit<T, "file"> {
   return rest as Omit<T, "file">;
 }
 
-/** Quizzes for a visible book; an idea quiz only when its idea is visible. */
+/**
+ * Quizzes for a visible book's key ideas and its review quiz; an idea quiz
+ * only when its idea is visible. Chapter quizzes are kept apart
+ * (chapterQuizzes): they belong to the Bible text, not the key ideas, so
+ * they don't count towards a book's key-idea award.
+ */
 export function visibleQuizzes(bookId: string): Quiz[] {
   if (!visibleBook(bookId)) return [];
   const ideas = new Set(visibleIdeas(bookId).map((i) => i.id));
@@ -203,10 +208,30 @@ export function visibleQuizzes(bookId: string): Quiz[] {
     .quizzes.filter(
       (q) =>
         q.book === bookId &&
+        q.chapter === undefined &&
         isVisible(q) &&
         (q.idea === undefined || ideas.has(q.idea)),
     )
     .map(unlocate);
+}
+
+/** The quiz id for one chapter of a book. */
+export const chapterQuizId = (book: string, chapter: number) =>
+  `${book}-chapter-${chapter}`;
+
+/** A book's visible chapter quizzes, in chapter order. */
+export function chapterQuizzes(bookId: string): Quiz[] {
+  return getContent()
+    .quizzes.filter(
+      (q) => q.book === bookId && q.chapter !== undefined && isVisible(q),
+    )
+    .sort((a, b) => a.chapter! - b.chapter!)
+    .map(unlocate);
+}
+
+/** The quiz on one chapter, if there is a visible one. */
+export function chapterQuiz(bookId: string, chapter: number): Quiz | undefined {
+  return chapterQuizzes(bookId).find((q) => q.chapter === chapter);
 }
 
 /** The quiz for one key idea, if there is a visible one. */
@@ -253,6 +278,11 @@ export function journeyCatalog(): Catalog {
     questions: visibleQuizzes(b.id).flatMap((q) =>
       q.questions.map((x) => ({ quiz: q.id, q: x.id })),
     ),
+    chapters: chapterQuizzes(b.id).map((q) => ({
+      chapter: q.chapter!,
+      quiz: q.id,
+      questions: q.questions.map((x) => x.id),
+    })),
     cards: visibleIdeas(b.id).flatMap((i) => {
       const quiz = ideaQuiz(b.id, i.id);
       return i.card && quiz

@@ -1,0 +1,44 @@
+{
+  "id": "ruth-chapter-1",
+  "book": "ruth",
+  "chapter": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Why did Elimelech take his family from Bethlehem to Moab?",
+      "choices": [
+        "To trade in Moab",
+        "Because there was a famine in the land",
+        "To escape a war with the Philistines"
+      ],
+      "answer": 1,
+      "explanation": "There was a famine in the land in the days when the judges ruled, so the family went to live in Moab.",
+      "ref": "Ruth 1:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "What did Ruth say when Naomi urged her to go back like Orpah?",
+      "choices": [
+        "That she would return once Naomi was settled",
+        "That she would stay in Moab with her mother",
+        "Wherever you go, I will go; your people will be my people, and your God my God"
+      ],
+      "answer": 2,
+      "explanation": "Ruth clung to Naomi and promised to go where she went and to take her people and her God as her own.",
+      "ref": "Ruth 1:16-17"
+    },
+    {
+      "id": "q3",
+      "prompt": "What did Naomi ask the women of Bethlehem to call her, and why?",
+      "choices": [
+        "Mara, because the Almighty had dealt bitterly with her",
+        "Ruth, because she had a new daughter",
+        "Naomi, because the LORD had blessed her"
+      ],
+      "answer": 0,
+      "explanation": "Mara means bitter. She said she went away full and the LORD brought her back empty.",
+      "ref": "Ruth 1:20-21"
+    }
+  ],
+  "status": "draft"
+}

@@ -343,6 +343,12 @@ export const QuizQuestion = z
 export const Quiz = z.object({
   id: Id,
   idea: Id.optional(),
+  /**
+   * A chapter quiz (content/books/<book>/chapters/<book>-chapter-<n>.json):
+   * three questions on one chapter of the Bible text. Its questions also make
+   * up the pool the book test draws from.
+   */
+  chapter: z.number().int().min(1).max(150).optional(),
   book: Id,
   questions: z.array(QuizQuestion).min(1),
   status: Status,

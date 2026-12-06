@@ -11,8 +11,13 @@ import {
   chaptersRead,
   reflectedSessions,
 } from "@/lib/progress/rules";
+import {
+  bookTestStanding,
+  TIER_LABEL,
+  type ChapterQuizRef,
+} from "@/lib/progress/chapters";
 import { markChapter, markOpened } from "@/lib/progress/store";
-import { useEffect } from "react";
+import { useEffect, type ReactNode } from "react";
 import { CARD } from "@/lib/ui";
 import { cn } from "@/lib/cn";
 
@@ -37,6 +42,11 @@ export type ChapterDoneProps = {
   mark?: { title: string; reflect: string; art?: Art };
   /** Bookmarks for the book's arcs, in order, where it is long enough to have them. */
   arcs?: ArcMark[];
+  /**
+   * The book's chapter quizzes, when every chapter has one: its bookmark is
+   * then earned by the chapter questions and the book test (chapters.ts).
+   */
+  test?: ChapterQuizRef[];
 };
 
 const plural = (n: number, one: string, many = `${one}s`) =>
@@ -52,7 +62,7 @@ const LINK =
  * when the whole book is read, the book's bookmark asks for a closing one.
  * Nothing shows until the browser's progress has loaded.
  */
-export function ChapterDone({ arcs = [], ...p }: ChapterDoneProps) {
+export function ChapterDone({ arcs = [], test, ...p }: ChapterDoneProps) {
   const progress = useProgress();
   const { book, chapter } = p;
   useEffect(() => markOpened(book, chapter), [book, chapter]);
@@ -65,6 +75,9 @@ export function ChapterDone({ arcs = [], ...p }: ChapterDoneProps) {
   const count = readIn(1, p.chapters);
   const all = count === p.chapters;
   const title = `${p.name} ${p.chapter}`;
+  const standing = test ? bookTestStanding(progress, p.book, test) : null;
+  const bookKey = bookReflectionKey(p.book);
+  const showBook = standing ? standing.open || all : all;
 
   const arc = arcs.find((a) => a.from <= p.chapter && p.chapter <= a.to);
   const arcLen = arc ? arc.to - arc.from + 1 : 0;
@@ -117,18 +130,52 @@ export function ChapterDone({ arcs = [], ...p }: ChapterDoneProps) {
           todo="Write a short reflection to keep this bookmark."
         />
       )}
-      {all && p.mark && (
+      {showBook && p.mark && standing && (
         <MarkCard
           overline={
-            notes.has(bookReflectionKey(p.book))
-              ? "Bookmark earned"
+            standing.tier && notes.has(bookKey)
+              ? `${TIER_LABEL[standing.tier]} bookmark earned`
               : `Finishing ${p.name}`
           }
           title={p.mark.title}
           art={p.mark.art}
           label={p.name}
-          earned={notes.has(bookReflectionKey(p.book))}
-          session={bookReflectionKey(p.book)}
+          earned={!!standing.tier && notes.has(bookKey)}
+          session={bookKey}
+          reflect={p.mark.reflect}
+          done={
+            <>
+              You&apos;ve finished {p.name}.{" "}
+              <TestLink book={p.book} name={p.name} retake />
+            </>
+          }
+          todo={
+            standing.tier ? (
+              <>
+                {TIER_LABEL[standing.tier]} earned. A closing reflection
+                finishes the bookmark.
+              </>
+            ) : (
+              <>
+                Get four in five of the chapter questions right and score 80% or
+                more on the {p.name} test to earn the bookmark: bronze at 80%,
+                silver at 90%, gold at 100%.{" "}
+                <TestLink book={p.book} name={p.name} />
+              </>
+            )
+          }
+        />
+      )}
+      {all && p.mark && !standing && (
+        <MarkCard
+          overline={
+            notes.has(bookKey) ? "Bookmark earned" : `Finishing ${p.name}`
+          }
+          title={p.mark.title}
+          art={p.mark.art}
+          label={p.name}
+          earned={notes.has(bookKey)}
+          session={bookKey}
           reflect={p.mark.reflect}
           done={`You've finished ${p.name}.`}
           todo={`${
@@ -150,8 +197,8 @@ function MarkCard(c: {
   earned: boolean;
   session: string;
   reflect: string;
-  done: string;
-  todo: string;
+  done: ReactNode;
+  todo: ReactNode;
 }) {
   return (
     <div className={cn(CARD, "mt-6 flex gap-4 sm:gap-5")}>
@@ -183,5 +230,21 @@ function MarkCard(c: {
         </div>
       </div>
     </div>
+  );
+}
+
+function TestLink({
+  book,
+  name,
+  retake,
+}: {
+  book: string;
+  name: string;
+  retake?: boolean;
+}) {
+  return (
+    <Link href={`/read/${book}/test`} className={LINK}>
+      {retake ? `Retake the ${name} test` : `Take the ${name} test`}
+    </Link>
   );
 }
