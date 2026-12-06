@@ -59,7 +59,7 @@ export function PathOverview({
                 : sp.complete
                   ? "Done"
                   : current
-                    ? p?.started
+                    ? sp.started
                       ? "You are here"
                       : "Start here"
                     : sp.started

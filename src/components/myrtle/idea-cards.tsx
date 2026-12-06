@@ -35,6 +35,8 @@ export type IdeaCardsProps = {
   sources: Source[];
   /** Makes ids unique when one page shows the same idea twice. */
   idPrefix?: string;
+  /** Inside a page section (a Path step): "Go further" is an h4, not an h2. */
+  nested?: boolean;
   /** Preload the first card's image (when the cards are the top of the page). */
   preloadFirst?: boolean;
   className?: string;
@@ -53,6 +55,7 @@ export function IdeaCards({
   sources,
   idPrefix = idea.id,
   preloadFirst = false,
+  nested = false,
   className,
 }: IdeaCardsProps) {
   const further =
@@ -108,6 +111,7 @@ export function IdeaCards({
           <GoFurther
             idea={idea}
             idPrefix={idPrefix}
+            nested={nested}
             deeper={deeper}
             sources={sources}
           />
@@ -157,31 +161,35 @@ function CardPicture({
 function GoFurther({
   idea,
   idPrefix,
+  nested,
   deeper,
   sources,
 }: {
   idea: IdeaCardsProps["idea"];
   idPrefix: string;
+  nested: boolean;
   deeper: (i: number) => ReactNode;
   sources: Source[];
 }) {
   const h = (s: string) => `${idPrefix}-${s}`;
+  const H = nested ? "h4" : "h2";
+  const Sub = nested ? "h5" : "h3";
   return (
     <div>
-      <h2
+      <H
         id={h("further")}
         className="font-read text-read-1 leading-read-tight font-medium"
       >
         Go further
-      </h2>
+      </H>
       {idea.whereToRead.length > 0 && (
         <section aria-labelledby={h("where-to-read")} className="mt-5">
-          <h3
+          <Sub
             id={h("where-to-read")}
             className="mb-3 font-ui text-xs font-semibold tracking-[0.14em] text-ink-muted uppercase"
           >
             Where to read
-          </h3>
+          </Sub>
           <PassageReader refs={idea.whereToRead} idPrefix={idPrefix} />
         </section>
       )}

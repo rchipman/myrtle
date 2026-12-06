@@ -55,7 +55,9 @@ describe("prefs store", () => {
 
   it("records a choice and keeps the other field", () => {
     choosePrefs({ familiarity: "new" }, 100);
+    expect(hasAnswered(getPrefs())).toBe(false);
     choosePrefs({ mode: "explore" }, 200);
+    expect(hasAnswered(getPrefs())).toBe(true);
     expect(getPrefs()).toEqual({
       mode: "explore",
       familiarity: "new",

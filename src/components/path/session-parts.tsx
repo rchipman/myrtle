@@ -87,7 +87,7 @@ export function StepNav({ steps }: { steps: Step[] }) {
   return (
     <nav
       aria-label="Steps in this session"
-      className="sticky top-0 z-30 -mx-6 border-b border-rule bg-page/95 px-6 backdrop-blur-sm md:-mx-12 md:px-12 lg:mx-0 lg:px-0"
+      className="-mx-6 border-b border-rule bg-page/95 px-6 backdrop-blur-sm md:-mx-12 md:px-12 lg:mx-0 lg:px-0"
     >
       <ol className="flex gap-1 overflow-x-auto py-2 [scrollbar-width:none]">
         {steps.map((s, i) => (
@@ -334,7 +334,7 @@ export function Reflection({
   if (!progress) return null;
   return (
     <ReflectionForm
-      key={saved?.at ?? 0}
+      key={session}
       session={session}
       prompt={prompt}
       initial={saved?.text ?? ""}

@@ -59,9 +59,12 @@ export function parsePrefs(raw: string | null | undefined): Prefs {
   };
 }
 
-/** True once the reader has chosen or closed the first-visit panel. */
+/**
+ * True once the reader has picked a way to read or closed the first-visit
+ * panel. Picking only how well they know the Bible keeps the panel open.
+ */
 export const hasAnswered = (p: Prefs) =>
-  p.chosenAt !== null || p.dismissedAt !== null;
+  p.mode !== null || p.dismissedAt !== null;
 
 /* ---------- store ---------- */
 

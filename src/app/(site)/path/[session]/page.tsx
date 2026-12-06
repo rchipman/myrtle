@@ -247,7 +247,7 @@ export default async function Page({ params }: PageProps<"/path/[session]">) {
           </p>
         </header>
 
-        <div className="mt-(--space-5)">
+        <div className="sticky top-0 z-30 mt-(--space-5)">
           <StepNav steps={steps.map(({ id, label }) => ({ id, label }))} />
         </div>
 
@@ -284,6 +284,7 @@ export default async function Page({ params }: PageProps<"/path/[session]">) {
                       art={ideaCardArt(k.book, k.id, taggedEntities(k.tags))}
                       sources={sourcesById(claimSourceIds(k.claims))}
                       preloadFirst={i === 0}
+                      nested
                     />
                   </ReadTracker>
                   <p className="mt-(--space-3) type-ui-caption">
