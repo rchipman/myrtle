@@ -25,19 +25,18 @@ export function IdeaPage({
   return (
     <ReadingSurface
       className={cn(
-        stacked && "flex flex-col items-center text-center",
+        // A title page: see .idea-opening in globals.css.
+        stacked && "idea-opening",
         picture &&
           !stacked &&
           "md:grid md:grid-cols-[minmax(0,1fr)_minmax(0,20rem)] md:items-start md:gap-8",
       )}
     >
-      <div className="min-w-0">{children}</div>
+      <div className="idea-opening-words min-w-0">{children}</div>
       {picture && (
         <div
           className={
-            stacked
-              ? "mt-6 flex w-full justify-center"
-              : "mt-6 md:sticky md:top-2 md:mt-1"
+            stacked ? "idea-opening-picture" : "mt-6 md:sticky md:top-2 md:mt-1"
           }
         >
           {picture}
@@ -78,7 +77,7 @@ export function PagePicture({
       <figure
         className={cn(
           // On the opening: as large as the card's height allows, kept whole.
-          wide && "w-full md:w-[clamp(14rem,calc((100cqh-21rem)*1.5),100%)]",
+          wide && "idea-opening-figure",
           className,
         )}
       >

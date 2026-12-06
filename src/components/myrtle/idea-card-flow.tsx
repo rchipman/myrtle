@@ -384,7 +384,7 @@ export function IdeaCardFlow({
 
         <div
           ref={scroller}
-          className="min-h-0 flex-1 overflow-y-auto overscroll-contain [container-type:size]"
+          className="min-h-0 flex-1 overflow-y-auto overscroll-contain [container:idea-card/size]"
         >
           <ReadTracker idea={idea} book={book}>
             <div

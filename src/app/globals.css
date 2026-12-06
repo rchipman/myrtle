@@ -1069,3 +1069,64 @@
     animation: none;
   }
 }
+
+/* The opening page of an idea card: a title page. On a phone, the words and
+   then the painting, centred. On a wider screen the page takes the card's
+   height and the painting fills what the words leave; where the card is wide
+   and short, the words sit to the left and the painting fills the right. */
+.idea-opening {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+.idea-opening-picture {
+  margin-top: 1.5rem;
+  display: flex;
+  width: 100%;
+  justify-content: center;
+}
+.idea-opening-figure {
+  width: 100%;
+}
+@media (min-width: 48rem) {
+  .idea-opening {
+    height: calc(100cqh - 3rem);
+  }
+  .idea-opening-picture {
+    flex: 1;
+    min-height: 12rem;
+    container-type: size;
+  }
+  .idea-opening-figure {
+    width: min(100cqw, calc((100cqh - 3rem) * 1.5));
+  }
+  .idea-opening-figure figcaption {
+    width: max-content;
+    max-width: min(100cqw, 40rem);
+    margin-inline: auto;
+    position: relative;
+    left: 50%;
+    transform: translateX(-50%);
+  }
+  @container idea-card (min-aspect-ratio: 9 / 5) {
+    .idea-opening {
+      display: grid;
+      grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+      gap: 2rem;
+      align-items: center;
+      text-align: left;
+    }
+    .idea-opening-picture {
+      margin-top: 0;
+      height: 100%;
+      align-items: center;
+    }
+    .idea-opening-figure figcaption {
+      position: static;
+      transform: none;
+      width: auto;
+      max-width: none;
+    }
+  }
+}
