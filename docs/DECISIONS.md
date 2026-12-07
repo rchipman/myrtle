@@ -301,3 +301,4 @@ Rob asked for bold to reinforce key points, and for the words of God and Jesus t
 - 2026-12-06: The pill under the opened book sits further below it, out of the heaviest part of the shadow.
 - 2026-12-06: The pill under the opened book stood out too much (Rob); the marks now sit on an edgeless glow of page colour instead, enough to lift them off the shadow without a shape of its own.
 - 2026-12-06: The page dots are gone (Rob: "clickable dots arent needed"); the skip to the ways in, or on that page the whole-book link, sits in the middle of the bottom bar on plain paper, clear of the book's shadow, and the book takes the freed height. Phones keep it under the spread, where the bar has no room.
+- 2026-12-06: The bar's page buttons say only "Turn the page" and "Back" (Rob: simpler, not what is on the page); where each goes stays in its accessible name and on hover. The cover keeps "Open the book" and the first spread "Close the book".

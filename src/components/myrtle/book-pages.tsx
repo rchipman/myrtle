@@ -220,11 +220,12 @@ export function BookPages({
                 aria-label={
                   prev.cover ? "Close the book" : `Turn back: ${prev.label}`
                 }
+                title={prev.cover ? undefined : prev.label}
                 className={FOCUS_QUIET}
               >
                 <ArrowLeft aria-hidden className="size-4" />
                 <span className="max-sm:hidden">
-                  {prev.cover ? "Close the book" : prev.label}
+                  {prev.cover ? "Close the book" : "Back"}
                 </span>
               </button>
             )}
@@ -232,16 +233,15 @@ export function BookPages({
               <button
                 type="button"
                 onClick={() => go(at + 1)}
+                // Short words in the bar (Rob, 2026-12-06); where it goes is
+                // still said to screen readers and on hover.
+                aria-label={
+                  pages[at].cover ? undefined : `Turn the page: ${next.label}`
+                }
+                title={pages[at].cover ? undefined : next.label}
                 className={`${FOCUS_PRIMARY} whitespace-nowrap`}
               >
-                {pages[at].cover ? (
-                  "Open the book"
-                ) : (
-                  <>
-                    <span className="max-sm:hidden">Turn the page:</span>{" "}
-                    {next.label}
-                  </>
-                )}
+                {pages[at].cover ? "Open the book" : "Turn the page"}
                 <ArrowRight aria-hidden className="size-4" />
               </button>
             )}
