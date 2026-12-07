@@ -144,6 +144,7 @@ export default async function Page({
   }
   arcs.sort((a, b) => a.from - b.from);
   const quiz = chapterQuiz(id, chapter);
+  const links = chapterLinks(book.osis, chapter);
   // Every chapter checked: the bookmark is earned by the questions and the test.
   const all = chapterQuizzes(id);
   const test =
@@ -158,7 +159,7 @@ export default async function Page({
     <ReaderShell
       key={title}
       title={`In ${title}`}
-      panel={<ChapterPanel links={chapterLinks(book.osis, chapter)} />}
+      panel={<ChapterPanel links={links} />}
       dock={
         <ChapterMap
           book={id}
@@ -226,6 +227,7 @@ export default async function Page({
                       ),
                     )}
                     speakers={chapterSpeakers(blocks)}
+                    cues={links.cues}
                     prefix={t.id.toLowerCase()}
                   />
                 )}

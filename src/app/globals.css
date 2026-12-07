@@ -1578,6 +1578,15 @@ html .tr-pair[data-pick="KJV"] [data-tr="BSB"] {
   padding-left: 0.75rem;
   transition: background-color 200ms;
 }
+/* What the story is on right now: the speaker, or the verse's cue. */
+.now-verse[data-now-focus] {
+  box-shadow: inset 4px 0 0 var(--speech);
+  background-color: color-mix(
+    in oklab,
+    var(--speech) 10%,
+    var(--surface-sunken)
+  );
+}
 @media (prefers-reduced-motion: reduce) {
   .now-verse[data-now] {
     transition: none;

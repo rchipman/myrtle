@@ -103,6 +103,28 @@ from the BSB's own markup; God's come only from these tags.
 3. `npm run validate` checks each span still sits on its marks and every
    speaker exists, and counts quotes not yet read through.
 
+## 5e. Read-along cues (content/books/<id>/cues/)
+
+While the chapter is read aloud, the side panel turns to what the story is
+on (Rob, 2026-12-07). Whoever is speaking comes from the dialogue tags (5d)
+and God's row from the text; the rest is written here, one file per
+chapter: `{ "cues": [{ "at": "1-5", "to": "..." }] }`.
+
+- `to` is one of: `god`; `name:<id>` (someone or somewhere the chapter
+  names, from data/names/entities.json); `event:<id>` (the book's map.json);
+  `idea:<id>` (one of the book's key ideas that reads this chapter);
+  `word:<id>` (a Then & Now entry the chapter's text uses); or `thing`, with
+  its own `title` and a two-sentence `text`, for an artifact or idea the
+  panel has no entry for (the ark, the expanse, "in God's image").
+- One cue per scene, not per verse: a run of verses and the one thing a
+  reader would want beside them. Cover the chapter; the first cue that
+  covers a verse wins.
+- Reader copy rules apply to a thing's note: plain words, interpretation
+  attributed ("many scholars"), dates hedged.
+- A `name`, `idea` or `word` cue must be something the panel shows for this
+  chapter, or the panel falls back to the verse's first row.
+- `npm run validate` checks the verses and that each cue points somewhere.
+
 ## 6. Art
 
 Pictures are part of done. No AI image is made without Rob's go; everything

@@ -1,4 +1,4 @@
-import { ImageIcon, MapPin } from "lucide-react";
+import { ImageIcon, MapPin, Sun } from "lucide-react";
 import Link from "next/link";
 import type { ReactNode } from "react";
 import { ChartLocator } from "@/components/myrtle/chart-locator";
@@ -15,6 +15,7 @@ import type {
   ChapterWord,
   EchoView,
 } from "@/lib/content/chapter-links";
+import type { ChapterThing } from "@/lib/content/chapter-cues";
 import type { CrossRef } from "@/lib/bible/xrefs";
 
 const KIND: Record<CastMember["kind"], string> = {
@@ -41,7 +42,14 @@ function Links({ links }: { links: ChapterLink[] }) {
   return (
     <ul className="space-y-1">
       {links.map((l) => (
-        <li key={l.href}>
+        <li
+          key={l.href}
+          {...(l.verses?.length && {
+            className: "now-verse",
+            "data-verses": l.verses.join(" "),
+            "data-cue": `idea:${l.href.split("/").at(-1)}`,
+          })}
+        >
           <Link
             href={l.href}
             className="block rounded-md px-2 py-1.5 -mx-2 hover:bg-ink/5 focus-visible:outline-2 focus-visible:outline-focus"
@@ -120,7 +128,12 @@ function Words({ words }: { words: ChapterWord[] }) {
   return (
     <ul className="space-y-3">
       {words.map((w) => (
-        <li key={w.id}>
+        <li
+          key={w.id}
+          className="now-verse"
+          data-verses={w.verses.join(" ")}
+          data-cue={`word:${w.id}`}
+        >
           <p className="flex flex-wrap items-baseline gap-x-2">
             <Link
               href={`/reference/${w.id}`}
@@ -179,8 +192,18 @@ function CrossRefs({ refs }: { refs: CrossRef[] }) {
   );
 }
 
-const verseList = (v: number[]) =>
-  `${v.length === 1 ? "Verse" : "Verses"} ${v.join(", ")}`;
+/** "Verses 1–5, 8": runs of three or more shown as a range. */
+const verseList = (v: number[]) => {
+  const runs: string[] = [];
+  for (let i = 0; i < v.length;) {
+    let j = i;
+    while (j + 1 < v.length && v[j + 1] === v[j] + 1) j++;
+    if (j - i >= 2) runs.push(`${v[i]}–${v[j]}`);
+    else for (let k = i; k <= j; k++) runs.push(String(v[k]));
+    i = j + 1;
+  }
+  return `${v.length === 1 ? "Verse" : "Verses"} ${runs.join(", ")}`;
+};
 
 /** A person's medallion (painted, or the illuminated initial); a place's pin. */
 function Token({ m }: { m: CastMember }) {
@@ -206,7 +229,11 @@ function Token({ m }: { m: CastMember }) {
 function Member({ m }: { m: CastMember }) {
   return (
     // data-verses: the read-along marks who is in the verse being read
-    <li className="now-verse flex gap-3 py-2" data-verses={m.verses.join(" ")}>
+    <li
+      className="now-verse flex gap-3 py-2"
+      data-verses={m.verses.join(" ")}
+      data-cue={`name:${m.id}`}
+    >
       <Token m={m} />
       <div className="min-w-0">
         <p className="type-ui-body text-ink">
@@ -235,7 +262,60 @@ function Member({ m }: { m: CastMember }) {
   );
 }
 
-function Cast({ members }: { members: CastMember[] }) {
+/**
+ * God, for the read-along to turn to when God speaks or is named. No
+ * picture of God: the gilt sun the speaker bubble uses.
+ */
+function God({ verses }: { verses: number[] }) {
+  return (
+    <li
+      className="now-verse flex gap-3 py-2"
+      data-verses={verses.join(" ")}
+      data-cue="god"
+    >
+      <span
+        aria-hidden
+        className="grid size-10 shrink-0 place-items-center rounded-full bg-surface-sunken text-(--speech)"
+      >
+        <Sun className="size-4" />
+      </span>
+      <div className="min-w-0">
+        <p className="type-ui-body text-ink">God</p>
+        <p className="type-ui-caption text-ink-faint">{verseList(verses)}</p>
+      </div>
+    </li>
+  );
+}
+
+/** Things and ideas the chapter's cues bring their own note for: the ark, the lights in the sky. */
+function Things({ things }: { things: ChapterThing[] }) {
+  return (
+    <ul className="space-y-1">
+      {things.map((t) => (
+        <li
+          key={t.key}
+          className="now-verse py-1.5"
+          data-verses={t.verses.join(" ")}
+          data-cue={t.key}
+        >
+          <p className="type-ui-body text-ink">{t.title}</p>
+          <p className="mt-0.5 type-ui-caption text-ink-muted">{t.text}</p>
+          <p className="type-ui-caption text-ink-faint">
+            {verseList(t.verses)}
+          </p>
+        </li>
+      ))}
+    </ul>
+  );
+}
+
+function Cast({
+  members,
+  god,
+}: {
+  members: CastMember[];
+  god?: { verses: number[] };
+}) {
   // Ours first: they have somewhere to go.
   const sorted = [
     ...members.filter((m) => m.ours),
@@ -246,6 +326,7 @@ function Cast({ members }: { members: CastMember[] }) {
   return (
     <>
       <ul className="divide-y divide-rule">
+        {god && <God verses={god.verses} />}
         {head.map((m) => (
           <Member key={m.id} m={m} />
         ))}
@@ -324,16 +405,21 @@ export function ChapterPanel({ links }: { links: ChapterLinks }) {
           where it names.
         </p>
       )}
-      {links.people.length > 0 && (
-        <Section title={`Who (${links.people.length})`}>
-          <Cast members={links.people} />
+      {(links.people.length > 0 || links.god) && (
+        <Section title={`Who (${links.people.length + (links.god ? 1 : 0)})`}>
+          <Cast members={links.people} god={links.god} />
         </Section>
       )}
       {links.events.length > 0 && (
         <Section title="On the map">
           <ul className="space-y-3">
             {links.events.map((e) => (
-              <li key={e.id}>
+              <li
+                key={e.id}
+                className="now-verse"
+                data-verses={e.verses.join(" ")}
+                data-cue={`event:${e.id}`}
+              >
                 <MapLink
                   href={atlasBookHref(links.bookId, links.chapter, e.id)}
                   focus={e.id}
@@ -348,6 +434,11 @@ export function ChapterPanel({ links }: { links: ChapterLinks }) {
               </li>
             ))}
           </ul>
+        </Section>
+      )}
+      {links.things.length > 0 && (
+        <Section title="In the story">
+          <Things things={links.things} />
         </Section>
       )}
       {links.places.length > 0 && (

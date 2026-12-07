@@ -22,6 +22,8 @@ import type { LocatorPlace } from "@/components/myrtle/chart-locator";
 import { getPortrait, nameStandInKind, standIn } from "@/lib/art";
 import { allScenes } from "@/lib/scenes";
 import { chapterArt } from "@/lib/chapter-art";
+import { tagged } from "./bible-chapter";
+import { chapterCues, type ChapterThing } from "./chapter-cues";
 import { isVisible } from "./load";
 import { visiblePaths } from "./paths";
 import type { BookArtImage, Echo, Entity } from "./schema";
@@ -32,7 +34,13 @@ import {
   visibleIdeasByBook,
 } from "./site-content";
 
-export type ChapterLink = { href: string; title: string; note?: string };
+export type ChapterLink = {
+  href: string;
+  title: string;
+  note?: string;
+  /** For a key idea: the verses of this chapter it reads. */
+  verses?: number[];
+};
 
 export type CastMember = {
   id: string;
@@ -75,6 +83,8 @@ export type ChapterEvent = {
   title: string;
   text: string;
   ref: string;
+  /** The verses of this chapter it tells. */
+  verses: number[];
 };
 
 export type ChapterLinks = {
@@ -97,6 +107,12 @@ export type ChapterLinks = {
   echoes: EchoView[];
   /** The measures, money, hours, roles, customs and words it uses, in order. */
   words: ChapterWord[];
+  /** Where God speaks or is named, for the read-along to turn to. */
+  god?: { verses: number[] };
+  /** Things and ideas the chapter's cues bring their own note for. */
+  things: ChapterThing[];
+  /** What the panel turns to at each verse as the chapter is read aloud. */
+  cues: Record<number, string>;
   /** The strongest cross-references out of the chapter (OpenBible.info). */
   xrefs: CrossRef[];
   /** The book's own page in Read, when we have written it. */
@@ -139,6 +155,9 @@ function oursByIndexId(): Map<string, Entity> {
 
 export function chapterLinks(osis: string, chapter: number): ChapterLinks {
   const touches = (ref: string) => touchesChapter(ref, osis, chapter);
+  const text = getChapter("BSB", osis, chapter).verses;
+  const versesOf = (refs: string[]) =>
+    chapterVerses(refs, osis, chapter, text.at(-1)?.v ?? 0);
 
   // Cast and places, in order of first appearance.
   const byId = new Map<string, CastMember>();
@@ -195,7 +214,11 @@ export function chapterLinks(osis: string, chapter: number): ChapterLinks {
     book = { href: `/read/${b.id}`, title: b.title, note: b.bigIdea };
     for (const k of bookIdeas)
       if ([...k.whereToRead, ...k.tags.passages].some(touches))
-        ideas.push({ href: `/read/${b.id}/${k.id}`, title: k.title });
+        ideas.push({
+          href: `/read/${b.id}/${k.id}`,
+          title: k.title,
+          verses: versesOf([...k.whereToRead, ...k.tags.passages]),
+        });
   }
   // Ideas from other books can quote this chapter too (Romans on Abraham).
   for (const { book: b, ideas: bookIdeas } of byBook) {
@@ -248,7 +271,13 @@ export function chapterLinks(osis: string, chapter: number): ChapterLinks {
     getContent().bookMaps.find((m) => m.book === bookId)?.events ?? []
   )
     .filter((e) => isVisible(e) && touches(e.ref))
-    .map((e) => ({ id: e.id, title: e.title, text: e.text, ref: e.ref }));
+    .map((e) => ({
+      id: e.id,
+      title: e.title,
+      text: e.text,
+      ref: e.ref,
+      verses: versesOf([e.ref]),
+    }));
 
   // Echoes in modern media, oldest work first.
   const echoes: EchoView[] = getContent()
@@ -282,8 +311,14 @@ export function chapterLinks(osis: string, chapter: number): ChapterLinks {
     }
   }
 
+  const cues = chapterCues(bookId, chapter);
+  const god = godVerses(osis, chapter, text);
+
   return {
     ...(scene && { scene }),
+    ...(god.length > 0 && { god: { verses: god } }),
+    things: cues.things,
+    cues: cues.byVerse,
     ...(media && { media }),
     ...(map && { map }),
     bookId,
@@ -327,4 +362,42 @@ function chapterWords(osis: string, chapter: number): ChapterWord[] {
     }
   }
   return [...found.values()];
+}
+
+/** The verses of a chapter that any of the references cover, in order. */
+export function chapterVerses(
+  refs: string[],
+  osis: string,
+  chapter: number,
+  last: number,
+): number[] {
+  const at = bookIndex(osis) * 1000 + chapter;
+  const out = new Set<number>();
+  for (const ref of refs)
+    for (const { start, end } of parseRef(ref)?.ranges ?? []) {
+      const a = bookIndex(start.book) * 1000 + start.chapter;
+      const b = bookIndex(end.book) * 1000 + end.chapter;
+      if (a > at || b < at) continue;
+      const from = a < at ? 1 : Math.max(1, start.verse || 1);
+      const to = b > at ? last : end.verse || last;
+      for (let v = from; v <= Math.min(to, last); v++) out.add(v);
+    }
+  return [...out].sort((x, y) => x - y);
+}
+
+/** God's name as the BSB writes it: not "god" or "gods", nor "lord" (a man's title). */
+const GOD = /\b(?:God|LORD|GOD)\b/;
+
+/** The verses where God is named or speaks (the dialogue tags' "lord"). */
+function godVerses(
+  osis: string,
+  chapter: number,
+  verses: { v: number; text?: string }[],
+): number[] {
+  const out = new Set(
+    verses.filter((v) => v.text && GOD.test(v.text)).map((v) => v.v),
+  );
+  for (const q of tagged(osis, chapter)?.quotes ?? [])
+    if (q.who === "lord") for (let v = q.from[0]; v <= q.to[0]; v++) out.add(v);
+  return [...out].sort((a, b) => a - b);
 }

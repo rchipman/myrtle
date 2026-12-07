@@ -18,6 +18,7 @@ import {
   SkipBack,
   SkipForward,
   Mic,
+  PanelRight,
   Sun,
   TextCursorInput,
   Volume2,
@@ -42,6 +43,7 @@ type Word = { v: number; from: number; to: number; start: number; end: number };
 
 const SPEEDS = [1, 1.25, 1.5, 0.85];
 const FOCUS_KEY = "myrtle:read-focus";
+const PANEL_KEY = "myrtle:read-panel";
 /** Text inside a verse that is not the verse's words. */
 const NOT_TEXT =
   'sup, svg, [popover], [aria-hidden="true"], [role="tooltip"], .sr-only';
@@ -96,12 +98,15 @@ export function ReadAlong({
   audio,
   speech,
   speakers,
+  cues,
   prefix,
 }: {
   audio: ChapterAudio;
   /** Each verse's spoken ranges, innermost first (as the text sets them). */
   speech: Record<number, VerseSpeech[]>;
   speakers: Record<string, Speaker>;
+  /** What the panel turns to at each verse (content/books/<id>/cues/). */
+  cues: Record<number, string>;
   /** The verse ids' prefix: `${prefix}-v${n}`. */
   prefix: string;
 }) {
@@ -123,7 +128,7 @@ export function ReadAlong({
         end,
       })),
     );
-  const shown = useRef({ word: -2, verse: -1 });
+  const shown = useRef({ word: -2, verse: -1, cue: "" });
   /** Where the line being read was, to see when it moves on. */
   const lastLine = useRef(-1);
   /** Typewriter mode (Rob, 2026-12-07, optional): the line being read stays
@@ -142,6 +147,31 @@ export function ReadAlong({
     lastLine.current = -1;
     if (on) localStorage.setItem(FOCUS_KEY, "on");
     else localStorage.removeItem(FOCUS_KEY);
+  }
+  /** The panel follows the story (on unless turned off; Rob, 2026-12-07:
+   * "allow the user to toggle off the context panel updates"). */
+  const [panelOn, setPanelOn] = useState(true);
+  const panel = useRef(true);
+  useEffect(() => {
+    const on = localStorage.getItem(PANEL_KEY) !== "off";
+    panel.current = on;
+    setPanelOn(on);
+  }, []);
+  function togglePanel() {
+    const on = !panel.current;
+    panel.current = on;
+    setPanelOn(on);
+    shown.current.cue = "";
+    if (on) localStorage.removeItem(PANEL_KEY);
+    else {
+      localStorage.setItem(PANEL_KEY, "off");
+      for (const el of document.querySelectorAll(
+        "[data-now], [data-now-focus]",
+      )) {
+        el.removeAttribute("data-now");
+        el.removeAttribute("data-now-focus");
+      }
+    }
   }
   // the fade: the verse being read stays, the rest steps back
   useEffect(() => {
@@ -196,13 +226,47 @@ export function ReadAlong({
         ?.setAttribute("data-now-verse", "");
     for (const el of document.querySelectorAll(".now-verse[data-now]"))
       el.removeAttribute("data-now");
-    if (v < 0) return;
+    if (v < 0 || !panel.current) return;
     const rows = document.querySelectorAll<HTMLElement>(
       `.now-verse[data-verses~="${v}"]`,
     );
     for (const el of rows) el.setAttribute("data-now", "");
-    const first = [...rows].find((el) => el.offsetParent);
-    first?.scrollIntoView({ block: "nearest", behavior: "smooth" });
+  }
+
+  /**
+   * The panel turns to what the story is on (Rob, 2026-12-07): whoever is
+   * speaking, else the verse's cue (a place, an event, an idea, the ark),
+   * else the first thing the verse names.
+   */
+  function turnTo(v: number, key: string | undefined) {
+    if (!panel.current) return;
+    const at = (k: string) =>
+      [
+        ...document.querySelectorAll<HTMLElement>(
+          `.now-verse[data-cue="${k}"]`,
+        ),
+      ].find((el) => el.offsetParent);
+    const row =
+      (key && at(key)) ??
+      [
+        ...document.querySelectorAll<HTMLElement>(
+          `.now-verse[data-verses~="${v}"]`,
+        ),
+      ].find((el) => el.offsetParent);
+    for (const el of document.querySelectorAll("[data-now-focus]"))
+      el.removeAttribute("data-now-focus");
+    if (!row) return;
+    row.setAttribute("data-now", "");
+    row.setAttribute("data-now-focus", "");
+    // a long list's tail sits in a closed "And N more"
+    const more = row.closest("details");
+    if (more && !more.open) more.open = true;
+    row.scrollIntoView({
+      block: "nearest",
+      behavior: matchMedia("(prefers-reduced-motion: reduce)").matches
+        ? "auto"
+        : "smooth",
+    });
   }
 
   function speakerAt(w: Word | undefined) {
@@ -236,6 +300,14 @@ export function ReadAlong({
     lit("read-word", range);
     const next = speakerAt(w);
     setVoice((was) => (was?.key === next?.key ? was : next));
+    const said =
+      w && speech[w.v]?.find((r) => w.from >= r.start && w.from < r.end);
+    const cue =
+      said?.divine === "god"
+        ? "god"
+        : said?.who
+          ? `name:${said.who}`
+          : w && cues[w.v];
     if (w && w.v !== shown.current.verse) {
       shown.current.verse = w.v;
       const words = audio.verses.find((x) => x.v === w.v)?.words;
@@ -246,6 +318,11 @@ export function ReadAlong({
           : undefined,
       );
       follow(w.v);
+    }
+    if (w && (cue ?? "") + w.v !== shown.current.cue) {
+      // a new verse with nothing cued keeps the same row if it still applies
+      shown.current.cue = (cue ?? "") + w.v;
+      turnTo(w.v, cue);
     }
     // keep the voice in view, unless the reader is looking elsewhere
     if (range && Date.now() > handsOff.current) {
@@ -383,7 +460,7 @@ export function ReadAlong({
     lit("read-word");
     lit("read-verse");
     follow(-1);
-    shown.current = { word: -2, verse: -1 };
+    shown.current = { word: -2, verse: -1, cue: "" };
   }
 
   /** The verse after (+1) or before (-1) the one being read. */
@@ -483,6 +560,23 @@ export function ReadAlong({
                 <span>{clock(audio.duration)}</span>
               </label>
             )}
+            <button
+              type="button"
+              onClick={togglePanel}
+              aria-pressed={panelOn}
+              title="Panel: turn to who and what the story is on as it is read"
+              className={cn(
+                "grid size-9 place-items-center rounded-full focus-visible:outline-2 focus-visible:outline-focus",
+                panelOn
+                  ? "bg-surface-sunken text-ink"
+                  : "text-ink-muted hover:bg-ink/5 hover:text-ink",
+              )}
+            >
+              <PanelRight aria-hidden className="size-4" />
+              <span className="sr-only">
+                Let the side panel follow the reading
+              </span>
+            </button>
             <button
               type="button"
               onClick={toggleFocus}

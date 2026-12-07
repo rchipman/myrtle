@@ -37,6 +37,7 @@ import { siteTarget } from "../../src/lib/content/targets";
 import { emphasisBalanced, emphasisPhrases } from "../../src/lib/emphasis";
 import { sessionStatus } from "../../src/lib/progress/path";
 import { ERAS } from "../../src/lib/story";
+import { checkCues } from "./cues";
 import { checkSpeech } from "./speech";
 
 export function validate(
@@ -1143,7 +1144,12 @@ export function validate(
 function main() {
   const strict = process.argv.includes("--strict");
   const { content, issues: loadIssues } = loadContent();
-  const issues = [...loadIssues, ...validate(content), ...checkSpeech()];
+  const issues = [
+    ...loadIssues,
+    ...validate(content),
+    ...checkSpeech(),
+    ...checkCues(),
+  ];
   const errors = issues.filter((i) => i.level === "error");
   const warnings = issues.filter((i) => i.level === "warning");
   for (const i of issues)

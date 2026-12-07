@@ -107,3 +107,22 @@ hand for 31,000 verses: it comes from open datasets.
 4. Highlights, saved verses and notes.
 5. Reading plans and their progress.
 6. Study notes, book by book with M4.
+
+## Listening (read-along)
+
+Streams a public-domain reading and lights each word as it is read; timings
+are made with `scripts/audio/align.py` (BSB) and `align_librivox.py` (KJV)
+and live in `data/audio/<translation>/`. Nothing is hosted.
+
+- BSB: Bob Souer (openbible.com/audio/souer). Timing the 18 hydrated books.
+- KJV: Michael Armenta's complete LibriVox reading (archive.org). In progress.
+  Not used: openbible.com's own KJV (very dramatic, likely a computer voice,
+  Rob 2026-12-07) and Alexander Scourby's (still under copyright).
+- A woman's voice as an option for both (Rob, 2026-12-07). Found so far: no
+  complete public-domain KJV read by a woman; openbible.com has BSB readings
+  in folders named arabella and sophia, likely computer voices (to check by
+  ear). If one is used, say plainly that it is a computer voice.
+- Post-MVP, Spanish (Rob, 2026-12-07): a Spanish site with the Reina-Valera
+  1909 (public domain) and its LibriVox reading, mostly by one reader
+  ("Joyfull"), book by book, not yet complete. Same aligner (MMS covers
+  Spanish).

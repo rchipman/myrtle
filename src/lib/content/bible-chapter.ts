@@ -78,7 +78,7 @@ function ownViews(): Map<string, MentionView> {
 }
 
 /** The tagged dialogue of a chapter, where its book has been read through. */
-function tagged(book: string, chapter: number): SpeechFile | undefined {
+export function tagged(book: string, chapter: number): SpeechFile | undefined {
   const id = getContent().books.find((b) => b.osis === book)?.id;
   if (!id) return undefined;
   const file = join(process.cwd(), "content/speech", id, `${chapter}.json`);
