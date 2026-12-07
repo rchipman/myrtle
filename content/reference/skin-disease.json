@@ -1,0 +1,26 @@
+{
+  "id": "skin-disease",
+  "kind": "word",
+  "placeholder": "man",
+  "term": "skin disease",
+  "forms": ["infectious skin disease", "leprosy"],
+  "summary": "The Hebrew tzaraath: a skin condition that made someone ritually unclean. Older Bibles say leprosy, but it is not the disease called leprosy today.",
+  "body": [
+    "Leviticus 13 and 14 tell the priest how to inspect swellings, rashes and white patches, how long to wait and look again, and when to declare someone clean. The same word covers mildew in cloth and spreading mold in the walls of a house (Leviticus 13:47-59; 14:33-53). The priest acted less like a doctor than as the one who decided who could come to worship.",
+    "Greek translators used lepra, a word for scaly skin, and English Bibles from Wycliffe on said “leprosy.” The disease now called leprosy, Hansen’s disease, does not match the signs Leviticus describes, so modern versions like the BSB say “skin disease.”"
+  ],
+  "refs": ["Lev 13:1-46", "Lev 14:1-32"],
+  "claims": [
+    {
+      "text": "Someone with a swelling, rash or bright spot that might be an infectious skin disease was brought to the priest.",
+      "certainty": "scripture",
+      "refs": ["Lev 13:2"]
+    },
+    {
+      "text": "Tzaraath, often translated leprosy, is not Hansen’s disease; the Greek lepra referred to psoriasis-like conditions.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-tzaraath"]
+    }
+  ],
+  "status": "draft"
+}

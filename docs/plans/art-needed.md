@@ -98,9 +98,9 @@ today.
 | Israel camped before Sinai | Exodus, "On eagles' wings" | Tents spread on the plain, the mountain wrapped in cloud above |
 | The elders on the mountain | Exodus, "The book of the covenant" | Moses and the seventy elders eating on the slope; above them only a pavement like sapphire, bright as the sky (Exod 24:10). Never God as a figure |
 | Clean and unclean animals | Leviticus, "Clean and unclean" | A teaching picture: sheep, ox and fish with fins against pig, camel and eagle |
-| Outside the camp | Leviticus, "Outside the camp" | A man with torn clothes and covered lip at the edge of the tents (Lev 13:45-46); the priest coming out to him (Lev 14:3) |
+| Outside the camp | Leviticus, "Outside the camp" | A man with torn clothes and covered lip at the edge of the tents (Lev 13:45-46); the priest coming out to him (Lev 14:3). Commons tried: Tissot's Healing of the Lepers at Capernaum is only 427 px wide |
 | Be holy | Leviticus, "Be holy" | The camp at dawn with the tabernacle at its centre; a quiet, ordinary day |
-| The Jubilee | Leviticus, "Jubilee" | The ram's horn blown on the Day of Atonement; a family walking home to its land |
+| The Jubilee | Leviticus, "Jubilee" | The ram's horn blown on the Day of Atonement; a family walking home to its land. **Commons** in place: the Liberty Bell (Lev 25:10 on it), public/art/ideas/leviticus/jubilee.webp |
 | God walks among them | Leviticus, "I will walk among you" | The tabernacle in the middle of the camp, smoke rising, people at their tents |
 | The camp by its banners | Numbers, "Counted and camped" | Twelve tribes on four sides of the tabernacle, each under its banner (Num 2) |
 | Quails | Numbers, "Who will feed us meat" | Birds falling around the camp at evening (Num 11:31) |

@@ -1,0 +1,26 @@
+{
+  "id": "census",
+  "kind": "word",
+  "placeholder": "man",
+  "term": "census",
+  "forms": [],
+  "summary": "A count of the people. The Book of Numbers is named after its two counts of Israel’s fighting men. The word itself is Latin, from “to assess.”",
+  "body": [
+    "God tells Moses to count every man twenty years old or more who could serve in the army, clan by clan (Numbers 1:2-3). Forty years later, after the generation that left Egypt has died in the wilderness, a second count is taken on the plains of Moab (Numbers 26).",
+    "The English title Numbers comes, through Latin, from the Greek name for these counts. The Hebrew title is Bemidbar, “In the wilderness.” The word census is Latin: in Rome it was a list of men fit to serve, much like the count here."
+  ],
+  "refs": ["Num 1:1-3", "Num 26:1-4"],
+  "claims": [
+    {
+      "text": "Moses was to take a census of the whole congregation of Israel, every man twenty years old or more who could serve in the army.",
+      "certainty": "scripture",
+      "refs": ["Num 1:2-3"]
+    },
+    {
+      "text": "The word census comes from the Latin censere, “to assess”; the Book of Numbers is named after the counting of the Israelites after the exodus.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-census"]
+    }
+  ],
+  "status": "draft"
+}

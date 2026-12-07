@@ -1,0 +1,26 @@
+{
+  "id": "hin",
+  "kind": "word",
+  "placeholder": "artifact-harvest",
+  "term": "hin",
+  "forms": [],
+  "summary": "A measure for liquids like oil and wine, about one to one and a half gallons (4 to 6 liters). Offerings often came with a quarter hin of wine.",
+  "body": [
+    "The hin was a sixth of a bath and held twelve logs. Its modern size depends on the estimate: about 3.7 liters if a bath was 22 liters, as jars marked “bath” suggest, or about 6 liters on the Babylonian reckoning.",
+    "In Leviticus it measures the oil and wine poured out with offerings, such as a quarter hin of wine with a lamb (Leviticus 23:13). The law also asks for “an honest hin,” fair measures in trade, because God brought Israel out of Egypt (Leviticus 19:36)."
+  ],
+  "refs": ["Lev 19:36", "Lev 23:13"],
+  "claims": [
+    {
+      "text": "Israel was told to keep honest scales and weights, an honest ephah and an honest hin.",
+      "certainty": "scripture",
+      "refs": ["Lev 19:36"]
+    },
+    {
+      "text": "In the Israelite liquid measures, a hin was twelve logs and a bath six hin; a bath has been estimated at about 22 liters.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-biblical-units"]
+    }
+  ],
+  "status": "draft"
+}

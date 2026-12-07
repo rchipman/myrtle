@@ -18,6 +18,36 @@ faces (`KeyIdea.card`) merge, before the Path engine.
 - Earning a card uses the existing quiet celebration. In a Path session the
   card is the reward at the end of the Check step.
 
+## Collecting while reading the Bible (Rob, 2026-12-07)
+
+Rob: someone reading the Bible straight through should be able to collect
+the idea cards as they go, optionally, so they never have to redo a book
+they already read. And because an idea's quiz can ask about things the
+chapter does not cover (a New Testament echo, a "go deeper" aside), the
+idea is always read before its questions: never a cold quiz.
+
+- The rule for a card does not change: every question in the idea's quiz
+  answered right. What changes is where that can happen.
+- **Key ideas here.** The reader's side panel lists every key idea whose
+  `tags.passages` touch the chapter. Tapping one opens the idea in the
+  panel (the chapter stays put), with "Collect the card" at its end, which
+  runs its questions there. Reading it earns the usual read credit.
+- **At the end of the passage.** When the last chapter an idea covers is
+  finished (heard to the end or read through, as chapter credit counts it),
+  a card back slides into the panel: "You just read The Jubilee. Collect
+  the card?" It opens the idea first, then the questions. "Not now" leaves
+  it on the shelf.
+- **Ready to collect.** A card whose passages are all in finished chapters
+  shows on the book's shelf and the book page as ready ("4 cards ready from
+  chapters you've read"). Each opens its idea, then its questions. Derived
+  from chapter records and idea passages: no new storage.
+- **Optional.** A setting, "Offer idea cards as I read," turns the
+  end-of-passage prompt off. The "Key ideas here" list stays. Nothing ever
+  blocks the next chapter.
+- **No double rewards.** The chapter keeps its chapter XP; the idea earns
+  read XP once, however it was opened; questions earn first-try XP as they
+  do now.
+
 ## Milestone reviews
 - Triggered at milestones: a new journey station, every 10 cards collected, a
   book's cards complete, and the end of a Path era (e.g. Genesis to Mark).
