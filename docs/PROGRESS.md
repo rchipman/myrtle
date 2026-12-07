@@ -1,5 +1,7 @@
 # Progress
 
+**Working toward the MVP (docs/plans/mvp.md), set 2026-12-06.** Everything drafted ships in the first version. Rob reviews as he reads, and reader feedback shapes it after launch.
+
 _Last updated 2026-12-05. M1 and the design-system redesign are approved. M2 is built and waiting for Rob's review._
 
 ## Done in M1
