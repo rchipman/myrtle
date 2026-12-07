@@ -806,6 +806,7 @@ export function AtlasMap({
         createPortal(
           <EventPin
             event={event}
+            host={el}
             shown={shownEvents.includes(event)}
             chosen={event.id === happening?.id}
             onChoose={() => chooseEvent(event.id)}
@@ -1142,19 +1143,30 @@ function stack(
     el.style.zIndex = id === hover ? "30" : id === focus ? "20" : "";
 }
 
+/** Sets a map marker's place in the stack. */
+function raise(el: HTMLElement, z: string) {
+  el.style.zIndex = z;
+}
+
 /** A world event's pin: a gilt diamond, apart from the places' rings. */
 function EventPin({
   event,
+  host,
   shown,
   chosen,
   onChoose,
 }: {
   event: AtlasWorldEvent;
+  /** Its map marker, raised above its neighbours while pointed at, as the places' are. */
+  host: HTMLElement;
   shown: boolean;
   chosen: boolean;
   onChoose: () => void;
 }) {
   const [hovered, setHovered] = useState(false);
+  useEffect(() => {
+    raise(host, hovered ? "30" : chosen ? "20" : "");
+  }, [host, hovered, chosen]);
   /** Where the card opens, as for a place: below near the top, leftward near the right. */
   const [at, setAt] = useState({ below: false, left: false });
   if (!shown) return null;
