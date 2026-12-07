@@ -71,6 +71,8 @@ type Panel = {
   setPicture: (p: BookArtImage | null) => void;
   /** In place of the panel's title: while listening, where the story is. */
   setHeading: (h: ReactNode) => void;
+  /** Controls beside the title: the follow-along's view switch. */
+  setTools: (t: ReactNode) => void;
 };
 const PanelContext = createContext<Panel | null>(null);
 export const useReaderPanel = () => useContext(PanelContext);
@@ -101,6 +103,7 @@ export function ReaderShell({
   const [map, setMap] = useState<{ focus: string | null } | null>(null);
   const [picture, setPicture] = useState<BookArtImage | null>(null);
   const [said, setHeading] = useState<ReactNode>(null);
+  const [tools, setTools] = useState<ReactNode>(null);
   /** The reader closed the map: the read-along doesn't open it again. */
   const shut = useRef(false);
 
@@ -189,6 +192,7 @@ export function ReaderShell({
         picture,
         setPicture,
         setHeading,
+        setTools,
       }}
     >
       <div
@@ -228,6 +232,7 @@ export function ReaderShell({
           >
             {(!entry && said) || title}
           </h2>
+          {!entry && tools}
           <button
             type="button"
             onClick={toggle}

@@ -1,9 +1,9 @@
 "use client";
 
-import { Lightbulb, MapPin } from "lucide-react";
+import { Lightbulb, MapPin, Users } from "lucide-react";
 import { GodMark } from "@/components/myrtle/god-mark";
 import Link from "next/link";
-import { useEffect, useRef, useState, type ReactNode } from "react";
+import { Fragment, useEffect, useRef, useState, type ReactNode } from "react";
 import { Portrait } from "@/components/myrtle/portrait";
 import { MapLink, MAP_EVENT, type MapAsk } from "./map-link";
 import { useReaderPanel } from "./reader-shell";
@@ -26,6 +26,10 @@ export type FollowName = {
   verses: number[];
   /** Of those, the verses that only speak of them (in quoted speech). */
   spoken?: number[];
+  /** A place: what it lies within, out to the power over it. */
+  within?: string[];
+  /** A group: a people, a tribe, a party. */
+  sort?: string;
   portrait?: string;
   about?: string;
   href?: string;
@@ -89,31 +93,38 @@ export function FollowAlong({
   }, []);
 
   const following = now !== null && !chapter;
-  return (
-    <>
-      {now && (
+
+  // the switch sits in the panel's top bar, beside where the story is (Rob,
+  // 2026-12-07: "move the follow along and the whole chapter into the top
+  // bar as a toggle ... so it doesn't take up space")
+  const setTools = useReaderPanel()?.setTools;
+  const source = now?.source;
+  useEffect(() => {
+    setTools?.(
+      source ? (
         <div
           role="tablist"
           aria-label="Panel view"
-          className="mb-4 flex gap-1 rounded-full border border-rule p-0.5 font-sans text-sm"
+          className="flex shrink-0 gap-0.5 rounded-full border border-rule p-0.5 font-sans text-xs"
         >
           {(
             [
-              ["Follow along", true],
-              ["Whole chapter", false],
+              ["Verse", "Follow along, verse by verse", true],
+              ["Chapter", "The whole chapter", false],
             ] as const
-          ).map(([label, on]) => (
+          ).map(([label, title, on]) => (
             <button
               key={label}
               role="tab"
               type="button"
+              title={title}
               aria-selected={following === on}
               onClick={() => {
                 setChapter(!on);
-                stay.current = !on && now.source === "audio";
+                stay.current = !on && source === "audio";
               }}
               className={cn(
-                "flex-1 rounded-full px-3 py-1 transition-colors focus-visible:outline-2 focus-visible:outline-focus",
+                "min-h-8 rounded-full px-2.5 transition-colors focus-visible:outline-2 focus-visible:outline-focus",
                 following === on
                   ? "bg-ink text-page"
                   : "text-ink-muted hover:text-ink",
@@ -123,7 +134,13 @@ export function FollowAlong({
             </button>
           ))}
         </div>
-      )}
+      ) : null,
+    );
+  }, [following, source, setTools]);
+  useEffect(() => () => setTools?.(null), [setTools]);
+
+  return (
+    <>
       {following && (
         <Following data={data} v={now.v} listening={now.source === "audio"} />
       )}
@@ -169,6 +186,12 @@ function Following({
   const where =
     scene.place?.name ?? event?.place ?? placeNamed?.name ?? data.map;
   const whereId = scene.place?.id ?? (event ? undefined : placeNamed?.id);
+  // what it lies within, out to the power over it (Rob, 2026-12-07)
+  const within =
+    scene.place?.within ??
+    (event ? event.within : undefined) ??
+    data.places.find((p) => (whereId ? p.id === whereId : p.name === where))
+      ?.within;
 
   // the map, if it's open, goes where the story is; while listening it opens
   // by itself, and over a picture's verses gives way to the picture
@@ -194,7 +217,13 @@ function Following({
   useEffect(() => () => setPicture?.(null), [setPicture]);
 
   const cast = data.people.filter(
-    (p) => upTo(there(p), scene.from, v) || scene.cast?.includes(p.id),
+    (p) =>
+      !p.sort && (upTo(there(p), scene.from, v) || scene.cast?.includes(p.id)),
+  );
+  // peoples and groups, apart from who is there by name (Rob, 2026-12-07:
+  // "Pharisees or Israelites ... another categorization")
+  const groups = data.people.filter(
+    (p) => p.sort && upTo(there(p), scene.from, v),
   );
   const things = data.things.filter((t) => upTo(t.verses, scene.from, v));
   const places = data.places.filter(
@@ -230,26 +259,47 @@ function Following({
   })();
   const inFocus = (id: string) => spotlit.has(id);
 
-  // While listening, where the story is takes the panel's top bar, for room
-  // below (Rob, 2026-12-07: "the location will be all the way in the top
-  // bar"): the place, and under it the verse and scene.
+  // Where the story is takes the panel's top bar, for room below (Rob,
+  // 2026-12-07: "the location will be all the way in the top bar"): the
+  // place, and under it what it lies within, like a breadcrumb.
   const setHeading = panel?.setHeading;
-  const heading = listening ? (
-    <span className="flex flex-col">
+  const heading = (
+    <span className="flex min-w-0 flex-col">
       <span className="flex items-center gap-1.5 font-read text-lg leading-6">
         <MapPin aria-hidden className="size-3.5 shrink-0 text-ink-muted" />
         <span key={where} className="follow-in truncate">
           {where ?? "The place isn’t named"}
         </span>
       </span>
-      <span className="truncate type-ui-caption text-ink-muted">
-        Verse {v}
-        {scene.title && <> &middot; {scene.title}</>}
-        {event && <> &middot; {event.title}</>}
-      </span>
+      {within?.length ? (
+        // the power over it stays whole; the regions give way first
+        <span
+          className="flex min-w-0 type-ui-caption whitespace-nowrap text-ink-muted"
+          title={`${within.join(" › ")}. The last is who ruled there then, roughly.`}
+        >
+          <span className="sr-only">In </span>
+          {within.map((n, i) => (
+            <Fragment key={n}>
+              {i > 0 && (
+                <span aria-hidden className="shrink-0 px-1">
+                  ›
+                </span>
+              )}
+              <span
+                className={
+                  i === within.length - 1 ? "shrink-0" : "min-w-0 truncate"
+                }
+              >
+                {n}
+                {i < within.length - 1 && <span className="sr-only">,</span>}
+              </span>
+            </Fragment>
+          ))}
+        </span>
+      ) : null}
     </span>
-  ) : null;
-  const headKey = listening ? `${where}|${v}|${scene.title}|${event?.id}` : "";
+  );
+  const headKey = `${where}|${within?.join()}`;
   useEffect(() => {
     setHeading?.(heading);
     // eslint-disable-next-line react-hooks/exhaustive-deps -- by what it says
@@ -258,32 +308,20 @@ function Following({
 
   return (
     <div aria-live="polite" className="follow-along">
-      <section
-        aria-label="Where"
-        hidden={listening}
-        className="border-b border-rule pb-4"
-      >
-        <p className={OVERLINE}>
-          Verse {v}
-          {scene.title && <> &middot; {scene.title}</>}
+      <p className={OVERLINE}>
+        Verse {v}
+        {scene.title && <> &middot; {scene.title}</>}
+      </p>
+      {event && (
+        <p
+          key={event.id}
+          className="follow-in mt-1 type-ui-caption text-ink-muted"
+        >
+          {event.title}
         </p>
-        <p className="mt-2 flex items-center gap-2 font-read text-read-1 leading-read-tight text-ink">
-          <MapPin aria-hidden className="size-4 shrink-0 text-ink-muted" />
-          <span key={where} className="follow-in">
-            {where ?? "The place isn’t named"}
-          </span>
-        </p>
-        {event && (
-          <p
-            key={event.id}
-            className="follow-in mt-1 type-ui-caption text-ink-muted"
-          >
-            {event.title}
-          </p>
-        )}
-      </section>
+      )}
 
-      <section aria-label="Who" className={listening ? "pb-4" : "py-4"}>
+      <section aria-label="Who" className="py-4">
         <h3 className={OVERLINE}>Who</h3>
         <Sliding
           items={[
@@ -312,6 +350,21 @@ function Following({
         )}
         <SpokenOf names={spokenOf} now={inVerse} />
       </section>
+
+      {groups.length > 0 && (
+        <section
+          aria-label="Peoples and groups"
+          className="border-t border-rule py-4"
+        >
+          <h3 className={OVERLINE}>Peoples and groups</h3>
+          <Sliding
+            items={groups.map((p) => ({
+              key: p.id,
+              node: <NameRow n={p} now={inVerse(p.verses)} group />,
+            }))}
+          />
+        </section>
+      )}
 
       {(things.length > 0 || places.length > 0) && (
         <section
@@ -494,10 +547,12 @@ function NameRow({
   n,
   now,
   place,
+  group,
 }: {
   n: FollowName;
   now: boolean;
   place?: boolean;
+  group?: boolean;
 }) {
   const name = n.href ? (
     <Link
@@ -511,12 +566,16 @@ function NameRow({
   );
   return (
     <div className={cn("flex items-center gap-3 py-1.5", now && "follow-now")}>
-      {place ? (
+      {place || group ? (
         <span
           aria-hidden
           className="grid size-8 shrink-0 place-items-center rounded-full border border-rule bg-surface-sunken text-ink-muted"
         >
-          <MapPin className="size-3.5" />
+          {group ? (
+            <Users className="size-3.5" />
+          ) : (
+            <MapPin className="size-3.5" />
+          )}
         </span>
       ) : (
         <Portrait
@@ -528,9 +587,17 @@ function NameRow({
       )}
       <div className="min-w-0">
         <p className="type-ui-body text-ink">{name}</p>
-        {n.about && (
-          <p className="truncate type-ui-caption text-ink-muted">{n.about}</p>
+        {(n.sort || n.about) && (
+          <p className="truncate type-ui-caption text-ink-muted">
+            {n.sort ?? n.about}
+          </p>
         )}
+        {n.within?.length ? (
+          <p className="truncate type-ui-caption text-ink-faint">
+            <span className="sr-only">In </span>
+            {n.within.join(" › ")}
+          </p>
+        ) : null}
       </div>
     </div>
   );

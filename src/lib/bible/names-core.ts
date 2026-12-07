@@ -103,6 +103,18 @@ export function markNames(
  * the next; poetry without quotation marks reads as told, so this only ever
  * moves a name out of the scene where the text marks it as speech.
  */
+/**
+ * Is the name at [from, to) spoken to, not of? It opens the quote or follows
+ * "O " ("“Hagar, …”", "O Israel!"), or a few words after "you, " ("Woe to
+ * you, scribes and Pharisees, you hypocrites!"), and a comma, "!", "?" or the
+ * quote's end comes right after it.
+ */
+function addressed(text: string, from: number, to: number): boolean {
+  if (!/^[,!?”]/.test(text.slice(to))) return false;
+  const before = text.slice(0, from);
+  return /(“|O )$/.test(before) || /\byou, (?:[a-z]+ ){0,3}$/.test(before);
+}
+
 export function spokenOf(
   verses: readonly { v: number; text: string }[],
   named: Readonly<Record<string, readonly string[]>>,
@@ -132,11 +144,8 @@ export function spokenOf(
           "gu",
         );
         for (const m of text.matchAll(re)) {
-          const end = m.index + form.length;
-          const before = text.slice(Math.max(0, m.index - 2), m.index);
-          const spokenTo =
-            /(“|O )$/.test(before) && /^[,!?”]/.test(text.slice(end));
           written = true;
+          const spokenTo = addressed(text, m.index, m.index + form.length);
           if (!at[m.index] || spokenTo) told = true;
         }
         if (told) break;
@@ -151,7 +160,8 @@ export function spokenOf(
           );
           for (const m of text.matchAll(re)) {
             written = true;
-            if (!at[m.index]) told = true;
+            if (!at[m.index] || addressed(text, m.index, m.index + m[0].length))
+              told = true;
           }
           if (told) break;
         }

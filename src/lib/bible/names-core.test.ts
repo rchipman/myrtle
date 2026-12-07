@@ -128,3 +128,34 @@ describe("spokenOf, a list in speech", () => {
     expect([...got.keys()].sort()).toEqual(["amorite", "hivite"]);
   });
 });
+
+describe("spokenOf, those spoken to after 'you,'", () => {
+  const forms = (id: string) =>
+    ({ pharisee: ["Pharisee"], abraham: ["Abraham"] })[id] ?? [];
+  it("keeps the Pharisees there when Jesus speaks to them", () => {
+    const out = spokenOf(
+      [
+        {
+          v: 13,
+          text: "“But woe to you, scribes and Pharisees, you hypocrites! You shut the kingdom.”",
+        },
+      ],
+      { "13": ["pharisee"] },
+      forms,
+    );
+    expect(out.get("pharisee")).toBeUndefined();
+  });
+  it("still counts a name in a clause after 'you,' as spoken of", () => {
+    const out = spokenOf(
+      [
+        {
+          v: 58,
+          text: "“Truly, truly, I tell you, before Abraham was born, I am!”",
+        },
+      ],
+      { "58": ["abraham"] },
+      forms,
+    );
+    expect(out.get("abraham")).toEqual(new Set([58]));
+  });
+});

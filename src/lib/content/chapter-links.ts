@@ -28,6 +28,8 @@ import { SHOW_DRAFTS } from "@/lib/drafts";
 import { tagged } from "./bible-chapter";
 import { chapterCues, type ChapterThing } from "./chapter-cues";
 import { cueVerses } from "@/lib/cues";
+import { chapterEra } from "./name-reach";
+import { placeWithin } from "./place-within";
 import { isVisible } from "./load";
 import { visiblePaths } from "./paths";
 import type { BookArtImage, Echo, Entity } from "./schema";
@@ -56,6 +58,10 @@ export type CastMember = {
   verses: number[];
   /** Of those, the ones that only speak of them (names-core spokenOf). */
   spoken?: number[];
+  /** A place: what it lies within, out to the power over it (place-within). */
+  within?: string[];
+  /** A group: what sort, a people, a tribe, a party (groupSort). */
+  sort?: string;
   /** Our own entry for them, where we wrote one. */
   ours?: { kind: string; id: string; name: string };
   /** Our painted portrait, where there is one. */
@@ -93,6 +99,8 @@ export type ChapterEvent = {
   verses: number[];
   /** Where it happened, as its pin names it. */
   place?: string;
+  /** What that place lies within (place-within). */
+  within?: string[];
 };
 
 /**
@@ -104,7 +112,7 @@ export type ChapterScene = {
   to: number;
   title?: string;
   /** Where it happens, when the scene says. */
-  place?: { id: string; name: string };
+  place?: { id: string; name: string; within?: string[] };
   /** Who is there though the verses don't name them (index ids). */
   cast?: string[];
   /** Anecdotes and facts, each from its verse on. */
@@ -196,6 +204,7 @@ export function chapterLinks(osis: string, chapter: number): ChapterLinks {
   const verses = chapterNames(osis, chapter);
   const ours = oursByIndexId();
   const dives = new Map(visibleDives().map((d) => [d.entity, d]));
+  const era = chapterEra(osis, chapter);
   for (const v of Object.keys(verses)
     .map(Number)
     .sort((a, b) => a - b)) {
@@ -227,6 +236,8 @@ export function chapterLinks(osis: string, chapter: number): ChapterLinks {
         kind: e.kind,
         about: e.brief ?? e.about,
         verses: [v],
+        ...(e.kind === "place" && { within: placeWithin(id, era) }),
+        ...(e.kind === "group" && { sort: groupSort(e) }),
         ...(own && { ours: { kind: own.kind, id: own.id, name: own.name } }),
         ...(own && getPortrait(own.portrait)
           ? { portrait: own.portrait }
@@ -245,6 +256,11 @@ export function chapterLinks(osis: string, chapter: number): ChapterLinks {
     const s = spoken.get(c.id);
     if (s) c.spoken = c.verses.filter((v) => s.has(v));
   }
+  // a group goes by the word the chapter uses: "Israelites", "Pharisees"
+  const plain = text.map((t) => t.text).join(" ");
+  for (const c of byId.values())
+    if (c.kind === "group" && !c.ours)
+      c.name = writtenAs(c.id, plain) ?? c.name;
   const cast = [...byId.values()];
 
   // Key ideas whose passages touch this chapter.
@@ -321,6 +337,7 @@ export function chapterLinks(osis: string, chapter: number): ChapterLinks {
       verses: versesOf([e.ref]),
       place:
         (e.place ? nameEntry(e.place)?.name : undefined) ?? e.location?.name,
+      ...(e.place && { within: placeWithin(e.place, era) }),
     }));
 
   // Echoes in modern media, oldest work first.
@@ -368,7 +385,13 @@ export function chapterLinks(osis: string, chapter: number): ChapterLinks {
             from: vs[0],
             to: vs.at(-1)!,
             title: sc.title,
-            ...(at && { place: { id: sc.place!, name: at.name } }),
+            ...(at && {
+              place: {
+                id: sc.place!,
+                name: at.name,
+                within: placeWithin(sc.place!, era),
+              },
+            }),
             ...(sc.cast?.length && { cast: sc.cast }),
             ...(sc.notes?.length && {
               notes: sc.notes.map((n) => ({
@@ -409,6 +432,39 @@ export function chapterLinks(osis: string, chapter: number): ChapterLinks {
     xrefs: chapterXrefs(osis, chapter),
     ...(book && { book }),
   };
+}
+
+/** The form of a name the text writes, a plural included. */
+function writtenAs(id: string, text: string): string | undefined {
+  for (const form of nameForms(id)) {
+    const at = text.match(
+      new RegExp(
+        `(?<![\\p{L}\\p{N}])${form.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}(?:s|es|ites?)?(?![\\p{L}\\p{N}])`,
+        "u",
+      ),
+    );
+    if (at) return at[0];
+  }
+  return undefined;
+}
+
+/**
+ * What sort of group (Rob, 2026-12-07: "Pharisees or Israelites ... work
+ * group or I guess ethnicity, that's another categorization"), read from the
+ * index's own line on it.
+ */
+export function groupSort(e: Pick<NameEntry, "id" | "about">): string {
+  const a = e.about ?? "";
+  if (e.id === "israel") return "A people";
+  if (/\btribe\b/i.test(a)) return "A tribe";
+  if (/^Religious group/i.test(a)) return "A religious party";
+  if (/^Religious category/i.test(a)) return "A vow";
+  if (/^Political group/i.test(a)) return "A political party";
+  if (/^Philosophical/i.test(a)) return "A school of thought";
+  if (/^Scribal/i.test(a)) return "A family of scribes";
+  if (/^(Warriors|A military)/i.test(a)) return "Fighting men";
+  if (/^Group of Jews/i.test(a)) return "A synagogue";
+  return "A people";
 }
 
 /** One scene per section heading; verses before the first make their own. */
