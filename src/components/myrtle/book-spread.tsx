@@ -69,6 +69,21 @@ export function BookCover({ book }: { book: OpenBook }) {
   );
 }
 
+/**
+ * Behind the whole opened book (Rob, 2026-12-06): its cover painting, blurred
+ * far out of focus and faint, so each book's prologue has its own light.
+ * A small copy is enough once blurred.
+ */
+export function BookBackdrop({ book }: { book: OpenBook }) {
+  const img = book.hero?.image;
+  if (!img) return null;
+  return (
+    <div aria-hidden className="book-backdrop">
+      <Image src={img.src} alt="" fill sizes="96px" className="object-cover" />
+    </div>
+  );
+}
+
 /** The pictures on the about pages, credited at the end of them. */
 function creditsOf(book: OpenBook) {
   return [book.hero, ...book.context.map((c) => c.art)].flatMap((a) =>

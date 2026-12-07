@@ -6,6 +6,7 @@ import { BookPages } from "@/components/myrtle/book-pages";
 import {
   aboutFlow,
   castFlow,
+  BookBackdrop,
   BookCover,
   DiveInSpread,
 } from "@/components/myrtle/book-spread";
@@ -63,7 +64,8 @@ export default async function Page({ params }: PageProps<"/read/[book]/open">) {
   const catalog = journeyCatalog().books.find((b) => b.id === book.id);
 
   return (
-    <div className="flex h-dvh flex-col">
+    <div className="relative isolate flex h-dvh flex-col">
+      <BookBackdrop book={book} />
       <EscapeTo href={back} />
       <FocusBar
         wide

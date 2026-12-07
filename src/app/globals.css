@@ -1028,6 +1028,23 @@ html .tr-pair[data-pick="KJV"] [data-tr="BSB"] {
     6px 6px 0 -1px var(--surface-raised),
     6px 6px 0 0 var(--rule-strong);
 }
+/* The opened book's cover, blurred and faint behind everything
+   (BookBackdrop). Scaled past its edges so the blur has no rim. */
+.book-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  overflow: hidden;
+  pointer-events: none;
+}
+.book-backdrop img {
+  filter: blur(48px) saturate(0.8);
+  transform: scale(1.25);
+  opacity: 0.32;
+}
+[data-theme="ink"] .book-backdrop img {
+  opacity: 0.22;
+}
 /* The picture credits close the right page. */
 .book-credits {
   margin-top: var(--space-6);
