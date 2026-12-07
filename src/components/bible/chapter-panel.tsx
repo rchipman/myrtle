@@ -3,6 +3,7 @@ import Link from "next/link";
 import type { ReactNode } from "react";
 import { ChartLocator } from "@/components/myrtle/chart-locator";
 import { MapLink } from "@/components/bible/map-link";
+import { MyMarks } from "@/components/bible/my-marks";
 import { atlasBookHref } from "@/lib/atlas-href";
 import { formatRef } from "@/lib/bible/reference";
 import { OutsidePicture } from "@/components/myrtle/outside-picture";
@@ -352,7 +353,14 @@ function Cast({
  * book in Read, key ideas, Path sessions, Atlas journeys), then who and
  * where the chapter names.
  */
-export function ChapterPanel({ links }: { links: ChapterLinks }) {
+export function ChapterPanel({
+  links,
+  at,
+}: {
+  links: ChapterLinks;
+  /** The chapter, for the reader's own notes and highlights. */
+  at: { book: string; osis: string; chapter: number };
+}) {
   const myrtle = [...(links.book ? [links.book] : []), ...links.ideas];
   return (
     <div>
@@ -378,6 +386,7 @@ export function ChapterPanel({ links }: { links: ChapterLinks }) {
           </figcaption>
         </figure>
       )}
+      <MyMarks {...at} heading="Your notes" className="mb-6" />
       {myrtle.length > 0 && (
         <Section title="Read more">
           <Links links={myrtle} />

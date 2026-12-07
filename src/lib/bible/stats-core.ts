@@ -1,0 +1,238 @@
+/**
+ * Counting the text (stats.ts reads it; this is pure so it is unit-tested).
+ * Words are runs of letters and apostrophes, with a trailing "'s" dropped.
+ */
+import type { ChapterData } from "./text-core";
+
+export type Counts = {
+  chapters: Array<{ n: number; words: number; verses: number }>;
+  total: number;
+  verses: number;
+  /** Lowercased word → times. */
+  words: Map<string, number>;
+  /** Lowercased word → times written with a capital away from a sentence's start. */
+  caps: Map<string, number>;
+  /** Lowercased word → times away from a sentence's start. */
+  mid: Map<string, number>;
+  /** Four-word phrases (lowercased) → times, and how each was first written. */
+  phrases: Map<string, number>;
+  shown: Map<string, string>;
+  divine: { lord: number; god: number; lordGod: number; lordTitle: number };
+  chars: number;
+  wjChars: number;
+};
+
+/** Small words left out of the word lists (never out of the counts). */
+export const STOP = new Set(
+  (
+    "a about after again against all also am among an and any are as at away " +
+    "be because been before being both but by came can come could did do " +
+    "does down each even every for from go had has have he her here him his " +
+    "how i if in into is it its just let like made make many may me more much " +
+    "my no not now o of on one or our out over own said say says shall she " +
+    "should so such than that the their them then there these they this " +
+    "those through to toward until up upon us very was we went were what " +
+    "when where which who whom why will with would yet you your yours " +
+    "god lord lord's"
+  ).split(" "),
+);
+
+const WORD = /[A-Za-z]+(?:['’][A-Za-z]+)*|\d[\d,]*/g;
+
+export function countText(chapters: readonly ChapterData[]): Counts {
+  const c: Counts = {
+    chapters: [],
+    total: 0,
+    verses: 0,
+    words: new Map(),
+    caps: new Map(),
+    mid: new Map(),
+    phrases: new Map(),
+    shown: new Map(),
+    divine: { lord: 0, god: 0, lordGod: 0, lordTitle: 0 },
+    chars: 0,
+    wjChars: 0,
+  };
+  const add = (m: Map<string, number>, k: string) =>
+    m.set(k, (m.get(k) ?? 0) + 1);
+  for (const ch of chapters) {
+    let words = 0;
+    let verses = 0;
+    for (const v of ch.verses) {
+      if (v.omitted || !v.text) continue;
+      verses++;
+      c.chars += v.text.length;
+      for (const [a, b] of v.wj ?? []) c.wjChars += b - a;
+      // a number is not a word, but no phrase runs across one
+      const raw: string[] = [];
+      for (const m of v.text.matchAll(WORD)) {
+        if (/^\d/.test(m[0])) {
+          raw.push("");
+          continue;
+        }
+        const w = m[0].replace(/['’]s$/, "").replace(/’/g, "'");
+        const lower = w.toLowerCase();
+        const before = v.text.slice(0, m.index).trimEnd();
+        const start = before === "" || /[.?!:“‘"(]$/.test(before);
+        add(c.words, lower);
+        if (!start) {
+          add(c.mid, lower);
+          if (/^[A-Z]/.test(w)) add(c.caps, lower);
+        }
+        if (w === "LORD") c.divine.lord++;
+        else if (w === "GOD") c.divine.lordGod++;
+        else if (w === "God") c.divine.god++;
+        else if (w === "Lord") c.divine.lordTitle++;
+        raw.push(w);
+      }
+      words += raw.filter(Boolean).length;
+      for (let i = 0; i + 4 <= raw.length; i++) {
+        if (raw.slice(i, i + 4).includes("")) continue;
+        const key = raw
+          .slice(i, i + 4)
+          .join(" ")
+          .toLowerCase();
+        add(c.phrases, key);
+        if (!c.shown.has(key)) c.shown.set(key, raw.slice(i, i + 4).join(" "));
+      }
+    }
+    c.chapters.push({ n: ch.chapter, words, verses });
+    c.total += words;
+    c.verses += verses;
+  }
+  // "Lord GOD" is one name: its "Lord" is not the title
+  c.divine.lordTitle -= c.divine.lordGod;
+  return c;
+}
+
+export type BookStats = {
+  words: number;
+  verses: number;
+  chapters: Array<{ n: number; words: number }>;
+  /** 1 is the longest of the 66 books, by words. */
+  rank: number;
+  avgVerse: number;
+  bibleAvgVerse: number;
+  longest: { n: number; words: number };
+  shortest: { n: number; words: number };
+  /** Words used here far more than in the rest of the Bible. */
+  distinctive: Array<{ word: string; count: number; times: number }>;
+  names: Array<{ name: string; count: number }>;
+  phrases: Array<{ text: string; count: number }>;
+  divine: Counts["divine"];
+  /** The share of the book's letters that are words of Jesus (BSB markup). */
+  jesusShare?: number;
+};
+
+/** Whether a word is a name: capitalized nearly every time it is mid-sentence. */
+function nameWords(all: Iterable<Counts>) {
+  const caps = new Map<string, number>();
+  const mid = new Map<string, number>();
+  for (const c of all) {
+    for (const [k, n] of c.caps) caps.set(k, (caps.get(k) ?? 0) + n);
+    for (const [k, n] of c.mid) mid.set(k, (mid.get(k) ?? 0) + n);
+  }
+  const names = new Set<string>();
+  for (const [k, n] of mid)
+    if (n >= 2 && (caps.get(k) ?? 0) / n >= 0.9 && k.length > 1) names.add(k);
+  return names;
+}
+
+/** Capitalized every time, but not a person or a place. */
+const NOT_NAMES = new Set(
+  "selah psalm hallelujah hosts amen sabbath most high almighty".split(" "),
+);
+
+let namesCache: { of: Map<string, Counts>; names: Set<string> } | undefined;
+
+export function bookStats(
+  osis: string,
+  bible: Map<string, Counts>,
+): BookStats | undefined {
+  const c = bible.get(osis);
+  if (!c || !c.total) return undefined;
+  if (namesCache?.of !== bible)
+    namesCache = { of: bible, names: nameWords(bible.values()) };
+  const names = namesCache.names;
+  const all = [...bible.values()];
+  const bibleWords = all.reduce((n, x) => n + x.total, 0);
+  const bibleVerses = all.reduce((n, x) => n + x.verses, 0);
+  const everywhere = (w: string) =>
+    all.reduce((n, x) => n + (x.words.get(w) ?? 0), 0);
+
+  const rest = bibleWords - c.total;
+  const distinctive = [...c.words]
+    .filter(
+      ([w, n]) =>
+        n >= 4 && w.length > 2 && !STOP.has(w) && !names.has(w) && w !== "i",
+    )
+    .map(([word, count]) => {
+      const r = everywhere(word) - count;
+      const times = count / c.total / ((r + 0.5) / rest);
+      return { word, count, times, score: count * Math.log(times) };
+    })
+    .filter((x) => x.times >= 3)
+    .sort((a, b) => b.score - a.score)
+    .slice(0, 8)
+    .map(({ word, count, times }) => ({
+      word,
+      count,
+      times: Math.round(times),
+    }));
+
+  const nameList = [...c.words]
+    .filter(
+      ([w]) => names.has(w) && !STOP.has(w) && !NOT_NAMES.has(w) && w !== "i",
+    )
+    .sort((a, b) => b[1] - a[1])
+    .slice(0, 8)
+    .map(([w, count]) => ({ name: shownName(w, c), count }));
+
+  const phrases: BookStats["phrases"] = [];
+  const picked: string[][] = [];
+  for (const [key, count] of [...c.phrases].sort((a, b) => b[1] - a[1])) {
+    if (count < 3 || phrases.length >= 5) break;
+    const ws = key.split(" ");
+    if (ws.filter((w) => !STOP.has(w)).length < 1) continue;
+    // a phrase sliding along one already picked says the same thing
+    const overlaps = picked.some(
+      (p) =>
+        p.slice(1).join(" ") === ws.slice(0, 3).join(" ") ||
+        p.slice(0, 3).join(" ") === ws.slice(1).join(" ") ||
+        p.join(" ") === key,
+    );
+    picked.push(ws);
+    if (overlaps) continue;
+    phrases.push({ text: c.shown.get(key) ?? key, count });
+  }
+
+  const sized = c.chapters.filter((x) => x.words > 0);
+  const longest = sized.reduce((a, b) => (b.words > a.words ? b : a));
+  const shortest = sized.reduce((a, b) => (b.words < a.words ? b : a));
+  const rank = 1 + all.filter((x) => x.total > c.total).length;
+
+  return {
+    words: c.total,
+    verses: c.verses,
+    chapters: c.chapters.map(({ n, words }) => ({ n, words })),
+    rank,
+    avgVerse: c.total / c.verses,
+    bibleAvgVerse: bibleWords / bibleVerses,
+    longest: { n: longest.n, words: longest.words },
+    shortest: { n: shortest.n, words: shortest.words },
+    distinctive,
+    names: nameList,
+    phrases,
+    divine: c.divine,
+    jesusShare: c.wjChars ? c.wjChars / c.chars : undefined,
+  };
+}
+
+/** A name as the text writes it ("abram" → "Abram"). */
+function shownName(w: string, c: Counts) {
+  for (const s of c.shown.values()) {
+    const hit = s.split(" ").find((x) => x.toLowerCase() === w);
+    if (hit && /^[A-Z]/.test(hit)) return hit;
+  }
+  return w[0].toUpperCase() + w.slice(1);
+}

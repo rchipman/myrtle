@@ -160,7 +160,12 @@ export default async function Page({
     <ReaderShell
       key={title}
       title={`In ${title}`}
-      panel={<ChapterPanel links={links} />}
+      panel={
+        <ChapterPanel
+          links={links}
+          at={{ book: id, osis: book.osis, chapter }}
+        />
+      }
       dock={
         <ChapterMap
           book={id}

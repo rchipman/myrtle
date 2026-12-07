@@ -31,12 +31,14 @@ const OWN_CLICKS = "a, button, input, textarea, select, summary, [popover]";
 const NOT_WORDS =
   'sup, svg, [popover], [aria-hidden="true"], [role="tooltip"], .sr-only';
 const PREFIXES = ["bsb", "kjv"];
-const TONE_NAMES: Record<MarkTone, string> = {
+export const TONE_NAMES: Record<MarkTone, string> = {
   gilt: "Gold",
   sage: "Green",
   sky: "Blue",
   rose: "Rose",
 };
+/** Asks the verse menu to open on a verse (my-marks.tsx). */
+export const OPEN_AT = "myrtle:open-at";
 /** Asks the read-along to play from a verse. */
 export const PLAY_FROM = "myrtle:play-from";
 
@@ -236,6 +238,26 @@ export function VerseMenu({
     setTimeout(() => (dragged.current = false), 0);
     open(Math.min(d.from, d.to), Math.max(d.from, d.to));
   });
+
+  // a row in "Your notes" (the panel), or #mark-N from a book's prologue
+  const openAt = useEffectEvent((v: number) => {
+    if (!verseEls(v).length) return;
+    verseEls(v)
+      .find((el) => el.checkVisibility())
+      ?.scrollIntoView({ block: "center", behavior: "smooth" });
+    open(v);
+  });
+  useEffect(() => {
+    const on = (e: Event) => openAt((e as CustomEvent<{ v: number }>).detail.v);
+    window.addEventListener(OPEN_AT, on);
+    const m = /^#mark-(\d+)$/.exec(location.hash);
+    // after the first paint, once the verses are laid out
+    const t = m ? setTimeout(() => openAt(Number(m[1])), 0) : undefined;
+    return () => {
+      window.removeEventListener(OPEN_AT, on);
+      clearTimeout(t);
+    };
+  }, []);
 
   const onKey = useEffectEvent((e: KeyboardEvent) => {
     if (e.key === "Escape" && picked) close();
