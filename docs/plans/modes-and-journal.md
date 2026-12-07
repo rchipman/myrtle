@@ -53,6 +53,33 @@ A view marks a page as seen. An exploration counts it as done. Both are new
 timestamped records (`ExploreRecord`), so the rules stay derived and
 mergeable as now.
 
+## 1a. The old "guide me / explore" setting goes; "currently reading" replaces it
+
+Rob, 2026-12-07: the welcome panel's "Guide me" and "Let me explore"
+choice only changed the Continue pill (and hid one note), so it stops being a
+setting.
+
+- The welcome panel keeps the familiarity question and offers two plain
+  actions: **Start The Whole Story** and **Look around**.
+- **Currently reading** is worked out from progress, not stored as a
+  setting. It is the most recent thing the reader is part way through:
+  - a path, once two of its steps have been opened
+  - a book's key ideas, once two of them have been read or viewed
+  - a book of the Bible, once two of its chapters have been read
+  - a deep dive, once two of its sections have been viewed
+
+  Finishing something takes it off the list. Being derived, it merges
+  across devices like the rest of progress, and it needs no new records
+  beyond the views in section 1.
+- **The floating Continue pill** shows only when there is something
+  currently reading, and it links to the next unread page in it: "Continue:
+  Exodus · The burning bush". Before that it stays hidden, so a reader who
+  has only looked at a page or two sees nothing.
+- My Journey can show the full list of what is currently being read, not
+  just the latest.
+- The "Return to step N" pill, shown after following a link out of a path
+  step, stays as it is.
+
 ## 2. Bookmarks
 
 Any path step, deep dive, key idea or Bible chapter can be bookmarked with
