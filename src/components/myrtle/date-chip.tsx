@@ -34,12 +34,13 @@ export function DateChip({
   const anchor = `--${popId}`;
   const { era, near, far } = yearsAgo(text, now);
   const events = eventsAround(text, popId);
+  // h: the sheet's heading id; none for the hover card, which has no close button
   const card = (h?: string) => (
     <>
       <span className="flex items-center gap-1.5 text-[0.6875rem] tracking-[0.12em] text-ink-muted uppercase">
         <CalendarDays aria-hidden className="size-3.5" strokeWidth={1.75} />
         Date
-        <SheetClose popId={popId} />
+        {h && <SheetClose popId={popId} />}
       </span>
       <span
         id={h}
@@ -57,7 +58,7 @@ export function DateChip({
           : "BC, “before Christ,” counts back from the traditional year of Jesus' birth, so larger numbers are longer ago."}{" "}
         There is no year 0.
       </span>
-      {events.length > 0 && <AroundThisTime events={events} />}
+      {events.length > 0 && <AroundThisTime events={events} preview={!h} />}
     </>
   );
   return (
@@ -77,10 +78,10 @@ export function DateChip({
         />
         <span className="sr-only"> (date)</span>
       </button>
+      {/* not inert, unlike the other chips' hover cards: "Another" is pressed here */}
       <span
         aria-hidden
-        inert
-        className="then-now-pop rounded-lg border border-rule bg-surface-raised p-3 font-ui text-sm text-ink shadow-raised"
+        className="then-now-pop then-now-pop-live rounded-lg border border-rule bg-surface-raised p-3 font-ui text-sm text-ink shadow-raised"
         style={{ positionAnchor: anchor } as CSSProperties}
       >
         {card()}

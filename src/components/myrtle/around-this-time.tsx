@@ -9,7 +9,14 @@ import type { WorldEventView } from "@/lib/world-events";
  * world, and "Another" to walk the rest. The order is set on the server, so
  * the first event is the same in both renders.
  */
-export function AroundThisTime({ events }: { events: WorldEventView[] }) {
+export function AroundThisTime({
+  events,
+  preview = false,
+}: {
+  events: WorldEventView[];
+  /** In the hover card: clickable, but kept out of the tab order (the sheet has the real one). */
+  preview?: boolean;
+}) {
   const [at, setAt] = useState(0);
   const e = events[at % events.length];
   if (!e) return null;
@@ -23,6 +30,7 @@ export function AroundThisTime({ events }: { events: WorldEventView[] }) {
         {events.length > 1 && (
           <button
             type="button"
+            tabIndex={preview ? -1 : undefined}
             onClick={() => setAt(at + 1)}
             className="-my-2 inline-flex min-h-9 items-center rounded-pill px-2 text-xs text-ink-muted underline decoration-rule underline-offset-2 hover:text-ink hover:decoration-ink"
           >

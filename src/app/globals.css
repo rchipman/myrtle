@@ -363,10 +363,23 @@ html .tr-pair[data-pick="KJV"] [data-tr="BSB"] {
   text-align: left;
   pointer-events: none;
 }
+/* A hover card with something to press (the date card's "Another") stays
+ * open while the pointer is on it, and a bridge over the gap keeps it open
+ * on the way there from the chip, above or below. */
+.then-now-pop-live {
+  pointer-events: auto;
+}
+.then-now-pop-live::before {
+  content: "";
+  position: absolute;
+  inset: -0.625rem 0;
+  z-index: -1;
+}
 @supports (position-area: block-end) {
   @media (hover: hover) {
     :is(.then-now-chip, .mention-chip):is(:hover, :focus-visible)
-      + .then-now-pop:not(:has(+ :popover-open)) {
+      + .then-now-pop:not(:has(+ :popover-open)),
+    .then-now-pop-live:hover:not(:has(+ :popover-open)) {
       display: block;
     }
   }
