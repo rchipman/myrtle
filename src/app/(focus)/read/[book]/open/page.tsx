@@ -7,8 +7,6 @@ import {
   aboutFlow,
   castFlow,
   BookCover,
-  BookSpread,
-  CastSpread,
   DiveInSpread,
 } from "@/components/myrtle/book-spread";
 import { EscapeTo } from "@/components/shell/escape-to";
@@ -63,9 +61,6 @@ export default async function Page({ params }: PageProps<"/read/[book]/open">) {
   );
   const deck = book.ideas.map((i) => ({ ...i, image: faces.get(i.id) }));
   const catalog = journeyCatalog().books.find((b) => b.id === book.id);
-  // Pages packed to fit instead of scrolling: an experiment on Genesis first
-  // (Rob, 2026-12-06), so it can be set beside the other books.
-  const flowed = book.id === "genesis";
 
   return (
     <div className="flex h-dvh flex-col">
@@ -95,18 +90,14 @@ export default async function Page({ params }: PageProps<"/read/[book]/open">) {
           {
             id: "about",
             label: "About the book",
-            ...(flowed
-              ? { flow: aboutFlow(book) }
-              : { spread: <BookSpread book={book} /> }),
+            flow: aboutFlow(book),
           },
           ...(book.people.length + book.places.length > 0
             ? [
                 {
                   id: "people",
                   label: "People and places",
-                  ...(flowed
-                    ? { flow: castFlow(book) }
-                    : { spread: <CastSpread book={book} /> }),
+                  flow: castFlow(book),
                 },
               ]
             : []),
@@ -116,15 +107,14 @@ export default async function Page({ params }: PageProps<"/read/[book]/open">) {
             spread: <DiveInSpread book={book} deck={deck} catalog={catalog} />,
           },
         ]}
+        jump={{ id: "dive-in", label: "Skip to how to dive in" }}
         after={
-          <p className="mt-(--space-4) text-center type-ui-caption text-ink-muted">
-            <Link
-              href={`/read/${book.id}`}
-              className="underline decoration-rule-strong underline-offset-4 hover:text-ink hover:decoration-ink"
-            >
-              The whole of {book.title}: arcs, passages and questions
-            </Link>
-          </p>
+          <Link
+            href={`/read/${book.id}`}
+            className="type-ui-caption text-ink-muted underline decoration-rule-strong underline-offset-4 hover:text-ink hover:decoration-ink"
+          >
+            The whole of {book.title}: arcs, passages and questions
+          </Link>
         }
         shelf={
           <>

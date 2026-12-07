@@ -69,60 +69,10 @@ export function BookCover({ book }: { book: OpenBook }) {
   );
 }
 
-/**
- * A book taken down from the Read shelf, open at its first spread: about the
- * book on the left page (author, audience, setting, date, earliest copies,
- * each with its certainty), the short version and its ideas on the right.
- * The left page swings open from the fold as it arrives (globals.css).
- */
+/** The pictures on the about pages, credited at the end of them. */
 function creditsOf(book: OpenBook) {
   return [book.hero, ...book.context.map((c) => c.art)].flatMap((a) =>
     a?.image ? [a.image] : [],
-  );
-}
-
-export function BookSpread({ book }: { book: OpenBook }) {
-  const credits = creditsOf(book);
-  return (
-    <article aria-labelledby="book-about-title" className="book-spread">
-      <div className="book-page book-page-left">
-        <p className="type-ui-overline text-ink-muted">About the book</p>
-        <h1
-          id="book-about-title"
-          className="mt-(--space-1) flex items-baseline gap-2 type-headline-l"
-        >
-          {book.title}
-        </h1>
-        <dl className="mt-(--space-5) space-y-(--space-4)">
-          {book.context.map((c) => (
-            <Fact key={c.label} c={c} />
-          ))}
-        </dl>
-      </div>
-
-      <div className="book-page book-page-right">
-        <h2 className="type-ui-overline text-ink-muted">In brief</h2>
-        <p className="mt-(--space-1) type-lead text-pretty">{book.bigIdea}</p>
-        <p className="mt-(--space-2) type-ui-caption text-ink-muted">
-          {book.readingMinutes} min read · {book.ideas.length}{" "}
-          {book.ideas.length === 1 ? "idea" : "ideas"}
-        </p>
-        <a href="#dive-in" className={`mt-(--space-3) ${DIVE_LINK}`}>
-          Choose how to dive in: key ideas or the Bible text
-          <ArrowRight aria-hidden className="size-4" />
-        </a>
-
-        {book.parts.length > 0 && (
-          <>
-            <h2 className="mt-(--space-5) type-ui-overline text-ink-muted">
-              The stories, in order
-            </h2>
-            <Timeline book={book} />
-          </>
-        )}
-        {credits.length > 0 && <Credits book={book} />}
-      </div>
-    </article>
   );
 }
 
@@ -329,33 +279,6 @@ const DIVE_LINK =
 const ROW =
   "rounded-sm hover:bg-surface-sunken/60 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus";
 
-/**
- * The book's stories down a rail, part by part, each with its passage and the
- * people in it. Every story opens in focus reading.
- */
-function Timeline({ book }: { book: OpenBook }) {
-  let n = 0;
-  return (
-    <ol className="mt-(--space-3) space-y-(--space-4)">
-      {book.parts.map((part, p) => (
-        <li key={part.id}>
-          <p className="type-ui-caption text-ink-muted">
-            Part {p + 1} · {part.range}
-          </p>
-          <h3 className="font-reading text-[1.25rem] leading-snug text-ink">
-            {part.title}
-          </h3>
-          <ol className="timeline mt-(--space-2)">
-            {part.stories.map((story) => (
-              <StoryStop key={story.id} book={book.id} story={story} n={++n} />
-            ))}
-          </ol>
-        </li>
-      ))}
-    </ol>
-  );
-}
-
 function StoryStop({
   book,
   story,
@@ -400,29 +323,6 @@ function StoryStop({
   );
 }
 
-/**
- * The second spread: who the book is about on the left page, where it
- * happens on the right. Each opens focus reading where they first appear.
- */
-export function CastSpread({ book }: { book: OpenBook }) {
-  if (book.people.length === 0 && book.places.length === 0) return null;
-  return (
-    <section
-      aria-label={`People and places in ${book.title}`}
-      className="book-spread"
-    >
-      <div className="book-page book-page-left">
-        <h2 className="type-ui-overline text-ink-muted">Key players</h2>
-        <CastList book={book.id} cast={book.people} />
-      </div>
-      <div className="book-page book-page-right">
-        <h2 className="type-ui-overline text-ink-muted">Places</h2>
-        <CastList book={book.id} cast={book.places} />
-      </div>
-    </section>
-  );
-}
-
 function CastItem({ book, c }: { book: string; c: CastMember }) {
   return (
     <Link
@@ -448,18 +348,6 @@ function CastItem({ book, c }: { book: string; c: CastMember }) {
         </span>
       </span>
     </Link>
-  );
-}
-
-function CastList({ book, cast }: { book: string; cast: CastMember[] }) {
-  return (
-    <ul className="mt-(--space-3) space-y-(--space-1)">
-      {cast.map((c) => (
-        <li key={c.id}>
-          <CastItem book={book} c={c} />
-        </li>
-      ))}
-    </ul>
   );
 }
 

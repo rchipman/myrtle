@@ -22,6 +22,7 @@ export function BookPages({
   pages: given,
   shelf,
   after,
+  jump,
 }: {
   pages: Array<{
     id: string;
@@ -36,8 +37,11 @@ export function BookPages({
   }>;
   /** Previous and next book along the shelf, at the start of the bar. */
   shelf: ReactNode;
-  /** Under the spread. */
+  /** Under the spread, beside the marks, on the jump's own page. */
   after?: ReactNode;
+  /** The page any other can jump straight to, from the middle of the bar,
+   * with its short name: "How to dive in" (Rob, 2026-12-06). */
+  jump?: { id: string; label: string };
 }) {
   const [at, setAt] = useState(0);
   const [turn, setTurn] = useState<"forward" | "back" | null>(null);
@@ -193,7 +197,7 @@ export function BookPages({
             </div>
           )}
         </div>
-        {after}
+        <Marks pages={pages} at={at} go={go} jump={jump} after={after} />
       </div>
 
       <div className="sticky bottom-0 z-20 -mx-6 border-t border-rule bg-page/95 px-6 py-(--space-3) backdrop-blur-sm md:-mx-12 md:px-12">
@@ -239,5 +243,67 @@ export function BookPages({
         </nav>
       </div>
     </>
+  );
+}
+
+/**
+ * Under the spread: a mark for each spread past the cover, the one open
+ * filled, each a way straight there; beside them the jump to the ways in,
+ * or on that page itself, `after`. Phones keep only the words.
+ */
+function Marks({
+  pages,
+  at,
+  go,
+  jump,
+  after,
+}: {
+  pages: { id: string; label: string; cover?: boolean }[];
+  at: number;
+  go: (i: number) => void;
+  jump?: { id: string; label: string };
+  after?: ReactNode;
+}) {
+  const target = jump ? pages.findIndex((p) => p.id === jump.id) : -1;
+  const open = !pages[at].cover;
+  return (
+    <div className="mt-(--space-3) flex flex-wrap items-center justify-center gap-x-(--space-3) gap-y-1">
+      {open && (
+        <span className="flex items-center max-md:hidden">
+          {pages.map((p, i) =>
+            p.cover ? null : (
+              <button
+                key={p.id}
+                type="button"
+                onClick={() => go(i)}
+                aria-label={p.label}
+                aria-current={i === at ? "page" : undefined}
+                title={p.label}
+                className="group grid size-6 place-items-center rounded-full focus-visible:outline-2 focus-visible:outline-focus"
+              >
+                <span
+                  className={cn(
+                    "size-1.5 rounded-full transition-colors",
+                    i === at ? "bg-ink" : "bg-ink/20 group-hover:bg-ink/60",
+                  )}
+                />
+              </button>
+            ),
+          )}
+        </span>
+      )}
+      {open && target > 0 && target !== at ? (
+        <button
+          type="button"
+          onClick={() => go(target)}
+          className="inline-flex items-center gap-1 type-ui-caption text-ink-muted underline decoration-rule-strong underline-offset-4 hover:text-ink hover:decoration-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus"
+        >
+          {jump!.label}
+          <ArrowRight aria-hidden className="size-3.5" />
+        </button>
+      ) : (
+        after
+      )}
+    </div>
   );
 }
