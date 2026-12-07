@@ -8,7 +8,13 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import type { ReactNode } from "react";
-import { BookOpen, ChevronRight, Footprints, ScrollText } from "lucide-react";
+import {
+  BookOpen,
+  ChevronRight,
+  Footprints,
+  ScrollText,
+  Sparkles,
+} from "lucide-react";
 import { Portrait, PortraitPlaceholder } from "@/components/myrtle/portrait";
 import { ThemeToggle } from "@/components/myrtle/theme-toggle";
 import { usePath, usePathProgress } from "@/components/path/path-context";
@@ -60,7 +66,9 @@ export function JourneyMenuPanel({
           {s && j ? (
             <span className="text-xs text-ink-muted tabular-nums">
               Level {s.order} · {j.xp.total} XP
-              {next ? ` · ${j.station!.toNext} to level ${s.order + 1}` : ""}
+              {next && !j.waiting
+                ? ` · ${j.station!.toNext} to level ${s.order + 1}`
+                : ""}
             </span>
           ) : null}
           <span className="text-xs text-ink-muted underline decoration-rule-strong underline-offset-4">
@@ -68,6 +76,36 @@ export function JourneyMenuPanel({
           </span>
         </span>
       </Link>
+      {s && next && j && (j.waiting || j.pending.length > 0) ? (
+        <Link
+          href="/journey/review"
+          onClick={onNavigate}
+          className={cn(ROW, "border border-gilt/60 py-2")}
+        >
+          <span
+            aria-hidden
+            className="grid size-6 shrink-0 place-items-center text-gilt"
+          >
+            <Sparkles className="size-4" />
+          </span>
+          <span className="flex min-w-0 flex-1 flex-col">
+            <span>
+              {j.waiting
+                ? `Level ${s.order + 1} is ready`
+                : "A card review is ready"}
+            </span>
+            <span className="text-xs text-ink-muted">
+              {j.waiting
+                ? "A short review of your cards opens the way."
+                : "Whenever you are."}
+            </span>
+          </span>
+          <ChevronRight
+            aria-hidden
+            className="size-4 shrink-0 text-ink-muted"
+          />
+        </Link>
+      ) : null}
       <PickUp onNavigate={onNavigate} />
       <div className="mt-1 border-t border-rule pt-2">
         <Setting label="Theme">
