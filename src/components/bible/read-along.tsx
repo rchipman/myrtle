@@ -38,6 +38,7 @@ import type { ChapterAudio } from "@/lib/content/chapter-audio";
 import type { Speaker } from "@/lib/content/bible-chapter";
 import type { VerseSpeech } from "@/lib/speech-tags";
 import { readTranslation, subscribeTranslation } from "@/lib/translation";
+import { sendNowVerse } from "@/lib/now-verse";
 import { PLAY_FROM } from "./verse-menu";
 
 type Word = { v: number; from: number; to: number; start: number; end: number };
@@ -219,6 +220,7 @@ export function ReadAlong({
   };
 
   function follow(v: number) {
+    sendNowVerse(v, "audio");
     for (const el of document.querySelectorAll("[data-now-verse]"))
       el.removeAttribute("data-now-verse");
     if (v >= 0)

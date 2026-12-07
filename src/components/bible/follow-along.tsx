@@ -1,0 +1,452 @@
+"use client";
+
+import { Lightbulb, MapPin, Sun } from "lucide-react";
+import Link from "next/link";
+import { useEffect, useRef, useState, type ReactNode } from "react";
+import { Portrait } from "@/components/myrtle/portrait";
+import { MapLink, MAP_EVENT, type MapAsk } from "./map-link";
+import { useReaderPanel } from "./reader-shell";
+import { atlasBookHref } from "@/lib/atlas-href";
+import { cn } from "@/lib/cn";
+import { NOW_VERSE, type NowVerse } from "@/lib/now-verse";
+import type {
+  ChapterEvent,
+  ChapterLink,
+  ChapterScene,
+  ChapterWord,
+} from "@/lib/content/chapter-links";
+import type { ChapterThing } from "@/lib/content/chapter-cues";
+
+/** A name as the follow-along shows it. */
+export type FollowName = {
+  id: string;
+  name: string;
+  verses: number[];
+  portrait?: string;
+  about?: string;
+  href?: string;
+};
+
+export type FollowData = {
+  scenes: ChapterScene[];
+  people: FollowName[];
+  places: FollowName[];
+  events: ChapterEvent[];
+  things: ChapterThing[];
+  ideas: ChapterLink[];
+  words: ChapterWord[];
+  god?: number[];
+  /** The chapter's main place, for when nothing nearer is named. */
+  map?: string;
+  book: string;
+  chapter: number;
+};
+
+const OVERLINE =
+  "font-sans text-xs font-semibold tracking-[0.14em] text-ink-muted uppercase";
+
+/**
+ * The panel as the story goes (Rob, 2026-12-07: "a 'follow along' panel,
+ * location at the top, cast below ... and the main concept at the bottom").
+ * The verse comes from the read-along as it reads, or from a tapped verse.
+ * A scene is the chapter's own (its cue file) or else a BSB section.
+ */
+export function FollowAlong({
+  data,
+  children,
+}: {
+  data: FollowData;
+  children: ReactNode;
+}) {
+  const [now, setNow] = useState<NowVerse | null>(null);
+  const [chapter, setChapter] = useState(false);
+  // a reader who picks "Whole chapter" while listening keeps it
+  const stay = useRef(false);
+
+  useEffect(() => {
+    const on = (e: Event) => {
+      const d = (e as CustomEvent<NowVerse>).detail;
+      if (d.v < 0) {
+        // the read-along let go: a tapped verse stays until the reader leaves it
+        setNow((was) => (was?.source === "audio" ? null : was));
+        stay.current = false;
+        return;
+      }
+      setNow(d);
+      if (d.source === "tap") {
+        stay.current = false;
+        setChapter(false);
+      } else if (!stay.current) setChapter(false);
+    };
+    window.addEventListener(NOW_VERSE, on);
+    return () => window.removeEventListener(NOW_VERSE, on);
+  }, []);
+
+  const following = now !== null && !chapter;
+  return (
+    <>
+      {now && (
+        <div
+          role="tablist"
+          aria-label="Panel view"
+          className="mb-4 flex gap-1 rounded-full border border-rule p-0.5 font-sans text-sm"
+        >
+          {(
+            [
+              ["Follow along", true],
+              ["Whole chapter", false],
+            ] as const
+          ).map(([label, on]) => (
+            <button
+              key={label}
+              role="tab"
+              type="button"
+              aria-selected={following === on}
+              onClick={() => {
+                setChapter(!on);
+                stay.current = !on && now.source === "audio";
+              }}
+              className={cn(
+                "flex-1 rounded-full px-3 py-1 transition-colors focus-visible:outline-2 focus-visible:outline-focus",
+                following === on
+                  ? "bg-ink text-page"
+                  : "text-ink-muted hover:text-ink",
+              )}
+            >
+              {label}
+            </button>
+          ))}
+        </div>
+      )}
+      {following && <Following data={data} v={now.v} />}
+      <div hidden={following}>{children}</div>
+    </>
+  );
+}
+
+const upTo = (xs: number[], from: number, v: number) =>
+  xs.some((x) => x >= from && x <= v);
+
+function Following({ data, v }: { data: FollowData; v: number }) {
+  const scene = data.scenes.find((s) => s.from <= v && v <= s.to) ?? {
+    from: v,
+    to: v,
+  };
+  const panel = useReaderPanel();
+
+  // where: the scene says, else the latest event told, else the latest place named
+  const event = data.events.findLast(
+    (e) => e.verses.some((x) => x <= v) && e.verses.at(-1)! >= scene.from,
+  );
+  const placeNamed = data.places
+    .filter((p) => upTo(p.verses, scene.from, v))
+    .sort(
+      (a, b) =>
+        Math.max(...a.verses.filter((x) => x <= v)) -
+        Math.max(...b.verses.filter((x) => x <= v)),
+    )
+    .at(-1);
+  const where =
+    scene.place?.name ?? event?.place ?? placeNamed?.name ?? data.map;
+  const whereId = scene.place?.id ?? (event ? undefined : placeNamed?.id);
+
+  // the map, if it's open, goes where the story is
+  const focus = event?.id ?? whereId;
+  useEffect(() => {
+    if (!panel?.map || !focus || panel.map.focus === focus) return;
+    window.dispatchEvent(
+      new CustomEvent<MapAsk>(MAP_EVENT, {
+        detail: { focus },
+        cancelable: true,
+      }),
+    );
+  }, [focus, panel?.map]);
+
+  const cast = data.people.filter(
+    (p) => upTo(p.verses, scene.from, v) || scene.cast?.includes(p.id),
+  );
+  const things = data.things.filter((t) => upTo(t.verses, scene.from, v));
+  const places = data.places.filter(
+    (p) => p.id !== whereId && upTo(p.verses, scene.from, v),
+  );
+  const words = data.words.filter((w) => upTo(w.verses, scene.from, v));
+  const notes = (scene.notes ?? []).filter((n) => n.from <= v);
+  const idea = data.ideas.find((i) => i.verses?.includes(v));
+  const godHere = data.god && upTo(data.god, scene.from, v);
+  const inVerse = (xs: number[]) => xs.includes(v);
+
+  return (
+    <div aria-live="polite" className="follow-along">
+      <section aria-label="Where" className="border-b border-rule pb-4">
+        <p className={OVERLINE}>
+          Verse {v}
+          {scene.title && <> &middot; {scene.title}</>}
+        </p>
+        <p className="mt-2 flex items-center gap-2 font-read text-read-1 leading-read-tight text-ink">
+          <MapPin aria-hidden className="size-4 shrink-0 text-ink-muted" />
+          <span key={where} className="follow-in">
+            {where ?? "The place isn’t named"}
+          </span>
+        </p>
+        {event && (
+          <p
+            key={event.id}
+            className="follow-in mt-1 type-ui-caption text-ink-muted"
+          >
+            {event.title}
+          </p>
+        )}
+      </section>
+
+      <section aria-label="Who" className="py-4">
+        <h3 className={OVERLINE}>Who</h3>
+        <Sliding
+          items={[
+            ...(godHere
+              ? [{ key: "god", node: <GodRow now={inVerse(data.god!)} /> }]
+              : []),
+            ...cast.map((p) => ({
+              key: p.id,
+              node: <NameRow n={p} now={inVerse(p.verses)} />,
+            })),
+          ]}
+          empty="No one is named yet."
+        />
+      </section>
+
+      {(things.length > 0 || places.length > 0) && (
+        <section
+          aria-label="In the story"
+          className="border-t border-rule py-4"
+        >
+          <h3 className={OVERLINE}>In the story</h3>
+          <Sliding
+            items={[
+              ...things.map((t) => ({
+                key: t.key,
+                node: (
+                  <div
+                    className={cn("py-1.5", inVerse(t.verses) && "follow-now")}
+                  >
+                    <p className="type-ui-body text-ink">{t.title}</p>
+                    <p className="type-ui-caption text-ink-muted">{t.text}</p>
+                  </div>
+                ),
+              })),
+              ...places.map((p) => ({
+                key: p.id,
+                node: <NameRow n={p} now={inVerse(p.verses)} place />,
+              })),
+            ]}
+          />
+        </section>
+      )}
+
+      {notes.length > 0 && (
+        <section
+          aria-label="Worth knowing"
+          className="border-t border-rule py-4"
+        >
+          <h3 className={OVERLINE}>Worth knowing</h3>
+          <Sliding
+            items={notes.map((n) => ({
+              key: n.text,
+              node: (
+                <p
+                  className={cn(
+                    "py-1.5 font-read text-read--1 text-ink",
+                    n.from === v && "follow-now",
+                  )}
+                >
+                  {n.text}
+                </p>
+              ),
+            }))}
+          />
+        </section>
+      )}
+
+      {words.length > 0 && (
+        <section
+          aria-label="Then and now"
+          className="border-t border-rule py-4"
+        >
+          <h3 className={OVERLINE}>Then and now</h3>
+          <Sliding
+            items={words.map((w) => ({
+              key: w.id,
+              node: (
+                <div
+                  className={cn("py-1.5", inVerse(w.verses) && "follow-now")}
+                >
+                  <p className="type-ui-body">
+                    <Link
+                      href={`/reference/${w.id}`}
+                      className="text-ink underline decoration-rule-strong underline-offset-4 hover:decoration-ink"
+                    >
+                      {w.term}
+                    </Link>
+                  </p>
+                  <p className="type-ui-caption text-ink-muted">{w.summary}</p>
+                </div>
+              ),
+            }))}
+          />
+        </section>
+      )}
+
+      {idea && (
+        <section aria-label="The idea" className="border-t border-rule py-4">
+          <h3 className={OVERLINE}>The idea</h3>
+          <Link
+            key={idea.href}
+            href={idea.href}
+            className="follow-in mt-2 flex gap-2 type-ui-body text-ink underline decoration-rule-strong underline-offset-4 hover:decoration-ink"
+          >
+            <Lightbulb
+              aria-hidden
+              className="mt-0.5 size-4 shrink-0 text-ink-muted"
+            />
+            {idea.title}
+          </Link>
+          {idea.note && (
+            <p className="mt-1 type-ui-caption text-ink-muted">{idea.note}</p>
+          )}
+        </section>
+      )}
+
+      {focus && !panel?.map && (
+        <p className="border-t border-rule pt-4">
+          <MapLink
+            href={atlasBookHref(data.book, data.chapter, focus)}
+            focus={focus}
+            className="type-ui-label text-ink underline decoration-rule-strong underline-offset-4 hover:decoration-ink"
+          >
+            See it on the map
+          </MapLink>
+        </p>
+      )}
+    </div>
+  );
+}
+
+/**
+ * A list whose rows slide in as they're named and out when the scene
+ * moves on: a leaving row stays a moment, marked, so it can go.
+ */
+function Sliding({
+  items,
+  empty,
+}: {
+  items: Array<{ key: string; node: ReactNode }>;
+  empty?: string;
+}) {
+  const [leaving, setLeaving] = useState<
+    Array<{ key: string; node: ReactNode }>
+  >([]);
+  const last = useRef(items);
+  const sig = items.map((i) => i.key).join("|");
+  useEffect(() => {
+    const keys = new Set(sig.split("|"));
+    const gone = last.current.filter((i) => !keys.has(i.key));
+    last.current = items;
+    setLeaving((was) => [
+      ...was.filter(
+        (w) => !keys.has(w.key) && !gone.some((g) => g.key === w.key),
+      ),
+      ...gone,
+    ]);
+    // eslint-disable-next-line react-hooks/exhaustive-deps -- by its names
+  }, [sig]);
+
+  const live = new Set(items.map((i) => i.key));
+  const shown = [
+    ...items.map((i) => ({ ...i, gone: false })),
+    ...leaving
+      .filter((l) => !live.has(l.key))
+      .map((l) => ({ ...l, gone: true })),
+  ];
+  if (!shown.length)
+    return empty ? (
+      <p className="mt-2 type-ui-caption text-ink-muted">{empty}</p>
+    ) : null;
+  return (
+    <ul className="mt-1">
+      {shown.map((i) => (
+        <li
+          key={i.key}
+          className="follow-item"
+          data-leaving={i.gone || undefined}
+          aria-hidden={i.gone || undefined}
+          onAnimationEnd={
+            i.gone
+              ? () => setLeaving((was) => was.filter((w) => w.key !== i.key))
+              : undefined
+          }
+        >
+          {i.node}
+        </li>
+      ))}
+    </ul>
+  );
+}
+
+function NameRow({
+  n,
+  now,
+  place,
+}: {
+  n: FollowName;
+  now: boolean;
+  place?: boolean;
+}) {
+  const name = n.href ? (
+    <Link
+      href={n.href}
+      className="underline decoration-rule-strong underline-offset-4 hover:decoration-ink"
+    >
+      {n.name}
+    </Link>
+  ) : (
+    n.name
+  );
+  return (
+    <div className={cn("flex items-center gap-3 py-1.5", now && "follow-now")}>
+      {place ? (
+        <span
+          aria-hidden
+          className="grid size-8 shrink-0 place-items-center rounded-full border border-rule bg-surface-sunken text-ink-muted"
+        >
+          <MapPin className="size-3.5" />
+        </span>
+      ) : (
+        <Portrait
+          id={n.portrait ?? ""}
+          alt={n.portrait ? "" : n.name}
+          size={32}
+          kind="person"
+        />
+      )}
+      <div className="min-w-0">
+        <p className="type-ui-body text-ink">{name}</p>
+        {n.about && (
+          <p className="truncate type-ui-caption text-ink-muted">{n.about}</p>
+        )}
+      </div>
+    </div>
+  );
+}
+
+function GodRow({ now }: { now: boolean }) {
+  return (
+    <div className={cn("flex items-center gap-3 py-1.5", now && "follow-now")}>
+      <span
+        aria-hidden
+        className="grid size-8 shrink-0 place-items-center rounded-full border border-(--speech)/50 text-(--speech)"
+      >
+        <Sun className="size-3.5" />
+      </span>
+      <p className="type-ui-body text-ink">God</p>
+    </div>
+  );
+}

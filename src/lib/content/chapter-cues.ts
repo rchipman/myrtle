@@ -44,10 +44,15 @@ export function cueFile(book: string, chapter: number): CueFile | undefined {
 export function chapterCues(
   book: string,
   chapter: number,
-): { byVerse: Record<number, string>; things: ChapterThing[] } {
+): {
+  byVerse: Record<number, string>;
+  things: ChapterThing[];
+  scenes: NonNullable<CueFile["scenes"]>;
+} {
   const byVerse: Record<number, string> = {};
   const things: ChapterThing[] = [];
-  for (const [i, c] of (cueFile(book, chapter)?.cues ?? []).entries()) {
+  const file = cueFile(book, chapter);
+  for (const [i, c] of (file?.cues ?? []).entries()) {
     const verses = cueVerses(c.at) ?? [];
     let key = c.to;
     if (c.to === "thing") {
@@ -56,5 +61,5 @@ export function chapterCues(
     }
     for (const v of verses) byVerse[v] ??= key;
   }
-  return { byVerse, things };
+  return { byVerse, things, scenes: file?.scenes ?? [] };
 }

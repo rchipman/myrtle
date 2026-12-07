@@ -51,7 +51,44 @@ export function checkCues(root = process.cwd()): Issue[] {
       }
       const last =
         json<{ verses: { v: number }[] }>(textFile).verses.at(-1)?.v ?? 0;
-      json<CueFile>(join(root, file)).cues.forEach((c, i) => {
+      const cueFile = json<CueFile>(join(root, file));
+      let next = 1;
+      cueFile.scenes?.forEach((s, i) => {
+        const path = `scenes.${i}`;
+        const bad = (message: string) =>
+          issues.push({ file, path, message, level: "error" });
+        const verses = cueVerses(s.at);
+        if (!verses?.length || verses.some((v) => v < 1 || v > last))
+          return bad(`verses "${s.at}" are not in the chapter (1-${last})`);
+        if (verses[0] !== next)
+          bad(
+            `scenes run in order without gaps: this one should start at ${next}`,
+          );
+        next = verses.at(-1)! + 1;
+        if (!s.title.trim()) bad("a scene needs a title");
+        for (const id of [...(s.place ? [s.place] : []), ...(s.cast ?? [])])
+          if (!names.has(id)) bad(`"${id}" is not in the index of names`);
+        s.notes?.forEach((n, j) => {
+          const at = cueVerses(n.at);
+          if (!at?.length || at[0] < verses[0] || at[0] > verses.at(-1)!)
+            bad(`note ${j} is at "${n.at}", outside the scene (${s.at})`);
+          for (const x of lintProse([n.text]))
+            issues.push({
+              file,
+              path: `${path}.notes.${j}.text`,
+              message: x.excerpt ? `${x.message}: “${x.excerpt}”` : x.message,
+              level: x.level,
+            });
+        });
+      });
+      if (cueFile.scenes?.length && next !== last + 1)
+        issues.push({
+          file,
+          path: "scenes",
+          message: `the scenes stop at verse ${next - 1} of ${last}`,
+          level: "error",
+        });
+      cueFile.cues.forEach((c, i) => {
         const path = `cues.${i}`;
         const bad = (message: string) =>
           issues.push({ file, path, message, level: "error" });

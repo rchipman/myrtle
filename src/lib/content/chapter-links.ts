@@ -24,6 +24,7 @@ import { allScenes } from "@/lib/scenes";
 import { chapterArt } from "@/lib/chapter-art";
 import { tagged } from "./bible-chapter";
 import { chapterCues, type ChapterThing } from "./chapter-cues";
+import { cueVerses } from "@/lib/cues";
 import { isVisible } from "./load";
 import { visiblePaths } from "./paths";
 import type { BookArtImage, Echo, Entity } from "./schema";
@@ -85,6 +86,24 @@ export type ChapterEvent = {
   ref: string;
   /** The verses of this chapter it tells. */
   verses: number[];
+  /** Where it happened, as its pin names it. */
+  place?: string;
+};
+
+/**
+ * A stretch of the story the follow-along panel shows at once: authored in
+ * the chapter's cue file, else one per BSB section heading.
+ */
+export type ChapterScene = {
+  from: number;
+  to: number;
+  title?: string;
+  /** Where it happens, when the scene says. */
+  place?: { id: string; name: string };
+  /** Who is there though the verses don't name them (index ids). */
+  cast?: string[];
+  /** Anecdotes and facts, each from its verse on. */
+  notes?: { from: number; text: string }[];
 };
 
 export type ChapterLinks = {
@@ -111,6 +130,8 @@ export type ChapterLinks = {
   god?: { verses: number[] };
   /** Things and ideas the chapter's cues bring their own note for. */
   things: ChapterThing[];
+  /** The chapter's scenes, in order, covering it. */
+  scenes: ChapterScene[];
   /** What the panel turns to at each verse as the chapter is read aloud. */
   cues: Record<number, string>;
   /** The strongest cross-references out of the chapter (OpenBible.info). */
@@ -155,7 +176,8 @@ function oursByIndexId(): Map<string, Entity> {
 
 export function chapterLinks(osis: string, chapter: number): ChapterLinks {
   const touches = (ref: string) => touchesChapter(ref, osis, chapter);
-  const text = getChapter("BSB", osis, chapter).verses;
+  const bsb = getChapter("BSB", osis, chapter);
+  const text = bsb.verses;
   const versesOf = (refs: string[]) =>
     chapterVerses(refs, osis, chapter, text.at(-1)?.v ?? 0);
 
@@ -277,6 +299,8 @@ export function chapterLinks(osis: string, chapter: number): ChapterLinks {
       text: e.text,
       ref: e.ref,
       verses: versesOf([e.ref]),
+      place:
+        (e.place ? nameEntry(e.place)?.name : undefined) ?? e.location?.name,
     }));
 
   // Echoes in modern media, oldest work first.
@@ -313,12 +337,36 @@ export function chapterLinks(osis: string, chapter: number): ChapterLinks {
 
   const cues = chapterCues(bookId, chapter);
   const god = godVerses(osis, chapter, text);
+  const lastVerse = text.at(-1)?.v ?? 0;
+  const scenes: ChapterScene[] = cues.scenes.length
+    ? cues.scenes.flatMap((sc) => {
+        const vs = cueVerses(sc.at);
+        if (!vs?.length) return [];
+        const at = sc.place ? nameEntry(sc.place) : undefined;
+        return [
+          {
+            from: vs[0],
+            to: vs.at(-1)!,
+            title: sc.title,
+            ...(at && { place: { id: sc.place!, name: at.name } }),
+            ...(sc.cast?.length && { cast: sc.cast }),
+            ...(sc.notes?.length && {
+              notes: sc.notes.map((n) => ({
+                from: cueVerses(n.at)?.[0] ?? vs[0],
+                text: n.text,
+              })),
+            }),
+          },
+        ];
+      })
+    : headingScenes(bsb.headings ?? [], lastVerse);
 
   return {
     ...(scene && { scene }),
     ...(god.length > 0 && { god: { verses: god } }),
     things: cues.things,
     cues: cues.byVerse,
+    scenes,
     ...(media && { media }),
     ...(map && { map }),
     bookId,
@@ -335,6 +383,27 @@ export function chapterLinks(osis: string, chapter: number): ChapterLinks {
     xrefs: chapterXrefs(osis, chapter),
     ...(book && { book }),
   };
+}
+
+/** One scene per section heading; verses before the first make their own. */
+function headingScenes(
+  headings: Array<{ before: number; text: string }>,
+  last: number,
+): ChapterScene[] {
+  const starts = headings.filter(
+    (h, i, a) => a.findIndex((x) => x.before === h.before) === i,
+  );
+  const out: ChapterScene[] = [];
+  if (!starts.length || starts[0].before > 1)
+    out.push({ from: 1, to: (starts[0]?.before ?? last + 1) - 1 });
+  starts.forEach((h, i) =>
+    out.push({
+      from: h.before,
+      to: (starts[i + 1]?.before ?? last + 1) - 1,
+      title: h.text,
+    }),
+  );
+  return out.filter((sc) => sc.to >= sc.from);
 }
 
 const withPortrait = (id: string | undefined) => (id ? { portrait: id } : {});

@@ -4,6 +4,7 @@ import type { ReactNode } from "react";
 import { ChartLocator } from "@/components/myrtle/chart-locator";
 import { MapLink } from "@/components/bible/map-link";
 import { MyMarks } from "@/components/bible/my-marks";
+import { FollowAlong, type FollowName } from "@/components/bible/follow-along";
 import { atlasBookHref } from "@/lib/atlas-href";
 import { formatRef } from "@/lib/bible/reference";
 import { OutsidePicture } from "@/components/myrtle/outside-picture";
@@ -362,8 +363,30 @@ export function ChapterPanel({
   at: { book: string; osis: string; chapter: number };
 }) {
   const myrtle = [...(links.book ? [links.book] : []), ...links.ideas];
+  const named = (m: CastMember): FollowName => ({
+    id: m.id,
+    name: m.name,
+    verses: m.verses,
+    ...(m.portrait && { portrait: m.portrait }),
+    ...(m.about && { about: m.about }),
+    ...(m.links[0] && { href: m.links[0].href }),
+  });
   return (
-    <div>
+    <FollowAlong
+      data={{
+        scenes: links.scenes,
+        people: links.people.map(named),
+        places: links.places.map(named),
+        events: links.events,
+        things: links.things,
+        ideas: links.ideas,
+        words: links.words,
+        ...(links.god && { god: links.god.verses }),
+        ...(links.map && { map: links.map.name }),
+        book: links.bookId,
+        chapter: links.chapter,
+      }}
+    >
       {links.scene ? (
         <SceneVignette
           id={links.scene}
@@ -484,6 +507,6 @@ export function ChapterPanel({
         {links.xrefs.length > 0 &&
           " Cross-references from OpenBible.info (CC BY 4.0), the ones its readers rate highest."}
       </p>
-    </div>
+    </FollowAlong>
   );
 }

@@ -22,6 +22,7 @@ import {
   type MarkTone,
 } from "@/lib/progress/model";
 import { newMarkId, removeMark, saveMark } from "@/lib/progress/store";
+import { sendNowVerse } from "@/lib/now-verse";
 import { readTranslation } from "@/lib/translation";
 
 const VERSE_ID = /^(bsb|kjv)-v(\d+)$/;
@@ -124,6 +125,7 @@ export function VerseMenu({
   const markAt = (v: number) => marks.findLast((m) => m.from <= v && v <= m.to);
 
   function open(v: number, to = v) {
+    sendNowVerse(v, "tap");
     const m = to === v ? markAt(v) : undefined;
     setWriting(false);
     setDraft(m?.note ?? "");

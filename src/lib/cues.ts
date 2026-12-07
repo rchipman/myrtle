@@ -10,6 +10,28 @@ export type CueFile = {
     title?: string;
     text?: string;
   }[];
+  /**
+   * The chapter's scenes, where the BSB's section headings don't break the
+   * story where it turns (Rob, 2026-12-07). In order, covering the chapter;
+   * the follow-along panel shows one at a time. Without them, each heading
+   * starts a scene.
+   */
+  scenes?: {
+    /** Verses: "1-5". */
+    at: string;
+    /** A few words: "Abram leaves Haran". */
+    title: string;
+    /** Where it happens: a place in the index of names. */
+    place?: string;
+    /** Who is there though the verses don't name them (index ids). */
+    cast?: string[];
+    /**
+     * What makes the scene come alive (Rob, 2026-12-07): an anecdote or a
+     * fact from the world it happened in, shown from its verse on. Plain
+     * words, like any reader copy; interpretation attributed.
+     */
+    notes?: { at: string; text: string }[];
+  }[];
 };
 
 /** "3,7-9" as [3, 7, 8, 9]; null when it does not read. */
