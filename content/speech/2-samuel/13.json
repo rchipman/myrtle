@@ -7,21 +7,23 @@
       "from": [4, 20],
       "to": [4, 110],
       "text": "“Why are you, the son of the king, so depressed morning after morning? Won’t you tell me?”",
-      "checked": false
+      "checked": true,
+      "who": "jonadab-2sam-13-3"
     },
     {
       "id": "q2",
       "from": [4, 126],
       "to": [4, 181],
       "text": "“I am in love with Tamar, my brother Absalom’s sister.”",
-      "checked": false
+      "checked": true,
+      "who": "amnon"
     },
     {
       "id": "q3",
       "from": [5, 18],
       "to": [5, 252],
       "text": "“Lie down on your bed and pretend you are ill. When your father comes to see you, say to him, ‘Please let my sister Tamar come and give me something to eat. Let her prepare it in my sight so I may watch her and eat it from her hand.’”",
-      "checked": false,
+      "checked": true,
       "who": "jonadab-2sam-13-3"
     },
     {
@@ -29,15 +31,17 @@
       "from": [5, 112],
       "to": [5, 251],
       "text": "‘Please let my sister Tamar come and give me something to eat. Let her prepare it in my sight so I may watch her and eat it from her hand.’",
-      "checked": false,
-      "within": "q3"
+      "within": "q3",
+      "checked": true,
+      "who": "jonadab-2sam-13-3",
+      "note": "Words Jonadab composes for Amnon to say to the king."
     },
     {
       "id": "q5",
       "from": [6, 82],
       "to": [6, 188],
       "text": "“Please let my sister Tamar come and make a couple of cakes in my sight, so that I may eat from her hand.”",
-      "checked": false,
+      "checked": true,
       "who": "amnon"
     },
     {
@@ -45,14 +49,16 @@
       "from": [7, 45],
       "to": [7, 119],
       "text": "“Please go to the house of Amnon your brother and prepare a meal for him.”",
-      "checked": false
+      "checked": true,
+      "who": "david",
+      "note": "David's message, sent to Tamar."
     },
     {
       "id": "q7",
       "from": [9, 76],
       "to": [9, 97],
       "text": "“Send everyone away!”",
-      "checked": false,
+      "checked": true,
       "who": "amnon"
     },
     {
@@ -60,7 +66,7 @@
       "from": [10, 26],
       "to": [10, 97],
       "text": "“Bring the food into the bedroom, so that I may eat it from your hand.”",
-      "checked": false,
+      "checked": true,
       "who": "amnon"
     },
     {
@@ -68,92 +74,103 @@
       "from": [11, 75],
       "to": [11, 105],
       "text": "“Come lie with me, my sister!”",
-      "checked": false
+      "checked": true,
+      "who": "amnon"
     },
     {
       "id": "q10",
       "from": [12, 0],
       "to": [12, 17],
       "text": "“No, my brother!”",
-      "checked": false
+      "checked": true,
+      "who": "tamar"
     },
     {
       "id": "q11",
       "from": [12, 29],
       "to": [13, 148],
       "text": "“Do not violate me, for such a thing should never be done in Israel. Do not do this disgraceful thing! Where could I ever take my shame? And you would be like one of the fools in Israel! Please speak to the king, for he will not withhold me from you.”",
-      "checked": false
+      "checked": true,
+      "who": "tamar"
     },
     {
       "id": "q12",
       "from": [15, 104],
       "to": [15, 113],
       "text": "“Get up!”",
-      "checked": false
+      "checked": true,
+      "who": "amnon"
     },
     {
       "id": "q13",
       "from": [15, 130],
       "to": [15, 140],
       "text": "“Be gone!”",
-      "checked": false
+      "checked": true,
+      "who": "amnon"
     },
     {
       "id": "q14",
       "from": [16, 0],
       "to": [16, 5],
       "text": "“No,”",
-      "checked": false
+      "checked": true,
+      "who": "tamar"
     },
     {
       "id": "q15",
       "from": [16, 19],
       "to": [16, 96],
       "text": "“sending me away is worse than this great wrong you have already done to me!”",
-      "checked": false
+      "checked": true,
+      "who": "tamar"
     },
     {
       "id": "q16",
       "from": [17, 46],
       "to": [17, 98],
       "text": "“Throw this woman out and bolt the door behind her!”",
-      "checked": false
+      "checked": true,
+      "who": "amnon"
     },
     {
       "id": "q17",
       "from": [20, 33],
       "to": [20, 154],
       "text": "“Has your brother Amnon been with you? Be quiet for now, my sister. He is your brother. Do not take this thing to heart.”",
-      "checked": false
+      "checked": true,
+      "who": "absalom"
     },
     {
       "id": "q18",
       "from": [24, 34],
       "to": [24, 125],
       "text": "“Your servant has just hired shearers. Will the king and his servants please come with me?”",
-      "checked": false
+      "checked": true,
+      "who": "absalom"
     },
     {
       "id": "q19",
       "from": [25, 0],
       "to": [25, 13],
       "text": "“No, my son,”",
-      "checked": false
+      "checked": true,
+      "who": "david"
     },
     {
       "id": "q20",
       "from": [25, 32],
       "to": [25, 87],
       "text": "“we should not all go, or we would be a burden to you.”",
-      "checked": false,
-      "who": "absalom"
+      "checked": true,
+      "who": "david"
     },
     {
       "id": "q21",
       "from": [26, 0],
       "to": [26, 9],
       "text": "“If not,”",
-      "checked": false,
+      "checked": true,
       "who": "absalom"
     },
     {
@@ -161,7 +178,7 @@
       "from": [26, 24],
       "to": [26, 65],
       "text": "“please let my brother Amnon go with us.”",
-      "checked": false,
+      "checked": true,
       "who": "absalom"
     },
     {
@@ -169,43 +186,48 @@
       "from": [26, 66],
       "to": [26, 94],
       "text": "“Why should he go with you?”",
-      "checked": false,
-      "who": "absalom"
+      "checked": true,
+      "who": "david"
     },
     {
       "id": "q24",
       "from": [28, 39],
       "to": [28, 223],
       "text": "“Watch Amnon until his heart is merry with wine, and when I order you to strike Amnon down, you are to kill him. Do not be afraid. Have I not commanded you? Be courageous and valiant!”",
-      "checked": false
+      "checked": true,
+      "who": "absalom"
     },
     {
       "id": "q25",
       "from": [30, 52],
       "to": [30, 128],
       "text": "“Absalom has struck down all the sons of the king; not one of them is left!”",
-      "checked": false
+      "checked": true,
+      "label": "a report",
+      "note": "An unnamed, false report reaching David."
     },
     {
       "id": "q26",
       "from": [32, 59],
       "to": [33, 118],
       "text": "“My lord must not think they have killed all the sons of the king, for only Amnon is dead. In fact, Absalom has planned this since the day Amnon violated his sister Tamar. So now, my lord the king, do not take to heart the report that all the sons of the king are dead. Only Amnon is dead.”",
-      "checked": false
+      "checked": true,
+      "who": "jonadab-2sam-13-3"
     },
     {
       "id": "q27",
       "from": [34, 203],
       "to": [34, 281],
       "text": "“I see men coming from the direction of Horonaim, along the side of the hill.”",
-      "checked": false
+      "checked": true,
+      "label": "the watchman"
     },
     {
       "id": "q28",
       "from": [35, 29],
       "to": [35, 104],
       "text": "“Look, the sons of the king have arrived! It is just as your servant said.”",
-      "checked": false,
+      "checked": true,
       "who": "jonadab-2sam-13-3"
     }
   ]

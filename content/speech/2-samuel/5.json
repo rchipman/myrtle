@@ -7,22 +7,25 @@
       "from": [1, 64],
       "to": [2, 205],
       "text": "“Here we are, your own flesh and blood. Even in times past, while Saul was king over us, you were the one who led Israel out and brought them back. And to you the LORD said, ‘You will shepherd My people Israel, and you will be ruler over them.’”",
-      "checked": false
+      "checked": true,
+      "label": "the tribes of Israel"
     },
     {
       "id": "q2",
       "from": [2, 134],
       "to": [2, 204],
       "text": "‘You will shepherd My people Israel, and you will be ruler over them.’",
-      "checked": false,
-      "within": "q1"
+      "within": "q1",
+      "checked": true,
+      "who": "lord",
+      "note": "The tribes cite the LORD's word to David; compare 1 Samuel 16 and 2 Samuel 7."
     },
     {
       "id": "q3",
       "from": [6, 121],
       "to": [6, 189],
       "text": "“You will never get in here. Even the blind and lame can repel you.”",
-      "checked": false,
+      "checked": true,
       "who": "jebusites"
     },
     {
@@ -30,35 +33,41 @@
       "from": [6, 208],
       "to": [6, 235],
       "text": "“David cannot get in here.”",
-      "checked": false
+      "checked": true,
+      "who": "jebusites",
+      "note": "What the Jebusites thought, not said aloud."
     },
     {
       "id": "q5",
       "from": [8, 21],
       "to": [8, 132],
       "text": "“Whoever attacks the Jebusites must use the water shaft to reach the lame and blind who are despised by David.”",
-      "checked": false
+      "checked": true,
+      "who": "david"
     },
     {
       "id": "q6",
       "from": [8, 157],
       "to": [8, 210],
       "text": "“The blind and the lame will never enter the palace.”",
-      "checked": false
+      "checked": true,
+      "label": "a saying",
+      "note": "A proverb that grew from the event, not one speaker's words."
     },
     {
       "id": "q7",
       "from": [19, 31],
       "to": [19, 108],
       "text": "“Should I go up against the Philistines? Will You deliver them into my hand?”",
-      "checked": false
+      "checked": true,
+      "who": "david"
     },
     {
       "id": "q8",
       "from": [19, 109],
       "to": [19, 117],
       "text": "“Go up,”",
-      "checked": false,
+      "checked": true,
       "who": "lord"
     },
     {
@@ -66,7 +75,7 @@
       "from": [19, 136],
       "to": [19, 195],
       "text": "“for I will surely deliver the Philistines into your hand.”",
-      "checked": false,
+      "checked": true,
       "who": "lord"
     },
     {
@@ -74,14 +83,16 @@
       "from": [20, 75],
       "to": [20, 152],
       "text": "“Like a bursting flood, the LORD has burst out against my enemies before me.”",
-      "checked": false
+      "checked": true,
+      "who": "david"
     },
     {
       "id": "q11",
       "from": [23, 45],
       "to": [24, 189],
       "text": "“Do not march straight up, but circle around behind them and attack them in front of the balsam trees. As soon as you hear the sound of marching in the tops of the balsam trees, move quickly, because this will mean that the LORD has gone out before you to strike the camp of the Philistines.”",
-      "checked": false
+      "checked": true,
+      "who": "lord"
     }
   ]
 }

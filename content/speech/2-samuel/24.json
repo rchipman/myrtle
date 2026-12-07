@@ -7,21 +7,24 @@
       "from": [1, 97],
       "to": [1, 140],
       "text": "“Go and take a census of Israel and Judah.”",
-      "checked": false
+      "checked": true,
+      "who": "lord",
+      "note": "The text says the LORD stirred David up to say this; 1 Chronicles 21:1 says Satan incited him. Arguably David's own impulse rather than God's spoken words."
     },
     {
       "id": "q2",
       "from": [2, 70],
       "to": [2, 190],
       "text": "“Go now throughout the tribes of Israel from Dan to Beersheba and register the troops, so that I may know their number.”",
-      "checked": false
+      "checked": true,
+      "who": "david"
     },
     {
       "id": "q3",
       "from": [3, 30],
       "to": [3, 195],
       "text": "“May the LORD your God multiply the troops a hundred times over, and may the eyes of my lord the king see it. But why does my lord the king want to do such a thing?”",
-      "checked": false,
+      "checked": true,
       "who": "joab"
     },
     {
@@ -29,36 +32,42 @@
       "from": [10, 90],
       "to": [10, 233],
       "text": "“I have sinned greatly in what I have done. Now, O LORD, I beg You to take away the iniquity of Your servant, for I have acted very foolishly.”",
-      "checked": false
+      "checked": true,
+      "who": "david"
     },
     {
       "id": "q5",
       "from": [12, 0],
       "to": [12, 144],
       "text": "“Go and tell David that this is what the LORD says: ‘I am offering you three options. Choose one of them, and I will carry it out against you.’”",
-      "checked": false
+      "checked": true,
+      "who": "lord",
+      "note": "The word of the LORD to Gad, a message he is to deliver."
     },
     {
       "id": "q6",
       "from": [12, 52],
       "to": [12, 143],
       "text": "‘I am offering you three options. Choose one of them, and I will carry it out against you.’",
-      "checked": false,
-      "within": "q5"
+      "within": "q5",
+      "checked": true,
+      "who": "lord"
     },
     {
       "id": "q7",
       "from": [13, 31],
       "to": [13, 259],
       "text": "“Do you choose to endure three years of famine in your land, three months of fleeing the pursuit of your enemies, or three days of plague upon your land? Now then, think it over and decide how I should reply to Him who sent me.”",
-      "checked": false
+      "checked": true,
+      "who": "gad-1sam-22-5",
+      "note": "Gad puts the LORD's three options in his own words."
     },
     {
       "id": "q8",
       "from": [14, 20],
       "to": [14, 165],
       "text": "“I am deeply distressed. Please, let us fall into the hand of the LORD, for His mercies are great; but do not let me fall into the hands of men.”",
-      "checked": false,
+      "checked": true,
       "who": "david"
     },
     {
@@ -66,28 +75,32 @@
       "from": [16, 153],
       "to": [16, 186],
       "text": "“Enough! Withdraw your hand now!”",
-      "checked": false
+      "checked": true,
+      "who": "lord"
     },
     {
       "id": "q10",
       "from": [17, 72],
       "to": [17, 225],
       "text": "“Surely I, the shepherd, have sinned and acted wickedly. But these sheep, what have they done? Please, let Your hand fall upon me and my father’s house.”",
-      "checked": false
+      "checked": true,
+      "who": "david"
     },
     {
       "id": "q11",
       "from": [18, 48],
       "to": [18, 134],
       "text": "“Go up and build an altar to the LORD on the threshing floor of Araunah the Jebusite.”",
-      "checked": false
+      "checked": true,
+      "who": "gad-1sam-22-5",
+      "note": "Gad speaks, though v19 says this was as the LORD had commanded."
     },
     {
       "id": "q12",
       "from": [21, 0],
       "to": [21, 47],
       "text": "“Why has my lord the king come to his servant?”",
-      "checked": false,
+      "checked": true,
       "who": "ornan"
     },
     {
@@ -95,7 +108,7 @@
       "from": [21, 62],
       "to": [21, 92],
       "text": "“To buy your threshing floor,”",
-      "checked": false,
+      "checked": true,
       "who": "david"
     },
     {
@@ -103,7 +116,7 @@
       "from": [21, 108],
       "to": [21, 198],
       "text": "“that I may build an altar to the LORD, so that the plague upon the people may be halted.”",
-      "checked": false,
+      "checked": true,
       "who": "david"
     },
     {
@@ -111,7 +124,7 @@
       "from": [22, 23],
       "to": [23, 45],
       "text": "“May my lord the king take whatever seems good to him and offer it up. Here are the oxen for a burnt offering and the threshing sledges and ox yokes for the wood. O king, Araunah gives all these to the king.”",
-      "checked": false,
+      "checked": true,
       "who": "ornan"
     },
     {
@@ -119,7 +132,7 @@
       "from": [23, 72],
       "to": [23, 107],
       "text": "“May the LORD your God accept you.”",
-      "checked": false,
+      "checked": true,
       "who": "ornan"
     },
     {
@@ -127,14 +140,16 @@
       "from": [24, 0],
       "to": [24, 5],
       "text": "“No,”",
-      "checked": false
+      "checked": true,
+      "who": "david"
     },
     {
       "id": "q18",
       "from": [24, 24],
       "to": [24, 131],
       "text": "“I insist on paying a price, for I will not offer to the LORD my God burnt offerings that cost me nothing.”",
-      "checked": false
+      "checked": true,
+      "who": "david"
     }
   ]
 }

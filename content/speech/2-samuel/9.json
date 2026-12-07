@@ -7,7 +7,7 @@
       "from": [1, 18],
       "to": [1, 117],
       "text": "“Is there anyone left from the house of Saul to whom I can show kindness for the sake of Jonathan?”",
-      "checked": false,
+      "checked": true,
       "who": "david"
     },
     {
@@ -15,29 +15,31 @@
       "from": [2, 108],
       "to": [2, 123],
       "text": "“Are you Ziba?”",
-      "checked": false
+      "checked": true,
+      "who": "david"
     },
     {
       "id": "q3",
       "from": [2, 124],
       "to": [2, 144],
       "text": "“I am your servant,”",
-      "checked": false
+      "checked": true,
+      "who": "ziba"
     },
     {
       "id": "q4",
       "from": [3, 19],
       "to": [3, 102],
       "text": "“Is there anyone left of the house of Saul to whom I can show the kindness of God?”",
-      "checked": false,
-      "who": "ziba"
+      "checked": true,
+      "who": "david"
     },
     {
       "id": "q5",
       "from": [3, 118],
       "to": [3, 176],
       "text": "“There is still Jonathan’s son, who is lame in both feet.”",
-      "checked": false,
+      "checked": true,
       "who": "ziba"
     },
     {
@@ -45,14 +47,15 @@
       "from": [4, 0],
       "to": [4, 14],
       "text": "“Where is he?”",
-      "checked": false
+      "checked": true,
+      "who": "david"
     },
     {
       "id": "q7",
       "from": [4, 48],
       "to": [4, 113],
       "text": "“Indeed, he is in Lo-debar at the house of Machir son of Ammiel.”",
-      "checked": false,
+      "checked": true,
       "who": "ziba"
     },
     {
@@ -60,7 +63,7 @@
       "from": [6, 119],
       "to": [6, 134],
       "text": "“Mephibosheth!”",
-      "checked": false,
+      "checked": true,
       "who": "david"
     },
     {
@@ -68,14 +71,15 @@
       "from": [6, 135],
       "to": [6, 155],
       "text": "“I am your servant,”",
-      "checked": false
+      "checked": true,
+      "who": "mephibosheth"
     },
     {
       "id": "q10",
       "from": [7, 0],
       "to": [7, 19],
       "text": "“Do not be afraid,”",
-      "checked": false,
+      "checked": true,
       "who": "david"
     },
     {
@@ -83,7 +87,7 @@
       "from": [7, 32],
       "to": [7, 205],
       "text": "“for surely I will show you kindness for the sake of your father Jonathan. I will restore to you all the land of your grandfather Saul, and you will always eat at my table.”",
-      "checked": false,
+      "checked": true,
       "who": "david"
     },
     {
@@ -91,21 +95,23 @@
       "from": [8, 34],
       "to": [8, 109],
       "text": "“What is your servant, that you should show regard for a dead dog like me?”",
-      "checked": false
+      "checked": true,
+      "who": "mephibosheth"
     },
     {
       "id": "q13",
       "from": [9, 60],
       "to": [10, 213],
       "text": "“I have given to your master’s grandson all that belonged to Saul and to all his house. You and your sons and servants are to work the ground for him and bring in the harvest, so that your master’s grandson may have food to eat. But Mephibosheth, your master’s grandson, is always to eat at my table.”",
-      "checked": false
+      "checked": true,
+      "who": "david"
     },
     {
       "id": "q14",
       "from": [11, 27],
       "to": [11, 90],
       "text": "“Your servant will do all that my lord the king has commanded.”",
-      "checked": false,
+      "checked": true,
       "who": "ziba"
     }
   ]

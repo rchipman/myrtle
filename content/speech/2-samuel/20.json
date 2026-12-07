@@ -7,21 +7,23 @@
       "from": [1, 122],
       "to": [1, 214],
       "text": "“We have no share in David, no inheritance in Jesse’s son. Every man to his tent, O Israel!”",
-      "checked": false
+      "checked": true,
+      "who": "sheba-2sam-20-1"
     },
     {
       "id": "q2",
       "from": [4, 29],
       "to": [4, 109],
       "text": "“Summon the men of Judah to come to me within three days, and be here yourself.”",
-      "checked": false
+      "checked": true,
+      "who": "david"
     },
     {
       "id": "q3",
       "from": [6, 27],
       "to": [6, 180],
       "text": "“Now Sheba the son of Bichri will do us more harm than Absalom. Take your lord’s servants and pursue him, or he will find fortified cities and elude us.”",
-      "checked": false,
+      "checked": true,
       "who": "david"
     },
     {
@@ -29,7 +31,7 @@
       "from": [9, 0],
       "to": [9, 27],
       "text": "“Are you well, my brother?”",
-      "checked": false,
+      "checked": true,
       "who": "joab"
     },
     {
@@ -37,64 +39,73 @@
       "from": [11, 51],
       "to": [11, 120],
       "text": "“Whoever favors Joab, and whoever is for David, let him follow Joab!”",
-      "checked": false
+      "checked": true,
+      "label": "one of Joab's young men"
     },
     {
       "id": "q6",
       "from": [16, 39],
       "to": [16, 116],
       "text": "“Listen! Listen! Please tell Joab to come here so that I may speak with him.”",
-      "checked": false
+      "checked": true,
+      "label": "the wise woman of Abel"
     },
     {
       "id": "q7",
       "from": [17, 47],
       "to": [17, 62],
       "text": "“Are you Joab?”",
-      "checked": false
+      "checked": true,
+      "label": "the wise woman of Abel"
     },
     {
       "id": "q8",
       "from": [17, 63],
       "to": [17, 70],
       "text": "“I am,”",
-      "checked": false
+      "checked": true,
+      "who": "joab"
     },
     {
       "id": "q9",
       "from": [17, 83],
       "to": [17, 121],
       "text": "“Listen to the words of your servant,”",
-      "checked": false
+      "checked": true,
+      "label": "the wise woman of Abel"
     },
     {
       "id": "q10",
       "from": [17, 132],
       "to": [17, 149],
       "text": "“I am listening,”",
-      "checked": false
+      "checked": true,
+      "who": "joab"
     },
     {
       "id": "q11",
       "from": [18, 21],
       "to": [19, 163],
       "text": "“Long ago they used to say, ‘Seek counsel at Abel,’ and that is how disputes were settled. I am among the peaceable and faithful in Israel, but you are trying to destroy a city that is a mother in Israel. Why would you swallow up the LORD’s inheritance?”",
-      "checked": false
+      "checked": true,
+      "label": "the wise woman of Abel"
     },
     {
       "id": "q12",
       "from": [18, 49],
       "to": [18, 72],
       "text": "‘Seek counsel at Abel,’",
-      "checked": false,
-      "within": "q11"
+      "within": "q11",
+      "checked": true,
+      "label": "a saying",
+      "note": "An old proverb the woman quotes; no single speaker."
     },
     {
       "id": "q13",
       "from": [20, 0],
       "to": [20, 12],
       "text": "“Far be it!”",
-      "checked": false,
+      "checked": true,
       "who": "joab"
     },
     {
@@ -102,7 +113,7 @@
       "from": [20, 28],
       "to": [21, 201],
       "text": "“Far be it from me to swallow up or destroy! That is not the case. But a man named Sheba son of Bichri, from the hill country of Ephraim, has lifted up his hand against the king, against David. Deliver him alone, and I will depart from the city.”",
-      "checked": false,
+      "checked": true,
       "who": "joab"
     },
     {
@@ -110,16 +121,16 @@
       "from": [21, 202],
       "to": [21, 209],
       "text": "“Look,”",
-      "checked": false,
-      "who": "joab"
+      "checked": true,
+      "label": "the wise woman of Abel"
     },
     {
       "id": "q16",
       "from": [21, 229],
       "to": [21, 276],
       "text": "“his head will be thrown to you over the wall.”",
-      "checked": false,
-      "who": "joab"
+      "checked": true,
+      "label": "the wise woman of Abel"
     }
   ]
 }

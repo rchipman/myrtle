@@ -7,35 +7,40 @@
       "from": [2, 179],
       "to": [2, 204],
       "text": "“What city are you from?”",
-      "checked": false
+      "checked": true,
+      "who": "absalom"
     },
     {
       "id": "q2",
       "from": [2, 224],
       "to": [2, 275],
       "text": "“Your servant is from one of the tribes of Israel,”",
-      "checked": false
+      "checked": true,
+      "label": "a petitioner",
+      "note": "Any of the people Absalom stopped at the gate; a habitual exchange."
     },
     {
       "id": "q3",
       "from": [3, 19],
       "to": [3, 98],
       "text": "“Look, your claims are good and right, but the king has no deputy to hear you.”",
-      "checked": false
+      "checked": true,
+      "who": "absalom"
     },
     {
       "id": "q4",
       "from": [4, 18],
       "to": [4, 161],
       "text": "“If only someone would appoint me judge in the land, then everyone with a grievance or dispute could come to me, and I would give him justice.”",
-      "checked": false
+      "checked": true,
+      "who": "absalom"
     },
     {
       "id": "q5",
       "from": [7, 55],
       "to": [8, 155],
       "text": "“Please let me go to Hebron to fulfill a vow I have made to the LORD. For your servant made a vow while dwelling in Geshur of Aram, saying: ‘If indeed the LORD brings me back to Jerusalem, I will worship the LORD in Hebron.’”",
-      "checked": false,
+      "checked": true,
       "who": "absalom"
     },
     {
@@ -43,44 +48,52 @@
       "from": [8, 70],
       "to": [8, 154],
       "text": "‘If indeed the LORD brings me back to Jerusalem, I will worship the LORD in Hebron.’",
-      "checked": false,
-      "within": "q5"
+      "within": "q5",
+      "checked": true,
+      "who": "absalom",
+      "note": "Absalom quotes his own vow."
     },
     {
       "id": "q7",
       "from": [9, 0],
       "to": [9, 14],
       "text": "“Go in peace,”",
-      "checked": false
+      "checked": true,
+      "who": "david"
     },
     {
       "id": "q8",
       "from": [10, 75],
       "to": [10, 157],
       "text": "“When you hear the sound of the horn, you are to say, ‘Absalom reigns in Hebron!’”",
-      "checked": false
+      "checked": true,
+      "who": "absalom",
+      "note": "Absalom's message, carried by his spies."
     },
     {
       "id": "q9",
       "from": [10, 129],
       "to": [10, 156],
       "text": "‘Absalom reigns in Hebron!’",
-      "checked": false,
-      "within": "q8"
+      "within": "q8",
+      "checked": true,
+      "who": "absalom",
+      "note": "The cry Absalom tells the tribes to raise; his words in their mouths."
     },
     {
       "id": "q10",
       "from": [13, 45],
       "to": [13, 96],
       "text": "“The hearts of the men of Israel are with Absalom.”",
-      "checked": false
+      "checked": true,
+      "label": "a messenger"
     },
     {
       "id": "q11",
       "from": [14, 58],
       "to": [14, 222],
       "text": "“Arise and let us flee, or we will not escape from Absalom! We must leave quickly, or he will soon overtake us, heap disaster on us, and put the city to the sword.”",
-      "checked": false,
+      "checked": true,
       "who": "david"
     },
     {
@@ -88,21 +101,23 @@
       "from": [15, 29],
       "to": [15, 88],
       "text": "“Whatever our lord the king decides, we are your servants.”",
-      "checked": false
+      "checked": true,
+      "label": "the king's servants"
     },
     {
       "id": "q13",
       "from": [19, 41],
       "to": [20, 218],
       "text": "“Why should you also go with us? Go back and stay with the new king, since you are both a foreigner and an exile from your homeland. In fact, you arrived only yesterday; should I make you wander around with us today while I do not know where I am going? Go back and take your brothers with you. May the LORD show you loving devotion and faithfulness.”",
-      "checked": false
+      "checked": true,
+      "who": "david"
     },
     {
       "id": "q14",
       "from": [21, 29],
       "to": [21, 184],
       "text": "“As surely as the LORD lives, and as my lord the king lives, wherever my lord the king may be, whether it means life or death, there will your servant be!”",
-      "checked": false,
+      "checked": true,
       "who": "ittai"
     },
     {
@@ -110,7 +125,7 @@
       "from": [22, 0],
       "to": [22, 16],
       "text": "“March on then,”",
-      "checked": false,
+      "checked": true,
       "who": "david"
     },
     {
@@ -118,37 +133,42 @@
       "from": [25, 29],
       "to": [26, 110],
       "text": "“Return the ark of God to the city. If I find favor in the eyes of the LORD, He will bring me back and let me see both it and His dwelling place again. But if He should say, ‘I do not delight in you,’ then here I am; let Him do to me whatever seems good to Him.”",
-      "checked": false
+      "checked": true,
+      "who": "david"
     },
     {
       "id": "q17",
       "from": [26, 22],
       "to": [26, 48],
       "text": "‘I do not delight in you,’",
-      "checked": false,
-      "within": "q16"
+      "within": "q16",
+      "checked": true,
+      "who": "lord",
+      "note": "Words David imagines the LORD might say; hypothetical, but God's voice."
     },
     {
       "id": "q18",
       "from": [27, 40],
       "to": [28, 88],
       "text": "“Are you not a seer? Return to the city in peace—you with your son Ahimaaz, and Abiathar with his son Jonathan. See, I will wait at the fords of the wilderness until word comes from you to inform me.”",
-      "checked": false
+      "checked": true,
+      "who": "david"
     },
     {
       "id": "q19",
       "from": [31, 24],
       "to": [31, 76],
       "text": "“Ahithophel is among the conspirators with Absalom.”",
-      "checked": false,
-      "who": "david"
+      "checked": true,
+      "label": "someone",
+      "note": "An unnamed person tells David."
     },
     {
       "id": "q20",
       "from": [31, 95],
       "to": [31, 160],
       "text": "“O LORD, please turn the counsel of Ahithophel into foolishness!”",
-      "checked": false,
+      "checked": true,
       "who": "david"
     },
     {
@@ -156,7 +176,7 @@
       "from": [33, 19],
       "to": [36, 138],
       "text": "“If you go on with me, you will be a burden to me. But you can thwart the counsel of Ahithophel for me if you return to the city and say to Absalom: ‘I will be your servant, my king; in the past I was your father’s servant, but now I will be your servant.’ Will not Zadok and Abiathar the priests be there with you? Report to them everything you hear from the king’s palace. Indeed, their two sons, Ahimaaz son of Zadok and Jonathan son of Abiathar, are there with them. Send them to me with everything you hear.”",
-      "checked": false,
+      "checked": true,
       "who": "david"
     },
     {
@@ -164,8 +184,10 @@
       "from": [34, 98],
       "to": [34, 205],
       "text": "‘I will be your servant, my king; in the past I was your father’s servant, but now I will be your servant.’",
-      "checked": false,
-      "within": "q21"
+      "within": "q21",
+      "checked": true,
+      "who": "david",
+      "note": "Words David composes for Hushai to say to Absalom."
     }
   ]
 }
