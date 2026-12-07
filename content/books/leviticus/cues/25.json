@@ -1,0 +1,94 @@
+{
+  "cues": [
+    {
+      "at": "1-7",
+      "to": "word:sabbath"
+    },
+    {
+      "at": "8-12",
+      "to": "idea:jubilee"
+    },
+    {
+      "at": "13-17",
+      "to": "word:jubilee"
+    },
+    {
+      "at": "18-22",
+      "to": "god"
+    },
+    {
+      "at": "23-34",
+      "to": "thing",
+      "title": "Redeeming the land",
+      "text": "If a poor Israelite sold his land, his nearest relative had the right to buy it back for him. Houses in walled cities were different and could be redeemed only within a year."
+    },
+    {
+      "at": "35-38",
+      "to": "name:canaan"
+    },
+    {
+      "at": "39-55",
+      "to": "name:egypt"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-7",
+      "title": "A Sabbath for the land",
+      "place": "sinai",
+      "cast": ["moses"],
+      "notes": [
+        {
+          "at": "4",
+          "text": "1 Maccabees says the Jewish defenders of Beth-zur ran short of food during a siege because it was a sabbatical year, when no crops had been sown."
+        }
+      ]
+    },
+    {
+      "at": "8-12",
+      "title": "The fiftieth year",
+      "place": "sinai"
+    },
+    {
+      "at": "13-17",
+      "title": "Buying and selling",
+      "place": "sinai"
+    },
+    {
+      "at": "18-22",
+      "title": "Enough for three years",
+      "place": "sinai"
+    },
+    {
+      "at": "23-34",
+      "title": "The land is mine",
+      "place": "sinai",
+      "notes": [
+        {
+          "at": "23",
+          "text": "Naboth refused to sell his vineyard to King Ahab, because it was the inheritance of his fathers (1 Kings 21:3)."
+        },
+        {
+          "at": "25",
+          "text": "Jeremiah buys his cousin Hanamel’s field by this right of redemption, even as the Babylonians surround Jerusalem, as a sign that land would be bought there again (Jeremiah 32)."
+        }
+      ]
+    },
+    {
+      "at": "35-38",
+      "title": "Help a poor brother",
+      "place": "sinai"
+    },
+    {
+      "at": "39-55",
+      "title": "Servants, not slaves",
+      "place": "sinai",
+      "notes": [
+        {
+          "at": "44",
+          "text": "Before the American Civil War, defenders of slavery quoted these verses. Their opponents pointed to the Jubilee’s call to proclaim liberty."
+        }
+      ]
+    }
+  ]
+}

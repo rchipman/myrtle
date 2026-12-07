@@ -1,0 +1,41 @@
+{
+  "cues": [
+    {
+      "at": "1-9",
+      "to": "word:tabernacle"
+    },
+    {
+      "at": "10-16",
+      "to": "idea:life-in-the-blood"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-9",
+      "title": "Only at the tent",
+      "place": "sinai",
+      "cast": ["moses", "aaron"],
+      "notes": [
+        {
+          "at": "7",
+          "text": "“Goat demons” translates seirim, “hairy ones.” The same word is used for wild goats in Isaiah 13:21."
+        },
+        {
+          "at": "8",
+          "text": "Deuteronomy 12:15 later allows meat to be slaughtered at home for food. Many scholars think that rule came when the people lived too far from the one altar."
+        }
+      ]
+    },
+    {
+      "at": "10-16",
+      "title": "The life is in the blood",
+      "place": "sinai",
+      "notes": [
+        {
+          "at": "13",
+          "text": "Jews still keep this rule, called kisui hadam, “covering the blood.” After a bird or wild animal is slaughtered, its blood is covered with dirt or ash."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "cues": [
+    {
+      "at": "1-5",
+      "to": "thing",
+      "title": "The linen garments",
+      "text": "On this day the high priest set aside his gold and colored robes and wore plain white linen. He bathed before putting them on and left them in the tent afterward."
+    },
+    {
+      "at": "6-10",
+      "to": "name:azazel"
+    },
+    {
+      "at": "11-19",
+      "to": "idea:day-of-atonement"
+    },
+    {
+      "at": "20-22",
+      "to": "word:scapegoat"
+    },
+    {
+      "at": "23-28",
+      "to": "word:sacrifice"
+    },
+    {
+      "at": "29-34",
+      "to": "word:high-priest"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-5",
+      "title": "Not at any time",
+      "place": "sinai",
+      "cast": ["moses", "aaron"],
+      "notes": [
+        {
+          "at": "1",
+          "text": "The chapter picks up the story of chapter 10. After Nadab and Abihu died, God tells Aaron how and when he may safely come near."
+        },
+        {
+          "at": "4",
+          "text": "The Mishnah says that on this day the high priest immersed himself five times and washed his hands and feet ten times."
+        }
+      ]
+    },
+    {
+      "at": "6-10",
+      "title": "Two goats and the lot",
+      "place": "sinai",
+      "cast": ["aaron", "azazel"]
+    },
+    {
+      "at": "11-19",
+      "title": "Behind the curtain",
+      "place": "sinai",
+      "cast": ["aaron"]
+    },
+    {
+      "at": "20-22",
+      "title": "The goat sent away",
+      "place": "sinai",
+      "cast": ["aaron"]
+    },
+    {
+      "at": "23-28",
+      "title": "Washing and burning",
+      "place": "sinai",
+      "cast": ["aaron"]
+    },
+    {
+      "at": "29-34",
+      "title": "A day for all time",
+      "place": "sinai",
+      "cast": ["moses", "aaron"],
+      "notes": [
+        {
+          "at": "29",
+          "text": "Acts 27:9 dates a dangerous voyage by this day, calling it simply “the Fast.” By then the autumn sailing season was ending."
+        }
+      ]
+    }
+  ]
+}

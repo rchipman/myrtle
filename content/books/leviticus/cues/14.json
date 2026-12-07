@@ -1,0 +1,88 @@
+{
+  "cues": [
+    {
+      "at": "1-9",
+      "to": "idea:outside-the-camp"
+    },
+    {
+      "at": "10-20",
+      "to": "thing",
+      "title": "A log of oil",
+      "text": "The log was the Bible’s smallest liquid measure, a twelfth of a hin. The priest poured some into his left palm and sprinkled it with his finger seven times before the LORD."
+    },
+    {
+      "at": "21-32",
+      "to": "word:ephah"
+    },
+    {
+      "at": "33-47",
+      "to": "name:canaan"
+    },
+    {
+      "at": "48-57",
+      "to": "word:hyssop"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-9",
+      "title": "Two birds",
+      "place": "sinai",
+      "cast": ["moses"],
+      "notes": [
+        {
+          "at": "4",
+          "text": "Cedar wood, scarlet yarn and hyssop appear together again in Numbers 19:6, thrown into the fire with the red heifer whose ashes cleansed those who had touched the dead."
+        },
+        {
+          "at": "7",
+          "text": "The freed bird is like the goat sent into the wilderness on the Day of Atonement (16:21-22). In both rites one animal dies and another carries the uncleanness away."
+        }
+      ]
+    },
+    {
+      "at": "10-20",
+      "title": "The eighth day",
+      "place": "sinai",
+      "cast": ["aaron"]
+    },
+    {
+      "at": "21-32",
+      "title": "If he is poor",
+      "place": "sinai",
+      "notes": [
+        {
+          "at": "21",
+          "text": "Even the poor still bring a lamb for the guilt offering here. Only the other two offerings can be swapped for birds."
+        }
+      ]
+    },
+    {
+      "at": "33-47",
+      "title": "Mildew in a house",
+      "place": "sinai",
+      "cast": ["moses", "aaron"],
+      "notes": [
+        {
+          "at": "34",
+          "text": "An old Jewish teaching calls this mildew a gift. The Canaanites had hidden gold in their walls, it says, and a man who tore out the stones would find it."
+        },
+        {
+          "at": "36",
+          "text": "The house is emptied before the priest looks, so its things are not declared unclean. The rabbis noted that the Torah cared even for a family’s clay jars and jugs."
+        }
+      ]
+    },
+    {
+      "at": "48-57",
+      "title": "A house made clean",
+      "place": "sinai",
+      "notes": [
+        {
+          "at": "49",
+          "text": "David prays, “Purify me with hyssop, and I will be clean” (Psalm 51:7), using the language of this cleansing for a guilty heart."
+        }
+      ]
+    }
+  ]
+}

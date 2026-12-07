@@ -1,0 +1,72 @@
+{
+  "cues": [
+    {
+      "at": "1-10",
+      "to": "word:altar"
+    },
+    {
+      "at": "11-21",
+      "to": "word:sacrifice"
+    },
+    {
+      "at": "22-27",
+      "to": "thing",
+      "title": "Fat and blood",
+      "text": "Israel could eat the meat of clean animals but never certain fats or any blood. The fat belonged on the altar, and the blood was the animal’s life."
+    },
+    {
+      "at": "28-36",
+      "to": "thing",
+      "title": "The wave offering",
+      "text": "The priest’s share was the breast, “waved” before the LORD, and the right thigh. The Hebrew may mean lifting up rather than waving side to side."
+    },
+    {
+      "at": "37-38",
+      "to": "idea:offerings-within-reach"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-10",
+      "title": "The guilt offering and the priest’s share",
+      "place": "sinai",
+      "cast": ["aaron"]
+    },
+    {
+      "at": "11-21",
+      "title": "Peace offerings for thanks and vows",
+      "place": "sinai",
+      "notes": [
+        {
+          "at": "12",
+          "text": "The rabbis taught that in the age to come every sacrifice will stop except the thanksgiving offering, because there will always be reason to give thanks."
+        },
+        {
+          "at": "12",
+          "text": "Psalm 100 is titled “A Psalm of thanksgiving.” Many think it was sung when this offering was brought."
+        },
+        {
+          "at": "13",
+          "text": "This is one of the few offerings with leavened bread, which was never burned on the altar (2:11). The loaves were eaten with the meat."
+        }
+      ]
+    },
+    {
+      "at": "22-27",
+      "title": "No fat, no blood",
+      "place": "sinai"
+    },
+    {
+      "at": "28-36",
+      "title": "The priests’ portion",
+      "place": "sinai",
+      "cast": ["aaron"]
+    },
+    {
+      "at": "37-38",
+      "title": "The law of the offerings",
+      "place": "sinai",
+      "cast": ["moses"]
+    }
+  ]
+}

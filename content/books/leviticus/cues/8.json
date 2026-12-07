@@ -1,0 +1,72 @@
+{
+  "cues": [
+    {
+      "at": "1-5",
+      "to": "idea:fire-from-the-lord"
+    },
+    {
+      "at": "6-13",
+      "to": "thing",
+      "title": "The Urim and Thummim",
+      "text": "Moses placed them in the breastpiece over Aaron’s heart. They were used to ask God for a yes or no answer, though no one knows what they looked like."
+    },
+    {
+      "at": "14-21",
+      "to": "word:altar"
+    },
+    {
+      "at": "22-30",
+      "to": "thing",
+      "title": "The ram of ordination",
+      "text": "The Hebrew is millu’im, “filling,” from the phrase “to fill the hands,” the Bible’s way of saying to ordain a priest. Moses put the offering into Aaron’s hands before it was burned."
+    },
+    {
+      "at": "31-36",
+      "to": "word:unleavened-bread"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-5",
+      "title": "The whole assembly gathers",
+      "place": "sinai",
+      "cast": ["moses", "aaron"]
+    },
+    {
+      "at": "6-13",
+      "title": "Washed and dressed",
+      "place": "sinai",
+      "cast": ["moses", "aaron"],
+      "notes": [
+        {
+          "at": "9",
+          "text": "The gold plate on the turban read “Holy to the LORD.” Zechariah 14:20 pictures a day when those words will be written even on horses’ bells."
+        }
+      ]
+    },
+    {
+      "at": "14-21",
+      "title": "The bull and the first ram",
+      "place": "sinai",
+      "cast": ["moses", "aaron"],
+      "notes": [
+        {
+          "at": "15",
+          "text": "Here Moses, not Aaron, does the priest’s work. Psalm 99:6 remembers him this way: “Moses and Aaron were among His priests.”"
+        }
+      ]
+    },
+    {
+      "at": "22-30",
+      "title": "Blood on ear, thumb and toe",
+      "place": "sinai",
+      "cast": ["moses", "aaron"]
+    },
+    {
+      "at": "31-36",
+      "title": "Seven days at the door",
+      "place": "sinai",
+      "cast": ["moses", "aaron"]
+    }
+  ]
+}

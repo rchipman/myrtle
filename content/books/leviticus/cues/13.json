@@ -1,0 +1,59 @@
+{
+  "cues": [
+    {
+      "at": "1-17",
+      "to": "word:skin-disease"
+    },
+    {
+      "at": "18-44",
+      "to": "thing",
+      "title": "Seven days apart",
+      "text": "When the priest could not tell, he shut the person away for seven days and looked again. Waiting and checking was the main test, not any medicine."
+    },
+    {
+      "at": "45-46",
+      "to": "idea:outside-the-camp"
+    },
+    {
+      "at": "47-59",
+      "to": "thing",
+      "title": "Mildew",
+      "text": "The same Hebrew word is used for mold or mildew in wool, linen and leather. If the stain spread, the cloth was burned; if it faded after washing, the spot was torn out."
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-17",
+      "title": "Swellings, rashes and spots",
+      "place": "sinai",
+      "cast": ["moses", "aaron"]
+    },
+    {
+      "at": "18-44",
+      "title": "Boils, burns, scalps and baldness",
+      "place": "sinai",
+      "notes": [
+        {
+          "at": "21",
+          "text": "The word quarantine comes from the Italian for “forty days.” Venice made ships wait forty days in 1448, after Ragusa (now Dubrovnik) set a thirty-day rule in 1377."
+        }
+      ]
+    },
+    {
+      "at": "45-46",
+      "title": "“Unclean, unclean!”",
+      "place": "sinai",
+      "notes": [
+        {
+          "at": "46",
+          "text": "Others in the Bible lived apart like this. Miriam was shut out for seven days (Numbers 12:14-15). Four men sat at the gate of Samaria (2 Kings 7:3). King Uzziah lived alone until he died (2 Chronicles 26:21)."
+        }
+      ]
+    },
+    {
+      "at": "47-59",
+      "title": "Mildew in cloth and leather",
+      "place": "sinai"
+    }
+  ]
+}

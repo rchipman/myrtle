@@ -1,0 +1,87 @@
+{
+  "cues": [
+    {
+      "at": "1-8",
+      "to": "word:shekel"
+    },
+    {
+      "at": "9-13",
+      "to": "thing",
+      "title": "Vows",
+      "text": "A person could promise an animal, a house or a field to the LORD. A clean animal that had been vowed could not be swapped, but some gifts could be bought back by paying their value plus a fifth."
+    },
+    {
+      "at": "14-25",
+      "to": "word:jubilee"
+    },
+    {
+      "at": "26-29",
+      "to": "word:firstborn"
+    },
+    {
+      "at": "30-34",
+      "to": "word:tithe"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-8",
+      "title": "The value of a person",
+      "place": "sinai",
+      "cast": ["moses"],
+      "notes": [
+        {
+          "at": "2",
+          "text": "Hannah made a vow like this, promising her son to the LORD if she could bear one (1 Samuel 1:11). She later brought the boy Samuel to serve at Shiloh."
+        },
+        {
+          "at": "3",
+          "text": "Fifty shekels of silver is about 565 g, or 1¼ pounds."
+        }
+      ]
+    },
+    {
+      "at": "9-13",
+      "title": "Animals",
+      "place": "sinai"
+    },
+    {
+      "at": "14-25",
+      "title": "Houses and fields",
+      "place": "sinai",
+      "notes": [
+        {
+          "at": "16",
+          "text": "A homer was ten ephahs (Ezekiel 45:11), the largest dry measure in the Bible."
+        }
+      ]
+    },
+    {
+      "at": "26-29",
+      "title": "Firstborn and devoted things",
+      "place": "sinai",
+      "notes": [
+        {
+          "at": "28",
+          "text": "The word for “devoted,” cherem, is the same used when Jericho and everything in it was devoted to the LORD for destruction (Joshua 6:17)."
+        }
+      ]
+    },
+    {
+      "at": "30-34",
+      "title": "The tithe",
+      "place": "sinai",
+      "cast": ["moses"],
+      "notes": [
+        {
+          "at": "30",
+          "text": "Malachi 3:10 calls the people to “bring the full tithe into the storehouse” and see if God will not pour out blessing."
+        },
+        {
+          "at": "34",
+          "text": "All of Leviticus takes place at Sinai, in about a month between the tent’s setting up (Exodus 40:17) and the census of Numbers 1:1."
+        }
+      ]
+    }
+  ]
+}

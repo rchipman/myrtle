@@ -1,0 +1,75 @@
+{
+  "cues": [
+    {
+      "at": "1-3",
+      "to": "thing",
+      "title": "The grain offering",
+      "text": "The Hebrew is minchah, a word that also means a gift or tribute paid to a king. A handful was burned on the altar, and the rest went to the priests as food."
+    },
+    {
+      "at": "4-10",
+      "to": "word:unleavened-bread"
+    },
+    {
+      "at": "11-13",
+      "to": "thing",
+      "title": "The salt of the covenant",
+      "text": "Every grain offering had to be seasoned with salt. Salt keeps food from spoiling, and sharing salt was a sign of a lasting bond."
+    },
+    {
+      "at": "14-16",
+      "to": "idea:offerings-within-reach"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-3",
+      "title": "Flour, oil and incense",
+      "place": "sinai",
+      "cast": ["aaron"],
+      "notes": [
+        {
+          "at": "1",
+          "text": "When Cain and Abel bring gifts to God in Genesis 4, the word for their offerings is the same, minchah."
+        },
+        {
+          "at": "2",
+          "text": "The burned handful is called the “memorial portion.” In Acts 10:4 an angel tells Cornelius that his prayers and gifts to the poor have gone up “as a memorial offering before God.”"
+        }
+      ]
+    },
+    {
+      "at": "4-10",
+      "title": "Baked, fried or cooked",
+      "place": "sinai",
+      "cast": ["aaron"]
+    },
+    {
+      "at": "11-13",
+      "title": "No yeast, no honey, always salt",
+      "place": "sinai",
+      "notes": [
+        {
+          "at": "11",
+          "text": "Many scholars think “honey” here may include syrup made from dates or figs, a common sweetener in the region, and not only bees’ honey."
+        },
+        {
+          "at": "13",
+          "text": "The Bible uses the phrase “covenant of salt” twice more: for the priests’ share of the offerings (Numbers 18:19) and for David’s line of kings (2 Chronicles 13:5)."
+        }
+      ]
+    },
+    {
+      "at": "14-16",
+      "title": "Firstfruits of grain",
+      "place": "sinai",
+      "cast": ["aaron"],
+      "notes": [
+        {
+          "at": "14",
+          "text": "Many Jews still dip the blessed bread in salt at the Sabbath meal, a custom linked to the salted offerings and to the table as a small altar."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "cues": [
+    {
+      "at": "1-7",
+      "to": "idea:making-it-right"
+    },
+    {
+      "at": "8-13",
+      "to": "thing",
+      "title": "The fire that never goes out",
+      "text": "The burnt offering stayed on the altar all night, and the priest added wood every morning. In the morning he put on linen clothes to carry the ashes beside the altar, then changed to take them outside the camp."
+    },
+    {
+      "at": "14-23",
+      "to": "word:anoint"
+    },
+    {
+      "at": "24-30",
+      "to": "thing",
+      "title": "Most holy",
+      "text": "Some offerings were called most holy, and only the priests could eat them, and only in the courtyard. Anything that touched the meat became holy too, even a pot or a robe."
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-7",
+      "title": "Cheating a neighbor",
+      "place": "sinai",
+      "notes": [
+        {
+          "at": "1",
+          "text": "In Hebrew Bibles these seven verses end chapter 5, so 6:1 in English is 5:20 in Hebrew. The numbering of chapter 6 runs seven verses behind."
+        },
+        {
+          "at": "2",
+          "text": "Cheating a neighbor is called acting “unfaithfully against the LORD.” A wrong done to a person counts as a wrong done to God."
+        }
+      ]
+    },
+    {
+      "at": "8-13",
+      "title": "The priest at the altar",
+      "place": "sinai",
+      "cast": ["aaron"]
+    },
+    {
+      "at": "14-23",
+      "title": "The priests’ grain offering",
+      "place": "sinai",
+      "cast": ["aaron"]
+    },
+    {
+      "at": "24-30",
+      "title": "The sin offering is most holy",
+      "place": "sinai",
+      "cast": ["aaron"],
+      "notes": [
+        {
+          "at": "28",
+          "text": "The rule that a clay pot must be broken but a bronze one scoured still shapes Jewish kitchens. Metal pots can be made kosher again by boiling, but clay ones cannot."
+        }
+      ]
+    }
+  ]
+}

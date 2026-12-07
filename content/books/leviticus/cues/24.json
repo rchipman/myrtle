@@ -1,0 +1,76 @@
+{
+  "cues": [
+    {
+      "at": "1-4",
+      "to": "thing",
+      "title": "The lamp that burns all night",
+      "text": "Aaron tended the lampstand inside the tent from evening until morning, every night. Synagogues keep a light always burning above the ark of the Torah, called the ner tamid, “the constant lamp.”"
+    },
+    {
+      "at": "5-9",
+      "to": "word:sabbath"
+    },
+    {
+      "at": "10-16",
+      "to": "name:shelomith-lev-24-11"
+    },
+    {
+      "at": "17-23",
+      "to": "thing",
+      "title": "Eye for eye",
+      "text": "The rule set the penalty to match the harm, and no more. It applied the same way to the foreigner and the native-born."
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-4",
+      "title": "Oil for the lamps",
+      "place": "sinai",
+      "cast": ["moses", "aaron"],
+      "notes": [
+        {
+          "at": "3",
+          "text": "This lamp sets the scene for Samuel’s call. “Before the lamp of God had gone out,” the boy lay asleep in the house of the LORD at Shiloh (1 Samuel 3:3)."
+        }
+      ]
+    },
+    {
+      "at": "5-9",
+      "title": "Twelve loaves",
+      "place": "sinai",
+      "cast": ["aaron"]
+    },
+    {
+      "at": "10-16",
+      "title": "The Name cursed",
+      "place": "sinai",
+      "cast": ["moses", "shelomith-lev-24-11"],
+      "notes": [
+        {
+          "at": "10",
+          "text": "An old Jewish teaching, repeated by Rashi, says this man’s Egyptian father was the taskmaster Moses killed in Exodus 2."
+        },
+        {
+          "at": "11",
+          "text": "The text says only “the Name.” Many Jews still call God HaShem, “the Name,” instead of saying the divine name aloud."
+        }
+      ]
+    },
+    {
+      "at": "17-23",
+      "title": "Life for life",
+      "place": "sinai",
+      "cast": ["moses"],
+      "notes": [
+        {
+          "at": "20",
+          "text": "The Talmud teaches that “eye for eye” was paid in money, the value of the injury, and not carried out on the body."
+        },
+        {
+          "at": "20",
+          "text": "Jesus quotes this line in the Sermon on the Mount, then says: do not resist an evil person, but turn the other cheek (Matthew 5:38-39)."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "cues": [
+    {
+      "at": "1-7",
+      "to": "god"
+    },
+    {
+      "at": "8-14",
+      "to": "word:altar"
+    },
+    {
+      "at": "15-21",
+      "to": "word:sacrifice"
+    },
+    {
+      "at": "22-24",
+      "to": "idea:fire-from-the-lord"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-7",
+      "title": "The eighth day",
+      "place": "sinai",
+      "cast": ["moses", "aaron"],
+      "notes": [
+        {
+          "at": "1",
+          "text": "The seven days of ordination are like a week of creation. Many Jewish and Christian readers see the eighth day as a new beginning, when worship in the tent truly starts."
+        }
+      ]
+    },
+    {
+      "at": "8-14",
+      "title": "Aaron’s own offerings",
+      "place": "sinai",
+      "cast": ["aaron"]
+    },
+    {
+      "at": "15-21",
+      "title": "The people’s offerings",
+      "place": "sinai",
+      "cast": ["aaron"]
+    },
+    {
+      "at": "22-24",
+      "title": "Fire from the LORD",
+      "place": "sinai",
+      "cast": ["moses", "aaron"],
+      "notes": [
+        {
+          "at": "22",
+          "text": "Rashi, the medieval Jewish commentator, said Aaron blessed the people with the Priestly Blessing of Numbers 6. Its words are on two tiny silver scrolls from Ketef Hinnom in Jerusalem, from about 600 BC, the oldest known Bible text."
+        },
+        {
+          "at": "24",
+          "text": "Fire falls on an altar twice more in the Old Testament. It falls for Elijah on Mount Carmel (1 Kings 18:38), and when Solomon opens the temple (2 Chronicles 7:1)."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "cues": [
+    {
+      "at": "1-9",
+      "to": "name:aaron"
+    },
+    {
+      "at": "10-15",
+      "to": "word:anoint"
+    },
+    {
+      "at": "16-24",
+      "to": "word:altar"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-9",
+      "title": "Priests in mourning and marriage",
+      "place": "sinai",
+      "cast": ["moses", "aaron"],
+      "notes": [
+        {
+          "at": "1",
+          "text": "Jewish men from priestly families, the kohanim, still avoid entering cemeteries except for the burial of close relatives."
+        },
+        {
+          "at": "7",
+          "text": "Jewish law still applies this verse: a kohen may not marry a divorced woman."
+        }
+      ]
+    },
+    {
+      "at": "10-15",
+      "title": "The high priest",
+      "place": "sinai",
+      "cast": ["aaron"]
+    },
+    {
+      "at": "16-24",
+      "title": "Priests with defects",
+      "place": "sinai",
+      "cast": ["moses", "aaron"]
+    }
+  ]
+}

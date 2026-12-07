@@ -1,0 +1,64 @@
+{
+  "cues": [
+    {
+      "at": "1-2",
+      "to": "god"
+    },
+    {
+      "at": "3-9",
+      "to": "thing",
+      "title": "The burnt offering",
+      "text": "The Hebrew name is olah, “what goes up,” because the whole animal went up in smoke on the altar. Nothing was kept back for the priest or the worshiper except the hide."
+    },
+    {
+      "at": "10-13",
+      "to": "word:altar"
+    },
+    {
+      "at": "14-17",
+      "to": "idea:offerings-within-reach"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-2",
+      "title": "The LORD calls from the tent",
+      "place": "sinai",
+      "cast": ["moses"],
+      "notes": [
+        {
+          "at": "1",
+          "text": "In Hebrew the book takes its name from its first word, Vayikra, “And He called.” Leviticus is the Greek and Latin name, meaning the book about the Levites and priests."
+        }
+      ]
+    },
+    {
+      "at": "3-9",
+      "title": "A bull from the herd",
+      "place": "sinai",
+      "cast": ["aaron"],
+      "notes": [
+        {
+          "at": "4",
+          "text": "The rabbis called this laying on of hands semikhah. The same word later came to mean the ordination of a rabbi, once done by a teacher’s hands on his student."
+        },
+        {
+          "at": "9",
+          "text": "“A pleasing aroma to the LORD” first appears after the flood, when Noah’s offering goes up and God promises never again to curse the ground (Genesis 8:21)."
+        }
+      ]
+    },
+    {
+      "at": "10-13",
+      "title": "A sheep or a goat",
+      "place": "sinai",
+      "cast": ["aaron"]
+    },
+    {
+      "at": "14-17",
+      "title": "Birds",
+      "place": "sinai",
+      "cast": ["aaron"]
+    }
+  ]
+}

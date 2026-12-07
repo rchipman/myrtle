@@ -1,0 +1,89 @@
+{
+  "cues": [
+    {
+      "at": "1-8",
+      "to": "idea:clean-and-unclean"
+    },
+    {
+      "at": "9-12",
+      "to": "thing",
+      "title": "Fins and scales",
+      "text": "Fish with both fins and scales were clean, so shellfish, eels and catfish were not. Jewish food law still uses this test, and kosher fish must show their scales."
+    },
+    {
+      "at": "13-23",
+      "to": "thing",
+      "title": "Locusts as food",
+      "text": "Most insects were unclean, but four kinds of locust and grasshopper could be eaten. Locusts are still eaten in parts of the Middle East and Africa, often roasted or dried."
+    },
+    {
+      "at": "24-40",
+      "to": "thing",
+      "title": "Clay pots",
+      "text": "A clay pot that a dead creeping thing fell into had to be broken, because clay soaks things up and could not be washed clean. Other things only had to be washed and left until evening."
+    },
+    {
+      "at": "41-47",
+      "to": "god"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-8",
+      "title": "Animals on land",
+      "place": "sinai",
+      "cast": ["moses", "aaron"],
+      "notes": [
+        {
+          "at": "6",
+          "text": "The animal called a rabbit here is probably the rock hyrax, which some older Bibles call a coney. Neither truly chews the cud, but the hyrax moves its jaws as if it does."
+        },
+        {
+          "at": "7",
+          "text": "Pig bones are rare at Iron Age sites in Judah. Archaeologists once took this as a sign of Israelite settlement, but recent studies show a mixed picture, with more pork eaten in the northern kingdom."
+        }
+      ]
+    },
+    {
+      "at": "9-12",
+      "title": "Creatures in the water",
+      "place": "sinai"
+    },
+    {
+      "at": "13-23",
+      "title": "Birds and flying insects",
+      "place": "sinai",
+      "notes": [
+        {
+          "at": "13",
+          "text": "Many of these Hebrew bird names are uncertain, so translations differ. Scholars often guess from the meaning of the word or from other ancient languages."
+        },
+        {
+          "at": "19",
+          "text": "The hoopoe, a crested bird on this unclean list, was chosen as Israel’s national bird in 2008."
+        },
+        {
+          "at": "22",
+          "text": "John the Baptist lived on “locusts and wild honey” (Mark 1:6), food that this verse allowed."
+        }
+      ]
+    },
+    {
+      "at": "24-40",
+      "title": "Touching what has died",
+      "place": "sinai",
+      "notes": [
+        {
+          "at": "36",
+          "text": "This verse is a root of the mikveh, the Jewish ritual bath. The Hebrew here for a pool of water is mikveh, and the rabbis ruled that its water must come from rain or a spring."
+        }
+      ]
+    },
+    {
+      "at": "41-47",
+      "title": "Be holy, because I am holy",
+      "place": "sinai",
+      "cast": ["moses", "aaron"]
+    }
+  ]
+}

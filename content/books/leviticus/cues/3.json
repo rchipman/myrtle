@@ -1,0 +1,58 @@
+{
+  "cues": [
+    {
+      "at": "1-5",
+      "to": "thing",
+      "title": "The peace offering",
+      "text": "The Hebrew shelamim comes from the same root as shalom, peace or wholeness. Part was burned for God, part went to the priests, and the worshiper ate the rest in a shared meal."
+    },
+    {
+      "at": "6-11",
+      "to": "thing",
+      "title": "The fat tail",
+      "text": "Many sheep in the region were fat-tailed, storing fat in a broad tail that could weigh several pounds. The whole tail went on the altar as the LORD’s portion."
+    },
+    {
+      "at": "12-17",
+      "to": "word:altar"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-5",
+      "title": "From the herd",
+      "place": "sinai",
+      "cast": ["aaron"],
+      "notes": [
+        {
+          "at": "1",
+          "text": "Unlike the burnt offering, which had to be a male (1:3), a peace offering could be male or female."
+        }
+      ]
+    },
+    {
+      "at": "6-11",
+      "title": "From the flock",
+      "place": "sinai",
+      "cast": ["aaron"],
+      "notes": [
+        {
+          "at": "9",
+          "text": "Herodotus, the Greek historian, reported that some shepherds built little carts to carry their sheep’s heavy tails."
+        }
+      ]
+    },
+    {
+      "at": "12-17",
+      "title": "A goat, and a rule for all time",
+      "place": "sinai",
+      "cast": ["aaron"],
+      "notes": [
+        {
+          "at": "17",
+          "text": "Jewish food law still forbids this fat, called chelev. Removing it from meat is a skilled job called nikkur, “cleaning out.”"
+        }
+      ]
+    }
+  ]
+}

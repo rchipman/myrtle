@@ -1,0 +1,64 @@
+{
+  "cues": [
+    {
+      "at": "1-9",
+      "to": "word:skin-disease"
+    },
+    {
+      "at": "10-16",
+      "to": "name:aaron"
+    },
+    {
+      "at": "17-25",
+      "to": "word:altar"
+    },
+    {
+      "at": "26-33",
+      "to": "name:egypt"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-9",
+      "title": "Priests who are unclean",
+      "place": "sinai",
+      "cast": ["moses", "aaron"],
+      "notes": [
+        {
+          "at": "7",
+          "text": "The Mishnah’s first question looks back to this verse: when may the evening Shema be said? From the hour the priests, washed and clean at sundown, go in to eat their holy food."
+        }
+      ]
+    },
+    {
+      "at": "10-16",
+      "title": "Who may eat the holy food",
+      "place": "sinai",
+      "cast": ["aaron"]
+    },
+    {
+      "at": "17-25",
+      "title": "No blemished animals",
+      "place": "sinai",
+      "cast": ["moses", "aaron"],
+      "notes": [
+        {
+          "at": "22",
+          "text": "Centuries later Malachi scolds priests for offering blind, lame and sick animals: “Try offering them to your governor!” (Malachi 1:8)."
+        }
+      ]
+    },
+    {
+      "at": "26-33",
+      "title": "Mother and young",
+      "place": "sinai",
+      "cast": ["moses"],
+      "notes": [
+        {
+          "at": "28",
+          "text": "A similar rule in Deuteronomy 22:6-7 says to let a mother bird go when taking her eggs or chicks."
+        }
+      ]
+    }
+  ]
+}

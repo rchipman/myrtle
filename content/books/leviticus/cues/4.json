@@ -1,0 +1,72 @@
+{
+  "cues": [
+    {
+      "at": "1-12",
+      "to": "word:anoint"
+    },
+    {
+      "at": "13-21",
+      "to": "thing",
+      "title": "The altar of incense",
+      "text": "A small gold-covered altar stood inside the tent, just before the curtain. When the whole community sinned, its blood was put on this altar’s horns, closer to God than the big altar outside."
+    },
+    {
+      "at": "22-26",
+      "to": "idea:making-it-right"
+    },
+    {
+      "at": "27-35",
+      "to": "thing",
+      "title": "The sin offering",
+      "text": "The Hebrew is chattat, from the verb “to sin” but also “to purify.” Some scholars, such as Jacob Milgrom, prefer to call it the purification offering, because its blood cleanses the sanctuary."
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-12",
+      "title": "When the priest sins",
+      "place": "sinai",
+      "cast": ["aaron"],
+      "notes": [
+        {
+          "at": "2",
+          "text": "These laws cover wrongs done by mistake. Numbers 15:30 says that someone who sins “defiantly” has no such offering and is cut off."
+        }
+      ]
+    },
+    {
+      "at": "13-21",
+      "title": "When the whole community sins",
+      "place": "sinai",
+      "cast": ["aaron"],
+      "notes": [
+        {
+          "at": "21",
+          "text": "The bull was burned outside the camp. Hebrews 13:11-12 points to this when it says Jesus suffered outside the city gate."
+        }
+      ]
+    },
+    {
+      "at": "22-26",
+      "title": "When a leader sins",
+      "place": "sinai",
+      "notes": [
+        {
+          "at": "22",
+          "text": "The word for leader, nasi, later became a title. Rabbi Judah ha-Nasi, who edited the Mishnah about 200 AD, was called “the Prince.”"
+        }
+      ]
+    },
+    {
+      "at": "27-35",
+      "title": "When one of the people sins",
+      "place": "sinai",
+      "notes": [
+        {
+          "at": "27",
+          "text": "“The common people” is am ha’aretz, “people of the land.” In later Jewish writing it became a name for those who did not study or keep the laws closely."
+        }
+      ]
+    }
+  ]
+}

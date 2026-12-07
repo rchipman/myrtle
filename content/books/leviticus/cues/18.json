@@ -1,0 +1,59 @@
+{
+  "cues": [
+    {
+      "at": "1-5",
+      "to": "name:egypt"
+    },
+    {
+      "at": "6-23",
+      "to": "name:molech"
+    },
+    {
+      "at": "24-30",
+      "to": "name:canaan"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-5",
+      "title": "Not like Egypt, not like Canaan",
+      "place": "sinai",
+      "cast": ["moses"],
+      "notes": [
+        {
+          "at": "3",
+          "text": "Some of Egypt’s kings married their own sisters to keep the throne in the family, a practice this chapter forbids."
+        },
+        {
+          "at": "5",
+          "text": "Paul quotes this verse twice, in Romans 10:5 and Galatians 3:12. The rabbis read “live by them” to mean God’s laws are for life, so almost any of them may be set aside to save a life."
+        }
+      ]
+    },
+    {
+      "at": "6-23",
+      "title": "Close relatives",
+      "place": "sinai",
+      "cast": ["moses"],
+      "notes": [
+        {
+          "at": "16",
+          "text": "John the Baptist cited this law against Herod Antipas, who had married his brother’s wife Herodias (Mark 6:18)."
+        },
+        {
+          "at": "18",
+          "text": "Jacob married two sisters, Leah and Rachel, and the rivalry between them fills much of Genesis. This verse forbids that while both are alive."
+        },
+        {
+          "at": "21",
+          "text": "Molech worship was later linked to Topheth in the Valley of Ben-hinnom outside Jerusalem (2 Kings 23:10; Jeremiah 7:31). The valley’s name became Gehenna, a word for hell."
+        }
+      ]
+    },
+    {
+      "at": "24-30",
+      "title": "The land vomits them out",
+      "place": "sinai"
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "cues": [
+    {
+      "at": "1-3",
+      "to": "idea:strange-fire"
+    },
+    {
+      "at": "4-7",
+      "to": "name:mishael-exod-6-22"
+    },
+    {
+      "at": "8-11",
+      "to": "god"
+    },
+    {
+      "at": "12-15",
+      "to": "name:eleazar"
+    },
+    {
+      "at": "16-20",
+      "to": "name:ithamar"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-3",
+      "title": "Unauthorized fire",
+      "place": "sinai",
+      "cast": ["aaron", "nadab", "abihu", "moses"]
+    },
+    {
+      "at": "4-7",
+      "title": "Carried out in their tunics",
+      "place": "sinai",
+      "cast": [
+        "moses",
+        "aaron",
+        "mishael-exod-6-22",
+        "elizaphan",
+        "eleazar",
+        "ithamar"
+      ],
+      "notes": [
+        {
+          "at": "4",
+          "text": "Elzaphan is spelled Elizaphan in Numbers 3:30, where he leads the Kohathite clans, the Levites who carried the holy things."
+        },
+        {
+          "at": "6",
+          "text": "Tearing a garment in grief is still a Jewish mourning custom, called keriah. Mourners tear a small cut in their clothes at a funeral."
+        }
+      ]
+    },
+    {
+      "at": "8-11",
+      "title": "No wine in the tent",
+      "place": "sinai",
+      "cast": ["aaron"],
+      "notes": [
+        {
+          "at": "8",
+          "text": "This is the only time in Leviticus that the LORD speaks to Aaron alone. Everywhere else he speaks to Moses, or to Moses and Aaron together."
+        },
+        {
+          "at": "9",
+          "text": "Ezekiel’s vision of a future temple keeps the rule: “No priest may drink wine before he enters the inner court” (Ezekiel 44:21)."
+        }
+      ]
+    },
+    {
+      "at": "12-15",
+      "title": "The priests’ share",
+      "place": "sinai",
+      "cast": ["moses", "aaron", "eleazar", "ithamar"]
+    },
+    {
+      "at": "16-20",
+      "title": "Moses is angry, Aaron answers",
+      "place": "sinai",
+      "cast": ["moses", "aaron", "eleazar", "ithamar"],
+      "notes": [
+        {
+          "at": "16",
+          "text": "The rabbis counted the words of the Torah and said the two Hebrew words in this verse, darosh darash, “searched carefully,” stand at its very middle."
+        },
+        {
+          "at": "20",
+          "text": "The rabbis praised Moses here. They taught that he admitted his mistake openly rather than claim he had never heard the rule."
+        }
+      ]
+    }
+  ]
+}

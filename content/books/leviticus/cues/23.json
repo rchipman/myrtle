@@ -1,0 +1,110 @@
+{
+  "cues": [
+    {
+      "at": "1-3",
+      "to": "word:sabbath"
+    },
+    {
+      "at": "4-8",
+      "to": "word:unleavened-bread"
+    },
+    {
+      "at": "9-14",
+      "to": "thing",
+      "title": "The sheaf of firstfruits",
+      "text": "The first sheaf of the barley harvest, the omer, was waved before the LORD. No one could eat bread or roasted grain from the new crop until it had been offered."
+    },
+    {
+      "at": "15-22",
+      "to": "word:gleaning"
+    },
+    {
+      "at": "23-25",
+      "to": "thing",
+      "title": "The Feast of Trumpets",
+      "text": "On the first day of the seventh month, in early fall, Israel rested and gathered at the sound of trumpet blasts. Leviticus gives no other reason for the day."
+    },
+    {
+      "at": "26-32",
+      "to": "idea:appointed-feasts"
+    },
+    {
+      "at": "33-44",
+      "to": "thing",
+      "title": "The four kinds",
+      "text": "Jews keep verse 40 by holding a citron, called an etrog, with a palm branch, myrtle and willow at the Feast of Booths. The three branches are bound together and waved in every direction."
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-3",
+      "title": "The Sabbath",
+      "place": "sinai",
+      "cast": ["moses"]
+    },
+    {
+      "at": "4-8",
+      "title": "Passover and Unleavened Bread",
+      "place": "sinai",
+      "cast": ["moses"]
+    },
+    {
+      "at": "9-14",
+      "title": "The first sheaf",
+      "place": "sinai",
+      "cast": ["moses"],
+      "notes": [
+        {
+          "at": "11",
+          "text": "Which Sabbath is meant here has long been argued. Most Jews start counting the day after the first day of Passover, but Karaite Jews and Samaritans count from the weekly Sabbath."
+        }
+      ]
+    },
+    {
+      "at": "15-22",
+      "title": "Seven weeks to the wheat harvest",
+      "place": "sinai",
+      "cast": ["moses"],
+      "notes": [
+        {
+          "at": "15",
+          "text": "Jews still count these days aloud each evening from Passover to the Feast of Weeks, a custom called counting the Omer."
+        },
+        {
+          "at": "16",
+          "text": "Greek-speaking Jews called this feast Pentecost, from the Greek word for “fiftieth.”"
+        }
+      ]
+    },
+    {
+      "at": "23-25",
+      "title": "Trumpets",
+      "place": "sinai",
+      "cast": ["moses"],
+      "notes": [
+        {
+          "at": "24",
+          "text": "The Torah never calls this day a new year. The name Rosh Hashanah, “head of the year,” comes from the rabbis."
+        }
+      ]
+    },
+    {
+      "at": "26-32",
+      "title": "The Day of Atonement",
+      "place": "sinai",
+      "cast": ["moses"]
+    },
+    {
+      "at": "33-44",
+      "title": "The Feast of Booths",
+      "place": "sinai",
+      "cast": ["moses"],
+      "notes": [
+        {
+          "at": "40",
+          "text": "When the exiles came home, they read this law and went out for olive, myrtle and palm branches. They built booths on their roofs and in the streets of Jerusalem (Nehemiah 8:14-17)."
+        }
+      ]
+    }
+  ]
+}
