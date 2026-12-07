@@ -10,10 +10,7 @@
     "text": "Μαριάμ",
     "translit": "Mariam"
   },
-  "aliases": [
-    "Mary the mother of Jesus",
-    "the Virgin Mary"
-  ],
+  "aliases": ["Mary the mother of Jesus", "the Virgin Mary"],
   "portrait": "mary",
   "placeholder": "woman",
   "summary": "A young woman of Nazareth, pledged to Joseph, to whom the angel Gabriel announced the birth of Jesus. Luke tells the story largely through her eyes.",
@@ -21,42 +18,23 @@
     {
       "text": "Gabriel was sent to Mary in Nazareth, a virgin pledged to Joseph, to tell her she would bear a son named Jesus.",
       "certainty": "scripture",
-      "refs": [
-        "Luke 1:26-31"
-      ]
+      "refs": ["Luke 1:26-31"]
     },
     {
       "text": "Mary answered, “I am the Lord’s servant,” and later sang the song known as the Magnificat.",
       "certainty": "scripture",
-      "refs": [
-        "Luke 1:38",
-        "Luke 1:46-55"
-      ]
+      "refs": ["Luke 1:38", "Luke 1:46-55"]
     },
     {
       "text": "She was at the cross, and with the disciples in Jerusalem after the resurrection.",
       "certainty": "scripture",
-      "refs": [
-        "John 19:25",
-        "Acts 1:14"
-      ]
+      "refs": ["John 19:25", "Acts 1:14"]
     }
   ],
   "tags": {
-    "passages": [
-      "Luke 1:26-56",
-      "Luke 2:1-52",
-      "Matt 1:18-25"
-    ],
-    "people": [
-      "jesus",
-      "joseph-of-nazareth",
-      "elizabeth"
-    ],
-    "places": [
-      "nazareth",
-      "bethlehem"
-    ]
+    "passages": ["Luke 1:26-56", "Luke 2:1-52", "Matt 1:18-25"],
+    "people": ["jesus", "joseph-of-nazareth", "elizabeth"],
+    "places": ["nazareth", "bethlehem"]
   },
   "status": "draft"
 }

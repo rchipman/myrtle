@@ -6,11 +6,7 @@
     {
       "id": "q1",
       "prompt": "To which town was Gabriel sent to find Mary?",
-      "choices": [
-        "Bethlehem",
-        "Nazareth",
-        "Jerusalem"
-      ],
+      "choices": ["Bethlehem", "Nazareth", "Jerusalem"],
       "answer": 1,
       "explanation": "God sent Gabriel to a town in Galilee called Nazareth.",
       "ref": "Luke 1:26-27"
@@ -18,11 +14,7 @@
     {
       "id": "q2",
       "prompt": "Whose throne would Mary's son be given?",
-      "choices": [
-        "David's",
-        "Herod's",
-        "Caesar's"
-      ],
+      "choices": ["David's", "Herod's", "Caesar's"],
       "answer": 0,
       "explanation": "“The Lord God will give Him the throne of His father David.”",
       "ref": "Luke 1:32"

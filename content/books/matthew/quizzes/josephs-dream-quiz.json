@@ -18,11 +18,7 @@
     {
       "id": "q2",
       "prompt": "How did the angel speak to Joseph?",
-      "choices": [
-        "In the temple",
-        "In a dream",
-        "Through a prophet"
-      ],
+      "choices": ["In the temple", "In a dream", "Through a prophet"],
       "answer": 1,
       "explanation": "An angel of the Lord appeared to him in a dream.",
       "ref": "Matt 1:20"
@@ -42,11 +38,7 @@
     {
       "id": "q4",
       "prompt": "How many sets of fourteen generations does Matthew count?",
-      "choices": [
-        "Two",
-        "Three",
-        "Seven"
-      ],
+      "choices": ["Two", "Three", "Seven"],
       "answer": 1,
       "explanation": "From Abraham to David, David to the exile, and the exile to the Christ.",
       "ref": "Matt 1:17"

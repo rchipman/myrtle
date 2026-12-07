@@ -6,11 +6,7 @@
     {
       "id": "q1",
       "prompt": "Who ordered the census?",
-      "choices": [
-        "Herod",
-        "Caesar Augustus",
-        "Quirinius"
-      ],
+      "choices": ["Herod", "Caesar Augustus", "Quirinius"],
       "answer": 1,
       "explanation": "A decree went out from Caesar Augustus that a census should be taken.",
       "ref": "Luke 2:1"
@@ -30,11 +26,7 @@
     {
       "id": "q3",
       "prompt": "Where did Mary lay the baby?",
-      "choices": [
-        "In a cradle",
-        "In a manger",
-        "In the temple"
-      ],
+      "choices": ["In a cradle", "In a manger", "In the temple"],
       "answer": 1,
       "explanation": "She laid him in a manger, because there was no room for them in the inn.",
       "ref": "Luke 2:7"

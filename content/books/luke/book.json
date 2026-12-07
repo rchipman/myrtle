@@ -8,61 +8,44 @@
     "author": {
       "text": "The Gospel does not name its author. Tradition from the 2nd century names Luke, a physician and companion of Paul, who also wrote Acts.",
       "certainty": "debated",
-      "sources": [
-        "wikipedia-gospel-of-luke",
-        "wikipedia-luke-the-evangelist"
-      ],
+      "sources": ["wikipedia-gospel-of-luke", "wikipedia-luke-the-evangelist"],
       "positions": [
         {
           "label": "Traditional",
           "text": "Luke, the doctor Paul calls a fellow worker, wrote both the Gospel and Acts; the “we” passages in Acts are his own travels.",
-          "sources": [
-            "wikipedia-luke-the-evangelist"
-          ]
+          "sources": ["wikipedia-luke-the-evangelist"]
         },
         {
           "label": "Author unknown",
           "text": "Many scholars accept that one person wrote Luke and Acts but doubt that he was Paul’s companion.",
-          "sources": [
-            "wikipedia-gospel-of-luke"
-          ]
+          "sources": ["wikipedia-gospel-of-luke"]
         }
       ]
     },
     "audience": {
       "text": "Luke addresses his account to “most excellent Theophilus,” so that he may know the certainty of what he was taught.",
       "certainty": "scripture",
-      "refs": [
-        "Luke 1:1-4"
-      ]
+      "refs": ["Luke 1:1-4"]
     },
     "setting": {
       "text": "The story is set in Galilee and Judea under Roman rule, from the reign of Herod the Great to the governorship of Pontius Pilate.",
       "certainty": "consensus",
-      "sources": [
-        "wikipedia-gospel-of-luke"
-      ]
+      "sources": ["wikipedia-gospel-of-luke"]
     },
     "date": {
       "text": "When Luke was written is debated.",
       "certainty": "debated",
-      "sources": [
-        "wikipedia-gospel-of-luke"
-      ],
+      "sources": ["wikipedia-gospel-of-luke"],
       "positions": [
         {
           "label": "About AD 80 to 90",
           "text": "Most scholars date it after AD 70, because it seems to know of the fall of Jerusalem and to use Mark.",
-          "sources": [
-            "wikipedia-gospel-of-luke"
-          ]
+          "sources": ["wikipedia-gospel-of-luke"]
         },
         {
           "label": "Before AD 70",
           "text": "Some date it to the early 60s, since Acts ends with Paul still alive in Rome.",
-          "sources": [
-            "wikipedia-gospel-of-luke"
-          ]
+          "sources": ["wikipedia-gospel-of-luke"]
         }
       ]
     }
@@ -96,26 +79,10 @@
     }
   ],
   "tags": {
-    "passages": [
-      "Luke 1-24"
-    ],
-    "people": [
-      "jesus",
-      "mary-mother-of-jesus",
-      "john-the-baptist",
-      "peter"
-    ],
-    "places": [
-      "galilee",
-      "jerusalem",
-      "bethlehem",
-      "nazareth"
-    ],
-    "themes": [
-      "kingdom-of-god",
-      "grace",
-      "nations"
-    ]
+    "passages": ["Luke 1-24"],
+    "people": ["jesus", "mary-mother-of-jesus", "john-the-baptist", "peter"],
+    "places": ["galilee", "jerusalem", "bethlehem", "nazareth"],
+    "themes": ["kingdom-of-god", "grace", "nations"]
   },
   "status": "draft"
 }

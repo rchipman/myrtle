@@ -42,11 +42,7 @@
     {
       "id": "q4",
       "prompt": "About how long did Mary stay with Elizabeth?",
-      "choices": [
-        "Three days",
-        "Three months",
-        "A year"
-      ],
+      "choices": ["Three days", "Three months", "A year"],
       "answer": 1,
       "explanation": "Mary stayed with Elizabeth for about three months.",
       "ref": "Luke 1:56"

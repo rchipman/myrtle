@@ -26,134 +26,90 @@
       "text": "So Joseph also went up from Nazareth in Galilee to Judea, to the city of David called Bethlehem, since he was from the house and line of David."
     }
   ],
-  "whereToRead": [
-    "Luke 2:1-7",
-    "Mic 5:2"
-  ],
+  "whereToRead": ["Luke 2:1-7", "Mic 5:2"],
   "claims": [
     {
       "text": "Caesar Augustus decreed a census, and Joseph went to Bethlehem because he was of the house of David.",
       "certainty": "scripture",
-      "refs": [
-        "Luke 2:1-5"
-      ]
+      "refs": ["Luke 2:1-5"]
     },
     {
       "text": "Mary laid her son in a manger because there was no room for them in the inn.",
       "certainty": "scripture",
-      "refs": [
-        "Luke 2:7"
-      ]
+      "refs": ["Luke 2:7"]
     },
     {
       "text": "Whether Luke's kataluma was an inn or a guest room is debated.",
       "certainty": "debated",
-      "sources": [
-        "wikipedia-nativity-of-jesus"
-      ],
+      "sources": ["wikipedia-nativity-of-jesus"],
       "positions": [
         {
           "label": "An inn",
           "text": "The traditional reading: a lodging place for travellers was full, so the family sheltered where animals were kept.",
-          "sources": [
-            "wikipedia-nativity-of-jesus"
-          ]
+          "sources": ["wikipedia-nativity-of-jesus"]
         },
         {
           "label": "A guest room",
           "text": "The family's guest room was full, so the birth took place in the main room of a house, where animals were brought in at night.",
-          "sources": [
-            "wikipedia-nativity-of-jesus"
-          ]
+          "sources": ["wikipedia-nativity-of-jesus"]
         }
       ]
     },
     {
       "text": "How Luke's census fits with the dates is debated.",
       "certainty": "debated",
-      "sources": [
-        "wikipedia-census-of-quirinius"
-      ],
+      "sources": ["wikipedia-census-of-quirinius"],
       "positions": [
         {
           "label": "A mistake in dating",
           "text": "Most historians think Luke has linked the birth to the AD 6 census, a decade after Herod died.",
-          "sources": [
-            "wikipedia-census-of-quirinius"
-          ]
+          "sources": ["wikipedia-census-of-quirinius"]
         },
         {
           "label": "Reconcilable",
           "text": "Others propose an earlier registration, an earlier term for Quirinius, or read Luke as “before Quirinius was governor.”",
-          "sources": [
-            "wikipedia-census-of-quirinius"
-          ]
+          "sources": ["wikipedia-census-of-quirinius"]
         }
       ]
     },
     {
       "text": "The year of Jesus' birth is not certain.",
       "certainty": "debated",
-      "sources": [
-        "wikipedia-date-of-birth-of-jesus"
-      ],
+      "sources": ["wikipedia-date-of-birth-of-jesus"],
       "positions": [
         {
           "label": "About 6 to 4 BC",
           "text": "Most scholars place it before Herod's death, usually dated 4 BC.",
-          "sources": [
-            "wikipedia-date-of-birth-of-jesus"
-          ]
+          "sources": ["wikipedia-date-of-birth-of-jesus"]
         },
         {
           "label": "About 3 to 2 BC",
           "text": "Those who date Herod's death to 1 BC place the birth a little later.",
-          "sources": [
-            "wikipedia-date-of-birth-of-jesus"
-          ]
+          "sources": ["wikipedia-date-of-birth-of-jesus"]
         }
       ]
     },
     {
       "text": "Celebrating the birth on 25 December is first recorded in Rome in the 4th century; the Gospels give no date.",
       "certainty": "tradition",
-      "sources": [
-        "wikipedia-christmas"
-      ]
+      "sources": ["wikipedia-christmas"]
     },
     {
       "text": "The ox and donkey at the manger come from later tradition, drawing on Isaiah 1:3.",
       "certainty": "tradition",
-      "sources": [
-        "wikipedia-nativity-of-jesus"
-      ]
+      "sources": ["wikipedia-nativity-of-jesus"]
     }
   ],
   "tags": {
-    "passages": [
-      "Luke 2:1-7"
-    ],
-    "people": [
-      "joseph-of-nazareth",
-      "mary-mother-of-jesus",
-      "jesus",
-      "david"
-    ],
-    "places": [
-      "nazareth",
-      "bethlehem",
-      "galilee"
-    ],
-    "themes": [
-      "messiah"
-    ],
+    "passages": ["Luke 2:1-7"],
+    "people": ["joseph-of-nazareth", "mary-mother-of-jesus", "jesus", "david"],
+    "places": ["nazareth", "bethlehem", "galilee"],
+    "themes": ["messiah"],
     "time": {
       "from": -6,
       "to": -4,
       "certainty": "debated",
-      "sources": [
-        "wikipedia-date-of-birth-of-jesus"
-      ],
+      "sources": ["wikipedia-date-of-birth-of-jesus"],
       "note": "Most scholars date the birth to about 6 to 4 BC."
     }
   },

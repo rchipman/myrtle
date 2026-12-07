@@ -18,11 +18,7 @@
     {
       "id": "q2",
       "prompt": "What name did the angel say to give the son?",
-      "choices": [
-        "Zechariah",
-        "Elijah",
-        "John"
-      ],
+      "choices": ["Zechariah", "Elijah", "John"],
       "answer": 2,
       "explanation": "“You are to give him the name John.”",
       "ref": "Luke 1:13"
@@ -30,11 +26,7 @@
     {
       "id": "q3",
       "prompt": "In whose spirit and power would the child go before the Lord?",
-      "choices": [
-        "Moses'",
-        "Elijah's",
-        "David's"
-      ],
+      "choices": ["Moses'", "Elijah's", "David's"],
       "answer": 1,
       "explanation": "He will go on before the Lord “in the spirit and power of Elijah.”",
       "ref": "Luke 1:17"

@@ -8,17 +8,12 @@
     "author": {
       "text": "The Gospel names its source as “the disciple whom Jesus loved” but not by name. Tradition identifies him as John, son of Zebedee.",
       "certainty": "debated",
-      "sources": [
-        "wikipedia-gospel-of-john",
-        "wikipedia-johannine-authorship"
-      ],
+      "sources": ["wikipedia-gospel-of-john", "wikipedia-johannine-authorship"],
       "positions": [
         {
           "label": "Traditional",
           "text": "John the apostle, the beloved disciple, wrote it in old age at Ephesus, as Irenaeus reports.",
-          "sources": [
-            "wikipedia-johannine-authorship"
-          ]
+          "sources": ["wikipedia-johannine-authorship"]
         },
         {
           "label": "Author uncertain",
@@ -33,23 +28,17 @@
     "date": {
       "text": "Most date John last of the four Gospels.",
       "certainty": "debated",
-      "sources": [
-        "wikipedia-gospel-of-john"
-      ],
+      "sources": ["wikipedia-gospel-of-john"],
       "positions": [
         {
           "label": "About AD 90 to 110",
           "text": "Most scholars place it near the end of the 1st century.",
-          "sources": [
-            "wikipedia-gospel-of-john"
-          ]
+          "sources": ["wikipedia-gospel-of-john"]
         },
         {
           "label": "Earlier",
           "text": "A minority argue it could be as early as the 60s.",
-          "sources": [
-            "wikipedia-gospel-of-john"
-          ]
+          "sources": ["wikipedia-gospel-of-john"]
         }
       ]
     }
@@ -77,24 +66,10 @@
     }
   ],
   "tags": {
-    "passages": [
-      "John 1-21"
-    ],
-    "people": [
-      "jesus",
-      "john-son-of-zebedee",
-      "peter",
-      "john-the-baptist"
-    ],
-    "places": [
-      "galilee",
-      "jerusalem"
-    ],
-    "themes": [
-      "love",
-      "faith",
-      "resurrection"
-    ]
+    "passages": ["John 1-21"],
+    "people": ["jesus", "john-son-of-zebedee", "peter", "john-the-baptist"],
+    "places": ["galilee", "jerusalem"],
+    "themes": ["love", "faith", "resurrection"]
   },
   "status": "draft"
 }

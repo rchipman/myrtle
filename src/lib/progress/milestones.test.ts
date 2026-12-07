@@ -156,9 +156,9 @@ describe("collecting cards", () => {
     expect(collectedCards(s, withEra)).toEqual([
       { idea: "in-greek", book: "greek-and-the-nt", at: T0 },
     ]);
-    expect(pendingMilestones(s, withEra, stations).map((m) => m.id)).not.toContain(
-      "book:greek-and-the-nt",
-    );
+    expect(
+      pendingMilestones(s, withEra, stations).map((m) => m.id),
+    ).not.toContain("book:greek-and-the-nt");
   });
 });
 

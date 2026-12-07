@@ -6,11 +6,7 @@
     {
       "id": "q1",
       "prompt": "What name did the relatives expect the baby to have?",
-      "choices": [
-        "Zechariah",
-        "Abraham",
-        "Elijah"
-      ],
+      "choices": ["Zechariah", "Abraham", "Elijah"],
       "answer": 0,
       "explanation": "They were going to name him after his father Zechariah.",
       "ref": "Luke 1:59"
@@ -42,11 +38,7 @@
     {
       "id": "q4",
       "prompt": "Where did John live as he grew up?",
-      "choices": [
-        "In the temple",
-        "In Nazareth",
-        "In the wilderness"
-      ],
+      "choices": ["In the temple", "In Nazareth", "In the wilderness"],
       "answer": 2,
       "explanation": "He lived in the wilderness until his public appearance to Israel.",
       "ref": "Luke 1:80"

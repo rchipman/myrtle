@@ -8,9 +8,7 @@
     "author": {
       "text": "The Gospel does not name its author. From the 2nd century it was credited to Matthew, the tax collector who became one of the Twelve.",
       "certainty": "debated",
-      "sources": [
-        "wikipedia-gospel-of-matthew"
-      ],
+      "sources": ["wikipedia-gospel-of-matthew"],
       "positions": [
         {
           "label": "Traditional",
@@ -23,39 +21,29 @@
         {
           "label": "Author unknown",
           "text": "Most scholars think an unnamed Jewish Christian wrote it in Greek, drawing on Mark.",
-          "sources": [
-            "wikipedia-gospel-of-matthew"
-          ]
+          "sources": ["wikipedia-gospel-of-matthew"]
         }
       ]
     },
     "audience": {
       "text": "Matthew seems to write for Jewish Christians, quoting Israel’s Scriptures often and explaining Jesus in their terms.",
       "certainty": "consensus",
-      "sources": [
-        "wikipedia-gospel-of-matthew"
-      ]
+      "sources": ["wikipedia-gospel-of-matthew"]
     },
     "date": {
       "text": "When Matthew was written is debated.",
       "certainty": "debated",
-      "sources": [
-        "wikipedia-gospel-of-matthew"
-      ],
+      "sources": ["wikipedia-gospel-of-matthew"],
       "positions": [
         {
           "label": "About AD 80 to 90",
           "text": "Most scholars date it after AD 70 and after Mark.",
-          "sources": [
-            "wikipedia-gospel-of-matthew"
-          ]
+          "sources": ["wikipedia-gospel-of-matthew"]
         },
         {
           "label": "Before AD 70",
           "text": "Some date it earlier, before the fall of Jerusalem.",
-          "sources": [
-            "wikipedia-gospel-of-matthew"
-          ]
+          "sources": ["wikipedia-gospel-of-matthew"]
         }
       ]
     }
@@ -83,27 +71,15 @@
     }
   ],
   "tags": {
-    "passages": [
-      "Matt 1-28"
-    ],
+    "passages": ["Matt 1-28"],
     "people": [
       "jesus",
       "joseph-of-nazareth",
       "mary-mother-of-jesus",
       "herod-the-great"
     ],
-    "places": [
-      "bethlehem",
-      "egypt",
-      "nazareth",
-      "jerusalem",
-      "galilee"
-    ],
-    "themes": [
-      "messiah",
-      "kingdom-of-god",
-      "promise"
-    ]
+    "places": ["bethlehem", "egypt", "nazareth", "jerusalem", "galilee"],
+    "themes": ["messiah", "kingdom-of-god", "promise"]
   },
   "status": "draft"
 }

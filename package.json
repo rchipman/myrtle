@@ -22,7 +22,7 @@
     "quiz:decide": "tsx scripts/validate/quiz-decide.ts",
     "check:licenses": "tsx scripts/check/licenses.ts",
     "hooks": "git config core.hooksPath .githooks",
-    "check": "npm run lint && npm run typecheck && npm test && npm run validate && npm run check:licenses",
+    "check": "npm run format:check && npm run lint && npm run typecheck && npm test && npm run validate && npm run check:licenses",
     "format:check": "prettier --check .",
     "check:links": "tsx scripts/check/links.ts",
     "verse": "tsx scripts/bible/verse.ts",
