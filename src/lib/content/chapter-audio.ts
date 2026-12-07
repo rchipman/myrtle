@@ -17,6 +17,11 @@ export type ChapterAudio = {
   /** The chapter's window in the file, in ms, when the file holds more. */
   start?: number;
   end?: number;
+  /** A chapter read across files (one LibriVox part ends partway through
+   * it): each stretch, in ms of its own file, and where it begins on the
+   * chapter's clock. The verses' times are on that clock, which for the
+   * first piece is its file's own time. */
+  pieces?: Array<{ src: string; start: number; end: number; at: number }>;
   /** How long the chapter's reading is, in ms (end - start, when windowed). */
   duration: number;
   /** Each verse: start and end in ms, and its words as [from, to) offsets

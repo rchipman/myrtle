@@ -135,6 +135,45 @@ export function ReadAlong({
   // the chapter's window in the file (all of it, unless windowed)
   const from = audio.start ?? 0;
   const to = audio.end ?? audio.duration;
+  /** The files the chapter is read in, in order: one, unless a part ends
+   * partway through it. The player plays the piece the clock is in and
+   * hands over to the next where one ends. */
+  const pieces = audio.pieces ?? [
+    { src: audio.src, start: from, end: to, at: from },
+  ];
+  const els = useRef<(HTMLAudioElement | null)[]>([]);
+  const part = useRef(0);
+  /** Where the reading is on the chapter's clock. */
+  function clockOf(el: HTMLAudioElement) {
+    const p = pieces[part.current];
+    return p.at + el.currentTime * 1000 - p.start;
+  }
+  /** Play piece k from here on: the one before stops. */
+  function toPiece(k: number) {
+    const el = els.current[k];
+    if (!el) return player.current;
+    if (k !== part.current) {
+      const was = player.current;
+      part.current = k;
+      player.current = el;
+      el.playbackRate = SPEEDS[speed];
+      was?.pause();
+    }
+    return el;
+  }
+  /** The end of a piece: on to the next, or the reading is over. */
+  function onward() {
+    const k = part.current + 1;
+    if (k >= pieces.length) {
+      player.current?.pause();
+      finished();
+      return;
+    }
+    const el = toPiece(k);
+    if (!el) return;
+    el.currentTime = pieces[k].start / 1000;
+    void el.play().catch(() => setFailed(true));
+  }
   const [open, setOpen] = useState(false);
   /** Seconds before the next chapter starts: the bar is a countdown ring
    * (Rob, 2026-12-07: "they animate closed into a circle and then count
@@ -199,13 +238,22 @@ export function ReadAlong({
   const heard = useRef(0);
   const heardAt = useRef(-1);
   function hear() {
-    const t = (player.current?.currentTime ?? 0) * 1000;
-    // a windowed file holds more than the chapter: its end is the reading's
-    if (t >= to && player.current && !player.current.paused) {
-      player.current.pause();
-      finished();
+    const el = player.current;
+    if (!el) return;
+    const p = pieces[part.current];
+    const inFile = el.currentTime * 1000;
+    // a windowed file holds more than the chapter: its piece ends here
+    if (inFile >= p.end && !el.paused) {
+      onward();
       return;
     }
+    // the next piece loads ahead, so the hand-over has no gap
+    const after = els.current[part.current + 1];
+    if (after && inFile > p.end - 30000 && after.preload !== "auto") {
+      after.preload = "auto";
+      after.load();
+    }
+    const t = clockOf(el);
     const d = t - heardAt.current;
     if (heardAt.current >= 0 && d > 0 && d < 2000) heard.current += d;
     heardAt.current = t;
@@ -371,7 +419,7 @@ export function ReadAlong({
   const tick = useEffectEvent(() => {
     const el = player.current;
     if (!el) return;
-    const t = el.currentTime * 1000;
+    const t = clockOf(el);
     setNow(t);
     const i = wordAt(words.current, t);
     if (i === shown.current.word) return;
@@ -518,9 +566,13 @@ export function ReadAlong({
   useEffect(() => () => tidy(), []);
 
   function seek(ms: number) {
-    const el = player.current;
+    const k = Math.max(
+      0,
+      pieces.findLastIndex((p) => p.at <= ms),
+    );
+    const el = toPiece(k);
     if (!el) return;
-    el.currentTime = ms / 1000;
+    el.currentTime = (pieces[k].start + ms - pieces[k].at) / 1000;
     heardAt.current = -1;
     handsOff.current = 0;
     shown.current.word = -2;
@@ -625,17 +677,28 @@ export function ReadAlong({
   const at = Math.max(0, now - from);
   return (
     <>
-      <audio
-        ref={player}
-        // a windowed file starts at the chapter, past its spoken intro
-        src={from ? `${audio.src}#t=${from / 1000}` : audio.src}
-        preload="none"
-        onPlay={() => setPlaying(true)}
-        onPause={() => setPlaying(false)}
-        onTimeUpdate={hear}
-        onEnded={finished}
-        onError={() => setFailed(true)}
-      />
+      {pieces.map((p, i) => {
+        // only the piece playing speaks for the player
+        const mine = (e: { currentTarget: HTMLAudioElement }) =>
+          e.currentTarget === player.current;
+        return (
+          <audio
+            key={i}
+            ref={(el) => {
+              els.current[i] = el;
+              if (i === part.current) player.current = el;
+            }}
+            // a windowed file starts at the chapter, past its spoken intro
+            src={p.start ? `${p.src}#t=${p.start / 1000}` : p.src}
+            preload="none"
+            onPlay={(e) => mine(e) && setPlaying(true)}
+            onPause={(e) => mine(e) && setPlaying(false)}
+            onTimeUpdate={(e) => mine(e) && hear()}
+            onEnded={(e) => mine(e) && onward()}
+            onError={(e) => mine(e) && setFailed(true)}
+          />
+        );
+      })}
       {!open && (
         <button
           type="button"
