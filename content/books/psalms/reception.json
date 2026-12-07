@@ -1,0 +1,150 @@
+{
+  "book": "psalms",
+  "status": "draft",
+  "intro": "The Psalms are the prayer book of the Bible. They were sung in the Temple, and Jews and Christians have prayed them ever since. Monks sang all 150 each week, and reformers set them to rhyme. Readers have heard in them David, Christ, the church, or the whole range of human feeling.",
+  "entries": [
+    {
+      "id": "great-psalms-scroll",
+      "era": "Second Temple",
+      "date": "about AD 30 to 50",
+      "who": "The Great Psalms Scroll",
+      "tradition": "Jewish",
+      "text": "The Great Psalms Scroll was found in a cave near Qumran in about 1956. Copied in about the years 30 to 50, it is one of 37 Psalms scrolls among the Dead Sea Scrolls. It holds about 50 songs in an order unlike the later Hebrew Bible, with some found nowhere in it. A prose note says David wrote more than 4,050 songs. James Sanders took this to mean the book was still taking shape. Others see a later worship collection.",
+      "sources": ["wikipedia-great-psalms-scroll", "wikipedia-psalms"]
+    },
+    {
+      "id": "gospels-psalm-22",
+      "era": "Inside the Bible",
+      "date": "about AD 70",
+      "who": "Jesus and the Gospels",
+      "entity": "jesus",
+      "tradition": "Other",
+      "text": "The New Testament quotes the Psalms often. In Mark and Matthew, Jesus cries out the first line of Psalm 22 as he dies on the cross. One reading holds that he meant the whole psalm, which ends in praise. The Gospels also echo its mocking crowd and its divided clothes. One writer counts Psalm 110:1 as the verse of the Hebrew Bible most often quoted in the New Testament.",
+      "quote": {
+        "text": "My God, My God, why have You forsaken Me?",
+        "source": "bsb",
+        "where": "Mark 15:34 (BSB)",
+        "by": "Jesus"
+      },
+      "sources": [
+        "wikipedia-psalm-22",
+        "wikipedia-psalm-110",
+        "gospel-coalition-psalm-110",
+        "wikipedia-gospel-of-mark",
+        "bsb"
+      ]
+    },
+    {
+      "id": "mishnah-psalm-of-the-day",
+      "era": "Rabbinic",
+      "date": "about the 100s",
+      "who": "The Mishnah",
+      "tradition": "Jewish",
+      "text": "The Mishnah, in its tract Tamid, recalls how the Temple used the Psalms. It names a psalm for each day of the week, and the Talmud says the Levites sang it in the Temple on that day. The week ran from Psalm 24 on Sunday to Psalm 92 on the Sabbath. Much later, Saadia Gaon held that the Levites first sang all the Psalms in the Temple courts.",
+      "sources": ["wikipedia-psalms", "wikipedia-talmud-dating"]
+    },
+    {
+      "id": "athanasius-marcellinus",
+      "era": "Church fathers",
+      "date": "about the 300s",
+      "who": "Athanasius of Alexandria",
+      "tradition": "Orthodox",
+      "text": "Athanasius, a bishop of Alexandria, wrote to a sick man named Marcellinus who was studying the Psalms. He passed on an old teacher's view that the Psalter is like a garden. It holds the fruit of every other book and adds its own. Other books speak of other people, he said, but a reader can pray the Psalms as his own words. In them a person sees his own soul, as in a mirror.",
+      "sources": [
+        "psalms-athanasius-marcellinus",
+        "psalms-sanidopoulos-marcellinus",
+        "wikipedia-athanasius"
+      ]
+    },
+    {
+      "id": "augustine-expositions",
+      "era": "Church fathers",
+      "date": "about the 400s",
+      "who": "Augustine of Hippo",
+      "tradition": "Catholic",
+      "text": "Augustine of Hippo preached or wrote on all 150 psalms, in a work now called the Expositions on the Psalms. He often heard Christ speaking in them, both as the head and as his body, the church. When a psalm cries out from the ends of the earth, he took it as the whole church crying out, joined to Christ as one man.",
+      "quote": {
+        "text": "Therefore we pray to Him, through Him, in Him; and we speak with Him, and He speaks with us; we speak in Him, He speaks in us the prayer of this Psalm",
+        "source": "augustine-enarrationes-86",
+        "where": "Exposition on Psalm 86, 1"
+      },
+      "sources": [
+        "bkv-augustine-enarrationes",
+        "augustine-enarrationes-86",
+        "augustine-enarrationes-61"
+      ]
+    },
+    {
+      "id": "benedict-weekly-psalter",
+      "era": "Medieval",
+      "date": "about 530",
+      "who": "Benedict of Nursia",
+      "tradition": "Catholic",
+      "text": "Benedict of Nursia wrote his Rule for monks near the end of his life, at Monte Cassino. It sets out the hours of daily prayer, and it asks that all 150 psalms be sung every week, starting again each Sunday. Benedict let a community change the order, but not the full count. He noted that the monks of old had prayed the whole book in a single day.",
+      "sources": ["benedict-rule-18", "wikipedia-rule-of-saint-benedict"]
+    },
+    {
+      "id": "talmud-ten-elders",
+      "era": "Rabbinic",
+      "date": "about 500 to 550",
+      "who": "The Babylonian Talmud",
+      "tradition": "Jewish",
+      "text": "The Talmud asks who wrote each book of the Bible. In the tract Bava Batra, it answers that David wrote the Psalms with the help of ten elders. Their songs sit beside his, from Adam, Melchizedek, Abraham, Moses, Asaph and others. Tradition places the Talmud's final form in about 500, though many now think it was finished later in the 500s.",
+      "sources": ["talmud-bava-batra-14b", "wikipedia-talmud-dating"]
+    },
+    {
+      "id": "midrash-tehillim",
+      "era": "Rabbinic",
+      "date": "about the 600s to 1200s",
+      "who": "Midrash Tehillim",
+      "tradition": "Jewish",
+      "text": "Midrash Tehillim is a rabbinic commentary on the Psalms, edited in the land of Israel. Its first part, on Psalms 1 to 118, is dated to about the 600s to 800s, though it holds older teaching. The rest was added in about the 1200s. It mixes sermons, notes on single words, number play, stories and proverbs. No one knows who edited it.",
+      "sources": ["wikipedia-midrash-tehillim"]
+    },
+    {
+      "id": "luther-little-bible",
+      "era": "Reformation",
+      "date": "about 1528",
+      "who": "Martin Luther",
+      "tradition": "Protestant",
+      "text": "In his preface to the Psalter, Martin Luther called it a dear and beloved book. He held that it promises Christ's death and rising so clearly that it could be called a little Bible. A reader with no time for the whole Bible, he said, would find nearly all of it here in brief.",
+      "sources": ["psalms-luther-preface-psalter"]
+    },
+    {
+      "id": "calvin-anatomy-of-the-soul",
+      "era": "Reformation",
+      "date": "about 1557",
+      "who": "John Calvin",
+      "tradition": "Protestant",
+      "text": "John Calvin signed the preface to his commentary on the Psalms in Geneva in about 1557. He saw his own life in David's. Both were called from humble work, he wrote, and both faced enemies outside and false friends within. He held that the Psalms show every feeling a person can know.",
+      "quote": {
+        "text": "I have been accustomed to call this book, I think not inappropriately, “An Anatomy of all the Parts of the Soul;” for there is not an emotion of which any one can be conscious that is not here represented as in a mirror.",
+        "source": "calvin-psalms-preface",
+        "where": "Commentary on the Psalms, Author's Preface"
+      },
+      "sources": ["calvin-psalms-preface"]
+    },
+    {
+      "id": "bay-psalm-book-and-watts",
+      "era": "Art and culture",
+      "date": "about 1640 to 1719",
+      "who": "The Bay Psalm Book and Isaac Watts",
+      "tradition": "Protestant",
+      "text": "Protestants turned the Psalms into rhyming songs for church. Ministers in Massachusetts wanted versions closer to the Hebrew, so they made the Bay Psalm Book. Printed in about 1640, it was the first book printed in British North America. In about 1719 Isaac Watts went another way and recast the Psalms in the language of the New Testament. His Joy to the World is based on Psalm 98.",
+      "sources": [
+        "wikipedia-bay-psalm-book",
+        "wikipedia-isaac-watts",
+        "wikipedia-psalms"
+      ]
+    },
+    {
+      "id": "gunkel-form-criticism",
+      "era": "Modern",
+      "date": "about 1926 to 1933",
+      "who": "Hermann Gunkel",
+      "tradition": "Critical",
+      "text": "The German scholar Hermann Gunkel founded form criticism. He sorted the Psalms by type and asked what setting in life each type came from. He named five main types: hymns, laments of the people, royal psalms, laments of one person, and songs of thanks. His commentary came out in about 1926. His student Joachim Begrich finished Gunkel's Introduction to the Psalms in about 1933.",
+      "sources": ["psalms-wikipedia-hermann-gunkel", "wikipedia-psalms"]
+    }
+  ]
+}

@@ -1,0 +1,167 @@
+{
+  "book": "isaiah",
+  "status": "draft",
+  "intro": "The New Testament quotes Isaiah again and again. Jews and Christians have both treasured the book, but they have often read it in different ways. Two questions keep coming back. Who is the servant who suffers in chapters 52 and 53? And did one prophet write the whole book? Here is how some readers have answered over about two thousand years.",
+  "entries": [
+    {
+      "id": "septuagint-virgin",
+      "era": "Second Temple",
+      "date": "about 200 to 132 BC",
+      "who": "The Septuagint",
+      "tradition": "Jewish",
+      "text": "Greek-speaking Jews put their Scriptures into Greek, and the work was done by about 132 BC. In Isaiah 7:14 the Hebrew word almah means a young woman of an age to bear children. The Greek gave it as parthenos, a word for a virgin. Matthew's Gospel later used the Greek wording for the birth of Jesus. Later Greek versions such as Aquila's said young woman instead. The church father Irenaeus held that the older Greek reading was the right one.",
+      "quote": {
+        "text": "Behold, the virgin will be with child and will give birth to a son, and they will call Him Immanuel",
+        "source": "bsb",
+        "where": "Matthew 1:23 (BSB)",
+        "by": "Matthew"
+      },
+      "sources": ["wikipedia-septuagint", "wikipedia-isaiah-7-14", "bsb"]
+    },
+    {
+      "id": "great-isaiah-scroll",
+      "era": "Second Temple",
+      "date": "about 125 BC",
+      "who": "The Great Isaiah Scroll",
+      "tradition": "Jewish",
+      "text": "Shepherds found this scroll in a cave at Qumran, by the Dead Sea, in about 1946 or 1947. It holds all 66 chapters of Isaiah, written on 17 sheets of parchment about 24 feet long. Its chapters come in the same order as the standard Hebrew text. It differs in more than 2,600 places, but most are small things like spelling or a single word.",
+      "sources": ["wikipedia-great-isaiah-scroll", "wikipedia-dead-sea-scrolls"]
+    },
+    {
+      "id": "luke-and-acts",
+      "era": "Inside the Bible",
+      "date": "about AD 80 to 90",
+      "who": "Jesus and Philip, in Luke and Acts",
+      "entity": "jesus",
+      "tradition": "Other",
+      "text": "Luke tells how Jesus read from Isaiah 61 in the synagogue at Nazareth, about one sent to bring good news to the poor. Then he said the words had come true that day. In Acts, an official from Ethiopia reads Isaiah 53 and asks Philip who the prophet means. Philip answers by telling him about Jesus. Paul's letters quote Isaiah more than any other prophet, in 27 of their 37 quotes from the prophets.",
+      "quote": {
+        "text": "Today this Scripture is fulfilled in your hearing.",
+        "source": "bsb",
+        "where": "Luke 4:21 (BSB)",
+        "by": "Jesus"
+      },
+      "sources": [
+        "wikipedia-book-of-isaiah",
+        "wikipedia-isaiah-53",
+        "wikipedia-gospel-of-luke",
+        "bsb"
+      ]
+    },
+    {
+      "id": "origen-against-celsus",
+      "era": "Church fathers",
+      "date": "about 248",
+      "who": "Origen",
+      "tradition": "Other",
+      "text": "Origen, a Christian teacher, tells in his book Against Celsus of a debate with Jewish scholars. He read them Isaiah 53 as a prophecy of Jesus. They answered that it spoke of the whole Jewish people as one person, scattered and suffering. Origen kept to his own reading, pointing to a verse that he held set the servant apart from the people.",
+      "quote": {
+        "text": "these predictions bore reference to the whole people, regarded as one individual",
+        "source": "origen-contra-celsum-1",
+        "where": "Against Celsus 1.55",
+        "by": "Origen, reporting his Jewish opponents"
+      },
+      "sources": ["origen-contra-celsum-1", "wikipedia-isaiah-53"]
+    },
+    {
+      "id": "jerome-fifth-gospel",
+      "era": "Church fathers",
+      "date": "about 393 to 394",
+      "who": "Jerome",
+      "tradition": "Catholic",
+      "text": "Jerome put Isaiah into Latin from the Hebrew. In his preface he praised the prophet's polished style. He said Isaiah wrote about Christ and the church so clearly that he seems less a prophet than a gospel writer, telling of things already past. Many Christians since then have called Isaiah a fifth gospel.",
+      "quote": {
+        "text": "The first of them seems to compose not a prophecy but a gospel.",
+        "source": "jerome-letter-53",
+        "where": "Letter 53.8, to Paulinus"
+      },
+      "sources": [
+        "isaiah-jerome-preface",
+        "jerome-letter-53",
+        "wikipedia-book-of-isaiah"
+      ]
+    },
+    {
+      "id": "talmud-and-targum",
+      "era": "Rabbinic",
+      "date": "about 300 to 600",
+      "who": "The Talmud and the Targum",
+      "tradition": "Jewish",
+      "text": "The rabbis read the suffering servant in more than one way. One passage of the Babylonian Talmud applies Isaiah 53 to Israel and to those who study the Torah. Another links a verse of it to Moses, and another uses the chapter to speak of the Messiah. The Targum, an Aramaic version, reads the servant in 52:13 as the Messiah.",
+      "sources": ["wikipedia-isaiah-53", "wikipedia-servant-songs"]
+    },
+    {
+      "id": "rashi",
+      "era": "Medieval",
+      "date": "about 1040 to 1105",
+      "who": "Rashi",
+      "tradition": "Jewish",
+      "text": "Rashi, a rabbi in Troyes in northern France, wrote commentaries on nearly the whole Hebrew Bible. On Isaiah 52 and 53 he read the servant as Jacob, meaning the people of Israel, or the righteous among them. He noted that this prophet often speaks of all Israel as one man. Reading the servant as the nation became the main Jewish view from the Middle Ages on.",
+      "sources": [
+        "rashi-isaiah-52-13",
+        "rashi-isaiah-53-3",
+        "wikipedia-rashi",
+        "wikipedia-isaiah-53"
+      ]
+    },
+    {
+      "id": "ibn-ezra",
+      "era": "Medieval",
+      "date": "about 1089 to 1167",
+      "who": "Abraham ibn Ezra",
+      "tradition": "Jewish",
+      "text": "Ibn Ezra, a Jewish scholar from Spain, also read the servant as Israel in exile. He knew that Christians took the passage as Jesus, and he gave reasons why he thought it did not fit. He also wrote that chapters 40 to 66 speak to a later time than chapters 1 to 39. Some modern writers see this as an early hint that a second author wrote them. His English translator of 1873 thought he still treated the book as one.",
+      "quote": {
+        "text": "My servant. The Israelites, who are the servants of the Lord, and are now in exile.",
+        "source": "ibn-ezra-isaiah-52-13",
+        "where": "Commentary on Isaiah 52:13 (tr. Friedlander, 1873)"
+      },
+      "sources": [
+        "ibn-ezra-isaiah-52-13",
+        "ibn-ezra-isaiah-40-1",
+        "wikipedia-abraham-ibn-ezra",
+        "wikipedia-isaiah-53"
+      ]
+    },
+    {
+      "id": "handel-messiah",
+      "era": "Art and culture",
+      "date": "about 1742",
+      "who": "George Frideric Handel",
+      "tradition": "Protestant",
+      "text": "Handel's Messiah was first sung in Dublin in about 1742. His friend Charles Jennens chose the words from the King James Bible. About 16 of its 53 numbers set words from Isaiah, from Comfort ye in chapter 40 to He was despised in chapter 53. The writer Richard Luckett calls the whole work a reflection on the birth, death, rising and ascension of Jesus.",
+      "sources": [
+        "wikipedia-messiah-handel",
+        "wikipedia-structure-of-handels-messiah"
+      ]
+    },
+    {
+      "id": "duhm-three-isaiahs",
+      "era": "Modern",
+      "date": "about 1892",
+      "who": "Bernhard Duhm",
+      "tradition": "Critical",
+      "text": "In about 1775 Johann Christoph Döderlein had suggested that two prophets wrote Isaiah. Bernhard Duhm, a German scholar at Basel, went further in a commentary of about 1892. He read chapters 40 to 55 as the work of an unnamed prophet in the exile, and 56 to 66 as later still. He also named the four servant songs. His three-part view held for most of the 1900s. Since then some scholars have stressed the unity of the book, while many still hold his view.",
+      "sources": [
+        "wikipedia-bernhard-duhm",
+        "wikipedia-book-of-isaiah",
+        "wikipedia-servant-songs"
+      ]
+    },
+    {
+      "id": "king-every-valley",
+      "era": "Public life",
+      "date": "about 1963",
+      "who": "Martin Luther King Jr.",
+      "tradition": "Protestant",
+      "text": "At the March on Washington in about 1963, Martin Luther King Jr. spoke from the steps of the Lincoln Memorial. In his I Have a Dream speech he drew on Isaiah 40. He dreamed of a day when every valley would be lifted up and every hill made low. In the same speech he echoed the prophet Amos on justice rolling down like water.",
+      "quote": {
+        "text": "Every valley shall be lifted up, and every mountain and hill made low",
+        "source": "bsb",
+        "where": "Isaiah 40:4 (BSB)",
+        "by": "Isaiah"
+      },
+      "sources": ["wikipedia-i-have-a-dream", "bsb"]
+    }
+  ]
+}
