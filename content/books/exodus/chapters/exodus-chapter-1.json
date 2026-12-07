@@ -1,0 +1,47 @@
+{
+  "id": "exodus-chapter-1",
+  "book": "exodus",
+  "chapter": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What did Pharaoh make the Israelites build?",
+      "choices": [
+        "A pyramid for his tomb",
+        "A temple to the Nile",
+        "Walls around Goshen",
+        "Store cities, Pithom and Rameses"
+      ],
+      "answer": 3,
+      "explanation": "The Egyptians set taskmasters over Israel, and they built Pithom and Rameses as store cities for Pharaoh.",
+      "ref": "Exod 1:11"
+    },
+    {
+      "id": "q2",
+      "prompt": "What were the names of the two Hebrew midwives?",
+      "choices": [
+        "Shiphrah and Puah",
+        "Miriam and Jochebed",
+        "Leah and Rachel",
+        "Zipporah and Elisheba"
+      ],
+      "answer": 0,
+      "explanation": "Pharaoh spoke to the Hebrew midwives, named Shiphrah and Puah.",
+      "ref": "Exod 1:15"
+    },
+    {
+      "id": "q3",
+      "prompt": "What reason did the midwives give Pharaoh for letting the boys live?",
+      "choices": [
+        "God told them to disobey",
+        "They could not find the babies",
+        "The boys were hidden in the river",
+        "Hebrew women give birth before the midwife arrives"
+      ],
+      "answer": 3,
+      "explanation": "They told Pharaoh the Hebrew women are vigorous and give birth before a midwife arrives.",
+      "ref": "Exod 1:19"
+    }
+  ],
+  "status": "draft"
+}

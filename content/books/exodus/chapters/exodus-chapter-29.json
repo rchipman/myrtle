@@ -1,0 +1,37 @@
+{
+  "id": "exodus-chapter-29",
+  "book": "exodus",
+  "chapter": 29,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "How many days did the ordination of the priests take?",
+      "choices": ["Seven days", "One day", "Three days", "Forty days"],
+      "answer": 0,
+      "explanation": "Take seven days to ordain them.",
+      "ref": "Exod 29:35"
+    },
+    {
+      "id": "q2",
+      "prompt": "Where was the blood of the ram put on Aaron and his sons?",
+      "choices": [
+        "On their foreheads",
+        "On their right ears, right thumbs and right big toes",
+        "On their robes only",
+        "On their hands and feet"
+      ],
+      "answer": 1,
+      "explanation": "Put some blood on the right earlobes of Aaron and his sons, on their right thumbs and right big toes.",
+      "ref": "Exod 29:20"
+    },
+    {
+      "id": "q3",
+      "prompt": "What offering was made every morning and evening?",
+      "choices": ["A bull", "A dove", "A goat", "A lamb"],
+      "answer": 3,
+      "explanation": "Offer one lamb in the morning and the other at twilight.",
+      "ref": "Exod 29:39"
+    }
+  ],
+  "status": "draft"
+}

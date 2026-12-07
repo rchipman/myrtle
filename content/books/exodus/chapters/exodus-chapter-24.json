@@ -1,0 +1,42 @@
+{
+  "id": "exodus-chapter-24",
+  "book": "exodus",
+  "chapter": 24,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "How many elders went up the mountain with Moses, Aaron, Nadab and Abihu?",
+      "choices": ["Seventy", "Twelve", "Forty", "Seven"],
+      "answer": 0,
+      "explanation": "Moses, Aaron, Nadab, Abihu and seventy of the elders of Israel went up.",
+      "ref": "Exod 24:9"
+    },
+    {
+      "id": "q2",
+      "prompt": "What was under God's feet?",
+      "choices": [
+        "A cloud of fire",
+        "A throne of gold",
+        "The tablets of stone",
+        "Something like a pavement of sapphire"
+      ],
+      "answer": 3,
+      "explanation": "Under his feet was a work like a pavement made of sapphire, as clear as the sky.",
+      "ref": "Exod 24:10"
+    },
+    {
+      "id": "q3",
+      "prompt": "How long was Moses on the mountain?",
+      "choices": [
+        "Seven days",
+        "Three days",
+        "One year",
+        "Forty days and forty nights"
+      ],
+      "answer": 3,
+      "explanation": "Moses was on the mountain forty days and forty nights.",
+      "ref": "Exod 24:18"
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,74 @@
+{
+  "id": "golden-calf",
+  "book": "exodus",
+  "arc": "sinai",
+  "order": 5,
+  "title": "The golden calf",
+  "body": [
+    "Moses has been on the mountain a long time, and the people grow restless. They ask Aaron to make them gods. He melts their gold earrings into a **calf**, and the people hail it as the gods who brought them out of Egypt.",
+    "God tells Moses the people have turned aside quickly. Moses pleads for them, and God relents. Coming down, Moses sees the dancing and smashes the tablets at the foot of the mountain.",
+    "Then he goes back up to plead for the people again. Forgive them, he prays, and if not, blot me out of your book."
+  ],
+  "heads": ["Broken tablets", "Blot me out"],
+  "verses": ["Exod 32:4", "Exod 32:19", "Exod 32:31-32"],
+  "deeper": [
+    "The calf comes back in Israel's story. When the kingdom splits, King Jeroboam sets up golden calves at Bethel and Dan and uses the same words: here are your gods who brought you up out of Egypt (1 Kgs 12:28).",
+    "Jewish tradition calls the golden calf Israel's great sin, a cautionary tale told against itself. Paul and Stephen both remember it as a turning away (Acts 7:39-41; 1 Cor 10:7)."
+  ],
+  "quotes": [
+    {
+      "ref": "Exod 32:4",
+      "translation": "BSB",
+      "text": "He took the gold from their hands, and with an engraving tool he fashioned it into a molten calf. And they said, “These, O Israel, are your gods, who brought you up out of the land of Egypt!”"
+    },
+    {
+      "ref": "Exod 32:31-32",
+      "translation": "BSB",
+      "text": "So Moses returned to the LORD and said, “Oh, what a great sin these people have committed! They have made gods of gold for themselves. Yet now, if You would only forgive their sin.... But if not, please blot me out of the book that You have written.”"
+    }
+  ],
+  "whereToRead": ["Exod 32:1-35", "1Kgs 12:26-30", "Acts 7:39-41"],
+  "claims": [
+    {
+      "text": "While Moses was on the mountain, Aaron made a golden calf, and the people worshiped it.",
+      "certainty": "scripture",
+      "refs": ["Exod 32:1-6"]
+    },
+    {
+      "text": "Moses pleaded with God for the people, and the LORD relented.",
+      "certainty": "scripture",
+      "refs": ["Exod 32:11-14"]
+    },
+    {
+      "text": "Moses broke the tablets at the foot of the mountain.",
+      "certainty": "scripture",
+      "refs": ["Exod 32:19"]
+    },
+    {
+      "text": "Moses asked God to blot him out of his book if he would not forgive the people.",
+      "certainty": "scripture",
+      "refs": ["Exod 32:31-32"]
+    },
+    {
+      "text": "Later King Jeroboam set up golden calves at Bethel and Dan with the same words: here are your gods who brought you up out of Egypt.",
+      "certainty": "scripture",
+      "refs": ["1Kgs 12:28-29"]
+    },
+    {
+      "text": "Jeroboam's golden calves at Bethel and Dan echo the story of Aaron's calf.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-golden-calf"]
+    }
+  ],
+  "tags": {
+    "passages": ["Exod 32:1-35"],
+    "people": ["moses", "aaron"],
+    "places": ["mount-sinai"],
+    "themes": ["sin", "forgiveness"]
+  },
+  "card": {
+    "summary": "While Moses is on the mountain, Israel worships a golden calf. Moses breaks the tablets and then pleads with God to forgive them.",
+    "quote": 0
+  },
+  "status": "draft"
+}

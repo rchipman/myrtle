@@ -1,0 +1,43 @@
+{
+  "kind": "person",
+  "id": "miriam",
+  "name": "Miriam",
+  "say": {
+    "respell": "MEER-ee-um"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "מִרְיָם",
+    "translit": "Miryam"
+  },
+  "placeholder": "woman-patriarchs",
+  "summary": "The sister of Moses and Aaron, called a prophetess, who led Israel's women in song after the crossing of the sea.",
+  "claims": [
+    {
+      "text": "Miriam the prophetess led the women in song and dance after the sea crossing.",
+      "certainty": "scripture",
+      "refs": ["Exod 15:20-21"]
+    },
+    {
+      "text": "Miriam and Aaron spoke against Moses, and Miriam was struck with a skin disease for seven days.",
+      "certainty": "scripture",
+      "refs": ["Num 12:1-15"]
+    },
+    {
+      "text": "The prophet Micah names Miriam with Moses and Aaron as those God sent to lead Israel.",
+      "certainty": "scripture",
+      "refs": ["Mic 6:4"]
+    },
+    {
+      "text": "Jewish tradition identifies Miriam with the unnamed sister who watched over baby Moses in the Nile, and counts her among seven women prophets.",
+      "certainty": "tradition",
+      "sources": ["wikipedia-miriam"]
+    }
+  ],
+  "tags": {
+    "passages": ["Exod 15:20-21", "Num 12:1-15", "Num 20:1"],
+    "people": ["moses", "aaron"],
+    "places": ["egypt", "red-sea"]
+  },
+  "status": "draft"
+}

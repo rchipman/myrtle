@@ -1,0 +1,42 @@
+{
+  "id": "exodus-chapter-36",
+  "book": "exodus",
+  "chapter": 36,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Who led the work on the tabernacle?",
+      "choices": [
+        "Bezalel and Oholiab",
+        "Aaron and Hur",
+        "Moses and Joshua",
+        "Nadab and Abihu"
+      ],
+      "answer": 0,
+      "explanation": "Bezalel, Oholiab and every skilled person shall do everything the LORD commanded.",
+      "ref": "Exod 36:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "When did the people bring their offerings?",
+      "choices": [
+        "Morning after morning",
+        "Only on the Sabbath",
+        "Once a year",
+        "At the new moon"
+      ],
+      "answer": 0,
+      "explanation": "The Israelites continued to bring freewill offerings morning after morning.",
+      "ref": "Exod 36:3"
+    },
+    {
+      "id": "q3",
+      "prompt": "How many curtains made up the tabernacle itself?",
+      "choices": ["Twelve", "Seven", "Four", "Ten"],
+      "answer": 3,
+      "explanation": "The skilled craftsmen made the tabernacle with ten curtains of finely spun linen.",
+      "ref": "Exod 36:8"
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,42 @@
+{
+  "id": "exodus-chapter-15",
+  "book": "exodus",
+  "chapter": 15,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What happened to the bitter water at Marah?",
+      "choices": [
+        "It dried up",
+        "It turned to blood",
+        "Aaron prayed and it cleared",
+        "It became sweet when Moses threw in a log"
+      ],
+      "answer": 3,
+      "explanation": "The LORD showed Moses a log, and when he threw it into the water, it became sweet.",
+      "ref": "Exod 15:25"
+    },
+    {
+      "id": "q2",
+      "prompt": "How does the song describe the LORD?",
+      "choices": ["A shepherd", "A builder", "A judge", "A warrior"],
+      "answer": 3,
+      "explanation": "The LORD is a warrior, the LORD is his name.",
+      "ref": "Exod 15:3"
+    },
+    {
+      "id": "q3",
+      "prompt": "What did Israel find at Elim?",
+      "choices": [
+        "A city of Egyptians",
+        "Manna on the ground",
+        "The mountain of God",
+        "Twelve springs and seventy palm trees"
+      ],
+      "answer": 3,
+      "explanation": "They came to Elim, where there were twelve springs of water and seventy palm trees.",
+      "ref": "Exod 15:27"
+    }
+  ],
+  "status": "draft"
+}

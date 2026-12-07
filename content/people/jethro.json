@@ -1,0 +1,39 @@
+{
+  "kind": "person",
+  "id": "jethro",
+  "name": "Jethro",
+  "aliases": ["Reuel"],
+  "say": {
+    "respell": "JETH-roh"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "יִתְרוֹ",
+    "translit": "Yitro"
+  },
+  "placeholder": "man-patriarchs",
+  "summary": "The priest of Midian who became Moses' father-in-law, and later taught him to share the work of judging Israel.",
+  "claims": [
+    {
+      "text": "Moses married Zipporah, the daughter of the priest of Midian.",
+      "certainty": "scripture",
+      "refs": ["Exod 2:16-21"]
+    },
+    {
+      "text": "Jethro advised Moses to appoint capable men to judge the people.",
+      "certainty": "scripture",
+      "refs": ["Exod 18:13-26"]
+    },
+    {
+      "text": "The Druze identify Jethro with the prophet Shuaib and honor him as their most important prophet.",
+      "certainty": "tradition",
+      "sources": ["wikipedia-jethro"]
+    }
+  ],
+  "tags": {
+    "passages": ["Exod 2:15-22", "Exod 3:1", "Exod 18:1-27"],
+    "people": ["moses"],
+    "places": ["midian"]
+  },
+  "status": "draft"
+}

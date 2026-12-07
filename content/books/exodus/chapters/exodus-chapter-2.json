@@ -1,0 +1,37 @@
+{
+  "id": "exodus-chapter-2",
+  "book": "exodus",
+  "chapter": 2,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "How long did Moses' mother hide him?",
+      "choices": ["Three days", "One year", "Three months", "Seven weeks"],
+      "answer": 2,
+      "explanation": "She saw that he was a fine child and hid him for three months.",
+      "ref": "Exod 2:2"
+    },
+    {
+      "id": "q2",
+      "prompt": "Why did Moses kill an Egyptian?",
+      "choices": [
+        "He saw the Egyptian beating a Hebrew",
+        "The Egyptian stole from him",
+        "Pharaoh ordered it",
+        "The Egyptian insulted his mother"
+      ],
+      "answer": 0,
+      "explanation": "Moses saw an Egyptian beating a Hebrew, one of his own people, and struck him down.",
+      "ref": "Exod 2:11-12"
+    },
+    {
+      "id": "q3",
+      "prompt": "Whom did Moses marry in Midian?",
+      "choices": ["Miriam", "Shiphrah", "Zipporah", "Elisheba"],
+      "answer": 2,
+      "explanation": "Reuel gave his daughter Zipporah to Moses in marriage.",
+      "ref": "Exod 2:21"
+    }
+  ],
+  "status": "draft"
+}

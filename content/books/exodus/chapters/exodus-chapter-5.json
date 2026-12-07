@@ -1,0 +1,47 @@
+{
+  "id": "exodus-chapter-5",
+  "book": "exodus",
+  "chapter": 5,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What reason did Pharaoh give for refusing Israel's request?",
+      "choices": [
+        "He said their God was weak",
+        "He said they were lazy",
+        "He said they owed him money",
+        "He said Moses was a liar"
+      ],
+      "answer": 1,
+      "explanation": "Pharaoh said the people are slackers, which is why they cry out to go and sacrifice.",
+      "ref": "Exod 5:8"
+    },
+    {
+      "id": "q2",
+      "prompt": "Who was beaten when the brick quota was not met?",
+      "choices": [
+        "Moses and Aaron",
+        "The Israelite foremen",
+        "The Egyptian taskmasters",
+        "The midwives"
+      ],
+      "answer": 1,
+      "explanation": "The Israelite foremen whom Pharaoh's taskmasters had set over them were beaten.",
+      "ref": "Exod 5:14"
+    },
+    {
+      "id": "q3",
+      "prompt": "Whom did the foremen blame for their trouble?",
+      "choices": [
+        "The taskmasters",
+        "Moses and Aaron",
+        "Pharaoh's priests",
+        "Each other"
+      ],
+      "answer": 1,
+      "explanation": "The foremen told Moses and Aaron that they had made them a stench to Pharaoh.",
+      "ref": "Exod 5:20-21"
+    }
+  ],
+  "status": "draft"
+}

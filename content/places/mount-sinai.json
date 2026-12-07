@@ -1,0 +1,62 @@
+{
+  "kind": "place",
+  "id": "mount-sinai",
+  "name": "Mount Sinai",
+  "aliases": ["Horeb"],
+  "say": {
+    "respell": "SY-nye"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "סִינַי",
+    "translit": "Sinai"
+  },
+  "placeholder": "place-patriarchs",
+  "summary": "The mountain of God, also called Horeb, where Moses met God at the burning bush and Israel received the law.",
+  "claims": [
+    {
+      "text": "God spoke to Moses from the burning bush at Horeb, the mountain of God.",
+      "certainty": "scripture",
+      "refs": ["Exod 3:1-2"]
+    },
+    {
+      "text": "The LORD came down on Mount Sinai and gave Israel the Ten Commandments.",
+      "certainty": "scripture",
+      "refs": ["Exod 19:20", "Exod 20:1-17"]
+    },
+    {
+      "text": "Elijah fled to Horeb, the mountain of God, and heard a still, small voice.",
+      "certainty": "scripture",
+      "refs": ["1Kgs 19:8-12"]
+    },
+    {
+      "text": "Christian tradition identifies Sinai with Jebel Musa in the southern Sinai Peninsula, but it is one of several places claimed to be the biblical mountain.",
+      "certainty": "debated",
+      "sources": ["wikipedia-mount-sinai"],
+      "positions": [
+        {
+          "label": "Jebel Musa",
+          "text": "Christian tradition points to Jebel Musa, where Saint Catherine's Monastery was built at its foot in the 6th century.",
+          "sources": ["wikipedia-mount-sinai"]
+        },
+        {
+          "label": "Elsewhere",
+          "text": "Jebel Musa is one of several places claimed to be the mountain, and Jewish opinion on where it stood varies.",
+          "sources": ["wikipedia-mount-sinai"]
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "passages": ["Exod 3:1-12", "Exod 19:1-25", "1Kgs 19:8-18"],
+    "people": ["moses"],
+    "themes": ["covenant", "law"]
+  },
+  "location": {
+    "lat": 28.539722,
+    "lon": 33.973333,
+    "confidence": "uncertain",
+    "sources": ["openbible-geocoding", "wikipedia-mount-sinai"]
+  },
+  "status": "draft"
+}

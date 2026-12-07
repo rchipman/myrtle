@@ -1,0 +1,42 @@
+{
+  "id": "exodus-chapter-19",
+  "book": "exodus",
+  "chapter": 19,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "How long were the people to prepare before God came down?",
+      "choices": ["Seven days", "Three days", "One day", "Forty days"],
+      "answer": 1,
+      "explanation": "Consecrate them today and tomorrow, and be ready by the third day.",
+      "ref": "Exod 19:10-11"
+    },
+    {
+      "id": "q2",
+      "prompt": "What would happen to anyone who touched the mountain?",
+      "choices": [
+        "They would be put to death",
+        "They would be made holy",
+        "They would see God",
+        "Nothing at all"
+      ],
+      "answer": 0,
+      "explanation": "Whoever touches the mountain shall surely be put to death.",
+      "ref": "Exod 19:12"
+    },
+    {
+      "id": "q3",
+      "prompt": "Why was Mount Sinai covered in smoke?",
+      "choices": [
+        "A volcano erupted",
+        "The people burned offerings",
+        "Lightning struck the trees",
+        "The LORD had come down on it in fire"
+      ],
+      "answer": 3,
+      "explanation": "Mount Sinai was covered in smoke, because the LORD had descended on it in fire.",
+      "ref": "Exod 19:18"
+    }
+  ],
+  "status": "draft"
+}

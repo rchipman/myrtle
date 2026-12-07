@@ -1,0 +1,42 @@
+{
+  "id": "exodus-chapter-12",
+  "book": "exodus",
+  "chapter": 12,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "How were the Israelites told to eat the Passover?",
+      "choices": [
+        "Lying at rest on couches",
+        "In silence after dark",
+        "Dressed to travel, with sandals on and staff in hand",
+        "Standing in the river"
+      ],
+      "answer": 2,
+      "explanation": "They were to be fully dressed for travel, with sandals on their feet and staff in hand, and eat in haste.",
+      "ref": "Exod 12:11"
+    },
+    {
+      "id": "q2",
+      "prompt": "Why did the Israelites' bread have no yeast?",
+      "choices": [
+        "Yeast was forbidden in Egypt",
+        "Moses forgot the yeast",
+        "The Egyptians stole it",
+        "They were driven out before the dough could rise"
+      ],
+      "answer": 3,
+      "explanation": "They baked unleavened loaves, because they were driven out of Egypt and could not delay.",
+      "ref": "Exod 12:39"
+    },
+    {
+      "id": "q3",
+      "prompt": "How long had the Israelites lived in Egypt?",
+      "choices": ["40 years", "400 days", "70 years", "430 years"],
+      "answer": 3,
+      "explanation": "The Israelites had lived in Egypt for 430 years.",
+      "ref": "Exod 12:40"
+    }
+  ],
+  "status": "draft"
+}

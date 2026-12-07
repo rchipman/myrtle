@@ -1,0 +1,50 @@
+{
+  "id": "a-new-king-quiz",
+  "idea": "a-new-king",
+  "book": "exodus",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Why does the new king turn against the Israelites?",
+      "choices": [
+        "Joseph's family has stolen from him",
+        "He fears how many they have become",
+        "They refuse to work",
+        "They worship his gods"
+      ],
+      "answer": 1,
+      "explanation": "Pharaoh says the Israelites have become too numerous and might join Egypt's enemies.",
+      "ref": "Exod 1:9-10",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What do Shiphrah and Puah do?",
+      "choices": [
+        "They report the families to Pharaoh",
+        "They flee to Midian",
+        "They fear God and let the boys live",
+        "They hide in the palace"
+      ],
+      "answer": 2,
+      "explanation": "The midwives fear God and do not do as the king of Egypt told them.",
+      "ref": "Exod 1:17",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "What is Pharaoh's last order in chapter 1?",
+      "choices": [
+        "Throw every Hebrew boy into the Nile",
+        "Free the Hebrew slaves",
+        "Send the midwives away",
+        "Build a temple to his gods"
+      ],
+      "answer": 0,
+      "explanation": "Pharaoh commands all his people to throw every son born to the Hebrews into the Nile.",
+      "ref": "Exod 1:22",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

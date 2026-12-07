@@ -1,0 +1,47 @@
+{
+  "id": "exodus-chapter-30",
+  "book": "exodus",
+  "chapter": 30,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What was offered on the gold altar inside the tent?",
+      "choices": [
+        "Burnt offerings",
+        "Grain and oil",
+        "Drink offerings",
+        "Fragrant incense"
+      ],
+      "answer": 3,
+      "explanation": "Aaron is to burn fragrant incense on it every morning when he tends the lamps.",
+      "ref": "Exod 30:7"
+    },
+    {
+      "id": "q2",
+      "prompt": "How much was each man counted in the census to give as ransom?",
+      "choices": [
+        "Half a shekel, the same for rich and poor",
+        "A tenth of his wealth",
+        "One shekel for the rich, nothing for the poor",
+        "One lamb"
+      ],
+      "answer": 0,
+      "explanation": "The rich shall not give more and the poor shall not give less than half a shekel.",
+      "ref": "Exod 30:15"
+    },
+    {
+      "id": "q3",
+      "prompt": "Why did the priests wash at the bronze basin?",
+      "choices": [
+        "To cool themselves",
+        "To clean the altar",
+        "So that they would not die",
+        "To bless the water"
+      ],
+      "answer": 2,
+      "explanation": "They must wash with water so that they will not die.",
+      "ref": "Exod 30:20"
+    }
+  ],
+  "status": "draft"
+}

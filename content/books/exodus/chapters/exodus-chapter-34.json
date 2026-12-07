@@ -1,0 +1,37 @@
+{
+  "id": "exodus-chapter-34",
+  "book": "exodus",
+  "chapter": 34,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Who cut the second set of tablets?",
+      "choices": ["God", "Moses", "Bezalel", "Aaron"],
+      "answer": 1,
+      "explanation": "The LORD said to Moses, Chisel out two stone tablets like the originals.",
+      "ref": "Exod 34:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "How long did Moses stay on the mountain the second time?",
+      "choices": [
+        "Three days",
+        "Seven days with the elders",
+        "Forty days and forty nights, without food or water",
+        "One night"
+      ],
+      "answer": 2,
+      "explanation": "Moses was there with the LORD forty days and forty nights without eating bread or drinking water.",
+      "ref": "Exod 34:28"
+    },
+    {
+      "id": "q3",
+      "prompt": "What does God call himself in warning against other gods?",
+      "choices": ["Jealous", "Hidden", "Ancient", "Silent"],
+      "answer": 0,
+      "explanation": "You must not worship any other god, for the LORD, whose name is Jealous, is a jealous God.",
+      "ref": "Exod 34:14"
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,42 @@
+{
+  "id": "exodus-chapter-7",
+  "book": "exodus",
+  "chapter": 7,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "How old was Moses when he spoke to Pharaoh?",
+      "choices": ["Forty", "One hundred twenty", "Sixty", "Eighty"],
+      "answer": 3,
+      "explanation": "Moses was eighty years old and Aaron eighty-three when they spoke to Pharaoh.",
+      "ref": "Exod 7:7"
+    },
+    {
+      "id": "q2",
+      "prompt": "What happened to Aaron's staff after it became a snake?",
+      "choices": [
+        "It swallowed the magicians' staffs",
+        "It turned back into wood at once",
+        "It bit Pharaoh",
+        "It disappeared"
+      ],
+      "answer": 0,
+      "explanation": "The magicians' staffs became snakes too, but Aaron's staff swallowed theirs.",
+      "ref": "Exod 7:12"
+    },
+    {
+      "id": "q3",
+      "prompt": "What did Pharaoh's magicians do after the water turned to blood?",
+      "choices": [
+        "They bowed to Moses",
+        "They did the same by their magic",
+        "They fled the palace",
+        "They purified the river"
+      ],
+      "answer": 1,
+      "explanation": "The magicians of Egypt did the same by their magic arts, and Pharaoh's heart was hardened.",
+      "ref": "Exod 7:22"
+    }
+  ],
+  "status": "draft"
+}

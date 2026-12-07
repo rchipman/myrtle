@@ -1,0 +1,37 @@
+{
+  "id": "exodus-chapter-27",
+  "book": "exodus",
+  "chapter": 27,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What was the altar overlaid with?",
+      "choices": ["Gold", "Silver", "Iron", "Bronze"],
+      "answer": 3,
+      "explanation": "Make the altar of acacia wood, and overlay it with bronze.",
+      "ref": "Exod 27:1-2"
+    },
+    {
+      "id": "q2",
+      "prompt": "What did the altar have on its four corners?",
+      "choices": ["Cherubim", "Horns", "Lamps", "Bells"],
+      "answer": 1,
+      "explanation": "Make a horn at each of its four corners, so that the horns are of one piece with it.",
+      "ref": "Exod 27:2"
+    },
+    {
+      "id": "q3",
+      "prompt": "What oil were the Israelites to bring for the lamp?",
+      "choices": [
+        "Oil from Egypt",
+        "Myrrh and spices",
+        "Pure oil of pressed olives",
+        "Animal fat"
+      ],
+      "answer": 2,
+      "explanation": "Command the Israelites to bring you pure oil of pressed olives for the light.",
+      "ref": "Exod 27:20"
+    }
+  ],
+  "status": "draft"
+}

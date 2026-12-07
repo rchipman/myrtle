@@ -1,0 +1,43 @@
+{
+  "kind": "place",
+  "id": "midian",
+  "name": "Midian",
+  "say": {
+    "respell": "MID-ee-un"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "מִדְיָן",
+    "translit": "Midyan"
+  },
+  "placeholder": "place-patriarchs",
+  "summary": "The desert land east of the Sinai where Moses fled from Pharaoh, married Zipporah and kept Jethro's sheep.",
+  "claims": [
+    {
+      "text": "Moses fled from Pharaoh to the land of Midian.",
+      "certainty": "scripture",
+      "refs": ["Exod 2:15"]
+    },
+    {
+      "text": "Genesis traces the Midianites to Midian, a son of Abraham and Keturah.",
+      "certainty": "scripture",
+      "refs": ["Gen 25:1-2"]
+    },
+    {
+      "text": "In the days of the judges, Gideon delivered Israel from Midian.",
+      "certainty": "scripture",
+      "refs": ["Judg 6:1-14"]
+    }
+  ],
+  "tags": {
+    "passages": ["Exod 2:15-22", "Exod 18:1-27", "Judg 6:1-8:28"],
+    "people": ["moses", "jethro"]
+  },
+  "location": {
+    "lat": 28.4947,
+    "lon": 35.0122,
+    "confidence": "likely",
+    "sources": ["openbible-geocoding"]
+  },
+  "status": "draft"
+}

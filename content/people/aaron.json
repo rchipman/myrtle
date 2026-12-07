@@ -1,0 +1,43 @@
+{
+  "kind": "person",
+  "id": "aaron",
+  "name": "Aaron",
+  "say": {
+    "respell": "AIR-un"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "אַהֲרֹן",
+    "translit": "Aharon"
+  },
+  "placeholder": "man-patriarchs",
+  "summary": "Moses' older brother, who spoke for him before Pharaoh and became Israel's first high priest. He also made the golden calf.",
+  "claims": [
+    {
+      "text": "God sent Aaron to speak to the people for Moses.",
+      "certainty": "scripture",
+      "refs": ["Exod 4:14-16"]
+    },
+    {
+      "text": "Aaron and his sons were set apart to serve as priests.",
+      "certainty": "scripture",
+      "refs": ["Exod 28:1"]
+    },
+    {
+      "text": "Aaron made the golden calf while Moses was on the mountain.",
+      "certainty": "scripture",
+      "refs": ["Exod 32:1-4"]
+    },
+    {
+      "text": "Jewish, Christian and Islamic traditions all honor Aaron as a prophet and as Israel's first high priest.",
+      "certainty": "tradition",
+      "sources": ["wikipedia-aaron"]
+    }
+  ],
+  "tags": {
+    "passages": ["Exod 4:14-16", "Exod 28:1-43", "Exod 32:1-35"],
+    "people": ["moses", "miriam"],
+    "places": ["egypt", "mount-sinai"]
+  },
+  "status": "draft"
+}

@@ -1,0 +1,50 @@
+{
+  "id": "eagles-wings-quiz",
+  "idea": "eagles-wings",
+  "book": "exodus",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "How does God describe bringing Israel out of Egypt?",
+      "choices": [
+        "He led them with a shepherd's staff",
+        "He hid them in the cleft of a rock",
+        "He sent them through a gate of fire",
+        "He carried them on eagles' wings"
+      ],
+      "answer": 3,
+      "explanation": "God says he carried them on eagles' wings and brought them to himself.",
+      "ref": "Exod 19:4",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What will Israel be if they keep God's covenant?",
+      "choices": [
+        "The richest of all nations",
+        "Rulers over Egypt",
+        "A kingdom of priests and a holy nation",
+        "A people without law"
+      ],
+      "answer": 2,
+      "explanation": "God says they will be his treasured possession, a kingdom of priests and a holy nation.",
+      "ref": "Exod 19:5-6",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "What happens on the third day at Sinai?",
+      "choices": [
+        "Thunder, lightning, a thick cloud and a loud trumpet",
+        "The sea parts again",
+        "Manna stops falling",
+        "Moses' face shines"
+      ],
+      "answer": 0,
+      "explanation": "On the third day there is thunder and lightning, a thick cloud on the mountain, and a very loud trumpet blast.",
+      "ref": "Exod 19:16",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

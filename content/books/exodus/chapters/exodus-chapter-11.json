@@ -1,0 +1,47 @@
+{
+  "id": "exodus-chapter-11",
+  "book": "exodus",
+  "chapter": 11,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What was the final plague God announced?",
+      "choices": [
+        "A great earthquake",
+        "The death of every firstborn in Egypt",
+        "Fire from heaven",
+        "The Nile drying up"
+      ],
+      "answer": 1,
+      "explanation": "Every firstborn son in Egypt will die, from Pharaoh's firstborn to the servant girl's.",
+      "ref": "Exod 11:5"
+    },
+    {
+      "id": "q2",
+      "prompt": "How did the Egyptians regard Moses by this time?",
+      "choices": [
+        "He was highly regarded in Egypt",
+        "They despised him",
+        "They had forgotten him",
+        "They thought he was a god"
+      ],
+      "answer": 0,
+      "explanation": "Moses himself was highly regarded in Egypt by Pharaoh's officials and the people.",
+      "ref": "Exod 11:3"
+    },
+    {
+      "id": "q3",
+      "prompt": "What does God say not even a dog will do to the Israelites?",
+      "choices": [
+        "Bite them",
+        "Follow them",
+        "Steal their bread",
+        "Snarl at them"
+      ],
+      "answer": 3,
+      "explanation": "Among all the Israelites, not even a dog will snarl at man or beast.",
+      "ref": "Exod 11:7"
+    }
+  ],
+  "status": "draft"
+}

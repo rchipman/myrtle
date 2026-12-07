@@ -1,0 +1,50 @@
+{
+  "id": "book-of-the-covenant-quiz",
+  "idea": "book-of-the-covenant",
+  "book": "exodus",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Why must Israel not oppress foreigners?",
+      "choices": [
+        "They were foreigners in Egypt themselves",
+        "Foreigners might be spies",
+        "Foreigners pay the most taxes",
+        "Pharaoh would be angry"
+      ],
+      "answer": 0,
+      "explanation": "The law says not to oppress a foreign resident, for they themselves were foreigners in Egypt.",
+      "ref": "Exod 22:21",
+      "page": 2
+    },
+    {
+      "id": "q2",
+      "prompt": "What do the people say when Moses reads the Book of the Covenant?",
+      "choices": [
+        "Let us go back to Egypt",
+        "We need more time",
+        "All that the LORD has spoken we will do",
+        "Speak these words to our children"
+      ],
+      "answer": 2,
+      "explanation": "The people reply that they will do all the LORD has spoken and be obedient.",
+      "ref": "Exod 24:7",
+      "page": 3
+    },
+    {
+      "id": "q3",
+      "prompt": "What does Moses call the blood he sprinkles on the people?",
+      "choices": [
+        "The blood of Passover",
+        "The blood of atonement",
+        "The blood of the lamb",
+        "The blood of the covenant"
+      ],
+      "answer": 3,
+      "explanation": "Moses says, This is the blood of the covenant that the LORD has made with you.",
+      "ref": "Exod 24:8",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

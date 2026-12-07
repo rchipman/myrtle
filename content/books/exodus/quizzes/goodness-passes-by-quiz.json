@@ -1,0 +1,64 @@
+{
+  "id": "goodness-passes-by-quiz",
+  "idea": "goodness-passes-by",
+  "book": "exodus",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What does Moses ask to see?",
+      "choices": [
+        "The promised land",
+        "Pharaoh defeated",
+        "God's glory",
+        "The new tablets"
+      ],
+      "answer": 2,
+      "explanation": "Moses says, Please show me your glory.",
+      "ref": "Exod 33:18",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "Where does God put Moses as he passes by?",
+      "choices": [
+        "In a cleft of the rock",
+        "Inside the tabernacle",
+        "On the top of the mountain",
+        "Behind the burning bush"
+      ],
+      "answer": 0,
+      "explanation": "God places Moses in a cleft of the rock and covers him with his hand.",
+      "ref": "Exod 33:22",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "How does God describe himself as he passes by?",
+      "choices": [
+        "Mighty and terrible, quick to judge",
+        "Hidden and silent",
+        "Compassionate and gracious, slow to anger",
+        "Jealous of Egypt's gods"
+      ],
+      "answer": 2,
+      "explanation": "The LORD calls out that he is compassionate and gracious, slow to anger, abounding in loving devotion and faithfulness.",
+      "ref": "Exod 34:6",
+      "page": 2
+    },
+    {
+      "id": "q4",
+      "prompt": "Why does Moses wear a veil?",
+      "choices": [
+        "He is ashamed of the calf",
+        "The sun is too bright",
+        "His face shines after speaking with God",
+        "Priests must cover their faces"
+      ],
+      "answer": 2,
+      "explanation": "Moses' face shines, and he puts a veil over it when he is not speaking with God.",
+      "ref": "Exod 34:29-35",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

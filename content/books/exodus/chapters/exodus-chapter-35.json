@@ -1,0 +1,47 @@
+{
+  "id": "exodus-chapter-35",
+  "book": "exodus",
+  "chapter": 35,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What work was forbidden on the Sabbath, even in the camp?",
+      "choices": [
+        "Speaking to neighbors",
+        "Eating bread",
+        "Lighting a fire in any home",
+        "Leaving the tent"
+      ],
+      "answer": 2,
+      "explanation": "Do not light a fire in any of your dwellings on the Sabbath day.",
+      "ref": "Exod 35:3"
+    },
+    {
+      "id": "q2",
+      "prompt": "Who brought gifts for the tabernacle?",
+      "choices": [
+        "Everyone whose heart stirred them",
+        "Only the rich",
+        "Only the Levites",
+        "Only the elders"
+      ],
+      "answer": 0,
+      "explanation": "Everyone whose heart stirred him and whose spirit prompted him came and brought an offering.",
+      "ref": "Exod 35:21"
+    },
+    {
+      "id": "q3",
+      "prompt": "What did skilled women make?",
+      "choices": [
+        "Gold jewelry",
+        "Bronze bowls",
+        "Clay lamps",
+        "Spun yarn of blue, purple and scarlet and fine linen"
+      ],
+      "answer": 3,
+      "explanation": "Every skilled woman spun with her hands and brought blue, purple and scarlet yarn and fine linen.",
+      "ref": "Exod 35:25"
+    }
+  ],
+  "status": "draft"
+}

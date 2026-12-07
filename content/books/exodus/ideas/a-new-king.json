@@ -1,0 +1,63 @@
+{
+  "id": "a-new-king",
+  "book": "exodus",
+  "arc": "out-of-egypt",
+  "order": 1,
+  "title": "A new king, and two brave midwives",
+  "body": [
+    "Exodus opens generations after Joseph. Jacob's family has grown into a people, and a new king rises in Egypt **who did not know Joseph**. He sees the Israelites as a threat, so he makes them slaves and works them hard, building store cities for Pharaoh.",
+    "When that fails to shrink them, he orders the Hebrew midwives, Shiphrah and Puah, to kill every baby boy at birth. They fear God and quietly refuse. Pharaoh's own power runs into two women who will not do evil.",
+    "The chapter ends darker still: Pharaoh commands his people to throw every Hebrew boy into the Nile. That is the river where the next chapter begins."
+  ],
+  "heads": ["The midwives say no", "Into the river"],
+  "verses": ["Exod 1:8-11", "Exod 1:17", "Exod 1:22"],
+  "deeper": [
+    "Exodus does not name this Pharaoh, and nothing outside the Bible tells of him. Ramesses II is the most common guess, partly because Exodus 1:11 names a store city called Rameses, but others have been put forward and the question is open.",
+    "Jewish tradition remembered the midwives as heroes. The Talmud identifies Shiphrah with Moses' mother Jochebed and Puah with his sister Miriam, so the family that defies Pharaoh in chapter 1 is the same one that saves Moses in chapter 2."
+  ],
+  "quotes": [
+    {
+      "ref": "Exod 1:17",
+      "translation": "BSB",
+      "text": "The midwives, however, feared God and did not do as the king of Egypt had instructed; they let the boys live."
+    },
+    {
+      "ref": "Exod 1:8",
+      "translation": "BSB",
+      "text": "Then a new king, who did not know Joseph, came to power in Egypt."
+    }
+  ],
+  "whereToRead": ["Exod 1:1-22"],
+  "claims": [
+    {
+      "text": "A new king who did not know Joseph enslaved the Israelites in Egypt.",
+      "certainty": "scripture",
+      "refs": ["Exod 1:8-14"]
+    },
+    {
+      "text": "The midwives Shiphrah and Puah feared God and let the Hebrew boys live, and God dealt well with them.",
+      "certainty": "scripture",
+      "refs": ["Exod 1:15-21"]
+    },
+    {
+      "text": "Pharaoh ordered every Hebrew boy to be thrown into the Nile.",
+      "certainty": "scripture",
+      "refs": ["Exod 1:22"]
+    },
+    {
+      "text": "The Babylonian Talmud (Sotah 11b) identifies Shiphrah with Jochebed, Moses' mother, and Puah with Miriam, his sister.",
+      "certainty": "tradition",
+      "sources": ["wikipedia-shiphrah-and-puah"]
+    }
+  ],
+  "tags": {
+    "passages": ["Exod 1:1-22"],
+    "places": ["egypt"],
+    "themes": ["providence"]
+  },
+  "card": {
+    "summary": "A new Pharaoh enslaves Israel and orders the baby boys killed. Two midwives who fear God refuse, and the boys live.",
+    "quote": 0
+  },
+  "status": "draft"
+}

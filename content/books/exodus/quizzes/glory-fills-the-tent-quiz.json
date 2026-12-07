@@ -1,0 +1,50 @@
+{
+  "id": "glory-fills-the-tent-quiz",
+  "idea": "glory-fills-the-tent",
+  "book": "exodus",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Why does Moses tell the people to stop giving?",
+      "choices": [
+        "The gold is stolen",
+        "God is angry with them",
+        "They have brought more than enough",
+        "The workers are tired"
+      ],
+      "answer": 2,
+      "explanation": "The people bring much more than enough, so Moses orders them to stop.",
+      "ref": "Exod 36:5-7",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What happens when the tabernacle is finished?",
+      "choices": [
+        "Fire falls from heaven and burns it",
+        "Moses goes in and stays forty days",
+        "The glory of the LORD fills it",
+        "The people leave for Canaan"
+      ],
+      "answer": 2,
+      "explanation": "The cloud covers the Tent of Meeting and the glory of the LORD fills the tabernacle.",
+      "ref": "Exod 40:34",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "How do the Israelites know when to travel?",
+      "choices": [
+        "When Moses blows a trumpet",
+        "When the manna stops",
+        "When the cloud lifts from the tabernacle",
+        "When the moon is full"
+      ],
+      "answer": 2,
+      "explanation": "Whenever the cloud lifts from above the tabernacle, the Israelites set out.",
+      "ref": "Exod 40:36",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

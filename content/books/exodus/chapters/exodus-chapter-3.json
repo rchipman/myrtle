@@ -1,0 +1,47 @@
+{
+  "id": "exodus-chapter-3",
+  "book": "exodus",
+  "chapter": 3,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What was Moses doing when he saw the burning bush?",
+      "choices": [
+        "Fleeing from Pharaoh",
+        "Drawing water at a well",
+        "Praying on the mountain",
+        "Tending his father-in-law's flock"
+      ],
+      "answer": 3,
+      "explanation": "Moses was shepherding the flock of his father-in-law Jethro and led it to Horeb.",
+      "ref": "Exod 3:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "How does God describe the land he will give Israel?",
+      "choices": [
+        "A land of iron and bronze",
+        "A land of rivers and gardens",
+        "A land of gold and cedar",
+        "A land flowing with milk and honey"
+      ],
+      "answer": 3,
+      "explanation": "God promises to bring them to a good and spacious land, flowing with milk and honey.",
+      "ref": "Exod 3:8"
+    },
+    {
+      "id": "q3",
+      "prompt": "What does God say the Israelites will take when they leave Egypt?",
+      "choices": [
+        "Silver, gold and clothing from the Egyptians",
+        "Pharaoh's chariots",
+        "The bones of the pharaohs",
+        "Nothing at all"
+      ],
+      "answer": 0,
+      "explanation": "The women will ask their neighbors for silver, gold and clothing, and so plunder the Egyptians.",
+      "ref": "Exod 3:21-22"
+    }
+  ],
+  "status": "draft"
+}

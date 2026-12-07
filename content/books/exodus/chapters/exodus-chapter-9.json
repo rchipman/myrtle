@@ -1,0 +1,47 @@
+{
+  "id": "exodus-chapter-9",
+  "book": "exodus",
+  "chapter": 9,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What happened to Israel's livestock in the plague on the animals?",
+      "choices": [
+        "Half of them died",
+        "All of them died",
+        "Not one died",
+        "They were taken by Egypt"
+      ],
+      "answer": 2,
+      "explanation": "All the livestock of the Egyptians died, but not one animal belonging to the Israelites died.",
+      "ref": "Exod 9:6"
+    },
+    {
+      "id": "q2",
+      "prompt": "What did Moses throw into the air to bring the boils?",
+      "choices": [
+        "Soot from a furnace",
+        "Dust from the road",
+        "Ashes from the altar",
+        "Sand from the river"
+      ],
+      "answer": 0,
+      "explanation": "Moses and Aaron took handfuls of soot from a furnace, and Moses tossed it toward the sky.",
+      "ref": "Exod 9:8-10"
+    },
+    {
+      "id": "q3",
+      "prompt": "Which Egyptians were spared from the hail?",
+      "choices": [
+        "Those who feared the LORD and brought their servants and animals inside",
+        "Pharaoh's household",
+        "The priests of Egypt",
+        "No one at all"
+      ],
+      "answer": 0,
+      "explanation": "Those officials who feared the word of the LORD hurried their servants and livestock to shelter.",
+      "ref": "Exod 9:20"
+    }
+  ],
+  "status": "draft"
+}

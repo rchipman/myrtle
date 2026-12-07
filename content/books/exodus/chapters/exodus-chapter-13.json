@@ -1,0 +1,42 @@
+{
+  "id": "exodus-chapter-13",
+  "book": "exodus",
+  "chapter": 13,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Why did God not lead Israel by the road through Philistine country?",
+      "choices": [
+        "The road was flooded",
+        "Pharaoh's army was there",
+        "It was too long",
+        "They might change their minds when they saw war"
+      ],
+      "answer": 3,
+      "explanation": "God said, If the people face war, they might change their minds and return to Egypt.",
+      "ref": "Exod 13:17"
+    },
+    {
+      "id": "q2",
+      "prompt": "Whose bones did Moses take with him?",
+      "choices": ["Jacob's", "Abraham's", "Levi's", "Joseph's"],
+      "answer": 3,
+      "explanation": "Moses took the bones of Joseph, who had made the Israelites swear an oath.",
+      "ref": "Exod 13:19"
+    },
+    {
+      "id": "q3",
+      "prompt": "How did God lead them by night?",
+      "choices": [
+        "By the stars",
+        "With a bright cloud",
+        "Through a burning bush",
+        "In a pillar of fire"
+      ],
+      "answer": 3,
+      "explanation": "The LORD went before them in a pillar of cloud by day and a pillar of fire by night.",
+      "ref": "Exod 13:21"
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,42 @@
+{
+  "id": "exodus-chapter-8",
+  "book": "exodus",
+  "chapter": 8,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Which plague could Pharaoh's magicians not copy?",
+      "choices": ["Frogs", "Blood", "Snakes", "Gnats"],
+      "answer": 3,
+      "explanation": "The magicians tried to produce gnats with their magic but could not.",
+      "ref": "Exod 8:18"
+    },
+    {
+      "id": "q2",
+      "prompt": "What did the magicians tell Pharaoh about the gnats?",
+      "choices": [
+        "This is a trick of the Hebrews",
+        "This is the finger of God",
+        "This will pass in a day",
+        "This is a sign of the Nile god"
+      ],
+      "answer": 1,
+      "explanation": "The magicians said to Pharaoh, This is the finger of God.",
+      "ref": "Exod 8:19"
+    },
+    {
+      "id": "q3",
+      "prompt": "Which land was spared from the swarms of flies?",
+      "choices": [
+        "Midian",
+        "Goshen, where Israel lived",
+        "The palace",
+        "The Nile delta"
+      ],
+      "answer": 1,
+      "explanation": "God set apart the land of Goshen, where his people lived, so that no flies would be there.",
+      "ref": "Exod 8:22"
+    }
+  ],
+  "status": "draft"
+}

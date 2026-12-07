@@ -1,0 +1,54 @@
+{
+  "kind": "place",
+  "id": "red-sea",
+  "name": "Red Sea",
+  "aliases": ["Sea of Reeds"],
+  "say": {
+    "respell": "red see"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "יַם סוּף",
+    "translit": "Yam Suph",
+    "meaning": "sea of reeds"
+  },
+  "placeholder": "place-patriarchs",
+  "summary": "The sea Israel crossed on dry ground as it left Egypt. Its Hebrew name, Yam Suph, can mean sea of reeds.",
+  "claims": [
+    {
+      "text": "Israel crossed the sea on dry ground, and the waters covered Pharaoh's army.",
+      "certainty": "scripture",
+      "refs": ["Exod 14:21-28"]
+    },
+    {
+      "text": "Where Israel crossed is unknown. Proposals range from lakes and marshes near the Nile Delta to the Gulf of Aqaba.",
+      "certainty": "debated",
+      "sources": ["wikipedia-crossing-the-red-sea"],
+      "positions": [
+        {
+          "label": "Gulf of Suez",
+          "text": "Some place the crossing at a lake or marsh near the Nile Delta, such as Lake Timsah, north of the Gulf of Suez.",
+          "sources": ["wikipedia-crossing-the-red-sea"]
+        },
+        {
+          "label": "Gulf of Aqaba",
+          "text": "Others place it in the Gulf of Aqaba, east of the Sinai Peninsula, for example at Nuweiba Beach.",
+          "sources": ["wikipedia-crossing-the-red-sea"]
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "passages": ["Exod 13:17-15:21"],
+    "people": ["moses", "miriam"],
+    "places": ["egypt"],
+    "themes": ["redemption"]
+  },
+  "location": {
+    "lat": 28.75,
+    "lon": 34.75,
+    "confidence": "uncertain",
+    "sources": ["openbible-geocoding", "wikipedia-crossing-the-red-sea"]
+  },
+  "status": "draft"
+}

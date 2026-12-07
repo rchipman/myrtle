@@ -1,0 +1,47 @@
+{
+  "id": "exodus-chapter-23",
+  "book": "exodus",
+  "chapter": 23,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What must you do if you find your enemy's ox wandering?",
+      "choices": [
+        "Return it to him",
+        "Keep it",
+        "Report it to the elders",
+        "Leave it alone"
+      ],
+      "answer": 0,
+      "explanation": "If you encounter your enemy's stray ox or donkey, you must return it to him.",
+      "ref": "Exod 23:4"
+    },
+    {
+      "id": "q2",
+      "prompt": "What were the Israelites to do in the seventh year with their land?",
+      "choices": [
+        "Sell it",
+        "Plant twice as much",
+        "Let it rest and lie fallow",
+        "Give it to the Levites"
+      ],
+      "answer": 2,
+      "explanation": "In the seventh year you must let the land rest and lie fallow, so the poor may eat from it.",
+      "ref": "Exod 23:11"
+    },
+    {
+      "id": "q3",
+      "prompt": "What did God promise to send ahead of Israel?",
+      "choices": [
+        "A pillar of salt",
+        "A king",
+        "An army of Egyptians",
+        "An angel to guard them"
+      ],
+      "answer": 3,
+      "explanation": "I am sending an angel before you to protect you along the way.",
+      "ref": "Exod 23:20"
+    }
+  ],
+  "status": "draft"
+}

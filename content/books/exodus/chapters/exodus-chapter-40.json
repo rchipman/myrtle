@@ -1,0 +1,47 @@
+{
+  "id": "exodus-chapter-40",
+  "book": "exodus",
+  "chapter": 40,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "On what day was the tabernacle set up?",
+      "choices": [
+        "The day they left Egypt",
+        "The Day of Atonement",
+        "The first day of the first month of the second year",
+        "The fortieth day of the journey"
+      ],
+      "answer": 2,
+      "explanation": "The tabernacle was set up on the first day of the first month of the second year.",
+      "ref": "Exod 40:17"
+    },
+    {
+      "id": "q2",
+      "prompt": "Why could Moses not enter the Tent of Meeting?",
+      "choices": [
+        "The cloud rested on it and the glory filled it",
+        "It was locked",
+        "Only Aaron could enter",
+        "It was not finished"
+      ],
+      "answer": 0,
+      "explanation": "Moses could not enter because the cloud had settled on it and the glory of the LORD filled it.",
+      "ref": "Exod 40:35"
+    },
+    {
+      "id": "q3",
+      "prompt": "What did the Israelites see over the tabernacle at night?",
+      "choices": [
+        "A bright star",
+        "Fire in the cloud",
+        "An angel",
+        "Nothing at all"
+      ],
+      "answer": 1,
+      "explanation": "The cloud of the LORD was over the tabernacle by day, and fire was in it by night.",
+      "ref": "Exod 40:38"
+    }
+  ],
+  "status": "draft"
+}

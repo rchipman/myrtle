@@ -1,0 +1,37 @@
+{
+  "id": "exodus-chapter-38",
+  "book": "exodus",
+  "chapter": 38,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What was the bronze basin made from?",
+      "choices": [
+        "The mirrors of the women who served at the entrance",
+        "Pharaoh's shields",
+        "The golden calf",
+        "Bronze from the altar"
+      ],
+      "answer": 0,
+      "explanation": "He made the bronze basin from the mirrors of the women who served at the entrance to the Tent of Meeting.",
+      "ref": "Exod 38:8"
+    },
+    {
+      "id": "q2",
+      "prompt": "Who kept the record of materials for the tabernacle?",
+      "choices": ["Bezalel", "Ithamar son of Aaron", "Joshua", "Eleazar"],
+      "answer": 1,
+      "explanation": "The Levites recorded it under the direction of Ithamar son of Aaron the priest.",
+      "ref": "Exod 38:21"
+    },
+    {
+      "id": "q3",
+      "prompt": "Whose tribe was Bezalel from?",
+      "choices": ["Levi", "Dan", "Ephraim", "Judah"],
+      "answer": 3,
+      "explanation": "Bezalel son of Uri, the son of Hur, of the tribe of Judah, made everything.",
+      "ref": "Exod 38:22"
+    }
+  ],
+  "status": "draft"
+}

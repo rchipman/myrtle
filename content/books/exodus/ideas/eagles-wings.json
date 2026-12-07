@@ -1,0 +1,94 @@
+{
+  "id": "eagles-wings",
+  "book": "exodus",
+  "arc": "sinai",
+  "order": 1,
+  "title": "On eagles' wings",
+  "body": [
+    "Three months after leaving Egypt, Israel camps before Mount Sinai. God calls Moses up the mountain with a message for the people: he carried them on **eagles' wings** and brought them to himself.",
+    "God offers a covenant. If Israel will obey, they will be his treasured possession out of all nations, a kingdom of priests and a holy nation. The people answer together, “We will do everything the LORD has spoken.”",
+    "On the third day there is thunder and lightning, a thick cloud, and a very loud trumpet. The mountain smokes and shakes, and the people tremble. God comes down on Sinai in fire."
+  ],
+  "heads": ["A kingdom of priests", "Fire on the mountain"],
+  "verses": ["Exod 19:4", "Exod 19:5-6", "Exod 19:18"],
+  "deeper": [
+    "Jewish tradition counts fifty days from Passover to the giving of the law at Sinai and celebrates it at the festival of Shavuot. Christians celebrate Pentecost, the Greek name for the same feast, as the day the Spirit came.",
+    "Peter takes up these words for the church: “You are a chosen people, a royal priesthood, a holy nation” (1 Pet 2:9).",
+    "Christians have long pointed to Jebel Musa in the southern Sinai Peninsula as the mountain, where Saint Catherine's Monastery was built in the 6th century. It is one of several places claimed to be the mountain."
+  ],
+  "quotes": [
+    {
+      "ref": "Exod 19:4",
+      "translation": "BSB",
+      "text": "‘You have seen for yourselves what I did to Egypt, and how I carried you on eagles’ wings and brought you to Myself.",
+      "speech": [
+        {
+          "who": "god",
+          "text": "You have seen for yourselves what I did to Egypt, and how I carried you on eagles’ wings and brought you to Myself."
+        }
+      ]
+    },
+    {
+      "ref": "Exod 19:5-6",
+      "translation": "BSB",
+      "text": "Now if you will indeed obey My voice and keep My covenant, you will be My treasured possession out of all the nations—for the whole earth is Mine. And unto Me you shall be a kingdom of priests and a holy nation.’ These are the words that you are to speak to the Israelites.”",
+      "speech": [
+        {
+          "who": "god",
+          "text": "Now if you will indeed obey My voice and keep My covenant, you will be My treasured possession out of all the nations—for the whole earth is Mine. And unto Me you shall be a kingdom of priests and a holy nation."
+        }
+      ]
+    }
+  ],
+  "whereToRead": ["Exod 19:1-25", "1Pet 2:9"],
+  "claims": [
+    {
+      "text": "Israel camped before Mount Sinai in the third month after leaving Egypt.",
+      "certainty": "scripture",
+      "refs": ["Exod 19:1-2"]
+    },
+    {
+      "text": "God said Israel would be his treasured possession, a kingdom of priests and a holy nation, if they kept his covenant.",
+      "certainty": "scripture",
+      "refs": ["Exod 19:5-6"]
+    },
+    {
+      "text": "The LORD came down on Mount Sinai in fire, with thunder, lightning, cloud and a loud trumpet blast.",
+      "certainty": "scripture",
+      "refs": ["Exod 19:16-19"]
+    },
+    {
+      "text": "Peter applies the words “a royal priesthood, a holy nation” to followers of Jesus.",
+      "certainty": "scripture",
+      "refs": ["1Pet 2:9"]
+    },
+    {
+      "text": "Where is Mount Sinai?",
+      "certainty": "debated",
+      "sources": ["wikipedia-mount-sinai"],
+      "positions": [
+        {
+          "label": "Jebel Musa",
+          "text": "Christian tradition identifies Sinai with Jebel Musa in the southern Sinai Peninsula, where Saint Catherine's Monastery was built in the 6th century.",
+          "sources": ["wikipedia-mount-sinai"]
+        },
+        {
+          "label": "Elsewhere",
+          "text": "Jebel Musa is one of several places claimed to be the biblical mountain, and Jewish opinion on where it stood varies.",
+          "sources": ["wikipedia-mount-sinai"]
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "passages": ["Exod 19:1-25"],
+    "people": ["moses"],
+    "places": ["mount-sinai"],
+    "themes": ["covenant"]
+  },
+  "card": {
+    "summary": "At Sinai God reminds Israel he carried them on eagles' wings, and calls them to be a kingdom of priests and a holy nation.",
+    "quote": 0
+  },
+  "status": "draft"
+}

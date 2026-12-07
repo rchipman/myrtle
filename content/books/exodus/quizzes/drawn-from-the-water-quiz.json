@@ -1,0 +1,50 @@
+{
+  "id": "drawn-from-the-water-quiz",
+  "idea": "drawn-from-the-water",
+  "book": "exodus",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Where does Moses' mother put him?",
+      "choices": [
+        "In Pharaoh's palace",
+        "With a family in Midian",
+        "In a cave by the river",
+        "In a basket among the reeds of the Nile"
+      ],
+      "answer": 3,
+      "explanation": "She puts him in a papyrus basket coated with tar and sets it among the reeds by the bank of the Nile.",
+      "ref": "Exod 2:3",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "Who does Moses' sister bring to nurse him?",
+      "choices": [
+        "An Egyptian servant",
+        "One of the midwives",
+        "His own mother",
+        "Pharaoh's wife"
+      ],
+      "answer": 2,
+      "explanation": "The girl calls the boy's mother, and Pharaoh's daughter pays her to nurse him.",
+      "ref": "Exod 2:8-9",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "Why does Moses flee to Midian?",
+      "choices": [
+        "God tells him to go",
+        "He is looking for a wife",
+        "Pharaoh hears he has killed an Egyptian and seeks to kill him",
+        "There is a famine in Egypt"
+      ],
+      "answer": 2,
+      "explanation": "When Pharaoh hears that Moses killed an Egyptian, he tries to kill him, and Moses flees to Midian.",
+      "ref": "Exod 2:15",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

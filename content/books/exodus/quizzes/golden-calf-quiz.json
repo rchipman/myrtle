@@ -1,0 +1,64 @@
+{
+  "id": "golden-calf-quiz",
+  "idea": "golden-calf",
+  "book": "exodus",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Why do the people ask Aaron to make gods?",
+      "choices": [
+        "Pharaoh is chasing them",
+        "They have run out of water",
+        "Aaron offers to lead them",
+        "Moses has been gone a long time on the mountain"
+      ],
+      "answer": 3,
+      "explanation": "When the people see that Moses is delayed in coming down, they gather around Aaron.",
+      "ref": "Exod 32:1",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What is the calf made from?",
+      "choices": [
+        "Bronze from the altar",
+        "Stones from the mountain",
+        "The people's gold earrings",
+        "Wood from Egypt"
+      ],
+      "answer": 2,
+      "explanation": "Aaron tells them to take off their gold earrings, and he makes a calf from them.",
+      "ref": "Exod 32:2-4",
+      "page": 1
+    },
+    {
+      "id": "q3",
+      "prompt": "What does Moses do with the tablets?",
+      "choices": [
+        "He hides them in the tent",
+        "He gives them to Aaron",
+        "He reads them aloud",
+        "He breaks them at the foot of the mountain"
+      ],
+      "answer": 3,
+      "explanation": "Moses' anger burns, and he throws the tablets down and breaks them at the foot of the mountain.",
+      "ref": "Exod 32:19",
+      "page": 2
+    },
+    {
+      "id": "q4",
+      "prompt": "What does Moses ask God if he will not forgive the people?",
+      "choices": [
+        "Send us back to Egypt",
+        "Blot me out of your book",
+        "Give us a new leader",
+        "Destroy the calf"
+      ],
+      "answer": 1,
+      "explanation": "Moses asks God to forgive their sin, and if not, to blot him out of the book he has written.",
+      "ref": "Exod 32:32",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

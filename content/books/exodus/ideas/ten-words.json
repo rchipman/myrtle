@@ -1,0 +1,93 @@
+{
+  "id": "ten-words",
+  "book": "exodus",
+  "arc": "sinai",
+  "order": 2,
+  "title": "The Ten Commandments",
+  "body": [
+    "God speaks from the mountain. He begins not with a rule but with who he is: the LORD their God, **who brought them out** of Egypt. The commands that follow are for a people already set free.",
+    "The first words are about God: no other gods, no idols, no misuse of his name, and keep the Sabbath holy. The rest are about neighbors: honor your parents, and do not murder, commit adultery, steal, lie about your neighbor, or covet what is theirs.",
+    "The people are terrified by the thunder and the smoke. They beg Moses to speak to them himself, so Moses goes alone into the thick darkness where God is."
+  ],
+  "heads": ["Love God", "Too much to hear"],
+  "verses": ["Exod 20:2", "Exod 20:3-17", "Exod 20:18-21"],
+  "deeper": [
+    "Exodus and Deuteronomy call them “the ten words”. The passage has more than ten sentences, and traditions count them differently. The Jewish count makes “I am the LORD your God” the first saying. Catholics and Lutherans join no other gods and no idols and split coveting in two. Orthodox and Reformed Christians keep no idols as its own commandment.",
+    "Deuteronomy gives the Sabbath a different reason. Exodus points back to creation, when God rested on the seventh day. Deuteronomy points back to Egypt: remember that you were slaves."
+  ],
+  "quotes": [
+    {
+      "ref": "Exod 20:2-3",
+      "translation": "BSB",
+      "text": "“I am the LORD your God, who brought you out of the land of Egypt, out of the house of slavery. You shall have no other gods before Me.",
+      "speech": [
+        {
+          "who": "god",
+          "text": "I am the LORD your God, who brought you out of the land of Egypt, out of the house of slavery. You shall have no other gods before Me."
+        }
+      ]
+    },
+    {
+      "ref": "Exod 20:12",
+      "translation": "BSB",
+      "text": "Honor your father and mother, so that your days may be long in the land that the LORD your God is giving you.",
+      "speech": [
+        {
+          "who": "god",
+          "text": "Honor your father and mother, so that your days may be long in the land that the LORD your God is giving you."
+        }
+      ]
+    }
+  ],
+  "whereToRead": ["Exod 20:1-21", "Deut 5:1-22", "Matt 22:34-40"],
+  "claims": [
+    {
+      "text": "God spoke the Ten Commandments from Sinai, beginning, “I am the LORD your God, who brought you out of the land of Egypt.”",
+      "certainty": "scripture",
+      "refs": ["Exod 20:1-17"]
+    },
+    {
+      "text": "The commandments are given a second time in Deuteronomy 5.",
+      "certainty": "scripture",
+      "refs": ["Deut 5:6-21"]
+    },
+    {
+      "text": "Jesus sums up the law as loving God and loving your neighbor.",
+      "certainty": "scripture",
+      "refs": ["Matt 22:37-40"]
+    },
+    {
+      "text": "How are the Ten Commandments numbered?",
+      "certainty": "debated",
+      "sources": ["wikipedia-ten-commandments"],
+      "positions": [
+        {
+          "label": "Jewish",
+          "text": "The Talmud counts “I am the LORD your God” as the first saying, and no other gods with no idols as the second.",
+          "sources": ["wikipedia-ten-commandments"]
+        },
+        {
+          "label": "Catholic and Lutheran",
+          "text": "Following Augustine, no other gods and no idols are one commandment, and coveting is split into two.",
+          "sources": ["wikipedia-ten-commandments"]
+        },
+        {
+          "label": "Orthodox and Reformed",
+          "text": "Following the Septuagint, no other gods and no idols are two commandments, and coveting is one.",
+          "sources": ["wikipedia-ten-commandments"]
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "passages": ["Exod 20:1-21"],
+    "people": ["moses"],
+    "places": ["mount-sinai"],
+    "themes": ["law", "covenant"]
+  },
+  "card": {
+    "summary": "God gives Israel ten words from Sinai: four about loving him, six about loving neighbors. They start with “I brought you out of Egypt.”",
+    "quote": 0
+  },
+  "status": "draft"
+}

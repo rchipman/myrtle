@@ -22,10 +22,24 @@
         }
       ]
     },
+    "setting": {
+      "text": "The book opens in Egypt, where Jacob's descendants have become slaves, and follows them out through the sea and the desert to Mount Sinai. It ends there, about a year after they left, with the tabernacle set up.",
+      "certainty": "scripture",
+      "refs": ["Exod 1:1-14", "Exod 19:1-2", "Exod 40:17"]
+    },
     "date": {
       "text": "Most scholars think the Torah reached its final form in the Persian period, after the exile (5th to 4th century BC).",
       "certainty": "consensus",
       "sources": ["wikipedia-book-of-exodus"]
+    },
+    "manuscripts": {
+      "text": "The oldest copies of Exodus are fragments among the Dead Sea Scrolls, from the last centuries BC and the first century AD. The Greek Septuagint translation was made in Egypt in about the 3rd century BC. The oldest complete Hebrew text is in the Leningrad Codex, copied in AD 1008.",
+      "certainty": "consensus",
+      "sources": [
+        "wikipedia-dead-sea-scrolls",
+        "wikipedia-septuagint",
+        "wikipedia-leningrad-codex"
+      ]
     }
   },
   "storyPlace": "exodus",
@@ -35,25 +49,28 @@
       "id": "out-of-egypt",
       "title": "Out of Egypt",
       "range": "Exod 1-15",
-      "summary": "Slavery, the burning bush, the plagues, the Passover and the Red Sea."
+      "summary": "Slavery, the burning bush, the plagues, the Passover and the Red Sea.",
+      "era": "exodus"
     },
     {
       "id": "wilderness",
       "title": "Into the wilderness",
       "range": "Exod 16-18",
-      "summary": "Bread from heaven and water from the rock on the way to Sinai."
+      "summary": "Bread from heaven and water from the rock on the way to Sinai.",
+      "era": "exodus"
     },
     {
       "id": "sinai",
       "title": "At Mount Sinai",
       "range": "Exod 19-40",
-      "summary": "The covenant, the law and the tabernacle, where God dwells among his people."
+      "summary": "The covenant, the law and the tabernacle, where God dwells among his people.",
+      "era": "exodus"
     }
   ],
   "tags": {
     "passages": ["Exod 1-40"],
-    "people": ["moses"],
-    "places": ["egypt"],
+    "people": ["moses", "aaron", "miriam", "jethro"],
+    "places": ["egypt", "midian", "red-sea", "mount-sinai"],
     "themes": ["passover", "redemption", "covenant", "law"]
   },
   "status": "draft"

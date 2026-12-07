@@ -1,0 +1,42 @@
+{
+  "id": "exodus-chapter-33",
+  "book": "exodus",
+  "chapter": 33,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Why did the people strip off their ornaments?",
+      "choices": [
+        "They had to pay a tax",
+        "God said he would not go up among them",
+        "The gold was cursed",
+        "Moses asked for the tabernacle"
+      ],
+      "answer": 1,
+      "explanation": "When the people heard that God would not go with them, they mourned and no one put on ornaments.",
+      "ref": "Exod 33:3-4"
+    },
+    {
+      "id": "q2",
+      "prompt": "How does Exodus describe the way the LORD spoke with Moses?",
+      "choices": [
+        "Face to face, as a man speaks with his friend",
+        "Only in dreams",
+        "Through the priests",
+        "In riddles"
+      ],
+      "answer": 0,
+      "explanation": "The LORD would speak with Moses face to face, as a man speaks with his friend.",
+      "ref": "Exod 33:11"
+    },
+    {
+      "id": "q3",
+      "prompt": "Who would not leave the Tent of Meeting?",
+      "choices": ["Aaron", "Joshua son of Nun", "Miriam", "Hur"],
+      "answer": 1,
+      "explanation": "His young assistant Joshua son of Nun did not leave the tent.",
+      "ref": "Exod 33:11"
+    }
+  ],
+  "status": "draft"
+}

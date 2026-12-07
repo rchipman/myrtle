@@ -1,0 +1,64 @@
+{
+  "id": "burning-bush-quiz",
+  "idea": "burning-bush",
+  "book": "exodus",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What is strange about the bush Moses sees?",
+      "choices": [
+        "It speaks in Pharaoh's voice",
+        "It grows in the middle of the Nile",
+        "It blooms in winter",
+        "It is on fire but does not burn up"
+      ],
+      "answer": 3,
+      "explanation": "Moses sees the bush ablaze with fire, but it is not consumed.",
+      "ref": "Exod 3:2",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What does God tell Moses to do first?",
+      "choices": [
+        "Take off his sandals, for it is holy ground",
+        "Go back to Egypt at once",
+        "Gather the elders of Israel",
+        "Build an altar"
+      ],
+      "answer": 0,
+      "explanation": "God tells him not to come closer and to take off his sandals, because the ground is holy.",
+      "ref": "Exod 3:5",
+      "page": 1
+    },
+    {
+      "id": "q3",
+      "prompt": "What name does God give Moses?",
+      "choices": [
+        "The God of Egypt",
+        "The LORD of hosts",
+        "I AM WHO I AM",
+        "The Holy One of Israel"
+      ],
+      "answer": 2,
+      "explanation": "God says to Moses, I AM WHO I AM, and tells him to say that I AM has sent him.",
+      "ref": "Exod 3:14",
+      "page": 2
+    },
+    {
+      "id": "q4",
+      "prompt": "Who will speak for Moses?",
+      "choices": [
+        "His sister Miriam",
+        "His father-in-law Jethro",
+        "His brother Aaron",
+        "Joshua son of Nun"
+      ],
+      "answer": 2,
+      "explanation": "God says Aaron, Moses' brother, will speak to the people for him.",
+      "ref": "Exod 4:14-16",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

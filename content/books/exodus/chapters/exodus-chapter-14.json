@@ -1,0 +1,47 @@
+{
+  "id": "exodus-chapter-14",
+  "book": "exodus",
+  "chapter": 14,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What did the Israelites say when they saw Pharaoh's army?",
+      "choices": [
+        "Let us fight them",
+        "Moses will save us",
+        "God has left us",
+        "Were there no graves in Egypt?"
+      ],
+      "answer": 3,
+      "explanation": "They asked Moses, Was it because there were no graves in Egypt that you brought us to die in the wilderness?",
+      "ref": "Exod 14:11"
+    },
+    {
+      "id": "q2",
+      "prompt": "Where did the pillar of cloud move during the night?",
+      "choices": [
+        "To the top of the mountain",
+        "Behind Israel, between them and the Egyptians",
+        "Into the sea",
+        "Over Pharaoh's tent"
+      ],
+      "answer": 1,
+      "explanation": "The pillar of cloud moved behind them and stood between the camps of Egypt and Israel.",
+      "ref": "Exod 14:19-20"
+    },
+    {
+      "id": "q3",
+      "prompt": "What did the Israelites do when they saw what God had done?",
+      "choices": [
+        "They feared the LORD and believed in him and in Moses",
+        "They went back for the Egyptians' gold",
+        "They complained about the water",
+        "They built an altar of stones"
+      ],
+      "answer": 0,
+      "explanation": "The people feared the LORD and believed in him and in his servant Moses.",
+      "ref": "Exod 14:31"
+    }
+  ],
+  "status": "draft"
+}

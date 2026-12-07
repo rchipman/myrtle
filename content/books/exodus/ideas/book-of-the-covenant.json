@@ -1,0 +1,70 @@
+{
+  "id": "book-of-the-covenant",
+  "book": "exodus",
+  "arc": "sinai",
+  "order": 3,
+  "title": "The Book of the Covenant",
+  "body": [
+    "After the Ten Commandments come laws for everyday life: slaves and their freedom, injuries and damages, lost oxen and borrowed property, festivals and the Sabbath. This part is often called the Book of the Covenant.",
+    "Again and again these laws **protect the weak**. Israel must not oppress the foreigner, because they were foreigners in Egypt themselves. Widows and orphans are not to be mistreated. Even an enemy's straying donkey must be returned.",
+    "Moses reads the book to the people, and they say, “All that the LORD has spoken we will do.” He sprinkles them with blood and calls it the blood of the covenant. Then the elders see the God of Israel and eat and drink."
+  ],
+  "heads": ["Protect the weak", "Sealed with blood"],
+  "verses": ["Exod 21:1-2", "Exod 22:21-22", "Exod 24:7-8"],
+  "deeper": [
+    "“Eye for eye, tooth for tooth” (Exod 21:24) set a limit on revenge. The punishment could be no greater than the harm. Jewish tradition read it as fair compensation in money, and Jesus asked his followers to go further and not take revenge at all (Matt 5:38-39).",
+    "Many of these laws resemble older codes from the region, such as the Code of Hammurabi from Babylon. Unlike them, the Covenant Code mixes worship with civil law and grounds its care for the weak in Israel's own story of slavery.",
+    "At his last supper Jesus took the cup and called it “My blood of the covenant,” words that echo Moses at Sinai."
+  ],
+  "quotes": [
+    {
+      "ref": "Exod 22:21",
+      "translation": "BSB",
+      "text": "You must not exploit or oppress a foreign resident, for you yourselves were foreigners in the land of Egypt."
+    },
+    {
+      "ref": "Exod 24:7-8",
+      "translation": "BSB",
+      "text": "Then he took the Book of the Covenant and read it to the people, who replied, “All that the LORD has spoken we will do, and we will be obedient.” So Moses took the blood, splattered it on the people, and said, “This is the blood of the covenant that the LORD has made with you in accordance with all these words.”"
+    }
+  ],
+  "whereToRead": ["Exod 21:1-23:33", "Exod 24:1-18", "Mark 14:24"],
+  "claims": [
+    {
+      "text": "The law commands Israel not to oppress foreigners, because they were foreigners in Egypt.",
+      "certainty": "scripture",
+      "refs": ["Exod 22:21", "Exod 23:9"]
+    },
+    {
+      "text": "Moses read the Book of the Covenant to the people, who promised to obey, and sprinkled them with the blood of the covenant.",
+      "certainty": "scripture",
+      "refs": ["Exod 24:7-8"]
+    },
+    {
+      "text": "The elders of Israel saw the God of Israel and ate and drank.",
+      "certainty": "scripture",
+      "refs": ["Exod 24:9-11"]
+    },
+    {
+      "text": "At his last supper Jesus calls the cup “My blood of the covenant.”",
+      "certainty": "scripture",
+      "refs": ["Mark 14:24"]
+    },
+    {
+      "text": "The Covenant Code resembles other law codes of the ancient Near East, including the Code of Hammurabi, but unlike them it mixes laws about worship in with civil and criminal law.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-covenant-code"]
+    }
+  ],
+  "tags": {
+    "passages": ["Exod 21:1-24:18"],
+    "people": ["moses", "aaron"],
+    "places": ["mount-sinai"],
+    "themes": ["law", "covenant"]
+  },
+  "card": {
+    "summary": "Laws for daily life protect the stranger, the widow and the orphan. Israel promises to obey, and the covenant is sealed with blood.",
+    "quote": 0
+  },
+  "status": "draft"
+}

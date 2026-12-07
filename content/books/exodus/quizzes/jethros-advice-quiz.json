@@ -1,0 +1,50 @@
+{
+  "id": "jethros-advice-quiz",
+  "idea": "jethros-advice",
+  "book": "exodus",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Who comes to visit Moses in the wilderness?",
+      "choices": [
+        "Pharaoh's messenger",
+        "Aaron's sons",
+        "Jethro, his father-in-law",
+        "The king of Edom"
+      ],
+      "answer": 2,
+      "explanation": "Jethro, the priest of Midian, comes with Moses' wife and sons.",
+      "ref": "Exod 18:5",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "Why does Jethro say Moses' way is not good?",
+      "choices": [
+        "Moses judges unfairly",
+        "The people do not trust Moses",
+        "Moses never prays",
+        "The work is too heavy for one man"
+      ],
+      "answer": 3,
+      "explanation": "Jethro says Moses and the people will wear themselves out, because the task is too heavy for him alone.",
+      "ref": "Exod 18:17-18",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "What kind of leaders does Jethro tell Moses to choose?",
+      "choices": [
+        "Capable, God-fearing, trustworthy men",
+        "Rich men from each tribe",
+        "Only priests",
+        "Moses' own relatives"
+      ],
+      "answer": 0,
+      "explanation": "He tells Moses to choose capable men who fear God, are trustworthy, and hate dishonest gain.",
+      "ref": "Exod 18:21",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

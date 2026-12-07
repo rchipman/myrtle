@@ -1,0 +1,59 @@
+{
+  "id": "let-my-people-go-quiz",
+  "idea": "let-my-people-go",
+  "book": "exodus",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "How does Pharaoh first answer Moses and Aaron?",
+      "choices": [
+        "Go, and take your flocks",
+        "Who is the LORD, that I should obey Him?",
+        "Let me ask my priests",
+        "Only the men may go"
+      ],
+      "answer": 1,
+      "explanation": "Pharaoh says he does not know the LORD and will not let Israel go.",
+      "ref": "Exod 5:2",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What does Pharaoh do to the slaves after Moses' request?",
+      "choices": [
+        "Makes them gather their own straw for the same number of bricks",
+        "Lets them rest for three days",
+        "Sends them back to Canaan",
+        "Gives them more food"
+      ],
+      "answer": 0,
+      "explanation": "Pharaoh orders that the people no longer be given straw but still make the same number of bricks.",
+      "ref": "Exod 5:7-8",
+      "page": 1
+    },
+    {
+      "id": "q3",
+      "prompt": "What is the first plague?",
+      "choices": ["Frogs", "Darkness", "Hail", "The Nile turns to blood"],
+      "answer": 3,
+      "explanation": "Aaron strikes the water of the Nile, and all the water turns to blood.",
+      "ref": "Exod 7:20",
+      "page": 2
+    },
+    {
+      "id": "q4",
+      "prompt": "What does God say the plagues will show?",
+      "choices": [
+        "That Moses is a king",
+        "That he is the LORD",
+        "That Egypt's gods are strong",
+        "That Israel is stronger than Egypt"
+      ],
+      "answer": 1,
+      "explanation": "God says the Egyptians will know that he is the LORD when he brings Israel out.",
+      "ref": "Exod 7:5",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

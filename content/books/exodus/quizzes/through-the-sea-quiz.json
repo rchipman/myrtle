@@ -1,0 +1,50 @@
+{
+  "id": "through-the-sea-quiz",
+  "idea": "through-the-sea",
+  "book": "exodus",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What does Moses tell the frightened people?",
+      "choices": [
+        "Run to the mountains",
+        "The LORD will fight for you; you need only to be still",
+        "Pick up your swords",
+        "Go back to Egypt"
+      ],
+      "answer": 1,
+      "explanation": "Moses tells them not to be afraid, for the LORD will fight for them.",
+      "ref": "Exod 14:13-14",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What drives back the sea?",
+      "choices": [
+        "An earthquake",
+        "A strong east wind all night",
+        "Moses' song",
+        "A great fire"
+      ],
+      "answer": 1,
+      "explanation": "All that night the LORD drives back the sea with a strong east wind.",
+      "ref": "Exod 14:21",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "Who leads the women in song with a tambourine?",
+      "choices": [
+        "Zipporah",
+        "Miriam the prophetess",
+        "Pharaoh's daughter",
+        "Jochebed"
+      ],
+      "answer": 1,
+      "explanation": "Miriam the prophetess, Aaron's sister, takes a tambourine and the women follow her.",
+      "ref": "Exod 15:20",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

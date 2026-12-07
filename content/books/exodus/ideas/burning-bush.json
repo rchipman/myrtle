@@ -1,0 +1,82 @@
+{
+  "id": "burning-bush",
+  "book": "exodus",
+  "arc": "out-of-egypt",
+  "order": 3,
+  "title": "The bush that did not burn up",
+  "body": [
+    "Moses is keeping his father-in-law's sheep near Horeb, the mountain of God, when he sees a bush on fire that does not burn up. As he turns aside to look, God calls to him from the bush: take off your sandals, for this is holy ground.",
+    "God says he has seen his people's misery and heard their cry, and he is sending Moses to Pharaoh. Moses asks what name to give. God answers, **“I AM WHO I AM.”** This is the name to be remembered from generation to generation.",
+    "Moses still pleads he is no speaker. God answers that he made the human mouth, and sends Aaron, Moses' brother, to speak with him."
+  ],
+  "heads": ["I AM WHO I AM", "Not a speaker"],
+  "verses": ["Exod 3:2", "Exod 3:14", "Exod 4:11-12"],
+  "deeper": [
+    "The divine name, written in four Hebrew letters (YHWH), is linked here to the verb “to be”. Out of reverence, Jewish readers say Adonai, “Lord”, instead of pronouncing it, and many English Bibles print it as LORD in small capitals.",
+    "In John's Gospel Jesus says, “Before Abraham was born, I am,” and his hearers pick up stones. Many Christians read this as an echo of Exodus 3:14.",
+    "Early Christians and the Eastern Orthodox Church saw the bush that burned and was not consumed as a picture of Mary, who carried God within her and was not destroyed."
+  ],
+  "quotes": [
+    {
+      "ref": "Exod 3:14",
+      "translation": "BSB",
+      "text": "God said to Moses, “I AM WHO I AM. This is what you are to say to the Israelites: ‘I AM has sent me to you.’”",
+      "speech": [
+        {
+          "who": "god",
+          "text": "I AM WHO I AM. This is what you are to say to the Israelites: ‘I AM has sent me to you.’"
+        }
+      ]
+    },
+    {
+      "ref": "Exod 3:7",
+      "translation": "BSB",
+      "text": "The LORD said, “I have indeed seen the affliction of My people in Egypt. I have heard them crying out because of their oppressors, and I am aware of their sufferings.",
+      "speech": [
+        {
+          "who": "god",
+          "text": "I have indeed seen the affliction of My people in Egypt. I have heard them crying out because of their oppressors, and I am aware of their sufferings."
+        }
+      ]
+    }
+  ],
+  "whereToRead": ["Exod 3:1-22", "Exod 4:1-17", "John 8:58"],
+  "claims": [
+    {
+      "text": "The angel of the LORD appeared to Moses in a flame from a bush that burned but was not consumed.",
+      "certainty": "scripture",
+      "refs": ["Exod 3:2"]
+    },
+    {
+      "text": "God told Moses, “I AM WHO I AM,” and sent him to bring Israel out of Egypt.",
+      "certainty": "scripture",
+      "refs": ["Exod 3:10-14"]
+    },
+    {
+      "text": "God sent Aaron to speak for Moses.",
+      "certainty": "scripture",
+      "refs": ["Exod 4:14-16"]
+    },
+    {
+      "text": "The Hebrew ’ehyeh can mean both “I am” and “I will be”, and the meaning of the longer phrase is debated.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-i-am-that-i-am"]
+    },
+    {
+      "text": "Eastern Orthodox tradition, from the early Church Fathers, sees the bush that burned without being consumed as a picture of Mary, who bore God and was not consumed.",
+      "certainty": "tradition",
+      "sources": ["wikipedia-burning-bush"]
+    }
+  ],
+  "tags": {
+    "passages": ["Exod 3:1-4:17"],
+    "people": ["moses", "aaron"],
+    "places": ["mount-sinai", "midian"],
+    "themes": ["covenant", "redemption"]
+  },
+  "card": {
+    "summary": "God speaks to Moses from a bush that burns but is not consumed. He gives his name, I AM WHO I AM, and sends Moses to Pharaoh.",
+    "quote": 0
+  },
+  "status": "draft"
+}

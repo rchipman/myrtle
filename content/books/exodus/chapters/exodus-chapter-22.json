@@ -1,0 +1,42 @@
+{
+  "id": "exodus-chapter-22",
+  "book": "exodus",
+  "chapter": 22,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What must a thief who stole an ox and slaughtered it repay?",
+      "choices": ["One ox", "Two oxen", "Five oxen", "Ten sheep"],
+      "answer": 2,
+      "explanation": "He must repay five oxen for an ox, and four sheep for a sheep.",
+      "ref": "Exod 22:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "What must be done with a neighbor's cloak taken as a pledge?",
+      "choices": [
+        "Return it before sunset",
+        "Keep it until the debt is paid",
+        "Burn it",
+        "Give it to the priest"
+      ],
+      "answer": 0,
+      "explanation": "Return it to him by sunset, because it is his only covering.",
+      "ref": "Exod 22:26"
+    },
+    {
+      "id": "q3",
+      "prompt": "Which people does the law say God will hear when they cry out?",
+      "choices": [
+        "The kings and princes",
+        "The widow and the orphan",
+        "The priests",
+        "The elders"
+      ],
+      "answer": 1,
+      "explanation": "You must not mistreat any widow or orphan. If you do and they cry out to Me, I will surely hear their cry.",
+      "ref": "Exod 22:22-23"
+    }
+  ],
+  "status": "draft"
+}

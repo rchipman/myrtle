@@ -1,0 +1,47 @@
+{
+  "id": "exodus-chapter-21",
+  "book": "exodus",
+  "chapter": 21,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "After how many years was a Hebrew servant to go free?",
+      "choices": [
+        "Forty years",
+        "Fifty years",
+        "Six years, free in the seventh",
+        "Never"
+      ],
+      "answer": 2,
+      "explanation": "He is to serve you six years, and in the seventh year he shall go free.",
+      "ref": "Exod 21:2"
+    },
+    {
+      "id": "q2",
+      "prompt": "What was the penalty for striking a father or mother?",
+      "choices": [
+        "A fine of silver",
+        "Exile from the camp",
+        "Forty lashes",
+        "Death"
+      ],
+      "answer": 3,
+      "explanation": "Whoever strikes his father or mother must surely be put to death.",
+      "ref": "Exod 21:15"
+    },
+    {
+      "id": "q3",
+      "prompt": "What happened to a servant whose master knocked out his eye?",
+      "choices": [
+        "The master paid a fine",
+        "The master lost his eye",
+        "The servant went free",
+        "Nothing happened"
+      ],
+      "answer": 2,
+      "explanation": "He must let the servant go free as compensation for the eye.",
+      "ref": "Exod 21:26"
+    }
+  ],
+  "status": "draft"
+}

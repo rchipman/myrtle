@@ -22,11 +22,11 @@ reads, readers send feedback, and anything iffy gets discussed and revised.
 
 | # | What | Done when | Today (2026-12-06) |
 | --- | --- | --- | --- |
-| 1 | **Key-idea decks for all 66 books** | Every book has an opened book and a deck of key ideas (cards, quotes, claims, an idea quiz each, a book review). Short books get 3 to 6 ideas; long ones get 12 to 17. | 4 full (Genesis, Mark, Romans, Ruth), 13 started |
-| 2 | **Chapter quizzes for every chapter, with awards** | 1,189 chapter quizzes of 3 questions each, which also feed each book's test. Awards for finishing a book's chapters, a testament and the whole Bible. | Ruth's 4, Genesis's 50 |
+| 1 | **Key-idea decks for all 66 books** | Every book has an opened book and a deck of key ideas (cards, quotes, claims, an idea quiz each, a book review). Short books get 3 to 6 ideas; long ones get 12 to 17. | 5 full (Genesis, Exodus, Mark, Romans, Ruth), 12 started |
+| 2 | **Chapter quizzes for every chapter, with awards** | 1,189 chapter quizzes of 3 questions each, which also feed each book's test. Awards for finishing a book's chapters, a testament and the whole Bible. | Ruth's 4, Genesis's 50, Exodus's 40 (94 of 1,189) |
 | 3 | **Entity paths: 10 people, 5 places, 5 concepts, 5 artifacts** | 25 short paths, each following one person, place, idea or object through the Bible. Suggested picks are below. | 0 |
-| 4 | **Map with 100 to 150 locations and journeys** | That many places drawn on the Atlas with certainty, plus journeys. | 23 written places, 4 journeys (910 located names imported) |
-| 5 | **Glossary fully baked** | Every person, place, object and concept the content tags has an entry with a summary, pronunciation, original name and a sourced claim, and none is a stub. | 92 entities, 21 words |
+| 4 | **Map with 100 to 150 locations and journeys** | That many places drawn on the Atlas with certainty, plus journeys. | 26 written places, 4 journeys (910 located names imported) |
+| 5 | **Glossary fully baked** | Every person, place, object and concept the content tags has an entry with a summary, pronunciation, original name and a sourced claim, and none is a stub. | 98 entities, 21 words |
 | 6 | **10 to 15 paths** | Story and topic paths: The Whole Story from Genesis to Revelation, plus others. | 3 (The Whole Story with 16 sessions, The Christmas Story, Jesus in the Old Testament) |
 | 7 | **Beyond: 5 to 8 more paths** | Besides How We Got the Bible. | 1 (eras I and II) |
 | 8 | **Deep dives for the top 10** | A deep dive each for the 10 most important people, events, concepts or places. | 1 |

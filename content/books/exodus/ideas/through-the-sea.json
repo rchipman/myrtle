@@ -1,0 +1,82 @@
+{
+  "id": "through-the-sea",
+  "book": "exodus",
+  "arc": "out-of-egypt",
+  "order": 6,
+  "title": "Through the sea",
+  "body": [
+    "Pharaoh lets Israel go, then changes his mind and chases them with his chariots. The people are trapped between the army and the sea, and they cry out in fear. Moses answers that **the LORD will fight** for them; they need only be still.",
+    "Moses stretches out his hand, and all night a strong east wind drives the sea back. Israel crosses on dry ground with walls of water on either side. When the Egyptians follow, the waters return and cover them.",
+    "On the far shore Moses and Israel sing. Miriam the prophetess takes a tambourine, the women follow her dancing, and she sings of the horse and rider thrown into the sea."
+  ],
+  "heads": ["The waters divide", "Miriam's song"],
+  "verses": ["Exod 14:13-14", "Exod 14:21-22", "Exod 15:20-21"],
+  "deeper": [
+    "The Hebrew is Yam Suph. Suph means reeds in Exodus 2, where baby Moses is laid among them, so many translate “Sea of Reeds”. The Greek Septuagint called it the Red Sea, and most English Bibles follow it.",
+    "Jews read the Song of the Sea in daily morning prayer, and the Sabbath when it is read in the yearly cycle is called Shabbat Shirah, the Sabbath of Song. In the Torah scroll it is written in a special brick-like layout.",
+    "Paul sees the crossing as a picture of baptism: Israel passed through the sea under the cloud (1 Cor 10:1-2)."
+  ],
+  "quotes": [
+    {
+      "ref": "Exod 14:13-14",
+      "translation": "BSB",
+      "text": "But Moses told the people, “Do not be afraid. Stand firm and you will see the LORD’s salvation, which He will accomplish for you today; for the Egyptians you see today, you will never see again. The LORD will fight for you; you need only to be still.”"
+    },
+    {
+      "ref": "Exod 15:21",
+      "translation": "BSB",
+      "text": "And Miriam sang back to them: “Sing to the LORD, for He is highly exalted; the horse and rider He has thrown into the sea.”"
+    }
+  ],
+  "whereToRead": ["Exod 13:17-14:31", "Exod 15:1-21"],
+  "claims": [
+    {
+      "text": "Israel crossed the sea on dry ground, and the waters returned and covered Pharaoh's army.",
+      "certainty": "scripture",
+      "refs": ["Exod 14:21-28"]
+    },
+    {
+      "text": "The LORD drove back the sea with a strong east wind all that night.",
+      "certainty": "scripture",
+      "refs": ["Exod 14:21"]
+    },
+    {
+      "text": "Miriam the prophetess led the women with tambourines and dancing.",
+      "certainty": "scripture",
+      "refs": ["Exod 15:20-21"]
+    },
+    {
+      "text": "The Hebrew name for the sea is Yam Suph, which can be translated “sea of reeds”, though this reading has been challenged.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-crossing-the-red-sea"]
+    },
+    {
+      "text": "How old is the Song of the Sea in Exodus 15?",
+      "certainty": "debated",
+      "sources": ["wikipedia-song-of-the-sea"],
+      "positions": [
+        {
+          "label": "Very old",
+          "text": "Some scholars think its archaic Hebrew makes it the oldest surviving text about the Exodus, from before Israel had kings.",
+          "sources": ["wikipedia-song-of-the-sea"]
+        },
+        {
+          "label": "Written in an old style",
+          "text": "Others think it was written later in a deliberately old-fashioned style.",
+          "sources": ["wikipedia-song-of-the-sea"]
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "passages": ["Exod 14:1-15:21"],
+    "people": ["moses", "miriam"],
+    "places": ["red-sea", "egypt"],
+    "themes": ["redemption"]
+  },
+  "card": {
+    "summary": "Trapped between Pharaoh's army and the sea, Israel crosses on dry ground. Miriam leads the women in a song of victory.",
+    "quote": 1
+  },
+  "status": "draft"
+}

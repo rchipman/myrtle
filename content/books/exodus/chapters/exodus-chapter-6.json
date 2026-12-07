@@ -1,0 +1,42 @@
+{
+  "id": "exodus-chapter-6",
+  "book": "exodus",
+  "chapter": 6,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "By what name did God say he had not made himself known to Abraham, Isaac and Jacob?",
+      "choices": ["God Almighty", "The Most High", "The Holy One", "The LORD"],
+      "answer": 3,
+      "explanation": "God appeared to them as God Almighty, but by his name the LORD he did not make himself known to them.",
+      "ref": "Exod 6:3"
+    },
+    {
+      "id": "q2",
+      "prompt": "Why did the Israelites not listen to Moses this time?",
+      "choices": [
+        "Their spirit was broken by harsh slavery",
+        "They thought he was Egyptian",
+        "They did not speak his language",
+        "Aaron spoke against him"
+      ],
+      "answer": 0,
+      "explanation": "They did not listen to him because of their broken spirit and cruel bondage.",
+      "ref": "Exod 6:9"
+    },
+    {
+      "id": "q3",
+      "prompt": "Who were the parents of Moses and Aaron?",
+      "choices": [
+        "Levi and Leah",
+        "Kohath and Miriam",
+        "Reuel and Zipporah",
+        "Amram and Jochebed"
+      ],
+      "answer": 3,
+      "explanation": "Amram married his father's sister Jochebed, and she bore him Aaron and Moses.",
+      "ref": "Exod 6:20"
+    }
+  ],
+  "status": "draft"
+}

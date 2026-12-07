@@ -1,0 +1,68 @@
+# Hydrate a book
+
+The procedure that takes one book of the Bible from a stub to a full MVP
+book (docs/plans/mvp.md). Genesis and Ruth are the models: copy their shape.
+One book is one commit.
+
+## 1. Read it
+
+Read every chapter from data/bible/bsb/<Osis>/<ch>.json (`npm run verse --
+"Exod 3:14"` for a single verse). Note the turns of the story, the lines
+people remember, and the people, places and objects that matter.
+
+## 2. The book card (content/books/<id>/book.json)
+
+- `bigIdea`: one sentence.
+- `context`: author, setting, date and manuscripts, each a claim with its
+  certainty. Authorship is usually `debated` with a tradition position and a
+  modern-scholarship position. Manuscripts name the oldest copies (Dead Sea
+  Scrolls, the great codices) with sources.
+- `arcs`: 2 to 6, each with a range, a two-sentence summary and an `era`
+  (src/lib/story.ts) when the book tells a story.
+- `tags`: the main people, places and themes; every id must exist.
+
+## 3. The deck (ideas/ and quizzes/)
+
+Short books get 3 to 6 ideas, long ones 12 to 17. Each idea:
+
+- A title, 2 to 4 body paragraphs of 90 words or fewer, with `heads` for
+  paragraphs after the first and one `verses` ref per paragraph.
+- 1 to 3 quotes, copied verbatim from the BSB data (never typed from memory),
+  with `speech` spans for God's words.
+- `deeper`: what traditions make of it, Jewish and Christian readings, the
+  New Testament's use of it, and history or archaeology where it helps.
+- `claims`: scripture claims cite refs; anything else cites sources; debated
+  claims give 2 or more positions, each attributed.
+- A card: a 60 to 200 character summary and the index of a quote of 225
+  characters or fewer.
+- A quiz of 3 or 4 questions on what the idea teaches, with plausible wrong
+  answers and an explanation that points to the verse.
+
+Style (docs/STYLE_GUIDE.md): 8th to 10th grade, dates hedged with "about",
+interpretation attributed to whoever holds it, no "scholars agree", no
+"proves", no em dashes, "Not quite" never "Wrong".
+
+## 4. Chapter quizzes (chapters/)
+
+Every chapter gets `<id>-chapter-<n>.json`: 3 questions on what happens in
+that chapter, each with a ref to the verse that answers it. Wrong answers
+should be plausible to someone who has not read the chapter. Check every
+answer against its verse by printing the two side by side before commit.
+
+## 5. The glossary
+
+Add every person, place and object the deck tags that is not yet an entity
+(content/entities), with a summary, pronunciation, original name and a
+sourced claim. Places with a known location also go on the map.
+
+## 6. Sources
+
+Every source in content/sources is a page that was fetched and read before
+it was cited. Wikipedia, the Jewish Encyclopedia, Sefaria and church
+documents are the usual ones.
+
+## 7. Check and commit
+
+Run prettier on the new files, then `npm run check` must exit 0. Log the
+book in docs/DECISIONS.md and update the status table in mvp.md. The quiz
+checker (`validate:quizzes`) costs money and runs only with Rob's go.

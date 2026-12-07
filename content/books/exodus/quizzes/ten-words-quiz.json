@@ -1,0 +1,64 @@
+{
+  "id": "ten-words-quiz",
+  "idea": "ten-words",
+  "book": "exodus",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "How does God begin the Ten Commandments?",
+      "choices": [
+        "You shall not murder",
+        "Remember the Sabbath day",
+        "Hear, O Israel",
+        "I am the LORD your God, who brought you out of Egypt"
+      ],
+      "answer": 3,
+      "explanation": "The commandments open with God naming himself as the one who brought Israel out of slavery.",
+      "ref": "Exod 20:2",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "Which commandment comes with a promise of long life in the land?",
+      "choices": [
+        "Do not steal",
+        "Keep the Sabbath",
+        "Honor your father and mother",
+        "Do not covet"
+      ],
+      "answer": 2,
+      "explanation": "Honor your father and mother, so that your days may be long in the land.",
+      "ref": "Exod 20:12",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "What do the people ask after hearing God speak?",
+      "choices": [
+        "That God speak louder",
+        "To go back to Egypt",
+        "To climb the mountain too",
+        "That Moses speak to them instead"
+      ],
+      "answer": 3,
+      "explanation": "The people tremble and ask Moses to speak to them, so that God will not speak to them and they die.",
+      "ref": "Exod 20:19",
+      "page": 3
+    },
+    {
+      "id": "q4",
+      "prompt": "Why do Jewish and Christian lists of the Ten Commandments differ?",
+      "choices": [
+        "Some Bibles leave out commandments",
+        "Traditions divide the same verses into ten in different ways",
+        "Deuteronomy has twelve",
+        "Christians added new ones"
+      ],
+      "answer": 1,
+      "explanation": "The text has more than ten sentences, and traditions group them into ten differently.",
+      "ref": "Exod 20:1-17",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

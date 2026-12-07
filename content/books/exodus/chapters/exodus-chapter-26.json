@@ -1,0 +1,42 @@
+{
+  "id": "exodus-chapter-26",
+  "book": "exodus",
+  "chapter": 26,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What separated the Holy Place from the Most Holy Place?",
+      "choices": [
+        "A stone wall",
+        "A bronze gate",
+        "A curtain of goat hair",
+        "A veil"
+      ],
+      "answer": 3,
+      "explanation": "The veil will separate the Holy Place from the Most Holy Place.",
+      "ref": "Exod 26:33"
+    },
+    {
+      "id": "q2",
+      "prompt": "What figures were worked into the inner curtains?",
+      "choices": ["Cherubim", "Lions", "Palm trees", "Stars"],
+      "answer": 0,
+      "explanation": "Make the tabernacle with ten curtains, with cherubim worked into them by a skilled craftsman.",
+      "ref": "Exod 26:1"
+    },
+    {
+      "id": "q3",
+      "prompt": "Which side of the tabernacle did the lampstand stand on?",
+      "choices": [
+        "The north side",
+        "The east side",
+        "The south side",
+        "Inside the Most Holy Place"
+      ],
+      "answer": 2,
+      "explanation": "Put the table on the north side and the lampstand on the south side, opposite the table.",
+      "ref": "Exod 26:35"
+    }
+  ],
+  "status": "draft"
+}

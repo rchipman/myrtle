@@ -1,0 +1,59 @@
+{
+  "id": "dwelling-among-them-quiz",
+  "idea": "dwelling-among-them",
+  "book": "exodus",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Why does God tell Israel to make a sanctuary?",
+      "choices": [
+        "So that Moses can live there",
+        "To store the gold from Egypt",
+        "To impress the nations",
+        "So that he may dwell among them"
+      ],
+      "answer": 3,
+      "explanation": "God says they are to make a sanctuary for him so that he may dwell among them.",
+      "ref": "Exod 25:8",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What is kept inside the ark of the covenant?",
+      "choices": [
+        "Moses' staff",
+        "The gold calf",
+        "Aaron's robes",
+        "The tablets of the law"
+      ],
+      "answer": 3,
+      "explanation": "God tells Moses to put the testimony, the tablets, in the ark.",
+      "ref": "Exod 25:16",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "Where will God meet with Moses?",
+      "choices": [
+        "On the altar outside",
+        "Above the mercy seat, between the cherubim",
+        "At the door of Moses' tent",
+        "In the river"
+      ],
+      "answer": 1,
+      "explanation": "God says he will meet Moses above the mercy seat, between the two cherubim.",
+      "ref": "Exod 25:22",
+      "page": 2
+    },
+    {
+      "id": "q4",
+      "prompt": "Who is filled with God's Spirit to make the tabernacle?",
+      "choices": ["Aaron", "Bezalel", "Joshua", "Jethro"],
+      "answer": 1,
+      "explanation": "God fills Bezalel with the Spirit of God, with skill to work in gold, silver and bronze.",
+      "ref": "Exod 31:2-3",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

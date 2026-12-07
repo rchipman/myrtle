@@ -1,0 +1,37 @@
+{
+  "id": "exodus-chapter-16",
+  "book": "exodus",
+  "chapter": 16,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What did God send in the evening?",
+      "choices": ["Manna", "Quail", "Water", "Locusts"],
+      "answer": 1,
+      "explanation": "That evening quail came and covered the camp.",
+      "ref": "Exod 16:13"
+    },
+    {
+      "id": "q2",
+      "prompt": "What happened to manna kept until morning?",
+      "choices": [
+        "It turned to stone",
+        "It doubled",
+        "It melted into honey",
+        "It was full of maggots and smelled"
+      ],
+      "answer": 3,
+      "explanation": "Some kept part of it until morning, and it became infested with maggots and began to smell.",
+      "ref": "Exod 16:20"
+    },
+    {
+      "id": "q3",
+      "prompt": "How long did Israel eat manna?",
+      "choices": ["Forty days", "Forty years", "Seven years", "Until Sinai"],
+      "answer": 1,
+      "explanation": "The Israelites ate manna forty years, until they reached the border of Canaan.",
+      "ref": "Exod 16:35"
+    }
+  ],
+  "status": "draft"
+}
