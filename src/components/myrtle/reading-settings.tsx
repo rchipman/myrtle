@@ -288,6 +288,18 @@ export function ReadingSettingsControls() {
           { value: "justify", label: "Justified" },
         ]}
       />
+      <Segmented
+        label="Dialogue"
+        hint="How what people say is set. Words of God and of Jesus stay in gold."
+        value={s.dialogue}
+        valueLabel={cap(s.dialogue)}
+        onChange={(dialogue) => set({ dialogue })}
+        options={[
+          { value: "normal", label: "Normal" },
+          { value: "bold", label: "Bold" },
+          { value: "italic", label: "Italic" },
+        ]}
+      />
       <Switch
         label="Drop caps"
         checked={s.dropcaps}

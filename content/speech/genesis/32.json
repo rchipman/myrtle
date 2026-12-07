@@ -1,0 +1,176 @@
+{
+  "book": "genesis",
+  "chapter": 32,
+  "quotes": [
+    {
+      "id": "q1",
+      "from": [2, 30],
+      "to": [2, 56],
+      "text": "“This is the camp of God.”",
+      "checked": false
+    },
+    {
+      "id": "q2",
+      "from": [4, 20],
+      "to": [5, 148],
+      "text": "“You are to say to my master Esau, ‘Your servant Jacob says: I have been staying with Laban and have remained there until now. I have oxen, donkeys, flocks, menservants, and maidservants. I have sent this message to inform my master, so that I may find favor in your sight.’”",
+      "checked": false
+    },
+    {
+      "id": "q3",
+      "from": [4, 55],
+      "to": [5, 147],
+      "text": "‘Your servant Jacob says: I have been staying with Laban and have remained there until now. I have oxen, donkeys, flocks, menservants, and maidservants. I have sent this message to inform my master, so that I may find favor in your sight.’",
+      "checked": false,
+      "within": "q2"
+    },
+    {
+      "id": "q4",
+      "from": [6, 50],
+      "to": [6, 148],
+      "text": "“We went to your brother Esau, and now he is coming to meet you—he and four hundred men with him.”",
+      "checked": false
+    },
+    {
+      "id": "q5",
+      "from": [8, 12],
+      "to": [8, 81],
+      "text": "“If Esau comes and attacks one camp, then the other camp can escape.”",
+      "checked": false
+    },
+    {
+      "id": "q6",
+      "from": [9, 21],
+      "to": [12, 133],
+      "text": "“O God of my father Abraham, God of my father Isaac, the LORD who told me, ‘Go back to your country and to your kindred, and I will make you prosper,’ I am unworthy of all the kindness and faithfulness You have shown Your servant. Indeed, with only my staff I came across the Jordan, but now I have become two camps. Please deliver me from the hand of my brother Esau, for I am afraid that he may come and attack me and the mothers and children with me. But You have said, ‘I will surely make you prosper, and I will make your offspring like the sand of the sea, too numerous to count.’”",
+      "checked": false,
+      "who": "jacob"
+    },
+    {
+      "id": "q7",
+      "from": [9, 96],
+      "to": [9, 171],
+      "text": "‘Go back to your country and to your kindred, and I will make you prosper,’",
+      "checked": false,
+      "within": "q6"
+    },
+    {
+      "id": "q8",
+      "from": [12, 19],
+      "to": [12, 132],
+      "text": "‘I will surely make you prosper, and I will make your offspring like the sand of the sea, too numerous to count.’",
+      "checked": false,
+      "within": "q6"
+    },
+    {
+      "id": "q9",
+      "from": [16, 67],
+      "to": [16, 129],
+      "text": "“Go on ahead of me, and keep some distance between the herds.”",
+      "checked": false
+    },
+    {
+      "id": "q10",
+      "from": [17, 35],
+      "to": [18, 129],
+      "text": "“When my brother Esau meets you and asks, ‘To whom do you belong, where are you going, and whose animals are these before you?’ then you are to say, ‘They belong to your servant Jacob. They are a gift, sent to my lord Esau. And behold, Jacob is behind us.’”",
+      "checked": false
+    },
+    {
+      "id": "q11",
+      "from": [17, 77],
+      "to": [17, 162],
+      "text": "‘To whom do you belong, where are you going, and whose animals are these before you?’",
+      "checked": false,
+      "within": "q10"
+    },
+    {
+      "id": "q12",
+      "from": [18, 21],
+      "to": [18, 128],
+      "text": "‘They belong to your servant Jacob. They are a gift, sent to my lord Esau. And behold, Jacob is behind us.’",
+      "checked": false,
+      "within": "q10"
+    },
+    {
+      "id": "q13",
+      "from": [19, 84],
+      "to": [20, 68],
+      "text": "“When you meet Esau, you are to say the same thing to him. You are also to say, ‘Look, your servant Jacob is right behind us.’”",
+      "checked": false
+    },
+    {
+      "id": "q14",
+      "from": [20, 21],
+      "to": [20, 67],
+      "text": "‘Look, your servant Jacob is right behind us.’",
+      "checked": false,
+      "within": "q13"
+    },
+    {
+      "id": "q15",
+      "from": [20, 85],
+      "to": [20, 203],
+      "text": "“I will appease Esau with the gift that is going before me. After that I can face him, and perhaps he will accept me.”",
+      "checked": false
+    },
+    {
+      "id": "q16",
+      "from": [26, 19],
+      "to": [26, 51],
+      "text": "“Let me go, for it is daybreak.”",
+      "checked": false,
+      "who": "jacob"
+    },
+    {
+      "id": "q17",
+      "from": [26, 71],
+      "to": [26, 115],
+      "text": "“I will not let you go unless you bless me.”",
+      "checked": false,
+      "who": "jacob"
+    },
+    {
+      "id": "q18",
+      "from": [27, 0],
+      "to": [27, 20],
+      "text": "“What is your name?”",
+      "checked": false
+    },
+    {
+      "id": "q19",
+      "from": [27, 36],
+      "to": [27, 44],
+      "text": "“Jacob,”",
+      "checked": false
+    },
+    {
+      "id": "q20",
+      "from": [28, 19],
+      "to": [28, 141],
+      "text": "“Your name will no longer be Jacob, but Israel, because you have struggled with God and with men, and you have prevailed.”",
+      "checked": false
+    },
+    {
+      "id": "q21",
+      "from": [29, 21],
+      "to": [29, 48],
+      "text": "“Please tell me your name.”",
+      "checked": false
+    },
+    {
+      "id": "q22",
+      "from": [29, 65],
+      "to": [29, 90],
+      "text": "“Why do you ask my name?”",
+      "checked": false
+    },
+    {
+      "id": "q23",
+      "from": [30, 41],
+      "to": [30, 108],
+      "text": "“Indeed, I have seen God face to face, and yet my life was spared.”",
+      "checked": false
+    }
+  ]
+}

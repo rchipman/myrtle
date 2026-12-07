@@ -18,6 +18,7 @@ export const MEASURES = ["narrow", "medium", "wide"] as const;
 export const ALIGNS = ["left", "justify"] as const;
 export const LAYOUTS = ["scroll", "paged"] as const;
 export const UNITS = ["modern", "ancient"] as const;
+export const DIALOGUES = ["normal", "bold", "italic"] as const;
 
 export type ReadingSettings = {
   face: (typeof FACES)[number];
@@ -30,6 +31,8 @@ export type ReadingSettings = {
   /** For Then & Now (modern vs. ancient units). Stored only, for now. */
   units: (typeof UNITS)[number];
   dropcaps: boolean;
+  /** How what people say is set: data-read-dialogue (globals.css). */
+  dialogue: (typeof DIALOGUES)[number];
   /** High contrast → data-contrast="high" on <html>. */
   contrast: boolean;
 };
@@ -44,6 +47,7 @@ export const DEFAULT_SETTINGS: ReadingSettings = {
   layout: "scroll",
   units: "modern",
   dropcaps: true,
+  dialogue: "bold",
   contrast: false,
 };
 
@@ -77,6 +81,7 @@ export function parseSettings(raw: string | null | undefined): ReadingSettings {
     layout: pick(LAYOUTS, o.layout, d.layout),
     units: pick(UNITS, o.units, d.units),
     dropcaps: typeof o.dropcaps === "boolean" ? o.dropcaps : d.dropcaps,
+    dialogue: pick(DIALOGUES, o.dialogue, d.dialogue),
     contrast: typeof o.contrast === "boolean" ? o.contrast : d.contrast,
   };
 }
@@ -98,6 +103,7 @@ export function settingsAttributes(
     ["data-read-layout", s.layout],
     ["data-read-units", s.units],
     ["data-read-dropcaps", s.dropcaps ? "on" : "off"],
+    ["data-read-dialogue", s.dialogue],
   ];
 }
 
@@ -122,6 +128,7 @@ const BOOT_ENUMS = {
   align: ALIGNS,
   layout: LAYOUTS,
   units: UNITS,
+  dialogue: DIALOGUES,
 };
 
 /**

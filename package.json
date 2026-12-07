@@ -28,7 +28,8 @@
     "verse": "tsx scripts/bible/verse.ts",
     "brand": "tsx scripts/assets/brand-icons.ts",
     "art:world": "tsx scripts/assets/chart-world.ts",
-    "art:borders": "tsx scripts/assets/borders.ts"
+    "art:borders": "tsx scripts/assets/borders.ts",
+    "speech:extract": "tsx scripts/speech/extract-quotes.ts"
   },
   "dependencies": {
     "bible-passage-reference-parser": "^4.0.0",

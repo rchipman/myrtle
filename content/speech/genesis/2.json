@@ -1,0 +1,36 @@
+{
+  "book": "genesis",
+  "chapter": 2,
+  "quotes": [
+    {
+      "id": "q1",
+      "from": [16, 32],
+      "to": [17, 126],
+      "text": "“You may eat freely from every tree of the garden, but you must not eat from the tree of the knowledge of good and evil; for in the day that you eat of it, you will surely die.”",
+      "checked": false,
+      "who": "lord"
+    },
+    {
+      "id": "q2",
+      "from": [18, 24],
+      "to": [18, 104],
+      "text": "“It is not good for the man to be alone. I will make for him a suitable helper.”",
+      "checked": false
+    },
+    {
+      "id": "q3",
+      "from": [23, 18],
+      "to": [23, 130],
+      "text": "“This is now bone of my bones and flesh of my flesh; she shall be called ‘woman,’ for out of man she was taken.”",
+      "checked": false
+    },
+    {
+      "id": "q4",
+      "from": [23, 91],
+      "to": [23, 99],
+      "text": "‘woman,’",
+      "checked": false,
+      "within": "q3"
+    }
+  ]
+}

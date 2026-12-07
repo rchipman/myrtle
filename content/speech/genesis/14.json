@@ -1,0 +1,36 @@
+{
+  "book": "genesis",
+  "chapter": 14,
+  "quotes": [
+    {
+      "id": "q1",
+      "from": [19, 31],
+      "to": [20, 77],
+      "text": "“Blessed be Abram by God Most High, Creator of heaven and earth, and blessed be God Most High, who has delivered your enemies into your hand.”",
+      "checked": false
+    },
+    {
+      "id": "q2",
+      "from": [21, 33],
+      "to": [21, 87],
+      "text": "“Give me the people, but take the goods for yourself.”",
+      "checked": false
+    },
+    {
+      "id": "q3",
+      "from": [22, 40],
+      "to": [24, 146],
+      "text": "“I have raised my hand to the LORD God Most High, Creator of heaven and earth, that I will not accept even a thread, or a strap of a sandal, or anything that belongs to you, lest you should say, ‘I have made Abram rich.’ I will accept nothing but what my men have eaten and the share for the men who went with me—Aner, Eshcol, and Mamre. They may take their portion.”",
+      "checked": false,
+      "who": "abraham"
+    },
+    {
+      "id": "q4",
+      "from": [23, 116],
+      "to": [23, 141],
+      "text": "‘I have made Abram rich.’",
+      "checked": false,
+      "within": "q3"
+    }
+  ]
+}

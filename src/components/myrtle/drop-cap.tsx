@@ -68,7 +68,8 @@ function sprigStyle(lead: string): CSSProperties {
  *  - illuminated: the letter crossed by a myrtle sprig with a gilded flower,
  *    laid to suit each letter (SPRIG_PLACEMENT), reserved for chapter-level openers (book intros, Path sessions, landings, About).
  * The letter stays live text; the sprig is decorative and hidden from assistive tech.
- * Never use on scripture quotes, UI text, or short cards.
+ * Never use on scripture quotes, UI text, or short cards (a whole chapter of
+ * scripture is an opener: the Bible reader uses DropCapInitial).
  */
 export function DropCapParagraph({
   children,
@@ -86,21 +87,34 @@ export function DropCapParagraph({
   const { lead, rest } = splitDropCap(children);
   return (
     <p className={cn("dropcap-p", className)}>
-      <span className="dropcap" data-level={level}>
-        {level === "illuminated" && (
-          <svg
-            aria-hidden
-            className="dropcap-sprig"
-            style={sprigStyle(lead)}
-            viewBox="40 40 170 320"
-            preserveAspectRatio="xMidYMid meet"
-          >
-            <SprigPaths />
-          </svg>
-        )}
-        {lead}
-      </span>
+      <DropCapInitial lead={lead} level={level} />
       {restNode ?? rest}
     </p>
+  );
+}
+
+/** The initial alone, for text that is not one plain paragraph (a chapter of scripture). */
+export function DropCapInitial({
+  lead,
+  level = "plain",
+}: {
+  lead: string;
+  level?: "plain" | "illuminated";
+}) {
+  return (
+    <span className="dropcap" data-level={level}>
+      {level === "illuminated" && (
+        <svg
+          aria-hidden
+          className="dropcap-sprig"
+          style={sprigStyle(lead)}
+          viewBox="40 40 170 320"
+          preserveAspectRatio="xMidYMid meet"
+        >
+          <SprigPaths />
+        </svg>
+      )}
+      {lead}
+    </span>
   );
 }

@@ -5,6 +5,8 @@
  * our own entry for someone, its card is ours (portrait, glossary, deep dive).
  */
 import "server-only";
+import { existsSync, readFileSync } from "node:fs";
+import { join } from "node:path";
 import type { MentionView } from "@/components/myrtle/mention-chip";
 import { getChapter } from "@/lib/bible/text";
 import {
@@ -22,12 +24,18 @@ import { BOOK_BY_OSIS, bookSlug } from "@/lib/bible/books";
 import { atlasBookHref } from "@/lib/atlas-href";
 import { getContent, toEntityView } from "./site-content";
 import { featuredIn, nameWhere } from "./name-reach";
+import {
+  speechByVerse,
+  type SpeechFile,
+  type VerseSpeech,
+} from "@/lib/speech-tags";
 
 export type ChapterVerse = {
   v: number;
   pieces: NamePiece[];
-  /** Words of Jesus, as [start, end) offsets into the verse's text. */
-  wj?: Array<[number, number]>;
+  /** What is said in it, as [start, end) offsets into the verse's text:
+   * tagged dialogue (content/speech/) and the BSB's words of Jesus. */
+  speech?: VerseSpeech[];
 };
 export type ChapterBlock =
   | { type: "heading"; text: string }
@@ -66,6 +74,51 @@ function ownViews(): Map<string, MentionView> {
   return out;
 }
 
+/** The tagged dialogue of a chapter, where its book has been read through. */
+function tagged(book: string, chapter: number): SpeechFile | undefined {
+  const id = getContent().books.find((b) => b.osis === book)?.id;
+  if (!id) return undefined;
+  const file = join(process.cwd(), "content/speech", id, `${chapter}.json`);
+  if (!existsSync(file)) return undefined;
+  return JSON.parse(readFileSync(file, "utf8")) as SpeechFile;
+}
+
+/** Each verse's speech: the BSB's own words of Jesus first, then the tags. */
+function chapterSpeech(
+  translation: Translation,
+  book: string,
+  chapter: number,
+  verses: { v: number; text?: string; wj?: Array<[number, number]> }[],
+): Map<number, VerseSpeech[]> {
+  const out = new Map<number, VerseSpeech[]>();
+  for (const v of verses)
+    if (v.wj?.length)
+      out.set(
+        v.v,
+        v.wj.map(([start, end]) => ({
+          start,
+          end,
+          speaker: "Jesus",
+          divine: "jesus" as const,
+        })),
+      );
+  const file = translation === "BSB" ? tagged(book, chapter) : undefined;
+  if (!file) return out;
+  const text = new Map(verses.map((v) => [v.v, v.text ?? ""]));
+  // a quote whose marks have moved (the text was re-imported) is left out
+  const quotes = file.quotes.filter(
+    (q) =>
+      /[“‘]/.test(text.get(q.from[0])?.[q.from[1]] ?? "") &&
+      (q.open || /[”’]/.test(text.get(q.to[0])?.[q.to[1] - 1] ?? "")),
+  );
+  const lengths = new Map([...text].map(([v, t]) => [v, t.length]));
+  for (const [v, list] of speechByVerse(quotes, lengths, (id) =>
+    id === "lord" ? "God" : nameEntry(id)?.name,
+  ))
+    out.set(v, [...(out.get(v) ?? []), ...list]);
+  return out;
+}
+
 /**
  * Blocks for one translation of a chapter, and the cards its names open. A
  * name is marked the first time it appears in each section, so a chapter
@@ -80,6 +133,7 @@ export function chapterView(
   const slug = bookSlug(BOOK_BY_OSIS.get(book)!);
   const names = chapterNames(book, chapter);
   const ours = ownViews();
+  const speech = chapterSpeech(translation, book, chapter, data.verses);
   const views = new Map<string, MentionView>();
   const blocks: ChapterBlock[] = [];
   let current: ChapterVerse[] | null = null;
@@ -126,7 +180,8 @@ export function chapterView(
       current = [];
       blocks.push({ type: "verses", verses: current });
     }
-    current.push({ v: verse.v, pieces, ...(verse.wj && { wj: verse.wj }) });
+    const said = speech.get(verse.v);
+    current.push({ v: verse.v, pieces, ...(said && { speech: said }) });
   }
   return { blocks, views };
 }

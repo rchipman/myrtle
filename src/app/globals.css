@@ -15,7 +15,7 @@
 
   /* Reading Settings-driven utilities: font-read, font-scripture, text-read-*, leading-read */
   --font-read: var(--read-font);
-  --font-scripture: var(--scripture-font, var(--read-font));
+  --font-scripture: var(--read-font);
   --text-read--1: var(--read-step--1);
   --text-read-0: var(--read-step-0);
   --text-read-1: var(--read-step-1);
@@ -62,8 +62,17 @@
   -webkit-hyphens: var(--read-hyphens);
   color: var(--ink);
 }
+/* Scripture follows the reader's face (Rob, 2026-12-07: the font setting has
+ * to reach the Bible); the design page's "classic" still pins it to Garamond.
+ * It takes the alignment too. */
 .read-scripture {
-  font-family: var(--scripture-font, var(--read-font));
+  font-family: var(--read-font);
+  text-align: var(--read-align);
+  hyphens: var(--read-hyphens);
+  -webkit-hyphens: var(--read-hyphens);
+}
+[data-scripture-face="classic"] .read-scripture {
+  font-family: var(--scripture-font);
 }
 .prose-myrtle p + p {
   margin-top: 0.9em;
@@ -75,12 +84,35 @@
  * `.speech-divine`: the words of God and of Jesus in scripture, in gold ink
  * (src/lib/speech.ts). The colour is a second cue; the weight carries it in
  * high contrast, and a legend says what gold means. */
-.key-phrase,
-.dialogue {
+.key-phrase {
   font-weight: 600;
+}
+/* Dialogue follows Reading Settings (data-read-dialogue): bold by default,
+ * or italic, or plain. Gold speech keeps its weight whatever the choice, so
+ * it never rests on colour alone. */
+:root {
+  --dialogue-weight: 600;
+  --dialogue-style: normal;
+}
+[data-read-dialogue="normal"] {
+  --dialogue-weight: 400;
+  --dialogue-style: normal;
+}
+[data-read-dialogue="bold"] {
+  --dialogue-weight: 600;
+  --dialogue-style: normal;
+}
+[data-read-dialogue="italic"] {
+  --dialogue-weight: 400;
+  --dialogue-style: italic;
+}
+.dialogue {
+  font-weight: var(--dialogue-weight);
+  font-style: var(--dialogue-style);
 }
 .speech-divine {
   font-weight: 600;
+  font-style: var(--dialogue-style);
   color: var(--speech);
 }
 
@@ -137,6 +169,14 @@ html .tr-pair[data-pick="KJV"] [data-tr="BSB"] {
 [data-dropcaps="off"] .dropcap-sprig,
 [data-read-dropcaps="off"] .dropcap-sprig {
   display: none;
+}
+/* The Bible reader's verse 1 number shows only when its initial is plain text. */
+.dropcap-verse {
+  display: none;
+}
+[data-dropcaps="off"] .dropcap-verse,
+[data-read-dropcaps="off"] .dropcap-verse {
+  display: inline;
 }
 .dropcap-sprig {
   position: absolute;

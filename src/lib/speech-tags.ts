@@ -1,0 +1,96 @@
+/**
+ * Dialogue in a chapter of the BSB: every quotation and who says it, so the
+ * reader can set speech in bold, name the speaker on hover, and put the words
+ * of God and of Jesus in gold. Found by scripts/speech/extract-quotes.ts,
+ * then read through and `checked` (docs/plans/hydrate-book.md, step 5d).
+ *
+ *   content/speech/<book id>/<chapter>.json
+ *
+ * Pure: no file access, so it is unit-tested and shared by the validator.
+ */
+
+/** A verse and a UTF-16 offset into its BSB text. */
+export type VerseAt = [verse: number, at: number];
+
+export type TaggedQuote = {
+  /** "q1", in order through the chapter. */
+  id: string;
+  /** The opening mark. */
+  from: VerseAt;
+  /** Just past the closing mark (or the paragraph's end, if `open`). */
+  to: VerseAt;
+  /** The words spanned, to read and to check the offsets against. */
+  text: string;
+  /** Who speaks: an id from the index of names ("lord" is God, "jesus"). */
+  who?: string;
+  /** Who speaks, where no single entry fits ("the builders"), or a better
+   * name for the moment than the entry's ("the LORD's angel"). */
+  label?: string;
+  /** A quote inside a quote (‘…’), spoken by whoever is quoted. */
+  within?: string;
+  /** A new paragraph of the same speech (the BSB reopens it). */
+  goesOn?: string;
+  /** The speech runs on into the next paragraph without a closing mark. */
+  open?: boolean;
+  /** Read through and confirmed. */
+  checked: boolean;
+  /** Why the speaker is a judgement call, for the next reader. */
+  note?: string;
+};
+
+export type SpeechFile = {
+  book: string;
+  chapter: number;
+  quotes: TaggedQuote[];
+};
+
+/** Speakers whose words are set in gold. */
+export const DIVINE: Record<string, "god" | "jesus"> = {
+  lord: "god",
+  jesus: "jesus",
+};
+
+/** A [start, end) range of one verse's text and who speaks it. */
+export type VerseSpeech = {
+  start: number;
+  end: number;
+  /** Shown on hover. */
+  speaker?: string;
+  divine?: "god" | "jesus";
+};
+
+/**
+ * Each verse's spoken ranges. Quotes within quotes come first, so the person
+ * quoted claims their words (speechSegments keeps the first claim).
+ */
+export function speechByVerse(
+  quotes: readonly TaggedQuote[],
+  lengths: ReadonlyMap<number, number>,
+  nameOf: (id: string) => string | undefined,
+): Map<number, VerseSpeech[]> {
+  const out = new Map<number, VerseSpeech[]>();
+  const ordered = [
+    ...quotes.filter((q) => q.within),
+    ...quotes.filter((q) => !q.within),
+  ];
+  for (const q of ordered) {
+    const speaker = q.label ?? (q.who ? nameOf(q.who) : undefined);
+    const divine = q.who ? DIVINE[q.who] : undefined;
+    for (let v = q.from[0]; v <= q.to[0]; v++) {
+      const len = lengths.get(v);
+      if (len === undefined) continue;
+      const start = v === q.from[0] ? q.from[1] : 0;
+      const end = v === q.to[0] ? q.to[1] : len;
+      if (end <= start) continue;
+      const list = out.get(v) ?? [];
+      list.push({
+        start,
+        end,
+        ...(speaker && { speaker }),
+        ...(divine && { divine }),
+      });
+      out.set(v, list);
+    }
+  }
+  return out;
+}

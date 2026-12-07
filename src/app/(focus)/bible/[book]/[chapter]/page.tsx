@@ -173,7 +173,8 @@ export default async function Page({
       >
         <p className="truncate type-ui-label text-ink">{title}</p>
       </FocusBar>
-      <article className="mx-auto w-full max-w-2xl pb-12">
+      {/* Line length is the reader's (Reading Settings), counted at the reading size */}
+      <article className="mx-auto w-full max-w-(--read-measure) pb-12 font-read text-read-0">
         <header className="pt-8 pb-6">
           <Link
             href={back}
@@ -183,7 +184,8 @@ export default async function Page({
           </Link>
           <h1 className="mt-1 type-headline-l">{title}</h1>
           <p className="mt-2 type-ui-caption text-ink-muted">
-            {SPEECH_LEGEND} Tap an underlined name to see who or where it is.
+            {SPEECH_LEGEND} Point at what someone says to see who says it; tap
+            an underlined name to see who or where it is.
           </p>
         </header>
         {TRANSLATIONS.map((t) => {

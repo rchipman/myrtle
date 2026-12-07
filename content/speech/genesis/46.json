@@ -1,0 +1,75 @@
+{
+  "book": "genesis",
+  "chapter": 46,
+  "quotes": [
+    {
+      "id": "q1",
+      "from": [2, 48],
+      "to": [2, 63],
+      "text": "“Jacob, Jacob!”",
+      "checked": false
+    },
+    {
+      "id": "q2",
+      "from": [2, 73],
+      "to": [2, 85],
+      "text": "“Here I am,”",
+      "checked": false,
+      "who": "jacob"
+    },
+    {
+      "id": "q3",
+      "from": [3, 0],
+      "to": [3, 11],
+      "text": "“I am God,”",
+      "checked": false
+    },
+    {
+      "id": "q4",
+      "from": [3, 21],
+      "to": [4, 113],
+      "text": "“the God of your father. Do not be afraid to go down to Egypt, for I will make you into a great nation there. I will go down with you to Egypt, and I will surely bring you back. And Joseph’s own hands will close your eyes.”",
+      "checked": false
+    },
+    {
+      "id": "q5",
+      "from": [30, 28],
+      "to": [30, 114],
+      "text": "“Finally I can die, now that I have seen your face and know that you are still alive!”",
+      "checked": false,
+      "who": "jacob"
+    },
+    {
+      "id": "q6",
+      "from": [31, 59],
+      "to": [34, 211],
+      "text": "“I will go up and inform Pharaoh: ‘My brothers and my father’s household from the land of Canaan have come to me. The men are shepherds; they raise livestock, and they have brought their flocks and herds and all that they own.’ When Pharaoh summons you and asks, ‘What is your occupation?’ you are to say, ‘Your servants have raised livestock ever since our youth—both we and our fathers.’ Then you will be allowed to settle in the land of Goshen, since all shepherds are detestable to the Egyptians.”",
+      "checked": false,
+      "who": "joseph"
+    },
+    {
+      "id": "q7",
+      "from": [31, 93],
+      "to": [32, 113],
+      "text": "‘My brothers and my father’s household from the land of Canaan have come to me. The men are shepherds; they raise livestock, and they have brought their flocks and herds and all that they own.’",
+      "checked": false,
+      "within": "q6"
+    },
+    {
+      "id": "q8",
+      "from": [33, 35],
+      "to": [33, 61],
+      "text": "‘What is your occupation?’",
+      "checked": false,
+      "within": "q6"
+    },
+    {
+      "id": "q9",
+      "from": [34, 16],
+      "to": [34, 99],
+      "text": "‘Your servants have raised livestock ever since our youth—both we and our fathers.’",
+      "checked": false,
+      "within": "q6"
+    }
+  ]
+}

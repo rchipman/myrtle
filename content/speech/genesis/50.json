@@ -1,0 +1,89 @@
+{
+  "book": "genesis",
+  "chapter": 50,
+  "quotes": [
+    {
+      "id": "q1",
+      "from": [4, 70],
+      "to": [5, 192],
+      "text": "“If I have found favor in your eyes, please tell Pharaoh that my father made me swear an oath when he said, ‘I am about to die. You must bury me in the tomb that I dug for myself in the land of Canaan.’ Now let me go and bury my father, and then return.”",
+      "checked": false,
+      "who": "joseph"
+    },
+    {
+      "id": "q2",
+      "from": [5, 46],
+      "to": [5, 140],
+      "text": "‘I am about to die. You must bury me in the tomb that I dug for myself in the land of Canaan.’",
+      "checked": false,
+      "within": "q1"
+    },
+    {
+      "id": "q3",
+      "from": [6, 17],
+      "to": [6, 74],
+      "text": "“Go up and bury your father, as he made you swear to do.”",
+      "checked": false,
+      "who": "pharaoh-gen-37-36"
+    },
+    {
+      "id": "q4",
+      "from": [11, 92],
+      "to": [11, 149],
+      "text": "“This is a solemn ceremony of mourning by the Egyptians.”",
+      "checked": false
+    },
+    {
+      "id": "q5",
+      "from": [15, 66],
+      "to": [15, 164],
+      "text": "“What if Joseph bears a grudge? Then he will surely repay us for all the evil that we did to him.”",
+      "checked": false
+    },
+    {
+      "id": "q6",
+      "from": [16, 37],
+      "to": [17, 227],
+      "text": "“Before he died, your father commanded, ‘This is what you are to say to Joseph: I beg you, please forgive the transgression and sin of your brothers, for they did you wrong.’ So now, Joseph, please forgive the transgression of the servants of the God of your father.”",
+      "checked": false
+    },
+    {
+      "id": "q7",
+      "from": [17, 0],
+      "to": [17, 134],
+      "text": "‘This is what you are to say to Joseph: I beg you, please forgive the transgression and sin of your brothers, for they did you wrong.’",
+      "checked": false,
+      "within": "q6"
+    },
+    {
+      "id": "q8",
+      "from": [18, 64],
+      "to": [18, 85],
+      "text": "“We are your slaves!”",
+      "checked": false
+    },
+    {
+      "id": "q9",
+      "from": [19, 20],
+      "to": [21, 73],
+      "text": "“Do not be afraid. Am I in the place of God? As for you, what you intended against me for evil, God intended for good, in order to accomplish a day like this—to preserve the lives of many people. Therefore do not be afraid. I will provide for you and your little ones.”",
+      "checked": false,
+      "who": "joseph"
+    },
+    {
+      "id": "q10",
+      "from": [24, 34],
+      "to": [24, 178],
+      "text": "“I am about to die, but God will surely visit you and bring you up from this land to the land He promised on oath to Abraham, Isaac, and Jacob.”",
+      "checked": false,
+      "who": "joseph"
+    },
+    {
+      "id": "q11",
+      "from": [25, 58],
+      "to": [25, 143],
+      "text": "“God will surely attend to you, and then you must carry my bones up from this place.”",
+      "checked": false
+    }
+  ]
+}

@@ -76,6 +76,33 @@ content/powers.json (when it lasted, its best-known ruler, places, events,
 how it ended, a short story, every line sourced); `npm run validate` warns
 about a power with none.
 
+## 5d. Dialogue (content/speech/<id>/)
+
+Every quotation in the book is tagged with who says it, so the reader can
+set dialogue as the reader chooses (bold by default), name the speaker on
+hover, and put the words of God and of Jesus in gold. Jesus's words also come
+from the BSB's own markup; God's come only from these tags.
+
+1. `npm run speech:extract -- <id>` finds every quote in the BSB text (with
+   quotes within quotes and speeches that run over a paragraph break) and
+   names the speaker where the wording is plain ("the LORD said,"). Expect
+   about 40%. Re-running keeps every quote already read through.
+2. Read the rest through, chapter by chapter, with the text beside it (an
+   agent per 10 to 25 chapters works well, two at a time). For each quote:
+   - `who`: the speaker's id from data/names/entities.json. `lord` is God
+     (the LORD, God, the word of the LORD), and turns the words gold;
+     `jesus` is Jesus.
+   - `label` instead, where no single entry fits ("the builders", "the
+     men of the city"), or with `who` for a better name in the moment.
+   - The angel of the LORD gets `label: "the angel of the LORD"` and no
+     `who`: not gold, since readings differ on who speaks. Add a `note`.
+   - A quote within a quote (`within`) is spoken by whoever is quoted:
+     Abraham telling what God said is God's words.
+   - Fix wrong guesses, never the spans; a span that is wrong gets a `note`
+     and stays unchecked. Set `checked: true` when the quote is confirmed.
+3. `npm run validate` checks each span still sits on its marks and every
+   speaker exists, and counts quotes not yet read through.
+
 ## 6. Art
 
 Pictures are part of done. No AI image is made without Rob's go; everything

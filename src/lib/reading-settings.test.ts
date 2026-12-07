@@ -18,6 +18,7 @@ const custom: ReadingSettings = {
   layout: "paged",
   units: "ancient",
   dropcaps: false,
+  dialogue: "italic",
   contrast: true,
 };
 
