@@ -40,8 +40,8 @@ export function JourneyBadge({
             : undefined
       }
       className={cn(
-        "inline-flex min-h-11 items-center gap-2.5 rounded-pill border border-rule bg-surface-raised text-ink shadow-raised transition duration-200 hover:border-ink-muted hover:shadow-lift motion-reduce:transition-none",
-        here && "outline-2 outline-offset-2 outline-rule-strong",
+        "inline-flex min-h-11 items-center gap-2.5 rounded-pill border border-rule bg-surface-raised text-ink transition-colors duration-200 hover:border-ink-muted motion-reduce:transition-none",
+        here && "border-ink hover:border-ink",
         compact ? "size-11 justify-center" : "py-1 pr-5 pl-1",
         className,
       )}
