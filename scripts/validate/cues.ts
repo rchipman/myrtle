@@ -72,6 +72,16 @@ export function checkCues(root = process.cwd()): Issue[] {
           const at = cueVerses(n.at);
           if (!at?.length || at[0] < verses[0] || at[0] > verses.at(-1)!)
             bad(`note ${j} is at "${n.at}", outside the scene (${s.at})`);
+          const twin = cueFile.cues.find(
+            (c) => c.text && overlap(c.text, n.text) >= 0.5,
+          );
+          if (twin)
+            issues.push({
+              file,
+              path: `${path}.notes.${j}.text`,
+              message: `repeats the panel's "${twin.title}" note; say something new`,
+              level: "warning",
+            });
           for (const x of lintProse([n.text]))
             issues.push({
               file,
@@ -118,4 +128,25 @@ export function checkCues(root = process.cwd()): Issue[] {
     }
   }
   return issues;
+}
+
+/** Small words that say nothing about what a note is about. */
+const SMALL = new Set(
+  "the and for with from that this these those was were are its his her their they them not only many some about who which what when than then also into more most can could would may might has had have there here very".split(
+    " ",
+  ),
+);
+const keyWords = (t: string) =>
+  new Set(
+    (t.toLowerCase().match(/[a-z]+/g) ?? []).filter(
+      (w) => w.length > 2 && !SMALL.has(w),
+    ),
+  );
+/** The share of the shorter text's key words the other also uses. */
+export function overlap(a: string, b: string) {
+  const x = keyWords(a);
+  const y = keyWords(b);
+  let shared = 0;
+  for (const w of x) if (y.has(w)) shared++;
+  return shared / Math.max(1, Math.min(x.size, y.size));
 }
