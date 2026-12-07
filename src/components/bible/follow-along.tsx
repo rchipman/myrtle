@@ -272,28 +272,23 @@ function Following({
         </span>
       </span>
       {within?.length ? (
-        // the power over it stays whole; the regions give way first
+        // wraps rather than cutting a name short (Ur: "Sumer › Lower
+        // Mesopotamia › Third Dynasty of Ur"); each name stays whole
         <span
-          className="flex min-w-0 type-ui-caption whitespace-nowrap text-ink-muted"
+          className="flex min-w-0 flex-wrap type-ui-caption text-ink-muted"
           title={`${within.join(" › ")}. The last is who ruled there then, roughly.`}
         >
           <span className="sr-only">In </span>
           {within.map((n, i) => (
-            <Fragment key={n}>
+            <span key={n} className="whitespace-nowrap">
               {i > 0 && (
-                <span aria-hidden className="shrink-0 px-1">
+                <span aria-hidden className="px-1">
                   ›
                 </span>
               )}
-              <span
-                className={
-                  i === within.length - 1 ? "shrink-0" : "min-w-0 truncate"
-                }
-              >
-                {n}
-                {i < within.length - 1 && <span className="sr-only">,</span>}
-              </span>
-            </Fragment>
+              {n}
+              {i < within.length - 1 && <span className="sr-only">,</span>}
+            </span>
           ))}
         </span>
       ) : null}
