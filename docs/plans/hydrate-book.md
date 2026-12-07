@@ -71,6 +71,12 @@ else happens with the book.
 - **Chapters** (content/art/chapters.json): the book's best-known moments
   get a chapter picture for the reader's side panel; an idea picture can be
   reused.
+- **Did you know** (content/did-you-know/<id>.json): 2 or 3 surprising,
+  sourced facts per book for the home card. Each needs a picture (`image`,
+  saved in public/art/facts/ or reused from the book's ideas) and `from`, the
+  Myrtle page it was drawn from (usually the key idea, as
+  `/read/<book>/<idea>`), which the card links to. Its `tags.passages` tie it
+  to the book, so a reader in that book sees it first.
 - **The log** (docs/plans/art-needed.md): every new person who has no
   portrait gets a medallion row, and every key moment with no good Commons
   picture gets a scene row, each with "Where" and notes for the prompt

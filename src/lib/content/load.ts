@@ -18,6 +18,7 @@
  *   content/art/chapters.json            ChapterArtManifest (outside pictures for chapters)
  *   content/art/ideas.json               IdeaArtManifest (pictures for each key idea's pages)
  *   content/did-you-know/<id>.json       DidYouKnow
+ *   content/verses.json                  VerseList (verses for the Did you know card)
  *   content/echoes/<id>.json             Echo (modern media asides)
  *   content/reference/<id>.json          ThenNow
  *   content/paths/<id>.json              Path
@@ -46,6 +47,8 @@ import {
   type BookArtImage,
   type CardTile,
   DidYouKnow,
+  VerseList,
+  type VerseOfTheDay,
   Echo,
   Entity,
   KeyIdea,
@@ -93,6 +96,8 @@ export type Content = {
     slots: { brief: string; image?: BookArtImage }[];
   }>[];
   facts: Located<DidYouKnow>[];
+  /** Verses for the Did you know card, and the source they were picked from. */
+  verses: { source: string; list: VerseOfTheDay[]; file: string } | null;
   echoes: Located<Echo>[];
   reference: Located<ThenNow>[];
   paths: Located<Path>[];
@@ -132,6 +137,7 @@ export function loadContent(root = join(process.cwd(), "content")): {
     chapterArt: [],
     ideaArt: [],
     facts: [],
+    verses: null,
     echoes: [],
     reference: [],
     paths: [],
@@ -275,6 +281,17 @@ export function loadContent(root = join(process.cwd(), "content")): {
     if (!f) continue;
     idMatchesFile(file, f.id);
     content.facts.push({ ...f, file: rel(file) });
+  }
+
+  const versesFile = join(root, "verses.json");
+  if (existsSync(versesFile)) {
+    const v = read(versesFile, VerseList);
+    if (v)
+      content.verses = {
+        source: v.source,
+        list: v.verses,
+        file: rel(versesFile),
+      };
   }
 
   for (const file of jsonFiles(join(root, "echoes"))) {

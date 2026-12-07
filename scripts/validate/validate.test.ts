@@ -349,6 +349,15 @@ describe("content validator", () => {
         refs: ["Ruth 1:16"],
       },
       tags: { people: ["ruth"] },
+      image: {
+        src: "/art/ideas/ruth/sistine.webp",
+        alt: "A painted lunette.",
+        title: "Michelangelo, Salmon, Boaz, Obed",
+        credit: "Public domain",
+        sourceUrl: "https://commons.wikimedia.org/wiki/File:X.jpg",
+        status: "draft",
+      },
+      from: "/bible/ruth/1",
       status: "draft",
     };
     expect(run({ "did-you-know/loyal-fact.json": FACT })).toEqual([]);
@@ -365,8 +374,18 @@ describe("content validator", () => {
         id: "linked",
         reference: "no-such-entry",
       },
+      "did-you-know/lost.json": {
+        ...FACT,
+        id: "lost",
+        from: "/read/no-such-book/idea",
+        image: { ...FACT.image, src: "/art/facts/missing.webp" },
+      },
     }).join("\n");
     expect(errs).toMatch(/unknown Then & Now entry "no-such-entry"/);
+    expect(errs).toMatch(
+      /"\/read\/no-such-book\/idea" is not a page in Myrtle/,
+    );
+    expect(errs).toMatch(/image "\/art\/facts\/missing.webp" not found/);
     expect(errs).toMatch(/unknown person "nobody"/);
     expect(errs).toMatch(/must cite at least one passage/);
     expect(errs).toMatch(/must match the file name/);

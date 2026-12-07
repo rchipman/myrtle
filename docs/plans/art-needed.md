@@ -146,6 +146,25 @@ Each book of the Bible has a bookmark for reading it all (66), and long books ha
 
 **Card backs (deferred by Rob, 2026-12-06):** a book's award is its deck of key-idea cards seen from the back, with the bookmark tucked in once the whole book is read. Each book should have its own painted card back (66, portrait, about 5:7, a simple framed emblem of the book that still reads at 72px wide). Until then a back shows the bookmark's scene slice, else the book's first card painting, else the book's name as a monogram (`src/components/myrtle/deck.tsx`).
 
+## Book spines for the library shelf
+
+Rob, 2026-12-07: logged here, not made yet. Blank leather or cloth spines for
+the bookshelf (`src/components/myrtle/bookshelf.tsx`), with each book's name
+laid over them in CSS, in place of today's three flat tones (`TONES`).
+
+- **21 spines**: 3 for each of the 7 genres (law, history, wisdom, prophets,
+  gospels and Acts, letters, apocalypse), so books next to each other differ
+  and each genre reads as a set.
+- **Made as sheets**: one image per genre, its 3 to 5 spines standing side by
+  side on a flat plain background with even gaps, so a script can find the gaps
+  and crop each spine. Same lighting on every sheet.
+- **Tall and blank**: no letters or ornaments (reject any sheet that has them),
+  with a plain band where the name goes. Each spine is cropped to its book's
+  height and width on the shelf.
+- **Unwritten books** reuse the same spines, dimmed in CSS.
+- **Cost**: 7 sheets at 2K is about $1 with gemini-3-pro-image-preview, or
+  about $2 with two takes of each.
+
 ## Done
 
 | Picture | File |

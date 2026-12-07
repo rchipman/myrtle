@@ -6,23 +6,29 @@ import { PathCard } from "@/components/home/path-card";
 import { DropCapParagraph } from "@/components/myrtle/drop-cap";
 import { FirstVisit } from "@/components/path/first-visit";
 import { RuledHeading, SprigDivider } from "@/components/myrtle/ornament";
-import { factView, visibleFacts } from "@/lib/content/site-content";
+import { factView, verseViews, visibleFacts } from "@/lib/content/site-content";
 import { JOURNEY } from "@/lib/story";
 import { cn } from "@/lib/cn";
 
 export default function Home() {
-  // One card at a time: the first visible fact the reader has not hidden.
+  // One card at a time: a fact tied to what the reader is in, or a verse.
   const facts = visibleFacts().map(factView);
+  const verses = verseViews();
+  const card = facts.length > 0 || verses.length > 0;
   return (
     <div className="space-y-(--space-7) lg:space-y-(--space-8)">
       <FirstVisit />
       <Hero />
 
-      <div
-        className={cn("grid gap-(--space-5)", facts.length && "lg:grid-cols-2")}
-      >
+      <div className={cn("grid gap-(--space-5)", card && "lg:grid-cols-2")}>
         <PathCard />
-        {facts.length > 0 && <DidYouKnowCard facts={facts} />}
+        {card && (
+          <DidYouKnowCard
+            facts={facts}
+            verses={verses}
+            className="self-start"
+          />
+        )}
       </div>
 
       <section

@@ -565,9 +565,37 @@ export const DidYouKnow = z.object({
   tags: Tags,
   /** The Then & Now entry (content/reference/<id>.json) the card links to, if any. */
   reference: Id.optional(),
+  /** The picture the card shows. Every fact has one (Rob, 2026-12-07). */
+  image: z.lazy(() => BookArtImage),
+  /**
+   * The Myrtle page the fact comes from, where the card's link goes: a key
+   * idea (/read/ruth/line-to-david), a path step (/path/<session>), a deep
+   * dive, a glossary entry (/glossary#person-<id>), a Then & Now entry, or a
+   * Bible chapter (/bible/mark/15). The validator checks that it exists.
+   */
+  from: z
+    .string()
+    .regex(/^\/[a-z0-9/#-]+$/, "a site path, like /read/ruth/line-to-david"),
   status: Status,
 });
 export type DidYouKnow = z.infer<typeof DidYouKnow>;
+
+/**
+ * Verses for the Did you know card before the reader has started anything
+ * (content/verses.json): popular verses that hold a whole thought, quoted
+ * exactly from the BSB (a shortened verse is an exact excerpt).
+ */
+export const VerseOfTheDay = z.object({
+  ref: Ref,
+  text: z.string().min(10).max(260),
+});
+export type VerseOfTheDay = z.infer<typeof VerseOfTheDay>;
+export const VerseList = z.object({
+  $comment: z.string().optional(),
+  /** Where the picks come from (a source id). */
+  source: Id,
+  verses: z.array(VerseOfTheDay).min(30),
+});
 
 export const ECHO_KINDS = [
   "film",
@@ -1012,7 +1040,7 @@ export const BookArtImage = z.object({
   src: z
     .string()
     .regex(
-      /^\/art\/(?:books|chapters|paths|ideas)\/[a-z0-9/_-]+\.(?:webp|png|jpe?g|avif)$/,
+      /^\/art\/(?:books|chapters|paths|ideas|facts)\/[a-z0-9/_-]+\.(?:webp|png|jpe?g|avif)$/,
       'src is a path under public/, like "/art/books/ruth/hero.webp"',
     ),
   alt: z.string().trim().min(1, "alt text must not be empty"),

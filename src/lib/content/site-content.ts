@@ -12,7 +12,11 @@ import type { EntityView } from "@/components/myrtle/entity-chip";
 import type { MentionView } from "@/components/myrtle/mention-chip";
 import type { ThenNowView } from "@/components/myrtle/then-now-chip";
 import type { DidYouKnowView } from "@/components/home/did-you-know-card";
-import { formatRef, isValidRef } from "@/lib/bible/reference";
+import { formatRef, isValidRef, parseRef } from "@/lib/bible/reference";
+import { BOOK_BY_OSIS, bookSlug } from "@/lib/bible/books";
+import { verseHref } from "@/lib/bible/bible-href";
+import type { VerseView } from "@/components/home/did-you-know-card";
+import { siteTarget } from "./targets";
 import { quoteAlternate, quoteSegments } from "@/lib/bible/text-core";
 import { describeModern, entryCertainty, type Mention } from "@/lib/then-now";
 import { isVisible, loadContentOrThrow } from "./load";
@@ -186,7 +190,48 @@ export function factView(f: DidYouKnow): DidYouKnowView {
     certainty: f.claim.certainty,
     refs: f.claim.refs.map(formatRef),
     reference: entry && { href: `/reference/${entry.id}`, term: entry.term },
+    image: {
+      src: f.image.src,
+      alt: f.image.alt,
+      title: f.image.title,
+      credit: f.image.credit,
+      sourceUrl: f.image.sourceUrl,
+      focus: f.image.focus,
+    },
+    // The validator makes sure the page exists.
+    from: siteTarget(f.from, getContent()) ?? { href: f.from, label: f.title },
+    books: factBooks(f),
   };
+}
+
+/** The books of the Bible a fact is about, as slugs ("ruth"), from its passages and refs. */
+function factBooks(f: DidYouKnow): string[] {
+  const books = new Set<string>();
+  for (const r of [...(f.tags.passages ?? []), ...f.claim.refs]) {
+    for (const range of parseRef(r)?.ranges ?? []) {
+      const b = BOOK_BY_OSIS.get(range.start.book);
+      if (b) books.add(bookSlug(b));
+    }
+  }
+  return [...books];
+}
+
+/** The Did you know card's verses, for readers who have not started anything. */
+export function verseViews(): VerseView[] {
+  return (getContent().verses?.list ?? []).flatMap((v) => {
+    const to = verseHref(v.ref);
+    const ch = parseRef(v.ref)?.ranges[0]?.start.chapter;
+    return to && ch
+      ? [
+          {
+            ref: formatRef(v.ref),
+            text: v.text,
+            href: to.href,
+            chapter: `${to.book} ${ch}`,
+          },
+        ]
+      : [];
+  });
 }
 
 /* ---------- quizzes and the journey ---------- */

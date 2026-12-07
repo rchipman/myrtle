@@ -13,7 +13,7 @@
  */
 import { existsSync } from "node:fs";
 import { join } from "node:path";
-import { findQuoteMismatch } from "../../src/lib/bible/text-core";
+import { findQuoteMismatch, passageText } from "../../src/lib/bible/text-core";
 import { BOOK_BY_OSIS, BOOKS, bookSlug } from "../../src/lib/bible/books";
 import { isValidRef, parseRef } from "../../src/lib/bible/reference";
 import {
@@ -33,6 +33,7 @@ import {
   type Tags,
 } from "../../src/lib/content/schema";
 import { lintProse } from "../../src/lib/content/style";
+import { siteTarget } from "../../src/lib/content/targets";
 import { emphasisBalanced, emphasisPhrases } from "../../src/lib/emphasis";
 import { sessionStatus } from "../../src/lib/progress/path";
 import { ERAS } from "../../src/lib/story";
@@ -543,6 +544,32 @@ export function validate(
     prose(f.file, "claim.text", [f.claim.text]);
     if (f.reference && !referenceIds.has(f.reference))
       err(f.file, "reference", `unknown Then & Now entry "${f.reference}"`);
+    if (!fileExists(f.image.src))
+      err(
+        f.file,
+        "image.src",
+        `image "${f.image.src}" not found under public/`,
+      );
+    if (!siteTarget(f.from, content))
+      err(f.file, "from", `"${f.from}" is not a page in Myrtle`);
+  }
+
+  // ---- verses for the Did you know card: exact BSB words, no repeats
+  if (content.verses) {
+    const { file, source, list } = content.verses;
+    if (!content.sources.some((s) => s.id === source))
+      err(file, "source", `unknown source "${source}"`);
+    const seen = new Set<string>();
+    list.forEach((v, i) => {
+      const parsed = parseRef(v.ref);
+      if (!parsed)
+        return err(file, `verses.${i}.ref`, `"${v.ref}" does not parse`);
+      if (seen.has(parsed.osis))
+        err(file, `verses.${i}.ref`, `${v.ref} is listed twice`);
+      seen.add(parsed.osis);
+      if (!passageText("BSB", parsed).includes(v.text))
+        err(file, `verses.${i}.text`, `not the BSB's words for ${v.ref}`);
+    });
   }
 
   // ---- echoes in modern media: sourced, and passages that parse
