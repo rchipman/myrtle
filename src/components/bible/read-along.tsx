@@ -4,8 +4,9 @@
  * update as the person reads and we could highlight the words being read";
  * "a speaker bubble for dialogue ... at the bottom left").
  *
- * Bob Souer's public-domain reading of the BSB streams from openbible.com;
- * the timings (src/lib/content/chapter-audio.ts) say when each word is
+ * Bob Souer's public-domain reading of the BSB streams from openbible.com,
+ * and a LibriVox reading of the KJV from archive.org, each version's player
+ * acting only while its version is the one shown; the timings (src/lib/content/chapter-audio.ts) say when each word is
  * spoken. While it plays, the word being read is lit (the CSS Custom
  * Highlight API, so the chapter's markup is untouched), the text follows the
  * voice unless the reader has just scrolled, the panel marks who and what
@@ -123,6 +124,11 @@ export function ReadAlong({
   prefix: string;
 }) {
   const player = useRef<HTMLAudioElement>(null);
+  /** This player's version: it acts only while that version is shown. */
+  const version = prefix.toUpperCase();
+  // the chapter's window in the file (all of it, unless windowed)
+  const from = audio.start ?? 0;
+  const to = audio.end ?? audio.duration;
   const [open, setOpen] = useState(false);
   const [playing, setPlaying] = useState(false);
   const [failed, setFailed] = useState(false);
@@ -182,19 +188,34 @@ export function ReadAlong({
   const heardAt = useRef(-1);
   function hear() {
     const t = (player.current?.currentTime ?? 0) * 1000;
+    // a windowed file holds more than the chapter: its end is the reading's
+    if (t >= to && player.current && !player.current.paused) {
+      player.current.pause();
+      finished();
+      return;
+    }
     const d = t - heardAt.current;
     if (heardAt.current >= 0 && d > 0 && d < 2000) heard.current += d;
     heardAt.current = t;
   }
   // the chapter before ended with "play the next": carry on
   useEffect(() => {
-    if (sessionStorage.getItem(AUTOSTART_KEY) !== "1") return;
+    // the ask names its page: one for another page went unanswered
+    const ask = sessionStorage.getItem(AUTOSTART_KEY);
+    if (ask && ask !== location.pathname)
+      sessionStorage.removeItem(AUTOSTART_KEY);
+    if (ask !== location.pathname) return;
+    // the shown version's player only. The other drops the ask once this
+    // commit's effects have run, in case the shown version has no reading
+    if (readTranslation() !== version) {
+      const id = setTimeout(() => sessionStorage.removeItem(AUTOSTART_KEY));
+      return () => clearTimeout(id);
+    }
     sessionStorage.removeItem(AUTOSTART_KEY);
-    if (readTranslation() === "KJV") return;
     setOpen(true);
     // a browser that won't play unasked leaves the button to press
     void player.current?.play().catch(() => setOpen(false));
-  }, []);
+  }, [version]);
   /** The panel follows the story (on unless turned off; Rob, 2026-12-07:
    * "allow the user to toggle off the context panel updates"). */
   const [panelOn, setPanelOn] = useState(true);
@@ -456,6 +477,7 @@ export function ReadAlong({
 
   // the verse menu's "Play from here"
   const onPlayFrom = useEffectEvent((e: Event) => {
+    if (readTranslation() !== version) return;
     const v = (e as CustomEvent<{ v: number }>).detail?.v;
     const verse = audio.verses.find((x) => x.v >= v);
     if (!verse) return;
@@ -468,14 +490,11 @@ export function ReadAlong({
     return () => window.removeEventListener(PLAY_FROM, onPlayFrom);
   }, []);
 
-  // the reading is the BSB's: switching to the KJV pauses it
-  useEffect(
-    () =>
-      subscribeTranslation(() => {
-        if (readTranslation() === "KJV") player.current?.pause();
-      }),
-    [],
-  );
+  // switching to the other version stops this one's reading
+  const switched = useEffectEvent(() => {
+    if (readTranslation() !== version && open) close();
+  });
+  useEffect(() => subscribeTranslation(() => switched()), []);
 
   // leave the page as it was
   const tidy = useEffectEvent(() => {
@@ -533,25 +552,30 @@ export function ReadAlong({
     if (player.current) player.current.playbackRate = SPEEDS[s];
   }
 
+  /** The reading is over: close the player and finish the chapter. */
+  function finished() {
+    const done = heard.current >= audio.duration * HEARD_SHARE;
+    heard.current = 0;
+    heardAt.current = -1;
+    setPlaying(false);
+    close();
+    sendChapterFinished("listened", done);
+  }
+
   const minutes = Math.max(1, Math.round(audio.duration / 60000));
+  /** Where in the chapter's reading, from its start. */
+  const at = Math.max(0, now - from);
   return (
     <>
       <audio
         ref={player}
-        src={audio.src}
+        // a windowed file starts at the chapter, past its spoken intro
+        src={from ? `${audio.src}#t=${from / 1000}` : audio.src}
         preload="none"
         onPlay={() => setPlaying(true)}
         onPause={() => setPlaying(false)}
         onTimeUpdate={hear}
-        onEnded={() => {
-          // the reading is over: close the player and finish the chapter
-          const done = heard.current >= audio.duration * HEARD_SHARE;
-          heard.current = 0;
-          heardAt.current = -1;
-          setPlaying(false);
-          close();
-          sendChapterFinished("listened", done);
-        }}
+        onEnded={finished}
         onError={() => setFailed(true)}
       />
       {!open && (
@@ -596,20 +620,20 @@ export function ReadAlong({
               </span>
             ) : (
               <label className="flex items-center gap-2 px-2 type-ui-caption text-ink-muted tabular-nums">
-                <span className="hidden sm:inline">{clock(now)}</span>
+                <span className="hidden sm:inline">{clock(at)}</span>
                 <input
                   type="range"
-                  min={0}
-                  max={audio.duration}
+                  min={from}
+                  max={to}
                   step={1000}
-                  value={Math.min(now, audio.duration)}
+                  value={Math.min(Math.max(now, from), to)}
                   onChange={(e) => {
                     const ms = Number(e.target.value);
                     setNow(ms);
                     seek(ms);
                   }}
                   aria-label="Where in the chapter"
-                  aria-valuetext={`${clock(now)} of ${clock(audio.duration)}`}
+                  aria-valuetext={`${clock(at)} of ${clock(audio.duration)}`}
                   className="h-1 w-24 cursor-pointer accent-(--speech) sm:w-40"
                 />
                 <span>{clock(audio.duration)}</span>
@@ -730,15 +754,22 @@ export function ReadAlong({
       {open && (
         <p className="mb-5 type-ui-caption text-ink-muted">
           Read by{" "}
-          <button
-            type="button"
-            popoverTarget="narrator-card"
-            aria-haspopup="dialog"
-            className="underline decoration-rule-strong underline-offset-2 hover:text-ink focus-visible:outline-2 focus-visible:outline-focus"
-          >
-            {audio.narrator}
-          </button>{" "}
-          (public domain), from openbible.com. Tap a verse number to hear it.
+          {audio.narrator === "Bob Souer" ? (
+            <button
+              type="button"
+              popoverTarget="narrator-card"
+              aria-haspopup="dialog"
+              className="underline decoration-rule-strong underline-offset-2 hover:text-ink focus-visible:outline-2 focus-visible:outline-focus"
+            >
+              {audio.narrator}
+            </button>
+          ) : (
+            audio.narrator
+          )}
+          {audio.source
+            ? `, from ${audio.source}.`
+            : " (public domain), from openbible.com."}{" "}
+          Tap a verse number to hear it.
         </p>
       )}
       {open && audio.narrator === "Bob Souer" && <NarratorCard />}

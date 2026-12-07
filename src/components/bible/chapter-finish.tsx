@@ -142,7 +142,8 @@ export function ChapterFinish({
 
   function goNext(play: boolean) {
     if (!next) return;
-    if (play) sessionStorage.setItem(AUTOSTART_KEY, "1");
+    // the page to start on, so an ask no player takes up goes stale
+    if (play) sessionStorage.setItem(AUTOSTART_KEY, next.href);
     // the page left stays mounted, hidden, for going back: don't leave a
     // countdown in it to fire again on return
     setFinish(null);

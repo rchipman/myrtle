@@ -70,7 +70,8 @@ export function VerseMenu({
   /** "Genesis 1". */
   title: string;
   /** The chapter has a reading to play (the BSB's). */
-  listen: boolean;
+  /** The versions with a reading of this chapter. */
+  listen: string[];
 }) {
   const progress = useProgress();
   const marks = progress
@@ -318,7 +319,7 @@ export function VerseMenu({
       ? `${title}:${picked.from}`
       : `${title}:${picked.from}–${picked.to}`;
   if (!picked || dragging) return null;
-  const canPlay = listen && readTranslation() === "BSB";
+  const canPlay = listen.includes(readTranslation());
   const reading = !!document.querySelector('[aria-label="Chapter reading"]');
   return (
     <div

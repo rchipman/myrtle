@@ -1,7 +1,9 @@
 /**
- * The read-along timings of a chapter of the BSB: when each word of Bob
- * Souer's public-domain reading is spoken (scripts/audio/align.py). The
- * reading itself streams from openbible.com; nothing is hosted here.
+ * The read-along timings of a chapter: when each word of a public-domain
+ * reading is spoken (scripts/audio/align.py). The BSB is Bob Souer's, from
+ * openbible.com; the KJV is a LibriVox reading, one file a chapter with a
+ * spoken intro, so its timings carry the window to play. The readings stream
+ * from their sites; nothing is hosted here.
  */
 import "server-only";
 import { existsSync, readFileSync } from "node:fs";
@@ -10,6 +12,12 @@ import { join } from "node:path";
 export type ChapterAudio = {
   src: string;
   narrator: string;
+  /** Where it comes from, when not openbible.com ("LibriVox (public domain)"). */
+  source?: string;
+  /** The chapter's window in the file, in ms, when the file holds more. */
+  start?: number;
+  end?: number;
+  /** How long the chapter's reading is, in ms (end - start, when windowed). */
   duration: number;
   /** Each verse: start and end in ms, and its words as [from, to) offsets
    * into the verse's text with their start and end in ms. */
@@ -24,8 +32,15 @@ export type ChapterAudio = {
 export function chapterAudio(
   osis: string,
   chapter: number,
+  version: "BSB" | "KJV" = "BSB",
 ): ChapterAudio | undefined {
-  const file = join(process.cwd(), "data/audio/bsb", osis, `${chapter}.json`);
+  const file = join(
+    process.cwd(),
+    "data/audio",
+    version.toLowerCase(),
+    osis,
+    `${chapter}.json`,
+  );
   if (!existsSync(file)) return undefined;
   return JSON.parse(readFileSync(file, "utf8")) as ChapterAudio;
 }

@@ -232,8 +232,7 @@ export default async function Page({
         <ChapterMentions texts={texts} scope={scope}>
           {TRANSLATIONS.map((t, i) => {
             const { blocks, views } = texts[i];
-            const audio =
-              t.id === "BSB" ? chapterAudio(book.osis, chapter) : undefined;
+            const audio = chapterAudio(book.osis, chapter, t.id);
             return (
               <ReadingSurface key={t.id}>
                 <div
@@ -287,7 +286,9 @@ export default async function Page({
           book={id}
           chapter={chapter}
           title={title}
-          listen={!!chapterAudio(book.osis, chapter)}
+          listen={TRANSLATIONS.flatMap((t) =>
+            chapterAudio(book.osis, chapter, t.id) ? [t.id] : [],
+          )}
         />
         <ChapterDone
           test={test}

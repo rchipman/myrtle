@@ -36,7 +36,7 @@ export const autoplayOn = () => {
   }
 };
 
-/** Set just before moving on, so the next chapter's player starts itself. */
+/** Set just before moving on to the next chapter's path, so its player starts itself. */
 export const AUTOSTART_KEY = "myrtle:autostart";
 
 /** Seconds before the next chapter starts, unless the reader acts. */
