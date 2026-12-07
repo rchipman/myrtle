@@ -303,7 +303,7 @@ html .tr-pair[data-pick="KJV"] [data-tr="BSB"] {
   transition: background-color 150ms;
 }
 .then-now-chip:hover,
-.then-now-chip:has(+ .then-now-pop + :popover-open) {
+.then-now-chip:has(+ :popover-open) {
   background: var(--surface-sunken);
   text-decoration-color: var(--ink);
 }
@@ -341,7 +341,7 @@ html .tr-pair[data-pick="KJV"] [data-tr="BSB"] {
   transition: background-color 150ms;
 }
 .mention-chip:hover,
-.mention-chip:has(+ .then-now-pop + :popover-open) {
+.mention-chip:has(+ :popover-open) {
   background: var(--surface-sunken);
   text-decoration-color: var(--ink);
 }
@@ -351,57 +351,23 @@ html .tr-pair[data-pick="KJV"] [data-tr="BSB"] {
   }
 }
 
-/* The hover card: on screens with a pointer, hovering a chip (or tabbing to
- * it) shows its card beside the word, where CSS anchor positioning is
- * supported. Clicking opens the same card as a context sheet (below), and the
- * hover card steps aside while the sheet is open. */
+/* The hover card beside a chip, on screens with a pointer. Portaled to
+ * <body> and placed in JS (below the word, above it when there is more room,
+ * inside the screen at the sides), and it stays open while the pointer is on
+ * it. See src/components/myrtle/chip-hover-card.tsx. */
 .then-now-pop {
-  display: none;
+  display: block;
   position: fixed;
   z-index: 60;
-  width: min(20rem, calc(100vw - 2rem));
+  width: min(20rem, calc(100vw - 1rem));
   text-align: left;
-  pointer-events: none;
 }
-/* A hover card with something to press (the date card's "Another") stays
- * open while the pointer is on it, and a bridge over the gap keeps it open
- * on the way there from the chip, above or below. */
-.then-now-pop-live {
-  pointer-events: auto;
-}
-.then-now-pop-live::before {
+/* A bridge over the gap to the chip, so the pointer can cross to the card. */
+.then-now-pop::before {
   content: "";
   position: absolute;
-  inset: -0.625rem 0;
+  inset: -0.5rem 0;
   z-index: -1;
-}
-@supports (position-area: block-end) {
-  @media (hover: hover) {
-    :is(.then-now-chip, .mention-chip):is(:hover, :focus-visible)
-      + .then-now-pop:not(:has(+ :popover-open)),
-    .then-now-pop-live:hover:not(:has(+ :popover-open)) {
-      display: block;
-    }
-  }
-  .then-now-pop {
-    inset: auto;
-    margin: 0.375rem 0;
-    position-area: block-end span-inline-end;
-    position-try-fallbacks:
-      flip-inline,
-      --then-now-below,
-      flip-block,
-      flip-block flip-inline,
-      --then-now-above;
-  }
-}
-@position-try --then-now-below {
-  position-area: block-end span-all;
-  justify-self: center;
-}
-@position-try --then-now-above {
-  position-area: block-start span-all;
-  justify-self: center;
 }
 
 /* ---------- Context sheets ----------

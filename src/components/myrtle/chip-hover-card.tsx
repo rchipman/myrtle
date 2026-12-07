@@ -1,0 +1,190 @@
+"use client";
+
+import {
+  useCallback,
+  useEffect,
+  useLayoutEffect,
+  useRef,
+  useState,
+  type ReactNode,
+} from "react";
+import { createPortal } from "react-dom";
+
+/** Gap between the chip and its card, and the least space kept from the screen's edge. */
+const GAP = 6;
+const EDGE = 8;
+/** How long the card waits after the pointer leaves, so it can cross the gap. */
+const HIDE_AFTER = 150;
+
+/**
+ * The hover card beside a chip (Then & Now, mention, date), on screens with a
+ * pointer: shown while the chip is hovered or keyboard-focused, and kept open
+ * while the pointer is on the card itself, so its links and buttons can be
+ * pressed. Portaled to <body>, so no parent's overflow, transform or stacking
+ * can clip it, and placed in JS: below the chip, above it if there is more
+ * room there, and kept inside the screen at the sides. Pressing the chip opens
+ * the full card as a sheet (its popover, `popId`), and this one steps aside.
+ */
+export function ChipHoverCard({
+  popId,
+  children,
+}: {
+  /** The sheet the chip opens; the chip is the button whose popovertarget is this. */
+  popId: string;
+  children: ReactNode;
+}) {
+  const [open, setOpen] = useState(false);
+  const [at, setAt] = useState<{ left: number; top: number } | null>(null);
+  const card = useRef<HTMLSpanElement>(null);
+  const chip = useRef<HTMLElement | null>(null);
+  const timer = useRef<number | undefined>(undefined);
+
+  const cancel = () => window.clearTimeout(timer.current);
+  const show = useCallback(() => {
+    cancel();
+    const sheet = document.getElementById(popId);
+    if (sheet?.matches(":popover-open")) return;
+    setOpen(true);
+  }, [popId]);
+  const close = useCallback(() => {
+    cancel();
+    setOpen(false);
+    setAt(null);
+  }, []);
+  // After a pause, unless the pointer is back on the chip or on the card.
+  const hide = useCallback(() => {
+    cancel();
+    timer.current = window.setTimeout(() => {
+      if (chip.current?.matches(":hover") || card.current?.matches(":hover"))
+        return;
+      close();
+    }, HIDE_AFTER);
+  }, [close]);
+
+  useEffect(() => {
+    const el = document.querySelector<HTMLElement>(
+      `[popovertarget="${CSS.escape(popId)}"]`,
+    );
+    chip.current = el;
+    if (!el) return;
+    const hover = window.matchMedia("(hover: hover)");
+    const enter = () => hover.matches && show();
+    const leave = () => hide();
+    const focus = () => el.matches(":focus-visible") && show();
+    // Focus moving into the card (its "Another") keeps it open.
+    const blur = (e: FocusEvent) => {
+      if (!card.current?.contains(e.relatedTarget as Node | null)) hide();
+    };
+    const press = () => close();
+    const sheet = document.getElementById(popId);
+    const toggled = () => sheet?.matches(":popover-open") && close();
+    el.addEventListener("pointerenter", enter);
+    el.addEventListener("pointerleave", leave);
+    el.addEventListener("focus", focus);
+    el.addEventListener("blur", blur);
+    el.addEventListener("pointerdown", press);
+    sheet?.addEventListener("toggle", toggled);
+    return () => {
+      el.removeEventListener("pointerenter", enter);
+      el.removeEventListener("pointerleave", leave);
+      el.removeEventListener("focus", focus);
+      el.removeEventListener("blur", blur);
+      el.removeEventListener("pointerdown", press);
+      sheet?.removeEventListener("toggle", toggled);
+      cancel();
+    };
+  }, [popId, show, hide, close]);
+
+  // Escape closes it; scrolling and resizing move it with the chip.
+  useEffect(() => {
+    if (!open) return;
+    const key = (e: KeyboardEvent) => e.key === "Escape" && close();
+    const move = () => setAt(place(chip.current, card.current));
+    document.addEventListener("keydown", key);
+    window.addEventListener("scroll", move, { capture: true, passive: true });
+    window.addEventListener("resize", move);
+    return () => {
+      document.removeEventListener("keydown", key);
+      window.removeEventListener("scroll", move, { capture: true });
+      window.removeEventListener("resize", move);
+    };
+  }, [open, close]);
+
+  // Measure before paint, so it never shows in the wrong place. The card's own
+  // listeners are native: React's enter and leave events are worked out over
+  // the React tree, which a portal does not match.
+  useLayoutEffect(() => {
+    const el = card.current;
+    if (!open || !el) return;
+    setAt(place(chip.current, el));
+    const enter = () => cancel();
+    const leave = () => hide();
+    el.addEventListener("pointerenter", enter);
+    el.addEventListener("pointerleave", leave);
+    return () => {
+      el.removeEventListener("pointerenter", enter);
+      el.removeEventListener("pointerleave", leave);
+    };
+  }, [open, hide]);
+
+  if (!open) return null;
+  return createPortal(
+    <span
+      ref={card}
+      aria-hidden
+      className="then-now-pop rounded-lg border border-rule bg-surface-raised p-3 font-ui text-sm text-ink shadow-raised"
+      style={
+        at
+          ? { left: at.left, top: at.top }
+          : { left: 0, top: 0, visibility: "hidden" }
+      }
+    >
+      {children}
+    </span>,
+    document.body,
+  );
+}
+
+/**
+ * Where the card goes: under the chip's first line, starting at its left
+ * edge; above the chip instead when it does not fit below and there is more
+ * room above; never past the screen's sides, top or bottom.
+ */
+export function place(
+  chip: HTMLElement | null,
+  card: HTMLElement | null,
+): { left: number; top: number } | null {
+  if (!chip || !card) return null;
+  const lines = chip.getClientRects();
+  const first = lines[0] ?? chip.getBoundingClientRect();
+  const last = lines[lines.length - 1] ?? first;
+  const w = card.offsetWidth;
+  const h = card.offsetHeight;
+  const vw = document.documentElement.clientWidth;
+  const vh = window.innerHeight;
+  return position(
+    { left: first.left, top: first.top, bottom: last.bottom },
+    { w, h },
+    { w: vw, h: vh },
+  );
+}
+
+/** The placement itself, pure, so it can be tested. */
+export function position(
+  chip: { left: number; top: number; bottom: number },
+  card: { w: number; h: number },
+  view: { w: number; h: number },
+): { left: number; top: number } {
+  const below = chip.bottom + GAP;
+  const above = chip.top - GAP - card.h;
+  const fitsBelow = below + card.h <= view.h - EDGE;
+  const roomAbove = chip.top - EDGE;
+  const roomBelow = view.h - EDGE - chip.bottom;
+  let top = fitsBelow || roomBelow >= roomAbove ? below : above;
+  top = Math.min(Math.max(top, EDGE), Math.max(EDGE, view.h - EDGE - card.h));
+  const left = Math.min(
+    Math.max(chip.left, EDGE),
+    Math.max(EDGE, view.w - EDGE - card.w),
+  );
+  return { left, top };
+}

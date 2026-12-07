@@ -1,9 +1,10 @@
-import { useId, type CSSProperties, type ReactNode } from "react";
+import { useId, type ReactNode } from "react";
 import { CalendarDays } from "lucide-react";
 import { findDates, yearsAgo } from "@/lib/then-now";
 import { eventsAround } from "@/lib/world-events";
 import { SheetClose } from "./then-now-chip";
 import { AroundThisTime } from "./around-this-time";
+import { ChipHoverCard } from "./chip-hover-card";
 
 const count = (n: number) => n.toLocaleString("en");
 
@@ -31,7 +32,6 @@ export function DateChip({
   popId: string;
   now?: number;
 }) {
-  const anchor = `--${popId}`;
   const { era, near, far } = yearsAgo(text, now);
   const events = eventsAround(text, popId);
   // h: the sheet's heading id; none for the hover card, which has no close button
@@ -68,7 +68,6 @@ export function DateChip({
         popoverTarget={popId}
         aria-haspopup="dialog"
         className="then-now-chip"
-        style={{ anchorName: anchor } as CSSProperties}
       >
         {text}
         <CalendarDays
@@ -78,14 +77,7 @@ export function DateChip({
         />
         <span className="sr-only"> (date)</span>
       </button>
-      {/* not inert, unlike the other chips' hover cards: "Another" is pressed here */}
-      <span
-        aria-hidden
-        className="then-now-pop then-now-pop-live rounded-lg border border-rule bg-surface-raised p-3 font-ui text-sm text-ink shadow-raised"
-        style={{ positionAnchor: anchor } as CSSProperties}
-      >
-        {card()}
-      </span>
+      <ChipHoverCard popId={popId}>{card()}</ChipHoverCard>
       <span
         id={popId}
         popover="auto"

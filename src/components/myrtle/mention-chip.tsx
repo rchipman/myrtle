@@ -1,11 +1,11 @@
 import Link from "next/link";
-import type { CSSProperties } from "react";
 import { ArrowRight } from "lucide-react";
 import type { EntityView } from "./entity-chip";
 import { Portrait } from "./portrait";
 import { OriginalName, SayName } from "./say-name";
 import { SheetClose } from "./then-now-chip";
 import { KIND_LABEL } from "@/lib/entity-kind";
+import { ChipHoverCard } from "./chip-hover-card";
 
 /** An entity as a mention card shows it; `key` is its glossary anchor. */
 export type MentionView = EntityView & {
@@ -37,7 +37,6 @@ export function MentionChip({
   /** Unique on the page. */
   popId: string;
 }) {
-  const anchor = `--${popId}`;
   const card = (h?: string) => (
     <>
       <span className="flex items-start gap-3">
@@ -97,18 +96,10 @@ export function MentionChip({
         aria-haspopup="dialog"
         data-mention={view.key}
         className="mention-chip"
-        style={{ anchorName: anchor } as CSSProperties}
       >
         {text}
       </button>
-      <span
-        aria-hidden
-        inert
-        className="then-now-pop rounded-lg border border-rule bg-surface-raised p-3 font-ui text-sm text-ink shadow-raised"
-        style={{ positionAnchor: anchor } as CSSProperties}
-      >
-        {card()}
-      </span>
+      <ChipHoverCard popId={popId}>{card()}</ChipHoverCard>
       <span
         id={popId}
         popover="auto"

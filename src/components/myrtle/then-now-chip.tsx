@@ -1,5 +1,4 @@
 import Link from "next/link";
-import type { CSSProperties } from "react";
 import {
   Clock,
   Coins,
@@ -12,6 +11,7 @@ import {
   X,
 } from "lucide-react";
 import { CertaintyBadge } from "./certainty-badge";
+import { ChipHoverCard } from "./chip-hover-card";
 import type { Certainty, ThenNow } from "@/lib/content/schema";
 import {
   rangeSentence,
@@ -60,9 +60,9 @@ function ModernLines({ modern }: { modern: ModernText }) {
  * small engraved glyph. Pressing it opens a popover with the modern equivalent,
  * a one-line note, the certainty badge and a link to the Reference entry.
  *
- * Built on the native Popover API, so it needs no JavaScript: the browser gives
- * click, tap, Enter/Space, Escape, light dismiss and focus order. Where CSS anchor
- * positioning is supported the popover sits by the word; elsewhere it is centred.
+ * The sheet is a native popover: the browser gives click, tap, Enter/Space,
+ * Escape, light dismiss and focus order. On screens with a pointer, hovering
+ * shows the same card beside the word (ChipHoverCard).
  */
 export function ThenNowChip({
   text,
@@ -76,7 +76,6 @@ export function ThenNowChip({
   popId: string;
 }) {
   const Icon = KIND_ICON[view.kind];
-  const anchor = `--${popId}`;
   const card = (h?: string) => (
     <>
       <span className="flex items-center gap-1.5 text-[0.6875rem] tracking-[0.12em] text-ink-muted uppercase">
@@ -113,20 +112,12 @@ export function ThenNowChip({
         aria-haspopup="dialog"
         data-then-now={view.id}
         className="then-now-chip"
-        style={{ anchorName: anchor } as CSSProperties}
       >
         {text}
         <Icon aria-hidden className="then-now-glyph" strokeWidth={1.75} />
         <span className="sr-only"> (Then and Now)</span>
       </button>
-      <span
-        aria-hidden
-        inert
-        className="then-now-pop rounded-lg border border-rule bg-surface-raised p-3 font-ui text-sm text-ink shadow-raised"
-        style={{ positionAnchor: anchor } as CSSProperties}
-      >
-        {card()}
-      </span>
+      <ChipHoverCard popId={popId}>{card()}</ChipHoverCard>
       <span
         id={popId}
         popover="auto"
