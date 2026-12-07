@@ -116,6 +116,17 @@ Research uses no more than 2 sub-agents at a time (Rob).
 - World history and church history beyond the Beyond paths (M5)
 - Culture and music (M6)
 
+## After the MVP: a roadmap page
+
+Rob, 2026-12-07: "when we finish the MVP lets plan to add a roadmap page where
+we can put the donation/ko-fi button that maps the things we cut from MVP"
+
+Once the MVP is done, a public /roadmap page lists what comes next: the
+list above, plus Worlds in Beyond (docs/plans/worlds.md). Each item has a
+line or two on what it is and why it waits. The page carries the Ko-fi
+(donation) button, so support is tied to what it pays for. The button's
+account is Rob's to set up. The page states no dates or prices.
+
 ## Needs Rob
 
 - The Vercel project and DNS for myrtle.tinyforestlabs.com.
