@@ -57,6 +57,8 @@ export type AtlasWorldEvent = {
   title: string;
   text: string;
   detail?: string;
+  /** Its picture, for the hover card. */
+  image?: { src: string; alt: string; credit: string };
   region: string;
   place: string;
   lat: number;

@@ -1154,34 +1154,95 @@ function EventPin({
   chosen: boolean;
   onChoose: () => void;
 }) {
+  const [hovered, setHovered] = useState(false);
+  /** Where the card opens, as for a place: below near the top, leftward near the right. */
+  const [at, setAt] = useState({ below: false, left: false });
   if (!shown) return null;
+  const show = (el: HTMLElement) => {
+    const r = el.getBoundingClientRect();
+    setAt({ below: r.top < 260, left: r.left > innerWidth - 320 });
+    setHovered(true);
+  };
   return (
-    <button
-      type="button"
-      onClick={onChoose}
-      aria-pressed={chosen}
-      className="group flex items-center gap-1.5 rounded-full focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus"
-    >
-      <span
-        aria-hidden
-        className={cn(
-          "block size-3 shrink-0 rotate-45 border-2 border-ink transition-transform group-hover:scale-125",
-          chosen ? "bg-ink" : "bg-gilt",
-        )}
-      />
-      {/* the title only when pointed at or chosen: a world of labels would crowd the story's own */}
-      <span
-        className={cn(
-          "rounded-sm bg-map-land/90 px-1 font-ui text-xs leading-5 whitespace-nowrap text-ink italic",
-          chosen
-            ? "not-sr-only"
-            : "sr-only group-hover:not-sr-only group-focus-visible:not-sr-only",
-        )}
+    <div className="relative">
+      <button
+        type="button"
+        onClick={() => {
+          setHovered(false);
+          onChoose();
+        }}
+        onPointerEnter={(e) =>
+          e.pointerType === "mouse" && show(e.currentTarget)
+        }
+        onPointerLeave={() => setHovered(false)}
+        onFocus={(e) => show(e.currentTarget)}
+        onBlur={() => setHovered(false)}
+        aria-pressed={chosen}
+        className="group flex items-center gap-1.5 rounded-full focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus"
       >
-        {event.title}
-        <span className="text-ink-muted not-italic"> · {event.when}</span>
-        <span className="sr-only">, elsewhere in the world</span>
-      </span>
-    </button>
+        <span
+          aria-hidden
+          className={cn(
+            "block size-3 shrink-0 rotate-45 border-2 border-ink transition-transform",
+            hovered && "scale-125",
+            chosen ? "bg-ink" : "bg-gilt",
+          )}
+        />
+        {/* the title only when pointed at or chosen: a world of labels would crowd the story's own */}
+        <span
+          className={cn(
+            "rounded-sm bg-map-land/90 px-1 font-ui text-xs leading-5 whitespace-nowrap text-ink italic",
+            chosen || hovered ? "not-sr-only" : "sr-only",
+          )}
+        >
+          {event.title}
+          <span className="sr-only">
+            , {event.when}, elsewhere in the world
+          </span>
+        </span>
+      </button>
+      {hovered && !chosen && (
+        <div
+          aria-hidden
+          className={cn(
+            "pointer-events-none absolute z-10 w-72 rounded-lg border border-rule bg-surface-raised p-3 text-left shadow-raised",
+            at.below ? "top-full mt-3" : "bottom-full mb-3",
+            at.left ? "right-0" : "-left-2",
+          )}
+        >
+          <div className="flex items-center gap-2.5">
+            {event.image ? (
+              // eslint-disable-next-line @next/next/no-img-element -- a small, fixed thumbnail
+              <img
+                src={event.image.src}
+                alt=""
+                width={44}
+                height={44}
+                className="size-11 shrink-0 rounded-md border border-rule object-cover"
+              />
+            ) : (
+              <span className="grid size-11 shrink-0 place-items-center rounded-md border border-rule bg-gilt/15 text-ink-muted">
+                <Globe2 className="size-5" strokeWidth={1.75} />
+              </span>
+            )}
+            <div className="min-w-0">
+              <p className="type-ui-overline text-ink-muted">
+                {event.when} · {event.region}
+              </p>
+              <p className="font-reading text-lg leading-tight text-ink">
+                {event.title}
+              </p>
+            </div>
+          </div>
+          <p className="mt-2 line-clamp-3 type-ui-caption text-ink">
+            {event.text}
+          </p>
+          <p className="mt-2 type-ui-caption text-ink-muted">
+            Elsewhere in the world
+            {event.image && <> · Picture: {event.image.credit}</>}
+          </p>
+        </div>
+      )}
+    </div>
   );
 }

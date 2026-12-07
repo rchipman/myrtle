@@ -626,6 +626,8 @@ export const WorldEvent = z.object({
    * claim's sources. The date card shows only claim.text.
    */
   detail: z.string().min(40).max(900).optional(),
+  /** Its picture on the Atlas card: a photo of the site or object, or an old painting, openly licensed. */
+  image: z.lazy(() => BookArtImage).optional(),
   status: Status,
 });
 export type WorldEvent = z.infer<typeof WorldEvent>;
@@ -1077,7 +1079,7 @@ export const BookArtImage = z.object({
   src: z
     .string()
     .regex(
-      /^\/art\/(?:books|chapters|paths|ideas|facts)\/[a-z0-9/_-]+\.(?:webp|png|jpe?g|avif)$/,
+      /^\/art\/(?:books|chapters|paths|ideas|facts|world)\/[a-z0-9/_-]+\.(?:webp|png|jpe?g|avif)$/,
       'src is a path under public/, like "/art/books/ruth/hero.webp"',
     ),
   alt: z.string().trim().min(1, "alt text must not be empty"),

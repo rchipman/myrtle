@@ -127,6 +127,9 @@ export function atlasWorldEvents(): AtlasWorldEvent[] {
       title: e.title,
       text: e.claim.text,
       ...(e.detail && { detail: e.detail }),
+      ...(e.image && {
+        image: { src: e.image.src, alt: e.image.alt, credit: e.image.credit },
+      }),
       region: e.region,
       place: e.location.place,
       lat: e.location.lat,
