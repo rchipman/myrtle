@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
-import { issueUrl } from "@/lib/feedback";
+import { FEEDBACK_EMAIL, feedbackMailto, issueUrl } from "@/lib/feedback";
 
 export const metadata: Metadata = { title: "Report a problem" };
 
@@ -10,7 +10,8 @@ const BUTTON =
 
 /**
  * Corrections go to GitHub issues (lib/feedback.ts), through two forms in
- * .github/ISSUE_TEMPLATE. GitHub asks for a free account to post.
+ * .github/ISSUE_TEMPLATE. GitHub asks for a free account to post, so
+ * there's an email address too.
  */
 export default function Page() {
   return (
@@ -34,9 +35,21 @@ export default function Page() {
       </div>
       <p className="max-w-prose font-ui text-sm text-ink-muted">
         Both open a short form on GitHub, where reports are public so others can
-        see what has been raised. Posting needs a free GitHub account. It helps
-        to say which page, quote the words, and name a source if you have one.
-        See{" "}
+        see what has been raised. Posting needs a free GitHub account.
+      </p>
+      <p className="max-w-prose font-ui text-sm text-ink-muted">
+        No GitHub account? Email us at{" "}
+        <a
+          href={feedbackMailto()}
+          className="text-ink underline decoration-rule-strong underline-offset-4 hover:decoration-ink"
+        >
+          {FEEDBACK_EMAIL}
+        </a>
+        . Emails stay private.
+      </p>
+      <p className="max-w-prose font-ui text-sm text-ink-muted">
+        Either way, it helps to say which page, quote the words, and name a
+        source if you have one. See{" "}
         <Link
           href="/about/how-we-built-this"
           className="text-ink underline decoration-rule-strong underline-offset-4 hover:decoration-ink"
