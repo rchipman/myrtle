@@ -180,6 +180,7 @@ export function JourneyDetail({
   step,
   playing,
   heading,
+  ruled,
   onChoose,
   onStep,
   onPlay,
@@ -188,6 +189,8 @@ export function JourneyDetail({
   step: number | null;
   playing: boolean;
   heading: React.RefObject<HTMLHeadingElement | null>;
+  /** The powers whose borders hold its stops, outlined on the map. */
+  ruled?: { year: number; names: string[] };
   onChoose: (id: string) => void;
   onStep: (i: number | null) => void;
   onPlay: () => void;
@@ -233,6 +236,7 @@ export function JourneyDetail({
       <p className="mt-(--space-2) font-reading text-[1.0625rem] leading-relaxed text-ink">
         {j.summary}
       </p>
+      {!!ruled?.names.length && <PowersOfTheDay {...ruled} />}
       <div
         role="group"
         aria-label="Step through the journey"
@@ -468,6 +472,20 @@ function RuledBy({ year, names }: { year: number; names: string[] }) {
   );
 }
 
+/** The powers a story's places lay in, as the map outlines them. */
+function PowersOfTheDay({ year, names }: { year: number; names: string[] }) {
+  const when = year < 0 ? `about ${-year} BC` : `about AD ${year}`;
+  return (
+    <p className="mt-(--space-3) type-ui-caption text-ink">
+      <span className="text-ink-muted">Outlined on the map, {when}: </span>
+      {names.join(", ")}{" "}
+      <span className="text-ink-muted">
+        (borders approximate, from Cliopatria)
+      </span>
+    </p>
+  );
+}
+
 function Back({ label, onBack }: { label: string; onBack: () => void }) {
   return (
     <button
@@ -486,11 +504,14 @@ export function MomentDetail({
   moment: m,
   places,
   heading,
+  ruled,
   onChoose,
 }: {
   moment: AtlasMoment;
   places: AtlasPlace[];
   heading: React.RefObject<HTMLHeadingElement | null>;
+  /** The powers whose borders hold its places, outlined on the map. */
+  ruled?: { year: number; names: string[] };
   onChoose: (id: string) => void;
 }) {
   const era = ERAS.find((e) => e.id === m.era)?.label;
@@ -539,6 +560,7 @@ export function MomentDetail({
           No one can put this one on a map.
         </p>
       )}
+      {!!ruled?.names.length && <PowersOfTheDay {...ruled} />}
       <Link
         href={m.href}
         className="mt-(--space-4) inline-flex items-center gap-1 type-ui-caption text-ink underline decoration-rule-strong underline-offset-4 hover:decoration-ink"

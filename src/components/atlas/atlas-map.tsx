@@ -39,6 +39,7 @@ import {
   PlaceList,
 } from "./atlas-panel";
 import {
+  POWER_TINTS,
   CREDIT,
   NO_ROUTE,
   addPatterns,
@@ -137,6 +138,15 @@ export function AtlasMap({
   /** The powers each world event names, loaded with the world events. */
   const [realmsOf, setRealmsOf] = useState<EventBorders | null>(null);
   const realmLines = useRef<GeoJSON.FeatureCollection>(NO_ROUTE);
+  /** The era's power under the pointer, for its hover card. */
+  const [power, setPower] = useState<{
+    name: string;
+    tone: number;
+    x: number;
+    y: number;
+    /** Near the map's right edge: the card goes to the pointer's left. */
+    flip: boolean;
+  } | null>(null);
   /** The world event pointed at, whose powers are outlined. */
   const [pointed, setPointed] = useState<string | null>(null);
   const realms = useRef(new Map<EraId, GeoJSON.FeatureCollection>());
@@ -538,25 +548,55 @@ export function AtlasMap({
     };
   }, [world, realmsOf]);
 
-  // Outline the powers of the event pointed at, or else of the chosen one.
+  // The Bible's own story shown (a moment pointed at, the journey, the
+  // chosen moment): the powers whose borders, in the era's year, hold its
+  // places. Where the borders reach none of them (Canaan before the
+  // kingdoms), nothing is outlined.
+  const story = useMemo(() => {
+    if (!realm || realm.era !== era) return null;
+    const peek = moments.find((m) => m.id === preview);
+    const spots: [number, number][] = trip
+      ? trip.stops.map((s) => [s.lon, s.lat])
+      : (peek ?? beat)
+        ? pinned
+            .filter((p) => (peek ?? beat)!.places.includes(p.id))
+            .map((p) => [p.at.lon, p.at.lat])
+        : [];
+    if (!spots.length) return null;
+    const names = [
+      ...new Set(spots.flatMap((at) => rulersAt(realm.features, at))),
+    ];
+    return {
+      year: realm.year,
+      names,
+      features: realm.features.filter(
+        (f) => !f.properties.label && names.includes(f.properties.name),
+      ),
+    };
+  }, [realm, era, moments, preview, trip, beat, pinned]);
+
+  // Outline the powers of the world event pointed at, or else of the chosen
+  // one, or else of the story shown.
   const outlined = world ? (pointed ?? eventId) : null;
   useEffect(() => {
     const own = outlined ? (realmsOf?.events[outlined] ?? []) : [];
     const data: GeoJSON.FeatureCollection = {
       type: "FeatureCollection",
-      features: own.flatMap((r) => {
-        const geometry = realmsOf?.shapes[r.shape];
-        return geometry
-          ? [{ type: "Feature", properties: { name: r.name }, geometry }]
-          : [];
-      }),
+      features: own.length
+        ? own.flatMap((r) => {
+            const geometry = realmsOf?.shapes[r.shape];
+            return geometry
+              ? [{ type: "Feature", properties: { name: r.name }, geometry }]
+              : [];
+          })
+        : ((story?.features ?? []) as GeoJSON.Feature[]),
     };
     realmLines.current = data;
     if (!ready) return;
     (map.current?.getSource("realms") as GeoJSONSource | undefined)?.setData(
       data,
     );
-  }, [outlined, realmsOf, ready]);
+  }, [outlined, realmsOf, story, ready]);
 
   // Labels: show as many as fit, busiest places first, the chosen one always.
   const placeLabels = useCallback(() => {
@@ -756,6 +796,35 @@ export function AtlasMap({
         setFocus(start);
       }
 
+      // An era's power under a mouse pointer deepens and gets its card.
+      let hot: string | null = null;
+      const cool = () => {
+        if (hot)
+          m.setFeatureState({ source: "empires", id: hot }, { hover: false });
+        hot = null;
+      };
+      m.on("mousemove", "empires", (e) => {
+        const f = e.features?.[0];
+        const name = f?.properties?.name as string | undefined;
+        if (!f || !name) return;
+        if (hot !== name) {
+          cool();
+          hot = name;
+          m.setFeatureState({ source: "empires", id: name }, { hover: true });
+        }
+        setPower({
+          name,
+          tone: Number(f.properties.tone ?? 0),
+          x: e.point.x,
+          y: e.point.y,
+          flip: e.point.x > m.getContainer().clientWidth - 280,
+        });
+      });
+      m.on("mouseleave", "empires", () => {
+        cool();
+        setPower(null);
+      });
+
       // The theme can change while the map is open.
       observer = watchTheme(
         m,
@@ -886,6 +955,35 @@ export function AtlasMap({
           aria-label="Map of the places in the books so far"
         />
       </div>
+      {power && realm?.era === era && (
+        // the era's power under the pointer: a mouse-only aid, the places'
+        // cards say who ruled them for everyone
+        <div
+          aria-hidden
+          className="pointer-events-none absolute z-10 w-max max-w-64 rounded-lg border border-rule bg-surface-raised px-3 py-2 shadow-raised"
+          style={{
+            top: power.y + 16,
+            ...(power.flip
+              ? { right: `calc(100% - ${power.x - 16}px)` }
+              : { left: power.x + 16 }),
+          }}
+        >
+          <p className="flex items-center gap-2 font-reading text-base leading-snug text-ink">
+            <span
+              className="size-2.5 shrink-0 rounded-full"
+              style={{ background: POWER_TINTS.paper[power.tone] }}
+            />
+            {power.name}
+          </p>
+          <p className="mt-0.5 type-ui-caption text-ink-muted">
+            Its borders{" "}
+            {realm.year < 0
+              ? `about ${-realm.year} BC`
+              : `about AD ${realm.year}`}
+            , approximate
+          </p>
+        </div>
+      )}
       {failed && (
         <p className="absolute inset-x-0 top-1/3 z-10 mx-auto max-w-sm rounded-md bg-surface-raised p-4 text-center type-ui-body text-ink-muted shadow-raised">
           The map could not load. The places are all in the list.
@@ -1029,6 +1127,7 @@ export function AtlasMap({
             step={step}
             playing={playing}
             heading={heading}
+            ruled={story ?? undefined}
             onChoose={choose}
             onStep={userStep}
             onPlay={togglePlay}
@@ -1038,6 +1137,7 @@ export function AtlasMap({
             moment={beat}
             places={places}
             heading={heading}
+            ruled={story ?? undefined}
             onChoose={choose}
           />
         ) : null}

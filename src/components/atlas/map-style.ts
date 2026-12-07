@@ -37,6 +37,20 @@ const mix = (a: Rgb, b: Rgb, t: number): Rgb => [
  * darker than the land in both themes, ruled with fine hatching like an old
  * chart, so land and water never read alike.
  */
+/**
+ * The washes the powers take, by tone (scripts/assets/borders.ts gives
+ * neighbours different tones): ochre, sage, madder and slate, as an old
+ * printed atlas tints its empires. Lighter on Ink, so they read on the dark.
+ */
+export const POWER_TINTS = {
+  paper: ["#b8863b", "#6f8a5a", "#a0524a", "#4f6a86"],
+  ink: ["#d9b26a", "#9dba86", "#d08a80", "#8eaacb"],
+} as const;
+const tint = (dark: boolean): ExpressionSpecification => {
+  const t = POWER_TINTS[dark ? "ink" : "paper"];
+  return ["match", ["get", "tone"], 1, t[1], 2, t[2], 3, t[3], t[0]];
+};
+
 function themeColors() {
   const probe = document.createElement("span");
   document.body.append(probe);
@@ -161,6 +175,8 @@ export function mapStyle(
         type: "geojson",
         data: empires,
         attribution: BORDERS_CREDIT,
+        // a power is one feature per era: its name keys its hover state
+        promoteId: "name",
       },
       realms: { type: "geojson", data: realms, attribution: BORDERS_CREDIT },
     },
@@ -218,17 +234,19 @@ export function mapStyle(
         },
       },
       {
-        // empires as washes of ink, neighbours in different strengths
+        // empires as tinted washes, neighbours in different tints; the
+        // one pointed at deepens
         id: "empires",
         type: "fill",
         source: "empires",
         filter: ["!", ["has", "label"]],
         paint: {
-          "fill-color": c.ink,
+          "fill-color": tint(c.dark),
           "fill-opacity": [
-            "*",
-            c.dark ? 0.7 : 1,
-            ["match", ["get", "tone"], 1, 0.09, 2, 0.05, 3, 0.12, 0.03],
+            "case",
+            ["boolean", ["feature-state", "hover"], false],
+            c.dark ? 0.3 : 0.32,
+            c.dark ? 0.14 : 0.16,
           ],
         },
       },
@@ -240,9 +258,9 @@ export function mapStyle(
         filter: ["!", ["has", "label"]],
         layout: { "line-join": "round" },
         paint: {
-          "line-color": c.ink,
-          "line-width": 1,
-          "line-opacity": 0.45,
+          "line-color": tint(c.dark),
+          "line-width": 1.1,
+          "line-opacity": 0.85,
           "line-dasharray": [4, 2],
         },
       },
