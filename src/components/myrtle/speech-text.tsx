@@ -18,6 +18,11 @@ export function SpeechText({
       <span key={i} className="speech-divine" data-who={s.who}>
         {s.text}
       </span>
+    ) : s.said ? (
+      // dialogue, in the reader's chosen style (Reading Settings)
+      <span key={i} className="dialogue">
+        {s.text}
+      </span>
     ) : (
       s.text
     ),

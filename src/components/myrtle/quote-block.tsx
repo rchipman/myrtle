@@ -3,7 +3,7 @@
 import { useState } from "react";
 import type { Translation } from "@/lib/content/schema";
 import { cn } from "@/lib/cn";
-import { hasSpeech, type SpeechSegment } from "@/lib/speech";
+import { hasDivine, type SpeechSegment } from "@/lib/speech";
 import { SPEECH_LEGEND, SpeechText } from "./speech-text";
 import { VerseLink, VerseRule } from "./verse-rule";
 import { TranslationSwitch, useTranslation } from "./translation-switch";
@@ -88,7 +88,7 @@ export function QuoteBlock({
             className="ml-auto"
           />
         )}
-        {versions.some((v) => hasSpeech(v.segments)) && (
+        {versions.some((v) => hasDivine(v.segments)) && (
           <span className="basis-full">{SPEECH_LEGEND}</span>
         )}
       </figcaption>

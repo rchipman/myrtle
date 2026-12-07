@@ -383,6 +383,7 @@ export function ChapterPanel({
         words: links.words,
         ...(links.god && { god: links.god.verses }),
         ...(links.map && { map: links.map.name }),
+        ...(links.pictures.length > 0 && { pictures: links.pictures }),
         book: links.bookId,
         chapter: links.chapter,
       }}

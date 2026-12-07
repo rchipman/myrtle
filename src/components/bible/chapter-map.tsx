@@ -2,9 +2,13 @@
 
 import "maplibre-gl/dist/maplibre-gl.css";
 import type { Map as MlMap } from "maplibre-gl";
+import Image from "next/image";
 import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
-import { ArrowRight, Map as MapIcon, X } from "lucide-react";
+import { ArrowRight, Image as Picture, Map as MapIcon, X } from "lucide-react";
+import type { BookArtImage } from "@/lib/content/schema";
+import { cn } from "@/lib/cn";
+import { sourceName } from "@/components/myrtle/outside-picture";
 import { useReaderPanel } from "./reader-shell";
 import {
   addBookLayers,
@@ -64,6 +68,10 @@ export function ChapterMap({
   const ask = panel?.map ?? null;
   const open = Boolean(ask);
   const focus = ask?.focus ?? null;
+  // while listening, a picture over the map; the last stays to fade out
+  const picture = panel?.picture ?? null;
+  const [last, setLast] = useState<BookArtImage | null>(null);
+  if (picture && picture !== last) setLast(picture);
   const [data, setData] = useState<AtlasBook | null>(null);
   const [failed, setFailed] = useState(false);
   const box = useRef<HTMLDivElement>(null);
@@ -171,9 +179,13 @@ export function ChapterMap({
       className="hidden shrink-0 border-t border-rule bg-surface-raised lg:block"
     >
       <header className="flex items-center gap-2 py-1 pr-1.5 pl-5">
-        <MapIcon aria-hidden className="size-4 shrink-0 text-ink-muted" />
+        {picture ? (
+          <Picture aria-hidden className="size-4 shrink-0 text-ink-muted" />
+        ) : (
+          <MapIcon aria-hidden className="size-4 shrink-0 text-ink-muted" />
+        )}
         <h2 className="min-w-0 flex-1 truncate type-ui-label text-ink">
-          On the map
+          {picture ? "The scene" : "On the map"}
         </h2>
         <Link
           href={atlasBookHref(book, chapter, focus ?? undefined)}
@@ -185,7 +197,7 @@ export function ChapterMap({
         <button
           type="button"
           onClick={panel?.closeMap}
-          aria-label="Close the map"
+          aria-label={picture ? "Close the picture and map" : "Close the map"}
           className="grid size-8 place-items-center rounded-full text-ink-muted hover:bg-ink/5 hover:text-ink focus-visible:outline-2 focus-visible:outline-focus"
         >
           <X aria-hidden className="size-4" />
@@ -205,6 +217,42 @@ export function ChapterMap({
               ? "The map could not load."
               : "This chapter names no place we can pin. The faint dots are the places named before it."}
           </p>
+        )}
+        {last && (
+          <figure
+            aria-hidden={!picture}
+            className={cn(
+              "absolute inset-0 overflow-hidden bg-surface-sunken transition-opacity duration-700 ease-in-out motion-reduce:transition-none",
+              picture ? "opacity-100" : "pointer-events-none opacity-0",
+            )}
+          >
+            <Image
+              key={last.src}
+              src={last.src}
+              alt={last.alt}
+              fill
+              sizes="(min-width: 80rem) 24rem, 22rem"
+              style={{
+                objectPosition: `${(last.focus?.[0] ?? 0.5) * 100}% ${(last.focus?.[1] ?? 0.5) * 100}%`,
+              }}
+              className="follow-in object-cover"
+            />
+            <figcaption className="absolute inset-x-0 bottom-0 bg-linear-to-t from-black/75 to-transparent px-3 pt-6 pb-2 type-ui-caption text-white/90">
+              <span className="line-clamp-2">{last.title}.</span>
+              <span className="text-white/75">
+                {last.credit}, via{" "}
+                <a
+                  href={last.sourceUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  tabIndex={picture ? undefined : -1}
+                  className="underline decoration-white/50 underline-offset-2 hover:decoration-white"
+                >
+                  {sourceName(last.sourceUrl)}
+                </a>
+              </span>
+            </figcaption>
+          </figure>
         )}
       </div>
     </section>

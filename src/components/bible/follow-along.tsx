@@ -12,6 +12,7 @@ import { NOW_VERSE, type NowVerse } from "@/lib/now-verse";
 import type {
   ChapterEvent,
   ChapterLink,
+  ChapterPicture,
   ChapterScene,
   ChapterWord,
 } from "@/lib/content/chapter-links";
@@ -38,6 +39,8 @@ export type FollowData = {
   god?: number[];
   /** The chapter's main place, for when nothing nearer is named. */
   map?: string;
+  /** Pictures for listening, over their verses. */
+  pictures?: ChapterPicture[];
   book: string;
   chapter: number;
 };
@@ -118,7 +121,9 @@ export function FollowAlong({
           ))}
         </div>
       )}
-      {following && <Following data={data} v={now.v} />}
+      {following && (
+        <Following data={data} v={now.v} listening={now.source === "audio"} />
+      )}
       <div hidden={following}>{children}</div>
     </>
   );
@@ -127,7 +132,16 @@ export function FollowAlong({
 const upTo = (xs: number[], from: number, v: number) =>
   xs.some((x) => x >= from && x <= v);
 
-function Following({ data, v }: { data: FollowData; v: number }) {
+function Following({
+  data,
+  v,
+  listening,
+}: {
+  data: FollowData;
+  v: number;
+  /** The read-along is reading aloud (not a tapped verse). */
+  listening: boolean;
+}) {
   const scene = data.scenes.find((s) => s.from <= v && v <= s.to) ?? {
     from: v,
     to: v,
@@ -150,17 +164,28 @@ function Following({ data, v }: { data: FollowData; v: number }) {
     scene.place?.name ?? event?.place ?? placeNamed?.name ?? data.map;
   const whereId = scene.place?.id ?? (event ? undefined : placeNamed?.id);
 
-  // the map, if it's open, goes where the story is
+  // the map, if it's open, goes where the story is; while listening it opens
+  // by itself, and over a picture's verses gives way to the picture
   const focus = event?.id ?? whereId;
+  const picture = listening
+    ? data.pictures?.find((p) => p.from <= v && v <= p.to)?.image
+    : undefined;
+  const auto = listening && Boolean(focus || picture);
   useEffect(() => {
-    if (!panel?.map || !focus || panel.map.focus === focus) return;
+    if (!panel?.map && !auto) return;
+    if (panel?.map && (!focus || panel.map.focus === focus)) return;
     window.dispatchEvent(
       new CustomEvent<MapAsk>(MAP_EVENT, {
-        detail: { focus },
+        detail: { focus, auto: !panel?.map },
         cancelable: true,
       }),
     );
-  }, [focus, panel?.map]);
+  }, [focus, panel?.map, auto]);
+  const setPicture = panel?.setPicture;
+  useEffect(() => {
+    setPicture?.(picture ?? null);
+  }, [picture, setPicture]);
+  useEffect(() => () => setPicture?.(null), [setPicture]);
 
   const cast = data.people.filter(
     (p) => upTo(p.verses, scene.from, v) || scene.cast?.includes(p.id),

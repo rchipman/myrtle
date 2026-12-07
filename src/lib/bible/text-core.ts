@@ -2,7 +2,7 @@
  * Bible text lookup shared by the app (via ./text, server-only) and the validator
  * scripts (which run under plain Node and can't import "server-only").
  */
-import { readFileSync } from "node:fs";
+import { existsSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import type { Translation } from "@/lib/content/schema";
 import { expandRef, parseRef, type ParsedRef, type VerseId } from "./reference";
@@ -11,9 +11,12 @@ import {
   hasSpeech,
   speechSegments,
   wjQuoteRanges,
+  type SpeechRange,
   type SpeechSegment,
   type SpeechSpan,
 } from "../speech";
+import { speechByVerse, type SpeechFile } from "../speech-tags";
+import { BOOK_BY_OSIS, bookSlug } from "./books";
 
 export type ChapterData = {
   translation: Translation;
@@ -125,8 +128,79 @@ export function quoteSegments(q: {
         getPassage(q.translation, parsed).filter((v) => !v.omitted),
       ),
     );
+  // what the reader shows: the chapter's tagged dialogue, God's in gold
+  if (parsed)
+    ranges.push(...taggedQuoteRanges(q.text, getPassage("BSB", parsed)));
   const segments = speechSegments(q.text, ranges);
   return hasSpeech(segments) ? segments : undefined;
+}
+
+/**
+ * The chapter's tagged dialogue (content/speech/, as the reader sets it:
+ * src/lib/content/bible-chapter.ts) found in a quote of its verses: each
+ * spoken run of a verse is looked for in the quote, in order, so an excerpt
+ * keeps what it kept. Runs of God's words carry `who: "god"`; the rest are
+ * dialogue.
+ */
+function taggedQuoteRanges(
+  text: string,
+  verses: Array<VerseId & { text: string }>,
+): SpeechRange[] {
+  const out: SpeechRange[] = [];
+  const files = new Map<string, SpeechFile | null>();
+  const bodies = new Map<string, Map<number, number>>();
+  let from = 0;
+  for (const verse of verses) {
+    const key = `${verse.book} ${verse.chapter}`;
+    if (!files.has(key)) {
+      const info = BOOK_BY_OSIS.get(verse.book);
+      const file =
+        info &&
+        join(
+          process.cwd(),
+          "content/speech",
+          bookSlug(info),
+          `${verse.chapter}.json`,
+        );
+      files.set(
+        key,
+        file && existsSync(file)
+          ? (JSON.parse(readFileSync(file, "utf8")) as SpeechFile)
+          : null,
+      );
+      const ch = getChapter("BSB", verse.book, verse.chapter);
+      bodies.set(key, new Map(ch.verses.map((v) => [v.v, v.text.length])));
+    }
+    const file = files.get(key);
+    if (!file) continue;
+    const said = speechByVerse(
+      file.quotes,
+      bodies.get(key)!,
+      () => undefined,
+    ).get(verse.verse);
+    // innermost quotes first (speechByVerse), each looked for from where
+    // this verse's runs may start, so a quote inside a quote is found too
+    let reach = from;
+    for (const s of said ?? []) {
+      // the run with its quotation marks, as the reader sets it; else its
+      // words alone (an excerpt may cut the marks)
+      const whole = verse.text.slice(s.start, s.end);
+      const words = whole.replace(/^[\s“‘]+|[\s”’]+$/g, "");
+      if (!words) continue;
+      let run = whole;
+      let at = text.indexOf(run, from);
+      if (at < 0) at = text.indexOf((run = words), from);
+      if (at < 0) continue;
+      out.push({
+        ...(s.divine && { who: s.divine }),
+        start: at,
+        end: at + run.length,
+      });
+      reach = Math.max(reach, at + run.length);
+    }
+    from = reach;
+  }
+  return out;
 }
 
 /**

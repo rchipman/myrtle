@@ -10,6 +10,7 @@ import { join } from "node:path";
 import type { Issue } from "../../src/lib/content/load";
 import { lintProse } from "../../src/lib/content/style";
 import { cueVerses, type CueFile } from "../../src/lib/cues";
+import { BookArtImage } from "../../src/lib/content/schema";
 
 const json = <T>(file: string) => JSON.parse(readFileSync(file, "utf8")) as T;
 
@@ -90,6 +91,25 @@ export function checkCues(root = process.cwd()): Issue[] {
               level: x.level,
             });
         });
+      });
+      // pictures for listening: in the chapter, in order, each on disk and credited
+      let after = 0;
+      cueFile.pictures?.forEach((p, i) => {
+        const path = `pictures.${i}`;
+        const bad = (message: string) =>
+          issues.push({ file, path, message, level: "error" });
+        const verses = cueVerses(p.at);
+        if (!verses?.length || verses.some((v) => v < 1 || v > last))
+          return bad(`verses "${p.at}" are not in the chapter (1-${last})`);
+        if (verses[0] <= after) bad("pictures run in order and don't overlap");
+        after = verses.at(-1)!;
+        const parsed = BookArtImage.safeParse(p.image);
+        if (!parsed.success)
+          return bad(
+            `the image doesn't read: ${parsed.error.issues[0]?.message}`,
+          );
+        if (!existsSync(join(root, "public", p.image.src)))
+          bad(`no file at public${p.image.src}`);
       });
       if (cueFile.scenes?.length && next !== last + 1)
         issues.push({

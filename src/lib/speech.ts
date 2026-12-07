@@ -16,10 +16,12 @@ export type Speaker = (typeof SPEAKERS)[number];
 
 /** Authored: `text` is an exact excerpt of the quote it belongs to. */
 export type SpeechSpan = { who: Speaker; text: string };
-/** A [start, end) character range of a text and who speaks it. */
-export type SpeechRange = { who: Speaker; start: number; end: number };
-/** A run of text, spoken by God or Jesus when `who` is set. */
-export type SpeechSegment = { text: string; who?: Speaker };
+/** A [start, end) character range of a text and who speaks it: God or Jesus,
+ * or (no `who`) anyone else, set as dialogue. */
+export type SpeechRange = { who?: Speaker; start: number; end: number };
+/** A run of text: spoken by God or Jesus when `who` is set, by someone else
+ * when `said` (Rob, 2026-12-07: a quote sets dialogue as the reader does). */
+export type SpeechSegment = { text: string; who?: Speaker; said?: true };
 
 /**
  * Where each authored span sits in `text`. A span is looked for after the
@@ -52,16 +54,25 @@ export function speechSegments(
   text: string,
   ranges: readonly SpeechRange[],
 ): SpeechSegment[] {
-  const who: Array<Speaker | undefined> = new Array(text.length);
+  // the first range to claim a character keeps it
+  const owner: Array<SpeechRange | undefined> = new Array(text.length);
   for (const r of ranges)
     for (let i = Math.max(0, r.start); i < Math.min(text.length, r.end); i++)
-      who[i] ??= r.who;
+      owner[i] ??= r;
+  const kind = (r?: SpeechRange) => (r ? (r.who ?? "said") : "");
   const out: SpeechSegment[] = [];
   for (let i = 0; i < text.length;) {
     let j = i + 1;
-    while (j < text.length && who[j] === who[i]) j++;
+    while (j < text.length && kind(owner[j]) === kind(owner[i])) j++;
     const piece = text.slice(i, j);
-    out.push(who[i] ? { text: piece, who: who[i] } : { text: piece });
+    const r = owner[i];
+    out.push(
+      !r
+        ? { text: piece }
+        : r.who
+          ? { text: piece, who: r.who }
+          : { text: piece, said: true },
+    );
     i = j;
   }
   return out;
@@ -69,6 +80,9 @@ export function speechSegments(
 
 /** Whether any segment is spoken. */
 export const hasSpeech = (segments: readonly SpeechSegment[] | undefined) =>
+  !!segments?.some((s) => s.who || s.said);
+/** Whether any segment is God's or Jesus's (the gold legend is for these). */
+export const hasDivine = (segments: readonly SpeechSegment[] | undefined) =>
   !!segments?.some((s) => s.who);
 
 // ---------- Words of Jesus in a quote ----------

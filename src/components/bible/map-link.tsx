@@ -3,7 +3,11 @@
 import Link from "next/link";
 
 /** What a "On the map" link asks for: a place (index id) or a key event. */
-export type MapAsk = { focus?: string };
+export type MapAsk = {
+  focus?: string;
+  /** Asked by the read-along, not the reader: not if the reader closed the map. */
+  auto?: boolean;
+};
 export const MAP_EVENT = "myrtle:map";
 /** Wide enough for the mini-map beside the text; narrower goes to the Atlas. */
 const WIDE = "(min-width: 1024px)";

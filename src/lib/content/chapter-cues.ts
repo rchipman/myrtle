@@ -48,6 +48,7 @@ export function chapterCues(
   byVerse: Record<number, string>;
   things: ChapterThing[];
   scenes: NonNullable<CueFile["scenes"]>;
+  pictures: NonNullable<CueFile["pictures"]>;
 } {
   const byVerse: Record<number, string> = {};
   const things: ChapterThing[] = [];
@@ -61,5 +62,10 @@ export function chapterCues(
     }
     for (const v of verses) byVerse[v] ??= key;
   }
-  return { byVerse, things, scenes: file?.scenes ?? [] };
+  return {
+    byVerse,
+    things,
+    scenes: file?.scenes ?? [],
+    pictures: file?.pictures ?? [],
+  };
 }

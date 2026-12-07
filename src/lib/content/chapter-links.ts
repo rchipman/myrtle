@@ -22,6 +22,7 @@ import type { LocatorPlace } from "@/components/myrtle/chart-locator";
 import { getPortrait, nameStandInKind, standIn } from "@/lib/art";
 import { allScenes } from "@/lib/scenes";
 import { chapterArt } from "@/lib/chapter-art";
+import { SHOW_DRAFTS } from "@/lib/drafts";
 import { tagged } from "./bible-chapter";
 import { chapterCues, type ChapterThing } from "./chapter-cues";
 import { cueVerses } from "@/lib/cues";
@@ -106,6 +107,9 @@ export type ChapterScene = {
   notes?: { from: number; text: string }[];
 };
 
+/** A picture the listening dock shows over a run of verses. */
+export type ChapterPicture = { from: number; to: number; image: BookArtImage };
+
 export type ChapterLinks = {
   /** The book's Myrtle id and the chapter, for the map ("genesis", 4). */
   bookId: string;
@@ -132,6 +136,8 @@ export type ChapterLinks = {
   things: ChapterThing[];
   /** The chapter's scenes, in order, covering it. */
   scenes: ChapterScene[];
+  /** Pictures for listening, each over its verses (cue files). */
+  pictures: ChapterPicture[];
   /** What the panel turns to at each verse as the chapter is read aloud. */
   cues: Record<number, string>;
   /** The strongest cross-references out of the chapter (OpenBible.info). */
@@ -367,6 +373,12 @@ export function chapterLinks(osis: string, chapter: number): ChapterLinks {
     things: cues.things,
     cues: cues.byVerse,
     scenes,
+    pictures: cues.pictures.flatMap((p) => {
+      const vs = cueVerses(p.at);
+      return vs?.length && (p.image.status === "approved" || SHOW_DRAFTS)
+        ? [{ from: vs[0], to: vs.at(-1)!, image: p.image }]
+        : [];
+    }),
     ...(media && { media }),
     ...(map && { map }),
     bookId,

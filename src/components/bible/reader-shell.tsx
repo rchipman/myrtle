@@ -13,6 +13,7 @@
  * open, and navigates to the entry ... if the thing clicked has a map, put it
  * on the bottom right stickied in the column").
  */
+import type { BookArtImage } from "@/lib/content/schema";
 import { ArrowLeft, PanelRightClose, PanelRightOpen } from "lucide-react";
 import { MAP_EVENT, type MapAsk } from "./map-link";
 import {
@@ -65,6 +66,9 @@ type Panel = {
   /** The chapter's map at the panel's foot, and what it marks. */
   map: { focus: string | null } | null;
   closeMap: () => void;
+  /** While listening, a picture over the map (cue files' pictures). */
+  picture: BookArtImage | null;
+  setPicture: (p: BookArtImage | null) => void;
 };
 const PanelContext = createContext<Panel | null>(null);
 export const useReaderPanel = () => useContext(PanelContext);
@@ -93,6 +97,9 @@ export function ReaderShell({
   const entryBox = useRef<HTMLDivElement>(null);
   const [entry, setEntry] = useState<PanelEntry | null>(null);
   const [map, setMap] = useState<{ focus: string | null } | null>(null);
+  const [picture, setPicture] = useState<BookArtImage | null>(null);
+  /** The reader closed the map: the read-along doesn't open it again. */
+  const shut = useRef(false);
 
   /** Set while the panel opens on an entry: the entry takes the focus. */
   const quiet = useRef(false);
@@ -127,8 +134,11 @@ export function ReaderShell({
   // "On the map" links: the map docks in the panel (wide screens only)
   const onMapAsk = useEffectEvent((e: Event) => {
     e.preventDefault();
-    setMap({ focus: (e as CustomEvent<MapAsk>).detail?.focus ?? null });
-    reveal();
+    const ask = (e as CustomEvent<MapAsk>).detail;
+    if (ask?.auto && shut.current) return;
+    if (!ask?.auto) shut.current = false;
+    setMap({ focus: ask?.focus ?? null });
+    if (!ask?.auto) reveal();
   });
   useEffect(() => {
     window.addEventListener(MAP_EVENT, onMapAsk);
@@ -163,7 +173,19 @@ export function ReaderShell({
 
   return (
     <PanelContext
-      value={{ open, toggle, id, show, map, closeMap: () => setMap(null) }}
+      value={{
+        open,
+        toggle,
+        id,
+        show,
+        map,
+        closeMap: () => {
+          shut.current = true;
+          setMap(null);
+        },
+        picture,
+        setPicture,
+      }}
     >
       <div
         className={cn(

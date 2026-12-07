@@ -1,5 +1,7 @@
 /** The read-along's cues (content/books/<id>/cues/), as written: see src/lib/content/chapter-cues.ts. */
 
+import type { BookArtImage } from "@/lib/content/schema";
+
 export type CueFile = {
   cues: {
     /** Verses: "3", "1-5", "3,7-9". */
@@ -32,6 +34,14 @@ export type CueFile = {
      */
     notes?: { at: string; text: string }[];
   }[];
+  /**
+   * Pictures for listening (Rob, 2026-12-07: "if there is not a place
+   * showing a map, to have CC art/photos related to the text where the map
+   * would be (sourced of course), for immersion"): over these verses, the
+   * docked map gives way to an openly licensed painting or photo, credited
+   * where it shows. Outside them the map comes back.
+   */
+  pictures?: { at: string; image: BookArtImage }[];
 };
 
 /** "3,7-9" as [3, 7, 8, 9]; null when it does not read. */
