@@ -14,11 +14,11 @@ export function Hero({ as: Heading = "h1" }: { as?: "h1" | "h2" }) {
     <section className="grid items-center gap-x-(--space-6) gap-y-(--space-6) lg:grid-cols-12">
       <div className="lg:col-span-5">
         <Heading className="type-headline-l text-balance lg:type-headline-xl">
-          The whole story, told clearly, with the evidence shown.
+          The whole story of the Bible, in plain words.
         </Heading>
         <p className="mt-(--space-4) max-w-[32ch] type-lead text-ink-muted">
-          From Creation to the early church, with every claim labelled by how
-          sure we can be.
+          From Creation through the early church and beyond. Every claim shows
+          its sources and how sure we can be.
         </p>
         <div className="mt-(--space-6) flex flex-wrap gap-(--space-3)">
           <ButtonLink href="#path">Guide me</ButtonLink>
