@@ -7,21 +7,26 @@
       "from": [4, 72],
       "to": [4, 169],
       "text": "“I have not been in labor or given birth. I have not raised young men or brought up young women.”",
-      "checked": false
+      "checked": true,
+      "label": "the sea",
+      "note": "Poetic speech given to the sea."
     },
     {
       "id": "q2",
       "from": [12, 9],
       "to": [12, 141],
       "text": "“You shall rejoice no more, O oppressed Virgin Daughter of Sidon. Get up and cross over to Cyprus—even there you will find no rest.”",
-      "checked": false
+      "checked": true,
+      "who": "lord"
     },
     {
       "id": "q3",
       "from": [16, 0],
       "to": [16, 129],
       "text": "“Take up your harp, stroll through the city, O forgotten harlot. Make sweet melody, sing many a song, so you will be remembered.”",
-      "checked": false
+      "checked": true,
+      "label": "the song of the harlot",
+      "note": "A song quoted, not spoken by anyone present."
     }
   ]
 }

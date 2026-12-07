@@ -7,7 +7,7 @@
       "from": [1, 28],
       "to": [2, 68],
       "text": "“Heaven is My throne, and earth is My footstool. What kind of house will you build for Me? Or where will My place of repose be? Has not My hand made all these things? And so they came into being,”",
-      "checked": false,
+      "checked": true,
       "who": "lord"
     },
     {
@@ -15,7 +15,7 @@
       "from": [2, 88],
       "to": [4, 209],
       "text": "“This is the one I will esteem: he who is humble and contrite in spirit, who trembles at My word. Whoever slaughters an ox is like one who slays a man; whoever sacrifices a lamb is like one who breaks a dog’s neck; whoever presents a grain offering is like one who offers pig’s blood; whoever offers frankincense is like one who blesses an idol. Indeed, they have chosen their own ways and delighted in their abominations. So I will choose their punishment and I will bring terror upon them, because I called and no one answered, I spoke and no one listened. But they did evil in My sight and chose that in which I did not delight.”",
-      "checked": false,
+      "checked": true,
       "who": "lord"
     },
     {
@@ -23,22 +23,25 @@
       "from": [5, 56],
       "to": [5, 215],
       "text": "“Your brothers who hate you and exclude you because of My name have said, ‘Let the LORD be glorified that we may see your joy!’ But they will be put to shame.”",
-      "checked": false
+      "checked": true,
+      "who": "lord"
     },
     {
       "id": "q4",
       "from": [5, 130],
       "to": [5, 183],
       "text": "‘Let the LORD be glorified that we may see your joy!’",
-      "checked": false,
-      "within": "q3"
+      "checked": true,
+      "within": "q3",
+      "label": "your brothers who hate you",
+      "note": "Their taunt as God quotes it."
     },
     {
       "id": "q5",
       "from": [7, 0],
       "to": [9, 63],
       "text": "“Before she was in labor, she gave birth; before she was in pain, she delivered a boy. Who has heard of such as this? Who has seen such things? Can a country be born in a day or a nation be delivered in an instant? Yet as soon as Zion was in labor, she gave birth to her children. Shall I bring a baby to the point of birth and not deliver it?”",
-      "checked": false,
+      "checked": true,
       "who": "lord"
     },
     {
@@ -46,7 +49,7 @@
       "from": [9, 79],
       "to": [9, 118],
       "text": "“Or will I who deliver close the womb?”",
-      "checked": false,
+      "checked": true,
       "who": "lord"
     },
     {
@@ -54,14 +57,15 @@
       "from": [12, 32],
       "to": [13, 94],
       "text": "“I will extend peace to her like a river, and the wealth of nations like a flowing stream; you will nurse and be carried on her arm, and bounced upon her knees. As a mother comforts her son, so will I comfort you, and you will be consoled over Jerusalem.”",
-      "checked": false
+      "checked": true,
+      "who": "lord"
     },
     {
       "id": "q8",
       "from": [17, 0],
       "to": [17, 170],
       "text": "“Those who consecrate and purify themselves to enter the groves—to follow one in the center of those who eat the flesh of swine and vermin and rats—will perish together,”",
-      "checked": false,
+      "checked": true,
       "who": "lord"
     },
     {
@@ -69,7 +73,7 @@
       "from": [18, 0],
       "to": [20, 168],
       "text": "“And I, knowing their deeds and thoughts, am coming to gather all nations and tongues, and they will come and see My glory. I will establish a sign among them, and I will send survivors from among them to the nations—to Tarshish, Put, and the archers of Lud; to Tubal, Javan, and the islands far away who have not heard of My fame or seen My glory. So they will proclaim My glory among the nations. And they will bring all your brothers from all the nations as a gift to the LORD on horses and chariots and wagons, on mules and camels, to My holy mountain Jerusalem,”",
-      "checked": false,
+      "checked": true,
       "who": "lord"
     },
     {
@@ -77,7 +81,7 @@
       "from": [20, 184],
       "to": [20, 270],
       "text": "“just as the Israelites bring an offering in a clean vessel to the house of the LORD.”",
-      "checked": false,
+      "checked": true,
       "who": "lord"
     },
     {
@@ -85,7 +89,7 @@
       "from": [21, 0],
       "to": [21, 56],
       "text": "“And I will select some of them as priests and Levites,”",
-      "checked": false,
+      "checked": true,
       "who": "lord"
     },
     {
@@ -93,7 +97,7 @@
       "from": [22, 0],
       "to": [22, 90],
       "text": "“For just as the new heavens and the new earth, which I will make, will endure before Me,”",
-      "checked": false,
+      "checked": true,
       "who": "lord"
     },
     {
@@ -101,7 +105,7 @@
       "from": [22, 110],
       "to": [23, 106],
       "text": "“so your descendants and your name will endure. From one New Moon to another and from one Sabbath to another, all mankind will come to worship before Me,”",
-      "checked": false,
+      "checked": true,
       "who": "lord"
     },
     {
@@ -109,7 +113,9 @@
       "from": [24, 0],
       "to": [24, 194],
       "text": "“As they go forth, they will see the corpses of the men who have rebelled against Me; for their worm will never die, their fire will never be quenched, and they will be a horror to all mankind.”",
-      "checked": false
+      "checked": true,
+      "who": "lord",
+      "note": "Continues the LORD's words (\"rebelled against Me\")."
     }
   ]
 }

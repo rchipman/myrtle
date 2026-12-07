@@ -7,28 +7,33 @@
       "from": [4, 0],
       "to": [4, 72],
       "text": "“I will make mere lads their leaders, and children will rule over them.”",
-      "checked": false
+      "checked": true,
+      "who": "lord"
     },
     {
       "id": "q2",
       "from": [6, 56],
       "to": [6, 129],
       "text": "“You have a cloak—you be our leader! Take charge of this heap of rubble.”",
-      "checked": false
+      "checked": true,
+      "label": "a man",
+      "note": "Imagined speech in the coming collapse."
     },
     {
       "id": "q3",
       "from": [7, 31],
       "to": [7, 128],
       "text": "“I am not a healer. I have no food or clothing in my house. Do not make me leader of the people!”",
-      "checked": false
+      "checked": true,
+      "label": "his brother",
+      "note": "Imagined reply of the brother pressed to lead."
     },
     {
       "id": "q4",
       "from": [14, 74],
       "to": [15, 60],
       "text": "“You have devoured the vineyard; the plunder of the poor is in your houses. Why do you crush My people and grind the faces of the poor?”",
-      "checked": false,
+      "checked": true,
       "who": "lord"
     },
     {
@@ -36,7 +41,7 @@
       "from": [16, 20],
       "to": [17, 110],
       "text": "“Because the daughters of Zion are haughty—walking with heads held high and wanton eyes, prancing and skipping as they go, jingling the bracelets on their ankles— the Lord will bring sores on the heads of the daughters of Zion, and the LORD will make their foreheads bare.”",
-      "checked": false,
+      "checked": true,
       "who": "lord"
     }
   ]

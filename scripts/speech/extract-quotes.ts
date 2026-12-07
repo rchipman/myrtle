@@ -115,6 +115,7 @@ function extract(ch: number, verses: Verse[]): TaggedQuote[] {
   const out: TaggedQuote[] = [];
   const open: TaggedQuote[] = [];
   let n = 0;
+  const doubled = new Set<TaggedQuote>();
   const start = (v: number, at: number, depth: number) => {
     const q: TaggedQuote = {
       id: `q${++n}`,
@@ -142,7 +143,12 @@ function extract(ch: number, verses: Verse[]): TaggedQuote[] {
       if (c === "“" && open.length >= 2)
         // a third level: “…‘…“…”…’…”
         start(verse.v, i, open.length);
-      else if (c === "“") {
+      else if (c === "“" && open.length && t.slice(0, i).trim()) {
+        // mid-verse inside an open speech: words quoted in it, in double
+        // marks (Isa 57:10 “There is no hope!”); its ” closes only itself
+        start(verse.v, i, open.length);
+        doubled.add(out.at(-1)!);
+      } else if (c === "“") {
         // a new paragraph of the same speech: BSB reopens without closing
         if (open.length) {
           const ended = open.splice(0);
@@ -154,7 +160,9 @@ function extract(ch: number, verses: Verse[]): TaggedQuote[] {
           start(verse.v, i, 0);
           out.at(-1)!.goesOn = prev.id;
         } else start(verse.v, i, 0);
-      } else if (c === "”" && open.length === 3)
+      } else if (c === "”" && doubled.has(open.at(-1)!))
+        open.pop()!.to = [verse.v, i + 1];
+      else if (c === "”" && open.length === 3)
         open.pop()!.to = [verse.v, i + 1];
       else if (c === "”" && open.length) {
         while (open.length > 1) open.pop()!.to = [verse.v, i];

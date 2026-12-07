@@ -7,65 +7,79 @@
       "from": [3, 15],
       "to": [3, 77],
       "text": "“You are My Servant, Israel, in whom I will display My glory.”",
-      "checked": false
+      "checked": true,
+      "who": "lord",
+      "note": "God speaks to the Servant, as the Servant tells it."
     },
     {
       "id": "q2",
       "from": [4, 12],
       "to": [4, 153],
       "text": "“I have labored in vain, I have spent My strength in futility and vanity; yet My vindication is with the LORD, and My reward is with My God.”",
-      "checked": false
+      "checked": true,
+      "label": "the Servant",
+      "note": "The Servant speaks in the first person; who the Servant is (Israel, the prophet, the Messiah) is read differently."
     },
     {
       "id": "q3",
       "from": [6, 9],
       "to": [6, 225],
       "text": "“It is not enough for You to be My Servant, to raise up the tribes of Jacob, and to restore the protected ones of Israel. I will also make You a light for the nations, to bring My salvation to the ends of the earth.”",
-      "checked": false
+      "checked": true,
+      "who": "lord",
+      "note": "God speaks to the Servant, as the Servant tells it."
     },
     {
       "id": "q4",
       "from": [7, 135],
       "to": [7, 274],
       "text": "“Kings will see You and rise, and princes will bow down, because of the LORD, who is faithful, the Holy One of Israel, who has chosen You.”",
-      "checked": false
+      "checked": true,
+      "who": "lord"
     },
     {
       "id": "q5",
       "from": [8, 28],
       "to": [12, 100],
       "text": "“In the time of favor I will answer You, and in the day of salvation I will help You; I will keep You and appoint You to be a covenant for the people, to restore the land, to apportion its desolate inheritances, to say to the prisoners, ‘Come out,’ and to those in darkness, ‘Show yourselves.’ They will feed along the pathways, and find pasture on every barren hill. They will not hunger or thirst, nor will scorching heat or sun beat down on them. For He who has compassion on them will guide them and lead them beside springs of water. I will turn all My mountains into roads, and My highways will be raised up. Behold, they will come from far away, from the north and from the west, and from the land of Aswan.”",
-      "checked": false
+      "checked": true,
+      "who": "lord"
     },
     {
       "id": "q6",
       "from": [9, 25],
       "to": [9, 36],
       "text": "‘Come out,’",
-      "checked": false,
-      "within": "q5"
+      "checked": true,
+      "within": "q5",
+      "who": "lord",
+      "note": "Words God appoints the Servant to say; set to God, who gives them."
     },
     {
       "id": "q7",
       "from": [9, 63],
       "to": [9, 81],
       "text": "‘Show yourselves.’",
-      "checked": false,
-      "within": "q5"
+      "checked": true,
+      "within": "q5",
+      "who": "lord",
+      "note": "Words God appoints the Servant to say; set to God, who gives them."
     },
     {
       "id": "q8",
       "from": [14, 15],
       "to": [14, 69],
       "text": "“The LORD has forsaken me; the Lord has forgotten me!”",
-      "checked": false
+      "checked": true,
+      "who": "jerusalem",
+      "label": "Zion"
     },
     {
       "id": "q9",
       "from": [15, 0],
       "to": [18, 100],
       "text": "“Can a woman forget her nursing child, or lack compassion for the son of her womb? Even if she could forget, I will not forget you! Behold, I have inscribed you on the palms of My hands; your walls are ever before Me. Your builders hasten back; your destroyers and wreckers depart from you. Lift up your eyes and look around. They all gather together; they come to you. As surely as I live,”",
-      "checked": false,
+      "checked": true,
       "who": "lord"
     },
     {
@@ -73,7 +87,7 @@
       "from": [18, 120],
       "to": [21, 201],
       "text": "“you will wear them all as jewelry and put them on like a bride. For your ruined and desolate places and your ravaged land will now indeed be too small for your people, and those who devoured you will be far away. Yet the children of your bereavement will say in your hearing, ‘This place is too small for us; make room for us to live here.’ Then you will say in your heart, ‘Who has begotten these for me? I was bereaved and barren; I was exiled and rejected. So who has reared them? Look, I was left all alone, so where did they come from?’”",
-      "checked": false,
+      "checked": true,
       "who": "lord"
     },
     {
@@ -81,30 +95,37 @@
       "from": [20, 63],
       "to": [20, 127],
       "text": "‘This place is too small for us; make room for us to live here.’",
-      "checked": false,
-      "within": "q10"
+      "checked": true,
+      "within": "q10",
+      "label": "Zion's children",
+      "note": "What God says her returning children will say."
     },
     {
       "id": "q12",
       "from": [21, 33],
       "to": [21, 200],
       "text": "‘Who has begotten these for me? I was bereaved and barren; I was exiled and rejected. So who has reared them? Look, I was left all alone, so where did they come from?’",
-      "checked": false,
-      "within": "q10"
+      "checked": true,
+      "within": "q10",
+      "who": "jerusalem",
+      "label": "Zion",
+      "note": "What God says Zion will say in her heart."
     },
     {
       "id": "q13",
       "from": [22, 32],
       "to": [23, 224],
       "text": "“Behold, I will lift up My hand to the nations, and raise My banner to the peoples. They will bring your sons in their arms and carry your daughters on their shoulders. Kings will be your foster fathers, and their queens your nursing mothers. They will bow to you facedown and lick the dust at your feet. Then you will know that I am the LORD; those who hope in Me will never be put to shame.”",
-      "checked": false
+      "checked": true,
+      "who": "lord"
     },
     {
       "id": "q14",
       "from": [25, 36],
       "to": [26, 206],
       "text": "“Even the captives of the mighty will be taken away, and the plunder of the tyrant will be retrieved; I will contend with those who contend with you, and I will save your children. I will make your oppressors eat their own flesh; they will be drunk on their own blood, as with wine. Then all mankind will know that I, the LORD, am your Savior and your Redeemer, the Mighty One of Jacob.”",
-      "checked": false
+      "checked": true,
+      "who": "lord"
     }
   ]
 }

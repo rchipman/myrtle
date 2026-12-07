@@ -7,47 +7,55 @@
       "from": [4, 28],
       "to": [10, 159],
       "text": "“Tell Hezekiah that this is what the great king, the king of Assyria, says: What is the basis of this confidence of yours? You claim to have a strategy and strength for war, but these are empty words. In whom are you now trusting, that you have rebelled against me? Look now, you are trusting in Egypt, that splintered reed of a staff that will pierce the hand of anyone who leans on it. Such is Pharaoh king of Egypt to all who trust in him. But if you say to me, ‘We trust in the LORD our God,’ is He not the One whose high places and altars Hezekiah has removed, saying to Judah and Jerusalem, ‘You must worship before this altar’? Now, therefore, make a bargain with my master, the king of Assyria. I will give you two thousand horses—if you can put riders on them! For how can you repel a single officer among the least of my master’s servants when you depend on Egypt for chariots and horsemen? So now, was it apart from the LORD that I have come up against this land to destroy it? The LORD Himself said to me, ‘Go up against this land and destroy it.’”",
-      "checked": false,
-      "who": "rabshakeh"
+      "checked": true,
+      "who": "rabshakeh",
+      "note": "He speaks in the name of the king of Assyria."
     },
     {
       "id": "q2",
       "from": [7, 22],
       "to": [7, 53],
       "text": "‘We trust in the LORD our God,’",
-      "checked": false,
-      "within": "q1"
+      "checked": true,
+      "within": "q1",
+      "label": "Hezekiah's officials",
+      "note": "A reply the Rabshakeh imagines from them."
     },
     {
       "id": "q3",
       "from": [7, 154],
       "to": [7, 190],
       "text": "‘You must worship before this altar’",
-      "checked": false,
-      "within": "q1"
+      "checked": true,
+      "within": "q1",
+      "who": "hezekiah",
+      "note": "Hezekiah's command as the Rabshakeh puts it."
     },
     {
       "id": "q4",
       "from": [10, 117],
       "to": [10, 158],
       "text": "‘Go up against this land and destroy it.’",
-      "checked": false,
-      "within": "q1"
+      "checked": true,
+      "within": "q1",
+      "label": "the LORD, as the Rabshakeh claims",
+      "note": "The Rabshakeh claims God sent him; not set as God's words."
     },
     {
       "id": "q5",
       "from": [11, 54],
       "to": [11, 192],
       "text": "“Please speak to your servants in Aramaic, since we understand it. Do not speak to us in Hebrew in the hearing of the people on the wall.”",
-      "checked": false,
-      "who": "joah"
+      "checked": true,
+      "who": "eliakim",
+      "label": "Eliakim, Shebna, and Joah"
     },
     {
       "id": "q6",
       "from": [12, 27],
       "to": [12, 215],
       "text": "“Has my master sent me to speak these words only to you and your master, and not to the men sitting on the wall, who are destined with you to eat their own dung and drink their own urine?”",
-      "checked": false,
+      "checked": true,
       "who": "rabshakeh"
     },
     {
@@ -55,30 +63,37 @@
       "from": [13, 58],
       "to": [20, 129],
       "text": "“Hear the words of the great king, the king of Assyria! This is what the king says: Do not let Hezekiah deceive you, for he cannot deliver you. Do not let Hezekiah persuade you to trust in the LORD when he says, ‘The LORD will surely deliver us; this city will not be given into the hand of the king of Assyria.’ Do not listen to Hezekiah, for this is what the king of Assyria says: Make peace with me and come out to me. Then every one of you will eat from his own vine and his own fig tree, and drink water from his own cistern, until I come and take you away to a land like your own—a land of grain and new wine, a land of bread and vineyards. Do not let Hezekiah mislead you when he says, ‘The LORD will deliver us.’ Has the god of any nation ever delivered his land from the hand of the king of Assyria? Where are the gods of Hamath and Arpad? Where are the gods of Sepharvaim? Have they delivered Samaria from my hand? Who among all the gods of these lands has delivered his land from my hand? How then can the LORD deliver Jerusalem from my hand?”",
-      "checked": false
+      "checked": true,
+      "who": "rabshakeh",
+      "note": "He calls out the king of Assyria's message."
     },
     {
       "id": "q8",
       "from": [15, 68],
       "to": [15, 168],
       "text": "‘The LORD will surely deliver us; this city will not be given into the hand of the king of Assyria.’",
-      "checked": false,
-      "within": "q7"
+      "checked": true,
+      "within": "q7",
+      "who": "hezekiah",
+      "note": "As the Rabshakeh quotes him."
     },
     {
       "id": "q9",
       "from": [18, 46],
       "to": [18, 73],
       "text": "‘The LORD will deliver us.’",
-      "checked": false,
-      "within": "q7"
+      "checked": true,
+      "within": "q7",
+      "who": "hezekiah",
+      "note": "As the Rabshakeh quotes him."
     },
     {
       "id": "q10",
       "from": [21, 86],
       "to": [21, 106],
       "text": "“Do not answer him.”",
-      "checked": false
+      "checked": true,
+      "who": "hezekiah"
     }
   ]
 }

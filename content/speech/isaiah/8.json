@@ -7,7 +7,7 @@
       "from": [1, 26],
       "to": [2, 102],
       "text": "“Take a large scroll and write on it with an ordinary stylus: Maher-shalal-hash-baz. And I will appoint for Myself trustworthy witnesses—Uriah the priest and Zechariah son of Jeberekiah.”",
-      "checked": false,
+      "checked": true,
       "who": "lord"
     },
     {
@@ -15,30 +15,35 @@
       "from": [3, 105],
       "to": [4, 152],
       "text": "“Name him Maher-shalal-hash-baz. For before the boy knows how to cry ‘Father’ or ‘Mother,’ the wealth of Damascus and the plunder of Samaria will be carried off by the king of Assyria.”",
-      "checked": false
+      "checked": true,
+      "who": "lord"
     },
     {
       "id": "q3",
       "from": [4, 36],
       "to": [4, 44],
       "text": "‘Father’",
-      "checked": false,
-      "within": "q2"
+      "checked": true,
+      "within": "q2",
+      "label": "the boy",
+      "note": "A child's first words, imagined."
     },
     {
       "id": "q4",
       "from": [4, 48],
       "to": [4, 57],
       "text": "‘Mother,’",
-      "checked": false,
-      "within": "q2"
+      "checked": true,
+      "within": "q2",
+      "label": "the boy",
+      "note": "A child's first words, imagined."
     },
     {
       "id": "q5",
       "from": [6, 0],
       "to": [10, 102],
       "text": "“Because this people has rejected the gently flowing waters of Shiloah and rejoiced in Rezin and the son of Remaliah, the Lord will surely bring against them the mighty floodwaters of the Euphrates—the king of Assyria and all his pomp. It will overflow its channels and overrun its banks. It will pour into Judah, swirling and sweeping over it, reaching up to the neck; its spreading streams will cover your entire land, O Immanuel! Huddle together, O peoples, and be shattered; pay attention, all you distant lands; prepare for battle, and be shattered; prepare for battle, and be shattered! Devise a plan, but it will be thwarted; state a proposal, but it will not happen. For God is with us.”",
-      "checked": false,
+      "checked": true,
       "who": "lord"
     },
     {
@@ -46,7 +51,8 @@
       "from": [12, 0],
       "to": [15, 96],
       "text": "“Do not call conspiracy everything these people regard as conspiracy. Do not fear what they fear; do not live in dread. The LORD of Hosts is the One you shall regard as holy. Only He should be feared; only He should be dreaded. And He will be a sanctuary—but to both houses of Israel a stone of stumbling and a rock of offense, to the dwellers of Jerusalem a trap and a snare. Many will stumble over these; they will fall and be broken; they will be ensnared and captured.”",
-      "checked": false
+      "checked": true,
+      "who": "lord"
     }
   ]
 }

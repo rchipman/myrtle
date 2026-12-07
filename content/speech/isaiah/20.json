@@ -7,14 +7,15 @@
       "from": [2, 64],
       "to": [2, 138],
       "text": "“Go, remove the sackcloth from your waist and the sandals from your feet.”",
-      "checked": false
+      "checked": true,
+      "who": "lord"
     },
     {
       "id": "q2",
       "from": [3, 20],
       "to": [6, 201],
       "text": "“Just as My servant Isaiah has gone naked and barefoot for three years as a sign and omen against Egypt and Cush, so the king of Assyria will lead away the captives of Egypt and the exiles of Cush, young and old alike, naked and barefoot, with bared buttocks—to Egypt’s shame. Those who made Cush their hope and Egypt their boast will be dismayed and ashamed. And on that day the dwellers of this coastland will say, ‘See what has happened to our source of hope, those to whom we fled for help and deliverance from the king of Assyria! How then can we escape?’”",
-      "checked": false,
+      "checked": true,
       "who": "lord"
     },
     {
@@ -22,8 +23,10 @@
       "from": [6, 57],
       "to": [6, 200],
       "text": "‘See what has happened to our source of hope, those to whom we fled for help and deliverance from the king of Assyria! How then can we escape?’",
-      "checked": false,
-      "within": "q2"
+      "checked": true,
+      "within": "q2",
+      "label": "the dwellers of this coastland",
+      "note": "What the coastland people will say, in God's words."
     }
   ]
 }

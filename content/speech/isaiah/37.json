@@ -7,51 +7,61 @@
       "from": [3, 13],
       "to": [4, 268],
       "text": "“This is what Hezekiah says: Today is a day of distress, rebuke, and disgrace; for children have come to the point of birth, but there is no strength to deliver them. Perhaps the LORD your God will hear the words of the Rabshakeh, whom his master the king of Assyria has sent to defy the living God, and He will rebuke him for the words that the LORD your God has heard. Therefore lift up a prayer for the remnant that still survives.”",
-      "checked": false
+      "checked": true,
+      "who": "hezekiah",
+      "note": "His message, carried by his officials to Isaiah."
     },
     {
       "id": "q2",
       "from": [6, 13],
       "to": [7, 138],
       "text": "“Tell your master that this is what the LORD says: ‘Do not be afraid of the words you have heard, with which the servants of the king of Assyria have blasphemed Me. Behold, I will put a spirit in him so that he will hear a rumor and return to his own land, where I will cause him to fall by the sword.’”",
-      "checked": false
+      "checked": true,
+      "who": "isaiah"
     },
     {
       "id": "q3",
       "from": [6, 64],
       "to": [7, 137],
       "text": "‘Do not be afraid of the words you have heard, with which the servants of the king of Assyria have blasphemed Me. Behold, I will put a spirit in him so that he will hear a rumor and return to his own land, where I will cause him to fall by the sword.’",
-      "checked": false,
-      "within": "q2"
+      "checked": true,
+      "within": "q2",
+      "who": "lord"
     },
     {
       "id": "q4",
       "from": [9, 61],
       "to": [9, 99],
       "text": "“He has set out to fight against you.”",
-      "checked": false
+      "checked": true,
+      "label": "a report",
+      "note": "News brought to Sennacherib about Tirhakah."
     },
     {
       "id": "q5",
       "from": [10, 0],
       "to": [13, 68],
       "text": "“Give this message to Hezekiah king of Judah: ‘Do not let your God, in whom you trust, deceive you by saying that Jerusalem will not be delivered into the hand of the king of Assyria. Surely you have heard what the kings of Assyria have done to all the other countries, devoting them to destruction. Will you then be spared? Did the gods of the nations destroyed by my fathers rescue those nations—the gods of Gozan, Haran, and Rezeph, and of the people of Eden in Telassar? Where are the kings of Hamath, Arpad, Sepharvaim, Hena, and Ivvah?’”",
-      "checked": false
+      "checked": true,
+      "who": "sennacherib",
+      "note": "His instructions to the messengers."
     },
     {
       "id": "q6",
       "from": [10, 46],
       "to": [13, 67],
       "text": "‘Do not let your God, in whom you trust, deceive you by saying that Jerusalem will not be delivered into the hand of the king of Assyria. Surely you have heard what the kings of Assyria have done to all the other countries, devoting them to destruction. Will you then be spared? Did the gods of the nations destroyed by my fathers rescue those nations—the gods of Gozan, Haran, and Rezeph, and of the people of Eden in Telassar? Where are the kings of Hamath, Arpad, Sepharvaim, Hena, and Ivvah?’",
-      "checked": false,
-      "within": "q5"
+      "checked": true,
+      "within": "q5",
+      "who": "sennacherib",
+      "note": "His message to Hezekiah, also sent as a letter (v14)."
     },
     {
       "id": "q7",
       "from": [16, 0],
       "to": [20, 128],
       "text": "“O LORD of Hosts, God of Israel, enthroned above the cherubim, You alone are God over all the kingdoms of the earth. You made the heavens and the earth. Incline Your ear, O LORD, and hear; open Your eyes, O LORD, and see. Listen to all the words that Sennacherib has sent to defy the living God. Truly, O LORD, the kings of Assyria have laid waste all these countries and their lands. They have cast their gods into the fire and destroyed them, for they were not gods, but only wood and stone—the work of human hands. And now, O LORD our God, save us from his hand, so that all the kingdoms of the earth may know that You alone, O LORD, are God.”",
-      "checked": false,
+      "checked": true,
       "who": "hezekiah"
     },
     {
@@ -59,30 +69,35 @@
       "from": [21, 52],
       "to": [35, 92],
       "text": "“This is what the LORD, the God of Israel, says: Because you have prayed to Me concerning Sennacherib king of Assyria, this is the word that the LORD has spoken against him: ‘The Virgin Daughter of Zion despises you and mocks you; the Daughter of Jerusalem shakes her head behind you. Whom have you taunted and blasphemed? Against whom have you raised your voice and lifted your eyes in pride? Against the Holy One of Israel! Through your servants you have taunted the Lord, and you have said: “With my many chariots I have ascended to the heights of the mountains, to the remote peaks of Lebanon. I have cut down its tallest cedars, the finest of its cypresses. I have reached its farthest heights, the densest of its forests. I have dug wells and drunk foreign waters. With the soles of my feet I have dried up all the streams of Egypt.” Have you not heard? Long ago I ordained it; in days of old I planned it. Now I have brought it to pass, that you should crush fortified cities into piles of rubble. Therefore their inhabitants, devoid of power, are dismayed and ashamed. They are like plants in the field, tender green shoots, grass on the rooftops, scorched before it is grown. But I know your sitting down, your going out and coming in, and your raging against Me. Because your rage and arrogance against Me have reached My ears, I will put My hook in your nose and My bit in your mouth; I will send you back the way you came.’ And this will be a sign to you, O Hezekiah: This year you will eat what grows on its own, and in the second year what springs from the same. But in the third year you will sow and reap; you will plant vineyards and eat their fruit. And the surviving remnant of the house of Judah will again take root below and bear fruit above. For a remnant will go forth from Jerusalem, and survivors from Mount Zion. The zeal of the LORD of Hosts will accomplish this. So this is what the LORD says about the king of Assyria: ‘He will not enter this city or shoot an arrow into it. He will not come before it with a shield or build up a siege ramp against it. He will go back the way he came, and he will not enter this city,’ declares the LORD. ‘I will defend this city and save it for My own sake and for the sake of My servant David.’”",
-      "checked": false
+      "checked": true,
+      "who": "lord",
+      "note": "Isaiah sends it, but the message is the word of the LORD."
     },
     {
       "id": "q9",
       "from": [22, 55],
       "to": [29, 162],
       "text": "‘The Virgin Daughter of Zion despises you and mocks you; the Daughter of Jerusalem shakes her head behind you. Whom have you taunted and blasphemed? Against whom have you raised your voice and lifted your eyes in pride? Against the Holy One of Israel! Through your servants you have taunted the Lord, and you have said: “With my many chariots I have ascended to the heights of the mountains, to the remote peaks of Lebanon. I have cut down its tallest cedars, the finest of its cypresses. I have reached its farthest heights, the densest of its forests. I have dug wells and drunk foreign waters. With the soles of my feet I have dried up all the streams of Egypt.” Have you not heard? Long ago I ordained it; in days of old I planned it. Now I have brought it to pass, that you should crush fortified cities into piles of rubble. Therefore their inhabitants, devoid of power, are dismayed and ashamed. They are like plants in the field, tender green shoots, grass on the rooftops, scorched before it is grown. But I know your sitting down, your going out and coming in, and your raging against Me. Because your rage and arrogance against Me have reached My ears, I will put My hook in your nose and My bit in your mouth; I will send you back the way you came.’",
-      "checked": false,
-      "within": "q8"
+      "checked": true,
+      "within": "q8",
+      "who": "lord"
     },
     {
       "id": "q10",
       "from": [24, 68],
       "to": [25, 111],
       "text": "“With my many chariots I have ascended to the heights of the mountains, to the remote peaks of Lebanon. I have cut down its tallest cedars, the finest of its cypresses. I have reached its farthest heights, the densest of its forests. I have dug wells and drunk foreign waters. With the soles of my feet I have dried up all the streams of Egypt.”",
-      "checked": false,
-      "within": "q9"
+      "checked": true,
+      "within": "q9",
+      "who": "sennacherib",
+      "note": "His boast as God quotes it back to him."
     },
     {
       "id": "q11",
       "from": [33, 57],
       "to": [34, 66],
       "text": "‘He will not enter this city or shoot an arrow into it. He will not come before it with a shield or build up a siege ramp against it. He will go back the way he came, and he will not enter this city,’",
-      "checked": false,
+      "checked": true,
       "within": "q8",
       "who": "lord"
     },
@@ -91,8 +106,9 @@
       "from": [35, 0],
       "to": [35, 91],
       "text": "‘I will defend this city and save it for My own sake and for the sake of My servant David.’",
-      "checked": false,
-      "within": "q8"
+      "checked": true,
+      "within": "q8",
+      "who": "lord"
     }
   ]
 }
