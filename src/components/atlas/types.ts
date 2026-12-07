@@ -100,3 +100,69 @@ export type AtlasPower = {
   /** Every source its lines cite, once each. */
   sources: { title: string; url: string }[];
 };
+
+/** A book in the Atlas's "Follow a book" chooser. */
+export type AtlasBookRef = {
+  id: string;
+  name: string;
+  chapters: number;
+  /** Its key events on the map so far (content/books/<id>/map.json). */
+  events: number;
+  /** Myrtle has the book's own pages (a deck, a book card). */
+  ours: boolean;
+};
+
+/** A place a book names, located by the index of names. */
+export type AtlasBookPlace = {
+  /** The index of names' id. */
+  id: string;
+  name: string;
+  lat: number;
+  lon: number;
+  confidence: LocationConfidence;
+  brief?: string;
+  /** Our own place (content/places), where we wrote one. */
+  ours?: string;
+  /** The verses that name it, by chapter. */
+  verses: Record<number, number[]>;
+};
+
+/** A key event in a book, pinned where it happened. */
+export type AtlasBookEvent = {
+  id: string;
+  title: string;
+  kind:
+    | "battle"
+    | "crossing"
+    | "covenant"
+    | "miracle"
+    | "meeting"
+    | "birth"
+    | "death"
+    | "journey"
+    | "other";
+  text: string;
+  ref: string;
+  /** The reference written out (Exodus 14:21–31). */
+  refLabel: string;
+  chapter: number;
+  /** The index of names' place, where it has one. */
+  place?: string;
+  /** Where the pin goes, by name. */
+  name: string;
+  lat: number;
+  lon: number;
+  confidence: LocationConfidence;
+};
+
+/** One book to follow on the Atlas (/atlas/book/<id>). */
+export type AtlasBook = {
+  id: string;
+  osis: string;
+  name: string;
+  chapters: number;
+  /** Each chapter's first heading in the BSB, "" where it has none. */
+  heads: string[];
+  places: AtlasBookPlace[];
+  events: AtlasBookEvent[];
+};

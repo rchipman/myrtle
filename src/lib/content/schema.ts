@@ -643,6 +643,53 @@ export const WorldEventList = z.object({
 });
 
 /**
+ * A key event in one book, pinned on the Atlas's "Follow a book" view
+ * (content/books/<id>/map.json): a battle, a crossing, a covenant, a death.
+ * What happens is the text's own account, so it cites the verses, not a
+ * source; its chapter is the ref's.
+ */
+export const BookMapEvent = z.object({
+  id: Id,
+  /** A short headline, sentence case: "Israel crosses the sea". */
+  title: z.string().min(5).max(70),
+  kind: z.enum([
+    "battle",
+    "crossing",
+    "covenant",
+    "miracle",
+    "meeting",
+    "birth",
+    "death",
+    "journey",
+    "other",
+  ]),
+  /** Where it is told: "Exod 14:21-31". */
+  ref: Ref,
+  /** One sentence on what happens, from the text. */
+  text: z.string().min(20).max(240),
+  /**
+   * Its pin: a place in the index of names (data/names/entities.json, by id),
+   * or a spot of its own where the place isn't in the index or the event was
+   * somewhere between two.
+   */
+  place: z.string().min(1).optional(),
+  location: z
+    .object({
+      name: z.string().min(2).max(60),
+      lat: z.number().min(-90).max(90),
+      lon: z.number().min(-180).max(180),
+      confidence: z.enum(["certain", "likely", "uncertain"]),
+    })
+    .optional(),
+  status: Status,
+});
+export type BookMapEvent = z.infer<typeof BookMapEvent>;
+export const BookMap = z.object({
+  $comment: z.string().optional(),
+  events: z.array(BookMapEvent).min(1),
+});
+
+/**
  * A power on the Atlas's borders (an empire, kingdom or people), as
  * Cliopatria names it: the short card a reader opens from an era's map or a
  * world event. Every line is a sourced claim, kept to a sentence or two.

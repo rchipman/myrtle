@@ -1,11 +1,13 @@
 import Link from "next/link";
-import { ArrowRight } from "lucide-react";
+import { ArrowRight, MapPin } from "lucide-react";
+import { MapLink } from "@/components/bible/map-link";
 import type { EntityView } from "./entity-chip";
 import { Portrait } from "./portrait";
 import { OriginalName, SayName } from "./say-name";
 import { SheetClose } from "./then-now-chip";
 import { KIND_LABEL } from "@/lib/entity-kind";
 import { ChipHoverCard } from "./chip-hover-card";
+import { MentionButton } from "./mention-button";
 
 /** An entity as a mention card shows it; `key` is its glossary anchor. */
 export type MentionView = EntityView & {
@@ -14,11 +16,15 @@ export type MentionView = EntityView & {
   label?: string;
   /** Whether it has a glossary entry to link to (default yes). */
   glossary?: boolean;
+  /** A place in the reader: the Atlas following the book at this chapter, and the place's index id. */
+  map?: { href: string; focus: string };
 };
 
 /**
  * A name in the prose (a person, place, object or concept the idea is
- * tagged with) with a dashed underline. Pressing it opens a small card: the
+ * tagged with) with a dashed underline. Hovering shows a small card; in the
+ * Bible reader on a wide screen, pressing it opens the same card as an entry
+ * in the side panel. Elsewhere pressing it opens the card as a sheet: the
  * portrait (or the medallion initial), what it is, the name, one line about
  * it and a link to its glossary entry.
  *
@@ -77,6 +83,16 @@ export function MentionChip({
           <ArrowRight aria-hidden className="size-3.5" />
         </Link>
       )}
+      {view.map && (
+        <MapLink
+          href={view.map.href}
+          focus={view.map.focus}
+          className="mt-1.5 flex w-fit items-center gap-1 font-medium underline decoration-rule-strong underline-offset-2 hover:decoration-ink"
+        >
+          <MapPin aria-hidden className="size-3.5" />
+          On the map
+        </MapLink>
+      )}
       {view.dive && (
         <Link
           href={`/deep-dives/${view.dive}`}
@@ -90,15 +106,14 @@ export function MentionChip({
   );
   return (
     <>
-      <button
-        type="button"
-        popoverTarget={popId}
-        aria-haspopup="dialog"
-        data-mention={view.key}
-        className="mention-chip"
+      <MentionButton
+        popId={popId}
+        mention={view.key}
+        entry={card()}
+        map={view.map?.focus}
       >
         {text}
-      </button>
+      </MentionButton>
       <ChipHoverCard popId={popId}>{card()}</ChipHoverCard>
       <span
         id={popId}

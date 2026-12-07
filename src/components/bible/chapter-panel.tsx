@@ -2,6 +2,9 @@ import { ImageIcon, MapPin } from "lucide-react";
 import Link from "next/link";
 import type { ReactNode } from "react";
 import { ChartLocator } from "@/components/myrtle/chart-locator";
+import { MapLink } from "@/components/bible/map-link";
+import { atlasBookHref } from "@/lib/atlas-href";
+import { formatRef } from "@/lib/bible/reference";
 import { OutsidePicture } from "@/components/myrtle/outside-picture";
 import { Portrait } from "@/components/myrtle/portrait";
 import { SceneVignette } from "@/components/myrtle/scene";
@@ -320,15 +323,43 @@ export function ChapterPanel({ links }: { links: ChapterLinks }) {
           <Cast members={links.people} />
         </Section>
       )}
+      {links.events.length > 0 && (
+        <Section title="On the map">
+          <ul className="space-y-3">
+            {links.events.map((e) => (
+              <li key={e.id}>
+                <MapLink
+                  href={atlasBookHref(links.bookId, links.chapter, e.id)}
+                  focus={e.id}
+                  className="inline-flex items-center gap-1.5 font-reading text-base text-ink underline decoration-rule-strong underline-offset-4 hover:decoration-ink"
+                >
+                  <MapPin aria-hidden className="size-4 shrink-0" />
+                  {e.title}
+                </MapLink>
+                <p className="mt-0.5 type-ui-caption text-ink-muted">
+                  {e.text} ({formatRef(e.ref)})
+                </p>
+              </li>
+            ))}
+          </ul>
+        </Section>
+      )}
       {links.places.length > 0 && (
         <Section title={`Where (${links.places.length})`}>
           {links.map && (
             <ChartLocator
               place={links.map}
-              href={`/atlas?focus=${links.map.id}`}
+              href={atlasBookHref(links.bookId, links.chapter, links.mapAt)}
               className="mb-3"
             />
           )}
+          <MapLink
+            href={atlasBookHref(links.bookId, links.chapter)}
+            className="mb-3 inline-flex items-center gap-1.5 type-ui-caption text-ink underline decoration-rule-strong underline-offset-2 hover:decoration-ink"
+          >
+            <MapPin aria-hidden className="size-3.5" />
+            See this chapter on the map
+          </MapLink>
           <Cast members={links.places} />
         </Section>
       )}

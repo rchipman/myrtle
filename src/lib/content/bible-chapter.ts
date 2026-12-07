@@ -18,6 +18,8 @@ import {
 } from "@/lib/bible/names";
 import type { Translation } from "./schema";
 import { isVisible } from "./load";
+import { BOOK_BY_OSIS, bookSlug } from "@/lib/bible/books";
+import { atlasBookHref } from "@/lib/atlas-href";
 import { getContent, toEntityView } from "./site-content";
 
 export type ChapterVerse = {
@@ -74,6 +76,7 @@ export function chapterView(
   chapter: number,
 ): { blocks: ChapterBlock[]; views: Map<string, MentionView> } {
   const data = getChapter(translation, book, chapter);
+  const slug = bookSlug(BOOK_BY_OSIS.get(book)!);
   const names = chapterNames(book, chapter);
   const ours = ownViews();
   const views = new Map<string, MentionView>();
@@ -97,7 +100,18 @@ export function chapterView(
     for (const p of pieces) {
       if (typeof p === "string" || views.has(p.id)) continue;
       const e = nameEntry(p.id);
-      if (e) views.set(p.id, viewFor(e, ours));
+      if (!e) continue;
+      const view = viewFor(e, ours);
+      // a place we can pin opens the chapter's map (src/lib/atlas-book.ts)
+      views.set(
+        p.id,
+        e.kind === "place" && e.location && e.location.confidence !== "unknown"
+          ? {
+              ...view,
+              map: { href: atlasBookHref(slug, chapter, e.id), focus: e.id },
+            }
+          : view,
+      );
     }
     if (!current) {
       current = [];

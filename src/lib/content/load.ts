@@ -8,6 +8,7 @@
  *   content/books/<id>/ideas/<id>.json   KeyIdea
  *   content/books/<id>/quizzes/<id>.json Quiz
  *   content/books/<id>/chapters/<id>.json Quiz (a chapter quiz, `chapter` set)
+ *   content/books/<id>/map.json          BookMap (its key events on the Atlas)
  *   content/beyond/<era>/era.json        BeyondEra
  *   content/beyond/<era>/ideas/<id>.json BeyondIdea
  *   content/beyond/<era>/quizzes/<id>.json BeyondQuiz
@@ -54,7 +55,9 @@ import {
   WorldEventList,
   type WorldEvent,
   PowerList,
+  BookMap,
   type Power,
+  type BookMapEvent,
   Echo,
   Entity,
   KeyIdea,
@@ -106,6 +109,8 @@ export type Content = {
   verses: { source: string; list: VerseOfTheDay[]; file: string } | null;
   worldEvents: { list: WorldEvent[]; file: string } | null;
   powers: { list: Power[]; file: string } | null;
+  /** Each book's key events on the Atlas, by book id. */
+  bookMaps: Located<{ book: string; events: BookMapEvent[] }>[];
   echoes: Located<Echo>[];
   reference: Located<ThenNow>[];
   paths: Located<Path>[];
@@ -148,6 +153,7 @@ export function loadContent(root = join(process.cwd(), "content")): {
     verses: null,
     worldEvents: null,
     powers: null,
+    bookMaps: [],
     echoes: [],
     reference: [],
     paths: [],
@@ -404,6 +410,16 @@ export function loadContent(root = join(process.cwd(), "content")): {
           message: "book folder has no book.json",
           level: "error",
         });
+      const mapFile = join(booksDir, dir, "map.json");
+      if (existsSync(mapFile)) {
+        const m = read(mapFile, BookMap);
+        if (m)
+          content.bookMaps.push({
+            book: dir,
+            events: m.events,
+            file: rel(mapFile),
+          });
+      }
       for (const file of jsonFiles(join(booksDir, dir, "ideas"))) {
         const k = read(file, KeyIdea);
         if (!k) continue;

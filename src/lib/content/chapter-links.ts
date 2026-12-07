@@ -6,7 +6,7 @@
  * exploring Myrtle are one place, not two.
  */
 import "server-only";
-import { bookIndex } from "@/lib/bible/books";
+import { BOOK_BY_OSIS, bookIndex, bookSlug } from "@/lib/bible/books";
 import { parseRef } from "@/lib/bible/reference";
 import { chapterXrefs, type CrossRef } from "@/lib/bible/xrefs";
 import { getChapter } from "@/lib/bible/text";
@@ -69,7 +69,22 @@ export type ChapterWord = {
   verses: number[];
 };
 
+/** A key event of the book told in this chapter, for "On the map". */
+export type ChapterEvent = {
+  id: string;
+  title: string;
+  text: string;
+  ref: string;
+};
+
 export type ChapterLinks = {
+  /** The book's Myrtle id and the chapter, for the map ("genesis", 4). */
+  bookId: string;
+  chapter: number;
+  /** The locator's place, as the index of names knows it. */
+  mapAt?: string;
+  /** The book's key events this chapter tells (content/books/<id>/map.json). */
+  events: ChapterEvent[];
   people: CastMember[];
   places: CastMember[];
   /** Our key ideas whose passages fall in this chapter. */
@@ -227,6 +242,14 @@ export function chapterLinks(osis: string, chapter: number): ChapterLinks {
           ];
     });
 
+  // The book's key events this chapter tells, for the map.
+  const bookId = bookSlug(BOOK_BY_OSIS.get(osis)!);
+  const events: ChapterEvent[] = (
+    getContent().bookMaps.find((m) => m.book === bookId)?.events ?? []
+  )
+    .filter((e) => isVisible(e) && touches(e.ref))
+    .map((e) => ({ id: e.id, title: e.title, text: e.text, ref: e.ref }));
+
   // Echoes in modern media, oldest work first.
   const echoes: EchoView[] = getContent()
     .echoes.filter((e) => isVisible(e) && e.refs.some(touches))
@@ -245,6 +268,7 @@ export function chapterLinks(osis: string, chapter: number): ChapterLinks {
   const scene = allScenes().find((s) => s.refs.some(touches))?.id;
   const media = scene ? undefined : chapterArt(osis, chapter);
   let map: LocatorPlace | undefined;
+  let mapAt: string | undefined;
   for (const c of cast) {
     if (c.kind !== "place" || !c.ours) continue;
     const e = getContent().entities.find(
@@ -253,6 +277,7 @@ export function chapterLinks(osis: string, chapter: number): ChapterLinks {
     if (e?.kind === "place" && e.location) {
       const { lat, lon, confidence } = e.location;
       map = { id: e.id, name: e.name, lat, lon, confidence };
+      mapAt = c.id;
       break;
     }
   }
@@ -261,6 +286,10 @@ export function chapterLinks(osis: string, chapter: number): ChapterLinks {
     ...(scene && { scene }),
     ...(media && { media }),
     ...(map && { map }),
+    bookId,
+    chapter,
+    ...(mapAt && { mapAt }),
+    events,
     people: cast.filter((c) => c.kind !== "place"),
     places: cast.filter((c) => c.kind === "place"),
     ideas,

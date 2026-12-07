@@ -7,6 +7,7 @@ import {
   type ArcMark,
   type ChapterDoneProps,
 } from "@/components/bible/chapter-done";
+import { ChapterMap } from "@/components/bible/chapter-map";
 import { ChapterPanel } from "@/components/bible/chapter-panel";
 import { LastChapterRecorder } from "@/components/bible/last-chapter-recorder";
 import { PanelToggle, ReaderShell } from "@/components/bible/reader-shell";
@@ -151,8 +152,10 @@ export default async function Page({
       : undefined;
   return (
     <ReaderShell
+      key={title}
       title={`In ${title}`}
       panel={<ChapterPanel links={chapterLinks(book.osis, chapter)} />}
+      dock={<ChapterMap book={id} chapter={chapter} title={title} />}
     >
       <EscapeTo href={back} />
       <LastChapterRecorder title={title} />

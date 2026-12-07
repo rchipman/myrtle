@@ -6,12 +6,20 @@
  * stays open from chapter to chapter once opened; on phones it closes each
  * time, so the text comes first. Escape closes it before it leaves the
  * reader.
+ *
+ * On wide screens a name in the text opens its entry in the panel, with a way
+ * back to the chapter, and a place docks the chapter's map at the panel's
+ * foot (Rob, 2026-12-07: "click sets the context panel to open if its not
+ * open, and navigates to the entry ... if the thing clicked has a map, put it
+ * on the bottom right stickied in the column").
  */
-import { PanelRightClose, PanelRightOpen } from "lucide-react";
+import { ArrowLeft, PanelRightClose, PanelRightOpen } from "lucide-react";
+import { MAP_EVENT, type MapAsk } from "./map-link";
 import {
   createContext,
   useContext,
   useEffect,
+  useEffectEvent,
   useId,
   useRef,
   useState,
@@ -37,17 +45,41 @@ function subscribe(onChange: () => void) {
 const wideSnapshot = () => window.matchMedia(WIDE).matches;
 const keptSnapshot = () => localStorage.getItem(KEY) === "open";
 
-type Panel = { open: boolean; toggle: () => void; id: string };
+/** True where the panel is a column beside the text, not a sheet. */
+export const panelIsColumn = () => window.matchMedia(WIDE).matches;
+
+/** A name's entry, as the panel shows it in place of the chapter. */
+export type PanelEntry = {
+  key: string;
+  node: ReactNode;
+  /** The place's index id, when it can be pinned on the chapter's map. */
+  map?: string;
+};
+
+type Panel = {
+  open: boolean;
+  toggle: () => void;
+  id: string;
+  /** Opens the panel on a name's entry. */
+  show: (e: PanelEntry) => void;
+  /** The chapter's map at the panel's foot, and what it marks. */
+  map: { focus: string | null } | null;
+  closeMap: () => void;
+};
 const PanelContext = createContext<Panel | null>(null);
+export const useReaderPanel = () => useContext(PanelContext);
 
 export function ReaderShell({
   panel,
   title,
+  dock,
   children,
 }: {
   panel: ReactNode;
   /** The panel's heading, e.g. "In Genesis 22". */
   title: string;
+  /** Docked at the panel's foot: the chapter's map. */
+  dock?: ReactNode;
   children: ReactNode;
 }) {
   const id = useId();
@@ -57,6 +89,51 @@ export function ReaderShell({
   const open = wide ? kept : sheet;
   const heading = useRef<HTMLHeadingElement>(null);
   const opener = useRef<HTMLElement | null>(null);
+  const aside = useRef<HTMLDivElement>(null);
+  const entryBox = useRef<HTMLDivElement>(null);
+  const [entry, setEntry] = useState<PanelEntry | null>(null);
+  const [map, setMap] = useState<{ focus: string | null } | null>(null);
+
+  /** Set while the panel opens on an entry: the entry takes the focus. */
+  const quiet = useRef(false);
+  /** Opens the panel if it is closed, without moving the focus to its title. */
+  function reveal() {
+    if (open) return;
+    opener.current = document.activeElement as HTMLElement | null;
+    quiet.current = true;
+    if (wide) {
+      localStorage.setItem(KEY, "open");
+      window.dispatchEvent(new Event(KEY));
+    } else setSheet(true);
+  }
+
+  function show(e: PanelEntry) {
+    reveal();
+    setEntry(e);
+    setMap(e.map ? { focus: e.map } : null);
+    requestAnimationFrame(() => {
+      aside.current?.scrollTo({ top: 0 });
+      entryBox.current?.focus({ preventScroll: true });
+    });
+  }
+  function back() {
+    setEntry(null);
+    setMap(null);
+    requestAnimationFrame(() =>
+      heading.current?.focus({ preventScroll: true }),
+    );
+  }
+
+  // "On the map" links: the map docks in the panel (wide screens only)
+  const onMapAsk = useEffectEvent((e: Event) => {
+    e.preventDefault();
+    setMap({ focus: (e as CustomEvent<MapAsk>).detail?.focus ?? null });
+    reveal();
+  });
+  useEffect(() => {
+    window.addEventListener(MAP_EVENT, onMapAsk);
+    return () => window.removeEventListener(MAP_EVENT, onMapAsk);
+  }, []);
 
   function toggle() {
     if (!open) opener.current = document.activeElement as HTMLElement | null;
@@ -69,7 +146,8 @@ export function ReaderShell({
   // Opening moves focus into the panel; Escape closes it first.
   useEffect(() => {
     if (!open) return;
-    heading.current?.focus({ preventScroll: true });
+    if (quiet.current) quiet.current = false;
+    else heading.current?.focus({ preventScroll: true });
     const onKey = (e: KeyboardEvent) => {
       if (e.key !== "Escape" || document.querySelector(":popover-open")) return;
       e.preventDefault();
@@ -84,7 +162,9 @@ export function ReaderShell({
   }, [open, wide]);
 
   return (
-    <PanelContext value={{ open, toggle, id }}>
+    <PanelContext
+      value={{ open, toggle, id, show, map, closeMap: () => setMap(null) }}
+    >
       <div
         className={cn(
           "tr-pair flex min-h-dvh flex-col transition-[padding] lg:duration-200",
@@ -106,14 +186,14 @@ export function ReaderShell({
         aria-labelledby={`${id}-title`}
         hidden={!open}
         className={cn(
-          "fixed z-50 overflow-y-auto overscroll-contain bg-page",
+          "fixed z-50 flex flex-col bg-page",
           // phones: a sheet from the bottom
           "inset-x-0 bottom-0 max-h-[80dvh] rounded-t-2xl border-t border-rule-strong shadow-lift",
           // wide: a full-height column on the right, its heading level with the top bar
           "lg:top-0 lg:right-0 lg:bottom-0 lg:left-auto lg:max-h-none lg:w-[22rem] lg:rounded-none lg:border-t-0 lg:border-l lg:border-rule lg:shadow-none xl:w-[24rem]",
         )}
       >
-        <div className="sticky top-0 z-10 flex items-center justify-between gap-2 border-b border-rule bg-page/95 px-5 py-2 backdrop-blur-sm lg:py-1.5">
+        <div className="flex shrink-0 items-center justify-between gap-2 border-b border-rule bg-page/95 px-5 py-2 backdrop-blur-sm lg:py-1.5">
           <h2
             id={`${id}-title`}
             ref={heading}
@@ -131,7 +211,42 @@ export function ReaderShell({
             <PanelRightClose aria-hidden className="size-5" />
           </button>
         </div>
-        <div className="px-5 pt-4 pb-10">{panel}</div>
+        {/* the panel splits: what it shows scrolls, the map stays at its foot */}
+        <div
+          ref={aside}
+          className="min-h-0 flex-1 overflow-y-auto overscroll-contain px-5 pt-4 pb-10"
+        >
+          {entry ? (
+            <div
+              key={entry.key}
+              ref={entryBox}
+              tabIndex={-1}
+              className="focus:outline-none"
+            >
+              <button
+                type="button"
+                onClick={back}
+                className="-ml-2 mb-3 inline-flex min-h-9 items-center gap-1.5 rounded-full px-2 type-ui-label text-ink-muted hover:bg-ink/5 hover:text-ink focus-visible:outline-2 focus-visible:outline-focus"
+              >
+                <ArrowLeft aria-hidden className="size-4" />
+                Back
+                <span className="sr-only"> to {title}</span>
+              </button>
+              {/* the map is docked below already: no link to it */}
+              <div
+                className={cn(
+                  "font-ui text-ink",
+                  map && "[&_[data-map-link]]:hidden",
+                )}
+              >
+                {entry.node}
+              </div>
+            </div>
+          ) : (
+            panel
+          )}
+        </div>
+        {dock}
       </aside>
     </PanelContext>
   );

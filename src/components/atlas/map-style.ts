@@ -61,7 +61,7 @@ const tint = (dark: boolean): ExpressionSpecification => {
   return ["match", ["get", "tone"], 1, t[1], 2, t[2], 3, t[3], t[0]];
 };
 
-function themeColors() {
+export function themeColors() {
   const probe = document.createElement("span");
   document.body.append(probe);
   const read = (token: string) => {
