@@ -1,12 +1,10 @@
 import Image from "next/image";
 import type { BookArtImage } from "@/lib/content/schema";
 import { cn } from "@/lib/cn";
+import { PictureLightbox } from "@/components/myrtle/picture-lightbox";
+import { sourceName } from "@/lib/source-name";
 
-/** "Wikimedia Commons" for a Commons page, else the site's own host name. */
-export const sourceName = (url: string) => {
-  const host = new URL(url).hostname.replace(/^www\./, "");
-  return host === "commons.wikimedia.org" ? "Wikimedia Commons" : host;
-};
+export { sourceName };
 
 /**
  * An outside picture (a public-domain painting, photo or manuscript):
@@ -40,6 +38,7 @@ export function OutsidePicture({
           style={{ objectPosition: `${fx * 100}% ${fy * 100}%` }}
           className="object-cover"
         />
+        <PictureLightbox img={img} />
       </div>
       <figcaption className="pt-2 type-ui-caption text-ink-muted">
         <span className="text-ink">{img.title}.</span> {img.credit}, via{" "}

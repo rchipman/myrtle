@@ -9,6 +9,7 @@ import { ArrowRight, Image as Picture, Map as MapIcon, X } from "lucide-react";
 import type { BookArtImage } from "@/lib/content/schema";
 import { cn } from "@/lib/cn";
 import { sourceName } from "@/components/myrtle/outside-picture";
+import { PictureLightbox } from "@/components/myrtle/picture-lightbox";
 import { useReaderPanel } from "./reader-shell";
 import {
   addBookLayers,
@@ -240,6 +241,7 @@ export function ChapterMap({
               }}
               className="follow-in object-cover"
             />
+            <PictureLightbox img={last} tabIndex={picture ? undefined : -1} />
             <figcaption className="absolute inset-x-0 bottom-0 bg-linear-to-t from-black/75 to-transparent px-3 pt-6 pb-2 type-ui-caption text-white/90">
               <span className="line-clamp-2">{last.title}.</span>
               <span className="text-white/75">

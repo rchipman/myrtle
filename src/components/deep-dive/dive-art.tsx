@@ -3,6 +3,7 @@ import { ImageIcon } from "lucide-react";
 import type { DiveArt } from "@/lib/content/schema";
 import { getScene, sceneSrc } from "@/lib/scenes";
 import { cn } from "@/lib/cn";
+import { PictureLightbox } from "@/components/myrtle/picture-lightbox";
 
 /**
  * A picture on a deep dive: the wide hero across the top, or a banner inside
@@ -65,6 +66,10 @@ export function DiveArtFigure({
           style={{ objectPosition: `${fx * 100}% ${fy * 100}%` }}
           className="object-cover"
         />
+        {/* a card is a link: no button inside it */}
+        {shape !== "card" && (
+          <PictureLightbox img={{ src: sceneSrc(scene.id), alt: scene.alt }} />
+        )}
       </div>
     </figure>
   );
