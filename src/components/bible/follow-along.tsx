@@ -278,7 +278,7 @@ function Following({
               ? [
                   {
                     key: "god",
-                    node: <GodRow now={inVerse(data.god!)} bare={listening} />,
+                    node: <GodRow now={inVerse(data.god!)} />,
                   },
                 ]
               : []),
@@ -286,9 +286,7 @@ function Following({
               .filter((p) => !listening || inFocus(p.id))
               .map((p) => ({
                 key: p.id,
-                node: (
-                  <NameRow n={p} now={inVerse(p.verses)} bare={listening} />
-                ),
+                node: <NameRow n={p} now={inVerse(p.verses)} />,
               })),
           ]}
           empty="No one is named yet."
@@ -482,14 +480,10 @@ function NameRow({
   n,
   now,
   place,
-  bare,
 }: {
   n: FollowName;
   now: boolean;
   place?: boolean;
-  /** Name only, no medallion (while listening: the placeholder faces were
-   * all alike, Rob 2026-12-07). */
-  bare?: boolean;
 }) {
   const name = n.href ? (
     <Link
@@ -503,7 +497,7 @@ function NameRow({
   );
   return (
     <div className={cn("flex items-center gap-3 py-1.5", now && "follow-now")}>
-      {bare ? null : place ? (
+      {place ? (
         <span
           aria-hidden
           className="grid size-8 shrink-0 place-items-center rounded-full border border-rule bg-surface-sunken text-ink-muted"
@@ -552,10 +546,10 @@ function AlsoHere({ god, people }: { god?: boolean; people: FollowName[] }) {
   );
 }
 
-function GodRow({ now, bare }: { now: boolean; bare?: boolean }) {
+function GodRow({ now }: { now: boolean }) {
   return (
     <div className={cn("flex items-center gap-3 py-1.5", now && "follow-now")}>
-      {!bare && <GodMark size={32} />}
+      <GodMark size={32} />
       <p className="type-ui-body text-ink">God</p>
     </div>
   );
