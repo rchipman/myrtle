@@ -278,3 +278,4 @@ Rob asked for bold to reinforce key points, and for the words of God and Jesus t
 - 2026-12-06: My Journey's header badge shows the level (the station number) instead of total XP, with XP toward the next level as a gold ring around the medallion (Rob: ink was too dark). Total XP and XP to go stay in the badge's accessible name.
 - 2026-12-06: The header letterhead is centred on the M, not on the M and flower together (Rob): 3px lower.
 - 2026-12-06: The My Journey ring sits in equal 2px bands (Rob): the margin from the pill's edge, the ring and the gap, then a 30px portrait drawn without the medallion's own cream frame, which had added a fourth band.
+- 2026-12-06: Paths in the nav uses Lucide's footprints icon in place of the threads spline (Rob).

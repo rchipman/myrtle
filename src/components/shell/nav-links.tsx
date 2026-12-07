@@ -3,14 +3,14 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import type { ReactNode } from "react";
-import { BookOpen, Compass, Map, Spline } from "lucide-react";
+import { BookOpen, Compass, Footprints, Map } from "lucide-react";
 import { NAV } from "@/lib/story";
 import { cn } from "@/lib/cn";
 
 const ICONS: Record<string, typeof BookOpen> = {
   "/read": BookOpen,
   "/atlas": Map,
-  "/paths": Spline,
+  "/paths": Footprints,
   "/beyond": Compass,
 };
 
