@@ -1,0 +1,42 @@
+{
+  "id": "romans-chapter-2",
+  "book": "romans",
+  "chapter": 2,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What does Paul say about the person who passes judgment on others?",
+      "choices": [
+        "He earns a reward for his zeal",
+        "He condemns himself, because he does the same things",
+        "He is doing the work of the law",
+        "He should be made a teacher"
+      ],
+      "answer": 1,
+      "explanation": "On whatever grounds you judge the other, you are condemning yourself, because you who pass judgment do the same things.",
+      "ref": "Rom 2:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "What does Paul say God's kindness is meant to lead to?",
+      "choices": ["Repentance", "Wealth", "Boasting", "A longer life"],
+      "answer": 0,
+      "explanation": "Do you disregard the riches of His kindness, not realizing that God's kindness leads you to repentance?",
+      "ref": "Rom 2:4"
+    },
+    {
+      "id": "q3",
+      "prompt": "According to Paul, what is true circumcision?",
+      "choices": [
+        "The mark given on the eighth day",
+        "A sign for Abraham's family only",
+        "A matter of the heart, by the Spirit",
+        "Something that guarantees God's praise"
+      ],
+      "answer": 2,
+      "explanation": "A man is a Jew because he is one inwardly, and circumcision is a matter of the heart, by the Spirit, not by the written code.",
+      "ref": "Rom 2:29"
+    }
+  ],
+  "status": "draft"
+}

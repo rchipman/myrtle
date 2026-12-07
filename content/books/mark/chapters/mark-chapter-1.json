@@ -1,0 +1,47 @@
+{
+  "id": "mark-chapter-1",
+  "book": "mark",
+  "chapter": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What did John the Baptist wear in the wilderness?",
+      "choices": [
+        "A linen robe and sandals",
+        "Camel's hair and a leather belt",
+        "A priest's white tunic",
+        "Sackcloth and ashes"
+      ],
+      "answer": 1,
+      "explanation": "John was clothed in camel's hair, with a leather belt around his waist.",
+      "ref": "Mark 1:6"
+    },
+    {
+      "id": "q2",
+      "prompt": "What did the voice from heaven call Jesus at his baptism?",
+      "choices": [
+        "The Holy One of Israel",
+        "The Son of David",
+        "A prophet like Moses",
+        "My beloved Son"
+      ],
+      "answer": 3,
+      "explanation": "A voice came from heaven: You are My beloved Son; in You I am well pleased.",
+      "ref": "Mark 1:11"
+    },
+    {
+      "id": "q3",
+      "prompt": "What were Simon and Andrew doing when Jesus called them?",
+      "choices": [
+        "Casting a net into the sea",
+        "Selling fish in the market",
+        "Praying in the synagogue",
+        "Collecting taxes at a booth"
+      ],
+      "answer": 0,
+      "explanation": "Jesus saw Simon and his brother Andrew casting a net into the sea, for they were fishermen.",
+      "ref": "Mark 1:16"
+    }
+  ],
+  "status": "draft"
+}

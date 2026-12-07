@@ -1,0 +1,42 @@
+{
+  "id": "2-samuel-chapter-20",
+  "book": "2-samuel",
+  "chapter": 20,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What did Sheba son of Bichri shout to Israel?",
+      "choices": [
+        "\"Long live King Absalom!\"",
+        "\"Arise, let us flee!\"",
+        "\"The king has come home!\"",
+        "\"We have no share in David\""
+      ],
+      "answer": 3,
+      "explanation": "He blew the ram's horn and shouted, \"We have no share in David, no inheritance in Jesse's son. Every man to his tent, O Israel!\"",
+      "ref": "2Sam 20:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "Who killed Amasa at the great stone in Gibeon?",
+      "choices": ["Sheba", "Abishai", "Joab", "Benaiah"],
+      "answer": 2,
+      "explanation": "Amasa was not on guard against the dagger in Joab's hand, and Joab stabbed him.",
+      "ref": "2Sam 20:10"
+    },
+    {
+      "id": "q3",
+      "prompt": "Who went to the people of Abel-beth-maacah with counsel that ended the siege?",
+      "choices": [
+        "A wise woman of the city",
+        "The elders at the gate",
+        "A prophet sent by David",
+        "Joab's armor-bearer"
+      ],
+      "answer": 0,
+      "explanation": "The woman went to all the people with her wise counsel, and they handed Sheba over. Then Joab blew the ram's horn and his men dispersed.",
+      "ref": "2Sam 20:22"
+    }
+  ],
+  "status": "draft"
+}

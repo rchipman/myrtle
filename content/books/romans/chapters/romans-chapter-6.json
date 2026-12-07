@@ -1,0 +1,42 @@
+{
+  "id": "romans-chapter-6",
+  "book": "romans",
+  "chapter": 6,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "How does Paul answer the question, \"Shall we continue in sin so that grace may increase?\"",
+      "choices": [
+        "Yes, for grace covers everything",
+        "Only until we are baptized",
+        "It makes no difference",
+        "Certainly not, for we died to sin"
+      ],
+      "answer": 3,
+      "explanation": "Certainly not! How can we who died to sin live in it any longer?",
+      "ref": "Rom 6:2"
+    },
+    {
+      "id": "q2",
+      "prompt": "What does Paul say those baptized into Christ Jesus were baptized into?",
+      "choices": [
+        "His death",
+        "The law of Moses",
+        "The church at Rome",
+        "The family of Abraham"
+      ],
+      "answer": 0,
+      "explanation": "All of us who were baptized into Christ Jesus were baptized into His death.",
+      "ref": "Rom 6:3"
+    },
+    {
+      "id": "q3",
+      "prompt": "What does Paul call the wages of sin?",
+      "choices": ["Shame", "Slavery", "Death", "Sorrow"],
+      "answer": 2,
+      "explanation": "The wages of sin is death, but the gift of God is eternal life in Christ Jesus our Lord.",
+      "ref": "Rom 6:23"
+    }
+  ],
+  "status": "draft"
+}

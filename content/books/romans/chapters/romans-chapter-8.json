@@ -1,0 +1,42 @@
+{
+  "id": "romans-chapter-8",
+  "book": "romans",
+  "chapter": 8,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What does Paul say there is now none of for those who are in Christ Jesus?",
+      "choices": ["Suffering", "Temptation", "Condemnation", "Weakness"],
+      "answer": 2,
+      "explanation": "There is now no condemnation for those who are in Christ Jesus.",
+      "ref": "Rom 8:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "By the Spirit of adoption, what does Paul say we cry?",
+      "choices": [
+        "\"Hosanna!\"",
+        "\"Abba! Father!\"",
+        "\"Come, Lord Jesus!\"",
+        "\"Holy, holy, holy!\""
+      ],
+      "answer": 1,
+      "explanation": "You received the Spirit of adoption to sonship, by whom we cry, Abba! Father!",
+      "ref": "Rom 8:15"
+    },
+    {
+      "id": "q3",
+      "prompt": "What does Paul say can separate us from the love of God in Christ Jesus?",
+      "choices": [
+        "Only death",
+        "Only angels and powers",
+        "Only our own sin",
+        "Nothing in all creation"
+      ],
+      "answer": 3,
+      "explanation": "Neither height nor depth, nor anything else in all creation, will be able to separate us from the love of God that is in Christ Jesus our Lord.",
+      "ref": "Rom 8:38-39"
+    }
+  ],
+  "status": "draft"
+}

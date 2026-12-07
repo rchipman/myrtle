@@ -1,0 +1,42 @@
+{
+  "id": "mark-chapter-12",
+  "book": "mark",
+  "chapter": 12,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "In the parable of the vineyard, what did the tenants do to the owner's son?",
+      "choices": [
+        "They paid him the owner's share",
+        "They killed him and threw him out of the vineyard",
+        "They sent him home empty-handed",
+        "They made him work for them"
+      ],
+      "answer": 1,
+      "explanation": "They seized the son, killed him, and threw him out of the vineyard.",
+      "ref": "Mark 12:8"
+    },
+    {
+      "id": "q2",
+      "prompt": "Whose image was on the denarius Jesus asked to see?",
+      "choices": ["Herod's", "Pilate's", "Caesar's", "The high priest's"],
+      "answer": 2,
+      "explanation": "Whose image is this? And whose inscription? Caesar's, they answered.",
+      "ref": "Mark 12:16"
+    },
+    {
+      "id": "q3",
+      "prompt": "What did the poor widow put into the treasury?",
+      "choices": [
+        "Two small copper coins",
+        "A silver shekel",
+        "A jar of oil",
+        "A measure of grain"
+      ],
+      "answer": 0,
+      "explanation": "One poor widow came and put in two small copper coins, a small fraction of a denarius.",
+      "ref": "Mark 12:42"
+    }
+  ],
+  "status": "draft"
+}

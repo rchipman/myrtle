@@ -1,0 +1,47 @@
+{
+  "id": "romans-chapter-10",
+  "book": "romans",
+  "chapter": 10,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What does Paul say about the zeal of the Israelites?",
+      "choices": [
+        "It has made them righteous",
+        "It has grown cold",
+        "It is aimed at the wrong god",
+        "It is for God, but not based on knowledge"
+      ],
+      "answer": 3,
+      "explanation": "I testify about them that they are zealous for God, but not on the basis of knowledge.",
+      "ref": "Rom 10:2"
+    },
+    {
+      "id": "q2",
+      "prompt": "What does Paul say a person is to confess with the mouth?",
+      "choices": [
+        "\"Jesus is Lord\"",
+        "\"I have kept the law\"",
+        "\"Abraham is our father\"",
+        "\"Caesar is not lord\""
+      ],
+      "answer": 0,
+      "explanation": "If you confess with your mouth, Jesus is Lord, and believe in your heart that God raised Him from the dead, you will be saved.",
+      "ref": "Rom 10:9"
+    },
+    {
+      "id": "q3",
+      "prompt": "According to Paul, how does faith come?",
+      "choices": [
+        "By seeing signs",
+        "By hearing",
+        "By works of the law",
+        "By birth"
+      ],
+      "answer": 1,
+      "explanation": "Faith comes by hearing, and hearing by the word of Christ.",
+      "ref": "Rom 10:17"
+    }
+  ],
+  "status": "draft"
+}

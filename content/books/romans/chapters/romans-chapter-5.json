@@ -1,0 +1,42 @@
+{
+  "id": "romans-chapter-5",
+  "book": "romans",
+  "chapter": 5,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What does Paul say we have with God since we have been justified through faith?",
+      "choices": ["Peace", "A debt", "A new law", "Equal standing"],
+      "answer": 0,
+      "explanation": "Since we have been justified through faith, we have peace with God through our Lord Jesus Christ.",
+      "ref": "Rom 5:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "How does Paul say God proves his love for us?",
+      "choices": [
+        "He gave the law through Moses",
+        "He sends rain on the just and the unjust",
+        "While we were still sinners, Christ died for us",
+        "He waited until we had become righteous"
+      ],
+      "answer": 2,
+      "explanation": "God proves His love for us in this: while we were still sinners, Christ died for us.",
+      "ref": "Rom 5:8"
+    },
+    {
+      "id": "q3",
+      "prompt": "How does Paul say sin and death entered the world?",
+      "choices": [
+        "Through the giving of the law",
+        "Through one man",
+        "Through the nations around Israel",
+        "Through the angels"
+      ],
+      "answer": 1,
+      "explanation": "Sin entered the world through one man, and death through sin, and so death was passed on to all men, because all sinned.",
+      "ref": "Rom 5:12"
+    }
+  ],
+  "status": "draft"
+}

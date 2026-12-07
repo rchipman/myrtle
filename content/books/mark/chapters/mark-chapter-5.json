@@ -1,0 +1,37 @@
+{
+  "id": "mark-chapter-5",
+  "book": "mark",
+  "chapter": 5,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What name did the unclean spirit give when Jesus asked?",
+      "choices": ["Legion", "Beelzebul", "Abaddon", "Mammon"],
+      "answer": 0,
+      "explanation": "My name is Legion, he replied, for we are many.",
+      "ref": "Mark 5:9"
+    },
+    {
+      "id": "q2",
+      "prompt": "How long had the woman who touched Jesus' cloak been bleeding?",
+      "choices": ["Three years", "Seven years", "Twelve years", "Forty years"],
+      "answer": 2,
+      "explanation": "A woman was there who had suffered from bleeding for twelve years.",
+      "ref": "Mark 5:25"
+    },
+    {
+      "id": "q3",
+      "prompt": "After Jairus's daughter got up, what did Jesus tell them to do for her?",
+      "choices": [
+        "Take her to the priest",
+        "Give her something to eat",
+        "Bring her to the synagogue",
+        "Wash her in the Jordan"
+      ],
+      "answer": 1,
+      "explanation": "Jesus gave strict orders that no one should know about this, and told them to give her something to eat.",
+      "ref": "Mark 5:43"
+    }
+  ],
+  "status": "draft"
+}

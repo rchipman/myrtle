@@ -1,0 +1,42 @@
+{
+  "id": "2-samuel-chapter-3",
+  "book": "2-samuel",
+  "chapter": 3,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What did David require before he would see Abner?",
+      "choices": [
+        "A gift of silver and gold",
+        "That Abner bring Saul's daughter Michal",
+        "That Ish-bosheth give up his crown",
+        "That Abner come alone and unarmed"
+      ],
+      "answer": 1,
+      "explanation": "David said, \"Do not appear before me unless you bring Saul's daughter Michal when you come to see me.\"",
+      "ref": "2Sam 3:13"
+    },
+    {
+      "id": "q2",
+      "prompt": "Who killed Abner in the gateway at Hebron?",
+      "choices": ["Abishai", "Ish-bosheth", "David", "Joab"],
+      "answer": 3,
+      "explanation": "Joab pulled him aside into the gateway, as if to speak to him privately, and there Joab stabbed him.",
+      "ref": "2Sam 3:27"
+    },
+    {
+      "id": "q3",
+      "prompt": "What did King David do when Abner was buried?",
+      "choices": [
+        "He wept aloud at Abner's tomb",
+        "He stayed away from the burial",
+        "He rewarded Joab",
+        "He led the army out to war"
+      ],
+      "answer": 0,
+      "explanation": "When they buried Abner in Hebron, the king wept aloud at Abner's tomb, and all the people wept.",
+      "ref": "2Sam 3:32"
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,42 @@
+{
+  "id": "mark-chapter-6",
+  "book": "mark",
+  "chapter": 6,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What were the Twelve allowed to take when Jesus sent them out two by two?",
+      "choices": [
+        "Bread for three days",
+        "A bag of coins",
+        "A second tunic",
+        "Nothing but a staff"
+      ],
+      "answer": 3,
+      "explanation": "He instructed them to take nothing but a staff for the journey: no bread, no bag, no money in their belts.",
+      "ref": "Mark 6:8"
+    },
+    {
+      "id": "q2",
+      "prompt": "What did the daughter of Herodias ask King Herod to give her?",
+      "choices": [
+        "Half of his kingdom",
+        "The head of John the Baptist on a platter",
+        "Freedom for her mother",
+        "A place at the king's table"
+      ],
+      "answer": 1,
+      "explanation": "She hurried back to the king and asked for the head of John the Baptist on a platter.",
+      "ref": "Mark 6:25"
+    },
+    {
+      "id": "q3",
+      "prompt": "How many basketfuls were left over after the five thousand ate?",
+      "choices": ["Twelve", "Seven", "Five", "Two"],
+      "answer": 0,
+      "explanation": "The disciples picked up twelve basketfuls of broken pieces of bread and fish.",
+      "ref": "Mark 6:43"
+    }
+  ],
+  "status": "draft"
+}

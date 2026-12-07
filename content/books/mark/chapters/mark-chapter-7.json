@@ -1,0 +1,42 @@
+{
+  "id": "mark-chapter-7",
+  "book": "mark",
+  "chapter": 7,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What did the Pharisees and scribes see some of Jesus' disciples doing?",
+      "choices": [
+        "Picking grain on the Sabbath",
+        "Eating with tax collectors",
+        "Eating with unwashed hands",
+        "Skipping the fast"
+      ],
+      "answer": 2,
+      "explanation": "They saw some of his disciples eating with hands that were defiled, that is, unwashed.",
+      "ref": "Mark 7:2"
+    },
+    {
+      "id": "q2",
+      "prompt": "According to Jesus, what defiles a person?",
+      "choices": [
+        "What comes out of a person",
+        "Food bought in the market",
+        "Touching someone who is sick",
+        "Eating with Gentiles"
+      ],
+      "answer": 0,
+      "explanation": "Nothing that enters a man from the outside can defile him; the things that come out of a man are what defile him.",
+      "ref": "Mark 7:15"
+    },
+    {
+      "id": "q3",
+      "prompt": "What did Jesus say to the deaf man, meaning \"Be opened\"?",
+      "choices": ["Talitha koum", "Hosanna", "Corban", "Ephphatha"],
+      "answer": 3,
+      "explanation": "Looking up to heaven, he sighed deeply and said to him, Ephphatha, which means Be opened.",
+      "ref": "Mark 7:34"
+    }
+  ],
+  "status": "draft"
+}

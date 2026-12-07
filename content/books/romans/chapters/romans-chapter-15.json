@@ -1,0 +1,42 @@
+{
+  "id": "romans-chapter-15",
+  "book": "romans",
+  "chapter": 15,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What does Paul say the strong ought to do?",
+      "choices": [
+        "Lead the weak by command",
+        "Bear with the shortcomings of the weak",
+        "Eat apart from the weak",
+        "Wait for the weak to grow up"
+      ],
+      "answer": 1,
+      "explanation": "We who are strong ought to bear with the shortcomings of the weak and not to please ourselves.",
+      "ref": "Rom 15:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "Where does Paul hope to travel after he visits Rome?",
+      "choices": ["Egypt", "Athens", "Antioch", "Spain"],
+      "answer": 3,
+      "explanation": "I hope to see you on my way to Spain.",
+      "ref": "Rom 15:24"
+    },
+    {
+      "id": "q3",
+      "prompt": "Why is Paul on his way to Jerusalem?",
+      "choices": [
+        "To bring a gift for the poor among the saints there",
+        "To stand trial before the council",
+        "To keep the Passover",
+        "To meet with Peter"
+      ],
+      "answer": 0,
+      "explanation": "I am on my way to Jerusalem to serve the saints there. Macedonia and Achaia were pleased to make a contribution for the poor among the saints in Jerusalem.",
+      "ref": "Rom 15:25-26"
+    }
+  ],
+  "status": "draft"
+}

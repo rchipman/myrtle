@@ -1,0 +1,47 @@
+{
+  "id": "mark-chapter-3",
+  "book": "mark",
+  "chapter": 3,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What was the matter with the man Jesus healed in the synagogue on the Sabbath?",
+      "choices": [
+        "He was blind from birth",
+        "He had a withered hand",
+        "He could not walk",
+        "He had a fever"
+      ],
+      "answer": 1,
+      "explanation": "Jesus entered the synagogue, and a man with a withered hand was there.",
+      "ref": "Mark 3:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "What name did Jesus give to James and John, the sons of Zebedee?",
+      "choices": [
+        "Sons of Thunder",
+        "Fishers of Men",
+        "Sons of Light",
+        "The Rocks"
+      ],
+      "answer": 0,
+      "explanation": "He named them Boanerges, which means Sons of Thunder.",
+      "ref": "Mark 3:17"
+    },
+    {
+      "id": "q3",
+      "prompt": "Whom did Jesus call his brother and sister and mother?",
+      "choices": [
+        "Only the twelve apostles",
+        "Everyone born in Nazareth",
+        "Whoever does the will of God",
+        "Those who had been baptized by John"
+      ],
+      "answer": 2,
+      "explanation": "Whoever does the will of God is My brother and sister and mother.",
+      "ref": "Mark 3:35"
+    }
+  ],
+  "status": "draft"
+}

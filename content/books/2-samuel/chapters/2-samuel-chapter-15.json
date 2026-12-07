@@ -1,0 +1,42 @@
+{
+  "id": "2-samuel-chapter-15",
+  "book": "2-samuel",
+  "chapter": 15,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What did Absalom tell people he would do if he were made judge?",
+      "choices": [
+        "Lower their taxes",
+        "Give justice to everyone with a grievance",
+        "Free them from army service",
+        "Rebuild their cities"
+      ],
+      "answer": 1,
+      "explanation": "\"Then everyone with a grievance or dispute could come to me, and I would give him justice.\"",
+      "ref": "2Sam 15:4"
+    },
+    {
+      "id": "q2",
+      "prompt": "In which city was Absalom to be announced as king?",
+      "choices": ["Jerusalem", "Gibeon", "Hebron", "Bethlehem"],
+      "answer": 2,
+      "explanation": "\"When you hear the sound of the horn, you are to say, 'Absalom reigns in Hebron!'\"",
+      "ref": "2Sam 15:10"
+    },
+    {
+      "id": "q3",
+      "prompt": "What did David tell Zadok to do with the ark?",
+      "choices": [
+        "Carry it ahead of the people",
+        "Hide it in the wilderness",
+        "Take it across the Jordan",
+        "Return it to the city"
+      ],
+      "answer": 3,
+      "explanation": "The king said to Zadok, \"Return the ark of God to the city.\"",
+      "ref": "2Sam 15:25"
+    }
+  ],
+  "status": "draft"
+}

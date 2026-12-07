@@ -1,0 +1,42 @@
+{
+  "id": "2-samuel-chapter-17",
+  "book": "2-samuel",
+  "chapter": 17,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What did Ahithophel advise Absalom to let him do?",
+      "choices": [
+        "Wait a month and gather all Israel",
+        "Send David an offer of peace",
+        "Fortify Jerusalem",
+        "Set out that night with twelve thousand men after David"
+      ],
+      "answer": 3,
+      "explanation": "Ahithophel said, \"Let me choose twelve thousand men and set out tonight in pursuit of David.\"",
+      "ref": "2Sam 17:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "Whose advice did Absalom and the men of Israel say was better?",
+      "choices": ["Hushai the Archite's", "Ahithophel's", "Joab's", "Amasa's"],
+      "answer": 0,
+      "explanation": "They said, \"The advice of Hushai the Archite is better than that of Ahithophel.\"",
+      "ref": "2Sam 17:14"
+    },
+    {
+      "id": "q3",
+      "prompt": "Where did Jonathan and Ahimaaz hide from Absalom's servants?",
+      "choices": [
+        "In a cave",
+        "On a roof under stalks of flax",
+        "In a well in a courtyard",
+        "Among the reeds by the river"
+      ],
+      "answer": 2,
+      "explanation": "They came to the house of a man in Bahurim. He had a well in his courtyard, and they climbed down into it.",
+      "ref": "2Sam 17:18"
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "2-samuel-chapter-11",
+  "book": "2-samuel",
+  "chapter": 11,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Where was David while Joab and the army besieged Rabbah?",
+      "choices": [
+        "At the front with his men",
+        "In Hebron",
+        "He remained in Jerusalem",
+        "Across the Jordan in Mahanaim"
+      ],
+      "answer": 2,
+      "explanation": "They destroyed the Ammonites and besieged Rabbah, but David remained in Jerusalem.",
+      "ref": "2Sam 11:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "Where did Uriah sleep when David sent him home?",
+      "choices": [
+        "At the door of the palace with the king's servants",
+        "In his own house",
+        "In the camp outside the city",
+        "At the city gate"
+      ],
+      "answer": 0,
+      "explanation": "Uriah slept at the door of the palace with all his master's servants; he did not go down to his house.",
+      "ref": "2Sam 11:9"
+    },
+    {
+      "id": "q3",
+      "prompt": "What did David's letter tell Joab to do with Uriah?",
+      "choices": [
+        "Send him home on leave",
+        "Make him a commander",
+        "Keep him away from the wall",
+        "Put him at the front of the fiercest battle, then withdraw"
+      ],
+      "answer": 3,
+      "explanation": "\"Put Uriah at the front of the fiercest battle; then withdraw from him, so that he may be struck down and killed.\"",
+      "ref": "2Sam 11:15"
+    }
+  ],
+  "status": "draft"
+}

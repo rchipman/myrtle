@@ -1,0 +1,47 @@
+{
+  "id": "mark-chapter-15",
+  "book": "mark",
+  "chapter": 15,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Which prisoner did Pilate release to the crowd?",
+      "choices": [
+        "Simon of Cyrene",
+        "Barabbas",
+        "Joseph of Arimathea",
+        "Alexander"
+      ],
+      "answer": 1,
+      "explanation": "Wishing to satisfy the crowd, Pilate released Barabbas to them.",
+      "ref": "Mark 15:15"
+    },
+    {
+      "id": "q2",
+      "prompt": "Whom did the soldiers force to carry the cross of Jesus?",
+      "choices": [
+        "Simon Peter",
+        "Joseph of Arimathea",
+        "Simon of Cyrene",
+        "John the brother of James"
+      ],
+      "answer": 2,
+      "explanation": "Simon of Cyrene was passing by on his way in from the country, and the soldiers forced him to carry the cross.",
+      "ref": "Mark 15:21"
+    },
+    {
+      "id": "q3",
+      "prompt": "What did the centurion say when he saw how Jesus died?",
+      "choices": [
+        "\"Truly this man was the Son of God!\"",
+        "\"He saved others, but not himself\"",
+        "\"He is calling Elijah\"",
+        "\"I find no fault in this man\""
+      ],
+      "answer": 0,
+      "explanation": "The centurion said, Truly this man was the Son of God!",
+      "ref": "Mark 15:39"
+    }
+  ],
+  "status": "draft"
+}

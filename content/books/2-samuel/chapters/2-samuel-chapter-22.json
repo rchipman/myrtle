@@ -1,0 +1,42 @@
+{
+  "id": "2-samuel-chapter-22",
+  "book": "2-samuel",
+  "chapter": 22,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "How does David's song begin?",
+      "choices": [
+        "\"The LORD is my shepherd\"",
+        "\"The heavens declare the glory of God\"",
+        "\"The LORD is my rock, my fortress, and my deliverer\"",
+        "\"Give thanks to the LORD, for He is good\""
+      ],
+      "answer": 2,
+      "explanation": "He said, \"The LORD is my rock, my fortress, and my deliverer.\"",
+      "ref": "2Sam 22:2"
+    },
+    {
+      "id": "q2",
+      "prompt": "What did David do in his distress?",
+      "choices": [
+        "He fled to the hills",
+        "He called upon the LORD",
+        "He gathered his army",
+        "He kept silent"
+      ],
+      "answer": 1,
+      "explanation": "\"In my distress I called upon the LORD; I cried out to my God.\"",
+      "ref": "2Sam 22:7"
+    },
+    {
+      "id": "q3",
+      "prompt": "What does David call the LORD, who lights up his darkness?",
+      "choices": ["His sword", "His crown", "His song", "His lamp"],
+      "answer": 3,
+      "explanation": "\"For You, O LORD, are my lamp; the LORD lights up my darkness.\"",
+      "ref": "2Sam 22:29"
+    }
+  ],
+  "status": "draft"
+}

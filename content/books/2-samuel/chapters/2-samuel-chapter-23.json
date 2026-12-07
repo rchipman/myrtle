@@ -1,0 +1,42 @@
+{
+  "id": "2-samuel-chapter-23",
+  "book": "2-samuel",
+  "chapter": 23,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "In David's last words, what is a just ruler like?",
+      "choices": [
+        "The light of the morning at sunrise",
+        "A cedar planted by water",
+        "A wall around a city",
+        "A lion among the flocks"
+      ],
+      "answer": 0,
+      "explanation": "Such a ruler \"is like the light of the morning at sunrise of a cloudless dawn.\"",
+      "ref": "2Sam 23:4"
+    },
+    {
+      "id": "q2",
+      "prompt": "What did David do with the water his men brought from the well at Bethlehem?",
+      "choices": [
+        "He drank it with thanks",
+        "He shared it among the three",
+        "He poured it out to the LORD",
+        "He sent it back to the well"
+      ],
+      "answer": 2,
+      "explanation": "He refused to drink it; instead, he poured it out to the LORD.",
+      "ref": "2Sam 23:16"
+    },
+    {
+      "id": "q3",
+      "prompt": "What did Benaiah kill in a pit on a snowy day?",
+      "choices": ["A bear", "A lion", "A wolf", "A wild ox"],
+      "answer": 1,
+      "explanation": "On a snowy day he went down into a pit and killed a lion.",
+      "ref": "2Sam 23:20"
+    }
+  ],
+  "status": "draft"
+}

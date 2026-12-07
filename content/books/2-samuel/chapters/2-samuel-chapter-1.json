@@ -1,0 +1,42 @@
+{
+  "id": "2-samuel-chapter-1",
+  "book": "2-samuel",
+  "chapter": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What did the man who brought news from Saul's camp say he was?",
+      "choices": ["A Philistine", "An Amalekite", "A Benjamite", "A Moabite"],
+      "answer": 1,
+      "explanation": "Asked where he was from, the young man answered, \"I am the son of a foreigner. I am an Amalekite.\"",
+      "ref": "2Sam 1:13"
+    },
+    {
+      "id": "q2",
+      "prompt": "What did David do when he heard that Saul and Jonathan were dead?",
+      "choices": [
+        "He held a feast for his men",
+        "He marched at once to Mount Gilboa",
+        "He took hold of his own clothes and tore them",
+        "He put on Saul's crown"
+      ],
+      "answer": 2,
+      "explanation": "David took hold of his own clothes and tore them, and all the men who were with him did the same.",
+      "ref": "2Sam 1:11"
+    },
+    {
+      "id": "q3",
+      "prompt": "Which line opens David's lament for Saul and Jonathan?",
+      "choices": [
+        "Your glory, O Israel, lies slain on your heights",
+        "The LORD is my rock and my fortress",
+        "Must the sword devour forever?",
+        "Blessed is the king who comes in peace"
+      ],
+      "answer": 0,
+      "explanation": "The lament begins, \"Your glory, O Israel, lies slain on your heights. How the mighty have fallen!\"",
+      "ref": "2Sam 1:19"
+    }
+  ],
+  "status": "draft"
+}

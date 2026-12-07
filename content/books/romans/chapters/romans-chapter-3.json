@@ -1,0 +1,47 @@
+{
+  "id": "romans-chapter-3",
+  "book": "romans",
+  "chapter": 3,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What advantage does Paul name first for the Jewish people?",
+      "choices": [
+        "They live in the promised land",
+        "They have never broken the law",
+        "They have the temple in Jerusalem",
+        "They were entrusted with the very words of God"
+      ],
+      "answer": 3,
+      "explanation": "Much in every way. First of all, they have been entrusted with the very words of God.",
+      "ref": "Rom 3:2"
+    },
+    {
+      "id": "q2",
+      "prompt": "What does Paul say the law brings, since no one is justified by its works?",
+      "choices": [
+        "Peace with God",
+        "Awareness of sin",
+        "A reason to boast",
+        "Freedom from judgment"
+      ],
+      "answer": 1,
+      "explanation": "No one will be justified in His sight by works of the law. For the law merely brings awareness of sin.",
+      "ref": "Rom 3:20"
+    },
+    {
+      "id": "q3",
+      "prompt": "How does Paul say a person is justified?",
+      "choices": [
+        "By faith apart from works of the law",
+        "By keeping every commandment",
+        "By being born a descendant of Abraham",
+        "By offering sacrifices in the temple"
+      ],
+      "answer": 0,
+      "explanation": "We maintain that a man is justified by faith apart from works of the law.",
+      "ref": "Rom 3:28"
+    }
+  ],
+  "status": "draft"
+}

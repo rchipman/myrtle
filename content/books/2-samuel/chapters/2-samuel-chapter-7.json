@@ -1,0 +1,47 @@
+{
+  "id": "2-samuel-chapter-7",
+  "book": "2-samuel",
+  "chapter": 7,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What did David say to Nathan about the ark?",
+      "choices": [
+        "It remained in a tent while he lived in a house of cedar",
+        "It should be sent back to Shiloh",
+        "It needed a new cart",
+        "It had been away from Israel too long"
+      ],
+      "answer": 0,
+      "explanation": "David said, \"Here I am, living in a house of cedar, while the ark of God remains in a tent.\"",
+      "ref": "2Sam 7:2"
+    },
+    {
+      "id": "q2",
+      "prompt": "What did the LORD say He Himself would do for David?",
+      "choices": [
+        "Give him the land of Egypt",
+        "Build him a city",
+        "Establish a house for him",
+        "Make him a prophet"
+      ],
+      "answer": 2,
+      "explanation": "\"The LORD declares to you that He Himself will establish a house for you.\"",
+      "ref": "2Sam 7:11"
+    },
+    {
+      "id": "q3",
+      "prompt": "How long did the LORD say David's throne would be established?",
+      "choices": [
+        "For forty years",
+        "Until his sons grew old",
+        "For a thousand generations",
+        "Forever"
+      ],
+      "answer": 3,
+      "explanation": "\"Your house and kingdom will endure forever before Me, and your throne will be established forever.\"",
+      "ref": "2Sam 7:16"
+    }
+  ],
+  "status": "draft"
+}

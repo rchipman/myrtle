@@ -1,0 +1,47 @@
+{
+  "id": "romans-chapter-4",
+  "book": "romans",
+  "chapter": 4,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What does Paul quote Scripture as saying about Abraham?",
+      "choices": [
+        "Abraham kept the whole law",
+        "Abraham offered a perfect sacrifice",
+        "Abraham believed God, and it was credited to him as righteousness",
+        "Abraham was chosen because of his wealth"
+      ],
+      "answer": 2,
+      "explanation": "Abraham believed God, and it was credited to him as righteousness.",
+      "ref": "Rom 4:3"
+    },
+    {
+      "id": "q2",
+      "prompt": "When does Paul say Abraham's faith was credited to him?",
+      "choices": [
+        "After he was circumcised",
+        "Before he was circumcised",
+        "When Isaac was born",
+        "When he received the law"
+      ],
+      "answer": 1,
+      "explanation": "Was it after his circumcision, or before? It was not after, but before.",
+      "ref": "Rom 4:10"
+    },
+    {
+      "id": "q3",
+      "prompt": "About how old does Paul say Abraham was when he kept believing the promise?",
+      "choices": [
+        "About forty",
+        "About sixty",
+        "About seventy-five",
+        "About a hundred"
+      ],
+      "answer": 3,
+      "explanation": "Without weakening in his faith, he acknowledged the decrepitness of his body, since he was about a hundred years old.",
+      "ref": "Rom 4:19"
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,42 @@
+{
+  "id": "2-samuel-chapter-5",
+  "book": "2-samuel",
+  "chapter": 5,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "How old was David when he became king?",
+      "choices": ["Twenty", "Thirty", "Forty", "Fifty"],
+      "answer": 1,
+      "explanation": "David was thirty years old when he became king, and he reigned forty years.",
+      "ref": "2Sam 5:4"
+    },
+    {
+      "id": "q2",
+      "prompt": "What did David call the fortress of Zion when he made it his home?",
+      "choices": [
+        "The City of Peace",
+        "The House of Judah",
+        "The City of David",
+        "The Stronghold of Israel"
+      ],
+      "answer": 2,
+      "explanation": "David took up residence in the fortress and called it the City of David.",
+      "ref": "2Sam 5:9"
+    },
+    {
+      "id": "q3",
+      "prompt": "What sound was David to wait for before he attacked the Philistines the second time?",
+      "choices": [
+        "Marching in the tops of the balsam trees",
+        "A ram's horn from Gibeon",
+        "Thunder over the valley",
+        "The shout of the priests"
+      ],
+      "answer": 0,
+      "explanation": "\"As soon as you hear the sound of marching in the tops of the balsam trees, move quickly.\"",
+      "ref": "2Sam 5:24"
+    }
+  ],
+  "status": "draft"
+}

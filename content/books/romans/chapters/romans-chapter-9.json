@@ -1,0 +1,42 @@
+{
+  "id": "romans-chapter-9",
+  "book": "romans",
+  "chapter": 9,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "How does Paul say he feels about his own people, Israel?",
+      "choices": [
+        "He has deep sorrow and unceasing anguish",
+        "He is angry with them",
+        "He has stopped thinking about them",
+        "He is proud of their success"
+      ],
+      "answer": 0,
+      "explanation": "I have deep sorrow and unceasing anguish in my heart.",
+      "ref": "Rom 9:2"
+    },
+    {
+      "id": "q2",
+      "prompt": "What does Paul say God's choosing depends on?",
+      "choices": [
+        "A person's effort",
+        "A person's family line",
+        "God's mercy",
+        "Keeping the law"
+      ],
+      "answer": 2,
+      "explanation": "It does not depend on man's desire or effort, but on God's mercy.",
+      "ref": "Rom 9:16"
+    },
+    {
+      "id": "q3",
+      "prompt": "What everyday worker does Paul use as a picture of God's right over what he makes?",
+      "choices": ["A shepherd", "A potter", "A farmer", "A builder"],
+      "answer": 1,
+      "explanation": "Does not the potter have the right to make from the same lump of clay one vessel for special occasions and another for common use?",
+      "ref": "Rom 9:21"
+    }
+  ],
+  "status": "draft"
+}

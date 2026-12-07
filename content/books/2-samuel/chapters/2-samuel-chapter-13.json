@@ -1,0 +1,42 @@
+{
+  "id": "2-samuel-chapter-13",
+  "book": "2-samuel",
+  "chapter": 13,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Who told Amnon to pretend to be ill?",
+      "choices": ["Absalom", "Joab", "Ahithophel", "Jonadab"],
+      "answer": 3,
+      "explanation": "Jonadab told him, \"Lie down on your bed and pretend you are ill.\"",
+      "ref": "2Sam 13:5"
+    },
+    {
+      "id": "q2",
+      "prompt": "Where did Tamar live after Amnon wronged her?",
+      "choices": [
+        "In the king's palace",
+        "In the house of her brother Absalom",
+        "With her mother's family in Geshur",
+        "In Hebron"
+      ],
+      "answer": 1,
+      "explanation": "So Tamar lived as a desolate woman in the house of her brother Absalom.",
+      "ref": "2Sam 13:20"
+    },
+    {
+      "id": "q3",
+      "prompt": "Where did Absalom go after Amnon was killed?",
+      "choices": [
+        "To the king of Geshur",
+        "To the Philistines at Gath",
+        "To Hebron",
+        "To Egypt"
+      ],
+      "answer": 0,
+      "explanation": "Absalom fled and went to Talmai son of Ammihud, the king of Geshur.",
+      "ref": "2Sam 13:37"
+    }
+  ],
+  "status": "draft"
+}

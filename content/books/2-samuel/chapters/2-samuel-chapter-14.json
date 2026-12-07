@@ -1,0 +1,47 @@
+{
+  "id": "2-samuel-chapter-14",
+  "book": "2-samuel",
+  "chapter": 14,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Whom did Joab send to speak to the king about Absalom?",
+      "choices": [
+        "Nathan the prophet",
+        "Zadok the priest",
+        "A wise woman from Tekoa",
+        "One of the king's sons"
+      ],
+      "answer": 2,
+      "explanation": "Joab sent to Tekoa to bring a wise woman from there, and he put the words in her mouth.",
+      "ref": "2Sam 14:2"
+    },
+    {
+      "id": "q2",
+      "prompt": "What limit did the king set when Absalom came back to Jerusalem?",
+      "choices": [
+        "He could not leave his house",
+        "He could not carry a sword",
+        "He had to give up his land",
+        "He must not see the king's face"
+      ],
+      "answer": 3,
+      "explanation": "The king said, \"He may return to his house, but he must not see my face.\"",
+      "ref": "2Sam 14:24"
+    },
+    {
+      "id": "q3",
+      "prompt": "How did Absalom get Joab to come to him at last?",
+      "choices": [
+        "He set Joab's barley field on fire",
+        "He sent him a gift of silver",
+        "He stood at the city gate",
+        "He wrote to the king"
+      ],
+      "answer": 0,
+      "explanation": "Absalom said, \"Joab's field is next to mine, and he has barley there. Go and set it on fire!\"",
+      "ref": "2Sam 14:30"
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,37 @@
+{
+  "id": "romans-chapter-16",
+  "book": "romans",
+  "chapter": 16,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Whom does Paul commend to the church as a servant of the church in Cenchrea?",
+      "choices": ["Prisca", "Junia", "Phoebe", "Julia"],
+      "answer": 2,
+      "explanation": "I commend to you our sister Phoebe, a servant of the church in Cenchrea.",
+      "ref": "Rom 16:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "What does Paul say Prisca and Aquila did for him?",
+      "choices": [
+        "They paid for his journey",
+        "They risked their lives for him",
+        "They carried his letter to Rome",
+        "They taught him the gospel"
+      ],
+      "answer": 1,
+      "explanation": "Greet Prisca and Aquila, my fellow workers in Christ Jesus, who have risked their lives for me.",
+      "ref": "Rom 16:3-4"
+    },
+    {
+      "id": "q3",
+      "prompt": "Who says he wrote down this letter?",
+      "choices": ["Timothy", "Gaius", "Erastus", "Tertius"],
+      "answer": 3,
+      "explanation": "I, Tertius, who wrote down this letter, greet you in the Lord.",
+      "ref": "Rom 16:22"
+    }
+  ],
+  "status": "draft"
+}

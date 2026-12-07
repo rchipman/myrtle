@@ -1,0 +1,42 @@
+{
+  "id": "2-samuel-chapter-12",
+  "book": "2-samuel",
+  "chapter": 12,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "In Nathan's story, what did the rich man take?",
+      "choices": [
+        "The poor man's field",
+        "The poor man's one ewe lamb",
+        "A traveler's cloak",
+        "His neighbor's vineyard"
+      ],
+      "answer": 1,
+      "explanation": "He would not take one of his own sheep or cattle. Instead, he took the poor man's lamb and prepared it for his guest.",
+      "ref": "2Sam 12:4"
+    },
+    {
+      "id": "q2",
+      "prompt": "What did Nathan say to David after David's angry reply?",
+      "choices": [
+        "\"The man has fled the city\"",
+        "\"The LORD is pleased with you\"",
+        "\"You are that man!\"",
+        "\"You have judged well\""
+      ],
+      "answer": 2,
+      "explanation": "Then Nathan said to David, \"You are that man!\"",
+      "ref": "2Sam 12:7"
+    },
+    {
+      "id": "q3",
+      "prompt": "What did David and Bathsheba name the son born to them later?",
+      "choices": ["Solomon", "Absalom", "Nathan", "Adonijah"],
+      "answer": 0,
+      "explanation": "She gave birth to a son, and they named him Solomon. Now the LORD loved the child.",
+      "ref": "2Sam 12:24"
+    }
+  ],
+  "status": "draft"
+}

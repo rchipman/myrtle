@@ -1,0 +1,42 @@
+{
+  "id": "2-samuel-chapter-24",
+  "book": "2-samuel",
+  "chapter": 24,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Who questioned the king's order to count the troops?",
+      "choices": ["Nathan", "Gad", "Abishai", "Joab"],
+      "answer": 3,
+      "explanation": "Joab replied, \"But why does my lord the king want to do such a thing?\"",
+      "ref": "2Sam 24:3"
+    },
+    {
+      "id": "q2",
+      "prompt": "Why did David ask to fall into the hand of the LORD?",
+      "choices": [
+        "Because His mercies are great",
+        "Because his enemies were too many",
+        "Because famine frightened him most",
+        "Because the prophet advised it"
+      ],
+      "answer": 0,
+      "explanation": "\"Please, let us fall into the hand of the LORD, for His mercies are great; but do not let me fall into the hands of men.\"",
+      "ref": "2Sam 24:14"
+    },
+    {
+      "id": "q3",
+      "prompt": "Why did David insist on paying Araunah for the threshing floor?",
+      "choices": [
+        "The law required a fair price",
+        "He would not offer the LORD offerings that cost him nothing",
+        "Araunah had asked for silver",
+        "He wanted to own land in Jerusalem"
+      ],
+      "answer": 1,
+      "explanation": "\"I will not offer to the LORD my God burnt offerings that cost me nothing.\"",
+      "ref": "2Sam 24:24"
+    }
+  ],
+  "status": "draft"
+}

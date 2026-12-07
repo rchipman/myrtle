@@ -1,0 +1,42 @@
+{
+  "id": "mark-chapter-8",
+  "book": "mark",
+  "chapter": 8,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "How many loaves did the disciples have before Jesus fed the four thousand?",
+      "choices": ["Two", "Seven", "Five", "Twelve"],
+      "answer": 1,
+      "explanation": "How many loaves do you have? Jesus asked. Seven, they replied.",
+      "ref": "Mark 8:5"
+    },
+    {
+      "id": "q2",
+      "prompt": "What did the blind man at Bethsaida say he saw after Jesus first touched him?",
+      "choices": [
+        "Only a bright light",
+        "Nothing at all",
+        "Jesus standing before him",
+        "People who looked like trees walking around"
+      ],
+      "answer": 3,
+      "explanation": "The man looked up and said he could see the people, but they looked like trees walking around.",
+      "ref": "Mark 8:24"
+    },
+    {
+      "id": "q3",
+      "prompt": "When Jesus asked, \"Who do you say I am?\", what did Peter answer?",
+      "choices": [
+        "You are the Christ",
+        "You are Elijah",
+        "You are John the Baptist",
+        "You are one of the prophets"
+      ],
+      "answer": 0,
+      "explanation": "Peter answered, You are the Christ.",
+      "ref": "Mark 8:29"
+    }
+  ],
+  "status": "draft"
+}
