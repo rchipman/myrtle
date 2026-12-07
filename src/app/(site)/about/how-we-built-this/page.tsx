@@ -292,6 +292,15 @@ export default function Page() {
       </Section>
 
       <Section id="cited" title="Works cited in our writing">
+        <p className={P}>
+          Every source behind our writing, with the pages that cite it, is
+          listed on{" "}
+          <Link href="/sources" className="underline underline-offset-4">
+            Sources
+          </Link>
+          , where you can search it or pick a book. The ones used across the
+          whole site are these:
+        </p>
         <SourcesList sources={SOURCES} heading={null} />
       </Section>
 

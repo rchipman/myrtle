@@ -141,6 +141,13 @@ export default function Page() {
           are tested regularly, and broken ones are fixed or replaced.
         </p>
         <p>
+          The full list, with the pages that cite each source, is on{" "}
+          <Link href="/sources" className="underline underline-offset-4">
+            Sources
+          </Link>
+          . Pick a book there to see everything behind it.
+        </p>
+        <p>
           Where religious traditions see something differently, we describe each
           view as its own followers would, and we don&rsquo;t take sides.
         </p>
