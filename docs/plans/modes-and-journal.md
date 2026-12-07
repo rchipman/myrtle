@@ -19,8 +19,8 @@ Rob, 2026-12-07:
 **Decided (Rob, 2026-12-07):**
 - It is in the MVP and gets built now, with the books resuming between steps.
 - New readers start in **Explorer**.
-- Saving a page is **bookmarking**, and the book award is renamed the
-  **Ribbon**.
+- Saving a page is **bookmarking**, so the book award stops being a
+  bookmark. It becomes a **stamp and seal** (below).
 - Explorer earns **its own awards**, so Scholar's bronze, silver and gold
   keep their meaning.
 
@@ -58,8 +58,24 @@ mergeable as now.
 Any path step, deep dive, key idea or Bible chapter can be bookmarked with
 one tap, in either mode.
 
-The award for finishing a book, called a bookmark until now, becomes the
-**Ribbon** in everything a reader sees (Rob). The code can keep its names.
+The award for finishing a book, called a bookmark until now, gets a new
+name and look: the stamp and the seal (below). The code can keep its names.
+
+## 2a. The book award: a stamp and a seal
+
+Rob chose this on 2026-12-07.
+
+- **Explorer earns the stamp: "you were there."** It is a passport stamp
+  for the book, in plain ink with no tiers. It goes into a passport on My
+  Journey, which has 66 spaces. Each book's stamp has its own motif and
+  place, such as an ark for Genesis, a burning bush for Exodus, or a sheaf
+  of grain for Ruth. It is not round, so it can't be mistaken for a
+  medallion.
+- **Scholar earns the seal: "you proved it."** It is a wax or clay seal
+  (a bulla) in bronze, silver or gold, on today's tier rules.
+- **A book with both** shows the seal pressed over its stamp.
+- **Visual design is Rob's call.** Nothing gets drawn until he describes or
+  sketches it, or approves a proposal.
 
 ## 3. Notes and highlights
 
