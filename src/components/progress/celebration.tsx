@@ -82,7 +82,7 @@ function MomentCard({ moment }: { moment: Moment }) {
             alt=""
           />
         ) : (
-          <PortraitPlaceholder size={64} label={moment.placeholder} />
+          <PortraitPlaceholder size={64} variant="medallion" />
         )}
       </span>
       <span className="min-w-0">

@@ -1,7 +1,8 @@
 import Image from "next/image";
-import { getPortrait, portraitSrc } from "@/lib/art";
+import { getPortrait, portraitSrc, standIn } from "@/lib/art";
+import { PLACEHOLDER_KINDS, type PlaceholderKind } from "@/lib/content/schema";
 import { cn } from "@/lib/cn";
-import { SprigPaths } from "./brand";
+import { ImageIcon } from "lucide-react";
 
 /**
  * A circular portrait token. Medallion = the full painted circle (cards, stations);
@@ -23,6 +24,7 @@ export function Portrait({
   className,
   preload,
   readingScale = false,
+  kind,
 }: {
   id: string;
   size: number;
@@ -34,13 +36,18 @@ export function Portrait({
   className?: string;
   preload?: boolean;
   readingScale?: boolean;
+  /** What it stands for, for the placeholder's icon until there is art. */
+  kind?: string;
 }) {
   const asset = getPortrait(id);
   if (!asset)
     return (
       <PortraitPlaceholder
         size={size}
-        label={alt ?? id}
+        kind={kind}
+        variant={variant}
+        locked={locked}
+        readingScale={readingScale}
         className={className}
       />
     );
@@ -81,77 +88,67 @@ export function Portrait({
   );
 }
 
+/** A loose kind ("place", "person") to its stand-in painting. */
+function standInKind(kind: string | undefined): PlaceholderKind {
+  if ((PLACEHOLDER_KINDS as readonly string[]).includes(kind ?? ""))
+    return kind as PlaceholderKind;
+  if (kind === "place") return "place-israel";
+  if (kind === "person") return "man";
+  return "concept";
+}
+
 /**
- * For an entity without art yet. From 40px up it is a Myrtle medallion: the
- * cream canvas and ring of a painted portrait, with the illuminated initial
- * (the drop caps' letter crossed by a myrtle sprig, laid to suit the letter).
- * Smaller, the sprig would be a smudge: a plain letter in a circle.
+ * For an entity without art yet: the stand-in medallion for its kind (an
+ * unfinished, faceless painting, content/art/portraits.json `placeholder-*`).
+ * Never a letter: the illuminated alphabet is for drop caps only (Rob,
+ * 2026-12-07). If no stand-in is showable, the hatched slot every
+ * picture-to-come shows (.art-placeholder), with a picture icon.
  */
 export function PortraitPlaceholder({
   size,
-  label,
+  kind,
+  variant,
+  locked,
+  readingScale,
   className,
 }: {
   size: number;
-  label: string;
+  /** "place", "person", or a stand-in kind ("woman-patriarchs"). */
+  kind?: string;
+  variant?: "medallion" | "bust";
+  locked?: boolean;
+  readingScale?: boolean;
+  /** Unused, kept so callers that name the subject still compile. */
+  label?: string;
   className?: string;
 }) {
-  const letter = label.slice(0, 1).toUpperCase();
-  if (size >= 40)
+  const id = standIn(standInKind(kind));
+  if (id)
     return (
-      <span
-        aria-hidden
-        className={cn(
-          "portrait-medallion inline-flex shrink-0 items-center justify-center rounded-full",
-          className,
-        )}
-        style={{
-          width: size,
-          height: size,
-          padding: Math.max(1.5, Math.round(size * 0.035)),
-        }}
-      >
-        <span className="relative flex size-full items-center justify-center overflow-hidden rounded-full border border-rule">
-          {/* The sprig rises in the open left of the circle, the same for
-              every letter, so no letter's strokes swallow it. */}
-          <svg
-            className="absolute"
-            style={{
-              left: "15%",
-              top: "16%",
-              width: "28%",
-              height: "62%",
-              transform: "rotate(-14deg)",
-            }}
-            viewBox="40 40 170 320"
-            preserveAspectRatio="xMidYMid meet"
-          >
-            <SprigPaths />
-          </svg>
-          <span
-            className="relative leading-none text-ink"
-            style={{
-              fontFamily: "var(--font-display-canon)",
-              fontSize: size * 0.46,
-              paddingTop: size * 0.03,
-              marginLeft: size * 0.16,
-            }}
-          >
-            {letter}
-          </span>
-        </span>
-      </span>
+      <Portrait
+        id={id}
+        size={size}
+        variant={variant}
+        locked={locked}
+        readingScale={readingScale}
+        alt=""
+        className={className}
+      />
     );
   return (
     <span
       aria-hidden
       className={cn(
-        "inline-flex shrink-0 items-center justify-center rounded-full border border-rule-strong bg-surface-sunken font-display text-ink-muted",
+        "art-placeholder inline-grid shrink-0 place-items-center rounded-full",
         className,
       )}
-      style={{ width: size, height: size, fontSize: size * 0.48 }}
+      style={{ width: size, height: size }}
     >
-      {letter}
+      <ImageIcon
+        className="text-ink-muted/70"
+        style={{ width: size * 0.36, height: size * 0.36 }}
+        strokeWidth={1.5}
+      />
     </span>
   );
 }

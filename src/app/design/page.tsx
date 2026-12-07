@@ -348,13 +348,15 @@ export default function DesignPage() {
               Medallions without a painting yet
             </p>
             <ul
-              aria-label="Medallion initials, A to Z"
-              className="grid grid-cols-6 gap-4 sm:grid-cols-9 2xl:grid-cols-13"
+              aria-label="Stand-in medallions, by kind"
+              className="grid grid-cols-3 gap-4 sm:grid-cols-6"
             >
-              {Object.keys(SPRIG_PLACEMENT).map((l) => (
-                <li key={l} className="flex flex-col items-center gap-2">
-                  <PortraitPlaceholder size={96} label={l} />
-                  <PortraitPlaceholder size={48} label={l} />
+              {/* never a letter: the alphabet is for drop caps only (Rob, 2026-12-07) */}
+              {["person", "place", "concept"].map((k) => (
+                <li key={k} className="flex flex-col items-center gap-2">
+                  <PortraitPlaceholder size={96} kind={k} />
+                  <PortraitPlaceholder size={48} kind={k} />
+                  <span className="font-ui text-xs text-ink-muted">{k}</span>
                 </li>
               ))}
             </ul>

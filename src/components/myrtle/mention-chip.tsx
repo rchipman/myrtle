@@ -31,7 +31,7 @@ export type MentionView = EntityView & {
  * tagged with) with a dashed underline. Hovering shows a small card; in the
  * Bible reader on a wide screen, pressing it opens the same card as an entry
  * in the side panel. Elsewhere pressing it opens the card as a sheet: the
- * portrait (or the medallion initial), what it is, the name, one line about
+ * portrait (or its stand-in medallion), what it is, the name, one line about
  * it and a link to its glossary entry.
  *
  * The same native popover as the Then & Now chips, so it shares their
@@ -55,6 +55,7 @@ export function MentionChip({
         <Portrait
           id={view.portrait ?? ""}
           alt={view.portrait ? "" : view.name}
+          kind={view.kind}
           size={48}
           variant="bust"
         />

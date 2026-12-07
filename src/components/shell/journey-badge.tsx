@@ -108,7 +108,11 @@ export function JourneyBadge({
                 alt=""
               />
             ) : (
-              <PortraitPlaceholder size={size} label={s?.place ?? ""} />
+              <PortraitPlaceholder
+                size={size}
+                kind="place"
+                variant="medallion"
+              />
             )}
           </span>
         </span>

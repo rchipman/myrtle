@@ -125,6 +125,7 @@ function Preview({ entity, large }: { entity: EntityView; large?: boolean }) {
           id={entity.portrait ?? ""}
           alt={entity.portrait ? "" : entity.name}
           size={large ? 64 : 48}
+          kind={entity.kind}
           variant="bust"
         />
         <span className="min-w-0">
@@ -172,7 +173,7 @@ function Preview({ entity, large }: { entity: EntityView; large?: boolean }) {
 
 /**
  * An entity as a row, in the style of the opened book's key players: a round
- * Myrtle medallion (the painting, or the illuminated initial until there is
+ * Myrtle medallion (the painting, or its kind's stand-in until there is
  * one), the name and
  * a two-line summary. Click opens the same sheet as a chip, with the whole
  * entry.
@@ -188,9 +189,9 @@ export function EntityRow({ entity }: { entity: EntityView }) {
       >
         <Portrait
           id={entity.portrait ?? ""}
-          // the name follows; a medallion without art takes its initial from it
           alt={entity.portrait ? "" : entity.name}
           size={48}
+          kind={entity.kind}
         />
         <span className="min-w-0">
           <span className="block font-reading text-[1.1875rem] leading-snug text-ink">

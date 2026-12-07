@@ -46,7 +46,11 @@ export function CollectionShelf({
                 alt=""
               />
             ) : (
-              <PortraitPlaceholder size={64} label={it.name} />
+              <PortraitPlaceholder
+                size={64}
+                variant="medallion"
+                locked={!it.collected}
+              />
             )}
             <span
               className={`mt-2 font-ui text-xs leading-tight ${it.collected ? "font-medium" : "text-ink-muted"}`}

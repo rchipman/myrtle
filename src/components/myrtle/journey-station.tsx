@@ -44,7 +44,7 @@ export function JourneyStation({
             alt=""
           />
         ) : (
-          <PortraitPlaceholder size={size} label={place} />
+          <PortraitPlaceholder size={size} kind="place" variant="medallion" />
         )}
         {locked && (
           <span className="absolute -right-0.5 -bottom-0.5 inline-flex size-7 items-center justify-center rounded-full border border-rule-strong bg-surface-raised text-ink-muted">

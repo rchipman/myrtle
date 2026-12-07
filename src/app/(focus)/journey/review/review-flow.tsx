@@ -567,7 +567,11 @@ function ResultStep({
                 alt=""
               />
             ) : (
-              <PortraitPlaceholder size={112} label={station.place} />
+              <PortraitPlaceholder
+                size={112}
+                kind="place"
+                variant="medallion"
+              />
             )}
           </span>
         )}

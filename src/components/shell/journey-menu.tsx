@@ -56,7 +56,7 @@ export function JourneyMenuPanel({
           {s?.portrait ? (
             <Portrait id={s.portrait} size={48} variant="medallion" alt="" />
           ) : (
-            <PortraitPlaceholder size={48} label={s?.place ?? ""} />
+            <PortraitPlaceholder size={48} kind="place" variant="medallion" />
           )}
         </span>
         <span className="flex min-w-0 flex-1 flex-col gap-0.5">

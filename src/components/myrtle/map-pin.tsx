@@ -52,7 +52,12 @@ export function MapPin({
         {portrait ? (
           <Portrait id={portrait} size={size} variant="bust" locked={locked} />
         ) : (
-          <PortraitPlaceholder size={size} label={name} />
+          <PortraitPlaceholder
+            size={size}
+            kind="place"
+            variant="bust"
+            locked={locked}
+          />
         )}
         <span
           aria-hidden

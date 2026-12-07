@@ -23,6 +23,7 @@ import { isVisible } from "./load";
 import { BOOK_BY_OSIS, bookSlug } from "@/lib/bible/books";
 import { atlasBookHref } from "@/lib/atlas-href";
 import { getContent, toEntityView } from "./site-content";
+import { nameStandInKind, standIn } from "@/lib/art";
 import { featuredIn, nameWhere } from "./name-reach";
 import {
   speechByVerse,
@@ -59,6 +60,8 @@ function viewFor(e: NameEntry, ours: Map<string, MentionView>): MentionView {
     name: e.name,
     summary: e.brief ?? e.about ?? "",
     glossary: false,
+    // no art of its own: the stand-in for its kind and time, never a letter
+    portrait: standIn(nameStandInKind(e)),
   };
 }
 

@@ -212,6 +212,7 @@ function Entry({ entry: e }: { entry: GlossaryEntry }) {
       <Portrait
         id={e.portrait ?? ""}
         alt={e.portrait ? "" : e.name}
+        kind={e.key.split("-")[0]}
         size={56}
       />
       <div className="min-w-0">

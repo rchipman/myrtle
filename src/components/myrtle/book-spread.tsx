@@ -327,6 +327,7 @@ function StoryStop({
                 key={x.id}
                 id={x.portrait ?? ""}
                 alt={x.name}
+                kind="person"
                 size={28}
                 className="ring-2 ring-surface-raised"
               />
@@ -346,8 +347,8 @@ function CastItem({ book, c }: { book: string; c: CastMember }) {
     >
       <Portrait
         id={c.portrait ?? ""}
-        // the name follows; a placeholder takes its initial from it
         alt={c.portrait ? "" : c.name}
+        kind="person"
         size={56}
       />
       <span className="min-w-0">

@@ -194,7 +194,12 @@ function Token({ m }: { m: CastMember }) {
       </span>
     );
   return (
-    <Portrait id={m.portrait ?? ""} alt={m.portrait ? "" : m.name} size={40} />
+    <Portrait
+      id={m.portrait ?? ""}
+      alt={m.portrait ? "" : m.name}
+      size={40}
+      kind="person"
+    />
   );
 }
 

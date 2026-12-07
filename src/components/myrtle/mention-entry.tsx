@@ -45,6 +45,7 @@ export function MentionEntry({ view }: { view: MentionView }) {
         <Portrait
           id={view.portrait ?? ""}
           alt={view.portrait ? "" : view.name}
+          kind={view.kind}
           size={64}
           variant="bust"
         />
