@@ -74,7 +74,9 @@ export default async function Page({
   const { book, ideas, idea } = found;
   const { next } = neighbours(ideas, idea.id);
   const open = `/read/${book.id}/open`;
-  const leave = `/read/${book.id}#idea-${idea.id}`;
+  // Back where the card was opened from (came-from.tsx); opened straight
+  // from a link elsewhere, the opened book's ways in.
+  const leave = `/read/${book.id}/open#dive-in`;
   const at = ideas.findIndex((i) => i.id === idea.id) + 1;
 
   const prose = ideaProse(idea, idea.id);
@@ -157,7 +159,7 @@ export default async function Page({
 
   return (
     <>
-      <EscapeTo href={leave} />
+      <EscapeTo href={leave} back />
       <ViewRecorder
         kind="idea"
         id={`${book.id}/${idea.id}`}

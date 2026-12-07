@@ -1090,6 +1090,12 @@ html .tr-pair[data-pick="KJV"] [data-tr="BSB"] {
   border-radius: var(--radius-sm);
   box-shadow: 0 0.75rem 2.5rem rgb(0 0 0 / 0.25);
 }
+/* The plate on the whole-book page's banner: smaller, and at home without a picture. */
+.book-banner-plate {
+  margin: var(--space-4);
+  padding: var(--space-4) var(--space-6);
+  min-width: 16rem;
+}
 .book-cover-credit {
   position: absolute;
   left: var(--space-4);

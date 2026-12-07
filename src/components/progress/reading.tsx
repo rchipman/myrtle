@@ -1,4 +1,5 @@
 "use client";
+import { cn } from "@/lib/cn";
 import { Check } from "lucide-react";
 import { useEffect, useRef, type ReactNode } from "react";
 import { useProgress, useReadCredit } from "@/lib/progress/hooks";
@@ -87,13 +88,19 @@ export function IdeaStatus({
 }
 
 /** The reader's progress through one book, for the top of its page. */
-export function BookProgressLine({ book }: { book: CatalogBook }) {
+export function BookProgressLine({
+  book,
+  className = "mt-5 max-w-md",
+}: {
+  book: CatalogBook;
+  className?: string;
+}) {
   const progress = useProgress();
   if (!progress) return null;
   const [p] = bookProgress(progress, { books: [book] });
   if (p.ideasRead === 0 && p.mastered === 0) return null;
   return (
-    <div className="mt-5 max-w-md font-ui">
+    <div className={cn("font-ui", className)}>
       <p className="flex justify-between text-sm">
         <span>
           {p.ideasRead} of {p.ideasTotal} ideas read

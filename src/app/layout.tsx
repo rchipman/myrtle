@@ -4,6 +4,7 @@ import { fontVariables } from "@/lib/fonts";
 import { readingBootScript } from "@/lib/reading-settings";
 import { themeBootScript } from "@/lib/theme";
 import "./globals.css";
+import { CameFromRecorder } from "@/components/shell/came-from";
 
 export const metadata: Metadata = {
   title: { default: "Myrtle", template: "%s · Myrtle" },
@@ -38,7 +39,10 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           }}
         />
       </head>
-      <body className="min-h-dvh">{children}</body>
+      <body className="min-h-dvh">
+        <CameFromRecorder />
+        {children}
+      </body>
     </html>
   );
 }

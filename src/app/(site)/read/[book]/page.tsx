@@ -7,6 +7,7 @@ import { ChapterGrid } from "@/components/bible/chapter-grid";
 import { BookTestLink } from "@/components/bible/book-test-link";
 import { BOOK_BY_OSIS } from "@/lib/bible/books";
 import { BookArt } from "@/components/myrtle/book-art";
+import { Flower } from "@/components/myrtle/brand";
 import { CertaintyBadge } from "@/components/myrtle/certainty-badge";
 import { Disclosure } from "@/components/myrtle/disclosure";
 import { FocusStart } from "@/components/myrtle/focus-start";
@@ -122,56 +123,55 @@ export default async function Page({ params }: PageProps<"/read/[book]">) {
       />
       <HereMark />
 
-      {/* The cover: picture, title, the short version and the way in. */}
+      {/* The cover (Rob, 2026-12-06): the painting with a plate holding only
+          the book's name and era, as on the opened book's cover; under it
+          the facts and the ways in. */}
       <header className="mt-6">
-        {hero && (
+        {hero ? (
           <BookArt
             slot={hero}
             shape="banner"
             preload
             sizes="(min-width: 80rem) 80rem, 100vw"
-          />
-        )}
-        <div className="mt-(--space-5) grid gap-(--space-5) lg:grid-cols-[minmax(0,1fr)_auto] lg:items-end">
-          <div className="max-w-3xl">
-            <p className="flex flex-wrap items-center gap-x-2 gap-y-1 font-sans text-xs font-medium tracking-[0.14em] text-ink-muted uppercase">
-              <span>{GENRE_LABEL[book.genre]}</span>
-              <span aria-hidden>·</span>
-              <span>{book.readingMinutes} min read</span>
-              <span aria-hidden>·</span>
-              <span>
-                {ideas.length} {ideas.length === 1 ? "idea" : "ideas"}
-              </span>
-              {era && (
-                <>
-                  <span aria-hidden>·</span>
-                  <span>{era}</span>
-                </>
-              )}
-            </p>
-            <h1 className="mt-2 font-read text-read-4 leading-read-tight font-medium text-balance">
-              {book.title}
-            </h1>
-            <p className="mt-3 font-read text-read-1 leading-read text-pretty text-ink-muted">
-              {book.bigIdea}
-            </p>
-            {catalogBook && <BookProgressLine book={catalogBook} />}
-          </div>
-          <div className="flex flex-wrap items-center gap-(--space-2) lg:flex-col lg:items-end">
-            <FocusStart
-              book={book.id}
-              ideas={ideas.map((i) => ({ id: i.id, title: i.title }))}
+          >
+            <CoverPlate
+              title={book.title}
+              era={era ?? GENRE_LABEL[book.genre]}
             />
-            <Link href={`/read/${book.id}/open`} className={FOCUS_QUIET}>
-              <BookOpen aria-hidden className="size-4" />
-              Open the book
-            </Link>
+          </BookArt>
+        ) : (
+          <CoverPlate title={book.title} era={era ?? GENRE_LABEL[book.genre]} />
+        )}
+        {/* One line: the facts, then the ways in with the main one last
+            (as in the opened book's bar); progress runs under it all. */}
+        <div className="mt-(--space-4) flex flex-wrap items-center justify-between gap-x-(--space-5) gap-y-(--space-3)">
+          <p className="flex flex-wrap items-center gap-x-2 gap-y-1 font-sans text-xs font-medium tracking-[0.14em] text-ink-muted uppercase">
+            <span>{GENRE_LABEL[book.genre]}</span>
+            <span aria-hidden>·</span>
+            <span>{book.readingMinutes} min read</span>
+            <span aria-hidden>·</span>
+            <span>
+              {ideas.length} {ideas.length === 1 ? "idea" : "ideas"}
+            </span>
+          </p>
+          <div className="flex flex-wrap items-center gap-(--space-2)">
             <a href="#chapters" className={FOCUS_QUIET}>
               <ScrollText aria-hidden className="size-4" />
               Read the Bible text
             </a>
+            <Link href={`/read/${book.id}/open`} className={FOCUS_QUIET}>
+              <BookOpen aria-hidden className="size-4" />
+              Open the book
+            </Link>
+            <FocusStart
+              book={book.id}
+              ideas={ideas.map((i) => ({ id: i.id, title: i.title }))}
+            />
           </div>
         </div>
+        {catalogBook && (
+          <BookProgressLine book={catalogBook} className="mt-(--space-4)" />
+        )}
       </header>
 
       {/* Before you read: five cards, each with its picture. */}
@@ -431,6 +431,28 @@ export default async function Page({ params }: PageProps<"/read/[book]">) {
           </Disclosure>
         </section>
       )}
+    </div>
+  );
+}
+
+/** The plate on the cover: Myrtle's flower between gilt rules, the era, the name. */
+function CoverPlate({ title, era }: { title: string; era: string }) {
+  return (
+    <div className="book-cover-plate book-banner-plate">
+      <span
+        aria-hidden
+        className="mb-(--space-2) flex items-center justify-center gap-3"
+      >
+        <span className="h-px w-10 bg-gilt" />
+        <svg viewBox="-26 -26 52 52" className="size-6">
+          <Flower />
+        </svg>
+        <span className="h-px w-10 bg-gilt" />
+      </span>
+      <p className="type-ui-overline text-ink-muted">{era}</p>
+      <h1 className="mt-(--space-1) font-read text-read-4 leading-read-tight font-medium">
+        {title}
+      </h1>
     </div>
   );
 }

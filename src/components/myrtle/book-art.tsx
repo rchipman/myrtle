@@ -1,4 +1,5 @@
 import Image from "next/image";
+import type React from "react";
 import { ImageIcon } from "lucide-react";
 import type { ArtSlot } from "@/lib/book-art";
 import { cn } from "@/lib/cn";
@@ -20,6 +21,7 @@ export function BookArt({
   sizes,
   preload,
   className,
+  children,
 }: {
   slot: ArtSlot;
   /** hero: across the top of the opened spread; banner: a free-standing wide picture; card: the top of a card; portrait: beside a row. */
@@ -27,6 +29,8 @@ export function BookArt({
   sizes: string;
   preload?: boolean;
   className?: string;
+  /** Laid over the picture, centred: a book's cover plate. */
+  children?: React.ReactNode;
 }) {
   const img = slot.image;
   const frame = cn(
@@ -53,6 +57,7 @@ export function BookArt({
               shape === "portrait" ? "size-5" : "size-8",
             )}
           />
+          {children}
         </div>
         {(shape === "hero" || shape === "banner") && (
           <figcaption className={caption(shape)}>
@@ -75,6 +80,11 @@ export function BookArt({
           style={{ objectPosition: `${fx * 100}% ${fy * 100}%` }}
           className="object-cover"
         />
+        {children && (
+          <div className="absolute inset-0 grid place-items-center">
+            {children}
+          </div>
+        )}
       </div>
       {(shape === "hero" || shape === "banner") && (
         <figcaption className={caption(shape)}>{img.title}</figcaption>

@@ -1,6 +1,7 @@
 "use client";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
+import { useCameFrom } from "@/components/shell/came-from";
 import { ArrowLeft, ArrowRight, RotateCcw } from "lucide-react";
 import { useEffect, useRef, useState, type ReactNode } from "react";
 import { CollectibleCard } from "@/components/progress/collectible-card";
@@ -67,6 +68,7 @@ export function IdeaCardFlow({
    */
   backdrops?: (string | undefined)[];
 }) {
+  const leaveTo = useCameFrom(leave);
   const questions = quiz?.questions ?? [];
   const P = pages.length;
   const Q = questions.length;
@@ -268,7 +270,7 @@ export function IdeaCardFlow({
       label={overline}
       caption={overline}
       status={label}
-      leave={{ href: leave, label: "Close the idea" }}
+      leave={{ href: leaveTo, label: "Close the idea" }}
       progress={{
         count: segments,
         at: step,
