@@ -7,49 +7,58 @@
       "from": [10, 28],
       "to": [12, 104],
       "text": "“Do not be afraid! For behold, I bring you good news of great joy that will be for all the people: Today in the city of David a Savior has been born to you. He is Christ the Lord! And this will be a sign to you: You will find a baby wrapped in swaddling cloths and lying in a manger.”",
-      "checked": false
+      "checked": true,
+      "label": "an angel of the Lord",
+      "note": "The angel who appears to the shepherds; readings differ on whether an angel of the Lord is God speaking, so not set as God's words."
     },
     {
       "id": "q2",
       "from": [14, 0],
       "to": [14, 81],
       "text": "“Glory to God in the highest, and on earth peace to men on whom His favor rests!”",
-      "checked": false
+      "checked": true,
+      "label": "the heavenly host"
     },
     {
       "id": "q3",
       "from": [15, 87],
       "to": [15, 186],
       "text": "“Let us go to Bethlehem and see this thing that has happened, which the Lord has made known to us.”",
-      "checked": false
+      "checked": true,
+      "label": "the shepherds"
     },
     {
       "id": "q4",
       "from": [23, 42],
       "to": [23, 97],
       "text": "“Every firstborn male shall be consecrated to the Lord”",
-      "checked": false
+      "checked": true,
+      "who": "lord",
+      "note": "Exodus 13:2 (with 13:12), God's command to Moses, from \"the Law of the Lord\"."
     },
     {
       "id": "q5",
       "from": [24, 61],
       "to": [24, 106],
       "text": "“A pair of turtledoves or two young pigeons.”",
-      "checked": false
+      "checked": true,
+      "who": "lord",
+      "note": "Leviticus 12:8, from the law the LORD gave Moses for a mother's purification."
     },
     {
       "id": "q6",
       "from": [29, 0],
       "to": [32, 77],
       "text": "“Sovereign Lord, as You have promised, You now dismiss Your servant in peace. For my eyes have seen Your salvation, which You have prepared in the sight of all people, a light for revelation to the Gentiles, and for glory to Your people Israel.”",
-      "checked": false
+      "checked": true,
+      "who": "simeon-luke-2-25"
     },
     {
       "id": "q7",
       "from": [34, 54],
       "to": [35, 96],
       "text": "“Behold, this Child is appointed to cause the rise and fall of many in Israel, and to be a sign that will be spoken against, so that the thoughts of many hearts will be revealed—and a sword will pierce your soul as well.”",
-      "checked": false,
+      "checked": true,
       "who": "simeon-luke-2-25"
     },
     {
@@ -57,28 +66,32 @@
       "from": [48, 48],
       "to": [48, 86],
       "text": "“Child, why have You done this to us?”",
-      "checked": false
+      "checked": true,
+      "who": "mary"
     },
     {
       "id": "q9",
       "from": [48, 105],
       "to": [48, 163],
       "text": "“Your father and I have been anxiously searching for You.”",
-      "checked": false
+      "checked": true,
+      "who": "mary"
     },
     {
       "id": "q10",
       "from": [49, 0],
       "to": [49, 30],
       "text": "“Why were you looking for Me?”",
-      "checked": false
+      "checked": true,
+      "who": "jesus"
     },
     {
       "id": "q11",
       "from": [49, 41],
       "to": [49, 98],
       "text": "“Did you not know that I had to be in My Father’s house?”",
-      "checked": false
+      "checked": true,
+      "who": "jesus"
     }
   ]
 }

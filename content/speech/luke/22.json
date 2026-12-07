@@ -7,64 +7,73 @@
       "from": [8, 35],
       "to": [8, 89],
       "text": "“Go and make preparations for us to eat the Passover.”",
-      "checked": false
+      "checked": true,
+      "who": "jesus"
     },
     {
       "id": "q2",
       "from": [9, 0],
       "to": [9, 37],
       "text": "“Where do You want us to prepare it?”",
-      "checked": false
+      "checked": true,
+      "label": "Peter and John"
     },
     {
       "id": "q3",
       "from": [10, 13],
       "to": [12, 85],
       "text": "“When you enter the city, a man carrying a jug of water will meet you. Follow him to the house he enters, and say to the owner of that house, ‘The Teacher asks: Where is the guest room, where I may eat the Passover with My disciples?’ And he will show you a large upper room, already furnished. Make preparations there.”",
-      "checked": false
+      "checked": true,
+      "who": "jesus"
     },
     {
       "id": "q4",
       "from": [11, 36],
       "to": [11, 128],
       "text": "‘The Teacher asks: Where is the guest room, where I may eat the Passover with My disciples?’",
-      "checked": false,
-      "within": "q3"
+      "checked": true,
+      "within": "q3",
+      "who": "jesus",
+      "note": "The message Jesus gives Peter and John for the owner of the house."
     },
     {
       "id": "q5",
       "from": [15, 21],
       "to": [16, 89],
       "text": "“I have eagerly desired to eat this Passover with you before My suffering. For I tell you that I will not eat it again until it is fulfilled in the kingdom of God.”",
-      "checked": false
+      "checked": true,
+      "who": "jesus"
     },
     {
       "id": "q6",
       "from": [17, 47],
       "to": [18, 106],
       "text": "“Take this and divide it among yourselves. For I tell you that I will not drink of the fruit of the vine from now on until the kingdom of God comes.”",
-      "checked": false
+      "checked": true,
+      "who": "jesus"
     },
     {
       "id": "q7",
       "from": [19, 78],
       "to": [19, 141],
       "text": "“This is My body, given for you; do this in remembrance of Me.”",
-      "checked": false
+      "checked": true,
+      "who": "jesus"
     },
     {
       "id": "q8",
       "from": [20, 55],
       "to": [22, 95],
       "text": "“This cup is the new covenant in My blood, which is poured out for you. Look! The hand of My betrayer is with Mine on the table. Indeed, the Son of Man will go as it has been determined, but woe to that man who betrays Him.”",
-      "checked": false
+      "checked": true,
+      "who": "jesus"
     },
     {
       "id": "q9",
       "from": [25, 19],
       "to": [32, 122],
       "text": "“The kings of the Gentiles lord it over them, and those in authority over them call themselves benefactors. But you shall not be like them. Instead, the greatest among you should be like the youngest, and the one who leads like the one who serves. For who is greater, the one who reclines at the table or the one who serves? Is it not the one who reclines? But I am among you as one who serves. You are the ones who have stood by Me in My trials. And I bestow on you a kingdom, just as My Father has bestowed one on Me, so that you may eat and drink at My table in My kingdom and sit on thrones, judging the twelve tribes of Israel. Simon, Simon, Satan has asked to sift all of you like wheat. But I have prayed for you, Simon, that your faith will not fail. And when you have turned back, strengthen your brothers.”",
-      "checked": false,
+      "checked": true,
       "who": "jesus"
     },
     {
@@ -72,7 +81,7 @@
       "from": [33, 0],
       "to": [33, 7],
       "text": "“Lord,”",
-      "checked": false,
+      "checked": true,
       "who": "peter"
     },
     {
@@ -80,7 +89,7 @@
       "from": [33, 20],
       "to": [33, 76],
       "text": "“I am ready to go with You even to prison and to death.”",
-      "checked": false,
+      "checked": true,
       "who": "peter"
     },
     {
@@ -88,7 +97,7 @@
       "from": [34, 19],
       "to": [34, 123],
       "text": "“I tell you, Peter, the rooster will not crow today until you have denied three times that you know Me.”",
-      "checked": false,
+      "checked": true,
       "who": "jesus"
     },
     {
@@ -96,7 +105,7 @@
       "from": [35, 23],
       "to": [35, 100],
       "text": "“When I sent you out without purse or bag or sandals, did you lack anything?”",
-      "checked": false,
+      "checked": true,
       "who": "jesus"
     },
     {
@@ -104,78 +113,89 @@
       "from": [35, 101],
       "to": [35, 111],
       "text": "“Nothing,”",
-      "checked": false
+      "checked": true,
+      "label": "the disciples"
     },
     {
       "id": "q15",
       "from": [36, 0],
       "to": [36, 15],
       "text": "“Now, however,”",
-      "checked": false
+      "checked": true,
+      "who": "jesus"
     },
     {
       "id": "q16",
       "from": [36, 30],
       "to": [37, 164],
       "text": "“the one with a purse should take it, and likewise a bag; and the one without a sword should sell his cloak and buy one. For I tell you that this Scripture must be fulfilled in Me: ‘And He was numbered with the transgressors.’ For what is written about Me is reaching its fulfillment.”",
-      "checked": false
+      "checked": true,
+      "who": "jesus"
     },
     {
       "id": "q17",
       "from": [37, 60],
       "to": [37, 105],
       "text": "‘And He was numbered with the transgressors.’",
-      "checked": false,
-      "within": "q16"
+      "checked": true,
+      "within": "q16",
+      "who": "lord",
+      "note": "Isaiah 53:12, God speaking of his Servant (\"I will allot Him a portion\")."
     },
     {
       "id": "q18",
       "from": [38, 14],
       "to": [38, 48],
       "text": "“Look, Lord, here are two swords.”",
-      "checked": false
+      "checked": true,
+      "label": "the disciples"
     },
     {
       "id": "q19",
       "from": [38, 49],
       "to": [38, 66],
       "text": "“That is enough,”",
-      "checked": false
+      "checked": true,
+      "who": "jesus"
     },
     {
       "id": "q20",
       "from": [40, 41],
       "to": [40, 88],
       "text": "“Pray that you will not enter into temptation.”",
-      "checked": false
+      "checked": true,
+      "who": "jesus"
     },
     {
       "id": "q21",
       "from": [42, 0],
       "to": [42, 88],
       "text": "“Father, if You are willing, take this cup from Me. Yet not My will, but Yours be done.”",
-      "checked": false
+      "checked": true,
+      "who": "jesus"
     },
     {
       "id": "q22",
       "from": [46, 0],
       "to": [46, 23],
       "text": "“Why are you sleeping?”",
-      "checked": false
+      "checked": true,
+      "who": "jesus"
     },
     {
       "id": "q23",
       "from": [46, 34],
       "to": [46, 95],
       "text": "“Get up and pray so that you will not enter into temptation.”",
-      "checked": false
+      "checked": true,
+      "who": "jesus"
     },
     {
       "id": "q24",
       "from": [48, 21],
       "to": [48, 75],
       "text": "“Judas, are you betraying the Son of Man with a kiss?”",
-      "checked": false,
+      "checked": true,
       "who": "jesus"
     },
     {
@@ -183,14 +203,15 @@
       "from": [49, 58],
       "to": [49, 99],
       "text": "“Lord, should we strike with our swords?”",
-      "checked": false
+      "checked": true,
+      "label": "those around Jesus"
     },
     {
       "id": "q26",
       "from": [51, 20],
       "to": [51, 38],
       "text": "“No more of this!”",
-      "checked": false,
+      "checked": true,
       "who": "jesus"
     },
     {
@@ -198,7 +219,7 @@
       "from": [52, 88],
       "to": [53, 140],
       "text": "“Have you come out with swords and clubs as you would against an outlaw? Every day I was with you in the temple courts, and you did not lay a hand on Me. But this hour belongs to you and to the power of darkness.”",
-      "checked": false,
+      "checked": true,
       "who": "jesus"
     },
     {
@@ -206,29 +227,31 @@
       "from": [56, 75],
       "to": [56, 104],
       "text": "“This man also was with Him,”",
-      "checked": false
+      "checked": true,
+      "label": "a servant girl"
     },
     {
       "id": "q29",
       "from": [57, 21],
       "to": [57, 48],
       "text": "“Woman, I do not know Him,”",
-      "checked": false
+      "checked": true,
+      "who": "peter"
     },
     {
       "id": "q30",
       "from": [58, 51],
       "to": [58, 78],
       "text": "“You also are one of them.”",
-      "checked": false,
-      "who": "peter"
+      "checked": true,
+      "label": "someone else"
     },
     {
       "id": "q31",
       "from": [58, 95],
       "to": [58, 111],
       "text": "“Man, I am not.”",
-      "checked": false,
+      "checked": true,
       "who": "peter"
     },
     {
@@ -236,14 +259,15 @@
       "from": [59, 43],
       "to": [59, 103],
       "text": "“Certainly this man was with Him, for he too is a Galilean.”",
-      "checked": false
+      "checked": true,
+      "label": "another man"
     },
     {
       "id": "q33",
       "from": [60, 0],
       "to": [60, 48],
       "text": "“Man, I do not know what you are talking about,”",
-      "checked": false,
+      "checked": true,
       "who": "peter"
     },
     {
@@ -251,29 +275,33 @@
       "from": [61, 105],
       "to": [61, 168],
       "text": "“Before the rooster crows today, you will deny Me three times.”",
-      "checked": false
+      "checked": true,
+      "who": "jesus",
+      "note": "Jesus's words of 22:34, as Peter remembers them."
     },
     {
       "id": "q35",
       "from": [64, 41],
       "to": [64, 65],
       "text": "“Prophesy! Who hit You?”",
-      "checked": false
+      "checked": true,
+      "label": "the men holding Jesus"
     },
     {
       "id": "q36",
       "from": [67, 0],
       "to": [67, 33],
       "text": "“If You are the Christ, tell us.”",
-      "checked": false,
-      "who": "jesus"
+      "checked": true,
+      "label": "the Council",
+      "note": "The chief priests and scribes in the Sanhedrin."
     },
     {
       "id": "q37",
       "from": [67, 50],
       "to": [69, 85],
       "text": "“If I tell you, you will not believe. And if I ask you a question, you will not answer. But from now on the Son of Man will be seated at the right hand of the power of God.”",
-      "checked": false,
+      "checked": true,
       "who": "jesus"
     },
     {
@@ -281,28 +309,32 @@
       "from": [70, 19],
       "to": [70, 49],
       "text": "“Are You then the Son of God?”",
-      "checked": false
+      "checked": true,
+      "label": "the Council"
     },
     {
       "id": "q39",
       "from": [70, 62],
       "to": [70, 82],
       "text": "“You say that I am.”",
-      "checked": false
+      "checked": true,
+      "who": "jesus"
     },
     {
       "id": "q40",
       "from": [71, 0],
       "to": [71, 36],
       "text": "“Why do we need any more testimony?”",
-      "checked": false
+      "checked": true,
+      "label": "the Council"
     },
     {
       "id": "q41",
       "from": [71, 52],
       "to": [71, 103],
       "text": "“We have heard it for ourselves from His own lips.”",
-      "checked": false
+      "checked": true,
+      "label": "the Council"
     }
   ]
 }

@@ -7,21 +7,23 @@
       "from": [2, 0],
       "to": [2, 10],
       "text": "“Tell us,”",
-      "checked": false
+      "checked": true,
+      "label": "the chief priests, scribes and elders"
     },
     {
       "id": "q2",
       "from": [2, 22],
       "to": [2, 102],
       "text": "“by what authority are You doing these things, and who gave You this authority?”",
-      "checked": false
+      "checked": true,
+      "label": "the chief priests, scribes and elders"
     },
     {
       "id": "q3",
       "from": [3, 0],
       "to": [3, 33],
       "text": "“I will also ask you a question,”",
-      "checked": false,
+      "checked": true,
       "who": "jesus"
     },
     {
@@ -29,7 +31,7 @@
       "from": [3, 49],
       "to": [4, 48],
       "text": "“Tell Me: John’s baptism—was it from heaven, or from men?”",
-      "checked": false,
+      "checked": true,
       "who": "jesus"
     },
     {
@@ -37,38 +39,46 @@
       "from": [5, 44],
       "to": [6, 105],
       "text": "“If we say, ‘From heaven,’ He will ask, ‘Why did you not believe him?’ But if we say, ‘From men,’ all the people will stone us, for they are convinced that John was a prophet.”",
-      "checked": false
+      "checked": true,
+      "label": "the chief priests, scribes and elders",
+      "note": "They deliberate among themselves."
     },
     {
       "id": "q6",
       "from": [5, 56],
       "to": [5, 70],
       "text": "‘From heaven,’",
-      "checked": false,
-      "within": "q5"
+      "checked": true,
+      "within": "q5",
+      "label": "the chief priests, scribes and elders",
+      "note": "The answer they consider giving."
     },
     {
       "id": "q7",
       "from": [5, 84],
       "to": [5, 114],
       "text": "‘Why did you not believe him?’",
-      "checked": false,
-      "within": "q5"
+      "checked": true,
+      "within": "q5",
+      "who": "jesus",
+      "note": "The question they expect Jesus to ask."
     },
     {
       "id": "q8",
       "from": [6, 15],
       "to": [6, 26],
       "text": "‘From men,’",
-      "checked": false,
-      "within": "q5"
+      "checked": true,
+      "within": "q5",
+      "label": "the chief priests, scribes and elders",
+      "note": "The answer they consider giving."
     },
     {
       "id": "q9",
       "from": [8, 19],
       "to": [8, 87],
       "text": "“Neither will I tell you by what authority I am doing these things.”",
-      "checked": false,
+      "checked": true,
       "who": "jesus"
     },
     {
@@ -76,88 +86,102 @@
       "from": [9, 51],
       "to": [16, 69],
       "text": "“A man planted a vineyard, rented it out to some tenants, and went away for a long time. At harvest time, he sent a servant to the tenants to collect his share of the fruit of the vineyard. But the tenants beat the servant and sent him away empty-handed. So he sent another servant, but they beat him and treated him shamefully, sending him away empty-handed. Then he sent a third, but they wounded him and threw him out. ‘What shall I do?’ asked the owner of the vineyard. ‘I will send my beloved son. Perhaps they will respect him.’ But when the tenants saw the son, they discussed it among themselves and said, ‘This is the heir. Let us kill him, and the inheritance will be ours.’ So they threw him out of the vineyard and killed him. What then will the owner of the vineyard do to them? He will come and kill those tenants and give the vineyard to others.”",
-      "checked": false
+      "checked": true,
+      "who": "jesus"
     },
     {
       "id": "q11",
       "from": [13, 0],
       "to": [13, 18],
       "text": "‘What shall I do?’",
-      "checked": false,
-      "within": "q10"
+      "checked": true,
+      "within": "q10",
+      "label": "the owner of the vineyard"
     },
     {
       "id": "q12",
       "from": [13, 52],
       "to": [13, 112],
       "text": "‘I will send my beloved son. Perhaps they will respect him.’",
-      "checked": false,
-      "within": "q10"
+      "checked": true,
+      "within": "q10",
+      "label": "the owner of the vineyard"
     },
     {
       "id": "q13",
       "from": [14, 79],
       "to": [14, 149],
       "text": "‘This is the heir. Let us kill him, and the inheritance will be ours.’",
-      "checked": false,
-      "within": "q10"
+      "checked": true,
+      "within": "q10",
+      "label": "the tenants"
     },
     {
       "id": "q14",
       "from": [16, 113],
       "to": [16, 145],
       "text": "“May such a thing never happen!”",
-      "checked": false
+      "checked": true,
+      "label": "the people"
     },
     {
       "id": "q15",
       "from": [17, 44],
       "to": [18, 100],
       "text": "“Then what is the meaning of that which is written: ‘The stone the builders rejected has become the cornerstone’? Everyone who falls on this stone will be broken to pieces, but he on whom it falls will be crushed.”",
-      "checked": false
+      "checked": true,
+      "who": "jesus"
     },
     {
       "id": "q16",
       "from": [17, 96],
       "to": [17, 156],
       "text": "‘The stone the builders rejected has become the cornerstone’",
-      "checked": false,
-      "within": "q15"
+      "checked": true,
+      "within": "q15",
+      "label": "the psalmist",
+      "note": "Psalm 118:22."
     },
     {
       "id": "q17",
       "from": [21, 0],
       "to": [21, 10],
       "text": "“Teacher,”",
-      "checked": false
+      "checked": true,
+      "label": "the spies",
+      "note": "The spies sent by the scribes and chief priests (20:19-20)."
     },
     {
       "id": "q18",
       "from": [21, 26],
       "to": [22, 51],
       "text": "“we know that You speak and teach correctly. You show no partiality but teach the way of God in accordance with the truth. Is it lawful for us to pay taxes to Caesar or not?”",
-      "checked": false
+      "checked": true,
+      "label": "the spies",
+      "note": "The spies sent by the scribes and chief priests (20:19-20)."
     },
     {
       "id": "q19",
       "from": [24, 0],
       "to": [24, 60],
       "text": "“Show Me a denarius. Whose image and inscription are on it?”",
-      "checked": false
+      "checked": true,
+      "who": "jesus"
     },
     {
       "id": "q20",
       "from": [24, 61],
       "to": [24, 72],
       "text": "“Caesar’s,”",
-      "checked": false
+      "checked": true,
+      "label": "the spies"
     },
     {
       "id": "q21",
       "from": [25, 20],
       "to": [25, 80],
       "text": "“Give to Caesar what is Caesar’s, and to God what is God’s.”",
-      "checked": false,
+      "checked": true,
       "who": "jesus"
     },
     {
@@ -165,21 +189,23 @@
       "from": [28, 0],
       "to": [28, 10],
       "text": "“Teacher,”",
-      "checked": false
+      "checked": true,
+      "label": "some of the Sadducees"
     },
     {
       "id": "q23",
       "from": [28, 22],
       "to": [33, 89],
       "text": "“Moses wrote for us that if a man’s brother dies and leaves a wife but no children, the man is to marry his brother’s widow and raise up offspring for him. Now there were seven brothers. The first one married a wife but died childless. Then the second and the third married the widow, and in the same way all seven died, leaving no children. And last of all, the woman died. So then, in the resurrection, whose wife will she be? For all seven were married to her.”",
-      "checked": false
+      "checked": true,
+      "label": "some of the Sadducees"
     },
     {
       "id": "q24",
       "from": [34, 16],
       "to": [38, 76],
       "text": "“The sons of this age marry and are given in marriage. But those who are considered worthy to share in the age to come and in the resurrection from the dead will neither marry nor be given in marriage. In fact, they can no longer die, because they are like the angels. And since they are sons of the resurrection, they are sons of God. Even Moses demonstrates that the dead are raised, in the passage about the burning bush. For he calls the Lord ‘the God of Abraham, the God of Isaac, and the God of Jacob.’ He is not the God of the dead, but of the living, for to Him all are alive.”",
-      "checked": false,
+      "checked": true,
       "who": "jesus"
     },
     {
@@ -187,22 +213,25 @@
       "from": [37, 111],
       "to": [37, 172],
       "text": "‘the God of Abraham, the God of Isaac, and the God of Jacob.’",
-      "checked": false,
-      "within": "q24"
+      "checked": true,
+      "within": "q24",
+      "who": "moses",
+      "note": "The name Moses gives the Lord in the burning-bush passage (Exodus 3:6, 15), where God first names himself so; Luke presents it as Moses's words."
     },
     {
       "id": "q26",
       "from": [39, 30],
       "to": [39, 62],
       "text": "“Teacher, You have spoken well!”",
-      "checked": false
+      "checked": true,
+      "label": "some of the scribes"
     },
     {
       "id": "q27",
       "from": [41, 21],
       "to": [44, 59],
       "text": "“How can it be said that the Christ is the Son of David? For David himself says in the book of Psalms: ‘The Lord said to my Lord, “Sit at My right hand until I make Your enemies a footstool for Your feet.”’ Thus David calls Him ‘Lord.’ So how can He be David’s son?”",
-      "checked": false,
+      "checked": true,
       "who": "jesus"
     },
     {
@@ -210,31 +239,37 @@
       "from": [42, 46],
       "to": [43, 54],
       "text": "‘The Lord said to my Lord, “Sit at My right hand until I make Your enemies a footstool for Your feet.”’",
-      "checked": false,
-      "within": "q27"
+      "checked": true,
+      "within": "q27",
+      "who": "david",
+      "note": "Psalm 110:1, David speaking."
     },
     {
       "id": "q29",
       "from": [42, 73],
       "to": [43, 53],
       "text": "“Sit at My right hand until I make Your enemies a footstool for Your feet.”",
-      "checked": false,
-      "within": "q28"
+      "checked": true,
+      "within": "q28",
+      "who": "lord",
+      "note": "Psalm 110:1, the LORD's words to David's Lord."
     },
     {
       "id": "q30",
       "from": [44, 21],
       "to": [44, 28],
       "text": "‘Lord.’",
-      "checked": false,
-      "within": "q27"
+      "checked": true,
+      "within": "q27",
+      "who": "david",
+      "note": "The title David gives the Christ in Psalm 110:1."
     },
     {
       "id": "q31",
       "from": [46, 0],
       "to": [47, 119],
       "text": "“Beware of the scribes. They like to walk around in long robes, and they love the greetings in the marketplaces, the chief seats in the synagogues, and the places of honor at banquets. They defraud widows of their houses, and for a show make lengthy prayers. These men will receive greater condemnation.”",
-      "checked": false,
+      "checked": true,
       "who": "jesus"
     }
   ]

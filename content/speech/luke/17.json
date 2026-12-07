@@ -7,7 +7,7 @@
       "from": [1, 29],
       "to": [4, 116],
       "text": "“It is inevitable that stumbling blocks will come, but woe to the one through whom they come! It would be better for him to have a millstone hung around his neck and to be thrown into the sea than to cause one of these little ones to stumble. Watch yourselves. If your brother sins, rebuke him; and if he repents, forgive him. Even if he sins against you seven times in a day, and seven times returns to say, ‘I repent,’ you must forgive him.”",
-      "checked": false,
+      "checked": true,
       "who": "jesus"
     },
     {
@@ -15,75 +15,89 @@
       "from": [4, 82],
       "to": [4, 93],
       "text": "‘I repent,’",
-      "checked": false,
-      "within": "q1"
+      "checked": true,
+      "within": "q1",
+      "label": "the brother who sins",
+      "note": "What Jesus imagines the offender saying."
     },
     {
       "id": "q3",
       "from": [5, 31],
       "to": [5, 52],
       "text": "“Increase our faith!”",
-      "checked": false
+      "checked": true,
+      "label": "the apostles"
     },
     {
       "id": "q4",
       "from": [6, 23],
       "to": [10, 129],
       "text": "“If you have faith the size of a mustard seed, you can say to this mulberry tree, ‘Be uprooted and planted in the sea,’ and it will obey you. Which of you whose servant comes in from plowing or shepherding in the field will say to him, ‘Come at once and sit down to eat’? Instead, won’t he tell him, ‘Prepare my meal and dress yourself to serve me while I eat and drink, and afterward you may eat and drink’? Does he thank the servant because he did what he was told? So you also, when you have done everything commanded of you, should say, ‘We are unworthy servants; we have only done our duty.’”",
-      "checked": false
+      "checked": true,
+      "who": "jesus"
     },
     {
       "id": "q5",
       "from": [6, 105],
       "to": [6, 142],
       "text": "‘Be uprooted and planted in the sea,’",
-      "checked": false,
-      "within": "q4"
+      "checked": true,
+      "within": "q4",
+      "label": "the one with faith",
+      "note": "What Jesus says someone with faith could say to the tree."
     },
     {
       "id": "q6",
       "from": [7, 94],
       "to": [7, 128],
       "text": "‘Come at once and sit down to eat’",
-      "checked": false,
-      "within": "q4"
+      "checked": true,
+      "within": "q4",
+      "label": "the master",
+      "note": "A figure in Jesus's illustration."
     },
     {
       "id": "q7",
       "from": [8, 28],
       "to": [8, 135],
       "text": "‘Prepare my meal and dress yourself to serve me while I eat and drink, and afterward you may eat and drink’",
-      "checked": false,
-      "within": "q4"
+      "checked": true,
+      "within": "q4",
+      "label": "the master",
+      "note": "A figure in Jesus's illustration."
     },
     {
       "id": "q8",
       "from": [10, 73],
       "to": [10, 128],
       "text": "‘We are unworthy servants; we have only done our duty.’",
-      "checked": false,
-      "within": "q4"
+      "checked": true,
+      "within": "q4",
+      "label": "the disciples",
+      "note": "The words Jesus tells his disciples to say of themselves."
     },
     {
       "id": "q9",
       "from": [13, 35],
       "to": [13, 69],
       "text": "“Jesus, Master, have mercy on us!”",
-      "checked": false
+      "checked": true,
+      "label": "the ten lepers"
     },
     {
       "id": "q10",
       "from": [14, 30],
       "to": [14, 67],
       "text": "“Go, show yourselves to the priests.”",
-      "checked": false
+      "checked": true,
+      "who": "jesus"
     },
     {
       "id": "q11",
       "from": [17, 0],
       "to": [17, 28],
       "text": "“Were not all ten cleansed?”",
-      "checked": false,
+      "checked": true,
       "who": "jesus"
     },
     {
@@ -91,7 +105,7 @@
       "from": [17, 42],
       "to": [18, 72],
       "text": "“Where then are the other nine? Was no one found except this foreigner to return and give glory to God?”",
-      "checked": false,
+      "checked": true,
       "who": "jesus"
     },
     {
@@ -99,7 +113,7 @@
       "from": [19, 24],
       "to": [19, 68],
       "text": "“Rise and go; your faith has made you well!”",
-      "checked": false,
+      "checked": true,
       "who": "jesus"
     },
     {
@@ -107,60 +121,71 @@
       "from": [20, 79],
       "to": [21, 109],
       "text": "“The kingdom of God will not come with observable signs. Nor will people say, ‘Look, here it is,’ or ‘There it is.’ For you see, the kingdom of God is in your midst.”",
-      "checked": false
+      "checked": true,
+      "who": "jesus"
     },
     {
       "id": "q15",
       "from": [21, 21],
       "to": [21, 40],
       "text": "‘Look, here it is,’",
-      "checked": false,
-      "within": "q14"
+      "checked": true,
+      "within": "q14",
+      "label": "people",
+      "note": "What Jesus says people will not be able to say."
     },
     {
       "id": "q16",
       "from": [21, 44],
       "to": [21, 58],
       "text": "‘There it is.’",
-      "checked": false,
-      "within": "q14"
+      "checked": true,
+      "within": "q14",
+      "label": "people",
+      "note": "What Jesus says people will not be able to say."
     },
     {
       "id": "q17",
       "from": [22, 31],
       "to": [35, 81],
       "text": "“The time is coming when you will long to see one of the days of the Son of Man, but you will not see it. People will tell you, ‘Look, there He is!’ or ‘Look, here He is!’ Do not go out or chase after them. For just as the lightning flashes and lights up the sky from one end to the other, so will be the Son of Man in His day. But first He must suffer many things and be rejected by this generation. Just as it was in the days of Noah, so also will it be in the days of the Son of Man: People were eating and drinking, marrying and being given in marriage, up to the day Noah entered the ark. Then the flood came and destroyed them all. It was the same in the days of Lot: People were eating and drinking, buying and selling, planting and building. But on the day Lot left Sodom, fire and sulfur rained down from heaven and destroyed them all. It will be just like that on the day the Son of Man is revealed. On that day, let no one on the housetop come down to retrieve his possessions. Likewise, let no one in the field return for anything he has left behind. Remember Lot’s wife! Whoever tries to save his life will lose it, but whoever loses his life will preserve it. I tell you, on that night two people will be in one bed: one will be taken and the other left. Two women will be grinding grain together: one will be taken and the other left.”",
-      "checked": false
+      "checked": true,
+      "who": "jesus"
     },
     {
       "id": "q18",
       "from": [23, 22],
       "to": [23, 42],
       "text": "‘Look, there He is!’",
-      "checked": false,
-      "within": "q17"
+      "checked": true,
+      "within": "q17",
+      "label": "people",
+      "note": "What Jesus warns people will tell his disciples."
     },
     {
       "id": "q19",
       "from": [23, 46],
       "to": [23, 65],
       "text": "‘Look, here He is!’",
-      "checked": false,
-      "within": "q17"
+      "checked": true,
+      "within": "q17",
+      "label": "people",
+      "note": "What Jesus warns people will tell his disciples."
     },
     {
       "id": "q20",
       "from": [37, 0],
       "to": [37, 14],
       "text": "“Where, Lord?”",
-      "checked": false
+      "checked": true,
+      "label": "the disciples"
     },
     {
       "id": "q21",
       "from": [37, 43],
       "to": [37, 105],
       "text": "“Wherever there is a carcass, there the vultures will gather.”",
-      "checked": false,
+      "checked": true,
       "who": "jesus"
     }
   ]
