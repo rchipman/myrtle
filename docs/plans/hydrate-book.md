@@ -59,11 +59,15 @@ sourced claim. Places with a known location also go on the map.
 
 Rob, 2026-12-07: "the goal as always is to help ground the biblical story and
 its date in the real history of the world". For the book's era (ERA_YEARS in
-src/lib/story.ts), add 3 to 6 events from elsewhere in the world that the file
-is thin on: one sourced sentence each (fetched, not from memory), a hedged
-year, a pin (`location`, "approximate" for a region), and a 2 to 4 sentence
-`detail` for the Worlds. Never an event the Bible itself narrates. Spread them
-across regions, not just Greece and Rome.
+src/lib/story.ts), add **5 to 10 new events** from elsewhere in the world
+(Rob, 2026-12-07: "5-10 new ones per book"), chosen where the file is thin:
+one sourced sentence each (fetched, not from memory), a hedged year, a pin
+(`location`, "approximate" for a region), and a 2 to 4 sentence `detail` for
+the Worlds. Never an event the Bible itself narrates, and never one already
+in the file. Spread them across regions, not just Greece and Rome. Each one
+also gets its picture (`image`): a photo of the site or object, or an old
+painting, from Commons, openly licensed, cropped square at 320px to
+public/art/world/<id>.webp, as its Atlas card shows it in a rounded square.
 
 ## 6. Art
 
