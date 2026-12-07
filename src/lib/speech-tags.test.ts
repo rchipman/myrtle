@@ -22,10 +22,10 @@ describe("speechByVerse", () => {
       () => "God",
     );
     expect(out.get(6)).toEqual([
-      { start: 19, end: 40, speaker: "God", divine: "god" },
+      { start: 19, end: 40, speaker: "God", who: "lord", divine: "god" },
     ]);
     expect(out.get(7)).toEqual([
-      { start: 0, end: 10, speaker: "God", divine: "god" },
+      { start: 0, end: 10, speaker: "God", who: "lord", divine: "god" },
     ]);
   });
 

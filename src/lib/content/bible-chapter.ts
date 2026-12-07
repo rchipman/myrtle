@@ -102,6 +102,7 @@ function chapterSpeech(
           start,
           end,
           speaker: "Jesus",
+          who: "jesus",
           divine: "jesus" as const,
         })),
       );
@@ -187,4 +188,44 @@ export function chapterView(
     current.push({ v: verse.v, pieces, ...(said && { speech: said }) });
   }
   return { blocks, views };
+}
+
+/** Who speaks in a chapter, as the read-along shows them: a name and medallion. */
+export type Speaker = {
+  name: string;
+  portrait?: string;
+  kind: string;
+  divine?: boolean;
+};
+
+/**
+ * The speakers a chapter's dialogue names, keyed by index id. God has no
+ * medallion of his own (no picture of God); everyone else has theirs or the
+ * stand-in for their kind, never a letter.
+ */
+export function chapterSpeakers(
+  blocks: ChapterBlock[],
+): Record<string, Speaker> {
+  const ours = ownViews();
+  const out: Record<string, Speaker> = {};
+  for (const b of blocks)
+    if (b.type === "verses")
+      for (const v of b.verses)
+        for (const s of v.speech ?? []) {
+          if (!s.who || out[s.who]) continue;
+          if (s.who === "lord") {
+            out.lord = { name: "God", kind: "person", divine: true };
+            continue;
+          }
+          const e = nameEntry(s.who);
+          if (!e) continue;
+          const view = viewFor(e, ours);
+          out[s.who] = {
+            name: view.name,
+            kind: view.kind,
+            ...(view.portrait && { portrait: view.portrait }),
+            ...(s.divine && { divine: true }),
+          };
+        }
+  return out;
 }

@@ -1562,3 +1562,24 @@ html .tr-pair[data-pick="KJV"] [data-tr="BSB"] {
     }
   }
 }
+
+/* Read-along (src/components/bible/read-along.tsx): the word being read, a
+   soft wash under its verse, and the panel rows about that verse. The Custom
+   Highlight API paints over the text without touching its markup. */
+::highlight(read-word) {
+  background-color: color-mix(in oklab, var(--speech) 30%, transparent);
+}
+::highlight(read-verse) {
+  background-color: color-mix(in oklab, var(--surface-sunken) 70%, transparent);
+}
+.now-verse[data-now] {
+  box-shadow: inset 3px 0 0 var(--speech);
+  background-color: color-mix(in oklab, var(--surface-sunken) 60%, transparent);
+  padding-left: 0.75rem;
+  transition: background-color 200ms;
+}
+@media (prefers-reduced-motion: reduce) {
+  .now-verse[data-now] {
+    transition: none;
+  }
+}

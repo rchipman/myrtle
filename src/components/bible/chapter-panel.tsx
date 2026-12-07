@@ -152,7 +152,7 @@ function CrossRefs({ refs }: { refs: CrossRef[] }) {
   return (
     <ul className="space-y-3">
       {[...byVerse].map(([from, rs]) => (
-        <li key={from}>
+        <li key={from} className="now-verse" data-verses={from}>
           <p className="type-ui-caption text-ink-muted tabular-nums">
             Verse {from}
           </p>
@@ -205,7 +205,8 @@ function Token({ m }: { m: CastMember }) {
 
 function Member({ m }: { m: CastMember }) {
   return (
-    <li className="flex gap-3 py-2">
+    // data-verses: the read-along marks who is in the verse being read
+    <li className="now-verse flex gap-3 py-2" data-verses={m.verses.join(" ")}>
       <Token m={m} />
       <div className="min-w-0">
         <p className="type-ui-body text-ink">

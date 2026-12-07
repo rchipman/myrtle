@@ -56,6 +56,8 @@ export type VerseSpeech = {
   end: number;
   /** Shown on hover. */
   speaker?: string;
+  /** The speaker's index id ("lord" for God), for the read-along's speaker. */
+  who?: string;
   divine?: "god" | "jesus";
 };
 
@@ -91,6 +93,7 @@ export function speechByVerse(
         start,
         end,
         ...(speaker && { speaker }),
+        ...(q.who && { who: q.who }),
         ...(divine && { divine }),
       });
       out.set(v, list);

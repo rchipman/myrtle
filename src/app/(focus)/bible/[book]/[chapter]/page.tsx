@@ -24,7 +24,9 @@ import {
   type BookInfo,
 } from "@/lib/bible/books";
 import { bibleHref, bookFromSlug, neighbours } from "@/lib/bible/bible-href";
-import { chapterView } from "@/lib/content/bible-chapter";
+import { chapterSpeakers, chapterView } from "@/lib/content/bible-chapter";
+import { chapterAudio } from "@/lib/content/chapter-audio";
+import { ReadAlong } from "@/components/bible/read-along";
 import { chapterLinks } from "@/lib/content/chapter-links";
 import type { Translation } from "@/lib/content/schema";
 import {
@@ -204,6 +206,8 @@ export default async function Page({
         </header>
         {TRANSLATIONS.map((t) => {
           const { blocks, views } = chapterView(t.id, book.osis, chapter);
+          const audio =
+            t.id === "BSB" ? chapterAudio(book.osis, chapter) : undefined;
           return (
             <ReadingSurface key={t.id}>
               <div
@@ -211,6 +215,20 @@ export default async function Page({
                 lang="en"
                 className="read-scripture text-read-0 leading-read"
               >
+                {audio && (
+                  <ReadAlong
+                    audio={audio}
+                    speech={Object.fromEntries(
+                      blocks.flatMap((b) =>
+                        b.type === "verses"
+                          ? b.verses.map((v) => [v.v, v.speech ?? []])
+                          : [],
+                      ),
+                    )}
+                    speakers={chapterSpeakers(blocks)}
+                    prefix={t.id.toLowerCase()}
+                  />
+                )}
                 <ChapterText
                   blocks={blocks}
                   views={views}
