@@ -62,7 +62,7 @@ export default async function Page({ params }: PageProps<"/read/[book]/open">) {
   const catalog = journeyCatalog().books.find((b) => b.id === book.id);
 
   return (
-    <div className="flex min-h-dvh flex-col">
+    <div className="flex h-dvh flex-col">
       <EscapeTo href={back} />
       <FocusBar
         wide

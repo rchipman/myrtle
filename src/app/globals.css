@@ -693,10 +693,16 @@ html .tr-pair[data-pick="KJV"] [data-tr="BSB"] {
   outline-offset: 2px;
 }
 
+/* The opened book is a fixed spread between the top bar and the bottom one
+   (Rob, 2026-12-06), never a scrolling page: on a wide screen each page
+   scrolls on its own when it holds more than fits; on a phone, where the
+   pages stack, the spread scrolls as one. */
 .book-spread {
   display: grid;
-  /* However sparse the book, the spread fills the window down to the bar. */
-  flex: 1 1 auto;
+  flex: 1 1 0;
+  min-height: 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
   border: 1px solid var(--rule);
   border-radius: var(--radius-md);
   background: var(--surface-raised);
@@ -712,13 +718,24 @@ html .tr-pair[data-pick="KJV"] [data-tr="BSB"] {
 @media (min-width: 48rem) {
   .book-spread {
     grid-template-columns: 1fr 1fr;
-    grid-template-rows: 1fr auto;
+    grid-template-rows: minmax(0, 1fr) auto;
+    overflow: hidden;
   }
   .book-spread:has(> .book-hero) {
-    grid-template-rows: auto 1fr auto;
+    grid-template-rows: auto minmax(0, 1fr) auto;
   }
   .book-page {
     padding: var(--space-6);
+    min-height: 0;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    scrollbar-width: thin;
+    scrollbar-color: var(--rule-strong) transparent;
+  }
+  /* Short enough to leave the pages room. */
+  .book-hero > div:first-child {
+    aspect-ratio: auto;
+    height: clamp(7rem, 26dvh, 20rem);
   }
   /* The gutter: each page darkens a little toward the fold. Ink is the dark
      on parchment, but light in ink mode, where the deeper page colour is the
@@ -839,23 +856,17 @@ html .tr-pair[data-pick="KJV"] [data-tr="BSB"] {
   background: var(--ink);
 }
 
-/* Opened-book pictures: the hero spans the spread; credits close it. */
-.book-hero,
-.book-credits {
-  grid-column: 1 / -1;
-}
+/* Opened-book pictures: the hero spans the spread; the credits close the
+   right page. */
 .book-hero {
+  grid-column: 1 / -1;
   border-bottom: 1px solid var(--rule);
   padding-bottom: var(--space-3);
 }
 .book-credits {
+  margin-top: var(--space-6);
   border-top: 1px solid var(--rule);
-  padding: var(--space-3) var(--space-5);
-}
-@media (min-width: 48rem) {
-  .book-credits {
-    padding-inline: var(--space-6);
-  }
+  padding-top: var(--space-3);
 }
 /* A slot waiting for its picture: fine hatching on the sunken surface. */
 .art-placeholder {

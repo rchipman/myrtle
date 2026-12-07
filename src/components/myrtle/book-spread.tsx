@@ -90,26 +90,25 @@ export function BookSpread({ book }: { book: OpenBook }) {
             <Timeline book={book} />
           </>
         )}
+        {credits.length > 0 && (
+          <footer className="book-credits type-ui-caption text-ink-muted">
+            <h2 className="sr-only">Picture credits</h2>
+            <ul className="flex flex-wrap gap-x-(--space-3) gap-y-1">
+              {credits.map((img) => (
+                <li key={img.src}>
+                  {img.title} ·{" "}
+                  <a
+                    href={img.sourceUrl}
+                    className="underline decoration-rule-strong underline-offset-2 hover:text-ink"
+                  >
+                    {img.credit}
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </footer>
+        )}
       </div>
-
-      {credits.length > 0 && (
-        <footer className="book-credits type-ui-caption text-ink-muted">
-          <h2 className="sr-only">Picture credits</h2>
-          <ul className="flex flex-wrap gap-x-(--space-3) gap-y-1">
-            {credits.map((img) => (
-              <li key={img.src}>
-                {img.title} ·{" "}
-                <a
-                  href={img.sourceUrl}
-                  className="underline decoration-rule-strong underline-offset-2 hover:text-ink"
-                >
-                  {img.credit}
-                </a>
-              </li>
-            ))}
-          </ul>
-        </footer>
-      )}
     </article>
   );
 }

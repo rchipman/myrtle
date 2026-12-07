@@ -71,7 +71,7 @@ export function PassageReader({
 }) {
   return (
     <ul className="space-y-2">
-      {refs.map((ref, i) => {
+      {refs.map((ref) => {
         if (!isValidRef(ref))
           return (
             <li key={ref} className="font-sans text-sm text-ink-muted">

@@ -75,11 +75,14 @@ export function BookPages({
         ref={top}
         tabIndex={-1}
         aria-label={`${pages[at].label}, page ${at + 1} of ${pages.length}`}
-        className="mx-auto flex w-full max-w-6xl flex-1 flex-col py-(--space-5) outline-none"
+        className="mx-auto flex min-h-0 w-full max-w-6xl flex-1 flex-col py-(--space-5) outline-none"
       >
         <div
           key={at}
-          className={cn("flex flex-1 flex-col", turn && `book-turn-${turn}`)}
+          className={cn(
+            "flex min-h-0 flex-1 flex-col",
+            turn && `book-turn-${turn}`,
+          )}
         >
           {pages[at].spread}
         </div>
