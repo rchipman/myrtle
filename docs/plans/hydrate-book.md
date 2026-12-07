@@ -103,27 +103,122 @@ from the BSB's own markup; God's come only from these tags.
 3. `npm run validate` checks each span still sits on its marks and every
    speaker exists, and counts quotes not yet read through.
 
-## 5e. Read-along cues (content/books/<id>/cues/)
+## 5e. Read-along cues and scenes (content/books/<id>/cues/)
 
-While the chapter is read aloud, the side panel turns to what the story is
-on (Rob, 2026-12-07). Whoever is speaking comes from the dialogue tags (5d)
-and God's row from the text; the rest is written here, one file per
-chapter: `{ "cues": [{ "at": "1-5", "to": "..." }] }`.
+While the chapter is read aloud, the side panel follows the story scene by
+scene (Rob, 2026-12-07). Whoever is speaking comes from the dialogue tags
+(5d) and God's row from the text; the rest is written here, one file per
+chapter (the shape is in src/lib/cues.ts; Genesis is the model).
 
-- `to` is one of: `god`; `name:<id>` (someone or somewhere the chapter
-  names, from data/names/entities.json); `event:<id>` (the book's map.json);
-  `idea:<id>` (one of the book's key ideas that reads this chapter);
-  `word:<id>` (a Then & Now entry the chapter's text uses); or `thing`, with
-  its own `title` and a two-sentence `text`, for an artifact or idea the
-  panel has no entry for (the ark, the expanse, "in God's image").
-- One cue per scene, not per verse: a run of verses and the one thing a
-  reader would want beside them. Cover the chapter; the first cue that
-  covers a verse wins.
-- Reader copy rules apply to a thing's note: plain words, interpretation
-  attributed ("many scholars"), dates hedged.
-- A `name`, `idea` or `word` cue must be something the panel shows for this
-  chapter, or the panel falls back to the verse's first row.
-- `npm run validate` checks the verses and that each cue points somewhere.
+**Scenes** (`scenes`): the chapter cut where the story turns, which is
+often not where the BSB's headings fall. In order, without gaps, covering
+every verse. Each has:
+
+- `title`: a few words ("Abram crosses Canaan").
+- `place`: where it happens, an id from data/names/entities.json, when the
+  verses don't name it.
+- `cast`: who is there though the verses don't name them.
+- `notes` ("Worth knowing"): 0 to 3 short notes that make the scene come
+  alive, each from its verse on: a fact from the world it happened in, a
+  distance, a custom, a word's meaning, something the text does that a
+  reader would miss. Plain words, interpretation attributed, dates hedged.
+  **Every note must add something new** (Rob, 2026-12-07): never what a
+  cue beside it already says, and never what an earlier chapter's note
+  said. The validator warns when a note repeats its chapter's cue text;
+  repeats across chapters need a read-through.
+
+**Cues** (`cues`): one per scene, not per verse: a run of verses and the one
+thing a reader would want beside them. The first cue that covers a verse
+wins. `to` is one of:
+
+- `god`;
+- `name:<id>` (someone or somewhere the chapter names);
+- `event:<id>` (the book's map.json);
+- `idea:<id>` (one of the book's key ideas that reads this chapter);
+- `word:<id>` (a Then & Now entry the chapter's text uses; see 5g);
+- `thing`, with its own `title` and a two-sentence `text`, for an artifact
+  or idea the panel has no entry for (the ark, the expanse).
+
+A `name`, `idea` or `word` cue must be something the panel shows for this
+chapter, or the panel falls back to the verse's first row. `npm run
+validate` checks the verses, that scenes run in order and cover the
+chapter, that each cue points somewhere, and the notes' prose.
+
+## 5f. Audio timing (data/audio/)
+
+The read-along needs every chapter's words timed to the recording.
+
+- **BSB** (Bob Souer, public domain): run
+  `scripts/audio/align.py <Osis>` in the aligner's Python environment (it
+  downloads the chapters it lacks; downloads need Rob's OK per book). Read
+  the log: a chapter flagged CHECK has words stretched over 2.5 seconds or
+  bunched under 40 ms; listen to it before committing. Commit
+  data/audio/bsb/<Osis>/.
+- **KJV** (LibriVox, public domain): `scripts/audio/align_librivox.py`, the
+  same way, once the player plays KJV.
+
+## 5g. Then & Now (content/reference/)
+
+Old words and customs the book's text uses that a reader today would trip
+on (a cubit, a birthright, gleaning, a threshing floor): an entry each
+where none exists, with the then, the now and a source, so cues and the
+reader can point at it.
+
+## 5h. Map and journeys
+
+Besides places with a known location (step 5): the book's own story events
+in content/books/<id>/map.json (BookMap in src/lib/content/schema.ts; no
+book has one yet), each pinned and tied to its verses, and any
+journey the book tells (content/journeys/), drawn stop by stop.
+
+## 5i. Through the ages (content/books/<id>/reception.json)
+
+Rob, 2026-12-07: "how that book was viewed through the ages, commentaries,
+prominent scholars". How the book has been read, from its first readers to
+now. An agent per book, two at a time, reading fetched sources (never from
+memory).
+
+- 6 to 12 entries, in time order, across these at least where they apply:
+  inside the Bible itself (later books and the New Testament reading it);
+  Second Temple readers (the Dead Sea Scrolls, Philo, Josephus); the rabbis
+  (Talmud and midrash); the church fathers (Origen, Augustine, Chrysostom);
+  medieval Jewish and Christian commentators (Rashi, Ibn Ezra, Maimonides,
+  Aquinas); the Reformation (Luther, Calvin) and the Catholic and Orthodox
+  responses; modern critical scholarship (who proposed what, and that it is
+  debated); and the book in art, music and public life where it mattered
+  (Negro spirituals and Exodus, Handel's Messiah and Isaiah).
+- Each entry: `era` and a hedged date, `who` (a person, a group, or a work),
+  `tradition` (Jewish, Catholic, Orthodox, Protestant, critical, other),
+  what they made of the book in 2 to 3 plain sentences, attributed, a short
+  verbatim quote where a public-domain one exists, and `sources`.
+- Fair to every tradition: say what each reader held, never which one is
+  right. No "scholars agree", no "proves".
+- Every person named who could carry the story (Rashi, Augustine, Luther)
+  goes on the Beyond list (5j) as a medallion or deep-dive candidate.
+
+The book page section that shows it ("Through the ages", on the opened
+book) and its schema are built with the first book done.
+
+## 5j. Gathering for Worlds, Beyond, paths and echoes (docs/gathered/<id>.md)
+
+Reading a book closely turns up material for things that are organized by
+topic and era, not by book. Log it here as it comes, with verse refs and
+sources, so those are built from what was gathered instead of from a blank
+page. One file per book, so two agents never write the same file.
+
+- **Worlds** (docs/plans/worlds.md): daily life the book shows (clothing,
+  food, work, buildings, music, games, money, law, family), each with its
+  verses, filed under its World and room.
+- **Beyond** (docs/plans/beyond.md): people, places, objects and topics
+  the book raises that reach outside it (manuscripts, archaeology, Second
+  Temple background, how it was read; see 5i), with era, priority (A, B, C)
+  and any Commons picture. Roll new rows into beyond.md's tables.
+- **Paths** (docs/plans/paths.md and the MVP's list): stops for planned
+  paths (the parables, Paul's journeys, the line of David, a person's or
+  place's path), each with its verses and the key idea that covers it.
+- **Echoes**: where the New Testament quotes or alludes to this book (or,
+  for an NT book, which Old Testament passage it uses). Logged only; the
+  echoes themselves wait on Rob's go.
 
 ## 6. Art
 
