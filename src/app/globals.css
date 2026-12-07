@@ -760,95 +760,128 @@ html .tr-pair[data-pick="KJV"] [data-tr="BSB"] {
   }
 }
 
-/* Turning a page (Rob, 2026-12-06: the old swing read as the page flowing
-   up). A blank leaf lies over the page being turned, lifts at the fold and
-   swings over to the other side, darkening as it stands upright and
-   lightening as it lands, then is gone; the new pages are already under it.
-   Forward the right page turns over to the left; back the reverse. Phones
-   (pages stacked) and reduced motion just fade. */
+/* Turning a page (Rob, 2026-12-06: the content turns with the page). The
+   old spread stays on screen twice (BookPages): under the new one, showing
+   the page that stays put, and over it, showing the leaf that turns. The
+   leaf lifts at the fold carrying its own text and stands upright; the new
+   page carries on from there and lands, its text already on it. Forward the
+   right page turns over to the left; back the reverse. Opening the cover, the
+   cover swings away on its spine. Phones (pages stacked) and reduced motion
+   just fade. */
+.book-leaving {
+  display: none;
+}
 .book-turn-forward .book-spread,
 .book-turn-back .book-spread {
   animation: book-page-in 240ms ease-out both;
 }
 @media (prefers-reduced-motion: no-preference) and (min-width: 48rem) {
-  .book-spread {
-    position: relative;
-  }
-  .book-turn-forward .book-spread,
-  .book-turn-back .book-spread {
-    animation: none;
-  }
-  .book-turn-forward .book-spread::after,
-  .book-turn-back .book-spread::after {
-    content: "";
+  .book-leaving {
     position: absolute;
-    top: 0;
-    bottom: 0;
-    width: 50%;
-    z-index: 5;
+    inset: 0;
+    display: flex;
+    flex-direction: column;
     pointer-events: none;
-    background: var(--surface-raised);
-    backface-visibility: visible;
+    perspective: 2000px;
   }
-  .book-turn-forward .book-spread::after {
-    left: 50%;
-    transform-origin: left center;
-    background-image: linear-gradient(to right, var(--fold), transparent 4rem);
-    animation: book-leaf-forward 700ms cubic-bezier(0.45, 0.05, 0.25, 1) both;
+  .book-leaving-under {
+    z-index: 0;
   }
-  .book-turn-back .book-spread::after {
-    left: 0;
-    transform-origin: right center;
-    background-image: linear-gradient(to left, var(--fold), transparent 4rem);
-    animation: book-leaf-back 700ms cubic-bezier(0.45, 0.05, 0.25, 1) both;
+  .book-leaving-over {
+    z-index: 2;
   }
-  /* The page the leaf lands on shows only once it has landed. */
-  .book-turn-forward .book-page-left,
-  .book-turn-back .book-page-right {
-    animation: book-page-in 160ms ease-out 560ms both;
-  }
-}
-@media (prefers-reduced-motion: reduce) {
+  .book-leaving .book-spread,
+  .book-leaving .book-cover,
   .book-turn-forward .book-spread,
-  .book-turn-back .book-spread {
+  .book-turn-back .book-spread,
+  .book-turn-back .book-cover {
     animation: none;
   }
+  /* Pages are paper, so a page in the air hides what is under it. */
+  .book-page-left,
+  .book-page-right {
+    background-color: var(--surface-raised);
+  }
+  .book-page-left,
+  .book-page-right {
+    backface-visibility: hidden;
+  }
+  /* Under: only the page that stays. */
+  .book-leaving-under.book-leaving-forward .book-page-right,
+  .book-leaving-under.book-leaving-back .book-page-left {
+    visibility: hidden;
+  }
+  /* The new spread lets the page that stays show until its own page lands. */
+  .book-stack:has(> .book-leaving-under) .book-turn-forward .book-spread,
+  .book-stack:has(> .book-leaving-under) .book-turn-back .book-spread {
+    background: transparent;
+    box-shadow: none;
+  }
+  .book-stack:has(> .book-leaving-under) .book-turn-forward .book-page-left,
+  .book-stack:has(> .book-leaving-under) .book-turn-back .book-page-right {
+    animation-name: book-land-forward;
+    animation-duration: 340ms;
+    animation-timing-function: cubic-bezier(0.2, 0.6, 0.3, 1);
+    animation-delay: 330ms;
+    animation-fill-mode: both;
+    transform-origin: right center;
+  }
+  .book-stack:has(> .book-leaving-under) .book-turn-back .book-page-right {
+    animation-name: book-land-back;
+    transform-origin: left center;
+  }
+  /* Over: only the leaf. */
+  .book-leaving-over .book-spread {
+    background: transparent;
+    border-color: transparent;
+    box-shadow: none;
+  }
+  .book-leaving-over.book-leaving-forward .book-page-left,
+  .book-leaving-over.book-leaving-back .book-page-right {
+    visibility: hidden;
+  }
+  .book-leaving-over.book-leaving-forward .book-page-right {
+    transform-origin: left center;
+    animation: book-lift-forward 330ms cubic-bezier(0.5, 0, 0.8, 0.4) both;
+  }
+  .book-leaving-over.book-leaving-back .book-page-left {
+    transform-origin: right center;
+    animation: book-lift-back 330ms cubic-bezier(0.5, 0, 0.8, 0.4) both;
+  }
+  .book-leaving-over .book-cover {
+    transform-origin: left center;
+    animation: book-cover-away 520ms cubic-bezier(0.45, 0, 0.7, 0.4) both;
+  }
 }
-@keyframes book-leaf-forward {
-  0% {
-    transform: rotateY(0deg);
-    filter: brightness(1);
-  }
-  50% {
-    filter: brightness(0.88);
-    box-shadow: -1.5rem 0 2.5rem -1rem rgb(0 0 0 / 0.18);
-  }
-  92% {
-    transform: rotateY(-180deg);
-    filter: brightness(1);
-    opacity: 1;
-  }
-  100% {
-    transform: rotateY(-180deg);
-    opacity: 0;
+@keyframes book-lift-forward {
+  to {
+    transform: rotateY(-90deg);
+    filter: brightness(0.82);
   }
 }
-@keyframes book-leaf-back {
-  0% {
-    transform: rotateY(0deg);
-    filter: brightness(1);
+@keyframes book-lift-back {
+  to {
+    transform: rotateY(90deg);
+    filter: brightness(0.82);
   }
-  50% {
-    filter: brightness(0.88);
-    box-shadow: 1.5rem 0 2.5rem -1rem rgb(0 0 0 / 0.18);
+}
+@keyframes book-land-forward {
+  from {
+    transform: rotateY(90deg);
+    filter: brightness(0.82);
   }
-  92% {
-    transform: rotateY(180deg);
-    filter: brightness(1);
-    opacity: 1;
+}
+@keyframes book-land-back {
+  from {
+    transform: rotateY(-90deg);
+    filter: brightness(0.82);
   }
-  100% {
-    transform: rotateY(180deg);
+}
+/* Away from the reader, so it never swings over the bars. */
+@keyframes book-cover-away {
+  to {
+    transform: rotateY(75deg);
+    filter: brightness(0.7);
     opacity: 0;
   }
 }

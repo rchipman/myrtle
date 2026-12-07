@@ -32,6 +32,9 @@ export function BookPages({
 }) {
   const [at, setAt] = useState(0);
   const [turn, setTurn] = useState<"forward" | "back" | null>(null);
+  // The spread being turned away from, kept on screen while its leaf turns.
+  const [leaving, setLeaving] = useState<number | null>(null);
+  const done = useRef<ReturnType<typeof setTimeout>>(undefined);
   const top = useRef<HTMLDivElement>(null);
 
   // Open on the spread named in the hash, and follow later hash changes.
@@ -48,6 +51,9 @@ export function BookPages({
   function go(i: number) {
     if (i < 0 || i >= pages.length || i === at) return;
     setTurn(i > at ? "forward" : "back");
+    setLeaving(at);
+    clearTimeout(done.current);
+    done.current = setTimeout(() => setLeaving(null), 760);
     setAt(i);
     history.replaceState(
       history.state,
@@ -57,6 +63,8 @@ export function BookPages({
     window.scrollTo({ top: 0 });
     top.current?.focus({ preventScroll: true });
   }
+
+  useEffect(() => () => clearTimeout(done.current), []);
 
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
@@ -84,23 +92,51 @@ export function BookPages({
         aria-label={`${pages[at].label}, page ${at + 1} of ${pages.length}`}
         className="mx-auto flex min-h-0 w-full max-w-6xl flex-1 flex-col py-(--space-5) outline-none"
       >
-        <div
-          key={at}
-          className={cn(
-            "flex min-h-0 flex-1 flex-col",
-            turn && `book-turn-${turn}`,
-          )}
-        >
-          {pages[at].cover ? (
-            // The bar's button is the keyboard way in; this is for the pointer.
+        {/* The turn (globals.css, book-leaving): the old spread twice, under
+            the new one (the page that stays) and over it (the leaf that
+            turns); the new page lands from the fold. Wide screens only. */}
+        <div className="book-stack relative isolate flex min-h-0 flex-1 flex-col">
+          {leaving !== null &&
+            turn &&
+            !pages[leaving].cover &&
+            !pages[at].cover && (
+              <div
+                key={`under-${leaving}-${at}`}
+                aria-hidden
+                inert
+                className={`book-leaving book-leaving-under book-leaving-${turn}`}
+              >
+                {pages[leaving].spread}
+              </div>
+            )}
+          <div
+            key={at}
+            className={cn(
+              "relative z-1 flex min-h-0 flex-1 flex-col",
+              turn && `book-turn-${turn}`,
+            )}
+          >
+            {pages[at].cover ? (
+              // The bar's button is the keyboard way in; this is for the pointer.
+              <div
+                className="flex min-h-0 flex-1 flex-col"
+                onClick={() => go(at + 1)}
+              >
+                {pages[at].spread}
+              </div>
+            ) : (
+              pages[at].spread
+            )}
+          </div>
+          {leaving !== null && turn && !pages[at].cover && (
             <div
-              className="flex min-h-0 flex-1 flex-col"
-              onClick={() => go(at + 1)}
+              key={`over-${leaving}-${at}`}
+              aria-hidden
+              inert
+              className={`book-leaving book-leaving-over book-leaving-${turn}`}
             >
-              {pages[at].spread}
+              {pages[leaving].spread}
             </div>
-          ) : (
-            pages[at].spread
           )}
         </div>
         {after}
