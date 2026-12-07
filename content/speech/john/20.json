@@ -7,42 +7,48 @@
       "from": [2, 85],
       "to": [2, 128],
       "text": "“They have taken the Lord out of the tomb,”",
-      "checked": false
+      "checked": true,
+      "who": "mary-magdalene"
     },
     {
       "id": "q2",
       "from": [2, 139],
       "to": [2, 184],
       "text": "“and we do not know where they have put Him!”",
-      "checked": false
+      "checked": true,
+      "who": "mary-magdalene"
     },
     {
       "id": "q3",
       "from": [13, 0],
       "to": [13, 29],
       "text": "“Woman, why are you weeping?”",
-      "checked": false
+      "checked": true,
+      "label": "the two angels",
+      "note": "Two angels in white sitting in the tomb (20:12)."
     },
     {
       "id": "q4",
       "from": [13, 42],
       "to": [13, 81],
       "text": "“Because they have taken my Lord away,”",
-      "checked": false
+      "checked": true,
+      "who": "mary-magdalene"
     },
     {
       "id": "q5",
       "from": [13, 92],
       "to": [13, 136],
       "text": "“and I do not know where they have put Him.”",
-      "checked": false
+      "checked": true,
+      "who": "mary-magdalene"
     },
     {
       "id": "q6",
       "from": [15, 0],
       "to": [15, 29],
       "text": "“Woman, why are you weeping?”",
-      "checked": false,
+      "checked": true,
       "who": "jesus"
     },
     {
@@ -50,7 +56,7 @@
       "from": [15, 43],
       "to": [15, 66],
       "text": "“Whom are you seeking?”",
-      "checked": false,
+      "checked": true,
       "who": "jesus"
     },
     {
@@ -58,14 +64,15 @@
       "from": [15, 107],
       "to": [15, 194],
       "text": "“Sir, if you have carried Him off, tell me where you have put Him, and I will get Him.”",
-      "checked": false
+      "checked": true,
+      "who": "mary-magdalene"
     },
     {
       "id": "q9",
       "from": [16, 19],
       "to": [16, 26],
       "text": "“Mary.”",
-      "checked": false,
+      "checked": true,
       "who": "jesus"
     },
     {
@@ -73,22 +80,25 @@
       "from": [16, 65],
       "to": [16, 75],
       "text": "“Rabboni!”",
-      "checked": false,
-      "who": "jesus"
+      "checked": true,
+      "who": "mary-magdalene",
+      "note": "Mary Magdalene's reply; the extractor had Jesus."
     },
     {
       "id": "q11",
       "from": [16, 89],
       "to": [16, 98],
       "text": "“Teacher”",
-      "checked": false
+      "checked": true,
+      "label": "the narrator",
+      "note": "The narrator's translation of \"Rabboni,\" not speech."
     },
     {
       "id": "q12",
       "from": [17, 0],
       "to": [17, 21],
       "text": "“Do not cling to Me,”",
-      "checked": false,
+      "checked": true,
       "who": "jesus"
     },
     {
@@ -96,7 +106,7 @@
       "from": [17, 34],
       "to": [17, 178],
       "text": "“for I have not yet ascended to the Father. But go and tell My brothers, ‘I am ascending to My Father and your Father, to My God and your God.’”",
-      "checked": false,
+      "checked": true,
       "who": "jesus"
     },
     {
@@ -104,29 +114,33 @@
       "from": [17, 107],
       "to": [17, 177],
       "text": "‘I am ascending to My Father and your Father, to My God and your God.’",
-      "checked": false,
-      "within": "q13"
+      "checked": true,
+      "within": "q13",
+      "who": "jesus",
+      "note": "Words Jesus gives Mary to carry to his brothers."
     },
     {
       "id": "q15",
       "from": [18, 52],
       "to": [18, 75],
       "text": "“I have seen the Lord!”",
-      "checked": false
+      "checked": true,
+      "who": "mary-magdalene"
     },
     {
       "id": "q16",
       "from": [19, 168],
       "to": [19, 188],
       "text": "“Peace be with you!”",
-      "checked": false
+      "checked": true,
+      "who": "jesus"
     },
     {
       "id": "q17",
       "from": [21, 26],
       "to": [21, 99],
       "text": "“Peace be with you. As the Father has sent Me, so also I am sending you.”",
-      "checked": false,
+      "checked": true,
       "who": "jesus"
     },
     {
@@ -134,35 +148,39 @@
       "from": [22, 53],
       "to": [23, 108],
       "text": "“Receive the Holy Spirit. If you forgive anyone his sins, they are forgiven; if you withhold forgiveness from anyone, it is withheld.”",
-      "checked": false
+      "checked": true,
+      "who": "jesus"
     },
     {
       "id": "q19",
       "from": [25, 33],
       "to": [25, 57],
       "text": "“We have seen the Lord!”",
-      "checked": false
+      "checked": true,
+      "label": "the other disciples"
     },
     {
       "id": "q20",
       "from": [25, 74],
       "to": [25, 215],
       "text": "“Unless I see the nail marks in His hands, and put my finger where the nails have been, and put my hand into His side, I will never believe.”",
-      "checked": false
+      "checked": true,
+      "who": "thomas"
     },
     {
       "id": "q21",
       "from": [26, 146],
       "to": [26, 166],
       "text": "“Peace be with you.”",
-      "checked": false
+      "checked": true,
+      "who": "jesus"
     },
     {
       "id": "q22",
       "from": [27, 27],
       "to": [27, 143],
       "text": "“Put your finger here and look at My hands. Reach out your hand and put it into My side. Stop doubting and believe.”",
-      "checked": false,
+      "checked": true,
       "who": "jesus"
     },
     {
@@ -170,7 +188,7 @@
       "from": [28, 16],
       "to": [28, 37],
       "text": "“My Lord and my God!”",
-      "checked": false,
+      "checked": true,
       "who": "thomas"
     },
     {
@@ -178,7 +196,7 @@
       "from": [29, 19],
       "to": [29, 124],
       "text": "“Because you have seen Me, you have believed; blessed are those who have not seen and yet have believed.”",
-      "checked": false,
+      "checked": true,
       "who": "jesus"
     }
   ]

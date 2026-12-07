@@ -7,7 +7,7 @@
       "from": [3, 23],
       "to": [3, 44],
       "text": "“I am going fishing.”",
-      "checked": false,
+      "checked": true,
       "who": "peter"
     },
     {
@@ -15,42 +15,48 @@
       "from": [3, 45],
       "to": [3, 67],
       "text": "“We will go with you,”",
-      "checked": false
+      "checked": true,
+      "label": "the other disciples"
     },
     {
       "id": "q3",
       "from": [5, 26],
       "to": [5, 59],
       "text": "“Children, do you have any fish?”",
-      "checked": false
+      "checked": true,
+      "who": "jesus"
     },
     {
       "id": "q4",
       "from": [5, 60],
       "to": [5, 65],
       "text": "“No,”",
-      "checked": false
+      "checked": true,
+      "label": "the disciples"
     },
     {
       "id": "q5",
       "from": [6, 14],
       "to": [6, 83],
       "text": "“Cast the net on the right side of the boat, and you will find some.”",
-      "checked": false
+      "checked": true,
+      "who": "jesus"
     },
     {
       "id": "q6",
       "from": [7, 50],
       "to": [7, 67],
       "text": "“It is the Lord!”",
-      "checked": false
+      "checked": true,
+      "label": "the disciple whom Jesus loved",
+      "note": "Unnamed in John; traditionally John son of Zebedee."
     },
     {
       "id": "q7",
       "from": [10, 17],
       "to": [10, 63],
       "text": "“Bring some of the fish you have just caught.”",
-      "checked": false,
+      "checked": true,
       "who": "jesus"
     },
     {
@@ -58,7 +64,7 @@
       "from": [12, 0],
       "to": [12, 23],
       "text": "“Come, have breakfast,”",
-      "checked": false,
+      "checked": true,
       "who": "jesus"
     },
     {
@@ -66,15 +72,16 @@
       "from": [12, 84],
       "to": [12, 98],
       "text": "“Who are You?”",
-      "checked": false,
-      "who": "jesus"
+      "checked": true,
+      "label": "the disciples",
+      "note": "A question none of them dared ask; the extractor had Jesus."
     },
     {
       "id": "q10",
       "from": [15, 56],
       "to": [15, 108],
       "text": "“Simon son of John, do you love Me more than these?”",
-      "checked": false,
+      "checked": true,
       "who": "jesus"
     },
     {
@@ -82,22 +89,24 @@
       "from": [15, 109],
       "to": [15, 121],
       "text": "“Yes, Lord,”",
-      "checked": false
+      "checked": true,
+      "who": "peter"
     },
     {
       "id": "q12",
       "from": [15, 135],
       "to": [15, 157],
       "text": "“You know I love You.”",
-      "checked": false,
-      "who": "jesus"
+      "checked": true,
+      "who": "peter",
+      "note": "Peter's reply; the extractor had Jesus."
     },
     {
       "id": "q13",
       "from": [15, 173],
       "to": [15, 189],
       "text": "“Feed My lambs.”",
-      "checked": false,
+      "checked": true,
       "who": "jesus"
     },
     {
@@ -105,7 +114,7 @@
       "from": [16, 27],
       "to": [16, 63],
       "text": "“Simon son of John, do you love Me?”",
-      "checked": false,
+      "checked": true,
       "who": "jesus"
     },
     {
@@ -113,22 +122,24 @@
       "from": [16, 64],
       "to": [16, 76],
       "text": "“Yes, Lord,”",
-      "checked": false
+      "checked": true,
+      "who": "peter"
     },
     {
       "id": "q16",
       "from": [16, 90],
       "to": [16, 112],
       "text": "“You know I love You.”",
-      "checked": false,
-      "who": "jesus"
+      "checked": true,
+      "who": "peter",
+      "note": "Peter's reply; the extractor had Jesus."
     },
     {
       "id": "q17",
       "from": [16, 129],
       "to": [16, 149],
       "text": "“Shepherd My sheep.”",
-      "checked": false,
+      "checked": true,
       "who": "jesus"
     },
     {
@@ -136,7 +147,7 @@
       "from": [17, 26],
       "to": [17, 62],
       "text": "“Simon son of John, do you love Me?”",
-      "checked": false,
+      "checked": true,
       "who": "jesus"
     },
     {
@@ -144,30 +155,33 @@
       "from": [17, 124],
       "to": [17, 141],
       "text": "“Do you love Me?”",
-      "checked": false,
-      "who": "jesus"
+      "checked": true,
+      "who": "jesus",
+      "note": "The narrator repeats Jesus's question."
     },
     {
       "id": "q20",
       "from": [17, 142],
       "to": [17, 170],
       "text": "“Lord, You know all things,”",
-      "checked": false
+      "checked": true,
+      "who": "peter"
     },
     {
       "id": "q21",
       "from": [17, 183],
       "to": [17, 205],
       "text": "“You know I love You.”",
-      "checked": false,
-      "who": "jesus"
+      "checked": true,
+      "who": "peter",
+      "note": "Peter's reply; the extractor had Jesus."
     },
     {
       "id": "q22",
       "from": [17, 225],
       "to": [18, 226],
       "text": "“Feed My sheep. Truly, truly, I tell you, when you were young, you dressed yourself and walked where you wanted; but when you are old, you will stretch out your hands, and someone else will dress you and lead you where you do not want to go.”",
-      "checked": false,
+      "checked": true,
       "who": "jesus"
     },
     {
@@ -175,7 +189,7 @@
       "from": [19, 121],
       "to": [19, 133],
       "text": "“Follow Me.”",
-      "checked": false,
+      "checked": true,
       "who": "jesus"
     },
     {
@@ -183,21 +197,24 @@
       "from": [20, 138],
       "to": [20, 173],
       "text": "“Lord, who is going to betray You?”",
-      "checked": false
+      "checked": true,
+      "label": "the disciple whom Jesus loved",
+      "note": "The narrator recalls his question at the supper (13:25, there \"Lord, who is it?\")."
     },
     {
       "id": "q25",
       "from": [21, 30],
       "to": [21, 53],
       "text": "“Lord, what about him?”",
-      "checked": false
+      "checked": true,
+      "who": "peter"
     },
     {
       "id": "q26",
       "from": [22, 16],
       "to": [22, 93],
       "text": "“If I want him to remain until I return, what is that to you? You follow Me!”",
-      "checked": false,
+      "checked": true,
       "who": "jesus"
     },
     {
@@ -205,7 +222,9 @@
       "from": [23, 147],
       "to": [23, 209],
       "text": "“If I want him to remain until I return, what is that to you?”",
-      "checked": false
+      "checked": true,
+      "who": "jesus",
+      "note": "The narrator repeats Jesus's words of 21:22 exactly."
     }
   ]
 }

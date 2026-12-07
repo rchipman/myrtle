@@ -7,28 +7,31 @@
       "from": [6, 107],
       "to": [6, 133],
       "text": "“Do you want to get well?”",
-      "checked": false
+      "checked": true,
+      "who": "jesus"
     },
     {
       "id": "q2",
       "from": [7, 0],
       "to": [7, 6],
       "text": "“Sir,”",
-      "checked": false
+      "checked": true,
+      "label": "the invalid at Bethesda"
     },
     {
       "id": "q3",
       "from": [7, 28],
       "to": [7, 149],
       "text": "“I have no one to help me into the pool when the water is stirred. While I am on my way, someone else goes in before me.”",
-      "checked": false
+      "checked": true,
+      "label": "the invalid at Bethesda"
     },
     {
       "id": "q4",
       "from": [8, 21],
       "to": [8, 58],
       "text": "“Get up, pick up your mat, and walk.”",
-      "checked": false,
+      "checked": true,
       "who": "jesus"
     },
     {
@@ -36,44 +39,49 @@
       "from": [10, 49],
       "to": [10, 113],
       "text": "“This is the Sabbath! It is unlawful for you to carry your mat.”",
-      "checked": false,
-      "who": "judah"
+      "checked": true,
+      "label": "the Jews"
     },
     {
       "id": "q6",
       "from": [11, 17],
       "to": [11, 81],
       "text": "“The man who made me well told me, ‘Pick up your mat and walk.’”",
-      "checked": false
+      "checked": true,
+      "label": "the healed man"
     },
     {
       "id": "q7",
       "from": [11, 52],
       "to": [11, 80],
       "text": "‘Pick up your mat and walk.’",
-      "checked": false,
-      "within": "q6"
+      "checked": true,
+      "within": "q6",
+      "who": "jesus",
+      "note": "The healed man repeats Jesus's command of 5:8 faithfully."
     },
     {
       "id": "q8",
       "from": [12, 0],
       "to": [12, 54],
       "text": "“Who is this man who told you to pick it up and walk?”",
-      "checked": false
+      "checked": true,
+      "label": "the Jews"
     },
     {
       "id": "q9",
       "from": [14, 62],
       "to": [14, 145],
       "text": "“See, you have been made well. Stop sinning, or something worse may happen to you.”",
-      "checked": false
+      "checked": true,
+      "who": "jesus"
     },
     {
       "id": "q10",
       "from": [17, 25],
       "to": [17, 91],
       "text": "“To this very day My Father is at His work, and I too am working.”",
-      "checked": false,
+      "checked": true,
       "who": "jesus"
     },
     {
@@ -81,7 +89,7 @@
       "from": [19, 18],
       "to": [47, 77],
       "text": "“Truly, truly, I tell you, the Son can do nothing by Himself, unless He sees the Father doing it. For whatever the Father does, the Son also does. The Father loves the Son and shows Him all He does. And to your amazement, He will show Him even greater works than these. For just as the Father raises the dead and gives them life, so also the Son gives life to whom He wishes. Furthermore, the Father judges no one, but has assigned all judgment to the Son, so that all may honor the Son just as they honor the Father. Whoever does not honor the Son does not honor the Father who sent Him. Truly, truly, I tell you, whoever hears My word and believes Him who sent Me has eternal life and will not come under judgment. Indeed, he has crossed over from death to life. Truly, truly, I tell you, the hour is coming and has now come when the dead will hear the voice of the Son of God, and those who hear will live. For as the Father has life in Himself, so also He has granted the Son to have life in Himself. And He has given Him authority to execute judgment, because He is the Son of Man. Do not be amazed at this, for the hour is coming when all who are in their graves will hear His voice and come out—those who have done good to the resurrection of life, and those who have done evil to the resurrection of judgment. I can do nothing by Myself; I judge only as I hear. And My judgment is just, because I do not seek My own will, but the will of Him who sent Me. If I testify about Myself, My testimony is not valid. There is another who testifies about Me, and I know that His testimony about Me is valid. You have sent to John, and he has testified to the truth. Even though I do not accept human testimony, I say these things so that you may be saved. John was a lamp that burned and gave light, and you were willing for a season to bask in his light. But I have testimony more substantial than that of John. For the works that the Father has given Me to accomplish—the very works I am doing—testify about Me that the Father has sent Me. And the Father who sent Me has Himself testified about Me. You have never heard His voice nor seen His form, nor does His word abide in you, because you do not believe the One He sent. You pore over the Scriptures because you presume that by them you possess eternal life. These are the very words that testify about Me, yet you refuse to come to Me to have life. I do not accept glory from men, but I know you, that you do not have the love of God within you. I have come in My Father’s name, and you have not received Me; but if someone else comes in his own name, you will receive him. How can you believe if you accept glory from one another, yet do not seek the glory that comes from the only God? Do not think that I will accuse you before the Father. Your accuser is Moses, in whom you have put your hope. If you had believed Moses, you would believe Me, because he wrote about Me. But since you do not believe what he wrote, how will you believe what I say?”",
-      "checked": false,
+      "checked": true,
       "who": "jesus"
     }
   ]

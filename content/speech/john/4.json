@@ -7,7 +7,7 @@
       "from": [7, 62],
       "to": [7, 80],
       "text": "“Give Me a drink.”",
-      "checked": false,
+      "checked": true,
       "who": "jesus"
     },
     {
@@ -15,21 +15,23 @@
       "from": [9, 0],
       "to": [9, 16],
       "text": "“You are a Jew,”",
-      "checked": false
+      "checked": true,
+      "label": "the Samaritan woman"
     },
     {
       "id": "q3",
       "from": [9, 33],
       "to": [9, 90],
       "text": "“How can You ask for a drink from me, a Samaritan woman?”",
-      "checked": false
+      "checked": true,
+      "label": "the Samaritan woman"
     },
     {
       "id": "q4",
       "from": [10, 16],
       "to": [10, 148],
       "text": "“If you knew the gift of God and who is asking you for a drink, you would have asked Him, and He would have given you living water.”",
-      "checked": false,
+      "checked": true,
       "who": "jesus"
     },
     {
@@ -37,21 +39,23 @@
       "from": [11, 0],
       "to": [11, 6],
       "text": "“Sir,”",
-      "checked": false
+      "checked": true,
+      "label": "the Samaritan woman"
     },
     {
       "id": "q6",
       "from": [11, 26],
       "to": [12, 123],
       "text": "“You have nothing to draw with and the well is deep. Where then will You get this living water? Are You greater than our father Jacob, who gave us this well and drank from it himself, as did his sons and his livestock?”",
-      "checked": false
+      "checked": true,
+      "label": "the Samaritan woman"
     },
     {
       "id": "q7",
       "from": [13, 19],
       "to": [14, 154],
       "text": "“Everyone who drinks this water will be thirsty again. But whoever drinks the water I give him will never thirst. Indeed, the water I give him will become in him a fount of water springing up to eternal life.”",
-      "checked": false,
+      "checked": true,
       "who": "jesus"
     },
     {
@@ -59,14 +63,15 @@
       "from": [15, 23],
       "to": [15, 123],
       "text": "“Sir, give me this water so that I will not get thirsty and have to keep coming here to draw water.”",
-      "checked": false
+      "checked": true,
+      "label": "the Samaritan woman"
     },
     {
       "id": "q9",
       "from": [16, 16],
       "to": [16, 54],
       "text": "“Go, call your husband and come back.”",
-      "checked": false,
+      "checked": true,
       "who": "jesus"
     },
     {
@@ -74,14 +79,15 @@
       "from": [17, 0],
       "to": [17, 20],
       "text": "“I have no husband,”",
-      "checked": false
+      "checked": true,
+      "label": "the Samaritan woman"
     },
     {
       "id": "q11",
       "from": [17, 59],
       "to": [18, 111],
       "text": "“You are correct to say that you have no husband. In fact, you have had five husbands, and the man you now have is not your husband. You have spoken truthfully.”",
-      "checked": false,
+      "checked": true,
       "who": "jesus"
     },
     {
@@ -89,21 +95,23 @@
       "from": [19, 0],
       "to": [19, 6],
       "text": "“Sir,”",
-      "checked": false
+      "checked": true,
+      "label": "the Samaritan woman"
     },
     {
       "id": "q13",
       "from": [19, 23],
       "to": [20, 112],
       "text": "“I see that You are a prophet. Our fathers worshiped on this mountain, but you Jews say that the place where one must worship is in Jerusalem.”",
-      "checked": false
+      "checked": true,
+      "label": "the Samaritan woman"
     },
     {
       "id": "q14",
       "from": [21, 0],
       "to": [21, 20],
       "text": "“Believe Me, woman,”",
-      "checked": false,
+      "checked": true,
       "who": "jesus"
     },
     {
@@ -111,7 +119,7 @@
       "from": [21, 36],
       "to": [24, 75],
       "text": "“a time is coming when you will worship the Father neither on this mountain nor in Jerusalem. You worship what you do not know; we worship what we do know, for salvation is from the Jews. But a time is coming and has now come when the true worshipers will worship the Father in spirit and in truth, for the Father is seeking such as these to worship Him. God is Spirit, and His worshipers must worship Him in spirit and in truth.”",
-      "checked": false,
+      "checked": true,
       "who": "jesus"
     },
     {
@@ -119,21 +127,23 @@
       "from": [25, 16],
       "to": [25, 37],
       "text": "“I know that Messiah”",
-      "checked": false
+      "checked": true,
+      "label": "the Samaritan woman"
     },
     {
       "id": "q17",
       "from": [25, 54],
       "to": [25, 115],
       "text": "“is coming. When He comes, He will explain everything to us.”",
-      "checked": false
+      "checked": true,
+      "label": "the Samaritan woman"
     },
     {
       "id": "q18",
       "from": [26, 16],
       "to": [26, 43],
       "text": "“I who speak to you am He.”",
-      "checked": false,
+      "checked": true,
       "who": "jesus"
     },
     {
@@ -141,86 +151,102 @@
       "from": [27, 109],
       "to": [27, 137],
       "text": "“What do You want from her?”",
-      "checked": false
+      "checked": true,
+      "label": "the disciples",
+      "note": "A question no one actually asked."
     },
     {
       "id": "q20",
       "from": [27, 141],
       "to": [27, 172],
       "text": "“Why are You talking with her?”",
-      "checked": false
+      "checked": true,
+      "label": "the disciples",
+      "note": "A question no one actually asked."
     },
     {
       "id": "q21",
       "from": [29, 0],
       "to": [29, 78],
       "text": "“Come, see a man who told me everything I ever did. Could this be the Christ?”",
-      "checked": false
+      "checked": true,
+      "label": "the Samaritan woman"
     },
     {
       "id": "q22",
       "from": [31, 35],
       "to": [31, 58],
       "text": "“Rabbi, eat something.”",
-      "checked": false
+      "checked": true,
+      "label": "the disciples"
     },
     {
       "id": "q23",
       "from": [32, 18],
       "to": [32, 67],
       "text": "“I have food to eat that you know nothing about.”",
-      "checked": false
+      "checked": true,
+      "who": "jesus"
     },
     {
       "id": "q24",
       "from": [33, 36],
       "to": [33, 74],
       "text": "“Could someone have brought Him food?”",
-      "checked": false
+      "checked": true,
+      "label": "the disciples"
     },
     {
       "id": "q25",
       "from": [34, 17],
       "to": [38, 120],
       "text": "“My food is to do the will of Him who sent Me and to finish His work. Do you not say, ‘There are still four months until the harvest’? I tell you, lift up your eyes and look at the fields, for they are ripe for harvest. Already the reaper draws his wages and gathers a crop for eternal life, so that the sower and the reaper may rejoice together. For in this case the saying ‘One sows and another reaps’ is true. I sent you to reap what you have not worked for; others have done the hard work, and now you have taken up their labor.”",
-      "checked": false
+      "checked": true,
+      "who": "jesus"
     },
     {
       "id": "q26",
       "from": [35, 16],
       "to": [35, 63],
       "text": "‘There are still four months until the harvest’",
-      "checked": false,
-      "within": "q25"
+      "checked": true,
+      "within": "q25",
+      "label": "the disciples",
+      "note": "A common saying Jesus puts in the disciples' mouths."
     },
     {
       "id": "q27",
       "from": [37, 28],
       "to": [37, 56],
       "text": "‘One sows and another reaps’",
-      "checked": false,
-      "within": "q25"
+      "checked": true,
+      "within": "q25",
+      "label": "the saying",
+      "note": "A proverb Jesus quotes."
     },
     {
       "id": "q28",
       "from": [39, 90],
       "to": [39, 125],
       "text": "“He told me everything I ever did.”",
-      "checked": false
+      "checked": true,
+      "label": "the Samaritan woman",
+      "note": "Her testimony, repeating 4:29."
     },
     {
       "id": "q29",
       "from": [42, 24],
       "to": [42, 161],
       "text": "“We now believe not only because of your words; we have heard for ourselves, and we know that this man truly is the Savior of the world.”",
-      "checked": false
+      "checked": true,
+      "label": "the Samaritans"
     },
     {
       "id": "q30",
       "from": [48, 19],
       "to": [48, 85],
       "text": "“Unless you people see signs and wonders, you will never believe.”",
-      "checked": false,
+      "checked": true,
       "who": "jesus"
     },
     {
@@ -228,21 +254,23 @@
       "from": [49, 0],
       "to": [49, 6],
       "text": "“Sir,”",
-      "checked": false
+      "checked": true,
+      "label": "the royal official"
     },
     {
       "id": "q32",
       "from": [49, 26],
       "to": [49, 59],
       "text": "“come down before my child dies.”",
-      "checked": false
+      "checked": true,
+      "label": "the royal official"
     },
     {
       "id": "q33",
       "from": [50, 0],
       "to": [50, 5],
       "text": "“Go,”",
-      "checked": false,
+      "checked": true,
       "who": "jesus"
     },
     {
@@ -250,7 +278,7 @@
       "from": [50, 18],
       "to": [50, 39],
       "text": "“Your son will live.”",
-      "checked": false,
+      "checked": true,
       "who": "jesus"
     },
     {
@@ -258,14 +286,17 @@
       "from": [52, 77],
       "to": [52, 128],
       "text": "“The fever left him yesterday at the seventh hour.”",
-      "checked": false
+      "checked": true,
+      "label": "his servants"
     },
     {
       "id": "q36",
       "from": [53, 82],
       "to": [53, 103],
       "text": "“Your son will live.”",
-      "checked": false
+      "checked": true,
+      "who": "jesus",
+      "note": "The father recalls Jesus's words of 4:50 exactly."
     }
   ]
 }

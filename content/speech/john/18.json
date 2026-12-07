@@ -7,21 +7,24 @@
       "from": [4, 77],
       "to": [4, 100],
       "text": "“Whom are you seeking?”",
-      "checked": false
+      "checked": true,
+      "who": "jesus"
     },
     {
       "id": "q2",
       "from": [5, 0],
       "to": [5, 20],
       "text": "“Jesus of Nazareth,”",
-      "checked": false
+      "checked": true,
+      "label": "the soldiers and officers",
+      "note": "The detachment of soldiers and temple officers Judas brought (18:3)."
     },
     {
       "id": "q3",
       "from": [5, 48],
       "to": [5, 58],
       "text": "“I am He.”",
-      "checked": false,
+      "checked": true,
       "who": "jesus"
     },
     {
@@ -29,29 +32,33 @@
       "from": [6, 17],
       "to": [6, 27],
       "text": "“I am He,”",
-      "checked": false,
-      "who": "jesus"
+      "checked": true,
+      "who": "jesus",
+      "note": "The narrator repeats Jesus's words of 18:5."
     },
     {
       "id": "q5",
       "from": [7, 24],
       "to": [7, 47],
       "text": "“Whom are you seeking?”",
-      "checked": false
+      "checked": true,
+      "who": "jesus"
     },
     {
       "id": "q6",
       "from": [7, 48],
       "to": [7, 68],
       "text": "“Jesus of Nazareth,”",
-      "checked": false
+      "checked": true,
+      "label": "the soldiers and officers",
+      "note": "The detachment of soldiers and temple officers Judas brought (18:3)."
     },
     {
       "id": "q7",
       "from": [8, 0],
       "to": [8, 26],
       "text": "“I told you that I am He,”",
-      "checked": false,
+      "checked": true,
       "who": "jesus"
     },
     {
@@ -59,7 +66,7 @@
       "from": [8, 42],
       "to": [8, 91],
       "text": "“So if you are looking for Me, let these men go.”",
-      "checked": false,
+      "checked": true,
       "who": "jesus"
     },
     {
@@ -67,14 +74,16 @@
       "from": [9, 44],
       "to": [9, 93],
       "text": "“I have not lost one of those You have given Me.”",
-      "checked": false
+      "checked": true,
+      "who": "jesus",
+      "note": "The narrator recalls Jesus's prayer (17:12; compare 6:39)."
     },
     {
       "id": "q10",
       "from": [11, 0],
       "to": [11, 36],
       "text": "“Put your sword back in its sheath!”",
-      "checked": false,
+      "checked": true,
       "who": "jesus"
     },
     {
@@ -82,7 +91,7 @@
       "from": [11, 58],
       "to": [11, 110],
       "text": "“Shall I not drink the cup the Father has given Me?”",
-      "checked": false,
+      "checked": true,
       "who": "jesus"
     },
     {
@@ -90,21 +99,23 @@
       "from": [17, 59],
       "to": [17, 105],
       "text": "“Aren’t you also one of this man’s disciples?”",
-      "checked": false
+      "checked": true,
+      "label": "the servant girl at the door"
     },
     {
       "id": "q13",
       "from": [17, 106],
       "to": [17, 117],
       "text": "“I am not,”",
-      "checked": false
+      "checked": true,
+      "who": "peter"
     },
     {
       "id": "q14",
       "from": [20, 0],
       "to": [20, 36],
       "text": "“I have spoken openly to the world,”",
-      "checked": false,
+      "checked": true,
       "who": "jesus"
     },
     {
@@ -112,7 +123,7 @@
       "from": [20, 53],
       "to": [21, 85],
       "text": "“I always taught in the synagogues and at the temple, where all the Jews come together. I said nothing in secret. Why are you asking Me? Ask those who heard My message. Surely they know what I said.”",
-      "checked": false,
+      "checked": true,
       "who": "jesus"
     },
     {
@@ -120,14 +131,15 @@
       "from": [22, 96],
       "to": [22, 137],
       "text": "“Is this how You answer the high priest?”",
-      "checked": false
+      "checked": true,
+      "label": "one of the officers"
     },
     {
       "id": "q17",
       "from": [23, 15],
       "to": [23, 122],
       "text": "“If I said something wrong, testify as to what was wrong. But if I spoke correctly, why did you strike Me?”",
-      "checked": false,
+      "checked": true,
       "who": "jesus"
     },
     {
@@ -135,49 +147,56 @@
       "from": [25, 71],
       "to": [25, 110],
       "text": "“Aren’t you also one of His disciples?”",
-      "checked": false
+      "checked": true,
+      "label": "those standing by"
     },
     {
       "id": "q19",
       "from": [25, 134],
       "to": [25, 145],
       "text": "“I am not.”",
-      "checked": false
+      "checked": true,
+      "who": "peter"
     },
     {
       "id": "q20",
       "from": [26, 93],
       "to": [26, 135],
       "text": "“Didn’t I see you with Him in the garden?”",
-      "checked": false
+      "checked": true,
+      "label": "a servant of the high priest",
+      "note": "A relative of Malchus (18:26)."
     },
     {
       "id": "q21",
       "from": [29, 38],
       "to": [29, 90],
       "text": "“What accusation are you bringing against this man?”",
-      "checked": false
+      "checked": true,
+      "who": "pilate"
     },
     {
       "id": "q22",
       "from": [30, 0],
       "to": [30, 28],
       "text": "“If He were not a criminal,”",
-      "checked": false
+      "checked": true,
+      "label": "the Jews"
     },
     {
       "id": "q23",
       "from": [30, 43],
       "to": [30, 86],
       "text": "“we would not have handed Him over to you.”",
-      "checked": false
+      "checked": true,
+      "label": "the Jews"
     },
     {
       "id": "q24",
       "from": [31, 0],
       "to": [31, 45],
       "text": "“You take Him and judge Him by your own law,”",
-      "checked": false,
+      "checked": true,
       "who": "pilate"
     },
     {
@@ -185,22 +204,23 @@
       "from": [31, 64],
       "to": [31, 105],
       "text": "“We are not permitted to execute anyone,”",
-      "checked": false,
-      "who": "judah"
+      "checked": true,
+      "label": "the Jews"
     },
     {
       "id": "q26",
       "from": [33, 69],
       "to": [33, 100],
       "text": "“Are You the King of the Jews?”",
-      "checked": false
+      "checked": true,
+      "who": "pilate"
     },
     {
       "id": "q27",
       "from": [34, 0],
       "to": [34, 34],
       "text": "“Are you saying this on your own,”",
-      "checked": false,
+      "checked": true,
       "who": "jesus"
     },
     {
@@ -208,7 +228,7 @@
       "from": [34, 48],
       "to": [34, 82],
       "text": "“or did others tell you about Me?”",
-      "checked": false,
+      "checked": true,
       "who": "jesus"
     },
     {
@@ -216,7 +236,7 @@
       "from": [35, 0],
       "to": [35, 13],
       "text": "“Am I a Jew?”",
-      "checked": false,
+      "checked": true,
       "who": "pilate"
     },
     {
@@ -224,7 +244,7 @@
       "from": [35, 30],
       "to": [35, 108],
       "text": "“Your own people and chief priests handed You over to me. What have You done?”",
-      "checked": false,
+      "checked": true,
       "who": "pilate"
     },
     {
@@ -232,7 +252,7 @@
       "from": [36, 16],
       "to": [36, 161],
       "text": "“My kingdom is not of this world; if it were, My servants would fight to prevent My arrest by the Jews. But now My kingdom is not of this realm.”",
-      "checked": false,
+      "checked": true,
       "who": "jesus"
     },
     {
@@ -240,7 +260,7 @@
       "from": [37, 0],
       "to": [37, 22],
       "text": "“Then You are a king!”",
-      "checked": false,
+      "checked": true,
       "who": "pilate"
     },
     {
@@ -248,7 +268,7 @@
       "from": [37, 36],
       "to": [37, 63],
       "text": "“You say that I am a king,”",
-      "checked": false,
+      "checked": true,
       "who": "jesus"
     },
     {
@@ -256,7 +276,7 @@
       "from": [37, 80],
       "to": [37, 218],
       "text": "“For this reason I was born and have come into the world, to testify to the truth. Everyone who belongs to the truth listens to My voice.”",
-      "checked": false,
+      "checked": true,
       "who": "jesus"
     },
     {
@@ -264,7 +284,7 @@
       "from": [38, 0],
       "to": [38, 16],
       "text": "“What is truth?”",
-      "checked": false,
+      "checked": true,
       "who": "pilate"
     },
     {
@@ -272,7 +292,7 @@
       "from": [38, 98],
       "to": [39, 138],
       "text": "“I find no basis for a charge against Him. But it is your custom that I release to you one prisoner at the Passover. So then, do you want me to release to you the King of the Jews?”",
-      "checked": false,
+      "checked": true,
       "who": "pilate"
     },
     {
@@ -280,14 +300,16 @@
       "from": [40, 0],
       "to": [40, 15],
       "text": "“Not this man,”",
-      "checked": false
+      "checked": true,
+      "label": "the Jews"
     },
     {
       "id": "q38",
       "from": [40, 30],
       "to": [40, 45],
       "text": "“but Barabbas!”",
-      "checked": false
+      "checked": true,
+      "label": "the Jews"
     }
   ]
 }

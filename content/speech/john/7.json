@@ -7,14 +7,15 @@
       "from": [3, 32],
       "to": [4, 120],
       "text": "“Leave here and go to Judea, so that Your disciples there may see the works You are doing. For no one who wants to be known publicly acts in secret. Since You are doing these things, show Yourself to the world.”",
-      "checked": false
+      "checked": true,
+      "label": "his brothers"
     },
     {
       "id": "q2",
       "from": [6, 27],
       "to": [8, 99],
       "text": "“Although your time is always at hand, My time has not yet come. The world cannot hate you, but it hates Me, because I testify that its works are evil. Go up to the feast on your own. I am not going up to this feast, because My time has not yet come.”",
-      "checked": false,
+      "checked": true,
       "who": "jesus"
     },
     {
@@ -22,35 +23,39 @@
       "from": [11, 58],
       "to": [11, 72],
       "text": "“Where is He?”",
-      "checked": false
+      "checked": true,
+      "label": "the Jews"
     },
     {
       "id": "q4",
       "from": [12, 57],
       "to": [12, 76],
       "text": "“He is a good man.”",
-      "checked": false
+      "checked": true,
+      "label": "some in the crowd"
     },
     {
       "id": "q5",
       "from": [12, 97],
       "to": [12, 126],
       "text": "“No, He deceives the people.”",
-      "checked": false
+      "checked": true,
+      "label": "others in the crowd"
     },
     {
       "id": "q6",
       "from": [15, 32],
       "to": [15, 95],
       "text": "“How did this man attain such learning without having studied?”",
-      "checked": false
+      "checked": true,
+      "label": "the Jews"
     },
     {
       "id": "q7",
       "from": [16, 0],
       "to": [16, 28],
       "text": "“My teaching is not My own,”",
-      "checked": false,
+      "checked": true,
       "who": "jesus"
     },
     {
@@ -58,7 +63,7 @@
       "from": [16, 44],
       "to": [19, 93],
       "text": "“It comes from Him who sent Me. If anyone desires to do His will, he will know whether My teaching is from God or whether I speak on My own. He who speaks on his own authority seeks his own glory, but He who seeks the glory of the One who sent Him is a man of truth; in Him there is no falsehood. Has not Moses given you the law? Yet not one of you keeps it. Why are you trying to kill Me?”",
-      "checked": false,
+      "checked": true,
       "who": "jesus"
     },
     {
@@ -66,21 +71,23 @@
       "from": [20, 0],
       "to": [20, 19],
       "text": "“You have a demon,”",
-      "checked": false
+      "checked": true,
+      "label": "the crowd"
     },
     {
       "id": "q10",
       "from": [20, 39],
       "to": [20, 67],
       "text": "“Who is trying to kill You?”",
-      "checked": false
+      "checked": true,
+      "label": "the crowd"
     },
     {
       "id": "q11",
       "from": [21, 21],
       "to": [24, 63],
       "text": "“I did one miracle, and you are all amazed. But because Moses gave you circumcision, you circumcise a boy on the Sabbath (not that it is from Moses, but from the patriarchs.) If a boy can be circumcised on the Sabbath so that the law of Moses will not be broken, why are you angry with Me for making the whole man well on the Sabbath? Stop judging by outward appearances, and start judging justly.”",
-      "checked": false,
+      "checked": true,
       "who": "jesus"
     },
     {
@@ -88,28 +95,31 @@
       "from": [25, 51],
       "to": [27, 94],
       "text": "“Isn’t this the man they are trying to kill? Yet here He is, speaking publicly, and they are not saying anything to Him. Have the rulers truly recognized that this is the Christ? But we know where this man is from. When the Christ comes, no one will know where He is from.”",
-      "checked": false
+      "checked": true,
+      "label": "some of the people of Jerusalem"
     },
     {
       "id": "q13",
       "from": [28, 60],
       "to": [29, 54],
       "text": "“You know Me, and you know where I am from. I have not come of My own accord, but He who sent Me is true. You do not know Him, but I know Him, because I am from Him and He sent Me.”",
-      "checked": false
+      "checked": true,
+      "who": "jesus"
     },
     {
       "id": "q14",
       "from": [31, 54],
       "to": [31, 120],
       "text": "“When the Christ comes, will He perform more signs than this man?”",
-      "checked": false
+      "checked": true,
+      "label": "many in the crowd"
     },
     {
       "id": "q15",
       "from": [33, 15],
       "to": [34, 81],
       "text": "“I am with you only a little while longer, and then I am going to the One who sent Me. You will look for Me, but you will not find Me; and where I am, you cannot come.”",
-      "checked": false,
+      "checked": true,
       "who": "jesus"
     },
     {
@@ -117,109 +127,126 @@
       "from": [35, 39],
       "to": [36, 115],
       "text": "“Where does He intend to go that we will not find Him? Will He go where the Jews are dispersed among the Greeks, and teach the Greeks? What does He mean by saying, ‘You will look for Me, but you will not find Me,’ and, ‘Where I am, you cannot come’?”",
-      "checked": false,
-      "who": "judah"
+      "checked": true,
+      "label": "the Jews"
     },
     {
       "id": "q17",
       "from": [36, 29],
       "to": [36, 78],
       "text": "‘You will look for Me, but you will not find Me,’",
-      "checked": false,
-      "within": "q16"
+      "checked": true,
+      "within": "q16",
+      "who": "jesus",
+      "note": "The Jews quote Jesus's words of 7:34 accurately."
     },
     {
       "id": "q18",
       "from": [36, 84],
       "to": [36, 113],
       "text": "‘Where I am, you cannot come’",
-      "checked": false,
-      "within": "q16"
+      "checked": true,
+      "within": "q16",
+      "who": "jesus",
+      "note": "The Jews quote Jesus's words of 7:34 accurately."
     },
     {
       "id": "q19",
       "from": [37, 90],
       "to": [38, 104],
       "text": "“If anyone is thirsty, let him come to Me and drink. Whoever believes in Me, as the Scripture has said: ‘Streams of living water will flow from within him.’”",
-      "checked": false
+      "checked": true,
+      "who": "jesus"
     },
     {
       "id": "q20",
       "from": [38, 51],
       "to": [38, 103],
       "text": "‘Streams of living water will flow from within him.’",
-      "checked": false,
-      "within": "q19"
+      "checked": true,
+      "within": "q19",
+      "label": "Scripture",
+      "note": "No single passage matches; often linked with Isaiah 58:11, Ezekiel 47:1-12 and Zechariah 14:8."
     },
     {
       "id": "q21",
       "from": [40, 49],
       "to": [40, 77],
       "text": "“This is truly the Prophet.”",
-      "checked": false
+      "checked": true,
+      "label": "some of the people"
     },
     {
       "id": "q22",
       "from": [41, 17],
       "to": [41, 38],
       "text": "“This is the Christ.”",
-      "checked": false
+      "checked": true,
+      "label": "others in the crowd"
     },
     {
       "id": "q23",
       "from": [41, 63],
       "to": [42, 126],
       "text": "“How can the Christ come from Galilee? Doesn’t the Scripture say that the Christ will come from the line of David and from Bethlehem, the village where David lived?”",
-      "checked": false
+      "checked": true,
+      "label": "still others in the crowd"
     },
     {
       "id": "q24",
       "from": [45, 79],
       "to": [45, 109],
       "text": "“Why didn’t you bring Him in?”",
-      "checked": false
+      "checked": true,
+      "label": "the chief priests and Pharisees"
     },
     {
       "id": "q25",
       "from": [46, 0],
       "to": [46, 40],
       "text": "“Never has anyone spoken like this man!”",
-      "checked": false
+      "checked": true,
+      "label": "the officers"
     },
     {
       "id": "q26",
       "from": [47, 0],
       "to": [47, 30],
       "text": "“Have you also been deceived?”",
-      "checked": false
+      "checked": true,
+      "label": "the Pharisees"
     },
     {
       "id": "q27",
       "from": [48, 0],
       "to": [49, 66],
       "text": "“Have any of the rulers or Pharisees believed in Him? But this crowd that does not know the law—they are under a curse.”",
-      "checked": false
+      "checked": true,
+      "label": "the Pharisees"
     },
     {
       "id": "q28",
       "from": [51, 0],
       "to": [51, 90],
       "text": "“Does our law convict a man without first hearing from him to determine what he has done?”",
-      "checked": false
+      "checked": true,
+      "who": "nicodemus"
     },
     {
       "id": "q29",
       "from": [52, 0],
       "to": [52, 31],
       "text": "“Aren’t you also from Galilee?”",
-      "checked": false
+      "checked": true,
+      "label": "the Pharisees"
     },
     {
       "id": "q30",
       "from": [52, 46],
       "to": [52, 116],
       "text": "“Look into it, and you will see that no prophet comes out of Galilee.”",
-      "checked": false
+      "checked": true,
+      "label": "the Pharisees"
     }
   ]
 }

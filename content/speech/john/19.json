@@ -7,21 +7,23 @@
       "from": [3, 49],
       "to": [3, 74],
       "text": "“Hail, King of the Jews!”",
-      "checked": false
+      "checked": true,
+      "label": "the soldiers"
     },
     {
       "id": "q2",
       "from": [4, 49],
       "to": [4, 148],
       "text": "“Look, I am bringing Him out to you to let you know that I find no basis for a charge against Him.”",
-      "checked": false
+      "checked": true,
+      "who": "pilate"
     },
     {
       "id": "q3",
       "from": [5, 90],
       "to": [5, 108],
       "text": "“Here is the man!”",
-      "checked": false,
+      "checked": true,
       "who": "pilate"
     },
     {
@@ -29,14 +31,15 @@
       "from": [6, 65],
       "to": [6, 92],
       "text": "“Crucify Him! Crucify Him!”",
-      "checked": false
+      "checked": true,
+      "label": "the chief priests and officers"
     },
     {
       "id": "q5",
       "from": [6, 93],
       "to": [6, 124],
       "text": "“You take Him and crucify Him,”",
-      "checked": false,
+      "checked": true,
       "who": "pilate"
     },
     {
@@ -44,7 +47,7 @@
       "from": [6, 141],
       "to": [6, 188],
       "text": "“for I find no basis for a charge against Him.”",
-      "checked": false,
+      "checked": true,
       "who": "pilate"
     },
     {
@@ -52,30 +55,31 @@
       "from": [7, 0],
       "to": [7, 16],
       "text": "“We have a law,”",
-      "checked": false,
-      "who": "judah"
+      "checked": true,
+      "label": "the Jews"
     },
     {
       "id": "q8",
       "from": [7, 36],
       "to": [7, 126],
       "text": "“and according to that law He must die, because He declared Himself to be the Son of God.”",
-      "checked": false,
-      "who": "judah"
+      "checked": true,
+      "label": "the Jews"
     },
     {
       "id": "q9",
       "from": [9, 38],
       "to": [9, 59],
       "text": "“Where are You from?”",
-      "checked": false
+      "checked": true,
+      "who": "pilate"
     },
     {
       "id": "q10",
       "from": [10, 23],
       "to": [10, 137],
       "text": "“Do You refuse to speak to me? Do You not know that I have authority to release You and authority to crucify You?”",
-      "checked": false,
+      "checked": true,
       "who": "pilate"
     },
     {
@@ -83,7 +87,7 @@
       "from": [11, 16],
       "to": [11, 163],
       "text": "“You would have no authority over Me if it were not given to you from above. Therefore the one who handed Me over to you is guilty of greater sin.”",
-      "checked": false,
+      "checked": true,
       "who": "jesus"
     },
     {
@@ -91,14 +95,15 @@
       "from": [12, 71],
       "to": [12, 180],
       "text": "“If you release this man, you are no friend of Caesar. Anyone who declares himself a king is defying Caesar.”",
-      "checked": false
+      "checked": true,
+      "label": "the Jews"
     },
     {
       "id": "q13",
       "from": [14, 99],
       "to": [14, 119],
       "text": "“Here is your King!”",
-      "checked": false,
+      "checked": true,
       "who": "pilate"
     },
     {
@@ -106,14 +111,15 @@
       "from": [15, 23],
       "to": [15, 67],
       "text": "“Away with Him! Away with Him! Crucify Him!”",
-      "checked": false
+      "checked": true,
+      "label": "the Jews"
     },
     {
       "id": "q15",
       "from": [15, 68],
       "to": [15, 96],
       "text": "“Shall I crucify your King?”",
-      "checked": false,
+      "checked": true,
       "who": "pilate"
     },
     {
@@ -121,38 +127,44 @@
       "from": [15, 111],
       "to": [15, 140],
       "text": "“We have no king but Caesar,”",
-      "checked": false,
-      "who": "pilate"
+      "checked": true,
+      "label": "the chief priests",
+      "note": "The BSB has \"the chief priests answered\"; the extractor had Pilate."
     },
     {
       "id": "q17",
       "from": [21, 49],
       "to": [21, 140],
       "text": "“Do not write, ‘The King of the Jews,’ but only that He said, ‘I am the King of the Jews.’”",
-      "checked": false
+      "checked": true,
+      "label": "the chief priests"
     },
     {
       "id": "q18",
       "from": [21, 64],
       "to": [21, 87],
       "text": "‘The King of the Jews,’",
-      "checked": false,
-      "within": "q17"
+      "checked": true,
+      "within": "q17",
+      "label": "the inscription",
+      "note": "The words of the sign Pilate had written (19:19)."
     },
     {
       "id": "q19",
       "from": [21, 111],
       "to": [21, 139],
       "text": "‘I am the King of the Jews.’",
-      "checked": false,
-      "within": "q17"
+      "checked": true,
+      "within": "q17",
+      "label": "Jesus, as they claim",
+      "note": "Words the chief priests want the sign to put in Jesus's mouth."
     },
     {
       "id": "q20",
       "from": [22, 17],
       "to": [22, 55],
       "text": "“What I have written, I have written.”",
-      "checked": false,
+      "checked": true,
       "who": "pilate"
     },
     {
@@ -160,35 +172,41 @@
       "from": [24, 29],
       "to": [24, 100],
       "text": "“Let us not tear it. Instead, let us cast lots to see who will get it.”",
-      "checked": false
+      "checked": true,
+      "label": "the soldiers"
     },
     {
       "id": "q22",
       "from": [24, 136],
       "to": [24, 205],
       "text": "“They divided My garments among them, and cast lots for My clothing.”",
-      "checked": false
+      "checked": true,
+      "who": "david",
+      "label": "the psalmist",
+      "note": "Psalm 22:18, a psalm of David."
     },
     {
       "id": "q23",
       "from": [26, 97],
       "to": [26, 123],
       "text": "“Woman, here is your son.”",
-      "checked": false
+      "checked": true,
+      "who": "jesus"
     },
     {
       "id": "q24",
       "from": [27, 30],
       "to": [27, 52],
       "text": "“Here is your mother.”",
-      "checked": false
+      "checked": true,
+      "who": "jesus"
     },
     {
       "id": "q25",
       "from": [28, 105],
       "to": [28, 120],
       "text": "“I am thirsty.”",
-      "checked": false,
+      "checked": true,
       "who": "jesus"
     },
     {
@@ -196,21 +214,26 @@
       "from": [30, 48],
       "to": [30, 65],
       "text": "“It is finished.”",
-      "checked": false
+      "checked": true,
+      "who": "jesus"
     },
     {
       "id": "q27",
       "from": [36, 68],
       "to": [36, 106],
       "text": "“Not one of His bones will be broken.”",
-      "checked": false
+      "checked": true,
+      "label": "Scripture",
+      "note": "Exodus 12:46 and Numbers 9:12 (the Passover lamb), or Psalm 34:20."
     },
     {
       "id": "q28",
       "from": [37, 32],
       "to": [37, 78],
       "text": "“They will look on the One they have pierced.”",
-      "checked": false
+      "checked": true,
+      "who": "lord",
+      "note": "Zechariah 12:10, God speaking (\"they will look on Me\")."
     }
   ]
 }
