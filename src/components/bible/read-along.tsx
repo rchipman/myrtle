@@ -17,6 +17,7 @@ import {
   Play,
   SkipBack,
   SkipForward,
+  Mic,
   Sun,
   TextCursorInput,
   Volume2,
@@ -30,6 +31,7 @@ import {
   type ReactNode,
 } from "react";
 import { Portrait } from "@/components/myrtle/portrait";
+import { SheetClose } from "@/components/myrtle/then-now-chip";
 import { cn } from "@/lib/cn";
 import type { ChapterAudio } from "@/lib/content/chapter-audio";
 import type { Speaker } from "@/lib/content/bible-chapter";
@@ -556,11 +558,83 @@ export function ReadAlong({
       )}
       {open && (
         <p className="mb-5 type-ui-caption text-ink-muted">
-          Read by {audio.narrator} (public domain), from openbible.com. Tap a
-          verse number to hear it.
+          Read by{" "}
+          <button
+            type="button"
+            popoverTarget="narrator-card"
+            aria-haspopup="dialog"
+            className="underline decoration-rule-strong underline-offset-2 hover:text-ink focus-visible:outline-2 focus-visible:outline-focus"
+          >
+            {audio.narrator}
+          </button>{" "}
+          (public domain), from openbible.com. Tap a verse number to hear it.
         </p>
       )}
+      {open && audio.narrator === "Bob Souer" && <NarratorCard />}
     </>
+  );
+}
+
+/**
+ * About the reader (Rob, 2026-12-07). Facts from bobsouer.com and a 2012
+ * interview (rapmag.com); the public-domain gift from the BSB's listings.
+ * No photo: his photos are his own, and the stand-in medallions are
+ * biblical figures, so a plain microphone until he gives one.
+ */
+function NarratorCard() {
+  return (
+    <div
+      id="narrator-card"
+      popover="auto"
+      role="dialog"
+      aria-labelledby="narrator-card-h"
+      className="context-sheet border-rule bg-surface-raised font-ui text-ink"
+    >
+      <div className="flex items-start gap-4">
+        <span
+          aria-hidden
+          className="grid size-16 shrink-0 place-items-center rounded-full bg-surface-sunken text-ink-muted"
+        >
+          <Mic className="size-6" strokeWidth={1.5} />
+        </span>
+        <div className="min-w-0 flex-1">
+          <span className="block text-[0.6875rem] tracking-[0.12em] text-ink-muted uppercase">
+            About the reader
+          </span>
+          <h2
+            id="narrator-card-h"
+            className="mt-1 font-reading text-xl leading-tight font-medium"
+          >
+            Bob Souer
+          </h2>
+        </div>
+        <SheetClose popId="narrator-card" />
+      </div>
+      <div className="mt-4 space-y-3 font-reading text-lg leading-snug">
+        <p>
+          Bob Souer is a narrator from near Pittsburgh, Pennsylvania. He worked
+          in radio for about 30 years before he began telling stories full time.
+        </p>
+        <p>
+          He mostly reads non-fiction: history, biography, science and Christian
+          books. His readings have won an Audie Award and several Earphones
+          Awards, two of the top honors for audiobooks.
+        </p>
+        <p>
+          He recorded the whole Berean Standard Bible, and the reading was given
+          to the public domain. That means anyone may play it, share it or build
+          on it for free, which is why you can hear it here.
+        </p>
+      </div>
+      <a
+        href="https://bobsouer.com/"
+        target="_blank"
+        rel="noreferrer"
+        className="mt-4 inline-block type-ui-caption text-ink-muted underline underline-offset-2 hover:text-ink"
+      >
+        More about Bob at bobsouer.com
+      </a>
+    </div>
   );
 }
 
