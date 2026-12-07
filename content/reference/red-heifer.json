@@ -1,0 +1,31 @@
+{
+  "id": "red-heifer",
+  "kind": "custom",
+  "placeholder": "artifact-altar",
+  "term": "red heifer",
+  "forms": [],
+  "summary": "A young red cow with no blemish, burned whole so that its ashes, mixed with water, could make clean anyone who had touched a dead body.",
+  "body": [
+    "In Numbers 19 the heifer is killed outside the camp and burned with cedarwood, hyssop and scarlet yarn. Its ashes are kept and stirred into fresh water, and the water is sprinkled on a person or a tent that has been near death. Oddly, the priest who handles it becomes unclean himself until evening.",
+    "Later Jewish tradition counted only nine red heifers from Moses to the fall of the Second Temple, and said two black hairs were enough to rule one out. Some groups in Israel today are still searching for a fitting heifer, because they see its ashes as needed for a future temple."
+  ],
+  "refs": ["Num 19:1-22", "Heb 9:13-14"],
+  "claims": [
+    {
+      "text": "The Israelites were to bring an unblemished red heifer that had never been placed under a yoke.",
+      "certainty": "scripture",
+      "refs": ["Num 19:2"]
+    },
+    {
+      "text": "Its ashes were kept outside the camp for preparing the water of purification.",
+      "certainty": "scripture",
+      "refs": ["Num 19:9"]
+    },
+    {
+      "text": "According to Jewish tradition only nine red heifers were sacrificed from the time of Moses to the destruction of the Second Temple.",
+      "certainty": "tradition",
+      "sources": ["wikipedia-red-heifer"]
+    }
+  ],
+  "status": "draft"
+}

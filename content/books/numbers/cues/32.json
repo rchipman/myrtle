@@ -1,0 +1,78 @@
+{
+  "cues": [
+    {
+      "at": "1-5",
+      "to": "name:gilead"
+    },
+    {
+      "at": "6-15",
+      "to": "name:caleb"
+    },
+    {
+      "at": "16-32",
+      "to": "name:gad"
+    },
+    {
+      "at": "33-40",
+      "to": "name:dibon"
+    },
+    {
+      "at": "41-42",
+      "to": "name:havvoth-jair"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-5",
+      "title": "Good land for cattle",
+      "place": "gilead",
+      "cast": ["moses", "eleazar"]
+    },
+    {
+      "at": "6-15",
+      "title": "Moses recalls the spies",
+      "place": "gilead",
+      "cast": ["moses"],
+      "notes": [
+        {
+          "at": "12",
+          "text": "Caleb is called a Kenizzite here. Kenaz was a clan of Edom (Genesis 36:11), so some readers think Caleb’s family joined Judah from outside."
+        }
+      ]
+    },
+    {
+      "at": "16-27",
+      "title": "We will fight first",
+      "place": "gilead",
+      "cast": ["moses"]
+    },
+    {
+      "at": "28-32",
+      "title": "The deal is sealed",
+      "place": "gilead",
+      "cast": ["moses", "eleazar", "joshua"],
+      "notes": [
+        {
+          "at": "32",
+          "text": "Joshua 22 tells how these tribes kept their word and went home, then built an altar by the Jordan that nearly started a war."
+        }
+      ]
+    },
+    {
+      "at": "33-42",
+      "title": "Towns rebuilt and renamed",
+      "place": "gilead",
+      "cast": ["machir", "jair"],
+      "notes": [
+        {
+          "at": "34",
+          "text": "On the stone of Mesha, king of Moab, he says the men of Gad had lived in Ataroth from of old, and that the king of Israel built it up."
+        },
+        {
+          "at": "41",
+          "text": "Judges 10:3-4 tells of a later judge named Jair whose thirty sons ruled thirty towns, still called Havvoth-jair."
+        }
+      ]
+    }
+  ]
+}

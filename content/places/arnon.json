@@ -1,0 +1,44 @@
+{
+  "kind": "place",
+  "id": "arnon",
+  "name": "Arnon",
+  "aliases": [],
+  "say": {
+    "respell": "AR-non"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "אַרְנוֹן",
+    "translit": "Arnon"
+  },
+  "placeholder": "place-patriarchs",
+  "summary": "A river in a deep canyon running into the Dead Sea from the east. In Numbers it is the border between Moab and the Amorites.",
+  "claims": [
+    {
+      "text": "Israel camped on the far side of the Arnon, the border between the Moabites and the Amorites.",
+      "certainty": "scripture",
+      "refs": ["Num 21:13"]
+    },
+    {
+      "text": "Israel took Sihon's land from the Arnon to the Jabbok.",
+      "certainty": "scripture",
+      "refs": ["Num 21:24"]
+    },
+    {
+      "text": "The Arnon is the river now called Wadi Mujib in Jordan.",
+      "certainty": "consensus",
+      "sources": ["openbible-geocoding"]
+    }
+  ],
+  "tags": {
+    "passages": ["Num 21:13-28", "Num 22:36"],
+    "people": ["moses"]
+  },
+  "location": {
+    "lat": 31.465833,
+    "lon": 35.573333,
+    "confidence": "certain",
+    "sources": ["openbible-geocoding"]
+  },
+  "status": "draft"
+}

@@ -1,0 +1,100 @@
+{
+  "cues": [
+    {
+      "at": "1-4",
+      "to": "name:aaron"
+    },
+    {
+      "at": "5-13",
+      "to": "name:levi"
+    },
+    {
+      "at": "14-20",
+      "to": "word:census"
+    },
+    {
+      "at": "21-26",
+      "to": "name:gershon"
+    },
+    {
+      "at": "27-32",
+      "to": "name:kohath"
+    },
+    {
+      "at": "33-37",
+      "to": "name:merari"
+    },
+    {
+      "at": "40-51",
+      "to": "word:firstborn"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-4",
+      "title": "Aaron’s sons",
+      "place": "sinai",
+      "cast": ["aaron", "eleazar", "ithamar", "nadab", "abihu"],
+      "notes": [
+        {
+          "at": "4",
+          "text": "Of the two sons left, Eleazar will follow his father as high priest on Mount Hor (20:28). Ithamar oversees the work of the Gershonites and Merarites (4:28, 4:33)."
+        }
+      ]
+    },
+    {
+      "at": "5-13",
+      "title": "The Levites given to Aaron",
+      "place": "wilderness-of-sinai",
+      "cast": ["aaron"]
+    },
+    {
+      "at": "14-20",
+      "title": "Counting the Levites",
+      "place": "wilderness-of-sinai",
+      "cast": ["moses", "gershon", "kohath", "merari"]
+    },
+    {
+      "at": "21-26",
+      "title": "The Gershonites",
+      "place": "wilderness-of-sinai",
+      "cast": ["gershon"]
+    },
+    {
+      "at": "27-32",
+      "title": "The Kohathites",
+      "place": "wilderness-of-sinai",
+      "cast": ["kohath", "elizaphan", "eleazar"]
+    },
+    {
+      "at": "33-37",
+      "title": "The Merarites",
+      "place": "wilderness-of-sinai",
+      "cast": ["merari"]
+    },
+    {
+      "at": "38-39",
+      "title": "Moses and Aaron on the east",
+      "place": "wilderness-of-sinai",
+      "cast": ["moses", "aaron"],
+      "notes": [
+        {
+          "at": "39",
+          "text": "The three clans add up to 7,500, 8,600 and 6,200, which makes 22,300. Yet verse 39 gives 22,000, and readers have long puzzled over the gap."
+        }
+      ]
+    },
+    {
+      "at": "40-51",
+      "title": "Buying back the firstborn",
+      "place": "wilderness-of-sinai",
+      "cast": ["moses", "aaron"],
+      "notes": [
+        {
+          "at": "50",
+          "text": "The 273 extra firstborn cost 1,365 shekels in all, about 15 kilograms (34 pounds) of silver."
+        }
+      ]
+    }
+  ]
+}

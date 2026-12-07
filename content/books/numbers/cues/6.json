@@ -1,0 +1,52 @@
+{
+  "cues": [
+    {
+      "at": "1-21",
+      "to": "word:nazirite"
+    },
+    {
+      "at": "22-27",
+      "to": "idea:the-lord-bless-you"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-12",
+      "title": "The Nazirite vow",
+      "place": "wilderness-of-sinai",
+      "notes": [
+        {
+          "at": "5",
+          "text": "The Talmud tells of Queen Helena of Adiabene, who vowed to be a Nazirite for seven years if her son came home safe from war. By its count she ended up keeping the vow for twenty-one."
+        }
+      ]
+    },
+    {
+      "at": "13-21",
+      "title": "When the vow is done",
+      "place": "wilderness-of-sinai",
+      "notes": [
+        {
+          "at": "18",
+          "text": "Paul once paid the costs for four men finishing a vow like this, as they shaved their heads at the temple (Acts 21:23-26)."
+        }
+      ]
+    },
+    {
+      "at": "22-27",
+      "title": "The priests’ blessing",
+      "place": "wilderness-of-sinai",
+      "cast": ["aaron"],
+      "notes": [
+        {
+          "at": "24",
+          "text": "Leonard Nimoy based Spock’s Vulcan salute on this blessing. As a boy he saw the priests’ spread hands in an Orthodox synagogue, a shape like the Hebrew letter shin."
+        },
+        {
+          "at": "26",
+          "text": "In Hebrew the blessing grows line by line: three words, then five, then seven."
+        }
+      ]
+    }
+  ]
+}

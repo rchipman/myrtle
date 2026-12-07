@@ -1,0 +1,85 @@
+{
+  "cues": [
+    {
+      "at": "1-5",
+      "to": "name:brook-of-egypt"
+    },
+    {
+      "at": "6",
+      "to": "name:great-sea"
+    },
+    {
+      "at": "7-9",
+      "to": "name:hamath"
+    },
+    {
+      "at": "10-12",
+      "to": "name:chinnereth"
+    },
+    {
+      "at": "13-15",
+      "to": "name:jordan"
+    },
+    {
+      "at": "16-29",
+      "to": "name:caleb"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-5",
+      "title": "The southern border",
+      "place": "zin",
+      "cast": ["moses"],
+      "notes": [
+        {
+          "at": "5",
+          "text": "A number of scholars identify the Brook of Egypt with Wadi el-Arish, a stream bed in northern Sinai that runs to the Mediterranean. Others point to Wadi Gaza."
+        }
+      ]
+    },
+    {
+      "at": "6",
+      "title": "The western border",
+      "place": "great-sea"
+    },
+    {
+      "at": "7-9",
+      "title": "The northern border",
+      "place": "hamath"
+    },
+    {
+      "at": "10-12",
+      "title": "The eastern border",
+      "place": "chinnereth",
+      "notes": [
+        {
+          "at": "11",
+          "text": "The Sea of Chinnereth is the Sea of Galilee, whose surface lies about 210 meters (some 700 feet) below sea level."
+        }
+      ]
+    },
+    {
+      "at": "13-15",
+      "title": "Nine and a half tribes",
+      "place": "jordan",
+      "cast": ["moses"]
+    },
+    {
+      "at": "16-29",
+      "title": "Men to divide the land",
+      "place": "plains-of-moab",
+      "cast": ["eleazar", "joshua", "caleb"],
+      "notes": [
+        {
+          "at": "17",
+          "text": "Ezekiel 47:15-20 draws the land’s borders again, with many of these same places."
+        },
+        {
+          "at": "19",
+          "text": "Caleb is the only tribal leader on this list who was also one of the twelve spies."
+        }
+      ]
+    }
+  ]
+}

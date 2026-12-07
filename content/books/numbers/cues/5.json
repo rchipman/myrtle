@@ -1,0 +1,55 @@
+{
+  "cues": [
+    {
+      "at": "1-4",
+      "to": "thing",
+      "title": "Outside the camp",
+      "text": "The camp held God’s dwelling, so whatever made a person unclean kept them outside for a time. Men and women alike were sent out, and they came back once they were clean."
+    },
+    {
+      "at": "5-10",
+      "to": "god"
+    },
+    {
+      "at": "11-31",
+      "to": "thing",
+      "title": "The bitter water",
+      "text": "A husband who suspected his wife but had no witness brought her to the priest. She drank water mixed with dust from the tabernacle floor, and her body would show whether she was guilty."
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-4",
+      "title": "Outside the camp",
+      "place": "wilderness-of-sinai",
+      "cast": ["moses"]
+    },
+    {
+      "at": "5-10",
+      "title": "Confess and pay back",
+      "place": "wilderness-of-sinai",
+      "cast": ["moses"],
+      "notes": [
+        {
+          "at": "7",
+          "text": "The wrong must now be confessed out loud, and the payment is the same as in Leviticus 6:5: what was taken plus a fifth."
+        }
+      ]
+    },
+    {
+      "at": "11-31",
+      "title": "The test of the jealous husband",
+      "place": "wilderness-of-sinai",
+      "notes": [
+        {
+          "at": "15",
+          "text": "Unlike most grain offerings, this one has no oil or frankincense on it. It is barley, a poorer grain than the usual fine flour."
+        },
+        {
+          "at": "18",
+          "text": "The rabbis called a woman put to this test a sotah, and a whole tractate of the Mishnah takes that name."
+        }
+      ]
+    }
+  ]
+}

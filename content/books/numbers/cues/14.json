@@ -1,0 +1,90 @@
+{
+  "cues": [
+    {
+      "at": "1-10",
+      "to": "idea:twelve-spies"
+    },
+    {
+      "at": "11-19",
+      "to": "god"
+    },
+    {
+      "at": "20-38",
+      "to": "idea:forty-years"
+    },
+    {
+      "at": "39-45",
+      "to": "name:hormah"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-10",
+      "title": "A night of weeping",
+      "place": "kadesh",
+      "cast": ["moses", "aaron", "joshua", "caleb"],
+      "notes": [
+        {
+          "at": "4",
+          "text": "Nehemiah 9:17 remembers this moment in its prayer of confession: they chose a leader to take them back to slavery in Egypt."
+        }
+      ]
+    },
+    {
+      "at": "11-19",
+      "title": "Moses pleads for the people",
+      "place": "kadesh",
+      "cast": ["moses"],
+      "notes": [
+        {
+          "at": "12",
+          "text": "God made the same offer after the golden calf, to make a great nation from Moses (Exodus 32:10). Again Moses turns it down."
+        },
+        {
+          "at": "18",
+          "text": "Moses prays God’s own words back, the ones spoken on the mountain after the calf (Exodus 34:6-7)."
+        }
+      ]
+    },
+    {
+      "at": "20-35",
+      "title": "Forty years",
+      "place": "kadesh",
+      "cast": ["caleb", "joshua"],
+      "notes": [
+        {
+          "at": "22",
+          "text": "The Mishnah counts ten trials by which Israel tested God in the wilderness, and quotes this verse (Avot 5:4)."
+        },
+        {
+          "at": "34",
+          "text": "Ezekiel 4:6 uses the same reckoning the other way around: a day for each year."
+        }
+      ]
+    },
+    {
+      "at": "36-38",
+      "title": "The ten scouts die",
+      "place": "kadesh",
+      "cast": ["joshua", "caleb"],
+      "notes": [
+        {
+          "at": "37",
+          "text": "The Jerusalem Talmud reads the ten spies, “this evil congregation” of verse 27, as proof that a congregation means ten. That is a root of the minyan, the ten needed for public prayer."
+        }
+      ]
+    },
+    {
+      "at": "39-45",
+      "title": "Beaten at Hormah",
+      "place": "hormah",
+      "cast": ["moses"],
+      "notes": [
+        {
+          "at": "45",
+          "text": "Deuteronomy 1:44 adds that the enemy chased them down “like a swarm of bees.”"
+        }
+      ]
+    }
+  ]
+}

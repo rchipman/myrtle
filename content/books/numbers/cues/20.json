@@ -1,0 +1,82 @@
+{
+  "cues": [
+    {
+      "at": "1",
+      "to": "name:miriam"
+    },
+    {
+      "at": "2-13",
+      "to": "idea:water-from-the-rock"
+    },
+    {
+      "at": "14-21",
+      "to": "name:edom"
+    },
+    {
+      "at": "22-29",
+      "to": "name:mount-hor"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1",
+      "title": "Miriam dies at Kadesh",
+      "place": "kadesh",
+      "cast": ["miriam"],
+      "notes": [
+        {
+          "at": "1",
+          "text": "By most counts this is the first month of the fortieth year. Aaron dies later that year (33:38), so some 38 years pass between chapters 19 and 20 with no story told."
+        }
+      ]
+    },
+    {
+      "at": "2-13",
+      "title": "Water from the rock",
+      "place": "meribah",
+      "cast": ["moses", "aaron"],
+      "notes": [
+        {
+          "at": "2",
+          "text": "The Talmud says a well went with Israel in the wilderness because of Miriam and was taken away when she died. It reads this from the sudden turn from “Miriam died” to “there was no water.”"
+        },
+        {
+          "at": "8",
+          "text": "The rock here is a sela, a different Hebrew word from the tsur that Moses struck at Horeb (Exodus 17:6)."
+        }
+      ]
+    },
+    {
+      "at": "14-21",
+      "title": "Edom says no",
+      "place": "kadesh",
+      "cast": ["moses"],
+      "notes": [
+        {
+          "at": "14",
+          "text": "“Your brother Israel”: Edom came from Esau, Jacob’s twin brother (Genesis 36:1)."
+        },
+        {
+          "at": "17",
+          "text": "The King’s Highway ran north from the Gulf of Aqaba through the lands east of the Jordan toward Damascus. The Roman emperor Trajan later rebuilt it as the Via Traiana Nova."
+        }
+      ]
+    },
+    {
+      "at": "22-29",
+      "title": "Aaron dies on Mount Hor",
+      "place": "mount-hor",
+      "cast": ["aaron", "eleazar", "moses"],
+      "notes": [
+        {
+          "at": "28",
+          "text": "Tradition places Mount Hor at Jebel Harun, “Mount Aaron,” near Petra in Jordan. A small mosque on its top marks Aaron’s tomb."
+        },
+        {
+          "at": "29",
+          "text": "Israel will mourn Moses for thirty days as well (Deuteronomy 34:8). Jewish mourners still keep a thirty-day period, called shloshim, after a burial."
+        }
+      ]
+    }
+  ]
+}

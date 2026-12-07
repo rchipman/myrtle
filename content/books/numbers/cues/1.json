@@ -1,0 +1,64 @@
+{
+  "cues": [
+    {
+      "at": "1-4",
+      "to": "word:census"
+    },
+    {
+      "at": "5-16",
+      "to": "name:nahshon"
+    },
+    {
+      "at": "17-46",
+      "to": "idea:counted-and-camped"
+    },
+    {
+      "at": "47-54",
+      "to": "name:levi"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-4",
+      "title": "Count the men of war",
+      "place": "wilderness-of-sinai",
+      "cast": ["moses", "aaron"],
+      "notes": [
+        {
+          "at": "3",
+          "text": "Counting fighting men could go badly. When King David later orders a count of his army, a plague follows (2 Samuel 24)."
+        }
+      ]
+    },
+    {
+      "at": "5-16",
+      "title": "A leader from each tribe",
+      "place": "wilderness-of-sinai",
+      "cast": ["nahshon"],
+      "notes": [
+        {
+          "at": "7",
+          "text": "Nahshon of Judah turns up again in Ruth 4:20 as an ancestor of King David. His sister Elisheba was Aaron’s wife (Exodus 6:23)."
+        }
+      ]
+    },
+    {
+      "at": "17-46",
+      "title": "Twelve tribes counted",
+      "place": "wilderness-of-sinai",
+      "cast": ["moses", "aaron"],
+      "notes": [
+        {
+          "at": "27",
+          "text": "Judah is the largest tribe, at 74,600 men. Manasseh is the smallest, at 32,200."
+        }
+      ]
+    },
+    {
+      "at": "47-54",
+      "title": "The Levites set apart",
+      "place": "wilderness-of-sinai",
+      "cast": ["moses"]
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "kind": "place",
+  "id": "heshbon",
+  "name": "Heshbon",
+  "aliases": [],
+  "say": {
+    "respell": "HESH-bon"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "חֶשְׁבּוֹן",
+    "translit": "Heshbon"
+  },
+  "placeholder": "place-patriarchs",
+  "summary": "The city of Sihon, king of the Amorites, east of the Jordan. Israel took it on the way to the plains of Moab.",
+  "claims": [
+    {
+      "text": "Heshbon was the city of Sihon king of the Amorites, who had taken Moab's land as far as the Arnon.",
+      "certainty": "scripture",
+      "refs": ["Num 21:26"]
+    },
+    {
+      "text": "Israel captured all the cities of the Amorites, including Heshbon and its villages.",
+      "certainty": "scripture",
+      "refs": ["Num 21:25"]
+    },
+    {
+      "text": "Heshbon is usually placed at Tell Hesban in Jordan, where the map puts it.",
+      "certainty": "tradition",
+      "sources": ["openbible-geocoding"]
+    }
+  ],
+  "tags": {
+    "passages": ["Num 21:21-34", "Num 32:37"],
+    "people": ["moses"]
+  },
+  "location": {
+    "lat": 31.800811,
+    "lon": 35.809062,
+    "confidence": "likely",
+    "sources": ["openbible-geocoding"]
+  },
+  "status": "draft"
+}

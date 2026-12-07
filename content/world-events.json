@@ -2638,6 +2638,173 @@
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:Magnificent_Landformations_&_Waterways_at_Poverty_Point.jpg",
         "status": "draft"
       }
+    },
+    {
+      "id": "kerma-falls-to-egypt",
+      "title": "Egypt conquers the Nubian kingdom of Kerma",
+      "year": {
+        "from": -1500,
+        "to": -1500,
+        "certainty": "consensus",
+        "sources": ["wikipedia-kerma-culture"]
+      },
+      "about": true,
+      "region": "Sudan (Nubia)",
+      "location": {
+        "place": "Kerma, northern Sudan",
+        "lat": 19.6,
+        "lon": 30.41,
+        "confidence": "certain"
+      },
+      "claim": {
+        "text": "Egypt's armies under Thutmose I march south up the Nile and destroy Kerma, a Nubian kingdom that had grown big enough to rival Egypt.",
+        "certainty": "consensus",
+        "sources": ["wikipedia-kerma-culture"]
+      },
+      "detail": "Kerma had been a town on the Nile in Nubia for about a thousand years, and by about 1750 BC it was a walled city with a huge mudbrick temple, the Western Deffufa, at its center. Its kings ruled much of the river between Egypt and the south. After Egypt's conquest about 1500 BC the region rebelled again and again. Some centuries later a new Nubian kingdom, Kush, rose in the same lands.",
+      "status": "draft",
+      "realms": ["New Kingdom of Egypt"],
+      "image": {
+        "src": "/art/world/kerma-falls-to-egypt.webp",
+        "alt": "Excavated mudbrick foundations of the ancient city of Kerma on flat desert ground, palms on the horizon.",
+        "title": "The excavated city of Kerma, Sudan",
+        "credit": "CC BY-SA 4.0, Lassi, via Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kerma_city.JPG",
+        "status": "draft"
+      }
+    },
+    {
+      "id": "linear-b",
+      "title": "Scribes on Crete write Greek in Linear B",
+      "year": {
+        "from": -1450,
+        "to": -1450,
+        "certainty": "consensus",
+        "sources": ["wikipedia-linear-b"]
+      },
+      "about": true,
+      "region": "Greece (Crete)",
+      "location": {
+        "place": "Knossos, Crete",
+        "lat": 35.298,
+        "lon": 25.163,
+        "confidence": "certain"
+      },
+      "claim": {
+        "text": "Palace scribes at Knossos begin keeping records in Linear B, a script of syllables that is the earliest known way of writing Greek.",
+        "certainty": "consensus",
+        "sources": ["wikipedia-linear-b"]
+      },
+      "detail": "Linear B was borrowed from an older Cretan script, Linear A, which no one can read today. Its clay tablets are mostly palace lists: grain, sheep, oil, bronze and workers. The script vanished when the Mycenaean palaces fell, and Greeks did not write again for centuries. It was deciphered in 1952 by Michael Ventris, building on the work of Alice Kober.",
+      "status": "draft",
+      "realms": ["Mycenaean Greece"],
+      "image": {
+        "src": "/art/world/linear-b.webp",
+        "alt": "A grey clay tablet covered in rows of small scratched Linear B signs.",
+        "title": "Linear B tablet from the palace of Pylos, National Archaeological Museum, Athens",
+        "credit": "CC BY 2.0, Sharon Mollerus, via Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:NAMA_Linear_B_tablet_of_Pylos.jpg",
+        "status": "draft"
+      }
+    },
+    {
+      "id": "trundholm-sun-chariot",
+      "title": "A bronze horse pulls the sun across Denmark",
+      "year": {
+        "from": -1400,
+        "to": -1400,
+        "certainty": "consensus",
+        "sources": ["wikipedia-trundholm-sun-chariot"]
+      },
+      "about": true,
+      "region": "Denmark",
+      "location": {
+        "place": "Trundholm moor, Zealand",
+        "lat": 55.92,
+        "lon": 11.62,
+        "confidence": "certain"
+      },
+      "claim": {
+        "text": "Bronze Age people in Denmark make the Trundholm sun chariot: a bronze horse on wheels pulling a large disc, gilded on one side, that stands for the sun.",
+        "certainty": "consensus",
+        "sources": ["wikipedia-trundholm-sun-chariot"]
+      },
+      "detail": "The chariot is dated to about 1400 BC. It was found by a farmer in a peat bog in 1902, and in 1998 archaeologists returned and found 21 more pieces, including wheels and spokes. One face of the disc is covered in gold and the other is not, and some think the two sides show the sun by day and by night. It is now in the National Museum of Denmark.",
+      "status": "draft",
+      "image": {
+        "src": "/art/world/trundholm-sun-chariot.webp",
+        "alt": "A bronze horse standing on a wheeled frame, pulling a large gold-covered bronze disc.",
+        "title": "The Trundholm sun chariot, about 1400 BC, National Museum of Denmark",
+        "credit": "CC BY-SA 3.0, Nationalmuseet, John Lee, via Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Solvognen_DO-6865_2000.jpg",
+        "status": "draft"
+      }
+    },
+    {
+      "id": "lapita-pottery",
+      "title": "Lapita seafarers reach the islands of the western Pacific",
+      "year": {
+        "from": -1500,
+        "to": -1500,
+        "certainty": "consensus",
+        "sources": ["wikipedia-lapita-culture"]
+      },
+      "about": true,
+      "region": "Papua New Guinea (Bismarck Archipelago)",
+      "location": {
+        "place": "Bismarck Archipelago",
+        "lat": -3.5,
+        "lon": 151.0,
+        "confidence": "approximate"
+      },
+      "claim": {
+        "text": "People of the Lapita culture, seafarers with roots in the northern Philippines, settle the Bismarck Archipelago and make their stamped pottery there.",
+        "certainty": "consensus",
+        "sources": ["wikipedia-lapita-culture"]
+      },
+      "detail": "Lapita pottery is decorated with tiny toothed stamps pressed into the clay in geometric patterns, sometimes forming faces. It appears on the Bismarck Archipelago, off New Guinea, about 3,500 years ago, already fully formed. Over the following centuries Lapita voyagers sailed as far as Fiji, Tonga and Samoa, islands no people had reached before. The peoples of Polynesia descend from them.",
+      "status": "draft",
+      "image": {
+        "src": "/art/world/lapita-pottery.webp",
+        "alt": "A broken piece of reddish-brown pottery stamped with fine white geometric lines that form a face.",
+        "title": "Lapita potsherd with a face design, Fiji",
+        "credit": "CC BY-SA 4.0, Patrick Nunn, via Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lapita_potsherd_from_Fiji_with_face_design.jpg",
+        "status": "draft"
+      }
+    },
+    {
+      "id": "sanxingdui",
+      "title": "Bronze casters in Sichuan make masks with staring eyes",
+      "year": {
+        "from": -1200,
+        "to": -1050,
+        "certainty": "consensus",
+        "sources": ["wikipedia-sanxingdui"]
+      },
+      "about": true,
+      "region": "China (Sichuan)",
+      "location": {
+        "place": "Sanxingdui, Guanghan, Sichuan",
+        "lat": 30.99,
+        "lon": 104.2,
+        "confidence": "certain"
+      },
+      "claim": {
+        "text": "At Sanxingdui in Sichuan, a Bronze Age people buries thousands of bronze, gold and jade objects in pits, among them great bronze heads with gold masks.",
+        "certainty": "consensus",
+        "sources": ["wikipedia-sanxingdui"]
+      },
+      "detail": "Radiocarbon dates place the buried objects in the 12th to 11th centuries BC. Among them are a life-size standing bronze figure about 2.6 meters tall, a bronze tree with birds, and heads with huge eyes and ears. The objects had been broken and burned before burial, perhaps in a ritual. Archaeologists connect the site with the ancient kingdom of Shu, a culture quite unlike the Shang to the north.",
+      "status": "draft",
+      "image": {
+        "src": "/art/world/sanxingdui.webp",
+        "alt": "A bronze head wearing a thin gold mask, with wide almond-shaped eyes, lit against a dark background.",
+        "title": "Bronze head with a gold foil mask, Sanxingdui Museum",
+        "credit": "CC BY 2.0, momo, via Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gold_Mask_(%E9%BB%84%E9%87%91%E9%9D%A2%E7%BD%A9).jpg",
+        "status": "draft"
+      }
     }
   ]
 }

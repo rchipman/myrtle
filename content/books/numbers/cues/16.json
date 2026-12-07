@@ -1,0 +1,95 @@
+{
+  "cues": [
+    {
+      "at": "1-11",
+      "to": "idea:korahs-rebellion"
+    },
+    {
+      "at": "12-15",
+      "to": "name:dathan"
+    },
+    {
+      "at": "16-35",
+      "to": "idea:korahs-rebellion"
+    },
+    {
+      "at": "36-40",
+      "to": "name:eleazar"
+    },
+    {
+      "at": "41-50",
+      "to": "name:aaron"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-7",
+      "title": "Korah’s challenge",
+      "cast": ["korah", "dathan", "abiram", "on-num-16-1", "moses", "aaron"],
+      "notes": [
+        {
+          "at": "1",
+          "text": "On son of Peleth is named here and then never again. Some readers think he dropped out before the end."
+        }
+      ]
+    },
+    {
+      "at": "8-11",
+      "title": "Too much, sons of Levi",
+      "cast": ["moses", "korah"]
+    },
+    {
+      "at": "12-15",
+      "title": "We will not come",
+      "cast": ["dathan", "abiram", "moses"],
+      "notes": [
+        {
+          "at": "13",
+          "text": "Dathan and Abiram give Egypt the name kept for the promised land: a land flowing with milk and honey."
+        },
+        {
+          "at": "15",
+          "text": "Samuel will make the same defense at the end of his life: whose donkey have I taken? (1 Samuel 12:3)."
+        }
+      ]
+    },
+    {
+      "at": "16-24",
+      "title": "Fire pans before the tent",
+      "cast": ["korah", "moses", "aaron"],
+      "notes": [
+        {
+          "at": "22",
+          "text": "“God of the spirits of all flesh” comes back only once more, when Moses asks for a leader to follow him (27:16)."
+        }
+      ]
+    },
+    {
+      "at": "25-35",
+      "title": "The ground opens",
+      "cast": ["moses", "dathan", "abiram", "korah"],
+      "notes": [
+        {
+          "at": "32",
+          "text": "Deuteronomy 11:6 recalls the ground swallowing Dathan and Abiram with their households, but does not name Korah."
+        }
+      ]
+    },
+    {
+      "at": "36-40",
+      "title": "Fire pans hammered for the altar",
+      "cast": ["eleazar"]
+    },
+    {
+      "at": "41-50",
+      "title": "Aaron stands between",
+      "cast": ["aaron", "moses"],
+      "notes": [
+        {
+          "at": "47",
+          "text": "Aaron runs into the crowd carrying incense and fire from the altar, the very thing Korah’s men died offering."
+        }
+      ]
+    }
+  ]
+}

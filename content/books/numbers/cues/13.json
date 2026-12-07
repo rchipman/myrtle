@@ -1,0 +1,79 @@
+{
+  "cues": [
+    {
+      "at": "1-16",
+      "to": "idea:twelve-spies"
+    },
+    {
+      "at": "17-24",
+      "to": "name:eshcol-valley"
+    },
+    {
+      "at": "25-29",
+      "to": "idea:twelve-spies"
+    },
+    {
+      "at": "30",
+      "to": "name:caleb"
+    },
+    {
+      "at": "31-33",
+      "to": "name:nephilim"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-16",
+      "title": "Twelve men chosen",
+      "place": "paran",
+      "cast": ["moses", "caleb", "joshua"],
+      "notes": [
+        {
+          "at": "2",
+          "text": "Deuteronomy 1:22 remembers it from the other side: there the people ask Moses to send men ahead."
+        },
+        {
+          "at": "16",
+          "text": "Hoshea is also the name of the prophet Hosea and of the last king of the northern kingdom (2 Kings 17:1)."
+        }
+      ]
+    },
+    {
+      "at": "17-24",
+      "title": "Grapes from Eshcol",
+      "place": "eshcol-valley",
+      "notes": [
+        {
+          "at": "22",
+          "text": "Zoan is often identified with Tanis, in the Nile delta, a city that later served as Egypt’s capital. Hebron, the verse says, is older still."
+        },
+        {
+          "at": "23",
+          "text": "The logo of Israel’s Ministry of Tourism shows the spies carrying fruit back from the land."
+        }
+      ]
+    },
+    {
+      "at": "25-29",
+      "title": "The report at Kadesh",
+      "place": "kadesh",
+      "cast": ["moses", "aaron"]
+    },
+    {
+      "at": "30-33",
+      "title": "Like grasshoppers",
+      "place": "kadesh",
+      "cast": ["caleb"],
+      "notes": [
+        {
+          "at": "33",
+          "text": "Genesis 6:4 is the only other place the Nephilim appear, in the days before the flood."
+        },
+        {
+          "at": "33",
+          "text": "Isaiah 40:22 turns the picture around: to God, all who live on the earth are like grasshoppers."
+        }
+      ]
+    }
+  ]
+}

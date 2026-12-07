@@ -1,0 +1,157 @@
+{
+  "cues": [
+    {
+      "at": "1-4",
+      "to": "word:census"
+    },
+    {
+      "at": "5-27",
+      "to": "name:reuben"
+    },
+    {
+      "at": "28-34",
+      "to": "name:zelophehad"
+    },
+    {
+      "at": "35-43",
+      "to": "name:ephraim"
+    },
+    {
+      "at": "44-47",
+      "to": "name:serah"
+    },
+    {
+      "at": "48-56",
+      "to": "word:census"
+    },
+    {
+      "at": "57-62",
+      "to": "name:levi"
+    },
+    {
+      "at": "63-65",
+      "to": "name:caleb"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-4",
+      "title": "Count them again",
+      "place": "plains-of-moab",
+      "cast": ["moses", "eleazar"]
+    },
+    {
+      "at": "5-11",
+      "title": "Reuben",
+      "place": "plains-of-moab"
+    },
+    {
+      "at": "12-14",
+      "title": "Simeon",
+      "place": "plains-of-moab",
+      "notes": [
+        {
+          "at": "14",
+          "text": "Simeon falls from 59,300 to 22,200, by far the steepest drop of any tribe. Some readers link it to the plague at Peor, where Zimri was a Simeonite leader."
+        }
+      ]
+    },
+    {
+      "at": "15-18",
+      "title": "Gad",
+      "place": "plains-of-moab"
+    },
+    {
+      "at": "19-22",
+      "title": "Judah",
+      "place": "plains-of-moab"
+    },
+    {
+      "at": "23-25",
+      "title": "Issachar",
+      "place": "plains-of-moab"
+    },
+    {
+      "at": "26-27",
+      "title": "Zebulun",
+      "place": "plains-of-moab"
+    },
+    {
+      "at": "28-34",
+      "title": "Manasseh",
+      "place": "plains-of-moab",
+      "notes": [
+        {
+          "at": "31",
+          "text": "Clay notes found at Samaria, from about 775 to 750 BC, name districts called Abiezer, Shemida, Helek, Asriel, Hoglah and Noah. They match the clans of Manasseh listed here."
+        }
+      ]
+    },
+    {
+      "at": "35-37",
+      "title": "Ephraim",
+      "place": "plains-of-moab"
+    },
+    {
+      "at": "38-41",
+      "title": "Benjamin",
+      "place": "plains-of-moab"
+    },
+    {
+      "at": "42-43",
+      "title": "Dan",
+      "place": "plains-of-moab"
+    },
+    {
+      "at": "44-47",
+      "title": "Asher",
+      "place": "plains-of-moab",
+      "notes": [
+        {
+          "at": "46",
+          "text": "Serah is one of the few women named in this census. Later Jewish stories say she sang to Jacob, with a harp, that Joseph was alive, and that she showed Moses where Joseph’s coffin lay."
+        }
+      ]
+    },
+    {
+      "at": "48-50",
+      "title": "Naphtali",
+      "place": "plains-of-moab"
+    },
+    {
+      "at": "51",
+      "title": "601,730 men",
+      "place": "plains-of-moab",
+      "notes": [
+        {
+          "at": "51",
+          "text": "That is 1,820 fewer than the first count, after forty years in the wilderness."
+        }
+      ]
+    },
+    {
+      "at": "52-56",
+      "title": "Land by lot",
+      "place": "plains-of-moab",
+      "cast": ["moses"]
+    },
+    {
+      "at": "57-62",
+      "title": "The Levites",
+      "place": "plains-of-moab",
+      "cast": ["aaron", "moses", "miriam"],
+      "notes": [
+        {
+          "at": "62",
+          "text": "The Levites now number 23,000, a thousand more than in 3:39."
+        }
+      ]
+    },
+    {
+      "at": "63-65",
+      "title": "Only Caleb and Joshua remain",
+      "place": "plains-of-moab",
+      "cast": ["caleb", "joshua"]
+    }
+  ]
+}

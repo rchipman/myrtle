@@ -1,0 +1,87 @@
+{
+  "cues": [
+    {
+      "at": "1-3",
+      "to": "name:taberah"
+    },
+    {
+      "at": "4-5",
+      "to": "idea:who-will-feed-us-meat"
+    },
+    {
+      "at": "6-9",
+      "to": "word:manna"
+    },
+    {
+      "at": "10-30",
+      "to": "idea:who-will-feed-us-meat"
+    },
+    {
+      "at": "31-35",
+      "to": "word:homer"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-3",
+      "title": "Fire at Taberah",
+      "place": "taberah",
+      "cast": ["moses"],
+      "notes": [
+        {
+          "at": "3",
+          "text": "The name Taberah comes from the Hebrew for “burning.”"
+        }
+      ]
+    },
+    {
+      "at": "4-9",
+      "title": "We remember the fish",
+      "place": "taberah",
+      "cast": ["moses"],
+      "notes": [
+        {
+          "at": "8",
+          "text": "Exodus 16:31 says manna tasted like wafers made with honey. Here it tastes like pastry baked with oil."
+        }
+      ]
+    },
+    {
+      "at": "10-15",
+      "title": "Moses at the end of his strength",
+      "cast": ["moses"],
+      "notes": [
+        {
+          "at": "12",
+          "text": "Moses pictures himself as a nurse carrying a baby. Isaiah 49:23 uses the same picture, of kings who will be Israel’s foster fathers."
+        }
+      ]
+    },
+    {
+      "at": "16-30",
+      "title": "Seventy elders, and two in the camp",
+      "cast": ["moses", "joshua", "eldad", "medad"],
+      "notes": [
+        {
+          "at": "16",
+          "text": "According to the Mishnah, these seventy elders plus Moses are the source of the seventy-one judges of the Great Sanhedrin."
+        },
+        {
+          "at": "26",
+          "text": "Eldad and Medad are named nowhere else in the Bible."
+        }
+      ]
+    },
+    {
+      "at": "31-35",
+      "title": "Quail and the graves of craving",
+      "place": "kibroth-hattaavah",
+      "notes": [
+        {
+          "at": "31",
+          "text": "Rashi reads “two cubits above the ground” to mean the quail flew at chest height, so no one had to reach up or bend down to catch them."
+        }
+      ]
+    }
+  ]
+}

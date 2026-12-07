@@ -1,0 +1,59 @@
+{
+  "cues": [
+    {
+      "at": "1-8",
+      "to": "name:levi"
+    },
+    {
+      "at": "9-34",
+      "to": "idea:cities-of-refuge"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-8",
+      "title": "Towns for the Levites",
+      "place": "plains-of-moab",
+      "cast": ["moses"]
+    },
+    {
+      "at": "9-15",
+      "title": "Six cities of refuge",
+      "place": "plains-of-moab",
+      "cast": ["moses"]
+    },
+    {
+      "at": "16-21",
+      "title": "When it is murder",
+      "place": "plains-of-moab",
+      "notes": [
+        {
+          "at": "19",
+          "text": "The avenger of blood is the go’el, the same word used for a relative who buys back family land, as Boaz does in Ruth."
+        }
+      ]
+    },
+    {
+      "at": "22-29",
+      "title": "When it is an accident",
+      "place": "plains-of-moab",
+      "notes": [
+        {
+          "at": "25",
+          "text": "The Mishnah says the high priest’s mother brought food and clothes to those in the cities of refuge, so they would not pray for her son to die."
+        }
+      ]
+    },
+    {
+      "at": "30-34",
+      "title": "Blood pollutes the land",
+      "place": "plains-of-moab",
+      "notes": [
+        {
+          "at": "33",
+          "text": "The idea goes back to Abel, whose blood cried out to God from the ground (Genesis 4:10)."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "cues": [
+    {
+      "at": "1-12",
+      "to": "name:midian"
+    },
+    {
+      "at": "13-24",
+      "to": "name:eleazar"
+    },
+    {
+      "at": "25-47",
+      "to": "god"
+    },
+    {
+      "at": "48-54",
+      "to": "word:shekel"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-12",
+      "title": "War on Midian",
+      "place": "plains-of-moab",
+      "cast": ["phinehas", "moses"],
+      "notes": [
+        {
+          "at": "8",
+          "text": "Joshua 13:22 adds that Balaam was killed as one who practiced divination."
+        }
+      ]
+    },
+    {
+      "at": "13-24",
+      "title": "The captives and the cleansing",
+      "place": "plains-of-moab",
+      "cast": ["moses", "eleazar"],
+      "notes": [
+        {
+          "at": "16",
+          "text": "Only here do we learn that Balaam was behind the trouble at Peor. Chapter 25 never names him."
+        }
+      ]
+    },
+    {
+      "at": "25-47",
+      "title": "Halving the spoil",
+      "place": "plains-of-moab",
+      "cast": ["moses", "eleazar"],
+      "notes": [
+        {
+          "at": "27",
+          "text": "David made a like rule, that those who guarded the supplies share equally with those who fought, and it became law in Israel (1 Samuel 30:24-25)."
+        }
+      ]
+    },
+    {
+      "at": "48-54",
+      "title": "A gift of gold",
+      "place": "plains-of-moab",
+      "cast": ["moses", "eleazar"],
+      "notes": [
+        {
+          "at": "52",
+          "text": "16,750 shekels of gold is about 190 kilograms (420 pounds)."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "cues": [
+    {
+      "at": "1-5",
+      "to": "name:passover"
+    },
+    {
+      "at": "6-14",
+      "to": "god"
+    },
+    {
+      "at": "15-23",
+      "to": "idea:when-the-cloud-lifted"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-5",
+      "title": "Passover at Sinai",
+      "place": "wilderness-of-sinai",
+      "cast": ["moses"],
+      "notes": [
+        {
+          "at": "5",
+          "text": "This is the only Passover the Bible describes in the wilderness years. The next one comes at Gilgal, after the Jordan crossing (Joshua 5:10)."
+        }
+      ]
+    },
+    {
+      "at": "6-14",
+      "title": "A second chance",
+      "place": "wilderness-of-sinai",
+      "cast": ["moses"],
+      "notes": [
+        {
+          "at": "11",
+          "text": "Jews still mark this date, 14 Iyar, as Pesach Sheni, the “second Passover.” Some eat matzah that day."
+        },
+        {
+          "at": "12",
+          "text": "John 19:36 recalls the rule against breaking the lamb’s bones when the soldiers do not break the legs of Jesus on the cross."
+        }
+      ]
+    },
+    {
+      "at": "15-23",
+      "title": "The cloud and the fire",
+      "place": "wilderness-of-sinai"
+    }
+  ]
+}

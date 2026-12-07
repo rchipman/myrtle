@@ -1,0 +1,66 @@
+{
+  "cues": [
+    {
+      "at": "1-5",
+      "to": "name:baal"
+    },
+    {
+      "at": "6-13",
+      "to": "name:phinehas"
+    },
+    {
+      "at": "14-18",
+      "to": "name:cozbi"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-5",
+      "title": "Baal of Peor",
+      "place": "shittim",
+      "cast": ["moses"],
+      "notes": [
+        {
+          "at": "3",
+          "text": "Hosea 9:10 looks back on this day: Israel was like early grapes to God, until they came to Baal-peor."
+        }
+      ]
+    },
+    {
+      "at": "6-9",
+      "title": "Phinehas acts",
+      "place": "shittim",
+      "cast": ["phinehas", "moses"],
+      "notes": [
+        {
+          "at": "9",
+          "text": "When Paul retells this in 1 Corinthians 10:8, he says 23,000 fell in one day."
+        }
+      ]
+    },
+    {
+      "at": "10-13",
+      "title": "A covenant of peace",
+      "place": "shittim",
+      "cast": ["phinehas"],
+      "notes": [
+        {
+          "at": "11",
+          "text": "Mattathias, who began the Maccabean revolt, was said to burn with zeal for the law “just as Phinehas did” (1 Maccabees 2:26)."
+        }
+      ]
+    },
+    {
+      "at": "14-18",
+      "title": "Zimri and Cozbi named",
+      "place": "shittim",
+      "cast": ["zimri-num-25-14", "cozbi"],
+      "notes": [
+        {
+          "at": "15",
+          "text": "Cozbi’s father Zur is one of the five kings of Midian killed in 31:8."
+        }
+      ]
+    }
+  ]
+}

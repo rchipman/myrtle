@@ -1,0 +1,72 @@
+{
+  "cues": [
+    {
+      "at": "1-8",
+      "to": "word:sacrifice"
+    },
+    {
+      "at": "9-10",
+      "to": "word:sabbath"
+    },
+    {
+      "at": "11-15",
+      "to": "thing",
+      "title": "The new moon",
+      "text": "Israel’s months began with the new moon, and each one opened with extra offerings. Trumpets were blown over them as well (10:10)."
+    },
+    {
+      "at": "16-25",
+      "to": "name:passover"
+    },
+    {
+      "at": "26-31",
+      "to": "name:weeks"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-8",
+      "title": "Every morning and evening",
+      "place": "plains-of-moab",
+      "cast": ["moses"],
+      "notes": [
+        {
+          "at": "4",
+          "text": "The evening offering marked an hour of prayer. Daniel is praying at the time of the evening offering when Gabriel comes (Daniel 9:21)."
+        }
+      ]
+    },
+    {
+      "at": "9-10",
+      "title": "The Sabbath",
+      "place": "plains-of-moab",
+      "notes": [
+        {
+          "at": "10",
+          "text": "The Jewish Mussaf, an extra prayer service on Sabbaths, new moons and festivals, stands in for these added offerings. Its Bible verses come from Numbers 28 and 29."
+        }
+      ]
+    },
+    {
+      "at": "11-15",
+      "title": "The new moon",
+      "place": "plains-of-moab",
+      "notes": [
+        {
+          "at": "11",
+          "text": "Saul’s court kept a feast at the new moon, and Saul noticed when David’s seat was empty (1 Samuel 20:5, 20:27)."
+        }
+      ]
+    },
+    {
+      "at": "16-25",
+      "title": "Passover week",
+      "place": "plains-of-moab"
+    },
+    {
+      "at": "26-31",
+      "title": "The day of firstfruits",
+      "place": "plains-of-moab"
+    }
+  ]
+}

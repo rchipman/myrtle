@@ -1,0 +1,49 @@
+{
+  "cues": [
+    {
+      "at": "1-7",
+      "to": "name:aaron"
+    },
+    {
+      "at": "8-20",
+      "to": "god"
+    },
+    {
+      "at": "21-32",
+      "to": "word:tithe"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-7",
+      "title": "Guarding the holy place",
+      "cast": ["aaron"]
+    },
+    {
+      "at": "8-20",
+      "title": "The priests’ share",
+      "cast": ["aaron"],
+      "notes": [
+        {
+          "at": "20",
+          "text": "“I am your portion and your inheritance.” Psalms 16:5 and 73:26 use the same picture of the LORD as a person’s portion."
+        }
+      ]
+    },
+    {
+      "at": "21-24",
+      "title": "The tithe for the Levites"
+    },
+    {
+      "at": "25-32",
+      "title": "A tenth of the tenth",
+      "cast": ["moses"],
+      "notes": [
+        {
+          "at": "26",
+          "text": "Nehemiah 10:38 shows the rule in use: the Levites bring a tenth of the tithes up to the temple storerooms."
+        }
+      ]
+    }
+  ]
+}

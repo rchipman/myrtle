@@ -1,0 +1,52 @@
+{
+  "cues": [
+    {
+      "at": "1-3",
+      "to": "name:miriam"
+    },
+    {
+      "at": "4-9",
+      "to": "idea:face-to-face"
+    },
+    {
+      "at": "10-16",
+      "to": "word:skin-disease"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-3",
+      "title": "Miriam and Aaron speak against Moses",
+      "place": "hazeroth",
+      "cast": ["miriam", "aaron", "moses"],
+      "notes": [
+        {
+          "at": "1",
+          "text": "Readers differ on whether this Cushite woman is Zipporah or a second wife. Cush usually means Nubia, south of Egypt, though some think it could mean part of Arabia."
+        },
+        {
+          "at": "3",
+          "text": "Some readers ask how Moses could write this about himself. Many take verse 3 as a note added by a later hand."
+        }
+      ]
+    },
+    {
+      "at": "4-9",
+      "title": "Not like other prophets",
+      "place": "hazeroth",
+      "cast": ["miriam", "aaron", "moses"]
+    },
+    {
+      "at": "10-16",
+      "title": "Seven days outside",
+      "place": "hazeroth",
+      "cast": ["miriam", "aaron", "moses"],
+      "notes": [
+        {
+          "at": "16",
+          "text": "Some place Hazeroth at ʿAin el-Khudra, a spring in the eastern Sinai."
+        }
+      ]
+    }
+  ]
+}

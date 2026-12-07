@@ -1,0 +1,57 @@
+{
+  "cues": [
+    {
+      "at": "1-13",
+      "to": "idea:daughters-of-zelophehad"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-4",
+      "title": "Gilead’s leaders worry",
+      "place": "plains-of-moab",
+      "cast": ["moses"]
+    },
+    {
+      "at": "5-9",
+      "title": "Marry within the tribe",
+      "place": "plains-of-moab",
+      "cast": ["moses"],
+      "notes": [
+        {
+          "at": "6",
+          "text": "Jewish tradition says this limit was lifted on the fifteenth of Av, once the land was divided. The day is called Tu B’Av."
+        }
+      ]
+    },
+    {
+      "at": "10-12",
+      "title": "The daughters marry",
+      "place": "plains-of-moab",
+      "cast": [
+        "mahlah",
+        "tirzah-num-26-33",
+        "hoglah",
+        "milcah-num-26-33",
+        "noah-num-26-33"
+      ],
+      "notes": [
+        {
+          "at": "11",
+          "text": "The sisters are listed in a different order here than in 27:1, where Noah comes second and Tirzah last."
+        }
+      ]
+    },
+    {
+      "at": "13",
+      "title": "The end of Numbers",
+      "place": "plains-of-moab",
+      "notes": [
+        {
+          "at": "13",
+          "text": "Numbers ends where Deuteronomy begins, with Israel still camped in Moab across the Jordan from Jericho."
+        }
+      ]
+    }
+  ]
+}

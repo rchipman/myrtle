@@ -1,0 +1,44 @@
+{
+  "kind": "place",
+  "id": "kibroth-hattaavah",
+  "name": "Kibroth-hattaavah",
+  "aliases": [],
+  "say": {
+    "respell": "KIB-roth hat-TAY-uh-vuh"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "קִבְרוֹת הַתַּאֲוָה",
+    "translit": "Qivrot ha-Ta'avah"
+  },
+  "placeholder": "place-patriarchs",
+  "summary": "A camp in the wilderness after Sinai. Its name means \"graves of craving\": the people who craved meat were buried there.",
+  "claims": [
+    {
+      "text": "Israel craved meat, God sent quail, and a plague struck the people while the meat was still in their mouths.",
+      "certainty": "scripture",
+      "refs": ["Num 11:31-33"]
+    },
+    {
+      "text": "The place was named Kibroth-hattaavah because there they buried the people who had craved other food.",
+      "certainty": "scripture",
+      "refs": ["Num 11:34"]
+    },
+    {
+      "text": "Where the camp was is not known for certain; the map shows one proposed site in the Sinai.",
+      "certainty": "tradition",
+      "sources": ["openbible-geocoding"]
+    }
+  ],
+  "tags": {
+    "passages": ["Num 11:4-35", "Num 33:16-17"],
+    "people": ["moses"]
+  },
+  "location": {
+    "lat": 28.788667,
+    "lon": 34.275439,
+    "confidence": "uncertain",
+    "sources": ["openbible-geocoding"]
+  },
+  "status": "draft"
+}

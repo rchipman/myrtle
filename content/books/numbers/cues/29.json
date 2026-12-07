@@ -1,0 +1,61 @@
+{
+  "cues": [
+    {
+      "at": "1-6",
+      "to": "thing",
+      "title": "The day of trumpets",
+      "text": "The first day of the seventh month was a day of rest marked with loud blasts. It opened the month with the most feasts of the year."
+    },
+    {
+      "at": "7-11",
+      "to": "thing",
+      "title": "The Day of Atonement",
+      "text": "On the tenth day of the seventh month the people fasted and did no work. The rites of that day are set out in Leviticus 16."
+    },
+    {
+      "at": "12-34",
+      "to": "thing",
+      "title": "Seven days of booths",
+      "text": "The feast lasted seven days, with more offerings than any other time of the year. The number of bulls drops by one each day, from thirteen to seven."
+    },
+    {
+      "at": "35-40",
+      "to": "god"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-6",
+      "title": "A day of trumpet blasts",
+      "place": "plains-of-moab"
+    },
+    {
+      "at": "7-11",
+      "title": "The Day of Atonement",
+      "place": "plains-of-moab"
+    },
+    {
+      "at": "12-34",
+      "title": "Seven days of booths",
+      "place": "plains-of-moab",
+      "notes": [
+        {
+          "at": "13",
+          "text": "Thirteen bulls down to seven makes seventy in all. An old Jewish reading ties them to the nations listed in Genesis 10, one bull for each."
+        }
+      ]
+    },
+    {
+      "at": "35-40",
+      "title": "The eighth day",
+      "place": "plains-of-moab",
+      "cast": ["moses"],
+      "notes": [
+        {
+          "at": "35",
+          "text": "Rashi gives a parable for this day: a king who has feasted with his children asks them to stay one day more, because parting is hard. Jews keep it as Shemini Atzeret, and Simchat Torah was later joined to it."
+        }
+      ]
+    }
+  ]
+}

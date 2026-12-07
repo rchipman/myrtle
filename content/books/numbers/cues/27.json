@@ -1,0 +1,74 @@
+{
+  "cues": [
+    {
+      "at": "1-11",
+      "to": "idea:daughters-of-zelophehad"
+    },
+    {
+      "at": "12-14",
+      "to": "name:mount-nebo"
+    },
+    {
+      "at": "15-23",
+      "to": "idea:a-shepherd-for-the-people"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-11",
+      "title": "Five sisters speak up",
+      "place": "plains-of-moab",
+      "cast": [
+        "mahlah",
+        "noah-num-26-33",
+        "hoglah",
+        "milcah-num-26-33",
+        "tirzah-num-26-33",
+        "moses",
+        "eleazar"
+      ],
+      "notes": [
+        {
+          "at": "7",
+          "text": "Joshua 17:3-6 shows the ruling carried out: the daughters receive land among the men of Manasseh."
+        }
+      ]
+    },
+    {
+      "at": "12-14",
+      "title": "Look from the mountain",
+      "place": "mount-nebo",
+      "cast": ["moses"],
+      "notes": [
+        {
+          "at": "12",
+          "text": "Deuteronomy 32:49 names the peak as Mount Nebo. It stands about 700 meters (2,300 feet) high, and Jericho can usually be seen from the top. Pope John Paul II visited it in 2000."
+        }
+      ]
+    },
+    {
+      "at": "15-17",
+      "title": "A shepherd for the people",
+      "place": "plains-of-moab",
+      "cast": ["moses"],
+      "notes": [
+        {
+          "at": "17",
+          "text": "The prophet Micaiah uses the same words when he sees Israel scattered on the hills “like sheep without a shepherd” (1 Kings 22:17)."
+        }
+      ]
+    },
+    {
+      "at": "18-23",
+      "title": "Joshua is commissioned",
+      "place": "plains-of-moab",
+      "cast": ["joshua", "eleazar", "moses"],
+      "notes": [
+        {
+          "at": "23",
+          "text": "Deuteronomy 34:9 says Joshua was filled with the spirit of wisdom because Moses had laid his hands on him."
+        }
+      ]
+    }
+  ]
+}

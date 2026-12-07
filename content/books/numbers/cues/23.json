@@ -1,0 +1,58 @@
+{
+  "cues": [
+    {
+      "at": "1-12",
+      "to": "idea:a-star-out-of-jacob"
+    },
+    {
+      "at": "13-26",
+      "to": "name:balaam"
+    },
+    {
+      "at": "27-30",
+      "to": "name:peor"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-12",
+      "title": "The first oracle",
+      "place": "bamoth-baal",
+      "cast": ["balaam", "balak"],
+      "notes": [
+        {
+          "at": "10",
+          "text": "“Let me die the death of the upright.” Balaam will die by the sword among the Midianites (31:8)."
+        }
+      ]
+    },
+    {
+      "at": "13-26",
+      "title": "The second oracle",
+      "place": "pisgah",
+      "cast": ["balaam", "balak"],
+      "notes": [
+        {
+          "at": "19",
+          "text": "Samuel says almost the same thing to Saul: the Glory of Israel does not lie or change His mind, for He is not a man (1 Samuel 15:29)."
+        },
+        {
+          "at": "23",
+          "text": "The King James Version words this line “What hath God wrought!” Those words were the first official message sent by Morse code in the US, on May 24, 1844."
+        }
+      ]
+    },
+    {
+      "at": "27-30",
+      "title": "Toward Peor",
+      "place": "peor",
+      "cast": ["balaam", "balak"],
+      "notes": [
+        {
+          "at": "28",
+          "text": "Peor is where Israel will soon fall into worshiping Baal of Peor (25:3)."
+        }
+      ]
+    }
+  ]
+}

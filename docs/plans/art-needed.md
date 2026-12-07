@@ -170,6 +170,7 @@ laid over them in CSS, in place of today's three flat tones (`TONES`).
 | Picture | File |
 | --- | --- |
 | Exodus, Leviticus, Numbers ideas (29 new, 2 reused): Poynter, Toeput, Dura-Europos, John Martin, Jordaens, Tissot, Rembrandt, Bourdon, Gérôme, Foster Bible Pictures, Hoet, Van Gogh, Oppenheim, Ketef Hinnom, William West, Wellcome, Botticelli, Bloemaert, Rubens, Pickersgill; ten also serve as chapter pictures | public/art/ideas/{exodus,leviticus,numbers}/ |
+| Numbers book slots: Holbein woodcut of Moses and Aaron counting the tribes (author; God's figure in the cloud cropped out), the Zin Valley by David Shankbone (setting), Ketef Hinnom silver scroll KH2 (manuscripts); facts: Deir Alla inscription drawing, *The first telegram* book illustration | public/art/books/numbers/, public/art/facts/{deir-alla,first-telegram}.webp |
 | Mary's medallion now shows on her person page (it was approved but not linked) | public/art/portraits/mary-*.webp |
 | Shepherds and angels (Christmas 9; Luke 2): Govert Flinck, 1639 | public/art/chapters/luke-2.webp |
 | Simeon and Anna (Christmas 10): Rembrandt, about 1627 | public/art/paths/simeon-and-anna.webp |

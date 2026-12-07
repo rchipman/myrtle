@@ -1,0 +1,84 @@
+{
+  "cues": [
+    {
+      "at": "1-2",
+      "to": "idea:counted-and-camped"
+    },
+    {
+      "at": "3-9",
+      "to": "name:judah"
+    },
+    {
+      "at": "10-16",
+      "to": "name:reuben"
+    },
+    {
+      "at": "17",
+      "to": "name:levi"
+    },
+    {
+      "at": "18-24",
+      "to": "name:ephraim"
+    },
+    {
+      "at": "25-31",
+      "to": "name:dan"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-2",
+      "title": "Every tribe under its banner",
+      "place": "wilderness-of-sinai",
+      "cast": ["moses", "aaron"],
+      "notes": [
+        {
+          "at": "2",
+          "text": "Ezekiel’s vision of a rebuilt city has the same shape: twelve gates named for the tribes, three on each of its four sides (Ezekiel 48:30-34)."
+        }
+      ]
+    },
+    {
+      "at": "3-9",
+      "title": "Judah’s camp on the east",
+      "place": "wilderness-of-sinai",
+      "cast": ["nahshon", "judah"],
+      "notes": [
+        {
+          "at": "3",
+          "text": "The east side faced the tent’s entrance, the place of honor. Moses, Aaron and his sons camp on that side too (3:38)."
+        }
+      ]
+    },
+    {
+      "at": "10-16",
+      "title": "Reuben’s camp on the south",
+      "place": "wilderness-of-sinai",
+      "cast": ["reuben"]
+    },
+    {
+      "at": "17",
+      "title": "The tent in the middle",
+      "place": "wilderness-of-sinai",
+      "cast": ["levi"]
+    },
+    {
+      "at": "18-24",
+      "title": "Ephraim’s camp on the west",
+      "place": "wilderness-of-sinai",
+      "cast": ["ephraim"]
+    },
+    {
+      "at": "25-31",
+      "title": "Dan’s camp on the north",
+      "place": "wilderness-of-sinai",
+      "cast": ["dan"]
+    },
+    {
+      "at": "32-34",
+      "title": "Camped as commanded",
+      "place": "wilderness-of-sinai",
+      "cast": ["moses"]
+    }
+  ]
+}

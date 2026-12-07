@@ -1,0 +1,48 @@
+{
+  "cues": [
+    {
+      "at": "1-4",
+      "to": "name:aaron"
+    },
+    {
+      "at": "5-26",
+      "to": "name:levi"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-4",
+      "title": "Setting up the lamps",
+      "place": "wilderness-of-sinai",
+      "cast": ["aaron"],
+      "notes": [
+        {
+          "at": "2",
+          "text": "Rashi says Aaron was upset that he and his tribe had no part in the leaders’ gifts of chapter 7. God answers that his part, tending the lamps, is the greater one."
+        }
+      ]
+    },
+    {
+      "at": "5-22",
+      "title": "The Levites made clean",
+      "place": "wilderness-of-sinai",
+      "cast": ["moses", "aaron"],
+      "notes": [
+        {
+          "at": "7",
+          "text": "The Levites shave their whole bodies. When the priests were ordained in Leviticus 8, they were washed but not shaved."
+        },
+        {
+          "at": "11",
+          "text": "The Levites are presented as a wave offering, a term used elsewhere for portions lifted up before the altar. Here the offering is a whole tribe of people."
+        }
+      ]
+    },
+    {
+      "at": "23-26",
+      "title": "Retiring at fifty",
+      "place": "wilderness-of-sinai",
+      "cast": ["moses"]
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "cues": [
+    {
+      "at": "1-16",
+      "to": "word:sacrifice"
+    },
+    {
+      "at": "17-21",
+      "to": "thing",
+      "title": "The first of the dough",
+      "text": "A cake from the first dough of each batch went to God as a gift. It treated the kitchen like the threshing floor, where the first of the harvest was also given."
+    },
+    {
+      "at": "22-31",
+      "to": "god"
+    },
+    {
+      "at": "32-36",
+      "to": "word:sabbath"
+    },
+    {
+      "at": "37-41",
+      "to": "word:tassels"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-16",
+      "title": "When you enter the land",
+      "cast": ["moses"],
+      "notes": [
+        {
+          "at": "2",
+          "text": "These laws come right after the defeat at Hormah, and they begin “When you enter the land.” Many readers hear in that a promise that the next generation will get there."
+        }
+      ]
+    },
+    {
+      "at": "17-21",
+      "title": "The first of your dough",
+      "cast": ["moses"],
+      "notes": [
+        {
+          "at": "20",
+          "text": "The Hebrew word for this cake is challah, which came to name the braided Sabbath loaf. A small piece of the dough is still set aside as an offering."
+        }
+      ]
+    },
+    {
+      "at": "22-31",
+      "title": "Sins done unknowingly",
+      "cast": ["moses"]
+    },
+    {
+      "at": "32-36",
+      "title": "Gathering wood on the Sabbath",
+      "cast": ["moses", "aaron"],
+      "notes": [
+        {
+          "at": "32",
+          "text": "The Talmud names this man as Zelophehad, whose daughters come to Moses in chapter 27. Another Jewish teaching, the Sifre Zutta, says this cannot be known."
+        }
+      ]
+    },
+    {
+      "at": "37-41",
+      "title": "Tassels with a blue cord",
+      "cast": ["moses"],
+      "notes": [
+        {
+          "at": "39",
+          "text": "In Hebrew, the word for following your own heart and eyes is the same word used for the spies scouting out the land in chapter 13."
+        }
+      ]
+    }
+  ]
+}

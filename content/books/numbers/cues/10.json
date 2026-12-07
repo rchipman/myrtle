@@ -1,0 +1,72 @@
+{
+  "cues": [
+    {
+      "at": "1-10",
+      "to": "thing",
+      "title": "The silver trumpets",
+      "text": "Two long trumpets of hammered silver called the people together and set the camps moving. A blast on one called only the leaders, and alarm blasts sent the march out or rallied the army."
+    },
+    {
+      "at": "11-28",
+      "to": "idea:when-the-cloud-lifted"
+    },
+    {
+      "at": "29-32",
+      "to": "name:hobab"
+    },
+    {
+      "at": "33-36",
+      "to": "god"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-10",
+      "title": "Two silver trumpets",
+      "place": "wilderness-of-sinai",
+      "cast": ["moses"],
+      "notes": [
+        {
+          "at": "2",
+          "text": "Two ancient trumpets, one of silver and one of bronze or copper, were found in Tutankhamun’s tomb in 1922. In 1939 they were played on a BBC radio broadcast."
+        }
+      ]
+    },
+    {
+      "at": "11-28",
+      "title": "Leaving Sinai",
+      "place": "wilderness-of-sinai",
+      "cast": ["nahshon", "judah"],
+      "notes": [
+        {
+          "at": "11",
+          "text": "Israel had camped at Sinai for almost a year, since the third month after leaving Egypt (Exodus 19:1)."
+        }
+      ]
+    },
+    {
+      "at": "29-32",
+      "title": "Hobab asked to come",
+      "place": "wilderness-of-sinai",
+      "cast": ["moses", "hobab"],
+      "notes": [
+        {
+          "at": "32",
+          "text": "Hobab’s family seems to have come along. Judges 1:16 has the descendants of Moses’ father-in-law, the Kenite, settling with Judah, and Judges 4:11 names Hobab."
+        }
+      ]
+    },
+    {
+      "at": "33-36",
+      "title": "Rise up, O LORD",
+      "place": "paran",
+      "cast": ["moses"],
+      "notes": [
+        {
+          "at": "35",
+          "text": "In Hebrew scrolls these two verses are set off by two upside-down letters, each a nun. Rabbi Judah haNasi called them a book of their own, which makes the Torah seven books."
+        }
+      ]
+    }
+  ]
+}

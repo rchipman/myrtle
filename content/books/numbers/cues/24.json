@@ -1,0 +1,62 @@
+{
+  "cues": [
+    {
+      "at": "1-9",
+      "to": "name:balaam"
+    },
+    {
+      "at": "10-14",
+      "to": "name:balak"
+    },
+    {
+      "at": "15-19",
+      "to": "idea:a-star-out-of-jacob"
+    },
+    {
+      "at": "20-25",
+      "to": "name:kenite"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-9",
+      "title": "The third oracle",
+      "place": "peor",
+      "cast": ["balaam"],
+      "notes": [
+        {
+          "at": "7",
+          "text": "Saul spares an Amalekite king named Agag in 1 Samuel 15:8-9, but Samuel puts him to death."
+        }
+      ]
+    },
+    {
+      "at": "10-14",
+      "title": "Balak’s anger",
+      "place": "peor",
+      "cast": ["balak", "balaam"]
+    },
+    {
+      "at": "15-19",
+      "title": "A star out of Jacob",
+      "place": "peor",
+      "cast": ["balaam"]
+    },
+    {
+      "at": "20-25",
+      "title": "Amalek, the Kenites and ships",
+      "place": "peor",
+      "cast": ["balaam", "balak"],
+      "notes": [
+        {
+          "at": "21",
+          "text": "There is a wordplay here: Kenite sounds like ken, the Hebrew word for a nest."
+        },
+        {
+          "at": "24",
+          "text": "The Hebrew here says Kittim, from Kition, a town at today’s Larnaca in Cyprus. In Daniel 11:30 the Greek translation renders Kittim as “Romans.”"
+        }
+      ]
+    }
+  ]
+}

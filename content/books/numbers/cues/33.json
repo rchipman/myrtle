@@ -1,0 +1,74 @@
+{
+  "cues": [
+    {
+      "at": "1-15",
+      "to": "name:moses"
+    },
+    {
+      "at": "16-36",
+      "to": "name:kadesh"
+    },
+    {
+      "at": "37-40",
+      "to": "name:aaron"
+    },
+    {
+      "at": "41-49",
+      "to": "name:jordan"
+    },
+    {
+      "at": "50-56",
+      "to": "god"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-4",
+      "title": "Moses writes down the journey",
+      "cast": ["moses", "aaron"]
+    },
+    {
+      "at": "5-15",
+      "title": "From Egypt to Sinai"
+    },
+    {
+      "at": "16-36",
+      "title": "From Sinai to Kadesh",
+      "notes": [
+        {
+          "at": "18",
+          "text": "Most of these stops are named nowhere else. Deuteronomy 10:6-7 lists a few of them, in a different order."
+        }
+      ]
+    },
+    {
+      "at": "37-40",
+      "title": "Aaron dies on Mount Hor",
+      "place": "mount-hor",
+      "cast": ["aaron"],
+      "notes": [
+        {
+          "at": "39",
+          "text": "Aaron was 83 when he first stood before Pharaoh (Exodus 7:7). Forty years later he dies at 123."
+        }
+      ]
+    },
+    {
+      "at": "41-49",
+      "title": "Around Edom to the Jordan",
+      "place": "plains-of-moab"
+    },
+    {
+      "at": "50-56",
+      "title": "Drive them out",
+      "place": "plains-of-moab",
+      "cast": ["moses"],
+      "notes": [
+        {
+          "at": "55",
+          "text": "In Judges 2:3 the warning comes true: the peoples left in the land become thorns in Israel’s sides."
+        }
+      ]
+    }
+  ]
+}

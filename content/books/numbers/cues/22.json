@@ -1,0 +1,55 @@
+{
+  "cues": [
+    {
+      "at": "1-6",
+      "to": "name:balak"
+    },
+    {
+      "at": "7-21",
+      "to": "name:balaam"
+    },
+    {
+      "at": "22-35",
+      "to": "idea:balaams-donkey"
+    },
+    {
+      "at": "36-41",
+      "to": "name:bamoth-baal"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-6",
+      "title": "Balak is afraid",
+      "place": "plains-of-moab",
+      "cast": ["balak"]
+    },
+    {
+      "at": "7-21",
+      "title": "Balaam asks God",
+      "place": "pethor",
+      "cast": ["balaam"]
+    },
+    {
+      "at": "22-35",
+      "title": "The donkey sees the angel",
+      "cast": ["balaam"],
+      "notes": [
+        {
+          "at": "22",
+          "text": "“To oppose him” is le-satan in Hebrew. Here satan simply means an adversary, and it is the LORD’s own angel standing in the way."
+        },
+        {
+          "at": "28",
+          "text": "The only other animal that speaks in the Hebrew Bible is the serpent in Eden (Genesis 3:1)."
+        }
+      ]
+    },
+    {
+      "at": "36-41",
+      "title": "Balak meets Balaam",
+      "place": "bamoth-baal",
+      "cast": ["balak", "balaam"]
+    }
+  ]
+}

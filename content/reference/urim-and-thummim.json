@@ -1,0 +1,43 @@
+{
+  "id": "urim-and-thummim",
+  "kind": "custom",
+  "placeholder": "artifact-altar",
+  "term": "Urim and Thummim",
+  "forms": [],
+  "summary": "Objects kept in the high priest's breastpiece and used to ask God a question, perhaps by giving a yes-or-no answer. No one today knows exactly what they were.",
+  "body": [
+    "The names probably mean lights and perfection. Aaron carries them in the breastpiece over his heart. In Numbers 27, Joshua is to stand before Eleazar the priest, who will ask God's guidance for him by means of the Urim.",
+    "Some scholars think they were lots, drawn or cast, while others think the priest simply waited for a sign. They appear in the stories of Saul and then fall out of use; after the exile, some priestly questions had to wait \"until there was a priest to consult the Urim and Thummim.\""
+  ],
+  "refs": ["Num 27:21", "Exod 28:30", "1 Sam 14:41", "Ezra 2:63"],
+  "claims": [
+    {
+      "text": "Eleazar the priest was to seek counsel for Joshua before the LORD by the judgment of the Urim.",
+      "certainty": "scripture",
+      "refs": ["Num 27:21"]
+    },
+    {
+      "text": "The Urim and Thummim were placed in Aaron's breastpiece, over his heart.",
+      "certainty": "scripture",
+      "refs": ["Exod 28:30"]
+    },
+    {
+      "text": "How the Urim and Thummim gave an answer is debated.",
+      "certainty": "debated",
+      "sources": ["wikipedia-urim-and-thummim"],
+      "positions": [
+        {
+          "label": "Cast as lots",
+          "text": "Some scholars connect them with casting lots, a yes-or-no answer drawn or thrown.",
+          "sources": ["wikipedia-urim-and-thummim"]
+        },
+        {
+          "label": "A sign awaited",
+          "text": "Others think it equally likely that nothing was cast, and the priest waited for a sign.",
+          "sources": ["wikipedia-urim-and-thummim"]
+        }
+      ]
+    }
+  ],
+  "status": "draft"
+}

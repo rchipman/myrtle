@@ -1,0 +1,31 @@
+{
+  "id": "city-of-refuge",
+  "kind": "custom",
+  "placeholder": "place-israel",
+  "term": "city of refuge",
+  "forms": [],
+  "summary": "One of six towns where a person who had killed someone by accident could flee and be safe from the dead person's family.",
+  "body": [
+    "In ancient Israel a close relative of someone killed, the \"avenger of blood,\" had the duty to put the killer to death. Numbers 35 sets aside six cities, three on each side of the Jordan, where someone who killed without meaning to could run and be safe until the community judged the case.",
+    "If the killing was ruled an accident, the person had to stay in the city until the high priest died, and could then go home. Later books name the cities as Kedesh, Shechem and Hebron west of the Jordan, and Bezer, Ramoth and Golan to the east."
+  ],
+  "refs": ["Num 35:9-34", "Josh 20:1-9"],
+  "claims": [
+    {
+      "text": "Cities of refuge were set aside so that a person who killed someone unintentionally could flee there.",
+      "certainty": "scripture",
+      "refs": ["Num 35:11"]
+    },
+    {
+      "text": "The manslayer had to live in the city of refuge until the death of the high priest.",
+      "certainty": "scripture",
+      "refs": ["Num 35:25"]
+    },
+    {
+      "text": "The Bible names six cities of refuge: Golan, Ramoth and Bezer east of the Jordan, and Kedesh, Shechem and Hebron to the west.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-cities-of-refuge"]
+    }
+  ],
+  "status": "draft"
+}

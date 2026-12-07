@@ -1,0 +1,49 @@
+{
+  "kind": "place",
+  "id": "shittim",
+  "name": "Shittim",
+  "aliases": ["Abel-shittim"],
+  "say": {
+    "respell": "SHIT-im"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "שִׁטִּים",
+    "translit": "Shittim"
+  },
+  "placeholder": "place-patriarchs",
+  "summary": "Israel's last camp in the plains of Moab, across the Jordan from Jericho, where many men joined in the worship of Baal of Peor.",
+  "claims": [
+    {
+      "text": "While Israel stayed at Shittim, the men turned to the women of Moab and to their god, Baal of Peor.",
+      "certainty": "scripture",
+      "refs": ["Num 25:1-3"]
+    },
+    {
+      "text": "On the plains of Moab Israel camped by the Jordan, from Beth-jeshimoth to Abel-shittim.",
+      "certainty": "scripture",
+      "refs": ["Num 33:49"]
+    },
+    {
+      "text": "Joshua later sent two spies from Shittim to Jericho.",
+      "certainty": "scripture",
+      "refs": ["Josh 2:1"]
+    },
+    {
+      "text": "Where Shittim was is not known for certain; the map shows one proposed site east of the Jordan.",
+      "certainty": "tradition",
+      "sources": ["openbible-geocoding"]
+    }
+  ],
+  "tags": {
+    "passages": ["Num 25:1-18", "Num 33:49", "Josh 2:1", "Josh 3:1"],
+    "people": ["moses", "joshua"]
+  },
+  "location": {
+    "lat": 31.84018,
+    "lon": 35.67368,
+    "confidence": "uncertain",
+    "sources": ["openbible-geocoding"]
+  },
+  "status": "draft"
+}

@@ -1,0 +1,92 @@
+{
+  "cues": [
+    {
+      "at": "1-9",
+      "to": "thing",
+      "title": "Carts for the tabernacle",
+      "text": "The Gershonites and Merarites hauled curtains, frames and posts, so they were given carts and oxen. The Kohathites got none, because the holiest things were carried by hand."
+    },
+    {
+      "at": "12-17",
+      "to": "name:nahshon"
+    },
+    {
+      "at": "89",
+      "to": "god"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-9",
+      "title": "Six carts and twelve oxen",
+      "place": "wilderness-of-sinai",
+      "cast": ["moses", "gershon", "merari", "kohath"],
+      "notes": [
+        {
+          "at": "1",
+          "text": "This is the day the tabernacle went up (Exodus 40:17), a month before the count in chapter 1. Numbers does not always tell things in order."
+        },
+        {
+          "at": "9",
+          "text": "Generations later David moved the ark on a new cart, and Uzzah died when he reached out to steady it (2 Samuel 6:3-7). After that the Levites carried it on their shoulders (1 Chronicles 15:15)."
+        }
+      ]
+    },
+    {
+      "at": "10-11",
+      "title": "One leader each day",
+      "place": "wilderness-of-sinai",
+      "cast": ["moses"]
+    },
+    {
+      "at": "12-17",
+      "title": "Day one: Nahshon of Judah",
+      "place": "wilderness-of-sinai",
+      "cast": ["nahshon"],
+      "notes": [
+        {
+          "at": "13",
+          "text": "A platter of 130 shekels held about 1.5 kilograms (3¼ pounds) of silver."
+        }
+      ]
+    },
+    {
+      "at": "18-83",
+      "title": "Eleven more days, the same gift",
+      "place": "wilderness-of-sinai",
+      "notes": [
+        {
+          "at": "18",
+          "text": "This chapter falls in Naso, the weekly Torah portion with the most verses of all 54, at 176."
+        },
+        {
+          "at": "19",
+          "text": "Every leader brings the very same gift, yet each one is spelled out in full. Many readers take this to mean each tribe’s gift was honored on its own."
+        }
+      ]
+    },
+    {
+      "at": "84-88",
+      "title": "All the gifts together",
+      "place": "wilderness-of-sinai",
+      "notes": [
+        {
+          "at": "86",
+          "text": "The twelve gold dishes, at ten shekels each, held about 1.4 kilograms (3 pounds) of gold."
+        }
+      ]
+    },
+    {
+      "at": "89",
+      "title": "The voice above the ark",
+      "place": "wilderness-of-sinai",
+      "cast": ["moses"],
+      "notes": [
+        {
+          "at": "89",
+          "text": "This keeps the promise of Exodus 25:22, that God would meet with Moses above the mercy seat, between the two cherubim."
+        }
+      ]
+    }
+  ]
+}

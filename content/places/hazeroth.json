@@ -1,0 +1,44 @@
+{
+  "kind": "place",
+  "id": "hazeroth",
+  "name": "Hazeroth",
+  "aliases": [],
+  "say": {
+    "respell": "huh-ZEER-oth"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "חֲצֵרוֹת",
+    "translit": "Hatserot"
+  },
+  "placeholder": "place-patriarchs",
+  "summary": "A wilderness camp after Kibroth-hattaavah, where Miriam and Aaron spoke against Moses and Miriam was struck with a skin disease.",
+  "claims": [
+    {
+      "text": "The people moved on from Kibroth-hattaavah to Hazeroth and stayed there for some time.",
+      "certainty": "scripture",
+      "refs": ["Num 11:35"]
+    },
+    {
+      "text": "At Hazeroth Miriam and Aaron spoke against Moses, and Miriam was shut outside the camp for seven days.",
+      "certainty": "scripture",
+      "refs": ["Num 12:1-15"]
+    },
+    {
+      "text": "Where Hazeroth was is not known for certain; the map shows one proposed site in the Sinai.",
+      "certainty": "tradition",
+      "sources": ["openbible-geocoding"]
+    }
+  ],
+  "tags": {
+    "passages": ["Num 11:35", "Num 12:1-16", "Num 33:17-18"],
+    "people": ["moses", "miriam", "aaron"]
+  },
+  "location": {
+    "lat": 28.896944,
+    "lon": 34.421667,
+    "confidence": "uncertain",
+    "sources": ["openbible-geocoding"]
+  },
+  "status": "draft"
+}

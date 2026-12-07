@@ -1,0 +1,62 @@
+{
+  "cues": [
+    {
+      "at": "1-20",
+      "to": "name:kohath"
+    },
+    {
+      "at": "21-28",
+      "to": "name:gershon"
+    },
+    {
+      "at": "29-33",
+      "to": "name:merari"
+    },
+    {
+      "at": "34-49",
+      "to": "word:census"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-20",
+      "title": "Wrapping the holy things",
+      "place": "wilderness-of-sinai",
+      "cast": ["kohath", "aaron", "eleazar"],
+      "notes": [
+        {
+          "at": "3",
+          "text": "Here the Levites serve from thirty to fifty. Numbers 8:24 starts them at twenty-five, and in David’s day it drops to twenty (1 Chronicles 23:24)."
+        },
+        {
+          "at": "6",
+          "text": "Only the ark travels with blue on the outside. Every other holy object is wrapped last of all in fine leather."
+        }
+      ]
+    },
+    {
+      "at": "21-28",
+      "title": "What the Gershonites carry",
+      "place": "wilderness-of-sinai",
+      "cast": ["gershon", "ithamar"]
+    },
+    {
+      "at": "29-33",
+      "title": "What the Merarites carry",
+      "place": "wilderness-of-sinai",
+      "cast": ["merari", "ithamar"]
+    },
+    {
+      "at": "34-49",
+      "title": "The Levite clans counted",
+      "place": "wilderness-of-sinai",
+      "cast": ["moses", "aaron"],
+      "notes": [
+        {
+          "at": "48",
+          "text": "Only 8,580 Levites were the right age for this work, out of the 22,000 males counted in chapter 3."
+        }
+      ]
+    }
+  ]
+}

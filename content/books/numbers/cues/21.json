@@ -1,0 +1,84 @@
+{
+  "cues": [
+    {
+      "at": "1-3",
+      "to": "name:arad"
+    },
+    {
+      "at": "4-9",
+      "to": "idea:the-bronze-snake"
+    },
+    {
+      "at": "10-20",
+      "to": "name:arnon"
+    },
+    {
+      "at": "21-32",
+      "to": "name:sihon"
+    },
+    {
+      "at": "33-35",
+      "to": "name:og"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-3",
+      "title": "Victory at Hormah",
+      "place": "arad",
+      "notes": [
+        {
+          "at": "1",
+          "text": "At Tel Arad archaeologists found a fort of Judah, first built in the 800s BC, with a small shrine inside. One of its letters, from about 600 BC, mentions a “house of YHWH.”"
+        }
+      ]
+    },
+    {
+      "at": "4-9",
+      "title": "The bronze snake",
+      "place": "mount-hor",
+      "cast": ["moses"],
+      "notes": [
+        {
+          "at": "6",
+          "text": "“Fiery” snakes are seraphim in Hebrew, the same word as the burning creatures Isaiah sees around the throne (Isaiah 6:2)."
+        }
+      ]
+    },
+    {
+      "at": "10-20",
+      "title": "Songs along the way",
+      "place": "arnon",
+      "notes": [
+        {
+          "at": "14",
+          "text": "The Book of the Wars of the LORD is lost. The Bible also quotes another lost book, the Book of Jashar (Joshua 10:13; 2 Samuel 1:18)."
+        }
+      ]
+    },
+    {
+      "at": "21-32",
+      "title": "Sihon of Heshbon",
+      "place": "heshbon",
+      "cast": ["sihon"],
+      "notes": [
+        {
+          "at": "29",
+          "text": "Chemosh is the god that Mesha, king of Moab, thanks on a stone from about 840 BC found at Dibon in 1868. Solomon later built a high place for Chemosh near Jerusalem (1 Kings 11:7)."
+        }
+      ]
+    },
+    {
+      "at": "33-35",
+      "title": "Og of Bashan",
+      "place": "edrei",
+      "cast": ["og"],
+      "notes": [
+        {
+          "at": "33",
+          "text": "Deuteronomy 3:11 says Og was the last of the Rephaim, and his iron bed was nine cubits long."
+        }
+      ]
+    }
+  ]
+}
