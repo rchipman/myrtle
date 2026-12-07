@@ -15,9 +15,15 @@ import { CONTAINER } from "@/lib/ui";
 import { cn } from "@/lib/cn";
 
 export default function SiteLayout({ children }: LayoutProps<"/">) {
+  const journey = {
+    catalog: journeyCatalog(),
+    stations: journeyStations(),
+    awards: journeyAwards(),
+    cardTitles: cardTitles(),
+  };
   return (
     <PathProvider path={pathIndex()}>
-      <SiteHeader />
+      <SiteHeader journey={journey} />
       {/* overflow-x: clip lets the hero chart bleed past the gutter without a scrollbar. */}
       <div className="overflow-x-clip">
         <main
@@ -30,14 +36,7 @@ export default function SiteLayout({ children }: LayoutProps<"/">) {
       </div>
       <ContinuePill />
       <DepthDefaults />
-      <Celebrations
-        data={{
-          catalog: journeyCatalog(),
-          stations: journeyStations(),
-          awards: journeyAwards(),
-          cardTitles: cardTitles(),
-        }}
-      />
+      <Celebrations data={journey} />
     </PathProvider>
   );
 }

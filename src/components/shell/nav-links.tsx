@@ -2,8 +2,9 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { BookOpen, Compass, Footprints, Map, Spline } from "lucide-react";
-import { JOURNEY, NAV } from "@/lib/story";
+import type { ReactNode } from "react";
+import { BookOpen, Compass, Map, Spline } from "lucide-react";
+import { NAV } from "@/lib/story";
 import { cn } from "@/lib/cn";
 
 const ICONS: Record<string, typeof BookOpen> = {
@@ -15,10 +16,10 @@ const ICONS: Record<string, typeof BookOpen> = {
 
 /**
  * The four doors as quiet text links, each with an icon. An ink hairline draws
- * in under a door on hover and stays under the current one. My Journey is the
- * header's one filled pill.
+ * in under a door on hover and stays under the current one. My Journey (`journey`,
+ * the JourneyBadge) is the header's one filled pill.
  */
-export function NavLinks() {
+export function NavLinks({ journey }: { journey: ReactNode }) {
   const path = usePathname();
   const active = (href: string) => path === href || path.startsWith(`${href}/`);
   return (
@@ -54,20 +55,7 @@ export function NavLinks() {
           </li>
         );
       })}
-      <li className="ml-1 md:ml-3">
-        <Link
-          href={JOURNEY.href}
-          aria-current={active(JOURNEY.href) ? "page" : undefined}
-          className={cn(
-            "inline-flex min-h-11 items-center gap-2 rounded-pill border border-ink bg-ink px-5 type-ui-label text-on-ink shadow-raised transition duration-200 hover:bg-ink/85 hover:shadow-lift motion-reduce:transition-none",
-            active(JOURNEY.href) &&
-              "outline-2 outline-offset-2 outline-rule-strong",
-          )}
-        >
-          <Footprints aria-hidden strokeWidth={1.75} className="size-4" />
-          {JOURNEY.label}
-        </Link>
-      </li>
+      <li className="ml-1 md:ml-3">{journey} </li>
     </ul>
   );
 }

@@ -2,12 +2,14 @@ import Link from "next/link";
 import { Lockup } from "@/components/myrtle/brand";
 import { ReadingSettings } from "@/components/myrtle/reading-settings";
 import { ThemeToggle } from "@/components/myrtle/theme-toggle";
+import type { JourneyData } from "@/lib/progress/hooks";
+import { JourneyBadge } from "./journey-badge";
 import { NavLinks } from "./nav-links";
 import { StoryRibbon } from "./story-ribbon";
 import { CONTAINER } from "@/lib/ui";
 import { cn } from "@/lib/cn";
 
-export function SiteHeader() {
+export function SiteHeader({ journey }: { journey: JourneyData }) {
   return (
     <header>
       <a
@@ -29,11 +31,15 @@ export function SiteHeader() {
           aria-label="Main"
           className="order-3 -mx-2 w-full overflow-x-auto [scrollbar-width:none] md:order-none md:mx-0 md:ml-auto md:w-auto"
         >
-          <NavLinks />
+          <NavLinks
+            journey={<JourneyBadge data={journey} className="max-md:hidden" />}
+          />
         </nav>
         <div className="flex items-center gap-2 max-md:ml-auto">
+          <JourneyBadge data={journey} compact className="md:hidden" />
           <ReadingSettings />
-          <ThemeToggle />
+          {/* On phones the theme is in the Aa panel, which leaves room for My Journey. */}
+          <ThemeToggle className="max-md:hidden" />
         </div>
       </div>
       <StoryRibbon />
