@@ -15,7 +15,7 @@ function Spoken({ said, children }: { said: Said; children: ReactNode }) {
     <span
       className={said.divine ? "speech-divine" : "dialogue"}
       data-who={said.divine}
-      title={said.speaker}
+      data-speaker={said.speaker}
     >
       {children}
     </span>

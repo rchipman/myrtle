@@ -115,6 +115,30 @@
   font-style: var(--dialogue-style);
   color: var(--speech);
 }
+/* who says it, on hover: quick, unlike a native title */
+[data-speaker] {
+  position: relative;
+}
+[data-speaker]:hover::after {
+  content: attr(data-speaker);
+  position: absolute;
+  bottom: 100%;
+  left: 0;
+  z-index: 10;
+  margin-bottom: 0.15em;
+  padding: 0.15em 0.55em;
+  border-radius: 999px;
+  background: var(--color-ink);
+  color: var(--color-surface-raised);
+  font: 500 0.8rem/1.4 var(--font-ui);
+  font-style: normal;
+  letter-spacing: 0.01em;
+  white-space: nowrap;
+  pointer-events: none;
+}
+[data-speaker] [data-speaker]:hover::after {
+  bottom: calc(100% + 1.6em);
+}
 
 /* ---------- Bible translation ----------
  * Where a text comes in both BSB and KJV, both are in the page inside a
