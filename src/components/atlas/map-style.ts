@@ -46,6 +46,16 @@ export const POWER_TINTS = {
   paper: ["#b8863b", "#6f8a5a", "#a0524a", "#4f6a86"],
   ink: ["#d9b26a", "#9dba86", "#d08a80", "#8eaacb"],
 } as const;
+/** Whether the page shows Ink (dark): its paper is darker than mid-grey. */
+export function themeIsDark() {
+  const probe = document.createElement("span");
+  probe.style.color = "var(--page)";
+  document.body.append(probe);
+  const [r, g, b] = rgbOf(getComputedStyle(probe).color);
+  probe.remove();
+  return r + g + b < 384;
+}
+
 const tint = (dark: boolean): ExpressionSpecification => {
   const t = POWER_TINTS[dark ? "ink" : "paper"];
   return ["match", ["get", "tone"], 1, t[1], 2, t[2], 3, t[3], t[0]];
@@ -244,7 +254,11 @@ export function mapStyle(
           "fill-color": tint(c.dark),
           "fill-opacity": [
             "case",
-            ["boolean", ["feature-state", "hover"], false],
+            [
+              "any",
+              ["boolean", ["feature-state", "hover"], false],
+              ["boolean", ["feature-state", "open"], false],
+            ],
             c.dark ? 0.3 : 0.32,
             c.dark ? 0.14 : 0.16,
           ],

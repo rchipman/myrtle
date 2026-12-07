@@ -69,6 +69,8 @@ export type AtlasWorldEvent = {
     focus?: [number, number];
   };
   region: string;
+  /** The powers it names, by Cliopatria name (their cards: AtlasPower). */
+  realms: string[];
   place: string;
   lat: number;
   lon: number;
@@ -78,5 +80,23 @@ export type AtlasWorldEvent = {
   to: number;
   /** Ready to show: "About 2560 BC". */
   when: string;
+  sources: { title: string; url: string }[];
+};
+
+/**
+ * A power on the borders (content/powers.json): its card, opened from an
+ * era's map or a world event. Every line is a sourced claim's text.
+ */
+export type AtlasPower = {
+  name: string;
+  /** Ready to show: "About 1650 to 1180 BC". */
+  when: string;
+  lasted: string;
+  ruler?: string;
+  places?: string;
+  events: string[];
+  fall?: string;
+  story?: string;
+  /** Every source its lines cite, once each. */
   sources: { title: string; url: string }[];
 };

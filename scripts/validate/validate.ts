@@ -603,6 +603,46 @@ export function validate(
     });
   }
 
+  // ---- the Atlas's powers: one card each, sourced, outside scripture, and
+  // every power a world event names has one
+  if (content.powers) {
+    const { file, list } = content.powers;
+    const seen = new Set<string>();
+    list.forEach((p, i) => {
+      const at = `powers.${i}`;
+      if (seen.has(p.name))
+        err(file, `${at}.name`, `"${p.name}" is listed twice`);
+      seen.add(p.name);
+      if (p.years.from > p.years.to)
+        err(file, `${at}.years`, "from must come before to");
+      const claims = [
+        ["lasted", p.lasted],
+        ["ruler", p.ruler],
+        ["places", p.places],
+        ...p.events.map((c, j) => [`events.${j}`, c] as const),
+        ["fall", p.fall],
+        ["story", p.story],
+      ] as const;
+      for (const [k, c] of claims) {
+        if (!c) continue;
+        if (c.certainty === "scripture")
+          err(
+            file,
+            `${at}.${k}.certainty`,
+            "a power's card is history: cite a source",
+          );
+        claim(file, `${at}.${k}`, c);
+        prose(file, `${at}.${k}.text`, [c.text]);
+      }
+    });
+    for (const e of content.worldEvents?.list ?? [])
+      for (const r of e.realms ?? []) {
+        const name = r.replace(/^\((.*)\)$/, "$1");
+        if (!seen.has(name))
+          warn(file, "powers", `"${name}" (named by ${e.id}) has no card`);
+      }
+  }
+
   // ---- echoes in modern media: sourced, and passages that parse
   for (const e of content.echoes) {
     if (e.claim.certainty === "scripture")

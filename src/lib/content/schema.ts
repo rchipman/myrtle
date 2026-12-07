@@ -642,6 +642,38 @@ export const WorldEventList = z.object({
   events: z.array(WorldEvent).min(1),
 });
 
+/**
+ * A power on the Atlas's borders (an empire, kingdom or people), as
+ * Cliopatria names it: the short card a reader opens from an era's map or a
+ * world event. Every line is a sourced claim, kept to a sentence or two.
+ * Rob, 2026-12-07: "period of power, prominent ruler, prominent locations,
+ * prominent events, cause of fall (if gone)", "maybe some anecdote?".
+ */
+export const Power = z.object({
+  /** As Cliopatria spells it, without brackets: "Hittites", "Kushan Empire". */
+  name: z.string().min(1),
+  /** When it lasted, signed (BC negative), for sorting and matching. */
+  years: z.object({ from: z.number().int(), to: z.number().int() }),
+  /** What it was, where, and roughly when. */
+  lasted: Claim,
+  /** Its best-known ruler; none where no ruler is known (Indus Valley). */
+  ruler: Claim.optional(),
+  /** Its chief cities or sites. */
+  places: Claim.optional(),
+  /** One or two of its best-known events. */
+  events: z.array(Claim).max(3).default([]),
+  /** What ended it, where that is known. */
+  fall: Claim.optional(),
+  /** One short, true story a reader will remember. */
+  story: Claim.optional(),
+  status: Status,
+});
+export type Power = z.infer<typeof Power>;
+export const PowerList = z.object({
+  $comment: z.string().optional(),
+  powers: z.array(Power).min(1),
+});
+
 export const ECHO_KINDS = [
   "film",
   "tv",

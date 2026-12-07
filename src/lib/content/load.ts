@@ -20,6 +20,7 @@
  *   content/did-you-know/<id>.json       DidYouKnow
  *   content/verses.json                  VerseList (verses for the Did you know card)
  *   content/world-events.json            WorldEventList (the date card's "Around the same time")
+ *   content/powers.json                  PowerList (the Atlas's powers, by Cliopatria name)
  *   content/echoes/<id>.json             Echo (modern media asides)
  *   content/reference/<id>.json          ThenNow
  *   content/paths/<id>.json              Path
@@ -52,6 +53,8 @@ import {
   type VerseOfTheDay,
   WorldEventList,
   type WorldEvent,
+  PowerList,
+  type Power,
   Echo,
   Entity,
   KeyIdea,
@@ -102,6 +105,7 @@ export type Content = {
   /** Verses for the Did you know card, and the source they were picked from. */
   verses: { source: string; list: VerseOfTheDay[]; file: string } | null;
   worldEvents: { list: WorldEvent[]; file: string } | null;
+  powers: { list: Power[]; file: string } | null;
   echoes: Located<Echo>[];
   reference: Located<ThenNow>[];
   paths: Located<Path>[];
@@ -143,6 +147,7 @@ export function loadContent(root = join(process.cwd(), "content")): {
     facts: [],
     verses: null,
     worldEvents: null,
+    powers: null,
     echoes: [],
     reference: [],
     paths: [],
@@ -303,6 +308,12 @@ export function loadContent(root = join(process.cwd(), "content")): {
   if (existsSync(eventsFile)) {
     const w = read(eventsFile, WorldEventList);
     if (w) content.worldEvents = { list: w.events, file: rel(eventsFile) };
+  }
+
+  const powersFile = join(root, "powers.json");
+  if (existsSync(powersFile)) {
+    const p = read(powersFile, PowerList);
+    if (p) content.powers = { list: p.powers, file: rel(powersFile) };
   }
 
   for (const file of jsonFiles(join(root, "echoes"))) {

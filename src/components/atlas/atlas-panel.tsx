@@ -17,7 +17,7 @@ import {
   Route,
 } from "lucide-react";
 import { useEffect, useRef } from "react";
-import type { AtlasMoment, AtlasWorldEvent } from "./types";
+import type { AtlasMoment, AtlasPower, AtlasWorldEvent } from "./types";
 import { Portrait } from "@/components/myrtle/portrait";
 import { OriginalName, SayName } from "@/components/myrtle/say-name";
 import type { LocationConfidence } from "@/lib/content/schema";
@@ -181,6 +181,7 @@ export function JourneyDetail({
   playing,
   heading,
   ruled,
+  onPower,
   onChoose,
   onStep,
   onPlay,
@@ -191,6 +192,8 @@ export function JourneyDetail({
   heading: React.RefObject<HTMLHeadingElement | null>;
   /** The powers whose borders hold its stops, outlined on the map. */
   ruled?: { year: number; names: string[] };
+  /** Opens a power's card (only for powers that have one). */
+  onPower?: PowerLink;
   onChoose: (id: string) => void;
   onStep: (i: number | null) => void;
   onPlay: () => void;
@@ -236,7 +239,7 @@ export function JourneyDetail({
       <p className="mt-(--space-2) font-reading text-[1.0625rem] leading-relaxed text-ink">
         {j.summary}
       </p>
-      {!!ruled?.names.length && <PowersOfTheDay {...ruled} />}
+      {!!ruled?.names.length && <PowersOfTheDay {...ruled} onPower={onPower} />}
       <div
         role="group"
         aria-label="Step through the journey"
@@ -372,10 +375,13 @@ export function PlaceDetail({
   back,
   onBack,
   ruled,
+  onPower,
 }: {
   place: AtlasPlace;
   /** Who held the place in the chosen era's year, by the map's borders. */
   ruled?: { year: number; names: string[] };
+  /** Opens a power's card (only for powers that have one). */
+  onPower?: PowerLink;
   heading: React.RefObject<HTMLHeadingElement | null>;
   /** Where the back button goes (the journey or moment it was chosen from). */
   back?: string;
@@ -416,7 +422,7 @@ export function PlaceDetail({
         {p.summary}
       </p>
       {p.original && <OriginalName original={p.original} className="mt-2" />}
-      {ruled && <RuledBy {...ruled} />}
+      {ruled && <RuledBy {...ruled} onPower={onPower} />}
       {p.appears.length > 0 && (
         <>
           <h3 className="mt-(--space-4) type-ui-overline text-ink-muted">
@@ -452,7 +458,15 @@ export function PlaceDetail({
 }
 
 /** Who ruled the chosen place in the era's year, from the drawn borders. */
-function RuledBy({ year, names }: { year: number; names: string[] }) {
+function RuledBy({
+  year,
+  names,
+  onPower,
+}: {
+  year: number;
+  names: string[];
+  onPower?: PowerLink;
+}) {
   const when = year < 0 ? `about ${-year} BC` : `about AD ${year}`;
   return (
     <>
@@ -460,9 +474,11 @@ function RuledBy({ year, names }: { year: number; names: string[] }) {
         Who ruled here, {when}
       </h3>
       <p className="mt-1 type-ui-body text-ink">
-        {names.length
-          ? names.join(", ")
-          : "No kingdom or empire on the map's borders reaches this spot."}
+        {names.length ? (
+          <PowerNames names={names} onPower={onPower} />
+        ) : (
+          "No kingdom or empire on the map's borders reaches this spot."
+        )}
       </p>
       <p className="mt-1 type-ui-caption text-ink-muted">
         By the map&rsquo;s borders, which are approximate: from Cliopatria
@@ -472,13 +488,151 @@ function RuledBy({ year, names }: { year: number; names: string[] }) {
   );
 }
 
+/** Which powers have a card, and how to open one. */
+export type PowerLink = {
+  has: (name: string) => boolean;
+  open: (name: string) => void;
+};
+
+/** Powers by name: a button to its card where a power has one, else plain. */
+function PowerNames({
+  names,
+  onPower,
+}: {
+  names: string[];
+  onPower?: PowerLink;
+}) {
+  return names.map((n, i) => (
+    <span key={n}>
+      {i > 0 && ", "}
+      {onPower?.has(n) ? (
+        <button
+          type="button"
+          onClick={() => onPower.open(n)}
+          className="underline decoration-rule-strong underline-offset-4 hover:decoration-ink focus-visible:outline-2 focus-visible:outline-focus"
+        >
+          {n}
+        </button>
+      ) : (
+        n
+      )}
+    </span>
+  ));
+}
+
+/** A power's card: when it lasted, its ruler, places, events, fall, a story. */
+export function PowerDetail({
+  power: p,
+  heading,
+  back,
+  onBack,
+}: {
+  power: AtlasPower;
+  heading: React.RefObject<HTMLHeadingElement | null>;
+  /** Where the back button goes (the event or place it was opened from). */
+  back?: string;
+  onBack: () => void;
+}) {
+  const part = (title: string, text?: string) =>
+    text && (
+      <>
+        <h3 className="mt-(--space-4) type-ui-overline text-ink-muted">
+          {title}
+        </h3>
+        <p className="mt-1 type-ui-body text-ink">{text}</p>
+      </>
+    );
+  return (
+    <>
+      {back && <Back label={back} onBack={onBack} />}
+      <p
+        className={cn(
+          "type-ui-overline text-ink-muted",
+          back && "mt-(--space-2)",
+        )}
+      >
+        A power on the map
+      </p>
+      <h2
+        ref={heading}
+        tabIndex={-1}
+        className="font-reading text-2xl leading-tight text-ink focus:outline-none"
+      >
+        {p.name}
+      </h2>
+      <p className="mt-1 type-ui-caption text-ink-muted">{p.when}</p>
+      <p className="mt-(--space-2) font-reading text-[1.0625rem] leading-relaxed text-ink">
+        {p.lasted}
+      </p>
+      {part("Best-known ruler", p.ruler)}
+      {part("Key places", p.places)}
+      {p.events.length > 0 && (
+        <>
+          <h3 className="mt-(--space-4) type-ui-overline text-ink-muted">
+            {p.events.length > 1 ? "Key events" : "Key event"}
+          </h3>
+          <ul className="mt-1 space-y-1.5">
+            {p.events.map((t) => (
+              <li key={t} className="type-ui-body text-ink">
+                {t}
+              </li>
+            ))}
+          </ul>
+        </>
+      )}
+      {part("How it ended", p.fall)}
+      {p.story && (
+        <div className="mt-(--space-4) rounded-md border border-rule bg-surface-sunken/60 p-3">
+          <h3 className="type-ui-overline text-ink-muted">A story</h3>
+          <p className="mt-1 font-reading text-[1.0625rem] leading-relaxed text-ink">
+            {p.story}
+          </p>
+        </div>
+      )}
+      {p.sources.length > 0 && (
+        <>
+          <h3 className="mt-(--space-4) type-ui-overline text-ink-muted">
+            Sources
+          </h3>
+          <ul className="mt-1 space-y-1">
+            {p.sources.map((s) => (
+              <li key={s.url}>
+                <a
+                  href={s.url}
+                  rel="noopener noreferrer"
+                  target="_blank"
+                  className="type-ui-caption text-ink underline decoration-rule-strong underline-offset-4 hover:decoration-ink"
+                >
+                  {s.title}
+                </a>
+              </li>
+            ))}
+          </ul>
+        </>
+      )}
+      <p className="mt-(--space-3) type-ui-caption text-ink-muted">
+        Its outline on the map is approximate: from Cliopatria (Seshat), drawn
+        simpler.
+      </p>
+    </>
+  );
+}
+
 /** The powers a story's places lay in, as the map outlines them. */
-function PowersOfTheDay({ year, names }: { year: number; names: string[] }) {
+function PowersOfTheDay({
+  year,
+  names,
+  onPower,
+}: {
+  year: number;
+  names: string[];
+  onPower?: PowerLink;
+}) {
   const when = year < 0 ? `about ${-year} BC` : `about AD ${year}`;
   return (
     <p className="mt-(--space-3) type-ui-caption text-ink">
       <span className="text-ink-muted">Outlined on the map, {when}: </span>
-      {names.join(", ")}{" "}
+      <PowerNames names={names} onPower={onPower} />{" "}
       <span className="text-ink-muted">
         (borders approximate, from Cliopatria)
       </span>
@@ -505,6 +659,7 @@ export function MomentDetail({
   places,
   heading,
   ruled,
+  onPower,
   onChoose,
 }: {
   moment: AtlasMoment;
@@ -512,6 +667,8 @@ export function MomentDetail({
   heading: React.RefObject<HTMLHeadingElement | null>;
   /** The powers whose borders hold its places, outlined on the map. */
   ruled?: { year: number; names: string[] };
+  /** Opens a power's card (only for powers that have one). */
+  onPower?: PowerLink;
   onChoose: (id: string) => void;
 }) {
   const era = ERAS.find((e) => e.id === m.era)?.label;
@@ -560,7 +717,7 @@ export function MomentDetail({
           No one can put this one on a map.
         </p>
       )}
-      {!!ruled?.names.length && <PowersOfTheDay {...ruled} />}
+      {!!ruled?.names.length && <PowersOfTheDay {...ruled} onPower={onPower} />}
       <Link
         href={m.href}
         className="mt-(--space-4) inline-flex items-center gap-1 type-ui-caption text-ink underline decoration-rule-strong underline-offset-4 hover:decoration-ink"
@@ -576,9 +733,12 @@ export function MomentDetail({
 export function EventDetail({
   event: e,
   heading,
+  onPower,
 }: {
   event: AtlasWorldEvent;
   heading: React.RefObject<HTMLHeadingElement | null>;
+  /** Opens a power's card (only for powers that have one). */
+  onPower?: PowerLink;
 }) {
   return (
     <>
@@ -628,6 +788,17 @@ export function EventDetail({
         <p className="mt-(--space-2) font-reading text-[1.0625rem] leading-relaxed text-ink-muted">
           {e.detail}
         </p>
+      )}
+      {e.realms.length > 0 && (
+        <>
+          <h3 className="mt-(--space-4) type-ui-overline text-ink-muted">
+            {e.realms.length > 1 ? "The powers" : "The power"}, outlined on the
+            map
+          </h3>
+          <p className="mt-1 type-ui-body text-ink">
+            <PowerNames names={e.realms} onPower={onPower} />
+          </p>
+        </>
       )}
       {e.sources.length > 0 && (
         <>

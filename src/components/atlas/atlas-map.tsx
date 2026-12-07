@@ -37,6 +37,8 @@ import {
   MomentDetail,
   PlaceDetail,
   PlaceList,
+  PowerDetail,
+  type PowerLink,
 } from "./atlas-panel";
 import {
   POWER_TINTS,
@@ -45,6 +47,7 @@ import {
   addPatterns,
   mapStyle,
   routeOf,
+  themeIsDark,
   watchTheme,
 } from "./map-style";
 import { AtlasTimeline } from "./atlas-timeline";
@@ -52,6 +55,7 @@ import type {
   AtlasJourney,
   AtlasMoment,
   AtlasPlace,
+  AtlasPower,
   AtlasWorldEvent,
 } from "./types";
 import { CONFIDENCE_LABEL } from "./types";
@@ -102,12 +106,15 @@ export function AtlasMap({
   journeys,
   moments,
   events,
+  powers,
 }: {
   places: AtlasPlace[];
   journeys: AtlasJourney[];
   moments: AtlasMoment[];
   /** Elsewhere in the world (content/world-events.json). */
   events: AtlasWorldEvent[];
+  /** The powers' cards, by Cliopatria name (content/powers.json). */
+  powers: Record<string, AtlasPower>;
 }) {
   const pinned = useMemo(
     () => places.filter((p): p is Pinned => Boolean(p.at)),
@@ -141,12 +148,15 @@ export function AtlasMap({
   /** The era's power under the pointer, for its hover card. */
   const [power, setPower] = useState<{
     name: string;
-    tone: number;
+    /** Its tint in the theme shown. */
+    color: string;
     x: number;
     y: number;
     /** Near the map's right edge: the card goes to the pointer's left. */
     flip: boolean;
   } | null>(null);
+  /** The power whose card is open (`?power=`), over whatever was open. */
+  const [powerName, setPowerName] = useState<string | null>(null);
   /** The world event pointed at, whose powers are outlined. */
   const [pointed, setPointed] = useState<string | null>(null);
   const realms = useRef(new Map<EraId, GeoJSON.FeatureCollection>());
@@ -248,7 +258,9 @@ export function AtlasMap({
       setFocus(id);
       if (id && !wide()) setListOpen(false);
       cover.current.detail = Boolean(id) || cover.current.detail;
+      setPowerName(null);
       const url = new URL(location.href);
+      url.searchParams.delete("power");
       if (id) url.searchParams.set("focus", id);
       else url.searchParams.delete("focus");
       history.replaceState(history.state, "", url);
@@ -313,7 +325,9 @@ export function AtlasMap({
       setPreview(null);
       setStep(null);
       setPlaying(false);
+      setPowerName(null);
       const url = new URL(location.href);
+      url.searchParams.delete("power");
       if (e) url.searchParams.set("era", e);
       else url.searchParams.delete("era");
       url.searchParams.delete("journey");
@@ -342,7 +356,9 @@ export function AtlasMap({
       setPlaying(false);
       if (j && !wide()) setListOpen(false);
       cover.current.detail = Boolean(j);
+      setPowerName(null);
       const url = new URL(location.href);
+      url.searchParams.delete("power");
       url.searchParams.delete("focus");
       url.searchParams.delete("stop");
       url.searchParams.delete("moment");
@@ -370,7 +386,9 @@ export function AtlasMap({
       setPlaying(false);
       if (b && !wide()) setListOpen(false);
       cover.current.detail = Boolean(b);
+      setPowerName(null);
       const url = new URL(location.href);
+      url.searchParams.delete("power");
       url.searchParams.delete("focus");
       url.searchParams.delete("journey");
       url.searchParams.delete("stop");
@@ -386,17 +404,89 @@ export function AtlasMap({
     [moments, pinned, inEra, frame],
   );
 
+  /** Opens a power's card, over whatever detail is open. */
+  const showPower = useCallback((name: string) => {
+    setPowerName(name);
+    if (!wideNow()) setListOpen(false);
+    cover.current.detail = true;
+    const url = new URL(location.href);
+    url.searchParams.set("power", name);
+    history.replaceState(history.state, "", url);
+  }, []);
+  /** Back from a power's card to what it was opened from. */
+  const closePower = useCallback(() => {
+    setPowerName(null);
+    const url = new URL(location.href);
+    url.searchParams.delete("power");
+    history.replaceState(history.state, "", url);
+  }, []);
+  const powerLink = useMemo<PowerLink>(
+    () => ({ has: (n) => n in powers, open: showPower }),
+    [powers, showPower],
+  );
+  // the map's handlers are bound once, at load: they read these
+  const hasCard = useRef(powerLink.has);
+  const openPower = useRef(showPower);
+  useEffect(() => {
+    hasCard.current = powerLink.has;
+    openPower.current = showPower;
+  }, [powerLink, showPower]);
+
+  // The power whose card is open stays deepened on the era's map.
+  useEffect(() => {
+    const m = map.current;
+    if (!ready || !m || !powerName || !m.getSource("empires")) return;
+    m.setFeatureState({ source: "empires", id: powerName }, { open: true });
+    // out of sight (opened from a link or another card): bring it into view
+    const shape = realm?.features.find(
+      (f) => f.properties.name === powerName && !f.properties.label,
+    );
+    if (shape) {
+      const pts = (
+        shape.geometry.type === "Polygon"
+          ? [shape.geometry.coordinates as number[][][]]
+          : (shape.geometry.coordinates as number[][][][])
+      ).flatMap((poly) => poly[0]);
+      const xs = pts.map((p) => p[0]),
+        ys = pts.map((p) => p[1]);
+      const box: [[number, number], [number, number]] = [
+        [Math.min(...xs), Math.min(...ys)],
+        [Math.max(...xs), Math.max(...ys)],
+      ];
+      const view = m.getBounds();
+      const seen =
+        box[0][0] < view.getEast() &&
+        box[1][0] > view.getWest() &&
+        box[0][1] < view.getNorth() &&
+        box[1][1] > view.getSouth();
+      if (!seen)
+        m.fitBounds(box, {
+          padding: padding(),
+          maxZoom: 6,
+          duration: reduceMotion() ? 0 : 1200,
+        });
+    }
+    return () => {
+      if (m.getSource("empires"))
+        m.setFeatureState(
+          { source: "empires", id: powerName },
+          { open: false },
+        );
+    };
+  }, [powerName, ready, realm, padding]);
+
   /** Closes the detail: the place, journey or moment shown. */
   const closeDetail = useCallback(() => {
     cover.current.detail = false;
     setFocus(null);
     setEventId(null);
+    setPowerName(null);
     setJourney(null);
     setMoment(null);
     setStep(null);
     setPlaying(false);
     const url = new URL(location.href);
-    for (const k of ["focus", "journey", "moment", "stop", "event"])
+    for (const k of ["focus", "journey", "moment", "stop", "event", "power"])
       url.searchParams.delete(k);
     history.replaceState(history.state, "", url);
   }, []);
@@ -737,6 +827,11 @@ export function AtlasMap({
           cover.current.detail = true;
         }
       }
+      const startPower = q.get("power");
+      if (startPower && hasCard.current(startPower)) {
+        setPowerName(startPower);
+        cover.current.detail = true;
+      }
       const startEra = new URLSearchParams(location.search).get("era");
       const known = ERAS.find((e) => e.id === startEra && counts.get(e.id));
       if (known) {
@@ -798,10 +893,12 @@ export function AtlasMap({
 
       // An era's power under a mouse pointer deepens and gets its card.
       let hot: string | null = null;
+      let tone = "";
       const cool = () => {
         if (hot)
           m.setFeatureState({ source: "empires", id: hot }, { hover: false });
         hot = null;
+        m.getCanvas().style.cursor = "";
       };
       m.on("mousemove", "empires", (e) => {
         const f = e.features?.[0];
@@ -811,18 +908,55 @@ export function AtlasMap({
           cool();
           hot = name;
           m.setFeatureState({ source: "empires", id: name }, { hover: true });
+          tone =
+            POWER_TINTS[themeIsDark() ? "ink" : "paper"][
+              Number(f.properties.tone ?? 0)
+            ];
+          m.getCanvas().style.cursor = hasCard.current(name) ? "pointer" : "";
+        }
+        // over a pin, whose own card opens rightward from it (leftward near
+        // the screen's right edge, as the pin decides): this card sits
+        // beside the pin on the other side, so both show
+        const pin = (e.originalEvent.target as Element)
+          .closest(".maplibregl-marker")
+          ?.querySelector("button")
+          ?.getBoundingClientRect();
+        if (pin) {
+          const box = m.getContainer().getBoundingClientRect();
+          const leftward = pin.left > innerWidth - 320;
+          setPower({
+            name,
+            color: tone,
+            // the card stands 16px off x: 8px clear of the pin's edge
+            x: leftward ? pin.right - box.left - 8 : pin.left - box.left + 8,
+            y: pin.top - box.top - 16,
+            flip: !leftward,
+          });
+          return;
         }
         setPower({
           name,
-          tone: Number(f.properties.tone ?? 0),
+          color: tone,
           x: e.point.x,
           y: e.point.y,
-          flip: e.point.x > m.getContainer().clientWidth - 280,
+          // the open detail covers the map's right edge on a wide screen
+          flip:
+            e.point.x >
+            m.getContainer().clientWidth -
+              280 -
+              (cover.current.detail && wideNow() ? 400 : 0),
         });
       });
       m.on("mouseleave", "empires", () => {
         cool();
         setPower(null);
+      });
+      // ...and a click (or tap) on it opens its card, where it has one
+      m.on("click", "empires", (e) => {
+        // a pin over the power takes its own click
+        if ((e.originalEvent.target as Element).tagName !== "CANVAS") return;
+        const name = e.features?.[0]?.properties?.name as string | undefined;
+        if (name && hasCard.current(name)) openPower.current(name);
       });
 
       // The theme can change while the map is open.
@@ -859,7 +993,8 @@ export function AtlasMap({
   const happening = chosen
     ? null
     : (shownEvents.find((e) => e.id === eventId) ?? null);
-  const detail = Boolean(chosen || trip || beat || happening);
+  const opened = powerName ? (powers[powerName] ?? null) : null;
+  const detail = Boolean(opened || chosen || trip || beat || happening);
   const heading = useRef<HTMLHeadingElement>(null);
 
   // Keep what covers the map in step, for framing.
@@ -878,9 +1013,9 @@ export function AtlasMap({
   }, []);
   // A detail that opens takes the focus to its heading.
   useEffect(() => {
-    if (chosen || trip || beat || happening)
+    if (opened || chosen || trip || beat || happening)
       heading.current?.focus({ preventScroll: true });
-  }, [chosen, trip, beat, happening]);
+  }, [opened, chosen, trip, beat, happening]);
   // The hovered pin rides above its neighbours.
   useEffect(() => {
     stack(pinEls.current, hover, focus);
@@ -911,7 +1046,9 @@ export function AtlasMap({
     setEventId(id);
     if (!wide()) setListOpen(false);
     cover.current.detail = true;
+    setPowerName(null);
     const url = new URL(location.href);
+    url.searchParams.delete("power");
     for (const k of ["focus", "journey", "moment", "stop"])
       url.searchParams.delete(k);
     url.searchParams.set("event", id);
@@ -960,7 +1097,7 @@ export function AtlasMap({
         // cards say who ruled them for everyone
         <div
           aria-hidden
-          className="pointer-events-none absolute z-10 w-max max-w-64 rounded-lg border border-rule bg-surface-raised px-3 py-2 shadow-raised"
+          className="pointer-events-none absolute z-20 w-max max-w-64 rounded-lg border border-rule bg-surface-raised px-3 py-2 shadow-raised"
           style={{
             top: power.y + 16,
             ...(power.flip
@@ -971,16 +1108,22 @@ export function AtlasMap({
           <p className="flex items-center gap-2 font-reading text-base leading-snug text-ink">
             <span
               className="size-2.5 shrink-0 rounded-full"
-              style={{ background: POWER_TINTS.paper[power.tone] }}
+              style={{ background: power.color }}
             />
             {power.name}
           </p>
+          {powers[power.name] && (
+            <p className="mt-0.5 type-ui-caption text-ink">
+              {powers[power.name].when}
+            </p>
+          )}
           <p className="mt-0.5 type-ui-caption text-ink-muted">
             Its borders{" "}
             {realm.year < 0
               ? `about ${-realm.year} BC`
               : `about AD ${realm.year}`}
             , approximate
+            {powers[power.name] && ". Click to read about it."}
           </p>
         </div>
       )}
@@ -1103,6 +1246,7 @@ export function AtlasMap({
         side="right"
         open={detail}
         label={
+          opened?.name ??
           chosen?.name ??
           happening?.title ??
           trip?.title ??
@@ -1111,16 +1255,30 @@ export function AtlasMap({
         }
         onClose={closeDetail}
       >
-        {chosen ? (
+        {opened ? (
+          <PowerDetail
+            power={opened}
+            heading={heading}
+            back={
+              chosen?.name ?? happening?.title ?? trip?.title ?? beat?.title
+            }
+            onBack={closePower}
+          />
+        ) : chosen ? (
           <PlaceDetail
             place={chosen}
             ruled={ruled}
+            onPower={powerLink}
             heading={heading}
             back={trip?.title ?? beat?.title}
             onBack={back}
           />
         ) : happening ? (
-          <EventDetail event={happening} heading={heading} />
+          <EventDetail
+            event={happening}
+            heading={heading}
+            onPower={powerLink}
+          />
         ) : trip ? (
           <JourneyDetail
             journey={trip}
@@ -1128,6 +1286,7 @@ export function AtlasMap({
             playing={playing}
             heading={heading}
             ruled={story ?? undefined}
+            onPower={powerLink}
             onChoose={choose}
             onStep={userStep}
             onPlay={togglePlay}
@@ -1138,6 +1297,7 @@ export function AtlasMap({
             places={places}
             heading={heading}
             ruled={story ?? undefined}
+            onPower={powerLink}
             onChoose={choose}
           />
         ) : null}

@@ -17,6 +17,7 @@ import type {
   AtlasJourney,
   AtlasMoment,
   AtlasPlace,
+  AtlasPower,
   AtlasWorldEvent,
 } from "@/components/atlas/types";
 import { formatYears } from "@/lib/world-events";
@@ -138,6 +139,8 @@ export function atlasWorldEvents(): AtlasWorldEvent[] {
         },
       }),
       region: e.region,
+      // a grouping tagged on purpose ("(Holy Roman Empire)") shows bare
+      realms: (e.realms ?? []).map((r) => r.replace(/^\((.*)\)$/, "$1")),
       place: e.location.place,
       lat: e.location.lat,
       lon: e.location.lon,
@@ -150,4 +153,36 @@ export function atlasWorldEvents(): AtlasWorldEvent[] {
         return s ? [{ title: s.title, url: s.url }] : [];
       }),
     }));
+}
+
+/** The powers' cards, by their Cliopatria name. */
+export function atlasPowers(): Record<string, AtlasPower> {
+  const content = getContent();
+  const out: Record<string, AtlasPower> = {};
+  for (const p of (content.powers?.list ?? []).filter(isVisible)) {
+    const claims = [
+      p.lasted,
+      p.ruler,
+      p.places,
+      ...p.events,
+      p.fall,
+      p.story,
+    ].filter((c) => !!c);
+    const ids = [...new Set(claims.flatMap((c) => c.sources))];
+    out[p.name] = {
+      name: p.name,
+      when: formatYears(p.years.from, p.years.to, true),
+      lasted: p.lasted.text,
+      ...(p.ruler && { ruler: p.ruler.text }),
+      ...(p.places && { places: p.places.text }),
+      events: p.events.map((c) => c.text),
+      ...(p.fall && { fall: p.fall.text }),
+      ...(p.story && { story: p.story.text }),
+      sources: ids.flatMap((id) => {
+        const s = content.sources.find((x) => x.id === id);
+        return s ? [{ title: s.title, url: s.url }] : [];
+      }),
+    };
+  }
+  return out;
 }

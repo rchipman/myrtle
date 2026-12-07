@@ -71,7 +71,10 @@ public/art/world/<id>.webp, as its Atlas card shows it in a rounded square.
 Tag the powers it names in `realms`, spelled as Cliopatria has them
 ("Hittites", "Kushan Empire"), then run `npm run art:borders -- <geojson>`
 so their outlines show while it is hovered; the script warns about a power
-with no outline near the event's years.
+with no outline near the event's years. Each power it names needs a card in
+content/powers.json (when it lasted, its best-known ruler, places, events,
+how it ended, a short story, every line sourced); `npm run validate` warns
+about a power with none.
 
 ## 6. Art
 
