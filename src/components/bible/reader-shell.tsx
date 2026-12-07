@@ -69,6 +69,8 @@ type Panel = {
   /** While listening, a picture over the map (cue files' pictures). */
   picture: BookArtImage | null;
   setPicture: (p: BookArtImage | null) => void;
+  /** In place of the panel's title: while listening, where the story is. */
+  setHeading: (h: ReactNode) => void;
 };
 const PanelContext = createContext<Panel | null>(null);
 export const useReaderPanel = () => useContext(PanelContext);
@@ -98,6 +100,7 @@ export function ReaderShell({
   const [entry, setEntry] = useState<PanelEntry | null>(null);
   const [map, setMap] = useState<{ focus: string | null } | null>(null);
   const [picture, setPicture] = useState<BookArtImage | null>(null);
+  const [said, setHeading] = useState<ReactNode>(null);
   /** The reader closed the map: the read-along doesn't open it again. */
   const shut = useRef(false);
 
@@ -185,6 +188,7 @@ export function ReaderShell({
         },
         picture,
         setPicture,
+        setHeading,
       }}
     >
       <div
@@ -220,9 +224,9 @@ export function ReaderShell({
             id={`${id}-title`}
             ref={heading}
             tabIndex={-1}
-            className="type-ui-label text-ink outline-none"
+            className="min-w-0 flex-1 type-ui-label text-ink outline-none"
           >
-            {title}
+            {(!entry && said) || title}
           </h2>
           <button
             type="button"

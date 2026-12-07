@@ -582,10 +582,9 @@ export function ReadAlong({
     sendChapterFinished("listened", done);
   }
 
-  /** Stop the countdown and stay on this chapter. */
+  /** Stop the countdown and stay on this chapter: the bar grows back. */
   function stay() {
     setLeft(null);
-    close();
   }
   function goNext() {
     if (!next) return;
@@ -775,12 +774,7 @@ export function ReadAlong({
               </IconButton>
             </div>
             {left !== null && next && (
-              <Countdown
-                left={left}
-                label={next.label}
-                onPlay={goNext}
-                onStay={stay}
-              />
+              <Countdown left={left} label={next.label} onPause={stay} />
             )}
           </div>
         </div>
@@ -926,29 +920,28 @@ const RING = 2 * Math.PI * 19;
 
 /**
  * The player closed to a ring, counting down to the next chapter: the ring
- * empties over the countdown, the seconds left inside it. Pressing it plays
- * now; the small X (or Escape) stays here. Where motion is reduced the ring
- * steps down each second instead of running.
+ * empties over the countdown. Pause in its middle (or Escape) stops it and
+ * the player grows back (Rob, 2026-12-07: "a pause control in the middle
+ * instead of an X"). Where motion is reduced the ring steps down each second
+ * instead of running.
  */
 function Countdown({
   left,
   label,
-  onPlay,
-  onStay,
+  onPause,
 }: {
   left: number;
   label: string;
-  onPlay: () => void;
-  onStay: () => void;
+  onPause: () => void;
 }) {
   return (
     <div className="absolute inset-0 m-auto size-11.5 transition-opacity delay-150 duration-200 motion-reduce:transition-none starting:opacity-0">
       <button
         type="button"
-        onClick={onPlay}
-        aria-label={`${label} starts in ${left}. Play it now`}
-        title={`Play ${label} now`}
-        className="grid size-full place-items-center rounded-full text-ink focus-visible:outline-2 focus-visible:outline-focus"
+        onClick={onPause}
+        aria-label={`${label} starts in ${left}. Pause`}
+        title={`Stay here: don't play ${label}`}
+        className="grid size-full place-items-center rounded-full text-ink hover:bg-ink/5 focus-visible:outline-2 focus-visible:outline-focus"
       >
         <svg
           aria-hidden
@@ -980,20 +973,11 @@ function Countdown({
             className="stroke-ink transition-[stroke-dashoffset] duration-[5s] ease-linear [stroke-dashoffset:var(--ring)] motion-reduce:transition-none motion-reduce:[stroke-dashoffset:var(--done)] starting:[stroke-dashoffset:0]"
           />
         </svg>
-        <span className="relative type-ui-label tabular-nums">{left}</span>
+        <Pause aria-hidden className="relative size-4 fill-current" />
       </button>
       <span aria-live="polite" className="sr-only">
         {label} starts in {left}.
       </span>
-      <button
-        type="button"
-        onClick={onStay}
-        aria-label="Stay here"
-        title="Stay here"
-        className="absolute -top-1.5 -right-1.5 grid size-6 place-items-center rounded-full border border-rule bg-surface-raised text-ink-muted shadow-raised hover:text-ink focus-visible:outline-2 focus-visible:outline-focus"
-      >
-        <X aria-hidden className="size-3" />
-      </button>
     </div>
   );
 }

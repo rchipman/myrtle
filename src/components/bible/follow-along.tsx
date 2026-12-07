@@ -217,9 +217,39 @@ function Following({
   })();
   const inFocus = (id: string) => spotlit.has(id);
 
+  // While listening, where the story is takes the panel's top bar, for room
+  // below (Rob, 2026-12-07: "the location will be all the way in the top
+  // bar"): the place, and under it the verse and scene.
+  const setHeading = panel?.setHeading;
+  const heading = listening ? (
+    <span className="flex flex-col">
+      <span className="flex items-center gap-1.5 font-read text-lg leading-6">
+        <MapPin aria-hidden className="size-3.5 shrink-0 text-ink-muted" />
+        <span key={where} className="follow-in truncate">
+          {where ?? "The place isn’t named"}
+        </span>
+      </span>
+      <span className="truncate type-ui-caption text-ink-muted">
+        Verse {v}
+        {scene.title && <> &middot; {scene.title}</>}
+        {event && <> &middot; {event.title}</>}
+      </span>
+    </span>
+  ) : null;
+  const headKey = listening ? `${where}|${v}|${scene.title}|${event?.id}` : "";
+  useEffect(() => {
+    setHeading?.(heading);
+    // eslint-disable-next-line react-hooks/exhaustive-deps -- by what it says
+  }, [headKey, setHeading]);
+  useEffect(() => () => setHeading?.(null), [setHeading]);
+
   return (
     <div aria-live="polite" className="follow-along">
-      <section aria-label="Where" className="border-b border-rule pb-4">
+      <section
+        aria-label="Where"
+        hidden={listening}
+        className="border-b border-rule pb-4"
+      >
         <p className={OVERLINE}>
           Verse {v}
           {scene.title && <> &middot; {scene.title}</>}
@@ -240,18 +270,25 @@ function Following({
         )}
       </section>
 
-      <section aria-label="Who" className="py-4">
+      <section aria-label="Who" className={listening ? "pb-4" : "py-4"}>
         <h3 className={OVERLINE}>Who</h3>
         <Sliding
           items={[
             ...(godHere && (!listening || inFocus("god"))
-              ? [{ key: "god", node: <GodRow now={inVerse(data.god!)} /> }]
+              ? [
+                  {
+                    key: "god",
+                    node: <GodRow now={inVerse(data.god!)} bare={listening} />,
+                  },
+                ]
               : []),
             ...cast
               .filter((p) => !listening || inFocus(p.id))
               .map((p) => ({
                 key: p.id,
-                node: <NameRow n={p} now={inVerse(p.verses)} />,
+                node: (
+                  <NameRow n={p} now={inVerse(p.verses)} bare={listening} />
+                ),
               })),
           ]}
           empty="No one is named yet."
@@ -445,10 +482,14 @@ function NameRow({
   n,
   now,
   place,
+  bare,
 }: {
   n: FollowName;
   now: boolean;
   place?: boolean;
+  /** Name only, no medallion (while listening: the placeholder faces were
+   * all alike, Rob 2026-12-07). */
+  bare?: boolean;
 }) {
   const name = n.href ? (
     <Link
@@ -462,7 +503,7 @@ function NameRow({
   );
   return (
     <div className={cn("flex items-center gap-3 py-1.5", now && "follow-now")}>
-      {place ? (
+      {bare ? null : place ? (
         <span
           aria-hidden
           className="grid size-8 shrink-0 place-items-center rounded-full border border-rule bg-surface-sunken text-ink-muted"
@@ -487,38 +528,34 @@ function NameRow({
   );
 }
 
-/** The rest of the scene's cast while listening: small faces, named on hover. */
+/** The rest of the scene's cast while listening, by name: the first three,
+ * then how many more (Rob, 2026-12-07: "one two or three names and then a
+ * number more"). */
 function AlsoHere({ god, people }: { god?: boolean; people: FollowName[] }) {
-  if (!god && !people.length) return null;
+  const names = [...(god ? ["God"] : []), ...people.map((p) => p.name)];
+  if (!names.length) return null;
+  const shown = names.slice(0, 3);
+  const more = names.length - shown.length;
+  const list =
+    more > 0
+      ? `${shown.join(", ")} and ${more} more`
+      : shown.length > 1
+        ? `${shown.slice(0, -1).join(", ")} and ${shown.at(-1)}`
+        : shown[0];
   return (
-    <div className="follow-in mt-2 flex items-center gap-2">
-      <span className="type-ui-caption text-ink-muted">Also here</span>
-      <ul className="flex flex-wrap gap-1">
-        {god && (
-          <li title="God">
-            <GodMark size={24} />
-            <span className="sr-only">God</span>
-          </li>
-        )}
-        {people.map((p) => (
-          <li key={p.id} title={p.name}>
-            <Portrait
-              id={p.portrait ?? ""}
-              alt={p.name}
-              size={24}
-              kind="person"
-            />
-          </li>
-        ))}
-      </ul>
-    </div>
+    <p
+      className="follow-in mt-2 type-ui-caption text-ink-muted"
+      title={more > 0 ? names.join(", ") : undefined}
+    >
+      Also here: <span className="text-ink">{list}</span>
+    </p>
   );
 }
 
-function GodRow({ now }: { now: boolean }) {
+function GodRow({ now, bare }: { now: boolean; bare?: boolean }) {
   return (
     <div className={cn("flex items-center gap-3 py-1.5", now && "follow-now")}>
-      <GodMark size={32} />
+      {!bare && <GodMark size={32} />}
       <p className="type-ui-body text-ink">God</p>
     </div>
   );
