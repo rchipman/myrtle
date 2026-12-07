@@ -8,6 +8,8 @@ import { canonGenre, GENRE_LABEL, spineSize, type Genre } from "./read";
 import { GENRES, type Book, type Certainty, type KeyIdea } from "./schema";
 import { formatRef } from "@/lib/bible/reference";
 import { getPortrait } from "@/lib/art";
+import { BOOK_BY_OSIS } from "@/lib/bible/books";
+import { getChapter } from "@/lib/bible/text-core";
 import { getContent, visibleBooks, visibleIdeas } from "./site-content";
 
 export type OpenBook = {
@@ -94,6 +96,7 @@ export function shelfGroups(): ShelfGroup[] {
 
 export function openBook(b: Book): OpenBook {
   const ideas = visibleIdeas(b.id);
+  const inBook = appearsIn(b);
   return {
     id: b.id,
     osis: b.osis,
@@ -117,8 +120,8 @@ export function openBook(b: Book): OpenBook {
         : [];
     }),
     ideas: ideas.map((i) => ({ id: i.id, title: i.title })),
-    people: cast(ideas, "person"),
-    places: cast(ideas, "place"),
+    people: cast(ideas, "person", inBook),
+    places: cast(ideas, "place", inBook),
     parts: b.arcs.flatMap((a) => {
       const stories = ideas
         .filter((i) => i.arc === a.id)
@@ -128,7 +131,7 @@ export function openBook(b: Book): OpenBook {
           passage: formatRef(i.tags.passages[0] ?? i.whereToRead[0]),
           people: i.tags.people.flatMap((id) => {
             const e = entity("person", id);
-            return e
+            return e && inBook(e)
               ? [{ id, name: e.name, portrait: portraitOf(e.portrait) }]
               : [];
           }),
@@ -144,13 +147,53 @@ function entity(kind: "person" | "place", id: string) {
   return getContent().entities.find((e) => e.kind === kind && e.id === id);
 }
 
+type Entity = { kind: string; id: string; name: string; aliases: string[] };
+
+const escape = (s: string) => s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+
+/**
+ * Whether a person or place belongs in this book's cast. An idea also tags
+ * who it points to elsewhere (Jesus quoting "love your neighbor" in
+ * Leviticus), so a tagged entity counts only if the book's own tags list it
+ * or the book's text names it: its name, an alias, or (for a person) the
+ * first word of the name ("Mary", "John"). Text is the BSB.
+ */
+function appearsIn(b: Book): (e: Entity) => boolean {
+  const own = new Set([
+    ...b.tags.people.map((id) => `person:${id}`),
+    ...b.tags.places.map((id) => `place:${id}`),
+  ]);
+  let text: string | undefined;
+  const bookText = () => {
+    if (text === undefined) {
+      const chapters = BOOK_BY_OSIS.get(b.osis)?.chapters ?? 0;
+      const parts: string[] = [];
+      for (let c = 1; c <= chapters; c++)
+        for (const v of getChapter("BSB", b.osis, c).verses)
+          if (v.text) parts.push(v.text);
+      text = parts.join(" ");
+    }
+    return text;
+  };
+  return (e) => {
+    if (own.has(`${e.kind}:${e.id}`)) return true;
+    const names = [e.name, ...e.aliases];
+    if (e.kind === "person") names.push(e.name.split(/[ ,]/)[0]);
+    return names.some((n) => new RegExp(`\\b${escape(n)}\\b`).test(bookText()));
+  };
+}
+
 /** A portrait id only when the art exists. */
 function portraitOf(id: string | undefined) {
   return getPortrait(id) ? id : undefined;
 }
 
 /** Who (or where) the book's ideas tag, most mentioned first, ties in order of appearance. */
-function cast(ideas: KeyIdea[], kind: "person" | "place"): CastMember[] {
+function cast(
+  ideas: KeyIdea[],
+  kind: "person" | "place",
+  inBook: (e: Entity) => boolean,
+): CastMember[] {
   const seen = new Map<string, CastMember>();
   for (const idea of ideas) {
     const ids = kind === "person" ? idea.tags.people : idea.tags.places;
@@ -161,7 +204,7 @@ function cast(ideas: KeyIdea[], kind: "person" | "place"): CastMember[] {
         continue;
       }
       const e = entity(kind, id);
-      if (!e) continue;
+      if (!e || !inBook(e)) continue;
       seen.set(id, {
         id,
         name: e.name,
