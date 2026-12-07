@@ -270,43 +270,46 @@ function Marks({
   // they're back as soon as the reader turns back (Rob, 2026-12-06).
   const there = target === at;
   return (
-    <div className="mt-(--space-3) flex flex-wrap items-center justify-center gap-x-(--space-3) gap-y-1">
-      {open && !there && (
-        <span className="flex items-center max-md:hidden">
-          {pages.map((p, i) =>
-            p.cover ? null : (
-              <button
-                key={p.id}
-                type="button"
-                onClick={() => go(i)}
-                aria-label={p.label}
-                aria-current={i === at ? "page" : undefined}
-                title={p.label}
-                className="group grid size-6 place-items-center rounded-full focus-visible:outline-2 focus-visible:outline-focus"
-              >
-                <span
-                  className={cn(
-                    "size-1.5 rounded-full transition-colors",
-                    i === at ? "bg-ink" : "bg-ink/20 group-hover:bg-ink/60",
-                  )}
-                />
-              </button>
-            ),
-          )}
-        </span>
-      )}
-      {open && target > 0 && target !== at ? (
-        <button
-          type="button"
-          onClick={() => go(target)}
-          className="inline-flex items-center gap-1 type-ui-caption text-ink-muted underline decoration-rule-strong underline-offset-4 hover:text-ink hover:decoration-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus"
-        >
-          {jump!.label}
-          <ArrowRight aria-hidden className="size-3.5" />
-        </button>
-      ) : (
-        after
-      )}
+    // A pill of paper of their own, so the book's shadow doesn't swallow them.
+    <div className="mt-(--space-4) flex justify-center">
+      <div className="inline-flex flex-wrap items-center justify-center gap-x-(--space-3) gap-y-1 rounded-full border border-rule bg-surface-raised/90 px-(--space-4) py-1 shadow-sm backdrop-blur-sm">
+        {open && !there && (
+          <span className="flex items-center max-md:hidden">
+            {pages.map((p, i) =>
+              p.cover ? null : (
+                <button
+                  key={p.id}
+                  type="button"
+                  onClick={() => go(i)}
+                  aria-label={p.label}
+                  aria-current={i === at ? "page" : undefined}
+                  title={p.label}
+                  className="group grid size-6 place-items-center rounded-full focus-visible:outline-2 focus-visible:outline-focus"
+                >
+                  <span
+                    className={cn(
+                      "size-1.5 rounded-full transition-colors",
+                      i === at ? "bg-ink" : "bg-ink/20 group-hover:bg-ink/60",
+                    )}
+                  />
+                </button>
+              ),
+            )}
+          </span>
+        )}
+        {open && target > 0 && target !== at ? (
+          <button
+            type="button"
+            onClick={() => go(target)}
+            className="inline-flex items-center gap-1 type-ui-caption text-ink-muted underline decoration-rule-strong underline-offset-4 hover:text-ink hover:decoration-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus"
+          >
+            {jump!.label}
+            <ArrowRight aria-hidden className="size-3.5" />
+          </button>
+        ) : (
+          after
+        )}
+      </div>
     </div>
   );
 }
