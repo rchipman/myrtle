@@ -270,9 +270,9 @@ function Marks({
   // they're back as soon as the reader turns back (Rob, 2026-12-06).
   const there = target === at;
   return (
-    // A pill of paper of their own, so the book's shadow doesn't swallow them.
+    // A soft glow of paper behind them, no edge, so the book's shadow doesn't swallow them.
     <div className="mt-(--space-6) flex justify-center">
-      <div className="inline-flex flex-wrap items-center justify-center gap-x-(--space-3) gap-y-1 rounded-full border border-rule bg-surface-raised/90 px-(--space-4) py-1 shadow-sm backdrop-blur-sm">
+      <div className="inline-flex flex-wrap items-center justify-center gap-x-(--space-3) gap-y-1 bg-[radial-gradient(closest-side,color-mix(in_srgb,var(--page)_75%,transparent)_45%,transparent)] px-(--space-6) py-(--space-2)">
         {open && !there && (
           <span className="flex items-center max-md:hidden">
             {pages.map((p, i) =>
