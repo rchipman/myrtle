@@ -271,7 +271,7 @@ function Marks({
   const there = target === at;
   return (
     // A pill of paper of their own, so the book's shadow doesn't swallow them.
-    <div className="mt-(--space-4) flex justify-center">
+    <div className="mt-(--space-6) flex justify-center">
       <div className="inline-flex flex-wrap items-center justify-center gap-x-(--space-3) gap-y-1 rounded-full border border-rule bg-surface-raised/90 px-(--space-4) py-1 shadow-sm backdrop-blur-sm">
         {open && !there && (
           <span className="flex items-center max-md:hidden">
