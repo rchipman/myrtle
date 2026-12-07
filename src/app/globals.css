@@ -729,6 +729,52 @@ html .tr-pair[data-pick="KJV"] [data-tr="BSB"] {
     scrollbar-width: thin;
     scrollbar-color: var(--rule-strong) transparent;
   }
+  /* The book as an object (Rob, 2026-12-06): under the open pages, the
+     block of leaves shows at the foot as fine lines, the cover board just
+     past them, then a shadow in three depths, tight where it touches the
+     desk and wide and soft further out. */
+  .book-stack,
+  .book-spread,
+  .book-cover {
+    --book-edge: var(--surface-raised);
+    --book-line: color-mix(in srgb, var(--ink) 14%, var(--surface-raised));
+    --book-board: color-mix(in srgb, var(--ink) 72%, #5a3a22);
+    --book-shade: 40 26 12;
+    box-shadow:
+      -1px 1px 0 var(--book-edge),
+      1px 1px 0 var(--book-edge),
+      -2px 2px 0 var(--book-line),
+      2px 2px 0 var(--book-line),
+      -3px 3px 0 var(--book-edge),
+      3px 3px 0 var(--book-edge),
+      -4px 4px 0 var(--book-line),
+      4px 4px 0 var(--book-line),
+      0 5px 0 2px var(--book-board),
+      0 10px 4px 2px rgb(var(--book-shade) / 0.25),
+      0 22px 28px -6px rgb(var(--book-shade) / 0.3),
+      0 48px 80px -20px rgb(var(--book-shade) / 0.4);
+  }
+  /* The frame only carries the colours down; the book casts the shadow. */
+  .book-stack {
+    box-shadow: none;
+  }
+  /* Closed, it is all board: the cover's own edge, and the spine's crease. */
+  .book-stack .book-cover {
+    box-shadow:
+      inset 0.5rem 0 0.75rem -0.5rem rgb(0 0 0 / 0.35),
+      inset 0 0 0 1px rgb(255 255 255 / 0.08),
+      0 2px 0 1px var(--book-board),
+      0 8px 0 2px var(--book-board),
+      0 12px 6px 0 rgb(var(--book-shade) / 0.22),
+      0 22px 28px -8px rgb(var(--book-shade) / 0.26),
+      0 44px 70px -24px rgb(var(--book-shade) / 0.34);
+  }
+  [data-theme="ink"] .book-stack,
+  [data-theme="ink"] .book-spread,
+  [data-theme="ink"] .book-cover {
+    --book-board: color-mix(in srgb, var(--page) 60%, #000);
+    --book-shade: 0 0 0;
+  }
   /* The gutter: each page darkens a little toward the fold. Ink is the dark
      on parchment, but light in ink mode, where the deeper page colour is the
      shadow instead. */
@@ -740,12 +786,57 @@ html .tr-pair[data-pick="KJV"] [data-tr="BSB"] {
   }
   .book-page-left {
     transform-origin: right center;
-    background: linear-gradient(to left, var(--fold), transparent 3rem);
+    background:
+      linear-gradient(
+        to left,
+        rgb(var(--book-shade) / 0.2),
+        rgb(var(--book-shade) / 0.07) 1.25rem,
+        transparent 6rem
+      ),
+      linear-gradient(
+        to right,
+        rgb(var(--book-shade) / 0.07),
+        transparent 1.5rem
+      ),
+      linear-gradient(to left, var(--fold), transparent 3rem);
   }
   .book-page-right {
     border-top: 0;
-    border-left: 1px solid var(--rule);
-    background: linear-gradient(to right, var(--fold), transparent 3rem);
+    border-left: 1px solid rgb(var(--book-shade) / 0.28);
+    background:
+      linear-gradient(
+        to right,
+        rgb(var(--book-shade) / 0.2),
+        rgb(var(--book-shade) / 0.07) 1.25rem,
+        transparent 6rem
+      ),
+      linear-gradient(
+        to left,
+        rgb(var(--book-shade) / 0.07),
+        transparent 1.5rem
+      ),
+      linear-gradient(to right, var(--fold), transparent 3rem);
+  }
+  .book-spread {
+    border-color: transparent;
+  }
+  /* Where the spine meets the desk, the shadow pools deepest. */
+  .book-stack::before {
+    content: "";
+    position: absolute;
+    left: 15%;
+    right: 15%;
+    bottom: -1.25rem;
+    height: 2.5rem;
+    z-index: -1;
+    border-radius: 50%;
+    background: radial-gradient(
+      closest-side,
+      rgb(var(--book-shade) / 0.35),
+      transparent
+    );
+    filter: blur(6px);
+    pointer-events: none;
   }
 }
 @keyframes book-page-in {
@@ -858,11 +949,14 @@ html .tr-pair[data-pick="KJV"] [data-tr="BSB"] {
     backface-visibility: hidden;
     animation: book-cover-open 700ms cubic-bezier(0.45, 0, 0.4, 1) both;
   }
+  /* The block of pages keeps its depth under the swinging cover; the left
+     side, shadow and all, unfolds out from the spine as its page lands. */
   .book-opening .book-spread {
     background: transparent;
     border-color: transparent;
-    box-shadow: none;
-    animation: book-open-slide 700ms cubic-bezier(0.45, 0, 0.4, 1) both;
+    animation:
+      book-open-slide 700ms cubic-bezier(0.45, 0, 0.4, 1) both,
+      book-open-reveal 700ms linear both;
   }
   .book-opening .book-page-left {
     transform-origin: right center;
@@ -876,8 +970,9 @@ html .tr-pair[data-pick="KJV"] [data-tr="BSB"] {
   .book-closing .book-spread {
     background: transparent;
     border-color: transparent;
-    box-shadow: none;
-    animation: book-close-slide 700ms cubic-bezier(0.45, 0, 0.4, 1) both;
+    animation:
+      book-close-slide 700ms cubic-bezier(0.45, 0, 0.4, 1) both,
+      book-close-reveal 700ms linear both;
   }
   .book-closing .book-page-left {
     transform-origin: right center;
@@ -923,6 +1018,30 @@ html .tr-pair[data-pick="KJV"] [data-tr="BSB"] {
   from {
     transform: translateX(50%) rotateY(-180deg);
     filter: brightness(0.7);
+  }
+}
+/* Clip the left half away, wide of the book so its shadow is kept. */
+@keyframes book-open-reveal {
+  0%,
+  50% {
+    clip-path: inset(-10rem -10rem -10rem 50%);
+    animation-timing-function: cubic-bezier(0.2, 0.6, 0.3, 1);
+  }
+  58%,
+  100% {
+    clip-path: inset(-10rem);
+  }
+}
+@keyframes book-close-reveal {
+  /* The leaf lifting toward the reader stays wider than its footprint. */
+  0%,
+  42% {
+    clip-path: inset(-10rem);
+    animation-timing-function: ease-in;
+  }
+  50%,
+  100% {
+    clip-path: inset(-10rem -10rem -10rem 50%);
   }
 }
 @keyframes book-close-slide {
