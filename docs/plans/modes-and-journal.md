@@ -74,6 +74,10 @@ Rob chose this on 2026-12-07.
 - **Scholar earns the seal: "you proved it."** It is a wax or clay seal
   (a bulla) in bronze, silver or gold, on today's tier rules.
 - **A book with both** shows the seal pressed over its stamp.
+- **One passport for both modes** (Rob liked the passport). Each book has a
+  page. Exploring the book stamps its page and mastering it seals the page,
+  so a Scholar who skipped exploring has a page with only the seal. Switching
+  modes never empties the passport.
 - **Visual design is Rob's call.** Nothing gets drawn until he describes or
   sketches it, or approves a proposal.
 
