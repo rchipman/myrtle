@@ -63,7 +63,7 @@ export function ReadPreview() {
 }
 
 /** A thread stitched across the shelf: one person or theme, book to book. */
-export function ThreadsPreview() {
+export function PathsPreview() {
   return (
     <Frame>
       <Spines faint />

@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { Lockup } from "@/components/myrtle/brand";
+import { Letterhead, MyrtleMarkSmall } from "@/components/myrtle/brand";
 import { ReadingSettings } from "@/components/myrtle/reading-settings";
 import { ThemeToggle } from "@/components/myrtle/theme-toggle";
 import type { JourneyData } from "@/lib/progress/hooks";
@@ -25,7 +25,11 @@ export function SiteHeader({ journey }: { journey: JourneyData }) {
         )}
       >
         <Link href="/" aria-label="Myrtle — home" className="rounded-md">
-          <Lockup markSize={40} taglineClassName="max-sm:hidden" />
+          <span className="inline-flex items-center gap-3">
+            <MyrtleMarkSmall size={40} />
+            {/* On phones the mark alone, which leaves room for My Journey. */}
+            <Letterhead className="max-md:hidden" />
+          </span>
         </Link>
         <nav
           aria-label="Main"
@@ -38,8 +42,7 @@ export function SiteHeader({ journey }: { journey: JourneyData }) {
         <div className="flex items-center gap-2 max-md:ml-auto">
           <JourneyBadge data={journey} compact className="md:hidden" />
           <ReadingSettings />
-          {/* On phones the theme is in the Aa panel, which leaves room for My Journey. */}
-          <ThemeToggle className="max-md:hidden" />
+          <ThemeToggle />
         </div>
       </div>
       <StoryRibbon />

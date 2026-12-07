@@ -259,6 +259,23 @@ export function Wordmark({
   );
 }
 
+/**
+ * The header's letterhead (Rob, 2026-12-06): the name in plain, upright
+ * serif capitals, set wide like a printed letterhead, over the tagline.
+ */
+export function Letterhead({ className }: { className?: string }) {
+  return (
+    <span className={cn("inline-flex flex-col leading-none", className)}>
+      <span className="font-reading text-[1.35rem] font-medium tracking-[0.24em] uppercase">
+        Myrtle
+      </span>
+      <span className="mt-[0.45em] font-reading text-[0.62rem] tracking-[0.22em] text-ink-muted uppercase">
+        A Tiny Forest Labs project
+      </span>
+    </span>
+  );
+}
+
 /** Mark + wordmark lockup. */
 export function Lockup({
   markSize = 56,

@@ -26,9 +26,10 @@ export const NAV = [
     blurb: "The story on a map, moving through time.",
   },
   {
-    href: "/threads",
-    label: "Threads",
-    blurb: "Journeys of people, themes, and the histories of places.",
+    href: "/paths",
+    label: "Paths",
+    blurb:
+      "Guided steps through the Bible, a few minutes each, with awards to earn.",
   },
   {
     href: "/beyond",

@@ -10,7 +10,7 @@ import { cn } from "@/lib/cn";
 const ICONS: Record<string, typeof BookOpen> = {
   "/read": BookOpen,
   "/atlas": Map,
-  "/threads": Spline,
+  "/paths": Spline,
   "/beyond": Compass,
 };
 

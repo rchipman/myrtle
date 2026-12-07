@@ -40,7 +40,7 @@ export function JourneyBadge({
             : undefined
       }
       className={cn(
-        "inline-flex min-h-11 items-center gap-2.5 rounded-pill border border-ink bg-ink text-on-ink shadow-raised transition duration-200 hover:bg-ink/85 hover:shadow-lift motion-reduce:transition-none",
+        "inline-flex min-h-11 items-center gap-2.5 rounded-pill border border-rule bg-surface-raised text-ink shadow-raised transition duration-200 hover:border-ink-muted hover:shadow-lift motion-reduce:transition-none",
         here && "outline-2 outline-offset-2 outline-rule-strong",
         compact ? "size-11 justify-center" : "py-1 pr-5 pl-1",
         className,
@@ -60,7 +60,7 @@ export function JourneyBadge({
       {compact ? null : s ? (
         <span aria-hidden className="flex flex-col leading-none">
           <span className="type-ui-label">{s.traveler}</span>
-          <span className="mt-0.5 font-ui text-[0.6875rem] tabular-nums opacity-75">
+          <span className="mt-0.5 font-ui text-[0.6875rem] text-ink-muted tabular-nums">
             {j.xp.total} XP
           </span>
         </span>

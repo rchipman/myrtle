@@ -8,13 +8,13 @@ import {
   BEYOND_SCENE_TITLE,
   BeyondPreview,
   ReadPreview,
-  ThreadsPreview,
+  PathsPreview,
 } from "./door-previews";
 
 const PREVIEWS: Record<string, { art: ReactNode; note?: string }> = {
   "/read": { art: <ReadPreview /> },
   "/atlas": { art: <AtlasPreview /> },
-  "/threads": { art: <ThreadsPreview /> },
+  "/paths": { art: <PathsPreview /> },
   "/beyond": {
     art: <BeyondPreview />,
     note: BEYOND_SCENE_TITLE && `Illustration · ${BEYOND_SCENE_TITLE}`,
