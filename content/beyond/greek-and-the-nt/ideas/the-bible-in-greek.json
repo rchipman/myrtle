@@ -1,0 +1,65 @@
+{
+  "id": "the-bible-in-greek",
+  "era": "greek-and-the-nt",
+  "order": 0,
+  "title": "The Bible in Greek",
+  "body": [
+    "After Alexander the Great, Greek became the shared language of the eastern Mediterranean. Many Jews now lived far from Judea, and a large community grew up in Alexandria, in Egypt. Their children spoke Greek, and few of them could read Hebrew.",
+    "A Jewish writing called the Letter of Aristeas tells how the books of Moses were put into Greek. King Ptolemy II wanted them for his library in Alexandria, it says, so the high priest in Jerusalem sent seventy-two elders, six from each tribe, to translate them. Many scholars doubt the story, but it gave the translation its name: the Septuagint, from the Latin for seventy.",
+    "Whatever the truth of the story, the five books of Moses were most likely put into Greek by Jews in Egypt, probably in Alexandria, in the third century BC. The other books followed, most of them in the second century BC.",
+    "The Septuagint became the Bible of Jews who spoke Greek, and then of the first Christians. When the New Testament quotes the Old, it often follows the Greek. An official from Ethiopia, riding home from Jerusalem, was reading Isaiah aloud when Philip met him on the road."
+  ],
+  "heads": [
+    "Seventy-two elders",
+    "What scholars agree on",
+    "The apostles' Bible"
+  ],
+  "deeper": [
+    "The Septuagint holds some books that are not in the Hebrew Bible, such as Tobit, Sirach and 1 and 2 Maccabees. These reached Christians with the Greek, and Catholic and Orthodox Bibles keep them today. Protestant Bibles follow the Hebrew list. A later step comes back to this.",
+    "Seventy or seventy-two? The Letter of Aristeas has seventy-two elders, and later writers rounded the number to seventy. Scholars still write the Septuagint's name as LXX, the Roman numeral for seventy."
+  ],
+  "quotes": [
+    {
+      "ref": "Acts 8:30",
+      "translation": "BSB",
+      "text": "So Philip ran up and heard the man reading Isaiah the prophet. “Do you understand what you are reading?” Philip asked."
+    }
+  ],
+  "claims": [
+    {
+      "text": "The Letter of Aristeas, a Jewish writing usually dated to the second century BC, tells of seventy-two translators sent from Jerusalem at the request of Ptolemy II; many scholars think the story is fictional.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-letter-of-aristeas", "wikipedia-septuagint"]
+    },
+    {
+      "text": "The five books of Moses were translated into Greek by Jews in Egypt, probably in or around Alexandria, in the mid- or late third century BC; most of the other books followed in the second century BC.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-septuagint"]
+    },
+    {
+      "text": "The Septuagint was the Bible of Greek-speaking Jews and of the early church, and the New Testament often quotes the Old Testament in its Greek form.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-septuagint"]
+    },
+    {
+      "text": "Philip heard an Ethiopian official reading Isaiah on the road from Jerusalem.",
+      "certainty": "scripture",
+      "refs": ["Acts 8:27-30"]
+    },
+    {
+      "text": "The Septuagint includes books not in the Hebrew Bible, which Catholic and Orthodox Bibles keep and Protestant Bibles do not.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-septuagint"]
+    }
+  ],
+  "tags": {
+    "passages": ["Acts 8:26-35"],
+    "places": ["egypt", "jerusalem"],
+    "themes": ["nations"]
+  },
+  "card": {
+    "summary": "Jews in Egypt put the books of Moses into Greek in the third century BC. The Septuagint became the Bible of the first Christians.",
+    "quote": 0
+  },
+  "status": "draft"
+}

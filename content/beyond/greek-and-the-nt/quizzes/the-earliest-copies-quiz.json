@@ -1,0 +1,40 @@
+{
+  "id": "the-earliest-copies-quiz",
+  "era": "greek-and-the-nt",
+  "idea": "the-earliest-copies",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Which book does the scrap called P52 come from?",
+      "choices": ["Genesis", "The Gospel of John", "Romans"],
+      "answer": 1,
+      "explanation": "P52 has a few lines of John 18 on each side.",
+      "page": 2
+    },
+    {
+      "id": "q2",
+      "prompt": "What does P46 contain?",
+      "choices": [
+        "Much of Paul's letters",
+        "The book of Revelation",
+        "The Dead Sea Scrolls"
+      ],
+      "answer": 0,
+      "explanation": "P46 is much of a codex of Paul's letters, with Hebrews among them.",
+      "page": 3
+    },
+    {
+      "id": "q3",
+      "prompt": "How do scholars find copyists' mistakes?",
+      "choices": [
+        "By comparing many copies",
+        "By finding the authors' first pages",
+        "By guessing"
+      ],
+      "answer": 0,
+      "explanation": "With thousands of Greek copies to compare, scholars can see where copyists slipped.",
+      "page": 4
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,37 @@
+{
+  "id": "the-gospels-written-down-quiz",
+  "era": "greek-and-the-nt",
+  "idea": "the-gospels-written-down",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "According to Luke, who handed down the things he wrote?",
+      "choices": [
+        "The eyewitnesses and servants of the word",
+        "The scribes in the temple",
+        "The Roman governor"
+      ],
+      "answer": 0,
+      "explanation": "Luke says they were handed down by the initial eyewitnesses and servants of the word (Luke 1:2).",
+      "ref": "Luke 1:2",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "Which Gospel do most scholars think was written first?",
+      "choices": ["Matthew", "Mark", "John"],
+      "answer": 1,
+      "explanation": "Most scholars think Mark came first and that Matthew and Luke used it.",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "Whose interpreter did Papias say Mark had been?",
+      "choices": ["Paul's", "Peter's", "John's"],
+      "answer": 1,
+      "explanation": "Papias said Mark had been Peter's interpreter, as Eusebius records.",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

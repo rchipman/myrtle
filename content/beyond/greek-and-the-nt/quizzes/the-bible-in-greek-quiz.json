@@ -1,0 +1,33 @@
+{
+  "id": "the-bible-in-greek-quiz",
+  "era": "greek-and-the-nt",
+  "idea": "the-bible-in-greek",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What does the name Septuagint mean?",
+      "choices": ["Seventy", "Greek book", "Alexandria"],
+      "answer": 0,
+      "explanation": "It comes from the Latin for seventy, after the story of seventy-two elders who made the translation.",
+      "page": 2
+    },
+    {
+      "id": "q2",
+      "prompt": "Which books were put into Greek first?",
+      "choices": ["The Psalms", "The five books of Moses", "The Prophets"],
+      "answer": 1,
+      "explanation": "The books of Moses were translated first, most likely in the third century BC.",
+      "page": 3
+    },
+    {
+      "id": "q3",
+      "prompt": "What was the Ethiopian official reading when Philip met him?",
+      "choices": ["Genesis", "Isaiah", "The Psalms"],
+      "answer": 1,
+      "explanation": "Philip heard the man reading Isaiah the prophet (Acts 8:30).",
+      "ref": "Acts 8:30",
+      "page": 4
+    }
+  ],
+  "status": "draft"
+}

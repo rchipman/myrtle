@@ -1,0 +1,87 @@
+{
+  "id": "letters-read-aloud",
+  "era": "greek-and-the-nt",
+  "order": 1,
+  "title": "Letters read aloud",
+  "body": [
+    "The oldest Christian writings we have are not Gospels but letters. Paul wrote to churches he had started, to answer their questions and to correct and encourage them. His first letter to the Thessalonians, written in about AD 50, is among the oldest books in the New Testament.",
+    "Paul often spoke his letters to a scribe, who wrote them down. At the end of Romans, the scribe, Tertius, adds a greeting of his own. Paul sometimes added the last lines in his own hand, so the church would know the letter was really his.",
+    "A letter was read aloud to the whole church when it met. Paul charged the Thessalonians to have his letter read to all of them. He told the Colossians to pass their letter on to the church in Laodicea, and to read the one he had sent there.",
+    "Churches copied the letters and shared them, and before long Paul's letters were gathered into one collection. Another New Testament letter already speaks of \"all his letters\", and sets them beside \"the rest of the Scriptures\"."
+  ],
+  "heads": [
+    "Written down by a scribe",
+    "Read to the whole church",
+    "Gathered and kept"
+  ],
+  "deeper": [
+    "Thirteen letters in the New Testament carry Paul's name. Nearly all scholars accept at least seven as his: Romans, 1 and 2 Corinthians, Galatians, Philippians, 1 Thessalonians and Philemon. Whether he wrote the other six, or followers wrote them in his name, is debated.",
+    "The letter from Laodicea that Paul mentions is usually thought to be lost. Some, from the early church to today, think it is a letter we already have, perhaps Ephesians, passed from church to church."
+  ],
+  "quotes": [
+    {
+      "ref": "Col 4:16",
+      "translation": "BSB",
+      "text": "After this letter has been read among you, make sure that it is also read in the church of the Laodiceans, and that you in turn read the letter from Laodicea."
+    },
+    {
+      "ref": "2 Pet 3:16",
+      "translation": "BSB",
+      "text": "He writes this way in all his letters, speaking in them about such matters. Some parts of his letters are hard to understand, which ignorant and unstable people distort, as they do the rest of the Scriptures, to their own destruction."
+    }
+  ],
+  "claims": [
+    {
+      "text": "1 Thessalonians is usually dated around AD 49 to 51, which makes it one of the earliest surviving Christian writings.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-first-thessalonians", "wikipedia-pauline-epistles"]
+    },
+    {
+      "text": "Paul used a scribe: Tertius wrote down Romans, and Paul wrote some closing lines in his own hand.",
+      "certainty": "scripture",
+      "refs": ["Rom 16:22", "Gal 6:11", "2 Thess 3:17"]
+    },
+    {
+      "text": "Paul asked for his letters to be read to the whole church and passed between churches.",
+      "certainty": "scripture",
+      "refs": ["1 Thess 5:27", "Col 4:16"]
+    },
+    {
+      "text": "2 Peter speaks of Paul's letters as a group and sets them beside the rest of the Scriptures.",
+      "certainty": "scripture",
+      "refs": ["2 Pet 3:15-16"]
+    },
+    {
+      "text": "Seven of the thirteen letters that carry Paul's name are accepted as his by nearly all scholars; whether he wrote the other six is debated.",
+      "certainty": "debated",
+      "sources": ["wikipedia-authorship-of-the-pauline-epistles"],
+      "positions": [
+        {
+          "label": "All thirteen",
+          "text": "Paul wrote all thirteen, some with the help of a scribe, which can explain differences in style.",
+          "sources": ["wikipedia-authorship-of-the-pauline-epistles"]
+        },
+        {
+          "label": "Seven, and others in his name",
+          "text": "Paul wrote seven, and followers wrote some or all of the other six in his name.",
+          "sources": ["wikipedia-authorship-of-the-pauline-epistles"]
+        }
+      ]
+    },
+    {
+      "text": "The letter from Laodicea is generally regarded as lost; some ancient and modern writers think it is another of Paul's letters, most often Ephesians.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-epistle-to-the-laodiceans"]
+    }
+  ],
+  "tags": {
+    "passages": ["Col 4:16", "1 Thess 5:27", "Rom 16:22"],
+    "people": ["paul", "tertius"],
+    "themes": ["faith"]
+  },
+  "card": {
+    "summary": "Paul's letters, spoken to a scribe and read aloud to whole churches, are the oldest Christian writings we have.",
+    "quote": 0
+  },
+  "status": "draft"
+}

@@ -1,0 +1,95 @@
+{
+  "id": "the-gospels-written-down",
+  "era": "greek-and-the-nt",
+  "order": 2,
+  "title": "The Gospels written down",
+  "body": [
+    "For years after Jesus rose, his followers told what he had said and done. They preached it, taught it to new believers and repeated it when they met. Luke says they came down from those who were eyewitnesses from the start.",
+    "Then the stories were written down. Most scholars think Mark came first, and that Matthew and Luke both used it. Most date the four Gospels between about AD 65 and about AD 100, with John last, though some date them earlier.",
+    "In about AD 110, a bishop named Papias passed on what an elder had told him: that Mark had been Peter's interpreter, and wrote down what Peter remembered of the Lord's words and deeds. Papias's books are lost. We have these words because the historian Eusebius copied them, about two hundred years later.",
+    "The Gospel writers chose what to tell. John says that Jesus did many other signs \"which are not written in this book\", and that these were written so that readers might believe and have life."
+  ],
+  "heads": ["Four books", "Mark and Peter", "Chosen to be believed"],
+  "deeper": [
+    "Matthew, Mark and Luke tell many of the same stories, often in the same order and in the same words. They are called the Synoptic Gospels, from the Greek for \"seen together\". John goes his own way.",
+    "The Gospels do not name their authors in their text. The names come from the early church. Many scholars question some of these traditions, and many others defend them."
+  ],
+  "quotes": [
+    {
+      "ref": "Luke 1:3",
+      "translation": "BSB",
+      "text": "Therefore, having carefully investigated everything from the beginning, it seemed good also to me to write an orderly account for you, most excellent Theophilus,"
+    },
+    {
+      "kind": "writing",
+      "text": "Mark, having become the interpreter of Peter, wrote down accurately, though not in order, whatsoever he remembered of the things said or done by Christ.",
+      "who": "Papias, as quoted by Eusebius",
+      "work": "Church History",
+      "at": "3.39.15",
+      "source": "wikisource-mcgiffert-eusebius-3-39"
+    },
+    {
+      "ref": "John 20:31",
+      "translation": "BSB",
+      "text": "But these are written so that you may believe that Jesus is the Christ, the Son of God, and that by believing you may have life in His name."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Luke writes that the things he tells were handed down by eyewitnesses, and that he investigated them carefully before writing.",
+      "certainty": "scripture",
+      "refs": ["Luke 1:1-4"]
+    },
+    {
+      "text": "Most scholars hold that Mark was written first and used by Matthew and Luke.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-marcan-priority", "wikipedia-synoptic-gospels"]
+    },
+    {
+      "text": "When the Gospels were written is debated.",
+      "certainty": "debated",
+      "sources": ["wikipedia-gospel"],
+      "positions": [
+        {
+          "label": "AD 65 to 100",
+          "text": "Most scholars date the four Gospels between about AD 65 and 100, with Mark first and John last.",
+          "sources": ["wikipedia-gospel"]
+        },
+        {
+          "label": "Earlier",
+          "text": "Some scholars date some or all of them before the fall of Jerusalem in AD 70.",
+          "sources": ["wikipedia-gospel"]
+        }
+      ]
+    },
+    {
+      "text": "Papias, writing around AD 110, said that Mark had been Peter's interpreter; his words survive because Eusebius quoted them in his Church History in the fourth century.",
+      "certainty": "consensus",
+      "sources": [
+        "wikipedia-papias",
+        "wikipedia-ecclesiastical-history",
+        "wikisource-mcgiffert-eusebius-3-39"
+      ]
+    },
+    {
+      "text": "John says that Jesus did many signs not written in his book, and that these were written so that readers may believe.",
+      "certainty": "scripture",
+      "refs": ["John 20:30-31"]
+    },
+    {
+      "text": "The Gospels do not name their authors; the names come from early church tradition, which scholars weigh differently.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-gospel"]
+    }
+  ],
+  "tags": {
+    "passages": ["Luke 1:1-4", "John 20:30-31"],
+    "people": ["peter", "john-mark"],
+    "themes": ["discipleship"]
+  },
+  "card": {
+    "summary": "Told for years by those who had seen Jesus, the stories were written down in four Gospels, Mark's probably first.",
+    "quote": 2
+  },
+  "status": "draft"
+}

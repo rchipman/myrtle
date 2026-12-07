@@ -1,0 +1,45 @@
+{
+  "id": "from-scroll-to-book-quiz",
+  "era": "greek-and-the-nt",
+  "idea": "from-scroll-to-book",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What is a codex?",
+      "choices": [
+        "A rolled-up strip of papyrus",
+        "Sheets folded and sewn at one edge, with pages to turn",
+        "A clay tablet"
+      ],
+      "answer": 1,
+      "explanation": "A codex is a book with pages, like ours.",
+      "page": 2
+    },
+    {
+      "id": "q2",
+      "prompt": "What did Paul ask Timothy to bring?",
+      "choices": [
+        "His scrolls, especially the parchments",
+        "A new pen",
+        "The temple lampstand"
+      ],
+      "answer": 0,
+      "explanation": "\"Bring the cloak … and my scrolls, especially the parchments\" (2 Timothy 4:13).",
+      "ref": "2 Tim 4:13",
+      "page": 1
+    },
+    {
+      "id": "q3",
+      "prompt": "Which is one reason a codex suited Christians?",
+      "choices": [
+        "It could only hold one short book",
+        "It held more, so several books fit in one",
+        "It could not be copied"
+      ],
+      "answer": 1,
+      "explanation": "A codex holds more than a scroll, so all four Gospels could fit in one book.",
+      "page": 4
+    }
+  ],
+  "status": "draft"
+}

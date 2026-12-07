@@ -1,0 +1,75 @@
+{
+  "id": "the-earliest-copies",
+  "era": "greek-and-the-nt",
+  "order": 4,
+  "title": "The earliest copies",
+  "body": [
+    "None of the New Testament's first pages, written by the authors or their scribes, has survived. Papyrus wears out and is easily lost. What we have are copies of copies, and some of them are very old.",
+    "Among papyri bought in Egypt in 1920 for the John Rylands Library in Manchester was a scrap about the size of a credit card. It has a few lines of John 18 on each side, where Jesus stands before Pilate. Known as P52, it is usually counted as the oldest piece of the New Testament we have, though its date is debated: most estimates fall between about AD 100 and about AD 175.",
+    "From about AD 200 comes P46, much of a papyrus codex of Paul's letters, with Hebrews among them. Its leaves are now kept in Dublin and in Michigan.",
+    "Later came whole Bibles, such as Codex Sinaiticus and Codex Vaticanus, both from the fourth century. With thousands of Greek copies to compare, scholars can see where copyists slipped and work back toward what was first written."
+  ],
+  "heads": ["A scrap of John", "A book of Paul's letters", "Copies to compare"],
+  "deeper": [
+    "Copies differ in many small ways: spelling, word order, a word left out or written twice. Most are easy to spot. A few are longer, such as the end of Mark and the story of the woman caught in adultery, and many Bibles note that the oldest copies do not have them."
+  ],
+  "quotes": [
+    {
+      "ref": "John 18:37",
+      "translation": "BSB",
+      "text": "“Then You are a king!” Pilate said. “You say that I am a king,” Jesus answered. “For this reason I was born and have come into the world, to testify to the truth. Everyone who belongs to the truth listens to My voice.”"
+    },
+    {
+      "ref": "John 18:38",
+      "translation": "BSB",
+      "text": "“What is truth?” Pilate asked. And having said this, he went out again to the Jews and told them, “I find no basis for a charge against Him."
+    }
+  ],
+  "claims": [
+    {
+      "text": "P52, a papyrus fragment in the John Rylands Library, has parts of John 18:31–33 on one side and 18:37–38 on the other. It is generally accepted as the earliest surviving piece of the New Testament, but its date is debated.",
+      "certainty": "debated",
+      "sources": ["wikipedia-rylands-p52"],
+      "positions": [
+        {
+          "label": "Early",
+          "text": "Its first editor dated it to AD 100 to 150.",
+          "sources": ["wikipedia-rylands-p52"]
+        },
+        {
+          "label": "Later",
+          "text": "A recent study dates it to AD 125 to 175, and a few scholars allow later still.",
+          "sources": ["wikipedia-rylands-p52"]
+        }
+      ]
+    },
+    {
+      "text": "P46, dated to about AD 175 to 225, holds much of Paul's letters and Hebrews; its leaves are in the Chester Beatty collection and at the University of Michigan.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-papyrus-46"]
+    },
+    {
+      "text": "Codex Sinaiticus and Codex Vaticanus are fourth-century Greek Bibles.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-codex-sinaiticus", "wikipedia-codex-vaticanus"]
+    },
+    {
+      "text": "Copyists made changes, mostly small ones such as words left out, repeated or rearranged, which scholars find by comparing manuscripts.",
+      "certainty": "consensus",
+      "sources": [
+        "wikipedia-textual-variants-nt",
+        "wikipedia-biblical-manuscript"
+      ]
+    }
+  ],
+  "tags": {
+    "passages": ["John 18:31-38"],
+    "people": ["pontius-pilate", "jesus"],
+    "themes": ["faith"]
+  },
+  "card": {
+    "summary": "A scrap of John the size of a credit card, and a book of Paul's letters from about AD 200, are among the oldest copies we have.",
+    "quote": 1
+  },
+  "status": "draft"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "letters-read-aloud-quiz",
+  "era": "greek-and-the-nt",
+  "idea": "letters-read-aloud",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Who wrote down Paul's letter to the Romans?",
+      "choices": ["Timothy", "Tertius", "Luke"],
+      "answer": 1,
+      "explanation": "Tertius sends his own greeting as the one who wrote the letter down (Romans 16:22).",
+      "ref": "Rom 16:22",
+      "page": 2
+    },
+    {
+      "id": "q2",
+      "prompt": "What did Paul ask the Colossians to do with his letter?",
+      "choices": [
+        "Keep it secret",
+        "Read it, then pass it on to the church in Laodicea",
+        "Send it back to him"
+      ],
+      "answer": 1,
+      "explanation": "He asked that it also be read in the church of the Laodiceans (Colossians 4:16).",
+      "ref": "Col 4:16",
+      "page": 3
+    },
+    {
+      "id": "q3",
+      "prompt": "Which is among the oldest books of the New Testament?",
+      "choices": ["Revelation", "1 Thessalonians", "The Gospel of John"],
+      "answer": 1,
+      "explanation": "Paul's first letter to the Thessalonians was written in about AD 50.",
+      "page": 1
+    }
+  ],
+  "status": "draft"
+}

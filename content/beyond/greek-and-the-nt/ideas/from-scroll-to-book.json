@@ -1,0 +1,72 @@
+{
+  "id": "from-scroll-to-book",
+  "era": "greek-and-the-nt",
+  "order": 3,
+  "title": "From scroll to book",
+  "body": [
+    "In the ancient world a book was usually a scroll: a long strip of papyrus or parchment, rolled up, and read by unrolling it from one hand to the other. Near the end of his life Paul asked Timothy to bring \"my scrolls, especially the parchments.\"",
+    "There was another kind of book, the codex: sheets folded and sewn at one edge, with pages to turn, like the books we read today. In the first century AD the Roman poet Martial praised it as handy to carry.",
+    "Christians took to the codex early, and used it for their Scriptures almost every time, while most other books were still scrolls. By the early second century it seems to have been the form they liked best.",
+    "No one knows for sure why. A codex holds more than a scroll, so all four Gospels or all of Paul's letters could fit in one book. It is easy to carry and easy to find a passage in. Some think Christians also wanted books that looked different. By about AD 300 codices were as common as scrolls, and by the sixth century scrolls had all but gone."
+  ],
+  "heads": ["A book with pages", "The Christians' choice", "Why the codex?"],
+  "deeper": [
+    "Christians did not invent the codex, and they were not the only ones to use it. How much they did to spread it is still debated."
+  ],
+  "quotes": [
+    {
+      "ref": "2 Tim 4:13",
+      "translation": "BSB",
+      "text": "When you come, bring the cloak that I left with Carpus at Troas, and my scrolls, especially the parchments."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Paul asked Timothy to bring his scrolls and parchments.",
+      "certainty": "scripture",
+      "refs": ["2 Tim 4:13"]
+    },
+    {
+      "text": "The codex is first described in the first century AD, when the Roman poet Martial praised how convenient it was.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-codex"]
+    },
+    {
+      "text": "By the early second century there is evidence that the codex, usually of papyrus, was the format Christians preferred.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-codex"]
+    },
+    {
+      "text": "Why Christians preferred the codex, and how much they did to spread it, is debated.",
+      "certainty": "debated",
+      "sources": ["wikipedia-codex"],
+      "positions": [
+        {
+          "label": "Practical",
+          "text": "A codex held more, was easy to carry and made it easy to find a passage.",
+          "sources": ["wikipedia-codex"]
+        },
+        {
+          "label": "Setting apart",
+          "text": "Christians may have used the codex partly to set their books apart from Jewish scrolls.",
+          "sources": ["wikipedia-codex"]
+        }
+      ]
+    },
+    {
+      "text": "The codex drew level with the scroll around AD 300 and had replaced it by the sixth century.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-codex"]
+    }
+  ],
+  "tags": {
+    "passages": ["2 Tim 4:13"],
+    "people": ["paul"],
+    "themes": ["discipleship"]
+  },
+  "card": {
+    "summary": "Christians took early to the codex, the book with pages, while most of the world still read scrolls.",
+    "quote": 0
+  },
+  "status": "draft"
+}
