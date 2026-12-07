@@ -22,10 +22,24 @@
         }
       ]
     },
+    "setting": {
+      "text": "The whole book takes place at Mount Sinai, in the year after Israel left Egypt. God speaks to Moses from the newly built Tent of Meeting, and the people do not move on until Numbers.",
+      "certainty": "scripture",
+      "refs": ["Lev 1:1", "Lev 27:34", "Exod 40:17"]
+    },
     "date": {
       "text": "Most scholars think Leviticus reached its present form in the Persian period (538 to 332 BC), though this is disputed.",
       "certainty": "consensus",
       "sources": ["wikipedia-book-of-leviticus"]
+    },
+    "manuscripts": {
+      "text": "The Dead Sea Scrolls include fragments of seventeen copies of Leviticus, from the last three centuries BC. The Greek Septuagint translation was made in about the 3rd century BC. The oldest complete Hebrew text is in the Leningrad Codex, copied in AD 1008.",
+      "certainty": "consensus",
+      "sources": [
+        "wikipedia-book-of-leviticus",
+        "wikipedia-septuagint",
+        "wikipedia-leningrad-codex"
+      ]
     }
   },
   "storyPlace": "exodus",
@@ -35,32 +49,36 @@
       "id": "offerings-and-priests",
       "title": "Offerings and priests",
       "range": "Lev 1-10",
-      "summary": "The sacrifices, and the ordaining of Aaron and his sons."
+      "summary": "The sacrifices, and the ordaining of Aaron and his sons.",
+      "era": "exodus"
     },
     {
       "id": "clean-and-unclean",
       "title": "Clean and unclean",
       "range": "Lev 11-15",
-      "summary": "Food, sickness and purity in daily life."
+      "summary": "Food, sickness and purity in daily life.",
+      "era": "exodus"
     },
     {
       "id": "day-of-atonement",
       "title": "The Day of Atonement",
       "range": "Lev 16",
-      "summary": "Once a year the high priest enters the Most Holy Place for the whole people."
+      "summary": "Once a year the high priest enters the Most Holy Place for the whole people.",
+      "era": "exodus"
     },
     {
       "id": "be-holy",
       "title": "Be holy",
       "range": "Lev 17-27",
-      "summary": "Holiness in worship, family, justice and the yearly feasts."
+      "summary": "Holiness in worship, family, justice and the yearly feasts.",
+      "era": "exodus"
     }
   ],
   "tags": {
     "passages": ["Lev 1-27"],
-    "people": ["moses"],
-    "places": [],
-    "themes": ["law", "forgiveness", "sin"]
+    "people": ["moses", "aaron"],
+    "places": ["mount-sinai"],
+    "themes": ["law", "forgiveness", "sin", "love"]
   },
   "status": "draft"
 }

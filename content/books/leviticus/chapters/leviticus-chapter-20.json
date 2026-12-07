@@ -1,0 +1,37 @@
+{
+  "id": "leviticus-chapter-20",
+  "book": "leviticus",
+  "chapter": 20,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What god does this chapter forbid giving children to?",
+      "choices": ["Baal", "Dagon", "Molech", "Asherah"],
+      "answer": 2,
+      "explanation": "Anyone who gives any of his children to Molech must be put to death.",
+      "ref": "Lev 20:2"
+    },
+    {
+      "id": "q2",
+      "prompt": "Whom does the chapter warn against turning to?",
+      "choices": ["Priests", "Elders", "Prophets", "Mediums and spiritists"],
+      "answer": 3,
+      "explanation": "If a person turns to mediums or spiritists, I will set My face against that person.",
+      "ref": "Lev 20:6"
+    },
+    {
+      "id": "q3",
+      "prompt": "Why has God set Israel apart from the nations?",
+      "choices": [
+        "To be his own",
+        "To rule over them",
+        "To be rich",
+        "To build cities"
+      ],
+      "answer": 0,
+      "explanation": "I have set you apart from the nations to be My own.",
+      "ref": "Lev 20:26"
+    }
+  ],
+  "status": "draft"
+}

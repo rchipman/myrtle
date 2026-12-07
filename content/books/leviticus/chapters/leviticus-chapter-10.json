@@ -1,0 +1,42 @@
+{
+  "id": "leviticus-chapter-10",
+  "book": "leviticus",
+  "chapter": 10,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Who offered unauthorized fire before the LORD?",
+      "choices": [
+        "Eleazar and Ithamar",
+        "Moses and Aaron",
+        "Nadab and Abihu",
+        "Korah and Dathan"
+      ],
+      "answer": 2,
+      "explanation": "Aaron's sons Nadab and Abihu offered unauthorized fire before the LORD.",
+      "ref": "Lev 10:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "What did Aaron do when Moses spoke to him?",
+      "choices": [
+        "He wept loudly",
+        "He remained silent",
+        "He argued",
+        "He left the camp"
+      ],
+      "answer": 1,
+      "explanation": "But Aaron remained silent.",
+      "ref": "Lev 10:3"
+    },
+    {
+      "id": "q3",
+      "prompt": "What must priests not drink when they enter the tent?",
+      "choices": ["Wine or strong drink", "Water", "Milk", "Anything at all"],
+      "answer": 0,
+      "explanation": "You and your sons are not to drink wine or strong drink when you enter the Tent of Meeting.",
+      "ref": "Lev 10:9"
+    }
+  ],
+  "status": "draft"
+}

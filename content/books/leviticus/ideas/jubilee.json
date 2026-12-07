@@ -1,0 +1,93 @@
+{
+  "id": "jubilee",
+  "book": "leviticus",
+  "arc": "be-holy",
+  "order": 5,
+  "title": "The Jubilee",
+  "body": [
+    "Leviticus 25 gives the land a Sabbath. Every seventh year, fields are not to be sown or vineyards pruned. The land rests, and what grows on its own is food for everyone.",
+    "After seven of those cycles comes the fiftieth year, the **Jubilee**. A ram's horn sounds on the Day of Atonement and liberty is proclaimed in the land. Family land that was sold goes back to its owners, and Israelites who sold themselves into service go free.",
+    "God gives the reason: the land is mine, and you are only foreigners and tenants with me."
+  ],
+  "heads": ["The fiftieth year", "The land is mine"],
+  "verses": ["Lev 25:2-4", "Lev 25:9-10", "Lev 25:23"],
+  "deeper": [
+    "The Liberty Bell in Philadelphia carries the words of Leviticus 25:10, a call to proclaim liberty throughout all the land. Abolitionists who wanted to end slavery gave it the name Liberty Bell.",
+    "In Nazareth Jesus reads from Isaiah about proclaiming liberty to captives and the year of the LORD's favor. Many readers hear the Jubilee in those words.",
+    "Whether the Jubilee was ever kept across the whole nation is debated. Rabbinic Judaism says its rules have not been in force for many centuries, though the seventh-year rest is still kept by many religious Jews in Israel."
+  ],
+  "quotes": [
+    {
+      "ref": "Lev 25:10",
+      "translation": "BSB",
+      "text": "So you are to consecrate the fiftieth year and proclaim liberty in the land for all its inhabitants. It shall be your Jubilee, when each of you is to return to his property and to his clan.",
+      "speech": [
+        {
+          "who": "god",
+          "text": "So you are to consecrate the fiftieth year and proclaim liberty in the land for all its inhabitants. It shall be your Jubilee, when each of you is to return to his property and to his clan."
+        }
+      ]
+    },
+    {
+      "ref": "Lev 25:23",
+      "translation": "BSB",
+      "text": "The land must not be sold permanently, because it is Mine, and you are but foreigners and residents with Me.",
+      "speech": [
+        {
+          "who": "god",
+          "text": "The land must not be sold permanently, because it is Mine, and you are but foreigners and residents with Me."
+        }
+      ]
+    }
+  ],
+  "whereToRead": ["Lev 25:1-55", "Luke 4:16-21"],
+  "claims": [
+    {
+      "text": "Every seventh year the land was to rest.",
+      "certainty": "scripture",
+      "refs": ["Lev 25:1-7"]
+    },
+    {
+      "text": "In the fiftieth year, the Jubilee, liberty was proclaimed and each person returned to his property and clan.",
+      "certainty": "scripture",
+      "refs": ["Lev 25:8-13"]
+    },
+    {
+      "text": "The land could not be sold permanently, because it belonged to the LORD.",
+      "certainty": "scripture",
+      "refs": ["Lev 25:23"]
+    },
+    {
+      "text": "The Liberty Bell in Philadelphia, cast in the 1750s, bears the words of Leviticus 25:10, a call to proclaim liberty throughout all the land to all its inhabitants.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-liberty-bell"]
+    },
+    {
+      "text": "Whether the Jubilee was ever kept across the whole nation is an open question.",
+      "certainty": "debated",
+      "sources": ["wikipedia-jubilee-biblical"],
+      "positions": [
+        {
+          "label": "A real practice",
+          "text": "Some point out that ancient Near Eastern kings regularly cancelled debts, so a law like this fits its world.",
+          "sources": ["wikipedia-jubilee-biblical"]
+        },
+        {
+          "label": "Never fully kept",
+          "text": "Others doubt it was practical or ever put into effect nationwide, and its rules have not been kept for many centuries.",
+          "sources": ["wikipedia-jubilee-biblical"]
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "passages": ["Lev 25:1-55"],
+    "people": ["jesus"],
+    "themes": ["redemption", "law"]
+  },
+  "card": {
+    "summary": "Every fiftieth year a horn sounds, liberty is proclaimed, and family land goes home. The land is the LORD's.",
+    "quote": 0
+  },
+  "status": "draft"
+}

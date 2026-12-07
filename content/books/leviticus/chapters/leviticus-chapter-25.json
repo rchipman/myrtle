@@ -1,0 +1,42 @@
+{
+  "id": "leviticus-chapter-25",
+  "book": "leviticus",
+  "chapter": 25,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What happens every seventh year?",
+      "choices": [
+        "All debts double",
+        "A new king is crowned",
+        "The people move camp",
+        "The land has a Sabbath rest"
+      ],
+      "answer": 3,
+      "explanation": "In the seventh year there shall be a Sabbath of complete rest for the land.",
+      "ref": "Lev 25:4"
+    },
+    {
+      "id": "q2",
+      "prompt": "What is proclaimed in the fiftieth year?",
+      "choices": [
+        "Liberty in the land for all its inhabitants",
+        "War on Canaan",
+        "A new law",
+        "A census"
+      ],
+      "answer": 0,
+      "explanation": "Consecrate the fiftieth year and proclaim liberty in the land for all its inhabitants.",
+      "ref": "Lev 25:10"
+    },
+    {
+      "id": "q3",
+      "prompt": "What must Israel not charge a poor brother?",
+      "choices": ["Rent", "Interest", "A tithe", "A temple tax"],
+      "answer": 1,
+      "explanation": "Do not take any interest or profit from him.",
+      "ref": "Lev 25:36"
+    }
+  ],
+  "status": "draft"
+}

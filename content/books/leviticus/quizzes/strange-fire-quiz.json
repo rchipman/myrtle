@@ -1,0 +1,50 @@
+{
+  "id": "strange-fire-quiz",
+  "idea": "strange-fire",
+  "book": "leviticus",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What did Nadab and Abihu do wrong?",
+      "choices": [
+        "Ate the sin offering",
+        "Touched the ark",
+        "Offered unauthorized fire the LORD had not commanded",
+        "Worshiped the golden calf"
+      ],
+      "answer": 2,
+      "explanation": "They offered unauthorized fire before the LORD, contrary to his command.",
+      "ref": "Lev 10:1",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "How did Aaron respond when Moses explained their deaths?",
+      "choices": [
+        "He tore his robe and wept",
+        "He argued with Moses",
+        "He remained silent",
+        "He left the camp"
+      ],
+      "answer": 2,
+      "explanation": "Moses spoke, and Aaron remained silent.",
+      "ref": "Lev 10:3",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "What did God forbid priests to do before entering the tent?",
+      "choices": [
+        "Eat bread",
+        "Speak to the people",
+        "Drink wine or strong drink",
+        "Wear linen"
+      ],
+      "answer": 2,
+      "explanation": "God told Aaron that he and his sons must not drink wine or strong drink when they enter the Tent of Meeting.",
+      "ref": "Lev 10:9",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

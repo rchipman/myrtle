@@ -1,0 +1,59 @@
+{
+  "id": "appointed-feasts-quiz",
+  "idea": "appointed-feasts",
+  "book": "leviticus",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What does Leviticus 23 list first?",
+      "choices": [
+        "The weekly Sabbath",
+        "The Day of Atonement",
+        "Passover",
+        "The Feast of Booths"
+      ],
+      "answer": 0,
+      "explanation": "Before the yearly feasts, the chapter gives the Sabbath, a day of complete rest.",
+      "ref": "Lev 23:3",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "How many days did Israel live in booths?",
+      "choices": ["Three", "Seven", "Forty", "One"],
+      "answer": 1,
+      "explanation": "All native Israelites were to dwell in booths for seven days.",
+      "ref": "Lev 23:42",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "Why did Israel live in booths?",
+      "choices": [
+        "Because their houses were being cleaned",
+        "To remember that God housed them in booths after Egypt",
+        "To prepare for war",
+        "To mourn Aaron's sons"
+      ],
+      "answer": 1,
+      "explanation": "So that their descendants would know that God made Israel dwell in booths when he brought them out of Egypt.",
+      "ref": "Lev 23:43",
+      "page": 2
+    },
+    {
+      "id": "q4",
+      "prompt": "Which feast was the Holy Spirit poured out on in Acts?",
+      "choices": [
+        "The Feast of Booths",
+        "The Day of Atonement",
+        "Pentecost, the Feast of Weeks",
+        "The Feast of Trumpets"
+      ],
+      "answer": 2,
+      "explanation": "The Spirit came when the day of Pentecost arrived.",
+      "ref": "Acts 2:1-4",
+      "page": 1
+    }
+  ],
+  "status": "draft"
+}

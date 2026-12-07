@@ -1,0 +1,47 @@
+{
+  "id": "leviticus-chapter-9",
+  "book": "leviticus",
+  "chapter": 9,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "On which day did Aaron begin to offer sacrifices?",
+      "choices": [
+        "The first day",
+        "The seventh day",
+        "The eighth day",
+        "The fortieth day"
+      ],
+      "answer": 2,
+      "explanation": "On the eighth day Moses summoned Aaron and his sons and the elders of Israel.",
+      "ref": "Lev 9:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "What did Aaron do after making the offerings?",
+      "choices": [
+        "Went up the mountain",
+        "Washed the altar",
+        "Lifted his hands and blessed the people",
+        "Sang a song"
+      ],
+      "answer": 2,
+      "explanation": "Aaron lifted up his hands toward the people and blessed them.",
+      "ref": "Lev 9:22"
+    },
+    {
+      "id": "q3",
+      "prompt": "How did the people respond to the fire from the LORD?",
+      "choices": [
+        "They ran away",
+        "They shouted for joy and fell facedown",
+        "They built a calf",
+        "They were silent"
+      ],
+      "answer": 1,
+      "explanation": "When the people saw it, they shouted for joy and fell facedown.",
+      "ref": "Lev 9:24"
+    }
+  ],
+  "status": "draft"
+}

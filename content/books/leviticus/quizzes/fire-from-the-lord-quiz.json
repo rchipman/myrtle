@@ -1,0 +1,59 @@
+{
+  "id": "fire-from-the-lord-quiz",
+  "idea": "fire-from-the-lord",
+  "book": "leviticus",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Where did Moses put blood on Aaron at his ordination?",
+      "choices": [
+        "On his forehead only",
+        "On his right ear, right thumb and right big toe",
+        "On his robe and turban",
+        "On both hands"
+      ],
+      "answer": 1,
+      "explanation": "Moses put the blood on Aaron's right earlobe, the thumb of his right hand and the big toe of his right foot.",
+      "ref": "Lev 8:23",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "How long did Aaron and his sons stay at the tent for their ordination?",
+      "choices": ["Three days", "Forty days", "One night", "Seven days"],
+      "answer": 3,
+      "explanation": "They were not to leave the entrance to the Tent of Meeting for seven days.",
+      "ref": "Lev 8:33",
+      "page": 1
+    },
+    {
+      "id": "q3",
+      "prompt": "What happened when the glory of the LORD appeared on the eighth day?",
+      "choices": [
+        "The tent was lifted up",
+        "Water poured from the altar",
+        "Fire came out and consumed the offering",
+        "A voice spoke from the cloud"
+      ],
+      "answer": 2,
+      "explanation": "Fire came out from the presence of the LORD and consumed the burnt offering, and the people fell facedown.",
+      "ref": "Lev 9:24",
+      "page": 2
+    },
+    {
+      "id": "q4",
+      "prompt": "What rule was given about the altar fire?",
+      "choices": [
+        "It must never go out",
+        "It was lit only on the Sabbath",
+        "Only Moses could light it",
+        "It burned only during feasts"
+      ],
+      "answer": 0,
+      "explanation": "The fire must be kept burning on the altar continually; it must not be put out.",
+      "ref": "Lev 6:13",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

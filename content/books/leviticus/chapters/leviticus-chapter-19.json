@@ -1,0 +1,47 @@
+{
+  "id": "leviticus-chapter-19",
+  "book": "leviticus",
+  "chapter": 19,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Why must Israel be holy?",
+      "choices": [
+        "To win wars",
+        "Because the LORD their God is holy",
+        "To be rich",
+        "Because the priests said so"
+      ],
+      "answer": 1,
+      "explanation": "Be holy, because I, the LORD your God, am holy.",
+      "ref": "Lev 19:2"
+    },
+    {
+      "id": "q2",
+      "prompt": "When must a hired worker be paid?",
+      "choices": [
+        "At the end of the year",
+        "When the harvest is in",
+        "The same day, not held overnight",
+        "Whenever is convenient"
+      ],
+      "answer": 2,
+      "explanation": "You must not withhold the wages of a hired hand until morning.",
+      "ref": "Lev 19:13"
+    },
+    {
+      "id": "q3",
+      "prompt": "How should Israel treat the foreigner living among them?",
+      "choices": [
+        "Love him as yourself",
+        "Send him away",
+        "Make him a slave",
+        "Charge him extra"
+      ],
+      "answer": 0,
+      "explanation": "You must love him as yourself, for you were foreigners in the land of Egypt.",
+      "ref": "Lev 19:34"
+    }
+  ],
+  "status": "draft"
+}

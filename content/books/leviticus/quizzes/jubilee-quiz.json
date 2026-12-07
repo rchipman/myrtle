@@ -1,0 +1,64 @@
+{
+  "id": "jubilee-quiz",
+  "idea": "jubilee",
+  "book": "leviticus",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What happened to the land every seventh year?",
+      "choices": [
+        "It was given to the priests",
+        "It was sold",
+        "It was burned",
+        "It rested and was not sown"
+      ],
+      "answer": 3,
+      "explanation": "In the seventh year the land was to have a Sabbath rest, with no sowing or pruning.",
+      "ref": "Lev 25:4",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "Which year was the Jubilee?",
+      "choices": [
+        "The seventh",
+        "The fortieth",
+        "The hundredth",
+        "The fiftieth"
+      ],
+      "answer": 3,
+      "explanation": "They were to consecrate the fiftieth year and proclaim liberty.",
+      "ref": "Lev 25:10",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "On which day was the Jubilee horn sounded?",
+      "choices": [
+        "Passover",
+        "The Day of Atonement",
+        "The first Sabbath of the year",
+        "The Feast of Booths"
+      ],
+      "answer": 1,
+      "explanation": "The ram's horn was to sound on the Day of Atonement.",
+      "ref": "Lev 25:9",
+      "page": 2
+    },
+    {
+      "id": "q4",
+      "prompt": "Why could the land not be sold permanently?",
+      "choices": [
+        "Because it was too poor",
+        "Because the land belongs to the LORD",
+        "Because Moses owned it",
+        "Because Egypt might take it"
+      ],
+      "answer": 1,
+      "explanation": "God says the land is his, and Israel are foreigners and tenants with him.",
+      "ref": "Lev 25:23",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

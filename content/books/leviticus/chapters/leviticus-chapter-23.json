@@ -1,0 +1,47 @@
+{
+  "id": "leviticus-chapter-23",
+  "book": "leviticus",
+  "chapter": 23,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Which day of the week is a Sabbath of complete rest?",
+      "choices": [
+        "The seventh day",
+        "The first day",
+        "The third day",
+        "The sixth day"
+      ],
+      "answer": 0,
+      "explanation": "The seventh day is a Sabbath of complete rest.",
+      "ref": "Lev 23:3"
+    },
+    {
+      "id": "q2",
+      "prompt": "When does Passover begin?",
+      "choices": [
+        "At twilight on the fourteenth day of the first month",
+        "On the tenth day of the seventh month",
+        "On the first day of the year",
+        "At the end of harvest"
+      ],
+      "answer": 0,
+      "explanation": "The LORD's Passover begins at twilight on the fourteenth day of the first month.",
+      "ref": "Lev 23:5"
+    },
+    {
+      "id": "q3",
+      "prompt": "Where did Israel live during the Feast of Booths?",
+      "choices": [
+        "In the tabernacle",
+        "In booths for seven days",
+        "In tents in Egypt",
+        "In their houses"
+      ],
+      "answer": 1,
+      "explanation": "You are to dwell in booths for seven days.",
+      "ref": "Lev 23:42"
+    }
+  ],
+  "status": "draft"
+}

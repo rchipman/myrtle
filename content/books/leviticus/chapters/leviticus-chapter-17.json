@@ -1,0 +1,47 @@
+{
+  "id": "leviticus-chapter-17",
+  "book": "leviticus",
+  "chapter": 17,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Where must animals be brought to be offered?",
+      "choices": [
+        "Any high hill",
+        "The open field",
+        "Their own homes",
+        "The entrance to the Tent of Meeting"
+      ],
+      "answer": 3,
+      "explanation": "He must bring it to the entrance to the Tent of Meeting.",
+      "ref": "Lev 17:4"
+    },
+    {
+      "id": "q2",
+      "prompt": "Why may no one eat blood?",
+      "choices": [
+        "Blood is poisonous",
+        "It belongs to the priests",
+        "It is for the feasts",
+        "The life of the flesh is in the blood"
+      ],
+      "answer": 3,
+      "explanation": "For the life of the flesh is in the blood.",
+      "ref": "Lev 17:11"
+    },
+    {
+      "id": "q3",
+      "prompt": "What must a hunter do with the blood of game?",
+      "choices": [
+        "Drink it",
+        "Bring it to the altar",
+        "Drain it and cover it with dirt",
+        "Pour it in the river"
+      ],
+      "answer": 2,
+      "explanation": "He must drain its blood and cover it with dirt.",
+      "ref": "Lev 17:13"
+    }
+  ],
+  "status": "draft"
+}

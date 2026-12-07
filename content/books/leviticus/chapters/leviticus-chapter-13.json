@@ -1,0 +1,37 @@
+{
+  "id": "leviticus-chapter-13",
+  "book": "leviticus",
+  "chapter": 13,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Who examines a person with a skin disease?",
+      "choices": ["The elders", "Moses", "The person's father", "The priest"],
+      "answer": 3,
+      "explanation": "He must be brought to Aaron the priest or one of his sons, the priests.",
+      "ref": "Lev 13:2"
+    },
+    {
+      "id": "q2",
+      "prompt": "What must a person with an unclean skin disease cry out?",
+      "choices": [
+        "Unclean, unclean!",
+        "Have mercy!",
+        "Make way!",
+        "Holy, holy!"
+      ],
+      "answer": 0,
+      "explanation": "He must cover his mouth and cry out, Unclean, unclean!",
+      "ref": "Lev 13:45"
+    },
+    {
+      "id": "q3",
+      "prompt": "What else could the priest examine for mildew in this chapter?",
+      "choices": ["Pottery", "Clothing", "Bread", "Coins"],
+      "answer": 1,
+      "explanation": "The chapter also covers mildew in wool or linen clothing.",
+      "ref": "Lev 13:47"
+    }
+  ],
+  "status": "draft"
+}

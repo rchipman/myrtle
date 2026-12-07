@@ -1,0 +1,42 @@
+{
+  "id": "leviticus-chapter-8",
+  "book": "leviticus",
+  "chapter": 8,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What does Moses do first to Aaron and his sons?",
+      "choices": [
+        "Cuts their hair",
+        "Washes them with water",
+        "Gives them swords",
+        "Sends them up the mountain"
+      ],
+      "answer": 1,
+      "explanation": "Moses presented Aaron and his sons and washed them with water.",
+      "ref": "Lev 8:6"
+    },
+    {
+      "id": "q2",
+      "prompt": "What does Moses pour on Aaron's head?",
+      "choices": [
+        "Anointing oil",
+        "Water from the Nile",
+        "Blood of the bull",
+        "Wine"
+      ],
+      "answer": 0,
+      "explanation": "He poured some of the anointing oil on Aaron's head and anointed him.",
+      "ref": "Lev 8:12"
+    },
+    {
+      "id": "q3",
+      "prompt": "How long did the ordination take?",
+      "choices": ["One day", "Seven days", "Forty days", "Three days"],
+      "answer": 1,
+      "explanation": "It will take seven days to ordain you.",
+      "ref": "Lev 8:33"
+    }
+  ],
+  "status": "draft"
+}

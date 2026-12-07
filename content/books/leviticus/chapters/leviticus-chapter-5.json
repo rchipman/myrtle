@@ -1,0 +1,47 @@
+{
+  "id": "leviticus-chapter-5",
+  "book": "leviticus",
+  "chapter": 5,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What must someone do before bringing a guilt offering for these sins?",
+      "choices": [
+        "Fast for a week",
+        "Confess the sin",
+        "Leave the camp",
+        "Pay the priest"
+      ],
+      "answer": 1,
+      "explanation": "When he incurs guilt in one of these ways, he must confess the sin he has committed.",
+      "ref": "Lev 5:5"
+    },
+    {
+      "id": "q2",
+      "prompt": "What may someone bring who cannot afford two birds?",
+      "choices": [
+        "Nothing at all",
+        "A cup of wine",
+        "A piece of silver",
+        "A tenth of an ephah of fine flour"
+      ],
+      "answer": 3,
+      "explanation": "If he cannot afford two turtledoves or pigeons, he may bring a tenth of an ephah of fine flour.",
+      "ref": "Lev 5:11"
+    },
+    {
+      "id": "q3",
+      "prompt": "What is added when someone has harmed a holy thing?",
+      "choices": [
+        "Double its value",
+        "A fifth of its value",
+        "Nothing",
+        "Seven times its value"
+      ],
+      "answer": 1,
+      "explanation": "He must make restitution by adding a fifth of its value.",
+      "ref": "Lev 5:16"
+    }
+  ],
+  "status": "draft"
+}

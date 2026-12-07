@@ -1,0 +1,42 @@
+{
+  "id": "leviticus-chapter-14",
+  "book": "leviticus",
+  "chapter": 14,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Where does the priest go to examine the healed person?",
+      "choices": [
+        "Into the Most Holy Place",
+        "To the river",
+        "To the person's tent",
+        "Outside the camp"
+      ],
+      "answer": 3,
+      "explanation": "The priest is to go outside the camp and examine him.",
+      "ref": "Lev 14:3"
+    },
+    {
+      "id": "q2",
+      "prompt": "What is done with the live bird?",
+      "choices": [
+        "It is released into the open field",
+        "It is burned",
+        "It is eaten",
+        "It is kept by the priest"
+      ],
+      "answer": 0,
+      "explanation": "The priest is to release the live bird into the open field.",
+      "ref": "Lev 14:7"
+    },
+    {
+      "id": "q3",
+      "prompt": "What else could have mildew in this chapter?",
+      "choices": ["A tent peg", "A plow", "The altar", "A house"],
+      "answer": 3,
+      "explanation": "The chapter gives laws for mildew in a house in the land of Canaan.",
+      "ref": "Lev 14:34"
+    }
+  ],
+  "status": "draft"
+}

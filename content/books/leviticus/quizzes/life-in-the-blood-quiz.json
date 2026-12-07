@@ -1,0 +1,50 @@
+{
+  "id": "life-in-the-blood-quiz",
+  "idea": "life-in-the-blood",
+  "book": "leviticus",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Where did Israel have to bring animals they sacrificed?",
+      "choices": [
+        "To any high place",
+        "To the river",
+        "To the entrance to the Tent of Meeting",
+        "To their own homes"
+      ],
+      "answer": 2,
+      "explanation": "They were to bring them to the LORD at the entrance to the Tent of Meeting.",
+      "ref": "Lev 17:4-5",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "Why may Israel not eat blood?",
+      "choices": [
+        "Blood carries disease",
+        "Egypt drank blood",
+        "The life of the flesh is in the blood",
+        "It was too costly"
+      ],
+      "answer": 2,
+      "explanation": "God says the life of the flesh is in the blood, and he has given it on the altar to make atonement.",
+      "ref": "Lev 17:11",
+      "page": 1
+    },
+    {
+      "id": "q3",
+      "prompt": "What must a hunter do with an animal's blood?",
+      "choices": [
+        "Bring it to the priest",
+        "Drain it out and cover it with dirt",
+        "Burn it in a fire",
+        "Sprinkle it on his tent"
+      ],
+      "answer": 1,
+      "explanation": "He must drain its blood and cover it with dirt.",
+      "ref": "Lev 17:13",
+      "page": 2
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "leviticus-chapter-3",
+  "book": "leviticus",
+  "chapter": 3,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "May a peace offering from the herd be male or female?",
+      "choices": [
+        "Either, as long as it is without blemish",
+        "Only male",
+        "Only female",
+        "Only a young calf"
+      ],
+      "answer": 0,
+      "explanation": "Whether male or female, he must present it without blemish.",
+      "ref": "Lev 3:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "Which parts of the peace offering are burned on the altar?",
+      "choices": [
+        "The whole animal",
+        "The head and legs",
+        "The fat, the kidneys and the lobe of the liver",
+        "Only the skin"
+      ],
+      "answer": 2,
+      "explanation": "The fat over the entrails, both kidneys and the lobe of the liver go on the altar.",
+      "ref": "Lev 3:3-5"
+    },
+    {
+      "id": "q3",
+      "prompt": "What two things must Israel never eat?",
+      "choices": [
+        "Bread or wine",
+        "Fish or birds",
+        "Any fat or any blood",
+        "Salt or oil"
+      ],
+      "answer": 2,
+      "explanation": "This is a permanent statute: you must not eat any fat or any blood.",
+      "ref": "Lev 3:17"
+    }
+  ],
+  "status": "draft"
+}

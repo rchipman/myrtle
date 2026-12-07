@@ -1,0 +1,98 @@
+{
+  "id": "clean-and-unclean",
+  "book": "leviticus",
+  "arc": "clean-and-unclean",
+  "order": 1,
+  "title": "Clean and unclean",
+  "body": [
+    "Leviticus 11 lists the animals Israel may eat. Land animals must have split hooves and chew the cud, so cattle and sheep are clean but pigs and camels are not. Fish need fins and scales. Many birds and most insects are off the menu.",
+    "The reason God gives is not health but holiness: **be holy**, because I am holy. What Israel eats at every meal sets them apart.",
+    "Chapters 12 to 15 cover uncleanness from birth, skin disease, mildew and the body. Uncleanness in Leviticus is mostly a state, not a crime. It often ends with washing and waiting until evening."
+  ],
+  "heads": ["Be holy", "Washing and waiting"],
+  "verses": ["Lev 11:3", "Lev 11:44-45", "Lev 15:5"],
+  "deeper": [
+    "These laws are the root of kashrut, the Jewish food laws, which rabbis later spelled out in detail. Jews who keep kosher still follow them.",
+    "Why these animals and not others has been explained in different ways. Some Jewish teachers say no reason is needed: God commanded it. The Letter of Aristeas read the animals as symbols of virtues and vices. Maimonides suggested health, but most scholars today reject that view.",
+    "The New Testament turns a corner here. Mark says Jesus declared all foods clean, and in Acts 10 Peter sees a vision of unclean animals just before he is sent to a Gentile's house."
+  ],
+  "quotes": [
+    {
+      "ref": "Lev 11:44",
+      "translation": "BSB",
+      "text": "For I am the LORD your God; consecrate yourselves, therefore, and be holy, because I am holy. You must not defile yourselves by any creature that crawls along the ground.",
+      "speech": [
+        {
+          "who": "god",
+          "text": "For I am the LORD your God; consecrate yourselves, therefore, and be holy, because I am holy. You must not defile yourselves by any creature that crawls along the ground."
+        }
+      ]
+    },
+    {
+      "ref": "Lev 11:3",
+      "translation": "BSB",
+      "text": "You may eat any animal that has a split hoof completely divided and that chews the cud.",
+      "speech": [
+        {
+          "who": "god",
+          "text": "You may eat any animal that has a split hoof completely divided and that chews the cud."
+        }
+      ]
+    }
+  ],
+  "whereToRead": ["Lev 11:1-47", "Mark 7:14-23", "Acts 10:9-16"],
+  "claims": [
+    {
+      "text": "Israel could eat land animals that have split hooves and chew the cud, and water creatures with fins and scales.",
+      "certainty": "scripture",
+      "refs": ["Lev 11:3", "Lev 11:9"]
+    },
+    {
+      "text": "God tied the food laws to holiness: be holy, because I am holy.",
+      "certainty": "scripture",
+      "refs": ["Lev 11:44-45"]
+    },
+    {
+      "text": "Many kinds of uncleanness lasted until evening and were ended by washing.",
+      "certainty": "scripture",
+      "refs": ["Lev 11:24-25", "Lev 15:5"]
+    },
+    {
+      "text": "Mark says that in teaching what defiles a person, Jesus declared all foods clean.",
+      "certainty": "scripture",
+      "refs": ["Mark 7:18-19"]
+    },
+    {
+      "text": "Why these animals and not others has been explained in different ways.",
+      "certainty": "debated",
+      "sources": ["wikipedia-kashrut"],
+      "positions": [
+        {
+          "label": "A decree to obey",
+          "text": "Some Jewish scholars treat the food laws as commands without a stated reason, given to show God's authority.",
+          "sources": ["wikipedia-kashrut"]
+        },
+        {
+          "label": "Symbols",
+          "text": "Others read them as symbols: the Letter of Aristeas says they were given to awaken pious thoughts and form character.",
+          "sources": ["wikipedia-kashrut"]
+        },
+        {
+          "label": "Health",
+          "text": "Maimonides suggested health benefits, but the scholar Lester Grabbe calls the hygiene explanation almost universally rejected today.",
+          "sources": ["wikipedia-kashrut"]
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "passages": ["Lev 11:1-15:33"],
+    "people": ["jesus", "peter"],
+    "themes": ["law", "jews-and-gentiles"]
+  },
+  "card": {
+    "summary": "Leviticus sorts animals into clean and unclean. The reason it gives is holiness: be holy, because I am holy.",
+    "quote": 0
+  },
+  "status": "draft"
+}

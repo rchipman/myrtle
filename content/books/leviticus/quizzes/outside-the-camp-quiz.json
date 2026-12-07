@@ -1,0 +1,64 @@
+{
+  "id": "outside-the-camp-quiz",
+  "idea": "outside-the-camp",
+  "book": "leviticus",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What did a person with an unclean skin disease have to call out?",
+      "choices": [
+        "Have mercy on me!",
+        "Stay away from the camp!",
+        "Holy to the LORD!",
+        "Unclean, unclean!"
+      ],
+      "answer": 3,
+      "explanation": "He must cover his mouth and cry out, Unclean, unclean!",
+      "ref": "Lev 13:45",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "Where did that person live?",
+      "choices": [
+        "In the priest's house",
+        "At the tent's entrance",
+        "Alone, outside the camp",
+        "With their family as usual"
+      ],
+      "answer": 2,
+      "explanation": "He must live alone in a place outside the camp.",
+      "ref": "Lev 13:46",
+      "page": 1
+    },
+    {
+      "id": "q3",
+      "prompt": "What happened to the second bird in the cleansing?",
+      "choices": [
+        "It was set free in the open field",
+        "It was burned on the altar",
+        "It was given to the priest",
+        "It was kept in the tent"
+      ],
+      "answer": 0,
+      "explanation": "The priest dipped the live bird in the blood and released it into the open field.",
+      "ref": "Lev 14:7",
+      "page": 2
+    },
+    {
+      "id": "q4",
+      "prompt": "What did Jesus do for the man with leprosy?",
+      "choices": [
+        "Sent him outside the camp",
+        "Told him to wait seven days",
+        "Told him to wash in the Jordan",
+        "Touched him and healed him"
+      ],
+      "answer": 3,
+      "explanation": "Jesus reached out his hand and touched the man, and he was cleansed.",
+      "ref": "Mark 1:41-42",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

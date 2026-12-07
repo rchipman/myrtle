@@ -1,0 +1,42 @@
+{
+  "id": "leviticus-chapter-22",
+  "book": "leviticus",
+  "chapter": 22,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Who may not eat the holy offerings?",
+      "choices": [
+        "Anyone outside a priest's family",
+        "The priest's daughter at home",
+        "His slave",
+        "His sons"
+      ],
+      "answer": 0,
+      "explanation": "No one outside a priest's family may eat the sacred offering.",
+      "ref": "Lev 22:10"
+    },
+    {
+      "id": "q2",
+      "prompt": "What kind of animal is acceptable as an offering?",
+      "choices": [
+        "The weakest of the flock",
+        "One without blemish",
+        "Any animal",
+        "One that is blind"
+      ],
+      "answer": 1,
+      "explanation": "It must be without blemish to be acceptable.",
+      "ref": "Lev 22:21"
+    },
+    {
+      "id": "q3",
+      "prompt": "How old must a newborn calf, lamb or goat be before it can be offered?",
+      "choices": ["One day", "A month", "Eight days old", "A year"],
+      "answer": 2,
+      "explanation": "From the eighth day on, it will be acceptable as an offering.",
+      "ref": "Lev 22:27"
+    }
+  ],
+  "status": "draft"
+}

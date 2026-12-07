@@ -1,0 +1,80 @@
+{
+  "id": "strange-fire",
+  "book": "leviticus",
+  "arc": "offerings-and-priests",
+  "order": 4,
+  "title": "Strange fire",
+  "body": [
+    "On the very day of that glory, Aaron's sons Nadab and Abihu put fire and incense in their censers and offer **unauthorized fire** before the LORD, which he had not commanded. Fire comes out from the LORD and consumes them.",
+    "Moses tells Aaron what it means: those who come near God will see his holiness. Aaron remains silent. He and his other sons may not mourn in public while the anointing oil is on them.",
+    "Then God speaks to Aaron himself. Priests must not drink wine when they go into the tent. They must tell the holy from the common and the clean from the unclean, so they can teach Israel."
+  ],
+  "heads": ["Aaron is silent", "Holy and common"],
+  "verses": ["Lev 10:1-2", "Lev 10:3", "Lev 10:9-10"],
+  "deeper": [
+    "Nadab and Abihu were not outsiders. In Exodus 24 they climbed Sinai with Moses and the elders and saw the God of Israel. Numbers adds that they died without sons.",
+    "Leviticus does not say exactly what was wrong with their fire. Because the rule against priests drinking wine comes right after, some Jewish interpreters suggest they were drunk. Others point to fire taken from the wrong place, or acting on their own without being told."
+  ],
+  "quotes": [
+    {
+      "ref": "Lev 10:3",
+      "translation": "BSB",
+      "text": "Then Moses said to Aaron, “This is what the LORD meant when He said: ‘To those who come near Me I will show My holiness, and in the sight of all the people I will reveal My glory.’” But Aaron remained silent.",
+      "speech": [
+        {
+          "who": "god",
+          "text": "To those who come near Me I will show My holiness, and in the sight of all the people I will reveal My glory."
+        }
+      ]
+    },
+    {
+      "ref": "Lev 10:10",
+      "translation": "BSB",
+      "text": "You must distinguish between the holy and the common, between the clean and the unclean,",
+      "speech": [
+        {
+          "who": "god",
+          "text": "You must distinguish between the holy and the common, between the clean and the unclean,"
+        }
+      ]
+    }
+  ],
+  "whereToRead": ["Lev 10:1-20", "Exod 24:9-11", "Num 3:4"],
+  "claims": [
+    {
+      "text": "Nadab and Abihu offered unauthorized fire before the LORD, and fire came from the LORD and consumed them.",
+      "certainty": "scripture",
+      "refs": ["Lev 10:1-2"]
+    },
+    {
+      "text": "Aaron remained silent after Moses spoke.",
+      "certainty": "scripture",
+      "refs": ["Lev 10:3"]
+    },
+    {
+      "text": "The LORD told Aaron that priests must not drink wine or strong drink when they enter the Tent of Meeting.",
+      "certainty": "scripture",
+      "refs": ["Lev 10:8-9"]
+    },
+    {
+      "text": "Nadab and Abihu had gone up Sinai with Moses and the elders and seen the God of Israel.",
+      "certainty": "scripture",
+      "refs": ["Exod 24:9-11"]
+    },
+    {
+      "text": "Some Jewish interpreters suggest Nadab and Abihu were drunk, which is why the law against priests drinking wine follows their deaths.",
+      "certainty": "tradition",
+      "sources": ["wikipedia-nadab-and-abihu"]
+    }
+  ],
+  "tags": {
+    "passages": ["Lev 10:1-20"],
+    "people": ["aaron", "moses"],
+    "themes": ["sin", "law"]
+  },
+  "card": {
+    "summary": "Aaron's sons Nadab and Abihu offer fire God had not commanded, and fire from the LORD consumes them. Aaron remains silent.",
+    "quote": 0
+  },
+  "status": "draft"
+}

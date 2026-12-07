@@ -1,0 +1,47 @@
+{
+  "id": "leviticus-chapter-21",
+  "book": "leviticus",
+  "chapter": 21,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Whose dead may an ordinary priest make himself unclean for?",
+      "choices": [
+        "Anyone in the camp",
+        "His close relatives",
+        "No one",
+        "Only the elders"
+      ],
+      "answer": 1,
+      "explanation": "A priest may defile himself for his closest relatives: mother, father, son, daughter, brother.",
+      "ref": "Lev 21:1-2"
+    },
+    {
+      "id": "q2",
+      "prompt": "Whom must the high priest marry?",
+      "choices": [
+        "A virgin from his own people",
+        "A widow",
+        "A foreign princess",
+        "Anyone he chooses"
+      ],
+      "answer": 0,
+      "explanation": "He is to marry a virgin from his own people.",
+      "ref": "Lev 21:13-14"
+    },
+    {
+      "id": "q3",
+      "prompt": "What could a descendant of Aaron with a physical defect still do?",
+      "choices": [
+        "Eat the holy food",
+        "Offer sacrifices at the altar",
+        "Enter behind the veil",
+        "Burn incense"
+      ],
+      "answer": 0,
+      "explanation": "He may eat the food of his God, both the most holy and the holy.",
+      "ref": "Lev 21:22"
+    }
+  ],
+  "status": "draft"
+}

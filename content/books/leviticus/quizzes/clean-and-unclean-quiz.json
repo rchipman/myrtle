@@ -1,0 +1,64 @@
+{
+  "id": "clean-and-unclean-quiz",
+  "idea": "clean-and-unclean",
+  "book": "leviticus",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Which land animals could Israel eat?",
+      "choices": [
+        "Those with split hooves that chew the cud",
+        "Any animal raised on a farm",
+        "Only animals with wool",
+        "Any animal without claws"
+      ],
+      "answer": 0,
+      "explanation": "Israel could eat any animal that has a split hoof completely divided and chews the cud.",
+      "ref": "Lev 11:3",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What makes a water creature clean to eat?",
+      "choices": [
+        "A shell",
+        "Living in fresh water",
+        "Fins and scales",
+        "Being caught in a net"
+      ],
+      "answer": 2,
+      "explanation": "Of all that live in the water, Israel could eat whatever has fins and scales.",
+      "ref": "Lev 11:9",
+      "page": 1
+    },
+    {
+      "id": "q3",
+      "prompt": "What reason does God give for the food laws?",
+      "choices": [
+        "They keep you healthy",
+        "Egypt ate these animals",
+        "Be holy, because I am holy",
+        "These animals are too expensive"
+      ],
+      "answer": 2,
+      "explanation": "God says to consecrate themselves and be holy, because he is holy.",
+      "ref": "Lev 11:44",
+      "page": 2
+    },
+    {
+      "id": "q4",
+      "prompt": "What does Mark say Jesus declared about foods?",
+      "choices": [
+        "Pork is still unclean",
+        "Fish must have scales",
+        "All foods are clean",
+        "Only bread is clean"
+      ],
+      "answer": 2,
+      "explanation": "Mark adds that in saying this, Jesus declared all foods clean.",
+      "ref": "Mark 7:19",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

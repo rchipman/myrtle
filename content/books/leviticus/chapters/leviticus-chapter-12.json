@@ -1,0 +1,42 @@
+{
+  "id": "leviticus-chapter-12",
+  "book": "leviticus",
+  "chapter": 12,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "How long is a mother unclean after the birth of a son?",
+      "choices": ["Three days", "Seven days", "One month", "Forty days"],
+      "answer": 1,
+      "explanation": "A woman who gives birth to a son will be unclean for seven days.",
+      "ref": "Lev 12:2"
+    },
+    {
+      "id": "q2",
+      "prompt": "On which day is the boy circumcised?",
+      "choices": [
+        "The eighth day",
+        "The first day",
+        "The seventh day",
+        "The thirtieth day"
+      ],
+      "answer": 0,
+      "explanation": "On the eighth day the flesh of the boy's foreskin is to be circumcised.",
+      "ref": "Lev 12:3"
+    },
+    {
+      "id": "q3",
+      "prompt": "What may a mother bring if she cannot afford a lamb?",
+      "choices": [
+        "Nothing",
+        "Two turtledoves or two young pigeons",
+        "A goat",
+        "Fine flour only"
+      ],
+      "answer": 1,
+      "explanation": "If she cannot afford a lamb, she may bring two turtledoves or two young pigeons.",
+      "ref": "Lev 12:8"
+    }
+  ],
+  "status": "draft"
+}

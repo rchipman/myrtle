@@ -1,0 +1,50 @@
+{
+  "id": "offerings-within-reach-quiz",
+  "idea": "offerings-within-reach",
+  "book": "leviticus",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What does the worshiper do before the burnt offering is killed?",
+      "choices": [
+        "Lays a hand on its head",
+        "Washes it in the river",
+        "Pays the priest a shekel",
+        "Waits seven days"
+      ],
+      "answer": 0,
+      "explanation": "He lays his hand on its head so it is accepted on his behalf to make atonement for him.",
+      "ref": "Lev 1:4",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What may someone bring who cannot afford a lamb?",
+      "choices": [
+        "Nothing; he must wait a year",
+        "Two turtledoves or two young pigeons",
+        "A goat from a neighbor",
+        "A gold coin"
+      ],
+      "answer": 1,
+      "explanation": "If he cannot afford a lamb, he may bring two turtledoves or two young pigeons.",
+      "ref": "Lev 5:7",
+      "page": 1
+    },
+    {
+      "id": "q3",
+      "prompt": "What did Mary and Joseph offer when they presented Jesus at the temple?",
+      "choices": [
+        "A lamb without blemish",
+        "A young bull",
+        "A pair of turtledoves or two young pigeons",
+        "Fine flour and oil"
+      ],
+      "answer": 2,
+      "explanation": "Luke says they offered a pair of turtledoves or two young pigeons, the offering Leviticus allows for those who cannot afford a lamb.",
+      "ref": "Luke 2:24",
+      "page": 1
+    }
+  ],
+  "status": "draft"
+}

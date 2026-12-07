@@ -1,0 +1,37 @@
+{
+  "id": "leviticus-chapter-2",
+  "book": "leviticus",
+  "chapter": 2,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What is a grain offering made from?",
+      "choices": [
+        "Barley and honey",
+        "Fine flour with olive oil and frankincense",
+        "Wheat and wine",
+        "Leavened bread"
+      ],
+      "answer": 1,
+      "explanation": "The offering must be fine flour, with olive oil poured on it and frankincense put on it.",
+      "ref": "Lev 2:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "What may never be burned in a grain offering?",
+      "choices": ["Salt", "Leaven or honey", "Olive oil", "Fine flour"],
+      "answer": 1,
+      "explanation": "No leaven or honey may be burned as a food offering to the LORD.",
+      "ref": "Lev 2:11"
+    },
+    {
+      "id": "q3",
+      "prompt": "What must season every grain offering?",
+      "choices": ["Honey", "Salt, the salt of the covenant", "Vinegar", "Wine"],
+      "answer": 1,
+      "explanation": "You must not leave the salt of the covenant of your God out of your grain offering.",
+      "ref": "Lev 2:13"
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,50 @@
+{
+  "id": "walk-among-you-quiz",
+  "idea": "walk-among-you",
+  "book": "leviticus",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What does God promise if Israel keeps his covenant?",
+      "choices": [
+        "To make them rulers of Egypt",
+        "To give them a king",
+        "To end all work",
+        "To walk among them and be their God"
+      ],
+      "answer": 3,
+      "explanation": "God says he will walk among them and be their God, and they will be his people.",
+      "ref": "Lev 26:12",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What does God warn will happen if they turn away?",
+      "choices": [
+        "They will be scattered among the nations",
+        "They will return to Egypt",
+        "The tabernacle will burn",
+        "Moses will leave them"
+      ],
+      "answer": 0,
+      "explanation": "God says he will scatter them among the nations.",
+      "ref": "Lev 26:33",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "What does God promise even when they are in their enemies' land?",
+      "choices": [
+        "He will choose another people",
+        "He will forget them",
+        "He will send them a new law",
+        "He will not reject them or break his covenant"
+      ],
+      "answer": 3,
+      "explanation": "God says he will not reject them or break his covenant, for he is the LORD their God.",
+      "ref": "Lev 26:44",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "leviticus-chapter-11",
+  "book": "leviticus",
+  "chapter": 11,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Which land animals may Israel eat?",
+      "choices": [
+        "Any animal with four legs",
+        "Those with a split hoof that chew the cud",
+        "Only birds",
+        "Animals with paws"
+      ],
+      "answer": 1,
+      "explanation": "You may eat any animal that has a split hoof completely divided and that chews the cud.",
+      "ref": "Lev 11:3"
+    },
+    {
+      "id": "q2",
+      "prompt": "Why is the pig unclean?",
+      "choices": [
+        "It has a split hoof but does not chew the cud",
+        "It eats grain",
+        "It lives near water",
+        "It has no hooves"
+      ],
+      "answer": 0,
+      "explanation": "The pig has a split hoof completely divided, but does not chew the cud; it is unclean for you.",
+      "ref": "Lev 11:7"
+    },
+    {
+      "id": "q3",
+      "prompt": "What sea creatures may be eaten?",
+      "choices": [
+        "Any fish at all",
+        "Those with fins and scales",
+        "Only shellfish",
+        "Only fish from rivers"
+      ],
+      "answer": 1,
+      "explanation": "You may eat anything in the water that has fins and scales.",
+      "ref": "Lev 11:9"
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,59 @@
+{
+  "id": "love-your-neighbor-quiz",
+  "idea": "love-your-neighbor",
+  "book": "leviticus",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Which book does “Love your neighbor as yourself” first come from?",
+      "choices": ["Deuteronomy", "Proverbs", "Leviticus", "Matthew"],
+      "answer": 2,
+      "explanation": "The command is in Leviticus 19:18.",
+      "ref": "Lev 19:18",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "How were Israelites to treat a foreigner living among them?",
+      "choices": [
+        "Love him as themselves",
+        "Send him back to his land",
+        "Make him a servant",
+        "Keep him outside the camp"
+      ],
+      "answer": 0,
+      "explanation": "The foreigner is to be treated like a native, and Israel must love him as themselves.",
+      "ref": "Lev 19:34",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "Why should Israel love the foreigner?",
+      "choices": [
+        "Because foreigners paid taxes",
+        "Because they were foreigners in Egypt",
+        "Because Pharaoh commanded it",
+        "Because foreigners were priests"
+      ],
+      "answer": 1,
+      "explanation": "God reminds them that they were foreigners in the land of Egypt.",
+      "ref": "Lev 19:34",
+      "page": 2
+    },
+    {
+      "id": "q4",
+      "prompt": "Which two commandments did Jesus call the greatest?",
+      "choices": [
+        "Keep the Sabbath, and honor your parents",
+        "Do not murder, and do not steal",
+        "Love God, and love your neighbor as yourself",
+        "Offer sacrifices, and keep the feasts"
+      ],
+      "answer": 2,
+      "explanation": "Jesus named love for God and love for your neighbor, and said no commandment is greater.",
+      "ref": "Mark 12:29-31",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,42 @@
+{
+  "id": "leviticus-chapter-15",
+  "book": "leviticus",
+  "chapter": 15,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What does this chapter deal with?",
+      "choices": [
+        "Food laws",
+        "Bodily discharges that make a person unclean",
+        "The feasts",
+        "The Day of Atonement"
+      ],
+      "answer": 1,
+      "explanation": "The chapter covers discharges from the body that make a person unclean.",
+      "ref": "Lev 15:2"
+    },
+    {
+      "id": "q2",
+      "prompt": "How long does this kind of uncleanness often last after washing?",
+      "choices": ["Forty days", "One year", "Forever", "Until evening"],
+      "answer": 3,
+      "explanation": "He must wash his clothes and bathe with water, and he will be unclean until evening.",
+      "ref": "Lev 15:5"
+    },
+    {
+      "id": "q3",
+      "prompt": "Why must Israel be kept from uncleanness?",
+      "choices": [
+        "So they stay healthy",
+        "So they do not die by defiling God's tabernacle among them",
+        "So they can travel",
+        "So they can trade with Egypt"
+      ],
+      "answer": 1,
+      "explanation": "Keep the Israelites separate from their uncleanness, so they do not die by defiling My tabernacle among them.",
+      "ref": "Lev 15:31"
+    }
+  ],
+  "status": "draft"
+}

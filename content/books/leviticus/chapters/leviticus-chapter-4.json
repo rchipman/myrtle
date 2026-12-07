@@ -1,0 +1,47 @@
+{
+  "id": "leviticus-chapter-4",
+  "book": "leviticus",
+  "chapter": 4,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What kind of sins does the sin offering in Leviticus 4 cover?",
+      "choices": [
+        "Sins done on purpose",
+        "Sins done unintentionally",
+        "Only sins of priests",
+        "Only sins of foreigners"
+      ],
+      "answer": 1,
+      "explanation": "The chapter is about one who sins unintentionally against the LORD's commands.",
+      "ref": "Lev 4:2"
+    },
+    {
+      "id": "q2",
+      "prompt": "What does the anointed priest bring when he sins?",
+      "choices": [
+        "A female goat",
+        "A young bull without blemish",
+        "Two pigeons",
+        "A handful of flour"
+      ],
+      "answer": 1,
+      "explanation": "If the anointed priest sins, he must bring a young bull without blemish.",
+      "ref": "Lev 4:3"
+    },
+    {
+      "id": "q3",
+      "prompt": "What does one of the common people bring as a sin offering?",
+      "choices": [
+        "A young bull",
+        "A female goat or a female lamb",
+        "A ram",
+        "A male goat"
+      ],
+      "answer": 1,
+      "explanation": "He must bring an unblemished female goat, or if a lamb, an unblemished female.",
+      "ref": "Lev 4:28-32"
+    }
+  ],
+  "status": "draft"
+}

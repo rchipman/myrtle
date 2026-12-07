@@ -1,0 +1,42 @@
+{
+  "id": "leviticus-chapter-7",
+  "book": "leviticus",
+  "chapter": 7,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "When must the meat of a thanksgiving offering be eaten?",
+      "choices": [
+        "On the day it is offered",
+        "Within a week",
+        "On the next Sabbath",
+        "Only by the priest"
+      ],
+      "answer": 0,
+      "explanation": "The meat must be eaten on the day he offers it; none may be left until morning.",
+      "ref": "Lev 7:15"
+    },
+    {
+      "id": "q2",
+      "prompt": "Which part of the peace offering is waved before the LORD?",
+      "choices": ["The head", "The breast", "The tail", "The hide"],
+      "answer": 1,
+      "explanation": "He is to wave the breast as a wave offering before the LORD.",
+      "ref": "Lev 7:30"
+    },
+    {
+      "id": "q3",
+      "prompt": "Which part of the peace offering goes to the priest as a contribution?",
+      "choices": [
+        "The left shoulder",
+        "The liver",
+        "The right thigh",
+        "The fat tail"
+      ],
+      "answer": 2,
+      "explanation": "You are to give the right thigh to the priest as a contribution.",
+      "ref": "Lev 7:32"
+    }
+  ],
+  "status": "draft"
+}

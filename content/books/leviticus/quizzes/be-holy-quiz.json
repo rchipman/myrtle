@@ -1,0 +1,50 @@
+{
+  "id": "be-holy-quiz",
+  "idea": "be-holy",
+  "book": "leviticus",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Why does God tell Israel to be holy?",
+      "choices": [
+        "So they will be rich",
+        "So other nations will fear them",
+        "Because Moses commanded it",
+        "Because he, the LORD their God, is holy"
+      ],
+      "answer": 3,
+      "explanation": "God says, Be holy, because I, the LORD your God, am holy.",
+      "ref": "Lev 19:2",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What were farmers to leave at the edges of their fields?",
+      "choices": [
+        "Stones to mark the border",
+        "An altar to the LORD",
+        "Nothing at all",
+        "Grain for the poor and the foreigner"
+      ],
+      "answer": 3,
+      "explanation": "They were not to reap to the very edges or gather the gleanings, but leave them for the poor and the foreigner.",
+      "ref": "Lev 19:9-10",
+      "page": 1
+    },
+    {
+      "id": "q3",
+      "prompt": "What does Leviticus 19 say about the blind?",
+      "choices": [
+        "They may not enter the tent",
+        "They must live outside the camp",
+        "Do not put a stumbling block before them",
+        "They must be given land"
+      ],
+      "answer": 2,
+      "explanation": "You must not curse the deaf or put a stumbling block in front of the blind.",
+      "ref": "Lev 19:14",
+      "page": 2
+    }
+  ],
+  "status": "draft"
+}

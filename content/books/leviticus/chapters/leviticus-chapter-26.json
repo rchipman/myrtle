@@ -1,0 +1,47 @@
+{
+  "id": "leviticus-chapter-26",
+  "book": "leviticus",
+  "chapter": 26,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What does God promise if Israel keeps his commands?",
+      "choices": [
+        "Gold and silver",
+        "A great king",
+        "Rain in season and a land that yields its produce",
+        "Victory over Egypt"
+      ],
+      "answer": 2,
+      "explanation": "I will give you rains in their season, and the land will yield its produce.",
+      "ref": "Lev 26:4"
+    },
+    {
+      "id": "q2",
+      "prompt": "What does God promise to do among his people?",
+      "choices": [
+        "Leave them alone",
+        "Walk among them and be their God",
+        "Rule through Moses only",
+        "Send angels instead"
+      ],
+      "answer": 1,
+      "explanation": "I will walk among you and be your God, and you will be My people.",
+      "ref": "Lev 26:12"
+    },
+    {
+      "id": "q3",
+      "prompt": "Whose covenant will God remember even in exile?",
+      "choices": [
+        "His covenant with Jacob, Isaac and Abraham",
+        "His covenant with Noah only",
+        "The covenant with David",
+        "A covenant with Pharaoh"
+      ],
+      "answer": 0,
+      "explanation": "I will remember My covenant with Jacob and My covenant with Isaac and My covenant with Abraham.",
+      "ref": "Lev 26:42"
+    }
+  ],
+  "status": "draft"
+}
