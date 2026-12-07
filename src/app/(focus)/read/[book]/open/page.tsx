@@ -4,6 +4,8 @@ import { notFound } from "next/navigation";
 import { ArrowLeft, ArrowRight } from "lucide-react";
 import { BookPages } from "@/components/myrtle/book-pages";
 import {
+  aboutFlow,
+  castFlow,
   BookCover,
   BookSpread,
   CastSpread,
@@ -61,6 +63,9 @@ export default async function Page({ params }: PageProps<"/read/[book]/open">) {
   );
   const deck = book.ideas.map((i) => ({ ...i, image: faces.get(i.id) }));
   const catalog = journeyCatalog().books.find((b) => b.id === book.id);
+  // Pages packed to fit instead of scrolling: an experiment on Genesis first
+  // (Rob, 2026-12-06), so it can be set beside the other books.
+  const flowed = book.id === "genesis";
 
   return (
     <div className="flex h-dvh flex-col">
@@ -90,14 +95,18 @@ export default async function Page({ params }: PageProps<"/read/[book]/open">) {
           {
             id: "about",
             label: "About the book",
-            spread: <BookSpread book={book} />,
+            ...(flowed
+              ? { flow: aboutFlow(book) }
+              : { spread: <BookSpread book={book} /> }),
           },
           ...(book.people.length + book.places.length > 0
             ? [
                 {
                   id: "people",
                   label: "People and places",
-                  spread: <CastSpread book={book} />,
+                  ...(flowed
+                    ? { flow: castFlow(book) }
+                    : { spread: <CastSpread book={book} /> }),
                 },
               ]
             : []),

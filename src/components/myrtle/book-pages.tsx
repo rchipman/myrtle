@@ -1,7 +1,13 @@
 "use client";
 import { ArrowLeft, ArrowRight } from "lucide-react";
-import { useEffect, useRef, useState, type ReactNode } from "react";
+import { useEffect, useMemo, useRef, useState, type ReactNode } from "react";
 import { cn } from "@/lib/cn";
+import {
+  flowSpreads,
+  unflowedPages,
+  useFlowLayout,
+  type Flow,
+} from "./book-flow";
 import { FOCUS_PRIMARY, FOCUS_QUIET } from "@/lib/ui";
 
 /**
@@ -13,14 +19,17 @@ import { FOCUS_PRIMARY, FOCUS_QUIET } from "@/lib/ui";
  * so a reload lands on it, and the arrow keys turn too.
  */
 export function BookPages({
-  pages,
+  pages: given,
   shelf,
   after,
 }: {
   pages: Array<{
     id: string;
     label: string;
-    spread: ReactNode;
+    /** A fixed spread, or `flow`: blocks packed into as many spreads as the
+     * screen needs (book-flow.tsx); the later ones are "#id-2" and on. */
+    spread?: ReactNode;
+    flow?: Flow;
     /** The cover: pressing anywhere on it opens the book, and the bar's
      * button says "Open the book". Not in the hash, so a reload lands on it. */
     cover?: boolean;
@@ -36,11 +45,39 @@ export function BookPages({
   const [leaving, setLeaving] = useState<number | null>(null);
   const done = useRef<ReturnType<typeof setTimeout>>(undefined);
   const top = useRef<HTMLDivElement>(null);
+  const stack = useRef<HTMLDivElement>(null);
+  const flows = useMemo(
+    () =>
+      Object.fromEntries(
+        given.flatMap((p) => (p.flow ? [[p.id, p.flow] as const] : [])),
+      ),
+    [given],
+  );
+  const { layout, measurer } = useFlowLayout(flows, stack);
+  const pages = useMemo(
+    () =>
+      given.flatMap((p) =>
+        p.flow
+          ? flowSpreads(p.flow, layout?.[p.id] ?? unflowedPages(p.flow)).map(
+              (f, k) => ({
+                id: k ? `${p.id}-${k + 1}` : p.id,
+                label: k ? f.label : p.label,
+                spread: f.spread,
+                cover: false,
+              }),
+            )
+          : [p],
+      ),
+    [given, layout],
+  );
 
   // Open on the spread named in the hash, and follow later hash changes.
   useEffect(() => {
     const fromHash = () => {
-      const i = pages.findIndex((p) => `#${p.id}` === location.hash);
+      const find = (h: string) => pages.findIndex((p) => `#${p.id}` === h);
+      // A later page of a flow that the new size no longer has: its first.
+      let i = find(location.hash);
+      if (i < 0) i = find(location.hash.replace(/-\d+$/, ""));
       setAt(Math.max(0, i));
     };
     fromHash();
@@ -95,7 +132,11 @@ export function BookPages({
         {/* The turn (globals.css, book-leaving): the old spread twice, under
             the new one (the page that stays) and over it (the leaf that
             turns); the new page lands from the fold. Wide screens only. */}
-        <div className="book-stack relative isolate flex min-h-0 flex-1 flex-col">
+        <div
+          ref={stack}
+          className="book-stack relative isolate flex min-h-0 flex-1 flex-col"
+        >
+          {measurer}
           {leaving !== null &&
             turn &&
             !pages[leaving].cover &&

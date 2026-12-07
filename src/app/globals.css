@@ -1005,6 +1005,20 @@ html .tr-pair[data-pick="KJV"] [data-tr="BSB"] {
   background: var(--ink);
 }
 
+/* Where BookPages measures a flow's blocks (book-flow.tsx): unseen, the
+   size of the real spread. */
+.book-flow-measure {
+  position: absolute;
+  inset: 0;
+  visibility: hidden;
+  pointer-events: none;
+  z-index: -1;
+}
+.book-flow-measure > .book-spread {
+  position: absolute;
+  inset: 0;
+  animation: none;
+}
 /* The picture credits close the right page. */
 .book-credits {
   margin-top: var(--space-6);
