@@ -1,0 +1,114 @@
+{
+  "cues": [
+    {
+      "at": "1-3",
+      "to": "word:gleaning"
+    },
+    {
+      "at": "4-7",
+      "to": "name:boaz"
+    },
+    {
+      "at": "8-13",
+      "to": "idea:boaz-notices"
+    },
+    {
+      "at": "14-17",
+      "to": "word:ephah"
+    },
+    {
+      "at": "18-23",
+      "to": "word:kinsman-redeemer"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-3",
+      "title": "Ruth goes out to glean",
+      "place": "bethlehem",
+      "cast": ["ruth", "naomi"],
+      "notes": [
+        {
+          "at": "2",
+          "text": "The narrator keeps calling her “Ruth the Moabitess,” even here at home with Naomi. The town has not forgotten where she is from."
+        },
+        {
+          "at": "3",
+          "text": "“She happened to come” is the narrator’s wink. Verse 1 has already told the reader whose field this is."
+        }
+      ]
+    },
+    {
+      "at": "4-7",
+      "title": "Boaz arrives from town",
+      "place": "bethlehem",
+      "cast": ["boaz", "ruth"],
+      "notes": [
+        {
+          "at": "4",
+          "text": "The first words Boaz speaks in the book are a blessing on his workers, and their first words bless him back."
+        },
+        {
+          "at": "7",
+          "text": "The foreman’s report shows Ruth asked before she gleaned, though the law in Leviticus 19:10 already left the gleanings “for the poor and the foreigner.”"
+        }
+      ]
+    },
+    {
+      "at": "8-13",
+      "title": "“Why have I found such favor?”",
+      "place": "bethlehem",
+      "cast": ["boaz", "ruth"],
+      "notes": [
+        {
+          "at": "9",
+          "text": "Water had to be drawn and carried out to the field. Boaz lets a gleaner drink what his hired men have hauled."
+        },
+        {
+          "at": "11",
+          "text": "Boaz describes Ruth leaving father, mother and homeland for a land she did not know. It sounds like Abram’s call in Genesis 12:1."
+        },
+        {
+          "at": "12",
+          "text": "Boaz prays that the LORD will repay Ruth. By the end of the book he is the one through whom that prayer is answered."
+        }
+      ]
+    },
+    {
+      "at": "14-17",
+      "title": "Bread, roasted grain and a full load",
+      "place": "bethlehem",
+      "cast": ["boaz", "ruth"],
+      "notes": [
+        {
+          "at": "14",
+          "text": "Ruth is asked to sit with the paid harvesters and is served by the owner himself. She eats until she is full, a rare thing for a gleaner."
+        },
+        {
+          "at": "17",
+          "text": "Exodus 16 counts a tenth of an ephah as one person’s manna for a day. By that measure Ruth carries home about ten days of food."
+        }
+      ]
+    },
+    {
+      "at": "18-23",
+      "title": "Naomi hears the name Boaz",
+      "place": "bethlehem",
+      "cast": ["naomi", "ruth"],
+      "notes": [
+        {
+          "at": "18",
+          "text": "Ruth had kept back part of her own lunch. Naomi gets a cooked meal as well as the raw grain."
+        },
+        {
+          "at": "20",
+          "text": "This is Naomi’s first blessing since she came home bitter. She now says the LORD has not stopped being kind “to the living or the dead.”"
+        },
+        {
+          "at": "23",
+          "text": "The barley harvest comes first and the wheat harvest after it, so Ruth works in these fields through two harvests, one after the other."
+        }
+      ]
+    }
+  ]
+}

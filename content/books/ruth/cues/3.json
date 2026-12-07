@@ -1,0 +1,90 @@
+{
+  "cues": [
+    {
+      "at": "1-5",
+      "to": "word:threshing-floor"
+    },
+    {
+      "at": "6-13",
+      "to": "idea:kinsman-redeemer"
+    },
+    {
+      "at": "14-15",
+      "to": "idea:night-at-the-threshing-floor"
+    },
+    {
+      "at": "16-18",
+      "to": "name:naomi"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-5",
+      "title": "Naomi makes a plan",
+      "place": "bethlehem",
+      "cast": ["naomi", "ruth"],
+      "notes": [
+        {
+          "at": "1",
+          "text": "In chapter 1 Naomi prayed that the LORD would give her daughters-in-law “rest” in a husband’s home. Now she sets out to find that resting place herself."
+        },
+        {
+          "at": "3",
+          "text": "Naomi tells Ruth to wait until Boaz has eaten and drunk. Her plan depends on finding him rested and in a good mood."
+        }
+      ]
+    },
+    {
+      "at": "6-13",
+      "title": "Midnight beside the grain",
+      "place": "bethlehem",
+      "cast": ["ruth", "boaz"],
+      "notes": [
+        {
+          "at": "7",
+          "text": "Boaz is a prominent landowner, yet he sleeps out in the open at the end of the grain heap instead of at home in town."
+        },
+        {
+          "at": "9",
+          "text": "Naomi said Boaz would tell Ruth what to do. Instead Ruth tells Boaz. In Ezekiel 16:8, spreading a cloak over a woman is a pledge of marriage."
+        },
+        {
+          "at": "11",
+          "text": "Boaz calls Ruth “a woman of noble character.” Chapter 2 introduced him as a man “of noble character,” and Proverbs 31:10 praises a wife in the same words."
+        }
+      ]
+    },
+    {
+      "at": "14-15",
+      "title": "Home before anyone can see",
+      "place": "bethlehem",
+      "cast": ["ruth", "boaz"],
+      "notes": [
+        {
+          "at": "14",
+          "text": "Both of them guard Ruth’s good name. She leaves while it is still too dark to recognize a face, and he asks that no one be told."
+        },
+        {
+          "at": "15",
+          "text": "The text does not say six measures of what size. Whatever the measure, it was as much as Ruth could carry in her shawl."
+        }
+      ]
+    },
+    {
+      "at": "16-18",
+      "title": "Six measures and a wait",
+      "place": "bethlehem",
+      "cast": ["naomi", "ruth"],
+      "notes": [
+        {
+          "at": "17",
+          "text": "Naomi came home saying the LORD had brought her back “empty.” Boaz sends the grain with the words “Do not go back to your mother-in-law empty-handed.”"
+        },
+        {
+          "at": "18",
+          "text": "These are Naomi’s last spoken words in the book. From here on, others speak about her."
+        }
+      ]
+    }
+  ]
+}
