@@ -18,7 +18,8 @@ LibriVox notice, "Chapter 15", the closing notice.
 
 Each part is downloaded to a temporary folder and deleted once timed;
 chapters that already have timings are skipped. A chapter split across two
-parts (Deuteronomy 25) is timed over the end of the one joined to the start
+parts (none so far: Deuteronomy 25 looked like one from the part titles,
+but it is all in part 18, which runs to 4130 s) is timed over the end of the one joined to the start
 of the next, a "*" between verses taking the notices at the join; its
 timings list both stretches as "pieces", on one clock that runs through
 them, and the reader hands over from one file to the next.
@@ -47,7 +48,7 @@ PARTS = """
 6 Exod 1 10; 7 Exod 11 22; 8 Exod 23 33; 9 Exod 34 40
 10 Lev 1 11; 11 Lev 12 22; 12 Lev 23 27
 13 Num 1 9; 14 Num 10 20; 15 Num 21 30; 16 Num 31 36
-17 Deut 1 11; 18 Deut 12 25; 19 Deut 25 34
+17 Deut 1 11; 18 Deut 12 25; 19 Deut 26 34
 26 Ruth 1 4
 31 2Sam 1 11; 32 2Sam 12 18; 33 2Sam 19 24
 52 Ps 1 32; 53 Ps 33 57; 54 Ps 58 80; 55 Ps 81 106; 56 Ps 107 137; 57 Ps 138 150
