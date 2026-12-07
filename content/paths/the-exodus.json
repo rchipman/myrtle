@@ -1,0 +1,346 @@
+{
+  "id": "the-exodus",
+  "title": "The Exodus",
+  "summary": "From slavery in Egypt to the edge of the promised land: the burning bush, the Passover, the sea, Sinai, the tabernacle and forty years in the wilderness.",
+  "kind": "topic",
+  "scene": "scene-red-sea",
+  "sessions": [
+    {
+      "id": "slaves-in-egypt",
+      "title": "Slaves in Egypt",
+      "era": "exodus",
+      "recap": "Genesis ended with Jacob's family safe in Egypt. Generations later a new king is afraid of them. Two midwives defy him, and a baby is drawn out of the Nile.",
+      "ideas": ["a-new-king", "drawn-from-the-water"],
+      "seeIt": {
+        "place": "egypt",
+        "ref": "Exod 1:8",
+        "caption": "Egypt, where Jacob's family grew into a people, and then into a nation of slaves."
+      },
+      "spotlight": {
+        "kind": "person",
+        "id": "moses"
+      },
+      "quizzes": ["a-new-king-quiz", "drawn-from-the-water-quiz"],
+      "reflect": "The midwives feared God more than the king. Where does that kind of courage come from?",
+      "minutes": 16
+    },
+    {
+      "id": "the-burning-bush",
+      "title": "The bush that did not burn",
+      "era": "exodus",
+      "recap": "Moses has fled Egypt and spent years keeping sheep in Midian. At the mountain of God a bush burns without burning up, and a voice calls his name.",
+      "ideas": ["burning-bush"],
+      "seeIt": {
+        "place": "mount-sinai",
+        "ref": "Exod 3:1-2",
+        "caption": "Horeb, the mountain of God, where Moses would later bring the people to meet him."
+      },
+      "spotlight": {
+        "kind": "place",
+        "id": "mount-sinai"
+      },
+      "quizzes": ["burning-bush-quiz"],
+      "reflect": "God tells Moses his name before he sends him. Why might that matter?",
+      "minutes": 12
+    },
+    {
+      "id": "let-my-people-go",
+      "title": "Let my people go",
+      "era": "exodus",
+      "recap": "Moses goes back to Egypt with God's demand. Pharaoh hardens his heart through plague after plague, until the night of the Passover lamb.",
+      "ideas": ["let-my-people-go", "passover-lamb"],
+      "seeIt": {
+        "place": "egypt",
+        "ref": "Exod 12:13",
+        "caption": "Egypt on the night of the first Passover, when blood on the doorposts marked the houses God passed over."
+      },
+      "spotlight": {
+        "kind": "theme",
+        "id": "passover"
+      },
+      "quizzes": ["let-my-people-go-quiz", "passover-lamb-quiz"],
+      "reflect": "Jews still keep the Passover as if they themselves came out of Egypt. What story of rescue do you return to?",
+      "minutes": 16
+    },
+    {
+      "id": "through-the-sea",
+      "title": "Through the sea",
+      "era": "exodus",
+      "recap": "Israel leaves Egypt in a hurry, and Pharaoh's army follows. With the sea ahead and chariots behind, God makes a way through the water.",
+      "ideas": ["through-the-sea", "in-the-wilderness", "jethros-advice"],
+      "seeIt": {
+        "place": "red-sea",
+        "ref": "Exod 14:21-22",
+        "caption": "The sea Israel crossed, the Red Sea or Sea of Reeds. No one knows for sure where the crossing was."
+      },
+      "spotlight": {
+        "kind": "place",
+        "id": "red-sea"
+      },
+      "quizzes": [
+        "through-the-sea-quiz",
+        "in-the-wilderness-quiz",
+        "jethros-advice-quiz"
+      ],
+      "reflect": "Free at last, the people soon miss Egypt. Why is freedom sometimes harder than it looks?",
+      "minutes": 20
+    },
+    {
+      "id": "at-the-mountain",
+      "title": "At the mountain",
+      "era": "exodus",
+      "recap": "Three months after leaving Egypt, Israel camps at Sinai. God reminds them how he carried them on eagles' wings, and gives them his words.",
+      "ideas": ["eagles-wings", "ten-words", "book-of-the-covenant"],
+      "seeIt": {
+        "place": "mount-sinai",
+        "ref": "Exod 19:20",
+        "caption": "Mount Sinai, wrapped in smoke and fire, where God gave Israel the Ten Commandments."
+      },
+      "spotlight": {
+        "kind": "theme",
+        "id": "covenant"
+      },
+      "quizzes": [
+        "eagles-wings-quiz",
+        "ten-words-quiz",
+        "book-of-the-covenant-quiz"
+      ],
+      "reflect": "Which of the Ten Commandments do you find hardest to keep, and why?",
+      "minutes": 20
+    },
+    {
+      "id": "a-tent-and-a-calf",
+      "title": "A tent and a calf",
+      "era": "exodus",
+      "recap": "While Moses is on the mountain receiving plans for God's tent, the people make a golden calf. God's anger burns, Moses pleads, and God's goodness passes by.",
+      "ideas": [
+        "dwelling-among-them",
+        "golden-calf",
+        "goodness-passes-by",
+        "glory-fills-the-tent"
+      ],
+      "seeIt": {
+        "ref": "Exod 40:34",
+        "caption": "The finished tabernacle, filled with the glory of the LORD so that even Moses could not go in."
+      },
+      "spotlight": {
+        "kind": "person",
+        "id": "aaron"
+      },
+      "quizzes": [
+        "dwelling-among-them-quiz",
+        "golden-calf-quiz",
+        "goodness-passes-by-quiz",
+        "glory-fills-the-tent-quiz"
+      ],
+      "reflect": "God shows Moses his goodness right after the people's worst failure. What does that say about him?",
+      "minutes": 24
+    },
+    {
+      "id": "offerings-and-priests",
+      "title": "Offerings and priests",
+      "era": "exodus",
+      "recap": "The tabernacle stands, filled with God's glory. Now Leviticus opens from inside it: how a sinful people can come near a holy God, and the priests who serve him.",
+      "ideas": [
+        "offerings-within-reach",
+        "making-it-right",
+        "fire-from-the-lord",
+        "strange-fire"
+      ],
+      "seeIt": {
+        "ref": "Lev 9:24",
+        "caption": "The altar before the Tent of Meeting, where fire from the LORD consumed the first offering."
+      },
+      "spotlight": {
+        "kind": "person",
+        "id": "aaron"
+      },
+      "quizzes": [
+        "offerings-within-reach-quiz",
+        "making-it-right-quiz",
+        "fire-from-the-lord-quiz",
+        "strange-fire-quiz"
+      ],
+      "reflect": "The offerings came in sizes rich and poor could afford. What does that tell you about who is welcome?",
+      "minutes": 24
+    },
+    {
+      "id": "clean-and-holy",
+      "title": "Clean, and made clean",
+      "era": "exodus",
+      "recap": "Leviticus sorts the world into clean and unclean, and gives one day each year when the whole people is made clean before God.",
+      "ideas": ["clean-and-unclean", "outside-the-camp", "day-of-atonement"],
+      "seeIt": {
+        "ref": "Lev 16:21-22",
+        "caption": "The wilderness outside the camp, where the goat carried Israel's sins away."
+      },
+      "spotlight": {
+        "kind": "theme",
+        "id": "forgiveness"
+      },
+      "quizzes": [
+        "clean-and-unclean-quiz",
+        "outside-the-camp-quiz",
+        "day-of-atonement-quiz"
+      ],
+      "reflect": "What would it feel like to hear that every wrong you had done was carried far away?",
+      "minutes": 20
+    },
+    {
+      "id": "be-holy",
+      "title": "Be holy, for I am holy",
+      "era": "exodus",
+      "recap": "At the heart of Leviticus is one command: be holy, because God is holy. It reaches into blood and food, and into how you treat your neighbor.",
+      "ideas": ["life-in-the-blood", "be-holy", "love-your-neighbor"],
+      "spotlight": {
+        "kind": "theme",
+        "id": "love"
+      },
+      "quizzes": [
+        "life-in-the-blood-quiz",
+        "be-holy-quiz",
+        "love-your-neighbor-quiz"
+      ],
+      "reflect": "Jesus called love your neighbor the second greatest command. Who is the neighbor hardest for you to love?",
+      "minutes": 20
+    },
+    {
+      "id": "feasts-and-freedom",
+      "title": "Feasts and freedom",
+      "era": "exodus",
+      "recap": "Holiness also has a calendar: weekly rest, yearly feasts and every fiftieth year a Jubilee, when land goes home and slaves go free.",
+      "ideas": ["appointed-feasts", "jubilee", "walk-among-you"],
+      "spotlight": {
+        "kind": "theme",
+        "id": "redemption"
+      },
+      "quizzes": [
+        "appointed-feasts-quiz",
+        "jubilee-quiz",
+        "walk-among-you-quiz"
+      ],
+      "reflect": "The Jubilee was a reset for a whole society. What would you most want reset?",
+      "minutes": 20
+    },
+    {
+      "id": "breaking-camp",
+      "title": "Breaking camp",
+      "era": "exodus",
+      "recap": "Numbers opens a year after the exodus. Israel is counted, blessed and set in order, and then the cloud lifts. The march begins, and so does the complaining.",
+      "ideas": [
+        "counted-and-camped",
+        "the-lord-bless-you",
+        "when-the-cloud-lifted",
+        "who-will-feed-us-meat",
+        "face-to-face"
+      ],
+      "seeIt": {
+        "place": "mount-sinai",
+        "ref": "Num 10:11-12",
+        "caption": "The Wilderness of Sinai, where Israel camped for almost a year before the cloud lifted."
+      },
+      "spotlight": {
+        "kind": "person",
+        "id": "miriam"
+      },
+      "quizzes": [
+        "counted-and-camped-quiz",
+        "the-lord-bless-you-quiz",
+        "when-the-cloud-lifted-quiz",
+        "who-will-feed-us-meat-quiz",
+        "face-to-face-quiz"
+      ],
+      "reflect": "Israel moved only when the cloud moved. Is there somewhere you are waiting for God's timing?",
+      "minutes": 28
+    },
+    {
+      "id": "twelve-spies",
+      "title": "Twelve spies",
+      "era": "exodus",
+      "recap": "Israel reaches the edge of the promised land. Twelve men go in to look. Ten come back afraid, and the whole people loses its nerve.",
+      "ideas": ["twelve-spies", "forty-years"],
+      "seeIt": {
+        "place": "kadesh",
+        "ref": "Num 13:26",
+        "caption": "Kadesh, the oasis south of Canaan where the spies brought back their report."
+      },
+      "spotlight": {
+        "kind": "person",
+        "id": "caleb"
+      },
+      "quizzes": ["twelve-spies-quiz", "forty-years-quiz"],
+      "reflect": "Ten spies saw giants; two saw God. What makes the difference in what we see?",
+      "minutes": 16
+    },
+    {
+      "id": "wilderness-years",
+      "title": "Forty years in the wilderness",
+      "era": "exodus",
+      "recap": "The generation that refused the land wanders until it dies. There is rebellion, a rock struck in anger, and a bronze snake lifted up for healing.",
+      "ideas": ["korahs-rebellion", "water-from-the-rock", "the-bronze-snake"],
+      "seeIt": {
+        "place": "kadesh",
+        "ref": "Num 20:1",
+        "caption": "Kadesh, where Miriam died and Moses struck the rock."
+      },
+      "spotlight": {
+        "kind": "person",
+        "id": "korah"
+      },
+      "quizzes": [
+        "korahs-rebellion-quiz",
+        "water-from-the-rock-quiz",
+        "the-bronze-snake-quiz"
+      ],
+      "reflect": "Jesus said he would be lifted up like the bronze snake. What do you think he meant?",
+      "minutes": 20
+    },
+    {
+      "id": "the-seer-and-the-star",
+      "title": "The seer and the star",
+      "era": "exodus",
+      "recap": "A new generation reaches the plains of Moab. The king of Moab is afraid and hires a famous seer to curse them, but God has other words for him to say.",
+      "ideas": ["balaams-donkey", "a-star-out-of-jacob"],
+      "seeIt": {
+        "place": "moab",
+        "ref": "Num 22:1",
+        "caption": "The plains of Moab, across the Jordan from Jericho, where Israel camped at the end of the wilderness years."
+      },
+      "spotlight": {
+        "kind": "person",
+        "id": "balaam"
+      },
+      "quizzes": ["balaams-donkey-quiz", "a-star-out-of-jacob-quiz"],
+      "reflect": "A donkey saw what a famous prophet missed. When have you missed what was right in front of you?",
+      "minutes": 16
+    },
+    {
+      "id": "edge-of-the-promise",
+      "title": "At the edge of the promise",
+      "era": "exodus",
+      "recap": "Forty years are over. A new generation is counted on the plains of Moab, five sisters win their father's land, and Moses names the man who will lead after him.",
+      "ideas": [
+        "daughters-of-zelophehad",
+        "a-shepherd-for-the-people",
+        "cities-of-refuge"
+      ],
+      "seeIt": {
+        "place": "jordan-river",
+        "ref": "Num 36:13",
+        "caption": "The Jordan River, the last border between Israel and the land God promised."
+      },
+      "spotlight": {
+        "kind": "person",
+        "id": "joshua"
+      },
+      "quizzes": [
+        "daughters-of-zelophehad-quiz",
+        "a-shepherd-for-the-people-quiz",
+        "cities-of-refuge-quiz"
+      ],
+      "reflect": "Moses asked for a shepherd for the people before he thought of himself. Who has shepherded you?",
+      "minutes": 20
+    }
+  ],
+  "status": "draft"
+}

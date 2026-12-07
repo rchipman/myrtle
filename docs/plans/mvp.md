@@ -27,7 +27,7 @@ reads, readers send feedback, and anything iffy gets discussed and revised.
 | 3 | **Entity paths: 10 people, 5 places, 5 concepts, 5 artifacts** | 25 short paths, each following one person, place, idea or object through the Bible. Suggested picks are below. | 0 |
 | 4 | **Map with 100 to 150 locations and journeys** | That many places drawn on the Atlas with certainty, plus journeys. | 27 written places, 4 journeys (910 located names imported) |
 | 5 | **Glossary fully baked** | Every person, place, object and concept the content tags has an entry with a summary, pronunciation, original name and a sourced claim, and none is a stub. | 103 entities, 21 words |
-| 6 | **10 to 15 paths** | Story and topic paths: The Whole Story from Genesis to Revelation, plus others. | 3 (The Whole Story with 16 sessions, The Christmas Story, Jesus in the Old Testament) |
+| 6 | **10 to 15 paths** | Story and topic paths: The Whole Story from Genesis to Revelation, plus others. | 4 (The Whole Story with 16 sessions, The Christmas Story, Jesus in the Old Testament, The Exodus) |
 | 7 | **Beyond: 5 to 8 more paths** | Besides How We Got the Bible. | 1 (eras I and II) |
 | 8 | **Deep dives for the top 10** | A deep dive each for the 10 most important people, events, concepts or places. | 1 |
 
