@@ -493,8 +493,11 @@ export type PortraitAsset = z.infer<typeof PortraitAsset>;
  */
 export const SceneAsset = z.object({
   id: Id,
-  /** Story-ribbon era (src/lib/story.ts) this scene signs. */
-  era: z.string(),
+  /**
+   * Story-ribbon era (src/lib/story.ts) this scene signs. None for the home
+   * page's door scenes, which belong to no era.
+   */
+  era: z.string().optional(),
   title: z.string(),
   /** Describes the picture for screen readers. */
   alt: z.string().min(20),

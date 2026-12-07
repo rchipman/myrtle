@@ -1,42 +1,26 @@
 import Link from "next/link";
-import type { ReactNode } from "react";
 import { NAV } from "@/lib/story";
 import { CARD_LINK } from "@/lib/ui";
 import { cn } from "@/lib/cn";
-import {
-  AtlasPreview,
-  BEYOND_SCENE_TITLE,
-  BeyondPreview,
-  ReadPreview,
-  PathsPreview,
-} from "./door-previews";
-
-const PREVIEWS: Record<string, { art: ReactNode; note?: string }> = {
-  "/read": { art: <ReadPreview /> },
-  "/atlas": { art: <AtlasPreview /> },
-  "/paths": { art: <PathsPreview /> },
-  "/beyond": {
-    art: <BeyondPreview />,
-    note: BEYOND_SCENE_TITLE && `Illustration · ${BEYOND_SCENE_TITLE}`,
-  },
-};
+import { DOOR_SCENES, ScenePreview, sceneNote } from "./door-previews";
 
 /** The four doors, each with a preview of what is behind it. */
 export function DoorCards() {
   return (
     <ul className="grid gap-(--space-5) sm:grid-cols-2 lg:grid-cols-4">
       {NAV.map((n) => {
-        const p = PREVIEWS[n.href];
+        const scene = DOOR_SCENES[n.href];
+        const note = scene && sceneNote(scene);
         return (
           <li key={n.href}>
             <Link
               href={n.href}
               className={cn(CARD_LINK, "group flex h-full flex-col")}
             >
-              {p.art}
-              {p.note && (
+              {scene && <ScenePreview scene={scene} />}
+              {note && (
                 <span className="mt-(--space-1) type-ui-caption text-ink-muted">
-                  {p.note}
+                  {note}
                 </span>
               )}
               <span className="mt-(--space-4) type-headline-s">{n.label}</span>

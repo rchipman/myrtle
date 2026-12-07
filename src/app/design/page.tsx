@@ -459,7 +459,8 @@ export default function DesignPage() {
                   <p className="mt-1 font-ui text-xs">
                     <span className="font-semibold">{s.title}</span>{" "}
                     <span className="text-ink-muted">
-                      · {eraLabel(s.era)} · {s.refs.join("; ")} · calm: {s.calm}
+                      · {s.era ? eraLabel(s.era) : "home door"} ·{" "}
+                      {s.refs.join("; ")} · calm: {s.calm}
                     </span>
                   </p>
                 </div>

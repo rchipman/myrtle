@@ -237,7 +237,7 @@ export function validate(
 
   // ---- hero scenes
   for (const s of content.scenes) {
-    if (!eraIds.has(s.era))
+    if (s.era !== undefined && !eraIds.has(s.era))
       err(
         s.file,
         `${s.id}.era`,

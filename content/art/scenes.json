@@ -18,9 +18,14 @@
       "era": "creation",
       "title": "The garden at dawn",
       "alt": "A painted river garden at sunrise: fruit trees, deer, lions and lambs drinking side by side, light breaking over the hills. No people.",
-      "refs": ["Genesis 2:8-10"],
+      "refs": [
+        "Genesis 2:8-10"
+      ],
       "source": "docs/art/scenes/scene-creation-v1.png",
-      "focus": [0.62, 0.45],
+      "focus": [
+        0.62,
+        0.45
+      ],
       "calm": "none",
       "review": "approved",
       "notes": "v2 rejected: houses in Eden."
@@ -30,9 +35,15 @@
       "era": "creation",
       "title": "After the flood",
       "alt": "Painted scene: Noah and his family on a rocky slope as animals leave the ark in pairs, a rainbow overhead and a dove carrying an olive leaf.",
-      "refs": ["Genesis 8:11-19", "Genesis 9:13"],
+      "refs": [
+        "Genesis 8:11-19",
+        "Genesis 9:13"
+      ],
       "source": "docs/art/scenes/scene-noah-v1.png",
-      "focus": [0.45, 0.5],
+      "focus": [
+        0.45,
+        0.5
+      ],
       "calm": "none",
       "review": "approved"
     },
@@ -41,9 +52,14 @@
       "era": "patriarchs",
       "title": "Count the stars",
       "alt": "Painted scene: Abraham outside his tents at night, one hand raised toward a sky full of stars.",
-      "refs": ["Genesis 15:5"],
+      "refs": [
+        "Genesis 15:5"
+      ],
       "source": "docs/art/scenes/scene-abraham-v1.png",
-      "focus": [0.62, 0.5],
+      "focus": [
+        0.62,
+        0.5
+      ],
       "calm": "top-left",
       "review": "approved"
     },
@@ -52,9 +68,14 @@
       "era": "exodus",
       "title": "Through the sea",
       "alt": "Painted scene: Moses with his staff raised on a rock as families and flocks cross on dry ground between towering walls of water, a pillar of fire and cloud behind them.",
-      "refs": ["Exodus 14:19-22"],
+      "refs": [
+        "Exodus 14:19-22"
+      ],
       "source": "docs/art/scenes/scene-red-sea-v1.png",
-      "focus": [0.5, 0.5],
+      "focus": [
+        0.5,
+        0.5
+      ],
       "calm": "none",
       "review": "approved",
       "notes": "Strong centre; good for narrow crops."
@@ -64,9 +85,14 @@
       "era": "kingdom",
       "title": "David and Goliath",
       "alt": "Painted scene: the young shepherd David, sling in hand, faces the armoured Philistine Goliath in the Valley of Elah while two armies watch from the hillsides.",
-      "refs": ["1 Samuel 17:40-49"],
+      "refs": [
+        "1 Samuel 17:40-49"
+      ],
       "source": "docs/art/scenes/scene-david-goliath-v1.png",
-      "focus": [0.5, 0.55],
+      "focus": [
+        0.5,
+        0.55
+      ],
       "calm": "none",
       "review": "approved",
       "notes": "The sky above David is too small for overlaid text. Goliath's armour is generic Bronze Age; fine for v1 (see the guide's open notes)."
@@ -76,9 +102,14 @@
       "era": "exile",
       "title": "By the rivers of Babylon",
       "alt": "Painted scene: exiles sit by a river with harps hung in the trees above them, the walls and ziggurat of Babylon across the water.",
-      "refs": ["Psalm 137:1-2"],
+      "refs": [
+        "Psalm 137:1-2"
+      ],
       "source": "docs/art/scenes/scene-exile-v1.png",
-      "focus": [0.35, 0.55],
+      "focus": [
+        0.35,
+        0.55
+      ],
       "calm": "top-right",
       "review": "approved"
     },
@@ -87,9 +118,15 @@
       "era": "jesus",
       "title": "The shepherds come",
       "alt": "Painted scene: in a lamplit cave-stable, Mary kneels by the manger with Joseph beside her as shepherds and their sheep arrive under a night sky.",
-      "refs": ["Luke 2:7", "Luke 2:15-16"],
+      "refs": [
+        "Luke 2:7",
+        "Luke 2:15-16"
+      ],
       "source": "docs/art/scenes/scene-nativity-v1.png",
-      "focus": [0.62, 0.55],
+      "focus": [
+        0.62,
+        0.55
+      ],
       "calm": "none",
       "review": "approved",
       "notes": "v1 rejected: conflated Matthew's star with Luke's shepherds."
@@ -99,9 +136,14 @@
       "era": "jesus",
       "title": "The Sermon on the Mount",
       "alt": "Painted scene: Jesus sits teaching on a grassy hillside above the Sea of Galilee, Peter beside him, a large crowd of families listening.",
-      "refs": ["Matthew 5:1-2"],
+      "refs": [
+        "Matthew 5:1-2"
+      ],
       "source": "docs/art/scenes/scene-sermon-mount-v1.png",
-      "focus": [0.6, 0.5],
+      "focus": [
+        0.6,
+        0.5
+      ],
       "calm": "top-left",
       "review": "approved"
     },
@@ -110,9 +152,15 @@
       "era": "jesus",
       "title": "The empty tomb",
       "alt": "Painted scene at dawn: Mary Magdalene and two other women with spice jars stand before an open tomb, its round stone rolled away and the linen cloths lying inside.",
-      "refs": ["Mark 16:1-4", "John 20:1"],
+      "refs": [
+        "Mark 16:1-4",
+        "John 20:1"
+      ],
       "source": "docs/art/scenes/scene-empty-tomb-v1.png",
-      "focus": [0.55, 0.5],
+      "focus": [
+        0.55,
+        0.5
+      ],
       "calm": "none",
       "review": "approved"
     },
@@ -121,12 +169,59 @@
       "era": "early-church",
       "title": "To the nations",
       "alt": "Painted scene: Paul stands at the bow of a sailing ship holding a letter, companions beside him, a harbour town on the far shore.",
-      "refs": ["Acts 27:1-2"],
+      "refs": [
+        "Acts 27:1-2"
+      ],
       "source": "docs/art/scenes/scene-paul-voyage-v1.png",
-      "focus": [0.4, 0.5],
+      "focus": [
+        0.4,
+        0.5
+      ],
       "calm": "top-right",
       "review": "approved",
       "notes": "v2 rejected: included Peter, who wasn't on the voyage."
+    },
+    {
+      "id": "scene-door-read",
+      "title": "The scribe's table",
+      "alt": "Painted scene: a scroll unrolled across a wooden table beside an open book, an oil lamp and reed pens, shelves of rolled scrolls behind and olive trees through the window.",
+      "refs": [],
+      "source": "docs/art/scenes/scene-door-read-v1.png",
+      "focus": [
+        0.38,
+        0.68
+      ],
+      "calm": "none",
+      "review": "approved",
+      "notes": "Home page Read door (Rob, 2026-12-07). No era."
+    },
+    {
+      "id": "scene-door-atlas",
+      "title": "The lands of the Bible",
+      "alt": "Painted scene: an old picture map of the eastern Mediterranean and the rivers to the east, held flat by stones on a wooden table, with a brass compass and a reed pen.",
+      "refs": [],
+      "source": "docs/art/scenes/scene-door-atlas-v1.png",
+      "focus": [
+        0.5,
+        0.45
+      ],
+      "calm": "none",
+      "review": "approved",
+      "notes": "Home page Atlas door (Rob, 2026-12-07). No era. Earlier tries wrote place names on the map; this one is pictures only."
+    },
+    {
+      "id": "scene-door-paths",
+      "title": "The road ahead",
+      "alt": "Painted scene: a dusty road winding between olive trees and stone walls toward a walled hill town, two travellers and a donkey far along it.",
+      "refs": [],
+      "source": "docs/art/scenes/scene-door-paths-v1.png",
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "calm": "none",
+      "review": "approved",
+      "notes": "Home page Paths door (Rob, 2026-12-07). No era."
     }
   ]
 }
