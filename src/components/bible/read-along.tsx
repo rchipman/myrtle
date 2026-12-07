@@ -550,7 +550,7 @@ export function ReadAlong({
           heardAt.current = -1;
           setPlaying(false);
           close();
-          if (done) sendChapterFinished("listened");
+          sendChapterFinished("listened", done);
         }}
         onError={() => setFailed(true)}
       />

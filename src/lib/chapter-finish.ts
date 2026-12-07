@@ -9,11 +9,19 @@ export const CHAPTER_FINISHED = "myrtle:chapter-finished";
 /** Asks the chapter's questions to open, one at a time. */
 export const OPEN_CHECK = "myrtle:open-check";
 
-export type ChapterFinished = { how: "listened" | "read" };
+/** `counted` false: the reading ran out but too little of it was heard (it
+ * was started partway, or skipped through) to earn the award; autoplay still
+ * carries on (Rob, 2026-12-07: "autoplay doesn't appear to be working"). */
+export type ChapterFinished = { how: "listened" | "read"; counted?: boolean };
 
-export function sendChapterFinished(how: ChapterFinished["how"]) {
+export function sendChapterFinished(
+  how: ChapterFinished["how"],
+  counted = true,
+) {
   window.dispatchEvent(
-    new CustomEvent<ChapterFinished>(CHAPTER_FINISHED, { detail: { how } }),
+    new CustomEvent<ChapterFinished>(CHAPTER_FINISHED, {
+      detail: { how, counted },
+    }),
   );
 }
 

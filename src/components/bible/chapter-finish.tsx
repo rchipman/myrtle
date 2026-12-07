@@ -36,6 +36,9 @@ type Finish = {
   ask: boolean;
   /** Seconds before the next chapter starts, or null when it won't. */
   left: number | null;
+  /** False when the reading ended without earning anything (not enough of
+   * it heard, or the chapter already finished on this visit). */
+  earned: boolean;
 };
 
 export function ChapterFinish({
@@ -75,13 +78,29 @@ export function ChapterFinish({
       xp,
       ask: !!score && score.correct < score.total,
       left: how === "listened" && next && autoplayOn() ? COUNTDOWN : null,
+      earned: true,
+    });
+  });
+  /** The reading ran out with nothing to award: autoplay still carries on. */
+  const ended = useEffectEvent(() => {
+    if (!next || !autoplayOn()) return;
+    setFinish({
+      how: "listened",
+      fresh: false,
+      xp: false,
+      ask: false,
+      left: COUNTDOWN,
+      earned: false,
     });
   });
 
   // heard to the end (the player says so)
   useEffect(() => {
-    const on = (e: Event) =>
-      complete((e as CustomEvent<ChapterFinished>).detail.how);
+    const on = (e: Event) => {
+      const { how, counted } = (e as CustomEvent<ChapterFinished>).detail;
+      if (counted !== false && !done.current) complete(how);
+      else if (how === "listened") ended();
+    };
     window.addEventListener(CHAPTER_FINISHED, on);
     return () => window.removeEventListener(CHAPTER_FINISHED, on);
   }, []);
@@ -173,7 +192,9 @@ export function ChapterFinish({
               <Icon className="size-5" />
             </span>
             <div className="flex-1" role="status">
-              {finish.fresh ? (
+              {!finish.earned ? (
+                <p className="text-base">The reading of {title} is over.</p>
+              ) : finish.fresh ? (
                 <>
                   <p className="type-ui-label text-ink-muted">
                     Chapter award: {award}
