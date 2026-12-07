@@ -1019,6 +1019,15 @@ html .tr-pair[data-pick="KJV"] [data-tr="BSB"] {
   inset: 0;
   animation: none;
 }
+/* The rest of a deck that doesn't fit (idea-deck.tsx): two cards' edges
+   showing under the top one. */
+.deck-stack {
+  box-shadow:
+    3px 3px 0 -1px var(--surface-raised),
+    3px 3px 0 0 var(--rule-strong),
+    6px 6px 0 -1px var(--surface-raised),
+    6px 6px 0 0 var(--rule-strong);
+}
 /* The picture credits close the right page. */
 .book-credits {
   margin-top: var(--space-6);
