@@ -7,7 +7,7 @@
       "from": [6, 17],
       "to": [6, 92],
       "text": "“God has made me laugh, and everyone who hears of this will laugh with me.”",
-      "checked": false,
+      "checked": true,
       "who": "sarah"
     },
     {
@@ -15,21 +15,23 @@
       "from": [7, 11],
       "to": [7, 116],
       "text": "“Who would have told Abraham that Sarah would nurse children? Yet I have borne him a son in his old age.”",
-      "checked": false
+      "checked": true,
+      "who": "sarah"
     },
     {
       "id": "q3",
       "from": [10, 25],
       "to": [10, 142],
       "text": "“Expel the slave woman and her son, for the slave woman’s son will never share in the inheritance with my son Isaac!”",
-      "checked": false
+      "checked": true,
+      "who": "sarah"
     },
     {
       "id": "q4",
       "from": [12, 25],
       "to": [13, 86],
       "text": "“Do not be distressed about the boy and your maidservant. Listen to everything that Sarah tells you, for through Isaac your offspring will be reckoned. But I will also make a nation of the slave woman’s son, because he is your offspring.”",
-      "checked": false,
+      "checked": true,
       "who": "lord"
     },
     {
@@ -37,29 +39,33 @@
       "from": [16, 75],
       "to": [16, 112],
       "text": "“I cannot bear to watch the boy die!”",
-      "checked": false
+      "checked": true,
+      "who": "hagar"
     },
     {
       "id": "q6",
       "from": [17, 87],
       "to": [18, 92],
       "text": "“What is wrong, Hagar? Do not be afraid, for God has heard the voice of the boy where he lies. Get up, lift up the boy, and take him by the hand, for I will make him into a great nation.”",
-      "checked": false,
-      "label": "the angel of the LORD"
+      "checked": true,
+      "label": "the angel of the LORD",
+      "note": "the text says 'the angel of God'; readings differ on whether the angel of the LORD is God himself speaking"
     },
     {
       "id": "q7",
       "from": [22, 77],
       "to": [23, 208],
       "text": "“God is with you in all that you do. Now, therefore, swear to me here before God that you will not deal falsely with me or my children or descendants. Show to me and to the country in which you reside the same kindness that I have shown to you.”",
-      "checked": false
+      "checked": true,
+      "who": "abimelech-gen-20-2",
+      "note": "Abimelech and Phicol speak together; the words are Abimelech's"
     },
     {
       "id": "q8",
       "from": [24, 21],
       "to": [24, 34],
       "text": "“I swear it.”",
-      "checked": false,
+      "checked": true,
       "who": "abraham"
     },
     {
@@ -67,7 +73,7 @@
       "from": [26, 19],
       "to": [26, 116],
       "text": "“I do not know who has done this. You did not tell me, so I have not heard about it until today.”",
-      "checked": false,
+      "checked": true,
       "who": "abimelech-gen-20-2"
     },
     {
@@ -75,7 +81,7 @@
       "from": [29, 25],
       "to": [29, 72],
       "text": "“Why have you set apart these seven ewe lambs?”",
-      "checked": false,
+      "checked": true,
       "who": "abimelech-gen-20-2"
     },
     {
@@ -83,7 +89,8 @@
       "from": [30, 12],
       "to": [30, 100],
       "text": "“You are to accept the seven ewe lambs from my hand as my witness that I dug this well.”",
-      "checked": false
+      "checked": true,
+      "who": "abraham"
     }
   ]
 }

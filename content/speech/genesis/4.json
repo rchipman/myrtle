@@ -7,14 +7,15 @@
       "from": [1, 84],
       "to": [1, 139],
       "text": "“With the help of the LORD I have brought forth a man,”",
-      "checked": false
+      "checked": true,
+      "who": "eve"
     },
     {
       "id": "q2",
       "from": [6, 0],
       "to": [6, 20],
       "text": "“Why are you angry,”",
-      "checked": false,
+      "checked": true,
       "who": "lord"
     },
     {
@@ -22,7 +23,7 @@
       "from": [6, 44],
       "to": [7, 161],
       "text": "“and why has your countenance fallen? If you do what is right, will you not be accepted? But if you refuse to do what is right, sin is crouching at your door; it desires you, but you must master it.”",
-      "checked": false,
+      "checked": true,
       "who": "lord"
     },
     {
@@ -30,7 +31,7 @@
       "from": [8, 36],
       "to": [8, 65],
       "text": "“Let us go out to the field.”",
-      "checked": false,
+      "checked": true,
       "who": "cain"
     },
     {
@@ -38,7 +39,7 @@
       "from": [9, 27],
       "to": [9, 56],
       "text": "“Where is your brother Abel?”",
-      "checked": false,
+      "checked": true,
       "who": "lord"
     },
     {
@@ -46,21 +47,23 @@
       "from": [9, 57],
       "to": [9, 73],
       "text": "“I do not know!”",
-      "checked": false
+      "checked": true,
+      "who": "cain"
     },
     {
       "id": "q7",
       "from": [9, 87],
       "to": [9, 114],
       "text": "“Am I my brother’s keeper?”",
-      "checked": false
+      "checked": true,
+      "who": "cain"
     },
     {
       "id": "q8",
       "from": [10, 0],
       "to": [10, 21],
       "text": "“What have you done?”",
-      "checked": false,
+      "checked": true,
       "who": "lord"
     },
     {
@@ -68,7 +71,7 @@
       "from": [10, 40],
       "to": [12, 122],
       "text": "“The voice of your brother’s blood cries out to Me from the ground. Now you are cursed and banished from the ground, which has opened its mouth to receive your brother’s blood from your hand. When you till the ground, it will no longer yield its produce to you. You will be a fugitive and a wanderer on the earth.”",
-      "checked": false,
+      "checked": true,
       "who": "lord"
     },
     {
@@ -76,7 +79,7 @@
       "from": [13, 27],
       "to": [14, 186],
       "text": "“My punishment is greater than I can bear. Behold, this day You have driven me from the face of the earth, and from Your face I will be hidden; I will be a fugitive and a wanderer on the earth, and whoever finds me will kill me.”",
-      "checked": false,
+      "checked": true,
       "who": "cain"
     },
     {
@@ -84,7 +87,7 @@
       "from": [15, 0],
       "to": [15, 9],
       "text": "“Not so!”",
-      "checked": false,
+      "checked": true,
       "who": "lord"
     },
     {
@@ -92,7 +95,7 @@
       "from": [15, 28],
       "to": [15, 88],
       "text": "“If anyone slays Cain, then Cain will be avenged sevenfold.”",
-      "checked": false,
+      "checked": true,
       "who": "lord"
     },
     {
@@ -100,7 +103,7 @@
       "from": [23, 31],
       "to": [24, 61],
       "text": "“Adah and Zillah, hear my voice; wives of Lamech, listen to my speech. For I have slain a man for wounding me, a young man for striking me. If Cain is avenged sevenfold, then Lamech seventy-sevenfold.”",
-      "checked": false,
+      "checked": true,
       "who": "lamech-gen-4-18"
     },
     {
@@ -108,7 +111,8 @@
       "from": [25, 100],
       "to": [25, 174],
       "text": "“God has granted me another seed in place of Abel, since Cain killed him.”",
-      "checked": false
+      "checked": true,
+      "who": "eve"
     }
   ]
 }

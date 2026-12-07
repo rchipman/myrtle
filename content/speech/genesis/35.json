@@ -7,7 +7,7 @@
       "from": [1, 24],
       "to": [1, 157],
       "text": "“Arise, go up to Bethel, and settle there. Build an altar there to the God who appeared to you when you fled from your brother Esau.”",
-      "checked": false,
+      "checked": true,
       "who": "lord"
     },
     {
@@ -15,7 +15,7 @@
       "from": [2, 55],
       "to": [3, 153],
       "text": "“Get rid of the foreign gods that are among you. Purify yourselves and change your garments. Then let us arise and go to Bethel. I will build an altar there to God, who answered me in my day of distress. He has been with me wherever I have gone.”",
-      "checked": false,
+      "checked": true,
       "who": "jacob"
     },
     {
@@ -23,7 +23,7 @@
       "from": [10, 21],
       "to": [10, 120],
       "text": "“Though your name is Jacob, you will no longer be called Jacob. Instead, your name will be Israel.”",
-      "checked": false,
+      "checked": true,
       "who": "lord"
     },
     {
@@ -31,7 +31,7 @@
       "from": [11, 18],
       "to": [12, 119],
       "text": "“I am God Almighty. Be fruitful and multiply. A nation—even a company of nations—shall come from you, and kings shall descend from you. The land that I gave to Abraham and Isaac I will give to you, and I will give this land to your descendants after you.”",
-      "checked": false,
+      "checked": true,
       "who": "lord"
     },
     {
@@ -39,7 +39,8 @@
       "from": [17, 50],
       "to": [17, 101],
       "text": "“Do not be afraid, for you are having another son.”",
-      "checked": false
+      "checked": true,
+      "label": "the midwife"
     }
   ]
 }

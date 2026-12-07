@@ -7,7 +7,7 @@
       "from": [4, 34],
       "to": [4, 63],
       "text": "“Get me this girl as a wife.”",
-      "checked": false,
+      "checked": true,
       "who": "shechem-gen-33-19"
     },
     {
@@ -15,7 +15,7 @@
       "from": [8, 24],
       "to": [10, 120],
       "text": "“My son Shechem longs for your daughter. Please give her to him as his wife. Intermarry with us; give us your daughters and take our daughters for yourselves. You may settle among us, and the land will be open to you. Live here, move about freely, and acquire your own property.”",
-      "checked": false,
+      "checked": true,
       "who": "hamor"
     },
     {
@@ -23,7 +23,7 @@
       "from": [11, 50],
       "to": [12, 115],
       "text": "“Grant me this favor, and I will give you whatever you ask. Demand a high dowry and an expensive gift, and I will give you whatever you ask. Only give me the girl as my wife!”",
-      "checked": false,
+      "checked": true,
       "who": "shechem-gen-33-19"
     },
     {
@@ -31,28 +31,31 @@
       "from": [14, 0],
       "to": [14, 28],
       "text": "“We cannot do such a thing,”",
-      "checked": false
+      "checked": true,
+      "label": "Jacob's sons"
     },
     {
       "id": "q5",
       "from": [14, 40],
       "to": [17, 82],
       "text": "“To give our sister to an uncircumcised man would be a disgrace to us. We will consent to this on one condition, that you become circumcised like us—every one of your males. Then we will give you our daughters and take your daughters for ourselves. We will dwell among you and become one people. But if you will not agree to be circumcised, then we will take our sister and go.”",
-      "checked": false
+      "checked": true,
+      "label": "Jacob's sons"
     },
     {
       "id": "q6",
       "from": [21, 0],
       "to": [23, 139],
       "text": "“These men are at peace with us. Let them live and trade in our land; indeed, it is large enough for them. Let us take their daughters in marriage and give our daughters to them. But only on this condition will the men agree to dwell with us and be one people: if all our men are circumcised as they are. Will not their livestock, their possessions, and all their animals become ours? Only let us consent to them, and they will dwell among us.”",
-      "checked": false
+      "checked": true,
+      "label": "Hamor and Shechem"
     },
     {
       "id": "q7",
       "from": [30, 36],
       "to": [30, 251],
       "text": "“You have brought trouble upon me by making me a stench to the Canaanites and Perizzites, the people of this land. We are few in number; if they unite against me and attack me, I and my household will be destroyed.”",
-      "checked": false,
+      "checked": true,
       "who": "jacob"
     },
     {
@@ -60,7 +63,8 @@
       "from": [31, 18],
       "to": [31, 72],
       "text": "“Should he have treated our sister like a prostitute?”",
-      "checked": false
+      "checked": true,
+      "label": "Simeon and Levi"
     }
   ]
 }

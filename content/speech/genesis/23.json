@@ -7,50 +7,55 @@
       "from": [4, 0],
       "to": [4, 105],
       "text": "“I am a foreigner and an outsider among you. Give me a burial site among you so that I can bury my dead.”",
-      "checked": false
+      "checked": true,
+      "who": "abraham"
     },
     {
       "id": "q2",
       "from": [6, 0],
       "to": [6, 155],
       "text": "“Listen to us, sir. You are God’s chosen one among us. Bury your dead in the finest of our tombs. None of us will withhold his tomb for burying your dead.”",
-      "checked": false
+      "checked": true,
+      "label": "the Hittites"
     },
     {
       "id": "q3",
       "from": [8, 0],
       "to": [8, 44],
       "text": "“If you are willing for me to bury my dead,”",
-      "checked": false
+      "checked": true,
+      "who": "abraham"
     },
     {
       "id": "q4",
       "from": [8, 62],
       "to": [9, 174],
       "text": "“listen to me, and approach Ephron son of Zohar on my behalf to sell me the cave of Machpelah that belongs to him; it is at the end of his field. Let him sell it to me in your presence for full price, so that I may have a burial site.”",
-      "checked": false
+      "checked": true,
+      "who": "abraham"
     },
     {
       "id": "q5",
       "from": [11, 0],
       "to": [11, 152],
       "text": "“No, my lord. Listen to me. I give you the field, and I give you the cave that is in it. I give it to you in the presence of my people. Bury your dead.”",
-      "checked": false,
-      "who": "heth"
+      "checked": true,
+      "who": "ephron"
     },
     {
       "id": "q6",
       "from": [13, 38],
       "to": [13, 164],
       "text": "“If you will please listen to me, I will pay you the price of the field. Accept it from me, so that I may bury my dead there.”",
-      "checked": false
+      "checked": true,
+      "who": "abraham"
     },
     {
       "id": "q7",
       "from": [15, 0],
       "to": [15, 127],
       "text": "“Listen to me, my lord. The land is worth four hundred shekels of silver, but what is that between you and me? Bury your dead.”",
-      "checked": false,
+      "checked": true,
       "who": "ephron"
     }
   ]

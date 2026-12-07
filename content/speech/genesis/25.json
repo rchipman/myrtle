@@ -7,28 +7,31 @@
       "from": [22, 69],
       "to": [22, 99],
       "text": "“Why is this happening to me?”",
-      "checked": false
+      "checked": true,
+      "who": "rebekah"
     },
     {
       "id": "q2",
       "from": [23, 24],
       "to": [23, 188],
       "text": "“Two nations are in your womb, and two peoples from within you will be separated; one people will be stronger than the other, and the older will serve the younger.”",
-      "checked": false
+      "checked": true,
+      "who": "lord"
     },
     {
       "id": "q3",
       "from": [30, 18],
       "to": [30, 72],
       "text": "“Let me eat some of that red stew, for I am famished.”",
-      "checked": false
+      "checked": true,
+      "who": "esau"
     },
     {
       "id": "q4",
       "from": [31, 0],
       "to": [31, 32],
       "text": "“First sell me your birthright,”",
-      "checked": false,
+      "checked": true,
       "who": "jacob"
     },
     {
@@ -36,7 +39,7 @@
       "from": [32, 0],
       "to": [32, 7],
       "text": "“Look,”",
-      "checked": false,
+      "checked": true,
       "who": "esau"
     },
     {
@@ -44,7 +47,7 @@
       "from": [32, 19],
       "to": [32, 75],
       "text": "“I am about to die, so what good is a birthright to me?”",
-      "checked": false,
+      "checked": true,
       "who": "esau"
     },
     {
@@ -52,7 +55,7 @@
       "from": [33, 0],
       "to": [33, 20],
       "text": "“Swear to me first,”",
-      "checked": false,
+      "checked": true,
       "who": "jacob"
     }
   ]

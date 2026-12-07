@@ -7,21 +7,23 @@
       "from": [1, 52],
       "to": [1, 62],
       "text": "“Abraham!”",
-      "checked": false
+      "checked": true,
+      "who": "lord"
     },
     {
       "id": "q2",
       "from": [1, 63],
       "to": [1, 75],
       "text": "“Here I am,”",
-      "checked": false
+      "checked": true,
+      "who": "abraham"
     },
     {
       "id": "q3",
       "from": [2, 0],
       "to": [2, 16],
       "text": "“Take your son,”",
-      "checked": false,
+      "checked": true,
       "who": "lord"
     },
     {
@@ -29,7 +31,7 @@
       "from": [2, 27],
       "to": [2, 178],
       "text": "“your only son Isaac, whom you love, and go to the land of Moriah. Offer him there as a burnt offering on one of the mountains, which I will show you.”",
-      "checked": false,
+      "checked": true,
       "who": "lord"
     },
     {
@@ -37,7 +39,7 @@
       "from": [5, 0],
       "to": [5, 28],
       "text": "“Stay here with the donkey,”",
-      "checked": false,
+      "checked": true,
       "who": "abraham"
     },
     {
@@ -45,7 +47,7 @@
       "from": [5, 56],
       "to": [5, 134],
       "text": "“The boy and I will go over there to worship, and then we will return to you.”",
-      "checked": false,
+      "checked": true,
       "who": "abraham"
     },
     {
@@ -53,7 +55,7 @@
       "from": [7, 39],
       "to": [7, 51],
       "text": "“My father!”",
-      "checked": false,
+      "checked": true,
       "who": "isaac"
     },
     {
@@ -61,14 +63,15 @@
       "from": [7, 52],
       "to": [7, 72],
       "text": "“Here I am, my son,”",
-      "checked": false
+      "checked": true,
+      "who": "abraham"
     },
     {
       "id": "q9",
       "from": [7, 85],
       "to": [7, 118],
       "text": "“The fire and the wood are here,”",
-      "checked": false,
+      "checked": true,
       "who": "isaac"
     },
     {
@@ -76,7 +79,7 @@
       "from": [7, 131],
       "to": [7, 178],
       "text": "“but where is the lamb for the burnt offering?”",
-      "checked": false,
+      "checked": true,
       "who": "isaac"
     },
     {
@@ -84,7 +87,7 @@
       "from": [8, 18],
       "to": [8, 85],
       "text": "“God Himself will provide the lamb for the burnt offering, my son.”",
-      "checked": false,
+      "checked": true,
       "who": "abraham"
     },
     {
@@ -92,51 +95,60 @@
       "from": [11, 63],
       "to": [11, 82],
       "text": "“Abraham, Abraham!”",
-      "checked": false,
-      "label": "the angel of the LORD"
+      "checked": true,
+      "label": "the angel of the LORD",
+      "note": "readings differ on whether the angel of the LORD is God himself speaking"
     },
     {
       "id": "q13",
       "from": [11, 83],
       "to": [11, 95],
       "text": "“Here I am,”",
-      "checked": false
+      "checked": true,
+      "who": "abraham"
     },
     {
       "id": "q14",
       "from": [12, 0],
       "to": [12, 53],
       "text": "“Do not lay a hand on the boy or do anything to him,”",
-      "checked": false
+      "checked": true,
+      "label": "the angel of the LORD",
+      "note": "readings differ on whether the angel of the LORD is God himself speaking"
     },
     {
       "id": "q15",
       "from": [12, 70],
       "to": [12, 156],
       "text": "“for now I know that you fear God, since you have not withheld your only son from me.”",
-      "checked": false
+      "checked": true,
+      "label": "the angel of the LORD",
+      "note": "readings differ on whether the angel of the LORD is God himself speaking"
     },
     {
       "id": "q16",
       "from": [14, 80],
       "to": [14, 130],
       "text": "“On the mountain of the LORD it will be provided.”",
-      "checked": false,
-      "who": "abraham"
+      "checked": true,
+      "label": "the saying"
     },
     {
       "id": "q17",
       "from": [16, 8],
       "to": [18, 103],
       "text": "“By Myself I have sworn, declares the LORD, that because you have done this and have not withheld your only son, I will surely bless you, and I will multiply your descendants like the stars in the sky and the sand on the seashore. Your descendants will possess the gates of their enemies. And through your offspring all nations of the earth will be blessed, because you have obeyed My voice.”",
-      "checked": false
+      "checked": true,
+      "label": "the angel of the LORD",
+      "note": "the angel speaks God's oath ('declares the LORD'); readings differ on whether the angel of the LORD is God himself speaking"
     },
     {
       "id": "q18",
       "from": [20, 35],
       "to": [22, 45],
       "text": "“Milcah has also borne sons to your brother Nahor: Uz the firstborn, his brother Buz, Kemuel (the father of Aram), Chesed, Hazo, Pildash, Jidlaph, and Bethuel.”",
-      "checked": false
+      "checked": true,
+      "label": "the messenger"
     }
   ]
 }

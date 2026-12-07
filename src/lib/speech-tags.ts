@@ -60,7 +60,8 @@ export type VerseSpeech = {
 };
 
 /**
- * Each verse's spoken ranges. Quotes within quotes come first, so the person
+ * Each verse's spoken ranges. Quotes within quotes come first (innermost
+ * first), so the person
  * quoted claims their words (speechSegments keeps the first claim).
  */
 export function speechByVerse(
@@ -69,10 +70,13 @@ export function speechByVerse(
   nameOf: (id: string) => string | undefined,
 ): Map<number, VerseSpeech[]> {
   const out = new Map<number, VerseSpeech[]>();
-  const ordered = [
-    ...quotes.filter((q) => q.within),
-    ...quotes.filter((q) => !q.within),
-  ];
+  const byId = new Map(quotes.map((q) => [q.id, q]));
+  const depth = (q: TaggedQuote): number => {
+    const up = q.within ? byId.get(q.within) : undefined;
+    return up && up !== q ? 1 + depth(up) : 0;
+  };
+  // innermost first
+  const ordered = [...quotes].sort((a, b) => depth(b) - depth(a));
   for (const q of ordered) {
     const speaker = q.label ?? (q.who ? nameOf(q.who) : undefined);
     const divine = q.who ? DIVINE[q.who] : undefined;

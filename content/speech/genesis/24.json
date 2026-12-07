@@ -7,7 +7,7 @@
       "from": [2, 84],
       "to": [4, 74],
       "text": "“Place your hand under my thigh, and I will have you swear by the LORD, the God of heaven and the God of earth, that you will not take a wife for my son from the daughters of the Canaanites among whom I am dwelling, but will go to my country and my kindred to take a wife for my son Isaac.”",
-      "checked": false,
+      "checked": true,
       "who": "abraham"
     },
     {
@@ -15,14 +15,16 @@
       "from": [5, 23],
       "to": [5, 147],
       "text": "“What if the woman is unwilling to follow me to this land? Shall I then take your son back to the land from which you came?”",
-      "checked": false
+      "checked": true,
+      "label": "the servant",
+      "note": "often identified with Eliezer (15:2), but the text does not name him"
     },
     {
       "id": "q3",
       "from": [6, 17],
       "to": [8, 127],
       "text": "“Make sure that you do not take my son back there. The LORD, the God of heaven, who brought me from my father’s house and my native land, who spoke to me and promised me on oath, saying, ‘To your offspring I will give this land’—He will send His angel before you so that you can take a wife for my son from there. And if the woman is unwilling to follow you, then you are released from this oath of mine. Only do not take my son back there.”",
-      "checked": false,
+      "checked": true,
       "who": "abraham"
     },
     {
@@ -30,108 +32,122 @@
       "from": [7, 136],
       "to": [7, 177],
       "text": "‘To your offspring I will give this land’",
-      "checked": false,
-      "within": "q3"
+      "checked": true,
+      "within": "q3",
+      "who": "lord"
     },
     {
       "id": "q5",
       "from": [12, 0],
       "to": [12, 35],
       "text": "“O LORD, God of my master Abraham,”",
-      "checked": false
+      "checked": true,
+      "label": "the servant"
     },
     {
       "id": "q6",
       "from": [12, 47],
       "to": [14, 281],
       "text": "“please grant me success today, and show kindness to my master Abraham. Here I am, standing beside the spring, and the daughters of the townspeople are coming out to draw water. Now may it happen that the girl to whom I say, ‘Please let down your jar that I may drink,’ and who responds, ‘Drink, and I will water your camels as well’—let her be the one You have appointed for Your servant Isaac. By this I will know that You have shown kindness to my master.”",
-      "checked": false
+      "checked": true,
+      "label": "the servant"
     },
     {
       "id": "q7",
       "from": [14, 47],
       "to": [14, 91],
       "text": "‘Please let down your jar that I may drink,’",
-      "checked": false,
-      "within": "q6"
+      "checked": true,
+      "within": "q6",
+      "label": "the servant"
     },
     {
       "id": "q8",
       "from": [14, 110],
       "to": [14, 155],
       "text": "‘Drink, and I will water your camels as well’",
-      "checked": false,
-      "within": "q6"
+      "checked": true,
+      "within": "q6",
+      "label": "the girl"
     },
     {
       "id": "q9",
       "from": [17, 41],
       "to": [17, 91],
       "text": "“Please let me have a little water from your jar.”",
-      "checked": false
+      "checked": true,
+      "label": "the servant"
     },
     {
       "id": "q10",
       "from": [18, 0],
       "to": [18, 17],
       "text": "“Drink, my lord,”",
-      "checked": false
+      "checked": true,
+      "who": "rebekah"
     },
     {
       "id": "q11",
       "from": [19, 43],
       "to": [19, 121],
       "text": "“I will also draw water for your camels, until they have had enough to drink.”",
-      "checked": false
+      "checked": true,
+      "who": "rebekah"
     },
     {
       "id": "q12",
       "from": [23, 0],
       "to": [23, 25],
       "text": "“Whose daughter are you?”",
-      "checked": false
+      "checked": true,
+      "label": "the servant"
     },
     {
       "id": "q13",
       "from": [23, 36],
       "to": [23, 117],
       "text": "“Please tell me, is there room in your father’s house for us to spend the night?”",
-      "checked": false
+      "checked": true,
+      "label": "the servant"
     },
     {
       "id": "q14",
       "from": [24, 13],
       "to": [24, 79],
       "text": "“I am the daughter of Bethuel, the son that Milcah bore to Nahor.”",
-      "checked": false
+      "checked": true,
+      "who": "rebekah"
     },
     {
       "id": "q15",
       "from": [25, 16],
       "to": [25, 98],
       "text": "“We have plenty of straw and feed, as well as a place for you to spend the night.”",
-      "checked": false
+      "checked": true,
+      "who": "rebekah"
     },
     {
       "id": "q16",
       "from": [27, 8],
       "to": [27, 212],
       "text": "“Blessed be the LORD, the God of my master Abraham, who has not withheld His kindness and faithfulness from my master. As for me, the LORD has led me on the journey to the house of my master’s relatives.”",
-      "checked": false
+      "checked": true,
+      "label": "the servant"
     },
     {
       "id": "q17",
       "from": [30, 97],
       "to": [30, 123],
       "text": "“The man said this to me,”",
-      "checked": false
+      "checked": true,
+      "who": "rebekah"
     },
     {
       "id": "q18",
       "from": [31, 0],
       "to": [31, 40],
       "text": "“Come, you who are blessed by the LORD,”",
-      "checked": false,
+      "checked": true,
       "who": "laban"
     },
     {
@@ -139,7 +155,7 @@
       "from": [31, 53],
       "to": [31, 139],
       "text": "“Why are you standing out here? I have prepared the house and a place for the camels.”",
-      "checked": false,
+      "checked": true,
       "who": "laban"
     },
     {
@@ -147,171 +163,193 @@
       "from": [33, 49],
       "to": [33, 107],
       "text": "“I will not eat until I have told you what I came to say.”",
-      "checked": false
+      "checked": true,
+      "label": "the servant"
     },
     {
       "id": "q21",
       "from": [33, 123],
       "to": [33, 138],
       "text": "“Please speak.”",
-      "checked": false
+      "checked": true,
+      "who": "laban"
     },
     {
       "id": "q22",
       "from": [34, 0],
       "to": [34, 25],
       "text": "“I am Abraham’s servant,”",
-      "checked": false
+      "checked": true,
+      "label": "the servant"
     },
     {
       "id": "q23",
       "from": [35, 0],
       "to": [49, 123],
       "text": "“The LORD has greatly blessed my master, and he has become rich. He has given him sheep and cattle, silver and gold, menservants and maidservants, camels and donkeys. My master’s wife Sarah has borne him a son in her old age, and my master has given him everything he owns. My master made me swear an oath and said, ‘You shall not take a wife for my son from the daughters of the Canaanites in whose land I dwell, but you shall go to my father’s house and to my kindred to take a wife for my son.’ Then I asked my master, ‘What if the woman will not come back with me?’ And he told me, ‘The LORD, before whom I have walked, will send His angel with you and make your journey a success, so that you may take a wife for my son from my kindred and from my father’s house. And when you go to my kindred, if they refuse to give her to you, then you will be released from my oath.’ So when I came to the spring today, I prayed: O LORD, God of my master Abraham, if only You would make my journey a success! Here I am, standing beside this spring. Now if a maiden comes out to draw water and I say to her, ‘Please let me drink a little water from your jar,’ and she replies, ‘Drink, and I will draw water for your camels as well,’ may she be the woman the LORD has appointed for my master’s son. And before I had finished praying in my heart, there was Rebekah coming out with her jar on her shoulder, and she went down to the spring and drew water. So I said to her, ‘Please give me a drink.’ She quickly lowered her jar from her shoulder and said, ‘Drink, and I will water your camels as well.’ So I drank, and she also watered the camels. Then I asked her, ‘Whose daughter are you?’ She replied, ‘The daughter of Bethuel son of Nahor, whom Milcah bore to him.’ So I put the ring on her nose and the bracelets on her wrists. Then I bowed down and worshiped the LORD; and I blessed the LORD, the God of my master Abraham, who led me on the right road to take the granddaughter of my master’s brother for his son. Now if you will show kindness and faithfulness to my master, tell me; but if not, let me know, so that I may go elsewhere.”",
-      "checked": false
+      "checked": true,
+      "label": "the servant"
     },
     {
       "id": "q24",
       "from": [37, 42],
       "to": [38, 83],
       "text": "‘You shall not take a wife for my son from the daughters of the Canaanites in whose land I dwell, but you shall go to my father’s house and to my kindred to take a wife for my son.’",
-      "checked": false,
-      "within": "q23"
+      "checked": true,
+      "within": "q23",
+      "who": "abraham"
     },
     {
       "id": "q25",
       "from": [39, 24],
       "to": [39, 71],
       "text": "‘What if the woman will not come back with me?’",
-      "checked": false,
-      "within": "q23"
+      "checked": true,
+      "within": "q23",
+      "label": "the servant"
     },
     {
       "id": "q26",
       "from": [40, 16],
       "to": [41, 106],
       "text": "‘The LORD, before whom I have walked, will send His angel with you and make your journey a success, so that you may take a wife for my son from my kindred and from my father’s house. And when you go to my kindred, if they refuse to give her to you, then you will be released from my oath.’",
-      "checked": false,
-      "within": "q23"
+      "checked": true,
+      "within": "q23",
+      "who": "abraham"
     },
     {
       "id": "q27",
       "from": [43, 98],
       "to": [43, 149],
       "text": "‘Please let me drink a little water from your jar,’",
-      "checked": false,
-      "within": "q23"
+      "checked": true,
+      "within": "q23",
+      "label": "the servant"
     },
     {
       "id": "q28",
       "from": [44, 17],
       "to": [44, 72],
       "text": "‘Drink, and I will draw water for your camels as well,’",
-      "checked": false,
-      "within": "q23"
+      "checked": true,
+      "within": "q23",
+      "label": "the girl"
     },
     {
       "id": "q29",
       "from": [45, 172],
       "to": [45, 197],
       "text": "‘Please give me a drink.’",
-      "checked": false,
-      "within": "q23"
+      "checked": true,
+      "within": "q23",
+      "label": "the servant"
     },
     {
       "id": "q30",
       "from": [46, 56],
       "to": [46, 102],
       "text": "‘Drink, and I will water your camels as well.’",
-      "checked": false,
-      "within": "q23"
+      "checked": true,
+      "within": "q23",
+      "who": "rebekah"
     },
     {
       "id": "q31",
       "from": [47, 18],
       "to": [47, 43],
       "text": "‘Whose daughter are you?’",
-      "checked": false,
-      "within": "q23"
+      "checked": true,
+      "within": "q23",
+      "label": "the servant"
     },
     {
       "id": "q32",
       "from": [47, 57],
       "to": [47, 121],
       "text": "‘The daughter of Bethuel son of Nahor, whom Milcah bore to him.’",
-      "checked": false,
-      "within": "q23"
+      "checked": true,
+      "within": "q23",
+      "who": "rebekah"
     },
     {
       "id": "q33",
       "from": [50, 28],
       "to": [51, 125],
       "text": "“This is from the LORD; we have no choice in the matter. Rebekah is here before you. Take her and go, and let her become the wife of your master’s son, just as the LORD has decreed.”",
-      "checked": false,
-      "who": "bethuel"
+      "checked": true,
+      "label": "Laban and Bethuel"
     },
     {
       "id": "q34",
       "from": [54, 114],
       "to": [54, 147],
       "text": "“Send me on my way to my master.”",
-      "checked": false
+      "checked": true,
+      "label": "the servant"
     },
     {
       "id": "q35",
       "from": [55, 33],
       "to": [55, 102],
       "text": "“Let the girl remain with us ten days or so. After that, she may go.”",
-      "checked": false
+      "checked": true,
+      "label": "Rebekah's brother and mother"
     },
     {
       "id": "q36",
       "from": [56, 16],
       "to": [56, 129],
       "text": "“Do not delay me, since the LORD has made my journey a success. Send me on my way so that I may go to my master.”",
-      "checked": false
+      "checked": true,
+      "label": "the servant"
     },
     {
       "id": "q37",
       "from": [57, 14],
       "to": [57, 58],
       "text": "“We will call the girl and ask her opinion.”",
-      "checked": false
+      "checked": true,
+      "label": "Rebekah's family"
     },
     {
       "id": "q38",
       "from": [58, 35],
       "to": [58, 63],
       "text": "“Will you go with this man?”",
-      "checked": false
+      "checked": true,
+      "label": "Rebekah's family"
     },
     {
       "id": "q39",
       "from": [58, 64],
       "to": [58, 76],
       "text": "“I will go,”",
-      "checked": false
+      "checked": true,
+      "who": "rebekah"
     },
     {
       "id": "q40",
       "from": [60, 42],
       "to": [60, 165],
       "text": "“Our sister, may you become the mother of thousands upon thousands. May your offspring possess the gates of their enemies.”",
-      "checked": false
+      "checked": true,
+      "label": "Rebekah's family"
     },
     {
       "id": "q41",
       "from": [65, 23],
       "to": [65, 72],
       "text": "“Who is that man in the field coming to meet us?”",
-      "checked": false
+      "checked": true,
+      "who": "rebekah"
     },
     {
       "id": "q42",
       "from": [65, 73],
       "to": [65, 91],
       "text": "“It is my master,”",
-      "checked": false
+      "checked": true,
+      "label": "the servant"
     }
   ]
 }

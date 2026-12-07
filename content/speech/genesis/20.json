@@ -7,7 +7,7 @@
       "from": [2, 32],
       "to": [2, 51],
       "text": "“She is my sister.”",
-      "checked": false,
+      "checked": true,
       "who": "abraham"
     },
     {
@@ -15,21 +15,23 @@
       "from": [3, 67],
       "to": [3, 157],
       "text": "“You are as good as dead because of the woman you have taken, for she is a married woman.”",
-      "checked": false
+      "checked": true,
+      "who": "lord"
     },
     {
       "id": "q3",
       "from": [4, 52],
       "to": [5, 163],
       "text": "“Lord, would You destroy a nation even though it is innocent? Didn’t Abraham tell me, ‘She is my sister’? And she herself said, ‘He is my brother.’ I have done this in the integrity of my heart and the innocence of my hands.”",
-      "checked": false
+      "checked": true,
+      "who": "abimelech-gen-20-2"
     },
     {
       "id": "q4",
       "from": [5, 24],
       "to": [5, 42],
       "text": "‘She is my sister’",
-      "checked": false,
+      "checked": true,
       "within": "q3",
       "who": "abraham"
     },
@@ -38,16 +40,16 @@
       "from": [5, 66],
       "to": [5, 85],
       "text": "‘He is my brother.’",
-      "checked": false,
+      "checked": true,
       "within": "q3",
-      "who": "abraham"
+      "who": "sarah"
     },
     {
       "id": "q6",
       "from": [6, 41],
       "to": [7, 184],
       "text": "“Yes, I know that you did this with a clear conscience, and so I have kept you from sinning against Me. That is why I did not let you touch her. Now return the man’s wife, for he is a prophet; he will pray for you and you will live. But if you do not restore her, be aware that you will surely die—you and all who belong to you.”",
-      "checked": false,
+      "checked": true,
       "who": "lord"
     },
     {
@@ -55,7 +57,7 @@
       "from": [9, 41],
       "to": [9, 219],
       "text": "“What have you done to us? How have I sinned against you, that you have brought such tremendous guilt upon me and my kingdom? You have done things to me that should not be done.”",
-      "checked": false,
+      "checked": true,
       "who": "abimelech-gen-20-2"
     },
     {
@@ -63,16 +65,15 @@
       "from": [10, 30],
       "to": [10, 69],
       "text": "“What prompted you to do such a thing?”",
-      "checked": false,
+      "checked": true,
       "who": "abimelech-gen-20-2"
     },
     {
       "id": "q9",
       "from": [11, 17],
-      "to": [12, 120],
-      "text": "“I thought to myself, ‘Surely there is no fear of God in this place. They will kill me on account of my wife.’ Besides, she really is my sister, the daughter of my father—though not the daughter of my mother—and she became my wife.",
-      "checked": false,
-      "open": true,
+      "to": [13, 162],
+      "text": "“I thought to myself, ‘Surely there is no fear of God in this place. They will kill me on account of my wife.’ Besides, she really is my sister, the daughter of my father—though not the daughter of my mother—and she became my wife. So when God had me journey from my father’s house, I said to Sarah, ‘This is how you can show your loyalty to me: Wherever we go, say of me, “He is my brother.”’”",
+      "checked": true,
       "who": "abraham"
     },
     {
@@ -80,33 +81,35 @@
       "from": [11, 39],
       "to": [11, 127],
       "text": "‘Surely there is no fear of God in this place. They will kill me on account of my wife.’",
-      "checked": false,
-      "within": "q9"
+      "checked": true,
+      "within": "q9",
+      "who": "abraham"
     },
     {
       "id": "q11",
       "from": [13, 68],
-      "to": [12, 120],
-      "text": "",
-      "checked": false,
+      "to": [13, 161],
+      "text": "‘This is how you can show your loyalty to me: Wherever we go, say of me, “He is my brother.”’",
+      "checked": true,
       "within": "q9",
-      "open": true
+      "who": "abraham"
     },
     {
       "id": "q12",
       "from": [13, 141],
       "to": [13, 160],
       "text": "“He is my brother.”",
-      "checked": false,
-      "goesOn": "q9",
-      "who": "abraham"
+      "checked": true,
+      "within": "q11",
+      "who": "sarah",
+      "note": "The words Abraham asked Sarah to say."
     },
     {
       "id": "q13",
       "from": [15, 20],
       "to": [15, 78],
       "text": "“Look, my land is before you. Settle wherever you please.”",
-      "checked": false,
+      "checked": true,
       "who": "abimelech-gen-20-2"
     },
     {
@@ -114,7 +117,8 @@
       "from": [16, 22],
       "to": [16, 162],
       "text": "“See, I am giving your brother a thousand pieces of silver. It is your vindication before all who are with you; you are completely cleared.”",
-      "checked": false
+      "checked": true,
+      "who": "abimelech-gen-20-2"
     }
   ]
 }

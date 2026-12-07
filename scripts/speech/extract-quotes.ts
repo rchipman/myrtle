@@ -109,7 +109,7 @@ function extract(ch: number, verses: Verse[]): TaggedQuote[] {
       to: [v, at],
       text: "",
       checked: false,
-      ...(depth > 0 && { within: open[0].id }),
+      ...(depth > 0 && { within: open[depth - 1].id }),
     };
     out.push(q);
     open.push(q);
@@ -120,7 +120,10 @@ function extract(ch: number, verses: Verse[]): TaggedQuote[] {
     if (verse.omitted || !t) continue;
     for (let i = 0; i < t.length; i++) {
       const c = t[i];
-      if (c === "“") {
+      if (c === "“" && open.length >= 2)
+        // a third level: “…‘…“…”…’…”
+        start(verse.v, i, open.length);
+      else if (c === "“") {
         // a new paragraph of the same speech: BSB reopens without closing
         if (open.length) {
           const ended = open.splice(0);
@@ -132,7 +135,9 @@ function extract(ch: number, verses: Verse[]): TaggedQuote[] {
           start(verse.v, i, 0);
           out.at(-1)!.goesOn = prev.id;
         } else start(verse.v, i, 0);
-      } else if (c === "”" && open.length) {
+      } else if (c === "”" && open.length === 3)
+        open.pop()!.to = [verse.v, i + 1];
+      else if (c === "”" && open.length) {
         while (open.length > 1) open.pop()!.to = [verse.v, i];
         open.pop()!.to = [verse.v, i + 1];
       } else if (c === "‘" && open.length === 1) start(verse.v, i, 1);

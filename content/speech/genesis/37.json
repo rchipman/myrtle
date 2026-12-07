@@ -7,49 +7,55 @@
       "from": [6, 17],
       "to": [7, 152],
       "text": "“Listen to this dream I had: We were binding sheaves of grain in the field, and suddenly my sheaf rose and stood upright, while your sheaves gathered around and bowed down to mine.”",
-      "checked": false
+      "checked": true,
+      "who": "joseph"
     },
     {
       "id": "q2",
       "from": [8, 0],
       "to": [8, 33],
       "text": "“Do you intend to reign over us?”",
-      "checked": false
+      "checked": true,
+      "label": "Joseph's brothers"
     },
     {
       "id": "q3",
       "from": [8, 54],
       "to": [8, 82],
       "text": "“Will you actually rule us?”",
-      "checked": false
+      "checked": true,
+      "label": "Joseph's brothers"
     },
     {
       "id": "q4",
       "from": [9, 59],
       "to": [9, 66],
       "text": "“Look,”",
-      "checked": false
+      "checked": true,
+      "who": "joseph"
     },
     {
       "id": "q5",
       "from": [9, 76],
       "to": [9, 170],
       "text": "“I had another dream, and this time the sun and moon and eleven stars were bowing down to me.”",
-      "checked": false
+      "checked": true,
+      "who": "joseph"
     },
     {
       "id": "q6",
       "from": [10, 70],
       "to": [10, 198],
       "text": "“What is this dream that you have had? Will your mother and brothers and I actually come and bow down to the ground before you?”",
-      "checked": false
+      "checked": true,
+      "who": "jacob"
     },
     {
       "id": "q7",
       "from": [13, 20],
       "to": [13, 113],
       "text": "“Are not your brothers pasturing the flocks at Shechem? Get ready; I am sending you to them.”",
-      "checked": false,
+      "checked": true,
       "who": "jacob"
     },
     {
@@ -57,7 +63,7 @@
       "from": [13, 114],
       "to": [13, 127],
       "text": "“I am ready,”",
-      "checked": false,
+      "checked": true,
       "who": "joseph"
     },
     {
@@ -65,7 +71,7 @@
       "from": [14, 22],
       "to": [14, 110],
       "text": "“Go now and see how your brothers and the flocks are faring, and bring word back to me.”",
-      "checked": false,
+      "checked": true,
       "who": "jacob"
     },
     {
@@ -73,14 +79,15 @@
       "from": [15, 50],
       "to": [15, 77],
       "text": "“What are you looking for?”",
-      "checked": false
+      "checked": true,
+      "label": "the man in the field"
     },
     {
       "id": "q11",
       "from": [16, 0],
       "to": [16, 31],
       "text": "“I am looking for my brothers,”",
-      "checked": false,
+      "checked": true,
       "who": "joseph"
     },
     {
@@ -88,7 +95,7 @@
       "from": [16, 48],
       "to": [16, 111],
       "text": "“Can you please tell me where they are pasturing their flocks?”",
-      "checked": false,
+      "checked": true,
       "who": "joseph"
     },
     {
@@ -96,50 +103,56 @@
       "from": [17, 0],
       "to": [17, 31],
       "text": "“They have moved on from here,”",
-      "checked": false
+      "checked": true,
+      "label": "the man in the field"
     },
     {
       "id": "q14",
       "from": [17, 50],
       "to": [17, 92],
       "text": "“I heard them say, ‘Let us go to Dothan.’”",
-      "checked": false
+      "checked": true,
+      "label": "the man in the field"
     },
     {
       "id": "q15",
       "from": [17, 69],
       "to": [17, 91],
       "text": "‘Let us go to Dothan.’",
-      "checked": false,
-      "within": "q14"
+      "checked": true,
+      "within": "q14",
+      "label": "Joseph's brothers"
     },
     {
       "id": "q16",
       "from": [19, 0],
       "to": [19, 26],
       "text": "“Here comes that dreamer!”",
-      "checked": false
+      "checked": true,
+      "label": "Joseph's brothers"
     },
     {
       "id": "q17",
       "from": [20, 0],
       "to": [20, 160],
       "text": "“Come now, let us kill him and throw him into one of the pits. We can say that a vicious animal has devoured him. Then we shall see what becomes of his dreams!”",
-      "checked": false
+      "checked": true,
+      "label": "Joseph's brothers"
     },
     {
       "id": "q18",
       "from": [21, 68],
       "to": [21, 95],
       "text": "“Let us not take his life,”",
-      "checked": false
+      "checked": true,
+      "who": "reuben-gen-29-32"
     },
     {
       "id": "q19",
       "from": [22, 0],
       "to": [22, 97],
       "text": "“Do not shed his blood. Throw him into this pit in the wilderness, but do not lay a hand on him.”",
-      "checked": false,
+      "checked": true,
       "who": "reuben-gen-29-32"
     },
     {
@@ -147,7 +160,7 @@
       "from": [26, 33],
       "to": [27, 106],
       "text": "“What profit will we gain if we kill our brother and cover up his blood? Come, let us sell him to the Ishmaelites and not lay a hand on him; for he is our brother, our own flesh.”",
-      "checked": false,
+      "checked": true,
       "who": "judah-gen-29-35"
     },
     {
@@ -155,35 +168,40 @@
       "from": [30, 36],
       "to": [30, 77],
       "text": "“The boy is gone! What am I going to do?”",
-      "checked": false
+      "checked": true,
+      "who": "reuben-gen-29-32"
     },
     {
       "id": "q22",
       "from": [32, 60],
       "to": [32, 132],
       "text": "“We found this. Examine it to see whether it is your son’s robe or not.”",
-      "checked": false
+      "checked": true,
+      "label": "Joseph's brothers"
     },
     {
       "id": "q23",
       "from": [33, 35],
       "to": [33, 131],
       "text": "“It is my son’s robe! A vicious animal has devoured him. Joseph has surely been torn to pieces!”",
-      "checked": false
+      "checked": true,
+      "who": "jacob"
     },
     {
       "id": "q24",
       "from": [35, 81],
       "to": [35, 86],
       "text": "“No,”",
-      "checked": false
+      "checked": true,
+      "who": "jacob"
     },
     {
       "id": "q25",
       "from": [35, 96],
       "to": [35, 142],
       "text": "“I will go down to Sheol mourning for my son.”",
-      "checked": false
+      "checked": true,
+      "who": "jacob"
     }
   ]
 }

@@ -7,7 +7,7 @@
       "from": [1, 29],
       "to": [3, 127],
       "text": "“Leave your country, your kindred, and your father’s household, and go to the land I will show you. I will make you into a great nation, and I will bless you; I will make your name great, so that you will be a blessing. I will bless those who bless you and curse those who curse you; and all the families of the earth will be blessed through you.”",
-      "checked": false,
+      "checked": true,
       "who": "lord"
     },
     {
@@ -15,37 +15,42 @@
       "from": [7, 42],
       "to": [7, 84],
       "text": "“I will give this land to your offspring.”",
-      "checked": false
+      "checked": true,
+      "who": "lord"
     },
     {
       "id": "q3",
       "from": [11, 59],
       "to": [13, 122],
       "text": "“Look, I know that you are a beautiful woman, and when the Egyptians see you, they will say, ‘This is his wife.’ Then they will kill me but will let you live. Please say you are my sister, so that I will be treated well for your sake, and on account of you my life will be spared.”",
-      "checked": false
+      "checked": true,
+      "who": "abraham"
     },
     {
       "id": "q4",
       "from": [12, 47],
       "to": [12, 66],
       "text": "‘This is his wife.’",
-      "checked": false,
-      "within": "q3"
+      "checked": true,
+      "within": "q3",
+      "label": "the Egyptians"
     },
     {
       "id": "q5",
       "from": [18, 37],
       "to": [19, 114],
       "text": "“What have you done to me? Why didn’t you tell me she was your wife? Why did you say, ‘She is my sister,’ so that I took her as my wife? Now then, here is your wife. Take her and go!”",
-      "checked": false
+      "checked": true,
+      "who": "pharaoh-gen-12-15"
     },
     {
       "id": "q6",
       "from": [19, 17],
       "to": [19, 36],
       "text": "‘She is my sister,’",
-      "checked": false,
-      "within": "q5"
+      "checked": true,
+      "within": "q5",
+      "who": "abraham"
     }
   ]
 }

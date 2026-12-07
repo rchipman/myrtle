@@ -7,29 +7,31 @@
       "from": [7, 89],
       "to": [7, 128],
       "text": "“Why are your faces so downcast today?”",
-      "checked": false
+      "checked": true,
+      "who": "joseph"
     },
     {
       "id": "q2",
       "from": [8, 0],
       "to": [8, 21],
       "text": "“We both had dreams,”",
-      "checked": false
+      "checked": true,
+      "label": "the cupbearer and the baker"
     },
     {
       "id": "q3",
       "from": [8, 36],
       "to": [8, 76],
       "text": "“but there is no one to interpret them.”",
-      "checked": false,
-      "who": "joseph"
+      "checked": true,
+      "label": "the cupbearer and the baker"
     },
     {
       "id": "q4",
       "from": [8, 103],
       "to": [8, 162],
       "text": "“Don’t interpretations belong to God? Tell me your dreams.”",
-      "checked": false,
+      "checked": true,
       "who": "joseph"
     },
     {
@@ -37,14 +39,15 @@
       "from": [9, 46],
       "to": [11, 113],
       "text": "“In my dream there was a vine before me, and on the vine were three branches. As it budded, its blossoms opened and its clusters ripened into grapes. Pharaoh’s cup was in my hand, and I took the grapes, squeezed them into his cup, and placed the cup in his hand.”",
-      "checked": false
+      "checked": true,
+      "label": "the chief cupbearer"
     },
     {
       "id": "q6",
       "from": [12, 16],
       "to": [15, 135],
       "text": "“This is the interpretation: The three branches are three days. Within three days Pharaoh will lift up your head and restore your position. You will put Pharaoh’s cup in his hand, just as you did when you were his cupbearer. But when it goes well for you, please remember me and show me kindness by mentioning me to Pharaoh, that he might bring me out of this prison. For I was kidnapped from the land of the Hebrews, and even here I have done nothing for which they should have put me in this dungeon.”",
-      "checked": false,
+      "checked": true,
       "who": "joseph"
     },
     {
@@ -52,14 +55,15 @@
       "from": [16, 83],
       "to": [17, 122],
       "text": "“I too had a dream: There were three baskets of white bread on my head. In the top basket were all sorts of baked goods for Pharaoh, but the birds were eating them out of the basket on my head.”",
-      "checked": false
+      "checked": true,
+      "label": "the chief baker"
     },
     {
       "id": "q8",
       "from": [18, 16],
       "to": [19, 122],
       "text": "“This is the interpretation: The three baskets are three days. Within three days Pharaoh will lift off your head and hang you on a tree. Then the birds will eat the flesh of your body.”",
-      "checked": false,
+      "checked": true,
       "who": "joseph"
     }
   ]

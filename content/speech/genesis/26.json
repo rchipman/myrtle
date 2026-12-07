@@ -7,51 +7,56 @@
       "from": [2, 37],
       "to": [5, 100],
       "text": "“Do not go down to Egypt. Settle in the land where I tell you. Stay in this land as a foreigner, and I will be with you and bless you. For I will give all these lands to you and your offspring, and I will confirm the oath that I swore to your father Abraham. I will make your descendants as numerous as the stars in the sky, and I will give them all these lands, and through your offspring all nations of the earth will be blessed, because Abraham listened to My voice and kept My charge, My commandments, My statutes, and My laws.”",
-      "checked": false
+      "checked": true,
+      "who": "lord"
     },
     {
       "id": "q2",
       "from": [7, 62],
       "to": [7, 81],
       "text": "“She is my sister.”",
-      "checked": false
+      "checked": true,
+      "who": "isaac"
     },
     {
       "id": "q3",
       "from": [7, 108],
       "to": [7, 125],
       "text": "“She is my wife,”",
-      "checked": false
+      "checked": true,
+      "who": "isaac"
     },
     {
       "id": "q4",
       "from": [7, 155],
       "to": [7, 243],
       "text": "“The men of this place will kill me on account of Rebekah, because she is so beautiful.”",
-      "checked": false
+      "checked": true,
+      "who": "isaac"
     },
     {
       "id": "q5",
       "from": [9, 35],
       "to": [9, 103],
       "text": "“So she is really your wife! How could you say, ‘She is my sister’?”",
-      "checked": false,
-      "who": "isaac"
+      "checked": true,
+      "who": "abimelech-gen-20-2"
     },
     {
       "id": "q6",
       "from": [9, 83],
       "to": [9, 101],
       "text": "‘She is my sister’",
-      "checked": false,
-      "within": "q5"
+      "checked": true,
+      "within": "q5",
+      "who": "isaac"
     },
     {
       "id": "q7",
       "from": [9, 119],
       "to": [9, 169],
       "text": "“Because I thought I might die on account of her.”",
-      "checked": false,
+      "checked": true,
       "who": "isaac"
     },
     {
@@ -59,7 +64,7 @@
       "from": [10, 0],
       "to": [10, 35],
       "text": "“What is this you have done to us?”",
-      "checked": false,
+      "checked": true,
       "who": "abimelech-gen-20-2"
     },
     {
@@ -67,7 +72,7 @@
       "from": [10, 53],
       "to": [10, 154],
       "text": "“One of the people could easily have slept with your wife, and you would have brought guilt upon us.”",
-      "checked": false,
+      "checked": true,
       "who": "abimelech-gen-20-2"
     },
     {
@@ -75,7 +80,7 @@
       "from": [11, 44],
       "to": [11, 109],
       "text": "“Whoever harms this man or his wife will surely be put to death.”",
-      "checked": false,
+      "checked": true,
       "who": "abimelech-gen-20-2"
     },
     {
@@ -83,7 +88,7 @@
       "from": [16, 30],
       "to": [16, 85],
       "text": "“Depart from us, for you are much too powerful for us.”",
-      "checked": false,
+      "checked": true,
       "who": "abimelech-gen-20-2"
     },
     {
@@ -91,28 +96,31 @@
       "from": [20, 68],
       "to": [20, 88],
       "text": "“The water is ours!”",
-      "checked": false
+      "checked": true,
+      "label": "the herdsmen of Gerar"
     },
     {
       "id": "q13",
       "from": [22, 110],
       "to": [22, 187],
       "text": "“At last the LORD has made room for us, and we will be fruitful in the land.”",
-      "checked": false
+      "checked": true,
+      "who": "isaac"
     },
     {
       "id": "q14",
       "from": [24, 50],
       "to": [24, 208],
       "text": "“I am the God of your father Abraham. Do not be afraid, for I am with you. I will bless you and multiply your descendants for the sake of My servant Abraham.”",
-      "checked": false
+      "checked": true,
+      "who": "lord"
     },
     {
       "id": "q15",
       "from": [27, 0],
       "to": [27, 26],
       "text": "“Why have you come to me?”",
-      "checked": false,
+      "checked": true,
       "who": "isaac"
     },
     {
@@ -120,7 +128,7 @@
       "from": [27, 45],
       "to": [27, 77],
       "text": "“You hated me and sent me away.”",
-      "checked": false,
+      "checked": true,
       "who": "isaac"
     },
     {
@@ -128,21 +136,26 @@
       "from": [28, 0],
       "to": [28, 53],
       "text": "“We can plainly see that the LORD has been with you,”",
-      "checked": false
+      "checked": true,
+      "who": "abimelech-gen-20-2",
+      "label": "Abimelech and his men"
     },
     {
       "id": "q18",
       "from": [28, 68],
       "to": [29, 161],
       "text": "“We recommend that there should now be an oath between us and you. Let us make a covenant with you that you will not harm us, just as we have not harmed you but have done only good to you, sending you on your way in peace. And now you are blessed by the LORD.”",
-      "checked": false
+      "checked": true,
+      "who": "abimelech-gen-20-2",
+      "label": "Abimelech and his men"
     },
     {
       "id": "q19",
       "from": [32, 82],
       "to": [32, 104],
       "text": "“We have found water!”",
-      "checked": false
+      "checked": true,
+      "label": "Isaac's servants"
     }
   ]
 }
