@@ -320,3 +320,4 @@ Rob asked for bold to reinforce key points, and for the words of God and Jesus t
 - 2026-12-07: Proposed Worlds (docs/plans/worlds.md): a walk through daily life where and when a major figure lived, starting with The World of Jesus. To workshop with Rob before building.
 - 2026-12-07: Worlds are in the MVP (Rob): The World of Jesus and the Apostles, of Daniel and Esther, and of Moses, chosen to spread across time. Own section /worlds, suggested room order with all rooms open, one page per room (defaults until Rob says otherwise).
 - 2026-12-07: Worlds (Rob): own awards, outside paths. Explorer gets a passport page per World (stamp when every room explored); Scholar gets a World quiz (seal, tiered). The Whole Story offers each World as a suggested, never-required stop where it crosses into that World's era.
+- 2026-12-07: Worlds carry on into Beyond, one per era past the Bible (Rob); after the three MVP Worlds, not in the MVP unless Rob says so.

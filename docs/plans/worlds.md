@@ -147,6 +147,24 @@ than filling the gap.
   thing.
 - **Map**: each World pins its places on the Atlas.
 
+## Worlds in Beyond
+
+Rob, 2026-12-07: "we can carry the worlds forward with the beyond section of
+the site as well since the closer we get in time to now the more complete our
+information will be"
+
+After the three MVP Worlds, Worlds continue past the Bible, one for each
+Beyond era, with fuller rooms as the evidence grows. Possible ones:
+
+- the early church under Rome, about AD 100 to 400
+- a monastery and its scriptorium, about 500 to 1200
+- the age of print and the Reformation, about 1450 to 1600
+- the King James translators' England, about 1600 to 1611
+
+They take the same shape (rooms, passport places, the Scholar quiz) and are
+offered at Beyond era changes as The Whole Story offers the biblical ones.
+Not in the MVP unless Rob says so.
+
 ## Questions (answered above)
 
 1. Should a World be **its own section** (`/worlds`), or a **new kind of path**
