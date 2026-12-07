@@ -38,6 +38,7 @@ import {
 } from "@/lib/content/site-content";
 import { ChapterCheck } from "@/components/progress/chapter-check";
 import { ChapterFinish } from "@/components/bible/chapter-finish";
+import { ChapterJump } from "@/components/bible/chapter-jump";
 import { chapterWords } from "@/lib/content/bible-chapter";
 import { FOCUS_QUIET } from "@/lib/ui";
 
@@ -213,7 +214,7 @@ export default async function Page({
               type="button"
               popoverTarget="reading-hint"
               aria-label="How to read this page"
-              className="reading-hint-button grid size-8 place-items-center rounded-full text-ink-muted hover:bg-ink/5 hover:text-ink focus-visible:outline-2 focus-visible:outline-focus"
+              className="reading-hint-button grid size-8 translate-y-0.75 place-items-center rounded-full text-ink-muted hover:bg-ink/5 hover:text-ink focus-visible:outline-2 focus-visible:outline-focus"
             >
               <Info aria-hidden className="size-4" />
             </button>
@@ -225,6 +226,7 @@ export default async function Page({
               {SPEECH_LEGEND} Point at what someone says to see who says it. Tap
               an underlined name to see who or where it is.
             </p>
+            <ChapterJump osis={book.osis} chapter={chapter} name={book.name} />
           </div>
         </header>
         <ChapterMentions texts={texts} scope={scope}>

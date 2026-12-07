@@ -19,9 +19,15 @@ export function ChapterGrid({
   size = "sm",
   summary = false,
   quizzes,
+  current,
+  onPick,
   className,
 }: {
   osis: string;
+  /** The chapter being read, when the grid is in the reader. */
+  current?: number;
+  /** A chapter chosen. */
+  onPick?: () => void;
   /** The book's chapter quizzes: a chapter whose quiz is passed gets a tick. */
   quizzes?: ChapterQuizRef[];
   /** "sm" for the long list on /bible, "lg" inside a book. */
@@ -84,6 +90,8 @@ export function ChapterGrid({
             <li key={n}>
               <Link
                 href={bibleHref(book.osis, n)}
+                onClick={onPick}
+                aria-current={n === current ? "page" : undefined}
                 aria-label={`${book.name} ${n}${
                   state === "read"
                     ? ", read"
@@ -106,8 +114,11 @@ export function ChapterGrid({
                     (size === "lg"
                       ? "border-rule text-ink-muted hover:border-ink hover:bg-ink/5 hover:text-ink"
                       : "text-ink-muted hover:bg-ink/5 hover:text-ink"),
-                  n === last &&
-                    "ring-2 ring-ink ring-offset-2 ring-offset-page",
+                  // here: underlined in the accent; else the one opened last, ringed
+                  n === current
+                    ? "underline decoration-2 decoration-(--speech) underline-offset-3 ring-2 ring-(--speech) ring-offset-2 ring-offset-surface-raised"
+                    : n === last &&
+                        "ring-2 ring-ink ring-offset-2 ring-offset-page",
                 )}
               >
                 {n}
@@ -138,6 +149,12 @@ export function ChapterGrid({
           <Key className="border-ink bg-ink" label="Read" />
           <Key className="border-ink-muted bg-surface-raised" label="Opened" />
           <Key className="border-rule" label="Not yet" />
+          {current ? (
+            <span className="inline-flex items-center gap-1.5">
+              <span className="size-3 rounded-[2px] ring-2 ring-(--speech)" />
+              Here
+            </span>
+          ) : null}
           {quizzes?.length ? (
             <span className="inline-flex items-center gap-1.5">
               <span className="grid size-3 place-items-center rounded-full ring-1 ring-ink">
