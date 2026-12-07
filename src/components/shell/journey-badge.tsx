@@ -28,11 +28,12 @@ export function JourneyBadge({
   const s = j?.station?.current;
   const along = j?.station?.along ?? 0;
   const next = j?.station?.next;
-  // The ring box fills the 44px circle on phones and nearly the pill's
-  // height on wider screens; the medallion sits inside the ring's track.
-  const ring = compact ? 42 : 38;
-  const stroke = 2.5;
-  const size = ring - 2 * (stroke + 2);
+  // Equal 2px bands inside the 42px pill (Rob, 2026-12-06): margin from the
+  // pill's edge, the ring, the gap to the medallion. Phones the same.
+  const band = 2;
+  const ring = 42 - 2 * band;
+  const stroke = band;
+  const size = ring - 2 * (stroke + band);
   return (
     <Link
       href={JOURNEY.href}
