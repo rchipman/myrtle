@@ -276,6 +276,15 @@ function CardPicture({
         preload={preload}
         className="object-cover"
       />
+      {image.painted && (
+        <Image
+          src={image.painted}
+          alt=""
+          fill
+          sizes="(min-width: 48rem) 240px, 216px"
+          className="card-art-painted"
+        />
+      )}
     </div>
   );
 }

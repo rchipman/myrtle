@@ -57,6 +57,8 @@ export type CardImage = {
   alt: string;
   /** A sprite-sheet tile (cream canvas, brushed edge) or a portrait medallion crop. */
   kind: "tile" | "portrait";
+  /** A portrait's whole painting with its brushed edge, shown on Parchment. */
+  painted?: string;
 };
 
 /** The art an idea can draw on: its tiles in order, and one fallback portrait. */

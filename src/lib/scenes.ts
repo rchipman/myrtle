@@ -38,8 +38,8 @@ export function eraSceneId(era: string): string | undefined {
   return ERA_LEAD[era] ?? allScenes().find((s) => s.era === era)?.id;
 }
 
-export function sceneSrc(id: string) {
-  return `/art/scenes/${id}.webp`;
+export function sceneSrc(id: string, variant: "full" | "band" = "full") {
+  return `/art/scenes/${id}${variant === "band" ? "-band" : ""}.webp`;
 }
 
 /** Natural size of the processed scene images. */

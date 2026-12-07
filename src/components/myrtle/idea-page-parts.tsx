@@ -119,6 +119,15 @@ export function PagePicture({
             height={320}
             preload={preload}
           />
+          {tile.painted && (
+            <Image
+              src={tile.painted}
+              alt=""
+              width={320}
+              height={320}
+              className="card-art-painted"
+            />
+          )}
         </div>
       </figure>
     );

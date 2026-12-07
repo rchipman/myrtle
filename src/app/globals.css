@@ -271,7 +271,9 @@ html .tr-pair[data-pick="KJV"] [data-tr="BSB"] {
 }
 
 /* ---------- Hero scenes ---------- */
-/* A band crop keeps the painted side edges and feathers top and bottom. */
+/* A band keeps the painted side edges and feathers top and bottom on Ink. On
+   Parchment it ends in the painting's own brushed strokes, carried onto the
+   strip by npm run art:scenes (Rob, 2026-12-07). */
 .scene-band {
   mask-image: linear-gradient(
     to bottom,
@@ -280,6 +282,9 @@ html .tr-pair[data-pick="KJV"] [data-tr="BSB"] {
     #000 84%,
     transparent
   );
+}
+[data-theme="parchment"] .scene-band {
+  mask-image: none;
 }
 /* A slot for a painting still to come: feathered on all four sides, like the
    brushed edges of a painted scene (rounded corners are for outside media). */
@@ -614,6 +619,20 @@ html .tr-pair[data-pick="KJV"] [data-tr="BSB"] {
 }
 .card-art img {
   mask-image: radial-gradient(closest-side, #000 72%, transparent 100%);
+}
+/* On Parchment a portrait shows the whole painting with the brushed edge it
+ * was painted with, its cream ground made transparent (npm run art:painted),
+ * so it ends in strokes on the page (Rob, 2026-12-07). Ink keeps the faded
+ * medallion. */
+.card-art .card-art-painted {
+  display: none;
+  mask-image: none;
+}
+[data-theme="parchment"] .card-art:has(.card-art-painted) img {
+  display: none;
+}
+[data-theme="parchment"] .card-art img.card-art-painted {
+  display: block;
 }
 @media (width >= 48rem) {
   .card-art {

@@ -33,6 +33,7 @@ export function fallbackPortrait(
       src: portraitSrc(asset.id, "medallion"),
       alt: `Painted portrait of ${e.name}`,
       kind: "portrait",
+      painted: portraitSrc(asset.id, "painted"),
     };
   }
   return undefined;

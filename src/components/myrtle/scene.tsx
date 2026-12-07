@@ -7,8 +7,9 @@ import { getScene, SCENE_SIZE, sceneSrc } from "@/lib/scenes";
  * are transparent in the image itself, so they fade into the page in any theme.
  *
  * - `full`: the whole 16:9 painting with its brushed edges.
- * - `band`: a wide strip cropped around the scene's focus, edges feathered in
- *   CSS: for era, session and journey headers.
+ * - `band`: the 3:1 strip cut around the scene's focus at build time
+ *   ({id}-band.webp), ending in the painting's own brushed edges on Parchment
+ *   and feathered in CSS on Ink: for era, session and journey headers.
  */
 export function SceneVignette({
   id,
@@ -28,7 +29,6 @@ export function SceneVignette({
 }) {
   const scene = getScene(id);
   if (!scene) return null;
-  const [fx, fy] = scene.focus;
   return (
     <figure className={cn("relative", className)}>
       <div
@@ -38,14 +38,9 @@ export function SceneVignette({
         )}
       >
         <Image
-          src={sceneSrc(id)}
+          src={sceneSrc(id, variant)}
           alt={scene.alt}
-          {...(variant === "full"
-            ? SCENE_SIZE
-            : {
-                fill: true,
-                style: { objectPosition: `${fx * 100}% ${fy * 100}%` },
-              })}
+          {...(variant === "full" ? SCENE_SIZE : { fill: true })}
           sizes={sizes}
           preload={preload}
           className={cn(

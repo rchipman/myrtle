@@ -85,6 +85,7 @@ const portrait: CardImage = {
   src: "/art/portraits/ruth-medallion.webp",
   alt: "Painted portrait of Ruth",
   kind: "portrait",
+  painted: "/art/portraits/ruth-painted.webp",
 };
 const srcs = (images: Array<CardImage | undefined>) =>
   images.map((i) => i?.src.split("/").pop() ?? null);

@@ -19,7 +19,7 @@ export function allPortraits(): PortraitAsset[] {
 
 export function portraitSrc(
   id: string,
-  variant: "medallion" | "bust" | "face",
+  variant: "medallion" | "bust" | "face" | "painted",
 ) {
   return `/art/portraits/${id}-${variant}.webp`;
 }
