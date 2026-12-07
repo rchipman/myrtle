@@ -7,14 +7,15 @@
       "from": [3, 51],
       "to": [3, 111],
       "text": "“Is it lawful for a man to divorce his wife for any reason?”",
-      "checked": false
+      "checked": true,
+      "label": "some Pharisees"
     },
     {
       "id": "q2",
       "from": [4, 16],
       "to": [6, 104],
       "text": "“Have you not read that from the beginning the Creator ‘made them male and female,’ and said, ‘For this reason a man will leave his father and mother and be united to his wife, and the two will become one flesh’? So they are no longer two, but one flesh. Therefore what God has joined together, let man not separate.”",
-      "checked": false,
+      "checked": true,
       "who": "jesus"
     },
     {
@@ -22,37 +23,43 @@
       "from": [4, 71],
       "to": [4, 99],
       "text": "‘made them male and female,’",
-      "checked": false,
-      "within": "q2"
+      "checked": true,
+      "within": "q2",
+      "label": "Scripture",
+      "note": "Genesis 1:27, narration about what God did rather than God speaking."
     },
     {
       "id": "q4",
       "from": [5, 10],
       "to": [5, 127],
       "text": "‘For this reason a man will leave his father and mother and be united to his wife, and the two will become one flesh’",
-      "checked": false,
-      "within": "q2"
+      "checked": true,
+      "within": "q2",
+      "who": "lord",
+      "note": "Genesis 2:24 is narration in Genesis, but Jesus attributes it to the Creator (\"and said\")."
     },
     {
       "id": "q5",
       "from": [7, 0],
       "to": [7, 11],
       "text": "“Why then,”",
-      "checked": false
+      "checked": true,
+      "label": "the Pharisees"
     },
     {
       "id": "q6",
       "from": [7, 24],
       "to": [7, 108],
       "text": "“did Moses order a man to give his wife a certificate of divorce and send her away?”",
-      "checked": false
+      "checked": true,
+      "label": "the Pharisees"
     },
     {
       "id": "q7",
       "from": [8, 15],
       "to": [9, 121],
       "text": "“Moses permitted you to divorce your wives because of your hardness of heart. But it was not this way from the beginning. Now I tell you that whoever divorces his wife, except for sexual immorality, and marries another woman commits adultery.”",
-      "checked": false,
+      "checked": true,
       "who": "jesus"
     },
     {
@@ -60,28 +67,31 @@
       "from": [10, 27],
       "to": [10, 103],
       "text": "“If this is the case between a man and his wife, it is better not to marry.”",
-      "checked": false
+      "checked": true,
+      "label": "the disciples"
     },
     {
       "id": "q9",
       "from": [11, 0],
       "to": [11, 36],
       "text": "“Not everyone can accept this word,”",
-      "checked": false
+      "checked": true,
+      "who": "jesus"
     },
     {
       "id": "q10",
       "from": [11, 49],
       "to": [12, 200],
       "text": "“but only those to whom it has been given. For there are eunuchs who were born that way; others were made that way by men; and still others live like eunuchs for the sake of the kingdom of heaven. The one who can accept this should accept it.”",
-      "checked": false
+      "checked": true,
+      "who": "jesus"
     },
     {
       "id": "q11",
       "from": [14, 16],
       "to": [14, 129],
       "text": "“Let the little children come to Me, and do not hinder them! For the kingdom of heaven belongs to such as these.”",
-      "checked": false,
+      "checked": true,
       "who": "jesus"
     },
     {
@@ -89,14 +99,15 @@
       "from": [16, 47],
       "to": [16, 107],
       "text": "“Teacher, what good thing must I do to obtain eternal life?”",
-      "checked": false
+      "checked": true,
+      "label": "the young man"
     },
     {
       "id": "q13",
       "from": [17, 0],
       "to": [17, 39],
       "text": "“Why do you ask Me about what is good?”",
-      "checked": false,
+      "checked": true,
       "who": "jesus"
     },
     {
@@ -104,7 +115,7 @@
       "from": [17, 55],
       "to": [17, 137],
       "text": "“There is only One who is good. If you want to enter life, keep the commandments.”",
-      "checked": false,
+      "checked": true,
       "who": "jesus"
     },
     {
@@ -112,14 +123,15 @@
       "from": [18, 0],
       "to": [18, 13],
       "text": "“Which ones?”",
-      "checked": false
+      "checked": true,
+      "label": "the young man"
     },
     {
       "id": "q16",
       "from": [18, 45],
       "to": [19, 67],
       "text": "“‘Do not murder, do not commit adultery, do not steal, do not bear false witness, honor your father and mother, and love your neighbor as yourself.’”",
-      "checked": false,
+      "checked": true,
       "who": "jesus"
     },
     {
@@ -127,29 +139,33 @@
       "from": [18, 46],
       "to": [19, 66],
       "text": "‘Do not murder, do not commit adultery, do not steal, do not bear false witness, honor your father and mother, and love your neighbor as yourself.’",
-      "checked": false,
-      "within": "q16"
+      "checked": true,
+      "within": "q16",
+      "who": "lord",
+      "note": "Exodus 20:12-16 with Leviticus 19:18, the commandments God gave."
     },
     {
       "id": "q18",
       "from": [20, 0],
       "to": [20, 24],
       "text": "“All these I have kept,”",
-      "checked": false
+      "checked": true,
+      "label": "the young man"
     },
     {
       "id": "q19",
       "from": [20, 45],
       "to": [20, 68],
       "text": "“What do I still lack?”",
-      "checked": false
+      "checked": true,
+      "label": "the young man"
     },
     {
       "id": "q20",
       "from": [21, 16],
       "to": [21, 152],
       "text": "“If you want to be perfect, go, sell your possessions and give to the poor, and you will have treasure in heaven. Then come, follow Me.”",
-      "checked": false,
+      "checked": true,
       "who": "jesus"
     },
     {
@@ -157,7 +173,7 @@
       "from": [23, 34],
       "to": [24, 128],
       "text": "“Truly I tell you, it is hard for a rich man to enter the kingdom of heaven. Again I tell you, it is easier for a camel to pass through the eye of a needle than for a rich man to enter the kingdom of God.”",
-      "checked": false,
+      "checked": true,
       "who": "jesus"
     },
     {
@@ -165,21 +181,23 @@
       "from": [25, 71],
       "to": [25, 95],
       "text": "“Who then can be saved?”",
-      "checked": false
+      "checked": true,
+      "label": "the disciples"
     },
     {
       "id": "q23",
       "from": [26, 31],
       "to": [26, 99],
       "text": "“With man this is impossible, but with God all things are possible.”",
-      "checked": false
+      "checked": true,
+      "who": "jesus"
     },
     {
       "id": "q24",
       "from": [27, 0],
       "to": [27, 7],
       "text": "“Look,”",
-      "checked": false,
+      "checked": true,
       "who": "peter"
     },
     {
@@ -187,7 +205,7 @@
       "from": [27, 23],
       "to": [27, 95],
       "text": "“we have left everything to follow You. What then will there be for us?”",
-      "checked": false,
+      "checked": true,
       "who": "peter"
     },
     {
@@ -195,7 +213,7 @@
       "from": [28, 20],
       "to": [30, 64],
       "text": "“Truly I tell you, in the renewal of all things, when the Son of Man sits on His glorious throne, you who have followed Me will also sit on twelve thrones, judging the twelve tribes of Israel. And everyone who has left houses or brothers or sisters or father or mother or wife or children or fields for the sake of My name will receive a hundredfold and will inherit eternal life. But many who are first will be last, and the last will be first.",
-      "checked": false,
+      "checked": true,
       "open": true,
       "who": "jesus"
     }

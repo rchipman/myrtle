@@ -7,29 +7,34 @@
       "from": [5, 33],
       "to": [7, 155],
       "text": "“Do not be afraid, for I know that you are looking for Jesus, who was crucified. He is not here; He has risen, just as He said! Come, see the place where He lay. Then go quickly and tell His disciples, ‘He has risen from the dead and is going ahead of you into Galilee. There you will see Him.’ See, I have told you.”",
-      "checked": false
+      "checked": true,
+      "label": "an angel of the Lord",
+      "note": "The angel at the tomb (28:2); readings differ on whether \"the angel of the Lord\" is God speaking, so not set as God's words."
     },
     {
       "id": "q2",
       "from": [7, 40],
       "to": [7, 132],
       "text": "‘He has risen from the dead and is going ahead of you into Galilee. There you will see Him.’",
-      "checked": false,
-      "within": "q1"
+      "checked": true,
+      "within": "q1",
+      "label": "an angel of the Lord",
+      "note": "The message the angel gives the women to carry to the disciples."
     },
     {
       "id": "q3",
       "from": [9, 34],
       "to": [9, 46],
       "text": "“Greetings!”",
-      "checked": false
+      "checked": true,
+      "who": "jesus"
     },
     {
       "id": "q4",
       "from": [10, 0],
       "to": [10, 19],
       "text": "“Do not be afraid,”",
-      "checked": false,
+      "checked": true,
       "who": "jesus"
     },
     {
@@ -37,7 +42,7 @@
       "from": [10, 32],
       "to": [10, 99],
       "text": "“Go and tell My brothers to go to Galilee. There they will see Me.”",
-      "checked": false,
+      "checked": true,
       "who": "jesus"
     },
     {
@@ -45,22 +50,26 @@
       "from": [13, 21],
       "to": [14, 86],
       "text": "“You are to say, ‘His disciples came by night and stole Him away while we were asleep.’ If this report reaches the governor, we will satisfy him and keep you out of trouble.”",
-      "checked": false
+      "checked": true,
+      "label": "the chief priests and elders"
     },
     {
       "id": "q7",
       "from": [13, 38],
       "to": [13, 108],
       "text": "‘His disciples came by night and stole Him away while we were asleep.’",
-      "checked": false,
-      "within": "q6"
+      "checked": true,
+      "within": "q6",
+      "label": "the chief priests and elders",
+      "note": "The story they bribe the soldiers to tell."
     },
     {
       "id": "q8",
       "from": [18, 34],
       "to": [20, 118],
       "text": "“All authority in heaven and on earth has been given to Me. Therefore go and make disciples of all nations, baptizing them in the name of the Father and of the Son and of the Holy Spirit, and teaching them to obey all that I have commanded you. And surely I am with you always, even to the end of the age.”",
-      "checked": false
+      "checked": true,
+      "who": "jesus"
     }
   ]
 }

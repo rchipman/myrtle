@@ -7,35 +7,42 @@
       "from": [2, 26],
       "to": [2, 131],
       "text": "“This is John the Baptist; he has risen from the dead! That is why miraculous powers are at work in him.”",
-      "checked": false
+      "checked": true,
+      "who": "herod",
+      "label": "Herod the tetrarch"
     },
     {
       "id": "q2",
       "from": [4, 35],
       "to": [4, 74],
       "text": "“It is not lawful for you to have her.”",
-      "checked": false
+      "checked": true,
+      "who": "john"
     },
     {
       "id": "q3",
       "from": [8, 34],
       "to": [8, 91],
       "text": "“Give me here on a platter the head of John the Baptist.”",
-      "checked": false
+      "checked": true,
+      "who": "salome-matt-14-6",
+      "label": "Herodias's daughter",
+      "note": "Matthew does not name her; Josephus calls her Salome."
     },
     {
       "id": "q4",
       "from": [15, 55],
       "to": [15, 192],
       "text": "“This is a desolate place, and the hour is already late. Dismiss the crowds so they can go to the villages and buy themselves some food.”",
-      "checked": false
+      "checked": true,
+      "label": "the disciples"
     },
     {
       "id": "q5",
       "from": [16, 0],
       "to": [16, 30],
       "text": "“They do not need to go away,”",
-      "checked": false,
+      "checked": true,
       "who": "jesus"
     },
     {
@@ -43,7 +50,7 @@
       "from": [16, 46],
       "to": [16, 79],
       "text": "“You give them something to eat.”",
-      "checked": false,
+      "checked": true,
       "who": "jesus"
     },
     {
@@ -51,14 +58,15 @@
       "from": [17, 0],
       "to": [17, 54],
       "text": "“We have here only five loaves of bread and two fish,”",
-      "checked": false
+      "checked": true,
+      "label": "the disciples"
     },
     {
       "id": "q8",
       "from": [18, 0],
       "to": [18, 24],
       "text": "“Bring them here to Me,”",
-      "checked": false,
+      "checked": true,
       "who": "jesus"
     },
     {
@@ -66,14 +74,15 @@
       "from": [26, 68],
       "to": [26, 83],
       "text": "“It’s a ghost!”",
-      "checked": false
+      "checked": true,
+      "label": "the disciples"
     },
     {
       "id": "q10",
       "from": [27, 28],
       "to": [27, 70],
       "text": "“Take courage! It is I. Do not be afraid.”",
-      "checked": false,
+      "checked": true,
       "who": "jesus"
     },
     {
@@ -81,7 +90,7 @@
       "from": [28, 0],
       "to": [28, 21],
       "text": "“Lord, if it is You,”",
-      "checked": false,
+      "checked": true,
       "who": "peter"
     },
     {
@@ -89,7 +98,7 @@
       "from": [28, 37],
       "to": [28, 78],
       "text": "“command me to come to You on the water.”",
-      "checked": false,
+      "checked": true,
       "who": "peter"
     },
     {
@@ -97,7 +106,7 @@
       "from": [29, 0],
       "to": [29, 7],
       "text": "“Come,”",
-      "checked": false,
+      "checked": true,
       "who": "jesus"
     },
     {
@@ -105,28 +114,32 @@
       "from": [30, 91],
       "to": [30, 107],
       "text": "“Lord, save me!”",
-      "checked": false
+      "checked": true,
+      "who": "peter"
     },
     {
       "id": "q15",
       "from": [31, 63],
       "to": [31, 85],
       "text": "“You of little faith,”",
-      "checked": false
+      "checked": true,
+      "who": "jesus"
     },
     {
       "id": "q16",
       "from": [31, 95],
       "to": [31, 115],
       "text": "“why did you doubt?”",
-      "checked": false
+      "checked": true,
+      "who": "jesus"
     },
     {
       "id": "q17",
       "from": [33, 55],
       "to": [33, 86],
       "text": "“Truly You are the Son of God!”",
-      "checked": false
+      "checked": true,
+      "label": "those in the boat"
     }
   ]
 }

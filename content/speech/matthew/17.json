@@ -7,7 +7,7 @@
       "from": [4, 21],
       "to": [4, 148],
       "text": "“Lord, it is good for us to be here. If You wish, I will put up three shelters—one for You, one for Moses, and one for Elijah.”",
-      "checked": false,
+      "checked": true,
       "who": "peter"
     },
     {
@@ -15,28 +15,32 @@
       "from": [5, 96],
       "to": [5, 163],
       "text": "“This is My beloved Son, in whom I am well pleased. Listen to Him!”",
-      "checked": false
+      "checked": true,
+      "who": "lord",
+      "note": "The voice from the cloud at the transfiguration."
     },
     {
       "id": "q3",
       "from": [7, 39],
       "to": [7, 48],
       "text": "“Get up,”",
-      "checked": false
+      "checked": true,
+      "who": "jesus"
     },
     {
       "id": "q4",
       "from": [7, 58],
       "to": [7, 77],
       "text": "“Do not be afraid.”",
-      "checked": false
+      "checked": true,
+      "who": "jesus"
     },
     {
       "id": "q5",
       "from": [9, 61],
       "to": [9, 151],
       "text": "“Do not tell anyone about this vision until the Son of Man has been raised from the dead.”",
-      "checked": false,
+      "checked": true,
       "who": "jesus"
     },
     {
@@ -44,14 +48,15 @@
       "from": [10, 25],
       "to": [10, 83],
       "text": "“Why then do the scribes say that Elijah must come first?”",
-      "checked": false
+      "checked": true,
+      "label": "the disciples"
     },
     {
       "id": "q7",
       "from": [11, 15],
       "to": [12, 180],
       "text": "“Elijah does indeed come, and he will restore all things. But I tell you that Elijah has already come, and they did not recognize him, but have done to him whatever they wished. In the same way, the Son of Man will suffer at their hands.”",
-      "checked": false,
+      "checked": true,
       "who": "jesus"
     },
     {
@@ -59,21 +64,23 @@
       "from": [15, 0],
       "to": [15, 29],
       "text": "“Lord, have mercy on my son,”",
-      "checked": false
+      "checked": true,
+      "label": "the boy's father"
     },
     {
       "id": "q9",
       "from": [15, 39],
       "to": [16, 62],
       "text": "“He has seizures and is suffering terribly. He often falls into the fire or into the water. I brought him to Your disciples, but they could not heal him.”",
-      "checked": false
+      "checked": true,
+      "label": "the boy's father"
     },
     {
       "id": "q10",
       "from": [17, 0],
       "to": [17, 40],
       "text": "“O unbelieving and perverse generation!”",
-      "checked": false,
+      "checked": true,
       "who": "jesus"
     },
     {
@@ -81,7 +88,7 @@
       "from": [17, 56],
       "to": [17, 149],
       "text": "“How long must I remain with you? How long must I put up with you? Bring the boy here to Me.”",
-      "checked": false,
+      "checked": true,
       "who": "jesus"
     },
     {
@@ -89,36 +96,41 @@
       "from": [19, 59],
       "to": [19, 90],
       "text": "“Why couldn’t we drive it out?”",
-      "checked": false
+      "checked": true,
+      "label": "the disciples"
     },
     {
       "id": "q13",
       "from": [20, 0],
       "to": [20, 35],
       "text": "“Because you have so little faith,”",
-      "checked": false
+      "checked": true,
+      "who": "jesus"
     },
     {
       "id": "q14",
       "from": [20, 49],
       "to": [20, 229],
       "text": "“For truly I tell you, if you have faith the size of a mustard seed, you can say to this mountain, ‘Move from here to there,’ and it will move. Nothing will be impossible for you.”",
-      "checked": false
+      "checked": true,
+      "who": "jesus"
     },
     {
       "id": "q15",
       "from": [20, 148],
       "to": [20, 174],
       "text": "‘Move from here to there,’",
-      "checked": false,
-      "within": "q14"
+      "checked": true,
+      "within": "q14",
+      "label": "the one with faith",
+      "note": "What Jesus says someone with faith could say to the mountain."
     },
     {
       "id": "q16",
       "from": [22, 57],
       "to": [23, 68],
       "text": "“The Son of Man is about to be delivered into the hands of men. They will kill Him, and on the third day He will be raised to life.”",
-      "checked": false,
+      "checked": true,
       "who": "jesus"
     },
     {
@@ -126,35 +138,40 @@
       "from": [24, 100],
       "to": [24, 141],
       "text": "“Does your Teacher pay the two drachmas?”",
-      "checked": false
+      "checked": true,
+      "label": "the tax collectors",
+      "note": "The collectors of the two-drachma temple tax."
     },
     {
       "id": "q18",
       "from": [25, 0],
       "to": [25, 6],
       "text": "“Yes,”",
-      "checked": false
+      "checked": true,
+      "who": "peter"
     },
     {
       "id": "q19",
       "from": [25, 71],
       "to": [25, 98],
       "text": "“What do you think, Simon?”",
-      "checked": false
+      "checked": true,
+      "who": "jesus"
     },
     {
       "id": "q20",
       "from": [25, 109],
       "to": [25, 210],
       "text": "“From whom do the kings of the earth collect customs and taxes: from their own sons, or from others?”",
-      "checked": false
+      "checked": true,
+      "who": "jesus"
     },
     {
       "id": "q21",
       "from": [26, 0],
       "to": [26, 14],
       "text": "“From others,”",
-      "checked": false,
+      "checked": true,
       "who": "peter"
     },
     {
@@ -162,7 +179,7 @@
       "from": [26, 31],
       "to": [26, 58],
       "text": "“Then the sons are exempt,”",
-      "checked": false,
+      "checked": true,
       "who": "jesus"
     },
     {
@@ -170,7 +187,8 @@
       "from": [27, 0],
       "to": [27, 210],
       "text": "“But so that we may not offend them, go to the sea, cast a hook, and take the first fish you catch. When you open its mouth, you will find a four-drachma coin. Take it and give it to them for My tax and yours.”",
-      "checked": false
+      "checked": true,
+      "who": "jesus"
     }
   ]
 }

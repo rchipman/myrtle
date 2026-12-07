@@ -7,14 +7,15 @@
       "from": [2, 47],
       "to": [2, 112],
       "text": "“Look, Your disciples are doing what is unlawful on the Sabbath.”",
-      "checked": false
+      "checked": true,
+      "label": "the Pharisees"
     },
     {
       "id": "q2",
       "from": [3, 15],
       "to": [8, 43],
       "text": "“Have you not read what David did when he and his companions were hungry? He entered the house of God, and he and his companions ate the consecrated bread, which was not lawful for them to eat, but only for the priests. Or haven’t you read in the Law that on the Sabbath the priests in the temple break the Sabbath and yet are innocent? But I tell you that One greater than the temple is here. If only you had known the meaning of ‘I desire mercy, not sacrifice,’ you would not have condemned the innocent. For the Son of Man is Lord of the Sabbath.”",
-      "checked": false,
+      "checked": true,
       "who": "jesus"
     },
     {
@@ -22,29 +23,34 @@
       "from": [7, 37],
       "to": [7, 69],
       "text": "‘I desire mercy, not sacrifice,’",
-      "checked": false,
-      "within": "q2"
+      "checked": true,
+      "within": "q2",
+      "who": "lord",
+      "note": "Hosea 6:6, God speaking."
     },
     {
       "id": "q4",
       "from": [10, 84],
       "to": [10, 122],
       "text": "“Is it lawful to heal on the Sabbath?”",
-      "checked": false
+      "checked": true,
+      "label": "the Pharisees",
+      "note": "\"They\" in the synagogue are the Pharisees of 12:2 and 12:14."
     },
     {
       "id": "q5",
       "from": [11, 12],
       "to": [12, 96],
       "text": "“If one of you has a sheep and it falls into a pit on the Sabbath, will he not take hold of it and lift it out? How much more valuable is a man than a sheep! Therefore it is lawful to do good on the Sabbath.”",
-      "checked": false
+      "checked": true,
+      "who": "jesus"
     },
     {
       "id": "q6",
       "from": [13, 28],
       "to": [13, 52],
       "text": "“Stretch out your hand.”",
-      "checked": false,
+      "checked": true,
       "who": "jesus"
     },
     {
@@ -52,28 +58,32 @@
       "from": [18, 0],
       "to": [21, 45],
       "text": "“Here is My Servant, whom I have chosen, My beloved, in whom My soul delights. I will put My Spirit on Him, and He will proclaim justice to the nations. He will not quarrel or cry out; no one will hear His voice in the streets. A bruised reed He will not break, and a smoldering wick He will not extinguish, till He leads justice to victory. In His name the nations will put their hope.”",
-      "checked": false
+      "checked": true,
+      "who": "lord",
+      "note": "Isaiah 42:1-4, God speaking of his Servant."
     },
     {
       "id": "q8",
       "from": [23, 37],
       "to": [23, 70],
       "text": "“Could this be the Son of David?”",
-      "checked": false
+      "checked": true,
+      "label": "the crowds"
     },
     {
       "id": "q9",
       "from": [24, 46],
       "to": [24, 120],
       "text": "“Only by Beelzebul, the prince of demons, does this man drive out demons.”",
-      "checked": false
+      "checked": true,
+      "label": "the Pharisees"
     },
     {
       "id": "q10",
       "from": [25, 44],
       "to": [37, 82],
       "text": "“Every kingdom divided against itself will be laid waste, and every city or household divided against itself will not stand. If Satan drives out Satan, he is divided against himself. How then can his kingdom stand? And if I drive out demons by Beelzebul, by whom do your sons drive them out? So then, they will be your judges. But if I drive out demons by the Spirit of God, then the kingdom of God has come upon you. Or again, how can anyone enter a strong man’s house and steal his possessions, unless he first ties up the strong man? Then he can plunder his house. He who is not with Me is against Me, and he who does not gather with Me scatters. Therefore I tell you, every sin and blasphemy will be forgiven men, but the blasphemy against the Spirit will not be forgiven. Whoever speaks a word against the Son of Man will be forgiven, but whoever speaks against the Holy Spirit will not be forgiven, either in this age or in the one to come. Make a tree good and its fruit will be good, or make a tree bad and its fruit will be bad, for a tree is known by its fruit. You brood of vipers, how can you who are evil say anything good? For out of the overflow of the heart the mouth speaks. The good man brings good things out of his good store of treasure, and the evil man brings evil things out of his evil store of treasure. But I tell you that men will give an account on the day of judgment for every careless word they have spoken. For by your words you will be acquitted, and by your words you will be condemned.”",
-      "checked": false,
+      "checked": true,
       "who": "jesus"
     },
     {
@@ -81,14 +91,15 @@
       "from": [38, 52],
       "to": [38, 94],
       "text": "“Teacher, we want to see a sign from You.”",
-      "checked": false
+      "checked": true,
+      "label": "some of the scribes and Pharisees"
     },
     {
       "id": "q12",
       "from": [39, 15],
       "to": [45, 210],
       "text": "“A wicked and adulterous generation demands a sign, but none will be given it except the sign of the prophet Jonah. For as Jonah was three days and three nights in the belly of the great fish, so the Son of Man will be three days and three nights in the heart of the earth. The men of Nineveh will stand at the judgment with this generation and condemn it; for they repented at the preaching of Jonah, and now One greater than Jonah is here. The Queen of the South will rise at the judgment with this generation and condemn it; for she came from the ends of the earth to hear the wisdom of Solomon, and now One greater than Solomon is here. When an unclean spirit comes out of a man, it passes through arid places seeking rest and does not find it. Then it says, ‘I will return to the house I left.’ On its return, it finds the house vacant, swept clean, and put in order. Then it goes and brings with it seven other spirits more wicked than itself, and they go in and dwell there. And the final plight of that man is worse than the first. So will it be with this wicked generation.”",
-      "checked": false,
+      "checked": true,
       "who": "jesus"
     },
     {
@@ -96,22 +107,25 @@
       "from": [44, 14],
       "to": [44, 50],
       "text": "‘I will return to the house I left.’",
-      "checked": false,
-      "within": "q12"
+      "checked": true,
+      "within": "q12",
+      "label": "the unclean spirit",
+      "note": "A figure in Jesus's warning."
     },
     {
       "id": "q14",
       "from": [47, 18],
       "to": [47, 97],
       "text": "“Look, Your mother and brothers are standing outside, wanting to speak to You.”",
-      "checked": false
+      "checked": true,
+      "label": "someone"
     },
     {
       "id": "q15",
       "from": [48, 19],
       "to": [48, 63],
       "text": "“Who is My mother, and who are My brothers?”",
-      "checked": false,
+      "checked": true,
       "who": "jesus"
     },
     {
@@ -119,7 +133,8 @@
       "from": [49, 36],
       "to": [50, 86],
       "text": "“Here are My mother and My brothers. For whoever does the will of My Father in heaven is My brother and sister and mother.”",
-      "checked": false
+      "checked": true,
+      "who": "jesus"
     }
   ]
 }

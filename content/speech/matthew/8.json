@@ -7,28 +7,31 @@
       "from": [2, 52],
       "to": [2, 102],
       "text": "“Lord, if You are willing, You can make me clean.”",
-      "checked": false
+      "checked": true,
+      "label": "a leper"
     },
     {
       "id": "q2",
       "from": [3, 48],
       "to": [3, 63],
       "text": "“I am willing,”",
-      "checked": false
+      "checked": true,
+      "who": "jesus"
     },
     {
       "id": "q3",
       "from": [3, 73],
       "to": [3, 84],
       "text": "“Be clean!”",
-      "checked": false
+      "checked": true,
+      "who": "jesus"
     },
     {
       "id": "q4",
       "from": [4, 27],
       "to": [4, 160],
       "text": "“See that you don’t tell anyone. But go, show yourself to the priest and offer the gift prescribed by Moses, as a testimony to them.”",
-      "checked": false,
+      "checked": true,
       "who": "jesus"
     },
     {
@@ -36,14 +39,15 @@
       "from": [6, 0],
       "to": [6, 65],
       "text": "“Lord, my servant lies at home, paralyzed and in terrible agony.”",
-      "checked": false
+      "checked": true,
+      "label": "the centurion"
     },
     {
       "id": "q6",
       "from": [7, 0],
       "to": [7, 25],
       "text": "“I will go and heal him,”",
-      "checked": false,
+      "checked": true,
       "who": "jesus"
     },
     {
@@ -51,21 +55,23 @@
       "from": [8, 24],
       "to": [9, 180],
       "text": "“Lord, I am not worthy to have You come under my roof. But just say the word, and my servant will be healed. For I myself am a man under authority, with soldiers under me. I tell one to go, and he goes, and another to come, and he comes. I tell my servant to do something, and he does it.”",
-      "checked": false
+      "checked": true,
+      "label": "the centurion"
     },
     {
       "id": "q8",
       "from": [10, 68],
       "to": [12, 119],
       "text": "“Truly I tell you, I have not found anyone in Israel with such great faith. I say to you that many will come from the east and the west to share the banquet with Abraham, Isaac, and Jacob in the kingdom of heaven. But the sons of the kingdom will be thrown into the outer darkness, where there will be weeping and gnashing of teeth.”",
-      "checked": false
+      "checked": true,
+      "who": "jesus"
     },
     {
       "id": "q9",
       "from": [13, 34],
       "to": [13, 89],
       "text": "“Go! As you have believed, so will it be done for you.”",
-      "checked": false,
+      "checked": true,
       "who": "jesus"
     },
     {
@@ -73,21 +79,24 @@
       "from": [17, 64],
       "to": [17, 118],
       "text": "“He took up our infirmities and carried our diseases.”",
-      "checked": false
+      "checked": true,
+      "who": "isaiah",
+      "note": "Isaiah 53:4, the prophet's words about the servant."
     },
     {
       "id": "q11",
       "from": [19, 45],
       "to": [19, 90],
       "text": "“Teacher, I will follow You wherever You go.”",
-      "checked": false
+      "checked": true,
+      "label": "a scribe"
     },
     {
       "id": "q12",
       "from": [20, 15],
       "to": [20, 114],
       "text": "“Foxes have dens and birds of the air have nests, but the Son of Man has no place to lay His head.”",
-      "checked": false,
+      "checked": true,
       "who": "jesus"
     },
     {
@@ -95,14 +104,15 @@
       "from": [21, 36],
       "to": [21, 79],
       "text": "“Lord, first let me go and bury my father.”",
-      "checked": false
+      "checked": true,
+      "label": "a disciple"
     },
     {
       "id": "q14",
       "from": [22, 20],
       "to": [22, 70],
       "text": "“Follow Me, and let the dead bury their own dead.”",
-      "checked": false,
+      "checked": true,
       "who": "jesus"
     },
     {
@@ -110,14 +120,15 @@
       "from": [25, 41],
       "to": [25, 75],
       "text": "“Lord, save us! We are perishing!”",
-      "checked": false
+      "checked": true,
+      "label": "the disciples"
     },
     {
       "id": "q16",
       "from": [26, 0],
       "to": [26, 22],
       "text": "“You of little faith,”",
-      "checked": false,
+      "checked": true,
       "who": "jesus"
     },
     {
@@ -125,7 +136,7 @@
       "from": [26, 38],
       "to": [26, 62],
       "text": "“why are you so afraid?”",
-      "checked": false,
+      "checked": true,
       "who": "jesus"
     },
     {
@@ -133,35 +144,42 @@
       "from": [27, 31],
       "to": [27, 95],
       "text": "“What kind of man is this? Even the winds and the sea obey Him!”",
-      "checked": false
+      "checked": true,
+      "label": "the men in the boat"
     },
     {
       "id": "q19",
       "from": [29, 0],
       "to": [29, 39],
       "text": "“What do You want with us, Son of God?”",
-      "checked": false
+      "checked": true,
+      "label": "the demon-possessed men",
+      "note": "The demons speak through the two men."
     },
     {
       "id": "q20",
       "from": [29, 54],
       "to": [29, 115],
       "text": "“Have You come here to torture us before the appointed time?”",
-      "checked": false
+      "checked": true,
+      "label": "the demon-possessed men",
+      "note": "The demons speak through the two men."
     },
     {
       "id": "q21",
       "from": [31, 28],
       "to": [31, 81],
       "text": "“If You drive us out, send us into the herd of pigs.”",
-      "checked": false
+      "checked": true,
+      "label": "the demons"
     },
     {
       "id": "q22",
       "from": [32, 0],
       "to": [32, 5],
       "text": "“Go!”",
-      "checked": false
+      "checked": true,
+      "who": "jesus"
     }
   ]
 }

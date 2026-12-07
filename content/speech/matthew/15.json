@@ -7,14 +7,15 @@
       "from": [2, 0],
       "to": [2, 104],
       "text": "“Why do Your disciples break the tradition of the elders? They do not wash their hands before they eat.”",
-      "checked": false
+      "checked": true,
+      "label": "the Pharisees and scribes"
     },
     {
       "id": "q2",
       "from": [3, 15],
       "to": [9, 70],
       "text": "“And why do you break the command of God for the sake of your tradition? For God said, ‘Honor your father and mother’ and ‘Anyone who curses his father or mother must be put to death.’ But you say that if anyone says to his father or mother, ‘Whatever you would have received from me is a gift devoted to God,’ he need not honor his father or mother with it. Thus you nullify the word of God for the sake of your tradition. You hypocrites! Isaiah prophesied correctly about you: ‘These people honor Me with their lips, but their hearts are far from Me. They worship Me in vain; they teach as doctrine the precepts of men.’”",
-      "checked": false,
+      "checked": true,
       "who": "jesus"
     },
     {
@@ -22,39 +23,47 @@
       "from": [4, 14],
       "to": [4, 44],
       "text": "‘Honor your father and mother’",
-      "checked": false,
-      "within": "q2"
+      "checked": true,
+      "within": "q2",
+      "who": "lord",
+      "note": "Exodus 20:12, a commandment God spoke (\"God said\")."
     },
     {
       "id": "q4",
       "from": [4, 49],
       "to": [4, 111],
       "text": "‘Anyone who curses his father or mother must be put to death.’",
-      "checked": false,
-      "within": "q2"
+      "checked": true,
+      "within": "q2",
+      "who": "lord",
+      "note": "Exodus 21:17, part of the law God gave (\"God said\")."
     },
     {
       "id": "q5",
       "from": [5, 57],
       "to": [5, 125],
       "text": "‘Whatever you would have received from me is a gift devoted to God,’",
-      "checked": false,
-      "within": "q2"
+      "checked": true,
+      "within": "q2",
+      "label": "someone",
+      "note": "The vow the Pharisees' tradition lets a man make to his parents."
     },
     {
       "id": "q6",
       "from": [8, 0],
       "to": [9, 69],
       "text": "‘These people honor Me with their lips, but their hearts are far from Me. They worship Me in vain; they teach as doctrine the precepts of men.’",
-      "checked": false,
-      "within": "q2"
+      "checked": true,
+      "within": "q2",
+      "who": "lord",
+      "note": "Isaiah 29:13, God speaking (\"honor Me\")."
     },
     {
       "id": "q7",
       "from": [10, 40],
       "to": [11, 76],
       "text": "“Listen and understand. A man is not defiled by what enters his mouth, but by what comes out of it.”",
-      "checked": false,
+      "checked": true,
       "who": "jesus"
     },
     {
@@ -62,14 +71,15 @@
       "from": [12, 41],
       "to": [12, 111],
       "text": "“Are You aware that the Pharisees were offended when they heard this?”",
-      "checked": false
+      "checked": true,
+      "label": "the disciples"
     },
     {
       "id": "q9",
       "from": [13, 19],
       "to": [14, 100],
       "text": "“Every plant that My heavenly Father has not planted will be pulled up by its roots. Disregard them! They are blind guides. If a blind man leads a blind man, both will fall into a pit.”",
-      "checked": false,
+      "checked": true,
       "who": "jesus"
     },
     {
@@ -77,7 +87,7 @@
       "from": [15, 19],
       "to": [15, 48],
       "text": "“Explain this parable to us.”",
-      "checked": false,
+      "checked": true,
       "who": "peter"
     },
     {
@@ -85,7 +95,7 @@
       "from": [16, 0],
       "to": [16, 30],
       "text": "“Do you still not understand?”",
-      "checked": false,
+      "checked": true,
       "who": "jesus"
     },
     {
@@ -93,42 +103,47 @@
       "from": [17, 0],
       "to": [20, 81],
       "text": "“Do you not yet realize that whatever enters the mouth goes into the stomach and then is eliminated? But the things that come out of the mouth come from the heart, and these things defile a man. For out of the heart come evil thoughts, murder, adultery, sexual immorality, theft, false testimony, and slander. These are what defile a man, but eating with unwashed hands does not defile him.”",
-      "checked": false
+      "checked": true,
+      "who": "jesus"
     },
     {
       "id": "q13",
       "from": [22, 64],
       "to": [22, 150],
       "text": "“Lord, Son of David, have mercy on me! My daughter is miserably possessed by a demon.”",
-      "checked": false
+      "checked": true,
+      "label": "the Canaanite woman"
     },
     {
       "id": "q14",
       "from": [23, 70],
       "to": [23, 121],
       "text": "“Send her away, for she keeps crying out after us.”",
-      "checked": false
+      "checked": true,
+      "label": "the disciples"
     },
     {
       "id": "q15",
       "from": [24, 13],
       "to": [24, 72],
       "text": "“I was sent only to the lost sheep of the house of Israel.”",
-      "checked": false
+      "checked": true,
+      "who": "jesus"
     },
     {
       "id": "q16",
       "from": [25, 37],
       "to": [25, 53],
       "text": "“Lord, help me!”",
-      "checked": false
+      "checked": true,
+      "label": "the Canaanite woman"
     },
     {
       "id": "q17",
       "from": [26, 19],
       "to": [26, 90],
       "text": "“It is not right to take the children’s bread and toss it to the dogs.”",
-      "checked": false,
+      "checked": true,
       "who": "jesus"
     },
     {
@@ -136,21 +151,23 @@
       "from": [27, 0],
       "to": [27, 12],
       "text": "“Yes, Lord,”",
-      "checked": false
+      "checked": true,
+      "label": "the Canaanite woman"
     },
     {
       "id": "q19",
       "from": [27, 23],
       "to": [27, 90],
       "text": "“even the dogs eat the crumbs that fall from their master’s table.”",
-      "checked": false
+      "checked": true,
+      "label": "the Canaanite woman"
     },
     {
       "id": "q20",
       "from": [28, 0],
       "to": [28, 10],
       "text": "“O woman,”",
-      "checked": false,
+      "checked": true,
       "who": "jesus"
     },
     {
@@ -158,7 +175,7 @@
       "from": [28, 27],
       "to": [28, 87],
       "text": "“your faith is great! Let it be done for you as you desire.”",
-      "checked": false,
+      "checked": true,
       "who": "jesus"
     },
     {
@@ -166,7 +183,7 @@
       "from": [32, 49],
       "to": [32, 232],
       "text": "“I have compassion for this crowd, because they have already been with Me three days and have nothing to eat. I do not want to send them away hungry, or they may faint along the way.”",
-      "checked": false,
+      "checked": true,
       "who": "jesus"
     },
     {
@@ -174,14 +191,15 @@
       "from": [33, 23],
       "to": [33, 108],
       "text": "“Where in this desolate place could we find enough bread to feed such a large crowd?”",
-      "checked": false
+      "checked": true,
+      "label": "the disciples"
     },
     {
       "id": "q24",
       "from": [34, 0],
       "to": [34, 30],
       "text": "“How many loaves do you have?”",
-      "checked": false,
+      "checked": true,
       "who": "jesus"
     },
     {
@@ -189,14 +207,16 @@
       "from": [34, 44],
       "to": [34, 52],
       "text": "“Seven,”",
-      "checked": false
+      "checked": true,
+      "label": "the disciples"
     },
     {
       "id": "q26",
       "from": [34, 67],
       "to": [34, 90],
       "text": "“and a few small fish.”",
-      "checked": false
+      "checked": true,
+      "label": "the disciples"
     }
   ]
 }
