@@ -1,0 +1,26 @@
+{
+  "id": "unleavened-bread",
+  "kind": "word",
+  "placeholder": "artifact-harvest",
+  "term": "unleavened bread",
+  "forms": ["Unleavened Bread"],
+  "summary": "Flat bread made without yeast, so it does not rise. Israel ate it on the night they left Egypt, and Jews still eat it at Passover, where it is called matzah.",
+  "body": [
+    "Bread was usually made to rise with a bit of old, sour dough worked into the new. Bread made without it stays flat and is quick to bake. Today the Passover version is called matzah and is often a thin, crisp cracker.",
+    "Israel left Egypt in such a hurry that the dough had no time to rise; they carried it in kneading bowls wrapped in their cloaks and baked flat cakes on the way (Exodus 12:34, 39). The Feast of Unleavened Bread, seven days with no yeast in the house, remembers that night (Exodus 12:15-20)."
+  ],
+  "refs": ["Exod 12:15-20", "Exod 12:34", "Exod 12:39"],
+  "claims": [
+    {
+      "text": "Israel baked unleavened cakes because they were driven out of Egypt before the dough could rise.",
+      "certainty": "scripture",
+      "refs": ["Exod 12:39"]
+    },
+    {
+      "text": "Matzah is an unleavened flatbread eaten during the seven days of Passover, when leavened food is forbidden.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-matzah"]
+    }
+  ],
+  "status": "draft"
+}

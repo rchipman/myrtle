@@ -1,0 +1,78 @@
+{
+  "cues": [
+    {
+      "at": "1-4",
+      "to": "name:sinai"
+    },
+    {
+      "at": "5-9",
+      "to": "god"
+    },
+    {
+      "at": "10-17",
+      "to": "name:asherah"
+    },
+    {
+      "at": "18-26",
+      "to": "name:weeks"
+    },
+    {
+      "at": "27-28",
+      "to": "thing",
+      "title": "The ten words",
+      "text": "Here the Bible first calls them “the ten words,” in Hebrew aseret ha-devarim. From the Greek for that phrase comes their other name, the Decalogue."
+    },
+    {
+      "at": "29-35",
+      "to": "idea:goodness-passes-by"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-4",
+      "title": "New tablets"
+    },
+    {
+      "at": "5-9",
+      "title": "The LORD passes by",
+      "place": "sinai"
+    },
+    {
+      "at": "10-17",
+      "title": "The covenant renewed",
+      "place": "sinai",
+      "notes": [
+        {
+          "at": "13",
+          "text": "Inscriptions on jars from Kuntillet Ajrud, in the Sinai, from about 800 BC, bless people by “Yahweh of Samaria and his asherah.” Some Israelites, it seems, paired God with the goddess this law forbids."
+        }
+      ]
+    },
+    {
+      "at": "18-26",
+      "title": "Feasts and firstfruits",
+      "place": "sinai",
+      "notes": [
+        {
+          "at": "26",
+          "text": "The rule about a young goat appears three times, here, in 23:19 and in Deuteronomy 14:21. The rabbis took the three as three bans: on cooking meat with milk, eating it, and profiting from it."
+        }
+      ]
+    },
+    {
+      "at": "27-28",
+      "title": "Forty days on the mountain",
+      "place": "sinai"
+    },
+    {
+      "at": "29-35",
+      "title": "Moses’ shining face",
+      "notes": [
+        {
+          "at": "33",
+          "text": "The Hebrew word for this veil, masveh, appears nowhere else in the Bible, only in these three verses."
+        }
+      ]
+    }
+  ]
+}

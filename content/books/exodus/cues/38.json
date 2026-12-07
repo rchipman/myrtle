@@ -1,0 +1,66 @@
+{
+  "cues": [
+    {
+      "at": "1-7",
+      "to": "word:altar"
+    },
+    {
+      "at": "8",
+      "to": "thing",
+      "title": "Mirrors of bronze",
+      "text": "Mirrors then were disks of polished bronze, not glass. The women gave up their own mirrors to be melted down for the basin."
+    },
+    {
+      "at": "9-20",
+      "to": "word:cubit"
+    },
+    {
+      "at": "21-31",
+      "to": "name:ithamar"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-7",
+      "title": "The bronze altar",
+      "place": "wilderness-of-sinai"
+    },
+    {
+      "at": "8",
+      "title": "The basin from the women’s mirrors",
+      "place": "wilderness-of-sinai",
+      "cast": ["bezalel"],
+      "notes": [
+        {
+          "at": "8",
+          "text": "Rashi says Moses first wanted to turn the mirrors away as tools of vanity. God told him to take them, since the women had used them in Egypt to win back their weary husbands."
+        },
+        {
+          "at": "8",
+          "text": "1 Samuel 2:22 also mentions women who served at the entrance to the Tent of Meeting, at Shiloh."
+        }
+      ]
+    },
+    {
+      "at": "9-20",
+      "title": "The courtyard",
+      "place": "wilderness-of-sinai",
+      "cast": ["bezalel"]
+    },
+    {
+      "at": "21-31",
+      "title": "What it all weighed",
+      "place": "wilderness-of-sinai",
+      "notes": [
+        {
+          "at": "24",
+          "text": "At about 75 pounds (34 kg) a talent, the gold comes to about 2,200 pounds (1,000 kg), the silver to about 7,500 pounds (3,400 kg) and the bronze to about 5,300 pounds (2,400 kg)."
+        },
+        {
+          "at": "26",
+          "text": "The census in Numbers 1:46 comes to the same total, 603,550 men."
+        }
+      ]
+    }
+  ]
+}

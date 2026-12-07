@@ -1,0 +1,61 @@
+{
+  "cues": [
+    {
+      "at": "1-9",
+      "to": "name:bezalel"
+    },
+    {
+      "at": "10-16",
+      "to": "idea:glory-fills-the-tent"
+    },
+    {
+      "at": "17-24",
+      "to": "word:talent"
+    },
+    {
+      "at": "25-29",
+      "to": "word:anoint"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-9",
+      "title": "The ark and the mercy seat",
+      "place": "wilderness-of-sinai",
+      "notes": [
+        {
+          "at": "1",
+          "text": "Deuteronomy 10:1-5 tells it differently, with Moses himself making an ark of acacia wood for the second tablets."
+        },
+        {
+          "at": "5",
+          "text": "The ark vanishes from the Bible’s story. Many scholars think it was lost when Babylon burned the temple in about 586 BC. 2 Maccabees 2:4-8 says the prophet Jeremiah hid it in a cave on Mount Nebo."
+        }
+      ]
+    },
+    {
+      "at": "10-16",
+      "title": "The table",
+      "place": "wilderness-of-sinai",
+      "cast": ["bezalel"]
+    },
+    {
+      "at": "17-24",
+      "title": "The lampstand",
+      "place": "wilderness-of-sinai",
+      "cast": ["bezalel"],
+      "notes": [
+        {
+          "at": "17",
+          "text": "The State of Israel took the menorah as its emblem in 1949, modeled on the one carved on the Arch of Titus."
+        }
+      ]
+    },
+    {
+      "at": "25-29",
+      "title": "The incense altar, oil and incense",
+      "place": "wilderness-of-sinai",
+      "cast": ["bezalel"]
+    }
+  ]
+}

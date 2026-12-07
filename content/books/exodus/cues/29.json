@@ -1,0 +1,90 @@
+{
+  "cues": [
+    {
+      "at": "1-9",
+      "to": "word:anoint"
+    },
+    {
+      "at": "10-14",
+      "to": "word:altar"
+    },
+    {
+      "at": "15-18",
+      "to": "word:sacrifice"
+    },
+    {
+      "at": "19-28",
+      "to": "thing",
+      "title": "Ear, thumb and toe",
+      "text": "Blood from the ram touched each priest’s right ear, right thumb and right big toe. Many readers take it to mean the whole person, hearing, doing and walking, was set apart for God."
+    },
+    {
+      "at": "29-37",
+      "to": "name:holy-place"
+    },
+    {
+      "at": "38-46",
+      "to": "idea:dwelling-among-them"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-9",
+      "title": "Washing and dressing the priests",
+      "place": "sinai",
+      "cast": ["moses"],
+      "notes": [
+        {
+          "at": "7",
+          "text": "Psalm 133:2 remembers this moment: oil poured on the head, “running down on Aaron’s beard” to the collar of his robes."
+        }
+      ]
+    },
+    {
+      "at": "10-14",
+      "title": "The bull for sin",
+      "place": "sinai",
+      "cast": ["moses"]
+    },
+    {
+      "at": "15-18",
+      "title": "The first ram",
+      "place": "sinai",
+      "cast": ["moses"]
+    },
+    {
+      "at": "19-28",
+      "title": "The ram of ordination",
+      "place": "sinai",
+      "cast": ["moses"],
+      "notes": [
+        {
+          "at": "20",
+          "text": "The same rite, blood on ear, thumb and toe, is used for a person healed of a skin disease in Leviticus 14:14."
+        }
+      ]
+    },
+    {
+      "at": "29-37",
+      "title": "Seven days of ordination",
+      "place": "sinai",
+      "cast": ["moses"]
+    },
+    {
+      "at": "38-46",
+      "title": "The daily offering",
+      "place": "sinai",
+      "cast": ["moses"],
+      "notes": [
+        {
+          "at": "38",
+          "text": "The Mishnah counts the day this daily offering stopped, during a siege of Jerusalem, among the sorrows remembered on the fast of the 17th of Tammuz."
+        },
+        {
+          "at": "40",
+          "text": "A quarter hin was about a quart (1 liter) of oil or wine, and a tenth of an ephah about 2 quarts (2 liters) of flour."
+        }
+      ]
+    }
+  ]
+}

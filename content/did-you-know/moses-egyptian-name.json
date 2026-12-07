@@ -1,0 +1,36 @@
+{
+  "id": "moses-egyptian-name",
+  "title": "Moses may be an Egyptian name",
+  "claim": {
+    "text": "Exodus explains the name Moses with a Hebrew word for “drawing out” of the water. Many scholars point out that “mose,” meaning “born of” or “child,” is also part of Egyptian royal names like Thutmose and Ramesses.",
+    "certainty": "debated",
+    "sources": ["wikipedia-moses"],
+    "positions": [
+      {
+        "label": "A Hebrew name",
+        "text": "Exodus ties the name to the Hebrew verb for drawing out, since Pharaoh’s daughter drew him from the water (Exodus 2:10).",
+        "sources": ["wikipedia-moses"]
+      },
+      {
+        "label": "An Egyptian name",
+        "text": "Many scholars see the Egyptian “mose,” child or born of, as in Thutmose, and think the Hebrew explanation came later.",
+        "sources": ["wikipedia-moses"]
+      }
+    ]
+  },
+  "tags": {
+    "passages": ["Exod 2:10"],
+    "people": ["moses"],
+    "places": ["egypt"]
+  },
+  "image": {
+    "src": "/art/ideas/exodus/drawn-from-the-water.webp",
+    "alt": "Richly dressed women crowd around Pharaoh's daughter as a servant lifts the baby from the river.",
+    "title": "Lodewijk Toeput, The Finding of the Infant Moses, about 1570 to 1605",
+    "credit": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lodewijk_Toeput_-_The_Finding_of_the_Infant_Moses_by_the_Pharaoh%27s_Daughter.jpg",
+    "status": "draft"
+  },
+  "from": "/read/exodus/drawn-from-the-water",
+  "status": "draft"
+}

@@ -1,0 +1,113 @@
+{
+  "cues": [
+    {
+      "at": "1-9",
+      "to": "idea:dwelling-among-them"
+    },
+    {
+      "at": "10-16",
+      "to": "thing",
+      "title": "The ark",
+      "text": "A chest of acacia wood covered in gold, about 45 inches long and 27 inches wide and high (113 by 68 by 68 cm). It held the stone tablets and was carried on poles that were never taken out."
+    },
+    {
+      "at": "17-22",
+      "to": "thing",
+      "title": "The mercy seat",
+      "text": "The ark’s lid, a slab of pure gold with two golden cherubim facing each other over it. Leviticus 16 says that once a year, on the Day of Atonement, the high priest sprinkled blood here for the people’s sins."
+    },
+    {
+      "at": "23-30",
+      "to": "thing",
+      "title": "The table and the Bread of the Presence",
+      "text": "A gold-covered table in the tent’s outer room holding twelve loaves, set out before God at all times. Leviticus 24:5-9 says the loaves were changed each Sabbath and eaten by the priests."
+    },
+    {
+      "at": "31-40",
+      "to": "thing",
+      "title": "The lampstand",
+      "text": "A seven-branched lamp hammered from a single piece of gold, its cups shaped like almond blossoms. In Hebrew it is the menorah, and it was the only light in the tent’s outer room."
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-9",
+      "title": "Gifts for a sanctuary",
+      "place": "sinai",
+      "notes": [
+        {
+          "at": "4",
+          "text": "Blue and purple dye came from murex sea snails, thousands of them for a little dye. That made such cloth costly, a color for kings."
+        },
+        {
+          "at": "5",
+          "text": "No one is sure what animal gave the “fine leather.” Older versions said badger skins; many scholars now suggest the dugong, a sea cow found in the Red Sea."
+        }
+      ]
+    },
+    {
+      "at": "10-16",
+      "title": "The ark",
+      "place": "sinai",
+      "cast": ["moses"],
+      "notes": [
+        {
+          "at": "10",
+          "text": "Acacia is one of the few trees that grows in the Sinai desert. Its wood is hard and lasts a long time."
+        },
+        {
+          "at": "14",
+          "text": "Tutankhamun’s tomb, sealed about 1323 BC, held a gilded wooden chest carried on poles, with a statue of the jackal god Anubis lying on its lid."
+        },
+        {
+          "at": "16",
+          "text": "In the ancient Near East a treaty was often copied and kept in a temple, before the gods. Many scholars see the tablets in the ark as Israel’s copy of its covenant with God."
+        }
+      ]
+    },
+    {
+      "at": "17-22",
+      "title": "The mercy seat",
+      "place": "sinai",
+      "cast": ["moses"],
+      "notes": [
+        {
+          "at": "17",
+          "text": "William Tyndale coined “mercy seat” in 1530, following Luther’s German Gnadenstuhl. The Hebrew word, kapporet, is linked to the verb for making atonement."
+        },
+        {
+          "at": "22",
+          "text": "Later texts call God the one “enthroned between the cherubim” (1 Samuel 4:4; Psalm 80:1), as if the ark were his footstool and the cherubim his throne."
+        }
+      ]
+    },
+    {
+      "at": "23-30",
+      "title": "The table",
+      "place": "sinai",
+      "cast": ["moses"],
+      "notes": [
+        {
+          "at": "30",
+          "text": "Fleeing from Saul, David and his men ate this holy bread (1 Samuel 21:6). Jesus recalls it in Mark 2:25-26."
+        }
+      ]
+    },
+    {
+      "at": "31-40",
+      "title": "The lampstand",
+      "place": "sinai",
+      "cast": ["moses"],
+      "notes": [
+        {
+          "at": "33",
+          "text": "The almond is the first tree to bloom in Israel, in late winter. Its Hebrew name, shaqed, sounds like “watching,” a pun Jeremiah 1:11-12 uses."
+        },
+        {
+          "at": "39",
+          "text": "The Arch of Titus in Rome, from the late first century AD, shows Roman soldiers carrying off a seven-branched lampstand. It was loot from the temple in Jerusalem, which Rome burned in the year 70."
+        }
+      ]
+    }
+  ]
+}

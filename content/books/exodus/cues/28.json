@@ -1,0 +1,106 @@
+{
+  "cues": [
+    {
+      "at": "1-5",
+      "to": "name:aaron"
+    },
+    {
+      "at": "6-14",
+      "to": "word:ephod"
+    },
+    {
+      "at": "15-28",
+      "to": "thing",
+      "title": "The breastpiece",
+      "text": "A square pouch of the same rich cloth, a span on each side, set with twelve gems, one for each tribe. It was tied to the ephod so it hung over the high priest’s heart."
+    },
+    {
+      "at": "29-30",
+      "to": "thing",
+      "title": "Urim and Thummim",
+      "text": "Objects kept in the breastpiece and used to ask God for a decision, perhaps a yes or a no, a little like drawing lots. No one today knows what they looked like; the words may mean “lights” and “perfections.”"
+    },
+    {
+      "at": "31-35",
+      "to": "thing",
+      "title": "The blue robe",
+      "text": "A robe of blue worn under the ephod, its hem hung with cloth pomegranates and golden bells. The bells sounded as the high priest moved about in the holy place."
+    },
+    {
+      "at": "36-43",
+      "to": "thing",
+      "title": "Holy to the LORD",
+      "text": "A gold plate tied to the front of the high priest’s turban, engraved with these words. Zechariah 14:20 pictures a day when the same words are written even on horses’ bells."
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-5",
+      "title": "Holy garments for Aaron",
+      "place": "sinai",
+      "cast": ["moses"]
+    },
+    {
+      "at": "6-14",
+      "title": "The ephod",
+      "place": "sinai",
+      "cast": ["moses"],
+      "notes": [
+        {
+          "at": "6",
+          "text": "An ephod could also go wrong. In Judges 8:27, Gideon makes one of gold, and Israel ends up worshiping it."
+        },
+        {
+          "at": "11",
+          "text": "Hundreds of small engraved stone seals with Hebrew names, many from about the 700s BC, have been found in Israel. Cutting hard stone was a skilled trade."
+        }
+      ]
+    },
+    {
+      "at": "15-28",
+      "title": "The breastpiece",
+      "place": "sinai",
+      "cast": ["moses"],
+      "notes": [
+        {
+          "at": "17",
+          "text": "Many of these stones are hard to identify, and Bible versions name them differently. Many scholars doubt a “diamond” is meant, since ancient tools could not engrave one."
+        },
+        {
+          "at": "20",
+          "text": "Revelation 21:19-20 lists twelve gems in the foundations of the new Jerusalem, many of them the same as these."
+        }
+      ]
+    },
+    {
+      "at": "29-30",
+      "title": "Israel over Aaron’s heart",
+      "place": "sinai",
+      "cast": ["moses"],
+      "notes": [
+        {
+          "at": "30",
+          "text": "By Ezra 2:63, after the exile, no priest was left who could consult them. Yale University’s seal still carries the Hebrew words Urim and Thummim."
+        }
+      ]
+    },
+    {
+      "at": "31-35",
+      "title": "The robe with bells",
+      "place": "sinai",
+      "cast": ["moses"]
+    },
+    {
+      "at": "36-43",
+      "title": "Turban, tunics and linen",
+      "place": "sinai",
+      "cast": ["moses"],
+      "notes": [
+        {
+          "at": "39",
+          "text": "Herodotus, writing about 440 BC, says Egyptian priests wore only linen, never wool, and washed twice a day and twice a night."
+        }
+      ]
+    }
+  ]
+}

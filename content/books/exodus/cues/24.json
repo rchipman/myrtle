@@ -1,0 +1,44 @@
+{
+  "cues": [
+    {
+      "at": "1-8",
+      "to": "idea:book-of-the-covenant"
+    },
+    {
+      "at": "9-11",
+      "to": "god"
+    },
+    {
+      "at": "12-18",
+      "to": "name:sinai"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-8",
+      "title": "The covenant sealed in blood",
+      "place": "sinai"
+    },
+    {
+      "at": "9-11",
+      "title": "A meal in God’s presence",
+      "place": "sinai",
+      "notes": [
+        {
+          "at": "10",
+          "text": "The Hebrew word sappir may not mean the gem we call sapphire. Many scholars think it was lapis lazuli, a deep blue stone flecked with gold, prized in Egypt and Mesopotamia."
+        }
+      ]
+    },
+    {
+      "at": "12-18",
+      "title": "Moses enters the cloud",
+      "notes": [
+        {
+          "at": "18",
+          "text": "Forty days returns in later stories: Elijah walks forty days to this same mountain (1 Kings 19:8), and Jesus fasts forty days in the wilderness (Matthew 4:2)."
+        }
+      ]
+    }
+  ]
+}

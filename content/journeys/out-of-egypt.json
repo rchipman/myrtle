@@ -1,0 +1,50 @@
+{
+  "id": "out-of-egypt",
+  "title": "Out of Egypt to Sinai",
+  "people": ["moses"],
+  "era": "exodus",
+  "summary": "Israel leaves Rameses, crosses the sea and walks through the wilderness to the mountain of God. Most of the stops cannot be placed for certain, so the line is a likely route.",
+  "stops": [
+    {
+      "place": "rameses",
+      "ref": "Exod 12:37",
+      "note": "About 600,000 men on foot, with women and children, set out from Rameses."
+    },
+    {
+      "place": "succoth-exod-12-37",
+      "ref": "Exod 12:37-39",
+      "note": "At Succoth they bake unleavened cakes from the dough they carried out."
+    },
+    {
+      "place": "etham",
+      "ref": "Exod 13:20-22",
+      "note": "They camp at the edge of the wilderness, led by a pillar of cloud and of fire."
+    },
+    {
+      "place": "pi-hahiroth",
+      "ref": "Exod 14:1-31",
+      "note": "Camped by the sea, they cross on dry ground when the waters part. Where the crossing was is debated."
+    },
+    {
+      "place": "marah",
+      "ref": "Exod 15:22-26",
+      "note": "After three days without water, the bitter water of Marah is made sweet."
+    },
+    {
+      "place": "elim",
+      "ref": "Exod 15:27",
+      "note": "They camp at Elim, with twelve springs and seventy palm trees."
+    },
+    {
+      "place": "rephidim",
+      "ref": "Exod 17:1-16",
+      "note": "Water flows from the rock, and Israel fights Amalek while Moses holds up his hands."
+    },
+    {
+      "place": "mount-sinai",
+      "ref": "Exod 19:1-2",
+      "note": "In the third month they camp before the mountain, where God gives the law."
+    }
+  ],
+  "status": "draft"
+}

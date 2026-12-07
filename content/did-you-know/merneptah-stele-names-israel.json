@@ -1,0 +1,30 @@
+{
+  "id": "merneptah-stele-names-israel",
+  "title": "An Egyptian stone names Israel about 1208 BC",
+  "claim": {
+    "text": "A victory stone set up by Pharaoh Merneptah in about 1208 BC names a people called Israel living in Canaan. It is the oldest known writing outside the Bible to mention Israel.",
+    "certainty": "consensus",
+    "sources": ["wikipedia-merneptah-stele"]
+  },
+  "tags": {
+    "passages": ["Exod 1:8-14"],
+    "places": ["egypt", "canaan"],
+    "time": {
+      "from": -1208,
+      "to": -1208,
+      "certainty": "consensus",
+      "sources": ["wikipedia-merneptah-stele"],
+      "note": "Merneptah reigned about 1213 to 1203 BC."
+    }
+  },
+  "image": {
+    "src": "/art/facts/merneptah.webp",
+    "alt": "A tall rounded granite slab carved with figures at the top and dense lines of hieroglyphs below.",
+    "title": "The Merneptah Stele, about 1208 BC. Egyptian Museum, Cairo",
+    "credit": "Photo: Ötken, CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Merneptah_Steli_(cropped).jpg",
+    "status": "draft"
+  },
+  "from": "/read/exodus/a-new-king",
+  "status": "draft"
+}

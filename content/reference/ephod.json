@@ -1,0 +1,26 @@
+{
+  "id": "ephod",
+  "kind": "word",
+  "placeholder": "artifact-altar",
+  "term": "ephod",
+  "forms": ["ephods"],
+  "summary": "A richly woven apron or vest worn by Israel’s high priest, held by shoulder straps set with two onyx stones carved with the names of the twelve tribes.",
+  "body": [
+    "No ephod survives, so its exact shape is not known; most readers picture an apron or short vest. In Exodus it is woven of fine linen with gold thread and blue, purple and scarlet yarn, with a woven band to tie it (Exodus 28:6-8).",
+    "On its shoulders sat two onyx stones, each carved with six of the tribes’ names, so the high priest carried Israel before God (Exodus 28:9-12). The breastpiece, which held the Urim and Thummim, was fastened to its front. Elsewhere in the Bible simpler linen ephods are worn by others, as when David dances before the ark."
+  ],
+  "refs": ["Exod 28:4-14", "Exod 39:2-7"],
+  "claims": [
+    {
+      "text": "The ephod was made of fine linen and gold, blue, purple and scarlet yarn, with onyx stones on its shoulder pieces engraved with the names of Israel’s sons.",
+      "certainty": "scripture",
+      "refs": ["Exod 28:6-12"]
+    },
+    {
+      "text": "The ephod was a garment like an apron worn by the high priest of Israel and closely tied to priestly ritual.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-ephod"]
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,40 @@
+{
+  "kind": "place",
+  "id": "marah",
+  "name": "Marah",
+  "aliases": [],
+  "say": {
+    "respell": "MAIR-uh"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "מָרָה",
+    "translit": "Marah"
+  },
+  "placeholder": "place-patriarchs",
+  "summary": "The first water Israel found after the sea, too bitter to drink until Moses threw a piece of wood into it. Its name means bitter.",
+  "claims": [
+    {
+      "text": "At Marah the water was bitter, and the LORD showed Moses a log that made it sweet.",
+      "certainty": "scripture",
+      "refs": ["Exod 15:23-25"]
+    },
+    {
+      "text": "Where Marah was is not known for certain; the map shows one proposed site.",
+      "certainty": "tradition",
+      "sources": ["openbible-geocoding"]
+    }
+  ],
+  "tags": {
+    "passages": ["Exod 15:22-26"],
+    "people": ["moses"],
+    "themes": ["providence"]
+  },
+  "location": {
+    "lat": 29.34604,
+    "lon": 32.94284,
+    "confidence": "uncertain",
+    "sources": ["openbible-geocoding"]
+  },
+  "status": "draft"
+}

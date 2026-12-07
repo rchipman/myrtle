@@ -1,0 +1,45 @@
+{
+  "kind": "place",
+  "id": "rameses",
+  "name": "Rameses",
+  "aliases": ["Raamses", "Pi-Ramesses"],
+  "say": {
+    "respell": "RAM-uh-seez"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "רַעְמְסֵס",
+    "translit": "Ra'meses"
+  },
+  "placeholder": "place-patriarchs",
+  "summary": "A store city Israel built in Egypt's eastern delta, and the place they set out from. Many link it with Pi-Ramesses, the capital of Ramesses II.",
+  "claims": [
+    {
+      "text": "Israel built the store cities Pithom and Rameses for Pharaoh.",
+      "certainty": "scripture",
+      "refs": ["Exod 1:11"]
+    },
+    {
+      "text": "Israel set out from Rameses for Succoth.",
+      "certainty": "scripture",
+      "refs": ["Exod 12:37"]
+    },
+    {
+      "text": "Where Rameses was is not known for certain; the map shows one proposed site.",
+      "certainty": "tradition",
+      "sources": ["openbible-geocoding"]
+    }
+  ],
+  "tags": {
+    "passages": ["Exod 1:11", "Exod 12:37"],
+    "people": ["moses"],
+    "themes": ["redemption"]
+  },
+  "location": {
+    "lat": 30.799370210096,
+    "lon": 31.834216685474,
+    "confidence": "uncertain",
+    "sources": ["openbible-geocoding"]
+  },
+  "status": "draft"
+}

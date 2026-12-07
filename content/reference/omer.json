@@ -1,0 +1,26 @@
+{
+  "id": "omer",
+  "kind": "word",
+  "placeholder": "artifact-harvest",
+  "term": "omer",
+  "forms": ["omers"],
+  "summary": "A dry measure for grain, about two to four quarts (2 to 3.6 liters), roughly a large jar. Each person in the wilderness gathered an omer of manna a day.",
+  "body": [
+    "The omer was a measure of volume, not weight. Exodus itself explains it: “an omer is a tenth of an ephah” (Exodus 16:36). Modern estimates run from about 2.3 to 3.6 liters, a little over half a gallon to just under a gallon.",
+    "In the wilderness each person was to gather an omer of manna a day, and two on the sixth day so none had to be gathered on the Sabbath (Exodus 16:16-22). An omer of it was kept in a jar to show later generations (Exodus 16:32-33)."
+  ],
+  "refs": ["Exod 16:16-22", "Exod 16:32-36"],
+  "claims": [
+    {
+      "text": "Each person gathered an omer of manna a day, and an omer was a tenth of an ephah.",
+      "certainty": "scripture",
+      "refs": ["Exod 16:16", "Exod 16:36"]
+    },
+    {
+      "text": "The omer was an ancient Israelite dry measure, a tenth of an ephah; estimates of its size range from about 2.3 to 3.6 liters.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-omer-unit"]
+    }
+  ],
+  "status": "draft"
+}

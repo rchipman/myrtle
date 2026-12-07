@@ -1,0 +1,60 @@
+{
+  "cues": [
+    {
+      "at": "1-7",
+      "to": "word:prophet"
+    },
+    {
+      "at": "8-13",
+      "to": "thing",
+      "title": "Egypt’s magicians",
+      "text": "Pharaoh’s magicians were priests trained in sacred writings, spells and rituals. Their Hebrew title, hartummim, likely comes from an Egyptian title for a chief priest."
+    },
+    {
+      "at": "14-25",
+      "to": "name:nile"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-7",
+      "title": "Like God to Pharaoh",
+      "place": "egypt",
+      "notes": [
+        {
+          "at": "7",
+          "text": "Acts 7 divides Moses’ life into three spans of 40 years: in Egypt, in Midian, and leading Israel in the wilderness. Deuteronomy 34:7 says he died at 120."
+        }
+      ]
+    },
+    {
+      "at": "8-13",
+      "title": "Staff against staff",
+      "place": "egypt",
+      "notes": [
+        {
+          "at": "9",
+          "text": "The word for “serpent” here, tannin, is not the one used in chapter 4. It can mean a large reptile such as a crocodile, or a great sea creature."
+        },
+        {
+          "at": "11",
+          "text": "Paul names two of these magicians as Jannes and Jambres in 2 Timothy 3:8. The names come from Jewish tradition, not from Exodus."
+        }
+      ]
+    },
+    {
+      "at": "14-25",
+      "title": "The Nile turns to blood",
+      "notes": [
+        {
+          "at": "14",
+          "text": "“Unyielding” is literally “heavy.” Many scholars connect it to the Egyptian belief that after death a person’s heart was weighed against a feather, and a heavy heart failed."
+        },
+        {
+          "at": "17",
+          "text": "Egyptians honored Hapi, the god of the Nile’s yearly flood, which watered the fields and fed the whole land."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "id": "tabernacle",
+  "kind": "word",
+  "placeholder": "artifact-altar",
+  "term": "tabernacle",
+  "forms": ["tabernacles", "Tabernacle"],
+  "summary": "The tent Moses built as God’s dwelling among Israel: gold-covered boards hung with curtains, taken down and carried on the march.",
+  "body": [
+    "The Hebrew word, mishkan, means “dwelling place.” The tabernacle stood in a courtyard fenced with linen curtains. Inside, a veil split it into two rooms: the Holy Place, with the lampstand, the table of bread and the incense altar, and the Most Holy Place, with the ark.",
+    "Exodus gives the plans in chapters 25 to 31 and tells of the building in chapters 35 to 40. When it was finished, the cloud covered it and the glory of the LORD filled it (Exodus 40:34). It went with Israel through the wilderness, and Solomon’s temple later took its place."
+  ],
+  "refs": ["Exod 25:8-9", "Exod 26:1-37", "Exod 40:34-38"],
+  "claims": [
+    {
+      "text": "God told Moses to make the tabernacle by the pattern shown to him, and when it was set up the glory of the LORD filled it.",
+      "certainty": "scripture",
+      "refs": ["Exod 25:9", "Exod 40:34"]
+    },
+    {
+      "text": "The Hebrew Bible describes the tabernacle (mishkan, “dwelling place”) as the portable dwelling of God that Israel carried from the Exodus until the conquest of Canaan.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-tabernacle"]
+    }
+  ],
+  "status": "draft"
+}

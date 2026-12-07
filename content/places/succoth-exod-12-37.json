@@ -1,0 +1,40 @@
+{
+  "kind": "place",
+  "id": "succoth-exod-12-37",
+  "name": "Succoth",
+  "aliases": [],
+  "say": {
+    "respell": "SUK-uth"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "סֻכֹּת",
+    "translit": "Sukkot"
+  },
+  "placeholder": "place-patriarchs",
+  "summary": "Israel's first camp after leaving Rameses, in the eastern delta of Egypt. Not the Succoth east of the Jordan where Jacob built shelters.",
+  "claims": [
+    {
+      "text": "Israel traveled from Rameses to Succoth and baked unleavened cakes there.",
+      "certainty": "scripture",
+      "refs": ["Exod 12:37-39"]
+    },
+    {
+      "text": "Where Succoth was is not known for certain; the map shows one proposed site.",
+      "certainty": "tradition",
+      "sources": ["openbible-geocoding"]
+    }
+  ],
+  "tags": {
+    "passages": ["Exod 12:37-39", "Exod 13:20"],
+    "people": ["moses"],
+    "themes": ["redemption"]
+  },
+  "location": {
+    "lat": 30.5527,
+    "lon": 32.099,
+    "confidence": "uncertain",
+    "sources": ["openbible-geocoding"]
+  },
+  "status": "draft"
+}

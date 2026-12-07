@@ -1,0 +1,82 @@
+{
+  "cues": [
+    {
+      "at": "1-6",
+      "to": "word:tabernacle"
+    },
+    {
+      "at": "7-14",
+      "to": "word:cubit"
+    },
+    {
+      "at": "15-30",
+      "to": "idea:dwelling-among-them"
+    },
+    {
+      "at": "31-35",
+      "to": "thing",
+      "title": "The veil",
+      "text": "A heavy woven curtain that closed off the Most Holy Place, where the ark stood. The Gospels say the temple’s curtain tore from top to bottom when Jesus died (Matthew 27:51)."
+    },
+    {
+      "at": "36-37",
+      "to": "name:holy-place"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-6",
+      "title": "Linen curtains",
+      "place": "sinai",
+      "cast": ["moses"],
+      "notes": [
+        {
+          "at": "2",
+          "text": "By most reckonings the tent was about 45 feet long, 15 feet wide and 15 feet high (13.5 by 4.5 by 4.5 m). The linen curtains, joined, were about 42 by 60 feet (12.6 by 18 m), enough to drape over it."
+        }
+      ]
+    },
+    {
+      "at": "7-14",
+      "title": "Goat hair and leather coverings",
+      "place": "sinai",
+      "cast": ["moses"],
+      "notes": [
+        {
+          "at": "7",
+          "text": "Bedouin tents are still woven from black goat hair. The weave swells in the rain and keeps the water out."
+        }
+      ]
+    },
+    {
+      "at": "15-30",
+      "title": "Frames and bases",
+      "place": "sinai",
+      "cast": ["moses"],
+      "notes": [
+        {
+          "at": "15",
+          "text": "The Hebrew word, qeresh, is rare. Older versions said “boards,” but many scholars think open frames are meant, lighter to carry and letting the woven curtain show through."
+        }
+      ]
+    },
+    {
+      "at": "31-35",
+      "title": "The veil",
+      "place": "sinai",
+      "cast": ["moses"],
+      "notes": [
+        {
+          "at": "33",
+          "text": "By most reckonings the Most Holy Place was a cube, 10 cubits each way. The one in Solomon’s temple was a cube of 20 cubits (1 Kings 6:20)."
+        }
+      ]
+    },
+    {
+      "at": "36-37",
+      "title": "The entrance curtain",
+      "place": "sinai",
+      "cast": ["moses"]
+    }
+  ]
+}

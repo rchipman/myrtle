@@ -1,0 +1,49 @@
+{
+  "cues": [
+    {
+      "at": "1-15",
+      "to": "word:anoint"
+    },
+    {
+      "at": "16-33",
+      "to": "word:tabernacle"
+    },
+    {
+      "at": "34-38",
+      "to": "idea:glory-fills-the-tent"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-15",
+      "title": "Orders to set up the tent",
+      "place": "wilderness-of-sinai"
+    },
+    {
+      "at": "16-33",
+      "title": "Moses sets it up",
+      "place": "wilderness-of-sinai",
+      "notes": [
+        {
+          "at": "17",
+          "text": "Israel left Egypt in the first month and reached Sinai in the third (19:1). So the tent goes up almost a year after the exodus, after about nine months at the mountain."
+        }
+      ]
+    },
+    {
+      "at": "34-38",
+      "title": "The cloud fills the tent",
+      "place": "wilderness-of-sinai",
+      "notes": [
+        {
+          "at": "35",
+          "text": "Exodus ends with Moses unable to enter the tent. Leviticus opens with God calling to him from inside it (Leviticus 1:1)."
+        },
+        {
+          "at": "38",
+          "text": "When a synagogue finishes reading a book of the Torah, the congregation calls out, “Chazak, chazak, v’nitchazek!” “Be strong, be strong, and let us be strengthened!”"
+        }
+      ]
+    }
+  ]
+}

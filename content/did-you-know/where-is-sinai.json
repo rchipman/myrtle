@@ -1,0 +1,36 @@
+{
+  "id": "where-is-sinai",
+  "title": "No one knows for sure where Mount Sinai is",
+  "claim": {
+    "text": "Christians have honored Jebel Musa in southern Sinai as the mountain since at least the 500s AD, when Saint Catherine’s Monastery was built at its foot. Others have proposed peaks in northern Sinai, the Negev, Edom and Arabia.",
+    "certainty": "debated",
+    "sources": ["wikipedia-mount-sinai"],
+    "positions": [
+      {
+        "label": "Jebel Musa, southern Sinai",
+        "text": "The traditional site, honored by Christians since at least the 500s AD, with Saint Catherine’s Monastery at its foot.",
+        "sources": ["wikipedia-mount-sinai"]
+      },
+      {
+        "label": "Somewhere else",
+        "text": "Some scholars point to Midian in northwest Arabia, where Moses met Jethro, or to peaks in northern Sinai, the Negev or Edom.",
+        "sources": ["wikipedia-mount-sinai"]
+      }
+    ]
+  },
+  "tags": {
+    "passages": ["Exod 19:1-20"],
+    "people": ["moses"],
+    "places": ["mount-sinai", "midian"]
+  },
+  "image": {
+    "src": "/art/ideas/exodus/ten-words.webp",
+    "alt": "Moses, lit from the side, holds the two stone tablets high above his head.",
+    "title": "Rembrandt, Moses with the Tablets of the Law, 1659. Gemäldegalerie, Berlin",
+    "credit": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rembrandt_-_Moses_with_the_Ten_Commandments_-_Google_Art_Project.jpg",
+    "status": "draft"
+  },
+  "from": "/read/exodus/ten-words",
+  "status": "draft"
+}

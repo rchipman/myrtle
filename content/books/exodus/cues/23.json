@@ -1,0 +1,72 @@
+{
+  "cues": [
+    {
+      "at": "1-9",
+      "to": "idea:book-of-the-covenant"
+    },
+    {
+      "at": "10-13",
+      "to": "thing",
+      "title": "The seventh year",
+      "text": "Every seventh year the fields were left unplanted, and whatever grew on its own was left for the poor and the wild animals. Leviticus 25 calls it a Sabbath for the land."
+    },
+    {
+      "at": "14-19",
+      "to": "name:abib"
+    },
+    {
+      "at": "20-33",
+      "to": "thing",
+      "title": "My angel",
+      "text": "God promises a messenger who will lead Israel and carry God’s own Name. Jewish and Christian readers have long asked whether this is an angel sent with God’s authority or God himself appearing."
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-9",
+      "title": "Honest courts",
+      "place": "sinai",
+      "cast": ["moses"]
+    },
+    {
+      "at": "10-13",
+      "title": "Rest for the land",
+      "place": "sinai",
+      "cast": ["moses"],
+      "notes": [
+        {
+          "at": "11",
+          "text": "Jewish farmers in Israel still keep this year, called shmita. A recent one ran from about September 2021 to September 2022."
+        }
+      ]
+    },
+    {
+      "at": "14-19",
+      "title": "Three feasts a year",
+      "place": "sinai",
+      "cast": ["moses"],
+      "notes": [
+        {
+          "at": "16",
+          "text": "These three are later known as Passover, Shavuot (the Feast of Weeks) and Sukkot (the Feast of Booths). They follow the barley harvest, the wheat harvest and the fruit harvest."
+        },
+        {
+          "at": "19",
+          "text": "Jewish practice of keeping meat and dairy apart grows from this short rule about a young goat."
+        }
+      ]
+    },
+    {
+      "at": "20-33",
+      "title": "An angel to lead the way",
+      "place": "sinai",
+      "cast": ["moses"],
+      "notes": [
+        {
+          "at": "31",
+          "text": "The “Sea of the Philistines” is the Mediterranean. 1 Kings 4:21 says Solomon ruled from the Euphrates to the border of Egypt, close to these lines."
+        }
+      ]
+    }
+  ]
+}

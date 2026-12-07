@@ -1,0 +1,78 @@
+{
+  "cues": [
+    {
+      "at": "1-11",
+      "to": "idea:book-of-the-covenant"
+    },
+    {
+      "at": "12-17",
+      "to": "thing",
+      "title": "A place to flee",
+      "text": "A person who killed someone by accident could run to a place of safety until a trial. Numbers 35 and Joshua 20 later name six cities of refuge set aside for this."
+    },
+    {
+      "at": "18-27",
+      "to": "idea:book-of-the-covenant"
+    },
+    {
+      "at": "28-36",
+      "to": "word:shekel"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-11",
+      "title": "Laws about servants",
+      "place": "sinai",
+      "cast": ["moses"],
+      "notes": [
+        {
+          "at": "1",
+          "text": "Jewish readers call chapters 21 to 24 by the Hebrew word in this verse, Mishpatim, “ordinances.” It is the name of one of the weekly Torah readings."
+        },
+        {
+          "at": "6",
+          "text": "Deuteronomy 15:12-17 repeats this law and adds that a servant set free must not be sent away empty-handed."
+        }
+      ]
+    },
+    {
+      "at": "12-17",
+      "title": "Crimes punished by death",
+      "place": "sinai",
+      "cast": ["moses"]
+    },
+    {
+      "at": "18-27",
+      "title": "Laws about injuries",
+      "place": "sinai",
+      "cast": ["moses"],
+      "notes": [
+        {
+          "at": "24",
+          "text": "Hammurabi’s laws, from about 1750 BC, say much the same. If a free man put out another free man’s eye, his own eye was put out. If he broke a bone, his bone was broken."
+        },
+        {
+          "at": "26",
+          "text": "Under Hammurabi, a man who blinded someone else’s slave paid the owner half the slave’s value. Here the injured servant himself goes free."
+        }
+      ]
+    },
+    {
+      "at": "28-36",
+      "title": "Oxen, pits and damages",
+      "place": "sinai",
+      "cast": ["moses"],
+      "notes": [
+        {
+          "at": "29",
+          "text": "Hammurabi’s laws also treat an ox known to gore whose owner did not bind its horns. If it killed a free man, the owner paid half a mina, or 30 shekels, of silver."
+        },
+        {
+          "at": "32",
+          "text": "Thirty pieces of silver comes back in Zechariah 11:12-13 and in Matthew 26:15, as the price paid to Judas."
+        }
+      ]
+    }
+  ]
+}

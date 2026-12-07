@@ -1,0 +1,59 @@
+{
+  "cues": [
+    {
+      "at": "1-15",
+      "to": "thing",
+      "title": "The ten plagues",
+      "text": "Exodus tells of ten plagues, from the bloody Nile to the death of the firstborn. Many readers notice they fall in three sets of three, with a warning before the first two of each set and the tenth standing alone."
+    },
+    {
+      "at": "16-19",
+      "to": "god"
+    },
+    {
+      "at": "20-32",
+      "to": "name:goshen"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-15",
+      "title": "Frogs",
+      "place": "egypt",
+      "notes": [
+        {
+          "at": "2",
+          "text": "Egyptians pictured Heqet, a goddess of birth and new life, with the head of a frog. Frogs swarmed out of the Nile’s mud each year after the flood."
+        }
+      ]
+    },
+    {
+      "at": "16-19",
+      "title": "Gnats",
+      "notes": [
+        {
+          "at": "16",
+          "text": "The Hebrew word for gnats, kinnim, may mean lice, mosquitoes or sand fleas. No one is sure which."
+        },
+        {
+          "at": "19",
+          "text": "Jesus uses the same phrase in Luke 11:20, when he says he drives out demons “by the finger of God.”"
+        }
+      ]
+    },
+    {
+      "at": "20-32",
+      "title": "Flies, but not in Goshen",
+      "notes": [
+        {
+          "at": "21",
+          "text": "The Hebrew word here, arov, is unclear. Jewish tradition often reads it as a “mixture” of wild animals, while the Greek translation calls it the dog fly."
+        },
+        {
+          "at": "26",
+          "text": "Rashi, the medieval Jewish commentator, explains that Egyptians held sheep sacred, so killing them would be an outrage. The Egyptian god Amun was often shown as a ram."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "kind": "place",
+  "id": "pi-hahiroth",
+  "name": "Pi-hahiroth",
+  "aliases": [],
+  "say": {
+    "respell": "pye-huh-HYE-roth"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "פִּי הַחִירֹת",
+    "translit": "Pi ha-Hirot"
+  },
+  "placeholder": "place-patriarchs",
+  "summary": "The camp by the sea, between Migdol and the sea and facing Baal-zephon, where Pharaoh's army caught up with Israel.",
+  "claims": [
+    {
+      "text": "God told Israel to turn back and camp before Pi-hahiroth, by the sea.",
+      "certainty": "scripture",
+      "refs": ["Exod 14:2"]
+    },
+    {
+      "text": "Pharaoh's army overtook them camped by the sea near Pi-hahiroth.",
+      "certainty": "scripture",
+      "refs": ["Exod 14:9"]
+    },
+    {
+      "text": "Where Pi-hahiroth was is not known for certain; the map shows one proposed site.",
+      "certainty": "tradition",
+      "sources": ["openbible-geocoding"]
+    }
+  ],
+  "tags": {
+    "passages": ["Exod 14:1-9"],
+    "people": ["moses"],
+    "themes": ["redemption"]
+  },
+  "location": {
+    "lat": 30.860556,
+    "lon": 32.171389,
+    "confidence": "uncertain",
+    "sources": ["openbible-geocoding"]
+  },
+  "status": "draft"
+}

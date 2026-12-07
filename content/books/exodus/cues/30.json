@@ -1,0 +1,84 @@
+{
+  "cues": [
+    {
+      "at": "1-10",
+      "to": "thing",
+      "title": "The incense altar",
+      "text": "A small altar covered in gold, about 18 inches square and 3 feet high (45 by 90 cm), standing just outside the veil. Incense burned on it every morning and evening."
+    },
+    {
+      "at": "11-16",
+      "to": "word:ransom"
+    },
+    {
+      "at": "17-21",
+      "to": "thing",
+      "title": "The bronze basin",
+      "text": "A bronze washbasin on a stand, set between the tent and the altar. Its size and shape are never given."
+    },
+    {
+      "at": "22-33",
+      "to": "word:anoint"
+    },
+    {
+      "at": "34-38",
+      "to": "thing",
+      "title": "The holy incense",
+      "text": "A blend of four fragrant resins and spices, salted and ground fine, kept for God alone. Making it for personal pleasure was forbidden."
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-10",
+      "title": "The altar of incense",
+      "place": "sinai",
+      "cast": ["moses"],
+      "notes": [
+        {
+          "at": "7",
+          "text": "Luke 1:8-11 says the priest Zechariah was burning incense in the temple when an angel appeared to tell him of John’s birth."
+        },
+        {
+          "at": "8",
+          "text": "Psalm 141:2 prays, “May my prayer be set before You like incense.”"
+        }
+      ]
+    },
+    {
+      "at": "11-16",
+      "title": "A half shekel for every life",
+      "place": "sinai"
+    },
+    {
+      "at": "17-21",
+      "title": "The bronze basin",
+      "place": "sinai"
+    },
+    {
+      "at": "22-33",
+      "title": "The holy anointing oil",
+      "notes": [
+        {
+          "at": "23",
+          "text": "Five hundred shekels was about 12½ pounds (5.7 kg) of myrrh. Cinnamon and cassia came from far to the east, reaching Israel through Arabian traders."
+        }
+      ],
+      "place": "sinai"
+    },
+    {
+      "at": "34-38",
+      "title": "The holy incense",
+      "notes": [
+        {
+          "at": "34",
+          "text": "Frankincense is a resin from trees that grow in southern Arabia and Somalia. Camel caravans carried it north along the Incense Road."
+        },
+        {
+          "at": "36",
+          "text": "Galbanum smells bitter on its own. The Talmud says that is why it is here: a gathering of Israel that leaves out its sinners is like incense without galbanum."
+        }
+      ],
+      "place": "sinai"
+    }
+  ]
+}

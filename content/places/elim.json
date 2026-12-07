@@ -1,0 +1,40 @@
+{
+  "kind": "place",
+  "id": "elim",
+  "name": "Elim",
+  "aliases": [],
+  "say": {
+    "respell": "EE-lim"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "אֵילִם",
+    "translit": "Elim"
+  },
+  "placeholder": "place-patriarchs",
+  "summary": "An oasis in the wilderness with twelve springs and seventy palm trees, where Israel camped after Marah.",
+  "claims": [
+    {
+      "text": "At Elim there were twelve springs of water and seventy palm trees.",
+      "certainty": "scripture",
+      "refs": ["Exod 15:27"]
+    },
+    {
+      "text": "Where Elim was is not known for certain; the map shows one proposed site.",
+      "certainty": "tradition",
+      "sources": ["openbible-geocoding"]
+    }
+  ],
+  "tags": {
+    "passages": ["Exod 15:27", "Exod 16:1"],
+    "people": ["moses"],
+    "themes": ["providence"]
+  },
+  "location": {
+    "lat": 29.254722,
+    "lon": 32.915833,
+    "confidence": "uncertain",
+    "sources": ["openbible-geocoding"]
+  },
+  "status": "draft"
+}

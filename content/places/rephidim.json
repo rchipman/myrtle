@@ -1,0 +1,45 @@
+{
+  "kind": "place",
+  "id": "rephidim",
+  "name": "Rephidim",
+  "aliases": ["Massah", "Meribah"],
+  "say": {
+    "respell": "REF-ih-dim"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "רְפִידִים",
+    "translit": "Refidim"
+  },
+  "placeholder": "place-patriarchs",
+  "summary": "The last camp before Sinai, where water came from the rock and Israel fought Amalek. Moses named the place Massah and Meribah.",
+  "claims": [
+    {
+      "text": "At Rephidim there was no water, and Moses struck the rock at Horeb.",
+      "certainty": "scripture",
+      "refs": ["Exod 17:1-7"]
+    },
+    {
+      "text": "Amalek attacked Israel at Rephidim.",
+      "certainty": "scripture",
+      "refs": ["Exod 17:8-13"]
+    },
+    {
+      "text": "Where Rephidim was is not known for certain; the map shows one proposed site.",
+      "certainty": "tradition",
+      "sources": ["openbible-geocoding"]
+    }
+  ],
+  "tags": {
+    "passages": ["Exod 17:1-16", "Exod 19:2"],
+    "people": ["moses"],
+    "themes": ["providence"]
+  },
+  "location": {
+    "lat": 28.623056,
+    "lon": 33.880278,
+    "confidence": "uncertain",
+    "sources": ["openbible-geocoding"]
+  },
+  "status": "draft"
+}

@@ -1,0 +1,57 @@
+{
+  "cues": [
+    {
+      "at": "1-7",
+      "to": "word:ephod"
+    },
+    {
+      "at": "8-21",
+      "to": "word:span"
+    },
+    {
+      "at": "22-31",
+      "to": "name:holy-place"
+    },
+    {
+      "at": "32-43",
+      "to": "idea:glory-fills-the-tent"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-7",
+      "title": "The ephod",
+      "place": "wilderness-of-sinai",
+      "notes": [
+        {
+          "at": "1",
+          "text": "In the Hebrew, “just as the LORD had commanded Moses” closes a step seven times in this account of the garments, and seven times again in chapter 40."
+        }
+      ]
+    },
+    {
+      "at": "8-21",
+      "title": "The breastpiece",
+      "place": "wilderness-of-sinai",
+      "cast": ["bezalel", "oholiab"]
+    },
+    {
+      "at": "22-31",
+      "title": "The robe, tunics and gold plate",
+      "place": "wilderness-of-sinai",
+      "cast": ["bezalel", "oholiab"]
+    },
+    {
+      "at": "32-43",
+      "title": "Moses inspects the work",
+      "place": "wilderness-of-sinai",
+      "cast": ["bezalel", "oholiab"],
+      "notes": [
+        {
+          "at": "43",
+          "text": "Many scholars hear Genesis here. God “saw all that He had made” and blessed the seventh day (Genesis 1:31; 2:3); Moses sees the finished work and blesses the people."
+        }
+      ]
+    }
+  ]
+}

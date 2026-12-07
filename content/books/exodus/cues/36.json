@@ -1,0 +1,57 @@
+{
+  "cues": [
+    {
+      "at": "1-7",
+      "to": "idea:glory-fills-the-tent"
+    },
+    {
+      "at": "8-19",
+      "to": "name:bezalel"
+    },
+    {
+      "at": "20-34",
+      "to": "word:tabernacle"
+    },
+    {
+      "at": "35-38",
+      "to": "name:oholiab"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-7",
+      "title": "More than enough",
+      "place": "wilderness-of-sinai"
+    },
+    {
+      "at": "8-19",
+      "title": "Curtains and coverings",
+      "place": "wilderness-of-sinai",
+      "cast": ["bezalel"],
+      "notes": [
+        {
+          "at": "8",
+          "text": "The order has changed. God’s instructions began with the ark (25:10), but the builders start with the tent that will house it."
+        }
+      ]
+    },
+    {
+      "at": "20-34",
+      "title": "Frames and crossbars",
+      "place": "wilderness-of-sinai",
+      "cast": ["bezalel"]
+    },
+    {
+      "at": "35-38",
+      "title": "The veil and the entrance",
+      "place": "wilderness-of-sinai",
+      "cast": ["bezalel"],
+      "notes": [
+        {
+          "at": "35",
+          "text": "Josephus, a Jewish historian of the first century AD, described the temple’s veil. He said its colors stood for the whole world. Scarlet meant fire, linen the earth, blue the air and purple the sea."
+        }
+      ]
+    }
+  ]
+}

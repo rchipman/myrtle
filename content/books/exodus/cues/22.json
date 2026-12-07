@@ -1,0 +1,80 @@
+{
+  "cues": [
+    {
+      "at": "1-4",
+      "to": "thing",
+      "title": "A thief in the dark",
+      "text": "If a thief breaking in at night is killed, there is no guilt for his blood. Many readers explain that in the dark the owner cannot tell whether the intruder means to kill, while by day he can see and call for help."
+    },
+    {
+      "at": "5-15",
+      "to": "thing",
+      "title": "An oath before the LORD",
+      "text": "When goods left in someone’s care went missing and no one saw what happened, the keeper swore before God that he had not taken them. The oath ended the case, trusting God to judge what no court could see."
+    },
+    {
+      "at": "16-20",
+      "to": "word:sacrifice"
+    },
+    {
+      "at": "21-27",
+      "to": "idea:book-of-the-covenant"
+    },
+    {
+      "at": "28-31",
+      "to": "word:firstborn"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-4",
+      "title": "Laws about theft",
+      "place": "sinai",
+      "cast": ["moses"],
+      "notes": [
+        {
+          "at": "1",
+          "text": "Paying back four times comes up again later. David demands it of the rich man in Nathan’s story (2 Samuel 12:6). Zacchaeus offers it in Luke 19:8."
+        }
+      ]
+    },
+    {
+      "at": "5-15",
+      "title": "Fields, fire and things left in trust",
+      "place": "sinai",
+      "cast": ["moses"]
+    },
+    {
+      "at": "16-20",
+      "title": "Marriage, sorcery and other gods",
+      "place": "sinai",
+      "cast": ["moses"]
+    },
+    {
+      "at": "21-27",
+      "title": "Protecting the weak",
+      "place": "sinai",
+      "cast": ["moses"],
+      "notes": [
+        {
+          "at": "21",
+          "text": "A rabbi in the Talmud notes that the Torah warns about wronging the foreigner in 36 places, and some say 46."
+        },
+        {
+          "at": "25",
+          "text": "The Hebrew word for interest here, neshek, comes from a root meaning “to bite.”"
+        },
+        {
+          "at": "26",
+          "text": "A pottery shard from the 600s BC, found at Mesad Hashavyahu on Israel’s coast, holds a field worker’s plea to a governor. An official had taken his garment, and he asks to have it back."
+        }
+      ]
+    },
+    {
+      "at": "28-31",
+      "title": "What belongs to God",
+      "place": "sinai",
+      "cast": ["moses"]
+    }
+  ]
+}

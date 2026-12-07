@@ -1,0 +1,40 @@
+{
+  "kind": "place",
+  "id": "etham",
+  "name": "Etham",
+  "aliases": [],
+  "say": {
+    "respell": "EE-thum"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "אֵתָם",
+    "translit": "Etam"
+  },
+  "placeholder": "place-patriarchs",
+  "summary": "A camp on the edge of the wilderness, the last stop before Israel turned back toward the sea.",
+  "claims": [
+    {
+      "text": "Israel camped at Etham on the edge of the wilderness.",
+      "certainty": "scripture",
+      "refs": ["Exod 13:20"]
+    },
+    {
+      "text": "Where Etham was is not known for certain; the map shows one proposed site.",
+      "certainty": "tradition",
+      "sources": ["openbible-geocoding"]
+    }
+  ],
+  "tags": {
+    "passages": ["Exod 13:20-22"],
+    "people": ["moses"],
+    "themes": ["redemption"]
+  },
+  "location": {
+    "lat": 30.5475,
+    "lon": 31.963611,
+    "confidence": "uncertain",
+    "sources": ["openbible-geocoding"]
+  },
+  "status": "draft"
+}
