@@ -12,46 +12,44 @@ export function splitDropCap(text: string): { lead: string; rest: string } {
 }
 
 /**
- * Where the sprig lies on each illuminated initial: along one of the letter's
- * own strokes (the left stem of B, D, E, F, H, K, L, N, P, R, U, all laid
- * as B is; the left curve of C, G, O, Q; the thick diagonal of M, V, X, Z), as [x, y] shift in em of the initial and rotation in
- * degrees. The sprig is the same size on every letter (Rob, 2026-12-07);
- * only where it lies changes. Reviewed as a set on /design#dropcaps.
+ * Where the sprig lies on each illuminated initial (Rob, 2026-12-07): one
+ * size, one height, and one of two slants, forward "/" (as on B) or back
+ * "\" (along the thick diagonal of M, V, X), so the flower and the stem's
+ * end sit at the same distance on every letter. Only the sideways shift, in
+ * em of the initial, is set per letter: onto the left stem, the left curve
+ * of a round letter, or the diagonal. Reviewed as a set on /design#dropcaps.
  */
-export const SPRIG_PLACEMENT: Record<
-  string,
-  [x: number, y: number, rotate: number]
-> = {
-  A: [-0.13, 0.02, -6],
-  B: [-0.14, 0, -8],
-  C: [-0.12, 0, -6],
-  D: [-0.14, 0, -8],
-  E: [-0.14, 0, -8],
-  F: [-0.14, 0, -8],
-  G: [-0.12, 0, -6],
-  H: [-0.14, 0, -8],
-  I: [0, 0, -12],
-  J: [-0.12, -0.02, -10],
-  K: [-0.14, 0, -8],
-  L: [-0.14, 0, -8],
-  M: [0.06, 0, -52],
-  N: [-0.14, 0, -8],
-  O: [-0.12, 0, -6],
-  P: [-0.14, 0, -8],
-  Q: [-0.12, 0, -6],
-  R: [-0.14, 0, -8],
-  S: [0, 0, 0],
-  T: [0.05, 0, -6],
-  U: [-0.14, 0, -8],
-  V: [0.04, 0, -50],
-  W: [0.32, -0.03, 2],
-  X: [0.16, -0.04, -42],
-  Y: [-0.08, 0.02, -8],
-  Z: [0.04, 0.02, 16],
+export const SPRIG_PLACEMENT: Record<string, [x: number, slant: "/" | "\\"]> = {
+  A: [-0.13, "/"],
+  B: [-0.14, "/"],
+  C: [-0.12, "/"],
+  D: [-0.14, "/"],
+  E: [-0.14, "/"],
+  F: [-0.14, "/"],
+  G: [-0.12, "/"],
+  H: [-0.14, "/"],
+  I: [0, "/"],
+  J: [-0.12, "/"],
+  K: [-0.14, "/"],
+  L: [-0.14, "/"],
+  M: [0.06, "\\"],
+  N: [-0.14, "/"],
+  O: [-0.12, "/"],
+  P: [-0.14, "/"],
+  Q: [-0.12, "/"],
+  R: [-0.14, "/"],
+  S: [0, "/"],
+  T: [0.05, "/"],
+  U: [-0.14, "/"],
+  V: [0.04, "\\"],
+  W: [0.32, "/"],
+  X: [0.16, "\\"],
+  Y: [-0.08, "/"],
+  Z: [0.1, "/"],
 };
 
-/** The sprig's size on every letter. */
 const SPRIG_SCALE = 0.95;
+const SPRIG_SLANT = { "/": -8, "\\": -48 } as const;
 
 function sprigStyle(lead: string): CSSProperties {
   const letter = lead
@@ -59,9 +57,9 @@ function sprigStyle(lead: string): CSSProperties {
     ?.normalize("NFD")
     .charAt(0)
     .toUpperCase();
-  const [x, y, r] = (letter && SPRIG_PLACEMENT[letter]) || [0, 0, 0];
+  const [x, slant] = (letter && SPRIG_PLACEMENT[letter]) || [0, "/"];
   return {
-    transform: `translate(${x}em, ${y}em) rotate(${r}deg) scale(${SPRIG_SCALE})`,
+    transform: `translate(${x}em) rotate(${SPRIG_SLANT[slant]}deg) scale(${SPRIG_SCALE})`,
   };
 }
 
