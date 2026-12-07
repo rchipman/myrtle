@@ -1,0 +1,6 @@
+#!/bin/sh
+# Runs CI's checks locally before every push, in place of GitHub Actions
+# (disabled 2026-12-06: one developer, free GitHub). The production build
+# (npm run build) is slower; run it before changes to routes, config or deps.
+# Skip once in an emergency with: git push --no-verify
+exec npm run check --silent
