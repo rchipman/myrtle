@@ -9,7 +9,7 @@ import { cn } from "@/lib/cn";
 
 /**
  * My Journey in the header: the reader's station medallion, traveler title
- * and XP, on every page (Rob, 2026-12-06). Until progress has loaded from
+ * level, with XP to the next level as a ring, on every page (Rob, 2026-12-06). Until progress has loaded from
  * the browser it shows the plain "My Journey" label at the same height.
  */
 export function JourneyBadge({
@@ -26,15 +26,20 @@ export function JourneyBadge({
   const j = useJourney(data);
   const here = path === JOURNEY.href || path.startsWith(`${JOURNEY.href}/`);
   const s = j?.station?.current;
-  // The medallion: 32px in the pill, nearly the whole 44px circle on phones.
-  const size = compact ? 40 : 32;
+  const along = j?.station?.along ?? 0;
+  const next = j?.station?.next;
+  // The ring box fills the 44px circle on phones and nearly the pill's
+  // height on wider screens; the medallion sits inside the ring's track.
+  const ring = compact ? 42 : 38;
+  const stroke = 2.5;
+  const size = ring - 2 * (stroke + 2);
   return (
     <Link
       href={JOURNEY.href}
       aria-current={here ? "page" : undefined}
       aria-label={
         s
-          ? `${JOURNEY.label}: ${s.traveler}, ${j.xp.total} XP`
+          ? `${JOURNEY.label}: ${s.traveler}, level ${j.station!.index + 1}, ${j.xp.total} XP${next ? `, ${j.station!.toNext} XP to the next level` : ""}`
           : compact
             ? JOURNEY.label
             : undefined
@@ -42,31 +47,85 @@ export function JourneyBadge({
       className={cn(
         "inline-flex min-h-11 items-center gap-2.5 rounded-pill border border-rule bg-surface-raised text-ink transition-colors duration-200 hover:border-ink-muted motion-reduce:transition-none",
         here && "border-ink hover:border-ink",
-        compact ? "size-11 justify-center" : "py-1 pr-5 pl-1",
+        compact ? "size-11 justify-center" : "py-0.5 pr-5 pl-0.5",
         className,
       )}
     >
       <span
         aria-hidden
-        className="flex shrink-0 rounded-full"
-        style={{ width: size, height: size }}
+        className="relative flex shrink-0 items-center justify-center"
+        style={{ width: ring, height: ring }}
       >
-        {s?.portrait ? (
-          <Portrait id={s.portrait} size={size} variant="medallion" alt="" />
-        ) : (
-          <PortraitPlaceholder size={size} label={s?.place ?? ""} />
-        )}
+        {s ? <XpRing size={ring} stroke={stroke} along={along} /> : null}
+        <span
+          className="flex rounded-full"
+          style={{ width: size, height: size }}
+        >
+          {s?.portrait ? (
+            <Portrait id={s.portrait} size={size} variant="medallion" alt="" />
+          ) : (
+            <PortraitPlaceholder size={size} label={s?.place ?? ""} />
+          )}
+        </span>
       </span>
       {compact ? null : s ? (
         <span aria-hidden className="flex flex-col leading-none">
           <span className="type-ui-label">{s.traveler}</span>
           <span className="mt-0.5 font-ui text-[0.6875rem] text-ink-muted tabular-nums">
-            {j.xp.total} XP
+            Level {j.station!.index + 1}
           </span>
         </span>
       ) : (
         <span className="type-ui-label">{JOURNEY.label}</span>
       )}
     </Link>
+  );
+}
+
+/**
+ * XP toward the next station as a ring around the medallion (Rob,
+ * 2026-12-06): a faint full track, filled in gilt clockwise from the top.
+ * Full at the last station.
+ */
+function XpRing({
+  size,
+  stroke,
+  along,
+}: {
+  size: number;
+  stroke: number;
+  along: number;
+}) {
+  const r = (size - stroke) / 2;
+  const c = 2 * Math.PI * r;
+  const filled = (Math.max(0, Math.min(100, along)) / 100) * c;
+  return (
+    <svg
+      width={size}
+      height={size}
+      viewBox={`0 0 ${size} ${size}`}
+      className="absolute inset-0 -rotate-90"
+    >
+      <circle
+        cx={size / 2}
+        cy={size / 2}
+        r={r}
+        fill="none"
+        strokeWidth={stroke}
+        className="stroke-rule"
+      />
+      {filled > 0 ? (
+        <circle
+          cx={size / 2}
+          cy={size / 2}
+          r={r}
+          fill="none"
+          strokeWidth={stroke}
+          strokeLinecap="round"
+          strokeDasharray={`${filled} ${c}`}
+          className="stroke-gilt transition-[stroke-dasharray] duration-500 motion-reduce:transition-none"
+        />
+      ) : null}
+    </svg>
   );
 }
