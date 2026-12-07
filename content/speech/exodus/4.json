@@ -7,7 +7,7 @@
       "from": [1, 21],
       "to": [1, 130],
       "text": "“What if they do not believe me or listen to my voice? For they may say, ‘The LORD has not appeared to you.’”",
-      "checked": false,
+      "checked": true,
       "who": "moses"
     },
     {
@@ -15,15 +15,17 @@
       "from": [1, 94],
       "to": [1, 129],
       "text": "‘The LORD has not appeared to you.’",
-      "checked": false,
-      "within": "q1"
+      "checked": true,
+      "within": "q1",
+      "label": "the Israelites",
+      "note": "What Moses fears the Israelites will say."
     },
     {
       "id": "q3",
       "from": [2, 24],
       "to": [2, 52],
       "text": "“What is that in your hand?”",
-      "checked": false,
+      "checked": true,
       "who": "lord"
     },
     {
@@ -31,14 +33,15 @@
       "from": [2, 53],
       "to": [2, 63],
       "text": "“A staff,”",
-      "checked": false
+      "checked": true,
+      "who": "moses"
     },
     {
       "id": "q5",
       "from": [3, 0],
       "to": [3, 25],
       "text": "“Throw it on the ground,”",
-      "checked": false,
+      "checked": true,
       "who": "lord"
     },
     {
@@ -46,7 +49,7 @@
       "from": [4, 0],
       "to": [4, 48],
       "text": "“Stretch out your hand and grab it by the tail,”",
-      "checked": false,
+      "checked": true,
       "who": "lord"
     },
     {
@@ -54,14 +57,15 @@
       "from": [5, 0],
       "to": [5, 154],
       "text": "“This is so that they may believe that the LORD, the God of their fathers—the God of Abraham, the God of Isaac, and the God of Jacob—has appeared to you.”",
-      "checked": false
+      "checked": true,
+      "who": "lord"
     },
     {
       "id": "q8",
       "from": [6, 37],
       "to": [6, 71],
       "text": "“Put your hand inside your cloak.”",
-      "checked": false,
+      "checked": true,
       "who": "lord"
     },
     {
@@ -69,7 +73,7 @@
       "from": [7, 0],
       "to": [7, 39],
       "text": "“Put your hand back inside your cloak,”",
-      "checked": false,
+      "checked": true,
       "who": "lord"
     },
     {
@@ -77,7 +81,7 @@
       "from": [8, 19],
       "to": [9, 205],
       "text": "“If they refuse to believe you or heed the witness of the first sign, they may believe that of the second. But if they do not believe even these two signs or listen to your voice, take some water from the Nile and pour it on the dry ground. Then the water you take from the Nile will become blood on the ground.”",
-      "checked": false,
+      "checked": true,
       "who": "lord"
     },
     {
@@ -85,7 +89,7 @@
       "from": [10, 0],
       "to": [10, 15],
       "text": "“Please, Lord,”",
-      "checked": false,
+      "checked": true,
       "who": "moses"
     },
     {
@@ -93,7 +97,7 @@
       "from": [10, 31],
       "to": [10, 159],
       "text": "“I have never been eloquent, neither in the past nor since You have spoken to Your servant, for I am slow of speech and tongue.”",
-      "checked": false,
+      "checked": true,
       "who": "moses"
     },
     {
@@ -101,7 +105,7 @@
       "from": [11, 26],
       "to": [12, 72],
       "text": "“Who gave man his mouth? Or who makes the mute or the deaf, the sighted or the blind? Is it not I, the LORD? Now go! I will help you as you speak, and I will teach you what to say.”",
-      "checked": false,
+      "checked": true,
       "who": "lord"
     },
     {
@@ -109,7 +113,7 @@
       "from": [13, 19],
       "to": [13, 53],
       "text": "“Please, Lord, send someone else.”",
-      "checked": false,
+      "checked": true,
       "who": "moses"
     },
     {
@@ -117,21 +121,23 @@
       "from": [14, 62],
       "to": [17, 67],
       "text": "“Is not Aaron the Levite your brother? I know that he can speak well, and he is now on his way to meet you. When he sees you, he will be glad in his heart. You are to speak to him and put the words in his mouth. I will help both of you to speak, and I will teach you what to do. He will speak to the people for you. He will be your spokesman, and it will be as if you were God to him. But take this staff in your hand so you can perform signs with it.”",
-      "checked": false
+      "checked": true,
+      "who": "lord"
     },
     {
       "id": "q16",
       "from": [18, 66],
       "to": [18, 144],
       "text": "“Please let me return to my brothers in Egypt to see if they are still alive.”",
-      "checked": false
+      "checked": true,
+      "who": "moses"
     },
     {
       "id": "q17",
       "from": [18, 145],
       "to": [18, 159],
       "text": "“Go in peace,”",
-      "checked": false,
+      "checked": true,
       "who": "jethro"
     },
     {
@@ -139,43 +145,50 @@
       "from": [19, 42],
       "to": [19, 110],
       "text": "“Go back to Egypt, for all the men who sought to kill you are dead.”",
-      "checked": false
+      "checked": true,
+      "who": "lord"
     },
     {
       "id": "q19",
       "from": [21, 27],
       "to": [23, 142],
       "text": "“When you go back to Egypt, see that you perform before Pharaoh all the wonders that I have put within your power. But I will harden his heart so that he will not let the people go. Then tell Pharaoh that this is what the LORD says: ‘Israel is My firstborn son, and I told you to let My son go so that he may worship Me. But since you have refused to let him go, behold, I will kill your firstborn son!’”",
-      "checked": false
+      "checked": true,
+      "who": "lord"
     },
     {
       "id": "q20",
       "from": [22, 51],
       "to": [23, 141],
       "text": "‘Israel is My firstborn son, and I told you to let My son go so that he may worship Me. But since you have refused to let him go, behold, I will kill your firstborn son!’",
-      "checked": false,
-      "within": "q19"
+      "checked": true,
+      "within": "q19",
+      "who": "lord",
+      "note": "God's message for Moses to give Pharaoh."
     },
     {
       "id": "q21",
       "from": [25, 92],
       "to": [25, 137],
       "text": "“Surely you are a bridegroom of blood to me,”",
-      "checked": false
+      "checked": true,
+      "who": "zipporah"
     },
     {
       "id": "q22",
       "from": [26, 43],
       "to": [26, 65],
       "text": "“bridegroom of blood,”",
-      "checked": false
+      "checked": true,
+      "who": "zipporah"
     },
     {
       "id": "q23",
       "from": [27, 39],
       "to": [27, 77],
       "text": "“Go and meet Moses in the wilderness.”",
-      "checked": false
+      "checked": true,
+      "who": "lord"
     }
   ]
 }

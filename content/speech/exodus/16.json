@@ -7,21 +7,23 @@
       "from": [3, 0],
       "to": [3, 62],
       "text": "“If only we had died by the LORD’s hand in the land of Egypt!”",
-      "checked": false
+      "checked": true,
+      "label": "the Israelites"
     },
     {
       "id": "q2",
       "from": [3, 74],
       "to": [3, 212],
       "text": "“There we sat by pots of meat and ate our fill of bread, but you have brought us into this desert to starve this whole assembly to death!”",
-      "checked": false
+      "checked": true,
+      "label": "the Israelites"
     },
     {
       "id": "q3",
       "from": [4, 29],
       "to": [5, 120],
       "text": "“Behold, I will rain down bread from heaven for you. Each day the people are to go out and gather enough for that day. In this way I will test whether or not they will follow My instructions. Then on the sixth day, when they prepare what they bring in, it will be twice as much as they gather on the other days.”",
-      "checked": false,
+      "checked": true,
       "who": "lord"
     },
     {
@@ -29,15 +31,16 @@
       "from": [6, 47],
       "to": [7, 151],
       "text": "“This evening you will know that it was the LORD who brought you out of the land of Egypt, and in the morning you will see the LORD’s glory, because He has heard your grumbling against Him. For who are we, that you should grumble against us?”",
-      "checked": false,
-      "who": "aaron"
+      "checked": true,
+      "who": "moses",
+      "label": "Moses and Aaron"
     },
     {
       "id": "q5",
       "from": [8, 17],
       "to": [8, 218],
       "text": "“The LORD will give you meat to eat this evening and bread to fill you in the morning, for He has heard your grumbling against Him. Who are we? Your grumblings are not against us but against the LORD.”",
-      "checked": false,
+      "checked": true,
       "who": "moses"
     },
     {
@@ -45,7 +48,7 @@
       "from": [9, 26],
       "to": [9, 123],
       "text": "“Tell the whole congregation of Israel, ‘Come before the LORD, for He has heard your grumbling.’”",
-      "checked": false,
+      "checked": true,
       "who": "moses"
     },
     {
@@ -53,15 +56,17 @@
       "from": [9, 66],
       "to": [9, 122],
       "text": "‘Come before the LORD, for He has heard your grumbling.’",
-      "checked": false,
-      "within": "q6"
+      "checked": true,
+      "within": "q6",
+      "who": "moses",
+      "note": "Words Moses gives Aaron to say."
     },
     {
       "id": "q8",
       "from": [12, 0],
       "to": [12, 189],
       "text": "“I have heard the grumbling of the Israelites. Tell them, ‘At twilight you will eat meat, and in the morning you will be filled with bread. Then you will know that I am the LORD your God.’”",
-      "checked": false,
+      "checked": true,
       "who": "lord"
     },
     {
@@ -69,22 +74,25 @@
       "from": [12, 58],
       "to": [12, 188],
       "text": "‘At twilight you will eat meat, and in the morning you will be filled with bread. Then you will know that I am the LORD your God.’",
-      "checked": false,
-      "within": "q8"
+      "checked": true,
+      "within": "q8",
+      "who": "lord",
+      "note": "God's message for Moses to give the Israelites."
     },
     {
       "id": "q10",
       "from": [15, 52],
       "to": [15, 65],
       "text": "“What is it?”",
-      "checked": false
+      "checked": true,
+      "label": "the Israelites"
     },
     {
       "id": "q11",
       "from": [15, 121],
       "to": [16, 133],
       "text": "“It is the bread that the LORD has given you to eat. This is what the LORD has commanded: ‘Each one is to gather as much as he needs. You may take an omer for each person in your tent.’”",
-      "checked": false,
+      "checked": true,
       "who": "moses"
     },
     {
@@ -92,15 +100,17 @@
       "from": [16, 37],
       "to": [16, 132],
       "text": "‘Each one is to gather as much as he needs. You may take an omer for each person in your tent.’",
-      "checked": false,
-      "within": "q11"
+      "checked": true,
+      "within": "q11",
+      "who": "lord",
+      "note": "Moses quotes the LORD's command."
     },
     {
       "id": "q13",
       "from": [19, 25],
       "to": [19, 67],
       "text": "“No one may keep any of it until morning.”",
-      "checked": false,
+      "checked": true,
       "who": "moses"
     },
     {
@@ -108,22 +118,25 @@
       "from": [23, 14],
       "to": [23, 241],
       "text": "“This is what the LORD has said: ‘Tomorrow is to be a day of complete rest, a holy Sabbath to the LORD. So bake what you want to bake, and boil what you want to boil. Then set aside whatever remains and keep it until morning.’”",
-      "checked": false
+      "checked": true,
+      "who": "moses"
     },
     {
       "id": "q15",
       "from": [23, 47],
       "to": [23, 240],
       "text": "‘Tomorrow is to be a day of complete rest, a holy Sabbath to the LORD. So bake what you want to bake, and boil what you want to boil. Then set aside whatever remains and keep it until morning.’",
-      "checked": false,
-      "within": "q14"
+      "checked": true,
+      "within": "q14",
+      "who": "lord",
+      "note": "Moses quotes the LORD's command."
     },
     {
       "id": "q16",
       "from": [25, 0],
       "to": [25, 15],
       "text": "“Eat it today,”",
-      "checked": false,
+      "checked": true,
       "who": "moses"
     },
     {
@@ -131,7 +144,7 @@
       "from": [25, 28],
       "to": [26, 88],
       "text": "“because today is a Sabbath to the LORD. Today you will not find anything in the field. For six days you may gather, but on the seventh day, the Sabbath, it will not be there.”",
-      "checked": false,
+      "checked": true,
       "who": "moses"
     },
     {
@@ -139,7 +152,7 @@
       "from": [28, 29],
       "to": [29, 198],
       "text": "“How long will you refuse to keep My commandments and instructions? Understand that the LORD has given you the Sabbath; that is why on the sixth day He will give you bread for two days. On the seventh day, everyone must stay where he is; no one may leave his place.”",
-      "checked": false,
+      "checked": true,
       "who": "lord"
     },
     {
@@ -147,7 +160,7 @@
       "from": [32, 12],
       "to": [32, 207],
       "text": "“This is what the LORD has commanded: ‘Keep an omer of manna for the generations to come, so that they may see the bread I fed you in the wilderness when I brought you out of the land of Egypt.’”",
-      "checked": false,
+      "checked": true,
       "who": "moses"
     },
     {
@@ -155,15 +168,17 @@
       "from": [32, 50],
       "to": [32, 206],
       "text": "‘Keep an omer of manna for the generations to come, so that they may see the bread I fed you in the wilderness when I brought you out of the land of Egypt.’",
-      "checked": false,
-      "within": "q19"
+      "checked": true,
+      "within": "q19",
+      "who": "lord",
+      "note": "Moses quotes the LORD's command."
     },
     {
       "id": "q21",
       "from": [33, 21],
       "to": [33, 143],
       "text": "“Take a jar and fill it with an omer of manna. Then place it before the LORD to be preserved for the generations to come.”",
-      "checked": false,
+      "checked": true,
       "who": "moses"
     }
   ]

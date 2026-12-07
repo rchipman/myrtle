@@ -7,37 +7,43 @@
       "from": [1, 25],
       "to": [5, 135],
       "text": "“See, I have made you like God to Pharaoh, and your brother Aaron will be your prophet. You are to speak all that I command you, and your brother Aaron is to tell Pharaoh to let the Israelites go out of his land. But I will harden Pharaoh’s heart, and though I will multiply My signs and wonders in the land of Egypt, Pharaoh will not listen to you. Then I will lay My hand on Egypt, and by mighty acts of judgment I will bring the divisions of My people the Israelites out of the land of Egypt. And the Egyptians will know that I am the LORD, when I stretch out My hand against Egypt and bring the Israelites out from among them.”",
-      "checked": false
+      "checked": true,
+      "who": "lord"
     },
     {
       "id": "q2",
       "from": [9, 0],
       "to": [9, 153],
       "text": "“When Pharaoh tells you, ‘Perform a miracle,’ you are to say to Aaron, ‘Take your staff and throw it down before Pharaoh,’ and it will become a serpent.”",
-      "checked": false
+      "checked": true,
+      "who": "lord"
     },
     {
       "id": "q3",
       "from": [9, 25],
       "to": [9, 45],
       "text": "‘Perform a miracle,’",
-      "checked": false,
-      "within": "q2"
+      "checked": true,
+      "within": "q2",
+      "who": "pharaoh",
+      "note": "What God foresees Pharaoh will say."
     },
     {
       "id": "q4",
       "from": [9, 71],
       "to": [9, 122],
       "text": "‘Take your staff and throw it down before Pharaoh,’",
-      "checked": false,
-      "within": "q2"
+      "checked": true,
+      "within": "q2",
+      "who": "lord",
+      "note": "Words God gives Moses to say to Aaron."
     },
     {
       "id": "q5",
       "from": [14, 29],
       "to": [18, 107],
       "text": "“Pharaoh’s heart is unyielding; he refuses to let the people go. Go to Pharaoh in the morning as you see him walking out to the water. Wait on the bank of the Nile to meet him, and take in your hand the staff that was changed into a snake. Then say to him, ‘The LORD, the God of the Hebrews, has sent me to tell you: Let My people go, so that they may worship Me in the wilderness. But until now you have not listened. This is what the LORD says: By this you will know that I am the LORD. Behold, with the staff in my hand I will strike the water of the Nile, and it will turn to blood. The fish in the Nile will die, the river will stink, and the Egyptians will be unable to drink its water.’”",
-      "checked": false,
+      "checked": true,
       "who": "lord"
     },
     {
@@ -45,15 +51,17 @@
       "from": [16, 17],
       "to": [18, 106],
       "text": "‘The LORD, the God of the Hebrews, has sent me to tell you: Let My people go, so that they may worship Me in the wilderness. But until now you have not listened. This is what the LORD says: By this you will know that I am the LORD. Behold, with the staff in my hand I will strike the water of the Nile, and it will turn to blood. The fish in the Nile will die, the river will stink, and the Egyptians will be unable to drink its water.’",
-      "checked": false,
-      "within": "q5"
+      "checked": true,
+      "within": "q5",
+      "who": "lord",
+      "note": "God's message for Moses to give Pharaoh."
     },
     {
       "id": "q7",
       "from": [19, 28],
       "to": [19, 289],
       "text": "“Tell Aaron, ‘Take your staff and stretch out your hand over the waters of Egypt—over their rivers and canals and ponds and all the reservoirs—that they may become blood.’ There will be blood throughout the land of Egypt, even in the vessels of wood and stone.”",
-      "checked": false,
+      "checked": true,
       "who": "lord"
     },
     {
@@ -61,8 +69,10 @@
       "from": [19, 41],
       "to": [19, 199],
       "text": "‘Take your staff and stretch out your hand over the waters of Egypt—over their rivers and canals and ponds and all the reservoirs—that they may become blood.’",
-      "checked": false,
-      "within": "q7"
+      "checked": true,
+      "within": "q7",
+      "who": "lord",
+      "note": "Words God gives Moses to say to Aaron."
     }
   ]
 }

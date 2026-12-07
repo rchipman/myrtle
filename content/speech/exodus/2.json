@@ -7,98 +7,117 @@
       "from": [6, 117],
       "to": [6, 154],
       "text": "“This is one of the Hebrew children.”",
-      "checked": false
+      "checked": true,
+      "who": "daughter-of-pharaoh-exod-2-5"
     },
     {
       "id": "q2",
       "from": [7, 44],
       "to": [7, 117],
       "text": "“Shall I go and call one of the Hebrew women to nurse the child for you?”",
-      "checked": false
+      "checked": true,
+      "who": "miriam",
+      "label": "Moses' sister",
+      "note": "Unnamed here; usually taken to be Miriam."
     },
     {
       "id": "q3",
       "from": [8, 0],
       "to": [8, 11],
       "text": "“Go ahead,”",
-      "checked": false
+      "checked": true,
+      "who": "daughter-of-pharaoh-exod-2-5"
     },
     {
       "id": "q4",
       "from": [9, 32],
       "to": [9, 98],
       "text": "“Take this child and nurse him for me, and I will pay your wages.”",
-      "checked": false
+      "checked": true,
+      "who": "daughter-of-pharaoh-exod-2-5"
     },
     {
       "id": "q5",
       "from": [10, 129],
       "to": [10, 159],
       "text": "“I drew him out of the water.”",
-      "checked": false
+      "checked": true,
+      "who": "daughter-of-pharaoh-exod-2-5"
     },
     {
       "id": "q6",
       "from": [13, 89],
       "to": [13, 128],
       "text": "“Why are you attacking your companion?”",
-      "checked": false
+      "checked": true,
+      "who": "moses"
     },
     {
       "id": "q7",
       "from": [14, 21],
       "to": [14, 116],
       "text": "“Who made you ruler and judge over us? Are you planning to kill me as you killed the Egyptian?”",
-      "checked": false
+      "checked": true,
+      "label": "the Hebrew man"
     },
     {
       "id": "q8",
       "from": [14, 152],
       "to": [14, 201],
       "text": "“This thing I have done has surely become known.”",
-      "checked": false
+      "checked": true,
+      "who": "moses"
     },
     {
       "id": "q9",
       "from": [18, 66],
       "to": [18, 105],
       "text": "“Why have you returned so early today?”",
-      "checked": false
+      "checked": true,
+      "who": "jethro",
+      "label": "Reuel"
     },
     {
       "id": "q10",
       "from": [19, 0],
       "to": [19, 44],
       "text": "“An Egyptian rescued us from the shepherds,”",
-      "checked": false
+      "checked": true,
+      "label": "Reuel's daughters"
     },
     {
       "id": "q11",
       "from": [19, 59],
       "to": [19, 109],
       "text": "“He even drew water for us and watered the flock.”",
-      "checked": false
+      "checked": true,
+      "label": "Reuel's daughters"
     },
     {
       "id": "q12",
       "from": [20, 0],
       "to": [20, 17],
       "text": "“So where is he?”",
-      "checked": false
+      "checked": true,
+      "who": "jethro",
+      "label": "Reuel"
     },
     {
       "id": "q13",
       "from": [20, 38],
       "to": [20, 110],
       "text": "“Why did you leave the man behind? Invite him to have something to eat.”",
-      "checked": false
+      "checked": true,
+      "who": "jethro",
+      "label": "Reuel"
     },
     {
       "id": "q14",
       "from": [22, 66],
       "to": [22, 112],
       "text": "“I have become a foreigner in a foreign land.”",
-      "checked": false
+      "checked": true,
+      "who": "moses"
     }
   ]
 }

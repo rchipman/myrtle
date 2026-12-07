@@ -7,14 +7,15 @@
       "from": [3, 18],
       "to": [3, 96],
       "text": "“I must go over and see this marvelous sight. Why is the bush not burning up?”",
-      "checked": false
+      "checked": true,
+      "who": "moses"
     },
     {
       "id": "q2",
       "from": [4, 93],
       "to": [4, 108],
       "text": "“Moses, Moses!”",
-      "checked": false,
+      "checked": true,
       "who": "lord"
     },
     {
@@ -22,14 +23,15 @@
       "from": [4, 109],
       "to": [4, 121],
       "text": "“Here I am,”",
-      "checked": false
+      "checked": true,
+      "who": "moses"
     },
     {
       "id": "q4",
       "from": [5, 0],
       "to": [5, 25],
       "text": "“Do not come any closer,”",
-      "checked": false,
+      "checked": true,
       "who": "lord"
     },
     {
@@ -37,7 +39,7 @@
       "from": [5, 36],
       "to": [5, 113],
       "text": "“Take off your sandals, for the place where you are standing is holy ground.”",
-      "checked": false,
+      "checked": true,
       "who": "lord"
     },
     {
@@ -45,21 +47,23 @@
       "from": [6, 14],
       "to": [6, 104],
       "text": "“I am the God of your father, the God of Abraham, the God of Isaac, and the God of Jacob.”",
-      "checked": false
+      "checked": true,
+      "who": "lord"
     },
     {
       "id": "q7",
       "from": [7, 15],
       "to": [10, 91],
       "text": "“I have indeed seen the affliction of My people in Egypt. I have heard them crying out because of their oppressors, and I am aware of their sufferings. I have come down to rescue them from the hand of the Egyptians and to bring them up out of that land to a good and spacious land, a land flowing with milk and honey—the home of the Canaanites, Hittites, Amorites, Perizzites, Hivites, and Jebusites. And now the cry of the Israelites has reached Me, and I have seen how severely the Egyptians are oppressing them. Therefore, go! I am sending you to Pharaoh to bring My people the Israelites out of Egypt.”",
-      "checked": false
+      "checked": true,
+      "who": "lord"
     },
     {
       "id": "q8",
       "from": [11, 21],
       "to": [11, 99],
       "text": "“Who am I, that I should go to Pharaoh and bring the Israelites out of Egypt?”",
-      "checked": false,
+      "checked": true,
       "who": "moses"
     },
     {
@@ -67,7 +71,7 @@
       "from": [12, 0],
       "to": [12, 28],
       "text": "“I will surely be with you,”",
-      "checked": false,
+      "checked": true,
       "who": "lord"
     },
     {
@@ -75,7 +79,7 @@
       "from": [12, 39],
       "to": [12, 188],
       "text": "“and this will be the sign to you that I have sent you: When you have brought the people out of Egypt, all of you will worship God on this mountain.”",
-      "checked": false,
+      "checked": true,
       "who": "lord"
     },
     {
@@ -83,7 +87,7 @@
       "from": [13, 22],
       "to": [13, 179],
       "text": "“Suppose I go to the Israelites and say to them, ‘The God of your fathers has sent me to you,’ and they ask me, ‘What is His name?’ What should I tell them?”",
-      "checked": false,
+      "checked": true,
       "who": "moses"
     },
     {
@@ -91,23 +95,27 @@
       "from": [13, 71],
       "to": [13, 116],
       "text": "‘The God of your fathers has sent me to you,’",
-      "checked": false,
-      "within": "q11"
+      "checked": true,
+      "within": "q11",
+      "who": "moses",
+      "note": "What Moses imagines saying to the Israelites."
     },
     {
       "id": "q13",
       "from": [13, 134],
       "to": [13, 153],
       "text": "‘What is His name?’",
-      "checked": false,
-      "within": "q11"
+      "checked": true,
+      "within": "q11",
+      "label": "the Israelites",
+      "note": "A question Moses imagines the Israelites asking."
     },
     {
       "id": "q14",
       "from": [14, 19],
       "to": [14, 109],
       "text": "“I AM WHO I AM. This is what you are to say to the Israelites: ‘I AM has sent me to you.’”",
-      "checked": false,
+      "checked": true,
       "who": "lord"
     },
     {
@@ -115,15 +123,17 @@
       "from": [14, 82],
       "to": [14, 108],
       "text": "‘I AM has sent me to you.’",
-      "checked": false,
-      "within": "q14"
+      "checked": true,
+      "within": "q14",
+      "who": "lord",
+      "note": "Words God gives Moses to say."
     },
     {
       "id": "q16",
       "from": [15, 21],
       "to": [22, 197],
       "text": "“Say to the Israelites, ‘The LORD, the God of your fathers—the God of Abraham, the God of Isaac, and the God of Jacob—has sent me to you.’ This is My name forever, and this is how I am to be remembered in every generation. Go, assemble the elders of Israel and say to them, ‘The LORD, the God of your fathers—the God of Abraham, Isaac, and Jacob—has appeared to me and said: I have surely attended to you and have seen what has been done to you in Egypt. And I have promised to bring you up out of your affliction in Egypt, into the land of the Canaanites, Hittites, Amorites, Perizzites, Hivites, and Jebusites—a land flowing with milk and honey.’ The elders of Israel will listen to what you say, and you must go with them to the king of Egypt and tell him, ‘The LORD, the God of the Hebrews, has met with us. Now please let us take a three-day journey into the wilderness, so that we may sacrifice to the LORD our God.’ But I know that the king of Egypt will not allow you to go unless a mighty hand compels him. So I will stretch out My hand and strike the Egyptians with all the wonders I will perform among them. And after that, he will release you. And I will grant this people such favor in the sight of the Egyptians that when you leave, you will not go away empty-handed. Every woman shall ask her neighbor and any woman staying in her house for silver and gold jewelry and clothing, and you will put them on your sons and daughters. So you will plunder the Egyptians.”",
-      "checked": false,
+      "checked": true,
       "who": "lord"
     },
     {
@@ -131,24 +141,30 @@
       "from": [15, 45],
       "to": [15, 159],
       "text": "‘The LORD, the God of your fathers—the God of Abraham, the God of Isaac, and the God of Jacob—has sent me to you.’",
-      "checked": false,
-      "within": "q16"
+      "checked": true,
+      "within": "q16",
+      "who": "lord",
+      "note": "Words God gives Moses to say."
     },
     {
       "id": "q18",
       "from": [16, 51],
       "to": [17, 193],
       "text": "‘The LORD, the God of your fathers—the God of Abraham, Isaac, and Jacob—has appeared to me and said: I have surely attended to you and have seen what has been done to you in Egypt. And I have promised to bring you up out of your affliction in Egypt, into the land of the Canaanites, Hittites, Amorites, Perizzites, Hivites, and Jebusites—a land flowing with milk and honey.’",
-      "checked": false,
-      "within": "q16"
+      "checked": true,
+      "within": "q16",
+      "who": "lord",
+      "note": "Words God gives Moses to say."
     },
     {
       "id": "q19",
       "from": [18, 111],
       "to": [18, 273],
       "text": "‘The LORD, the God of the Hebrews, has met with us. Now please let us take a three-day journey into the wilderness, so that we may sacrifice to the LORD our God.’",
-      "checked": false,
-      "within": "q16"
+      "checked": true,
+      "within": "q16",
+      "who": "lord",
+      "note": "Words God gives Moses and the elders to say."
     }
   ]
 }

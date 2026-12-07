@@ -7,7 +7,7 @@
       "from": [2, 0],
       "to": [2, 129],
       "text": "“Consecrate to Me every firstborn male. The firstborn from every womb among the Israelites belongs to Me, both of man and beast.”",
-      "checked": false,
+      "checked": true,
       "who": "lord"
     },
     {
@@ -15,7 +15,7 @@
       "from": [3, 26],
       "to": [16, 129],
       "text": "“Remember this day, the day you came out of Egypt, out of the house of slavery; for the LORD brought you out of it by the strength of His hand. And nothing leavened shall be eaten. Today, in the month of Abib, you are leaving. And when the LORD brings you into the land of the Canaanites, Hittites, Amorites, Hivites, and Jebusites—the land He swore to your fathers that He would give you, a land flowing with milk and honey—you shall keep this service in this month. For seven days you are to eat unleavened bread, and on the seventh day there shall be a feast to the LORD. Unleavened bread shall be eaten during those seven days. Nothing leavened may be found among you, nor shall leaven be found anywhere within your borders. And on that day you are to explain to your son, ‘This is because of what the LORD did for me when I came out of Egypt.’ It shall be a sign for you on your hand and a reminder on your forehead that the Law of the LORD is to be on your lips. For with a mighty hand the LORD brought you out of Egypt. Therefore you shall keep this statute at the appointed time year after year. And after the LORD brings you into the land of the Canaanites and gives it to you, as He swore to you and your fathers, you are to present to the LORD the firstborn male of every womb. All the firstborn males of your livestock belong to the LORD. You must redeem every firstborn donkey with a lamb, and if you do not redeem it, you are to break its neck. And every firstborn of your sons you must redeem. In the future, when your son asks you, ‘What does this mean?’ you are to tell him, ‘With a mighty hand the LORD brought us out of Egypt, out of the house of slavery. And when Pharaoh stubbornly refused to let us go, the LORD killed every firstborn in the land of Egypt, both of man and beast. This is why I sacrifice to the LORD the firstborn male of every womb, but I redeem all the firstborn of my sons.’ So it shall serve as a sign on your hand and a symbol on your forehead, for with a mighty hand the LORD brought us out of Egypt.”",
-      "checked": false,
+      "checked": true,
       "who": "moses"
     },
     {
@@ -23,38 +23,47 @@
       "from": [8, 48],
       "to": [8, 119],
       "text": "‘This is because of what the LORD did for me when I came out of Egypt.’",
-      "checked": false,
-      "within": "q2"
+      "checked": true,
+      "within": "q2",
+      "who": "moses",
+      "note": "The explanation Moses gives parents to tell their children."
     },
     {
       "id": "q4",
       "from": [14, 39],
       "to": [14, 61],
       "text": "‘What does this mean?’",
-      "checked": false,
-      "within": "q2"
+      "checked": true,
+      "within": "q2",
+      "label": "your son",
+      "note": "A question Moses expects the children to ask."
     },
     {
       "id": "q5",
       "from": [14, 83],
       "to": [15, 240],
       "text": "‘With a mighty hand the LORD brought us out of Egypt, out of the house of slavery. And when Pharaoh stubbornly refused to let us go, the LORD killed every firstborn in the land of Egypt, both of man and beast. This is why I sacrifice to the LORD the firstborn male of every womb, but I redeem all the firstborn of my sons.’",
-      "checked": false,
-      "within": "q2"
+      "checked": true,
+      "within": "q2",
+      "who": "moses",
+      "note": "The answer Moses gives parents to tell their children."
     },
     {
       "id": "q6",
       "from": [17, 143],
       "to": [17, 219],
       "text": "“If the people face war, they might change their minds and return to Egypt.”",
-      "checked": false
+      "checked": true,
+      "who": "lord"
     },
     {
       "id": "q7",
       "from": [19, 117],
       "to": [19, 208],
       "text": "“God will surely attend to you, and then you must carry my bones with you from this place.”",
-      "checked": false
+      "checked": true,
+      "who": "joseph",
+      "note": "Joseph's words from Genesis 50:25."
     }
   ]
 }

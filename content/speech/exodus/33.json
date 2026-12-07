@@ -7,7 +7,7 @@
       "from": [1, 29],
       "to": [3, 155],
       "text": "“Leave this place, you and the people you brought up out of the land of Egypt, and go to the land that I promised to Abraham, Isaac, and Jacob when I said, ‘I will give it to your descendants.’ And I will send an angel before you, and I will drive out the Canaanites, Amorites, Hittites, Perizzites, Hivites, and Jebusites. Go up to a land flowing with milk and honey. But I will not go with you, because you are a stiff-necked people; otherwise, I might destroy you on the way.”",
-      "checked": false,
+      "checked": true,
       "who": "lord"
     },
     {
@@ -15,30 +15,35 @@
       "from": [1, 185],
       "to": [1, 222],
       "text": "‘I will give it to your descendants.’",
-      "checked": false,
-      "within": "q1"
+      "checked": true,
+      "within": "q1",
+      "who": "lord",
+      "note": "God recalls His own promise to the patriarchs."
     },
     {
       "id": "q3",
       "from": [5, 32],
       "to": [5, 219],
       "text": "“Tell the Israelites, ‘You are a stiff-necked people. If I should go with you for a single moment, I would destroy you. Now take off your jewelry, and I will decide what to do with you.’”",
-      "checked": false
+      "checked": true,
+      "who": "lord"
     },
     {
       "id": "q4",
       "from": [5, 54],
       "to": [5, 218],
       "text": "‘You are a stiff-necked people. If I should go with you for a single moment, I would destroy you. Now take off your jewelry, and I will decide what to do with you.’",
-      "checked": false,
-      "within": "q3"
+      "checked": true,
+      "within": "q3",
+      "who": "lord",
+      "note": "God's message for Moses to give the Israelites."
     },
     {
       "id": "q5",
       "from": [12, 29],
       "to": [13, 170],
       "text": "“Look, You have been telling me, ‘Lead this people up,’ but You have not let me know whom You will send with me. Yet You have said, ‘I know you by name, and you have found favor in My sight.’ Now if indeed I have found favor in Your sight, please let me know Your ways, that I may know You and find favor in Your sight. Remember that this nation is Your people.”",
-      "checked": false,
+      "checked": true,
       "who": "moses"
     },
     {
@@ -46,23 +51,27 @@
       "from": [12, 62],
       "to": [12, 84],
       "text": "‘Lead this people up,’",
-      "checked": false,
-      "within": "q5"
+      "checked": true,
+      "within": "q5",
+      "who": "lord",
+      "note": "Moses quotes what God has been telling him."
     },
     {
       "id": "q7",
       "from": [12, 161],
       "to": [12, 220],
       "text": "‘I know you by name, and you have found favor in My sight.’",
-      "checked": false,
-      "within": "q5"
+      "checked": true,
+      "within": "q5",
+      "who": "lord",
+      "note": "Moses quotes what God has said."
     },
     {
       "id": "q8",
       "from": [14, 23],
       "to": [14, 80],
       "text": "“My Presence will go with you, and I will give you rest.”",
-      "checked": false,
+      "checked": true,
       "who": "lord"
     },
     {
@@ -70,7 +79,7 @@
       "from": [15, 0],
       "to": [15, 39],
       "text": "“If Your Presence does not go with us,”",
-      "checked": false,
+      "checked": true,
       "who": "moses"
     },
     {
@@ -78,7 +87,7 @@
       "from": [15, 55],
       "to": [16, 193],
       "text": "“do not lead us up from here. For how then can it be known that Your people and I have found favor in Your sight, unless You go with us? How else will we be distinguished from all the other people on the face of the earth?”",
-      "checked": false,
+      "checked": true,
       "who": "moses"
     },
     {
@@ -86,7 +95,7 @@
       "from": [17, 27],
       "to": [17, 132],
       "text": "“I will do this very thing you have asked, for you have found favor in My sight, and I know you by name.”",
-      "checked": false,
+      "checked": true,
       "who": "lord"
     },
     {
@@ -94,7 +103,7 @@
       "from": [18, 17],
       "to": [18, 45],
       "text": "“Please show me Your glory.”",
-      "checked": false,
+      "checked": true,
       "who": "moses"
     },
     {
@@ -102,7 +111,7 @@
       "from": [19, 0],
       "to": [19, 50],
       "text": "“I will cause all My goodness to pass before you,”",
-      "checked": false,
+      "checked": true,
       "who": "lord"
     },
     {
@@ -110,7 +119,7 @@
       "from": [19, 69],
       "to": [19, 219],
       "text": "“and I will proclaim My name—the LORD—in your presence. I will have mercy on whom I have mercy, and I will have compassion on whom I have compassion.”",
-      "checked": false,
+      "checked": true,
       "who": "lord"
     },
     {
@@ -118,14 +127,16 @@
       "from": [20, 14],
       "to": [20, 71],
       "text": "“You cannot see My face, for no one can see Me and live.”",
-      "checked": false
+      "checked": true,
+      "who": "lord"
     },
     {
       "id": "q16",
       "from": [21, 20],
       "to": [23, 87],
       "text": "“There is a place near Me where you are to stand upon a rock, and when My glory passes by, I will put you in a cleft of the rock and cover you with My hand until I have passed by. Then I will take My hand away, and you will see My back; but My face must not be seen.”",
-      "checked": false
+      "checked": true,
+      "who": "lord"
     }
   ]
 }

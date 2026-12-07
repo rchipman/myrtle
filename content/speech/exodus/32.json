@@ -7,14 +7,15 @@
       "from": [1, 118],
       "to": [1, 264],
       "text": "“Come, make us gods who will go before us. As for this Moses who brought us up out of the land of Egypt, we do not know what has happened to him!”",
-      "checked": false
+      "checked": true,
+      "label": "the people"
     },
     {
       "id": "q2",
       "from": [2, 20],
       "to": [2, 117],
       "text": "“Take off the gold earrings that are on your wives and sons and daughters, and bring them to me.”",
-      "checked": false,
+      "checked": true,
       "who": "aaron"
     },
     {
@@ -22,21 +23,23 @@
       "from": [4, 113],
       "to": [4, 191],
       "text": "“These, O Israel, are your gods, who brought you up out of the land of Egypt!”",
-      "checked": false
+      "checked": true,
+      "label": "the people"
     },
     {
       "id": "q4",
       "from": [5, 71],
       "to": [5, 111],
       "text": "“Tomorrow shall be a feast to the LORD.”",
-      "checked": false
+      "checked": true,
+      "who": "aaron"
     },
     {
       "id": "q5",
       "from": [7, 29],
       "to": [8, 258],
       "text": "“Go down at once, for your people, whom you brought up out of the land of Egypt, have corrupted themselves. How quickly they have turned aside from the way that I commanded them! They have made for themselves a molten calf and have bowed down to it. They have sacrificed to it and said, ‘These, O Israel, are your gods, who brought you up out of the land of Egypt.’”",
-      "checked": false,
+      "checked": true,
       "who": "lord"
     },
     {
@@ -44,52 +47,61 @@
       "from": [8, 179],
       "to": [8, 257],
       "text": "‘These, O Israel, are your gods, who brought you up out of the land of Egypt.’",
-      "checked": false,
-      "within": "q5"
+      "checked": true,
+      "within": "q5",
+      "label": "the people",
+      "note": "God repeats what the people said to the calf."
     },
     {
       "id": "q7",
       "from": [9, 29],
       "to": [10, 119],
       "text": "“I have seen this people, and they are indeed a stiff-necked people. Now leave Me alone, so that My anger may burn against them and consume them. Then I will make you into a great nation.”",
-      "checked": false
+      "checked": true,
+      "who": "lord"
     },
     {
       "id": "q8",
       "from": [11, 56],
       "to": [13, 286],
       "text": "“O LORD, why does Your anger burn against Your people, whom You brought out of the land of Egypt with great power and a mighty hand? Why should the Egyptians declare, ‘He brought them out with evil intent, to kill them in the mountains and wipe them from the face of the earth’? Turn from Your fierce anger and relent from doing harm to Your people. Remember Your servants Abraham, Isaac, and Israel, to whom You swore by Your very self when You declared, ‘I will make your descendants as numerous as the stars in the sky, and I will give your descendants all this land that I have promised, and it shall be their inheritance forever.’”",
-      "checked": false
+      "checked": true,
+      "who": "moses"
     },
     {
       "id": "q9",
       "from": [12, 34],
       "to": [12, 144],
       "text": "‘He brought them out with evil intent, to kill them in the mountains and wipe them from the face of the earth’",
-      "checked": false,
-      "within": "q8"
+      "checked": true,
+      "within": "q8",
+      "label": "the Egyptians",
+      "note": "What Moses fears the Egyptians would say."
     },
     {
       "id": "q10",
       "from": [13, 106],
       "to": [13, 285],
       "text": "‘I will make your descendants as numerous as the stars in the sky, and I will give your descendants all this land that I have promised, and it shall be their inheritance forever.’",
-      "checked": false,
-      "within": "q8"
+      "checked": true,
+      "within": "q8",
+      "who": "lord",
+      "note": "Moses recalls God's oath to Abraham, Isaac and Israel."
     },
     {
       "id": "q11",
       "from": [17, 70],
       "to": [17, 104],
       "text": "“The sound of war is in the camp.”",
-      "checked": false
+      "checked": true,
+      "who": "joshua"
     },
     {
       "id": "q12",
       "from": [18, 19],
       "to": [18, 105],
       "text": "“It is neither the cry of victory nor the cry of defeat; I hear the sound of singing!”",
-      "checked": false,
+      "checked": true,
       "who": "moses"
     },
     {
@@ -97,7 +109,7 @@
       "from": [21, 0],
       "to": [21, 33],
       "text": "“What did this people do to you,”",
-      "checked": false,
+      "checked": true,
       "who": "moses"
     },
     {
@@ -105,7 +117,7 @@
       "from": [21, 53],
       "to": [21, 98],
       "text": "“that you have led them into so great a sin?”",
-      "checked": false,
+      "checked": true,
       "who": "moses"
     },
     {
@@ -113,7 +125,7 @@
       "from": [22, 0],
       "to": [22, 29],
       "text": "“Do not be enraged, my lord,”",
-      "checked": false,
+      "checked": true,
       "who": "aaron"
     },
     {
@@ -121,7 +133,7 @@
       "from": [22, 45],
       "to": [24, 139],
       "text": "“You yourself know that the people are intent on evil. They told me, ‘Make us gods who will go before us. As for this Moses who brought us up out of the land of Egypt, we do not know what has happened to him!’ So I said to them, ‘Whoever has gold, let him take it off,’ and they gave it to me. And when I threw it into the fire, out came this calf!”",
-      "checked": false,
+      "checked": true,
       "who": "aaron"
     },
     {
@@ -129,45 +141,52 @@
       "from": [23, 14],
       "to": [23, 154],
       "text": "‘Make us gods who will go before us. As for this Moses who brought us up out of the land of Egypt, we do not know what has happened to him!’",
-      "checked": false,
-      "within": "q16"
+      "checked": true,
+      "within": "q16",
+      "label": "the people",
+      "note": "Aaron repeats what the people told him."
     },
     {
       "id": "q18",
       "from": [24, 19],
       "to": [24, 59],
       "text": "‘Whoever has gold, let him take it off,’",
-      "checked": false,
-      "within": "q16"
+      "checked": true,
+      "within": "q16",
+      "who": "aaron"
     },
     {
       "id": "q19",
       "from": [26, 53],
       "to": [26, 91],
       "text": "“Whoever is for the LORD, come to me.”",
-      "checked": false
+      "checked": true,
+      "who": "moses"
     },
     {
       "id": "q20",
       "from": [27, 14],
       "to": [27, 223],
       "text": "“This is what the LORD, the God of Israel, says: ‘Each of you men is to fasten his sword to his side, go back and forth through the camp from gate to gate, and slay his brother, his friend, and his neighbor.’”",
-      "checked": false
+      "checked": true,
+      "who": "moses"
     },
     {
       "id": "q21",
       "from": [27, 63],
       "to": [27, 222],
       "text": "‘Each of you men is to fasten his sword to his side, go back and forth through the camp from gate to gate, and slay his brother, his friend, and his neighbor.’",
-      "checked": false,
-      "within": "q20"
+      "checked": true,
+      "within": "q20",
+      "who": "lord",
+      "note": "Moses delivers the LORD's command."
     },
     {
       "id": "q22",
       "from": [29, 23],
       "to": [29, 184],
       "text": "“Today you have been ordained for service to the LORD, since each man went against his son and his brother; so the LORD has bestowed a blessing on you this day.”",
-      "checked": false,
+      "checked": true,
       "who": "moses"
     },
     {
@@ -175,21 +194,24 @@
       "from": [30, 39],
       "to": [30, 145],
       "text": "“You have committed a great sin. Now I will go up to the LORD; perhaps I can make atonement for your sin.”",
-      "checked": false
+      "checked": true,
+      "who": "moses"
     },
     {
       "id": "q24",
       "from": [31, 40],
       "to": [32, 115],
       "text": "“Oh, what a great sin these people have committed! They have made gods of gold for themselves. Yet now, if You would only forgive their sin.... But if not, please blot me out of the book that You have written.”",
-      "checked": false
+      "checked": true,
+      "who": "moses"
     },
     {
       "id": "q25",
       "from": [33, 27],
       "to": [34, 156],
       "text": "“Whoever has sinned against Me, I will blot out of My book. Now go, lead the people to the place I described. Behold, My angel shall go before you. But on the day I settle accounts, I will punish them for their sin.”",
-      "checked": false
+      "checked": true,
+      "who": "lord"
     }
   ]
 }

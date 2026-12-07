@@ -7,7 +7,7 @@
       "from": [2, 0],
       "to": [20, 78],
       "text": "“This month is the beginning of months for you; it shall be the first month of your year. Tell the whole congregation of Israel that on the tenth day of this month each man must select a lamb for his family, one per household. If the household is too small for a whole lamb, they are to share with the nearest neighbor based on the number of people, and apportion the lamb accordingly. Your lamb must be an unblemished year-old male, and you may take it from the sheep or the goats. You must keep it until the fourteenth day of the month, when the whole assembly of the congregation of Israel will slaughter the animals at twilight. They are to take some of the blood and put it on the sides and tops of the doorframes of the houses where they eat the lambs. They are to eat the meat that night, roasted over the fire, along with unleavened bread and bitter herbs. Do not eat any of the meat raw or cooked in boiling water, but only roasted over the fire—its head and legs and inner parts. Do not leave any of it until morning; before the morning you must burn up any part that is left over. This is how you are to eat it: You must be fully dressed for travel, with your sandals on your feet and your staff in your hand. You are to eat in haste; it is the LORD’s Passover. On that night I will pass through the land of Egypt and strike down every firstborn male, both man and beast, and I will execute judgment against all the gods of Egypt. I am the LORD. The blood on the houses where you are staying will be a sign; when I see the blood, I will pass over you. No plague will fall on you to destroy you when I strike the land of Egypt. And this day will be a memorial for you, and you are to celebrate it as a feast to the LORD, as a permanent statute for the generations to come. For seven days you must eat unleavened bread. On the first day you are to remove the leaven from your houses. Whoever eats anything leavened from the first day through the seventh must be cut off from Israel. On the first day you are to hold a sacred assembly, and another on the seventh day. You must not do any work on those days, except to prepare the meals—that is all you may do. So you are to keep the Feast of Unleavened Bread, for on this very day I brought your divisions out of the land of Egypt. You must keep this day as a permanent statute for the generations to come. In the first month you are to eat unleavened bread, from the evening of the fourteenth day until the evening of the twenty-first day. For seven days there must be no leaven found in your houses. If anyone eats something leavened, that person, whether a foreigner or native of the land, must be cut off from the congregation of Israel. You are not to eat anything leavened; eat unleavened bread in all your homes.”",
-      "checked": false,
+      "checked": true,
       "who": "lord"
     },
     {
@@ -15,51 +15,60 @@
       "from": [21, 60],
       "to": [27, 172],
       "text": "“Go at once and select for yourselves a lamb for each family, and slaughter the Passover lamb. Take a cluster of hyssop, dip it into the blood in the basin, and brush the blood on the top and sides of the doorframe. None of you shall go out the door of his house until morning. When the LORD passes through to strike down the Egyptians, He will see the blood on the top and sides of the doorframe and will pass over that doorway; so He will not allow the destroyer to enter your houses and strike you down. And you are to keep this command as a permanent statute for you and your descendants. When you enter the land that the LORD will give you as He promised, you are to keep this service. When your children ask you, ‘What does this service mean to you?’ you are to reply, ‘It is the Passover sacrifice to the LORD, who passed over the houses of the Israelites in Egypt when He struck down the Egyptians and spared our homes.’”",
-      "checked": false
+      "checked": true,
+      "who": "moses",
+      "note": "Moses passes the Passover instructions to the elders in his own words, speaking of the LORD in the third person."
     },
     {
       "id": "q3",
       "from": [26, 28],
       "to": [26, 65],
       "text": "‘What does this service mean to you?’",
-      "checked": false,
-      "within": "q2"
+      "checked": true,
+      "within": "q2",
+      "label": "your children",
+      "note": "A question Moses expects the children to ask."
     },
     {
       "id": "q4",
       "from": [27, 18],
       "to": [27, 171],
       "text": "‘It is the Passover sacrifice to the LORD, who passed over the houses of the Israelites in Egypt when He struck down the Egyptians and spared our homes.’",
-      "checked": false,
-      "within": "q2"
+      "checked": true,
+      "within": "q2",
+      "who": "moses",
+      "note": "The answer Moses gives the people to say."
     },
     {
       "id": "q5",
       "from": [31, 57],
       "to": [32, 90],
       "text": "“Get up, leave my people, both you and the Israelites! Go, worship the LORD as you have requested. Take your flocks and herds as well, just as you have said, and depart! And bless me also.”",
-      "checked": false
+      "checked": true,
+      "who": "pharaoh"
     },
     {
       "id": "q6",
       "from": [33, 86],
       "to": [33, 102],
       "text": "“For otherwise,”",
-      "checked": false
+      "checked": true,
+      "label": "the Egyptians"
     },
     {
       "id": "q7",
       "from": [33, 114],
       "to": [33, 140],
       "text": "“we are all going to die!”",
-      "checked": false
+      "checked": true,
+      "label": "the Egyptians"
     },
     {
       "id": "q8",
       "from": [43, 38],
       "to": [49, 85],
       "text": "“This is the statute of the Passover: No foreigner is to eat of it. But any slave who has been purchased may eat of it, after you have circumcised him. A temporary resident or hired hand shall not eat the Passover. It must be eaten inside one house. You are not to take any of the meat outside the house, and you may not break any of the bones. The whole congregation of Israel must celebrate it. If a foreigner resides with you and wants to celebrate the LORD’s Passover, all the males in the household must be circumcised; then he may come near to celebrate it, and he shall be like a native of the land. But no uncircumcised man may eat of it. The same law shall apply to both the native and the foreigner who resides among you.”",
-      "checked": false,
+      "checked": true,
       "who": "lord"
     }
   ]

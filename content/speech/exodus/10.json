@@ -7,7 +7,7 @@
       "from": [1, 29],
       "to": [2, 188],
       "text": "“Go to Pharaoh, for I have hardened his heart and the hearts of his officials, that I may perform these miraculous signs of Mine among them, and that you may tell your children and grandchildren how severely I dealt with the Egyptians when I performed miraculous signs among them, so that all of you may know that I am the LORD.”",
-      "checked": false,
+      "checked": true,
       "who": "lord"
     },
     {
@@ -15,43 +15,50 @@
       "from": [3, 49],
       "to": [6, 187],
       "text": "“This is what the LORD, the God of the Hebrews, says: ‘How long will you refuse to humble yourself before Me? Let My people go, so that they may worship Me. But if you refuse to let My people go, I will bring locusts into your territory tomorrow. They will cover the face of the land so that no one can see it. They will devour whatever is left after the hail and eat every tree that grows in your fields. They will fill your houses and the houses of all your officials and every Egyptian—something neither your fathers nor your grandfathers have seen since the day they came into this land.’”",
-      "checked": false
+      "checked": true,
+      "who": "moses",
+      "label": "Moses and Aaron"
     },
     {
       "id": "q3",
       "from": [3, 103],
       "to": [6, 186],
       "text": "‘How long will you refuse to humble yourself before Me? Let My people go, so that they may worship Me. But if you refuse to let My people go, I will bring locusts into your territory tomorrow. They will cover the face of the land so that no one can see it. They will devour whatever is left after the hail and eat every tree that grows in your fields. They will fill your houses and the houses of all your officials and every Egyptian—something neither your fathers nor your grandfathers have seen since the day they came into this land.’",
-      "checked": false,
-      "within": "q2"
+      "checked": true,
+      "within": "q2",
+      "who": "lord",
+      "note": "God's message, delivered by Moses and Aaron."
     },
     {
       "id": "q4",
       "from": [7, 31],
       "to": [7, 186],
       "text": "“How long will this man be a snare to us? Let the people go, so that they may worship the LORD their God. Do you not yet realize that Egypt lies in ruins?”",
-      "checked": false
+      "checked": true,
+      "label": "Pharaoh's officials"
     },
     {
       "id": "q5",
       "from": [8, 49],
       "to": [8, 81],
       "text": "“Go, worship the LORD your God,”",
-      "checked": false
+      "checked": true,
+      "who": "pharaoh"
     },
     {
       "id": "q6",
       "from": [8, 91],
       "to": [8, 123],
       "text": "“But who exactly will be going?”",
-      "checked": false
+      "checked": true,
+      "who": "pharaoh"
     },
     {
       "id": "q7",
       "from": [9, 0],
       "to": [9, 36],
       "text": "“We will go with our young and old,”",
-      "checked": false,
+      "checked": true,
       "who": "moses"
     },
     {
@@ -59,7 +66,7 @@
       "from": [9, 52],
       "to": [9, 162],
       "text": "“We will go with our sons and daughters, and with our flocks and herds, for we must hold a feast to the LORD.”",
-      "checked": false,
+      "checked": true,
       "who": "moses"
     },
     {
@@ -67,7 +74,7 @@
       "from": [10, 24],
       "to": [11, 91],
       "text": "“May the LORD be with you if I ever let you go with your little ones. Clearly you are bent on evil. No, only the men may go and worship the LORD, since that is what you have been requesting.”",
-      "checked": false,
+      "checked": true,
       "who": "pharaoh"
     },
     {
@@ -75,7 +82,7 @@
       "from": [12, 29],
       "to": [12, 191],
       "text": "“Stretch out your hand over the land of Egypt, so that the locusts may swarm over it and devour every plant in the land—everything that the hail has left behind.”",
-      "checked": false,
+      "checked": true,
       "who": "lord"
     },
     {
@@ -83,14 +90,15 @@
       "from": [16, 51],
       "to": [17, 108],
       "text": "“I have sinned against the LORD your God and against you. Now please forgive my sin once more and appeal to the LORD your God, that He may remove this death from me.”",
-      "checked": false
+      "checked": true,
+      "who": "pharaoh"
     },
     {
       "id": "q12",
       "from": [21, 29],
       "to": [21, 139],
       "text": "“Stretch out your hand toward heaven, so that darkness may spread over the land of Egypt—a palpable darkness.”",
-      "checked": false,
+      "checked": true,
       "who": "lord"
     },
     {
@@ -98,14 +106,15 @@
       "from": [24, 38],
       "to": [24, 145],
       "text": "“Go, worship the LORD. Even your little ones may go with you; only your flocks and herds must stay behind.”",
-      "checked": false
+      "checked": true,
+      "who": "pharaoh"
     },
     {
       "id": "q14",
       "from": [25, 19],
       "to": [26, 196],
       "text": "“You must also provide us with sacrifices and burnt offerings to present to the LORD our God. Even our livestock must go with us; not a hoof will be left behind, for we will need some of them to worship the LORD our God, and we will not know how we are to worship the LORD until we arrive.”",
-      "checked": false,
+      "checked": true,
       "who": "moses"
     },
     {
@@ -113,7 +122,7 @@
       "from": [28, 0],
       "to": [28, 17],
       "text": "“Depart from me!”",
-      "checked": false,
+      "checked": true,
       "who": "pharaoh"
     },
     {
@@ -121,7 +130,7 @@
       "from": [28, 41],
       "to": [28, 127],
       "text": "“Make sure you never see my face again, for on the day you see my face, you will die.”",
-      "checked": false,
+      "checked": true,
       "who": "pharaoh"
     },
     {
@@ -129,7 +138,7 @@
       "from": [29, 0],
       "to": [29, 13],
       "text": "“As you say,”",
-      "checked": false,
+      "checked": true,
       "who": "moses"
     },
     {
@@ -137,7 +146,7 @@
       "from": [29, 29],
       "to": [29, 64],
       "text": "“I will never see your face again.”",
-      "checked": false,
+      "checked": true,
       "who": "moses"
     }
   ]

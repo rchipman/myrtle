@@ -94,9 +94,22 @@ function subjectAfter(text: string): string | undefined {
   return inv?.[1];
 }
 
-/** A closing single mark, not an apostrophe: not followed by a letter. */
+/** Words that follow a closing mark, not a possessive's noun. */
+const AFTER_QUOTE =
+  /^ (?:and|or|but|is|was|be|by|to|in|of|for|from|as|that|then|he|she|they|you|we|I|mean|means|are|were|will|has|have|had|not|on|with|at|so|because)\b/;
+
+/**
+ * A closing single mark, not an apostrophe: not followed by a letter, and
+ * not a plural possessive ("eagles’ wings": s, the mark, then a noun).
+ */
 const closesSingle = (t: string, i: number) =>
-  t[i] === "’" && !/[A-Za-z]/.test(t[i + 1] ?? "");
+  t[i] === "’" &&
+  !/[A-Za-z]/.test(t[i + 1] ?? "") &&
+  !(
+    t[i - 1] === "s" &&
+    /^ [a-z]/.test(t.slice(i + 1, i + 3)) &&
+    !AFTER_QUOTE.test(t.slice(i + 1))
+  );
 
 function extract(ch: number, verses: Verse[]): TaggedQuote[] {
   const out: TaggedQuote[] = [];
