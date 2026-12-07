@@ -12,6 +12,7 @@
  * belongs to the verse, and whoever is speaking shows at the bottom left.
  * The verse menu's "Play from here" (verse-menu.tsx) starts it at a verse.
  */
+import { GodMark } from "@/components/myrtle/god-mark";
 import {
   ListEnd,
   Pause,
@@ -20,7 +21,6 @@ import {
   SkipForward,
   Mic,
   PanelRight,
-  Sun,
   TextCursorInput,
   Volume2,
   X,
@@ -689,13 +689,8 @@ export function ReadAlong({
             )}
           >
             {voice.key.startsWith("lord|") ? (
-              // no picture of God: a plain gilt mark
-              <span
-                aria-hidden
-                className="grid size-9 place-items-center rounded-full bg-surface-sunken text-(--speech)"
-              >
-                <Sun className="size-4" />
-              </span>
+              // no picture of God: the hand from the cloud
+              <GodMark size={36} ring={false} />
             ) : (
               <Portrait
                 id={voice.portrait ?? ""}

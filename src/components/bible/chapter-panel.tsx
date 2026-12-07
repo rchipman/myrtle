@@ -1,4 +1,5 @@
-import { ImageIcon, MapPin, Sun } from "lucide-react";
+import { ImageIcon, MapPin } from "lucide-react";
+import { GodMark } from "@/components/myrtle/god-mark";
 import Link from "next/link";
 import type { ReactNode } from "react";
 import { ChartLocator } from "@/components/myrtle/chart-locator";
@@ -275,12 +276,7 @@ function God({ verses }: { verses: number[] }) {
       data-verses={verses.join(" ")}
       data-cue="god"
     >
-      <span
-        aria-hidden
-        className="grid size-10 shrink-0 place-items-center rounded-full border border-(--speech)/50 text-(--speech)"
-      >
-        <Sun className="size-4" />
-      </span>
+      <GodMark size={40} />
       <div className="min-w-0">
         <p className="type-ui-body text-ink">God</p>
         <p className="type-ui-caption text-ink-faint">{verseList(verses)}</p>

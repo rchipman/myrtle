@@ -1,6 +1,7 @@
 "use client";
 
-import { Lightbulb, MapPin, Sun } from "lucide-react";
+import { Lightbulb, MapPin } from "lucide-react";
+import { GodMark } from "@/components/myrtle/god-mark";
 import Link from "next/link";
 import { useEffect, useRef, useState, type ReactNode } from "react";
 import { Portrait } from "@/components/myrtle/portrait";
@@ -465,12 +466,7 @@ function NameRow({
 function GodRow({ now }: { now: boolean }) {
   return (
     <div className={cn("flex items-center gap-3 py-1.5", now && "follow-now")}>
-      <span
-        aria-hidden
-        className="grid size-8 shrink-0 place-items-center rounded-full border border-(--speech)/50 text-(--speech)"
-      >
-        <Sun className="size-3.5" />
-      </span>
+      <GodMark size={32} />
       <p className="type-ui-body text-ink">God</p>
     </div>
   );
