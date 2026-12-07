@@ -12,43 +12,46 @@ export function splitDropCap(text: string): { lead: string; rest: string } {
 }
 
 /**
- * Where the sprig lies on each illuminated initial, so it winds through that
- * letter's own open space rather than sitting the same way on every letter:
- * [x, y] shift in em of the initial, rotation in degrees, scale, and whether
- * it is mirrored (stem bottom-right, flower top-left). Reviewed as a set on
- * /design#dropcaps.
+ * Where the sprig lies on each illuminated initial: along one of the letter's
+ * own strokes (the left stem of B, D, E, F, H, K, L, N, P, R, U, all laid
+ * as B is; the left curve of C, G, O, Q; the diagonal of X, Z), as [x, y] shift in em of the initial and rotation in
+ * degrees. The sprig is the same size on every letter (Rob, 2026-12-07);
+ * only where it lies changes. Reviewed as a set on /design#dropcaps.
  */
 export const SPRIG_PLACEMENT: Record<
   string,
-  [x: number, y: number, rotate: number, scale: number, mirror?: 1]
+  [x: number, y: number, rotate: number]
 > = {
-  A: [-0.13, 0.02, -6, 0.95],
-  B: [-0.14, 0, -8, 0.95],
-  C: [0.26, 0, 2, 0.85],
-  D: [0.24, 0, 4, 0.8],
-  E: [0.15, 0.05, 0, 0.75],
-  F: [0.12, 0.1, 0, 0.75],
-  G: [0.24, 0, 4, 0.82],
-  H: [0.18, 0, 4, 0.8],
-  I: [0, 0, -12, 1],
-  J: [-0.12, -0.02, -10, 0.95],
-  K: [0.2, 0, 4, 0.8],
-  L: [0.18, 0.02, 8, 0.82],
-  M: [0.1, 0, 0, 1],
-  N: [0.3, -0.02, 6, 0.72],
-  O: [0.26, 0, 2, 0.8],
-  P: [0.12, 0.14, 0, 0.7],
-  Q: [0.25, -0.02, 2, 0.8],
-  R: [0.2, 0.04, 10, 0.85],
-  S: [0, 0, 0, 0.95],
-  T: [0.2, 0.12, -4, 0.7],
-  U: [0.25, -0.03, 0, 0.8],
-  V: [-0.15, 0, -10, 0.95],
-  W: [0.32, -0.03, 2, 0.8],
-  X: [-0.12, 0.02, -4, 0.95],
-  Y: [-0.08, 0.02, -8, 0.9],
-  Z: [0.2, 0.12, 12, 0.6],
+  A: [-0.13, 0.02, -6],
+  B: [-0.14, 0, -8],
+  C: [-0.12, 0, -6],
+  D: [-0.14, 0, -8],
+  E: [-0.14, 0, -8],
+  F: [-0.14, 0, -8],
+  G: [-0.12, 0, -6],
+  H: [-0.14, 0, -8],
+  I: [0, 0, -12],
+  J: [-0.12, -0.02, -10],
+  K: [-0.14, 0, -8],
+  L: [-0.14, 0, -8],
+  M: [0.1, 0, 0],
+  N: [-0.14, 0, -8],
+  O: [-0.12, 0, -6],
+  P: [-0.14, 0, -8],
+  Q: [-0.12, 0, -6],
+  R: [-0.14, 0, -8],
+  S: [0, 0, 0],
+  T: [0.05, 0, -6],
+  U: [-0.14, 0, -8],
+  V: [-0.15, 0, -10],
+  W: [0.32, -0.03, 2],
+  X: [0.16, -0.04, -42],
+  Y: [-0.08, 0.02, -8],
+  Z: [0.06, 0.03, 20],
 };
+
+/** The sprig's size on every letter. */
+const SPRIG_SCALE = 0.95;
 
 function sprigStyle(lead: string): CSSProperties {
   const letter = lead
@@ -56,9 +59,9 @@ function sprigStyle(lead: string): CSSProperties {
     ?.normalize("NFD")
     .charAt(0)
     .toUpperCase();
-  const [x, y, r, k, m] = (letter && SPRIG_PLACEMENT[letter]) || [0, 0, 0, 1];
+  const [x, y, r] = (letter && SPRIG_PLACEMENT[letter]) || [0, 0, 0];
   return {
-    transform: `translate(${x}em, ${y}em) rotate(${r}deg) scale(${m ? -k : k}, ${k})`,
+    transform: `translate(${x}em, ${y}em) rotate(${r}deg) scale(${SPRIG_SCALE})`,
   };
 }
 
@@ -66,7 +69,7 @@ function sprigStyle(lead: string): CSSProperties {
  * A paragraph that opens with an IM Fell drop cap.
  *  - plain: 3-line initial in ink, for ordinary content openers.
  *  - illuminated: the letter crossed by a myrtle sprig with a gilded flower,
- *    laid to suit each letter (SPRIG_PLACEMENT), reserved for chapter-level openers (book intros, Path sessions, landings, About).
+ *    laid along a stroke of each letter (SPRIG_PLACEMENT), reserved for chapter-level openers (book intros, Path sessions, landings, About).
  * The letter stays live text; the sprig is decorative and hidden from assistive tech.
  * Never use on scripture quotes, UI text, or short cards (a whole chapter of
  * scripture is an opener: the Bible reader uses DropCapInitial).
