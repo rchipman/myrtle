@@ -7,14 +7,15 @@
       "from": [2, 0],
       "to": [3, 182],
       "text": "“Take a scroll and write on it all the words I have spoken to you concerning Israel, Judah, and all the nations, from the day I first spoke to you during the reign of Josiah until today. Perhaps when the people of Judah hear about all the calamity I plan to bring upon them, each of them will turn from his wicked way. Then I will forgive their iniquity and their sin.”",
-      "checked": false
+      "checked": true,
+      "who": "lord"
     },
     {
       "id": "q2",
       "from": [5, 32],
       "to": [7, 183],
       "text": "“I am restricted; I cannot enter the house of the LORD; so you are to go to the house of the LORD on a day of fasting, and in the hearing of the people you are to read the words of the LORD from the scroll you have written at my dictation. Read them in the hearing of all the people of Judah who are coming from their cities. Perhaps they will bring their petition before the LORD, and each one will turn from his wicked way; for great are the anger and fury that the LORD has pronounced against this people.”",
-      "checked": false,
+      "checked": true,
       "who": "jeremiah"
     },
     {
@@ -22,49 +23,56 @@
       "from": [14, 124],
       "to": [14, 201],
       "text": "“Bring the scroll that you read in the hearing of the people, and come here.”",
-      "checked": false
+      "checked": true,
+      "label": "the officials",
+      "note": "Jehoiakim's officials send word through Jehudi."
     },
     {
       "id": "q4",
       "from": [15, 0],
       "to": [15, 18],
       "text": "“Please sit down,”",
-      "checked": false
+      "checked": true,
+      "label": "the officials"
     },
     {
       "id": "q5",
       "from": [15, 30],
       "to": [15, 59],
       "text": "“and read it in our hearing.”",
-      "checked": false
+      "checked": true,
+      "label": "the officials"
     },
     {
       "id": "q6",
       "from": [16, 92],
       "to": [16, 144],
       "text": "“Surely we must report all these words to the king.”",
-      "checked": false
+      "checked": true,
+      "label": "the officials"
     },
     {
       "id": "q7",
       "from": [17, 0],
       "to": [17, 14],
       "text": "“Tell us now,”",
-      "checked": false
+      "checked": true,
+      "label": "the officials"
     },
     {
       "id": "q8",
       "from": [17, 34],
       "to": [17, 102],
       "text": "“how did you write all these words? Was it at Jeremiah’s dictation?”",
-      "checked": false
+      "checked": true,
+      "label": "the officials"
     },
     {
       "id": "q9",
       "from": [18, 0],
       "to": [18, 26],
       "text": "“It was at his dictation,”",
-      "checked": false,
+      "checked": true,
       "who": "baruch"
     },
     {
@@ -72,7 +80,7 @@
       "from": [18, 43],
       "to": [18, 116],
       "text": "“He recited all these words to me and I wrote them in ink on the scroll.”",
-      "checked": false,
+      "checked": true,
       "who": "baruch"
     },
     {
@@ -80,14 +88,15 @@
       "from": [19, 35],
       "to": [19, 105],
       "text": "“You and Jeremiah must hide yourselves and tell no one where you are.”",
-      "checked": false
+      "checked": true,
+      "label": "the officials"
     },
     {
       "id": "q12",
       "from": [28, 0],
       "to": [31, 217],
       "text": "“Take another scroll and rewrite on it the very words that were on the original scroll, which Jehoiakim king of Judah has burned. You are to proclaim concerning Jehoiakim king of Judah that this is what the LORD says: You have burned the scroll and said, ‘Why have you written on it that the king of Babylon would surely come and destroy this land and deprive it of man and beast?’ Therefore this is what the LORD says about Jehoiakim king of Judah: He will have no one to sit on David’s throne, and his body will be thrown out and exposed to heat by day and frost by night. I will punish him and his descendants and servants for their iniquity. I will bring on them, on the residents of Jerusalem, and on the men of Judah, all the calamity about which I warned them but they did not listen.”",
-      "checked": false,
+      "checked": true,
       "who": "lord"
     },
     {
@@ -95,8 +104,10 @@
       "from": [29, 125],
       "to": [29, 251],
       "text": "‘Why have you written on it that the king of Babylon would surely come and destroy this land and deprive it of man and beast?’",
-      "checked": false,
-      "within": "q12"
+      "checked": true,
+      "within": "q12",
+      "who": "jehoiakim",
+      "note": "The LORD puts into words what Jehoiakim meant by burning the scroll."
     }
   ]
 }

@@ -7,22 +7,26 @@
       "from": [2, 0],
       "to": [3, 125],
       "text": "“This is what the LORD, the God of Israel, says to you, Baruch: You have said, ‘Woe is me because the LORD has added sorrow to my pain! I am worn out with groaning and have found no rest.’”",
-      "checked": false
+      "checked": true,
+      "who": "lord"
     },
     {
       "id": "q2",
       "from": [3, 15],
       "to": [3, 124],
       "text": "‘Woe is me because the LORD has added sorrow to my pain! I am worn out with groaning and have found no rest.’",
-      "checked": false,
-      "within": "q1"
+      "checked": true,
+      "within": "q1",
+      "who": "baruch",
+      "note": "Baruch's complaint, quoted by the LORD."
     },
     {
       "id": "q3",
       "from": [4, 36],
       "to": [5, 203],
       "text": "“This is what the LORD says: Throughout the land I will demolish what I have built and uproot what I have planted. But as for you, do you seek great things for yourself? Stop seeking! For I will bring disaster on every living creature, declares the LORD, but wherever you go, I will grant your life as a spoil of war.”",
-      "checked": false
+      "checked": true,
+      "who": "lord"
     }
   ]
 }

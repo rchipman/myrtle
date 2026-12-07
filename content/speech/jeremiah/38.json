@@ -7,21 +7,25 @@
       "from": [2, 0],
       "to": [3, 138],
       "text": "“This is what the LORD says: Whoever stays in this city will die by sword and famine and plague, but whoever surrenders to the Chaldeans will live; he will retain his life like a spoil of war, and he will live. This is what the LORD says: This city will surely be delivered into the hands of the army of the king of Babylon, and he will capture it.”",
-      "checked": false
+      "checked": true,
+      "who": "lord",
+      "note": "The LORD's message as Jeremiah had been telling it to the people."
     },
     {
       "id": "q2",
       "from": [4, 37],
       "to": [4, 253],
       "text": "“This man ought to die, for he is discouraging the warriors who remain in this city, as well as all the people, by speaking such words to them; this man is not seeking the well-being of these people, but their ruin.”",
-      "checked": false
+      "checked": true,
+      "label": "the officials",
+      "note": "Shephatiah, Gedaliah, Jucal and Pashhur (38:1)."
     },
     {
       "id": "q3",
       "from": [5, 0],
       "to": [5, 13],
       "text": "“Here he is,”",
-      "checked": false,
+      "checked": true,
       "who": "zedekiah"
     },
     {
@@ -29,7 +33,7 @@
       "from": [5, 37],
       "to": [5, 102],
       "text": "“He is in your hands, since the king can do nothing to stop you.”",
-      "checked": false,
+      "checked": true,
       "who": "zedekiah"
     },
     {
@@ -37,42 +41,47 @@
       "from": [9, 0],
       "to": [9, 212],
       "text": "“My lord the king, these men have acted wickedly in all that they have done to Jeremiah the prophet. They have dropped him into the cistern, where he will starve to death, for there is no more bread in the city.”",
-      "checked": false
+      "checked": true,
+      "who": "ebed-melech"
     },
     {
       "id": "q6",
       "from": [10, 47],
       "to": [10, 148],
       "text": "“Take thirty men from here with you and pull Jeremiah the prophet out of the cistern before he dies.”",
-      "checked": false
+      "checked": true,
+      "who": "zedekiah"
     },
     {
       "id": "q7",
       "from": [12, 47],
       "to": [12, 118],
       "text": "“Put these worn-out rags and clothes under your arms to pad the ropes.”",
-      "checked": false
+      "checked": true,
+      "who": "ebed-melech"
     },
     {
       "id": "q8",
       "from": [14, 114],
       "to": [14, 148],
       "text": "“I am going to ask you something,”",
-      "checked": false
+      "checked": true,
+      "who": "zedekiah"
     },
     {
       "id": "q9",
       "from": [14, 176],
       "to": [14, 207],
       "text": "“Do not hide anything from me.”",
-      "checked": false
+      "checked": true,
+      "who": "zedekiah"
     },
     {
       "id": "q10",
       "from": [15, 0],
       "to": [15, 16],
       "text": "“If I tell you,”",
-      "checked": false,
+      "checked": true,
       "who": "jeremiah"
     },
     {
@@ -80,7 +89,7 @@
       "from": [15, 35],
       "to": [15, 127],
       "text": "“you will surely put me to death. And even if I give you advice, you will not listen to me.”",
-      "checked": false,
+      "checked": true,
       "who": "jeremiah"
     },
     {
@@ -88,7 +97,7 @@
       "from": [16, 46],
       "to": [16, 203],
       "text": "“As surely as the LORD lives, who has given us this life, I will not kill you, nor will I deliver you into the hands of these men who are seeking your life.”",
-      "checked": false,
+      "checked": true,
       "who": "zedekiah"
     },
     {
@@ -96,7 +105,7 @@
       "from": [17, 32],
       "to": [18, 205],
       "text": "“This is what the LORD God of Hosts, the God of Israel, says: ‘If you indeed surrender to the officers of the king of Babylon, then you will live, this city will not be burned down, and you and your household will survive. But if you do not surrender to the officers of the king of Babylon, then this city will be delivered into the hands of the Chaldeans. They will burn it down, and you yourself will not escape their grasp.’”",
-      "checked": false,
+      "checked": true,
       "who": "jeremiah"
     },
     {
@@ -104,15 +113,16 @@
       "from": [17, 94],
       "to": [18, 204],
       "text": "‘If you indeed surrender to the officers of the king of Babylon, then you will live, this city will not be burned down, and you and your household will survive. But if you do not surrender to the officers of the king of Babylon, then this city will be delivered into the hands of the Chaldeans. They will burn it down, and you yourself will not escape their grasp.’",
-      "checked": false,
-      "within": "q13"
+      "checked": true,
+      "within": "q13",
+      "who": "lord"
     },
     {
       "id": "q15",
       "from": [19, 36],
       "to": [19, 160],
       "text": "“I am afraid of the Jews who have deserted to the Chaldeans, for the Chaldeans may deliver me into their hands to abuse me.”",
-      "checked": false,
+      "checked": true,
       "who": "zedekiah"
     },
     {
@@ -120,7 +130,7 @@
       "from": [20, 0],
       "to": [20, 30],
       "text": "“They will not hand you over,”",
-      "checked": false,
+      "checked": true,
       "who": "jeremiah"
     },
     {
@@ -128,7 +138,7 @@
       "from": [20, 49],
       "to": [23, 194],
       "text": "“Obey the voice of the LORD in what I am telling you, that it may go well with you and you may live. But if you refuse to surrender, this is the word that the LORD has shown me: All the women who remain in the palace of the king of Judah will be brought out to the officials of the king of Babylon, and those women will say: ‘They misled you and overcame you—those trusted friends of yours. Your feet sank into the mire, and they deserted you.’ All your wives and children will be brought out to the Chaldeans. And you yourself will not escape their grasp, for you will be seized by the king of Babylon, and this city will be burned down.”",
-      "checked": false,
+      "checked": true,
       "who": "jeremiah"
     },
     {
@@ -136,15 +146,17 @@
       "from": [22, 147],
       "to": [22, 266],
       "text": "‘They misled you and overcame you—those trusted friends of yours. Your feet sank into the mire, and they deserted you.’",
-      "checked": false,
-      "within": "q17"
+      "checked": true,
+      "within": "q17",
+      "label": "the women of the palace",
+      "note": "Their taunt, as the LORD showed it to Jeremiah (38:21-22)."
     },
     {
       "id": "q19",
       "from": [24, 31],
       "to": [26, 120],
       "text": "“Do not let anyone know about this conversation, or you will die. If the officials hear that I have spoken with you, and they come and demand of you, ‘Tell us what you said to the king and what he said to you; do not hide it from us, or we will kill you,’ then tell them, ‘I was presenting to the king my petition that he not return me to the house of Jonathan to die there.’”",
-      "checked": false,
+      "checked": true,
       "who": "zedekiah"
     },
     {
@@ -152,16 +164,20 @@
       "from": [25, 84],
       "to": [25, 189],
       "text": "‘Tell us what you said to the king and what he said to you; do not hide it from us, or we will kill you,’",
-      "checked": false,
-      "within": "q19"
+      "checked": true,
+      "within": "q19",
+      "label": "the officials",
+      "note": "What the officials may demand, as Zedekiah foresees it."
     },
     {
       "id": "q21",
       "from": [26, 16],
       "to": [26, 119],
       "text": "‘I was presenting to the king my petition that he not return me to the house of Jonathan to die there.’",
-      "checked": false,
-      "within": "q19"
+      "checked": true,
+      "within": "q19",
+      "who": "jeremiah",
+      "note": "The answer Zedekiah tells Jeremiah to give."
     }
   ]
 }

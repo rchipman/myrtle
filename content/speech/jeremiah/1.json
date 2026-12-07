@@ -7,7 +7,7 @@
       "from": [5, 0],
       "to": [5, 133],
       "text": "“Before I formed you in the womb I knew you, and before you were born I set you apart and appointed you as a prophet to the nations.”",
-      "checked": false,
+      "checked": true,
       "who": "lord"
     },
     {
@@ -15,21 +15,23 @@
       "from": [6, 0],
       "to": [6, 15],
       "text": "“Ah, Lord GOD,”",
-      "checked": false
+      "checked": true,
+      "who": "jeremiah"
     },
     {
       "id": "q3",
       "from": [6, 24],
       "to": [6, 83],
       "text": "“I surely do not know how to speak, for I am only a child!”",
-      "checked": false
+      "checked": true,
+      "who": "jeremiah"
     },
     {
       "id": "q4",
       "from": [7, 22],
       "to": [8, 60],
       "text": "“Do not say, ‘I am only a child.’ For to everyone I send you, you must go, and all that I command you, you must speak. Do not be afraid of them, for I am with you to deliver you,”",
-      "checked": false,
+      "checked": true,
       "who": "lord"
     },
     {
@@ -37,22 +39,25 @@
       "from": [7, 35],
       "to": [7, 55],
       "text": "‘I am only a child.’",
-      "checked": false,
-      "within": "q4"
+      "checked": true,
+      "within": "q4",
+      "who": "jeremiah",
+      "note": "Jeremiah's own protest, which the LORD tells him not to repeat."
     },
     {
       "id": "q6",
       "from": [9, 70],
       "to": [10, 129],
       "text": "“Behold, I have put My words in your mouth. See, I have appointed you today over nations and kingdoms to uproot and tear down, to destroy and overthrow, to build and plant.”",
-      "checked": false
+      "checked": true,
+      "who": "lord"
     },
     {
       "id": "q7",
       "from": [11, 45],
       "to": [11, 73],
       "text": "“Jeremiah, what do you see?”",
-      "checked": false,
+      "checked": true,
       "who": "lord"
     },
     {
@@ -60,14 +65,15 @@
       "from": [11, 74],
       "to": [11, 109],
       "text": "“I see a branch of an almond tree,”",
-      "checked": false
+      "checked": true,
+      "who": "jeremiah"
     },
     {
       "id": "q9",
       "from": [12, 0],
       "to": [12, 30],
       "text": "“You have observed correctly,”",
-      "checked": false,
+      "checked": true,
       "who": "lord"
     },
     {
@@ -75,7 +81,7 @@
       "from": [12, 46],
       "to": [12, 96],
       "text": "“for I am watching over My word to accomplish it.”",
-      "checked": false,
+      "checked": true,
       "who": "lord"
     },
     {
@@ -83,7 +89,7 @@
       "from": [13, 47],
       "to": [13, 65],
       "text": "“What do you see?”",
-      "checked": false,
+      "checked": true,
       "who": "lord"
     },
     {
@@ -91,21 +97,23 @@
       "from": [13, 66],
       "to": [13, 88],
       "text": "“I see a boiling pot,”",
-      "checked": false
+      "checked": true,
+      "who": "jeremiah"
     },
     {
       "id": "q13",
       "from": [13, 100],
       "to": [13, 145],
       "text": "“and it is tilting toward us from the north.”",
-      "checked": false
+      "checked": true,
+      "who": "jeremiah"
     },
     {
       "id": "q14",
       "from": [14, 26],
       "to": [15, 66],
       "text": "“Disaster from the north will be poured out on all who live in the land. For I am about to summon all the clans and kingdoms of the north,”",
-      "checked": false,
+      "checked": true,
       "who": "lord"
     },
     {
@@ -113,7 +121,7 @@
       "from": [15, 86],
       "to": [19, 93],
       "text": "“Their kings will come and set up their thrones at the entrance of the gates of Jerusalem. They will attack all her surrounding walls and all the other cities of Judah. I will pronounce My judgments against them for all their wickedness, because they have forsaken Me, and they have burned incense to other gods and worshiped the works of their own hands. Get yourself ready. Stand up and tell them everything that I command you. Do not be intimidated by them, or I will terrify you before them. Now behold, this day I have made you like a fortified city, an iron pillar, and bronze walls against the whole land—against the kings of Judah, its officials, its priests, and the people of the land. They will fight against you but will never overcome you, since I am with you to deliver you,”",
-      "checked": false,
+      "checked": true,
       "who": "lord"
     }
   ]

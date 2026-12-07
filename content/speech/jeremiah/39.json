@@ -7,22 +7,26 @@
       "from": [12, 0],
       "to": [12, 93],
       "text": "“Take him, look after him, and do not let any harm come to him; do for him whatever he says.”",
-      "checked": false
+      "checked": true,
+      "who": "nebuchadnezzar",
+      "note": "Nebuchadnezzar's orders, given through Nebuzaradan."
     },
     {
       "id": "q2",
       "from": [16, 0],
       "to": [18, 171],
       "text": "“Go and tell Ebed-melech the Cushite that this is what the LORD of Hosts, the God of Israel, says: ‘I am about to fulfill My words against this city for harm and not for good, and on that day they will be fulfilled before your eyes. But I will deliver you on that day, declares the LORD, and you will not be delivered into the hands of the men whom you fear. For I will surely rescue you so that you do not fall by the sword. Because you have trusted in Me, you will escape with your life like a spoil of war, declares the LORD.’”",
-      "checked": false
+      "checked": true,
+      "who": "lord"
     },
     {
       "id": "q3",
       "from": [16, 99],
       "to": [18, 170],
       "text": "‘I am about to fulfill My words against this city for harm and not for good, and on that day they will be fulfilled before your eyes. But I will deliver you on that day, declares the LORD, and you will not be delivered into the hands of the men whom you fear. For I will surely rescue you so that you do not fall by the sword. Because you have trusted in Me, you will escape with your life like a spoil of war, declares the LORD.’",
-      "checked": false,
-      "within": "q2"
+      "checked": true,
+      "within": "q2",
+      "who": "lord"
     }
   ]
 }

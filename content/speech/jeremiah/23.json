@@ -7,7 +7,7 @@
       "from": [1, 0],
       "to": [1, 71],
       "text": "“Woe to the shepherds who destroy and scatter the sheep of My pasture!”",
-      "checked": false,
+      "checked": true,
       "who": "lord"
     },
     {
@@ -15,30 +15,35 @@
       "from": [2, 97],
       "to": [8, 250],
       "text": "“You have scattered My flock and driven them away, and have not attended to them. Behold, I will attend to you for the evil of your deeds, declares the LORD. Then I Myself will gather the remnant of My flock from all the lands to which I have banished them, and I will return them to their pasture, where they will be fruitful and multiply. I will raise up shepherds over them who will tend them, and they will no longer be afraid or dismayed, nor will any go missing, declares the LORD. Behold, the days are coming, declares the LORD, when I will raise up for David a righteous Branch, and He will reign wisely as King and will administer justice and righteousness in the land. In His days Judah will be saved, and Israel will dwell securely. And this is His name by which He will be called: The LORD Our Righteousness. So behold, the days are coming, declares the LORD, when they will no longer say, ‘As surely as the LORD lives, who brought the Israelites up out of the land of Egypt.’ Instead they will say, ‘As surely as the LORD lives, who brought and led the descendants of the house of Israel up out of the land of the north and all the other lands to which He had banished them.’ Then they will dwell once more in their own land.”",
-      "checked": false
+      "checked": true,
+      "who": "lord"
     },
     {
       "id": "q3",
       "from": [7, 81],
       "to": [7, 167],
       "text": "‘As surely as the LORD lives, who brought the Israelites up out of the land of Egypt.’",
-      "checked": false,
-      "within": "q2"
+      "checked": true,
+      "within": "q2",
+      "label": "the people",
+      "note": "What the people will no longer say, quoted by the LORD."
     },
     {
       "id": "q4",
       "from": [8, 23],
       "to": [8, 199],
       "text": "‘As surely as the LORD lives, who brought and led the descendants of the house of Israel up out of the land of the north and all the other lands to which He had banished them.’",
-      "checked": false,
-      "within": "q2"
+      "checked": true,
+      "within": "q2",
+      "label": "the people",
+      "note": "What the people will say in days to come, quoted by the LORD."
     },
     {
       "id": "q5",
       "from": [11, 0],
       "to": [11, 90],
       "text": "“For both prophet and priest are ungodly; even in My house I have found their wickedness,”",
-      "checked": false,
+      "checked": true,
       "who": "lord"
     },
     {
@@ -46,7 +51,7 @@
       "from": [12, 0],
       "to": [12, 171],
       "text": "“Therefore their path will become slick; they will be driven away into the darkness and fall into it. For I will bring disaster upon them in the year of their punishment,”",
-      "checked": false,
+      "checked": true,
       "who": "lord"
     },
     {
@@ -54,44 +59,51 @@
       "from": [13, 0],
       "to": [14, 264],
       "text": "“Among the prophets of Samaria I saw an offensive thing: They prophesied by Baal and led My people Israel astray. And among the prophets of Jerusalem I have seen a horrible thing: They commit adultery and walk in lies. They strengthen the hands of evildoers, so that no one turns his back on wickedness. They are all like Sodom to Me; the people of Jerusalem are like Gomorrah.”",
-      "checked": false
+      "checked": true,
+      "who": "lord"
     },
     {
       "id": "q8",
       "from": [15, 71],
       "to": [15, 216],
       "text": "“I will feed them wormwood and give them poisoned water to drink, for from the prophets of Jerusalem ungodliness has spread throughout the land.”",
-      "checked": false
+      "checked": true,
+      "who": "lord"
     },
     {
       "id": "q9",
       "from": [16, 37],
       "to": [22, 139],
       "text": "“Do not listen to the words of the prophets who prophesy to you. They are filling you with false hopes. They speak visions from their own minds, not from the mouth of the LORD. They keep saying to those who despise Me, ‘The LORD says that you will have peace,’ and to everyone who walks in the stubbornness of his own heart, ‘No harm will come to you.’ But which of them has stood in the council of the LORD to see and hear His word? Who has given heed to His word and obeyed it? Behold, the storm of the LORD has gone out with fury, a whirlwind swirling down upon the heads of the wicked. The anger of the LORD will not turn back until He has fully accomplished the purposes of His heart. In the days to come you will understand this clearly. I did not send these prophets, yet they have run with their message; I did not speak to them, yet they have prophesied. But if they had stood in My council, they would have proclaimed My words to My people and turned them back from their evil ways and deeds.”",
-      "checked": false
+      "checked": true,
+      "who": "lord"
     },
     {
       "id": "q10",
       "from": [17, 42],
       "to": [17, 83],
       "text": "‘The LORD says that you will have peace,’",
-      "checked": false,
-      "within": "q9"
+      "checked": true,
+      "within": "q9",
+      "label": "the false prophets",
+      "note": "Quoted by the LORD."
     },
     {
       "id": "q11",
       "from": [17, 148],
       "to": [17, 175],
       "text": "‘No harm will come to you.’",
-      "checked": false,
-      "within": "q9"
+      "checked": true,
+      "within": "q9",
+      "label": "the false prophets",
+      "note": "Quoted by the LORD."
     },
     {
       "id": "q12",
       "from": [23, 0],
       "to": [23, 25],
       "text": "“Am I only a God nearby,”",
-      "checked": false,
+      "checked": true,
       "who": "lord"
     },
     {
@@ -99,7 +111,7 @@
       "from": [23, 45],
       "to": [23, 70],
       "text": "“and not a God far away?”",
-      "checked": false,
+      "checked": true,
       "who": "lord"
     },
     {
@@ -107,7 +119,7 @@
       "from": [24, 0],
       "to": [24, 57],
       "text": "“Can a man hide in secret places where I cannot see him?”",
-      "checked": false,
+      "checked": true,
       "who": "lord"
     },
     {
@@ -115,7 +127,7 @@
       "from": [24, 77],
       "to": [24, 119],
       "text": "“Do I not fill the heavens and the earth?”",
-      "checked": false,
+      "checked": true,
       "who": "lord"
     },
     {
@@ -123,7 +135,7 @@
       "from": [25, 0],
       "to": [28, 129],
       "text": "“I have heard the sayings of the prophets who prophesy lies in My name: ‘I had a dream! I had a dream!’ How long will this continue in the hearts of these prophets who prophesy falsehood, these prophets of the delusion of their own minds? They suppose the dreams that they tell one another will make My people forget My name, just as their fathers forgot My name through the worship of Baal. Let the prophet who has a dream retell it, but let him who has My word speak it truthfully. For what is straw compared to grain?”",
-      "checked": false,
+      "checked": true,
       "who": "lord"
     },
     {
@@ -131,15 +143,17 @@
       "from": [25, 72],
       "to": [25, 103],
       "text": "‘I had a dream! I had a dream!’",
-      "checked": false,
-      "within": "q16"
+      "checked": true,
+      "within": "q16",
+      "label": "the false prophets",
+      "note": "Quoted by the LORD."
     },
     {
       "id": "q18",
       "from": [29, 0],
       "to": [29, 27],
       "text": "“Is not My word like fire,”",
-      "checked": false,
+      "checked": true,
       "who": "lord"
     },
     {
@@ -147,7 +161,7 @@
       "from": [29, 47],
       "to": [29, 87],
       "text": "“and like a hammer that smashes a rock?”",
-      "checked": false,
+      "checked": true,
       "who": "lord"
     },
     {
@@ -155,7 +169,7 @@
       "from": [30, 0],
       "to": [30, 19],
       "text": "“Therefore behold,”",
-      "checked": false,
+      "checked": true,
       "who": "lord"
     },
     {
@@ -163,7 +177,7 @@
       "from": [30, 39],
       "to": [30, 121],
       "text": "“I am against the prophets who steal from one another words they attribute to Me.”",
-      "checked": false,
+      "checked": true,
       "who": "lord"
     },
     {
@@ -171,7 +185,7 @@
       "from": [31, 0],
       "to": [31, 6],
       "text": "“Yes,”",
-      "checked": false,
+      "checked": true,
       "who": "lord"
     },
     {
@@ -179,7 +193,7 @@
       "from": [31, 26],
       "to": [31, 117],
       "text": "“I am against the prophets who wag their own tongues and proclaim, ‘The LORD declares it.’”",
-      "checked": false,
+      "checked": true,
       "who": "lord"
     },
     {
@@ -187,15 +201,17 @@
       "from": [31, 93],
       "to": [31, 116],
       "text": "‘The LORD declares it.’",
-      "checked": false,
-      "within": "q23"
+      "checked": true,
+      "within": "q23",
+      "label": "the false prophets",
+      "note": "Quoted by the LORD."
     },
     {
       "id": "q25",
       "from": [32, 0],
       "to": [32, 9],
       "text": "“Indeed,”",
-      "checked": false,
+      "checked": true,
       "who": "lord"
     },
     {
@@ -203,7 +219,7 @@
       "from": [32, 29],
       "to": [32, 239],
       "text": "“I am against those who prophesy false dreams and retell them to lead My people astray with their reckless lies. It was not I who sent them or commanded them, and they are of no benefit at all to these people,”",
-      "checked": false,
+      "checked": true,
       "who": "lord"
     },
     {
@@ -211,79 +227,98 @@
       "from": [33, 0],
       "to": [40, 100],
       "text": "“Now when this people or a prophet or priest asks you, ‘What is the burden of the LORD?’ you are to say to them, ‘What burden? I will forsake you, declares the LORD.’ As for the prophet or priest or anyone who claims, ‘This is the burden of the LORD,’ I will punish that man and his household. This is what each man is to say to his friend and to his brother: ‘What has the LORD answered?’ or ‘What has the LORD spoken?’ But refer no more to the burden of the LORD, for each man’s word becomes the burden, so that you pervert the words of the living God, the LORD of Hosts, our God. Thus you are to say to the prophet: ‘What has the LORD answered you?’ and ‘What has the LORD spoken?’ But if you claim, ‘This is the burden of the LORD,’ then this is what the LORD says: Because you have said, ‘This is the burden of the LORD,’ and I specifically told you not to make this claim, therefore I will surely forget you and will cast you out of My presence, both you and the city that I gave to you and your fathers. And I will bring upon you everlasting shame and perpetual humiliation that will never be forgotten.”",
-      "checked": false
+      "checked": true,
+      "who": "lord"
     },
     {
       "id": "q28",
       "from": [33, 55],
       "to": [33, 88],
       "text": "‘What is the burden of the LORD?’",
-      "checked": false,
-      "within": "q27"
+      "checked": true,
+      "within": "q27",
+      "label": "the people",
+      "note": "A question a person, prophet or priest might ask, quoted by the LORD."
     },
     {
       "id": "q29",
       "from": [33, 113],
       "to": [33, 166],
       "text": "‘What burden? I will forsake you, declares the LORD.’",
-      "checked": false,
-      "within": "q27"
+      "checked": true,
+      "within": "q27",
+      "who": "lord",
+      "note": "The answer the LORD gives Jeremiah to speak."
     },
     {
       "id": "q30",
       "from": [34, 51],
       "to": [34, 84],
       "text": "‘This is the burden of the LORD,’",
-      "checked": false,
-      "within": "q27"
+      "checked": true,
+      "within": "q27",
+      "label": "the prophet or priest",
+      "note": "A hypothetical claim, quoted by the LORD."
     },
     {
       "id": "q31",
       "from": [35, 66],
       "to": [35, 95],
       "text": "‘What has the LORD answered?’",
-      "checked": false,
-      "within": "q27"
+      "checked": true,
+      "within": "q27",
+      "label": "the people",
+      "note": "The question the LORD says each man should ask his neighbor."
     },
     {
       "id": "q32",
       "from": [35, 99],
       "to": [35, 126],
       "text": "‘What has the LORD spoken?’",
-      "checked": false,
-      "within": "q27"
+      "checked": true,
+      "within": "q27",
+      "label": "the people",
+      "note": "The question the LORD says each man should ask his neighbor."
     },
     {
       "id": "q33",
       "from": [37, 36],
       "to": [37, 69],
       "text": "‘What has the LORD answered you?’",
-      "checked": false,
-      "within": "q27"
+      "checked": true,
+      "within": "q27",
+      "label": "the people",
+      "note": "The question the people are to put to a prophet."
     },
     {
       "id": "q34",
       "from": [37, 74],
       "to": [37, 101],
       "text": "‘What has the LORD spoken?’",
-      "checked": false,
-      "within": "q27"
+      "checked": true,
+      "within": "q27",
+      "label": "the people",
+      "note": "The question the people are to put to a prophet."
     },
     {
       "id": "q35",
       "from": [38, 18],
       "to": [38, 51],
       "text": "‘This is the burden of the LORD,’",
-      "checked": false,
-      "within": "q27"
+      "checked": true,
+      "within": "q27",
+      "label": "the people",
+      "note": "A hypothetical claim, quoted by the LORD."
     },
     {
       "id": "q36",
       "from": [38, 108],
       "to": [38, 141],
       "text": "‘This is the burden of the LORD,’",
-      "checked": false,
-      "within": "q27"
+      "checked": true,
+      "within": "q27",
+      "label": "the people",
+      "note": "The LORD quotes the forbidden phrase."
     }
   ]
 }

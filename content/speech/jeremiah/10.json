@@ -7,28 +7,34 @@
       "from": [2, 28],
       "to": [5, 187],
       "text": "“Do not learn the ways of the nations or be terrified by the signs in the heavens, though the nations themselves are terrified by them. For the customs of the peoples are worthless; they cut down a tree from the forest; it is shaped with a chisel by the hands of a craftsman. They adorn it with silver and gold and fasten it with hammer and nails, so that it will not totter. Like scarecrows in a cucumber patch, their idols cannot speak. They must be carried because they cannot walk. Do not fear them, for they can do no harm, and neither can they do any good.”",
-      "checked": false
+      "checked": true,
+      "who": "lord"
     },
     {
       "id": "q2",
       "from": [11, 27],
       "to": [11, 147],
       "text": "“These gods, who have made neither the heavens nor the earth, will perish from this earth and from under these heavens.”",
-      "checked": false
+      "checked": true,
+      "who": "lord",
+      "note": "The words the people are to tell the nations (written in Aramaic in the Hebrew text)."
     },
     {
       "id": "q3",
       "from": [18, 32],
       "to": [18, 158],
       "text": "“Behold, at this time I will sling out the inhabitants of the land and bring distress upon them so that they may be captured.”",
-      "checked": false
+      "checked": true,
+      "who": "lord"
     },
     {
       "id": "q4",
       "from": [19, 70],
       "to": [19, 118],
       "text": "“This is truly my sickness, and I must bear it.”",
-      "checked": false
+      "checked": true,
+      "label": "Jerusalem",
+      "note": "The stricken city speaks (10:19-20); some read it as Jeremiah speaking for her."
     }
   ]
 }

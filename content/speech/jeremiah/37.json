@@ -7,14 +7,16 @@
       "from": [3, 137],
       "to": [3, 178],
       "text": "“Please pray to the LORD our God for us!”",
-      "checked": false
+      "checked": true,
+      "who": "zedekiah",
+      "note": "Zedekiah's request, carried to Jeremiah by Jehucal and Zephaniah."
     },
     {
       "id": "q2",
       "from": [7, 0],
       "to": [10, 193],
       "text": "“This is what the LORD, the God of Israel, says that you are to tell the king of Judah, who sent you to Me: Behold, Pharaoh’s army, which has marched out to help you, will go back to its own land of Egypt. Then the Chaldeans will return and fight against this city. They will capture it and burn it down. This is what the LORD says: Do not deceive yourselves by saying, ‘The Chaldeans will go away for good,’ for they will not! Indeed, if you were to strike down the entire army of the Chaldeans that is fighting against you, and only wounded men remained in their tents, they would still get up and burn this city down.”",
-      "checked": false,
+      "checked": true,
       "who": "lord"
     },
     {
@@ -22,22 +24,25 @@
       "from": [9, 65],
       "to": [9, 103],
       "text": "‘The Chaldeans will go away for good,’",
-      "checked": false,
-      "within": "q2"
+      "checked": true,
+      "within": "q2",
+      "label": "the people of Judah",
+      "note": "What the LORD warns them not to tell themselves."
     },
     {
       "id": "q4",
       "from": [13, 150],
       "to": [13, 187],
       "text": "“You are deserting to the Chaldeans!”",
-      "checked": false
+      "checked": true,
+      "who": "irijah"
     },
     {
       "id": "q5",
       "from": [14, 0],
       "to": [14, 16],
       "text": "“That is a lie,”",
-      "checked": false,
+      "checked": true,
       "who": "jeremiah"
     },
     {
@@ -45,7 +50,7 @@
       "from": [14, 35],
       "to": [14, 73],
       "text": "“I am not deserting to the Chaldeans!”",
-      "checked": false,
+      "checked": true,
       "who": "jeremiah"
     },
     {
@@ -53,14 +58,15 @@
       "from": [17, 101],
       "to": [17, 133],
       "text": "“Is there a word from the LORD?”",
-      "checked": false
+      "checked": true,
+      "who": "zedekiah"
     },
     {
       "id": "q8",
       "from": [17, 134],
       "to": [17, 145],
       "text": "“There is,”",
-      "checked": false,
+      "checked": true,
       "who": "jeremiah"
     },
     {
@@ -68,7 +74,7 @@
       "from": [17, 164],
       "to": [17, 225],
       "text": "“You will be delivered into the hand of the king of Babylon.”",
-      "checked": false,
+      "checked": true,
       "who": "jeremiah"
     },
     {
@@ -76,7 +82,7 @@
       "from": [18, 35],
       "to": [20, 154],
       "text": "“How have I sinned against you or your servants or these people, that you have put me in prison? Where are your prophets who prophesied to you, claiming, ‘The king of Babylon will not come against you or this land’? But now please listen, O my lord the king. May my petition come before you. Do not send me back to the house of Jonathan the scribe, or I will die there.”",
-      "checked": false,
+      "checked": true,
       "who": "jeremiah"
     },
     {
@@ -84,8 +90,10 @@
       "from": [19, 57],
       "to": [19, 117],
       "text": "‘The king of Babylon will not come against you or this land’",
-      "checked": false,
-      "within": "q10"
+      "checked": true,
+      "within": "q10",
+      "label": "Zedekiah's prophets",
+      "note": "Quoted by Jeremiah."
     }
   ]
 }

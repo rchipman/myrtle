@@ -7,14 +7,15 @@
       "from": [1, 34],
       "to": [1, 134],
       "text": "“Go and buy yourself a linen loincloth and put it around your waist, but do not let it touch water.”",
-      "checked": false
+      "checked": true,
+      "who": "lord"
     },
     {
       "id": "q2",
       "from": [4, 0],
       "to": [4, 123],
       "text": "“Take the loincloth that you bought and are wearing, and go at once to Perath and hide it there in a crevice of the rocks.”",
-      "checked": false,
+      "checked": true,
       "who": "lord"
     },
     {
@@ -22,14 +23,15 @@
       "from": [6, 37],
       "to": [6, 117],
       "text": "“Arise, go to Perath, and get the loincloth that I commanded you to hide there.”",
-      "checked": false
+      "checked": true,
+      "who": "lord"
     },
     {
       "id": "q4",
       "from": [9, 0],
       "to": [14, 160],
       "text": "“This is what the LORD says: In the same way I will ruin the pride of Judah and the great pride of Jerusalem. These evil people, who refuse to listen to My words, who follow the stubbornness of their own hearts, and who go after other gods to serve and worship them, they will be like this loincloth—of no use at all. For just as a loincloth clings to a man’s waist, so I have made the whole house of Israel and the whole house of Judah cling to Me, declares the LORD, so that they might be My people for My renown and praise and glory. But they did not listen. Therefore you are to tell them that this is what the LORD, the God of Israel, says: ‘Every wineskin shall be filled with wine.’ And when they reply, ‘Don’t we surely know that every wineskin should be filled with wine?’ then you are to tell them that this is what the LORD says: ‘I am going to fill with drunkenness all who live in this land—the kings who sit on David’s throne, the priests, the prophets, and all the people of Jerusalem. I will smash them against one another, fathers and sons alike, declares the LORD. I will allow no mercy or pity or compassion to keep Me from destroying them.’”",
-      "checked": false,
+      "checked": true,
       "who": "lord"
     },
     {
@@ -37,45 +39,53 @@
       "from": [12, 84],
       "to": [12, 127],
       "text": "‘Every wineskin shall be filled with wine.’",
-      "checked": false,
-      "within": "q4"
+      "checked": true,
+      "within": "q4",
+      "who": "lord"
     },
     {
       "id": "q6",
       "from": [12, 149],
       "to": [12, 219],
       "text": "‘Don’t we surely know that every wineskin should be filled with wine?’",
-      "checked": false,
-      "within": "q4"
+      "checked": true,
+      "within": "q4",
+      "label": "the people of Judah",
+      "note": "The reply the LORD expects them to make."
     },
     {
       "id": "q7",
       "from": [13, 59],
       "to": [14, 159],
       "text": "‘I am going to fill with drunkenness all who live in this land—the kings who sit on David’s throne, the priests, the prophets, and all the people of Jerusalem. I will smash them against one another, fathers and sons alike, declares the LORD. I will allow no mercy or pity or compassion to keep Me from destroying them.’",
-      "checked": false,
-      "within": "q4"
+      "checked": true,
+      "within": "q4",
+      "who": "lord"
     },
     {
       "id": "q8",
       "from": [18, 41],
       "to": [18, 115],
       "text": "“Take a lowly seat, for your glorious crowns have fallen from your heads.”",
-      "checked": false
+      "checked": true,
+      "who": "lord",
+      "note": "The message Jeremiah is told to give the king and queen mother."
     },
     {
       "id": "q9",
       "from": [22, 25],
       "to": [22, 55],
       "text": "“Why has this happened to me?”",
-      "checked": false
+      "checked": true,
+      "label": "Jerusalem",
+      "note": "A question the city might ask itself, quoted by the LORD."
     },
     {
       "id": "q10",
       "from": [24, 0],
       "to": [25, 54],
       "text": "“I will scatter you like chaff driven by the desert wind. This is your lot, the portion I have measured to you,”",
-      "checked": false,
+      "checked": true,
       "who": "lord"
     },
     {
@@ -83,7 +93,7 @@
       "from": [25, 74],
       "to": [27, 191],
       "text": "“because you have forgotten Me and trusted in falsehood. So I will pull your skirts up over your face, that your shame may be seen. Your adulteries and lustful neighings, your shameless prostitution on the hills and in the fields—I have seen your detestable acts. Woe to you, O Jerusalem! How long will you remain unclean?”",
-      "checked": false,
+      "checked": true,
       "who": "lord"
     }
   ]

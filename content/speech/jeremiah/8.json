@@ -7,7 +7,7 @@
       "from": [1, 0],
       "to": [1, 15],
       "text": "“At that time,”",
-      "checked": false,
+      "checked": true,
       "who": "lord"
     },
     {
@@ -15,7 +15,7 @@
       "from": [1, 35],
       "to": [3, 96],
       "text": "“the bones of the kings of Judah, the bones of the officials, the bones of the priests, the bones of the prophets, and the bones of the people of Jerusalem will be removed from their graves. They will be exposed to the sun and moon, and to all the host of heaven which they have loved, served, followed, consulted, and worshiped. Their bones will not be gathered up or buried, but will become like dung lying on the ground. And wherever I have banished them, the remnant of this evil family will choose death over life,”",
-      "checked": false,
+      "checked": true,
       "who": "lord"
     },
     {
@@ -23,38 +23,45 @@
       "from": [4, 52],
       "to": [13, 190],
       "text": "“Do men fall and not get up again? Does one turn away and not return? Why then have these people turned away? Why does Jerusalem always turn away? They cling to deceit; they refuse to return. I have listened and heard; they do not speak what is right. No one repents of his wickedness, asking, ‘What have I done?’ Everyone has pursued his own course like a horse charging into battle. Even the stork in the sky knows her appointed seasons. The turtledove, the swift, and the thrush keep their time of migration, but My people do not know the requirements of the LORD. How can you say, ‘We are wise, and the Law of the LORD is with us,’ when in fact the lying pen of the scribes has produced a deception? The wise will be put to shame; they will be dismayed and trapped. Since they have rejected the word of the LORD, what wisdom do they really have? Therefore I will give their wives to other men and their fields to new owners. For from the least of them to the greatest, all are greedy for gain; from prophet to priest, all practice deceit. They dress the wound of the daughter of My people with very little care, saying, ‘Peace, peace,’ when there is no peace at all. Are they ashamed of the abomination they have committed? No, they have no shame at all; they do not even know how to blush. So they will fall among the fallen; when I punish them, they will collapse, says the LORD. I will take away their harvest, declares the LORD. There will be no grapes on the vine, nor figs on the tree, and even the leaf will wither. Whatever I have given them will be lost to them.”",
-      "checked": false
+      "checked": true,
+      "who": "lord"
     },
     {
       "id": "q4",
       "from": [6, 102],
       "to": [6, 121],
       "text": "‘What have I done?’",
-      "checked": false,
-      "within": "q3"
+      "checked": true,
+      "within": "q3",
+      "label": "the people",
+      "note": "Words no one says, quoted by the LORD."
     },
     {
       "id": "q5",
       "from": [8, 17],
       "to": [8, 67],
       "text": "‘We are wise, and the Law of the LORD is with us,’",
-      "checked": false,
-      "within": "q3"
+      "checked": true,
+      "within": "q3",
+      "label": "the people",
+      "note": "The LORD quotes their boast."
     },
     {
       "id": "q6",
       "from": [11, 81],
       "to": [11, 96],
       "text": "‘Peace, peace,’",
-      "checked": false,
-      "within": "q3"
+      "checked": true,
+      "within": "q3",
+      "label": "the prophets and priests",
+      "note": "The LORD quotes them."
     },
     {
       "id": "q7",
       "from": [17, 0],
       "to": [17, 98],
       "text": "“For behold, I will send snakes among you, vipers that cannot be charmed, and they will bite you,”",
-      "checked": false,
+      "checked": true,
       "who": "lord"
     },
     {
@@ -62,21 +69,27 @@
       "from": [19, 69],
       "to": [19, 130],
       "text": "“Is the LORD no longer in Zion? Is her King no longer there?”",
-      "checked": false
+      "checked": true,
+      "label": "the daughter of my people",
+      "note": "The exiled people's cry, heard by the prophet."
     },
     {
       "id": "q9",
       "from": [19, 131],
       "to": [19, 229],
       "text": "“Why have they provoked Me to anger with their carved images, with their worthless foreign idols?”",
-      "checked": false
+      "checked": true,
+      "who": "lord",
+      "note": "The LORD breaks into the people's lament."
     },
     {
       "id": "q10",
       "from": [20, 0],
       "to": [20, 75],
       "text": "“The harvest has passed, the summer has ended, but we have not been saved.”",
-      "checked": false
+      "checked": true,
+      "label": "the people",
+      "note": "The people's lament, voiced by the prophet."
     }
   ]
 }

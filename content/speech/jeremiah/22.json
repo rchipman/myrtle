@@ -7,52 +7,60 @@
       "from": [1, 28],
       "to": [5, 126],
       "text": "“Go down to the palace of the king of Judah and proclaim this message there, saying, ‘Hear the word of the LORD, O king of Judah, who sits on the throne of David—you and your officials and your people who enter these gates. This is what the LORD says: Administer justice and righteousness. Rescue the victim of robbery from the hand of his oppressor. Do no wrong or violence to the foreigner, the fatherless, or the widow. Do not shed innocent blood in this place. For if you will indeed carry out these commands, then kings who sit on David’s throne will enter through the gates of this palace riding on chariots and horses—they and their officials and their people. But if you do not obey these words, then I swear by Myself, declares the LORD, that this house will become a pile of rubble.’”",
-      "checked": false
+      "checked": true,
+      "who": "lord"
     },
     {
       "id": "q2",
       "from": [2, 8],
       "to": [5, 125],
       "text": "‘Hear the word of the LORD, O king of Judah, who sits on the throne of David—you and your officials and your people who enter these gates. This is what the LORD says: Administer justice and righteousness. Rescue the victim of robbery from the hand of his oppressor. Do no wrong or violence to the foreigner, the fatherless, or the widow. Do not shed innocent blood in this place. For if you will indeed carry out these commands, then kings who sit on David’s throne will enter through the gates of this palace riding on chariots and horses—they and their officials and their people. But if you do not obey these words, then I swear by Myself, declares the LORD, that this house will become a pile of rubble.’",
-      "checked": false,
-      "within": "q1"
+      "checked": true,
+      "within": "q1",
+      "who": "lord"
     },
     {
       "id": "q3",
       "from": [6, 74],
       "to": [9, 130],
       "text": "“You are like Gilead to Me, like the summit of Lebanon; but I will surely turn you into a desert, like cities that are uninhabited. I will appoint destroyers against you, each man with his weapons, and they will cut down the choicest of your cedars and throw them into the fire. And many nations will pass by this city and ask one another, ‘Why has the LORD done such a thing to this great city?’ Then people will reply, ‘Because they have forsaken the covenant of the LORD their God and have worshiped and served other gods.’”",
-      "checked": false
+      "checked": true,
+      "who": "lord"
     },
     {
       "id": "q4",
       "from": [8, 61],
       "to": [8, 117],
       "text": "‘Why has the LORD done such a thing to this great city?’",
-      "checked": false,
-      "within": "q3"
+      "checked": true,
+      "within": "q3",
+      "label": "the nations",
+      "note": "Passers-by from many nations, quoted by the LORD."
     },
     {
       "id": "q5",
       "from": [9, 24],
       "to": [9, 129],
       "text": "‘Because they have forsaken the covenant of the LORD their God and have worshiped and served other gods.’",
-      "checked": false,
-      "within": "q3"
+      "checked": true,
+      "within": "q3",
+      "label": "the passers-by",
+      "note": "The answer people will give, quoted by the LORD."
     },
     {
       "id": "q6",
       "from": [11, 148],
       "to": [12, 88],
       "text": "“He will never return, but he will die in the place to which he was exiled; he will never see this land again.”",
-      "checked": false
+      "checked": true,
+      "who": "lord"
     },
     {
       "id": "q7",
       "from": [13, 0],
       "to": [16, 112],
       "text": "“Woe to him who builds his palace by unrighteousness, and his upper rooms without justice, who makes his countrymen serve without pay, and fails to pay their wages, who says, ‘I will build myself a great palace, with spacious upper rooms.’ So he cuts windows in it, panels it with cedar, and paints it with vermilion. Does it make you a king to excel in cedar? Did not your father have food and drink? He administered justice and righteousness, and so it went well with him. He took up the cause of the poor and needy, and so it went well with him. Is this not what it means to know Me?”",
-      "checked": false,
+      "checked": true,
       "who": "lord"
     },
     {
@@ -60,53 +68,63 @@
       "from": [14, 10],
       "to": [14, 74],
       "text": "‘I will build myself a great palace, with spacious upper rooms.’",
-      "checked": false,
-      "within": "q7"
+      "checked": true,
+      "within": "q7",
+      "who": "jehoiakim",
+      "note": "The woe of 22:13-17 is aimed at Jehoiakim (22:18); the LORD quotes him."
     },
     {
       "id": "q9",
       "from": [17, 0],
       "to": [17, 144],
       "text": "“But your eyes and heart are set on nothing except your own dishonest gain, on shedding innocent blood, on practicing extortion and oppression.”",
-      "checked": false
+      "checked": true,
+      "who": "lord"
     },
     {
       "id": "q10",
       "from": [18, 87],
       "to": [23, 133],
       "text": "“They will not mourn for him: ‘Alas, my brother! Alas, my sister!’ They will not mourn for him: ‘Alas, my master! Alas, his splendor!’ He will be buried like a donkey, dragged away and thrown outside the gates of Jerusalem. Go up to Lebanon and cry out; raise your voice in Bashan; cry out from Abarim, for all your lovers have been crushed. I warned you when you were secure. You said, ‘I will not listen.’ This has been your way from youth, that you have not obeyed My voice. The wind will drive away all your shepherds, and your lovers will go into captivity. Then you will be ashamed and humiliated because of all your wickedness. O inhabitant of Lebanon, nestled in the cedars, how you will groan when pangs of anguish come upon you, agony like a woman in labor.”",
-      "checked": false
+      "checked": true,
+      "who": "lord"
     },
     {
       "id": "q11",
       "from": [18, 117],
       "to": [18, 153],
       "text": "‘Alas, my brother! Alas, my sister!’",
-      "checked": false,
-      "within": "q10"
+      "checked": true,
+      "within": "q10",
+      "label": "the mourners",
+      "note": "Laments that will not be raised for Jehoiakim."
     },
     {
       "id": "q12",
       "from": [18, 183],
       "to": [18, 221],
       "text": "‘Alas, my master! Alas, his splendor!’",
-      "checked": false,
-      "within": "q10"
+      "checked": true,
+      "within": "q10",
+      "label": "the mourners",
+      "note": "Laments that will not be raised for Jehoiakim."
     },
     {
       "id": "q13",
       "from": [21, 45],
       "to": [21, 65],
       "text": "‘I will not listen.’",
-      "checked": false,
-      "within": "q10"
+      "checked": true,
+      "within": "q10",
+      "label": "Jerusalem",
+      "note": "The city addressed in 22:20-23, quoted by the LORD."
     },
     {
       "id": "q14",
       "from": [24, 0],
       "to": [24, 22],
       "text": "“As surely as I live,”",
-      "checked": false,
+      "checked": true,
       "who": "lord"
     },
     {
@@ -114,7 +132,7 @@
       "from": [24, 42],
       "to": [27, 54],
       "text": "“even if you, Coniah son of Jehoiakim king of Judah, were a signet ring on My right hand, I would pull you off. In fact, I will hand you over to those you dread, who want to take your life—to Nebuchadnezzar king of Babylon and to the Chaldeans. I will hurl you and the mother who gave you birth into another land, where neither of you were born—and there you both will die. You will never return to the land for which you long.”",
-      "checked": false,
+      "checked": true,
       "who": "lord"
     },
     {
@@ -122,7 +140,8 @@
       "from": [30, 28],
       "to": [30, 197],
       "text": "“Enroll this man as childless, a man who will not prosper in his lifetime. None of his descendants will prosper to sit on the throne of David or to rule again in Judah.”",
-      "checked": false
+      "checked": true,
+      "who": "lord"
     }
   ]
 }

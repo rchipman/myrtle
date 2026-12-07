@@ -7,36 +7,40 @@
       "from": [2, 0],
       "to": [6, 125],
       "text": "“This is what the LORD says: Stand in the courtyard of the house of the LORD and speak all the words I have commanded you to speak to all the cities of Judah who come to worship there. Do not omit a word. Perhaps they will listen and turn—each from his evil way of life—so that I may relent of the disaster I am planning to bring upon them because of the evil of their deeds. And you are to tell them that this is what the LORD says: ‘If you do not listen to Me and walk in My law, which I have set before you, and if you do not listen to the words of My servants the prophets, whom I have sent you again and again even though you did not listen, then I will make this house like Shiloh, and I will make this city an object of cursing among all the nations of the earth.’”",
-      "checked": false
+      "checked": true,
+      "who": "lord"
     },
     {
       "id": "q2",
       "from": [4, 58],
       "to": [6, 124],
       "text": "‘If you do not listen to Me and walk in My law, which I have set before you, and if you do not listen to the words of My servants the prophets, whom I have sent you again and again even though you did not listen, then I will make this house like Shiloh, and I will make this city an object of cursing among all the nations of the earth.’",
-      "checked": false,
-      "within": "q1"
+      "checked": true,
+      "within": "q1",
+      "who": "lord"
     },
     {
       "id": "q3",
       "from": [8, 166],
       "to": [9, 131],
       "text": "“You must surely die! How dare you prophesy in the name of the LORD that this house will become like Shiloh and this city will be desolate and deserted!”",
-      "checked": false
+      "checked": true,
+      "label": "the priests, prophets and people"
     },
     {
       "id": "q4",
       "from": [11, 72],
       "to": [11, 181],
       "text": "“This man is worthy of death, for he has prophesied against this city, as you have heard with your own ears!”",
-      "checked": false
+      "checked": true,
+      "label": "the priests and prophets"
     },
     {
       "id": "q5",
       "from": [12, 59],
       "to": [15, 210],
       "text": "“The LORD sent me to prophesy against this house and against this city all the words that you have heard. So now, correct your ways and deeds, and obey the voice of the LORD your God, so that He might relent of the disaster He has pronounced against you. As for me, here I am in your hands; do to me what you think is good and right. But know for certain that if you put me to death, you will bring innocent blood upon yourselves, upon this city, and upon its residents; for truly the LORD has sent me to speak all these words in your hearing.”",
-      "checked": false,
+      "checked": true,
       "who": "jeremiah"
     },
     {
@@ -44,22 +48,26 @@
       "from": [16, 69],
       "to": [16, 160],
       "text": "“This man is not worthy of death, for he has spoken to us in the name of the LORD our God!”",
-      "checked": false
+      "checked": true,
+      "label": "the officials and the people"
     },
     {
       "id": "q7",
       "from": [18, 0],
       "to": [19, 247],
       "text": "“Micah the Moreshite prophesied in the days of Hezekiah king of Judah and told all the people of Judah that this is what the LORD of Hosts says: ‘Zion will be plowed like a field, Jerusalem will become a heap of rubble, and the temple mount a wooded ridge.’ Did Hezekiah king of Judah or anyone else in Judah put him to death? Did Hezekiah not fear the LORD and seek His favor, and did not the LORD relent of the disaster He had pronounced against them? But we are about to bring great harm on ourselves!”",
-      "checked": false
+      "checked": true,
+      "label": "the elders of the land"
     },
     {
       "id": "q8",
       "from": [18, 145],
       "to": [18, 257],
       "text": "‘Zion will be plowed like a field, Jerusalem will become a heap of rubble, and the temple mount a wooded ridge.’",
-      "checked": false,
-      "within": "q7"
+      "checked": true,
+      "within": "q7",
+      "who": "lord",
+      "note": "The LORD's word through Micah, quoted by the elders (Micah 3:12)."
     }
   ]
 }

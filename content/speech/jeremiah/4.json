@@ -7,7 +7,7 @@
       "from": [1, 0],
       "to": [1, 45],
       "text": "“If you will return, O Israel, return to Me,”",
-      "checked": false,
+      "checked": true,
       "who": "lord"
     },
     {
@@ -15,7 +15,7 @@
       "from": [1, 65],
       "to": [2, 166],
       "text": "“If you will remove your detestable idols from My sight and no longer waver, and if you can swear, ‘As surely as the LORD lives,’ in truth, in justice, and in righteousness, then the nations will be blessed by Him, and in Him they will glory.”",
-      "checked": false,
+      "checked": true,
       "who": "lord"
     },
     {
@@ -23,37 +23,44 @@
       "from": [2, 22],
       "to": [2, 52],
       "text": "‘As surely as the LORD lives,’",
-      "checked": false,
-      "within": "q2"
+      "checked": true,
+      "within": "q2",
+      "label": "Israel",
+      "note": "Words Israel might swear if it returned, quoted by the LORD."
     },
     {
       "id": "q4",
       "from": [3, 66],
       "to": [4, 228],
       "text": "“Break up your unplowed ground, and do not sow among the thorns. Circumcise yourselves to the LORD, and remove the foreskins of your hearts, O men of Judah and people of Jerusalem. Otherwise, My wrath will break out like fire and burn with no one to extinguish it, because of your evil deeds.”",
-      "checked": false
+      "checked": true,
+      "who": "lord"
     },
     {
       "id": "q5",
       "from": [5, 51],
       "to": [8, 99],
       "text": "“Blow the ram’s horn throughout the land. Cry aloud and say, ‘Assemble yourselves and let us flee to the fortified cities.’ Raise a signal flag toward Zion. Seek refuge! Do not delay! For I am bringing disaster from the north, and terrible destruction. A lion has gone up from his thicket, and a destroyer of nations has set out. He has left his lair to lay waste your land. Your cities will be reduced to ruins and lie uninhabited. So put on sackcloth, mourn and wail, for the fierce anger of the LORD has not turned away from us.”",
-      "checked": false
+      "checked": true,
+      "who": "lord",
+      "note": "The alarm the prophet is told to announce; the oracle speaks in the LORD's first person (4:6)."
     },
     {
       "id": "q6",
       "from": [5, 112],
       "to": [5, 174],
       "text": "‘Assemble yourselves and let us flee to the fortified cities.’",
-      "checked": false,
-      "within": "q5"
+      "checked": true,
+      "within": "q5",
+      "label": "the people of Judah",
+      "note": "The cry the people are told to raise as they flee."
     },
     {
       "id": "q7",
       "from": [9, 0],
       "to": [9, 14],
       "text": "“In that day,”",
-      "checked": false,
+      "checked": true,
       "who": "lord"
     },
     {
@@ -61,7 +68,7 @@
       "from": [9, 34],
       "to": [9, 153],
       "text": "“the king and officials will lose their courage. The priests will tremble in fear, and the prophets will be astounded.”",
-      "checked": false,
+      "checked": true,
       "who": "lord"
     },
     {
@@ -69,29 +76,33 @@
       "from": [10, 13],
       "to": [10, 154],
       "text": "“Ah, Lord GOD, how completely You have deceived this people and Jerusalem by saying, ‘You will have peace,’ while a sword is at our throats.”",
-      "checked": false
+      "checked": true,
+      "who": "jeremiah"
     },
     {
       "id": "q10",
       "from": [10, 98],
       "to": [10, 120],
       "text": "‘You will have peace,’",
-      "checked": false,
-      "within": "q9"
+      "checked": true,
+      "within": "q9",
+      "label": "the prophets of peace",
+      "note": "Jeremiah lays it at God's door, but the promise of peace was the false prophets' message (compare 6:14, 14:13)."
     },
     {
       "id": "q11",
       "from": [11, 62],
       "to": [12, 87],
       "text": "“A searing wind from the barren heights in the desert blows toward the daughter of My people, but not to winnow or to sift; a wind too strong for that comes from Me. Now I also pronounce judgments against them.”",
-      "checked": false
+      "checked": true,
+      "who": "lord"
     },
     {
       "id": "q12",
       "from": [16, 45],
       "to": [17, 82],
       "text": "“A besieging army comes from a distant land; they raise their voices against the cities of Judah. They surround her like men guarding a field, because she has rebelled against Me,”",
-      "checked": false,
+      "checked": true,
       "who": "lord"
     },
     {
@@ -99,28 +110,33 @@
       "from": [18, 0],
       "to": [18, 125],
       "text": "“Your ways and deeds have brought this upon you. This is your punishment; how bitter it is, because it pierces to the heart!”",
-      "checked": false
+      "checked": true,
+      "who": "lord"
     },
     {
       "id": "q14",
       "from": [22, 0],
       "to": [22, 166],
       "text": "“For My people are fools; they have not known Me. They are foolish children, without understanding. They are skilled in doing evil, but they know not how to do good.”",
-      "checked": false
+      "checked": true,
+      "who": "lord",
+      "note": "The LORD answers the prophet's anguish of 4:19-21."
     },
     {
       "id": "q15",
       "from": [27, 32],
       "to": [28, 136],
       "text": "“The whole land will be desolate, but I will not finish its destruction. Therefore the earth will mourn and the heavens above will grow dark. I have spoken, I have planned, and I will not relent or turn back.”",
-      "checked": false
+      "checked": true,
+      "who": "lord"
     },
     {
       "id": "q16",
       "from": [31, 175],
       "to": [31, 228],
       "text": "“Woe is me, for my soul faints before the murderers!”",
-      "checked": false
+      "checked": true,
+      "label": "the Daughter of Zion"
     }
   ]
 }
