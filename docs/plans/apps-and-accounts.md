@@ -4,8 +4,8 @@ Rob, 2026-12-06, in one conversation: ratings on our own writing ("if you
 rate 3 or higher in stars it accepts it but if it's 2 or lower gives you tags
 you can select for your reason"), WCAG 2.1 AA stretching to AAA "without
 impacting the UX, maybe an accessibility mode", Supabase for "user auth,
-progress, notes, and ratings", a way to support Myrtle, and a mobile app:
-"Tauri".
+progress, notes, and ratings", a way to support Myrtle, and a mobile app,
+later (Rob deferred Tauri or Expo to Claude: "it can be later anyway").
 
 Order, cheapest and most useful first. Each step stands on its own.
 
@@ -51,7 +51,7 @@ groundwork the Tauri app needs.
   two active projects and Attic and Woodshed may already hold both: Rob
   decides between Pro, pausing one, or Neon.
 
-## 5. Mobile: Tauri 2 (Rob's pick)
+## 5. Mobile, later: Tauri 2 first, Expo as the fallback
 
 - The same web code in Tauri's iOS and Android shells, as Understory uses on
   desktop. Not the live site in a frame (App Store guideline 4.2, and no
@@ -64,6 +64,9 @@ groundwork the Tauri app needs.
 - Native pieces: share, notifications, in-app purchase for support (Apple
   requires it for tips inside an iOS app), safe areas, back gesture, and
   performance on phones for the Atlas and parallax.
+- Why Tauri first: it reuses the web code, design and accessibility work and
+  Understory already uses it. If an export build fails App Store review or
+  feels poor on a real phone, fall back to Expo (Attic's stack): 6 to 10 weeks.
 - Roughly 2 to 4 weeks. Apple Developer ($99 a year, likely held for Attic)
   and Google Play ($25 once).
 
