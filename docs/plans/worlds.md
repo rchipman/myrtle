@@ -10,7 +10,23 @@ Rob, 2026-12-07:
 > major player in the bible where we have enough info to paint an accurate
 > and well rounded picture"
 
-Status: **a proposal to workshop**. Nothing is built yet.
+Rob, 2026-12-07, on the questions below:
+
+> "lets include them in MVP, pick jesus and two others that give the most
+> breadth of time - paul is the same-ish time as jesus so we coudl do the
+> world of jesus and his apostles to include that"
+
+**Decided:** Worlds are in the MVP, with three of them spread across time:
+
+| World | When and where | Why this one |
+| --- | --- | --- |
+| **The World of Jesus and the Apostles** | Galilee and Judea, then the Roman cities of Acts, about 4 BC to AD 65 | The richest evidence; Paul's world folds in here |
+| **The World of Daniel and Esther** | Babylon and Persia in the exile, about 600 to 450 BC | The middle of the story: empire, court life and exile |
+| **The World of Moses** | New Kingdom Egypt and the wilderness, about 1400 to 1200 BC | The earliest era we can draw fully; Egypt is well documented, and the Exodus itself is framed as the story's setting, not proven by it |
+
+My defaults for the other questions, until Rob says otherwise: Worlds are their
+own section (/worlds), linked from paths, deep dives and the glossary; the
+rooms have a suggested order but all are open; and each room is its own page.
 
 ## What it is
 
@@ -47,7 +63,10 @@ take them in any order. Each room is one page:
 - **One quiz question per room**: optional in Explorer, and counted in
   Scholar.
 
-Rooms for **The World of Jesus** (Galilee and Judea, about 4 BC to AD 30):
+Rooms for **The World of Jesus and the Apostles** (Galilee and Judea, about
+4 BC to AD 30, then the Roman cities of Acts). The apostles add rooms for the
+roads and ships, the Greek city and its gods, households and slavery, and
+letters:
 
 1. **The land**: Galilee, Judea and Samaria, the lake, roads and distances.
 2. **Who rules**: Rome, Herod's sons, prefects such as Pilate, the high
@@ -108,7 +127,7 @@ than filling the gap.
   The visuals wait on Rob.
 - **Map**: each World pins its places on the Atlas.
 
-## Open questions for Rob
+## Questions (answered above)
 
 1. Should a World be **its own section** (`/worlds`), or a **new kind of path**
    listed with the others? I'd lean towards its own section, linked from the

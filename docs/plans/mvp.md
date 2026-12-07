@@ -32,6 +32,7 @@ reads, readers send feedback, and anything iffy gets discussed and revised.
 | 8 | **Deep dives for the top 10** | A deep dive each for the 10 most important people, events, concepts or places. | 1 |
 
 | 9 | **Explorer and Scholar modes, the Journal** | Explorer (the default: nothing locked, progress by views) and Scholar (today's rules), switchable anytime. Bookmarks, notes and verse highlights with reflections, opened in modals and kept in a Journal. Awards can be shared. See docs/plans/modes-and-journal.md. | 0 |
+| 10 | **Worlds: daily life in three eras** | The World of Jesus and the Apostles, of Daniel and Esther, and of Moses: about 12 to 16 rooms each (culture, buildings, music, games, clothing, work, government, social issues), each with a picture, sourced claims and the verses where it shows up. See docs/plans/worlds.md. | 0 |
 
 Already built, and in the MVP as it stands:
 
