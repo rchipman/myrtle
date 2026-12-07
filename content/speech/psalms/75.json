@@ -4,40 +4,39 @@
   "quotes": [
     {
       "id": "q1",
-      "from": [1, 36],
-      "to": [1, 53],
-      "text": "“Do Not Destroy.”",
-      "checked": false
-    },
-    {
-      "id": "q2",
       "from": [2, 0],
       "to": [5, 77],
       "text": "“When I choose a time, I will judge fairly. When the earth and all its dwellers quake, it is I who bear up its pillars. Selah I say to the proud, ‘Do not boast,’ and to the wicked, ‘Do not lift up your horn. Do not lift up your horn against heaven or speak with an outstretched neck.’”",
-      "checked": false
+      "checked": true,
+      "who": "lord",
+      "note": "God answers within the psalm in the first person."
     },
     {
-      "id": "q3",
+      "id": "q2",
       "from": [4, 20],
       "to": [4, 35],
       "text": "‘Do not boast,’",
-      "checked": false,
-      "within": "q2"
+      "checked": true,
+      "within": "q1",
+      "who": "lord"
     },
     {
-      "id": "q4",
+      "id": "q3",
       "from": [4, 55],
       "to": [5, 76],
       "text": "‘Do not lift up your horn. Do not lift up your horn against heaven or speak with an outstretched neck.’",
-      "checked": false,
-      "within": "q2"
+      "checked": true,
+      "within": "q1",
+      "who": "lord"
     },
     {
-      "id": "q5",
+      "id": "q4",
       "from": [10, 0],
       "to": [10, 93],
       "text": "“All the horns of the wicked I will cut off, but the horns of the righteous will be exalted.”",
-      "checked": false
+      "checked": true,
+      "who": "lord",
+      "note": "Read as God speaking again; some give verse 10 to the psalmist."
     }
   ]
 }

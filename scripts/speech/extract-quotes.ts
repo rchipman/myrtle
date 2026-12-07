@@ -120,6 +120,12 @@ function extract(ch: number, verses: Verse[]): TaggedQuote[] {
     if (verse.omitted || !t) continue;
     for (let i = 0; i < t.length; i++) {
       const c = t[i];
+      // a psalm's tune ("To the tune of “The Death of the Son.”") is a title, not speech
+      if (c === "“" && !open.length && /\btune of\s*$/.test(t.slice(0, i))) {
+        i = t.indexOf("”", i);
+        if (i < 0) break;
+        continue;
+      }
       if (c === "“" && open.length >= 2)
         // a third level: “…‘…“…”…’…”
         start(verse.v, i, open.length);

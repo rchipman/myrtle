@@ -7,123 +7,157 @@
       "from": [7, 87],
       "to": [7, 135],
       "text": "“Through Isaac your offspring will be reckoned.”",
-      "checked": false
+      "checked": true,
+      "who": "lord",
+      "note": "Genesis 21:12, God to Abraham."
     },
     {
       "id": "q2",
       "from": [9, 37],
       "to": [9, 102],
       "text": "“At the appointed time I will return, and Sarah will have a son.”",
-      "checked": false
+      "checked": true,
+      "who": "lord",
+      "note": "Genesis 18:10, 14, the LORD’s promise to Abraham."
     },
     {
       "id": "q3",
       "from": [12, 49],
       "to": [12, 84],
       "text": "“The older will serve the younger.”",
-      "checked": false
+      "checked": true,
+      "who": "lord",
+      "note": "Genesis 25:23, the LORD to Rebekah."
     },
     {
       "id": "q4",
       "from": [13, 18],
       "to": [13, 52],
       "text": "“Jacob I loved, but Esau I hated.”",
-      "checked": false
+      "checked": true,
+      "who": "lord",
+      "note": "Malachi 1:2–3, the LORD speaking."
     },
     {
       "id": "q5",
       "from": [15, 22],
       "to": [15, 117],
       "text": "“I will have mercy on whom I have mercy, and I will have compassion on whom I have compassion.”",
-      "checked": false
+      "checked": true,
+      "who": "lord",
+      "note": "Exodus 33:19."
     },
     {
       "id": "q6",
       "from": [17, 35],
       "to": [17, 168],
       "text": "“I raised you up for this very purpose, that I might display My power in you, and that My name might be proclaimed in all the earth.”",
-      "checked": false
+      "checked": true,
+      "who": "lord",
+      "note": "Exodus 9:16, God’s word to Pharaoh through Moses."
     },
     {
       "id": "q7",
       "from": [19, 27],
       "to": [19, 93],
       "text": "“Then why does God still find fault? For who can resist His will?”",
-      "checked": false
+      "checked": true,
+      "label": "the objector",
+      "note": "An imagined objection Paul answers."
     },
     {
       "id": "q8",
       "from": [20, 92],
       "to": [20, 124],
       "text": "“Why did You make me like this?”",
-      "checked": false
+      "checked": true,
+      "label": "what is formed",
+      "note": "Imagined words of the clay to the potter (after Isaiah 29:16; 45:9)."
     },
     {
       "id": "q9",
       "from": [25, 21],
       "to": [25, 130],
       "text": "“I will call them ‘My People’ who are not My people, and I will call her ‘My Beloved’ who is not My beloved,”",
-      "checked": false
+      "checked": true,
+      "who": "lord",
+      "note": "Hosea 2:23, God speaking through Hosea."
     },
     {
       "id": "q10",
       "from": [25, 39],
       "to": [25, 50],
       "text": "‘My People’",
-      "checked": false,
-      "within": "q9"
+      "checked": true,
+      "within": "q9",
+      "who": "lord",
+      "note": "Hosea 2:23, God speaking through Hosea."
     },
     {
       "id": "q11",
       "from": [25, 94],
       "to": [25, 106],
       "text": "‘My Beloved’",
-      "checked": false,
-      "within": "q9"
+      "checked": true,
+      "within": "q9",
+      "who": "lord",
+      "note": "Hosea 2:23, God speaking through Hosea."
     },
     {
       "id": "q12",
       "from": [26, 5],
       "to": [26, 142],
       "text": "“It will happen that in the very place where it was said to them, ‘You are not My people,’ they will be called ‘sons of the living God.’”",
-      "checked": false
+      "checked": true,
+      "who": "lord",
+      "note": "Hosea 1:10, God speaking through Hosea."
     },
     {
       "id": "q13",
       "from": [26, 71],
       "to": [26, 95],
       "text": "‘You are not My people,’",
-      "checked": false,
-      "within": "q12"
+      "checked": true,
+      "within": "q12",
+      "who": "lord",
+      "note": "Hosea 1:9–10; God’s earlier word to Israel."
     },
     {
       "id": "q14",
       "from": [26, 116],
       "to": [26, 141],
       "text": "‘sons of the living God.’",
-      "checked": false,
-      "within": "q12"
+      "checked": true,
+      "within": "q12",
+      "who": "lord",
+      "note": "Hosea 1:10, God speaking through Hosea."
     },
     {
       "id": "q15",
       "from": [27, 36],
       "to": [28, 81],
       "text": "“Though the number of the Israelites is like the sand of the sea, only the remnant will be saved. For the Lord will carry out His sentence on the earth thoroughly and decisively.”",
-      "checked": false
+      "checked": true,
+      "who": "isaiah",
+      "note": "Isaiah 10:22–23; Paul names Isaiah, who speaks of the Lord in the third person."
     },
     {
       "id": "q16",
       "from": [29, 31],
       "to": [29, 149],
       "text": "“Unless the Lord of Hosts had left us descendants, we would have become like Sodom, we would have resembled Gomorrah.”",
-      "checked": false
+      "checked": true,
+      "who": "isaiah",
+      "note": "Isaiah 1:9; Paul names Isaiah."
     },
     {
       "id": "q17",
       "from": [33, 18],
       "to": [33, 142],
       "text": "“See, I lay in Zion a stone of stumbling and a rock of offense; and the one who believes in Him will never be put to shame.”",
-      "checked": false
+      "checked": true,
+      "who": "lord",
+      "note": "Isaiah 28:16, ‘This is what the Lord GOD says’."
     }
   ]
 }

@@ -7,100 +7,120 @@
       "from": [2, 0],
       "to": [2, 18],
       "text": "“What do you see?”",
-      "checked": false
+      "checked": true,
+      "label": "the interpreting angel",
+      "note": "“The angel who was speaking with me” in Zechariah’s night visions."
     },
     {
       "id": "q2",
       "from": [2, 29],
       "to": [2, 60],
       "text": "“I see a solid gold lampstand,”",
-      "checked": false
+      "checked": true,
+      "who": "zechariah-ezra-5-1"
     },
     {
       "id": "q3",
       "from": [2, 72],
       "to": [3, 103],
       "text": "“with a bowl at the top and seven lamps on it, with seven spouts to the lamps. There are also two olive trees beside it, one on the right side of the bowl and the other on its left.”",
-      "checked": false
+      "checked": true,
+      "who": "zechariah-ezra-5-1"
     },
     {
       "id": "q4",
       "from": [4, 0],
       "to": [4, 26],
       "text": "“What are these, my lord?”",
-      "checked": false
+      "checked": true,
+      "who": "zechariah-ezra-5-1"
     },
     {
       "id": "q5",
       "from": [5, 0],
       "to": [5, 32],
       "text": "“Do you not know what they are?”",
-      "checked": false
+      "checked": true,
+      "label": "the interpreting angel",
+      "note": "“The angel who was speaking with me” in Zechariah’s night visions."
     },
     {
       "id": "q6",
       "from": [5, 52],
       "to": [5, 66],
       "text": "“No, my lord,”",
-      "checked": false
+      "checked": true,
+      "who": "zechariah-ezra-5-1"
     },
     {
       "id": "q7",
       "from": [6, 18],
       "to": [7, 160],
       "text": "“This is the word of the LORD to Zerubbabel: Not by might nor by power, but by My Spirit, says the LORD of Hosts. What are you, O great mountain? Before Zerubbabel you will become a plain. Then he will bring forth the capstone accompanied by shouts of ‘Grace, grace to it!’”",
-      "checked": false
+      "checked": true,
+      "who": "lord",
+      "note": "The interpreting angel delivers it, but it is given as the word of the LORD to Zerubbabel."
     },
     {
       "id": "q8",
       "from": [7, 138],
       "to": [7, 159],
       "text": "‘Grace, grace to it!’",
-      "checked": false,
-      "within": "q7"
+      "checked": true,
+      "within": "q7",
+      "label": "the people shouting",
+      "note": "The shouts imagined at the laying of the capstone."
     },
     {
       "id": "q9",
       "from": [9, 0],
       "to": [10, 177],
       "text": "“The hands of Zerubbabel have laid the foundation of this house, and his hands will complete it. Then you will know that the LORD of Hosts has sent me to you. For who has despised the day of small things? But these seven eyes of the LORD, which scan the whole earth, will rejoice when they see the plumb line in the hand of Zerubbabel.”",
-      "checked": false,
-      "who": "lord"
+      "checked": true,
+      "who": "lord",
+      "note": "The word of the LORD; ‘has sent me’ is likely the prophet’s own voice within it."
     },
     {
       "id": "q10",
       "from": [11, 24],
       "to": [11, 94],
       "text": "“What are the two olive trees on the right and left of the lampstand?”",
-      "checked": false
+      "checked": true,
+      "who": "zechariah-ezra-5-1"
     },
     {
       "id": "q11",
       "from": [12, 30],
       "to": [12, 122],
       "text": "“What are the two olive branches beside the two gold pipes from which the golden oil pours?”",
-      "checked": false
+      "checked": true,
+      "who": "zechariah-ezra-5-1"
     },
     {
       "id": "q12",
       "from": [13, 0],
       "to": [13, 33],
       "text": "“Do you not know what these are?”",
-      "checked": false
+      "checked": true,
+      "label": "the interpreting angel",
+      "note": "“The angel who was speaking with me” in Zechariah’s night visions."
     },
     {
       "id": "q13",
       "from": [13, 47],
       "to": [13, 61],
       "text": "“No, my lord,”",
-      "checked": false
+      "checked": true,
+      "who": "zechariah-ezra-5-1"
     },
     {
       "id": "q14",
       "from": [14, 12],
       "to": [14, 96],
       "text": "“These are the two anointed ones who are standing beside the Lord of all the earth.”",
-      "checked": false
+      "checked": true,
+      "label": "the interpreting angel",
+      "note": "“The angel who was speaking with me” in Zechariah’s night visions."
     }
   ]
 }

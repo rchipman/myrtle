@@ -7,44 +7,53 @@
       "from": [2, 28],
       "to": [2, 167],
       "text": "“The LORD rebukes you, Satan! Indeed, the LORD, who has chosen Jerusalem, rebukes you! Is not this man a firebrand snatched from the fire?”",
-      "checked": false,
-      "who": "lord"
+      "checked": true,
+      "who": "lord",
+      "note": "The text says the LORD; many read the speaker as the angel of the LORD (3:1), who speaks of the LORD in the third person."
     },
     {
       "id": "q2",
       "from": [4, 48],
       "to": [4, 78],
       "text": "“Take off his filthy clothes!”",
-      "checked": false
+      "checked": true,
+      "label": "the angel of the LORD",
+      "note": "Readings differ on whether this is God speaking."
     },
     {
       "id": "q3",
       "from": [4, 103],
       "to": [4, 182],
       "text": "“See, I have removed your iniquity, and I will clothe you with splendid robes.”",
-      "checked": false
+      "checked": true,
+      "label": "the angel of the LORD",
+      "note": "Readings differ on whether this is God speaking."
     },
     {
       "id": "q4",
       "from": [5, 13],
       "to": [5, 55],
       "text": "“Let them put a clean turban on his head.”",
-      "checked": false
+      "checked": true,
+      "who": "zechariah-ezra-5-1"
     },
     {
       "id": "q5",
       "from": [7, 0],
       "to": [10, 118],
       "text": "“This is what the LORD of Hosts says: ‘If you walk in My ways and keep My instructions, then you will govern My house and will also have charge of My courts; and I will give you a place among these who are standing here. Hear now, O high priest Joshua, you and your companions seated before you, who are indeed a sign. For behold, I am going to bring My servant, the Branch. See the stone I have set before Joshua; on that one stone are seven eyes. Behold, I will engrave on it an inscription, declares the LORD of Hosts, and I will remove the iniquity of this land in a single day. On that day, declares the LORD of Hosts, you will each invite your neighbor to sit under your own vine and fig tree.’”",
-      "checked": false
+      "checked": true,
+      "label": "the angel of the LORD",
+      "note": "Readings differ on whether this is God speaking."
     },
     {
       "id": "q6",
       "from": [7, 38],
       "to": [10, 117],
       "text": "‘If you walk in My ways and keep My instructions, then you will govern My house and will also have charge of My courts; and I will give you a place among these who are standing here. Hear now, O high priest Joshua, you and your companions seated before you, who are indeed a sign. For behold, I am going to bring My servant, the Branch. See the stone I have set before Joshua; on that one stone are seven eyes. Behold, I will engrave on it an inscription, declares the LORD of Hosts, and I will remove the iniquity of this land in a single day. On that day, declares the LORD of Hosts, you will each invite your neighbor to sit under your own vine and fig tree.’",
-      "checked": false,
-      "within": "q5"
+      "checked": true,
+      "within": "q5",
+      "who": "lord"
     }
   ]
 }

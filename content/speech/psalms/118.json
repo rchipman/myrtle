@@ -7,29 +7,36 @@
       "from": [2, 16],
       "to": [2, 54],
       "text": "“His loving devotion endures forever.”",
-      "checked": false,
-      "who": "israel"
+      "checked": true,
+      "who": "israel",
+      "note": "The response the psalm calls for."
     },
     {
       "id": "q2",
       "from": [3, 28],
       "to": [3, 66],
       "text": "“His loving devotion endures forever.”",
-      "checked": false
+      "checked": true,
+      "label": "the house of Aaron",
+      "note": "The response the psalm calls for."
     },
     {
       "id": "q3",
       "from": [4, 33],
       "to": [4, 71],
       "text": "“His loving devotion endures forever.”",
-      "checked": false
+      "checked": true,
+      "label": "those who fear the LORD",
+      "note": "The response the psalm calls for."
     },
     {
       "id": "q4",
       "from": [15, 67],
       "to": [16, 87],
       "text": "“The right hand of the LORD performs with valor! The right hand of the LORD is exalted! The right hand of the LORD performs with valor!”",
-      "checked": false
+      "checked": true,
+      "label": "the righteous",
+      "note": "The shouts in the tents of the righteous."
     }
   ]
 }

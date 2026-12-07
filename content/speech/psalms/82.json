@@ -7,15 +7,18 @@
       "from": [2, 0],
       "to": [7, 62],
       "text": "“How long will you judge unjustly and show partiality to the wicked? Selah Defend the cause of the weak and fatherless; uphold the rights of the afflicted and oppressed. Rescue the weak and needy; save them from the hand of the wicked. They do not know or understand; they wander in the darkness; all the foundations of the earth are shaken. I have said, ‘You are gods; you are all sons of the Most High.’ But like mortals you will die, and like rulers you will fall.”",
-      "checked": false
+      "checked": true,
+      "who": "lord",
+      "note": "God judging in the divine assembly."
     },
     {
       "id": "q2",
       "from": [6, 13],
       "to": [6, 63],
       "text": "‘You are gods; you are all sons of the Most High.’",
-      "checked": false,
-      "within": "q1"
+      "checked": true,
+      "within": "q1",
+      "who": "lord"
     }
   ]
 }

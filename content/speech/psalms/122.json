@@ -7,21 +7,26 @@
       "from": [1, 62],
       "to": [1, 99],
       "text": "“Let us go to the house of the LORD.”",
-      "checked": false
+      "checked": true,
+      "label": "the pilgrims",
+      "note": "Those who invited David to go up."
     },
     {
       "id": "q2",
       "from": [6, 33],
       "to": [7, 77],
       "text": "“May those who love you prosper. May there be peace within your walls, and prosperity inside your fortresses.”",
-      "checked": false
+      "checked": true,
+      "label": "the pilgrims",
+      "note": "The prayer for Jerusalem the psalm calls for."
     },
     {
       "id": "q3",
       "from": [8, 53],
       "to": [8, 75],
       "text": "“Peace be within you.”",
-      "checked": false
+      "checked": true,
+      "who": "david"
     }
   ]
 }

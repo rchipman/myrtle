@@ -7,7 +7,7 @@
       "from": [8, 45],
       "to": [9, 78],
       "text": "“Go back, each of you to your mother’s home. May the LORD show you loving devotion, as you have shown to your dead and to me. May the LORD enable each of you to find rest in the home of your new husband.”",
-      "checked": false,
+      "checked": true,
       "who": "naomi"
     },
     {
@@ -15,14 +15,15 @@
       "from": [10, 10],
       "to": [10, 58],
       "text": "“Surely we will return with you to your people.”",
-      "checked": false
+      "checked": true,
+      "label": "Ruth and Orpah"
     },
     {
       "id": "q3",
       "from": [11, 19],
       "to": [13, 192],
       "text": "“Return home, my daughters. Why would you go with me? Are there still sons in my womb to become your husbands? Return home, my daughters. Go on, for I am too old to have another husband. Even if I thought there was hope for me to have a husband tonight and to bear sons, would you wait for them to grow up? Would you refrain from having husbands? No, my daughters, it is much more bitter for me than for you, because the hand of the LORD has gone out against me.”",
-      "checked": false,
+      "checked": true,
       "who": "naomi"
     },
     {
@@ -30,21 +31,23 @@
       "from": [15, 0],
       "to": [15, 7],
       "text": "“Look,”",
-      "checked": false
+      "checked": true,
+      "who": "naomi"
     },
     {
       "id": "q5",
       "from": [15, 20],
       "to": [15, 104],
       "text": "“your sister-in-law has gone back to her people and her gods; follow her back home.”",
-      "checked": false
+      "checked": true,
+      "who": "naomi"
     },
     {
       "id": "q6",
       "from": [16, 18],
       "to": [17, 145],
       "text": "“Do not urge me to leave you or to turn from following you. For wherever you go, I will go, and wherever you live, I will live; your people will be my people, and your God will be my God. Where you die, I will die, and there I will be buried. May the LORD punish me, and ever so severely, if anything but death separates you and me.”",
-      "checked": false,
+      "checked": true,
       "who": "ruth"
     },
     {
@@ -52,21 +55,24 @@
       "from": [19, 167],
       "to": [19, 187],
       "text": "“Can this be Naomi?”",
-      "checked": false
+      "checked": true,
+      "label": "the women of Bethlehem"
     },
     {
       "id": "q8",
       "from": [20, 0],
       "to": [20, 23],
       "text": "“Do not call me Naomi,”",
-      "checked": false
+      "checked": true,
+      "who": "naomi"
     },
     {
       "id": "q9",
       "from": [20, 37],
       "to": [21, 158],
       "text": "“Call me Mara, because the Almighty has dealt quite bitterly with me. I went away full, but the LORD has brought me back empty. Why call me Naomi? After all, the LORD has testified against me, and the Almighty has afflicted me.”",
-      "checked": false
+      "checked": true,
+      "who": "naomi"
     }
   ]
 }

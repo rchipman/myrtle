@@ -4,17 +4,12 @@
   "quotes": [
     {
       "id": "q1",
-      "from": [1, 36],
-      "to": [1, 53],
-      "text": "“Do Not Destroy.”",
-      "checked": false
-    },
-    {
-      "id": "q2",
       "from": [11, 19],
       "to": [11, 108],
       "text": "“There is surely a reward for the righteous! There is surely a God who judges the earth!”",
-      "checked": false
+      "checked": true,
+      "label": "men",
+      "note": "What people will say when the wicked are judged."
     }
   ]
 }

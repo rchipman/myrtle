@@ -7,63 +7,71 @@
       "from": [5, 24],
       "to": [5, 143],
       "text": "“We will never find any charge against this Daniel unless we find something against him concerning the law of his God.”",
-      "checked": false
+      "checked": true,
+      "label": "the administrators and satraps"
     },
     {
       "id": "q2",
       "from": [6, 70],
       "to": [8, 171],
       "text": "“O King Darius, may you live forever! All the royal administrators, prefects, satraps, advisers, and governors have agreed that the king should establish an ordinance and enforce a decree that for thirty days anyone who petitions any god or man except you, O king, will be thrown into the den of lions. Therefore, O king, establish the decree and sign the document so that it cannot be changed—in accordance with the law of the Medes and Persians, which cannot be repealed.”",
-      "checked": false
+      "checked": true,
+      "label": "the administrators and satraps"
     },
     {
       "id": "q3",
       "from": [12, 62],
       "to": [12, 205],
       "text": "“Did you not sign a decree that for thirty days any man who petitions any god or man except you, O king, will be thrown into the den of lions?”",
-      "checked": false
+      "checked": true,
+      "label": "the administrators and satraps"
     },
     {
       "id": "q4",
       "from": [12, 224],
       "to": [12, 317],
       "text": "“According to the law of the Medes and Persians the order stands, and it cannot be repealed.”",
-      "checked": false
+      "checked": true,
+      "who": "darius-dan-5-31"
     },
     {
       "id": "q5",
       "from": [13, 25],
       "to": [13, 184],
       "text": "“Daniel, one of the exiles from Judah, shows no regard for you, O king, or for the decree that you have signed. He still makes his petition three times a day.”",
-      "checked": false
+      "checked": true,
+      "label": "the administrators and satraps"
     },
     {
       "id": "q6",
       "from": [15, 59],
       "to": [15, 183],
       "text": "“Remember, O king, that by the law of the Medes and Persians no decree or ordinance established by the king can be changed.”",
-      "checked": false
+      "checked": true,
+      "label": "the administrators and satraps"
     },
     {
       "id": "q7",
       "from": [16, 114],
       "to": [16, 170],
       "text": "“May your God, whom you serve continually, deliver you!”",
-      "checked": false
+      "checked": true,
+      "who": "darius-dan-5-31"
     },
     {
       "id": "q8",
       "from": [20, 61],
       "to": [20, 182],
       "text": "“O Daniel, servant of the living God, has your God, whom you serve continually, been able to deliver you from the lions?”",
-      "checked": false
+      "checked": true,
+      "who": "darius-dan-5-31"
     },
     {
       "id": "q9",
       "from": [21, 21],
       "to": [22, 164],
       "text": "“O king, may you live forever! My God sent His angel and shut the mouths of the lions. They have not hurt me, for I was found innocent in His sight, and I have done no wrong against you, O king.”",
-      "checked": false,
+      "checked": true,
       "who": "daniel"
     },
     {
@@ -71,7 +79,9 @@
       "from": [25, 87],
       "to": [27, 143],
       "text": "“May your prosperity abound. I hereby decree that in every part of my kingdom, men are to tremble in fear before the God of Daniel: For He is the living God, and He endures forever; His kingdom will never be destroyed, and His dominion will never end. He delivers and rescues; He performs signs and wonders in the heavens and on the earth, for He has rescued Daniel from the power of the lions.”",
-      "checked": false
+      "checked": true,
+      "who": "darius-dan-5-31",
+      "note": "A written decree sent to every nation."
     }
   ]
 }

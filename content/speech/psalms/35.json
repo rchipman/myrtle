@@ -7,42 +7,53 @@
       "from": [3, 64],
       "to": [3, 86],
       "text": "“I am your salvation.”",
-      "checked": false
+      "checked": true,
+      "who": "lord",
+      "note": "Words David asks the LORD to speak to his soul."
     },
     {
       "id": "q2",
       "from": [10, 27],
       "to": [10, 136],
       "text": "“Who is like You, O LORD, who delivers the afflicted from the aggressor, the poor and needy from the robber?”",
-      "checked": false
+      "checked": true,
+      "who": "david",
+      "note": "David’s bones, i.e. his whole self."
     },
     {
       "id": "q3",
       "from": [21, 25],
       "to": [21, 56],
       "text": "“Aha, aha! Our eyes have seen!”",
-      "checked": false
+      "checked": true,
+      "label": "David’s enemies"
     },
     {
       "id": "q4",
       "from": [25, 34],
       "to": [25, 61],
       "text": "“Aha, just what we wanted!”",
-      "checked": false
+      "checked": true,
+      "label": "David’s enemies",
+      "note": "Imagined words David prays they will not say."
     },
     {
       "id": "q5",
       "from": [25, 80],
       "to": [25, 107],
       "text": "“We have swallowed him up!”",
-      "checked": false
+      "checked": true,
+      "label": "David’s enemies",
+      "note": "Imagined words David prays they will not say."
     },
     {
       "id": "q6",
       "from": [27, 84],
       "to": [27, 147],
       "text": "“Exalted be the LORD who delights in His servant’s well-being.”",
-      "checked": false
+      "checked": true,
+      "label": "those who favor David",
+      "note": "Words David hopes they will always say."
     }
   ]
 }

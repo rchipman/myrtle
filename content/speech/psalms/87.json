@@ -7,36 +7,44 @@
       "from": [4, 0],
       "to": [4, 136],
       "text": "“I will mention Rahab and Babylon among those who know Me—along with Philistia, Tyre, and Cush—when I say, ‘This one was born in Zion.’”",
-      "checked": false
+      "checked": true,
+      "who": "lord",
+      "note": "God speaks in the first person (‘those who know Me’)."
     },
     {
       "id": "q2",
       "from": [4, 107],
       "to": [4, 135],
       "text": "‘This one was born in Zion.’",
-      "checked": false,
-      "within": "q1"
+      "checked": true,
+      "within": "q1",
+      "who": "lord"
     },
     {
       "id": "q3",
       "from": [5, 29],
       "to": [5, 116],
       "text": "“This one and that one were born in her, and the Most High Himself will establish her.”",
-      "checked": false
+      "checked": true,
+      "label": "people speaking of Zion",
+      "note": "Passive in the text: ‘it will be said’."
     },
     {
       "id": "q4",
       "from": [6, 53],
       "to": [6, 81],
       "text": "“This one was born in Zion.”",
-      "checked": false
+      "checked": true,
+      "who": "lord",
+      "note": "What the LORD writes in the register of the peoples."
     },
     {
       "id": "q5",
       "from": [7, 34],
       "to": [7, 69],
       "text": "“All my springs of joy are in You.”",
-      "checked": false
+      "checked": true,
+      "label": "singers and pipers"
     }
   ]
 }

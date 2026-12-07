@@ -7,21 +7,24 @@
       "from": [4, 8],
       "to": [4, 76],
       "text": "“O LORD, be gracious to me; heal me, for I have sinned against You.”",
-      "checked": false
+      "checked": true,
+      "who": "david"
     },
     {
       "id": "q2",
       "from": [5, 28],
       "to": [5, 64],
       "text": "“When will he die and be forgotten?”",
-      "checked": false
+      "checked": true,
+      "label": "David’s enemies"
     },
     {
       "id": "q3",
       "from": [8, 0],
       "to": [8, 83],
       "text": "“A vile disease has been poured into him; he will never get up from where he lies!”",
-      "checked": false
+      "checked": true,
+      "label": "those who hate David"
     }
   ]
 }

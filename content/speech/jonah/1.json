@@ -7,7 +7,7 @@
       "from": [2, 0],
       "to": [2, 110],
       "text": "“Get up! Go to the great city of Nineveh and preach against it, because its wickedness has come up before Me.”",
-      "checked": false,
+      "checked": true,
       "who": "lord"
     },
     {
@@ -15,42 +15,47 @@
       "from": [6, 37],
       "to": [6, 150],
       "text": "“How can you sleep? Get up and call upon your God. Perhaps this God will consider us, so that we may not perish.”",
-      "checked": false
+      "checked": true,
+      "label": "the captain"
     },
     {
       "id": "q3",
       "from": [7, 0],
       "to": [7, 7],
       "text": "“Come!”",
-      "checked": false
+      "checked": true,
+      "label": "the sailors"
     },
     {
       "id": "q4",
       "from": [7, 41],
       "to": [7, 125],
       "text": "“Let us cast lots to find out who is responsible for this calamity that is upon us.”",
-      "checked": false
+      "checked": true,
+      "label": "the sailors"
     },
     {
       "id": "q5",
       "from": [8, 0],
       "to": [8, 14],
       "text": "“Tell us now,”",
-      "checked": false
+      "checked": true,
+      "label": "the sailors"
     },
     {
       "id": "q6",
       "from": [8, 30],
       "to": [8, 184],
       "text": "“who is to blame for this calamity that is upon us? What is your occupation, and where have you come from? What is your country, and who are your people?”",
-      "checked": false
+      "checked": true,
+      "label": "the sailors"
     },
     {
       "id": "q7",
       "from": [9, 0],
       "to": [9, 16],
       "text": "“I am a Hebrew,”",
-      "checked": false,
+      "checked": true,
       "who": "jonah"
     },
     {
@@ -58,7 +63,7 @@
       "from": [9, 32],
       "to": [9, 112],
       "text": "“I worship the LORD, the God of the heavens, who made the sea and the dry land.”",
-      "checked": false,
+      "checked": true,
       "who": "jonah"
     },
     {
@@ -66,35 +71,40 @@
       "from": [10, 52],
       "to": [10, 73],
       "text": "“What have you done?”",
-      "checked": false
+      "checked": true,
+      "label": "the sailors"
     },
     {
       "id": "q10",
       "from": [11, 64],
       "to": [11, 113],
       "text": "“What must we do to you to calm this sea for us?”",
-      "checked": false
+      "checked": true,
+      "label": "the sailors"
     },
     {
       "id": "q11",
       "from": [12, 0],
       "to": [12, 13],
       "text": "“Pick me up,”",
-      "checked": false
+      "checked": true,
+      "who": "jonah"
     },
     {
       "id": "q12",
       "from": [12, 27],
       "to": [12, 161],
       "text": "“and cast me into the sea, so it may quiet down for you. For I know that I am to blame for this violent storm that has come upon you.”",
-      "checked": false
+      "checked": true,
+      "who": "jonah"
     },
     {
       "id": "q13",
       "from": [14, 31],
       "to": [14, 181],
       "text": "“Please, O LORD, do not let us perish on account of this man’s life! Do not charge us with innocent blood! For You, O LORD, have done as You pleased.”",
-      "checked": false
+      "checked": true,
+      "label": "the sailors"
     }
   ]
 }
