@@ -1524,3 +1524,16 @@ html .tr-pair[data-pick="KJV"] [data-tr="BSB"] {
   box-shadow: 0 0 0 0.2em color-mix(in srgb, var(--ink) 8%, transparent);
   border-radius: 0.15em;
 }
+
+/* the Bible reader's hint, opened from the (i) by the chapter title */
+.reading-hint-button {
+  anchor-name: --reading-hint;
+}
+.reading-hint {
+  position-anchor: --reading-hint;
+  inset: auto;
+  top: anchor(bottom);
+  left: anchor(left);
+  margin-top: 0.25rem;
+  position-try-fallbacks: flip-inline;
+}

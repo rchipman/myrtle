@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { ArrowLeft, ArrowRight } from "lucide-react";
+import { ArrowLeft, ArrowRight, Info } from "lucide-react";
 import {
   ChapterDone,
   type ArcMark,
@@ -182,11 +182,26 @@ export default async function Page({
           >
             {book.name}
           </Link>
-          <h1 className="mt-1 type-headline-l">{title}</h1>
-          <p className="mt-2 type-ui-caption text-ink-muted">
-            {SPEECH_LEGEND} Point at what someone says to see who says it; tap
-            an underlined name to see who or where it is.
-          </p>
+          <div className="mt-1 flex items-center gap-2">
+            <h1 className="type-headline-l">{title}</h1>
+            {/* how to read the page, folded into a small (i) (Rob: "maybe its just a small tooltip?") */}
+            <button
+              type="button"
+              popoverTarget="reading-hint"
+              aria-label="How to read this page"
+              className="reading-hint-button grid size-8 place-items-center rounded-full text-ink-muted hover:bg-ink/5 hover:text-ink focus-visible:outline-2 focus-visible:outline-focus"
+            >
+              <Info aria-hidden className="size-4" />
+            </button>
+            <p
+              id="reading-hint"
+              popover="auto"
+              className="reading-hint m-0 max-w-72 rounded-lg border border-rule bg-surface-raised px-3 py-2 type-ui-caption text-ink shadow-raised"
+            >
+              {SPEECH_LEGEND} Point at what someone says to see who says it. Tap
+              an underlined name to see who or where it is.
+            </p>
+          </div>
         </header>
         {TRANSLATIONS.map((t) => {
           const { blocks, views } = chapterView(t.id, book.osis, chapter);
