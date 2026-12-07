@@ -22,13 +22,7 @@ export default function Home() {
 
       <div className={cn("grid gap-(--space-5)", card && "lg:grid-cols-2")}>
         <PathCard />
-        {card && (
-          <DidYouKnowCard
-            facts={facts}
-            verses={verses}
-            className="self-start"
-          />
-        )}
+        {card && <DidYouKnowCard facts={facts} verses={verses} />}
       </div>
 
       <section

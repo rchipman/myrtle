@@ -123,7 +123,11 @@ export function DidYouKnowCard({
 
   if (!fact)
     return (
-      <aside aria-labelledby="dyk-verse" className={frame} {...hide}>
+      <aside
+        aria-labelledby="dyk-verse"
+        className={cn(frame, "justify-center")}
+        {...hide}
+      >
         <p className="flex items-center gap-(--space-1) type-ui-overline text-ink-muted">
           <BookOpen aria-hidden className="size-3.5" />
           Verse for today
@@ -148,18 +152,19 @@ export function DidYouKnowCard({
   const [fx, fy] = fact.image.focus ?? [0.5, 0.5];
   return (
     <aside aria-labelledby={`dyk-${fact.id}`} className={frame} {...hide}>
-      <figure className="-mx-(--space-2) -mt-(--space-2) mb-(--space-4)">
-        <div className="relative aspect-[16/9] overflow-hidden rounded-lg bg-surface-sunken">
+      {/* The same band as the path card beside it, so the two sit level. */}
+      <figure className="-mx-2 -mt-2">
+        <div className="relative aspect-[3/1] w-full overflow-hidden rounded-lg bg-surface-sunken">
           <Image
             src={fact.image.src}
             alt={fact.image.alt}
             fill
-            sizes="(min-width: 1024px) 560px, 100vw"
+            sizes="(min-width: 64rem) 36rem, 100vw"
             style={{ objectPosition: `${fx * 100}% ${fy * 100}%` }}
             className="object-cover"
           />
         </div>
-        <figcaption className="pt-1.5 type-ui-caption text-ink-muted">
+        <figcaption className="mt-1 text-center font-ui text-xs text-ink-muted">
           <a
             href={fact.image.sourceUrl}
             rel="noopener noreferrer"
@@ -167,8 +172,8 @@ export function DidYouKnowCard({
             className="underline decoration-rule underline-offset-2 hover:decoration-ink"
           >
             {fact.image.title}
-          </a>
-          . {fact.image.credit}
+          </a>{" "}
+          · {fact.image.credit}
         </figcaption>
       </figure>
       <button
@@ -179,11 +184,11 @@ export function DidYouKnowCard({
       >
         <X aria-hidden className="size-4" />
       </button>
-      <p className="flex items-center gap-(--space-1) type-ui-overline text-ink-muted">
+      <p className="mt-(--space-3) flex items-center gap-(--space-1) type-ui-overline text-ink-muted">
         <Lightbulb aria-hidden className="size-3.5" />
         Did you know?
       </p>
-      <h2 id={`dyk-${fact.id}`} className="mt-(--space-2) type-headline-s">
+      <h2 id={`dyk-${fact.id}`} className="mt-(--space-1) type-headline-s">
         {fact.title}
       </h2>
       <p className="mt-(--space-3) type-body-reading">{fact.text}</p>
