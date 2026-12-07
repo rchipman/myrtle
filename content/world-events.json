@@ -1,0 +1,1755 @@
+{
+  "$comment": "World events for the date card (\"Around the same time\") and the Worlds. BC years are negative. See WorldEvent in src/lib/content/schema.ts.",
+  "events": [
+    {
+      "id": "great-pyramid-of-giza",
+      "title": "Egypt builds the Great Pyramid",
+      "year": {
+        "from": -2600,
+        "to": -2600,
+        "certainty": "consensus",
+        "sources": ["wikipedia-great-pyramid-of-giza"]
+      },
+      "about": true,
+      "region": "Egypt",
+      "location": {
+        "place": "Giza, near Cairo",
+        "lat": 29.98,
+        "lon": 31.13,
+        "confidence": "certain"
+      },
+      "claim": {
+        "text": "Egyptian workers build the Great Pyramid of Giza as a tomb for the pharaoh Khufu, and it stays the tallest human-made structure for thousands of years.",
+        "certainty": "consensus",
+        "sources": ["wikipedia-great-pyramid-of-giza"]
+      },
+      "detail": "The Great Pyramid was built as the tomb of Khufu, a king of Egypt's Fourth Dynasty, over a period of about 26 years. It first stood about 146 meters tall. Most of its white limestone casing was later removed, so it is shorter today. It remained the tallest human-made structure in the world for more than 3,700 years.",
+      "status": "draft"
+    },
+    {
+      "id": "stonehenge-sarsens",
+      "title": "Britons raise Stonehenge's great sarsen circle",
+      "year": {
+        "from": -2600,
+        "to": -2400,
+        "certainty": "consensus",
+        "sources": ["wikipedia-stonehenge"]
+      },
+      "about": true,
+      "region": "Britain",
+      "location": {
+        "place": "Stonehenge, Wiltshire",
+        "lat": 51.18,
+        "lon": -1.83,
+        "confidence": "certain"
+      },
+      "claim": {
+        "text": "In southern Britain, people raise the huge sarsen stones of Stonehenge, hauled from about 16 miles away in Wiltshire.",
+        "certainty": "consensus",
+        "sources": ["wikipedia-stonehenge"]
+      },
+      "detail": "The famous circle of large sarsen stones was put in place at Stonehenge in southern England. A 2020 study matched the sarsens to stone from West Woods, about 16 miles north. Smaller bluestones at the site most likely came from the Preseli Hills in Wales, about 140 miles away.",
+      "status": "draft"
+    },
+    {
+      "id": "mohenjo-daro",
+      "title": "Mohenjo-daro thrives in the Indus Valley",
+      "year": {
+        "from": -2500,
+        "to": -1700,
+        "certainty": "consensus",
+        "sources": ["wikipedia-mohenjo-daro"]
+      },
+      "about": true,
+      "region": "Pakistan",
+      "location": {
+        "place": "Mohenjo-daro, Sindh",
+        "lat": 27.33,
+        "lon": 68.14,
+        "confidence": "certain"
+      },
+      "claim": {
+        "text": "The planned city of Mohenjo-daro, with covered street drains, hundreds of wells, and a large brick pool called the Great Bath, thrives in the Indus Valley.",
+        "certainty": "consensus",
+        "sources": ["wikipedia-mohenjo-daro"]
+      },
+      "detail": "Mohenjo-daro was built around 2500 BC as one of the great cities of the Indus civilisation. Wastewater ran into covered drains along the streets, and the city had over 700 wells. Its Great Bath, a waterproofed brick pool, may have been used for religious washing. The city was abandoned by about 1700 BC as the Indus civilisation declined.",
+      "status": "draft"
+    },
+    {
+      "id": "sargon-of-akkad",
+      "title": "Sargon founds the Akkadian Empire",
+      "year": {
+        "from": -2334,
+        "to": -2279,
+        "certainty": "debated",
+        "sources": ["wikipedia-sargon-of-akkad"]
+      },
+      "about": true,
+      "region": "Mesopotamia (Iraq)",
+      "location": {
+        "place": "Akkad, central Mesopotamia",
+        "lat": 33.1,
+        "lon": 44.1,
+        "confidence": "approximate"
+      },
+      "claim": {
+        "text": "Sargon of Akkad conquers the cities of Mesopotamia and founds the Akkadian Empire, which some historians call one of the first empires in history.",
+        "certainty": "consensus",
+        "sources": ["wikipedia-sargon-of-akkad"]
+      },
+      "detail": "Sargon ruled Akkad and founded the Akkadian Empire, also called the Sargonic empire after him. He is sometimes called the first ruler of an empire in recorded history. Some historians are more careful and call his realm an imperial project still under way. His successors kept the empire going for at least a century.",
+      "status": "draft"
+    },
+    {
+      "id": "knossos-palace",
+      "title": "Minoans build the palace of Knossos",
+      "year": {
+        "from": -1900,
+        "to": -1900,
+        "certainty": "consensus",
+        "sources": ["wikipedia-knossos"]
+      },
+      "about": true,
+      "region": "Crete (Greece)",
+      "location": {
+        "place": "Knossos, near Heraklion, Crete",
+        "lat": 35.3,
+        "lon": 25.16,
+        "confidence": "certain"
+      },
+      "claim": {
+        "text": "On the island of Crete, the Minoans build the first palace at Knossos, whose maze of rooms later Greeks may have remembered as the Labyrinth.",
+        "certainty": "consensus",
+        "sources": ["wikipedia-knossos"]
+      },
+      "detail": "Knossos was the largest and best-known center of the Minoan civilisation on Crete. Its first palace was built on a hill that people had already lived on for thousands of years. In later Greek legend, the palace's complex plan was remembered as the Labyrinth, the maze that held the half-bull Minotaur.",
+      "status": "draft"
+    },
+    {
+      "id": "code-of-hammurabi",
+      "title": "Hammurabi of Babylon sets down his laws",
+      "year": {
+        "from": -1753,
+        "to": -1753,
+        "certainty": "consensus",
+        "sources": ["wikipedia-code-of-hammurabi"]
+      },
+      "about": true,
+      "region": "Mesopotamia (Iraq)",
+      "location": {
+        "place": "Babylon",
+        "lat": 32.54,
+        "lon": 44.42,
+        "confidence": "certain"
+      },
+      "claim": {
+        "text": "King Hammurabi of Babylon has hundreds of laws carved in cuneiform on a tall basalt stone, one of the best-known law codes of the ancient world.",
+        "certainty": "consensus",
+        "sources": ["wikipedia-code-of-hammurabi"]
+      },
+      "detail": "The main copy of the Code of Hammurabi is carved on a basalt stele about 2.25 meters tall. It holds about 4,130 lines of cuneiform writing, and most of that space is given to laws. The stele was found at Susa in present-day Iran. Today it is in the Louvre Museum in Paris.",
+      "status": "draft"
+    },
+    {
+      "id": "thera-eruption",
+      "title": "A huge volcano erupts on Thera",
+      "year": {
+        "from": -1600,
+        "to": -1600,
+        "certainty": "debated",
+        "sources": ["wikipedia-minoan-eruption"]
+      },
+      "about": true,
+      "region": "Greece (Santorini)",
+      "location": {
+        "place": "Thera (Santorini)",
+        "lat": 36.4,
+        "lon": 25.4,
+        "confidence": "certain"
+      },
+      "claim": {
+        "text": "A massive volcanic eruption on the Greek island of Thera buries the town of Akrotiri in ash, though experts still debate its exact date.",
+        "certainty": "consensus",
+        "sources": ["wikipedia-minoan-eruption"]
+      },
+      "detail": "The eruption on Thera, now called Santorini, was one of the largest volcanic events in human history. It buried the Minoan town of Akrotiri under pumice and ash. Earthquakes and tsunamis also struck nearby islands and the coast of Crete. Archaeologists and volcanologists have argued about its exact date for decades.",
+      "status": "draft"
+    },
+    {
+      "id": "rigveda",
+      "title": "India's Rigveda hymns are composed",
+      "year": {
+        "from": -1500,
+        "to": -1000,
+        "certainty": "debated",
+        "sources": ["wikipedia-rigveda"]
+      },
+      "about": true,
+      "region": "India",
+      "location": {
+        "place": "Punjab region, northwest India",
+        "lat": 31.0,
+        "lon": 75.0,
+        "confidence": "approximate"
+      },
+      "claim": {
+        "text": "In northwest India, poets compose the Rigveda, more than a thousand hymns in Vedic Sanskrit that were passed down by memory for centuries.",
+        "certainty": "consensus",
+        "sources": ["wikipedia-rigveda"]
+      },
+      "detail": "The Rigveda is the oldest known text in Vedic Sanskrit, an early Indo-Aryan language. It has 1,028 hymns in ten books, with about 10,600 verses. Most scholars date its core to roughly 1500 to 1000 BC, though the dating is still argued. It was passed down by careful memorization for well over a thousand years before being written down.",
+      "status": "draft"
+    },
+    {
+      "id": "hatshepsut",
+      "title": "Hatshepsut rules Egypt as pharaoh",
+      "year": {
+        "from": -1479,
+        "to": -1458,
+        "certainty": "consensus",
+        "sources": ["wikipedia-hatshepsut"]
+      },
+      "about": true,
+      "region": "Egypt",
+      "location": {
+        "place": "Deir el-Bahari, Luxor",
+        "lat": 25.74,
+        "lon": 32.61,
+        "confidence": "certain"
+      },
+      "claim": {
+        "text": "Hatshepsut rules Egypt as a female pharaoh, sends a trading voyage to the land of Punt, and builds a grand temple at Deir el-Bahari.",
+        "certainty": "consensus",
+        "sources": ["wikipedia-hatshepsut"]
+      },
+      "detail": "Hatshepsut ruled for about 22 years, first as regent and then as pharaoh in her own right. She wore traditional royal regalia, including the false beard, to show she was king. Her expedition to Punt brought back live myrrh trees and frankincense. Her mortuary temple at Deir el-Bahari is considered the masterpiece of her building program.",
+      "status": "draft"
+    },
+    {
+      "id": "olmec-san-lorenzo",
+      "title": "Olmecs carve giant heads at San Lorenzo",
+      "year": {
+        "from": -1400,
+        "to": -900,
+        "certainty": "consensus",
+        "sources": ["wikipedia-san-lorenzo-tenochtitlan"]
+      },
+      "about": true,
+      "region": "Mexico",
+      "location": {
+        "place": "San Lorenzo, Veracruz",
+        "lat": 17.75,
+        "lon": -94.76,
+        "confidence": "certain"
+      },
+      "claim": {
+        "text": "In what is now southern Mexico, the Olmec center of San Lorenzo becomes the largest city in Mesoamerica, known for its colossal carved stone heads.",
+        "certainty": "consensus",
+        "sources": ["wikipedia-san-lorenzo-tenochtitlan"]
+      },
+      "detail": "San Lorenzo was the major center of Olmec culture and reached its peak power between about 1400 and 1000 BC. It was the largest city in Mesoamerica until La Venta began to overtake it. The site is best known for its colossal stone heads, the largest weighing about 28 tons. By 800 BC few or no people lived there.",
+      "status": "draft"
+    },
+    {
+      "id": "akhenaten-amarna",
+      "title": "Akhenaten builds a new capital for the sun god",
+      "year": {
+        "from": -1353,
+        "to": -1336,
+        "certainty": "consensus",
+        "sources": ["wikipedia-akhenaten"]
+      },
+      "about": true,
+      "region": "Egypt",
+      "location": {
+        "place": "Amarna, Egypt",
+        "lat": 27.65,
+        "lon": 30.9,
+        "confidence": "certain"
+      },
+      "claim": {
+        "text": "Pharaoh Akhenaten turns Egypt toward worship of the Aten, the sun disc, and builds a new capital city at the place now called Amarna.",
+        "certainty": "consensus",
+        "sources": ["wikipedia-akhenaten"]
+      },
+      "detail": "Akhenaten, born Amenhotep IV, set aside Egypt's traditional gods and promoted the worship of the Aten, the sun disc. He founded a new city, Akhetaten, now called Amarna, on empty land beside the Nile. After his death the old religion returned, his monuments were taken down, and his name was left out of later king lists.",
+      "status": "draft"
+    },
+    {
+      "id": "tutankhamun",
+      "title": "Boy king Tutankhamun rules Egypt",
+      "year": {
+        "from": -1332,
+        "to": -1323,
+        "certainty": "consensus",
+        "sources": ["wikipedia-tutankhamun"]
+      },
+      "about": true,
+      "region": "Egypt",
+      "location": {
+        "place": "Valley of the Kings, Luxor",
+        "lat": 25.74,
+        "lon": 32.6,
+        "confidence": "certain"
+      },
+      "claim": {
+        "text": "Tutankhamun becomes pharaoh as a child of about eight or nine and dies around age nineteen, leaving a tomb found largely intact in modern times.",
+        "certainty": "consensus",
+        "sources": ["wikipedia-tutankhamun"]
+      },
+      "detail": "Tutankhamun took the throne at about eight or nine and reigned for around nine years. Early in his reign he changed his name from Tutankhaten as Egypt returned to its old gods. His tomb was found in 1922 by a team led by Howard Carter. It had been robbed in ancient times but still held much of its contents, including his mummy.",
+      "status": "draft"
+    },
+    {
+      "id": "battle-of-kadesh",
+      "title": "Egypt and the Hittites clash at Kadesh",
+      "year": {
+        "from": -1274,
+        "to": -1274,
+        "certainty": "consensus",
+        "sources": ["wikipedia-battle-of-kadesh"]
+      },
+      "about": true,
+      "region": "Syria",
+      "location": {
+        "place": "Kadesh, near Homs, Syria",
+        "lat": 34.56,
+        "lon": 36.52,
+        "confidence": "certain"
+      },
+      "claim": {
+        "text": "Ramesses II of Egypt fights the Hittite king Muwatalli II at Kadesh in Syria, in one of history's largest chariot battles, which ended without a clear winner.",
+        "certainty": "consensus",
+        "sources": ["wikipedia-battle-of-kadesh"]
+      },
+      "detail": "The battle was fought between the armies of Ramesses II of Egypt and Muwatalli II of the Hittite Empire. About 5,000 to 6,000 chariots may have taken part. Ramesses claimed victory, but Hittite records describe his withdrawal as a defeat. Modern historians generally call it a draw, since the Hittites kept the land they were fighting over.",
+      "status": "draft"
+    },
+    {
+      "id": "egyptian-hittite-peace-treaty",
+      "title": "Egypt and the Hittites sign a peace treaty",
+      "year": {
+        "from": -1259,
+        "to": -1259,
+        "certainty": "consensus",
+        "sources": ["wikipedia-egyptian-hittite-peace-treaty"]
+      },
+      "about": true,
+      "region": "Turkey (Hittites)",
+      "location": {
+        "place": "Hattusa, near Boğazkale, Turkey",
+        "lat": 40.02,
+        "lon": 34.62,
+        "confidence": "certain"
+      },
+      "claim": {
+        "text": "Ramesses II and the Hittite king Hattusili III make peace in the oldest known surviving peace treaty, with copies kept by both sides.",
+        "certainty": "consensus",
+        "sources": ["wikipedia-egyptian-hittite-peace-treaty"]
+      },
+      "detail": "The treaty was agreed between Ramesses II of Egypt and Hattusili III of the Hittite Empire. It is the only ancient Near Eastern treaty for which both sides' versions have survived. The Egyptian version is carved on temple walls at Karnak and the Ramesseum in Thebes. The Hittite version is on clay tablets found at their capital, Hattusa.",
+      "status": "draft"
+    },
+    {
+      "id": "lion-gate-mycenae",
+      "title": "Mycenae builds its Lion Gate",
+      "year": {
+        "from": -1250,
+        "to": -1250,
+        "certainty": "consensus",
+        "sources": ["wikipedia-lion-gate"]
+      },
+      "about": true,
+      "region": "Greece",
+      "location": {
+        "place": "Mycenae, Argolis",
+        "lat": 37.73,
+        "lon": 22.76,
+        "confidence": "certain"
+      },
+      "claim": {
+        "text": "The Mycenaean Greeks build the Lion Gate at Mycenae, its entrance crowned with two carved lionesses, the largest surviving Bronze Age sculpture in the Aegean.",
+        "certainty": "consensus",
+        "sources": ["wikipedia-lion-gate"]
+      },
+      "detail": "The Lion Gate was the main entrance to the Bronze Age citadel of Mycenae in southern Greece. Above its lintel, two lionesses stand facing each other on either side of a central pillar. Their heads are now missing. It is the only surviving large piece of Mycenaean sculpture.",
+      "status": "draft"
+    },
+    {
+      "id": "shang-oracle-bones",
+      "title": "Shang kings ask questions on oracle bones",
+      "year": {
+        "from": -1250,
+        "to": -1046,
+        "certainty": "consensus",
+        "sources": ["wikipedia-oracle-bone"]
+      },
+      "about": true,
+      "region": "China",
+      "location": {
+        "place": "Yinxu, Anyang",
+        "lat": 36.13,
+        "lon": 114.31,
+        "confidence": "certain"
+      },
+      "claim": {
+        "text": "In China, Shang dynasty diviners carve questions on turtle shells and ox bones, then read heat cracks for answers, leaving China's earliest large body of writing.",
+        "certainty": "consensus",
+        "sources": ["wikipedia-oracle-bone"]
+      },
+      "detail": "Most inscribed oracle bones were found at Yinxu in modern Anyang and come from the reigns of the last nine Shang kings. Diviners carved a question, heated the bone until it cracked, and read the cracks. Questions covered weather, harvests, illness, war, and the royal family. Reading these bones confirmed that the Shang dynasty really existed.",
+      "status": "draft"
+    },
+    {
+      "id": "late-bronze-age-collapse",
+      "title": "Bronze Age kingdoms collapse across the Mediterranean",
+      "year": {
+        "from": -1200,
+        "to": -1150,
+        "certainty": "debated",
+        "sources": ["wikipedia-late-bronze-age-collapse"]
+      },
+      "about": true,
+      "region": "Eastern Mediterranean",
+      "location": {
+        "place": "Ugarit, Syria",
+        "lat": 35.6,
+        "lon": 35.78,
+        "confidence": "approximate"
+      },
+      "claim": {
+        "text": "Across the eastern Mediterranean, the Hittite Empire and Mycenaean Greece fall apart, and historians still debate whether drought, war, raiders, or other causes were to blame.",
+        "certainty": "consensus",
+        "sources": ["wikipedia-late-bronze-age-collapse"]
+      },
+      "detail": "Around 1200 BC many cities and kingdoms of the eastern Mediterranean were destroyed or abandoned. The Hittite Empire broke up, Mycenaean palaces burned, and the city of Ugarit was destroyed. Egypt and Assyria survived in weakened forms. Proposed causes include drought, warfare, disease, and raiders called the Sea Peoples, and scholars have not agreed on one answer.",
+      "status": "draft"
+    },
+    {
+      "id": "chavin-de-huantar",
+      "title": "Chavín de Huántar rises in the Andes",
+      "year": {
+        "from": -1200,
+        "to": -500,
+        "certainty": "consensus",
+        "sources": ["wikipedia-chavin-de-huantar"]
+      },
+      "about": true,
+      "region": "Peru",
+      "location": {
+        "place": "Chavín de Huántar, Áncash",
+        "lat": 9.59,
+        "lon": -77.18,
+        "confidence": "certain"
+      },
+      "claim": {
+        "text": "High in the Andes of Peru, people build Chavín de Huántar, a temple center with a sunken circular plaza where pilgrims came to worship and consult an oracle.",
+        "certainty": "consensus",
+        "sources": ["wikipedia-chavin-de-huantar"]
+      },
+      "detail": "Chavín de Huántar sits about 3,180 meters high in the Andes, north of Lima. Building began before 1200 BC, and most major work was done by about 750 BC. People came from far away to take part in rituals and consult an oracle. Its carved stone figure called the Lanzón, with a cat-like head, is thought to show a supreme god.",
+      "status": "draft"
+    },
+    {
+      "id": "phoenician-alphabet",
+      "title": "Phoenicians spread a 22-letter alphabet",
+      "year": {
+        "from": -1050,
+        "to": -1000,
+        "certainty": "debated",
+        "sources": ["wikipedia-phoenician-alphabet"]
+      },
+      "about": true,
+      "region": "Lebanon (Phoenicia)",
+      "location": {
+        "place": "Byblos, Lebanon",
+        "lat": 34.12,
+        "lon": 35.65,
+        "confidence": "certain"
+      },
+      "claim": {
+        "text": "Phoenician traders write with an alphabet of 22 letters for consonants, which the Greeks later borrowed and which led to the Latin letters used today.",
+        "certainty": "consensus",
+        "sources": ["wikipedia-phoenician-alphabet"]
+      },
+      "detail": "The Phoenician alphabet had 22 letters and wrote only consonants, leaving most vowels for the reader to supply. Its oldest securely dated inscriptions come from the 10th century BC. The Greek alphabet grew directly from it. The Latin alphabet came later, through an early form of Greek writing used in Italy.",
+      "status": "draft"
+    },
+    {
+      "id": "zhou-dynasty-begins",
+      "title": "The Zhou overthrow the Shang in China",
+      "year": {
+        "from": -1046,
+        "to": -1046,
+        "certainty": "debated",
+        "sources": ["wikipedia-zhou-dynasty"]
+      },
+      "about": true,
+      "region": "China",
+      "location": {
+        "place": "Muye, Henan",
+        "lat": 35.3,
+        "lon": 113.9,
+        "confidence": "approximate"
+      },
+      "claim": {
+        "text": "King Wu of Zhou defeats the last Shang king at the Battle of Muye, starting the longest-ruling dynasty in Chinese history, though the exact date is debated.",
+        "certainty": "consensus",
+        "sources": ["wikipedia-zhou-dynasty"]
+      },
+      "detail": "King Wu and his ally Jiang Ziya defeated Di Xin, the last Shang king, at the Battle of Muye. The Zhou said Heaven had passed the right to rule to them because the Shang had become corrupt, an idea called the Mandate of Heaven. The dynasty lasted about 790 years, the longest of any in Chinese history. Some historians date the conquest anywhere from 1122 to 1027 BC.",
+      "status": "draft"
+    },
+    {
+      "id": "nok-culture",
+      "title": "Nok artists of Nigeria shape terracotta figures",
+      "year": {
+        "from": -900,
+        "to": -300,
+        "certainty": "debated",
+        "sources": ["wikipedia-nok-culture"]
+      },
+      "about": true,
+      "region": "Nigeria",
+      "location": {
+        "place": "Nok, Kaduna State",
+        "lat": 9.5,
+        "lon": 8.0,
+        "confidence": "approximate"
+      },
+      "claim": {
+        "text": "In central Nigeria, the Nok culture makes hollow, nearly life-sized clay figures and, archaeologists think, some of West Africa's earliest iron smelting.",
+        "certainty": "consensus",
+        "sources": ["wikipedia-nok-culture"]
+      },
+      "detail": "The Nok culture is named after the village of Nok in central Nigeria. Its earliest terracotta sculptures may date from around 900 BC, and they are hollow, coil-built heads and bodies. Nobody knows for sure what they were used for. Iron working may have developed among the Nok between about 750 and 550 BC.",
+      "status": "draft"
+    },
+    {
+      "id": "first-olympic-games",
+      "title": "Greeks hold the first Olympic Games",
+      "year": {
+        "from": -776,
+        "to": -776,
+        "certainty": "tradition",
+        "sources": ["wikipedia-ancient-olympic-games"]
+      },
+      "about": true,
+      "region": "Greece",
+      "location": {
+        "place": "Olympia, Peloponnese",
+        "lat": 37.64,
+        "lon": 21.63,
+        "confidence": "certain"
+      },
+      "claim": {
+        "text": "According to tradition, the Greeks hold the first Olympic Games at Olympia in honor of Zeus, with a single footrace won by Coroebus of Elis.",
+        "certainty": "consensus",
+        "sources": ["wikipedia-ancient-olympic-games"]
+      },
+      "detail": "The ancient Olympic Games were held at Olympia to honor Zeus. At first the only event was the stadion, a sprint of about 190 meters. Coroebus of Elis is traditionally named the first champion. The games came every fourth year, a span called an Olympiad.",
+      "status": "draft"
+    },
+    {
+      "id": "founding-of-rome",
+      "title": "Rome is founded, by tradition",
+      "year": {
+        "from": -753,
+        "to": -753,
+        "certainty": "tradition",
+        "sources": ["wikipedia-founding-of-rome"]
+      },
+      "about": true,
+      "region": "Rome",
+      "location": {
+        "place": "Palatine Hill, Rome",
+        "lat": 41.89,
+        "lon": 12.49,
+        "confidence": "certain"
+      },
+      "claim": {
+        "text": "Roman tradition says Romulus founded Rome on the Palatine Hill, though historians think the city grew slowly from earlier hilltop villages.",
+        "certainty": "consensus",
+        "sources": ["wikipedia-founding-of-rome"]
+      },
+      "detail": "In the legend, the twins Romulus and Remus were raised by a she-wolf, and Romulus founded Rome after a quarrel in which Remus died. The date of 753 BC comes from a later Roman calculation. Archaeology shows huts on the Palatine Hill from the 9th or 8th century BC. Rome grew gradually into a unified city by about 600 BC.",
+      "status": "draft"
+    },
+    {
+      "id": "homer-iliad-odyssey",
+      "title": "Greek poets shape the Iliad and Odyssey",
+      "year": {
+        "from": -750,
+        "to": -650,
+        "certainty": "debated",
+        "sources": ["wikipedia-homer"]
+      },
+      "about": true,
+      "region": "Greece",
+      "location": {
+        "place": "Ionia, western Turkey",
+        "lat": 38.4,
+        "lon": 27.1,
+        "confidence": "approximate"
+      },
+      "claim": {
+        "text": "The Iliad and the Odyssey, epic poems credited to Homer, take shape in Greece, though scholars still debate who Homer was and when they were written.",
+        "certainty": "consensus",
+        "sources": ["wikipedia-homer"]
+      },
+      "detail": "The Iliad and the Odyssey are thought to have been composed around the late eighth or early seventh century BC. They were written down at some point between the eighth and sixth centuries BC. Scholars generally think the two poems had different authors who drew on older spoken traditions. Who Homer really was remains a mystery.",
+      "status": "draft"
+    },
+    {
+      "id": "piye-kush-conquers-egypt",
+      "title": "King Piye of Kush conquers Egypt",
+      "year": {
+        "from": -744,
+        "to": -714,
+        "certainty": "consensus",
+        "sources": ["wikipedia-piye"]
+      },
+      "about": true,
+      "region": "Sudan (Kush)",
+      "location": {
+        "place": "Napata, Sudan",
+        "lat": 18.54,
+        "lon": 31.83,
+        "confidence": "certain"
+      },
+      "claim": {
+        "text": "Piye, king of Kush in what is now Sudan, marches north from his capital at Napata and takes control of Egypt, founding a new dynasty.",
+        "certainty": "consensus",
+        "sources": ["wikipedia-piye"]
+      },
+      "detail": "Piye ruled from the city of Napata, deep in Nubia in modern Sudan. In the twentieth year of his reign he gathered an army to invade Middle and Lower Egypt. He founded Egypt's Twenty-fifth Dynasty, a line of kings from Kush.",
+      "status": "draft"
+    },
+    {
+      "id": "library-of-ashurbanipal",
+      "title": "Ashurbanipal gathers a great library at Nineveh",
+      "year": {
+        "from": -668,
+        "to": -627,
+        "certainty": "consensus",
+        "sources": ["wikipedia-library-of-ashurbanipal"]
+      },
+      "about": true,
+      "region": "Assyria (Iraq)",
+      "location": {
+        "place": "Nineveh, near Mosul",
+        "lat": 36.36,
+        "lon": 43.15,
+        "confidence": "certain"
+      },
+      "claim": {
+        "text": "Assyrian king Ashurbanipal collects tens of thousands of clay tablets at Nineveh, including a copy of the Epic of Gilgamesh.",
+        "certainty": "consensus",
+        "sources": ["wikipedia-library-of-ashurbanipal"]
+      },
+      "detail": "The library was gathered at Nineveh, the capital of Assyria, during Ashurbanipal's reign. It held over 30,000 cuneiform tablets and fragments. Among them was a copy of the Epic of Gilgamesh, including its flood story. Most of the tablets were found in the 1850s and are now in the British Museum in London.",
+      "status": "draft"
+    },
+    {
+      "id": "solon-reforms",
+      "title": "Solon reforms the laws of Athens",
+      "year": {
+        "from": -594,
+        "to": -594,
+        "certainty": "consensus",
+        "sources": ["wikipedia-solon"]
+      },
+      "about": true,
+      "region": "Greece",
+      "location": {
+        "place": "Athens",
+        "lat": 37.97,
+        "lon": 23.73,
+        "confidence": "certain"
+      },
+      "claim": {
+        "text": "Solon, chosen as chief magistrate of Athens, cancels debts, frees Athenians enslaved for debt, and replaces most of Draco's harsh laws.",
+        "certainty": "consensus",
+        "sources": ["wikipedia-solon"]
+      },
+      "detail": "Solon was elected archon, the chief magistrate of Athens. His cancellation of debts was later celebrated as the shaking off of burdens. He banned using a person's own body as security for a loan and freed Athenians who had been enslaved for debt. He also repealed nearly all of Draco's laws except those on murder.",
+      "status": "draft"
+    },
+    {
+      "id": "the-buddha",
+      "title": "The Buddha teaches in northern India",
+      "year": {
+        "from": -563,
+        "to": -400,
+        "certainty": "debated",
+        "sources": ["wikipedia-the-buddha"]
+      },
+      "about": true,
+      "region": "India and Nepal",
+      "location": {
+        "place": "Bodh Gaya, Bihar",
+        "lat": 24.7,
+        "lon": 84.99,
+        "confidence": "approximate"
+      },
+      "claim": {
+        "text": "Siddhartha Gautama, the Buddha, teaches in northern India and founds a community of monks, though historians still debate exactly when he lived.",
+        "certainty": "consensus",
+        "sources": ["wikipedia-the-buddha"]
+      },
+      "detail": "Buddhist tradition says the Buddha was born at Lumbini, in present-day Nepal. After his awakening at Bodh Gaya, he wandered the Ganges plain teaching and building a monastic order. His dates are debated, and some scholars now place his death around 400 BC. Older estimates put his life about 80 years earlier.",
+      "status": "draft"
+    },
+    {
+      "id": "confucius",
+      "title": "Confucius teaches in the state of Lu",
+      "year": {
+        "from": -551,
+        "to": -479,
+        "certainty": "consensus",
+        "sources": ["wikipedia-confucius"]
+      },
+      "about": true,
+      "region": "China",
+      "location": {
+        "place": "Qufu, Shandong",
+        "lat": 35.6,
+        "lon": 116.99,
+        "confidence": "certain"
+      },
+      "claim": {
+        "text": "In the Chinese state of Lu, Confucius teaches respect for family, good character, and leading by example, ideas his followers later gathered in the Analects.",
+        "certainty": "consensus",
+        "sources": ["wikipedia-confucius"]
+      },
+      "detail": "Confucius was born in the state of Lu, in what is now Qufu in eastern China. He served in its government, left in self-exile when his reforms failed, and returned late in life. He taught that good government rests on moral example rather than punishment. His followers collected his sayings in the Analects many years after his death.",
+      "status": "draft"
+    },
+    {
+      "id": "persepolis",
+      "title": "Darius begins building Persepolis",
+      "year": {
+        "from": -519,
+        "to": -515,
+        "certainty": "consensus",
+        "sources": ["wikipedia-persepolis"]
+      },
+      "about": true,
+      "region": "Persia (Iran)",
+      "location": {
+        "place": "Persepolis, Fars",
+        "lat": 29.93,
+        "lon": 52.89,
+        "confidence": "certain"
+      },
+      "claim": {
+        "text": "Persian king Darius I begins building Persepolis, a great terrace of palaces that became the ceremonial capital of the Persian Empire.",
+        "certainty": "consensus",
+        "sources": ["wikipedia-persepolis"]
+      },
+      "detail": "Work on a broad stairway at Persepolis began around 519 BC, and its earliest remains date to 515 BC. Darius I is credited with building the terrace and palaces. Persepolis served as the ceremonial capital of the Achaemenid Persian Empire. Alexander the Great's army took it in 330 BC, and fire soon destroyed its wooden parts.",
+      "status": "draft"
+    },
+    {
+      "id": "roman-republic-founded",
+      "title": "Rome drives out its last king",
+      "year": {
+        "from": -509,
+        "to": -509,
+        "certainty": "tradition",
+        "sources": ["wikipedia-roman-republic"]
+      },
+      "about": true,
+      "region": "Rome",
+      "location": {
+        "place": "Rome",
+        "lat": 41.89,
+        "lon": 12.49,
+        "confidence": "certain"
+      },
+      "claim": {
+        "text": "By Roman tradition, Rome expels its last king, Tarquin the Proud, and becomes a republic led by two consuls elected each year.",
+        "certainty": "consensus",
+        "sources": ["wikipedia-roman-republic"]
+      },
+      "detail": "Roman tradition says the last king, Tarquin the Proud, was driven out after his son attacked a noblewoman named Lucretia. The king's powers passed to two consuls, each elected for one year and able to block the other. Modern historians treat this story with caution. Some think the change may have been an aristocratic takeover instead.",
+      "status": "draft"
+    },
+    {
+      "id": "cleisthenes-democracy",
+      "title": "Cleisthenes sets Athens on the road to democracy",
+      "year": {
+        "from": -508,
+        "to": -508,
+        "certainty": "consensus",
+        "sources": ["wikipedia-cleisthenes"]
+      },
+      "about": true,
+      "region": "Greece",
+      "location": {
+        "place": "Athens",
+        "lat": 37.97,
+        "lon": 23.73,
+        "confidence": "certain"
+      },
+      "claim": {
+        "text": "Cleisthenes reorganizes the citizens of Athens into new tribes based on where they lived, earning him the title father of Athenian democracy.",
+        "certainty": "consensus",
+        "sources": ["wikipedia-cleisthenes"]
+      },
+      "detail": "Cleisthenes replaced the four old Athenian tribes, based on family ties, with ten tribes based on where people lived. This was meant to keep rival clans from bringing back rule by a tyrant. He may also have introduced ostracism, a vote that could send a person away for ten years. Historians call him the father of Athenian democracy.",
+      "status": "draft"
+    },
+    {
+      "id": "battle-of-marathon",
+      "title": "Athens defeats Persia at Marathon",
+      "year": {
+        "from": -490,
+        "to": -490,
+        "certainty": "consensus",
+        "sources": ["wikipedia-battle-of-marathon"]
+      },
+      "about": false,
+      "region": "Greece",
+      "location": {
+        "place": "Marathon, Attica",
+        "lat": 38.12,
+        "lon": 23.98,
+        "confidence": "certain"
+      },
+      "claim": {
+        "text": "On the plain of Marathon, a smaller Athenian army led by Miltiades defeats a Persian invasion force and ends Persia's first invasion of Greece.",
+        "certainty": "consensus",
+        "sources": ["wikipedia-battle-of-marathon"]
+      },
+      "detail": "The Athenians, joined by 1,000 soldiers from Plataea, faced a Persian army led by Datis and Artaphernes. Herodotus reports 6,400 Persian dead and only 192 Athenians. Before the battle a runner named Pheidippides ran from Athens to Sparta to ask for help. A later story of a runner carrying news of victory inspired the modern marathon race.",
+      "status": "draft"
+    },
+    {
+      "id": "parthenon",
+      "title": "Athens builds the Parthenon",
+      "year": {
+        "from": -447,
+        "to": -432,
+        "certainty": "consensus",
+        "sources": ["wikipedia-parthenon"]
+      },
+      "about": false,
+      "region": "Greece",
+      "location": {
+        "place": "Acropolis, Athens",
+        "lat": 37.97,
+        "lon": 23.73,
+        "confidence": "certain"
+      },
+      "claim": {
+        "text": "Athenians build the Parthenon on the Acropolis, a marble temple to the goddess Athena planned under the leader Pericles.",
+        "certainty": "consensus",
+        "sources": ["wikipedia-parthenon"]
+      },
+      "detail": "Pericles started the Parthenon project, and the architects Iktinos and Callicrates designed it. The sculptor Phidias oversaw its decoration and made a great statue of Athena of gold and ivory for the inside. The temple was built of marble from nearby Mount Pentelicus. The building was finished in 438 BC, and work on its sculptures went on until 432 BC.",
+      "status": "draft"
+    },
+    {
+      "id": "trial-of-socrates",
+      "title": "Athens puts Socrates to death",
+      "year": {
+        "from": -399,
+        "to": -399,
+        "certainty": "consensus",
+        "sources": ["wikipedia-trial-of-socrates"]
+      },
+      "about": false,
+      "region": "Greece",
+      "location": {
+        "place": "Athens",
+        "lat": 37.97,
+        "lon": 23.73,
+        "confidence": "certain"
+      },
+      "claim": {
+        "text": "A jury in Athens convicts the philosopher Socrates of disrespecting the gods and corrupting young people, and he is executed by drinking hemlock.",
+        "certainty": "consensus",
+        "sources": ["wikipedia-trial-of-socrates"]
+      },
+      "detail": "Socrates was charged with impiety and with corrupting the youth of Athens. He was found guilty by 280 votes to 221. The jury agreed to the death penalty, and he died by drinking hemlock. His students Plato and Xenophon both wrote accounts of the trial.",
+      "status": "draft"
+    },
+    {
+      "id": "alexander-conquers-persia",
+      "title": "Alexander the Great builds an empire",
+      "year": {
+        "from": -336,
+        "to": -323,
+        "certainty": "consensus",
+        "sources": ["wikipedia-wars-of-alexander-the-great"]
+      },
+      "about": false,
+      "region": "Greece to India",
+      "location": {
+        "place": "Pella, Macedonia, his home kingdom",
+        "lat": 40.76,
+        "lon": 22.52,
+        "confidence": "approximate"
+      },
+      "claim": {
+        "text": "Alexander of Macedon leads his army from Greece across the Persian Empire and Egypt, reaching as far as the Indus Valley.",
+        "certainty": "consensus",
+        "sources": ["wikipedia-wars-of-alexander-the-great"]
+      },
+      "detail": "Alexander first secured Macedon and the Greek city-states. He then defeated the Persian king Darius III in battles at the Granicus, Issus and Gaugamela, and took Persian capitals such as Persepolis. Egyptians welcomed him as king. He pushed on to the Indus Valley, where his army finally refused to march any farther at the Hyphasis River.",
+      "status": "draft"
+    },
+    {
+      "id": "library-of-alexandria",
+      "title": "Egypt's kings found the Library of Alexandria",
+      "year": {
+        "from": -285,
+        "to": -246,
+        "certainty": "debated",
+        "sources": ["wikipedia-library-of-alexandria"]
+      },
+      "about": true,
+      "region": "Egypt",
+      "location": {
+        "place": "Alexandria, Egypt",
+        "lat": 31.2,
+        "lon": 29.92,
+        "confidence": "certain"
+      },
+      "claim": {
+        "text": "The Greek kings of Egypt build a great library at Alexandria, aiming to collect copies of every book they can buy or borrow.",
+        "certainty": "consensus",
+        "sources": ["wikipedia-library-of-alexandria"]
+      },
+      "detail": "The library was probably set up during the reign of Ptolemy II, though plans may have begun under his father, Ptolemy I. The Ptolemies wanted a collection of all knowledge, and they bought or copied texts aggressively. The library was part of the Mouseion, an institution devoted to the Muses.",
+      "status": "draft"
+    },
+    {
+      "id": "edicts-of-ashoka",
+      "title": "Ashoka carves his edicts across India",
+      "year": {
+        "from": -260,
+        "to": -236,
+        "certainty": "consensus",
+        "sources": ["wikipedia-edicts-of-ashoka"]
+      },
+      "about": true,
+      "region": "India",
+      "location": {
+        "place": "Mauryan Empire, northern India",
+        "lat": 25.61,
+        "lon": 85.14,
+        "confidence": "approximate"
+      },
+      "claim": {
+        "text": "The Indian emperor Ashoka has messages about kindness, honesty and not harming living things carved on rocks and pillars throughout his empire.",
+        "certainty": "consensus",
+        "sources": ["wikipedia-edicts-of-ashoka"]
+      },
+      "detail": "The edicts were carved in stages over Ashoka's reign and are found today in India, Pakistan, Afghanistan, Nepal and Bangladesh. They teach a moral code called Dhamma: few faults, many good deeds, mercy, charity and truthfulness. Ashoka limited the killing of animals and paid for wells, trees and medical care. His regret over the bloody conquest of Kalinga is said to have turned him toward Buddhism.",
+      "status": "draft"
+    },
+    {
+      "id": "qin-unifies-china",
+      "title": "Qin Shi Huang unites China",
+      "year": {
+        "from": -221,
+        "to": -221,
+        "certainty": "consensus",
+        "sources": ["wikipedia-qin-shi-huang"]
+      },
+      "about": false,
+      "region": "China",
+      "location": {
+        "place": "Xianyang, near modern Xi'an, China",
+        "lat": 34.38,
+        "lon": 109.27,
+        "confidence": "approximate"
+      },
+      "claim": {
+        "text": "The king of Qin conquers the other warring states and becomes China's first emperor, later buried with an army of clay soldiers.",
+        "certainty": "consensus",
+        "sources": ["wikipedia-qin-shi-huang"]
+      },
+      "detail": "With his minister Li Si, the new emperor made weights, measures, coins and the written script the same across China. He ordered walls joined along the northern frontier, an early version of the Great Wall. Farmers digging a well in 1974 found his Terracotta Army, about 6,000 clay figures made to guard him in the afterlife.",
+      "status": "draft"
+    },
+    {
+      "id": "hannibal-crosses-alps",
+      "title": "Hannibal crosses the Alps",
+      "year": {
+        "from": -218,
+        "to": -218,
+        "certainty": "consensus",
+        "sources": ["wikipedia-hannibals-crossing-of-the-alps"]
+      },
+      "about": false,
+      "region": "Alps (France and Italy)",
+      "location": {
+        "place": "The western Alps",
+        "lat": 45.2,
+        "lon": 6.9,
+        "confidence": "approximate"
+      },
+      "claim": {
+        "text": "The Carthaginian general Hannibal marches an army with war elephants over the Alps to attack Rome from the north.",
+        "certainty": "consensus",
+        "sources": ["wikipedia-hannibals-crossing-of-the-alps"]
+      },
+      "detail": "The march was part of the Second Punic War between Carthage and the Roman Republic. Hannibal set out from Spain with a huge force, but detachments and losses shrank it along the way. Elephants crossed both the Rhone and the Alps. Fewer than 35,000 men reached Italy.",
+      "status": "draft"
+    },
+    {
+      "id": "rosetta-stone",
+      "title": "Priests carve the Rosetta Stone decree",
+      "year": {
+        "from": -196,
+        "to": -196,
+        "certainty": "consensus",
+        "sources": ["wikipedia-rosetta-stone"]
+      },
+      "about": false,
+      "region": "Egypt",
+      "location": {
+        "place": "Memphis, Egypt",
+        "lat": 29.85,
+        "lon": 31.25,
+        "confidence": "approximate"
+      },
+      "claim": {
+        "text": "Egyptian priests record a royal decree in hieroglyphs, Demotic and Greek, a stone that centuries later helps scholars read hieroglyphs.",
+        "certainty": "consensus",
+        "sources": ["wikipedia-rosetta-stone"]
+      },
+      "detail": "The decree was issued at Memphis during the reign of Ptolemy V. Because the three versions say much the same thing, and scholars could read the Greek, the stone became a key to the other scripts. Thomas Young found hieroglyphs spelling the name Ptolemy. Jean-Francois Champollion then worked out the sound values and announced his decipherment in 1822.",
+      "status": "draft"
+    },
+    {
+      "id": "carthage-destroyed",
+      "title": "Rome destroys Carthage",
+      "year": {
+        "from": -146,
+        "to": -146,
+        "certainty": "consensus",
+        "sources": ["wikipedia-siege-of-carthage-third-punic-war"]
+      },
+      "about": false,
+      "region": "Tunisia",
+      "location": {
+        "place": "Carthage, near Tunis, Tunisia",
+        "lat": 36.85,
+        "lon": 10.32,
+        "confidence": "certain"
+      },
+      "claim": {
+        "text": "After a long siege, Roman troops burn the North African city of Carthage and sell its surviving people into slavery.",
+        "certainty": "consensus",
+        "sources": ["wikipedia-siege-of-carthage-third-punic-war"]
+      },
+      "detail": "The siege ended the Third Punic War, with the Roman army led by Scipio Aemilianus. Over about a week the Romans destroyed the city, and 50,000 prisoners were sold as slaves. Carthage's land became the Roman province of Africa. A century later Julius Caesar rebuilt the site as a Roman city.",
+      "status": "draft"
+    },
+    {
+      "id": "zhang-qian-travels-west",
+      "title": "Zhang Qian opens the road west",
+      "year": {
+        "from": -138,
+        "to": -125,
+        "certainty": "consensus",
+        "sources": ["wikipedia-zhang-qian"]
+      },
+      "about": false,
+      "region": "China and Central Asia",
+      "location": {
+        "place": "Chang'an (Xi'an), China, where his journey began",
+        "lat": 34.27,
+        "lon": 108.95,
+        "confidence": "approximate"
+      },
+      "claim": {
+        "text": "A Han Chinese envoy named Zhang Qian travels into Central Asia, and his journeys help open the trade routes later called the Silk Road.",
+        "certainty": "consensus",
+        "sources": ["wikipedia-zhang-qian"]
+      },
+      "detail": "Emperor Wu of Han sent Zhang Qian west to seek an alliance with the Yuezhi people against the Xiongnu. The Xiongnu captured him on the way and held him for thirteen years, and caught him again on his way home. His reports opened contact between China and the lands to the west. The routes took the name Silk Road because silk became the main good traded along them.",
+      "status": "draft"
+    },
+    {
+      "id": "battle-of-carrhae",
+      "title": "Parthia crushes a Roman army at Carrhae",
+      "year": {
+        "from": -53,
+        "to": -53,
+        "certainty": "consensus",
+        "sources": ["wikipedia-battle-of-carrhae"]
+      },
+      "about": false,
+      "region": "Turkey and Persia (Iran)",
+      "location": {
+        "place": "Carrhae (Harran), southern Turkey",
+        "lat": 36.86,
+        "lon": 39.03,
+        "confidence": "approximate"
+      },
+      "claim": {
+        "text": "Parthian horse archers surround and destroy a Roman army under the rich general Crassus in what is now southern Turkey.",
+        "certainty": "consensus",
+        "sources": ["wikipedia-battle-of-carrhae"]
+      },
+      "detail": "Crassus led seven legions against the Parthian general Surena, whose army was mostly cavalry. Surena's mounted archers stayed out of javelin range and kept shooting, resupplied with arrows by thousands of camels. About 20,000 Romans were killed and 10,000 captured. Crassus himself was killed during truce talks.",
+      "status": "draft"
+    },
+    {
+      "id": "julius-caesar-assassinated",
+      "title": "Julius Caesar is assassinated",
+      "year": {
+        "from": -44,
+        "to": -44,
+        "certainty": "consensus",
+        "sources": ["wikipedia-assassination-of-julius-caesar"]
+      },
+      "about": false,
+      "region": "Rome",
+      "location": {
+        "place": "Curia of Pompey, Rome",
+        "lat": 41.9,
+        "lon": 12.47,
+        "confidence": "certain"
+      },
+      "claim": {
+        "text": "A group of Roman senators led by Brutus and Cassius stab Julius Caesar to death on the Ides of March.",
+        "certainty": "consensus",
+        "sources": ["wikipedia-assassination-of-julius-caesar"]
+      },
+      "detail": "The attack took place on 15 March in the Curia of Pompey, a Senate meeting hall in Rome. Its leaders included Marcus Junius Brutus, Gaius Cassius Longinus and Decimus Brutus. Ancient sources say 60 to 80 men took part in the plot.",
+      "status": "draft"
+    },
+    {
+      "id": "death-of-cleopatra",
+      "title": "Cleopatra dies and Rome takes Egypt",
+      "year": {
+        "from": -30,
+        "to": -30,
+        "certainty": "consensus",
+        "sources": ["wikipedia-death-of-cleopatra"]
+      },
+      "about": false,
+      "region": "Egypt",
+      "location": {
+        "place": "Alexandria, Egypt",
+        "lat": 31.2,
+        "lon": 29.92,
+        "confidence": "certain"
+      },
+      "claim": {
+        "text": "Cleopatra, the last Greek queen of Egypt, dies in Alexandria, and Egypt becomes a Roman province under Octavian.",
+        "certainty": "consensus",
+        "sources": ["wikipedia-death-of-cleopatra"]
+      },
+      "detail": "Cleopatra VII died in August at age 39. Popular belief says an asp bit her, but ancient writers also describe poison, and modern scholars still debate how she died. Her death ended the rule of the Ptolemies and the Hellenistic period. Octavian had her son Caesarion executed later that month.",
+      "status": "draft"
+    },
+    {
+      "id": "virgil-writes-aeneid",
+      "title": "Virgil writes the Aeneid",
+      "year": {
+        "from": -29,
+        "to": -19,
+        "certainty": "consensus",
+        "sources": ["wikipedia-aeneid"]
+      },
+      "about": false,
+      "region": "Rome",
+      "location": {
+        "place": "Rome, Italy",
+        "lat": 41.89,
+        "lon": 12.49,
+        "confidence": "approximate"
+      },
+      "claim": {
+        "text": "The Roman poet Virgil composes the Aeneid, a Latin epic about the Trojan hero Aeneas, whom Romans claimed as an ancestor.",
+        "certainty": "consensus",
+        "sources": ["wikipedia-aeneid"]
+      },
+      "detail": "The poem follows Aeneas from the fall of Troy through his wanderings and a war in Italy. Virgil died in 19 BC before finishing it, and he wanted it burned. Augustus had it published anyway with few changes. It runs to almost 10,000 lines of Latin verse.",
+      "status": "draft"
+    },
+    {
+      "id": "augustus-first-emperor",
+      "title": "Augustus becomes Rome's first emperor",
+      "year": {
+        "from": -27,
+        "to": -27,
+        "certainty": "consensus",
+        "sources": ["wikipedia-augustus"]
+      },
+      "about": false,
+      "region": "Rome",
+      "location": {
+        "place": "Rome, Italy",
+        "lat": 41.89,
+        "lon": 12.49,
+        "confidence": "approximate"
+      },
+      "claim": {
+        "text": "The Roman Senate gives Octavian the title Augustus, and he rules as Rome's first emperor at the start of a long era of peace.",
+        "certainty": "consensus",
+        "sources": ["wikipedia-augustus"]
+      },
+      "detail": "Augustus means the revered. He ruled for about 41 years, until his death in AD 14 at age 75. His reign began the Pax Romana, a time when the Roman world was mostly free of major wars.",
+      "status": "draft"
+    },
+    {
+      "id": "wang-mang-xin-dynasty",
+      "title": "Wang Mang seizes China's throne",
+      "year": {
+        "from": 9,
+        "to": 23,
+        "certainty": "consensus",
+        "sources": ["wikipedia-wang-mang"]
+      },
+      "about": false,
+      "region": "China",
+      "location": {
+        "place": "Chang'an (Xi'an), China",
+        "lat": 34.27,
+        "lon": 108.95,
+        "confidence": "approximate"
+      },
+      "claim": {
+        "text": "The official Wang Mang takes the Chinese throne from the Han family and starts his own Xin dynasty, which collapses amid famine and revolts.",
+        "certainty": "consensus",
+        "sources": ["wikipedia-wang-mang"]
+      },
+      "detail": "Wang Mang claimed a prophecy gave him heaven's backing. He tried to make all land the empire's property and break up large estates, but landowners resisted and he dropped the plan after three years. Floods and famine fed peasant revolts such as the Red Eyebrows. Rebels took the capital, Chang'an, and Wang Mang was killed in the fighting.",
+      "status": "draft"
+    },
+    {
+      "id": "battle-of-teutoburg-forest",
+      "title": "Germanic tribes destroy three Roman legions",
+      "year": {
+        "from": 9,
+        "to": 9,
+        "certainty": "consensus",
+        "sources": ["wikipedia-battle-of-the-teutoburg-forest"]
+      },
+      "about": false,
+      "region": "Germany",
+      "location": {
+        "place": "Teutoburg Forest region, northwest Germany",
+        "lat": 52.41,
+        "lon": 8.13,
+        "confidence": "approximate"
+      },
+      "claim": {
+        "text": "Germanic warriors led by Arminius ambush and wipe out three Roman legions in the Teutoburg Forest, halting Rome's push into Germany.",
+        "certainty": "consensus",
+        "sources": ["wikipedia-battle-of-the-teutoburg-forest"]
+      },
+      "detail": "Arminius, a chief of the Cherusci, had been raised partly in Rome and served as an officer under the Roman commander Varus, so he knew Roman tactics. The battle lasted several days in September. Varus took his own life after the defeat, and the numbers of the three lost legions were never used again. The Rhine River became the lasting border between Rome and Germania.",
+      "status": "draft"
+    },
+    {
+      "id": "trung-sisters-revolt",
+      "title": "The Trung sisters rebel against Han China",
+      "year": {
+        "from": 40,
+        "to": 43,
+        "certainty": "consensus",
+        "sources": ["wikipedia-trung-sisters"]
+      },
+      "about": false,
+      "region": "Vietnam",
+      "location": {
+        "place": "Near Hanoi, Vietnam",
+        "lat": 21.03,
+        "lon": 105.85,
+        "confidence": "approximate"
+      },
+      "claim": {
+        "text": "Two Vietnamese sisters, Trung Trac and Trung Nhi, lead a revolt against Chinese rule and govern an independent state for about three years.",
+        "certainty": "consensus",
+        "sources": ["wikipedia-trung-sisters"]
+      },
+      "detail": "The uprising began after the Chinese governor killed Trung Trac's husband. At its height the revolt held about 65 towns, and Trung Trac was proclaimed queen. The Han emperor sent general Ma Yuan, who defeated the sisters. Vietnam honors them today as national heroines, with temples, streets and a yearly commemoration.",
+      "status": "draft"
+    },
+    {
+      "id": "boudica-revolt",
+      "title": "Boudica leads a revolt against Rome",
+      "year": {
+        "from": 60,
+        "to": 61,
+        "certainty": "consensus",
+        "sources": ["wikipedia-boudican-revolt"]
+      },
+      "about": true,
+      "region": "Britain",
+      "location": {
+        "place": "Colchester, London and St Albans, England",
+        "lat": 51.51,
+        "lon": -0.13,
+        "confidence": "approximate"
+      },
+      "claim": {
+        "text": "Queen Boudica of the Iceni leads Britons in a revolt that burns Roman Colchester, London and St Albans before Roman troops crush it.",
+        "certainty": "consensus",
+        "sources": ["wikipedia-boudican-revolt"]
+      },
+      "detail": "Other tribes, such as the Trinovantes, joined the Iceni. Residents of London who did not flee were killed. The Roman governor Suetonius Paulinus defeated the rebels with a smaller army at a battle site that is still unknown. Ancient writers disagree on whether Boudica then poisoned herself or fell ill.",
+      "status": "draft"
+    },
+    {
+      "id": "great-fire-of-rome",
+      "title": "The Great Fire burns Rome",
+      "year": {
+        "from": 64,
+        "to": 64,
+        "certainty": "consensus",
+        "sources": ["wikipedia-great-fire-of-rome"]
+      },
+      "about": false,
+      "region": "Rome",
+      "location": {
+        "place": "Circus Maximus, Rome",
+        "lat": 41.89,
+        "lon": 12.49,
+        "confidence": "certain"
+      },
+      "claim": {
+        "text": "A fire starts near the Circus Maximus and burns for days, destroying or damaging ten of Rome's fourteen districts while Nero is away.",
+        "certainty": "consensus",
+        "sources": ["wikipedia-great-fire-of-rome"]
+      },
+      "detail": "The fire began in shops in July, burned for six days, then flared up for three more. Emperor Nero was at his villa in Antium when it started. Rumors blamed Nero, but modern historians generally say Rome was so crowded and unprepared that a big fire was likely anyway. Afterward Nero built a lavish palace called the Golden House on the cleared land.",
+      "status": "draft"
+    },
+    {
+      "id": "vesuvius-buries-pompeii",
+      "title": "Vesuvius buries Pompeii",
+      "year": {
+        "from": 79,
+        "to": 79,
+        "certainty": "consensus",
+        "sources": ["wikipedia-eruption-of-mount-vesuvius-in-79-ad"]
+      },
+      "about": false,
+      "region": "Italy",
+      "location": {
+        "place": "Pompeii, near Naples, Italy",
+        "lat": 40.75,
+        "lon": 14.49,
+        "confidence": "certain"
+      },
+      "claim": {
+        "text": "Mount Vesuvius erupts and buries the Roman towns of Pompeii and Herculaneum under thick ash and volcanic debris.",
+        "certainty": "consensus",
+        "sources": ["wikipedia-eruption-of-mount-vesuvius-in-79-ad"]
+      },
+      "detail": "The eruption also buried the smaller towns of Oplontis and Stabiae. Pliny the Younger watched from across the Bay of Naples and later described it in two letters, the only eyewitness account that survives. The ash sealed bodies in hollows that kept their shapes, letting modern archaeologists make plaster casts.",
+      "status": "draft"
+    },
+    {
+      "id": "cai-lun-papermaking",
+      "title": "Cai Lun presents papermaking to the emperor",
+      "year": {
+        "from": 105,
+        "to": 105,
+        "certainty": "consensus",
+        "sources": ["wikipedia-cai-lun"]
+      },
+      "about": false,
+      "region": "China",
+      "location": {
+        "place": "Luoyang, the Han capital, China",
+        "lat": 34.62,
+        "lon": 112.45,
+        "confidence": "approximate"
+      },
+      "claim": {
+        "text": "Cai Lun, a Chinese court official, presents a method of making paper from tree bark, hemp, old rags and fishing nets.",
+        "certainty": "consensus",
+        "sources": ["wikipedia-cai-lun"]
+      },
+      "detail": "Earlier forms of paper had existed in China since the third century BC. Cai Lun's process improved on them using cheap, common materials. For this reason historians describe his work as an innovation rather than the first invention of paper.",
+      "status": "draft"
+    },
+    {
+      "id": "hadrians-wall",
+      "title": "Rome begins Hadrian's Wall",
+      "year": {
+        "from": 122,
+        "to": 122,
+        "certainty": "consensus",
+        "sources": ["wikipedia-hadrians-wall"]
+      },
+      "about": false,
+      "region": "Britain",
+      "location": {
+        "place": "Across northern England, from the Tyne to the Solway",
+        "lat": 55.0,
+        "lon": -2.3,
+        "confidence": "approximate"
+      },
+      "claim": {
+        "text": "Emperor Hadrian orders a stone wall built across northern Britain, running 73 miles from coast to coast.",
+        "certainty": "consensus",
+        "sources": ["wikipedia-hadrians-wall"]
+      },
+      "detail": "The wall ran from Wallsend on the River Tyne to Bowness-on-Solway. It slowed raiders crossing into Roman land to steal animals or goods. Its gates let Romans watch and tax people moving across, and the wall showed off Rome's power.",
+      "status": "draft"
+    },
+    {
+      "id": "kanishka-kushan-empire",
+      "title": "Kanishka rules the Kushan Empire",
+      "year": {
+        "from": 127,
+        "to": 150,
+        "certainty": "debated",
+        "sources": ["wikipedia-kanishka"]
+      },
+      "about": true,
+      "region": "Pakistan and India",
+      "location": {
+        "place": "Purushapura (Peshawar), Pakistan",
+        "lat": 34.01,
+        "lon": 71.58,
+        "confidence": "approximate"
+      },
+      "claim": {
+        "text": "King Kanishka rules a Kushan empire stretching from Central Asia into northern India and supports Buddhism and Gandhara art, though his dates are debated.",
+        "certainty": "consensus",
+        "sources": ["wikipedia-kanishka"]
+      },
+      "detail": "Scholars once dated his rise to AD 78, but most now prefer about AD 127. His empire reached from southern Uzbekistan and Tajikistan to Mathura in India, with capitals at Peshawar and Mathura. He never converted to Buddhism but sponsored it, and he built a tall stupa at Peshawar. Monks from his lands later helped carry Buddhism toward China.",
+      "status": "draft"
+    },
+    {
+      "id": "pyramid-of-the-sun",
+      "title": "Teotihuacan raises the Pyramid of the Sun",
+      "year": {
+        "from": 200,
+        "to": 200,
+        "certainty": "debated",
+        "sources": ["wikipedia-pyramid-of-the-sun"]
+      },
+      "about": true,
+      "region": "Mexico",
+      "location": {
+        "place": "Teotihuacan, northeast of Mexico City",
+        "lat": 19.69,
+        "lon": -98.84,
+        "confidence": "certain"
+      },
+      "claim": {
+        "text": "Builders at Teotihuacan in central Mexico raise the Pyramid of the Sun, one of the largest ancient pyramids in the Americas.",
+        "certainty": "consensus",
+        "sources": ["wikipedia-pyramid-of-the-sun"]
+      },
+      "detail": "The pyramid is believed to have been built in two phases, with the first, around this time, bringing it close to its present size. It stands on the Avenue of the Dead in the heart of the city. It is the largest building at Teotihuacan and the third largest ancient pyramid in the Americas.",
+      "status": "draft"
+    },
+    {
+      "id": "gupta-empire-rises",
+      "title": "Chandragupta I builds the Gupta Empire",
+      "year": {
+        "from": 320,
+        "to": 320,
+        "certainty": "consensus",
+        "sources": ["wikipedia-gupta-empire"]
+      },
+      "about": true,
+      "region": "India",
+      "location": {
+        "place": "Northern India, around Pataliputra (Patna)",
+        "lat": 25.61,
+        "lon": 85.14,
+        "confidence": "approximate"
+      },
+      "claim": {
+        "text": "Chandragupta I is crowned in northern India, and his Gupta dynasty begins an era often called India's golden age, though some historians dispute the label.",
+        "certainty": "consensus",
+        "sources": ["wikipedia-gupta-empire"]
+      },
+      "detail": "The dynasty itself began earlier with a king named Gupta, Chandragupta's great-grandfather. Under the Guptas, Indian thinkers used a place value system for numbers. The astronomer Aryabhata taught that the Earth is a sphere that spins on its axis. The poet Kalidasa wrote at the court of Chandragupta II.",
+      "status": "draft"
+    },
+    {
+      "id": "fall-of-western-rome",
+      "title": "The last western Roman emperor is deposed",
+      "year": {
+        "from": 476,
+        "to": 476,
+        "certainty": "consensus",
+        "sources": ["wikipedia-romulus-augustulus"]
+      },
+      "about": false,
+      "region": "Italy",
+      "location": {
+        "place": "Ravenna, Italy",
+        "lat": 44.42,
+        "lon": 12.2,
+        "confidence": "certain"
+      },
+      "claim": {
+        "text": "The commander Odoacer removes the boy emperor Romulus Augustulus, an event traditionally taken as the end of the Western Roman Empire.",
+        "certainty": "consensus",
+        "sources": ["wikipedia-romulus-augustulus"]
+      },
+      "detail": "Odoacer led allied barbarian troops serving Rome. He defeated and executed Romulus's father, Orestes, then captured Ravenna and deposed the young emperor in September. The date is often used to mark the shift from ancient times to the Middle Ages, though some historians point to a rival emperor who claimed the throne until 480.",
+      "status": "draft"
+    },
+    {
+      "id": "hijra-to-medina",
+      "title": "Muhammad moves from Mecca to Medina",
+      "year": {
+        "from": 622,
+        "to": 622,
+        "certainty": "consensus",
+        "sources": ["wikipedia-hijrah"]
+      },
+      "about": false,
+      "region": "Arabia (Saudi Arabia)",
+      "location": {
+        "place": "Medina, Saudi Arabia",
+        "lat": 24.47,
+        "lon": 39.61,
+        "confidence": "certain"
+      },
+      "claim": {
+        "text": "The prophet Muhammad leaves Mecca for Medina, a journey that Muslims later chose as year one of the Islamic calendar.",
+        "certainty": "consensus",
+        "sources": ["wikipedia-hijrah"]
+      },
+      "detail": "Muhammad left Mecca in the spring. The year of the journey became the starting point of the Islamic calendar, a choice made by the caliph Umar some years later.",
+      "status": "draft"
+    },
+    {
+      "id": "charlemagne-crowned",
+      "title": "Charlemagne is crowned emperor",
+      "year": {
+        "from": 800,
+        "to": 800,
+        "certainty": "consensus",
+        "sources": ["wikipedia-charlemagne"]
+      },
+      "about": false,
+      "region": "France, Germany and Italy",
+      "location": {
+        "place": "Old St. Peter's Basilica, Rome",
+        "lat": 41.9,
+        "lon": 12.45,
+        "confidence": "certain"
+      },
+      "claim": {
+        "text": "Pope Leo III crowns the Frankish king Charlemagne emperor in Rome on Christmas Day, after he has united much of western Europe.",
+        "certainty": "consensus",
+        "sources": ["wikipedia-charlemagne"]
+      },
+      "detail": "Charlemagne had been king of the Franks since 768 and king of the Lombards in northern Italy since 774. His rule spread to Bavaria, Saxony and northern Spain. The stable years of his reign brought a burst of learning and culture known as the Carolingian Renaissance.",
+      "status": "draft"
+    },
+    {
+      "id": "great-zimbabwe",
+      "title": "Great Zimbabwe's stone walls rise",
+      "year": {
+        "from": 1200,
+        "to": 1450,
+        "certainty": "consensus",
+        "sources": ["wikipedia-great-zimbabwe"]
+      },
+      "about": true,
+      "region": "Zimbabwe",
+      "location": {
+        "place": "Great Zimbabwe, near Masvingo, Zimbabwe",
+        "lat": -20.27,
+        "lon": 30.93,
+        "confidence": "certain"
+      },
+      "claim": {
+        "text": "Ancestors of the Shona people build Great Zimbabwe, a stone city in southern Africa that grows rich trading gold and ivory.",
+        "certainty": "consensus",
+        "sources": ["wikipedia-great-zimbabwe"]
+      },
+      "detail": "Stone building began in the 11th century and went on for over 300 years. The Great Enclosure, built from the 13th to 15th centuries, has dry stone walls up to 11 meters high laid without mortar. Gold and ivory went out through Swahili ports into the Indian Ocean trade, and Chinese porcelain and glass beads came back. Estimates of its peak population range from about 10,000 to 18,000.",
+      "status": "draft"
+    },
+    {
+      "id": "magna-carta",
+      "title": "King John seals Magna Carta",
+      "year": {
+        "from": 1215,
+        "to": 1215,
+        "certainty": "consensus",
+        "sources": ["wikipedia-magna-carta"]
+      },
+      "about": false,
+      "region": "Britain",
+      "location": {
+        "place": "Runnymede, near Windsor, England",
+        "lat": 51.44,
+        "lon": -0.56,
+        "confidence": "certain"
+      },
+      "claim": {
+        "text": "English barons force King John to seal Magna Carta at Runnymede, a charter that limits the king's power under the law.",
+        "certainty": "consensus",
+        "sources": ["wikipedia-magna-carta"]
+      },
+      "detail": "The charter was a peace deal between the king and rebel barons. It protected barons from illegal imprisonment, promised quick justice and limited payments to the Crown, with 25 barons named to enforce it. Neither side kept its promises, the pope annulled it, and the First Barons' War followed.",
+      "status": "draft"
+    },
+    {
+      "id": "black-death",
+      "title": "The Black Death sweeps Europe",
+      "year": {
+        "from": 1346,
+        "to": 1353,
+        "certainty": "consensus",
+        "sources": ["wikipedia-black-death"]
+      },
+      "about": false,
+      "region": "Europe",
+      "location": {
+        "place": "Caffa (Feodosia), Crimea, where it reportedly entered Europe",
+        "lat": 45.03,
+        "lon": 35.38,
+        "confidence": "approximate"
+      },
+      "claim": {
+        "text": "A plague caused by bacteria spread by fleas kills somewhere between a quarter and more than half of Europe's people, by different estimates.",
+        "certainty": "consensus",
+        "sources": ["wikipedia-black-death"]
+      },
+      "detail": "The disease was caused by the bacterium Yersinia pestis. It is said to have reached Europe during the siege of Caffa in Crimea, and Genoese ships then carried infected fleas and rats around the Mediterranean. Genetic evidence points to the Tian Shan mountains of Central Asia as the likely source. Outbreaks kept returning for centuries.",
+      "status": "draft"
+    },
+    {
+      "id": "gutenberg-printing-press",
+      "title": "Gutenberg builds a printing press",
+      "year": {
+        "from": 1440,
+        "to": 1440,
+        "certainty": "consensus",
+        "sources": ["wikipedia-printing-press"]
+      },
+      "about": true,
+      "region": "Germany",
+      "location": {
+        "place": "Mainz, Germany",
+        "lat": 50.0,
+        "lon": 8.27,
+        "confidence": "certain"
+      },
+      "claim": {
+        "text": "In Mainz, Johannes Gutenberg develops a printing press using movable metal type, making books far faster and cheaper to produce.",
+        "certainty": "consensus",
+        "sources": ["wikipedia-printing-press"]
+      },
+      "detail": "Gutenberg began working on the press around 1436. He cast type from an alloy of lead, tin and antimony that was tough enough for fine printing. He also used an oil-based ink and adapted a screw press to apply even pressure. His best-known work is the 42-line Bible.",
+      "status": "draft"
+    },
+    {
+      "id": "fall-of-constantinople",
+      "title": "The Ottomans capture Constantinople",
+      "year": {
+        "from": 1453,
+        "to": 1453,
+        "certainty": "consensus",
+        "sources": ["wikipedia-fall-of-constantinople"]
+      },
+      "about": false,
+      "region": "Turkey",
+      "location": {
+        "place": "Constantinople (Istanbul), Turkey",
+        "lat": 41.01,
+        "lon": 28.98,
+        "confidence": "certain"
+      },
+      "claim": {
+        "text": "Sultan Mehmed II's Ottoman army breaks through Constantinople's walls with huge cannons, ending the Byzantine Empire.",
+        "certainty": "consensus",
+        "sources": ["wikipedia-fall-of-constantinople"]
+      },
+      "detail": "The siege lasted about 53 days, from April to the end of May. Giant stone cannonballs broke through the ancient Theodosian walls. The city's fall marked the end of the eastern Roman Empire, which had lasted nearly 1,500 years. Mehmed made Constantinople his new capital.",
+      "status": "draft"
+    },
+    {
+      "id": "columbus-reaches-americas",
+      "title": "Columbus lands in the Americas",
+      "year": {
+        "from": 1492,
+        "to": 1492,
+        "certainty": "consensus",
+        "sources": ["wikipedia-voyages-of-christopher-columbus"]
+      },
+      "about": false,
+      "region": "Bahamas",
+      "location": {
+        "place": "San Salvador Island, Bahamas (most likely site)",
+        "lat": 24.05,
+        "lon": -74.5,
+        "confidence": "approximate"
+      },
+      "claim": {
+        "text": "Sailing for Spain with three ships, Christopher Columbus crosses the Atlantic and lands on an island in the Bahamas.",
+        "certainty": "consensus",
+        "sources": ["wikipedia-voyages-of-christopher-columbus"]
+      },
+      "detail": "Ferdinand and Isabella of Spain sponsored the voyage. Columbus left the port of Palos in August with the Santa Maria, the Pinta and the Nina. He landed in October on an island its people called Guanahani, which he renamed San Salvador.",
+      "status": "draft"
+    },
+    {
+      "id": "jamestown-founded",
+      "title": "English settlers found Jamestown",
+      "year": {
+        "from": 1607,
+        "to": 1607,
+        "certainty": "consensus",
+        "sources": ["wikipedia-jamestown-virginia"]
+      },
+      "about": false,
+      "region": "Virginia (USA)",
+      "location": {
+        "place": "Jamestown, Virginia",
+        "lat": 37.21,
+        "lon": -76.78,
+        "confidence": "certain"
+      },
+      "claim": {
+        "text": "Colonists sent by the Virginia Company of London found Jamestown, the first permanent English settlement in the Americas.",
+        "certainty": "consensus",
+        "sources": ["wikipedia-jamestown-virginia"]
+      },
+      "detail": "The settlement began in May as James Fort. Its hardest season was the Starving Time in the winter of 1609 to 1610. Only 60 of 214 settlers survived, and people ate dogs, snakes and boiled leather.",
+      "status": "draft"
+    },
+    {
+      "id": "galileo-sidereus-nuncius",
+      "title": "Galileo turns a telescope to the sky",
+      "year": {
+        "from": 1610,
+        "to": 1610,
+        "certainty": "consensus",
+        "sources": ["wikipedia-sidereus-nuncius"]
+      },
+      "about": false,
+      "region": "Italy",
+      "location": {
+        "place": "Venice, Italy",
+        "lat": 45.44,
+        "lon": 12.32,
+        "confidence": "certain"
+      },
+      "claim": {
+        "text": "Galileo publishes what he saw through his telescope, including mountains on the Moon and four moons circling Jupiter.",
+        "certainty": "consensus",
+        "sources": ["wikipedia-sidereus-nuncius"]
+      },
+      "detail": "The short book, called Sidereus Nuncius or Starry Messenger, came out in Venice in March. Galileo first saw Jupiter's moons in January and named them the Medicean Stars. He also showed that the Milky Way is made of many faint stars that cannot be seen with the naked eye.",
+      "status": "draft"
+    }
+  ]
+}

@@ -572,6 +572,25 @@ export function validate(
     });
   }
 
+  // ---- world events for the date card: sourced, unique, outside scripture
+  if (content.worldEvents) {
+    const { file, list } = content.worldEvents;
+    const seen = new Set<string>();
+    list.forEach((e, i) => {
+      const at = `events.${i}`;
+      if (seen.has(e.id)) err(file, `${at}.id`, `"${e.id}" is listed twice`);
+      seen.add(e.id);
+      if (e.claim.certainty === "scripture")
+        err(
+          file,
+          `${at}.claim.certainty`,
+          "a world event is history outside the Bible: cite a source",
+        );
+      claim(file, `${at}.claim`, e.claim);
+      prose(file, `${at}.claim.text`, [e.claim.text]);
+    });
+  }
+
   // ---- echoes in modern media: sourced, and passages that parse
   for (const e of content.echoes) {
     if (e.claim.certainty === "scripture")

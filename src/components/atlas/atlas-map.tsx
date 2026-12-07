@@ -20,7 +20,7 @@
  */
 import "maplibre-gl/dist/maplibre-gl.css";
 import type { GeoJSONSource, Map as MlMap, Marker } from "maplibre-gl";
-import { List, X } from "lucide-react";
+import { Globe2, List, X } from "lucide-react";
 import Link from "next/link";
 import {
   useCallback,
@@ -32,6 +32,7 @@ import {
 } from "react";
 import { createPortal } from "react-dom";
 import {
+  EventDetail,
   JourneyDetail,
   MomentDetail,
   PlaceDetail,
@@ -46,14 +47,32 @@ import {
   watchTheme,
 } from "./map-style";
 import { AtlasTimeline } from "./atlas-timeline";
-import type { AtlasJourney, AtlasMoment, AtlasPlace } from "./types";
+import type {
+  AtlasJourney,
+  AtlasMoment,
+  AtlasPlace,
+  AtlasWorldEvent,
+} from "./types";
 import { CONFIDENCE_LABEL } from "./types";
 import { Portrait } from "@/components/myrtle/portrait";
 import { FocusJourneyBadge } from "@/components/shell/journey-badge";
 import { cn } from "@/lib/cn";
-import { ERAS, type EraId } from "@/lib/story";
+import { ERA_YEARS, ERAS, type EraId } from "@/lib/story";
 
 type Pinned = AtlasPlace & { at: NonNullable<AtlasPlace["at"]> };
+/** Anything framed on the map: a place's pin or a world event's. */
+type Spot = { at: { lat: number; lon: number } };
+const spotOf = (e: AtlasWorldEvent): Spot => ({
+  at: { lat: e.lat, lon: e.lon },
+});
+
+/** World events inside an era's years (all of them with no era chosen). */
+function eventsIn(events: AtlasWorldEvent[], era: EraId | null) {
+  const span = era ? ERA_YEARS[era] : undefined;
+  if (span === null) return [];
+  if (!span) return events;
+  return events.filter((e) => e.to >= span[0] && e.from <= span[1]);
+}
 
 /** Metres between two points (haversine). */
 function metres(a: Pinned["at"], b: Pinned["at"]) {
@@ -73,10 +92,13 @@ export function AtlasMap({
   places,
   journeys,
   moments,
+  events,
 }: {
   places: AtlasPlace[];
   journeys: AtlasJourney[];
   moments: AtlasMoment[];
+  /** Elsewhere in the world (content/world-events.json). */
+  events: AtlasWorldEvent[];
 }) {
   const pinned = useMemo(
     () => places.filter((p): p is Pinned => Boolean(p.at)),
@@ -87,6 +109,12 @@ export function AtlasMap({
   /** Each marker's own element (MapLibre places it, not React), by place. */
   const pinEls = useRef(new Map<string, HTMLElement>());
   const [hosts, setHosts] = useState<{ place: Pinned; el: HTMLElement }[]>([]);
+  const [eventHosts, setEventHosts] = useState<
+    { event: AtlasWorldEvent; el: HTMLElement }[]
+  >([]);
+  /** "Elsewhere in the world" on (`?world=1`), and the event chosen. */
+  const [world, setWorld] = useState(false);
+  const [eventId, setEventId] = useState<string | null>(null);
   const [shown, setShown] = useState<Set<string>>(new Set());
   const [focus, setFocus] = useState<string | null>(null);
   const [failed, setFailed] = useState(false);
@@ -209,7 +237,7 @@ export function AtlasMap({
 
   /** Frames a set of places (all of them when empty). */
   const frame = useCallback(
-    (set: Pinned[], jump = false) =>
+    (set: Spot[], jump = false) =>
       // after React has drawn what changed (an era's timeline in the dock,
       // a slide-out), so the padding sees the map as it will be
       requestAnimationFrame(() =>
@@ -265,9 +293,12 @@ export function AtlasMap({
         url.searchParams.delete("focus");
       }
       history.replaceState(history.state, "", url);
-      frame(pinned.filter((p) => inEra(p.id, e)));
+      frame([
+        ...pinned.filter((p) => inEra(p.id, e)),
+        ...(world ? eventsIn(events, e).map(spotOf) : []),
+      ]);
     },
-    [focus, inEra, frame, pinned],
+    [focus, inEra, frame, pinned, world, events],
   );
 
   const chooseJourney = useCallback(
@@ -328,12 +359,13 @@ export function AtlasMap({
   const closeDetail = useCallback(() => {
     cover.current.detail = false;
     setFocus(null);
+    setEventId(null);
     setJourney(null);
     setMoment(null);
     setStep(null);
     setPlaying(false);
     const url = new URL(location.href);
-    for (const k of ["focus", "journey", "moment", "stop"])
+    for (const k of ["focus", "journey", "moment", "stop", "event"])
       url.searchParams.delete(k);
     history.replaceState(history.state, "", url);
   }, []);
@@ -535,6 +567,17 @@ export function AtlasMap({
         return { place, el };
       });
       setHosts(made);
+      setEventHosts(
+        events.map((event) => {
+          const el = document.createElement("div");
+          markers.push(
+            new ml.Marker({ element: el, anchor: "left", offset: [-8, 0] })
+              .setLngLat([event.lon, event.lat])
+              .addTo(m),
+          );
+          return { event, el };
+        }),
+      );
       for (const { place, el } of made) pinEls.current.set(place.id, el);
       m.on("move", () => labelsRef.current());
       m.on("load", () => {
@@ -546,12 +589,26 @@ export function AtlasMap({
           ?.classList.remove("maplibregl-compact-show");
       });
 
+      const q = new URLSearchParams(location.search);
+      if (q.get("world") === "1" || q.get("event")) {
+        setWorld(true);
+        const ev = events.find((x) => x.id === q.get("event"));
+        if (ev) {
+          setEventId(ev.id);
+          cover.current.detail = true;
+        }
+      }
       const startEra = new URLSearchParams(location.search).get("era");
       const known = ERAS.find((e) => e.id === startEra && counts.get(e.id));
       if (known) {
         setEra(known.id);
         frame(
-          pinned.filter((p) => erasOf.get(p.id)?.has(known.id)),
+          [
+            ...pinned.filter((p) => erasOf.get(p.id)?.has(known.id)),
+            ...(q.get("world") === "1"
+              ? eventsIn(events, known.id).map(spotOf)
+              : []),
+          ],
           true,
         );
       }
@@ -615,7 +672,14 @@ export function AtlasMap({
   }, []);
 
   const chosen = places.find((p) => p.id === focus) ?? null;
-  const detail = Boolean(chosen || trip || beat);
+  const shownEvents = useMemo(
+    () => (world ? eventsIn(events, era) : []),
+    [world, events, era],
+  );
+  const happening = chosen
+    ? null
+    : (shownEvents.find((e) => e.id === eventId) ?? null);
+  const detail = Boolean(chosen || trip || beat || happening);
   const heading = useRef<HTMLHeadingElement>(null);
 
   // Keep what covers the map in step, for framing.
@@ -634,12 +698,55 @@ export function AtlasMap({
   }, []);
   // A detail that opens takes the focus to its heading.
   useEffect(() => {
-    if (chosen || trip || beat) heading.current?.focus({ preventScroll: true });
-  }, [chosen, trip, beat]);
+    if (chosen || trip || beat || happening)
+      heading.current?.focus({ preventScroll: true });
+  }, [chosen, trip, beat, happening]);
   // The hovered pin rides above its neighbours.
   useEffect(() => {
     stack(pinEls.current, hover, focus);
   }, [hosts, hover, focus]);
+
+  /** Elsewhere in the world on or off: frames the era with its events. */
+  const toggleWorld = () => {
+    const on = !world;
+    setWorld(on);
+    if (!on) setEventId(null);
+    const url = new URL(location.href);
+    if (on) url.searchParams.set("world", "1");
+    else {
+      url.searchParams.delete("world");
+      url.searchParams.delete("event");
+    }
+    history.replaceState(history.state, "", url);
+    if (on)
+      frame([
+        ...pinned.filter((p) => inEra(p.id)),
+        ...eventsIn(events, era).map(spotOf),
+      ]);
+  };
+  const chooseEvent = (id: string) => {
+    setFocus(null);
+    setJourney(null);
+    setMoment(null);
+    setEventId(id);
+    if (!wide()) setListOpen(false);
+    cover.current.detail = true;
+    const url = new URL(location.href);
+    for (const k of ["focus", "journey", "moment", "stop"])
+      url.searchParams.delete(k);
+    url.searchParams.set("event", id);
+    history.replaceState(history.state, "", url);
+    const e = events.find((x) => x.id === id);
+    const m = map.current;
+    if (!e || !m) return;
+    const to = {
+      center: [e.lon, e.lat] as [number, number],
+      zoom: Math.max(m.getZoom(), 4),
+      padding: padding(),
+    };
+    if (reduceMotion()) m.jumpTo(to);
+    else m.flyTo({ ...to, speed: 1.4 });
+  };
 
   const toggleList = () => {
     // phones have room for one sheet: the list replaces the detail
@@ -695,6 +802,19 @@ export function AtlasMap({
         ),
       )}
 
+      {eventHosts.map(({ event, el }) =>
+        createPortal(
+          <EventPin
+            event={event}
+            shown={shownEvents.includes(event)}
+            chosen={event.id === happening?.id}
+            onChoose={() => chooseEvent(event.id)}
+          />,
+          el,
+          `event-${event.id}`,
+        ),
+      )}
+
       {/* top left: the way out, the title, and the list */}
       <div className="absolute top-3 left-3 z-30 flex items-center gap-1.5 rounded-full border border-rule bg-surface-raised/95 p-1 shadow-raised backdrop-blur-sm">
         <Link
@@ -723,6 +843,22 @@ export function AtlasMap({
           {/* Icon only on phones, to leave room for My Journey on the right. */}
           <span className="max-sm:sr-only">Places and journeys</span>
         </button>
+        {events.length > 0 && (
+          <button
+            type="button"
+            onClick={toggleWorld}
+            aria-pressed={world}
+            className={cn(
+              "inline-flex h-9 items-center gap-1.5 rounded-full px-3 type-ui-caption focus-visible:outline-2 focus-visible:outline-focus",
+              world
+                ? "bg-ink text-page"
+                : "border border-rule-strong text-ink hover:bg-surface-sunken",
+            )}
+          >
+            <Globe2 aria-hidden className="size-4" />
+            <span className="max-sm:sr-only">Elsewhere in the world</span>
+          </button>
+        )}
       </div>
       {/* top right: My Journey and its menu (Rob, 2026-12-06) */}
       <div className="absolute top-3 right-3 z-30 flex items-center gap-2">
@@ -752,7 +888,13 @@ export function AtlasMap({
       <Slide
         side="right"
         open={detail}
-        label={chosen?.name ?? trip?.title ?? beat?.title ?? "Details"}
+        label={
+          chosen?.name ??
+          happening?.title ??
+          trip?.title ??
+          beat?.title ??
+          "Details"
+        }
         onClose={closeDetail}
       >
         {chosen ? (
@@ -762,6 +904,8 @@ export function AtlasMap({
             back={trip?.title ?? beat?.title}
             onBack={back}
           />
+        ) : happening ? (
+          <EventDetail event={happening} heading={heading} />
         ) : trip ? (
           <JourneyDetail
             journey={trip}
@@ -996,4 +1140,48 @@ function stack(
 ) {
   for (const [id, el] of els)
     el.style.zIndex = id === hover ? "30" : id === focus ? "20" : "";
+}
+
+/** A world event's pin: a gilt diamond, apart from the places' rings. */
+function EventPin({
+  event,
+  shown,
+  chosen,
+  onChoose,
+}: {
+  event: AtlasWorldEvent;
+  shown: boolean;
+  chosen: boolean;
+  onChoose: () => void;
+}) {
+  if (!shown) return null;
+  return (
+    <button
+      type="button"
+      onClick={onChoose}
+      aria-pressed={chosen}
+      className="group flex items-center gap-1.5 rounded-full focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus"
+    >
+      <span
+        aria-hidden
+        className={cn(
+          "block size-3 shrink-0 rotate-45 border-2 border-ink transition-transform group-hover:scale-125",
+          chosen ? "bg-ink" : "bg-gilt",
+        )}
+      />
+      {/* the title only when pointed at or chosen: a world of labels would crowd the story's own */}
+      <span
+        className={cn(
+          "rounded-sm bg-map-land/90 px-1 font-ui text-xs leading-5 whitespace-nowrap text-ink italic",
+          chosen
+            ? "not-sr-only"
+            : "sr-only group-hover:not-sr-only group-focus-visible:not-sr-only",
+        )}
+      >
+        {event.title}
+        <span className="text-ink-muted not-italic"> · {event.when}</span>
+        <span className="sr-only">, elsewhere in the world</span>
+      </span>
+    </button>
+  );
 }

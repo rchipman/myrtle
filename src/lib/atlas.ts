@@ -17,7 +17,9 @@ import type {
   AtlasJourney,
   AtlasMoment,
   AtlasPlace,
+  AtlasWorldEvent,
 } from "@/components/atlas/types";
+import { formatYears } from "@/lib/world-events";
 import { visiblePath } from "@/lib/content/paths";
 import { formatRef, isValidRef } from "@/lib/bible/reference";
 import type { EraId } from "@/lib/story";
@@ -112,4 +114,30 @@ export function atlasMoments(): AtlasMoment[] {
       (id) => mapped.has(id),
     ),
   }));
+}
+
+/** The world events, each pinned where it happened, oldest first. */
+export function atlasWorldEvents(): AtlasWorldEvent[] {
+  const content = getContent();
+  return (content.worldEvents?.list ?? [])
+    .filter(isVisible)
+    .sort((a, b) => a.year.from - b.year.from)
+    .map((e) => ({
+      id: e.id,
+      title: e.title,
+      text: e.claim.text,
+      ...(e.detail && { detail: e.detail }),
+      region: e.region,
+      place: e.location.place,
+      lat: e.location.lat,
+      lon: e.location.lon,
+      approximate: e.location.confidence === "approximate",
+      from: e.year.from,
+      to: e.year.to,
+      when: formatYears(e.year.from, e.year.to, e.about),
+      sources: e.claim.sources.flatMap((id) => {
+        const s = content.sources.find((x) => x.id === id);
+        return s ? [{ title: s.title, url: s.url }] : [];
+      }),
+    }));
 }

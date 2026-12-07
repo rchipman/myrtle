@@ -19,6 +19,7 @@
  *   content/art/ideas.json               IdeaArtManifest (pictures for each key idea's pages)
  *   content/did-you-know/<id>.json       DidYouKnow
  *   content/verses.json                  VerseList (verses for the Did you know card)
+ *   content/world-events.json            WorldEventList (the date card's "Around the same time")
  *   content/echoes/<id>.json             Echo (modern media asides)
  *   content/reference/<id>.json          ThenNow
  *   content/paths/<id>.json              Path
@@ -49,6 +50,8 @@ import {
   DidYouKnow,
   VerseList,
   type VerseOfTheDay,
+  WorldEventList,
+  type WorldEvent,
   Echo,
   Entity,
   KeyIdea,
@@ -98,6 +101,7 @@ export type Content = {
   facts: Located<DidYouKnow>[];
   /** Verses for the Did you know card, and the source they were picked from. */
   verses: { source: string; list: VerseOfTheDay[]; file: string } | null;
+  worldEvents: { list: WorldEvent[]; file: string } | null;
   echoes: Located<Echo>[];
   reference: Located<ThenNow>[];
   paths: Located<Path>[];
@@ -138,6 +142,7 @@ export function loadContent(root = join(process.cwd(), "content")): {
     ideaArt: [],
     facts: [],
     verses: null,
+    worldEvents: null,
     echoes: [],
     reference: [],
     paths: [],
@@ -292,6 +297,12 @@ export function loadContent(root = join(process.cwd(), "content")): {
         list: v.verses,
         file: rel(versesFile),
       };
+  }
+
+  const eventsFile = join(root, "world-events.json");
+  if (existsSync(eventsFile)) {
+    const w = read(eventsFile, WorldEventList);
+    if (w) content.worldEvents = { list: w.events, file: rel(eventsFile) };
   }
 
   for (const file of jsonFiles(join(root, "echoes"))) {

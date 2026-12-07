@@ -146,6 +146,15 @@ than filling the gap.
   It also counts towards "currently reading" like any other started
   thing.
 - **Map**: each World pins its places on the Atlas.
+- **Elsewhere in the world** (Rob, 2026-12-07: "for the 'world of' pages,
+  lets add an elsewhere in the world section that covers keys events in more
+  detail... this ties it all together"). Each World ends with a section on
+  what was happening elsewhere in its years: the events from
+  content/world-events.json inside the World's span, each with its `detail`,
+  its date, its region and a link to its pin on the Atlas
+  (`/atlas?world=1&event=<id>`). The same events feed the date card's
+  "Around the same time" and the Atlas, so one sourced list ties all three
+  together and grows as each book is hydrated.
 
 ## Worlds in Beyond
 

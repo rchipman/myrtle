@@ -50,3 +50,22 @@ export type AtlasMoment = {
   /** Its places on the map, in the order its ideas name them. */
   places: string[];
 };
+
+/** Something happening elsewhere in the world (content/world-events.json). */
+export type AtlasWorldEvent = {
+  id: string;
+  title: string;
+  text: string;
+  detail?: string;
+  region: string;
+  place: string;
+  lat: number;
+  lon: number;
+  approximate: boolean;
+  /** Signed years, BC negative, for matching an era. */
+  from: number;
+  to: number;
+  /** Ready to show: "About 2560 BC". */
+  when: string;
+  sources: { title: string; url: string }[];
+};

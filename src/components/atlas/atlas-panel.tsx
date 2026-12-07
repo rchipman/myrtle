@@ -17,7 +17,7 @@ import {
   Route,
 } from "lucide-react";
 import { useEffect, useRef } from "react";
-import type { AtlasMoment } from "./types";
+import type { AtlasMoment, AtlasWorldEvent } from "./types";
 import { Portrait } from "@/components/myrtle/portrait";
 import { OriginalName, SayName } from "@/components/myrtle/say-name";
 import type { LocationConfidence } from "@/lib/content/schema";
@@ -521,6 +521,61 @@ export function MomentDetail({
         Read it in The Whole Story
         <ArrowRight aria-hidden className="size-3.5" />
       </Link>
+    </>
+  );
+}
+
+/** A world event: what was happening elsewhere, outside the Bible's story. */
+export function EventDetail({
+  event: e,
+  heading,
+}: {
+  event: AtlasWorldEvent;
+  heading: React.RefObject<HTMLHeadingElement | null>;
+}) {
+  return (
+    <>
+      <p className="type-ui-overline text-ink-muted">Elsewhere in the world</p>
+      <h2
+        ref={heading}
+        tabIndex={-1}
+        className="font-reading text-2xl leading-tight text-ink focus:outline-none"
+      >
+        {e.title}
+      </h2>
+      <p className="mt-1 type-ui-caption text-ink-muted">
+        {e.when} · {e.place}, {e.region}
+        {e.approximate && " (the pin is approximate)"}
+      </p>
+      <p className="mt-(--space-2) font-reading text-[1.0625rem] leading-relaxed text-ink">
+        {e.text}
+      </p>
+      {e.detail && (
+        <p className="mt-(--space-2) font-reading text-[1.0625rem] leading-relaxed text-ink-muted">
+          {e.detail}
+        </p>
+      )}
+      {e.sources.length > 0 && (
+        <>
+          <h3 className="mt-(--space-4) type-ui-overline text-ink-muted">
+            Sources
+          </h3>
+          <ul className="mt-1 space-y-1">
+            {e.sources.map((s) => (
+              <li key={s.url}>
+                <a
+                  href={s.url}
+                  rel="noopener noreferrer"
+                  target="_blank"
+                  className="type-ui-caption text-ink underline decoration-rule-strong underline-offset-4 hover:decoration-ink"
+                >
+                  {s.title}
+                </a>
+              </li>
+            ))}
+          </ul>
+        </>
+      )}
     </>
   );
 }

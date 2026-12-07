@@ -55,6 +55,16 @@ Add every person, place and object the deck tags that is not yet an entity
 (content/entities), with a summary, pronunciation, original name and a
 sourced claim. Places with a known location also go on the map.
 
+## 5b. World events (content/world-events.json)
+
+Rob, 2026-12-07: "the goal as always is to help ground the biblical story and
+its date in the real history of the world". For the book's era (ERA_YEARS in
+src/lib/story.ts), add 3 to 6 events from elsewhere in the world that the file
+is thin on: one sourced sentence each (fetched, not from memory), a hedged
+year, a pin (`location`, "approximate" for a region), and a 2 to 4 sentence
+`detail` for the Worlds. Never an event the Bible itself narrates. Spread them
+across regions, not just Greece and Rome.
+
 ## 6. Art
 
 Pictures are part of done. No AI image is made without Rob's go; everything

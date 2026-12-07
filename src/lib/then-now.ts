@@ -69,6 +69,20 @@ export function yearsAgo(
   return { era, near: Math.min(...ago), far: Math.max(...ago) };
 }
 
+/**
+ * A date's span as signed years (BC negative, no year 0): "538 to 332 BC" →
+ * [-538, -332], "AD 70" → [70, 70]. Undefined if it has no year in it.
+ */
+export function dateSpan(date: string): [number, number] | undefined {
+  const text = date.startsWith(DATE) ? date.slice(DATE.length) : date;
+  const bc = !text.startsWith("AD");
+  const years = (text.match(/\d{1,4}/g) ?? []).map((y) =>
+    bc ? -Number(y) : Number(y),
+  );
+  if (years.length === 0) return;
+  return [Math.min(...years), Math.max(...years)];
+}
+
 /** Mentions ride in the same segments as terms, their entry prefixed with "@". */
 const MENTION = "@";
 export const isMention = (entry: string) => entry.startsWith(MENTION);

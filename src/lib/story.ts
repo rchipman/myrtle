@@ -14,6 +14,27 @@ export const ERAS = [
 ] as const;
 export type EraId = (typeof ERAS)[number]["id"];
 
+/**
+ * Each era's rough span in signed years (BC negative), for setting it beside
+ * world history: the Atlas's "Elsewhere in the world" and the Worlds. Broad
+ * on purpose. Before the kings the dates are traditional and debated (the
+ * Exodus span holds both the early and the late date), so they are shown as
+ * "about" and never as fact. Creation has none.
+ */
+export const ERA_YEARS: Record<EraId, [number, number] | null> = {
+  creation: null,
+  patriarchs: [-2100, -1600],
+  exodus: [-1500, -1200],
+  "conquest-judges": [-1250, -1050],
+  kingdom: [-1050, -930],
+  "divided-kingdom": [-930, -586],
+  exile: [-597, -538],
+  return: [-538, -400],
+  jesus: [-6, 33],
+  "early-church": [30, 100],
+  "after-the-bible": [100, 1650],
+};
+
 export const NAV = [
   {
     href: "/read",

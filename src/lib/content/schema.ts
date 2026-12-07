@@ -597,6 +597,43 @@ export const VerseList = z.object({
   verses: z.array(VerseOfTheDay).min(30),
 });
 
+/**
+ * Something happening elsewhere in the world, for the date card's "Around the
+ * same time" (content/world-events.json). Outside the biblical story, so a
+ * reader can set a date in Genesis or Acts beside Egypt, Greece, China or
+ * Rome (Rob, 2026-12-07). Years are signed: BC negative, no year 0.
+ */
+export const WorldEvent = z.object({
+  id: Id,
+  /** A short headline, sentence case: "Athens defeats Persia at Marathon". */
+  title: z.string().min(5).max(70),
+  year: TimeRange,
+  /** The date is approximate: shown as "About 2560 BC". */
+  about: z.boolean(),
+  /** Where, in words a reader knows: "Greece", "Mesopotamia (Iraq)". */
+  region: z.string().min(2).max(40),
+  /** Its pin on the Atlas: the site, or a region's heart ("approximate"). */
+  location: z.object({
+    place: z.string().min(2).max(60),
+    lat: z.number().min(-90).max(90),
+    lon: z.number().min(-180).max(180),
+    confidence: z.enum(["certain", "approximate"]),
+  }),
+  claim: z.lazy(() => Claim),
+  /**
+   * A fuller telling, 2 to 5 sentences, for a World's "Elsewhere in the
+   * world" section (docs/plans/worlds.md). Each fact in it must be in the
+   * claim's sources. The date card shows only claim.text.
+   */
+  detail: z.string().min(40).max(900).optional(),
+  status: Status,
+});
+export type WorldEvent = z.infer<typeof WorldEvent>;
+export const WorldEventList = z.object({
+  $comment: z.string().optional(),
+  events: z.array(WorldEvent).min(1),
+});
+
 export const ECHO_KINDS = [
   "film",
   "tv",

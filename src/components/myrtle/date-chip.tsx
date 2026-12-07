@@ -1,7 +1,9 @@
 import { useId, type CSSProperties, type ReactNode } from "react";
 import { CalendarDays } from "lucide-react";
 import { findDates, yearsAgo } from "@/lib/then-now";
+import { eventsAround } from "@/lib/world-events";
 import { SheetClose } from "./then-now-chip";
+import { AroundThisTime } from "./around-this-time";
 
 const count = (n: number) => n.toLocaleString("en");
 
@@ -15,7 +17,8 @@ const THIS_YEAR = new Date().getFullYear();
 /**
  * A date in the prose ("AD 70", "20 or 19 BC") with the Then & Now dotted
  * underline. Pressing it opens a small card: how long ago that was, and what
- * BC and AD mean. The same native popover as the other chips.
+ * BC and AD mean, and an event from elsewhere in the world around then. The
+ * same native popover as the other chips.
  */
 export function DateChip({
   text,
@@ -30,6 +33,7 @@ export function DateChip({
 }) {
   const anchor = `--${popId}`;
   const { era, near, far } = yearsAgo(text, now);
+  const events = eventsAround(text, popId);
   const card = (h?: string) => (
     <>
       <span className="flex items-center gap-1.5 text-[0.6875rem] tracking-[0.12em] text-ink-muted uppercase">
@@ -53,6 +57,7 @@ export function DateChip({
           : "BC, “before Christ,” counts back from the traditional year of Jesus' birth, so larger numbers are longer ago."}{" "}
         There is no year 0.
       </span>
+      {events.length > 0 && <AroundThisTime events={events} />}
     </>
   );
   return (
