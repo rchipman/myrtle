@@ -266,9 +266,12 @@ function Marks({
 }) {
   const target = jump ? pages.findIndex((p) => p.id === jump.id) : -1;
   const open = !pages[at].cover;
+  // On the ways in themselves the dots step aside for the whole-book link;
+  // they're back as soon as the reader turns back (Rob, 2026-12-06).
+  const there = target === at;
   return (
     <div className="mt-(--space-3) flex flex-wrap items-center justify-center gap-x-(--space-3) gap-y-1">
-      {open && (
+      {open && !there && (
         <span className="flex items-center max-md:hidden">
           {pages.map((p, i) =>
             p.cover ? null : (
