@@ -1,7 +1,22 @@
 "use client";
 
-import type { ReactNode } from "react";
+import { createContext, use, type ReactNode } from "react";
 import { panelIsColumn, useReaderPanel } from "@/components/bible/reader-shell";
+
+/**
+ * The panel entries of the names in a chapter, each once, by glossary key:
+ * the chips look theirs up here instead of each carrying its own copy.
+ */
+const Entries = createContext<Record<string, ReactNode>>({});
+export function MentionEntries({
+  entries,
+  children,
+}: {
+  entries: Record<string, ReactNode>;
+  children: ReactNode;
+}) {
+  return <Entries value={entries}>{children}</Entries>;
+}
 
 /**
  * A name in the prose. In the Bible reader on a wide screen, pressing it
@@ -18,13 +33,15 @@ export function MentionButton({
   popId: string;
   /** Its glossary key. */
   mention: string;
-  /** What the panel shows for it. */
-  entry: ReactNode;
+  /** What the panel shows for it (else its entry in MentionEntries). */
+  entry?: ReactNode;
   /** The place's index id, when it can go on the chapter's map. */
   map?: string;
   children: ReactNode;
 }) {
   const panel = useReaderPanel();
+  const entries = use(Entries);
+  const node = entry ?? entries[mention];
   return (
     <button
       type="button"
@@ -33,10 +50,10 @@ export function MentionButton({
       data-mention={mention}
       className="mention-chip"
       onClick={(e) => {
-        if (!panel || !panelIsColumn()) return;
+        if (!panel || !panelIsColumn() || !node) return;
         // the panel takes it: no sheet
         e.preventDefault();
-        panel.show({ key: mention, node: entry, ...(map && { map }) });
+        panel.show({ key: mention, node, ...(map && { map }) });
       }}
     >
       {children}

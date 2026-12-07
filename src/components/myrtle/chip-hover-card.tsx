@@ -33,7 +33,11 @@ export function ChipHoverCard({
   popId: string;
   children: ReactNode;
 }) {
-  const [open, setOpen] = useState(false);
+  const [isOpen, setOpen] = useState(false);
+  const open = useRef(false);
+  useEffect(() => {
+    open.current = isOpen;
+  }, [isOpen]);
   const [at, setAt] = useState<{ left: number; top: number } | null>(null);
   const card = useRef<HTMLSpanElement>(null);
   const chip = useRef<HTMLElement | null>(null);
@@ -61,16 +65,32 @@ export function ChipHoverCard({
     }, HIDE_AFTER);
   }, [close]);
 
+  // Every chip that opens this sheet: a name said several times in a
+  // chapter shares one card, shown beside whichever mention is hovered.
   useEffect(() => {
-    const el = document.querySelector<HTMLElement>(
-      `[popovertarget="${CSS.escape(popId)}"]`,
-    );
-    chip.current = el;
-    if (!el) return;
+    const els = [
+      ...document.querySelectorAll<HTMLElement>(
+        `[popovertarget="${CSS.escape(popId)}"]`,
+      ),
+    ];
+    if (!els.length) return;
+    chip.current = els[0];
     const hover = window.matchMedia("(hover: hover)");
-    const enter = () => hover.matches && show();
+    const at = (e: Event) => (chip.current = e.currentTarget as HTMLElement);
+    const enter = (e: Event) => {
+      if (!hover.matches) return;
+      at(e);
+      show();
+      // already open beside another mention: move it here
+      if (open.current) setAt(place(chip.current, card.current));
+    };
     const leave = () => hide();
-    const focus = () => el.matches(":focus-visible") && show();
+    const focus = (e: Event) => {
+      if (!(e.currentTarget as HTMLElement).matches(":focus-visible")) return;
+      at(e);
+      show();
+      if (open.current) setAt(place(chip.current, card.current));
+    };
     // Focus moving into the card (its "Another") keeps it open.
     const blur = (e: FocusEvent) => {
       if (!card.current?.contains(e.relatedTarget as Node | null)) hide();
@@ -78,18 +98,22 @@ export function ChipHoverCard({
     const press = () => close();
     const sheet = document.getElementById(popId);
     const toggled = () => sheet?.matches(":popover-open") && close();
-    el.addEventListener("pointerenter", enter);
-    el.addEventListener("pointerleave", leave);
-    el.addEventListener("focus", focus);
-    el.addEventListener("blur", blur);
-    el.addEventListener("pointerdown", press);
+    for (const el of els) {
+      el.addEventListener("pointerenter", enter);
+      el.addEventListener("pointerleave", leave);
+      el.addEventListener("focus", focus);
+      el.addEventListener("blur", blur);
+      el.addEventListener("pointerdown", press);
+    }
     sheet?.addEventListener("toggle", toggled);
     return () => {
-      el.removeEventListener("pointerenter", enter);
-      el.removeEventListener("pointerleave", leave);
-      el.removeEventListener("focus", focus);
-      el.removeEventListener("blur", blur);
-      el.removeEventListener("pointerdown", press);
+      for (const el of els) {
+        el.removeEventListener("pointerenter", enter);
+        el.removeEventListener("pointerleave", leave);
+        el.removeEventListener("focus", focus);
+        el.removeEventListener("blur", blur);
+        el.removeEventListener("pointerdown", press);
+      }
       sheet?.removeEventListener("toggle", toggled);
       cancel();
     };
@@ -97,7 +121,7 @@ export function ChipHoverCard({
 
   // Escape closes it; scrolling and resizing move it with the chip.
   useEffect(() => {
-    if (!open) return;
+    if (!isOpen) return;
     const key = (e: KeyboardEvent) => e.key === "Escape" && close();
     const move = () => setAt(place(chip.current, card.current));
     document.addEventListener("keydown", key);
@@ -108,14 +132,14 @@ export function ChipHoverCard({
       window.removeEventListener("scroll", move, { capture: true });
       window.removeEventListener("resize", move);
     };
-  }, [open, close]);
+  }, [isOpen, close]);
 
   // Measure before paint, so it never shows in the wrong place. The card's own
   // listeners are native: React's enter and leave events are worked out over
   // the React tree, which a portal does not match.
   useLayoutEffect(() => {
     const el = card.current;
-    if (!open || !el) return;
+    if (!isOpen || !el) return;
     setAt(place(chip.current, el));
     const enter = () => cancel();
     const leave = () => hide();
@@ -125,9 +149,9 @@ export function ChipHoverCard({
       el.removeEventListener("pointerenter", enter);
       el.removeEventListener("pointerleave", leave);
     };
-  }, [open, hide]);
+  }, [isOpen, hide]);
 
-  if (!open) return null;
+  if (!isOpen) return null;
   return createPortal(
     <span
       ref={card}

@@ -12,7 +12,7 @@ import { chapterEra } from "@/lib/content/name-reach";
 import { ChapterPanel } from "@/components/bible/chapter-panel";
 import { LastChapterRecorder } from "@/components/bible/last-chapter-recorder";
 import { PanelToggle, ReaderShell } from "@/components/bible/reader-shell";
-import { ChapterText } from "@/components/myrtle/chapter-text";
+import { ChapterMentions, ChapterText } from "@/components/myrtle/chapter-text";
 import { EscapeTo } from "@/components/shell/escape-to";
 import { FocusBar } from "@/components/shell/focus-bar";
 import { ReadingSurface } from "@/components/myrtle/reading-surface";
@@ -70,6 +70,11 @@ export async function generateMetadata({
   return at ? { title: `${at[0].name} ${at[1]}` } : {};
 }
 
+/**
+ * The chapters either side, prefetched whole (Rob, 2026-12-07: switching
+ * chapters was slow): a chapter not yet built takes the server most of a
+ * second, so it is built while the reader is still on this one.
+ */
 function ChapterNav({ osis, chapter }: { osis: string; chapter: number }) {
   const { prev, next } = neighbours(osis, chapter);
   const label = (c: { osis: string; chapter: number }) =>
@@ -85,6 +90,7 @@ function ChapterNav({ osis, chapter }: { osis: string; chapter: number }) {
           <Link
             href={bibleHref(prev.osis, prev.chapter)}
             rel="prev"
+            prefetch
             className={`-ml-3 ${FOCUS_QUIET}`}
           >
             <ArrowLeft aria-hidden className="size-4" />
@@ -98,6 +104,7 @@ function ChapterNav({ osis, chapter }: { osis: string; chapter: number }) {
           <Link
             href={bibleHref(next.osis, next.chapter)}
             rel="next"
+            prefetch
             className={`-mr-3 ${FOCUS_QUIET}`}
           >
             <span className="sr-only sm:not-sr-only">{label(next)}</span>
@@ -153,6 +160,8 @@ export default async function Page({
     label: `${BOOK_BY_OSIS.get(after.osis)!.name} ${after.chapter}`,
   };
   const links = chapterLinks(book.osis, chapter);
+  const scope = `${book.osis.toLowerCase()}-${chapter}`;
+  const texts = TRANSLATIONS.map((t) => chapterView(t.id, book.osis, chapter));
   // Every chapter checked: the bookmark is earned by the questions and the test.
   const all = chapterQuizzes(id);
   const test =
@@ -218,45 +227,48 @@ export default async function Page({
             </p>
           </div>
         </header>
-        {TRANSLATIONS.map((t) => {
-          const { blocks, views } = chapterView(t.id, book.osis, chapter);
-          const audio =
-            t.id === "BSB" ? chapterAudio(book.osis, chapter) : undefined;
-          return (
-            <ReadingSurface key={t.id}>
-              <div
-                data-tr={t.id}
-                lang="en"
-                className="read-scripture text-read-0 leading-read"
-              >
-                {audio && (
-                  <ReadAlong
-                    audio={audio}
-                    speech={Object.fromEntries(
-                      blocks.flatMap((b) =>
-                        b.type === "verses"
-                          ? b.verses.map((v) => [v.v, v.speech ?? []])
-                          : [],
-                      ),
-                    )}
-                    speakers={chapterSpeakers(blocks)}
-                    cues={links.cues}
-                    prefix={t.id.toLowerCase()}
-                    hasNext={!!next}
+        <ChapterMentions texts={texts} scope={scope}>
+          {TRANSLATIONS.map((t, i) => {
+            const { blocks, views } = texts[i];
+            const audio =
+              t.id === "BSB" ? chapterAudio(book.osis, chapter) : undefined;
+            return (
+              <ReadingSurface key={t.id}>
+                <div
+                  data-tr={t.id}
+                  lang="en"
+                  className="read-scripture text-read-0 leading-read"
+                >
+                  {audio && (
+                    <ReadAlong
+                      audio={audio}
+                      speech={Object.fromEntries(
+                        blocks.flatMap((b) =>
+                          b.type === "verses"
+                            ? b.verses.map((v) => [v.v, v.speech ?? []])
+                            : [],
+                        ),
+                      )}
+                      speakers={chapterSpeakers(blocks)}
+                      cues={links.cues}
+                      prefix={t.id.toLowerCase()}
+                      hasNext={!!next}
+                    />
+                  )}
+                  <ChapterText
+                    blocks={blocks}
+                    views={views}
+                    idPrefix={t.id.toLowerCase()}
+                    scope={scope}
                   />
-                )}
-                <ChapterText
-                  blocks={blocks}
-                  views={views}
-                  idPrefix={t.id.toLowerCase()}
-                />
-                <p className="mt-6 font-sans text-xs text-ink-muted">
-                  {t.credit} ({t.id}). Names from STEPBible.org, CC BY 4.0.
-                </p>
-              </div>
-            </ReadingSurface>
-          );
-        })}
+                  <p className="mt-6 font-sans text-xs text-ink-muted">
+                    {t.credit} ({t.id}). Names from STEPBible.org, CC BY 4.0.
+                  </p>
+                </div>
+              </ReadingSurface>
+            );
+          })}
+        </ChapterMentions>
         <ChapterFinish
           book={id}
           chapter={chapter}

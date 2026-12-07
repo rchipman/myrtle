@@ -49,6 +49,33 @@ export function MentionChip({
   /** Unique on the page. */
   popId: string;
 }) {
+  return (
+    <>
+      <MentionButton
+        popId={popId}
+        mention={view.key}
+        entry={<MentionEntry view={view} />}
+        map={view.map?.focus}
+      >
+        {text}
+      </MentionButton>
+      <MentionCards view={view} popId={popId} />
+    </>
+  );
+}
+
+/**
+ * A name's cards, once: the hover card and the sheet. Every chip that names
+ * the same popId shares them (a chapter says "Abraham" thirty times; its
+ * cards are on the page once).
+ */
+export function MentionCards({
+  view,
+  popId,
+}: {
+  view: MentionView;
+  popId: string;
+}) {
   const card = (h?: string) => (
     <>
       <span className="flex items-start gap-3">
@@ -113,14 +140,6 @@ export function MentionChip({
   );
   return (
     <>
-      <MentionButton
-        popId={popId}
-        mention={view.key}
-        entry={<MentionEntry view={view} />}
-        map={view.map?.focus}
-      >
-        {text}
-      </MentionButton>
       <ChipHoverCard popId={popId}>{card()}</ChipHoverCard>
       <span
         id={popId}

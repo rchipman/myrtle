@@ -1,7 +1,9 @@
 import type { ReactNode } from "react";
 import type { ChapterBlock, ChapterVerse } from "@/lib/content/bible-chapter";
 import { DropCapInitial, splitDropCap } from "./drop-cap";
-import { MentionChip, type MentionView } from "./mention-chip";
+import { MentionCards, type MentionView } from "./mention-chip";
+import { MentionButton, MentionEntries } from "./mention-button";
+import { MentionEntry } from "./mention-entry";
 
 type Said = NonNullable<ChapterVerse["speech"]>[number];
 
@@ -58,12 +60,12 @@ function plain(
 function Verse({
   verse,
   views,
-  idPrefix,
+  scope,
   lead,
 }: {
   verse: ChapterVerse;
   views: Map<string, MentionView>;
-  idPrefix: string;
+  scope: string;
   /** Characters at the start already shown as the drop cap. */
   lead?: number;
 }) {
@@ -77,12 +79,14 @@ function Verse({
     const view = views.get(p.id);
     if (!view) return plain(text, from, verse.speech, `${i}`);
     const chip = (
-      <MentionChip
+      <MentionButton
         key={i}
-        text={text}
-        view={view}
-        popId={`${idPrefix}-${verse.v}-${p.id}`}
-      />
+        popId={mentionPop(scope, p.id)}
+        mention={view.key}
+        map={view.map?.focus}
+      >
+        {text}
+      </MentionButton>
     );
     const said = saidAt(verse.speech, from, at);
     return said ? (
@@ -107,6 +111,55 @@ function opening(blocks: ChapterBlock[]) {
 }
 
 /**
+ * The sheet a name opens: one per name in the chapter, whatever the
+ * translation. `scope` is the chapter ("gen-36"): a page left stays mounted,
+ * hidden, and its sheets must not answer this page's names.
+ */
+const mentionPop = (scope: string, id: string) => `mention-${scope}-${id}`;
+
+/**
+ * The names a chapter's translations mention, each once: its panel entry for
+ * the chips to look up, and its hover card and sheet (Rob, 2026-12-07:
+ * switching chapters was slow; a name said thirty times carried thirty
+ * copies of its cards, in each translation). Outside the translations, so a
+ * hidden one never hides a sheet.
+ */
+export function ChapterMentions({
+  texts,
+  scope,
+  children,
+}: {
+  scope: string;
+  texts: { blocks: ChapterBlock[]; views: Map<string, MentionView> }[];
+  children: ReactNode;
+}) {
+  const used = new Map<string, MentionView>();
+  for (const { blocks, views } of texts)
+    for (const b of blocks)
+      if (b.type === "verses")
+        for (const v of b.verses)
+          for (const p of v.pieces) {
+            if (typeof p === "string" || used.has(p.id)) continue;
+            const view = views.get(p.id);
+            if (view) used.set(p.id, view);
+          }
+  const entries = Object.fromEntries(
+    [...used.values()].map((view) => [
+      view.key,
+      <MentionEntry key={view.key} view={view} />,
+    ]),
+  );
+  return (
+    <MentionEntries entries={entries}>
+      {children}
+      {[...used].map(([id, view]) => (
+        <MentionCards key={id} view={view} popId={mentionPop(scope, id)} />
+      ))}
+    </MentionEntries>
+  );
+}
+
+/**
  * A chapter of scripture: section headings, then paragraphs of verses with
  * their numbers, an illuminated initial (Rob, 2026-12-07), dialogue set as
  * the reader chooses with the speaker on hover, the words of God and of Jesus
@@ -117,9 +170,12 @@ export function ChapterText({
   blocks,
   views,
   idPrefix,
+  scope,
 }: {
   blocks: ChapterBlock[];
   views: Map<string, MentionView>;
+  /** The chapter ("gen-36"), as given to ChapterMentions. */
+  scope: string;
   /** Unique on the page (one per translation shown). */
   idPrefix: string;
 }) {
@@ -162,7 +218,7 @@ export function ChapterText({
                   <Verse
                     verse={v}
                     views={views}
-                    idPrefix={idPrefix}
+                    scope={scope}
                     lead={lead?.lead.length}
                   />{" "}
                 </span>
