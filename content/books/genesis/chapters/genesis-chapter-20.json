@@ -1,0 +1,42 @@
+{
+  "id": "genesis-chapter-20",
+  "book": "genesis",
+  "chapter": 20,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Who takes Sarah after Abraham says she is his sister?",
+      "choices": [
+        "Pharaoh",
+        "Abimelech king of Gerar",
+        "The king of Sodom",
+        "Melchizedek"
+      ],
+      "answer": 1,
+      "explanation": "Abimelech king of Gerar sends for Sarah and takes her.",
+      "ref": "Gen 20:2"
+    },
+    {
+      "id": "q2",
+      "prompt": "How does God warn Abimelech?",
+      "choices": [
+        "Through an angel at the gate",
+        "In a dream",
+        "Through Abraham's prayer",
+        "By a plague of locusts"
+      ],
+      "answer": 1,
+      "explanation": "God comes to Abimelech in a dream by night and warns him.",
+      "ref": "Gen 20:3"
+    },
+    {
+      "id": "q3",
+      "prompt": "What does God call Abraham when speaking to Abimelech?",
+      "choices": ["A king", "A prophet", "A stranger", "A priest"],
+      "answer": 1,
+      "explanation": "God says Abraham is a prophet and will pray for him.",
+      "ref": "Gen 20:7"
+    }
+  ],
+  "status": "draft"
+}

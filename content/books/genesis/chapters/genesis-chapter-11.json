@@ -1,0 +1,47 @@
+{
+  "id": "genesis-chapter-11",
+  "book": "genesis",
+  "chapter": 11,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What do the people want to build at Babel?",
+      "choices": [
+        "A city with a tower reaching to the heavens",
+        "A temple to the LORD",
+        "An ark",
+        "A wall around Eden"
+      ],
+      "answer": 0,
+      "explanation": "They say, Let us build for ourselves a city with a tower that reaches to the heavens.",
+      "ref": "Gen 11:4"
+    },
+    {
+      "id": "q2",
+      "prompt": "How does the LORD stop the building?",
+      "choices": [
+        "He sends a flood",
+        "He sends fire",
+        "He destroys the tower with wind",
+        "He confuses their language and scatters them"
+      ],
+      "answer": 3,
+      "explanation": "The LORD confuses the language of the whole earth and scatters them over the face of all the earth.",
+      "ref": "Gen 11:9"
+    },
+    {
+      "id": "q3",
+      "prompt": "What does Genesis 11 say about Sarai?",
+      "choices": [
+        "She is barren and has no child",
+        "She is Abram's sister only",
+        "She is from Egypt",
+        "She has many sons"
+      ],
+      "answer": 0,
+      "explanation": "Sarai is barren; she has no children.",
+      "ref": "Gen 11:30"
+    }
+  ],
+  "status": "draft"
+}

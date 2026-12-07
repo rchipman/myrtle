@@ -1,0 +1,47 @@
+{
+  "id": "genesis-chapter-2",
+  "book": "genesis",
+  "chapter": 2,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What does God do on the seventh day?",
+      "choices": [
+        "He makes the animals",
+        "He plants the garden",
+        "He rests and blesses the day",
+        "He makes the woman"
+      ],
+      "answer": 2,
+      "explanation": "God rests on the seventh day from His work, blesses it and sanctifies it.",
+      "ref": "Gen 2:2-3"
+    },
+    {
+      "id": "q2",
+      "prompt": "Which tree are the man and woman told not to eat from?",
+      "choices": [
+        "The tree of life",
+        "The tree of the knowledge of good and evil",
+        "The fig tree",
+        "The olive tree"
+      ],
+      "answer": 1,
+      "explanation": "God commands the man not to eat from the tree of the knowledge of good and evil.",
+      "ref": "Gen 2:16-17"
+    },
+    {
+      "id": "q3",
+      "prompt": "From what does God make the woman?",
+      "choices": [
+        "The dust of the ground",
+        "The water of the river",
+        "A rib taken from the man",
+        "Nothing at all"
+      ],
+      "answer": 2,
+      "explanation": "God makes the woman from the rib He took from the man.",
+      "ref": "Gen 2:21-22"
+    }
+  ],
+  "status": "draft"
+}

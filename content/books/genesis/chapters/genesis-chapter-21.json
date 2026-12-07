@@ -1,0 +1,47 @@
+{
+  "id": "genesis-chapter-21",
+  "book": "genesis",
+  "chapter": 21,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "How old is Abraham when Isaac is born?",
+      "choices": [
+        "Seventy-five",
+        "Ninety-nine",
+        "A hundred",
+        "A hundred and twenty"
+      ],
+      "answer": 2,
+      "explanation": "Abraham is a hundred years old when his son Isaac is born.",
+      "ref": "Gen 21:5"
+    },
+    {
+      "id": "q2",
+      "prompt": "What does God open Hagar's eyes to see in the wilderness?",
+      "choices": [
+        "An angel with bread",
+        "A well of water",
+        "A city",
+        "A spring of oil"
+      ],
+      "answer": 1,
+      "explanation": "God opens her eyes, and she sees a well of water.",
+      "ref": "Gen 21:19"
+    },
+    {
+      "id": "q3",
+      "prompt": "What does Sarah say about Isaac's birth?",
+      "choices": [
+        "God has forgotten her",
+        "God has made her laugh, and all who hear will laugh with her",
+        "She is too old to rejoice",
+        "Hagar is to raise him"
+      ],
+      "answer": 1,
+      "explanation": "Sarah says God has made her laugh, and everyone who hears will laugh with her.",
+      "ref": "Gen 21:6"
+    }
+  ],
+  "status": "draft"
+}

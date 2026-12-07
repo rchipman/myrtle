@@ -1,0 +1,42 @@
+{
+  "id": "genesis-chapter-28",
+  "book": "genesis",
+  "chapter": 28,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What does Jacob see in his dream at Bethel?",
+      "choices": [
+        "A stairway to heaven with angels going up and down",
+        "A burning bush",
+        "Seven fat cows",
+        "A ladder of fire falling"
+      ],
+      "answer": 0,
+      "explanation": "He dreams of a stairway resting on the earth with its top reaching heaven, and the angels of God going up and down on it.",
+      "ref": "Gen 28:12"
+    },
+    {
+      "id": "q2",
+      "prompt": "What does Jacob call the place?",
+      "choices": ["Peniel", "Mahanaim", "Hebron", "Bethel"],
+      "answer": 3,
+      "explanation": "He names that place Bethel.",
+      "ref": "Gen 28:19"
+    },
+    {
+      "id": "q3",
+      "prompt": "What does Jacob vow to give God?",
+      "choices": [
+        "A tenth of all God gives him",
+        "His firstborn son",
+        "His flocks",
+        "A golden altar"
+      ],
+      "answer": 0,
+      "explanation": "Jacob vows to give God a tenth of all that God gives him.",
+      "ref": "Gen 28:22"
+    }
+  ],
+  "status": "draft"
+}

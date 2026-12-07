@@ -1,0 +1,42 @@
+{
+  "id": "genesis-chapter-31",
+  "book": "genesis",
+  "chapter": 31,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What does Rachel steal from her father?",
+      "choices": [
+        "His silver",
+        "His best ram",
+        "His household gods",
+        "His blessing"
+      ],
+      "answer": 2,
+      "explanation": "Rachel steals her father's household gods.",
+      "ref": "Gen 31:19"
+    },
+    {
+      "id": "q2",
+      "prompt": "How long has Jacob served Laban, he says?",
+      "choices": [
+        "Seven years",
+        "Twenty years",
+        "Fourteen years",
+        "Forty years"
+      ],
+      "answer": 1,
+      "explanation": "Jacob says he has been in Laban's household twenty years.",
+      "ref": "Gen 31:41"
+    },
+    {
+      "id": "q3",
+      "prompt": "What do Jacob and Laban set up as a witness between them?",
+      "choices": ["A heap of stones", "An altar of wood", "A well", "A tower"],
+      "answer": 0,
+      "explanation": "They gather stones and make a mound, a witness between them.",
+      "ref": "Gen 31:46-48"
+    }
+  ],
+  "status": "draft"
+}

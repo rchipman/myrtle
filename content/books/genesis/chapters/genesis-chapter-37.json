@@ -1,0 +1,42 @@
+{
+  "id": "genesis-chapter-37",
+  "book": "genesis",
+  "chapter": 37,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What does Jacob give Joseph?",
+      "choices": [
+        "A robe of many colors",
+        "A gold ring",
+        "A flock of his own",
+        "A signet seal"
+      ],
+      "answer": 0,
+      "explanation": "Israel loves Joseph more than his other sons and makes him a robe of many colors.",
+      "ref": "Gen 37:3"
+    },
+    {
+      "id": "q2",
+      "prompt": "What does Joseph dream bows down to him?",
+      "choices": [
+        "Seven fat cows",
+        "His brothers' sheaves, and then the sun, moon and eleven stars",
+        "A vine with three branches",
+        "The trees of the field"
+      ],
+      "answer": 1,
+      "explanation": "Joseph dreams of his brothers' sheaves bowing to his, and then of the sun, moon and eleven stars bowing to him.",
+      "ref": "Gen 37:7-9"
+    },
+    {
+      "id": "q3",
+      "prompt": "Who suggests selling Joseph rather than killing him?",
+      "choices": ["Reuben", "Simeon", "Judah", "Benjamin"],
+      "answer": 2,
+      "explanation": "Judah asks what they gain by killing their brother and says, Come, let us sell him to the Ishmaelites.",
+      "ref": "Gen 37:26-27"
+    }
+  ],
+  "status": "draft"
+}

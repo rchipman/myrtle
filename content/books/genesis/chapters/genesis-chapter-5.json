@@ -1,0 +1,37 @@
+{
+  "id": "genesis-chapter-5",
+  "book": "genesis",
+  "chapter": 5,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What happens to Enoch?",
+      "choices": [
+        "He dies in a flood",
+        "He builds a city",
+        "He walks with God and then is no more, because God takes him",
+        "He is killed by Cain"
+      ],
+      "answer": 2,
+      "explanation": "Enoch walks with God, and then he is no more, because God takes him away.",
+      "ref": "Gen 5:24"
+    },
+    {
+      "id": "q2",
+      "prompt": "Who lives to be 969 years old?",
+      "choices": ["Adam", "Methuselah", "Noah", "Seth"],
+      "answer": 1,
+      "explanation": "Methuselah lives 969 years in all, the longest age given in Genesis.",
+      "ref": "Gen 5:27"
+    },
+    {
+      "id": "q3",
+      "prompt": "Whom does Adam father in his own likeness after Abel's death?",
+      "choices": ["Enoch", "Seth", "Cain", "Lamech"],
+      "answer": 1,
+      "explanation": "At 130 Adam has a son in his own likeness and names him Seth.",
+      "ref": "Gen 5:3"
+    }
+  ],
+  "status": "draft"
+}

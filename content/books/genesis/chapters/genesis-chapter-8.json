@@ -1,0 +1,47 @@
+{
+  "id": "genesis-chapter-8",
+  "book": "genesis",
+  "chapter": 8,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Where does the ark come to rest?",
+      "choices": [
+        "On Mount Sinai",
+        "On the mountains of Ararat",
+        "On Mount Zion",
+        "By the Nile"
+      ],
+      "answer": 1,
+      "explanation": "The ark comes to rest on the mountains of Ararat.",
+      "ref": "Gen 8:4"
+    },
+    {
+      "id": "q2",
+      "prompt": "What does the dove bring back the second time?",
+      "choices": [
+        "A freshly plucked olive leaf",
+        "A twig of fig",
+        "Nothing",
+        "A grain of wheat"
+      ],
+      "answer": 0,
+      "explanation": "The dove returns with a freshly plucked olive leaf in her beak.",
+      "ref": "Gen 8:11"
+    },
+    {
+      "id": "q3",
+      "prompt": "What is the first thing Noah does after leaving the ark?",
+      "choices": [
+        "He plants a vineyard",
+        "He builds an altar to the LORD",
+        "He builds a city",
+        "He names the animals"
+      ],
+      "answer": 1,
+      "explanation": "Noah builds an altar to the LORD and offers burnt offerings on it.",
+      "ref": "Gen 8:20"
+    }
+  ],
+  "status": "draft"
+}

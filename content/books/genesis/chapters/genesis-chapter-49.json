@@ -1,0 +1,42 @@
+{
+  "id": "genesis-chapter-49",
+  "book": "genesis",
+  "chapter": 49,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What does Jacob say will not depart from Judah?",
+      "choices": [
+        "The birthright",
+        "The priesthood",
+        "The scepter",
+        "The land of Goshen"
+      ],
+      "answer": 2,
+      "explanation": "Jacob says the scepter will not depart from Judah.",
+      "ref": "Gen 49:10"
+    },
+    {
+      "id": "q2",
+      "prompt": "Which son does Jacob compare to a lion's cub?",
+      "choices": ["Dan", "Judah", "Benjamin", "Reuben"],
+      "answer": 1,
+      "explanation": "Judah is a young lion.",
+      "ref": "Gen 49:9"
+    },
+    {
+      "id": "q3",
+      "prompt": "Where does Jacob ask to be buried?",
+      "choices": [
+        "At Bethel",
+        "In Egypt",
+        "Beside Rachel near Bethlehem",
+        "In the cave of Machpelah"
+      ],
+      "answer": 3,
+      "explanation": "Jacob asks to be buried with his fathers in the cave in the field of Machpelah.",
+      "ref": "Gen 49:29-30"
+    }
+  ],
+  "status": "draft"
+}

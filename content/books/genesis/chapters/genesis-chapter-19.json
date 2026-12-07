@@ -1,0 +1,42 @@
+{
+  "id": "genesis-chapter-19",
+  "book": "genesis",
+  "chapter": 19,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Who comes to Lot in Sodom?",
+      "choices": [
+        "Two angels",
+        "Abraham and Isaac",
+        "The king of Sodom",
+        "Three shepherds"
+      ],
+      "answer": 0,
+      "explanation": "The two angels arrive at Sodom in the evening while Lot is sitting in the gateway.",
+      "ref": "Gen 19:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "What happens to Lot's wife?",
+      "choices": [
+        "She stays in Sodom",
+        "She looks back and becomes a pillar of salt",
+        "She is carried off by the angels",
+        "She reaches Zoar first"
+      ],
+      "answer": 1,
+      "explanation": "Lot's wife looks back and becomes a pillar of salt.",
+      "ref": "Gen 19:26"
+    },
+    {
+      "id": "q3",
+      "prompt": "Where does Lot first flee?",
+      "choices": ["Hebron", "Zoar", "Bethel", "Egypt"],
+      "answer": 1,
+      "explanation": "Lot asks to flee to a small town, and so it is called Zoar.",
+      "ref": "Gen 19:20-22"
+    }
+  ],
+  "status": "draft"
+}

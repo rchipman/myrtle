@@ -1,0 +1,37 @@
+{
+  "id": "genesis-chapter-7",
+  "book": "genesis",
+  "chapter": 7,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "How many of each clean animal does Noah take?",
+      "choices": ["One pair", "Three pairs", "Twelve pairs", "Seven pairs"],
+      "answer": 3,
+      "explanation": "God tells Noah to take seven pairs of every kind of clean animal.",
+      "ref": "Gen 7:2"
+    },
+    {
+      "id": "q2",
+      "prompt": "For how long does rain fall on the earth?",
+      "choices": [
+        "Seven days",
+        "A hundred and fifty days",
+        "A whole year",
+        "Forty days and forty nights"
+      ],
+      "answer": 3,
+      "explanation": "Rain falls on the earth forty days and forty nights.",
+      "ref": "Gen 7:12"
+    },
+    {
+      "id": "q3",
+      "prompt": "Who shuts the door of the ark?",
+      "choices": ["Noah", "The LORD", "Shem", "An angel"],
+      "answer": 1,
+      "explanation": "After they go in, the LORD shuts them in.",
+      "ref": "Gen 7:16"
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,42 @@
+{
+  "id": "genesis-chapter-36",
+  "book": "genesis",
+  "chapter": 36,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Who is Esau also called?",
+      "choices": ["Edom", "Seir", "Amalek", "Teman"],
+      "answer": 0,
+      "explanation": "This is the account of Esau, that is, Edom.",
+      "ref": "Gen 36:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "Why does Esau move away from Jacob?",
+      "choices": [
+        "They quarrel again",
+        "God sends him to Egypt",
+        "The land cannot support both of them with their livestock",
+        "Jacob drives him out"
+      ],
+      "answer": 2,
+      "explanation": "Their possessions are too great for them to live together, so Esau moves away.",
+      "ref": "Gen 36:7"
+    },
+    {
+      "id": "q3",
+      "prompt": "Where does Esau settle?",
+      "choices": [
+        "In Gerar",
+        "In Haran",
+        "In Goshen",
+        "In the hill country of Seir"
+      ],
+      "answer": 3,
+      "explanation": "Esau, that is Edom, settles in the hill country of Seir.",
+      "ref": "Gen 36:8"
+    }
+  ],
+  "status": "draft"
+}

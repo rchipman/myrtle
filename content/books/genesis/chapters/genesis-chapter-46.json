@@ -1,0 +1,42 @@
+{
+  "id": "genesis-chapter-46",
+  "book": "genesis",
+  "chapter": 46,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Where does God speak to Jacob on the way to Egypt?",
+      "choices": [
+        "At Beersheba, in visions of the night",
+        "At Bethel, in a dream",
+        "At the Jabbok",
+        "In Goshen"
+      ],
+      "answer": 0,
+      "explanation": "At Beersheba God speaks to Israel in visions of the night.",
+      "ref": "Gen 46:1-2"
+    },
+    {
+      "id": "q2",
+      "prompt": "How many of Jacob's household go to Egypt, all told?",
+      "choices": ["Twelve", "Forty", "Seventy", "Three hundred"],
+      "answer": 2,
+      "explanation": "All the members of Jacob's family who went to Egypt were seventy.",
+      "ref": "Gen 46:27"
+    },
+    {
+      "id": "q3",
+      "prompt": "Where do Joseph's family settle?",
+      "choices": [
+        "Along the Nile in Thebes",
+        "The land of Goshen",
+        "Near Pharaoh's palace",
+        "In the desert of Shur"
+      ],
+      "answer": 1,
+      "explanation": "Joseph tells them to say they are herdsmen so they may dwell in the land of Goshen.",
+      "ref": "Gen 46:34"
+    }
+  ],
+  "status": "draft"
+}

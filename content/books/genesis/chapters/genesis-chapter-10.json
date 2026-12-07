@@ -1,0 +1,42 @@
+{
+  "id": "genesis-chapter-10",
+  "book": "genesis",
+  "chapter": 10,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Who is called a mighty hunter before the LORD?",
+      "choices": ["Esau", "Nimrod", "Ishmael", "Japheth"],
+      "answer": 1,
+      "explanation": "Nimrod is a mighty hunter before the LORD.",
+      "ref": "Gen 10:9"
+    },
+    {
+      "id": "q2",
+      "prompt": "Whose sons are listed in Genesis 10?",
+      "choices": [
+        "Abraham, Isaac and Jacob",
+        "Shem, Ham and Japheth",
+        "Cain, Abel and Seth",
+        "The twelve tribes"
+      ],
+      "answer": 1,
+      "explanation": "Genesis 10 gives the descendants of Noah's sons Shem, Ham and Japheth.",
+      "ref": "Gen 10:1"
+    },
+    {
+      "id": "q3",
+      "prompt": "What spreads out from the clans of Noah's sons after the flood?",
+      "choices": [
+        "The tribes of Israel",
+        "The nations of the earth",
+        "The kings of Egypt",
+        "The angels"
+      ],
+      "answer": 1,
+      "explanation": "From these clans the nations spread out over the earth after the flood.",
+      "ref": "Gen 10:32"
+    }
+  ],
+  "status": "draft"
+}

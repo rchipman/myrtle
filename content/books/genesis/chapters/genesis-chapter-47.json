@@ -1,0 +1,47 @@
+{
+  "id": "genesis-chapter-47",
+  "book": "genesis",
+  "chapter": 47,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "How old is Jacob when he stands before Pharaoh?",
+      "choices": [
+        "A hundred and thirty",
+        "A hundred",
+        "Ninety",
+        "A hundred and seventy-five"
+      ],
+      "answer": 0,
+      "explanation": "Jacob tells Pharaoh the years of his pilgrimage are a hundred and thirty.",
+      "ref": "Gen 47:9"
+    },
+    {
+      "id": "q2",
+      "prompt": "What do the Egyptians give for grain once their money runs out?",
+      "choices": [
+        "Their gold",
+        "Their gods",
+        "Their livestock, then their land and themselves",
+        "Nothing; it is free"
+      ],
+      "answer": 2,
+      "explanation": "They give their livestock, then their land and themselves, in exchange for food.",
+      "ref": "Gen 47:17-19"
+    },
+    {
+      "id": "q3",
+      "prompt": "Where does Jacob ask to be buried?",
+      "choices": [
+        "In Goshen",
+        "In Pharaoh's tomb",
+        "With his fathers, not in Egypt",
+        "Beside Rachel"
+      ],
+      "answer": 2,
+      "explanation": "Jacob asks Joseph not to bury him in Egypt but to carry him out and bury him with his fathers.",
+      "ref": "Gen 47:29-30"
+    }
+  ],
+  "status": "draft"
+}

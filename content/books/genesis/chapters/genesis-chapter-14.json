@@ -1,0 +1,47 @@
+{
+  "id": "genesis-chapter-14",
+  "book": "genesis",
+  "chapter": 14,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Why does Abram go to war?",
+      "choices": [
+        "To win land from Egypt",
+        "To capture Sodom",
+        "To defend Melchizedek",
+        "To rescue Lot, who has been taken captive"
+      ],
+      "answer": 3,
+      "explanation": "When Abram hears that his relative has been taken captive, he leads out his trained men.",
+      "ref": "Gen 14:14"
+    },
+    {
+      "id": "q2",
+      "prompt": "Who is Melchizedek?",
+      "choices": [
+        "King of Sodom",
+        "King of Salem and priest of God Most High",
+        "Abram's servant",
+        "A prophet from Egypt"
+      ],
+      "answer": 1,
+      "explanation": "Melchizedek king of Salem brings out bread and wine; he is priest of God Most High.",
+      "ref": "Gen 14:18"
+    },
+    {
+      "id": "q3",
+      "prompt": "What does Abram give Melchizedek?",
+      "choices": [
+        "A tenth of everything",
+        "His son",
+        "All the spoils",
+        "Nothing"
+      ],
+      "answer": 0,
+      "explanation": "Abram gives him a tenth of everything.",
+      "ref": "Gen 14:20"
+    }
+  ],
+  "status": "draft"
+}

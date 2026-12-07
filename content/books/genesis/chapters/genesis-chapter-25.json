@@ -1,0 +1,42 @@
+{
+  "id": "genesis-chapter-25",
+  "book": "genesis",
+  "chapter": 25,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What does Esau sell to Jacob?",
+      "choices": ["His birthright", "His flocks", "His blessing", "His wife"],
+      "answer": 0,
+      "explanation": "Esau sells his birthright to Jacob for bread and lentil stew.",
+      "ref": "Gen 25:33-34"
+    },
+    {
+      "id": "q2",
+      "prompt": "What does the LORD tell Rebekah about the twins?",
+      "choices": [
+        "They will both be kings",
+        "Two nations are in her womb, and the older will serve the younger",
+        "Only one will live",
+        "They will never part"
+      ],
+      "answer": 1,
+      "explanation": "The LORD says two nations are in her womb and the older will serve the younger.",
+      "ref": "Gen 25:23"
+    },
+    {
+      "id": "q3",
+      "prompt": "Which sons bury Abraham?",
+      "choices": [
+        "Isaac and Ishmael",
+        "Jacob and Esau",
+        "Lot and Isaac",
+        "His servants alone"
+      ],
+      "answer": 0,
+      "explanation": "His sons Isaac and Ishmael bury him in the cave of Machpelah.",
+      "ref": "Gen 25:9"
+    }
+  ],
+  "status": "draft"
+}

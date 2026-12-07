@@ -1,0 +1,42 @@
+{
+  "id": "genesis-chapter-16",
+  "book": "genesis",
+  "chapter": 16,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Who is Hagar?",
+      "choices": [
+        "Abram's sister",
+        "Sarai's Egyptian servant",
+        "Lot's wife",
+        "A woman of Moab"
+      ],
+      "answer": 1,
+      "explanation": "Sarai has an Egyptian maidservant named Hagar.",
+      "ref": "Gen 16:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "What does Hagar call the LORD who spoke to her?",
+      "choices": [
+        "You are the God who sees me",
+        "The God of Abram",
+        "The God who provides",
+        "The Most High"
+      ],
+      "answer": 0,
+      "explanation": "She gives this name to the LORD who spoke to her: You are the God who sees me.",
+      "ref": "Gen 16:13"
+    },
+    {
+      "id": "q3",
+      "prompt": "What is Hagar's son to be named?",
+      "choices": ["Ishmael", "Isaac", "Esau", "Lot"],
+      "answer": 0,
+      "explanation": "The angel tells Hagar to name her son Ishmael, for the LORD has heard her affliction.",
+      "ref": "Gen 16:11"
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,42 @@
+{
+  "id": "genesis-chapter-23",
+  "book": "genesis",
+  "chapter": 23,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Where does Sarah die?",
+      "choices": [
+        "Beersheba",
+        "Bethel",
+        "Egypt",
+        "Kiriath-arba, that is, Hebron"
+      ],
+      "answer": 3,
+      "explanation": "Sarah dies at Kiriath-arba, that is, Hebron, in the land of Canaan.",
+      "ref": "Gen 23:2"
+    },
+    {
+      "id": "q2",
+      "prompt": "What does Abraham buy to bury Sarah?",
+      "choices": [
+        "The cave of Machpelah and its field",
+        "A tomb in Egypt",
+        "A plot in Ur",
+        "The well of Beersheba"
+      ],
+      "answer": 0,
+      "explanation": "Abraham buys the field of Ephron with the cave of Machpelah.",
+      "ref": "Gen 23:17-19"
+    },
+    {
+      "id": "q3",
+      "prompt": "From whom does Abraham buy the burial place?",
+      "choices": ["Abimelech", "Ephron the Hittite", "Melchizedek", "Laban"],
+      "answer": 1,
+      "explanation": "Abraham weighs out four hundred shekels of silver to Ephron the Hittite.",
+      "ref": "Gen 23:10-16"
+    }
+  ],
+  "status": "draft"
+}

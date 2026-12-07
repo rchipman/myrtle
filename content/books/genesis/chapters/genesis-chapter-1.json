@@ -1,0 +1,42 @@
+{
+  "id": "genesis-chapter-1",
+  "book": "genesis",
+  "chapter": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What does God make on the first day?",
+      "choices": ["Light", "The sun and moon", "Dry land", "The animals"],
+      "answer": 0,
+      "explanation": "On the first day God says, Let there be light, and separates the light from the darkness.",
+      "ref": "Gen 1:3-5"
+    },
+    {
+      "id": "q2",
+      "prompt": "In whose image does God create mankind?",
+      "choices": [
+        "The image of the angels",
+        "The image of the animals",
+        "His own image",
+        "No image at all"
+      ],
+      "answer": 2,
+      "explanation": "God creates man in His own image, male and female.",
+      "ref": "Gen 1:27"
+    },
+    {
+      "id": "q3",
+      "prompt": "How does God describe all that He has made at the end of the sixth day?",
+      "choices": [
+        "Very good",
+        "Unfinished",
+        "Good only in part",
+        "Not yet good"
+      ],
+      "answer": 0,
+      "explanation": "God looks on all He has made and it is very good.",
+      "ref": "Gen 1:31"
+    }
+  ],
+  "status": "draft"
+}

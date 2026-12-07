@@ -1,0 +1,42 @@
+{
+  "id": "genesis-chapter-26",
+  "book": "genesis",
+  "chapter": 26,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Why does Isaac go to Gerar?",
+      "choices": [
+        "He is fleeing Esau",
+        "Abimelech invites him",
+        "There is a famine in the land",
+        "God tells him to go to Egypt"
+      ],
+      "answer": 2,
+      "explanation": "A famine comes on the land, and Isaac goes to Abimelech king of the Philistines at Gerar.",
+      "ref": "Gen 26:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "What do the herdsmen of Gerar quarrel with Isaac's herdsmen about?",
+      "choices": [
+        "Grazing land",
+        "Stolen sheep",
+        "Wells of water",
+        "A burial cave"
+      ],
+      "answer": 2,
+      "explanation": "The herdsmen of Gerar quarrel over the wells Isaac's servants dig.",
+      "ref": "Gen 26:20-21"
+    },
+    {
+      "id": "q3",
+      "prompt": "What does Isaac name the well no one quarrels over?",
+      "choices": ["Rehoboth", "Beersheba", "Bethel", "Peniel"],
+      "answer": 0,
+      "explanation": "He names it Rehoboth, saying the LORD has made room for them.",
+      "ref": "Gen 26:22"
+    }
+  ],
+  "status": "draft"
+}

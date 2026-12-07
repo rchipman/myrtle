@@ -1,0 +1,42 @@
+{
+  "id": "genesis-chapter-18",
+  "book": "genesis",
+  "chapter": 18,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Where is Abraham sitting when three men visit him?",
+      "choices": [
+        "By a well at evening",
+        "At the entrance of his tent in the heat of the day",
+        "In the city gate",
+        "On a mountain"
+      ],
+      "answer": 1,
+      "explanation": "The LORD appears to Abraham by the oaks of Mamre as he sits at the entrance of his tent in the heat of the day.",
+      "ref": "Gen 18:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "What does the LORD ask when Sarah laughs?",
+      "choices": [
+        "Why do you doubt me?",
+        "Is anything too difficult for the LORD?",
+        "Who told you?",
+        "Where is your son?"
+      ],
+      "answer": 1,
+      "explanation": "The LORD asks, Is anything too difficult for the LORD?",
+      "ref": "Gen 18:14"
+    },
+    {
+      "id": "q3",
+      "prompt": "For how few righteous people does God agree to spare Sodom?",
+      "choices": ["Ten", "Fifty", "One", "Forty"],
+      "answer": 0,
+      "explanation": "Abraham asks at last about ten, and God says that for the sake of ten He will not destroy it.",
+      "ref": "Gen 18:32"
+    }
+  ],
+  "status": "draft"
+}

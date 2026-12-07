@@ -1,0 +1,42 @@
+{
+  "id": "genesis-chapter-29",
+  "book": "genesis",
+  "chapter": 29,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Who does Jacob meet at the well near Haran?",
+      "choices": [
+        "Leah, drawing water",
+        "Laban himself",
+        "Rebekah's nurse",
+        "Rachel, coming with her father's sheep"
+      ],
+      "answer": 3,
+      "explanation": "Rachel comes with her father's sheep while Jacob is still speaking with the shepherds.",
+      "ref": "Gen 29:9"
+    },
+    {
+      "id": "q2",
+      "prompt": "How long does Jacob work for Rachel at first?",
+      "choices": [
+        "Three years",
+        "Fourteen years",
+        "Twenty years",
+        "Seven years"
+      ],
+      "answer": 3,
+      "explanation": "Jacob serves seven years for Rachel, and they seem to him but a few days because of his love for her.",
+      "ref": "Gen 29:20"
+    },
+    {
+      "id": "q3",
+      "prompt": "Whom does Laban give Jacob on the wedding night?",
+      "choices": ["Rachel", "Leah", "Bilhah", "Zilpah"],
+      "answer": 1,
+      "explanation": "In the evening Laban takes his daughter Leah and gives her to Jacob.",
+      "ref": "Gen 29:23"
+    }
+  ],
+  "status": "draft"
+}

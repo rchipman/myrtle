@@ -1,0 +1,37 @@
+{
+  "id": "genesis-chapter-42",
+  "book": "genesis",
+  "chapter": 42,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Why do Joseph's brothers go to Egypt?",
+      "choices": [
+        "To find Joseph",
+        "To buy grain in the famine",
+        "To trade sheep",
+        "To flee Esau"
+      ],
+      "answer": 1,
+      "explanation": "Jacob learns there is grain in Egypt and sends ten of his sons to buy some.",
+      "ref": "Gen 42:2-3"
+    },
+    {
+      "id": "q2",
+      "prompt": "Which brother does Jacob keep at home?",
+      "choices": ["Benjamin", "Judah", "Reuben", "Levi"],
+      "answer": 0,
+      "explanation": "Jacob does not send Joseph's brother Benjamin, for fear that harm might come to him.",
+      "ref": "Gen 42:4"
+    },
+    {
+      "id": "q3",
+      "prompt": "Whom does Joseph keep in Egypt as the others go home?",
+      "choices": ["Reuben", "Simeon", "Judah", "Levi"],
+      "answer": 1,
+      "explanation": "Joseph takes Simeon from them and binds him before their eyes.",
+      "ref": "Gen 42:24"
+    }
+  ],
+  "status": "draft"
+}
