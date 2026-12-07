@@ -14,6 +14,8 @@ import { findTerms, THEN_NOW_KIND_LABEL } from "@/lib/then-now";
 import {
   chapterNames,
   nameEntry,
+  nameForms,
+  spokenOf,
   nameLinks,
   NEVER_UNDERLINED,
   type NameEntry,
@@ -52,6 +54,8 @@ export type CastMember = {
   about?: string;
   /** Verses of this chapter that name them. */
   verses: number[];
+  /** Of those, the ones that only speak of them (names-core spokenOf). */
+  spoken?: number[];
   /** Our own entry for them, where we wrote one. */
   ours?: { kind: string; id: string; name: string };
   /** Our painted portrait, where there is one. */
@@ -230,6 +234,16 @@ export function chapterLinks(osis: string, chapter: number): ChapterLinks {
         links,
       });
     }
+  }
+  const spoken = spokenOf(
+    text,
+    verses,
+    nameForms,
+    (id) => nameEntry(id)?.kind === "place",
+  );
+  for (const c of byId.values()) {
+    const s = spoken.get(c.id);
+    if (s) c.spoken = c.verses.filter((v) => s.has(v));
   }
   const cast = [...byId.values()];
 

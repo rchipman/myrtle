@@ -24,6 +24,8 @@ export type FollowName = {
   id: string;
   name: string;
   verses: number[];
+  /** Of those, the verses that only speak of them (in quoted speech). */
+  spoken?: number[];
   portrait?: string;
   about?: string;
   href?: string;
@@ -132,6 +134,9 @@ export function FollowAlong({
 
 const upTo = (xs: number[], from: number, v: number) =>
   xs.some((x) => x >= from && x <= v);
+/** The verses where the story has them there, not only spoken of. */
+const there = (n: FollowName) =>
+  n.spoken ? n.verses.filter((x) => !n.spoken!.includes(x)) : n.verses;
 
 function Following({
   data,
@@ -154,11 +159,11 @@ function Following({
     (e) => e.verses.some((x) => x <= v) && e.verses.at(-1)! >= scene.from,
   );
   const placeNamed = data.places
-    .filter((p) => upTo(p.verses, scene.from, v))
+    .filter((p) => upTo(there(p), scene.from, v))
     .sort(
       (a, b) =>
-        Math.max(...a.verses.filter((x) => x <= v)) -
-        Math.max(...b.verses.filter((x) => x <= v)),
+        Math.max(...there(a).filter((x) => x <= v)) -
+        Math.max(...there(b).filter((x) => x <= v)),
     )
     .at(-1);
   const where =
@@ -189,11 +194,19 @@ function Following({
   useEffect(() => () => setPicture?.(null), [setPicture]);
 
   const cast = data.people.filter(
-    (p) => upTo(p.verses, scene.from, v) || scene.cast?.includes(p.id),
+    (p) => upTo(there(p), scene.from, v) || scene.cast?.includes(p.id),
   );
   const things = data.things.filter((t) => upTo(t.verses, scene.from, v));
   const places = data.places.filter(
-    (p) => p.id !== whereId && upTo(p.verses, scene.from, v),
+    (p) => p.id !== whereId && upTo(there(p), scene.from, v),
+  );
+  // who and where the scene only talks about (Rob, 2026-12-07)
+  const spokenOf = [...data.people, ...data.places].filter(
+    (p) =>
+      p.id !== whereId &&
+      upTo(p.verses, scene.from, v) &&
+      !upTo(there(p), scene.from, v) &&
+      !scene.cast?.includes(p.id),
   );
   const words = data.words.filter((w) => upTo(w.verses, scene.from, v));
   const notes = (scene.notes ?? []).filter((n) => n.from <= v);
@@ -206,7 +219,7 @@ function Following({
   const spotlit = (() => {
     const all = [
       ...(godHere ? [{ id: "god", verses: data.god! }] : []),
-      ...cast,
+      ...cast.map((p) => ({ id: p.id, verses: there(p) })),
     ];
     const here = all.filter((p) => p.verses.includes(v));
     if (here.length) return new Set(here.map((p) => p.id));
@@ -297,6 +310,7 @@ function Following({
             people={cast.filter((p) => !inFocus(p.id))}
           />
         )}
+        <SpokenOf names={spokenOf} now={inVerse} />
       </section>
 
       {(things.length > 0 || places.length > 0) && (
@@ -542,6 +556,32 @@ function AlsoHere({ god, people }: { god?: boolean; people: FollowName[] }) {
       title={more > 0 ? names.join(", ") : undefined}
     >
       Also here: <span className="text-ink">{list}</span>
+    </p>
+  );
+}
+
+/** Who and where the scene only talks about, by name: not there, so no
+ * face (Rob, 2026-12-07: "who they are talking about or locations they're
+ * talking about"). */
+function SpokenOf({
+  names,
+  now,
+}: {
+  names: FollowName[];
+  now: (xs: number[]) => boolean;
+}) {
+  if (!names.length) return null;
+  return (
+    <p className="follow-in mt-2 type-ui-caption text-ink-muted">
+      Spoken of:{" "}
+      {names.map((n, i) => (
+        <span key={n.id}>
+          {i > 0 && (i === names.length - 1 ? " and " : ", ")}
+          <span className={cn("text-ink", now(n.verses) && "font-semibold")}>
+            {n.name}
+          </span>
+        </span>
+      ))}
     </p>
   );
 }

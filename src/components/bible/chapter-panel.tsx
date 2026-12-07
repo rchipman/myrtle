@@ -363,6 +363,7 @@ export function ChapterPanel({
     id: m.id,
     name: m.name,
     verses: m.verses,
+    ...(m.spoken?.length && { spoken: m.spoken }),
     ...(m.portrait && { portrait: m.portrait }),
     ...(m.about && { about: m.about }),
     ...(m.links[0] && { href: m.links[0].href }),

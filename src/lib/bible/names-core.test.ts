@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { markNames, namesOf } from "./names-core";
+import { markNames, namesOf, spokenOf } from "./names-core";
 
 const FORMS: Record<string, string[]> = {
   isaac: ["Isaac"],
@@ -60,5 +60,71 @@ describe("markNames", () => {
     expect(markNames("Isaacson", ["isaac"], formsOf, new Set())).toEqual([
       "Isaacson",
     ]);
+  });
+});
+
+describe("spokenOf", () => {
+  const forms: Record<string, string[]> = {
+    hagar: ["Hagar"],
+    sarah: ["Sarai"],
+    ishmael: ["Ishmael"],
+    egypt: ["Egypt"],
+    pharisee: ["Pharisee"],
+  };
+  const of = (id: string) => forms[id] ?? [];
+  const verses = [
+    { v: 1, text: "She had an Egyptian maidservant named Hagar." },
+    {
+      v: 8,
+      text: "“Hagar, servant of Sarai,” he said, “where have you come from?” “I am running away from my mistress Sarai,” she replied.",
+    },
+    { v: 11, text: "“You are with child, and you shall name him Ishmael," },
+    { v: 12, text: "“He will be a wild donkey of a man.”" },
+    { v: 15, text: "So Hagar bore Abram a son, Ishmael." },
+    { v: 16, text: "The Pharisees and scribes grumbled." },
+  ];
+  const named = {
+    "1": ["egypt", "hagar"],
+    "8": ["hagar", "sarah"],
+    "11": ["ishmael"],
+    "15": ["hagar", "ishmael"],
+    "16": ["pharisee"],
+  };
+  const got = spokenOf(verses, named, of, (id) => id === "egypt");
+  it("finds names only spoken of, carrying quotes across verses", () => {
+    expect([...(got.get("sarah") ?? [])]).toEqual([8]);
+    expect([...(got.get("ishmael") ?? [])]).toEqual([11]);
+  });
+  it("keeps who is spoken to, and who is told of", () => {
+    expect(got.has("hagar")).toBe(false);
+  });
+  it("counts a place written only as an adjective as spoken of, not a group", () => {
+    expect([...(got.get("egypt") ?? [])]).toEqual([1]);
+    expect(got.has("pharisee")).toBe(false);
+  });
+});
+
+describe("spokenOf, peoples in the plural", () => {
+  const of = (id: string) => ({ amorite: ["Amorite"] })[id] ?? [];
+  it("finds them in speech", () => {
+    const got = spokenOf(
+      [{ v: 8, text: "“the home of the Amorites.”" }],
+      { "8": ["amorite"] },
+      of,
+    );
+    expect([...(got.get("amorite") ?? [])]).toEqual([8]);
+  });
+});
+
+describe("spokenOf, a list in speech", () => {
+  const of = (id: string) =>
+    ({ amorite: ["Amorites"], hivite: ["Hivites"] })[id] ?? [];
+  it("is not read as people spoken to", () => {
+    const got = spokenOf(
+      [{ v: 8, text: "“the Hittites, Amorites, Hivites, and Jebusites.”" }],
+      { "8": ["amorite", "hivite"] },
+      of,
+    );
+    expect([...got.keys()].sort()).toEqual(["amorite", "hivite"]);
   });
 });

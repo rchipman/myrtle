@@ -92,3 +92,75 @@ export function markNames(
   if (at < text.length) out.push(text.slice(at));
   return out;
 }
+
+/**
+ * Who and what a chapter only speaks of (Rob, 2026-12-07: "a distinction
+ * between who is actually present in the story and who they are talking
+ * about"). For each entry, the verses where it is named only inside quoted
+ * speech, or, for a place, not written as its name at all ("an Egyptian
+ * maidservant" is indexed under Egypt; "the Pharisees" are still there). A name spoken to ("“Hagar, servant of Sarai,” he
+ * said") is there. Quotes run from “ to ” and carry over from one verse to
+ * the next; poetry without quotation marks reads as told, so this only ever
+ * moves a name out of the scene where the text marks it as speech.
+ */
+export function spokenOf(
+  verses: readonly { v: number; text: string }[],
+  named: Readonly<Record<string, readonly string[]>>,
+  formsOf: (id: string) => readonly string[],
+  isPlace: (id: string) => boolean = () => false,
+): Map<string, Set<number>> {
+  const out = new Map<string, Set<number>>();
+  let open = false;
+  for (const { v, text } of verses) {
+    // where speech runs in this verse
+    const inside: boolean[] = [];
+    for (const ch of text) {
+      if (ch === "“") open = true;
+      inside.push(open);
+      if (ch === "”") open = false;
+    }
+    // inside[] counts code points; names are found by UTF-16 index
+    const at = [...text].flatMap((ch, i) =>
+      ch.length === 2 ? [inside[i], inside[i]] : [inside[i]],
+    );
+    for (const id of named[String(v)] ?? []) {
+      let told = false;
+      let written = false;
+      for (const form of formsOf(id)) {
+        const re = new RegExp(
+          `(?<![\\p{L}\\p{N}])${escape(form)}(?![\\p{L}\\p{N}])`,
+          "gu",
+        );
+        for (const m of text.matchAll(re)) {
+          const end = m.index + form.length;
+          const before = text.slice(Math.max(0, m.index - 2), m.index);
+          const spokenTo =
+            /(“|O )$/.test(before) && /^[,!?”]/.test(text.slice(end));
+          written = true;
+          if (!at[m.index] || spokenTo) told = true;
+        }
+        if (told) break;
+      }
+      // a people written as a plural ("the Amorites", "the Pharisees"):
+      // found that way, and placed in or out of speech the same
+      if (!written && !isPlace(id))
+        for (const form of formsOf(id)) {
+          const re = new RegExp(
+            `(?<![\\p{L}\\p{N}])${escape(form)}(?:s|es|ites?)(?![\\p{L}\\p{N}])`,
+            "gu",
+          );
+          for (const m of text.matchAll(re)) {
+            written = true;
+            if (!at[m.index]) told = true;
+          }
+          if (told) break;
+        }
+      if (!told && (written || isPlace(id))) {
+        let s = out.get(id);
+        if (!s) out.set(id, (s = new Set()));
+        s.add(v);
+      }
+    }
+  }
+  return out;
+}
