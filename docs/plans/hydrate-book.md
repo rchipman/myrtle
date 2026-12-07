@@ -70,6 +70,17 @@ across regions, not just Greece and Rome.
 Pictures are part of done. No AI image is made without Rob's go; everything
 else happens with the book.
 
+- **The cover painting** (content/art/books.json, the book's `hero` slot;
+  Rob, 2026-12-07: "lets make sure the hydrate work per book also pulls a
+  cover painting to use as the background"). Every book gets one: a
+  public-domain painting (or a manuscript page or relief, where no painting
+  fits) of the book's best-known scene, wide enough to crop to the hero
+  band. Save it as webp at about 1800 px wide in public/art/books/<book>/hero.webp
+  and give `brief`, `alt`, `title` as a museum label, `credit`, `sourceUrl`,
+  `focus` and `status: "draft"`. Not one already used for an idea, chapter
+  or fact. The validator warns about a book with none. The other slots
+  (author, audience, setting, date, manuscripts) are filled the same way
+  where a good picture exists.
 - **Ideas** (content/art/ideas.json, keyed `<book>/<idea>`): one slot for the
   opening page and one per body paragraph, each with a `brief`. Fill the
   slots that have a strong public-domain or openly licensed picture on

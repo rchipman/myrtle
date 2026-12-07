@@ -305,6 +305,17 @@ export function validate(
     }
   }
 
+  // ---- every book has a cover painting (the hero behind its page), Rob 2026-12-07
+  for (const b of content.books) {
+    const art = content.bookArt.find((a) => a.book === b.id);
+    if (!art?.slots.hero?.image)
+      warn(
+        b.file,
+        "hero",
+        `no cover painting: add a hero image for "${b.id}" in content/art/books.json`,
+      );
+  }
+
   // ---- chapter pictures: a real chapter, the image exists, used once, never also a book's
   for (const a of content.chapterArt) {
     const [osis, n] = a.chapter.split(" ");
