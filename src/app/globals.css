@@ -721,9 +721,6 @@ html .tr-pair[data-pick="KJV"] [data-tr="BSB"] {
     grid-template-rows: minmax(0, 1fr) auto;
     overflow: hidden;
   }
-  .book-spread:has(> .book-hero) {
-    grid-template-rows: auto minmax(0, 1fr) auto;
-  }
   .book-page {
     padding: var(--space-6);
     min-height: 0;
@@ -731,11 +728,6 @@ html .tr-pair[data-pick="KJV"] [data-tr="BSB"] {
     overscroll-behavior: contain;
     scrollbar-width: thin;
     scrollbar-color: var(--rule-strong) transparent;
-  }
-  /* Short enough to leave the pages room. */
-  .book-hero > div:first-child {
-    aspect-ratio: auto;
-    height: clamp(7rem, 26dvh, 20rem);
   }
   /* The gutter: each page darkens a little toward the fold. Ink is the dark
      on parchment, but light in ink mode, where the deeper page colour is the
@@ -756,61 +748,64 @@ html .tr-pair[data-pick="KJV"] [data-tr="BSB"] {
     background: linear-gradient(to right, var(--fold), transparent 3rem);
   }
 }
-@keyframes book-rise {
-  from {
-    opacity: 0;
-    translate: 0 -1rem;
-  }
-}
-@keyframes book-cover-open {
-  from {
-    transform: rotateY(80deg);
-    opacity: 0.2;
-  }
-}
 @keyframes book-page-in {
   from {
     opacity: 0;
   }
 }
 @media (prefers-reduced-motion: no-preference) {
-  .book-spread {
-    animation: book-rise 360ms cubic-bezier(0.2, 0.8, 0.2, 1) 120ms both;
-  }
-  @media (min-width: 48rem) {
-    .book-page-left {
-      animation: book-cover-open 620ms cubic-bezier(0.2, 0.7, 0.2, 1) 220ms both;
-    }
-    .book-page-right {
-      animation: book-page-in 400ms ease-out 360ms both;
-    }
+  .book-spread,
+  .book-cover {
+    animation: book-page-in 320ms ease-out both;
   }
 }
 
-/* Turning a page of the opened book: the spread stays put and the leaf
-   that lands swings over from the fold (forward: the left page; back: the
-   right). Narrow screens and reduced motion just fade. */
+/* Turning a page (Rob, 2026-12-06: the old swing read as the page flowing
+   up). A blank leaf lies over the page being turned, lifts at the fold and
+   swings over to the other side, darkening as it stands upright and
+   lightening as it lands, then is gone; the new pages are already under it.
+   Forward the right page turns over to the left; back the reverse. Phones
+   (pages stacked) and reduced motion just fade. */
 .book-turn-forward .book-spread,
 .book-turn-back .book-spread {
-  animation: book-page-in 260ms ease-out both;
+  animation: book-page-in 240ms ease-out both;
 }
 @media (prefers-reduced-motion: no-preference) and (min-width: 48rem) {
+  .book-spread {
+    position: relative;
+  }
   .book-turn-forward .book-spread,
   .book-turn-back .book-spread {
     animation: none;
   }
-  .book-turn-forward .book-page-left {
-    animation: book-leaf-from-right 560ms cubic-bezier(0.2, 0.7, 0.2, 1) both;
+  .book-turn-forward .book-spread::after,
+  .book-turn-back .book-spread::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    width: 50%;
+    z-index: 5;
+    pointer-events: none;
+    background: var(--surface-raised);
+    backface-visibility: visible;
   }
-  .book-turn-forward .book-page-right {
-    animation: book-page-in 300ms ease-out both;
-  }
-  .book-turn-back .book-page-right {
+  .book-turn-forward .book-spread::after {
+    left: 50%;
     transform-origin: left center;
-    animation: book-leaf-from-left 560ms cubic-bezier(0.2, 0.7, 0.2, 1) both;
+    background-image: linear-gradient(to right, var(--fold), transparent 4rem);
+    animation: book-leaf-forward 700ms cubic-bezier(0.45, 0.05, 0.25, 1) both;
   }
-  .book-turn-back .book-page-left {
-    animation: book-page-in 300ms ease-out both;
+  .book-turn-back .book-spread::after {
+    left: 0;
+    transform-origin: right center;
+    background-image: linear-gradient(to left, var(--fold), transparent 4rem);
+    animation: book-leaf-back 700ms cubic-bezier(0.45, 0.05, 0.25, 1) both;
+  }
+  /* The page the leaf lands on shows only once it has landed. */
+  .book-turn-forward .book-page-left,
+  .book-turn-back .book-page-right {
+    animation: book-page-in 160ms ease-out 560ms both;
   }
 }
 @media (prefers-reduced-motion: reduce) {
@@ -819,17 +814,81 @@ html .tr-pair[data-pick="KJV"] [data-tr="BSB"] {
     animation: none;
   }
 }
-@keyframes book-leaf-from-right {
-  from {
-    transform: rotateY(-100deg);
-    opacity: 0.3;
+@keyframes book-leaf-forward {
+  0% {
+    transform: rotateY(0deg);
+    filter: brightness(1);
+  }
+  50% {
+    filter: brightness(0.88);
+    box-shadow: -1.5rem 0 2.5rem -1rem rgb(0 0 0 / 0.18);
+  }
+  92% {
+    transform: rotateY(-180deg);
+    filter: brightness(1);
+    opacity: 1;
+  }
+  100% {
+    transform: rotateY(-180deg);
+    opacity: 0;
   }
 }
-@keyframes book-leaf-from-left {
-  from {
-    transform: rotateY(100deg);
-    opacity: 0.3;
+@keyframes book-leaf-back {
+  0% {
+    transform: rotateY(0deg);
+    filter: brightness(1);
   }
+  50% {
+    filter: brightness(0.88);
+    box-shadow: 1.5rem 0 2.5rem -1rem rgb(0 0 0 / 0.18);
+  }
+  92% {
+    transform: rotateY(180deg);
+    filter: brightness(1);
+    opacity: 1;
+  }
+  100% {
+    transform: rotateY(180deg);
+    opacity: 0;
+  }
+}
+
+/* The closed book: its painting fills the frame, the title on a plate. */
+.book-cover {
+  position: relative;
+  flex: 1 1 0;
+  min-height: 0;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  cursor: pointer;
+  border: 1px solid var(--rule);
+  border-radius: var(--radius-md);
+  box-shadow:
+    var(--shadow-raised),
+    inset 0.5rem 0 0.75rem -0.5rem rgb(0 0 0 / 0.35);
+}
+.book-cover-plate {
+  position: relative;
+  margin: var(--space-5);
+  max-width: 36rem;
+  padding: var(--space-6) var(--space-6) var(--space-5);
+  text-align: center;
+  background: color-mix(in srgb, var(--surface-raised) 92%, transparent);
+  border: 1px solid var(--rule-strong);
+  outline: 1px solid color-mix(in srgb, var(--surface-raised) 80%, transparent);
+  outline-offset: 4px;
+  border-radius: var(--radius-sm);
+  box-shadow: 0 0.75rem 2.5rem rgb(0 0 0 / 0.25);
+}
+.book-cover-credit {
+  position: absolute;
+  left: var(--space-4);
+  bottom: var(--space-3);
+  font-family: var(--font-ui);
+  font-size: 0.75rem;
+  color: rgb(255 255 255 / 0.85);
+  text-shadow: 0 1px 3px rgb(0 0 0 / 0.6);
 }
 /* The stories down a rail: a fine rule with a ring at each stop. */
 .timeline {
@@ -856,13 +915,7 @@ html .tr-pair[data-pick="KJV"] [data-tr="BSB"] {
   background: var(--ink);
 }
 
-/* Opened-book pictures: the hero spans the spread; the credits close the
-   right page. */
-.book-hero {
-  grid-column: 1 / -1;
-  border-bottom: 1px solid var(--rule);
-  padding-bottom: var(--space-3);
-}
+/* The picture credits close the right page. */
 .book-credits {
   margin-top: var(--space-6);
   border-top: 1px solid var(--rule);

@@ -1,9 +1,11 @@
+import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight, BookOpen, Sparkles } from "lucide-react";
 import { ChapterGrid, ChapterStart } from "@/components/bible/chapter-grid";
 import { BookTestLink } from "@/components/bible/book-test-link";
 import { BOOK_BY_OSIS } from "@/lib/bible/books";
 import { FOCUS_PRIMARY } from "@/lib/ui";
+import { cn } from "@/lib/cn";
 import { FocusStart } from "./focus-start";
 import { IdeaDeck, type DeckIdea } from "@/components/progress/idea-deck";
 import type { CatalogBook } from "@/lib/progress/rules";
@@ -11,7 +13,60 @@ import { DatedText } from "./date-chip";
 import { BookArt } from "./book-art";
 import { CertaintyBadge } from "./certainty-badge";
 import { Portrait } from "./portrait";
+import { Flower } from "./brand";
 import type { CastMember, OpenBook } from "@/lib/content/shelf";
+
+/**
+ * The closed book (Rob, 2026-12-06): its painting as the cover, filling the
+ * book's frame, with the title on a plate. Pressing it, or the bar's "Open
+ * the book", turns to the first spread (BookPages).
+ */
+export function BookCover({ book }: { book: OpenBook }) {
+  const img = book.hero?.image;
+  const [fx, fy] = img?.focus ?? [0.5, 0.5];
+  return (
+    <article
+      aria-labelledby="book-title"
+      className={cn("book-cover", !img && "art-placeholder")}
+    >
+      {img && (
+        <Image
+          src={img.src}
+          alt={img.alt}
+          fill
+          preload
+          sizes="(min-width: 72rem) 72rem, 100vw"
+          style={{ objectPosition: `${fx * 100}% ${fy * 100}%` }}
+          className="object-cover"
+        />
+      )}
+      <div className="book-cover-plate">
+        {/* Myrtle's mark on every cover: the flower between gilt rules. */}
+        <span
+          aria-hidden
+          className="mb-(--space-3) flex items-center justify-center gap-3"
+        >
+          <span className="h-px w-10 bg-gilt" />
+          <svg viewBox="-26 -26 52 52" className="size-7">
+            <Flower />
+          </svg>
+          <span className="h-px w-10 bg-gilt" />
+        </span>
+        <p className="type-ui-overline text-ink-muted">{book.genre}</p>
+        <h1
+          id="book-title"
+          className="mt-(--space-2) type-headline-l text-5xl! leading-none! text-ink md:text-7xl!"
+        >
+          {book.title}
+        </h1>
+        <p className="mx-auto mt-(--space-3) max-w-[32ch] type-body-reading text-ink-muted">
+          {book.bigIdea}
+        </p>
+      </div>
+      {img && <p className="book-cover-credit">{img.title}</p>}
+    </article>
+  );
+}
 
 /**
  * A book taken down from the Read shelf, open at its first spread: about the
@@ -24,20 +79,11 @@ export function BookSpread({ book }: { book: OpenBook }) {
     a?.image ? [a.image] : [],
   );
   return (
-    <article aria-labelledby="book-title" className="book-spread">
-      {book.hero && (
-        <BookArt
-          slot={book.hero}
-          shape="hero"
-          preload
-          sizes="(min-width: 72rem) 72rem, 100vw"
-          className="book-hero"
-        />
-      )}
+    <article aria-labelledby="book-about-title" className="book-spread">
       <div className="book-page book-page-left">
         <p className="type-ui-overline text-ink-muted">About the book</p>
         <h1
-          id="book-title"
+          id="book-about-title"
           className="mt-(--space-1) flex items-baseline gap-2 type-headline-l"
         >
           {book.title}

@@ -17,7 +17,14 @@ export function BookPages({
   shelf,
   after,
 }: {
-  pages: Array<{ id: string; label: string; spread: ReactNode }>;
+  pages: Array<{
+    id: string;
+    label: string;
+    spread: ReactNode;
+    /** The cover: pressing anywhere on it opens the book, and the bar's
+     * button says "Open the book". Not in the hash, so a reload lands on it. */
+    cover?: boolean;
+  }>;
   /** Previous and next book along the shelf, at the start of the bar. */
   shelf: ReactNode;
   /** Under the spread. */
@@ -84,7 +91,17 @@ export function BookPages({
             turn && `book-turn-${turn}`,
           )}
         >
-          {pages[at].spread}
+          {pages[at].cover ? (
+            // The bar's button is the keyboard way in; this is for the pointer.
+            <div
+              className="flex min-h-0 flex-1 flex-col"
+              onClick={() => go(at + 1)}
+            >
+              {pages[at].spread}
+            </div>
+          ) : (
+            pages[at].spread
+          )}
         </div>
         {after}
       </div>
@@ -100,11 +117,15 @@ export function BookPages({
               <button
                 type="button"
                 onClick={() => go(at - 1)}
-                aria-label={`Turn back: ${prev.label}`}
+                aria-label={
+                  prev.cover ? "Close the book" : `Turn back: ${prev.label}`
+                }
                 className={FOCUS_QUIET}
               >
                 <ArrowLeft aria-hidden className="size-4" />
-                <span className="max-sm:hidden">{prev.label}</span>
+                <span className="max-sm:hidden">
+                  {prev.cover ? "Close the book" : prev.label}
+                </span>
               </button>
             )}
             {next && (
@@ -113,8 +134,14 @@ export function BookPages({
                 onClick={() => go(at + 1)}
                 className={`${FOCUS_PRIMARY} whitespace-nowrap`}
               >
-                <span className="max-sm:hidden">Turn the page:</span>{" "}
-                {next.label}
+                {pages[at].cover ? (
+                  "Open the book"
+                ) : (
+                  <>
+                    <span className="max-sm:hidden">Turn the page:</span>{" "}
+                    {next.label}
+                  </>
+                )}
                 <ArrowRight aria-hidden className="size-4" />
               </button>
             )}

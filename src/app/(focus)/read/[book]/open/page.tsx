@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import { ArrowLeft, ArrowRight } from "lucide-react";
 import { BookPages } from "@/components/myrtle/book-pages";
 import {
+  BookCover,
   BookSpread,
   CastSpread,
   DiveInSpread,
@@ -76,6 +77,16 @@ export default async function Page({ params }: PageProps<"/read/[book]/open">) {
 
       <BookPages
         pages={[
+          ...(book.hero
+            ? [
+                {
+                  id: "cover",
+                  label: book.title,
+                  spread: <BookCover book={book} />,
+                  cover: true,
+                },
+              ]
+            : []),
           {
             id: "about",
             label: "About the book",
