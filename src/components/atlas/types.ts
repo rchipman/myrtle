@@ -58,7 +58,16 @@ export type AtlasWorldEvent = {
   text: string;
   detail?: string;
   /** Its picture, for the hover card. */
-  image?: { src: string; alt: string; credit: string };
+  image?: {
+    src: string;
+    alt: string;
+    /** What it shows, as a museum label would say. */
+    title: string;
+    credit: string;
+    sourceUrl: string;
+    /** Where crops should centre (x, y as fractions). */
+    focus?: [number, number];
+  };
   region: string;
   place: string;
   lat: number;

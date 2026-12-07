@@ -628,6 +628,12 @@ export const WorldEvent = z.object({
   detail: z.string().min(40).max(900).optional(),
   /** Its picture on the Atlas card: a photo of the site or object, or an old painting, openly licensed. */
   image: z.lazy(() => BookArtImage).optional(),
+  /**
+   * The powers it names, as Cliopatria spells them ("Hittites", "Kushan
+   * Empire"): their outlines in its year show on the Atlas while it is
+   * hovered (scripts/assets/borders.ts).
+   */
+  realms: z.array(z.string().min(1)).optional(),
   status: Status,
 });
 export type WorldEvent = z.infer<typeof WorldEvent>;

@@ -24,7 +24,16 @@
         "sources": ["wikipedia-great-pyramid-of-giza"]
       },
       "detail": "The Great Pyramid was built as the tomb of Khufu, a king of Egypt's Fourth Dynasty, over a period of about 26 years. It first stood about 146 meters tall. Most of its white limestone casing was later removed, so it is shorter today. It remained the tallest human-made structure in the world for more than 3,700 years.",
-      "status": "draft"
+      "status": "draft",
+      "realms": ["Old Kingdom of Egypt"],
+      "image": {
+        "src": "/art/world/great-pyramid-of-giza.webp",
+        "alt": "The Great Pyramid of Giza, a vast stone pyramid in the desert under a pale sky",
+        "title": "The Great Pyramid of Khufu, about 2560 BC, Giza",
+        "credit": "Photo: Nina, CC BY 2.5",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kheops-Pyramid.jpg",
+        "status": "draft"
+      }
     },
     {
       "id": "stonehenge-sarsens",
@@ -49,7 +58,15 @@
         "sources": ["wikipedia-stonehenge"]
       },
       "detail": "The famous circle of large sarsen stones was put in place at Stonehenge in southern England. A 2020 study matched the sarsens to stone from West Woods, about 16 miles north. Smaller bluestones at the site most likely came from the Preseli Hills in Wales, about 140 miles away.",
-      "status": "draft"
+      "status": "draft",
+      "image": {
+        "src": "/art/world/stonehenge-sarsens.webp",
+        "alt": "The standing sarsen stones and lintels of Stonehenge on green grass",
+        "title": "Stonehenge, sarsen circle, about 2500 BC, Wiltshire",
+        "credit": "Photo: garethwiscombe, CC BY 2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Stonehenge2007_07_30.jpg",
+        "status": "draft"
+      }
     },
     {
       "id": "mohenjo-daro",
@@ -74,7 +91,16 @@
         "sources": ["wikipedia-mohenjo-daro"]
       },
       "detail": "Mohenjo-daro was built around 2500 BC as one of the great cities of the Indus civilisation. Wastewater ran into covered drains along the streets, and the city had over 700 wells. Its Great Bath, a waterproofed brick pool, may have been used for religious washing. The city was abandoned by about 1700 BC as the Indus civilisation declined.",
-      "status": "draft"
+      "status": "draft",
+      "realms": ["Indus Valley Civilization"],
+      "image": {
+        "src": "/art/world/mohenjo-daro.webp",
+        "alt": "The sunken brick pool of the Great Bath with steps leading down",
+        "title": "The Great Bath, Mohenjo-daro, about 2500 BC, Sindh, Pakistan",
+        "credit": "Photo: Aakashaliraza, CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Great_Bath,_Mohenjo-daro_20160806_JYN-02.jpg",
+        "status": "draft"
+      }
     },
     {
       "id": "sargon-of-akkad",
@@ -99,7 +125,16 @@
         "sources": ["wikipedia-sargon-of-akkad"]
       },
       "detail": "Sargon ruled Akkad and founded the Akkadian Empire, also called the Sargonic empire after him. He is sometimes called the first ruler of an empire in recorded history. Some historians are more careful and call his realm an imperial project still under way. His successors kept the empire going for at least a century.",
-      "status": "draft"
+      "status": "draft",
+      "realms": ["Akkadian Empire"],
+      "image": {
+        "src": "/art/world/sargon-of-akkad.webp",
+        "alt": "Bronze head of a bearded Akkadian king with braided hair and one damaged eye",
+        "title": "Bronze head of an Akkadian king, perhaps Sargon, about 2300 BC, from Nineveh",
+        "credit": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sargon_of_Akkad.jpg",
+        "status": "draft"
+      }
     },
     {
       "id": "knossos-palace",
@@ -124,7 +159,15 @@
         "sources": ["wikipedia-knossos"]
       },
       "detail": "Knossos was the largest and best-known center of the Minoan civilisation on Crete. Its first palace was built on a hill that people had already lived on for thousands of years. In later Greek legend, the palace's complex plan was remembered as the Labyrinth, the maze that held the half-bull Minotaur.",
-      "status": "draft"
+      "status": "draft",
+      "image": {
+        "src": "/art/world/knossos-palace.webp",
+        "alt": "Restored portico with red columns and a bull fresco at the palace of Knossos",
+        "title": "North Portico, Palace of Knossos, Crete",
+        "credit": "Photo: Bernard Gagnon, CC BY-SA 3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Knossos_-_North_Portico_02.jpg",
+        "status": "draft"
+      }
     },
     {
       "id": "code-of-hammurabi",
@@ -149,7 +192,16 @@
         "sources": ["wikipedia-code-of-hammurabi"]
       },
       "detail": "The main copy of the Code of Hammurabi is carved on a basalt stele about 2.25 meters tall. It holds about 4,130 lines of cuneiform writing, and most of that space is given to laws. The stele was found at Susa in present-day Iran. Today it is in the Louvre Museum in Paris.",
-      "status": "draft"
+      "status": "draft",
+      "realms": ["Babylonia"],
+      "image": {
+        "src": "/art/world/code-of-hammurabi.webp",
+        "alt": "Top of a black stone pillar carved with a king standing before a seated god",
+        "title": "The Code of Hammurabi stele, about 1754 BC, Louvre",
+        "credit": "Photo: Mbzt, CC BY 3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:P1050763_Louvre_code_Hammurabi_face_rwk.JPG",
+        "status": "draft"
+      }
     },
     {
       "id": "thera-eruption",
@@ -174,7 +226,16 @@
         "sources": ["wikipedia-minoan-eruption"]
       },
       "detail": "The eruption on Thera, now called Santorini, was one of the largest volcanic events in human history. It buried the Minoan town of Akrotiri under pumice and ash. Earthquakes and tsunamis also struck nearby islands and the coast of Crete. Archaeologists and volcanologists have argued about its exact date for decades.",
-      "status": "draft"
+      "status": "draft",
+      "realms": ["Minoan civilization"],
+      "image": {
+        "src": "/art/world/thera-eruption.webp",
+        "alt": "Wall painting of red lilies and swallows on rocky hills, from Akrotiri",
+        "title": "The Spring Fresco from Akrotiri, Thera, about 1600 BC, National Archaeological Museum, Athens",
+        "credit": "Photo: Jebulon, CC0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Spring_fresco_Akrotiri_NAMA.jpg",
+        "status": "draft"
+      }
     },
     {
       "id": "rigveda",
@@ -199,7 +260,15 @@
         "sources": ["wikipedia-rigveda"]
       },
       "detail": "The Rigveda is the oldest known text in Vedic Sanskrit, an early Indo-Aryan language. It has 1,028 hymns in ten books, with about 10,600 verses. Most scholars date its core to roughly 1500 to 1000 BC, though the dating is still argued. It was passed down by careful memorization for well over a thousand years before being written down.",
-      "status": "draft"
+      "status": "draft",
+      "image": {
+        "src": "/art/world/rigveda.webp",
+        "alt": "Handwritten Sanskrit verses in Devanagari script on a manuscript page",
+        "title": "Rigveda manuscript, early 19th century, India",
+        "credit": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rigveda_MS2097.jpg",
+        "status": "draft"
+      }
     },
     {
       "id": "hatshepsut",
@@ -224,7 +293,16 @@
         "sources": ["wikipedia-hatshepsut"]
       },
       "detail": "Hatshepsut ruled for about 22 years, first as regent and then as pharaoh in her own right. She wore traditional royal regalia, including the false beard, to show she was king. Her expedition to Punt brought back live myrrh trees and frankincense. Her mortuary temple at Deir el-Bahari is considered the masterpiece of her building program.",
-      "status": "draft"
+      "status": "draft",
+      "realms": ["New Kingdom of Egypt"],
+      "image": {
+        "src": "/art/world/hatshepsut.webp",
+        "alt": "Granite statue head of Hatshepsut wearing the royal headcloth",
+        "title": "Kneeling statue of Hatshepsut, about 1479 to 1458 BC, Metropolitan Museum of Art",
+        "credit": "Public domain (CC0)",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Large_Kneeling_Statue_of_Hatshepsut_MET_DP117949.jpg",
+        "status": "draft"
+      }
     },
     {
       "id": "olmec-san-lorenzo",
@@ -249,7 +327,15 @@
         "sources": ["wikipedia-san-lorenzo-tenochtitlan"]
       },
       "detail": "San Lorenzo was the major center of Olmec culture and reached its peak power between about 1400 and 1000 BC. It was the largest city in Mesoamerica until La Venta began to overtake it. The site is best known for its colossal stone heads, the largest weighing about 28 tons. By 800 BC few or no people lived there.",
-      "status": "draft"
+      "status": "draft",
+      "image": {
+        "src": "/art/world/olmec-san-lorenzo.webp",
+        "alt": "Colossal carved stone head with a helmet, broad nose and full lips",
+        "title": "Olmec colossal head from San Lorenzo, 1200 to 900 BC, National Museum of Anthropology, Mexico City",
+        "credit": "Photo: Gary Todd, CC0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Olmec_Colossal_Head,_San_Lorenzo,_Veracruz,_1200-600_BC_-_front.jpg",
+        "status": "draft"
+      }
     },
     {
       "id": "akhenaten-amarna",
@@ -274,7 +360,16 @@
         "sources": ["wikipedia-akhenaten"]
       },
       "detail": "Akhenaten, born Amenhotep IV, set aside Egypt's traditional gods and promoted the worship of the Aten, the sun disc. He founded a new city, Akhetaten, now called Amarna, on empty land beside the Nile. After his death the old religion returned, his monuments were taken down, and his name was left out of later king lists.",
-      "status": "draft"
+      "status": "draft",
+      "realms": ["New Kingdom of Egypt"],
+      "image": {
+        "src": "/art/world/akhenaten-amarna.webp",
+        "alt": "Carved relief of Akhenaten and Nefertiti with their daughters under the rays of the sun disc",
+        "title": "House altar of Akhenaten, Nefertiti and their daughters, about 1340 BC, Neues Museum, Berlin",
+        "credit": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Akhenaten,_Nefertiti_and_their_children.jpg",
+        "status": "draft"
+      }
     },
     {
       "id": "tutankhamun",
@@ -299,7 +394,16 @@
         "sources": ["wikipedia-tutankhamun"]
       },
       "detail": "Tutankhamun took the throne at about eight or nine and reigned for around nine years. Early in his reign he changed his name from Tutankhaten as Egypt returned to its old gods. His tomb was found in 1922 by a team led by Howard Carter. It had been robbed in ancient times but still held much of its contents, including his mummy.",
-      "status": "draft"
+      "status": "draft",
+      "realms": ["New Kingdom of Egypt"],
+      "image": {
+        "src": "/art/world/tutankhamun.webp",
+        "alt": "The gold funerary mask of Tutankhamun with blue striped headcloth",
+        "title": "The gold mask of Tutankhamun, about 1323 BC, Egyptian Museum, Cairo",
+        "credit": "Photo: MykReeve, CC BY-SA 3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tutanchamun_Maske.jpg",
+        "status": "draft"
+      }
     },
     {
       "id": "battle-of-kadesh",
@@ -324,7 +428,16 @@
         "sources": ["wikipedia-battle-of-kadesh"]
       },
       "detail": "The battle was fought between the armies of Ramesses II of Egypt and Muwatalli II of the Hittite Empire. About 5,000 to 6,000 chariots may have taken part. Ramesses claimed victory, but Hittite records describe his withdrawal as a defeat. Modern historians generally call it a draw, since the Hittites kept the land they were fighting over.",
-      "status": "draft"
+      "status": "draft",
+      "realms": ["New Kingdom of Egypt", "Hittites"],
+      "image": {
+        "src": "/art/world/battle-of-kadesh.webp",
+        "alt": "Carved relief of Ramesses II driving a chariot, with a lion running beside the horses",
+        "title": "Ramesses II in his chariot at Kadesh, relief in the Great Temple, Abu Simbel",
+        "credit": "Photo: Diego Delso, CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Templo_de_Rams%C3%A9s_II,_Abu_Simbel,_Egipto,_2022-04-02,_DD_74-76_HDR.jpg",
+        "status": "draft"
+      }
     },
     {
       "id": "egyptian-hittite-peace-treaty",
@@ -349,7 +462,16 @@
         "sources": ["wikipedia-egyptian-hittite-peace-treaty"]
       },
       "detail": "The treaty was agreed between Ramesses II of Egypt and Hattusili III of the Hittite Empire. It is the only ancient Near Eastern treaty for which both sides' versions have survived. The Egyptian version is carved on temple walls at Karnak and the Ramesseum in Thebes. The Hittite version is on clay tablets found at their capital, Hattusa.",
-      "status": "draft"
+      "status": "draft",
+      "realms": ["New Kingdom of Egypt", "Hittites"],
+      "image": {
+        "src": "/art/world/egyptian-hittite-peace-treaty.webp",
+        "alt": "Broken clay tablet covered in small cuneiform writing",
+        "title": "Clay tablet of the Egyptian Hittite peace treaty, 1259 BC, Istanbul Archaeology Museums",
+        "credit": "Photo: Iocanus, CC BY 3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Treaty_of_Kadesh.jpg",
+        "status": "draft"
+      }
     },
     {
       "id": "lion-gate-mycenae",
@@ -374,7 +496,16 @@
         "sources": ["wikipedia-lion-gate"]
       },
       "detail": "The Lion Gate was the main entrance to the Bronze Age citadel of Mycenae in southern Greece. Above its lintel, two lionesses stand facing each other on either side of a central pillar. Their heads are now missing. It is the only surviving large piece of Mycenaean sculpture.",
-      "status": "draft"
+      "status": "draft",
+      "realms": ["Mycenaean Greece"],
+      "image": {
+        "src": "/art/world/lion-gate-mycenae.webp",
+        "alt": "Two headless carved lionesses facing a column above a stone gateway",
+        "title": "The Lion Gate relief, about 1250 BC, Mycenae",
+        "credit": "Photo: Zde, CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lion_Gate,_Relief,_Mycenae,_201509x.jpg",
+        "status": "draft"
+      }
     },
     {
       "id": "shang-oracle-bones",
@@ -399,7 +530,16 @@
         "sources": ["wikipedia-oracle-bone"]
       },
       "detail": "Most inscribed oracle bones were found at Yinxu in modern Anyang and come from the reigns of the last nine Shang kings. Diviners carved a question, heated the bone until it cracked, and read the cracks. Questions covered weather, harvests, illness, war, and the royal family. Reading these bones confirmed that the Shang dynasty really existed.",
-      "status": "draft"
+      "status": "draft",
+      "realms": ["Shang Dynasty"],
+      "image": {
+        "src": "/art/world/shang-oracle-bones.webp",
+        "alt": "Flat piece of ox shoulder bone carved with early Chinese characters",
+        "title": "Inscribed oracle bone, reign of Wu Ding, about 1200 BC, Shang dynasty",
+        "credit": "Photo: BabelStone, CC BY-SA 3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shang_dynasty_inscribed_scapula.jpg",
+        "status": "draft"
+      }
     },
     {
       "id": "late-bronze-age-collapse",
@@ -424,7 +564,16 @@
         "sources": ["wikipedia-late-bronze-age-collapse"]
       },
       "detail": "Around 1200 BC many cities and kingdoms of the eastern Mediterranean were destroyed or abandoned. The Hittite Empire broke up, Mycenaean palaces burned, and the city of Ugarit was destroyed. Egypt and Assyria survived in weakened forms. Proposed causes include drought, warfare, disease, and raiders called the Sea Peoples, and scholars have not agreed on one answer.",
-      "status": "draft"
+      "status": "draft",
+      "realms": ["Mycenaean Greece", "Hittites", "New Kingdom of Egypt"],
+      "image": {
+        "src": "/art/world/late-bronze-age-collapse.webp",
+        "alt": "Line of bound captives with feathered headdresses carved on a temple wall",
+        "title": "Philistine captives at Medinet Habu, engraving by Faucher-Gudin, about 1903",
+        "credit": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Philistine_captives_at_Medinet_Habu.jpg",
+        "status": "draft"
+      }
     },
     {
       "id": "chavin-de-huantar",
@@ -449,7 +598,15 @@
         "sources": ["wikipedia-chavin-de-huantar"]
       },
       "detail": "Chavín de Huántar sits about 3,180 meters high in the Andes, north of Lima. Building began before 1200 BC, and most major work was done by about 750 BC. People came from far away to take part in rituals and consult an oracle. Its carved stone figure called the Lanzón, with a cat-like head, is thought to show a supreme god.",
-      "status": "draft"
+      "status": "draft",
+      "image": {
+        "src": "/art/world/chavin-de-huantar.webp",
+        "alt": "Carved stone head with fanged mouth and staring eyes",
+        "title": "Tenon head from Chavin de Huantar, Museo Nacional Chavin, Peru",
+        "credit": "Photo: Dtarazona, CC BY-SA 3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cabeza_clava_08_06122009.jpg",
+        "status": "draft"
+      }
     },
     {
       "id": "phoenician-alphabet",
@@ -474,7 +631,16 @@
         "sources": ["wikipedia-phoenician-alphabet"]
       },
       "detail": "The Phoenician alphabet had 22 letters and wrote only consonants, leaving most vowels for the reader to supply. Its oldest securely dated inscriptions come from the 10th century BC. The Greek alphabet grew directly from it. The Latin alphabet came later, through an early form of Greek writing used in Italy.",
-      "status": "draft"
+      "status": "draft",
+      "realms": ["Phoenicia"],
+      "image": {
+        "src": "/art/world/phoenician-alphabet.webp",
+        "alt": "Large carved stone coffin with a heavy lid, its rim bearing a Phoenician inscription",
+        "title": "Sarcophagus of Ahiram, king of Byblos, with Phoenician inscription, National Museum of Beirut",
+        "credit": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ahiram_Sarcophagus_1.JPG",
+        "status": "draft"
+      }
     },
     {
       "id": "zhou-dynasty-begins",
@@ -499,7 +665,16 @@
         "sources": ["wikipedia-zhou-dynasty"]
       },
       "detail": "King Wu and his ally Jiang Ziya defeated Di Xin, the last Shang king, at the Battle of Muye. The Zhou said Heaven had passed the right to rule to them because the Shang had become corrupt, an idea called the Mandate of Heaven. The dynasty lasted about 790 years, the longest of any in Chinese history. Some historians date the conquest anywhere from 1122 to 1027 BC.",
-      "status": "draft"
+      "status": "draft",
+      "realms": ["Shang Dynasty", "Zhou Dynasty"],
+      "image": {
+        "src": "/art/world/zhou-dynasty-begins.webp",
+        "alt": "Green bronze ritual vessel with two handles on a square base",
+        "title": "The Li gui bronze vessel recording King Wu's victory over the Shang, National Museum of China",
+        "credit": "Photo: Gary Todd, CC0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Western_Zhou_%22Li%22_Bronze_Gui.jpg",
+        "status": "draft"
+      }
     },
     {
       "id": "nok-culture",
@@ -524,7 +699,15 @@
         "sources": ["wikipedia-nok-culture"]
       },
       "detail": "The Nok culture is named after the village of Nok in central Nigeria. Its earliest terracotta sculptures may date from around 900 BC, and they are hollow, coil-built heads and bodies. Nobody knows for sure what they were used for. Iron working may have developed among the Nok between about 750 and 550 BC.",
-      "status": "draft"
+      "status": "draft",
+      "image": {
+        "src": "/art/world/nok-culture.webp",
+        "alt": "Terracotta figure with an elaborate hairstyle resting its head on its knee",
+        "title": "Nok terracotta figure, Nigeria, Louvre",
+        "credit": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nok_sculpture_Louvre_70-1998-11-1.jpg",
+        "status": "draft"
+      }
     },
     {
       "id": "first-olympic-games",
@@ -549,7 +732,16 @@
         "sources": ["wikipedia-ancient-olympic-games"]
       },
       "detail": "The ancient Olympic Games were held at Olympia to honor Zeus. At first the only event was the stadion, a sprint of about 190 meters. Coroebus of Elis is traditionally named the first champion. The games came every fourth year, a span called an Olympiad.",
-      "status": "draft"
+      "status": "draft",
+      "realms": ["Greek City-States"],
+      "image": {
+        "src": "/art/world/first-olympic-games.webp",
+        "alt": "Stone arched tunnel leading into the ancient stadium at Olympia",
+        "title": "Entrance tunnel to the stadium, Olympia",
+        "credit": "Photo: George E. Koronaios, CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_entrance_(Krypte)_to_the_Stadium_of_Olympia_on_October_14,_2020.jpg",
+        "status": "draft"
+      }
     },
     {
       "id": "founding-of-rome",
@@ -574,7 +766,16 @@
         "sources": ["wikipedia-founding-of-rome"]
       },
       "detail": "In the legend, the twins Romulus and Remus were raised by a she-wolf, and Romulus founded Rome after a quarrel in which Remus died. The date of 753 BC comes from a later Roman calculation. Archaeology shows huts on the Palatine Hill from the 9th or 8th century BC. Rome grew gradually into a unified city by about 600 BC.",
-      "status": "draft"
+      "status": "draft",
+      "realms": ["Roman Kingdom"],
+      "image": {
+        "src": "/art/world/founding-of-rome.webp",
+        "alt": "Bronze she-wolf suckling the twins Romulus and Remus",
+        "title": "The Capitoline Wolf, Capitoline Museums, Rome",
+        "credit": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Capitoline_she-wolf_Musei_Capitolini_MC1181.jpg",
+        "status": "draft"
+      }
     },
     {
       "id": "homer-iliad-odyssey",
@@ -599,7 +800,16 @@
         "sources": ["wikipedia-homer"]
       },
       "detail": "The Iliad and the Odyssey are thought to have been composed around the late eighth or early seventh century BC. They were written down at some point between the eighth and sixth centuries BC. Scholars generally think the two poems had different authors who drew on older spoken traditions. Who Homer really was remains a mystery.",
-      "status": "draft"
+      "status": "draft",
+      "realms": ["Greek City-States"],
+      "image": {
+        "src": "/art/world/homer-iliad-odyssey.webp",
+        "alt": "Marble bust of an old bearded man with a headband",
+        "title": "Bust of Homer, Roman copy of a Hellenistic original, British Museum",
+        "credit": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Homer_British_Museum.jpg",
+        "status": "draft"
+      }
     },
     {
       "id": "piye-kush-conquers-egypt",
@@ -624,7 +834,16 @@
         "sources": ["wikipedia-piye"]
       },
       "detail": "Piye ruled from the city of Napata, deep in Nubia in modern Sudan. In the twentieth year of his reign he gathered an army to invade Middle and Lower Egypt. He founded Egypt's Twenty-fifth Dynasty, a line of kings from Kush.",
-      "status": "draft"
+      "status": "draft",
+      "realms": ["Kingdom of Kush"],
+      "image": {
+        "src": "/art/world/piye-kush-conquers-egypt.webp",
+        "alt": "Flat-topped sandstone mountain rising above desert ruins",
+        "title": "Jebel Barkal, holy mountain of Napata, Sudan",
+        "credit": "Photo: Laurent de Walick, CC BY 2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jebel_Barkal.jpg",
+        "status": "draft"
+      }
     },
     {
       "id": "library-of-ashurbanipal",
@@ -649,7 +868,16 @@
         "sources": ["wikipedia-library-of-ashurbanipal"]
       },
       "detail": "The library was gathered at Nineveh, the capital of Assyria, during Ashurbanipal's reign. It held over 30,000 cuneiform tablets and fragments. Among them was a copy of the Epic of Gilgamesh, including its flood story. Most of the tablets were found in the 1850s and are now in the British Museum in London.",
-      "status": "draft"
+      "status": "draft",
+      "realms": ["Neo-Assyrian Empire"],
+      "image": {
+        "src": "/art/world/library-of-ashurbanipal.webp",
+        "alt": "Clay tablet densely written with cuneiform signs",
+        "title": "The Flood Tablet of the Epic of Gilgamesh, from the Library of Ashurbanipal, 7th century BC, British Museum",
+        "credit": "Photo: Fæ, CC BY-SA 3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Library_of_Ashurbanipal_The_Flood_Tablet.jpg",
+        "status": "draft"
+      }
     },
     {
       "id": "solon-reforms",
@@ -674,7 +902,16 @@
         "sources": ["wikipedia-solon"]
       },
       "detail": "Solon was elected archon, the chief magistrate of Athens. His cancellation of debts was later celebrated as the shaking off of burdens. He banned using a person's own body as security for a loan and freed Athenians who had been enslaved for debt. He also repealed nearly all of Draco's laws except those on murder.",
-      "status": "draft"
+      "status": "draft",
+      "realms": ["Greek City-States"],
+      "image": {
+        "src": "/art/world/solon-reforms.webp",
+        "alt": "Marble bust of a bearded man with a calm expression",
+        "title": "Bust of Solon, Roman copy, Vatican Museums",
+        "credit": "Photo: GeoTrou, CC BY 3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bust_of_Solon_in_Vatican_Museums.jpg",
+        "status": "draft"
+      }
     },
     {
       "id": "the-buddha",
@@ -699,7 +936,16 @@
         "sources": ["wikipedia-the-buddha"]
       },
       "detail": "Buddhist tradition says the Buddha was born at Lumbini, in present-day Nepal. After his awakening at Bodh Gaya, he wandered the Ganges plain teaching and building a monastic order. His dates are debated, and some scholars now place his death around 400 BC. Older estimates put his life about 80 years earlier.",
-      "status": "draft"
+      "status": "draft",
+      "realms": ["Magadha - Haryanka Dynasty"],
+      "image": {
+        "src": "/art/world/the-buddha.webp",
+        "alt": "Standing stone Buddha in draped robes with a halo behind his head",
+        "title": "Standing Buddha, Gandhara, 1st to 2nd century AD, Tokyo National Museum",
+        "credit": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gandhara_Buddha_(tnm).jpeg",
+        "status": "draft"
+      }
     },
     {
       "id": "confucius",
@@ -724,7 +970,16 @@
         "sources": ["wikipedia-confucius"]
       },
       "detail": "Confucius was born in the state of Lu, in what is now Qufu in eastern China. He served in its government, left in self-exile when his reforms failed, and returned late in life. He taught that good government rests on moral example rather than punishment. His followers collected his sayings in the Analects many years after his death.",
-      "status": "draft"
+      "status": "draft",
+      "realms": ["Lu"],
+      "image": {
+        "src": "/art/world/confucius.webp",
+        "alt": "Painted portrait of Confucius seated in dark robes with Chinese writing beside him",
+        "title": "Portrait of Confucius, gouache on paper, about 1770",
+        "credit": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Konfuzius-1770.jpg",
+        "status": "draft"
+      }
     },
     {
       "id": "persepolis",
@@ -749,7 +1004,16 @@
         "sources": ["wikipedia-persepolis"]
       },
       "detail": "Work on a broad stairway at Persepolis began around 519 BC, and its earliest remains date to 515 BC. Darius I is credited with building the terrace and palaces. Persepolis served as the ceremonial capital of the Achaemenid Persian Empire. Alexander the Great's army took it in 330 BC, and fire soon destroyed its wooden parts.",
-      "status": "draft"
+      "status": "draft",
+      "realms": ["Achaemenid Empire"],
+      "image": {
+        "src": "/art/world/persepolis.webp",
+        "alt": "Huge carved stone bull guarding a gateway, with a column behind",
+        "title": "Gate of All Nations, Persepolis, about 475 BC, Iran",
+        "credit": "Photo: Laurens R. Krol, CC BY 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:2018-09-21_Iran,_Persepolis,_Gate_of_All_Nations_(northwestern_colossus).jpg",
+        "status": "draft"
+      }
     },
     {
       "id": "roman-republic-founded",
@@ -774,7 +1038,16 @@
         "sources": ["wikipedia-roman-republic"]
       },
       "detail": "Roman tradition says the last king, Tarquin the Proud, was driven out after his son attacked a noblewoman named Lucretia. The king's powers passed to two consuls, each elected for one year and able to block the other. Modern historians treat this story with caution. Some think the change may have been an aristocratic takeover instead.",
-      "status": "draft"
+      "status": "draft",
+      "realms": ["Roman Republic"],
+      "image": {
+        "src": "/art/world/roman-republic-founded.webp",
+        "alt": "Dark bronze bust of a stern bearded Roman",
+        "title": "The Capitoline Brutus, Capitoline Museums, Rome",
+        "credit": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Capitoline_Brutus_Musei_Capitolini_MC1183.jpg",
+        "status": "draft"
+      }
     },
     {
       "id": "cleisthenes-democracy",
@@ -799,7 +1072,16 @@
         "sources": ["wikipedia-cleisthenes"]
       },
       "detail": "Cleisthenes replaced the four old Athenian tribes, based on family ties, with ten tribes based on where people lived. This was meant to keep rival clans from bringing back rule by a tyrant. He may also have introduced ostracism, a vote that could send a person away for ten years. Historians call him the father of Athenian democracy.",
-      "status": "draft"
+      "status": "draft",
+      "realms": ["Greek City-States"],
+      "image": {
+        "src": "/art/world/cleisthenes-democracy.webp",
+        "alt": "Pottery shard with Greek letters scratched around it, used as a voting ballot",
+        "title": "Ostrakon cast against Themistocles, 482 BC, Ancient Agora Museum, Athens",
+        "credit": "Photo: Zde, CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ostraka_against_Themistocles,_482_BC,_Agora_Museum_Athens,_080635.jpg",
+        "status": "draft"
+      }
     },
     {
       "id": "battle-of-marathon",
@@ -824,7 +1106,16 @@
         "sources": ["wikipedia-battle-of-marathon"]
       },
       "detail": "The Athenians, joined by 1,000 soldiers from Plataea, faced a Persian army led by Datis and Artaphernes. Herodotus reports 6,400 Persian dead and only 192 Athenians. Before the battle a runner named Pheidippides ran from Athens to Sparta to ask for help. A later story of a runner carrying news of victory inspired the modern marathon race.",
-      "status": "draft"
+      "status": "draft",
+      "realms": ["Greek City-States", "Achaemenid Empire"],
+      "image": {
+        "src": "/art/world/battle-of-marathon.webp",
+        "alt": "Battered green bronze Greek helmet",
+        "title": "Helmet of Miltiades, dedicated at Olympia, Archaeological Museum of Olympia",
+        "credit": "Photo: William Neuheisel, CC BY 2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Helmet_of_Miltiades.jpg",
+        "status": "draft"
+      }
     },
     {
       "id": "parthenon",
@@ -849,7 +1140,16 @@
         "sources": ["wikipedia-parthenon"]
       },
       "detail": "Pericles started the Parthenon project, and the architects Iktinos and Callicrates designed it. The sculptor Phidias oversaw its decoration and made a great statue of Athena of gold and ivory for the inside. The temple was built of marble from nearby Mount Pentelicus. The building was finished in 438 BC, and work on its sculptures went on until 432 BC.",
-      "status": "draft"
+      "status": "draft",
+      "realms": ["Greek City-States"],
+      "image": {
+        "src": "/art/world/parthenon.webp",
+        "alt": "The marble columns of the Parthenon on the Acropolis under a blue sky",
+        "title": "The Parthenon, 447 to 432 BC, Acropolis, Athens",
+        "credit": "Photo: Steve Swayne, CC BY 2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Parthenon_in_Athens.jpg",
+        "status": "draft"
+      }
     },
     {
       "id": "trial-of-socrates",
@@ -874,7 +1174,16 @@
         "sources": ["wikipedia-trial-of-socrates"]
       },
       "detail": "Socrates was charged with impiety and with corrupting the youth of Athens. He was found guilty by 280 votes to 221. The jury agreed to the death penalty, and he died by drinking hemlock. His students Plato and Xenophon both wrote accounts of the trial.",
-      "status": "draft"
+      "status": "draft",
+      "realms": ["Greek City-States"],
+      "image": {
+        "src": "/art/world/trial-of-socrates.webp",
+        "alt": "Socrates in his prison cell reaching for the cup of hemlock as his friends grieve",
+        "title": "Jacques-Louis David, The Death of Socrates, 1787",
+        "credit": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:David_-_The_Death_of_Socrates.jpg",
+        "status": "draft"
+      }
     },
     {
       "id": "alexander-conquers-persia",
@@ -899,7 +1208,16 @@
         "sources": ["wikipedia-wars-of-alexander-the-great"]
       },
       "detail": "Alexander first secured Macedon and the Greek city-states. He then defeated the Persian king Darius III in battles at the Granicus, Issus and Gaugamela, and took Persian capitals such as Persepolis. Egyptians welcomed him as king. He pushed on to the Indus Valley, where his army finally refused to march any farther at the Hyphasis River.",
-      "status": "draft"
+      "status": "draft",
+      "realms": ["Macedonian Empire", "Achaemenid Empire"],
+      "image": {
+        "src": "/art/world/alexander-conquers-persia.webp",
+        "alt": "Mosaic of Alexander the Great in armour riding into battle",
+        "title": "Alexander the Great, detail of the Alexander Mosaic from Pompeii, about 100 BC, Naples",
+        "credit": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alexander_and_Bucephalus_-_Battle_of_Issus_mosaic_-_Museo_Archeologico_Nazionale_-_Naples_BW.jpg",
+        "status": "draft"
+      }
     },
     {
       "id": "library-of-alexandria",
@@ -924,7 +1242,16 @@
         "sources": ["wikipedia-library-of-alexandria"]
       },
       "detail": "The library was probably set up during the reign of Ptolemy II, though plans may have begun under his father, Ptolemy I. The Ptolemies wanted a collection of all knowledge, and they bought or copied texts aggressively. The library was part of the Mouseion, an institution devoted to the Muses.",
-      "status": "draft"
+      "status": "draft",
+      "realms": ["Ptolemaic Kingdom"],
+      "image": {
+        "src": "/art/world/library-of-alexandria.webp",
+        "alt": "Engraving of scholars reading scrolls among tall columns and shelves",
+        "title": "O. Von Corven, The Great Library of Alexandria, 19th century",
+        "credit": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ancientlibraryalex.jpg",
+        "status": "draft"
+      }
     },
     {
       "id": "edicts-of-ashoka",
@@ -949,7 +1276,16 @@
         "sources": ["wikipedia-edicts-of-ashoka"]
       },
       "detail": "The edicts were carved in stages over Ashoka's reign and are found today in India, Pakistan, Afghanistan, Nepal and Bangladesh. They teach a moral code called Dhamma: few faults, many good deeds, mercy, charity and truthfulness. Ashoka limited the killing of animals and paid for wells, trees and medical care. His regret over the bloody conquest of Kalinga is said to have turned him toward Buddhism.",
-      "status": "draft"
+      "status": "draft",
+      "realms": ["Maurya Empire"],
+      "image": {
+        "src": "/art/world/edicts-of-ashoka.webp",
+        "alt": "Four stone lions standing back to back on a carved pillar top",
+        "title": "Lion Capital of Ashoka, about 250 BC, Sarnath Museum",
+        "credit": "Photo: lisa bat, CC BY 2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lion_capital_of_Ashoka,_Sarnath.jpg",
+        "status": "draft"
+      }
     },
     {
       "id": "qin-unifies-china",
@@ -974,7 +1310,16 @@
         "sources": ["wikipedia-qin-shi-huang"]
       },
       "detail": "With his minister Li Si, the new emperor made weights, measures, coins and the written script the same across China. He ordered walls joined along the northern frontier, an early version of the Great Wall. Farmers digging a well in 1974 found his Terracotta Army, about 6,000 clay figures made to guard him in the afterlife.",
-      "status": "draft"
+      "status": "draft",
+      "realms": ["Qin"],
+      "image": {
+        "src": "/art/world/qin-unifies-china.webp",
+        "alt": "Rows of clay soldiers standing in a long excavated pit",
+        "title": "The Terracotta Army, Pit 1, Mausoleum of Qin Shi Huang, Xi'an",
+        "credit": "Photo: Jmhullot, CC BY 3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Terracotta_Army,_View_of_Pit_1.jpg",
+        "status": "draft"
+      }
     },
     {
       "id": "hannibal-crosses-alps",
@@ -999,7 +1344,16 @@
         "sources": ["wikipedia-hannibals-crossing-of-the-alps"]
       },
       "detail": "The march was part of the Second Punic War between Carthage and the Roman Republic. Hannibal set out from Spain with a huge force, but detachments and losses shrank it along the way. Elephants crossed both the Rhone and the Alps. Fewer than 35,000 men reached Italy.",
-      "status": "draft"
+      "status": "draft",
+      "realms": ["Carthage", "Roman Republic"],
+      "image": {
+        "src": "/art/world/hannibal-crosses-alps.webp",
+        "alt": "Painting of an armoured rider on a great grey elephant with soldiers around it",
+        "title": "Attributed to Nicolas Poussin, Hannibal Crossing the Alps on an Elephant, about 1625",
+        "credit": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hannibal_traversant_les_Alpes_%C3%A0_dos_d%27%C3%A9l%C3%A9phant_-_Nicolas_Poussin.jpg",
+        "status": "draft"
+      }
     },
     {
       "id": "rosetta-stone",
@@ -1024,7 +1378,16 @@
         "sources": ["wikipedia-rosetta-stone"]
       },
       "detail": "The decree was issued at Memphis during the reign of Ptolemy V. Because the three versions say much the same thing, and scholars could read the Greek, the stone became a key to the other scripts. Thomas Young found hieroglyphs spelling the name Ptolemy. Jean-Francois Champollion then worked out the sound values and announced his decipherment in 1822.",
-      "status": "draft"
+      "status": "draft",
+      "realms": ["Ptolemaic Kingdom"],
+      "image": {
+        "src": "/art/world/rosetta-stone.webp",
+        "alt": "Dark granite slab covered in lines of carved writing",
+        "title": "The Rosetta Stone, 196 BC, British Museum",
+        "credit": "Photo: Hans Hillewaert, CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rosetta_Stone.JPG",
+        "status": "draft"
+      }
     },
     {
       "id": "carthage-destroyed",
@@ -1049,7 +1412,16 @@
         "sources": ["wikipedia-siege-of-carthage-third-punic-war"]
       },
       "detail": "The siege ended the Third Punic War, with the Roman army led by Scipio Aemilianus. Over about a week the Romans destroyed the city, and 50,000 prisoners were sold as slaves. Carthage's land became the Roman province of Africa. A century later Julius Caesar rebuilt the site as a Roman city.",
-      "status": "draft"
+      "status": "draft",
+      "realms": ["Carthage", "Roman Republic"],
+      "image": {
+        "src": "/art/world/carthage-destroyed.webp",
+        "alt": "Excavated stone foundations of houses on a hillside above the modern town",
+        "title": "Punic Quarter on Byrsa Hill, Carthage, Tunisia",
+        "credit": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Quartier_Punique.JPG",
+        "status": "draft"
+      }
     },
     {
       "id": "zhang-qian-travels-west",
@@ -1074,7 +1446,16 @@
         "sources": ["wikipedia-zhang-qian"]
       },
       "detail": "Emperor Wu of Han sent Zhang Qian west to seek an alliance with the Yuezhi people against the Xiongnu. The Xiongnu captured him on the way and held him for thirteen years, and caught him again on his way home. His reports opened contact between China and the lands to the west. The routes took the name Silk Road because silk became the main good traded along them.",
-      "status": "draft"
+      "status": "draft",
+      "realms": ["Han Dynasty"],
+      "image": {
+        "src": "/art/world/zhang-qian-travels-west.webp",
+        "alt": "Faded cave mural of riders and officials setting out on a journey",
+        "title": "Zhang Qian taking leave of Emperor Wu, Mogao Caves mural, 7th to 8th century, Dunhuang",
+        "credit": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Zhang_Qian.jpg",
+        "status": "draft"
+      }
     },
     {
       "id": "battle-of-carrhae",
@@ -1099,7 +1480,16 @@
         "sources": ["wikipedia-battle-of-carrhae"]
       },
       "detail": "Crassus led seven legions against the Parthian general Surena, whose army was mostly cavalry. Surena's mounted archers stayed out of javelin range and kept shooting, resupplied with arrows by thousands of camels. About 20,000 Romans were killed and 10,000 captured. Crassus himself was killed during truce talks.",
-      "status": "draft"
+      "status": "draft",
+      "realms": ["Parthian Empire", "Roman Republic"],
+      "image": {
+        "src": "/art/world/battle-of-carrhae.webp",
+        "alt": "Marble head of an older balding Roman man",
+        "title": "Marble head thought to be Marcus Licinius Crassus, Louvre",
+        "credit": "Photo: Gary Todd, CC0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Roman_Marble_Statue_Head_of_Crassus,_Louvre_(28027339230).jpg",
+        "status": "draft"
+      }
     },
     {
       "id": "julius-caesar-assassinated",
@@ -1124,7 +1514,16 @@
         "sources": ["wikipedia-assassination-of-julius-caesar"]
       },
       "detail": "The attack took place on 15 March in the Curia of Pompey, a Senate meeting hall in Rome. Its leaders included Marcus Junius Brutus, Gaius Cassius Longinus and Decimus Brutus. Ancient sources say 60 to 80 men took part in the plot.",
-      "status": "draft"
+      "status": "draft",
+      "realms": ["Roman Republic"],
+      "image": {
+        "src": "/art/world/julius-caesar-assassinated.webp",
+        "alt": "Painting of senators in togas crowding around Caesar with daggers",
+        "title": "Vincenzo Camuccini, The Death of Julius Caesar, about 1805",
+        "credit": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vincenzo_Camuccini_-_La_morte_di_Cesare.jpg",
+        "status": "draft"
+      }
     },
     {
       "id": "death-of-cleopatra",
@@ -1149,7 +1548,16 @@
         "sources": ["wikipedia-death-of-cleopatra"]
       },
       "detail": "Cleopatra VII died in August at age 39. Popular belief says an asp bit her, but ancient writers also describe poison, and modern scholars still debate how she died. Her death ended the rule of the Ptolemies and the Hellenistic period. Octavian had her son Caesarion executed later that month.",
-      "status": "draft"
+      "status": "draft",
+      "realms": ["Ptolemaic Kingdom", "Roman Republic"],
+      "image": {
+        "src": "/art/world/death-of-cleopatra.webp",
+        "alt": "Painting of Cleopatra lying lifeless on a couch beside a fallen servant",
+        "title": "Reginald Arthur, The Death of Cleopatra, 1892",
+        "credit": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Death_of_Cleopatra_arthur.jpg",
+        "status": "draft"
+      }
     },
     {
       "id": "virgil-writes-aeneid",
@@ -1174,7 +1582,16 @@
         "sources": ["wikipedia-aeneid"]
       },
       "detail": "The poem follows Aeneas from the fall of Troy through his wanderings and a war in Italy. Virgil died in 19 BC before finishing it, and he wanted it burned. Augustus had it published anyway with few changes. It runs to almost 10,000 lines of Latin verse.",
-      "status": "draft"
+      "status": "draft",
+      "realms": ["Roman Empire"],
+      "image": {
+        "src": "/art/world/virgil-writes-aeneid.webp",
+        "alt": "Mosaic of Virgil seated in a white toga holding a scroll between two Muses",
+        "title": "Virgil Mosaic, 3rd century AD, Bardo National Museum, Tunis",
+        "credit": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Virgil_Mosaic_Bardo_Museum_Tunis.jpg",
+        "status": "draft"
+      }
     },
     {
       "id": "augustus-first-emperor",
@@ -1199,7 +1616,16 @@
         "sources": ["wikipedia-augustus"]
       },
       "detail": "Augustus means the revered. He ruled for about 41 years, until his death in AD 14 at age 75. His reign began the Pax Romana, a time when the Roman world was mostly free of major wars.",
-      "status": "draft"
+      "status": "draft",
+      "realms": ["Roman Empire"],
+      "image": {
+        "src": "/art/world/augustus-first-emperor.webp",
+        "alt": "Marble statue of Augustus in armour raising his right arm",
+        "title": "Augustus of Prima Porta, 1st century AD, Vatican Museums",
+        "credit": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Statue-Augustus.jpg",
+        "status": "draft"
+      }
     },
     {
       "id": "wang-mang-xin-dynasty",
@@ -1224,7 +1650,16 @@
         "sources": ["wikipedia-wang-mang"]
       },
       "detail": "Wang Mang claimed a prophecy gave him heaven's backing. He tried to make all land the empire's property and break up large estates, but landowners resisted and he dropped the plan after three years. Floods and famine fed peasant revolts such as the Red Eyebrows. Rebels took the capital, Chang'an, and Wang Mang was killed in the fighting.",
-      "status": "draft"
+      "status": "draft",
+      "realms": ["Xin Dynasty"],
+      "image": {
+        "src": "/art/world/wang-mang-xin-dynasty.webp",
+        "alt": "Bronze coin shaped like a knife with a square-holed round head",
+        "title": "Knife money of Wang Mang, Xin dynasty, about AD 10, National Museum of China",
+        "credit": "Photo: Gary Todd, CC0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chinese_Money_9_-_Xin_(Wang_Mang)_Knife_Coin.jpg",
+        "status": "draft"
+      }
     },
     {
       "id": "battle-of-teutoburg-forest",
@@ -1249,7 +1684,16 @@
         "sources": ["wikipedia-battle-of-the-teutoburg-forest"]
       },
       "detail": "Arminius, a chief of the Cherusci, had been raised partly in Rome and served as an officer under the Roman commander Varus, so he knew Roman tactics. The battle lasted several days in September. Varus took his own life after the defeat, and the numbers of the three lost legions were never used again. The Rhine River became the lasting border between Rome and Germania.",
-      "status": "draft"
+      "status": "draft",
+      "realms": ["Roman Empire"],
+      "image": {
+        "src": "/art/world/battle-of-teutoburg-forest.webp",
+        "alt": "Silver face mask from a Roman cavalry helmet",
+        "title": "Roman cavalry face mask from Kalkriese, about AD 9, Museum und Park Kalkriese",
+        "credit": "Photo: Marco Prins, CC0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kalkriese_mask.jpg",
+        "status": "draft"
+      }
     },
     {
       "id": "trung-sisters-revolt",
@@ -1274,7 +1718,16 @@
         "sources": ["wikipedia-trung-sisters"]
       },
       "detail": "The uprising began after the Chinese governor killed Trung Trac's husband. At its height the revolt held about 65 towns, and Trung Trac was proclaimed queen. The Han emperor sent general Ma Yuan, who defeated the sisters. Vietnam honors them today as national heroines, with temples, streets and a yearly commemoration.",
-      "status": "draft"
+      "status": "draft",
+      "realms": ["Han Dynasty"],
+      "image": {
+        "src": "/art/world/trung-sisters-revolt.webp",
+        "alt": "Colourful folk print of the Trung sisters riding an elephant into battle",
+        "title": "The Trung sisters, Dong Ho folk woodblock print, Vietnam",
+        "credit": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hai_B%C3%A0_Tr%C6%B0ng_(tranh_%C4%90%C3%B4ng_H%E1%BB%93).jpeg",
+        "status": "draft"
+      }
     },
     {
       "id": "boudica-revolt",
@@ -1299,7 +1752,16 @@
         "sources": ["wikipedia-boudican-revolt"]
       },
       "detail": "Other tribes, such as the Trinovantes, joined the Iceni. Residents of London who did not flee were killed. The Roman governor Suetonius Paulinus defeated the rebels with a smaller army at a battle site that is still unknown. Ancient writers disagree on whether Boudica then poisoned herself or fell ill.",
-      "status": "draft"
+      "status": "draft",
+      "realms": ["Roman Empire"],
+      "image": {
+        "src": "/art/world/boudica-revolt.webp",
+        "alt": "Bronze statue of Boudica with a spear in a chariot pulled by rearing horses",
+        "title": "Thomas Thornycroft, Boadicea and Her Daughters, 1902, Westminster, London",
+        "credit": "Photo: Leimenide, CC BY 2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Statue_of_Boadicea_by_Westminster_Station,_London.jpg",
+        "status": "draft"
+      }
     },
     {
       "id": "great-fire-of-rome",
@@ -1324,7 +1786,16 @@
         "sources": ["wikipedia-great-fire-of-rome"]
       },
       "detail": "The fire began in shops in July, burned for six days, then flared up for three more. Emperor Nero was at his villa in Antium when it started. Rumors blamed Nero, but modern historians generally say Rome was so crowded and unprepared that a big fire was likely anyway. Afterward Nero built a lavish palace called the Golden House on the cleared land.",
-      "status": "draft"
+      "status": "draft",
+      "realms": ["Roman Empire"],
+      "image": {
+        "src": "/art/world/great-fire-of-rome.webp",
+        "alt": "Painting of flames glowing through a dark arch beneath burning buildings",
+        "title": "Hubert Robert, The Fire of Rome, 1785",
+        "credit": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hubert_Robert_-_The_Fire_of_Rome_-_Google_Art_Project.jpg",
+        "status": "draft"
+      }
     },
     {
       "id": "vesuvius-buries-pompeii",
@@ -1349,7 +1820,16 @@
         "sources": ["wikipedia-eruption-of-mount-vesuvius-in-79-ad"]
       },
       "detail": "The eruption also buried the smaller towns of Oplontis and Stabiae. Pliny the Younger watched from across the Bay of Naples and later described it in two letters, the only eyewitness account that survives. The ash sealed bodies in hollows that kept their shapes, letting modern archaeologists make plaster casts.",
-      "status": "draft"
+      "status": "draft",
+      "realms": ["Roman Empire"],
+      "image": {
+        "src": "/art/world/vesuvius-buries-pompeii.webp",
+        "alt": "Ruins of the forum at Pompeii with Mount Vesuvius in the distance",
+        "title": "The Forum of Pompeii with Mount Vesuvius",
+        "credit": "Photo: Gary Todd, CC0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pompeii_Forum_%26_Mt._Vesuvius_(9809458366).jpg",
+        "status": "draft"
+      }
     },
     {
       "id": "cai-lun-papermaking",
@@ -1374,7 +1854,16 @@
         "sources": ["wikipedia-cai-lun"]
       },
       "detail": "Earlier forms of paper had existed in China since the third century BC. Cai Lun's process improved on them using cheap, common materials. For this reason historians describe his work as an innovation rather than the first invention of paper.",
-      "status": "draft"
+      "status": "draft",
+      "realms": ["Han Dynasty"],
+      "image": {
+        "src": "/art/world/cai-lun-papermaking.webp",
+        "alt": "Woodcut of a worker lifting a screen from a vat of paper pulp",
+        "title": "Casting paper pulp, Chinese woodcut from the Tiangong Kaiwu, 1637",
+        "credit": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Five_Steps_of_Papermaking_-_Step_3_-_Casting_the_Paper_Pulp_-_As_described_by_Cai_Lun_in_105_CE.jpg",
+        "status": "draft"
+      }
     },
     {
       "id": "hadrians-wall",
@@ -1399,7 +1888,16 @@
         "sources": ["wikipedia-hadrians-wall"]
       },
       "detail": "The wall ran from Wallsend on the River Tyne to Bowness-on-Solway. It slowed raiders crossing into Roman land to steal animals or goods. Its gates let Romans watch and tax people moving across, and the wall showed off Rome's power.",
-      "status": "draft"
+      "status": "draft",
+      "realms": ["Roman Empire"],
+      "image": {
+        "src": "/art/world/hadrians-wall.webp",
+        "alt": "Stone wall running along green crags and hills",
+        "title": "Hadrian's Wall on Housesteads Crags, Northumberland",
+        "credit": "Photo: Benjamin Smith, CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hadrian%27s_Wall_on_Housesteads_Crags_-_06.jpg",
+        "status": "draft"
+      }
     },
     {
       "id": "kanishka-kushan-empire",
@@ -1424,7 +1922,16 @@
         "sources": ["wikipedia-kanishka"]
       },
       "detail": "Scholars once dated his rise to AD 78, but most now prefer about AD 127. His empire reached from southern Uzbekistan and Tajikistan to Mathura in India, with capitals at Peshawar and Mathura. He never converted to Buddhism but sponsored it, and he built a tall stupa at Peshawar. Monks from his lands later helped carry Buddhism toward China.",
-      "status": "draft"
+      "status": "draft",
+      "realms": ["Kushan Empire"],
+      "image": {
+        "src": "/art/world/kanishka-kushan-empire.webp",
+        "alt": "Gold coin showing a bearded king standing in a long coat",
+        "title": "Gold coin of Kanishka, 2nd century AD, British Museum",
+        "credit": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:KanishkaCoin3.JPG",
+        "status": "draft"
+      }
     },
     {
       "id": "pyramid-of-the-sun",
@@ -1449,7 +1956,16 @@
         "sources": ["wikipedia-pyramid-of-the-sun"]
       },
       "detail": "The pyramid is believed to have been built in two phases, with the first, around this time, bringing it close to its present size. It stands on the Avenue of the Dead in the heart of the city. It is the largest building at Teotihuacan and the third largest ancient pyramid in the Americas.",
-      "status": "draft"
+      "status": "draft",
+      "realms": ["Teotihuacan"],
+      "image": {
+        "src": "/art/world/pyramid-of-the-sun.webp",
+        "alt": "Large stepped stone pyramid with a central stairway",
+        "title": "Pyramid of the Sun, Teotihuacan, Mexico",
+        "credit": "Photo: Malkowo, CC BY 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Teotihuacan_Sun_Front.jpg",
+        "status": "draft"
+      }
     },
     {
       "id": "gupta-empire-rises",
@@ -1474,7 +1990,16 @@
         "sources": ["wikipedia-gupta-empire"]
       },
       "detail": "The dynasty itself began earlier with a king named Gupta, Chandragupta's great-grandfather. Under the Guptas, Indian thinkers used a place value system for numbers. The astronomer Aryabhata taught that the Earth is a sphere that spins on its axis. The poet Kalidasa wrote at the court of Chandragupta II.",
-      "status": "draft"
+      "status": "draft",
+      "realms": ["Gupta Empire"],
+      "image": {
+        "src": "/art/world/gupta-empire-rises.webp",
+        "alt": "Gold coin showing a king and queen standing face to face",
+        "title": "Gold coin of Chandragupta I and Queen Kumaradevi, 4th century AD",
+        "credit": "Photo: Uploadalt, CC BY-SA 3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Queen_Kumaradevi_and_King_Chandragupta_I_on_a_coin.jpg",
+        "status": "draft"
+      }
     },
     {
       "id": "fall-of-western-rome",
@@ -1499,7 +2024,16 @@
         "sources": ["wikipedia-romulus-augustulus"]
       },
       "detail": "Odoacer led allied barbarian troops serving Rome. He defeated and executed Romulus's father, Orestes, then captured Ravenna and deposed the young emperor in September. The date is often used to mark the shift from ancient times to the Middle Ages, though some historians point to a rival emperor who claimed the throne until 480.",
-      "status": "draft"
+      "status": "draft",
+      "realms": ["Western Roman Empire"],
+      "image": {
+        "src": "/art/world/fall-of-western-rome.webp",
+        "alt": "Gold coin with a helmeted emperor holding a spear",
+        "title": "Gold solidus of Romulus Augustulus, AD 475 to 476, American Numismatic Society",
+        "credit": "Photo: ANS, CC0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gold_Solidus_of_Romulus_Augustulus.jpg",
+        "status": "draft"
+      }
     },
     {
       "id": "hijra-to-medina",
@@ -1524,7 +2058,15 @@
         "sources": ["wikipedia-hijrah"]
       },
       "detail": "Muhammad left Mecca in the spring. The year of the journey became the starting point of the Islamic calendar, a choice made by the caliph Umar some years later.",
-      "status": "draft"
+      "status": "draft",
+      "image": {
+        "src": "/art/world/hijra-to-medina.webp",
+        "alt": "The green dome and minarets of the Prophet's Mosque against the sky",
+        "title": "The Green Dome of the Prophet's Mosque, Medina",
+        "credit": "Photo: TheHadiRahim, CC0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Medium_shot_of_the_Green_Dome_at_The_Prophet%27s_Mosque_(Al_Masjid-e-Nabawi).jpg",
+        "status": "draft"
+      }
     },
     {
       "id": "charlemagne-crowned",
@@ -1549,7 +2091,16 @@
         "sources": ["wikipedia-charlemagne"]
       },
       "detail": "Charlemagne had been king of the Franks since 768 and king of the Lombards in northern Italy since 774. His rule spread to Bavaria, Saxony and northern Spain. The stable years of his reign brought a burst of learning and culture known as the Carolingian Renaissance.",
-      "status": "draft"
+      "status": "draft",
+      "realms": ["Kingdom of the Franks"],
+      "image": {
+        "src": "/art/world/charlemagne-crowned.webp",
+        "alt": "Fresco of the pope placing a crown on a kneeling Charlemagne amid a crowd",
+        "title": "Workshop of Raphael, The Coronation of Charlemagne, 1516 to 1517, Vatican",
+        "credit": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Raffaello_Sanzio_-_The_Coronation_of_Charlemagne_-_WGA18761.jpg",
+        "status": "draft"
+      }
     },
     {
       "id": "great-zimbabwe",
@@ -1574,7 +2125,15 @@
         "sources": ["wikipedia-great-zimbabwe"]
       },
       "detail": "Stone building began in the 11th century and went on for over 300 years. The Great Enclosure, built from the 13th to 15th centuries, has dry stone walls up to 11 meters high laid without mortar. Gold and ivory went out through Swahili ports into the Indian Ocean trade, and Chinese porcelain and glass beads came back. Estimates of its peak population range from about 10,000 to 18,000.",
-      "status": "draft"
+      "status": "draft",
+      "image": {
+        "src": "/art/world/great-zimbabwe.webp",
+        "alt": "Curving dry-stone granite wall with a doorway, under blue sky",
+        "title": "Western entrance to the Great Enclosure, Great Zimbabwe",
+        "credit": "Photo: Andrew Moore, CC BY-SA 2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Western_Entrance_to_the_Great_Enclosure_-_Great_Zimbabwe_II_(46698655045).jpg",
+        "status": "draft"
+      }
     },
     {
       "id": "magna-carta",
@@ -1599,7 +2158,16 @@
         "sources": ["wikipedia-magna-carta"]
       },
       "detail": "The charter was a peace deal between the king and rebel barons. It protected barons from illegal imprisonment, promised quick justice and limited payments to the Crown, with 25 barons named to enforce it. Neither side kept its promises, the pope annulled it, and the First Barons' War followed.",
-      "status": "draft"
+      "status": "draft",
+      "realms": ["Kingdom of England"],
+      "image": {
+        "src": "/art/world/magna-carta.webp",
+        "alt": "Close lines of medieval Latin handwriting on parchment",
+        "title": "Magna Carta, 1215, British Library",
+        "credit": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Magna_Carta_(British_Library_Cotton_MS_Augustus_II.106).jpg",
+        "status": "draft"
+      }
     },
     {
       "id": "black-death",
@@ -1624,7 +2192,15 @@
         "sources": ["wikipedia-black-death"]
       },
       "detail": "The disease was caused by the bacterium Yersinia pestis. It is said to have reached Europe during the siege of Caffa in Crimea, and Genoese ships then carried infected fleas and rats around the Mediterranean. Genetic evidence points to the Tian Shan mountains of Central Asia as the likely source. Outbreaks kept returning for centuries.",
-      "status": "draft"
+      "status": "draft",
+      "image": {
+        "src": "/art/world/black-death.webp",
+        "alt": "Medieval painting of townspeople carrying coffins and burying plague victims",
+        "title": "Burial of plague victims at Tournai, from the Chronicle of Gilles Li Muisis, about 1353",
+        "credit": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Burying_Plague_Victims_of_Tournai.jpg",
+        "status": "draft"
+      }
     },
     {
       "id": "gutenberg-printing-press",
@@ -1649,7 +2225,16 @@
         "sources": ["wikipedia-printing-press"]
       },
       "detail": "Gutenberg began working on the press around 1436. He cast type from an alloy of lead, tin and antimony that was tough enough for fine printing. He also used an oil-based ink and adapted a screw press to apply even pressure. His best-known work is the 42-line Bible.",
-      "status": "draft"
+      "status": "draft",
+      "realms": ["(Holy Roman Empire)"],
+      "image": {
+        "src": "/art/world/gutenberg-printing-press.webp",
+        "alt": "An open Gutenberg Bible showing two columns of black printed text",
+        "title": "Gutenberg Bible, about 1455, New York Public Library",
+        "credit": "Photo: NYC Wanderer (Kevin Eng), CC BY-SA 2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gutenberg_Bible,_Lenox_Copy,_New_York_Public_Library,_2009._Pic_01.jpg",
+        "status": "draft"
+      }
     },
     {
       "id": "fall-of-constantinople",
@@ -1674,7 +2259,16 @@
         "sources": ["wikipedia-fall-of-constantinople"]
       },
       "detail": "The siege lasted about 53 days, from April to the end of May. Giant stone cannonballs broke through the ancient Theodosian walls. The city's fall marked the end of the eastern Roman Empire, which had lasted nearly 1,500 years. Mehmed made Constantinople his new capital.",
-      "status": "draft"
+      "status": "draft",
+      "realms": ["Byzantine Empire", "Ottoman Empire"],
+      "image": {
+        "src": "/art/world/fall-of-constantinople.webp",
+        "alt": "Painting of Sultan Mehmed II on a white horse leading his army under red banners",
+        "title": "Fausto Zonaro, Mehmed II Entering Constantinople, 1903",
+        "credit": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Zonaro_GatesofConst.jpg",
+        "status": "draft"
+      }
     },
     {
       "id": "columbus-reaches-americas",
@@ -1699,7 +2293,16 @@
         "sources": ["wikipedia-voyages-of-christopher-columbus"]
       },
       "detail": "Ferdinand and Isabella of Spain sponsored the voyage. Columbus left the port of Palos in August with the Santa Maria, the Pinta and the Nina. He landed in October on an island its people called Guanahani, which he renamed San Salvador.",
-      "status": "draft"
+      "status": "draft",
+      "realms": ["Crown of Castile"],
+      "image": {
+        "src": "/art/world/columbus-reaches-americas.webp",
+        "alt": "Painting of Columbus and his men planting a flag on a beach",
+        "title": "John Vanderlyn, Landing of Columbus, 1847, US Capitol",
+        "credit": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Landing_of_Columbus_(2).jpg",
+        "status": "draft"
+      }
     },
     {
       "id": "jamestown-founded",
@@ -1724,7 +2327,15 @@
         "sources": ["wikipedia-jamestown-virginia"]
       },
       "detail": "The settlement began in May as James Fort. Its hardest season was the Starving Time in the winter of 1609 to 1610. Only 60 of 214 settlers survived, and people ate dogs, snakes and boiled leather.",
-      "status": "draft"
+      "status": "draft",
+      "image": {
+        "src": "/art/world/jamestown-founded.webp",
+        "alt": "Replica of the sailing ship Susan Constant moored on the James River",
+        "title": "Replica of the Susan Constant, Jamestown Settlement, Virginia",
+        "credit": "Photo: Warfieldian, CC BY-SA 3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:JamestownShips.jpg",
+        "status": "draft"
+      }
     },
     {
       "id": "galileo-sidereus-nuncius",
@@ -1749,7 +2360,16 @@
         "sources": ["wikipedia-sidereus-nuncius"]
       },
       "detail": "The short book, called Sidereus Nuncius or Starry Messenger, came out in Venice in March. Galileo first saw Jupiter's moons in January and named them the Medicean Stars. He also showed that the Milky Way is made of many faint stars that cannot be seen with the naked eye.",
-      "status": "draft"
+      "status": "draft",
+      "realms": ["Republic of Venice"],
+      "image": {
+        "src": "/art/world/galileo-sidereus-nuncius.webp",
+        "alt": "Three ink drawings of the Moon showing craters along its shadow line",
+        "title": "Galileo Galilei, drawings of the Moon from Sidereus Nuncius, 1610",
+        "credit": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Galileo%27s_sketches_of_the_moon_(cropped).png",
+        "status": "draft"
+      }
     }
   ]
 }

@@ -367,8 +367,11 @@ export function PlaceDetail({
   heading,
   back,
   onBack,
+  ruled,
 }: {
   place: AtlasPlace;
+  /** Who held the place in the chosen era's year, by the map's borders. */
+  ruled?: { year: number; names: string[] };
   heading: React.RefObject<HTMLHeadingElement | null>;
   /** Where the back button goes (the journey or moment it was chosen from). */
   back?: string;
@@ -409,6 +412,7 @@ export function PlaceDetail({
         {p.summary}
       </p>
       {p.original && <OriginalName original={p.original} className="mt-2" />}
+      {ruled && <RuledBy {...ruled} />}
       {p.appears.length > 0 && (
         <>
           <h3 className="mt-(--space-4) type-ui-overline text-ink-muted">
@@ -439,6 +443,27 @@ export function PlaceDetail({
         In the glossary
         <ArrowRight aria-hidden className="size-3.5" />
       </Link>
+    </>
+  );
+}
+
+/** Who ruled the chosen place in the era's year, from the drawn borders. */
+function RuledBy({ year, names }: { year: number; names: string[] }) {
+  const when = year < 0 ? `about ${-year} BC` : `about AD ${year}`;
+  return (
+    <>
+      <h3 className="mt-(--space-4) type-ui-overline text-ink-muted">
+        Who ruled here, {when}
+      </h3>
+      <p className="mt-1 type-ui-body text-ink">
+        {names.length
+          ? names.join(", ")
+          : "No kingdom or empire on the map's borders reaches this spot."}
+      </p>
+      <p className="mt-1 type-ui-caption text-ink-muted">
+        By the map&rsquo;s borders, which are approximate: from Cliopatria
+        (Seshat), drawn simpler.
+      </p>
     </>
   );
 }
@@ -535,6 +560,33 @@ export function EventDetail({
 }) {
   return (
     <>
+      {e.image && (
+        // the hover card's picture, larger, at the top of the card
+        <figure className="mb-(--space-3)">
+          {/* eslint-disable-next-line @next/next/no-img-element -- a small local webp, already sized */}
+          <img
+            src={e.image.src}
+            alt={e.image.alt}
+            className="aspect-[3/2] w-full rounded-lg border border-rule bg-surface-sunken object-cover"
+            style={
+              e.image.focus && {
+                objectPosition: `${e.image.focus[0] * 100}% ${e.image.focus[1] * 100}%`,
+              }
+            }
+          />
+          <figcaption className="mt-1 type-ui-caption text-ink-muted">
+            {e.image.title}.{" "}
+            <a
+              href={e.image.sourceUrl}
+              rel="noopener noreferrer"
+              target="_blank"
+              className="underline decoration-rule-strong underline-offset-4 hover:decoration-ink"
+            >
+              {e.image.credit}
+            </a>
+          </figcaption>
+        </figure>
+      )}
       <p className="type-ui-overline text-ink-muted">Elsewhere in the world</p>
       <h2
         ref={heading}

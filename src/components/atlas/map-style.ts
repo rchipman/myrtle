@@ -12,6 +12,8 @@ import type {
   StyleSpecification,
 } from "maplibre-gl";
 
+import { BORDERS_CREDIT } from "@/lib/borders";
+
 export const TILES = "https://tiles.openfreemap.org/planet";
 export const CREDIT =
   'Places: <a href="https://www.openbible.info/geo/">OpenBible.info</a> (CC BY)';
@@ -117,8 +119,12 @@ export const NO_ROUTE: GeoJSON.FeatureCollection = {
  */
 export function mapStyle(
   route: GeoJSON.FeatureCollection = NO_ROUTE,
+  empires: GeoJSON.FeatureCollection = NO_ROUTE,
+  realms: GeoJSON.FeatureCollection = NO_ROUTE,
 ): StyleSpecification {
   const c = themeColors();
+  // an era's borders, when one is chosen, stand in for today's
+  const old = empires.features.length > 0;
   // lines just off the coast, fading out to sea, as engravers drew them
   const lining = [3, 7, 12].map((offset, i): LineLayerSpecification => ({
     id: `coast-${i}`,
@@ -151,6 +157,12 @@ export function mapStyle(
           'Relief: <a href="https://github.com/tilezen/joerd/blob/master/docs/attribution.md">Terrain Tiles</a>',
       },
       route: { type: "geojson", data: route },
+      empires: {
+        type: "geojson",
+        data: empires,
+        attribution: BORDERS_CREDIT,
+      },
+      realms: { type: "geojson", data: realms, attribution: BORDERS_CREDIT },
     },
     layers: [
       { id: "land", type: "background", paint: { "background-color": c.land } },
@@ -206,10 +218,40 @@ export function mapStyle(
         },
       },
       {
+        // empires as washes of ink, neighbours in different strengths
+        id: "empires",
+        type: "fill",
+        source: "empires",
+        filter: ["!", ["has", "label"]],
+        paint: {
+          "fill-color": c.ink,
+          "fill-opacity": [
+            "*",
+            c.dark ? 0.7 : 1,
+            ["match", ["get", "tone"], 1, 0.09, 2, 0.05, 3, 0.12, 0.03],
+          ],
+        },
+      },
+      {
+        // dashed: the lines are drawn from scholars' estimates, not surveyed
+        id: "empire-lines",
+        type: "line",
+        source: "empires",
+        filter: ["!", ["has", "label"]],
+        layout: { "line-join": "round" },
+        paint: {
+          "line-color": c.ink,
+          "line-width": 1,
+          "line-opacity": 0.45,
+          "line-dasharray": [4, 2],
+        },
+      },
+      {
         id: "borders",
         type: "line",
         source: "omt",
         "source-layer": "boundary",
+        layout: { visibility: old ? "none" : "visible" },
         filter: [
           "all",
           ["==", ["get", "admin_level"], 2],
@@ -270,6 +312,45 @@ export function mapStyle(
         },
       },
       {
+        // the powers a pointed-at world event names: stronger than an era's
+        id: "realms",
+        type: "fill",
+        source: "realms",
+        paint: { "fill-color": c.ink, "fill-opacity": c.dark ? 0.1 : 0.12 },
+      },
+      {
+        id: "realm-lines",
+        type: "line",
+        source: "realms",
+        layout: { "line-join": "round" },
+        paint: {
+          "line-color": c.ink,
+          "line-width": 1.6,
+          "line-opacity": 0.75,
+          "line-dasharray": [3, 1.5],
+        },
+      },
+      {
+        // the empires' names, in spaced capitals as on an old wall map
+        id: "empire-names",
+        type: "symbol",
+        source: "empires",
+        filter: ["has", "label"],
+        layout: {
+          "text-field": ["upcase", ["get", "name"]],
+          "text-font": ["Noto Sans Regular"],
+          "text-size": ["interpolate", ["linear"], ["zoom"], 3, 9, 7, 12],
+          "text-letter-spacing": 0.2,
+          "text-max-width": 8,
+          "text-padding": 6,
+        },
+        paint: {
+          "text-color": c.faint(0.5),
+          "text-halo-color": c.land,
+          "text-halo-width": 1.2,
+        },
+      },
+      {
         // dashed: the stops are in Scripture, the roads between them are not
         id: "route",
         type: "line",
@@ -291,8 +372,12 @@ export function mapStyle(
 export function watchTheme(
   m: MlMap,
   route: () => GeoJSON.FeatureCollection = () => NO_ROUTE,
+  empires: () => GeoJSON.FeatureCollection = () => NO_ROUTE,
+  realms: () => GeoJSON.FeatureCollection = () => NO_ROUTE,
 ) {
-  const o = new MutationObserver(() => m.setStyle(mapStyle(route())));
+  const o = new MutationObserver(() =>
+    m.setStyle(mapStyle(route(), empires(), realms())),
+  );
   o.observe(document.documentElement, {
     attributes: true,
     attributeFilter: ["data-theme", "data-contrast"],

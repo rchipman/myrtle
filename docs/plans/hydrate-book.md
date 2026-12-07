@@ -68,6 +68,10 @@ in the file. Spread them across regions, not just Greece and Rome. Each one
 also gets its picture (`image`): a photo of the site or object, or an old
 painting, from Commons, openly licensed, cropped square at 320px to
 public/art/world/<id>.webp, as its Atlas card shows it in a rounded square.
+Tag the powers it names in `realms`, spelled as Cliopatria has them
+("Hittites", "Kushan Empire"), then run `npm run art:borders -- <geojson>`
+so their outlines show while it is hovered; the script warns about a power
+with no outline near the event's years.
 
 ## 6. Art
 

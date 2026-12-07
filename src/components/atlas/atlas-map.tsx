@@ -58,6 +58,14 @@ import { Portrait } from "@/components/myrtle/portrait";
 import { FocusJourneyBadge } from "@/components/shell/journey-badge";
 import { cn } from "@/lib/cn";
 import { ERA_YEARS, ERAS, type EraId } from "@/lib/story";
+import {
+  BORDER_YEARS,
+  EVENT_BORDERS_URL,
+  bordersUrl,
+  type EventBorders,
+  rulersAt,
+  type BorderFeature,
+} from "@/lib/borders";
 
 type Pinned = AtlasPlace & { at: NonNullable<AtlasPlace["at"]> };
 /** Anything framed on the map: a place's pin or a world event's. */
@@ -119,6 +127,19 @@ export function AtlasMap({
   const [focus, setFocus] = useState<string | null>(null);
   const [failed, setFailed] = useState(false);
   const [era, setEra] = useState<EraId | null>(null);
+  /** The chosen era's borders (none for an era without them), and its year. */
+  const [realm, setRealm] = useState<{
+    era: EraId;
+    year: number;
+    features: BorderFeature[];
+  } | null>(null);
+  const empires = useRef<GeoJSON.FeatureCollection>(NO_ROUTE);
+  /** The powers each world event names, loaded with the world events. */
+  const [realmsOf, setRealmsOf] = useState<EventBorders | null>(null);
+  const realmLines = useRef<GeoJSON.FeatureCollection>(NO_ROUTE);
+  /** The world event pointed at, whose powers are outlined. */
+  const [pointed, setPointed] = useState<string | null>(null);
+  const realms = useRef(new Map<EraId, GeoJSON.FeatureCollection>());
   const [journey, setJourney] = useState<string | null>(null);
   const [ready, setReady] = useState(false);
   const [listOpen, setListOpen] = useState(false);
@@ -459,6 +480,84 @@ export function AtlasMap({
     );
   }, [trip, step, ready]);
 
+  // An era's borders: fetched once each, drawn while the era is chosen.
+  useEffect(() => {
+    let live = true;
+    const draw = (data: GeoJSON.FeatureCollection) => {
+      empires.current = data;
+      const m = map.current;
+      if (!ready || !m) return;
+      (m.getSource("empires") as GeoJSONSource | undefined)?.setData(data);
+      if (m.getLayer("borders"))
+        m.setLayoutProperty(
+          "borders",
+          "visibility",
+          data.features.length ? "none" : "visible",
+        );
+    };
+    const year = era ? BORDER_YEARS[era] : undefined;
+    if (!era || year === undefined) {
+      draw(NO_ROUTE);
+      return;
+    }
+    const known = realms.current.get(era);
+    const got = known
+      ? Promise.resolve(known)
+      : fetch(bordersUrl(era)).then(
+          (r) => r.json() as Promise<GeoJSON.FeatureCollection>,
+        );
+    got
+      .then((data) => {
+        realms.current.set(era, data);
+        if (!live) return;
+        draw(data);
+        setRealm({
+          era,
+          year,
+          features: data.features as unknown as BorderFeature[],
+        });
+      })
+      // without borders the map still works
+      .catch(() => {});
+    return () => {
+      live = false;
+    };
+  }, [era, ready]);
+
+  // The powers a world event names: fetched once the world events show.
+  useEffect(() => {
+    if (!world || realmsOf) return;
+    let live = true;
+    fetch(EVENT_BORDERS_URL)
+      .then((r) => r.json() as Promise<EventBorders>)
+      .then((d) => live && setRealmsOf(d))
+      // without them the pins still work
+      .catch(() => {});
+    return () => {
+      live = false;
+    };
+  }, [world, realmsOf]);
+
+  // Outline the powers of the event pointed at, or else of the chosen one.
+  const outlined = world ? (pointed ?? eventId) : null;
+  useEffect(() => {
+    const own = outlined ? (realmsOf?.events[outlined] ?? []) : [];
+    const data: GeoJSON.FeatureCollection = {
+      type: "FeatureCollection",
+      features: own.flatMap((r) => {
+        const geometry = realmsOf?.shapes[r.shape];
+        return geometry
+          ? [{ type: "Feature", properties: { name: r.name }, geometry }]
+          : [];
+      }),
+    };
+    realmLines.current = data;
+    if (!ready) return;
+    (map.current?.getSource("realms") as GeoJSONSource | undefined)?.setData(
+      data,
+    );
+  }, [outlined, realmsOf, ready]);
+
   // Labels: show as many as fit, busiest places first, the chosen one always.
   const placeLabels = useCallback(() => {
     const m = map.current;
@@ -658,7 +757,12 @@ export function AtlasMap({
       }
 
       // The theme can change while the map is open.
-      observer = watchTheme(m, () => route.current);
+      observer = watchTheme(
+        m,
+        () => route.current,
+        () => empires.current,
+        () => realmLines.current,
+      );
     })().catch(() => setFailed(true));
     return () => {
       alive = false;
@@ -672,6 +776,13 @@ export function AtlasMap({
   }, []);
 
   const chosen = places.find((p) => p.id === focus) ?? null;
+  const ruled =
+    chosen?.at && realm && realm.era === era
+      ? {
+          year: realm.year,
+          names: rulersAt(realm.features, [chosen.at.lon, chosen.at.lat]),
+        }
+      : undefined;
   const shownEvents = useMemo(
     () => (world ? eventsIn(events, era) : []),
     [world, events, era],
@@ -810,6 +921,10 @@ export function AtlasMap({
             shown={shownEvents.includes(event)}
             chosen={event.id === happening?.id}
             onChoose={() => chooseEvent(event.id)}
+            realms={realmsOf?.events[event.id]}
+            onPoint={(on) =>
+              setPointed((p) => (on ? event.id : p === event.id ? null : p))
+            }
           />,
           el,
           `event-${event.id}`,
@@ -901,6 +1016,7 @@ export function AtlasMap({
         {chosen ? (
           <PlaceDetail
             place={chosen}
+            ruled={ruled}
             heading={heading}
             back={trip?.title ?? beat?.title}
             onBack={back}
@@ -1155,6 +1271,8 @@ function EventPin({
   shown,
   chosen,
   onChoose,
+  realms,
+  onPoint,
 }: {
   event: AtlasWorldEvent;
   /** Its map marker, raised above its neighbours while pointed at, as the places' are. */
@@ -1162,6 +1280,10 @@ function EventPin({
   shown: boolean;
   chosen: boolean;
   onChoose: () => void;
+  /** The powers it names, outlined on the map while it is pointed at. */
+  realms?: EventBorders["events"][string];
+  /** Pointed at or not: the map outlines its powers meanwhile. */
+  onPoint: (on: boolean) => void;
 }) {
   const [hovered, setHovered] = useState(false);
   useEffect(() => {
@@ -1174,21 +1296,26 @@ function EventPin({
     const r = el.getBoundingClientRect();
     setAt({ below: r.top < 260, left: r.left > innerWidth - 320 });
     setHovered(true);
+    onPoint(true);
+  };
+  const hide = () => {
+    setHovered(false);
+    onPoint(false);
   };
   return (
     <div className="relative">
       <button
         type="button"
         onClick={() => {
-          setHovered(false);
+          hide();
           onChoose();
         }}
         onPointerEnter={(e) =>
           e.pointerType === "mouse" && show(e.currentTarget)
         }
-        onPointerLeave={() => setHovered(false)}
+        onPointerLeave={hide}
         onFocus={(e) => show(e.currentTarget)}
-        onBlur={() => setHovered(false)}
+        onBlur={hide}
         aria-pressed={chosen}
         className="group flex items-center gap-1.5 rounded-full focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus"
       >
@@ -1249,6 +1376,12 @@ function EventPin({
           <p className="mt-2 line-clamp-3 type-ui-caption text-ink">
             {event.text}
           </p>
+          {!!realms?.length && (
+            <p className="mt-2 type-ui-caption text-ink">
+              Outlined on the map: {realms.map((r) => r.name).join(", ")}{" "}
+              <span className="text-ink-muted">(borders approximate)</span>
+            </p>
+          )}
           <p className="mt-2 type-ui-caption text-ink-muted">
             Elsewhere in the world
             {event.image && <> · Picture: {event.image.credit}</>}

@@ -27,7 +27,8 @@
     "check:links": "tsx scripts/check/links.ts",
     "verse": "tsx scripts/bible/verse.ts",
     "brand": "tsx scripts/assets/brand-icons.ts",
-    "art:world": "tsx scripts/assets/chart-world.ts"
+    "art:world": "tsx scripts/assets/chart-world.ts",
+    "art:borders": "tsx scripts/assets/borders.ts"
   },
   "dependencies": {
     "bible-passage-reference-parser": "^4.0.0",
