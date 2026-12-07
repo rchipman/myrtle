@@ -645,6 +645,23 @@ export function validate(
       }
   }
 
+  // ---- Through the ages: sourced, attributed, plain, and in time order
+  const entityIds = new Set(content.entities.map((e) => e.id));
+  for (const r of content.receptions) {
+    prose(r.file, "intro", [r.intro]);
+    const seen = new Set<string>();
+    r.entries.forEach((e, i) => {
+      const at = `entries.${i}`;
+      if (seen.has(e.id)) err(r.file, `${at}.id`, `duplicate entry "${e.id}"`);
+      seen.add(e.id);
+      if (e.entity && !entityIds.has(e.entity))
+        err(r.file, `${at}.entity`, `unknown entity "${e.entity}"`);
+      e.sources.forEach((s, j) => source(r.file, `${at}.sources.${j}`, s));
+      if (e.quote) source(r.file, `${at}.quote.source`, e.quote.source);
+      prose(r.file, `${at}.text`, [e.text]);
+    });
+  }
+
   // ---- echoes in modern media: sourced, and passages that parse
   for (const e of content.echoes) {
     if (e.claim.certainty === "scripture")
@@ -1201,6 +1218,7 @@ function main() {
     ...content.deepDives,
     ...content.stations,
     ...content.awards,
+    ...content.receptions,
   ].filter((x) => x.status === "draft").length;
   console.log(`\n${counts}; ${drafts} awaiting approval (status: draft)`);
   console.log(`${errors.length} error(s), ${warnings.length} warning(s)`);

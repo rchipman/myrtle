@@ -565,3 +565,29 @@ export function quizForIdea(k: {
 }): IdeaQuiz | undefined {
   return k.home === "beyond" ? beyondQuiz(k.id) : ideaQuiz(k.book, k.id);
 }
+
+/** How the book has been read through the ages, when it is written and shown. */
+export function bookReception(bookId: string) {
+  const content = getContent();
+  const r = content.receptions.find((x) => x.book === bookId);
+  if (!r || !isVisible(r)) return undefined;
+  const entities = new Map(content.entities.map((e) => [e.id, e]));
+  return {
+    ...r,
+    entries: r.entries.map((e) => {
+      const ent = e.entity ? entities.get(e.entity) : undefined;
+      return {
+        ...e,
+        glossary: ent && isVisible(ent) ? `${ent.kind}-${ent.id}` : undefined,
+      };
+    }),
+    sources: sourcesById([
+      ...new Set(
+        r.entries.flatMap((e) => [
+          ...e.sources,
+          ...(e.quote ? [e.quote.source] : []),
+        ]),
+      ),
+    ]),
+  };
+}

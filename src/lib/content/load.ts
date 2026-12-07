@@ -9,6 +9,7 @@
  *   content/books/<id>/quizzes/<id>.json Quiz
  *   content/books/<id>/chapters/<id>.json Quiz (a chapter quiz, `chapter` set)
  *   content/books/<id>/map.json          BookMap (its key events on the Atlas)
+ *   content/books/<id>/reception.json    Reception (Through the ages)
  *   content/beyond/<era>/era.json        BeyondEra
  *   content/beyond/<era>/ideas/<id>.json BeyondIdea
  *   content/beyond/<era>/quizzes/<id>.json BeyondQuiz
@@ -56,6 +57,7 @@ import {
   type WorldEvent,
   PowerList,
   BookMap,
+  Reception,
   type Power,
   type BookMapEvent,
   Echo,
@@ -111,6 +113,7 @@ export type Content = {
   powers: { list: Power[]; file: string } | null;
   /** Each book's key events on the Atlas, by book id. */
   bookMaps: Located<{ book: string; events: BookMapEvent[] }>[];
+  receptions: Located<Reception>[];
   echoes: Located<Echo>[];
   reference: Located<ThenNow>[];
   paths: Located<Path>[];
@@ -154,6 +157,7 @@ export function loadContent(root = join(process.cwd(), "content")): {
     worldEvents: null,
     powers: null,
     bookMaps: [],
+    receptions: [],
     echoes: [],
     reference: [],
     paths: [],
@@ -419,6 +423,20 @@ export function loadContent(root = join(process.cwd(), "content")): {
             events: m.events,
             file: rel(mapFile),
           });
+      }
+      const receptionFile = join(booksDir, dir, "reception.json");
+      if (existsSync(receptionFile)) {
+        const r = read(receptionFile, Reception);
+        if (r) {
+          if (r.book !== dir)
+            issues.push({
+              file: rel(receptionFile),
+              path: "book",
+              message: `book "${r.book}" must match the folder name "${dir}"`,
+              level: "error",
+            });
+          content.receptions.push({ ...r, file: rel(receptionFile) });
+        }
       }
       for (const file of jsonFiles(join(booksDir, dir, "ideas"))) {
         const k = read(file, KeyIdea);

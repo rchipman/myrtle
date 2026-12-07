@@ -1,0 +1,141 @@
+{
+  "book": "genesis",
+  "status": "draft",
+  "intro": "Genesis tells how the world began and how Israel's first families lived. So nearly every reader has brought big questions to it. Over the years, Jews and Christians, artists and scientists have read it as history, as a picture of deeper truths, as law, as poetry, and as a book built from older parts.",
+  "entries": [
+    {
+      "id": "paul-adam-and-abraham",
+      "era": "Inside the Bible",
+      "date": "about AD 55 to 57",
+      "who": "Paul",
+      "entity": "paul",
+      "tradition": "Other",
+      "text": "In his letter to the Romans, Paul reads two figures from Genesis side by side with Jesus. In Romans 4 he points to Abraham, who believed God and was counted as righteous before the law of Moses existed, and calls him a model for all who believe, Jews and Gentiles alike. In Romans 5 he sets Adam, through whom sin and death came in, beside Christ, through whom life comes.",
+      "sources": [
+        "wikipedia-epistle-to-the-romans",
+        "wikipedia-abraham",
+        "wikipedia-adam-and-eve"
+      ]
+    },
+    {
+      "id": "book-of-jubilees",
+      "era": "Second Temple",
+      "date": "about 160 to 150 BC",
+      "who": "The Book of Jubilees",
+      "tradition": "Jewish",
+      "text": "Jubilees retells much of Genesis with added detail, as if angels revealed it to Moses on Mount Sinai. It counts history in blocks of 49 years and argues for a 364-day calendar. About fifteen copies turned up among the Dead Sea Scrolls, and the Ethiopian Orthodox Church counts it as Scripture.",
+      "sources": ["wikipedia-book-of-jubilees"]
+    },
+    {
+      "id": "philo-of-alexandria",
+      "era": "Second Temple",
+      "date": "about 20 BC to AD 50",
+      "who": "Philo of Alexandria",
+      "tradition": "Jewish",
+      "text": "Philo, a Jewish thinker in Egypt, read Genesis through Greek philosophy. He often used allegory, so that Adam stands for the mind and Eve for the senses, though at other times he kept to the literal sense. He held that the six days show the order of creation rather than a span of time, and early Christian teachers in Alexandria later drew on his work.",
+      "sources": ["wikipedia-philo", "wikipedia-hexaemeron"]
+    },
+    {
+      "id": "basil-hexaemeron",
+      "era": "Church fathers",
+      "date": "about 378",
+      "who": "Basil of Caesarea",
+      "tradition": "Orthodox",
+      "text": "Basil of Caesarea preached a series of sermons on the six days of creation, later written up as nine homilies. He filled them with what was known of the sky, weather and animals, and warned against allegories that turn every plant and fish into a symbol. His work shaped later writers, including his brother Gregory of Nyssa and Ambrose of Milan.",
+      "quote": {
+        "text": "I know the laws of allegory, though less by myself than from the works of others. There are those truly, who do not admit the common sense of the Scriptures, for whom water is not water, but some other nature.",
+        "source": "basil-hexaemeron-9",
+        "where": "Hexaemeron, Homily 9.1"
+      },
+      "sources": ["wikipedia-hexaemeron", "basil-hexaemeron-9"]
+    },
+    {
+      "id": "augustine-literal-meaning",
+      "era": "Church fathers",
+      "date": "about 393 to 415",
+      "who": "Augustine of Hippo",
+      "tradition": "Catholic",
+      "text": "Augustine wrote on Genesis several times, ending with The Literal Meaning of Genesis. He held that God made everything at once, and that the six days show how that creation unfolded in time. He urged readers not to stake everything on one reading of a hard passage, and warned that Christians who talk nonsense about nature put off people outside the faith.",
+      "quote": {
+        "text": "then assuredly the world was made, not in time, but simultaneously with time.",
+        "source": "augustine-city-of-god-11",
+        "where": "City of God 11.6"
+      },
+      "sources": ["wikipedia-de-genesi-ad-litteram", "augustine-city-of-god-11"]
+    },
+    {
+      "id": "genesis-rabbah",
+      "era": "Rabbinic",
+      "date": "about 400 to 500",
+      "who": "Genesis Rabbah",
+      "tradition": "Jewish",
+      "text": "Genesis Rabbah is the first rabbinic commentary on Genesis that we still have. It gathers what many rabbis taught, going verse by verse and often word by word. It mixes plain explanations with sermons and stories. Jewish tradition credits it to Rabbi Hoshaiah, while modern scholars see it as a collection of teaching first passed on by mouth.",
+      "sources": ["wikipedia-genesis-rabbah"]
+    },
+    {
+      "id": "rashi",
+      "era": "Medieval",
+      "date": "about 1100",
+      "who": "Rashi",
+      "tradition": "Jewish",
+      "text": "Rashi, a rabbi in Troyes in northern France, wrote a short, clear commentary on the Torah. It became the first dated book printed in Hebrew. He said he cared most for the plain sense of Scripture, but he kept rabbinic stories where they fit. His first comment asks why the Torah opens with creation instead of the first law given to Israel, and answers that God made the whole earth.",
+      "sources": ["wikipedia-rashi", "rashi-genesis-1-1"]
+    },
+    {
+      "id": "ibn-ezra",
+      "era": "Medieval",
+      "date": "about 1150",
+      "who": "Abraham ibn Ezra",
+      "tradition": "Jewish",
+      "text": "Ibn Ezra was a Jewish scholar from Spain who traveled widely. He explained Genesis through Hebrew grammar and the plain sense of the words. Genesis 12:6 says the Canaanites were then in the land. Here he wrote that there is a mystery, and that whoever understands it should keep silent. Later readers such as Spinoza took this to mean that some verses came after Moses. Orthodox writers read his words as fitting the belief that Moses received the Torah.",
+      "sources": ["wikipedia-abraham-ibn-ezra"]
+    },
+    {
+      "id": "sistine-chapel-ceiling",
+      "era": "Art and culture",
+      "date": "about 1508 to 1512",
+      "who": "Michelangelo",
+      "tradition": "Catholic",
+      "text": "For Pope Julius II, Michelangelo painted nine scenes from Genesis down the middle of the Sistine Chapel ceiling in Rome. They run from God dividing light from darkness, through Adam, Eve and the fall, to Noah and the flood. The Creation of Adam, with God's hand reaching toward Adam's, became one of the best-known images in the history of painting.",
+      "sources": ["wikipedia-sistine-chapel-ceiling", "wikipedia-michelangelo"]
+    },
+    {
+      "id": "luther-and-calvin",
+      "era": "Reformation",
+      "date": "about 1535 to 1554",
+      "who": "Martin Luther and John Calvin",
+      "tradition": "Protestant",
+      "text": "Martin Luther spent the last ten years of his life lecturing on Genesis to students at Wittenberg, and one modern study argues he used it to shape a new Protestant identity. John Calvin published a full commentary on Genesis in Geneva. He saw the created world as a stage on which people could see God's works and worship him.",
+      "quote": {
+        "text": "After the world had been created, man was placed in it as in a theater, that he, beholding above him and beneath the wonderful works of God, might reverently adore their Author.",
+        "source": "calvin-genesis-argument",
+        "where": "Commentary on Genesis, The Argument",
+        "by": "John Calvin"
+      },
+      "sources": [
+        "whitford-luther-genesis",
+        "maxfield-luther-genesis",
+        "ddb-calvin-genesis-1554",
+        "calvin-genesis-argument"
+      ]
+    },
+    {
+      "id": "nineteenth-century-science",
+      "era": "Modern",
+      "date": "about 1800 to 1875",
+      "who": "Geology, Darwin and the churches",
+      "tradition": "Other",
+      "text": "As geologists found signs of a very old earth, some religious thinkers read the days of Genesis as long ages or allowed a gap before the six days. Darwin's Origin of Species brought sharper debate, and church responses were mixed. Some Christians, such as Charles Kingsley, saw evolution as God's way of working, while others opposed it.",
+      "sources": ["wikipedia-creation-evolution-controversy"]
+    },
+    {
+      "id": "documentary-hypothesis",
+      "era": "Modern",
+      "date": "about 1878",
+      "who": "Julius Wellhausen",
+      "tradition": "Critical",
+      "text": "The German scholar Julius Wellhausen argued that the first five books of the Bible were woven from four older sources, called J, E, D and P. He held that they were written over several hundred years. His idea shaped the study of Genesis for about a century. Since the 1970s many scholars have questioned or changed it, so today it is one of several theories, not a settled view.",
+      "sources": ["wikipedia-documentary-hypothesis"]
+    }
+  ]
+}

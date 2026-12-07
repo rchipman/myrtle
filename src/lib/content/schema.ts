@@ -684,6 +684,56 @@ export const BookMapEvent = z.object({
   status: Status,
 });
 export type BookMapEvent = z.infer<typeof BookMapEvent>;
+/**
+ * How a book has been read through the ages (Rob, 2026-12-07: "how that book
+ * was viewed through the ages, commentaries, prominent scholars"):
+ * content/books/<id>/reception.json, in time order. Each entry says what one
+ * reader made of the book, attributed and sourced, never which is right
+ * (hydrate-book.md 5i).
+ */
+export const RECEPTION_TRADITIONS = [
+  "Jewish",
+  "Catholic",
+  "Orthodox",
+  "Protestant",
+  "Critical",
+  "Other",
+] as const;
+export const ReceptionEntry = z.object({
+  id: Id,
+  /** The age it belongs to, e.g. "Church fathers", "Reformation". */
+  era: z.string().min(3).max(40),
+  /** Hedged: "about 1100", "about AD 55 to 57". */
+  date: z.string().regex(/^about /, "start the date with 'about'"),
+  /** A person, a group, or a work. */
+  who: z.string().min(2).max(60),
+  /** Their glossary entry, when they have one. */
+  entity: Id.optional(),
+  tradition: z.enum(RECEPTION_TRADITIONS),
+  /** What they made of the book: two or three plain sentences. */
+  text: z.string().min(60).max(600),
+  /** Their own words, public domain, with where they come from. */
+  quote: z
+    .object({
+      text: z.string().min(10).max(300),
+      source: Id,
+      where: z.string().min(3).max(80),
+      /** Whose words, when the entry names more than one reader. */
+      by: z.string().min(2).max(60).optional(),
+    })
+    .optional(),
+  sources: z.array(Id).min(1),
+});
+export type ReceptionEntry = z.infer<typeof ReceptionEntry>;
+export const Reception = z.object({
+  $comment: z.string().optional(),
+  book: Id,
+  status: Status,
+  intro: z.string().min(40).max(500),
+  entries: z.array(ReceptionEntry).min(4).max(16),
+});
+export type Reception = z.infer<typeof Reception>;
+
 export const BookMap = z.object({
   $comment: z.string().optional(),
   events: z.array(BookMapEvent).min(1),

@@ -6,6 +6,7 @@ import { ArrowRight, BookOpen, ScrollText } from "lucide-react";
 import { ChapterGrid } from "@/components/bible/chapter-grid";
 import { BookTestLink } from "@/components/bible/book-test-link";
 import { BookNumbers } from "@/components/bible/book-numbers";
+import { ThroughTheAges } from "@/components/bible/through-the-ages";
 import { MyMarks } from "@/components/bible/my-marks";
 import { BOOK_BY_OSIS, bookSlug } from "@/lib/bible/books";
 import { bookStats } from "@/lib/bible/stats";
@@ -30,6 +31,7 @@ import { claimSourceIds, GENRE_LABEL, teaser } from "@/lib/content/read";
 import type { BookArtSlotKey } from "@/lib/content/schema";
 import {
   bookQuiz,
+  bookReception,
   journeyCatalog,
   quizView,
   sourcesById,
@@ -82,6 +84,7 @@ export default async function Page({ params }: PageProps<"/read/[book]">) {
 
   const arcs = visibleArcs(book.id);
   const ideas = arcs.flatMap((a) => a.ideas);
+  const reception = bookReception(book.id);
   const era = ERAS.find((e) => e.id === book.storyPlace)?.label;
   const contextRows = (
     [
@@ -225,6 +228,13 @@ export default async function Page({ params }: PageProps<"/read/[book]">) {
             <li>
               <a href="#numbers" className="contents-link">
                 By the numbers
+              </a>
+            </li>
+          )}
+          {reception && (
+            <li>
+              <a href="#ages" className="contents-link">
+                Through the ages
               </a>
             </li>
           )}
@@ -452,6 +462,8 @@ export default async function Page({ params }: PageProps<"/read/[book]">) {
       {stats && (
         <BookNumbers stats={stats} title={book.title} osis={book.osis} />
       )}
+
+      {reception && <ThroughTheAges title={book.title} reception={reception} />}
 
       {/* The book's own text, chapter by chapter, in the reader. */}
       <section
