@@ -200,6 +200,22 @@ function Following({
   const idea = data.ideas.find((i) => i.verses?.includes(v));
   const godHere = data.god && upTo(data.god, scene.from, v);
   const inVerse = (xs: number[]) => xs.includes(v);
+  // While listening the list is cut to who is in this verse (Rob,
+  // 2026-12-07: the one highlighted must be in view): or, in a verse naming
+  // no one, whoever was named last. The rest wait as small faces below.
+  const spotlit = (() => {
+    const all = [
+      ...(godHere ? [{ id: "god", verses: data.god! }] : []),
+      ...cast,
+    ];
+    const here = all.filter((p) => p.verses.includes(v));
+    if (here.length) return new Set(here.map((p) => p.id));
+    let last = 0;
+    for (const p of all)
+      for (const x of p.verses) if (x <= v && x > last) last = x;
+    return new Set(all.filter((p) => p.verses.includes(last)).map((p) => p.id));
+  })();
+  const inFocus = (id: string) => spotlit.has(id);
 
   return (
     <div aria-live="polite" className="follow-along">
@@ -228,16 +244,24 @@ function Following({
         <h3 className={OVERLINE}>Who</h3>
         <Sliding
           items={[
-            ...(godHere
+            ...(godHere && (!listening || inFocus("god"))
               ? [{ key: "god", node: <GodRow now={inVerse(data.god!)} /> }]
               : []),
-            ...cast.map((p) => ({
-              key: p.id,
-              node: <NameRow n={p} now={inVerse(p.verses)} />,
-            })),
+            ...cast
+              .filter((p) => !listening || inFocus(p.id))
+              .map((p) => ({
+                key: p.id,
+                node: <NameRow n={p} now={inVerse(p.verses)} />,
+              })),
           ]}
           empty="No one is named yet."
         />
+        {listening && (godHere || cast.length > 0) && (
+          <AlsoHere
+            god={godHere && !inFocus("god")}
+            people={cast.filter((p) => !inFocus(p.id))}
+          />
+        )}
       </section>
 
       {(things.length > 0 || places.length > 0) && (
@@ -459,6 +483,34 @@ function NameRow({
           <p className="truncate type-ui-caption text-ink-muted">{n.about}</p>
         )}
       </div>
+    </div>
+  );
+}
+
+/** The rest of the scene's cast while listening: small faces, named on hover. */
+function AlsoHere({ god, people }: { god?: boolean; people: FollowName[] }) {
+  if (!god && !people.length) return null;
+  return (
+    <div className="follow-in mt-2 flex items-center gap-2">
+      <span className="type-ui-caption text-ink-muted">Also here</span>
+      <ul className="flex flex-wrap gap-1">
+        {god && (
+          <li title="God">
+            <GodMark size={24} />
+            <span className="sr-only">God</span>
+          </li>
+        )}
+        {people.map((p) => (
+          <li key={p.id} title={p.name}>
+            <Portrait
+              id={p.portrait ?? ""}
+              alt={p.name}
+              size={24}
+              kind="person"
+            />
+          </li>
+        ))}
+      </ul>
     </div>
   );
 }

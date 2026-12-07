@@ -682,9 +682,10 @@ export function ReadAlong({
           aria-live="polite"
           className="fixed bottom-36 left-3 z-40 flex max-w-[60vw] items-center gap-2.5 rounded-full border border-rule bg-surface-raised/95 py-1 pr-4 pl-1 font-ui shadow-raised backdrop-blur-sm md:bottom-20 md:left-5"
         >
+          {/* flex, not inline: an inline box leaves a descender's gap under the portrait */}
           <span
             className={cn(
-              "rounded-full",
+              "flex shrink-0 rounded-full",
               voice.divine && "ring-2 ring-(--speech) ring-offset-1",
             )}
           >
