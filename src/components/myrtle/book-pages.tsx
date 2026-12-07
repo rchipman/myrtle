@@ -37,7 +37,7 @@ export function BookPages({
   }>;
   /** Previous and next book along the shelf, at the start of the bar. */
   shelf: ReactNode;
-  /** Under the spread, beside the marks, on the jump's own page. */
+  /** In the middle of the bar on the jump's own page, in the jump's place. */
   after?: ReactNode;
   /** The page any other can jump straight to, from the middle of the bar,
    * with its short name: "How to dive in" (Rob, 2026-12-06). */
@@ -197,16 +197,22 @@ export function BookPages({
             </div>
           )}
         </div>
-        <Marks pages={pages} at={at} go={go} jump={jump} after={after} />
+        {/* Phones have no room in the bar: the way sits under the spread. */}
+        <div className="mt-(--space-3) flex justify-center md:hidden">
+          <Way pages={pages} at={at} go={go} jump={jump} after={after} />
+        </div>
       </div>
 
       <div className="sticky bottom-0 z-20 -mx-6 border-t border-rule bg-page/95 px-6 py-(--space-3) backdrop-blur-sm md:-mx-12 md:px-12">
         <nav
           aria-label="Along the shelf, and through the book"
-          className="mx-auto flex max-w-6xl items-center gap-(--space-2)"
+          className="mx-auto flex max-w-6xl items-center gap-(--space-2) md:grid md:grid-cols-[1fr_auto_1fr]"
         >
-          {shelf}
-          <span className="ml-auto flex items-center gap-(--space-2)">
+          <span className="flex items-center gap-(--space-2)">{shelf}</span>
+          <span className="flex justify-center max-md:hidden">
+            <Way pages={pages} at={at} go={go} jump={jump} after={after} />
+          </span>
+          <span className="ml-auto flex items-center gap-(--space-2) md:justify-self-end">
             {prev && (
               <button
                 type="button"
@@ -247,11 +253,11 @@ export function BookPages({
 }
 
 /**
- * Under the spread: a mark for each spread past the cover, the one open
- * filled, each a way straight there; beside them the jump to the ways in,
- * or on that page itself, `after`. Phones keep only the words.
+ * Beside the page turns: the jump to the ways in, or on that page itself,
+ * `after`. No dots: the turn button names where each page goes (Rob,
+ * 2026-12-06). Nothing on the cover.
  */
-function Marks({
+function Way({
   pages,
   at,
   go,
@@ -264,52 +270,18 @@ function Marks({
   jump?: { id: string; label: string };
   after?: ReactNode;
 }) {
+  if (pages[at].cover) return null;
   const target = jump ? pages.findIndex((p) => p.id === jump.id) : -1;
-  const open = !pages[at].cover;
-  // On the ways in themselves the dots step aside for the whole-book link;
-  // they're back as soon as the reader turns back (Rob, 2026-12-06).
-  const there = target === at;
-  return (
-    // A soft glow of paper behind them, no edge, so the book's shadow doesn't swallow them.
-    <div className="mt-(--space-6) flex justify-center">
-      <div className="inline-flex flex-wrap items-center justify-center gap-x-(--space-3) gap-y-1 bg-[radial-gradient(closest-side,color-mix(in_srgb,var(--page)_75%,transparent)_45%,transparent)] px-(--space-6) py-(--space-2)">
-        {open && !there && (
-          <span className="flex items-center max-md:hidden">
-            {pages.map((p, i) =>
-              p.cover ? null : (
-                <button
-                  key={p.id}
-                  type="button"
-                  onClick={() => go(i)}
-                  aria-label={p.label}
-                  aria-current={i === at ? "page" : undefined}
-                  title={p.label}
-                  className="group grid size-6 place-items-center rounded-full focus-visible:outline-2 focus-visible:outline-focus"
-                >
-                  <span
-                    className={cn(
-                      "size-1.5 rounded-full transition-colors",
-                      i === at ? "bg-ink" : "bg-ink/20 group-hover:bg-ink/60",
-                    )}
-                  />
-                </button>
-              ),
-            )}
-          </span>
-        )}
-        {open && target > 0 && target !== at ? (
-          <button
-            type="button"
-            onClick={() => go(target)}
-            className="inline-flex items-center gap-1 type-ui-caption text-ink-muted underline decoration-rule-strong underline-offset-4 hover:text-ink hover:decoration-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus"
-          >
-            {jump!.label}
-            <ArrowRight aria-hidden className="size-3.5" />
-          </button>
-        ) : (
-          after
-        )}
-      </div>
-    </div>
-  );
+  if (target > 0 && target !== at)
+    return (
+      <button
+        type="button"
+        onClick={() => go(target)}
+        className="inline-flex items-center gap-1 type-ui-caption text-ink-muted underline decoration-rule-strong underline-offset-4 hover:text-ink hover:decoration-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus"
+      >
+        {jump!.label}
+        <ArrowRight aria-hidden className="size-3.5" />
+      </button>
+    );
+  return after ?? null;
 }
