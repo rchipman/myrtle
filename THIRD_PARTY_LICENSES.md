@@ -1,6 +1,6 @@
 # Third-party licenses
 
-Myrtle's own code is MIT (see `LICENSE`) and its original writing is CC BY 4.0. This file lists
+Myrtle's own code is MIT (see `LICENSE`) and its original writing is CC BY 4.0 (see `LICENSE-CONTENT`). This file lists
 everything we use that someone else made. The in-site Credits page (M7) is generated from the same list.
 
 CI policy: permissive code (MIT/BSD/Apache-2.0/ISC/0BSD/CC0) and permissive data (public domain, CC0,
