@@ -1,6 +1,6 @@
 "use client";
 
-import { useId, useRef, useState, useSyncExternalStore } from "react";
+import { useId, useRef, useState, useSyncExternalStore, type Ref } from "react";
 import { Minus, Plus, X } from "lucide-react";
 import { cn } from "@/lib/cn";
 import {
@@ -336,37 +336,91 @@ function Preview() {
 }
 
 /**
- * "Aa" button + panel. A native modal <dialog>: focus is trapped and returned to the
- * button, Escape closes, and the page behind is inert. It sits under the button as a
- * popover on wide screens and slides up as a bottom sheet on phones. The backdrop is
- * transparent on desktop so changes show on the page behind while you adjust them.
+ * Opens the reading settings sheet under `anchor` (its right edge), as a
+ * popover on wide screens; on phones it slides up as a bottom sheet.
  */
+export function showReadingSheet(dlg: HTMLDialogElement, anchor: DOMRect) {
+  if (dlg.open) return;
+  const vw = document.documentElement.clientWidth;
+  const vh = window.innerHeight;
+  // Wide screens: anchor under the button, right edges aligned, kept on screen.
+  dlg.style.setProperty(
+    "--aa-top",
+    `${Math.round(Math.min(anchor.bottom + 8, Math.max(8, vh - 360)))}px`,
+  );
+  dlg.showModal();
+  const left = Math.min(
+    Math.max(8, anchor.right - dlg.offsetWidth),
+    Math.max(8, vw - dlg.offsetWidth - 8),
+  );
+  dlg.style.setProperty("--aa-left", `${Math.round(left)}px`);
+}
+
+/**
+ * The reading settings panel: a native modal <dialog>. Focus is trapped and
+ * returned to whatever opened it, Escape closes, and the page behind is inert.
+ * The backdrop is transparent on desktop so changes show on the page behind
+ * while you adjust them. Opened with showReadingSheet.
+ */
+export function ReadingSettingsSheet({
+  ref,
+  onClose,
+}: {
+  ref: Ref<HTMLDialogElement>;
+  onClose?: () => void;
+}) {
+  const titleId = useId();
+  return (
+    <dialog
+      ref={ref}
+      aria-labelledby={titleId}
+      onClose={onClose}
+      onClick={(e) => {
+        // A click on the dialog element itself is a click on the backdrop.
+        if (e.target === e.currentTarget) e.currentTarget.close();
+      }}
+      className={cn(
+        "fixed inset-x-0 top-auto bottom-0 m-0 max-h-[88dvh] w-full max-w-none flex-col overflow-hidden rounded-t-2xl border border-rule bg-surface-raised p-0 font-sans text-fg shadow-card open:flex backdrop:bg-black/20",
+        "sm:inset-auto sm:top-(--aa-top) sm:left-(--aa-left) sm:max-h-[calc(100dvh-var(--aa-top)-1rem)] sm:w-[26rem] sm:max-w-[calc(100vw-1rem)] sm:rounded-2xl sm:backdrop:bg-transparent",
+      )}
+    >
+      <div className="shrink-0 space-y-3 border-b border-rule px-4 pt-3 pb-3 sm:px-5">
+        <div className="flex items-center justify-between gap-2">
+          <h2 id={titleId} className="text-base font-semibold">
+            Reading settings
+          </h2>
+          <div className="flex items-center gap-1">
+            <button
+              type="button"
+              onClick={resetAll}
+              className="inline-flex min-h-11 items-center rounded-lg px-3 text-sm underline underline-offset-4 hover:text-ink-muted"
+            >
+              Reset
+            </button>
+            <button
+              type="button"
+              onClick={(e) => e.currentTarget.closest("dialog")?.close()}
+              aria-label="Close reading settings"
+              className="inline-flex size-11 items-center justify-center rounded-lg hover:bg-surface-sunken"
+            >
+              <X aria-hidden className="size-5" />
+            </button>
+          </div>
+        </div>
+        <Preview />
+      </div>
+      <div className="overflow-y-auto overscroll-contain px-4 py-4 sm:px-5">
+        <ReadingSettingsControls />
+      </div>
+    </dialog>
+  );
+}
+
+/** "Aa" button + the reading settings sheet (the design page; the site uses the My Journey menu). */
 export function ReadingSettings({ className }: { className?: string }) {
   const dialogRef = useRef<HTMLDialogElement>(null);
   const buttonRef = useRef<HTMLButtonElement>(null);
   const [open, setOpen] = useState(false);
-  const titleId = useId();
-
-  function show() {
-    const dlg = dialogRef.current;
-    const btn = buttonRef.current;
-    if (!dlg || !btn || dlg.open) return;
-    const r = btn.getBoundingClientRect();
-    const vw = document.documentElement.clientWidth;
-    const vh = window.innerHeight;
-    // Wide screens: anchor under the button, right edges aligned, kept on screen.
-    dlg.style.setProperty(
-      "--aa-top",
-      `${Math.round(Math.min(r.bottom + 8, Math.max(8, vh - 360)))}px`,
-    );
-    dlg.showModal();
-    const left = Math.min(
-      Math.max(8, r.right - dlg.offsetWidth),
-      Math.max(8, vw - dlg.offsetWidth - 8),
-    );
-    dlg.style.setProperty("--aa-left", `${Math.round(left)}px`);
-    setOpen(true);
-  }
 
   return (
     <>
@@ -375,7 +429,14 @@ export function ReadingSettings({ className }: { className?: string }) {
         type="button"
         aria-haspopup="dialog"
         aria-expanded={open}
-        onClick={show}
+        onClick={() => {
+          if (!dialogRef.current || !buttonRef.current) return;
+          showReadingSheet(
+            dialogRef.current,
+            buttonRef.current.getBoundingClientRect(),
+          );
+          setOpen(true);
+        }}
         className={cn(
           "inline-flex min-h-11 min-w-11 items-center justify-center rounded-full border border-rule px-3 transition-colors hover:border-ink-muted",
           className,
@@ -386,48 +447,7 @@ export function ReadingSettings({ className }: { className?: string }) {
         </span>
         <span className="sr-only">Reading settings</span>
       </button>
-      <dialog
-        ref={dialogRef}
-        aria-labelledby={titleId}
-        onClose={() => setOpen(false)}
-        onClick={(e) => {
-          // A click on the dialog element itself is a click on the backdrop.
-          if (e.target === e.currentTarget) e.currentTarget.close();
-        }}
-        className={cn(
-          "fixed inset-x-0 top-auto bottom-0 m-0 max-h-[88dvh] w-full max-w-none flex-col overflow-hidden rounded-t-2xl border border-rule bg-surface-raised p-0 font-sans text-fg shadow-card open:flex backdrop:bg-black/20",
-          "sm:inset-auto sm:top-(--aa-top) sm:left-(--aa-left) sm:max-h-[calc(100dvh-var(--aa-top)-1rem)] sm:w-[26rem] sm:max-w-[calc(100vw-1rem)] sm:rounded-2xl sm:backdrop:bg-transparent",
-        )}
-      >
-        <div className="shrink-0 space-y-3 border-b border-rule px-4 pt-3 pb-3 sm:px-5">
-          <div className="flex items-center justify-between gap-2">
-            <h2 id={titleId} className="text-base font-semibold">
-              Reading settings
-            </h2>
-            <div className="flex items-center gap-1">
-              <button
-                type="button"
-                onClick={resetAll}
-                className="inline-flex min-h-11 items-center rounded-lg px-3 text-sm underline underline-offset-4 hover:text-ink-muted"
-              >
-                Reset
-              </button>
-              <button
-                type="button"
-                onClick={() => dialogRef.current?.close()}
-                aria-label="Close reading settings"
-                className="inline-flex size-11 items-center justify-center rounded-lg hover:bg-surface-sunken"
-              >
-                <X aria-hidden className="size-5" />
-              </button>
-            </div>
-          </div>
-          <Preview />
-        </div>
-        <div className="overflow-y-auto overscroll-contain px-4 py-4 sm:px-5">
-          <ReadingSettingsControls />
-        </div>
-      </dialog>
+      <ReadingSettingsSheet ref={dialogRef} onClose={() => setOpen(false)} />
     </>
   );
 }

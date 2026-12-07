@@ -84,11 +84,21 @@
   color: var(--speech);
 }
 
-/* ---------- Passage translation switch ----------
- * Two radio buttons choose BSB or KJV with no JavaScript: the unchecked
- * translation is hidden. See src/components/myrtle/passage-reader.tsx. */
-.passage-switch:has(input[value="KJV"]:checked) [data-tr="BSB"],
-.passage-switch:has(input[value="BSB"]:checked) [data-tr="KJV"] {
+/* ---------- Bible translation ----------
+ * Where a text comes in both BSB and KJV, both are in the page inside a
+ * `.tr-pair` and the reader's setting (`data-bible` on <html>, set before
+ * paint; see src/lib/translation.ts) hides the other. BSB without JavaScript. */
+html:not([data-bible="KJV"]) .tr-pair [data-tr="KJV"],
+html[data-bible="KJV"] .tr-pair [data-tr="BSB"] {
+  display: none;
+}
+/* One quote flipped by its own switch (`data-pick`) wins over the setting. */
+html .tr-pair[data-pick="BSB"] [data-tr="BSB"],
+html .tr-pair[data-pick="KJV"] [data-tr="KJV"] {
+  display: revert;
+}
+html .tr-pair[data-pick="BSB"] [data-tr="KJV"],
+html .tr-pair[data-pick="KJV"] [data-tr="BSB"] {
   display: none;
 }
 

@@ -13,7 +13,7 @@ import type { MentionView } from "@/components/myrtle/mention-chip";
 import type { ThenNowView } from "@/components/myrtle/then-now-chip";
 import type { DidYouKnowView } from "@/components/home/did-you-know-card";
 import { formatRef, isValidRef } from "@/lib/bible/reference";
-import { quoteSegments } from "@/lib/bible/text-core";
+import { quoteAlternate, quoteSegments } from "@/lib/bible/text-core";
 import { describeModern, entryCertainty, type Mention } from "@/lib/then-now";
 import { isVisible, loadContentOrThrow } from "./load";
 import { arcsWithIdeas, canonicalOrder, ideasInReadingOrder } from "./read";
@@ -27,6 +27,7 @@ import type {
   DidYouKnow,
   Entity,
   Quiz,
+  Quote,
   Source,
   Station,
 } from "./schema";
@@ -348,7 +349,7 @@ export function journeyCatalog(): Catalog {
 
 /** Journey stations in order (drafts show while SHOW_DRAFTS is on). */
 export function journeyStations(): Station[] {
-  return getContent().stations.filter(isVisible).map(unlocate);
+  return getContent().stations.filter(isVisible).map(unlocate).map(withAlt);
 }
 
 /**
@@ -371,7 +372,20 @@ export function journeyAwards(): Award[] {
         (a.rule.type !== "deep-dive-complete" || dives.has(a.rule.dive)) &&
         (a.rule.type !== "path-complete" || paths.has(a.rule.path)),
     )
-    .map(unlocate);
+    .map(unlocate)
+    .map(withAlt);
+}
+
+/**
+ * Attaches a whole-verse quote's other translation (quoteAlternate) for the
+ * client views, so it follows the reader's BSB/KJV setting.
+ */
+function withAlt<T extends { quote?: Quote }>(x: T): T {
+  if (!x.quote) return x;
+  return {
+    ...x,
+    quote: Object.assign({ alt: quoteAlternate(x.quote) }, x.quote),
+  };
 }
 
 /** A quiz as the client quiz component takes it, with readable references. */

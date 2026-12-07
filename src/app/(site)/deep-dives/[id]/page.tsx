@@ -32,7 +32,7 @@ import { Quiz } from "@/components/progress/quiz";
 import { Breadcrumb } from "@/components/shell/breadcrumb";
 import { getPortrait } from "@/lib/art";
 import { formatRef, isValidRef } from "@/lib/bible/reference";
-import { quoteSegments } from "@/lib/bible/text-core";
+import { quoteAlternate, quoteSegments } from "@/lib/bible/text-core";
 import { claimSourceIds } from "@/lib/content/read";
 import type {
   DeepDiveLens,
@@ -282,6 +282,7 @@ export default async function Page({ params }: PageProps<"/deep-dives/[id]">) {
                         translation: award.quote.translation,
                         text: award.quote.text,
                         segments: quoteSegments(award.quote),
+                        alt: quoteAlternate(award.quote),
                       },
                     }
                   : {}),
@@ -394,6 +395,7 @@ function DiveSection({
                   translation: q.translation,
                   text: q.text,
                   segments: quoteSegments(q),
+                  alt: quoteAlternate(q),
                 }}
               />
             ))}

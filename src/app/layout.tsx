@@ -1,3 +1,4 @@
+import { translationBootScript } from "@/lib/translation";
 import type { Metadata, Viewport } from "next";
 import { fontVariables } from "@/lib/fonts";
 import { readingBootScript } from "@/lib/reading-settings";
@@ -33,7 +34,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       <head>
         <script
           dangerouslySetInnerHTML={{
-            __html: themeBootScript + readingBootScript,
+            __html: themeBootScript + readingBootScript + translationBootScript,
           }}
         />
       </head>

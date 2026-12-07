@@ -6,6 +6,7 @@ import { cn } from "@/lib/cn";
 import { hasSpeech, type SpeechSegment } from "@/lib/speech";
 import { SPEECH_LEGEND, SpeechText } from "./speech-text";
 import { VerseLink, VerseRule } from "./verse-rule";
+import { TranslationSwitch, useTranslation } from "./translation-switch";
 
 export type QuoteView = {
   ref: string;
@@ -13,6 +14,11 @@ export type QuoteView = {
   text: string;
   /** Words of God and of Jesus, from quoteSegments (server-side). */
   segments?: SpeechSegment[];
+  /**
+   * The same verses in the other translation (quoteAlternate, server-side),
+   * shown instead when the reader has chosen it in the My Journey menu.
+   */
+  alt?: { translation: Translation; text: string; segments?: SpeechSegment[] };
 };
 
 const CREDIT: Record<Translation, string> = {
@@ -23,7 +29,9 @@ const CREDIT: Record<Translation, string> = {
 /**
  * Scripture quote, verbatim, with its reference and translation. Set in the scripture
  * face (EB Garamond unless the reader chose "follow my reading face") at the reading size.
- * When an alternate translation is supplied, a small toggle switches between them.
+ * A quote of whole verses carries the other translation too and shows the one the
+ * reader chose site-wide (`.tr-pair`; src/lib/translation.ts), with its own small
+ * switch to compare the two here (Rob, 2026-12-06); an excerpt stays as cut.
  */
 export function QuoteBlock({
   quote,
@@ -31,56 +39,56 @@ export function QuoteBlock({
   className,
 }: {
   quote: QuoteView;
+  /** Older form of `quote.alt`. */
   alternate?: QuoteView;
   className?: string;
 }) {
-  const [showAlt, setShowAlt] = useState(false);
-  const q = showAlt && alternate ? alternate : quote;
+  const alt = quote.alt ?? alternate;
+  const versions = alt ? [quote, alt] : [quote];
+  const global = useTranslation();
+  // This quote's own choice, once the reader flips it; until then the site's.
+  const [pick, setPick] = useState<Translation | null>(null);
   return (
     <figure
-      className={cn("relative border-b border-rule pt-6 pb-4 pl-6", className)}
+      className={cn(
+        "relative border-b border-rule pt-6 pb-4 pl-6",
+        alt && "tr-pair",
+        className,
+      )}
+      data-pick={alt ? (pick ?? undefined) : undefined}
     >
       <VerseRule />
-      <blockquote
-        lang="en"
-        className="read-scripture text-read-0 leading-read text-ink italic"
-      >
-        <p>
-          <SpeechText text={q.text} segments={q.segments} />
-        </p>
-      </blockquote>
+      {versions.map((v) => (
+        <blockquote
+          key={v.translation}
+          lang="en"
+          data-tr={alt ? v.translation : undefined}
+          className="read-scripture text-read-0 leading-read text-ink italic"
+        >
+          <p>
+            <SpeechText text={v.text} segments={v.segments} />
+          </p>
+        </blockquote>
+      ))}
       <figcaption className="mt-2 flex flex-wrap items-center gap-x-3 gap-y-1 font-ui text-xs text-ink-muted">
         <cite className="font-semibold tracking-wide text-ink not-italic">
-          {q.ref}
+          {quote.ref}
         </cite>
-        <span title={CREDIT[q.translation]}>{q.translation}</span>
-        <VerseLink reference={q.ref} />
-        {alternate && (
-          <span
-            role="group"
-            aria-label="Translation"
-            className="ml-auto inline-flex overflow-hidden rounded-full border border-rule"
-          >
-            {[quote, alternate].map((v, i) => {
-              const active = (i === 1) === showAlt;
-              return (
-                <button
-                  key={v.translation}
-                  type="button"
-                  aria-pressed={active}
-                  onClick={() => setShowAlt(i === 1)}
-                  className={cn(
-                    "px-2 py-0.5 transition-colors",
-                    active ? "bg-ink text-on-ink" : "hover:bg-surface-sunken",
-                  )}
-                >
-                  {v.translation}
-                </button>
-              );
-            })}
-          </span>
+        {/* With a switch, the switch names the translation. */}
+        {!alt && (
+          <span title={CREDIT[quote.translation]}>{quote.translation}</span>
         )}
-        {hasSpeech(q.segments) && (
+        <VerseLink reference={quote.ref} />
+        {alt && (
+          <TranslationSwitch
+            small
+            label={`Translation for ${quote.ref}`}
+            value={pick ?? global}
+            onChange={setPick}
+            className="ml-auto"
+          />
+        )}
+        {versions.some((v) => hasSpeech(v.segments)) && (
           <span className="basis-full">{SPEECH_LEGEND}</span>
         )}
       </figcaption>

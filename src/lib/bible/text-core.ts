@@ -128,3 +128,33 @@ export function quoteSegments(q: {
   const segments = speechSegments(q.text, ranges);
   return hasSpeech(segments) ? segments : undefined;
 }
+
+/**
+ * The same verses in the other translation, for a quote of whole verses, so
+ * it follows the reader's BSB/KJV setting (Rob, 2026-12-06). An excerpt is
+ * cut from one version's wording and stays in it: undefined.
+ */
+export function quoteAlternate(q: {
+  ref: string;
+  translation: Translation;
+  text: string;
+  speech?: SpeechSpan[];
+}):
+  | { translation: Translation; text: string; segments?: SpeechSegment[] }
+  | undefined {
+  const parsed = parseRef(q.ref);
+  if (!parsed) return undefined;
+  if (
+    normalizeForQuote(passageText(q.translation, parsed)) !==
+    normalizeForQuote(q.text)
+  )
+    return undefined;
+  const translation: Translation = q.translation === "BSB" ? "KJV" : "BSB";
+  const text = passageText(translation, parsed);
+  if (!text) return undefined;
+  return {
+    translation,
+    text,
+    segments: quoteSegments({ ref: q.ref, translation, text }),
+  };
+}

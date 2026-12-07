@@ -4,7 +4,6 @@ import Link from "next/link";
 import { X } from "lucide-react";
 import { useEffect, useRef, useState, type ReactNode, type Ref } from "react";
 import { cn } from "@/lib/cn";
-import { ReadingSettings } from "./reading-settings";
 import { FocusJourneyBadge } from "@/components/shell/journey-badge";
 
 export type FocusProgress = {
@@ -31,7 +30,7 @@ export type FocusProgress = {
  * session (SessionSteps). Full screen on a phone; on a wider screen a framed
  * card over a picture, faint across the screen, that fades to the next as the
  * reader moves on. At the top: the way out, a caption, where the reader is,
- * the reading settings (Aa), and a segmented bar that fills left to right. Only
+ * the My Journey menu (theme, BSB/KJV, reading settings), and a segmented bar that fills left to right. Only
  * the middle scrolls; the controls stay at the foot, and the arrow keys do
  * what they do (unless something with focus, such as a deck of cards, has
  * already handled the key).
@@ -227,7 +226,6 @@ export function FocusCard({
               {status}
             </p>
             <FocusJourneyBadge />
-            <ReadingSettings />
           </div>
           {select ? (
             <nav aria-label={progress.label}>

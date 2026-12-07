@@ -87,7 +87,7 @@ export function ReaderShell({
     <PanelContext value={{ open, toggle, id }}>
       <div
         className={cn(
-          "passage-switch flex min-h-dvh flex-col transition-[padding] lg:duration-200",
+          "tr-pair flex min-h-dvh flex-col transition-[padding] lg:duration-200",
           open && "lg:pr-[22rem] xl:pr-[24rem]",
         )}
       >

@@ -58,16 +58,16 @@ function Passage({ blocks }: { blocks: PassageBlock[] }) {
 
 /**
  * "Read the full passage": one inline expander per reference, loaded on the server.
- * BSB by default with a KJV switch. The switch is two radio buttons plus CSS
- * (`.passage-switch` in globals.css), so it works without JavaScript.
+ * BSB or KJV as the reader set it in the My Journey menu: both are in the
+ * page and CSS shows one (`.tr-pair`, src/lib/translation.ts).
  * Verse numbers are superscripts; references that don't parse are listed as plain text.
  */
 export function PassageReader({
   refs,
-  idPrefix,
 }: {
   refs: string[];
-  idPrefix: string;
+  /** Kept for callers; no longer needed now the switch is site-wide. */
+  idPrefix?: string;
 }) {
   return (
     <ul className="space-y-2">
@@ -79,7 +79,6 @@ export function PassageReader({
             </li>
           );
         const label = formatRef(ref);
-        const name = `${idPrefix}-tr-${i}`;
         return (
           <li key={ref}>
             <Disclosure
@@ -91,29 +90,7 @@ export function PassageReader({
               }
               hint={label}
             >
-              <div className="passage-switch">
-                <fieldset className="mb-4 flex items-center gap-3 font-sans text-xs">
-                  <legend className="sr-only">Translation</legend>
-                  <span className="inline-flex overflow-hidden rounded-full border border-rule">
-                    {TRANSLATIONS.map((t) => (
-                      <label key={t.id} className="relative cursor-pointer">
-                        <input
-                          type="radio"
-                          name={name}
-                          value={t.id}
-                          defaultChecked={t.id === "BSB"}
-                          className="peer sr-only"
-                        />
-                        <span
-                          title={t.credit}
-                          className="block px-3 py-1 transition-colors peer-checked:bg-ink peer-checked:text-on-ink peer-focus-visible:outline-2 peer-focus-visible:-outline-offset-2 hover:bg-surface-sunken peer-checked:hover:bg-ink"
-                        >
-                          {t.id}
-                        </span>
-                      </label>
-                    ))}
-                  </span>
-                </fieldset>
+              <div className="tr-pair">
                 {TRANSLATIONS.map((t) => (
                   <div
                     key={t.id}

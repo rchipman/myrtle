@@ -1,7 +1,5 @@
 import Link from "next/link";
 import { Letterhead, MyrtleMarkSmall } from "@/components/myrtle/brand";
-import { ReadingSettings } from "@/components/myrtle/reading-settings";
-import { ThemeToggle } from "@/components/myrtle/theme-toggle";
 import type { JourneyData } from "@/lib/progress/hooks";
 import { JourneyBadge } from "./journey-badge";
 import { NavLinks } from "./nav-links";
@@ -42,8 +40,6 @@ export function SiteHeader({ journey }: { journey: JourneyData }) {
         </nav>
         <div className="flex items-center gap-2 max-md:ml-auto">
           <JourneyBadge data={journey} compact className="md:hidden" />
-          <ReadingSettings />
-          <ThemeToggle />
         </div>
       </div>
       <StoryRibbon />

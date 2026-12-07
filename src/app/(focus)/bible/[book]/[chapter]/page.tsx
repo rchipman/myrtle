@@ -8,6 +8,7 @@ import {
   type ChapterDoneProps,
 } from "@/components/bible/chapter-done";
 import { ChapterPanel } from "@/components/bible/chapter-panel";
+import { LastChapterRecorder } from "@/components/bible/last-chapter-recorder";
 import { PanelToggle, ReaderShell } from "@/components/bible/reader-shell";
 import { ChapterText } from "@/components/myrtle/chapter-text";
 import { EscapeTo } from "@/components/shell/escape-to";
@@ -102,39 +103,11 @@ function ChapterNav({ osis, chapter }: { osis: string; chapter: number }) {
   );
 }
 
-function TranslationSwitch() {
-  return (
-    <fieldset className="flex shrink-0 items-center font-sans text-xs">
-      <legend className="sr-only">Translation</legend>
-      <span className="inline-flex overflow-hidden rounded-full border border-rule">
-        {TRANSLATIONS.map((t) => (
-          <label key={t.id} className="relative cursor-pointer">
-            <input
-              type="radio"
-              name="translation"
-              value={t.id}
-              defaultChecked={t.id === "BSB"}
-              className="peer sr-only"
-            />
-            <span
-              title={t.credit}
-              className="block px-3 py-1 transition-colors peer-checked:bg-ink peer-checked:text-on-ink peer-focus-visible:outline-2 peer-focus-visible:-outline-offset-2 hover:bg-surface-sunken peer-checked:hover:bg-ink"
-            >
-              {t.id}
-            </span>
-          </label>
-        ))}
-      </span>
-    </fieldset>
-  );
-}
-
 /**
- * One chapter of the Bible in focus mode: a top bar (leave, the chapter, the
- * BSB/KJV switch, reading settings) and a bottom bar (previous and next
- * chapter, "In this chapter") stay put while the text scrolls. The switch is
- * two radio buttons and CSS (`.passage-switch`), so it works without
- * JavaScript. Every person and place the chapter names is underlined the
+ * One chapter of the Bible in focus mode: a top bar (leave, the chapter, My
+ * Journey, whose menu holds BSB/KJV and reading settings) and a bottom bar (previous and next
+ * chapter, "In this chapter") stay put while the text scrolls. Both translations
+ * are in the page; the reader's setting shows one (`.tr-pair`, src/lib/translation.ts). Every person and place the chapter names is underlined the
  * first time each section names it; the panel lists them all, with the links
  * into the rest of Myrtle.
  */
@@ -182,14 +155,12 @@ export default async function Page({
       panel={<ChapterPanel links={chapterLinks(book.osis, chapter)} />}
     >
       <EscapeTo href={back} />
+      <LastChapterRecorder title={title} />
       <FocusBar
         leaveHref={back}
         leaveLabel={`Close ${title}: back to the books of the Bible`}
       >
-        <div className="flex items-center justify-between gap-3">
-          <p className="truncate type-ui-label text-ink">{title}</p>
-          <TranslationSwitch />
-        </div>
+        <p className="truncate type-ui-label text-ink">{title}</p>
       </FocusBar>
       <article className="mx-auto w-full max-w-2xl pb-12">
         <header className="pt-8 pb-6">

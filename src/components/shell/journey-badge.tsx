@@ -1,17 +1,31 @@
 "use client";
 
-import { createContext, useContext, type ReactNode } from "react";
-import Link from "next/link";
+import {
+  createContext,
+  useContext,
+  useId,
+  useRef,
+  useState,
+  type ReactNode,
+} from "react";
 import { usePathname } from "next/navigation";
 import { Portrait, PortraitPlaceholder } from "@/components/myrtle/portrait";
+import {
+  ReadingSettingsSheet,
+  showReadingSheet,
+} from "@/components/myrtle/reading-settings";
+import { JourneyMenuPanel } from "./journey-menu";
 import { useJourney, type JourneyData } from "@/lib/progress/hooks";
 import { JOURNEY } from "@/lib/story";
 import { cn } from "@/lib/cn";
 
 /**
- * My Journey in the header: the reader's station medallion, traveler title
- * level, with XP to the next level as a ring, on every page (Rob, 2026-12-06). Until progress has loaded from
- * the browser it shows the plain "My Journey" label at the same height.
+ * My Journey on every top bar: the reader's station medallion, traveler title
+ * and level, with XP to the next level as a ring (Rob, 2026-12-06). It opens
+ * a menu (JourneyMenuPanel) with the way into My Journey, links back to what
+ * you were doing, and the theme, BSB/KJV and reading settings, which used to
+ * be buttons of their own. Until progress has loaded from the browser it
+ * shows the plain "My Journey" label at the same height.
  */
 export function JourneyBadge({
   data,
@@ -25,6 +39,11 @@ export function JourneyBadge({
 }) {
   const path = usePathname();
   const j = useJourney(data);
+  const menuId = useId();
+  const buttonRef = useRef<HTMLButtonElement>(null);
+  const menuRef = useRef<HTMLDivElement>(null);
+  const sheetRef = useRef<HTMLDialogElement>(null);
+  const [open, setOpen] = useState(false);
   const here = path === JOURNEY.href || path.startsWith(`${JOURNEY.href}/`);
   const s = j?.station?.current;
   const along = j?.station?.along ?? 0;
@@ -35,58 +54,97 @@ export function JourneyBadge({
   const ring = 42 - 2 * band;
   const stroke = band;
   const size = ring - 2 * (stroke + band);
+
+  // Placed under the badge, right edges aligned, kept on screen. Runs on the
+  // click, before the browser opens the popover.
+  function place() {
+    const btn = buttonRef.current;
+    const menu = menuRef.current;
+    if (!btn || !menu) return;
+    const r = btn.getBoundingClientRect();
+    const vw = document.documentElement.clientWidth;
+    const w = Math.min(320, vw - 16);
+    menu.style.width = `${w}px`;
+    menu.style.top = `${Math.round(r.bottom + 8)}px`;
+    menu.style.left = `${Math.round(Math.min(Math.max(8, r.right - w), vw - w - 8))}px`;
+  }
+
   return (
-    <Link
-      href={JOURNEY.href}
-      aria-current={here ? "page" : undefined}
-      aria-label={
-        s
-          ? `${JOURNEY.label}: ${s.traveler}, level ${s.order}, ${j.xp.total} XP${next ? `, ${j.station!.toNext} XP to the next level` : ""}`
-          : compact
-            ? JOURNEY.label
-            : undefined
-      }
-      className={cn(
-        "inline-flex min-h-11 items-center gap-2.5 rounded-pill border border-rule bg-surface-raised text-ink transition-colors duration-200 hover:border-ink-muted motion-reduce:transition-none",
-        here && "border-ink hover:border-ink",
-        compact ? "size-11 justify-center" : "py-0.5 pr-5 pl-0.5",
-        className,
-      )}
-    >
-      <span
-        aria-hidden
-        className="relative flex shrink-0 items-center justify-center"
-        style={{ width: ring, height: ring }}
+    <>
+      <button
+        ref={buttonRef}
+        type="button"
+        popoverTarget={menuId}
+        onClick={place}
+        aria-expanded={open}
+        aria-label={
+          s
+            ? `${JOURNEY.label}: ${s.traveler}, level ${s.order}, ${j.xp.total} XP${next ? `, ${j.station!.toNext} XP to the next level` : ""}. Menu`
+            : `${JOURNEY.label} menu`
+        }
+        className={cn(
+          "inline-flex min-h-11 cursor-pointer items-center gap-2.5 rounded-pill border border-rule bg-surface-raised text-ink transition-colors duration-200 hover:border-ink-muted motion-reduce:transition-none",
+          (here || open) && "border-ink hover:border-ink",
+          compact ? "size-11 justify-center" : "py-0.5 pr-5 pl-0.5",
+          className,
+        )}
       >
-        {s ? <XpRing size={ring} stroke={stroke} along={along} /> : null}
         <span
-          className="flex rounded-full"
-          style={{ width: size, height: size }}
+          aria-hidden
+          className="relative flex shrink-0 items-center justify-center"
+          style={{ width: ring, height: ring }}
         >
-          {s?.portrait ? (
-            <Portrait
-              id={s.portrait}
-              size={size}
-              variant="medallion"
-              ring={false}
-              alt=""
-            />
-          ) : (
-            <PortraitPlaceholder size={size} label={s?.place ?? ""} />
-          )}
-        </span>
-      </span>
-      {compact ? null : s ? (
-        <span aria-hidden className="flex flex-col leading-none">
-          <span className="type-ui-label">{s.traveler}</span>
-          <span className="mt-0.5 font-ui text-[0.6875rem] text-ink-muted tabular-nums">
-            Level {s.order}
+          {s ? <XpRing size={ring} stroke={stroke} along={along} /> : null}
+          <span
+            className="flex rounded-full"
+            style={{ width: size, height: size }}
+          >
+            {s?.portrait ? (
+              <Portrait
+                id={s.portrait}
+                size={size}
+                variant="medallion"
+                ring={false}
+                alt=""
+              />
+            ) : (
+              <PortraitPlaceholder size={size} label={s?.place ?? ""} />
+            )}
           </span>
         </span>
-      ) : (
-        <span className="type-ui-label">{JOURNEY.label}</span>
-      )}
-    </Link>
+        {compact ? null : s ? (
+          <span aria-hidden className="flex flex-col items-start leading-none">
+            <span className="type-ui-label">{s.traveler}</span>
+            <span className="mt-0.5 font-ui text-[0.6875rem] text-ink-muted tabular-nums">
+              Level {s.order}
+            </span>
+          </span>
+        ) : (
+          <span aria-hidden className="type-ui-label">
+            {JOURNEY.label}
+          </span>
+        )}
+      </button>
+      <div
+        ref={menuRef}
+        id={menuId}
+        popover="auto"
+        onToggle={(e) => setOpen(e.newState === "open")}
+        className="fixed inset-auto m-0 max-h-[calc(100dvh-5rem)] overflow-y-auto rounded-2xl border border-rule bg-surface-raised p-0 text-ink shadow-card"
+      >
+        <JourneyMenuPanel
+          journey={j}
+          onNavigate={() => menuRef.current?.hidePopover()}
+          onReadingSettings={() => {
+            menuRef.current?.hidePopover();
+            const btn = buttonRef.current;
+            if (sheetRef.current && btn)
+              showReadingSheet(sheetRef.current, btn.getBoundingClientRect());
+          }}
+        />
+      </div>
+      <ReadingSettingsSheet ref={sheetRef} />
+    </>
   );
 }
 

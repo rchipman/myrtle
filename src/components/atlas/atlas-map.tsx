@@ -49,7 +49,6 @@ import { AtlasTimeline } from "./atlas-timeline";
 import type { AtlasJourney, AtlasMoment, AtlasPlace } from "./types";
 import { CONFIDENCE_LABEL } from "./types";
 import { Portrait } from "@/components/myrtle/portrait";
-import { ThemeToggle } from "@/components/myrtle/theme-toggle";
 import { FocusJourneyBadge } from "@/components/shell/journey-badge";
 import { cn } from "@/lib/cn";
 import { ERAS, type EraId } from "@/lib/story";
@@ -725,10 +724,9 @@ export function AtlasMap({
           <span className="max-sm:sr-only">Places and journeys</span>
         </button>
       </div>
-      {/* top right: My Journey (Rob, 2026-12-06), then the theme */}
+      {/* top right: My Journey and its menu (Rob, 2026-12-06) */}
       <div className="absolute top-3 right-3 z-30 flex items-center gap-2">
         <FocusJourneyBadge className="shadow-raised" />
-        <ThemeToggle />
       </div>
 
       <Slide

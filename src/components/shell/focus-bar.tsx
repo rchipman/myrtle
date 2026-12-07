@@ -1,12 +1,11 @@
 import Link from "next/link";
 import { X } from "lucide-react";
 import type { ReactNode } from "react";
-import { ReadingSettings } from "@/components/myrtle/reading-settings";
 import { FocusJourneyBadge } from "@/components/shell/journey-badge";
 
 /**
  * The top bar in focus mode (app/(focus)): a way out on the left, the
- * page's progress in the middle, reading settings on the right. Sticks to
+ * page's progress in the middle, the My Journey menu on the right. Sticks to
  * the top of the screen.
  */
 export function FocusBar({
@@ -36,7 +35,6 @@ export function FocusBar({
         </Link>
         <div className="min-w-0 flex-1">{children}</div>
         <FocusJourneyBadge />
-        <ReadingSettings />
       </div>
     </div>
   );
