@@ -275,7 +275,7 @@ function God({ verses }: { verses: number[] }) {
     >
       <span
         aria-hidden
-        className="grid size-10 shrink-0 place-items-center rounded-full bg-surface-sunken text-(--speech)"
+        className="grid size-10 shrink-0 place-items-center rounded-full border border-(--speech)/50 text-(--speech)"
       >
         <Sun className="size-4" />
       </span>

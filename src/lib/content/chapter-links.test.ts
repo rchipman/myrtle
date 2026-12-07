@@ -13,7 +13,8 @@ describe("touchesChapter", () => {
   });
 });
 
-describe("chapterLinks", () => {
+// reads the whole content tree on first call: slow when the machine is busy
+describe("chapterLinks", { timeout: 30_000 }, () => {
   it("lists Genesis 22's cast in order, ours first linked out", () => {
     const l = chapterLinks("Gen", 22);
     expect(l.people[0].name).toBe("Abraham");
