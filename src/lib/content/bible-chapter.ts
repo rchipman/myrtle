@@ -21,6 +21,7 @@ import { isVisible } from "./load";
 import { BOOK_BY_OSIS, bookSlug } from "@/lib/bible/books";
 import { atlasBookHref } from "@/lib/atlas-href";
 import { getContent, toEntityView } from "./site-content";
+import { featuredIn, nameWhere } from "./name-reach";
 
 export type ChapterVerse = {
   v: number;
@@ -101,7 +102,15 @@ export function chapterView(
       if (typeof p === "string" || views.has(p.id)) continue;
       const e = nameEntry(p.id);
       if (!e) continue;
-      const view = viewFor(e, ours);
+      const own = ours.has(e.id);
+      const base = viewFor(e, ours);
+      const featured = own ? featuredIn(base.kind, base.id) : [];
+      const where = nameWhere(e.id, book, chapter);
+      const view: MentionView = {
+        ...base,
+        ...(where && { where }),
+        ...(featured.length > 0 && { featured }),
+      };
       // a place we can pin opens the chapter's map (src/lib/atlas-book.ts)
       views.set(
         p.id,

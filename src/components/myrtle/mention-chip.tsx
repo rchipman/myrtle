@@ -8,6 +8,8 @@ import { SheetClose } from "./then-now-chip";
 import { KIND_LABEL } from "@/lib/entity-kind";
 import { ChipHoverCard } from "./chip-hover-card";
 import { MentionButton } from "./mention-button";
+import { MentionEntry } from "./mention-entry";
+import type { FeatureLink, NameWhere } from "@/lib/content/name-reach";
 
 /** An entity as a mention card shows it; `key` is its glossary anchor. */
 export type MentionView = EntityView & {
@@ -18,6 +20,10 @@ export type MentionView = EntityView & {
   glossary?: boolean;
   /** A place in the reader: the Atlas following the book at this chapter, and the place's index id. */
   map?: { href: string; focus: string };
+  /** In the reader: where else the Bible names it (src/lib/content/name-reach.ts). */
+  where?: NameWhere;
+  /** In the reader: Path steps and Atlas journeys that feature it. */
+  featured?: FeatureLink[];
 };
 
 /**
@@ -109,7 +115,7 @@ export function MentionChip({
       <MentionButton
         popId={popId}
         mention={view.key}
-        entry={card()}
+        entry={<MentionEntry view={view} />}
         map={view.map?.focus}
       >
         {text}

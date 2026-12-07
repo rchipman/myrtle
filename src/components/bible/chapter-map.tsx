@@ -12,10 +12,30 @@ import {
   focusOn,
   showChapter,
 } from "@/components/atlas/book-layers";
-import { addPatterns, mapStyle } from "@/components/atlas/map-style";
+import { addPatterns, mapStyle, NO_ROUTE } from "@/components/atlas/map-style";
 import { loadBook } from "@/components/atlas/load-book";
 import type { AtlasBook } from "@/components/atlas/types";
 import { atlasBookHref } from "@/lib/atlas-href";
+import { BORDER_YEARS, bordersUrl } from "@/lib/borders";
+import type { EraId } from "@/lib/story";
+
+/** Each era's borders, fetched once. */
+const realms = new Map<EraId, Promise<GeoJSON.FeatureCollection>>();
+function loadRealms(era: EraId) {
+  let got = realms.get(era);
+  if (!got) {
+    got = fetch(bordersUrl(era)).then((r) => {
+      if (!r.ok) throw new Error(String(r.status));
+      return r.json() as Promise<GeoJSON.FeatureCollection>;
+    });
+    got.catch(() => realms.delete(era));
+    realms.set(era, got);
+  }
+  return got;
+}
+
+/** "about 1800 BC" */
+const aboutYear = (y: number) => (y < 0 ? `about ${-y} BC` : `about AD ${y}`);
 
 /**
  * The chapter on a small live map, docked at the foot of the reader's panel
@@ -23,17 +43,22 @@ import { atlasBookHref } from "@/lib/atlas-href";
  * panel and put the map sticky on the bottom"): the places this chapter names,
  * the book's key events so far, and what was named before, faint. Shown when a
  * place's entry opens or an "On the map" link asks; closed with its X.
+ * Where the chapter's era has borders, its powers are drawn as on the Atlas
+ * (Rob: "open with powers for the era on as well (if applicable)").
  */
 export function ChapterMap({
   book,
   chapter,
   title,
+  era,
 }: {
   /** Myrtle's id for the book ("genesis"). */
   book: string;
   chapter: number;
   /** "Genesis 4". */
   title: string;
+  /** The chapter's era (src/lib/content/name-reach.ts), for its powers. */
+  era?: EraId;
 }) {
   const panel = useReaderPanel();
   const ask = panel?.map ?? null;
@@ -64,12 +89,20 @@ export function ChapterMap({
     let theme: MutationObserver | undefined;
     const fit = { padding: 36, maxZoom: 8, duration: 0 };
     (async () => {
-      const ml = await import("maplibre-gl");
+      const year = era ? BORDER_YEARS[era] : undefined;
+      const [ml, powers] = await Promise.all([
+        import("maplibre-gl"),
+        // without borders the map still works
+        era && year !== undefined
+          ? loadRealms(era).catch(() => NO_ROUTE)
+          : NO_ROUTE,
+      ]);
       if (!alive || !box.current) return;
+      const style = () => mapStyle(NO_ROUTE, powers);
       const bounds = chapterBounds(data, chapter);
       m = new ml.Map({
         container: box.current,
-        style: mapStyle(),
+        style: style(),
         ...(bounds
           ? { bounds, fitBoundsOptions: fit }
           : { center: [35.2, 31.8], zoom: 5 }),
@@ -94,7 +127,7 @@ export function ChapterMap({
           ?.querySelector(".maplibregl-compact-show")
           ?.classList.remove("maplibregl-compact-show");
       });
-      theme = new MutationObserver(() => m?.setStyle(mapStyle()));
+      theme = new MutationObserver(() => m?.setStyle(style()));
       theme.observe(document.documentElement, {
         attributes: true,
         attributeFilter: ["data-theme", "data-contrast"],
@@ -107,7 +140,7 @@ export function ChapterMap({
       m?.remove();
       map.current = null;
     };
-  }, [open, data, chapter]);
+  }, [open, data, chapter, era]);
 
   // the place or event asked for: marked, and in view
   useEffect(() => {
@@ -127,6 +160,7 @@ export function ChapterMap({
   }, [focus, data, chapter]);
 
   if (!open) return null;
+  const year = era ? BORDER_YEARS[era] : undefined;
   const here = data
     ? data.places.filter((p) => p.verses[chapter]).length +
       data.events.filter((e) => e.chapter === chapter).length
@@ -157,9 +191,14 @@ export function ChapterMap({
           <X aria-hidden className="size-4" />
         </button>
       </header>
-      <div className="relative h-72 bg-map-land">
+      <div className="relative h-64 bg-map-land">
         {/* MapLibre makes its container position: relative, so it fills a box */}
         <div ref={box} className="size-full" />
+        {year !== undefined && (
+          <p className="pointer-events-none absolute top-2 left-2 rounded-full bg-surface-raised/90 px-2 py-0.5 type-ui-caption text-ink-muted">
+            Powers {aboutYear(year)}
+          </p>
+        )}
         {(failed || (data && here === 0)) && (
           <p className="absolute inset-x-3 bottom-3 rounded-md bg-surface-raised/95 px-3 py-2 type-ui-caption text-ink-muted shadow-raised">
             {failed

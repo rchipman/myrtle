@@ -8,6 +8,7 @@ import {
   type ChapterDoneProps,
 } from "@/components/bible/chapter-done";
 import { ChapterMap } from "@/components/bible/chapter-map";
+import { chapterEra } from "@/lib/content/name-reach";
 import { ChapterPanel } from "@/components/bible/chapter-panel";
 import { LastChapterRecorder } from "@/components/bible/last-chapter-recorder";
 import { PanelToggle, ReaderShell } from "@/components/bible/reader-shell";
@@ -155,7 +156,14 @@ export default async function Page({
       key={title}
       title={`In ${title}`}
       panel={<ChapterPanel links={chapterLinks(book.osis, chapter)} />}
-      dock={<ChapterMap book={id} chapter={chapter} title={title} />}
+      dock={
+        <ChapterMap
+          book={id}
+          chapter={chapter}
+          title={title}
+          era={chapterEra(book.osis, chapter)}
+        />
+      }
     >
       <EscapeTo href={back} />
       <LastChapterRecorder title={title} />
