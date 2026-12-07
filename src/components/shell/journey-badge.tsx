@@ -28,9 +28,9 @@ export function JourneyBadge({
   const s = j?.station?.current;
   const along = j?.station?.along ?? 0;
   const next = j?.station?.next;
-  // Equal 1.5px bands inside the 42px pill (Rob, 2026-12-06): margin from the
+  // Equal 2px bands inside the 42px pill (Rob, 2026-12-06): margin from the
   // pill's edge, the ring, the gap to the medallion. Phones the same.
-  const band = 1.5;
+  const band = 2;
   const ring = 42 - 2 * band;
   const stroke = band;
   const size = ring - 2 * (stroke + band);
@@ -63,7 +63,13 @@ export function JourneyBadge({
           style={{ width: size, height: size }}
         >
           {s?.portrait ? (
-            <Portrait id={s.portrait} size={size} variant="medallion" alt="" />
+            <Portrait
+              id={s.portrait}
+              size={size}
+              variant="medallion"
+              ring={false}
+              alt=""
+            />
           ) : (
             <PortraitPlaceholder size={size} label={s?.place ?? ""} />
           )}
