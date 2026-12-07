@@ -34,11 +34,29 @@ export default function Home() {
           <DropCapParagraph>
             Myrtle walks through the Bible book by book: who the people were,
             where things happened, what the big ideas are, and how we know what
-            we know. Everything is labelled — what scripture says, what
+            we know. Everything is labelled: what scripture says, what
             historians agree on, what is still debated, and what comes from
             tradition.
           </DropCapParagraph>
         </div>
+        {/* We launch with drafts showing (lib/drafts.ts): say so up front. */}
+        <aside
+          aria-label="A note on how Myrtle is made"
+          className="mt-(--space-5) border-l-2 border-rule-strong pl-(--space-4) font-ui text-sm leading-relaxed text-ink-muted"
+        >
+          <p>
+            <span className="font-medium text-ink">An experiment.</span>{" "}
+            Myrtle&rsquo;s writing was drafted with AI models. Every claim names
+            its sources, but no Bible scholar has reviewed it yet, so if
+            something is wrong or unclear, please tell us.{" "}
+            <Link
+              href="/about/how-we-built-this"
+              className="text-ink underline decoration-rule-strong underline-offset-4 hover:decoration-ink"
+            >
+              How we built this site
+            </Link>
+          </p>
+        </aside>
       </section>
 
       <section aria-labelledby="doors" className="space-y-(--space-5)">

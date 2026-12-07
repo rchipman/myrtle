@@ -227,7 +227,7 @@ The "How We Got the Bible" path has its first six steps in draft, from words tol
 
 Quotes from people now show who said them: a person icon, or their medallion when they have a real portrait (Josephus is the first, with an icon until his portrait is made). The six era I steps of How We Got the Bible have pictures behind them, all public domain or openly licensed and credited: Rembrandt's Moses, Luyken's etching of Jehoiakim burning the scroll, a scribe's palette, Schnorr von Carolsfeld's Josiah, Doré's Ezra, and the Great Isaiah Scroll. docs/plans/beyond.md lists the people, places, artifacts, concepts and scenes that could become medallions, deep dives and paintings, era by era.
 
-Myrtle will launch with its drafts showing. The "draft" tags are gone; instead the footer of every page says plainly that Myrtle is an experiment in making a Bible guide with AI, that every claim names its sources, that no Bible scholar has reviewed it yet, and asks readers to tell us what is wrong. How we built this says the same.
+Myrtle will launch with its drafts showing. The "draft" tags are gone; instead the homepage says plainly, in a note linking to How we built this, that Myrtle is an experiment in making a Bible guide with AI, that every claim names its sources, that no Bible scholar has reviewed it yet, and asks readers to tell us what is wrong. How we built this says the same.
 
 Step 2 is done too: the chapter reader at /bible (every chapter, BSB with a KJV switch, every person and place underlined with its card, the first time each section names it). Next: step 3, the X-ray (cast, places chart, words, cross-references, go deeper), then highlights and notes, and reading plans. Marking a chapter read (progress, XP, streaks) comes with reading plans.
 
