@@ -30,7 +30,7 @@ import {
   useState,
   type ReactNode,
 } from "react";
-import { createPortal } from "react-dom";
+import { createPortal, preconnect } from "react-dom";
 import {
   EventDetail,
   JourneyDetail,
@@ -101,6 +101,14 @@ function metres(a: Pinned["at"], b: Pinned["at"]) {
 const reduceMotion = () =>
   matchMedia("(prefers-reduced-motion: reduce)").matches;
 
+/**
+ * The map library (about 1 MB), fetched as soon as this module loads rather
+ * than after the page hydrates (Rob, 2026-12-07: "atlas is also pretty slow
+ * to load").
+ */
+const maplibre =
+  typeof window === "undefined" ? undefined : import("maplibre-gl");
+
 export function AtlasMap({
   places,
   journeys,
@@ -116,6 +124,11 @@ export function AtlasMap({
   /** The powers' cards, by Cliopatria name (content/powers.json). */
   powers: Record<string, AtlasPower>;
 }) {
+  // the tile hosts, reached while the library loads
+  preconnect("https://tiles.openfreemap.org", { crossOrigin: "anonymous" });
+  preconnect("https://elevation-tiles-prod.s3.amazonaws.com", {
+    crossOrigin: "anonymous",
+  });
   const pinned = useMemo(
     () => places.filter((p): p is Pinned => Boolean(p.at)),
     [places],
@@ -738,7 +751,7 @@ export function AtlasMap({
     const markers: Marker[] = [];
     let observer: MutationObserver | undefined;
     (async () => {
-      const ml = await import("maplibre-gl");
+      const ml = await (maplibre ?? import("maplibre-gl"));
       if (!alive || !box.current) return;
       const m = new ml.Map({
         container: box.current,
