@@ -17,6 +17,7 @@ import { ArrowLeft, ArrowRight, X } from "lucide-react";
 import { usePath, usePathProgress } from "./path-context";
 import { useProgress } from "@/lib/progress/hooks";
 import { usePrefs } from "@/lib/prefs";
+import { cn } from "@/lib/cn";
 import { clearReturn, returnHref, useReturn } from "@/lib/path-return";
 
 const HIDDEN_KEY = "myrtle-pill-hidden";
@@ -96,18 +97,19 @@ export function ContinuePill() {
 
   return (
     <nav aria-label="Continue" className={PILL}>
-      <Link href={href} className={LINK}>
-        <span className="truncate">{label}</span>
-        <ArrowRight aria-hidden className="size-4 shrink-0" />
-      </Link>
+      {/* The close sits on the left here, away from the arrow (Rob). */}
       <button
         type="button"
         onClick={hideForThisTab}
-        className={CLOSE}
+        className={cn(CLOSE, "mr-0 ml-1")}
         aria-label="Hide for now"
       >
         <X aria-hidden className="size-4" />
       </button>
+      <Link href={href} className={cn(LINK, "pr-4 pl-2")}>
+        <span className="truncate">{label}</span>
+        <ArrowRight aria-hidden className="size-4 shrink-0" />
+      </Link>
     </nav>
   );
 }
