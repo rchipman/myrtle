@@ -1,0 +1,22 @@
+name: Something doesn't work
+description: A page that breaks, looks wrong or is hard to use.
+title: "Problem: "
+labels: [bug]
+body:
+  - type: input
+    id: page
+    attributes:
+      label: Which page?
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what did you expect?
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Device and browser
+      placeholder: iPhone, Safari

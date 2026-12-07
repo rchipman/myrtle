@@ -1,0 +1,42 @@
+name: A mistake in the content
+description: Something Myrtle says that is wrong, unclear, unfair or missing a source.
+title: "Content: "
+labels: [content]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you. Myrtle's writing was drafted with AI models and no Bible scholar has reviewed it yet, so corrections like yours are how it gets better.
+  - type: input
+    id: page
+    attributes:
+      label: Which page?
+      description: The page's address, or its title.
+      placeholder: https://…/read/ruth/hesed
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What kind of problem?
+      options:
+        - A fact is wrong
+        - A Bible reference or quote is wrong
+        - A claim needs a better source
+        - A view is missing or unfairly put
+        - Unclear or hard to follow
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What does it say, and what should it say?
+      description: Quote the words if you can.
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: Your sources
+      description: A book, article or passage that supports the correction, if you have one.

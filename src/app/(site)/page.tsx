@@ -48,7 +48,14 @@ export default function Home() {
             <span className="font-medium text-ink">An experiment.</span>{" "}
             Myrtle&rsquo;s writing was drafted with AI models. Every claim names
             its sources, but no Bible scholar has reviewed it yet, so if
-            something is wrong or unclear, please tell us.{" "}
+            something is wrong or unclear,{" "}
+            <Link
+              href="/report"
+              className="text-ink underline decoration-rule-strong underline-offset-4 hover:decoration-ink"
+            >
+              please tell us
+            </Link>
+            .{" "}
             <Link
               href="/about/how-we-built-this"
               className="text-ink underline decoration-rule-strong underline-offset-4 hover:decoration-ink"
