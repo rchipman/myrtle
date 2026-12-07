@@ -1,68 +1,103 @@
 # Myrtle MVP: the first public version
 
-Rob, 2026-12-06: "assume all content you are producing will be in the first
-version... I will review but I won't review everything quickly... it will be
-hopefully others' feedback as well that will help shape things once we have an
-MVP."
+Rob, 2026-12-06:
 
-## What the MVP is for
+> "assume all content you are producing will be in the first version... I
+> will review but I won't review everything quickly... it will be hopefully
+> others' feedback as well that will help shape things once we have an MVP."
 
-A public first version that someone new to the Bible can use from start to
-finish, and that tells them how to give feedback. It ships with its drafts
-showing (`SHOW_DRAFTS`), the footer note that it is drafted with AI and
-sourced, and /report. Feedback from readers, and from Rob as he reads,
-shapes what comes after. Nothing waits on a sign-off. Anything iffy gets
-discussed and revised.
+> "my MVP is all the books of the bible 66 key ideas decks and bible chapter
+> quizzes with awards, paths for 10 people, 5 places, 5 concepts, 5
+> artifacts, the map has 100-150 locations and or journeys, glossary is fully
+> baked, and 10-15 paths, and the beyond section has an additional 5-8 paths"
 
-## In the MVP
+The MVP ships with its drafts showing (`SHOW_DRAFTS`), with the AI note on
+every page and with /report. Nothing waits on a sign-off. Rob reviews as he
+reads, readers send feedback, and anything iffy gets discussed and revised.
 
-1. **The Whole Story from start to end.** The main path walks the whole Bible
-   in about 40 sessions, not only Genesis and Mark:
-   - creation and the patriarchs
-   - the Exodus and the law
-   - the land: Joshua, Judges and Ruth
-   - the kings: Samuel and David
-   - the Psalms
-   - the prophets and the exile: Isaiah, Jeremiah and Daniel
-   - the return
-   - Jesus, from the Gospels
-   - the church, from Acts
-   - the letters: Romans
-   - the end: Revelation
+## The MVP
 
-   Each session has its key ideas, cards and a check, the same as today.
-2. **The spine books, written in full.** These books get the Genesis
-   standard: the opened book, 10 to 17 key ideas, quizzes, cards, and its
-   people and places.
-   - Genesis, Exodus, Joshua, Judges, Ruth, 1 and 2 Samuel, Psalms, Isaiah
-     and Daniel
-   - Matthew, Mark, Luke, John, Acts, Romans and Revelation
+| # | What | Done when | Today (2026-12-06) |
+| --- | --- | --- | --- |
+| 1 | **Key-idea decks for all 66 books** | Every book has an opened book and a deck of key ideas (cards, quotes, claims, an idea quiz each, a book review). Short books get 3 to 6 ideas; long ones get 12 to 17. | 4 full (Genesis, Mark, Romans, Ruth), 13 started |
+| 2 | **Chapter quizzes for every chapter, with awards** | 1,189 chapter quizzes of 3 questions each, which also feed each book's test. Awards for finishing a book's chapters, a testament and the whole Bible. | Ruth's 4 |
+| 3 | **Entity paths: 10 people, 5 places, 5 concepts, 5 artifacts** | 25 short paths, each following one person, place, idea or object through the Bible. Suggested picks are below. | 0 |
+| 4 | **Map with 100 to 150 locations and journeys** | That many places drawn on the Atlas with certainty, plus journeys. | 23 written places, 4 journeys (910 located names imported) |
+| 5 | **Glossary fully baked** | Every person, place, object and concept the content tags has an entry with a summary, pronunciation, original name and a sourced claim, and none is a stub. | 92 entities, 21 words |
+| 6 | **10 to 15 paths** | Story and topic paths: The Whole Story from Genesis to Revelation, plus others. | 3 (The Whole Story with 16 sessions, The Christmas Story, Jesus in the Old Testament) |
+| 7 | **Beyond: 5 to 8 more paths** | Besides How We Got the Bible. | 1 (eras I and II) |
 
-   This list follows the path. Jeremiah, Jonah and the rest keep what they
-   have now.
-3. **Every book opens.** All 66 spines on the shelf open to at least the
-   About spread: author, setting, date, the short version and its parts. A
-   book Myrtle hasn't written in full says so, and links to its Bible text.
-4. **The shorter paths, complete:**
-   - The Christmas Story (done)
-   - Jesus in the Old Testament (done)
-   - How We Got the Bible, eras I to VI
-5. **What's already built:** the Bible reader with BSB and KJV, the glossary,
-   Then & Now, the journey, cards and reviews, reading settings, and
-   progress kept in the browser.
-6. **Pictures:** public-domain art from Commons wherever it fits, credited,
-   with neutral placeholders elsewhere. No new AI art without Rob's go-ahead.
-7. **Feedback:**
-   - /report, with GitHub issue forms and email
-   - the AI note on every page
-   - a short "this is a first version" welcome
-8. **Quality bar:**
-   - `npm run check` passes.
-   - The pages pass an axe accessibility scan, and a keyboard pass is done.
-   - Reading pages score Lighthouse 95 or more.
-   - Every page works on a phone at 390px.
-   - Credits and licences are complete.
-9. **Live** at myrtle.tinyforestlabs.com on its own Vercel project.
+Already built, and in the MVP as it stands:
+
+- the Bible reader (BSB and KJV)
+- Then & Now
+- the journey, cards and reviews
+- reading settings
+- progress kept in the browser
+- feedback (/report)
+- going live at myrtle.tinyforestlabs.com (needs Rob's Vercel and DNS step)
+
+My reading of item 3, open to change: a "path for" a person is a short path
+of 5 to 8 stops through their story, such as Moses from the basket to Nebo.
+For a place it is the place across time, for a concept a thread through the
+Bible, and for an artifact the object's story, such as the ark.
+
+Suggested picks:
+
+- **People:** Abraham, Moses, David, Elijah, Ruth, Mary, Jesus, Peter, Paul,
+  Joseph
+- **Places:** Jerusalem, Egypt, Babylon, Bethlehem, the Jordan
+- **Concepts:** covenant, kingdom of God, exile and return, sacrifice,
+  justice and mercy
+- **Artifacts:** the ark of the covenant, the tabernacle and temple, the
+  Dead Sea Scrolls, the tablets of the law, the cross
+
+Suggested story and topic paths:
+
+1. The Whole Story
+2. The Christmas Story
+3. Jesus in the Old Testament
+4. The Life of Jesus
+5. Paul's Journeys
+6. The Line of David
+7. Easter Week
+8. The Psalms for life
+9. Prophets in a minute
+10. Women of the Bible
+11. Parables
+12. The Exodus
+
+Suggested Beyond paths (How We Got the Bible is already one):
+
+- Second Temple Judaism
+- The early church to 500
+- The Bible in translation
+- Archaeology and the Bible
+- How Jews read the Bible
+- The Bible in art
+- Canons compared
+
+## Scale and method
+
+The writing comes to about 700 key ideas, about 3,600 chapter questions, 40
+or more paths and about 200 glossary entries. That takes weeks of steady
+drafting. The method is the hydrate-book procedure
+(docs/plans/hydrate-book.md), one book at a time, in story order, each a
+commit:
+
+1. Read the book's chapters from data/bible.
+2. Write the book card with context and arcs.
+3. Write the deck of ideas with verbatim quotes, and each idea's quiz.
+4. Write the chapter quizzes.
+5. Add the new people, places and objects to the glossary.
+6. Add the book's sources, each one fetched and checked.
+
+The validators must pass.
+
+Paths, map places and Beyond paths come between books, as the books they
+draw on land.
+
+Research uses no more than 2 sub-agents at a time (Rob).
 
 ## Not in the MVP (after feedback)
 
@@ -70,31 +105,16 @@ discussed and revised.
 - Sponsors and Ko-fi
 - The installable or mobile app
 - Recorded audio
-- New AI art
-- World history and church history (M5)
+- New AI art (the art-needed log keeps growing)
+- World history and church history beyond the Beyond paths (M5)
 - Culture and music (M6)
-- More Atlas layers
-- Writing the remaining books in full: they open, but only to About
 
 ## Needs Rob
 
-- The Vercel project and the DNS record for myrtle.tinyforestlabs.com.
+- The Vercel project and DNS for myrtle.tinyforestlabs.com.
 - Check that the mailbox myrtle-feedback@tinyforestlabs.com exists.
-- Any spend: the quiz checker (about $8.50), and art.
-
-## Order of work
-
-1. Exodus, then Whole Story sessions for the Exodus and the law.
-2. Joshua, Judges, then 1 and 2 Samuel, with their sessions. Ruth joins the
-   path here.
-3. Psalms, Isaiah and Daniel, then the exile and return sessions.
-4. Matthew, Luke and John, filled out, with the Gospel sessions.
-5. Acts, Romans and Revelation, with the closing sessions. Romans joins the
-   path.
-6. How We Got the Bible, eras III to VI.
-7. Every book opens: About spreads for the other 49 books.
-8. The quality pass: axe, Lighthouse, phone, credits.
-9. Small UX items as they come up. The Bible side panel in quizzes is the
-   first.
+- Spend: the quiz checker, now about 3 cents a question, so about $110 for
+  3,600 questions, and art.
+- Whether item 3 means what I took it to mean.
 
 Progress is tracked at the top of docs/PROGRESS.md.
