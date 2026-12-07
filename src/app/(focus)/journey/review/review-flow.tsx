@@ -258,20 +258,16 @@ export function MilestoneReview({
     );
   }
 
-  const following =
-    milestone.kind === "station"
-      ? data.stations[data.stations.findIndex((s) => s.id === milestone.of) + 1]
-      : undefined;
   return (
     <Intro overline="Milestone review" title={reason}>
       <p>
-        A few questions on the cards you&apos;ve collected.
-        {following && ` Passing it opens the road to ${following.place}.`}
+        A few questions you&apos;ve answered before, asked again, from the ideas
+        behind your cards.
       </p>
       <p className="mt-3 text-ink-muted">
-        Four in five right opens the way. If some don&apos;t come to mind yet,
-        you&apos;ll look over those cards together and can try a fresh set
-        straight away, as often as you like.
+        Nothing rides on it: your level is yours already. If some don&apos;t
+        come to mind yet, you&apos;ll look over those cards together and can try
+        a fresh set straight away, as often as you like.
       </p>
       <Button className="mt-6" onClick={() => start(milestone)}>
         Begin the review
@@ -592,19 +588,7 @@ function ResultStep({
                 ? "Every one right."
                 : "Well remembered."}
             </p>
-            {station ? (
-              <p className="mt-2 font-reading text-xl">
-                The road to {station.place} is open. You travel on as a{" "}
-                {station.traveler}.
-              </p>
-            ) : result.ahead ? (
-              <p className="mt-2">
-                The way to {result.ahead.station.place} is clear.{" "}
-                {result.ahead.toNext} XP more and you&apos;re there.
-              </p>
-            ) : (
-              <p className="mt-2">Your cards are stronger for it.</p>
-            )}
+            <p className="mt-2">Your cards are stronger for it.</p>
           </div>
         </div>
       </div>

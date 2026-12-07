@@ -235,30 +235,10 @@ export function journeySummary<
   today: Day,
 ) {
   const base = summarize(state, catalog, stations, awards, today);
-  const byXp = base.station;
-  let station: StationPosition<S> | null = byXp;
-  let waiting = false;
-  if (byXp) {
-    const index = gatedStationIndex(state, catalog, stations);
-    const next = stations[index + 1] ?? null;
-    waiting = index < byXp.index || (!!next && base.xp.total >= next.xp);
-    station = {
-      index,
-      current: stations[index],
-      next,
-      toNext: next ? Math.max(0, next.xp - base.xp.total) : 0,
-      along: next
-        ? Math.min(
-            100,
-            Math.floor(
-              ((base.xp.total - stations[index].xp) /
-                (next.xp - stations[index].xp)) *
-                100,
-            ),
-          )
-        : 100,
-    };
-  }
+  // Levels follow XP alone (Rob, 2026-12-06): reviews are offered at
+  // natural points or when the reader asks, never as a lock.
+  const station: StationPosition<S> | null = base.station;
+  const waiting = false;
   const collected = collectedCards(state, catalog);
   return {
     ...base,

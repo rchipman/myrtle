@@ -79,7 +79,7 @@ export function JourneyBadge({
         aria-expanded={open}
         aria-label={
           s
-            ? `${JOURNEY.label}: ${s.traveler}, level ${s.order}, ${j.xp.total} XP${j.waiting ? ". A card review opens the next level" : next ? `, ${j.station!.toNext} XP to the next level` : ""}. Menu`
+            ? `${JOURNEY.label}: ${s.traveler}, level ${s.order}, ${j.xp.total} XP${next ? `, ${j.station!.toNext} XP to the next level` : ""}. Menu`
             : `${JOURNEY.label} menu`
         }
         className={cn(
@@ -95,10 +95,6 @@ export function JourneyBadge({
           style={{ width: ring, height: ring }}
         >
           {s ? <XpRing size={ring} stroke={stroke} along={along} /> : null}
-          {j?.waiting ? (
-            // XP is there, a review opens the next level: a gilt dot says so.
-            <span className="absolute -top-0.5 -right-0.5 z-10 size-2.5 rounded-full border-2 border-surface-raised bg-gilt" />
-          ) : null}
           <span
             className="flex rounded-full"
             style={{ width: size, height: size }}

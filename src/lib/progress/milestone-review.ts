@@ -199,19 +199,18 @@ export function buildReview({
       explanation: `That's the verse on the card “${card.title}”, ${card.verse.refLabel}.`,
     };
   };
-  const kinds: ReviewItem["kind"][] = ["verse", "summary", "question"];
-  for (let round = 0; round < kinds.length && items.length < size; round++) {
+  // The quiz questions the reader has already answered, asked again (Rob,
+  // 2026-12-06: recycle answered questions rather than quiz the cards
+  // themselves). One per card a round, weakest cards first, until the
+  // sitting is full or the questions run out.
+  const most = Math.max(0, ...collected.map((c) => c.questions.length));
+  for (let round = 0; round < most && items.length < size; round++) {
     for (const card of order) {
       if (items.length >= size) break;
-      const start = Math.floor(rand() * kinds.length);
-      for (let k = 0; k < kinds.length; k++) {
-        const kind = kinds[(start + k + round) % kinds.length];
-        const item = make(card, kind);
-        if (!item) continue;
-        used.add(item.key);
-        items.push(item);
-        break;
-      }
+      const item = make(card, "question");
+      if (!item) continue;
+      used.add(item.key);
+      items.push(item);
     }
   }
   return items;

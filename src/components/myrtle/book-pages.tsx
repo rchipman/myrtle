@@ -109,11 +109,24 @@ export function BookPages({
                 {pages[leaving].spread}
               </div>
             )}
+          {leaving !== null && pages[at].cover && (
+            // Closing: the open spread slides back under the cover as it
+            // swings shut (globals.css, book-closing).
+            <div
+              key={`closing-${leaving}`}
+              aria-hidden
+              inert
+              className="book-leaving book-closing"
+            >
+              {pages[leaving].spread}
+            </div>
+          )}
           <div
             key={at}
             className={cn(
               "relative z-1 flex min-h-0 flex-1 flex-col",
               turn && `book-turn-${turn}`,
+              leaving !== null && pages[leaving].cover && "book-opening",
             )}
           >
             {pages[at].cover ? (

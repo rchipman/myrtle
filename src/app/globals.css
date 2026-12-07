@@ -765,8 +765,8 @@ html .tr-pair[data-pick="KJV"] [data-tr="BSB"] {
    the page that stays put, and over it, showing the leaf that turns. The
    leaf lifts at the fold carrying its own text and stands upright; the new
    page carries on from there and lands, its text already on it. Forward the
-   right page turns over to the left; back the reverse. Opening the cover, the
-   cover swings away on its spine. Phones (pages stacked) and reduced motion
+   right page turns over to the left; back the reverse. Opening and closing,
+   the cover swings on its spine. Phones (pages stacked) and reduced motion
    just fade. */
 .book-leaving {
   display: none;
@@ -848,9 +848,45 @@ html .tr-pair[data-pick="KJV"] [data-tr="BSB"] {
     transform-origin: right center;
     animation: book-lift-back 330ms cubic-bezier(0.5, 0, 0.8, 0.4) both;
   }
+  /* Opening (Rob, 2026-12-06: the cover is half the size and opens like a
+     book, sliding over to the centre): the closed book sits centred, its
+     cover one page wide. The cover swings over on its spine while the whole
+     book slides right until the spine is at the centre; past upright the
+     first left page carries on down from the fold. */
   .book-leaving-over .book-cover {
     transform-origin: left center;
-    animation: book-cover-away 520ms cubic-bezier(0.45, 0, 0.7, 0.4) both;
+    backface-visibility: hidden;
+    animation: book-cover-open 700ms cubic-bezier(0.45, 0, 0.4, 1) both;
+  }
+  .book-opening .book-spread {
+    background: transparent;
+    border-color: transparent;
+    box-shadow: none;
+    animation: book-open-slide 700ms cubic-bezier(0.45, 0, 0.4, 1) both;
+  }
+  .book-opening .book-page-left {
+    transform-origin: right center;
+    animation: book-land-forward 330ms cubic-bezier(0.2, 0.6, 0.3, 1) 350ms both;
+  }
+  /* Closing, the same in reverse: the left page lifts at the fold and the
+     spread slides back to centre while the cover swings down over it. */
+  .book-closing {
+    z-index: 0;
+  }
+  .book-closing .book-spread {
+    background: transparent;
+    border-color: transparent;
+    box-shadow: none;
+    animation: book-close-slide 700ms cubic-bezier(0.45, 0, 0.4, 1) both;
+  }
+  .book-closing .book-page-left {
+    transform-origin: right center;
+    animation: book-lift-back 350ms cubic-bezier(0.5, 0, 0.8, 0.4) both;
+  }
+  .book-stack:has(> .book-closing) .book-cover {
+    transform-origin: left center;
+    backface-visibility: hidden;
+    animation: book-cover-close 700ms cubic-bezier(0.45, 0, 0.4, 1) both;
   }
 }
 @keyframes book-lift-forward {
@@ -877,12 +913,26 @@ html .tr-pair[data-pick="KJV"] [data-tr="BSB"] {
     filter: brightness(0.82);
   }
 }
-/* Away from the reader, so it never swings over the bars. */
-@keyframes book-cover-away {
+@keyframes book-cover-open {
   to {
-    transform: rotateY(75deg);
+    transform: translateX(50%) rotateY(-180deg);
     filter: brightness(0.7);
-    opacity: 0;
+  }
+}
+@keyframes book-cover-close {
+  from {
+    transform: translateX(50%) rotateY(-180deg);
+    filter: brightness(0.7);
+  }
+}
+@keyframes book-close-slide {
+  to {
+    transform: translateX(-25%);
+  }
+}
+@keyframes book-open-slide {
+  from {
+    transform: translateX(-25%);
   }
 }
 
@@ -900,6 +950,13 @@ html .tr-pair[data-pick="KJV"] [data-tr="BSB"] {
   box-shadow:
     var(--shadow-raised),
     inset 0.5rem 0 0.75rem -0.5rem rgb(0 0 0 / 0.35);
+}
+/* Closed, the book is one page wide, centred where the spread will be. */
+@media (min-width: 48rem) {
+  .book-cover {
+    width: 50%;
+    margin-inline: auto;
+  }
 }
 .book-cover-plate {
   position: relative;

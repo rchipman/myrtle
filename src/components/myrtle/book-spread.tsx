@@ -55,7 +55,7 @@ export function BookCover({ book }: { book: OpenBook }) {
         <p className="type-ui-overline text-ink-muted">{book.genre}</p>
         <h1
           id="book-title"
-          className="mt-(--space-2) type-headline-l text-5xl! leading-none! text-ink md:text-7xl!"
+          className="mt-(--space-2) type-headline-l text-5xl! leading-none! text-ink md:text-6xl!"
         >
           {book.title}
         </h1>

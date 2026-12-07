@@ -17,7 +17,7 @@ import {
   journeySummary,
   pendingMilestones,
 } from "./milestones";
-import { XP, xpBreakdown, type Catalog } from "./rules";
+import { XP, stationFor, xpBreakdown, type Catalog } from "./rules";
 
 const T0 = Date.UTC(2026, 11, 1, 12);
 const MIN = 60_000;
@@ -236,11 +236,13 @@ describe("milestone gates", () => {
     expect(xpBreakdown(s, catalog).milestones).toBe(XP.milestone);
   });
 
-  it("the summary says when a review stands between the reader and the next station", () => {
+  it("levels follow XP alone: an open review never holds the reader back", () => {
     const s = state({ answers: collectN(12) });
     const j = journeySummary(s, catalog, stations, [], localDay(T0));
-    expect(j.station?.current.id).toBe("ur");
-    expect(j.waiting).toBe(true);
+    expect(j.station?.index).toBe(
+      stationFor(xpBreakdown(s, catalog).total, stations)!.index,
+    );
+    expect(j.waiting).toBe(false);
     expect(j.collectedCount).toBe(12);
     expect(j.cardsTotal).toBe(12);
     expect(j.canReview).toBe(true);
@@ -318,7 +320,7 @@ describe("building a review", () => {
     expect(c).not.toEqual(a);
   });
 
-  it("makes 5–8 distinct items with valid answers, even from 3 cards", () => {
+  it("asks answered quiz questions again: up to 8 distinct, valid items", () => {
     for (const n of [3, 6, 12]) {
       const items = buildReview({
         collected: all.slice(0, n),
@@ -326,7 +328,11 @@ describe("building a review", () => {
         weakness: new Map(),
         seed: `s${n}`,
       });
-      expect(items.length).toBeGreaterThanOrEqual(5);
+      const questions = all
+        .slice(0, n)
+        .reduce((k, c) => k + c.questions.length, 0);
+      expect(items.length).toBe(Math.min(8, questions));
+      expect(items.every((i) => i.kind === "question")).toBe(true);
       expect(items.length).toBeLessThanOrEqual(8);
       expect(new Set(items.map((i) => i.key)).size).toBe(items.length);
       for (const it of items) {
