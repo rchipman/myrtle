@@ -7,7 +7,7 @@
       "from": [1, 25],
       "to": [1, 152],
       "text": "“Truly I tell you, there are some standing here who will not taste death before they see the kingdom of God arrive with power.”",
-      "checked": false,
+      "checked": true,
       "who": "jesus"
     },
     {
@@ -15,7 +15,7 @@
       "from": [5, 21],
       "to": [5, 136],
       "text": "“Rabbi, it is good for us to be here. Let us put up three shelters—one for You, one for Moses, and one for Elijah.”",
-      "checked": false,
+      "checked": true,
       "who": "peter"
     },
     {
@@ -23,42 +23,49 @@
       "from": [7, 75],
       "to": [7, 115],
       "text": "“This is My beloved Son. Listen to Him!”",
-      "checked": false
+      "checked": true,
+      "who": "lord",
+      "note": "The voice from the cloud, taken as God the Father speaking."
     },
     {
       "id": "q4",
       "from": [11, 22],
       "to": [11, 75],
       "text": "“Why do the scribes say that Elijah must come first?”",
-      "checked": false
+      "checked": true,
+      "label": "Peter, James and John"
     },
     {
       "id": "q5",
       "from": [12, 12],
       "to": [13, 125],
       "text": "“Elijah does indeed come first, and he restores all things. Why then is it written that the Son of Man must suffer many things and be rejected? But I tell you that Elijah has indeed come, and they have done to him whatever they wished, just as it is written about him.”",
-      "checked": false
+      "checked": true,
+      "who": "jesus"
     },
     {
       "id": "q6",
       "from": [16, 0],
       "to": [16, 35],
       "text": "“What are you disputing with them?”",
-      "checked": false
+      "checked": true,
+      "who": "jesus"
     },
     {
       "id": "q7",
       "from": [17, 30],
       "to": [18, 176],
       "text": "“Teacher, I brought You my son, who has a spirit that makes him mute. Whenever it seizes him, it throws him to the ground. He foams at the mouth, gnashes his teeth, and becomes rigid. I asked Your disciples to drive it out, but they were unable.”",
-      "checked": false
+      "checked": true,
+      "label": "the boy's father",
+      "note": "Introduced as \"someone in the crowd\"; vv. 21–24 show he is the boy's father."
     },
     {
       "id": "q8",
       "from": [19, 0],
       "to": [19, 27],
       "text": "“O unbelieving generation!”",
-      "checked": false,
+      "checked": true,
       "who": "jesus"
     },
     {
@@ -66,7 +73,7 @@
       "from": [19, 43],
       "to": [19, 131],
       "text": "“How long must I remain with you? How long must I put up with you? Bring the boy to Me.”",
-      "checked": false,
+      "checked": true,
       "who": "jesus"
     },
     {
@@ -74,7 +81,7 @@
       "from": [21, 30],
       "to": [21, 64],
       "text": "“How long has this been with him?”",
-      "checked": false,
+      "checked": true,
       "who": "jesus"
     },
     {
@@ -82,70 +89,79 @@
       "from": [21, 65],
       "to": [21, 82],
       "text": "“From childhood,”",
-      "checked": false
+      "checked": true,
+      "label": "the boy's father"
     },
     {
       "id": "q12",
       "from": [22, 0],
       "to": [22, 137],
       "text": "“It often throws him into the fire or into the water, trying to kill him. But if You can do anything, have compassion on us and help us.”",
-      "checked": false
+      "checked": true,
+      "label": "the boy's father"
     },
     {
       "id": "q13",
       "from": [23, 0],
       "to": [23, 13],
       "text": "“If You can?”",
-      "checked": false
+      "checked": true,
+      "who": "jesus"
     },
     {
       "id": "q14",
       "from": [23, 28],
       "to": [23, 74],
       "text": "“All things are possible to him who believes!”",
-      "checked": false
+      "checked": true,
+      "who": "jesus"
     },
     {
       "id": "q15",
       "from": [24, 40],
       "to": [24, 73],
       "text": "“I do believe; help my unbelief!”",
-      "checked": false
+      "checked": true,
+      "label": "the boy's father"
     },
     {
       "id": "q16",
       "from": [25, 77],
       "to": [25, 104],
       "text": "“You deaf and mute spirit,”",
-      "checked": false
+      "checked": true,
+      "who": "jesus"
     },
     {
       "id": "q17",
       "from": [25, 114],
       "to": [25, 168],
       "text": "“I command you to come out and never enter him again.”",
-      "checked": false
+      "checked": true,
+      "who": "jesus"
     },
     {
       "id": "q18",
       "from": [26, 116],
       "to": [26, 129],
       "text": "“He is dead.”",
-      "checked": false
+      "checked": true,
+      "label": "many in the crowd"
     },
     {
       "id": "q19",
       "from": [28, 72],
       "to": [28, 103],
       "text": "“Why couldn’t we drive it out?”",
-      "checked": false
+      "checked": true,
+      "label": "the disciples"
     },
     {
       "id": "q20",
       "from": [29, 16],
       "to": [29, 62],
       "text": "“This kind cannot come out, except by prayer.”",
-      "checked": false,
+      "checked": true,
       "who": "jesus"
     },
     {
@@ -153,21 +169,23 @@
       "from": [31, 53],
       "to": [31, 165],
       "text": "“The Son of Man will be delivered into the hands of men. They will kill Him, and after three days He will rise.”",
-      "checked": false
+      "checked": true,
+      "who": "jesus"
     },
     {
       "id": "q22",
       "from": [33, 74],
       "to": [33, 112],
       "text": "“What were you discussing on the way?”",
-      "checked": false
+      "checked": true,
+      "who": "jesus"
     },
     {
       "id": "q23",
       "from": [35, 48],
       "to": [35, 129],
       "text": "“If anyone wants to be first, he must be the last of all and the servant of all.”",
-      "checked": false,
+      "checked": true,
       "who": "jesus"
     },
     {
@@ -175,14 +193,15 @@
       "from": [37, 0],
       "to": [37, 142],
       "text": "“Whoever welcomes one of these little children in My name welcomes Me, and whoever welcomes Me welcomes not only Me, but the One who sent Me.”",
-      "checked": false
+      "checked": true,
+      "who": "jesus"
     },
     {
       "id": "q25",
       "from": [38, 18],
       "to": [38, 141],
       "text": "“Teacher, we saw someone else driving out demons in Your name, and we tried to stop him, because he does not accompany us.”",
-      "checked": false,
+      "checked": true,
       "who": "john-matt-4-21"
     },
     {
@@ -190,7 +209,7 @@
       "from": [39, 0],
       "to": [39, 18],
       "text": "“Do not stop him,”",
-      "checked": false,
+      "checked": true,
       "who": "jesus"
     },
     {
@@ -198,7 +217,7 @@
       "from": [39, 34],
       "to": [50, 143],
       "text": "“For no one who performs a miracle in My name can turn around and speak evil of Me. For whoever is not against us is for us. Indeed, if anyone gives you even a cup of water because you bear the name of Christ, truly I tell you, he will never lose his reward. But if anyone causes one of these little ones who believe in Me to stumble, it would be better for him to have a large millstone hung around his neck and to be thrown into the sea. If your hand causes you to sin, cut it off. It is better for you to enter life crippled than to have two hands and go into hell, into the unquenchable fire.  If your foot causes you to sin, cut it off. It is better for you to enter life lame than to have two feet and be thrown into hell.  And if your eye causes you to sin, pluck it out. It is better for you to enter the kingdom of God with one eye than to have two eyes and be thrown into hell, where ‘their worm never dies, and the fire is never quenched.’ For everyone will be salted with fire. Salt is good, but if the salt loses its saltiness, with what will you season it? Have salt among yourselves, and be at peace with one another.”",
-      "checked": false,
+      "checked": true,
       "who": "jesus"
     },
     {
@@ -206,8 +225,10 @@
       "from": [48, 6],
       "to": [48, 62],
       "text": "‘their worm never dies, and the fire is never quenched.’",
-      "checked": false,
-      "within": "q27"
+      "checked": true,
+      "within": "q27",
+      "who": "lord",
+      "note": "Isaiah 66:24, the close of the LORD's oracle; Jesus quotes it without a citation."
     }
   ]
 }

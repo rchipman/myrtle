@@ -7,7 +7,7 @@
       "from": [3, 51],
       "to": [3, 71],
       "text": "“Stand up among us.”",
-      "checked": false,
+      "checked": true,
       "who": "jesus"
     },
     {
@@ -15,56 +15,64 @@
       "from": [4, 19],
       "to": [4, 109],
       "text": "“Which is lawful on the Sabbath: to do good or to do evil, to save life or to destroy it?”",
-      "checked": false
+      "checked": true,
+      "who": "jesus"
     },
     {
       "id": "q3",
       "from": [5, 103],
       "to": [5, 127],
       "text": "“Stretch out your hand.”",
-      "checked": false
+      "checked": true,
+      "who": "jesus"
     },
     {
       "id": "q4",
       "from": [11, 79],
       "to": [11, 104],
       "text": "“You are the Son of God!”",
-      "checked": false
+      "checked": true,
+      "label": "the unclean spirits"
     },
     {
       "id": "q5",
       "from": [17, 76],
       "to": [17, 93],
       "text": "“Sons of Thunder”",
-      "checked": false
+      "checked": true,
+      "label": "the narrator",
+      "note": "Mark's translation of the name Boanerges, not spoken words."
     },
     {
       "id": "q6",
       "from": [21, 80],
       "to": [21, 104],
       "text": "“He is out of His mind.”",
-      "checked": false
+      "checked": true,
+      "label": "His family"
     },
     {
       "id": "q7",
       "from": [22, 62],
       "to": [22, 93],
       "text": "“He is possessed by Beelzebul,”",
-      "checked": false
+      "checked": true,
+      "label": "the scribes from Jerusalem"
     },
     {
       "id": "q8",
       "from": [22, 99],
       "to": [22, 150],
       "text": "“By the prince of the demons He drives out demons.”",
-      "checked": false
+      "checked": true,
+      "label": "the scribes from Jerusalem"
     },
     {
       "id": "q9",
       "from": [23, 70],
       "to": [29, 100],
       "text": "“How can Satan drive out Satan? If a kingdom is divided against itself, it cannot stand. If a house is divided against itself, it cannot stand. And if Satan is divided and rises against himself, he cannot stand; his end has come. Indeed, no one can enter a strong man’s house to steal his possessions unless he first ties up the strong man. Then he can plunder his house. Truly I tell you, the sons of men will be forgiven all sins and blasphemies, as many as they utter. But whoever blasphemes against the Holy Spirit will never be forgiven; he is guilty of eternal sin.”",
-      "checked": false,
+      "checked": true,
       "who": "jesus"
     },
     {
@@ -72,28 +80,31 @@
       "from": [30, 52],
       "to": [30, 79],
       "text": "“He has an unclean spirit.”",
-      "checked": false
+      "checked": true,
+      "label": "the scribes from Jerusalem"
     },
     {
       "id": "q11",
       "from": [32, 36],
       "to": [32, 43],
       "text": "“Look,”",
-      "checked": false
+      "checked": true,
+      "label": "someone in the crowd"
     },
     {
       "id": "q12",
       "from": [32, 57],
       "to": [32, 112],
       "text": "“Your mother and brothers are outside, asking for You.”",
-      "checked": false
+      "checked": true,
+      "label": "someone in the crowd"
     },
     {
       "id": "q13",
       "from": [33, 19],
       "to": [33, 55],
       "text": "“Who are My mother and My brothers?”",
-      "checked": false,
+      "checked": true,
       "who": "jesus"
     },
     {
@@ -101,7 +112,8 @@
       "from": [34, 57],
       "to": [35, 70],
       "text": "“Here are My mother and My brothers! For whoever does the will of God is My brother and sister and mother.”",
-      "checked": false
+      "checked": true,
+      "who": "jesus"
     }
   ]
 }

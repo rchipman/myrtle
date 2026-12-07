@@ -7,79 +7,92 @@
       "from": [5, 54],
       "to": [5, 84],
       "text": "“Son, your sins are forgiven.”",
-      "checked": false
+      "checked": true,
+      "who": "jesus"
     },
     {
       "id": "q2",
       "from": [7, 0],
       "to": [7, 91],
       "text": "“Why does this man speak like this? He is blaspheming! Who can forgive sins but God alone?”",
-      "checked": false
+      "checked": true,
+      "label": "the scribes",
+      "note": "Spoken only in their hearts."
     },
     {
       "id": "q3",
       "from": [8, 85],
       "to": [8, 136],
       "text": "“Why are you thinking these things in your hearts?”",
-      "checked": false
+      "checked": true,
+      "who": "jesus"
     },
     {
       "id": "q4",
       "from": [9, 0],
       "to": [10, 87],
       "text": "“Which is easier: to say to a paralytic, ‘Your sins are forgiven,’ or to say, ‘Get up, pick up your mat, and walk’? But so that you may know that the Son of Man has authority on earth to forgive sins...”",
-      "checked": false
+      "checked": true,
+      "who": "jesus"
     },
     {
       "id": "q5",
       "from": [9, 41],
       "to": [9, 66],
       "text": "‘Your sins are forgiven,’",
-      "checked": false,
-      "within": "q4"
+      "checked": true,
+      "within": "q4",
+      "who": "jesus",
+      "note": "Hypothetical speech in Jesus's question; he speaks these words himself in v. 5."
     },
     {
       "id": "q6",
       "from": [9, 78],
       "to": [9, 114],
       "text": "‘Get up, pick up your mat, and walk’",
-      "checked": false,
-      "within": "q4"
+      "checked": true,
+      "within": "q4",
+      "who": "jesus",
+      "note": "Hypothetical speech in Jesus's question; he speaks these words himself in v. 11."
     },
     {
       "id": "q7",
       "from": [11, 0],
       "to": [11, 52],
       "text": "“I tell you, get up, pick up your mat, and go home.”",
-      "checked": false
+      "checked": true,
+      "who": "jesus"
     },
     {
       "id": "q8",
       "from": [12, 152],
       "to": [12, 192],
       "text": "“We have never seen anything like this!”",
-      "checked": false
+      "checked": true,
+      "label": "the crowd"
     },
     {
       "id": "q9",
       "from": [14, 79],
       "to": [14, 91],
       "text": "“Follow Me,”",
-      "checked": false
+      "checked": true,
+      "who": "jesus"
     },
     {
       "id": "q10",
       "from": [16, 98],
       "to": [16, 148],
       "text": "“Why does He eat with tax collectors and sinners?”",
-      "checked": false
+      "checked": true,
+      "label": "the scribes who were Pharisees"
     },
     {
       "id": "q11",
       "from": [17, 34],
       "to": [17, 142],
       "text": "“It is not the healthy who need a doctor, but the sick. I have not come to call the righteous, but sinners.”",
-      "checked": false,
+      "checked": true,
       "who": "jesus"
     },
     {
@@ -87,14 +100,15 @@
       "from": [18, 94],
       "to": [18, 175],
       "text": "“Why don’t Your disciples fast like John’s disciples and those of the Pharisees?”",
-      "checked": false
+      "checked": true,
+      "label": "some people"
     },
     {
       "id": "q13",
       "from": [19, 15],
       "to": [22, 189],
       "text": "“How can the guests of the bridegroom fast while He is with them? As long as He is with them, they cannot fast. But the time will come when the bridegroom will be taken from them; then they will fast. No one sews a patch of unshrunk cloth on an old garment. If he does, the new piece will pull away from the old, and a worse tear will result. And no one pours new wine into old wineskins. If he does, the wine will burst the skins, and both the wine and the wineskins will be ruined. Instead, new wine is poured into new wineskins.”",
-      "checked": false,
+      "checked": true,
       "who": "jesus"
     },
     {
@@ -102,14 +116,15 @@
       "from": [24, 30],
       "to": [24, 89],
       "text": "“Look, why are they doing what is unlawful on the Sabbath?”",
-      "checked": false
+      "checked": true,
+      "label": "the Pharisees"
     },
     {
       "id": "q15",
       "from": [25, 15],
       "to": [26, 182],
       "text": "“Have you never read what David did when he and his companions were hungry and in need? During the high priesthood of Abiathar, he entered the house of God and ate the consecrated bread, which was lawful only for the priests. And he gave some to his companions as well.”",
-      "checked": false,
+      "checked": true,
       "who": "jesus"
     },
     {
@@ -117,7 +132,7 @@
       "from": [27, 21],
       "to": [28, 55],
       "text": "“The Sabbath was made for man, not man for the Sabbath. Therefore, the Son of Man is Lord even of the Sabbath.”",
-      "checked": false,
+      "checked": true,
       "who": "jesus"
     }
   ]

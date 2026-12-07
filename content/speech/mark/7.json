@@ -7,14 +7,15 @@
       "from": [5, 47],
       "to": [5, 159],
       "text": "“Why do Your disciples not walk according to the tradition of the elders? Instead, they eat with defiled hands.”",
-      "checked": false
+      "checked": true,
+      "label": "the Pharisees and scribes"
     },
     {
       "id": "q2",
       "from": [6, 21],
       "to": [8, 74],
       "text": "“Isaiah prophesied correctly about you hypocrites, as it is written: ‘These people honor Me with their lips, but their hearts are far from Me. They worship Me in vain; they teach as doctrine the precepts of men.’ You have disregarded the commandment of God to keep the tradition of men.”",
-      "checked": false,
+      "checked": true,
       "who": "jesus"
     },
     {
@@ -22,104 +23,119 @@
       "from": [6, 90],
       "to": [7, 69],
       "text": "‘These people honor Me with their lips, but their hearts are far from Me. They worship Me in vain; they teach as doctrine the precepts of men.’",
-      "checked": false,
-      "within": "q2"
+      "checked": true,
+      "within": "q2",
+      "who": "lord",
+      "note": "Isaiah 29:13, God speaking through the prophet."
     },
     {
       "id": "q4",
       "from": [9, 19],
       "to": [13, 108],
       "text": "“You neatly set aside the command of God to maintain your own tradition. For Moses said, ‘Honor your father and your mother’ and ‘Anyone who curses his father or mother must be put to death.’ But you say that if a man says to his father or mother, ‘Whatever you would have received from me is Corban’ (that is, a gift devoted to God), he is no longer permitted to do anything for his father or mother. Thus you nullify the word of God by the tradition you have handed down. And you do so in many such matters.”",
-      "checked": false
+      "checked": true,
+      "who": "jesus"
     },
     {
       "id": "q5",
       "from": [10, 16],
       "to": [10, 51],
       "text": "‘Honor your father and your mother’",
-      "checked": false,
+      "checked": true,
       "within": "q4",
-      "who": "moses"
+      "who": "moses",
+      "note": "Exodus 20:12 and Deuteronomy 5:16, cited as Moses's words."
     },
     {
       "id": "q6",
       "from": [10, 56],
       "to": [10, 118],
       "text": "‘Anyone who curses his father or mother must be put to death.’",
-      "checked": false,
+      "checked": true,
       "within": "q4",
-      "who": "moses"
+      "who": "moses",
+      "note": "Exodus 21:17, cited as Moses's words."
     },
     {
       "id": "q7",
       "from": [11, 56],
       "to": [11, 108],
       "text": "‘Whatever you would have received from me is Corban’",
-      "checked": false,
-      "within": "q4"
+      "checked": true,
+      "within": "q4",
+      "label": "a son",
+      "note": "Hypothetical speech in Jesus's example of the Corban vow."
     },
     {
       "id": "q8",
       "from": [14, 51],
       "to": [15, 125],
       "text": "“All of you, listen to Me and understand: Nothing that enters a man from the outside can defile him; but the things that come out of a man, these are what defile him.”",
-      "checked": false
+      "checked": true,
+      "who": "jesus"
     },
     {
       "id": "q9",
       "from": [18, 0],
       "to": [18, 24],
       "text": "“Are you still so dull?”",
-      "checked": false
+      "checked": true,
+      "who": "jesus"
     },
     {
       "id": "q10",
       "from": [18, 35],
       "to": [19, 90],
       "text": "“Do you not understand? Nothing that enters a man from the outside can defile him, because it does not enter his heart, but it goes into the stomach and then is eliminated.”",
-      "checked": false
+      "checked": true,
+      "who": "jesus"
     },
     {
       "id": "q11",
       "from": [20, 14],
       "to": [23, 67],
       "text": "“What comes out of a man, that is what defiles him. For from within the hearts of men come evil thoughts, sexual immorality, theft, murder, adultery, greed, wickedness, deceit, debauchery, envy, slander, arrogance, and foolishness. All these evils come from within, and these are what defile a man.”",
-      "checked": false
+      "checked": true,
+      "who": "jesus"
     },
     {
       "id": "q12",
       "from": [27, 0],
       "to": [27, 41],
       "text": "“First let the children have their fill,”",
-      "checked": false
+      "checked": true,
+      "who": "jesus"
     },
     {
       "id": "q13",
       "from": [27, 51],
       "to": [27, 126],
       "text": "“For it is not right to take the children’s bread and toss it to the dogs.”",
-      "checked": false
+      "checked": true,
+      "who": "jesus"
     },
     {
       "id": "q14",
       "from": [28, 0],
       "to": [28, 12],
       "text": "“Yes, Lord,”",
-      "checked": false
+      "checked": true,
+      "label": "the Syrophoenician woman"
     },
     {
       "id": "q15",
       "from": [28, 26],
       "to": [28, 84],
       "text": "“even the dogs under the table eat the children’s crumbs.”",
-      "checked": false
+      "checked": true,
+      "label": "the Syrophoenician woman"
     },
     {
       "id": "q16",
       "from": [29, 21],
       "to": [29, 92],
       "text": "“Because of this answer, you may go. The demon has left your daughter.”",
-      "checked": false,
+      "checked": true,
       "who": "jesus"
     },
     {
@@ -127,21 +143,25 @@
       "from": [34, 60],
       "to": [34, 72],
       "text": "“Ephphatha!”",
-      "checked": false
+      "checked": true,
+      "who": "jesus"
     },
     {
       "id": "q18",
       "from": [34, 87],
       "to": [34, 99],
       "text": "“Be opened!”",
-      "checked": false
+      "checked": true,
+      "who": "jesus",
+      "note": "Mark's translation of Jesus's Aramaic word."
     },
     {
       "id": "q19",
       "from": [37, 45],
       "to": [37, 123],
       "text": "“He has done all things well! He makes even the deaf hear and the mute speak!”",
-      "checked": false
+      "checked": true,
+      "label": "the people"
     }
   ]
 }

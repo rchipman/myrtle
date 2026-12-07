@@ -7,73 +7,85 @@
       "from": [1, 47],
       "to": [11, 57],
       "text": "“A man planted a vineyard. He put a wall around it, dug a wine vat, and built a watchtower. Then he rented it out to some tenants and went away on a journey. At harvest time, he sent a servant to the tenants to collect his share of the fruit of the vineyard. But they seized the servant, beat him, and sent him away empty-handed. Then he sent them another servant, and they struck him over the head and treated him shamefully. He sent still another, and this one they killed. He sent many others; some they beat and others they killed. Finally, having one beloved son, he sent him to them. ‘They will respect my son,’ he said. But the tenants said to one another, ‘This is the heir. Come, let us kill him, and the inheritance will be ours.’ So they seized the son, killed him, and threw him out of the vineyard. What then will the owner of the vineyard do? He will come and kill those tenants and give the vineyard to others. Have you never read this Scripture: ‘The stone the builders rejected has become the cornerstone. This is from the Lord, and it is marvelous in our eyes’?”",
-      "checked": false
+      "checked": true,
+      "who": "jesus"
     },
     {
       "id": "q2",
       "from": [6, 54],
       "to": [6, 81],
       "text": "‘They will respect my son,’",
-      "checked": false,
-      "within": "q1"
+      "checked": true,
+      "within": "q1",
+      "label": "the vineyard owner",
+      "note": "A character in Jesus's parable."
     },
     {
       "id": "q3",
       "from": [7, 37],
       "to": [7, 113],
       "text": "‘This is the heir. Come, let us kill him, and the inheritance will be ours.’",
-      "checked": false,
-      "within": "q1"
+      "checked": true,
+      "within": "q1",
+      "label": "the tenants",
+      "note": "Characters in Jesus's parable."
     },
     {
       "id": "q4",
       "from": [10, 36],
       "to": [11, 55],
       "text": "‘The stone the builders rejected has become the cornerstone. This is from the Lord, and it is marvelous in our eyes’",
-      "checked": false,
-      "within": "q1"
+      "checked": true,
+      "within": "q1",
+      "label": "the psalmist",
+      "note": "Psalm 118:22–23."
     },
     {
       "id": "q5",
       "from": [14, 0],
       "to": [14, 10],
       "text": "“Teacher,”",
-      "checked": false
+      "checked": true,
+      "label": "the Pharisees and Herodians"
     },
     {
       "id": "q6",
       "from": [14, 22],
       "to": [14, 231],
       "text": "“we know that You are honest and seek favor from no one. Indeed, You are impartial and teach the way of God in accordance with the truth. Is it lawful to pay taxes to Caesar or not? Should we pay them or not?”",
-      "checked": false
+      "checked": true,
+      "label": "the Pharisees and Herodians"
     },
     {
       "id": "q7",
       "from": [15, 48],
       "to": [15, 105],
       "text": "“Why are you testing Me? Bring Me a denarius to inspect.”",
-      "checked": false
+      "checked": true,
+      "who": "jesus"
     },
     {
       "id": "q8",
       "from": [16, 39],
       "to": [16, 84],
       "text": "“Whose image is this? And whose inscription?”",
-      "checked": false
+      "checked": true,
+      "who": "jesus"
     },
     {
       "id": "q9",
       "from": [16, 85],
       "to": [16, 96],
       "text": "“Caesar’s,”",
-      "checked": false
+      "checked": true,
+      "label": "the Pharisees and Herodians"
     },
     {
       "id": "q10",
       "from": [17, 22],
       "to": [17, 82],
       "text": "“Give to Caesar what is Caesar’s, and to God what is God’s.”",
-      "checked": false,
+      "checked": true,
       "who": "jesus"
     },
     {
@@ -81,14 +93,15 @@
       "from": [19, 0],
       "to": [23, 86],
       "text": "“Teacher, Moses wrote for us that if a man’s brother dies and leaves a wife but no children, the man is to marry his brother’s widow and raise up offspring for him. Now there were seven brothers. The first one married and died, leaving no children. Then the second one married the widow, but he also died and left no children. And the third did likewise. In this way, none of the seven left any children. And last of all, the woman died. In the resurrection, then, whose wife will she be? For all seven were married to her.”",
-      "checked": false
+      "checked": true,
+      "label": "the Sadducees"
     },
     {
       "id": "q12",
       "from": [24, 20],
       "to": [27, 74],
       "text": "“Aren’t you mistaken, because you do not know the Scriptures or the power of God? When the dead rise, they will neither marry nor be given in marriage. Instead, they will be like the angels in heaven. But concerning the dead rising, have you not read about the burning bush in the Book of Moses, how God told him, ‘I am the God of Abraham, the God of Isaac, and the God of Jacob’? He is not the God of the dead, but of the living. You are badly mistaken!”",
-      "checked": false,
+      "checked": true,
       "who": "jesus"
     },
     {
@@ -96,22 +109,25 @@
       "from": [26, 113],
       "to": [26, 178],
       "text": "‘I am the God of Abraham, the God of Isaac, and the God of Jacob’",
-      "checked": false,
-      "within": "q12"
+      "checked": true,
+      "within": "q12",
+      "who": "lord",
+      "note": "Exodus 3:6, God speaking from the bush."
     },
     {
       "id": "q14",
       "from": [28, 116],
       "to": [28, 165],
       "text": "“Which commandment is the most important of all?”",
-      "checked": false
+      "checked": true,
+      "label": "the scribe"
     },
     {
       "id": "q15",
       "from": [29, 15],
       "to": [31, 98],
       "text": "“This is the most important: ‘Hear, O Israel, the Lord our God, the Lord is One. Love the Lord your God with all your heart and with all your soul and with all your mind and with all your strength.’ The second is this: ‘Love your neighbor as yourself.’ No other commandment is greater than these.”",
-      "checked": false,
+      "checked": true,
       "who": "jesus"
     },
     {
@@ -119,82 +135,97 @@
       "from": [29, 44],
       "to": [30, 117],
       "text": "‘Hear, O Israel, the Lord our God, the Lord is One. Love the Lord your God with all your heart and with all your soul and with all your mind and with all your strength.’",
-      "checked": false,
-      "within": "q15"
+      "checked": true,
+      "within": "q15",
+      "who": "moses",
+      "note": "Deuteronomy 6:4–5, Moses's words to Israel."
     },
     {
       "id": "q17",
       "from": [31, 20],
       "to": [31, 53],
       "text": "‘Love your neighbor as yourself.’",
-      "checked": false,
-      "within": "q15"
+      "checked": true,
+      "within": "q15",
+      "who": "lord",
+      "note": "Leviticus 19:18, part of what the LORD told Moses to say."
     },
     {
       "id": "q18",
       "from": [32, 0],
       "to": [32, 17],
       "text": "“Right, Teacher,”",
-      "checked": false
+      "checked": true,
+      "label": "the scribe"
     },
     {
       "id": "q19",
       "from": [32, 38],
       "to": [33, 199],
       "text": "“You have stated correctly that God is One and there is no other but Him, and to love Him with all your heart and with all your understanding and with all your strength, and to love your neighbor as yourself. This is more important than all burnt offerings and sacrifices.”",
-      "checked": false
+      "checked": true,
+      "label": "the scribe"
     },
     {
       "id": "q20",
       "from": [34, 58],
       "to": [34, 100],
       "text": "“You are not far from the kingdom of God.”",
-      "checked": false
+      "checked": true,
+      "who": "jesus"
     },
     {
       "id": "q21",
       "from": [35, 57],
       "to": [37, 62],
       "text": "“How can the scribes say that the Christ is the Son of David? Speaking by the Holy Spirit, David himself declared: ‘The Lord said to my Lord, “Sit at My right hand until I put Your enemies under Your feet.”’ David himself calls Him ‘Lord.’ So how can He be David’s son?”",
-      "checked": false
+      "checked": true,
+      "who": "jesus"
     },
     {
       "id": "q22",
       "from": [36, 53],
       "to": [36, 145],
       "text": "‘The Lord said to my Lord, “Sit at My right hand until I put Your enemies under Your feet.”’",
-      "checked": false,
-      "within": "q21"
+      "checked": true,
+      "within": "q21",
+      "who": "david",
+      "note": "Psalm 110:1, which Jesus attributes to David."
     },
     {
       "id": "q23",
       "from": [36, 80],
       "to": [36, 144],
       "text": "“Sit at My right hand until I put Your enemies under Your feet.”",
-      "checked": false,
-      "within": "q22"
+      "checked": true,
+      "within": "q22",
+      "who": "lord",
+      "note": "Psalm 110:1; \"the Lord\" here is God speaking to David's Lord."
     },
     {
       "id": "q24",
       "from": [37, 24],
       "to": [37, 31],
       "text": "‘Lord.’",
-      "checked": false,
-      "within": "q21"
+      "checked": true,
+      "within": "q21",
+      "who": "david",
+      "note": "David's word for the Christ in Psalm 110:1."
     },
     {
       "id": "q25",
       "from": [38, 33],
       "to": [40, 119],
       "text": "“Watch out for the scribes. They like to walk around in long robes, to receive greetings in the marketplaces, and to have the chief seats in the synagogues and the places of honor at banquets. They defraud widows of their houses, and for a show make lengthy prayers. These men will receive greater condemnation.”",
-      "checked": false
+      "checked": true,
+      "who": "jesus"
     },
     {
       "id": "q26",
       "from": [43, 44],
       "to": [44, 109],
       "text": "“Truly I tell you, this poor widow has put more than all the others into the treasury. For they all contributed out of their surplus, but she out of her poverty has put in all she had to live on.”",
-      "checked": false,
+      "checked": true,
       "who": "jesus"
     }
   ]

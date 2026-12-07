@@ -7,29 +7,37 @@
       "from": [3, 30],
       "to": [3, 91],
       "text": "“Who will roll away the stone from the entrance of the tomb?”",
-      "checked": false
+      "checked": true,
+      "label": "the women",
+      "note": "Mary Magdalene, Mary the mother of James, and Salome."
     },
     {
       "id": "q2",
       "from": [6, 21],
       "to": [7, 124],
       "text": "“Do not be alarmed. You are looking for Jesus the Nazarene, who was crucified. He has risen! He is not here! See the place where they put Him. But go, tell His disciples and Peter, ‘He is going ahead of you into Galilee. There you will see Him, just as He told you.’”",
-      "checked": false
+      "checked": true,
+      "label": "a young man in white",
+      "note": "Mark calls him only a young man; Matthew 28:2–5 calls him an angel of the Lord."
     },
     {
       "id": "q3",
       "from": [7, 38],
       "to": [7, 123],
       "text": "‘He is going ahead of you into Galilee. There you will see Him, just as He told you.’",
-      "checked": false,
-      "within": "q2"
+      "checked": true,
+      "within": "q2",
+      "label": "a young man in white",
+      "note": "The message he gives the women to carry to the disciples."
     },
     {
       "id": "q4",
       "from": [15, 21],
       "to": [18, 170],
       "text": "“Go into all the world and preach the gospel to every creature. Whoever believes and is baptized will be saved, but whoever does not believe will be condemned. And these signs will accompany those who believe: In My name they will drive out demons; they will speak in new tongues; they will pick up snakes with their hands, and if they drink any deadly poison, it will not harm them; they will lay their hands on the sick, and they will be made well.”",
-      "checked": false
+      "checked": true,
+      "who": "jesus",
+      "note": "In the longer ending (16:9–20), which the earliest manuscripts lack."
     }
   ]
 }

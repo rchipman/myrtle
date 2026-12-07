@@ -7,14 +7,15 @@
       "from": [3, 0],
       "to": [8, 154],
       "text": "“Listen! A farmer went out to sow his seed. And as he was sowing, some seed fell along the path, and the birds came and devoured it. Some fell on rocky ground, where it did not have much soil. It sprang up quickly because the soil was shallow. But when the sun rose, the seedlings were scorched, and they withered because they had no root. Other seed fell among thorns, which grew up and choked the seedlings, and they yielded no crop. Still other seed fell on good soil, where it sprouted, grew up, and produced a crop—one bearing thirtyfold, another sixtyfold, and another a hundredfold.”",
-      "checked": false
+      "checked": true,
+      "who": "jesus"
     },
     {
       "id": "q2",
       "from": [9, 17],
       "to": [9, 57],
       "text": "“He who has ears to hear, let him hear.”",
-      "checked": false,
+      "checked": true,
       "who": "jesus"
     },
     {
@@ -22,22 +23,25 @@
       "from": [11, 12],
       "to": [12, 142],
       "text": "“The mystery of the kingdom of God has been given to you, but to those on the outside everything is expressed in parables, so that, ‘they may be ever seeing but never perceiving, and ever hearing but never understanding; otherwise they might turn and be forgiven.’”",
-      "checked": false
+      "checked": true,
+      "who": "jesus"
     },
     {
       "id": "q4",
       "from": [12, 9],
       "to": [12, 141],
       "text": "‘they may be ever seeing but never perceiving, and ever hearing but never understanding; otherwise they might turn and be forgiven.’",
-      "checked": false,
-      "within": "q3"
+      "checked": true,
+      "within": "q3",
+      "who": "lord",
+      "note": "Isaiah 6:9–10, God's words to Isaiah, which Jesus echoes."
     },
     {
       "id": "q5",
       "from": [13, 25],
       "to": [20, 143],
       "text": "“Do you not understand this parable? Then how will you understand any of the parables? The farmer sows the word. Some are like the seeds along the path, where the word is sown. As soon as they hear it, Satan comes and takes away the word that was sown in them. Some are like the seeds sown on rocky ground. They hear the word and at once receive it with joy. But they themselves have no root, and they remain for only a season. When trouble or persecution comes because of the word, they quickly fall away. Others are like the seeds sown among the thorns. They hear the word, but the worries of this life, the deceitfulness of wealth, and the desire for other things come in and choke the word, and it becomes unfruitful. Still others are like the seeds sown on good soil. They hear the word, receive it, and produce a crop—thirtyfold, sixtyfold, or a hundredfold.”",
-      "checked": false,
+      "checked": true,
       "who": "jesus"
     },
     {
@@ -45,7 +49,7 @@
       "from": [21, 25],
       "to": [23, 42],
       "text": "“Does anyone bring in a lamp to put it under a basket or under a bed? Doesn’t he set it on a stand? For there is nothing hidden that will not be disclosed, and nothing concealed that will not be brought to light. If anyone has ears to hear, let him hear.”",
-      "checked": false,
+      "checked": true,
       "who": "jesus"
     },
     {
@@ -53,14 +57,15 @@
       "from": [24, 19],
       "to": [25, 109],
       "text": "“Pay attention to what you hear. With the measure you use, it will be measured to you, and even more will be added to you. For whoever has will be given more. But whoever does not have, even what he has will be taken away from him.”",
-      "checked": false
+      "checked": true,
+      "who": "jesus"
     },
     {
       "id": "q8",
       "from": [26, 17],
       "to": [29, 86],
       "text": "“The kingdom of God is like a man who scatters seed on the ground. Night and day he sleeps and wakes, and the seed sprouts and grows, though he knows not how. All by itself the earth produces a crop—first the stalk, then the head, then grain that ripens within. And as soon as the grain is ripe, he swings the sickle, because the harvest has come.”",
-      "checked": false,
+      "checked": true,
       "who": "jesus"
     },
     {
@@ -68,56 +73,64 @@
       "from": [30, 15],
       "to": [32, 152],
       "text": "“To what can we compare the kingdom of God? With what parable shall we present it? It is like a mustard seed, which is the smallest of all seeds sown upon the earth. But after it is planted, it grows to be the largest of all garden plants and puts forth great branches, so that the birds of the air nest in its shade.”",
-      "checked": false
+      "checked": true,
+      "who": "jesus"
     },
     {
       "id": "q10",
       "from": [35, 50],
       "to": [35, 83],
       "text": "“Let us cross to the other side.”",
-      "checked": false
+      "checked": true,
+      "who": "jesus"
     },
     {
       "id": "q11",
       "from": [38, 80],
       "to": [38, 128],
       "text": "“Teacher, don’t You care that we are perishing?”",
-      "checked": false
+      "checked": true,
+      "label": "the disciples"
     },
     {
       "id": "q12",
       "from": [39, 52],
       "to": [39, 62],
       "text": "“Silence!”",
-      "checked": false
+      "checked": true,
+      "who": "jesus"
     },
     {
       "id": "q13",
       "from": [39, 77],
       "to": [39, 88],
       "text": "“Be still!”",
-      "checked": false
+      "checked": true,
+      "who": "jesus"
     },
     {
       "id": "q14",
       "from": [40, 0],
       "to": [40, 24],
       "text": "“Why are you so afraid?”",
-      "checked": false
+      "checked": true,
+      "who": "jesus"
     },
     {
       "id": "q15",
       "from": [40, 35],
       "to": [40, 64],
       "text": "“Do you still have no faith?”",
-      "checked": false
+      "checked": true,
+      "who": "jesus"
     },
     {
       "id": "q16",
       "from": [41, 47],
       "to": [41, 102],
       "text": "“Who is this, that even the wind and the sea obey Him?”",
-      "checked": false
+      "checked": true,
+      "label": "the disciples"
     }
   ]
 }
