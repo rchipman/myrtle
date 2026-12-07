@@ -14,7 +14,7 @@ export function splitDropCap(text: string): { lead: string; rest: string } {
 /**
  * Where the sprig lies on each illuminated initial: along one of the letter's
  * own strokes (the left stem of B, D, E, F, H, K, L, N, P, R, U, all laid
- * as B is; the left curve of C, G, O, Q; the diagonal of X, Z), as [x, y] shift in em of the initial and rotation in
+ * as B is; the left curve of C, G, O, Q; the thick diagonal of M, V, X, Z), as [x, y] shift in em of the initial and rotation in
  * degrees. The sprig is the same size on every letter (Rob, 2026-12-07);
  * only where it lies changes. Reviewed as a set on /design#dropcaps.
  */
@@ -34,7 +34,7 @@ export const SPRIG_PLACEMENT: Record<
   J: [-0.12, -0.02, -10],
   K: [-0.14, 0, -8],
   L: [-0.14, 0, -8],
-  M: [0.1, 0, 0],
+  M: [0.06, 0, -52],
   N: [-0.14, 0, -8],
   O: [-0.12, 0, -6],
   P: [-0.14, 0, -8],
@@ -43,11 +43,11 @@ export const SPRIG_PLACEMENT: Record<
   S: [0, 0, 0],
   T: [0.05, 0, -6],
   U: [-0.14, 0, -8],
-  V: [-0.15, 0, -10],
+  V: [0.04, 0, -50],
   W: [0.32, -0.03, 2],
   X: [0.16, -0.04, -42],
   Y: [-0.08, 0.02, -8],
-  Z: [0.06, 0.03, 20],
+  Z: [0.04, 0.02, 16],
 };
 
 /** The sprig's size on every letter. */
