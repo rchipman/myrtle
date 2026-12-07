@@ -1,0 +1,146 @@
+{
+  "book": "exodus",
+  "status": "draft",
+  "intro": "Exodus tells how God freed Israel from slavery in Egypt and gave his law at Sinai. Readers have come back to it ever since. Jews retell it at every Passover, and Christians read it in the light of Jesus. Philosophers, mystics, enslaved people and modern scholars have each found something different in it.",
+  "entries": [
+    {
+      "id": "prophets-and-psalms",
+      "era": "Inside the Bible",
+      "date": "about 750 BC and after",
+      "who": "The prophets and the Psalms",
+      "tradition": "Other",
+      "text": "Later books of the Bible look back to the Exodus again and again. Amos and Hosea, prophets of about the 700s BC, hold some of the earliest traces of it. Hosea, Jeremiah and Ezekiel treat it as the event that made Israel a people bound to God. Psalm 78 retells it as the start of a long story that ends with the temple in Jerusalem.",
+      "quote": {
+        "text": "When Israel was a child, I loved him, and out of Egypt I called My son.",
+        "source": "bsb",
+        "where": "Hosea 11:1 (BSB)"
+      },
+      "sources": ["wikipedia-the-exodus", "bsb"]
+    },
+    {
+      "id": "philo-life-of-moses",
+      "era": "Second Temple",
+      "date": "about 20 BC to AD 50",
+      "who": "Philo of Alexandria",
+      "tradition": "Jewish",
+      "text": "Philo, a Jewish thinker in Egypt, wrote a Life of Moses to open his books on the law of Moses. Some think these books were meant for readers who were not Jews. He pictured Moses as a perfect man with a pure mind, waiting for God's word and passing it on. In his Questions on Exodus he mostly kept to the plain sense. Still, he read God's hands and eyes as figures of speech, since he held that God has no body.",
+      "sources": ["wikipedia-philo"]
+    },
+    {
+      "id": "paul-and-the-gospels",
+      "era": "Inside the Bible",
+      "date": "about AD 53 to 57",
+      "who": "Paul and the Gospels",
+      "entity": "paul",
+      "tradition": "Other",
+      "text": "The New Testament reads the Exodus in the light of Jesus. The Gospels set the Last Supper at Passover, and John calls Jesus the Passover lamb. Paul tells the church in Corinth the same thing. Matthew turns the story around, with the child Jesus fleeing into Egypt and then coming back out.",
+      "quote": {
+        "text": "For Christ, our Passover lamb, has been sacrificed.",
+        "source": "bsb",
+        "where": "1 Corinthians 5:7 (BSB)",
+        "by": "Paul"
+      },
+      "sources": ["wikipedia-the-exodus", "wikipedia-first-corinthians", "bsb"]
+    },
+    {
+      "id": "josephus-antiquities",
+      "era": "Second Temple",
+      "date": "about AD 94",
+      "who": "Josephus",
+      "entity": "josephus",
+      "tradition": "Jewish",
+      "text": "The Jewish historian Josephus retold the Exodus in Greek in his Antiquities of the Jews, written for readers who were not Jews. He left out the golden calf. Some suggest he feared that enemies of the Jews would use it against them. He also dropped the Song of the Sea. He cast Moses as a wise leader who set up rule by priests and elders, not by a king.",
+      "sources": ["wikipedia-antiquities-of-the-jews"]
+    },
+    {
+      "id": "passover-haggadah",
+      "era": "Rabbinic",
+      "date": "about 170 to 1000",
+      "who": "The Passover Haggadah",
+      "tradition": "Jewish",
+      "text": "The Haggadah is the book read at the Passover meal, the Seder. Reading it keeps the duty to tell children the story of the Exodus. Its four questions, four sons and the song Dayenu turn the story into a talk around the table. It asks each person to see themselves as if they had left Egypt. It grew over centuries with no single author, and the oldest full copy dates from about the 900s.",
+      "sources": ["wikipedia-passover-haggadah", "wikipedia-the-exodus"]
+    },
+    {
+      "id": "mekhilta",
+      "era": "Rabbinic",
+      "date": "about the 200s",
+      "who": "Mekhilta of Rabbi Ishmael",
+      "tradition": "Jewish",
+      "text": "The Mekhilta is an early rabbinic commentary on Exodus. It runs from chapter 12 into chapter 35, and it explains the laws by fixed rules of reading. Most of it, though, is stories and teaching, full of parables and sayings. Many scholars now date its final form to about the 200s, while an older view placed it as late as the 700s.",
+      "sources": ["wikipedia-mekhilta-of-rabbi-ishmael"]
+    },
+    {
+      "id": "gregory-life-of-moses",
+      "era": "Church fathers",
+      "date": "about 390",
+      "who": "Gregory of Nyssa",
+      "tradition": "Orthodox",
+      "text": "Late in life, Gregory of Nyssa wrote The Life of Moses as a picture of the spiritual life. He first retells the story, then looks for its deeper meaning. Moses meets God in light at the burning bush, then in darkness on Sinai, and at last sees only God's back from a gap in the rock. For Gregory, this shows that God can never be fully known. So the soul keeps growing toward him without end.",
+      "sources": [
+        "iep-gregory-of-nyssa",
+        "orthodoxwiki-gregory-of-nyssa",
+        "encyclopedia-com-gregory-of-nyssa",
+        "wikipedia-gregory-of-nyssa"
+      ]
+    },
+    {
+      "id": "maimonides-guide",
+      "era": "Medieval",
+      "date": "about 1185 to 1190",
+      "who": "Moses Maimonides",
+      "tradition": "Jewish",
+      "text": "Maimonides wrote The Guide for the Perplexed in Arabic, using Hebrew letters. He held that God can only be described by what he is not. He ranked the prophecy of Moses above all others. He read the scenes of the whole people hearing God at Sinai as pictures of grasping truth by reason. He also held that the sacrifices were given to wean Israel away from idols.",
+      "sources": ["wikipedia-guide-for-the-perplexed"]
+    },
+    {
+      "id": "aquinas-he-who-is",
+      "era": "Medieval",
+      "date": "about 1265 to 1274",
+      "who": "Thomas Aquinas",
+      "tradition": "Catholic",
+      "text": "In his Summa Theologiae, left unfinished at his death, Thomas Aquinas asked which name fits God best. He pointed to God's answer to Moses at the burning bush. There God names himself as the one who is. Aquinas held that this name fits best because God's very nature is to exist, and because it speaks of a present with no past or future.",
+      "quote": {
+        "text": "Therefore this name HE WHO IS most properly belongs to God.",
+        "source": "aquinas-summa-1-13",
+        "where": "Summa Theologiae I, q. 13, a. 11"
+      },
+      "sources": ["wikipedia-summa-theologica", "aquinas-summa-1-13"]
+    },
+    {
+      "id": "go-down-moses",
+      "era": "Art and culture",
+      "date": "about 1850 to 1872",
+      "who": "Go Down, Moses",
+      "tradition": "Other",
+      "text": "Enslaved African Americans read their own lives through the Exodus. The spiritual Go Down, Moses tells Moses to go to Pharaoh and demand freedom. Many heard it as a song about their own hope, and many enslavers banned it. Harriet Tubman said she used it as a code song while leading people out of slavery. It was first printed as sheet music in about 1862.",
+      "sources": ["wikipedia-go-down-moses", "wikipedia-the-exodus"]
+    },
+    {
+      "id": "gutierrez-liberation",
+      "era": "Modern",
+      "date": "about 1971",
+      "who": "Gustavo Gutiérrez",
+      "tradition": "Catholic",
+      "text": "The Peruvian priest Gustavo Gutiérrez helped start liberation theology. In A Theology of Liberation he read Israel's escape from Egypt as a political act, a break from misery toward a just society. He held that in the Bible, freeing, creating and saving a people go together. One reader notes that the Exodus is only one of several themes he used. In about 1984 and 1986 the Vatican warned against parts of the movement.",
+      "sources": [
+        "firestone-gutierrez-exodus",
+        "wikipedia-liberation-theology",
+        "encyclopedia-com-liberation-theology"
+      ]
+    },
+    {
+      "id": "archaeology-debate",
+      "era": "Modern",
+      "date": "about 2001 to 2023",
+      "who": "Archaeologists and historians",
+      "tradition": "Critical",
+      "text": "Most mainstream scholars today do not take the Exodus account as history just as told. In about 2001 Israel Finkelstein and Neil Asher Silberman argued that no sign of such a journey has been found. Kenneth Kitchen and William Dever sharply criticized their book. Many scholars still think the story has a real core. In about 2023 Avraham Faust put the group at a few thousand people, or perhaps only hundreds.",
+      "sources": [
+        "wikipedia-book-of-exodus",
+        "wikipedia-the-exodus",
+        "wikipedia-the-bible-unearthed"
+      ]
+    }
+  ]
+}
