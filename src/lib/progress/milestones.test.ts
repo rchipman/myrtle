@@ -132,6 +132,34 @@ describe("collecting cards", () => {
     });
     expect(collectedCards(s, catalog)).toHaveLength(1);
   });
+
+  it("collects a Beyond era's cards too, but gives the era no bookmark", () => {
+    const withEra: Catalog = {
+      ...catalog,
+      eras: [
+        {
+          id: "greek-and-the-nt",
+          title: "Greek and the New Testament",
+          ideas: ["in-greek"],
+          questions: [{ quiz: "in-greek-quiz", q: "q1" }],
+          cards: [
+            { idea: "in-greek", quiz: "in-greek-quiz", questions: ["q1"] },
+          ],
+        },
+      ],
+    };
+    const s = state({
+      answers: [
+        { ...answer("in-greek", "q1", true, T0), book: "greek-and-the-nt" },
+      ],
+    });
+    expect(collectedCards(s, withEra)).toEqual([
+      { idea: "in-greek", book: "greek-and-the-nt", at: T0 },
+    ]);
+    expect(pendingMilestones(s, withEra, stations).map((m) => m.id)).not.toContain(
+      "book:greek-and-the-nt",
+    );
+  });
 });
 
 describe("milestone gates", () => {

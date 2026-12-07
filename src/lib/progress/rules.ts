@@ -79,6 +79,8 @@ export type CatalogPath = {
 };
 export type Catalog = {
   books: CatalogBook[];
+  /** Beyond's eras: cards and Path ideas only, never book progress or bookmarks. */
+  eras?: CatalogBook[];
   dives?: CatalogDive[];
   paths?: CatalogPath[];
 };
@@ -528,7 +530,7 @@ export function stationFor<S extends Pick<Station, "xp">>(
 export type CollectedCard = { idea: string; book: string; at: number };
 
 export const allCards = (catalog: Catalog) =>
-  catalog.books.flatMap((b) =>
+  [...catalog.books, ...(catalog.eras ?? [])].flatMap((b) =>
     (b.cards ?? []).map((c) => ({ ...c, book: b.id })),
   );
 

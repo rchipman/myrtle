@@ -30,6 +30,7 @@ import type {
   Source,
   Station,
 } from "./schema";
+import { isWorkQuote } from "./schema";
 
 export const getContent = cache(() => loadContentOrThrow());
 
@@ -297,10 +298,40 @@ export function journeyCatalog(): Catalog {
         : [];
     }),
   }));
+  // Beyond's eras: their ideas count for Path steps and their cards collect
+  // like a book's, but they are not books (no bookmarks, no book progress).
+  const eras = visibleEras().map((era) => {
+    const mine = visibleBeyondIdeas().filter((x) => x.era.id === era.id);
+    return {
+      id: era.id,
+      title: era.title,
+      ideas: mine.map((x) => x.idea.id),
+      questions: mine.flatMap((x) =>
+        (beyondQuiz(x.idea.id)?.questions ?? []).map((q) => ({
+          quiz: beyondQuiz(x.idea.id)!.id,
+          q: q.id,
+        })),
+      ),
+      cards: mine.flatMap(({ idea }) => {
+        const quiz = beyondQuiz(idea.id);
+        return idea.card && quiz
+          ? [
+              {
+                idea: idea.id,
+                quiz: quiz.id,
+                questions: quiz.questions.map((x) => x.id),
+              },
+            ]
+          : [];
+      }),
+    };
+  });
   // Paths, for their awards: the same sessions visiblePath shows (visible
   // ideas only; a session left with none drops out).
-  const ideas = new Set(books.flatMap((b) => b.ideas));
-  const cards = new Set(books.flatMap((b) => b.cards.map((c) => c.idea)));
+  const ideas = new Set([...books, ...eras].flatMap((b) => b.ideas));
+  const cards = new Set(
+    [...books, ...eras].flatMap((b) => b.cards.map((c) => c.idea)),
+  );
   const paths = getContent()
     .paths.filter(isVisible)
     .map((p) => ({
@@ -312,7 +343,7 @@ export function journeyCatalog(): Catalog {
           : [];
       }),
     }));
-  return { dives, books, paths };
+  return { dives, books, eras, paths };
 }
 
 /** Journey stations in order (drafts show while SHOW_DRAFTS is on). */
@@ -376,21 +407,54 @@ export function quizView(quiz: IdeaQuiz): QuizView {
  * tagged person or place with an approved portrait.
  */
 export function cardFaces(): CardFaceView[] {
-  return visibleBooks().flatMap((book) =>
-    visibleIdeas(book.id).flatMap((idea) => {
-      const quiz = ideaQuiz(book.id, idea.id);
-      const face = buildCardFace({
-        book,
-        idea,
-        quiz: quiz && quizView(quiz),
-        speech: quoteSegments,
-        art: idea.card
-          ? ideaCardArt(book.id, idea.id, taggedEntities(idea.tags))
-          : undefined,
-      });
-      return face ? [face] : [];
-    }),
-  );
+  return visibleBooks()
+    .flatMap((book) =>
+      visibleIdeas(book.id).flatMap((idea) => {
+        const quiz = ideaQuiz(book.id, idea.id);
+        const face = buildCardFace({
+          book,
+          idea,
+          quiz: quiz && quizView(quiz),
+          speech: quoteSegments,
+          art: idea.card
+            ? ideaCardArt(book.id, idea.id, taggedEntities(idea.tags))
+            : undefined,
+        });
+        return face ? [face] : [];
+      }),
+    )
+    .concat(beyondCardFaces());
+}
+
+/**
+ * Beyond's card faces. Beyond ideas have no page of their own yet, so a card
+ * links to the first visible Path step that teaches it.
+ */
+function beyondCardFaces(): CardFaceView[] {
+  const steps = new Map<string, string>();
+  for (const p of getContent().paths.filter(isVisible))
+    for (const s of visibleSessions(p, isVisible))
+      for (const id of s.ideas) if (!steps.has(id)) steps.set(id, s.id);
+  return visibleBeyondIdeas().flatMap(({ era, idea }) => {
+    const quiz = beyondQuiz(idea.id);
+    const quote = idea.card && idea.quotes[idea.card.quote];
+    const step = steps.get(idea.id);
+    // A card's verse must be a Bible verse; and with no step, nowhere to go.
+    if (!quote || isWorkQuote(quote) || !step) return [];
+    const face = buildCardFace({
+      book: { id: era.id, title: era.title, arcs: [] },
+      idea: {
+        ...idea,
+        arc: "",
+        quotes: [quote],
+        card: { ...idea.card!, quote: 0 },
+      },
+      quiz: quiz && quizView(quiz),
+      speech: quoteSegments,
+      art: ideaCardArt(era.id, idea.id, taggedEntities(idea.tags)),
+    });
+    return face ? [{ ...face, href: `/path/${step}` }] : [];
+  });
 }
 
 /** Card titles by idea id, for the celebrations. */
