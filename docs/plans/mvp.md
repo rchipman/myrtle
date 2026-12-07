@@ -31,6 +31,8 @@ reads, readers send feedback, and anything iffy gets discussed and revised.
 | 7 | **Beyond: 5 to 8 more paths** | Besides How We Got the Bible. | 1 (eras I and II) |
 | 8 | **Deep dives for the top 10** | A deep dive each for the 10 most important people, events, concepts or places. | 1 |
 
+| 9 | **Explorer and Scholar modes, the Journal** | Explorer (the default: nothing locked, progress by views) and Scholar (today's rules), switchable anytime. Bookmarks, notes and verse highlights with reflections, opened in modals and kept in a Journal. Awards can be shared. See docs/plans/modes-and-journal.md. | 0 |
+
 Already built, and in the MVP as it stands:
 
 - the Bible reader (BSB and KJV)
