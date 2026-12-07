@@ -86,6 +86,11 @@ function update(fn: (s: ProgressState) => ProgressState) {
   write(fn(getProgress()));
 }
 
+/** False once the browser has refused to store progress (private mode, blocked or full storage). */
+export function progressIsSaved(): boolean {
+  return !storageBroken;
+}
+
 export function subscribeProgress(onChange: () => void) {
   const onStorage = (e: StorageEvent) => {
     if (e.key === null || e.key === PROGRESS_KEY) onChange();

@@ -181,12 +181,14 @@ describe("stations", () => {
       "award:seven-days",
       "card:loyal",
       "milestone:cards:10",
+      "note:saving",
     ]);
     const seen = Object.fromEntries(keys.map((k) => [k, 1]));
     const p = pendingCelebrations(summary, stations, seen);
     expect([...p.stations, ...p.awards, ...p.cards, ...p.milestones]).toEqual(
       [],
     );
+    expect(p.saving).toBe(false);
   });
 });
 

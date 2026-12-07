@@ -782,7 +782,17 @@ export type CelebrationSource = {
   cards?: Array<{ idea: string }>;
   /** Milestone review ids passed at least once (journeySummary's `passed`). */
   passed?: string[];
+  /** journeySummary's facts: Path sessions done, for the note on saving. */
+  facts?: { paths?: Map<string, { done: number }> };
 };
+
+/** The one-time note on how saving works, after the first card or Path step. */
+export const SAVING_NOTE_KEY = "note:saving";
+
+/** The reader has something worth saving: a card collected or a Path step done. */
+const hasSomethingSaved = (summary: CelebrationSource) =>
+  (summary.cards?.length ?? 0) > 0 ||
+  [...(summary.facts?.paths?.values() ?? [])].some((p) => p.done > 0);
 
 /**
  * Celebration keys for what's been reached but not yet celebrated. The first
@@ -798,6 +808,8 @@ export function pendingCelebrations(
   awards: string[];
   cards: string[];
   milestones: string[];
+  /** Show the note on how saving works (once). */
+  saving: boolean;
 } {
   const reached = summary.station
     ? stations.slice(1, summary.station.index + 1)
@@ -815,6 +827,7 @@ export function pendingCelebrations(
     milestones: (summary.passed ?? []).filter(
       (id) => !(`milestone:${id}` in seen),
     ),
+    saving: hasSomethingSaved(summary) && !(SAVING_NOTE_KEY in seen),
   };
 }
 
@@ -831,5 +844,6 @@ export function reachedKeys(
     ...summary.earned.map((a) => `award:${a.id}`),
     ...(summary.cards ?? []).map((c) => `card:${c.idea}`),
     ...(summary.passed ?? []).map((id) => `milestone:${id}`),
+    ...(hasSomethingSaved(summary) ? [SAVING_NOTE_KEY] : []),
   ];
 }

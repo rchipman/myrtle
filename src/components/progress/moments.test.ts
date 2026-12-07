@@ -64,10 +64,35 @@ describe("nextMoment", () => {
     expect(
       nextMoment(
         { ...none, cards: [{ idea: "a" }], passed: ["cards:10"] },
-        { "card:a": 1, "milestone:cards:10": 1 },
+        { "card:a": 1, "milestone:cards:10": 1, "note:saving": 1 },
         data,
       ),
     ).toBeNull();
+  });
+
+  it("explains saving once, after the first card is celebrated", () => {
+    const first = { ...none, cards: [{ idea: "a" }] };
+    expect(nextMoment(first, {}, data)!.keys).toEqual(["card:a"]);
+    const m = nextMoment(first, { "card:a": 1 }, data)!;
+    expect(m.keys).toEqual(["note:saving"]);
+    expect(m.title).toBe("Saved in this browser");
+    expect(m.href).toBe("/journey#your-data");
+    expect(
+      nextMoment(first, { "card:a": 1, "note:saving": 1 }, data),
+    ).toBeNull();
+  });
+
+  it("explains saving after the first Path step, and says so when storage is blocked", () => {
+    const step = {
+      ...none,
+      facts: { paths: new Map([["p", { done: 1 }]]) },
+    };
+    expect(nextMoment(step, {}, data)!.keys).toEqual(["note:saving"]);
+    expect(nextMoment(step, {}, data, { saved: false })!.title).toBe(
+      "Not saved after you leave",
+    );
+    const none0 = { ...none, facts: { paths: new Map([["p", { done: 0 }]]) } };
+    expect(nextMoment(none0, {}, data)).toBeNull();
   });
 
   it("names one new card", () => {
@@ -107,7 +132,7 @@ describe("nextMoment", () => {
     );
   });
 
-  it("then the station, then cards, then awards", () => {
+  it("then the station, then cards, then the note on saving, then awards", () => {
     const summary = {
       station: at(1),
       earned: [{ id: "seven-days" }],
@@ -119,6 +144,13 @@ describe("nextMoment", () => {
     ]);
     expect(
       nextMoment(summary, { "station:ur": 1, "card:a": 1 }, data)!.keys,
+    ).toEqual(["note:saving"]);
+    expect(
+      nextMoment(
+        summary,
+        { "station:ur": 1, "card:a": 1, "note:saving": 1 },
+        data,
+      )!.keys,
     ).toEqual(["award:seven-days"]);
   });
 

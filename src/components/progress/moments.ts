@@ -5,6 +5,7 @@
  */
 import {
   pendingCelebrations,
+  SAVING_NOTE_KEY,
   type CelebrationSource,
 } from "@/lib/progress/rules";
 
@@ -16,9 +17,12 @@ export type Moment = {
   portrait?: string;
   /** Drawn as a bookmark ribbon (a book of the Bible read), not a portrait. */
   bookmark?: { art?: { src: string; focus: number } };
+  /** Drawn as an icon in place of a portrait. */
+  icon?: "device";
   placeholder: string;
-  /** Where "See your journey" goes. */
+  /** Where the link goes, and what it says ("See your journey" if not given). */
   href: string;
+  linkLabel?: string;
 };
 
 type StationInfo = {
@@ -100,14 +104,35 @@ export function openedBy(
 }
 
 /**
+ * How saving works, said once after the first card or Path step. There are no
+ * accounts: progress lives in this browser. `saved` is false when the browser
+ * won't let Myrtle store anything (private mode, blocked storage).
+ */
+export function savingMoment(saved: boolean): Moment {
+  return {
+    keys: [SAVING_NOTE_KEY],
+    overline: "Your progress",
+    title: saved ? "Saved in this browser" : "Not saved after you leave",
+    text: saved
+      ? "No account needed. Clearing your browsing data can erase it, and some browsers clear sites after a while away, so keep a copy."
+      : "This browser isn't letting Myrtle save. Download your progress file to keep it.",
+    icon: "device",
+    placeholder: "Your progress",
+    href: "/journey#your-data",
+    linkLabel: "Download a copy",
+  };
+}
+
+/**
  * The next celebration to show, or null. Order: a passed review, then the
  * furthest new station, then new cards (several at once are one note, never a
- * burst), then awards.
+ * burst), then the one-time note on saving, then awards.
  */
 export function nextMoment(
   summary: CelebrationSource,
   seen: Record<string, number>,
   data: MomentData,
+  { saved = true }: { saved?: boolean } = {},
 ): Moment | null {
   const pending = pendingCelebrations(summary, data.stations, seen);
   const stationIndex = summary.station?.index ?? null;
@@ -164,6 +189,8 @@ export function nextMoment(
       href: "/journey#cards",
     };
   }
+
+  if (pending.saving) return savingMoment(saved);
 
   if (pending.awards.length > 0) {
     const a = data.awards.find((x) => x.id === pending.awards[0])!;

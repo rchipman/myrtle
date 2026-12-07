@@ -1,11 +1,11 @@
 "use client";
 import Link from "next/link";
-import { X } from "lucide-react";
+import { MonitorSmartphone, X } from "lucide-react";
 import { useEffect, useState } from "react";
 import { Bookmark } from "@/components/myrtle/bookmark";
 import { Portrait, PortraitPlaceholder } from "@/components/myrtle/portrait";
 import { useJourney, type JourneyData } from "@/lib/progress/hooks";
-import { markSeen } from "@/lib/progress/store";
+import { markSeen, progressIsSaved } from "@/lib/progress/store";
 import { CARD } from "@/lib/ui";
 import { cn } from "@/lib/cn";
 import { nextMoment, type Moment } from "./moments";
@@ -21,7 +21,9 @@ import { nextMoment, type Moment } from "./moments";
  */
 export function Celebrations({ data }: { data: JourneyData }) {
   const j = useJourney(data);
-  const moment = j ? nextMoment(j, j.progress.seen, data) : null;
+  const moment = j
+    ? nextMoment(j, j.progress.seen, data, { saved: progressIsSaved() })
+    : null;
   return (
     <div
       aria-live="polite"
@@ -61,7 +63,15 @@ function MomentCard({ moment }: { moment: Moment }) {
       )}
     >
       <span className="flex w-16 shrink-0 justify-center">
-        {moment.bookmark ? (
+        {moment.icon === "device" ? (
+          <span className="flex size-16 items-center justify-center rounded-full border border-rule text-ink-muted">
+            <MonitorSmartphone
+              aria-hidden
+              className="size-7"
+              strokeWidth={1.5}
+            />
+          </span>
+        ) : moment.bookmark ? (
           <Bookmark size="toast" label="" earned art={moment.bookmark.art} />
         ) : moment.portrait ? (
           <Portrait
@@ -90,7 +100,7 @@ function MomentCard({ moment }: { moment: Moment }) {
           onClick={dismiss}
           className="mt-2 inline-block font-ui text-sm underline underline-offset-4"
         >
-          See your journey
+          {moment.linkLabel ?? "See your journey"}
         </Link>
       </span>
       <button
