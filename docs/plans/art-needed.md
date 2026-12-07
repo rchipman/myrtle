@@ -78,6 +78,13 @@ today.
 | Hagar | person page | Egyptian woman in the desert, a spring (Gen 16:7) |
 | Esau, Laban, Leah | person pages | Esau red and hairy, a hunter |
 | Naomi, Boaz, Orpah, Obed, Elimelech | person pages; Ruth | Boaz in the barley field matches Ruth's portrait |
+| Aaron | The Exodus path stops 6 and 7 (spotlight); person page; Leviticus | High priest: blue robe, ephod, breastpiece of twelve stones, turban with gold plate (Exod 28); older brother of Moses, bearded. **Commons**: Tissot, *The Costume of the High Priest* (now on Lev "fire from the Lord") |
+| Miriam | The Exodus path stop 11 (spotlight); person page | Older sister of Moses with a hand drum, singing by the sea (Exod 15:20) |
+| Jethro | person page | Priest of Midian, older, desert shepherd's tent. **Commons**: Tissot, *Jethro and Moses* |
+| Joshua | The Exodus path stop 15 (spotlight); person page | Young commander, then Moses' successor; armour of the Late Bronze Age, no Roman kit |
+| Caleb | The Exodus path stop 12 (spotlight); person page | Spy from Judah, the grapes of Eshcol; at 85 still strong (Josh 14:10-11) |
+| Korah | The Exodus path stop 13 (spotlight); person page | Levite with a bronze censer, defiant; no gore in the earth opening |
+| Balaam | The Exodus path stop 14 (spotlight); person page | Seer from the Euphrates on a donkey; foreign dress. **Commons**: Rembrandt, *Balaam and the Ass* (now on Num "Balaam's donkey") |
 | Pontius Pilate | Whole Story stop 16; person page | Roman equestrian prefect, toga, AD 30 |
 | Judas Iscariot | person page | No caricature; plain, troubled |
 | Mary Magdalene | person page | First witness at the tomb (John 20) |
@@ -88,6 +95,18 @@ today.
 
 | Scene | Where | Notes for the prompt |
 | --- | --- | --- |
+| Israel camped before Sinai | Exodus, "On eagles' wings" | Tents spread on the plain, the mountain wrapped in cloud above |
+| The elders on the mountain | Exodus, "The book of the covenant" | Moses and the seventy elders eating on the slope; above them only a pavement like sapphire, bright as the sky (Exod 24:10). Never God as a figure |
+| Clean and unclean animals | Leviticus, "Clean and unclean" | A teaching picture: sheep, ox and fish with fins against pig, camel and eagle |
+| Outside the camp | Leviticus, "Outside the camp" | A man with torn clothes and covered lip at the edge of the tents (Lev 13:45-46); the priest coming out to him (Lev 14:3) |
+| Be holy | Leviticus, "Be holy" | The camp at dawn with the tabernacle at its centre; a quiet, ordinary day |
+| The Jubilee | Leviticus, "Jubilee" | The ram's horn blown on the Day of Atonement; a family walking home to its land |
+| God walks among them | Leviticus, "I will walk among you" | The tabernacle in the middle of the camp, smoke rising, people at their tents |
+| The camp by its banners | Numbers, "Counted and camped" | Twelve tribes on four sides of the tabernacle, each under its banner (Num 2) |
+| Quails | Numbers, "Who will feed us meat" | Birds falling around the camp at evening (Num 11:31) |
+| Forty years | Numbers, "Forty years" | Bare wilderness of Zin, a line of graves and a line of children |
+| A star out of Jacob | Numbers, "A star out of Jacob" | Balaam on a height over Israel's tents at night, one star rising |
+| A city of refuge | Numbers, "Cities of refuge" | A walled hill town with its gate open, a road leading up to it |
 | Zechariah in the temple | Christmas stop 3 | Incense altar, smoke, the angel at its right side (Luke 1:11) |
 
 The Commons paintings are drafts, cited where they show; a Myrtle painting can still replace any of them. A stop's `picture` heads its session and fills its medallion unless the spotlight has a real portrait (a stand-in gives way to the painting).
@@ -131,6 +150,7 @@ Each book of the Bible has a bookmark for reading it all (66), and long books ha
 
 | Picture | File |
 | --- | --- |
+| Exodus, Leviticus, Numbers ideas (29 new, 2 reused): Poynter, Toeput, Dura-Europos, John Martin, Jordaens, Tissot, Rembrandt, Bourdon, Gérôme, Foster Bible Pictures, Hoet, Van Gogh, Oppenheim, Ketef Hinnom, William West, Wellcome, Botticelli, Bloemaert, Rubens, Pickersgill; ten also serve as chapter pictures | public/art/ideas/{exodus,leviticus,numbers}/ |
 | Mary's medallion now shows on her person page (it was approved but not linked) | public/art/portraits/mary-*.webp |
 | Shepherds and angels (Christmas 9; Luke 2): Govert Flinck, 1639 | public/art/chapters/luke-2.webp |
 | Simeon and Anna (Christmas 10): Rembrandt, about 1627 | public/art/paths/simeon-and-anna.webp |

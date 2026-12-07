@@ -55,13 +55,37 @@ Add every person, place and object the deck tags that is not yet an entity
 (content/entities), with a summary, pronunciation, original name and a
 sourced claim. Places with a known location also go on the map.
 
-## 6. Sources
+## 6. Art
+
+Pictures are part of done. No AI image is made without Rob's go; everything
+else happens with the book.
+
+- **Ideas** (content/art/ideas.json, keyed `<book>/<idea>`): one slot for the
+  opening page and one per body paragraph, each with a `brief`. Fill the
+  slots that have a strong public-domain or openly licensed picture on
+  Wikimedia Commons (a painting, engraving, manuscript, artifact or photo of
+  the place): check its licence on the file page, save it as webp in
+  public/art/ideas/<book>/, and give `alt`, `title` as a museum label,
+  `credit`, `sourceUrl`, `focus` and `status: "draft"`. Leave the rest as a
+  brief.
+- **Chapters** (content/art/chapters.json): the book's best-known moments
+  get a chapter picture for the reader's side panel; an idea picture can be
+  reused.
+- **The log** (docs/plans/art-needed.md): every new person who has no
+  portrait gets a medallion row, and every key moment with no good Commons
+  picture gets a scene row, each with "Where" and notes for the prompt
+  (dress, setting, what the text says they look like). Mark rows with a
+  known Commons candidate **Commons**.
+- **Placeholders**: every new entity names its stand-in medallion
+  (`placeholder`) by kind, sex, era and setting.
+
+## 7. Sources
 
 Every source in content/sources is a page that was fetched and read before
 it was cited. Wikipedia, the Jewish Encyclopedia, Sefaria and church
 documents are the usual ones.
 
-## 7. Check and commit
+## 8. Check and commit
 
 Run prettier on the new files, then `npm run check` must exit 0. Log the
 book in docs/DECISIONS.md and update the status table in mvp.md. The quiz
