@@ -512,8 +512,8 @@ export type SceneAsset = z.infer<typeof SceneAsset>;
 
 export const SceneManifest = z.object({
   $comment: z.string().optional(),
-  /** Scenes that rotate on the opening screen, in order. They share a calm area. */
-  opening: z.array(Id).min(1).max(3),
+  /** Scenes that rotate on the opening screen, in story order. */
+  opening: z.array(Id).min(1).max(12),
   scenes: z.array(SceneAsset),
 });
 export type SceneManifest = z.infer<typeof SceneManifest>;

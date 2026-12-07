@@ -252,7 +252,7 @@ export function Wordmark({
             taglineClassName,
           )}
         >
-          A Tiny Forest Labs project
+          Explore God’s Word in context
         </span>
       )}
     </span>
@@ -270,7 +270,7 @@ export function Letterhead({ className }: { className?: string }) {
         Myrtle
       </span>
       <span className="mt-[0.45em] font-reading text-[0.62rem] tracking-[0.22em] text-ink-muted uppercase">
-        A Tiny Forest Labs project
+        Explore God’s Word in context
       </span>
     </span>
   );

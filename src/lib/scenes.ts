@@ -18,7 +18,7 @@ export function allScenes(): SceneAsset[] {
   return [...scenes.values()];
 }
 
-/** The 2–3 scenes that rotate on the opening screen (they share a calm area). */
+/** The scenes that rotate on the opening screen, in story order. */
 export function openingScenes(): SceneAsset[] {
   return parsed.opening.flatMap((id) => scenes.get(id) ?? []);
 }

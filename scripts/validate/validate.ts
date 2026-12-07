@@ -246,27 +246,15 @@ export function validate(
     s.refs.forEach((r, i) => ref(s.file, `${s.id}.refs.${i}`, r));
   }
   const scenes = new Map(content.scenes.map((s) => [s.id, s]));
-  const calm = new Set<string>();
+  // The opening text sits beside the scenes, not over them (2026-12-07), so
+  // any approved scene can rotate there.
   content.openingScenes.forEach((id, i) => {
     const s = scenes.get(id);
     const file = content.scenes[0]?.file ?? "content/art/scenes.json";
     if (!s) return err(file, `opening.${i}`, `unknown scene "${id}"`);
     if (s.review !== "approved")
       err(file, `opening.${i}`, `opening scene "${id}" is not approved`);
-    if (s.calm === "none")
-      err(
-        file,
-        `opening.${i}`,
-        `opening scene "${id}" has no calm area for text`,
-      );
-    calm.add(s.calm);
   });
-  if (calm.size > 1)
-    err(
-      content.scenes[0].file,
-      "opening",
-      "opening scenes must share one calm area, so the text doesn't jump",
-    );
 
   // ---- idea-card tiles: the idea exists, every image exists, no image twice
   const ideaKeys = new Set(content.ideas.map((k) => `${k.book}/${k.id}`));

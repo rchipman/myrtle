@@ -336,8 +336,7 @@ describe("content validator", () => {
     expect(errs).toMatch(/unknown era "middle-ages"/);
     expect(errs).toMatch(/"Gen 99:1" is not a valid/);
     expect(errs).toMatch(/"b" is not approved/);
-    expect(errs).toMatch(/"c" has no calm area/);
-    expect(errs).toMatch(/must share one calm area/);
+    expect(errs).not.toMatch(/calm area/);
   });
   it("checks Did you know? cards", () => {
     const FACT = {

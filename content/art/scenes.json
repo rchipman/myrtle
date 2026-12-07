@@ -1,6 +1,17 @@
 {
   "$comment": "Hero scenes (16:9). Every image is an AI-assisted illustration (Gemini 3 Pro Image) reviewed against docs/ILLUSTRATION_GUIDE.md; briefs in scripts/art/prompts.json → scenes. focus = where crops should centre. calm = a quiet area that can carry overlaid text. Run `npm run art:scenes` after editing.",
-  "opening": ["scene-abraham", "scene-sermon-mount"],
+  "opening": [
+    "scene-creation",
+    "scene-noah",
+    "scene-abraham",
+    "scene-red-sea",
+    "scene-david-goliath",
+    "scene-exile",
+    "scene-nativity",
+    "scene-sermon-mount",
+    "scene-empty-tomb",
+    "scene-paul-voyage"
+  ],
   "scenes": [
     {
       "id": "scene-creation",
