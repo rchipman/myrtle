@@ -28,7 +28,8 @@ export function SiteHeader({ journey }: { journey: JourneyData }) {
           <span className="inline-flex items-center gap-3">
             <MyrtleMarkSmall size={40} />
             {/* On phones the mark alone, which leaves room for My Journey. */}
-            <Letterhead className="max-md:hidden" />
+            {/* Centred on the M itself, not the M and flower: the M sits about 3px below the 40px mark's middle. */}
+            <Letterhead className="translate-y-[3px] max-md:hidden" />
           </span>
         </Link>
         <nav
