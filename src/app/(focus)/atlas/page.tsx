@@ -1,12 +1,6 @@
 import type { Metadata } from "next";
 import { AtlasMap } from "@/components/atlas/atlas-map";
 import { atlasJourneys, atlasMoments, atlasPlaces } from "@/lib/atlas";
-import {
-  cardTitles,
-  journeyAwards,
-  journeyCatalog,
-  journeyStations,
-} from "@/lib/content/site-content";
 
 export const metadata: Metadata = {
   title: "Atlas",
@@ -27,12 +21,6 @@ export default function Page() {
       places={atlasPlaces()}
       journeys={atlasJourneys()}
       moments={atlasMoments()}
-      progress={{
-        catalog: journeyCatalog(),
-        stations: journeyStations(),
-        awards: journeyAwards(),
-        cardTitles: cardTitles(),
-      }}
     />
   );
 }

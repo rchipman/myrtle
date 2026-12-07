@@ -1,5 +1,6 @@
 "use client";
 
+import { createContext, useContext, type ReactNode } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { Portrait, PortraitPlaceholder } from "@/components/myrtle/portrait";
@@ -40,7 +41,7 @@ export function JourneyBadge({
       aria-current={here ? "page" : undefined}
       aria-label={
         s
-          ? `${JOURNEY.label}: ${s.traveler}, level ${j.station!.index + 1}, ${j.xp.total} XP${next ? `, ${j.station!.toNext} XP to the next level` : ""}`
+          ? `${JOURNEY.label}: ${s.traveler}, level ${s.order}, ${j.xp.total} XP${next ? `, ${j.station!.toNext} XP to the next level` : ""}`
           : compact
             ? JOURNEY.label
             : undefined
@@ -79,7 +80,7 @@ export function JourneyBadge({
         <span aria-hidden className="flex flex-col leading-none">
           <span className="type-ui-label">{s.traveler}</span>
           <span className="mt-0.5 font-ui text-[0.6875rem] text-ink-muted tabular-nums">
-            Level {j.station!.index + 1}
+            Level {s.order}
           </span>
         </span>
       ) : (
@@ -134,5 +135,42 @@ function XpRing({
         />
       ) : null}
     </svg>
+  );
+}
+
+const JourneyDataContext = createContext<JourneyData | null>(null);
+
+/** Focus mode's layout hands the badge its data once, for every top bar. */
+export function JourneyDataProvider({
+  data,
+  children,
+}: {
+  data: JourneyData;
+  children: ReactNode;
+}) {
+  return (
+    <JourneyDataContext.Provider value={data}>
+      {children}
+    </JourneyDataContext.Provider>
+  );
+}
+
+/**
+ * My Journey in a focus-mode top bar (Atlas, Path steps, key ideas, the
+ * Bible reader), for consistency with the site header (Rob, 2026-12-06):
+ * the pill from tablet up, the ringed medallion on phones.
+ */
+export function FocusJourneyBadge({ className }: { className?: string }) {
+  const data = useContext(JourneyDataContext);
+  if (!data) return null;
+  return (
+    <>
+      <JourneyBadge
+        data={data}
+        compact
+        className={cn("md:hidden", className)}
+      />
+      <JourneyBadge data={data} className={cn("max-md:hidden", className)} />
+    </>
   );
 }

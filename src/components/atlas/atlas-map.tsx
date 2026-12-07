@@ -50,8 +50,7 @@ import type { AtlasJourney, AtlasMoment, AtlasPlace } from "./types";
 import { CONFIDENCE_LABEL } from "./types";
 import { Portrait } from "@/components/myrtle/portrait";
 import { ThemeToggle } from "@/components/myrtle/theme-toggle";
-import { JourneyBadge } from "@/components/shell/journey-badge";
-import type { JourneyData } from "@/lib/progress/hooks";
+import { FocusJourneyBadge } from "@/components/shell/journey-badge";
 import { cn } from "@/lib/cn";
 import { ERAS, type EraId } from "@/lib/story";
 
@@ -75,13 +74,10 @@ export function AtlasMap({
   places,
   journeys,
   moments,
-  progress,
 }: {
   places: AtlasPlace[];
   journeys: AtlasJourney[];
   moments: AtlasMoment[];
-  /** For the My Journey badge, as in the site header. */
-  progress: JourneyData;
 }) {
   const pinned = useMemo(
     () => places.filter((p): p is Pinned => Boolean(p.at)),
@@ -731,12 +727,7 @@ export function AtlasMap({
       </div>
       {/* top right: My Journey (Rob, 2026-12-06), then the theme */}
       <div className="absolute top-3 right-3 z-30 flex items-center gap-2">
-        <JourneyBadge
-          data={progress}
-          compact
-          className="shadow-raised md:hidden"
-        />
-        <JourneyBadge data={progress} className="shadow-raised max-md:hidden" />
+        <FocusJourneyBadge className="shadow-raised" />
         <ThemeToggle />
       </div>
 

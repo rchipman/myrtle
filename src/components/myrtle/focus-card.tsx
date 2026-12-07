@@ -5,6 +5,7 @@ import { X } from "lucide-react";
 import { useEffect, useRef, useState, type ReactNode, type Ref } from "react";
 import { cn } from "@/lib/cn";
 import { ReadingSettings } from "./reading-settings";
+import { FocusJourneyBadge } from "@/components/shell/journey-badge";
 
 export type FocusProgress = {
   /** How many segments the bar has. */
@@ -225,6 +226,7 @@ export function FocusCard({
             >
               {status}
             </p>
+            <FocusJourneyBadge />
             <ReadingSettings />
           </div>
           {select ? (

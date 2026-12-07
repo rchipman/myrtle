@@ -9,7 +9,7 @@ export const metadata: Metadata = { title: "The Path" };
 /**
  * The guided path's front door, full screen like a game board: every session
  * is a stop on a winding road over the antique chart (PathJourney), with the
- * reader's level, title and XP in the corner (PathHud). A stop opens at 80% of
+ * reader's level, title and XP in the corner (the shared My Journey badge). A stop opens at 80% of
  * the cards of the one before; the sessions themselves stay reachable by
  * link, so nothing read is locked away.
  */
