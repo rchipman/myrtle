@@ -279,3 +279,4 @@ Rob asked for bold to reinforce key points, and for the words of God and Jesus t
 - 2026-12-06: The header letterhead is centred on the M, not on the M and flower together (Rob): 3px lower.
 - 2026-12-06: The My Journey ring sits in equal 2px bands (Rob): the margin from the pill's edge, the ring and the gap, then a 30px portrait drawn without the medallion's own cream frame, which had added a fourth band.
 - 2026-12-06: Paths in the nav uses Lucide's footprints icon in place of the threads spline (Rob).
+- 2026-12-06: The Atlas shows the My Journey badge top right beside the theme toggle (Rob): the pill from tablet up, the ringed medallion on phones, where Places and journeys becomes its list icon to make room.
