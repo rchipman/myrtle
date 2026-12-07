@@ -1200,11 +1200,11 @@ function EventPin({
             chosen ? "bg-ink" : "bg-gilt",
           )}
         />
-        {/* the title only when pointed at or chosen: a world of labels would crowd the story's own */}
+        {/* the title only when chosen: a world of labels would crowd the story's own, and the hover card names it */}
         <span
           className={cn(
             "rounded-sm bg-map-land/90 px-1 font-ui text-xs leading-5 whitespace-nowrap text-ink italic",
-            chosen || hovered ? "not-sr-only" : "sr-only",
+            chosen ? "not-sr-only" : "sr-only",
           )}
         >
           {event.title}
