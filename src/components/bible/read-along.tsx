@@ -129,6 +129,9 @@ export function ReadAlong({
   const [now, setNow] = useState(0);
   const [speed, setSpeed] = useState(0);
   const [voice, setVoice] = useState<(Speaker & { key: string }) | undefined>();
+  // the last voice stays while its chip fades out (Rob, 2026-12-07)
+  const [said, setSaid] = useState(voice);
+  if (voice && voice !== said) setSaid(voice);
   const words = useRef<Word[]>([]);
   if (!words.current.length)
     words.current = audio.verses.flatMap((v) =>
@@ -677,27 +680,34 @@ export function ReadAlong({
           </div>
         </div>
       )}
-      {open && voice && (
+      {open && said && (
+        // in and out with a soft fade and lift; still where motion is reduced
         <div
           aria-live="polite"
-          className="fixed bottom-36 left-3 z-40 flex max-w-[60vw] items-center gap-2.5 rounded-full border border-rule bg-surface-raised/95 py-1 pr-4 pl-1 font-ui shadow-raised backdrop-blur-sm md:bottom-20 md:left-5"
+          aria-hidden={!voice}
+          className={cn(
+            "fixed bottom-36 left-3 z-40 flex max-w-[60vw] items-center gap-2.5 rounded-full border border-rule bg-surface-raised/95 py-1 pr-4 pl-1 font-ui shadow-raised backdrop-blur-sm transition-[opacity,translate] duration-200 ease-out motion-reduce:transition-none md:bottom-20 md:left-5 starting:translate-y-1.5 starting:opacity-0",
+            voice
+              ? "translate-y-0 opacity-100"
+              : "pointer-events-none translate-y-1.5 opacity-0",
+          )}
         >
           {/* flex, not inline: an inline box leaves a descender's gap under the portrait */}
           <span
             className={cn(
               "flex shrink-0 rounded-full",
-              voice.divine && "ring-2 ring-(--speech) ring-offset-1",
+              said.divine && "ring-2 ring-(--speech) ring-offset-1",
             )}
           >
-            {voice.key.startsWith("lord|") ? (
+            {said.key.startsWith("lord|") ? (
               // no picture of God: the hand from the cloud
               <GodMark size={36} ring={false} />
             ) : (
               <Portrait
-                id={voice.portrait ?? ""}
+                id={said.portrait ?? ""}
                 alt=""
                 size={36}
-                kind={voice.kind}
+                kind={said.kind}
                 variant="bust"
               />
             )}
@@ -709,10 +719,10 @@ export function ReadAlong({
             <span
               className={cn(
                 "block truncate font-reading text-base leading-tight",
-                voice.divine && "text-(--speech)",
+                said.divine && "text-(--speech)",
               )}
             >
-              {voice.name}
+              {said.name}
             </span>
           </span>
         </div>
