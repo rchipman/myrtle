@@ -4,21 +4,19 @@
  * reading it through, earns the chapter's award ("Listened", "Read
  * through"). Then what is left: the questions, if not all right yet (one at
  * a time, never required in Explorer), and the next chapter. With autoplay
- * on (a toggle on the player), a finished reading carries on to the next
- * chapter after a short countdown unless the reader acts. An award already
+ * on (a toggle on the player), the player itself counts down to the next
+ * chapter (read-along.tsx), and this card sits above it. An award already
  * earned is not celebrated twice; the card just offers what's next.
  */
 import { useEffect, useEffectEvent, useRef, useState } from "react";
 import { useRouter } from "next/navigation";
 import { BookOpenCheck, Headphones, X } from "lucide-react";
 import { Button } from "@/components/myrtle/button";
+import { cn } from "@/lib/cn";
 import {
-  AUTOSTART_KEY,
   CHAPTER_FINISHED,
-  COUNTDOWN,
   IDLE_MS,
   OPEN_CHECK,
-  autoplayOn,
   readingTime,
   type ChapterFinished,
 } from "@/lib/chapter-finish";
@@ -34,11 +32,9 @@ type Finish = {
   xp: boolean;
   /** Questions not all right yet. */
   ask: boolean;
-  /** Seconds before the next chapter starts, or null when it won't. */
-  left: number | null;
-  /** False when the reading ended without earning anything (not enough of
-   * it heard, or the chapter already finished on this visit). */
-  earned: boolean;
+  /** The player is counting down to the next chapter: the card sits above
+   * it, and the next chapter needs no button. */
+  carrying: boolean;
 };
 
 export function ChapterFinish({
@@ -62,7 +58,7 @@ export function ChapterFinish({
   const end = useRef<HTMLDivElement>(null);
   const done = useRef(false);
 
-  const complete = useEffectEvent((how: ChapterWay) => {
+  const complete = useEffectEvent((how: ChapterWay, carrying = false) => {
     if (done.current) return;
     done.current = true;
     const fresh = !chapterWays(getProgress(), book, chapter).has(how);
@@ -77,29 +73,16 @@ export function ChapterFinish({
       fresh,
       xp,
       ask: !!score && score.correct < score.total,
-      left: how === "listened" && next && autoplayOn() ? COUNTDOWN : null,
-      earned: true,
-    });
-  });
-  /** The reading ran out with nothing to award: autoplay still carries on. */
-  const ended = useEffectEvent(() => {
-    if (!next || !autoplayOn()) return;
-    setFinish({
-      how: "listened",
-      fresh: false,
-      xp: false,
-      ask: false,
-      left: COUNTDOWN,
-      earned: false,
+      carrying,
     });
   });
 
   // heard to the end (the player says so)
   useEffect(() => {
     const on = (e: Event) => {
-      const { how, counted } = (e as CustomEvent<ChapterFinished>).detail;
-      if (counted !== false && !done.current) complete(how);
-      else if (how === "listened") ended();
+      const { how, counted, carrying } = (e as CustomEvent<ChapterFinished>)
+        .detail;
+      if (counted !== false && !done.current) complete(how, carrying);
     };
     window.addEventListener(CHAPTER_FINISHED, on);
     return () => window.removeEventListener(CHAPTER_FINISHED, on);
@@ -140,35 +123,18 @@ export function ChapterFinish({
     };
   }, [words]);
 
-  function goNext(play: boolean) {
+  function goNext() {
     if (!next) return;
-    // the page to start on, so an ask no player takes up goes stale
-    if (play) sessionStorage.setItem(AUTOSTART_KEY, next.href);
-    // the page left stays mounted, hidden, for going back: don't leave a
-    // countdown in it to fire again on return
+    // the page left stays mounted, hidden, for going back: leave it closed
     setFinish(null);
     router.push(next.href);
   }
-  const carryOn = useEffectEvent(() => goNext(true));
 
-  // the countdown
-  const left = finish?.left ?? null;
-  useEffect(() => {
-    if (left === null) return;
-    const id = setTimeout(() => {
-      if (left <= 1) return carryOn();
-      setFinish((f) => (f && f.left !== null ? { ...f, left: f.left - 1 } : f));
-    }, 1000);
-    return () => clearTimeout(id);
-  }, [left]);
-
-  const stay = () => setFinish((f) => f && { ...f, left: null });
   useEffect(() => {
     if (!finish) return;
     const key = (e: KeyboardEvent) => {
-      if (e.key !== "Escape") return;
-      if (finish.left !== null) stay();
-      else setFinish(null);
+      // while the player counts down, Escape is its to stop
+      if (e.key === "Escape" && !finish.carrying) setFinish(null);
     };
     window.addEventListener("keydown", key);
     return () => window.removeEventListener("keydown", key);
@@ -183,7 +149,10 @@ export function ChapterFinish({
         <div
           role="region"
           aria-label={`${title} finished`}
-          className="fixed inset-x-0 bottom-20 z-40 mx-auto w-[min(100%-2rem,32rem)] rounded-xl border border-rule-strong bg-surface-raised p-4 font-ui text-ink shadow-raised"
+          className={cn(
+            "fixed inset-x-0 z-40 mx-auto w-[min(100%-2rem,32rem)] rounded-xl border border-rule-strong bg-surface-raised p-4 font-ui text-ink shadow-raised",
+            finish.carrying ? "bottom-36" : "bottom-20",
+          )}
         >
           <div className="flex items-start gap-3">
             <span
@@ -193,9 +162,7 @@ export function ChapterFinish({
               <Icon className="size-5" />
             </span>
             <div className="flex-1" role="status">
-              {!finish.earned ? (
-                <p className="text-base">The reading of {title} is over.</p>
-              ) : finish.fresh ? (
+              {finish.fresh ? (
                 <>
                   <p className="type-ui-label text-ink-muted">
                     Chapter award: {award}
@@ -216,11 +183,6 @@ export function ChapterFinish({
                   {finish.how === "listened"
                     ? `You've heard ${title} before.`
                     : `You've read ${title} before.`}
-                </p>
-              )}
-              {finish.left !== null && next && (
-                <p className="mt-1 text-sm text-ink-muted">
-                  {next.label} starts in {finish.left}.
                 </p>
               )}
             </div>
@@ -245,15 +207,8 @@ export function ChapterFinish({
                 Try a question
               </Button>
             )}
-            {finish.left !== null && (
-              <Button variant="secondary" onClick={stay}>
-                Stay here
-              </Button>
-            )}
-            {next && (
-              <Button onClick={() => goNext(finish.left !== null)}>
-                {finish.left !== null ? "Play now" : `Go to ${next.label}`}
-              </Button>
+            {next && !finish.carrying && (
+              <Button onClick={goNext}>Go to {next.label}</Button>
             )}
           </div>
         </div>

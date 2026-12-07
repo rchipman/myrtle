@@ -13,6 +13,7 @@
  * belongs to the verse, and whoever is speaking shows at the bottom left.
  * The verse menu's "Play from here" (verse-menu.tsx) starts it at a verse.
  */
+import { useRouter } from "next/navigation";
 import { GodMark } from "@/components/myrtle/god-mark";
 import {
   ListEnd,
@@ -31,6 +32,7 @@ import {
   useEffectEvent,
   useRef,
   useState,
+  type CSSProperties,
   type ReactNode,
 } from "react";
 import { Portrait } from "@/components/myrtle/portrait";
@@ -45,7 +47,10 @@ import { PLAY_FROM } from "./verse-menu";
 import {
   AUTOPLAY_KEY,
   AUTOSTART_KEY,
+  COUNTDOWN,
   HEARD_SHARE,
+  OPEN_CHECK,
+  autoplayOn,
   sendChapterFinished,
 } from "@/lib/chapter-finish";
 
@@ -110,11 +115,11 @@ export function ReadAlong({
   speakers,
   cues,
   prefix,
-  hasNext = false,
+  next,
 }: {
   audio: ChapterAudio;
-  /** There is a chapter after this one, to play next when it ends. */
-  hasNext?: boolean;
+  /** The chapter after this one, to play next when it ends. */
+  next?: { href: string; label: string };
   /** Each verse's spoken ranges, innermost first (as the text sets them). */
   speech: Record<number, VerseSpeech[]>;
   speakers: Record<string, Speaker>;
@@ -123,6 +128,7 @@ export function ReadAlong({
   /** The verse ids' prefix: `${prefix}-v${n}`. */
   prefix: string;
 }) {
+  const router = useRouter();
   const player = useRef<HTMLAudioElement>(null);
   /** This player's version: it acts only while that version is shown. */
   const version = prefix.toUpperCase();
@@ -130,6 +136,12 @@ export function ReadAlong({
   const from = audio.start ?? 0;
   const to = audio.end ?? audio.duration;
   const [open, setOpen] = useState(false);
+  /** Seconds before the next chapter starts: the bar is a countdown ring
+   * (Rob, 2026-12-07: "they animate closed into a circle and then count
+   * down ... then they regrow"). */
+  const [left, setLeft] = useState<number | null>(null);
+  /** Started by the chapter before: the bar grows out of its ring. */
+  const [grow, setGrow] = useState(false);
   const [playing, setPlaying] = useState(false);
   const [failed, setFailed] = useState(false);
   const [now, setNow] = useState(0);
@@ -212,6 +224,7 @@ export function ReadAlong({
       return () => clearTimeout(id);
     }
     sessionStorage.removeItem(AUTOSTART_KEY);
+    setGrow(true);
     setOpen(true);
     // a browser that won't play unasked leaves the button to press
     void player.current?.play().catch(() => setOpen(false));
@@ -552,15 +565,61 @@ export function ReadAlong({
     if (player.current) player.current.playbackRate = SPEEDS[s];
   }
 
-  /** The reading is over: close the player and finish the chapter. */
+  /** The reading is over: finish the chapter, and count down to the next
+   * one with autoplay on, else close the player. */
   function finished() {
     const done = heard.current >= audio.duration * HEARD_SHARE;
     heard.current = 0;
     heardAt.current = -1;
     setPlaying(false);
+    if (next && autoplayOn()) {
+      setVoice(undefined);
+      setLeft(COUNTDOWN);
+      sendChapterFinished("listened", done, true);
+      return;
+    }
     close();
     sendChapterFinished("listened", done);
   }
+
+  /** Stop the countdown and stay on this chapter. */
+  function stay() {
+    setLeft(null);
+    close();
+  }
+  function goNext() {
+    if (!next) return;
+    // the page to start on, so an ask no player takes up goes stale
+    sessionStorage.setItem(AUTOSTART_KEY, next.href);
+    router.push(next.href);
+    // the page left stays mounted, hidden, for going back: leave it closed
+    setLeft(null);
+    close();
+  }
+  const carryOn = useEffectEvent(goNext);
+  useEffect(() => {
+    if (left === null) return;
+    const id = setTimeout(
+      () => (left <= 1 ? carryOn() : setLeft(left - 1)),
+      1000,
+    );
+    return () => clearTimeout(id);
+  }, [left]);
+  // Escape, or the finish card's "Try a question", stays here
+  const holdOn = useEffectEvent((e: Event) => {
+    if (left === null) return;
+    if (e instanceof KeyboardEvent && e.key !== "Escape") return;
+    stay();
+  });
+  useEffect(() => {
+    const on = (e: Event) => holdOn(e);
+    window.addEventListener("keydown", on);
+    window.addEventListener(OPEN_CHECK, on);
+    return () => {
+      window.removeEventListener("keydown", on);
+      window.removeEventListener(OPEN_CHECK, on);
+    };
+  }, []);
 
   const minutes = Math.max(1, Math.round(audio.duration / 60000));
   /** Where in the chapter's reading, from its start. */
@@ -596,111 +655,133 @@ export function ReadAlong({
           aria-label="Chapter reading"
           className="pointer-events-none fixed inset-x-0 bottom-20 z-40 flex justify-center px-3"
         >
-          <div className="pointer-events-auto flex items-center gap-1 rounded-full border border-rule bg-surface-raised/95 py-1 pr-1.5 pl-1.5 font-ui shadow-raised backdrop-blur-sm">
-            <IconButton label="Back a verse" onClick={() => step(-1)}>
-              <SkipBack className="size-4" />
-            </IconButton>
-            <IconButton
-              label={playing ? "Pause" : "Play"}
-              onClick={() => (playing ? player.current?.pause() : start())}
-              strong
+          <div className="pointer-events-auto relative">
+            <div
+              inert={left !== null}
+              className={cn(
+                "flex items-center gap-1 rounded-full border border-rule bg-surface-raised/95 py-1 pr-1.5 pl-1.5 font-ui shadow-raised backdrop-blur-sm",
+                // into a ring and back: the pill's sides close in to a circle
+                // its own height, its controls fading
+                "[clip-path:inset(-1rem_round_999px)] transition-[clip-path] duration-300 ease-out *:transition-opacity *:duration-200 motion-reduce:transition-none motion-reduce:*:transition-none",
+                left !== null &&
+                  "[clip-path:inset(0_calc(50%-1.4375rem)_round_999px)] *:opacity-0",
+                grow &&
+                  "starting:[clip-path:inset(0_calc(50%-1.4375rem)_round_999px)] *:starting:opacity-0",
+              )}
             >
-              {playing ? (
-                <Pause className="size-4" />
+              <IconButton label="Back a verse" onClick={() => step(-1)}>
+                <SkipBack className="size-4" />
+              </IconButton>
+              <IconButton
+                label={playing ? "Pause" : "Play"}
+                onClick={() => (playing ? player.current?.pause() : start())}
+                strong
+              >
+                {playing ? (
+                  <Pause className="size-4" />
+                ) : (
+                  <Play className="size-4" />
+                )}
+              </IconButton>
+              <IconButton label="Next verse" onClick={() => step(1)}>
+                <SkipForward className="size-4" />
+              </IconButton>
+              {failed ? (
+                <span className="px-2 type-ui-caption text-ink-muted">
+                  The reading did not load.
+                </span>
               ) : (
-                <Play className="size-4" />
+                <label className="flex items-center gap-2 px-2 type-ui-caption text-ink-muted tabular-nums">
+                  <span className="hidden sm:inline">{clock(at)}</span>
+                  <input
+                    type="range"
+                    min={from}
+                    max={to}
+                    step={1000}
+                    value={Math.min(Math.max(now, from), to)}
+                    onChange={(e) => {
+                      const ms = Number(e.target.value);
+                      setNow(ms);
+                      seek(ms);
+                    }}
+                    aria-label="Where in the chapter"
+                    aria-valuetext={`${clock(at)} of ${clock(audio.duration)}`}
+                    className="h-1 w-24 cursor-pointer accent-(--speech) sm:w-40"
+                  />
+                  <span>{clock(audio.duration)}</span>
+                </label>
               )}
-            </IconButton>
-            <IconButton label="Next verse" onClick={() => step(1)}>
-              <SkipForward className="size-4" />
-            </IconButton>
-            {failed ? (
-              <span className="px-2 type-ui-caption text-ink-muted">
-                The reading did not load.
-              </span>
-            ) : (
-              <label className="flex items-center gap-2 px-2 type-ui-caption text-ink-muted tabular-nums">
-                <span className="hidden sm:inline">{clock(at)}</span>
-                <input
-                  type="range"
-                  min={from}
-                  max={to}
-                  step={1000}
-                  value={Math.min(Math.max(now, from), to)}
-                  onChange={(e) => {
-                    const ms = Number(e.target.value);
-                    setNow(ms);
-                    seek(ms);
-                  }}
-                  aria-label="Where in the chapter"
-                  aria-valuetext={`${clock(at)} of ${clock(audio.duration)}`}
-                  className="h-1 w-24 cursor-pointer accent-(--speech) sm:w-40"
-                />
-                <span>{clock(audio.duration)}</span>
-              </label>
-            )}
-            <button
-              type="button"
-              onClick={togglePanel}
-              aria-pressed={panelOn}
-              title="Panel: turn to who and what the story is on as it is read"
-              className={cn(
-                "grid size-9 place-items-center rounded-full focus-visible:outline-2 focus-visible:outline-focus",
-                panelOn
-                  ? "bg-surface-sunken text-ink"
-                  : "text-ink-muted hover:bg-ink/5 hover:text-ink",
-              )}
-            >
-              <PanelRight aria-hidden className="size-4" />
-              <span className="sr-only">
-                Let the side panel follow the reading
-              </span>
-            </button>
-            <button
-              type="button"
-              onClick={toggleFocus}
-              aria-pressed={focusOn}
-              title="Focus: keep the line being read in one place and fade the rest"
-              className={cn(
-                "grid size-9 place-items-center rounded-full focus-visible:outline-2 focus-visible:outline-focus",
-                focusOn
-                  ? "bg-surface-sunken text-ink"
-                  : "text-ink-muted hover:bg-ink/5 hover:text-ink",
-              )}
-            >
-              <TextCursorInput aria-hidden className="size-4" />
-              <span className="sr-only">Focus on the line being read</span>
-            </button>
-            {hasNext && (
               <button
                 type="button"
-                onClick={toggleAutoNext}
-                aria-pressed={autoNext}
-                title="Autoplay: play the next chapter when this one ends"
+                onClick={togglePanel}
+                aria-pressed={panelOn}
+                title="Panel: turn to who and what the story is on as it is read"
                 className={cn(
                   "grid size-9 place-items-center rounded-full focus-visible:outline-2 focus-visible:outline-focus",
-                  autoNext
+                  panelOn
                     ? "bg-surface-sunken text-ink"
                     : "text-ink-muted hover:bg-ink/5 hover:text-ink",
                 )}
               >
-                <ListEnd aria-hidden className="size-4" />
+                <PanelRight aria-hidden className="size-4" />
                 <span className="sr-only">
-                  Play the next chapter when this one ends
+                  Let the side panel follow the reading
                 </span>
               </button>
+              <button
+                type="button"
+                onClick={toggleFocus}
+                aria-pressed={focusOn}
+                title="Focus: keep the line being read in one place and fade the rest"
+                className={cn(
+                  "grid size-9 place-items-center rounded-full focus-visible:outline-2 focus-visible:outline-focus",
+                  focusOn
+                    ? "bg-surface-sunken text-ink"
+                    : "text-ink-muted hover:bg-ink/5 hover:text-ink",
+                )}
+              >
+                <TextCursorInput aria-hidden className="size-4" />
+                <span className="sr-only">Focus on the line being read</span>
+              </button>
+              {next && (
+                <button
+                  type="button"
+                  onClick={toggleAutoNext}
+                  aria-pressed={autoNext}
+                  title="Autoplay: play the next chapter when this one ends"
+                  className={cn(
+                    "grid size-9 place-items-center rounded-full focus-visible:outline-2 focus-visible:outline-focus",
+                    autoNext
+                      ? "bg-surface-sunken text-ink"
+                      : "text-ink-muted hover:bg-ink/5 hover:text-ink",
+                  )}
+                >
+                  <ListEnd aria-hidden className="size-4" />
+                  <span className="sr-only">
+                    Play the next chapter when this one ends
+                  </span>
+                </button>
+              )}
+              <button
+                type="button"
+                onClick={nextSpeed}
+                aria-label={`Speed ${SPEEDS[speed]}×; change`}
+                className="min-w-11 rounded-full px-2 py-1.5 type-ui-caption text-ink-muted tabular-nums hover:bg-ink/5 hover:text-ink focus-visible:outline-2 focus-visible:outline-focus"
+              >
+                {SPEEDS[speed]}×
+              </button>
+              <IconButton label="Stop listening" onClick={close}>
+                <X className="size-4" />
+              </IconButton>
+            </div>
+            {left !== null && next && (
+              <Countdown
+                left={left}
+                label={next.label}
+                onPlay={goNext}
+                onStay={stay}
+              />
             )}
-            <button
-              type="button"
-              onClick={nextSpeed}
-              aria-label={`Speed ${SPEEDS[speed]}×; change`}
-              className="min-w-11 rounded-full px-2 py-1.5 type-ui-caption text-ink-muted tabular-nums hover:bg-ink/5 hover:text-ink focus-visible:outline-2 focus-visible:outline-focus"
-            >
-              {SPEEDS[speed]}×
-            </button>
-            <IconButton label="Stop listening" onClick={close}>
-              <X className="size-4" />
-            </IconButton>
           </div>
         </div>
       )}
@@ -836,6 +917,83 @@ function NarratorCard() {
       >
         More about Bob at bobsouer.com
       </a>
+    </div>
+  );
+}
+
+/** Around the ring: its circumference, for the stroke that runs down. */
+const RING = 2 * Math.PI * 19;
+
+/**
+ * The player closed to a ring, counting down to the next chapter: the ring
+ * empties over the countdown, the seconds left inside it. Pressing it plays
+ * now; the small X (or Escape) stays here. Where motion is reduced the ring
+ * steps down each second instead of running.
+ */
+function Countdown({
+  left,
+  label,
+  onPlay,
+  onStay,
+}: {
+  left: number;
+  label: string;
+  onPlay: () => void;
+  onStay: () => void;
+}) {
+  return (
+    <div className="absolute inset-0 m-auto size-11.5 transition-opacity delay-150 duration-200 motion-reduce:transition-none starting:opacity-0">
+      <button
+        type="button"
+        onClick={onPlay}
+        aria-label={`${label} starts in ${left}. Play it now`}
+        title={`Play ${label} now`}
+        className="grid size-full place-items-center rounded-full text-ink focus-visible:outline-2 focus-visible:outline-focus"
+      >
+        <svg
+          aria-hidden
+          viewBox="0 0 46 46"
+          className="absolute inset-0 -rotate-90"
+        >
+          <circle
+            cx="23"
+            cy="23"
+            r="19"
+            fill="none"
+            strokeWidth="2.5"
+            className="stroke-rule"
+          />
+          <circle
+            cx="23"
+            cy="23"
+            r="19"
+            fill="none"
+            strokeWidth="2.5"
+            strokeLinecap="round"
+            strokeDasharray={RING}
+            style={
+              {
+                "--ring": `${RING}px`,
+                "--done": `${RING * (1 - left / COUNTDOWN)}px`,
+              } as CSSProperties
+            }
+            className="stroke-ink transition-[stroke-dashoffset] duration-[5s] ease-linear [stroke-dashoffset:var(--ring)] motion-reduce:transition-none motion-reduce:[stroke-dashoffset:var(--done)] starting:[stroke-dashoffset:0]"
+          />
+        </svg>
+        <span className="relative type-ui-label tabular-nums">{left}</span>
+      </button>
+      <span aria-live="polite" className="sr-only">
+        {label} starts in {left}.
+      </span>
+      <button
+        type="button"
+        onClick={onStay}
+        aria-label="Stay here"
+        title="Stay here"
+        className="absolute -top-1.5 -right-1.5 grid size-6 place-items-center rounded-full border border-rule bg-surface-raised text-ink-muted shadow-raised hover:text-ink focus-visible:outline-2 focus-visible:outline-focus"
+      >
+        <X aria-hidden className="size-3" />
+      </button>
     </div>
   );
 }

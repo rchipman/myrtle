@@ -253,7 +253,7 @@ export default async function Page({
                       speakers={chapterSpeakers(blocks)}
                       cues={links.cues}
                       prefix={t.id.toLowerCase()}
-                      hasNext={!!next}
+                      next={next || undefined}
                     />
                   )}
                   <ChapterText
