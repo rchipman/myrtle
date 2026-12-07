@@ -1537,3 +1537,28 @@ html .tr-pair[data-pick="KJV"] [data-tr="BSB"] {
   margin-top: 0.25rem;
   position-try-fallbacks: flip-inline;
 }
+
+/* The Bible reader's bar names the chapter only once its big title has
+   scrolled away (Rob: "lots of repetition"). Where scroll-driven animation
+   isn't supported the bar keeps it. */
+@supports (animation-timeline: view()) {
+  body:has(.chapter-title) {
+    timeline-scope: --chapter-title;
+  }
+  .chapter-title {
+    view-timeline: --chapter-title block;
+  }
+  .chapter-bar-title {
+    animation: chapter-bar-title linear both;
+    animation-timeline: --chapter-title;
+    animation-range: exit 40% exit 100%;
+  }
+  @keyframes chapter-bar-title {
+    from {
+      opacity: 0;
+    }
+    to {
+      opacity: 1;
+    }
+  }
+}

@@ -171,19 +171,16 @@ export default async function Page({
         leaveHref={back}
         leaveLabel={`Close ${title}: back to the books of the Bible`}
       >
-        <p className="truncate type-ui-label text-ink">{title}</p>
+        {/* shown once the page title has scrolled away (globals.css) */}
+        <p className="chapter-bar-title truncate type-ui-label text-ink">
+          {title}
+        </p>
       </FocusBar>
       {/* Line length is the reader's (Reading Settings), counted at the reading size */}
       <article className="mx-auto w-full max-w-(--read-measure) pb-12 font-read text-read-0">
-        <header className="pt-8 pb-6">
-          <Link
-            href={back}
-            className="type-ui-label text-ink-muted underline decoration-rule-strong underline-offset-4 hover:text-ink"
-          >
-            {book.name}
-          </Link>
+        <header className="pt-6 pb-6">
           <div className="mt-1 flex items-center gap-2">
-            <h1 className="type-headline-l">{title}</h1>
+            <h1 className="chapter-title type-headline-l">{title}</h1>
             {/* how to read the page, folded into a small (i) (Rob: "maybe its just a small tooltip?") */}
             <button
               type="button"
