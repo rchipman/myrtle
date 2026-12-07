@@ -17,10 +17,17 @@
  *  - Book complete: every key idea in the book read. XP.bookComplete.
  *  - Bookmarks (a book of the Bible, or one arc of a long book): every chapter
  *    in it marked read in the Bible reader, then its reflection written. No
- *    XP: the bookmark is the reward, so tapping chapters earns none.
+ *    XP for the award itself, and a tap earns none: a chapter heard or read
+ *    through does (below).
  *  - Milestone review passed (see milestones.ts): XP.milestone, first pass only.
  *  - Deep dive complete: the latest answer to every one of its questions is
  *    right (misses can be answered again). XP.deepDive.
+ *  - Chapter finished (Rob, 2026-12-07: "reading should feel as rewarding as
+ *    completing a path or quiz"): heard to the end or read through, which
+ *    Myrtle sees rather than a tap. XP.chapter once per chapter.
+ *  - Notes, highlights and saved verses (Rob, 2026-12-07): XP.firstMark for
+ *    the first of each kind only; after that they climb their own badges
+ *    ("marks" awards), not XP.
  */
 import {
   bookTestStanding,
@@ -50,7 +57,43 @@ export const XP = {
   bookComplete: 25,
   milestone: 15,
   deepDive: 25,
+  chapter: 10,
+  firstMark: 5,
 } as const;
+
+/** The kinds of mark a badge counts. */
+export type MarkKind = "note" | "highlight" | "saved";
+
+/**
+ * Marks ever made of each kind, by id: a note written, a tone chosen, or the
+ * verses simply saved. Removing a mark later doesn't take a badge back.
+ */
+export function markCounts(state: ProgressState): Record<MarkKind, number> {
+  const ids: Record<MarkKind, Set<string>> = {
+    note: new Set(),
+    highlight: new Set(),
+    saved: new Set(),
+  };
+  for (const m of state.marks) {
+    if (m.gone) continue;
+    if (m.note?.trim()) ids.note.add(m.id);
+    if (m.tone) ids.highlight.add(m.id);
+    if (!m.tone && !m.note?.trim()) ids.saved.add(m.id);
+  }
+  return {
+    note: ids.note.size,
+    highlight: ids.highlight.size,
+    saved: ids.saved.size,
+  };
+}
+
+/** Chapters Myrtle saw finished (heard to the end or read through). */
+export function chaptersFinished(state: ProgressState): number {
+  const done = new Set<string>();
+  for (const c of state.chapters)
+    if (c.how?.length) done.add(`${c.book}/${c.chapter}`);
+  return done.size;
+}
 
 /** A milestone review is passed with at least this share right. */
 export const PASS_SHARE = 0.8;
@@ -467,6 +510,8 @@ export type XpBreakdown = {
   books: number;
   milestones: number;
   dives: number;
+  chapters: number;
+  marks: number;
   total: number;
 };
 
@@ -503,6 +548,10 @@ export function xpBreakdown(
     milestones:
       new Set(state.milestones.filter(isPass).map((m) => m.milestone)).size *
       XP.milestone,
+    chapters: chaptersFinished(state) * XP.chapter,
+    marks:
+      Object.values(markCounts(state)).filter((n) => n > 0).length *
+      XP.firstMark,
   };
   return {
     ...x,
@@ -513,7 +562,9 @@ export function xpBreakdown(
       x.days +
       x.books +
       x.milestones +
-      x.dives,
+      x.dives +
+      x.chapters +
+      x.marks,
   };
 }
 
@@ -607,6 +658,8 @@ export type AwardFacts = {
   dives: Map<string, { right: number; total: number }>;
   /** Each path's sessions complete, of its total (the Path's own rule). */
   paths: Map<string, { done: number; total: number }>;
+  /** Notes, highlights and saves made (marks badges). */
+  marks?: Record<MarkKind, number>;
 };
 
 export function isEarned(rule: Award["rule"], f: AwardFacts): boolean {
@@ -631,6 +684,8 @@ export function isEarned(rule: Award["rule"], f: AwardFacts): boolean {
       const p = f.paths.get(rule.path);
       return p !== undefined && p.total > 0 && p.done === p.total;
     }
+    case "marks":
+      return (f.marks?.[rule.kind] ?? 0) >= rule.count;
   }
 }
 
@@ -695,6 +750,11 @@ export function awardProgress(
       const p = f.paths.get(rule.path);
       return { have: p?.done ?? 0, need: p?.total ?? 0 };
     }
+    case "marks":
+      return {
+        have: Math.min(f.marks?.[rule.kind] ?? 0, rule.count),
+        need: rule.count,
+      };
   }
 }
 
@@ -788,6 +848,7 @@ export function summarize<
       ]),
     ),
     paths: pathsDone(state, catalog),
+    marks: markCounts(state),
   };
   return {
     xp,

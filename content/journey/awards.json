@@ -7,6 +7,7 @@
       "type": "streak",
       "days": 7
     },
+    "series": "days-on-the-road",
     "summary": "Read or answer a question on 7 days in a row.",
     "meaning": [
       "A week is the Bible's first rhythm: six days of work and a day of rest. A short visit each day for a week is a good start on any road."
@@ -26,6 +27,7 @@
       "type": "streak",
       "days": 30
     },
+    "series": "days-on-the-road",
     "summary": "Read or answer a question on 30 days in a row.",
     "meaning": [
       "A month of small visits adds up. Israel's old teaching pictures God's words kept close at home and on the road, at the start and end of each day."
@@ -45,6 +47,7 @@
       "type": "streak",
       "days": 100
     },
+    "series": "days-on-the-road",
     "summary": "Read or answer a question on 100 days in a row.",
     "meaning": [
       "A hundred days is a long walk. The first psalm pictures a person who keeps returning to God's words as a tree by a stream, steady through every season."
@@ -2906,6 +2909,198 @@
       "translation": "BSB",
       "text": "They asked each other, “Were not our hearts burning within us as He spoke with us on the road and opened the Scriptures to us?”"
     },
+    "status": "draft"
+  },
+  {
+    "id": "margin-notes-1",
+    "title": "A note in the margin",
+    "kind": "marks",
+    "rule": {
+      "type": "marks",
+      "kind": "note",
+      "count": 1
+    },
+    "series": "margin-notes",
+    "summary": "Write a note on a verse in the Bible reader.",
+    "meaning": [
+      "People have written in the margins of their Bibles for hundreds of years: a question, a prayer, a thought for later. Your first note starts your own margin."
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "margin-notes-10",
+    "title": "Ten notes in the margin",
+    "kind": "marks",
+    "rule": {
+      "type": "marks",
+      "kind": "note",
+      "count": 10
+    },
+    "series": "margin-notes",
+    "summary": "Write notes on 10 passages in the Bible reader.",
+    "meaning": [
+      "Ten notes is a conversation with the text. Reading back over them later often shows what you were living through when you wrote them."
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "margin-notes-50",
+    "title": "Fifty notes in the margin",
+    "kind": "marks",
+    "rule": {
+      "type": "marks",
+      "kind": "note",
+      "count": 50
+    },
+    "series": "margin-notes",
+    "summary": "Write notes on 50 passages in the Bible reader.",
+    "meaning": [
+      "Fifty notes make a commentary of your own. Some old Bibles are treasured less for the printing than for the notes a reader left in them."
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "margin-notes-100",
+    "title": "A hundred notes in the margin",
+    "kind": "marks",
+    "rule": {
+      "type": "marks",
+      "kind": "note",
+      "count": 100
+    },
+    "series": "margin-notes",
+    "summary": "Write notes on 100 passages in the Bible reader.",
+    "meaning": [
+      "A hundred notes is a long habit of reading slowly and answering back. Many Jewish and Christian readers have counted that kind of study as a form of prayer."
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "highlights-1",
+    "title": "A first highlight",
+    "kind": "marks",
+    "rule": {
+      "type": "marks",
+      "kind": "highlight",
+      "count": 1
+    },
+    "series": "highlights",
+    "summary": "Highlight a verse in the Bible reader.",
+    "meaning": [
+      "A highlight says: this one mattered. Readers have long marked their Bibles by hand, underlining a verse to find it again."
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "highlights-10",
+    "title": "Ten highlights",
+    "kind": "marks",
+    "rule": {
+      "type": "marks",
+      "kind": "highlight",
+      "count": 10
+    },
+    "series": "highlights",
+    "summary": "Highlight 10 passages in the Bible reader.",
+    "meaning": [
+      "Ten highlights start to show what speaks to you. The colors can mean whatever you like: comfort, a question, a promise."
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "highlights-50",
+    "title": "Fifty highlights",
+    "kind": "marks",
+    "rule": {
+      "type": "marks",
+      "kind": "highlight",
+      "count": 50
+    },
+    "series": "highlights",
+    "summary": "Highlight 50 passages in the Bible reader.",
+    "meaning": [
+      "Fifty highlights make a map of your reading. Flip back through and you can see where you lingered."
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "highlights-100",
+    "title": "A hundred highlights",
+    "kind": "marks",
+    "rule": {
+      "type": "marks",
+      "kind": "highlight",
+      "count": 100
+    },
+    "series": "highlights",
+    "summary": "Highlight 100 passages in the Bible reader.",
+    "meaning": [
+      "A hundred highlights is a Bible that has become your own, marked where it met you."
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "saved-verses-1",
+    "title": "A first saved verse",
+    "kind": "marks",
+    "rule": {
+      "type": "marks",
+      "kind": "saved",
+      "count": 1
+    },
+    "series": "saved-verses",
+    "summary": "Save a verse in the Bible reader.",
+    "meaning": [
+      "Saving a verse keeps it close, ready in My Journey when you want it again."
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "saved-verses-10",
+    "title": "Ten saved verses",
+    "kind": "marks",
+    "rule": {
+      "type": "marks",
+      "kind": "saved",
+      "count": 10
+    },
+    "series": "saved-verses",
+    "summary": "Save 10 passages in the Bible reader.",
+    "meaning": [
+      "Ten saved passages are a small collection. Many readers keep a handful of verses to come back to on hard days."
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "saved-verses-50",
+    "title": "Fifty saved verses",
+    "kind": "marks",
+    "rule": {
+      "type": "marks",
+      "kind": "saved",
+      "count": 50
+    },
+    "series": "saved-verses",
+    "summary": "Save 50 passages in the Bible reader.",
+    "meaning": [
+      "Fifty saved passages are a treasury. Psalm 119 pictures God's words as worth more than gold."
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "saved-verses-100",
+    "title": "A hundred saved verses",
+    "kind": "marks",
+    "rule": {
+      "type": "marks",
+      "kind": "saved",
+      "count": 100
+    },
+    "series": "saved-verses",
+    "summary": "Save 100 passages in the Bible reader.",
+    "meaning": [
+      "A hundred saved passages is a lifetime's shelf, gathered one verse at a time."
+    ],
     "status": "draft"
   }
 ]

@@ -1127,6 +1127,7 @@ export function validate(
       "bible-arc": "bookmark",
       "deep-dive-complete": "deep-dive",
       "path-complete": "path",
+      marks: "marks",
     };
     if ((kindFor[a.rule.type as keyof typeof kindFor] ?? "habit") !== a.kind)
       err(
@@ -1137,6 +1138,36 @@ export function validate(
     if (a.quote) quote(a.file, `${at}.quote`, a.quote);
     prose(a.file, `${at}.meaning`, a.meaning);
   });
+
+  // a progressive badge's tiers: one rule, rising, in order
+  const series = new Map<string, typeof content.awards>();
+  for (const a of content.awards)
+    if (a.series) series.set(a.series, [...(series.get(a.series) ?? []), a]);
+  for (const [id, tiers] of series) {
+    const key = (a: (typeof tiers)[number]) =>
+      a.rule.type === "marks" ? `marks:${a.rule.kind}` : a.rule.type;
+    const size = (a: (typeof tiers)[number]) =>
+      a.rule.type === "marks"
+        ? a.rule.count
+        : a.rule.type === "streak"
+          ? a.rule.days
+          : NaN;
+    if (
+      new Set(tiers.map(key)).size > 1 ||
+      new Set(tiers.map((a) => a.kind)).size > 1
+    )
+      err(
+        tiers[0].file,
+        `series ${id}`,
+        "a series' tiers need one rule and kind",
+      );
+    else if (tiers.some((a, i) => i > 0 && !(size(a) > size(tiers[i - 1]))))
+      err(
+        tiers[0].file,
+        `series ${id}`,
+        "a series' tiers must rise, in order (streak or marks)",
+      );
+  }
 
   return issues;
 }

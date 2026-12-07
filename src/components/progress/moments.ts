@@ -42,6 +42,9 @@ export type MomentData = {
     summary: string;
     kind?: string;
     art?: { src: string; focus: number };
+    /** A progressive badge's series, and what the tier means. */
+    series?: string;
+    meaning?: string[];
   }>;
   catalog: { books: Array<{ id: string; title: string }> };
   cardTitles?: Record<string, string>;
@@ -194,6 +197,19 @@ export function nextMoment(
 
   if (pending.awards.length > 0) {
     const a = data.awards.find((x) => x.id === pending.awards[0])!;
+    // a progressive badge's tier: its level, and what it means
+    const tiers = a.series
+      ? data.awards.filter((x) => x.series === a.series)
+      : [];
+    if (tiers.length > 0)
+      return {
+        keys: [`award:${a.id}`],
+        overline: `Badge, level ${tiers.indexOf(a) + 1} of ${tiers.length}`,
+        title: a.title,
+        text: a.meaning?.[0] ?? a.summary,
+        placeholder: a.title,
+        href: "/journey#awards",
+      };
     return {
       keys: [`award:${a.id}`],
       overline: a.kind === "bookmark" ? "New bookmark" : "New award",

@@ -217,6 +217,16 @@ function XpTable({ j }: { j: Journey }) {
     ["Finishing a book's key ideas", `${XP.bookComplete}`, j.xp.books],
     ["Passing a milestone review", `${XP.milestone}`, j.xp.milestones],
     ["Completing a deep dive", `${XP.deepDive}`, j.xp.dives],
+    [
+      "Hearing a chapter to the end, or reading it through",
+      `${XP.chapter}`,
+      j.xp.chapters,
+    ],
+    [
+      "Your first note, first highlight, first save",
+      `${XP.firstMark}`,
+      j.xp.marks,
+    ],
   ];
   return (
     <table className="w-full font-ui text-sm">
@@ -579,6 +589,7 @@ const AWARD_KIND: Record<Award["kind"], string> = {
   "deep-dive": "Deep dive",
   path: "Path",
   bookmark: "Bookmark",
+  marks: "Your Bible",
 };
 
 const isBookmark = (a: Award) =>
@@ -616,7 +627,37 @@ const AWARD_ROWS: Array<{ kind: Award["kind"]; label: string }> = [
   { kind: "path", label: "Paths" },
   { kind: "deep-dive", label: "People" },
   { kind: "habit", label: "Habits" },
+  { kind: "marks", label: "Notes, highlights and saves" },
 ];
+
+/** A progressive badge: where the reader stands in its series. */
+type Tier = { level: number; of: number; next?: Award };
+
+/**
+ * One badge per series (Rob, 2026-12-07): the highest tier earned, or the
+ * first if none is, with the next tier to climb to. Awards outside a series
+ * stand alone.
+ */
+function badges(awards: Award[], earned: Set<string>) {
+  const out: Array<{ a: Award; tier?: Tier }> = [];
+  const seen = new Set<string>();
+  for (const a of awards) {
+    if (!a.series) {
+      out.push({ a });
+      continue;
+    }
+    if (seen.has(a.series)) continue;
+    seen.add(a.series);
+    const tiers = awards.filter((x) => x.series === a.series);
+    const got = tiers.filter((x) => earned.has(x.id)).length;
+    const at = Math.max(got - 1, 0);
+    out.push({
+      a: tiers[at],
+      tier: { level: got, of: tiers.length, next: tiers[got] },
+    });
+  }
+  return out;
+}
 
 /**
  * The trophy shelf: one sideways row per kind of award, earned ones first,
@@ -633,10 +674,13 @@ function Awards({ j, data }: { j: Journey; data: JourneyData }) {
   };
   const rows = AWARD_ROWS.map((r) => ({
     ...r,
-    awards: awards
-      .filter((a) => a.kind === r.kind)
-      .sort((x, y) => share(y) - share(x)),
-  })).filter((r) => r.awards.length > 0);
+    badges: badges(
+      awards.filter((a) => a.kind === r.kind),
+      earned,
+    ).sort((x, y) => share(y.tier?.next ?? y.a) - share(x.tier?.next ?? x.a)),
+  })).filter((r) => r.badges.length > 0);
+  const isGot = (b: { a: Award; tier?: Tier }) =>
+    b.tier ? b.tier.level > 0 : earned.has(b.a.id);
   return (
     <section aria-labelledby="awards">
       <RuledHeading id="awards">Awards</RuledHeading>
@@ -645,10 +689,16 @@ function Awards({ j, data }: { j: Journey; data: JourneyData }) {
           <Carousel
             key={r.kind}
             label={r.label}
-            tally={`${r.awards.filter((a) => earned.has(a.id)).length} of ${r.awards.length} earned`}
+            tally={`${r.badges.filter(isGot).length} of ${r.badges.length} earned`}
           >
-            {r.awards.map((a) => (
-              <AwardCard key={a.id} a={a} got={earned.has(a.id)} j={j} />
+            {r.badges.map((b) => (
+              <AwardCard
+                key={b.a.series ?? b.a.id}
+                a={b.a}
+                got={isGot(b)}
+                tier={b.tier}
+                j={j}
+              />
             ))}
           </Carousel>
         ))}
@@ -657,8 +707,20 @@ function Awards({ j, data }: { j: Journey; data: JourneyData }) {
   );
 }
 
-function AwardCard({ a, got, j }: { a: Award; got: boolean; j: Journey }) {
-  const p = awardProgress(a.rule, j.facts);
+function AwardCard({
+  a,
+  got,
+  tier,
+  j,
+}: {
+  a: Award;
+  got: boolean;
+  tier?: Tier;
+  j: Journey;
+}) {
+  // a progressive badge counts toward its next tier
+  const toward = tier ? tier.next : got ? undefined : a;
+  const p = toward ? awardProgress(toward.rule, j.facts) : { have: 0, need: 0 };
   return (
     <li className={cn(CARD, SLIDE, "flex flex-col", !got && "shadow-none")}>
       <div className="flex items-start justify-between gap-3">
@@ -674,10 +736,23 @@ function AwardCard({ a, got, j }: { a: Award; got: boolean; j: Journey }) {
           </h4>
         </div>
       </div>
-      <p className="mt-1 font-ui text-sm">{a.summary}</p>
-      {!got && p.need > 0 && (
+      {tier && (
+        <p className="mt-1 font-ui text-xs text-ink-muted tabular-nums">
+          {tier.level > 0
+            ? `Level ${tier.level} of ${tier.of}`
+            : `${tier.of} levels`}
+        </p>
+      )}
+      <p className="mt-1 font-ui text-sm">{(tier?.next ?? a).summary}</p>
+      {toward && p.need > 0 && (
         <p className="mt-2 font-ui text-xs text-ink-muted tabular-nums">
           {p.have} of {p.need}
+          {tier?.next && tier.level > 0 && ` toward ${tier.next.title}`}
+        </p>
+      )}
+      {tier && !tier.next && (
+        <p className="mt-2 font-ui text-xs text-ink-muted">
+          Every level earned
         </p>
       )}
       <div className="mt-auto">

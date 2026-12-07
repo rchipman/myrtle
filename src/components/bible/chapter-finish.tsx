@@ -23,13 +23,15 @@ import {
   type ChapterFinished,
 } from "@/lib/chapter-finish";
 import { getProgress, markChapter } from "@/lib/progress/store";
-import { chapterWays, quizScore } from "@/lib/progress/rules";
+import { XP, chapterWays, quizScore } from "@/lib/progress/rules";
 import type { ChapterWay } from "@/lib/progress/model";
 
 type Finish = {
   how: ChapterWay;
   /** First time this way: the award is new. */
   fresh: boolean;
+  /** First time finished at all: the chapter's XP. */
+  xp: boolean;
   /** Questions not all right yet. */
   ask: boolean;
   /** Seconds before the next chapter starts, or null when it won't. */
@@ -61,11 +63,16 @@ export function ChapterFinish({
     if (done.current) return;
     done.current = true;
     const fresh = !chapterWays(getProgress(), book, chapter).has(how);
+    // XP once per chapter, even if it was unmarked since (xpBreakdown)
+    const xp = !getProgress().chapters.some(
+      (c) => c.book === book && c.chapter === chapter && c.how?.length,
+    );
     markChapter(book, chapter, true, Date.now(), how);
     const score = quiz && quizScore(getProgress(), quiz.id, quiz.questions);
     setFinish({
       how,
       fresh,
+      xp,
       ask: !!score && score.correct < score.total,
       left: how === "listened" && next && autoplayOn() ? COUNTDOWN : null,
     });
@@ -170,6 +177,11 @@ export function ChapterFinish({
                 <>
                   <p className="type-ui-label text-ink-muted">
                     Chapter award: {award}
+                    {finish.xp && (
+                      <span className="ml-2 text-ink tabular-nums">
+                        +{XP.chapter} XP
+                      </span>
+                    )}
                   </p>
                   <p className="text-base font-semibold">
                     {finish.how === "listened"

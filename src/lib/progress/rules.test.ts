@@ -13,6 +13,7 @@ import {
   diveProgress,
   dueReviewsFor,
   isEarned,
+  markCounts,
   pendingCelebrations,
   quizScore,
   reachedKeys,
@@ -120,6 +121,52 @@ describe("XP", () => {
       ],
     });
     expect(xpBreakdown(s, catalog).reviews).toBe(XP.review);
+  });
+});
+
+describe("notes, highlights and saves", () => {
+  const m = (id: string, over: object = {}) => ({
+    id,
+    book: "ruth",
+    chapter: 1,
+    from: 1,
+    to: 1,
+    at: T0,
+    day: "2026-12-01",
+    ...over,
+  });
+  const s = state({
+    marks: [
+      m("a", { note: "Where you go" }),
+      m("a", { note: "Where you go, I will go" }), // an edit: still one note
+      m("b", { tone: "gilt" }),
+      m("c", { tone: "sage", note: "both" }),
+      m("d"),
+      m("e", { gone: true }),
+      m("f", { note: "  " }),
+    ],
+  });
+  it("counts each kind by mark, a blank note as a save", () => {
+    expect(markCounts(s)).toEqual({ note: 2, highlight: 2, saved: 2 });
+  });
+  it("gives XP for the first of each kind only", () => {
+    expect(xpBreakdown(s, catalog).marks).toBe(3 * XP.firstMark);
+    const one = state({
+      marks: [m("a", { note: "x" }), m("b", { note: "y" })],
+    });
+    expect(xpBreakdown(one, catalog).marks).toBe(XP.firstMark);
+  });
+  it("earns a marks badge at its count", () => {
+    const facts = { marks: markCounts(s) } as Parameters<typeof isEarned>[1];
+    expect(isEarned({ type: "marks", kind: "note", count: 2 }, facts)).toBe(
+      true,
+    );
+    expect(isEarned({ type: "marks", kind: "note", count: 10 }, facts)).toBe(
+      false,
+    );
+    expect(
+      awardProgress({ type: "marks", kind: "saved", count: 10 }, facts),
+    ).toEqual({ have: 2, need: 10 });
   });
 });
 
@@ -438,6 +485,16 @@ describe("bookmarks", () => {
       "2026-12-01",
     );
     expect(awardProgress(ruthArc.rule, s.facts)).toEqual({ have: 1, need: 3 });
+  });
+
+  it("gives chapter XP once for a chapter heard or read through, not a tap", () => {
+    const heard = { ...mark("ruth", 1), how: ["listened" as const] };
+    const both = {
+      ...mark("ruth", 1),
+      how: ["listened" as const, "read" as const],
+    };
+    const s = state({ chapters: [heard, both, mark("ruth", 2)] });
+    expect(xpBreakdown(s, catalog).chapters).toBe(XP.chapter);
   });
 
   it("counts a marked chapter as an active day, and gives no XP for it", () => {

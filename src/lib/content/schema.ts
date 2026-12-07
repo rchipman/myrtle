@@ -1123,6 +1123,15 @@ export const AwardRule = z.discriminatedUnion("type", [
   z.object({ type: z.literal("deep-dive-complete"), dive: Id }),
   /** Every session of the path complete (every idea read, every card collected). */
   z.object({ type: z.literal("path-complete"), path: Id }),
+  /**
+   * This many notes written, verses highlighted, or verses saved in the
+   * Bible reader (Rob, 2026-12-07: a progressive badge for each).
+   */
+  z.object({
+    type: z.literal("marks"),
+    kind: z.enum(["note", "highlight", "saved"]),
+    count: z.number().int().min(1),
+  }),
 ]);
 export type AwardRule = z.infer<typeof AwardRule>;
 
@@ -1130,8 +1139,14 @@ export type AwardRule = z.infer<typeof AwardRule>;
 export const Award = z.object({
   id: Id,
   title: z.string().min(3).max(40),
-  kind: z.enum(["habit", "book", "deep-dive", "path", "bookmark"]),
+  kind: z.enum(["habit", "book", "deep-dive", "path", "bookmark", "marks"]),
   rule: AwardRule,
+  /**
+   * A progressive badge's tiers share a series (Rob, 2026-12-07: "streaks is
+   * also a progressive badge"): the shelf shows one badge per series, at the
+   * highest tier earned, climbing toward the next.
+   */
+  series: Id.optional(),
   /** One line on how it is earned, shown before it is. */
   summary: z.string().min(10).max(120),
   /** The meaning card: 1–2 short paragraphs. */
