@@ -22,6 +22,7 @@ import {
   toExportFile,
   type AnswerRecord,
   type ChapterRecord,
+  type MarkRecord,
   type MilestoneRecord,
   type ProgressState,
   type ReadRecord,
@@ -176,6 +177,52 @@ export function markChapter(
 ) {
   const record: ChapterRecord = { book, chapter, read, at, day: localDay(at) };
   update((p) => normalize({ ...p, chapters: [...p.chapters, record] }));
+}
+
+/** A fresh mark id: short, random, lower-case. */
+export const newMarkId = () =>
+  Array.from(crypto.getRandomValues(new Uint8Array(8)), (b) =>
+    (b % 36).toString(36),
+  ).join("");
+
+/**
+ * Saves a highlight, note or saved verse (a new mark, or an edit of one by
+ * its id). An empty note is left out.
+ */
+export function saveMark(
+  mark: Omit<MarkRecord, "at" | "day" | "gone">,
+  at: number = Date.now(),
+) {
+  const note = mark.note?.trim().slice(0, 4000);
+  const record: MarkRecord = {
+    id: mark.id,
+    book: mark.book,
+    chapter: mark.chapter,
+    from: Math.min(mark.from, mark.to),
+    to: Math.max(mark.from, mark.to),
+    ...(mark.tone && { tone: mark.tone }),
+    ...(note && { note }),
+    at,
+    day: localDay(at),
+  };
+  update((p) => normalize({ ...p, marks: [...p.marks, record] }));
+}
+
+/** Removes a mark (kept as removed, so a merge can't bring it back). */
+export function removeMark(id: string, at: number = Date.now()) {
+  const prev = getProgress().marks.find((m) => m.id === id);
+  if (!prev || prev.gone) return;
+  const record: MarkRecord = {
+    id,
+    book: prev.book,
+    chapter: prev.chapter,
+    from: prev.from,
+    to: prev.to,
+    gone: true,
+    at,
+    day: localDay(at),
+  };
+  update((p) => normalize({ ...p, marks: [...p.marks, record] }));
 }
 
 /** Remembers the page the reader opened last, for "Continue where you left off". */

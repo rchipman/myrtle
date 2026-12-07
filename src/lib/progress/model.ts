@@ -110,6 +110,35 @@ export const ChapterRecord = z.object({
 });
 export type ChapterRecord = z.infer<typeof ChapterRecord>;
 
+/** The tones a verse can be highlighted in (tokens.css, --mark-*). */
+export const MARK_TONES = ["gilt", "sage", "sky", "rose"] as const;
+export type MarkTone = (typeof MARK_TONES)[number];
+
+/**
+ * A verse or a run of verses the reader kept: highlighted in a tone, with a
+ * note, or simply saved (Rob, 2026-12-07: "highlight contiguous verses").
+ * Keyed by book and verse numbers, not by translation, so it shows in the
+ * BSB and the KJV alike. Each edit is a new record with the same id; the
+ * latest counts, and a removed mark is kept as `gone` so a merge can't bring
+ * it back.
+ */
+export const MarkRecord = z
+  .object({
+    id: z.string().regex(/^[a-z0-9]{6,24}$/),
+    /** The book's slug: "genesis", "1-samuel". */
+    book: Slug,
+    chapter: z.number().int().min(1).max(150),
+    from: z.number().int().min(1).max(200),
+    to: z.number().int().min(1).max(200),
+    tone: z.enum(MARK_TONES).optional(),
+    note: z.string().max(4000).optional(),
+    gone: z.literal(true).optional(),
+    at: At,
+    day: Day,
+  })
+  .refine((m) => m.to >= m.from, "to before from");
+export type MarkRecord = z.infer<typeof MarkRecord>;
+
 export const ProgressState = z.object({
   v: z.literal(PROGRESS_VERSION),
   reads: z.array(ReadRecord),
@@ -120,6 +149,8 @@ export const ProgressState = z.object({
   reflections: z.array(ReflectionRecord).default([]),
   /** Added with book awards; optional so earlier files still read. */
   chapters: z.array(ChapterRecord).default([]),
+  /** Added with highlights and notes; optional so earlier files still read. */
+  marks: z.array(MarkRecord).default([]),
   lastViewed: ViewRecord.nullable(),
   /** Celebrations already shown: "station:ur", "award:seven-days" → when. */
   seen: z.record(z.string().max(80), At),
@@ -140,6 +171,12 @@ export const bookSide = (s: ProgressState): ProgressState => ({
   answers: s.answers.filter((a) => !a.session),
 });
 
+/** The marks the reader still has (not removed), in Bible order within a book. */
+export const liveMarks = (s: ProgressState) =>
+  s.marks
+    .filter((m) => !m.gone)
+    .sort((a, b) => a.chapter - b.chapter || a.from - b.from || a.to - b.to);
+
 /** Only what was done inside Path sessions (or inside one, if named). */
 export const sessionSide = (
   s: ProgressState,
@@ -159,6 +196,7 @@ export const EMPTY_PROGRESS: ProgressState = Object.freeze({
   milestones: [],
   reflections: [],
   chapters: [],
+  marks: [],
   lastViewed: null,
   seen: {},
 }) as ProgressState;
@@ -202,6 +240,7 @@ export function parseStored(raw: string | null | undefined): {
       milestones: keepValid(MilestoneRecord, v.milestones),
       reflections: keepValid(ReflectionRecord, v.reflections),
       chapters: keepValid(ChapterRecord, v.chapters),
+      marks: keepValid(MarkRecord, v.marks),
       lastViewed: lastViewed.success ? lastViewed.data : null,
       seen: seen.success ? seen.data : {},
     }),
@@ -248,6 +287,19 @@ export function normalize(s: ProgressState): ProgressState {
     if (!prev || c.at > prev.at || (c.at === prev.at && c.read && !prev.read))
       chapters.set(key, c);
   }
+  // The latest edit per mark (ties: removed wins, then the fuller record,
+  // so merging is order-independent).
+  const marks = new Map<string, MarkRecord>();
+  const later = (m: MarkRecord, p: MarkRecord) =>
+    m.at !== p.at
+      ? m.at > p.at
+      : !!m.gone !== !!p.gone
+        ? !!m.gone
+        : JSON.stringify(m) > JSON.stringify(p);
+  for (const m of s.marks ?? []) {
+    const prev = marks.get(m.id);
+    if (!prev || later(m, prev)) marks.set(m.id, m);
+  }
   const byTime = <T extends { at: number }>(a: T, b: T) => a.at - b.at;
   return {
     v: PROGRESS_VERSION,
@@ -256,6 +308,7 @@ export function normalize(s: ProgressState): ProgressState {
     milestones: [...milestones.values()].sort(byTime),
     reflections: [...reflections.values()].sort(byTime),
     chapters: [...chapters.values()].sort(byTime),
+    marks: [...marks.values()].sort(byTime),
     lastViewed: s.lastViewed,
     seen: s.seen,
   };
@@ -284,6 +337,7 @@ export function mergeProgress(
     milestones: [...a.milestones, ...b.milestones],
     reflections: [...a.reflections, ...b.reflections],
     chapters: [...a.chapters, ...b.chapters],
+    marks: [...a.marks, ...b.marks],
     lastViewed,
     seen,
   });
@@ -348,7 +402,8 @@ export function parseImportFile(text: string): ImportResult {
     (Array.isArray(p.answers) && p.answers.length > MAX_RECORDS) ||
     (Array.isArray(p.milestones) && p.milestones.length > MAX_RECORDS) ||
     (Array.isArray(p.reflections) && p.reflections.length > MAX_RECORDS) ||
-    (Array.isArray(p.chapters) && p.chapters.length > MAX_RECORDS)
+    (Array.isArray(p.chapters) && p.chapters.length > MAX_RECORDS) ||
+    (Array.isArray(p.marks) && p.marks.length > MAX_RECORDS)
   )
     return { ok: false, error: "This file has too many records." };
   const r = ProgressState.safeParse(p);

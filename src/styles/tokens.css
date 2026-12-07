@@ -35,6 +35,12 @@
   --grain: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='180' height='180'><filter id='g'><feTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='3' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 0.18 0 0 0 0 0.13 0 0 0 0 0.1 1.8 0 0 0 -0.5'/></filter><rect width='100%' height='100%' filter='url(%23g)' opacity='0.06'/></svg>");
   --medallion-ring: var(--rule-strong);
 
+  /* verse highlights (verse-menu.tsx): quiet washes under ink */
+  --mark-gilt: color-mix(in oklab, var(--gilt) 32%, transparent);
+  --mark-sage: color-mix(in oklab, #7f9a6a 30%, transparent);
+  --mark-sky: color-mix(in oklab, #6f8fb0 28%, transparent);
+  --mark-rose: color-mix(in oklab, #b57a78 28%, transparent);
+
   /* logo flower: gilt petals outlined in ink */
   --flower-line: var(--ink);
   --flower-heart: var(--ink);
@@ -64,6 +70,11 @@
   /* Grain at most 3%, light flecks on Ink. */
   --grain: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='180' height='180'><filter id='g'><feTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='3' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 1.8 0 0 0 -0.5'/></filter><rect width='100%' height='100%' filter='url(%23g)' opacity='0.06'/></svg>");
   --medallion-ring: var(--rule-strong);
+
+  --mark-gilt: color-mix(in oklab, var(--gilt) 30%, transparent);
+  --mark-sage: color-mix(in oklab, #7f9a6a 32%, transparent);
+  --mark-sky: color-mix(in oklab, #6f8fb0 32%, transparent);
+  --mark-rose: color-mix(in oklab, #b57a78 30%, transparent);
 }
 
 /* ---------- High-contrast variants (Reading Settings → theme) ----------

@@ -1579,6 +1579,64 @@ html .tr-pair[data-pick="KJV"] [data-tr="BSB"] {
   transition: background-color 200ms;
 }
 /* What the story is on right now: the speaker, or the verse's cue. */
+/* Verse marks (verse-menu.tsx): a verse is the menu's handle, so it takes
+ * a hand and a faint wash on hover; then highlights, the verses picked
+ * while the menu is open, and a dot after the number of a kept run. */
+[data-tr] [id*="-v"] {
+  cursor: pointer;
+}
+@media (hover: hover) {
+  [data-tr] [id*="-v"]:hover:not([data-mark]) {
+    background-color: color-mix(in oklab, var(--ink) 6%, transparent);
+    box-decoration-break: clone;
+    -webkit-box-decoration-break: clone;
+    border-radius: 0.15em;
+  }
+  [data-tr] [id*="-v"][data-mark]:hover {
+    box-shadow: inset 0 -2px 0 var(--ink-faint);
+  }
+}
+[data-tr] [data-mark] {
+  background-color: var(--mark-bg);
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+  border-radius: 0.15em;
+}
+[data-mark="gilt"] {
+  --mark-bg: var(--mark-gilt);
+}
+[data-mark="sage"] {
+  --mark-bg: var(--mark-sage);
+}
+[data-mark="sky"] {
+  --mark-bg: var(--mark-sky);
+}
+[data-mark="rose"] {
+  --mark-bg: var(--mark-rose);
+}
+[data-contrast="high"] [data-tr] [data-mark] {
+  text-decoration: underline 2px var(--ink-muted);
+  text-underline-offset: 0.2em;
+}
+[data-tr] [data-picked] {
+  box-shadow: inset 0 -2px 0 var(--focus);
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+}
+[data-kept] > sup::after {
+  content: "";
+  display: inline-block;
+  width: 0.5em;
+  height: 0.5em;
+  margin-left: 0.2em;
+  border-radius: 50%;
+  border: 1.5px solid var(--speech);
+  vertical-align: 0.1em;
+}
+[data-kept="note"] > sup::after {
+  background: var(--speech);
+}
+
 .now-verse[data-now-focus] {
   box-shadow: inset 4px 0 0 var(--speech);
   background-color: color-mix(

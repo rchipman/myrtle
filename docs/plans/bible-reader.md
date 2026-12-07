@@ -37,11 +37,17 @@ review.
 Rob's ask. Kept in the browser like progress (no accounts), carried by the
 progress export and import.
 
-- Select a verse (or a run of verses) to highlight it in one of a few quiet
-  tones from the theme (no raw colours; they must read in every theme and in
-  high contrast), save it, or add a note.
-- Notes are plain text, attached to a verse range, shown as a small marker
-  in the margin; tap it to read or edit.
+- Built (verse-menu.tsx). A verse is a target: a hand and a faint wash on
+  hover. Tap it, or select text, and a small sheet opens: Play from here,
+  Copy (since a tap no longer starts a text selection), four tones (gilt,
+  sage, sky, rose; tokens.css, with an underline in high contrast), Save, or
+  a note. While it is open, tapping another verse takes in every verse
+  between, so a run of verses is one mark (Rob: contiguous verses).
+- Tapping any verse of a kept run reopens it as it was: its range, tone and
+  note, with Edit note and Remove (Rob, 2026-12-07). A dot after the first
+  verse's number marks a kept run, filled when it has a note.
+- Names, Then & Now chips and their cards keep their own clicks.
+- Marks earn no XP and do not count as an active day.
 - A "Saved" shelf on My Journey: highlights and notes in Bible order, with
   filters by book and tone, each opening the chapter at that verse.
 - Highlights and notes also work on the verses quoted in Read's idea cards

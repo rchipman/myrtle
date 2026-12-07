@@ -7,6 +7,7 @@ import {
   parseStored,
   serialize,
   toExportFile,
+  liveMarks,
   type ProgressState,
 } from "./model";
 import {
@@ -14,6 +15,8 @@ import {
   _resetStoreForTests,
   getProgress,
   markChapter,
+  removeMark,
+  saveMark,
   recordIdeaRead,
   recordQuizAnswer,
   saveReflection,
@@ -50,6 +53,7 @@ const GOOD: ProgressState = {
   milestones: [],
   reflections: [NOTE],
   chapters: [CHAPTER],
+  marks: [],
   lastViewed: {
     kind: "idea",
     id: "ruth/loyal",
@@ -219,6 +223,58 @@ describe("chapters", () => {
   });
 });
 
+const MARK = {
+  id: "abc123",
+  book: "genesis",
+  chapter: 1,
+  from: 3,
+  to: 5,
+  tone: "sage" as const,
+  note: "Light first, before the sun.",
+  at: 2700,
+  day: "2026-12-01",
+};
+
+describe("marks", () => {
+  it("reads older values that have none", () => {
+    const old: Record<string, unknown> = { ...GOOD };
+    delete old.marks;
+    expect(parseStored(JSON.stringify(old)).state.marks).toEqual([]);
+  });
+  it("drops a bad mark and keeps the rest", () => {
+    const raw = JSON.stringify({
+      ...GOOD,
+      marks: [
+        MARK,
+        { ...MARK, id: "x2y3z4", from: 6 },
+        { ...MARK, tone: "red" },
+      ],
+    });
+    expect(parseStored(raw).state.marks).toEqual([MARK]);
+  });
+  it("keeps the latest edit, and a removal survives a merge", () => {
+    const edit = { ...MARK, tone: "rose" as const, at: 5000 };
+    const gone = { ...MARK, gone: true as const, at: 6000 };
+    const a = { ...GOOD, marks: [MARK, edit] };
+    const b = { ...EMPTY_PROGRESS, marks: [gone] };
+    expect(mergeProgress(a, GOOD).marks).toEqual([edit]);
+    const ab = mergeProgress(a, b);
+    expect(ab).toEqual(mergeProgress(b, a));
+    expect(liveMarks(ab)).toEqual([]);
+    const tie = { ...MARK, gone: true as const };
+    expect(
+      mergeProgress(
+        { ...GOOD, marks: [MARK] },
+        { ...EMPTY_PROGRESS, marks: [tie] },
+      ).marks,
+    ).toEqual([tie]);
+  });
+  it("travels in export and import", () => {
+    const r = parseImportFile(toExportFile({ ...GOOD, marks: [MARK] }, 0));
+    expect(r.ok && r.state.marks).toEqual([MARK]);
+  });
+});
+
 describe("store", () => {
   let data: Map<string, string>;
   beforeEach(() => {
@@ -270,6 +326,30 @@ describe("store", () => {
     const marks = getProgress().chapters;
     expect(marks).toHaveLength(2);
     expect(marks.find((c) => c.chapter === 1)?.read).toBe(false);
+  });
+  it("saves a run of verses, edits it, and removes it", () => {
+    const at = new Date(2026, 11, 1, 9).getTime();
+    saveMark(
+      { id: "m1m1m1", book: "genesis", chapter: 1, from: 5, to: 3, note: "  " },
+      at,
+    );
+    expect(liveMarks(getProgress())).toMatchObject([{ from: 3, to: 5 }]);
+    expect(getProgress().marks[0].note).toBeUndefined();
+    saveMark(
+      {
+        id: "m1m1m1",
+        book: "genesis",
+        chapter: 1,
+        from: 3,
+        to: 5,
+        tone: "gilt",
+      },
+      at + 1,
+    );
+    expect(getProgress().marks).toHaveLength(1);
+    expect(getProgress().marks[0].tone).toBe("gilt");
+    removeMark("m1m1m1", at + 2);
+    expect(liveMarks(getProgress())).toEqual([]);
   });
   it("keeps a copy of unreadable data before overwriting it", () => {
     data.set(PROGRESS_KEY, "{broken");

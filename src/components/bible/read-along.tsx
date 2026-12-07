@@ -10,7 +10,7 @@
  * Highlight API, so the chapter's markup is untouched), the text follows the
  * voice unless the reader has just scrolled, the panel marks who and what
  * belongs to the verse, and whoever is speaking shows at the bottom left.
- * Tapping a verse number plays from that verse.
+ * The verse menu's "Play from here" (verse-menu.tsx) starts it at a verse.
  */
 import {
   Pause,
@@ -38,6 +38,7 @@ import type { ChapterAudio } from "@/lib/content/chapter-audio";
 import type { Speaker } from "@/lib/content/bible-chapter";
 import type { VerseSpeech } from "@/lib/speech-tags";
 import { readTranslation, subscribeTranslation } from "@/lib/translation";
+import { PLAY_FROM } from "./verse-menu";
 
 type Word = { v: number; from: number; to: number; start: number; end: number };
 
@@ -406,19 +407,19 @@ export function ReadAlong({
     };
   }, [open, audio.narrator]);
 
-  // a verse number plays from that verse
-  const onVerseNumber = useEffectEvent((e: MouseEvent) => {
-    const sup = (e.target as Element).closest?.("sup");
-    const v = sup?.parentElement?.id.match(new RegExp(`^${prefix}-v(\\d+)$`));
-    if (!v) return;
-    const verse = audio.verses.find((x) => x.v === Number(v[1]));
-    if (verse) seek(verse.start);
+  // the verse menu's "Play from here"
+  const onPlayFrom = useEffectEvent((e: Event) => {
+    const v = (e as CustomEvent<{ v: number }>).detail?.v;
+    const verse = audio.verses.find((x) => x.v >= v);
+    if (!verse) return;
+    setOpen(true);
+    setFailed(false);
+    seek(verse.start);
   });
   useEffect(() => {
-    if (!open) return;
-    document.addEventListener("click", onVerseNumber);
-    return () => document.removeEventListener("click", onVerseNumber);
-  }, [open]);
+    window.addEventListener(PLAY_FROM, onPlayFrom);
+    return () => window.removeEventListener(PLAY_FROM, onPlayFrom);
+  }, []);
 
   // the reading is the BSB's: switching to the KJV pauses it
   useEffect(

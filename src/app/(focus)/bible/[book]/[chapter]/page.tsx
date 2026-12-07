@@ -27,6 +27,7 @@ import { bibleHref, bookFromSlug, neighbours } from "@/lib/bible/bible-href";
 import { chapterSpeakers, chapterView } from "@/lib/content/bible-chapter";
 import { chapterAudio } from "@/lib/content/chapter-audio";
 import { ReadAlong } from "@/components/bible/read-along";
+import { VerseMenu } from "@/components/bible/verse-menu";
 import { chapterLinks } from "@/lib/content/chapter-links";
 import type { Translation } from "@/lib/content/schema";
 import {
@@ -243,6 +244,12 @@ export default async function Page({
             </ReadingSurface>
           );
         })}
+        <VerseMenu
+          book={id}
+          chapter={chapter}
+          title={title}
+          listen={!!chapterAudio(book.osis, chapter)}
+        />
         {quiz && (
           <div className="mt-10 border-t border-rule pt-8">
             <Quiz
