@@ -1583,3 +1583,18 @@ html .tr-pair[data-pick="KJV"] [data-tr="BSB"] {
     transition: none;
   }
 }
+/* Read-along focus (optional): the verse being read stays, the rest fades. */
+.read-scripture[data-read-focus] p > span[id],
+.read-scripture[data-read-focus] h2 {
+  opacity: 0.38;
+  transition: opacity 300ms;
+}
+.read-scripture[data-read-focus] p > span[data-now-verse] {
+  opacity: 1;
+}
+@media (prefers-reduced-motion: reduce) {
+  .read-scripture[data-read-focus] p > span[id],
+  .read-scripture[data-read-focus] h2 {
+    transition: none;
+  }
+}

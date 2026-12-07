@@ -18,6 +18,7 @@ import {
   SkipBack,
   SkipForward,
   Sun,
+  TextCursorInput,
   Volume2,
   X,
 } from "lucide-react";
@@ -38,6 +39,7 @@ import { readTranslation, subscribeTranslation } from "@/lib/translation";
 type Word = { v: number; from: number; to: number; start: number; end: number };
 
 const SPEEDS = [1, 1.25, 1.5, 0.85];
+const FOCUS_KEY = "myrtle:read-focus";
 /** Text inside a verse that is not the verse's words. */
 const NOT_TEXT =
   'sup, svg, [popover], [aria-hidden="true"], [role="tooltip"], .sr-only';
@@ -120,6 +122,60 @@ export function ReadAlong({
       })),
     );
   const shown = useRef({ word: -2, verse: -1 });
+  /** Where the line being read was, to see when it moves on. */
+  const lastLine = useRef(-1);
+  /** Typewriter mode (Rob, 2026-12-07, optional): the line being read stays
+   * at one height and the other verses fade back. Kept per device. */
+  const [focusOn, setFocusOn] = useState(false);
+  const focus = useRef(false);
+  useEffect(() => {
+    const on = localStorage.getItem(FOCUS_KEY) === "on";
+    focus.current = on;
+    setFocusOn(on);
+  }, []);
+  function toggleFocus() {
+    const on = !focus.current;
+    focus.current = on;
+    setFocusOn(on);
+    lastLine.current = -1;
+    if (on) localStorage.setItem(FOCUS_KEY, "on");
+    else localStorage.removeItem(FOCUS_KEY);
+  }
+  // the fade: the verse being read stays, the rest steps back
+  useEffect(() => {
+    const text = document
+      .getElementById(`${prefix}-v${audio.verses[0]?.v ?? 1}`)
+      ?.closest(".read-scripture");
+    if (!text) return;
+    if (open && focusOn) text.setAttribute("data-read-focus", "");
+    else text.removeAttribute("data-read-focus");
+    return () => text.removeAttribute("data-read-focus");
+  }, [open, focusOn, prefix, audio.verses]);
+
+  // the controls sit under the text's own column, not the window's middle:
+  // it moves when the panel opens beside it
+  const bar = useRef<HTMLDivElement>(null);
+  useEffect(() => {
+    const box = bar.current;
+    const text = document
+      .getElementById(`${prefix}-v${audio.verses[0]?.v ?? 1}`)
+      ?.closest(".read-scripture");
+    if (!open || !box || !text) return;
+    const place = () => {
+      const r = text.getBoundingClientRect();
+      box.style.left = `${r.left}px`;
+      box.style.right = `${document.documentElement.clientWidth - r.right}px`;
+    };
+    place();
+    const watch = new ResizeObserver(place);
+    watch.observe(text);
+    window.addEventListener("resize", place);
+    return () => {
+      watch.disconnect();
+      window.removeEventListener("resize", place);
+    };
+  }, [open, prefix, audio.verses]);
+
   /** Until when the reader's own scrolling holds the text still. */
   const handsOff = useRef(0);
 
@@ -130,6 +186,12 @@ export function ReadAlong({
   };
 
   function follow(v: number) {
+    for (const el of document.querySelectorAll("[data-now-verse]"))
+      el.removeAttribute("data-now-verse");
+    if (v >= 0)
+      document
+        .getElementById(`${prefix}-v${v}`)
+        ?.setAttribute("data-now-verse", "");
     for (const el of document.querySelectorAll(".now-verse[data-now]"))
       el.removeAttribute("data-now");
     if (v < 0) return;
@@ -186,10 +248,26 @@ export function ReadAlong({
     // keep the voice in view, unless the reader is looking elsewhere
     if (range && Date.now() > handsOff.current) {
       const r = range.getBoundingClientRect();
-      if (r.top < 96 || r.bottom > window.innerHeight - 160)
+      const line = Math.round(r.top + window.scrollY);
+      const moved = Math.abs(line - lastLine.current) > r.height / 2;
+      lastLine.current = line;
+      const smooth = matchMedia("(prefers-reduced-motion: reduce)").matches
+        ? "auto"
+        : "smooth";
+      // typewriter: each new line glides to the same height on the screen
+      if (focus.current && moved)
+        window.scrollTo({
+          top: line - window.innerHeight * 0.4,
+          behavior: smooth,
+        });
+      // otherwise only when the line nears an edge
+      else if (
+        !focus.current &&
+        (r.top < 120 || r.bottom > window.innerHeight - 200)
+      )
         window.scrollBy({
-          top: r.top - window.innerHeight * 0.35,
-          behavior: "smooth",
+          top: r.top - window.innerHeight * 0.3,
+          behavior: smooth,
         });
     }
   });
@@ -273,14 +351,12 @@ export function ReadAlong({
   );
 
   // leave the page as it was
-  useEffect(
-    () => () => {
-      lit("read-word");
-      lit("read-verse");
-      follow(-1);
-    },
-    [],
-  );
+  const tidy = useEffectEvent(() => {
+    lit("read-word");
+    lit("read-verse");
+    follow(-1);
+  });
+  useEffect(() => () => tidy(), []);
 
   function seek(ms: number) {
     const el = player.current;
@@ -358,8 +434,9 @@ export function ReadAlong({
       {open && (
         <div
           role="region"
+          ref={bar}
           aria-label="Chapter reading"
-          className="fixed inset-x-0 bottom-14 z-40 flex justify-center px-3 pointer-events-none"
+          className="pointer-events-none fixed inset-x-0 bottom-20 z-40 flex justify-center px-3"
         >
           <div className="pointer-events-auto flex items-center gap-1 rounded-full border border-rule bg-surface-raised/95 py-1 pr-1.5 pl-1.5 font-ui shadow-raised backdrop-blur-sm">
             <IconButton label="Back a verse" onClick={() => step(-1)}>
@@ -406,6 +483,21 @@ export function ReadAlong({
             )}
             <button
               type="button"
+              onClick={toggleFocus}
+              aria-pressed={focusOn}
+              title="Focus: keep the line being read in one place and fade the rest"
+              className={cn(
+                "grid size-9 place-items-center rounded-full focus-visible:outline-2 focus-visible:outline-focus",
+                focusOn
+                  ? "bg-surface-sunken text-ink"
+                  : "text-ink-muted hover:bg-ink/5 hover:text-ink",
+              )}
+            >
+              <TextCursorInput aria-hidden className="size-4" />
+              <span className="sr-only">Focus on the line being read</span>
+            </button>
+            <button
+              type="button"
               onClick={nextSpeed}
               aria-label={`Speed ${SPEEDS[speed]}×; change`}
               className="min-w-11 rounded-full px-2 py-1.5 type-ui-caption text-ink-muted tabular-nums hover:bg-ink/5 hover:text-ink focus-visible:outline-2 focus-visible:outline-focus"
@@ -421,7 +513,7 @@ export function ReadAlong({
       {open && voice && (
         <div
           aria-live="polite"
-          className="fixed bottom-28 left-3 z-40 flex max-w-[60vw] items-center gap-2.5 rounded-full border border-rule bg-surface-raised/95 py-1 pr-4 pl-1 font-ui shadow-raised backdrop-blur-sm md:bottom-16 md:left-5"
+          className="fixed bottom-36 left-3 z-40 flex max-w-[60vw] items-center gap-2.5 rounded-full border border-rule bg-surface-raised/95 py-1 pr-4 pl-1 font-ui shadow-raised backdrop-blur-sm md:bottom-20 md:left-5"
         >
           <span
             className={cn(
