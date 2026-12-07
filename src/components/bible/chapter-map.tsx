@@ -187,13 +187,16 @@ export function ChapterMap({
         <h2 className="min-w-0 flex-1 truncate type-ui-label text-ink">
           {picture ? "The scene" : "On the map"}
         </h2>
-        <Link
-          href={atlasBookHref(book, chapter, focus ?? undefined)}
-          className="inline-flex items-center gap-1 rounded-full px-2 py-1 type-ui-caption text-ink underline decoration-rule-strong underline-offset-2 hover:decoration-ink"
-        >
-          Open the Atlas
-          <ArrowRight aria-hidden className="size-3.5" />
-        </Link>
+        {/* a picture has nothing to open in the Atlas (Rob, 2026-12-07) */}
+        {!picture && (
+          <Link
+            href={atlasBookHref(book, chapter, focus ?? undefined)}
+            className="inline-flex items-center gap-1 rounded-full px-2 py-1 type-ui-caption text-ink underline decoration-rule-strong underline-offset-2 hover:decoration-ink"
+          >
+            Open the Atlas
+            <ArrowRight aria-hidden className="size-3.5" />
+          </Link>
+        )}
         <button
           type="button"
           onClick={panel?.closeMap}
@@ -222,7 +225,7 @@ export function ChapterMap({
           <figure
             aria-hidden={!picture}
             className={cn(
-              "absolute inset-0 overflow-hidden bg-surface-sunken transition-opacity duration-700 ease-in-out motion-reduce:transition-none",
+              "absolute inset-0 z-10 overflow-hidden bg-surface-sunken transition-opacity duration-700 ease-in-out motion-reduce:transition-none",
               picture ? "opacity-100" : "pointer-events-none opacity-0",
             )}
           >
