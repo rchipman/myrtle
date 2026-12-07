@@ -74,12 +74,13 @@ function ChapterNav({ osis, chapter }: { osis: string; chapter: number }) {
       aria-label="Chapters"
       className="sticky bottom-0 z-30 -mx-6 mt-auto border-t border-rule bg-page/95 px-4 py-1.5 backdrop-blur-sm md:-mx-12 md:px-12"
     >
-      <div className="mx-auto flex max-w-2xl items-center justify-between gap-2">
+      {/* the text's own width (FocusBar measure), arrows on its edges */}
+      <div className="mx-auto flex max-w-(--read-measure) items-center justify-between gap-2 font-read text-read-0">
         {prev ? (
           <Link
             href={bibleHref(prev.osis, prev.chapter)}
             rel="prev"
-            className={FOCUS_QUIET}
+            className={`-ml-3 ${FOCUS_QUIET}`}
           >
             <ArrowLeft aria-hidden className="size-4" />
             <span className="sr-only sm:not-sr-only">{label(prev)}</span>
@@ -92,7 +93,7 @@ function ChapterNav({ osis, chapter }: { osis: string; chapter: number }) {
           <Link
             href={bibleHref(next.osis, next.chapter)}
             rel="next"
-            className={FOCUS_QUIET}
+            className={`-mr-3 ${FOCUS_QUIET}`}
           >
             <span className="sr-only sm:not-sr-only">{label(next)}</span>
             <ArrowRight aria-hidden className="size-4" />
@@ -168,6 +169,7 @@ export default async function Page({
       <EscapeTo href={back} />
       <LastChapterRecorder title={title} />
       <FocusBar
+        measure
         leaveHref={back}
         leaveLabel={`Close ${title}: back to the books of the Bible`}
       >

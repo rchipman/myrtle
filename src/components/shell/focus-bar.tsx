@@ -13,6 +13,7 @@ export function FocusBar({
   leaveLabel,
   children,
   wide = false,
+  measure = false,
 }: {
   leaveHref: string;
   /** Read out for the X, e.g. "Leave the session: back to The Whole Story". */
@@ -20,16 +21,26 @@ export function FocusBar({
   children?: ReactNode;
   /** Match a wide page (an open book) instead of the reading column. */
   wide?: boolean;
+  /** Match the reader's line length (Reading Settings), so the X and the
+   * badge line up with the text's edges (Rob, 2026-12-07). */
+  measure?: boolean;
 }) {
+  // the measure is counted in the reading font at the reading size, as the
+  // text's own column is; the bar's contents set their own type
+  const width = measure
+    ? "max-w-(--read-measure) font-read text-read-0"
+    : wide
+      ? "max-w-6xl"
+      : "max-w-2xl";
   return (
     <div className="sticky top-0 z-30 -mx-6 border-b border-rule bg-page/95 px-4 py-1.5 backdrop-blur-sm md:-mx-12 md:px-12">
       <div
-        className={`mx-auto flex ${wide ? "max-w-6xl" : "max-w-2xl"} items-center gap-(--space-2) sm:gap-(--space-3)`}
+        className={`mx-auto flex ${width} items-center gap-(--space-2) sm:gap-(--space-3)`}
       >
         <Link
           href={leaveHref}
           aria-label={leaveLabel}
-          className="grid size-11 shrink-0 place-items-center rounded-full text-ink-muted hover:bg-ink/5 hover:text-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus"
+          className={`${measure ? "-ml-3 " : ""}grid size-11 shrink-0 place-items-center rounded-full text-ink-muted hover:bg-ink/5 hover:text-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus`}
         >
           <X aria-hidden className="size-5" />
         </Link>
