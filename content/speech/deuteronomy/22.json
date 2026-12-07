@@ -7,22 +7,28 @@
       "from": [14, 78],
       "to": [14, 167],
       "text": "“I married this woman and had relations with her, but I discovered she was not a virgin.”",
-      "checked": false
+      "checked": true,
+      "label": "the husband",
+      "note": "A hypothetical case in the law."
     },
     {
       "id": "q2",
       "from": [16, 23],
       "to": [17, 148],
       "text": "“I gave my daughter in marriage to this man, but he has come to hate her. And now he has accused her of shameful conduct, saying, ‘I discovered that your daughter was not a virgin.’ But here is the proof of her virginity.”",
-      "checked": false
+      "checked": true,
+      "label": "the girl's father",
+      "note": "Words the law, as Moses gives it, prescribes for them to say; not set as God's words."
     },
     {
       "id": "q3",
       "from": [17, 56],
       "to": [17, 107],
       "text": "‘I discovered that your daughter was not a virgin.’",
-      "checked": false,
-      "within": "q2"
+      "checked": true,
+      "within": "q2",
+      "label": "the husband",
+      "note": "A hypothetical case in the law."
     }
   ]
 }

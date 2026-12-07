@@ -7,7 +7,7 @@
       "from": [2, 0],
       "to": [2, 171],
       "text": "“Send out for yourself men to spy out the land of Canaan, which I am giving to the Israelites. From each of their fathers’ tribes send one man who is a leader among them.”",
-      "checked": false,
+      "checked": true,
       "who": "lord"
     },
     {
@@ -15,35 +15,41 @@
       "from": [17, 66],
       "to": [20, 127],
       "text": "“Go up through the Negev and into the hill country. See what the land is like and whether its people are strong or weak, few or many. Is the land where they live good or bad? Are the cities where they dwell open camps or fortifications? Is the soil fertile or unproductive? Are there trees in it or not? Be courageous and bring back some of the fruit of the land.”",
-      "checked": false
+      "checked": true,
+      "who": "moses"
     },
     {
       "id": "q3",
       "from": [27, 37],
       "to": [29, 167],
       "text": "“We went into the land to which you sent us, and indeed, it is flowing with milk and honey. Here is some of its fruit! Nevertheless, the people living in the land are strong, and the cities are large and fortified. We even saw the descendants of Anak there. The Amalekites live in the land of the Negev; the Hittites, Jebusites, and Amorites live in the hill country; and the Canaanites live by the sea and along the Jordan.”",
-      "checked": false
+      "checked": true,
+      "label": "the spies"
     },
     {
       "id": "q4",
       "from": [30, 53],
       "to": [30, 134],
       "text": "“We must go up and take possession of the land, for we can certainly conquer it!”",
-      "checked": false
+      "checked": true,
+      "who": "caleb"
     },
     {
       "id": "q5",
       "from": [31, 46],
       "to": [31, 118],
       "text": "“We cannot go up against the people, for they are stronger than we are!”",
-      "checked": false
+      "checked": true,
+      "label": "the other spies",
+      "note": "The spies who went up with Caleb, except Joshua (14:6)."
     },
     {
       "id": "q6",
       "from": [32, 81],
       "to": [33, 172],
       "text": "“The land we explored devours its inhabitants, and all the people we saw there are great in stature. We even saw the Nephilim there—the descendants of Anak that come from the Nephilim! We seemed like grasshoppers in our own sight, and we must have seemed the same to them!”",
-      "checked": false
+      "checked": true,
+      "label": "the other spies"
     }
   ]
 }

@@ -7,14 +7,16 @@
       "from": [3, 42],
       "to": [5, 161],
       "text": "“If only we had perished with our brothers before the LORD! Why have you brought the LORD’s assembly into this wilderness for us and our livestock to die here? Why have you led us up out of Egypt to bring us to this wretched place? It is not a place of grain, figs, vines, or pomegranates—and there is no water to drink!”",
-      "checked": false
+      "checked": true,
+      "who": "israel",
+      "label": "the people"
     },
     {
       "id": "q2",
       "from": [8, 0],
       "to": [8, 248],
       "text": "“Take the staff and assemble the congregation. You and your brother Aaron are to speak to the rock while they watch, and it will pour out its water. You will bring out water from the rock and provide drink for the congregation and their livestock.”",
-      "checked": false,
+      "checked": true,
       "who": "lord"
     },
     {
@@ -22,7 +24,7 @@
       "from": [10, 89],
       "to": [10, 156],
       "text": "“Listen now, you rebels, must we bring you water out of this rock?”",
-      "checked": false,
+      "checked": true,
       "who": "moses"
     },
     {
@@ -30,7 +32,7 @@
       "from": [12, 38],
       "to": [12, 191],
       "text": "“Because you did not trust Me to show My holiness in the sight of the Israelites, you will not bring this assembly into the land that I have given them.”",
-      "checked": false,
+      "checked": true,
       "who": "lord"
     },
     {
@@ -38,44 +40,51 @@
       "from": [14, 61],
       "to": [17, 240],
       "text": "“This is what your brother Israel says: You know all the hardship that has befallen us, how our fathers went down to Egypt, where we lived many years. The Egyptians mistreated us and our fathers, and when we cried out to the LORD, He heard our voice, sent an angel, and brought us out of Egypt. Now look, we are in Kadesh, a city on the edge of your territory. Please let us pass through your land. We will not go through any field or vineyard, or drink water from any well. We will stay on the King’s Highway; we will not turn to the right or to the left until we have passed through your territory.”",
-      "checked": false
+      "checked": true,
+      "who": "moses",
+      "note": "Moses's message, sent by messengers in Israel's name."
     },
     {
       "id": "q6",
       "from": [18, 19],
       "to": [18, 110],
       "text": "“You may not travel through our land, or we will come out and confront you with the sword.”",
-      "checked": false
+      "checked": true,
+      "label": "the king of Edom",
+      "note": "The answer from Edom, presumably from its king (20:14)."
     },
     {
       "id": "q7",
       "from": [19, 0],
       "to": [19, 32],
       "text": "“We will stay on the main road,”",
-      "checked": false,
-      "who": "israel"
+      "checked": true,
+      "who": "israel",
+      "label": "the Israelites"
     },
     {
       "id": "q8",
       "from": [19, 57],
       "to": [19, 179],
       "text": "“and if we or our herds drink your water, we will pay for it. There will be no problem; only let us pass through on foot.”",
-      "checked": false,
-      "who": "israel"
+      "checked": true,
+      "who": "israel",
+      "label": "the Israelites"
     },
     {
       "id": "q9",
       "from": [20, 19],
       "to": [20, 46],
       "text": "“You may not pass through.”",
-      "checked": false
+      "checked": true,
+      "label": "the king of Edom"
     },
     {
       "id": "q10",
       "from": [24, 0],
       "to": [26, 123],
       "text": "“Aaron will be gathered to his people; he will not enter the land that I have given the Israelites, because both of you rebelled against My command at the waters of Meribah. Take Aaron and his son Eleazar and bring them up Mount Hor. Remove Aaron’s priestly garments and put them on his son Eleazar. Aaron will be gathered to his people and will die there.”",
-      "checked": false,
+      "checked": true,
       "who": "lord"
     }
   ]

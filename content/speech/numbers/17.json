@@ -7,7 +7,7 @@
       "from": [2, 0],
       "to": [5, 132],
       "text": "“Speak to the Israelites and take from them twelve staffs, one from the leader of each tribe. Write each man’s name on his staff, and write Aaron’s name on the staff of Levi, because there must be one staff for the head of each tribe. Place the staffs in the Tent of Meeting in front of the Testimony, where I meet with you. The staff belonging to the man I choose will sprout, and I will rid Myself of the constant grumbling of the Israelites against you.”",
-      "checked": false,
+      "checked": true,
       "who": "lord"
     },
     {
@@ -15,15 +15,17 @@
       "from": [10, 24],
       "to": [10, 189],
       "text": "“Put Aaron’s staff back in front of the Testimony, to be kept as a sign for the rebellious, so that you may put an end to their grumbling against Me, lest they die.”",
-      "checked": false
+      "checked": true,
+      "who": "lord"
     },
     {
       "id": "q3",
       "from": [12, 39],
       "to": [13, 87],
       "text": "“Look, we are perishing! We are lost; we are all lost! Anyone who comes near the tabernacle of the LORD will die. Are we all going to perish?”",
-      "checked": false,
-      "who": "israel"
+      "checked": true,
+      "who": "israel",
+      "label": "the Israelites"
     }
   ]
 }

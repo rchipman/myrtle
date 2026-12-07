@@ -7,28 +7,33 @@
       "from": [2, 34],
       "to": [2, 127],
       "text": "“If You will deliver this people into our hands, we will devote their cities to destruction.”",
-      "checked": false
+      "checked": true,
+      "who": "israel"
     },
     {
       "id": "q2",
       "from": [5, 41],
       "to": [5, 166],
       "text": "“Why have you led us up out of Egypt to die in the wilderness? There is no bread or water, and we detest this wretched food!”",
-      "checked": false
+      "checked": true,
+      "who": "israel",
+      "label": "the people"
     },
     {
       "id": "q3",
       "from": [7, 40],
       "to": [7, 167],
       "text": "“We have sinned by speaking against the LORD and against you. Intercede with the LORD so He will take the snakes away from us.”",
-      "checked": false
+      "checked": true,
+      "who": "israel",
+      "label": "the people"
     },
     {
       "id": "q4",
       "from": [8, 29],
       "to": [8, 128],
       "text": "“Make a fiery serpent and mount it on a pole. When anyone who is bitten looks at it, he will live.”",
-      "checked": false,
+      "checked": true,
       "who": "lord"
     },
     {
@@ -36,43 +41,51 @@
       "from": [14, 60],
       "to": [15, 93],
       "text": "“Waheb in Suphah and the wadis of the Arnon, even the slopes of the wadis that extend to the site of Ar and lie along the border of Moab.”",
-      "checked": false
+      "checked": true,
+      "label": "the Book of the Wars of the LORD",
+      "note": "A quotation from a lost written source."
     },
     {
       "id": "q6",
       "from": [16, 72],
       "to": [16, 122],
       "text": "“Gather the people so that I may give them water.”",
-      "checked": false
+      "checked": true,
+      "who": "lord"
     },
     {
       "id": "q7",
       "from": [17, 28],
       "to": [18, 110],
       "text": "“Spring up, O well, all of you sing to it! The princes dug the well; the nobles of the people hollowed it out with their scepters and with their staffs.”",
-      "checked": false,
-      "who": "israel"
+      "checked": true,
+      "who": "israel",
+      "label": "Israel's song"
     },
     {
       "id": "q8",
       "from": [22, 0],
       "to": [22, 193],
       "text": "“Let us pass through your land. We will not turn aside into any field or vineyard, or drink water from any well. We will stay on the King’s Highway until we have passed through your territory.”",
-      "checked": false
+      "checked": true,
+      "who": "israel",
+      "note": "Israel's message, carried by messengers."
     },
     {
       "id": "q9",
       "from": [27, 27],
       "to": [30, 129],
       "text": "“Come to Heshbon, let it be rebuilt; let the city of Sihon be restored. For a fire went out from Heshbon, a blaze from the city of Sihon. It consumed Ar of Moab, the rulers of Arnon’s heights. Woe to you, O Moab! You are destroyed, O people of Chemosh! He gave up his sons as refugees, and his daughters into captivity to Sihon king of the Amorites. But we have overthrown them; Heshbon is destroyed as far as Dibon. We demolished them as far as Nophah, which reaches to Medeba.”",
-      "checked": false
+      "checked": true,
+      "label": "the poets",
+      "note": "A ballad about Heshbon quoted from the poets."
     },
     {
       "id": "q10",
       "from": [34, 28],
       "to": [34, 201],
       "text": "“Do not fear him, for I have delivered him into your hand, along with all his people and his land. Do to him as you did to Sihon king of the Amorites, who lived in Heshbon.”",
-      "checked": false,
+      "checked": true,
       "who": "lord"
     }
   ]

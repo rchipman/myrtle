@@ -7,7 +7,7 @@
       "from": [2, 0],
       "to": [2, 103],
       "text": "“Take vengeance on the Midianites for the Israelites. After that, you will be gathered to your people.”",
-      "checked": false,
+      "checked": true,
       "who": "lord"
     },
     {
@@ -15,7 +15,7 @@
       "from": [3, 26],
       "to": [4, 59],
       "text": "“Arm some of your men for war, that they may go against the Midianites and execute the LORD’s vengeance on them. Send into battle a thousand men from each tribe of Israel.”",
-      "checked": false,
+      "checked": true,
       "who": "moses"
     },
     {
@@ -23,35 +23,40 @@
       "from": [15, 0],
       "to": [15, 32],
       "text": "“Have you spared all the women?”",
-      "checked": false
+      "checked": true,
+      "who": "moses"
     },
     {
       "id": "q4",
       "from": [16, 0],
       "to": [20, 102],
       "text": "“Look, these women caused the sons of Israel, through the counsel of Balaam, to turn unfaithfully against the LORD at Peor, so that the plague struck the congregation of the LORD. So now, kill all the boys, as well as every woman who has had relations with a man, but spare for yourselves every girl who has never had relations with a man. All of you who have killed a person or touched the dead are to remain outside the camp for seven days. On the third day and the seventh day you are to purify both yourselves and your captives. And purify every garment and leather good, everything made of goat’s hair, and every article of wood.”",
-      "checked": false
+      "checked": true,
+      "who": "moses"
     },
     {
       "id": "q5",
       "from": [21, 71],
       "to": [24, 107],
       "text": "“This is the statute of the law which the LORD has commanded Moses: Only the gold, silver, bronze, iron, tin, and lead— everything that can withstand the fire—must be put through the fire, and it will be clean. But it must still be purified with the water of purification. And everything that cannot withstand the fire must pass through the water. On the seventh day you are to wash your clothes, and you will be clean. After that you may enter the camp.”",
-      "checked": false
+      "checked": true,
+      "who": "eleazar"
     },
     {
       "id": "q6",
       "from": [26, 0],
       "to": [30, 191],
       "text": "“You and Eleazar the priest and the family heads of the congregation are to take a count of what was captured, both of man and beast. Then divide the captives between the troops who went out to battle and the rest of the congregation. Set aside a tribute for the LORD from what belongs to the soldiers who went into battle: one out of every five hundred, whether persons, cattle, donkeys, or sheep. Take it from their half and give it to Eleazar the priest as an offering to the LORD. From the Israelites’ half, take one out of every fifty, whether persons, cattle, donkeys, sheep, or other animals, and give them to the Levites who keep charge of the tabernacle of the LORD.”",
-      "checked": false
+      "checked": true,
+      "who": "lord"
     },
     {
       "id": "q7",
       "from": [49, 10],
       "to": [50, 182],
       "text": "“Your servants have counted the soldiers under our command, and not one of us is missing. So we have brought to the LORD an offering of the gold articles each man acquired—armlets, bracelets, rings, earrings, and necklaces—to make atonement for ourselves before the LORD.”",
-      "checked": false
+      "checked": true,
+      "label": "the army's commanders"
     }
   ]
 }

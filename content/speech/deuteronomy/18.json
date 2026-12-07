@@ -7,14 +7,17 @@
       "from": [16, 96],
       "to": [16, 200],
       "text": "“Let us not hear the voice of the LORD our God or see this great fire anymore, so that we will not die!”",
-      "checked": false
+      "checked": true,
+      "who": "israel",
+      "label": "the people",
+      "note": "Moses recalls the people's plea at Horeb (5:24-27)."
     },
     {
       "id": "q2",
       "from": [17, 26],
       "to": [20, 169],
       "text": "“They have spoken well. I will raise up for them a prophet like you from among their brothers. I will put My words in his mouth, and he will tell them everything I command him. And I will hold accountable anyone who does not listen to My words that the prophet speaks in My name. But if any prophet dares to speak a message in My name that I have not commanded him to speak, or to speak in the name of other gods, that prophet must be put to death.”",
-      "checked": false,
+      "checked": true,
       "who": "lord"
     },
     {
@@ -22,7 +25,9 @@
       "from": [21, 27],
       "to": [21, 89],
       "text": "“How can we recognize a message that the LORD has not spoken?”",
-      "checked": false
+      "checked": true,
+      "label": "you, Israel",
+      "note": "An imagined question Moses anticipates."
     }
   ]
 }

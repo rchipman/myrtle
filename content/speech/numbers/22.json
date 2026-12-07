@@ -7,22 +7,24 @@
       "from": [4, 46],
       "to": [4, 134],
       "text": "“This horde will devour everything around us, as an ox licks up the grass of the field.”",
-      "checked": false
+      "checked": true,
+      "label": "the Moabites"
     },
     {
       "id": "q2",
       "from": [5, 112],
       "to": [5, 153],
       "text": "“Behold, a people has come out of Egypt,”",
-      "checked": false,
-      "who": "balak"
+      "checked": true,
+      "who": "balak",
+      "note": "Balak's message, carried to Balaam by messengers."
     },
     {
       "id": "q3",
       "from": [5, 166],
       "to": [6, 233],
       "text": "“They cover the face of the land and have settled next to me. So please come now and put a curse on this people, because they are too mighty for me. Perhaps I may be able to defeat them and drive them out of the land; for I know that those you bless are blessed, and those you curse are cursed.”",
-      "checked": false,
+      "checked": true,
       "who": "balak"
     },
     {
@@ -30,7 +32,7 @@
       "from": [8, 0],
       "to": [8, 23],
       "text": "“Spend the night here,”",
-      "checked": false,
+      "checked": true,
       "who": "balaam"
     },
     {
@@ -38,7 +40,7 @@
       "from": [8, 40],
       "to": [8, 100],
       "text": "“and I will give you the answer that the LORD speaks to me.”",
-      "checked": false,
+      "checked": true,
       "who": "balaam"
     },
     {
@@ -46,14 +48,15 @@
       "from": [9, 35],
       "to": [9, 64],
       "text": "“Who are these men with you?”",
-      "checked": false
+      "checked": true,
+      "who": "lord"
     },
     {
       "id": "q7",
       "from": [10, 24],
       "to": [11, 185],
       "text": "“Balak son of Zippor, king of Moab, sent me this message: ‘Behold, a people has come out of Egypt, and they cover the face of the land. Now come and put a curse on them for me. Perhaps I may be able to fight against them and drive them away.’”",
-      "checked": false,
+      "checked": true,
       "who": "balaam"
     },
     {
@@ -61,15 +64,16 @@
       "from": [11, 0],
       "to": [11, 184],
       "text": "‘Behold, a people has come out of Egypt, and they cover the face of the land. Now come and put a curse on them for me. Perhaps I may be able to fight against them and drive them away.’",
-      "checked": false,
-      "within": "q7"
+      "checked": true,
+      "within": "q7",
+      "who": "balak"
     },
     {
       "id": "q9",
       "from": [12, 24],
       "to": [12, 102],
       "text": "“Do not go with them. You are not to curse this people, for they are blessed.”",
-      "checked": false,
+      "checked": true,
       "who": "lord"
     },
     {
@@ -77,36 +81,40 @@
       "from": [13, 63],
       "to": [13, 142],
       "text": "“Go back to your homeland, because the LORD has refused to let me go with you.”",
-      "checked": false
+      "checked": true,
+      "who": "balaam"
     },
     {
       "id": "q11",
       "from": [14, 60],
       "to": [14, 93],
       "text": "“Balaam refused to come with us.”",
-      "checked": false
+      "checked": true,
+      "label": "the princes of Moab"
     },
     {
       "id": "q12",
       "from": [16, 30],
       "to": [17, 108],
       "text": "“This is what Balak son of Zippor says: ‘Please let nothing hinder you from coming to me, for I will honor you richly and do whatever you say. So please come and put a curse on this people for me!’”",
-      "checked": false
+      "checked": true,
+      "label": "Balak's princes"
     },
     {
       "id": "q13",
       "from": [16, 70],
       "to": [17, 107],
       "text": "‘Please let nothing hinder you from coming to me, for I will honor you richly and do whatever you say. So please come and put a curse on this people for me!’",
-      "checked": false,
-      "within": "q12"
+      "checked": true,
+      "within": "q12",
+      "who": "balak"
     },
     {
       "id": "q14",
       "from": [18, 45],
       "to": [19, 109],
       "text": "“If Balak were to give me his house full of silver and gold, I could not do anything small or great to go beyond the command of the LORD my God. So now, please stay here overnight as the others did, that I may find out what else the LORD has to tell me.”",
-      "checked": false,
+      "checked": true,
       "who": "balaam"
     },
     {
@@ -114,21 +122,24 @@
       "from": [20, 40],
       "to": [20, 145],
       "text": "“Since these men have come to summon you, get up and go with them, but you must only do what I tell you.”",
-      "checked": false
+      "checked": true,
+      "who": "lord"
     },
     {
       "id": "q16",
       "from": [28, 65],
       "to": [28, 133],
       "text": "“What have I done to you that you have beaten me these three times?”",
-      "checked": false
+      "checked": true,
+      "label": "Balaam's donkey",
+      "note": "The LORD opened the donkey's mouth (22:28); the words are given to the donkey."
     },
     {
       "id": "q17",
       "from": [29, 28],
       "to": [29, 114],
       "text": "“You have made a fool of me! If I had a sword in my hand, I would kill you right now!”",
-      "checked": false,
+      "checked": true,
       "who": "balaam"
     },
     {
@@ -136,29 +147,32 @@
       "from": [30, 31],
       "to": [30, 136],
       "text": "“Am I not the donkey you have ridden all your life until today? Have I ever treated you this way before?”",
-      "checked": false
+      "checked": true,
+      "label": "Balaam's donkey"
     },
     {
       "id": "q19",
       "from": [30, 137],
       "to": [30, 142],
       "text": "“No,”",
-      "checked": false
+      "checked": true,
+      "who": "balaam"
     },
     {
       "id": "q20",
       "from": [32, 33],
       "to": [33, 150],
       "text": "“Why have you beaten your donkey these three times? Behold, I have come out to oppose you, because your way is perverse before me. The donkey saw me and turned away from me these three times. If she had not turned away, then by now I would surely have killed you and let her live.”",
-      "checked": false,
-      "label": "the angel of the LORD"
+      "checked": true,
+      "label": "the angel of the LORD",
+      "note": "Readings differ on whether this is God speaking."
     },
     {
       "id": "q21",
       "from": [34, 0],
       "to": [34, 16],
       "text": "“I have sinned,”",
-      "checked": false,
+      "checked": true,
       "who": "balaam"
     },
     {
@@ -166,7 +180,7 @@
       "from": [34, 55],
       "to": [34, 197],
       "text": "“for I did not realize that you were standing in the road to confront me. And now, if this is displeasing in your sight, I will go back home.”",
-      "checked": false,
+      "checked": true,
       "who": "balaam"
     },
     {
@@ -174,22 +188,24 @@
       "from": [35, 42],
       "to": [35, 103],
       "text": "“Go with the men, but you are to speak only what I tell you.”",
-      "checked": false,
-      "label": "the angel of the LORD"
+      "checked": true,
+      "label": "the angel of the LORD",
+      "note": "Readings differ on whether this is God speaking."
     },
     {
       "id": "q24",
       "from": [37, 23],
       "to": [37, 133],
       "text": "“Did I not send you an urgent summons? Why did you not come to me? Am I really not able to reward you richly?”",
-      "checked": false
+      "checked": true,
+      "who": "balak"
     },
     {
       "id": "q25",
       "from": [38, 0],
       "to": [38, 26],
       "text": "“See, I have come to you,”",
-      "checked": false,
+      "checked": true,
       "who": "balaam"
     },
     {
@@ -197,7 +213,7 @@
       "from": [38, 43],
       "to": [38, 127],
       "text": "“but can I say just anything? I must speak only the word that God puts in my mouth.”",
-      "checked": false,
+      "checked": true,
       "who": "balaam"
     }
   ]

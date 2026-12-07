@@ -7,214 +7,257 @@
       "from": [1, 58],
       "to": [8, 76],
       "text": "“Keep all the commandments I am giving you today. And on the day you cross the Jordan into the land that the LORD your God is giving you, set up large stones and coat them with plaster. Write on them all the words of this law when you have crossed over to enter the land that the LORD your God is giving you, a land flowing with milk and honey, just as the LORD, the God of your fathers, has promised you. And when you have crossed the Jordan, you are to set up these stones on Mount Ebal, as I am commanding you today, and you are to coat them with plaster. Moreover, you are to build there an altar to the LORD your God, an altar of stones. You must not use any iron tool on them. You shall build the altar of the LORD your God with uncut stones and offer upon it burnt offerings to the LORD your God. There you are to sacrifice your peace offerings, eating them and rejoicing in the presence of the LORD your God. And you shall write distinctly upon these stones all the words of this law.”",
-      "checked": false
+      "checked": true,
+      "who": "moses",
+      "label": "Moses and the elders"
     },
     {
       "id": "q2",
       "from": [9, 58],
       "to": [10, 120],
       "text": "“Be silent, O Israel, and listen! This day you have become the people of the LORD your God. You shall therefore obey the voice of the LORD your God and follow His commandments and statutes I am giving you today.”",
-      "checked": false
+      "checked": true,
+      "who": "moses",
+      "label": "Moses and the Levitical priests"
     },
     {
       "id": "q3",
       "from": [12, 0],
       "to": [26, 104],
       "text": "“When you have crossed the Jordan, these tribes shall stand on Mount Gerizim to bless the people: Simeon, Levi, Judah, Issachar, Joseph, and Benjamin. And these tribes shall stand on Mount Ebal to deliver the curse: Reuben, Gad, Asher, Zebulun, Dan, and Naphtali. Then the Levites shall proclaim in a loud voice to every Israelite: ‘Cursed is the man who makes a carved idol or molten image—an abomination to the LORD, the work of the hands of a craftsman—and sets it up in secret.’ And let all the people say, ‘Amen!’ ‘Cursed is he who dishonors his father or mother.’ And let all the people say, ‘Amen!’ ‘Cursed is he who moves his neighbor’s boundary stone.’ And let all the people say, ‘Amen!’ ‘Cursed is he who lets a blind man wander in the road.’ And let all the people say, ‘Amen!’ ‘Cursed is he who withholds justice from the foreigner, the fatherless, or the widow.’ And let all the people say, ‘Amen!’ ‘Cursed is he who sleeps with his father’s wife, for he has violated his father’s marriage bed.’ And let all the people say, ‘Amen!’ ‘Cursed is he who lies with any animal.’ And let all the people say, ‘Amen!’ ‘Cursed is he who sleeps with his sister, the daughter of his father or the daughter of his mother.’ And let all the people say, ‘Amen!’ ‘Cursed is he who sleeps with his mother-in-law.’ And let all the people say, ‘Amen!’ ‘Cursed is he who strikes down his neighbor in secret.’ And let all the people say, ‘Amen!’ ‘Cursed is he who accepts a bribe to kill an innocent person.’ And let all the people say, ‘Amen!’ ‘Cursed is he who does not put the words of this law into practice.’ And let all the people say, ‘Amen!’",
-      "checked": false,
-      "open": true
+      "checked": true,
+      "open": true,
+      "who": "moses"
     },
     {
       "id": "q4",
       "from": [15, 0],
       "to": [15, 150],
       "text": "‘Cursed is the man who makes a carved idol or molten image—an abomination to the LORD, the work of the hands of a craftsman—and sets it up in secret.’",
-      "checked": false,
-      "within": "q3"
+      "checked": true,
+      "within": "q3",
+      "label": "the Levites",
+      "note": "The curse Moses commands the Levites to proclaim at Shechem."
     },
     {
       "id": "q5",
       "from": [15, 179],
       "to": [15, 186],
       "text": "‘Amen!’",
-      "checked": false,
-      "within": "q3"
+      "checked": true,
+      "within": "q3",
+      "who": "israel",
+      "label": "all the people",
+      "note": "The people's prescribed answer to each curse."
     },
     {
       "id": "q6",
       "from": [16, 0],
       "to": [16, 50],
       "text": "‘Cursed is he who dishonors his father or mother.’",
-      "checked": false,
-      "within": "q3"
+      "checked": true,
+      "within": "q3",
+      "label": "the Levites"
     },
     {
       "id": "q7",
       "from": [16, 79],
       "to": [16, 86],
       "text": "‘Amen!’",
-      "checked": false,
-      "within": "q3"
+      "checked": true,
+      "within": "q3",
+      "who": "israel",
+      "label": "all the people"
     },
     {
       "id": "q8",
       "from": [17, 0],
       "to": [17, 55],
       "text": "‘Cursed is he who moves his neighbor’s boundary stone.’",
-      "checked": false,
-      "within": "q3"
+      "checked": true,
+      "within": "q3",
+      "label": "the Levites"
     },
     {
       "id": "q9",
       "from": [17, 84],
       "to": [17, 91],
       "text": "‘Amen!’",
-      "checked": false,
-      "within": "q3"
+      "checked": true,
+      "within": "q3",
+      "who": "israel",
+      "label": "all the people"
     },
     {
       "id": "q10",
       "from": [18, 0],
       "to": [18, 55],
       "text": "‘Cursed is he who lets a blind man wander in the road.’",
-      "checked": false,
-      "within": "q3"
+      "checked": true,
+      "within": "q3",
+      "label": "the Levites"
     },
     {
       "id": "q11",
       "from": [18, 84],
       "to": [18, 91],
       "text": "‘Amen!’",
-      "checked": false,
-      "within": "q3"
+      "checked": true,
+      "within": "q3",
+      "who": "israel",
+      "label": "all the people"
     },
     {
       "id": "q12",
       "from": [19, 0],
       "to": [19, 86],
       "text": "‘Cursed is he who withholds justice from the foreigner, the fatherless, or the widow.’",
-      "checked": false,
-      "within": "q3"
+      "checked": true,
+      "within": "q3",
+      "label": "the Levites"
     },
     {
       "id": "q13",
       "from": [19, 115],
       "to": [19, 122],
       "text": "‘Amen!’",
-      "checked": false,
-      "within": "q3"
+      "checked": true,
+      "within": "q3",
+      "who": "israel",
+      "label": "all the people"
     },
     {
       "id": "q14",
       "from": [20, 0],
       "to": [20, 96],
       "text": "‘Cursed is he who sleeps with his father’s wife, for he has violated his father’s marriage bed.’",
-      "checked": false,
-      "within": "q3"
+      "checked": true,
+      "within": "q3",
+      "label": "the Levites"
     },
     {
       "id": "q15",
       "from": [20, 125],
       "to": [20, 132],
       "text": "‘Amen!’",
-      "checked": false,
-      "within": "q3"
+      "checked": true,
+      "within": "q3",
+      "who": "israel",
+      "label": "all the people"
     },
     {
       "id": "q16",
       "from": [21, 0],
       "to": [21, 40],
       "text": "‘Cursed is he who lies with any animal.’",
-      "checked": false,
-      "within": "q3"
+      "checked": true,
+      "within": "q3",
+      "label": "the Levites"
     },
     {
       "id": "q17",
       "from": [21, 69],
       "to": [21, 76],
       "text": "‘Amen!’",
-      "checked": false,
-      "within": "q3"
+      "checked": true,
+      "within": "q3",
+      "who": "israel",
+      "label": "all the people"
     },
     {
       "id": "q18",
       "from": [22, 0],
       "to": [22, 100],
       "text": "‘Cursed is he who sleeps with his sister, the daughter of his father or the daughter of his mother.’",
-      "checked": false,
-      "within": "q3"
+      "checked": true,
+      "within": "q3",
+      "label": "the Levites"
     },
     {
       "id": "q19",
       "from": [22, 129],
       "to": [22, 136],
       "text": "‘Amen!’",
-      "checked": false,
-      "within": "q3"
+      "checked": true,
+      "within": "q3",
+      "who": "israel",
+      "label": "all the people"
     },
     {
       "id": "q20",
       "from": [23, 0],
       "to": [23, 49],
       "text": "‘Cursed is he who sleeps with his mother-in-law.’",
-      "checked": false,
-      "within": "q3"
+      "checked": true,
+      "within": "q3",
+      "label": "the Levites"
     },
     {
       "id": "q21",
       "from": [23, 78],
       "to": [23, 85],
       "text": "‘Amen!’",
-      "checked": false,
-      "within": "q3"
+      "checked": true,
+      "within": "q3",
+      "who": "israel",
+      "label": "all the people"
     },
     {
       "id": "q22",
       "from": [24, 0],
       "to": [24, 55],
       "text": "‘Cursed is he who strikes down his neighbor in secret.’",
-      "checked": false,
-      "within": "q3"
+      "checked": true,
+      "within": "q3",
+      "label": "the Levites"
     },
     {
       "id": "q23",
       "from": [24, 84],
       "to": [24, 91],
       "text": "‘Amen!’",
-      "checked": false,
-      "within": "q3"
+      "checked": true,
+      "within": "q3",
+      "who": "israel",
+      "label": "all the people"
     },
     {
       "id": "q24",
       "from": [25, 0],
       "to": [25, 62],
       "text": "‘Cursed is he who accepts a bribe to kill an innocent person.’",
-      "checked": false,
-      "within": "q3"
+      "checked": true,
+      "within": "q3",
+      "label": "the Levites"
     },
     {
       "id": "q25",
       "from": [25, 91],
       "to": [25, 98],
       "text": "‘Amen!’",
-      "checked": false,
-      "within": "q3"
+      "checked": true,
+      "within": "q3",
+      "who": "israel",
+      "label": "all the people"
     },
     {
       "id": "q26",
       "from": [26, 0],
       "to": [26, 68],
       "text": "‘Cursed is he who does not put the words of this law into practice.’",
-      "checked": false,
-      "within": "q3"
+      "checked": true,
+      "within": "q3",
+      "label": "the Levites"
     },
     {
       "id": "q27",
       "from": [26, 97],
       "to": [26, 104],
       "text": "‘Amen!’",
-      "checked": false,
-      "within": "q3"
+      "checked": true,
+      "within": "q3",
+      "who": "israel",
+      "label": "all the people"
     }
   ]
 }

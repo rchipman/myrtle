@@ -7,14 +7,17 @@
       "from": [4, 110],
       "to": [6, 70],
       "text": "“Who will feed us meat? We remember the fish we ate freely in Egypt, along with the cucumbers, melons, leeks, onions, and garlic. But now our appetite is gone; there is nothing to see but this manna!”",
-      "checked": false
+      "checked": true,
+      "who": "israel",
+      "label": "the Israelites",
+      "note": "The rabble's craving spreads to the Israelites, who say this."
     },
     {
       "id": "q2",
       "from": [11, 25],
       "to": [15, 142],
       "text": "“Why have You brought this trouble on Your servant? Why have I not found favor in Your sight, that You have laid upon me the burden of all these people? Did I conceive all these people? Did I give them birth, so that You should tell me, ‘Carry them in your bosom, as a nurse carries an infant,’ to the land that You swore to give their fathers? Where can I get meat for all these people? For they keep crying out to me, ‘Give us meat to eat!’ I cannot carry all these people by myself; it is too burdensome for me. If this is how You are going to treat me, please kill me right now—if I have found favor in Your eyes—and let me not see my own wretchedness.”",
-      "checked": false,
+      "checked": true,
       "who": "moses"
     },
     {
@@ -22,23 +25,27 @@
       "from": [12, 84],
       "to": [12, 141],
       "text": "‘Carry them in your bosom, as a nurse carries an infant,’",
-      "checked": false,
-      "within": "q2"
+      "checked": true,
+      "within": "q2",
+      "label": "God, as Moses puts it",
+      "note": "Moses's rhetorical words put in God's mouth, which God never said; not set as God's words."
     },
     {
       "id": "q4",
       "from": [13, 75],
       "to": [13, 97],
       "text": "‘Give us meat to eat!’",
-      "checked": false,
-      "within": "q2"
+      "checked": true,
+      "within": "q2",
+      "who": "israel",
+      "label": "the people"
     },
     {
       "id": "q5",
       "from": [16, 29],
       "to": [20, 205],
       "text": "“Bring Me seventy of the elders of Israel known to you as leaders and officers of the people. Bring them to the Tent of Meeting and have them stand there with you. And I will come down and speak with you there, and I will take some of the Spirit that is on you and put that Spirit on them. They will help you bear the burden of the people, so that you do not have to bear it by yourself. And say to the people: Consecrate yourselves for tomorrow, and you will eat meat, because you have cried out in the hearing of the LORD, saying: ‘Who will feed us meat? For we were better off in Egypt!’ Therefore the LORD will give you meat, and you will eat. You will eat it not for one or two days, nor for five or ten or twenty days, but for a whole month—until it comes out of your nostrils and makes you nauseous—because you have rejected the LORD, who is among you, and have cried out before Him, saying, ‘Why did we ever leave Egypt?’”",
-      "checked": false,
+      "checked": true,
       "who": "lord"
     },
     {
@@ -46,23 +53,27 @@
       "from": [18, 145],
       "to": [18, 202],
       "text": "‘Who will feed us meat? For we were better off in Egypt!’",
-      "checked": false,
-      "within": "q5"
+      "checked": true,
+      "within": "q5",
+      "who": "israel",
+      "label": "the people"
     },
     {
       "id": "q7",
       "from": [20, 174],
       "to": [20, 204],
       "text": "‘Why did we ever leave Egypt?’",
-      "checked": false,
-      "within": "q5"
+      "checked": true,
+      "within": "q5",
+      "who": "israel",
+      "label": "the people"
     },
     {
       "id": "q8",
       "from": [21, 19],
       "to": [22, 155],
       "text": "“Here I am among 600,000 men on foot, yet You say, ‘I will give them meat, and they will eat for a month.’ If all our flocks and herds were slaughtered for them, would they have enough? Or if all the fish in the sea were caught for them, would they have enough?”",
-      "checked": false,
+      "checked": true,
       "who": "moses"
     },
     {
@@ -70,36 +81,41 @@
       "from": [21, 70],
       "to": [21, 125],
       "text": "‘I will give them meat, and they will eat for a month.’",
-      "checked": false,
-      "within": "q8"
+      "checked": true,
+      "within": "q8",
+      "who": "lord",
+      "note": "Moses repeats God's promise of 11:18-20."
     },
     {
       "id": "q10",
       "from": [23, 25],
       "to": [23, 114],
       "text": "“Is the LORD’s arm too short? Now you will see whether or not My word will come to pass.”",
-      "checked": false
+      "checked": true,
+      "who": "lord"
     },
     {
       "id": "q11",
       "from": [27, 39],
       "to": [27, 85],
       "text": "“Eldad and Medad are prophesying in the camp.”",
-      "checked": false
+      "checked": true,
+      "label": "a young man"
     },
     {
       "id": "q12",
       "from": [28, 74],
       "to": [28, 102],
       "text": "“Moses, my lord, stop them!”",
-      "checked": false
+      "checked": true,
+      "who": "joshua"
     },
     {
       "id": "q13",
       "from": [29, 19],
       "to": [29, 149],
       "text": "“Are you jealous on my account? I wish that all the LORD’s people were prophets and that the LORD would place His Spirit on them!”",
-      "checked": false,
+      "checked": true,
       "who": "moses"
     }
   ]

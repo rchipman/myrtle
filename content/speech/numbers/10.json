@@ -7,7 +7,7 @@
       "from": [2, 0],
       "to": [10, 233],
       "text": "“Make two trumpets of hammered silver to be used for calling the congregation and for having the camps set out. When both are sounded, the whole congregation is to assemble before you at the entrance to the Tent of Meeting. But if only one is sounded, then the leaders, the heads of the clans of Israel, are to gather before you. When you sound short blasts, the camps that lie on the east side are to set out. When you sound the short blasts a second time, the camps that lie on the south side are to set out. The blasts are to signal them to set out. To convene the assembly, you are to sound long blasts, not short ones. The sons of Aaron, the priests, are to sound the trumpets. This shall be a permanent statute for you and the generations to come. When you enter into battle in your land against an adversary who attacks you, sound short blasts on the trumpets, and you will be remembered before the LORD your God and saved from your enemies. And on your joyous occasions, your appointed feasts, and the beginning of each month, you are to blow the trumpets over your burnt offerings and peace offerings to serve as a reminder for you before your God. I am the LORD your God.”",
-      "checked": false,
+      "checked": true,
       "who": "lord"
     },
     {
@@ -15,7 +15,7 @@
       "from": [29, 79],
       "to": [29, 253],
       "text": "“We are setting out for the place of which the LORD said: ‘I will give it to you.’ Come with us, and we will treat you well, for the LORD has promised good things to Israel.”",
-      "checked": false,
+      "checked": true,
       "who": "moses"
     },
     {
@@ -23,15 +23,16 @@
       "from": [29, 137],
       "to": [29, 161],
       "text": "‘I will give it to you.’",
-      "checked": false,
-      "within": "q2"
+      "checked": true,
+      "within": "q2",
+      "who": "lord"
     },
     {
       "id": "q4",
       "from": [30, 0],
       "to": [30, 16],
       "text": "“I will not go,”",
-      "checked": false,
+      "checked": true,
       "who": "hobab"
     },
     {
@@ -39,7 +40,7 @@
       "from": [30, 32],
       "to": [30, 92],
       "text": "“Instead, I am going back to my own land and my own people.”",
-      "checked": false,
+      "checked": true,
       "who": "hobab"
     },
     {
@@ -47,7 +48,7 @@
       "from": [31, 0],
       "to": [31, 25],
       "text": "“Please do not leave us,”",
-      "checked": false,
+      "checked": true,
       "who": "moses"
     },
     {
@@ -55,7 +56,7 @@
       "from": [31, 38],
       "to": [32, 84],
       "text": "“since you know where we should camp in the wilderness, and you can serve as our eyes. If you come with us, we will share with you whatever good things the LORD gives us.”",
-      "checked": false,
+      "checked": true,
       "who": "moses"
     },
     {
@@ -63,14 +64,16 @@
       "from": [35, 43],
       "to": [35, 132],
       "text": "“Rise up, O LORD! May Your enemies be scattered; may those who hate You flee before You.”",
-      "checked": false
+      "checked": true,
+      "who": "moses"
     },
     {
       "id": "q9",
       "from": [36, 40],
       "to": [36, 95],
       "text": "“Return, O LORD, to the countless thousands of Israel.”",
-      "checked": false
+      "checked": true,
+      "who": "moses"
     }
   ]
 }

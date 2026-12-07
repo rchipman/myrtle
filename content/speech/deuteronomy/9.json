@@ -7,21 +7,25 @@
       "from": [2, 112],
       "to": [2, 151],
       "text": "“Who can stand up to the sons of Anak?”",
-      "checked": false
+      "checked": true,
+      "label": "a saying",
+      "note": "A saying about the Anakim that Israel has heard."
     },
     {
       "id": "q2",
       "from": [4, 81],
       "to": [4, 159],
       "text": "“Because of my righteousness the LORD has brought me in to possess this land.”",
-      "checked": false
+      "checked": true,
+      "label": "you, Israel",
+      "note": "Imagined thoughts Moses warns Israel against."
     },
     {
       "id": "q3",
       "from": [12, 25],
       "to": [12, 256],
       "text": "“Get up and go down from here at once, for your people, whom you brought out of Egypt, have corrupted themselves. How quickly they have turned aside from the way that I commanded them! They have made for themselves a molten image.”",
-      "checked": false,
+      "checked": true,
       "who": "lord"
     },
     {
@@ -29,29 +33,34 @@
       "from": [13, 26],
       "to": [14, 157],
       "text": "“I have seen this people, and they are indeed a stiff-necked people. Leave Me alone, so that I may destroy them and blot out their name from under heaven. Then I will make you into a nation mightier and greater than they are.”",
-      "checked": false
+      "checked": true,
+      "who": "lord"
     },
     {
       "id": "q5",
       "from": [23, 60],
       "to": [23, 111],
       "text": "“Go up and possess the land that I have given you.”",
-      "checked": false
+      "checked": true,
+      "who": "lord"
     },
     {
       "id": "q6",
       "from": [26, 35],
       "to": [29, 107],
       "text": "“O Lord GOD, do not destroy Your people, Your inheritance, whom You redeemed through Your greatness and brought out of Egypt with a mighty hand. Remember Your servants Abraham, Isaac, and Jacob. Overlook the stubbornness of this people and the wickedness of their sin. Otherwise, those in the land from which You brought us out will say, ‘Because the LORD was not able to bring them into the land He had promised them, and because He hated them, He has brought them out to kill them in the wilderness.’ But they are Your people, Your inheritance, whom You brought out by Your great power and outstretched arm.”",
-      "checked": false
+      "checked": true,
+      "who": "moses"
     },
     {
       "id": "q7",
       "from": [28, 69],
       "to": [28, 233],
       "text": "‘Because the LORD was not able to bring them into the land He had promised them, and because He hated them, He has brought them out to kill them in the wilderness.’",
-      "checked": false,
-      "within": "q6"
+      "checked": true,
+      "within": "q6",
+      "label": "the Egyptians",
+      "note": "What Moses feared the Egyptians would say; hypothetical."
     }
   ]
 }

@@ -7,42 +7,49 @@
       "from": [2, 0],
       "to": [2, 41],
       "text": "“Does the LORD speak only through Moses?”",
-      "checked": false
+      "checked": true,
+      "who": "miriam",
+      "label": "Miriam and Aaron"
     },
     {
       "id": "q2",
       "from": [2, 53],
       "to": [2, 89],
       "text": "“Does He not also speak through us?”",
-      "checked": false
+      "checked": true,
+      "who": "miriam",
+      "label": "Miriam and Aaron"
     },
     {
       "id": "q3",
       "from": [4, 56],
       "to": [4, 101],
       "text": "“You three, come out to the Tent of Meeting.”",
-      "checked": false
+      "checked": true,
+      "who": "lord"
     },
     {
       "id": "q4",
       "from": [6, 9],
       "to": [8, 151],
       "text": "“Hear now My words: If there is a prophet among you, I, the LORD, will reveal Myself to him in a vision; I will speak to him in a dream. But this is not so with My servant Moses; he is faithful in all My house. I speak with him face to face, clearly and not in riddles; he sees the form of the LORD. Why then were you unafraid to speak against My servant Moses?”",
-      "checked": false
+      "checked": true,
+      "who": "lord"
     },
     {
       "id": "q5",
       "from": [11, 19],
       "to": [12, 118],
       "text": "“My lord, please do not hold against us this sin we have so foolishly committed. Please do not let her be like a stillborn infant whose flesh is half consumed when he comes out of his mother’s womb.”",
-      "checked": false
+      "checked": true,
+      "who": "aaron"
     },
     {
       "id": "q6",
       "from": [13, 32],
       "to": [13, 57],
       "text": "“O God, please heal her!”",
-      "checked": false,
+      "checked": true,
       "who": "moses"
     },
     {
@@ -50,7 +57,7 @@
       "from": [14, 29],
       "to": [14, 214],
       "text": "“If her father had but spit in her face, would she not have been in disgrace for seven days? Let her be confined outside the camp for seven days; after that she may be brought back in.”",
-      "checked": false,
+      "checked": true,
       "who": "lord"
     }
   ]

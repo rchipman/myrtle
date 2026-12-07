@@ -7,14 +7,15 @@
       "from": [3, 0],
       "to": [4, 128],
       "text": "“Our father died in the wilderness, but he was not among the followers of Korah who gathered together against the LORD. Instead, he died because of his own sin, and he had no sons. Why should the name of our father disappear from his clan because he had no sons? Give us property among our father’s brothers.”",
-      "checked": false
+      "checked": true,
+      "label": "the daughters of Zelophehad"
     },
     {
       "id": "q2",
       "from": [7, 0],
       "to": [11, 215],
       "text": "“The daughters of Zelophehad speak correctly. You certainly must give them property as an inheritance among their father’s brothers and transfer their father’s inheritance to them. Furthermore, you shall say to the Israelites, ‘If a man dies and leaves no son, you are to transfer his inheritance to his daughter. If he has no daughter, give his inheritance to his brothers. If he has no brothers, give his inheritance to his father’s brothers. And if his father has no brothers, give his inheritance to the next of kin from his clan, that he may take possession of it. This is to be a statutory ordinance for the Israelites, as the LORD has commanded Moses.’”",
-      "checked": false,
+      "checked": true,
       "who": "lord"
     },
     {
@@ -22,15 +23,17 @@
       "from": [8, 46],
       "to": [11, 214],
       "text": "‘If a man dies and leaves no son, you are to transfer his inheritance to his daughter. If he has no daughter, give his inheritance to his brothers. If he has no brothers, give his inheritance to his father’s brothers. And if his father has no brothers, give his inheritance to the next of kin from his clan, that he may take possession of it. This is to be a statutory ordinance for the Israelites, as the LORD has commanded Moses.’",
-      "checked": false,
-      "within": "q2"
+      "checked": true,
+      "within": "q2",
+      "who": "lord",
+      "note": "God's words for Moses to give the Israelites."
     },
     {
       "id": "q4",
       "from": [12, 29],
       "to": [14, 159],
       "text": "“Go up this mountain of the Abarim range and see the land that I have given the Israelites. After you have seen it, you too will be gathered to your people, as your brother Aaron was; for when the congregation contended in the Wilderness of Zin, both of you rebelled against My command to show My holiness in their sight regarding the waters.”",
-      "checked": false,
+      "checked": true,
       "who": "lord"
     },
     {
@@ -38,14 +41,15 @@
       "from": [16, 0],
       "to": [17, 167],
       "text": "“May the LORD, the God of the spirits of all flesh, appoint a man over the congregation who will go out and come in before them, and who will lead them out and bring them in, so that the congregation of the LORD will not be like sheep without a shepherd.”",
-      "checked": false
+      "checked": true,
+      "who": "moses"
     },
     {
       "id": "q6",
       "from": [18, 31],
       "to": [21, 217],
       "text": "“Take Joshua son of Nun, a man with the Spirit in him, and lay your hands on him. Have him stand before Eleazar the priest and the whole congregation, and commission him in their sight. Confer on him some of your authority, so that the whole congregation of Israel will obey him. He shall stand before Eleazar the priest, who will seek counsel for him before the LORD by the judgment of the Urim. At his command, he and all the Israelites with him—the entire congregation—will go out and come in.”",
-      "checked": false,
+      "checked": true,
       "who": "lord"
     }
   ]

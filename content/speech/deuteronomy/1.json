@@ -7,106 +7,126 @@
       "from": [6, 38],
       "to": [8, 181],
       "text": "“You have stayed at this mountain long enough. Resume your journey and go to the hill country of the Amorites; go to all the neighboring peoples in the Arabah, in the hill country, in the foothills, in the Negev, and along the seacoast to the land of the Canaanites and to Lebanon, as far as the great River Euphrates. See, I have placed the land before you. Enter and possess the land that the LORD swore He would give to your fathers Abraham, Isaac, and Jacob, and to their descendants after them.”",
-      "checked": false
+      "checked": true,
+      "who": "lord"
     },
     {
       "id": "q2",
       "from": [9, 28],
       "to": [13, 128],
       "text": "“I cannot carry the burden for you alone. The LORD your God has multiplied you, so that today you are as numerous as the stars in the sky. May the LORD, the God of your fathers, increase you a thousand times over and bless you as He has promised. But how can I bear your troubles, burdens, and disputes all by myself? Choose for yourselves wise, understanding, and respected men from each of your tribes, and I will appoint them as your leaders.”",
-      "checked": false
+      "checked": true,
+      "who": "moses"
     },
     {
       "id": "q3",
       "from": [14, 30],
       "to": [14, 63],
       "text": "“What you propose to do is good.”",
-      "checked": false
+      "checked": true,
+      "who": "israel",
+      "label": "the people"
     },
     {
       "id": "q4",
       "from": [16, 36],
       "to": [17, 194],
       "text": "“Hear the disputes between your brothers, and judge fairly between a man and his brother or a foreign resident. Show no partiality in judging; hear both small and great alike. Do not be intimidated by anyone, for judgment belongs to God. And bring to me any case too difficult for you, and I will hear it.”",
-      "checked": false
+      "checked": true,
+      "who": "moses"
     },
     {
       "id": "q5",
       "from": [20, 8],
       "to": [21, 172],
       "text": "“You have reached the hill country of the Amorites, which the LORD our God is giving us. See, the LORD your God has placed the land before you. Go up and take possession of it as the LORD, the God of your fathers, has told you. Do not be afraid or discouraged.”",
-      "checked": false
+      "checked": true,
+      "who": "moses"
     },
     {
       "id": "q6",
       "from": [22, 40],
       "to": [22, 161],
       "text": "“Let us send men ahead of us to search out the land and bring us word of what route to follow and which cities to enter.”",
-      "checked": false
+      "checked": true,
+      "who": "israel",
+      "label": "the people"
     },
     {
       "id": "q7",
       "from": [25, 100],
       "to": [25, 155],
       "text": "“It is a good land that the LORD our God is giving us.”",
-      "checked": false
+      "checked": true,
+      "label": "the spies"
     },
     {
       "id": "q8",
       "from": [27, 37],
       "to": [28, 214],
       "text": "“Because the LORD hates us, He has brought us out of the land of Egypt to deliver us into the hand of the Amorites to be annihilated. Where can we go? Our brothers have made our hearts melt, saying: ‘The people are larger and taller than we are; the cities are large, with walls up to the heavens. We even saw the descendants of the Anakim there.’”",
-      "checked": false
+      "checked": true,
+      "who": "israel",
+      "label": "the people"
     },
     {
       "id": "q9",
       "from": [28, 65],
       "to": [28, 213],
       "text": "‘The people are larger and taller than we are; the cities are large, with walls up to the heavens. We even saw the descendants of the Anakim there.’",
-      "checked": false,
-      "within": "q8"
+      "checked": true,
+      "within": "q8",
+      "label": "the spies",
+      "note": "The scouts' report, as the grumbling people repeat it."
     },
     {
       "id": "q10",
       "from": [29, 18],
       "to": [31, 150],
       "text": "“Do not be terrified or afraid of them! The LORD your God, who goes before you, will fight for you, just as you saw Him do for you in Egypt and in the wilderness, where the LORD your God carried you, as a man carries his son, all the way by which you traveled until you reached this place.”",
-      "checked": false
+      "checked": true,
+      "who": "moses"
     },
     {
       "id": "q11",
       "from": [35, 0],
       "to": [36, 167],
       "text": "“Not one of the men of this evil generation shall see the good land I swore to give your fathers, except Caleb son of Jephunneh. He will see it, and I will give him and his descendants the land on which he has set foot, because he followed the LORD wholeheartedly.”",
-      "checked": false
+      "checked": true,
+      "who": "lord"
     },
     {
       "id": "q12",
       "from": [37, 62],
       "to": [40, 85],
       "text": "“Not even you shall enter the land. Joshua son of Nun, who stands before you, will enter it. Encourage him, for he will enable Israel to inherit the land. And the little ones you said would become captives—your children who on that day did not know good from evil—will enter the land that I will give them, and they will possess it. But you are to turn back and head for the wilderness along the route to the Red Sea.”",
-      "checked": false
+      "checked": true,
+      "who": "lord"
     },
     {
       "id": "q13",
       "from": [41, 0],
       "to": [41, 34],
       "text": "“We have sinned against the LORD,”",
-      "checked": false
+      "checked": true,
+      "who": "israel",
+      "label": "the people"
     },
     {
       "id": "q14",
       "from": [41, 48],
       "to": [41, 112],
       "text": "“We will go up and fight, as the LORD our God has commanded us.”",
-      "checked": false
+      "checked": true,
+      "who": "israel",
+      "label": "the people"
     },
     {
       "id": "q15",
       "from": [42, 25],
       "to": [42, 123],
       "text": "“Tell them not to go up and fight, for I am not with you to keep you from defeat by your enemies.”",
-      "checked": false,
+      "checked": true,
       "who": "lord"
     }
   ]
