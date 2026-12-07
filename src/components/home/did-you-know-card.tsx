@@ -2,13 +2,19 @@
 
 import Image from "next/image";
 import Link from "next/link";
-import { ArrowRight, BookOpen, Lightbulb, X } from "lucide-react";
+import { useState } from "react";
+import {
+  ArrowRight,
+  BookOpen,
+  ChevronLeft,
+  ChevronRight,
+  Lightbulb,
+} from "lucide-react";
 import { CertaintyBadge } from "@/components/myrtle/certainty-badge";
 import type { Certainty } from "@/lib/content/schema";
 import { bookFromSlug } from "@/lib/bible/bible-href";
 import { bookSlug } from "@/lib/bible/books";
 import { cn } from "@/lib/cn";
-import { dismissFact, useDismissedFacts } from "@/lib/dyk-dismissed";
 import { dayNumber } from "@/lib/progress/dates";
 import { useProgress, useToday } from "@/lib/progress/hooks";
 import type { ProgressState } from "@/lib/progress/model";
@@ -77,11 +83,11 @@ const started = (p: ProgressState) =>
 
 /**
  * One card, never more than one per screen. A reader who has started
- * something gets a fact, picked from the book they were in last when there
- * is one, and a new one each day. A reader who has not started gets a verse
- * of the day. Hidden facts stay hidden in this browser.
+ * something gets the facts as a carousel: those about the book they were in
+ * last first, then the rest, each list starting at a different fact each
+ * day. A reader who has not started gets a verse of the day.
  *
- * Until progress and the hidden list are known (server render, first paint)
+ * Until progress is known (server render, first paint)
  * the card keeps its space but stays invisible, so nothing flashes.
  */
 export function DidYouKnowCard({
@@ -94,20 +100,30 @@ export function DidYouKnowCard({
   verses?: VerseView[];
   className?: string;
 }) {
-  const dismissed = useDismissedFacts();
   const progress = useProgress();
   const today = useToday();
-  const pending = dismissed === null || progress === null || today === null;
+  const [step, setStep] = useState(0);
+  const pending = progress === null || today === null;
   const n = today ? dayNumber(today) : 0;
   const pick = <T,>(list: T[]) => list[n % list.length];
+  // Today's turn of a list: the same order, started at a different place each day.
+  const rotate = <T,>(list: T[]) =>
+    list.map((_, i) => list[(i + n) % list.length]);
 
-  let fact: DidYouKnowView | undefined;
+  // Facts about the book the reader is in come first, then the rest.
+  let order: DidYouKnowView[] = [];
   if (!pending && (!verses || started(progress))) {
-    const open = facts.filter((f) => !dismissed.has(f.id));
     const book = currentBook(progress);
-    const near = book ? open.filter((f) => f.books.includes(book)) : [];
-    fact = near.length ? pick(near) : open.length ? pick(open) : undefined;
+    const near = book ? facts.filter((f) => f.books.includes(book)) : [];
+    order = [
+      ...rotate(near),
+      ...rotate(facts.filter((f) => !near.includes(f))),
+    ];
   }
+  const at = order.length
+    ? ((step % order.length) + order.length) % order.length
+    : 0;
+  const fact: DidYouKnowView | undefined = order[at];
   const verse = fact || !verses?.length ? undefined : pick(verses);
   if (!pending && !fact && !verse) return null;
 
@@ -164,30 +180,49 @@ export function DidYouKnowCard({
             className="object-cover"
           />
         </div>
-        <figcaption className="mt-1 text-center font-ui text-xs text-ink-muted">
+        {/* One line, like the path card's: the title gives way, the credit (which the licence requires) never does. */}
+        <figcaption className="mt-1 flex justify-center gap-1 font-ui text-xs text-ink-muted">
           <a
             href={fact.image.sourceUrl}
             rel="noopener noreferrer"
             target="_blank"
-            className="underline decoration-rule underline-offset-2 hover:decoration-ink"
+            title={fact.image.title}
+            className="min-w-0 truncate underline decoration-rule underline-offset-2 hover:decoration-ink"
           >
             {fact.image.title}
-          </a>{" "}
-          · {fact.image.credit}
+          </a>
+          <span className="shrink-0">· {fact.image.credit}</span>
         </figcaption>
       </figure>
-      <button
-        type="button"
-        onClick={() => dismissFact(fact.id)}
-        aria-label="Hide this fact"
-        className="absolute top-2 right-2 inline-flex size-11 items-center justify-center rounded-pill bg-page/80 text-ink-muted backdrop-blur-sm hover:bg-surface-sunken hover:text-ink"
-      >
-        <X aria-hidden className="size-4" />
-      </button>
-      <p className="mt-(--space-3) flex items-center gap-(--space-1) type-ui-overline text-ink-muted">
-        <Lightbulb aria-hidden className="size-3.5" />
-        Did you know?
-      </p>
+      <div className="mt-(--space-2) flex items-center justify-between gap-(--space-2)">
+        <p className="flex items-center gap-(--space-1) type-ui-overline text-ink-muted">
+          <Lightbulb aria-hidden className="size-3.5" />
+          Did you know?
+        </p>
+        {order.length > 1 && (
+          <div className="-mr-2 flex items-center type-ui-caption text-ink-muted">
+            <button
+              type="button"
+              onClick={() => setStep(at - 1)}
+              aria-label="Previous fact"
+              className="inline-flex size-11 items-center justify-center rounded-pill hover:bg-surface-sunken hover:text-ink"
+            >
+              <ChevronLeft aria-hidden className="size-4" />
+            </button>
+            <span aria-live="polite" className="tabular-nums">
+              {at + 1} of {order.length}
+            </span>
+            <button
+              type="button"
+              onClick={() => setStep(at + 1)}
+              aria-label="Next fact"
+              className="inline-flex size-11 items-center justify-center rounded-pill hover:bg-surface-sunken hover:text-ink"
+            >
+              <ChevronRight aria-hidden className="size-4" />
+            </button>
+          </div>
+        )}
+      </div>
       <h2 id={`dyk-${fact.id}`} className="mt-(--space-1) type-headline-s">
         {fact.title}
       </h2>
