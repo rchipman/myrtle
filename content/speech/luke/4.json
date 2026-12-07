@@ -1,0 +1,184 @@
+{
+  "book": "luke",
+  "chapter": 4,
+  "quotes": [
+    {
+      "id": "q1",
+      "from": [3, 23],
+      "to": [3, 84],
+      "text": "“If You are the Son of God, tell this stone to become bread.”",
+      "checked": false
+    },
+    {
+      "id": "q2",
+      "from": [4, 20],
+      "to": [4, 73],
+      "text": "“It is written: ‘Man shall not live on bread alone.’”",
+      "checked": false,
+      "who": "jesus"
+    },
+    {
+      "id": "q3",
+      "from": [4, 36],
+      "to": [4, 72],
+      "text": "‘Man shall not live on bread alone.’",
+      "checked": false,
+      "within": "q2"
+    },
+    {
+      "id": "q4",
+      "from": [6, 0],
+      "to": [6, 72],
+      "text": "“I will give You authority over all these kingdoms and all their glory,”",
+      "checked": false
+    },
+    {
+      "id": "q5",
+      "from": [6, 82],
+      "to": [7, 44],
+      "text": "“For it has been relinquished to me, and I can give it to anyone I wish. So if You worship me, it will all be Yours.”",
+      "checked": false
+    },
+    {
+      "id": "q6",
+      "from": [8, 20],
+      "to": [8, 84],
+      "text": "“It is written: ‘Worship the Lord your God and serve Him only.’”",
+      "checked": false,
+      "who": "jesus"
+    },
+    {
+      "id": "q7",
+      "from": [8, 36],
+      "to": [8, 83],
+      "text": "‘Worship the Lord your God and serve Him only.’",
+      "checked": false,
+      "within": "q6"
+    },
+    {
+      "id": "q8",
+      "from": [9, 79],
+      "to": [9, 107],
+      "text": "“If You are the Son of God,”",
+      "checked": false
+    },
+    {
+      "id": "q9",
+      "from": [9, 117],
+      "to": [11, 98],
+      "text": "“throw Yourself down from here. For it is written: ‘He will command His angels concerning You to guard You carefully, and they will lift You up in their hands, so that You will not strike Your foot against a stone.’”",
+      "checked": false
+    },
+    {
+      "id": "q10",
+      "from": [10, 19],
+      "to": [11, 97],
+      "text": "‘He will command His angels concerning You to guard You carefully, and they will lift You up in their hands, so that You will not strike Your foot against a stone.’",
+      "checked": false,
+      "within": "q9"
+    },
+    {
+      "id": "q11",
+      "from": [12, 20],
+      "to": [12, 79],
+      "text": "“It also says, ‘Do not put the Lord your God to the test.’”",
+      "checked": false,
+      "who": "jesus"
+    },
+    {
+      "id": "q12",
+      "from": [12, 35],
+      "to": [12, 78],
+      "text": "‘Do not put the Lord your God to the test.’",
+      "checked": false,
+      "within": "q11"
+    },
+    {
+      "id": "q13",
+      "from": [18, 0],
+      "to": [19, 42],
+      "text": "“The Spirit of the Lord is on Me, because He has anointed Me to preach good news to the poor. He has sent Me to proclaim liberty to the captives and recovery of sight to the blind, to release the oppressed, to proclaim the year of the Lord’s favor.”",
+      "checked": false
+    },
+    {
+      "id": "q14",
+      "from": [21, 24],
+      "to": [21, 76],
+      "text": "“Today this Scripture is fulfilled in your hearing.”",
+      "checked": false
+    },
+    {
+      "id": "q15",
+      "from": [22, 82],
+      "to": [22, 113],
+      "text": "“Isn’t this the son of Joseph?”",
+      "checked": false
+    },
+    {
+      "id": "q16",
+      "from": [23, 20],
+      "to": [23, 162],
+      "text": "“Surely you will quote this proverb to Me: ‘Physician, heal yourself! Do here in Your hometown what we have heard that You did in Capernaum.’”",
+      "checked": false,
+      "who": "jesus"
+    },
+    {
+      "id": "q17",
+      "from": [23, 63],
+      "to": [23, 161],
+      "text": "‘Physician, heal yourself! Do here in Your hometown what we have heard that You did in Capernaum.’",
+      "checked": false,
+      "within": "q16"
+    },
+    {
+      "id": "q18",
+      "from": [24, 15],
+      "to": [27, 129],
+      "text": "“Truly I tell you, no prophet is accepted in his hometown. But I tell you truthfully that there were many widows in Israel in the time of Elijah, when the sky was shut for three and a half years and great famine swept over all the land. Yet Elijah was not sent to any of them, but to the widow of Zarephath in Sidon. And there were many lepers in Israel in the time of Elisha the prophet. Yet not one of them was cleansed—only Naaman the Syrian.”",
+      "checked": false
+    },
+    {
+      "id": "q19",
+      "from": [34, 0],
+      "to": [34, 119],
+      "text": "“Ha! What do You want with us, Jesus of Nazareth? Have You come to destroy us? I know who You are—the Holy One of God!”",
+      "checked": false
+    },
+    {
+      "id": "q20",
+      "from": [35, 29],
+      "to": [35, 41],
+      "text": "“Be silent!”",
+      "checked": false
+    },
+    {
+      "id": "q21",
+      "from": [35, 51],
+      "to": [35, 69],
+      "text": "“Come out of him!”",
+      "checked": false
+    },
+    {
+      "id": "q22",
+      "from": [36, 67],
+      "to": [36, 167],
+      "text": "“What is this message? With authority and power He commands the unclean spirits, and they come out!”",
+      "checked": false
+    },
+    {
+      "id": "q23",
+      "from": [41, 47],
+      "to": [41, 72],
+      "text": "“You are the Son of God!”",
+      "checked": false
+    },
+    {
+      "id": "q24",
+      "from": [43, 21],
+      "to": [43, 132],
+      "text": "“I must preach the good news of the kingdom of God to the other towns as well, because that is why I was sent.”",
+      "checked": false,
+      "who": "jesus"
+    }
+  ]
+}

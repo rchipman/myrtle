@@ -1,0 +1,134 @@
+{
+  "book": "2-samuel",
+  "chapter": 11,
+  "quotes": [
+    {
+      "id": "q1",
+      "from": [3, 61],
+      "to": [3, 138],
+      "text": "“This is Bathsheba, the daughter of Eliam and the wife of Uriah the Hittite.”",
+      "checked": false
+    },
+    {
+      "id": "q2",
+      "from": [5, 56],
+      "to": [5, 72],
+      "text": "“I am pregnant.”",
+      "checked": false
+    },
+    {
+      "id": "q3",
+      "from": [6, 36],
+      "to": [6, 64],
+      "text": "“Send me Uriah the Hittite.”",
+      "checked": false
+    },
+    {
+      "id": "q4",
+      "from": [8, 23],
+      "to": [8, 66],
+      "text": "“Go down to your house and wash your feet.”",
+      "checked": false
+    },
+    {
+      "id": "q5",
+      "from": [10, 20],
+      "to": [10, 44],
+      "text": "“Uriah did not go home.”",
+      "checked": false
+    },
+    {
+      "id": "q6",
+      "from": [10, 45],
+      "to": [10, 87],
+      "text": "“Haven’t you just arrived from a journey?”",
+      "checked": false,
+      "who": "david"
+    },
+    {
+      "id": "q7",
+      "from": [10, 107],
+      "to": [10, 132],
+      "text": "“Why didn’t you go home?”",
+      "checked": false,
+      "who": "david"
+    },
+    {
+      "id": "q8",
+      "from": [11, 16],
+      "to": [11, 276],
+      "text": "“The ark and Israel and Judah are dwelling in tents, and my master Joab and his soldiers are camped in the open field. How can I go to my house to eat and drink and sleep with my wife? As surely as you live, and as your soul lives, I will not do such a thing!”",
+      "checked": false,
+      "who": "uriah"
+    },
+    {
+      "id": "q9",
+      "from": [12, 0],
+      "to": [12, 25],
+      "text": "“Stay here one more day,”",
+      "checked": false,
+      "who": "david"
+    },
+    {
+      "id": "q10",
+      "from": [12, 47],
+      "to": [12, 83],
+      "text": "“and tomorrow I will send you back.”",
+      "checked": false,
+      "who": "david"
+    },
+    {
+      "id": "q11",
+      "from": [15, 24],
+      "to": [15, 138],
+      "text": "“Put Uriah at the front of the fiercest battle; then withdraw from him, so that he may be struck down and killed.”",
+      "checked": false
+    },
+    {
+      "id": "q12",
+      "from": [19, 30],
+      "to": [21, 272],
+      "text": "“When you have finished giving the king a full account of the battle, if the king’s anger flares, he may ask you, ‘Why did you get so close to the city to fight? Did you not realize they would shoot from atop the wall? Who struck Abimelech son of Jerubbesheth? Was it not a woman who dropped an upper millstone on him from the wall, so that he died in Thebez? Why did you get so close to the wall?’ If he asks you this, then you are to say, ‘Your servant Uriah the Hittite is dead as well.’”",
+      "checked": false
+    },
+    {
+      "id": "q13",
+      "from": [20, 44],
+      "to": [21, 179],
+      "text": "‘Why did you get so close to the city to fight? Did you not realize they would shoot from atop the wall? Who struck Abimelech son of Jerubbesheth? Was it not a woman who dropped an upper millstone on him from the wall, so that he died in Thebez? Why did you get so close to the wall?’",
+      "checked": false,
+      "within": "q12"
+    },
+    {
+      "id": "q14",
+      "from": [21, 222],
+      "to": [21, 271],
+      "text": "‘Your servant Uriah the Hittite is dead as well.’",
+      "checked": false,
+      "within": "q12"
+    },
+    {
+      "id": "q15",
+      "from": [23, 29],
+      "to": [24, 151],
+      "text": "“The men overpowered us and came out against us in the field, but we drove them back to the entrance of the gate. Then the archers shot at your servants from the wall, and some of the king’s servants were killed. And your servant Uriah the Hittite is dead as well.”",
+      "checked": false
+    },
+    {
+      "id": "q16",
+      "from": [25, 31],
+      "to": [25, 221],
+      "text": "“Say this to Joab: ‘Do not let this matter upset you, for the sword devours one as well as another. Strengthen your attack against the city and demolish it.’ Encourage him with these words.”",
+      "checked": false,
+      "who": "david"
+    },
+    {
+      "id": "q17",
+      "from": [25, 50],
+      "to": [25, 188],
+      "text": "‘Do not let this matter upset you, for the sword devours one as well as another. Strengthen your attack against the city and demolish it.’",
+      "checked": false,
+      "within": "q16"
+    }
+  ]
+}

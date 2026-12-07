@@ -1,0 +1,213 @@
+{
+  "book": "luke",
+  "chapter": 7,
+  "quotes": [
+    {
+      "id": "q1",
+      "from": [4, 51],
+      "to": [5, 53],
+      "text": "“This man is worthy to have You grant this, for he loves our nation and has built our synagogue.”",
+      "checked": false
+    },
+    {
+      "id": "q2",
+      "from": [6, 110],
+      "to": [8, 180],
+      "text": "“Lord, do not trouble Yourself, for I am not worthy to have You come under my roof. That is why I did not consider myself worthy to come to You. But just say the word, and my servant will be healed. For I myself am a man under authority, with soldiers under me. I tell one to go, and he goes, and another to come, and he comes. I tell my servant to do something, and he does it.”",
+      "checked": false
+    },
+    {
+      "id": "q3",
+      "from": [9, 98],
+      "to": [9, 161],
+      "text": "“I tell you, not even in Israel have I found such great faith.”",
+      "checked": false
+    },
+    {
+      "id": "q4",
+      "from": [13, 58],
+      "to": [13, 72],
+      "text": "“Do not weep.”",
+      "checked": false
+    },
+    {
+      "id": "q5",
+      "from": [14, 75],
+      "to": [14, 87],
+      "text": "“Young man,”",
+      "checked": false
+    },
+    {
+      "id": "q6",
+      "from": [14, 97],
+      "to": [14, 118],
+      "text": "“I tell you, get up!”",
+      "checked": false
+    },
+    {
+      "id": "q7",
+      "from": [16, 63],
+      "to": [16, 103],
+      "text": "“A great prophet has appeared among us!”",
+      "checked": false
+    },
+    {
+      "id": "q8",
+      "from": [16, 115],
+      "to": [16, 144],
+      "text": "“God has visited His people!”",
+      "checked": false
+    },
+    {
+      "id": "q9",
+      "from": [19, 67],
+      "to": [19, 137],
+      "text": "“Are You the One who was to come, or should we look for someone else?”",
+      "checked": false,
+      "who": "john"
+    },
+    {
+      "id": "q10",
+      "from": [20, 39],
+      "to": [20, 144],
+      "text": "“John the Baptist sent us to ask, ‘Are You the One who was to come, or should we look for someone else?’”",
+      "checked": false
+    },
+    {
+      "id": "q11",
+      "from": [20, 73],
+      "to": [20, 143],
+      "text": "‘Are You the One who was to come, or should we look for someone else?’",
+      "checked": false,
+      "within": "q10"
+    },
+    {
+      "id": "q12",
+      "from": [22, 15],
+      "to": [23, 60],
+      "text": "“Go back and report to John what you have seen and heard: The blind receive sight, the lame walk, the lepers are cleansed, the deaf hear, the dead are raised, and the good news is preached to the poor. Blessed is the one who does not fall away on account of Me.”",
+      "checked": false
+    },
+    {
+      "id": "q13",
+      "from": [24, 81],
+      "to": [28, 134],
+      "text": "“What did you go out into the wilderness to see? A reed swaying in the wind? Otherwise, what did you go out to see? A man dressed in fine clothes? Look, those who wear elegant clothing and live in luxury are found in palaces. What then did you go out to see? A prophet? Yes, I tell you, and more than a prophet. This is the one about whom it is written: ‘Behold, I will send My messenger ahead of You, who will prepare Your way before You.’ I tell you, among those born of women there is no one greater than John, yet even the least in the kingdom of God is greater than he.”",
+      "checked": false
+    },
+    {
+      "id": "q14",
+      "from": [27, 42],
+      "to": [27, 128],
+      "text": "‘Behold, I will send My messenger ahead of You, who will prepare Your way before You.’",
+      "checked": false,
+      "within": "q13"
+    },
+    {
+      "id": "q15",
+      "from": [31, 0],
+      "to": [35, 46],
+      "text": "“To what, then, can I compare the men of this generation? What are they like? They are like children sitting in the marketplace and calling out to one another: ‘We played the flute for you, and you did not dance; we sang a dirge, and you did not weep.’ For John the Baptist came neither eating bread nor drinking wine, and you say, ‘He has a demon!’ The Son of Man came eating and drinking, and you say, ‘Look at this glutton and drunkard, a friend of tax collectors and sinners!’ But wisdom is vindicated by all her children.”",
+      "checked": false
+    },
+    {
+      "id": "q16",
+      "from": [32, 82],
+      "to": [32, 174],
+      "text": "‘We played the flute for you, and you did not dance; we sang a dirge, and you did not weep.’",
+      "checked": false,
+      "within": "q15"
+    },
+    {
+      "id": "q17",
+      "from": [33, 79],
+      "to": [33, 96],
+      "text": "‘He has a demon!’",
+      "checked": false,
+      "within": "q15"
+    },
+    {
+      "id": "q18",
+      "from": [34, 54],
+      "to": [34, 130],
+      "text": "‘Look at this glutton and drunkard, a friend of tax collectors and sinners!’",
+      "checked": false,
+      "within": "q15"
+    },
+    {
+      "id": "q19",
+      "from": [39, 70],
+      "to": [39, 185],
+      "text": "“If this man were a prophet, He would know who this is and what kind of woman is touching Him—for she is a sinner!”",
+      "checked": false
+    },
+    {
+      "id": "q20",
+      "from": [40, 24],
+      "to": [40, 62],
+      "text": "“Simon, I have something to tell you.”",
+      "checked": false,
+      "who": "jesus"
+    },
+    {
+      "id": "q21",
+      "from": [40, 63],
+      "to": [40, 82],
+      "text": "“Tell me, Teacher,”",
+      "checked": false
+    },
+    {
+      "id": "q22",
+      "from": [41, 0],
+      "to": [42, 98],
+      "text": "“Two men were debtors to a certain moneylender. One owed him five hundred denarii, and the other fifty. When they were unable to repay him, he forgave both of them. Which one, then, will love him more?”",
+      "checked": false
+    },
+    {
+      "id": "q23",
+      "from": [43, 0],
+      "to": [43, 42],
+      "text": "“I suppose the one who was forgiven more,”",
+      "checked": false,
+      "who": "simon"
+    },
+    {
+      "id": "q24",
+      "from": [43, 58],
+      "to": [43, 86],
+      "text": "“You have judged correctly,”",
+      "checked": false,
+      "who": "jesus"
+    },
+    {
+      "id": "q25",
+      "from": [44, 48],
+      "to": [47, 130],
+      "text": "“Do you see this woman? When I entered your house, you did not give Me water for My feet, but she wet My feet with her tears and wiped them with her hair. You did not greet Me with a kiss, but she has not stopped kissing My feet since I arrived. You did not anoint My head with oil, but she has anointed My feet with perfume. Therefore I tell you, her many sins have been forgiven, for she has loved much. But he who has been forgiven little loves little.”",
+      "checked": false
+    },
+    {
+      "id": "q26",
+      "from": [48, 24],
+      "to": [48, 49],
+      "text": "“Your sins are forgiven.”",
+      "checked": false,
+      "who": "jesus"
+    },
+    {
+      "id": "q27",
+      "from": [49, 51],
+      "to": [49, 88],
+      "text": "“Who is this who even forgives sins?”",
+      "checked": false
+    },
+    {
+      "id": "q28",
+      "from": [50, 26],
+      "to": [50, 66],
+      "text": "“Your faith has saved you; go in peace.”",
+      "checked": false,
+      "who": "jesus"
+    }
+  ]
+}

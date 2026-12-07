@@ -1,0 +1,22 @@
+{
+  "book": "deuteronomy",
+  "chapter": 34,
+  "quotes": [
+    {
+      "id": "q1",
+      "from": [4, 26],
+      "to": [4, 216],
+      "text": "“This is the land that I swore to give Abraham, Isaac, and Jacob when I said, ‘I will give it to your descendants.’ I have let you see it with your own eyes, but you will not cross into it.”",
+      "checked": false,
+      "who": "lord"
+    },
+    {
+      "id": "q2",
+      "from": [4, 104],
+      "to": [4, 141],
+      "text": "‘I will give it to your descendants.’",
+      "checked": false,
+      "within": "q1"
+    }
+  ]
+}

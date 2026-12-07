@@ -1,0 +1,108 @@
+{
+  "book": "romans",
+  "chapter": 10,
+  "quotes": [
+    {
+      "id": "q1",
+      "from": [5, 67],
+      "to": [5, 117],
+      "text": "“The man who does these things will live by them.”",
+      "checked": false
+    },
+    {
+      "id": "q2",
+      "from": [6, 45],
+      "to": [7, 84],
+      "text": "“Do not say in your heart, ‘Who will ascend into heaven?’ (that is, to bring Christ down) or, ‘Who will descend into the Abyss?’ (that is, to bring Christ up from the dead).”",
+      "checked": false
+    },
+    {
+      "id": "q3",
+      "from": [6, 72],
+      "to": [6, 102],
+      "text": "‘Who will ascend into heaven?’",
+      "checked": false,
+      "within": "q2"
+    },
+    {
+      "id": "q4",
+      "from": [7, 4],
+      "to": [7, 38],
+      "text": "‘Who will descend into the Abyss?’",
+      "checked": false,
+      "within": "q2"
+    },
+    {
+      "id": "q5",
+      "from": [8, 22],
+      "to": [8, 84],
+      "text": "“The word is near you; it is in your mouth and in your heart,”",
+      "checked": false
+    },
+    {
+      "id": "q6",
+      "from": [9, 37],
+      "to": [9, 53],
+      "text": "“Jesus is Lord,”",
+      "checked": false
+    },
+    {
+      "id": "q7",
+      "from": [11, 34],
+      "to": [11, 90],
+      "text": "“Anyone who believes in Him will never be put to shame.”",
+      "checked": false
+    },
+    {
+      "id": "q8",
+      "from": [13, 5],
+      "to": [13, 64],
+      "text": "“Everyone who calls on the name of the Lord will be saved.”",
+      "checked": false
+    },
+    {
+      "id": "q9",
+      "from": [15, 64],
+      "to": [15, 122],
+      "text": "“How beautiful are the feet of those who bring good news!”",
+      "checked": false
+    },
+    {
+      "id": "q10",
+      "from": [16, 61],
+      "to": [16, 98],
+      "text": "“Lord, who has believed our message?”",
+      "checked": false,
+      "who": "isaiah"
+    },
+    {
+      "id": "q11",
+      "from": [18, 47],
+      "to": [18, 131],
+      "text": "“Their voice has gone out into all the earth, their words to the ends of the world.”",
+      "checked": false
+    },
+    {
+      "id": "q12",
+      "from": [19, 61],
+      "to": [19, 174],
+      "text": "“I will make you jealous by those who are not a nation; I will make you angry by a nation without understanding.”",
+      "checked": false
+    },
+    {
+      "id": "q13",
+      "from": [20, 24],
+      "to": [20, 118],
+      "text": "“I was found by those who did not seek Me; I revealed Myself to those who did not ask for Me.”",
+      "checked": false,
+      "who": "isaiah"
+    },
+    {
+      "id": "q14",
+      "from": [21, 27],
+      "to": [21, 105],
+      "text": "“All day long I have held out My hands to a disobedient and obstinate people.”",
+      "checked": false
+    }
+  ]
+}

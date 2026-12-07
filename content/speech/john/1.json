@@ -1,0 +1,279 @@
+{
+  "book": "john",
+  "chapter": 1,
+  "quotes": [
+    {
+      "id": "q1",
+      "from": [15, 53],
+      "to": [15, 148],
+      "text": "“This is He of whom I said, ‘He who comes after me has surpassed me because He was before me.’”",
+      "checked": false
+    },
+    {
+      "id": "q2",
+      "from": [15, 81],
+      "to": [15, 147],
+      "text": "‘He who comes after me has surpassed me because He was before me.’",
+      "checked": false,
+      "within": "q1"
+    },
+    {
+      "id": "q3",
+      "from": [19, 94],
+      "to": [19, 108],
+      "text": "“Who are you?”",
+      "checked": false
+    },
+    {
+      "id": "q4",
+      "from": [20, 51],
+      "to": [20, 73],
+      "text": "“I am not the Christ.”",
+      "checked": false
+    },
+    {
+      "id": "q5",
+      "from": [21, 0],
+      "to": [21, 19],
+      "text": "“Then who are you?”",
+      "checked": false
+    },
+    {
+      "id": "q6",
+      "from": [21, 35],
+      "to": [21, 52],
+      "text": "“Are you Elijah?”",
+      "checked": false
+    },
+    {
+      "id": "q7",
+      "from": [21, 62],
+      "to": [21, 73],
+      "text": "“I am not.”",
+      "checked": false
+    },
+    {
+      "id": "q8",
+      "from": [21, 74],
+      "to": [21, 96],
+      "text": "“Are you the Prophet?”",
+      "checked": false
+    },
+    {
+      "id": "q9",
+      "from": [21, 110],
+      "to": [21, 115],
+      "text": "“No.”",
+      "checked": false
+    },
+    {
+      "id": "q10",
+      "from": [22, 21],
+      "to": [22, 108],
+      "text": "“Who are you? We need an answer for those who sent us. What do you say about yourself?”",
+      "checked": false
+    },
+    {
+      "id": "q11",
+      "from": [23, 49],
+      "to": [23, 135],
+      "text": "“I am a voice of one calling in the wilderness, ‘Make straight the way for the Lord.’”",
+      "checked": false,
+      "who": "john"
+    },
+    {
+      "id": "q12",
+      "from": [23, 97],
+      "to": [23, 134],
+      "text": "‘Make straight the way for the Lord.’",
+      "checked": false,
+      "within": "q11"
+    },
+    {
+      "id": "q13",
+      "from": [25, 11],
+      "to": [25, 93],
+      "text": "“Why then do you baptize, if you are not the Christ, nor Elijah, nor the Prophet?”",
+      "checked": false
+    },
+    {
+      "id": "q14",
+      "from": [26, 0],
+      "to": [26, 23],
+      "text": "“I baptize with water,”",
+      "checked": false,
+      "who": "john"
+    },
+    {
+      "id": "q15",
+      "from": [26, 38],
+      "to": [27, 88],
+      "text": "“but among you stands One you do not know. He is the One who comes after me, the straps of whose sandals I am not worthy to untie.”",
+      "checked": false,
+      "who": "john"
+    },
+    {
+      "id": "q16",
+      "from": [29, 56],
+      "to": [31, 111],
+      "text": "“Look, the Lamb of God, who takes away the sin of the world! This is He of whom I said, ‘A man who comes after me has surpassed me because He was before me.’ I myself did not know Him, but the reason I came baptizing with water was that He might be revealed to Israel.”",
+      "checked": false
+    },
+    {
+      "id": "q17",
+      "from": [30, 27],
+      "to": [30, 96],
+      "text": "‘A man who comes after me has surpassed me because He was before me.’",
+      "checked": false,
+      "within": "q16"
+    },
+    {
+      "id": "q18",
+      "from": [32, 21],
+      "to": [34, 55],
+      "text": "“I saw the Spirit descending from heaven like a dove and resting on Him. I myself did not know Him, but the One who sent me to baptize with water told me, ‘The man on whom you see the Spirit descend and rest is He who will baptize with the Holy Spirit.’ I have seen and testified that this is the Son of God.”",
+      "checked": false
+    },
+    {
+      "id": "q19",
+      "from": [33, 82],
+      "to": [33, 180],
+      "text": "‘The man on whom you see the Spirit descend and rest is He who will baptize with the Holy Spirit.’",
+      "checked": false,
+      "within": "q18"
+    },
+    {
+      "id": "q20",
+      "from": [36, 39],
+      "to": [36, 63],
+      "text": "“Look, the Lamb of God!”",
+      "checked": false
+    },
+    {
+      "id": "q21",
+      "from": [38, 37],
+      "to": [38, 56],
+      "text": "“What do you want?”",
+      "checked": false
+    },
+    {
+      "id": "q22",
+      "from": [38, 85],
+      "to": [38, 92],
+      "text": "“Rabbi”",
+      "checked": false
+    },
+    {
+      "id": "q23",
+      "from": [38, 116],
+      "to": [38, 140],
+      "text": "“where are You staying?”",
+      "checked": false
+    },
+    {
+      "id": "q24",
+      "from": [39, 0],
+      "to": [39, 15],
+      "text": "“Come and see,”",
+      "checked": false
+    },
+    {
+      "id": "q25",
+      "from": [41, 47],
+      "to": [41, 74],
+      "text": "“We have found the Messiah”",
+      "checked": false
+    },
+    {
+      "id": "q26",
+      "from": [42, 57],
+      "to": [42, 111],
+      "text": "“You are Simon son of John. You will be called Cephas”",
+      "checked": false
+    },
+    {
+      "id": "q27",
+      "from": [43, 80],
+      "to": [43, 92],
+      "text": "“Follow Me.”",
+      "checked": false
+    },
+    {
+      "id": "q28",
+      "from": [45, 37],
+      "to": [45, 158],
+      "text": "“We have found the One Moses wrote about in the Law, the One the prophets foretold—Jesus of Nazareth, the son of Joseph.”",
+      "checked": false
+    },
+    {
+      "id": "q29",
+      "from": [46, 0],
+      "to": [46, 39],
+      "text": "“Can anything good come from Nazareth?”",
+      "checked": false,
+      "who": "nathanael"
+    },
+    {
+      "id": "q30",
+      "from": [46, 57],
+      "to": [46, 72],
+      "text": "“Come and see,”",
+      "checked": false,
+      "who": "philip-matt-10-3"
+    },
+    {
+      "id": "q31",
+      "from": [47, 54],
+      "to": [47, 109],
+      "text": "“Here is a true Israelite, in whom there is no deceit.”",
+      "checked": false
+    },
+    {
+      "id": "q32",
+      "from": [48, 0],
+      "to": [48, 21],
+      "text": "“How do You know me?”",
+      "checked": false,
+      "who": "nathanael"
+    },
+    {
+      "id": "q33",
+      "from": [48, 54],
+      "to": [48, 111],
+      "text": "“Before Philip called you, I saw you under the fig tree.”",
+      "checked": false,
+      "who": "jesus"
+    },
+    {
+      "id": "q34",
+      "from": [49, 0],
+      "to": [49, 8],
+      "text": "“Rabbi,”",
+      "checked": false,
+      "who": "nathanael"
+    },
+    {
+      "id": "q35",
+      "from": [49, 29],
+      "to": [49, 82],
+      "text": "“You are the Son of God! You are the King of Israel!”",
+      "checked": false,
+      "who": "nathanael"
+    },
+    {
+      "id": "q36",
+      "from": [50, 19],
+      "to": [50, 129],
+      "text": "“Do you believe just because I told you I saw you under the fig tree? You will see greater things than these.”",
+      "checked": false,
+      "who": "jesus"
+    },
+    {
+      "id": "q37",
+      "from": [51, 18],
+      "to": [51, 140],
+      "text": "“Truly, truly, I tell you, you will all see heaven open and the angels of God ascending and descending on the Son of Man.”",
+      "checked": false
+    }
+  ]
+}

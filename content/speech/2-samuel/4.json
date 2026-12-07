@@ -1,0 +1,29 @@
+{
+  "book": "2-samuel",
+  "chapter": 4,
+  "quotes": [
+    {
+      "id": "q1",
+      "from": [8, 78],
+      "to": [8, 246],
+      "text": "“Here is the head of Ish-bosheth son of Saul, your enemy who sought your life. Today the LORD has granted vengeance to my lord the king against Saul and his offspring.”",
+      "checked": false
+    },
+    {
+      "id": "q2",
+      "from": [9, 85],
+      "to": [11, 170],
+      "text": "“As surely as the LORD lives, who has redeemed my life from all distress, when someone told me, ‘Look, Saul is dead,’ and thought he was a bearer of good news, I seized him and put him to death at Ziklag. That was his reward for his news! How much more, when wicked men kill a righteous man in his own house and on his own bed, shall I not now require his blood from your hands and remove you from the earth!”",
+      "checked": false,
+      "who": "david"
+    },
+    {
+      "id": "q3",
+      "from": [10, 22],
+      "to": [10, 43],
+      "text": "‘Look, Saul is dead,’",
+      "checked": false,
+      "within": "q2"
+    }
+  ]
+}

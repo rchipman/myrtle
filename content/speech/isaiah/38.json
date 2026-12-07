@@ -1,0 +1,73 @@
+{
+  "book": "isaiah",
+  "chapter": 38,
+  "quotes": [
+    {
+      "id": "q1",
+      "from": [1, 97],
+      "to": [1, 201],
+      "text": "“This is what the LORD says: ‘Put your house in order, for you are about to die; you will not recover.’”",
+      "checked": false
+    },
+    {
+      "id": "q2",
+      "from": [1, 126],
+      "to": [1, 200],
+      "text": "‘Put your house in order, for you are about to die; you will not recover.’",
+      "checked": false,
+      "within": "q1"
+    },
+    {
+      "id": "q3",
+      "from": [3, 8],
+      "to": [3, 146],
+      "text": "“Please, O LORD, remember how I have walked before You faithfully and with wholehearted devotion; I have done what is good in Your sight.”",
+      "checked": false,
+      "who": "hezekiah"
+    },
+    {
+      "id": "q4",
+      "from": [5, 0],
+      "to": [8, 84],
+      "text": "“Go and tell Hezekiah that this is what the LORD, the God of your father David, says: ‘I have heard your prayer; I have seen your tears. Behold, I will add fifteen years to your life. And I will deliver you and this city from the hand of the king of Assyria. I will defend this city. This will be a sign to you from the LORD that He will do what He has promised: I will make the sun’s shadow that falls on the stairway of Ahaz go back ten steps.’”",
+      "checked": false,
+      "who": "lord"
+    },
+    {
+      "id": "q5",
+      "from": [5, 86],
+      "to": [8, 83],
+      "text": "‘I have heard your prayer; I have seen your tears. Behold, I will add fifteen years to your life. And I will deliver you and this city from the hand of the king of Assyria. I will defend this city. This will be a sign to you from the LORD that He will do what He has promised: I will make the sun’s shadow that falls on the stairway of Ahaz go back ten steps.’",
+      "checked": false,
+      "within": "q4"
+    },
+    {
+      "id": "q6",
+      "from": [10, 8],
+      "to": [10, 116],
+      "text": "“In the prime of my life I must go through the gates of Sheol and be deprived of the remainder of my years.”",
+      "checked": false
+    },
+    {
+      "id": "q7",
+      "from": [11, 8],
+      "to": [14, 129],
+      "text": "“I will never again see the LORD, even the LORD, in the land of the living; I will no longer look on mankind with those who dwell in this world. My dwelling has been picked up and removed from me like a shepherd’s tent. I have rolled up my life like a weaver; He cuts me off from the loom; from day until night You make an end of me. I composed myself until the morning. Like a lion He breaks all my bones; from day until night You make an end of me. I chirp like a swallow or crane; I moan like a dove. My eyes grow weak as I look upward. O Lord, I am oppressed; be my security.”",
+      "checked": false
+    },
+    {
+      "id": "q8",
+      "from": [21, 21],
+      "to": [21, 100],
+      "text": "“Prepare a lump of pressed figs and apply it to the boil, and he will recover.”",
+      "checked": false
+    },
+    {
+      "id": "q9",
+      "from": [22, 24],
+      "to": [22, 91],
+      "text": "“What will be the sign that I will go up to the house of the LORD?”",
+      "checked": false
+    }
+  ]
+}

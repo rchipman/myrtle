@@ -1,0 +1,28 @@
+{
+  "book": "deuteronomy",
+  "chapter": 22,
+  "quotes": [
+    {
+      "id": "q1",
+      "from": [14, 78],
+      "to": [14, 167],
+      "text": "“I married this woman and had relations with her, but I discovered she was not a virgin.”",
+      "checked": false
+    },
+    {
+      "id": "q2",
+      "from": [16, 23],
+      "to": [17, 148],
+      "text": "“I gave my daughter in marriage to this man, but he has come to hate her. And now he has accused her of shameful conduct, saying, ‘I discovered that your daughter was not a virgin.’ But here is the proof of her virginity.”",
+      "checked": false
+    },
+    {
+      "id": "q3",
+      "from": [17, 56],
+      "to": [17, 107],
+      "text": "‘I discovered that your daughter was not a virgin.’",
+      "checked": false,
+      "within": "q2"
+    }
+  ]
+}

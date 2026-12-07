@@ -1,0 +1,107 @@
+{
+  "book": "luke",
+  "chapter": 3,
+  "quotes": [
+    {
+      "id": "q1",
+      "from": [4, 65],
+      "to": [6, 44],
+      "text": "“A voice of one calling in the wilderness, ‘Prepare the way for the Lord, make straight paths for Him. Every valley shall be filled in, and every mountain and hill made low. The crooked ways shall be made straight, and the rough ways smooth. And all humanity will see God’s salvation.’”",
+      "checked": false
+    },
+    {
+      "id": "q2",
+      "from": [4, 108],
+      "to": [6, 43],
+      "text": "‘Prepare the way for the Lord, make straight paths for Him. Every valley shall be filled in, and every mountain and hill made low. The crooked ways shall be made straight, and the rough ways smooth. And all humanity will see God’s salvation.’",
+      "checked": false,
+      "within": "q1"
+    },
+    {
+      "id": "q3",
+      "from": [7, 63],
+      "to": [9, 136],
+      "text": "“You brood of vipers, who warned you to flee from the coming wrath? Produce fruit, then, in keeping with repentance. And do not begin to say to yourselves, ‘We have Abraham as our father.’ For I tell you that out of these stones God can raise up children for Abraham. The axe lies ready at the root of the trees, and every tree that does not produce good fruit will be cut down and thrown into the fire.”",
+      "checked": false
+    },
+    {
+      "id": "q4",
+      "from": [8, 88],
+      "to": [8, 120],
+      "text": "‘We have Abraham as our father.’",
+      "checked": false,
+      "within": "q3"
+    },
+    {
+      "id": "q5",
+      "from": [10, 22],
+      "to": [10, 47],
+      "text": "“What then should we do?”",
+      "checked": false
+    },
+    {
+      "id": "q6",
+      "from": [11, 14],
+      "to": [11, 115],
+      "text": "“Whoever has two tunics should share with him who has none, and whoever has food should do the same.”",
+      "checked": false
+    },
+    {
+      "id": "q7",
+      "from": [12, 41],
+      "to": [12, 51],
+      "text": "“Teacher,”",
+      "checked": false
+    },
+    {
+      "id": "q8",
+      "from": [12, 64],
+      "to": [12, 84],
+      "text": "“what should we do?”",
+      "checked": false
+    },
+    {
+      "id": "q9",
+      "from": [13, 0],
+      "to": [13, 42],
+      "text": "“Collect no more than you are authorized,”",
+      "checked": false
+    },
+    {
+      "id": "q10",
+      "from": [14, 30],
+      "to": [14, 54],
+      "text": "“And what should we do?”",
+      "checked": false
+    },
+    {
+      "id": "q11",
+      "from": [14, 55],
+      "to": [14, 104],
+      "text": "“Do not take money by force or false accusation,”",
+      "checked": false
+    },
+    {
+      "id": "q12",
+      "from": [14, 114],
+      "to": [14, 143],
+      "text": "“Be content with your wages.”",
+      "checked": false
+    },
+    {
+      "id": "q13",
+      "from": [16, 27],
+      "to": [17, 156],
+      "text": "“I baptize you with water, but One more powerful than I will come, the straps of whose sandals I am not worthy to untie. He will baptize you with the Holy Spirit and with fire. His winnowing fork is in His hand to clear His threshing floor and to gather the wheat into His barn; but He will burn up the chaff with unquenchable fire.”",
+      "checked": false,
+      "who": "john"
+    },
+    {
+      "id": "q14",
+      "from": [22, 97],
+      "to": [22, 148],
+      "text": "“You are My beloved Son; in You I am well pleased.”",
+      "checked": false
+    }
+  ]
+}

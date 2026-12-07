@@ -1,0 +1,169 @@
+{
+  "book": "exodus",
+  "chapter": 5,
+  "quotes": [
+    {
+      "id": "q1",
+      "from": [1, 54],
+      "to": [1, 178],
+      "text": "“This is what the LORD, the God of Israel, says: ‘Let My people go, so that they may hold a feast to Me in the wilderness.’”",
+      "checked": false
+    },
+    {
+      "id": "q2",
+      "from": [1, 103],
+      "to": [1, 177],
+      "text": "‘Let My people go, so that they may hold a feast to Me in the wilderness.’",
+      "checked": false,
+      "within": "q1"
+    },
+    {
+      "id": "q3",
+      "from": [2, 21],
+      "to": [2, 140],
+      "text": "“Who is the LORD that I should obey His voice and let Israel go? I do not know the LORD, and I will not let Israel go.”",
+      "checked": false,
+      "who": "pharaoh"
+    },
+    {
+      "id": "q4",
+      "from": [3, 0],
+      "to": [3, 41],
+      "text": "“The God of the Hebrews has met with us,”",
+      "checked": false
+    },
+    {
+      "id": "q5",
+      "from": [3, 57],
+      "to": [3, 204],
+      "text": "“Please let us go on a three-day journey into the wilderness to sacrifice to the LORD our God, or He may strike us with plagues or with the sword.”",
+      "checked": false
+    },
+    {
+      "id": "q6",
+      "from": [4, 36],
+      "to": [4, 127],
+      "text": "“Moses and Aaron, why do you draw the people away from their work? Get back to your labor!”",
+      "checked": false
+    },
+    {
+      "id": "q7",
+      "from": [5, 19],
+      "to": [5, 116],
+      "text": "“Look, the people of the land are now numerous, and you would be stopping them from their labor.”",
+      "checked": false,
+      "who": "pharaoh"
+    },
+    {
+      "id": "q8",
+      "from": [7, 0],
+      "to": [9, 93],
+      "text": "“You shall no longer supply the people with straw for making bricks. They must go and gather their own straw. But require of them the same quota of bricks as before; do not reduce it. For they are lazy; that is why they are crying out, ‘Let us go and sacrifice to our God.’ Make the work harder on the men so they will be occupied and pay no attention to these lies.”",
+      "checked": false
+    },
+    {
+      "id": "q9",
+      "from": [8, 126],
+      "to": [8, 163],
+      "text": "‘Let us go and sacrifice to our God.’",
+      "checked": false,
+      "within": "q8"
+    },
+    {
+      "id": "q10",
+      "from": [10, 72],
+      "to": [11, 98],
+      "text": "“This is what Pharaoh says: ‘I am no longer giving you straw. Go and get your own straw wherever you can find it; but your workload will in no way be reduced.’”",
+      "checked": false
+    },
+    {
+      "id": "q11",
+      "from": [10, 100],
+      "to": [11, 97],
+      "text": "‘I am no longer giving you straw. Go and get your own straw wherever you can find it; but your workload will in no way be reduced.’",
+      "checked": false,
+      "within": "q10"
+    },
+    {
+      "id": "q12",
+      "from": [13, 44],
+      "to": [13, 115],
+      "text": "“Fulfill your quota each day, just as you did when straw was provided.”",
+      "checked": false
+    },
+    {
+      "id": "q13",
+      "from": [14, 103],
+      "to": [14, 191],
+      "text": "“Why have you not fulfilled your quota of bricks yesterday or today, as you did before?”",
+      "checked": false
+    },
+    {
+      "id": "q14",
+      "from": [15, 55],
+      "to": [16, 151],
+      "text": "“Why are you treating your servants this way? No straw has been given to your servants, yet we are told, ‘Make bricks!’ Look, your servants are being beaten, but the fault is with your own people.”",
+      "checked": false
+    },
+    {
+      "id": "q15",
+      "from": [16, 59],
+      "to": [16, 73],
+      "text": "‘Make bricks!’",
+      "checked": false,
+      "within": "q14"
+    },
+    {
+      "id": "q16",
+      "from": [17, 0],
+      "to": [17, 19],
+      "text": "“You are slackers!”",
+      "checked": false,
+      "who": "pharaoh"
+    },
+    {
+      "id": "q17",
+      "from": [17, 37],
+      "to": [18, 92],
+      "text": "“Slackers! That is why you keep saying, ‘Let us go and sacrifice to the LORD.’ Now get to work. You will be given no straw, yet you must deliver the full quota of bricks.”",
+      "checked": false,
+      "who": "pharaoh"
+    },
+    {
+      "id": "q18",
+      "from": [17, 77],
+      "to": [17, 115],
+      "text": "‘Let us go and sacrifice to the LORD.’",
+      "checked": false,
+      "within": "q17"
+    },
+    {
+      "id": "q19",
+      "from": [19, 73],
+      "to": [19, 122],
+      "text": "“You must not reduce your daily quota of bricks.”",
+      "checked": false
+    },
+    {
+      "id": "q20",
+      "from": [21, 0],
+      "to": [21, 43],
+      "text": "“May the LORD look upon you and judge you,”",
+      "checked": false
+    },
+    {
+      "id": "q21",
+      "from": [21, 62],
+      "to": [21, 177],
+      "text": "“for you have made us a stench before Pharaoh and his officials; you have placed in their hand a sword to kill us!”",
+      "checked": false
+    },
+    {
+      "id": "q22",
+      "from": [22, 41],
+      "to": [23, 142],
+      "text": "“Lord, why have You brought trouble upon this people? Is this why You sent me? Ever since I went to Pharaoh to speak in Your name, he has brought trouble on this people, and You have not delivered Your people in any way.”",
+      "checked": false
+    }
+  ]
+}

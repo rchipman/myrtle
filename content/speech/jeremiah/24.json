@@ -1,0 +1,61 @@
+{
+  "book": "jeremiah",
+  "chapter": 24,
+  "quotes": [
+    {
+      "id": "q1",
+      "from": [3, 0],
+      "to": [3, 11],
+      "text": "“Jeremiah,”",
+      "checked": false,
+      "who": "lord"
+    },
+    {
+      "id": "q2",
+      "from": [3, 28],
+      "to": [3, 46],
+      "text": "“what do you see?”",
+      "checked": false,
+      "who": "lord"
+    },
+    {
+      "id": "q3",
+      "from": [3, 47],
+      "to": [3, 54],
+      "text": "“Figs!”",
+      "checked": false
+    },
+    {
+      "id": "q4",
+      "from": [3, 66],
+      "to": [3, 156],
+      "text": "“The good figs are very good, but the bad figs are very bad, so bad they cannot be eaten.”",
+      "checked": false
+    },
+    {
+      "id": "q5",
+      "from": [5, 0],
+      "to": [10, 137],
+      "text": "“This is what the LORD, the God of Israel, says: ‘Like these good figs, so I regard as good the exiles from Judah, whom I have sent away from this place to the land of the Chaldeans. I will keep My eyes on them for good and will return them to this land. I will build them up and not tear them down; I will plant them and not uproot them. I will give them a heart to know Me, that I am the LORD. They will be My people, and I will be their God, for they will return to Me with all their heart. But like the bad figs, so bad they cannot be eaten,’ says the LORD, ‘so will I deal with Zedekiah king of Judah, his officials, and the remnant of Jerusalem—those remaining in this land and those living in the land of Egypt. I will make them a horror and an offense to all the kingdoms of the earth, a disgrace and an object of scorn, ridicule, and cursing wherever I have banished them. And I will send against them sword and famine and plague, until they have perished from the land that I gave to them and their fathers.’”",
+      "checked": false,
+      "who": "lord"
+    },
+    {
+      "id": "q6",
+      "from": [5, 49],
+      "to": [8, 52],
+      "text": "‘Like these good figs, so I regard as good the exiles from Judah, whom I have sent away from this place to the land of the Chaldeans. I will keep My eyes on them for good and will return them to this land. I will build them up and not tear them down; I will plant them and not uproot them. I will give them a heart to know Me, that I am the LORD. They will be My people, and I will be their God, for they will return to Me with all their heart. But like the bad figs, so bad they cannot be eaten,’",
+      "checked": false,
+      "within": "q5",
+      "who": "lord"
+    },
+    {
+      "id": "q7",
+      "from": [8, 68],
+      "to": [10, 136],
+      "text": "‘so will I deal with Zedekiah king of Judah, his officials, and the remnant of Jerusalem—those remaining in this land and those living in the land of Egypt. I will make them a horror and an offense to all the kingdoms of the earth, a disgrace and an object of scorn, ridicule, and cursing wherever I have banished them. And I will send against them sword and famine and plague, until they have perished from the land that I gave to them and their fathers.’",
+      "checked": false,
+      "within": "q5"
+    }
+  ]
+}

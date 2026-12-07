@@ -1,0 +1,73 @@
+{
+  "book": "matthew",
+  "chapter": 3,
+  "quotes": [
+    {
+      "id": "q1",
+      "from": [2, 12],
+      "to": [2, 56],
+      "text": "“Repent, for the kingdom of heaven is near.”",
+      "checked": false
+    },
+    {
+      "id": "q2",
+      "from": [3, 57],
+      "to": [3, 161],
+      "text": "“A voice of one calling in the wilderness, ‘Prepare the way for the Lord, make straight paths for Him.’”",
+      "checked": false
+    },
+    {
+      "id": "q3",
+      "from": [3, 100],
+      "to": [3, 160],
+      "text": "‘Prepare the way for the Lord, make straight paths for Him.’",
+      "checked": false,
+      "within": "q2"
+    },
+    {
+      "id": "q4",
+      "from": [7, 103],
+      "to": [12, 156],
+      "text": "“You brood of vipers, who warned you to flee from the coming wrath? Produce fruit, then, in keeping with repentance. And do not presume to say to yourselves, ‘We have Abraham as our father.’ For I tell you that out of these stones God can raise up children for Abraham. The axe lies ready at the root of the trees, and every tree that does not produce good fruit will be cut down and thrown into the fire. I baptize you with water for repentance, but after me will come One more powerful than I, whose sandals I am not worthy to carry. He will baptize you with the Holy Spirit and with fire. His winnowing fork is in His hand to clear His threshing floor and to gather His wheat into the barn; but He will burn up the chaff with unquenchable fire.”",
+      "checked": false
+    },
+    {
+      "id": "q5",
+      "from": [9, 41],
+      "to": [9, 73],
+      "text": "‘We have Abraham as our father.’",
+      "checked": false,
+      "within": "q4"
+    },
+    {
+      "id": "q6",
+      "from": [14, 39],
+      "to": [14, 93],
+      "text": "“I need to be baptized by You, and do You come to me?”",
+      "checked": false
+    },
+    {
+      "id": "q7",
+      "from": [15, 0],
+      "to": [15, 19],
+      "text": "“Let it be so now,”",
+      "checked": false,
+      "who": "jesus"
+    },
+    {
+      "id": "q8",
+      "from": [15, 35],
+      "to": [15, 99],
+      "text": "“It is fitting for us to fulfill all righteousness in this way.”",
+      "checked": false,
+      "who": "jesus"
+    },
+    {
+      "id": "q9",
+      "from": [17, 30],
+      "to": [17, 82],
+      "text": "“This is My beloved Son, in whom I am well pleased!”",
+      "checked": false
+    }
+  ]
+}

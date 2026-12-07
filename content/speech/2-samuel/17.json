@@ -1,0 +1,103 @@
+{
+  "book": "2-samuel",
+  "chapter": 17,
+  "quotes": [
+    {
+      "id": "q1",
+      "from": [1, 41],
+      "to": [3, 147],
+      "text": "“Let me choose twelve thousand men and set out tonight in pursuit of David. I will attack him while he is weak and weary; I will throw him into a panic, and all the people with him will flee; I will strike down only the king and bring all the people back to you as a bride returning to her husband. You seek the life of only one man; then all the people will be at peace.”",
+      "checked": false,
+      "who": "ahithophel"
+    },
+    {
+      "id": "q2",
+      "from": [5, 19],
+      "to": [5, 95],
+      "text": "“Summon Hushai the Archite as well, and let us hear what he too has to say.”",
+      "checked": false,
+      "who": "absalom"
+    },
+    {
+      "id": "q3",
+      "from": [6, 41],
+      "to": [6, 128],
+      "text": "“Ahithophel has spoken this proposal. Should we carry it out? If not, what do you say?”",
+      "checked": false
+    },
+    {
+      "id": "q4",
+      "from": [7, 16],
+      "to": [7, 66],
+      "text": "“This time the advice of Ahithophel is not sound.”",
+      "checked": false,
+      "who": "hushai"
+    },
+    {
+      "id": "q5",
+      "from": [8, 14],
+      "to": [13, 151],
+      "text": "“You know your father and his men. They are mighty men, and as fierce as a wild bear robbed of her cubs. Moreover, your father is a man of war who will not spend the night with the troops. Surely by now he is hiding in a cave or some other location. If some of your troops fall first, whoever hears of it will say, ‘There has been a slaughter among the troops who follow Absalom.’ Then even the most valiant soldier with the heart of a lion will melt with fear, because all Israel knows that your father is a mighty man who has valiant men with him. Instead, I advise that all Israel from Dan to Beersheba—a multitude like the sand on the seashore—be gathered to you, and that you yourself lead them into battle. Then we will attack David wherever we find him, and we will descend on him like dew on the ground. And of all the men with him, not even one will remain. If he retreats to a city, all Israel will bring ropes to that city, and we will drag it down to the valley until not even a pebble can be found there.”",
+      "checked": false
+    },
+    {
+      "id": "q6",
+      "from": [9, 126],
+      "to": [9, 191],
+      "text": "‘There has been a slaughter among the troops who follow Absalom.’",
+      "checked": false,
+      "within": "q5"
+    },
+    {
+      "id": "q7",
+      "from": [14, 45],
+      "to": [14, 114],
+      "text": "“The advice of Hushai the Archite is better than that of Ahithophel.”",
+      "checked": false
+    },
+    {
+      "id": "q8",
+      "from": [15, 48],
+      "to": [16, 186],
+      "text": "“This is what Ahithophel has advised Absalom and the elders of Israel, and this is what I have advised. Now send quickly and tell David, ‘Do not spend the night at the fords of the wilderness, but be sure to cross over. Otherwise the king and all the people with him will be swallowed up.’”",
+      "checked": false,
+      "who": "hushai"
+    },
+    {
+      "id": "q9",
+      "from": [16, 33],
+      "to": [16, 185],
+      "text": "‘Do not spend the night at the fords of the wilderness, but be sure to cross over. Otherwise the king and all the people with him will be swallowed up.’",
+      "checked": false,
+      "within": "q8"
+    },
+    {
+      "id": "q10",
+      "from": [20, 68],
+      "to": [20, 101],
+      "text": "“Where are Ahimaaz and Jonathan?”",
+      "checked": false
+    },
+    {
+      "id": "q11",
+      "from": [20, 102],
+      "to": [20, 137],
+      "text": "“They have crossed over the brook,”",
+      "checked": false
+    },
+    {
+      "id": "q12",
+      "from": [21, 111],
+      "to": [21, 203],
+      "text": "“Get up and cross over the river at once, for Ahithophel has given this advice against you.”",
+      "checked": false
+    },
+    {
+      "id": "q13",
+      "from": [29, 94],
+      "to": [29, 168],
+      "text": "“The people have become hungry, exhausted, and thirsty in the wilderness.”",
+      "checked": false
+    }
+  ]
+}

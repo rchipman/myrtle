@@ -1,0 +1,235 @@
+{
+  "book": "luke",
+  "chapter": 18,
+  "quotes": [
+    {
+      "id": "q1",
+      "from": [2, 0],
+      "to": [5, 130],
+      "text": "“In a certain town there was a judge who neither feared God nor respected men. And there was a widow in that town who kept appealing to him, ‘Give me justice against my adversary.’ For a while he refused, but later he said to himself, ‘Though I neither fear God nor respect men, yet because this widow keeps pestering me, I will give her justice. Otherwise, she will wear me out with her perpetual requests.’”",
+      "checked": false,
+      "who": "jesus"
+    },
+    {
+      "id": "q2",
+      "from": [3, 62],
+      "to": [3, 101],
+      "text": "‘Give me justice against my adversary.’",
+      "checked": false,
+      "within": "q1"
+    },
+    {
+      "id": "q3",
+      "from": [4, 54],
+      "to": [5, 129],
+      "text": "‘Though I neither fear God nor respect men, yet because this widow keeps pestering me, I will give her justice. Otherwise, she will wear me out with her perpetual requests.’",
+      "checked": false,
+      "within": "q1"
+    },
+    {
+      "id": "q4",
+      "from": [6, 19],
+      "to": [8, 134],
+      "text": "“Listen to the words of the unjust judge. Will not God bring about justice for His elect who cry out to Him day and night? Will He delay in helping them? I tell you, He will promptly carry out justice on their behalf. Nevertheless, when the Son of Man comes, will He find faith on earth?”",
+      "checked": false
+    },
+    {
+      "id": "q5",
+      "from": [10, 0],
+      "to": [14, 167],
+      "text": "“Two men went up to the temple to pray. One was a Pharisee and the other a tax collector. The Pharisee stood by himself and prayed, ‘God, I thank You that I am not like other men—swindlers, evildoers, adulterers—or even like this tax collector. I fast twice a week and pay tithes of all that I acquire.’ But the tax collector stood at a distance, unwilling even to lift up his eyes to heaven. Instead, he beat his breast and said, ‘God, have mercy on me, a sinner!’ I tell you, this man, rather than the Pharisee, went home justified. For everyone who exalts himself will be humbled, but the one who humbles himself will be exalted.”",
+      "checked": false
+    },
+    {
+      "id": "q6",
+      "from": [11, 42],
+      "to": [12, 58],
+      "text": "‘God, I thank You that I am not like other men—swindlers, evildoers, adulterers—or even like this tax collector. I fast twice a week and pay tithes of all that I acquire.’",
+      "checked": false,
+      "within": "q5"
+    },
+    {
+      "id": "q7",
+      "from": [13, 127],
+      "to": [13, 161],
+      "text": "‘God, have mercy on me, a sinner!’",
+      "checked": false,
+      "within": "q5"
+    },
+    {
+      "id": "q8",
+      "from": [16, 47],
+      "to": [17, 106],
+      "text": "“Let the little children come to Me, and do not hinder them! For the kingdom of God belongs to such as these. Truly I tell you, anyone who does not receive the kingdom of God like a little child will never enter it.”",
+      "checked": false,
+      "who": "jesus"
+    },
+    {
+      "id": "q9",
+      "from": [18, 32],
+      "to": [18, 87],
+      "text": "“Good Teacher, what must I do to inherit eternal life?”",
+      "checked": false
+    },
+    {
+      "id": "q10",
+      "from": [19, 0],
+      "to": [19, 26],
+      "text": "“Why do you call Me good?”",
+      "checked": false,
+      "who": "jesus"
+    },
+    {
+      "id": "q11",
+      "from": [19, 42],
+      "to": [20, 139],
+      "text": "“No one is good except God alone. You know the commandments: ‘Do not commit adultery, do not murder, do not steal, do not bear false witness, honor your father and mother.’”",
+      "checked": false,
+      "who": "jesus"
+    },
+    {
+      "id": "q12",
+      "from": [20, 27],
+      "to": [20, 138],
+      "text": "‘Do not commit adultery, do not murder, do not steal, do not bear false witness, honor your father and mother.’",
+      "checked": false,
+      "within": "q11"
+    },
+    {
+      "id": "q13",
+      "from": [21, 0],
+      "to": [21, 38],
+      "text": "“All these I have kept from my youth,”",
+      "checked": false
+    },
+    {
+      "id": "q14",
+      "from": [22, 33],
+      "to": [22, 166],
+      "text": "“You still lack one thing: Sell everything you own and give to the poor, and you will have treasure in heaven. Then come, follow Me.”",
+      "checked": false,
+      "who": "jesus"
+    },
+    {
+      "id": "q15",
+      "from": [24, 38],
+      "to": [25, 118],
+      "text": "“How hard it is for the rich to enter the kingdom of God! Indeed, it is easier for a camel to pass through the eye of a needle than for a rich man to enter the kingdom of God.”",
+      "checked": false,
+      "who": "jesus"
+    },
+    {
+      "id": "q16",
+      "from": [26, 28],
+      "to": [26, 52],
+      "text": "“Who then can be saved?”",
+      "checked": false
+    },
+    {
+      "id": "q17",
+      "from": [27, 16],
+      "to": [27, 67],
+      "text": "“What is impossible with man is possible with God.”",
+      "checked": false,
+      "who": "jesus"
+    },
+    {
+      "id": "q18",
+      "from": [28, 0],
+      "to": [28, 7],
+      "text": "“Look,”",
+      "checked": false,
+      "who": "peter"
+    },
+    {
+      "id": "q19",
+      "from": [28, 20],
+      "to": [28, 60],
+      "text": "“we have left all we had to follow You.”",
+      "checked": false,
+      "who": "peter"
+    },
+    {
+      "id": "q20",
+      "from": [29, 0],
+      "to": [29, 19],
+      "text": "“Truly I tell you,”",
+      "checked": false,
+      "who": "jesus"
+    },
+    {
+      "id": "q21",
+      "from": [29, 35],
+      "to": [30, 87],
+      "text": "“no one who has left home or wife or brothers or parents or children for the sake of the kingdom of God will fail to receive many times more in this age—and in the age to come, eternal life.”",
+      "checked": false,
+      "who": "jesus"
+    },
+    {
+      "id": "q22",
+      "from": [31, 51],
+      "to": [33, 74],
+      "text": "“Look, we are going up to Jerusalem, and everything the prophets have written about the Son of Man will be fulfilled. He will be delivered over to the Gentiles and will be mocked and insulted and spit upon. They will flog Him and kill Him, and on the third day He will rise again.”",
+      "checked": false
+    },
+    {
+      "id": "q23",
+      "from": [37, 0],
+      "to": [37, 34],
+      "text": "“Jesus of Nazareth is passing by,”",
+      "checked": false
+    },
+    {
+      "id": "q24",
+      "from": [38, 18],
+      "to": [38, 58],
+      "text": "“Jesus, Son of David, have mercy on me!”",
+      "checked": false
+    },
+    {
+      "id": "q25",
+      "from": [39, 84],
+      "to": [39, 117],
+      "text": "“Son of David, have mercy on me!”",
+      "checked": false
+    },
+    {
+      "id": "q26",
+      "from": [41, 0],
+      "to": [41, 36],
+      "text": "“What do you want Me to do for you?”",
+      "checked": false,
+      "who": "jesus"
+    },
+    {
+      "id": "q27",
+      "from": [41, 37],
+      "to": [41, 44],
+      "text": "“Lord,”",
+      "checked": false
+    },
+    {
+      "id": "q28",
+      "from": [41, 54],
+      "to": [41, 73],
+      "text": "“let me see again.”",
+      "checked": false
+    },
+    {
+      "id": "q29",
+      "from": [42, 0],
+      "to": [42, 21],
+      "text": "“Receive your sight!”",
+      "checked": false,
+      "who": "jesus"
+    },
+    {
+      "id": "q30",
+      "from": [42, 37],
+      "to": [42, 65],
+      "text": "“Your faith has healed you.”",
+      "checked": false,
+      "who": "jesus"
+    }
+  ]
+}

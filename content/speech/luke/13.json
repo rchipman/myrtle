@@ -1,0 +1,182 @@
+{
+  "book": "luke",
+  "chapter": 13,
+  "quotes": [
+    {
+      "id": "q1",
+      "from": [2, 20],
+      "to": [5, 64],
+      "text": "“Do you think that these Galileans were worse sinners than all the other Galileans, because they suffered this way? No, I tell you. But unless you repent, you too will all perish. Or those eighteen who were killed when the tower of Siloam collapsed on them: Do you think that they were more sinful than all the others living in Jerusalem? No, I tell you. But unless you repent, you too will all perish.”",
+      "checked": false
+    },
+    {
+      "id": "q2",
+      "from": [6, 30],
+      "to": [9, 69],
+      "text": "“A man had a fig tree that was planted in his vineyard. He went to look for fruit on it but did not find any. So he said to the keeper of the vineyard, ‘Look, for the past three years I have come to search for fruit on this fig tree and haven’t found any. Therefore cut it down! Why should it use up the soil?’ ‘Sir,’ the man replied, ‘leave it alone again this year, until I dig around it and fertilize it. If it bears fruit next year, fine. But if not, you can cut it down.’”",
+      "checked": false,
+      "who": "jesus"
+    },
+    {
+      "id": "q3",
+      "from": [7, 42],
+      "to": [7, 200],
+      "text": "‘Look, for the past three years I have come to search for fruit on this fig tree and haven’t found any. Therefore cut it down! Why should it use up the soil?’",
+      "checked": false,
+      "within": "q2"
+    },
+    {
+      "id": "q4",
+      "from": [8, 0],
+      "to": [8, 6],
+      "text": "‘Sir,’",
+      "checked": false,
+      "within": "q2"
+    },
+    {
+      "id": "q5",
+      "from": [8, 24],
+      "to": [9, 68],
+      "text": "‘leave it alone again this year, until I dig around it and fertilize it. If it bears fruit next year, fine. But if not, you can cut it down.’",
+      "checked": false,
+      "within": "q2"
+    },
+    {
+      "id": "q6",
+      "from": [12, 49],
+      "to": [12, 96],
+      "text": "“Woman, you are set free from your disability.”",
+      "checked": false
+    },
+    {
+      "id": "q7",
+      "from": [14, 77],
+      "to": [14, 107],
+      "text": "“There are six days for work,”",
+      "checked": false
+    },
+    {
+      "id": "q8",
+      "from": [14, 127],
+      "to": [14, 188],
+      "text": "“So come and be healed on those days and not on the Sabbath.”",
+      "checked": false
+    },
+    {
+      "id": "q9",
+      "from": [15, 0],
+      "to": [15, 17],
+      "text": "“You hypocrites!”",
+      "checked": false,
+      "who": "jesus"
+    },
+    {
+      "id": "q10",
+      "from": [15, 36],
+      "to": [16, 142],
+      "text": "“Does not each of you on the Sabbath untie his ox or donkey from the stall and lead it to water? Then should not this daughter of Abraham, whom Satan has kept bound for eighteen long years, be released from her bondage on the Sabbath day?”",
+      "checked": false,
+      "who": "jesus"
+    },
+    {
+      "id": "q11",
+      "from": [18, 18],
+      "to": [19, 137],
+      "text": "“What is the kingdom of God like? To what can I compare it? It is like a mustard seed that a man tossed into his garden. It grew and became a tree, and the birds of the air nested in its branches.”",
+      "checked": false,
+      "who": "jesus"
+    },
+    {
+      "id": "q12",
+      "from": [20, 16],
+      "to": [21, 106],
+      "text": "“To what can I compare the kingdom of God? It is like leaven that a woman took and mixed into three measures of flour, until all of it was leavened.”",
+      "checked": false
+    },
+    {
+      "id": "q13",
+      "from": [23, 0],
+      "to": [23, 7],
+      "text": "“Lord,”",
+      "checked": false
+    },
+    {
+      "id": "q14",
+      "from": [23, 27],
+      "to": [23, 61],
+      "text": "“will only a few people be saved?”",
+      "checked": false,
+      "who": "jesus"
+    },
+    {
+      "id": "q15",
+      "from": [24, 0],
+      "to": [30, 82],
+      "text": "“Make every effort to enter through the narrow door. For many, I tell you, will try to enter and will not be able. After the master of the house gets up and shuts the door, you will stand outside knocking and saying, ‘Lord, open the door for us.’ But he will reply, ‘I do not know where you are from.’ Then you will say, ‘We ate and drank with you, and you taught in our streets.’ And he will answer, ‘I tell you, I do not know where you are from. Depart from me, all you evildoers.’ There will be weeping and gnashing of teeth when you see Abraham, Isaac, Jacob, and all the prophets in the kingdom of God, but you yourselves are thrown out. People will come from east and west and north and south, and will recline at the table in the kingdom of God. And indeed, some who are last will be first, and some who are first will be last.”",
+      "checked": false
+    },
+    {
+      "id": "q16",
+      "from": [25, 102],
+      "to": [25, 131],
+      "text": "‘Lord, open the door for us.’",
+      "checked": false,
+      "within": "q15"
+    },
+    {
+      "id": "q17",
+      "from": [25, 151],
+      "to": [25, 186],
+      "text": "‘I do not know where you are from.’",
+      "checked": false,
+      "within": "q15"
+    },
+    {
+      "id": "q18",
+      "from": [26, 19],
+      "to": [26, 78],
+      "text": "‘We ate and drank with you, and you taught in our streets.’",
+      "checked": false,
+      "within": "q15"
+    },
+    {
+      "id": "q19",
+      "from": [27, 20],
+      "to": [27, 102],
+      "text": "‘I tell you, I do not know where you are from. Depart from me, all you evildoers.’",
+      "checked": false,
+      "within": "q15"
+    },
+    {
+      "id": "q20",
+      "from": [31, 62],
+      "to": [31, 127],
+      "text": "“Leave this place and get away, because Herod wants to kill You.”",
+      "checked": false
+    },
+    {
+      "id": "q21",
+      "from": [32, 19],
+      "to": [35, 154],
+      "text": "“Go tell that fox, ‘Look, I will keep driving out demons and healing people today and tomorrow, and on the third day I will reach My goal.’ Nevertheless, I must keep going today and tomorrow and the next day, for it is not admissible for a prophet to perish outside of Jerusalem. O Jerusalem, Jerusalem, who kills the prophets and stones those sent to her, how often I have longed to gather your children together as a hen gathers her chicks under her wings, but you were unwilling! Look, your house is left to you desolate. And I tell you that you will not see Me again until you say, ‘Blessed is He who comes in the name of the Lord.’”",
+      "checked": false,
+      "who": "jesus"
+    },
+    {
+      "id": "q22",
+      "from": [32, 38],
+      "to": [32, 158],
+      "text": "‘Look, I will keep driving out demons and healing people today and tomorrow, and on the third day I will reach My goal.’",
+      "checked": false,
+      "within": "q21"
+    },
+    {
+      "id": "q23",
+      "from": [35, 103],
+      "to": [35, 153],
+      "text": "‘Blessed is He who comes in the name of the Lord.’",
+      "checked": false,
+      "within": "q21"
+    }
+  ]
+}

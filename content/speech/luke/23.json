@@ -1,0 +1,191 @@
+{
+  "book": "luke",
+  "chapter": 23,
+  "quotes": [
+    {
+      "id": "q1",
+      "from": [2, 38],
+      "to": [2, 165],
+      "text": "“We found this man subverting our nation, forbidding payment of taxes to Caesar, and proclaiming Himself to be Christ, a King.”",
+      "checked": false
+    },
+    {
+      "id": "q2",
+      "from": [3, 21],
+      "to": [3, 52],
+      "text": "“Are You the King of the Jews?”",
+      "checked": false,
+      "who": "pilate"
+    },
+    {
+      "id": "q3",
+      "from": [3, 53],
+      "to": [3, 72],
+      "text": "“You have said so,”",
+      "checked": false,
+      "who": "jesus"
+    },
+    {
+      "id": "q4",
+      "from": [4, 54],
+      "to": [4, 102],
+      "text": "“I find no basis for a charge against this man.”",
+      "checked": false,
+      "who": "pilate"
+    },
+    {
+      "id": "q5",
+      "from": [5, 25],
+      "to": [5, 134],
+      "text": "“He stirs up the people all over Judea with His teaching. He began in Galilee and has come all the way here.”",
+      "checked": false
+    },
+    {
+      "id": "q6",
+      "from": [14, 18],
+      "to": [16, 45],
+      "text": "“You brought me this man as one who was inciting the people to rebellion. I have examined Him here in your presence and found Him not guilty of your charges against Him. Neither has Herod, for he sent Him back to us. As you can see, He has done nothing deserving of death. Therefore I will punish Him and release Him.”",
+      "checked": false
+    },
+    {
+      "id": "q7",
+      "from": [18, 34],
+      "to": [18, 79],
+      "text": "“Away with this man! Release Barabbas to us!”",
+      "checked": false
+    },
+    {
+      "id": "q8",
+      "from": [21, 24],
+      "to": [21, 51],
+      "text": "“Crucify Him! Crucify Him!”",
+      "checked": false
+    },
+    {
+      "id": "q9",
+      "from": [22, 30],
+      "to": [22, 151],
+      "text": "“What evil has this man done? I have found in Him no offense worthy of death. So after I punish Him, I will release Him.”",
+      "checked": false
+    },
+    {
+      "id": "q10",
+      "from": [28, 35],
+      "to": [31, 85],
+      "text": "“Daughters of Jerusalem, do not weep for Me, but weep for yourselves and for your children. Look, the days are coming when people will say, ‘Blessed are the barren women, the wombs that never bore, and breasts that never nursed!’ At that time ‘they will say to the mountains, “Fall on us!” and to the hills, “Cover us!”’ For if men do these things while the tree is green, what will happen when it is dry?”",
+      "checked": false
+    },
+    {
+      "id": "q11",
+      "from": [29, 48],
+      "to": [29, 137],
+      "text": "‘Blessed are the barren women, the wombs that never bore, and breasts that never nursed!’",
+      "checked": false,
+      "within": "q10"
+    },
+    {
+      "id": "q12",
+      "from": [30, 13],
+      "to": [30, 90],
+      "text": "‘they will say to the mountains, “Fall on us!” and to the hills, “Cover us!”’",
+      "checked": false,
+      "within": "q10"
+    },
+    {
+      "id": "q13",
+      "from": [30, 46],
+      "to": [30, 59],
+      "text": "“Fall on us!”",
+      "checked": false,
+      "within": "q12"
+    },
+    {
+      "id": "q14",
+      "from": [30, 78],
+      "to": [30, 89],
+      "text": "“Cover us!”",
+      "checked": false,
+      "within": "q12"
+    },
+    {
+      "id": "q15",
+      "from": [34, 17],
+      "to": [34, 82],
+      "text": "“Father, forgive them, for they do not know what they are doing.”",
+      "checked": false,
+      "who": "jesus"
+    },
+    {
+      "id": "q16",
+      "from": [35, 66],
+      "to": [35, 149],
+      "text": "“He saved others; let Him save Himself if He is the Christ of God, the Chosen One.”",
+      "checked": false
+    },
+    {
+      "id": "q17",
+      "from": [37, 0],
+      "to": [37, 34],
+      "text": "“If You are the King of the Jews,”",
+      "checked": false
+    },
+    {
+      "id": "q18",
+      "from": [37, 46],
+      "to": [37, 62],
+      "text": "“save Yourself!”",
+      "checked": false
+    },
+    {
+      "id": "q19",
+      "from": [39, 57],
+      "to": [39, 82],
+      "text": "“Are You not the Christ?”",
+      "checked": false
+    },
+    {
+      "id": "q20",
+      "from": [39, 92],
+      "to": [39, 115],
+      "text": "“Save Yourself and us!”",
+      "checked": false
+    },
+    {
+      "id": "q21",
+      "from": [40, 39],
+      "to": [41, 108],
+      "text": "“Do you not even fear God, since you are under the same judgment? We are punished justly, for we are receiving what our actions deserve. But this man has done nothing wrong.”",
+      "checked": false
+    },
+    {
+      "id": "q22",
+      "from": [42, 14],
+      "to": [42, 67],
+      "text": "“Jesus, remember me when You come into Your kingdom!”",
+      "checked": false
+    },
+    {
+      "id": "q23",
+      "from": [43, 23],
+      "to": [43, 81],
+      "text": "“Truly I tell you, today you will be with Me in Paradise.”",
+      "checked": false,
+      "who": "jesus"
+    },
+    {
+      "id": "q24",
+      "from": [46, 39],
+      "to": [46, 84],
+      "text": "“Father, into Your hands I commit My Spirit.”",
+      "checked": false,
+      "who": "jesus"
+    },
+    {
+      "id": "q25",
+      "from": [47, 72],
+      "to": [47, 106],
+      "text": "“Surely this was a righteous man.”",
+      "checked": false
+    }
+  ]
+}

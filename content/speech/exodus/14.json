@@ -1,0 +1,82 @@
+{
+  "book": "exodus",
+  "chapter": 14,
+  "quotes": [
+    {
+      "id": "q1",
+      "from": [2, 0],
+      "to": [4, 171],
+      "text": "“Tell the Israelites to turn back and encamp before Pi-hahiroth, between Migdol and the sea. You are to encamp by the sea, directly opposite Baal-zephon. For Pharaoh will say of the Israelites, ‘They are wandering the land in confusion; the wilderness has boxed them in.’ And I will harden Pharaoh’s heart so that he will pursue them. But I will gain honor by means of Pharaoh and all his army, and the Egyptians will know that I am the LORD.”",
+      "checked": false,
+      "who": "lord"
+    },
+    {
+      "id": "q2",
+      "from": [3, 40],
+      "to": [3, 117],
+      "text": "‘They are wandering the land in confusion; the wilderness has boxed them in.’",
+      "checked": false,
+      "within": "q1"
+    },
+    {
+      "id": "q3",
+      "from": [5, 125],
+      "to": [5, 186],
+      "text": "“What have we done? We have released Israel from serving us.”",
+      "checked": false
+    },
+    {
+      "id": "q4",
+      "from": [11, 20],
+      "to": [12, 176],
+      "text": "“Was it because there were no graves in Egypt that you brought us into the wilderness to die? What have you done to us by bringing us out of Egypt? Did we not say to you in Egypt, ‘Leave us alone so that we may serve the Egyptians’? For it would have been better for us to serve the Egyptians than to die in the wilderness.”",
+      "checked": false
+    },
+    {
+      "id": "q5",
+      "from": [12, 32],
+      "to": [12, 83],
+      "text": "‘Leave us alone so that we may serve the Egyptians’",
+      "checked": false,
+      "within": "q4"
+    },
+    {
+      "id": "q6",
+      "from": [13, 27],
+      "to": [14, 56],
+      "text": "“Do not be afraid. Stand firm and you will see the LORD’s salvation, which He will accomplish for you today; for the Egyptians you see today, you will never see again. The LORD will fight for you; you need only to be still.”",
+      "checked": false,
+      "who": "moses"
+    },
+    {
+      "id": "q7",
+      "from": [15, 29],
+      "to": [18, 110],
+      "text": "“Why are you crying out to Me? Tell the Israelites to go forward. And as for you, lift up your staff and stretch out your hand over the sea and divide it, so that the Israelites can go through the sea on dry ground. And I will harden the hearts of the Egyptians so that they will go in after them. Then I will gain honor by means of Pharaoh and all his army and chariots and horsemen. The Egyptians will know that I am the LORD when I am honored through Pharaoh, his chariots, and his horsemen.”",
+      "checked": false,
+      "who": "lord"
+    },
+    {
+      "id": "q8",
+      "from": [25, 79],
+      "to": [25, 113],
+      "text": "“Let us flee from the Israelites,”",
+      "checked": false
+    },
+    {
+      "id": "q9",
+      "from": [25, 134],
+      "to": [25, 184],
+      "text": "“for the LORD is fighting for them against Egypt!”",
+      "checked": false
+    },
+    {
+      "id": "q10",
+      "from": [26, 29],
+      "to": [26, 151],
+      "text": "“Stretch out your hand over the sea, so that the waters may flow back over the Egyptians and their chariots and horsemen.”",
+      "checked": false,
+      "who": "lord"
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "book": "jeremiah",
+  "chapter": 35,
+  "quotes": [
+    {
+      "id": "q1",
+      "from": [2, 0],
+      "to": [2, 145],
+      "text": "“Go to the house of the Rechabites, speak to them, and bring them to one of the chambers of the house of the LORD to offer them a drink of wine.”",
+      "checked": false
+    },
+    {
+      "id": "q2",
+      "from": [5, 114],
+      "to": [5, 132],
+      "text": "“Drink some wine.”",
+      "checked": false
+    },
+    {
+      "id": "q3",
+      "from": [6, 0],
+      "to": [6, 23],
+      "text": "“We do not drink wine,”",
+      "checked": false
+    },
+    {
+      "id": "q4",
+      "from": [6, 38],
+      "to": [11, 194],
+      "text": "“for our forefather Jonadab son of Rechab commanded us, ‘Neither you nor your descendants are ever to drink wine. Nor are you ever to build a house or sow seed or plant a vineyard. Those things are not for you. Instead, you must live in tents all your lives, so that you may live a long time in the land where you wander.’ And we have obeyed the voice of our forefather Jonadab son of Rechab in all he commanded us. So we have not drunk wine all our lives—neither we nor our wives nor our sons and daughters. Nor have we built houses in which to live, and we have not owned any vineyards or fields or crops. But we have lived in tents and have obeyed and done exactly as our forefather Jonadab commanded us. So when Nebuchadnezzar king of Babylon marched into the land, we said: ‘Come, let us go into Jerusalem to escape the armies of the Chaldeans and the Arameans.’ So we have remained in Jerusalem.”",
+      "checked": false
+    },
+    {
+      "id": "q5",
+      "from": [6, 94],
+      "to": [7, 208],
+      "text": "‘Neither you nor your descendants are ever to drink wine. Nor are you ever to build a house or sow seed or plant a vineyard. Those things are not for you. Instead, you must live in tents all your lives, so that you may live a long time in the land where you wander.’",
+      "checked": false,
+      "within": "q4"
+    },
+    {
+      "id": "q6",
+      "from": [11, 71],
+      "to": [11, 159],
+      "text": "‘Come, let us go into Jerusalem to escape the armies of the Chaldeans and the Arameans.’",
+      "checked": false,
+      "within": "q4"
+    },
+    {
+      "id": "q7",
+      "from": [13, 0],
+      "to": [17, 300],
+      "text": "“This is what the LORD of Hosts, the God of Israel, says: Go and tell the men of Judah and the residents of Jerusalem: ‘Will you not accept discipline and obey My words?’ declares the LORD. The words of Jonadab son of Rechab have been carried out. He commanded his sons not to drink wine, and they have not drunk it to this very day because they have obeyed the command of their forefather. But I have spoken to you again and again, and you have not obeyed Me! Again and again I have sent you all My servants the prophets, proclaiming: ‘Turn now, each of you, from your wicked ways, and correct your actions. Do not go after other gods to serve them. Live in the land that I have given to you and your fathers.’ But you have not inclined your ear or listened to Me. Yes, the sons of Jonadab son of Rechab carried out the command their forefather gave them, but these people have not listened to Me. Therefore this is what the LORD God of Hosts, the God of Israel, says: ‘Behold, I will bring to Judah and to all the residents of Jerusalem all the disaster I have pronounced against them, because I have spoken to them but they have not obeyed, and I have called to them but they have not answered.’”",
+      "checked": false,
+      "who": "lord"
+    },
+    {
+      "id": "q8",
+      "from": [13, 119],
+      "to": [13, 170],
+      "text": "‘Will you not accept discipline and obey My words?’",
+      "checked": false,
+      "within": "q7",
+      "who": "lord"
+    },
+    {
+      "id": "q9",
+      "from": [15, 75],
+      "to": [15, 250],
+      "text": "‘Turn now, each of you, from your wicked ways, and correct your actions. Do not go after other gods to serve them. Live in the land that I have given to you and your fathers.’",
+      "checked": false,
+      "within": "q7"
+    },
+    {
+      "id": "q10",
+      "from": [17, 71],
+      "to": [17, 299],
+      "text": "‘Behold, I will bring to Judah and to all the residents of Jerusalem all the disaster I have pronounced against them, because I have spoken to them but they have not obeyed, and I have called to them but they have not answered.’",
+      "checked": false,
+      "within": "q7"
+    },
+    {
+      "id": "q11",
+      "from": [18, 51],
+      "to": [19, 130],
+      "text": "“This is what the LORD of Hosts, the God of Israel, says: ‘Because you have obeyed the command of your forefather Jonadab and have kept all his commandments and have done all that he charged you to do, this is what the LORD of Hosts, the God of Israel, says: Jonadab son of Rechab will never fail to have a man to stand before Me.’”",
+      "checked": false,
+      "who": "jeremiah"
+    },
+    {
+      "id": "q12",
+      "from": [18, 109],
+      "to": [19, 129],
+      "text": "‘Because you have obeyed the command of your forefather Jonadab and have kept all his commandments and have done all that he charged you to do, this is what the LORD of Hosts, the God of Israel, says: Jonadab son of Rechab will never fail to have a man to stand before Me.’",
+      "checked": false,
+      "within": "q11"
+    }
+  ]
+}

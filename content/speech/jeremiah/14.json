@@ -1,0 +1,82 @@
+{
+  "book": "jeremiah",
+  "chapter": 14,
+  "quotes": [
+    {
+      "id": "q1",
+      "from": [2, 0],
+      "to": [6, 107],
+      "text": "“Judah mourns and her gates languish. Her people wail for the land, and a cry goes up from Jerusalem. The nobles send their servants for water; they go to the cisterns, but find no water; their jars return empty. They are ashamed and humiliated; they cover their heads. The ground is cracked because no rain has fallen on the land. The farmers are ashamed; they cover their heads. Even the doe in the field deserts her newborn fawn because there is no grass. Wild donkeys stand on barren heights; they pant for air like jackals; their eyes fail for lack of pasture.”",
+      "checked": false
+    },
+    {
+      "id": "q2",
+      "from": [10, 46],
+      "to": [10, 213],
+      "text": "“Truly they love to wander; they have not restrained their feet. So the LORD does not accept them; He will now remember their iniquity and punish them for their sins.”",
+      "checked": false
+    },
+    {
+      "id": "q3",
+      "from": [11, 26],
+      "to": [12, 205],
+      "text": "“Do not pray for the well-being of this people. Although they may fast, I will not listen to their cry; although they may offer burnt offerings and grain offerings, I will not accept them. Instead, I will finish them off by sword and famine and plague.”",
+      "checked": false,
+      "who": "lord"
+    },
+    {
+      "id": "q4",
+      "from": [13, 0],
+      "to": [13, 15],
+      "text": "“Ah, Lord GOD!”",
+      "checked": false
+    },
+    {
+      "id": "q5",
+      "from": [13, 27],
+      "to": [13, 161],
+      "text": "“Look, the prophets are telling them, ‘You will not see the sword or suffer famine, but I will give you lasting peace in this place.’”",
+      "checked": false
+    },
+    {
+      "id": "q6",
+      "from": [13, 65],
+      "to": [13, 160],
+      "text": "‘You will not see the sword or suffer famine, but I will give you lasting peace in this place.’",
+      "checked": false,
+      "within": "q5"
+    },
+    {
+      "id": "q7",
+      "from": [14, 0],
+      "to": [14, 47],
+      "text": "“The prophets are prophesying lies in My name,”",
+      "checked": false,
+      "who": "lord"
+    },
+    {
+      "id": "q8",
+      "from": [14, 66],
+      "to": [18, 176],
+      "text": "“I did not send them or appoint them or speak to them. They are prophesying to you a false vision, a worthless divination, the futility and delusion of their own minds. Therefore this is what the LORD says about the prophets who prophesy in My name: I did not send them, yet they say, ‘No sword or famine will touch this land.’ By sword and famine these very prophets will meet their end! And the people to whom they prophesy will be thrown into the streets of Jerusalem because of famine and sword. There will be no one to bury them or their wives, their sons or their daughters. I will pour out their own evil upon them. You are to speak this word to them: ‘My eyes overflow with tears; day and night they do not cease, for the virgin daughter of my people has been shattered by a crushing blow, a severely grievous wound. If I go out to the country, I see those slain by the sword; if I enter the city, I see those ravaged by famine! For both prophet and priest travel to a land they do not know.’”",
+      "checked": false,
+      "who": "lord"
+    },
+    {
+      "id": "q9",
+      "from": [15, 116],
+      "to": [15, 158],
+      "text": "‘No sword or famine will touch this land.’",
+      "checked": false,
+      "within": "q8"
+    },
+    {
+      "id": "q10",
+      "from": [17, 36],
+      "to": [18, 175],
+      "text": "‘My eyes overflow with tears; day and night they do not cease, for the virgin daughter of my people has been shattered by a crushing blow, a severely grievous wound. If I go out to the country, I see those slain by the sword; if I enter the city, I see those ravaged by famine! For both prophet and priest travel to a land they do not know.’",
+      "checked": false,
+      "within": "q8"
+    }
+  ]
+}

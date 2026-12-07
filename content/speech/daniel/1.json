@@ -1,0 +1,21 @@
+{
+  "book": "daniel",
+  "chapter": 1,
+  "quotes": [
+    {
+      "id": "q1",
+      "from": [10, 23],
+      "to": [10, 224],
+      "text": "“I fear my lord the king, who has assigned your food and drink. For why should he see your faces looking thinner than those of the other young men your age? You would endanger my head before the king!”",
+      "checked": false
+    },
+    {
+      "id": "q2",
+      "from": [12, 0],
+      "to": [13, 143],
+      "text": "“Please test your servants for ten days. Let us be given only vegetables to eat and water to drink. Then compare our appearances with those of the young men who are eating the royal food, and deal with your servants according to what you see.”",
+      "checked": false,
+      "who": "daniel"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "book": "mark",
+  "chapter": 16,
+  "quotes": [
+    {
+      "id": "q1",
+      "from": [3, 30],
+      "to": [3, 91],
+      "text": "“Who will roll away the stone from the entrance of the tomb?”",
+      "checked": false
+    },
+    {
+      "id": "q2",
+      "from": [6, 21],
+      "to": [7, 124],
+      "text": "“Do not be alarmed. You are looking for Jesus the Nazarene, who was crucified. He has risen! He is not here! See the place where they put Him. But go, tell His disciples and Peter, ‘He is going ahead of you into Galilee. There you will see Him, just as He told you.’”",
+      "checked": false
+    },
+    {
+      "id": "q3",
+      "from": [7, 38],
+      "to": [7, 123],
+      "text": "‘He is going ahead of you into Galilee. There you will see Him, just as He told you.’",
+      "checked": false,
+      "within": "q2"
+    },
+    {
+      "id": "q4",
+      "from": [15, 21],
+      "to": [18, 170],
+      "text": "“Go into all the world and preach the gospel to every creature. Whoever believes and is baptized will be saved, but whoever does not believe will be condemned. And these signs will accompany those who believe: In My name they will drive out demons; they will speak in new tongues; they will pick up snakes with their hands, and if they drink any deadly poison, it will not harm them; they will lay their hands on the sick, and they will be made well.”",
+      "checked": false
+    }
+  ]
+}

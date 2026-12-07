@@ -1,0 +1,43 @@
+{
+  "book": "psalms",
+  "chapter": 89,
+  "quotes": [
+    {
+      "id": "q1",
+      "from": [2, 17],
+      "to": [2, 103],
+      "text": "“Loving devotion is built up forever; in the heavens You establish Your faithfulness.”",
+      "checked": false
+    },
+    {
+      "id": "q2",
+      "from": [3, 10],
+      "to": [4, 88],
+      "text": "“I have made a covenant with My chosen one, I have sworn to David My servant: ‘I will establish your offspring forever and build up your throne for all generations.’”",
+      "checked": false
+    },
+    {
+      "id": "q3",
+      "from": [4, 0],
+      "to": [4, 87],
+      "text": "‘I will establish your offspring forever and build up your throne for all generations.’",
+      "checked": false,
+      "within": "q2"
+    },
+    {
+      "id": "q4",
+      "from": [19, 57],
+      "to": [37, 67],
+      "text": "“I have bestowed help on a warrior; I have exalted one chosen from the people. I have found My servant David; with My sacred oil I have anointed him. My hand will sustain him; surely My arm will strengthen him. No enemy will exact tribute; no wicked man will oppress him. I will crush his foes before him and strike down those who hate him. My faithfulness and loving devotion will be with him, and through My name his horn will be exalted. I will set his hand over the sea, and his right hand upon the rivers. He will call to Me, ‘You are my Father, my God, the Rock of my salvation.’ I will indeed appoint him as My firstborn, the highest of the kings of the earth. I will forever preserve My loving devotion for him, and My covenant with him will stand fast. I will establish his line forever, his throne as long as the heavens endure. If his sons forsake My law and do not walk in My judgments, if they violate My statutes and fail to keep My commandments, I will attend to their transgression with the rod, and to their iniquity with stripes. But I will not withdraw My loving devotion from him, nor ever betray My faithfulness. I will not violate My covenant or alter the utterance of My lips. Once and for all I have sworn by My holiness—I will not lie to David— his offspring shall endure forever, and his throne before Me like the sun, like the moon, established forever, a faithful witness in the sky.”",
+      "checked": false
+    },
+    {
+      "id": "q5",
+      "from": [26, 20],
+      "to": [26, 74],
+      "text": "‘You are my Father, my God, the Rock of my salvation.’",
+      "checked": false,
+      "within": "q4"
+    }
+  ]
+}

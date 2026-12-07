@@ -1,0 +1,326 @@
+{
+  "book": "mark",
+  "chapter": 10,
+  "quotes": [
+    {
+      "id": "q1",
+      "from": [2, 33],
+      "to": [2, 78],
+      "text": "“Is it lawful for a man to divorce his wife?”",
+      "checked": false
+    },
+    {
+      "id": "q2",
+      "from": [3, 0],
+      "to": [3, 29],
+      "text": "“What did Moses command you?”",
+      "checked": false
+    },
+    {
+      "id": "q3",
+      "from": [4, 15],
+      "to": [4, 100],
+      "text": "“Moses permitted a man to write his wife a certificate of divorce and send her away.”",
+      "checked": false
+    },
+    {
+      "id": "q4",
+      "from": [5, 21],
+      "to": [9, 62],
+      "text": "“Moses wrote this commandment for you because of your hardness of heart. However, from the beginning of creation, ‘God made them male and female.’ ‘For this reason a man will leave his father and mother and be united to his wife, and the two will become one flesh.’ So they are no longer two, but one flesh. Therefore what God has joined together, let man not separate.”",
+      "checked": false,
+      "who": "jesus"
+    },
+    {
+      "id": "q5",
+      "from": [6, 41],
+      "to": [6, 73],
+      "text": "‘God made them male and female.’",
+      "checked": false,
+      "within": "q4"
+    },
+    {
+      "id": "q6",
+      "from": [7, 0],
+      "to": [8, 35],
+      "text": "‘For this reason a man will leave his father and mother and be united to his wife, and the two will become one flesh.’",
+      "checked": false,
+      "within": "q4"
+    },
+    {
+      "id": "q7",
+      "from": [11, 17],
+      "to": [12, 83],
+      "text": "“Whoever divorces his wife and marries another woman commits adultery against her. And if a woman divorces her husband and marries another man, she commits adultery.”",
+      "checked": false
+    },
+    {
+      "id": "q8",
+      "from": [14, 57],
+      "to": [15, 106],
+      "text": "“Let the little children come to Me, and do not hinder them! For the kingdom of God belongs to such as these. Truly I tell you, anyone who does not receive the kingdom of God like a little child will never enter it.”",
+      "checked": false
+    },
+    {
+      "id": "q9",
+      "from": [17, 64],
+      "to": [17, 79],
+      "text": "“Good Teacher,”",
+      "checked": false
+    },
+    {
+      "id": "q10",
+      "from": [17, 90],
+      "to": [17, 131],
+      "text": "“what must I do to inherit eternal life?”",
+      "checked": false
+    },
+    {
+      "id": "q11",
+      "from": [18, 0],
+      "to": [18, 26],
+      "text": "“Why do you call Me good?”",
+      "checked": false,
+      "who": "jesus"
+    },
+    {
+      "id": "q12",
+      "from": [18, 42],
+      "to": [19, 160],
+      "text": "“No one is good except God alone. You know the commandments: ‘Do not murder, do not commit adultery, do not steal, do not bear false witness, do not cheat others, honor your father and mother.’”",
+      "checked": false,
+      "who": "jesus"
+    },
+    {
+      "id": "q13",
+      "from": [19, 27],
+      "to": [19, 159],
+      "text": "‘Do not murder, do not commit adultery, do not steal, do not bear false witness, do not cheat others, honor your father and mother.’",
+      "checked": false,
+      "within": "q12"
+    },
+    {
+      "id": "q14",
+      "from": [20, 0],
+      "to": [20, 10],
+      "text": "“Teacher,”",
+      "checked": false
+    },
+    {
+      "id": "q15",
+      "from": [20, 23],
+      "to": [20, 61],
+      "text": "“all these I have kept from my youth.”",
+      "checked": false
+    },
+    {
+      "id": "q16",
+      "from": [21, 49],
+      "to": [21, 189],
+      "text": "“There is one thing you lack: Go, sell everything you own and give to the poor, and you will have treasure in heaven. Then come, follow Me.”",
+      "checked": false
+    },
+    {
+      "id": "q17",
+      "from": [23, 52],
+      "to": [23, 110],
+      "text": "“How hard it is for the rich to enter the kingdom of God!”",
+      "checked": false
+    },
+    {
+      "id": "q18",
+      "from": [24, 74],
+      "to": [25, 110],
+      "text": "“Children, how hard it is to enter the kingdom of God! It is easier for a camel to pass through the eye of a needle than for a rich man to enter the kingdom of God.”",
+      "checked": false,
+      "who": "jesus"
+    },
+    {
+      "id": "q19",
+      "from": [26, 56],
+      "to": [26, 80],
+      "text": "“Who then can be saved?”",
+      "checked": false
+    },
+    {
+      "id": "q20",
+      "from": [27, 31],
+      "to": [27, 117],
+      "text": "“With man this is impossible, but not with God. For all things are possible with God.”",
+      "checked": false
+    },
+    {
+      "id": "q21",
+      "from": [28, 27],
+      "to": [28, 76],
+      "text": "“Look, we have left everything and followed You.”",
+      "checked": false
+    },
+    {
+      "id": "q22",
+      "from": [29, 0],
+      "to": [29, 19],
+      "text": "“Truly I tell you,”",
+      "checked": false,
+      "who": "jesus"
+    },
+    {
+      "id": "q23",
+      "from": [29, 35],
+      "to": [31, 65],
+      "text": "“no one who has left home or brothers or sisters or mother or father or children or fields for My sake and for the gospel will fail to receive a hundredfold in the present age—houses and brothers and sisters and mothers and children and fields, along with persecutions—and in the age to come, eternal life. But many who are first will be last, and the last will be first.”",
+      "checked": false,
+      "who": "jesus"
+    },
+    {
+      "id": "q24",
+      "from": [33, 0],
+      "to": [34, 102],
+      "text": "“Look, we are going up to Jerusalem, and the Son of Man will be delivered over to the chief priests and scribes. They will condemn Him to death and will deliver Him over to the Gentiles, who will mock Him and spit on Him and flog Him and kill Him. And after three days He will rise again.”",
+      "checked": false
+    },
+    {
+      "id": "q25",
+      "from": [35, 70],
+      "to": [35, 122],
+      "text": "“Teacher, we want You to do for us whatever we ask.”",
+      "checked": false
+    },
+    {
+      "id": "q26",
+      "from": [36, 0],
+      "to": [36, 36],
+      "text": "“What do you want Me to do for you?”",
+      "checked": false
+    },
+    {
+      "id": "q27",
+      "from": [37, 15],
+      "to": [37, 106],
+      "text": "“Grant that one of us may sit at Your right hand and the other at Your left in Your glory.”",
+      "checked": false
+    },
+    {
+      "id": "q28",
+      "from": [38, 0],
+      "to": [38, 38],
+      "text": "“You do not know what you are asking,”",
+      "checked": false,
+      "who": "jesus"
+    },
+    {
+      "id": "q29",
+      "from": [38, 54],
+      "to": [38, 139],
+      "text": "“Can you drink the cup I will drink, or be baptized with the baptism I will undergo?”",
+      "checked": false,
+      "who": "jesus"
+    },
+    {
+      "id": "q30",
+      "from": [39, 0],
+      "to": [39, 9],
+      "text": "“We can,”",
+      "checked": false
+    },
+    {
+      "id": "q31",
+      "from": [39, 33],
+      "to": [39, 71],
+      "text": "“You will drink the cup that I drink,”",
+      "checked": false,
+      "who": "jesus"
+    },
+    {
+      "id": "q32",
+      "from": [39, 84],
+      "to": [40, 115],
+      "text": "“and you will be baptized with the baptism that I undergo. But to sit at My right or left is not Mine to grant. These seats belong to those for whom they have been prepared.”",
+      "checked": false,
+      "who": "jesus"
+    },
+    {
+      "id": "q33",
+      "from": [42, 40],
+      "to": [45, 108],
+      "text": "“You know that those regarded as rulers of the Gentiles lord it over them, and their superiors exercise authority over them. But it shall not be this way among you. Instead, whoever wants to become great among you must be your servant, and whoever wants to be first must be the slave of all. For even the Son of Man did not come to be served, but to serve, and to give His life as a ransom for many.”",
+      "checked": false,
+      "who": "jesus"
+    },
+    {
+      "id": "q34",
+      "from": [47, 66],
+      "to": [47, 106],
+      "text": "“Jesus, Son of David, have mercy on me!”",
+      "checked": false
+    },
+    {
+      "id": "q35",
+      "from": [48, 74],
+      "to": [48, 107],
+      "text": "“Son of David, have mercy on me!”",
+      "checked": false
+    },
+    {
+      "id": "q36",
+      "from": [49, 24],
+      "to": [49, 35],
+      "text": "“Call him.”",
+      "checked": false
+    },
+    {
+      "id": "q37",
+      "from": [49, 66],
+      "to": [49, 81],
+      "text": "“Take courage!”",
+      "checked": false
+    },
+    {
+      "id": "q38",
+      "from": [49, 93],
+      "to": [49, 125],
+      "text": "“Get up! He is calling for you.”",
+      "checked": false
+    },
+    {
+      "id": "q39",
+      "from": [51, 0],
+      "to": [51, 36],
+      "text": "“What do you want Me to do for you?”",
+      "checked": false,
+      "who": "jesus"
+    },
+    {
+      "id": "q40",
+      "from": [51, 50],
+      "to": [51, 60],
+      "text": "“Rabboni,”",
+      "checked": false,
+      "who": "jesus"
+    },
+    {
+      "id": "q41",
+      "from": [51, 81],
+      "to": [51, 100],
+      "text": "“let me see again.”",
+      "checked": false,
+      "who": "jesus"
+    },
+    {
+      "id": "q42",
+      "from": [52, 0],
+      "to": [52, 5],
+      "text": "“Go,”",
+      "checked": false,
+      "who": "jesus"
+    },
+    {
+      "id": "q43",
+      "from": [52, 18],
+      "to": [52, 46],
+      "text": "“your faith has healed you.”",
+      "checked": false,
+      "who": "jesus"
+    }
+  ]
+}

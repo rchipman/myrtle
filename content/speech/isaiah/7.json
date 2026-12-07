@@ -1,0 +1,53 @@
+{
+  "book": "isaiah",
+  "chapter": 7,
+  "quotes": [
+    {
+      "id": "q1",
+      "from": [3, 30],
+      "to": [9, 153],
+      "text": "“Go out with your son Shear-jashub to meet Ahaz at the end of the aqueduct that feeds the upper pool, on the road to the Launderer’s Field, and say to him: Calm down and be quiet. Do not be afraid or disheartened over these two smoldering stubs of firewood—over the fierce anger of Rezin and Aram and of the son of Remaliah. For Aram, along with Ephraim and the son of Remaliah, has plotted your ruin, saying: ‘Let us invade Judah, terrorize it, and divide it among ourselves. Then we can install the son of Tabeal over it as king.’ But this is what the Lord GOD says: ‘It will not arise; it will not happen. For the head of Aram is Damascus, and the head of Damascus is Rezin. Within sixty-five years Ephraim will be shattered as a people. The head of Ephraim is Samaria, and the head of Samaria is the son of Remaliah. If you do not stand firm in your faith, then you will not stand at all.’”",
+      "checked": false,
+      "who": "lord"
+    },
+    {
+      "id": "q2",
+      "from": [6, 0],
+      "to": [6, 122],
+      "text": "‘Let us invade Judah, terrorize it, and divide it among ourselves. Then we can install the son of Tabeal over it as king.’",
+      "checked": false,
+      "within": "q1"
+    },
+    {
+      "id": "q3",
+      "from": [7, 36],
+      "to": [9, 152],
+      "text": "‘It will not arise; it will not happen. For the head of Aram is Damascus, and the head of Damascus is Rezin. Within sixty-five years Ephraim will be shattered as a people. The head of Ephraim is Samaria, and the head of Samaria is the son of Remaliah. If you do not stand firm in your faith, then you will not stand at all.’",
+      "checked": false,
+      "within": "q1"
+    },
+    {
+      "id": "q4",
+      "from": [11, 0],
+      "to": [11, 99],
+      "text": "“Ask for a sign from the LORD your God, whether from the depths of Sheol or the heights of heaven.”",
+      "checked": false,
+      "who": "lord"
+    },
+    {
+      "id": "q5",
+      "from": [12, 18],
+      "to": [12, 61],
+      "text": "“I will not ask; I will not test the LORD.”",
+      "checked": false,
+      "who": "ahaz"
+    },
+    {
+      "id": "q6",
+      "from": [13, 18],
+      "to": [17, 174],
+      "text": "“Hear now, O house of David! Is it not enough to try the patience of men? Will you try the patience of my God as well? Therefore the Lord Himself will give you a sign: Behold, the virgin will be with child and give birth to a son, and will call Him Immanuel. By the time He knows enough to reject evil and choose good, He will be eating curds and honey. For before the boy knows enough to reject evil and choose good, the land of the two kings you dread will be laid waste. The LORD will bring on you and on your people and on the house of your father a time unlike any since the day Ephraim separated from Judah—He will bring the king of Assyria.”",
+      "checked": false
+    }
+  ]
+}

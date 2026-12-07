@@ -1,0 +1,70 @@
+{
+  "book": "isaiah",
+  "chapter": 6,
+  "quotes": [
+    {
+      "id": "q1",
+      "from": [3, 42],
+      "to": [3, 118],
+      "text": "“Holy, holy, holy is the LORD of Hosts; all the earth is full of His glory.”",
+      "checked": false
+    },
+    {
+      "id": "q2",
+      "from": [5, 13],
+      "to": [5, 169],
+      "text": "“Woe is me, for I am ruined, because I am a man of unclean lips dwelling among a people of unclean lips; for my eyes have seen the King, the LORD of Hosts.”",
+      "checked": false
+    },
+    {
+      "id": "q3",
+      "from": [7, 42],
+      "to": [7, 133],
+      "text": "“Now that this has touched your lips, your iniquity is removed and your sin is atoned for.”",
+      "checked": false
+    },
+    {
+      "id": "q4",
+      "from": [8, 43],
+      "to": [8, 83],
+      "text": "“Whom shall I send? Who will go for Us?”",
+      "checked": false
+    },
+    {
+      "id": "q5",
+      "from": [8, 96],
+      "to": [8, 117],
+      "text": "“Here am I. Send me!”",
+      "checked": false
+    },
+    {
+      "id": "q6",
+      "from": [9, 16],
+      "to": [10, 200],
+      "text": "“Go and tell this people, ‘Be ever hearing, but never understanding; be ever seeing, but never perceiving.’ Make the hearts of this people calloused; deafen their ears and close their eyes. Otherwise they might see with their eyes, hear with their ears, understand with their hearts, and turn and be healed.”",
+      "checked": false
+    },
+    {
+      "id": "q7",
+      "from": [9, 42],
+      "to": [9, 123],
+      "text": "‘Be ever hearing, but never understanding; be ever seeing, but never perceiving.’",
+      "checked": false,
+      "within": "q6"
+    },
+    {
+      "id": "q8",
+      "from": [11, 14],
+      "to": [11, 33],
+      "text": "“How long, O Lord?”",
+      "checked": false
+    },
+    {
+      "id": "q9",
+      "from": [11, 50],
+      "to": [13, 162],
+      "text": "“Until the cities lie ruined and without inhabitant, until the houses are left unoccupied and the land is desolate and ravaged, until the LORD has driven men far away and the land is utterly forsaken. And though a tenth remains in the land, it will be burned again. As the terebinth and oak leave stumps when felled, so the holy seed will be a stump in the land.”",
+      "checked": false
+    }
+  ]
+}

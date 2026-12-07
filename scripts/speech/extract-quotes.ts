@@ -146,7 +146,11 @@ function extract(ch: number, verses: Verse[]): TaggedQuote[] {
     }
     last = verse;
   }
-  if (open.length) console.warn(`  ${info.name} ${ch}: a quote never closes`);
+  // a speech that runs on into the next chapter (the Law, the Upper Room)
+  for (const q of open.splice(0)) {
+    q.to = last ? [last.v, (last.text ?? "").length] : q.to;
+    q.open = true;
+  }
   return out;
 }
 

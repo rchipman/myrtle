@@ -1,0 +1,126 @@
+{
+  "book": "2-samuel",
+  "chapter": 12,
+  "quotes": [
+    {
+      "id": "q1",
+      "from": [1, 66],
+      "to": [4, 211],
+      "text": "“There were two men in a certain city, one rich and the other poor. The rich man had a great number of sheep and cattle, but the poor man had nothing except one small ewe lamb that he had bought. He raised it, and it grew up with him and his children. It shared his food and drank from his cup; it slept in his arms and was like a daughter to him. Now a traveler came to the rich man, who refrained from taking one of his own sheep or cattle to prepare for the traveler who had come to him. Instead, he took the poor man’s lamb and prepared it for his guest.”",
+      "checked": false
+    },
+    {
+      "id": "q2",
+      "from": [5, 60],
+      "to": [6, 96],
+      "text": "“As surely as the LORD lives, the man who did this deserves to die! Because he has done this thing and has shown no pity, he must pay for the lamb four times over.”",
+      "checked": false
+    },
+    {
+      "id": "q3",
+      "from": [7, 27],
+      "to": [12, 89],
+      "text": "“You are that man! This is what the LORD, the God of Israel, says: ‘I anointed you king over Israel, and I delivered you from the hand of Saul. I gave your master’s house to you and your master’s wives into your arms. I gave you the house of Israel and Judah, and if that was not enough, I would have given you even more. Why then have you despised the command of the LORD by doing evil in His sight? You put Uriah the Hittite to the sword and took his wife as your own. You have slain him with the sword of the Ammonites. Now, therefore, the sword will never depart from your house, because you have despised Me and have taken the wife of Uriah the Hittite to be your own.’ This is what the LORD says: ‘I will raise up adversity against you from your own house. Before your very eyes I will take your wives and give them to another, and he will lie with them in broad daylight. You have acted in secret, but I will do this thing in broad daylight before all Israel.’”",
+      "checked": false,
+      "who": "nathan"
+    },
+    {
+      "id": "q4",
+      "from": [7, 94],
+      "to": [10, 151],
+      "text": "‘I anointed you king over Israel, and I delivered you from the hand of Saul. I gave your master’s house to you and your master’s wives into your arms. I gave you the house of Israel and Judah, and if that was not enough, I would have given you even more. Why then have you despised the command of the LORD by doing evil in His sight? You put Uriah the Hittite to the sword and took his wife as your own. You have slain him with the sword of the Ammonites. Now, therefore, the sword will never depart from your house, because you have despised Me and have taken the wife of Uriah the Hittite to be your own.’",
+      "checked": false,
+      "within": "q3"
+    },
+    {
+      "id": "q5",
+      "from": [11, 28],
+      "to": [12, 88],
+      "text": "‘I will raise up adversity against you from your own house. Before your very eyes I will take your wives and give them to another, and he will lie with them in broad daylight. You have acted in secret, but I will do this thing in broad daylight before all Israel.’",
+      "checked": false,
+      "within": "q3"
+    },
+    {
+      "id": "q6",
+      "from": [13, 27],
+      "to": [13, 60],
+      "text": "“I have sinned against the LORD.”",
+      "checked": false,
+      "who": "david"
+    },
+    {
+      "id": "q7",
+      "from": [13, 61],
+      "to": [13, 96],
+      "text": "“The LORD has taken away your sin,”",
+      "checked": false,
+      "who": "nathan"
+    },
+    {
+      "id": "q8",
+      "from": [13, 113],
+      "to": [14, 128],
+      "text": "“You will not die. Nevertheless, because by this deed you have shown utter contempt for the word of the LORD, the son born to you will surely die.”",
+      "checked": false,
+      "who": "nathan"
+    },
+    {
+      "id": "q9",
+      "from": [18, 120],
+      "to": [18, 270],
+      "text": "“Look, while the child was alive, we spoke to him, and he would not listen to us. So how can we tell him the child is dead? He may even harm himself.”",
+      "checked": false
+    },
+    {
+      "id": "q10",
+      "from": [19, 129],
+      "to": [19, 149],
+      "text": "“Is the child dead?”",
+      "checked": false
+    },
+    {
+      "id": "q11",
+      "from": [19, 150],
+      "to": [19, 163],
+      "text": "“He is dead,”",
+      "checked": false
+    },
+    {
+      "id": "q12",
+      "from": [21, 0],
+      "to": [21, 29],
+      "text": "“What is this you have done?”",
+      "checked": false
+    },
+    {
+      "id": "q13",
+      "from": [21, 50],
+      "to": [21, 137],
+      "text": "“While the child was alive, you fasted and wept, but when he died, you got up and ate.”",
+      "checked": false
+    },
+    {
+      "id": "q14",
+      "from": [22, 16],
+      "to": [23, 120],
+      "text": "“While the child was alive, I fasted and wept, for I said, ‘Who knows? The LORD may be gracious to me and let him live.’ But now that he is dead, why should I fast? Can I bring him back again? I will go to him, but he will not return to me.”",
+      "checked": false,
+      "who": "david"
+    },
+    {
+      "id": "q15",
+      "from": [22, 75],
+      "to": [22, 136],
+      "text": "‘Who knows? The LORD may be gracious to me and let him live.’",
+      "checked": false,
+      "within": "q14"
+    },
+    {
+      "id": "q16",
+      "from": [27, 43],
+      "to": [28, 154],
+      "text": "“I have fought against Rabbah and have captured the water supply of the city. Now, therefore, assemble the rest of the troops, lay siege to the city, and capture it. Otherwise I will capture the city, and it will be named after me.”",
+      "checked": false
+    }
+  ]
+}

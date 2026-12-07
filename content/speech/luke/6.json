@@ -1,0 +1,83 @@
+{
+  "book": "luke",
+  "chapter": 6,
+  "quotes": [
+    {
+      "id": "q1",
+      "from": [2, 33],
+      "to": [2, 85],
+      "text": "“Why are you doing what is unlawful on the Sabbath?”",
+      "checked": false
+    },
+    {
+      "id": "q2",
+      "from": [3, 15],
+      "to": [4, 139],
+      "text": "“Have you not read what David did when he and his companions were hungry? He entered the house of God, took the consecrated bread and gave it to his companions, and ate what is lawful only for the priests to eat.”",
+      "checked": false,
+      "who": "jesus"
+    },
+    {
+      "id": "q3",
+      "from": [5, 21],
+      "to": [5, 61],
+      "text": "“The Son of Man is Lord of the Sabbath.”",
+      "checked": false,
+      "who": "jesus"
+    },
+    {
+      "id": "q4",
+      "from": [8, 74],
+      "to": [8, 102],
+      "text": "“Get up and stand among us.”",
+      "checked": false
+    },
+    {
+      "id": "q5",
+      "from": [9, 25],
+      "to": [9, 126],
+      "text": "“I ask you, which is lawful on the Sabbath: to do good or to do evil, to save life or to destroy it?”",
+      "checked": false,
+      "who": "jesus"
+    },
+    {
+      "id": "q6",
+      "from": [10, 61],
+      "to": [10, 85],
+      "text": "“Stretch out your hand.”",
+      "checked": false
+    },
+    {
+      "id": "q7",
+      "from": [20, 41],
+      "to": [38, 192],
+      "text": "“Blessed are you who are poor, for yours is the kingdom of God. Blessed are you who hunger now, for you will be filled. Blessed are you who weep now, for you will laugh. Blessed are you when people hate you, and when they exclude you and insult you and reject your name as evil because of the Son of Man. Rejoice in that day and leap for joy, because great is your reward in heaven. For their fathers treated the prophets in the same way. But woe to you who are rich, for you have already received your comfort. Woe to you who are well fed now, for you will hunger. Woe to you who laugh now, for you will mourn and weep. Woe to you when all men speak well of you, for their fathers treated the false prophets in the same way. But to those of you who will listen, I say: Love your enemies, do good to those who hate you, bless those who curse you, pray for those who mistreat you. If someone strikes you on one cheek, turn to him the other also. And if someone takes your cloak, do not withhold your tunic as well. Give to everyone who asks you, and if anyone takes what is yours, do not demand it back. Do to others as you would have them do to you. If you love those who love you, what credit is that to you? Even sinners love those who love them. If you do good to those who do good to you, what credit is that to you? Even sinners do the same. And if you lend to those from whom you expect repayment, what credit is that to you? Even sinners lend to sinners, expecting to be repaid in full. But love your enemies, do good to them, and lend to them, expecting nothing in return. Then your reward will be great, and you will be sons of the Most High; for He is kind to the ungrateful and wicked. Be merciful, just as your Father is merciful. Do not judge, and you will not be judged. Do not condemn, and you will not be condemned. Forgive, and you will be forgiven. Give, and it will be given to you. A good measure, pressed down, shaken together, and running over will be poured into your lap. For with the measure you use, it will be measured back to you.”",
+      "checked": false,
+      "who": "jesus"
+    },
+    {
+      "id": "q8",
+      "from": [39, 32],
+      "to": [49, 217],
+      "text": "“Can a blind man lead a blind man? Will they not both fall into a pit? A disciple is not above his teacher, but everyone who is fully trained will be like his teacher. Why do you look at the speck in your brother’s eye but fail to notice the beam in your own eye? How can you say, ‘Brother, let me take the speck out of your eye,’ while you yourself fail to see the beam in your own eye? You hypocrite! First take the beam out of your own eye, and then you will see clearly to remove the speck from your brother’s eye. No good tree bears bad fruit, nor does a bad tree bear good fruit. For each tree is known by its own fruit. Indeed, figs are not gathered from thornbushes, nor grapes from brambles. The good man brings good things out of the good treasure of his heart, and the evil man brings evil things out of the evil treasure of his heart. For out of the overflow of the heart the mouth speaks. Why do you call Me ‘Lord, Lord,’ but do not do what I say? I will show you what he is like who comes to Me and hears My words and acts on them: He is like a man building a house, who dug down deep and laid his foundation on the rock. When the flood came, the torrent crashed against that house but could not shake it, because it was well built. But the one who hears My words and does not act on them is like a man who built his house on ground without a foundation. The torrent crashed against that house, and immediately it fell—and great was its destruction!”",
+      "checked": false,
+      "who": "jesus"
+    },
+    {
+      "id": "q9",
+      "from": [42, 17],
+      "to": [42, 66],
+      "text": "‘Brother, let me take the speck out of your eye,’",
+      "checked": false,
+      "within": "q8"
+    },
+    {
+      "id": "q10",
+      "from": [46, 19],
+      "to": [46, 32],
+      "text": "‘Lord, Lord,’",
+      "checked": false,
+      "within": "q8"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "book": "isaiah",
+  "chapter": 10,
+  "quotes": [
+    {
+      "id": "q1",
+      "from": [8, 0],
+      "to": [8, 34],
+      "text": "“Are not all my commanders kings?”",
+      "checked": false
+    },
+    {
+      "id": "q2",
+      "from": [9, 0],
+      "to": [11, 92],
+      "text": "“Is not Calno like Carchemish? Is not Hamath like Arpad? Is not Samaria like Damascus? As my hand seized the idolatrous kingdoms whose images surpassed those of Jerusalem and Samaria, and as I have done to Samaria and its idols, will I not also do to Jerusalem and her idols?”",
+      "checked": false
+    },
+    {
+      "id": "q3",
+      "from": [12, 91],
+      "to": [14, 175],
+      "text": "“I will punish the king of Assyria for the fruit of his arrogant heart and the proud look in his eyes. For he says: ‘By the strength of my hand I have done this, and by my wisdom, for I am clever. I have removed the boundaries of nations and plundered their treasures; like a mighty one I subdued their rulers. My hand reached as into a nest to seize the wealth of the nations. Like one gathering abandoned eggs, I gathered all the earth. No wing fluttered, no beak opened or chirped.’”",
+      "checked": false
+    },
+    {
+      "id": "q4",
+      "from": [13, 13],
+      "to": [14, 174],
+      "text": "‘By the strength of my hand I have done this, and by my wisdom, for I am clever. I have removed the boundaries of nations and plundered their treasures; like a mighty one I subdued their rulers. My hand reached as into a nest to seize the wealth of the nations. Like one gathering abandoned eggs, I gathered all the earth. No wing fluttered, no beak opened or chirped.’",
+      "checked": false,
+      "within": "q3"
+    },
+    {
+      "id": "q5",
+      "from": [24, 51],
+      "to": [25, 106],
+      "text": "“O My people who dwell in Zion, do not fear Assyria, who strikes you with a rod and lifts his staff against you as the Egyptians did. For in just a little while My fury against you will subside, and My anger will turn to their destruction.”",
+      "checked": false
+    },
+    {
+      "id": "q6",
+      "from": [29, 31],
+      "to": [29, 65],
+      "text": "“We will spend the night at Geba.”",
+      "checked": false
+    }
+  ]
+}

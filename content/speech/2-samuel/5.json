@@ -1,0 +1,87 @@
+{
+  "book": "2-samuel",
+  "chapter": 5,
+  "quotes": [
+    {
+      "id": "q1",
+      "from": [1, 64],
+      "to": [2, 205],
+      "text": "“Here we are, your own flesh and blood. Even in times past, while Saul was king over us, you were the one who led Israel out and brought them back. And to you the LORD said, ‘You will shepherd My people Israel, and you will be ruler over them.’”",
+      "checked": false
+    },
+    {
+      "id": "q2",
+      "from": [2, 134],
+      "to": [2, 204],
+      "text": "‘You will shepherd My people Israel, and you will be ruler over them.’",
+      "checked": false,
+      "within": "q1"
+    },
+    {
+      "id": "q3",
+      "from": [6, 121],
+      "to": [6, 189],
+      "text": "“You will never get in here. Even the blind and lame can repel you.”",
+      "checked": false,
+      "who": "jebusites"
+    },
+    {
+      "id": "q4",
+      "from": [6, 208],
+      "to": [6, 235],
+      "text": "“David cannot get in here.”",
+      "checked": false
+    },
+    {
+      "id": "q5",
+      "from": [8, 21],
+      "to": [8, 132],
+      "text": "“Whoever attacks the Jebusites must use the water shaft to reach the lame and blind who are despised by David.”",
+      "checked": false
+    },
+    {
+      "id": "q6",
+      "from": [8, 157],
+      "to": [8, 210],
+      "text": "“The blind and the lame will never enter the palace.”",
+      "checked": false
+    },
+    {
+      "id": "q7",
+      "from": [19, 31],
+      "to": [19, 108],
+      "text": "“Should I go up against the Philistines? Will You deliver them into my hand?”",
+      "checked": false
+    },
+    {
+      "id": "q8",
+      "from": [19, 109],
+      "to": [19, 117],
+      "text": "“Go up,”",
+      "checked": false,
+      "who": "lord"
+    },
+    {
+      "id": "q9",
+      "from": [19, 136],
+      "to": [19, 195],
+      "text": "“for I will surely deliver the Philistines into your hand.”",
+      "checked": false,
+      "who": "lord"
+    },
+    {
+      "id": "q10",
+      "from": [20, 75],
+      "to": [20, 152],
+      "text": "“Like a bursting flood, the LORD has burst out against my enemies before me.”",
+      "checked": false
+    },
+    {
+      "id": "q11",
+      "from": [23, 45],
+      "to": [24, 189],
+      "text": "“Do not march straight up, but circle around behind them and attack them in front of the balsam trees. As soon as you hear the sound of marching in the tops of the balsam trees, move quickly, because this will mean that the LORD has gone out before you to strike the camp of the Philistines.”",
+      "checked": false
+    }
+  ]
+}

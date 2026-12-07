@@ -1,0 +1,132 @@
+{
+  "book": "jeremiah",
+  "chapter": 5,
+  "quotes": [
+    {
+      "id": "q1",
+      "from": [1, 0],
+      "to": [2, 77],
+      "text": "“Go up and down the streets of Jerusalem. Look now and take note; search her squares. If you can find a single person, anyone who acts justly, anyone who seeks the truth, then I will forgive the city. Although they say, ‘As surely as the LORD lives,’ they are swearing falsely.”",
+      "checked": false
+    },
+    {
+      "id": "q2",
+      "from": [2, 19],
+      "to": [2, 49],
+      "text": "‘As surely as the LORD lives,’",
+      "checked": false,
+      "within": "q1"
+    },
+    {
+      "id": "q3",
+      "from": [4, 13],
+      "to": [5, 109],
+      "text": "“They are only the poor; they have played the fool, for they do not know the way of the LORD, the justice of their God. I will go to the powerful and speak to them. Surely they know the way of the LORD, the justice of their God.”",
+      "checked": false
+    },
+    {
+      "id": "q4",
+      "from": [7, 0],
+      "to": [9, 43],
+      "text": "“Why should I forgive you? Your children have forsaken Me and sworn by gods that are not gods. I satisfied their needs, yet they committed adultery and assembled at the houses of prostitutes. They are well-fed, lusty stallions, each neighing after his neighbor’s wife. Should I not punish them for these things?”",
+      "checked": false,
+      "who": "lord"
+    },
+    {
+      "id": "q5",
+      "from": [9, 63],
+      "to": [11, 83],
+      "text": "“Should I not avenge Myself on such a nation as this? Go up through her vineyards and ravage them, but do not finish them off. Strip off her branches, for they do not belong to the LORD. For the house of Israel and the house of Judah have been utterly unfaithful to Me,”",
+      "checked": false,
+      "who": "lord"
+    },
+    {
+      "id": "q6",
+      "from": [12, 40],
+      "to": [13, 98],
+      "text": "“He will not do anything; harm will not come to us; we will not see sword or famine. The prophets are but wind, for the word is not in them. So let their own predictions befall them.”",
+      "checked": false
+    },
+    {
+      "id": "q7",
+      "from": [14, 51],
+      "to": [15, 71],
+      "text": "“Because you have spoken this word, I will make My words a fire in your mouth and this people the wood it consumes. Behold, I am bringing a distant nation against you, O house of Israel,”",
+      "checked": false,
+      "who": "lord"
+    },
+    {
+      "id": "q8",
+      "from": [15, 91],
+      "to": [17, 241],
+      "text": "“It is an established nation, an ancient nation, a nation whose language you do not know and whose speech you do not understand. Their quivers are like open graves; they are all mighty men. They will devour your harvest and food; they will consume your sons and daughters; they will eat up your flocks and herds; they will feed on your vines and fig trees. With the sword they will destroy the fortified cities in which you trust.”",
+      "checked": false,
+      "who": "lord"
+    },
+    {
+      "id": "q9",
+      "from": [18, 0],
+      "to": [18, 25],
+      "text": "“Yet even in those days,”",
+      "checked": false,
+      "who": "lord"
+    },
+    {
+      "id": "q10",
+      "from": [18, 45],
+      "to": [19, 246],
+      "text": "“I will not make a full end of you. And when the people ask, ‘For what offense has the LORD our God done all these things to us?’ You are to tell them, ‘Just as you have forsaken Me and served foreign gods in your land, so will you serve foreigners in a land that is not your own.’”",
+      "checked": false,
+      "who": "lord"
+    },
+    {
+      "id": "q11",
+      "from": [19, 25],
+      "to": [19, 93],
+      "text": "‘For what offense has the LORD our God done all these things to us?’",
+      "checked": false,
+      "within": "q10"
+    },
+    {
+      "id": "q12",
+      "from": [19, 116],
+      "to": [19, 245],
+      "text": "‘Just as you have forsaken Me and served foreign gods in your land, so will you serve foreigners in a land that is not your own.’",
+      "checked": false,
+      "within": "q10"
+    },
+    {
+      "id": "q13",
+      "from": [21, 0],
+      "to": [22, 20],
+      "text": "“Hear this, O foolish and senseless people, who have eyes but do not see, who have ears but do not hear. Do you not fear Me?”",
+      "checked": false,
+      "who": "lord"
+    },
+    {
+      "id": "q14",
+      "from": [22, 40],
+      "to": [29, 43],
+      "text": "“Do you not tremble before Me, the One who set the sand as the boundary for the sea, an enduring barrier it cannot cross? The waves surge, but they cannot prevail. They roar but cannot cross it. But these people have stubborn and rebellious hearts. They have turned aside and gone away. They have not said in their hearts, ‘Let us fear the LORD our God, who gives the rains, both autumn and spring, in season, who keeps for us the appointed weeks of harvest.’ Your iniquities have diverted these from you; your sins have deprived you of My bounty. For among My people are wicked men; they watch like fowlers lying in wait; they set a trap to catch men. Like cages full of birds, so their houses are full of deceit. Therefore they have become powerful and rich. They have grown fat and sleek, and have excelled in the deeds of the wicked. They have not taken up the cause of the fatherless, that they might prosper; nor have they defended the rights of the needy. Should I not punish them for these things?”",
+      "checked": false,
+      "who": "lord"
+    },
+    {
+      "id": "q15",
+      "from": [24, 36],
+      "to": [24, 172],
+      "text": "‘Let us fear the LORD our God, who gives the rains, both autumn and spring, in season, who keeps for us the appointed weeks of harvest.’",
+      "checked": false,
+      "within": "q14"
+    },
+    {
+      "id": "q16",
+      "from": [29, 63],
+      "to": [31, 130],
+      "text": "“Should I not avenge Myself on such a nation as this? A horrible and shocking thing has happened in the land. The prophets prophesy falsely, and the priests rule by their own authority. My people love it so, but what will you do in the end?",
+      "checked": false,
+      "open": true,
+      "who": "lord"
+    }
+  ]
+}

@@ -1,0 +1,178 @@
+{
+  "book": "numbers",
+  "chapter": 23,
+  "quotes": [
+    {
+      "id": "q1",
+      "from": [1, 27],
+      "to": [1, 107],
+      "text": "“Build for me seven altars here, and prepare for me seven bulls and seven rams.”",
+      "checked": false,
+      "who": "balaam"
+    },
+    {
+      "id": "q2",
+      "from": [3, 0],
+      "to": [3, 51],
+      "text": "“Stay here by your burnt offering while I am gone,”",
+      "checked": false,
+      "who": "balaam"
+    },
+    {
+      "id": "q3",
+      "from": [3, 74],
+      "to": [3, 159],
+      "text": "“Perhaps the LORD will meet with me. And whatever He reveals to me, I will tell you.”",
+      "checked": false,
+      "who": "balaam"
+    },
+    {
+      "id": "q4",
+      "from": [4, 22],
+      "to": [4, 51],
+      "text": "“I have set up seven altars,”",
+      "checked": false,
+      "who": "balaam"
+    },
+    {
+      "id": "q5",
+      "from": [4, 65],
+      "to": [4, 117],
+      "text": "“and on each altar I have offered a bull and a ram.”",
+      "checked": false,
+      "who": "balaam"
+    },
+    {
+      "id": "q6",
+      "from": [5, 55],
+      "to": [5, 99],
+      "text": "“Return to Balak and give him this message.”",
+      "checked": false
+    },
+    {
+      "id": "q7",
+      "from": [7, 40],
+      "to": [10, 133],
+      "text": "“Balak brought me from Aram, the king of Moab from the mountains of the east. ‘Come,’ he said, ‘put a curse on Jacob for me; come and denounce Israel!’ How can I curse those whom God has not cursed? How can I denounce those whom the LORD has not denounced? For I see them from atop the rocky cliffs, and I watch them from the hills. Behold, a people dwelling apart, not reckoning themselves among the nations. Who can count the dust of Jacob or number even a fourth of Israel? Let me die the death of the righteous; let my end be like theirs!”",
+      "checked": false
+    },
+    {
+      "id": "q8",
+      "from": [7, 118],
+      "to": [7, 125],
+      "text": "‘Come,’",
+      "checked": false,
+      "within": "q7"
+    },
+    {
+      "id": "q9",
+      "from": [7, 135],
+      "to": [7, 191],
+      "text": "‘put a curse on Jacob for me; come and denounce Israel!’",
+      "checked": false,
+      "within": "q7"
+    },
+    {
+      "id": "q10",
+      "from": [11, 27],
+      "to": [11, 134],
+      "text": "“What have you done to me? I brought you here to curse my enemies, and behold, you have only blessed them!”",
+      "checked": false,
+      "who": "balak"
+    },
+    {
+      "id": "q11",
+      "from": [12, 20],
+      "to": [12, 80],
+      "text": "“Should I not speak exactly what the LORD puts in my mouth?”",
+      "checked": false,
+      "who": "balaam"
+    },
+    {
+      "id": "q12",
+      "from": [13, 24],
+      "to": [13, 184],
+      "text": "“Please come with me to another place where you can see them. You will only see the outskirts of their camp—not all of them. And from there, curse them for me.”",
+      "checked": false,
+      "who": "balak"
+    },
+    {
+      "id": "q13",
+      "from": [15, 22],
+      "to": [15, 94],
+      "text": "“Stay here beside your burnt offering while I meet the LORD over there.”",
+      "checked": false,
+      "who": "balaam"
+    },
+    {
+      "id": "q14",
+      "from": [16, 69],
+      "to": [16, 113],
+      "text": "“Return to Balak and speak what I tell you.”",
+      "checked": false
+    },
+    {
+      "id": "q15",
+      "from": [17, 96],
+      "to": [17, 120],
+      "text": "“What did the LORD say?”",
+      "checked": false,
+      "who": "balak"
+    },
+    {
+      "id": "q16",
+      "from": [18, 41],
+      "to": [24, 150],
+      "text": "“Arise, O Balak, and listen; give ear to me, O son of Zippor. God is not a man, that He should lie, or a son of man, that He should change His mind. Does He speak and not act? Does He promise and not fulfill? I have indeed received a command to bless; He has blessed, and I cannot change it. He considers no disaster for Jacob; He sees no trouble for Israel. The LORD their God is with them, and the shout of the King is among them. God brought them out of Egypt with strength like a wild ox. For there is no spell against Jacob and no divination against Israel. It will now be said of Jacob and Israel, ‘What great things God has done!’ Behold, the people rise like a lioness; they rouse themselves like a lion, not resting until they devour their prey and drink the blood of the slain.”",
+      "checked": false
+    },
+    {
+      "id": "q17",
+      "from": [23, 111],
+      "to": [23, 144],
+      "text": "‘What great things God has done!’",
+      "checked": false,
+      "within": "q16"
+    },
+    {
+      "id": "q18",
+      "from": [25, 26],
+      "to": [25, 81],
+      "text": "“Then neither curse them at all nor bless them at all!”",
+      "checked": false,
+      "who": "balak"
+    },
+    {
+      "id": "q19",
+      "from": [26, 20],
+      "to": [26, 80],
+      "text": "“Did I not tell you that whatever the LORD says, I must do?”",
+      "checked": false,
+      "who": "balaam"
+    },
+    {
+      "id": "q20",
+      "from": [27, 0],
+      "to": [27, 14],
+      "text": "“Please come,”",
+      "checked": false,
+      "who": "balak"
+    },
+    {
+      "id": "q21",
+      "from": [27, 27],
+      "to": [27, 128],
+      "text": "“I will take you to another place. Perhaps it will please God that you curse them for me from there.”",
+      "checked": false,
+      "who": "balak"
+    },
+    {
+      "id": "q22",
+      "from": [29, 18],
+      "to": [29, 98],
+      "text": "“Build for me seven altars here, and prepare for me seven bulls and seven rams.”",
+      "checked": false,
+      "who": "balaam"
+    }
+  ]
+}

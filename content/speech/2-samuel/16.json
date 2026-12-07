@@ -1,0 +1,168 @@
+{
+  "book": "2-samuel",
+  "chapter": 16,
+  "quotes": [
+    {
+      "id": "q1",
+      "from": [2, 0],
+      "to": [2, 24],
+      "text": "“Why do you have these?”",
+      "checked": false
+    },
+    {
+      "id": "q2",
+      "from": [2, 55],
+      "to": [2, 236],
+      "text": "“The donkeys are for the king’s household to ride, the bread and summer fruit are for the young men to eat, and the wine is to refresh those who become exhausted in the wilderness.”",
+      "checked": false,
+      "who": "ziba"
+    },
+    {
+      "id": "q3",
+      "from": [3, 0],
+      "to": [3, 34],
+      "text": "“Where is your master’s grandson?”",
+      "checked": false
+    },
+    {
+      "id": "q4",
+      "from": [3, 70],
+      "to": [3, 203],
+      "text": "“Indeed, he is staying in Jerusalem, for he has said, ‘Today, the house of Israel will restore to me the kingdom of my grandfather.’”",
+      "checked": false,
+      "who": "ziba"
+    },
+    {
+      "id": "q5",
+      "from": [3, 124],
+      "to": [3, 202],
+      "text": "‘Today, the house of Israel will restore to me the kingdom of my grandfather.’",
+      "checked": false,
+      "within": "q4"
+    },
+    {
+      "id": "q6",
+      "from": [4, 26],
+      "to": [4, 74],
+      "text": "“All that belongs to Mephibosheth is now yours!”",
+      "checked": false
+    },
+    {
+      "id": "q7",
+      "from": [4, 75],
+      "to": [4, 101],
+      "text": "“I humbly bow before you,”",
+      "checked": false,
+      "who": "ziba"
+    },
+    {
+      "id": "q8",
+      "from": [4, 113],
+      "to": [4, 163],
+      "text": "“May I find favor in your eyes, my lord the king!”",
+      "checked": false,
+      "who": "ziba"
+    },
+    {
+      "id": "q9",
+      "from": [7, 38],
+      "to": [8, 237],
+      "text": "“Get out, get out, you worthless man of bloodshed! The LORD has paid you back for all the blood of the house of Saul, in whose place you have reigned, and the LORD has delivered the kingdom into the hand of your son Absalom. See, you have come to ruin because you are a man of bloodshed!”",
+      "checked": false,
+      "who": "shimei"
+    },
+    {
+      "id": "q10",
+      "from": [9, 46],
+      "to": [9, 133],
+      "text": "“Why should this dead dog curse my lord the king? Let me go over and cut off his head!”",
+      "checked": false
+    },
+    {
+      "id": "q11",
+      "from": [10, 22],
+      "to": [10, 164],
+      "text": "“What have I to do with you, O sons of Zeruiah? If he curses me because the LORD told him, ‘Curse David,’ who can ask, ‘Why did you do this?’”",
+      "checked": false
+    },
+    {
+      "id": "q12",
+      "from": [10, 113],
+      "to": [10, 127],
+      "text": "‘Curse David,’",
+      "checked": false,
+      "within": "q11"
+    },
+    {
+      "id": "q13",
+      "from": [10, 141],
+      "to": [10, 163],
+      "text": "‘Why did you do this?’",
+      "checked": false,
+      "within": "q11"
+    },
+    {
+      "id": "q14",
+      "from": [11, 52],
+      "to": [12, 96],
+      "text": "“Behold, my own son, my own flesh and blood, seeks my life. How much more, then, this Benjamite! Leave him alone and let him curse me, for the LORD has told him so. Perhaps the LORD will see my affliction and repay me with good for the cursing I receive today.”",
+      "checked": false,
+      "who": "david"
+    },
+    {
+      "id": "q15",
+      "from": [16, 71],
+      "to": [16, 112],
+      "text": "“Long live the king! Long live the king!”",
+      "checked": false
+    },
+    {
+      "id": "q16",
+      "from": [17, 0],
+      "to": [17, 43],
+      "text": "“Is this the loyalty you show your friend?”",
+      "checked": false,
+      "who": "absalom"
+    },
+    {
+      "id": "q17",
+      "from": [17, 61],
+      "to": [17, 99],
+      "text": "“Why did you not go with your friend?”",
+      "checked": false,
+      "who": "absalom"
+    },
+    {
+      "id": "q18",
+      "from": [18, 0],
+      "to": [18, 13],
+      "text": "“Not at all,”",
+      "checked": false,
+      "who": "hushai"
+    },
+    {
+      "id": "q19",
+      "from": [18, 31],
+      "to": [19, 119],
+      "text": "“For the one chosen by the LORD, by this people, and by all the men of Israel—his I will be, and with him I will remain. Furthermore, whom should I serve if not his son? As I served in your father’s presence, so also I will serve in yours.”",
+      "checked": false,
+      "who": "hushai"
+    },
+    {
+      "id": "q20",
+      "from": [20, 33],
+      "to": [20, 70],
+      "text": "“Give me counsel. What should we do?”",
+      "checked": false,
+      "who": "absalom"
+    },
+    {
+      "id": "q21",
+      "from": [21, 20],
+      "to": [21, 232],
+      "text": "“Sleep with your father’s concubines, whom he has left to take care of the palace. When all Israel hears that you have become a stench to your father, then the hands of all who are with you will be strengthened.”",
+      "checked": false,
+      "who": "ahithophel"
+    }
+  ]
+}

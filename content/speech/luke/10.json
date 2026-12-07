@@ -1,0 +1,202 @@
+{
+  "book": "luke",
+  "chapter": 10,
+  "quotes": [
+    {
+      "id": "q1",
+      "from": [2, 18],
+      "to": [16, 122],
+      "text": "“The harvest is plentiful, but the workers are few. Ask the Lord of the harvest, therefore, to send out workers into His harvest. Go! I am sending you out like lambs among wolves. Carry no purse or bag or sandals. Do not greet anyone along the road. Whatever house you enter, begin by saying, ‘Peace to this house.’ If a man of peace is there, your peace will rest on him; if not, it will return to you. Stay at the same house, eating and drinking whatever you are offered. For the worker is worthy of his wages. Do not move around from house to house. If you enter a town and they welcome you, eat whatever is set before you. Heal the sick who are there and tell them, ‘The kingdom of God is near you.’ But if you enter a town and they do not welcome you, go into the streets and declare, ‘Even the dust of your town that clings to our feet, we wipe off as a testimony against you. Yet be sure of this: The kingdom of God is near.’ I tell you, it will be more bearable on that day for Sodom than for that town. Woe to you, Chorazin! Woe to you, Bethsaida! For if the miracles that were performed in you had been performed in Tyre and Sidon, they would have repented long ago, sitting in sackcloth and ashes. But it will be more bearable for Tyre and Sidon at the judgment than for you. And you, Capernaum, will you be lifted up to heaven? No, you will be brought down to Hades! Whoever listens to you listens to Me; whoever rejects you rejects Me; and whoever rejects Me rejects the One who sent Me.”",
+      "checked": false
+    },
+    {
+      "id": "q2",
+      "from": [5, 43],
+      "to": [5, 65],
+      "text": "‘Peace to this house.’",
+      "checked": false,
+      "within": "q1"
+    },
+    {
+      "id": "q3",
+      "from": [9, 43],
+      "to": [9, 76],
+      "text": "‘The kingdom of God is near you.’",
+      "checked": false,
+      "within": "q1"
+    },
+    {
+      "id": "q4",
+      "from": [11, 0],
+      "to": [11, 142],
+      "text": "‘Even the dust of your town that clings to our feet, we wipe off as a testimony against you. Yet be sure of this: The kingdom of God is near.’",
+      "checked": false,
+      "within": "q1"
+    },
+    {
+      "id": "q5",
+      "from": [17, 44],
+      "to": [17, 94],
+      "text": "“Lord, even the demons submit to us in Your name.”",
+      "checked": false
+    },
+    {
+      "id": "q6",
+      "from": [18, 17],
+      "to": [20, 112],
+      "text": "“I saw Satan fall like lightning from heaven. Behold, I have given you authority to tread on snakes and scorpions, and over all the power of the enemy. Nothing will harm you. Nevertheless, do not rejoice that the spirits submit to you, but rejoice that your names are written in heaven.”",
+      "checked": false
+    },
+    {
+      "id": "q7",
+      "from": [21, 61],
+      "to": [22, 197],
+      "text": "“I praise You, Father, Lord of heaven and earth, because You have hidden these things from the wise and learned, and revealed them to little children. Yes, Father, for this was well-pleasing in Your sight. All things have been entrusted to Me by My Father. No one knows who the Son is except the Father, and no one knows who the Father is except the Son and those to whom the Son chooses to reveal Him.”",
+      "checked": false
+    },
+    {
+      "id": "q8",
+      "from": [23, 55],
+      "to": [24, 139],
+      "text": "“Blessed are the eyes that see what you see. For I tell you that many prophets and kings desired to see what you see but did not see it, and to hear what you hear but did not hear it.”",
+      "checked": false
+    },
+    {
+      "id": "q9",
+      "from": [25, 51],
+      "to": [25, 61],
+      "text": "“Teacher,”",
+      "checked": false
+    },
+    {
+      "id": "q10",
+      "from": [25, 72],
+      "to": [25, 113],
+      "text": "“what must I do to inherit eternal life?”",
+      "checked": false
+    },
+    {
+      "id": "q11",
+      "from": [26, 0],
+      "to": [26, 29],
+      "text": "“What is written in the Law?”",
+      "checked": false,
+      "who": "jesus"
+    },
+    {
+      "id": "q12",
+      "from": [26, 45],
+      "to": [26, 66],
+      "text": "“How do you read it?”",
+      "checked": false,
+      "who": "jesus"
+    },
+    {
+      "id": "q13",
+      "from": [27, 13],
+      "to": [27, 170],
+      "text": "“‘Love the Lord your God with all your heart and with all your soul and with all your strength and with all your mind’ and ‘Love your neighbor as yourself.’”",
+      "checked": false
+    },
+    {
+      "id": "q14",
+      "from": [27, 14],
+      "to": [27, 131],
+      "text": "‘Love the Lord your God with all your heart and with all your soul and with all your strength and with all your mind’",
+      "checked": false,
+      "within": "q13"
+    },
+    {
+      "id": "q15",
+      "from": [27, 136],
+      "to": [27, 169],
+      "text": "‘Love your neighbor as yourself.’",
+      "checked": false,
+      "within": "q13"
+    },
+    {
+      "id": "q16",
+      "from": [28, 0],
+      "to": [28, 30],
+      "text": "“You have answered correctly,”",
+      "checked": false,
+      "who": "jesus"
+    },
+    {
+      "id": "q17",
+      "from": [28, 43],
+      "to": [28, 71],
+      "text": "“Do this and you will live.”",
+      "checked": false,
+      "who": "jesus"
+    },
+    {
+      "id": "q18",
+      "from": [29, 48],
+      "to": [29, 73],
+      "text": "“And who is my neighbor?”",
+      "checked": false
+    },
+    {
+      "id": "q19",
+      "from": [30, 38],
+      "to": [36, 96],
+      "text": "“A man was going down from Jerusalem to Jericho when he fell into the hands of robbers. They stripped him, beat him, and went away, leaving him half dead. Now by chance a priest was going down the same road, but when he saw him, he passed by on the other side. So too, when a Levite came to that spot and saw him, he passed by on the other side. But a Samaritan on a journey came upon him, and when he saw him, he had compassion. He went to him and bandaged his wounds, pouring on oil and wine. Then he put him on his own animal, brought him to an inn, and took care of him. The next day he took out two denarii and gave them to the innkeeper. ‘Take care of him,’ he said, ‘and on my return I will repay you for any additional expense.’ Which of these three do you think was a neighbor to the man who fell into the hands of robbers?”",
+      "checked": false
+    },
+    {
+      "id": "q20",
+      "from": [35, 69],
+      "to": [35, 88],
+      "text": "‘Take care of him,’",
+      "checked": false,
+      "within": "q19"
+    },
+    {
+      "id": "q21",
+      "from": [35, 98],
+      "to": [35, 161],
+      "text": "‘and on my return I will repay you for any additional expense.’",
+      "checked": false,
+      "within": "q19"
+    },
+    {
+      "id": "q22",
+      "from": [37, 0],
+      "to": [37, 31],
+      "text": "“The one who showed him mercy,”",
+      "checked": false
+    },
+    {
+      "id": "q23",
+      "from": [37, 84],
+      "to": [37, 105],
+      "text": "“Go and do likewise.”",
+      "checked": false,
+      "who": "jesus"
+    },
+    {
+      "id": "q24",
+      "from": [40, 90],
+      "to": [40, 177],
+      "text": "“Lord, do You not care that my sister has left me to serve alone? Tell her to help me!”",
+      "checked": false
+    },
+    {
+      "id": "q25",
+      "from": [41, 0],
+      "to": [41, 17],
+      "text": "“Martha, Martha,”",
+      "checked": false,
+      "who": "jesus"
+    },
+    {
+      "id": "q26",
+      "from": [41, 36],
+      "to": [42, 107],
+      "text": "“you are worried and upset about many things. But only one thing is necessary. Mary has chosen the good portion, and it will not be taken away from her.”",
+      "checked": false,
+      "who": "jesus"
+    }
+  ]
+}

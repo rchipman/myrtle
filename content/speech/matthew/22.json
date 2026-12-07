@@ -1,0 +1,219 @@
+{
+  "book": "matthew",
+  "chapter": 22,
+  "quotes": [
+    {
+      "id": "q1",
+      "from": [2, 0],
+      "to": [14, 41],
+      "text": "“The kingdom of heaven is like a king who prepared a wedding banquet for his son. He sent his servants to call those he had invited to the banquet, but they refused to come. Again, he sent other servants and said, ‘Tell those who have been invited that I have prepared my dinner. My oxen and fattened cattle have been killed, and everything is ready. Come to the wedding banquet.’ But they paid no attention and went away, one to his field, another to his business. The rest seized his servants, mistreated them, and killed them. The king was enraged, and he sent his troops to destroy those murderers and burn their city. Then he said to his servants, ‘The wedding banquet is ready, but those I invited were not worthy. Go therefore to the crossroads and invite to the banquet as many as you can find.’ So the servants went out into the streets and gathered everyone they could find, both evil and good, and the wedding hall was filled with guests. But when the king came in to see the guests, he spotted a man who was not dressed in wedding clothes. ‘Friend,’ he asked, ‘how did you get in here without wedding clothes?’ But the man was speechless. Then the king told the servants, ‘Tie him hand and foot, and throw him into the outer darkness, where there will be weeping and gnashing of teeth.’ For many are called, but few are chosen.”",
+      "checked": false,
+      "who": "jesus"
+    },
+    {
+      "id": "q2",
+      "from": [4, 40],
+      "to": [4, 206],
+      "text": "‘Tell those who have been invited that I have prepared my dinner. My oxen and fattened cattle have been killed, and everything is ready. Come to the wedding banquet.’",
+      "checked": false,
+      "within": "q1"
+    },
+    {
+      "id": "q3",
+      "from": [8, 30],
+      "to": [9, 82],
+      "text": "‘The wedding banquet is ready, but those I invited were not worthy. Go therefore to the crossroads and invite to the banquet as many as you can find.’",
+      "checked": false,
+      "within": "q1"
+    },
+    {
+      "id": "q4",
+      "from": [12, 0],
+      "to": [12, 9],
+      "text": "‘Friend,’",
+      "checked": false,
+      "within": "q1"
+    },
+    {
+      "id": "q5",
+      "from": [12, 20],
+      "to": [12, 70],
+      "text": "‘how did you get in here without wedding clothes?’",
+      "checked": false,
+      "within": "q1"
+    },
+    {
+      "id": "q6",
+      "from": [13, 33],
+      "to": [13, 147],
+      "text": "‘Tie him hand and foot, and throw him into the outer darkness, where there will be weeping and gnashing of teeth.’",
+      "checked": false,
+      "within": "q1"
+    },
+    {
+      "id": "q7",
+      "from": [16, 59],
+      "to": [16, 69],
+      "text": "“Teacher,”",
+      "checked": false
+    },
+    {
+      "id": "q8",
+      "from": [16, 81],
+      "to": [17, 71],
+      "text": "“we know that You are honest and that You teach the way of God in accordance with the truth. You seek favor from no one, because You pay no attention to external appearance. So tell us what You think: Is it lawful to pay taxes to Caesar or not?”",
+      "checked": false
+    },
+    {
+      "id": "q9",
+      "from": [18, 43],
+      "to": [19, 35],
+      "text": "“You hypocrites, why are you testing Me? Show Me the coin used for the tax.”",
+      "checked": false
+    },
+    {
+      "id": "q10",
+      "from": [20, 0],
+      "to": [20, 22],
+      "text": "“Whose image is this,”",
+      "checked": false
+    },
+    {
+      "id": "q11",
+      "from": [20, 33],
+      "to": [20, 57],
+      "text": "“and whose inscription?”",
+      "checked": false
+    },
+    {
+      "id": "q12",
+      "from": [21, 0],
+      "to": [21, 11],
+      "text": "“Caesar’s,”",
+      "checked": false
+    },
+    {
+      "id": "q13",
+      "from": [21, 47],
+      "to": [21, 107],
+      "text": "“Give to Caesar what is Caesar’s, and to God what is God’s.”",
+      "checked": false,
+      "who": "jesus"
+    },
+    {
+      "id": "q14",
+      "from": [24, 0],
+      "to": [24, 10],
+      "text": "“Teacher,”",
+      "checked": false
+    },
+    {
+      "id": "q15",
+      "from": [24, 22],
+      "to": [28, 101],
+      "text": "“Moses declared that if a man dies without having children, his brother is to marry the widow and raise up offspring for him. Now there were seven brothers among us. The first one married and died without having children. So he left his wife to his brother. The same thing happened to the second and third brothers, down to the seventh. And last of all, the woman died. In the resurrection, then, whose wife will she be of the seven? For all of them were married to her.”",
+      "checked": false
+    },
+    {
+      "id": "q16",
+      "from": [29, 16],
+      "to": [32, 117],
+      "text": "“You are mistaken because you do not know the Scriptures or the power of God. In the resurrection, people will neither marry nor be given in marriage. Instead, they will be like the angels in heaven. But concerning the resurrection of the dead, have you not read what God said to you: ‘I am the God of Abraham, the God of Isaac, and the God of Jacob’? He is not the God of the dead, but of the living.”",
+      "checked": false,
+      "who": "jesus"
+    },
+    {
+      "id": "q17",
+      "from": [32, 0],
+      "to": [32, 65],
+      "text": "‘I am the God of Abraham, the God of Isaac, and the God of Jacob’",
+      "checked": false,
+      "within": "q16"
+    },
+    {
+      "id": "q18",
+      "from": [36, 0],
+      "to": [36, 56],
+      "text": "“Teacher, which commandment is the greatest in the Law?”",
+      "checked": false
+    },
+    {
+      "id": "q19",
+      "from": [37, 16],
+      "to": [40, 61],
+      "text": "“‘Love the Lord your God with all your heart and with all your soul and with all your mind.’ This is the first and greatest commandment. And the second is like it: ‘Love your neighbor as yourself.’ All the Law and the Prophets hang on these two commandments.”",
+      "checked": false,
+      "who": "jesus"
+    },
+    {
+      "id": "q20",
+      "from": [37, 17],
+      "to": [37, 108],
+      "text": "‘Love the Lord your God with all your heart and with all your soul and with all your mind.’",
+      "checked": false,
+      "within": "q19"
+    },
+    {
+      "id": "q21",
+      "from": [39, 27],
+      "to": [39, 60],
+      "text": "‘Love your neighbor as yourself.’",
+      "checked": false,
+      "within": "q19"
+    },
+    {
+      "id": "q22",
+      "from": [42, 0],
+      "to": [42, 54],
+      "text": "“What do you think about the Christ? Whose son is He?”",
+      "checked": false
+    },
+    {
+      "id": "q23",
+      "from": [42, 55],
+      "to": [42, 65],
+      "text": "“David’s,”",
+      "checked": false
+    },
+    {
+      "id": "q24",
+      "from": [43, 20],
+      "to": [45, 57],
+      "text": "“How then does David in the Spirit call Him ‘Lord’? For he says: ‘The Lord said to my Lord, “Sit at My right hand until I put Your enemies under Your feet.”’ So if David calls Him ‘Lord,’ how can He be David’s son?”",
+      "checked": false,
+      "who": "jesus"
+    },
+    {
+      "id": "q25",
+      "from": [43, 64],
+      "to": [43, 70],
+      "text": "‘Lord’",
+      "checked": false,
+      "within": "q24"
+    },
+    {
+      "id": "q26",
+      "from": [44, 0],
+      "to": [44, 92],
+      "text": "‘The Lord said to my Lord, “Sit at My right hand until I put Your enemies under Your feet.”’",
+      "checked": false,
+      "within": "q24"
+    },
+    {
+      "id": "q27",
+      "from": [44, 27],
+      "to": [44, 91],
+      "text": "“Sit at My right hand until I put Your enemies under Your feet.”",
+      "checked": false,
+      "within": "q26"
+    },
+    {
+      "id": "q28",
+      "from": [45, 22],
+      "to": [45, 29],
+      "text": "‘Lord,’",
+      "checked": false,
+      "within": "q24"
+    }
+  ]
+}

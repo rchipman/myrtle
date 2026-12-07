@@ -1,0 +1,135 @@
+{
+  "book": "matthew",
+  "chapter": 16,
+  "quotes": [
+    {
+      "id": "q1",
+      "from": [2, 16],
+      "to": [4, 103],
+      "text": "“When evening comes, you say, ‘The weather will be fair, for the sky is red,’ and in the morning, ‘Today it will be stormy, for the sky is red and overcast.’ You know how to interpret the appearance of the sky, but not the signs of the times. A wicked and adulterous generation demands a sign, but none will be given it except the sign of Jonah.”",
+      "checked": false
+    },
+    {
+      "id": "q2",
+      "from": [2, 46],
+      "to": [2, 93],
+      "text": "‘The weather will be fair, for the sky is red,’",
+      "checked": false,
+      "within": "q1"
+    },
+    {
+      "id": "q3",
+      "from": [3, 20],
+      "to": [3, 79],
+      "text": "‘Today it will be stormy, for the sky is red and overcast.’",
+      "checked": false,
+      "within": "q1"
+    },
+    {
+      "id": "q4",
+      "from": [6, 0],
+      "to": [6, 12],
+      "text": "“Watch out!”",
+      "checked": false,
+      "who": "jesus"
+    },
+    {
+      "id": "q5",
+      "from": [6, 30],
+      "to": [6, 84],
+      "text": "“Beware of the leaven of the Pharisees and Sadducees.”",
+      "checked": false,
+      "who": "jesus"
+    },
+    {
+      "id": "q6",
+      "from": [7, 52],
+      "to": [7, 95],
+      "text": "“It is because we did not bring any bread.”",
+      "checked": false
+    },
+    {
+      "id": "q7",
+      "from": [8, 41],
+      "to": [11, 123],
+      "text": "“You of little faith, why are you debating among yourselves about having no bread? Do you still not understand? Do you not remember the five loaves for the five thousand, and how many basketfuls you gathered? Or the seven loaves for the four thousand, and how many basketfuls you gathered? How do you not understand that I was not telling you about bread? But beware of the leaven of the Pharisees and Sadducees.”",
+      "checked": false,
+      "who": "jesus"
+    },
+    {
+      "id": "q8",
+      "from": [13, 81],
+      "to": [13, 119],
+      "text": "“Who do people say the Son of Man is?”",
+      "checked": false
+    },
+    {
+      "id": "q9",
+      "from": [14, 14],
+      "to": [14, 112],
+      "text": "“Some say John the Baptist; others say Elijah; and still others, Jeremiah or one of the prophets.”",
+      "checked": false
+    },
+    {
+      "id": "q10",
+      "from": [15, 0],
+      "to": [15, 21],
+      "text": "“But what about you?”",
+      "checked": false,
+      "who": "jesus"
+    },
+    {
+      "id": "q11",
+      "from": [15, 35],
+      "to": [15, 57],
+      "text": "“Who do you say I am?”",
+      "checked": false,
+      "who": "jesus"
+    },
+    {
+      "id": "q12",
+      "from": [16, 22],
+      "to": [16, 70],
+      "text": "“You are the Christ, the Son of the living God.”",
+      "checked": false,
+      "who": "peter"
+    },
+    {
+      "id": "q13",
+      "from": [17, 15],
+      "to": [19, 161],
+      "text": "“Blessed are you, Simon son of Jonah! For this was not revealed to you by flesh and blood, but by My Father in heaven. And I tell you that you are Peter, and on this rock I will build My church, and the gates of Hades will not prevail against it. I will give you the keys of the kingdom of heaven. Whatever you bind on earth will be bound in heaven, and whatever you loose on earth will be loosed in heaven.”",
+      "checked": false,
+      "who": "jesus"
+    },
+    {
+      "id": "q14",
+      "from": [22, 46],
+      "to": [22, 73],
+      "text": "“Far be it from You, Lord!”",
+      "checked": false
+    },
+    {
+      "id": "q15",
+      "from": [22, 83],
+      "to": [22, 116],
+      "text": "“This shall never happen to You!”",
+      "checked": false
+    },
+    {
+      "id": "q16",
+      "from": [23, 36],
+      "to": [23, 162],
+      "text": "“Get behind Me, Satan! You are a stumbling block to Me. For you do not have in mind the things of God, but the things of men.”",
+      "checked": false
+    },
+    {
+      "id": "q17",
+      "from": [24, 31],
+      "to": [28, 120],
+      "text": "“If anyone wants to come after Me, he must deny himself and take up his cross and follow Me. For whoever wants to save his life will lose it, but whoever loses his life for My sake will find it. What will it profit a man if he gains the whole world, yet forfeits his soul? Or what can a man give in exchange for his soul? For the Son of Man will come in His Father’s glory with His angels, and then He will repay each one according to what he has done. Truly I tell you, some who are standing here will not taste death before they see the Son of Man coming in His kingdom.”",
+      "checked": false,
+      "who": "jesus"
+    }
+  ]
+}

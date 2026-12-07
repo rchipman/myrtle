@@ -1,0 +1,66 @@
+{
+  "book": "exodus",
+  "chapter": 6,
+  "quotes": [
+    {
+      "id": "q1",
+      "from": [1, 28],
+      "to": [1, 192],
+      "text": "“Now you will see what I will do to Pharaoh, for because of My mighty hand he will let the people go; because of My strong hand he will drive them out of his land.”",
+      "checked": false,
+      "who": "lord"
+    },
+    {
+      "id": "q2",
+      "from": [2, 21],
+      "to": [8, 141],
+      "text": "“I am the LORD. I appeared to Abraham, to Isaac, and to Jacob as God Almighty, but by My name the LORD I did not make Myself known to them. I also established My covenant with them to give them the land of Canaan, the land where they lived as foreigners. Furthermore, I have heard the groaning of the Israelites, whom the Egyptians are enslaving, and I have remembered My covenant. Therefore tell the Israelites: ‘I am the LORD, and I will bring you out from under the yoke of the Egyptians and deliver you from their bondage. I will redeem you with an outstretched arm and with mighty acts of judgment. I will take you as My own people, and I will be your God. Then you will know that I am the LORD your God, who brought you out from under the yoke of the Egyptians. And I will bring you into the land that I swore to give to Abraham, Isaac, and Jacob. I will give it to you as a possession. I am the LORD!’”",
+      "checked": false,
+      "who": "lord"
+    },
+    {
+      "id": "q3",
+      "from": [6, 31],
+      "to": [8, 140],
+      "text": "‘I am the LORD, and I will bring you out from under the yoke of the Egyptians and deliver you from their bondage. I will redeem you with an outstretched arm and with mighty acts of judgment. I will take you as My own people, and I will be your God. Then you will know that I am the LORD your God, who brought you out from under the yoke of the Egyptians. And I will bring you into the land that I swore to give to Abraham, Isaac, and Jacob. I will give it to you as a possession. I am the LORD!’",
+      "checked": false,
+      "within": "q2"
+    },
+    {
+      "id": "q4",
+      "from": [11, 0],
+      "to": [11, 77],
+      "text": "“Go and tell Pharaoh king of Egypt to let the Israelites go out of his land.”",
+      "checked": false,
+      "who": "lord"
+    },
+    {
+      "id": "q5",
+      "from": [12, 42],
+      "to": [12, 153],
+      "text": "“If the Israelites will not listen to me, then why would Pharaoh listen to me, since I am unskilled in speech?”",
+      "checked": false
+    },
+    {
+      "id": "q6",
+      "from": [26, 51],
+      "to": [26, 118],
+      "text": "“Bring the Israelites out of the land of Egypt by their divisions.”",
+      "checked": false
+    },
+    {
+      "id": "q7",
+      "from": [29, 16],
+      "to": [29, 84],
+      "text": "“I am the LORD; tell Pharaoh king of Egypt everything I say to you.”",
+      "checked": false
+    },
+    {
+      "id": "q8",
+      "from": [30, 42],
+      "to": [30, 107],
+      "text": "“Since I am unskilled in speech, why would Pharaoh listen to me?”",
+      "checked": false
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "book": "zechariah",
+  "chapter": 11,
+  "quotes": [
+    {
+      "id": "q1",
+      "from": [4, 35],
+      "to": [6, 243],
+      "text": "“Pasture the flock marked for slaughter, whose buyers slaughter them without remorse. Those who sell them say, ‘Blessed be the LORD, for I am rich!’ Even their own shepherds have no compassion on them. For I will no longer have compassion on the people of the land, declares the LORD, but behold, I will cause each man to fall into the hands of his neighbor and his king, who will devastate the land, and I will not deliver it from their hands.”",
+      "checked": false
+    },
+    {
+      "id": "q2",
+      "from": [5, 70],
+      "to": [5, 107],
+      "text": "‘Blessed be the LORD, for I am rich!’",
+      "checked": false,
+      "within": "q1"
+    },
+    {
+      "id": "q3",
+      "from": [9, 13],
+      "to": [9, 143],
+      "text": "“I will no longer shepherd you. Let the dying die, and the perishing perish; and let those who remain devour one another’s flesh.”",
+      "checked": false
+    },
+    {
+      "id": "q4",
+      "from": [12, 18],
+      "to": [12, 86],
+      "text": "“If it seems right to you, give me my wages; but if not, keep them.”",
+      "checked": false
+    },
+    {
+      "id": "q5",
+      "from": [13, 25],
+      "to": [13, 49],
+      "text": "“Throw it to the potter”",
+      "checked": false,
+      "who": "lord"
+    },
+    {
+      "id": "q6",
+      "from": [15, 25],
+      "to": [17, 170],
+      "text": "“Take up once more the equipment of a foolish shepherd. For behold, I will raise up a shepherd in the land who will neither care for the lost, nor seek the young, nor heal the broken, nor sustain the healthy, but he will devour the flesh of the choice sheep and tear off their hooves. Woe to the worthless shepherd, who deserts the flock! May a sword strike his arm and his right eye! May his arm be completely withered and his right eye utterly blinded!”",
+      "checked": false,
+      "who": "lord"
+    }
+  ]
+}
