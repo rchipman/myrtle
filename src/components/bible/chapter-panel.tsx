@@ -20,6 +20,12 @@ import type {
 } from "@/lib/content/chapter-links";
 import type { ChapterThing } from "@/lib/content/chapter-cues";
 import type { CrossRef } from "@/lib/bible/xrefs";
+import {
+  KeyIdeasHere,
+  type KeyIdeaHere,
+} from "@/components/bible/key-ideas-here";
+import type { CatalogBook } from "@/lib/progress/rules";
+import type { PassageCard } from "@/lib/progress/passage-cards";
 
 const KIND: Record<CastMember["kind"], string> = {
   person: "Person",
@@ -353,12 +359,29 @@ function Cast({
 export function ChapterPanel({
   links,
   at,
+  cards,
 }: {
   links: ChapterLinks;
   /** The chapter, for the reader's own notes and highlights. */
   at: { book: string; osis: string; chapter: number };
+  /** The book's key ideas with a card that cover this chapter, to collect
+   * while reading (key-ideas-here.tsx). */
+  cards?: { ideas: PassageCard[]; catalog?: CatalogBook };
 }) {
-  const myrtle = [...(links.book ? [links.book] : []), ...links.ideas];
+  const own = new Set(
+    cards?.ideas.map((i) => `/read/${links.bookId}/${i.idea}`) ?? [],
+  );
+  const here: KeyIdeaHere[] =
+    cards?.ideas.map((i) => ({
+      ...i,
+      verses: links.ideas.find(
+        (l) => l.href === `/read/${links.bookId}/${i.idea}`,
+      )?.verses,
+    })) ?? [];
+  const myrtle = [
+    ...(links.book ? [links.book] : []),
+    ...links.ideas.filter((l) => !own.has(l.href)),
+  ];
   const named = (m: CastMember): FollowName => ({
     id: m.id,
     name: m.name,
@@ -410,6 +433,15 @@ export function ChapterPanel({
         </figure>
       )}
       <MyMarks {...at} heading="Your notes" className="mb-6" />
+      {here.length > 0 && (
+        <Section title="Key ideas here">
+          <KeyIdeasHere
+            book={links.bookId}
+            ideas={here}
+            catalog={cards?.catalog}
+          />
+        </Section>
+      )}
       {myrtle.length > 0 && (
         <Section title="Read more">
           <Links links={myrtle} />
@@ -430,7 +462,11 @@ export function ChapterPanel({
           <Echoes echoes={links.echoes} />
         </Section>
       )}
-      {myrtle.length + links.sessions.length + links.journeys.length === 0 && (
+      {myrtle.length +
+        here.length +
+        links.sessions.length +
+        links.journeys.length ===
+        0 && (
         <p className="type-ui-caption text-ink-muted">
           Myrtle hasn&apos;t written about this chapter yet. Its key ideas,
           sessions and journeys arrive book by book; until then, here is who and

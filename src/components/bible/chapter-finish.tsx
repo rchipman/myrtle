@@ -7,21 +7,37 @@
  * on (a toggle on the player), the player itself counts down to the next
  * chapter (read-along.tsx), and this card sits above it. An award already
  * earned is not celebrated twice; the card just offers what's next.
+ *
+ * Finishing a chapter for the first time can also complete the passage a
+ * key idea covers: then the card offers that idea's card, the idea read
+ * first and then its questions (docs/plans/card-collection.md). "Offer a
+ * card…" in the panel turns this off.
  */
 import { useEffect, useEffectEvent, useRef, useState } from "react";
 import { useRouter } from "next/navigation";
 import { BookOpenCheck, Headphones, X } from "lucide-react";
-import { Button } from "@/components/myrtle/button";
+import { Button, ButtonLink } from "@/components/myrtle/button";
 import { cn } from "@/lib/cn";
 import {
   CHAPTER_FINISHED,
   IDLE_MS,
   OPEN_CHECK,
+  offerCardsOn,
   readingTime,
   type ChapterFinished,
 } from "@/lib/chapter-finish";
 import { getProgress, markChapter } from "@/lib/progress/store";
-import { XP, chapterWays, quizScore } from "@/lib/progress/rules";
+import {
+  XP,
+  chapterWays,
+  collectedCards,
+  quizScore,
+  type CatalogBook,
+} from "@/lib/progress/rules";
+import {
+  cardsReadyAfter,
+  type PassageCard,
+} from "@/lib/progress/passage-cards";
 import type { ChapterWay } from "@/lib/progress/model";
 
 type Finish = {
@@ -35,6 +51,8 @@ type Finish = {
   /** The player is counting down to the next chapter: the card sits above
    * it, and the next chapter needs no button. */
   carrying: boolean;
+  /** Key ideas whose chapters this finish completes, cards not yet collected. */
+  offer: PassageCard[];
 };
 
 export function ChapterFinish({
@@ -44,6 +62,7 @@ export function ChapterFinish({
   words,
   next,
   quiz,
+  cards,
 }: {
   book: string;
   chapter: number;
@@ -52,6 +71,8 @@ export function ChapterFinish({
   words: number;
   next?: { href: string; label: string };
   quiz?: { id: string; questions: string[] };
+  /** The book's key ideas with a card that cover this chapter. */
+  cards?: { ideas: PassageCard[]; catalog?: CatalogBook };
 }) {
   const router = useRouter();
   const [finish, setFinish] = useState<Finish | null>(null);
@@ -67,13 +88,33 @@ export function ChapterFinish({
       (c) => c.book === book && c.chapter === chapter && c.how?.length,
     );
     markChapter(book, chapter, true, Date.now(), how);
-    const score = quiz && quizScore(getProgress(), quiz.id, quiz.questions);
+    const state = getProgress();
+    const score = quiz && quizScore(state, quiz.id, quiz.questions);
+    // offered once, when the chapter is first finished; later, the panel
+    // and the book page show the card as ready
+    const offer =
+      xp && cards && offerCardsOn()
+        ? cardsReadyAfter(
+            state,
+            book,
+            chapter,
+            cards.ideas,
+            new Set(
+              cards.catalog
+                ? collectedCards(state, { books: [cards.catalog] }).map(
+                    (c) => c.idea,
+                  )
+                : [],
+            ),
+          )
+        : [];
     setFinish({
       how,
       fresh,
       xp,
       ask: !!score && score.correct < score.total,
       carrying,
+      offer,
     });
   });
 
@@ -195,6 +236,45 @@ export function ChapterFinish({
               <span className="sr-only">Close</span>
             </button>
           </div>
+          {finish.offer.length > 0 && (
+            <div className="mt-3 border-t border-rule pt-3">
+              <p className="text-sm text-ink">
+                {finish.offer.length === 1 ? (
+                  <>
+                    That finishes the chapters for{" "}
+                    <strong>{finish.offer[0].title}</strong>. Read the idea,
+                    then collect its card?
+                  </>
+                ) : (
+                  <>
+                    That finishes the chapters for {finish.offer.length} key
+                    ideas. Read one, then collect its card?
+                  </>
+                )}
+              </p>
+              <div className="mt-2 flex flex-wrap gap-2">
+                {finish.offer.map((c) => (
+                  <ButtonLink
+                    key={c.idea}
+                    variant="secondary"
+                    href={`/read/${book}/open/${c.idea}`}
+                    onClick={() => setFinish(null)}
+                  >
+                    {finish.offer.length === 1
+                      ? "Read it and collect"
+                      : c.title}
+                  </ButtonLink>
+                ))}
+                <button
+                  type="button"
+                  onClick={() => setFinish((f) => f && { ...f, offer: [] })}
+                  className="rounded-full px-3 text-sm text-ink-muted underline decoration-rule-strong underline-offset-4 hover:text-ink focus-visible:outline-2 focus-visible:outline-focus"
+                >
+                  Not now
+                </button>
+              </div>
+            </div>
+          )}
           <div className="mt-3 flex flex-wrap justify-end gap-2">
             {finish.ask && (
               <Button

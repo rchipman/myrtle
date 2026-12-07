@@ -1,4 +1,6 @@
 import type { Metadata } from "next";
+import { ReadyCards } from "@/components/progress/ready-cards";
+import { passageCards } from "@/lib/content/passage-cards";
 import { DatedText } from "@/components/myrtle/date-chip";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -179,6 +181,14 @@ export default async function Page({ params }: PageProps<"/read/[book]">) {
         </div>
         {catalogBook && (
           <BookProgressLine book={catalogBook} className="mt-(--space-4)" />
+        )}
+        {catalogBook && (
+          <ReadyCards
+            book={book.id}
+            cards={passageCards(book.id)}
+            catalog={catalogBook}
+            className="mt-(--space-3)"
+          />
         )}
       </header>
 

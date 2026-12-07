@@ -42,6 +42,26 @@ export const autoplayOn = () => {
   }
 };
 
+/** "Offer idea cards as I read": when a finished chapter completes a key
+ * idea's passage, the chapter's end offers its card (on unless turned off;
+ * kept per device; docs/plans/card-collection.md). */
+export const OFFER_CARDS_KEY = "myrtle:offer-cards";
+export const OFFER_CARDS_EVENT = "myrtle:offer-cards-change";
+export const offerCardsOn = () => {
+  try {
+    return localStorage.getItem(OFFER_CARDS_KEY) !== "off";
+  } catch {
+    return false;
+  }
+};
+export const setOfferCards = (on: boolean) => {
+  try {
+    if (on) localStorage.removeItem(OFFER_CARDS_KEY);
+    else localStorage.setItem(OFFER_CARDS_KEY, "off");
+  } catch {}
+  window.dispatchEvent(new Event(OFFER_CARDS_EVENT));
+};
+
 /** Set just before moving on to the next chapter's path, so its player starts itself. */
 export const AUTOSTART_KEY = "myrtle:autostart";
 

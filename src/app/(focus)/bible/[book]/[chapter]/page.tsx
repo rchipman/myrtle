@@ -29,11 +29,13 @@ import { chapterAudio } from "@/lib/content/chapter-audio";
 import { ReadAlong } from "@/components/bible/read-along";
 import { VerseMenu } from "@/components/bible/verse-menu";
 import { chapterLinks } from "@/lib/content/chapter-links";
+import { passageCards } from "@/lib/content/passage-cards";
 import type { Translation } from "@/lib/content/schema";
 import {
   chapterQuiz,
   chapterQuizzes,
   journeyAwards,
+  journeyCatalog,
   quizView,
 } from "@/lib/content/site-content";
 import { ChapterCheck } from "@/components/progress/chapter-check";
@@ -161,6 +163,14 @@ export default async function Page({
     label: `${BOOK_BY_OSIS.get(after.osis)!.name} ${after.chapter}`,
   };
   const links = chapterLinks(book.osis, chapter);
+  // the book's idea cards that cover this chapter, to collect while reading
+  const here = passageCards(id).filter((c) => c.chapters.includes(chapter));
+  const cards = here.length
+    ? {
+        ideas: here,
+        catalog: journeyCatalog().books.find((b) => b.id === id),
+      }
+    : undefined;
   const scope = `${book.osis.toLowerCase()}-${chapter}`;
   const texts = TRANSLATIONS.map((t) => chapterView(t.id, book.osis, chapter));
   // Every chapter checked: the bookmark is earned by the questions and the test.
@@ -181,6 +191,7 @@ export default async function Page({
         <ChapterPanel
           links={links}
           at={{ book: id, osis: book.osis, chapter }}
+          cards={cards}
         />
       }
       dock={
@@ -276,6 +287,7 @@ export default async function Page({
           title={title}
           words={chapterWords(book.osis, chapter)}
           next={next}
+          cards={cards}
           quiz={
             quiz
               ? { id: quiz.id, questions: quiz.questions.map((q) => q.id) }
