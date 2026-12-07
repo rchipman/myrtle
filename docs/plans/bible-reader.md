@@ -38,7 +38,7 @@ Rob's ask. Kept in the browser like progress (no accounts), carried by the
 progress export and import.
 
 - Built (verse-menu.tsx). A verse is a target: a hand and a faint wash on
-  hover. Tap it, or select text, and a small sheet opens: Play from here,
+  hover. Tap it, or drag across verses (mouse; whole verses, not words), and a small sheet opens: Play from here,
   Copy (since a tap no longer starts a text selection), four tones (gilt,
   sage, sky, rose; tokens.css, with an underline in high contrast), Save, or
   a note. While it is open, tapping another verse takes in every verse

@@ -2,7 +2,7 @@
 /**
  * The verse menu (Rob, 2026-12-07: "start audio from any verse"; notes;
  * "highlight contiguous verses"; copy, since a tap no longer starts a
- * selection). Tap a verse, or select some text, and a small sheet opens for
+ * selection). Tap a verse, or drag across verses, and a small sheet opens for
  * those verses: play from here, copy, highlight in a tone, save, or write a
  * note. While it is open, tapping another verse takes in every verse
  * between, so a run of verses is one mark.
@@ -88,12 +88,20 @@ export function VerseMenu({
   useEffect(() => {
     for (const el of document.querySelectorAll("[data-mark], [data-kept]")) {
       el.removeAttribute("data-mark");
+      el.removeAttribute("data-mark-edge");
       el.removeAttribute("data-kept");
     }
     for (const m of marks) {
       for (let v = m.from; v <= m.to; v++)
-        for (const el of verseEls(v))
-          if (m.tone) el.setAttribute("data-mark", m.tone);
+        for (const el of verseEls(v)) {
+          if (!m.tone) continue;
+          el.setAttribute("data-mark", m.tone);
+          // only a run's outer ends are rounded, so its verses join flush
+          // (Rob, 2026-12-07)
+          const edge = [v === m.from && "start", v === m.to && "end"];
+          const e = edge.filter(Boolean).join(" ");
+          if (e) el.setAttribute("data-mark-edge", e);
+        }
       for (const el of verseEls(m.from))
         el.setAttribute("data-kept", m.note ? "note" : "saved");
     }
@@ -151,8 +159,8 @@ export function VerseMenu({
     // the path, not contains(): a button that hides itself on click
     // (Add a note) has left the sheet by now
     if (sheet.current && e.composedPath().includes(sheet.current)) return;
+    if (dragged.current) return void (dragged.current = false);
     const t = e.target as Element;
-    if (hasSelection()) return onSelect();
     const v = t.closest?.(OWN_CLICKS) ? undefined : verseOf(t);
     if (v === undefined) {
       if (picked) close();
@@ -169,28 +177,83 @@ export function VerseMenu({
     if (next.id) keep({}, next);
   });
 
-  // text selected by dragging or with the keyboard opens the menu for the
-  // verses it touches
-  const onSelect = useEffectEvent(() => {
-    const sel = document.getSelection();
-    if (!sel || sel.isCollapsed || sheet.current?.contains(sel.anchorNode))
-      return;
-    const a = verseOf(sel.anchorNode);
-    const b = verseOf(sel.focusNode);
-    if (a === undefined || b === undefined) return;
-    open(Math.min(a, b), Math.max(a, b));
+  // Dragging across verses picks whole verses, not words (Rob, 2026-12-07:
+  // "click and drag should highlight whole verses"). Mouse and pen only: on
+  // touch a drag scrolls, and tap then tap again does the same job.
+  // a ref, not state: a quick drag can end before a render
+  const drag = useRef<{
+    from: number;
+    to: number;
+    x: number;
+    y: number;
+    moving: boolean;
+  }>(null);
+  const dragged = useRef(false);
+  const [dragging, setDragging] = useState(false);
+
+  const onDown = useEffectEvent((e: PointerEvent) => {
+    drag.current = null;
+    if (e.button !== 0 || e.pointerType === "touch") return;
+    if (sheet.current && e.composedPath().includes(sheet.current)) return;
+    const t = e.target as Element;
+    const v = t.closest?.(OWN_CLICKS) ? undefined : verseOf(t);
+    if (v !== undefined)
+      drag.current = {
+        from: v,
+        to: v,
+        x: e.clientX,
+        y: e.clientY,
+        moving: false,
+      };
+  });
+
+  const onMove = useEffectEvent((e: PointerEvent) => {
+    const d = drag.current;
+    if (!d) return;
+    if (!d.moving) {
+      if (Math.hypot(e.clientX - d.x, e.clientY - d.y) < 6) return;
+      if (picked) close();
+      d.moving = true;
+      setDragging(true);
+    }
+    const v = verseOf(document.elementFromPoint(e.clientX, e.clientY));
+    if (v === undefined || v === d.to) return;
+    d.to = v;
+    setWriting(false);
+    setPicked({
+      anchor: d.from,
+      from: Math.min(d.from, v),
+      to: Math.max(d.from, v),
+    });
+  });
+
+  const onUp = useEffectEvent(() => {
+    const d = drag.current;
+    drag.current = null;
+    if (!d?.moving) return;
+    setDragging(false);
+    dragged.current = true; // the click that follows is the drag's own
+    setTimeout(() => (dragged.current = false), 0);
+    open(Math.min(d.from, d.to), Math.max(d.from, d.to));
   });
 
   const onKey = useEffectEvent((e: KeyboardEvent) => {
     if (e.key === "Escape" && picked) close();
-    else if (e.shiftKey) onSelect();
   });
 
   useEffect(() => {
     document.addEventListener("click", onClick);
+    document.addEventListener("pointerdown", onDown);
+    document.addEventListener("pointermove", onMove);
+    document.addEventListener("pointerup", onUp);
+    document.addEventListener("pointercancel", onUp);
     document.addEventListener("keyup", onKey);
     return () => {
       document.removeEventListener("click", onClick);
+      document.removeEventListener("pointerdown", onDown);
+      document.removeEventListener("pointermove", onMove);
+      document.removeEventListener("pointerup", onUp);
+      document.removeEventListener("pointercancel", onUp);
       document.removeEventListener("keyup", onKey);
     };
   }, []);
@@ -230,7 +293,7 @@ export function VerseMenu({
     : picked.from === picked.to
       ? `${title}:${picked.from}`
       : `${title}:${picked.from}–${picked.to}`;
-  if (!picked) return null;
+  if (!picked || dragging) return null;
   const canPlay = listen && readTranslation() === "BSB";
   const reading = !!document.querySelector('[aria-label="Chapter reading"]');
   return (
@@ -379,8 +442,6 @@ export function VerseMenu({
     </div>
   );
 }
-
-const hasSelection = () => !document.getSelection()?.isCollapsed;
 
 function Action({
   onClick,
