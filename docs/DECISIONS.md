@@ -277,4 +277,4 @@ Rob asked for bold to reinforce key points, and for the words of God and Jesus t
 - 2026-12-06: My Journey's selected state is an ink border on the pill, not a ring around it, and the pill has no shadow: the nav row scrolls, which clipped the shadow into a box (Rob: "selected journey is broken visually").
 - 2026-12-06: My Journey's header badge shows the level (the station number) instead of total XP, with XP toward the next level as a gold ring around the medallion (Rob: ink was too dark). Total XP and XP to go stay in the badge's accessible name.
 - 2026-12-06: The header letterhead is centred on the M, not on the M and flower together (Rob): 3px lower.
-- 2026-12-06: The My Journey ring sits in equal 2px bands (Rob): the margin from the pill's edge, the ring and the gap to a 30px medallion, at every width.
+- 2026-12-06: The My Journey ring sits in equal 1.5px bands (Rob): the margin from the pill's edge, the ring and the gap to a 33px medallion, at every width.

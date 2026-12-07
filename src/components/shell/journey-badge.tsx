@@ -28,9 +28,9 @@ export function JourneyBadge({
   const s = j?.station?.current;
   const along = j?.station?.along ?? 0;
   const next = j?.station?.next;
-  // Equal 2px bands inside the 42px pill (Rob, 2026-12-06): margin from the
+  // Equal 1.5px bands inside the 42px pill (Rob, 2026-12-06): margin from the
   // pill's edge, the ring, the gap to the medallion. Phones the same.
-  const band = 2;
+  const band = 1.5;
   const ring = 42 - 2 * band;
   const stroke = band;
   const size = ring - 2 * (stroke + band);
