@@ -72,7 +72,13 @@ Suggested story and topic paths:
 8. The Psalms for life
 9. Prophets in a minute
 10. Women of the Bible
-11. Parables
+11. The Parables of Jesus (Rob, 2026-12-07: "that would be a good path").
+    About 12 stops, one parable each: the sower, wheat and weeds, the
+    treasure and the pearl, the good Samaritan, the rich fool, the lost
+    sheep and coin, the prodigal son, the unforgiving servant, the workers
+    in the vineyard, the rich man and Lazarus, the Pharisee and the tax
+    collector, the talents. Needs key ideas in Matthew and Luke (Mark 4's
+    "Stories about God's kingdom" covers the sower).
 12. The Exodus
 
 Suggested Beyond paths (How We Got the Bible is already one):
