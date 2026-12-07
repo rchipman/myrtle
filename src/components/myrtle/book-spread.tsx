@@ -1,6 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
-import { ArrowRight, BookOpen, Sparkles } from "lucide-react";
+import { ArrowRight } from "lucide-react";
 import { ChapterGrid, ChapterStart } from "@/components/bible/chapter-grid";
 import { BookTestLink } from "@/components/bible/book-test-link";
 import { BOOK_BY_OSIS } from "@/lib/bible/books";
@@ -296,10 +296,17 @@ export function DiveInSpread({
   return (
     <section aria-labelledby="dive-in" className="book-spread">
       <div className="book-page book-page-left flex flex-col">
-        <p className="type-ui-overline text-ink-muted">How to dive in</p>
-        <h2 id="dive-in" className="mt-(--space-1) type-headline-l">
-          The key ideas
-        </h2>
+        {/* The way in sits across from the title, in view without
+            scrolling (Rob, 2026-12-06). */}
+        <div className="flex flex-wrap items-end justify-between gap-x-(--space-4) gap-y-(--space-3)">
+          <div>
+            <p className="type-ui-overline text-ink-muted">How to dive in</p>
+            <h2 id="dive-in" className="mt-(--space-1) type-headline-l">
+              The key ideas
+            </h2>
+          </div>
+          <FocusStart book={book.id} ideas={book.ideas} />
+        </div>
         <p className="mt-(--space-3) max-w-prose type-lead text-pretty text-ink-muted">
           {book.title} told as {n} {n === 1 ? "idea" : "ideas"}, one at a time.
           Each has its passage, a few questions and a card to collect for your{" "}
@@ -308,15 +315,16 @@ export function DiveInSpread({
         <div className="mt-(--space-5)">
           <IdeaDeck book={book.id} ideas={deck} catalog={catalog} />
         </div>
-        <div className="mt-auto flex flex-wrap items-center gap-(--space-2) pt-(--space-5)">
-          <Sparkles aria-hidden className="size-4 text-ink-muted" />
-          <FocusStart book={book.id} ideas={book.ideas} />
-        </div>
       </div>
 
       <div className="book-page book-page-right flex flex-col">
-        <p className="type-ui-overline text-ink-muted">Or</p>
-        <h2 className="mt-(--space-1) type-headline-l">The Bible text</h2>
+        <div className="flex flex-wrap items-end justify-between gap-x-(--space-4) gap-y-(--space-3)">
+          <div>
+            <p className="type-ui-overline text-ink-muted">Or</p>
+            <h2 className="mt-(--space-1) type-headline-l">The Bible text</h2>
+          </div>
+          <ChapterStart osis={book.osis} className={FOCUS_PRIMARY} />
+        </div>
         <p className="mt-(--space-3) max-w-prose type-lead text-pretty text-ink-muted">
           Read {book.title} itself, {chapters}{" "}
           {chapters === 1 ? "chapter" : "chapters"}, with every person and place
@@ -337,10 +345,6 @@ export function DiveInSpread({
             className="mt-(--space-4)"
           />
         )}
-        <div className="mt-auto flex flex-wrap items-center gap-(--space-2) pt-(--space-5)">
-          <BookOpen aria-hidden className="size-4 text-ink-muted" />
-          <ChapterStart osis={book.osis} className={FOCUS_PRIMARY} />
-        </div>
       </div>
     </section>
   );
