@@ -1,0 +1,176 @@
+{
+  "book": "john",
+  "status": "draft",
+  "intro": "John's Gospel opens with the Word who was with God, and it reads unlike the other three Gospels. Readers have prized it, argued over it, and drawn on it for creeds. Some have also used its words against Jews, and many now ask how those passages should be read. Here is how some readers have taken John over about nineteen hundred years.",
+  "entries": [
+    {
+      "id": "rylands-p52",
+      "era": "Manuscripts",
+      "date": "about 100 to 200",
+      "who": "The Rylands papyrus P52",
+      "tradition": "Other",
+      "text": "This scrap of papyrus is about the size of a credit card. It holds a few lines of John 18, where Jesus stands before Pilate. Bernard Grenfell bought it in Egypt in about 1920, and C. H. Roberts published it in about 1935. Roberts dated it to the first half of the 100s. Others place it later, even near the year 200. It is often called the oldest piece of the New Testament, but that claim is debated.",
+      "sources": ["wikipedia-rylands-p52"]
+    },
+    {
+      "id": "heracleon-and-origen",
+      "era": "Church fathers",
+      "date": "about 170 to 250",
+      "who": "Heracleon and Origen",
+      "tradition": "Other",
+      "text": "Heracleon, a follower of the teacher Valentinus, wrote the earliest known commentary on a New Testament book. It was on John, in about 170 to 180. Only pieces survive, because Origen quoted it nearly 50 times in his own long commentary on John. Origen wrote partly to answer him. He sometimes agreed with Heracleon but more often argued against him. Origen also ranked John first among the Gospels.",
+      "quote": {
+        "text": "the Gospels are the first fruits of all the Scriptures, but that of the Gospels that of John is the first fruits.",
+        "source": "origen-commentary-john-1",
+        "where": "Commentary on John 1.6",
+        "by": "Origen"
+      },
+      "sources": [
+        "john-wikipedia-heracleon",
+        "john-wikipedia-origen",
+        "origen-commentary-john-1"
+      ]
+    },
+    {
+      "id": "irenaeus-four-gospels",
+      "era": "Church fathers",
+      "date": "about 180",
+      "who": "Irenaeus of Lyon",
+      "tradition": "Other",
+      "text": "Irenaeus, a bishop in Gaul, wrote Against Heresies in about 180 to answer Gnostic teachers. He is the earliest known writer to say that John the apostle wrote this Gospel. He held that there must be exactly four Gospels, no more and no fewer. He compared them to the four winds and the four zones of the world. He tied John's Gospel to the Son's glorious birth from the Father.",
+      "quote": {
+        "text": "It is not possible that the Gospels can be either more or fewer in number than they are.",
+        "source": "irenaeus-against-heresies-3-11",
+        "where": "Against Heresies 3.11.8"
+      },
+      "sources": ["john-wikipedia-irenaeus", "irenaeus-against-heresies-3-11"]
+    },
+    {
+      "id": "clement-spiritual-gospel",
+      "era": "Church fathers",
+      "date": "about 200",
+      "who": "Clement of Alexandria",
+      "tradition": "Other",
+      "text": "Clement was a Christian teacher from Alexandria, in Egypt. The book where he wrote about the Gospels is mostly lost, but the historian Eusebius kept this part of it. Clement said the other Gospels had already set out the outward facts about Jesus. So John wrote last. Urged by friends and moved by the Spirit, he wrote what Clement called a spiritual Gospel.",
+      "quote": {
+        "text": "last of all, John, perceiving that the external facts had been made plain in the Gospel, being urged by his friends, and inspired by the Spirit, composed a spiritual Gospel.",
+        "source": "eusebius-church-history-6",
+        "where": "Eusebius, Church History 6.14.7",
+        "by": "Clement of Alexandria"
+      },
+      "sources": [
+        "eusebius-church-history-6",
+        "john-wikipedia-clement-of-alexandria"
+      ]
+    },
+    {
+      "id": "athanasius-and-arius",
+      "era": "Church fathers",
+      "date": "about 325 to 373",
+      "who": "Athanasius of Alexandria",
+      "tradition": "Other",
+      "text": "Arius taught that the Son was made from nothing and had not always existed. The Council of Nicaea turned his view down in about 325. Athanasius was there as his bishop's secretary, and he spent his long life opposing Arius's teaching. In his Discourses Against the Arians he leaned on John. He read the words I and the Father are one as showing that the Son shares the Father's very being.",
+      "quote": {
+        "text": "by way of showing the identity of Godhead and the unity of Essence",
+        "source": "athanasius-against-arians-3",
+        "where": "Discourses Against the Arians 3.4"
+      },
+      "sources": [
+        "john-wikipedia-arian-controversy",
+        "wikipedia-athanasius",
+        "athanasius-against-arians-3",
+        "bsb"
+      ]
+    },
+    {
+      "id": "augustine-tractates",
+      "era": "Church fathers",
+      "date": "about 416",
+      "who": "Augustine of Hippo",
+      "tradition": "Catholic",
+      "text": "Augustine, a bishop in North Africa, preached through the whole of John to his own people at Hippo. Scribes took down the sermons, and he revised them later. There are 124 of these talks, called Tractates, from John 1:1 to 21:25. The editor Philip Schaff dated them to about 416 or later. In the first one, Augustine pictured John rising above all created things to reach the Word.",
+      "quote": {
+        "text": "He had risen above all peaks of the earth, he had risen above all plains of the sky",
+        "source": "augustine-tractates-john-1",
+        "where": "Tractates on John 1"
+      },
+      "sources": [
+        "augustine-tractates-john-index",
+        "augustine-tractates-john-1",
+        "schaff-npnf1-7-preface"
+      ]
+    },
+    {
+      "id": "byzantine-pascha",
+      "era": "Eastern worship",
+      "date": "about 995",
+      "who": "The Byzantine lectionary",
+      "tradition": "Orthodox",
+      "text": "In the Byzantine churches, the year's Gospel readings begin at Pascha, or Easter, with John. The Easter liturgy reads John 1:1-17 instead of a story of the empty tomb. Gregory DiPippo, who writes on worship, says this shows that God himself saves, against teachings like Arianism. John is then read, with some breaks, until Pentecost. One Greek book of these readings, the Codex Harleianus, was copied in about 995.",
+      "quote": {
+        "text": "In the beginning was the Word, and the Word was with God, and the Word was God.",
+        "source": "bsb",
+        "where": "John 1:1 (BSB)",
+        "by": "John"
+      },
+      "sources": [
+        "dipippo-byzantine-easter-gospels",
+        "john-wikipedia-lectionary",
+        "bsb"
+      ]
+    },
+    {
+      "id": "luther-preface",
+      "era": "Reformation",
+      "date": "about 1522",
+      "who": "Martin Luther",
+      "tradition": "Protestant",
+      "text": "Luther put the New Testament into German in about 1522 and wrote prefaces for it. He ranked John's Gospel, with Paul's letters and First Peter, as the true heart of the New Testament. As Kathryn Kleinhans explains, his reason was that these books say little about Christ's miracles. Instead they show how faith in Christ overcomes sin and death and gives life. He revised the prefaces in about 1546.",
+      "sources": ["kleinhans-luther-new-testament"]
+    },
+    {
+      "id": "calvin-key",
+      "era": "Reformation",
+      "date": "about 1553",
+      "who": "John Calvin",
+      "tradition": "Protestant",
+      "text": "Calvin dedicated his commentary on John to the leaders of Geneva in about 1553. In his opening summary he set John beside the other three Gospels. He said the first three show Christ's body, while John shows his soul. For that reason he liked to call John the key that opens the door to the rest.",
+      "quote": {
+        "text": "this Gospel is a key to open the door for understanding the rest",
+        "source": "calvin-john-argument",
+        "where": "Commentary on John, The Argument"
+      },
+      "sources": ["calvin-john-argument", "calvin-john-dedication"]
+    },
+    {
+      "id": "bultmann",
+      "era": "Modern",
+      "date": "about 1941",
+      "who": "Rudolf Bultmann",
+      "tradition": "Critical",
+      "text": "Bultmann, a German scholar, published a commentary on John in about 1941 that stirred sharp debate. He held that John drew on a lost source that told of Jesus' signs. He also argued that John took themes like the Word who comes from above, and the clash of light and darkness, from Gnostic ideas. Many scholars now set the Gnostic link aside, since the oldest known Gnostic writings come from the mid-100s.",
+      "sources": ["john-wikipedia-rudolf-bultmann", "wikipedia-gospel-of-john"]
+    },
+    {
+      "id": "the-jews-in-john",
+      "era": "Modern",
+      "date": "about 1965",
+      "who": "The Second Vatican Council",
+      "tradition": "Catholic",
+      "text": "John often uses the words the Jews for those who oppose Jesus. Over the centuries some Christians read this as blaming all Jews, in every age, for his death. In about 1965 the Second Vatican Council taught that his death cannot be charged against all Jews, then or now, and it condemned antisemitism. The scholar James Dunn has warned how easily John was turned against Jews. Some Bibles now use more specific words, such as Judeans.",
+      "sources": [
+        "nostra-aetate",
+        "john-wikipedia-antisemitism-and-the-new-testament"
+      ]
+    },
+    {
+      "id": "martyn-two-levels",
+      "era": "Modern",
+      "date": "about 1968",
+      "who": "J. Louis Martyn",
+      "tradition": "Critical",
+      "text": "In a book of about 1968, Martyn read John as a drama played on two stages at once. The man born blind in John 9 stands for a Jew healed by Jesus and also for later Jewish believers. Martyn tied the threat in John 9:22, to put out of the synagogue anyone who confessed Jesus, to a later Jewish prayer. A reviewer in about 1970 accepted his basic insight but doubted the details. Many now question this picture of a church cast out of the synagogue.",
+      "sources": ["john-martyn-review-auss-1970", "wikipedia-gospel-of-john"]
+    }
+  ]
+}
