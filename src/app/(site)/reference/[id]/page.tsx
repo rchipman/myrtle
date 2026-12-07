@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { ClaimLine } from "@/components/myrtle/claim-line";
-import { DraftTag } from "@/components/myrtle/draft-tag";
 import { ReadingSurface } from "@/components/myrtle/reading-surface";
 import { SourcesList } from "@/components/myrtle/sources-list";
 import { Breadcrumb } from "@/components/shell/breadcrumb";
@@ -55,7 +54,6 @@ export default async function Page({ params }: PageProps<"/reference/[id]">) {
           <header>
             <p className="flex flex-wrap items-center gap-x-2 gap-y-1 font-sans text-xs font-medium tracking-[0.14em] text-ink-muted uppercase">
               <span>Then &amp; Now · {THEN_NOW_KIND_LABEL[entry.kind]}</span>
-              {entry.status === "draft" && <DraftTag />}
             </p>
             <h1 className="mt-2 font-read text-read-3 leading-read-tight font-medium text-balance first-letter:uppercase">
               {entry.term}

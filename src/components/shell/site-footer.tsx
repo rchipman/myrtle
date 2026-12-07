@@ -21,6 +21,19 @@ export function SiteFooter() {
           "flex flex-wrap items-center justify-between gap-6 py-8 type-ui-caption text-ink-muted",
         )}
       >
+        {/* We launch with drafts showing (lib/drafts.ts): say so on every page. */}
+        <p className="w-full max-w-prose">
+          Myrtle is an experiment in making a Bible guide with AI. Its writing
+          was drafted with AI models, and every claim names its sources, but no
+          Bible scholar has reviewed it yet. If something is wrong or unclear,{" "}
+          <Link
+            href="/report"
+            className="text-ink underline decoration-rule-strong underline-offset-4 hover:decoration-ink"
+          >
+            please tell us
+          </Link>
+          .
+        </p>
         <div className="flex items-center gap-3">
           <MyrtleMarkSmall size={24} />
           <span>

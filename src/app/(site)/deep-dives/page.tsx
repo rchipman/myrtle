@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { DiveArtFigure } from "@/components/deep-dive/dive-art";
-import { DraftTag } from "@/components/myrtle/draft-tag";
 import { Portrait } from "@/components/myrtle/portrait";
 import { Breadcrumb } from "@/components/shell/breadcrumb";
 import { getPortrait } from "@/lib/art";
@@ -68,7 +67,6 @@ export default function Page() {
                     <span className="font-read text-xl font-medium">
                       {subject.name}
                     </span>
-                    {dive.status === "draft" && <DraftTag />}
                   </span>
                   <span className="mt-1 block font-sans text-[0.9375rem] text-ink-muted">
                     {dive.dek}

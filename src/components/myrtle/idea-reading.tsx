@@ -1,6 +1,5 @@
 import type { ReactNode } from "react";
 import { DidYouKnowCard } from "@/components/home/did-you-know-card";
-import { DraftTag } from "./draft-tag";
 import { EntityRow } from "./entity-chip";
 import { IdeaCards } from "./idea-cards";
 import { ideaProse } from "./idea-prose";
@@ -66,7 +65,7 @@ export function IdeaReading({
                 {book.title}
                 {arc && ` · ${arc.title}`}
               </span>
-              {idea.status === "draft" && <DraftTag />}
+
               <ReadMark idea={idea.id} />
             </p>
             <h1 className="mt-2 font-read text-read-3 leading-read-tight font-medium text-balance">

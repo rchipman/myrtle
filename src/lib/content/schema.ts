@@ -532,7 +532,7 @@ export const CardTile = z.object({
     ),
   /** Describes the picture for screen readers. */
   alt: z.string().trim().min(1, "alt text must not be empty"),
-  /** Drafts show in development only, like content. */
+  /** Drafts show while SHOW_DRAFTS is on, like content. */
   status: Status,
   /** The prompt and model that made the sheet this tile was cut from. */
   prompt: z.string().trim().min(1),

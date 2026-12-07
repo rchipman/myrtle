@@ -45,7 +45,6 @@ export function PathChoiceCard({
       <p className="type-ui-overline text-ink-muted">
         {path.id === "whole-story" ? "The whole Bible" : "One thread"} · about{" "}
         {Math.round(minutes / 5) * 5} minutes in all
-        {path.status === "draft" && " · Draft"}
       </p>
       <H className="font-reading text-2xl font-medium group-hover:underline">
         {path.title}

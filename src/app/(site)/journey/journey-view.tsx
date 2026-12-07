@@ -11,7 +11,6 @@ import {
   type ShelfItem,
 } from "@/components/myrtle/collection-shelf";
 import { Disclosure } from "@/components/myrtle/disclosure";
-import { DraftTag } from "@/components/myrtle/draft-tag";
 import { JourneyStation } from "@/components/myrtle/journey-station";
 import { PrefsRow } from "@/components/path/first-visit";
 import { RuledHeading } from "@/components/myrtle/ornament";
@@ -146,7 +145,7 @@ function Where({ j }: { j: Journey }) {
         </div>
         <div className="min-w-0 flex-1">
           <h2 id="where" className="type-ui-overline text-ink-muted">
-            You are here {s.status === "draft" && <DraftTag />}
+            You are here
           </h2>
           <p className="mt-1 type-headline-s">{s.headline}</p>
           <p className="mt-2 font-reading text-lg leading-relaxed">{s.text}</p>
@@ -608,7 +607,6 @@ function AwardOverline({ a, got }: { a: Award; got: boolean }) {
           Earned
         </span>
       )}
-      {a.status === "draft" && <DraftTag />}
     </p>
   );
 }
@@ -841,7 +839,6 @@ function BookAwardCard({
         <div className="min-w-0 pt-2">
           <p className="flex flex-wrap items-center gap-x-2 gap-y-1 type-ui-overline text-ink-muted">
             {info.name}
-            {lead?.status === "draft" && <DraftTag />}
           </p>
           <h4
             className={cn(

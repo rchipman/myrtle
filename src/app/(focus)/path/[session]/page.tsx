@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { CertaintyBadge } from "@/components/myrtle/certainty-badge";
-import { DraftTag } from "@/components/myrtle/draft-tag";
 import { DropCapParagraph, splitDropCap } from "@/components/myrtle/drop-cap";
 import { ProseText } from "@/components/myrtle/prose-text";
 import { ChartLocator } from "@/components/myrtle/chart-locator";
@@ -466,7 +465,6 @@ export default async function Page({ params }: PageProps<"/path/[session]">) {
                   </span>{" "}
                   · {session.minutes} min
                 </span>
-                {path.status === "draft" && <DraftTag />}
               </>
             }
           />

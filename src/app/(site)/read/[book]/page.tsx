@@ -9,7 +9,6 @@ import { BOOK_BY_OSIS } from "@/lib/bible/books";
 import { BookArt } from "@/components/myrtle/book-art";
 import { CertaintyBadge } from "@/components/myrtle/certainty-badge";
 import { Disclosure } from "@/components/myrtle/disclosure";
-import { DraftTag } from "@/components/myrtle/draft-tag";
 import { FocusStart } from "@/components/myrtle/focus-start";
 import { HereMark } from "@/components/myrtle/here-mark";
 import { PassageReader } from "@/components/myrtle/passage-reader";
@@ -149,7 +148,6 @@ export default async function Page({ params }: PageProps<"/read/[book]">) {
                   <span>{era}</span>
                 </>
               )}
-              {book.status === "draft" && <DraftTag />}
             </p>
             <h1 className="mt-2 font-read text-read-4 leading-read-tight font-medium text-balance">
               {book.title}
@@ -350,7 +348,6 @@ export default async function Page({ params }: PageProps<"/read/[book]">) {
                       <span>
                         <span className="flex flex-wrap items-baseline gap-2 font-read text-read-1 leading-read-tight font-medium text-balance">
                           {idea.title}
-                          {idea.status === "draft" && <DraftTag />}
                         </span>
                         <span className="mt-1 block font-read text-read--1 leading-snug text-ink-muted">
                           {teaser(idea.body[0])}

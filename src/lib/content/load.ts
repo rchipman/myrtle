@@ -59,6 +59,7 @@ import {
   Station,
   ThenNow,
 } from "./schema";
+import { SHOW_DRAFTS } from "../drafts";
 
 export type Located<T> = T & { file: string };
 export type Issue = {
@@ -427,17 +428,13 @@ export function loadContent(root = join(process.cwd(), "content")): {
 /**
  * An entity with no portrait of its own shows its stand-in medallion
  * (PLACEHOLDER_KINDS): objects an artifact, themes a concept, people and
- * places the one they name. Stand-ins still awaiting Rob's review show in
- * development only, like drafts.
+ * places the one they name. Stand-ins still awaiting Rob's review show
+ * while drafts do (SHOW_DRAFTS).
  */
 function fillPlaceholders(content: Content) {
   const ready = new Set(
     content.portraits
-      .filter(
-        (p) =>
-          p.placeholder &&
-          (p.review === "approved" || process.env.NODE_ENV !== "production"),
-      )
+      .filter((p) => p.placeholder && (p.review === "approved" || SHOW_DRAFTS))
       .map((p) => p.id),
   );
   for (const e of content.entities) {
@@ -470,6 +467,6 @@ export function loadContentOrThrow(root?: string): Content {
   return content;
 }
 
-/** Drafts are visible in development only; production shows approved content. */
+/** Drafts are visible while SHOW_DRAFTS is on (lib/drafts.ts); otherwise approved content only. */
 export const isVisible = (item: { status: "draft" | "approved" }) =>
-  item.status === "approved" || process.env.NODE_ENV !== "production";
+  item.status === "approved" || SHOW_DRAFTS;

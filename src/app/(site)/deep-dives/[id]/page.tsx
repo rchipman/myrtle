@@ -21,7 +21,6 @@ import {
 } from "@/components/deep-dive/dive-progress";
 import { ClaimLine } from "@/components/myrtle/claim-line";
 import { Disclosure } from "@/components/myrtle/disclosure";
-import { DraftTag } from "@/components/myrtle/draft-tag";
 import { PassageReader } from "@/components/myrtle/passage-reader";
 import { Portrait } from "@/components/myrtle/portrait";
 import { ProseText } from "@/components/myrtle/prose-text";
@@ -185,7 +184,6 @@ export default async function Page({ params }: PageProps<"/deep-dives/[id]">) {
             <div className="mt-4 w-full min-w-0 flex-1 sm:mt-6">
               <p className={OVERLINE}>
                 <span>Deep dive · {KIND_LABEL[kind]}</span>
-                {dive.status === "draft" && <DraftTag />}
               </p>
               <h1 className="mt-2 font-read text-read-3 leading-read-tight font-medium text-balance">
                 {subject.name}

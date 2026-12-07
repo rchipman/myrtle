@@ -121,8 +121,8 @@ const P = "max-w-prose font-ui text-ink-muted";
 
 /**
  * The methodology page: who does what, the models and their effort, how
- * content is checked and approved, and every dataset and source. A draft
- * for Tiny Forest Labs to review like any other content.
+ * content is checked, and every dataset and source. Myrtle launches with
+ * its drafts showing (lib/drafts.ts), and this page says so plainly.
  */
 export default function Page() {
   return (
@@ -131,8 +131,8 @@ export default function Page() {
         <h1 className="font-reading text-4xl font-medium">How we built this</h1>
         <p className="mt-4 font-reading text-xl text-ink-muted">
           Myrtle is made at Tiny Forest Labs by people working with AI models.
-          Here is who does what, how hard the machines were asked to think, how
-          every page is checked before you see it, and where everything comes
+          It is an experiment: here is who does what, how hard the machines were
+          asked to think, how every page is checked, and where everything comes
           from.
         </p>
       </header>
@@ -141,9 +141,10 @@ export default function Page() {
         <p className={P}>
           People set the direction: what Myrtle is for, what it covers, how it
           sounds, and every judgement call. Models do much of the drafting and
-          building, quickly and at a scale a small team could not. Nothing a
-          model writes is published until a person has read it and approved it:
-          until then it is marked as a draft and only shows on our own machines.
+          building, quickly and at a scale a small team could not. We are not
+          Bible scholars, so rather than wait for a sign-off we can&rsquo;t
+          give, we publish the drafts with their sources and ask readers like
+          you to tell us what is wrong. Corrections are made as they come in.
         </p>
         <p className={P}>
           We use AI the way a careful editor uses a fast research assistant:
@@ -222,8 +223,16 @@ export default function Page() {
             commercial study Bible.
           </li>
           <li>
-            <span className="text-ink">Then a person reads it.</span> Content
-            arrives in batches for review, and only approved pieces go live.
+            <span className="text-ink">Then readers check it.</span> No scholar
+            has reviewed Myrtle yet. If you find a mistake, a missing source or
+            a view left out,{" "}
+            <Link
+              href="/report"
+              className="text-ink underline decoration-rule-strong underline-offset-4 hover:decoration-ink"
+            >
+              please tell us
+            </Link>
+            .
           </li>
           <li>
             <span className="text-ink">And the code is tested.</span> Type

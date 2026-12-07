@@ -1,7 +1,7 @@
 /**
  * Server-side content access for the reading view: loads and validates content once
- * per request (React `cache`), and applies the draft rule (`isVisible`: drafts show
- * in development only).
+ * per request (React `cache`), and applies the draft rule (`isVisible`: drafts show while
+ * SHOW_DRAFTS is on).
  */
 import "server-only";
 import { cache } from "react";
@@ -112,7 +112,7 @@ export function taggedEntities(tags: {
   ];
 }
 
-/** Then & Now entries that may be shown (drafts in development only). */
+/** Then & Now entries that may be shown (drafts while SHOW_DRAFTS is on). */
 export function visibleReference() {
   return getContent().reference.filter(isVisible);
 }
@@ -169,7 +169,7 @@ export function ideaMentions(tags: {
   return { mentions, views };
 }
 
-/** Did-you-know cards that may be shown (drafts in development only). */
+/** Did-you-know cards that may be shown (drafts while SHOW_DRAFTS is on). */
 export function visibleFacts() {
   return getContent().facts.filter(isVisible);
 }
@@ -245,7 +245,7 @@ export function bookQuiz(bookId: string): Quiz | undefined {
   return visibleQuizzes(bookId).find((q) => q.idea === undefined);
 }
 
-/** Deep dives that may be shown (drafts in development only), A–Z by subject. */
+/** Deep dives that may be shown (drafts while SHOW_DRAFTS is on), A–Z by subject. */
 export function visibleDives(): DeepDive[] {
   return getContent()
     .deepDives.filter(isVisible)
@@ -315,13 +315,13 @@ export function journeyCatalog(): Catalog {
   return { dives, books, paths };
 }
 
-/** Journey stations in order (drafts show in development only). */
+/** Journey stations in order (drafts show while SHOW_DRAFTS is on). */
 export function journeyStations(): Station[] {
   return getContent().stations.filter(isVisible).map(unlocate);
 }
 
 /**
- * Awards (drafts in development only). Every book of the Bible has its
+ * Awards (drafts while SHOW_DRAFTS is on). Every book of the Bible has its
  * bookmarks; book, deep dive and path awards show only when those do.
  */
 export function journeyAwards(): Award[] {

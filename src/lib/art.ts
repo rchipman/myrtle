@@ -1,5 +1,6 @@
 import manifest from "../../content/art/portraits.json";
 import { PortraitAsset, type PlaceholderKind } from "./content/schema";
+import { SHOW_DRAFTS } from "./drafts";
 
 const portraits = new Map(
   manifest.portraits.map((p) => {
@@ -25,14 +26,12 @@ export function portraitSrc(
 
 /**
  * The stand-in medallion for a kind (an unfinished, faceless painting), or
- * undefined if there is none. Stand-ins awaiting Rob's review show in
- * development only, like drafts.
+ * undefined if there is none. Stand-ins awaiting Rob's review show while
+ * drafts do (SHOW_DRAFTS).
  */
 export function standIn(kind: PlaceholderKind | undefined): string | undefined {
   const p = kind && portraits.get(`placeholder-${kind}`);
-  return p && (p.review === "approved" || process.env.NODE_ENV !== "production")
-    ? p.id
-    : undefined;
+  return p && (p.review === "approved" || SHOW_DRAFTS) ? p.id : undefined;
 }
 
 /** A journey era's setting, for a place with no portrait of its own. */

@@ -10,7 +10,6 @@ import type { CatalogBook } from "@/lib/progress/rules";
 import { DatedText } from "./date-chip";
 import { BookArt } from "./book-art";
 import { CertaintyBadge } from "./certainty-badge";
-import { DraftTag } from "./draft-tag";
 import { Portrait } from "./portrait";
 import type { CastMember, OpenBook } from "@/lib/content/shelf";
 
@@ -42,7 +41,6 @@ export function BookSpread({ book }: { book: OpenBook }) {
           className="mt-(--space-1) flex items-baseline gap-2 type-headline-l"
         >
           {book.title}
-          {book.draft && <DraftTag />}
         </h1>
         <dl className="mt-(--space-5) space-y-(--space-4)">
           {book.context.map((c) => (
