@@ -122,9 +122,29 @@ than filling the gap.
 - **Routes**: `/worlds` and `/worlds/<id>/<room>`, linked from the figure's
   deep dive, glossary entry and paths. For example, a stop in The Whole Story
   could link to "Step into the world of Jesus".
-- **Progress**: rooms count as views and explorations in Explorer, and as
-  quizzes in Scholar. Finishing a World earns its own passport-style stamp.
-  The visuals wait on Rob.
+- **Progress and awards** (Rob, 2026-12-07: "the worlds can have a quiz for
+  scholars but they are separate awards they earn and passport places to
+  visit for an explorer outside of paths"):
+  - Worlds sit outside the paths and have **their own awards**, apart from
+    the book and path awards.
+  - **Explorer**: each World is a **place to visit in the passport**, with
+    its own page beside the 66 books. Its rooms count as views and
+    explorations, and exploring every room stamps the page.
+  - **Scholar**: each World has **a quiz**, made of the room questions plus a
+    short World test, and passing it seals the page on the same tier rules.
+  - The visuals wait on Rob, like the book stamp and seal.
+- **In the suggested reading journey** (Rob: "part of the suggested reading
+  journey - we can preface era changes with a review of the worlds"). When
+  The Whole Story crosses into a World's era, it first offers that World:
+  - before the Exodus, the World of Moses
+  - before the exile, the World of Daniel and Esther
+  - before the Gospels, the World of Jesus and the Apostles
+
+  The World is a **suggested stop, not a lock**. In Explorer it is a
+  "Step into the world first" card at the era change. In Scholar it is
+  offered too, but never required, so the path's locks stay as they are.
+  It also counts towards "currently reading" like any other started
+  thing.
 - **Map**: each World pins its places on the Atlas.
 
 ## Questions (answered above)
