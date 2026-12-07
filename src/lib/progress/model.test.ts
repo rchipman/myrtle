@@ -16,6 +16,7 @@ import {
   getProgress,
   markChapter,
   removeMark,
+  setMode,
   saveMark,
   recordIdeaRead,
   recordQuizAnswer,
@@ -61,6 +62,7 @@ const GOOD: ProgressState = {
     href: "/read/ruth/loyal",
     at: 3000,
   },
+  mode: null,
   seen: { "station:ur": 4000 },
 };
 
@@ -326,6 +328,24 @@ describe("store", () => {
     const marks = getProgress().chapters;
     expect(marks).toHaveLength(2);
     expect(marks.find((c) => c.chapter === 1)?.read).toBe(false);
+  });
+  it("adds up how a chapter was finished until it is unmarked", () => {
+    const at = new Date(2026, 11, 1, 9).getTime();
+    markChapter("ruth", 1, true, at, "read");
+    markChapter("ruth", 1, true, at + 1000, "listened");
+    markChapter("ruth", 1, true, at + 2000);
+    expect(getProgress().chapters[0].how).toEqual(["listened", "read"]);
+    markChapter("ruth", 1, false, at + 3000);
+    markChapter("ruth", 1, true, at + 4000, "listened");
+    expect(getProgress().chapters[0].how).toEqual(["listened"]);
+  });
+  it("keeps the latest mode, in a merge too", () => {
+    setMode("scholar", 5000);
+    const here = getProgress();
+    expect(here.mode).toEqual({ mode: "scholar", at: 5000 });
+    const there = { ...here, mode: { mode: "explorer" as const, at: 6000 } };
+    expect(mergeProgress(here, there).mode?.mode).toBe("explorer");
+    expect(mergeProgress(there, here).mode?.mode).toBe("explorer");
   });
   it("saves a run of verses, edits it, and removes it", () => {
     const at = new Date(2026, 11, 1, 9).getTime();

@@ -123,6 +123,13 @@ function chapterSpeech(
   return out;
 }
 
+/** How many words the chapter has (BSB), for how long reading it takes. */
+export const chapterWords = (book: string, chapter: number) =>
+  getChapter("BSB", book, chapter).verses.reduce(
+    (n, v) => n + v.text.split(/\s+/).filter(Boolean).length,
+    0,
+  );
+
 /**
  * Blocks for one translation of a chapter, and the cards its names open. A
  * name is marked the first time it appears in each section, so a chapter

@@ -22,10 +22,12 @@ import {
   toExportFile,
   type AnswerRecord,
   type ChapterRecord,
+  type ChapterWay,
   type MarkRecord,
   type MilestoneRecord,
   type ProgressState,
   type ReadRecord,
+  type ReaderMode,
   type ReflectionRecord,
   type ViewRecord,
 } from "./model";
@@ -174,9 +176,22 @@ export function markChapter(
   chapter: number,
   read: boolean,
   at: number = Date.now(),
+  how?: ChapterWay,
 ) {
-  const record: ChapterRecord = { book, chapter, read, at, day: localDay(at) };
+  const record: ChapterRecord = {
+    book,
+    chapter,
+    read,
+    at,
+    day: localDay(at),
+    ...(how && read ? { how: [how] } : {}),
+  };
   update((p) => normalize({ ...p, chapters: [...p.chapters, record] }));
+}
+
+/** Explorer or Scholar, from now on (switching changes no records). */
+export function setMode(mode: ReaderMode, at: number = Date.now()) {
+  update((p) => normalize({ ...p, mode: { mode, at } }));
 }
 
 /** A fresh mark id: short, random, lower-case. */

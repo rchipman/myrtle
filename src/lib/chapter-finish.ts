@@ -1,0 +1,49 @@
+/**
+ * Finishing a chapter (Rob, 2026-12-07): hearing its reading to the end, or
+ * reading it through, earns the chapter's award and offers what comes next.
+ * The player says when the reading ended (read-along.tsx); the page watches
+ * for reading through itself (chapter-finish.tsx).
+ */
+
+export const CHAPTER_FINISHED = "myrtle:chapter-finished";
+/** Asks the chapter's questions to open, one at a time. */
+export const OPEN_CHECK = "myrtle:open-check";
+
+export type ChapterFinished = { how: "listened" | "read" };
+
+export function sendChapterFinished(how: ChapterFinished["how"]) {
+  window.dispatchEvent(
+    new CustomEvent<ChapterFinished>(CHAPTER_FINISHED, { detail: { how } }),
+  );
+}
+
+/** "Play the next chapter when this one ends", a toggle on the player (on
+ * unless turned off; kept per device). */
+export const AUTOPLAY_KEY = "myrtle:autoplay-next";
+export const autoplayOn = () => {
+  try {
+    return localStorage.getItem(AUTOPLAY_KEY) !== "off";
+  } catch {
+    return false;
+  }
+};
+
+/** Set just before moving on, so the next chapter's player starts itself. */
+export const AUTOSTART_KEY = "myrtle:autostart";
+
+/** Seconds before the next chapter starts, unless the reader acts. */
+export const COUNTDOWN = 5;
+
+/** Of the reading's length, how much must be heard (not skipped) to count. */
+export const HEARD_SHARE = 0.8;
+
+/**
+ * How long reading a chapter through takes: its words at about 200 a
+ * minute, capped at 10 minutes (the Explorer rule in
+ * docs/plans/modes-and-journal.md).
+ */
+export const readingTime = (words: number) =>
+  Math.min(10 * 60_000, (words / 200) * 60_000);
+
+/** Time stops counting after this long with no scroll, key or touch. */
+export const IDLE_MS = 60_000;

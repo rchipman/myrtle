@@ -34,7 +34,9 @@ import {
   bookSide,
   sessionSide,
   type AnswerRecord,
+  type ChapterWay,
   type ProgressState,
+  type ReaderMode,
 } from "./model";
 export { bookSide, sessionSide };
 
@@ -248,6 +250,14 @@ export function quizScore(
   return { answered, correct, total: questionIds.length };
 }
 
+/** The questions of a quiz whose latest answer is right. */
+export function latestRight(state: ProgressState, quiz: string): Set<string> {
+  const right = new Set<string>();
+  for (const a of latestAnswers(bookSide(state).answers).values())
+    if (a.quiz === quiz && a.correct) right.add(a.q);
+  return right;
+}
+
 // ---------- deep dives ----------
 
 export type DiveProgress = {
@@ -352,6 +362,22 @@ export function chaptersRead(state: ProgressState): Map<string, Set<number>> {
   }
   return out;
 }
+
+/** How a chapter was finished (heard, read through), while it is still read. */
+export function chapterWays(
+  state: ProgressState,
+  book: string,
+  chapter: number,
+): Set<ChapterWay> {
+  const last = state.chapters.findLast(
+    (c) => c.book === book && c.chapter === chapter,
+  );
+  return new Set(last?.read ? (last.how ?? []) : []);
+}
+
+/** Explorer unless the reader has chosen Scholar. */
+export const readerMode = (state: ProgressState): ReaderMode =>
+  state.mode?.mode ?? "explorer";
 
 /** Reflection sessions with a note that isn't blank. */
 export const reflectedSessions = (state: ProgressState) =>

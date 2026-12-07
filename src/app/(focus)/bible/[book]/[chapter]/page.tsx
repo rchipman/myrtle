@@ -36,7 +36,9 @@ import {
   journeyAwards,
   quizView,
 } from "@/lib/content/site-content";
-import { Quiz } from "@/components/progress/quiz";
+import { ChapterCheck } from "@/components/progress/chapter-check";
+import { ChapterFinish } from "@/components/bible/chapter-finish";
+import { chapterWords } from "@/lib/content/bible-chapter";
 import { FOCUS_QUIET } from "@/lib/ui";
 
 const TRANSLATIONS: Array<{ id: Translation; credit: string }> = [
@@ -145,6 +147,11 @@ export default async function Page({
   }
   arcs.sort((a, b) => a.from - b.from);
   const quiz = chapterQuiz(id, chapter);
+  const after = neighbours(book.osis, chapter).next;
+  const next = after && {
+    href: bibleHref(after.osis, after.chapter),
+    label: `${BOOK_BY_OSIS.get(after.osis)!.name} ${after.chapter}`,
+  };
   const links = chapterLinks(book.osis, chapter);
   // Every chapter checked: the bookmark is earned by the questions and the test.
   const all = chapterQuizzes(id);
@@ -235,6 +242,7 @@ export default async function Page({
                     speakers={chapterSpeakers(blocks)}
                     cues={links.cues}
                     prefix={t.id.toLowerCase()}
+                    hasNext={!!next}
                   />
                 )}
                 <ChapterText
@@ -249,22 +257,24 @@ export default async function Page({
             </ReadingSurface>
           );
         })}
+        <ChapterFinish
+          book={id}
+          chapter={chapter}
+          title={title}
+          words={chapterWords(book.osis, chapter)}
+          next={next}
+          quiz={
+            quiz
+              ? { id: quiz.id, questions: quiz.questions.map((q) => q.id) }
+              : undefined
+          }
+        />
         <VerseMenu
           book={id}
           chapter={chapter}
           title={title}
           listen={!!chapterAudio(book.osis, chapter)}
         />
-        {quiz && (
-          <div className="mt-10 border-t border-rule pt-8">
-            <Quiz
-              quiz={quizView(quiz)}
-              title={`Check ${title}`}
-              intro="A few questions on what you've just read. Get them all right to pass the chapter."
-              headingId="chapter-check"
-            />
-          </div>
-        )}
         <ChapterDone
           test={test}
           book={id}
@@ -274,6 +284,7 @@ export default async function Page({
           mark={mark}
           arcs={arcs}
         />
+        {quiz && <ChapterCheck quiz={quizView(quiz)} title={title} />}
       </article>
       <ChapterNav osis={book.osis} chapter={chapter} />
     </ReaderShell>

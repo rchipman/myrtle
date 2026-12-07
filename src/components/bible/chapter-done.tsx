@@ -1,6 +1,6 @@
 "use client";
 import Link from "next/link";
-import { Check } from "lucide-react";
+import { BookOpenCheck, Check, Headphones } from "lucide-react";
 import { Bookmark } from "@/components/myrtle/bookmark";
 import { Button } from "@/components/myrtle/button";
 import { Reflection } from "@/components/path/session-parts";
@@ -8,6 +8,7 @@ import { useProgress } from "@/lib/progress/hooks";
 import {
   arcReflectionKey,
   bookReflectionKey,
+  chapterWays,
   chaptersRead,
   reflectedSessions,
 } from "@/lib/progress/rules";
@@ -72,6 +73,7 @@ export function ChapterDone({ arcs = [], test, ...p }: ChapterDoneProps) {
   const readIn = (from: number, to: number) =>
     [...read].filter((c) => c >= from && c <= to).length;
   const here = read.has(p.chapter);
+  const ways = chapterWays(progress, p.book, p.chapter);
   const count = readIn(1, p.chapters);
   const all = count === p.chapters;
   const title = `${p.name} ${p.chapter}`;
@@ -113,6 +115,20 @@ export function ChapterDone({ arcs = [], test, ...p }: ChapterDoneProps) {
           {here && " Tap again to unmark."}
         </p>
       </div>
+      {ways.size > 0 && (
+        <ul aria-label={`Awards for ${title}`} className="mt-3 flex gap-2">
+          {ways.has("listened") && (
+            <Award icon={<Headphones aria-hidden className="size-3.5" />}>
+              Listened
+            </Award>
+          )}
+          {ways.has("read") && (
+            <Award icon={<BookOpenCheck aria-hidden className="size-3.5" />}>
+              Read through
+            </Award>
+          )}
+        </ul>
+      )}
       {showArc && (
         <MarkCard
           overline={
@@ -246,5 +262,15 @@ function TestLink({
     <Link href={`/read/${book}/test`} className={LINK}>
       {retake ? `Retake the ${name} test` : `Take the ${name} test`}
     </Link>
+  );
+}
+
+/** A chapter award: plain chips until Rob's award design lands. */
+function Award({ icon, children }: { icon: ReactNode; children: ReactNode }) {
+  return (
+    <li className="inline-flex h-7 items-center gap-1.5 rounded-pill border border-rule bg-surface-raised px-2.5 font-ui text-xs text-ink">
+      {icon}
+      {children}
+    </li>
   );
 }

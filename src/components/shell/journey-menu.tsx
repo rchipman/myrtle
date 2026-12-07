@@ -20,6 +20,9 @@ import { ThemeToggle } from "@/components/myrtle/theme-toggle";
 import { usePath, usePathProgress } from "@/components/path/path-context";
 import { useLastChapter } from "@/lib/last-chapter";
 import { useProgress, type useJourney } from "@/lib/progress/hooks";
+import { readerMode } from "@/lib/progress/rules";
+import { setMode } from "@/lib/progress/store";
+import { READER_MODES } from "@/lib/progress/model";
 import { JOURNEY } from "@/lib/story";
 import {
   TranslationSwitch,
@@ -105,6 +108,9 @@ export function JourneyMenuPanel({
         </Setting>
         <Setting label="Bible text">
           <TranslationToggle />
+        </Setting>
+        <Setting label="Mode">
+          <ModeToggle />
         </Setting>
         <button
           type="button"
@@ -217,5 +223,41 @@ function PickUp({ onNavigate }: { onNavigate: () => void }) {
 function TranslationToggle() {
   return (
     <TranslationSwitch value={useTranslation()} onChange={applyTranslation} />
+  );
+}
+
+/** Explorer (questions optional) or Scholar (questions pass a chapter). */
+function ModeToggle() {
+  const progress = useProgress();
+  const mode = progress ? readerMode(progress) : "explorer";
+  return (
+    <div
+      role="radiogroup"
+      aria-label="Mode"
+      className="inline-flex rounded-pill border border-rule bg-surface-raised p-0.5"
+    >
+      {READER_MODES.map((m) => (
+        <button
+          key={m}
+          type="button"
+          role="radio"
+          aria-checked={mode === m}
+          title={
+            m === "explorer"
+              ? "Explorer: read and listen freely; questions are optional"
+              : "Scholar: answer a chapter's questions to pass it"
+          }
+          onClick={() => setMode(m)}
+          className={cn(
+            "inline-flex h-8 items-center rounded-pill px-3 font-ui text-xs capitalize transition-colors",
+            mode === m
+              ? "bg-surface-sunken text-ink"
+              : "text-ink-muted hover:text-ink",
+          )}
+        >
+          {m}
+        </button>
+      ))}
+    </div>
   );
 }

@@ -13,6 +13,7 @@
  * The verse menu's "Play from here" (verse-menu.tsx) starts it at a verse.
  */
 import {
+  ListEnd,
   Pause,
   Play,
   SkipBack,
@@ -40,6 +41,12 @@ import type { VerseSpeech } from "@/lib/speech-tags";
 import { readTranslation, subscribeTranslation } from "@/lib/translation";
 import { sendNowVerse } from "@/lib/now-verse";
 import { PLAY_FROM } from "./verse-menu";
+import {
+  AUTOPLAY_KEY,
+  AUTOSTART_KEY,
+  HEARD_SHARE,
+  sendChapterFinished,
+} from "@/lib/chapter-finish";
 
 type Word = { v: number; from: number; to: number; start: number; end: number };
 
@@ -102,8 +109,11 @@ export function ReadAlong({
   speakers,
   cues,
   prefix,
+  hasNext = false,
 }: {
   audio: ChapterAudio;
+  /** There is a chapter after this one, to play next when it ends. */
+  hasNext?: boolean;
   /** Each verse's spoken ranges, innermost first (as the text sets them). */
   speech: Record<number, VerseSpeech[]>;
   speakers: Record<string, Speaker>;
@@ -150,6 +160,38 @@ export function ReadAlong({
     if (on) localStorage.setItem(FOCUS_KEY, "on");
     else localStorage.removeItem(FOCUS_KEY);
   }
+  /** Play the next chapter when this one ends (Rob, 2026-12-07: "another
+   * toggle on the player control"). On unless turned off; kept per device. */
+  const [autoNext, setAutoNext] = useState(true);
+  useEffect(() => {
+    setAutoNext(localStorage.getItem(AUTOPLAY_KEY) !== "off");
+  }, []);
+  function toggleAutoNext() {
+    const on = !autoNext;
+    setAutoNext(on);
+    if (on) localStorage.removeItem(AUTOPLAY_KEY);
+    else localStorage.setItem(AUTOPLAY_KEY, "off");
+  }
+  /** How much of the reading has been heard, not skipped (ms of the
+   * recording): a reading jumped to its end doesn't finish the chapter.
+   * Counted from timeupdate, which keeps firing with the screen off. */
+  const heard = useRef(0);
+  const heardAt = useRef(-1);
+  function hear() {
+    const t = (player.current?.currentTime ?? 0) * 1000;
+    const d = t - heardAt.current;
+    if (heardAt.current >= 0 && d > 0 && d < 2000) heard.current += d;
+    heardAt.current = t;
+  }
+  // the chapter before ended with "play the next": carry on
+  useEffect(() => {
+    if (sessionStorage.getItem(AUTOSTART_KEY) !== "1") return;
+    sessionStorage.removeItem(AUTOSTART_KEY);
+    if (readTranslation() === "KJV") return;
+    setOpen(true);
+    // a browser that won't play unasked leaves the button to press
+    void player.current?.play().catch(() => setOpen(false));
+  }, []);
   /** The panel follows the story (on unless turned off; Rob, 2026-12-07:
    * "allow the user to toggle off the context panel updates"). */
   const [panelOn, setPanelOn] = useState(true);
@@ -444,6 +486,7 @@ export function ReadAlong({
     const el = player.current;
     if (!el) return;
     el.currentTime = ms / 1000;
+    heardAt.current = -1;
     handsOff.current = 0;
     shown.current.word = -2;
     // playing, the next frame shows it
@@ -496,9 +539,15 @@ export function ReadAlong({
         preload="none"
         onPlay={() => setPlaying(true)}
         onPause={() => setPlaying(false)}
+        onTimeUpdate={hear}
         onEnded={() => {
+          // the reading is over: close the player and finish the chapter
+          const done = heard.current >= audio.duration * HEARD_SHARE;
+          heard.current = 0;
+          heardAt.current = -1;
           setPlaying(false);
-          setVoice(undefined);
+          close();
+          if (done) sendChapterFinished("listened");
         }}
         onError={() => setFailed(true)}
       />
@@ -595,6 +644,25 @@ export function ReadAlong({
               <TextCursorInput aria-hidden className="size-4" />
               <span className="sr-only">Focus on the line being read</span>
             </button>
+            {hasNext && (
+              <button
+                type="button"
+                onClick={toggleAutoNext}
+                aria-pressed={autoNext}
+                title="Autoplay: play the next chapter when this one ends"
+                className={cn(
+                  "grid size-9 place-items-center rounded-full focus-visible:outline-2 focus-visible:outline-focus",
+                  autoNext
+                    ? "bg-surface-sunken text-ink"
+                    : "text-ink-muted hover:bg-ink/5 hover:text-ink",
+                )}
+              >
+                <ListEnd aria-hidden className="size-4" />
+                <span className="sr-only">
+                  Play the next chapter when this one ends
+                </span>
+              </button>
+            )}
             <button
               type="button"
               onClick={nextSpeed}

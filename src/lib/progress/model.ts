@@ -105,10 +105,28 @@ export const ChapterRecord = z.object({
   book: Slug,
   chapter: z.number().int().min(1).max(150),
   read: z.boolean(),
+  /** How it was finished, when Myrtle saw it through rather than a tap:
+   * the reading heard to the end, or the text read through (the chapter's
+   * awards; Rob, 2026-12-07). */
+  how: z
+    .array(z.enum(["listened", "read"]))
+    .max(2)
+    .optional(),
   at: At,
   day: Day,
 });
 export type ChapterRecord = z.infer<typeof ChapterRecord>;
+export type ChapterWay = NonNullable<ChapterRecord["how"]>[number];
+
+/**
+ * Explorer or Scholar (docs/plans/modes-and-journal.md): how progress is
+ * read, never what is kept, so switching loses nothing. The latest choice
+ * wins; none yet is Explorer.
+ */
+export const READER_MODES = ["explorer", "scholar"] as const;
+export type ReaderMode = (typeof READER_MODES)[number];
+export const ModeRecord = z.object({ mode: z.enum(READER_MODES), at: At });
+export type ModeRecord = z.infer<typeof ModeRecord>;
 
 /** The tones a verse can be highlighted in (tokens.css, --mark-*). */
 export const MARK_TONES = ["gilt", "sage", "sky", "rose"] as const;
@@ -152,6 +170,8 @@ export const ProgressState = z.object({
   /** Added with highlights and notes; optional so earlier files still read. */
   marks: z.array(MarkRecord).default([]),
   lastViewed: ViewRecord.nullable(),
+  /** Added with Explorer and Scholar; optional so earlier files still read. */
+  mode: ModeRecord.nullable().default(null),
   /** Celebrations already shown: "station:ur", "award:seven-days" → when. */
   seen: z.record(z.string().max(80), At),
 });
@@ -198,6 +218,7 @@ export const EMPTY_PROGRESS: ProgressState = Object.freeze({
   chapters: [],
   marks: [],
   lastViewed: null,
+  mode: null,
   seen: {},
 }) as ProgressState;
 
@@ -232,6 +253,7 @@ export function parseStored(raw: string | null | undefined): {
     return { state: EMPTY_PROGRESS, corrupt: true };
   const lastViewed = ViewRecord.safeParse(v.lastViewed);
   const seen = z.record(z.string().max(80), At).safeParse(v.seen);
+  const mode = ModeRecord.safeParse(v.mode);
   return {
     state: normalize({
       v: PROGRESS_VERSION,
@@ -242,6 +264,7 @@ export function parseStored(raw: string | null | undefined): {
       chapters: keepValid(ChapterRecord, v.chapters),
       marks: keepValid(MarkRecord, v.marks),
       lastViewed: lastViewed.success ? lastViewed.data : null,
+      mode: mode.success ? mode.data : null,
       seen: seen.success ? seen.data : {},
     }),
     corrupt: false,
@@ -279,13 +302,19 @@ export function normalize(s: ProgressState): ProgressState {
     )
       reflections.set(r.session, r);
   }
-  // The latest mark per chapter (ties: "read" wins, so merging is order-independent).
+  // The latest mark per chapter (ties: "read" wins, so merging is
+  // order-independent). While it stays read, the ways it was finished add up.
   const chapters = new Map<string, ChapterRecord>();
-  for (const c of s.chapters ?? []) {
+  const inTime = [...(s.chapters ?? [])].sort(
+    (a, b) => a.at - b.at || Number(a.read) - Number(b.read),
+  );
+  for (const c of inTime) {
     const key = `${c.book}|${c.chapter}`;
     const prev = chapters.get(key);
-    if (!prev || c.at > prev.at || (c.at === prev.at && c.read && !prev.read))
-      chapters.set(key, c);
+    const how = [
+      ...new Set([...(prev?.read ? (prev.how ?? []) : []), ...(c.how ?? [])]),
+    ].sort();
+    chapters.set(key, c.read && how.length ? { ...c, how } : c);
   }
   // The latest edit per mark (ties: removed wins, then the fuller record,
   // so merging is order-independent).
@@ -310,6 +339,7 @@ export function normalize(s: ProgressState): ProgressState {
     chapters: [...chapters.values()].sort(byTime),
     marks: [...marks.values()].sort(byTime),
     lastViewed: s.lastViewed,
+    mode: s.mode ?? null,
     seen: s.seen,
   };
 }
@@ -330,6 +360,7 @@ export function mergeProgress(
     !a.lastViewed || (b.lastViewed && b.lastViewed.at > a.lastViewed.at)
       ? b.lastViewed
       : a.lastViewed;
+  const mode = !a.mode || (b.mode && b.mode.at > a.mode.at) ? b.mode : a.mode;
   return normalize({
     v: PROGRESS_VERSION,
     reads: [...a.reads, ...b.reads],
@@ -339,6 +370,7 @@ export function mergeProgress(
     chapters: [...a.chapters, ...b.chapters],
     marks: [...a.marks, ...b.marks],
     lastViewed,
+    mode,
     seen,
   });
 }
