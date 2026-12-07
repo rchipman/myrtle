@@ -1,0 +1,47 @@
+{
+  "kind": "person",
+  "id": "balaam",
+  "name": "Balaam",
+  "say": {
+    "respell": "BAY-lum"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "בִּלְעָם",
+    "translit": "Bil'am"
+  },
+  "placeholder": "man-patriarchs",
+  "summary": "A famous seer hired by Balak, king of Moab, to curse Israel. His donkey spoke to him, and he could only bless.",
+  "claims": [
+    {
+      "text": "Balak king of Moab sent for Balaam son of Beor to curse Israel.",
+      "certainty": "scripture",
+      "refs": ["Num 22:4-6"]
+    },
+    {
+      "text": "Balaam's donkey saw the angel of the LORD and spoke to him.",
+      "certainty": "scripture",
+      "refs": ["Num 22:22-30"]
+    },
+    {
+      "text": "Balaam blessed Israel instead of cursing it and foretold a star coming from Jacob.",
+      "certainty": "scripture",
+      "refs": ["Num 24:10", "Num 24:17"]
+    },
+    {
+      "text": "Balaam was killed with the kings of Midian, and Numbers blames his advice for Israel's sin at Peor.",
+      "certainty": "scripture",
+      "refs": ["Num 31:8", "Num 31:16"]
+    },
+    {
+      "text": "A plaster inscription found in 1967 at Deir Alla, in Jordan, tells of visions of Balaam son of Beor, a seer of the gods.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-deir-alla-inscription"]
+    }
+  ],
+  "tags": {
+    "passages": ["Num 22:1-24:25", "Num 31:8-16", "2Pet 2:15-16", "Rev 2:14"],
+    "places": ["moab"]
+  },
+  "status": "draft"
+}

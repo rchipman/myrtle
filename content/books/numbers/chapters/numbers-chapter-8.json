@@ -1,0 +1,42 @@
+{
+  "id": "numbers-chapter-8",
+  "book": "numbers",
+  "chapter": 8,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Where were the seven lamps to give light?",
+      "choices": [
+        "Outside the tent",
+        "Over the ark",
+        "In front of the lampstand",
+        "Above the altar"
+      ],
+      "answer": 2,
+      "explanation": "When you set up the seven lamps, they are to light the area in front of the lampstand.",
+      "ref": "Num 8:2"
+    },
+    {
+      "id": "q2",
+      "prompt": "What did the Levites do to be cleansed?",
+      "choices": [
+        "Shaved their whole bodies and washed their clothes",
+        "Fasted forty days",
+        "Bathed in the Jordan",
+        "Offered their firstborn"
+      ],
+      "answer": 0,
+      "explanation": "Have them shave their whole bodies and wash their clothes, and so purify themselves.",
+      "ref": "Num 8:7"
+    },
+    {
+      "id": "q3",
+      "prompt": "At what age did the Levites retire from the work?",
+      "choices": ["Fifty", "Sixty", "Forty", "Seventy"],
+      "answer": 0,
+      "explanation": "At the age of fifty they must retire from performing the work.",
+      "ref": "Num 8:24-25"
+    }
+  ],
+  "status": "draft"
+}

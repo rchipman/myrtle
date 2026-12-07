@@ -1,0 +1,47 @@
+{
+  "id": "numbers-chapter-22",
+  "book": "numbers",
+  "chapter": 22,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Why did Balak send for Balaam?",
+      "choices": [
+        "To bless Moab's crops",
+        "To curse Israel",
+        "To read the stars",
+        "To make peace with Israel"
+      ],
+      "answer": 1,
+      "explanation": "Please come and put a curse on this people, because they are too mighty for me.",
+      "ref": "Num 22:6"
+    },
+    {
+      "id": "q2",
+      "prompt": "What did Balaam's donkey say first?",
+      "choices": [
+        "Look, an angel!",
+        "What have I done to you, that you have beaten me three times?",
+        "Turn back to your home",
+        "I will carry you no farther"
+      ],
+      "answer": 1,
+      "explanation": "The LORD opened the donkey's mouth, and she said, What have I done to you?",
+      "ref": "Num 22:28"
+    },
+    {
+      "id": "q3",
+      "prompt": "What did Balaam see when the LORD opened his eyes?",
+      "choices": [
+        "The angel of the LORD with a drawn sword",
+        "A star rising",
+        "Israel's camp",
+        "A pillar of fire"
+      ],
+      "answer": 0,
+      "explanation": "He saw the angel of the LORD standing in the road with a drawn sword in his hand.",
+      "ref": "Num 22:31"
+    }
+  ],
+  "status": "draft"
+}

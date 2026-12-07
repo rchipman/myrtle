@@ -1,0 +1,52 @@
+{
+  "id": "counted-and-camped-quiz",
+  "idea": "counted-and-camped",
+  "book": "numbers",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "How many men were counted in the first census?",
+      "choices": ["603,550", "70", "12,000", "About one million"],
+      "answer": 0,
+      "explanation": "All those counted totaled 603,550.",
+      "ref": "Num 1:46"
+    },
+    {
+      "id": "q2",
+      "prompt": "Why were the Levites not counted with the other tribes?",
+      "choices": [
+        "They were set apart to care for the tabernacle",
+        "They had stayed behind in Egypt",
+        "They were too few to count",
+        "They refused to be counted"
+      ],
+      "answer": 0,
+      "explanation": "God told Moses to appoint the Levites over the tabernacle, to carry it, care for it and camp around it.",
+      "ref": "Num 1:50"
+    },
+    {
+      "id": "q3",
+      "prompt": "What stood in the middle of Israel's camp?",
+      "choices": [
+        "Moses' own tent",
+        "The Tent of Meeting",
+        "The tribe of Judah",
+        "A stone altar"
+      ],
+      "answer": 1,
+      "explanation": "The Israelites were to camp around the Tent of Meeting, each under his standard.",
+      "ref": "Num 2:2",
+      "page": 1
+    },
+    {
+      "id": "q4",
+      "prompt": "What does the book's Hebrew name, Bemidbar, mean?",
+      "choices": ["The numbers", "The journey", "In the wilderness", "The law"],
+      "answer": 2,
+      "explanation": "The Hebrew title comes from the first verse, where the LORD speaks to Moses in the Wilderness of Sinai.",
+      "ref": "Num 1:1",
+      "page": 2
+    }
+  ],
+  "status": "draft"
+}

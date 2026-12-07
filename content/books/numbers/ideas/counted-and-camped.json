@@ -1,0 +1,87 @@
+{
+  "id": "counted-and-camped",
+  "book": "numbers",
+  "arc": "ready-to-march",
+  "order": 1,
+  "title": "Counted and camped",
+  "body": [
+    "Numbers opens at Mount Sinai, a year after Israel left Egypt. God tells Moses and Aaron to count every man twenty years old or more who can serve in the army. The total comes to 603,550. The Levites are not counted with the rest, because they are set apart to carry and care for the tabernacle.",
+    "Then each tribe is given its place. Three tribes camp on each side, each under its own banner, with the Tent of Meeting in the center and the Levites closest to it. Wherever Israel stops, **God's tent stands in the middle** of the people.",
+    "The book's English name comes from this count and a second one near the end. Its Hebrew name is Bemidbar, which means in the wilderness, from the first verse. Both names fit. It is a book of counting, and a book of the long road."
+  ],
+  "heads": ["The tent in the middle", "Two names"],
+  "verses": ["Num 1:46", "Num 2:2", "Num 1:1"],
+  "deeper": [
+    "The census counts 603,550 fighting men, which would mean a whole people of two million or more. Some scholars think the Hebrew word for a thousand here once meant a clan or a unit, which would make the numbers far smaller. Others take the figures as written.",
+    "The Levites camp closest to the tabernacle, between it and the other tribes. Numbers says this was to guard the people, so that no wrath would fall on them."
+  ],
+  "quotes": [
+    {
+      "ref": "Num 1:46",
+      "translation": "BSB",
+      "text": "And all those counted totaled 603,550."
+    },
+    {
+      "ref": "Num 2:2",
+      "translation": "BSB",
+      "text": "“The Israelites are to camp around the Tent of Meeting at a distance from it, each man under his standard, with the banners of his family.",
+      "speech": [
+        {
+          "who": "god",
+          "text": "The Israelites are to camp around the Tent of Meeting at a distance from it, each man under his standard, with the banners of his family."
+        }
+      ]
+    }
+  ],
+  "whereToRead": ["Num 1:1-2:34"],
+  "claims": [
+    {
+      "text": "Moses and Aaron counted the men twenty years old or more who could serve in the army, and the total was 603,550.",
+      "certainty": "scripture",
+      "refs": ["Num 1:2-3", "Num 1:46"]
+    },
+    {
+      "text": "The Levites were not counted with the other tribes, because they were appointed to carry and care for the tabernacle.",
+      "certainty": "scripture",
+      "refs": ["Num 1:47-50"]
+    },
+    {
+      "text": "The tribes camped around the Tent of Meeting, each under its own standard.",
+      "certainty": "scripture",
+      "refs": ["Num 2:2"]
+    },
+    {
+      "text": "The English name Numbers comes from the Greek title in the Septuagint, after the book's two censuses. The Hebrew title, Bemidbar, means in the wilderness.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-book-of-numbers"]
+    },
+    {
+      "text": "How to read the census totals is debated.",
+      "certainty": "debated",
+      "sources": ["wikipedia-book-of-numbers"],
+      "positions": [
+        {
+          "label": "As written",
+          "text": "Many readers take the figure of 603,550 men as a literal count.",
+          "sources": ["wikipedia-book-of-numbers"]
+        },
+        {
+          "label": "Clans or units",
+          "text": "Some scholars suggest the Hebrew word for a thousand here means a group or clan, which would make the numbers much smaller.",
+          "sources": ["wikipedia-book-of-numbers"]
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "passages": ["Num 1:1-2:34"],
+    "people": ["moses", "aaron"],
+    "places": ["mount-sinai"],
+    "themes": ["covenant"]
+  },
+  "card": {
+    "summary": "Israel is counted and set in its camp at Sinai. Wherever the tribes stop, God's tent stands in the middle of them.",
+    "quote": 1
+  },
+  "status": "draft"
+}

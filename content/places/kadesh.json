@@ -1,0 +1,49 @@
+{
+  "kind": "place",
+  "id": "kadesh",
+  "name": "Kadesh",
+  "aliases": ["Kadesh-barnea"],
+  "say": {
+    "respell": "KAY-desh"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "קָדֵשׁ",
+    "translit": "Qadesh"
+  },
+  "placeholder": "place-patriarchs",
+  "summary": "An oasis in the wilderness south of Canaan where Israel camped for much of its forty years, and where Miriam died.",
+  "claims": [
+    {
+      "text": "Miriam died and was buried at Kadesh.",
+      "certainty": "scripture",
+      "refs": ["Num 20:1"]
+    },
+    {
+      "text": "From Kadesh Moses sent messengers to the king of Edom asking to pass through his land.",
+      "certainty": "scripture",
+      "refs": ["Num 20:14"]
+    },
+    {
+      "text": "The waters of Meribah, where Moses struck the rock, were at Kadesh.",
+      "certainty": "scripture",
+      "refs": ["Num 20:1-13"]
+    },
+    {
+      "text": "Many modern scholars place Kadesh at Tel el-Qudeirat, an oasis in the northern Sinai, though some think there were two places named Kadesh.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-kadesh-biblical"]
+    }
+  ],
+  "tags": {
+    "passages": ["Num 13:26", "Num 20:1-22"],
+    "people": ["moses", "miriam", "aaron"]
+  },
+  "location": {
+    "lat": 30.648333,
+    "lon": 34.422222,
+    "confidence": "likely",
+    "sources": ["openbible-geocoding"]
+  },
+  "status": "draft"
+}

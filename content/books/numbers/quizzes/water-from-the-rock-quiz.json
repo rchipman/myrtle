@@ -1,0 +1,53 @@
+{
+  "id": "water-from-the-rock-quiz",
+  "idea": "water-from-the-rock",
+  "book": "numbers",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Who died at Kadesh at the start of Numbers 20?",
+      "choices": ["Aaron", "Miriam", "Joshua", "Jethro"],
+      "answer": 1,
+      "explanation": "The congregation stayed in Kadesh. There Miriam died and was buried.",
+      "ref": "Num 20:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "What did God tell Moses to do to the rock?",
+      "choices": [
+        "Strike it once",
+        "Pour oil on it",
+        "Pray beside it all night",
+        "Speak to it"
+      ],
+      "answer": 3,
+      "explanation": "You and your brother Aaron are to speak to the rock while they watch, and it will pour out its water.",
+      "ref": "Num 20:8",
+      "page": 1
+    },
+    {
+      "id": "q3",
+      "prompt": "How many times did Moses strike the rock?",
+      "choices": ["Once", "Three times", "Twice", "Seven times"],
+      "answer": 2,
+      "explanation": "Moses raised his hand and struck the rock twice with his staff.",
+      "ref": "Num 20:11",
+      "page": 1
+    },
+    {
+      "id": "q4",
+      "prompt": "Why did God say Moses and Aaron would not bring Israel into the land?",
+      "choices": [
+        "They were too old",
+        "They had married foreigners",
+        "They did not trust him to show his holiness before the people",
+        "They had made the golden calf"
+      ],
+      "answer": 2,
+      "explanation": "Because you did not trust me to show my holiness in the sight of the Israelites, you will not bring this assembly into the land.",
+      "ref": "Num 20:12",
+      "page": 2
+    }
+  ],
+  "status": "draft"
+}

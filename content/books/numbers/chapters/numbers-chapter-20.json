@@ -1,0 +1,42 @@
+{
+  "id": "numbers-chapter-20",
+  "book": "numbers",
+  "chapter": 20,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What did Moses do to the rock?",
+      "choices": [
+        "Struck it twice with his staff",
+        "Spoke to it",
+        "Poured oil on it",
+        "Prayed over it"
+      ],
+      "answer": 0,
+      "explanation": "Moses raised his hand and struck the rock twice with his staff.",
+      "ref": "Num 20:11"
+    },
+    {
+      "id": "q2",
+      "prompt": "Which king refused to let Israel pass through his land?",
+      "choices": [
+        "The king of Edom",
+        "The king of Egypt",
+        "The king of Moab",
+        "The king of Arad"
+      ],
+      "answer": 0,
+      "explanation": "So Edom refused to allow Israel to pass through their territory.",
+      "ref": "Num 20:21"
+    },
+    {
+      "id": "q3",
+      "prompt": "Who put on Aaron's garments when he died?",
+      "choices": ["Joshua", "His son Eleazar", "Phinehas", "Moses"],
+      "answer": 1,
+      "explanation": "Moses removed Aaron's garments and put them on his son Eleazar.",
+      "ref": "Num 20:28"
+    }
+  ],
+  "status": "draft"
+}

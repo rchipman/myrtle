@@ -1,0 +1,47 @@
+{
+  "id": "numbers-chapter-12",
+  "book": "numbers",
+  "chapter": 12,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Who spoke against Moses in this chapter?",
+      "choices": [
+        "Miriam and Aaron",
+        "Korah and Dathan",
+        "Joshua and Caleb",
+        "Eldad and Medad"
+      ],
+      "answer": 0,
+      "explanation": "Miriam and Aaron spoke against Moses because of the Cushite woman he had married.",
+      "ref": "Num 12:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "How did God say he speaks with Moses, unlike other prophets?",
+      "choices": [
+        "Only in dreams",
+        "Through Aaron",
+        "In riddles",
+        "Face to face"
+      ],
+      "answer": 3,
+      "explanation": "I speak with him face to face, clearly and not in riddles.",
+      "ref": "Num 12:8"
+    },
+    {
+      "id": "q3",
+      "prompt": "Where did the people camp after Miriam returned?",
+      "choices": [
+        "The plains of Moab",
+        "Mount Sinai",
+        "The Wilderness of Paran",
+        "Kadesh-barnea in Edom"
+      ],
+      "answer": 2,
+      "explanation": "After that, the people set out from Hazeroth and camped in the Wilderness of Paran.",
+      "ref": "Num 12:16"
+    }
+  ],
+  "status": "draft"
+}

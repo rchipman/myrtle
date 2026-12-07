@@ -1,0 +1,85 @@
+{
+  "id": "the-bronze-snake",
+  "book": "numbers",
+  "arc": "wilderness-years",
+  "order": 7,
+  "title": "The bronze snake",
+  "body": [
+    "On the long road around Edom the people grow impatient. They speak against God and Moses: there is no bread and no water, and they hate this wretched food. God sends venomous snakes among them, and many die.",
+    "The people admit they have sinned and ask Moses to pray. God tells him to make a fiery serpent and put it on a pole. Moses makes **a bronze snake**, and anyone who is bitten and looks at it lives.",
+    "Centuries later King Hezekiah broke the bronze snake into pieces, because Israel had been burning incense to it. In John's Gospel Jesus points back to this day: as Moses lifted up the snake in the wilderness, so the Son of Man must be lifted up."
+  ],
+  "heads": ["Look and live", "Lifted up"],
+  "verses": ["Num 21:4-6", "Num 21:7-9", "John 3:14-15"],
+  "deeper": [
+    "By Hezekiah's time the snake Moses made had become an object of worship, and the king destroyed it. The name it was given, Nehushtan, plays on the Hebrew words for snake and for bronze.",
+    "Christians have read the bronze snake through Jesus' words in John 3. The cure for the bite was lifted up, and the bitten only had to look. The Midrash, a body of Jewish teaching, read the plague as a punishment for sins of the tongue, since the people had spoken against God."
+  ],
+  "quotes": [
+    {
+      "ref": "Num 21:8",
+      "translation": "BSB",
+      "text": "Then the LORD said to Moses, “Make a fiery serpent and mount it on a pole. When anyone who is bitten looks at it, he will live.”",
+      "speech": [
+        {
+          "who": "god",
+          "text": "Make a fiery serpent and mount it on a pole. When anyone who is bitten looks at it, he will live."
+        }
+      ]
+    },
+    {
+      "ref": "Num 21:9",
+      "translation": "BSB",
+      "text": "So Moses made a bronze snake and mounted it on a pole. If anyone who was bitten looked at the bronze snake, he would live."
+    },
+    {
+      "ref": "John 3:14",
+      "translation": "BSB",
+      "text": "Just as Moses lifted up the snake in the wilderness, so the Son of Man must be lifted up,",
+      "speech": [
+        {
+          "who": "jesus",
+          "text": "Just as Moses lifted up the snake in the wilderness, so the Son of Man must be lifted up,"
+        }
+      ]
+    }
+  ],
+  "whereToRead": ["Num 21:4-9", "2Kgs 18:4", "John 3:14-15"],
+  "claims": [
+    {
+      "text": "The people spoke against God and Moses, and God sent venomous snakes among them.",
+      "certainty": "scripture",
+      "refs": ["Num 21:4-6"]
+    },
+    {
+      "text": "The people confessed their sin, and God told Moses to put a serpent on a pole so that the bitten who looked at it would live.",
+      "certainty": "scripture",
+      "refs": ["Num 21:7-9"]
+    },
+    {
+      "text": "King Hezekiah broke up the bronze snake called Nehushtan, because the Israelites had burned incense to it.",
+      "certainty": "scripture",
+      "refs": ["2Kgs 18:4"]
+    },
+    {
+      "text": "Jesus said that as Moses lifted up the snake in the wilderness, the Son of Man must be lifted up, so that everyone who believes may have eternal life.",
+      "certainty": "scripture",
+      "refs": ["John 3:14-15"]
+    },
+    {
+      "text": "The name Nehushtan is a play on the Hebrew words for snake and for bronze.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-nehushtan"]
+    }
+  ],
+  "tags": {
+    "passages": ["Num 21:4-9"],
+    "people": ["moses", "jesus"],
+    "themes": ["sin", "faith", "redemption"]
+  },
+  "card": {
+    "summary": "Snakes bite the grumbling people. God has Moses lift a bronze snake on a pole, and whoever looks at it lives.",
+    "quote": 1
+  },
+  "status": "draft"
+}

@@ -1,0 +1,42 @@
+{
+  "id": "numbers-chapter-28",
+  "book": "numbers",
+  "chapter": 28,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What was the regular burnt offering each day?",
+      "choices": [
+        "One young bull",
+        "Seven rams",
+        "Two year-old male lambs",
+        "A pair of doves"
+      ],
+      "answer": 2,
+      "explanation": "A regular burnt offering each day: two unblemished year-old male lambs.",
+      "ref": "Num 28:3"
+    },
+    {
+      "id": "q2",
+      "prompt": "On which day of the first month is the LORD's Passover?",
+      "choices": ["The first", "The fourteenth", "The tenth", "The twentieth"],
+      "answer": 1,
+      "explanation": "The fourteenth day of the first month is the LORD's Passover.",
+      "ref": "Num 28:16"
+    },
+    {
+      "id": "q3",
+      "prompt": "Which feast is the day of firstfruits part of?",
+      "choices": [
+        "The Feast of Weeks",
+        "The Feast of Booths",
+        "The Day of Atonement",
+        "The Feast of Trumpets"
+      ],
+      "answer": 0,
+      "explanation": "On the day of firstfruits, when you present new grain during the Feast of Weeks.",
+      "ref": "Num 28:26"
+    }
+  ],
+  "status": "draft"
+}

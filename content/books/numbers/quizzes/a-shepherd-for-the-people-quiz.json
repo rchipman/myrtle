@@ -1,0 +1,58 @@
+{
+  "id": "a-shepherd-for-the-people-quiz",
+  "idea": "a-shepherd-for-the-people",
+  "book": "numbers",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What did Moses ask God for when he learned he would not enter the land?",
+      "choices": [
+        "More years to live",
+        "One more look at Egypt",
+        "A leader, so the people would not be like sheep without a shepherd",
+        "That Aaron be raised to life"
+      ],
+      "answer": 2,
+      "explanation": "Moses asked for a man to lead them, so the congregation would not be like sheep without a shepherd.",
+      "ref": "Num 27:17"
+    },
+    {
+      "id": "q2",
+      "prompt": "How did God describe Joshua?",
+      "choices": [
+        "A man with the Spirit in him",
+        "The youngest of the tribes",
+        "A warrior from birth",
+        "A priest like Aaron"
+      ],
+      "answer": 0,
+      "explanation": "Take Joshua son of Nun, a man with the Spirit in him.",
+      "ref": "Num 27:18",
+      "page": 1
+    },
+    {
+      "id": "q3",
+      "prompt": "What did Moses do to commission Joshua?",
+      "choices": [
+        "Anointed him on Sinai",
+        "Laid his hands on him before Eleazar and the people",
+        "Gave him his staff",
+        "Crowned him in the tent"
+      ],
+      "answer": 1,
+      "explanation": "Moses laid his hands on him and commissioned him, as the LORD had instructed.",
+      "ref": "Num 27:23",
+      "page": 1
+    },
+    {
+      "id": "q4",
+      "prompt": "What was Joshua's name before Moses renamed him?",
+      "choices": ["Caleb", "Hoshea", "Nun", "Eleazar"],
+      "answer": 1,
+      "explanation": "Moses gave to Hoshea son of Nun the name Joshua.",
+      "ref": "Num 13:16",
+      "page": 2
+    }
+  ],
+  "status": "draft"
+}

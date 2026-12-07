@@ -1,0 +1,57 @@
+{
+  "id": "the-lord-bless-you-quiz",
+  "idea": "the-lord-bless-you",
+  "book": "numbers",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Who were to speak this blessing over Israel?",
+      "choices": [
+        "Moses alone",
+        "The elders of each tribe",
+        "Every father over his children",
+        "Aaron and his sons, the priests"
+      ],
+      "answer": 3,
+      "explanation": "God told Moses to tell Aaron and his sons: this is how you are to bless the Israelites.",
+      "ref": "Num 6:23"
+    },
+    {
+      "id": "q2",
+      "prompt": "What does the blessing ask the LORD to give in its last line?",
+      "choices": ["Rain", "Peace", "Victory", "Long life"],
+      "answer": 1,
+      "explanation": "May the LORD lift up his countenance toward you and give you peace.",
+      "ref": "Num 6:26"
+    },
+    {
+      "id": "q3",
+      "prompt": "What does God say the priests do when they bless Israel?",
+      "choices": [
+        "Take away their sins",
+        "Put his name on the Israelites",
+        "Count the people",
+        "Light the lamps"
+      ],
+      "answer": 1,
+      "explanation": "So they shall put my name on the Israelites, and I will bless them.",
+      "ref": "Num 6:27",
+      "page": 1
+    },
+    {
+      "id": "q4",
+      "prompt": "What was found in a burial cave near Jerusalem in 1979?",
+      "choices": [
+        "Two silver scrolls with a form of this blessing",
+        "A stone tablet of the Ten Commandments",
+        "Aaron's staff",
+        "A full scroll of Numbers"
+      ],
+      "answer": 0,
+      "explanation": "The Ketef Hinnom scrolls carry a form of the Priestly Blessing and date from about 600 BC.",
+      "ref": "Num 6:24-26",
+      "page": 2
+    }
+  ],
+  "status": "draft"
+}

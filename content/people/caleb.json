@@ -1,0 +1,43 @@
+{
+  "kind": "person",
+  "id": "caleb",
+  "name": "Caleb",
+  "say": {
+    "respell": "KAY-lub"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "כָּלֵב",
+    "translit": "Kalev"
+  },
+  "placeholder": "man-patriarchs",
+  "summary": "The spy from the tribe of Judah who said Israel could take the land, and who with Joshua outlived the wilderness generation.",
+  "claims": [
+    {
+      "text": "Caleb quieted the people and said they could certainly take the land.",
+      "certainty": "scripture",
+      "refs": ["Num 13:30"]
+    },
+    {
+      "text": "God said Caleb had a different spirit and followed him fully, so he would enter the land.",
+      "certainty": "scripture",
+      "refs": ["Num 14:24"]
+    },
+    {
+      "text": "Caleb and Joshua were the only two left from the first census.",
+      "certainty": "scripture",
+      "refs": ["Num 26:65"]
+    },
+    {
+      "text": "Caleb was the son of Jephunneh, of the tribe of Judah, and is also called a Kenizzite.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-caleb"]
+    }
+  ],
+  "tags": {
+    "passages": ["Num 13:1-14:38", "Josh 14:6-15"],
+    "people": ["joshua", "moses"],
+    "places": ["kadesh", "canaan"]
+  },
+  "status": "draft"
+}

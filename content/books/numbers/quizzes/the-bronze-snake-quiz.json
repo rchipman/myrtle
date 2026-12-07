@@ -1,0 +1,58 @@
+{
+  "id": "the-bronze-snake-quiz",
+  "idea": "the-bronze-snake",
+  "book": "numbers",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What did the people complain about before the snakes came?",
+      "choices": [
+        "No bread or water, and food they hated",
+        "Too much walking",
+        "Moses' age",
+        "The heat of the sun"
+      ],
+      "answer": 0,
+      "explanation": "There is no bread or water, and we detest this wretched food!",
+      "ref": "Num 21:5"
+    },
+    {
+      "id": "q2",
+      "prompt": "What did anyone who was bitten have to do to live?",
+      "choices": [
+        "Wash in the river",
+        "Look at the bronze snake",
+        "Offer a lamb",
+        "Leave the camp"
+      ],
+      "answer": 1,
+      "explanation": "If anyone who was bitten looked at the bronze snake, he would live.",
+      "ref": "Num 21:9",
+      "page": 1
+    },
+    {
+      "id": "q3",
+      "prompt": "Which king later broke the bronze snake into pieces?",
+      "choices": ["David", "Solomon", "Hezekiah", "Ahab"],
+      "answer": 2,
+      "explanation": "Hezekiah demolished the bronze snake called Nehushtan, because the Israelites had burned incense to it.",
+      "ref": "2Kgs 18:4",
+      "page": 2
+    },
+    {
+      "id": "q4",
+      "prompt": "What did Jesus compare to Moses lifting up the snake?",
+      "choices": [
+        "The Son of Man being lifted up",
+        "Moses parting the sea",
+        "The temple being rebuilt",
+        "His baptism in the Jordan"
+      ],
+      "answer": 0,
+      "explanation": "Just as Moses lifted up the snake in the wilderness, so the Son of Man must be lifted up.",
+      "ref": "John 3:14",
+      "page": 2
+    }
+  ],
+  "status": "draft"
+}

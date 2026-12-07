@@ -1,0 +1,47 @@
+{
+  "id": "numbers-chapter-4",
+  "book": "numbers",
+  "chapter": 4,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What ages of Levite men were counted for work at the tent?",
+      "choices": [
+        "Twenty to sixty",
+        "Twelve to forty",
+        "Every male a month old or more",
+        "Thirty to fifty"
+      ],
+      "answer": 3,
+      "explanation": "Men from thirty to fifty years old, everyone qualified to serve at the Tent of Meeting.",
+      "ref": "Num 4:3"
+    },
+    {
+      "id": "q2",
+      "prompt": "What must the Kohathites never do with the holy objects?",
+      "choices": [
+        "Carry them",
+        "Touch them",
+        "Walk near them",
+        "Camp beside them"
+      ],
+      "answer": 1,
+      "explanation": "The Kohathites shall do the carrying, but they must not touch the holy objects, or they will die.",
+      "ref": "Num 4:15"
+    },
+    {
+      "id": "q3",
+      "prompt": "What else were the Kohathites forbidden to do?",
+      "choices": [
+        "Go in and look at the holy objects, even for a moment",
+        "Sing at the tent",
+        "Help the Gershonites",
+        "Leave the camp"
+      ],
+      "answer": 0,
+      "explanation": "The Kohathites are not to go in and look at the holy objects, even for a moment, or they will die.",
+      "ref": "Num 4:20"
+    }
+  ],
+  "status": "draft"
+}

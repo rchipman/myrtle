@@ -1,0 +1,49 @@
+{
+  "kind": "person",
+  "id": "joshua",
+  "name": "Joshua",
+  "aliases": ["Hoshea"],
+  "say": {
+    "respell": "JOSH-oo-uh"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "יְהוֹשֻׁעַ",
+    "translit": "Yehoshua"
+  },
+  "placeholder": "man-patriarchs",
+  "summary": "Moses' assistant from the tribe of Ephraim, one of the two faithful spies, who led Israel across the Jordan into the promised land.",
+  "claims": [
+    {
+      "text": "Joshua led Israel in battle against the Amalekites while Moses held up his hands.",
+      "certainty": "scripture",
+      "refs": ["Exod 17:9-13"]
+    },
+    {
+      "text": "Moses gave Hoshea son of Nun the name Joshua.",
+      "certainty": "scripture",
+      "refs": ["Num 13:16"]
+    },
+    {
+      "text": "Joshua and Caleb were the only two of the adult generation allowed to enter the land.",
+      "certainty": "scripture",
+      "refs": ["Num 14:30"]
+    },
+    {
+      "text": "Moses laid his hands on Joshua before Eleazar and the people to commission him as leader.",
+      "certainty": "scripture",
+      "refs": ["Num 27:18-23"]
+    },
+    {
+      "text": "The name Yehoshua is usually read as the LORD is salvation. The names Joshua and Jesus come from the same Hebrew name.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-joshua"]
+    }
+  ],
+  "tags": {
+    "passages": ["Exod 17:8-16", "Num 13:1-14:38", "Num 27:12-23"],
+    "people": ["moses", "caleb"],
+    "places": ["jordan-river", "canaan"]
+  },
+  "status": "draft"
+}

@@ -1,0 +1,58 @@
+{
+  "id": "who-will-feed-us-meat-quiz",
+  "idea": "who-will-feed-us-meat",
+  "book": "numbers",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What did the people say they missed from Egypt?",
+      "choices": [
+        "Bread and wine",
+        "Fish, cucumbers, melons, leeks, onions and garlic",
+        "Gold and silver",
+        "Their houses by the Nile"
+      ],
+      "answer": 1,
+      "explanation": "We remember the fish we ate freely in Egypt, along with the cucumbers, melons, leeks, onions and garlic.",
+      "ref": "Num 11:5"
+    },
+    {
+      "id": "q2",
+      "prompt": "How many elders did God tell Moses to gather?",
+      "choices": ["Seventy", "Twelve", "Forty", "Seven"],
+      "answer": 0,
+      "explanation": "Bring me seventy of the elders of Israel.",
+      "ref": "Num 11:16",
+      "page": 1
+    },
+    {
+      "id": "q3",
+      "prompt": "What did Moses say when Joshua wanted two men stopped from prophesying?",
+      "choices": [
+        "Stop them at once",
+        "I wish all the LORD's people were prophets",
+        "Only priests may prophesy",
+        "Bring them to the tent"
+      ],
+      "answer": 1,
+      "explanation": "Are you jealous on my account? I wish that all the LORD's people were prophets.",
+      "ref": "Num 11:29",
+      "page": 1
+    },
+    {
+      "id": "q4",
+      "prompt": "What did God send when the people asked for meat?",
+      "choices": [
+        "Fish from the sea",
+        "A double portion of manna",
+        "Cattle from Midian",
+        "Quail"
+      ],
+      "answer": 3,
+      "explanation": "A wind from the LORD drove in quail from the sea around the camp.",
+      "ref": "Num 11:31",
+      "page": 2
+    }
+  ],
+  "status": "draft"
+}

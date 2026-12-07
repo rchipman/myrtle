@@ -1,0 +1,42 @@
+{
+  "id": "numbers-chapter-35",
+  "book": "numbers",
+  "chapter": 35,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What were the Levites given instead of a tribal territory?",
+      "choices": [
+        "Cities to live in, with pasturelands",
+        "Nothing at all",
+        "One large region",
+        "Tents near the tabernacle only"
+      ],
+      "answer": 0,
+      "explanation": "Give, from the inheritance, cities for the Levites to live in and pasturelands around the cities.",
+      "ref": "Num 35:2"
+    },
+    {
+      "id": "q2",
+      "prompt": "How many Levite cities were there in all, counting the six cities of refuge?",
+      "choices": ["Twelve", "Forty-eight", "Six", "Seventy"],
+      "answer": 1,
+      "explanation": "Six are to be cities of refuge. In addition, give the Levites forty-two other cities.",
+      "ref": "Num 35:6"
+    },
+    {
+      "id": "q3",
+      "prompt": "Could someone be put to death on the word of a single witness?",
+      "choices": [
+        "Yes, if he was a priest",
+        "Yes, if he swore an oath",
+        "Only on the Sabbath",
+        "No, there had to be witnesses"
+      ],
+      "answer": 3,
+      "explanation": "No one is to be put to death based on the testimony of a lone witness.",
+      "ref": "Num 35:30"
+    }
+  ],
+  "status": "draft"
+}

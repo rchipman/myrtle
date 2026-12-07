@@ -1,0 +1,42 @@
+{
+  "id": "numbers-chapter-2",
+  "book": "numbers",
+  "chapter": 2,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "How did each tribe camp?",
+      "choices": [
+        "Under its own standard, around the Tent of Meeting",
+        "In one long line",
+        "Wherever it liked",
+        "Inside a walled city"
+      ],
+      "answer": 0,
+      "explanation": "The Israelites are to camp around the Tent of Meeting, each man under his standard.",
+      "ref": "Num 2:2"
+    },
+    {
+      "id": "q2",
+      "prompt": "Which tribe's divisions camped on the east side?",
+      "choices": ["Dan", "Reuben", "Ephraim", "Judah"],
+      "answer": 3,
+      "explanation": "On the east side, toward the sunrise, the divisions of Judah are to camp under their standard.",
+      "ref": "Num 2:3"
+    },
+    {
+      "id": "q3",
+      "prompt": "Where did the Tent of Meeting travel when the camp set out?",
+      "choices": [
+        "At the very front",
+        "In the middle of the camps, with the Levites",
+        "At the back, behind Dan",
+        "Ahead by a day's journey"
+      ],
+      "answer": 1,
+      "explanation": "In the middle of the camps, the Tent of Meeting is to travel with the camp of the Levites.",
+      "ref": "Num 2:17"
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,108 @@
+{
+  "id": "water-from-the-rock",
+  "book": "numbers",
+  "arc": "wilderness-years",
+  "order": 6,
+  "title": "Water from the rock",
+  "body": [
+    "Nearly forty years pass in a few verses. At Kadesh, Miriam dies and is buried. There is no water, and the people quarrel with Moses again, wishing they had died with their brothers.",
+    "God tells Moses to take the staff and speak to the rock in front of the people, and water will pour out. Instead Moses gathers them, calls them rebels, and asks whether he and Aaron must bring water out of the rock for them. He **strikes the rock twice**, and water gushes out.",
+    "God tells Moses and Aaron that because they did not trust him to show his holiness before the people, they will not lead Israel into the land. Soon after, Aaron dies on Mount Hor, and his son Eleazar puts on his robes."
+  ],
+  "heads": ["He strikes the rock", "Not into the land"],
+  "verses": ["Num 20:1-5", "Num 20:7-11", "Num 20:12-29"],
+  "deeper": [
+    "Readers have long asked what Moses did wrong. Some point to the striking, when God had said to speak. Others point to his words, calling the people rebels and asking whether we must bring water. Psalm 106 says Moses spoke rashly with his lips.",
+    "Paul tells the Corinthians that Israel drank from a spiritual rock that went with them on the way, and that rock was Christ."
+  ],
+  "quotes": [
+    {
+      "ref": "Num 20:8",
+      "translation": "BSB",
+      "text": "“Take the staff and assemble the congregation. You and your brother Aaron are to speak to the rock while they watch, and it will pour out its water. You will bring out water from the rock and provide drink for the congregation and their livestock.”",
+      "speech": [
+        {
+          "who": "god",
+          "text": "Take the staff and assemble the congregation. You and your brother Aaron are to speak to the rock while they watch, and it will pour out its water. You will bring out water from the rock and provide drink for the congregation and their livestock."
+        }
+      ]
+    },
+    {
+      "ref": "Num 20:11",
+      "translation": "BSB",
+      "text": "Then Moses raised his hand and struck the rock twice with his staff, so that a great amount of water gushed out, and the congregation and their livestock were able to drink."
+    },
+    {
+      "ref": "Num 20:12",
+      "translation": "BSB",
+      "text": "But the LORD said to Moses and Aaron, “Because you did not trust Me to show My holiness in the sight of the Israelites, you will not bring this assembly into the land that I have given them.”",
+      "speech": [
+        {
+          "who": "god",
+          "text": "Because you did not trust Me to show My holiness in the sight of the Israelites, you will not bring this assembly into the land that I have given them."
+        }
+      ]
+    }
+  ],
+  "whereToRead": ["Num 20:1-29", "1Cor 10:1-4", "Ps 106:32-33"],
+  "claims": [
+    {
+      "text": "Miriam died and was buried at Kadesh.",
+      "certainty": "scripture",
+      "refs": ["Num 20:1"]
+    },
+    {
+      "text": "God told Moses to take the staff and speak to the rock before the people.",
+      "certainty": "scripture",
+      "refs": ["Num 20:7-8"]
+    },
+    {
+      "text": "Moses called the people rebels and struck the rock twice, and water came out.",
+      "certainty": "scripture",
+      "refs": ["Num 20:10-11"]
+    },
+    {
+      "text": "God said Moses and Aaron would not bring the assembly into the land because they did not trust him to show his holiness.",
+      "certainty": "scripture",
+      "refs": ["Num 20:12"]
+    },
+    {
+      "text": "Aaron died on Mount Hor after his garments were put on his son Eleazar.",
+      "certainty": "scripture",
+      "refs": ["Num 20:23-29"]
+    },
+    {
+      "text": "Exactly why Moses was punished is debated.",
+      "certainty": "debated",
+      "sources": ["wikipedia-massah-and-meribah"],
+      "positions": [
+        {
+          "label": "Striking the rock",
+          "text": "One reading is that Moses struck the rock twice instead of speaking to it as he was told.",
+          "sources": ["wikipedia-massah-and-meribah"]
+        },
+        {
+          "label": "Rash words",
+          "text": "Another is that he spoke rashly when he called the people rebels.",
+          "sources": ["wikipedia-massah-and-meribah"]
+        }
+      ]
+    },
+    {
+      "text": "Paul wrote that Israel drank from a spiritual rock that went with them, and that rock was Christ.",
+      "certainty": "scripture",
+      "refs": ["1Cor 10:4"]
+    }
+  ],
+  "tags": {
+    "passages": ["Num 20:1-29"],
+    "people": ["moses", "aaron", "miriam"],
+    "places": ["kadesh"],
+    "themes": ["faith", "sin"]
+  },
+  "card": {
+    "summary": "At Kadesh God tells Moses to speak to the rock. Moses strikes it twice instead. Water gushes out, but Moses will not enter the land.",
+    "quote": 1
+  },
+  "status": "draft"
+}

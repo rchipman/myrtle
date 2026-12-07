@@ -1,0 +1,42 @@
+{
+  "id": "numbers-chapter-14",
+  "book": "numbers",
+  "chapter": 14,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Which two of the adults would enter the land?",
+      "choices": [
+        "Moses and Aaron",
+        "Caleb and Joshua",
+        "Eleazar and Phinehas",
+        "Miriam and Aaron"
+      ],
+      "answer": 1,
+      "explanation": "Not one of you will enter the land, except Caleb son of Jephunneh and Joshua son of Nun.",
+      "ref": "Num 14:30"
+    },
+    {
+      "id": "q2",
+      "prompt": "How long would Israel wander?",
+      "choices": ["Seven years", "Forty years", "Forty days", "Seventy years"],
+      "answer": 1,
+      "explanation": "You shall bear your guilt forty years, a year for each day.",
+      "ref": "Num 14:34"
+    },
+    {
+      "id": "q3",
+      "prompt": "What stayed in the camp when the people went up to fight anyway?",
+      "choices": [
+        "Joshua and Caleb",
+        "The women and children",
+        "The tabernacle cloud only",
+        "Moses and the ark"
+      ],
+      "answer": 3,
+      "explanation": "Neither Moses nor the ark of the covenant of the LORD moved from the camp.",
+      "ref": "Num 14:44"
+    }
+  ],
+  "status": "draft"
+}

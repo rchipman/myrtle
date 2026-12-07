@@ -1,0 +1,57 @@
+{
+  "id": "cities-of-refuge-quiz",
+  "idea": "cities-of-refuge",
+  "book": "numbers",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "How many cities of refuge were to be set aside?",
+      "choices": ["Six", "Twelve", "Three", "Forty-eight"],
+      "answer": 0,
+      "explanation": "The cities you select will be your six cities of refuge.",
+      "ref": "Num 35:13"
+    },
+    {
+      "id": "q2",
+      "prompt": "Who could flee to a city of refuge?",
+      "choices": [
+        "Anyone who owed money",
+        "Runaway servants",
+        "Foreign soldiers",
+        "Someone who killed another person by accident"
+      ],
+      "answer": 3,
+      "explanation": "Cities of refuge, so that a person who kills someone unintentionally may flee there.",
+      "ref": "Num 35:11"
+    },
+    {
+      "id": "q3",
+      "prompt": "How long did the one who killed by accident stay in the city?",
+      "choices": [
+        "Until the death of the high priest",
+        "Seven years",
+        "Until the next Jubilee",
+        "For the rest of his life"
+      ],
+      "answer": 0,
+      "explanation": "He must live there until the death of the high priest, who was anointed with the holy oil.",
+      "ref": "Num 35:25",
+      "page": 2
+    },
+    {
+      "id": "q4",
+      "prompt": "Why must Israel not defile the land, according to God?",
+      "choices": [
+        "Because it belongs to the Levites",
+        "Because the LORD dwells among the Israelites",
+        "Because it was bought from Moab",
+        "Because the crops would fail"
+      ],
+      "answer": 1,
+      "explanation": "Do not defile the land where you live and where I dwell. For I, the LORD, dwell among the Israelites.",
+      "ref": "Num 35:34",
+      "page": 2
+    }
+  ],
+  "status": "draft"
+}

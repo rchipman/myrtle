@@ -1,0 +1,52 @@
+{
+  "id": "twelve-spies-quiz",
+  "idea": "twelve-spies",
+  "book": "numbers",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "How many men did Moses send to explore Canaan?",
+      "choices": ["Two", "Twelve, one from each tribe", "Seven", "Forty"],
+      "answer": 1,
+      "explanation": "Moses sent one leader from each of the tribes.",
+      "ref": "Num 13:2"
+    },
+    {
+      "id": "q2",
+      "prompt": "What did the spies carry back on a pole between two men?",
+      "choices": [
+        "A cluster of grapes",
+        "A giant's sword",
+        "A sheaf of wheat",
+        "A jar of honey"
+      ],
+      "answer": 0,
+      "explanation": "They cut down a branch with a single cluster of grapes, which they carried on a pole between two men.",
+      "ref": "Num 13:23"
+    },
+    {
+      "id": "q3",
+      "prompt": "What did the ten spies say they seemed like beside the people of the land?",
+      "choices": ["Children", "Grasshoppers", "Ants", "Sheep"],
+      "answer": 1,
+      "explanation": "We seemed like grasshoppers in our own sight, and we must have seemed the same to them.",
+      "ref": "Num 13:33",
+      "page": 1
+    },
+    {
+      "id": "q4",
+      "prompt": "Which two spies urged the people to trust God and go in?",
+      "choices": [
+        "Caleb and Joshua",
+        "Moses and Aaron",
+        "Eldad and Medad",
+        "Dathan and Abiram"
+      ],
+      "answer": 0,
+      "explanation": "Joshua son of Nun and Caleb son of Jephunneh tore their clothes and spoke to the congregation.",
+      "ref": "Num 14:6",
+      "page": 2
+    }
+  ],
+  "status": "draft"
+}

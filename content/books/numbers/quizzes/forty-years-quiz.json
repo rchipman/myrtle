@@ -1,0 +1,63 @@
+{
+  "id": "forty-years-quiz",
+  "idea": "forty-years",
+  "book": "numbers",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Where did the people want to go after the spies' report?",
+      "choices": [
+        "Back to Sinai",
+        "Back to Egypt",
+        "On to Moab",
+        "Into Midian"
+      ],
+      "answer": 1,
+      "explanation": "They said to one another, Let us appoint a leader and return to Egypt.",
+      "ref": "Num 14:4"
+    },
+    {
+      "id": "q2",
+      "prompt": "What did Moses remind God of when he prayed for the people?",
+      "choices": [
+        "Miriam's song at the sea",
+        "Jethro's advice",
+        "That the LORD is slow to anger and abounding in loving devotion",
+        "The size of Israel's army"
+      ],
+      "answer": 2,
+      "explanation": "Moses repeated God's words: the LORD is slow to anger and abounding in loving devotion, forgiving iniquity.",
+      "ref": "Num 14:18",
+      "page": 1
+    },
+    {
+      "id": "q3",
+      "prompt": "What did God say after Moses prayed?",
+      "choices": [
+        "I will destroy them all",
+        "Go back to Egypt",
+        "I have pardoned them as you requested",
+        "Choose a new leader"
+      ],
+      "answer": 2,
+      "explanation": "I have pardoned them as you requested, the LORD replied.",
+      "ref": "Num 14:20",
+      "page": 1
+    },
+    {
+      "id": "q4",
+      "prompt": "Why forty years?",
+      "choices": [
+        "Moses was forty when he fled Egypt",
+        "It was the time to walk to Canaan",
+        "The law asked forty years of rest",
+        "One year for each of the forty days the spies explored the land"
+      ],
+      "answer": 3,
+      "explanation": "In keeping with the forty days you spied out the land, you shall bear your guilt forty years, a year for each day.",
+      "ref": "Num 14:34",
+      "page": 2
+    }
+  ],
+  "status": "draft"
+}

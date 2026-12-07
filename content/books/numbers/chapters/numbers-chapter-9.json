@@ -1,0 +1,47 @@
+{
+  "id": "numbers-chapter-9",
+  "book": "numbers",
+  "chapter": 9,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What could someone do who was unclean or away on a journey at Passover?",
+      "choices": [
+        "Skip it that year",
+        "Keep it alone in secret",
+        "Pay a fine instead",
+        "Keep it a month later"
+      ],
+      "answer": 3,
+      "explanation": "He may still observe the Passover, at twilight on the fourteenth day of the second month.",
+      "ref": "Num 9:10-11"
+    },
+    {
+      "id": "q2",
+      "prompt": "What rule applied to a foreigner who wanted to keep the Passover?",
+      "choices": [
+        "The same statute as for the native",
+        "He could never keep it",
+        "He kept a different feast",
+        "He had to pay first"
+      ],
+      "answer": 0,
+      "explanation": "You are to apply the same statute to both the foreigner and the native of the land.",
+      "ref": "Num 9:14"
+    },
+    {
+      "id": "q3",
+      "prompt": "What did Israel do when the cloud stayed over the tabernacle?",
+      "choices": [
+        "Moved on anyway",
+        "Went back to Egypt",
+        "Stayed in camp",
+        "Sent out scouts"
+      ],
+      "answer": 2,
+      "explanation": "As long as the cloud stayed over the tabernacle, they remained camped.",
+      "ref": "Num 9:18"
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,63 @@
+{
+  "id": "daughters-of-zelophehad-quiz",
+  "idea": "daughters-of-zelophehad",
+  "book": "numbers",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Who was left from the first census when the second was taken?",
+      "choices": [
+        "Only Moses",
+        "All the Levites",
+        "Only Caleb and Joshua",
+        "No one at all"
+      ],
+      "answer": 2,
+      "explanation": "Not one was left except Caleb son of Jephunneh and Joshua son of Nun.",
+      "ref": "Num 26:65"
+    },
+    {
+      "id": "q2",
+      "prompt": "Why did the daughters of Zelophehad come to Moses?",
+      "choices": [
+        "They wanted to marry outside Israel",
+        "Their father died with no sons, and they asked for his land",
+        "They had been left out of the census",
+        "They asked to serve at the tent"
+      ],
+      "answer": 1,
+      "explanation": "Why should the name of our father disappear from his clan because he had no sons? Give us property.",
+      "ref": "Num 27:4",
+      "page": 1
+    },
+    {
+      "id": "q3",
+      "prompt": "What did God say about their request?",
+      "choices": [
+        "The land must go to their uncles",
+        "They must wait a year",
+        "Only the eldest may inherit",
+        "They speak correctly; give them the inheritance"
+      ],
+      "answer": 3,
+      "explanation": "The daughters of Zelophehad speak correctly. You certainly must give them property as an inheritance.",
+      "ref": "Num 27:7",
+      "page": 2
+    },
+    {
+      "id": "q4",
+      "prompt": "What condition was added later?",
+      "choices": [
+        "They could never marry",
+        "They had to give half to the Levites",
+        "They had to live east of the Jordan",
+        "They had to marry within their father's tribe"
+      ],
+      "answer": 3,
+      "explanation": "They may marry anyone they please, provided they marry within a clan of the tribe of their father.",
+      "ref": "Num 36:6",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

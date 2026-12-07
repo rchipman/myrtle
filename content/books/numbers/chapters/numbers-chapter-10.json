@@ -1,0 +1,42 @@
+{
+  "id": "numbers-chapter-10",
+  "book": "numbers",
+  "chapter": 10,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "How many silver trumpets did God tell Moses to make?",
+      "choices": ["Seven", "Twelve", "Two", "One"],
+      "answer": 2,
+      "explanation": "Make two trumpets of hammered silver.",
+      "ref": "Num 10:2"
+    },
+    {
+      "id": "q2",
+      "prompt": "Whom did Moses ask to come along and serve as Israel's eyes?",
+      "choices": [
+        "Joshua",
+        "Caleb",
+        "Aaron",
+        "Hobab, son of Reuel the Midianite"
+      ],
+      "answer": 3,
+      "explanation": "Please do not leave us, since you know where we should camp and can serve as our eyes.",
+      "ref": "Num 10:29-31"
+    },
+    {
+      "id": "q3",
+      "prompt": "What went ahead of the people on the three-day journey from Sinai?",
+      "choices": [
+        "Moses on foot",
+        "The ark of the covenant",
+        "The tribe of Dan",
+        "A pillar of salt"
+      ],
+      "answer": 1,
+      "explanation": "The ark of the covenant of the LORD traveled ahead of them to seek a resting place.",
+      "ref": "Num 10:33"
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,86 @@
+{
+  "id": "cities-of-refuge",
+  "book": "numbers",
+  "arc": "plains-of-moab",
+  "order": 3,
+  "title": "Cities of refuge",
+  "body": [
+    "Before Israel crosses the Jordan, God tells Moses to set aside six cities of refuge, three on each side of the river. Someone who kills another person by accident can flee there, safe from the relative who seeks revenge.",
+    "The community must judge between murder and accident. Striking someone down with an iron tool, a stone or a club in hatred is murder. A sudden push without hostility, or a stone dropped without seeing, is an accident, and the killer is **protected in the city**.",
+    "The one who killed by accident must stay in the city until the high priest dies. Then he can go home. Blood shed in murder pollutes the land, God says, and he lives among Israel in that land."
+  ],
+  "heads": ["Murder or accident", "Until the high priest dies"],
+  "verses": ["Num 35:9-15", "Num 35:16-24", "Num 35:25-34"],
+  "deeper": [
+    "Joshua later names the six cities: Kedesh, Shechem and Hebron west of the Jordan, and Bezer, Ramoth and Golan to the east. Deuteronomy adds that roads should be kept open so anyone fleeing can reach them.",
+    "Maimonides, the medieval Jewish scholar, followed the Talmud in counting all 48 cities given to the Levites as places of refuge. The Septuagint's version of the law does not mention the death of the high priest."
+  ],
+  "quotes": [
+    {
+      "ref": "Num 35:11",
+      "translation": "BSB",
+      "text": "designate cities to serve as your cities of refuge, so that a person who kills someone unintentionally may flee there.",
+      "speech": [
+        {
+          "who": "god",
+          "text": "designate cities to serve as your cities of refuge, so that a person who kills someone unintentionally may flee there."
+        }
+      ]
+    },
+    {
+      "ref": "Num 35:34",
+      "translation": "BSB",
+      "text": "Do not defile the land where you live and where I dwell. For I, the LORD, dwell among the Israelites.”",
+      "speech": [
+        {
+          "who": "god",
+          "text": "Do not defile the land where you live and where I dwell. For I, the LORD, dwell among the Israelites."
+        }
+      ]
+    }
+  ],
+  "whereToRead": ["Num 35:1-34", "Josh 20:1-9", "Deut 19:1-13"],
+  "claims": [
+    {
+      "text": "God told Moses to set apart six cities of refuge, three east of the Jordan and three in Canaan.",
+      "certainty": "scripture",
+      "refs": ["Num 35:13-14"]
+    },
+    {
+      "text": "The cities were for someone who killed another person unintentionally, to be safe from the avenger of blood.",
+      "certainty": "scripture",
+      "refs": ["Num 35:11-12"]
+    },
+    {
+      "text": "The law separated murder, done in hatred, from killing by accident, done without hostility.",
+      "certainty": "scripture",
+      "refs": ["Num 35:16-23"]
+    },
+    {
+      "text": "The one who killed by accident had to stay in the city of refuge until the death of the high priest.",
+      "certainty": "scripture",
+      "refs": ["Num 35:25-28"]
+    },
+    {
+      "text": "Joshua later named the six cities: Kedesh, Shechem and Hebron west of the Jordan, and Bezer, Ramoth and Golan to the east.",
+      "certainty": "scripture",
+      "refs": ["Josh 20:7-8"]
+    },
+    {
+      "text": "Maimonides, following the Talmud, counted all 48 Levitical cities as places of refuge.",
+      "certainty": "tradition",
+      "sources": ["wikipedia-cities-of-refuge"]
+    }
+  ],
+  "tags": {
+    "passages": ["Num 35:1-34"],
+    "people": ["moses", "joshua"],
+    "places": ["jordan-river", "canaan"],
+    "themes": ["law"]
+  },
+  "card": {
+    "summary": "Six cities are set apart where someone who killed by accident can flee and be safe until the high priest dies.",
+    "quote": 0
+  },
+  "status": "draft"
+}

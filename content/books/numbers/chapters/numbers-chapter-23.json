@@ -1,0 +1,42 @@
+{
+  "id": "numbers-chapter-23",
+  "book": "numbers",
+  "chapter": 23,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What question did Balaam ask about cursing Israel?",
+      "choices": [
+        "How much will you pay me?",
+        "Where is their army?",
+        "How can I curse those whom God has not cursed?",
+        "Who is their king?"
+      ],
+      "answer": 2,
+      "explanation": "How can I curse those whom God has not cursed?",
+      "ref": "Num 23:8"
+    },
+    {
+      "id": "q2",
+      "prompt": "How many altars did Balak build each time?",
+      "choices": ["One", "Seven", "Twelve", "Three"],
+      "answer": 1,
+      "explanation": "He built seven altars and offered a bull and a ram on each altar.",
+      "ref": "Num 23:14"
+    },
+    {
+      "id": "q3",
+      "prompt": "What did Balaam say God is not?",
+      "choices": [
+        "Angry with Moab",
+        "A man, that he should lie",
+        "Far away",
+        "Able to be bought"
+      ],
+      "answer": 1,
+      "explanation": "God is not a man, that he should lie.",
+      "ref": "Num 23:19"
+    }
+  ],
+  "status": "draft"
+}

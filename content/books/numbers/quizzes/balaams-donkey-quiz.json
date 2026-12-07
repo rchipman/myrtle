@@ -1,0 +1,58 @@
+{
+  "id": "balaams-donkey-quiz",
+  "idea": "balaams-donkey",
+  "book": "numbers",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Who hired Balaam to curse Israel?",
+      "choices": [
+        "Pharaoh",
+        "The king of Edom",
+        "Sihon of the Amorites",
+        "Balak, king of Moab"
+      ],
+      "answer": 3,
+      "explanation": "Balak son of Zippor, king of Moab, sent messengers to summon Balaam.",
+      "ref": "Num 22:4-5"
+    },
+    {
+      "id": "q2",
+      "prompt": "Who first saw the angel of the LORD on the road?",
+      "choices": [
+        "Balaam",
+        "Balak's princes",
+        "Balaam's donkey",
+        "Balaam's servants"
+      ],
+      "answer": 2,
+      "explanation": "When the donkey saw the angel of the LORD standing in the road, she turned off the path.",
+      "ref": "Num 22:23",
+      "page": 1
+    },
+    {
+      "id": "q3",
+      "prompt": "How many times did Balaam beat his donkey?",
+      "choices": ["Once", "Seven", "Three", "Twice"],
+      "answer": 2,
+      "explanation": "What have I done to you that you have beaten me these three times?",
+      "ref": "Num 22:28",
+      "page": 1
+    },
+    {
+      "id": "q4",
+      "prompt": "What did Balaam tell Balak he could say?",
+      "choices": [
+        "Whatever Balak paid for",
+        "Curses on all Israel",
+        "Nothing at all",
+        "Only the word God puts in his mouth"
+      ],
+      "answer": 3,
+      "explanation": "I must speak only the word that God puts in my mouth.",
+      "ref": "Num 22:38",
+      "page": 2
+    }
+  ],
+  "status": "draft"
+}

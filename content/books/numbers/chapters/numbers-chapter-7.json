@@ -1,0 +1,47 @@
+{
+  "id": "numbers-chapter-7",
+  "book": "numbers",
+  "chapter": 7,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What did the leaders bring for carrying the tabernacle?",
+      "choices": [
+        "Twelve camels",
+        "Forty donkeys",
+        "Six covered carts and twelve oxen",
+        "Seven chariots"
+      ],
+      "answer": 2,
+      "explanation": "They brought six covered carts and twelve oxen, an ox from each leader and a cart from every two.",
+      "ref": "Num 7:3"
+    },
+    {
+      "id": "q2",
+      "prompt": "Why did the Kohathites get no carts?",
+      "choices": [
+        "They carried the holy objects on their shoulders",
+        "They had no oxen to pull them",
+        "They stayed behind at Sinai",
+        "They were too few"
+      ],
+      "answer": 0,
+      "explanation": "He did not give any to the Kohathites, since they were to carry the holy objects on their shoulders.",
+      "ref": "Num 7:9"
+    },
+    {
+      "id": "q3",
+      "prompt": "Where did Moses hear the voice speaking to him in the tent?",
+      "choices": [
+        "From the lampstand",
+        "From between the cherubim above the mercy seat",
+        "From a burning bush",
+        "From the cloud outside"
+      ],
+      "answer": 1,
+      "explanation": "He heard the voice speaking to him from between the two cherubim above the mercy seat.",
+      "ref": "Num 7:89"
+    }
+  ],
+  "status": "draft"
+}

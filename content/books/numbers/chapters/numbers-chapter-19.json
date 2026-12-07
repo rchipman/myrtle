@@ -1,0 +1,42 @@
+{
+  "id": "numbers-chapter-19",
+  "book": "numbers",
+  "chapter": 19,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What animal's ashes were used for the water of purification?",
+      "choices": [
+        "A white ram",
+        "A red heifer",
+        "A black goat",
+        "A young bull"
+      ],
+      "answer": 1,
+      "explanation": "Bring you an unblemished red heifer that has no defect and has never been under a yoke.",
+      "ref": "Num 19:2"
+    },
+    {
+      "id": "q2",
+      "prompt": "Where were the ashes stored?",
+      "choices": [
+        "In the ark",
+        "In a clean place outside the camp",
+        "In the high priest's tent",
+        "Under the altar"
+      ],
+      "answer": 1,
+      "explanation": "Store them in a ceremonially clean place outside the camp.",
+      "ref": "Num 19:9"
+    },
+    {
+      "id": "q3",
+      "prompt": "How long was someone unclean after touching a dead body?",
+      "choices": ["One day", "Seven days", "Forty days", "Until evening"],
+      "answer": 1,
+      "explanation": "Whoever touches any dead body will be unclean for seven days.",
+      "ref": "Num 19:11"
+    }
+  ],
+  "status": "draft"
+}

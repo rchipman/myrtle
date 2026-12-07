@@ -1,0 +1,42 @@
+{
+  "id": "numbers-chapter-33",
+  "book": "numbers",
+  "chapter": 33,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Who wrote down the stages of Israel's journey?",
+      "choices": [
+        "Moses, at the LORD's command",
+        "Aaron",
+        "Joshua",
+        "The elders"
+      ],
+      "answer": 0,
+      "explanation": "At the LORD's command, Moses recorded the stages of their journey.",
+      "ref": "Num 33:2"
+    },
+    {
+      "id": "q2",
+      "prompt": "How old was Aaron when he died on Mount Hor?",
+      "choices": ["120", "100", "175", "123"],
+      "answer": 3,
+      "explanation": "Aaron was 123 years old when he died on Mount Hor.",
+      "ref": "Num 33:39"
+    },
+    {
+      "id": "q3",
+      "prompt": "What would the people left in the land become if Israel did not drive them out?",
+      "choices": [
+        "Their servants",
+        "Their teachers",
+        "Their allies",
+        "Barbs in their eyes and thorns in their sides"
+      ],
+      "answer": 3,
+      "explanation": "Those you allow to remain will become barbs in your eyes and thorns in your sides.",
+      "ref": "Num 33:55"
+    }
+  ],
+  "status": "draft"
+}

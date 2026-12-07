@@ -1,0 +1,89 @@
+{
+  "id": "numbers",
+  "osis": "Num",
+  "title": "Numbers",
+  "genre": "law",
+  "bigIdea": "Israel sets out from Sinai for the promised land, loses its nerve, and wanders forty years until a new generation stands at the Jordan.",
+  "context": {
+    "author": {
+      "text": "Tradition names Moses as the author of Numbers; most modern scholars see a long history of writing and editing.",
+      "certainty": "debated",
+      "sources": ["wikipedia-book-of-numbers"],
+      "positions": [
+        {
+          "label": "Moses",
+          "text": "Jewish and Christian tradition holds that Moses wrote the five books of the Torah, including Numbers.",
+          "sources": ["wikipedia-book-of-numbers"]
+        },
+        {
+          "label": "Later editors",
+          "text": "Many modern scholars think priestly writers edited older material into the book's final form, possibly in the early Persian period.",
+          "sources": ["wikipedia-book-of-numbers"]
+        }
+      ]
+    },
+    "setting": {
+      "text": "Numbers opens at Mount Sinai in the second year after the exodus. It ends about forty years later on the plains of Moab, across the Jordan from Jericho.",
+      "certainty": "scripture",
+      "refs": ["Num 1:1", "Num 33:38", "Num 36:13"]
+    },
+    "date": {
+      "text": "When Numbers reached its final form is debated.",
+      "certainty": "debated",
+      "sources": ["wikipedia-book-of-numbers"],
+      "positions": [
+        {
+          "label": "In the wilderness",
+          "text": "Tradition places its writing in Moses' lifetime, during the wilderness years.",
+          "sources": ["wikipedia-book-of-numbers"]
+        },
+        {
+          "label": "Persian period",
+          "text": "Many modern scholars think its final form dates from about the 5th century BC.",
+          "sources": ["wikipedia-book-of-numbers"]
+        }
+      ]
+    },
+    "manuscripts": {
+      "text": "Two tiny silver scrolls from Ketef Hinnom, near Jerusalem, carry the blessing of Numbers 6 and date from about 600 BC, the oldest known Bible text. The Greek Septuagint translation was made in about the 3rd century BC. The oldest complete Hebrew text is in the Leningrad Codex, copied in AD 1008.",
+      "certainty": "consensus",
+      "sources": [
+        "wikipedia-ketef-hinnom",
+        "wikipedia-septuagint",
+        "wikipedia-leningrad-codex"
+      ]
+    }
+  },
+  "storyPlace": "exodus",
+  "readingMinutes": 140,
+  "arcs": [
+    {
+      "id": "ready-to-march",
+      "title": "Ready to march",
+      "range": "Num 1-10",
+      "summary": "Israel is counted and camped around the tabernacle at Sinai. Then the cloud lifts and the march begins.",
+      "era": "exodus"
+    },
+    {
+      "id": "wilderness-years",
+      "title": "Forty years in the wilderness",
+      "range": "Num 11-25",
+      "summary": "Complaints, a failed first try at the land and a sentence of forty years. Rebellion, a bronze snake and a hired prophet who can only bless.",
+      "era": "exodus"
+    },
+    {
+      "id": "plains-of-moab",
+      "title": "On the plains of Moab",
+      "range": "Num 26-36",
+      "summary": "A new generation is counted beside the Jordan. Joshua is named to lead them, and the land is planned out before they cross.",
+      "era": "exodus"
+    }
+  ],
+  "tags": {
+    "passages": ["Num 1-36"],
+    "people": ["moses", "aaron", "miriam", "joshua", "caleb", "balaam"],
+    "places": ["mount-sinai", "kadesh", "moab", "jordan-river"],
+    "themes": ["faith", "sin", "forgiveness", "promise"]
+  },
+  "status": "draft"
+}

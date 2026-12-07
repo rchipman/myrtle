@@ -1,0 +1,42 @@
+{
+  "id": "numbers-chapter-31",
+  "book": "numbers",
+  "chapter": 31,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Whom did God tell Moses to take vengeance on?",
+      "choices": [
+        "The Egyptians",
+        "The Edomites",
+        "The Amalekites",
+        "The Midianites"
+      ],
+      "answer": 3,
+      "explanation": "Take vengeance on the Midianites for the Israelites.",
+      "ref": "Num 31:2"
+    },
+    {
+      "id": "q2",
+      "prompt": "Which seer was killed with the kings of Midian?",
+      "choices": ["Jethro", "Balaam son of Beor", "Balak", "Hobab"],
+      "answer": 1,
+      "explanation": "They also killed Balaam son of Beor with the sword.",
+      "ref": "Num 31:8"
+    },
+    {
+      "id": "q3",
+      "prompt": "What did the officers report after counting their soldiers?",
+      "choices": [
+        "Half were lost",
+        "Not one was missing",
+        "Twelve were killed",
+        "Joshua was wounded"
+      ],
+      "answer": 1,
+      "explanation": "Your servants have counted the soldiers under our command, and not one of us is missing.",
+      "ref": "Num 31:49"
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,48 @@
+{
+  "id": "a-star-out-of-jacob-quiz",
+  "idea": "a-star-out-of-jacob",
+  "book": "numbers",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What did Balaam do each time Balak asked him to curse Israel?",
+      "choices": [
+        "He cursed Moab",
+        "He ran away",
+        "He stayed silent",
+        "He blessed Israel"
+      ],
+      "answer": 3,
+      "explanation": "Balak said, I summoned you to curse my enemies, but you have blessed them these three times.",
+      "ref": "Num 24:10"
+    },
+    {
+      "id": "q2",
+      "prompt": "Finish Balaam's words: God is not a man, that he should...",
+      "choices": ["Sleep", "Lie", "Grow tired", "Be seen"],
+      "answer": 1,
+      "explanation": "God is not a man, that he should lie, or a son of man, that he should change his mind.",
+      "ref": "Num 23:19",
+      "page": 1
+    },
+    {
+      "id": "q3",
+      "prompt": "What did Balaam see coming forth from Jacob?",
+      "choices": ["A river", "A star", "A lion", "A great tree"],
+      "answer": 1,
+      "explanation": "A star will come forth from Jacob, and a scepter will arise from Israel.",
+      "ref": "Num 24:17",
+      "page": 2
+    },
+    {
+      "id": "q4",
+      "prompt": "Which Jewish prayer begins with Balaam's words, How lovely are your tents?",
+      "choices": ["Ma Tovu", "The Shema", "The Kaddish", "The Amidah"],
+      "answer": 0,
+      "explanation": "Ma Tovu, said on entering a synagogue, begins with Numbers 24:5.",
+      "ref": "Num 24:5",
+      "page": 1
+    }
+  ],
+  "status": "draft"
+}

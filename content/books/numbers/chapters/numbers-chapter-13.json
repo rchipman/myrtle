@@ -1,0 +1,37 @@
+{
+  "id": "numbers-chapter-13",
+  "book": "numbers",
+  "chapter": 13,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What was Joshua's name before Moses renamed him?",
+      "choices": ["Hobab", "Hur", "Hoshea", "Nun"],
+      "answer": 2,
+      "explanation": "Moses gave to Hoshea son of Nun the name Joshua.",
+      "ref": "Num 13:16"
+    },
+    {
+      "id": "q2",
+      "prompt": "Whose descendants did the spies see at Hebron?",
+      "choices": ["Anak's", "Esau's", "Lot's", "Ishmael's"],
+      "answer": 0,
+      "explanation": "They came to Hebron, where Ahiman, Sheshai and Talmai, the descendants of Anak, dwelled.",
+      "ref": "Num 13:22"
+    },
+    {
+      "id": "q3",
+      "prompt": "What did Caleb say to the people after the report?",
+      "choices": [
+        "We should go back to Egypt",
+        "We must wait forty days",
+        "We are like grasshoppers",
+        "We must go up and take the land"
+      ],
+      "answer": 3,
+      "explanation": "We must go up and take possession of the land, for we can certainly conquer it!",
+      "ref": "Num 13:30"
+    }
+  ],
+  "status": "draft"
+}
