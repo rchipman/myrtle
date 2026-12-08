@@ -15,9 +15,22 @@ import { ChevronLeft, ChevronRight } from "lucide-react";
 import { useEffect, useRef, useState } from "react";
 import type { ShelfGroup } from "@/lib/content/shelf";
 import { bibleHref } from "@/lib/bible/bible-href";
+import { BOOKS } from "@/lib/bible/books";
 import { cn } from "@/lib/cn";
 
 const TONES = ["spine-tone-0", "spine-tone-1", "spine-tone-2"];
+
+/**
+ * Each spine's sketched binding (Rob, 2026-12-07): dark leather for a written
+ * book, pale linen for the rest, three of each in /art/covers/sketch/spines/
+ * (Gemini Flash, AI-assisted sketches). A book always gets the same one, and
+ * neighbours differ; globals.css draws it, mirrored on every other book.
+ */
+const SKETCH_ORDER = [0, 2, 1, 2, 0, 1];
+function spineSketch(osis: string, written: boolean) {
+  const i = BOOKS.findIndex((x) => x.osis === osis);
+  return `${written ? "dark" : "pale"}-${SKETCH_ORDER[i % 6] + 1}${i % 2 ? "-flip" : ""}`;
+}
 /** How long the spine takes to slide up before the book opens (globals.css). */
 const PULL_MS = 340;
 
@@ -105,6 +118,7 @@ export function Bookshelf({ groups }: { groups: ShelfGroup[] }) {
                       width: `${b.size.width}rem`,
                     };
                     const id = b.id;
+                    const sketch = spineSketch(b.osis, !!id);
                     if (!id)
                       return (
                         <li key={b.osis}>
@@ -112,6 +126,7 @@ export function Bookshelf({ groups }: { groups: ShelfGroup[] }) {
                             href={bibleHref(b.osis, 1)}
                             style={style}
                             title={`${b.name}: read the Bible text`}
+                            data-sketch={sketch}
                             className="spine spine-unwritten"
                           >
                             <span className="spine-title">{b.name}</span>
@@ -131,6 +146,7 @@ export function Bookshelf({ groups }: { groups: ShelfGroup[] }) {
                             else spines.current.delete(id);
                           }}
                           style={style}
+                          data-sketch={sketch}
                           onClick={(e) => take(e, id, href)}
                           className={cn(
                             "spine spine-written",

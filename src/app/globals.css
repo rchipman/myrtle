@@ -714,6 +714,105 @@ html .tr-pair[data-pick="KJV"] [data-tr="BSB"] {
   outline: 2px solid var(--focus);
   outline-offset: 2px;
 }
+/* The sketched bindings (bookshelf.tsx): an unfinished painted spine under
+   the title, its own bands in place of the drawn ones. Hidden with the rest
+   of the AI art when the reader turns it fully off. */
+.spine[data-sketch] {
+  background-size: 100% 100%;
+  background-repeat: no-repeat;
+  border: 0;
+  box-shadow:
+    inset 1px 0 0 rgb(255 255 255 / 0.12),
+    inset -2px 0 0 rgb(0 0 0 / 0.22);
+}
+.spine[data-sketch]::before,
+.spine[data-sketch]::after {
+  display: none;
+}
+.spine[data-sketch^="dark"] {
+  color: #f3ead9;
+}
+/* The title on a label, as on an old binding, so the painted ornaments
+   never fight it. */
+.spine[data-sketch] .spine-title {
+  padding: 0.4rem 0.15rem;
+  border-radius: 2px;
+}
+.spine[data-sketch^="dark"] .spine-title {
+  background: rgb(28 20 14 / 0.72);
+  box-shadow: 0 0 0 1px rgb(214 180 110 / 0.45);
+}
+.spine[data-sketch^="pale"] .spine-title {
+  background: rgb(248 242 230 / 0.88);
+  box-shadow: 0 0 0 1px rgb(61 49 40 / 0.35);
+}
+.spine[data-sketch^="pale"] {
+  color: #3d3128;
+}
+.spine[data-sketch^="pale"]:hover {
+  color: #1d1712;
+}
+[data-theme="ink"] .spine[data-sketch^="pale"] {
+  filter: brightness(0.82);
+}
+.spine[data-sketch$="-flip"] {
+  background-position: center;
+  /* mirror the binding, not the title */
+  background-image: none;
+}
+.spine[data-sketch$="-flip"]::before {
+  content: "";
+  display: block;
+  position: absolute;
+  inset: 0;
+  height: auto;
+  background: var(--spine-art) center / 100% 100% no-repeat;
+  scale: -1 1;
+  z-index: 0;
+}
+.spine[data-sketch] > * {
+  position: relative;
+  z-index: 1;
+}
+.spine[data-sketch^="dark-1"] {
+  --spine-art: url(/art/covers/sketch/spines/dark-1.webp);
+}
+.spine[data-sketch^="dark-2"] {
+  --spine-art: url(/art/covers/sketch/spines/dark-2.webp);
+}
+.spine[data-sketch^="dark-3"] {
+  --spine-art: url(/art/covers/sketch/spines/dark-3.webp);
+}
+.spine[data-sketch^="pale-1"] {
+  --spine-art: url(/art/covers/sketch/spines/pale-1.webp);
+}
+.spine[data-sketch^="pale-2"] {
+  --spine-art: url(/art/covers/sketch/spines/pale-2.webp);
+}
+.spine[data-sketch^="pale-3"] {
+  --spine-art: url(/art/covers/sketch/spines/pale-3.webp);
+}
+.spine[data-sketch]:not([data-sketch$="-flip"]) {
+  background-image: var(--spine-art);
+}
+html[data-ai-art="off"] .spine[data-sketch] {
+  background-image: none;
+}
+html[data-ai-art="off"] .spine[data-sketch]::before {
+  display: none;
+}
+html[data-ai-art="off"] .spine[data-sketch] .spine-title {
+  background: none;
+  box-shadow: none;
+}
+html[data-ai-art="off"] .spine[data-sketch^="dark"] {
+  background-color: var(--spine-bg, var(--ink));
+}
+html[data-ai-art="off"] .spine[data-sketch^="pale"] {
+  background-color: var(--surface-sunken);
+  border: 1px solid var(--rule-strong);
+  color: var(--ink-muted);
+}
 .shelf-arrow {
   display: inline-flex;
   align-items: center;
