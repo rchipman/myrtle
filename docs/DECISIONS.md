@@ -458,3 +458,4 @@ Rob asked for bold to reinforce key points, and for the words of God and Jesus t
 - 2026-12-07: The review plus also sits on the My Journey page medallion, as a link to the review; both plus marks made a size smaller (Rob).
 - 2026-12-07: Review plus: a soft drop shadow, and on the top-bar badge it sits inside the pill so the nav strip (which scrolls on phones and so clips) no longer cuts it off (Rob).
 - 2026-12-07: KJV LibriVox word timings for Gen, Exod, Lev, Num, Deut, Ruth, 2 Sam, Ps, Isa, Jer, Dan, Jonah, Zech, Matt, Mark, Luke, John, Rom (617 chapters). Exodus 22 is missing from the recording, so it shows KJV text without a player.
+- 2026-12-07: Daniel and Zechariah pictures (Commons, public domain or CC, all draft): book author/setting/manuscripts slots, 29 Daniel and 7 Zechariah idea pictures, 12 chapter pictures (Dan 7 a new Doré). Unfilled slots keep their briefs; daniels-prayer and seven Zechariah ideas found nothing fitting.
