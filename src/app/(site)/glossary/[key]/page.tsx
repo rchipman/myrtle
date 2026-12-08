@@ -1,7 +1,12 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { ArrowRight, MapPin } from "lucide-react";
+import Image from "next/image";
+import { ArrowRight, BookOpen, MapPin } from "lucide-react";
+import { SheetRail, type RailGroup } from "@/components/myrtle/sheet-rail";
+import { verseHref } from "@/lib/bible/bible-href";
+import { ideaPageArt } from "@/lib/idea-art";
+import { sheetTypeOf } from "@/lib/one-sheet";
 import { ClaimLine } from "@/components/myrtle/claim-line";
 import { todayLinks } from "@/components/myrtle/mention-entry";
 import { SheetAtlas } from "@/components/myrtle/sheet-atlas";
@@ -69,23 +74,146 @@ const LINK =
   "font-medium text-ink underline decoration-rule-strong underline-offset-2 hover:decoration-ink";
 
 /** The entries it is tagged with, as links to their own sheets. */
+/**
+ * What it is tagged with, grouped by what each thing is (Rob, 2026-12-08:
+ * "related links (powers, peoples, people)"), each with its picture. Which
+ * groups lead, and what they are called, follow the sheet's type ("related
+ * links could be different per type"): a place leads with who held it, a
+ * person with the people in their story, a power with its peoples and rulers.
+ */
+type Group =
+  "power" | "peoples" | "people" | "places" | "gods" | "things" | "themes";
+const GROUP_TYPES: Record<Group, string[]> = {
+  power: ["power"],
+  peoples: ["people-group"],
+  people: ["person"],
+  places: ["settlement", "land", "landmark"],
+  gods: ["god", "spirit", "other-god"],
+  things: ["term"],
+  themes: ["theme"],
+};
+const DEFAULT_TITLE: Record<Group, string> = {
+  power: "Powers",
+  peoples: "Peoples",
+  people: "People",
+  places: "Places",
+  gods: "God and the gods",
+  things: "Things",
+  themes: "Themes",
+};
+const PLACE: [Group, string?][] = [
+  ["power", "Powers that held it"],
+  ["peoples", "Peoples who lived there"],
+  ["people", "People there"],
+  ["places", "Places nearby"],
+  ["gods", "Gods worshipped there"],
+  ["themes"],
+  ["things"],
+];
+const RELATED: Record<string, [Group, string?][]> = {
+  settlement: PLACE,
+  land: PLACE,
+  landmark: PLACE,
+  person: [
+    ["people", "People in their story"],
+    ["places", "Where they went"],
+    ["peoples"],
+    ["power", "Powers they lived under"],
+    ["gods"],
+    ["themes"],
+    ["things"],
+  ],
+  power: [
+    ["peoples", "Peoples it ruled"],
+    ["people", "Rulers and people"],
+    ["places", "Its places"],
+    ["power", "Rivals and neighbours"],
+    ["gods", "Its gods"],
+    ["themes"],
+    ["things"],
+  ],
+  "people-group": [
+    ["places", "Their land and towns"],
+    ["people", "Their people"],
+    ["power", "Powers"],
+    ["peoples", "Neighbours"],
+    ["gods", "Their gods"],
+    ["themes"],
+    ["things"],
+  ],
+  god: [
+    ["people", "People who met God"],
+    ["places", "Places of meeting"],
+    ["themes"],
+    ["things"],
+    ["gods", "Other gods"],
+    ["peoples"],
+    ["power"],
+  ],
+  spirit: [
+    ["people", "People they came to"],
+    ["places"],
+    ["gods"],
+    ["themes"],
+    ["things"],
+    ["peoples"],
+    ["power"],
+  ],
+  "other-god": [
+    ["peoples", "Who worshipped it"],
+    ["places", "Where it was worshipped"],
+    ["people"],
+    ["power"],
+    ["gods", "Other gods"],
+    ["themes"],
+    ["things"],
+  ],
+  term: [
+    ["themes"],
+    ["things", "Related things"],
+    ["people"],
+    ["places"],
+    ["peoples"],
+    ["gods"],
+    ["power"],
+  ],
+  theme: [
+    ["themes", "Related themes"],
+    ["people", "People who show it"],
+    ["things"],
+    ["places"],
+    ["peoples"],
+    ["gods"],
+    ["power"],
+  ],
+};
+
 function connected(e: Entity) {
   const all = new Map(visible().map((x) => [`${x.kind}:${x.id}`, x]));
-  const groups = [
-    ["People", "person", e.tags.people],
-    ["Places", "place", e.tags.places],
-    ["Objects", "object", e.tags.objects],
-    ["Themes", "theme", e.tags.themes],
-  ] as const;
-  return groups
-    .map(([title, kind, ids]) => ({
-      title,
-      items: ids.flatMap((id) => {
-        const x = all.get(`${kind}:${id}`);
-        return x
-          ? [{ href: `/glossary/${glossaryKey(kind, id)}`, name: x.name }]
-          : [];
-      }),
+  const tagged = (
+    [
+      ["person", e.tags.people],
+      ["place", e.tags.places],
+      ["object", e.tags.objects],
+      ["theme", e.tags.themes],
+    ] as const
+  ).flatMap(([kind, ids]) =>
+    ids.flatMap((id) => {
+      const x = all.get(`${kind}:${id}`);
+      return x ? [x] : [];
+    }),
+  );
+  return (RELATED[sheetTypeOf(e)] ?? PLACE)
+    .map(([group, title]) => ({
+      title: title ?? DEFAULT_TITLE[group],
+      items: tagged
+        .filter((x) => GROUP_TYPES[group].includes(sheetTypeOf(x)))
+        .map((x) => ({
+          href: `/glossary/${glossaryKey(x.kind, x.id)}`,
+          name: x.name,
+          kind: x.kind,
+          portrait: getPortrait(x.portrait) ? x.portrait : undefined,
+        })),
     }))
     .filter((g) => g.items.length > 0);
 }
@@ -125,6 +253,7 @@ function readIn(e: Entity) {
         href: `/read/${b.id}/${i.id}`,
         title: i.title,
         book: b.title,
+        picture: ideaPageArt(b.id, i.id)[0]?.image,
       })),
   );
 }
@@ -227,6 +356,38 @@ export default async function Page({ params }: PageProps<"/glossary/[key]">) {
     );
   };
 
+  const toc = [
+    { id: "short", title: "In short" },
+    ...(spot ? [{ id: "sheet-map", title: "On the map" }] : []),
+    ...(!spot && eras.length > 0
+      ? [{ id: "eras", title: "Through the story" }]
+      : []),
+    ...rest.map((s) => ({ id: `s-${s.key}`, title: s.title })),
+    ...(sheet.loose.length > 0
+      ? [
+          {
+            id: "known",
+            title: rest.length > 0 ? "More we know" : "What we know",
+          },
+        ]
+      : []),
+    ...(e.tags.passages.length > 0 || ideas.length > 0
+      ? [{ id: "shows-up", title: "In the Bible" }]
+      : []),
+    ...(sources.length > 0 ? [{ id: "sources", title: "Sources" }] : []),
+  ];
+  const face = (x: (typeof links)[number]["items"][number], size: number) => (
+    <Portrait id={x.portrait ?? ""} alt="" kind={x.kind} size={size} />
+  );
+  const related: RailGroup[] = links.map((g) => ({
+    title: g.title,
+    items: g.items.map((x) => ({
+      href: x.href,
+      name: x.name,
+      face: face(x, 28),
+    })),
+  }));
+
   return (
     <div className="pb-16">
       <Breadcrumb
@@ -236,214 +397,291 @@ export default async function Page({ params }: PageProps<"/glossary/[key]">) {
         ]}
       />
 
-      <article className="mt-6 max-w-3xl">
-        <ReadingSurface>
-          <header className="flex items-start gap-5">
-            <Portrait
-              id={portrait ?? ""}
-              alt={portrait ? "" : e.name}
-              kind={e.kind}
-              size={112}
-            />
-            <div className="min-w-0 flex-1">
-              <p className="flex flex-wrap items-center gap-x-2 gap-y-1 font-sans text-xs font-medium tracking-[0.14em] text-ink-muted uppercase">
-                <span>{sheet.label}</span>
-                {e.status === "draft" && (
-                  <span className="rounded-sm border border-dashed border-ink-muted px-1 tracking-normal normal-case">
-                    draft
-                  </span>
-                )}
-              </p>
-              <h1 className="mt-2 font-read text-read-3 leading-read-tight font-medium text-balance">
-                {e.name}
-              </h1>
-              {e.say && <SayName name={e.name} say={e.say} className="mt-1" />}
-              {e.original && (
-                <OriginalName original={e.original} className="mt-2" />
-              )}
-              {e.aliases.length > 0 && (
-                <p className="mt-2 font-sans text-sm text-ink-muted">
-                  Also called {e.aliases.join(", ")}
+      <div className="mt-6 xl:grid xl:grid-cols-[minmax(0,48rem)_14rem] xl:gap-16">
+        <article className="min-w-0 max-w-3xl">
+          <ReadingSurface>
+            <header className="flex items-start gap-5">
+              <Portrait
+                id={portrait ?? ""}
+                alt={portrait ? "" : e.name}
+                kind={e.kind}
+                size={112}
+              />
+              <div className="min-w-0 flex-1">
+                <p className="flex flex-wrap items-center gap-x-2 gap-y-1 font-sans text-xs font-medium tracking-[0.14em] text-ink-muted uppercase">
+                  <span>{sheet.label}</span>
+                  {e.status === "draft" && (
+                    <span className="rounded-sm border border-dashed border-ink-muted px-1 tracking-normal normal-case">
+                      draft
+                    </span>
+                  )}
                 </p>
+                <h1 className="mt-2 font-read text-read-3 leading-read-tight font-medium text-balance">
+                  {e.name}
+                </h1>
+                {e.say && (
+                  <SayName name={e.name} say={e.say} className="mt-1" />
+                )}
+                {e.original && (
+                  <OriginalName original={e.original} className="mt-2" />
+                )}
+                {e.aliases.length > 0 && (
+                  <p className="mt-2 font-sans text-sm text-ink-muted">
+                    Also called {e.aliases.join(", ")}
+                  </p>
+                )}
+              </div>
+            </header>
+
+            <section aria-labelledby="short" className="mt-6">
+              <h2 id="short" className={HEADING}>
+                In short
+              </h2>
+              <div className="prose-myrtle">
+                {shortParas.map((_, i) => (
+                  <p key={i}>{para("short")}</p>
+                ))}
+              </div>
+            </section>
+
+            {atlas && !spot && (
+              <p className="mt-6 font-sans text-sm">
+                <Link
+                  href={atlas}
+                  className={`${LINK} inline-flex items-center gap-1`}
+                >
+                  <MapPin aria-hidden className="size-3.5" />
+                  Open in the Atlas
+                </Link>
+              </p>
+            )}
+
+            {spot && (
+              <section
+                id="sheet-map"
+                aria-label={`${e.name} on the map`}
+                className="mt-8 scroll-mt-24"
+              >
+                <SheetAtlas
+                  here={{ name: e.name, lat: spot.lat, lon: spot.lon }}
+                  near={near}
+                  eras={eras}
+                  powers={powerLinks}
+                  atlasHref={atlas}
+                  today={
+                    spot.confidence === "certain" ||
+                    spot.confidence === "likely"
+                      ? todayLinks(spot.lat, spot.lon)
+                      : []
+                  }
+                />
+              </section>
+            )}
+
+            {!spot && eras.length > 0 && (
+              <section aria-labelledby="eras" className="mt-8">
+                <h2 id="eras" className={HEADING}>
+                  Through the story
+                </h2>
+                <dl className="space-y-1.5 font-sans text-sm">
+                  {eras.map((x) => (
+                    <div key={x.era} className="flex gap-3">
+                      <dt className="w-36 shrink-0 text-ink-muted">
+                        {x.label}
+                      </dt>
+                      <dd>{x.text}</dd>
+                    </div>
+                  ))}
+                </dl>
+              </section>
+            )}
+
+            {rest.map((s) => (
+              <section
+                key={s.key}
+                aria-labelledby={`s-${s.key}`}
+                className="mt-8"
+              >
+                <h2 id={`s-${s.key}`} className={HEADING}>
+                  {s.title}
+                </h2>
+                <SheetStats stats={s.stats} notes={notes} />
+                {s.paragraphs.length > 0 && (
+                  <div className="prose-myrtle">
+                    {s.paragraphs.map((_, i) => (
+                      <p key={i}>{para(s.key)}</p>
+                    ))}
+                  </div>
+                )}
+                {s.callout && (
+                  <SheetCallout kind={s.callout.kind}>
+                    {para(s.key)}
+                  </SheetCallout>
+                )}
+                {s.claims.length > 0 && (
+                  <div className="mt-3 space-y-4">
+                    {s.claims.map((c) => (
+                      <ClaimLine key={c.text} claim={c} notes={notes} />
+                    ))}
+                  </div>
+                )}
+                {s.figure && (
+                  <OutsidePicture
+                    img={s.figure}
+                    sizes="(min-width: 768px) 42rem, 100vw"
+                    aspect="aspect-[16/9]"
+                    className="mt-6"
+                  />
+                )}
+              </section>
+            ))}
+          </ReadingSurface>
+
+          {sheet.loose.length > 0 && (
+            <section aria-labelledby="known" className="mt-10">
+              <h2 id="known" className={HEADING}>
+                {rest.length > 0 ? "More we know" : "What we know"}
+              </h2>
+              <div className="space-y-4">
+                {sheet.loose.map((c) => (
+                  <ClaimLine key={c.text} claim={c} notes={notes} />
+                ))}
+              </div>
+            </section>
+          )}
+
+          {(e.tags.passages.length > 0 || ideas.length > 0) && (
+            <section aria-labelledby="shows-up" className="mt-10">
+              <h2 id="shows-up" className={HEADING}>
+                In the Bible
+              </h2>
+              {e.tags.passages.length > 0 && (
+                <ul className="flex flex-wrap gap-2 font-sans text-sm">
+                  {e.tags.passages.map((r) => {
+                    const to = isValidRef(r) ? verseHref(r) : undefined;
+                    const label = isValidRef(r) ? formatRef(r) : r;
+                    const pill =
+                      "inline-flex items-center gap-1.5 rounded-full border border-rule bg-surface-raised px-3 py-1 text-ink";
+                    return (
+                      <li key={r}>
+                        {to ? (
+                          <Link
+                            href={to.href}
+                            className={`${pill} transition-colors hover:border-rule-strong hover:bg-surface-sunken`}
+                          >
+                            <BookOpen
+                              aria-hidden
+                              className="size-3.5 text-ink-muted"
+                            />
+                            {label}
+                          </Link>
+                        ) : (
+                          <span className={pill}>{label}</span>
+                        )}
+                      </li>
+                    );
+                  })}
+                </ul>
               )}
-            </div>
-          </header>
+              {ideas.length > 0 && (
+                <>
+                  <h3 className="mt-6 mb-3 font-sans text-sm font-medium text-ink-muted">
+                    Key ideas that meet {e.name}
+                  </h3>
+                  <ul className="grid gap-3 sm:grid-cols-2">
+                    {ideas.map((i) => (
+                      <li key={i.href}>
+                        <Link
+                          href={i.href}
+                          className="group flex h-full items-center gap-3 rounded-lg border border-rule bg-surface-raised p-2 pr-3 transition-colors hover:border-rule-strong hover:bg-surface-sunken"
+                        >
+                          <span className="relative flex size-14 shrink-0 items-center justify-center overflow-hidden rounded-md bg-surface-sunken text-ink-muted/50">
+                            {i.picture ? (
+                              <Image
+                                src={i.picture.src}
+                                alt=""
+                                fill
+                                sizes="56px"
+                                className="object-cover"
+                              />
+                            ) : (
+                              <BookOpen aria-hidden className="size-5" />
+                            )}
+                          </span>
+                          <span className="min-w-0">
+                            <span className="block font-sans text-[0.68rem] font-semibold tracking-[0.12em] text-ink-muted uppercase">
+                              {i.book}
+                            </span>
+                            <span className="mt-0.5 block font-read text-base leading-snug text-ink group-hover:underline group-hover:decoration-rule-strong group-hover:underline-offset-2">
+                              {i.title}
+                            </span>
+                          </span>
+                        </Link>
+                      </li>
+                    ))}
+                  </ul>
+                </>
+              )}
+            </section>
+          )}
 
-          <section aria-labelledby="short" className="mt-6">
-            <h2 id="short" className={HEADING}>
-              In short
-            </h2>
-            <div className="prose-myrtle">
-              {shortParas.map((_, i) => (
-                <p key={i}>{para("short")}</p>
-              ))}
-            </div>
-          </section>
-
-          {atlas && !spot && (
-            <p className="mt-6 font-sans text-sm">
+          {dive && (
+            <p className="mt-10 font-sans">
               <Link
-                href={atlas}
+                href={`/deep-dives/${dive.id}`}
                 className={`${LINK} inline-flex items-center gap-1`}
               >
-                <MapPin aria-hidden className="size-3.5" />
-                Open in the Atlas
+                Take the deep dive
+                <ArrowRight aria-hidden className="size-3.5" />
               </Link>
             </p>
           )}
 
-          {spot && (
-            <section aria-label={`${e.name} on the map`} className="mt-8">
-              <SheetAtlas
-                here={{ name: e.name, lat: spot.lat, lon: spot.lon }}
-                near={near}
-                eras={eras}
-                powers={powerLinks}
-                atlasHref={atlas}
-                today={
-                  spot.confidence === "certain" || spot.confidence === "likely"
-                    ? todayLinks(spot.lat, spot.lon)
-                    : []
-                }
-              />
-            </section>
-          )}
-
-          {!spot && eras.length > 0 && (
-            <section aria-labelledby="eras" className="mt-8">
-              <h2 id="eras" className={HEADING}>
-                Through the story
+          {links.length > 0 && (
+            <section aria-labelledby="connected" className="mt-10 xl:hidden">
+              <h2 id="connected" className={HEADING}>
+                Connected
               </h2>
-              <dl className="space-y-1.5 font-sans text-sm">
-                {eras.map((x) => (
-                  <div key={x.era} className="flex gap-3">
-                    <dt className="w-36 shrink-0 text-ink-muted">{x.label}</dt>
-                    <dd>{x.text}</dd>
+              <div className="space-y-4">
+                {links.map((g) => (
+                  <div key={g.title}>
+                    <h3 className="mb-2 font-sans text-sm font-medium text-ink-muted">
+                      {g.title}
+                    </h3>
+                    <ul className="flex flex-wrap gap-2 font-sans text-sm">
+                      {g.items.map((x) => (
+                        <li key={x.href}>
+                          <Link
+                            href={x.href}
+                            className="inline-flex items-center gap-2 rounded-full border border-rule bg-surface-raised py-1 pr-3.5 pl-1 text-ink transition-colors hover:border-rule-strong hover:bg-surface-sunken"
+                          >
+                            {face(x, 28)}
+                            {x.name}
+                          </Link>
+                        </li>
+                      ))}
+                    </ul>
                   </div>
                 ))}
-              </dl>
+              </div>
             </section>
           )}
 
-          {rest.map((s) => (
+          {sources.length > 0 && (
             <section
-              key={s.key}
-              aria-labelledby={`s-${s.key}`}
-              className="mt-8"
+              id="sources"
+              className="mt-10 scroll-mt-24 border-t border-rule pt-4"
             >
-              <h2 id={`s-${s.key}`} className={HEADING}>
-                {s.title}
-              </h2>
-              <SheetStats stats={s.stats} notes={notes} />
-              {s.paragraphs.length > 0 && (
-                <div className="prose-myrtle">
-                  {s.paragraphs.map((_, i) => (
-                    <p key={i}>{para(s.key)}</p>
-                  ))}
-                </div>
-              )}
-              {s.callout && (
-                <SheetCallout kind={s.callout.kind}>{para(s.key)}</SheetCallout>
-              )}
-              {s.claims.length > 0 && (
-                <div className="mt-3 space-y-4">
-                  {s.claims.map((c) => (
-                    <ClaimLine key={c.text} claim={c} notes={notes} />
-                  ))}
-                </div>
-              )}
-              {s.figure && (
-                <OutsidePicture
-                  img={s.figure}
-                  sizes="(min-width: 768px) 42rem, 100vw"
-                  aspect="aspect-[16/9]"
-                  className="mt-6"
-                />
-              )}
+              <SourcesList sources={sources} numbered />
             </section>
-          ))}
-        </ReadingSurface>
-
-        {sheet.loose.length > 0 && (
-          <section aria-labelledby="known" className="mt-10">
-            <h2 id="known" className={HEADING}>
-              {rest.length > 0 ? "More we know" : "What we know"}
-            </h2>
-            <div className="space-y-4">
-              {sheet.loose.map((c) => (
-                <ClaimLine key={c.text} claim={c} notes={notes} />
-              ))}
-            </div>
-          </section>
+          )}
+        </article>
+        {toc.length > 2 && (
+          <aside className="hidden xl:block">
+            <SheetRail toc={toc} related={related} />
+          </aside>
         )}
-
-        {(e.tags.passages.length > 0 || ideas.length > 0) && (
-          <section aria-labelledby="shows-up" className="mt-10">
-            <h2 id="shows-up" className={HEADING}>
-              Where it shows up
-            </h2>
-            {e.tags.passages.length > 0 && (
-              <ul className="flex flex-wrap gap-x-4 gap-y-1 font-sans text-sm">
-                {e.tags.passages.map((r) => (
-                  <li key={r}>{isValidRef(r) ? formatRef(r) : r}</li>
-                ))}
-              </ul>
-            )}
-            {ideas.length > 0 && (
-              <ul className="mt-3 space-y-1 font-sans text-sm">
-                {ideas.map((i) => (
-                  <li key={i.href}>
-                    <Link href={i.href} className={LINK}>
-                      {i.title}
-                    </Link>{" "}
-                    <span className="text-ink-muted">· {i.book}</span>
-                  </li>
-                ))}
-              </ul>
-            )}
-          </section>
-        )}
-
-        {dive && (
-          <p className="mt-10 font-sans">
-            <Link
-              href={`/deep-dives/${dive.id}`}
-              className={`${LINK} inline-flex items-center gap-1`}
-            >
-              Take the deep dive
-              <ArrowRight aria-hidden className="size-3.5" />
-            </Link>
-          </p>
-        )}
-
-        {links.length > 0 && (
-          <section aria-labelledby="connected" className="mt-10">
-            <h2 id="connected" className={HEADING}>
-              Connected
-            </h2>
-            <dl className="space-y-2 font-sans text-sm">
-              {links.map((g) => (
-                <div key={g.title} className="flex flex-wrap gap-x-3 gap-y-1">
-                  <dt className="text-ink-muted">{g.title}</dt>
-                  {g.items.map((x) => (
-                    <dd key={x.href}>
-                      <Link href={x.href} className={LINK}>
-                        {x.name}
-                      </Link>
-                    </dd>
-                  ))}
-                </div>
-              ))}
-            </dl>
-          </section>
-        )}
-
-        {sources.length > 0 && (
-          <section className="mt-10 border-t border-rule pt-4">
-            <SourcesList sources={sources} numbered />
-          </section>
-        )}
-      </article>
+      </div>
     </div>
   );
 }

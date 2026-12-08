@@ -15,7 +15,7 @@ one-line summary and two or three facts. The one sheet shows everything below.
 - **Same top on every sheet:** picture, name, how to say it, what the name means,
   other names, the type line (for example "Empire · Mesopotamia · 900s to 609
   BC"), the one-line summary, and the draft mark while it is a draft.
-- **Same bottom on every sheet:** Where it shows up (key passages, then a count
+- **Same bottom on every sheet:** In the Bible (key passages, then a count
   of every mention), Connected (people, places, groups, themes, with their
   cards), Sources.
 - Reader copy as everywhere: grade 8 to 10, no em dashes, no gore.
@@ -28,7 +28,7 @@ Rob, 2026-12-08: "obviously some will be more fully defined than others - and
 some we will tap for the deep dives or 'world of' more immersive experiences".
 
 - **Most sheets stay short.** A minor king or a village mentioned once may
-  have only In short, Today and Where it shows up. That is a complete sheet.
+  have only In short, Today and In the Bible. That is a complete sheet.
 - **Major entries fill every section** they can source: Egypt, Babylon, Rome,
   Jerusalem, David, Paul, Baal, Passover.
 - **The one sheet is the quarry, not the experience.** A deep dive
@@ -229,7 +229,7 @@ taught**.
 4. **In today's terms:** conversions for measures, a day's wage for money, the
    clock time for hours
 5. **Why it matters here:** what the reader misses without it
-6. **Where it shows up**
+6. **In the Bible**
 7. **How it changed over time**
 8. **Today:** still kept, still used, or gone
 
@@ -345,3 +345,22 @@ for one example of every type. Every filled sheet now follows it:
   power with its hover card. Powers link to their own sheet when one exists,
   so a power's sheet name should match its name on the borders ("Assyria",
   "Kingdom of Israel"), or carry it as an alias.
+
+### The sheet's foot and its rail (2026-12-08)
+
+- **In the Bible** (it was "Where it shows up"; Rob: "so its clear what the
+  heading means"): the key passages as pills that open the reader at the
+  verse, then the key ideas that meet it as cards, with the book, the title,
+  and the idea's opening picture, or a book mark where none is drawn.
+- **A rail on wide screens** (xl and up), in the empty right margin: "On this
+  sheet", the sections with the one in view marked, then the related links
+  with their pictures. Connected then moves out of the body; below xl it
+  stays in the body as chips with faces.
+- **Related groups follow the sheet's type** (Rob: "related links could be
+  different per type"): a place leads with Powers that held it, Peoples who
+  lived there, People there; a person with People in their story and Where
+  they went; a power with Peoples it ruled and Rulers and people; a people
+  with Their land and towns; God with People who met God; another god with
+  Who worshipped it; a term or theme with its kin. The table is `RELATED` in
+  the sheet page. Today the groups come from the entity's tags only, so a
+  place shows Powers only once powers exist as entities and are tagged.
