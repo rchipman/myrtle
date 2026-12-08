@@ -1,0 +1,47 @@
+{
+  "id": "luke-chapter-23",
+  "book": "luke",
+  "chapter": 23,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Why did Pilate send Jesus to Herod?",
+      "choices": [
+        "Herod was the high priest",
+        "Jesus was a Galilean, under Herod's jurisdiction",
+        "Herod had asked to judge him",
+        "Pilate had left Jerusalem"
+      ],
+      "answer": 1,
+      "explanation": "Learning that Jesus was under Herod's jurisdiction, he sent Him to Herod.",
+      "ref": "Luke 23:6-7"
+    },
+    {
+      "id": "q2",
+      "prompt": "Who was made to carry the cross behind Jesus?",
+      "choices": [
+        "Simon Peter",
+        "Joseph of Arimathea",
+        "Simon of Cyrene",
+        "Barabbas"
+      ],
+      "answer": 2,
+      "explanation": "They seized Simon of Cyrene on his way in from the country and put the cross on him.",
+      "ref": "Luke 23:26"
+    },
+    {
+      "id": "q3",
+      "prompt": "Who asked Pilate for Jesus' body and laid it in a tomb?",
+      "choices": [
+        "Joseph, a council member from Arimathea",
+        "Peter and John",
+        "Nicodemus",
+        "The centurion"
+      ],
+      "answer": 0,
+      "explanation": "Joseph, from the Judean town of Arimathea, went to Pilate to ask for the body and placed it in a tomb cut into the rock.",
+      "ref": "Luke 23:50-53"
+    }
+  ],
+  "status": "draft"
+}

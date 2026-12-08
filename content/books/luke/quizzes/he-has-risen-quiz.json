@@ -1,0 +1,64 @@
+{
+  "id": "he-has-risen-quiz",
+  "idea": "he-has-risen",
+  "book": "luke",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What did the women bring to the tomb?",
+      "choices": [
+        "Spices they had prepared",
+        "Linen cloths",
+        "Lamps and oil",
+        "Bread for the guards"
+      ],
+      "answer": 0,
+      "explanation": "They came to the tomb, bringing the spices they had prepared.",
+      "ref": "Luke 24:1",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What did the two men at the tomb ask the women?",
+      "choices": [
+        "“Whom are you seeking?”",
+        "“Why are you weeping?”",
+        "“Have you told Peter?”",
+        "“Why do you look for the living among the dead?”"
+      ],
+      "answer": 3,
+      "explanation": "“Why do you look for the living among the dead? He is not here; He has risen!”",
+      "ref": "Luke 24:5-6",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "How did the apostles respond to the women's report?",
+      "choices": [
+        "They ran to Galilee",
+        "They worshiped at once",
+        "Their words seemed like nonsense, and they did not believe",
+        "They went to tell Pilate"
+      ],
+      "answer": 2,
+      "explanation": "Their words seemed like nonsense to them, and they did not believe the women.",
+      "ref": "Luke 24:11",
+      "page": 3
+    },
+    {
+      "id": "q4",
+      "prompt": "What did Peter see in the tomb?",
+      "choices": [
+        "An angel sitting on the stone",
+        "Only the linen cloths",
+        "Jesus himself",
+        "Roman guards asleep"
+      ],
+      "answer": 1,
+      "explanation": "Bending down, he saw only the linen cloths and went away wondering.",
+      "ref": "Luke 24:12",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,42 @@
+{
+  "id": "luke-chapter-15",
+  "book": "luke",
+  "chapter": 15,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "How many silver coins did the woman in the parable have?",
+      "choices": ["Three", "Ten", "Thirty", "A hundred"],
+      "answer": 1,
+      "explanation": "What woman who has ten silver coins and loses one of them does not light a lamp and sweep her house?",
+      "ref": "Luke 15:8"
+    },
+    {
+      "id": "q2",
+      "prompt": "What job did the younger son take when his money ran out?",
+      "choices": [
+        "Feeding pigs in the fields",
+        "Fishing on the lake",
+        "Building barns",
+        "Herding sheep"
+      ],
+      "answer": 0,
+      "explanation": "A citizen of that country sent him into his fields to feed the pigs.",
+      "ref": "Luke 15:15"
+    },
+    {
+      "id": "q3",
+      "prompt": "Where was the older son when his brother came home?",
+      "choices": [
+        "In the city",
+        "Asleep in the house",
+        "At the synagogue",
+        "In the field"
+      ],
+      "answer": 3,
+      "explanation": "Meanwhile the older son was in the field, and as he approached the house, he heard music and dancing.",
+      "ref": "Luke 15:25"
+    }
+  ],
+  "status": "draft"
+}

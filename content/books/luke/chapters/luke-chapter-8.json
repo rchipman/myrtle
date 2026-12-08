@@ -1,0 +1,42 @@
+{
+  "id": "luke-chapter-8",
+  "book": "luke",
+  "chapter": 8,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Who was Joanna, one of the women who supported Jesus?",
+      "choices": [
+        "The sister of Mary Magdalene",
+        "The wife of Herod's household manager Chuza",
+        "The daughter of Jairus",
+        "A widow from Nain"
+      ],
+      "answer": 1,
+      "explanation": "Joanna was the wife of Herod's household manager Chuza.",
+      "ref": "Luke 8:3"
+    },
+    {
+      "id": "q2",
+      "prompt": "Where did the demons called Legion go when they left the man?",
+      "choices": [
+        "Into the Abyss",
+        "Into the tombs",
+        "Into a herd of pigs",
+        "Into the desert"
+      ],
+      "answer": 2,
+      "explanation": "The demons came out of the man and went into the pigs, and the herd rushed into the lake.",
+      "ref": "Luke 8:33"
+    },
+    {
+      "id": "q3",
+      "prompt": "About how old was Jairus's daughter?",
+      "choices": ["Seven", "Twelve", "Five", "Sixteen"],
+      "answer": 1,
+      "explanation": "His only daughter, who was about twelve, was dying.",
+      "ref": "Luke 8:42"
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "luke-chapter-6",
+  "book": "luke",
+  "chapter": 6,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What did Jesus do before he chose the twelve apostles?",
+      "choices": [
+        "He fasted for forty days",
+        "He went home to Nazareth",
+        "He spent the night in prayer on the mountain",
+        "He asked the crowd to vote"
+      ],
+      "answer": 2,
+      "explanation": "Jesus went out to the mountain to pray and spent the night in prayer to God. When daylight came, He chose twelve.",
+      "ref": "Luke 6:12-13"
+    },
+    {
+      "id": "q2",
+      "prompt": "Where did Jesus stand to teach the crowd in this chapter?",
+      "choices": [
+        "On a level place",
+        "In a boat",
+        "On the temple steps",
+        "On a mountaintop"
+      ],
+      "answer": 0,
+      "explanation": "Jesus came down with them and stood on a level place.",
+      "ref": "Luke 6:17"
+    },
+    {
+      "id": "q3",
+      "prompt": "What did the wise builder do?",
+      "choices": [
+        "Built on the sand by the shore",
+        "Built a high tower",
+        "Built near the river",
+        "Dug down deep and laid his foundation on the rock"
+      ],
+      "answer": 3,
+      "explanation": "He is like a man building a house, who dug down deep and laid his foundation on the rock.",
+      "ref": "Luke 6:48"
+    }
+  ],
+  "status": "draft"
+}

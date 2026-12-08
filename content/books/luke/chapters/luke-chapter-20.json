@@ -1,0 +1,32 @@
+{
+  "id": "luke-chapter-20",
+  "book": "luke",
+  "chapter": 20,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "In the parable of the vineyard, whom did the owner send after his servants were beaten?",
+      "choices": ["Soldiers", "His steward", "His beloved son", "The king"],
+      "answer": 2,
+      "explanation": "“I will send my beloved son. Perhaps they will respect him.”",
+      "ref": "Luke 20:13"
+    },
+    {
+      "id": "q2",
+      "prompt": "Whose image was on the denarius Jesus asked to see?",
+      "choices": ["Herod's", "Caesar's", "The high priest's", "No one's"],
+      "answer": 1,
+      "explanation": "“Whose image and inscription are on it?” “Caesar's,” they answered.",
+      "ref": "Luke 20:24"
+    },
+    {
+      "id": "q3",
+      "prompt": "In the Sadducees' question, how many brothers married the same woman?",
+      "choices": ["Seven", "Three", "Two", "Twelve"],
+      "answer": 0,
+      "explanation": "There were seven brothers, and all seven married her and died, leaving no children.",
+      "ref": "Luke 20:29-31"
+    }
+  ],
+  "status": "draft"
+}

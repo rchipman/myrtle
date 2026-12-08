@@ -1,0 +1,32 @@
+{
+  "id": "luke-chapter-4",
+  "book": "luke",
+  "chapter": 4,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "For how many days was Jesus tempted in the wilderness?",
+      "choices": ["Forty", "Seven", "Three", "Twelve"],
+      "answer": 0,
+      "explanation": "For forty days He was tempted by the devil.",
+      "ref": "Luke 4:2"
+    },
+    {
+      "id": "q2",
+      "prompt": "Which prophet's scroll was handed to Jesus in the synagogue at Nazareth?",
+      "choices": ["Jeremiah", "Isaiah", "Elijah", "Malachi"],
+      "answer": 1,
+      "explanation": "The scroll of the prophet Isaiah was handed to Him.",
+      "ref": "Luke 4:17"
+    },
+    {
+      "id": "q3",
+      "prompt": "Whose mother-in-law did Jesus heal of a high fever?",
+      "choices": ["Levi's", "Jairus's", "Zebedee's", "Simon's"],
+      "answer": 3,
+      "explanation": "He went to the home of Simon, whose mother-in-law was suffering from a high fever.",
+      "ref": "Luke 4:38"
+    }
+  ],
+  "status": "draft"
+}

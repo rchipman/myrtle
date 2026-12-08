@@ -1,0 +1,47 @@
+{
+  "id": "luke-chapter-22",
+  "book": "luke",
+  "chapter": 22,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "How would Peter and John find the room for the Passover?",
+      "choices": [
+        "A priest would show them",
+        "They would ask at the temple",
+        "They would follow a man carrying a jug of water",
+        "Mary would lead them there"
+      ],
+      "answer": 2,
+      "explanation": "A man carrying a jug of water will meet you. Follow him to the house he enters.",
+      "ref": "Luke 22:10"
+    },
+    {
+      "id": "q2",
+      "prompt": "What did Jesus do when a disciple cut off the high priest's servant's ear?",
+      "choices": [
+        "He touched the ear and healed him",
+        "He told Peter to flee",
+        "He said nothing",
+        "He handed the disciple to the guards"
+      ],
+      "answer": 0,
+      "explanation": "Jesus answered, “No more of this!” And He touched the man's ear and healed him.",
+      "ref": "Luke 22:51"
+    },
+    {
+      "id": "q3",
+      "prompt": "Who first said that Peter had been with Jesus?",
+      "choices": [
+        "A Roman soldier",
+        "The high priest",
+        "A man from Galilee",
+        "A servant girl"
+      ],
+      "answer": 3,
+      "explanation": "A servant girl saw him seated in the firelight and said, “This man also was with Him.”",
+      "ref": "Luke 22:56"
+    }
+  ],
+  "status": "draft"
+}

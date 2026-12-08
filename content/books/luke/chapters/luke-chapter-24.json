@@ -1,0 +1,47 @@
+{
+  "id": "luke-chapter-24",
+  "book": "luke",
+  "chapter": 24,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "How far was the village of Emmaus from Jerusalem?",
+      "choices": [
+        "About two miles",
+        "About seven miles",
+        "About twenty miles",
+        "A day's journey"
+      ],
+      "answer": 1,
+      "explanation": "Two of them were going to a village called Emmaus, about seven miles from Jerusalem.",
+      "ref": "Luke 24:13"
+    },
+    {
+      "id": "q2",
+      "prompt": "What did Jesus eat in front of the disciples in Jerusalem?",
+      "choices": [
+        "A piece of broiled fish",
+        "Bread and honey",
+        "Figs",
+        "Unleavened bread"
+      ],
+      "answer": 0,
+      "explanation": "They gave Him a piece of broiled fish, and He took it and ate it in front of them.",
+      "ref": "Luke 24:42-43"
+    },
+    {
+      "id": "q3",
+      "prompt": "How far did Jesus lead the disciples before he was carried up into heaven?",
+      "choices": [
+        "To Galilee",
+        "To Emmaus",
+        "To the temple",
+        "As far as Bethany"
+      ],
+      "answer": 3,
+      "explanation": "When Jesus had led them out as far as Bethany, He lifted up His hands and blessed them.",
+      "ref": "Luke 24:50-51"
+    }
+  ],
+  "status": "draft"
+}

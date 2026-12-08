@@ -1,0 +1,47 @@
+{
+  "id": "luke-chapter-19",
+  "book": "luke",
+  "chapter": 19,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Why did Zacchaeus climb a sycamore tree?",
+      "choices": [
+        "To hide from the crowd",
+        "He was small and could not see over the crowd",
+        "To pick its fruit",
+        "To speak to the crowd"
+      ],
+      "answer": 1,
+      "explanation": "He could not see over the crowd because he was small in stature, so he climbed a sycamore tree.",
+      "ref": "Luke 19:3-4"
+    },
+    {
+      "id": "q2",
+      "prompt": "How much did Zacchaeus promise to repay anyone he had cheated?",
+      "choices": [
+        "Twice as much",
+        "The same amount",
+        "Seven times as much",
+        "Four times as much"
+      ],
+      "answer": 3,
+      "explanation": "“If I have cheated anyone, I will repay it fourfold.”",
+      "ref": "Luke 19:8"
+    },
+    {
+      "id": "q3",
+      "prompt": "What did Jesus say would happen if his disciples kept silent?",
+      "choices": [
+        "The very stones would cry out",
+        "The angels would sing",
+        "The temple would shake",
+        "The crowd would leave"
+      ],
+      "answer": 0,
+      "explanation": "“I tell you, if they remain silent, the very stones will cry out.”",
+      "ref": "Luke 19:40"
+    }
+  ],
+  "status": "draft"
+}

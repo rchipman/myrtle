@@ -1,0 +1,37 @@
+{
+  "id": "luke-chapter-10",
+  "book": "luke",
+  "chapter": 10,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "How many others did Jesus send out two by two ahead of him?",
+      "choices": ["Twelve", "Forty", "Seventy-two", "Five hundred"],
+      "answer": 2,
+      "explanation": "The Lord appointed seventy-two others and sent them two by two.",
+      "ref": "Luke 10:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "What did the Samaritan give the innkeeper?",
+      "choices": ["His animal", "Two denarii", "His cloak", "A gold ring"],
+      "answer": 1,
+      "explanation": "The next day he took out two denarii and gave them to the innkeeper.",
+      "ref": "Luke 10:35"
+    },
+    {
+      "id": "q3",
+      "prompt": "What did Mary do while Martha was busy with preparations?",
+      "choices": [
+        "Went to buy food",
+        "Went to fetch water",
+        "Sat at the Lord's feet listening",
+        "Washed the guests' feet"
+      ],
+      "answer": 2,
+      "explanation": "She had a sister named Mary, who sat at the Lord's feet listening to His message.",
+      "ref": "Luke 10:39"
+    }
+  ],
+  "status": "draft"
+}

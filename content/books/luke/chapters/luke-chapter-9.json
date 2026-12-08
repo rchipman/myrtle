@@ -1,0 +1,47 @@
+{
+  "id": "luke-chapter-9",
+  "book": "luke",
+  "chapter": 9,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "How much food did the disciples have before Jesus fed the five thousand?",
+      "choices": [
+        "Seven loaves and a few small fish",
+        "Five loaves and two fish",
+        "Twelve loaves",
+        "Two loaves and five fish"
+      ],
+      "answer": 1,
+      "explanation": "“We have only five loaves of bread and two fish,” they answered.",
+      "ref": "Luke 9:13"
+    },
+    {
+      "id": "q2",
+      "prompt": "When Jesus asked, “Who do you say I am?” what did Peter answer?",
+      "choices": [
+        "“John the Baptist, risen from the dead.”",
+        "“Elijah, who was to come.”",
+        "“A prophet of old.”",
+        "“The Christ of God.”"
+      ],
+      "answer": 3,
+      "explanation": "Peter answered, “The Christ of God.”",
+      "ref": "Luke 9:20"
+    },
+    {
+      "id": "q3",
+      "prompt": "Who appeared and talked with Jesus on the mountain?",
+      "choices": [
+        "Moses and Elijah",
+        "Abraham and David",
+        "Isaiah and Jeremiah",
+        "Two angels in white"
+      ],
+      "answer": 0,
+      "explanation": "Suddenly two men, Moses and Elijah, began talking with Jesus.",
+      "ref": "Luke 9:30"
+    }
+  ],
+  "status": "draft"
+}

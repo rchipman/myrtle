@@ -1,0 +1,64 @@
+{
+  "id": "deep-water-quiz",
+  "idea": "deep-water",
+  "book": "luke",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Where did Jesus sit to teach the crowd by the lake?",
+      "choices": [
+        "On a rock by the shore",
+        "In Simon's boat",
+        "On a hillside",
+        "In the synagogue at Capernaum"
+      ],
+      "answer": 1,
+      "explanation": "Jesus got into the boat belonging to Simon and taught the people from the boat.",
+      "ref": "Luke 5:3",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What had Simon caught during the night?",
+      "choices": [
+        "Nothing",
+        "Two small fish",
+        "153 fish",
+        "A net full of fish"
+      ],
+      "answer": 0,
+      "explanation": "“We have worked hard all night without catching anything.”",
+      "ref": "Luke 5:5",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "What did Simon say when he saw the catch?",
+      "choices": [
+        "“Lord, give us this every day.”",
+        "“Teacher, we need more boats.”",
+        "“Who is this man?”",
+        "“Go away from me, Lord, for I am a sinful man.”"
+      ],
+      "answer": 3,
+      "explanation": "He fell at Jesus' knees and said, “Go away from me, Lord, for I am a sinful man.”",
+      "ref": "Luke 5:8",
+      "page": 3
+    },
+    {
+      "id": "q4",
+      "prompt": "What did Jesus say Simon would do from now on?",
+      "choices": [
+        "Rule over Israel",
+        "Fish in deeper waters",
+        "Catch men",
+        "Build a church on the shore"
+      ],
+      "answer": 2,
+      "explanation": "“Do not be afraid,” Jesus said to Simon. “From now on you will catch men.”",
+      "ref": "Luke 5:10",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

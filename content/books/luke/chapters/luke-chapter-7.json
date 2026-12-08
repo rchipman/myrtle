@@ -1,0 +1,47 @@
+{
+  "id": "luke-chapter-7",
+  "book": "luke",
+  "chapter": 7,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Why did the Jewish elders say the centurion deserved help?",
+      "choices": [
+        "He was a relative of the high priest",
+        "He loved their nation and had built their synagogue",
+        "He had freed many prisoners",
+        "He had paid their taxes"
+      ],
+      "answer": 1,
+      "explanation": "“He loves our nation and has built our synagogue.”",
+      "ref": "Luke 7:5"
+    },
+    {
+      "id": "q2",
+      "prompt": "Whom did Jesus raise to life at the town gate of Nain?",
+      "choices": [
+        "A centurion's servant",
+        "Jairus's daughter",
+        "Lazarus",
+        "A widow's only son"
+      ],
+      "answer": 3,
+      "explanation": "A dead man was being carried out, the only son of his mother, and she was a widow.",
+      "ref": "Luke 7:12-15"
+    },
+    {
+      "id": "q3",
+      "prompt": "In Jesus' story to Simon the Pharisee, how much did the two debtors owe?",
+      "choices": [
+        "Five hundred denarii and fifty denarii",
+        "Ten talents and one talent",
+        "A hundred coins and ten coins",
+        "Two copper coins and one"
+      ],
+      "answer": 0,
+      "explanation": "One owed him five hundred denarii, and the other fifty.",
+      "ref": "Luke 7:41"
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,42 @@
+{
+  "id": "luke-chapter-17",
+  "book": "luke",
+  "chapter": 17,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "How many times in a day did Jesus say to forgive a brother who sins and repents?",
+      "choices": ["Three times", "Seventy times", "Once", "Seven times"],
+      "answer": 3,
+      "explanation": "Even if he sins against you seven times in a day, and seven times returns to say, “I repent,” you must forgive him.",
+      "ref": "Luke 17:4"
+    },
+    {
+      "id": "q2",
+      "prompt": "What did Jesus say faith the size of a mustard seed could do?",
+      "choices": [
+        "Move a mountain into the sea",
+        "Uproot a mulberry tree and plant it in the sea",
+        "Heal every disease",
+        "Calm a storm"
+      ],
+      "answer": 1,
+      "explanation": "You can say to this mulberry tree, “Be uprooted and planted in the sea,” and it will obey you.",
+      "ref": "Luke 17:6"
+    },
+    {
+      "id": "q3",
+      "prompt": "Of the ten men cleansed of leprosy, who came back to thank Jesus?",
+      "choices": [
+        "One man, a Samaritan",
+        "All ten",
+        "Nine of them",
+        "Two brothers"
+      ],
+      "answer": 0,
+      "explanation": "One of them came back, praising God, and fell at Jesus' feet; he was a Samaritan.",
+      "ref": "Luke 17:15-16"
+    }
+  ],
+  "status": "draft"
+}

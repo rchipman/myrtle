@@ -1,0 +1,42 @@
+{
+  "id": "luke-chapter-12",
+  "book": "luke",
+  "chapter": 12,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What did the rich man in Jesus' parable plan to do with his big harvest?",
+      "choices": [
+        "Tear down his barns and build bigger ones",
+        "Give it to the poor",
+        "Sell it in Jerusalem",
+        "Plant twice as much next year"
+      ],
+      "answer": 0,
+      "explanation": "“I will tear down my barns and will build bigger ones.”",
+      "ref": "Luke 12:18"
+    },
+    {
+      "id": "q2",
+      "prompt": "How much did Jesus say five sparrows were sold for?",
+      "choices": ["One silver coin", "A denarius", "Two pennies", "Nothing"],
+      "answer": 2,
+      "explanation": "Are not five sparrows sold for two pennies? Yet not one of them is forgotten by God.",
+      "ref": "Luke 12:6"
+    },
+    {
+      "id": "q3",
+      "prompt": "Who did Jesus say was not dressed as well as the lilies?",
+      "choices": [
+        "Herod",
+        "Caesar",
+        "The high priest",
+        "Solomon in all his glory"
+      ],
+      "answer": 3,
+      "explanation": "Not even Solomon in all his glory was adorned like one of these.",
+      "ref": "Luke 12:27"
+    }
+  ],
+  "status": "draft"
+}

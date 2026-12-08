@@ -1,0 +1,47 @@
+{
+  "id": "luke-chapter-21",
+  "book": "luke",
+  "chapter": 21,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What did the poor widow put into the temple treasury?",
+      "choices": [
+        "A silver shekel",
+        "A gold ring",
+        "A tenth of her flour",
+        "Two small copper coins"
+      ],
+      "answer": 3,
+      "explanation": "He saw a poor widow put in two small copper coins.",
+      "ref": "Luke 21:2"
+    },
+    {
+      "id": "q2",
+      "prompt": "What did Jesus say would happen to the temple's beautiful stones?",
+      "choices": [
+        "Not one would be left on another",
+        "They would be carried off to Rome",
+        "They would be covered in gold",
+        "They would stand forever"
+      ],
+      "answer": 0,
+      "explanation": "The time will come when not one stone will be left on another; every one will be thrown down.",
+      "ref": "Luke 21:5-6"
+    },
+    {
+      "id": "q3",
+      "prompt": "Where did Jesus spend his nights while he taught at the temple each day?",
+      "choices": [
+        "In Bethlehem",
+        "On the Mount of Olives",
+        "In the temple courts",
+        "In Capernaum"
+      ],
+      "answer": 1,
+      "explanation": "Every evening He went out to spend the night on the Mount of Olives.",
+      "ref": "Luke 21:37"
+    }
+  ],
+  "status": "draft"
+}

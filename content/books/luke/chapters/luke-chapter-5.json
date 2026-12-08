@@ -1,0 +1,47 @@
+{
+  "id": "luke-chapter-5",
+  "book": "luke",
+  "chapter": 5,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What did Simon say after the huge catch of fish?",
+      "choices": [
+        "“Let us build bigger boats.”",
+        "“Teach me to pray.”",
+        "“Go away from me, Lord, for I am a sinful man.”",
+        "“Who is this man?”"
+      ],
+      "answer": 2,
+      "explanation": "Simon Peter fell at Jesus' knees and said, “Go away from me, Lord, for I am a sinful man.”",
+      "ref": "Luke 5:8"
+    },
+    {
+      "id": "q2",
+      "prompt": "How did the friends get the paralyzed man to Jesus?",
+      "choices": [
+        "They lowered him through the roof tiles",
+        "They waited until the crowd went home",
+        "They carried him through a back door",
+        "They called to Jesus from the street"
+      ],
+      "answer": 0,
+      "explanation": "They went up on the roof and lowered him on his mat through the tiles.",
+      "ref": "Luke 5:19"
+    },
+    {
+      "id": "q3",
+      "prompt": "What was Levi doing when Jesus called him?",
+      "choices": [
+        "Mending his nets",
+        "Sitting at the tax booth",
+        "Praying in the synagogue",
+        "Selling doves in the temple"
+      ],
+      "answer": 1,
+      "explanation": "Jesus saw a tax collector named Levi sitting at the tax booth.",
+      "ref": "Luke 5:27"
+    }
+  ],
+  "status": "draft"
+}

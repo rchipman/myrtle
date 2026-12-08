@@ -1,0 +1,64 @@
+{
+  "id": "blessed-are-you-who-are-poor-quiz",
+  "idea": "blessed-are-you-who-are-poor",
+  "book": "luke",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Where did Jesus stand to give this teaching?",
+      "choices": [
+        "On a mountaintop",
+        "On a level place",
+        "In a boat",
+        "In the temple courts"
+      ],
+      "answer": 1,
+      "explanation": "Jesus came down with them and stood on a level place.",
+      "ref": "Luke 6:17",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "Who did Jesus say the kingdom of God belongs to in his first blessing?",
+      "choices": [
+        "The wise",
+        "The priests",
+        "You who are poor",
+        "Those who keep the Sabbath"
+      ],
+      "answer": 2,
+      "explanation": "“Blessed are you who are poor, for yours is the kingdom of God.”",
+      "ref": "Luke 6:20",
+      "page": 1
+    },
+    {
+      "id": "q3",
+      "prompt": "To whom did Jesus say “woe”?",
+      "choices": [
+        "You who are rich",
+        "You who weep now",
+        "You who are hungry",
+        "You who are hated"
+      ],
+      "answer": 0,
+      "explanation": "“But woe to you who are rich, for you have already received your comfort.”",
+      "ref": "Luke 6:24",
+      "page": 2
+    },
+    {
+      "id": "q4",
+      "prompt": "Jesus said, “Be merciful, just as …” what?",
+      "choices": [
+        "The prophets were merciful",
+        "Moses commanded",
+        "You would want others to be",
+        "Your Father is merciful"
+      ],
+      "answer": 3,
+      "explanation": "“Be merciful, just as your Father is merciful.”",
+      "ref": "Luke 6:36",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,107 @@
+{
+  "id": "father-forgive-them",
+  "book": "luke",
+  "arc": "jerusalem",
+  "order": 1,
+  "title": "Father, forgive them",
+  "body": [
+    "Pilate finds no case against Jesus, and Herod sends him back, but the crowd's shouting wins. Simon of Cyrene is made to carry the cross. At the place called The Skull, Jesus is crucified between two criminals. His first words from the cross are a prayer: Father, **forgive them**, for they do not know what they are doing.",
+    "Rulers sneer, soldiers mock, and one of the criminals joins in: save yourself and us. The other one rebukes him. We are punished justly, he says, but this man has done nothing wrong. Then he asks Jesus to remember him when he comes into his kingdom. Jesus answers that today he will be with him in Paradise.",
+    "From about noon until three, darkness covers the land and the temple veil is torn. Jesus calls out, Father, into your hands I commit my spirit, and breathes his last. The Roman centurion gives glory to God: surely this was a righteous man. The women who followed him from Galilee watch from a distance."
+  ],
+  "heads": ["Remember me", "Into your hands"],
+  "verses": ["Luke 23:33-34", "Luke 23:39-43", "Luke 23:44-49"],
+  "deeper": [
+    "Christians count seven sayings of Jesus on the cross, gathered from the four Gospels. Three are found only in Luke: the prayer for forgiveness, the promise to the criminal, and the last words, which come from Psalm 31:5. Since the 1500s the seven sayings have often been the theme of Good Friday sermons.",
+    "Some early manuscripts of Luke do not have the prayer “Father, forgive them.” Why is debated. Bart Ehrman, for one, argues that some scribes left it out on purpose.",
+    "In Mark and Matthew both men crucified with Jesus mock him. Only Luke tells of one who asks to be remembered. Later tradition named him Dismas. A prayer said before Communion in Orthodox churches ends with his words: remember me, O Lord, in your kingdom."
+  ],
+  "quotes": [
+    {
+      "ref": "Luke 23:34",
+      "translation": "BSB",
+      "text": "Then Jesus said, “Father, forgive them, for they do not know what they are doing.” And they divided up His garments by casting lots."
+    },
+    {
+      "ref": "Luke 23:42-43",
+      "translation": "BSB",
+      "text": "Then he said, “Jesus, remember me when You come into Your kingdom!” And Jesus said to him, “Truly I tell you, today you will be with Me in Paradise.”"
+    },
+    {
+      "ref": "Luke 23:46",
+      "translation": "BSB",
+      "text": "Then Jesus called out in a loud voice, “Father, into Your hands I commit My Spirit.” And when He had said this, He breathed His last."
+    }
+  ],
+  "whereToRead": ["Luke 23:1-56", "Ps 31:5"],
+  "claims": [
+    {
+      "text": "Simon of Cyrene was made to carry the cross behind Jesus.",
+      "certainty": "scripture",
+      "refs": ["Luke 23:26"]
+    },
+    {
+      "text": "Jesus was crucified at the place called The Skull between two criminals and prayed, “Father, forgive them.”",
+      "certainty": "scripture",
+      "refs": ["Luke 23:33-34"]
+    },
+    {
+      "text": "One criminal asked Jesus to remember him, and Jesus promised he would be with him in Paradise that day.",
+      "certainty": "scripture",
+      "refs": ["Luke 23:39-43"]
+    },
+    {
+      "text": "Jesus' last words in Luke, “Into Your hands I commit My Spirit,” echo Psalm 31:5.",
+      "certainty": "scripture",
+      "refs": ["Luke 23:46", "Ps 31:5"]
+    },
+    {
+      "text": "In Mark and Matthew both men crucified with Jesus berated him.",
+      "certainty": "scripture",
+      "refs": ["Mark 15:32", "Matt 27:44"]
+    },
+    {
+      "text": "Three of the seven sayings on the cross appear only in Luke, and since the 16th century the sayings have been widely used in Good Friday sermons.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-sayings-of-jesus-on-the-cross"]
+    },
+    {
+      "text": "Some early manuscripts do not include “Father, forgive them” in Luke 23:34; Bart Ehrman argues some scribes removed it.",
+      "certainty": "debated",
+      "sources": ["wikipedia-sayings-of-jesus-on-the-cross"],
+      "positions": [
+        {
+          "label": "Missing in some early copies",
+          "text": "Some early manuscripts of Luke do not include the sentence.",
+          "sources": ["wikipedia-sayings-of-jesus-on-the-cross"]
+        },
+        {
+          "label": "Removed by scribes",
+          "text": "Bart Ehrman argues that some scribes removed it in the second century.",
+          "sources": ["wikipedia-sayings-of-jesus-on-the-cross"]
+        }
+      ]
+    },
+    {
+      "text": "Later tradition named the penitent thief Dismas, a name first found in the Acts of Pilate and the Latin Gospel of Nicodemus.",
+      "certainty": "tradition",
+      "sources": ["wikipedia-penitent-thief"]
+    },
+    {
+      "text": "An Orthodox prayer said before Communion ends, “Remember me, O Lord, in Thy Kingdom.”",
+      "certainty": "tradition",
+      "sources": ["wikipedia-penitent-thief"]
+    }
+  ],
+  "tags": {
+    "passages": ["Luke 23:26-49"],
+    "people": ["jesus", "pontius-pilate"],
+    "places": ["golgotha", "jerusalem"],
+    "themes": ["forgiveness", "grace", "messiah"]
+  },
+  "card": {
+    "summary": "On the cross Jesus prays for those who crucify him, promises a dying criminal Paradise today, and gives his spirit into his Father's hands.",
+    "quote": 1
+  },
+  "status": "draft"
+}

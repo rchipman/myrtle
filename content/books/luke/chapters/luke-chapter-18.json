@@ -1,0 +1,47 @@
+{
+  "id": "luke-chapter-18",
+  "book": "luke",
+  "chapter": 18,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "How often did the Pharisee in the parable say he fasted?",
+      "choices": [
+        "Once a year",
+        "Every day",
+        "Twice a week",
+        "On every Sabbath"
+      ],
+      "answer": 2,
+      "explanation": "“I fast twice a week and pay tithes of all that I acquire.”",
+      "ref": "Luke 18:12"
+    },
+    {
+      "id": "q2",
+      "prompt": "What did Jesus say was easier than a rich man entering the kingdom of God?",
+      "choices": [
+        "A camel passing through the eye of a needle",
+        "A mountain moving into the sea",
+        "A blind man leading the blind",
+        "A fig tree bearing fruit in winter"
+      ],
+      "answer": 0,
+      "explanation": "It is easier for a camel to pass through the eye of a needle than for a rich man to enter the kingdom of God.",
+      "ref": "Luke 18:25"
+    },
+    {
+      "id": "q3",
+      "prompt": "What did the blind man near Jericho call out?",
+      "choices": [
+        "“Teacher, heal me!”",
+        "“Master, give me alms!”",
+        "“Rabbi, come to my house!”",
+        "“Jesus, Son of David, have mercy on me!”"
+      ],
+      "answer": 3,
+      "explanation": "He called out, “Jesus, Son of David, have mercy on me!”",
+      "ref": "Luke 18:38"
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,37 @@
+{
+  "id": "luke-chapter-16",
+  "book": "luke",
+  "chapter": 16,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "The debtor owed a hundred measures of olive oil. What did the manager tell him to write?",
+      "choices": ["Eighty", "Ten", "Fifty", "Ninety"],
+      "answer": 2,
+      "explanation": "“Take your bill,” said the manager, “sit down quickly, and write fifty.”",
+      "ref": "Luke 16:6"
+    },
+    {
+      "id": "q2",
+      "prompt": "What was the name of the beggar at the rich man's gate?",
+      "choices": ["Lazarus", "Simon", "Bartimaeus", "Levi"],
+      "answer": 0,
+      "explanation": "A beggar named Lazarus lay at his gate, covered with sores.",
+      "ref": "Luke 16:20"
+    },
+    {
+      "id": "q3",
+      "prompt": "What did Abraham say the rich man's five brothers already had?",
+      "choices": [
+        "An angel to warn them",
+        "Moses and the Prophets",
+        "A sign from heaven",
+        "The temple and its priests"
+      ],
+      "answer": 1,
+      "explanation": "“They have Moses and the Prophets; let your brothers listen to them.”",
+      "ref": "Luke 16:29"
+    }
+  ],
+  "status": "draft"
+}

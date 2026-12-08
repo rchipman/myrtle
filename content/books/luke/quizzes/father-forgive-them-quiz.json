@@ -1,0 +1,64 @@
+{
+  "id": "father-forgive-them-quiz",
+  "idea": "father-forgive-them",
+  "book": "luke",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Who was made to carry the cross behind Jesus?",
+      "choices": [
+        "Simon Peter",
+        "Simon of Cyrene",
+        "Joseph of Arimathea",
+        "Barabbas"
+      ],
+      "answer": 1,
+      "explanation": "They seized Simon of Cyrene and put the cross on him to carry behind Jesus.",
+      "ref": "Luke 23:26",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What were Jesus' first words from the cross in Luke?",
+      "choices": [
+        "“I thirst.”",
+        "“It is finished.”",
+        "“Father, forgive them, for they do not know what they are doing.”",
+        "“My God, My God, why have You forsaken Me?”"
+      ],
+      "answer": 2,
+      "explanation": "Jesus said, “Father, forgive them, for they do not know what they are doing.”",
+      "ref": "Luke 23:34",
+      "page": 1
+    },
+    {
+      "id": "q3",
+      "prompt": "What did the second criminal ask of Jesus?",
+      "choices": [
+        "“Save Yourself and us!”",
+        "“Give me water.”",
+        "“Forgive the soldiers.”",
+        "“Jesus, remember me when You come into Your kingdom!”"
+      ],
+      "answer": 3,
+      "explanation": "He said, “Jesus, remember me when You come into Your kingdom!”",
+      "ref": "Luke 23:42",
+      "page": 2
+    },
+    {
+      "id": "q4",
+      "prompt": "What did Jesus say just before he breathed his last?",
+      "choices": [
+        "“Father, into Your hands I commit My Spirit.”",
+        "“Woman, behold your son.”",
+        "“Today this Scripture is fulfilled.”",
+        "“Peace be with you.”"
+      ],
+      "answer": 0,
+      "explanation": "Jesus called out in a loud voice, “Father, into Your hands I commit My Spirit.”",
+      "ref": "Luke 23:46",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "luke-chapter-11",
+  "book": "luke",
+  "chapter": 11,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What did one of the disciples ask Jesus after he finished praying?",
+      "choices": [
+        "“Lord, teach us to pray.”",
+        "“Lord, show us the Father.”",
+        "“Lord, increase our faith.”",
+        "“Lord, where are You going?”"
+      ],
+      "answer": 0,
+      "explanation": "“Lord, teach us to pray, just as John taught his disciples.”",
+      "ref": "Luke 11:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "In Jesus' story, what does the man ask his friend for at midnight?",
+      "choices": [
+        "A lamp",
+        "Water from the well",
+        "A place to sleep",
+        "Three loaves of bread"
+      ],
+      "answer": 3,
+      "explanation": "“Friend, lend me three loaves of bread.”",
+      "ref": "Luke 11:5"
+    },
+    {
+      "id": "q3",
+      "prompt": "What sign did Jesus say this generation would be given?",
+      "choices": [
+        "Fire from heaven",
+        "The sign of Jonah",
+        "A star in the east",
+        "The sign of Moses' staff"
+      ],
+      "answer": 1,
+      "explanation": "None will be given it except the sign of Jonah.",
+      "ref": "Luke 11:29"
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,59 @@
+{
+  "id": "good-news-to-the-poor-quiz",
+  "idea": "good-news-to-the-poor",
+  "book": "luke",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Which prophet's scroll was Jesus handed in the Nazareth synagogue?",
+      "choices": ["Jeremiah", "Isaiah", "Daniel", "Malachi"],
+      "answer": 1,
+      "explanation": "The scroll of the prophet Isaiah was handed to Him.",
+      "ref": "Luke 4:17",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What did Jesus say after he sat down?",
+      "choices": [
+        "“Today this Scripture is fulfilled in your hearing.”",
+        "“One greater than Isaiah is here.”",
+        "“Repent, for the kingdom is near.”",
+        "“Go and tell John what you have seen.”"
+      ],
+      "answer": 0,
+      "explanation": "He began by saying, “Today this Scripture is fulfilled in your hearing.”",
+      "ref": "Luke 4:21",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "Which outsiders did Jesus remind the synagogue about?",
+      "choices": [
+        "Ruth and Rahab",
+        "Jonah and the Ninevites",
+        "The widow of Zarephath and Naaman the Syrian",
+        "The queen of Sheba and Hiram"
+      ],
+      "answer": 2,
+      "explanation": "Elijah was sent to the widow of Zarephath in Sidon, and Elisha cleansed Naaman the Syrian.",
+      "ref": "Luke 4:25-27",
+      "page": 3
+    },
+    {
+      "id": "q4",
+      "prompt": "What did the people of Nazareth try to do to Jesus?",
+      "choices": [
+        "Make him their king",
+        "Stone him in the square",
+        "Hand him over to Herod",
+        "Throw him over the cliff"
+      ],
+      "answer": 3,
+      "explanation": "They led Him to the brow of the hill on which the town was built, in order to throw Him over the cliff.",
+      "ref": "Luke 4:29",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

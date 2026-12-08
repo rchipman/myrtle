@@ -1,0 +1,59 @@
+{
+  "id": "the-good-samaritan-quiz",
+  "idea": "the-good-samaritan",
+  "book": "luke",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What question led Jesus to tell the story?",
+      "choices": [
+        "“Who is the greatest?”",
+        "“And who is my neighbor?”",
+        "“How often should I forgive?”",
+        "“Is it lawful to heal on the Sabbath?”"
+      ],
+      "answer": 1,
+      "explanation": "Wanting to justify himself, the expert in the law asked, “And who is my neighbor?”",
+      "ref": "Luke 10:29",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "Who passed by the wounded man on the other side of the road?",
+      "choices": [
+        "A priest and a Levite",
+        "Two Roman soldiers",
+        "A tax collector and a Pharisee",
+        "His own brothers"
+      ],
+      "answer": 0,
+      "explanation": "A priest saw him and passed by on the other side. So too did a Levite.",
+      "ref": "Luke 10:31-32",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "What did the Samaritan give the innkeeper?",
+      "choices": ["His cloak", "A gold ring", "Two denarii", "His animal"],
+      "answer": 2,
+      "explanation": "He took out two denarii and gave them to the innkeeper.",
+      "ref": "Luke 10:35",
+      "page": 3
+    },
+    {
+      "id": "q4",
+      "prompt": "What did Jesus tell the expert in the law at the end?",
+      "choices": [
+        "“You are not far from the kingdom.”",
+        "“Sell all you have.”",
+        "“Follow Me.”",
+        "“Go and do likewise.”"
+      ],
+      "answer": 3,
+      "explanation": "Jesus told him, “Go and do likewise.”",
+      "ref": "Luke 10:37",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

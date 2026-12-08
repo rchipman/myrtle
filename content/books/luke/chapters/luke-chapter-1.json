@@ -1,0 +1,47 @@
+{
+  "id": "luke-chapter-1",
+  "book": "luke",
+  "chapter": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Which priestly division did Zechariah belong to?",
+      "choices": [
+        "The division of Aaron",
+        "The division of Levi",
+        "The division of Abijah",
+        "The division of Zadok"
+      ],
+      "answer": 2,
+      "explanation": "Zechariah belonged to the priestly division of Abijah.",
+      "ref": "Luke 1:5"
+    },
+    {
+      "id": "q2",
+      "prompt": "Why was Zechariah unable to speak after he left the temple?",
+      "choices": [
+        "He did not believe the angel's words",
+        "He was sick with a fever",
+        "He had made a vow of silence",
+        "The crowd shouted him down"
+      ],
+      "answer": 0,
+      "explanation": "Gabriel said he would be silent until the day these things came to pass, because he did not believe his words.",
+      "ref": "Luke 1:20"
+    },
+    {
+      "id": "q3",
+      "prompt": "How long did Mary stay with Elizabeth?",
+      "choices": [
+        "About a week",
+        "Until John was born and named",
+        "About a year",
+        "About three months"
+      ],
+      "answer": 3,
+      "explanation": "Mary stayed with Elizabeth for about three months and then returned home.",
+      "ref": "Luke 1:56"
+    }
+  ],
+  "status": "draft"
+}

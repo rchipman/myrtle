@@ -1,0 +1,37 @@
+{
+  "id": "luke-chapter-13",
+  "book": "luke",
+  "chapter": 13,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "How long had the owner looked for fruit on the fig tree?",
+      "choices": ["One year", "Three years", "Seven years", "Ten years"],
+      "answer": 1,
+      "explanation": "“For the past three years I have come to search for fruit on this fig tree and haven't found any.”",
+      "ref": "Luke 13:7"
+    },
+    {
+      "id": "q2",
+      "prompt": "How long had the woman in the synagogue been bent over?",
+      "choices": [
+        "Twelve years",
+        "Since birth",
+        "Thirty-eight years",
+        "Eighteen years"
+      ],
+      "answer": 3,
+      "explanation": "A woman there had been disabled by a spirit for eighteen years.",
+      "ref": "Luke 13:11"
+    },
+    {
+      "id": "q3",
+      "prompt": "What did Jesus call Herod when the Pharisees warned him?",
+      "choices": ["That fox", "That snake", "That wolf", "That king of fools"],
+      "answer": 0,
+      "explanation": "“Go tell that fox, ‘Look, I will keep driving out demons and healing people today and tomorrow.’”",
+      "ref": "Luke 13:32"
+    }
+  ],
+  "status": "draft"
+}

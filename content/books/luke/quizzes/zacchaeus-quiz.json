@@ -1,0 +1,59 @@
+{
+  "id": "zacchaeus-quiz",
+  "idea": "zacchaeus",
+  "book": "luke",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Why did Zacchaeus climb a sycamore tree?",
+      "choices": [
+        "To hide from Jesus",
+        "To call out to the crowd",
+        "He was small and could not see over the crowd",
+        "To pick figs"
+      ],
+      "answer": 2,
+      "explanation": "He could not see over the crowd because he was small in stature, so he climbed a sycamore tree.",
+      "ref": "Luke 19:3-4",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What did Jesus say to Zacchaeus?",
+      "choices": [
+        "“Hurry down, for I must stay at your house today.”",
+        "“Sell all you have and follow Me.”",
+        "“Your sins are forgiven.”",
+        "“Stay where you are.”"
+      ],
+      "answer": 0,
+      "explanation": "“Zacchaeus, hurry down, for I must stay at your house today.”",
+      "ref": "Luke 19:5",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "How much of his possessions did Zacchaeus promise to give the poor?",
+      "choices": ["A tenth", "All of it", "A fifth", "Half"],
+      "answer": 3,
+      "explanation": "“Look, Lord, half of my possessions I give to the poor.”",
+      "ref": "Luke 19:8",
+      "page": 3
+    },
+    {
+      "id": "q4",
+      "prompt": "Why did Jesus say the Son of Man came?",
+      "choices": [
+        "To judge the world",
+        "To seek and to save the lost",
+        "To rebuild the temple",
+        "To call the righteous"
+      ],
+      "answer": 1,
+      "explanation": "“For the Son of Man came to seek and to save the lost.”",
+      "ref": "Luke 19:10",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

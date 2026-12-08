@@ -1,0 +1,37 @@
+{
+  "id": "luke-chapter-2",
+  "book": "luke",
+  "chapter": 2,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Who was governor of Syria at the time of the census?",
+      "choices": ["Pontius Pilate", "Quirinius", "Herod", "Tiberius"],
+      "answer": 1,
+      "explanation": "This was the first census to take place while Quirinius was governor of Syria.",
+      "ref": "Luke 2:2"
+    },
+    {
+      "id": "q2",
+      "prompt": "What sacrifice did Mary and Joseph offer at the temple?",
+      "choices": [
+        "A lamb without blemish",
+        "A tenth of their grain",
+        "A pair of turtledoves or two young pigeons",
+        "A young bull"
+      ],
+      "answer": 2,
+      "explanation": "They offered the sacrifice the Law specified: a pair of turtledoves or two young pigeons.",
+      "ref": "Luke 2:24"
+    },
+    {
+      "id": "q3",
+      "prompt": "How old was Jesus when he stayed behind in Jerusalem after the Passover?",
+      "choices": ["Twelve", "Eight", "Thirteen", "Thirty"],
+      "answer": 0,
+      "explanation": "When He was twelve years old, they went up according to the custom of the Feast.",
+      "ref": "Luke 2:42"
+    }
+  ],
+  "status": "draft"
+}

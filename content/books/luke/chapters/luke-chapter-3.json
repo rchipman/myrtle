@@ -1,0 +1,42 @@
+{
+  "id": "luke-chapter-3",
+  "book": "luke",
+  "chapter": 3,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "In whose reign did the word of God come to John in the wilderness?",
+      "choices": [
+        "Caesar Augustus",
+        "Herod the Great",
+        "Claudius",
+        "Tiberius Caesar"
+      ],
+      "answer": 3,
+      "explanation": "It was the fifteenth year of the reign of Tiberius Caesar.",
+      "ref": "Luke 3:1-2"
+    },
+    {
+      "id": "q2",
+      "prompt": "What did John tell the tax collectors to do?",
+      "choices": [
+        "Leave their jobs",
+        "Collect no more than they were authorized",
+        "Give all their money to the temple",
+        "Follow him into the wilderness"
+      ],
+      "answer": 1,
+      "explanation": "“Collect no more than you are authorized,” he answered.",
+      "ref": "Luke 3:13"
+    },
+    {
+      "id": "q3",
+      "prompt": "About how old was Jesus when he began his ministry?",
+      "choices": ["Twenty", "Forty", "About thirty", "Twelve"],
+      "answer": 2,
+      "explanation": "Jesus Himself was about thirty years old when He began His ministry.",
+      "ref": "Luke 3:23"
+    }
+  ],
+  "status": "draft"
+}

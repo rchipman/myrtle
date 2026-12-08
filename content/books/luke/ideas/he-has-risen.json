@@ -1,0 +1,91 @@
+{
+  "id": "he-has-risen",
+  "book": "luke",
+  "arc": "jerusalem",
+  "order": 2,
+  "title": "He is not here; he has risen",
+  "body": [
+    "Jesus is laid in a tomb cut into rock, and the women from Galilee rest on the Sabbath. Very early on the first day of the week they come back with the spices they have prepared. The stone has been rolled away. When they go in, the body of the Lord Jesus is not there.",
+    "While they stand puzzled, two men in radiant clothes appear beside them, and the women bow to the ground in fear. Why do you look for **the living among the dead**? the men ask. He is not here; he has risen. Remember what he told you in Galilee, that he would be crucified and rise on the third day.",
+    "The women remember his words and tell the Eleven. Luke names them: Mary Magdalene, Joanna, Mary the mother of James and others. The apostles think it is nonsense and do not believe them. But Peter gets up and runs to the tomb. He sees only the linen cloths and goes away wondering what has happened."
+  ],
+  "heads": ["Why look among the dead?", "Nonsense to them"],
+  "verses": ["Luke 24:1-3", "Luke 24:4-7", "Luke 24:8-12"],
+  "deeper": [
+    "Mark has one young man in a white robe at the tomb, and Luke has two men. Mark's messenger points ahead to Galilee, but Luke keeps all the risen Jesus' appearances in and near Jerusalem. Some scholars think the verse about Peter running to the tomb may have been added later, drawing on John's account.",
+    "Whether the tomb was really found empty is debated by historians. N. T. Wright and Dale Allison argue that it was. Géza Vermes saw it as an early tradition but did not read it literally, and Bart Ehrman rejects it. Allison and James Dunn both point to the women as first witnesses as a sign that the story was not invented."
+  ],
+  "quotes": [
+    {
+      "ref": "Luke 24:5-6",
+      "translation": "BSB",
+      "text": "As the women bowed their faces to the ground in terror, the two men asked them, “Why do you look for the living among the dead? He is not here; He has risen! Remember how He told you while He was still in Galilee:"
+    },
+    {
+      "ref": "Luke 24:10-11",
+      "translation": "BSB",
+      "text": "It was Mary Magdalene, Joanna, Mary the mother of James, and the other women with them who told this to the apostles. But their words seemed like nonsense to them, and they did not believe the women."
+    }
+  ],
+  "whereToRead": ["Luke 23:50-24:12", "Mark 16:1-8"],
+  "claims": [
+    {
+      "text": "The women came to the tomb early on the first day of the week with spices and found the stone rolled away and the body gone.",
+      "certainty": "scripture",
+      "refs": ["Luke 24:1-3"]
+    },
+    {
+      "text": "Two men in radiant clothes asked, “Why do you look for the living among the dead?”",
+      "certainty": "scripture",
+      "refs": ["Luke 24:4-5"]
+    },
+    {
+      "text": "Mary Magdalene, Joanna, Mary the mother of James and others told the apostles, who did not believe them.",
+      "certainty": "scripture",
+      "refs": ["Luke 24:10-11"]
+    },
+    {
+      "text": "Peter ran to the tomb and saw only the linen cloths.",
+      "certainty": "scripture",
+      "refs": ["Luke 24:12"]
+    },
+    {
+      "text": "In Mark a young man in a white robe tells the women Jesus is going ahead of them into Galilee.",
+      "certainty": "scripture",
+      "refs": ["Mark 16:5-7"]
+    },
+    {
+      "text": "Luke has two men at the tomb where Mark has one, and sets the appearances in Jerusalem; the verse about Peter running to the tomb may be an addition drawn from John.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-empty-tomb"]
+    },
+    {
+      "text": "Whether the tomb was found empty is debated.",
+      "certainty": "debated",
+      "sources": ["wikipedia-empty-tomb"],
+      "positions": [
+        {
+          "label": "Historical",
+          "text": "N. T. Wright argues at length for the empty tomb, and Dale Allison accepts its historicity; Allison and James Dunn see the women as first witnesses as a sign the story is early and true.",
+          "sources": ["wikipedia-empty-tomb"]
+        },
+        {
+          "label": "Doubted or not literal",
+          "text": "Géza Vermes saw it as an early tradition but rejected a literal reading, and Bart Ehrman rejects the story.",
+          "sources": ["wikipedia-empty-tomb"]
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "passages": ["Luke 24:1-12"],
+    "people": ["jesus", "mary-magdalene", "peter"],
+    "places": ["jerusalem"],
+    "themes": ["resurrection", "hope"]
+  },
+  "card": {
+    "summary": "At dawn the women find the tomb open and empty. Two men in shining clothes ask why they look for the living among the dead: he has risen.",
+    "quote": 0
+  },
+  "status": "draft"
+}
