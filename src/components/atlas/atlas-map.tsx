@@ -64,7 +64,12 @@ import { CONFIDENCE_LABEL } from "./types";
 import { Portrait } from "@/components/myrtle/portrait";
 import { FocusJourneyBadge } from "@/components/shell/journey-badge";
 import { cn } from "@/lib/cn";
-import { MINI_PLACES } from "@/lib/mini-reader";
+import {
+  MINI_ERA,
+  MINI_PLACES,
+  MINI_POP,
+  type MiniPop,
+} from "@/lib/mini-reader";
 import { ERA_YEARS, ERAS, type EraId } from "@/lib/story";
 import {
   BORDER_YEARS,
@@ -338,12 +343,17 @@ export function AtlasMap({
   // newly names (lib/mini-reader.ts) and opens its card; a verse naming
   // only places already passed leaves the map where it is
   const lastRead = useRef<string[]>([]);
+  /** The place the reading took the map to, and the powers told of so far. */
+  const followedTo = useRef<string | null>(null);
+  const toldPowers = useRef(new Set<string>());
   const followReading = useEffectEvent((e: Event) => {
     const ids = (e as CustomEvent<string[]>).detail;
     const fresh = ids.filter((id) => !lastRead.current.includes(id));
     lastRead.current = ids;
     const to = fresh.findLast((id) => pinned.some((p) => p.id === id));
-    if (to) choose(to, 7.5);
+    if (!to) return;
+    followedTo.current = to;
+    choose(to, 7.5);
   });
   useEffect(() => {
     const on = (e: Event) => followReading(e);
@@ -379,6 +389,19 @@ export function AtlasMap({
     },
     [focus, inEra, frame, pinned, world, events],
   );
+
+  // a chapter read aloud on the Atlas: the map turns to its era
+  const readEra = useEffectEvent((e: Event) => {
+    const to = (e as CustomEvent<EraId>).detail;
+    lastRead.current = [];
+    toldPowers.current = new Set();
+    if (to !== era) chooseEra(to);
+  });
+  useEffect(() => {
+    const on = (e: Event) => readEra(e);
+    window.addEventListener(MINI_ERA, on);
+    return () => window.removeEventListener(MINI_ERA, on);
+  }, []);
 
   const chooseJourney = useCallback(
     (id: string | null) => {
@@ -1020,6 +1043,27 @@ export function AtlasMap({
           names: rulersAt(realm.features, [chosen.at.lon, chosen.at.lat]),
         }
       : undefined;
+  // the reading took the map here: a note on the power over it then, once
+  // each a chapter (with its card's years when it has one)
+  const ruledKey = ruled?.names.join("|") ?? "";
+  const ruledYear = ruled?.year;
+  useEffect(() => {
+    if (!chosen || chosen.id !== followedTo.current || !ruledKey) return;
+    const name = ruledKey.split("|").find((n) => !toldPowers.current.has(n));
+    if (!name || ruledYear === undefined) return;
+    toldPowers.current.add(name);
+    const year =
+      ruledYear < 0 ? `about ${-ruledYear} BC` : `about AD ${ruledYear}`;
+    const card = powers[name];
+    const detail: MiniPop = {
+      at: 0,
+      kind: "power",
+      title: card?.name ?? name,
+      text: `${chosen.name} lay within its borders, ${year}.${card ? ` The empire: ${card.when}.` : ""}`,
+    };
+    window.dispatchEvent(new CustomEvent(MINI_POP, { detail }));
+  }, [chosen, ruledKey, ruledYear, powers]);
+
   const shownEvents = useMemo(
     () => (world ? eventsIn(events, era) : []),
     [world, events, era],

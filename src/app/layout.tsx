@@ -10,6 +10,7 @@ import { readingBootScript } from "@/lib/reading-settings";
 import { themeBootScript } from "@/lib/theme";
 import "./globals.css";
 import { CameFromRecorder } from "@/components/shell/came-from";
+import { ListenTour } from "@/components/bible/listen-tour";
 import { MiniReader } from "@/components/bible/mini-reader";
 
 export const metadata: Metadata = {
@@ -56,6 +57,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <CameFromRecorder />
         {children}
         <MiniReader />
+        <ListenTour />
       </body>
     </html>
   );

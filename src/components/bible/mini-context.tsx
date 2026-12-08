@@ -15,6 +15,7 @@ import {
   UserRound,
 } from "lucide-react";
 import { cn } from "@/lib/cn";
+import { openListenTour } from "@/lib/listen-tour";
 import type { MiniContext, MiniLink, MiniName } from "@/lib/mini-reader";
 
 /** How many of a long list (a genealogy) show before "and N more". */
@@ -58,7 +59,8 @@ export function MiniContextPanel({
               Follow the reading on the map
             </span>
             <span className="block text-xs text-ink-muted">
-              The map goes to each place as it is read.
+              The map turns to the era and goes to each place as it is read,
+              with notes as they come up.
             </span>
           </span>
         </label>
@@ -105,6 +107,13 @@ export function MiniContextPanel({
           <Links links={context.journeys} icon={Route} />
         </Group>
       )}
+      <button
+        type="button"
+        onClick={openListenTour}
+        className="text-xs text-ink-muted underline decoration-rule underline-offset-2 hover:text-ink focus-visible:outline-2 focus-visible:outline-focus"
+      >
+        How listening works
+      </button>
     </div>
   );
 }

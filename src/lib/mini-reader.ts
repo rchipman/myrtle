@@ -7,6 +7,8 @@
  */
 import type { ChapterAudio } from "@/lib/content/chapter-audio";
 import type { Bed } from "@/components/bible/sound-bed";
+import type { BookArtImage } from "@/lib/content/schema";
+import type { EraId } from "@/lib/story";
 
 /** A chapter the mini reader can play. */
 export type MiniChapter = {
@@ -42,7 +44,25 @@ export type MiniName = {
 export type MiniLink = { href: string; title: string };
 
 /** What a chapter read aloud touches (src/lib/content/mini-context.ts). */
+/**
+ * A note that comes up on the Atlas as its verse is read, and goes again:
+ * a scene beginning, a fact about it, a picture of it, a thing or a word
+ * the verse uses (Rob, 2026-12-08: "like VHS pop-up video, but maybe not
+ * as cutesy").
+ */
+export type MiniPop = {
+  /** The verse it comes up at. */
+  at: number;
+  kind: "scene" | "note" | "picture" | "thing" | "word" | "power";
+  title?: string;
+  text?: string;
+  image?: BookArtImage;
+};
+
 export type MiniContext = {
+  /** The chapter's era, for the Atlas to turn to. */
+  eraId?: EraId;
+  pops: MiniPop[];
   era?: MiniLink;
   book?: MiniLink;
   places: MiniName[];
@@ -75,6 +95,10 @@ export const MINI_START = "myrtle:mini-start";
  * goes to them (Rob, 2026-12-08: the map following the reading, on the
  * Atlas only). */
 export const MINI_PLACES = "myrtle:mini-places";
+/** On the Atlas, the era the chapter read aloud belongs to: the map turns to it. */
+export const MINI_ERA = "myrtle:mini-era";
+/** The Atlas, going to a place for the reading: the power over it then, as a note. */
+export const MINI_POP = "myrtle:mini-pop";
 const FOLLOW = "myrtle:map-follow";
 /** Whether the Atlas follows the reading: on unless turned off. */
 export const mapFollowOn = () =>

@@ -42,6 +42,7 @@ import { cn } from "@/lib/cn";
 import type { ChapterAudio } from "@/lib/content/chapter-audio";
 import type { Speaker } from "@/lib/content/bible-chapter";
 import type { VerseSpeech } from "@/lib/speech-tags";
+import { startedListening } from "@/lib/listen-tour";
 import { readTranslation, subscribeTranslation } from "@/lib/translation";
 import { sendNowVerse } from "@/lib/now-verse";
 import { claimFromMini, handToMini, stopMini } from "@/lib/mini-reader";
@@ -852,6 +853,7 @@ export function ReadAlong({
               if (!mine(e)) return;
               setPlaying(true);
               stopMini();
+              startedListening();
             }}
             onPause={(e) => mine(e) && setPlaying(false)}
             onTimeUpdate={(e) => mine(e) && hear()}

@@ -11,8 +11,12 @@ import { cacheLife } from "next/cache";
 import { portraitSrc } from "@/lib/art";
 import { glossaryKey } from "@/lib/glossary";
 import { ERAS } from "@/lib/story";
-import type { MiniContext, MiniName } from "@/lib/mini-reader";
-import { chapterLinks, type CastMember } from "./chapter-links";
+import type { MiniContext, MiniName, MiniPop } from "@/lib/mini-reader";
+import {
+  chapterLinks,
+  type CastMember,
+  type ChapterLinks,
+} from "./chapter-links";
 import { chapterEra } from "./name-reach";
 
 function named(c: CastMember): MiniName {
@@ -40,6 +44,55 @@ function named(c: CastMember): MiniName {
 const ordered = (cs: CastMember[]) =>
   cs.map(named).sort((a, b) => Number(!a.href) - Number(!b.href));
 
+/** The notes that come up on the Atlas, by the verse they come up at. */
+function popsOf(links: ChapterLinks): MiniPop[] {
+  const pops: MiniPop[] = [
+    ...links.scenes.flatMap((s) => [
+      ...(s.title
+        ? [{ at: s.from, kind: "scene" as const, title: s.title }]
+        : []),
+      ...(s.notes ?? []).map((n) => ({
+        at: n.from,
+        kind: "note" as const,
+        text: n.text,
+      })),
+    ]),
+    ...links.pictures.map((p) => ({
+      at: p.from,
+      kind: "picture" as const,
+      image: p.image,
+    })),
+    ...links.things.flatMap((t) =>
+      t.verses.length
+        ? [
+            {
+              at: t.verses[0],
+              kind: "thing" as const,
+              title: t.title,
+              text: t.text,
+            },
+          ]
+        : [],
+    ),
+    ...links.words.flatMap((w) =>
+      w.verses.length
+        ? [
+            {
+              at: w.verses[0],
+              kind: "word" as const,
+              title: w.term,
+              text: w.summary,
+            },
+          ]
+        : [],
+    ),
+  ];
+  const order = ["scene", "picture", "note", "thing", "word"];
+  return pops.sort(
+    (a, b) => a.at - b.at || order.indexOf(a.kind) - order.indexOf(b.kind),
+  );
+}
+
 /** Kept once worked out: the content only changes with a deploy, and
  * working it out reads the whole site (about 3s). */
 export async function miniContext(
@@ -61,6 +114,8 @@ export async function miniContext(
     ).values(),
   ];
   return {
+    ...(era && { eraId: era }),
+    pops: popsOf(links),
     ...(era && label && { era: { href: `/eras/${era}`, title: label } }),
     ...(links.book && {
       book: { href: links.book.href, title: links.book.title },

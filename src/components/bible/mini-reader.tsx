@@ -24,6 +24,7 @@ import { autoplayOn } from "@/lib/chapter-finish";
 import {
   MINI_CLAIM,
   MINI_HANDOFF,
+  MINI_ERA,
   MINI_PLACES,
   MINI_START,
   MINI_STOP,
@@ -34,9 +35,11 @@ import {
   mapFollowOn,
   setMapFollow,
 } from "@/lib/mini-reader";
+import { startedListening } from "@/lib/listen-tour";
 import { readTranslation } from "@/lib/translation";
 import { readMix } from "./sound-mix";
 import { useSoundBed } from "./sound-bed";
+import { AtlasPops } from "./atlas-pops";
 import { MiniContextPanel } from "./mini-context";
 
 type Piece = { src: string; start: number; end: number; at: number };
@@ -241,7 +244,10 @@ export function MiniReader() {
     const a = el.current;
     if (!a) return;
     const t = () => tick();
-    const on = () => setPlaying(true);
+    const on = () => {
+      setPlaying(true);
+      startedListening();
+    };
     const off = () => setPlaying(false);
     const end = () => void ended();
     const err = () => setFailed(true);
@@ -326,9 +332,18 @@ export function MiniReader() {
       new CustomEvent(MINI_PLACES, { detail: hereKey.split(" ") }),
     );
   }, [onAtlas, follow, hereKey]);
+  // and turns to the chapter's era, once a chapter
+  const eraSent = useRef("");
+  useEffect(() => {
+    const era = ctx?.eraId;
+    if (!onAtlas || !follow || !era || eraSent.current === ctxKey) return;
+    eraSent.current = ctxKey ?? "";
+    window.dispatchEvent(new CustomEvent(MINI_ERA, { detail: era }));
+  }, [onAtlas, follow, ctx?.eraId, ctxKey]);
   // a new chapter, or coming back to the Atlas: go to the places again
   useEffect(() => {
     sent.current = "";
+    if (!onAtlas) eraSent.current = "";
   }, [ctxKey, onAtlas]);
 
   // the verse being read stays in view in the open panel
@@ -376,168 +391,178 @@ export function MiniReader() {
   const progress = Math.min(1, Math.max(0, (now - from) / duration));
 
   return (
-    <div
-      role="region"
-      aria-label={`Reading aloud: ${chapter.label}`}
-      className={cn(
-        "fixed inset-x-3 bottom-3 z-40 font-ui transition-[opacity,translate] duration-300 sm:inset-x-auto sm:right-5 sm:bottom-5 sm:w-[24rem] starting:translate-y-2 starting:opacity-0",
-        // the Atlas keeps its era timeline along the bottom
-        path.startsWith("/atlas") && "bottom-32 sm:bottom-28",
+    <>
+      {onAtlas && follow && ctx && (
+        <AtlasPops
+          pops={ctx.pops}
+          verse={verse?.v ?? 0}
+          chapter={ctxKey ?? ""}
+          playing={playing}
+        />
       )}
-    >
-      <div className="overflow-hidden rounded-2xl border border-rule bg-surface-raised/95 shadow-raised backdrop-blur-sm">
-        {open && (
-          <div
-            role="tablist"
-            aria-label="Show"
-            className="flex gap-1 border-b border-rule px-3 pt-2"
-          >
-            {(
-              [
-                ["text", "The text"],
-                ["context", "In this chapter"],
-              ] as const
-            ).map(([id, name]) => (
-              <button
-                key={id}
-                type="button"
-                role="tab"
-                aria-selected={tab === id}
-                onClick={() => setTab(id)}
-                className={cn(
-                  "-mb-px border-b-2 px-2 pb-1.5 text-xs font-medium transition-colors focus-visible:outline-2 focus-visible:outline-focus",
-                  tab === id
-                    ? "border-ink text-ink"
-                    : "border-transparent text-ink-muted hover:text-ink",
-                )}
-              >
-                {name}
-              </button>
-            ))}
-          </div>
+      <div
+        role="region"
+        aria-label={`Reading aloud: ${chapter.label}`}
+        className={cn(
+          "fixed inset-x-3 bottom-3 z-40 font-ui transition-[opacity,translate] duration-300 sm:inset-x-auto sm:right-5 sm:bottom-5 sm:w-[24rem] starting:translate-y-2 starting:opacity-0",
+          // the Atlas keeps its era timeline along the bottom
+          path.startsWith("/atlas") && "bottom-32 sm:bottom-28",
         )}
-        {open && tab === "context" && (
-          <MiniContextPanel
-            follow={
-              onAtlas
-                ? {
-                    on: follow,
-                    set: (on) => {
-                      setMapFollow(on);
-                      setFollow(on);
-                      sent.current = "";
-                    },
-                  }
-                : undefined
-            }
-            context={ctx}
-            loading={context?.key !== ctxKey}
-            verse={verse?.v ?? 1}
-          />
-        )}
-        {open && tab === "text" && (
-          <ol
-            ref={list}
-            onClick={pickVerse}
-            className="relative max-h-[min(22rem,45dvh)] space-y-1 overflow-y-auto border-b border-rule px-4 py-3 font-reading text-[1.0625rem] leading-relaxed"
-          >
-            {!text && (
-              <li className="py-6 text-center font-ui text-sm text-ink-muted">
-                Opening the chapter…
-              </li>
-            )}
-            {text &&
-              Object.entries(text).map(([n, words]) => {
-                const v = Number(n);
-                const at = verses.find((x) => x.v === v);
-                const lit = v === verse?.v;
-                return (
-                  <li key={n} data-v={v}>
-                    <button
-                      type="button"
-                      data-start={at?.start}
-                      aria-current={lit ? "true" : undefined}
-                      className={cn(
-                        "-mx-2 w-[calc(100%+1rem)] rounded-md px-2 py-0.5 text-left transition-colors duration-300",
-                        lit
-                          ? "bg-surface-sunken text-ink"
-                          : "text-ink-muted hover:text-ink",
-                      )}
-                    >
-                      <sup className="mr-1 font-ui text-[0.65rem] text-ink-muted">
-                        {v}
-                      </sup>
-                      {words}
-                    </button>
-                  </li>
-                );
-              })}
-          </ol>
-        )}
-        <div className="flex items-center gap-2 p-2">
-          <button
-            type="button"
-            onClick={toggle}
-            aria-label={playing ? "Pause the reading" : "Play the reading"}
-            className="grid size-11 shrink-0 place-items-center rounded-full bg-ink text-on-ink hover:bg-ink/90 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus"
-          >
-            {playing ? (
-              <Pause aria-hidden className="size-4.5" />
-            ) : (
-              <Play aria-hidden className="size-4.5 translate-x-px" />
-            )}
-          </button>
-          <button
-            type="button"
-            onClick={() => setOpen((o) => !o)}
-            aria-expanded={open}
-            className="min-w-0 flex-1 rounded-lg px-1.5 py-1 text-left hover:bg-ink/5 focus-visible:outline-2 focus-visible:outline-focus"
-          >
-            <span className="flex items-center gap-1 text-sm font-medium text-ink">
-              <span className="truncate">{chapter.label}</span>
-              <ChevronDown
-                aria-hidden
-                className={cn(
-                  "size-3.5 shrink-0 text-ink-muted transition-transform",
-                  !open && "rotate-180",
-                )}
-              />
-            </span>
-            <span className="block truncate text-xs text-ink-muted">
-              {failed
-                ? "The reading wouldn’t play"
-                : `Verse ${verse?.v ?? 1} · ${chapter.audio.narrator}`}
-            </span>
-            <span
-              aria-hidden
-              className="mt-1 block h-0.5 overflow-hidden rounded-full bg-rule"
+      >
+        <div className="overflow-hidden rounded-2xl border border-rule bg-surface-raised/95 shadow-raised backdrop-blur-sm">
+          {open && (
+            <div
+              role="tablist"
+              aria-label="Show"
+              className="flex gap-1 border-b border-rule px-3 pt-2"
             >
+              {(
+                [
+                  ["text", "The text"],
+                  ["context", "In this chapter"],
+                ] as const
+              ).map(([id, name]) => (
+                <button
+                  key={id}
+                  type="button"
+                  role="tab"
+                  aria-selected={tab === id}
+                  onClick={() => setTab(id)}
+                  className={cn(
+                    "-mb-px border-b-2 px-2 pb-1.5 text-xs font-medium transition-colors focus-visible:outline-2 focus-visible:outline-focus",
+                    tab === id
+                      ? "border-ink text-ink"
+                      : "border-transparent text-ink-muted hover:text-ink",
+                  )}
+                >
+                  {name}
+                </button>
+              ))}
+            </div>
+          )}
+          {open && tab === "context" && (
+            <MiniContextPanel
+              follow={
+                onAtlas
+                  ? {
+                      on: follow,
+                      set: (on) => {
+                        setMapFollow(on);
+                        setFollow(on);
+                        sent.current = "";
+                      },
+                    }
+                  : undefined
+              }
+              context={ctx}
+              loading={context?.key !== ctxKey}
+              verse={verse?.v ?? 1}
+            />
+          )}
+          {open && tab === "text" && (
+            <ol
+              ref={list}
+              onClick={pickVerse}
+              className="relative max-h-[min(22rem,45dvh)] space-y-1 overflow-y-auto border-b border-rule px-4 py-3 font-reading text-[1.0625rem] leading-relaxed"
+            >
+              {!text && (
+                <li className="py-6 text-center font-ui text-sm text-ink-muted">
+                  Opening the chapter…
+                </li>
+              )}
+              {text &&
+                Object.entries(text).map(([n, words]) => {
+                  const v = Number(n);
+                  const at = verses.find((x) => x.v === v);
+                  const lit = v === verse?.v;
+                  return (
+                    <li key={n} data-v={v}>
+                      <button
+                        type="button"
+                        data-start={at?.start}
+                        aria-current={lit ? "true" : undefined}
+                        className={cn(
+                          "-mx-2 w-[calc(100%+1rem)] rounded-md px-2 py-0.5 text-left transition-colors duration-300",
+                          lit
+                            ? "bg-surface-sunken text-ink"
+                            : "text-ink-muted hover:text-ink",
+                        )}
+                      >
+                        <sup className="mr-1 font-ui text-[0.65rem] text-ink-muted">
+                          {v}
+                        </sup>
+                        {words}
+                      </button>
+                    </li>
+                  );
+                })}
+            </ol>
+          )}
+          <div className="flex items-center gap-2 p-2">
+            <button
+              type="button"
+              onClick={toggle}
+              aria-label={playing ? "Pause the reading" : "Play the reading"}
+              className="grid size-11 shrink-0 place-items-center rounded-full bg-ink text-on-ink hover:bg-ink/90 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus"
+            >
+              {playing ? (
+                <Pause aria-hidden className="size-4.5" />
+              ) : (
+                <Play aria-hidden className="size-4.5 translate-x-px" />
+              )}
+            </button>
+            <button
+              type="button"
+              onClick={() => setOpen((o) => !o)}
+              aria-expanded={open}
+              className="min-w-0 flex-1 rounded-lg px-1.5 py-1 text-left hover:bg-ink/5 focus-visible:outline-2 focus-visible:outline-focus"
+            >
+              <span className="flex items-center gap-1 text-sm font-medium text-ink">
+                <span className="truncate">{chapter.label}</span>
+                <ChevronDown
+                  aria-hidden
+                  className={cn(
+                    "size-3.5 shrink-0 text-ink-muted transition-transform",
+                    !open && "rotate-180",
+                  )}
+                />
+              </span>
+              <span className="block truncate text-xs text-ink-muted">
+                {failed
+                  ? "The reading wouldn’t play"
+                  : `Verse ${verse?.v ?? 1} · ${chapter.audio.narrator}`}
+              </span>
               <span
-                className="block h-full bg-ink transition-[width] duration-300 ease-linear"
-                style={{ width: `${progress * 100}%` }}
-              />
-            </span>
-          </button>
-          <MiniButton label="The verse before" onClick={() => step(-1)}>
-            <SkipBack aria-hidden className="size-4" />
-          </MiniButton>
-          <MiniButton label="The next verse" onClick={() => step(1)}>
-            <SkipForward aria-hidden className="size-4" />
-          </MiniButton>
-          <Link
-            href={`${chapter.href}#${chapter.version.toLowerCase()}-v${verse?.v ?? 1}`}
-            aria-label="Open in the reader"
-            title="Open in the reader"
-            className="grid size-9 shrink-0 place-items-center rounded-full text-ink-muted hover:bg-ink/5 hover:text-ink focus-visible:outline-2 focus-visible:outline-focus"
-          >
-            <BookOpenText aria-hidden className="size-4" />
-          </Link>
-          <MiniButton label="Stop the reading" onClick={() => stop()}>
-            <X aria-hidden className="size-4" />
-          </MiniButton>
+                aria-hidden
+                className="mt-1 block h-0.5 overflow-hidden rounded-full bg-rule"
+              >
+                <span
+                  className="block h-full bg-ink transition-[width] duration-300 ease-linear"
+                  style={{ width: `${progress * 100}%` }}
+                />
+              </span>
+            </button>
+            <MiniButton label="The verse before" onClick={() => step(-1)}>
+              <SkipBack aria-hidden className="size-4" />
+            </MiniButton>
+            <MiniButton label="The next verse" onClick={() => step(1)}>
+              <SkipForward aria-hidden className="size-4" />
+            </MiniButton>
+            <Link
+              href={`${chapter.href}#${chapter.version.toLowerCase()}-v${verse?.v ?? 1}`}
+              aria-label="Open in the reader"
+              title="Open in the reader"
+              className="grid size-9 shrink-0 place-items-center rounded-full text-ink-muted hover:bg-ink/5 hover:text-ink focus-visible:outline-2 focus-visible:outline-focus"
+            >
+              <BookOpenText aria-hidden className="size-4" />
+            </Link>
+            <MiniButton label="Stop the reading" onClick={() => stop()}>
+              <X aria-hidden className="size-4" />
+            </MiniButton>
+          </div>
         </div>
       </div>
-    </div>
+    </>
   );
 }
 
