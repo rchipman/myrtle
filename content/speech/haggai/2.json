@@ -1,0 +1,88 @@
+{
+  "book": "haggai",
+  "chapter": 2,
+  "quotes": [
+    {
+      "id": "q1",
+      "from": [2, 0],
+      "to": [5, 113],
+      "text": "“Speak to Zerubbabel son of Shealtiel, governor of Judah, and to Joshua son of Jehozadak, the high priest, and also to the remnant of the people. Ask them, ‘Who is left among you who saw this house in its former glory? How does it look to you now? Does it not appear to you like nothing in comparison?’ But now be strong, O Zerubbabel, declares the LORD. Be strong, O Joshua son of Jehozadak, the high priest. And be strong, all you people of the land, declares the LORD. Work! For I am with you, declares the LORD of Hosts. This is the promise I made to you when you came out of Egypt. And My Spirit remains among you; do not be afraid.”",
+      "checked": true,
+      "who": "lord"
+    },
+    {
+      "id": "q2",
+      "from": [3, 0],
+      "to": [3, 146],
+      "text": "‘Who is left among you who saw this house in its former glory? How does it look to you now? Does it not appear to you like nothing in comparison?’",
+      "checked": true,
+      "within": "q1",
+      "who": "lord"
+    },
+    {
+      "id": "q3",
+      "from": [6, 41],
+      "to": [9, 156],
+      "text": "“Once more, in a little while, I will shake the heavens and the earth, the sea and the dry land. I will shake all the nations, and they will come with all their treasures, and I will fill this house with glory, says the LORD of Hosts. The silver is Mine, and the gold is Mine, declares the LORD of Hosts. The latter glory of this house will be greater than the former, says the LORD of Hosts. And in this place I will provide peace, declares the LORD of Hosts.”",
+      "checked": true,
+      "who": "lord"
+    },
+    {
+      "id": "q4",
+      "from": [11, 0],
+      "to": [12, 149],
+      "text": "“This is what the LORD of Hosts says: ‘Ask the priests for a ruling. If a man carries consecrated meat in the fold of his garment, and it touches bread, stew, wine, oil, or any other food, does that item become holy?’”",
+      "checked": true,
+      "who": "lord"
+    },
+    {
+      "id": "q5",
+      "from": [11, 38],
+      "to": [12, 148],
+      "text": "‘Ask the priests for a ruling. If a man carries consecrated meat in the fold of his garment, and it touches bread, stew, wine, oil, or any other food, does that item become holy?’",
+      "checked": true,
+      "within": "q4",
+      "who": "lord"
+    },
+    {
+      "id": "q6",
+      "from": [12, 150],
+      "to": [12, 155],
+      "text": "“No,”",
+      "checked": true,
+      "label": "the priests"
+    },
+    {
+      "id": "q7",
+      "from": [13, 17],
+      "to": [13, 111],
+      "text": "“If one who is defiled by contact with a corpse touches any of these, does it become defiled?”",
+      "checked": true,
+      "who": "haggai"
+    },
+    {
+      "id": "q8",
+      "from": [13, 112],
+      "to": [13, 138],
+      "text": "“Yes, it becomes defiled,”",
+      "checked": true,
+      "label": "the priests"
+    },
+    {
+      "id": "q9",
+      "from": [14, 21],
+      "to": [19, 156],
+      "text": "“So it is with this people and this nation before Me, declares the LORD, and so it is with every work of their hands; whatever they offer there is defiled. Now consider carefully from this day forward: Before one stone was placed on another in the temple of the LORD, from that time, when one came expecting a heap of twenty ephahs of grain, there were but ten. When one came to the winepress to draw out fifty baths, there were but twenty. I struck you—all the work of your hands—with blight, mildew, and hail, but you did not turn to Me, declares the LORD. Consider carefully from this day forward—from the twenty-fourth day of the ninth month, the day the foundation of the LORD’s temple was laid—consider carefully: Is there still seed in the barn? The vine, the fig, the pomegranate, and the olive tree have not yet yielded fruit. But from this day on, I will bless you.”",
+      "checked": true,
+      "who": "lord"
+    },
+    {
+      "id": "q10",
+      "from": [21, 0],
+      "to": [23, 210],
+      "text": "“Tell Zerubbabel governor of Judah that I am about to shake the heavens and the earth: I will overturn royal thrones and destroy the power of the kingdoms of the nations. I will overturn chariots and their riders; horses and their riders will fall, each by the sword of his brother. On that day, declares the LORD of Hosts, I will take you, My servant, Zerubbabel son of Shealtiel, declares the LORD, and I will make you like My signet ring, for I have chosen you, declares the LORD of Hosts.”",
+      "checked": true,
+      "who": "lord"
+    }
+  ]
+}

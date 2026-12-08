@@ -1,0 +1,54 @@
+{
+  "id": "consider-your-ways-quiz",
+  "idea": "consider-your-ways",
+  "book": "haggai",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What did the people say about rebuilding the temple?",
+      "choices": [
+        "The time has not yet come",
+        "Persia has forbidden it",
+        "There is no timber left",
+        "The priests must decide"
+      ],
+      "answer": 0,
+      "explanation": "The time has not yet come to rebuild the house of the LORD",
+      "ref": "Hag 1:2",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "Where were the people living while God's house lay in ruins?",
+      "choices": ["In tents", "In paneled houses", "In caves", "In Babylon"],
+      "answer": 1,
+      "explanation": "to live in your paneled houses, while this house lies in ruins",
+      "ref": "Hag 1:4",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "Where did their wages go, according to Haggai?",
+      "choices": [
+        "Into the temple treasury",
+        "Into a bag pierced through",
+        "To the Persian king",
+        "Into the ground"
+      ],
+      "answer": 1,
+      "explanation": "You earn wages to put into a bag pierced through",
+      "ref": "Hag 1:6",
+      "page": 3
+    },
+    {
+      "id": "q4",
+      "prompt": "What did God tell the people to bring down from the hills?",
+      "choices": ["Stones", "Water", "Lumber", "Sheep"],
+      "answer": 2,
+      "explanation": "Go up into the hills, bring down lumber, and build the house",
+      "ref": "Hag 1:8",
+      "page": 4
+    }
+  ],
+  "status": "draft"
+}

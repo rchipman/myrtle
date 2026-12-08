@@ -1,0 +1,49 @@
+{
+  "id": "bath",
+  "kind": "volume",
+  "term": "bath",
+  "forms": ["baths"],
+  "summary": "A liquid measure for wine and oil, the same size as the ephah: about 22 litres (5.8 US gal) on the best estimate. Older tables say up to 36 litres.",
+  "body": [
+    "The bath measured liquids, such as wine drawn from a winepress or oil from an olive press. In Haggai 2:16 a man comes to the winepress to draw fifty baths and finds only twenty.",
+    "Ezekiel says the bath and the ephah held the same amount, each a tenth of a homer (Ezekiel 45:11). Archaeologists estimate it at about 22 litres. Older reference tables give about 36 litres. We assume 22 litres and show the range.",
+    "So fifty baths was about 1,100 litres of wine, enough to fill five or six bathtubs. Twenty baths was less than half that."
+  ],
+  "modern": {
+    "quantity": "volume",
+    "min": 22,
+    "max": 36.4,
+    "assumed": 22
+  },
+  "refs": ["Hag 2:16", "Ezek 45:11", "1 Kgs 7:26"],
+  "claims": [
+    {
+      "text": "The bath and the ephah were the same quantity, each a tenth of a homer.",
+      "certainty": "scripture",
+      "refs": ["Ezek 45:11"]
+    },
+    {
+      "text": "A man who came to the winepress for fifty baths found only twenty.",
+      "certainty": "scripture",
+      "refs": ["Hag 2:16"]
+    },
+    {
+      "text": "Estimates of the bath's size differ.",
+      "certainty": "debated",
+      "sources": ["ej-weights-and-measures", "je-weights-and-measures"],
+      "positions": [
+        {
+          "label": "About 22 litres",
+          "text": "The Encyclopaedia Judaica gives the ephah and the bath as about 22 litres, following W. F. Albright's calculations.",
+          "sources": ["ej-weights-and-measures"]
+        },
+        {
+          "label": "About 36 litres",
+          "text": "The 1906 Jewish Encyclopedia gives the biblical bath as the same as the ephah, 36.44 litres.",
+          "sources": ["je-weights-and-measures"]
+        }
+      ]
+    }
+  ],
+  "status": "draft"
+}

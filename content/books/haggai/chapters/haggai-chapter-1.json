@@ -1,0 +1,37 @@
+{
+  "id": "haggai-chapter-1",
+  "book": "haggai",
+  "chapter": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Who was king when the word of the LORD came through Haggai?",
+      "choices": ["Cyrus", "Darius", "Xerxes", "Nebuchadnezzar"],
+      "answer": 1,
+      "explanation": "In the second year of the reign of Darius",
+      "ref": "Hag 1:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "What did God hold back because his house lay in ruins?",
+      "choices": ["The sun", "Dew and crops", "Their enemies", "The river"],
+      "answer": 1,
+      "explanation": "the heavens have withheld their dew and the earth has withheld its crops",
+      "ref": "Hag 1:10"
+    },
+    {
+      "id": "q3",
+      "prompt": "What did the people do after hearing Haggai?",
+      "choices": [
+        "Ignored him",
+        "Feared the LORD and obeyed",
+        "Sent him away",
+        "Wrote to the king"
+      ],
+      "answer": 1,
+      "explanation": "obeyed the voice of the LORD their God... So the people feared the LORD",
+      "ref": "Hag 1:12"
+    }
+  ],
+  "status": "draft"
+}

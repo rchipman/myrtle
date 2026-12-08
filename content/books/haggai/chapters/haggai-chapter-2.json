@@ -1,0 +1,37 @@
+{
+  "id": "haggai-chapter-2",
+  "book": "haggai",
+  "chapter": 2,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What did God say remained among the people?",
+      "choices": ["His Spirit", "The ark", "Their king", "The old altar"],
+      "answer": 0,
+      "explanation": "And My Spirit remains among you; do not be afraid",
+      "ref": "Hag 2:5"
+    },
+    {
+      "id": "q2",
+      "prompt": "Which trees had not yet borne fruit?",
+      "choices": [
+        "The cedar and the oak",
+        "The vine, fig, pomegranate and olive",
+        "The palm and the willow",
+        "The almond and the apple"
+      ],
+      "answer": 1,
+      "explanation": "The vine, the fig, the pomegranate, and the olive tree have not yet yielded fruit",
+      "ref": "Hag 2:19"
+    },
+    {
+      "id": "q3",
+      "prompt": "What did God call Zerubbabel?",
+      "choices": ["My servant", "My prophet", "My priest", "My shepherd"],
+      "answer": 0,
+      "explanation": "I will take you, My servant, Zerubbabel son of Shealtiel",
+      "ref": "Hag 2:23"
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,103 @@
+{
+  "id": "haggai",
+  "osis": "Hag",
+  "title": "Haggai",
+  "genre": "prophets",
+  "bigIdea": "Eighteen years after the exiles came home, the temple still lies in ruins. Haggai tells the people to put God's house first, promises that God is with them, and points to a glory still to come.",
+  "context": {
+    "author": {
+      "text": "The book carries Haggai's messages but speaks of him as \"Haggai the prophet\" rather than \"I\". Many think a disciple or editor gathered the sermons soon after he gave them. The Talmud counts Haggai among the men of the Great Assembly.",
+      "certainty": "debated",
+      "refs": ["Hag 1:1", "Hag 1:13", "Hag 2:13"],
+      "sources": [
+        "wikipedia-book-of-haggai",
+        "je-haggai",
+        "ezra-rec-wikipedia-great-assembly"
+      ],
+      "positions": [
+        {
+          "label": "Haggai's own record",
+          "text": "Older Jewish and Christian tradition takes the book as Haggai's own words, and the Jewish Encyclopedia argues that even the last message, 2:20-23, fits his style.",
+          "sources": ["je-haggai-book", "je-haggai"]
+        },
+        {
+          "label": "Gathered by a disciple",
+          "text": "Because the book speaks of Haggai in the third person and frames each message with a date, many modern scholars think someone close to him wrote up his sermons.",
+          "sources": ["wikipedia-book-of-haggai"]
+        }
+      ]
+    },
+    "setting": {
+      "text": "Jerusalem in the second year of Darius I of Persia. Judah is a small Persian province with a governor, Zerubbabel, and a high priest, Joshua. The exiles who came back under Cyrus have built homes, but the temple Babylon burned in 586 BC still lies in ruins.",
+      "certainty": "scripture",
+      "refs": ["Hag 1:1", "Hag 1:4", "Ezra 5:1-2"]
+    },
+    "date": {
+      "text": "Each message is dated by day and month. Most scholars place them between late August and mid December of 520 BC. When the book took its final shape is less certain.",
+      "certainty": "debated",
+      "refs": ["Hag 1:1", "Hag 1:15", "Hag 2:1", "Hag 2:10", "Hag 2:20"],
+      "sources": ["wikipedia-book-of-haggai", "wikipedia-haggai"],
+      "positions": [
+        {
+          "label": "Before the temple was finished",
+          "text": "The book never mentions the temple's completion in about 515 BC, so many date it to between 520 and 515 BC. Scholars such as Ristau and Joachimsen argue this.",
+          "sources": ["wikipedia-book-of-haggai"]
+        },
+        {
+          "label": "Much later",
+          "text": "A few scholars, among them Dequeker, Hallaschka and Becking, think the \"Darius\" of the book was Darius II and date the setting to about 417 BC.",
+          "sources": ["wikipedia-book-of-haggai"]
+        }
+      ]
+    },
+    "manuscripts": {
+      "text": "Pieces of Haggai survive in two Dead Sea Scrolls of the Twelve Prophets, from about 150 to 50 BC, and in a scroll from Wadi Murabba'at. The Hebrew is complete in the Cairo Codex of 895 and the Leningrad Codex of 1008. The Aleppo Codex once held it too, but its Haggai pages went missing after riots in 1947.",
+      "certainty": "consensus",
+      "sources": [
+        "wikipedia-book-of-haggai",
+        "wikipedia-dead-sea-scrolls",
+        "wikipedia-wadi-murabbaat",
+        "wikipedia-leningrad-codex",
+        "wikipedia-aleppo-codex"
+      ]
+    }
+  },
+  "storyPlace": "return",
+  "readingMinutes": 8,
+  "arcs": [
+    {
+      "id": "build-the-house",
+      "title": "Build the house",
+      "range": "Hag 1",
+      "summary": "Haggai asks how the people can live in paneled houses while God's house lies in ruins, and ties their poor harvests to it. Zerubbabel, Joshua and the people obey, and within weeks the work begins.",
+      "era": "return"
+    },
+    {
+      "id": "the-glory-to-come",
+      "title": "The glory to come",
+      "range": "Hag 2:1-9",
+      "summary": "The new temple looks like nothing beside Solomon's. God tells the builders to be strong and promises to shake the nations and fill the house with a glory greater than before.",
+      "era": "return"
+    },
+    {
+      "id": "from-this-day",
+      "title": "From this day on",
+      "range": "Hag 2:10-23",
+      "summary": "A question to the priests shows that holiness does not spread by touch but uncleanness does, and God promises to bless from the day the foundation is laid. Zerubbabel is named God's chosen signet ring.",
+      "era": "return"
+    }
+  ],
+  "tags": {
+    "passages": ["Hag 1:1-15", "Hag 2:1-9", "Hag 2:10-19", "Hag 2:20-23"],
+    "people": [
+      "haggai",
+      "zerubbabel",
+      "joshua-the-high-priest",
+      "darius",
+      "zechariah-the-prophet"
+    ],
+    "places": ["jerusalem", "jerusalem-temple", "persia"],
+    "themes": ["hope", "covenant", "kingdom-of-god", "nations", "messiah"]
+  },
+  "status": "draft"
+}

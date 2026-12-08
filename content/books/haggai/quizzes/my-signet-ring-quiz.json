@@ -1,0 +1,40 @@
+{
+  "id": "my-signet-ring-quiz",
+  "idea": "my-signet-ring",
+  "book": "haggai",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What did God say he would overturn?",
+      "choices": ["City walls", "Royal thrones", "The temple", "The altar"],
+      "answer": 1,
+      "explanation": "I will overturn royal thrones",
+      "ref": "Hag 2:22",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What did God say he would make Zerubbabel like?",
+      "choices": [
+        "A crown",
+        "A cedar tree",
+        "His signet ring",
+        "A shepherd's staff"
+      ],
+      "answer": 2,
+      "explanation": "I will make you like My signet ring, for I have chosen you",
+      "ref": "Hag 2:23",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "Which king had Jeremiah said God would pull off like a signet ring?",
+      "choices": ["Coniah son of Jehoiakim", "Hezekiah", "Darius", "Cyrus"],
+      "answer": 0,
+      "explanation": "even if you, Coniah son of Jehoiakim king of Judah, were a signet ring on My right hand, I would pull you off",
+      "ref": "Jer 22:24",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

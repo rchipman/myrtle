@@ -1,0 +1,49 @@
+{
+  "id": "clean-and-unclean",
+  "kind": "custom",
+  "placeholder": "artifact-altar",
+  "term": "clean and unclean",
+  "forms": ["unclean", "uncleanness", "defiled"],
+  "summary": "In the law of Moses, ritual purity or impurity. An unclean person kept away from holy things until washed and the set time had passed.",
+  "body": [
+    "The law sorted people and things as clean or unclean. Touching a dead body, some illnesses and childbirth made a person unclean for a time, and they had to keep away from holy things until they washed and the days had passed (Numbers 19:11-13). Uncleanness passed along by touch (Numbers 19:22).",
+    "Holiness worked differently. In Haggai 2:12-13 the priests rule that holy meat does not make the food its wrapping touches holy, but a person unclean from a corpse does make food unclean. Haggai uses the ruling to say the people's offerings were unclean while the temple lay in ruins.",
+    "Today the nearest thing might be a hospital's sterile field: one touch from outside spoils it, but touching it does not make the outside clean. Jewish law still keeps some of these rules."
+  ],
+  "refs": ["Hag 2:12-14", "Num 19:11-13", "Num 19:22", "Lev 11:47"],
+  "claims": [
+    {
+      "text": "Whoever touches a dead body is unclean for seven days.",
+      "certainty": "scripture",
+      "refs": ["Num 19:11"]
+    },
+    {
+      "text": "The priests ruled that holy meat does not make other food holy, but a person defiled by a corpse makes food defiled.",
+      "certainty": "scripture",
+      "refs": ["Hag 2:12-13"]
+    },
+    {
+      "text": "Purity laws were generally kept by Jews in the Second Temple period, and some still apply in Jewish law today.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-tumah-and-taharah"]
+    },
+    {
+      "text": "What is ritual uncleanness about?",
+      "certainty": "debated",
+      "sources": ["wikipedia-tumah-and-taharah"],
+      "positions": [
+        {
+          "label": "Death and life",
+          "text": "Jacob Milgrom argued that ritual impurity is tied to death and mortality, which is why touching a corpse is the strongest kind.",
+          "sources": ["wikipedia-tumah-and-taharah"]
+        },
+        {
+          "label": "Order and boundaries",
+          "text": "Mary Douglas read the purity laws as a symbolic order, where impurity marks what crosses the lines a culture draws.",
+          "sources": ["wikipedia-tumah-and-taharah"]
+        }
+      ]
+    }
+  ],
+  "status": "draft"
+}

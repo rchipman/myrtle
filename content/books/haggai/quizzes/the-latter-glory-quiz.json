@@ -1,0 +1,59 @@
+{
+  "id": "the-latter-glory-quiz",
+  "idea": "the-latter-glory",
+  "book": "haggai",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What did Haggai ask those who had seen the first temple?",
+      "choices": [
+        "Whether it was smaller",
+        "Whether the new house looked like nothing in comparison",
+        "Where the gold had gone",
+        "Who had burned it"
+      ],
+      "answer": 1,
+      "explanation": "Does it not appear to you like nothing in comparison?",
+      "ref": "Hag 2:3",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What did God tell Zerubbabel, Joshua and the people to do?",
+      "choices": [
+        "Wait and pray",
+        "Be strong and work",
+        "Go back to Babylon",
+        "Ask Darius for gold"
+      ],
+      "answer": 1,
+      "explanation": "be strong, all you people of the land... Work! For I am with you",
+      "ref": "Hag 2:4",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "Whose did God say the silver and gold were?",
+      "choices": ["The nations'", "The king's", "His own", "The priests'"],
+      "answer": 2,
+      "explanation": "The silver is Mine, and the gold is Mine",
+      "ref": "Hag 2:8",
+      "page": 3
+    },
+    {
+      "id": "q4",
+      "prompt": "What did God promise about the latter glory of the house?",
+      "choices": [
+        "It would be greater than the former",
+        "It would last forever",
+        "It would be like Solomon's",
+        "It would be hidden"
+      ],
+      "answer": 0,
+      "explanation": "The latter glory of this house will be greater than the former",
+      "ref": "Hag 2:9",
+      "page": 4
+    }
+  ],
+  "status": "draft"
+}

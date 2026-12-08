@@ -1,0 +1,123 @@
+{
+  "id": "holy-and-unclean",
+  "book": "haggai",
+  "arc": "from-this-day",
+  "order": 4,
+  "title": "Holy and unclean",
+  "body": [
+    "Two months later, on the twenty-fourth day of the ninth month, God told Haggai to ask the priests a question of law. If a man carries holy meat in the fold of his robe, and the robe touches bread or wine or oil, does that food become holy? The priests said no. And if someone made unclean by touching a dead body touches the food, does it become unclean? Yes, they said.",
+    "Haggai drew the lesson. So it is with this people and this nation, says the LORD, and with all the work of their hands: whatever they offer there is unclean. Holiness does not pass along by touch, but uncleanness does. Living beside the holy place had not made them holy.",
+    "Think back, God said, to the time before one stone was laid on another. A man came to a heap expecting twenty measures of grain and found ten. He came to the winepress to draw fifty measures and found twenty. Blight, mildew and hail struck their work, yet they did not turn back to God.",
+    "Now consider this day, the day the foundation of the temple was laid. Is there still seed in the barn? The vine, the fig, the pomegranate and the olive tree have not yet borne fruit. But from this day on, God said, I will bless you."
+  ],
+  "heads": [
+    "So it is with this people",
+    "Twenty measures became ten",
+    "From this day on"
+  ],
+  "verses": ["Hag 2:10-13", "Hag 2:14", "Hag 2:15-17", "Hag 2:18-19"],
+  "deeper": [
+    "The priests' answers follow the law. Leviticus says whatever touches the meat of the sin offering becomes holy (Lev 6:27), and Numbers says whatever an unclean person touches becomes unclean (Num 19:22). Haggai's question asks about something one step further away, food touched by a robe that touched holy meat.",
+    "Did the priests answer rightly? The rabbis argued about it. Rashi reports that Rav said they erred and Shmuel said they did not. He adds that just as they erred here, they erred in many laws.",
+    "Who is \"this people\"? In 1908 the German scholar J. W. Rothstein argued it meant the Samaritans, whose help Ezra 4 says was refused. Most commentators since, such as Carol and Eric Meyers, take it to mean the Judeans themselves, as in 1:2."
+  ],
+  "quotes": [
+    {
+      "ref": "Hag 2:12",
+      "translation": "BSB",
+      "text": "If a man carries consecrated meat in the fold of his garment, and it touches bread, stew, wine, oil, or any other food, does that item become holy?",
+      "speech": [
+        {
+          "who": "god",
+          "text": "If a man carries consecrated meat in the fold of his garment, and it touches bread, stew, wine, oil, or any other food, does that item become holy?"
+        }
+      ]
+    },
+    {
+      "ref": "Hag 2:14",
+      "translation": "BSB",
+      "text": "So it is with this people and this nation before Me, declares the LORD, and so it is with every work of their hands; whatever they offer there is defiled.",
+      "speech": [
+        {
+          "who": "god",
+          "text": "So it is with this people and this nation before Me, declares the LORD, and so it is with every work of their hands; whatever they offer there is defiled."
+        }
+      ]
+    },
+    {
+      "ref": "Hag 2:19",
+      "translation": "BSB",
+      "text": "But from this day on, I will bless you.",
+      "speech": [
+        {
+          "who": "god",
+          "text": "But from this day on, I will bless you."
+        }
+      ]
+    }
+  ],
+  "whereToRead": ["Hag 2:10-19"],
+  "claims": [
+    {
+      "text": "The priests ruled that holy meat does not make other food holy, but contact with a corpse makes it defiled.",
+      "certainty": "scripture",
+      "refs": ["Hag 2:12-13"]
+    },
+    {
+      "text": "Before the temple work, a heap of twenty measures gave only ten, and the winepress gave twenty of fifty.",
+      "certainty": "scripture",
+      "refs": ["Hag 2:16"]
+    },
+    {
+      "text": "God promised to bless the people from the day the temple's foundation was laid.",
+      "certainty": "scripture",
+      "refs": ["Hag 2:18-19"]
+    },
+    {
+      "text": "Who is \"this people\" whose offerings are defiled in Hag 2:14?",
+      "certainty": "debated",
+      "refs": ["Hag 2:14", "Ezra 4:1-3"],
+      "sources": ["tips-commentary-haggai-2-14"],
+      "positions": [
+        {
+          "label": "The Samaritans",
+          "text": "J. W. Rothstein argued in 1908 that the phrase means the people of Samaria, whose offer to help build was turned down in Ezra 4.",
+          "sources": ["tips-commentary-haggai-2-14"]
+        },
+        {
+          "label": "The Judeans themselves",
+          "text": "Most commentators, among them Carol and Eric Meyers, read it as the people of Judah, called \"these people\" in Hag 1:2, whose offerings were unclean while the temple lay in ruins.",
+          "sources": ["tips-commentary-haggai-2-14"]
+        }
+      ]
+    },
+    {
+      "text": "Did the priests give the right ruling about holy meat?",
+      "certainty": "debated",
+      "sources": ["rashi-on-haggai"],
+      "positions": [
+        {
+          "label": "They erred",
+          "text": "Rashi reports that Rav held the priests answered wrongly.",
+          "sources": ["rashi-on-haggai"]
+        },
+        {
+          "label": "They answered rightly",
+          "text": "Rashi reports that Shmuel held the priests did not err.",
+          "sources": ["rashi-on-haggai"]
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "passages": ["Hag 2:10-19", "Lev 6:27", "Num 19:22"],
+    "people": ["haggai"],
+    "places": ["jerusalem-temple", "samaria"],
+    "themes": ["law", "sin", "blessing"]
+  },
+  "card": {
+    "summary": "Holiness does not spread by touch, but uncleanness does. Haggai turns a priestly ruling into a lesson, then promises: from this day on, I will bless you.",
+    "quote": 2
+  },
+  "status": "draft"
+}

@@ -1,0 +1,107 @@
+{
+  "id": "consider-your-ways",
+  "book": "haggai",
+  "arc": "build-the-house",
+  "order": 1,
+  "title": "Consider your ways",
+  "body": [
+    "On the first day of the sixth month, in the second year of King Darius, the word of the LORD came through Haggai to Zerubbabel the governor and Joshua the high priest. The people had been home from Babylon for nearly twenty years, and the temple still lay in ruins. They had an answer ready: the time has not yet come to rebuild.",
+    "Haggai answered with a question. Was it time for them to live in paneled houses while God's house lay in ruins? Paneling, boards fitted over the walls, was a mark of comfort. The people had found the time and the timber for their own homes.",
+    "\"Consider carefully your ways,\" God said. They planted much but harvested little. They ate and drank but were never filled. They dressed but never got warm. Their wages went into a bag pierced through, gone as soon as they were earned.",
+    "The answer was plain: go up into the hills, bring down lumber, and build the house. Their harvests had blown away, God said, because his house lay in ruins while each of them was busy with his own. So the sky held back its dew, and drought fell on the grain, the new wine and the oil."
+  ],
+  "heads": ["Paneled houses", "A bag with holes", "Go up into the hills"],
+  "verses": ["Hag 1:1-2", "Hag 1:3-4", "Hag 1:5-6", "Hag 1:7-11"],
+  "deeper": [
+    "Why had the work stopped? Ezra 4 tells of neighbors who frightened the builders and wrote to the Persian king. Haggai never mentions enemies. He blames the people's own priorities, and some historians, such as John Barker, think the delay came mostly from hard times and doubts at home.",
+    "Rashi, the great medieval Jewish commentator, explains that the people thought the seventy years Jeremiah had foretold were not yet over, so it was too early to build. He reads \"paneled\" as covered with boards of cedar.",
+    "Haggai's dates can be matched to our calendar. This first message falls on about August 29, 520 BC, the new moon that began the sixth month."
+  ],
+  "quotes": [
+    {
+      "ref": "Hag 1:4",
+      "translation": "BSB",
+      "text": "Is it a time for you yourselves to live in your paneled houses, while this house lies in ruins?",
+      "speech": [
+        {
+          "who": "god",
+          "text": "Is it a time for you yourselves to live in your paneled houses, while this house lies in ruins?"
+        }
+      ]
+    },
+    {
+      "ref": "Hag 1:6",
+      "translation": "BSB",
+      "text": "You have planted much but harvested little. You eat but never have enough. You drink but never have your fill. You put on clothes but never get warm. You earn wages to put into a bag pierced through.",
+      "speech": [
+        {
+          "who": "god",
+          "text": "You have planted much but harvested little. You eat but never have enough. You drink but never have your fill. You put on clothes but never get warm. You earn wages to put into a bag pierced through."
+        }
+      ]
+    },
+    {
+      "ref": "Hag 1:8",
+      "translation": "BSB",
+      "text": "Go up into the hills, bring down lumber, and build the house, so that I may take pleasure in it and be glorified, says the LORD.",
+      "speech": [
+        {
+          "who": "god",
+          "text": "Go up into the hills, bring down lumber, and build the house, so that I may take pleasure in it and be glorified, says the LORD."
+        }
+      ]
+    }
+  ],
+  "whereToRead": ["Hag 1:1-11"],
+  "claims": [
+    {
+      "text": "The word of the LORD came through Haggai in the second year of Darius, on the first day of the sixth month.",
+      "certainty": "scripture",
+      "refs": ["Hag 1:1"]
+    },
+    {
+      "text": "The people said the time had not yet come to rebuild the house of the LORD.",
+      "certainty": "scripture",
+      "refs": ["Hag 1:2"]
+    },
+    {
+      "text": "Haggai tied the people's poor harvests and a drought to the ruined temple.",
+      "certainty": "scripture",
+      "refs": ["Hag 1:9-11"]
+    },
+    {
+      "text": "Why had the temple work stopped for so long?",
+      "certainty": "debated",
+      "refs": ["Ezra 4:4-5", "Ezra 4:24", "Hag 1:2"],
+      "sources": ["barker-haggai-rebuilding", "je-temple-the-second"],
+      "positions": [
+        {
+          "label": "Opposition from neighbors",
+          "text": "Ezra 4 says the people of the land discouraged the builders and wrote to the Persian court, so the work stopped until the second year of Darius.",
+          "sources": ["je-zerubbabel"]
+        },
+        {
+          "label": "Trouble at home",
+          "text": "John Barker reads Haggai's silence about enemies as a clue that the delay was mostly internal, from poverty and doubt. The Jewish Encyclopedia's article on the second temple, written in 1906, also doubts that serious building began before Darius.",
+          "sources": ["barker-haggai-rebuilding", "je-temple-the-second"]
+        }
+      ]
+    },
+    {
+      "text": "Rashi says the people believed Jeremiah's seventy years had not yet ended.",
+      "certainty": "tradition",
+      "sources": ["rashi-on-haggai"]
+    }
+  ],
+  "tags": {
+    "passages": ["Hag 1:1-11"],
+    "people": ["haggai", "zerubbabel", "joshua-the-high-priest", "darius"],
+    "places": ["jerusalem", "jerusalem-temple"],
+    "themes": ["blessing", "covenant"]
+  },
+  "card": {
+    "summary": "Haggai asks how the people can live in paneled houses while God's house lies in ruins, and tells them to consider their ways and build.",
+    "quote": 0
+  },
+  "status": "draft"
+}

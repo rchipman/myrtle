@@ -1,0 +1,54 @@
+{
+  "id": "holy-and-unclean-quiz",
+  "idea": "holy-and-unclean",
+  "book": "haggai",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Does holy meat carried in a garment make other food holy?",
+      "choices": ["Yes, always", "No", "Only bread", "Only on the Sabbath"],
+      "answer": 1,
+      "explanation": "does that item become holy?” “No,” replied the priests",
+      "ref": "Hag 2:12",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What did Haggai say about the people's offerings?",
+      "choices": [
+        "They were pleasing",
+        "They were too small",
+        "Whatever they offered there was defiled",
+        "They should stop"
+      ],
+      "answer": 2,
+      "explanation": "whatever they offer there is defiled",
+      "ref": "Hag 2:14",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "When a man came expecting twenty measures of grain, how many did he find?",
+      "choices": ["Five", "Ten", "Fifteen", "Twenty"],
+      "answer": 1,
+      "explanation": "a heap of twenty ephahs of grain, there were but ten",
+      "ref": "Hag 2:16",
+      "page": 3
+    },
+    {
+      "id": "q4",
+      "prompt": "What did God promise from the day the foundation was laid?",
+      "choices": [
+        "I will bless you",
+        "I will judge you",
+        "I will send rain once",
+        "I will send a king"
+      ],
+      "answer": 0,
+      "explanation": "But from this day on, I will bless you",
+      "ref": "Hag 2:19",
+      "page": 4
+    }
+  ],
+  "status": "draft"
+}
