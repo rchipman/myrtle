@@ -8,12 +8,18 @@
  * shelf and open straight into the Bible text, so the whole Bible is here.
  *
  * Coming back from a book (/read#mark) brings its spine into view.
+ * Pointing at a spine (or tabbing to it) shows a card of quick facts: its
+ * chapters, the people and themes its ideas turn on, and how far the reader
+ * has got (Rob, 2026-12-07).
  */
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { ChevronLeft, ChevronRight } from "lucide-react";
 import { useEffect, useRef, useState, type CSSProperties } from "react";
-import type { ShelfGroup } from "@/lib/content/shelf";
+import type { ShelfBook, ShelfGroup } from "@/lib/content/shelf";
+import { useProgress } from "@/lib/progress/hooks";
+import { bookSide } from "@/lib/progress/model";
+import { chaptersRead } from "@/lib/progress/rules";
 import { bibleHref } from "@/lib/bible/bible-href";
 import { BOOKS } from "@/lib/bible/books";
 import { cn } from "@/lib/cn";
@@ -63,6 +69,32 @@ export function Bookshelf({ groups }: { groups: ShelfGroup[] }) {
   const shelf = useRef<HTMLDivElement>(null);
   const spines = useRef(new Map<string, HTMLAnchorElement>());
   const [edges, setEdges] = useState({ start: true, end: false });
+  const [tip, setTip] = useState<{
+    book: ShelfBook;
+    x: number;
+    top: number;
+  } | null>(null);
+  const showTip = (book: ShelfBook) => (e: { currentTarget: Element }) => {
+    const r = e.currentTarget.getBoundingClientRect();
+    const half = Math.min(150, window.innerWidth / 2 - 8);
+    setTip({
+      book,
+      x: Math.min(
+        Math.max(r.left + r.width / 2, half + 8),
+        window.innerWidth - half - 8,
+      ),
+      top: r.top,
+    });
+  };
+  const hideTip = () => setTip(null);
+  const tipProps = (book: ShelfBook) => ({
+    onPointerEnter: showTip(book),
+    onFocus: showTip(book),
+    onPointerLeave: hideTip,
+    onBlur: hideTip,
+    "aria-describedby":
+      tip?.book.osis === book.osis ? "spine-facts" : undefined,
+  });
 
   // Next keeps this page alive (hidden) while a book is open, so its state
   // survives the trip. Put the pulled spine back when the shelf is hidden,
@@ -81,17 +113,21 @@ export function Bookshelf({ groups }: { groups: ShelfGroup[] }) {
   useEffect(() => {
     const el = shelf.current;
     if (!el) return;
-    const update = () =>
+    const update = () => {
+      setTip(null);
       setEdges({
         start: el.scrollLeft <= 4,
         end: el.scrollLeft + el.clientWidth >= el.scrollWidth - 4,
       });
+    };
     update();
+    window.addEventListener("scroll", hideTip, { passive: true });
     el.addEventListener("scroll", update, { passive: true });
     window.addEventListener("resize", update);
     return () => {
       el.removeEventListener("scroll", update);
       window.removeEventListener("resize", update);
+      window.removeEventListener("scroll", hideTip);
     };
   }, []);
 
@@ -107,6 +143,7 @@ export function Bookshelf({ groups }: { groups: ShelfGroup[] }) {
       return;
     }
     setPulled(id);
+    setTip(null);
     window.setTimeout(() => router.push(href), PULL_MS);
   }
 
@@ -154,7 +191,7 @@ export function Bookshelf({ groups }: { groups: ShelfGroup[] }) {
                           <Link
                             href={bibleHref(b.osis, 1)}
                             style={style}
-                            title={`${b.name}: read the Bible text`}
+                            {...tipProps(b)}
                             data-sketch={art.sketch}
                             data-plate={art.plate || undefined}
                             className="spine spine-unwritten"
@@ -181,6 +218,7 @@ export function Bookshelf({ groups }: { groups: ShelfGroup[] }) {
                           data-sketch={art.sketch}
                           data-plate={art.plate || undefined}
                           onClick={(e) => take(e, id, href)}
+                          {...tipProps(b)}
                           className={cn(
                             "spine spine-written",
                             TONES[tone++ % TONES.length],
@@ -231,10 +269,96 @@ export function Bookshelf({ groups }: { groups: ShelfGroup[] }) {
           )}
         </div>
       </div>
+      {tip && !pulled && <SpineFacts {...tip} />}
       <p className="mt-(--space-5) type-ui-body text-ink-muted">
         The darker books have key ideas as well as the Bible text. The lighter
         ones open straight into the text.
       </p>
+    </div>
+  );
+}
+
+/** The quick facts card over a spine, fixed to the viewport so the shelf's
+ * scroller cannot clip it. */
+function SpineFacts({
+  book: b,
+  x,
+  top,
+}: {
+  book: ShelfBook;
+  x: number;
+  top: number;
+}) {
+  const progress = useProgress();
+  const chapters = progress
+    ? (chaptersRead(progress).get(b.slug)?.size ?? 0)
+    : 0;
+  const ideas = new Set(b.ideas);
+  const cards = progress
+    ? new Set(
+        bookSide(progress)
+          .reads.filter((r) => ideas.has(r.idea))
+          .map((r) => r.idea),
+      ).size
+    : 0;
+  return (
+    <div
+      id="spine-facts"
+      role="tooltip"
+      className="spine-facts pointer-events-none fixed z-50 w-[min(18.75rem,calc(100vw-1rem))] rounded-lg border border-rule bg-surface-raised px-4 py-3 font-ui text-sm text-ink shadow-raised"
+      style={{ left: x, top: top - 10 }}
+    >
+      <p className="flex items-baseline justify-between gap-3">
+        <span className="font-reading text-lg">{b.name}</span>
+        <span className="text-ink-muted tabular-nums">
+          {b.chapters} {b.chapters === 1 ? "chapter" : "chapters"}
+        </span>
+      </p>
+      {b.people.length > 0 && (
+        <p className="mt-1.5">
+          <span className="text-ink-muted">People: </span>
+          {b.people.join(", ")}
+        </p>
+      )}
+      {b.themes.length > 0 && (
+        <p className="mt-1">
+          <span className="text-ink-muted">Themes: </span>
+          {b.themes.join(", ")}
+        </p>
+      )}
+      {!b.id && (
+        <p className="mt-1.5 text-ink-muted">
+          No key ideas yet. Opens straight into the Bible text.
+        </p>
+      )}
+      <div className="mt-2.5 space-y-1.5 border-t border-rule pt-2.5">
+        <Meter label="Chapters read" n={chapters} of={b.chapters} />
+        {b.ideas.length > 0 && (
+          <Meter label="Cards read" n={cards} of={b.ideas.length} />
+        )}
+      </div>
+    </div>
+  );
+}
+
+function Meter({ label, n, of }: { label: string; n: number; of: number }) {
+  return (
+    <div>
+      <p className="flex justify-between text-ink-muted">
+        {label}
+        <span className="text-ink tabular-nums">
+          {n} of {of}
+        </span>
+      </p>
+      <span
+        aria-hidden
+        className="mt-1 block h-1 rounded-full bg-surface-sunken"
+      >
+        <span
+          className="block h-full rounded-full bg-ink"
+          style={{ width: `${of ? Math.round((n / of) * 100) : 0}%` }}
+        />
+      </span>
     </div>
   );
 }

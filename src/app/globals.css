@@ -794,6 +794,22 @@ html[data-ai-art="off"] .spine[data-sketch] {
 html[data-ai-art="off"] ul:has(> li > .spine[data-sketch]) {
   box-shadow: none;
 }
+/* The spine's quick facts card sits above it, centred (bookshelf.tsx). */
+.spine-facts {
+  translate: -50% -100%;
+  animation: spine-facts-in 160ms ease-out;
+}
+@keyframes spine-facts-in {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .spine-facts {
+    animation: none;
+  }
+}
 /* The bindings carry their own ornaments: no drawn diamond. */
 .spine[data-sketch] .spine-mark {
   display: none;

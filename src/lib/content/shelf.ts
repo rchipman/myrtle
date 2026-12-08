@@ -8,7 +8,7 @@ import { canonGenre, GENRE_LABEL, spineSize, type Genre } from "./read";
 import { GENRES, type Book, type Certainty, type KeyIdea } from "./schema";
 import { formatRef } from "@/lib/bible/reference";
 import { getPortrait } from "@/lib/art";
-import { BOOK_BY_OSIS } from "@/lib/bible/books";
+import { BOOK_BY_OSIS, bookSlug } from "@/lib/bible/books";
 import { getChapter } from "@/lib/bible/text-core";
 import { getContent, visibleBooks, visibleIdeas } from "./site-content";
 
@@ -67,6 +67,14 @@ export type ShelfBook = {
   size: { height: number; width: number };
   /** Present when Myrtle has written the book: its id. */
   id?: string;
+  /** The book's slug in the reader's progress ("1-samuel"). */
+  slug: string;
+  chapters: number;
+  /** For the spine's hover card: who and what the book's ideas turn on. */
+  people: string[];
+  themes: string[];
+  /** The book's key idea ids, to count the cards the reader has read. */
+  ideas: string[];
 };
 
 export type ShelfGroup = { genre: Genre; label: string; books: ShelfBook[] };
@@ -80,13 +88,26 @@ const CONTEXT: Array<[label: string, key: keyof Book["context"]]> = [
 ];
 
 export function shelfGroups(): ShelfGroup[] {
-  const written = new Map(visibleBooks().map((b) => [b.osis, b.id]));
-  const shelf = BOOKS.map((info) => ({
-    osis: info.osis,
-    name: info.name,
-    size: spineSize(info.chapters),
-    id: written.get(info.osis),
-  }));
+  const written = new Map(visibleBooks().map((b) => [b.osis, b]));
+  const shelf = BOOKS.map((info): ShelfBook => {
+    const b = written.get(info.osis);
+    const ideas = b ? visibleIdeas(b.id) : [];
+    return {
+      osis: info.osis,
+      name: info.name,
+      size: spineSize(info.chapters),
+      id: b?.id,
+      slug: bookSlug(info),
+      chapters: info.chapters,
+      people: b
+        ? cast(ideas, "person", appearsIn(b))
+            .slice(0, 4)
+            .map((p) => p.name)
+        : [],
+      themes: b ? topThemes(b, ideas) : [],
+      ideas: ideas.map((i) => i.id),
+    };
+  });
   return GENRES.map((genre) => ({
     genre,
     label: GENRE_LABEL[genre],
@@ -141,6 +162,22 @@ export function openBook(b: Book): OpenBook {
         : [];
     }),
   };
+}
+
+/** The themes the book and its ideas tag most, up to three. */
+function topThemes(b: Book, ideas: KeyIdea[]): string[] {
+  const count = new Map<string, number>();
+  for (const id of [...b.tags.themes, ...ideas.flatMap((i) => i.tags.themes)])
+    count.set(id, (count.get(id) ?? 0) + 1);
+  const names = new Map(
+    getContent()
+      .entities.filter((e) => e.kind === "theme")
+      .map((e) => [e.id, e.name]),
+  );
+  return [...count]
+    .sort((x, y) => y[1] - x[1])
+    .flatMap(([id]) => (names.has(id) ? [names.get(id)!] : []))
+    .slice(0, 3);
 }
 
 function entity(kind: "person" | "place", id: string) {
