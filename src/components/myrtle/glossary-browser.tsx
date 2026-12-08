@@ -250,7 +250,13 @@ function Entry({ entry: e }: { entry: GlossaryEntry }) {
             e.name
           )}
         </h3>
-        {e.say && <SayName name={e.name} say={e.say} className={above} />}
+        {/* no pronunciation: keep its line, so the arrow beside the
+            medallion never sits on the summary */}
+        {e.say ? (
+          <SayName name={e.name} say={e.say} className={above} />
+        ) : (
+          <span aria-hidden className="block h-4" />
+        )}
         <p className="mt-0.5 font-reading text-[0.9375rem] leading-snug text-ink-muted">
           {e.summary}
         </p>
