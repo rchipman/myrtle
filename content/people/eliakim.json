@@ -1,0 +1,44 @@
+{
+  "kind": "person",
+  "id": "eliakim",
+  "name": "Eliakim",
+  "say": {
+    "respell": "ee-LY-uh-kim"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "אֶלְיָקִים",
+    "translit": "Elyaqim"
+  },
+  "aliases": [],
+  "placeholder": "man",
+  "summary": "Son of Hilkiah, palace administrator under King Hezekiah. Isaiah says God will put the key of the house of David on his shoulder.",
+  "claims": [
+    {
+      "text": "God says he will clothe his servant Eliakim son of Hilkiah with Shebna's robe and place the key of the house of David on his shoulder.",
+      "certainty": "scripture",
+      "refs": ["Isa 22:20-22"]
+    },
+    {
+      "text": "Eliakim the palace administrator went out to meet the Rabshakeh.",
+      "certainty": "scripture",
+      "refs": ["Isa 36:3"]
+    },
+    {
+      "text": "Revelation speaks of the one who holds the key of David, using Isaiah's words.",
+      "certainty": "scripture",
+      "refs": ["Rev 3:7"]
+    },
+    {
+      "text": "Isaiah 22 says Shebna was to be replaced as steward by Eliakim son of Hilkiah.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-shebna"]
+    }
+  ],
+  "tags": {
+    "passages": ["Isa 22:20-25", "Isa 36:3", "Isa 37:2", "Rev 3:7"],
+    "people": ["hezekiah", "shebna", "isaiah"],
+    "places": ["jerusalem"]
+  },
+  "status": "draft"
+}

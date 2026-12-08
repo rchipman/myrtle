@@ -1,0 +1,60 @@
+{
+  "cues": [
+    {
+      "at": "1-6",
+      "to": "name:samaria"
+    },
+    {
+      "at": "7-13",
+      "to": "thing",
+      "title": "Order on order",
+      "text": "The scoffers mock Isaiah's teaching as baby talk. In Hebrew the words sound like nonsense syllables, something like tsav la-tsav, kav la-kav."
+    },
+    {
+      "at": "14-22",
+      "to": "word:city-gate"
+    },
+    {
+      "at": "23-29",
+      "to": "word:threshing-floor"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-13",
+      "title": "The fading flower of Ephraim",
+      "place": "samaria",
+      "notes": [
+        {
+          "at": "1",
+          "text": "Samaria sat on a hill above a rich valley, crowned with walls like a wreath of flowers."
+        }
+      ]
+    },
+    {
+      "at": "14-22",
+      "title": "A cornerstone in Zion",
+      "place": "jerusalem",
+      "notes": [
+        {
+          "at": "16",
+          "text": "Romans 9:33 and 1 Peter 2:6 apply this cornerstone to Jesus."
+        },
+        {
+          "at": "21",
+          "text": "Perazim and Gibeon recall David's victories over the Philistines (2 Samuel 5:20-25)."
+        }
+      ]
+    },
+    {
+      "at": "23-29",
+      "title": "The farmer's wisdom",
+      "notes": [
+        {
+          "at": "27",
+          "text": "Delicate seeds like cumin were beaten out with a stick. Heavy grain was threshed with sledges and cart wheels."
+        }
+      ]
+    }
+  ]
+}

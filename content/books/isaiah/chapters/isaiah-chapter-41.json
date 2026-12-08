@@ -1,0 +1,37 @@
+{
+  "id": "isaiah-chapter-41",
+  "book": "isaiah",
+  "chapter": 41,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "From which direction has God aroused one who subdues kings?",
+      "choices": ["The west", "The east", "The south", "The sea"],
+      "answer": 1,
+      "explanation": "Who has aroused one from the east",
+      "ref": "Isa 41:2"
+    },
+    {
+      "id": "q2",
+      "prompt": "What does God call Abraham?",
+      "choices": ["My servant", "My friend", "My prophet", "My son"],
+      "answer": 1,
+      "explanation": "descendant of Abraham My friend",
+      "ref": "Isa 41:8"
+    },
+    {
+      "id": "q3",
+      "prompt": "What does God promise to make Israel into?",
+      "choices": [
+        "A mighty army",
+        "A threshing sledge, new and sharp",
+        "A great tree",
+        "A strong tower"
+      ],
+      "answer": 1,
+      "explanation": "I will make you into a threshing sledge, new and sharp",
+      "ref": "Isa 41:15"
+    }
+  ],
+  "status": "draft"
+}

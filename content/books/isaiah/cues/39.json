@@ -1,0 +1,34 @@
+{
+  "cues": [
+    {
+      "at": "1-2",
+      "to": "name:merodach-baladan"
+    },
+    {
+      "at": "3-7",
+      "to": "event:envoys-from-babylon"
+    },
+    {
+      "at": "8",
+      "to": "name:hezekiah"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-8",
+      "title": "Envoys from a distant land",
+      "place": "jerusalem",
+      "cast": ["hezekiah", "merodach-baladan", "isaiah"],
+      "notes": [
+        {
+          "at": "1",
+          "text": "Merodach-baladan was a Chaldean leader who fought Assyria for control of Babylon. A friend in Judah would help him."
+        },
+        {
+          "at": "8",
+          "text": "Peace in my lifetime: the king takes comfort that the blow will fall on a later generation. The book now turns to that generation."
+        }
+      ]
+    }
+  ]
+}

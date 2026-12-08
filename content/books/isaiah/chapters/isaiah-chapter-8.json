@@ -1,0 +1,42 @@
+{
+  "id": "isaiah-chapter-8",
+  "book": "isaiah",
+  "chapter": 8,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What name was Isaiah told to write on a large scroll?",
+      "choices": [
+        "Immanuel",
+        "Maher-shalal-hash-baz",
+        "Shear-jashub",
+        "Hephzibah"
+      ],
+      "answer": 1,
+      "explanation": "write on it with an ordinary stylus: Maher-shalal-hash-baz",
+      "ref": "Isa 8:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "Whose gently flowing waters had the people rejected?",
+      "choices": ["The Jordan's", "Shiloah's", "The Nile's", "The Euphrates'"],
+      "answer": 1,
+      "explanation": "rejected the gently flowing waters of Shiloah",
+      "ref": "Isa 8:6"
+    },
+    {
+      "id": "q3",
+      "prompt": "What does the LORD become to both houses of Israel?",
+      "choices": [
+        "A stone of stumbling",
+        "A tower of strength",
+        "A cup of wrath",
+        "A mighty river"
+      ],
+      "answer": 0,
+      "explanation": "a stone of stumbling and a rock of offense",
+      "ref": "Isa 8:14"
+    }
+  ],
+  "status": "draft"
+}

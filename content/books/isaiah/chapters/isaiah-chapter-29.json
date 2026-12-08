@@ -1,0 +1,42 @@
+{
+  "id": "isaiah-chapter-29",
+  "book": "isaiah",
+  "chapter": 29,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What name does Isaiah give the city where David camped?",
+      "choices": ["Ariel", "Salem", "Jebus", "Moriah"],
+      "answer": 0,
+      "explanation": "Woe to you, O Ariel, the city of Ariel where David camped!",
+      "ref": "Isa 29:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "How do these people honor God, though their hearts are far away?",
+      "choices": [
+        "With sacrifices",
+        "With their lips",
+        "With gold",
+        "With songs"
+      ],
+      "answer": 1,
+      "explanation": "honor Me with their lips, but their hearts are far from Me",
+      "ref": "Isa 29:13"
+    },
+    {
+      "id": "q3",
+      "prompt": "What can the pottery not rightly say of the potter?",
+      "choices": [
+        "He is too slow",
+        "He has no understanding",
+        "He is too strong",
+        "He is far away"
+      ],
+      "answer": 1,
+      "explanation": "Can the pottery say of the potter, “He has no understanding”?",
+      "ref": "Isa 29:16"
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,40 @@
+{
+  "kind": "person",
+  "id": "maher-shalal-hash-baz",
+  "name": "Maher-shalal-hash-baz",
+  "say": {
+    "respell": "MAY-her-SHAL-al-hash-BAZ"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "מַהֵר שָׁלָל חָשׁ בַּז",
+    "translit": "Maher shalal chash baz",
+    "meaning": "quick to the plunder"
+  },
+  "aliases": [],
+  "placeholder": "boy",
+  "summary": "Isaiah's second son, given the longest name in the Bible as a sign. It means quick to the plunder: Assyria would soon carry off Damascus and Samaria.",
+  "claims": [
+    {
+      "text": "God told Isaiah to name his son Maher-shalal-hash-baz.",
+      "certainty": "scripture",
+      "refs": ["Isa 8:3"]
+    },
+    {
+      "text": "Before the boy can say Father or Mother, the wealth of Damascus and Samaria will be carried off by the king of Assyria.",
+      "certainty": "scripture",
+      "refs": ["Isa 8:4"]
+    },
+    {
+      "text": "The name means roughly quickly to the plunder, pointing to Assyria's plunder of Samaria and Damascus under Tiglath-Pileser III.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-maher-shalal-hash-baz"]
+    }
+  ],
+  "tags": {
+    "passages": ["Isa 8:1-4"],
+    "people": ["isaiah"],
+    "places": ["damascus", "samaria", "assyria"]
+  },
+  "status": "draft"
+}

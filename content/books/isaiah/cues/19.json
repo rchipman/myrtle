@@ -1,0 +1,54 @@
+{
+  "cues": [
+    {
+      "at": "1-4",
+      "to": "god"
+    },
+    {
+      "at": "5-10",
+      "to": "name:nile"
+    },
+    {
+      "at": "11-15",
+      "to": "name:zoan"
+    },
+    {
+      "at": "16-22",
+      "to": "name:egypt"
+    },
+    {
+      "at": "23-25",
+      "to": "thing",
+      "title": "A three-way blessing",
+      "text": "Egypt and Assyria were the two great powers that pressed on Israel from south and north. Isaiah pictures all three worshiping together, with Egypt called My people."
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-15",
+      "title": "The burden against Egypt",
+      "place": "egypt",
+      "notes": [
+        {
+          "at": "9",
+          "text": "Egypt was famous for its fine linen, woven from flax grown along the Nile."
+        },
+        {
+          "at": "13",
+          "text": "Zoan (Tanis) and Memphis were royal cities in the north of Egypt."
+        }
+      ]
+    },
+    {
+      "at": "16-25",
+      "title": "Egypt turns to the LORD",
+      "place": "egypt",
+      "notes": [
+        {
+          "at": "18",
+          "text": "The City of the Sun is often taken as Heliopolis, near today's Cairo, a center of sun worship."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "id": "isaiah-chapter-10",
+  "book": "isaiah",
+  "chapter": 10,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What does God call Assyria?",
+      "choices": [
+        "The rod of My anger",
+        "My chosen servant",
+        "The light of the nations",
+        "My vineyard"
+      ],
+      "answer": 0,
+      "explanation": "Woe to Assyria, the rod of My anger",
+      "ref": "Isa 10:5"
+    },
+    {
+      "id": "q2",
+      "prompt": "What does God ask, comparing Assyria's boasting to a tool?",
+      "choices": [
+        "Does a plow plant the field?",
+        "Does an axe raise itself above the one who swings it?",
+        "Does a cup pour itself?",
+        "Does a lamp light itself?"
+      ],
+      "answer": 1,
+      "explanation": "Does an axe raise itself above the one who swings it?",
+      "ref": "Isa 10:15"
+    },
+    {
+      "id": "q3",
+      "prompt": "Where does the Assyrian army halt, shaking a fist at Jerusalem?",
+      "choices": ["Nob", "Lachish", "Bethel", "Hebron"],
+      "answer": 0,
+      "explanation": "Yet today they will halt at Nob",
+      "ref": "Isa 10:32"
+    }
+  ],
+  "status": "draft"
+}

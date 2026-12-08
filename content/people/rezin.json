@@ -1,0 +1,39 @@
+{
+  "kind": "person",
+  "id": "rezin",
+  "name": "Rezin",
+  "say": {
+    "respell": "REE-zin"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "רְצִין",
+    "translit": "Retsin"
+  },
+  "aliases": [],
+  "placeholder": "man",
+  "summary": "King of Aram, ruling from Damascus. With Pekah of Israel he marched on Jerusalem in the days of Ahaz, and Assyria later took Damascus and put him to death.",
+  "claims": [
+    {
+      "text": "Rezin king of Aram marched up to wage war against Jerusalem with Pekah.",
+      "certainty": "scripture",
+      "refs": ["Isa 7:1"]
+    },
+    {
+      "text": "The king of Assyria captured Damascus and put Rezin to death.",
+      "certainty": "scripture",
+      "refs": ["2Kgs 16:9"]
+    },
+    {
+      "text": "Rezin was an Aramean king who ruled from Damascus in the 8th century BC.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-rezin"]
+    }
+  ],
+  "tags": {
+    "passages": ["Isa 7:1-9", "2Kgs 16:5-9"],
+    "people": ["pekah", "ahaz"],
+    "places": ["damascus", "jerusalem"]
+  },
+  "status": "draft"
+}

@@ -1,0 +1,37 @@
+{
+  "id": "isaiah-chapter-62",
+  "book": "isaiah",
+  "chapter": 62,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What new name will Zion be called?",
+      "choices": ["Ichabod", "Hephzibah", "Ariel", "Bethel"],
+      "answer": 1,
+      "explanation": "you will be called Hephzibah",
+      "ref": "Isa 62:4"
+    },
+    {
+      "id": "q2",
+      "prompt": "Whom has God posted on Jerusalem's walls?",
+      "choices": ["Archers", "Watchmen", "Priests", "Angels"],
+      "answer": 1,
+      "explanation": "On your walls, O Jerusalem, I have posted watchmen",
+      "ref": "Isa 62:6"
+    },
+    {
+      "id": "q3",
+      "prompt": "What will Zion be called in the last verse?",
+      "choices": [
+        "Sought Out, A City Not Forsaken",
+        "The City of David",
+        "The City of Gold",
+        "The Holy Hill"
+      ],
+      "answer": 0,
+      "explanation": "and you will be called Sought Out, A City Not Forsaken",
+      "ref": "Isa 62:12"
+    }
+  ],
+  "status": "draft"
+}

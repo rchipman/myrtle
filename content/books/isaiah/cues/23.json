@@ -1,0 +1,39 @@
+{
+  "cues": [
+    {
+      "at": "1-7",
+      "to": "name:tyre"
+    },
+    {
+      "at": "8-14",
+      "to": "god"
+    },
+    {
+      "at": "15-18",
+      "to": "name:tyre"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-14",
+      "title": "The fall of the merchant city",
+      "place": "tyre",
+      "notes": [
+        {
+          "at": "1",
+          "text": "Tyre was a Phoenician city on an island off the coast of Lebanon, the great trading port of its day."
+        },
+        {
+          "at": "3",
+          "text": "Shihor is the eastern branch of the Nile. Tyre grew rich shipping Egypt's grain."
+        }
+      ]
+    },
+    {
+      "at": "15-18",
+      "title": "Seventy years",
+      "place": "tyre",
+      "notes": []
+    }
+  ]
+}

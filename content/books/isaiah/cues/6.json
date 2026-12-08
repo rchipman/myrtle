@@ -1,0 +1,45 @@
+{
+  "cues": [
+    {
+      "at": "1",
+      "to": "name:uzziah"
+    },
+    {
+      "at": "2-7",
+      "to": "idea:here-am-i"
+    },
+    {
+      "at": "8-13",
+      "to": "god"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-7",
+      "title": "The throne and the seraphim",
+      "place": "jerusalem",
+      "cast": ["isaiah"],
+      "notes": [
+        {
+          "at": "1",
+          "text": "The vision is set in the temple, yet the train of the robe alone fills it. The text describes the throne, the robe and the seraphim, and leaves the rest unseen."
+        },
+        {
+          "at": "4",
+          "text": "The doorposts shake and smoke fills the house, as at Sinai, where the mountain shook and smoked (Exodus 19:18)."
+        }
+      ]
+    },
+    {
+      "at": "8-13",
+      "title": "Here am I",
+      "cast": ["isaiah"],
+      "notes": [
+        {
+          "at": "13",
+          "text": "A felled oak can sprout again from its stump. The holy seed in the stump is a small hope at the end of a hard message."
+        }
+      ]
+    }
+  ]
+}

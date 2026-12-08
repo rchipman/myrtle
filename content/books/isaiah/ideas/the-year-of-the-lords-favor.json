@@ -1,0 +1,100 @@
+{
+  "id": "the-year-of-the-lords-favor",
+  "book": "isaiah",
+  "arc": "new-creation",
+  "order": 15,
+  "title": "The year of the LORD's favor",
+  "body": [
+    "In Isaiah 61 someone speaks in the first person: The Spirit of the Lord GOD is on me, because the LORD has anointed me to preach good news to the poor. He is sent to bind up the brokenhearted and proclaim liberty to the captives.",
+    "He announces the year of the LORD's favor. The words recall the Jubilee in the law of Moses, the fiftieth year when liberty was proclaimed in the land. Those who mourn in Zion will receive a crown of beauty instead of ashes and a garment of praise instead of despair. They will rebuild the ancient ruins.",
+    "Centuries later, in the synagogue at Nazareth, Jesus is handed the scroll of Isaiah. He finds this place and reads it aloud, stopping at the year of the Lord's favor. Then he rolls up the scroll, sits down and says: Today this Scripture is fulfilled in your hearing."
+  ],
+  "heads": ["The year of the LORD's favor", "Read in Nazareth"],
+  "verses": ["Isa 61:1", "Isa 61:2-4", "Luke 4:16-21"],
+  "deeper": [
+    "Who is speaking in Isaiah 61? Ibn Ezra said the words me and anointed refer to the prophet himself, since prophets too were called anointed. Rashi explained that the anointing here is an expression of nobility and greatness. Luke's Gospel presents Jesus as the one anointed by the Spirit.",
+    "Jesus stops reading before the next words in Isaiah, the day of our God's vengeance. In synagogues, Isaiah 61:10 to 63:9 is the last of the seven readings of comfort before Rosh Hashanah. It begins: I will rejoice greatly in the LORD."
+  ],
+  "quotes": [
+    {
+      "ref": "Isa 61:1",
+      "translation": "BSB",
+      "text": "The Spirit of the Lord GOD is on Me, because the LORD has anointed Me to preach good news to the poor. He has sent Me to bind up the brokenhearted, to proclaim liberty to the captives and freedom to the prisoners,"
+    },
+    {
+      "ref": "Luke 4:21",
+      "translation": "BSB",
+      "text": "and He began by saying, “Today this Scripture is fulfilled in your hearing.”"
+    },
+    {
+      "ref": "Isa 61:3",
+      "translation": "BSB",
+      "text": "to give them a crown of beauty for ashes, the oil of joy for mourning, and a garment of praise for a spirit of despair."
+    }
+  ],
+  "whereToRead": ["Isa 61:1-11", "Luke 4:16-30", "Lev 25:8-13"],
+  "claims": [
+    {
+      "text": "The speaker says the LORD has anointed him to preach good news to the poor and proclaim liberty to the captives.",
+      "certainty": "scripture",
+      "refs": ["Isa 61:1"]
+    },
+    {
+      "text": "The Jubilee was the fiftieth year, when liberty was proclaimed in the land.",
+      "certainty": "scripture",
+      "refs": ["Lev 25:10"]
+    },
+    {
+      "text": "The release and the year of the LORD's favor in Isaiah 61 recall the Jubilee.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-isaiah-61"]
+    },
+    {
+      "text": "Jesus read from Isaiah in the synagogue at Nazareth and said the Scripture was fulfilled that day.",
+      "certainty": "scripture",
+      "refs": ["Luke 4:16-21"]
+    },
+    {
+      "text": "Jesus' reading ends with the year of the Lord's favor, before Isaiah's words about the day of vengeance.",
+      "certainty": "scripture",
+      "refs": ["Luke 4:19", "Isa 61:2"]
+    },
+    {
+      "text": "Who is the anointed speaker of Isaiah 61?",
+      "certainty": "debated",
+      "sources": [
+        "ibn-ezra-isaiah-61-1",
+        "rashi-isaiah-61-1",
+        "wikipedia-isaiah-61"
+      ],
+      "positions": [
+        {
+          "label": "The prophet",
+          "text": "Ibn Ezra said the first person refers to the prophet, since prophets were also called anointed. Rashi took the anointing as an expression of greatness.",
+          "sources": ["ibn-ezra-isaiah-61-1", "rashi-isaiah-61-1"]
+        },
+        {
+          "label": "Jesus",
+          "text": "Luke presents Jesus reading the passage and saying it is fulfilled in him, and Christians read it that way.",
+          "sources": ["wikipedia-isaiah-61"]
+        }
+      ]
+    },
+    {
+      "text": "Isaiah 61:10-63:9 is the last of the seven haftarot of consolation, read on the Sabbath of Nitzavim.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-haftarah"]
+    }
+  ],
+  "tags": {
+    "passages": ["Isa 61:1-11", "Luke 4:16-21", "Lev 25:10"],
+    "people": ["jesus", "isaiah"],
+    "places": ["nazareth", "jerusalem"],
+    "themes": ["redemption", "hope", "kingdom-of-god"]
+  },
+  "card": {
+    "summary": "Someone anointed by the Spirit brings good news to the poor. In Nazareth, Jesus reads it and says: Today it is fulfilled.",
+    "quote": 1
+  },
+  "status": "draft"
+}

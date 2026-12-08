@@ -1,0 +1,49 @@
+{
+  "id": "shoot-of-jesse-quiz",
+  "idea": "shoot-of-jesse",
+  "book": "isaiah",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "From whose stump does the shoot spring up?",
+      "choices": ["Jesse's", "Abraham's", "Solomon's", "Moses'"],
+      "answer": 0,
+      "explanation": "the stump of Jesse",
+      "ref": "Isa 11:1",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What will rest on the new king?",
+      "choices": [
+        "A golden crown",
+        "The Spirit of the LORD",
+        "The ark of the covenant",
+        "A royal robe"
+      ],
+      "answer": 1,
+      "explanation": "The Spirit of the LORD will rest on Him",
+      "ref": "Isa 11:2",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "Which animal will live with the lamb?",
+      "choices": ["The bear", "The fox", "The wolf", "The eagle"],
+      "answer": 2,
+      "explanation": "The wolf will live with the lamb",
+      "ref": "Isa 11:6",
+      "page": 3
+    },
+    {
+      "id": "q4",
+      "prompt": "Who leads the animals in Isaiah's picture?",
+      "choices": ["A shepherd", "A king", "An angel", "A little child"],
+      "answer": 3,
+      "explanation": "a little child will lead them",
+      "ref": "Isa 11:6",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

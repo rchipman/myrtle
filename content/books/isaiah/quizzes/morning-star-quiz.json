@@ -1,0 +1,59 @@
+{
+  "id": "morning-star-quiz",
+  "idea": "morning-star",
+  "book": "isaiah",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Against which king is the taunt song of Isaiah 14 sung?",
+      "choices": [
+        "The king of Babylon",
+        "The king of Egypt",
+        "The king of Tyre",
+        "The king of Moab"
+      ],
+      "answer": 0,
+      "explanation": "you will sing this song of contempt against the king of Babylon",
+      "ref": "Isa 14:4",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What does Isaiah call the fallen king?",
+      "choices": [
+        "Great dragon of the sea",
+        "Day star, son of the dawn",
+        "Lion of the north",
+        "Cedar of Lebanon"
+      ],
+      "answer": 1,
+      "explanation": "O day star, son of the dawn",
+      "ref": "Isa 14:12",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "What did the king say he would make himself like?",
+      "choices": [
+        "The stars of God",
+        "A great cedar",
+        "The Most High",
+        "The kings of old"
+      ],
+      "answer": 2,
+      "explanation": "I will make myself like the Most High",
+      "ref": "Isa 14:14",
+      "page": 2
+    },
+    {
+      "id": "q4",
+      "prompt": "Where is the proud king brought down to?",
+      "choices": ["Egypt", "The sea", "Babylon's gates", "Sheol"],
+      "answer": 3,
+      "explanation": "But you will be brought down to Sheol",
+      "ref": "Isa 14:15",
+      "page": 2
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,45 @@
+{
+  "kind": "place",
+  "id": "persia",
+  "name": "Persia",
+  "say": {
+    "respell": "PUR-zhuh"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "פָּרַס",
+    "translit": "Paras"
+  },
+  "aliases": ["Persians"],
+  "placeholder": "place-exile",
+  "summary": "The homeland of Cyrus the Great, who built an empire, took Babylon and let the exiles of Judah go home to rebuild the temple.",
+  "claims": [
+    {
+      "text": "In the first year of Cyrus king of Persia, the LORD stirred his spirit to send out a proclamation.",
+      "certainty": "scripture",
+      "refs": ["Ezra 1:1"]
+    },
+    {
+      "text": "Daniel tells Belshazzar his kingdom is given to the Medes and Persians.",
+      "certainty": "scripture",
+      "refs": ["Dan 5:28"]
+    },
+    {
+      "text": "Cyrus the Great founded the Persian Achaemenid Empire in about 550 BC and defeated Media, Lydia and Babylon.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-achaemenid-empire", "wikipedia-cyrus-the-great"]
+    }
+  ],
+  "tags": {
+    "passages": ["Ezra 1:1-4", "Dan 5:28", "Esth 1:3"],
+    "people": ["cyrus"],
+    "places": ["babylon"]
+  },
+  "location": {
+    "lat": 34.8065,
+    "lon": 48.516247,
+    "confidence": "uncertain",
+    "sources": ["openbible-geocoding"]
+  },
+  "status": "draft"
+}

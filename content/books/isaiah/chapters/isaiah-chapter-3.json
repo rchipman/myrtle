@@ -1,0 +1,37 @@
+{
+  "id": "isaiah-chapter-3",
+  "book": "isaiah",
+  "chapter": 3,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Who does God say will rule over the people?",
+      "choices": ["Foreign kings", "Children", "Priests", "Prophets"],
+      "answer": 1,
+      "explanation": "children will rule over them",
+      "ref": "Isa 3:4"
+    },
+    {
+      "id": "q2",
+      "prompt": "What does God say the leaders grind?",
+      "choices": [
+        "Grain for the poor",
+        "The faces of the poor",
+        "Their swords",
+        "The stones of the temple"
+      ],
+      "answer": 1,
+      "explanation": "grind the faces of the poor",
+      "ref": "Isa 3:15"
+    },
+    {
+      "id": "q3",
+      "prompt": "What will the daughters of Zion wear instead of fine clothing?",
+      "choices": ["Armor", "Sackcloth", "Linen", "Purple robes"],
+      "answer": 1,
+      "explanation": "instead of fine clothing, sackcloth",
+      "ref": "Isa 3:24"
+    }
+  ],
+  "status": "draft"
+}

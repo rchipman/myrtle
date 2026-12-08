@@ -1,0 +1,42 @@
+{
+  "id": "isaiah-chapter-28",
+  "book": "isaiah",
+  "chapter": 28,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Whose crown is called the crown of drunkards?",
+      "choices": ["Judah's", "Ephraim's", "Moab's", "Egypt's"],
+      "answer": 1,
+      "explanation": "Woe to the majestic crown of Ephraim’s drunkards",
+      "ref": "Isa 28:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "What does God say He will lay in Zion?",
+      "choices": [
+        "A golden altar",
+        "A tested stone, a precious cornerstone",
+        "A new law",
+        "A royal throne"
+      ],
+      "answer": 1,
+      "explanation": "a tested stone, a precious cornerstone",
+      "ref": "Isa 28:16"
+    },
+    {
+      "id": "q3",
+      "prompt": "Why is the bed too short, as the saying goes?",
+      "choices": [
+        "To stretch out on",
+        "To sit on",
+        "To hide under",
+        "To carry"
+      ],
+      "answer": 0,
+      "explanation": "the bed is too short to stretch out on",
+      "ref": "Isa 28:20"
+    }
+  ],
+  "status": "draft"
+}

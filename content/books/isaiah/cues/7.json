@@ -1,0 +1,59 @@
+{
+  "cues": [
+    {
+      "at": "1-2",
+      "to": "name:rezin"
+    },
+    {
+      "at": "3-9",
+      "to": "name:shear-jashub"
+    },
+    {
+      "at": "10-16",
+      "to": "idea:sign-of-immanuel"
+    },
+    {
+      "at": "17-25",
+      "to": "name:assyria"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-9",
+      "title": "Isaiah meets Ahaz",
+      "place": "jerusalem",
+      "cast": ["isaiah", "ahaz"],
+      "notes": [
+        {
+          "at": "3",
+          "text": "Ahaz may have been inspecting the city's water supply, the first thing a king checks before a siege."
+        },
+        {
+          "at": "9",
+          "text": "The Hebrew plays on one word: if you do not believe (ta'aminu), you will not be established (te'amenu)."
+        }
+      ]
+    },
+    {
+      "at": "10-16",
+      "title": "The sign",
+      "cast": ["isaiah", "ahaz"],
+      "notes": [
+        {
+          "at": "15",
+          "text": "Curds and honey were food for a land with few crops, where people lived off herds and wild bees."
+        }
+      ]
+    },
+    {
+      "at": "17-25",
+      "title": "Flies, bees and a razor",
+      "notes": [
+        {
+          "at": "20",
+          "text": "Shaving a man's beard was a deep humiliation in the ancient Near East. Here Assyria is the hired razor."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "isaiah-chapter-38",
+  "book": "isaiah",
+  "chapter": 38,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "How many years did God add to Hezekiah's life?",
+      "choices": ["Five", "Ten", "Fifteen", "Forty"],
+      "answer": 2,
+      "explanation": "I will add fifteen years to your life",
+      "ref": "Isa 38:5"
+    },
+    {
+      "id": "q2",
+      "prompt": "How far did the shadow on the stairway of Ahaz go back?",
+      "choices": ["Three steps", "Seven steps", "Ten steps", "Twelve steps"],
+      "answer": 2,
+      "explanation": "So the sunlight went back the ten steps it had descended",
+      "ref": "Isa 38:8"
+    },
+    {
+      "id": "q3",
+      "prompt": "What did Isaiah say to put on Hezekiah's boil?",
+      "choices": ["Olive oil", "A lump of pressed figs", "Salt", "Wine"],
+      "answer": 1,
+      "explanation": "Prepare a lump of pressed figs and apply it to the boil",
+      "ref": "Isa 38:21"
+    }
+  ],
+  "status": "draft"
+}

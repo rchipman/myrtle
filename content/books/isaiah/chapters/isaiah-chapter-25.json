@@ -1,0 +1,37 @@
+{
+  "id": "isaiah-chapter-25",
+  "book": "isaiah",
+  "chapter": 25,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What does the LORD prepare on this mountain?",
+      "choices": [
+        "A feast for the priests only",
+        "A lavish banquet for all the peoples",
+        "A sacrifice of bulls",
+        "A wedding for the king"
+      ],
+      "answer": 1,
+      "explanation": "a lavish banquet for all the peoples",
+      "ref": "Isa 25:6"
+    },
+    {
+      "id": "q2",
+      "prompt": "What will God swallow up forever?",
+      "choices": ["The sea", "Death", "The nations", "The darkness"],
+      "answer": 1,
+      "explanation": "He will swallow up death forever",
+      "ref": "Isa 25:8"
+    },
+    {
+      "id": "q3",
+      "prompt": "What will the Lord GOD wipe away from every face?",
+      "choices": ["Dust", "The tears", "Shame", "Paint"],
+      "answer": 1,
+      "explanation": "The Lord GOD will wipe away the tears from every face",
+      "ref": "Isa 25:8"
+    }
+  ],
+  "status": "draft"
+}

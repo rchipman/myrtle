@@ -1,0 +1,42 @@
+{
+  "id": "isaiah-chapter-9",
+  "book": "isaiah",
+  "chapter": 9,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Which two tribal lands does Isaiah name at the start of the chapter?",
+      "choices": [
+        "Judah and Benjamin",
+        "Zebulun and Naphtali",
+        "Reuben and Gad",
+        "Dan and Asher"
+      ],
+      "answer": 1,
+      "explanation": "the land of Zebulun and the land of Naphtali",
+      "ref": "Isa 9:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "On whose throne will the child reign?",
+      "choices": ["Solomon's", "Saul's", "David's", "Hezekiah's"],
+      "answer": 2,
+      "explanation": "He will reign on the throne of David",
+      "ref": "Isa 9:7"
+    },
+    {
+      "id": "q3",
+      "prompt": "What do the proud people of Samaria say they will rebuild with?",
+      "choices": [
+        "Finished stone",
+        "Gold and silver",
+        "Bricks of clay",
+        "Wood from Bashan"
+      ],
+      "answer": 0,
+      "explanation": "we will rebuild with finished stone",
+      "ref": "Isa 9:10"
+    }
+  ],
+  "status": "draft"
+}

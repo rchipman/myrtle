@@ -1,0 +1,40 @@
+{
+  "kind": "person",
+  "id": "shear-jashub",
+  "name": "Shear-jashub",
+  "say": {
+    "respell": "SHEE-ar-JAY-shub"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "שְׁאָר יָשׁוּב",
+    "translit": "Shear yashuv",
+    "meaning": "a remnant will return"
+  },
+  "aliases": [],
+  "placeholder": "boy",
+  "summary": "Isaiah's son, who went with his father to meet King Ahaz. His name means a remnant will return.",
+  "claims": [
+    {
+      "text": "God told Isaiah to go out with his son Shear-jashub to meet Ahaz.",
+      "certainty": "scripture",
+      "refs": ["Isa 7:3"]
+    },
+    {
+      "text": "Isaiah says a remnant will return, a remnant of Jacob, to the Mighty God.",
+      "certainty": "scripture",
+      "refs": ["Isa 10:21"]
+    },
+    {
+      "text": "The name Shear-jashub means the remnant shall return. Rashi and some translations read the phrase in other places as words, not a name.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-list-of-minor-hebrew-bible-figures-l-z"]
+    }
+  ],
+  "tags": {
+    "passages": ["Isa 7:3", "Isa 10:20-22"],
+    "people": ["isaiah", "ahaz"],
+    "places": ["jerusalem"]
+  },
+  "status": "draft"
+}

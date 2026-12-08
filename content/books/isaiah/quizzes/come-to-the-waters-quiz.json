@@ -1,0 +1,59 @@
+{
+  "id": "come-to-the-waters-quiz",
+  "idea": "come-to-the-waters",
+  "book": "isaiah",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Who is invited to come to the waters?",
+      "choices": [
+        "All who are thirsty",
+        "The rich",
+        "Only the priests",
+        "The kings of the earth"
+      ],
+      "answer": 0,
+      "explanation": "Come, all you who are thirsty, come to the waters",
+      "ref": "Isa 55:1",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "How much does the food and drink cost?",
+      "choices": [
+        "A shekel",
+        "Nothing",
+        "Half a day's wage",
+        "A tenth of the harvest"
+      ],
+      "answer": 1,
+      "explanation": "without money and without cost",
+      "ref": "Isa 55:1",
+      "page": 1
+    },
+    {
+      "id": "q3",
+      "prompt": "God's ways are higher than ours, as the heavens are higher than what?",
+      "choices": ["The mountains", "The clouds", "The earth", "The sea"],
+      "answer": 2,
+      "explanation": "For as the heavens are higher than the earth",
+      "ref": "Isa 55:9",
+      "page": 2
+    },
+    {
+      "id": "q4",
+      "prompt": "What will the trees of the field do?",
+      "choices": [
+        "Bow down",
+        "Bear fruit",
+        "Lose their leaves",
+        "Clap their hands"
+      ],
+      "answer": 3,
+      "explanation": "all the trees of the field will clap their hands",
+      "ref": "Isa 55:12",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

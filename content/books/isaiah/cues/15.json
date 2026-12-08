@@ -1,0 +1,31 @@
+{
+  "cues": [
+    {
+      "at": "1-4",
+      "to": "name:moab"
+    },
+    {
+      "at": "5-9",
+      "to": "thing",
+      "title": "A lament for an enemy",
+      "text": "The prophet weeps over Moab, a neighbor that was often Israel's enemy. Jeremiah 48 repeats much of this lament."
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-9",
+      "title": "Moab destroyed in a night",
+      "place": "moab",
+      "notes": [
+        {
+          "at": "2",
+          "text": "Dibon was Moab's royal city. The Mesha Stele, a Moabite king's inscription found there in 1868, is now in the Louvre."
+        },
+        {
+          "at": "3",
+          "text": "Wailing on the flat rooftops let a whole town hear the grief."
+        }
+      ]
+    }
+  ]
+}

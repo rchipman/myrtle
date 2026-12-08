@@ -17,8 +17,17 @@
         },
         {
           "label": "Several hands",
-          "text": "Most modern scholars see chapters 1 to 39 as rooted in Isaiah’s own time, with chapters 40 to 55 and 56 to 66 from writers during and after the exile in Babylon.",
-          "sources": ["wikipedia-book-of-isaiah"]
+          "text": "Many modern scholars, following Johann Döderlein in about 1775 and Bernhard Duhm in 1892, see chapters 1 to 39 as rooted in Isaiah’s own time, with chapters 40 to 55 and 56 to 66 from writers during and after the exile in Babylon.",
+          "sources": [
+            "wikipedia-book-of-isaiah",
+            "wikipedia-deutero-isaiah",
+            "wikipedia-servant-songs"
+          ]
+        },
+        {
+          "label": "One book as a whole",
+          "text": "More recent study often focuses on how the whole book fits together as one work, whoever wrote its parts.",
+          "sources": ["wikipedia-deutero-isaiah"]
         }
       ]
     },
@@ -39,7 +48,7 @@
         },
         {
           "label": "Exile and after",
-          "text": "Most scholars think the book grew over two centuries or more, reaching its present shape after the exile.",
+          "text": "Many modern scholars think the book grew over two centuries or more, reaching its present shape after the exile.",
           "sources": ["wikipedia-book-of-isaiah"]
         }
       ]
@@ -76,9 +85,32 @@
   ],
   "tags": {
     "passages": ["Isa 1-66"],
-    "people": ["isaiah", "david"],
-    "places": ["jerusalem"],
-    "themes": ["messiah", "hope", "promise"]
+    "people": [
+      "isaiah",
+      "david",
+      "uzziah",
+      "ahaz",
+      "hezekiah",
+      "sennacherib",
+      "cyrus",
+      "jesus"
+    ],
+    "places": [
+      "jerusalem",
+      "assyria",
+      "babylon",
+      "persia",
+      "damascus",
+      "samaria"
+    ],
+    "themes": [
+      "messiah",
+      "hope",
+      "promise",
+      "nations",
+      "redemption",
+      "creation"
+    ]
   },
   "status": "draft"
 }

@@ -1,0 +1,37 @@
+{
+  "id": "isaiah-chapter-30",
+  "book": "isaiah",
+  "chapter": 30,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Under whose protection do the rebellious children seek shelter?",
+      "choices": ["Pharaoh's", "Assyria's", "Babylon's", "Moab's"],
+      "answer": 0,
+      "explanation": "to seek shelter under Pharaoh’s protection",
+      "ref": "Isa 30:2"
+    },
+    {
+      "id": "q2",
+      "prompt": "Where does God say their strength would lie?",
+      "choices": ["In horses", "In quiet confidence", "In walls", "In allies"],
+      "answer": 1,
+      "explanation": "your strength would lie in quiet confidence",
+      "ref": "Isa 30:15"
+    },
+    {
+      "id": "q3",
+      "prompt": "What command will the people hear behind them?",
+      "choices": [
+        "Turn back",
+        "This is the way. Walk in it.",
+        "Flee to the hills",
+        "Stand and fight"
+      ],
+      "answer": 1,
+      "explanation": "This is the way. Walk in it.",
+      "ref": "Isa 30:21"
+    }
+  ],
+  "status": "draft"
+}

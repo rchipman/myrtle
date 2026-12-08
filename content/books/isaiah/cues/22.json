@@ -1,0 +1,49 @@
+{
+  "cues": [
+    {
+      "at": "1-14",
+      "to": "name:jerusalem"
+    },
+    {
+      "at": "15-19",
+      "to": "name:shebna"
+    },
+    {
+      "at": "20-25",
+      "to": "name:eliakim"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-14",
+      "title": "The valley of vision",
+      "place": "jerusalem",
+      "notes": [
+        {
+          "at": "9",
+          "text": "Storing water and tearing down houses to shore up the walls were preparations for a siege. Many readers link them to Hezekiah's work before Sennacherib came."
+        },
+        {
+          "at": "13",
+          "text": "Paul quotes Let us eat and drink, for tomorrow we die in 1 Corinthians 15:32."
+        }
+      ]
+    },
+    {
+      "at": "15-25",
+      "title": "Shebna and Eliakim",
+      "place": "jerusalem",
+      "cast": ["hezekiah"],
+      "notes": [
+        {
+          "at": "22",
+          "text": "Revelation 3:7 uses this key of David for Christ, who opens and no one shuts."
+        },
+        {
+          "at": "23",
+          "text": "A peg driven into a wall held a house's pots and jars, a picture of a man the whole family leans on."
+        }
+      ]
+    }
+  ]
+}

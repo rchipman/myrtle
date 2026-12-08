@@ -1,0 +1,42 @@
+{
+  "id": "isaiah-chapter-6",
+  "book": "isaiah",
+  "chapter": 6,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "In what year did Isaiah have his vision in the temple?",
+      "choices": [
+        "The year Hezekiah was born",
+        "The year King Uzziah died",
+        "The year Samaria fell",
+        "The year Ahaz was crowned"
+      ],
+      "answer": 1,
+      "explanation": "In the year that King Uzziah died",
+      "ref": "Isa 6:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "How many wings did each seraph have?",
+      "choices": ["Two", "Four", "Six", "Eight"],
+      "answer": 2,
+      "explanation": "each having six wings",
+      "ref": "Isa 6:2"
+    },
+    {
+      "id": "q3",
+      "prompt": "What did the seraph touch Isaiah's mouth with?",
+      "choices": [
+        "A drop of oil",
+        "A glowing coal",
+        "A scroll",
+        "A branch of hyssop"
+      ],
+      "answer": 1,
+      "explanation": "a glowing coal that he had taken with tongs from the altar",
+      "ref": "Isa 6:6"
+    }
+  ],
+  "status": "draft"
+}

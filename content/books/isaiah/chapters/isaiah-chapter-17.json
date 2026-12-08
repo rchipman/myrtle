@@ -1,0 +1,37 @@
+{
+  "id": "isaiah-chapter-17",
+  "book": "isaiah",
+  "chapter": 17,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What has Damascus become, according to the burden?",
+      "choices": [
+        "A great capital",
+        "A heap of ruins",
+        "A city of refuge",
+        "A port"
+      ],
+      "answer": 1,
+      "explanation": "it has become a heap of ruins",
+      "ref": "Isa 17:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "How many berries are left atop the beaten olive tree?",
+      "choices": ["One", "Two or three", "Ten", "None"],
+      "answer": 1,
+      "explanation": "two or three berries atop the tree",
+      "ref": "Isa 17:6"
+    },
+    {
+      "id": "q3",
+      "prompt": "Like what are the raging nations driven before the wind?",
+      "choices": ["Smoke", "Chaff on the hills", "Leaves in autumn", "Sand"],
+      "answer": 1,
+      "explanation": "driven before the wind like chaff on the hills",
+      "ref": "Isa 17:13"
+    }
+  ],
+  "status": "draft"
+}

@@ -49,6 +49,20 @@
       ]
     },
     {
+      "id": "josephus-cyrus",
+      "era": "Second Temple",
+      "date": "about AD 93 to 94",
+      "who": "Josephus",
+      "tradition": "Jewish",
+      "text": "The Jewish historian Josephus retold the return from exile. He wrote that Cyrus let the Jews go home because he had read Isaiah's prophecies, where God named him about 140 years before the temple fell. Josephus said Cyrus admired God's power and wanted to fulfill what was written.",
+      "quote": {
+        "text": "This was known to Cyrus by his reading the book which Isaiah left behind him of his prophecies",
+        "source": "josephus-antiquities-11-1",
+        "where": "Antiquities of the Jews 11.1.2"
+      },
+      "sources": ["josephus-antiquities-11-1"]
+    },
+    {
       "id": "origen-against-celsus",
       "era": "Church fathers",
       "date": "about 248",
@@ -80,6 +94,15 @@
         "jerome-letter-53",
         "wikipedia-book-of-isaiah"
       ]
+    },
+    {
+      "id": "sanctus",
+      "era": "Church fathers",
+      "date": "about 400 to 450",
+      "who": "The Sanctus",
+      "tradition": "Catholic",
+      "text": "The seraphim's cry in Isaiah 6, Holy, holy, holy, passed very early from Jewish worship into Christian prayer. One history traces it in the Roman prayer of the Eucharist by the first half of the 400s. Jews still say it daily in the Kedushah, and many churches sing it at Communion as the Sanctus.",
+      "sources": ["wikipedia-sanctus", "wikipedia-isaiah-6"]
     },
     {
       "id": "talmud-and-targum",
@@ -134,6 +157,15 @@
         "wikipedia-messiah-handel",
         "wikipedia-structure-of-handels-messiah"
       ]
+    },
+    {
+      "id": "hicks-peaceable-kingdom",
+      "era": "Art and culture",
+      "date": "about 1780 to 1849",
+      "who": "Edward Hicks",
+      "tradition": "Other",
+      "text": "The Quaker minister and painter Edward Hicks returned again and again to Isaiah 11, where the wolf lives with the lamb and a little child leads them. One count gives 62 versions of his Peaceable Kingdom. Some versions show William Penn making a treaty in the background.",
+      "sources": ["wikipedia-peaceable-kingdom"]
     },
     {
       "id": "duhm-three-isaiahs",

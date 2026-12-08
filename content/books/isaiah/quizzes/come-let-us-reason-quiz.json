@@ -1,0 +1,54 @@
+{
+  "id": "come-let-us-reason-quiz",
+  "idea": "come-let-us-reason",
+  "book": "isaiah",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "According to Isaiah, which two animals know their master when Israel does not?",
+      "choices": [
+        "The ox and the donkey",
+        "The lion and the lamb",
+        "The horse and the mule",
+        "The dog and the sheep"
+      ],
+      "answer": 0,
+      "explanation": "The ox knows its owner, and the donkey its master’s manger",
+      "ref": "Isa 1:3",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What does God tell the people to do for the fatherless and the widow?",
+      "choices": [
+        "Give them land",
+        "Defend and plead for them",
+        "Send them to the temple",
+        "Pay their taxes"
+      ],
+      "answer": 1,
+      "explanation": "Defend the fatherless and plead the case of the widow",
+      "ref": "Isa 1:17",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "Sins like scarlet will become as white as what?",
+      "choices": ["Milk", "Linen", "Snow", "Salt"],
+      "answer": 2,
+      "explanation": "they will be as white as snow",
+      "ref": "Isa 1:18",
+      "page": 3
+    },
+    {
+      "id": "q4",
+      "prompt": "In Isaiah's song, what did the vineyard produce?",
+      "choices": ["Figs", "Thorns only", "Nothing at all", "Sour grapes"],
+      "answer": 3,
+      "explanation": "but the fruit it produced was sour",
+      "ref": "Isa 5:2",
+      "page": 4
+    }
+  ],
+  "status": "draft"
+}

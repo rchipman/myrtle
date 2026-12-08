@@ -1,0 +1,32 @@
+{
+  "id": "isaiah-chapter-11",
+  "book": "isaiah",
+  "chapter": 11,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "From whose stump will a shoot spring up?",
+      "choices": ["Abraham's", "Jesse's", "Saul's", "Aaron's"],
+      "answer": 1,
+      "explanation": "a shoot will spring up from the stump of Jesse",
+      "ref": "Isa 11:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "Who will lead the wolf, the lamb and the young lion?",
+      "choices": ["A shepherd", "A little child", "A king", "An angel"],
+      "answer": 1,
+      "explanation": "and a little child will lead them",
+      "ref": "Isa 11:6"
+    },
+    {
+      "id": "q3",
+      "prompt": "What will the earth be full of, as the sea is full of water?",
+      "choices": ["Peace", "The knowledge of the LORD", "Gold", "People"],
+      "answer": 1,
+      "explanation": "the earth will be full of the knowledge of the LORD as the sea is full of water",
+      "ref": "Isa 11:9"
+    }
+  ],
+  "status": "draft"
+}

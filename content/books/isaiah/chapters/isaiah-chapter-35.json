@@ -1,0 +1,42 @@
+{
+  "id": "isaiah-chapter-35",
+  "book": "isaiah",
+  "chapter": 35,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What will the desert blossom like?",
+      "choices": ["A lily", "A rose", "A cedar", "An olive"],
+      "answer": 1,
+      "explanation": "the desert will rejoice and blossom like a rose",
+      "ref": "Isa 35:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "What will the lame do?",
+      "choices": [
+        "Sit by the gate",
+        "Leap like a deer",
+        "Walk with a staff",
+        "Be carried"
+      ],
+      "answer": 1,
+      "explanation": "the lame will leap like a deer",
+      "ref": "Isa 35:6"
+    },
+    {
+      "id": "q3",
+      "prompt": "What is the highway called?",
+      "choices": [
+        "The King's Highway",
+        "The Way of Holiness",
+        "The Road of Return",
+        "The Path of Peace"
+      ],
+      "answer": 1,
+      "explanation": "a highway called the Way of Holiness",
+      "ref": "Isa 35:8"
+    }
+  ],
+  "status": "draft"
+}

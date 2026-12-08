@@ -1,0 +1,59 @@
+{
+  "id": "cyrus-my-anointed-quiz",
+  "idea": "cyrus-my-anointed",
+  "book": "isaiah",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What does God call Cyrus in Isaiah 45:1?",
+      "choices": ["His anointed", "His servant", "His enemy", "His son"],
+      "answer": 0,
+      "explanation": "to Cyrus His anointed",
+      "ref": "Isa 45:1",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What does God say Cyrus will say of Jerusalem?",
+      "choices": [
+        "She will be burned",
+        "She will be rebuilt",
+        "She will be forgotten",
+        "She will be sold"
+      ],
+      "answer": 1,
+      "explanation": "She will be rebuilt",
+      "ref": "Isa 44:28",
+      "page": 1
+    },
+    {
+      "id": "q3",
+      "prompt": "Did Cyrus know the LORD, according to Isaiah 45?",
+      "choices": [
+        "Yes, from childhood",
+        "Yes, after a dream",
+        "No, God says he has not known him",
+        "The text does not say"
+      ],
+      "answer": 2,
+      "explanation": "though you have not known Me",
+      "ref": "Isa 45:4",
+      "page": 1
+    },
+    {
+      "id": "q4",
+      "prompt": "In Ezra, what does Cyrus say the LORD appointed him to do?",
+      "choices": [
+        "Conquer Egypt",
+        "Destroy Babylon",
+        "Rule the whole earth",
+        "Build a house for Him at Jerusalem"
+      ],
+      "answer": 3,
+      "explanation": "has appointed me to build a house for Him at Jerusalem",
+      "ref": "Ezra 1:2",
+      "page": 2
+    }
+  ],
+  "status": "draft"
+}

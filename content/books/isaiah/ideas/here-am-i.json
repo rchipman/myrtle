@@ -1,0 +1,111 @@
+{
+  "id": "here-am-i",
+  "book": "isaiah",
+  "arc": "judgement-and-hope",
+  "order": 2,
+  "title": "Here am I, send me",
+  "body": [
+    "In the year King Uzziah died, Isaiah has a vision in the temple. He sees the Lord on a high throne, and the hem of his robe fills the temple. Seraphim, fiery beings with six wings, stand above. With two wings they cover their faces and with two their feet. They call to each other: Holy, holy, holy is the LORD of Hosts.",
+    "The doorposts shake and smoke fills the house. Isaiah cries, Woe is me, for I am a man of unclean lips, and my eyes have seen the King. One of the seraphim flies to him with a glowing coal from the altar and touches his mouth. Your guilt is taken away, it says.",
+    "Then Isaiah hears the voice of the Lord: Whom shall I send? Who will go for us? He answers, Here am I. Send me! His task is hard. He is to speak to a people who will hear and not understand. How long? Until the land is empty. Yet a stump will remain, and the stump is a holy seed."
+  ],
+  "heads": ["A coal from the altar", "A hard calling"],
+  "verses": ["Isa 6:1-3", "Isa 6:5-7", "Isa 6:8-13"],
+  "deeper": [
+    "The word seraph comes from a Hebrew root meaning to burn, so the seraphim may be the burning ones. Rashi explains that they covered their faces so as not to look toward God's presence. Later writers placed them among the ranks of angels: Maimonides counted ten ranks, and the Christian writer Pseudo-Dionysius put the seraphim in the highest choir.",
+    "The seraphim's cry is said every day in Jewish prayer, in the Kedushah of the Amidah. Christians sing it in the Sanctus at the Eucharist, a use that one history traces back to the first half of the 400s in the Roman prayer.",
+    "Jesus quotes the hard words about hearing without understanding to explain why he teaches in parables, and Paul quotes them at the end of Acts. John's Gospel says Isaiah said these things because he saw Jesus' glory. Rashi read the throne scene as God sitting in heaven with the hem of his robe in the temple below."
+  ],
+  "quotes": [
+    {
+      "ref": "Isa 6:3",
+      "translation": "BSB",
+      "text": "And they were calling out to one another: “Holy, holy, holy is the LORD of Hosts; all the earth is full of His glory.”"
+    },
+    {
+      "ref": "Isa 6:8",
+      "translation": "BSB",
+      "text": "Then I heard the voice of the Lord saying: “Whom shall I send? Who will go for Us?” And I said: “Here am I. Send me!”",
+      "speech": [
+        {
+          "who": "god",
+          "text": "Whom shall I send? Who will go for Us?"
+        }
+      ]
+    },
+    {
+      "ref": "Isa 6:1",
+      "translation": "BSB",
+      "text": "In the year that King Uzziah died, I saw the Lord seated on a throne, high and exalted; and the train of His robe filled the temple."
+    }
+  ],
+  "whereToRead": ["Isa 6:1-13", "John 12:37-41", "Rev 4:8"],
+  "claims": [
+    {
+      "text": "In the year King Uzziah died, Isaiah saw the Lord on a throne, with seraphim calling Holy, holy, holy.",
+      "certainty": "scripture",
+      "refs": ["Isa 6:1-3"]
+    },
+    {
+      "text": "A seraph touched Isaiah's mouth with a coal from the altar, and Isaiah answered, Here am I. Send me!",
+      "certainty": "scripture",
+      "refs": ["Isa 6:6-8"]
+    },
+    {
+      "text": "King Uzziah is usually thought to have died in about 740 BC.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-isaiah-6", "wikipedia-uzziah"]
+    },
+    {
+      "text": "Seraph is related to a Hebrew word meaning to burn.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-seraph"]
+    },
+    {
+      "text": "Maimonides listed the seraphim among ten ranks of angels, and Pseudo-Dionysius placed them in the highest choir.",
+      "certainty": "tradition",
+      "sources": ["wikipedia-seraph"]
+    },
+    {
+      "text": "Rashi says the seraphim covered their faces so as not to look toward the Shechinah, God's presence.",
+      "certainty": "tradition",
+      "sources": ["rashi-isaiah-6-2"]
+    },
+    {
+      "text": "Isaiah 6:3 is said daily in Jewish prayer, including the Kedushah of the Amidah.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-isaiah-6"]
+    },
+    {
+      "text": "The Sanctus of the Christian Eucharist comes from Isaiah 6:3 and was part of the Roman prayer by the first half of the 5th century.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-sanctus"]
+    },
+    {
+      "text": "Jesus quotes Isaiah 6:9-10 about people who hear but do not understand, and Paul quotes it in Acts 28.",
+      "certainty": "scripture",
+      "refs": ["Matt 13:14-15", "Acts 28:25-27"]
+    },
+    {
+      "text": "John says Isaiah said these things because he saw Jesus' glory.",
+      "certainty": "scripture",
+      "refs": ["John 12:41"]
+    },
+    {
+      "text": "Rashi pictures God's throne in heaven with the hem of his robe in the temple.",
+      "certainty": "tradition",
+      "sources": ["rashi-isaiah-6-1"]
+    }
+  ],
+  "tags": {
+    "passages": ["Isa 6:1-13", "John 12:41", "Rev 4:8"],
+    "people": ["isaiah", "uzziah"],
+    "places": ["jerusalem", "jerusalem-temple"],
+    "themes": ["faith", "forgiveness"]
+  },
+  "card": {
+    "summary": "Isaiah sees the LORD's glory in the temple, hears the seraphim cry Holy, holy, holy, and answers God's call: Here am I.",
+    "quote": 1
+  },
+  "status": "draft"
+}

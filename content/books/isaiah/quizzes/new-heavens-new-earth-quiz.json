@@ -1,0 +1,59 @@
+{
+  "id": "new-heavens-new-earth-quiz",
+  "idea": "new-heavens-new-earth",
+  "book": "isaiah",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What does God say he will create in Isaiah 65:17?",
+      "choices": [
+        "A new temple",
+        "A new king",
+        "A new law",
+        "New heavens and a new earth"
+      ],
+      "answer": 3,
+      "explanation": "I will create new heavens and a new earth",
+      "ref": "Isa 65:17",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What will people do with the houses they build?",
+      "choices": [
+        "Live in them",
+        "Sell them",
+        "Give them to strangers",
+        "Leave them empty"
+      ],
+      "answer": 0,
+      "explanation": "They will build houses and dwell in them",
+      "ref": "Isa 65:21",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "How will God comfort Jerusalem?",
+      "choices": [
+        "As a king rewards a soldier",
+        "As a mother comforts her son",
+        "As a shepherd finds a sheep",
+        "As rain waters the earth"
+      ],
+      "answer": 1,
+      "explanation": "As a mother comforts her son",
+      "ref": "Isa 66:13",
+      "page": 3
+    },
+    {
+      "id": "q4",
+      "prompt": "Which New Testament book sees a new heaven and a new earth?",
+      "choices": ["Acts", "Romans", "Revelation", "Hebrews"],
+      "answer": 2,
+      "explanation": "Then I saw a new heaven and a new earth",
+      "ref": "Rev 21:1",
+      "page": 6
+    }
+  ],
+  "status": "draft"
+}

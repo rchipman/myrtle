@@ -1,0 +1,42 @@
+{
+  "id": "isaiah-chapter-52",
+  "book": "isaiah",
+  "chapter": 52,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "How are the feet of those who bring good news described?",
+      "choices": [
+        "Swift",
+        "Beautiful on the mountains",
+        "Dusty from the road",
+        "Bare and bleeding"
+      ],
+      "answer": 1,
+      "explanation": "How beautiful on the mountains are the feet of those who bring good news",
+      "ref": "Isa 52:7"
+    },
+    {
+      "id": "q2",
+      "prompt": "What do the messengers say to Zion?",
+      "choices": [
+        "Your king is coming",
+        "Your God reigns!",
+        "Flee to the hills",
+        "Rebuild your walls"
+      ],
+      "answer": 1,
+      "explanation": "Your God reigns!",
+      "ref": "Isa 52:7"
+    },
+    {
+      "id": "q3",
+      "prompt": "What does God say His Servant will do?",
+      "choices": ["Fail", "Prosper", "Flee", "Rule Egypt"],
+      "answer": 1,
+      "explanation": "Behold, My Servant will prosper",
+      "ref": "Isa 52:13"
+    }
+  ],
+  "status": "draft"
+}

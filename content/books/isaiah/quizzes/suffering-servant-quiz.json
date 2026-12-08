@@ -9,7 +9,8 @@
       "choices": ["Two", "Four", "Seven"],
       "answer": 1,
       "explanation": "The last is Isaiah 52:13 to 53:12.",
-      "ref": "Isa 52:13"
+      "ref": "Isa 52:13",
+      "page": 1
     },
     {
       "id": "q2",
@@ -17,7 +18,8 @@
       "choices": ["His own sins", "Our transgressions", "The temple"],
       "answer": 1,
       "explanation": "He was pierced for our transgressions.",
-      "ref": "Isa 53:5"
+      "ref": "Isa 53:5",
+      "page": 2
     },
     {
       "id": "q3",
@@ -25,7 +27,8 @@
       "choices": ["An Ethiopian official", "A Roman centurion", "A Pharisee"],
       "answer": 0,
       "explanation": "He was reading in his chariot on the road to Gaza.",
-      "ref": "Acts 8:27-32"
+      "ref": "Acts 8:27-32",
+      "page": 3
     },
     {
       "id": "q4",
@@ -33,7 +36,8 @@
       "choices": ["As King Hezekiah", "As an angel", "As the people of Israel"],
       "answer": 2,
       "explanation": "Isaiah itself calls Israel God's servant.",
-      "ref": "Isa 49:3"
+      "ref": "Isa 49:3",
+      "page": 4
     }
   ],
   "status": "draft"

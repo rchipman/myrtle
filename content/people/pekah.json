@@ -1,0 +1,44 @@
+{
+  "kind": "person",
+  "id": "pekah",
+  "name": "Pekah",
+  "say": {
+    "respell": "PEE-kuh"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "פֶּקַח",
+    "translit": "Peqach"
+  },
+  "aliases": [],
+  "placeholder": "man",
+  "summary": "Son of Remaliah and king of Israel in Samaria. He joined Rezin of Aram against King Ahaz of Judah, the crisis behind Isaiah's Immanuel sign.",
+  "claims": [
+    {
+      "text": "Pekah son of Remaliah became king of Israel and reigned in Samaria.",
+      "certainty": "scripture",
+      "refs": ["2Kgs 15:27"]
+    },
+    {
+      "text": "Rezin and Pekah marched against Jerusalem but could not overpower it.",
+      "certainty": "scripture",
+      "refs": ["Isa 7:1"]
+    },
+    {
+      "text": "Isaiah calls Rezin and the son of Remaliah two smoldering stubs of firewood.",
+      "certainty": "scripture",
+      "refs": ["Isa 7:4"]
+    },
+    {
+      "text": "Pekah allied with Rezin of Damascus against Judah, and Ahaz appealed to Tiglath-Pileser III of Assyria. William F. Albright dated his reign to about 737 to 732 BC.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-pekah", "wikipedia-syro-ephraimite-war"]
+    }
+  ],
+  "tags": {
+    "passages": ["2Kgs 15:25-31", "Isa 7:1-9"],
+    "people": ["ahaz", "rezin", "isaiah"],
+    "places": ["samaria", "jerusalem"]
+  },
+  "status": "draft"
+}

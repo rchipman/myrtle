@@ -1,0 +1,42 @@
+{
+  "id": "isaiah-chapter-14",
+  "book": "isaiah",
+  "chapter": 14,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Against whom is the song of contempt sung?",
+      "choices": [
+        "The king of Egypt",
+        "The king of Babylon",
+        "The king of Tyre",
+        "The king of Moab"
+      ],
+      "answer": 1,
+      "explanation": "you will sing this song of contempt against the king of Babylon",
+      "ref": "Isa 14:4"
+    },
+    {
+      "id": "q2",
+      "prompt": "What does the fallen king say he will raise his throne above?",
+      "choices": ["The mountains", "The stars of God", "The sea", "The cedars"],
+      "answer": 1,
+      "explanation": "I will raise my throne above the stars of God",
+      "ref": "Isa 14:13"
+    },
+    {
+      "id": "q3",
+      "prompt": "In which year was the burden against Philistia received?",
+      "choices": [
+        "The year King Ahaz died",
+        "The year Uzziah was crowned",
+        "The year Babylon fell",
+        "The year of Jubilee"
+      ],
+      "answer": 0,
+      "explanation": "In the year that King Ahaz died, this burden was received",
+      "ref": "Isa 14:28"
+    }
+  ],
+  "status": "draft"
+}

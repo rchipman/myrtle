@@ -1,0 +1,63 @@
+{
+  "cues": [
+    {
+      "at": "1",
+      "to": "name:sennacherib"
+    },
+    {
+      "at": "2",
+      "to": "event:rabshakeh-at-the-upper-pool"
+    },
+    {
+      "at": "3",
+      "to": "name:eliakim"
+    },
+    {
+      "at": "4-10",
+      "to": "name:rabshakeh"
+    },
+    {
+      "at": "11-12",
+      "to": "thing",
+      "title": "Aramaic",
+      "text": "Aramaic was the shared language of diplomats across the Assyrian empire. Common people in Jerusalem spoke Hebrew, so the officials wanted the threats kept from them."
+    },
+    {
+      "at": "13-20",
+      "to": "name:hamath"
+    },
+    {
+      "at": "21-22",
+      "to": "name:hezekiah"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-22",
+      "title": "The Rabshakeh at the wall",
+      "place": "jerusalem",
+      "cast": [
+        "sennacherib",
+        "rabshakeh",
+        "eliakim",
+        "shebna",
+        "joah",
+        "hezekiah"
+      ],
+      "notes": [
+        {
+          "at": "1",
+          "text": "Chapters 36 to 39 closely match 2 Kings 18 to 20. They form a bridge between Isaiah's own day and the exile that follows."
+        },
+        {
+          "at": "2",
+          "text": "This is the same spot where Isaiah met Ahaz in 7:3. The father trusted Assyria there; now Assyria stands there against his son."
+        },
+        {
+          "at": "3",
+          "text": "In chapter 22 Shebna was steward of the palace. Here Eliakim holds that post and Shebna is the scribe."
+        }
+      ]
+    }
+  ]
+}

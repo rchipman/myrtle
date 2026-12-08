@@ -1,0 +1,44 @@
+{
+  "kind": "person",
+  "id": "shebna",
+  "name": "Shebna",
+  "say": {
+    "respell": "SHEB-nuh"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "שֶׁבְנָא",
+    "translit": "Shevna"
+  },
+  "aliases": [],
+  "placeholder": "man",
+  "summary": "Steward of King Hezekiah's palace. Isaiah rebuked him for cutting himself a grand tomb in the rock and said Eliakim would take his place.",
+  "claims": [
+    {
+      "text": "Isaiah rebukes Shebna, the steward of the palace, for carving out a tomb for himself.",
+      "certainty": "scripture",
+      "refs": ["Isa 22:15-16"]
+    },
+    {
+      "text": "Shebna the scribe went out with Eliakim to meet the Rabshakeh.",
+      "certainty": "scripture",
+      "refs": ["Isa 36:3"]
+    },
+    {
+      "text": "Shebna was the royal steward under Hezekiah, and Isaiah 22 says he was to be replaced by Eliakim son of Hilkiah.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-shebna"]
+    },
+    {
+      "text": "An inscription over a tomb door at Silwan, near Jerusalem, found in 1870 and now in the British Museum, is thought by some to be from Shebna's tomb.",
+      "certainty": "speculative",
+      "sources": ["wikipedia-royal-steward-inscription"]
+    }
+  ],
+  "tags": {
+    "passages": ["Isa 22:15-25", "Isa 36:3"],
+    "people": ["hezekiah", "eliakim", "isaiah"],
+    "places": ["jerusalem"]
+  },
+  "status": "draft"
+}

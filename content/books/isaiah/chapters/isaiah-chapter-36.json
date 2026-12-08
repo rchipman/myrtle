@@ -1,0 +1,42 @@
+{
+  "id": "isaiah-chapter-36",
+  "book": "isaiah",
+  "chapter": 36,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "In which year of Hezekiah's reign did Sennacherib attack?",
+      "choices": [
+        "The first",
+        "The fourteenth",
+        "The twentieth",
+        "The thirtieth"
+      ],
+      "answer": 1,
+      "explanation": "In the fourteenth year of Hezekiah’s reign",
+      "ref": "Isa 36:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "What does the Rabshakeh call Egypt?",
+      "choices": [
+        "A strong tower",
+        "A splintered reed of a staff",
+        "A sleeping lion",
+        "A broken wall"
+      ],
+      "answer": 1,
+      "explanation": "that splintered reed of a staff",
+      "ref": "Isa 36:6"
+    },
+    {
+      "id": "q3",
+      "prompt": "In which language did Hezekiah's officials ask the Rabshakeh to speak?",
+      "choices": ["Hebrew", "Aramaic", "Egyptian", "Greek"],
+      "answer": 1,
+      "explanation": "Please speak to your servants in Aramaic",
+      "ref": "Isa 36:11"
+    }
+  ],
+  "status": "draft"
+}

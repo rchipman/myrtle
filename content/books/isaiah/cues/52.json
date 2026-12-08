@@ -1,0 +1,47 @@
+{
+  "cues": [
+    {
+      "at": "1-6",
+      "to": "name:jerusalem"
+    },
+    {
+      "at": "7-10",
+      "to": "thing",
+      "title": "Good news on the mountains",
+      "text": "A runner coming over the hills meant news of a battle. Here the news is that God reigns. Paul quotes this verse in Romans 10:15 about those who preach."
+    },
+    {
+      "at": "11-12",
+      "to": "thing",
+      "title": "Not in haste",
+      "text": "The first exodus was a hurried escape by night. This time God leads the way and guards the rear, so there is no need to run."
+    },
+    {
+      "at": "13-15",
+      "to": "idea:suffering-servant"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-12",
+      "title": "Awake, O Zion",
+      "place": "jerusalem",
+      "notes": [
+        {
+          "at": "11",
+          "text": "Those who carry the vessels of the LORD are the priests who would bring the temple treasures home, as Ezra 1:7-11 tells."
+        }
+      ]
+    },
+    {
+      "at": "13-15",
+      "title": "The servant exalted",
+      "notes": [
+        {
+          "at": "13",
+          "text": "The fourth Servant Song runs from here to the end of chapter 53."
+        }
+      ]
+    }
+  ]
+}

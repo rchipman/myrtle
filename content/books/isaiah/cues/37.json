@@ -1,0 +1,85 @@
+{
+  "cues": [
+    {
+      "at": "1-7",
+      "to": "name:isaiah"
+    },
+    {
+      "at": "8",
+      "to": "name:libnah"
+    },
+    {
+      "at": "9",
+      "to": "name:tirhakah"
+    },
+    {
+      "at": "10-13",
+      "to": "name:sennacherib"
+    },
+    {
+      "at": "14-20",
+      "to": "name:hezekiah"
+    },
+    {
+      "at": "21-35",
+      "to": "idea:the-assyrian-came-down"
+    },
+    {
+      "at": "36",
+      "to": "event:the-angel-strikes-the-camp"
+    },
+    {
+      "at": "37-38",
+      "to": "event:sennacherib-killed-in-nineveh"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-7",
+      "title": "Hezekiah sends to Isaiah",
+      "place": "jerusalem",
+      "cast": ["hezekiah", "eliakim", "shebna", "isaiah"],
+      "notes": [
+        {
+          "at": "3",
+          "text": "Children at the point of birth with no strength to deliver them: a nation in trouble it cannot get out of by itself."
+        }
+      ]
+    },
+    {
+      "at": "8-20",
+      "title": "The letter spread before the LORD",
+      "place": "jerusalem",
+      "cast": ["hezekiah", "sennacherib", "tirhakah"],
+      "notes": [
+        {
+          "at": "12",
+          "text": "Gozan, Haran and the other places were towns the Assyrians had already conquered, a list meant to frighten."
+        }
+      ]
+    },
+    {
+      "at": "21-38",
+      "title": "The Virgin Daughter of Zion laughs",
+      "place": "jerusalem",
+      "cast": [
+        "isaiah",
+        "hezekiah",
+        "sennacherib",
+        "adrammelech",
+        "sharezer",
+        "esarhaddon"
+      ],
+      "notes": [
+        {
+          "at": "30",
+          "text": "Two years of eating what grows wild, then sowing again: the land would recover from the invasion step by step."
+        },
+        {
+          "at": "38",
+          "text": "Ararat is the land of Urartu, north of Assyria in today's eastern Turkey and Armenia."
+        }
+      ]
+    }
+  ]
+}

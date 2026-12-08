@@ -4395,6 +4395,176 @@
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jerwan_archaeological_site,_part_of_Neo-Assyrian_king_Sennacherib%27s_canal_system_06.jpg",
         "status": "draft"
       }
+    },
+    {
+      "id": "eclipse-of-thales",
+      "title": "An eclipse stops a battle",
+      "year": {
+        "from": -585,
+        "to": -585,
+        "certainty": "consensus",
+        "sources": ["wikipedia-eclipse-of-thales"]
+      },
+      "about": true,
+      "region": "Turkey",
+      "location": {
+        "place": "Anatolia",
+        "lat": 39.5,
+        "lon": 34.0,
+        "confidence": "approximate"
+      },
+      "claim": {
+        "text": "The Greek historian Herodotus says day turned into night during a battle between the Medes and the Lydians, and both sides made peace. The eclipse that fits is the one of 28 May 585 BC.",
+        "certainty": "consensus",
+        "sources": ["wikipedia-eclipse-of-thales"]
+      },
+      "detail": "Herodotus, writing about 150 years later, says the Greek thinker Thales of Miletus had predicted the eclipse. If that is true, it is the earliest eclipse known to have been foretold. Many modern historians doubt the story, and how Thales could have done it is unclear.",
+      "status": "draft",
+      "realms": ["Lydia"],
+      "image": {
+        "alt": "An old engraving of a bearded man in a round frame, set among laurel leaves, with the name Thales below.",
+        "title": "Thales of Miletus, line engraving, Wellcome Collection",
+        "credit": "Wellcome Collection, CC BY 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Thales_of_Miletus._Line_engraving._Wellcome_V0005773.jpg",
+        "src": "/art/world/eclipse-of-thales.webp",
+        "status": "draft"
+      }
+    },
+    {
+      "id": "ishtar-gate-built",
+      "title": "Nebuchadnezzar builds the Ishtar Gate",
+      "year": {
+        "from": -569,
+        "to": -569,
+        "certainty": "consensus",
+        "sources": ["wikipedia-ishtar-gate"]
+      },
+      "about": true,
+      "region": "Iraq",
+      "location": {
+        "place": "Babylon",
+        "lat": 32.54,
+        "lon": 44.42,
+        "confidence": "certain"
+      },
+      "claim": {
+        "text": "In about 569 BC King Nebuchadnezzar II of Babylon builds the Ishtar Gate on the north side of his city, at the start of a grand processional way.",
+        "certainty": "consensus",
+        "sources": ["wikipedia-ishtar-gate"]
+      },
+      "detail": "The gate was faced with bricks glazed deep blue and lined with rows of dragons, bulls and lions in low relief. It stood about 15 meters high. A German team dug it up between 1904 and 1914, and part of it was rebuilt in the Pergamon Museum in Berlin.",
+      "status": "draft",
+      "realms": ["Babylonia"],
+      "image": {
+        "alt": "Walls of deep blue glazed bricks with rows of yellow animals, in a museum hall with visitors.",
+        "title": "The Ishtar Gate, rebuilt in the Pergamon Museum, Berlin",
+        "credit": "Photo: Sinoulpgc, CC0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pergamon_museum_Ishtar_Gate.jpg",
+        "src": "/art/world/ishtar-gate-built.webp",
+        "status": "draft"
+      }
+    },
+    {
+      "id": "nabonidus-in-tayma",
+      "title": "The king of Babylon moves to the desert",
+      "year": {
+        "from": -552,
+        "to": -543,
+        "certainty": "consensus",
+        "sources": ["wikipedia-nabonidus"]
+      },
+      "about": true,
+      "region": "Saudi Arabia",
+      "location": {
+        "place": "Tayma",
+        "lat": 27.63,
+        "lon": 38.55,
+        "confidence": "certain"
+      },
+      "claim": {
+        "text": "Nabonidus, the last king of Babylon, captures the oasis city of Tayma in Arabia in about 552 BC and stays there for about ten years.",
+        "certainty": "consensus",
+        "sources": ["wikipedia-nabonidus"]
+      },
+      "detail": "While he was away, his son Belshazzar ruled in Babylon. Why Nabonidus stayed so long in the desert is still debated. He came back in about 543 or 542 BC. A few years later, in 539 BC, Babylon fell to Cyrus of Persia.",
+      "status": "draft",
+      "realms": ["Babylonia"],
+      "image": {
+        "alt": "A rounded stone slab carved with a king in a tall hat, facing a moon, a star and a sun disk.",
+        "title": "Stela of Nabonidus, British Museum",
+        "credit": "Photo: public domain (CC0)",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:British_Museum_Stela_of_Nabonidus.JPG",
+        "src": "/art/world/nabonidus-in-tayma.webp",
+        "status": "draft"
+      }
+    },
+    {
+      "id": "croesus-falls",
+      "title": "Cyrus captures Sardis and King Croesus",
+      "year": {
+        "from": -546,
+        "to": -546,
+        "certainty": "consensus",
+        "sources": ["wikipedia-croesus"]
+      },
+      "about": true,
+      "region": "Turkey",
+      "location": {
+        "place": "Sardis",
+        "lat": 38.49,
+        "lon": 28.04,
+        "confidence": "certain"
+      },
+      "claim": {
+        "text": "Croesus, the rich last king of Lydia, attacks the Persians. Cyrus the Great defeats him and captures his capital, Sardis, in about 546 BC.",
+        "certainty": "consensus",
+        "sources": ["wikipedia-croesus"]
+      },
+      "detail": "Croesus was famous for his wealth, and the Greek historian Herodotus said his gifts were kept at Delphi. Ancient writers do not agree on what happened to him after Sardis fell. Some say he was put to death, and others say he went on to serve Cyrus.",
+      "status": "draft",
+      "realms": ["Lydia", "Achaemenid Empire"],
+      "image": {
+        "alt": "A black and orange Greek vase painting of a crowned king seated on a throne atop a stack of logs, with a servant below.",
+        "title": "Croesus on the pyre, Greek amphora painted by Myson, about 500 to 490 BC, Louvre",
+        "credit": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kroisos_stake_Louvre_G197.jpg",
+        "src": "/art/world/croesus-falls.webp",
+        "status": "draft"
+      }
+    },
+    {
+      "id": "pythagoras-in-croton",
+      "title": "Pythagoras founds a school in Italy",
+      "year": {
+        "from": -530,
+        "to": -530,
+        "certainty": "consensus",
+        "sources": ["wikipedia-pythagoras"]
+      },
+      "about": true,
+      "region": "Italy",
+      "location": {
+        "place": "Croton, Calabria",
+        "lat": 39.08,
+        "lon": 17.13,
+        "confidence": "certain"
+      },
+      "claim": {
+        "text": "Pythagoras of Samos, a Greek thinker, moves to Croton in southern Italy in about 530 BC and founds a school there.",
+        "certainty": "consensus",
+        "sources": ["wikipedia-pythagoras"]
+      },
+      "detail": "His followers lived together and were said to keep their teaching secret. Later writers credited him with the famous rule about right triangles, but historians debate how much he discovered himself. He taught that the soul lives on and is born again in a new body.",
+      "status": "draft",
+      "realms": ["Greek City-States"],
+      "image": {
+        "alt": "A white marble bust of a bearded man wearing a soft cap, in a museum.",
+        "title": "Bust of Pythagoras, Roman copy of a Greek original, Capitoline Museums, Rome",
+        "credit": "Photo: Cmick25, CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bust_of_Pythagoras_at_the_Capitoline_Museum.jpg",
+        "src": "/art/world/pythagoras-in-croton.webp",
+        "status": "draft"
+      }
     }
   ]
 }

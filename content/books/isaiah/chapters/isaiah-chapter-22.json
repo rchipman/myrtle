@@ -1,0 +1,42 @@
+{
+  "id": "isaiah-chapter-22",
+  "book": "isaiah",
+  "chapter": 22,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What do the people say as they feast instead of mourning?",
+      "choices": [
+        "Let us pray, for God will save",
+        "Let us eat and drink, for tomorrow we die",
+        "Let us flee to the mountains",
+        "Let us build a tower"
+      ],
+      "answer": 1,
+      "explanation": "Let us eat and drink, for tomorrow we die!",
+      "ref": "Isa 22:13"
+    },
+    {
+      "id": "q2",
+      "prompt": "What was Shebna carving for himself?",
+      "choices": ["A throne", "A tomb", "A statue", "A seal"],
+      "answer": 1,
+      "explanation": "to carve out a tomb for yourself here",
+      "ref": "Isa 22:16"
+    },
+    {
+      "id": "q3",
+      "prompt": "What will God place on Eliakim's shoulder?",
+      "choices": [
+        "A yoke",
+        "The key to the house of David",
+        "A royal robe",
+        "A sword"
+      ],
+      "answer": 1,
+      "explanation": "I will place on his shoulder the key to the house of David",
+      "ref": "Isa 22:22"
+    }
+  ],
+  "status": "draft"
+}

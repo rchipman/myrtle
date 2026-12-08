@@ -1,0 +1,31 @@
+{
+  "id": "a-scroll-a-thousand-years-older",
+  "title": "An Isaiah scroll a thousand years older",
+  "claim": {
+    "text": "In 1947 Bedouin shepherds found the Great Isaiah Scroll in a cave at Qumran, near the Dead Sea. It holds almost the whole book of Isaiah on 17 sheets of parchment about 24 feet long. Copied in about 125 BC, it is about 1,000 years older than the oldest Hebrew copies of Isaiah known before it was found.",
+    "certainty": "consensus",
+    "sources": ["wikipedia-great-isaiah-scroll"]
+  },
+  "tags": {
+    "passages": ["Isa 1:1", "Isa 53:11"],
+    "people": ["isaiah"],
+    "places": [],
+    "time": {
+      "from": -150,
+      "to": -100,
+      "certainty": "consensus",
+      "sources": ["wikipedia-great-isaiah-scroll"],
+      "note": "Dated by its handwriting to about 150 to 100 BC; radiocarbon tests give a wider range."
+    }
+  },
+  "image": {
+    "src": "/art/facts/great-isaiah-scroll-end.webp",
+    "alt": "Several columns of small Hebrew handwriting on a long, worn, tan strip of parchment with holes and torn edges.",
+    "title": "The last columns of the Great Isaiah Scroll from Qumran Cave 1, Israel Museum, Jerusalem",
+    "credit": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Great_Isaiah_Scroll_MS_A_(1QIsa)_-_Google_Art_Project-x4-y0.jpg",
+    "status": "draft"
+  },
+  "from": "/read/isaiah/suffering-servant",
+  "status": "draft"
+}

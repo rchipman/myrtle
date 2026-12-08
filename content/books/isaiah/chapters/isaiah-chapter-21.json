@@ -1,0 +1,42 @@
+{
+  "id": "isaiah-chapter-21",
+  "book": "isaiah",
+  "chapter": 21,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What does the lookout hear announced about Babylon?",
+      "choices": [
+        "Babylon is rebuilt",
+        "Fallen, fallen is Babylon",
+        "Babylon rules the world",
+        "Babylon has repented"
+      ],
+      "answer": 1,
+      "explanation": "Fallen, fallen is Babylon!",
+      "ref": "Isa 21:9"
+    },
+    {
+      "id": "q2",
+      "prompt": "What does someone from Seir keep asking the watchman?",
+      "choices": [
+        "Who is coming?",
+        "What is left of the night?",
+        "Where is the king?",
+        "When will the rain come?"
+      ],
+      "answer": 1,
+      "explanation": "Watchman, what is left of the night?",
+      "ref": "Isa 21:11"
+    },
+    {
+      "id": "q3",
+      "prompt": "Whose glory will be gone within one year?",
+      "choices": ["Kedar's", "Tyre's", "Moab's", "Elam's"],
+      "answer": 0,
+      "explanation": "all the glory of Kedar will be gone",
+      "ref": "Isa 21:16"
+    }
+  ],
+  "status": "draft"
+}

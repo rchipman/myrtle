@@ -1,0 +1,61 @@
+{
+  "cues": [
+    {
+      "at": "1-2",
+      "to": "god"
+    },
+    {
+      "at": "3-11",
+      "to": "name:babylon"
+    },
+    {
+      "at": "12-21",
+      "to": "idea:morning-star"
+    },
+    {
+      "at": "22-23",
+      "to": "god"
+    },
+    {
+      "at": "24-27",
+      "to": "name:assyria"
+    },
+    {
+      "at": "28-32",
+      "to": "name:philistia"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-23",
+      "title": "How the oppressor has fallen",
+      "place": "babylon",
+      "notes": [
+        {
+          "at": "9",
+          "text": "Sheol is the Hebrew name for the shadowy place of the dead. Here dead kings rise from their thrones to greet the newcomer."
+        },
+        {
+          "at": "19",
+          "text": "Being left unburied was the worst fate a king could imagine, the opposite of a royal tomb."
+        }
+      ]
+    },
+    {
+      "at": "24-27",
+      "title": "God's plan against Assyria",
+      "notes": []
+    },
+    {
+      "at": "28-32",
+      "title": "Do not rejoice, Philistia",
+      "cast": ["ahaz"],
+      "notes": [
+        {
+          "at": "29",
+          "text": "The broken rod may be an Assyrian king who had just died. The Philistines are warned that worse will follow."
+        }
+      ]
+    }
+  ]
+}

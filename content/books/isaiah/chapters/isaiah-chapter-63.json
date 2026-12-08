@@ -1,0 +1,42 @@
+{
+  "id": "isaiah-chapter-63",
+  "book": "isaiah",
+  "chapter": 63,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "From where does the figure with crimson garments come?",
+      "choices": [
+        "From Egypt",
+        "From Edom, from Bozrah",
+        "From Babylon",
+        "From Sinai"
+      ],
+      "answer": 1,
+      "explanation": "Who is this coming from Edom, from Bozrah with crimson-stained garments?",
+      "ref": "Isa 63:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "What has he trodden alone?",
+      "choices": [
+        "The road",
+        "The winepress",
+        "The threshing floor",
+        "The battlefield"
+      ],
+      "answer": 1,
+      "explanation": "I have trodden the winepress alone",
+      "ref": "Isa 63:3"
+    },
+    {
+      "id": "q3",
+      "prompt": "What does the people's prayer call the LORD?",
+      "choices": ["Our Judge", "Our Father", "Our King", "Our Rock"],
+      "answer": 1,
+      "explanation": "You, O LORD, are our Father",
+      "ref": "Isa 63:16"
+    }
+  ],
+  "status": "draft"
+}

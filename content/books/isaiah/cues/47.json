@@ -1,0 +1,37 @@
+{
+  "cues": [
+    {
+      "at": "1-4",
+      "to": "name:babylon"
+    },
+    {
+      "at": "5-11",
+      "to": "thing",
+      "title": "I am, and there is none besides me",
+      "text": "Babylon boasts in words that echo God's own I am the LORD, and there is no other. The city takes the place of God."
+    },
+    {
+      "at": "12-15",
+      "to": "thing",
+      "title": "Spells and stargazers",
+      "text": "Babylon's experts watched the stars and read omens each month. Isaiah says none of them can save the city."
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-15",
+      "title": "The queen of kingdoms dethroned",
+      "place": "babylon",
+      "notes": [
+        {
+          "at": "2",
+          "text": "Grinding flour at a hand mill was the work of slaves. The proud city is pictured as a captive woman."
+        },
+        {
+          "at": "8",
+          "text": "Revelation 18:7 gives the same boast to Babylon the great: I sit as queen; I am not a widow."
+        }
+      ]
+    }
+  ]
+}

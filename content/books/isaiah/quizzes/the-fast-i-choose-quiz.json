@@ -1,0 +1,40 @@
+{
+  "id": "the-fast-i-choose-quiz",
+  "idea": "the-fast-i-choose",
+  "book": "isaiah",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What did the people do to their workers on their fast days?",
+      "choices": [
+        "Oppressed them",
+        "Gave them rest",
+        "Paid them double",
+        "Sent them home"
+      ],
+      "answer": 0,
+      "explanation": "you oppress all your workers",
+      "ref": "Isa 58:3",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What does God want shared with the hungry?",
+      "choices": ["Wine", "Your bread", "Your land", "Your sacrifices"],
+      "answer": 1,
+      "explanation": "to share your bread with the hungry",
+      "ref": "Isa 58:7",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "What will break forth like the dawn?",
+      "choices": ["Your enemies", "The temple", "Your light", "A great storm"],
+      "answer": 2,
+      "explanation": "Then your light will break forth like the dawn",
+      "ref": "Isa 58:8",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,37 @@
+{
+  "id": "isaiah-chapter-31",
+  "book": "isaiah",
+  "chapter": 31,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What do those who go down to Egypt rely on?",
+      "choices": ["Prayer", "Horses and chariots", "Walls", "Prophets"],
+      "answer": 1,
+      "explanation": "who rely on horses, who trust in their abundance of chariots",
+      "ref": "Isa 31:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "What does the prophet say the Egyptians are?",
+      "choices": ["Men, not God", "Gods among men", "Giants", "Angels"],
+      "answer": 0,
+      "explanation": "the Egyptians are men, not God",
+      "ref": "Isa 31:3"
+    },
+    {
+      "id": "q3",
+      "prompt": "Like what will the LORD of Hosts protect Jerusalem?",
+      "choices": [
+        "Like a wall of fire",
+        "Like birds hovering overhead",
+        "Like a shepherd",
+        "Like a mother"
+      ],
+      "answer": 1,
+      "explanation": "Like birds hovering overhead, so the LORD of Hosts will protect Jerusalem",
+      "ref": "Isa 31:5"
+    }
+  ],
+  "status": "draft"
+}

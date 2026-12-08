@@ -1,0 +1,37 @@
+{
+  "id": "isaiah-chapter-18",
+  "book": "isaiah",
+  "chapter": 18,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Along which land's rivers is the land of whirring wings?",
+      "choices": ["Egypt", "Cush", "Assyria", "Edom"],
+      "answer": 1,
+      "explanation": "along the rivers of Cush",
+      "ref": "Isa 18:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "In what kind of vessels does Cush send couriers?",
+      "choices": [
+        "Cedar ships",
+        "Papyrus vessels",
+        "Iron boats",
+        "Rafts of reeds"
+      ],
+      "answer": 1,
+      "explanation": "in papyrus vessels on the waters",
+      "ref": "Isa 18:2"
+    },
+    {
+      "id": "q3",
+      "prompt": "Where will the tall, smooth-skinned people bring gifts?",
+      "choices": ["To Babylon", "To Mount Zion", "To Memphis", "To Nineveh"],
+      "answer": 1,
+      "explanation": "to Mount Zion, the place of the Name of the LORD of Hosts",
+      "ref": "Isa 18:7"
+    }
+  ],
+  "status": "draft"
+}

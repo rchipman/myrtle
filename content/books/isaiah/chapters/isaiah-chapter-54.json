@@ -1,0 +1,47 @@
+{
+  "id": "isaiah-chapter-54",
+  "book": "isaiah",
+  "chapter": 54,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Who is told to shout for joy in verse 1?",
+      "choices": [
+        "The king",
+        "The barren woman",
+        "The priests",
+        "The watchmen"
+      ],
+      "answer": 1,
+      "explanation": "Shout for joy, O barren woman",
+      "ref": "Isa 54:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "What does God compare His oath to Zion to?",
+      "choices": [
+        "The days of Noah",
+        "The days of Moses",
+        "The days of David",
+        "The days of Abraham"
+      ],
+      "answer": 0,
+      "explanation": "For to Me this is like the days of Noah",
+      "ref": "Isa 54:9"
+    },
+    {
+      "id": "q3",
+      "prompt": "What does God promise about weapons formed against Zion?",
+      "choices": [
+        "They will be many",
+        "No weapon formed against you shall prosper",
+        "They will be melted",
+        "They will be stored away"
+      ],
+      "answer": 1,
+      "explanation": "No weapon formed against you shall prosper",
+      "ref": "Isa 54:17"
+    }
+  ],
+  "status": "draft"
+}

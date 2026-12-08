@@ -1,0 +1,59 @@
+{
+  "id": "the-assyrian-came-down-quiz",
+  "idea": "the-assyrian-came-down",
+  "book": "isaiah",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What does God call Assyria in Isaiah 10?",
+      "choices": [
+        "The rod of My anger",
+        "My chosen servant",
+        "The light of the nations",
+        "My vineyard"
+      ],
+      "answer": 0,
+      "explanation": "the rod of My anger",
+      "ref": "Isa 10:5",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "Where did the Rabshakeh stop outside Jerusalem?",
+      "choices": [
+        "At the Fish Gate",
+        "By the aqueduct of the upper pool",
+        "On the Mount of Olives",
+        "At the Pool of Bethesda"
+      ],
+      "answer": 1,
+      "explanation": "he stopped by the aqueduct of the upper pool",
+      "ref": "Isa 36:2",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "What did Hezekiah do with the Assyrian king's letter?",
+      "choices": [
+        "Burned it",
+        "Sent it to Egypt",
+        "Spread it out before the LORD",
+        "Read it to the people"
+      ],
+      "answer": 2,
+      "explanation": "went up to the house of the LORD and spread it out before the LORD",
+      "ref": "Isa 37:14",
+      "page": 3
+    },
+    {
+      "id": "q4",
+      "prompt": "Where did Sennacherib go after his army was struck?",
+      "choices": ["Babylon", "Damascus", "Lachish", "Nineveh"],
+      "answer": 3,
+      "explanation": "He returned to Nineveh and stayed there",
+      "ref": "Isa 37:37",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

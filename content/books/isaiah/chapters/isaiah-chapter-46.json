@@ -1,0 +1,42 @@
+{
+  "id": "isaiah-chapter-46",
+  "book": "isaiah",
+  "chapter": 46,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Which gods of Babylon crouch and cower?",
+      "choices": [
+        "Baal and Asherah",
+        "Bel and Nebo",
+        "Dagon and Molech",
+        "Chemosh and Milcom"
+      ],
+      "answer": 1,
+      "explanation": "Bel crouches; Nebo cowers.",
+      "ref": "Isa 46:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "Until when does God promise to bear up His people?",
+      "choices": [
+        "Until the harvest",
+        "Until they turn gray",
+        "Until the exile ends",
+        "Until the king dies"
+      ],
+      "answer": 1,
+      "explanation": "I will bear you up when you turn gray",
+      "ref": "Isa 46:4"
+    },
+    {
+      "id": "q3",
+      "prompt": "What does God summon from the east?",
+      "choices": ["A storm", "A bird of prey", "A swarm of locusts", "A star"],
+      "answer": 1,
+      "explanation": "I summon a bird of prey from the east",
+      "ref": "Isa 46:11"
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,42 @@
+{
+  "id": "isaiah-chapter-43",
+  "book": "isaiah",
+  "chapter": 43,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What does God say when Israel passes through the waters?",
+      "choices": [
+        "I will part them",
+        "I will be with you",
+        "You will drown",
+        "Swim to the shore"
+      ],
+      "answer": 1,
+      "explanation": "When you pass through the waters, I will be with you",
+      "ref": "Isa 43:2"
+    },
+    {
+      "id": "q2",
+      "prompt": "What does God call Israel in verse 10?",
+      "choices": ["My witnesses", "My warriors", "My children", "My priests"],
+      "answer": 0,
+      "explanation": "You are My witnesses",
+      "ref": "Isa 43:10"
+    },
+    {
+      "id": "q3",
+      "prompt": "What does God say He is about to do?",
+      "choices": [
+        "Something new",
+        "Something old",
+        "Nothing at all",
+        "Something terrible"
+      ],
+      "answer": 0,
+      "explanation": "Behold, I am about to do something new",
+      "ref": "Isa 43:19"
+    }
+  ],
+  "status": "draft"
+}

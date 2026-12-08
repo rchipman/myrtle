@@ -2,15 +2,18 @@
   "id": "suffering-servant",
   "book": "isaiah",
   "arc": "comfort",
-  "order": 1,
+  "order": 12,
   "title": "The suffering servant",
   "body": [
     "In the second half of Isaiah, God speaks comfort to his people in exile, and four songs describe a mysterious figure: the servant of the LORD. The last and longest begins with the servant raised, lifted up and highly exalted.",
     "Then it turns to his suffering. He was despised and rejected, and people thought God had struck him. **But he was pierced for our transgressions** and crushed for our iniquities, led like a lamb to the slaughter. He bore the sin of many, and after the anguish of his soul he will see the light of life.",
     "The New Testament reads this song as the story of Jesus. An Ethiopian official reading it asked Philip whom the prophet meant, and Philip began with this very passage and told him the good news about Jesus. Peter quotes it too: by his stripes you are healed."
   ],
+  "heads": ["Pierced for our transgressions", "Philip and the Ethiopian"],
+  "verses": ["Isa 52:13", "Isa 53:3-5", "Acts 8:32-35"],
   "deeper": [
-    "Jewish readers have long understood the servant as the people of Israel, suffering among the nations. The reading was known in Origen's time, and since the Middle Ages, with the great commentator Rashi, it has been the main Jewish view. Isaiah itself calls Israel God's servant (Isa 49:3)."
+    "Jewish readers have long understood the servant as the people of Israel, suffering among the nations. The reading was known in Origen's time, and since the Middle Ages, with the great commentator Rashi, it has been the main Jewish view. Isaiah itself calls Israel God's servant (Isa 49:3).",
+    "At Isaiah 53:11 the Great Isaiah Scroll from Qumran and the Greek Septuagint both read that the servant will see light, a word missing from the traditional Hebrew text. The translation used here follows them."
   ],
   "quotes": [
     {
@@ -67,6 +70,11 @@
           "sources": ["wikipedia-isaiah-53"]
         }
       ]
+    },
+    {
+      "text": "At Isaiah 53:11 the Great Isaiah Scroll and the Septuagint agree in reading light, which the Masoretic Text lacks.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-isaiah-53", "wikipedia-great-isaiah-scroll"]
     }
   ],
   "tags": {

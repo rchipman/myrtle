@@ -1,0 +1,37 @@
+{
+  "id": "isaiah-chapter-33",
+  "book": "isaiah",
+  "chapter": 33,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What is called Zion's treasure?",
+      "choices": [
+        "Its gold",
+        "The fear of the LORD",
+        "The temple",
+        "Its walls"
+      ],
+      "answer": 1,
+      "explanation": "The fear of the LORD is Zion’s treasure",
+      "ref": "Isa 33:6"
+    },
+    {
+      "id": "q2",
+      "prompt": "Whom will the people's eyes see in his beauty?",
+      "choices": ["The King", "The priest", "The prophet", "The bride"],
+      "answer": 0,
+      "explanation": "Your eyes will see the King in His beauty",
+      "ref": "Isa 33:17"
+    },
+    {
+      "id": "q3",
+      "prompt": "What will no resident of Zion say?",
+      "choices": ["I am poor", "I am sick", "I am lost", "I am afraid"],
+      "answer": 1,
+      "explanation": "no resident of Zion will say, “I am sick.”",
+      "ref": "Isa 33:24"
+    }
+  ],
+  "status": "draft"
+}

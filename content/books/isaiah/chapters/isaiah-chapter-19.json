@@ -1,0 +1,47 @@
+{
+  "id": "isaiah-chapter-19",
+  "book": "isaiah",
+  "chapter": 19,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "On what does the LORD ride into Egypt?",
+      "choices": [
+        "A chariot of fire",
+        "A swift cloud",
+        "A white horse",
+        "The wings of the wind"
+      ],
+      "answer": 1,
+      "explanation": "the LORD rides on a swift cloud",
+      "ref": "Isa 19:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "What will happen to the waters of the Nile?",
+      "choices": [
+        "They will turn to blood",
+        "They will dry up",
+        "They will flood the land",
+        "They will freeze"
+      ],
+      "answer": 1,
+      "explanation": "The waters of the Nile will dry up",
+      "ref": "Isa 19:5"
+    },
+    {
+      "id": "q3",
+      "prompt": "Between which two lands will there be a highway?",
+      "choices": [
+        "Egypt and Assyria",
+        "Judah and Moab",
+        "Edom and Arabia",
+        "Tyre and Sidon"
+      ],
+      "answer": 0,
+      "explanation": "there will be a highway from Egypt to Assyria",
+      "ref": "Isa 19:23"
+    }
+  ],
+  "status": "draft"
+}

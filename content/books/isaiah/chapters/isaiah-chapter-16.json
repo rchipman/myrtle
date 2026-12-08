@@ -1,0 +1,42 @@
+{
+  "id": "isaiah-chapter-16",
+  "book": "isaiah",
+  "chapter": 16,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Where is Moab told to send tribute lambs?",
+      "choices": [
+        "To Babylon",
+        "To the mount of Daughter Zion",
+        "To Damascus",
+        "To Egypt"
+      ],
+      "answer": 1,
+      "explanation": "to the mount of Daughter Zion",
+      "ref": "Isa 16:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "Where will a throne be established in loving devotion?",
+      "choices": [
+        "In the tent of David",
+        "In the house of Saul",
+        "In the city of Moab",
+        "In the palace of Pharaoh"
+      ],
+      "answer": 0,
+      "explanation": "a throne will be established in the tent of David",
+      "ref": "Isa 16:5"
+    },
+    {
+      "id": "q3",
+      "prompt": "In how many years will Moab's splendor become an object of contempt?",
+      "choices": ["Seven", "Three", "Forty", "Seventy"],
+      "answer": 1,
+      "explanation": "In three years, as a hired worker counts the years",
+      "ref": "Isa 16:14"
+    }
+  ],
+  "status": "draft"
+}

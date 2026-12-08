@@ -1,0 +1,54 @@
+{
+  "id": "hezekiahs-fifteen-years-quiz",
+  "idea": "hezekiahs-fifteen-years",
+  "book": "isaiah",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "How many years did God add to Hezekiah's life?",
+      "choices": ["Fifteen", "Five", "Ten", "Forty"],
+      "answer": 0,
+      "explanation": "I will add fifteen years to your life",
+      "ref": "Isa 38:5",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What was the sign that God would keep his promise?",
+      "choices": [
+        "Rain from a clear sky",
+        "The shadow went back ten steps",
+        "Fire on the altar",
+        "A dove landed on the palace"
+      ],
+      "answer": 1,
+      "explanation": "So the sunlight went back the ten steps it had descended",
+      "ref": "Isa 38:8",
+      "page": 1
+    },
+    {
+      "id": "q3",
+      "prompt": "According to Hezekiah's song, who can thank God?",
+      "choices": [
+        "The dead in Sheol",
+        "Only the priests",
+        "The living",
+        "The kings of the earth"
+      ],
+      "answer": 2,
+      "explanation": "The living, only the living, can thank You",
+      "ref": "Isa 38:19",
+      "page": 2
+    },
+    {
+      "id": "q4",
+      "prompt": "Where did the envoys who saw Hezekiah's treasures come from?",
+      "choices": ["Egypt", "Assyria", "Tyre", "Babylon"],
+      "answer": 3,
+      "explanation": "from Babylon",
+      "ref": "Isa 39:3",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

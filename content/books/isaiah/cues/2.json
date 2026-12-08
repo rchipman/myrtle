@@ -1,0 +1,57 @@
+{
+  "cues": [
+    {
+      "at": "1",
+      "to": "name:isaiah"
+    },
+    {
+      "at": "2-4",
+      "to": "thing",
+      "title": "The same words in Micah",
+      "text": "Micah 4:1-3 gives almost the same promise of the mountain of the LORD and swords beaten into plowshares. Micah's key idea on it tells that story, so this one simply points there."
+    },
+    {
+      "at": "5-12",
+      "to": "god"
+    },
+    {
+      "at": "13-15",
+      "to": "name:lebanon"
+    },
+    {
+      "at": "16",
+      "to": "name:tarshish"
+    },
+    {
+      "at": "17-22",
+      "to": "god"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-4",
+      "title": "The mountain of the LORD",
+      "place": "jerusalem",
+      "notes": [
+        {
+          "at": "2",
+          "text": "The temple hill in Jerusalem is lower than the Mount of Olives beside it. Isaiah pictures it raised above every other mountain."
+        }
+      ]
+    },
+    {
+      "at": "5-22",
+      "title": "The day of the LORD",
+      "notes": [
+        {
+          "at": "13",
+          "text": "Cedars of Lebanon and oaks of Bashan were the tallest, finest trees people in Judah knew, pictures of pride."
+        },
+        {
+          "at": "16",
+          "text": "Ships of Tarshish were large trading ships built for long voyages across the sea."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "cues": [
+    {
+      "at": "1-5",
+      "to": "name:sela"
+    },
+    {
+      "at": "6-12",
+      "to": "name:heshbon"
+    },
+    {
+      "at": "13-14",
+      "to": "god"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-5",
+      "title": "Refugees at the fords",
+      "place": "moab",
+      "notes": [
+        {
+          "at": "2",
+          "text": "The Arnon gorge was Moab's northern border, a deep canyon running down to the Dead Sea."
+        }
+      ]
+    },
+    {
+      "at": "6-14",
+      "title": "Moab's pride",
+      "place": "moab",
+      "notes": [
+        {
+          "at": "7",
+          "text": "Raisin cakes were pressed dried grapes, a festive food. Kir-hareseth was Moab's fortress town, usually placed at Kerak in Jordan."
+        },
+        {
+          "at": "14",
+          "text": "A hired worker counts the years of his contract exactly, so three years means three years and no more."
+        }
+      ]
+    }
+  ]
+}

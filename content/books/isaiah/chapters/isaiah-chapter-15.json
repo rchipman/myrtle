@@ -1,0 +1,42 @@
+{
+  "id": "isaiah-chapter-15",
+  "book": "isaiah",
+  "chapter": 15,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "In how long were Ar and Kir in Moab destroyed?",
+      "choices": ["In a week", "In a night", "In a year", "In an hour"],
+      "answer": 1,
+      "explanation": "Ar in Moab is ruined, destroyed in a night!",
+      "ref": "Isa 15:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "What do the people of Moab do to their heads and beards?",
+      "choices": [
+        "Anoint them",
+        "Shave and cut them",
+        "Cover them with ash",
+        "Braid them"
+      ],
+      "answer": 1,
+      "explanation": "Every head is shaved, every beard is cut off.",
+      "ref": "Isa 15:2"
+    },
+    {
+      "id": "q3",
+      "prompt": "Over what brook do the people carry their wealth?",
+      "choices": [
+        "The Brook of the Willows",
+        "The Kidron",
+        "The Jabbok",
+        "The Brook Cherith"
+      ],
+      "answer": 0,
+      "explanation": "over the Brook of the Willows",
+      "ref": "Isa 15:7"
+    }
+  ],
+  "status": "draft"
+}

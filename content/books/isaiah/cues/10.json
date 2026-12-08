@@ -1,0 +1,68 @@
+{
+  "cues": [
+    {
+      "at": "1-4",
+      "to": "god"
+    },
+    {
+      "at": "5-19",
+      "to": "name:assyria"
+    },
+    {
+      "at": "20-27",
+      "to": "thing",
+      "title": "A remnant will return",
+      "text": "These verses spell out the name of Isaiah's son Shear-jashub. Paul quotes verse 22 in Romans 9:27 about a remnant of Israel."
+    },
+    {
+      "at": "28-32",
+      "to": "event:march-on-jerusalem"
+    },
+    {
+      "at": "33-34",
+      "to": "god"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-4",
+      "title": "Unjust laws",
+      "place": "jerusalem",
+      "notes": []
+    },
+    {
+      "at": "5-19",
+      "title": "The rod of God's anger",
+      "notes": [
+        {
+          "at": "9",
+          "text": "Calno, Carchemish, Hamath and Arpad were cities in Syria that Assyria had already conquered, listed like trophies."
+        }
+      ]
+    },
+    {
+      "at": "20-27",
+      "title": "A remnant",
+      "notes": [
+        {
+          "at": "26",
+          "text": "The rock of Oreb was where Gideon's men killed a Midianite prince (Judges 7:25)."
+        }
+      ]
+    },
+    {
+      "at": "28-34",
+      "title": "The enemy at the gates",
+      "notes": [
+        {
+          "at": "28",
+          "text": "Aiath, Migron, Michmash and Geba lie a day's march north of Jerusalem. The list moves closer with every name."
+        },
+        {
+          "at": "32",
+          "text": "Nob was close enough to Jerusalem to see the city across the valley."
+        }
+      ]
+    }
+  ]
+}

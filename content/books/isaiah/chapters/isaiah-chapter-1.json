@@ -1,0 +1,47 @@
+{
+  "id": "isaiah-chapter-1",
+  "book": "isaiah",
+  "chapter": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Which two animals know their owner and master, unlike Israel?",
+      "choices": [
+        "The horse and the camel",
+        "The ox and the donkey",
+        "The sheep and the goat",
+        "The lion and the bear"
+      ],
+      "answer": 1,
+      "explanation": "The ox knows its owner, and the donkey its master’s manger",
+      "ref": "Isa 1:3"
+    },
+    {
+      "id": "q2",
+      "prompt": "What will sins like scarlet become, if the people turn back?",
+      "choices": [
+        "As white as snow",
+        "As dark as night",
+        "As light as a feather",
+        "As clear as water"
+      ],
+      "answer": 0,
+      "explanation": "Though your sins are like scarlet, they will be as white as snow",
+      "ref": "Isa 1:18"
+    },
+    {
+      "id": "q3",
+      "prompt": "What does Isaiah call the rulers of Jerusalem?",
+      "choices": [
+        "Shepherds of Israel",
+        "Rulers of Sodom",
+        "Princes of Egypt",
+        "Sons of Jacob"
+      ],
+      "answer": 1,
+      "explanation": "you rulers of Sodom",
+      "ref": "Isa 1:10"
+    }
+  ],
+  "status": "draft"
+}

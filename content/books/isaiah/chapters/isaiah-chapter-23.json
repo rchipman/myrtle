@@ -1,0 +1,47 @@
+{
+  "id": "isaiah-chapter-23",
+  "book": "isaiah",
+  "chapter": 23,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Which ships are told to wail for Tyre?",
+      "choices": [
+        "The ships of Tarshish",
+        "The ships of Egypt",
+        "The ships of Ophir",
+        "The ships of Kittim"
+      ],
+      "answer": 0,
+      "explanation": "Wail, O ships of Tarshish",
+      "ref": "Isa 23:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "For how long will Tyre be forgotten?",
+      "choices": [
+        "Seven years",
+        "Forty years",
+        "Seventy years",
+        "A hundred years"
+      ],
+      "answer": 2,
+      "explanation": "Tyre will be forgotten for seventy years",
+      "ref": "Isa 23:15"
+    },
+    {
+      "id": "q3",
+      "prompt": "To whom will Tyre's profits be set apart in the end?",
+      "choices": [
+        "To the king of Babylon",
+        "To the LORD",
+        "To the merchants of Sidon",
+        "To the gods of the sea"
+      ],
+      "answer": 1,
+      "explanation": "her profits and wages will be set apart to the LORD",
+      "ref": "Isa 23:18"
+    }
+  ],
+  "status": "draft"
+}

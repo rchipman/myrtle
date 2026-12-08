@@ -1,0 +1,42 @@
+{
+  "id": "isaiah-chapter-51",
+  "book": "isaiah",
+  "chapter": 51,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "To whom are the people told to look as the rock they were cut from?",
+      "choices": [
+        "Moses and Miriam",
+        "Abraham and Sarah",
+        "David and Bathsheba",
+        "Noah and his wife"
+      ],
+      "answer": 1,
+      "explanation": "Look to Abraham your father, and to Sarah who gave you birth",
+      "ref": "Isa 51:2"
+    },
+    {
+      "id": "q2",
+      "prompt": "What will God make Zion's wilderness like?",
+      "choices": ["A fortress", "Eden", "Babylon", "A sea"],
+      "answer": 1,
+      "explanation": "He will make her wilderness like Eden",
+      "ref": "Isa 51:3"
+    },
+    {
+      "id": "q3",
+      "prompt": "What has God removed from Jerusalem's hand?",
+      "choices": [
+        "The sword",
+        "The cup of staggering",
+        "The scepter",
+        "The key"
+      ],
+      "answer": 1,
+      "explanation": "I have removed from your hand the cup of staggering",
+      "ref": "Isa 51:22"
+    }
+  ],
+  "status": "draft"
+}
