@@ -1,0 +1,81 @@
+{
+  "book": "amos",
+  "chapter": 8,
+  "quotes": [
+    {
+      "id": "q1",
+      "from": [2, 0],
+      "to": [2, 24],
+      "text": "“Amos, what do you see?”",
+      "checked": true,
+      "who": "lord"
+    },
+    {
+      "id": "q2",
+      "from": [2, 35],
+      "to": [2, 62],
+      "text": "“A basket of summer fruit,”",
+      "checked": true,
+      "who": "amos"
+    },
+    {
+      "id": "q3",
+      "from": [2, 98],
+      "to": [2, 167],
+      "text": "“The end has come for My people Israel; I will no longer spare them.”",
+      "checked": true,
+      "who": "lord"
+    },
+    {
+      "id": "q4",
+      "from": [3, 0],
+      "to": [3, 14],
+      "text": "“In that day,”",
+      "checked": true,
+      "who": "lord"
+    },
+    {
+      "id": "q5",
+      "from": [3, 38],
+      "to": [3, 141],
+      "text": "“the songs of the temple will turn to wailing. Many will be the corpses, strewn in silence everywhere!”",
+      "checked": true,
+      "who": "lord"
+    },
+    {
+      "id": "q6",
+      "from": [5, 8],
+      "to": [6, 108],
+      "text": "“When will the New Moon be over, that we may sell grain? When will the Sabbath end, that we may market wheat? Let us reduce the ephah and increase the shekel; let us cheat with dishonest scales. Let us buy the poor with silver and the needy for a pair of sandals, selling even the chaff with the wheat!”",
+      "checked": true,
+      "label": "the merchants",
+      "note": "Those who trample the needy (verse 4)."
+    },
+    {
+      "id": "q7",
+      "from": [7, 42],
+      "to": [14, 170],
+      "text": "“I will never forget any of their deeds. Will not the land quake for this, and all its dwellers mourn? All of it will swell like the Nile; it will surge and then subside like the Nile in Egypt. And in that day, declares the Lord GOD, I will make the sun go down at noon, and I will darken the earth in the daytime. I will turn your feasts into mourning and all your songs into lamentation. I will cause everyone to wear sackcloth and every head to be shaved. I will make it like a time of mourning for an only son, and its outcome like a bitter day. Behold, the days are coming, declares the Lord GOD, when I will send a famine on the land—not a famine of bread or a thirst for water, but a famine of hearing the words of the LORD. People will stagger from sea to sea and roam from north to east, seeking the word of the LORD, but they will not find it. In that day the lovely young women—the young men as well—will faint from thirst. Those who swear by the guilt of Samaria and say, ‘As surely as your god lives, O Dan,’ or, ‘As surely as the way of Beersheba lives’—they will fall, never to rise again.”",
+      "checked": true,
+      "who": "lord"
+    },
+    {
+      "id": "q8",
+      "from": [14, 49],
+      "to": [14, 86],
+      "text": "‘As surely as your god lives, O Dan,’",
+      "checked": true,
+      "within": "q7",
+      "label": "those who swear by Samaria's guilt"
+    },
+    {
+      "id": "q9",
+      "from": [14, 91],
+      "to": [14, 132],
+      "text": "‘As surely as the way of Beersheba lives’",
+      "checked": true,
+      "within": "q7",
+      "label": "those who swear by Samaria's guilt"
+    }
+  ]
+}

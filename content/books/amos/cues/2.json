@@ -1,0 +1,55 @@
+{
+  "cues": [
+    {
+      "at": "1-3",
+      "to": "event:oracle-against-moab"
+    },
+    {
+      "at": "4-5",
+      "to": "event:oracle-against-judah"
+    },
+    {
+      "at": "6-8",
+      "to": "idea:for-three-transgressions"
+    },
+    {
+      "at": "11-12",
+      "to": "word:nazirite"
+    },
+    {
+      "at": "13-16",
+      "to": "thing",
+      "title": "A cart full of grain",
+      "text": "A cart piled high with sheaves is so heavy it crushes whatever is under its wheels. God will press down on Israel like that."
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-5",
+      "title": "Moab and Judah",
+      "place": "moab",
+      "notes": [
+        {
+          "at": "4",
+          "text": "Judah is the only nation so far judged for breaking the Law of the LORD. The others are judged for cruelty."
+        }
+      ]
+    },
+    {
+      "at": "6-16",
+      "title": "Last of all, Israel",
+      "place": "samaria",
+      "cast": ["amos"],
+      "notes": [
+        {
+          "at": "8",
+          "text": "Garments taken in pledge were supposed to be given back by nightfall so the poor could sleep in them (Exodus 22:26)."
+        },
+        {
+          "at": "12",
+          "text": "Nazirites made a vow not to drink wine. Pressing wine on them made them break their vow."
+        }
+      ]
+    }
+  ]
+}

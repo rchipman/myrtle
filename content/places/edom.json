@@ -1,0 +1,49 @@
+{
+  "kind": "place",
+  "id": "edom",
+  "name": "Edom",
+  "say": {
+    "respell": "EE-dum"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "אֱדוֹם",
+    "translit": "ʾEdom"
+  },
+  "aliases": ["Idumea"],
+  "placeholder": "place-israel",
+  "summary": "A kingdom south and east of the Dead Sea, whose people the Bible traces to Esau. Its capital was Bozrah.",
+  "claims": [
+    {
+      "text": "Amos condemns Edom for pursuing his brother with the sword.",
+      "certainty": "scripture",
+      "refs": ["Amos 1:11"]
+    },
+    {
+      "text": "Esau, that is, Edom, settled in the area of Mount Seir.",
+      "certainty": "scripture",
+      "refs": ["Gen 36:8"]
+    },
+    {
+      "text": "Edom flourished from the 13th to the 8th century BC and was later destroyed by the Babylonians in the 6th century BC.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-edom"]
+    },
+    {
+      "text": "Its ancient capital Bozrah is today Busaira in Jordan.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-edom"]
+    }
+  ],
+  "tags": {
+    "passages": ["Gen 36:1-43", "Amos 1:11-12", "Amos 9:12"],
+    "people": ["amos"]
+  },
+  "location": {
+    "lat": 30.734691,
+    "lon": 35.60625,
+    "confidence": "uncertain",
+    "sources": ["openbible-geocoding"]
+  },
+  "status": "draft"
+}

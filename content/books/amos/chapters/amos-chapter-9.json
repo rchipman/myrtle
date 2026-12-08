@@ -1,0 +1,37 @@
+{
+  "id": "amos-chapter-9",
+  "book": "amos",
+  "chapter": 9,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Where does Amos say some might try to hide from God?",
+      "choices": [
+        "Atop Carmel",
+        "In Egypt",
+        "In the temple",
+        "Under the altar"
+      ],
+      "answer": 0,
+      "explanation": "Though they hide themselves atop Carmel, there I will track them and seize them",
+      "ref": "Amos 9:3"
+    },
+    {
+      "id": "q2",
+      "prompt": "From where did God bring the Philistines?",
+      "choices": ["Egypt", "Caphtor", "Kir", "Tyre"],
+      "answer": 1,
+      "explanation": "the Philistines from Caphtor",
+      "ref": "Amos 9:7"
+    },
+    {
+      "id": "q3",
+      "prompt": "Whom will the plowman overtake?",
+      "choices": ["The shepherd", "The merchant", "The reaper", "The soldier"],
+      "answer": 2,
+      "explanation": "when the plowman will overtake the reaper",
+      "ref": "Amos 9:13"
+    }
+  ],
+  "status": "draft"
+}

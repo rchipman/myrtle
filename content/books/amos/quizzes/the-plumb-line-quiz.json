@@ -1,0 +1,59 @@
+{
+  "id": "the-plumb-line-quiz",
+  "idea": "the-plumb-line",
+  "book": "amos",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What did Amos see in the first vision?",
+      "choices": [
+        "Swarms of locusts",
+        "A plumb line",
+        "A basket of fruit",
+        "A burning bush"
+      ],
+      "answer": 0,
+      "explanation": "He was preparing swarms of locusts",
+      "ref": "Amos 7:1",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What did Amos pray after the locusts?",
+      "choices": [
+        "Send me instead",
+        "Lord GOD, please forgive!",
+        "Remember Your covenant",
+        "Let the king repent"
+      ],
+      "answer": 1,
+      "explanation": "Lord GOD, please forgive! How will Jacob survive, since he is so small?",
+      "ref": "Amos 7:2",
+      "page": 1
+    },
+    {
+      "id": "q3",
+      "prompt": "What did the second vision show?",
+      "choices": [
+        "A flood",
+        "An army from the north",
+        "Judgment by fire",
+        "A falling star"
+      ],
+      "answer": 2,
+      "explanation": "The Lord GOD was calling for judgment by fire.",
+      "ref": "Amos 7:4",
+      "page": 2
+    },
+    {
+      "id": "q4",
+      "prompt": "What was in the Lord's hand in the third vision?",
+      "choices": ["A sword", "A measuring reed", "A scroll", "A plumb line"],
+      "answer": 3,
+      "explanation": "Behold, the Lord was standing by a wall true to plumb, with a plumb line in His hand.",
+      "ref": "Amos 7:7",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

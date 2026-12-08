@@ -1,0 +1,49 @@
+{
+  "kind": "person",
+  "id": "amos",
+  "name": "Amos",
+  "say": {
+    "respell": "AY-mus"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "עָמוֹס",
+    "translit": "ʿAmos"
+  },
+  "aliases": [],
+  "placeholder": "man",
+  "summary": "A shepherd and fig grower from Tekoa in Judah who was sent north to preach to Israel in the days of Jeroboam II. His book is the third of the twelve Minor Prophets.",
+  "claims": [
+    {
+      "text": "Amos was among the sheepherders of Tekoa and saw his visions two years before the earthquake.",
+      "certainty": "scripture",
+      "refs": ["Amos 1:1"]
+    },
+    {
+      "text": "He told Amaziah he was a herdsman and a tender of sycamore-fig trees, and that the LORD took him from following the flock.",
+      "certainty": "scripture",
+      "refs": ["Amos 7:14-15"]
+    },
+    {
+      "text": "Amaziah the priest of Bethel told him to go back to Judah and never prophesy at Bethel again.",
+      "certainty": "scripture",
+      "refs": ["Amos 7:12-13"]
+    },
+    {
+      "text": "Amos was active about 760 to 755 BC, in the reigns of Jeroboam II and Uzziah.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-amos-prophet", "wikipedia-book-of-amos"]
+    },
+    {
+      "text": "The Lives of the Prophets, a later writing outside the Bible, says Amos was killed by the son of Amaziah and buried in his home town.",
+      "certainty": "tradition",
+      "sources": ["wikipedia-amos-prophet", "wikipedia-lives-of-the-prophets"]
+    }
+  ],
+  "tags": {
+    "passages": ["Amos 1:1", "Amos 7:10-17"],
+    "people": ["jeroboam-ii", "uzziah", "amaziah-amos-7-10"],
+    "places": ["tekoa", "bethel", "samaria"]
+  },
+  "status": "draft"
+}

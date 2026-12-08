@@ -1,0 +1,44 @@
+{
+  "kind": "place",
+  "id": "ammon",
+  "name": "Ammon",
+  "say": {
+    "respell": "AM-un"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "עַמּוֹן",
+    "translit": "ʿAmmon"
+  },
+  "aliases": ["Rabbah"],
+  "placeholder": "place-israel",
+  "summary": "A kingdom east of the Jordan River. Its chief city, Rabbah, lies under Amman, the capital of Jordan today.",
+  "claims": [
+    {
+      "text": "Amos condemns the Ammonites for ripping open the pregnant women of Gilead to enlarge their land.",
+      "certainty": "scripture",
+      "refs": ["Amos 1:13"]
+    },
+    {
+      "text": "Fire will be kindled in the walls of Rabbah.",
+      "certainty": "scripture",
+      "refs": ["Amos 1:14"]
+    },
+    {
+      "text": "Ammon lay between the Arnon and Jabbok valleys, and its chief city was Rabbah, the site of modern Amman.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-ammon"]
+    }
+  ],
+  "tags": {
+    "passages": ["Amos 1:13-15", "2Sam 12:26-31"],
+    "people": ["amos", "david"]
+  },
+  "location": {
+    "lat": 31.9547,
+    "lon": 35.9343,
+    "confidence": "certain",
+    "sources": ["openbible-geocoding"]
+  },
+  "status": "draft"
+}

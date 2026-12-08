@@ -1,0 +1,31 @@
+{
+  "id": "the-ivories-of-samaria",
+  "title": "Samaria's palace was full of carved ivory",
+  "claim": {
+    "text": "Digging in the royal palace at Samaria, archaeologists found about 500 pieces of carved ivory, showing animals, plants, creatures from old stories and the gods of other nations. Amos warns the rich who lie on beds inlaid with ivory, and 1 Kings mentions the ivory palace Ahab built. Some link these finds with those verses.",
+    "certainty": "consensus",
+    "sources": ["wikipedia-samaria-ancient-city"]
+  },
+  "tags": {
+    "passages": ["Amos 6:4", "Amos 3:15", "1Kgs 22:39"],
+    "people": ["amos", "ahab"],
+    "places": ["samaria"],
+    "time": {
+      "from": -900,
+      "to": -700,
+      "certainty": "consensus",
+      "sources": ["wikipedia-samaria-ancient-city"],
+      "note": "Museum labels date the ivories to the 800s and 700s BC."
+    }
+  },
+  "image": {
+    "src": "/art/facts/samaria-ivory-lotus.webp",
+    "alt": "A long, cracked strip of pale carved ivory with a row of pointed lotus buds and open flowers.",
+    "title": "Ivory chain of lotus buds and blossoms from Samaria, 9th to 8th century BC, Harvard Semitic Museum",
+    "credit": "Public domain (photo: Daderot)",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Decorative_chain_of_lotus_buds_and_blossoms,_Samaria,_9th-8th_century_BC,_ivory_-_Harvard_Semitic_Museum_-_Cambridge,_MA_-_DSC06034.jpg",
+    "status": "draft"
+  },
+  "from": "/read/amos/at-ease-in-zion",
+  "status": "draft"
+}

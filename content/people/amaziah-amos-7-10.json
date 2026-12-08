@@ -1,0 +1,44 @@
+{
+  "kind": "person",
+  "id": "amaziah-amos-7-10",
+  "name": "Amaziah",
+  "say": {
+    "respell": "am-uh-ZYE-uh"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "אֲמַצְיָהוּ",
+    "translit": "ʾAmatsyahu"
+  },
+  "aliases": [],
+  "placeholder": "man",
+  "summary": "The priest of Bethel who reported Amos to King Jeroboam II and ordered him to go back to Judah. Not the same man as Amaziah king of Judah.",
+  "claims": [
+    {
+      "text": "Amaziah sent word to Jeroboam that Amos had conspired against him.",
+      "certainty": "scripture",
+      "refs": ["Amos 7:10"]
+    },
+    {
+      "text": "He told Amos to flee to Judah and never prophesy at Bethel again, because it was the king's sanctuary.",
+      "certainty": "scripture",
+      "refs": ["Amos 7:12-13"]
+    },
+    {
+      "text": "Amos answered with a word of judgment on Amaziah and his family.",
+      "certainty": "scripture",
+      "refs": ["Amos 7:16-17"]
+    },
+    {
+      "text": "The Lives of the Prophets says Amaziah tortured Amos and that his son later killed him. This story is found only in that later writing.",
+      "certainty": "tradition",
+      "sources": ["wikipedia-lives-of-the-prophets", "wikipedia-amos-prophet"]
+    }
+  ],
+  "tags": {
+    "passages": ["Amos 7:10-17"],
+    "people": ["amos", "jeroboam-ii"],
+    "places": ["bethel"]
+  },
+  "status": "draft"
+}

@@ -1,0 +1,80 @@
+{
+  "book": "amos",
+  "chapter": 6,
+  "quotes": [
+    {
+      "id": "q1",
+      "from": [8, 76],
+      "to": [8, 176],
+      "text": "“I abhor Jacob’s pride and detest his citadels, so I will deliver up the city and everything in it.”",
+      "checked": true,
+      "who": "lord"
+    },
+    {
+      "id": "q2",
+      "from": [10, 121],
+      "to": [10, 147],
+      "text": "“Is anyone else with you?”",
+      "checked": true,
+      "label": "the relative"
+    },
+    {
+      "id": "q3",
+      "from": [10, 148],
+      "to": [10, 155],
+      "text": "“None,”",
+      "checked": true,
+      "label": "the one inside"
+    },
+    {
+      "id": "q4",
+      "from": [10, 181],
+      "to": [10, 191],
+      "text": "“Silence,”",
+      "checked": true,
+      "label": "the relative"
+    },
+    {
+      "id": "q5",
+      "from": [10, 218],
+      "to": [10, 265],
+      "text": "“for the name of the LORD must not be invoked.”",
+      "checked": true,
+      "label": "the relative"
+    },
+    {
+      "id": "q6",
+      "from": [11, 30],
+      "to": [11, 105],
+      "text": "“The great house will be smashed to pieces, and the small house to rubble.”",
+      "checked": true,
+      "who": "lord"
+    },
+    {
+      "id": "q7",
+      "from": [12, 0],
+      "to": [14, 69],
+      "text": "“Do horses gallop on the cliffs? Does one plow the sea with oxen? But you have turned justice into poison and the fruit of righteousness into wormwood— you who rejoice in Lo-debar and say, ‘Did we not take Karnaim by our own strength?’ For behold, I will raise up a nation against you, O house of Israel,”",
+      "checked": true,
+      "who": "lord"
+    },
+    {
+      "id": "q8",
+      "from": [13, 37],
+      "to": [13, 83],
+      "text": "‘Did we not take Karnaim by our own strength?’",
+      "checked": true,
+      "within": "q7",
+      "label": "the people of Israel",
+      "note": "Their boast, as the LORD quotes it."
+    },
+    {
+      "id": "q9",
+      "from": [14, 107],
+      "to": [14, 179],
+      "text": "“and they will oppress you from Lebo-hamath to the Brook of the Arabah.”",
+      "checked": true,
+      "who": "lord"
+    }
+  ]
+}

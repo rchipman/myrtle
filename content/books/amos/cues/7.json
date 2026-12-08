@@ -1,0 +1,53 @@
+{
+  "cues": [
+    {
+      "at": "1-6",
+      "to": "idea:the-plumb-line"
+    },
+    {
+      "at": "7-9",
+      "to": "word:plumb-line"
+    },
+    {
+      "at": "10-13",
+      "to": "event:amaziah-sends-amos-away"
+    },
+    {
+      "at": "14-17",
+      "to": "idea:i-am-not-a-prophet"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-9",
+      "title": "Three visions",
+      "cast": ["amos"],
+      "notes": [
+        {
+          "at": "1",
+          "text": "The late crop grew after the spring rains. If locusts ate it, there would be nothing left until the next year."
+        },
+        {
+          "at": "9",
+          "text": "Isaac here stands for the people of Israel, the way Jacob often does. Amaziah uses the same name in verse 16."
+        }
+      ]
+    },
+    {
+      "at": "10-17",
+      "title": "Amos at Bethel",
+      "place": "bethel",
+      "cast": ["amos", "amaziah-amos-7-10", "jeroboam-2kgs-13-13"],
+      "notes": [
+        {
+          "at": "13",
+          "text": "Bethel was the royal shrine of the northern kingdom, where Jeroboam I set up a golden calf."
+        },
+        {
+          "at": "14",
+          "text": "Sycamore figs grow best in warm lowlands. Some readers think Amos also worked away from the hills of Tekoa."
+        }
+      ]
+    }
+  ]
+}

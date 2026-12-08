@@ -1,0 +1,42 @@
+{
+  "id": "amos-chapter-4",
+  "book": "amos",
+  "chapter": 4,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "How often did God mockingly tell Israel to bring their tithes?",
+      "choices": [
+        "Every year",
+        "Every three days",
+        "Every Sabbath",
+        "Every new moon"
+      ],
+      "answer": 1,
+      "explanation": "your tithes every three days.",
+      "ref": "Amos 4:4"
+    },
+    {
+      "id": "q2",
+      "prompt": "What did the locust devour?",
+      "choices": [
+        "Wheat and barley",
+        "Grapes and dates",
+        "Fig and olive trees",
+        "Grass and flowers"
+      ],
+      "answer": 2,
+      "explanation": "the locust devoured your fig and olive trees",
+      "ref": "Amos 4:9"
+    },
+    {
+      "id": "q3",
+      "prompt": "Some in Israel were like what, snatched from a blaze?",
+      "choices": ["A lamb", "A scroll", "A bird", "A firebrand"],
+      "answer": 3,
+      "explanation": "you were like a firebrand snatched from a blaze",
+      "ref": "Amos 4:11"
+    }
+  ],
+  "status": "draft"
+}

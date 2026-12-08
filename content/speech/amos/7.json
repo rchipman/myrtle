@@ -1,0 +1,140 @@
+{
+  "book": "amos",
+  "chapter": 7,
+  "quotes": [
+    {
+      "id": "q1",
+      "from": [2, 70],
+      "to": [2, 143],
+      "text": "“Lord GOD, please forgive! How will Jacob survive, since he is so small?”",
+      "checked": true,
+      "who": "amos"
+    },
+    {
+      "id": "q2",
+      "from": [3, 37],
+      "to": [3, 58],
+      "text": "“It will not happen,”",
+      "checked": true,
+      "who": "lord"
+    },
+    {
+      "id": "q3",
+      "from": [5, 13],
+      "to": [5, 83],
+      "text": "“Lord GOD, please stop! How will Jacob survive, since he is so small?”",
+      "checked": true,
+      "who": "amos"
+    },
+    {
+      "id": "q4",
+      "from": [6, 37],
+      "to": [6, 65],
+      "text": "“It will not happen either,”",
+      "checked": true,
+      "who": "lord"
+    },
+    {
+      "id": "q5",
+      "from": [8, 0],
+      "to": [8, 24],
+      "text": "“Amos, what do you see?”",
+      "checked": true,
+      "who": "lord"
+    },
+    {
+      "id": "q6",
+      "from": [8, 41],
+      "to": [8, 56],
+      "text": "“A plumb line,”",
+      "checked": true,
+      "who": "amos"
+    },
+    {
+      "id": "q7",
+      "from": [8, 68],
+      "to": [8, 77],
+      "text": "“Behold,”",
+      "checked": true,
+      "who": "lord"
+    },
+    {
+      "id": "q8",
+      "from": [8, 93],
+      "to": [9, 157],
+      "text": "“I am setting a plumb line among My people Israel; I will no longer spare them: The high places of Isaac will be deserted, and the sanctuaries of Israel will be laid waste; and I will rise up against the house of Jeroboam with My sword.”",
+      "checked": true,
+      "who": "lord"
+    },
+    {
+      "id": "q9",
+      "from": [10, 80],
+      "to": [11, 130],
+      "text": "“Amos has conspired against you in the midst of the house of Israel. The land cannot bear all his words, for this is what Amos has said: ‘Jeroboam will die by the sword, and Israel will surely go into exile, away from their homeland.’”",
+      "checked": true,
+      "who": "amaziah-amos-7-10"
+    },
+    {
+      "id": "q10",
+      "from": [11, 32],
+      "to": [11, 129],
+      "text": "‘Jeroboam will die by the sword, and Israel will surely go into exile, away from their homeland.’",
+      "checked": true,
+      "within": "q9",
+      "who": "amos",
+      "note": "Amaziah reports what Amos said."
+    },
+    {
+      "id": "q11",
+      "from": [12, 26],
+      "to": [13, 107],
+      "text": "“Go away, you seer! Flee to the land of Judah; earn your bread there and do your prophesying there. But never prophesy at Bethel again, because it is the sanctuary of the king and the temple of the kingdom.”",
+      "checked": true,
+      "who": "amaziah-amos-7-10"
+    },
+    {
+      "id": "q12",
+      "from": [14, 0],
+      "to": [14, 22],
+      "text": "“I was not a prophet,”",
+      "checked": true,
+      "who": "amos"
+    },
+    {
+      "id": "q13",
+      "from": [14, 37],
+      "to": [17, 292],
+      "text": "“nor was I the son of a prophet; rather, I was a herdsman and a tender of sycamore-fig trees. But the LORD took me from following the flock and said to me, ‘Go, prophesy to My people Israel.’ Now, therefore, hear the word of the LORD. You say: ‘Do not prophesy against Israel; do not preach against the house of Isaac.’ Therefore this is what the LORD says: ‘Your wife will become a prostitute in the city, and your sons and daughters will fall by the sword. Your land will be divided by a measuring line, and you yourself will die on pagan soil. And Israel will surely go into exile, away from their homeland.’”",
+      "checked": true,
+      "who": "amos"
+    },
+    {
+      "id": "q14",
+      "from": [15, 62],
+      "to": [15, 97],
+      "text": "‘Go, prophesy to My people Israel.’",
+      "checked": true,
+      "within": "q13",
+      "who": "lord"
+    },
+    {
+      "id": "q15",
+      "from": [16, 52],
+      "to": [16, 127],
+      "text": "‘Do not prophesy against Israel; do not preach against the house of Isaac.’",
+      "checked": true,
+      "within": "q13",
+      "who": "amaziah-amos-7-10",
+      "note": "Amos quotes Amaziah's own order back to him."
+    },
+    {
+      "id": "q16",
+      "from": [17, 38],
+      "to": [17, 291],
+      "text": "‘Your wife will become a prostitute in the city, and your sons and daughters will fall by the sword. Your land will be divided by a measuring line, and you yourself will die on pagan soil. And Israel will surely go into exile, away from their homeland.’",
+      "checked": true,
+      "within": "q13",
+      "who": "lord"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "cues": [
+    {
+      "at": "1-2",
+      "to": "idea:prepare-to-meet-your-god"
+    },
+    {
+      "at": "3-8",
+      "to": "word:prophet"
+    },
+    {
+      "at": "9-12",
+      "to": "name:samaria"
+    },
+    {
+      "at": "13-15",
+      "to": "word:horns-of-the-altar"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-8",
+      "title": "The lion has roared",
+      "place": "samaria",
+      "cast": ["amos"],
+      "notes": [
+        {
+          "at": "3",
+          "text": "Each question has an obvious answer. Amos is building up to his point: when God speaks, a prophet must speak too."
+        }
+      ]
+    },
+    {
+      "at": "9-15",
+      "title": "Ivory houses will fall",
+      "place": "samaria",
+      "notes": [
+        {
+          "at": "12",
+          "text": "A shepherd who lost a sheep to a lion brought back a leg or an ear to show the owner it was really killed (Exodus 22:13)."
+        },
+        {
+          "at": "15",
+          "text": "Rich families had a house for winter and another for summer. Many ivory pieces have been dug up at Samaria."
+        }
+      ]
+    }
+  ]
+}

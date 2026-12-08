@@ -1,0 +1,54 @@
+{
+  "id": "at-ease-in-zion-quiz",
+  "idea": "at-ease-in-zion",
+  "book": "amos",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "To whom does Amos say woe in chapter 6?",
+      "choices": [
+        "Those at ease in Zion",
+        "The priests of Bethel",
+        "The kings of Edom",
+        "The poor of the land"
+      ],
+      "answer": 0,
+      "explanation": "Woe to those at ease in Zion and those secure on Mount Samaria",
+      "ref": "Amos 6:1",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What were their beds inlaid with?",
+      "choices": ["Gold", "Ivory", "Cedar", "Bronze"],
+      "answer": 1,
+      "explanation": "You lie on beds inlaid with ivory, and lounge upon your couches.",
+      "ref": "Amos 6:4",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "What did the feasting leaders fail to grieve over?",
+      "choices": [
+        "The death of the king",
+        "The fall of Gath",
+        "The ruin of Joseph",
+        "The loss of the harvest"
+      ],
+      "answer": 2,
+      "explanation": "but you fail to grieve over the ruin of Joseph.",
+      "ref": "Amos 6:6",
+      "page": 2
+    },
+    {
+      "id": "q4",
+      "prompt": "Finish the question: Does one plow the sea with ...?",
+      "choices": ["Horses", "Ships", "Camels", "Oxen"],
+      "answer": 3,
+      "explanation": "Does one plow the sea with oxen?",
+      "ref": "Amos 6:12",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

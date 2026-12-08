@@ -1,0 +1,52 @@
+{
+  "cues": [
+    {
+      "at": "1-3",
+      "to": "idea:a-basket-of-summer-fruit"
+    },
+    {
+      "at": "5",
+      "to": "word:new-moon"
+    },
+    {
+      "at": "5-6",
+      "to": "word:ephah"
+    },
+    {
+      "at": "7-10",
+      "to": "word:sackcloth"
+    },
+    {
+      "at": "11-14",
+      "to": "name:dan"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-3",
+      "title": "Summer fruit",
+      "cast": ["amos"],
+      "notes": [
+        {
+          "at": "2",
+          "text": "Summer fruit, qayits, sounds like end, qets. The pun only works in Hebrew."
+        }
+      ]
+    },
+    {
+      "at": "4-14",
+      "title": "Cheating the poor",
+      "place": "samaria",
+      "notes": [
+        {
+          "at": "5",
+          "text": "Traders could not sell on the Sabbath or the New Moon, so they waited impatiently for the holy days to end."
+        },
+        {
+          "at": "14",
+          "text": "Dan and Beersheba were at the far north and far south of the land, each with its own shrine."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "amos-chapter-2",
+  "book": "amos",
+  "chapter": 2,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What did Moab burn to lime?",
+      "choices": [
+        "The gates of Gaza",
+        "The altar at Bethel",
+        "The fields of Gilead",
+        "The bones of Edom's king"
+      ],
+      "answer": 3,
+      "explanation": "because he burned to lime the bones of Edom's king.",
+      "ref": "Amos 2:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "Why was Judah judged?",
+      "choices": [
+        "They rejected the Law of the LORD",
+        "They sold captives to Edom",
+        "They burned Rabbah",
+        "They attacked Damascus"
+      ],
+      "answer": 0,
+      "explanation": "because they reject the Law of the LORD and fail to keep His statutes",
+      "ref": "Amos 2:4"
+    },
+    {
+      "id": "q3",
+      "prompt": "How tall were the Amorites, according to God?",
+      "choices": [
+        "Like the mountains",
+        "Like the cedars",
+        "Like towers",
+        "Like giants of Gath"
+      ],
+      "answer": 1,
+      "explanation": "though his height was like that of the cedars",
+      "ref": "Amos 2:9"
+    }
+  ],
+  "status": "draft"
+}

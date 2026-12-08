@@ -1,0 +1,47 @@
+{
+  "cues": [
+    {
+      "at": "1-3",
+      "to": "event:cows-of-bashan"
+    },
+    {
+      "at": "4-5",
+      "to": "word:tithe"
+    },
+    {
+      "at": "6-11",
+      "to": "idea:prepare-to-meet-your-god"
+    },
+    {
+      "at": "12-13",
+      "to": "thing",
+      "title": "A hymn of power",
+      "text": "Verse 13 sounds like part of a hymn: the LORD forms mountains and turns dawn to darkness. Similar lines come again in chapters 5 and 9."
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-5",
+      "title": "Cows of Bashan",
+      "place": "samaria",
+      "cast": ["amos"],
+      "notes": [
+        {
+          "at": "4",
+          "text": "Bethel and Gilgal were famous shrines. Amos uses the words of a call to worship, then twists them into a call to sin."
+        }
+      ]
+    },
+    {
+      "at": "6-13",
+      "title": "Yet you did not return",
+      "place": "samaria",
+      "notes": [
+        {
+          "at": "11",
+          "text": "Sodom and Gomorrah were the cities destroyed in Abraham's day (Genesis 19). A firebrand is a burning stick pulled from the fire just in time."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "kind": "place",
+  "id": "tekoa",
+  "name": "Tekoa",
+  "say": {
+    "respell": "tih-KOH-uh"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "תְּקוֹעַ",
+    "translit": "Teqoaʿ"
+  },
+  "aliases": [],
+  "placeholder": "place-israel",
+  "summary": "A town in the hills of Judah south of Bethlehem, at the edge of the wilderness. It was the home of the prophet Amos.",
+  "claims": [
+    {
+      "text": "Amos was among the sheepherders of Tekoa.",
+      "certainty": "scripture",
+      "refs": ["Amos 1:1"]
+    },
+    {
+      "text": "Joab brought a wise woman from Tekoa to speak to King David.",
+      "certainty": "scripture",
+      "refs": ["2Sam 14:2"]
+    },
+    {
+      "text": "Which Tekoa was Amos from?",
+      "certainty": "debated",
+      "sources": ["wikipedia-amos-prophet", "wikipedia-tuqu"],
+      "positions": [
+        {
+          "label": "Tekoa in Judah",
+          "text": "Amos 1:1 is usually read as the Tekoa south of Jerusalem, at the site of Khirbet Tuqu', where finds go back to the Iron Age.",
+          "sources": ["wikipedia-tuqu", "wikipedia-book-of-amos"]
+        },
+        {
+          "label": "A northern Tekoa",
+          "text": "Gary Rendsburg argues that Amos came from a village of the same name in the Galilee, inside the northern kingdom.",
+          "sources": ["wikipedia-amos-prophet", "wikipedia-tuqu"]
+        }
+      ]
+    },
+    {
+      "text": "A Christian tradition from the 4th century AD placed Amos's tomb at Tekoa, and a visitor in 1283 described his burial cave there. No excavated building has been tied to the tomb.",
+      "certainty": "tradition",
+      "sources": ["wikipedia-tuqu"]
+    }
+  ],
+  "tags": {
+    "passages": ["Amos 1:1", "2Sam 14:2", "2Chr 11:6"],
+    "people": ["amos"]
+  },
+  "location": {
+    "lat": 31.63247,
+    "lon": 35.21048,
+    "confidence": "certain",
+    "sources": ["openbible-geocoding"]
+  },
+  "status": "draft"
+}

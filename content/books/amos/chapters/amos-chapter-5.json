@@ -1,0 +1,42 @@
+{
+  "id": "amos-chapter-5",
+  "book": "amos",
+  "chapter": 5,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Which stars does Amos say the LORD made?",
+      "choices": [
+        "The Pleiades and Orion",
+        "The Big Dipper and the North Star",
+        "The morning star and the moon",
+        "Arcturus and Sirius"
+      ],
+      "answer": 0,
+      "explanation": "He who made the Pleiades and Orion",
+      "ref": "Amos 5:8"
+    },
+    {
+      "id": "q2",
+      "prompt": "Where does Amos say to establish justice?",
+      "choices": [
+        "In the temple",
+        "In the gate",
+        "In the palace",
+        "In the market"
+      ],
+      "answer": 1,
+      "explanation": "establish justice in the gate.",
+      "ref": "Amos 5:15"
+    },
+    {
+      "id": "q3",
+      "prompt": "Fleeing a lion, whom does the man in Amos 5 meet?",
+      "choices": ["A wolf", "A soldier", "A bear", "A shepherd"],
+      "answer": 2,
+      "explanation": "It will be like a man who flees from a lion, only to encounter a bear",
+      "ref": "Amos 5:19"
+    }
+  ],
+  "status": "draft"
+}

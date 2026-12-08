@@ -1,0 +1,44 @@
+{
+  "kind": "place",
+  "id": "ashkelon",
+  "name": "Ashkelon",
+  "say": {
+    "respell": "ASH-kuh-lon"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "אַשְׁקְלוֹן",
+    "translit": "ʾAshqelon"
+  },
+  "aliases": [],
+  "placeholder": "place-israel",
+  "summary": "One of the five chief Philistine cities, a seaport on the Mediterranean coast north of Gaza.",
+  "claims": [
+    {
+      "text": "Amos says the LORD will cut off the one who holds the scepter in Ashkelon.",
+      "certainty": "scripture",
+      "refs": ["Amos 1:8"]
+    },
+    {
+      "text": "Ashkelon is named among the five chief Philistine cities.",
+      "certainty": "scripture",
+      "refs": ["1Sam 6:17"]
+    },
+    {
+      "text": "Ancient Ashkelon, now Tel Ashkelon, was the oldest and largest seaport in Canaan and one of the five cities of the Philistines.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-ashkelon"]
+    }
+  ],
+  "tags": {
+    "passages": ["Amos 1:8", "Judg 14:19", "1Sam 6:17"],
+    "people": ["amos", "samson"]
+  },
+  "location": {
+    "lat": 31.663889,
+    "lon": 34.545833,
+    "confidence": "certain",
+    "sources": ["openbible-geocoding"]
+  },
+  "status": "draft"
+}

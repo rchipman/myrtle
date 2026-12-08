@@ -1,0 +1,59 @@
+{
+  "id": "a-basket-of-summer-fruit-quiz",
+  "idea": "a-basket-of-summer-fruit",
+  "book": "amos",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What did Amos see in the fourth vision?",
+      "choices": [
+        "A basket of summer fruit",
+        "A plumb line",
+        "A golden lampstand",
+        "A flying scroll"
+      ],
+      "answer": 0,
+      "explanation": "I saw a basket of summer fruit.",
+      "ref": "Amos 8:1",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What did the LORD say had come for Israel?",
+      "choices": ["The harvest", "The end", "A new king", "The rain"],
+      "answer": 1,
+      "explanation": "The end has come for My people Israel; I will no longer spare them.",
+      "ref": "Amos 8:2",
+      "page": 1
+    },
+    {
+      "id": "q3",
+      "prompt": "What did the merchants want to do with the ephah?",
+      "choices": [
+        "Make it larger",
+        "Give it to the poor",
+        "Reduce it",
+        "Offer it at Bethel"
+      ],
+      "answer": 2,
+      "explanation": "Let us reduce the ephah and increase the shekel; let us cheat with dishonest scales.",
+      "ref": "Amos 8:5",
+      "page": 2
+    },
+    {
+      "id": "q4",
+      "prompt": "What kind of famine will God send?",
+      "choices": [
+        "A famine of bread",
+        "A famine of rain",
+        "A famine of wine",
+        "A famine of hearing the words of the LORD"
+      ],
+      "answer": 3,
+      "explanation": "but a famine of hearing the words of the LORD.",
+      "ref": "Amos 8:11",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,64 @@
+{
+  "id": "for-three-transgressions-quiz",
+  "idea": "for-three-transgressions",
+  "book": "amos",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What was Amos before he became a prophet?",
+      "choices": [
+        "One of the sheepherders of Tekoa",
+        "A priest at Bethel",
+        "A scribe in the royal court",
+        "A soldier in Jeroboam's army"
+      ],
+      "answer": 0,
+      "explanation": "These are the words of Amos, who was among the sheepherders of Tekoa",
+      "ref": "Amos 1:1",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "How does each oracle against the nations begin?",
+      "choices": [
+        "Woe to those at ease",
+        "For three transgressions, even four",
+        "Seek Me and live",
+        "Prepare to meet your God"
+      ],
+      "answer": 1,
+      "explanation": "For three transgressions of Damascus, even four, I will not revoke My judgment",
+      "ref": "Amos 1:3",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "For what did Israel sell the needy?",
+      "choices": [
+        "A jar of oil",
+        "A loaf of bread",
+        "A pair of sandals",
+        "A silver cup"
+      ],
+      "answer": 2,
+      "explanation": "because they sell the righteous for silver and the needy for a pair of sandals.",
+      "ref": "Amos 2:6",
+      "page": 3
+    },
+    {
+      "id": "q4",
+      "prompt": "What did Israel make the Nazirites do?",
+      "choices": [
+        "Cut their hair",
+        "Leave the land",
+        "Offer sacrifices",
+        "Drink wine"
+      ],
+      "answer": 3,
+      "explanation": "But you made the Nazirites drink wine and commanded the prophets not to prophesy.",
+      "ref": "Amos 2:12",
+      "page": 4
+    }
+  ],
+  "status": "draft"
+}

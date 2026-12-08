@@ -1,0 +1,107 @@
+{
+  "id": "amos",
+  "osis": "Amos",
+  "title": "Amos",
+  "genre": "prophets",
+  "bigIdea": "A shepherd from Judah is sent to rich, confident Israel with a hard message: God hates worship that ignores the poor. Let justice roll on like a river.",
+  "context": {
+    "author": {
+      "text": "The book names Amos, a sheepherder from Tekoa, as the one whose words it records. How much of the book he wrote himself is debated.",
+      "certainty": "debated",
+      "refs": ["Amos 1:1"],
+      "sources": [
+        "wikipedia-book-of-amos",
+        "wikipedia-amos-prophet",
+        "asbury-amos-9"
+      ],
+      "positions": [
+        {
+          "label": "Amos's own words",
+          "text": "Amos is widely seen as the first of the prophets to have his messages written down in full. The book's skill with words suggests, Wikipedia notes, an educated man rather than a poor farmer.",
+          "sources": ["wikipedia-amos-prophet", "wikipedia-book-of-amos"]
+        },
+        {
+          "label": "Collected and added to",
+          "text": "Many scholars think Amos's sayings were gathered and shaped by later editors, and that the hopeful ending in 9:8-15 was added over a century after him.",
+          "sources": ["asbury-amos-9", "wikipedia-book-of-amos"]
+        }
+      ]
+    },
+    "setting": {
+      "text": "Amos came from Tekoa in Judah but preached in the northern kingdom of Israel, at the royal shrine of Bethel, while Uzziah ruled Judah and Jeroboam II ruled Israel. It was a time of wealth and success for Israel.",
+      "certainty": "scripture",
+      "refs": ["Amos 1:1", "Amos 7:10-13", "2Kgs 14:25"]
+    },
+    "date": {
+      "text": "Amos was active about 760 to 750 BC. He dates his words to two years before a great earthquake that was still remembered in Zechariah's day.",
+      "certainty": "consensus",
+      "refs": ["Amos 1:1", "Zech 14:5"],
+      "sources": ["wikipedia-amos-prophet", "wikipedia-book-of-amos"]
+    },
+    "manuscripts": {
+      "text": "Pieces of Amos survive among the Dead Sea Scrolls, and a scroll of the Twelve Prophets from Wadi Murabba'at, copied about AD 75 to 100, preserves whole chapters. The oldest complete Hebrew copy is in the Leningrad Codex of AD 1008.",
+      "certainty": "consensus",
+      "sources": [
+        "wikipedia-amos-1",
+        "wikipedia-amos-9",
+        "wikipedia-dead-sea-scrolls",
+        "wikipedia-leningrad-codex"
+      ]
+    }
+  },
+  "storyPlace": "divided-kingdom",
+  "readingMinutes": 20,
+  "arcs": [
+    {
+      "id": "oracles-against-the-nations",
+      "title": "Against the nations",
+      "range": "Amos 1-2",
+      "summary": "Fire falls on Israel's neighbors one by one, for cruelty in war and selling captives. Then the circle closes on Judah and, last and longest, on Israel."
+    },
+    {
+      "id": "words-to-israel",
+      "title": "Words to Israel",
+      "range": "Amos 3-6",
+      "summary": "Israel is chosen, so it will be held to account. God hates their feasts while they trample the poor, and wants justice to roll on like a river."
+    },
+    {
+      "id": "five-visions",
+      "title": "Five visions",
+      "range": "Amos 7:1-9:10",
+      "summary": "Locusts, fire, a plumb line, a basket of summer fruit and the Lord beside the altar. In the middle, the priest of Bethel tells Amos to go home."
+    },
+    {
+      "id": "the-fallen-tent",
+      "title": "The fallen tent",
+      "range": "Amos 9:11-15",
+      "summary": "After the warnings comes a promise: God will raise up the fallen tent of David and plant his people in their land for good."
+    }
+  ],
+  "tags": {
+    "passages": [
+      "Amos 1:2",
+      "Amos 2:6",
+      "Amos 3:8",
+      "Amos 5:24",
+      "Amos 7:8",
+      "Amos 7:14",
+      "Amos 8:2",
+      "Amos 9:11"
+    ],
+    "people": ["amos", "amaziah-amos-7-10", "jeroboam-ii", "uzziah", "david"],
+    "places": [
+      "tekoa",
+      "bethel",
+      "samaria",
+      "zion",
+      "damascus",
+      "gaza",
+      "tyre",
+      "edom",
+      "ammon",
+      "moab"
+    ],
+    "themes": ["righteousness", "nations", "sin", "covenant", "hope"]
+  },
+  "status": "draft"
+}

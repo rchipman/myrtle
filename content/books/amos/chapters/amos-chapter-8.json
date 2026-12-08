@@ -1,0 +1,37 @@
+{
+  "id": "amos-chapter-8",
+  "book": "amos",
+  "chapter": 8,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What will the songs of the temple turn into?",
+      "choices": ["Silence", "Wailing", "Laughter", "Prayers"],
+      "answer": 1,
+      "explanation": "the songs of the temple will turn to wailing.",
+      "ref": "Amos 8:3"
+    },
+    {
+      "id": "q2",
+      "prompt": "What will God make everyone wear?",
+      "choices": ["White robes", "Crowns", "Sackcloth", "Chains"],
+      "answer": 2,
+      "explanation": "I will cause everyone to wear sackcloth",
+      "ref": "Amos 8:10"
+    },
+    {
+      "id": "q3",
+      "prompt": "What will people roam from sea to sea seeking?",
+      "choices": [
+        "Water",
+        "A new king",
+        "Their lost flocks",
+        "The word of the LORD"
+      ],
+      "answer": 3,
+      "explanation": "seeking the word of the LORD, but they will not find it.",
+      "ref": "Amos 8:12"
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "amos-chapter-3",
+  "book": "amos",
+  "chapter": 3,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Finish the question: Can two walk together without ...?",
+      "choices": [
+        "A lamp",
+        "A map",
+        "Agreeing where to go",
+        "Bread for the road"
+      ],
+      "answer": 2,
+      "explanation": "Can two walk together without agreeing where to go?",
+      "ref": "Amos 3:3"
+    },
+    {
+      "id": "q2",
+      "prompt": "To whom does God reveal his plan before acting?",
+      "choices": [
+        "The kings",
+        "The priests of Bethel",
+        "The elders",
+        "His servants the prophets"
+      ],
+      "answer": 3,
+      "explanation": "Surely the Lord GOD does nothing without revealing His plan to His servants the prophets.",
+      "ref": "Amos 3:7"
+    },
+    {
+      "id": "q3",
+      "prompt": "What will happen to the houses of ivory?",
+      "choices": [
+        "They will perish",
+        "They will be rebuilt",
+        "They will be given to the poor",
+        "They will be sold"
+      ],
+      "answer": 0,
+      "explanation": "the houses of ivory will also perish",
+      "ref": "Amos 3:15"
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,80 @@
+{
+  "cues": [
+    {
+      "at": "1-2",
+      "to": "idea:for-three-transgressions"
+    },
+    {
+      "at": "3-5",
+      "to": "event:oracle-against-damascus"
+    },
+    {
+      "at": "6-8",
+      "to": "event:oracle-against-gaza"
+    },
+    {
+      "at": "9-10",
+      "to": "event:oracle-against-tyre"
+    },
+    {
+      "at": "11-12",
+      "to": "event:oracle-against-edom"
+    },
+    {
+      "at": "13-15",
+      "to": "event:oracle-against-ammon"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-2",
+      "title": "The LORD roars",
+      "place": "tekoa",
+      "cast": ["amos", "uzziah", "jeroboam-2kgs-13-13"],
+      "notes": [
+        {
+          "at": "1",
+          "text": "Uzziah ruled Judah and Jeroboam II ruled Israel at the same time, in the first half of the 700s BC."
+        },
+        {
+          "at": "2",
+          "text": "Carmel was a green, wooded ridge by the sea. If even Carmel withers, the drought is very bad."
+        }
+      ]
+    },
+    {
+      "at": "3-5",
+      "title": "Damascus",
+      "place": "damascus",
+      "cast": ["hazael", "ben-hadad"],
+      "notes": [
+        {
+          "at": "3",
+          "text": "Threshing sledges were heavy boards with sharp stones or iron set underneath, dragged over grain. Here the picture is of cruelty in war."
+        }
+      ]
+    },
+    {
+      "at": "6-10",
+      "title": "Gaza and Tyre",
+      "place": "gaza",
+      "notes": [
+        {
+          "at": "8",
+          "text": "Gaza, Ashdod, Ashkelon and Ekron were four of the five Philistine cities. Gath, the fifth, is left out here."
+        }
+      ]
+    },
+    {
+      "at": "11-15",
+      "title": "Edom and Ammon",
+      "place": "edom",
+      "notes": [
+        {
+          "at": "11",
+          "text": "Edom came from Esau, the brother of Jacob. That is why Amos says Edom hunted his brother."
+        }
+      ]
+    }
+  ]
+}

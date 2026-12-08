@@ -1,0 +1,54 @@
+{
+  "kind": "person",
+  "id": "uzziah",
+  "name": "Uzziah",
+  "say": {
+    "respell": "uh-ZYE-uh"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "עֻזִּיָּהוּ",
+    "translit": "ʿUzziyyahu"
+  },
+  "aliases": ["Azariah"],
+  "placeholder": "man",
+  "summary": "King of Judah for fifty-two years, also called Azariah. Amos and Isaiah both date their work to his reign, and a great earthquake struck in his days.",
+  "claims": [
+    {
+      "text": "Azariah son of Amaziah became king of Judah at sixteen and reigned fifty-two years in Jerusalem.",
+      "certainty": "scripture",
+      "refs": ["2Kgs 15:1-2"]
+    },
+    {
+      "text": "The LORD afflicted the king with leprosy, and his son Jotham governed the people.",
+      "certainty": "scripture",
+      "refs": ["2Kgs 15:5"]
+    },
+    {
+      "text": "Amos dates his words to the days when Uzziah was king of Judah.",
+      "certainty": "scripture",
+      "refs": ["Amos 1:1"]
+    },
+    {
+      "text": "Zechariah remembers people fleeing from the earthquake in the days of Uzziah.",
+      "certainty": "scripture",
+      "refs": ["Zech 14:5"]
+    },
+    {
+      "text": "Uzziah reigned in the first half of the 8th century BC. Edwin Thiele dates his sole rule from about 768 BC.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-uzziah"]
+    },
+    {
+      "text": "A stone tablet from about the 1st century AD says the bones of Uzziah king of Judah were brought there, which may point to a later reburial.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-uzziah"]
+    }
+  ],
+  "tags": {
+    "passages": ["2Kgs 15:1-7", "Amos 1:1", "Isa 6:1"],
+    "people": ["amos", "isaiah", "jeroboam-ii"],
+    "places": ["jerusalem"]
+  },
+  "status": "draft"
+}

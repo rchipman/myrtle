@@ -1,0 +1,64 @@
+{
+  "id": "i-am-not-a-prophet-quiz",
+  "idea": "i-am-not-a-prophet",
+  "book": "amos",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Who reported Amos to King Jeroboam?",
+      "choices": [
+        "Amaziah the priest of Bethel",
+        "Hosea the prophet",
+        "Uzziah king of Judah",
+        "A captain of the guard"
+      ],
+      "answer": 0,
+      "explanation": "Then Amaziah the priest of Bethel sent word to Jeroboam king of Israel",
+      "ref": "Amos 7:10",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "Where did Amaziah tell Amos to go?",
+      "choices": [
+        "To Samaria",
+        "To the land of Judah",
+        "To Egypt",
+        "To Damascus"
+      ],
+      "answer": 1,
+      "explanation": "Flee to the land of Judah; earn your bread there and do your prophesying there.",
+      "ref": "Amos 7:12",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "Why did Amaziah say Amos must never prophesy at Bethel?",
+      "choices": [
+        "It was too far from Judah",
+        "It was a city of priests only",
+        "It was the sanctuary of the king",
+        "It had been destroyed"
+      ],
+      "answer": 2,
+      "explanation": "because it is the sanctuary of the king and the temple of the kingdom.",
+      "ref": "Amos 7:13",
+      "page": 2
+    },
+    {
+      "id": "q4",
+      "prompt": "What was Amos's work before the LORD called him?",
+      "choices": [
+        "A priest and a scribe",
+        "A fisherman and a boat builder",
+        "A potter and a merchant",
+        "A herdsman and a tender of sycamore-fig trees"
+      ],
+      "answer": 3,
+      "explanation": "I was a herdsman and a tender of sycamore-fig trees.",
+      "ref": "Amos 7:14",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

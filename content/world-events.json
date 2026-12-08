@@ -3753,6 +3753,208 @@
         "src": "/art/world/lydian-coins.webp",
         "status": "draft"
       }
+    },
+    {
+      "id": "bur-sagale-eclipse",
+      "title": "Assyria records an eclipse of the sun",
+      "year": {
+        "from": -763,
+        "to": -763,
+        "certainty": "consensus",
+        "sources": ["wikipedia-assyrian-eclipse"]
+      },
+      "about": true,
+      "region": "Iraq",
+      "location": {
+        "place": "Assyria (Nineveh)",
+        "lat": 36.36,
+        "lon": 43.15,
+        "confidence": "approximate"
+      },
+      "claim": {
+        "text": "Assyrian year lists note that \"in the month Simanu an eclipse of the sun took place.\" Astronomers match it to a total eclipse on 15 June 763 BC, in the middle of Jeroboam II's reign.",
+        "certainty": "consensus",
+        "sources": ["wikipedia-assyrian-eclipse"]
+      },
+      "detail": "Assyria named each year after an official called a limmu, and kept lists of them with one or two notes per year. This eclipse fell in the year of an official named Bur-Sagale. Because the date of the eclipse can be worked out exactly, it anchors the dates of Assyrian kings, and through them many dates in Kings. Some readers link it to Amos 8:9, where the sun goes down at noon.",
+      "status": "draft",
+      "realms": ["Neo-Assyrian Empire"],
+      "image": {
+        "alt": "A tall, narrow, roughly cut limestone slab standing in a museum, its weathered surface pitted and plain.",
+        "title": "Stele of an Assyrian year official (limmu) from Assur, Pergamon Museum",
+        "credit": "Photo: Osama Shukir Muhammed Amin, CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Stele_of_an_Assyrian_limmu,_after_1000_BCE._From_Assur,_Iraq._Pergamon_Museum.jpg",
+        "src": "/art/world/bur-sagale-eclipse.webp",
+        "status": "draft"
+      }
+    },
+    {
+      "id": "dipylon-inscription",
+      "title": "Greeks scratch an early line in their new alphabet",
+      "year": {
+        "from": -740,
+        "to": -740,
+        "certainty": "consensus",
+        "sources": ["wikipedia-dipylon-inscription"]
+      },
+      "about": true,
+      "region": "Greece",
+      "location": {
+        "place": "Kerameikos, Athens",
+        "lat": 37.978,
+        "lon": 23.718,
+        "confidence": "certain"
+      },
+      "claim": {
+        "text": "About 740 BC, someone in Athens scratches a line of verse onto a wine jug. It is one of the oldest known pieces of writing in the Greek alphabet.",
+        "certainty": "consensus",
+        "sources": ["wikipedia-dipylon-inscription"]
+      },
+      "detail": "The Greeks borrowed their letters from the Phoenicians, and some of the shapes on the jug still look Phoenician. The writing runs from right to left. The verse seems to offer the jug as a prize to whichever dancer dances most gracefully. The jug was found in 1871 in a cemetery by the Dipylon Gate of Athens and is now in the National Archaeological Museum there.",
+      "status": "draft",
+      "realms": ["Greek City-States"],
+      "image": {
+        "alt": "A museum case holding a round clay jug painted with dark bands, small cups and shards, and printed cards showing scratched letters.",
+        "title": "The Dipylon jug and its inscription, National Archaeological Museum, Athens",
+        "credit": "Photo: Dorieo, public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:NAMA_Dipylon_Oinochoe.JPG",
+        "src": "/art/world/dipylon-inscription.webp",
+        "status": "draft"
+      }
+    },
+    {
+      "id": "tumulus-of-midas",
+      "title": "Phrygia raises the great mound at Gordion",
+      "year": {
+        "from": -740,
+        "to": -740,
+        "certainty": "consensus",
+        "sources": ["wikipedia-gordion"]
+      },
+      "about": true,
+      "region": "Turkey",
+      "location": {
+        "place": "Gordion",
+        "lat": 39.65,
+        "lon": 31.98,
+        "confidence": "certain"
+      },
+      "claim": {
+        "text": "About 740 BC, the Phrygians build a huge burial mound at their capital, Gordion, in central Turkey. It was the largest mound in Anatolia for some 200 years.",
+        "certainty": "consensus",
+        "sources": ["wikipedia-gordion"]
+      },
+      "detail": "The mound is still over 50 meters high and about 300 meters across. In 1957 archaeologists found a log-built tomb chamber inside, with a ruler's remains, bronze bowls and finely inlaid wooden furniture. It is called the Midas Mound, but many now think it was built for Midas's father. Assyrian records call King Midas Mita, and the Greeks later told the story of his golden touch.",
+      "status": "draft",
+      "realms": ["Phrygia"],
+      "image": {
+        "alt": "A large, rounded grassy hill under a clear blue sky, with bare patches of earth near its top.",
+        "title": "The Great Tumulus (Tumulus MM) at Gordion",
+        "credit": "Photo: Carole Raddato, CC BY-SA 2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tumulus_of_King_Midas_02.jpg",
+        "src": "/art/world/tumulus-of-midas.webp",
+        "status": "draft"
+      }
+    },
+    {
+      "id": "temple-of-yeha",
+      "title": "A stone temple rises at Yeha in Ethiopia",
+      "year": {
+        "from": -700,
+        "to": -700,
+        "certainty": "consensus",
+        "sources": ["wikipedia-yeha"]
+      },
+      "about": true,
+      "region": "Ethiopia",
+      "location": {
+        "place": "Yeha",
+        "lat": 14.287,
+        "lon": 39.019,
+        "confidence": "certain"
+      },
+      "claim": {
+        "text": "About 700 BC, builders at Yeha in northern Ethiopia raise a tall temple of fitted stone blocks in the style of Saba in southern Arabia. It is the oldest standing building in Ethiopia.",
+        "certainty": "consensus",
+        "sources": ["wikipedia-yeha"]
+      },
+      "detail": "Yeha was probably the capital of a kingdom called Dʿmt, which had close ties across the Red Sea with the Sabaeans of Yemen. The queen of Sheba in 1 Kings is often linked with Saba. The archaeologist David Phillipson credits its good condition to a level foundation set on bedrock, and to its later use as a church, perhaps from the 500s AD. A church still stands beside it.",
+      "status": "draft",
+      "image": {
+        "alt": "A tall, square, honey-colored stone building on a terrace among green bushes and cactus, below two rocky peaks.",
+        "title": "The temple at Yeha, Ethiopia",
+        "credit": "Photo: Driss, CC BY-SA 2.0 de",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Yeha_2.jpg",
+        "src": "/art/world/temple-of-yeha.webp",
+        "status": "draft"
+      }
+    },
+    {
+      "id": "spring-and-autumn-annals",
+      "title": "The state of Lu begins its year-by-year chronicle",
+      "year": {
+        "from": -722,
+        "to": -481,
+        "certainty": "consensus",
+        "sources": ["wikipedia-spring-and-autumn-annals"]
+      },
+      "about": true,
+      "region": "China",
+      "location": {
+        "place": "Qufu, state of Lu",
+        "lat": 35.597,
+        "lon": 116.991,
+        "confidence": "approximate"
+      },
+      "claim": {
+        "text": "The Spring and Autumn Annals, a chronicle of the small Chinese state of Lu, starts its record in about 722 BC, around the time Samaria falls to Assyria. It is the oldest Chinese history of its kind to survive.",
+        "certainty": "consensus",
+        "sources": ["wikipedia-spring-and-autumn-annals"]
+      },
+      "detail": "Each entry is very short, often about ten characters, noting things like wars, deaths of rulers and eclipses. Tradition, starting with the thinker Mencius, says Confucius edited it. The whole era is now called the Spring and Autumn period after it.",
+      "status": "draft",
+      "realms": ["Lu"],
+      "image": {
+        "alt": "A page of an old printed Chinese book, with columns of black characters and red seal stamps.",
+        "title": "First page of a printed edition of the Spring and Autumn Annals",
+        "credit": "Scan, public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chunqiu.jpeg",
+        "src": "/art/world/spring-and-autumn-annals.webp",
+        "status": "draft"
+      }
+    },
+    {
+      "id": "hallstatt-salt-mine",
+      "title": "Salt miners at Hallstatt grow rich",
+      "year": {
+        "from": -800,
+        "to": -500,
+        "certainty": "consensus",
+        "sources": ["wikipedia-hallstatt-culture"]
+      },
+      "about": true,
+      "region": "Austria",
+      "location": {
+        "place": "Hallstatt",
+        "lat": 47.561,
+        "lon": 13.642,
+        "confidence": "certain"
+      },
+      "claim": {
+        "text": "From about 800 BC, miners dig deep into the mountain above Hallstatt, a lakeside village in Austria. Mining there peaks from the 700s to the 400s BC.",
+        "certainty": "consensus",
+        "sources": ["wikipedia-hallstatt-culture"]
+      },
+      "detail": "Salt kept meat from rotting, so it was very valuable, and the miners traded it far and wide. About 1,300 graves have been found near the mine, many with fine bronze and iron goods. The site gave its name to the Hallstatt culture, the early Iron Age of central Europe. People still mine salt there today.",
+      "status": "draft",
+      "image": {
+        "alt": "A stone archway entrance to a tunnel in a wooded hillside, with rail tracks leading into the dark.",
+        "title": "Entrance to a tunnel of the Hallstatt salt mine",
+        "credit": "Photo: Balou46, CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:A-Hallstatt-salzw-eingang-stollen.jpg",
+        "src": "/art/world/hallstatt-salt-mine.webp",
+        "status": "draft"
+      }
     }
   ]
 }

@@ -1,0 +1,54 @@
+{
+  "id": "the-fallen-tent-of-david-quiz",
+  "idea": "the-fallen-tent-of-david",
+  "book": "amos",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What does God promise to restore in that day?",
+      "choices": [
+        "The fallen tent of David",
+        "The walls of Samaria",
+        "The altar at Bethel",
+        "The kingdom of Edom"
+      ],
+      "answer": 0,
+      "explanation": "In that day I will restore the fallen tent of David.",
+      "ref": "Amos 9:11",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What will the mountains drip with?",
+      "choices": ["Honey", "Sweet wine", "Olive oil", "Fresh water"],
+      "answer": 1,
+      "explanation": "The mountains will drip with sweet wine",
+      "ref": "Amos 9:13",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "What does God promise about his people and their land?",
+      "choices": [
+        "They will be scattered again",
+        "They will move to Egypt",
+        "They will never again be uprooted",
+        "They will share it with Edom"
+      ],
+      "answer": 2,
+      "explanation": "I will firmly plant them in their own land, never again to be uprooted from the land that I have given them",
+      "ref": "Amos 9:15",
+      "page": 2
+    },
+    {
+      "id": "q4",
+      "prompt": "Who spoke up at the council in Jerusalem before quoting Amos?",
+      "choices": ["Peter", "Paul", "Barnabas", "James"],
+      "answer": 3,
+      "explanation": "When they had finished speaking, James declared, Brothers, listen to me!",
+      "ref": "Acts 15:13",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}
