@@ -13,7 +13,7 @@ import {
   ChevronRight,
   Footprints,
   ScrollText,
-  Sparkles,
+  Plus,
 } from "lucide-react";
 import { Portrait, PortraitPlaceholder } from "@/components/myrtle/portrait";
 import { ThemeToggle } from "@/components/myrtle/theme-toggle";
@@ -90,16 +90,13 @@ export function JourneyMenuPanel({
           onClick={onNavigate}
           className={cn(ROW, "border border-gilt/60 py-2")}
         >
-          <span
-            aria-hidden
-            className="grid size-6 shrink-0 place-items-center text-gilt"
-          >
-            <Sparkles className="size-4" />
+          <span className="grid size-6 shrink-0 place-items-center">
+            <ReviewPip size="md" />
           </span>
           <span className="flex min-w-0 flex-1 flex-col">
             <span>A review is ready</span>
             <span className="text-xs text-ink-muted">
-              Questions you&apos;ve answered, asked again. Whenever you are.
+              Questions you&apos;ve answered, asked again.
             </span>
           </span>
           <ChevronRight
@@ -343,5 +340,34 @@ function ModeToggle() {
         </button>
       ))}
     </div>
+  );
+}
+
+/**
+ * The "something to spend" mark from role-playing games, a gold circle with a
+ * plus (Rob, 2026-12-07): on the My Journey badge's medallion and its menu
+ * row whenever a review is ready.
+ */
+export function ReviewPip({
+  size = "sm",
+  className,
+}: {
+  size?: "sm" | "md";
+  className?: string;
+}) {
+  return (
+    <span
+      aria-hidden
+      className={cn(
+        "grid place-items-center rounded-full bg-gilt text-surface-raised shadow-sm ring-2 ring-surface-raised",
+        size === "sm" ? "size-4" : "size-5",
+        className,
+      )}
+    >
+      <Plus
+        strokeWidth={3.5}
+        className={size === "sm" ? "size-2.5" : "size-3"}
+      />
+    </span>
   );
 }
