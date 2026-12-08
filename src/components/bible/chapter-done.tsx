@@ -232,7 +232,7 @@ function MarkCard(c: {
           {c.earned ? (
             <>
               {c.done}{" "}
-              <Link href="/journey#bookmarks" className={LINK}>
+              <Link href="/journey/books" className={LINK}>
                 See your bookmarks
               </Link>
               .

@@ -211,7 +211,7 @@ export function nextMoment(
           ? "It's on your shelf in My Journey."
           : `The latest is ${title}. They're on your shelf in My Journey.`,
       placeholder: title,
-      href: "/journey#cards",
+      href: "/journey/cards",
     };
   }
 
@@ -232,7 +232,7 @@ export function nextMoment(
         text: a.meaning?.[0] ?? a.summary,
         greeting,
         placeholder: a.title,
-        href: "/journey#awards",
+        href: "/journey/awards",
       };
     return {
       keys: [`award:${a.id}`],
@@ -244,8 +244,8 @@ export function nextMoment(
       placeholder: a.title,
       href:
         a.kind === "bookmark" || a.kind === "book"
-          ? "/journey#bookmarks"
-          : "/journey#awards",
+          ? "/journey/books"
+          : "/journey/awards",
     };
   }
 

@@ -101,7 +101,7 @@ describe("nextMoment", () => {
     expect(`${m.overline}: ${m.title}`).toBe(
       "Card collected: The kinsman-redeemer",
     );
-    expect(m.href).toBe("/journey#cards");
+    expect(m.href).toBe("/journey/cards");
   });
 
   it("gathers several new cards into one note, never a burst", () => {

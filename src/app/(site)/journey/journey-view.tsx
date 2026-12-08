@@ -1,7 +1,9 @@
 "use client";
+import Image from "next/image";
 import Link from "next/link";
-import { Check, Flame } from "lucide-react";
+import { Check, ChevronLeft, ChevronRight, Flame } from "lucide-react";
 import { useEffect, useRef, useState, type ReactNode } from "react";
+import { Portrait, PortraitPlaceholder } from "@/components/myrtle/portrait";
 import { Bookmark } from "@/components/myrtle/bookmark";
 import { Carousel, SLIDE } from "@/components/myrtle/carousel";
 import { Deck } from "@/components/myrtle/deck";
@@ -64,40 +66,66 @@ const quoteView = (q: NonNullable<Award["quote"]>) => ({
   ref: refLabel(q.ref),
 });
 
+/** The parts of My Journey that have their own page (Rob, 2026-12-07). */
+export type JourneySection = "road" | "due" | "cards" | "books" | "awards";
+
+const SECTION_TITLE: Record<JourneySection, string> = {
+  road: "The road",
+  due: "Review now",
+  cards: "Cards",
+  books: "Books of the Bible",
+  awards: "Awards",
+};
+
+/**
+ * My Journey. The hub (no `section`) is short: who you are, a fan of your
+ * newest cards with three numbers, then one row per part, each opening its
+ * own page (Rob, 2026-12-07, after Deepstash's profile).
+ */
 export function JourneyView({
   data,
   review,
   faces,
-  paths,
+  section,
+  pathCount = 0,
 }: {
   data: JourneyData;
   review: Record<string, ReviewQuestion>;
   faces: CardFaceDisplay[];
-  /** Every path to walk, as cards rendered on the server. */
-  paths?: ReactNode;
+  section?: JourneySection;
+  /** How many paths there are to walk (the hub's Paths row). */
+  pathCount?: number;
 }) {
   const j = useJourney(data);
   const name = useReaderName();
-  const ready = j !== null;
+  const ready = !!j;
 
-  // The sections render after hydration, so a link to "#cards" lands here
-  // before its target exists: scroll once they are in.
+  // The sections render after hydration, so a link to "#your-data" lands
+  // here before its target exists: scroll once they are in.
   useEffect(() => {
     if (!ready || !location.hash) return;
     document.getElementById(location.hash.slice(1))?.scrollIntoView();
   }, [ready]);
 
+  const title = section
+    ? SECTION_TITLE[section]
+    : name
+      ? `${name}’s journey`
+      : "My Journey";
+
   return (
     <div className="pb-16">
       <header className="max-w-2xl">
-        <h1 className="type-headline-l">
-          {name ? `${name}’s journey` : "My Journey"}
-        </h1>
-        <p className="mt-2 type-lead text-ink-muted">
-          From Eden to the ends of the earth, one idea at a time. Your progress
-          is kept in this browser.
-        </p>
-        <PrefsRow />
+        {section && (
+          <Link
+            href="/journey"
+            className="mb-3 inline-flex items-center gap-1 font-ui text-sm text-ink-muted underline-offset-4 hover:text-ink hover:underline"
+          >
+            <ChevronLeft aria-hidden className="size-4" />
+            {name ? `${name}’s journey` : "My Journey"}
+          </Link>
+        )}
+        {(section || !j) && <h1 className="type-headline-l">{title}</h1>}
       </header>
 
       {data.stations.length === 0 ? (
@@ -106,21 +134,408 @@ export function JourneyView({
         <p className="mt-10 font-ui text-ink-muted" aria-busy="true">
           Loading your journey…
         </p>
-      ) : (
-        <div className="mt-10 space-y-14">
+      ) : section === "road" ? (
+        <div className="mt-8 space-y-14">
           <Where j={j} />
           <Road j={j} data={data} />
-          {paths}
-          <ReviewNow j={j} review={review} />
-          <Cards j={j} faces={faces} />
-          <Books j={j} />
           <Streak j={j} />
-          <Awards j={j} data={data} />
-          <Bookmarks j={j} data={data} faces={faces} />
-          <YourData data={data} />
         </div>
+      ) : section === "due" ? (
+        <div className="mt-8 [&>section:first-child>h2:first-child]:sr-only">
+          <ReviewNow j={j} review={review} />
+        </div>
+      ) : section === "cards" ? (
+        <div className="mt-8 [&>section:first-child>h2:first-child]:sr-only">
+          <Cards j={j} faces={faces} />
+        </div>
+      ) : section === "books" ? (
+        <div className="mt-8 space-y-14 [&>section:first-child>h2:first-child]:sr-only">
+          <Bookmarks j={j} data={data} faces={faces} />
+          <Books j={j} />
+        </div>
+      ) : section === "awards" ? (
+        <div className="mt-8 [&>section:first-child>h2:first-child]:sr-only">
+          <Awards j={j} data={data} />
+        </div>
+      ) : (
+        <Hub
+          j={j}
+          data={data}
+          faces={faces}
+          review={review}
+          title={title}
+          pathCount={pathCount}
+        />
       )}
     </div>
+  );
+}
+
+/* ---------- the hub ---------- */
+
+function Hub({
+  j,
+  data,
+  faces,
+  review,
+  title,
+  pathCount,
+}: {
+  j: Journey;
+  data: JourneyData;
+  faces: CardFaceDisplay[];
+  review: Record<string, ReviewQuestion>;
+  title: string;
+  pathCount: number;
+}) {
+  const pos = j.station!;
+  const s = pos.current;
+  const last = j.progress.lastViewed;
+  const byIdea = new Map(faces.map((f) => [f.idea, f]));
+  const newest = [...j.cards]
+    .filter((c) => byIdea.has(c.idea))
+    .sort((a, b) => b.collectedAt - a.collectedAt)
+    .map((c) => byIdea.get(c.idea)!);
+  const booksRead = j.bible.filter(
+    (b) => b.chaptersTotal > 0 && b.chaptersRead === b.chaptersTotal,
+  ).length;
+  const due = j.due.filter((c) => questionKey(c.quiz, c.q) in review).length;
+  const awards = data.awards.filter((a) => !isBookmark(a) && a.kind !== "book");
+  const earned = new Set(j.earned.map((a) => a.id));
+  const ideasDone = j.books.filter((b) => b.complete).length;
+  const near = data.stations.slice(
+    Math.max(0, pos.index - 2),
+    Math.max(0, pos.index - 2) + 5,
+  );
+
+  return (
+    <>
+      <section
+        aria-labelledby="who"
+        className="-mt-2 flex flex-col items-center gap-4 text-center sm:flex-row sm:text-left"
+      >
+        <span className="flex size-24 shrink-0 rounded-full ring-2 ring-ink ring-offset-4 ring-offset-page">
+          {s.portrait ? (
+            <Portrait id={s.portrait} size={96} variant="medallion" alt="" />
+          ) : (
+            <PortraitPlaceholder size={96} kind="place" variant="medallion" />
+          )}
+        </span>
+        <div className="min-w-0 flex-1">
+          <h1 id="who" className="type-headline-l">
+            {title}
+          </h1>
+          <p className="mt-1 font-ui text-ink-muted">
+            {s.traveler} · Level {s.order} · {j.xp.total} XP
+          </p>
+          {pos.next && (
+            <div className="mx-auto mt-3 max-w-sm font-ui sm:mx-0">
+              <p className="text-sm">
+                {j.waiting && pos.toNext === 0 ? (
+                  <>
+                    You have the XP for <strong>{pos.next.place}</strong>
+                  </>
+                ) : (
+                  <>
+                    {pos.toNext} XP to <strong>{pos.next.place}</strong>
+                  </>
+                )}
+              </p>
+              <Bar
+                percent={pos.along}
+                label={`Progress to ${pos.next.place}`}
+              />
+            </div>
+          )}
+        </div>
+      </section>
+      <div className="max-w-2xl">
+        <GateNotice j={j} />
+      </div>
+
+      <section
+        aria-label="At a glance"
+        className={cn(CARD, "mt-8 overflow-hidden p-0")}
+      >
+        <Link
+          href="/journey/cards"
+          aria-label={
+            newest.length > 0
+              ? "Your newest cards: see them all"
+              : "Cards: see what there is to collect"
+          }
+          className="block focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-focus"
+        >
+          <CardFan
+            faces={newest.length > 0 ? newest : faces}
+            faint={newest.length === 0}
+          />
+        </Link>
+        <dl className="relative -mt-6 grid grid-cols-3 gap-2 px-4 pb-6 sm:px-8">
+          <Stat value={j.collectedCount} label="Cards collected" />
+          <Stat
+            value={booksRead}
+            label={booksRead === 1 ? "Book read" : "Books read"}
+          />
+          <Stat
+            value={j.streak.current}
+            label={j.streak.current === 1 ? "Day in a row" : "Days in a row"}
+            icon={<Flame aria-hidden className="size-6" />}
+          />
+        </dl>
+        {newest.length === 0 && (
+          <p className="-mt-2 px-6 pb-6 text-center font-ui text-sm text-ink-muted">
+            Answer the questions at the end of a key idea to collect its card.
+          </p>
+        )}
+      </section>
+
+      {last && (
+        <div
+          className={cn(
+            CARD,
+            "mt-6 flex flex-wrap items-center justify-between gap-3",
+          )}
+        >
+          <div className="min-w-0">
+            <p className="type-ui-overline text-ink-muted">
+              Pick up where you left off
+            </p>
+            <p className="mt-1 font-reading text-lg leading-snug">
+              {last.title}
+            </p>
+          </div>
+          <ButtonLink href={last.href}>Continue reading</ButtonLink>
+        </div>
+      )}
+
+      <nav aria-label="Your journey" className="mt-8">
+        <ul className={cn(CARD, "divide-y divide-rule p-0")}>
+          <HubRow
+            href="/journey/road"
+            title="The road"
+            detail={`${s.place} · station ${s.order} of ${data.stations.length}`}
+          >
+            {near.map((st) => {
+              const i = data.stations.indexOf(st);
+              return (
+                <Thumb
+                  key={st.id}
+                  portrait={st.portrait}
+                  locked={i > pos.index}
+                  current={i === pos.index}
+                />
+              );
+            })}
+          </HubRow>
+          <HubRow
+            href="/journey/due"
+            title="Review now"
+            detail={
+              due === 0
+                ? "Nothing due today"
+                : due === 1
+                  ? "1 question is ready"
+                  : `${due} questions are ready`
+            }
+            badge={due > 0 ? due : undefined}
+          />
+          <HubRow
+            href="/journey/cards"
+            title="Cards"
+            detail={`${j.collectedCount} of ${faces.length} collected`}
+          >
+            {newest
+              .slice(0, 5)
+              .map((f) =>
+                f.image ? <FaceThumb key={f.idea} src={f.image.src} /> : null,
+              )}
+          </HubRow>
+          <HubRow
+            href="/journey/books"
+            title="Books of the Bible"
+            detail={`${booksRead} of 66 read · ${ideasDone} ${ideasDone === 1 ? "deck" : "decks"} complete`}
+          />
+          <HubRow
+            href="/journey/awards"
+            title="Awards"
+            detail={`${awards.filter((a) => earned.has(a.id)).length} of ${awards.length} earned`}
+          />
+          {pathCount > 0 && (
+            <HubRow
+              href="/paths"
+              title="Paths"
+              detail={`${pathCount} guided ${pathCount === 1 ? "path" : "paths"}, a few minutes a step`}
+            />
+          )}
+        </ul>
+      </nav>
+
+      <div className="mt-10 max-w-2xl">
+        <PrefsRow />
+      </div>
+      <div className="mt-10">
+        <YourData data={data} />
+      </div>
+    </>
+  );
+}
+
+function Stat({
+  value,
+  label,
+  icon,
+}: {
+  value: number;
+  label: string;
+  icon?: ReactNode;
+}) {
+  return (
+    <div className="flex flex-col items-center text-center">
+      <dd className="flex items-center gap-1.5 font-reading text-4xl leading-none tabular-nums sm:text-5xl">
+        {icon}
+        {value}
+      </dd>
+      <dt className="order-last mt-1.5 font-ui text-sm text-balance text-ink-muted">
+        {label}
+      </dt>
+    </div>
+  );
+}
+
+/**
+ * Up to five card pictures, fanned like a hand of cards and fading into the
+ * stats below. Before any card is collected, the first few show faintly.
+ */
+function CardFan({
+  faces,
+  faint,
+}: {
+  faces: CardFaceDisplay[];
+  faint: boolean;
+}) {
+  const shown = faces.filter((f) => f.image).slice(0, 5);
+  // the newest in the middle, on top
+  const order = [3, 1, 0, 2, 4].filter((i) => i < shown.length);
+  const mid = (order.length - 1) / 2;
+  return (
+    <div aria-hidden className="relative h-52 overflow-hidden sm:h-60">
+      <div
+        className={cn(
+          "absolute inset-x-0 top-6 flex origin-top scale-[0.78] justify-center sm:scale-100",
+          faint && "opacity-50 grayscale",
+        )}
+      >
+        {order.map((i, k) => {
+          const f = shown[i];
+          const d = k - mid;
+          return (
+            <div
+              key={f.idea}
+              className="absolute top-0 w-36 overflow-hidden rounded-lg border border-rule bg-surface-raised shadow-raised sm:w-40"
+              style={{
+                transform: `translateX(${d * 58}px) translateY(${Math.abs(d) * 14}px) rotate(${d * 8}deg)`,
+                zIndex: 10 - i,
+              }}
+            >
+              <div className="relative aspect-[4/5]">
+                <Image
+                  src={f.image!.src}
+                  alt=""
+                  fill
+                  sizes="160px"
+                  className="object-cover"
+                />
+              </div>
+            </div>
+          );
+        })}
+      </div>
+      <div className="absolute inset-x-0 bottom-0 h-24 bg-gradient-to-t from-surface-raised to-transparent" />
+    </div>
+  );
+}
+
+function HubRow({
+  href,
+  title,
+  detail,
+  badge,
+  children,
+}: {
+  href: string;
+  title: string;
+  detail: string;
+  badge?: number;
+  children?: ReactNode;
+}) {
+  return (
+    <li>
+      <Link
+        href={href}
+        className="flex min-h-16 items-center gap-4 px-5 py-4 transition-colors hover:bg-surface-sunken focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-focus sm:px-6"
+      >
+        <span className="min-w-0 flex-1">
+          <span className="flex items-center gap-2 font-reading text-xl leading-tight">
+            {title}
+            {badge !== undefined && (
+              <span className="inline-flex min-w-6 items-center justify-center rounded-pill bg-ink px-1.5 font-ui text-xs leading-6 text-surface tabular-nums">
+                {badge}
+              </span>
+            )}
+          </span>
+          <span className="mt-0.5 block font-ui text-sm text-ink-muted">
+            {detail}
+          </span>
+        </span>
+        {children && (
+          <span aria-hidden className="hidden shrink-0 -space-x-2 sm:flex">
+            {children}
+          </span>
+        )}
+        <ChevronRight aria-hidden className="size-5 shrink-0 text-ink-muted" />
+      </Link>
+    </li>
+  );
+}
+
+function Thumb({
+  portrait,
+  locked,
+  current,
+}: {
+  portrait?: string;
+  locked: boolean;
+  current: boolean;
+}) {
+  return (
+    <span
+      className={cn(
+        "rounded-full bg-surface ring-2 ring-surface",
+        current && "ring-ink",
+      )}
+    >
+      {portrait ? (
+        <Portrait
+          id={portrait}
+          size={40}
+          variant="medallion"
+          locked={locked}
+          alt=""
+          ring={false}
+        />
+      ) : (
+        <PortraitPlaceholder size={40} variant="medallion" />
+      )}
+    </span>
+  );
+}
+
+function FaceThumb({ src }: { src: string }) {
+  return (
+    <span className="relative size-10 overflow-hidden rounded-full bg-surface ring-2 ring-surface">
+      <Image src={src} alt="" fill sizes="40px" className="object-cover" />
+    </span>
   );
 }
 
@@ -305,7 +720,7 @@ function Road({ j, data }: { j: Journey; data: JourneyData }) {
   }));
   return (
     <section aria-labelledby="road">
-      <RuledHeading id="road">The road</RuledHeading>
+      <RuledHeading id="road">Stations</RuledHeading>
       <ol
         className="mt-6 -mx-2 flex gap-2 overflow-x-auto px-2 pt-2 pb-4"
         tabIndex={0}
@@ -474,7 +889,7 @@ function Cards({ j, faces }: { j: Journey; faces: CardFaceDisplay[] }) {
 function Books({ j }: { j: Journey }) {
   return (
     <section aria-labelledby="books">
-      <RuledHeading id="books">Books</RuledHeading>
+      <RuledHeading id="books">Key ideas by book</RuledHeading>
       <ul className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
         {j.books.map((b) => (
           <li key={b.id} className={CARD}>
