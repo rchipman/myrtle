@@ -21,8 +21,9 @@ export type BedKind = "music" | "sound";
 export type BedClip = { id: string; src: string; gain: number; kind: BedKind };
 export type Bed = { from: number; to: number; clip: BedClip };
 
-/** How loud a bed sits under the voice at a gain of 1. */
-const LEVEL = 0.32;
+/** How loud a bed sits under the voice at a gain of 1 (every clip is levelled
+ * to -16 LUFS by scripts/audio/level_bed.py). */
+const LEVEL = 0.4;
 /** Seconds to fade in, out or across. */
 const FADE = 2.5;
 /** Seconds to follow a slider. */
