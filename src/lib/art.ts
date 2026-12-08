@@ -55,6 +55,35 @@ const NT_BOOKS = new Set(
 );
 
 /**
+ * Peoples of the name index by the look of their dress (Rob, 2026-12-08: a
+ * group sketch so a people reads as a people). Anyone not listed is an
+ * Israelite tribe or clan, the most common kind.
+ */
+const GROUPS: Array<[PlaceholderKind, string]> = [
+  [
+    "group-canaanite",
+    "amorites arkites arvadites avvim emim girgashite hamathites hivites jebusites kadmonites kenizzites perizzites rephaim sinites zemarites zuzim nephilim archites",
+  ],
+  ["group-egyptian", "anamim lehabim ludim naphtuhim pathrusim sukkiim"],
+  ["group-mesopotamian", "dehavite goiim parthians scythians"],
+  [
+    "group-sea-peoples",
+    "caphtorim casluhim cherethite pelethites kittim dodanim",
+  ],
+  [
+    "group-desert",
+    "asshurim letushim leummim buzites kenite naamathites shuhites meunites meunim horonites edom-people girzites shimeathite sucathite tirathite",
+  ],
+  ["group-first-century", "herodian pharisee sadducee zealot freedmen"],
+  ["group-greco-roman", "epicurean stoic nicolaitans"],
+];
+const GROUP_OF = new Map(
+  GROUPS.flatMap(([kind, ids]) => ids.split(" ").map((id) => [id, kind])),
+);
+const groupStandIn = (id: string): PlaceholderKind =>
+  GROUP_OF.get(id) ?? "group-israelite";
+
+/**
  * The stand-in kind for a name from the Bible's name index (one Myrtle has
  * not written up). People: an Egyptian, Babylonian or Persian, or Roman man
  * by the index's nation or description; otherwise a man or woman of the
@@ -63,6 +92,7 @@ const NT_BOOKS = new Set(
  * concept.
  */
 export function nameStandInKind(e: {
+  id?: string;
   kind: string;
   gender?: "male" | "female";
   first?: string;
@@ -86,6 +116,7 @@ export function nameStandInKind(e: {
       return woman ? "woman-patriarchs" : "man-patriarchs";
     return woman ? "woman" : "man";
   }
+  if (e.kind === "group") return groupStandIn(e.id ?? "");
   if (e.kind !== "place") return "concept";
   const book = (e.first ?? "").split(/[.\s]/)[0];
   if (NT_BOOKS.has(book)) return "place-roman";

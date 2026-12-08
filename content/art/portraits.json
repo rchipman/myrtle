@@ -1084,6 +1084,422 @@
       "review": "pending",
       "placeholder": true,
       "notes": "How the Bible came to be, timeline sketch medallion (Flash). a small open printed Bible on a kitchen table beside a mug of tea and a pair of reading glasses, soft window light"
+    },
+    {
+      "id": "placeholder-group-canaanite",
+      "entity": "person:placeholder-group-canaanite",
+      "kind": "person",
+      "source": "docs/art/reference/placeholder-group-canaanite-v1.png",
+      "accent": "#9E3B2C",
+      "accentName": "deep red",
+      "focus": [
+        0.5,
+        0.4
+      ],
+      "review": "pending",
+      "placeholder": true,
+      "notes": "Stand-in sketch (Flash), unfinished on purpose and faceless. A people: three figures. Unfinished painting of a small group standing close together as one people: three anonymous figures shown from the waist up, a man, a woman and a young boy, Can",
+      "scale": 2
+    },
+    {
+      "id": "placeholder-group-desert",
+      "entity": "person:placeholder-group-desert",
+      "kind": "person",
+      "source": "docs/art/reference/placeholder-group-desert-v1.png",
+      "accent": "#D9A021",
+      "accentName": "saffron",
+      "focus": [
+        0.5,
+        0.4
+      ],
+      "review": "pending",
+      "placeholder": true,
+      "notes": "Stand-in sketch (Flash), unfinished on purpose and faceless. A people: three figures. Unfinished painting of a small group standing close together as one people: three anonymous figures shown from the waist up, a man, a woman and an older man, te",
+      "scale": 2
+    },
+    {
+      "id": "placeholder-group-egyptian",
+      "entity": "person:placeholder-group-egyptian",
+      "kind": "person",
+      "source": "docs/art/reference/placeholder-group-egyptian-v1.png",
+      "accent": "#3A8F8A",
+      "accentName": "turquoise",
+      "focus": [
+        0.5,
+        0.4
+      ],
+      "review": "pending",
+      "placeholder": true,
+      "notes": "Stand-in sketch (Flash), unfinished on purpose and faceless. A people: three figures. Unfinished painting of a small group standing close together as one people: three anonymous figures shown from the waist up, a man, a woman and a young girl, an",
+      "scale": 2
+    },
+    {
+      "id": "placeholder-group-first-century",
+      "entity": "person:placeholder-group-first-century",
+      "kind": "person",
+      "source": "docs/art/reference/placeholder-group-first-century-v1.png",
+      "accent": "#C8A26B",
+      "accentName": "warm ochre",
+      "focus": [
+        0.5,
+        0.4
+      ],
+      "review": "pending",
+      "placeholder": true,
+      "notes": "Stand-in sketch (Flash), unfinished on purpose and faceless. A people: three figures. Unfinished painting of a small group standing close together as one people: three anonymous figures shown from the waist up, a man, a woman and a young girl, Je",
+      "scale": 2
+    },
+    {
+      "id": "placeholder-group-greco-roman",
+      "entity": "person:placeholder-group-greco-roman",
+      "kind": "person",
+      "source": "docs/art/reference/placeholder-group-greco-roman-v1.png",
+      "accent": "#B4562E",
+      "accentName": "terracotta",
+      "focus": [
+        0.5,
+        0.4
+      ],
+      "review": "pending",
+      "placeholder": true,
+      "notes": "Stand-in sketch (Flash), unfinished on purpose and faceless. A people: three figures. Unfinished painting of a small group standing close together as one people: three anonymous figures shown from the waist up, a man, a woman and an older man, to",
+      "scale": 2
+    },
+    {
+      "id": "placeholder-group-israelite",
+      "entity": "person:placeholder-group-israelite",
+      "kind": "person",
+      "source": "docs/art/reference/placeholder-group-israelite-v1.png",
+      "accent": "#7A8B4A",
+      "accentName": "olive",
+      "focus": [
+        0.5,
+        0.4
+      ],
+      "review": "pending",
+      "placeholder": true,
+      "notes": "Stand-in sketch (Flash), unfinished on purpose and faceless. A people: three figures. Unfinished painting of a small group standing close together as one people: three anonymous figures shown from the waist up, a man, a woman and an older grey-be",
+      "scale": 2
+    },
+    {
+      "id": "placeholder-group-mesopotamian",
+      "entity": "person:placeholder-group-mesopotamian",
+      "kind": "person",
+      "source": "docs/art/reference/placeholder-group-mesopotamian-v1.png",
+      "accent": "#C8A26B",
+      "accentName": "warm ochre",
+      "focus": [
+        0.5,
+        0.4
+      ],
+      "review": "pending",
+      "placeholder": true,
+      "notes": "Stand-in sketch (Flash), unfinished on purpose and faceless. A people: three figures. Unfinished painting of a small group standing close together as one people: three anonymous figures shown from the waist up, a man, a woman and a young boy, peo",
+      "scale": 2
+    },
+    {
+      "id": "placeholder-group-sea-peoples",
+      "entity": "person:placeholder-group-sea-peoples",
+      "kind": "person",
+      "source": "docs/art/reference/placeholder-group-sea-peoples-v1.png",
+      "accent": "#4F7A99",
+      "accentName": "sea blue",
+      "focus": [
+        0.5,
+        0.4
+      ],
+      "review": "pending",
+      "placeholder": true,
+      "notes": "Stand-in sketch (Flash), unfinished on purpose and faceless. A people: three figures. Unfinished painting of a small group standing close together as one people: three anonymous figures shown from the waist up, a man, a woman and a young man, Phi",
+      "scale": 2
+    },
+    {
+      "id": "placeholder-place-desert",
+      "entity": "place:placeholder-place-desert",
+      "kind": "place",
+      "source": "docs/art/reference/placeholder-place-desert-v1.png",
+      "accent": "#D9A021",
+      "accentName": "saffron",
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "scale": 1.3,
+      "review": "pending",
+      "placeholder": true,
+      "notes": "Stand-in sketch (Flash), unfinished on purpose and faceless. the open desert wilderness of the Sinai or the Negev, rolling sand and rock, a dry wadi bed, a few acacia trees and distant red mountains, only blocked in"
+    },
+    {
+      "id": "placeholder-place-egyptian-large",
+      "entity": "place:placeholder-place-egyptian-large",
+      "kind": "place",
+      "source": "docs/art/reference/placeholder-place-egyptian-large-v1.png",
+      "accent": "#3A8F8A",
+      "accentName": "turquoise",
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "scale": 1.3,
+      "review": "pending",
+      "placeholder": true,
+      "notes": "Stand-in sketch (Flash), unfinished on purpose and faceless. a great walled city crowded with houses, seen from a distance beside the Nile in Egypt, whitewashed mudbrick buildings, palms and the river with a reed boat wit"
+    },
+    {
+      "id": "placeholder-place-egyptian-medium",
+      "entity": "place:placeholder-place-egyptian-medium",
+      "kind": "place",
+      "source": "docs/art/reference/placeholder-place-egyptian-medium-v1.png",
+      "accent": "#3A8F8A",
+      "accentName": "turquoise",
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "scale": 1.3,
+      "review": "pending",
+      "placeholder": true,
+      "notes": "Stand-in sketch (Flash), unfinished on purpose and faceless. a walled town of a few hundred houses beside the Nile in Egypt, whitewashed mudbrick buildings, palms and the river with a reed boat with a small stone temple p"
+    },
+    {
+      "id": "placeholder-place-egyptian-small",
+      "entity": "place:placeholder-place-egyptian-small",
+      "kind": "place",
+      "source": "docs/art/reference/placeholder-place-egyptian-small-v1.png",
+      "accent": "#3A8F8A",
+      "accentName": "turquoise",
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "scale": 1.3,
+      "review": "pending",
+      "placeholder": true,
+      "notes": "Stand-in sketch (Flash), unfinished on purpose and faceless. a small village of a dozen houses beside the Nile in Egypt, whitewashed mudbrick buildings, palms and the river with a reed boat, only blocked in. No people in "
+    },
+    {
+      "id": "placeholder-place-greco-roman-large",
+      "entity": "place:placeholder-place-greco-roman-large",
+      "kind": "place",
+      "source": "docs/art/reference/placeholder-place-greco-roman-large-v1.png",
+      "accent": "#B4562E",
+      "accentName": "terracotta",
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "scale": 1.3,
+      "review": "pending",
+      "placeholder": true,
+      "notes": "Stand-in sketch (Flash), unfinished on purpose and faceless. a great Greek or Roman city of the first century beside the sea, seen from a hill, red clay-tiled pitched roofs, white marble temples with columns on an acropol"
+    },
+    {
+      "id": "placeholder-place-greco-roman-medium",
+      "entity": "place:placeholder-place-greco-roman-medium",
+      "kind": "place",
+      "source": "docs/art/reference/placeholder-place-greco-roman-medium-v1.png",
+      "accent": "#B4562E",
+      "accentName": "terracotta",
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "scale": 1.3,
+      "review": "pending",
+      "placeholder": true,
+      "notes": "Stand-in sketch (Flash), unfinished on purpose and faceless. a Greek or Roman town of the first century on a coastal plain, red clay-tiled pitched roofs and whitewashed walls, a small white marble temple with columns and "
+    },
+    {
+      "id": "placeholder-place-greco-roman-small",
+      "entity": "place:placeholder-place-greco-roman-small",
+      "kind": "place",
+      "source": "docs/art/reference/placeholder-place-greco-roman-small-v1.png",
+      "accent": "#B4562E",
+      "accentName": "terracotta",
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "scale": 1.3,
+      "review": "pending",
+      "placeholder": true,
+      "notes": "Stand-in sketch (Flash), unfinished on purpose and faceless. a small village of a dozen houses in the Greek and Roman world of the first century, red-tiled roofs and whitewashed walls, only blocked in. No people in focus"
+    },
+    {
+      "id": "placeholder-place-levant-large",
+      "entity": "place:placeholder-place-levant-large",
+      "kind": "place",
+      "source": "docs/art/reference/placeholder-place-levant-large-v1.png",
+      "accent": "#7A8B4A",
+      "accentName": "olive",
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "scale": 1.3,
+      "review": "pending",
+      "placeholder": true,
+      "notes": "Stand-in sketch (Flash), unfinished on purpose and faceless. a great walled city crowded with houses, seen from a distance in the hill country of Canaan and Israel, flat-roofed stone and mudbrick houses, terraced olive gr"
+    },
+    {
+      "id": "placeholder-place-levant-medium",
+      "entity": "place:placeholder-place-levant-medium",
+      "kind": "place",
+      "source": "docs/art/reference/placeholder-place-levant-medium-v1.png",
+      "accent": "#7A8B4A",
+      "accentName": "olive",
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "scale": 1.3,
+      "review": "pending",
+      "placeholder": true,
+      "notes": "Stand-in sketch (Flash), unfinished on purpose and faceless. a modest walled town of a few hundred flat-roofed stone houses on a low hill in Canaan and Israel, one simple city gate, no palace and no temple, terraced olive"
+    },
+    {
+      "id": "placeholder-place-levant-small",
+      "entity": "place:placeholder-place-levant-small",
+      "kind": "place",
+      "source": "docs/art/reference/placeholder-place-levant-small-v1.png",
+      "accent": "#7A8B4A",
+      "accentName": "olive",
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "scale": 1.3,
+      "review": "pending",
+      "placeholder": true,
+      "notes": "Stand-in sketch (Flash), unfinished on purpose and faceless. a tiny open hamlet of eight to ten scattered flat-roofed stone houses with no wall around it, on a hillside in Canaan and Israel, a threshing floor, sheepfolds "
+    },
+    {
+      "id": "placeholder-place-mesopotamian-large",
+      "entity": "place:placeholder-place-mesopotamian-large",
+      "kind": "place",
+      "source": "docs/art/reference/placeholder-place-mesopotamian-large-v1.png",
+      "accent": "#C8A26B",
+      "accentName": "warm ochre",
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "scale": 1.3,
+      "review": "pending",
+      "placeholder": true,
+      "notes": "Stand-in sketch (Flash), unfinished on purpose and faceless. a great walled city crowded with houses, seen from a distance in Mesopotamia on a flat river plain, sun-dried mudbrick buildings, date palms and irrigation cana"
+    },
+    {
+      "id": "placeholder-place-mesopotamian-medium",
+      "entity": "place:placeholder-place-mesopotamian-medium",
+      "kind": "place",
+      "source": "docs/art/reference/placeholder-place-mesopotamian-medium-v1.png",
+      "accent": "#C8A26B",
+      "accentName": "warm ochre",
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "scale": 1.3,
+      "review": "pending",
+      "placeholder": true,
+      "notes": "Stand-in sketch (Flash), unfinished on purpose and faceless. a walled town of a few hundred houses in Mesopotamia on a flat river plain, sun-dried mudbrick buildings, date palms and irrigation canals with thick mudbrick w"
+    },
+    {
+      "id": "placeholder-place-mesopotamian-small",
+      "entity": "place:placeholder-place-mesopotamian-small",
+      "kind": "place",
+      "source": "docs/art/reference/placeholder-place-mesopotamian-small-v1.png",
+      "accent": "#C8A26B",
+      "accentName": "warm ochre",
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "scale": 1.3,
+      "review": "pending",
+      "placeholder": true,
+      "notes": "Stand-in sketch (Flash), unfinished on purpose and faceless. a small village of a dozen houses in Mesopotamia on a flat river plain, sun-dried mudbrick buildings, date palms and irrigation canals, only blocked in"
+    },
+    {
+      "id": "placeholder-place-mountain",
+      "entity": "place:placeholder-place-mountain",
+      "kind": "place",
+      "source": "docs/art/reference/placeholder-place-mountain-v1.png",
+      "accent": "#5D6B7A",
+      "accentName": "slate blue",
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "scale": 1.3,
+      "review": "pending",
+      "placeholder": true,
+      "notes": "Stand-in sketch (Flash), unfinished on purpose and faceless. a high rocky mountain peak rising above lower bare ridges in the lands of the Bible, a few scrubby trees on the slopes, clouds near the summit, only blocked in"
+    },
+    {
+      "id": "placeholder-place-plain",
+      "entity": "place:placeholder-place-plain",
+      "kind": "place",
+      "source": "docs/art/reference/placeholder-place-plain-v1.png",
+      "accent": "#7A8B4A",
+      "accentName": "olive",
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "scale": 1.3,
+      "review": "pending",
+      "placeholder": true,
+      "notes": "Stand-in sketch (Flash), unfinished on purpose and faceless. a broad open valley plain in the lands of the Bible, fields of ripening grain and a few olive trees, low hills on both sides, a dirt track crossing it, only blo"
+    },
+    {
+      "id": "placeholder-place-river",
+      "entity": "place:placeholder-place-river",
+      "kind": "place",
+      "source": "docs/art/reference/placeholder-place-river-v1.png",
+      "accent": "#4F7A99",
+      "accentName": "sea blue",
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "scale": 1.3,
+      "review": "pending",
+      "placeholder": true,
+      "notes": "Stand-in sketch (Flash), unfinished on purpose and faceless. a river winding through a green valley in the lands of the Bible, reeds and tamarisk trees along its banks, low hills beyond, only blocked in. No people in focu"
+    },
+    {
+      "id": "placeholder-place-spring",
+      "entity": "place:placeholder-place-spring",
+      "kind": "place",
+      "source": "docs/art/reference/placeholder-place-spring-v1.png",
+      "accent": "#7A8B4A",
+      "accentName": "olive",
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "scale": 1.3,
+      "review": "pending",
+      "placeholder": true,
+      "notes": "Stand-in sketch (Flash), unfinished on purpose and faceless. a stone-rimmed well and spring at a small oasis in dry country, a few date palms and a stone water trough, bare hills behind, only blocked in. No people in focu"
+    },
+    {
+      "id": "placeholder-place-water",
+      "entity": "place:placeholder-place-water",
+      "kind": "place",
+      "source": "docs/art/reference/placeholder-place-water-v1.png",
+      "accent": "#4F7A99",
+      "accentName": "sea blue",
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "scale": 1.3,
+      "review": "pending",
+      "placeholder": true,
+      "notes": "Stand-in sketch (Flash), unfinished on purpose and faceless. a wide calm sea or lake shore in the lands of the Bible, a pale beach and low headland, a single small sailing boat far out, only blocked in. No people in focus"
     }
   ]
 }
