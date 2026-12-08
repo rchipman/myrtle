@@ -1,7 +1,7 @@
 {
   "id": "the-exodus",
   "title": "The Exodus",
-  "summary": "From slavery in Egypt to the edge of the promised land: the burning bush, the Passover, the sea, Sinai, the tabernacle and forty years in the wilderness.",
+  "summary": "From slavery in Egypt to the edge of the promised land: the burning bush, the Passover, the sea, Sinai, the tabernacle, forty years in the wilderness and Moses' farewell.",
   "kind": "topic",
   "scene": "scene-red-sea",
   "sessions": [
@@ -339,6 +339,109 @@
         "cities-of-refuge-quiz"
       ],
       "reflect": "Moses asked for a shepherd for the people before he thought of himself. Who has shepherded you?",
+      "minutes": 20
+    },
+    {
+      "id": "remember-the-road",
+      "title": "Remember the road",
+      "era": "exodus",
+      "recap": "Israel camps on the plains of Moab, ready to cross the Jordan. Before they go, an old Moses tells the whole story again to a generation who were children at Sinai or not yet born.",
+      "ideas": ["eleven-days-forty-years", "only-a-voice", "alive-here-today"],
+      "seeIt": {
+        "place": "kadesh",
+        "ref": "Deut 1:19",
+        "caption": "Kadesh Barnea, where the people turned back in fear and the forty years began."
+      },
+      "spotlight": {
+        "kind": "theme",
+        "id": "covenant"
+      },
+      "quizzes": [
+        "eleven-days-forty-years-quiz",
+        "only-a-voice-quiz",
+        "alive-here-today-quiz"
+      ],
+      "reflect": "Moses retold the story so a new generation would know it was theirs too. Which part of your story do you want the next generation to know?",
+      "minutes": 20
+    },
+    {
+      "id": "hear-o-israel",
+      "title": "Hear, O Israel",
+      "era": "exodus",
+      "recap": "At the heart of Moses' words is one call: the LORD is one, so love him with everything you have. He reminds Israel they were chosen out of love, not because they were great, and that people live on every word from God.",
+      "ideas": [
+        "hear-o-israel",
+        "the-fewest-of-all-peoples",
+        "not-by-bread-alone",
+        "what-the-lord-asks"
+      ],
+      "spotlight": {
+        "kind": "theme",
+        "id": "love"
+      },
+      "quizzes": [
+        "hear-o-israel-quiz",
+        "the-fewest-of-all-peoples-quiz",
+        "not-by-bread-alone-quiz",
+        "what-the-lord-asks-quiz"
+      ],
+      "reflect": "Moses told Israel to keep these words on their hearts and talk about them at home. Which words do you want to keep that close?",
+      "minutes": 24
+    },
+    {
+      "id": "laws-for-the-land",
+      "title": "Laws for the land",
+      "era": "exodus",
+      "recap": "Moses sets out what life should look like in the land. Open your hand to the poor. Let the king read the law every day. Bring your first fruits with your family's story. And remember two mountains, one for blessing and one for curse.",
+      "ideas": [
+        "open-your-hand",
+        "a-king-with-a-scroll",
+        "a-wandering-aramean",
+        "two-mountains"
+      ],
+      "seeIt": {
+        "place": "mount-gerizim",
+        "ref": "Deut 11:29",
+        "caption": "Mount Gerizim, the mountain of blessing, facing Mount Ebal across the valley at Shechem."
+      },
+      "spotlight": {
+        "kind": "theme",
+        "id": "law"
+      },
+      "quizzes": [
+        "open-your-hand-quiz",
+        "a-king-with-a-scroll-quiz",
+        "a-wandering-aramean-quiz",
+        "two-mountains-quiz"
+      ],
+      "reflect": "Israel brought its first fruits with a story of what God had done for them. What are you thankful for right now?",
+      "minutes": 24
+    },
+    {
+      "id": "from-the-mountaintop",
+      "title": "From the mountaintop",
+      "era": "exodus",
+      "recap": "Moses sets life and death before the people and urges them to choose life. He hands the leadership to Joshua, climbs Mount Nebo, sees the land he will not enter, and dies there.",
+      "ideas": [
+        "choose-life",
+        "be-strong-and-courageous",
+        "the-view-from-nebo"
+      ],
+      "seeIt": {
+        "place": "mount-nebo",
+        "ref": "Deut 34:1",
+        "caption": "Mount Nebo, where Moses looked across the Jordan at the promised land."
+      },
+      "spotlight": {
+        "kind": "theme",
+        "id": "promise"
+      },
+      "quizzes": [
+        "choose-life-quiz",
+        "be-strong-and-courageous-quiz",
+        "the-view-from-nebo-quiz"
+      ],
+      "reflect": "Moses saw the promise from far off and trusted it anyway. What promise are you still waiting to see?",
       "minutes": 20
     }
   ],
