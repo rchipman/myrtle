@@ -226,6 +226,7 @@ export function validate(
       !(PLACEHOLDER_KINDS as readonly string[]).includes(
         p.id.replace(/^placeholder-/, ""),
       ) &&
+      !p.id.startsWith("placeholder-canon-") &&
       !(
         p.kind === "theme" &&
         themeIds.has(p.id.replace(/^placeholder-theme-/, ""))

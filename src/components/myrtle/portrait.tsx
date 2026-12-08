@@ -3,7 +3,7 @@ import { createElement } from "react";
 import { getPortrait, portraitSrc, standIn } from "@/lib/art";
 import { PLACEHOLDER_KINDS, type PlaceholderKind } from "@/lib/content/schema";
 import { cn } from "@/lib/cn";
-import { themeEmblem } from "@/lib/theme-emblems";
+import { canonEmblem, themeEmblem } from "@/lib/theme-emblems";
 import {
   Amphora,
   Coins,
@@ -183,6 +183,8 @@ function kindIcon(id: string, kind?: string): LucideIcon {
   const stand = id.startsWith("placeholder-") ? id.slice(12) : undefined;
   if (stand && ARTIFACT_ICONS[stand]) return ARTIFACT_ICONS[stand];
   if (stand?.startsWith("theme-")) return themeEmblem(stand.slice(6));
+  const step = stand?.startsWith("canon-") && canonEmblem(stand.slice(6));
+  if (step) return step;
   const k = stand ?? kind ?? "";
   if (k.startsWith("place")) return MapPin;
   if (k.startsWith("artifact") || k === "object") return Amphora;

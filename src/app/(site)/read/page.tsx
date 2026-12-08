@@ -17,6 +17,7 @@ import Image from "next/image";
 import { CoverFan } from "@/components/myrtle/cover-fan";
 import { Bookshelf } from "@/components/myrtle/bookshelf";
 import { Portrait, PortraitPlaceholder } from "@/components/myrtle/portrait";
+import { getPortrait } from "@/lib/art";
 import { Medallion, ThemeMedallion } from "@/components/myrtle/theme-medallion";
 import { ReadingDesk } from "@/components/myrtle/reading-desk";
 import { RuledHeading } from "@/components/myrtle/ornament";
@@ -82,60 +83,71 @@ const CAME_TO_BE: Array<{
   title: string;
   text: string;
   icon: LucideIcon;
+  /** Its sketch medallion, placeholder-canon-<sketch> (Rob, 2026-12-08). */
+  sketch: string;
 }> = [
   {
     when: "Before writing",
     title: "Told aloud",
     text: "Many of the stories were likely passed on by word of mouth for generations, in families, at feasts and at shrines, before anyone wrote them down.",
     icon: Ear,
+    sketch: "told-aloud",
   },
   {
     when: "About 1000 BC to AD 100",
     title: "Written down",
     text: "Poets, prophets, priests, historians and apostles wrote over more than a thousand years. Scholars debate when the oldest parts took written form.",
     icon: Feather,
+    sketch: "written-down",
   },
   {
     when: "From the 200s BC",
     title: "Put into Greek",
     text: "Jews in Egypt translated their scriptures into Greek, the common language of the day. This Greek Bible, the Septuagint, is the one the first Christians often quoted.",
     icon: Languages,
+    sketch: "greek",
   },
   {
     when: "AD 367",
     title: "The 27 books listed",
     text: "Bishop Athanasius of Alexandria listed the 27 books of the New Testament we know today. Christians had used most of them for centuries; councils soon agreed. The Jewish scriptures had settled into shape over the centuries before.",
     icon: Library,
+    sketch: "canon",
   },
   {
     when: "About AD 600 to 1000",
     title: "Copied with care",
     text: "Jewish scribes called the Masoretes copied the Hebrew text letter by letter and added marks for its vowels. Their work stands behind every Old Testament today.",
     icon: BookCopy,
+    sketch: "masoretes",
   },
   {
     when: "About 1455",
     title: "Printed",
     text: "Gutenberg's press printed a Latin Bible, and soon Bibles were being printed in the languages people spoke at home.",
     icon: Printer,
+    sketch: "printed",
   },
   {
     when: "1611",
     title: "The King James Version",
     text: "Forty-seven scholars, working for King James I, made the English Bible whose phrases still fill English speech.",
     icon: Crown,
+    sketch: "kjv",
   },
   {
     when: "1947",
     title: "The Dead Sea Scrolls found",
     text: "Shepherds near the Dead Sea found jars of scrolls, some more than two thousand years old: Hebrew copies about a thousand years older than any known before.",
     icon: Search,
+    sketch: "scrolls",
   },
   {
     when: "Today",
     title: "Your translation",
     text: "Translators work from the oldest copies scholars can find and compare them line by line. Catholic and Orthodox Bibles also keep a few books that Protestant Bibles leave out.",
     icon: BookOpenText,
+    sketch: "today",
   },
 ];
 
@@ -319,10 +331,10 @@ export default function Page() {
               over more than a thousand years, in Hebrew, Aramaic and Greek.
               Here is how it reached you.
             </p>
-            <ol className="relative mt-(--space-5) space-y-(--space-5) before:absolute before:top-2 before:bottom-2 before:left-[21px] before:w-0.5 before:bg-gilt/40">
+            <ol className="relative mt-(--space-5) space-y-(--space-5) before:absolute before:top-2 before:bottom-2 before:left-[27px] before:w-0.5 before:bg-gilt/40">
               {CAME_TO_BE.map((step) => (
                 <li key={step.title} className="relative flex gap-(--space-4)">
-                  <Medallion icon={step.icon} />
+                  <StepMedallion step={step} />
                   <div className="min-w-0 pt-0.5 font-ui text-sm">
                     <p className="type-ui-overline text-ink-muted">
                       {step.when}
@@ -430,4 +442,14 @@ function fanOf(books: BookInfo[], written: Map<string, string>) {
       name: b.name,
       cover: coverOf(bookSlug(b)),
     }));
+}
+
+/** A timeline step's sketch, or its icon when there is none. */
+function StepMedallion({ step }: { step: (typeof CAME_TO_BE)[number] }) {
+  const id = `placeholder-canon-${step.sketch}`;
+  return getPortrait(id) ? (
+    <Portrait id={id} size={56} variant="medallion" alt="" />
+  ) : (
+    <Medallion icon={step.icon} size={56} />
+  );
 }

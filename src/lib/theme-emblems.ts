@@ -5,6 +5,14 @@
  * hides AI art.
  */
 import {
+  BookCopy,
+  BookOpenText,
+  Ear,
+  Feather,
+  Languages,
+  Library,
+  Printer,
+  Search,
   Anchor,
   Apple,
   Compass,
@@ -61,4 +69,21 @@ const EMBLEM: Record<string, LucideIcon> = {
 
 export function themeEmblem(id: string): LucideIcon {
   return EMBLEM[id] ?? Sparkles;
+}
+
+/** The Read page timeline's steps (placeholder-canon-<step>), for when AI art is off. */
+const CANON: Record<string, LucideIcon> = {
+  "told-aloud": Ear,
+  "written-down": Feather,
+  greek: Languages,
+  canon: Library,
+  masoretes: BookCopy,
+  printed: Printer,
+  kjv: Crown,
+  scrolls: Search,
+  today: BookOpenText,
+};
+
+export function canonEmblem(step: string): LucideIcon | undefined {
+  return CANON[step];
 }
