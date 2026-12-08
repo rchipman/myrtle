@@ -1,0 +1,57 @@
+{
+  "cues": [
+    {
+      "at": "3-4",
+      "to": "name:jacob"
+    },
+    {
+      "at": "4",
+      "to": "event:jacob-at-bethel-hosea"
+    },
+    {
+      "at": "7",
+      "to": "thing",
+      "title": "Dishonest scales",
+      "text": "Merchants weighed silver on hand scales. A false weight let them cheat the buyer."
+    },
+    {
+      "at": "11",
+      "to": "name:gilead"
+    },
+    {
+      "at": "13",
+      "to": "thing",
+      "title": "By a prophet",
+      "text": "The prophet who led Israel out of Egypt was Moses, though Hosea does not name him here."
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-6",
+      "title": "Jacob wrestled",
+      "place": "bethel",
+      "cast": ["hosea", "jacob", "esau"],
+      "notes": [
+        {
+          "at": "3",
+          "text": "Jacob's name sounds like the Hebrew word for heel. Genesis 25:26 says he was born grasping Esau's heel."
+        },
+        {
+          "at": "4",
+          "text": "Genesis 32 tells of the wrestling, and Genesis 28 and 35 tell of God meeting Jacob at Bethel."
+        }
+      ]
+    },
+    {
+      "at": "7-14",
+      "title": "Merchant and prophet",
+      "place": "gilead",
+      "notes": [
+        {
+          "at": "12",
+          "text": "Jacob served Laban fourteen years for his wives Rachel and Leah (Genesis 29)."
+        }
+      ]
+    }
+  ]
+}

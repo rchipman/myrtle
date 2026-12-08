@@ -1,0 +1,42 @@
+{
+  "id": "hosea-chapter-11",
+  "book": "hosea",
+  "chapter": 11,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "With what did God lead his people?",
+      "choices": [
+        "A rod of iron",
+        "A pillar of fire",
+        "Cords of kindness",
+        "A great army"
+      ],
+      "answer": 2,
+      "explanation": "I led them with cords of kindness, with ropes of love",
+      "ref": "Hos 11:4"
+    },
+    {
+      "id": "q2",
+      "prompt": "When the LORD roars like a lion, from where will his children come trembling?",
+      "choices": [
+        "From the north",
+        "From the desert",
+        "From the sea",
+        "From the west"
+      ],
+      "answer": 3,
+      "explanation": "His children will come trembling from the west.",
+      "ref": "Hos 11:10"
+    },
+    {
+      "id": "q3",
+      "prompt": "From Assyria they will come trembling like what?",
+      "choices": ["Doves", "Sheep", "Eagles", "Deer"],
+      "answer": 0,
+      "explanation": "like doves from the land of Assyria.",
+      "ref": "Hos 11:11"
+    }
+  ],
+  "status": "draft"
+}

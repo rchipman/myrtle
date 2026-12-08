@@ -1,0 +1,57 @@
+{
+  "book": "hosea",
+  "chapter": 1,
+  "quotes": [
+    {
+      "id": "q1",
+      "from": [2, 54],
+      "to": [2, 201],
+      "text": "“Go, take a prostitute as your wife and have children of adultery, because this land is flagrantly prostituting itself by departing from the LORD.”",
+      "checked": true,
+      "who": "lord"
+    },
+    {
+      "id": "q2",
+      "from": [4, 29],
+      "to": [5, 73],
+      "text": "“Name him Jezreel, for soon I will bring the bloodshed of Jezreel upon the house of Jehu, and I will put an end to the kingdom of Israel. And on that day I will break the bow of Israel in the Valley of Jezreel.”",
+      "checked": true,
+      "who": "lord"
+    },
+    {
+      "id": "q3",
+      "from": [6, 80],
+      "to": [7, 153],
+      "text": "“Name her Lo-ruhamah, for I will no longer have compassion on the house of Israel, that I should ever forgive them. Yet I will have compassion on the house of Judah, and I will save them—not by bow or sword or war, not by horses and cavalry, but by the LORD their God.”",
+      "checked": true,
+      "who": "lord"
+    },
+    {
+      "id": "q4",
+      "from": [9, 19],
+      "to": [11, 184],
+      "text": "“Name him Lo-ammi, for you are not My people, and I am not your God. Yet the number of the Israelites will be like the sand of the sea, which cannot be measured or counted. And it will happen that in the very place where it was said to them, ‘You are not My people,’ they will be called ‘sons of the living God.’ Then the people of Judah and of Israel will be gathered together, and they will appoint for themselves one leader, and will go up out of the land. For great will be the day of Jezreel.",
+      "checked": true,
+      "open": true,
+      "who": "lord"
+    },
+    {
+      "id": "q5",
+      "from": [10, 173],
+      "to": [10, 197],
+      "text": "‘You are not My people,’",
+      "checked": true,
+      "within": "q4",
+      "who": "lord"
+    },
+    {
+      "id": "q6",
+      "from": [10, 218],
+      "to": [10, 243],
+      "text": "‘sons of the living God.’",
+      "checked": true,
+      "within": "q4",
+      "label": "someone"
+    }
+  ]
+}

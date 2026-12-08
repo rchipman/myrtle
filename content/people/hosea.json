@@ -1,0 +1,69 @@
+{
+  "kind": "person",
+  "id": "hosea",
+  "name": "Hosea",
+  "say": {
+    "respell": "hoh-ZAY-uh"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "הוֹשֵׁעַ",
+    "translit": "Hoshea"
+  },
+  "aliases": ["Osee", "Hoshea son of Beeri"],
+  "placeholder": "man",
+  "summary": "A prophet of the northern kingdom of Israel in its last decades, son of Beeri. God told him to marry Gomer, and his family became a picture of God and Israel.",
+  "claims": [
+    {
+      "text": "The word of the LORD came to Hosea son of Beeri in the days of Uzziah, Jotham, Ahaz and Hezekiah, and of Jeroboam son of Jehoash.",
+      "certainty": "scripture",
+      "refs": ["Hos 1:1"]
+    },
+    {
+      "text": "God told Hosea to marry, and he married Gomer daughter of Diblaim.",
+      "certainty": "scripture",
+      "refs": ["Hos 1:2-3"]
+    },
+    {
+      "text": "Hosea named his children Jezreel, Lo-ruhamah and Lo-ammi at God's command.",
+      "certainty": "scripture",
+      "refs": ["Hos 1:4-9"]
+    },
+    {
+      "text": "Hosea's name means salvation, and it was also the first name of Joshua son of Nun.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-hosea"]
+    },
+    {
+      "text": "Hosea was active from the reign of Jeroboam II into the reign of Hoshea, the last king of Israel.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-hosea"]
+    },
+    {
+      "text": "The Talmud calls Hosea the greatest prophet of his generation.",
+      "certainty": "tradition",
+      "sources": ["wikipedia-hosea"]
+    },
+    {
+      "text": "A tomb at Safed is shown as Hosea's by later tradition, but the Jewish Encyclopedia called the tradition historically worthless.",
+      "certainty": "tradition",
+      "sources": ["wikipedia-hosea"]
+    }
+  ],
+  "tags": {
+    "passages": ["Hos 1:1-3:5", "Num 13:16", "Rom 9:25"],
+    "people": [
+      "gomer-hos-1-3",
+      "jezreel-hos-1-4",
+      "lo-ruhamah",
+      "lo-ammi",
+      "jeroboam-ii",
+      "uzziah",
+      "jotham",
+      "ahaz",
+      "hezekiah"
+    ],
+    "places": ["samaria", "bethel", "jezreel"]
+  },
+  "status": "draft"
+}

@@ -1,0 +1,49 @@
+{
+  "kind": "place",
+  "id": "lebanon",
+  "name": "Lebanon",
+  "say": {
+    "respell": "LEB-uh-nun"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "לְבָנוֹן",
+    "translit": "Levanon"
+  },
+  "aliases": [],
+  "placeholder": "place-israel",
+  "summary": "The mountain range north of Israel, famous for its tall cedars. Solomon used its timber for the temple, and Hosea pictures Israel rooted like its trees.",
+  "claims": [
+    {
+      "text": "Solomon asked Hiram for cedars of Lebanon to build the temple.",
+      "certainty": "scripture",
+      "refs": ["1Kgs 5:6"]
+    },
+    {
+      "text": "Israel will take root like the cedars of Lebanon.",
+      "certainty": "scripture",
+      "refs": ["Hos 14:5"]
+    },
+    {
+      "text": "His renown will be like the wine of Lebanon.",
+      "certainty": "scripture",
+      "refs": ["Hos 14:7"]
+    },
+    {
+      "text": "The righteous will grow like a cedar in Lebanon.",
+      "certainty": "scripture",
+      "refs": ["Ps 92:12"]
+    }
+  ],
+  "tags": {
+    "passages": ["Deut 3:25", "1Kgs 5:6-10", "Ps 92:12", "Hos 14:5-7"],
+    "people": ["solomon", "hosea"]
+  },
+  "location": {
+    "lat": 33.54,
+    "lon": 35.583611,
+    "confidence": "certain",
+    "sources": ["openbible-geocoding"]
+  },
+  "status": "draft"
+}

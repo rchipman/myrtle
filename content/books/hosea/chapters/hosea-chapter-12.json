@@ -1,0 +1,32 @@
+{
+  "id": "hosea-chapter-12",
+  "book": "hosea",
+  "chapter": 12,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What does Ephraim feed on?",
+      "choices": ["Bread", "The wind", "Honey", "Dust"],
+      "answer": 1,
+      "explanation": "Ephraim feeds on the wind",
+      "ref": "Hos 12:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "What does the merchant love to use?",
+      "choices": ["Fair weights", "Gold coins", "Dishonest scales", "A ledger"],
+      "answer": 2,
+      "explanation": "A merchant loves to defraud with dishonest scales in his hands.",
+      "ref": "Hos 12:7"
+    },
+    {
+      "id": "q3",
+      "prompt": "What did Jacob tend for a wife?",
+      "choices": ["Camels", "Vines", "Cattle", "Sheep"],
+      "answer": 3,
+      "explanation": "for a wife he tended sheep.",
+      "ref": "Hos 12:12"
+    }
+  ],
+  "status": "draft"
+}

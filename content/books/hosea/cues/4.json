@@ -1,0 +1,57 @@
+{
+  "cues": [
+    {
+      "at": "1-6",
+      "to": "idea:lack-of-knowledge"
+    },
+    {
+      "at": "12",
+      "to": "thing",
+      "title": "Divining rods",
+      "text": "People tried to learn the future with sticks or rods. Hosea mocks his hearers for asking a piece of wood for answers."
+    },
+    {
+      "at": "13",
+      "to": "word:high-place"
+    },
+    {
+      "at": "15",
+      "to": "name:beth-aven"
+    },
+    {
+      "at": "16",
+      "to": "thing",
+      "title": "A stubborn heifer",
+      "text": "A young cow that will not take the yoke cannot be led out to an open meadow like a lamb."
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-10",
+      "title": "No knowledge of God",
+      "cast": ["hosea"],
+      "notes": [
+        {
+          "at": "4",
+          "text": "Priests were meant to teach God's law to the people. Hosea blames them first."
+        }
+      ]
+    },
+    {
+      "at": "11-19",
+      "title": "Wood and stone",
+      "place": "bethel",
+      "cast": ["ephraim"],
+      "notes": [
+        {
+          "at": "15",
+          "text": "Beth-aven means house of wickedness. It may be Hosea's mocking name for Bethel, house of God."
+        },
+        {
+          "at": "17",
+          "text": "Ephraim was the largest tribe of the north. Hosea often uses it as a name for the whole kingdom of Israel."
+        }
+      ]
+    }
+  ]
+}

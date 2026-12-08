@@ -1,0 +1,37 @@
+{
+  "id": "hosea-chapter-6",
+  "book": "hosea",
+  "chapter": 6,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Like what will the LORD come to us?",
+      "choices": [
+        "Like the wind",
+        "Like a lion",
+        "Like a king",
+        "Like the rain"
+      ],
+      "answer": 3,
+      "explanation": "He will come to us like the rain",
+      "ref": "Hos 6:3"
+    },
+    {
+      "id": "q2",
+      "prompt": "Which place is called a city of evildoers?",
+      "choices": ["Gilead", "Gaza", "Sidon", "Shiloh"],
+      "answer": 0,
+      "explanation": "Gilead is a city of evildoers",
+      "ref": "Hos 6:8"
+    },
+    {
+      "id": "q3",
+      "prompt": "On the way to which town do the band of priests murder?",
+      "choices": ["Bethel", "Shechem", "Hebron", "Jericho"],
+      "answer": 1,
+      "explanation": "they murder on the way to Shechem",
+      "ref": "Hos 6:9"
+    }
+  ],
+  "status": "draft"
+}

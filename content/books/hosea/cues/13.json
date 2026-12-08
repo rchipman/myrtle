@@ -1,0 +1,56 @@
+{
+  "cues": [
+    {
+      "at": "1-3",
+      "to": "word:threshing-floor"
+    },
+    {
+      "at": "2",
+      "to": "thing",
+      "title": "Kissing calves",
+      "text": "People honored an idol by kissing it. 1 Kings 19:18 speaks of mouths that have kissed Baal."
+    },
+    {
+      "at": "4-8",
+      "to": "idea:o-death-where-is-your-sting"
+    },
+    {
+      "at": "14",
+      "to": "word:ransom"
+    },
+    {
+      "at": "15",
+      "to": "thing",
+      "title": "The east wind",
+      "text": "The hot east wind blew in from the desert, drying up springs and withering plants."
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-8",
+      "title": "No Savior besides Me",
+      "cast": ["hosea", "ephraim"],
+      "notes": [
+        {
+          "at": "5",
+          "text": "God reminds Israel that he cared for them in the wilderness, in the land of drought."
+        }
+      ]
+    },
+    {
+      "at": "9-16",
+      "title": "Where, O Death?",
+      "place": "samaria",
+      "notes": [
+        {
+          "at": "14",
+          "text": "Paul quotes this verse from the Greek in 1 Corinthians 15:55."
+        },
+        {
+          "at": "16",
+          "text": "Samaria fell to Assyria after a siege of three years (2 Kings 17:5-6), about 722 BC."
+        }
+      ]
+    }
+  ]
+}

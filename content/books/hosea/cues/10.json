@@ -1,0 +1,56 @@
+{
+  "cues": [
+    {
+      "at": "1-2",
+      "to": "word:standing-stone"
+    },
+    {
+      "at": "5-6",
+      "to": "event:the-calf-of-beth-aven"
+    },
+    {
+      "at": "8",
+      "to": "word:high-place"
+    },
+    {
+      "at": "12",
+      "to": "idea:sow-the-wind"
+    },
+    {
+      "at": "14",
+      "to": "event:beth-arbel-devastated"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-8",
+      "title": "A luxuriant vine",
+      "place": "samaria",
+      "cast": ["hosea"],
+      "notes": [
+        {
+          "at": "6",
+          "text": "The calf idol would be carried off to Assyria as tribute to the great king."
+        },
+        {
+          "at": "8",
+          "text": "Jesus echoed these words on the way to the cross (Luke 23:30)."
+        }
+      ]
+    },
+    {
+      "at": "9-15",
+      "title": "Break up your fallow ground",
+      "notes": [
+        {
+          "at": "12",
+          "text": "Fallow ground is land left unplowed. Breaking it up gets it ready for new seed."
+        },
+        {
+          "at": "14",
+          "text": "Shalman may be Shalmaneser, king of Assyria, or Salamanu, a king of Moab. No one is sure."
+        }
+      ]
+    }
+  ]
+}

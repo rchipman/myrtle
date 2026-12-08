@@ -1,0 +1,31 @@
+{
+  "id": "the-samaria-ostraca",
+  "title": "Wine and oil receipts from Samaria",
+  "claim": {
+    "text": "In 1910 archaeologists at Samaria found 102 pieces of broken pottery with writing in ink. They record deliveries of aged wine and fine olive oil to the royal city. Some give a king's year nine or year fifteen, and one theory links them to Jeroboam II, the king named in Hosea 1:1. In Hosea 2:8, God says it was he who gave Israel the grain, new wine and oil.",
+    "certainty": "consensus",
+    "sources": ["wikipedia-samaria-ostraca"]
+  },
+  "tags": {
+    "passages": ["Hos 2:8", "Hos 1:1"],
+    "people": ["jeroboam-ii", "hosea"],
+    "places": ["samaria"],
+    "time": {
+      "from": -800,
+      "to": -725,
+      "certainty": "consensus",
+      "sources": ["wikipedia-samaria-ostraca"],
+      "note": "Dated by their handwriting and the layer they were found in, about the first half of the 700s BC."
+    }
+  },
+  "image": {
+    "src": "/art/facts/samaria-ostraca-house.webp",
+    "alt": "An old black and white photo of workers digging among stone walls on a hillside at Samaria.",
+    "title": "Digging at the Ostraca House, Samaria, early 1900s. Matson Collection, Library of Congress",
+    "credit": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Northern_views._The_excavations_at_Samaria._Excavating_the_Ostraca_House_LOC_matpc.22587.jpg",
+    "status": "draft"
+  },
+  "from": "/read/hosea/i-will-betroth-you",
+  "status": "draft"
+}

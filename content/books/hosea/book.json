@@ -1,0 +1,107 @@
+{
+  "id": "hosea",
+  "osis": "Hos",
+  "title": "Hosea",
+  "genre": "prophets",
+  "bigIdea": "God tells a prophet to marry a woman who will be unfaithful, so his own home becomes a picture of Israel. Hurt and angry, God still cannot let his people go.",
+  "context": {
+    "author": {
+      "text": "The book names Hosea son of Beeri as the prophet whose words it records. How much of the book comes from him and how much from later editors is debated.",
+      "certainty": "debated",
+      "refs": ["Hos 1:1"],
+      "sources": ["wikipedia-book-of-hosea", "wikipedia-hosea"],
+      "positions": [
+        {
+          "label": "Hosea's own words",
+          "text": "Many scholars since the 1800s have dated Hosea and most of his book to the time of Jeroboam II. He was the only prophet of the northern kingdom in his day to leave written prophecy.",
+          "sources": ["wikipedia-hosea", "wikipedia-book-of-hosea"]
+        },
+        {
+          "label": "Shaped by editors",
+          "text": "Some studies since the 1980s argue that editors gave the book its unity. They differ a great deal on how many stages there were and how much goes back to Hosea himself.",
+          "sources": ["wikipedia-book-of-hosea", "wikipedia-hosea"]
+        }
+      ]
+    },
+    "setting": {
+      "text": "Hosea preached in the northern kingdom of Israel in its last decades, from the rich years of Jeroboam II to the fall of Samaria to Assyria. Kings rose and fell quickly, and Israel swung between Egypt and Assyria for help.",
+      "certainty": "scripture",
+      "refs": ["Hos 1:1", "Hos 7:11", "2Kgs 15:8-31", "2Kgs 17:1-6"]
+    },
+    "date": {
+      "text": "Hosea's work began in the reign of Jeroboam II, who died about 750 BC, and went on for decades, probably close to the fall of Samaria in about 722 BC. The bulk of the book is usually dated to Jeroboam's time and the years after.",
+      "certainty": "consensus",
+      "refs": ["Hos 1:1"],
+      "sources": ["wikipedia-hosea", "wikipedia-book-of-hosea"]
+    },
+    "manuscripts": {
+      "text": "Pieces of Hosea survive among the Dead Sea Scrolls, in scrolls of the Twelve Prophets copied in the 1st century BC, and two Qumran scrolls explain its verses line by line. The oldest complete Hebrew copy is in the Leningrad Codex of AD 1008.",
+      "certainty": "consensus",
+      "sources": [
+        "wikipedia-hosea-1",
+        "wikipedia-hosea-13",
+        "wikipedia-pesher",
+        "wikipedia-dead-sea-scrolls",
+        "wikipedia-leningrad-codex"
+      ]
+    }
+  },
+  "storyPlace": "divided-kingdom",
+  "readingMinutes": 25,
+  "arcs": [
+    {
+      "id": "the-marriage",
+      "title": "The marriage",
+      "range": "Hos 1-3",
+      "summary": "Hosea marries Gomer and gives their children names that sound like judgment. Then God speaks of winning his people back, and Hosea buys back his wife."
+    },
+    {
+      "id": "the-case-against-israel",
+      "title": "The case against Israel",
+      "range": "Hos 4-10",
+      "summary": "God brings charges against a nation that has forgotten him. Its love fades like the morning dew, its kings fall, and it has sown the wind."
+    },
+    {
+      "id": "love-that-will-not-let-go",
+      "title": "Love that will not let go",
+      "range": "Hos 11-14",
+      "summary": "God remembers teaching Israel to walk and cannot give him up. After the warnings comes a last call: return, and I will heal you."
+    }
+  ],
+  "tags": {
+    "passages": [
+      "Hos 1:2",
+      "Hos 2:19",
+      "Hos 3:1",
+      "Hos 4:6",
+      "Hos 6:6",
+      "Hos 8:7",
+      "Hos 11:1",
+      "Hos 11:8",
+      "Hos 13:14",
+      "Hos 14:1"
+    ],
+    "people": [
+      "hosea",
+      "gomer-hos-1-3",
+      "jezreel-hos-1-4",
+      "lo-ruhamah",
+      "lo-ammi",
+      "jeroboam-ii",
+      "uzziah",
+      "hoshea",
+      "jacob"
+    ],
+    "places": [
+      "samaria",
+      "jezreel",
+      "bethel",
+      "gilgal",
+      "egypt",
+      "assyria",
+      "achor-valley"
+    ],
+    "themes": ["covenant", "sin", "grace", "hope", "love"]
+  },
+  "status": "draft"
+}

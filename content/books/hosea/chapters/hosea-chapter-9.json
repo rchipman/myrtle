@@ -1,0 +1,37 @@
+{
+  "id": "hosea-chapter-9",
+  "book": "hosea",
+  "chapter": 9,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "How did God first find Israel?",
+      "choices": [
+        "Like grapes in the wilderness",
+        "Like a lost child",
+        "Like a fallen cedar",
+        "Like a dry well"
+      ],
+      "answer": 0,
+      "explanation": "I found Israel like grapes in the wilderness.",
+      "ref": "Hos 9:10"
+    },
+    {
+      "id": "q2",
+      "prompt": "Where does all their evil appear?",
+      "choices": ["At Dan", "At Gilgal", "At Gibeah", "At Samaria"],
+      "answer": 1,
+      "explanation": "All their evil appears at Gilgal",
+      "ref": "Hos 9:15"
+    },
+    {
+      "id": "q3",
+      "prompt": "What will they become among the nations?",
+      "choices": ["Rulers", "Teachers", "Wanderers", "Slaves"],
+      "answer": 2,
+      "explanation": "and they shall be wanderers among the nations.",
+      "ref": "Hos 9:17"
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,42 @@
+{
+  "id": "hosea-chapter-4",
+  "book": "hosea",
+  "chapter": 4,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What happens to the fish of the sea when the land mourns?",
+      "choices": [
+        "They multiply",
+        "They disappear",
+        "They are caught",
+        "They turn red"
+      ],
+      "answer": 1,
+      "explanation": "even the fish of the sea disappear.",
+      "ref": "Hos 4:3"
+    },
+    {
+      "id": "q2",
+      "prompt": "Finish the saying: like people, like ...",
+      "choices": ["King", "Prophet", "Priest", "Father"],
+      "answer": 2,
+      "explanation": "And it shall be like people, like priest.",
+      "ref": "Hos 4:9"
+    },
+    {
+      "id": "q3",
+      "prompt": "Israel is as obstinate as what?",
+      "choices": [
+        "A wild donkey",
+        "A lost sheep",
+        "A mule",
+        "A stubborn heifer"
+      ],
+      "answer": 3,
+      "explanation": "For Israel is as obstinate as a stubborn heifer.",
+      "ref": "Hos 4:16"
+    }
+  ],
+  "status": "draft"
+}

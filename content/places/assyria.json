@@ -1,0 +1,54 @@
+{
+  "kind": "place",
+  "id": "assyria",
+  "name": "Assyria",
+  "say": {
+    "respell": "uh-SEER-ee-uh"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "אַשּׁוּר",
+    "translit": "ʾAshshur"
+  },
+  "aliases": ["Ashur"],
+  "placeholder": "place-israel",
+  "summary": "A great empire on the upper Tigris River in what is now Iraq. In Hosea's day its armies took the northern kingdom of Israel into exile.",
+  "claims": [
+    {
+      "text": "Ephraim went to Assyria, but the great king could not cure him.",
+      "certainty": "scripture",
+      "refs": ["Hos 5:13"]
+    },
+    {
+      "text": "In the ninth year of Hoshea, the king of Assyria captured Samaria and carried Israel away to Assyria.",
+      "certainty": "scripture",
+      "refs": ["2Kgs 17:6"]
+    },
+    {
+      "text": "Assyria will not save us.",
+      "certainty": "scripture",
+      "refs": ["Hos 14:3"]
+    },
+    {
+      "text": "Assyria was a Mesopotamian civilization that lasted from about the 21st to the 7th century BC. Its Neo-Assyrian empire, from 911 to 609 BC, is called the first true military superpower.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-assyria"]
+    },
+    {
+      "text": "Samaria fell in about 722 BC after a three-year siege, and the Assyrians deported many of the Israelites.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-hoshea"]
+    }
+  ],
+  "tags": {
+    "passages": ["Hos 5:13", "Hos 11:5", "2Kgs 15:19-20", "2Kgs 17:1-6"],
+    "people": ["hosea", "hoshea", "tiglath-pileser", "shalmaneser"]
+  },
+  "location": {
+    "lat": 35.456667,
+    "lon": 43.2625,
+    "confidence": "certain",
+    "sources": ["openbible-geocoding"]
+  },
+  "status": "draft"
+}

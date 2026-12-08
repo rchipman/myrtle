@@ -1,0 +1,37 @@
+{
+  "id": "hosea-chapter-10",
+  "book": "hosea",
+  "chapter": 10,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "As Israel's fruit increased, what else increased?",
+      "choices": ["His flocks", "His armies", "His palaces", "The altars"],
+      "answer": 3,
+      "explanation": "The more his fruit increased, the more he increased the altars.",
+      "ref": "Hos 10:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "The people of Samaria fear for which calf?",
+      "choices": [
+        "The calf of Beth-aven",
+        "The calf of Dan",
+        "The calf of Gilgal",
+        "The calf of Shechem"
+      ],
+      "answer": 0,
+      "explanation": "The people of Samaria will fear for the calf of Beth-aven.",
+      "ref": "Hos 10:5"
+    },
+    {
+      "id": "q3",
+      "prompt": "Ephraim is a well-trained heifer that loves to do what?",
+      "choices": ["Run", "Thresh", "Graze", "Plow"],
+      "answer": 1,
+      "explanation": "Ephraim is a well-trained heifer that loves to thresh",
+      "ref": "Hos 10:11"
+    }
+  ],
+  "status": "draft"
+}

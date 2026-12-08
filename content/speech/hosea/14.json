@@ -1,0 +1,23 @@
+{
+  "book": "hosea",
+  "chapter": 14,
+  "quotes": [
+    {
+      "id": "q1",
+      "from": [2, 59],
+      "to": [3, 164],
+      "text": "“Take away all our iniquity and receive us graciously, that we may present the fruit of our lips. Assyria will not save us, nor will we ride on horses. We will never again say, ‘Our gods!’ to the work of our own hands. For in You the fatherless find compassion.”",
+      "checked": true,
+      "who": "israel"
+    },
+    {
+      "id": "q2",
+      "from": [3, 79],
+      "to": [3, 90],
+      "text": "‘Our gods!’",
+      "checked": true,
+      "within": "q1",
+      "who": "israel"
+    }
+  ]
+}

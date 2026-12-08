@@ -1,0 +1,47 @@
+{
+  "id": "hosea-chapter-1",
+  "book": "hosea",
+  "chapter": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Where will God break the bow of Israel?",
+      "choices": [
+        "In the Valley of Jezreel",
+        "At the Jordan",
+        "At Bethel",
+        "On Mount Carmel"
+      ],
+      "answer": 0,
+      "explanation": "I will break the bow of Israel in the Valley of Jezreel.",
+      "ref": "Hos 1:5"
+    },
+    {
+      "id": "q2",
+      "prompt": "How will God save the house of Judah?",
+      "choices": [
+        "By horses and cavalry",
+        "By the LORD their God",
+        "By an alliance with Egypt",
+        "By a great wall"
+      ],
+      "answer": 1,
+      "explanation": "but by the LORD their God.",
+      "ref": "Hos 1:7"
+    },
+    {
+      "id": "q3",
+      "prompt": "The number of the Israelites will be like what?",
+      "choices": [
+        "The stars of the sky",
+        "The trees of Lebanon",
+        "The sand of the sea",
+        "The flocks of Gilead"
+      ],
+      "answer": 2,
+      "explanation": "the number of the Israelites will be like the sand of the sea",
+      "ref": "Hos 1:10"
+    }
+  ],
+  "status": "draft"
+}

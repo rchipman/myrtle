@@ -1,0 +1,59 @@
+{
+  "id": "sow-the-wind-quiz",
+  "idea": "sow-the-wind",
+  "book": "hosea",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What will those who sow the wind reap?",
+      "choices": [
+        "A great harvest",
+        "Thorns and thistles",
+        "The rain",
+        "The whirlwind"
+      ],
+      "answer": 3,
+      "explanation": "For they sow the wind, and they shall reap the whirlwind.",
+      "ref": "Hos 8:7",
+      "page": 2
+    },
+    {
+      "id": "q2",
+      "prompt": "How does God say Israel set up its kings?",
+      "choices": [
+        "Not by Me",
+        "By the prophets' word",
+        "By casting lots",
+        "With Egypt's help"
+      ],
+      "answer": 0,
+      "explanation": "They set up kings, but not by Me.",
+      "ref": "Hos 8:4",
+      "page": 1
+    },
+    {
+      "id": "q3",
+      "prompt": "What is Ephraim compared to in Hosea 7:8?",
+      "choices": [
+        "A broken bow",
+        "An unturned cake",
+        "A lost sheep",
+        "A dry well"
+      ],
+      "answer": 1,
+      "explanation": "Ephraim is an unturned cake.",
+      "ref": "Hos 7:8",
+      "page": 1
+    },
+    {
+      "id": "q4",
+      "prompt": "What does Hosea 10:12 tell the people to sow?",
+      "choices": ["Wheat", "Barley", "Righteousness", "Peace"],
+      "answer": 2,
+      "explanation": "Sow for yourselves righteousness",
+      "ref": "Hos 10:12",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

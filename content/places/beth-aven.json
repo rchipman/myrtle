@@ -1,0 +1,49 @@
+{
+  "kind": "place",
+  "id": "beth-aven",
+  "name": "Beth-aven",
+  "say": {
+    "respell": "beth-AY-vun"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "בֵּית אָוֶן",
+    "translit": "Bet ʾAwen"
+  },
+  "aliases": [],
+  "placeholder": "place-israel",
+  "summary": "A place near Bethel in the land of Benjamin. Hosea uses the name, house of wickedness, to mock Bethel, house of God.",
+  "claims": [
+    {
+      "text": "The border of Benjamin went up to the wilderness of Beth-aven.",
+      "certainty": "scripture",
+      "refs": ["Josh 18:12"]
+    },
+    {
+      "text": "Do not journey to Gilgal, do not go up to Beth-aven.",
+      "certainty": "scripture",
+      "refs": ["Hos 4:15"]
+    },
+    {
+      "text": "The people of Samaria will fear for the calf of Beth-aven.",
+      "certainty": "scripture",
+      "refs": ["Hos 10:5"]
+    },
+    {
+      "text": "Beth-aven is on the border of Benjamin. Some suggest Hosea used it as a scornful name for Bethel. Its exact site is not confirmed.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-minor-biblical-places"]
+    }
+  ],
+  "tags": {
+    "passages": ["Josh 7:2", "Josh 18:12", "Hos 4:15", "Hos 5:8", "Hos 10:5"],
+    "people": ["hosea"]
+  },
+  "location": {
+    "lat": 31.922778,
+    "lon": 35.241389,
+    "confidence": "certain",
+    "sources": ["openbible-geocoding"]
+  },
+  "status": "draft"
+}

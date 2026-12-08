@@ -1,0 +1,44 @@
+{
+  "kind": "person",
+  "id": "lo-ammi",
+  "name": "Lo-ammi",
+  "say": {
+    "respell": "loh-AM-eye"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "לֹא עַמִּי",
+    "translit": "Lo ʿAmmi"
+  },
+  "aliases": ["Not My People"],
+  "placeholder": "boy",
+  "summary": "The youngest child of Gomer, whose name means not my people. Hosea, Paul and Peter all speak of a day when Not My People become God's people.",
+  "claims": [
+    {
+      "text": "The LORD said to name him Lo-ammi, for you are not My people, and I am not your God.",
+      "certainty": "scripture",
+      "refs": ["Hos 1:9"]
+    },
+    {
+      "text": "I will say to those called Not My People, You are My people.",
+      "certainty": "scripture",
+      "refs": ["Hos 2:23"]
+    },
+    {
+      "text": "Paul quotes Hosea: I will call them My people who are not My people.",
+      "certainty": "scripture",
+      "refs": ["Rom 9:25"]
+    },
+    {
+      "text": "His name means Not-My-People.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-minor-hebrew-bible-figures-l-z"]
+    }
+  ],
+  "tags": {
+    "passages": ["Hos 1:8-10", "Hos 2:23", "Rom 9:25-26", "1Pet 2:10"],
+    "people": ["hosea", "gomer-hos-1-3", "paul", "peter"],
+    "places": []
+  },
+  "status": "draft"
+}

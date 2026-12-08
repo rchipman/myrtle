@@ -1,0 +1,54 @@
+{
+  "id": "hosea-and-gomer-quiz",
+  "idea": "hosea-and-gomer",
+  "book": "hosea",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Whose son was Hosea?",
+      "choices": ["Beeri", "Amoz", "Jehoash", "Hilkiah"],
+      "answer": 0,
+      "explanation": "This is the word of the LORD that came to Hosea son of Beeri",
+      "ref": "Hos 1:1",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "Why did God tell Hosea to take an unfaithful wife?",
+      "choices": [
+        "To test Gomer",
+        "Because the land was departing from the LORD",
+        "To punish Hosea",
+        "To make peace with Assyria"
+      ],
+      "answer": 1,
+      "explanation": "because this land is flagrantly prostituting itself by departing from the LORD.",
+      "ref": "Hos 1:2",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "Who was Gomer's father?",
+      "choices": ["Beeri", "Jehu", "Diblaim", "Jotham"],
+      "answer": 2,
+      "explanation": "So Hosea went and married Gomer daughter of Diblaim",
+      "ref": "Hos 1:3",
+      "page": 1
+    },
+    {
+      "id": "q4",
+      "prompt": "Who was the king of Israel named in the book's first verse?",
+      "choices": [
+        "Ahab",
+        "Hoshea son of Elah",
+        "Jehu",
+        "Jeroboam son of Jehoash"
+      ],
+      "answer": 3,
+      "explanation": "and of Jeroboam son of Jehoash, king of Israel.",
+      "ref": "Hos 1:1",
+      "page": 1
+    }
+  ],
+  "status": "draft"
+}

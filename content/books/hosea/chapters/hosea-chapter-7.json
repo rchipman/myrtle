@@ -1,0 +1,42 @@
+{
+  "id": "hosea-chapter-7",
+  "book": "hosea",
+  "chapter": 7,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "The adulterers are like what, heated by a baker?",
+      "choices": ["A pot", "A furnace", "An oven", "A kettle"],
+      "answer": 2,
+      "explanation": "like an oven heated by a baker",
+      "ref": "Hos 7:4"
+    },
+    {
+      "id": "q2",
+      "prompt": "What has happened to Ephraim's hair, though he does not know?",
+      "choices": [
+        "It has fallen out",
+        "It has been cut",
+        "It is tangled",
+        "It is streaked with gray"
+      ],
+      "answer": 3,
+      "explanation": "Even his hair is streaked with gray, but he does not know.",
+      "ref": "Hos 7:9"
+    },
+    {
+      "id": "q3",
+      "prompt": "What kind of bow are they like?",
+      "choices": [
+        "A faulty bow",
+        "A strong bow",
+        "A bronze bow",
+        "A hunter's bow"
+      ],
+      "answer": 0,
+      "explanation": "they are like a faulty bow.",
+      "ref": "Hos 7:16"
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,57 @@
+{
+  "cues": [
+    {
+      "at": "1",
+      "to": "word:rams-horn"
+    },
+    {
+      "at": "4-6",
+      "to": "event:the-calf-of-samaria"
+    },
+    {
+      "at": "7",
+      "to": "idea:sow-the-wind"
+    },
+    {
+      "at": "9",
+      "to": "name:assyria"
+    },
+    {
+      "at": "13",
+      "to": "word:sacrifice"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-7",
+      "title": "Reap the whirlwind",
+      "place": "samaria",
+      "cast": ["hosea"],
+      "notes": [
+        {
+          "at": "4",
+          "text": "God says they made kings and princes without asking him."
+        },
+        {
+          "at": "7",
+          "text": "Reap the whirlwind passed into English as a saying about bad choices that come back much worse."
+        }
+      ]
+    },
+    {
+      "at": "8-14",
+      "title": "Hired lovers",
+      "place": "assyria",
+      "notes": [
+        {
+          "at": "9",
+          "text": "A wild donkey goes its own way. Israel went to Assyria for help on its own, without God."
+        },
+        {
+          "at": "14",
+          "text": "Judah is named too. Building forts and palaces could not take the place of trusting their Maker."
+        }
+      ]
+    }
+  ]
+}

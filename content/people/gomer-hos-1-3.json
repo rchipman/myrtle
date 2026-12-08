@@ -1,0 +1,49 @@
+{
+  "kind": "person",
+  "id": "gomer-hos-1-3",
+  "name": "Gomer",
+  "say": {
+    "respell": "GOH-mer"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "גֹּמֶר",
+    "translit": "Gomer"
+  },
+  "aliases": [],
+  "placeholder": "woman",
+  "summary": "The wife of the prophet Hosea, daughter of Diblaim. God used Hosea's marriage to her as a picture of his covenant with unfaithful Israel.",
+  "claims": [
+    {
+      "text": "Hosea married Gomer daughter of Diblaim, and she bore him a son.",
+      "certainty": "scripture",
+      "refs": ["Hos 1:3"]
+    },
+    {
+      "text": "She gave birth to a daughter, Lo-ruhamah, and then another son, Lo-ammi.",
+      "certainty": "scripture",
+      "refs": ["Hos 1:6-9"]
+    },
+    {
+      "text": "The LORD told Hosea to show love to his wife again, though she was loved by another.",
+      "certainty": "scripture",
+      "refs": ["Hos 3:1"]
+    },
+    {
+      "text": "Translations describe her as a promiscuous woman, a harlot or a prostitute.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-gomer-wife-of-hosea"]
+    },
+    {
+      "text": "Her name may mean complete.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-book-of-hosea"]
+    }
+  ],
+  "tags": {
+    "passages": ["Hos 1:2-9", "Hos 3:1-3"],
+    "people": ["hosea", "jezreel-hos-1-4", "lo-ruhamah", "lo-ammi"],
+    "places": []
+  },
+  "status": "draft"
+}

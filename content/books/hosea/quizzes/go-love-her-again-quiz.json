@@ -1,0 +1,40 @@
+{
+  "id": "go-love-her-again-quiz",
+  "idea": "go-love-her-again",
+  "book": "hosea",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "How many shekels of silver did Hosea pay?",
+      "choices": ["Fifteen", "Thirty", "Fifty", "Ten"],
+      "answer": 0,
+      "explanation": "So I bought her for fifteen shekels of silver",
+      "ref": "Hos 3:2",
+      "page": 2
+    },
+    {
+      "id": "q2",
+      "prompt": "Hosea was to love his wife as the LORD loves whom?",
+      "choices": ["The nations", "The Israelites", "The priests", "The poor"],
+      "answer": 1,
+      "explanation": "Love her as the LORD loves the Israelites",
+      "ref": "Hos 3:1",
+      "page": 1
+    },
+    {
+      "id": "q3",
+      "prompt": "Whom will Israel seek afterward, besides the LORD their God?",
+      "choices": [
+        "Moses their teacher",
+        "Elijah the prophet",
+        "David their king",
+        "Aaron the priest"
+      ],
+      "answer": 2,
+      "explanation": "seek the LORD their God and David their king",
+      "ref": "Hos 3:5",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

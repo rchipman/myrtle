@@ -1,0 +1,32 @@
+{
+  "id": "hosea-chapter-5",
+  "book": "hosea",
+  "chapter": 5,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Where were the leaders a net spread out?",
+      "choices": ["On Tabor", "On Carmel", "On Hermon", "On Zion"],
+      "answer": 0,
+      "explanation": "a net spread out on Tabor.",
+      "ref": "Hos 5:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "Where is the ram's horn to be blown?",
+      "choices": ["In Jerusalem", "In Gibeah", "In Samaria", "In Dan"],
+      "answer": 1,
+      "explanation": "Blow the ram's horn in Gibeah",
+      "ref": "Hos 5:8"
+    },
+    {
+      "id": "q3",
+      "prompt": "What does God say he is like to Ephraim in Hosea 5:12?",
+      "choices": ["A shepherd", "A fire", "A moth", "A rock"],
+      "answer": 2,
+      "explanation": "So I am like a moth to Ephraim",
+      "ref": "Hos 5:12"
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,59 @@
+{
+  "id": "lack-of-knowledge-quiz",
+  "idea": "lack-of-knowledge",
+  "book": "hosea",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Finish the line: My people are destroyed for lack of ...",
+      "choices": ["Bread", "Courage", "Silver", "Knowledge"],
+      "answer": 3,
+      "explanation": "My people are destroyed for lack of knowledge.",
+      "ref": "Hos 4:6",
+      "page": 2
+    },
+    {
+      "id": "q2",
+      "prompt": "What three things are missing from the land in Hosea 4:1?",
+      "choices": [
+        "Truth, loving devotion and knowledge of God",
+        "Bread, water and oil",
+        "Kings, priests and prophets",
+        "Faith, hope and courage"
+      ],
+      "answer": 0,
+      "explanation": "There is no truth, no loving devotion, and no knowledge of God in the land!",
+      "ref": "Hos 4:1",
+      "page": 1
+    },
+    {
+      "id": "q3",
+      "prompt": "Which two places does Hosea 4:15 tell Israel not to go to?",
+      "choices": [
+        "Dan and Beersheba",
+        "Gilgal and Beth-aven",
+        "Shiloh and Gibeah",
+        "Samaria and Jezreel"
+      ],
+      "answer": 1,
+      "explanation": "Do not journey to Gilgal, do not go up to Beth-aven",
+      "ref": "Hos 4:15",
+      "page": 2
+    },
+    {
+      "id": "q4",
+      "prompt": "What bird is Ephraim compared to?",
+      "choices": [
+        "An eagle",
+        "A sparrow",
+        "A silly, senseless dove",
+        "A raven"
+      ],
+      "answer": 2,
+      "explanation": "So Ephraim has become like a silly, senseless dove",
+      "ref": "Hos 7:11",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

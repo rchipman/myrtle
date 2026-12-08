@@ -1,0 +1,50 @@
+{
+  "cues": [
+    {
+      "at": "1-3",
+      "to": "thing",
+      "title": "After two days",
+      "text": "Two days and the third day may simply mean after a short while: God will heal them soon."
+    },
+    {
+      "at": "4-6",
+      "to": "idea:mercy-not-sacrifice"
+    },
+    {
+      "at": "6",
+      "to": "word:sacrifice"
+    },
+    {
+      "at": "8",
+      "to": "event:gilead-city-of-evildoers"
+    },
+    {
+      "at": "9",
+      "to": "event:murder-on-the-road-to-shechem"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-6",
+      "title": "Love like the dew",
+      "cast": ["hosea"],
+      "notes": [
+        {
+          "at": "4",
+          "text": "In the dry summer, morning mist and dew vanish soon after sunrise."
+        }
+      ]
+    },
+    {
+      "at": "7-11",
+      "title": "Footprints of blood",
+      "place": "gilead",
+      "notes": [
+        {
+          "at": "7",
+          "text": "Adam may be the first man, or a town by the Jordan River (Joshua 3:16). The verse goes on to say there, as if it were a place."
+        }
+      ]
+    }
+  ]
+}

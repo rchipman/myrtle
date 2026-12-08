@@ -1,0 +1,49 @@
+{
+  "id": "return-o-israel-quiz",
+  "idea": "return-o-israel",
+  "book": "hosea",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What does God promise to be to Israel?",
+      "choices": ["A fire", "A shield", "A rock", "Like the dew"],
+      "answer": 3,
+      "explanation": "I will be like the dew to Israel",
+      "ref": "Hos 14:5",
+      "page": 2
+    },
+    {
+      "id": "q2",
+      "prompt": "Which trees does Hosea say Israel will take root like?",
+      "choices": [
+        "The cedars of Lebanon",
+        "The oaks of Bashan",
+        "The palms of Jericho",
+        "The olives of Gilead"
+      ],
+      "answer": 0,
+      "explanation": "take root like the cedars of Lebanon.",
+      "ref": "Hos 14:5",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "Which nation do the people say will not save them?",
+      "choices": ["Egypt", "Assyria", "Babylon", "Aram"],
+      "answer": 1,
+      "explanation": "Assyria will not save us",
+      "ref": "Hos 14:3",
+      "page": 1
+    },
+    {
+      "id": "q4",
+      "prompt": "How does God say he will love them?",
+      "choices": ["Sometimes", "If they obey", "Freely", "From far away"],
+      "answer": 2,
+      "explanation": "I will freely love them",
+      "ref": "Hos 14:4",
+      "page": 2
+    }
+  ],
+  "status": "draft"
+}

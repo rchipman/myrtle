@@ -1,0 +1,49 @@
+{
+  "id": "out-of-egypt-i-called-my-son-quiz",
+  "idea": "out-of-egypt-i-called-my-son",
+  "book": "hosea",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Finish the verse: out of Egypt I called ...",
+      "choices": ["My people", "My servant", "My bride", "My son"],
+      "answer": 3,
+      "explanation": "and out of Egypt I called My son.",
+      "ref": "Hos 11:1",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What did God teach Ephraim to do?",
+      "choices": ["To walk", "To read", "To sing", "To plow"],
+      "answer": 0,
+      "explanation": "It was I who taught Ephraim to walk",
+      "ref": "Hos 11:3",
+      "page": 1
+    },
+    {
+      "id": "q3",
+      "prompt": "Which cities does God say he cannot make Ephraim like?",
+      "choices": [
+        "Tyre and Sidon",
+        "Admah and Zeboiim",
+        "Nineveh and Babylon",
+        "Gaza and Ashdod"
+      ],
+      "answer": 1,
+      "explanation": "How could I make you like Admah? How could I treat you like Zeboiim?",
+      "ref": "Hos 11:8",
+      "page": 2
+    },
+    {
+      "id": "q4",
+      "prompt": "Which Gospel quotes Out of Egypt I called My Son?",
+      "choices": ["Mark", "Luke", "Matthew", "John"],
+      "answer": 2,
+      "explanation": "Out of Egypt I called My Son.",
+      "ref": "Matt 2:15",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

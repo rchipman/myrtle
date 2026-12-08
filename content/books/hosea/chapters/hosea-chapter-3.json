@@ -1,0 +1,37 @@
+{
+  "id": "hosea-chapter-3",
+  "book": "hosea",
+  "chapter": 3,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "How long did Hosea tell her to live with him?",
+      "choices": ["Seven days", "One year", "Many days", "Forty days"],
+      "answer": 2,
+      "explanation": "You must live with me for many days",
+      "ref": "Hos 3:3"
+    },
+    {
+      "id": "q2",
+      "prompt": "What will Israel be without for many days?",
+      "choices": ["Rain", "Bread", "Water", "King or prince"],
+      "answer": 3,
+      "explanation": "without king or prince",
+      "ref": "Hos 3:4"
+    },
+    {
+      "id": "q3",
+      "prompt": "When will they come trembling to the LORD?",
+      "choices": [
+        "In the last days",
+        "On the Sabbath",
+        "At the new moon",
+        "At harvest time"
+      ],
+      "answer": 0,
+      "explanation": "in the last days.",
+      "ref": "Hos 3:5"
+    }
+  ],
+  "status": "draft"
+}

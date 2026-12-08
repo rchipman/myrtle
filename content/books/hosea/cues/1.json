@@ -1,0 +1,60 @@
+{
+  "cues": [
+    {
+      "at": "1",
+      "to": "name:hosea"
+    },
+    {
+      "at": "2-3",
+      "to": "idea:hosea-and-gomer"
+    },
+    {
+      "at": "4-5",
+      "to": "event:the-bloodshed-of-jezreel"
+    },
+    {
+      "at": "6-9",
+      "to": "idea:not-my-people"
+    },
+    {
+      "at": "10-11",
+      "to": "thing",
+      "title": "Sand of the sea",
+      "text": "God once promised Abraham descendants as many as the sand on the seashore (Genesis 22:17). Hosea repeats that promise right after the hard names."
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-9",
+      "title": "Hosea's family",
+      "cast": [
+        "hosea",
+        "gomer-hos-1-3",
+        "jezreel-hos-1-4",
+        "lo-ruhamah",
+        "lo-ammi"
+      ],
+      "notes": [
+        {
+          "at": "1",
+          "text": "Hosea names four kings of Judah but only one king of Israel, Jeroboam II, though he speaks mainly to Israel."
+        },
+        {
+          "at": "4",
+          "text": "Jehu took the throne at Jezreel by killing the family of King Ahab (2 Kings 9-10). Jeroboam II was his great-grandson."
+        }
+      ]
+    },
+    {
+      "at": "10-11",
+      "title": "Sons of the living God",
+      "cast": ["judah", "israel"],
+      "notes": [
+        {
+          "at": "11",
+          "text": "Judah and Israel had been split into two kingdoms for almost two centuries. Hosea pictures them gathered under one leader."
+        }
+      ]
+    }
+  ]
+}

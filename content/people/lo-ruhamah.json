@@ -1,0 +1,44 @@
+{
+  "kind": "person",
+  "id": "lo-ruhamah",
+  "name": "Lo-ruhamah",
+  "say": {
+    "respell": "loh-roo-HAH-muh"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "לֹא רֻחָמָה",
+    "translit": "Lo Ruḥamah"
+  },
+  "aliases": ["No Compassion"],
+  "placeholder": "woman",
+  "summary": "The daughter of Gomer, whose name means no compassion. God later promised to show compassion to the one called No Compassion.",
+  "claims": [
+    {
+      "text": "Gomer gave birth to a daughter, and the LORD said to name her Lo-ruhamah, for he would no longer have compassion on Israel.",
+      "certainty": "scripture",
+      "refs": ["Hos 1:6"]
+    },
+    {
+      "text": "After she had weaned Lo-ruhamah, Gomer gave birth to a son.",
+      "certainty": "scripture",
+      "refs": ["Hos 1:8"]
+    },
+    {
+      "text": "I will have compassion on No Compassion.",
+      "certainty": "scripture",
+      "refs": ["Hos 2:23"]
+    },
+    {
+      "text": "Her name means not loved or unpitied.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-minor-hebrew-bible-figures-l-z"]
+    }
+  ],
+  "tags": {
+    "passages": ["Hos 1:6-8", "Hos 2:1", "Hos 2:23"],
+    "people": ["hosea", "gomer-hos-1-3"],
+    "places": []
+  },
+  "status": "draft"
+}

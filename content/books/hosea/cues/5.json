@@ -1,0 +1,60 @@
+{
+  "cues": [
+    {
+      "at": "1",
+      "to": "event:a-snare-at-mizpah"
+    },
+    {
+      "at": "8",
+      "to": "event:alarm-in-gibeah"
+    },
+    {
+      "at": "8",
+      "to": "word:rams-horn"
+    },
+    {
+      "at": "10",
+      "to": "word:boundary-stone"
+    },
+    {
+      "at": "13",
+      "to": "event:envoys-to-assyria"
+    },
+    {
+      "at": "14-15",
+      "to": "thing",
+      "title": "A lion that goes away",
+      "text": "God pictures himself as a lion that tears its prey and goes back to its place, waiting until the people seek him."
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-7",
+      "title": "Snare and net",
+      "place": "mizpah",
+      "cast": ["hosea"],
+      "notes": [
+        {
+          "at": "1",
+          "text": "Priests, people and the royal house are all called to listen. No group escapes the charge."
+        }
+      ]
+    },
+    {
+      "at": "8-15",
+      "title": "War in Benjamin",
+      "place": "gibeah",
+      "cast": ["benjamin"],
+      "notes": [
+        {
+          "at": "8",
+          "text": "Gibeah, Ramah and Beth-aven lay on the road north of Jerusalem, in the land of Benjamin. Many read these verses as war between Israel and Judah."
+        },
+        {
+          "at": "13",
+          "text": "Israel's kings paid Assyria for help. 2 Kings 15:19-20 says King Menahem gave the king of Assyria a thousand talents of silver."
+        }
+      ]
+    }
+  ]
+}

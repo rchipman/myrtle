@@ -1,0 +1,49 @@
+{
+  "kind": "place",
+  "id": "zeboiim",
+  "name": "Zeboiim",
+  "say": {
+    "respell": "zih-BOY-im"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "צְבֹיִים",
+    "translit": "Tseboyim"
+  },
+  "aliases": ["Zeboim"],
+  "placeholder": "place-israel",
+  "summary": "One of the cities of the plain near the Dead Sea, destroyed with Sodom and Gomorrah. Hosea names it beside Admah.",
+  "claims": [
+    {
+      "text": "Its king joined the kings of Sodom and Gomorrah in battle.",
+      "certainty": "scripture",
+      "refs": ["Gen 14:2"]
+    },
+    {
+      "text": "The LORD overthrew Sodom and Gomorrah, Admah and Zeboiim in his anger.",
+      "certainty": "scripture",
+      "refs": ["Deut 29:23"]
+    },
+    {
+      "text": "How could I treat you like Zeboiim?",
+      "certainty": "scripture",
+      "refs": ["Hos 11:8"]
+    },
+    {
+      "text": "Admah and Zeboim were destroyed with Sodom.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-hosea-11"]
+    }
+  ],
+  "tags": {
+    "passages": ["Gen 14:2-8", "Deut 29:23", "Hos 11:8"],
+    "people": ["hosea"]
+  },
+  "location": {
+    "lat": 31.20849,
+    "lon": 35.449223,
+    "confidence": "likely",
+    "sources": ["openbible-geocoding"]
+  },
+  "status": "draft"
+}

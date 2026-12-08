@@ -1,0 +1,59 @@
+{
+  "id": "not-my-people-quiz",
+  "idea": "not-my-people",
+  "book": "hosea",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What does God say about the name Lo-ammi?",
+      "choices": [
+        "You are not My people, and I am not your God",
+        "You are a light to the nations",
+        "You will return to Egypt",
+        "You are My firstborn"
+      ],
+      "answer": 0,
+      "explanation": "Name him Lo-ammi, for you are not My people, and I am not your God.",
+      "ref": "Hos 1:9",
+      "page": 2
+    },
+    {
+      "id": "q2",
+      "prompt": "Why was Hosea's first son named Jezreel?",
+      "choices": [
+        "He was born in the valley",
+        "God would bring the bloodshed of Jezreel upon the house of Jehu",
+        "It was his grandfather's name",
+        "Jezreel was Israel's capital"
+      ],
+      "answer": 1,
+      "explanation": "for soon I will bring the bloodshed of Jezreel upon the house of Jehu",
+      "ref": "Hos 1:4",
+      "page": 1
+    },
+    {
+      "id": "q3",
+      "prompt": "What will they be called in the place where they were told You are not My people?",
+      "choices": [
+        "Children of Abraham",
+        "Friends of the king",
+        "Sons of the living God",
+        "Servants of the LORD"
+      ],
+      "answer": 2,
+      "explanation": "they will be called sons of the living God.",
+      "ref": "Hos 1:10",
+      "page": 3
+    },
+    {
+      "id": "q4",
+      "prompt": "In which letter does Paul quote these verses from Hosea?",
+      "choices": ["Galatians", "Philippians", "Hebrews", "Romans"],
+      "answer": 3,
+      "explanation": "As He says in Hosea",
+      "ref": "Rom 9:25",
+      "page": 4
+    }
+  ],
+  "status": "draft"
+}

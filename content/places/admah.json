@@ -1,0 +1,54 @@
+{
+  "kind": "place",
+  "id": "admah",
+  "name": "Admah",
+  "say": {
+    "respell": "AD-muh"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "אַדְמָה",
+    "translit": "ʾAdmah"
+  },
+  "aliases": [],
+  "placeholder": "place-israel",
+  "summary": "One of the cities of the plain near the Dead Sea, destroyed with Sodom and Gomorrah. Hosea names it as a fate God cannot bring himself to repeat.",
+  "claims": [
+    {
+      "text": "Admah is named among the borders of the Canaanites near Sodom and Gomorrah.",
+      "certainty": "scripture",
+      "refs": ["Gen 10:19"]
+    },
+    {
+      "text": "Its king joined the kings of Sodom and Gomorrah in battle.",
+      "certainty": "scripture",
+      "refs": ["Gen 14:2"]
+    },
+    {
+      "text": "The LORD overthrew Sodom and Gomorrah, Admah and Zeboiim in his anger.",
+      "certainty": "scripture",
+      "refs": ["Deut 29:23"]
+    },
+    {
+      "text": "How could I make you like Admah?",
+      "certainty": "scripture",
+      "refs": ["Hos 11:8"]
+    },
+    {
+      "text": "Admah and Zeboim were destroyed with Sodom.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-hosea-11"]
+    }
+  ],
+  "tags": {
+    "passages": ["Gen 14:2-8", "Deut 29:23", "Hos 11:8"],
+    "people": ["hosea"]
+  },
+  "location": {
+    "lat": 31.20849,
+    "lon": 35.449223,
+    "confidence": "uncertain",
+    "sources": ["openbible-geocoding"]
+  },
+  "status": "draft"
+}

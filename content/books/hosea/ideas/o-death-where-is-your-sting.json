@@ -1,0 +1,119 @@
+{
+  "id": "o-death-where-is-your-sting",
+  "book": "hosea",
+  "arc": "love-that-will-not-let-go",
+  "order": 9,
+  "title": "Where, O Death, is your sting?",
+  "body": [
+    "Chapter 12 reaches back to Jacob, the father of Israel. In the womb he grasped his brother's heel, and as a man he wrestled with God and wept for his blessing at Bethel. Israel should be like him: return to your God, Hosea says, maintain love and justice, and always wait on your God.",
+    "Chapter 13 is one of the darkest in the book. I am the LORD your God ever since the land of Egypt, God says, and there is no Savior besides Me. But Israel forgot him, so he will come against them like a lion, or a bear robbed of her cubs. Samaria will fall to war, and the chapter does not soften it.",
+    "Then, in the middle of the darkness, comes a strange verse. I will ransom them from the power of Sheol, the grave. **Where, O Death, are your plagues?** Where, O Sheol, is your sting? Paul quoted these words to the Corinthians as a taunt against death. Handel set Paul's words in his Messiah as a duet: O death, where is thy sting?"
+  ],
+  "heads": ["No Savior besides Me", "O Death"],
+  "verses": ["Hos 12:2-6", "Hos 13:1-16", "Hos 13:14"],
+  "deeper": [
+    "The Greek Septuagint, which Paul follows, has where is your sting. The Hebrew can be read as a promise of rescue or as a threat, so English Bibles differ a great deal on this verse.",
+    "Hosea's picture of Jacob wrestling and weeping is told in Genesis 32. Hosea adds that he wept and sought favor, which Genesis does not say.",
+    "Two of the Dead Sea Scrolls are pesharim on Hosea, commentaries that quote the book phrase by phrase and explain each piece."
+  ],
+  "quotes": [
+    {
+      "ref": "Hos 13:14",
+      "translation": "BSB",
+      "text": "I will ransom them from the power of Sheol; I will redeem them from Death. Where, O Death, are your plagues? Where, O Sheol, is your sting? Compassion is hidden from My eyes.",
+      "speech": [
+        {
+          "who": "god",
+          "text": "I will ransom them from the power of Sheol; I will redeem them from Death. Where, O Death, are your plagues? Where, O Sheol, is your sting?"
+        }
+      ]
+    },
+    {
+      "ref": "Hos 13:4",
+      "translation": "BSB",
+      "text": "Yet I am the LORD your God ever since the land of Egypt; you know no God but Me, for there is no Savior besides Me.",
+      "speech": [
+        {
+          "who": "god",
+          "text": "Yet I am the LORD your God ever since the land of Egypt; you know no God but Me, for there is no Savior besides Me."
+        }
+      ]
+    },
+    {
+      "ref": "1Cor 15:55",
+      "translation": "BSB",
+      "text": "“Where, O Death, is your victory? Where, O Death, is your sting?”"
+    }
+  ],
+  "whereToRead": ["Hos 12:1-13:16", "Gen 32:22-32", "1Cor 15:50-58"],
+  "claims": [
+    {
+      "text": "In the womb Jacob grasped his brother's heel, and in his vigor he wrestled with God.",
+      "certainty": "scripture",
+      "refs": ["Hos 12:3"]
+    },
+    {
+      "text": "Return to your God; maintain love and justice, and always wait on your God.",
+      "certainty": "scripture",
+      "refs": ["Hos 12:6"]
+    },
+    {
+      "text": "I am the LORD your God ever since the land of Egypt; there is no Savior besides Me.",
+      "certainty": "scripture",
+      "refs": ["Hos 13:4"]
+    },
+    {
+      "text": "I will ransom them from the power of Sheol; I will redeem them from Death.",
+      "certainty": "scripture",
+      "refs": ["Hos 13:14"]
+    },
+    {
+      "text": "Paul writes: Where, O Death, is your victory? Where, O Death, is your sting?",
+      "certainty": "scripture",
+      "refs": ["1Cor 15:55"]
+    },
+    {
+      "text": "Is Hosea 13:14 a promise or a threat?",
+      "certainty": "debated",
+      "sources": ["wikipedia-hosea-13"],
+      "positions": [
+        {
+          "label": "A promise of rescue",
+          "text": "Read without a question word, the verse means God will ransom them from Sheol, and this is how Paul uses it in 1 Corinthians 15:55.",
+          "sources": ["wikipedia-hosea-13"]
+        },
+        {
+          "label": "A threat",
+          "text": "Some translations, such as the New Living Translation, read the first lines as questions: should I ransom them? Then the verse calls on death to bring its plagues.",
+          "sources": ["wikipedia-hosea-13"]
+        }
+      ]
+    },
+    {
+      "text": "The Septuagint renders the line as where is your sting?",
+      "certainty": "consensus",
+      "sources": ["wikipedia-hosea-13"]
+    },
+    {
+      "text": "In Handel's Messiah (1741), O death, where is thy sting? is sung as a duet for alto and tenor.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-messiah-part-iii", "wikipedia-1-corinthians-15"]
+    },
+    {
+      "text": "Two scrolls from Qumran, 4Q166 and 4Q167, are continuous commentaries on Hosea.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-pesher"]
+    }
+  ],
+  "tags": {
+    "passages": ["Hos 12:1-13:16", "1Cor 15:55"],
+    "people": ["hosea", "jacob", "esau", "paul"],
+    "places": ["bethel", "gilead", "gilgal", "samaria", "egypt"],
+    "themes": ["resurrection", "redemption", "sin"]
+  },
+  "card": {
+    "summary": "Israel forgot the God who saved it, and judgment is coming. Yet God says: Where, O Death, is your sting? Paul made it a taunt against death.",
+    "quote": 0
+  },
+  "status": "draft"
+}

@@ -1,0 +1,49 @@
+{
+  "id": "o-death-where-is-your-sting-quiz",
+  "idea": "o-death-where-is-your-sting",
+  "book": "hosea",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Who grasped his brother's heel in the womb?",
+      "choices": ["Esau", "Joseph", "Ephraim", "Jacob"],
+      "answer": 3,
+      "explanation": "In the womb he grasped his brother's heel",
+      "ref": "Hos 12:3",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "Besides the LORD, how many saviors does Israel have?",
+      "choices": ["None", "One, the king", "Two, Egypt and Assyria", "Many"],
+      "answer": 0,
+      "explanation": "for there is no Savior besides Me.",
+      "ref": "Hos 13:4",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "From what does God say he will ransom them in Hosea 13:14?",
+      "choices": [
+        "The hand of Egypt",
+        "The power of Sheol",
+        "Their debts",
+        "The sea"
+      ],
+      "answer": 1,
+      "explanation": "I will ransom them from the power of Sheol",
+      "ref": "Hos 13:14",
+      "page": 3
+    },
+    {
+      "id": "q4",
+      "prompt": "Which letter quotes Where, O Death, is your sting?",
+      "choices": ["Romans", "Hebrews", "1 Corinthians", "James"],
+      "answer": 2,
+      "explanation": "Where, O Death, is your sting?",
+      "ref": "1Cor 15:55",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}
