@@ -1,0 +1,64 @@
+{
+  "cues": [
+    {
+      "at": "1-8",
+      "to": "name:levi"
+    },
+    {
+      "at": "9-14",
+      "to": "thing",
+      "title": "Asking the dead",
+      "text": "The list covers the ways people sought hidden knowledge: omens, spells, mediums and the dead. 1 Samuel 28 tells how King Saul, who had driven out the mediums, went to one at Endor in disguise."
+    },
+    {
+      "at": "15-22",
+      "to": "idea:prophet-like-moses"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-8",
+      "title": "The priests’ share",
+      "place": "moab",
+      "cast": ["moses"],
+      "notes": [
+        {
+          "at": "3",
+          "text": "The priest’s cut of an ordinary sacrifice is spelled out: the shoulder, the jowls and the stomach."
+        },
+        {
+          "at": "6",
+          "text": "A Levite from a country town could come and serve at the chosen place. He was to get the same share as those already there."
+        }
+      ]
+    },
+    {
+      "at": "9-14",
+      "title": "No fortune tellers",
+      "place": "moab",
+      "cast": ["moses"],
+      "notes": [
+        {
+          "at": "14",
+          "text": "The list of banned practices leads straight into the next promise. Israel is to hear from God through a prophet, not through omens."
+        }
+      ]
+    },
+    {
+      "at": "15-22",
+      "title": "A prophet like Moses",
+      "place": "moab",
+      "cast": ["moses"],
+      "notes": [
+        {
+          "at": "16",
+          "text": "The promise looks back to 5:23-27, when the people at Horeb begged not to hear God’s voice directly again."
+        },
+        {
+          "at": "22",
+          "text": "Jeremiah 28 shows the test at work. The prophet Hananiah promised that the exiles would be home in two years, and Jeremiah told him to wait and see."
+        }
+      ]
+    }
+  ]
+}

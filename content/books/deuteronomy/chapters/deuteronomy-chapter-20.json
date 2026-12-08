@@ -1,0 +1,47 @@
+{
+  "id": "deuteronomy-chapter-20",
+  "book": "deuteronomy",
+  "chapter": 20,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Who was to come forward and speak to the army before battle?",
+      "choices": [
+        "The king",
+        "The priest",
+        "The oldest soldier",
+        "The head of each tribe"
+      ],
+      "answer": 1,
+      "explanation": "When you are about to go into battle, the priest is to come forward and address the army.",
+      "ref": "Deut 20:2"
+    },
+    {
+      "id": "q2",
+      "prompt": "Why was a fearful man sent home?",
+      "choices": [
+        "So he could guard the town",
+        "So he could bring in the harvest",
+        "So his brothers' hearts would not melt like his own",
+        "So he could offer a sacrifice"
+      ],
+      "answer": 2,
+      "explanation": "Let him return home, so that the hearts of his brothers will not melt like his own.",
+      "ref": "Deut 20:8"
+    },
+    {
+      "id": "q3",
+      "prompt": "Which trees were not to be cut down during a long siege?",
+      "choices": [
+        "Trees that bear fruit",
+        "Trees older than the city",
+        "Trees beside the road",
+        "Trees on the hilltops"
+      ],
+      "answer": 0,
+      "explanation": "You must not destroy its trees, because you can eat their fruit.",
+      "ref": "Deut 20:19"
+    }
+  ],
+  "status": "draft"
+}

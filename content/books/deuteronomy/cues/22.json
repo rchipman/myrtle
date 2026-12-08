@@ -1,0 +1,82 @@
+{
+  "cues": [
+    {
+      "at": "1-4",
+      "to": "thing",
+      "title": "You must not ignore it",
+      "text": "Three times in four verses Moses says not to look away. Exodus 23:4-5 gives the same duty even when the animal belongs to an enemy."
+    },
+    {
+      "at": "12",
+      "to": "word:tassels"
+    },
+    {
+      "at": "5-12",
+      "to": "thing",
+      "title": "The railing on the roof",
+      "text": "Roofs were flat and people used them. A new house needed a low wall around the roof so no one would fall."
+    },
+    {
+      "at": "13-21",
+      "to": "word:shekel"
+    },
+    {
+      "at": "22-30",
+      "to": "thing",
+      "title": "Pledged in marriage",
+      "text": "A woman pledged to a man was already called his wife, though the wedding was still ahead. Mary and Joseph were at this stage in Matthew 1:18-19."
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-4",
+      "title": "Lost animals, fallen animals",
+      "place": "moab",
+      "cast": ["moses"]
+    },
+    {
+      "at": "5-12",
+      "title": "Nests, roofs and tassels",
+      "place": "moab",
+      "cast": ["moses"],
+      "notes": [
+        {
+          "at": "7",
+          "text": "The law of the bird’s nest carries the same promise as honoring father and mother in 5:16: that it may go well with you and your days be long."
+        },
+        {
+          "at": "8",
+          "text": "David walked on his palace roof in the evening (2 Samuel 11:2), and Peter went up on a roof to pray (Acts 10:9)."
+        },
+        {
+          "at": "12",
+          "text": "Numbers 15:38-39 gives the reason for tassels. They were to be looked at, to remember the commandments."
+        }
+      ]
+    },
+    {
+      "at": "13-21",
+      "title": "A bride accused",
+      "place": "moab",
+      "cast": ["moses"],
+      "notes": [
+        {
+          "at": "19",
+          "text": "The fine of a hundred shekels is double the fifty of verse 29. It went to the father whose family had been shamed."
+        }
+      ]
+    },
+    {
+      "at": "22-30",
+      "title": "Adultery and assault",
+      "place": "moab",
+      "cast": ["moses"],
+      "notes": [
+        {
+          "at": "26",
+          "text": "The law compares the attack in the field to murder. The woman is treated as a victim with no guilt, and it is assumed that she cried out."
+        }
+      ]
+    }
+  ]
+}

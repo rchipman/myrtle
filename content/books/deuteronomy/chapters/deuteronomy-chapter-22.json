@@ -1,0 +1,47 @@
+{
+  "id": "deuteronomy-chapter-22",
+  "book": "deuteronomy",
+  "chapter": 22,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What was someone to do on seeing a brother's ox or sheep straying?",
+      "choices": [
+        "Return it to him",
+        "Leave it where it was",
+        "Keep it as his own",
+        "Sell it and give the silver to the priest"
+      ],
+      "answer": 0,
+      "explanation": "You must not ignore it; be sure to return it to your brother.",
+      "ref": "Deut 22:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "What was the rule for someone who found a bird's nest with the mother on it?",
+      "choices": [
+        "Take nothing at all",
+        "Take the mother and leave the young",
+        "Take both mother and young",
+        "Take the young but let the mother go"
+      ],
+      "answer": 3,
+      "explanation": "You may take the young, but be sure to let the mother go.",
+      "ref": "Deut 22:7"
+    },
+    {
+      "id": "q3",
+      "prompt": "What was to be built on a new house?",
+      "choices": [
+        "A stone threshold",
+        "A railing around the roof",
+        "A wall around the yard",
+        "A lamp stand by the door"
+      ],
+      "answer": 1,
+      "explanation": "If you build a new house, you are to construct a railing around your roof.",
+      "ref": "Deut 22:8"
+    }
+  ],
+  "status": "draft"
+}

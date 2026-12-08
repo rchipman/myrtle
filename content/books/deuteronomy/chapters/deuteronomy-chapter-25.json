@@ -1,0 +1,42 @@
+{
+  "id": "deuteronomy-chapter-25",
+  "book": "deuteronomy",
+  "chapter": 25,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What was the greatest number of lashes a guilty man could receive?",
+      "choices": ["Seven", "Twelve", "Seventy", "Forty"],
+      "answer": 3,
+      "explanation": "He may receive no more than forty lashes.",
+      "ref": "Deut 25:3"
+    },
+    {
+      "id": "q2",
+      "prompt": "What was not to be done to an ox while it treads out the grain?",
+      "choices": [
+        "Yoke it with another ox",
+        "Muzzle it",
+        "Work it past sunset",
+        "Lead it by a rope"
+      ],
+      "answer": 1,
+      "explanation": "Do not muzzle an ox while it is treading out the grain.",
+      "ref": "Deut 25:4"
+    },
+    {
+      "id": "q3",
+      "prompt": "What had the Amalekites done to Israel on the way from Egypt?",
+      "choices": [
+        "Refused to sell them water",
+        "Hired a prophet to curse them",
+        "Attacked the stragglers when Israel was tired and weary",
+        "Blocked the road through their land"
+      ],
+      "answer": 2,
+      "explanation": "They met you on your journey when you were tired and weary, and they attacked all your stragglers.",
+      "ref": "Deut 25:18"
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,84 @@
+{
+  "cues": [
+    {
+      "at": "1-8",
+      "to": "name:balaam"
+    },
+    {
+      "at": "9-14",
+      "to": "god"
+    },
+    {
+      "at": "15-18",
+      "to": "thing",
+      "title": "A runaway slave",
+      "text": "A slave who escaped to Israel was not to be handed back. He could settle in any town he chose."
+    },
+    {
+      "at": "19-25",
+      "to": "thing",
+      "title": "Grapes and grain by hand",
+      "text": "A person passing through a neighbor’s field could eat what the hand could pick. A basket or a sickle turned eating into harvesting."
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-8",
+      "title": "Who may enter the assembly",
+      "place": "moab",
+      "cast": ["moses"],
+      "notes": [
+        {
+          "at": "3",
+          "text": "Ruth was a Moabite and became the great-grandmother of King David (Ruth 4:13-22). Nehemiah 13:1-3 tells of this law being read aloud and acted on."
+        },
+        {
+          "at": "1",
+          "text": "Isaiah 56:3-5 later promises eunuchs who hold to the covenant a name in God’s house “better than that of sons and daughters.”"
+        },
+        {
+          "at": "7",
+          "text": "Edom gets gentler treatment than Moab because of the family tie, and Egypt because it once gave Israel a home."
+        }
+      ]
+    },
+    {
+      "at": "9-14",
+      "title": "A clean camp",
+      "place": "moab",
+      "cast": ["moses"],
+      "notes": [
+        {
+          "at": "13",
+          "text": "A soldier’s kit was to include a digging tool. The reason given is that the LORD walks through the camp."
+        }
+      ]
+    },
+    {
+      "at": "15-18",
+      "title": "Runaway slaves; shrine prostitutes",
+      "place": "moab",
+      "cast": ["moses"]
+    },
+    {
+      "at": "19-25",
+      "title": "Interest, vows and a neighbor’s crops",
+      "place": "moab",
+      "cast": ["moses"],
+      "notes": [
+        {
+          "at": "19",
+          "text": "Exodus 22:25 shows that these loans were to people in need. Interest on such a loan was profit from a brother’s trouble."
+        },
+        {
+          "at": "21",
+          "text": "Ecclesiastes 5:4-5 gives the same advice about vows: better not to vow than to vow and not pay."
+        },
+        {
+          "at": "25",
+          "text": "Jesus’ disciples picked heads of grain as they walked (Matthew 12:1). The complaint against them was about the Sabbath, not about taking the grain."
+        }
+      ]
+    }
+  ]
+}

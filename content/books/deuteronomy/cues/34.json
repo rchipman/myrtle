@@ -1,0 +1,68 @@
+{
+  "cues": [
+    {
+      "at": "1-4",
+      "to": "name:mount-nebo"
+    },
+    {
+      "at": "5-8",
+      "to": "name:moses"
+    },
+    {
+      "at": "9",
+      "to": "name:joshua"
+    },
+    {
+      "at": "10-12",
+      "to": "idea:prophet-like-moses"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-4",
+      "title": "The view from Mount Nebo",
+      "notes": [
+        {
+          "at": "1",
+          "text": "The list sweeps around the horizon: north to Gilead and Dan, west to the sea, south to the Negev, and back down to the Jordan valley below."
+        }
+      ]
+    },
+    {
+      "at": "5-8",
+      "title": "Moses dies in Moab",
+      "notes": [
+        {
+          "at": "6",
+          "text": "The text says “He buried him,” with no one else present. Jude 9 speaks of a dispute over the body of Moses."
+        },
+        {
+          "at": "8",
+          "text": "Israel had mourned thirty days for Aaron too (Numbers 20:29)."
+        }
+      ]
+    },
+    {
+      "at": "9",
+      "title": "Joshua takes over",
+      "place": "plains-of-moab",
+      "notes": [
+        {
+          "at": "9",
+          "text": "Numbers 27:18-23 tells of Moses laying his hands on Joshua in front of the priest and all the people."
+        }
+      ]
+    },
+    {
+      "at": "10-12",
+      "title": "No prophet like Moses",
+      "place": "plains-of-moab",
+      "notes": [
+        {
+          "at": "10",
+          "text": "These verses tell of Moses’ death in a book that tradition credits to him. The Talmud gives two answers: Joshua wrote the last eight verses, or Moses wrote them in tears."
+        }
+      ]
+    }
+  ]
+}

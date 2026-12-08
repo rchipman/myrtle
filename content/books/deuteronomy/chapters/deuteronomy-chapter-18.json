@@ -1,0 +1,47 @@
+{
+  "id": "deuteronomy-chapter-18",
+  "book": "deuteronomy",
+  "chapter": 18,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What is the inheritance of the tribe of Levi?",
+      "choices": [
+        "The hill country of Gilead",
+        "A double share of the plunder",
+        "The cities of the plain",
+        "The LORD"
+      ],
+      "answer": 3,
+      "explanation": "Although they have no inheritance among their brothers, the LORD is their inheritance.",
+      "ref": "Deut 18:2"
+    },
+    {
+      "id": "q2",
+      "prompt": "Whom did Moses say the LORD would raise up for the people?",
+      "choices": [
+        "A king from a far country",
+        "A prophet like Moses from among their brothers",
+        "A judge from every tribe",
+        "A priest greater than Aaron"
+      ],
+      "answer": 1,
+      "explanation": "The LORD your God will raise up for you a prophet like me from among your brothers. You must listen to him.",
+      "ref": "Deut 18:15"
+    },
+    {
+      "id": "q3",
+      "prompt": "How could the people recognize a message the LORD had not spoken?",
+      "choices": [
+        "It does not come to pass",
+        "It is spoken at night",
+        "It is given without a sacrifice",
+        "It comes from a young prophet"
+      ],
+      "answer": 0,
+      "explanation": "When the message does not come to pass or come true, that is a message the LORD has not spoken.",
+      "ref": "Deut 18:22"
+    }
+  ],
+  "status": "draft"
+}

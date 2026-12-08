@@ -1,0 +1,47 @@
+{
+  "id": "deuteronomy-chapter-15",
+  "book": "deuteronomy",
+  "chapter": 15,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "How often were debts to be canceled?",
+      "choices": [
+        "Every year",
+        "Every three years",
+        "Every fifty years",
+        "At the end of every seven years"
+      ],
+      "answer": 3,
+      "explanation": "At the end of every seven years you must cancel debts.",
+      "ref": "Deut 15:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "What was to happen to a Hebrew servant who had served six years?",
+      "choices": [
+        "He was sold to another master",
+        "He was set free in the seventh year",
+        "He served six years more",
+        "He was sent to the Levites"
+      ],
+      "answer": 1,
+      "explanation": "If a fellow Hebrew serves you six years, then in the seventh year you must set him free.",
+      "ref": "Deut 15:12"
+    },
+    {
+      "id": "q3",
+      "prompt": "How was a freed servant to be sent away?",
+      "choices": [
+        "With nothing but his cloak",
+        "With a letter to his family",
+        "Not empty-handed",
+        "With a debt to repay later"
+      ],
+      "answer": 2,
+      "explanation": "When you release him, do not send him away empty-handed.",
+      "ref": "Deut 15:13"
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,44 @@
+{
+  "kind": "place",
+  "id": "mount-nebo",
+  "name": "Mount Nebo",
+  "aliases": ["Nebo", "Pisgah"],
+  "say": {
+    "respell": "NEE-boh"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "נְבוֹ",
+    "translit": "Nebo"
+  },
+  "placeholder": "place-patriarchs",
+  "summary": "A mountain in Moab facing Jericho, where Moses looked across the Jordan at the promised land and died.",
+  "claims": [
+    {
+      "text": "God told Moses to climb Mount Nebo, in the land of Moab across from Jericho, and view the land of Canaan.",
+      "certainty": "scripture",
+      "refs": ["Deut 32:49"]
+    },
+    {
+      "text": "Moses went up to the top of Pisgah on Mount Nebo, was shown the whole land, and died there in Moab.",
+      "certainty": "scripture",
+      "refs": ["Deut 34:1-5"]
+    },
+    {
+      "text": "The map shows the traditional site in Jordan, west of Madaba.",
+      "certainty": "tradition",
+      "sources": ["openbible-geocoding"]
+    }
+  ],
+  "tags": {
+    "passages": ["Deut 32:48-52", "Deut 34:1-8"],
+    "people": ["moses"]
+  },
+  "location": {
+    "lat": 31.766667,
+    "lon": 35.75,
+    "confidence": "likely",
+    "sources": ["openbible-geocoding"]
+  },
+  "status": "draft"
+}

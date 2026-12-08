@@ -1,0 +1,42 @@
+{
+  "id": "deuteronomy-chapter-11",
+  "book": "deuteronomy",
+  "chapter": 11,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What happened to Dathan and Abiram?",
+      "choices": [
+        "They were sent back to Egypt",
+        "They were struck with a skin disease",
+        "They were lost in the wilderness",
+        "The earth opened its mouth and swallowed them"
+      ],
+      "answer": 3,
+      "explanation": "The earth opened its mouth and swallowed them, their households, their tents, and every living thing that belonged to them.",
+      "ref": "Deut 11:6"
+    },
+    {
+      "id": "q2",
+      "prompt": "How does Moses say the land differs from Egypt?",
+      "choices": [
+        "It has no rivers at all",
+        "It drinks in the rain from heaven",
+        "It is flat and easy to plow",
+        "It has no wild animals"
+      ],
+      "answer": 1,
+      "explanation": "It is a land of mountains and valleys that drinks in the rain from heaven.",
+      "ref": "Deut 11:11"
+    },
+    {
+      "id": "q3",
+      "prompt": "On which mountain was the blessing to be proclaimed?",
+      "choices": ["Mount Ebal", "Mount Hermon", "Mount Gerizim", "Mount Nebo"],
+      "answer": 2,
+      "explanation": "You are to proclaim the blessing on Mount Gerizim and the curse on Mount Ebal.",
+      "ref": "Deut 11:29"
+    }
+  ],
+  "status": "draft"
+}

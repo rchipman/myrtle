@@ -1,0 +1,42 @@
+{
+  "id": "deuteronomy-chapter-33",
+  "book": "deuteronomy",
+  "chapter": 33,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "To which tribe did Moses ask that the Thummim and Urim be given?",
+      "choices": ["Judah", "Joseph", "Benjamin", "Levi"],
+      "answer": 3,
+      "explanation": "Concerning Levi he said: \"Give Your Thummim to Levi and Your Urim to Your godly one.\"",
+      "ref": "Deut 33:8"
+    },
+    {
+      "id": "q2",
+      "prompt": "What does Moses call Dan?",
+      "choices": [
+        "A wild ox",
+        "A lion's cub",
+        "A swift deer",
+        "A strong donkey"
+      ],
+      "answer": 1,
+      "explanation": "Dan is a lion's cub, leaping out of Bashan.",
+      "ref": "Deut 33:22"
+    },
+    {
+      "id": "q3",
+      "prompt": "The eternal God is your dwelling place. What does Moses say is underneath?",
+      "choices": [
+        "The deep waters",
+        "The roots of the mountains",
+        "The everlasting arms",
+        "The foundations of the earth"
+      ],
+      "answer": 2,
+      "explanation": "The eternal God is your dwelling place, and underneath are the everlasting arms.",
+      "ref": "Deut 33:27"
+    }
+  ],
+  "status": "draft"
+}

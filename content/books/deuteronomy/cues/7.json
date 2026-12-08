@@ -1,0 +1,70 @@
+{
+  "cues": [
+    {
+      "at": "1-5",
+      "to": "name:asherah"
+    },
+    {
+      "at": "6-11",
+      "to": "god"
+    },
+    {
+      "at": "12-16",
+      "to": "thing",
+      "title": "Grain, new wine and oil",
+      "text": "Moses names these three crops together as the land’s main gifts, here and again in 11:14, 12:17 and 14:23. Bread, wine and olive oil were the daily food of the hill country."
+    },
+    {
+      "at": "17-26",
+      "to": "name:pharaoh"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-5",
+      "title": "No treaty with the seven nations",
+      "place": "moab",
+      "cast": ["moses"],
+      "notes": [
+        {
+          "at": "3",
+          "text": "The reason given for the ban on marrying them is worship, not ancestry: “they will turn your sons away.”"
+        }
+      ]
+    },
+    {
+      "at": "6-11",
+      "title": "Chosen because loved",
+      "place": "moab",
+      "cast": ["moses"],
+      "notes": [
+        {
+          "at": "7",
+          "text": "Moses rules out size as the reason for God’s choice. The only reasons he gives are love and the oath sworn to Abraham, Isaac and Jacob."
+        }
+      ]
+    },
+    {
+      "at": "12-16",
+      "title": "What obedience brings",
+      "place": "moab",
+      "cast": ["moses"]
+    },
+    {
+      "at": "17-26",
+      "title": "Little by little",
+      "place": "moab",
+      "cast": ["moses"],
+      "notes": [
+        {
+          "at": "22",
+          "text": "Exodus 23:29-30 gives the same slow plan and the same reason. Land emptied all at once would go wild."
+        },
+        {
+          "at": "25",
+          "text": "Joshua 7 tells of Achan, who kept silver and gold that was set apart for destruction, and what it cost him and Israel."
+        }
+      ]
+    }
+  ]
+}

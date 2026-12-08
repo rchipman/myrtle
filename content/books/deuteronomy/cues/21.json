@@ -1,0 +1,90 @@
+{
+  "cues": [
+    {
+      "at": "1-9",
+      "to": "thing",
+      "title": "The heifer by the stream",
+      "text": "When no killer could be found, the elders of the nearest town killed a young cow in an unplowed valley and washed their hands over it. They declared their town innocent and asked God to clear Israel of the bloodshed."
+    },
+    {
+      "at": "10-14",
+      "to": "thing",
+      "title": "A month to mourn",
+      "text": "A captive woman was given a full month to mourn her parents before any marriage. If the man later sent her away she went free, and he could not sell her."
+    },
+    {
+      "at": "15-17",
+      "to": "word:firstborn"
+    },
+    {
+      "at": "18-21",
+      "to": "word:city-gate"
+    },
+    {
+      "at": "22-23",
+      "to": "thing",
+      "title": "Hung on a tree",
+      "text": "The body of an executed man could be hung up for show, but it had to be buried before night. Paul quotes verse 23 in Galatians 3:13 to say that Christ took the law’s curse on himself."
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-9",
+      "title": "A killing no one saw",
+      "place": "moab",
+      "cast": ["moses"],
+      "notes": [
+        {
+          "at": "6",
+          "text": "Washing the hands was a sign of innocence. Psalm 26:6 uses it, and so does Pilate in Matthew 27:24."
+        }
+      ]
+    },
+    {
+      "at": "10-14",
+      "title": "A woman taken captive",
+      "place": "moab",
+      "cast": ["moses"]
+    },
+    {
+      "at": "15-17",
+      "title": "The firstborn’s share",
+      "place": "moab",
+      "cast": ["moses"],
+      "notes": [
+        {
+          "at": "17",
+          "text": "Jacob had favored Joseph, the son of his beloved Rachel, over Reuben, the firstborn of Leah (Genesis 48:22; 1 Chronicles 5:1-2). This law closes that door for later fathers."
+        }
+      ]
+    },
+    {
+      "at": "18-21",
+      "title": "A rebellious son",
+      "place": "moab",
+      "cast": ["moses"],
+      "notes": [
+        {
+          "at": "19",
+          "text": "Father and mother must bring the charge together, and the elders decide. A father could not act alone."
+        },
+        {
+          "at": "20",
+          "text": "“A glutton and a drunkard” is what Jesus’ critics called him (Matthew 11:19)."
+        }
+      ]
+    },
+    {
+      "at": "22-23",
+      "title": "A body hung on a tree",
+      "place": "moab",
+      "cast": ["moses"],
+      "notes": [
+        {
+          "at": "23",
+          "text": "John 19:31 says the bodies of Jesus and the two men beside him were not to be left on the crosses overnight."
+        }
+      ]
+    }
+  ]
+}

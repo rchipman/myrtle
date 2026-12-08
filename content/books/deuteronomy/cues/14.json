@@ -1,0 +1,60 @@
+{
+  "cues": [
+    {
+      "at": "1-2",
+      "to": "thing",
+      "title": "Cutting for the dead",
+      "text": "Gashing the skin and shaving the head were ways of mourning. Jeremiah 16:6 lists both among the mourning customs of his day."
+    },
+    {
+      "at": "3-21",
+      "to": "thing",
+      "title": "Split hoof and cud",
+      "text": "A land animal could be eaten if it both had a split hoof and chewed the cud. Fish needed fins and scales, and the birds on the banned list are mostly hunters and scavengers."
+    },
+    {
+      "at": "22-29",
+      "to": "word:tithe"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-2",
+      "title": "Children of the LORD",
+      "place": "moab",
+      "cast": ["moses"]
+    },
+    {
+      "at": "3-21",
+      "title": "Clean and unclean food",
+      "place": "moab",
+      "cast": ["moses"],
+      "notes": [
+        {
+          "at": "5",
+          "text": "Leviticus 11 gives the same rules but names no permitted animals. This list adds the wild game of the land: deer, gazelle, ibex and others."
+        },
+        {
+          "at": "21",
+          "text": "The rule about a young goat in its mother’s milk also stands in Exodus 23:19 and 34:26. The Jewish practice of keeping meat and milk apart grows from it."
+        }
+      ]
+    },
+    {
+      "at": "22-29",
+      "title": "A tenth of the harvest",
+      "place": "moab",
+      "cast": ["moses"],
+      "notes": [
+        {
+          "at": "26",
+          "text": "This tithe is a feast eaten by the family that brings it. Numbers 18:21 gives a tithe to the Levites."
+        },
+        {
+          "at": "28",
+          "text": "Every third year the tenth stayed in the home town. It became a food store for the Levite, the foreigner, the fatherless and the widow."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "cues": [
+    {
+      "at": "1-4",
+      "to": "thing",
+      "title": "Forty lashes",
+      "text": "A beating ordered by a court had a limit of forty strokes, so that the guilty man was not shamed beyond his crime. Paul says he received “forty lashes minus one” five times (2 Corinthians 11:24)."
+    },
+    {
+      "at": "9-10",
+      "to": "word:sandal-custom"
+    },
+    {
+      "at": "5-10",
+      "to": "word:levirate-marriage"
+    },
+    {
+      "at": "13-16",
+      "to": "thing",
+      "title": "Honest weights",
+      "text": "Traders weighed goods and silver against weights carried in a bag. A cheat kept two sets, one heavy and one light."
+    },
+    {
+      "at": "17-19",
+      "to": "name:amalek"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-4",
+      "title": "Forty lashes and a working ox",
+      "place": "moab",
+      "cast": ["moses"],
+      "notes": [
+        {
+          "at": "4",
+          "text": "Paul quotes the law of the ox twice to argue that workers deserve their pay (1 Corinthians 9:9; 1 Timothy 5:18)."
+        }
+      ]
+    },
+    {
+      "at": "5-10",
+      "title": "A brother’s widow",
+      "place": "moab",
+      "cast": ["moses"],
+      "notes": [
+        {
+          "at": "5",
+          "text": "The Sadducees built a riddle for Jesus on this law: seven brothers who each in turn married the same widow (Matthew 22:23-28)."
+        },
+        {
+          "at": "9",
+          "text": "Ruth 4:7-8 shows a sandal handed over at the town gate to settle who would marry Ruth."
+        }
+      ]
+    },
+    {
+      "at": "11-16",
+      "title": "A foul blow and false weights",
+      "place": "moab",
+      "cast": ["moses"],
+      "notes": [
+        {
+          "at": "15",
+          "text": "Amos 8:5 accuses merchants of this very trick: shrinking the measure and raising the price with dishonest scales."
+        }
+      ]
+    },
+    {
+      "at": "17-19",
+      "title": "Remember Amalek",
+      "place": "moab",
+      "cast": ["moses"],
+      "notes": [
+        {
+          "at": "18",
+          "text": "Exodus 17:8-16 tells of the battle at Rephidim. Only here do we read that Amalek picked off the tired stragglers at the rear."
+        },
+        {
+          "at": "19",
+          "text": "1 Samuel 15 tells of King Saul being sent against Amalek with this command behind him."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "kind": "place",
+  "id": "mount-ebal",
+  "name": "Mount Ebal",
+  "aliases": ["Ebal"],
+  "say": {
+    "respell": "EE-bal"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "עֵיבָל",
+    "translit": "Eival"
+  },
+  "placeholder": "place-israel",
+  "summary": "The northern of two mountains above Shechem. Moses named it the mountain of the curse, and Joshua built an altar there.",
+  "claims": [
+    {
+      "text": "Israel was to proclaim the blessing on Mount Gerizim and the curse on Mount Ebal.",
+      "certainty": "scripture",
+      "refs": ["Deut 11:29"]
+    },
+    {
+      "text": "Moses commanded that stones coated with plaster and written with the law be set up on Mount Ebal.",
+      "certainty": "scripture",
+      "refs": ["Deut 27:4-8"]
+    },
+    {
+      "text": "Joshua built an altar to the LORD on Mount Ebal.",
+      "certainty": "scripture",
+      "refs": ["Josh 8:30"]
+    }
+  ],
+  "tags": {
+    "passages": ["Deut 11:29", "Deut 27:1-26", "Josh 8:30-35"],
+    "people": ["moses", "joshua"]
+  },
+  "location": {
+    "lat": 32.234,
+    "lon": 35.2733,
+    "confidence": "certain",
+    "sources": ["openbible-geocoding"]
+  },
+  "status": "draft"
+}

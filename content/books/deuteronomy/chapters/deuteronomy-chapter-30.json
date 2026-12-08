@@ -1,0 +1,42 @@
+{
+  "id": "deuteronomy-chapter-30",
+  "book": "deuteronomy",
+  "chapter": 30,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What would the LORD do when the scattered people returned to Him?",
+      "choices": [
+        "Restore them and gather them from the nations",
+        "Give them a new land far away",
+        "Leave them where they were",
+        "Send them back to Egypt"
+      ],
+      "answer": 0,
+      "explanation": "He will restore you from captivity and have compassion on you and gather you from all the nations.",
+      "ref": "Deut 30:3"
+    },
+    {
+      "id": "q2",
+      "prompt": "Where does Moses say the word is?",
+      "choices": [
+        "In heaven",
+        "Beyond the sea",
+        "Hidden in the ark",
+        "Very near, in your mouth and in your heart"
+      ],
+      "answer": 3,
+      "explanation": "The word is very near you; it is in your mouth and in your heart, so that you may obey it.",
+      "ref": "Deut 30:14"
+    },
+    {
+      "id": "q3",
+      "prompt": "What does Moses urge the people to choose?",
+      "choices": ["A king", "Life", "A new leader", "The road to Egypt"],
+      "answer": 1,
+      "explanation": "I have set before you life and death, blessing and cursing. Therefore choose life.",
+      "ref": "Deut 30:19"
+    }
+  ],
+  "status": "draft"
+}

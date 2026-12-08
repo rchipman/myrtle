@@ -1,0 +1,62 @@
+{
+  "cues": [
+    {
+      "at": "1-5",
+      "to": "word:prophet"
+    },
+    {
+      "at": "6-11",
+      "to": "thing",
+      "title": "The first hand",
+      "text": "The person who brought the charge had to throw the first stone. An accuser could not hide behind the crowd."
+    },
+    {
+      "at": "12-18",
+      "to": "thing",
+      "title": "Inquire, investigate, interrogate",
+      "text": "Three verbs in a row demand a careful inquiry before any town is judged. A rumor is not enough."
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-5",
+      "title": "A prophet who leads away",
+      "place": "moab",
+      "cast": ["moses"],
+      "notes": [
+        {
+          "at": "2",
+          "text": "A sign that comes true is not enough. The test is where the prophet leads: toward the LORD or away from him."
+        },
+        {
+          "at": "5",
+          "text": "“Purge the evil from among you” becomes a refrain in the laws ahead. Paul quotes it in 1 Corinthians 5:13 about putting a man out of the church."
+        }
+      ]
+    },
+    {
+      "at": "6-11",
+      "title": "Even your own family",
+      "place": "moab",
+      "cast": ["moses"],
+      "notes": [
+        {
+          "at": "6",
+          "text": "The list starts with the closest ties a person has: brother, child, wife, best friend. The whispering is done “secretly,” at home."
+        }
+      ]
+    },
+    {
+      "at": "12-18",
+      "title": "A town that turns away",
+      "place": "moab",
+      "cast": ["moses"],
+      "notes": [
+        {
+          "at": "16",
+          "text": "Everything in the town is burned and nothing kept. No one could gain by bringing a false charge against a rich city."
+        }
+      ]
+    }
+  ]
+}

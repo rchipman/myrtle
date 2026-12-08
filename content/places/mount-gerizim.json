@@ -1,0 +1,50 @@
+{
+  "kind": "place",
+  "id": "mount-gerizim",
+  "name": "Mount Gerizim",
+  "aliases": ["Gerizim"],
+  "say": {
+    "respell": "GAIR-ih-zim"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "גְּרִזִים",
+    "translit": "Gerizim"
+  },
+  "placeholder": "place-israel",
+  "summary": "The southern mountain above Shechem, where half the tribes stood to bless. Samaritans still hold it holy.",
+  "claims": [
+    {
+      "text": "Six tribes were to stand on Mount Gerizim to bless the people, and six on Mount Ebal for the curse.",
+      "certainty": "scripture",
+      "refs": ["Deut 27:12-13"]
+    },
+    {
+      "text": "Jotham shouted his parable to Shechem from the top of Mount Gerizim.",
+      "certainty": "scripture",
+      "refs": ["Judg 9:7"]
+    },
+    {
+      "text": "A Samaritan woman told Jesus her fathers worshiped on this mountain, while Jews said Jerusalem.",
+      "certainty": "scripture",
+      "refs": ["John 4:20"]
+    }
+  ],
+  "tags": {
+    "passages": [
+      "Deut 11:29",
+      "Deut 27:12",
+      "Josh 8:33",
+      "Judg 9:7",
+      "John 4:20"
+    ],
+    "people": ["moses", "joshua", "jesus"]
+  },
+  "location": {
+    "lat": 32.199444,
+    "lon": 35.272778,
+    "confidence": "certain",
+    "sources": ["openbible-geocoding"]
+  },
+  "status": "draft"
+}

@@ -1,0 +1,60 @@
+{
+  "cues": [
+    {
+      "at": "1-11",
+      "to": "thing",
+      "title": "A wandering Aramean",
+      "text": "The worshiper’s speech starts with Jacob, who lived for years in Aram before going down to Egypt. It tells Israel’s whole story in five verses and moves from “he” to “we” to “I.”"
+    },
+    {
+      "at": "12-15",
+      "to": "word:tithe"
+    },
+    {
+      "at": "16-19",
+      "to": "god"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-11",
+      "title": "A basket of firstfruits",
+      "place": "moab",
+      "cast": ["moses"],
+      "notes": [
+        {
+          "at": "3",
+          "text": "The farmer says “I have entered the land,” even generations later. Each harvest lets a new generation say it for itself."
+        },
+        {
+          "at": "11",
+          "text": "The Levite and the foreigner share the joy. Neither owned fields of their own to bring a basket from."
+        }
+      ]
+    },
+    {
+      "at": "12-15",
+      "title": "The third-year tithe",
+      "place": "moab",
+      "cast": ["moses"],
+      "notes": [
+        {
+          "at": "13",
+          "text": "The giver says aloud that nothing has been held back. The honesty test is spoken to God, not to an inspector."
+        }
+      ]
+    },
+    {
+      "at": "16-19",
+      "title": "Today you are his people",
+      "place": "moab",
+      "cast": ["moses"],
+      "notes": [
+        {
+          "at": "17",
+          "text": "Two matching statements are made “today.” Israel declares that the LORD is its God, and the LORD declares that Israel is his people."
+        }
+      ]
+    }
+  ]
+}

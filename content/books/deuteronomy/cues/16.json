@@ -1,0 +1,100 @@
+{
+  "cues": [
+    {
+      "at": "1-8",
+      "to": "name:passover"
+    },
+    {
+      "at": "9-12",
+      "to": "name:weeks"
+    },
+    {
+      "at": "13-17",
+      "to": "word:threshing-floor"
+    },
+    {
+      "at": "18-20",
+      "to": "thing",
+      "title": "Justice, and justice alone",
+      "text": "Every town was to have its own judges, and they were to take no bribe and favor no one. Older English Bibles keep the Hebrew’s doubled word in verse 20: “Justice, justice shalt thou pursue.”"
+    },
+    {
+      "at": "21-22",
+      "to": "name:asherah"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-8",
+      "title": "Passover in the month of Abib",
+      "place": "moab",
+      "cast": ["moses"],
+      "notes": [
+        {
+          "at": "1",
+          "text": "Abib was the first month of Israel’s year, in the spring (Exodus 12:2; 13:4)."
+        },
+        {
+          "at": "3",
+          "text": "Unleavened bread is called “the bread of affliction” here. It was the bread of people who left in too much of a hurry to let dough rise."
+        },
+        {
+          "at": "5",
+          "text": "In Exodus 12 the first Passover was eaten house by house. Here it moves to the one place of worship, which made it a journey."
+        }
+      ]
+    },
+    {
+      "at": "9-12",
+      "title": "The Feast of Weeks",
+      "place": "moab",
+      "cast": ["moses"],
+      "notes": [
+        {
+          "at": "9",
+          "text": "The count starts when the sickle first touches the standing grain. Seven weeks later the grain harvest is in, and the feast gives thanks for it."
+        }
+      ]
+    },
+    {
+      "at": "13-17",
+      "title": "The Feast of Tabernacles",
+      "place": "moab",
+      "cast": ["moses"],
+      "notes": [
+        {
+          "at": "13",
+          "text": "Leviticus 23:42-43 explains the name. For seven days Israel lived in shelters to remember the wilderness."
+        },
+        {
+          "at": "16",
+          "text": "Luke 2:41 says Jesus’ parents went up to Jerusalem every year for the Passover, keeping this rule."
+        }
+      ]
+    },
+    {
+      "at": "18-20",
+      "title": "Judges in every town",
+      "place": "moab",
+      "cast": ["moses"],
+      "notes": [
+        {
+          "at": "19",
+          "text": "Exodus 23:8 has nearly the same line about a bribe. A gift does not need to buy a verdict to bend a judge’s sight."
+        }
+      ]
+    },
+    {
+      "at": "21-22",
+      "title": "No sacred pole beside the altar",
+      "place": "moab",
+      "cast": ["moses"],
+      "notes": [
+        {
+          "at": "21",
+          "text": "Judges 6:25 tells of Gideon cutting down an Asherah pole that stood beside an altar of Baal in his own father’s town."
+        }
+      ]
+    }
+  ]
+}

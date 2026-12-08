@@ -1,0 +1,62 @@
+{
+  "cues": [
+    {
+      "at": "6",
+      "to": "word:circumcision"
+    },
+    {
+      "at": "1-10",
+      "to": "god"
+    },
+    {
+      "at": "11-14",
+      "to": "thing",
+      "title": "Not in heaven, not beyond the sea",
+      "text": "Moses says the command is not hidden or out of reach. Paul quotes these verses in Romans 10:6-8 and applies them to the message about Christ."
+    },
+    {
+      "at": "15-20",
+      "to": "god"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-10",
+      "title": "When you return",
+      "place": "moab",
+      "cast": ["moses"],
+      "notes": [
+        {
+          "at": "1",
+          "text": "Moses speaks as if the exile is sure to come: “when,” not “if.” The promise of return is made before the land is even entered."
+        },
+        {
+          "at": "4",
+          "text": "Nehemiah, in Persia, prays these verses back to God and asks him to keep this promise (Nehemiah 1:8-9)."
+        }
+      ]
+    },
+    {
+      "at": "11-14",
+      "title": "The word is very near",
+      "place": "moab",
+      "cast": ["moses"]
+    },
+    {
+      "at": "15-20",
+      "title": "Choose life",
+      "place": "moab",
+      "cast": ["moses"],
+      "notes": [
+        {
+          "at": "15",
+          "text": "After thirty chapters, the whole book is put as one choice between two roads."
+        },
+        {
+          "at": "19",
+          "text": "Joshua ends his own life with a like appeal: “choose for yourselves this day whom you will serve” (Joshua 24:15)."
+        }
+      ]
+    }
+  ]
+}

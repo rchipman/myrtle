@@ -1,0 +1,37 @@
+{
+  "id": "deuteronomy-chapter-16",
+  "book": "deuteronomy",
+  "chapter": 16,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "In which month was the Passover to be kept?",
+      "choices": ["Abib", "Ziv", "Ethanim", "Bul"],
+      "answer": 0,
+      "explanation": "Observe the month of Abib and celebrate the Passover to the LORD your God.",
+      "ref": "Deut 16:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "How many weeks were counted before the Feast of Weeks?",
+      "choices": ["Three", "Four", "Seven", "Ten"],
+      "answer": 2,
+      "explanation": "You are to count off seven weeks from the time you first put the sickle to the standing grain.",
+      "ref": "Deut 16:9"
+    },
+    {
+      "id": "q3",
+      "prompt": "Why were judges not to accept a bribe?",
+      "choices": [
+        "It belonged to the priests",
+        "It had to be shared with the town",
+        "It made the judge unclean for a day",
+        "It blinds the eyes of the wise"
+      ],
+      "answer": 3,
+      "explanation": "Do not accept a bribe, for a bribe blinds the eyes of the wise and twists the words of the righteous.",
+      "ref": "Deut 16:19"
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,70 @@
+{
+  "cues": [
+    {
+      "at": "1-5",
+      "to": "thing",
+      "title": "The ark of acacia wood",
+      "text": "A wooden chest made to hold the two stone tablets. Exodus 25 describes it covered in gold, but here Moses speaks only of the plain wood and what went inside."
+    },
+    {
+      "at": "6-9",
+      "to": "name:levi"
+    },
+    {
+      "at": "16",
+      "to": "word:circumcision"
+    },
+    {
+      "at": "12-22",
+      "to": "god"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-5",
+      "title": "New tablets and a wooden ark",
+      "place": "sinai",
+      "cast": ["moses"]
+    },
+    {
+      "at": "6-9",
+      "title": "Aaron dies; Levi is set apart",
+      "notes": [
+        {
+          "at": "6",
+          "text": "These verses speak of “the Israelites” and read like a travel note set inside the speech. Numbers 20:22-29 places Aaron’s death at Mount Hor."
+        },
+        {
+          "at": "9",
+          "text": "Levi received no block of land. The tribe lived from the offerings, a point the book repeats in 12:12, 14:27 and 18:1-2."
+        }
+      ]
+    },
+    {
+      "at": "10-11",
+      "title": "Told to lead on",
+      "place": "sinai",
+      "cast": ["moses"]
+    },
+    {
+      "at": "12-22",
+      "title": "What does the LORD ask of you?",
+      "place": "moab",
+      "cast": ["moses"],
+      "notes": [
+        {
+          "at": "12",
+          "text": "Micah 6:8 asks the same question centuries later and answers it in one line."
+        },
+        {
+          "at": "16",
+          "text": "A circumcised heart is one that is no longer closed or stubborn. In 30:6 Moses says God himself will do this for Israel."
+        },
+        {
+          "at": "22",
+          "text": "Genesis 46:27 counts seventy in Jacob’s family when they went down to Egypt."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "id": "deuteronomy-chapter-27",
+  "book": "deuteronomy",
+  "chapter": 27,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What were the large stones to be coated with?",
+      "choices": ["Pitch", "Gold leaf", "Plaster", "Oil"],
+      "answer": 2,
+      "explanation": "Set up large stones and coat them with plaster.",
+      "ref": "Deut 27:2"
+    },
+    {
+      "id": "q2",
+      "prompt": "How was the altar on Mount Ebal to be built?",
+      "choices": [
+        "With uncut stones",
+        "With bricks baked in fire",
+        "With cedar beams",
+        "With bronze plates"
+      ],
+      "answer": 0,
+      "explanation": "You shall build the altar of the LORD your God with uncut stones.",
+      "ref": "Deut 27:6"
+    },
+    {
+      "id": "q3",
+      "prompt": "What were all the people to say after each curse the Levites proclaimed?",
+      "choices": [
+        "\"Hallelujah!\"",
+        "\"So be it for our children\"",
+        "\"The LORD is One\"",
+        "\"Amen!\""
+      ],
+      "answer": 3,
+      "explanation": "And let all the people say, \"Amen!\"",
+      "ref": "Deut 27:15"
+    }
+  ],
+  "status": "draft"
+}

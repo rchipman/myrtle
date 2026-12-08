@@ -1,0 +1,37 @@
+{
+  "id": "deuteronomy-chapter-17",
+  "book": "deuteronomy",
+  "chapter": 17,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "How many witnesses were needed before someone could be put to death?",
+      "choices": ["One", "Two or three", "Seven", "Twelve"],
+      "answer": 1,
+      "explanation": "On the testimony of two or three witnesses a man shall be put to death, but not on the testimony of a lone witness.",
+      "ref": "Deut 17:6"
+    },
+    {
+      "id": "q2",
+      "prompt": "What was a king not to acquire in great numbers from Egypt?",
+      "choices": ["Horses", "Ships", "Camels", "Iron tools"],
+      "answer": 0,
+      "explanation": "The king must not acquire many horses for himself or send the people back to Egypt to acquire more horses.",
+      "ref": "Deut 17:16"
+    },
+    {
+      "id": "q3",
+      "prompt": "What was the king to write for himself once he sat on his throne?",
+      "choices": [
+        "A list of his victories",
+        "A record of his family line",
+        "A copy of this instruction on a scroll",
+        "A treaty with the nations around him"
+      ],
+      "answer": 2,
+      "explanation": "He must write for himself a copy of this instruction on a scroll in the presence of the Levitical priests.",
+      "ref": "Deut 17:18"
+    }
+  ],
+  "status": "draft"
+}

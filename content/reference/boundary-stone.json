@@ -1,0 +1,31 @@
+{
+  "id": "boundary-stone",
+  "kind": "custom",
+  "placeholder": "artifact-measure",
+  "term": "boundary stone",
+  "forms": ["boundary stones", "boundary marker"],
+  "summary": "A stone set up to mark where one family's land ended and the next began. Moving it in the night stole land and cheated the heirs.",
+  "body": [
+    "In Israel land passed from parents to children, and a family's fields were their living. A stone at the edge of the field showed the line. Shifting it a few steps took a little of a neighbor's inheritance every year, often from those least able to object.",
+    "Deuteronomy forbids it, and the curses read out at Mount Ebal include whoever moves a neighbor's boundary stone. Proverbs and Job repeat the warning. Babylon had its own boundary stones, the kudurrus, carved with land grants and kept in temples."
+  ],
+  "refs": ["Deut 19:14", "Deut 27:17", "Prov 22:28", "Prov 23:10", "Job 24:2"],
+  "claims": [
+    {
+      "text": "Israel was told not to move a neighbor's boundary marker set up by their ancestors.",
+      "certainty": "scripture",
+      "refs": ["Deut 19:14"]
+    },
+    {
+      "text": "Whoever moves a neighbor's boundary stone is among those cursed in Deuteronomy 27.",
+      "certainty": "scripture",
+      "refs": ["Deut 27:17"]
+    },
+    {
+      "text": "In Babylonia between about the 16th and 7th centuries BC, stone documents called kudurrus served as boundary stones and records of land grants.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-kudurru"]
+    }
+  ],
+  "status": "draft"
+}

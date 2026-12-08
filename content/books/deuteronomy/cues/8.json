@@ -1,0 +1,64 @@
+{
+  "cues": [
+    {
+      "at": "1-6",
+      "to": "word:manna"
+    },
+    {
+      "at": "7-10",
+      "to": "thing",
+      "title": "Seven foods of the land",
+      "text": "Verse 8 lists wheat, barley, grapes, figs, pomegranates, olive oil and honey. After forty years of manna, it reads like a menu."
+    },
+    {
+      "at": "11-20",
+      "to": "name:egypt"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-6",
+      "title": "What the wilderness taught",
+      "place": "moab",
+      "cast": ["moses"],
+      "notes": [
+        {
+          "at": "3",
+          "text": "Jesus quoted this line when he was hungry in the wilderness and tempted to turn stones into bread (Matthew 4:4)."
+        },
+        {
+          "at": "5",
+          "text": "Moses reads the forty years as a father training a son. The hunger had a purpose, and so did the food."
+        }
+      ]
+    },
+    {
+      "at": "7-10",
+      "title": "A good land",
+      "place": "moab",
+      "cast": ["moses"],
+      "notes": [
+        {
+          "at": "9",
+          "text": "Iron and copper are the only metals named. The promise is for tools and trade as well as food."
+        }
+      ]
+    },
+    {
+      "at": "11-20",
+      "title": "When you are full, do not forget",
+      "place": "moab",
+      "cast": ["moses"],
+      "notes": [
+        {
+          "at": "15",
+          "text": "The snakes are told of in Numbers 21:6, and the water from the rock in Exodus 17 and Numbers 20."
+        },
+        {
+          "at": "17",
+          "text": "The proud thought is quoted word for word: “my hands have made this wealth.” Moses answers that even the strength to earn is a gift."
+        }
+      ]
+    }
+  ]
+}

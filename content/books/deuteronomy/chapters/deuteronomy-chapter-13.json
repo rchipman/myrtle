@@ -1,0 +1,47 @@
+{
+  "id": "deuteronomy-chapter-13",
+  "book": "deuteronomy",
+  "chapter": 13,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "A prophet's sign comes true, but he says to follow other gods. What must the people do?",
+      "choices": [
+        "Wait for a second sign",
+        "Ask the elders to decide by lot",
+        "Not listen to him",
+        "Follow him for a time"
+      ],
+      "answer": 2,
+      "explanation": "You must not listen to the words of that prophet or dreamer.",
+      "ref": "Deut 13:3"
+    },
+    {
+      "id": "q2",
+      "prompt": "Who does Moses warn might secretly urge someone to worship other gods?",
+      "choices": [
+        "A close relative or closest friend",
+        "A foreign king",
+        "A passing trader",
+        "A priest of the tabernacle"
+      ],
+      "answer": 0,
+      "explanation": "The warning names your own brother, your son or daughter, your wife, or your closest friend.",
+      "ref": "Deut 13:6"
+    },
+    {
+      "id": "q3",
+      "prompt": "What must be done when a report says a city has turned to other gods?",
+      "choices": [
+        "Act at once on the report",
+        "Send a gift to its elders",
+        "Leave the matter to that city",
+        "Inquire, investigate, and interrogate thoroughly"
+      ],
+      "answer": 3,
+      "explanation": "Then you must inquire, investigate, and interrogate thoroughly.",
+      "ref": "Deut 13:14"
+    }
+  ],
+  "status": "draft"
+}

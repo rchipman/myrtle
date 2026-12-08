@@ -1,0 +1,42 @@
+{
+  "id": "deuteronomy-chapter-12",
+  "book": "deuteronomy",
+  "chapter": 12,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Where had the nations of the land served their gods?",
+      "choices": [
+        "On high mountains, on hills, and under every green tree",
+        "Only inside walled cities",
+        "In caves beside the sea",
+        "In tents that moved with their flocks"
+      ],
+      "answer": 0,
+      "explanation": "They served their gods atop the high mountains, on the hills, and under every green tree.",
+      "ref": "Deut 12:2"
+    },
+    {
+      "id": "q2",
+      "prompt": "Where was Israel to offer its burnt offerings?",
+      "choices": [
+        "In any town with a priest",
+        "On every high hill",
+        "At each family's own altar",
+        "Only in the place the LORD would choose"
+      ],
+      "answer": 3,
+      "explanation": "You must offer them only in the place the LORD will choose in one of your tribal territories.",
+      "ref": "Deut 12:14"
+    },
+    {
+      "id": "q3",
+      "prompt": "When they ate meat at home, what were they not to eat?",
+      "choices": ["The fat", "The blood", "The shoulder", "The liver"],
+      "answer": 1,
+      "explanation": "You must not eat the blood; pour it on the ground like water.",
+      "ref": "Deut 12:16"
+    }
+  ],
+  "status": "draft"
+}

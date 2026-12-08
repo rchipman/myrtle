@@ -1,0 +1,42 @@
+{
+  "id": "deuteronomy-chapter-3",
+  "book": "deuteronomy",
+  "chapter": 3,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "How many of Og's cities did Israel capture?",
+      "choices": ["Twelve", "Forty", "Sixty", "Seven"],
+      "answer": 2,
+      "explanation": "They captured all sixty of his cities, the whole region of Argob.",
+      "ref": "Deut 3:4"
+    },
+    {
+      "id": "q2",
+      "prompt": "What belonging to Og was still in Rabbah of the Ammonites?",
+      "choices": [
+        "His bed of iron",
+        "His bronze shield",
+        "His throne of ivory",
+        "His war chariot"
+      ],
+      "answer": 0,
+      "explanation": "His bed of iron, nine cubits long and four cubits wide, is still in Rabbah of the Ammonites.",
+      "ref": "Deut 3:11"
+    },
+    {
+      "id": "q3",
+      "prompt": "Where did the LORD tell Moses to go to see the land?",
+      "choices": [
+        "Mount Hermon",
+        "Mount Seir",
+        "The banks of the Jordan",
+        "The top of Pisgah"
+      ],
+      "answer": 3,
+      "explanation": "Go to the top of Pisgah and look to the west and north and south and east.",
+      "ref": "Deut 3:27"
+    }
+  ],
+  "status": "draft"
+}

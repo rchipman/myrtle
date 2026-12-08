@@ -1,0 +1,42 @@
+{
+  "id": "deuteronomy-chapter-34",
+  "book": "deuteronomy",
+  "chapter": 34,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What does the chapter say about the grave of Moses?",
+      "choices": [
+        "No one to this day knows where it is",
+        "It lies on top of Mount Nebo",
+        "It is beside Aaron's grave",
+        "It was moved to Canaan"
+      ],
+      "answer": 0,
+      "explanation": "He was buried in a valley in the land of Moab facing Beth-peor, and no one to this day knows the location of his grave.",
+      "ref": "Deut 34:6"
+    },
+    {
+      "id": "q2",
+      "prompt": "How long did the Israelites grieve for Moses?",
+      "choices": ["Seven days", "Forty days", "A full year", "Thirty days"],
+      "answer": 3,
+      "explanation": "The Israelites grieved for Moses in the plains of Moab thirty days.",
+      "ref": "Deut 34:8"
+    },
+    {
+      "id": "q3",
+      "prompt": "Why was Joshua filled with the spirit of wisdom?",
+      "choices": [
+        "He had fasted forty days",
+        "Moses had laid his hands on him",
+        "He had read the whole law",
+        "The elders had chosen him"
+      ],
+      "answer": 1,
+      "explanation": "Joshua son of Nun was filled with the spirit of wisdom because Moses had laid his hands on him.",
+      "ref": "Deut 34:9"
+    }
+  ],
+  "status": "draft"
+}

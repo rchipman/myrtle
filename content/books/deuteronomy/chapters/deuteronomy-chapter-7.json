@@ -1,0 +1,42 @@
+{
+  "id": "deuteronomy-chapter-7",
+  "book": "deuteronomy",
+  "chapter": 7,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "How many nations, larger and stronger than Israel, does Moses name in the land?",
+      "choices": ["Seven", "Three", "Ten", "Twelve"],
+      "answer": 0,
+      "explanation": "Moses lists seven nations larger and stronger than Israel.",
+      "ref": "Deut 7:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "What does Moses say about Israel's numbers when the LORD chose them?",
+      "choices": [
+        "They were as many as the Egyptians",
+        "They were the largest of all peoples",
+        "They were the fewest of all peoples",
+        "They had never been counted"
+      ],
+      "answer": 2,
+      "explanation": "The LORD did not choose you because you were more numerous than the other peoples, for you were the fewest of all peoples.",
+      "ref": "Deut 7:7"
+    },
+    {
+      "id": "q3",
+      "prompt": "How did Moses say the LORD would drive out the nations?",
+      "choices": [
+        "All in a single day",
+        "Little by little",
+        "Within one year",
+        "Only after forty years"
+      ],
+      "answer": 1,
+      "explanation": "The LORD your God will drive out these nations before you little by little.",
+      "ref": "Deut 7:22"
+    }
+  ],
+  "status": "draft"
+}

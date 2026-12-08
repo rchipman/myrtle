@@ -1,0 +1,47 @@
+{
+  "id": "deuteronomy-chapter-14",
+  "book": "deuteronomy",
+  "chapter": 14,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Which land animals could be eaten?",
+      "choices": [
+        "Those that live in herds",
+        "Those with a split hoof that chew the cud",
+        "Those with no horns",
+        "Those born in the spring"
+      ],
+      "answer": 1,
+      "explanation": "You may eat any animal that has a split hoof divided in two and that chews the cud.",
+      "ref": "Deut 14:6"
+    },
+    {
+      "id": "q2",
+      "prompt": "Which creatures that live in the water could be eaten?",
+      "choices": [
+        "Those found in rivers only",
+        "Those with shells",
+        "Those with fins and scales",
+        "Those caught by net"
+      ],
+      "answer": 2,
+      "explanation": "Of all the creatures that live in the water, you may eat anything with fins and scales.",
+      "ref": "Deut 14:9"
+    },
+    {
+      "id": "q3",
+      "prompt": "Who was to eat from the tithe stored in the towns every three years?",
+      "choices": [
+        "The Levite, the foreigner, the fatherless, and the widow",
+        "The king and his officials",
+        "The judges of each town",
+        "The soldiers on the border"
+      ],
+      "answer": 0,
+      "explanation": "The Levite, the foreigner, the fatherless, and the widow within your gates may come and eat and be satisfied.",
+      "ref": "Deut 14:29"
+    }
+  ],
+  "status": "draft"
+}

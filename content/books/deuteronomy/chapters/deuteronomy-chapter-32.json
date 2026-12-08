@@ -1,0 +1,32 @@
+{
+  "id": "deuteronomy-chapter-32",
+  "book": "deuteronomy",
+  "chapter": 32,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What does the song of Moses call God?",
+      "choices": ["The Tower", "The Rock", "The River", "The Lamp"],
+      "answer": 1,
+      "explanation": "He is the Rock, His work is perfect; all His ways are just.",
+      "ref": "Deut 32:4"
+    },
+    {
+      "id": "q2",
+      "prompt": "What bird does the song use to picture God's care for His people?",
+      "choices": ["A dove", "A raven", "An eagle", "A sparrow"],
+      "answer": 2,
+      "explanation": "As an eagle stirs up its nest and hovers over its young.",
+      "ref": "Deut 32:11"
+    },
+    {
+      "id": "q3",
+      "prompt": "Which mountain was Moses told to climb to view the land?",
+      "choices": ["Mount Nebo", "Mount Hor", "Mount Sinai", "Mount Ebal"],
+      "answer": 0,
+      "explanation": "Go up into the Abarim Range to Mount Nebo, in the land of Moab across from Jericho, and view the land of Canaan.",
+      "ref": "Deut 32:49"
+    }
+  ],
+  "status": "draft"
+}

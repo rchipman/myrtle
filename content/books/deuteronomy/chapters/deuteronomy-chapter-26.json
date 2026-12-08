@@ -1,0 +1,42 @@
+{
+  "id": "deuteronomy-chapter-26",
+  "book": "deuteronomy",
+  "chapter": 26,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What were the firstfruits to be put in?",
+      "choices": ["A basket", "A clay jar", "A linen bag", "A wooden chest"],
+      "answer": 0,
+      "explanation": "Take some of the firstfruits of all your produce and put them in a basket.",
+      "ref": "Deut 26:2"
+    },
+    {
+      "id": "q2",
+      "prompt": "How does the declaration over the firstfruits begin?",
+      "choices": [
+        "\"The LORD is my shepherd\"",
+        "\"Hear, O Israel\"",
+        "\"We were strangers in Canaan\"",
+        "\"My father was a wandering Aramean\""
+      ],
+      "answer": 3,
+      "explanation": "You are to declare before the LORD your God, \"My father was a wandering Aramean, and he went down to Egypt few in number.\"",
+      "ref": "Deut 26:5"
+    },
+    {
+      "id": "q3",
+      "prompt": "What has the LORD proclaimed Israel to be?",
+      "choices": [
+        "The largest of all nations",
+        "His people and treasured possession",
+        "Rulers of the sea",
+        "A people without a land"
+      ],
+      "answer": 1,
+      "explanation": "Today the LORD has proclaimed that you are His people and treasured possession as He promised.",
+      "ref": "Deut 26:18"
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,36 @@
+{
+  "id": "year-of-release",
+  "kind": "time",
+  "placeholder": "artifact-harvest",
+  "term": "year of release",
+  "forms": ["year of remission of debt", "cancel debts"],
+  "summary": "Every seventh year, loans between Israelites were to be cancelled. Jewish tradition calls the year shmita, release.",
+  "body": [
+    "Leviticus has the land rest every seventh year. Deuteronomy adds that debts are released, so no one stays in debt for life. It even warns against refusing a loan to a poor neighbor because the seventh year is near.",
+    "By the time of the Second Temple, lenders were holding back before the seventh year. Jewish tradition says Hillel the Elder answered with the prozbul, a writ that handed a loan to the court so it would not be cancelled, keeping loans open to the poor. Nehemiah's people had promised to keep the year."
+  ],
+  "refs": ["Deut 15:1-11", "Deut 31:10", "Lev 25:1-7", "Neh 10:31"],
+  "claims": [
+    {
+      "text": "At the end of every seven years, creditors were to cancel what they had loaned to their neighbors.",
+      "certainty": "scripture",
+      "refs": ["Deut 15:1-2"]
+    },
+    {
+      "text": "Israelites were warned not to refuse a poor brother because the year of release was near.",
+      "certainty": "scripture",
+      "refs": ["Deut 15:9"]
+    },
+    {
+      "text": "The seventh year is called shmita, release, and in it debts were to be remitted.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-shmita"]
+    },
+    {
+      "text": "Hillel the Elder created the prozbul, a writ that moved private loans to the court so they were not cancelled in the seventh year.",
+      "certainty": "tradition",
+      "sources": ["wikipedia-prozbul"]
+    }
+  ],
+  "status": "draft"
+}

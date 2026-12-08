@@ -1,0 +1,76 @@
+{
+  "cues": [
+    {
+      "at": "1-8",
+      "to": "name:joshua"
+    },
+    {
+      "at": "9-13",
+      "to": "thing",
+      "title": "The reading every seventh year",
+      "text": "Few people could own a scroll, so the law was to be read aloud to everyone at the Feast of Tabernacles every seventh year. Nehemiah 8 tells of Ezra reading the law to men, women and children in the seventh month."
+    },
+    {
+      "at": "14-23",
+      "to": "god"
+    },
+    {
+      "at": "24-30",
+      "to": "thing",
+      "title": "The Book of the Law",
+      "text": "Moses wrote the law in a book and had the Levites keep it beside the ark. 2 Kings 22:8 tells of the high priest Hilkiah finding “the Book of the Law” in the temple in King Josiah’s day."
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-8",
+      "title": "Be strong and courageous",
+      "notes": [
+        {
+          "at": "2",
+          "text": "Moses was eighty when he first spoke to Pharaoh (Exodus 7:7). Forty years in the wilderness bring him to a hundred and twenty."
+        },
+        {
+          "at": "6",
+          "text": "Hebrews 13:5 quotes this promise: “Never will I leave you, never will I forsake you.”"
+        },
+        {
+          "at": "7",
+          "text": "God says the same words to Joshua himself after Moses dies (Joshua 1:6-9)."
+        }
+      ]
+    },
+    {
+      "at": "9-13",
+      "title": "Read it aloud every seven years",
+      "place": "moab"
+    },
+    {
+      "at": "14-23",
+      "title": "God commissions Joshua",
+      "place": "moab",
+      "cast": ["moses", "joshua"],
+      "notes": [
+        {
+          "at": "15",
+          "text": "This is the only scene in Deuteronomy set at the Tent of Meeting."
+        },
+        {
+          "at": "19",
+          "text": "A song is easier to remember than a law code. This one is meant to stay on people’s lips and speak up when trouble comes."
+        }
+      ]
+    },
+    {
+      "at": "24-30",
+      "title": "The book beside the ark",
+      "place": "moab",
+      "notes": [
+        {
+          "at": "26",
+          "text": "The stone tablets lay inside the ark (10:5). The book was placed beside it."
+        }
+      ]
+    }
+  ]
+}

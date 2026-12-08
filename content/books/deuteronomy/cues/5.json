@@ -1,0 +1,66 @@
+{
+  "cues": [
+    {
+      "at": "1-5",
+      "to": "name:sinai"
+    },
+    {
+      "at": "12-15",
+      "to": "word:sabbath"
+    },
+    {
+      "at": "6-21",
+      "to": "thing",
+      "title": "The Ten Commandments",
+      "text": "God spoke these ten commands to all Israel from the fire at Horeb and wrote them on two stone tablets. Moses repeats them here, forty years later, for the next generation."
+    },
+    {
+      "at": "22-33",
+      "to": "god"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-5",
+      "title": "A covenant with us",
+      "notes": [
+        {
+          "at": "3",
+          "text": "Most of the listeners were children at Horeb or not yet born. Moses still says the covenant was made with “all of us who are alive here today.”"
+        }
+      ]
+    },
+    {
+      "at": "6-21",
+      "title": "The Ten Commandments",
+      "place": "moab",
+      "cast": ["moses"],
+      "notes": [
+        {
+          "at": "15",
+          "text": "Exodus 20:11 ties the Sabbath to God resting after creation. Here the reason is the rescue from slavery, and the rest reaches servants too."
+        },
+        {
+          "at": "21",
+          "text": "Here the neighbor’s wife is named first, apart from the house. In Exodus 20:17 the house comes first."
+        }
+      ]
+    },
+    {
+      "at": "22-33",
+      "title": "The people ask Moses to stand between",
+      "place": "moab",
+      "cast": ["moses"],
+      "notes": [
+        {
+          "at": "22",
+          "text": "“He added nothing more.” Only these ten were spoken to the whole people. The rest of the law came through Moses."
+        },
+        {
+          "at": "28",
+          "text": "Chapter 18 comes back to this request. There it becomes the reason God promises a prophet like Moses."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "id": "deuteronomy-chapter-4",
+  "book": "deuteronomy",
+  "chapter": 4,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What did the people perceive when the LORD spoke out of the fire at Horeb?",
+      "choices": [
+        "A bright figure on the mountain",
+        "Words but no form, only a voice",
+        "Writing in the sky",
+        "Nothing at all"
+      ],
+      "answer": 1,
+      "explanation": "You heard the sound of the words but saw no form; there was only a voice.",
+      "ref": "Deut 4:12"
+    },
+    {
+      "id": "q2",
+      "prompt": "What does Moses call the LORD when he warns against idols?",
+      "choices": [
+        "A quiet stream",
+        "A distant king",
+        "A consuming fire, a jealous God",
+        "A shepherd of the hills"
+      ],
+      "answer": 2,
+      "explanation": "For the LORD your God is a consuming fire, a jealous God.",
+      "ref": "Deut 4:24"
+    },
+    {
+      "id": "q3",
+      "prompt": "How many cities did Moses set aside east of the Jordan for someone who killed by accident?",
+      "choices": ["Three", "Six", "Seven", "Twelve"],
+      "answer": 0,
+      "explanation": "Moses set aside three cities across the Jordan to the east.",
+      "ref": "Deut 4:41"
+    }
+  ],
+  "status": "draft"
+}

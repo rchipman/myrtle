@@ -1,0 +1,84 @@
+{
+  "cues": [
+    {
+      "at": "1-9",
+      "to": "name:moab"
+    },
+    {
+      "at": "10-15",
+      "to": "thing",
+      "title": "Those who are not here today",
+      "text": "The covenant is made with everyone present, from tribal leaders to the foreigners who cut wood and carry water. Readers have long taken “those who are not here” to mean the generations still to come."
+    },
+    {
+      "at": "16-21",
+      "to": "thing",
+      "title": "A bitter root",
+      "text": "One person who thinks, “I will have peace” while going his own stubborn way is pictured as a root that grows poison fruit. Hebrews 12:15 borrows the picture for the church."
+    },
+    {
+      "at": "22-28",
+      "to": "name:sodom"
+    },
+    {
+      "at": "29",
+      "to": "god"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-9",
+      "title": "The covenant in Moab",
+      "notes": [
+        {
+          "at": "4",
+          "text": "Paul quotes this verse in Romans 11:8 when he writes about Israel and the gospel."
+        },
+        {
+          "at": "6",
+          "text": "The speech slides from Moses’ voice into God’s: “so that you might know that I am the LORD your God.”"
+        }
+      ]
+    },
+    {
+      "at": "10-15",
+      "title": "Everyone stands before the LORD",
+      "place": "moab",
+      "cast": ["moses"],
+      "notes": [
+        {
+          "at": "11",
+          "text": "Joshua 9:21-27 tells how the people of Gibeon were made woodcutters and water carriers for the community."
+        }
+      ]
+    },
+    {
+      "at": "16-21",
+      "title": "A poisonous root",
+      "place": "moab",
+      "cast": ["moses"]
+    },
+    {
+      "at": "22-28",
+      "title": "Why has this land been ruined?",
+      "place": "moab",
+      "cast": ["moses"],
+      "notes": [
+        {
+          "at": "23",
+          "text": "Admah and Zeboiim were towns of the same plain as Sodom and Gomorrah (Genesis 14:2). Hosea 11:8 also remembers their fall."
+        },
+        {
+          "at": "28",
+          "text": "The imagined answer ends “where they are today,” as if spoken from exile."
+        }
+      ]
+    },
+    {
+      "at": "29",
+      "title": "Secret things and revealed things",
+      "place": "moab",
+      "cast": ["moses"]
+    }
+  ]
+}

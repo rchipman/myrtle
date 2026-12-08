@@ -1,0 +1,47 @@
+{
+  "id": "deuteronomy-chapter-24",
+  "book": "deuteronomy",
+  "chapter": 24,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What was a newly married man free from for one year?",
+      "choices": [
+        "Paying his debts",
+        "Going to war",
+        "Keeping the feasts",
+        "Working his fields"
+      ],
+      "answer": 1,
+      "explanation": "He must not be sent to war or be pressed into any duty. For one year he is free to stay at home.",
+      "ref": "Deut 24:5"
+    },
+    {
+      "id": "q2",
+      "prompt": "When was a poor hired hand to be paid?",
+      "choices": [
+        "At the end of the harvest",
+        "Once each week",
+        "Each day before sunset",
+        "At the new moon"
+      ],
+      "answer": 2,
+      "explanation": "You are to pay his wages each day before sunset, because he is poor and depends on them.",
+      "ref": "Deut 24:15"
+    },
+    {
+      "id": "q3",
+      "prompt": "What was to be done with a sheaf forgotten in the field?",
+      "choices": [
+        "Left for the foreigner, the fatherless, and the widow",
+        "Brought to the priest",
+        "Burned as an offering",
+        "Collected the next morning"
+      ],
+      "answer": 0,
+      "explanation": "Do not go back to get it. It is to be left for the foreigner, the fatherless, and the widow.",
+      "ref": "Deut 24:19"
+    }
+  ],
+  "status": "draft"
+}

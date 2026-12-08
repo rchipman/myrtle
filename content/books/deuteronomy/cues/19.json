@@ -1,0 +1,60 @@
+{
+  "cues": [
+    {
+      "at": "1-13",
+      "to": "word:city-of-refuge"
+    },
+    {
+      "at": "14",
+      "to": "thing",
+      "title": "Boundary markers",
+      "text": "Stones marked where one family’s land ended and the next began, so moving one was a quiet way to steal a field. Proverbs 22:28 repeats the rule."
+    },
+    {
+      "at": "15-21",
+      "to": "thing",
+      "title": "Eye for eye",
+      "text": "A false witness received the penalty he had tried to bring on someone else. Many readers take “eye for eye” as a limit: the penalty must match the harm and go no further."
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-13",
+      "title": "Cities of refuge in the land",
+      "place": "moab",
+      "cast": ["moses"],
+      "notes": [
+        {
+          "at": "3",
+          "text": "Roads were to be built and the land split into three, so that no one was too far from a city. The whole law turns on distance."
+        },
+        {
+          "at": "6",
+          "text": "The avenger of blood was the dead person’s near relative, who had the duty of answering for the death (Numbers 35:19)."
+        },
+        {
+          "at": "12",
+          "text": "The city protected only the one who killed by accident. 1 Kings 2:28-34 tells of Joab, who fled to the altar after two murders and was not spared."
+        }
+      ]
+    },
+    {
+      "at": "14",
+      "title": "Boundary stones",
+      "place": "moab",
+      "cast": ["moses"]
+    },
+    {
+      "at": "15-21",
+      "title": "False witnesses",
+      "place": "moab",
+      "cast": ["moses"],
+      "notes": [
+        {
+          "at": "21",
+          "text": "Jesus quotes “eye for eye” in Matthew 5:38-39 and tells his followers not to strike back."
+        }
+      ]
+    }
+  ]
+}

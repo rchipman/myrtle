@@ -1,0 +1,112 @@
+{
+  "cues": [
+    {
+      "at": "1-5",
+      "to": "name:sinai"
+    },
+    {
+      "at": "6-7",
+      "to": "name:judah"
+    },
+    {
+      "at": "8-11",
+      "to": "word:urim-and-thummim"
+    },
+    {
+      "at": "12-17",
+      "to": "name:joseph-people"
+    },
+    {
+      "at": "18-25",
+      "to": "name:asher"
+    },
+    {
+      "at": "26-29",
+      "to": "god"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-5",
+      "title": "The LORD came from Sinai",
+      "notes": [
+        {
+          "at": "1",
+          "text": "Jacob blessed his twelve sons before he died (Genesis 49). Moses now does the same for the tribes that came from them."
+        },
+        {
+          "at": "2",
+          "text": "This is the only place in Deuteronomy where the mountain is called Sinai and not Horeb."
+        }
+      ]
+    },
+    {
+      "at": "6-7",
+      "title": "Reuben and Judah",
+      "place": "moab",
+      "cast": ["moses"],
+      "notes": [
+        {
+          "at": "6",
+          "text": "Simeon is the one tribe not named in this blessing. Joshua 19:1 says its land lay inside Judah’s."
+        }
+      ]
+    },
+    {
+      "at": "8-11",
+      "title": "Levi",
+      "place": "moab",
+      "cast": ["moses"],
+      "notes": [
+        {
+          "at": "9",
+          "text": "Exodus 32:26-29 tells how the Levites stood with Moses after the golden calf, even against their own relatives."
+        },
+        {
+          "at": "10",
+          "text": "Levi is given two tasks: to teach the law and to serve at the altar."
+        }
+      ]
+    },
+    {
+      "at": "12-17",
+      "title": "Benjamin and Joseph",
+      "place": "moab",
+      "cast": ["moses"],
+      "notes": [
+        {
+          "at": "16",
+          "text": "“Him who dwelt in the burning bush” looks back to Exodus 3, where Moses’ own story with God began."
+        },
+        {
+          "at": "17",
+          "text": "Joseph’s blessing is the longest. His two sons, Ephraim and Manasseh, each became a tribe."
+        }
+      ]
+    },
+    {
+      "at": "18-25",
+      "title": "Zebulun to Asher",
+      "place": "moab",
+      "cast": ["moses"],
+      "notes": [
+        {
+          "at": "22",
+          "text": "Dan’s blessing places it in the north, near Bashan. Judges 18 tells how the tribe moved there."
+        }
+      ]
+    },
+    {
+      "at": "26-29",
+      "title": "None like the God of Jeshurun",
+      "place": "moab",
+      "cast": ["moses"],
+      "notes": [
+        {
+          "at": "27",
+          "text": "Moses’ last recorded words to Israel are praise. He ends with “Blessed are you, O Israel!”"
+        }
+      ]
+    }
+  ]
+}

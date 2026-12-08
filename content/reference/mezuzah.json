@@ -1,0 +1,26 @@
+{
+  "id": "mezuzah",
+  "kind": "custom",
+  "placeholder": "artifact-scroll",
+  "term": "mezuzah",
+  "forms": ["doorposts of your houses"],
+  "summary": "A doorpost. In Jewish homes it also names a small case on the doorframe holding a handwritten scroll of verses from Deuteronomy.",
+  "body": [
+    "Moses tells Israel to write God's words on the doorposts of their houses and on their gates, so they would meet them every time they came and went. In the Bible the word mezuzah simply means the upright post of a door.",
+    "Jewish tradition took the command literally. A trained scribe writes the two passages by hand on parchment, which is rolled into a case and fixed to the right side of the doorway. Many Jews touch it as they pass, and since the Middle Ages many have also put one on inner doors and on offices and synagogues."
+  ],
+  "refs": ["Deut 6:9", "Deut 11:20"],
+  "claims": [
+    {
+      "text": "Israel was told to write these words on the doorposts of their houses and on their gates.",
+      "certainty": "scripture",
+      "refs": ["Deut 6:9", "Deut 11:20"]
+    },
+    {
+      "text": "A mezuzah holds a parchment written by a trained scribe with the verses of Deuteronomy 6:4-9 and 11:13-21, fixed in a case to the doorposts of Jewish homes.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-mezuzah"]
+    }
+  ],
+  "status": "draft"
+}

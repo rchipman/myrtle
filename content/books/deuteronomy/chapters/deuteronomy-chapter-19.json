@@ -1,0 +1,47 @@
+{
+  "id": "deuteronomy-chapter-19",
+  "book": "deuteronomy",
+  "chapter": 19,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What example does Moses give of an accidental killing?",
+      "choices": [
+        "A stone falls from a wall",
+        "An ox breaks loose in the street",
+        "An axe blade flies off its handle",
+        "A cart overturns on the road"
+      ],
+      "answer": 2,
+      "explanation": "The blade flies off the handle and strikes and kills his neighbor.",
+      "ref": "Deut 19:5"
+    },
+    {
+      "id": "q2",
+      "prompt": "What were the people not to move?",
+      "choices": [
+        "A neighbor's boundary marker",
+        "A neighbor's tent",
+        "The stones of a well",
+        "The gate of a city"
+      ],
+      "answer": 0,
+      "explanation": "You must not move your neighbor's boundary marker, which was set up by your ancestors.",
+      "ref": "Deut 19:14"
+    },
+    {
+      "id": "q3",
+      "prompt": "What was to be done to a witness proven to have lied?",
+      "choices": [
+        "He paid a fine of silver",
+        "He was sent away for a year",
+        "He was barred from the assembly",
+        "What he meant to do to his brother was done to him"
+      ],
+      "answer": 3,
+      "explanation": "You must do to him as he intended to do to his brother.",
+      "ref": "Deut 19:19"
+    }
+  ],
+  "status": "draft"
+}

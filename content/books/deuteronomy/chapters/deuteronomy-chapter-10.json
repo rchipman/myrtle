@@ -1,0 +1,37 @@
+{
+  "id": "deuteronomy-chapter-10",
+  "book": "deuteronomy",
+  "chapter": 10,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What did Moses make to hold the new stone tablets?",
+      "choices": [
+        "A chest of cedar",
+        "An ark of acacia wood",
+        "A bag of goat hair",
+        "A box of beaten gold"
+      ],
+      "answer": 1,
+      "explanation": "So I made an ark of acacia wood and chiseled out two stone tablets like the originals.",
+      "ref": "Deut 10:3"
+    },
+    {
+      "id": "q2",
+      "prompt": "Which tribe did the LORD set apart to carry the ark of the covenant?",
+      "choices": ["Judah", "Reuben", "Levi", "Benjamin"],
+      "answer": 2,
+      "explanation": "The LORD set apart the tribe of Levi to carry the ark of the covenant of the LORD.",
+      "ref": "Deut 10:8"
+    },
+    {
+      "id": "q3",
+      "prompt": "How many of Israel's fathers went down to Egypt?",
+      "choices": ["Seventy", "Twelve", "Six hundred", "Forty"],
+      "answer": 0,
+      "explanation": "Your fathers went down to Egypt, seventy in all.",
+      "ref": "Deut 10:22"
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,122 @@
+{
+  "cues": [
+    {
+      "at": "1-5",
+      "to": "name:moab"
+    },
+    {
+      "at": "6-8",
+      "to": "name:sinai"
+    },
+    {
+      "at": "9-18",
+      "to": "thing",
+      "title": "Commanders and judges",
+      "text": "Moses could not hear every dispute himself, so he set leaders over groups of a thousand, a hundred, fifty and ten. Hard cases still came to him."
+    },
+    {
+      "at": "19-25",
+      "to": "name:eshcol-valley"
+    },
+    {
+      "at": "26-33",
+      "to": "name:anak"
+    },
+    {
+      "at": "34-40",
+      "to": "name:caleb"
+    },
+    {
+      "at": "41-46",
+      "to": "name:hormah"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-5",
+      "title": "Moses begins to speak",
+      "notes": [
+        {
+          "at": "2",
+          "text": "Horeb to Kadesh-barnea was an eleven-day walk. The next verse opens in the fortieth year. Set side by side, the two numbers sum up the whole wilderness story."
+        }
+      ]
+    },
+    {
+      "at": "6-8",
+      "title": "Time to leave the mountain",
+      "place": "sinai",
+      "cast": ["moses"],
+      "notes": [
+        {
+          "at": "6",
+          "text": "Horeb is this book’s usual name for Mount Sinai. Israel had camped there for about a year, from Exodus 19 to Numbers 10."
+        }
+      ]
+    },
+    {
+      "at": "9-18",
+      "title": "Judges for every tribe",
+      "place": "sinai",
+      "cast": ["moses"],
+      "notes": [
+        {
+          "at": "13",
+          "text": "In Exodus 18 the plan comes from Jethro, Moses’ father-in-law. Here Moses tells it without naming him."
+        },
+        {
+          "at": "17",
+          "text": "The judges are told to hear “small and great alike.” The reason given is that the verdict belongs to God, not to the judge."
+        }
+      ]
+    },
+    {
+      "at": "19-25",
+      "title": "Twelve men search the land",
+      "place": "kadesh",
+      "cast": ["moses"],
+      "notes": [
+        {
+          "at": "22",
+          "text": "In Numbers 13 the LORD tells Moses to send the scouts. Here Moses recalls that the people asked first and that he liked the plan."
+        }
+      ]
+    },
+    {
+      "at": "26-33",
+      "title": "The people refuse to go up",
+      "place": "kadesh",
+      "cast": ["moses"],
+      "notes": [
+        {
+          "at": "26",
+          "text": "Moses says “you” as if his hearers had been there. Most of those who refused had died by now, and he is speaking to their grown children."
+        }
+      ]
+    },
+    {
+      "at": "34-40",
+      "title": "A generation turned back",
+      "place": "kadesh",
+      "cast": ["moses"],
+      "notes": [
+        {
+          "at": "37",
+          "text": "Moses says the LORD was angry with him “on your account.” Numbers 20 tells of the day at Meribah when he struck the rock."
+        }
+      ]
+    },
+    {
+      "at": "41-46",
+      "title": "Defeat at Hormah",
+      "place": "kadesh",
+      "cast": ["moses"],
+      "notes": [
+        {
+          "at": "44",
+          "text": "Numbers 14:44 adds that the ark and Moses stayed in the camp when the fighters went up."
+        }
+      ]
+    }
+  ]
+}

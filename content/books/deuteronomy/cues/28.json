@@ -1,0 +1,122 @@
+{
+  "cues": [
+    {
+      "at": "1-14",
+      "to": "thing",
+      "title": "Basket and kneading bowl",
+      "text": "The basket carried the harvest in from the field, and the kneading bowl held the day’s dough. The blessing reaches all the way into the kitchen."
+    },
+    {
+      "at": "15-19",
+      "to": "god"
+    },
+    {
+      "at": "20-37",
+      "to": "thing",
+      "title": "Bronze sky, iron earth",
+      "text": "A sky like bronze gives no rain, and ground like iron cannot be plowed. Leviticus 26:19 uses the same pair the other way around."
+    },
+    {
+      "at": "38-48",
+      "to": "thing",
+      "title": "Sowing much, reaping little",
+      "text": "Locusts take the grain, worms the grapes, and the olives drop before they ripen. Each crop named in the blessings is lost in turn."
+    },
+    {
+      "at": "49-57",
+      "to": "thing",
+      "title": "The siege",
+      "text": "An enemy army ringed a walled city and waited for hunger to do its work. 2 Kings 6:28-29 and Lamentations 4:10 tell of sieges in Samaria and Jerusalem that came to the horror described here."
+    },
+    {
+      "at": "58-68",
+      "to": "name:egypt"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-14",
+      "title": "If you obey: blessing",
+      "place": "moab",
+      "cast": ["moses"],
+      "notes": [
+        {
+          "at": "7",
+          "text": "Enemies come in one column and scatter down seven roads. Verse 25 turns the same picture around."
+        },
+        {
+          "at": "12",
+          "text": "The sky is pictured as God’s storehouse, opened to send rain. In verse 23 the same sky turns to bronze."
+        }
+      ]
+    },
+    {
+      "at": "15-19",
+      "title": "If you do not: the blessings reversed",
+      "place": "moab",
+      "cast": ["moses"],
+      "notes": [
+        {
+          "at": "15",
+          "text": "The curses run to 54 verses against 14 for the blessings. An Assyrian treaty written about 675 BC has a long list of curses, and some scholars think this chapter was modeled on such lists."
+        }
+      ]
+    },
+    {
+      "at": "20-37",
+      "title": "Disease, drought and defeat",
+      "place": "moab",
+      "cast": ["moses"],
+      "notes": [
+        {
+          "at": "27",
+          "text": "The boils of Egypt recall the sixth plague (Exodus 9:8-12). What once fell on Pharaoh’s people would fall on Israel."
+        },
+        {
+          "at": "36",
+          "text": "2 Kings 24:15 and 25:7 tell of two kings of Judah, Jehoiachin and Zedekiah, being taken to Babylon."
+        }
+      ]
+    },
+    {
+      "at": "38-48",
+      "title": "Harvests that fail",
+      "place": "moab",
+      "cast": ["moses"],
+      "notes": [
+        {
+          "at": "47",
+          "text": "The charge is not only disobedience. Israel is blamed for not serving God “with joy and gladness of heart” when it had plenty."
+        }
+      ]
+    },
+    {
+      "at": "49-57",
+      "title": "A nation from far away",
+      "place": "moab",
+      "cast": ["moses"],
+      "notes": [
+        {
+          "at": "49",
+          "text": "Jeremiah 5:15 warns Judah in the same words of a nation from afar “whose language you do not know.”"
+        }
+      ]
+    },
+    {
+      "at": "58-68",
+      "title": "Scattered, and back to Egypt",
+      "place": "moab",
+      "cast": ["moses"],
+      "notes": [
+        {
+          "at": "62",
+          "text": "The promise to Abraham of descendants like the stars (Genesis 15:5) is run backward here."
+        },
+        {
+          "at": "68",
+          "text": "The last curse undoes the exodus. Israel sails back to Egypt to be sold as slaves, and no one even wants to buy."
+        }
+      ]
+    }
+  ]
+}

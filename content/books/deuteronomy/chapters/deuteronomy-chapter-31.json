@@ -1,0 +1,47 @@
+{
+  "id": "deuteronomy-chapter-31",
+  "book": "deuteronomy",
+  "chapter": 31,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "How old did Moses say he was?",
+      "choices": [
+        "Eighty",
+        "One hundred",
+        "One hundred and twenty",
+        "One hundred and seventy-five"
+      ],
+      "answer": 2,
+      "explanation": "I am now a hundred and twenty years old; I am no longer able to come and go.",
+      "ref": "Deut 31:2"
+    },
+    {
+      "id": "q2",
+      "prompt": "How often was the law to be read aloud to all Israel?",
+      "choices": [
+        "Every seven years, at the Feast of Tabernacles",
+        "Every Sabbath",
+        "Every new moon",
+        "Once in each generation"
+      ],
+      "answer": 0,
+      "explanation": "At the end of every seven years, during the Feast of Tabernacles, you are to read this law in the hearing of all Israel.",
+      "ref": "Deut 31:10"
+    },
+    {
+      "id": "q3",
+      "prompt": "Where was the Book of the Law to be placed?",
+      "choices": [
+        "Under the altar",
+        "In the tent of Joshua",
+        "At the city gate",
+        "Beside the ark of the covenant"
+      ],
+      "answer": 3,
+      "explanation": "Take this Book of the Law and place it beside the ark of the covenant of the LORD your God.",
+      "ref": "Deut 31:26"
+    }
+  ],
+  "status": "draft"
+}

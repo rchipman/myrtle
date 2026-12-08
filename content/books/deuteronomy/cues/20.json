@@ -1,0 +1,78 @@
+{
+  "cues": [
+    {
+      "at": "1-4",
+      "to": "thing",
+      "title": "Horses and chariots",
+      "text": "Chariots were what Egypt sent after Israel at the sea (Exodus 14). Moses tells the army to remember what became of them."
+    },
+    {
+      "at": "5-9",
+      "to": "thing",
+      "title": "Sent home from the army",
+      "text": "Four kinds of men were excused: one with a new house, one with a new vineyard, one pledged to be married, and anyone who was afraid."
+    },
+    {
+      "at": "10-18",
+      "to": "name:canaan"
+    },
+    {
+      "at": "19-20",
+      "to": "thing",
+      "title": "Fruit trees in a siege",
+      "text": "Israel’s army was not to cut down trees that gave food, even in a long siege. Only trees without fruit could be used for siege works."
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-4",
+      "title": "The priest speaks before battle",
+      "place": "moab",
+      "cast": ["moses"],
+      "notes": [
+        {
+          "at": "3",
+          "text": "The priest’s speech opens with “Hear, O Israel,” the same call as 6:4."
+        }
+      ]
+    },
+    {
+      "at": "5-9",
+      "title": "Who may go home",
+      "place": "moab",
+      "cast": ["moses"],
+      "notes": [
+        {
+          "at": "7",
+          "text": "House, vineyard and bride come back in 28:30 as a curse: another man will enjoy each one."
+        },
+        {
+          "at": "8",
+          "text": "Judges 7:3 tells of Gideon making this offer. Twenty-two thousand men went home."
+        }
+      ]
+    },
+    {
+      "at": "10-18",
+      "title": "Cities far and near",
+      "place": "moab",
+      "cast": ["moses"],
+      "notes": [
+        {
+          "at": "10",
+          "text": "A far city was first offered peace. The harsher rule was for the nations inside the land."
+        },
+        {
+          "at": "18",
+          "text": "The reason given is worship: they would teach Israel what they did for their gods. Joshua 9 tells how the people of Gibeon dressed as travelers from far away to win a treaty."
+        }
+      ]
+    },
+    {
+      "at": "19-20",
+      "title": "Spare the fruit trees",
+      "place": "moab",
+      "cast": ["moses"]
+    }
+  ]
+}

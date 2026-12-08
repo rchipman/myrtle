@@ -1,0 +1,47 @@
+{
+  "id": "deuteronomy-chapter-23",
+  "book": "deuteronomy",
+  "chapter": 23,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What did the LORD do with Balaam's curse?",
+      "choices": [
+        "Let it fall on Moab instead",
+        "Delayed it for forty years",
+        "Turned it into a blessing",
+        "Wrote it in a book"
+      ],
+      "answer": 2,
+      "explanation": "The LORD your God turned the curse into a blessing for you, because the LORD your God loves you.",
+      "ref": "Deut 23:5"
+    },
+    {
+      "id": "q2",
+      "prompt": "What was Israel told about a slave who had taken refuge with them?",
+      "choices": [
+        "Do not return him to his master",
+        "Send him back within seven days",
+        "Sell him to a foreign trader",
+        "Bring him before the king"
+      ],
+      "answer": 0,
+      "explanation": "Do not return a slave to his master if he has taken refuge with you.",
+      "ref": "Deut 23:15"
+    },
+    {
+      "id": "q3",
+      "prompt": "What could a person do in a neighbor's vineyard?",
+      "choices": [
+        "Nothing without paying",
+        "Gather as much as he could carry",
+        "Pick only the fallen grapes",
+        "Eat his fill but put none in a basket"
+      ],
+      "answer": 3,
+      "explanation": "You may eat your fill of grapes, but you must not put any in your basket.",
+      "ref": "Deut 23:24"
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,42 @@
+{
+  "id": "deuteronomy-chapter-1",
+  "book": "deuteronomy",
+  "chapter": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "How long is the journey from Horeb to Kadesh-barnea by way of Mount Seir?",
+      "choices": ["Three days", "Eleven days", "Forty days", "Seven weeks"],
+      "answer": 1,
+      "explanation": "It is an eleven-day journey from Horeb to Kadesh-barnea by way of Mount Seir.",
+      "ref": "Deut 1:2"
+    },
+    {
+      "id": "q2",
+      "prompt": "How many men did Moses choose to search out the land?",
+      "choices": [
+        "Twelve, one from each tribe",
+        "Seventy of the elders",
+        "Two, sent in secret",
+        "Three from each tribe"
+      ],
+      "answer": 0,
+      "explanation": "Moses selected twelve men, one from each tribe.",
+      "ref": "Deut 1:23"
+    },
+    {
+      "id": "q3",
+      "prompt": "Who did the LORD say would see the land because he followed the LORD wholeheartedly?",
+      "choices": [
+        "Aaron the priest",
+        "Eleazar son of Aaron",
+        "Caleb son of Jephunneh",
+        "Jair of Manasseh"
+      ],
+      "answer": 2,
+      "explanation": "Not one of that generation would see the good land except Caleb son of Jephunneh, because he followed the LORD wholeheartedly.",
+      "ref": "Deut 1:36"
+    }
+  ],
+  "status": "draft"
+}

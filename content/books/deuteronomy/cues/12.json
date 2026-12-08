@@ -1,0 +1,78 @@
+{
+  "cues": [
+    {
+      "at": "1-7",
+      "to": "thing",
+      "title": "The place the LORD will choose",
+      "text": "Deuteronomy never names this place. Later books tell of the ark resting at Shiloh, and then of Solomon building the temple in Jerusalem."
+    },
+    {
+      "at": "8-14",
+      "to": "word:sacrifice"
+    },
+    {
+      "at": "15-28",
+      "to": "thing",
+      "title": "Meat without an altar",
+      "text": "Leviticus 17 has every ox, lamb or goat brought to the tent of meeting before it is eaten. Once Israel spread across the land, the one altar would be too far, so ordinary meat could be eaten at home."
+    },
+    {
+      "at": "29-32",
+      "to": "thing",
+      "title": "Children burned as offerings",
+      "text": "Moses names child sacrifice as the worst thing the nations did for their gods. 2 Kings 16:3 and 21:6 say that Ahaz and Manasseh, kings of Judah, later did it themselves."
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-7",
+      "title": "One place for worship",
+      "place": "moab",
+      "cast": ["moses"],
+      "notes": [
+        {
+          "at": "7",
+          "text": "Worship here means a shared meal. The family eats and rejoices together before the LORD."
+        }
+      ]
+    },
+    {
+      "at": "8-14",
+      "title": "Not as we do today",
+      "place": "moab",
+      "cast": ["moses"],
+      "notes": [
+        {
+          "at": "8",
+          "text": "The book of Judges ends with almost the same words: “everyone did what was right in his own eyes” (Judges 21:25)."
+        },
+        {
+          "at": "12",
+          "text": "Servants and the landless Levite are named among the guests. The feast is not only for those who own the field."
+        }
+      ]
+    },
+    {
+      "at": "15-28",
+      "title": "Meat at home, but not the blood",
+      "place": "moab",
+      "cast": ["moses"],
+      "notes": [
+        {
+          "at": "16",
+          "text": "The ban on blood goes back to Noah (Genesis 9:4). Verse 23 gives the reason: “the blood is the life.”"
+        },
+        {
+          "at": "22",
+          "text": "Gazelle and deer were wild game. They could be eaten but were never offered on the altar, so they make a handy comparison."
+        }
+      ]
+    },
+    {
+      "at": "29-32",
+      "title": "Do not copy their worship",
+      "place": "moab",
+      "cast": ["moses"]
+    }
+  ]
+}

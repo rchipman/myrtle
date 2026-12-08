@@ -1,0 +1,106 @@
+{
+  "cues": [
+    {
+      "at": "1-4",
+      "to": "thing",
+      "title": "The certificate of divorce",
+      "text": "A written document that set a wife free to marry again. When Pharisees asked Jesus about this law, he said Moses allowed it because of hard hearts (Matthew 19:7-8)."
+    },
+    {
+      "at": "8-9",
+      "to": "word:skin-disease"
+    },
+    {
+      "at": "5-9",
+      "to": "name:miriam"
+    },
+    {
+      "at": "10-15",
+      "to": "thing",
+      "title": "A cloak as security",
+      "text": "A poor man’s cloak was also his blanket. If he gave it as security for a loan, it had to be back with him by sunset (Exodus 22:26-27)."
+    },
+    {
+      "at": "16-18",
+      "to": "thing",
+      "title": "Each for his own sin",
+      "text": "A court could not punish a family for one member’s crime. 2 Kings 14:6 says King Amaziah kept this law when he spared the children of his father’s killers."
+    },
+    {
+      "at": "19-22",
+      "to": "word:gleaning"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-4",
+      "title": "A certificate of divorce",
+      "place": "moab",
+      "cast": ["moses"],
+      "notes": [
+        {
+          "at": "4",
+          "text": "Jeremiah 3:1 uses this law as a picture of Israel leaving God and wanting to come back."
+        }
+      ]
+    },
+    {
+      "at": "5-9",
+      "title": "A new husband, a millstone, a kidnapper",
+      "place": "moab",
+      "cast": ["moses"],
+      "notes": [
+        {
+          "at": "5",
+          "text": "In 20:7 a pledged man was sent home from the army. Here a new husband gets a full year at home."
+        },
+        {
+          "at": "6",
+          "text": "The millstones ground the family’s grain. A lender who took one took the household’s means of making bread."
+        },
+        {
+          "at": "9",
+          "text": "Numbers 12 tells of Miriam being struck with a skin disease and shut outside the camp for seven days."
+        }
+      ]
+    },
+    {
+      "at": "10-15",
+      "title": "Pledges and wages",
+      "place": "moab",
+      "cast": ["moses"],
+      "notes": [
+        {
+          "at": "11",
+          "text": "The lender waits outside while the borrower chooses what to bring out. The poor man’s house stays his own."
+        },
+        {
+          "at": "15",
+          "text": "James 5:4 pictures unpaid wages crying out against rich landowners, in words close to this verse."
+        }
+      ]
+    },
+    {
+      "at": "16-18",
+      "title": "Each for his own sin",
+      "place": "moab",
+      "cast": ["moses"]
+    },
+    {
+      "at": "19-22",
+      "title": "Leave some for the poor",
+      "place": "moab",
+      "cast": ["moses"],
+      "notes": [
+        {
+          "at": "19",
+          "text": "The book of Ruth shows this law at work. Ruth, a foreigner and a widow, gathers grain behind the harvesters of Boaz (Ruth 2)."
+        },
+        {
+          "at": "22",
+          "text": "“Remember that you were slaves in Egypt” is given as the reason for a law five times in this book: 5:15, 15:15, 16:12, 24:18 and here."
+        }
+      ]
+    }
+  ]
+}

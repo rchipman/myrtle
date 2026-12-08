@@ -1,0 +1,82 @@
+{
+  "cues": [
+    {
+      "at": "1",
+      "to": "word:sacrifice"
+    },
+    {
+      "at": "2-7",
+      "to": "thing",
+      "title": "Two or three witnesses",
+      "text": "No one could be put to death on one person’s word. The New Testament carries the rule into church life (Matthew 18:16; 2 Corinthians 13:1)."
+    },
+    {
+      "at": "8-13",
+      "to": "name:levi"
+    },
+    {
+      "at": "14-20",
+      "to": "thing",
+      "title": "The king’s own copy",
+      "text": "The king had to write out his own copy of this law and read it all his life. The Greek translators took the words for “a copy of this instruction” in verse 18 as “a second law,” deuteronomion, and that gave the book its name."
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1",
+      "title": "No flawed offerings",
+      "place": "moab",
+      "cast": ["moses"],
+      "notes": [
+        {
+          "at": "1",
+          "text": "Malachi 1:8 accuses the priests of his day of bringing blind and lame animals, and asks if their governor would take such a gift."
+        }
+      ]
+    },
+    {
+      "at": "2-7",
+      "title": "Two or three witnesses",
+      "place": "moab",
+      "cast": ["moses"],
+      "notes": [
+        {
+          "at": "5",
+          "text": "Trials and sentences took place at the town gate, the open space where elders sat and people passed all day."
+        }
+      ]
+    },
+    {
+      "at": "8-13",
+      "title": "Hard cases go up",
+      "place": "moab",
+      "cast": ["moses"],
+      "notes": [
+        {
+          "at": "9",
+          "text": "2 Chronicles 19:8-11 tells of King Jehoshaphat setting up such a court in Jerusalem, with Levites, priests and family heads."
+        }
+      ]
+    },
+    {
+      "at": "14-20",
+      "title": "A king under the law",
+      "place": "moab",
+      "cast": ["moses"],
+      "notes": [
+        {
+          "at": "14",
+          "text": "In 1 Samuel 8:5 the elders ask Samuel for a king in almost these words: “like all the other nations.”"
+        },
+        {
+          "at": "16",
+          "text": "1 Kings 10:26 to 11:3 says Solomon gathered horses from Egypt, great stores of gold and seven hundred wives. All three limits were passed."
+        },
+        {
+          "at": "20",
+          "text": "The king is called one of the “brothers” and warned not to think himself above them. He reads the same law as everyone else."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "cues": [
+    {
+      "at": "1-3",
+      "to": "name:israel"
+    },
+    {
+      "at": "4-9",
+      "to": "thing",
+      "title": "The Shema",
+      "text": "Jews call verses 4 to 9 the Shema, from the Hebrew word for “hear” that opens them. When Jesus was asked for the greatest commandment, he quoted verses 4 and 5 (Mark 12:29-30)."
+    },
+    {
+      "at": "10-19",
+      "to": "name:massah"
+    },
+    {
+      "at": "20-25",
+      "to": "name:pharaoh"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-3",
+      "title": "Why these commands",
+      "place": "moab",
+      "cast": ["moses"]
+    },
+    {
+      "at": "4-9",
+      "title": "Hear, O Israel",
+      "place": "moab",
+      "cast": ["moses"],
+      "notes": [
+        {
+          "at": "7",
+          "text": "The words are for home, road, bedtime and morning. Teaching children is a parent’s daily task here, not a job left to priests."
+        },
+        {
+          "at": "8",
+          "text": "Many Jews take verses 8 and 9 literally. They bind small boxes holding these verses on arm and forehead for prayer, and fix a case holding them to the doorpost."
+        }
+      ]
+    },
+    {
+      "at": "10-19",
+      "title": "Do not forget in the good times",
+      "place": "moab",
+      "cast": ["moses"],
+      "notes": [
+        {
+          "at": "11",
+          "text": "The danger named here is a full stomach. Forgetting comes after eating well, not in hunger."
+        },
+        {
+          "at": "13",
+          "text": "In the wilderness Jesus answered the devil with verse 13 and verse 16 (Matthew 4:7, 10). His third answer came from 8:3."
+        },
+        {
+          "at": "16",
+          "text": "Massah means “testing.” Exodus 17 tells how the people there demanded water and asked, “Is the LORD among us or not?”"
+        }
+      ]
+    },
+    {
+      "at": "20-25",
+      "title": "When your son asks",
+      "place": "moab",
+      "cast": ["moses"],
+      "notes": [
+        {
+          "at": "20",
+          "text": "Exodus 12:26 and 13:14 expect the same question from children at Passover. The answer is a story, starting with “We were slaves.”"
+        }
+      ]
+    }
+  ]
+}
