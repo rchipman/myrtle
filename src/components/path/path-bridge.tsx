@@ -10,7 +10,6 @@ import { useState, useSyncExternalStore } from "react";
 import { X } from "lucide-react";
 import { usePath, usePathProgress } from "./path-context";
 import { useReturn } from "@/lib/path-return";
-import { usePrefs } from "@/lib/prefs";
 import { sessionForIdea } from "@/lib/progress/path";
 
 const KEY = "myrtle-bridge-closed";
@@ -40,16 +39,16 @@ function subscribe(onChange: () => void) {
 export function PathBridge({ idea }: { idea: string }) {
   const path = usePath();
   const p = usePathProgress();
-  const prefs = usePrefs();
   const back = useReturn();
   const closed = useSyncExternalStore(subscribe, closedSessions, () => null);
   const [gone, setGone] = useState(false);
   const found = path && sessionForIdea(path, idea);
-  if (!path || !found || !p || !prefs || closed === null || gone) return null;
+  if (!path || !found || !p || closed === null || gone) return null;
   const { n, session } = found;
   if (closed.split(" ").includes(session.id)) return null;
   if (back?.session === session.id) return null;
-  if (prefs.mode === "path" && p.current?.id === session.id) return null;
+  // a reader already walking the path, who is on this very step
+  if (p.started && p.current?.id === session.id) return null;
   if (p.sessions[n - 1]?.complete) return null;
 
   return (

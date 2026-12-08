@@ -1,13 +1,14 @@
 /**
- * How the reader likes to travel, per device, in localStorage under
- * `myrtle-prefs`: guided Path or free explore, and how familiar they are with
- * the Bible. Same shape as lib/reading-settings.ts: every access guarded, a
+ * The reader's settings, per device, in localStorage under `myrtle-prefs`:
+ * whether the welcome has been answered, pictures, marks and their name.
+ * Same shape as lib/reading-settings.ts: every access guarded, a
  * referentially stable snapshot for useSyncExternalStore, a change event for
  * this tab and the storage event for other tabs.
  *
- * Nothing here locks anything: the mode only decides what the Continue pill
- * offers and whether the Path's "start here?" bridge shows; familiarity
- * "new" opens the "Go deeper" layer by default.
+ * Nothing here locks anything. The old "guided path or explore" mode is
+ * retired (Rob, 2026-12-08): the welcome offers ways in as actions, and
+ * Continue follows what the reader last opened. Familiarity is kept but
+ * nothing asks it.
  *
  * The reader's name (Rob, 2026-12-07) is optional, asked once after the first
  * award, and lives only here on the device: it is never sent anywhere and is
@@ -19,18 +20,21 @@ import { PREFS_KEY } from "./ai-art";
 
 export { PREFS_KEY };
 
-export const MODES = ["path", "explore"] as const;
 export const FAMILIARITY = ["new", "basics", "well"] as const;
-export type Mode = (typeof MODES)[number];
 export type Familiarity = (typeof FAMILIARITY)[number];
 
 /** Marked words: plain text, underlined, or underlined with their glyphs. */
 export type Marks = "none" | "underline" | "icons";
 
 export type Prefs = {
-  mode: Mode | null;
+  /**
+   * How many times the welcome has risen (Rob, 2026-12-08: ask at most
+   * twice). The old stored "path"/"explore" way to read is retired: what the
+   * reader is doing feeds Continue instead, so nothing reads it.
+   */
+  welcomeShown: number;
   familiarity: Familiarity | null;
-  /** When the reader made a choice (ms since epoch), or null if never. */
+  /** When the reader answered the welcome (ms since epoch), or null if never. */
   chosenAt: number | null;
   /** When the reader closed the first-visit panel without choosing. */
   dismissedAt: number | null;
@@ -62,7 +66,7 @@ export const AI_ART = ["all", "sketches", "off"] as const;
 export type AiArt = (typeof AI_ART)[number];
 
 export const DEFAULT_PREFS: Prefs = Object.freeze({
-  mode: null,
+  welcomeShown: 0,
   familiarity: null,
   chosenAt: null,
   dismissedAt: null,
@@ -112,7 +116,10 @@ export function parsePrefs(raw: string | null | undefined): Prefs {
     return DEFAULT_PREFS;
   const o = v as Record<string, unknown>;
   return {
-    mode: pick(MODES, o.mode),
+    welcomeShown:
+      typeof o.welcomeShown === "number" && o.welcomeShown >= 0
+        ? Math.min(9, Math.floor(o.welcomeShown))
+        : 0,
     familiarity: pick(FAMILIARITY, o.familiarity),
     chosenAt: time(o.chosenAt),
     dismissedAt: time(o.dismissedAt),
@@ -127,12 +134,18 @@ export function parsePrefs(raw: string | null | undefined): Prefs {
   };
 }
 
+/** The welcome asks at most this many times before counting as closed. */
+export const WELCOME_TIMES = 2;
+
 /**
- * True once the reader has picked a way to read or closed the first-visit
- * panel. Picking only how well they know the Bible keeps the panel open.
+ * True once the reader has taken one of the welcome's ways in, closed it, or
+ * let it rise WELCOME_TIMES times without answering. (A choice stored before
+ * the retired mode setting has its chosenAt, so it still counts.)
  */
 export const hasAnswered = (p: Prefs) =>
-  p.mode !== null || p.dismissedAt !== null;
+  p.chosenAt !== null ||
+  p.dismissedAt !== null ||
+  p.welcomeShown >= WELCOME_TIMES;
 
 /* ---------- store ---------- */
 
@@ -174,12 +187,15 @@ function write(next: Prefs) {
   window.dispatchEvent(new Event(CHANGE_EVENT));
 }
 
-/** Sets mode and/or familiarity; either counts as a choice. */
-export function choosePrefs(
-  patch: Partial<Pick<Prefs, "mode" | "familiarity">>,
-  at: number = Date.now(),
-) {
-  write(parsePrefs(JSON.stringify({ ...getPrefs(), ...patch, chosenAt: at })));
+/** The reader took one of the welcome's ways in. */
+export function answerWelcome(at: number = Date.now()) {
+  write({ ...getPrefs(), chosenAt: at });
+}
+
+/** The welcome rose once more; the WELCOME_TIMES-th time counts as closing it. */
+export function countWelcome() {
+  const p = getPrefs();
+  write({ ...p, welcomeShown: p.welcomeShown + 1 });
 }
 
 /** Closes the first-visit panel without choosing anything. */

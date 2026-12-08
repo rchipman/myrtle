@@ -4,7 +4,8 @@ import {
   PREFS_KEY,
   _resetPrefsForTests,
   NAME_MAX,
-  choosePrefs,
+  answerWelcome,
+  countWelcome,
   cleanName,
   dismissFirstVisit,
   getPrefs,
@@ -44,7 +45,7 @@ describe("parsePrefs", () => {
         JSON.stringify({ mode: "path", familiarity: "expert", chosenAt: 5 }),
       ),
     ).toEqual({
-      mode: "path",
+      welcomeShown: 0,
       familiarity: null,
       chosenAt: 5,
       dismissedAt: null,
@@ -101,31 +102,31 @@ describe("prefs store", () => {
   });
 
   it("sets, keeps and clears the name without touching the rest", () => {
-    choosePrefs({ mode: "path" }, 100);
+    answerWelcome(100);
     setName("  Rob ");
     expect(getPrefs().name).toBe("Rob");
-    expect(getPrefs().mode).toBe("path");
+    expect(getPrefs().chosenAt).toBe(100);
     expect(JSON.parse(data.get(PREFS_KEY)!).name).toBe("Rob");
     setName("");
     expect(getPrefs().name).toBeNull();
   });
 
-  it("records a choice and keeps the other field", () => {
-    choosePrefs({ familiarity: "new" }, 100);
+  it("records an answer to the welcome", () => {
     expect(hasAnswered(getPrefs())).toBe(false);
-    choosePrefs({ mode: "explore" }, 200);
+    answerWelcome(200);
     expect(hasAnswered(getPrefs())).toBe(true);
-    expect(getPrefs()).toEqual({
-      mode: "explore",
-      familiarity: "new",
-      chosenAt: 200,
-      dismissedAt: null,
-      name: null,
-      aiArt: "all",
-      hideNudity: false,
-      marks: "icons",
-    });
-    expect(JSON.parse(data.get(PREFS_KEY)!).mode).toBe("explore");
+    expect(JSON.parse(data.get(PREFS_KEY)!).chosenAt).toBe(200);
+  });
+  it("asks at most twice: the second unanswered showing counts as closed", () => {
+    countWelcome();
+    expect(hasAnswered(getPrefs())).toBe(false);
+    countWelcome();
+    expect(getPrefs().welcomeShown).toBe(2);
+    expect(hasAnswered(getPrefs())).toBe(true);
+  });
+  it("still counts a choice stored by the retired mode setting", () => {
+    const p = parsePrefs(JSON.stringify({ mode: "explore", chosenAt: 9 }));
+    expect(hasAnswered(p)).toBe(true);
   });
   it("turns AI art off and back on, keeping the rest", () => {
     setName("Rob");
@@ -175,6 +176,6 @@ describe("prefs store", () => {
   it("remembers a dismissal without a choice", () => {
     dismissFirstVisit(300);
     expect(hasAnswered(getPrefs())).toBe(true);
-    expect(getPrefs().mode).toBeNull();
+    expect(getPrefs().chosenAt).toBeNull();
   });
 });

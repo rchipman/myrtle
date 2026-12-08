@@ -1,13 +1,16 @@
 "use client";
 /**
- * A calm welcome on a first visit: guided path or free exploring. Rob, 2026-12-08: "a modal or an
+ * A calm welcome on a first visit. Rob, 2026-12-08: "a modal or an
  * achievement style popover? we don't want to be annoying". So it waits a few
  * seconds, then rises in the corner like an achievement: no backdrop, nothing
- * blocked, the page still scrolls and clicks. Escape or the X closes it, and
- * closing is as good as answering. It can be changed any time on My Journey,
- * and neither way locks anything. The "how well do you know the Bible"
- * question is gone until it changes something real (Rob, 2026-12-08); the
- * stored value is kept but nothing reads it.
+ * blocked, the page still scrolls and clicks.
+ *
+ * It offers two ways in as actions, not a stored setting (Rob, 2026-12-08:
+ * "that makes more sense than saving a setting that is mostly meaningless"):
+ * Start The Whole Story goes straight to its first step, and Look around
+ * brings the bookshelf into view. Escape or the X closes it for good. Left
+ * alone it waits without a timer (a question, not news), and it asks at most
+ * twice: the second time it rises counts as closing it.
  */
 import { useRouter } from "next/navigation";
 import {
@@ -20,22 +23,24 @@ import {
 } from "react";
 import { X } from "lucide-react";
 import {
-  choosePrefs,
+  answerWelcome,
+  countWelcome,
   dismissFirstVisit,
   hasAnswered,
   setAiArt,
   setHideNudity,
   type AiArt,
   usePrefs,
-  type Mode,
 } from "@/lib/prefs";
 import { EraSketch } from "@/components/myrtle/era-sketch";
+import { usePath } from "./path-context";
 import { cn } from "@/lib/cn";
 
-export const MODE_LABEL: Record<Mode, string> = {
-  path: "Guided path",
-  explore: "Exploring",
-};
+/** The welcome's two ways in. */
+export type Way = "story" | "look";
+
+/** The home page's bookshelf, which Look around scrolls to. */
+const SHELF_ID = "shelf";
 
 /** How long a first visitor looks around before the welcome rises. */
 const DELAY_MS = 3500;
@@ -47,29 +52,47 @@ const DELAY_MS = 3500;
  */
 export type FirstVisitArt = {
   welcome: ReactNode;
-  path: ReactNode;
-  explore: ReactNode;
+  story: ReactNode;
+  look: ReactNode;
 };
 
 export function FirstVisit({ art }: { art: FirstVisitArt }) {
   const prefs = usePrefs();
+  const path = usePath();
   const router = useRouter();
-  const [ready, setReady] = useState(false);
+  // once risen it stays until the reader acts, even though counting this
+  // showing may already mark the welcome as done for next time
+  const [open, setOpen] = useState(false);
   const pending = !!prefs && !hasAnswered(prefs);
 
   useEffect(() => {
     if (!pending) return;
-    const t = setTimeout(() => setReady(true), DELAY_MS);
+    const t = setTimeout(() => {
+      setOpen(true);
+      countWelcome();
+    }, DELAY_MS);
     return () => clearTimeout(t);
   }, [pending]);
-  if (!pending || !ready) return null;
+  if (!open) return null;
   return (
     <WelcomeCard
       art={art}
-      onClose={() => dismissFirstVisit()}
-      onChoose={(mode) => {
-        choosePrefs({ mode });
-        if (mode === "path") router.push("/path");
+      onClose={() => {
+        dismissFirstVisit();
+        setOpen(false);
+      }}
+      onChoose={(way) => {
+        answerWelcome();
+        setOpen(false);
+        if (way === "story") {
+          const first = path?.sessions[0]?.id;
+          router.push(first ? `/path/${first}` : "/path");
+        } else {
+          const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+          document
+            .getElementById(SHELF_ID)
+            ?.scrollIntoView({ behavior: reduce ? "auto" : "smooth" });
+        }
       }}
     />
   );
@@ -89,7 +112,7 @@ export function WelcomeCard({
 }: {
   art: FirstVisitArt;
   onClose: () => void;
-  onChoose: (mode: Mode) => void;
+  onChoose: (way: Way) => void;
 }) {
   const headingId = useId();
   const [shown, setShown] = useState(false);
@@ -113,7 +136,7 @@ export function WelcomeCard({
       window.removeEventListener("keydown", onKey);
     };
   }, [leave, onClose]);
-  const go = (mode: Mode) => leave(() => onChoose(mode));
+  const go = (way: Way) => leave(() => onChoose(way));
 
   return (
     // bottom-right, where awards rise (the Continue pill holds bottom-left);
@@ -166,22 +189,22 @@ export function WelcomeCard({
 
         <div className="relative mt-3 grid gap-2 px-3">
           <Choice
-            art={art.path}
-            title="Guide me through the Bible"
-            text="Short steps in story order, from Creation on."
-            onClick={() => go("path")}
+            art={art.story}
+            title="Start The Whole Story"
+            text="The Bible in short steps, in story order, from Creation on."
+            onClick={() => go("story")}
           />
           <Choice
-            art={art.explore}
-            title="Let me explore"
-            text="Open any book or idea, in any order."
-            onClick={() => go("explore")}
+            art={art.look}
+            title="Look around"
+            text="Open any book, person or idea, in any order."
+            onClick={() => go("look")}
           />
         </div>
 
         <p className="px-4 pt-3 pb-3.5 text-xs leading-snug text-pretty text-ink-muted">
-          Change it any time on My Journey. Nothing is locked, and it stays in
-          this browser.
+          Nothing is locked either way. The Whole Story waits under Paths
+          whenever you want it.
         </p>
       </section>
     </div>
@@ -219,7 +242,7 @@ function Choice({
   );
 }
 
-/** The small settings row on My Journey: change either choice any time. */
+/** The small settings row on My Journey: pictures, changed any time. */
 export function PrefsRow() {
   const prefs = usePrefs();
   const nudityNote = useId();
@@ -256,16 +279,9 @@ export function PrefsRow() {
   return (
     <div
       role="group"
-      aria-label="How you read"
+      aria-label="Pictures"
       className="mt-(--space-4) flex flex-wrap gap-x-(--space-6) gap-y-(--space-3)"
     >
-      {group(
-        "How you read",
-        "mode",
-        Object.entries(MODE_LABEL),
-        prefs.mode,
-        (v) => choosePrefs({ mode: v as Mode }),
-      )}
       {group(
         "Pictures",
         "ai-art",

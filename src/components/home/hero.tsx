@@ -26,9 +26,10 @@ export function Hero({ as: Heading = "h1" }: { as?: "h1" | "h2" }) {
           its sources and how sure we can be.
         </p>
         <div className="mt-(--space-6) flex flex-wrap gap-(--space-3)">
-          <ButtonLink href="#path">Guide me</ButtonLink>
+          {/* the welcome's two ways in, in the same words (Rob, 2026-12-08) */}
+          <ButtonLink href="#path">Start The Whole Story</ButtonLink>
           <ButtonLink href="/read" variant="secondary">
-            Let me explore
+            Look around
           </ButtonLink>
         </div>
       </div>

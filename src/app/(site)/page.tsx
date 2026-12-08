@@ -34,7 +34,7 @@ export default function Home() {
             />
           ),
           // sandals and a staff on the road: walking it step by step
-          path: (
+          story: (
             <Portrait
               id="placeholder-theme-discipleship"
               size={44}
@@ -43,7 +43,7 @@ export default function Home() {
             />
           ),
           // a ship setting out: going wherever you like
-          explore: (
+          look: (
             <Portrait
               id="placeholder-theme-nations"
               size={44}
@@ -103,7 +103,11 @@ export default function Home() {
         </section>
 
         {/* The books it walks through, right under the line that says so (Rob). */}
-        <section aria-label="The books of the Bible">
+        <section
+          id="shelf" // the welcome's Look around scrolls here
+          aria-label="The books of the Bible"
+          className="scroll-mt-(--space-6)"
+        >
           <Bookshelf groups={shelfGroups()} />
         </section>
 

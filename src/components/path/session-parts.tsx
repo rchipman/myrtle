@@ -451,19 +451,33 @@ export type NextSession = {
   minutes: number;
 };
 
+/** Another path, offered after a path's last step. */
+export type OnwardPath = {
+  id: string;
+  title: string;
+  summary: string;
+  steps: number;
+  href: string;
+};
+
 /**
  * What comes next. A milestone review waiting comes first, gently (it opens
  * the way on the journey, never the path); otherwise the next session. If
  * this session isn't done yet, it says kindly what is left, and still offers
- * the way on.
+ * the way on. After a path's last step there is no next session, so it
+ * offers other paths to walk instead (`onward`).
  */
 export function NextStep({
   session,
   next,
+  onward = [],
+  allHref = "/path",
   data,
 }: {
   session: string;
   next: NextSession | null;
+  onward?: OnwardPath[];
+  allHref?: string;
   data: JourneyData;
 }) {
   const j = useJourney(data);
@@ -510,6 +524,37 @@ export function NextStep({
         </div>
       )}
 
+      {!next && onward.length > 0 && (
+        <section aria-labelledby="onward" className="max-w-2xl">
+          <h3 id="onward" className="type-ui-overline text-ink-muted">
+            Where now? Another path to walk
+          </h3>
+          <ul className="mt-(--space-3) grid gap-(--space-3)">
+            {onward.map((o) => (
+              <li key={o.id}>
+                <Link
+                  href={o.href}
+                  className={cn(
+                    CARD,
+                    "group block hover:border-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus",
+                  )}
+                >
+                  <span className="flex items-baseline justify-between gap-(--space-3)">
+                    <span className="type-headline-s">{o.title}</span>
+                    <span className="shrink-0 type-ui-caption text-ink-muted">
+                      {o.steps} steps
+                    </span>
+                  </span>
+                  <span className="mt-(--space-1) block font-reading leading-relaxed text-ink-muted">
+                    {o.summary}
+                  </span>
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
+
       {j?.station && (
         <p className="type-ui-caption text-ink-muted">
           On your journey: {j.station.current.place}
@@ -537,7 +582,7 @@ export function NextStep({
             <ArrowRight aria-hidden className="size-4" />
           </ButtonLink>
           <Link
-            href="/path"
+            href={allHref}
             className="type-ui-caption text-ink-muted underline decoration-rule-strong underline-offset-4 hover:text-ink hover:decoration-ink"
           >
             All steps

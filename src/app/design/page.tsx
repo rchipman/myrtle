@@ -700,7 +700,7 @@ function ToastSpecimens() {
             ring={false}
           />
         ),
-        path: (
+        story: (
           <Portrait
             id="placeholder-theme-discipleship"
             size={44}
@@ -708,7 +708,7 @@ function ToastSpecimens() {
             alt=""
           />
         ),
-        explore: (
+        look: (
           <Portrait
             id="placeholder-theme-nations"
             size={44}

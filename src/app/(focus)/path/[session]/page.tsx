@@ -202,6 +202,31 @@ export default async function Page({ params }: PageProps<"/path/[session]">) {
     minutes: nextSession.minutes,
   };
 
+  // After the last step, where to go on (Rob, 2026-12-08): The Whole Story is
+  // the spine and the other paths branch off it, so finishing it offers them,
+  // and finishing a branch leads back to the spine first.
+  const ONWARD = [
+    "whole-story",
+    "jesus-in-the-old-testament",
+    "the-exodus",
+    "how-we-got-the-bible",
+  ];
+  const rank = (id: string) =>
+    ONWARD.includes(id) ? ONWARD.indexOf(id) : ONWARD.length;
+  const onward = next
+    ? []
+    : visiblePaths()
+        .filter((p) => p.id !== path.id)
+        .sort((a, b) => rank(a.id) - rank(b.id))
+        .slice(0, 3)
+        .map((p) => ({
+          id: p.id,
+          title: p.title,
+          summary: p.summary,
+          steps: p.sessions.length,
+          href: pathHref(p.id),
+        }));
+
   // Each idea's checkpoint: its questions right after its cards. Every one
   // right earns the card and opens Go further.
   const checkpoint = (k: (typeof ideas)[number], i: number): SessionStep[] => {
@@ -436,6 +461,8 @@ export default async function Page({ params }: PageProps<"/path/[session]">) {
         <NextStep
           session={session.id}
           next={next ?? null}
+          onward={onward}
+          allHref={pathHref(path.id)}
           data={{
             catalog: journeyCatalog(),
             stations: journeyStations(),

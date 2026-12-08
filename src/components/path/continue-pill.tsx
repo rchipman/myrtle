@@ -4,8 +4,11 @@
  *
  *  1. "Return to Session N" after the reader followed a link out of a session
  *     (back to the exact step; see lib/path-return.ts);
- *  2. otherwise, for a reader on the guided path, "Continue: Session N · title";
- *  3. otherwise, for an explorer, the page they opened last.
+ *  2. otherwise, "Continue" to what they were reading last: if that was a
+ *     step of The Whole Story, its first unfinished step (they may have
+ *     finished the one they last opened); else the page itself. Nothing is
+ *     stored for this: the retired "guided or explore" setting used to pick
+ *     between the two (Rob, 2026-12-08).
  *
  * Hidden on the Path's own pages (they carry their own way on), when there is
  * nothing to continue, and for the rest of the tab once closed.
@@ -16,7 +19,6 @@ import { useSyncExternalStore } from "react";
 import { ArrowLeft, ArrowRight, X } from "lucide-react";
 import { usePath, usePathProgress } from "./path-context";
 import { useProgress } from "@/lib/progress/hooks";
-import { usePrefs } from "@/lib/prefs";
 import { cn } from "@/lib/cn";
 import { clearReturn, returnHref, useReturn } from "@/lib/path-return";
 
@@ -53,7 +55,6 @@ const CLOSE =
 export function ContinuePill() {
   const pathname = usePathname();
   const back = useReturn();
-  const prefs = usePrefs();
   const progress = useProgress();
   const path = usePath();
   const along = usePathProgress();
@@ -77,21 +78,22 @@ export function ContinuePill() {
       </nav>
     );
 
-  if (hidden || !prefs || !progress || pathname.startsWith("/path"))
-    return null;
+  if (hidden || !progress || pathname.startsWith("/path")) return null;
 
   let label: string | null = null;
   let href: string | null = null;
-  if (prefs.mode === "path") {
-    const current = along?.current;
-    const session = current && path?.sessions[current.n - 1];
-    if (session) {
-      label = `Continue: Step ${current.n} · ${session.title}`;
-      href = `/path/${session.id}`;
-    }
-  } else if (progress.lastViewed && progress.lastViewed.href !== pathname) {
-    label = `Continue: ${progress.lastViewed.title}`;
-    href = progress.lastViewed.href;
+  const last = progress.lastViewed;
+  const onStory =
+    last?.href.startsWith("/path/") &&
+    path?.sessions.some((s) => last.href === `/path/${s.id}`);
+  const current = along?.current;
+  const session = current && path?.sessions[current.n - 1];
+  if (onStory && session) {
+    label = `Continue: Step ${current.n} · ${session.title}`;
+    href = `/path/${session.id}`;
+  } else if (last && last.href !== pathname) {
+    label = `Continue: ${last.title}`;
+    href = last.href;
   }
   if (!label || !href) return null;
 
