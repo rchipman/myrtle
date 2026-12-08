@@ -1,0 +1,73 @@
+{
+  "cues": [
+    {
+      "at": "1-11",
+      "to": "thing",
+      "title": "Washing feet",
+      "text": "Washing a guest’s feet was a servant’s work. In 1 Samuel 25:41 Abigail calls herself a servant ready “to wash the feet of my lord’s servants.”"
+    },
+    {
+      "at": "12-20",
+      "to": "word:disciple"
+    },
+    {
+      "at": "21-30",
+      "to": "name:judas"
+    },
+    {
+      "at": "31-38",
+      "to": "name:peter"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-11",
+      "title": "Jesus washes their feet",
+      "place": "jerusalem",
+      "notes": [
+        {
+          "at": "5",
+          "text": "Many churches wash feet each year on the Thursday before Easter. Its English name, Maundy Thursday, comes from the Latin for “commandment,” after verse 34."
+        }
+      ]
+    },
+    {
+      "at": "12-20",
+      "title": "Do as I have done",
+      "place": "jerusalem",
+      "cast": ["jesus"],
+      "notes": [
+        {
+          "at": "18",
+          "text": "The line is Psalm 41:9, a song about a trusted friend who turns on the singer."
+        }
+      ]
+    },
+    {
+      "at": "21-30",
+      "title": "And it was night",
+      "place": "jerusalem",
+      "notes": [
+        {
+          "at": "23",
+          "text": "This is the first mention of “the disciple whom Jesus loved.” The Gospel never gives his name. Tradition says he is John, the son of Zebedee."
+        },
+        {
+          "at": "25",
+          "text": "The text says the guests were reclining, not sitting upright. That is how one of them can lean back against Jesus and speak quietly."
+        }
+      ]
+    },
+    {
+      "at": "31-38",
+      "title": "A new commandment",
+      "place": "jerusalem",
+      "notes": [
+        {
+          "at": "34",
+          "text": "Leviticus 19:18 already said, “love your neighbor as yourself.” What is new here is the measure: “as I have loved you.”"
+        }
+      ]
+    }
+  ]
+}

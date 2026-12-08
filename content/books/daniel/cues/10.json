@@ -1,0 +1,83 @@
+{
+  "cues": [
+    {
+      "at": "1-3",
+      "to": "name:cyrus"
+    },
+    {
+      "at": "4-9",
+      "to": "name:tigris"
+    },
+    {
+      "at": "10-14",
+      "to": "name:michael"
+    },
+    {
+      "at": "15-21",
+      "to": "thing",
+      "title": "Princes of the nations",
+      "text": "The “prince of Persia” and the “prince of Greece” are not human kings. They are heavenly powers that stand behind those empires, and Michael is called the prince of Daniel’s own people."
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-3",
+      "title": "Three weeks of mourning",
+      "cast": ["daniel"],
+      "notes": [
+        {
+          "at": "1",
+          "text": "This is the latest date in the book, two years after the year named in 1:21. Exiles had been free to go home since Cyrus’s first year, yet Daniel is still in the east."
+        }
+      ]
+    },
+    {
+      "at": "4-9",
+      "title": "The man dressed in linen",
+      "place": "tigris",
+      "cast": ["daniel"],
+      "notes": [
+        {
+          "at": "4",
+          "text": "Passover falls on the fourteenth day of the first month, and the Feast of Unleavened Bread fills the week after it (Leviticus 23:5-6). Daniel’s three weeks of fasting ran straight through the festival."
+        },
+        {
+          "at": "6",
+          "text": "John’s vision in Revelation 1:13-15 uses much the same picture: a golden sash, eyes like fire, feet like polished bronze and a voice like the roar of many waters."
+        },
+        {
+          "at": "7",
+          "text": "Something similar happens on the road to Damascus in Acts 9:7. Saul’s companions hear a voice but see no one."
+        }
+      ]
+    },
+    {
+      "at": "10-14",
+      "title": "Your words were heard",
+      "place": "tigris",
+      "cast": ["daniel"],
+      "notes": [
+        {
+          "at": "13",
+          "text": "The twenty-one days of delay are the same three weeks that Daniel fasted. He was heard on the first day, and the answer was held up on the way."
+        }
+      ]
+    },
+    {
+      "at": "15-21",
+      "title": "Be strong",
+      "place": "tigris",
+      "cast": ["daniel"],
+      "notes": [
+        {
+          "at": "16",
+          "text": "Daniel is touched three times in this chapter: set on his hands and knees, given back his speech, then given strength."
+        },
+        {
+          "at": "21",
+          "text": "Michael is named again in Jude 9 and in Revelation 12:7, where he and his angels fight the dragon."
+        }
+      ]
+    }
+  ]
+}

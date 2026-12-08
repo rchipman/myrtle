@@ -1,0 +1,66 @@
+{
+  "cues": [
+    {
+      "at": "1-11",
+      "to": "thing",
+      "title": "The stone water jars",
+      "text": "The jars held water for ritual washing, such as the hand washing before meals that Mark 7:3 describes. Six jars of twenty to thirty gallons each come to 120 to 180 gallons of wine."
+    },
+    {
+      "at": "12-22",
+      "to": "thing",
+      "title": "The temple market",
+      "text": "Pilgrims needed animals for sacrifice, and sellers set up in the temple’s large outer court. Money changers swapped Roman coins for the Tyrian silver the temple took."
+    },
+    {
+      "at": "23-25",
+      "to": "name:passover"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-11",
+      "title": "The wedding at Cana",
+      "place": "kanah",
+      "cast": ["jesus", "mary"],
+      "notes": [
+        {
+          "at": "1",
+          "text": "Where Cana stood is not certain. Two leading candidates are Khirbet Qana, about 8 miles (13 km) from Nazareth, and Kafr Kanna, about 4 miles (7 km) from it."
+        },
+        {
+          "at": "4",
+          "text": "“My hour” runs through the whole book. It has “not yet come” in 7:30 and 8:20, and it arrives in 12:23 and 13:1."
+        },
+        {
+          "at": "11",
+          "text": "John calls the miracles “signs.” He numbers the first two, here and in 4:54, and then stops counting."
+        }
+      ]
+    },
+    {
+      "at": "12-22",
+      "title": "Jesus clears the temple",
+      "place": "jerusalem",
+      "notes": [
+        {
+          "at": "13",
+          "text": "John names three Passovers: here, 6:4 and 11:55. So in this Gospel the public work of Jesus runs over at least two years."
+        },
+        {
+          "at": "15",
+          "text": "Matthew, Mark and Luke tell of a temple clearing in the last week of Jesus’s life (Mark 11:15). John tells of one near the start."
+        },
+        {
+          "at": "20",
+          "text": "Herod the Great began rebuilding the temple in about 20 BC. Work on the wider complex went on for decades after he died."
+        }
+      ]
+    },
+    {
+      "at": "23-25",
+      "title": "Many believe at the feast",
+      "place": "jerusalem"
+    }
+  ]
+}

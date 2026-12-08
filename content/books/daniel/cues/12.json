@@ -1,0 +1,69 @@
+{
+  "cues": [
+    {
+      "at": "1-4",
+      "to": "name:michael"
+    },
+    {
+      "at": "5-7",
+      "to": "god"
+    },
+    {
+      "at": "8-13",
+      "to": "name:daniel"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-4",
+      "title": "Those who sleep will awake",
+      "cast": ["daniel"],
+      "notes": [
+        {
+          "at": "2",
+          "text": "This is the clearest statement in the Hebrew Bible that the dead will rise, some to life and some to shame. Jesus speaks the same way in John 5:28-29."
+        },
+        {
+          "at": "3",
+          "text": "Jesus may have this verse in mind in Matthew 13:43, where the righteous “will shine like the sun in the kingdom of their Father.”"
+        },
+        {
+          "at": "4",
+          "text": "Revelation ends with the opposite order. John is told, “Do not seal up the words of prophecy in this book” (Revelation 22:10), because the time is near."
+        }
+      ]
+    },
+    {
+      "at": "5-7",
+      "title": "How long?",
+      "place": "tigris",
+      "cast": ["daniel"],
+      "notes": [
+        {
+          "at": "7",
+          "text": "An oath was usually sworn with one hand raised. The angel raises both. Revelation 10:5-6 repeats the scene with an angel who swears “by Him who lives forever and ever.”"
+        }
+      ]
+    },
+    {
+      "at": "8-13",
+      "title": "Go your way, Daniel",
+      "place": "tigris",
+      "cast": ["daniel"],
+      "notes": [
+        {
+          "at": "8",
+          "text": "The man who explained every dream in Babylon ends by saying, “I heard, but I did not understand.” He is told to go on without the answer."
+        },
+        {
+          "at": "11",
+          "text": "Both counts, 1,290 and 1,335 days, are a little more than three and a half years. The text does not explain the 45 days between them."
+        },
+        {
+          "at": "13",
+          "text": "The last words of the book are for Daniel himself: rest, then rise. The promise of verse 2 is made to him by name."
+        }
+      ]
+    }
+  ]
+}

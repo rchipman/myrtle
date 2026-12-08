@@ -1,0 +1,73 @@
+{
+  "cues": [
+    {
+      "at": "1-6",
+      "to": "thing",
+      "title": "The sheepfold",
+      "text": "The picture is a pen with one gate and a gatekeeper to watch it. The shepherd calls his own sheep by name, and they come out because they know his voice."
+    },
+    {
+      "at": "7-21",
+      "to": "thing",
+      "title": "Israel’s shepherd",
+      "text": "In the Old Testament the LORD is his people’s shepherd (Psalm 23:1). Ezekiel 34 blames leaders who fed themselves and not the flock, and promises “one shepherd” to come."
+    },
+    {
+      "at": "22-39",
+      "to": "name:festival-of-dedication"
+    },
+    {
+      "at": "40-42",
+      "to": "name:john"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-6",
+      "title": "The gate and the voice",
+      "place": "jerusalem",
+      "cast": ["jesus"],
+      "notes": [
+        {
+          "at": "1",
+          "text": "There is no break from chapter 9. Jesus is still speaking to the Pharisees who asked, “Are we blind too?”"
+        }
+      ]
+    },
+    {
+      "at": "7-21",
+      "title": "The good shepherd",
+      "place": "jerusalem",
+      "notes": [
+        {
+          "at": "16",
+          "text": "Christians have most often read the “other sheep” as people who are not Jews, who would later hear and follow."
+        }
+      ]
+    },
+    {
+      "at": "22-39",
+      "title": "Winter in Solomon’s Colonnade",
+      "place": "jerusalem",
+      "notes": [
+        {
+          "at": "22",
+          "text": "This feast is Hanukkah. It marks the day the temple was made fit for worship again, in about 164 BC, after the king Antiochus IV had defiled it. It lasts eight days."
+        },
+        {
+          "at": "23",
+          "text": "Solomon’s Colonnade ran along the east side of the temple grounds. Acts 5:12 says the first believers later met there."
+        },
+        {
+          "at": "34",
+          "text": "The line is Psalm 82:6: “I have said, ‘You are gods.’” The psalm goes on to call them sons of the Most High."
+        }
+      ]
+    },
+    {
+      "at": "40-42",
+      "title": "Back across the Jordan",
+      "place": "beth-barah"
+    }
+  ]
+}

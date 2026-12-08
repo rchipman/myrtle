@@ -1,0 +1,108 @@
+{
+  "cues": [
+    {
+      "at": "1-13",
+      "to": "name:nebuchadnezzar"
+    },
+    {
+      "at": "14-23",
+      "to": "name:arioch"
+    },
+    {
+      "at": "24-30",
+      "to": "god"
+    },
+    {
+      "at": "31-35",
+      "to": "word:threshing-floor"
+    },
+    {
+      "at": "36-45",
+      "to": "thing",
+      "title": "The four kingdoms",
+      "text": "Daniel names only the first kingdom, Babylon. A long line of Jewish and Christian readers counted Babylon, Medo-Persia, Greece and Rome, while many modern scholars count Babylon, Media, Persia and Greece."
+    },
+    {
+      "at": "46-49",
+      "to": "name:daniel"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-13",
+      "title": "A dream no one can tell",
+      "place": "babylon",
+      "cast": ["nebuchadnezzar"],
+      "notes": [
+        {
+          "at": "4",
+          "text": "At the words “in Aramaic” the book itself changes language. It stays in Aramaic to the end of chapter 7, then goes back to Hebrew. Scholars have no agreed reason for the switch."
+        },
+        {
+          "at": "11",
+          "text": "The wise men say only the gods could do this, and that the gods do not live with mortals. The rest of the chapter answers them."
+        }
+      ]
+    },
+    {
+      "at": "14-23",
+      "title": "The mystery revealed at night",
+      "place": "babylon",
+      "cast": ["daniel", "arioch", "hananiah", "mishael", "azariah"],
+      "notes": [
+        {
+          "at": "20",
+          "text": "Daniel gives thanks in a short poem before he has told anyone the answer. Its line about removing kings and setting them up is the theme of the whole book."
+        }
+      ]
+    },
+    {
+      "at": "24-30",
+      "title": "Daniel before the king",
+      "place": "babylon",
+      "cast": ["daniel", "arioch", "nebuchadnezzar"],
+      "notes": [
+        {
+          "at": "24",
+          "text": "Daniel’s first request is for the lives of the other wise men, the same men who could not help the king."
+        }
+      ]
+    },
+    {
+      "at": "31-35",
+      "title": "A statue of four metals",
+      "place": "babylon",
+      "cast": ["daniel", "nebuchadnezzar"],
+      "notes": [
+        {
+          "at": "33",
+          "text": "The metals lose value from head to foot but grow harder, from gold down to iron. The statue is top-heavy and stands on feet that cannot hold."
+        }
+      ]
+    },
+    {
+      "at": "36-45",
+      "title": "Four kingdoms and a stone",
+      "place": "babylon",
+      "cast": ["daniel", "nebuchadnezzar"],
+      "notes": [
+        {
+          "at": "44",
+          "text": "Josephus, a Jewish historian writing for Roman readers, retold this dream but would not explain the stone. “I do not think proper to relate it,” he wrote."
+        }
+      ]
+    },
+    {
+      "at": "46-49",
+      "title": "The king bows to Daniel",
+      "place": "babylon",
+      "cast": ["nebuchadnezzar", "daniel", "hananiah", "mishael", "azariah"],
+      "notes": [
+        {
+          "at": "49",
+          "text": "Daniel does not forget his friends. They are listed here by their Babylonian names, the names the next chapter uses all the way through."
+        }
+      ]
+    }
+  ]
+}

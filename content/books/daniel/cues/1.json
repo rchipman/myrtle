@@ -1,0 +1,67 @@
+{
+  "cues": [
+    {
+      "at": "1-7",
+      "to": "name:nebuchadnezzar"
+    },
+    {
+      "at": "8-16",
+      "to": "thing",
+      "title": "The king’s food",
+      "text": "Daniel does not say why the royal food would defile him. Readers have offered two reasons: it broke Israel’s food laws, or it had first been offered to Babylon’s gods."
+    },
+    {
+      "at": "17-21",
+      "to": "name:daniel"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-7",
+      "title": "Taken to Babylon",
+      "place": "babylon",
+      "cast": [
+        "nebuchadnezzar",
+        "ashpenaz",
+        "daniel",
+        "hananiah",
+        "mishael",
+        "azariah"
+      ],
+      "notes": [
+        {
+          "at": "2",
+          "text": "Shinar is an old name for the plain around Babylon. Genesis 11:2 sets the tower of Babel there."
+        },
+        {
+          "at": "7",
+          "text": "Each Hebrew name carries a name of God. Daniel means “God is my judge,” and Hananiah means “Yah is gracious.” The new names point to Babylon’s gods instead: Abednego means “servant of Nebo.”"
+        }
+      ]
+    },
+    {
+      "at": "8-16",
+      "title": "Vegetables and water",
+      "place": "babylon",
+      "cast": ["daniel", "ashpenaz", "hananiah", "mishael", "azariah"],
+      "notes": [
+        {
+          "at": "12",
+          "text": "Ten days is a short trial. The number comes back in verse 20, where the king finds the four “ten times better” than his own experts."
+        }
+      ]
+    },
+    {
+      "at": "17-21",
+      "title": "Ten times better",
+      "place": "babylon",
+      "cast": ["nebuchadnezzar", "daniel", "hananiah", "mishael", "azariah"],
+      "notes": [
+        {
+          "at": "21",
+          "text": "The first year of Cyrus is the year Ezra 1:1 gives for the order that let the exiles go home. Daniel’s service at court lasts as long as the exile itself."
+        }
+      ]
+    }
+  ]
+}

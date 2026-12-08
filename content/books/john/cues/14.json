@@ -1,0 +1,67 @@
+{
+  "cues": [
+    {
+      "at": "1-7",
+      "to": "name:thomas"
+    },
+    {
+      "at": "8-14",
+      "to": "name:philip-matt-10-3"
+    },
+    {
+      "at": "15-26",
+      "to": "thing",
+      "title": "The Advocate",
+      "text": "The Greek word is parakletos, someone called to a person’s side. It was used for a helper who speaks up for someone in court. Other Bibles say Helper or Counselor."
+    },
+    {
+      "at": "27-31",
+      "to": "god"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-7",
+      "title": "The way to the Father",
+      "place": "jerusalem",
+      "cast": ["jesus"],
+      "notes": [
+        {
+          "at": "1",
+          "text": "Jesus is still at the table from chapter 13. Judas has gone, and Peter has just been told he will deny him."
+        }
+      ]
+    },
+    {
+      "at": "8-14",
+      "title": "Show us the Father",
+      "place": "jerusalem"
+    },
+    {
+      "at": "15-26",
+      "title": "Another Advocate",
+      "place": "jerusalem",
+      "notes": [
+        {
+          "at": "16",
+          "text": "In the New Testament this word is found only in John 14 to 16 and in 1 John 2:1, where it is used of Jesus himself."
+        },
+        {
+          "at": "22",
+          "text": "Luke 6:16 lists this second Judas among the Twelve as “Judas son of James.”"
+        }
+      ]
+    },
+    {
+      "at": "27-31",
+      "title": "Peace I leave with you",
+      "place": "jerusalem",
+      "notes": [
+        {
+          "at": "31",
+          "text": "“Let us go on from here,” yet the talk runs on for three more chapters, and they cross the Kidron only in 18:1. Readers have long wondered whether the rest was spoken on the way."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "cues": [
+    {
+      "at": "1-7",
+      "to": "word:cubit"
+    },
+    {
+      "at": "8-18",
+      "to": "name:hananiah"
+    },
+    {
+      "at": "24-30",
+      "to": "thing",
+      "title": "The fourth man",
+      "text": "The king first says the fourth figure looks like “a son of the gods.” In verse 28 he calls him an angel, sent by the God of the three men."
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-7",
+      "title": "The golden statue",
+      "place": "dura",
+      "cast": ["nebuchadnezzar"],
+      "notes": [
+        {
+          "at": "1",
+          "text": "Sixty cubits by six makes a statue ten times as tall as it is wide, shaped more like a pillar than a person. The text never says whose image it is."
+        },
+        {
+          "at": "5",
+          "text": "The list of instruments is given four times in this chapter, almost word for word. The repeats give the story a beat, like a tale made to be read aloud."
+        }
+      ]
+    },
+    {
+      "at": "8-18",
+      "title": "We will not bow",
+      "place": "dura",
+      "cast": ["nebuchadnezzar", "hananiah", "mishael", "azariah"],
+      "notes": [
+        {
+          "at": "12",
+          "text": "Daniel is missing from this chapter, and the text does not say why."
+        },
+        {
+          "at": "18",
+          "text": "“But even if He does not” is the center of their answer. The three do not make their loyalty depend on being rescued."
+        }
+      ]
+    },
+    {
+      "at": "19-23",
+      "title": "Into the furnace",
+      "place": "dura",
+      "cast": ["nebuchadnezzar", "hananiah", "mishael", "azariah"],
+      "notes": [
+        {
+          "at": "23",
+          "text": "Greek copies of Daniel add a long prayer and a song here, sung from inside the fire. Catholic and Orthodox Bibles keep them. Protestant Bibles do not include them in Daniel."
+        }
+      ]
+    },
+    {
+      "at": "24-30",
+      "title": "Four men in the fire",
+      "place": "dura",
+      "cast": ["nebuchadnezzar", "hananiah", "mishael", "azariah"],
+      "notes": [
+        {
+          "at": "27",
+          "text": "Hebrews 11:34 seems to look back to this scene. In its list of people of faith are those who “quenched the raging fire.”"
+        },
+        {
+          "at": "28",
+          "text": "Martin Luther King Jr. named these three in his 1963 Letter from Birmingham Jail, as an early case of people who would not obey an unjust law."
+        }
+      ]
+    }
+  ]
+}

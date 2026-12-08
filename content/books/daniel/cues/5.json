@@ -1,0 +1,96 @@
+{
+  "cues": [
+    {
+      "at": "1-4",
+      "to": "name:belshazzar"
+    },
+    {
+      "at": "5-12",
+      "to": "thing",
+      "title": "The writing on the wall",
+      "text": "This scene gave English the saying “the writing on the wall.” It means a clear warning that trouble is coming, and it has been in use since at least the 1600s."
+    },
+    {
+      "at": "13-24",
+      "to": "name:daniel"
+    },
+    {
+      "at": "25-28",
+      "to": "thing",
+      "title": "Mene, Tekel, Parsin",
+      "text": "The words sound like the names of weights: a mina, a shekel and half-pieces. Daniel reads each one as a verb, numbered, weighed and divided, and “Peres” also sounds like “Persia.”"
+    },
+    {
+      "at": "29-31",
+      "to": "name:darius-dan-5-31"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-4",
+      "title": "Belshazzar’s feast",
+      "place": "babylon",
+      "cast": ["belshazzar"],
+      "notes": [
+        {
+          "at": "2",
+          "text": "Babylonian records name Belshazzar’s father as Nabonidus, the last king of Babylon. Nabonidus spent about ten years away in Arabia while his son governed for him."
+        },
+        {
+          "at": "3",
+          "text": "These are the vessels of Daniel 1:2, carried off from Jerusalem and stored in a Babylonian temple. Now they are used as party cups."
+        }
+      ]
+    },
+    {
+      "at": "5-12",
+      "title": "The hand on the wall",
+      "place": "babylon",
+      "cast": ["belshazzar"],
+      "notes": [
+        {
+          "at": "10",
+          "text": "The king’s wives are already in the hall (verse 2), so this queen is someone else. She remembers Nebuchadnezzar’s days, which the king seems to have forgotten."
+        }
+      ]
+    },
+    {
+      "at": "13-24",
+      "title": "Daniel before Belshazzar",
+      "place": "babylon",
+      "cast": ["daniel", "belshazzar"],
+      "notes": [
+        {
+          "at": "17",
+          "text": "Daniel turns down the reward before he reads a word. He took gifts from Nebuchadnezzar in chapter 2, but he will not be paid for this message."
+        },
+        {
+          "at": "22",
+          "text": "The charge is not ignorance. Belshazzar “knew all this” about Nebuchadnezzar’s fall and learned nothing from it."
+        }
+      ]
+    },
+    {
+      "at": "25-28",
+      "title": "Mene, Mene, Tekel, Parsin",
+      "place": "babylon",
+      "cast": ["daniel", "belshazzar"]
+    },
+    {
+      "at": "29-31",
+      "title": "That very night",
+      "place": "babylon",
+      "cast": ["belshazzar", "daniel", "darius-dan-5-31"],
+      "notes": [
+        {
+          "at": "30",
+          "text": "Babylonian records say a Persian army entered Babylon without a battle in about 539 BC. What became of Belshazzar is not recorded outside the Bible."
+        },
+        {
+          "at": "31",
+          "text": "No ruler called Darius the Mede is known from records outside Daniel. Some readers identify him with Cyrus or with Cyrus’s general Gobryas, and many scholars take him as a figure of the story."
+        }
+      ]
+    }
+  ]
+}

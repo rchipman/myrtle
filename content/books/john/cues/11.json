@@ -1,0 +1,79 @@
+{
+  "cues": [
+    {
+      "at": "1-16",
+      "to": "name:lazarus"
+    },
+    {
+      "at": "17-37",
+      "to": "name:martha"
+    },
+    {
+      "at": "38-44",
+      "to": "thing",
+      "title": "The tomb",
+      "text": "A cave closed with a stone, the body wrapped in linen strips with a separate cloth for the face. John describes the same things at the tomb of Jesus (19:40; 20:1, 7)."
+    },
+    {
+      "at": "45-57",
+      "to": "name:caiaphas"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-16",
+      "title": "Lazarus is sick",
+      "notes": [
+        {
+          "at": "1",
+          "text": "Only John tells of this Lazarus. The Lazarus of Luke 16:20 is a poor man in a story Jesus tells."
+        },
+        {
+          "at": "16",
+          "text": "Thomas comes from the Aramaic word for “twin,” and Didymus is the Greek word for the same thing."
+        }
+      ]
+    },
+    {
+      "at": "17-37",
+      "title": "Jesus weeps",
+      "place": "bethany",
+      "notes": [
+        {
+          "at": "18",
+          "text": "Bethany sat on the far slope of the Mount of Olives. The town there today is called al-Eizariya, a name that comes from Lazarus."
+        },
+        {
+          "at": "35",
+          "text": "In the BSB, as in most English Bibles, this is the shortest verse in the whole Bible."
+        }
+      ]
+    },
+    {
+      "at": "38-44",
+      "title": "Lazarus, come out",
+      "place": "bethany",
+      "notes": [
+        {
+          "at": "43",
+          "text": "In 5:28 Jesus said that those in their graves “will hear His voice.” Here one man does."
+        }
+      ]
+    },
+    {
+      "at": "45-57",
+      "title": "One man for the people",
+      "place": "jerusalem",
+      "notes": [
+        {
+          "at": "48",
+          "text": "“Our place” is most likely the temple. About forty years later, in the year 70, Roman armies did destroy it."
+        },
+        {
+          "at": "49",
+          "text": "Caiaphas held the office from about the year 18 to 36. A carved bone box found in Jerusalem in 1990 has writing that may name his family, though some scholars doubt the link."
+        }
+      ]
+    }
+  ]
+}

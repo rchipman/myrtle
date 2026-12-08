@@ -1,0 +1,119 @@
+{
+  "cues": [
+    {
+      "at": "1-7",
+      "to": "name:pilate"
+    },
+    {
+      "at": "8-16",
+      "to": "name:gabbatha"
+    },
+    {
+      "at": "17-27",
+      "to": "word:crucifixion"
+    },
+    {
+      "at": "28-30",
+      "to": "word:hyssop"
+    },
+    {
+      "at": "31-37",
+      "to": "thing",
+      "title": "Breaking the legs",
+      "text": "Breaking a crucified man’s legs brought death on quickly. Deuteronomy 21:22-23 said a hanged body must not be left overnight, and the Sabbath began at sundown."
+    },
+    {
+      "at": "38-42",
+      "to": "name:joseph-matt-27-57"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-7",
+      "title": "Here is the man",
+      "place": "jerusalem",
+      "cast": ["jesus"],
+      "notes": [
+        {
+          "at": "4",
+          "text": "Pilate says he finds no basis for a charge three times: in 18:38, here and in verse 6."
+        }
+      ]
+    },
+    {
+      "at": "8-16",
+      "title": "No king but Caesar",
+      "place": "jerusalem",
+      "notes": [
+        {
+          "at": "12",
+          "text": "The Caesar of the day was Tiberius, the emperor Pilate answered to."
+        },
+        {
+          "at": "14",
+          "text": "Mark 15:25 sets the crucifixion at the third hour, about nine in the morning. John has Jesus still before Pilate at about noon. Readers have long discussed the difference."
+        }
+      ]
+    },
+    {
+      "at": "17-27",
+      "title": "The crucifixion",
+      "place": "golgotha",
+      "notes": [
+        {
+          "at": "17",
+          "text": "The place lay outside the city walls. The site honored since the 300s is inside the Church of the Holy Sepulchre, though the exact spot is not certain."
+        },
+        {
+          "at": "24",
+          "text": "The Scripture is Psalm 22:18, from a song that opens, “My God, my God, why have You forsaken me?”"
+        },
+        {
+          "at": "25",
+          "text": "John never gives the name of Jesus’s mother. She appears in two stories in this Gospel, the wedding at Cana and this one."
+        }
+      ]
+    },
+    {
+      "at": "28-30",
+      "title": "It is finished",
+      "place": "golgotha",
+      "notes": [
+        {
+          "at": "28",
+          "text": "The Scripture is likely Psalm 69:21: they “gave me vinegar to quench my thirst.”"
+        }
+      ]
+    },
+    {
+      "at": "31-37",
+      "title": "The spear",
+      "place": "golgotha",
+      "notes": [
+        {
+          "at": "36",
+          "text": "Exodus 12:46 says of the Passover lamb, “you may not break any of the bones.” Psalm 34:20 says the same of a righteous man."
+        },
+        {
+          "at": "37",
+          "text": "This is Zechariah 12:10."
+        }
+      ]
+    },
+    {
+      "at": "38-42",
+      "title": "The burial",
+      "place": "golgotha",
+      "notes": [
+        {
+          "at": "39",
+          "text": "This is the third and last time Nicodemus appears. He first came by night (3:2) and later spoke up once among the leaders (7:50). Now he acts in the open."
+        },
+        {
+          "at": "41",
+          "text": "John’s story of the arrest began in a garden, and the burial ends in one."
+        }
+      ]
+    }
+  ]
+}
