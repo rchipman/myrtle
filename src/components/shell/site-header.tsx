@@ -4,6 +4,7 @@ import type { JourneyData } from "@/lib/progress/hooks";
 import { JourneyBadge } from "./journey-badge";
 import { NavLinks } from "./nav-links";
 import { StoryRibbon } from "./story-ribbon";
+import { eraDoorIds } from "@/lib/content/era-door";
 import { CONTAINER } from "@/lib/ui";
 import { cn } from "@/lib/cn";
 
@@ -42,7 +43,7 @@ export function SiteHeader({ journey }: { journey: JourneyData }) {
           <JourneyBadge data={journey} compact className="md:hidden" />
         </div>
       </div>
-      <StoryRibbon />
+      <StoryRibbon doors={eraDoorIds()} />
     </header>
   );
 }

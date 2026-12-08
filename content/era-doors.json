@@ -1,0 +1,355 @@
+{
+  "$comment": "Each era's front door (Rob, 2026-12-08: the story ribbon's eras open these; \"era front door\", never \"deep dive\"). Only what can't be gathered from the books, ideas, Atlas and world events lives here: the era's name in full, a one-line dek, the two In short paragraphs and its quick facts, each with its source. See src/lib/content/era-door.ts.",
+  "eras": {
+    "creation": {
+      "title": "Creation and the Flood",
+      "dek": "A garden, a flood and a tower: the stories that open the Bible and set up everything after.",
+      "hero": {
+        "src": "/art/covers/sketch/wisdom.webp",
+        "alt": "An unfinished sketch of terraced hills and rows of vines under a low sun, with a lamp and two scrolls resting on a stone wall in front."
+      },
+      "short": [
+        "The Bible opens with God making the heavens and the earth, and then the first man and woman, Adam and Eve, in a garden. They turn away from God and must leave the garden, and their son Cain kills his brother Abel. As people spread across the earth they fill it with violence, so God sends a great flood. He saves Noah, his family and the animals in the ark, and makes a promise never to flood the earth again. Later, people build a tower at Babel to make a name for themselves, and God scatters them across the world.",
+        "All of this is told in Genesis 1 to 11. Christians read these chapters in more than one way. Some read them as a plain history of the world's first days. Others read them as true stories told in the style of their own time, written to show who God is and who we are rather than to answer questions of science. Many readers hold something in between. Scholars have long compared them with older stories from Mesopotamia, which also tell of a great flood. Because readers differ so much here, Myrtle gives no dates for this era."
+      ],
+      "stats": [
+        {
+          "value": "11",
+          "label": "chapters, Genesis 1 to 11, tell the whole era",
+          "source": "wikipedia-book-of-genesis"
+        },
+        {
+          "value": "7",
+          "label": "days in the first telling of creation, six of making and one of rest",
+          "source": "wikipedia-genesis-creation-narrative"
+        },
+        {
+          "value": "40",
+          "label": "days and nights of rain in the Flood",
+          "source": "wikipedia-genesis-flood-narrative"
+        }
+      ],
+      "status": "draft"
+    },
+    "patriarchs": {
+      "title": "The Age of the Patriarchs",
+      "dek": "One family, one promise, and a long road from Ur to Egypt.",
+      "hero": {
+        "src": "/art/covers/sketch/wilderness.webp",
+        "alt": "An unfinished sketch of dark tents pitched below a towering rock cliff, with camels, sheep and a well in the open ground between them."
+      },
+      "short": [
+        "Genesis 12 to 50 follows one family. God calls Abraham to leave his home and go to a land he will be shown, and promises that his family will become a great nation and a blessing to all peoples. The promise passes to his son Isaac, then to Isaac's son Jacob, whom God renames Israel. They live as herders in tents, moving through Canaan between places like Shechem, Bethel, Hebron and Beersheba. The story ends with Jacob's son Joseph. His brothers sell him as a slave, but he rises to power in Egypt and saves the whole family from famine.",
+        "When this happened is debated. Read by its own numbers, the Bible places these lives somewhere between about 2100 and 1500 BC. Many scholars today think the stories cannot be proved or disproved, and some think they were shaped much later. Others still see real family memories behind them. Either way, Genesis tells them as the roots of Israel, and Jews, Christians and Muslims all look back to Abraham."
+      ],
+      "stats": [
+        {
+          "value": "39",
+          "label": "chapters, Genesis 12 to 50, tell the story",
+          "source": "wikipedia-book-of-genesis"
+        },
+        {
+          "value": "3",
+          "label": "patriarchs: Abraham, Isaac and Jacob",
+          "source": "wikipedia-patriarchal-age"
+        },
+        {
+          "value": "12",
+          "label": "sons of Jacob, the fathers of Israel's tribes",
+          "source": "wikipedia-twelve-tribes"
+        },
+        {
+          "value": "3",
+          "label": "great faiths, Judaism, Christianity and Islam, that honor Abraham",
+          "source": "wikipedia-abrahamic-religions"
+        }
+      ],
+      "status": "draft"
+    },
+    "exodus": {
+      "title": "The Exodus",
+      "dek": "Slaves in Egypt, a road through the sea, and a covenant at a mountain in the desert.",
+      "hero": {
+        "src": "/art/covers/sketch/wilderness.webp",
+        "alt": "An unfinished sketch of dark tents pitched below a towering rock cliff, with camels, sheep and a well in the open ground between them."
+      },
+      "short": [
+        "Genesis ends with Jacob's family welcome in Egypt. Exodus opens long after, when a new pharaoh fears them and makes them slaves. God speaks to Moses from a burning bush and sends him to lead them out. After ten plagues, Pharaoh lets the people go, and they cross the sea on dry ground. At Mount Sinai God gives the Ten Commandments and makes a covenant with Israel, and the people build the tabernacle, a tent where God would live among them. Because they do not trust God to bring them into the land, they wander in the wilderness for forty years.",
+        "Four books tell this era: Exodus, Leviticus with its laws for worship, Numbers with the years in the desert, and Deuteronomy, where Moses speaks to the people one last time before they cross the Jordan. When it happened is debated. Counting back from Solomon's Temple in 1 Kings points to the 1400s BC. Many scholars set the story in the 1200s BC, in the days of Ramesses II. Many others doubt it happened as told, since no Egyptian record mentions it. Myrtle holds both dates and chooses neither."
+      ],
+      "stats": [
+        {
+          "value": "10",
+          "label": "plagues before Pharaoh lets Israel go",
+          "source": "wikipedia-plagues-of-egypt"
+        },
+        {
+          "value": "40",
+          "label": "years in the wilderness before the promised land",
+          "source": "wikipedia-the-exodus"
+        },
+        {
+          "value": "1400s or 1200s BC",
+          "label": "the two times most often given for the Exodus",
+          "source": "wikipedia-pharaohs-in-the-bible"
+        }
+      ],
+      "status": "draft"
+    },
+    "conquest-judges": {
+      "title": "The Conquest and the Judges",
+      "dek": "A new land, twelve tribes, and no king to hold them together.",
+      "hero": {
+        "src": "/art/covers/sketch/hill-town.webp",
+        "alt": "An unfinished sketch of a walled village on a hilltop above olive trees and fields, with a lone robed figure walking up the winding road."
+      },
+      "short": [
+        "Joshua leads Israel across the Jordan River into Canaan. The walls of Jericho fall, and the book tells of battles across the land. Then the land is shared out among the twelve tribes, and Joshua calls the people to serve the LORD alone. The book of Judges tells what came next. Again and again the people turn to other gods, an enemy rules over them, they cry out, and God raises up a leader to rescue them, such as Deborah, Gideon or Samson. Each time, peace does not last. The quiet story of Ruth is set in these days, and 1 Samuel opens near their end, with Eli and the boy Samuel.",
+        "The Bible gives this era a few hundred years, often placed at about 1250 to 1050 BC, though the dates depend on when the Exodus is placed. Historians and archaeologists argue a great deal about the conquest. Many archaeologists find little sign of a quick conquest, as at Jericho and Ai, and think Israel grew up mostly from within Canaan. Others point to burned cities such as Hazor and see real memories in the account. The first sure mention of Israel outside the Bible comes from these years, on an Egyptian stone."
+      ],
+      "stats": [
+        {
+          "value": "12",
+          "label": "tribes, each given its share of the land",
+          "source": "wikipedia-twelve-tribes"
+        },
+        {
+          "value": "12",
+          "label": "leaders who judge Israel in the book of Judges",
+          "source": "wikipedia-biblical-judges"
+        },
+        {
+          "value": "About 1208 BC",
+          "label": "an Egyptian stone, the Merneptah Stele, names Israel",
+          "source": "wikipedia-merneptah-stele"
+        }
+      ],
+      "status": "draft"
+    },
+    "kingdom": {
+      "title": "The United Monarchy",
+      "dek": "A shepherd boy becomes king, Jerusalem becomes a capital, and a Temple rises on its hill.",
+      "hero": {
+        "src": "/art/covers/sketch/kingdom.webp",
+        "alt": "An unfinished sketch of a walled city on a hill, its tall Temple standing above the rooftops, with olive trees on the slopes below."
+      },
+      "short": [
+        "Israel asks the prophet Samuel for a king, like the nations around them. Saul is the first, but he fails to obey the LORD. God chooses David, the shepherd who faced Goliath. The Bible tells how David makes Jerusalem his capital and brings the ark of the covenant there, and how God promises him a family line that will rule forever. His son Solomon is known for his wisdom and wealth, and he builds the Temple in Jerusalem. But Solomon also turns to other gods, and the kingdom will split after his death.",
+        "This era is told in 1 and 2 Samuel, the first chapters of 1 Kings, and again in Chronicles. Many psalms are linked to David, and Proverbs, Ecclesiastes and the Song of Songs to Solomon. It is often dated about 1050 to 930 BC. Scholars debate how big and grand the kingdom was. Some think it was a small hill kingdom, and others a real state much as the Bible describes. A stone found at Tel Dan, from about a century later, names the \"House of David\", and most scholars read it as the first mention of David outside the Bible."
+      ],
+      "stats": [
+        {
+          "value": "3",
+          "label": "kings over the whole of Israel: Saul, David and Solomon",
+          "source": "wikipedia-united-monarchy"
+        },
+        {
+          "value": "7",
+          "label": "years to build Solomon's Temple",
+          "source": "wikipedia-solomons-temple"
+        },
+        {
+          "value": "800s BC",
+          "label": "the Tel Dan stone names the \"House of David\"",
+          "source": "wikipedia-tel-dan-stele"
+        }
+      ],
+      "status": "draft"
+    },
+    "divided-kingdom": {
+      "title": "The Divided Kingdom",
+      "dek": "One people, two kingdoms, and a line of prophets who would not keep quiet.",
+      "hero": {
+        "src": "/art/covers/sketch/prophets.webp",
+        "alt": "An unfinished sketch of a small robed figure on a hilltop above a walled city, light breaking through clouds."
+      },
+      "short": [
+        "When Solomon died, about 930 BC, the ten northern tribes would not accept his son Rehoboam and made Jeroboam their king. From then on there were two kingdoms: Israel in the north, ruled in the end from Samaria, and Judah in the south, ruled from Jerusalem by David's family. Sometimes they were allies and sometimes they were at war, and both were caught between Egypt and the great powers of Mesopotamia.",
+        "The books of Kings tell the story king by king and judge each one by whether he stayed loyal to the LORD. Prophets such as Elijah, Elisha, Amos, Hosea, Isaiah and Micah warned both kingdoms. Assyria took Samaria about 720 BC and carried many of its people away. Judah lasted longer, until Babylon burned Jerusalem and its Temple in 587 or 586 BC and took its people into exile."
+      ],
+      "stats": [
+        {
+          "value": "About 340",
+          "label": "years, from Solomon's death to the fall of Jerusalem",
+          "source": "wikipedia-history-of-ancient-israel-and-judah"
+        },
+        {
+          "value": "19 and 20",
+          "label": "kings of Israel and rulers of Judah, as Kings counts them",
+          "source": "wikipedia-history-of-ancient-israel-and-judah"
+        },
+        {
+          "value": "About 720 BC",
+          "label": "Assyria takes Samaria and the north is gone",
+          "source": "wikipedia-kingdom-of-israel-samaria"
+        },
+        {
+          "value": "587 or 586 BC",
+          "label": "Babylon burns Jerusalem and its Temple",
+          "source": "wikipedia-kingdom-of-judah"
+        }
+      ],
+      "status": "draft"
+    },
+    "exile": {
+      "title": "The Exile in Babylon",
+      "dek": "Jerusalem in ruins, a people far from home, and a faith that had to learn to live without a Temple.",
+      "hero": {
+        "src": "/art/covers/sketch/exile.webp",
+        "alt": "An unfinished sketch of workers raising a brick wall on scaffolding by a river, with a walled city and a stepped tower on the far bank."
+      },
+      "short": [
+        "Babylon, under King Nebuchadnezzar, took Jerusalem in 597 BC and carried King Jehoiachin, his court and many skilled workers away, the prophet Ezekiel among them. Ten years later, in 587 or 586 BC, Babylon burned the city and its Temple and took more people into exile. Some stayed behind in a ruined land, and some fled to Egypt, taking the prophet Jeremiah with them. In Babylon the exiles had no king, no land and no Temple. They had to ask whether the LORD had left them, and how to worship him so far from home.",
+        "The end of 2 Kings tells how it happened. Jeremiah and Lamentations weep over it, Ezekiel speaks to the exiles in Babylon, and Psalm 137 remembers sitting by its rivers. Many read Isaiah 40 to 55 as words of comfort to them. Daniel is set at the royal court, though when that book was written is debated. Many scholars think much of the Hebrew Bible took its shape in these years. The exile ended when Cyrus of Persia took Babylon in 539 BC and let the exiles go home."
+      ],
+      "stats": [
+        {
+          "value": "597 BC",
+          "label": "Babylon takes Jerusalem and carries off its king",
+          "source": "wikipedia-siege-of-jerusalem-597-bc"
+        },
+        {
+          "value": "587 or 586 BC",
+          "label": "Jerusalem and Solomon's Temple are burned",
+          "source": "wikipedia-solomons-temple"
+        },
+        {
+          "value": "539 BC",
+          "label": "Cyrus of Persia takes Babylon",
+          "source": "wikipedia-fall-of-babylon"
+        }
+      ],
+      "status": "draft"
+    },
+    "return": {
+      "title": "The Return from Exile",
+      "dek": "Going home under Persian rule to rebuild a Temple, a wall and a people.",
+      "hero": {
+        "src": "/art/covers/sketch/hill-town.webp",
+        "alt": "An unfinished sketch of a walled village on a hilltop above olive trees and fields, with a lone robed figure walking up the winding road."
+      },
+      "short": [
+        "About 538 BC, Cyrus of Persia let the exiles go home. A first group came back to Jerusalem with Zerubbabel, of David's line, and Joshua the high priest. They set up the altar and laid the Temple's foundation, but the work stalled for years. The prophets Haggai and Zechariah urged them to finish, and the Second Temple was ready in about 516 BC. Later, Ezra the scribe came to teach the Law of Moses, and Nehemiah led the people to rebuild the city walls. Far to the east, the story of Esther is set at the Persian court.",
+        "This era is told in Ezra, Nehemiah and Esther, with the prophets Haggai, Zechariah and Malachi. Judah was now a small province of the Persian Empire, with no king of its own. Scholars think the return was more of a trickle over many years than a single journey. Malachi closes the Old Testament in Christian Bibles, and after it come about four hundred years before Jesus, when Greek and then Roman rulers held the land."
+      ],
+      "stats": [
+        {
+          "value": "538 BC",
+          "label": "Cyrus lets the exiles go home, as Ezra tells it",
+          "source": "wikipedia-babylonian-captivity"
+        },
+        {
+          "value": "About 516 BC",
+          "label": "the Second Temple is ready",
+          "source": "wikipedia-second-temple"
+        },
+        {
+          "value": "52",
+          "label": "days to rebuild Jerusalem's walls under Nehemiah",
+          "source": "wikipedia-nehemiah"
+        }
+      ],
+      "status": "draft"
+    },
+    "jesus": {
+      "title": "The Life of Jesus",
+      "dek": "A teacher from Galilee, a cross outside Jerusalem, and an empty tomb.",
+      "hero": {
+        "src": "/art/covers/sketch/galilee.webp",
+        "alt": "An unfinished sketch of two fishing boats pulled up on a lakeshore beside nets drying on poles, with a small town and two figures further along the shore."
+      },
+      "short": [
+        "Jesus was born in Bethlehem while Herod the Great ruled, most likely about 6 to 4 BC, and grew up in Nazareth in Galilee. After John baptized him, he began to teach in the towns around the Sea of Galilee. He called twelve disciples, healed the sick, told parables and announced that the kingdom of God had come near. At Passover he went up to Jerusalem. There he was arrested, tried before the Roman governor Pontius Pilate, and crucified, about AD 30 or 33. The Gospels tell that on the third day his tomb was empty and that he appeared to his followers alive.",
+        "Four Gospels tell his story: Matthew, Mark, Luke and John. The first three share much of their material, and John tells it in his own way. The land was ruled by Rome through Herod and his sons, and the Temple in Jerusalem still stood. Writers outside the Bible, the Jewish historian Josephus and the Roman historian Tacitus, also mention his death under Pilate, and nearly all scholars agree that he was crucified. That he rose from the dead is the heart of the Christian faith."
+      ],
+      "stats": [
+        {
+          "value": "4",
+          "label": "Gospels tell his life: Matthew, Mark, Luke and John",
+          "source": "wikipedia-gospel"
+        },
+        {
+          "value": "About 6 to 4 BC",
+          "label": "when most scholars place his birth",
+          "source": "wikipedia-date-of-birth-of-jesus"
+        },
+        {
+          "value": "AD 30 or 33",
+          "label": "the years most often given for the crucifixion",
+          "source": "wikipedia-crucifixion-of-jesus"
+        }
+      ],
+      "status": "draft"
+    },
+    "early-church": {
+      "title": "The Early Church",
+      "dek": "From one room in Jerusalem to the roads of the Roman Empire, carried by preachers and letters.",
+      "hero": {
+        "src": "/art/covers/sketch/letters.webp",
+        "alt": "An unfinished sketch of a wooden writing table with a scroll, a pen, an inkpot and a lamp, before a window looking out on a road to a distant town."
+      },
+      "short": [
+        "The book of Acts begins in Jerusalem, where Jesus' followers wait as he told them. At the feast of Pentecost the Holy Spirit comes on them, Peter preaches, and thousands believe. When persecution scatters the believers, they carry the message with them. Saul, who had hunted them, meets the risen Jesus on the road to Damascus and becomes Paul, the great missionary to the Gentiles. About AD 48 to 50, a meeting of leaders in Jerusalem agrees that Gentiles need not be circumcised or keep the Law of Moses to follow Jesus. Paul's journeys take him across Asia Minor and Greece, and at last to Rome under guard.",
+        "Alongside Acts come the letters. Thirteen carry Paul's name, written to young churches and their leaders, and Hebrews, James, Peter, John and Jude add more. 1 Thessalonians, from about AD 50, is one of the first books of the New Testament to be written. Seven of Paul's letters are undisputed, and scholars debate who wrote the others. In AD 70 the Romans destroyed Jerusalem and its Temple. The book of Revelation closes the New Testament, and this era closes about AD 100, as the apostles' generation passed away."
+      ],
+      "stats": [
+        {
+          "value": "About AD 48 to 50",
+          "label": "the Council of Jerusalem welcomes Gentiles",
+          "source": "wikipedia-council-of-jerusalem"
+        },
+        {
+          "value": "13",
+          "label": "letters carry Paul's name; 7 of them are undisputed",
+          "source": "wikipedia-authorship-of-the-pauline-epistles"
+        },
+        {
+          "value": "About AD 50",
+          "label": "1 Thessalonians, one of the first New Testament books written",
+          "source": "wikipedia-first-thessalonians"
+        },
+        {
+          "value": "AD 70",
+          "label": "Rome destroys Jerusalem and the Second Temple",
+          "source": "wikipedia-second-temple"
+        }
+      ],
+      "status": "draft"
+    },
+    "after-the-bible": {
+      "title": "After the Bible",
+      "dek": "The church after the apostles: gathering the books, defining the faith, and copying the Bible for the world.",
+      "hero": {
+        "src": "/art/covers/sketch/letters.webp",
+        "alt": "An unfinished sketch of a wooden writing table with a scroll, a pen, an inkpot and a lamp, before a window looking out on a road to a distant town."
+      },
+      "short": [
+        "No book of the Bible is set after the apostles, but the story of the Bible goes on. The church kept growing across the Roman Empire, at times under persecution. Christians argued over which writings belonged in the New Testament, and in 367 Bishop Athanasius listed the same 27 books most churches use today. They argued too over who Jesus is, and in 325 the Emperor Constantine called the Council of Nicaea, which said the Son is of one being with the Father. Jewish teachers, without a Temple, gathered their teaching into the Mishnah about AD 200.",
+        "For centuries after that, the Bible was copied by hand, in great books on parchment, and carried into new languages. Then, about 1440, Johannes Gutenberg built a printing press with movable type. Printed books spread fast. They helped bring the Reformation, and more and more Bibles were printed in everyday languages. This page gathers the world around these long centuries, from the end of the New Testament to the printed Bible."
+      ],
+      "stats": [
+        {
+          "value": "325",
+          "label": "the Council of Nicaea meets",
+          "source": "john-wikipedia-arian-controversy"
+        },
+        {
+          "value": "27",
+          "label": "New Testament books in Athanasius' list of 367",
+          "source": "wikipedia-athanasius"
+        },
+        {
+          "value": "About AD 200",
+          "label": "the Mishnah gathers Jewish oral teaching",
+          "source": "wikipedia-mishnah"
+        },
+        {
+          "value": "About 1440",
+          "label": "Gutenberg's printing press",
+          "source": "wikipedia-printing-press"
+        }
+      ],
+      "status": "draft"
+    }
+  }
+}

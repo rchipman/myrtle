@@ -10,10 +10,11 @@ import { CONTAINER } from "@/lib/ui";
  * Thin breadcrumb of the grand story, on every page: a surface-sunken strip,
  * eras in ui-caption, the reader's place on the path in ink with a small gilt
  * marker: the era of their current session (the start, until they begin, and
- * the last session's era once the path is finished). Each era opens that part
- * of the story in the Atlas.
+ * the last session's era once the path is finished). Each era opens its front
+ * door (/eras/<era>, Rob, 2026-12-08), or that part of the story in the Atlas
+ * while its door is still unwritten.
  */
-export function StoryRibbon() {
+export function StoryRibbon({ doors }: { doors: readonly string[] }) {
   const path = usePath();
   const progress = usePathProgress();
   const sessions = path?.sessions ?? [];
@@ -42,7 +43,9 @@ export function StoryRibbon() {
                 <span aria-hidden className="mx-2.5 h-px w-3 bg-rule-strong" />
               )}
               <Link
-                href={`/atlas?era=${e.id}`}
+                href={
+                  doors.includes(e.id) ? `/eras/${e.id}` : `/atlas?era=${e.id}`
+                }
                 aria-current={here ? "step" : undefined}
                 className={cn(
                   "flex items-center gap-1.5 rounded-sm underline-offset-4 hover:text-ink hover:underline focus-visible:outline-2 focus-visible:outline-focus",

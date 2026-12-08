@@ -210,6 +210,32 @@ export function ideaMentions(tags: {
 }
 
 /**
+ * The other names that would point a reader to the wrong entry when found in
+ * plain prose (Rob's era doors, 2026-12-08: "Saul" opened Paul, "Babylon"
+ * opened Babel): another entry's own name, an other name two entries share
+ * ("John"), and "Israel", which in prose is nearly always the people, not
+ * Jacob. Tagged entries keep every name; this is for names found by reading.
+ */
+const NOT_FOUND_BY_READING = new Set(["Israel"]);
+
+function ownForms(entities: Entity[]) {
+  const names = new Set(entities.map((x) => x.name));
+  const count = new Map<string, number>();
+  for (const x of entities)
+    for (const a of new Set(x.aliases)) count.set(a, (count.get(a) ?? 0) + 1);
+  return (x: Entity) => [
+    x.name,
+    ...x.aliases.filter(
+      (a) =>
+        a !== x.name &&
+        !names.has(a) &&
+        count.get(a) === 1 &&
+        !NOT_FOUND_BY_READING.has(a),
+    ),
+  ];
+}
+
+/**
  * The names to mark in an entry's one sheet (Rob, 2026-12-08: "highlight
  * other glossary terms in these one sheets"): what it is tagged with, and any
  * person, place or object in the glossary whose name (or other name) the
@@ -234,8 +260,10 @@ export function textMentions(
   self?: string,
 ): { mentions: Mention[]; views: Map<string, MentionView> } {
   const text = paragraphs.join("\n");
+  const visible = getContent().entities.filter(isVisible);
+  const own = ownForms(visible);
   const named = (x: Entity) =>
-    [x.name, ...x.aliases].some(
+    own(x).some(
       (n) =>
         n.length >= 3 &&
         new RegExp(
@@ -243,7 +271,6 @@ export function textMentions(
           "u",
         ).test(text),
     );
-  const visible = getContent().entities.filter(isVisible);
   const said = (kind: Entity["kind"]) =>
     visible
       .filter((x) => x.kind === kind && `${x.kind}-${x.id}` !== self)
@@ -256,8 +283,30 @@ export function textMentions(
     themes: tags.themes ?? [],
   });
   if (self) out.views.delete(self);
+  // a name found in the prose marks only the entry it belongs to
+  const forms = new Map(visible.map((x) => [`${x.kind}-${x.id}`, own(x)]));
+  const tagged = new Set([
+    ...(tags.people ?? []),
+    ...(tags.places ?? []),
+    ...(tags.objects ?? []),
+  ]);
   return {
-    mentions: out.mentions.filter((m) => m.key !== self),
+    mentions: out.mentions
+      .filter((m) => m.key !== self)
+      .map((m) => {
+        const keep = forms.get(m.key);
+        const id = m.key.slice(m.key.indexOf("-") + 1);
+        return keep && !tagged.has(id)
+          ? {
+              ...m,
+              forms: m.forms.filter((f) =>
+                keep.some(
+                  (k) => f === k || f.toLowerCase() === k.toLowerCase(),
+                ),
+              ),
+            }
+          : m;
+      }),
     views: out.views,
   };
 }
