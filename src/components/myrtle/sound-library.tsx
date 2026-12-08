@@ -21,7 +21,8 @@ export type LibraryClip = {
   year?: number;
   license: string;
   sourceUrl: string;
-  chapters: Array<{ label: string; href: string }>;
+  /** Where it plays; a draft chapter's sounds are not yet listened to in place. */
+  chapters: Array<{ label: string; href: string; draft?: boolean }>;
 };
 
 /** The clips are levelled loud enough to sit under a voice; alone, a touch softer. */
@@ -232,6 +233,11 @@ function Shelf({
                         >
                           {ch.label}
                         </Link>
+                        {ch.draft && (
+                          <span className="ml-1 rounded-sm border border-dashed border-ink-muted px-1 text-xs">
+                            draft
+                          </span>
+                        )}
                       </span>
                     ))}
                   </p>

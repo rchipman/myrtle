@@ -7,6 +7,7 @@ import "server-only";
 import { existsSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import type { Bed, BedKind } from "@/components/bible/sound-bed";
+import type { Status } from "@/lib/content/schema";
 
 export type BedSource = {
   /** Music, or the sound of the scene: the two play together. */
@@ -24,6 +25,11 @@ export type BedSource = {
 };
 
 type BedsFile = {
+  /** Chapters whose sounds Rob has listened to in place and found right;
+   * any other chapter's sounds play marked draft (Rob, 2026-12-08: "a flag
+   * per chapter where i need to listen ... and have them be draft until
+   * then"). Only Rob's say-so adds to it. */
+  approved?: string[];
   clips: Record<string, BedSource>;
   /** "Jonah 1": stretches of verses ("4-16") and the clip under them. */
   chapters: Record<string, Array<{ at: string; clip: string }>>;
@@ -50,7 +56,9 @@ export function chapterBeds(osis: string, chapter: number) {
     });
     if (!used.some((u) => u.id === clip)) used.push({ id: clip, ...src });
   }
-  return { beds, credits: used };
+  const key = `${osis} ${chapter}`;
+  const status: Status = data.approved?.includes(key) ? "approved" : "draft";
+  return { beds, credits: used, status };
 }
 
 /** Every clip we host, with the chapters it plays under, for the page that
@@ -62,6 +70,9 @@ export function allBeds() {
     ...src,
     chapters: Object.entries(data.chapters)
       .filter(([, list]) => list.some((b) => b.clip === id))
-      .map(([key]) => key),
+      .map(([key]) => ({
+        key,
+        status: (data.approved?.includes(key) ? "approved" : "draft") as Status,
+      })),
   }));
 }

@@ -125,7 +125,10 @@ export function ReadAlong({
   next,
   beds = [],
   bedCredits = [],
+  bedStatus = "draft",
 }: {
+  /** Draft until Rob has listened to this chapter's sounds in place. */
+  bedStatus?: "draft" | "approved";
   /** Who made each sound under the reading, and its licence. */
   bedCredits?: Array<{
     id: string;
@@ -860,6 +863,7 @@ export function ReadAlong({
                   onLevel={setLevel}
                   music={musicBeds.length > 0}
                   sound={soundBeds.length > 0}
+                  draft={bedStatus === "draft"}
                 />
               )}
               <button
@@ -1030,7 +1034,18 @@ export function ReadAlong({
           {credited.length > 0 && (
             <>
               {" "}
-              Music and sound:{" "}
+              <a
+                href="/sounds"
+                className="underline decoration-rule-strong underline-offset-2 hover:text-ink"
+              >
+                Music and sound
+              </a>
+              {bedStatus === "draft" && (
+                <span className="ml-1 rounded-sm border border-dashed border-ink-muted px-1">
+                  draft
+                </span>
+              )}
+              :{" "}
               {credited.map((c, i) => (
                 <span key={c.id}>
                   {i > 0 && "; "}

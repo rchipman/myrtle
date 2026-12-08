@@ -164,7 +164,11 @@ export default async function Page({
     label: `${BOOK_BY_OSIS.get(after.osis)!.name} ${after.chapter}`,
   };
   const links = chapterLinks(book.osis, chapter);
-  const { beds, credits: bedCredits } = chapterBeds(book.osis, chapter);
+  const {
+    beds,
+    credits: bedCredits,
+    status: bedStatus,
+  } = chapterBeds(book.osis, chapter);
   // the book's idea cards that cover this chapter, to collect while reading
   const here = passageCards(id).filter((c) => c.chapters.includes(chapter));
   const cards = here.length
@@ -267,6 +271,7 @@ export default async function Page({
                       cues={links.cues}
                       beds={beds}
                       bedCredits={bedCredits}
+                      bedStatus={bedStatus}
                       prefix={t.id.toLowerCase()}
                       next={next || undefined}
                     />

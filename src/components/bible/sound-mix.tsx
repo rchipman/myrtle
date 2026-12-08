@@ -43,7 +43,10 @@ export function SoundMix({
   onLevel,
   music,
   sound,
+  draft,
 }: {
+  /** This chapter's sounds are not yet listened to in place. */
+  draft?: boolean;
   mix: Mix;
   onLevel: (layer: keyof Mix, v: number) => void;
   /** Whether this chapter has music, and sound, under it. */
@@ -83,6 +86,11 @@ export function SoundMix({
       >
         <p className="text-[0.6875rem] font-semibold tracking-[0.12em] text-ink-muted uppercase">
           Under the reading
+          {draft && (
+            <span className="ml-2 rounded-sm border border-dashed border-ink-muted px-1 tracking-normal normal-case">
+              draft
+            </span>
+          )}
         </p>
         <ul className="mt-3 grid gap-3">
           {rows.map(([k, label]) => {

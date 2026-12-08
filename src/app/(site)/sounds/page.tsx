@@ -29,7 +29,7 @@ export default function Page() {
     year: c.year,
     license: c.license,
     sourceUrl: c.sourceUrl,
-    chapters: c.chapters.flatMap((key) => {
+    chapters: c.chapters.flatMap(({ key, status }) => {
       const at = key.lastIndexOf(" ");
       const book = BOOK_BY_OSIS.get(key.slice(0, at));
       const n = key.slice(at + 1);
@@ -38,6 +38,7 @@ export default function Page() {
             {
               label: `${book.name} ${n}`,
               href: `/bible/${bookSlug(book)}/${n}`,
+              draft: status === "draft",
             },
           ]
         : [];
