@@ -1,0 +1,99 @@
+{
+  "id": "my-messenger",
+  "book": "malachi",
+  "arc": "breaking-faith",
+  "order": 4,
+  "title": "I will send my messenger",
+  "body": [
+    "The people had worn God out with their words. They said that God was pleased with evildoers, or they asked, \"Where is the God of justice?\" They looked around their small province and saw cheats doing well. If God was just, why didn't he act?",
+    "God's answer: he will send his messenger to prepare the way before him. Then the Lord they were looking for would suddenly come to his temple. The Hebrew for \"my messenger\" is mal'akhi, the same word as the prophet's name. Who the messenger is, and who the Lord coming to the temple is, are among the most discussed questions in the book.",
+    "But who can endure the day of his coming? He will be like a refiner's fire, which melts silver until the waste can be skimmed off, and like a launderer's soap, which scrubs cloth clean. He will sit like a silversmith over the sons of Levi until they bring offerings in righteousness, as in the days of old.",
+    "The day will bring justice to more than the priests. God will be a swift witness against sorcerers, adulterers and people who lie under oath. He names those who cheat workers of their pay, who oppress widows and orphans, and who turn away the foreigner. The people asked where the God of justice was. Here is his answer: he is coming."
+  ],
+  "heads": ["Prepare the way", "A refiner's fire", "A swift witness"],
+  "verses": ["Mal 2:17", "Mal 3:1", "Mal 3:2-4", "Mal 3:5"],
+  "deeper": [
+    "All three Synoptic Gospels apply 3:1 to John the Baptist, who prepared the way for Jesus (Mark 1:2; Matthew 11:10; Luke 7:27). Read this way, the Lord who comes suddenly to his temple is Jesus.",
+    "Rashi reads the messenger as an angel sent to clear away the wicked. The 1906 Jewish Encyclopedia points out that the book itself seems to name him at its close: Elijah, sent before the great day (4:5).",
+    "Handel set these verses in Messiah (1742). An alto or bass sings \"But who may abide the day of His coming\" and \"He is like a refiner's fire\", and the chorus follows with \"And He shall purify the sons of Levi.\""
+  ],
+  "quotes": [
+    {
+      "ref": "Mal 2:17",
+      "translation": "BSB",
+      "text": "You have wearied the LORD with your words; yet you ask, “How have we wearied Him?” By saying, “All who do evil are good in the sight of the LORD, and in them He delights,” or, “Where is the God of justice?”"
+    },
+    {
+      "ref": "Mal 3:1",
+      "translation": "BSB",
+      "text": "“Behold, I will send My messenger, who will prepare the way before Me. Then the Lord whom you seek will suddenly come to His temple",
+      "speech": [
+        {
+          "who": "god",
+          "text": "Behold, I will send My messenger, who will prepare the way before Me. Then the Lord whom you seek will suddenly come to His temple"
+        }
+      ]
+    },
+    {
+      "ref": "Mal 3:2",
+      "translation": "BSB",
+      "text": "But who can endure the day of His coming? And who can stand when He appears? For He will be like a refiner’s fire, like a launderer’s soap."
+    }
+  ],
+  "whereToRead": ["Mal 2:17-3:5"],
+  "claims": [
+    {
+      "text": "The people asked, \"Where is the God of justice?\"",
+      "certainty": "scripture",
+      "refs": ["Mal 2:17"]
+    },
+    {
+      "text": "God promised to send his messenger to prepare the way, and said the Lord would suddenly come to his temple.",
+      "certainty": "scripture",
+      "refs": ["Mal 3:1"]
+    },
+    {
+      "text": "He will be like a refiner's fire and will purify the sons of Levi.",
+      "certainty": "scripture",
+      "refs": ["Mal 3:2-3"]
+    },
+    {
+      "text": "Who is the messenger of Malachi 3:1?",
+      "certainty": "debated",
+      "refs": ["Mal 3:1", "Mal 4:5", "Mark 1:2", "Matt 11:10"],
+      "sources": [
+        "wikipedia-book-of-malachi",
+        "je-malachi-book",
+        "rashi-on-malachi"
+      ],
+      "positions": [
+        {
+          "label": "John the Baptist",
+          "text": "Mark, Matthew and Luke apply the verse to John the Baptist, who prepared the way for Jesus, and Christian readers have followed them.",
+          "sources": ["calvin-malachi-4-5"]
+        },
+        {
+          "label": "Elijah",
+          "text": "The 1906 Jewish Encyclopedia reads the messenger as Elijah, whom the book names in 4:5 as the one God will send before the day of the LORD.",
+          "sources": ["je-malachi-book"]
+        },
+        {
+          "label": "An angel",
+          "text": "Rashi reads the messenger as an angel God sends to put the wicked away.",
+          "sources": ["rashi-on-malachi"]
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "passages": ["Mal 2:17-3:5"],
+    "people": ["malachi", "john-the-baptist"],
+    "places": ["jerusalem-temple"],
+    "themes": ["messiah", "righteousness"]
+  },
+  "card": {
+    "summary": "To people asking where the God of justice is, God promises a messenger to prepare the way and a Lord who comes like a refiner's fire.",
+    "quote": 1
+  },
+  "status": "draft"
+}

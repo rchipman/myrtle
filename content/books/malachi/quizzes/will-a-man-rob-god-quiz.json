@@ -1,0 +1,59 @@
+{
+  "id": "will-a-man-rob-god-quiz",
+  "idea": "will-a-man-rob-god",
+  "book": "malachi",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What does God say about himself in 3:6?",
+      "choices": [
+        "I, the LORD, do not change",
+        "I am tired of you",
+        "I have left the temple",
+        "I will not speak again"
+      ],
+      "answer": 0,
+      "explanation": "Because I, the LORD, do not change",
+      "ref": "Mal 3:6",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "How were the people robbing God?",
+      "choices": [
+        "In gold and silver",
+        "In tithes and offerings",
+        "In songs and prayers",
+        "In land and houses"
+      ],
+      "answer": 1,
+      "explanation": "In tithes and offerings.",
+      "ref": "Mal 3:8",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "What does God promise to open if they bring the full tithe?",
+      "choices": [
+        "The temple doors",
+        "The windows of heaven",
+        "The gates of the city",
+        "The storehouse of Persia"
+      ],
+      "answer": 1,
+      "explanation": "open the windows of heaven",
+      "ref": "Mal 3:10",
+      "page": 3
+    },
+    {
+      "id": "q4",
+      "prompt": "What would all the nations call Israel?",
+      "choices": ["Blessed", "Small", "Forgotten", "Proud"],
+      "answer": 0,
+      "explanation": "Then all the nations will call you blessed",
+      "ref": "Mal 3:12",
+      "page": 4
+    }
+  ],
+  "status": "draft"
+}

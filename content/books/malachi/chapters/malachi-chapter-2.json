@@ -1,0 +1,42 @@
+{
+  "id": "malachi-chapter-2",
+  "book": "malachi",
+  "chapter": 2,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What kind of covenant did God have with Levi?",
+      "choices": [
+        "Of war and victory",
+        "Of life and peace",
+        "Of land and gold",
+        "Of song and dance"
+      ],
+      "answer": 1,
+      "explanation": "My covenant with him was one of life and peace",
+      "ref": "Mal 2:5"
+    },
+    {
+      "id": "q2",
+      "prompt": "What should a priest's lips preserve?",
+      "choices": ["Knowledge", "Silence", "Old songs", "Secrets"],
+      "answer": 0,
+      "explanation": "For the lips of a priest should preserve knowledge",
+      "ref": "Mal 2:7"
+    },
+    {
+      "id": "q3",
+      "prompt": "How had the people wearied the LORD?",
+      "choices": [
+        "With their words",
+        "With their wars",
+        "With their fasting",
+        "With their silence"
+      ],
+      "answer": 0,
+      "explanation": "You have wearied the LORD with your words",
+      "ref": "Mal 2:17"
+    }
+  ],
+  "status": "draft"
+}

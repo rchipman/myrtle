@@ -1,0 +1,42 @@
+{
+  "id": "malachi-chapter-4",
+  "book": "malachi",
+  "chapter": 4,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What will the day be like?",
+      "choices": [
+        "A gentle rain",
+        "A burning furnace",
+        "A long night",
+        "A great feast"
+      ],
+      "answer": 1,
+      "explanation": "the day is coming, burning like a furnace",
+      "ref": "Mal 4:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "Whose law does God tell them to remember?",
+      "choices": ["David's", "Moses'", "Solomon's", "Ezra's"],
+      "answer": 1,
+      "explanation": "Remember the law of My servant Moses",
+      "ref": "Mal 4:4"
+    },
+    {
+      "id": "q3",
+      "prompt": "What will Elijah turn?",
+      "choices": [
+        "The rivers backward",
+        "The hearts of fathers and children",
+        "The sun around",
+        "The tables of the merchants"
+      ],
+      "answer": 1,
+      "explanation": "he will turn the hearts of the fathers to their children",
+      "ref": "Mal 4:6"
+    }
+  ],
+  "status": "draft"
+}

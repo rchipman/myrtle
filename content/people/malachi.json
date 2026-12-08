@@ -1,0 +1,66 @@
+{
+  "kind": "person",
+  "id": "malachi",
+  "name": "Malachi",
+  "say": {
+    "respell": "MAL-uh-kye"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "מַלְאָכִי",
+    "translit": "Malʾakhi"
+  },
+  "aliases": [],
+  "placeholder": "man",
+  "summary": "The prophet behind the last book of the Old Testament in Christian Bibles. His name means \"my messenger\", and nothing else about his life is known for sure.",
+  "claims": [
+    {
+      "text": "The burden of the word of the LORD to Israel came through Malachi.",
+      "certainty": "scripture",
+      "refs": ["Mal 1:1"]
+    },
+    {
+      "text": "Who was Malachi?",
+      "certainty": "debated",
+      "refs": ["Mal 1:1", "Mal 3:1"],
+      "sources": [
+        "talmud-megillah-15a",
+        "targum-jonathan-malachi-1-1",
+        "je-malachi-book"
+      ],
+      "positions": [
+        {
+          "label": "A prophet named Malachi",
+          "text": "The Rabbis in the Talmud held that Malachi was the prophet's real name, and the 1910 Catholic Encyclopedia argues it is a short form of Mal'akhiyah.",
+          "sources": ["talmud-megillah-15a", "catholic-encyclopedia-malachias"]
+        },
+        {
+          "label": "Ezra the scribe",
+          "text": "Rabbi Joshua ben Korha in the Talmud, the Aramaic Targum and Jerome all identify Malachi with Ezra.",
+          "sources": ["talmud-megillah-15a", "targum-jonathan-malachi-1-1"]
+        },
+        {
+          "label": "A title, not a name",
+          "text": "Many modern scholars think \"my messenger\" was taken from 3:1 and used as a title for an unnamed prophet. The Greek Septuagint reads 1:1 as \"his messenger\".",
+          "sources": ["je-malachi-book", "wikipedia-book-of-malachi"]
+        }
+      ]
+    },
+    {
+      "text": "The Talmud says that when the last prophets, Haggai, Zechariah and Malachi, died, the Holy Spirit departed from Israel.",
+      "certainty": "tradition",
+      "sources": ["talmud-sotah-48b"]
+    },
+    {
+      "text": "Tradition places Malachi's tomb with those of Haggai and Zechariah in the Tomb of the Prophets on the Mount of Olives.",
+      "certainty": "tradition",
+      "sources": ["wikipedia-malachi"]
+    }
+  ],
+  "tags": {
+    "passages": ["Mal 1-4"],
+    "people": ["haggai", "zechariah-the-prophet", "ezra"],
+    "places": ["jerusalem", "jerusalem-temple"]
+  },
+  "status": "draft"
+}

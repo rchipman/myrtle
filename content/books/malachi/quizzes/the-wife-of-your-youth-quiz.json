@@ -1,0 +1,59 @@
+{
+  "id": "the-wife-of-your-youth-quiz",
+  "idea": "the-wife-of-your-youth",
+  "book": "malachi",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What does Malachi ask about all the people?",
+      "choices": [
+        "Do we not all have one Father?",
+        "Are we not all from Babylon?",
+        "Did we not build the wall?",
+        "Are we not all priests?"
+      ],
+      "answer": 0,
+      "explanation": "Do we not all have one Father?",
+      "ref": "Mal 2:10",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "Whom had Judah married?",
+      "choices": [
+        "The daughter of a foreign god",
+        "The daughters of Levi",
+        "Princesses of Persia",
+        "Widows of Jerusalem"
+      ],
+      "answer": 0,
+      "explanation": "by marrying the daughter of a foreign god.",
+      "ref": "Mal 2:11",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "Who was a witness between a man and the wife of his youth?",
+      "choices": ["The priest", "The LORD", "Her father", "The elders"],
+      "answer": 1,
+      "explanation": "the LORD has been a witness between you and the wife of your youth",
+      "ref": "Mal 2:14",
+      "page": 3
+    },
+    {
+      "id": "q4",
+      "prompt": "What does Malachi tell them to guard?",
+      "choices": [
+        "The temple gates",
+        "Their spirit, so as not to break faith",
+        "Their herds",
+        "The scrolls of the law"
+      ],
+      "answer": 1,
+      "explanation": "So guard yourselves in your spirit and do not break faith.",
+      "ref": "Mal 2:16",
+      "page": 4
+    }
+  ],
+  "status": "draft"
+}

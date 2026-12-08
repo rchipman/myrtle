@@ -1,0 +1,37 @@
+{
+  "id": "malachi-chapter-1",
+  "book": "malachi",
+  "chapter": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Through whom did the word of the LORD come to Israel?",
+      "choices": ["Haggai", "Malachi", "Ezra", "Nehemiah"],
+      "answer": 1,
+      "explanation": "This is the burden of the word of the LORD to Israel through Malachi:",
+      "ref": "Mal 1:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "What did the priests say about the LORD's table?",
+      "choices": [
+        "It is holy",
+        "It is contemptible",
+        "It is too small",
+        "It is broken"
+      ],
+      "answer": 1,
+      "explanation": "By saying that the table of the LORD is contemptible.",
+      "ref": "Mal 1:7"
+    },
+    {
+      "id": "q3",
+      "prompt": "What does God call himself in 1:14?",
+      "choices": ["A great King", "A shepherd", "A judge", "A builder"],
+      "answer": 0,
+      "explanation": "For I am a great King",
+      "ref": "Mal 1:14"
+    }
+  ],
+  "status": "draft"
+}

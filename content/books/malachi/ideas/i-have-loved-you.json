@@ -1,0 +1,102 @@
+{
+  "id": "i-have-loved-you",
+  "book": "malachi",
+  "arc": "love-and-honor",
+  "order": 1,
+  "title": "I have loved you",
+  "body": [
+    "Malachi's book opens with a short sentence from God: \"I have loved you.\" The people answer with a question: \"How have You loved us?\" This is the pattern of the whole book. God makes a claim, the people push back, and God answers. Readers usually count six of these arguments, and each time the people's doubts are quoted.",
+    "God points back to two brothers, Jacob and Esau, the twin sons of Isaac. Jacob became Israel, and Esau became Edom, the nation to the southeast. \"Yet Jacob I have loved, but Esau I have hated,\" God says. Many readers note that in the Bible \"love\" and \"hate\" can mean choosing one over another, as when Jacob loved Rachel more than Leah (Genesis 29:30-31).",
+    "Edom's land had been laid waste, its hills left to desert jackals. The Babylonians had ended Edom's kingdom in the 500s BC, and many Edomites moved west into southern Judah. Edom vowed to rebuild, but God said, \"They may build, but I will demolish.\"",
+    "Israel would see it with their own eyes and say that the LORD is great even beyond Israel's borders. The point was not Edom's ruin but God's faithfulness. The love that had chosen Jacob was still at work, and it reached past their small Persian province."
+  ],
+  "heads": ["Jacob and Esau", "Edom's ruins", "Beyond Israel's borders"],
+  "verses": ["Mal 1:1-2", "Mal 1:2-3", "Mal 1:3-4", "Mal 1:5"],
+  "deeper": [
+    "Paul quotes 1:2-3 in Romans 9. Before the twins were born or had done anything good or bad, he writes, God chose the younger, so that his purpose would stand \"not by works but by Him who calls\" (Romans 9:11-13).",
+    "Rashi, the medieval Jewish commentator, explains God's love here in terms of the land: Jacob's children were given a good and desirable land, and Esau's was laid waste. John Calvin read the verse as God's free choice of Israel, \"not on the ground of merit or of any worthiness\".",
+    "The 1906 Jewish Encyclopedia notes Malachi's method: he states a point, quotes the objection his hearers would raise, and then answers it. The scholar Carl Cornill called the style \"casuistic-dialectic\", closer to a teacher in a school than to the poetry of earlier prophets."
+  ],
+  "quotes": [
+    {
+      "ref": "Mal 1:2",
+      "translation": "BSB",
+      "text": "“I have loved you,” says the LORD. But you ask, “How have You loved us?”",
+      "speech": [
+        {
+          "who": "god",
+          "text": "I have loved you"
+        }
+      ]
+    },
+    {
+      "ref": "Mal 1:2-3",
+      "translation": "BSB",
+      "text": "Yet Jacob I have loved, but Esau I have hated, and I have made his mountains a wasteland and left his inheritance to the desert jackals.",
+      "speech": [
+        {
+          "who": "god",
+          "text": "Yet Jacob I have loved, but Esau I have hated, and I have made his mountains a wasteland and left his inheritance to the desert jackals."
+        }
+      ]
+    },
+    {
+      "ref": "Mal 1:4",
+      "translation": "BSB",
+      "text": "They may build, but I will demolish.",
+      "speech": [
+        {
+          "who": "god",
+          "text": "They may build, but I will demolish."
+        }
+      ]
+    }
+  ],
+  "whereToRead": ["Mal 1:1-5"],
+  "claims": [
+    {
+      "text": "God told Israel through Malachi that he had loved them, and pointed to his choice of Jacob over Esau.",
+      "certainty": "scripture",
+      "refs": ["Mal 1:2-3"]
+    },
+    {
+      "text": "Edom said it would rebuild its ruins, but God said he would tear down what they built.",
+      "certainty": "scripture",
+      "refs": ["Mal 1:4"]
+    },
+    {
+      "text": "The kingdom of Edom was destroyed by the Babylonians in the 500s BC, and Edomites moved west into the southern hills of Judah, the region later called Idumea.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-edom"]
+    },
+    {
+      "text": "What does God mean by loving Jacob and hating Esau?",
+      "certainty": "debated",
+      "refs": ["Mal 1:2-3", "Rom 9:10-13", "Gen 29:30-31"],
+      "sources": ["rashi-on-malachi", "calvin-malachi-1-2", "wikipedia-esau"],
+      "positions": [
+        {
+          "label": "Two nations and their lands",
+          "text": "Rashi reads the love as the good land God gave Jacob's children, and the hate as Edom's ruined land. Read this way, the verses are about two peoples and their history.",
+          "sources": ["rashi-on-malachi"]
+        },
+        {
+          "label": "God's free choice",
+          "text": "Paul uses the verse in Romans 9 to show that God chose Jacob before the twins had done anything. Calvin followed him, reading it as a choice made by grace, not because Israel deserved it.",
+          "sources": ["calvin-malachi-1-2", "wikipedia-esau"]
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "passages": ["Mal 1:1-5"],
+    "people": ["malachi", "jacob", "esau"],
+    "places": ["edom"],
+    "themes": ["love", "covenant"]
+  },
+  "card": {
+    "summary": "God tells a doubting people \"I have loved you\" and points to his choice of Jacob over Esau as the proof.",
+    "quote": 0
+  },
+  "status": "draft"
+}

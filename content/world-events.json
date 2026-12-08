@@ -6116,6 +6116,209 @@
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_burning_of_Sardis_during_the_Ionian_Revolt.jpg",
         "status": "draft"
       }
+    },
+    {
+      "id": "xerxes-assassinated",
+      "title": "Xerxes, king of Persia, is murdered in his palace",
+      "year": {
+        "from": -465,
+        "to": -465,
+        "certainty": "consensus",
+        "sources": ["wikipedia-xerxes-i"]
+      },
+      "about": true,
+      "region": "Persia (Iran)",
+      "location": {
+        "place": "Persepolis",
+        "lat": 29.935,
+        "lon": 52.891,
+        "confidence": "approximate"
+      },
+      "claim": {
+        "text": "In 465 BC Artabanus, the commander of the royal bodyguard, killed King Xerxes I, and Xerxes's son Artaxerxes I took the throne.",
+        "certainty": "consensus",
+        "sources": ["wikipedia-xerxes-i"]
+      },
+      "detail": "Xerxes is the Persian king who invaded Greece in 480 BC, and many readers link him with Ahasuerus in the book of Esther. His son Artaxerxes I ruled for about forty years after him. Ezra and Nehemiah served under Artaxerxes, close to the time many scholars place Malachi.",
+      "status": "draft",
+      "realms": ["Achaemenid Empire"],
+      "image": {
+        "src": "/art/world/xerxes-assassinated.webp",
+        "alt": "Stone relief of a row of soldiers in belted tunics, their arms raised to hold up the platform of a king's throne.",
+        "title": "Peoples of the empire holding up the throne of Xerxes I, relief on his tomb at Naqsh-e Rostam, Iran",
+        "credit": "Photo: dynamosquito, CC BY-SA 2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Indian_satrapies_and_a_Scythian_supporting_the_throne_of_Xerxes_I_at_Naqsh-e_Rostam.jpg",
+        "status": "draft"
+      }
+    },
+    {
+      "id": "hippocrates-of-kos",
+      "title": "Hippocrates teaches medicine on the island of Kos",
+      "year": {
+        "from": -460,
+        "to": -370,
+        "certainty": "consensus",
+        "sources": ["wikipedia-hippocrates"]
+      },
+      "about": true,
+      "region": "Aegean Sea (Greece)",
+      "location": {
+        "place": "Kos",
+        "lat": 36.89,
+        "lon": 27.29,
+        "confidence": "approximate"
+      },
+      "claim": {
+        "text": "Hippocrates of Kos, born about 460 BC, was a Greek physician later called the father of medicine. He looked for natural causes of illness and watched patients closely.",
+        "certainty": "consensus",
+        "sources": ["wikipedia-hippocrates"]
+      },
+      "detail": "Many writings were later collected under his name, though scholars doubt he wrote most of them. The Hippocratic Oath, still echoed by doctors today, comes from this collection. Its idea that sickness has natural causes, not punishment from the gods, was new for its time.",
+      "status": "draft",
+      "realms": ["Greek City-States"],
+      "image": {
+        "src": "/art/world/hippocrates-of-kos.webp",
+        "alt": "An engraving of a marble bust of an old bald man with a long curly beard, seen from the side.",
+        "title": "Paulus Pontius after Peter Paul Rubens, bust of Hippocrates, engraving, 1638. Wellcome Collection",
+        "credit": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Engraving;_bust_of_Hippocrates;_by_Paul_Wellcome_L0019959.jpg",
+        "status": "draft"
+      }
+    },
+    {
+      "id": "murashu-archive",
+      "title": "A Babylonian banking family keeps records for Jewish clients at Nippur",
+      "year": {
+        "from": -455,
+        "to": -403,
+        "certainty": "consensus",
+        "sources": ["wikipedia-murashu-family"]
+      },
+      "about": true,
+      "region": "Mesopotamia (Iraq)",
+      "location": {
+        "place": "Nippur",
+        "lat": 32.127,
+        "lon": 45.233,
+        "confidence": "certain"
+      },
+      "claim": {
+        "text": "The Murashu family of Nippur lent money and managed land in Babylonia from about 455 to 403 BC. Hundreds of their clay tablets survive, and some name Jewish clients.",
+        "certainty": "consensus",
+        "sources": ["wikipedia-murashu-family"]
+      },
+      "detail": "The tablets were dug up in 1893 by a University of Pennsylvania team. Many of the family's customers had names built on the name of Israel's God, which shows that Jewish families still lived and farmed near Nippur long after the first exiles went home. Life under Persian rule seems to have been bearable for them.",
+      "status": "draft",
+      "realms": ["Achaemenid Empire"],
+      "image": {
+        "src": "/art/world/murashu-archive.webp",
+        "alt": "A clay tablet covered in small wedge-shaped cuneiform signs, with a line of Aramaic letters scratched along one edge.",
+        "title": "A Murashu land lease in cuneiform with Aramaic notes, Nippur, 400s BC (copy). ANU Museum of the Jewish People, Tel Aviv",
+        "credit": "Photo: Sodabottle, CC BY-SA 3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cuneiform_Tablet,_Nippur.jpg",
+        "status": "draft"
+      }
+    },
+    {
+      "id": "elephantine-jewish-garrison",
+      "title": "Jewish soldiers on an island in the Nile write home in Aramaic",
+      "year": {
+        "from": -495,
+        "to": -399,
+        "certainty": "consensus",
+        "sources": ["wikipedia-elephantine-papyri"]
+      },
+      "about": true,
+      "region": "Upper Egypt",
+      "location": {
+        "place": "Elephantine",
+        "lat": 24.085,
+        "lon": 32.887,
+        "confidence": "certain"
+      },
+      "claim": {
+        "text": "From about 495 to 399 BC a Jewish garrison served Persia on the island of Elephantine in Egypt. Their letters and contracts on papyrus, in Aramaic, survive.",
+        "certainty": "consensus",
+        "sources": ["wikipedia-elephantine-papyri"]
+      },
+      "detail": "The papyri include marriage and divorce deeds, loans and letters. A letter from 419 BC seems to give instructions for Passover. In 410 BC the soldiers' temple to their God was destroyed in a local fight, and they wrote to Bagoas, the Persian governor of Judah, asking for help to rebuild it. The marriage deeds show how marriage and divorce worked in Malachi's century.",
+      "status": "draft",
+      "realms": ["Achaemenid Empire"],
+      "image": {
+        "src": "/art/world/elephantine-jewish-garrison.webp",
+        "alt": "A sheet of brown papyrus with lines of dark Aramaic writing, torn along the top.",
+        "title": "Aramaic marriage document from Elephantine, 449 BC. Brooklyn Museum",
+        "credit": "No known copyright restrictions, Brooklyn Museum, via Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aramaic._Marriage_Document,_July_3,_449_B.C.E..jpg",
+        "status": "draft"
+      }
+    },
+    {
+      "id": "anuradhapura-founded",
+      "title": "Anuradhapura becomes a royal city in Sri Lanka",
+      "year": {
+        "from": -437,
+        "to": -437,
+        "certainty": "tradition",
+        "sources": ["wikipedia-anuradhapura-kingdom"]
+      },
+      "about": true,
+      "region": "Sri Lanka",
+      "location": {
+        "place": "Anuradhapura",
+        "lat": 8.345,
+        "lon": 80.39,
+        "confidence": "approximate"
+      },
+      "claim": {
+        "text": "Sri Lanka's old chronicles say King Pandukabhaya made Anuradhapura his capital about 437 BC. The kingdom it began lasted until 1017.",
+        "certainty": "tradition",
+        "sources": ["wikipedia-anuradhapura-kingdom"]
+      },
+      "detail": "The date comes from the Mahavamsa, a chronicle written by Buddhist monks centuries later, so it is tradition rather than a fixed date. Digging at the site shows a town there well before this. Anuradhapura later became a great center of Buddhism, with huge stupas and a sacred fig tree still visited today.",
+      "status": "draft",
+      "image": {
+        "src": "/art/world/anuradhapura-founded.webp",
+        "alt": "An old photo of a stone platform with carved guardian stones and rows of pillars under huge spreading trees, with people on the steps.",
+        "title": "Entrance to the Bo-tree enclosure, Anuradhapura, photograph, 1896. Rijksmuseum, Amsterdam",
+        "credit": "CC0, Rijksmuseum, via Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gezicht_op_de_stoepa_Thuparamaya_te_Anuradhapura_Thuparama_dagaba_(titel_op_object),_RP-F-2001-7-285-11.jpg",
+        "status": "draft"
+      }
+    },
+    {
+      "id": "tomb-of-marquis-yi-of-zeng",
+      "title": "A Chinese ruler is buried with a great set of bronze bells",
+      "year": {
+        "from": -433,
+        "to": -433,
+        "certainty": "consensus",
+        "sources": ["wikipedia-tomb-of-marquis-yi-of-zeng"]
+      },
+      "about": true,
+      "region": "Hubei (China)",
+      "location": {
+        "place": "Suizhou",
+        "lat": 31.72,
+        "lon": 113.33,
+        "confidence": "certain"
+      },
+      "claim": {
+        "text": "Marquis Yi, ruler of the small state of Zeng, was buried about 433 BC with a set of 64 bronze bells and many other instruments.",
+        "certainty": "consensus",
+        "sources": ["wikipedia-tomb-of-marquis-yi-of-zeng"]
+      },
+      "detail": "Soldiers found the tomb by accident in 1977, and it was dug up whole. The bells hang in three rows on a wooden frame, and each can sound two notes. A bell inscription dates the burial to 433 BC. The tomb also held lacquered coffins, weapons and the coffins of 21 women buried with the ruler.",
+      "status": "draft",
+      "realms": ["Chu"],
+      "image": {
+        "src": "/art/world/tomb-of-marquis-yi-of-zeng.webp",
+        "alt": "Rows of bronze bells hang from a long wooden frame in a dim museum hall with a red carpet.",
+        "title": "The bells of Marquis Yi of Zeng in the Hubei Provincial Museum, Wuhan. Photo, 2009",
+        "credit": "Photo: Vmenkov, CC BY-SA 3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:VM_4733_Hubei_Provincial_Museum_-_bianzhong_set.jpg",
+        "status": "draft"
+      }
     }
   ]
 }

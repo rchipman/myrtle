@@ -1,0 +1,64 @@
+{
+  "id": "my-messenger-quiz",
+  "idea": "my-messenger",
+  "book": "malachi",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What question had the people asked?",
+      "choices": [
+        "Where is the God of justice?",
+        "When will the wall be built?",
+        "Who is our king?",
+        "Why is Edom strong?"
+      ],
+      "answer": 0,
+      "explanation": "Where is the God of justice?",
+      "ref": "Mal 2:17",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What will God's messenger do?",
+      "choices": [
+        "Rebuild the walls",
+        "Prepare the way before him",
+        "Collect the tithes",
+        "Lead an army"
+      ],
+      "answer": 1,
+      "explanation": "who will prepare the way before Me",
+      "ref": "Mal 3:1",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "What two things is the one who comes compared to?",
+      "choices": [
+        "A lion and a bear",
+        "A refiner's fire and a launderer's soap",
+        "A storm and a flood",
+        "A shepherd and a gate"
+      ],
+      "answer": 1,
+      "explanation": "For He will be like a refiner’s fire, like a launderer’s soap.",
+      "ref": "Mal 3:2",
+      "page": 3
+    },
+    {
+      "id": "q4",
+      "prompt": "Whom will God be a swift witness against?",
+      "choices": [
+        "Those who cheat workers of their wages",
+        "Those who build houses",
+        "Those who fast",
+        "Those who travel"
+      ],
+      "answer": 0,
+      "explanation": "who defraud laborers of their wages",
+      "ref": "Mal 3:5",
+      "page": 4
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,61 @@
+{
+  "cues": [
+    {
+      "at": "1",
+      "to": "name:malachi"
+    },
+    {
+      "at": "2-5",
+      "to": "idea:i-have-loved-you"
+    },
+    {
+      "at": "6-9",
+      "to": "idea:where-is-my-honor"
+    },
+    {
+      "at": "10-14",
+      "to": "word:sacrifice"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1",
+      "title": "The burden of the word",
+      "place": "jerusalem",
+      "cast": ["malachi"],
+      "notes": [
+        {
+          "at": "1",
+          "text": "Burden translates massa, a word for a heavy load and also for a weighty message. Two sections of Zechariah open with the same word (Zechariah 9:1; 12:1)."
+        }
+      ]
+    },
+    {
+      "at": "2-5",
+      "title": "Jacob and Esau",
+      "place": "edom",
+      "cast": ["jacob", "esau"],
+      "notes": [
+        {
+          "at": "3",
+          "text": "A ruined land left to jackals is a common Bible picture of a place with no people left in it. Jeremiah used it for Jerusalem itself (Jeremiah 9:11)."
+        }
+      ]
+    },
+    {
+      "at": "6-14",
+      "title": "Blind and lame offerings",
+      "place": "jerusalem",
+      "notes": [
+        {
+          "at": "10",
+          "text": "The law said the fire on the altar must be kept burning and never go out (Leviticus 6:13). God would rather the doors were shut than that fire be lit for nothing."
+        },
+        {
+          "at": "14",
+          "text": "A vow was a promise to give God something if he answered a prayer, as Hannah promised her son to God (1 Samuel 1:11). Promising a good male animal and bringing a blemished one was cheating."
+        }
+      ]
+    }
+  ]
+}

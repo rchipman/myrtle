@@ -1,0 +1,117 @@
+{
+  "id": "malachi",
+  "osis": "Mal",
+  "title": "Malachi",
+  "genre": "prophets",
+  "bigIdea": "Years after the temple was rebuilt, priests and people have grown tired of God. Malachi answers their doubts with God's love and promises a messenger, a day of judgment and Elijah.",
+  "context": {
+    "author": {
+      "text": "The book is \"the word of the LORD to Israel through Malachi\" and says nothing else about him. The Hebrew name means \"my messenger\", the same word God uses in 3:1, so readers have long asked whether Malachi was a man's name or a title.",
+      "certainty": "debated",
+      "refs": ["Mal 1:1", "Mal 3:1"],
+      "sources": [
+        "wikipedia-book-of-malachi",
+        "je-malachi-book",
+        "catholic-encyclopedia-malachias",
+        "talmud-megillah-15a"
+      ],
+      "positions": [
+        {
+          "label": "A prophet named Malachi",
+          "text": "The rabbis of the Talmud say that Malachi was his real name. The 1910 Catholic Encyclopedia argues it is a proper name, perhaps short for Mal'akhiyah, \"messenger of Yah\".",
+          "sources": ["talmud-megillah-15a", "catholic-encyclopedia-malachias"]
+        },
+        {
+          "label": "Ezra under another name",
+          "text": "Rabbi Joshua ben Korha in the Talmud and the Aramaic Targum say Malachi was Ezra the scribe, and Jerome reported that the Jews of his day believed this.",
+          "sources": [
+            "talmud-megillah-15a",
+            "targum-jonathan-malachi-1-1",
+            "je-malachi-book"
+          ]
+        },
+        {
+          "label": "A title, not a name",
+          "text": "Many modern scholars, among them Wellhausen and the 1906 Jewish Encyclopedia, read \"my messenger\" as a title borrowed from 3:1. The Greek Septuagint already translates 1:1 as \"by the hand of his messenger\".",
+          "sources": ["je-malachi-book", "wikipedia-book-of-malachi"]
+        }
+      ]
+    },
+    "setting": {
+      "text": "Jerusalem under Persian rule, with a governor over Judah. The temple stands again and sacrifices are offered, but priests bring blind and lame animals, men divorce the wives of their youth, and tithes go unpaid. Many of the same problems fill the book of Nehemiah.",
+      "certainty": "scripture",
+      "refs": ["Mal 1:8", "Mal 1:10", "Mal 2:14", "Mal 3:8", "Neh 13:10-29"]
+    },
+    "date": {
+      "text": "The book gives no date. Most scholars place it in the Persian period, after the temple was finished in about 515 BC, and many put it in the middle of the 400s BC, near the time of Ezra and Nehemiah.",
+      "certainty": "debated",
+      "refs": ["Mal 1:8", "Mal 1:10"],
+      "sources": [
+        "wikipedia-book-of-malachi",
+        "je-malachi-book",
+        "catholic-encyclopedia-malachias"
+      ],
+      "positions": [
+        {
+          "label": "Just before Nehemiah",
+          "text": "The 1910 Catholic Encyclopedia dates the book to about 450 BC, shortly before Nehemiah arrived in 445 BC to reform the very abuses Malachi names.",
+          "sources": ["catholic-encyclopedia-malachias"]
+        },
+        {
+          "label": "Between Nehemiah's two visits",
+          "text": "The 1906 Jewish Encyclopedia gives about 432 to 424 BC, between Nehemiah's first and second visits to Jerusalem. Some older scholars put it before Ezra came in 458 BC.",
+          "sources": ["je-malachi-book", "wikipedia-malachi"]
+        },
+        {
+          "label": "Written in stages",
+          "text": "Some recent scholars think the book grew over time: Aaron Schart finds an oldest layer from about 500 BC, and Rainer Kessler dates its final form to the 300s BC.",
+          "sources": ["wikipedia-book-of-malachi"]
+        }
+      ]
+    },
+    "manuscripts": {
+      "text": "Pieces of Malachi survive in two Dead Sea Scrolls of the Twelve Prophets, 4Q76 from about 150 to 125 BC and 4Q78 from about 75 to 50 BC. The Hebrew is complete in the Cairo Codex of 895, the Aleppo Codex and the Leningrad Codex of 1008, and the Greek in Codex Vaticanus and Codex Sinaiticus of the 300s AD.",
+      "certainty": "consensus",
+      "sources": [
+        "wikipedia-book-of-malachi",
+        "wikipedia-dead-sea-scrolls",
+        "wikipedia-aleppo-codex",
+        "wikipedia-leningrad-codex",
+        "wikipedia-codex-vaticanus",
+        "wikipedia-codex-sinaiticus"
+      ]
+    }
+  },
+  "storyPlace": "return",
+  "readingMinutes": 10,
+  "arcs": [
+    {
+      "id": "love-and-honor",
+      "title": "Love and honor",
+      "range": "Mal 1:1-2:9",
+      "summary": "God tells a doubting people that he has loved them, and asks the priests why they despise his name with blind and lame sacrifices. He reminds them of his covenant with Levi, when a priest's lips kept true knowledge.",
+      "era": "return"
+    },
+    {
+      "id": "breaking-faith",
+      "title": "Breaking faith",
+      "range": "Mal 2:10-3:5",
+      "summary": "Malachi charges the people with breaking faith with one another and with the wives of their youth. To those who ask where the God of justice is, God promises a messenger and a Lord who comes like a refiner's fire.",
+      "era": "return"
+    },
+    {
+      "id": "return-to-me",
+      "title": "Return to me",
+      "range": "Mal 3:6-4:6",
+      "summary": "God calls the people to return to him and bring the full tithe, and writes those who fear him in a scroll of remembrance. A day is coming that will burn like a furnace and heal like the sunrise, and before it God will send Elijah.",
+      "era": "return"
+    }
+  ],
+  "tags": {
+    "passages": ["Mal 1:1-2:9", "Mal 2:10-3:5", "Mal 3:6-12", "Mal 3:13-4:6"],
+    "people": ["malachi", "jacob", "esau", "moses", "elijah"],
+    "places": ["jerusalem", "jerusalem-temple", "edom", "mount-sinai"],
+    "themes": ["love", "covenant", "messiah", "nations", "blessing"]
+  },
+  "status": "draft"
+}

@@ -1,0 +1,172 @@
+{
+  "book": "malachi",
+  "chapter": 1,
+  "quotes": [
+    {
+      "id": "q1",
+      "from": [2, 0],
+      "to": [2, 19],
+      "text": "“I have loved you,”",
+      "checked": true,
+      "who": "lord"
+    },
+    {
+      "id": "q2",
+      "from": [2, 48],
+      "to": [2, 72],
+      "text": "“How have You loved us?”",
+      "checked": true,
+      "label": "the people"
+    },
+    {
+      "id": "q3",
+      "from": [2, 73],
+      "to": [2, 104],
+      "text": "“Was not Esau Jacob’s brother?”",
+      "checked": true,
+      "who": "lord"
+    },
+    {
+      "id": "q4",
+      "from": [2, 124],
+      "to": [3, 113],
+      "text": "“Yet Jacob I have loved, but Esau I have hated, and I have made his mountains a wasteland and left his inheritance to the desert jackals.”",
+      "checked": true,
+      "who": "lord"
+    },
+    {
+      "id": "q5",
+      "from": [4, 21],
+      "to": [4, 78],
+      "text": "“We have been devastated, but we will rebuild the ruins,”",
+      "checked": true,
+      "label": "Edom"
+    },
+    {
+      "id": "q6",
+      "from": [4, 116],
+      "to": [5, 122],
+      "text": "“They may build, but I will demolish. They will be called the Land of Wickedness, and a people with whom the LORD is indignant forever. You will see this with your own eyes, and you yourselves will say, ‘The LORD is great—even beyond the borders of Israel.’”",
+      "checked": true,
+      "who": "lord"
+    },
+    {
+      "id": "q7",
+      "from": [5, 67],
+      "to": [5, 121],
+      "text": "‘The LORD is great—even beyond the borders of Israel.’",
+      "checked": true,
+      "within": "q6",
+      "label": "the people"
+    },
+    {
+      "id": "q8",
+      "from": [6, 0],
+      "to": [6, 141],
+      "text": "“A son honors his father, and a servant his master. But if I am a father, where is My honor? And if I am a master, where is your fear of Me?”",
+      "checked": true,
+      "who": "lord"
+    },
+    {
+      "id": "q9",
+      "from": [6, 201],
+      "to": [8, 207],
+      "text": "“But you ask, ‘How have we despised Your name?’ By presenting defiled food on My altar. But you ask, ‘How have we defiled You?’ By saying that the table of the LORD is contemptible. When you offer blind animals for sacrifice, is it not wrong? And when you present the lame and sick ones, is it not wrong? Try offering them to your governor! Would he be pleased with you or show you favor?”",
+      "checked": true,
+      "who": "lord"
+    },
+    {
+      "id": "q10",
+      "from": [6, 215],
+      "to": [6, 248],
+      "text": "‘How have we despised Your name?’",
+      "checked": true,
+      "within": "q9",
+      "label": "the priests"
+    },
+    {
+      "id": "q11",
+      "from": [7, 53],
+      "to": [7, 79],
+      "text": "‘How have we defiled You?’",
+      "checked": true,
+      "within": "q9",
+      "label": "the priests"
+    },
+    {
+      "id": "q12",
+      "from": [9, 0],
+      "to": [9, 112],
+      "text": "“But ask now for God’s favor. Will He be gracious? Since this has come from your hands, will He show you favor?”",
+      "checked": true,
+      "who": "lord"
+    },
+    {
+      "id": "q13",
+      "from": [10, 0],
+      "to": [10, 139],
+      "text": "“Oh, that one of you would shut the temple doors, so that you would no longer kindle useless fires on My altar! I take no pleasure in you,”",
+      "checked": true,
+      "who": "lord"
+    },
+    {
+      "id": "q14",
+      "from": [10, 164],
+      "to": [11, 210],
+      "text": "“and I will accept no offering from your hands. For My name will be great among the nations, from where the sun rises to where it sets. In every place, incense and pure offerings will be presented in My name, because My name will be great among the nations,”",
+      "checked": true,
+      "who": "lord"
+    },
+    {
+      "id": "q15",
+      "from": [12, 0],
+      "to": [13, 70],
+      "text": "“But you profane it when you say, ‘The table of the Lord is defiled, and as for its fruit, its food is contemptible.’ You also say: ‘Oh, what a nuisance!’ And you turn up your nose at it,”",
+      "checked": true,
+      "who": "lord"
+    },
+    {
+      "id": "q16",
+      "from": [12, 34],
+      "to": [12, 117],
+      "text": "‘The table of the Lord is defiled, and as for its fruit, its food is contemptible.’",
+      "checked": true,
+      "within": "q15",
+      "label": "the priests"
+    },
+    {
+      "id": "q17",
+      "from": [13, 14],
+      "to": [13, 36],
+      "text": "‘Oh, what a nuisance!’",
+      "checked": true,
+      "within": "q15",
+      "label": "the priests"
+    },
+    {
+      "id": "q18",
+      "from": [13, 95],
+      "to": [13, 187],
+      "text": "“You bring offerings that are stolen, lame, or sick! Should I accept these from your hands?”",
+      "checked": true,
+      "who": "lord"
+    },
+    {
+      "id": "q19",
+      "from": [14, 0],
+      "to": [14, 159],
+      "text": "“But cursed is the deceiver who has an acceptable male in his flock and vows to give it, but sacrifices a defective animal to the Lord. For I am a great King,”",
+      "checked": true,
+      "who": "lord"
+    },
+    {
+      "id": "q20",
+      "from": [14, 184],
+      "to": [14, 231],
+      "text": "“and My name is to be feared among the nations.",
+      "checked": true,
+      "who": "lord",
+      "open": true
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "id": "elijah-before-the-day-quiz",
+  "idea": "elijah-before-the-day",
+  "book": "malachi",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What did some people say about serving God?",
+      "choices": [
+        "It is useless",
+        "It is a joy",
+        "It is for priests only",
+        "It is too costly"
+      ],
+      "answer": 0,
+      "explanation": "It is futile to serve God.",
+      "ref": "Mal 3:14",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What was written before the LORD about those who feared him?",
+      "choices": [
+        "A letter to the king",
+        "A scroll of remembrance",
+        "A list of tithes",
+        "A song of praise"
+      ],
+      "answer": 1,
+      "explanation": "a scroll of remembrance was written before Him",
+      "ref": "Mal 3:16",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "What will rise with healing in its wings?",
+      "choices": [
+        "The morning star",
+        "The sun of righteousness",
+        "The cloud of glory",
+        "The dove of peace"
+      ],
+      "answer": 1,
+      "explanation": "the sun of righteousness will rise with healing in its wings",
+      "ref": "Mal 4:2",
+      "page": 3
+    },
+    {
+      "id": "q4",
+      "prompt": "Whom will God send before the great Day of the LORD?",
+      "choices": ["Moses", "Elijah the prophet", "Enoch", "Ezra the scribe"],
+      "answer": 1,
+      "explanation": "I will send you Elijah the prophet",
+      "ref": "Mal 4:5",
+      "page": 4
+    }
+  ],
+  "status": "draft"
+}

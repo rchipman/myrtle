@@ -1,0 +1,59 @@
+{
+  "id": "where-is-my-honor-quiz",
+  "idea": "where-is-my-honor",
+  "book": "malachi",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Who honors his father, according to God?",
+      "choices": ["A son", "A king", "A priest", "A stranger"],
+      "answer": 0,
+      "explanation": "A son honors his father, and a servant his master.",
+      "ref": "Mal 1:6",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "Whom does God tell the priests to try offering lame animals to?",
+      "choices": [
+        "Their governor",
+        "Their neighbors",
+        "The king of Edom",
+        "The Levites"
+      ],
+      "answer": 0,
+      "explanation": "Try offering them to your governor!",
+      "ref": "Mal 1:8",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "Where will God's name be great?",
+      "choices": [
+        "Only in Jerusalem",
+        "Among the nations, from sunrise to sunset",
+        "In Babylon",
+        "On Mount Sinai"
+      ],
+      "answer": 1,
+      "explanation": "For My name will be great among the nations, from where the sun rises to where it sets.",
+      "ref": "Mal 1:11",
+      "page": 3
+    },
+    {
+      "id": "q4",
+      "prompt": "What does Malachi call a priest?",
+      "choices": [
+        "A judge of Israel",
+        "The messenger of the LORD of Hosts",
+        "A king's servant",
+        "A watchman"
+      ],
+      "answer": 1,
+      "explanation": "he is the messenger of the LORD of Hosts",
+      "ref": "Mal 2:7",
+      "page": 4
+    }
+  ],
+  "status": "draft"
+}

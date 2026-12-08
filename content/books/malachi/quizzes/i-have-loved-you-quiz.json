@@ -1,0 +1,59 @@
+{
+  "id": "i-have-loved-you-quiz",
+  "idea": "i-have-loved-you",
+  "book": "malachi",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "How did the people answer when God said, \"I have loved you\"?",
+      "choices": [
+        "They thanked him",
+        "They asked how he had loved them",
+        "They stayed silent",
+        "They offered a sacrifice"
+      ],
+      "answer": 1,
+      "explanation": "How have You loved us?",
+      "ref": "Mal 1:2",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "Which brother does God say he loved?",
+      "choices": ["Esau", "Jacob", "Joseph", "Ishmael"],
+      "answer": 1,
+      "explanation": "Yet Jacob I have loved, but Esau I have hated",
+      "ref": "Mal 1:2-3",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "What did God say about Edom's plans to rebuild?",
+      "choices": [
+        "He would help them",
+        "They may build, but he would demolish",
+        "They must ask Persia",
+        "They would rebuild in a day"
+      ],
+      "answer": 1,
+      "explanation": "They may build, but I will demolish.",
+      "ref": "Mal 1:4",
+      "page": 3
+    },
+    {
+      "id": "q4",
+      "prompt": "What would Israel say when they saw it?",
+      "choices": [
+        "Edom is strong",
+        "The LORD is great, even beyond Israel's borders",
+        "Let us return to Egypt",
+        "The temple is finished"
+      ],
+      "answer": 1,
+      "explanation": "The LORD is great",
+      "ref": "Mal 1:5",
+      "page": 4
+    }
+  ],
+  "status": "draft"
+}
