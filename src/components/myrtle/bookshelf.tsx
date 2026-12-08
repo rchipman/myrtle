@@ -14,7 +14,7 @@
  */
 import Link from "next/link";
 import { useRouter } from "next/navigation";
-import { ArrowRight, ChevronLeft, ChevronRight } from "lucide-react";
+import { ChevronLeft, ChevronRight } from "lucide-react";
 import {
   useCallback,
   useEffect,
@@ -22,7 +22,6 @@ import {
   useRef,
   useState,
   type CSSProperties,
-  type ReactNode,
 } from "react";
 import { createPortal } from "react-dom";
 import type { ShelfBook, ShelfGroup } from "@/lib/content/shelf";
@@ -32,6 +31,7 @@ import { chaptersRead } from "@/lib/progress/rules";
 import { bibleHref } from "@/lib/bible/bible-href";
 import { BOOKS } from "@/lib/bible/books";
 import { cn } from "@/lib/cn";
+import { Jump, Meter, pickUp } from "./book-progress";
 
 const TONES = ["spine-tone-0", "spine-tone-1", "spine-tone-2"];
 
@@ -446,49 +446,5 @@ function SpineFacts({
       )}
     </div>,
     document.body,
-  );
-}
-
-function Meter({ label, n, of }: { label: string; n: number; of: number }) {
-  return (
-    <div>
-      <p className="flex justify-between text-ink-muted">
-        {label}
-        <span className="text-ink tabular-nums">
-          {n} of {of}
-        </span>
-      </p>
-      <span
-        aria-hidden
-        className="mt-1 block h-1 rounded-full bg-surface-sunken"
-      >
-        <span
-          className="block h-full rounded-full bg-ink"
-          style={{ width: `${of ? Math.round((n / of) * 100) : 0}%` }}
-        />
-      </span>
-    </div>
-  );
-}
-
-function pickUp<T>(
-  list: readonly T[],
-  isRead: (x: T) => boolean,
-): T | undefined {
-  const last = list.findLastIndex(isRead);
-  return (
-    list.slice(last + 1).find((x) => !isRead(x)) ?? list.find((x) => !isRead(x))
-  );
-}
-
-function Jump({ href, children }: { href: string; children: ReactNode }) {
-  return (
-    <Link
-      href={href}
-      className="-mx-2 flex min-h-9 items-center gap-2 rounded-md px-2 text-ink hover:bg-surface-sunken focus-visible:outline-2 focus-visible:outline-focus"
-    >
-      <span className="min-w-0 flex-1 truncate">{children}</span>
-      <ArrowRight aria-hidden className="size-4 shrink-0 text-ink-muted" />
-    </Link>
   );
 }

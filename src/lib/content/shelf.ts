@@ -254,3 +254,59 @@ function cast(
   }
   return [...seen.values()].sort((a, b) => b.count - a.count);
 }
+
+/** A theme or person that runs through several books, for the Read page. */
+export type Thread = {
+  /** The glossary anchor: "theme-covenant", "person-abraham". */
+  key: string;
+  name: string;
+  summary: string;
+  portrait?: string;
+  /** The written books it runs through, in Bible order. */
+  books: Array<{ id: string; name: string }>;
+};
+
+/**
+ * The themes and people that run through the most written books (then the
+ * most ideas), up to `n` of each. A person counts in a book only if the book
+ * itself has them (appearsIn), as in the book's cast.
+ */
+export function threads(n = 8): { themes: Thread[]; people: Thread[] } {
+  const order = new Map(BOOKS.map((b, i) => [b.osis, i]));
+  const books = visibleBooks().sort(
+    (a, b) => (order.get(a.osis) ?? 0) - (order.get(b.osis) ?? 0),
+  );
+  const tally = new Map<string, { books: Map<string, string>; n: number }>();
+  const add = (key: string, b: Book, by = 1) => {
+    const t = tally.get(key) ?? { books: new Map(), n: 0 };
+    t.books.set(b.id, BOOK_BY_OSIS.get(b.osis)?.name ?? b.title);
+    t.n += by;
+    tally.set(key, t);
+  };
+  for (const b of books) {
+    const ideas = visibleIdeas(b.id);
+    for (const id of [...b.tags.themes, ...ideas.flatMap((i) => i.tags.themes)])
+      add(`theme-${id}`, b);
+    for (const p of cast(ideas, "person", appearsIn(b)))
+      add(`person-${p.id}`, b, p.count);
+  }
+  const entities = new Map(
+    getContent().entities.map((e) => [`${e.kind}-${e.id}`, e]),
+  );
+  const top = (kind: "theme" | "person") =>
+    [...tally]
+      .filter(([key]) => key.startsWith(`${kind}-`) && entities.has(key))
+      .sort((x, y) => y[1].books.size - x[1].books.size || y[1].n - x[1].n)
+      .slice(0, n)
+      .map(([key, t]): Thread => {
+        const e = entities.get(key)!;
+        return {
+          key,
+          name: e.name,
+          summary: e.summary,
+          portrait: kind === "person" ? portraitOf(e.portrait) : undefined,
+          books: [...t.books].map(([id, name]) => ({ id, name })),
+        };
+      });
+  return { themes: top("theme"), people: top("person") };
+}
