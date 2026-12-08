@@ -1,0 +1,47 @@
+{
+  "id": "nehemiah-chapter-11",
+  "book": "nehemiah",
+  "chapter": 11,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "How did the people choose who would move into Jerusalem?",
+      "choices": [
+        "The king chose them",
+        "Only priests were allowed to live there",
+        "They cast lots to bring one out of ten",
+        "Nehemiah picked the strongest men"
+      ],
+      "answer": 2,
+      "explanation": "the rest of the people cast lots to bring one out of ten to live in the holy city of Jerusalem",
+      "ref": "Neh 11:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "How did the people treat the men who offered to live in Jerusalem?",
+      "choices": [
+        "They blessed them",
+        "They mocked them",
+        "They paid them in silver",
+        "They made them priests"
+      ],
+      "answer": 0,
+      "explanation": "And the people blessed all the men who volunteered to live in Jerusalem.",
+      "ref": "Neh 11:2"
+    },
+    {
+      "id": "q3",
+      "prompt": "Where did the temple servants live?",
+      "choices": [
+        "By the Fish Gate",
+        "In Bethel",
+        "In the temple courts",
+        "On the hill of Ophel"
+      ],
+      "answer": 3,
+      "explanation": "The temple servants lived on the hill of Ophel",
+      "ref": "Neh 11:21"
+    }
+  ],
+  "status": "draft"
+}

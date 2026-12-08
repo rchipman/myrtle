@@ -1,0 +1,64 @@
+{
+  "id": "the-wall-is-broken-down-quiz",
+  "idea": "the-wall-is-broken-down",
+  "book": "nehemiah",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What news did Hanani bring about Jerusalem?",
+      "choices": [
+        "The temple had been finished",
+        "The wall was broken down and the gates burned",
+        "The king had sent soldiers",
+        "The people had all left the city"
+      ],
+      "answer": 1,
+      "explanation": "The wall of Jerusalem is broken down, and its gates have been burned with fire.",
+      "ref": "Neh 1:3",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What did Nehemiah do when he heard the news?",
+      "choices": [
+        "He set out for Jerusalem at once",
+        "He wrote to the governor of Judah",
+        "He sat down and wept",
+        "He asked the queen for help"
+      ],
+      "answer": 2,
+      "explanation": "When I heard these words, I sat down and wept.",
+      "ref": "Neh 1:4",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "Whose sins did Nehemiah confess in his prayer?",
+      "choices": [
+        "Only the sins of the Persians",
+        "Only the sins of the kings of Judah",
+        "The people's, and his own family's",
+        "He did not confess any sins"
+      ],
+      "answer": 2,
+      "explanation": "Both I and my father’s house have sinned.",
+      "ref": "Neh 1:6",
+      "page": 2
+    },
+    {
+      "id": "q4",
+      "prompt": "What was Nehemiah's job in Susa?",
+      "choices": [
+        "Cupbearer to the king",
+        "Captain of the guard",
+        "Keeper of the king's forest",
+        "Royal scribe"
+      ],
+      "answer": 0,
+      "explanation": "I was the cupbearer to the king",
+      "ref": "Neh 1:11",
+      "page": 4
+    }
+  ],
+  "status": "draft"
+}

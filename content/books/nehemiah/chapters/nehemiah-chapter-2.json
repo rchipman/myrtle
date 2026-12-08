@@ -1,0 +1,47 @@
+{
+  "id": "nehemiah-chapter-2",
+  "book": "nehemiah",
+  "chapter": 2,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Why did the king ask Nehemiah what was wrong?",
+      "choices": [
+        "He had spilled the wine",
+        "His face was sad, though he was not ill",
+        "He came late to serve",
+        "He was wearing sackcloth"
+      ],
+      "answer": 1,
+      "explanation": "Why is your face sad, though you are not ill?",
+      "ref": "Neh 2:2"
+    },
+    {
+      "id": "q2",
+      "prompt": "Who was to give Nehemiah timber for the gates and the wall?",
+      "choices": [
+        "Asaph, keeper of the king's forest",
+        "Sanballat the Horonite",
+        "Ezra the scribe",
+        "The governor of Samaria"
+      ],
+      "answer": 0,
+      "explanation": "And may I have a letter to Asaph, keeper of the king’s forest",
+      "ref": "Neh 2:8"
+    },
+    {
+      "id": "q3",
+      "prompt": "How did Nehemiah first look over the broken walls?",
+      "choices": [
+        "With all the officials in daylight",
+        "From a boat on the river",
+        "At night, with a few men",
+        "He sent Hanani to do it"
+      ],
+      "answer": 2,
+      "explanation": "I set out at night with a few men.",
+      "ref": "Neh 2:12"
+    }
+  ],
+  "status": "draft"
+}

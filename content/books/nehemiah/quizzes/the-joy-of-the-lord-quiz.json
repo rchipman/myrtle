@@ -1,0 +1,64 @@
+{
+  "id": "the-joy-of-the-lord-quiz",
+  "idea": "the-joy-of-the-lord",
+  "book": "nehemiah",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "How long did Ezra read from the Law that first day?",
+      "choices": [
+        "One hour",
+        "From daybreak until noon",
+        "All night",
+        "Seven days without stopping"
+      ],
+      "answer": 1,
+      "explanation": "from daybreak until noon",
+      "ref": "Neh 8:3",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What did the Levites do as the Law was read?",
+      "choices": [
+        "Played trumpets",
+        "Guarded the gates",
+        "Explained it so people could understand",
+        "Wrote it on the wall"
+      ],
+      "answer": 2,
+      "explanation": "explaining it and giving insight, so that the people could understand what was being read",
+      "ref": "Neh 8:8",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "What did Nehemiah say was the people's strength?",
+      "choices": [
+        "The new wall",
+        "The joy of the LORD",
+        "The king's letters",
+        "Their many soldiers"
+      ],
+      "answer": 1,
+      "explanation": "for the joy of the LORD is your strength",
+      "ref": "Neh 8:10",
+      "page": 3
+    },
+    {
+      "id": "q4",
+      "prompt": "Where did the people build their booths?",
+      "choices": [
+        "Only in the wilderness",
+        "On rooftops and in courtyards",
+        "Inside the king's palace",
+        "On the Mount of Olives only"
+      ],
+      "answer": 1,
+      "explanation": "made booths on their own rooftops, in their courtyards",
+      "ref": "Neh 8:16",
+      "page": 4
+    }
+  ],
+  "status": "draft"
+}

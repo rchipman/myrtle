@@ -1,0 +1,42 @@
+{
+  "id": "nehemiah-chapter-12",
+  "book": "nehemiah",
+  "chapter": 12,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "How many great thanksgiving choirs did Nehemiah appoint for the dedication?",
+      "choices": ["One", "Two", "Three", "Twelve"],
+      "answer": 1,
+      "explanation": "I appointed two great thanksgiving choirs",
+      "ref": "Neh 12:31"
+    },
+    {
+      "id": "q2",
+      "prompt": "Where did the choirs march?",
+      "choices": [
+        "Along the top of the wall",
+        "Around the temple courts",
+        "Down the Kidron Valley",
+        "Out to the plain of Ono"
+      ],
+      "answer": 0,
+      "explanation": "One was to proceed along the top of the wall to the right",
+      "ref": "Neh 12:31"
+    },
+    {
+      "id": "q3",
+      "prompt": "What happened to the sound of the celebration?",
+      "choices": [
+        "It was drowned out by rain",
+        "It was kept quiet for fear of enemies",
+        "The joy of Jerusalem was heard from afar",
+        "Only the priests were allowed to sing"
+      ],
+      "answer": 2,
+      "explanation": "so that the joy of Jerusalem was heard from afar",
+      "ref": "Neh 12:43"
+    }
+  ],
+  "status": "draft"
+}

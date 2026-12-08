@@ -1,0 +1,145 @@
+{
+  "id": "nehemiah",
+  "osis": "Neh",
+  "title": "Nehemiah",
+  "genre": "history",
+  "bigIdea": "Nehemiah, a servant of the king of Persia, prays and goes home to Jerusalem. He leads the people to rebuild the city wall in 52 days, then to live by God's Law.",
+  "context": {
+    "author": {
+      "text": "Much of the book is Nehemiah speaking as I, so it is often called the Nehemiah memoir. Chapters 8 to 10, about Ezra and the people, are told in the third person, and lists fill much of chapters 7, 10, 11 and 12. Jewish tradition counted Ezra and Nehemiah as one book, and modern scholars debate how much of the memoir Nehemiah wrote himself.",
+      "certainty": "debated",
+      "refs": ["Neh 1:1", "Neh 2:11-12", "Neh 8:1-2"],
+      "sources": [
+        "wikipedia-book-of-nehemiah",
+        "ezra-rec-wikipedia-ezra-nehemiah",
+        "wikipedia-nehemiah"
+      ],
+      "positions": [
+        {
+          "label": "Nehemiah's own account",
+          "text": "Many scholars think a real memoir by Nehemiah lies under chapters 1 to 7 and 11 to 13, edited later and joined to Ezra's story. Scholars such as Rainer Kessler treat it as a broadly reliable account of what happened.",
+          "sources": ["ezra-rec-wikipedia-ezra-nehemiah", "wikipedia-nehemiah"]
+        },
+        {
+          "label": "Reworked over time",
+          "text": "Jacob Wright argues that the first memoir told only how the walls were built, and later writers added layers that made Nehemiah a reforming governor. A few scholars go further and read the memoir as a literary creation.",
+          "sources": ["ezra-rec-wikipedia-ezra-nehemiah", "wikipedia-nehemiah"]
+        },
+        {
+          "label": "A rabbinic story",
+          "text": "The Talmud holds that Ezra wrote the book, and one tradition says Nehemiah's name was kept off it because he spoke badly of the governors before him.",
+          "sources": ["talmud-bava-batra-14b-15a", "wikipedia-book-of-nehemiah"]
+        }
+      ]
+    },
+    "setting": {
+      "text": "The book opens in the Persian palace at Susa, where Nehemiah serves the king's wine. Most of it takes place in Jerusalem, a small and poor city in the Persian province of Judah, ringed by hostile neighbors in Samaria, Ammon and Arabia.",
+      "certainty": "scripture",
+      "refs": ["Neh 1:1", "Neh 1:11", "Neh 2:19"]
+    },
+    "date": {
+      "text": "Nehemiah came to Jerusalem in the twentieth year of King Artaxerxes and went back to him in the thirty-second. If the king is Artaxerxes I, as most think, that is about 445 BC and about 433 BC. Letters from Elephantine in Egypt, from about 407 BC, name Sanballat's sons and a high priest Johanan, which fits a Nehemiah in the 400s BC. The finished book may date from about 400 BC or later.",
+      "certainty": "consensus",
+      "refs": ["Neh 2:1", "Neh 5:14", "Neh 13:6"],
+      "sources": [
+        "wikipedia-nehemiah",
+        "wikipedia-book-of-nehemiah",
+        "wikipedia-elephantine-papyri",
+        "ezra-rec-wikipedia-ezra-nehemiah"
+      ]
+    },
+    "manuscripts": {
+      "text": "Ezra and Nehemiah were one book in the Hebrew Bible, split in Latin Bibles from about the 800s and in printed Hebrew Bibles from 1516 or 1517. No sure copy of Nehemiah has been found among the Dead Sea Scrolls. A small fragment of Nehemiah 3 announced in 2012 is unprovenanced, and some scholars think it is a forgery. Greek copies survive in Codex Vaticanus from the 300s, and the Hebrew in the Leningrad Codex of 1008.",
+      "certainty": "consensus",
+      "sources": [
+        "wikipedia-book-of-nehemiah",
+        "bar-nehemiah-fragment-2012",
+        "tigchelaar-gleanings-review",
+        "wikipedia-nehemiah",
+        "wikipedia-leningrad-codex",
+        "wikipedia-codex-vaticanus"
+      ]
+    }
+  },
+  "storyPlace": "return",
+  "readingMinutes": 45,
+  "arcs": [
+    {
+      "id": "news-from-jerusalem",
+      "title": "News from Jerusalem",
+      "range": "Neh 1-2",
+      "summary": "In the palace at Susa, Nehemiah hears that Jerusalem's wall is broken down, and he weeps and prays. The king lets him go, and he rides round the ruins by night before calling the people to build.",
+      "era": "return"
+    },
+    {
+      "id": "the-wall-rises",
+      "title": "The wall rises",
+      "range": "Neh 3-7",
+      "summary": "Family by family the people rebuild the wall, with weapons close at hand as their neighbors mock and threaten. Nehemiah also stops the rich from crushing the poor, and the wall is finished in 52 days.",
+      "era": "return"
+    },
+    {
+      "id": "the-law-read-aloud",
+      "title": "The Law read aloud",
+      "range": "Neh 8-10",
+      "summary": "Ezra reads the Law to the gathered people, who weep and then feast and keep the Festival of Booths. They confess their history in a long prayer and sign a covenant to keep God's Law.",
+      "era": "return"
+    },
+    {
+      "id": "the-city-filled",
+      "title": "The city filled and dedicated",
+      "range": "Neh 11-12",
+      "summary": "One family in ten moves into Jerusalem by lot. Then two great choirs march round the top of the new wall, and the joy of Jerusalem is heard far away.",
+      "era": "return"
+    },
+    {
+      "id": "nehemiahs-return",
+      "title": "Nehemiah comes back",
+      "range": "Neh 13",
+      "summary": "After years away, Nehemiah returns to find old problems back: an enemy living in the temple, the Levites unpaid, the Sabbath ignored and mixed marriages. He sets them right and asks God to remember him.",
+      "era": "return"
+    }
+  ],
+  "tags": {
+    "passages": [
+      "Neh 1:1-11",
+      "Neh 2:1-8",
+      "Neh 2:11-20",
+      "Neh 4:15-23",
+      "Neh 5:1-13",
+      "Neh 6:15-16",
+      "Neh 8:1-12",
+      "Neh 9:5-38",
+      "Neh 12:27-43",
+      "Neh 13:4-31"
+    ],
+    "people": [
+      "nehemiah",
+      "artaxerxes",
+      "ezra",
+      "sanballat",
+      "tobiah",
+      "geshem",
+      "hanani-neh-1-2",
+      "eliashib-neh-3-1"
+    ],
+    "places": [
+      "susa",
+      "persia",
+      "jerusalem",
+      "jerusalem-temple",
+      "samaria",
+      "ammon",
+      "ono"
+    ],
+    "themes": [
+      "providence",
+      "law",
+      "covenant",
+      "hope",
+      "nations",
+      "forgiveness"
+    ]
+  },
+  "status": "draft"
+}

@@ -1,0 +1,59 @@
+{
+  "id": "fifty-two-days-quiz",
+  "idea": "fifty-two-days",
+  "book": "nehemiah",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Where did Sanballat and Geshem want Nehemiah to meet them?",
+      "choices": [
+        "In Samaria",
+        "On the plain of Ono",
+        "At the Jordan River",
+        "In the temple"
+      ],
+      "answer": 1,
+      "explanation": "in one of the villages on the plain of Ono",
+      "ref": "Neh 6:2",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What was unusual about Sanballat's fifth message?",
+      "choices": [
+        "It was written in Persian",
+        "It came with soldiers",
+        "It was an unsealed letter",
+        "It was sent to the king"
+      ],
+      "answer": 2,
+      "explanation": "an unsealed letter",
+      "ref": "Neh 6:5",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "Who had hired Shemaiah to frighten Nehemiah?",
+      "choices": [
+        "Tobiah and Sanballat",
+        "The king of Persia",
+        "The nobles of Tekoa",
+        "Geshem alone"
+      ],
+      "answer": 0,
+      "explanation": "because Tobiah and Sanballat had hired him",
+      "ref": "Neh 6:12",
+      "page": 3
+    },
+    {
+      "id": "q4",
+      "prompt": "How long did it take to finish the wall?",
+      "choices": ["Seven days", "Forty days", "Fifty-two days", "Two years"],
+      "answer": 2,
+      "explanation": "So the wall was completed in fifty-two days",
+      "ref": "Neh 6:15",
+      "page": 4
+    }
+  ],
+  "status": "draft"
+}

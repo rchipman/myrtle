@@ -1,0 +1,88 @@
+{
+  "cues": [
+    {
+      "at": "1-2",
+      "to": "event:mocking-in-samaria"
+    },
+    {
+      "at": "3",
+      "to": "name:tobiah"
+    },
+    {
+      "at": "4-6",
+      "to": "god"
+    },
+    {
+      "at": "7-9",
+      "to": "name:ashdod"
+    },
+    {
+      "at": "10-14",
+      "to": "idea:a-sword-at-their-side"
+    },
+    {
+      "at": "15-20",
+      "to": "event:the-builders-stand-guard"
+    },
+    {
+      "at": "21-23",
+      "to": "thing",
+      "title": "Work by day, guard by night",
+      "text": "Workers from nearby towns now slept inside the walls instead of going home. That gave the city more guards at night and kept the builders close for work at dawn."
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-6",
+      "title": "Mocked by enemies",
+      "place": "jerusalem",
+      "cast": ["nehemiah"],
+      "notes": [
+        {
+          "at": "2",
+          "text": "The stones of the old wall had been burned, and limestone cracks and crumbles in a fire. Sanballat's jab had some truth in it."
+        },
+        {
+          "at": "4",
+          "text": "Nehemiah breaks off his story to pray, as he does many times in the book. Prayers like this leave the payback to God."
+        }
+      ]
+    },
+    {
+      "at": "7-14",
+      "title": "Plots and fears",
+      "place": "jerusalem",
+      "cast": ["nehemiah"],
+      "notes": [
+        {
+          "at": "7",
+          "text": "The enemies stood on every side: Samaria to the north, Ammon to the east, the Arabs to the south and Ashdod to the west."
+        },
+        {
+          "at": "10",
+          "text": "Verse 10 is a short poem in Hebrew, perhaps a work song the tired laborers sang."
+        },
+        {
+          "at": "12",
+          "text": "Ten times over means again and again. The Jews from nearby towns may have been begging their relatives to come home."
+        }
+      ]
+    },
+    {
+      "at": "15-23",
+      "title": "Armed builders",
+      "place": "jerusalem",
+      "cast": ["nehemiah"],
+      "notes": [
+        {
+          "at": "17",
+          "text": "A man carrying a load on his head or shoulder could keep one hand free for a weapon."
+        },
+        {
+          "at": "23",
+          "text": "The end of this verse is hard to read in Hebrew. The BSB takes it to mean each man kept his weapon even when fetching water."
+        }
+      ]
+    }
+  ]
+}

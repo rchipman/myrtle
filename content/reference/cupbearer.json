@@ -1,0 +1,26 @@
+{
+  "id": "cupbearer",
+  "kind": "role",
+  "placeholder": "man",
+  "term": "cupbearer",
+  "forms": ["cupbearers"],
+  "summary": "A royal officer who poured and served the king's wine. He had to be trusted completely, so he was often a close adviser too.",
+  "body": [
+    "Nehemiah was cupbearer to King Artaxerxes of Persia (Nehemiah 1:11). He handed the king his wine, and the king noticed his sad face (Nehemiah 2:1-2). Joseph met Pharaoh's chief cupbearer in prison (Genesis 40).",
+    "Kings feared poison, so a cupbearer had to be someone the king fully trusted, and some tasted the wine first. Because he was near the king every day, he could gain real influence. Today the nearest thing might be a trusted personal aide."
+  ],
+  "refs": ["Neh 1:11", "Neh 2:1-2", "Gen 40:1-2"],
+  "claims": [
+    {
+      "text": "Nehemiah was cupbearer to the king, and he took up the wine and gave it to him.",
+      "certainty": "scripture",
+      "refs": ["Neh 1:11", "Neh 2:1"]
+    },
+    {
+      "text": "A cupbearer served drinks at a royal table, had to be trustworthy because of the fear of poison, and often held a high and influential rank.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-cupbearer"]
+    }
+  ],
+  "status": "draft"
+}

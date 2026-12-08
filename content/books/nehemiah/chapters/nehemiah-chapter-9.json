@@ -1,0 +1,47 @@
+{
+  "id": "nehemiah-chapter-9",
+  "book": "nehemiah",
+  "chapter": 9,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "How did the Israelites gather on the twenty-fourth day of the month?",
+      "choices": [
+        "Singing with harps and lyres",
+        "Carrying palm branches",
+        "Fasting and wearing sackcloth, with dust on their heads",
+        "Bringing gold for the temple"
+      ],
+      "answer": 2,
+      "explanation": "fasting and wearing sackcloth, with dust on their heads",
+      "ref": "Neh 9:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "What does the prayer say about Israel's clothes in the forty years in the wilderness?",
+      "choices": [
+        "They did not wear out",
+        "They turned white",
+        "They were taken by enemies",
+        "They had to be made from goat hair"
+      ],
+      "answer": 0,
+      "explanation": "Their clothes did not wear out and their feet did not swell.",
+      "ref": "Neh 9:21"
+    },
+    {
+      "id": "q3",
+      "prompt": "What did the people do at the end of their prayer?",
+      "choices": [
+        "Went back to Babylon",
+        "Made a binding agreement in writing",
+        "Built a new altar",
+        "Chose a king"
+      ],
+      "answer": 1,
+      "explanation": "we make a binding agreement, putting it in writing",
+      "ref": "Neh 9:38"
+    }
+  ],
+  "status": "draft"
+}

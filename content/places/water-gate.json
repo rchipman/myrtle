@@ -1,0 +1,39 @@
+{
+  "kind": "place",
+  "id": "water-gate",
+  "name": "The Water Gate",
+  "say": {
+    "respell": "WAW-ter gayt"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "שַׁעַר הַמַּיִם",
+    "translit": "Shaʿar ha-Mayim",
+    "meaning": "gate of the waters"
+  },
+  "placeholder": "place-israel",
+  "summary": "A gate on the east side of Jerusalem, near the hill of Ophel. In the open square before it, Ezra read the Law to all the people from a high wooden platform.",
+  "claims": [
+    {
+      "text": "The Water Gate stood on the east, near Ophel, where the temple servants lived.",
+      "certainty": "scripture",
+      "refs": ["Neh 3:26"]
+    },
+    {
+      "text": "All the people gathered in the square before the Water Gate to hear Ezra read the Book of the Law of Moses.",
+      "certainty": "scripture",
+      "refs": ["Neh 8:1-3"]
+    },
+    {
+      "text": "The first choir at the wall's dedication finished its march at the Water Gate on the east.",
+      "certainty": "scripture",
+      "refs": ["Neh 12:37"]
+    }
+  ],
+  "tags": {
+    "passages": ["Neh 3:26", "Neh 8:1-3", "Neh 12:37"],
+    "people": ["ezra", "nehemiah"],
+    "places": ["jerusalem"]
+  },
+  "status": "draft"
+}

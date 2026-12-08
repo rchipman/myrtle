@@ -1,0 +1,111 @@
+{
+  "id": "the-joy-of-the-lord",
+  "book": "nehemiah",
+  "arc": "the-law-read-aloud",
+  "order": 7,
+  "title": "The joy of the Lord is your strength",
+  "body": [
+    "In the seventh month the people gathered in the square before the Water Gate and asked Ezra the scribe to bring out the Book of the Law of Moses. Men, women and all who could understand came to listen. Ezra stood on a high wooden platform and read aloud from daybreak until noon.",
+    "When Ezra opened the book, all the people stood. He blessed the LORD, and they lifted their hands and answered, “Amen, Amen!” Then Levites helped the crowd, explaining the Law and giving its sense, so the people could understand what was read. Some think this meant putting the Hebrew into Aramaic, the common language of the empire.",
+    "As they heard the Law, the people wept. But Nehemiah, Ezra and the Levites told them the day was holy, not a day for mourning. “Go and eat what is rich, drink what is sweet,” Nehemiah said, and share with those who have nothing. “Do not grieve, for the joy of the LORD is your strength.”",
+    "The next day the leaders studied the Law and found the command to live in booths during the feast of the seventh month. The people cut branches of olive, myrtle and palm and built booths on rooftops and in courtyards. Not since Joshua's day had Israel celebrated like this, and there was great rejoicing."
+  ],
+  "heads": ["So they could understand", "Do not grieve", "Living in booths"],
+  "verses": ["Neh 8:1-3", "Neh 8:5-8", "Neh 8:9-12", "Neh 8:14-17"],
+  "deeper": [
+    "Ezra appears in the book of Nehemiah for the first time here, and the story switches from Nehemiah's “I” to “they.” Many scholars think chapters 8 to 10 first belonged to the story of Ezra and were placed here by an editor. Others read the order as deliberate: first the wall is rebuilt, then the people.",
+    "Ezra and Nehemiah appear together only here and at the wall's dedication in chapter 12. Scholars disagree about whether the two men were really in Jerusalem at the same time. The views are set out below.",
+    "The Festival of Booths, or Sukkot, remembers Israel living in tents in the wilderness. Jewish families still build booths, called sukkot, each autumn."
+  ],
+  "quotes": [
+    {
+      "ref": "Neh 8:3",
+      "translation": "BSB",
+      "text": "So Ezra read it aloud from daybreak until noon as he faced the square before the Water Gate, in front of the men and women and those who could understand. And all the people listened attentively to the Book of the Law."
+    },
+    {
+      "ref": "Neh 8:8",
+      "translation": "BSB",
+      "text": "So they read from the Book of the Law of God, explaining it and giving insight, so that the people could understand what was being read."
+    },
+    {
+      "ref": "Neh 8:10",
+      "translation": "BSB",
+      "text": "Then Nehemiah told them, “Go and eat what is rich, drink what is sweet, and send out portions to those who have nothing prepared, since today is holy to our Lord. Do not grieve, for the joy of the LORD is your strength.”"
+    }
+  ],
+  "whereToRead": ["Neh 8:1-18", "Lev 23:39-43", "Deut 31:9-13"],
+  "claims": [
+    {
+      "text": "Ezra read the Book of the Law from daybreak until noon in the square before the Water Gate.",
+      "certainty": "scripture",
+      "refs": ["Neh 8:1-3"]
+    },
+    {
+      "text": "The Levites explained the Law so the people could understand what was read.",
+      "certainty": "scripture",
+      "refs": ["Neh 8:7-8"]
+    },
+    {
+      "text": "Nehemiah told the weeping people that the day was holy and that the joy of the LORD was their strength.",
+      "certainty": "scripture",
+      "refs": ["Neh 8:9-10"]
+    },
+    {
+      "text": "The people made booths and kept the feast as they had not since the days of Joshua son of Nun.",
+      "certainty": "scripture",
+      "refs": ["Neh 8:16-17"]
+    },
+    {
+      "text": "Chapters 8 to 10 break into Nehemiah's first-person memoir and may once have belonged to an account of Ezra.",
+      "certainty": "consensus",
+      "sources": [
+        "wikipedia-book-of-nehemiah",
+        "ezra-rec-wikipedia-ezra-nehemiah"
+      ]
+    },
+    {
+      "text": "Were Ezra and Nehemiah in Jerusalem at the same time?",
+      "certainty": "debated",
+      "sources": [
+        "ezra-rec-wikipedia-ezra-nehemiah",
+        "wikipedia-book-of-nehemiah",
+        "wikipedia-artaxerxes-i"
+      ],
+      "positions": [
+        {
+          "label": "Yes, under Artaxerxes I",
+          "text": "The traditional view, still held by many, puts Ezra's arrival in about 458 BC and Nehemiah's in about 445 BC, so their work overlapped, as Nehemiah 8 and 12 show.",
+          "sources": [
+            "ezra-rec-wikipedia-ezra-nehemiah",
+            "wikipedia-artaxerxes-i"
+          ]
+        },
+        {
+          "label": "Ezra came later",
+          "text": "Others think Ezra came in the seventh year of Artaxerxes II, about 398 BC, after Nehemiah. On this view an editor joined their stories, and the few verses naming both men were added.",
+          "sources": [
+            "ezra-rec-wikipedia-ezra-nehemiah",
+            "wikipedia-book-of-nehemiah"
+          ]
+        },
+        {
+          "label": "An editor's design",
+          "text": "Some scholars set the dating question aside and read Ezra-Nehemiah as one book, shaped to show the city and its people restored together.",
+          "sources": ["ezra-rec-wikipedia-ezra-nehemiah"]
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "passages": ["Neh 8:1-18", "Lev 23:39-43"],
+    "people": ["ezra", "nehemiah", "joshua", "moses"],
+    "places": ["water-gate", "jerusalem"],
+    "themes": ["law", "blessing"]
+  },
+  "card": {
+    "summary": "Ezra reads the Law aloud from dawn to noon, and the people weep. Nehemiah tells them to feast instead: the joy of the LORD is their strength.",
+    "quote": 2
+  },
+  "status": "draft"
+}

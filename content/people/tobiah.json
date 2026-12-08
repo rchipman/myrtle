@@ -1,0 +1,57 @@
+{
+  "kind": "person",
+  "id": "tobiah",
+  "name": "Tobiah",
+  "say": {
+    "respell": "toh-BY-uh"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "טוֹבִיָּה",
+    "translit": "Ṭoviyyah",
+    "meaning": "the LORD is good"
+  },
+  "aliases": ["Tobiah the Ammonite"],
+  "placeholder": "man",
+  "summary": "Tobiah the Ammonite official joined Sanballat against Nehemiah. He had family ties to leading Jews, and while Nehemiah was away he was given a room in the temple.",
+  "claims": [
+    {
+      "text": "Tobiah mocked the wall, saying a fox could break it down, and wrote letters to frighten Nehemiah.",
+      "certainty": "scripture",
+      "refs": ["Neh 4:3", "Neh 6:17-19"]
+    },
+    {
+      "text": "Many nobles of Judah were bound to him by oath, because he and his son had married into Jewish families.",
+      "certainty": "scripture",
+      "refs": ["Neh 6:17-18"]
+    },
+    {
+      "text": "Eliashib the priest gave Tobiah a large storeroom in the temple courts. When Nehemiah came back, he threw out all of Tobiah's things.",
+      "certainty": "scripture",
+      "refs": ["Neh 13:4-9"]
+    },
+    {
+      "text": "His name honors the LORD, so he may have been of Jewish descent and served as a Persian official over Ammon. A later wealthy Tobiad family east of the Jordan may descend from him, but the link is uncertain.",
+      "certainty": "debated",
+      "sources": ["wikipedia-tobiah"],
+      "positions": [
+        {
+          "label": "A Jewish official over Ammon",
+          "text": "Some read 'the Ammonite' as his post or home region and think his family was Jewish.",
+          "sources": ["wikipedia-tobiah"]
+        },
+        {
+          "label": "An Ammonite",
+          "text": "Others take 'the Ammonite' simply as his people, which would explain why Nehemiah shut him out under Deuteronomy 23.",
+          "sources": ["wikipedia-tobiah"]
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "passages": ["Neh 2:10", "Neh 4:3", "Neh 6:17-19", "Neh 13:4-9"],
+    "people": ["nehemiah", "sanballat", "eliashib-neh-3-1"],
+    "places": ["ammon", "jerusalem-temple"]
+  },
+  "status": "draft"
+}

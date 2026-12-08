@@ -1,0 +1,42 @@
+{
+  "id": "nehemiah-chapter-6",
+  "book": "nehemiah",
+  "chapter": 6,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Where did Sanballat and Geshem ask Nehemiah to meet them?",
+      "choices": [
+        "In Samaria",
+        "On the plain of Ono",
+        "By the Jordan River",
+        "In Susa"
+      ],
+      "answer": 1,
+      "explanation": "Come, let us meet together in one of the villages on the plain of Ono.",
+      "ref": "Neh 6:2"
+    },
+    {
+      "id": "q2",
+      "prompt": "What did Shemaiah urge Nehemiah to do?",
+      "choices": [
+        "Leave the city by night",
+        "Write to the king",
+        "Attack Sanballat first",
+        "Hide inside the temple and shut the doors"
+      ],
+      "answer": 3,
+      "explanation": "Let us shut the temple doors because they are coming to kill you",
+      "ref": "Neh 6:10"
+    },
+    {
+      "id": "q3",
+      "prompt": "How long did it take to finish the wall?",
+      "choices": ["Seven days", "Forty days", "Fifty-two days", "One year"],
+      "answer": 2,
+      "explanation": "So the wall was completed in fifty-two days, on the twenty-fifth of Elul.",
+      "ref": "Neh 6:15"
+    }
+  ],
+  "status": "draft"
+}

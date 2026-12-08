@@ -1,0 +1,59 @@
+{
+  "id": "nehemiah-comes-back-quiz",
+  "idea": "nehemiah-comes-back",
+  "book": "nehemiah",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Whom had Eliashib given a room in the temple courts?",
+      "choices": ["Sanballat", "Tobiah", "Geshem", "The king's officers"],
+      "answer": 1,
+      "explanation": "providing him a room in the courts of the house of God",
+      "ref": "Neh 13:7",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What did Nehemiah do with Tobiah's things?",
+      "choices": [
+        "Sold them",
+        "Gave them to the poor",
+        "Threw them out of the room",
+        "Sent them to Samaria"
+      ],
+      "answer": 2,
+      "explanation": "threw all of Tobiah’s household goods out of the room",
+      "ref": "Neh 13:8",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "Why had the Levites gone back to their fields?",
+      "choices": [
+        "Their portions had not been given to them",
+        "The temple was closed",
+        "There was a war",
+        "The king called them home"
+      ],
+      "answer": 0,
+      "explanation": "because the portions for the Levites had not been given to them",
+      "ref": "Neh 13:10",
+      "page": 2
+    },
+    {
+      "id": "q4",
+      "prompt": "When did Nehemiah order the gates of Jerusalem shut?",
+      "choices": [
+        "At noon every day",
+        "When enemies came",
+        "As the evening shadows fell before the Sabbath",
+        "Only during feasts"
+      ],
+      "answer": 2,
+      "explanation": "When the evening shadows began to fall on the gates of Jerusalem, just before the Sabbath",
+      "ref": "Neh 13:19",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

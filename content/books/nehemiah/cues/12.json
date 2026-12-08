@@ -1,0 +1,109 @@
+{
+  "cues": [
+    {
+      "at": "1-9",
+      "to": "name:zerubbabel"
+    },
+    {
+      "at": "10-26",
+      "to": "thing",
+      "title": "A line of high priests",
+      "text": "Verses 10 and 11 trace the high priests over six generations, from Jeshua to Jaddua. The list runs past Nehemiah's own day, so it was likely brought up to date later."
+    },
+    {
+      "at": "27-30",
+      "to": "event:the-wall-dedicated"
+    },
+    {
+      "at": "31-37",
+      "to": "event:the-first-choir-goes-right"
+    },
+    {
+      "at": "38-39",
+      "to": "event:the-second-choir-goes-left"
+    },
+    {
+      "at": "40-42",
+      "to": "name:jezrahiah"
+    },
+    {
+      "at": "43",
+      "to": "event:joy-heard-from-afar"
+    },
+    {
+      "at": "44-47",
+      "to": "word:tithe"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-26",
+      "title": "Priests and Levites through the years",
+      "place": "jerusalem",
+      "notes": [
+        {
+          "at": "1",
+          "text": "This Ezra is a priest of Zerubbabel's day, about eighty years before the Ezra of the book named for him."
+        },
+        {
+          "at": "22",
+          "text": "The historian Josephus says a Jaddua was high priest when Alexander the Great came, about 332 BC. Some think it is the same man."
+        },
+        {
+          "at": "24",
+          "text": "Two groups answering each other, one section after the other, is how many psalms were sung."
+        }
+      ]
+    },
+    {
+      "at": "27-30",
+      "title": "Gathering for the dedication",
+      "place": "jerusalem",
+      "notes": [
+        {
+          "at": "27",
+          "text": "Cymbals, harps and lyres were the temple instruments David set apart for the Levites (1 Chronicles 15:16)."
+        },
+        {
+          "at": "30",
+          "text": "Purifying a wall was unusual. It marked the whole city, not only the temple, as set apart for God."
+        }
+      ]
+    },
+    {
+      "at": "31-43",
+      "title": "Two choirs on the wall",
+      "place": "jerusalem",
+      "cast": ["nehemiah", "ezra"],
+      "notes": [
+        {
+          "at": "31",
+          "text": "The wall was wide enough on top for a crowd to walk. Diggers have found parts of a wall in the City of David that some link to Nehemiah."
+        },
+        {
+          "at": "38",
+          "text": "Tobiah had joked that a fox would knock this wall down (4:3). Now a crowd marches on top of it."
+        },
+        {
+          "at": "43",
+          "text": "Women and children are named on purpose. The whole people, not only the priests and leaders, share in the joy."
+        }
+      ]
+    },
+    {
+      "at": "44-47",
+      "title": "Storerooms and portions",
+      "place": "jerusalem",
+      "notes": [
+        {
+          "at": "44",
+          "text": "The people gave gladly because they were pleased with their priests and Levites. Chapter 13 shows this did not last."
+        },
+        {
+          "at": "46",
+          "text": "Asaph led music for David, and twelve psalms bear his name (Psalms 50 and 73 to 83)."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "cues": [
+    {
+      "at": "1",
+      "to": "name:nehemiah"
+    },
+    {
+      "at": "2",
+      "to": "name:hanani-neh-1-2"
+    },
+    {
+      "at": "3-4",
+      "to": "event:news-reaches-susa"
+    },
+    {
+      "at": "5-10",
+      "to": "idea:the-wall-is-broken-down"
+    },
+    {
+      "at": "11",
+      "to": "word:cupbearer"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-4",
+      "title": "Bad news in Susa",
+      "place": "susa",
+      "cast": ["nehemiah", "hanani-neh-1-2"],
+      "notes": [
+        {
+          "at": "1",
+          "text": "The twentieth year is that of King Artaxerxes (2:1), so the news came about 446 BC."
+        },
+        {
+          "at": "1",
+          "text": "Susa was one of the Persian kings' capitals, used mostly in the winter. Its ruins lie in southwest Iran."
+        },
+        {
+          "at": "3",
+          "text": "The Babylonians tore down Jerusalem's walls about 586 BC. The burned gates may be that old damage, or a newer attack (Ezra 4:23)."
+        }
+      ]
+    },
+    {
+      "at": "5-11",
+      "title": "Nehemiah's prayer",
+      "place": "susa",
+      "cast": ["nehemiah"],
+      "notes": [
+        {
+          "at": "8",
+          "text": "Nehemiah blends words of Moses from Deuteronomy, where God warns of scattering and promises to gather His people again (Deuteronomy 30:1-4)."
+        },
+        {
+          "at": "11",
+          "text": "Before God, Nehemiah calls the mighty king of Persia simply this man."
+        }
+      ]
+    }
+  ]
+}

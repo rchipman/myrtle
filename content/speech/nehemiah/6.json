@@ -1,0 +1,73 @@
+{
+  "book": "nehemiah",
+  "chapter": 6,
+  "quotes": [
+    {
+      "id": "q1",
+      "from": [2, 43],
+      "to": [2, 115],
+      "text": "“Come, let us meet together in one of the villages on the plain of Ono.”",
+      "who": "sanballat",
+      "label": "Sanballat and Geshem",
+      "checked": true
+    },
+    {
+      "id": "q2",
+      "from": [3, 38],
+      "to": [3, 146],
+      "text": "“I am doing a great work and cannot come down. Why should the work stop while I leave it to go down to you?”",
+      "who": "nehemiah",
+      "checked": true
+    },
+    {
+      "id": "q3",
+      "from": [6, 11],
+      "to": [7, 190],
+      "text": "“It is reported among the nations—and Geshem agrees—that you and the Jews are plotting to revolt, and this is why you are building the wall. According to these reports, you are to become their king, and you have even appointed prophets in Jerusalem to proclaim on your behalf: ‘There is a king in Judah.’ Soon these rumors will reach the ears of the king. So come, let us confer together.”",
+      "who": "sanballat",
+      "checked": true
+    },
+    {
+      "id": "q4",
+      "from": [7, 78],
+      "to": [7, 105],
+      "text": "‘There is a king in Judah.’",
+      "label": "prophets, in the rumor",
+      "checked": true,
+      "within": "q3",
+      "note": "Sanballat says prophets were proclaiming this; Nehemiah calls the report invented (6:8)."
+    },
+    {
+      "id": "q5",
+      "from": [8, 28],
+      "to": [8, 122],
+      "text": "“There is nothing to these rumors you are spreading; you are inventing them in your own mind.”",
+      "who": "nehemiah",
+      "checked": true
+    },
+    {
+      "id": "q6",
+      "from": [9, 49],
+      "to": [9, 123],
+      "text": "“Their hands will be weakened in the work, and it will never be finished.”",
+      "label": "the enemies",
+      "checked": true
+    },
+    {
+      "id": "q7",
+      "from": [10, 117],
+      "to": [10, 272],
+      "text": "“Let us meet at the house of God inside the temple. Let us shut the temple doors because they are coming to kill you—by night they are coming to kill you!”",
+      "who": "shemaiah-neh-6-10",
+      "checked": true
+    },
+    {
+      "id": "q8",
+      "from": [11, 15],
+      "to": [11, 122],
+      "text": "“Should a man like me run away? Should one like me go into the temple to save his own life? I will not go!”",
+      "who": "nehemiah",
+      "checked": true
+    }
+  ]
+}

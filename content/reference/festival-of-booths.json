@@ -1,0 +1,26 @@
+{
+  "id": "festival-of-booths",
+  "kind": "custom",
+  "placeholder": "artifact-harvest",
+  "term": "Festival of Booths",
+  "forms": ["Feast of Booths", "booths", "Sukkot", "Feast of Tabernacles"],
+  "summary": "A week-long autumn harvest festival when Israel lived in shelters made of branches, to remember the years in the wilderness.",
+  "body": [
+    "The Law told Israel to live in booths for seven days each autumn, so later generations would know God made them live in booths after Egypt (Leviticus 23:42-43). In Nehemiah 8 the people read this, gathered branches and built booths on roofs and in courtyards.",
+    "In Hebrew the festival is Sukkot. Jews still keep it each fall, building a sukkah, a small hut with a roof of branches, and eating meals in it. Some Christians call it the Feast of Tabernacles."
+  ],
+  "refs": ["Lev 23:39-43", "Neh 8:14-17"],
+  "claims": [
+    {
+      "text": "The Israelites were to dwell in booths for seven days, so their descendants would know God made them live in booths when he brought them out of Egypt.",
+      "certainty": "scripture",
+      "refs": ["Lev 23:42-43"]
+    },
+    {
+      "text": "Sukkot is a Jewish autumn festival in which people build and eat in a temporary booth called a sukkah, recalling the wilderness years.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-sukkot"]
+    }
+  ],
+  "status": "draft"
+}

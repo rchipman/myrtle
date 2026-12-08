@@ -1,0 +1,64 @@
+{
+  "id": "two-great-choirs-quiz",
+  "idea": "two-great-choirs",
+  "book": "nehemiah",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "How did the people decide who would move into Jerusalem?",
+      "choices": [
+        "The king chose them",
+        "They cast lots for one in ten",
+        "Only priests could live there",
+        "Everyone had to move"
+      ],
+      "answer": 1,
+      "explanation": "cast lots to bring one out of ten to live in the holy city of Jerusalem",
+      "ref": "Neh 11:1",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "Which instruments were played at the dedication?",
+      "choices": [
+        "Drums and flutes",
+        "Cymbals, harps, and lyres",
+        "Only trumpets",
+        "No instruments were played"
+      ],
+      "answer": 1,
+      "explanation": "accompanied by cymbals, harps, and lyres",
+      "ref": "Neh 12:27",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "Who led the procession of the first choir?",
+      "choices": [
+        "Ezra the scribe",
+        "Sanballat",
+        "Hanani",
+        "The king of Persia"
+      ],
+      "answer": 0,
+      "explanation": "Ezra the scribe led the procession.",
+      "ref": "Neh 12:36",
+      "page": 3
+    },
+    {
+      "id": "q4",
+      "prompt": "How far away could the joy of Jerusalem be heard?",
+      "choices": [
+        "Only in the temple",
+        "Only inside the walls",
+        "From afar",
+        "All the way to Susa"
+      ],
+      "answer": 2,
+      "explanation": "so that the joy of Jerusalem was heard from afar",
+      "ref": "Neh 12:43",
+      "page": 4
+    }
+  ],
+  "status": "draft"
+}

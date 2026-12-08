@@ -1,0 +1,47 @@
+{
+  "id": "nehemiah-chapter-10",
+  "book": "nehemiah",
+  "chapter": 10,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Whose name comes first among those who sealed the agreement?",
+      "choices": [
+        "Nehemiah the governor",
+        "Ezra the scribe",
+        "Eliashib the high priest",
+        "Hanani, Nehemiah's brother"
+      ],
+      "answer": 0,
+      "explanation": "Nehemiah the governor, son of Hacaliah",
+      "ref": "Neh 10:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "What did the people promise about traders who came on the Sabbath?",
+      "choices": [
+        "To tax them double",
+        "To let them sell only grain",
+        "To drive them out of Judah",
+        "Not to buy from them on a Sabbath or holy day"
+      ],
+      "answer": 3,
+      "explanation": "we will not buy from them on a Sabbath or holy day",
+      "ref": "Neh 10:31"
+    },
+    {
+      "id": "q3",
+      "prompt": "How much did the people pledge each year for the house of God?",
+      "choices": [
+        "A tenth of a shekel",
+        "A third of a shekel",
+        "Half a shekel",
+        "One gold daric"
+      ],
+      "answer": 1,
+      "explanation": "to contribute a third of a shekel yearly for the service of the house of our God",
+      "ref": "Neh 10:32"
+    }
+  ],
+  "status": "draft"
+}

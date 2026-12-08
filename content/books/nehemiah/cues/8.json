@@ -1,0 +1,86 @@
+{
+  "cues": [
+    {
+      "at": "1-3",
+      "to": "event:the-law-read-at-the-water-gate"
+    },
+    {
+      "at": "4-6",
+      "to": "word:scribe"
+    },
+    {
+      "at": "7-8",
+      "to": "word:levite"
+    },
+    {
+      "at": "9-12",
+      "to": "idea:the-joy-of-the-lord"
+    },
+    {
+      "at": "13-15",
+      "to": "word:festival-of-booths"
+    },
+    {
+      "at": "16-18",
+      "to": "event:booths-on-the-rooftops"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-8",
+      "title": "Ezra reads the Law",
+      "place": "water-gate",
+      "cast": ["ezra"],
+      "notes": [
+        {
+          "at": "3",
+          "text": "From daybreak until noon is about six hours of listening, standing in an open square."
+        },
+        {
+          "at": "4",
+          "text": "Thirteen men stood with Ezra, perhaps priests or leaders of the people, as witnesses to the reading."
+        },
+        {
+          "at": "8",
+          "text": "Explaining it may mean putting it into Aramaic, the everyday language of many exiles. Jewish tradition sees here the start of the Targums, Aramaic retellings read beside the Hebrew."
+        }
+      ]
+    },
+    {
+      "at": "9-12",
+      "title": "Not a day to weep",
+      "place": "water-gate",
+      "cast": ["nehemiah", "ezra"],
+      "notes": [
+        {
+          "at": "9",
+          "text": "The people may have wept because they heard how far they had fallen short of the Law."
+        },
+        {
+          "at": "10",
+          "text": "Sending portions to the poor was part of feasting in Israel, so that no one was left out (Deuteronomy 16:14)."
+        }
+      ]
+    },
+    {
+      "at": "13-18",
+      "title": "Living in booths",
+      "place": "jerusalem",
+      "cast": ["ezra"],
+      "notes": [
+        {
+          "at": "15",
+          "text": "These words are not a direct quote from Leviticus 23. They sum up how the feast was to be kept."
+        },
+        {
+          "at": "16",
+          "text": "Houses in Israel had flat roofs used as living space, so a booth on the roof was natural."
+        },
+        {
+          "at": "17",
+          "text": "Booths had been kept under Zerubbabel (Ezra 3:4). Not like this may mean never with the whole people living in them, or never with such joy."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "nehemiah-chapter-13",
+  "book": "nehemiah",
+  "chapter": 13,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What had Eliashib the priest done for Tobiah?",
+      "choices": [
+        "Given him a seat on the council",
+        "Prepared a large room for him in the house of God",
+        "Given him his daughter in marriage",
+        "Paid him gold from the treasury"
+      ],
+      "answer": 1,
+      "explanation": "had prepared for Tobiah a large room",
+      "ref": "Neh 13:5"
+    },
+    {
+      "id": "q2",
+      "prompt": "How did Nehemiah stop trading on the Sabbath?",
+      "choices": [
+        "He burned the merchants' goods",
+        "He moved the market out to Ono",
+        "He wrote to the king of Tyre",
+        "He had the gates shut before the Sabbath and posted guards"
+      ],
+      "answer": 3,
+      "explanation": "I ordered that the gates be shut and not opened until after the Sabbath",
+      "ref": "Neh 13:19"
+    },
+    {
+      "id": "q3",
+      "prompt": "What could half the children of these marriages not do?",
+      "choices": [
+        "Speak the language of Judah",
+        "Read the Law of Moses",
+        "Enter the temple courts",
+        "Keep the Sabbath"
+      ],
+      "answer": 0,
+      "explanation": "but could not speak the language of Judah",
+      "ref": "Neh 13:24"
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,68 @@
+{
+  "kind": "person",
+  "id": "nehemiah",
+  "name": "Nehemiah",
+  "say": {
+    "respell": "nee-uh-MY-uh"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "נְחֶמְיָה",
+    "translit": "Neḥemyah",
+    "meaning": "the LORD comforts"
+  },
+  "aliases": ["Nehemiah son of Hacaliah"],
+  "placeholder": "man",
+  "summary": "Cupbearer to King Artaxerxes who became governor of Judah and led the people to rebuild Jerusalem's walls in 52 days. He fought for the poor and pressed the people to keep God's Law.",
+  "claims": [
+    {
+      "text": "Nehemiah was cupbearer to King Artaxerxes at Susa. When he heard Jerusalem's wall was broken down, he wept, fasted and prayed for days.",
+      "certainty": "scripture",
+      "refs": ["Neh 1:1-11"]
+    },
+    {
+      "text": "The king sent him to Jerusalem with letters, and he led the rebuilding of the wall, which was finished in 52 days despite threats from Sanballat, Tobiah and Geshem.",
+      "certainty": "scripture",
+      "refs": ["Neh 2:1-8", "Neh 6:15"]
+    },
+    {
+      "text": "As governor for twelve years he did not take the food allowance owed to him, and he made the nobles give back what they had taken from the poor.",
+      "certainty": "scripture",
+      "refs": ["Neh 5:1-19"]
+    },
+    {
+      "text": "His name means 'the LORD comforts'. Most scholars date his arrival in Jerusalem to about 445 BC, under Artaxerxes I. No writing outside the Bible names him.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-nehemiah", "wikipedia-book-of-nehemiah"]
+    },
+    {
+      "text": "Was Nehemiah a eunuch?",
+      "certainty": "debated",
+      "sources": ["wikipedia-nehemiah"],
+      "positions": [
+        {
+          "label": "Likely a eunuch",
+          "text": "Some note that royal servants near the queen were often eunuchs, and some Greek copies such as Codex Vaticanus call him a eunuch (eunouchos) where others say cupbearer (oinochoos).",
+          "sources": ["wikipedia-nehemiah"]
+        },
+        {
+          "label": "No proof",
+          "text": "Others answer that the Greek reading may be a copying slip between two similar words, and the Hebrew text never says he was a eunuch.",
+          "sources": ["wikipedia-nehemiah"]
+        }
+      ]
+    },
+    {
+      "text": "Later Jewish writers remembered him as a builder. Ben Sira praises him for raising the walls, and 2 Maccabees credits him with gathering a library of sacred books.",
+      "certainty": "tradition",
+      "sources": ["wikipedia-nehemiah", "wikipedia-sirach"]
+    }
+  ],
+  "tags": {
+    "passages": ["Neh 1:1-11", "Neh 2:1-20", "Neh 5:14-19", "Neh 13:4-31"],
+    "people": ["artaxerxes", "ezra", "sanballat", "tobiah", "hanani-neh-1-2"],
+    "places": ["susa", "jerusalem", "persia"],
+    "themes": ["providence", "law"]
+  },
+  "status": "draft"
+}

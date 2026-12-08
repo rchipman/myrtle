@@ -1,0 +1,64 @@
+{
+  "id": "a-forgiving-god-quiz",
+  "idea": "a-forgiving-god",
+  "book": "nehemiah",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What were the people wearing when they gathered to confess?",
+      "choices": [
+        "Their finest robes",
+        "Sackcloth, with dust on their heads",
+        "Priestly garments",
+        "Armor"
+      ],
+      "answer": 1,
+      "explanation": "fasting and wearing sackcloth, with dust on their heads",
+      "ref": "Neh 9:1",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What did the prayer say God gave the people in their hunger?",
+      "choices": [
+        "Bread from heaven",
+        "Gold from Egypt",
+        "Fish from the sea",
+        "Grain from Persia"
+      ],
+      "answer": 0,
+      "explanation": "In their hunger You gave them bread from heaven",
+      "ref": "Neh 9:15",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "How does the prayer describe God?",
+      "choices": [
+        "A God who forgets",
+        "A forgiving God, gracious and compassionate",
+        "A God far away",
+        "A God of one nation only"
+      ],
+      "answer": 1,
+      "explanation": "But You are a forgiving God, gracious and compassionate",
+      "ref": "Neh 9:17",
+      "page": 3
+    },
+    {
+      "id": "q4",
+      "prompt": "What did the people promise about the house of God?",
+      "choices": [
+        "To rebuild it larger",
+        "To move it to Susa",
+        "Not to neglect it",
+        "To close it on feast days"
+      ],
+      "answer": 2,
+      "explanation": "Thus we will not neglect the house of our God.",
+      "ref": "Neh 10:39",
+      "page": 4
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,64 @@
+{
+  "id": "the-outcry-of-the-poor-quiz",
+  "idea": "the-outcry-of-the-poor",
+  "book": "nehemiah",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Why had some people borrowed money?",
+      "choices": [
+        "To build their houses",
+        "To pay the king's tax",
+        "To buy weapons",
+        "To travel to Susa"
+      ],
+      "answer": 1,
+      "explanation": "We have borrowed money to pay the king’s tax on our fields and vineyards.",
+      "ref": "Neh 5:4",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What did Nehemiah accuse the nobles of doing?",
+      "choices": [
+        "Exacting usury from their own brothers",
+        "Selling the temple gold",
+        "Helping Sanballat",
+        "Breaking the Sabbath"
+      ],
+      "answer": 0,
+      "explanation": "You are exacting usury from your own brothers!",
+      "ref": "Neh 5:7",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "What did Nehemiah shake out as a sign?",
+      "choices": [
+        "A sack of grain",
+        "The dust from his feet",
+        "The folds of his robe",
+        "A torn scroll"
+      ],
+      "answer": 2,
+      "explanation": "I also shook out the folds of my robe",
+      "ref": "Neh 5:13",
+      "page": 3
+    },
+    {
+      "id": "q4",
+      "prompt": "What did Nehemiah refuse to take as governor?",
+      "choices": [
+        "A house in Jerusalem",
+        "The food allotted to the governor",
+        "Soldiers from the king",
+        "A seat in the temple"
+      ],
+      "answer": 1,
+      "explanation": "neither I nor my brothers ate the food allotted to the governor",
+      "ref": "Neh 5:14",
+      "page": 4
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,35 @@
+{
+  "kind": "person",
+  "id": "hanani-neh-1-2",
+  "name": "Hanani",
+  "say": {
+    "respell": "huh-NAY-ny"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "חֲנָנִי",
+    "translit": "Ḥanani",
+    "meaning": "gracious"
+  },
+  "aliases": ["Hanani, brother of Nehemiah"],
+  "placeholder": "man",
+  "summary": "Nehemiah's brother, who brought him the news in Susa that Jerusalem's wall was broken down. Nehemiah later put him in charge of Jerusalem.",
+  "claims": [
+    {
+      "text": "Hanani came to Susa with men from Judah and told Nehemiah that the wall of Jerusalem was broken down and its gates burned.",
+      "certainty": "scripture",
+      "refs": ["Neh 1:2-3"]
+    },
+    {
+      "text": "Once the wall was finished, Nehemiah put his brother Hanani in charge of Jerusalem, with Hananiah the commander of the fortress.",
+      "certainty": "scripture",
+      "refs": ["Neh 7:2"]
+    }
+  ],
+  "tags": {
+    "passages": ["Neh 1:2-3", "Neh 7:2"],
+    "people": ["nehemiah"],
+    "places": ["susa", "jerusalem"]
+  },
+  "status": "draft"
+}

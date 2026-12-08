@@ -1,0 +1,125 @@
+{
+  "cues": [
+    {
+      "at": "1-3",
+      "to": "name:balaam"
+    },
+    {
+      "at": "4-5",
+      "to": "name:eliashib-neh-13-4"
+    },
+    {
+      "at": "6-7",
+      "to": "idea:nehemiah-comes-back"
+    },
+    {
+      "at": "8-9",
+      "to": "event:tobiah-thrown-out"
+    },
+    {
+      "at": "10-14",
+      "to": "word:tithe"
+    },
+    {
+      "at": "15",
+      "to": "word:sabbath"
+    },
+    {
+      "at": "16-18",
+      "to": "event:the-men-of-tyre"
+    },
+    {
+      "at": "19-22",
+      "to": "event:the-gates-shut-on-the-sabbath"
+    },
+    {
+      "at": "23-24",
+      "to": "idea:the-language-of-judah"
+    },
+    {
+      "at": "25-27",
+      "to": "name:solomon"
+    },
+    {
+      "at": "28-29",
+      "to": "event:a-priests-grandson-driven-out"
+    },
+    {
+      "at": "30-31",
+      "to": "god"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-3",
+      "title": "The Law read again",
+      "place": "jerusalem",
+      "notes": [
+        {
+          "at": "1",
+          "text": "Tobiah was an Ammonite (2:10), so this reading sets up what Nehemiah does next."
+        },
+        {
+          "at": "2",
+          "text": "Ruth was a Moabite, yet she became David's great-grandmother. Jewish teachers later read this law as applying to Moabite men only."
+        }
+      ]
+    },
+    {
+      "at": "4-14",
+      "title": "Tobiah's room",
+      "place": "jerusalem",
+      "cast": ["nehemiah", "tobiah"],
+      "notes": [
+        {
+          "at": "6",
+          "text": "Artaxerxes' thirty-second year was about 433 BC. The book does not say how long Nehemiah was away."
+        },
+        {
+          "at": "6",
+          "text": "King of Babylon was one of the Persian king's titles. Persian kings ruled Babylon and kept a palace there."
+        },
+        {
+          "at": "13",
+          "text": "Nehemiah named a team of four, a priest, a scribe, a Levite and a helper, so that no one man held the stores."
+        }
+      ]
+    },
+    {
+      "at": "15-22",
+      "title": "Keeping the Sabbath",
+      "place": "jerusalem",
+      "cast": ["nehemiah"],
+      "notes": [
+        {
+          "at": "16",
+          "text": "Tyre was a famous trading port. Its merchants likely sold salted or dried fish from the Mediterranean."
+        },
+        {
+          "at": "19",
+          "text": "The Sabbath began at sunset, so the gates were shut as the shadows fell on Friday evening."
+        },
+        {
+          "at": "21",
+          "text": "To lay hands on them meant to arrest them by force."
+        }
+      ]
+    },
+    {
+      "at": "23-31",
+      "title": "The language of Judah",
+      "place": "jerusalem",
+      "cast": ["nehemiah"],
+      "notes": [
+        {
+          "at": "24",
+          "text": "The language of Judah is Hebrew, as in 2 Kings 18:26, where Jerusalem's officials ask the Assyrians not to speak it."
+        },
+        {
+          "at": "28",
+          "text": "Josephus tells of a Manasseh, brother of the high priest, who married Sanballat's daughter and led worship on Mount Gerizim. Many think it is a version of this story."
+        }
+      ]
+    }
+  ]
+}

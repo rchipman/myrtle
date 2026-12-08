@@ -1,0 +1,64 @@
+{
+  "cues": [
+    {
+      "at": "1-3",
+      "to": "name:hananiah-neh-7-2"
+    },
+    {
+      "at": "4",
+      "to": "idea:fifty-two-days"
+    },
+    {
+      "at": "5-60",
+      "to": "thing",
+      "title": "The first returners' list",
+      "text": "This list is almost the same as the one in Ezra 2, with small differences in names and numbers. Copyists could easily confuse the signs used for numbers."
+    },
+    {
+      "at": "61-65",
+      "to": "word:urim-and-thummim"
+    },
+    {
+      "at": "66-69",
+      "to": "name:zerubbabel"
+    },
+    {
+      "at": "70-73",
+      "to": "word:daric"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-4",
+      "title": "Guarding the gates",
+      "place": "jerusalem",
+      "cast": ["nehemiah", "hanani-neh-1-2"],
+      "notes": [
+        {
+          "at": "3",
+          "text": "Gates usually opened at dawn. Waiting until the sun was hot meant the guards were awake and the streets busy before anyone came in."
+        },
+        {
+          "at": "4",
+          "text": "Jerusalem may have held only a few thousand people then, far fewer than in the days of the kings."
+        }
+      ]
+    },
+    {
+      "at": "5-73",
+      "title": "The register of those who came back",
+      "place": "jerusalem",
+      "cast": ["nehemiah"],
+      "notes": [
+        {
+          "at": "5",
+          "text": "Nehemiah turns to the old register to learn who belonged to Israel, before deciding who would move into the city (chapter 11)."
+        },
+        {
+          "at": "70",
+          "text": "Here the governor is named among the givers, a detail the list in Ezra 2 does not have."
+        }
+      ]
+    }
+  ]
+}

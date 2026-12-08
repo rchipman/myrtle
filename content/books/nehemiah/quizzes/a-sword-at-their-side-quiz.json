@@ -1,0 +1,59 @@
+{
+  "id": "a-sword-at-their-side-quiz",
+  "idea": "a-sword-at-their-side",
+  "book": "nehemiah",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What animal did Tobiah say could break down the wall?",
+      "choices": ["A goat", "A fox", "A donkey", "A lion"],
+      "answer": 1,
+      "explanation": "If even a fox were to climb up on what they are building",
+      "ref": "Neh 4:3",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "Why did the wall reach half its height so quickly?",
+      "choices": [
+        "The king sent workers",
+        "The people had a mind to work",
+        "The old stones were still standing",
+        "Ezra paid the builders"
+      ],
+      "answer": 1,
+      "explanation": "for the people had a mind to work",
+      "ref": "Neh 4:6",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "What did Nehemiah tell the people to remember?",
+      "choices": [
+        "The Law of Moses",
+        "The king's letters",
+        "The Lord, who is great and awesome",
+        "The days of David"
+      ],
+      "answer": 2,
+      "explanation": "Remember the Lord, who is great and awesome",
+      "ref": "Neh 4:14",
+      "page": 3
+    },
+    {
+      "id": "q4",
+      "prompt": "Who stayed beside Nehemiah while the people worked?",
+      "choices": [
+        "The trumpeter",
+        "The high priest",
+        "His brother Hanani",
+        "A Persian officer"
+      ],
+      "answer": 0,
+      "explanation": "But the trumpeter stayed beside me.",
+      "ref": "Neh 4:18",
+      "page": 4
+    }
+  ],
+  "status": "draft"
+}

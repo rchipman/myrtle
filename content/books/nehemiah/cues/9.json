@@ -1,0 +1,97 @@
+{
+  "cues": [
+    {
+      "at": "1-3",
+      "to": "word:sackcloth"
+    },
+    {
+      "at": "4-5",
+      "to": "event:the-day-of-confession"
+    },
+    {
+      "at": "6-8",
+      "to": "name:abraham"
+    },
+    {
+      "at": "9-12",
+      "to": "name:red-sea"
+    },
+    {
+      "at": "13-15",
+      "to": "name:sinai"
+    },
+    {
+      "at": "16-21",
+      "to": "idea:a-forgiving-god"
+    },
+    {
+      "at": "22-25",
+      "to": "name:sihon"
+    },
+    {
+      "at": "26-31",
+      "to": "god"
+    },
+    {
+      "at": "32-37",
+      "to": "thing",
+      "title": "Slaves in our own land",
+      "text": "The people live in their own land but pay heavy taxes to the kings of Persia. The Levites call this slavery, even under a friendly king."
+    },
+    {
+      "at": "38",
+      "to": "event:the-covenant-sealed"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-5",
+      "title": "Fasting and confession",
+      "place": "jerusalem",
+      "notes": [
+        {
+          "at": "1",
+          "text": "This was two days after the Feast of Booths ended. The mood turns from joy to sorrow."
+        },
+        {
+          "at": "3",
+          "text": "A quarter of the day was about three hours. They spent some six hours on reading and confession."
+        }
+      ]
+    },
+    {
+      "at": "6-31",
+      "title": "Israel's story in a prayer",
+      "place": "jerusalem",
+      "notes": [
+        {
+          "at": "6",
+          "text": "The prayer retells the Bible's story from creation to the exile, much like Psalms 105 and 106."
+        },
+        {
+          "at": "17",
+          "text": "The leader to take them back to Egypt comes from Numbers 14:4, when the people wanted to return after the spies' report."
+        },
+        {
+          "at": "26",
+          "text": "Killing the prophets may recall men like Zechariah son of Jehoiada, stoned in the temple court (2 Chronicles 24:20-21)."
+        }
+      ]
+    },
+    {
+      "at": "32-38",
+      "title": "We are slaves",
+      "place": "jerusalem",
+      "notes": [
+        {
+          "at": "32",
+          "text": "The days of the kings of Assyria reach back about three hundred years, to the fall of the northern kingdom."
+        },
+        {
+          "at": "38",
+          "text": "In Hebrew Bibles this verse begins chapter 10."
+        }
+      ]
+    }
+  ]
+}

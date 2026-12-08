@@ -1,0 +1,64 @@
+{
+  "id": "the-cupbearer-speaks-quiz",
+  "idea": "the-cupbearer-speaks",
+  "book": "nehemiah",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Why did the king think something was wrong with Nehemiah?",
+      "choices": [
+        "He spilled the wine",
+        "His face was sad",
+        "He was late for work",
+        "He refused to taste the wine"
+      ],
+      "answer": 1,
+      "explanation": "Why is your face sad, though you are not ill?",
+      "ref": "Neh 2:2",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What did Nehemiah do just before answering the king's question?",
+      "choices": [
+        "He bowed to the queen",
+        "He asked for time to think",
+        "He prayed to the God of heaven",
+        "He called for his brother"
+      ],
+      "answer": 2,
+      "explanation": "So I prayed to the God of heaven",
+      "ref": "Neh 2:4",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "What did Nehemiah ask Asaph, keeper of the king's forest, to give him?",
+      "choices": [
+        "Gold for the temple",
+        "Soldiers for the road",
+        "Timber to make beams",
+        "Horses for the journey"
+      ],
+      "answer": 2,
+      "explanation": "so that he will give me timber to make beams",
+      "ref": "Neh 2:8",
+      "page": 3
+    },
+    {
+      "id": "q4",
+      "prompt": "Who was disturbed when Nehemiah arrived?",
+      "choices": [
+        "Sanballat and Tobiah",
+        "Ezra and the priests",
+        "The queen",
+        "The governor of Egypt"
+      ],
+      "answer": 0,
+      "explanation": "they were deeply disturbed that someone had come to seek the well-being of the Israelites",
+      "ref": "Neh 2:10",
+      "page": 4
+    }
+  ],
+  "status": "draft"
+}

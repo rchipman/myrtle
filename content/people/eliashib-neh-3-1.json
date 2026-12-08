@@ -1,0 +1,53 @@
+{
+  "kind": "person",
+  "id": "eliashib-neh-3-1",
+  "name": "Eliashib",
+  "say": {
+    "respell": "ee-LY-uh-shib"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "אֶלְיָשִׁיב",
+    "translit": "Elyashiv",
+    "meaning": "God restores"
+  },
+  "aliases": ["Eliashib the high priest"],
+  "placeholder": "man",
+  "summary": "High priest in Nehemiah's day. He and his fellow priests rebuilt the Sheep Gate, and a grandson of his married a daughter of Sanballat.",
+  "claims": [
+    {
+      "text": "Eliashib the high priest and his fellow priests rebuilt the Sheep Gate and dedicated it.",
+      "certainty": "scripture",
+      "refs": ["Neh 3:1"]
+    },
+    {
+      "text": "One of the sons of Jehoiada son of Eliashib the high priest became a son-in-law to Sanballat, and Nehemiah drove him away.",
+      "certainty": "scripture",
+      "refs": ["Neh 13:28"]
+    },
+    {
+      "text": "Is Eliashib the priest who gave Tobiah a room in the temple the same man as the high priest?",
+      "certainty": "debated",
+      "refs": ["Neh 13:4-7"],
+      "sources": ["wikipedia-tobiah", "wikipedia-book-of-nehemiah"],
+      "positions": [
+        {
+          "label": "The same man",
+          "text": "Many readers take 'Eliashib the priest' of 13:4 to be the high priest, which would explain how he could hand a temple room to his relative Tobiah.",
+          "sources": ["wikipedia-tobiah"]
+        },
+        {
+          "label": "A different priest",
+          "text": "Others note that 13:4 calls him only 'the priest' in charge of the storerooms, and think he was another man with a common name.",
+          "sources": ["wikipedia-book-of-nehemiah"]
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "passages": ["Neh 3:1", "Neh 12:10", "Neh 13:4-9", "Neh 13:28"],
+    "people": ["nehemiah", "tobiah", "sanballat"],
+    "places": ["jerusalem-temple"]
+  },
+  "status": "draft"
+}

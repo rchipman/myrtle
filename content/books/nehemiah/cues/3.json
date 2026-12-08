@@ -1,0 +1,79 @@
+{
+  "cues": [
+    {
+      "at": "1-2",
+      "to": "event:building-begins-at-the-sheep-gate"
+    },
+    {
+      "at": "3-5",
+      "to": "name:tekoa"
+    },
+    {
+      "at": "6-11",
+      "to": "name:broad-wall"
+    },
+    {
+      "at": "12",
+      "to": "name:shallum-neh-3-12"
+    },
+    {
+      "at": "13-15",
+      "to": "name:fountain-gate"
+    },
+    {
+      "at": "16-24",
+      "to": "idea:let-us-start-rebuilding"
+    },
+    {
+      "at": "25-27",
+      "to": "name:ophel"
+    },
+    {
+      "at": "28-32",
+      "to": "thing",
+      "title": "Building by their own houses",
+      "text": "Many builders repaired the stretch of wall right in front of their own homes. They had every reason to do good work, since that wall would guard their own families."
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-15",
+      "title": "The north and west walls",
+      "place": "jerusalem",
+      "cast": ["eliashib-neh-3-1"],
+      "notes": [
+        {
+          "at": "1",
+          "text": "The list starts at the Sheep Gate and goes around the city counterclockwise, ending back where it began (3:32)."
+        },
+        {
+          "at": "8",
+          "text": "Goldsmiths and perfume makers were not builders by trade. Shopkeepers and officials all took up the work."
+        },
+        {
+          "at": "13",
+          "text": "A thousand cubits is about 450 meters (1,500 feet), a long stretch for one team. That part of the wall may have needed less repair."
+        }
+      ]
+    },
+    {
+      "at": "16-32",
+      "title": "The south and east walls",
+      "place": "jerusalem",
+      "notes": [
+        {
+          "at": "16",
+          "text": "This Nehemiah, son of Azbuk, is a different man from the Nehemiah who tells the story."
+        },
+        {
+          "at": "16",
+          "text": "The tombs of David were in the City of David, the oldest part of Jerusalem, on the narrow ridge south of the temple."
+        },
+        {
+          "at": "26",
+          "text": "The Water Gate probably led down to the Gihon Spring, the city's main source of water, in the Kidron Valley."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "nehemiah-chapter-7",
+  "book": "nehemiah",
+  "chapter": 7,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "When did Nehemiah say the gates of Jerusalem could be opened?",
+      "choices": [
+        "At first light",
+        "Not until the sun is hot",
+        "Only on the Sabbath",
+        "At noon on feast days"
+      ],
+      "answer": 1,
+      "explanation": "Do not open the gates of Jerusalem until the sun is hot.",
+      "ref": "Neh 7:3"
+    },
+    {
+      "id": "q2",
+      "prompt": "Why was Hananiah put in charge of Jerusalem with Hanani?",
+      "choices": [
+        "He was a faithful man who feared God more than most",
+        "He was the king's cousin",
+        "He had built the most wall",
+        "He was the high priest"
+      ],
+      "answer": 0,
+      "explanation": "because he was a faithful man who feared God more than most",
+      "ref": "Neh 7:2"
+    },
+    {
+      "id": "q3",
+      "prompt": "What was the city like when the wall was done?",
+      "choices": [
+        "Crowded with new houses",
+        "Full of Persian soldiers",
+        "Empty except for priests",
+        "Large and spacious, but with few people"
+      ],
+      "answer": 3,
+      "explanation": "Now the city was large and spacious, but there were few people in it",
+      "ref": "Neh 7:4"
+    }
+  ],
+  "status": "draft"
+}

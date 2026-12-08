@@ -1,0 +1,63 @@
+{
+  "kind": "person",
+  "id": "sanballat",
+  "name": "Sanballat",
+  "say": {
+    "respell": "san-BAL-uht"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "סַנְבַלַּט",
+    "translit": "Sanballaṭ",
+    "meaning": "from the Akkadian Sin-uballit, 'the moon god Sin gave life'"
+  },
+  "aliases": ["Sanballat the Horonite"],
+  "placeholder": "man",
+  "summary": "Sanballat the Horonite led the opposition to Nehemiah's wall. Letters from Elephantine in Egypt, from about 407 BC, name his sons and call him governor of Samaria.",
+  "claims": [
+    {
+      "text": "Sanballat mocked the builders, plotted to attack them, and tried four times to lure Nehemiah to a meeting at Ono.",
+      "certainty": "scripture",
+      "refs": ["Neh 4:1-8", "Neh 6:1-9"]
+    },
+    {
+      "text": "A grandson of the high priest Eliashib married Sanballat's daughter, and Nehemiah drove him away.",
+      "certainty": "scripture",
+      "refs": ["Neh 13:28"]
+    },
+    {
+      "text": "A letter of about 407 BC from the Jewish community at Elephantine in Egypt was also sent to Delaiah and Shelemiah, sons of Sanballat governor of Samaria. Most scholars take him to be Nehemiah's Sanballat.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-elephantine-papyri", "wikipedia-sanballat"]
+    },
+    {
+      "text": "'Horonite' may mean he came from Beth-horon, or from Horonaim in Moab. His name is Babylonian, though his sons' names honor the LORD.",
+      "certainty": "debated",
+      "sources": ["wikipedia-sanballat"],
+      "positions": [
+        {
+          "label": "From Beth-horon",
+          "text": "Many think Horonite points to Beth-horon, a town northwest of Jerusalem.",
+          "sources": ["wikipedia-sanballat"]
+        },
+        {
+          "label": "Another place",
+          "text": "Others link the name to Horonaim in Moab or to a town near Shechem.",
+          "sources": ["wikipedia-sanballat"]
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "passages": [
+      "Neh 2:10",
+      "Neh 2:19",
+      "Neh 4:1-8",
+      "Neh 6:1-14",
+      "Neh 13:28"
+    ],
+    "people": ["nehemiah", "tobiah", "geshem"],
+    "places": ["samaria", "ono", "jerusalem"]
+  },
+  "status": "draft"
+}

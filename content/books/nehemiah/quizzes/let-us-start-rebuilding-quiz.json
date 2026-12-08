@@ -1,0 +1,59 @@
+{
+  "id": "let-us-start-rebuilding-quiz",
+  "idea": "let-us-start-rebuilding",
+  "book": "nehemiah",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "When did Nehemiah inspect the walls?",
+      "choices": [
+        "At noon, with the whole city",
+        "At night, with a few men",
+        "At dawn, with the priests",
+        "Before he left Susa"
+      ],
+      "answer": 1,
+      "explanation": "I set out at night with a few men.",
+      "ref": "Neh 2:12",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "How did the leaders answer Nehemiah's call?",
+      "choices": [
+        "“We are too few”",
+        "“Let us ask the king first”",
+        "“Let us start rebuilding”",
+        "“Wait until spring”"
+      ],
+      "answer": 2,
+      "explanation": "“Let us start rebuilding,” they replied",
+      "ref": "Neh 2:18",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "Who would not put their shoulders to the work?",
+      "choices": [
+        "The priests",
+        "The goldsmiths",
+        "The nobles of Tekoa",
+        "The men of Jericho"
+      ],
+      "answer": 2,
+      "explanation": "but their nobles did not put their shoulders to the work",
+      "ref": "Neh 3:5",
+      "page": 4
+    },
+    {
+      "id": "q4",
+      "prompt": "Who helped Shallum repair his section of the wall?",
+      "choices": ["His sons", "His daughters", "His servants", "The Levites"],
+      "answer": 1,
+      "explanation": "made repairs, with the help of his daughters.",
+      "ref": "Neh 3:12",
+      "page": 4
+    }
+  ],
+  "status": "draft"
+}

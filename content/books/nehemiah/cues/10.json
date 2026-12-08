@@ -1,0 +1,75 @@
+{
+  "cues": [
+    {
+      "at": "1",
+      "to": "name:nehemiah"
+    },
+    {
+      "at": "2-27",
+      "to": "thing",
+      "title": "Sealing the document",
+      "text": "Sealing meant pressing a personal seal into clay or wax beside one's name. It made the promise binding, like a signature today."
+    },
+    {
+      "at": "28-30",
+      "to": "idea:a-forgiving-god"
+    },
+    {
+      "at": "31",
+      "to": "word:sabbath"
+    },
+    {
+      "at": "32-33",
+      "to": "word:shekel"
+    },
+    {
+      "at": "34",
+      "to": "word:casting-lots"
+    },
+    {
+      "at": "35-36",
+      "to": "word:firstborn"
+    },
+    {
+      "at": "37-39",
+      "to": "word:tithe"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-27",
+      "title": "Names on the seal",
+      "place": "jerusalem",
+      "cast": ["nehemiah"],
+      "notes": [
+        {
+          "at": "1",
+          "text": "Ezra's name is not on the list. Some think the Seraiah of verse 2 stands for his priestly family, since Ezra was a son of Seraiah (Ezra 7:1)."
+        },
+        {
+          "at": "14",
+          "text": "Many of the leaders, like Parosh, Pahath-moab and Elam, carry family names from the list of returners in chapter 7."
+        }
+      ]
+    },
+    {
+      "at": "28-39",
+      "title": "What they promised",
+      "place": "jerusalem",
+      "notes": [
+        {
+          "at": "32",
+          "text": "The Law of Moses asked for half a shekel at a census (Exodus 30:13). A third may reflect harder times or a heavier Persian shekel."
+        },
+        {
+          "at": "34",
+          "text": "The Law says the altar fire must never go out (Leviticus 6:13) but names no gift of wood. The people made a rule to keep it burning."
+        },
+        {
+          "at": "39",
+          "text": "Most of these promises answer problems that come up again in chapter 13."
+        }
+      ]
+    }
+  ]
+}

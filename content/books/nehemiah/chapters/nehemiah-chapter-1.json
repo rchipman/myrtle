@@ -1,0 +1,47 @@
+{
+  "id": "nehemiah-chapter-1",
+  "book": "nehemiah",
+  "chapter": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Where was Nehemiah when his brother Hanani arrived with news?",
+      "choices": [
+        "In Babylon",
+        "In the citadel of Susa",
+        "In Jerusalem",
+        "In Ecbatana"
+      ],
+      "answer": 1,
+      "explanation": "while I was in the citadel of Susa",
+      "ref": "Neh 1:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "What did the men from Judah report about Jerusalem's wall?",
+      "choices": [
+        "It was finished but had no guards",
+        "Persian soldiers were rebuilding it",
+        "It was broken down, and its gates were burned",
+        "It had never been built"
+      ],
+      "answer": 2,
+      "explanation": "The wall of Jerusalem is broken down, and its gates have been burned with fire.",
+      "ref": "Neh 1:3"
+    },
+    {
+      "id": "q3",
+      "prompt": "What was Nehemiah's job?",
+      "choices": [
+        "Scribe of the Law",
+        "Governor of Susa",
+        "Captain of the guard",
+        "Cupbearer to the king"
+      ],
+      "answer": 3,
+      "explanation": "At that time I was the cupbearer to the king.",
+      "ref": "Neh 1:11"
+    }
+  ],
+  "status": "draft"
+}

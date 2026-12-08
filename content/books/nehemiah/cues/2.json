@@ -1,0 +1,97 @@
+{
+  "cues": [
+    {
+      "at": "1-3",
+      "to": "idea:the-cupbearer-speaks"
+    },
+    {
+      "at": "4",
+      "to": "god"
+    },
+    {
+      "at": "5-6",
+      "to": "name:artaxerxes"
+    },
+    {
+      "at": "7-8",
+      "to": "name:asaph-neh-2-8"
+    },
+    {
+      "at": "9",
+      "to": "event:nehemiah-goes-to-judah"
+    },
+    {
+      "at": "10",
+      "to": "name:sanballat"
+    },
+    {
+      "at": "11-16",
+      "to": "event:the-night-ride"
+    },
+    {
+      "at": "17-18",
+      "to": "idea:let-us-start-rebuilding"
+    },
+    {
+      "at": "19-20",
+      "to": "name:geshem"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-8",
+      "title": "Before the king",
+      "place": "susa",
+      "cast": ["nehemiah", "artaxerxes"],
+      "notes": [
+        {
+          "at": "1",
+          "text": "Nisan falls in March and April, about four months after the news came in Chislev. Nehemiah waited and prayed all that time."
+        },
+        {
+          "at": "2",
+          "text": "Looking sad before a Persian king could be dangerous. Servants were expected to look glad in his presence."
+        },
+        {
+          "at": "6",
+          "text": "The queen is not named. Some suggest this was a private meal, since queens did not always sit at the king's public feasts."
+        }
+      ]
+    },
+    {
+      "at": "9-10",
+      "title": "The road west",
+      "cast": ["nehemiah", "sanballat", "tobiah"],
+      "notes": [
+        {
+          "at": "9",
+          "text": "Ezra had been ashamed to ask for soldiers (Ezra 8:22). Nehemiah comes as the king's own official, with officers and horsemen."
+        },
+        {
+          "at": "10",
+          "text": "Sanballat was governor of Samaria. A letter found at Elephantine in Egypt, from about 407 BC, names him and his sons."
+        }
+      ]
+    },
+    {
+      "at": "11-20",
+      "title": "The night ride",
+      "place": "jerusalem",
+      "cast": ["nehemiah", "sanballat", "tobiah", "geshem"],
+      "notes": [
+        {
+          "at": "13",
+          "text": "No one knows where the Well of the Serpent was. Some place it at En-rogel, a spring below the city's south end."
+        },
+        {
+          "at": "14",
+          "text": "Fallen stones probably choked the steep east slope, so the animal could not pass. Nehemiah went on along the valley floor."
+        },
+        {
+          "at": "19",
+          "text": "A silver bowl found in Egypt calls a son of Geshem king of Qedar, an Arab people. Many think this is the same Geshem."
+        }
+      ]
+    }
+  ]
+}

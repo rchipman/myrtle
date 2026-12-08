@@ -1,0 +1,253 @@
+{
+  "events": [
+    {
+      "id": "news-reaches-susa",
+      "title": "Bad news from Jerusalem reaches Susa",
+      "kind": "other",
+      "ref": "Neh 1:1-4",
+      "text": "Hanani and men from Judah tell Nehemiah that Jerusalem's wall is broken down, and he weeps, fasts and prays for days.",
+      "place": "susa",
+      "status": "draft"
+    },
+    {
+      "id": "nehemiah-before-the-king",
+      "title": "The cupbearer asks the king",
+      "kind": "meeting",
+      "ref": "Neh 2:1-8",
+      "text": "Artaxerxes sees Nehemiah's sad face. Nehemiah prays, then asks to be sent to rebuild the city of his fathers, and the king agrees.",
+      "place": "susa",
+      "status": "draft"
+    },
+    {
+      "id": "nehemiah-goes-to-judah",
+      "title": "Nehemiah travels to Judah",
+      "kind": "journey",
+      "ref": "Neh 2:9-11",
+      "text": "With the king's letters, army officers and horsemen, Nehemiah goes to the governors west of the Euphrates and on to Jerusalem.",
+      "place": "jerusalem",
+      "status": "draft"
+    },
+    {
+      "id": "the-night-ride",
+      "title": "Nehemiah inspects the walls by night",
+      "kind": "journey",
+      "ref": "Neh 2:12-16",
+      "text": "With a few men and one animal, Nehemiah rides out through the Valley Gate to look at the broken walls and burned gates.",
+      "place": "valley-gate",
+      "location": {
+        "name": "The Valley Gate, west side of the City of David",
+        "lat": 31.7737,
+        "lon": 35.2343,
+        "confidence": "uncertain"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "building-begins-at-the-sheep-gate",
+      "title": "The priests start at the Sheep Gate",
+      "kind": "other",
+      "ref": "Neh 3:1-2",
+      "text": "Eliashib the high priest and his fellow priests rebuild the Sheep Gate, and family after family builds the next stretch of wall.",
+      "place": "sheep-gate",
+      "location": {
+        "name": "The Sheep Gate, north of the temple",
+        "lat": 31.7806,
+        "lon": 35.2365,
+        "confidence": "likely"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "mocking-in-samaria",
+      "title": "Sanballat mocks the feeble Jews",
+      "kind": "other",
+      "ref": "Neh 4:1-3",
+      "text": "Before the army of Samaria, Sanballat ridicules the builders, and Tobiah jokes that a fox could knock their wall down.",
+      "place": "samaria",
+      "status": "draft"
+    },
+    {
+      "id": "the-builders-stand-guard",
+      "title": "Builders with swords at their sides",
+      "kind": "other",
+      "ref": "Neh 4:13-23",
+      "text": "Facing threats of attack, half the men stand guard while the others build, each with a sword strapped at his side.",
+      "place": "jerusalem",
+      "status": "draft"
+    },
+    {
+      "id": "the-great-assembly",
+      "title": "Nehemiah calls an assembly for the poor",
+      "kind": "meeting",
+      "ref": "Neh 5:6-13",
+      "text": "Nehemiah rebukes the nobles for charging their own people, and they swear before the priests to give back fields and houses.",
+      "place": "jerusalem",
+      "status": "draft"
+    },
+    {
+      "id": "the-invitation-to-ono",
+      "title": "An invitation to the plain of Ono",
+      "kind": "meeting",
+      "ref": "Neh 6:1-4",
+      "text": "Sanballat and Geshem ask Nehemiah four times to meet them at Ono, planning to harm him. He will not leave the work.",
+      "place": "ono",
+      "status": "draft"
+    },
+    {
+      "id": "the-temple-trap",
+      "title": "A hired prophet's trap",
+      "kind": "other",
+      "ref": "Neh 6:10-13",
+      "text": "Shemaiah urges Nehemiah to hide in the temple, but Nehemiah sees that Tobiah and Sanballat have paid him to frighten him.",
+      "place": "jerusalem-temple",
+      "status": "draft"
+    },
+    {
+      "id": "the-wall-finished",
+      "title": "The wall finished in fifty-two days",
+      "kind": "other",
+      "ref": "Neh 6:15-16",
+      "text": "The wall is completed on the twenty-fifth of Elul, and the nations around lose heart, seeing that God has done it.",
+      "place": "jerusalem",
+      "status": "draft"
+    },
+    {
+      "id": "the-law-read-at-the-water-gate",
+      "title": "Ezra reads the Law at the Water Gate",
+      "kind": "other",
+      "ref": "Neh 8:1-12",
+      "text": "From daybreak until noon Ezra reads the Book of the Law in the square, and the Levites explain it so the people understand.",
+      "place": "water-gate",
+      "location": {
+        "name": "The Water Gate, east side of the City of David",
+        "lat": 31.7748,
+        "lon": 35.2366,
+        "confidence": "uncertain"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "booths-on-the-rooftops",
+      "title": "Booths on the rooftops",
+      "kind": "other",
+      "ref": "Neh 8:13-18",
+      "text": "The people bring branches from the hills and live in booths for seven days, with a joy not seen since the days of Joshua.",
+      "place": "jerusalem",
+      "status": "draft"
+    },
+    {
+      "id": "the-day-of-confession",
+      "title": "A day of fasting and confession",
+      "kind": "other",
+      "ref": "Neh 9:1-5",
+      "text": "In sackcloth and dust, the Israelites read the Law and confess their sins, and the Levites call them to bless the LORD.",
+      "place": "jerusalem",
+      "status": "draft"
+    },
+    {
+      "id": "the-covenant-sealed",
+      "title": "The people seal a binding agreement",
+      "kind": "covenant",
+      "ref": "Neh 10:1-39",
+      "text": "Leaders, Levites and priests seal a written promise to keep God's Law, honor the Sabbath and support the house of God.",
+      "place": "jerusalem",
+      "status": "draft"
+    },
+    {
+      "id": "one-in-ten-move-to-the-city",
+      "title": "One in ten moves into Jerusalem",
+      "kind": "journey",
+      "ref": "Neh 11:1-2",
+      "text": "The people cast lots so that one family in ten will come and live in Jerusalem, and they bless those who volunteer.",
+      "place": "jerusalem",
+      "status": "draft"
+    },
+    {
+      "id": "the-wall-dedicated",
+      "title": "Singers gather to dedicate the wall",
+      "kind": "other",
+      "ref": "Neh 12:27-30",
+      "text": "Levites and singers come from the villages with cymbals, harps and lyres, and the priests purify the people, gates and wall.",
+      "place": "jerusalem",
+      "status": "draft"
+    },
+    {
+      "id": "the-first-choir-goes-right",
+      "title": "The first choir marches toward the Dung Gate",
+      "kind": "journey",
+      "ref": "Neh 12:31-37",
+      "text": "One great choir, led by Ezra the scribe, walks along the top of the wall to the right, toward the Dung Gate and the Water Gate.",
+      "place": "dung-gate",
+      "location": {
+        "name": "The Dung Gate, south end of the City of David",
+        "lat": 31.7699,
+        "lon": 35.2357,
+        "confidence": "uncertain"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "the-second-choir-goes-left",
+      "title": "The second choir marches past the towers",
+      "kind": "journey",
+      "ref": "Neh 12:38-39",
+      "text": "Nehemiah follows the second choir to the left, past the Tower of the Ovens and the Tower of Hananel to the Sheep Gate.",
+      "place": "tower-of-hananel",
+      "status": "draft"
+    },
+    {
+      "id": "joy-heard-from-afar",
+      "title": "The joy of Jerusalem heard from afar",
+      "kind": "other",
+      "ref": "Neh 12:40-43",
+      "text": "Both choirs meet in the house of God. They offer great sacrifices, and women and children join the rejoicing.",
+      "place": "jerusalem-temple",
+      "status": "draft"
+    },
+    {
+      "id": "nehemiah-goes-back-to-the-king",
+      "title": "Nehemiah goes back to the king",
+      "kind": "journey",
+      "ref": "Neh 13:6-7",
+      "text": "In the thirty-second year of Artaxerxes, Nehemiah returns to the king. Later he gets leave to come back to Jerusalem.",
+      "place": "susa",
+      "status": "draft"
+    },
+    {
+      "id": "tobiah-thrown-out",
+      "title": "Tobiah's goods thrown out of the temple",
+      "kind": "other",
+      "ref": "Neh 13:4-9",
+      "text": "Finding that Eliashib gave Tobiah a temple storeroom, Nehemiah throws out his goods and has the rooms purified.",
+      "place": "jerusalem-temple",
+      "status": "draft"
+    },
+    {
+      "id": "the-men-of-tyre",
+      "title": "Men of Tyre sell fish on the Sabbath",
+      "kind": "journey",
+      "ref": "Neh 13:16",
+      "text": "Men from Tyre living in Jerusalem bring in fish and all kinds of goods and sell them to the people of Judah on the Sabbath.",
+      "place": "tyre",
+      "status": "draft"
+    },
+    {
+      "id": "the-gates-shut-on-the-sabbath",
+      "title": "The gates shut for the Sabbath",
+      "kind": "other",
+      "ref": "Neh 13:19-22",
+      "text": "As evening falls before the Sabbath, Nehemiah has the gates shut and guarded, and warns off traders camped by the wall.",
+      "place": "jerusalem",
+      "status": "draft"
+    },
+    {
+      "id": "a-priests-grandson-driven-out",
+      "title": "The high priest's grandson driven out",
+      "kind": "other",
+      "ref": "Neh 13:28",
+      "text": "A grandson of Eliashib the high priest has married Sanballat's daughter, so Nehemiah drives him away.",
+      "place": "jerusalem",
+      "status": "draft"
+    }
+  ]
+}

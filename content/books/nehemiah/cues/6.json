@@ -1,0 +1,88 @@
+{
+  "cues": [
+    {
+      "at": "1-4",
+      "to": "event:the-invitation-to-ono"
+    },
+    {
+      "at": "5-9",
+      "to": "thing",
+      "title": "An unsealed letter",
+      "text": "Letters were usually rolled up and sealed so that only the one they were sent to could read them. An open letter let the servant and anyone else read the rumor, spreading it on purpose."
+    },
+    {
+      "at": "10-13",
+      "to": "event:the-temple-trap"
+    },
+    {
+      "at": "14",
+      "to": "name:noadiah-neh-6-14"
+    },
+    {
+      "at": "15",
+      "to": "idea:fifty-two-days"
+    },
+    {
+      "at": "16",
+      "to": "event:the-wall-finished"
+    },
+    {
+      "at": "17-19",
+      "to": "name:tobiah"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-9",
+      "title": "Invitations to Ono",
+      "place": "jerusalem",
+      "cast": ["nehemiah", "sanballat", "geshem"],
+      "notes": [
+        {
+          "at": "2",
+          "text": "Ono lay near Lod, about 40 km (25 miles) northwest of Jerusalem. It may have been neutral ground between the provinces."
+        },
+        {
+          "at": "7",
+          "text": "Prophets in Israel's past had named and anointed kings. A charge that prophets were hailing a king in Judah would sound like revolt to Persia."
+        },
+        {
+          "at": "9",
+          "text": "Nehemiah answers fear with a prayer of one line, as he did before the king."
+        }
+      ]
+    },
+    {
+      "at": "10-14",
+      "title": "A trap in the temple",
+      "place": "jerusalem",
+      "cast": ["nehemiah", "shemaiah-neh-6-10"],
+      "notes": [
+        {
+          "at": "10",
+          "text": "Why Shemaiah was confined to his house is not clear. He may have been acting out a sign to make his warning seem real."
+        },
+        {
+          "at": "11",
+          "text": "Only priests could go into the temple building itself. A man like Nehemiah who went in to hide would break God's Law (Numbers 18:7)."
+        }
+      ]
+    },
+    {
+      "at": "15-19",
+      "title": "The wall finished",
+      "place": "jerusalem",
+      "cast": ["nehemiah"],
+      "notes": [
+        {
+          "at": "15",
+          "text": "The twenty-fifth of Elul fell in early October, about 445 BC. Counting back, the work began early in August."
+        },
+        {
+          "at": "18",
+          "text": "Tobiah's name means the LORD is good, so he may have worshiped Israel's God himself. His son Jehohanan's name honors the LORD too."
+        }
+      ]
+    }
+  ]
+}
