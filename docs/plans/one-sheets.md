@@ -92,7 +92,10 @@ are Powers in the eras they were kingdoms.)
 9. **Israel and this power:** ally, master, threat, rescuer, with the key events
 10. **Government and power structure:** king, nobles, governors, army
 11. **Religion:** gods, temples, priests, beliefs
-12. **Culture:** art, clothing, food, entertainment, architecture
+12. **Culture:** art, music and songs (instruments, surviving songs and hymns,
+    and a recording or careful reconstruction where one exists, for example
+    the Hurrian hymn from Ugarit, the oldest written melody), clothing, food,
+    entertainment and games, architecture
 13. **Language:** what they spoke and wrote (and the script), whether it
     survives today and who speaks it, a sample of their writing (a photo of a
     real inscription or tablet, with a short line translated), and, where a
@@ -168,12 +171,14 @@ A camp adds **On the route:** the stop before and after, on the journey map.
    Egyptian churches; Akkadian read aloud by scholars)
 5. **Way of life:** herders, farmers, traders, sea raiders, city dwellers
 6. **Dress and look:** from art of the time where possible
-7. **Government:** city kings, chiefs, councils
-8. **Religion:** gods and practices
-9. **Israel and this people:** the relationship and key events
-10. **Key figures from them**
-11. **What became of them:** absorbed, destroyed, scattered, still here
-12. **Outside the Bible:** records and finds (for example the Amarna letters,
+7. **Culture:** their art, music and songs, crafts and building, with real
+   examples where they survive
+8. **Government:** city kings, chiefs, councils
+9. **Religion:** gods and practices
+10. **Israel and this people:** the relationship and key events
+11. **Key figures from them**
+12. **What became of them:** absorbed, destroyed, scattered, still here
+13. **Outside the Bible:** records and finds (for example the Amarna letters,
     Egyptian reliefs)
 
 Parties of Jesus' day (Pharisees, Sadducees, Zealots) use the same sheet:
