@@ -206,7 +206,7 @@ export function GlossaryBrowser({
  * One entry. When it has a sheet the whole entry is the link to it (Rob,
  * 2026-12-08: "read the full sheet is repeated too much ... clicking the
  * entry jumps to the detail page"): the name's link stretches over the card,
- * an arrow floats in its top-right corner, level with the medallion, and the card shades on hover. The speaker and
+ * an arrow floats at the right, centred on the medallion, and the card shades on hover. The speaker and
  * the "Read in" and deep-dive links sit above it and keep their own clicks.
  */
 function Entry({ entry: e }: { entry: GlossaryEntry }) {
@@ -285,7 +285,7 @@ function Entry({ entry: e }: { entry: GlossaryEntry }) {
       {e.more && (
         <ArrowRight
           aria-hidden
-          className="absolute top-3 right-3 size-4 text-ink-muted transition-transform group-hover:translate-x-0.5 group-hover:text-ink"
+          className="absolute top-7 right-3 size-4 text-ink-muted transition-transform group-hover:translate-x-0.5 group-hover:text-ink"
         />
       )}
     </article>
