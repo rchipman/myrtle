@@ -29,6 +29,7 @@ import {
 } from "@/components/myrtle/collection-shelf";
 import { Disclosure } from "@/components/myrtle/disclosure";
 import { JourneyStation } from "@/components/myrtle/journey-station";
+import { ReviewPip } from "@/components/shell/journey-menu";
 import { PrefsRow } from "@/components/path/first-visit";
 import { RuledHeading } from "@/components/myrtle/ornament";
 import { QuoteBlock } from "@/components/myrtle/quote-block";
@@ -236,11 +237,21 @@ function Hub({
         aria-labelledby="who"
         className="-mt-2 flex flex-col items-center gap-4 text-center sm:flex-row sm:text-left"
       >
-        <span className="flex size-24 shrink-0 rounded-full ring-2 ring-ink ring-offset-4 ring-offset-page">
+        <span className="relative flex size-24 shrink-0 rounded-full ring-2 ring-ink ring-offset-4 ring-offset-page">
           {s.portrait ? (
             <Portrait id={s.portrait} size={96} variant="medallion" alt="" />
           ) : (
             <PortraitPlaceholder size={96} kind="place" variant="medallion" />
+          )}
+          {j.canReview && j.pending.length > 0 && (
+            <Link
+              href="/journey/review"
+              aria-label="A review is ready"
+              title="A review is ready"
+              className="absolute top-0 right-0 rounded-full transition-transform hover:scale-110 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus motion-reduce:transition-none"
+            >
+              <ReviewPip size="lg" className="ring-3 ring-page" />
+            </Link>
           )}
         </span>
         <div className="min-w-0 flex-1">

@@ -352,7 +352,7 @@ export function ReviewPip({
   size = "sm",
   className,
 }: {
-  size?: "sm" | "md";
+  size?: "sm" | "md" | "lg";
   className?: string;
 }) {
   return (
@@ -360,13 +360,13 @@ export function ReviewPip({
       aria-hidden
       className={cn(
         "grid place-items-center rounded-full bg-gilt text-surface-raised shadow-sm ring-2 ring-surface-raised",
-        size === "sm" ? "size-4" : "size-5",
+        { sm: "size-3.5", md: "size-5", lg: "size-6" }[size],
         className,
       )}
     >
       <Plus
         strokeWidth={3.5}
-        className={size === "sm" ? "size-2.5" : "size-3"}
+        className={{ sm: "size-2", md: "size-3", lg: "size-3.5" }[size]}
       />
     </span>
   );

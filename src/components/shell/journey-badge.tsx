@@ -119,7 +119,7 @@ export function JourneyBadge({
             )}
           </span>
           {reviewReady ? (
-            <ReviewPip className="absolute -top-1 -right-1" />
+            <ReviewPip className="absolute -top-0.5 -right-0.5" />
           ) : null}
         </span>
         {compact ? null : s ? (

@@ -455,3 +455,4 @@ Rob asked for bold to reinforce key points, and for the words of God and Jesus t
 - 2026-12-07: Streak card (Rob): one card showing the last seven days (not the calendar week, so a run across the weekend shows whole), consecutive active days joined into a chain, today ringed in gold, the best run on the right, and Save progress and Load as a footer inside the card.
 - 2026-12-07: Hub card fan (Rob): always five cards; the newest collected in colour on top, the rest filled with cards still to collect, muted (grey, faded), so one card never sits alone.
 - 2026-12-07: Review ready (Rob): a gold circle with a plus, the RPG "something to spend" mark, sits on the My Journey badge medallion and leads the menu row; the row subtitle is shortened so it no longer cuts off.
+- 2026-12-07: The review plus also sits on the My Journey page medallion, as a link to the review; both plus marks made a size smaller (Rob).
