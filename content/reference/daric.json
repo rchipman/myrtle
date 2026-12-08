@@ -1,0 +1,55 @@
+{
+  "id": "daric",
+  "kind": "money",
+  "placeholder": "artifact-coins",
+  "term": "daric",
+  "forms": ["darics"],
+  "summary": "A Persian gold coin of about 8.4 grams (0.3 oz), worth twenty silver coins, first struck by King Darius I.",
+  "body": [
+    "The daric was the gold coin of the Persian empire. Darius I brought it in before about 500 BC, and only the king could strike gold ones. It weighed about 8.4 grams, under a third of an ounce, and was almost pure gold. It showed the king running or kneeling with a bow.",
+    "When the exiles came home, the families gave 61,000 darics of gold toward rebuilding the temple (Ezra 2:69). Ezra later carried twenty gold bowls worth 1,000 darics (Ezra 8:27). That first gift is about 500 kg of gold, over half a ton.",
+    "Greeks thought the name came from Darius. Some scholars link it instead to an Old Persian word for gold. The Spartan king Agesilaus joked about the archer on the coin: he said thousands of Persian archers had driven him out of Asia, meaning the gold Persia paid his enemies."
+  ],
+  "modern": {
+    "quantity": "weight",
+    "min": 0.0084,
+    "max": 0.0084,
+    "assumed": 0.0084
+  },
+  "refs": ["Ezra 2:69", "Ezra 8:27", "1Chr 29:7"],
+  "claims": [
+    {
+      "text": "The returned families gave 61,000 darics of gold for the work on the house of God.",
+      "certainty": "scripture",
+      "refs": ["Ezra 2:69"]
+    },
+    {
+      "text": "Ezra weighed out twenty gold bowls valued at 1,000 darics.",
+      "certainty": "scripture",
+      "refs": ["Ezra 8:27"]
+    },
+    {
+      "text": "The daric was an Achaemenid gold coin of about 8.4 grams and 95.83% gold, worth twenty silver coins. Darius I introduced it, and it shows the king with a bow.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-daric", "wikipedia-darius-the-great"]
+    },
+    {
+      "text": "The Greeks believed the name came from Darius, while some scholars link it to an Old Persian word meaning golden.",
+      "certainty": "debated",
+      "sources": ["wikipedia-daric"],
+      "positions": [
+        {
+          "label": "Named for Darius",
+          "text": "Greek writers took the coin's name to come from King Darius.",
+          "sources": ["wikipedia-daric"]
+        },
+        {
+          "label": "From the word for gold",
+          "text": "Other scholars link it to Old Persian dari-, golden, and see the tie to Darius as a later folk explanation.",
+          "sources": ["wikipedia-daric"]
+        }
+      ]
+    }
+  ],
+  "status": "draft"
+}

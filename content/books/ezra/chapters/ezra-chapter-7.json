@@ -1,0 +1,42 @@
+{
+  "id": "ezra-chapter-7",
+  "book": "ezra",
+  "chapter": 7,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "In which year of King Artaxerxes did Ezra go up to Jerusalem?",
+      "choices": [
+        "The first year",
+        "The seventh year",
+        "The twentieth year",
+        "The thirty-second year"
+      ],
+      "answer": 1,
+      "explanation": "So in the seventh year of King Artaxerxes",
+      "ref": "Ezra 7:7"
+    },
+    {
+      "id": "q2",
+      "prompt": "How much salt did the king allow Ezra?",
+      "choices": ["A hundred cors", "Salt without limit", "None", "Ten baths"],
+      "answer": 1,
+      "explanation": "and salt without limit",
+      "ref": "Ezra 7:22"
+    },
+    {
+      "id": "q3",
+      "prompt": "What did Ezra say God had put into the king's heart?",
+      "choices": [
+        "To go to war",
+        "To honor the house of the LORD in Jerusalem",
+        "To build a palace",
+        "To leave Babylon"
+      ],
+      "answer": 1,
+      "explanation": "to so honor the house of the LORD in Jerusalem",
+      "ref": "Ezra 7:27"
+    }
+  ],
+  "status": "draft"
+}

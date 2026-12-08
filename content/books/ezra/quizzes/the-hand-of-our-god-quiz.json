@@ -1,0 +1,59 @@
+{
+  "id": "the-hand-of-our-god-quiz",
+  "idea": "the-hand-of-our-god",
+  "book": "ezra",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Who was missing when Ezra looked over the people at the canal?",
+      "choices": ["The priests", "The Levites", "The singers", "The children"],
+      "answer": 1,
+      "explanation": "I found no Levites there",
+      "ref": "Ezra 8:15",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "Why did Ezra not ask the king for soldiers?",
+      "choices": [
+        "The king had none to spare",
+        "He was ashamed, since he had told the king God protects those who seek him",
+        "The road was perfectly safe",
+        "The soldiers would not obey a priest"
+      ],
+      "answer": 1,
+      "explanation": "For I was ashamed to ask the king for an escort of soldiers and horsemen",
+      "ref": "Ezra 8:22",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "What did Ezra tell the priests about themselves and the articles?",
+      "choices": [
+        "They were holy to the LORD",
+        "They belonged to the king",
+        "They should be sold in Jerusalem",
+        "They should be hidden"
+      ],
+      "answer": 0,
+      "explanation": "You are holy to the LORD, and these articles are holy.",
+      "ref": "Ezra 8:28",
+      "page": 3
+    },
+    {
+      "id": "q4",
+      "prompt": "From what did the hand of God protect them on the way?",
+      "choices": [
+        "Floods and storms",
+        "Enemies and bandits",
+        "Sickness",
+        "Wild animals"
+      ],
+      "answer": 1,
+      "explanation": "to protect us from the hands of the enemies and bandits along the way",
+      "ref": "Ezra 8:31",
+      "page": 4
+    }
+  ],
+  "status": "draft"
+}

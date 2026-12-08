@@ -1,0 +1,76 @@
+{
+  "cues": [
+    {
+      "at": "1-14",
+      "to": "thing",
+      "title": "Those who went with Ezra",
+      "text": "The list names twelve family groups beside the priests and David's line, perhaps on purpose, as twelve stood for all Israel."
+    },
+    {
+      "at": "15-20",
+      "to": "name:iddo-ezra-8-17"
+    },
+    {
+      "at": "21-23",
+      "to": "event:ezra-sets-out"
+    },
+    {
+      "at": "24-30",
+      "to": "word:talent"
+    },
+    {
+      "at": "31-32",
+      "to": "idea:the-hand-of-our-god"
+    },
+    {
+      "at": "33-36",
+      "to": "event:ezra-reaches-jerusalem"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-14",
+      "title": "The families with Ezra",
+      "place": "babylon",
+      "cast": ["ezra", "artaxerxes", "david"],
+      "notes": [
+        {
+          "at": "2",
+          "text": "Hattush of David's line is also named in 1 Chronicles 3:22, among the descendants of Zerubbabel."
+        }
+      ]
+    },
+    {
+      "at": "15-30",
+      "title": "At the Ahava Canal",
+      "place": "ahava",
+      "cast": ["ezra", "iddo-ezra-8-17", "sherebiah"],
+      "notes": [
+        {
+          "at": "17",
+          "text": "Casiphia may have been a place where Levites lived and served together in exile. Its site is unknown."
+        },
+        {
+          "at": "27",
+          "text": "Polished bronze as fine as gold may have been a rare alloy. It counted among the treasure."
+        }
+      ]
+    },
+    {
+      "at": "31-36",
+      "title": "Safe in Jerusalem",
+      "place": "jerusalem",
+      "cast": ["ezra"],
+      "notes": [
+        {
+          "at": "32",
+          "text": "Ezra's group also rested three days after their arrival, as Nehemiah did later (Nehemiah 2:11)."
+        },
+        {
+          "at": "35",
+          "text": "Twelve bulls and ninety-six rams are multiples of twelve, one share for each tribe of Israel."
+        }
+      ]
+    }
+  ]
+}

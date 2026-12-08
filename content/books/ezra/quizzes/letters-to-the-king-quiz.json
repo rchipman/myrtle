@@ -1,0 +1,64 @@
+{
+  "id": "letters-to-the-king-quiz",
+  "idea": "letters-to-the-king",
+  "book": "ezra",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What did the neighbors first offer?",
+      "choices": [
+        "To buy the land",
+        "To help build",
+        "To pay the builders' taxes",
+        "To guard the city"
+      ],
+      "answer": 1,
+      "explanation": "Let us build with you",
+      "ref": "Ezra 4:2",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What did the people of the land do after they were refused?",
+      "choices": [
+        "They left for Egypt",
+        "They tried to make the builders afraid",
+        "They joined the Jews anyway",
+        "They sent gold to the temple"
+      ],
+      "answer": 1,
+      "explanation": "set out to discourage the people of Judah and make them afraid to build",
+      "ref": "Ezra 4:4",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "What did the letter to Artaxerxes call Jerusalem?",
+      "choices": [
+        "A holy city",
+        "A rebellious and wicked city",
+        "The king's favorite city",
+        "A city of priests"
+      ],
+      "answer": 1,
+      "explanation": "rebuilding that rebellious and wicked city",
+      "ref": "Ezra 4:12",
+      "page": 3
+    },
+    {
+      "id": "q4",
+      "prompt": "Until when did the work on the house of God stop?",
+      "choices": [
+        "The second year of Darius",
+        "The death of Cyrus",
+        "The coming of Ezra",
+        "The first year of Xerxes"
+      ],
+      "answer": 0,
+      "explanation": "until the second year of the reign of Darius king of Persia",
+      "ref": "Ezra 4:24",
+      "page": 4
+    }
+  ],
+  "status": "draft"
+}

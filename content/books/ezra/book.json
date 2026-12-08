@@ -1,0 +1,147 @@
+{
+  "id": "ezra",
+  "osis": "Ezra",
+  "title": "Ezra",
+  "genre": "history",
+  "bigIdea": "After the exile, Persian kings let the Jews go home. They rebuild the temple against fierce opposition, and later the scribe Ezra brings God's Law to Jerusalem and calls the people back to it.",
+  "context": {
+    "author": {
+      "text": "The book never names its writer. Chapters 1 to 6 tell the story in the third person, while much of chapters 7 to 10 is Ezra speaking as I. Jewish tradition credits Ezra himself, and many modern scholars think an editor built the book in stages from memoirs, lists and letters.",
+      "certainty": "debated",
+      "refs": ["Ezra 7:27-28", "Ezra 9:3"],
+      "sources": [
+        "talmud-bava-batra-14b-15a",
+        "ezra-rec-wikipedia-book-of-ezra",
+        "ezra-rec-wikipedia-ezra-nehemiah"
+      ],
+      "positions": [
+        {
+          "label": "Ezra wrote it",
+          "text": "The Talmud (Bava Batra 15a) says Ezra wrote his own book and the genealogies of Chronicles. Christian tradition long held the same, and the first-person chapters seem to support it.",
+          "sources": ["talmud-bava-batra-14b-15a", "wikipedia-ezra"]
+        },
+        {
+          "label": "Built in stages",
+          "text": "H. G. M. Williamson proposed three stages: the lists and letters were gathered first, the memoirs of Ezra and Nehemiah were put together about 400 BC, and Ezra 1 to 6 was written last, about 300 BC. Others date the final book earlier, or later.",
+          "sources": ["ezra-rec-wikipedia-ezra-nehemiah"]
+        }
+      ]
+    },
+    "setting": {
+      "text": "The book opens in Babylon in the first year of Cyrus, after Persia has conquered the Babylonian empire. The returned exiles live in the small province of Judah, ruled from far away by Persian kings and their governors west of the Euphrates.",
+      "certainty": "scripture",
+      "refs": ["Ezra 1:1", "Ezra 2:1", "Ezra 5:3"]
+    },
+    "date": {
+      "text": "The story runs from Cyrus's decree in about 538 BC to Ezra's reforms, over 80 years later. Most scholars date Ezra's journey to about 458 BC under Artaxerxes I, though some place it in about 398 BC under Artaxerxes II. The book itself may have reached its final form between about 400 and 300 BC.",
+      "certainty": "debated",
+      "refs": ["Ezra 1:1", "Ezra 6:15", "Ezra 7:7-8"],
+      "sources": [
+        "ezra-rec-wikipedia-book-of-ezra",
+        "ezra-rec-wikipedia-ezra-nehemiah",
+        "wikipedia-artaxerxes-i"
+      ],
+      "positions": [
+        {
+          "label": "About 458 BC",
+          "text": "If the king of Ezra 7 is Artaxerxes I, Ezra arrived in his seventh year, about 458 BC, some years before Nehemiah came in 445 BC. This is the order the Bible gives and the view most widely held.",
+          "sources": [
+            "ezra-rec-wikipedia-book-of-ezra",
+            "wikipedia-artaxerxes-i"
+          ]
+        },
+        {
+          "label": "About 398 BC",
+          "text": "Since 1890 some scholars have argued that the king was Artaxerxes II, which would put Ezra in about 398 BC, after Nehemiah. A few read the seventh year as the thirty-seventh, about 428 BC.",
+          "sources": [
+            "ezra-rec-wikipedia-book-of-ezra",
+            "ezra-rec-wikipedia-ezra-nehemiah"
+          ]
+        }
+      ]
+    },
+    "manuscripts": {
+      "text": "Ezra and Nehemiah were one book in the Hebrew Bible, split in Latin Bibles from about the 800s and in printed Hebrew Bibles from 1516 or 1517. The oldest copy is a Dead Sea Scrolls fragment, 4QEzra, with parts of chapters 4 to 6, copied under the Hasmonean kings, roughly 140 to 40 BC. Large parts of the book are written in Aramaic, the language of Persian government, not Hebrew. Full copies survive in the Codex Amiatinus (about AD 700), the Aleppo Codex (900s) and the Leningrad Codex (1008).",
+      "certainty": "consensus",
+      "sources": [
+        "ezra-rec-wikipedia-book-of-ezra",
+        "wikipedia-aleppo-codex",
+        "wikipedia-leningrad-codex"
+      ]
+    }
+  },
+  "storyPlace": "return",
+  "readingMinutes": 35,
+  "arcs": [
+    {
+      "id": "home-from-babylon",
+      "title": "Home from Babylon",
+      "range": "Ezra 1-2",
+      "summary": "Cyrus king of Persia lets the Jews go home to rebuild the house of the LORD, and gives back the gold and silver vessels Nebuchadnezzar took. Over forty thousand people make the journey, listed family by family.",
+      "era": "return"
+    },
+    {
+      "id": "the-altar-and-the-foundation",
+      "title": "The altar and the foundation",
+      "range": "Ezra 3",
+      "summary": "The people set up the altar and keep the Feast of Tabernacles among the ruins. When the temple's foundation is laid, the young shout for joy while the old, who remember Solomon's temple, weep aloud.",
+      "era": "return"
+    },
+    {
+      "id": "stopped-and-started",
+      "title": "Stopped and started",
+      "range": "Ezra 4-6",
+      "summary": "Neighbors who are turned away try to stop the building, and letters fly to the Persian court. Then the prophets Haggai and Zechariah stir the builders, Darius finds Cyrus's old decree, and the temple is finished and dedicated with joy.",
+      "era": "return"
+    },
+    {
+      "id": "ezra-comes",
+      "title": "Ezra comes",
+      "range": "Ezra 7-8",
+      "summary": "Many years later Ezra, a priest and a scribe skilled in the Law of Moses, comes from Babylon with a letter from King Artaxerxes. He leads a second group home without soldiers, trusting the hand of God, and carries a fortune in gifts for the temple.",
+      "era": "return"
+    },
+    {
+      "id": "the-broken-faith",
+      "title": "The broken faith",
+      "range": "Ezra 9-10",
+      "summary": "Ezra learns that many men, leaders among them, have married women of the peoples around them. He tears his clothes and prays in shame, and the people agree to send the foreign wives and their children away, in one of the Bible's hardest chapters.",
+      "era": "return"
+    }
+  ],
+  "tags": {
+    "passages": [
+      "Ezra 1:1-4",
+      "Ezra 3:10-13",
+      "Ezra 4:1-5",
+      "Ezra 5:1-5",
+      "Ezra 6:1-15",
+      "Ezra 7:6-10",
+      "Ezra 8:21-23",
+      "Ezra 9:5-15",
+      "Ezra 10:1-5",
+      "Ezra 10:44"
+    ],
+    "people": [
+      "ezra",
+      "cyrus",
+      "zerubbabel",
+      "joshua-the-high-priest",
+      "haggai",
+      "zechariah-the-prophet",
+      "darius",
+      "artaxerxes",
+      "tattenai"
+    ],
+    "places": [
+      "babylon",
+      "persia",
+      "jerusalem",
+      "jerusalem-temple",
+      "ecbatana",
+      "ahava"
+    ],
+    "themes": ["providence", "law", "covenant", "hope", "nations"]
+  },
+  "status": "draft"
+}

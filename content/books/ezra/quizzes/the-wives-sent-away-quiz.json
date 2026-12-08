@@ -1,0 +1,59 @@
+{
+  "id": "the-wives-sent-away-quiz",
+  "idea": "the-wives-sent-away",
+  "book": "ezra",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Who first proposed a covenant to send away the foreign wives?",
+      "choices": ["Ezra", "Shecaniah", "Zerubbabel", "The king of Persia"],
+      "answer": 1,
+      "explanation": "Then Shecaniah son of Jehiel, an Elamite, said to Ezra",
+      "ref": "Ezra 10:2",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What was the weather when the people gathered in the square?",
+      "choices": [
+        "Scorching heat",
+        "Heavy rain",
+        "A dust storm",
+        "Snow and ice"
+      ],
+      "answer": 1,
+      "explanation": "trembling regarding this matter and because of the heavy rain",
+      "ref": "Ezra 10:9",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "Did everyone agree with the plan?",
+      "choices": [
+        "Yes, every man agreed",
+        "No, a few men opposed it",
+        "No, the priests refused",
+        "Only the women agreed"
+      ],
+      "answer": 1,
+      "explanation": "Only Jonathan son of Asahel and Jahzeiah son of Tikvah, supported by Meshullam and Shabbethai the Levite, opposed this plan.",
+      "ref": "Ezra 10:15",
+      "page": 3
+    },
+    {
+      "id": "q4",
+      "prompt": "What does the last verse of the book say?",
+      "choices": [
+        "The temple was finished",
+        "Some of the men had children by these wives",
+        "Ezra returned to Babylon",
+        "The walls were rebuilt"
+      ],
+      "answer": 1,
+      "explanation": "some of them had children by these wives",
+      "ref": "Ezra 10:44",
+      "page": 4
+    }
+  ],
+  "status": "draft"
+}

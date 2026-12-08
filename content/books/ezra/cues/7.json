@@ -1,0 +1,68 @@
+{
+  "cues": [
+    {
+      "at": "1-5",
+      "to": "word:high-priest"
+    },
+    {
+      "at": "6",
+      "to": "word:scribe"
+    },
+    {
+      "at": "7-10",
+      "to": "idea:ezra-set-his-heart"
+    },
+    {
+      "at": "11-20",
+      "to": "name:artaxerxes"
+    },
+    {
+      "at": "21-24",
+      "to": "word:talent"
+    },
+    {
+      "at": "25-26",
+      "to": "thing",
+      "title": "Judges for the whole region",
+      "text": "The letter gave Ezra power to appoint judges for all who knew God's laws west of the Euphrates, and to teach those who did not."
+    },
+    {
+      "at": "27-28",
+      "to": "name:ezra"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-10",
+      "title": "Ezra goes up",
+      "place": "babylon",
+      "cast": ["ezra", "artaxerxes", "aaron", "moses"],
+      "notes": [
+        {
+          "at": "1",
+          "text": "The list of Ezra's fathers skips some names, as such lists often did. It ties him to Aaron, the first high priest."
+        },
+        {
+          "at": "9",
+          "text": "The trip of about four months covered roughly 1,450 km (900 miles), going the long way around the desert."
+        }
+      ]
+    },
+    {
+      "at": "11-28",
+      "title": "The king's letter",
+      "place": "babylon",
+      "cast": ["artaxerxes", "ezra"],
+      "notes": [
+        {
+          "at": "12",
+          "text": "From verse 12 to verse 26 the letter is in Aramaic, like the letters in chapters 4 to 6."
+        },
+        {
+          "at": "22",
+          "text": "A bath was a liquid measure of perhaps 22 liters (about 6 gallons). A hundred baths of wine is a large gift."
+        }
+      ]
+    }
+  ]
+}

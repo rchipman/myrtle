@@ -1,0 +1,39 @@
+{
+  "kind": "person",
+  "id": "tattenai",
+  "name": "Tattenai",
+  "say": {
+    "respell": "TAT-uh-nye"
+  },
+  "original": {
+    "lang": "aramaic",
+    "text": "תַּתְּנַי",
+    "translit": "Tattenai"
+  },
+  "aliases": ["Tattannu"],
+  "placeholder": "man",
+  "summary": "A Persian governor west of the Euphrates. He asked who let the Jews rebuild the temple and wrote to King Darius. Then he did what the king told him.",
+  "claims": [
+    {
+      "text": "Tattenai asked the builders who had authorized them to rebuild the temple and asked for their names.",
+      "certainty": "scripture",
+      "refs": ["Ezra 5:3-4"]
+    },
+    {
+      "text": "Tattenai wrote to Darius asking for a search of the royal archives, and carried out the king's reply with diligence.",
+      "certainty": "scripture",
+      "refs": ["Ezra 5:6-17", "Ezra 6:13"]
+    },
+    {
+      "text": "A Babylonian clay tablet dated to 502 BC names a servant of Tattannu, governor of Across-the-River, which many take to be the same man.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-tattenai"]
+    }
+  ],
+  "tags": {
+    "passages": ["Ezra 5:3-17", "Ezra 6:6-13"],
+    "people": ["darius", "zerubbabel"],
+    "places": ["jerusalem", "jerusalem-temple"]
+  },
+  "status": "draft"
+}

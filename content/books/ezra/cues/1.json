@@ -1,0 +1,54 @@
+{
+  "cues": [
+    {
+      "at": "1",
+      "to": "name:cyrus"
+    },
+    {
+      "at": "2-4",
+      "to": "event:cyrus-decree"
+    },
+    {
+      "at": "5-6",
+      "to": "idea:the-lord-stirred-cyrus"
+    },
+    {
+      "at": "7-11",
+      "to": "event:the-vessels-handed-over"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-4",
+      "title": "Cyrus's proclamation",
+      "place": "babylon",
+      "cast": ["cyrus"],
+      "notes": [
+        {
+          "at": "1",
+          "text": "The first year of Cyrus here means his first year as king of Babylon, about 538 BC. He had ruled Persia for some twenty years before that."
+        },
+        {
+          "at": "3",
+          "text": "The God of heaven was a title the Persians themselves used for the God of the Jews. It appears again and again in the book's letters."
+        }
+      ]
+    },
+    {
+      "at": "5-11",
+      "title": "The vessels counted out",
+      "place": "babylon",
+      "cast": ["cyrus", "mithredath", "zerubbabel"],
+      "notes": [
+        {
+          "at": "6",
+          "text": "The neighbors' gifts recall the Exodus, when the Israelites left Egypt with silver and gold from their neighbors (Exodus 12:35-36)."
+        },
+        {
+          "at": "8",
+          "text": "Mithredath is a Persian name meaning given by Mithra, a Persian god."
+        }
+      ]
+    }
+  ]
+}

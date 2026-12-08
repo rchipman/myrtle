@@ -1,0 +1,42 @@
+{
+  "id": "ezra-chapter-4",
+  "book": "ezra",
+  "chapter": 4,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Which Assyrian king did the neighbors say had brought them there?",
+      "choices": [
+        "Sennacherib",
+        "Esarhaddon",
+        "Tiglath-pileser",
+        "Shalmaneser"
+      ],
+      "answer": 1,
+      "explanation": "King Esar-haddon of Assyria",
+      "ref": "Ezra 4:2"
+    },
+    {
+      "id": "q2",
+      "prompt": "In what language was the letter to Artaxerxes written?",
+      "choices": ["Hebrew", "Greek", "Aramaic", "Egyptian"],
+      "answer": 2,
+      "explanation": "It was written in Aramaic and then translated.",
+      "ref": "Ezra 4:7"
+    },
+    {
+      "id": "q3",
+      "prompt": "What did the letter warn would happen if the city was rebuilt?",
+      "choices": [
+        "The Jews would attack Babylon",
+        "No more tribute, duty, or toll would be paid",
+        "The river would flood",
+        "Egypt would invade"
+      ],
+      "answer": 1,
+      "explanation": "they will not pay tribute, duty, or toll",
+      "ref": "Ezra 4:13"
+    }
+  ],
+  "status": "draft"
+}

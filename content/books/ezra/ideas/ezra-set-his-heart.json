@@ -1,0 +1,101 @@
+{
+  "id": "ezra-set-his-heart",
+  "book": "ezra",
+  "arc": "ezra-comes",
+  "order": 7,
+  "title": "Ezra set his heart",
+  "body": [
+    "Chapter 7 jumps ahead nearly sixty years. In the reign of Artaxerxes, Ezra comes up from Babylon. He is a priest whose family line runs back to Aaron, and a scribe skilled in the Law of Moses. The king grants him everything he asks, for the hand of the LORD his God is on him.",
+    "The journey took four months, from the first day of the first month to the first day of the fifth. The book gives the reason it went well: Ezra had set his heart to study the Law of the LORD, to practice it, and to teach it in Israel. Many teachers point to the order: learn it, live it, then teach it.",
+    "Artaxerxes gave Ezra a letter in Aramaic. Any Israelite who wished could go with him. He carried silver and gold from the king and his counselors, could draw on the royal treasuries west of the Euphrates, and was to appoint judges and teach God's laws. Temple workers were freed from taxes.",
+    "Here Ezra begins to speak as I. He blesses the LORD for putting it into the king's heart to honor the temple. Because the hand of the LORD my God was upon me, he says, I took courage and gathered the leaders of Israel."
+  ],
+  "heads": ["Study, practice, teach", "The king's letter", "I took courage"],
+  "verses": ["Ezra 7:1-6", "Ezra 7:8-10", "Ezra 7:11-26", "Ezra 7:27-28"],
+  "deeper": [
+    "Jewish tradition gives Ezra a place close to Moses. The Talmud (Sanhedrin 21b) says Ezra would have been worthy to receive the Torah if Moses had not come first, and credits him with bringing in the square Hebrew letters still used today. Tradition also links him with the Great Assembly and with reading the Torah aloud on Mondays and Thursdays.",
+    "In Nehemiah 8, Ezra stands on a wooden platform and reads the Law to all the people, while Levites explain it so they can understand. Many see that scene as the start of reading and teaching Scripture in public, the pattern of the synagogue and the church.",
+    "The Catholic Church honors Ezra as a saint on July 13. The question of which Artaxerxes sent him is debated, as the claim below explains."
+  ],
+  "quotes": [
+    {
+      "ref": "Ezra 7:6",
+      "translation": "BSB",
+      "text": "this Ezra came up from Babylon. He was a scribe skilled in the Law of Moses, which the LORD, the God of Israel, had given. The king had granted Ezra all his requests, for the hand of the LORD his God was upon him."
+    },
+    {
+      "ref": "Ezra 7:10",
+      "translation": "BSB",
+      "text": "For Ezra had set his heart to study the Law of the LORD, to practice it, and to teach its statutes and ordinances in Israel."
+    },
+    {
+      "ref": "Ezra 7:28",
+      "translation": "BSB",
+      "text": "and who has shown me favor before the king, his counselors, and all his powerful officials. And because the hand of the LORD my God was upon me, I took courage and gathered the leaders of Israel to return with me."
+    }
+  ],
+  "whereToRead": ["Ezra 7:1-28", "Neh 8:1-8"],
+  "claims": [
+    {
+      "text": "Ezra was a priest descended from Aaron and a scribe skilled in the Law of Moses.",
+      "certainty": "scripture",
+      "refs": ["Ezra 7:1-6"]
+    },
+    {
+      "text": "Ezra left Babylon on the first day of the first month and reached Jerusalem on the first day of the fifth month.",
+      "certainty": "scripture",
+      "refs": ["Ezra 7:9"]
+    },
+    {
+      "text": "Ezra had set his heart to study the Law of the LORD, to practice it, and to teach it in Israel.",
+      "certainty": "scripture",
+      "refs": ["Ezra 7:10"]
+    },
+    {
+      "text": "Artaxerxes's letter let Israelites go with Ezra, sent silver and gold, and gave him power to appoint judges and teach God's laws.",
+      "certainty": "scripture",
+      "refs": ["Ezra 7:12-26"]
+    },
+    {
+      "text": "The Talmud says Ezra would have been worthy to receive the Torah had Moses not preceded him, and that the Torah was given again in his day in the Assyrian script.",
+      "certainty": "tradition",
+      "sources": ["talmud-sanhedrin-21b"]
+    },
+    {
+      "text": "Jewish tradition credits Ezra with the Great Assembly and with rulings such as public Torah reading on Mondays and Thursdays. The Catholic Church keeps his feast on July 13.",
+      "certainty": "tradition",
+      "sources": ["wikipedia-ezra"]
+    },
+    {
+      "text": "When did Ezra come to Jerusalem?",
+      "certainty": "debated",
+      "sources": ["ezra-rec-wikipedia-book-of-ezra", "wikipedia-artaxerxes-i"],
+      "positions": [
+        {
+          "label": "About 458 BC",
+          "text": "If the king was Artaxerxes I, Ezra came in his seventh year, about 458 BC, before Nehemiah. This is the most widely accepted dating.",
+          "sources": [
+            "ezra-rec-wikipedia-book-of-ezra",
+            "wikipedia-artaxerxes-i"
+          ]
+        },
+        {
+          "label": "About 398 BC",
+          "text": "Some scholars think the king was Artaxerxes II, which would place Ezra in about 398 BC, after Nehemiah.",
+          "sources": ["ezra-rec-wikipedia-book-of-ezra"]
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "passages": ["Ezra 7:1-28", "Neh 8:1-8"],
+    "people": ["ezra", "artaxerxes", "aaron", "moses"],
+    "places": ["babylon", "jerusalem", "persia"],
+    "themes": ["law"]
+  },
+  "card": {
+    "summary": "Ezra, a priest and scribe, comes from Babylon with the king's letter, having set his heart to study God's Law, live it and teach it.",
+    "quote": 1
+  },
+  "status": "draft"
+}

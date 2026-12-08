@@ -1,0 +1,42 @@
+{
+  "id": "ezra-chapter-6",
+  "book": "ezra",
+  "chapter": 6,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "How high did Cyrus's decree say the temple should be?",
+      "choices": [
+        "Thirty cubits",
+        "Sixty cubits",
+        "One hundred cubits",
+        "Twelve cubits"
+      ],
+      "answer": 1,
+      "explanation": "It is to be sixty cubits high and sixty cubits wide",
+      "ref": "Ezra 6:3"
+    },
+    {
+      "id": "q2",
+      "prompt": "What did Darius ask the priests to pray for?",
+      "choices": [
+        "Rain for the crops",
+        "The life of the king and his sons",
+        "The fall of Egypt",
+        "Peace with Greece"
+      ],
+      "answer": 1,
+      "explanation": "pray for the lives of the king and his sons",
+      "ref": "Ezra 6:10"
+    },
+    {
+      "id": "q3",
+      "prompt": "How long did they keep the Feast of Unleavened Bread?",
+      "choices": ["One day", "Three days", "Seven days", "Forty days"],
+      "answer": 2,
+      "explanation": "For seven days they kept the Feast of Unleavened Bread with joy",
+      "ref": "Ezra 6:22"
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,52 @@
+{
+  "cues": [
+    {
+      "at": "1-2",
+      "to": "thing",
+      "title": "The peoples of the land",
+      "text": "The report names old peoples such as the Canaanites and Jebusites, along with Ammonites, Moabites and Egyptians. Some of those peoples no longer existed by name, so the list may describe ways of life, not exact families."
+    },
+    {
+      "at": "3-5",
+      "to": "event:ezra-prays"
+    },
+    {
+      "at": "6-15",
+      "to": "idea:ezras-prayer"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-5",
+      "title": "Sitting in horror",
+      "place": "jerusalem",
+      "cast": ["ezra"],
+      "notes": [
+        {
+          "at": "3",
+          "text": "Tearing clothes was a sign of grief. Pulling out one's own hair was rarer and showed even deeper shock."
+        },
+        {
+          "at": "5",
+          "text": "The evening offering was a set time of prayer, in the late afternoon. Ezra waits until then to pray aloud."
+        }
+      ]
+    },
+    {
+      "at": "6-15",
+      "title": "Ezra's confession",
+      "place": "jerusalem",
+      "cast": ["ezra"],
+      "notes": [
+        {
+          "at": "8",
+          "text": "A peg in His holy place may mean a tent peg, a small but firm hold. It could also be a peg on a wall where things hang safely."
+        },
+        {
+          "at": "9",
+          "text": "The wall here may be a picture of protection, since Jerusalem's walls were not rebuilt until Nehemiah."
+        }
+      ]
+    }
+  ]
+}

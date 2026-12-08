@@ -1,0 +1,54 @@
+{
+  "id": "the-vessels-come-home-quiz",
+  "idea": "the-vessels-come-home",
+  "book": "ezra",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Who had carried the temple's articles away from Jerusalem?",
+      "choices": ["Cyrus", "Nebuchadnezzar", "Pharaoh", "Sennacherib"],
+      "answer": 1,
+      "explanation": "that Nebuchadnezzar had carried away from Jerusalem",
+      "ref": "Ezra 1:7",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "To whom were the articles counted out?",
+      "choices": [
+        "Ezra the scribe",
+        "Sheshbazzar the prince of Judah",
+        "Jeshua the priest",
+        "Haggai the prophet"
+      ],
+      "answer": 1,
+      "explanation": "who counted them out to Sheshbazzar the prince of Judah",
+      "ref": "Ezra 1:8",
+      "page": 1
+    },
+    {
+      "id": "q3",
+      "prompt": "How many gold and silver articles were there in all?",
+      "choices": ["540", "1,000", "5,400", "42,360"],
+      "answer": 2,
+      "explanation": "In all, there were 5,400 gold and silver articles.",
+      "ref": "Ezra 1:11",
+      "page": 2
+    },
+    {
+      "id": "q4",
+      "prompt": "What did the families give toward rebuilding?",
+      "choices": [
+        "61,000 darics of gold",
+        "A thousand cedar logs",
+        "Twelve golden lampstands",
+        "Nothing until the temple was done"
+      ],
+      "answer": 0,
+      "explanation": "61,000 darics of gold, 5,000 minas of silver, and 100 priestly garments",
+      "ref": "Ezra 2:69",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

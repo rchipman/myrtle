@@ -1,0 +1,41 @@
+{
+  "kind": "place",
+  "id": "ecbatana",
+  "name": "Ecbatana",
+  "say": {
+    "respell": "ek-BAT-uh-nuh"
+  },
+  "original": {
+    "lang": "aramaic",
+    "text": "אַחְמְתָא",
+    "translit": "Aḥmeta",
+    "meaning": "from Old Persian Hagmatana, the place of gathering"
+  },
+  "aliases": ["Achmetha", "Hamadan"],
+  "placeholder": "place-exile",
+  "summary": "The old capital of Media and a summer home of the Persian kings, in the mountains of western Iran. Cyrus's decree about the temple was found in its fortress. It is the modern city of Hamadan.",
+  "claims": [
+    {
+      "text": "A scroll recording Cyrus's decree about the house of God was found in the fortress of Ecbatana, in the province of Media.",
+      "certainty": "scripture",
+      "refs": ["Ezra 6:2-3"]
+    },
+    {
+      "text": "Ecbatana, Hagmatana in Old Persian, was the capital of the Medes and later the summer capital of the Persian kings. It is identified with Hamadan in Iran.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-ecbatana"]
+    }
+  ],
+  "tags": {
+    "passages": ["Ezra 6:2"],
+    "people": ["darius", "cyrus"],
+    "places": ["persia"]
+  },
+  "location": {
+    "lat": 34.8064,
+    "lon": 48.5161,
+    "confidence": "certain",
+    "sources": ["wikipedia-ecbatana"]
+  },
+  "status": "draft"
+}

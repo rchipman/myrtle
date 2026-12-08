@@ -1,0 +1,42 @@
+{
+  "id": "ezra-chapter-2",
+  "book": "ezra",
+  "chapter": 2,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Who carried the exiles away to Babylon in the first place?",
+      "choices": ["Cyrus", "Nebuchadnezzar", "Darius", "Pharaoh Neco"],
+      "answer": 1,
+      "explanation": "carried away to Babylon by Nebuchadnezzar its king",
+      "ref": "Ezra 2:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "What happened to priests who could not find their family records?",
+      "choices": [
+        "They were made Levites",
+        "They were excluded from the priesthood as unclean",
+        "They were sent back to Babylon",
+        "They became the leaders"
+      ],
+      "answer": 1,
+      "explanation": "so were excluded from the priesthood as unclean",
+      "ref": "Ezra 2:62"
+    },
+    {
+      "id": "q3",
+      "prompt": "Until when were those priests told not to eat the most holy things?",
+      "choices": [
+        "Until the temple was finished",
+        "Until a priest could consult the Urim and Thummim",
+        "Until Ezra arrived",
+        "Until the next Passover"
+      ],
+      "answer": 1,
+      "explanation": "until there was a priest to consult the Urim and Thummim",
+      "ref": "Ezra 2:63"
+    }
+  ],
+  "status": "draft"
+}

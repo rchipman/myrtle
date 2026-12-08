@@ -1,0 +1,80 @@
+{
+  "cues": [
+    {
+      "at": "1-4",
+      "to": "name:shecaniah-ezra-10-2"
+    },
+    {
+      "at": "5-8",
+      "to": "name:ezra"
+    },
+    {
+      "at": "9-14",
+      "to": "event:the-assembly-in-the-rain"
+    },
+    {
+      "at": "15",
+      "to": "name:jonathan-ezra-10-15"
+    },
+    {
+      "at": "16-17",
+      "to": "thing",
+      "title": "Three months of hearings",
+      "text": "The family heads met from the first day of the tenth month to the first day of the first month, looking into each case one at a time."
+    },
+    {
+      "at": "18-44",
+      "to": "idea:the-wives-sent-away"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-8",
+      "title": "A covenant proposed",
+      "place": "jerusalem",
+      "cast": ["ezra", "shecaniah-ezra-10-2", "jehohanan-ezra-10-6"],
+      "notes": [
+        {
+          "at": "2",
+          "text": "Shecaniah was from the family of Elam. Verse 26 lists a Jehiel of Elam's family among the men who had married foreign wives, perhaps his own father."
+        },
+        {
+          "at": "6",
+          "text": "Ezra's fast echoes Moses, who neither ate nor drank for forty days after Israel's sin with the golden calf (Deuteronomy 9:18)."
+        }
+      ]
+    },
+    {
+      "at": "9-17",
+      "title": "In the rain",
+      "place": "jerusalem",
+      "cast": ["ezra", "jonathan-ezra-10-15", "meshullam"],
+      "notes": [
+        {
+          "at": "9",
+          "text": "The ninth month, Kislev, falls in November and December, the start of the cold rainy season in Jerusalem."
+        },
+        {
+          "at": "15",
+          "text": "The book does not say whether these men thought the plan too harsh or not strict enough."
+        }
+      ]
+    },
+    {
+      "at": "18-44",
+      "title": "The list of names",
+      "place": "jerusalem",
+      "cast": ["joshua-ezra-2-2"],
+      "notes": [
+        {
+          "at": "18",
+          "text": "Even the high priest Jeshua's own family was on the list, and the priests are named first."
+        },
+        {
+          "at": "44",
+          "text": "The Hebrew of this last verse is hard to read. The old Greek book of 1 Esdras says the men sent the women away with their children; the BSB keeps to the plainer reading that some had children."
+        }
+      ]
+    }
+  ]
+}

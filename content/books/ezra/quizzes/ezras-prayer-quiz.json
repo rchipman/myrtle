@@ -1,0 +1,64 @@
+{
+  "id": "ezras-prayer-quiz",
+  "idea": "ezras-prayer",
+  "book": "ezra",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What did Ezra do when he heard the report?",
+      "choices": [
+        "He sent a letter to the king",
+        "He tore his tunic and cloak and sat down in horror",
+        "He went back to Babylon",
+        "He called for a feast"
+      ],
+      "answer": 1,
+      "explanation": "I tore my tunic and cloak, pulled out some hair from my head and beard, and sat down in horror",
+      "ref": "Ezra 9:3",
+      "page": 2
+    },
+    {
+      "id": "q2",
+      "prompt": "When did Ezra get up to pray?",
+      "choices": [
+        "At sunrise",
+        "At the evening offering",
+        "At midnight",
+        "On the Sabbath"
+      ],
+      "answer": 1,
+      "explanation": "At the evening offering, I got up from my humiliation",
+      "ref": "Ezra 9:5",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "How high did Ezra say their iniquities were?",
+      "choices": [
+        "Higher than the walls",
+        "Higher than our heads",
+        "Higher than the mountains",
+        "Higher than the temple"
+      ],
+      "answer": 1,
+      "explanation": "our iniquities are higher than our heads",
+      "ref": "Ezra 9:6",
+      "page": 3
+    },
+    {
+      "id": "q4",
+      "prompt": "How does Ezra describe God at the end of his prayer?",
+      "choices": [
+        "You are righteous",
+        "You are far away",
+        "You are angry forever",
+        "You are silent"
+      ],
+      "answer": 0,
+      "explanation": "O LORD, God of Israel, You are righteous!",
+      "ref": "Ezra 9:15",
+      "page": 4
+    }
+  ],
+  "status": "draft"
+}

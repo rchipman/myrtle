@@ -1,0 +1,50 @@
+{
+  "kind": "person",
+  "id": "ezra",
+  "name": "Ezra",
+  "say": {
+    "respell": "EZ-ruh"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "עֶזְרָא",
+    "translit": "Ezra",
+    "meaning": "help, probably short for Azaryahu, Yah helps"
+  },
+  "aliases": [],
+  "placeholder": "man",
+  "summary": "A priest and scribe who knew the Law of Moses well. He came from Babylon to Jerusalem with a letter from the Persian king. He taught God's Law and set the people's worship in order.",
+  "claims": [
+    {
+      "text": "Ezra was a priest descended from Aaron and a scribe skilled in the Law of Moses.",
+      "certainty": "scripture",
+      "refs": ["Ezra 7:1-6"]
+    },
+    {
+      "text": "Ezra had set his heart to study the Law of the LORD, to practice it, and to teach it in Israel.",
+      "certainty": "scripture",
+      "refs": ["Ezra 7:10"]
+    },
+    {
+      "text": "Ezra read the Law aloud to all the people in Jerusalem from a wooden platform.",
+      "certainty": "scripture",
+      "refs": ["Neh 8:1-8"]
+    },
+    {
+      "text": "Jewish tradition credits Ezra with leading the Great Assembly and with ten rulings, among them reading the Torah on Mondays and Thursdays. His name is probably short for Azaryahu, Yah helps.",
+      "certainty": "tradition",
+      "sources": ["wikipedia-ezra", "je-ezra-the-scribe"]
+    },
+    {
+      "text": "A shrine at al-Uzair on the Tigris in southern Iraq is popularly held to be his tomb, though Josephus says he was buried in Jerusalem.",
+      "certainty": "tradition",
+      "sources": ["wikipedia-ezras-tomb"]
+    }
+  ],
+  "tags": {
+    "passages": ["Ezra 7-10", "Neh 8:1-12"],
+    "people": ["artaxerxes", "aaron", "moses"],
+    "places": ["babylon", "jerusalem", "ahava"]
+  },
+  "status": "draft"
+}

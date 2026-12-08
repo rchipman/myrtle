@@ -1,0 +1,86 @@
+{
+  "cues": [
+    {
+      "at": "1-3",
+      "to": "name:zerubbabel"
+    },
+    {
+      "at": "4-5",
+      "to": "idea:letters-to-the-king"
+    },
+    {
+      "at": "6",
+      "to": "name:ahasuerus"
+    },
+    {
+      "at": "7-10",
+      "to": "name:rehum-ezra-4-8"
+    },
+    {
+      "at": "11-16",
+      "to": "event:the-letter-from-samaria"
+    },
+    {
+      "at": "17-22",
+      "to": "name:artaxerxes"
+    },
+    {
+      "at": "23",
+      "to": "word:tribute"
+    },
+    {
+      "at": "24",
+      "to": "name:darius"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-5",
+      "title": "Help refused",
+      "place": "jerusalem",
+      "cast": ["zerubbabel", "joshua-ezra-2-2", "esarhaddon"],
+      "notes": [
+        {
+          "at": "2",
+          "text": "Esar-haddon ruled Assyria about 681 to 669 BC. Assyria moved peoples in and out of conquered lands to break up old loyalties."
+        },
+        {
+          "at": "5",
+          "text": "Cyrus died about 530 BC. Darius came to the throne about 522 BC, so the delay was nearly twenty years."
+        }
+      ]
+    },
+    {
+      "at": "6-16",
+      "title": "A letter to the king",
+      "place": "samaria",
+      "cast": ["ahasuerus", "artaxerxes", "rehum-ezra-4-8", "shimshai"],
+      "notes": [
+        {
+          "at": "8",
+          "text": "From this verse the book switches from Hebrew to Aramaic, the language of Persian government. It stays in Aramaic until 6:18."
+        },
+        {
+          "at": "14",
+          "text": "To eat the salt of the palace was to be on the king's payroll and owe him loyalty."
+        }
+      ]
+    },
+    {
+      "at": "17-24",
+      "title": "The work stopped",
+      "place": "jerusalem",
+      "cast": ["artaxerxes", "darius"],
+      "notes": [
+        {
+          "at": "19",
+          "text": "The search of the records was not wrong: Jerusalem had rebelled against both Assyria and Babylon."
+        },
+        {
+          "at": "23",
+          "text": "The letter that stopped the work came under Artaxerxes, but verse 24 goes back in time to the temple, which waited until Darius."
+        }
+      ]
+    }
+  ]
+}

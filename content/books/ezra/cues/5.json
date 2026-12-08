@@ -1,0 +1,67 @@
+{
+  "cues": [
+    {
+      "at": "1-2",
+      "to": "name:haggai"
+    },
+    {
+      "at": "3-5",
+      "to": "name:tattenai"
+    },
+    {
+      "at": "6-10",
+      "to": "thing",
+      "title": "A Persian report",
+      "text": "Tattenai's letter reads like a real inspector's report: what he saw, the questions he asked and the names he wrote down."
+    },
+    {
+      "at": "11-16",
+      "to": "name:zerubbabel"
+    },
+    {
+      "at": "17",
+      "to": "idea:who-authorized-you"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-5",
+      "title": "The prophets and the governor",
+      "place": "jerusalem",
+      "cast": [
+        "haggai",
+        "zechariah-ezra-5-1",
+        "zerubbabel",
+        "joshua-ezra-2-2",
+        "tattenai",
+        "shethar-bozenai"
+      ],
+      "notes": [
+        {
+          "at": "1",
+          "text": "Haggai's first message is dated to the sixth month of Darius's second year, about 520 BC (Haggai 1:1)."
+        },
+        {
+          "at": "3",
+          "text": "Shethar-bozenai was probably Tattenai's secretary or second in command."
+        }
+      ]
+    },
+    {
+      "at": "6-17",
+      "title": "The elders answer",
+      "place": "jerusalem",
+      "cast": ["tattenai", "darius", "cyrus", "nebuchadnezzar"],
+      "notes": [
+        {
+          "at": "8",
+          "text": "The large stones and timber in the walls fit what Cyrus allowed in 6:4: three layers of stone and one of timber."
+        },
+        {
+          "at": "12",
+          "text": "The elders do not hide the past. They say their fathers angered God, and that is why the temple fell."
+        }
+      ]
+    }
+  ]
+}

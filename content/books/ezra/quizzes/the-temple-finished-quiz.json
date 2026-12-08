@@ -1,0 +1,40 @@
+{
+  "id": "the-temple-finished-quiz",
+  "idea": "the-temple-finished",
+  "book": "ezra",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "In which king's sixth year was the temple completed?",
+      "choices": ["Cyrus", "Darius", "Artaxerxes", "Xerxes"],
+      "answer": 1,
+      "explanation": "in the sixth year of the reign of King Darius",
+      "ref": "Ezra 6:15",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "How many male goats were offered as a sin offering?",
+      "choices": ["Seven", "Ten", "Twelve", "Forty"],
+      "answer": 2,
+      "explanation": "a sin offering for all Israel of twelve male goats, one for each tribe of Israel",
+      "ref": "Ezra 6:17",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "Which feast did the exiles keep on the fourteenth day of the first month?",
+      "choices": [
+        "The Feast of Tabernacles",
+        "The Passover",
+        "The Day of Atonement",
+        "Purim"
+      ],
+      "answer": 1,
+      "explanation": "On the fourteenth day of the first month, the exiles kept the Passover.",
+      "ref": "Ezra 6:19",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

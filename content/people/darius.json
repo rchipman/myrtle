@@ -1,0 +1,50 @@
+{
+  "kind": "person",
+  "id": "darius",
+  "name": "Darius",
+  "say": {
+    "respell": "duh-RY-us"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "דָּרְיָוֶשׁ",
+    "translit": "Daryavesh"
+  },
+  "aliases": ["Darius I", "Darius the Great"],
+  "placeholder": "man",
+  "summary": "Darius I, the Persian king in whose reign the temple in Jerusalem was finished. He found Cyrus's old decree in the archives and ordered his officials to pay for the work.",
+  "claims": [
+    {
+      "text": "Darius had the archives searched, and a scroll with Cyrus's decree was found at Ecbatana.",
+      "certainty": "scripture",
+      "refs": ["Ezra 6:1-2"]
+    },
+    {
+      "text": "Darius ordered Tattenai to leave the work alone and to pay its costs from the royal taxes.",
+      "certainty": "scripture",
+      "refs": ["Ezra 6:6-8"]
+    },
+    {
+      "text": "The temple was completed on the third day of Adar in the sixth year of Darius.",
+      "certainty": "scripture",
+      "refs": ["Ezra 6:15"]
+    },
+    {
+      "text": "Darius I ruled Persia from 522 to 486 BC. He took the throne after killing a man he said was an impostor posing as the king's brother, divided the empire into provinces called satrapies, and brought in the gold coin called the daric.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-darius-the-great", "wikipedia-daric"]
+    }
+  ],
+  "tags": {
+    "passages": ["Ezra 4:24", "Ezra 5:6-6:15", "Hag 1:1", "Zech 1:1"],
+    "people": [
+      "cyrus",
+      "tattenai",
+      "zerubbabel",
+      "haggai",
+      "zechariah-the-prophet"
+    ],
+    "places": ["persia", "ecbatana", "jerusalem-temple"]
+  },
+  "status": "draft"
+}

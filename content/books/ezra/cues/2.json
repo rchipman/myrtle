@@ -1,0 +1,74 @@
+{
+  "cues": [
+    {
+      "at": "1-2",
+      "to": "name:zerubbabel"
+    },
+    {
+      "at": "3-35",
+      "to": "thing",
+      "title": "The families come home",
+      "text": "The list counts the people by family and by hometown. Many of the towns, like Bethlehem, Anathoth and Jericho, lay close to Jerusalem."
+    },
+    {
+      "at": "36-58",
+      "to": "word:levite"
+    },
+    {
+      "at": "59-63",
+      "to": "word:urim-and-thummim"
+    },
+    {
+      "at": "64-70",
+      "to": "event:the-first-return"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-35",
+      "title": "The people who came home",
+      "place": "jerusalem",
+      "cast": ["zerubbabel", "joshua-ezra-2-2"],
+      "notes": [
+        {
+          "at": "2",
+          "text": "The Nehemiah and Mordecai named here are probably not the famous men of the books of Nehemiah and Esther, who lived later."
+        },
+        {
+          "at": "21",
+          "text": "Bethlehem, the town of David, sent 123 men home."
+        }
+      ]
+    },
+    {
+      "at": "36-58",
+      "title": "Priests, Levites and temple servants",
+      "place": "jerusalem",
+      "notes": [
+        {
+          "at": "41",
+          "text": "The singers were descendants of Asaph, one of the leaders of music that David appointed."
+        },
+        {
+          "at": "43",
+          "text": "The temple servants were helpers who did the heavy work of the temple, such as carrying wood and water."
+        }
+      ]
+    },
+    {
+      "at": "59-70",
+      "title": "Records lost, gifts given",
+      "place": "jerusalem",
+      "notes": [
+        {
+          "at": "63",
+          "text": "The governor here is the Persian-appointed leader of Judah. The Hebrew word, Tirshatha, is a Persian title."
+        },
+        {
+          "at": "69",
+          "text": "A mina was about 60 shekels. Five thousand minas of silver would weigh about three tons."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "cues": [
+    {
+      "at": "1-5",
+      "to": "event:the-scroll-at-ecbatana"
+    },
+    {
+      "at": "6-12",
+      "to": "name:darius"
+    },
+    {
+      "at": "13-15",
+      "to": "idea:the-temple-finished"
+    },
+    {
+      "at": "16-18",
+      "to": "event:the-temple-dedicated"
+    },
+    {
+      "at": "19-20",
+      "to": "word:passover"
+    },
+    {
+      "at": "21-22",
+      "to": "word:unleavened-bread"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-12",
+      "title": "Darius's answer",
+      "place": "ecbatana",
+      "cast": ["darius", "cyrus", "tattenai"],
+      "notes": [
+        {
+          "at": "2",
+          "text": "Royal records were usually kept on clay tablets in Babylon. A leather or papyrus scroll in Aramaic fits a summer court at Ecbatana."
+        },
+        {
+          "at": "10",
+          "text": "Persian kings often asked the gods of their peoples for blessing. Darius wants the God of heaven praying for him too."
+        }
+      ]
+    },
+    {
+      "at": "13-22",
+      "title": "The house finished",
+      "place": "jerusalem",
+      "cast": ["haggai", "zechariah-ezra-5-1", "darius"],
+      "notes": [
+        {
+          "at": "15",
+          "text": "The third day of Adar in Darius's sixth year falls in early spring of about 516 BC."
+        },
+        {
+          "at": "18",
+          "text": "At the end of this verse the Aramaic section ends, and the book goes back to Hebrew."
+        }
+      ]
+    }
+  ]
+}

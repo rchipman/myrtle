@@ -1,0 +1,58 @@
+{
+  "cues": [
+    {
+      "at": "1-6",
+      "to": "event:the-altar-rebuilt"
+    },
+    {
+      "at": "7",
+      "to": "event:cedar-from-lebanon"
+    },
+    {
+      "at": "8-9",
+      "to": "name:zerubbabel"
+    },
+    {
+      "at": "10-11",
+      "to": "event:the-foundation-laid"
+    },
+    {
+      "at": "12-13",
+      "to": "idea:weeping-and-shouting"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-6",
+      "title": "The altar comes first",
+      "place": "jerusalem",
+      "cast": ["joshua-ezra-2-2", "zerubbabel"],
+      "notes": [
+        {
+          "at": "1",
+          "text": "The seventh month, in early autumn, was full of feasts: the Feast of Trumpets, the Day of Atonement and the Feast of Tabernacles."
+        },
+        {
+          "at": "3",
+          "text": "They built the altar first because the morning and evening offerings were the heart of daily worship, even with no temple around it."
+        }
+      ]
+    },
+    {
+      "at": "7-13",
+      "title": "The foundation is laid",
+      "place": "jerusalem",
+      "cast": ["zerubbabel", "joshua-ezra-2-2", "david"],
+      "notes": [
+        {
+          "at": "8",
+          "text": "Levites were usually counted from age thirty. Starting at twenty gave the builders more hands for the work."
+        },
+        {
+          "at": "10",
+          "text": "The priests wore their robes for the day, though the temple did not yet stand."
+        }
+      ]
+    }
+  ]
+}

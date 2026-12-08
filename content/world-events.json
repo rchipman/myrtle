@@ -5127,6 +5127,282 @@
         "src": "/art/world/necho-sends-sailors-around-africa.webp",
         "status": "draft"
       }
+    },
+    {
+      "id": "monte-alban-founded",
+      "title": "Zapotec leaders found Monte Albán above Oaxaca",
+      "year": {
+        "from": -500,
+        "to": -500,
+        "certainty": "consensus",
+        "sources": ["wikipedia-monte-alban"]
+      },
+      "about": true,
+      "region": "Mexico (Oaxaca)",
+      "location": {
+        "place": "Monte Albán, Oaxaca",
+        "lat": 17.04,
+        "lon": -96.77,
+        "confidence": "certain"
+      },
+      "claim": {
+        "text": "At about 500 BC, Zapotec leaders found Monte Albán, a hilltop city above the Valley of Oaxaca in Mexico that became the Zapotec capital.",
+        "certainty": "consensus",
+        "sources": ["wikipedia-monte-alban"]
+      },
+      "detail": "Builders leveled the top of a mountain to make the Main Plaza, then covered it with white plaster. The city held about 5,200 people by about 300 BC and perhaps 17,200 by the years from about 100 BC to AD 200. More than 300 carved stones called Danzantes have been found there. They were once thought to show dancers, but are now read as captives of war. The city lost its power by about AD 500 to 750 and was mostly empty by about AD 900 to 1000.",
+      "status": "draft",
+      "realms": ["Zapotec Civilization"],
+      "image": {
+        "alt": "A wide dry plaza on a mountaintop with stepped stone temple platforms, a few small visitors, and blue sky above distant hills.",
+        "title": "The Main Plaza at Monte Albán, Oaxaca, Mexico",
+        "credit": "Photo: Nosferattus, CC0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Monte_Alb%C3%A1n_-_Plaza_Principal.jpg",
+        "src": "/art/world/monte-alban-founded.webp",
+        "status": "draft"
+      }
+    },
+    {
+      "id": "hanno-sails-down-africa",
+      "title": "Hanno of Carthage sails out along Africa's west coast",
+      "year": {
+        "from": -500,
+        "to": -400,
+        "certainty": "debated",
+        "sources": ["wikipedia-hanno-the-navigator"]
+      },
+      "about": true,
+      "region": "West Africa",
+      "location": {
+        "place": "Carthage, Tunisia",
+        "lat": 36.85,
+        "lon": 10.32,
+        "confidence": "certain"
+      },
+      "claim": {
+        "text": "A Greek text says Hanno of Carthage sailed through the Strait of Gibraltar and founded cities along the Atlantic coast of Africa.",
+        "certainty": "consensus",
+        "sources": ["wikipedia-hanno-the-navigator"]
+      },
+      "detail": "The text is called the Periplus, which means a voyage around. It survives only as a Greek summary of 101 lines, since the Punic original is lost. Historians place the trip in the 5th century BC but cannot date it closely. Many think Hanno reached at least Senegal, while others think he got no farther than southern Morocco. The account ends without telling how he came home.",
+      "status": "draft",
+      "realms": ["Carthage"],
+      "image": {
+        "alt": "A black and white map of northwest Africa and the Mediterranean with a dashed line running from Carthage out through the Strait of Gibraltar and down the Atlantic coast.",
+        "title": "Map of Hanno's route, from Schoff's 1912 edition of the Periplus",
+        "credit": "Drawing: Wilfred H. Schoff, public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Periplus_of_Hanno_-_Map_to_illustrate_the_Periplus_of_Hanno.png",
+        "src": "/art/world/hanno-sails-down-africa.webp",
+        "status": "draft"
+      }
+    },
+    {
+      "id": "darius-canal-suez",
+      "title": "Darius I of Persia has a canal dug in Egypt",
+      "year": {
+        "from": -522,
+        "to": -486,
+        "certainty": "debated",
+        "sources": [
+          "wikipedia-darius-suez-inscriptions",
+          "wikipedia-canal-of-the-pharaohs"
+        ]
+      },
+      "about": true,
+      "region": "Egypt",
+      "location": {
+        "place": "Wadi Tumilat, near Suez",
+        "lat": 30.3,
+        "lon": 32.45,
+        "confidence": "approximate"
+      },
+      "claim": {
+        "text": "Darius I of Persia says in stone texts in Egypt that he had a canal dug from the Nile to the sea. Ships then sailed from Egypt to Persia.",
+        "certainty": "consensus",
+        "sources": [
+          "wikipedia-darius-suez-inscriptions",
+          "wikipedia-canal-of-the-pharaohs"
+        ]
+      },
+      "detail": "Four stone monuments set up along the canal in Wadi Tumilat tell of it in Old Persian, Elamite, Babylonian and Egyptian. The best-kept one, of pink granite, was found in 1866 near Kabret, about 30 kilometers from Suez. Pharaoh Necho II probably began the canal in the late 7th century BC. Ancient writers disagree on whether Darius finished it. Herodotus says he did, while Aristotle, Strabo and Pliny the Elder say he did not.",
+      "status": "draft",
+      "realms": ["Achaemenid Empire"],
+      "image": {
+        "alt": "A broken block of pink granite with feathers of a carved winged sun disc across its curved top and a line of small signs along the bottom edge.",
+        "title": "Fragment of the Chalouf Stele, one of Darius's canal monuments",
+        "credit": "Photo: Jona Lendering, CC0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fragment_of_the_Chalouf_Stele.jpg",
+        "src": "/art/world/darius-canal-suez.webp",
+        "status": "draft"
+      }
+    },
+    {
+      "id": "warring-states-begin",
+      "title": "China's Warring States period begins",
+      "year": {
+        "from": -475,
+        "to": -475,
+        "certainty": "debated",
+        "sources": ["wikipedia-warring-states-period"]
+      },
+      "about": true,
+      "region": "China",
+      "location": {
+        "place": "Zhou lands, central China",
+        "lat": 34.65,
+        "lon": 112.45,
+        "confidence": "approximate"
+      },
+      "claim": {
+        "text": "Historians most often date the start of China's Warring States period to 475 BC. Rival Chinese states then fought for about 250 years.",
+        "certainty": "consensus",
+        "sources": ["wikipedia-warring-states-period"]
+      },
+      "detail": "Seven states were the main powers. Qin lay in the west, Qi in the east, Chu in the south and Yan in the north. Wei, Han and Zhao held the center. The period ended when Qin beat the others between 230 and 221 BC and its ruler named himself emperor. Some historians start the period instead in 453 BC, when the state of Jin split, or in 481 BC, when the chronicle of Lu ends.",
+      "status": "draft",
+      "realms": ["Eastern Zhou", "Qin"],
+      "image": {
+        "alt": "A long bronze sword with a green patina, a ringed handle and a round flat pommel, lying on gray cloth.",
+        "title": "A bronze sword of the Warring States period, Hebei Museum",
+        "credit": "Photo: Gary Lee Todd, CC0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Warring_States_Bronze_Jian_(Sword)_09.jpg",
+        "src": "/art/world/warring-states-begin.webp",
+        "status": "draft"
+      }
+    },
+    {
+      "id": "la-tene-culture-begins",
+      "title": "Celtic artists of La Tène spread a new style across Europe",
+      "year": {
+        "from": -450,
+        "to": -450,
+        "certainty": "consensus",
+        "sources": ["wikipedia-la-tene-culture"]
+      },
+      "about": true,
+      "region": "Switzerland and Europe",
+      "location": {
+        "place": "La Tène, Lake Neuchâtel",
+        "lat": 47.01,
+        "lon": 7.02,
+        "confidence": "certain"
+      },
+      "claim": {
+        "text": "From about 450 BC, the La Tène culture of the Celts, named for a site on Lake Neuchâtel in Switzerland, flourishes in Iron Age Europe.",
+        "certainty": "consensus",
+        "sources": ["wikipedia-la-tene-culture"]
+      },
+      "detail": "In 1857 a drought lowered the lake by about 2 meters. A man searching for antiquities found wooden posts there and about forty iron swords. The site gave 166 swords in all, most with no marks of wear. The culture is known for curving, swirling designs on metalwork, such as swords, neck rings called torcs, and clasps. Ancient writers called its people Celts or Gauls.",
+      "status": "draft",
+      "image": {
+        "alt": "Seven long dark iron swords with narrow tapering blades and thin handle spikes, hanging in a museum case against a pale background.",
+        "title": "Iron swords of the La Tène culture, Laténium, Hauterive, Switzerland",
+        "credit": "Photo: Jean-Pierre Dalbéra, CC BY 2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Armes_des_Celtes_de_la_T%C3%A8ne_(Lat%C3%A9nium,_Hauterive,_Suisse).jpg",
+        "src": "/art/world/la-tene-culture-begins.webp",
+        "status": "draft"
+      }
+    },
+    {
+      "id": "pazyryk-frozen-tombs",
+      "title": "Nomads of the Altai bury their chiefs in frozen tombs",
+      "year": {
+        "from": -500,
+        "to": -401,
+        "certainty": "debated",
+        "sources": ["wikipedia-pazyryk-culture"]
+      },
+      "about": true,
+      "region": "Siberia (Altai)",
+      "location": {
+        "place": "Altai Mountains, Siberia",
+        "lat": 50.8,
+        "lon": 88.0,
+        "confidence": "approximate"
+      },
+      "claim": {
+        "text": "The Pazyryk people of the Altai Mountains buried their dead in tombs that froze, and the best-known burials date to the 5th century BC.",
+        "certainty": "consensus",
+        "sources": ["wikipedia-pazyryk-culture"]
+      },
+      "detail": "The ice kept things that usually rot, such as felt hangings, saddlecloths and the bodies of horses with their gear. The tombs also held a man whose skin was covered with animal tattoos and the oldest wool knotted-pile carpet known. It is unclear whether the carpet was made in Central Asia or the Near East. The culture is dated from the 6th to the 3rd century BC, and no settlements are known, so historians take them to be nomads.",
+      "status": "draft",
+      "image": {
+        "alt": "A square wool carpet with faded red, green and gold bands of small figures around a central grid of squares.",
+        "title": "The Pazyryk carpet, Hermitage Museum, Saint Petersburg",
+        "credit": "Photo: Ludvig14, CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:SPb_Hermitage_Pazyryk%D0%A1arpet_019_9786.jpg",
+        "src": "/art/world/pazyryk-frozen-tombs.webp",
+        "status": "draft"
+      }
+    },
+    {
+      "id": "odrysian-kingdom-founded",
+      "title": "Teres founds the Odrysian kingdom of Thrace",
+      "year": {
+        "from": -480,
+        "to": -480,
+        "certainty": "debated",
+        "sources": ["wikipedia-odrysian-kingdom"]
+      },
+      "about": true,
+      "region": "Thrace (Bulgaria)",
+      "location": {
+        "place": "Hebros (Maritsa) valley, Thrace",
+        "lat": 42.2,
+        "lon": 25.5,
+        "confidence": "approximate"
+      },
+      "claim": {
+        "text": "After Persia's failed invasion of Greece in 480 to 479 BC, King Teres I founds the Odrysian kingdom in Thrace, in what is now Bulgaria.",
+        "certainty": "consensus",
+        "sources": ["wikipedia-odrysian-kingdom"]
+      },
+      "detail": "Teres most likely ruled central Thrace soon after 480 BC, so the date is only approximate. Thucydides wrote that the kingdom was very rich and that its tribute came to 400 talents of gold and silver. Rich graves from the mid-5th century BC on hold gold and silver goods and gold funeral masks. The kingdom had no fixed capital until Seuthopolis was founded in the late 4th century BC.",
+      "status": "draft",
+      "realms": ["Odrysian Kingdom"],
+      "image": {
+        "alt": "A golden wreath of olive leaves and berries with hanging gold rosettes, lit against a black background in a museum.",
+        "title": "A gold wreath from an Odrysian royal tomb in Bulgaria, National Archaeological Museum, Sofia",
+        "credit": "Photo: Ann Wuyts, public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sofia_-_Odrysian_Wreath_from_Golyamata_Mogila.jpg",
+        "src": "/art/world/odrysian-kingdom-founded.webp",
+        "status": "draft"
+      }
+    },
+    {
+      "id": "ajatashatru-magadha",
+      "title": "Ajatashatru of Magadha conquers Vaishali and fortifies Pataliputra",
+      "year": {
+        "from": -492,
+        "to": -460,
+        "certainty": "debated",
+        "sources": ["wikipedia-ajatashatru"]
+      },
+      "about": true,
+      "region": "India (Bihar)",
+      "location": {
+        "place": "Pataliputra (Patna), Bihar",
+        "lat": 25.6,
+        "lon": 85.14,
+        "confidence": "approximate"
+      },
+      "claim": {
+        "text": "Ajatashatru, king of Magadha, conquers the republic of Vaishali, defeats the king of Kosala and turns the village of Pataliputra into a fortified city.",
+        "certainty": "consensus",
+        "sources": ["wikipedia-ajatashatru"]
+      },
+      "detail": "Ajatashatru took the throne of Magadha from his father Bimbisara. He lived in the days of the Buddha and Mahavira. The dates of his reign are disputed: one count puts it from about 492 to about 460 BC, while another puts it from about 405 to about 373 BC. After his father died he moved his capital from Rajgir to Champa.",
+      "status": "draft",
+      "realms": ["Magadha - Haryanka Dynasty"],
+      "image": {
+        "alt": "Low stone walls and a row of standing stones in the foreground, with a rocky hill and a small white shrine on its top under a blue sky.",
+        "title": "Remains of the Ajatashatru Stupa, Rajgir, Bihar",
+        "credit": "Photo: Photo Dharma, CC BY 2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Remains_of_Ajatashatru_Stupa,_Rajgir.jpg",
+        "src": "/art/world/ajatashatru-magadha.webp",
+        "status": "draft"
+      }
     }
   ]
 }

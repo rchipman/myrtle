@@ -1,0 +1,98 @@
+{
+  "id": "who-authorized-you",
+  "book": "ezra",
+  "arc": "stopped-and-started",
+  "order": 5,
+  "title": "Who authorized you?",
+  "body": [
+    "In about 520 BC, the prophets Haggai and Zechariah began to speak to the Jews in Judah and Jerusalem in the name of the God of Israel. Zerubbabel and Jeshua took up the work again, and the prophets were with them, helping them.",
+    "Soon Tattenai, the Persian governor west of the Euphrates, came to ask, Who authorized you to rebuild this temple? He wrote down the leaders' names. But the eye of their God was on the elders, the book says, so the work went on while a report went to King Darius.",
+    "The elders said Cyrus himself had ordered the rebuilding. Darius had the archives searched, and a scroll turned up in the fortress of Ecbatana, a royal city in Media. It said the house must be rebuilt as a place for sacrifices, with the costs paid from the royal treasury.",
+    "Darius wrote back to Tattenai: stay away from that place, and let the elders build. Pay them in full from the taxes of your region, and give the priests what they need each day, so they can pray for the king and his sons."
+  ],
+  "heads": [
+    "The eye of their God",
+    "Found at Ecbatana",
+    "Stay away from that place"
+  ],
+  "verses": ["Ezra 5:1-2", "Ezra 5:3-5", "Ezra 6:1-5", "Ezra 6:6-10"],
+  "deeper": [
+    "Haggai asked the people whether it was time to live in paneled houses while God's house lay in ruins (Haggai 1:4). Zechariah told Zerubbabel that the work would be done not by might nor by power, but by God's Spirit (Zechariah 4:6).",
+    "Tattenai was a real official. A Babylonian clay tablet dated 502 BC names a servant of Tattannu, governor of Across-the-River, the Persian name for the lands west of the Euphrates.",
+    "Ecbatana is the modern city of Hamadan in Iran, once the capital of the Medes and a summer home of the Persian kings. The decree appears twice in Ezra, as a Hebrew proclamation in chapter 1 and as an Aramaic record in chapter 6, with different details."
+  ],
+  "quotes": [
+    {
+      "ref": "Ezra 5:3",
+      "translation": "BSB",
+      "text": "At that time Tattenai the governor of the region west of the Euphrates, Shethar-bozenai, and their associates went to the Jews and asked, “Who authorized you to rebuild this temple and restore this structure?”"
+    },
+    {
+      "ref": "Ezra 5:5",
+      "translation": "BSB",
+      "text": "But the eye of their God was on the elders of the Jews, so that they were not stopped until a report was sent to Darius and written instructions about this matter were returned."
+    },
+    {
+      "ref": "Ezra 6:7",
+      "translation": "BSB",
+      "text": "Leave this work on the house of God alone. Let the governor and elders of the Jews rebuild this house of God on its original site."
+    }
+  ],
+  "whereToRead": ["Ezra 5:1-17", "Ezra 6:1-12", "Hag 1:1-15"],
+  "claims": [
+    {
+      "text": "Haggai and Zechariah prophesied, and Zerubbabel and Jeshua began to rebuild the house of God.",
+      "certainty": "scripture",
+      "refs": ["Ezra 5:1-2"]
+    },
+    {
+      "text": "Tattenai asked who had authorized them to rebuild the temple, and wrote to Darius.",
+      "certainty": "scripture",
+      "refs": ["Ezra 5:3-6"]
+    },
+    {
+      "text": "A scroll recording Cyrus's decree was found in the fortress of Ecbatana in Media.",
+      "certainty": "scripture",
+      "refs": ["Ezra 6:2-3"]
+    },
+    {
+      "text": "Darius ordered Tattenai to leave the work alone and to pay its costs from the royal taxes.",
+      "certainty": "scripture",
+      "refs": ["Ezra 6:6-8"]
+    },
+    {
+      "text": "A tablet dated 502 BC names a servant of Tattannu, governor of Across-the-River.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-tattenai"]
+    },
+    {
+      "text": "Ecbatana was the capital of Media and later a summer capital of the Persian kings. It is identified with Hamadan in Iran.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-ecbatana"]
+    },
+    {
+      "text": "The decree of Cyrus appears in two versions in Ezra, in chapter 1 and chapter 6.",
+      "certainty": "consensus",
+      "sources": ["ezra-rec-wikipedia-book-of-ezra"]
+    }
+  ],
+  "tags": {
+    "passages": ["Ezra 5:1-6:12", "Hag 1:1-15", "Zech 4:6-10"],
+    "people": [
+      "haggai",
+      "zechariah-the-prophet",
+      "zerubbabel",
+      "joshua-the-high-priest",
+      "tattenai",
+      "darius",
+      "cyrus"
+    ],
+    "places": ["jerusalem-temple", "ecbatana", "persia"],
+    "themes": ["providence"]
+  },
+  "card": {
+    "summary": "When a Persian governor asks who allowed the building, a search of the royal archives turns up Cyrus's old decree at Ecbatana.",
+    "quote": 0
+  },
+  "status": "draft"
+}

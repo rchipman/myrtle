@@ -1,0 +1,47 @@
+{
+  "book": "ezra",
+  "chapter": 5,
+  "quotes": [
+    {
+      "id": "q1",
+      "from": [3, 138],
+      "to": [3, 209],
+      "text": "“Who authorized you to rebuild this temple and restore this structure?”",
+      "who": "tattenai",
+      "checked": true
+    },
+    {
+      "id": "q2",
+      "from": [4, 17],
+      "to": [4, 84],
+      "text": "“What are the names of the men who are constructing this building?”",
+      "who": "tattenai",
+      "checked": true
+    },
+    {
+      "id": "q3",
+      "from": [9, 39],
+      "to": [9, 110],
+      "text": "“Who authorized you to rebuild this temple and restore this structure?”",
+      "who": "tattenai",
+      "checked": true
+    },
+    {
+      "id": "q4",
+      "from": [11, 38],
+      "to": [16, 179],
+      "text": "“We are servants of the God of heaven and earth, and we are rebuilding the temple that was built many years ago, which a great king of Israel built and completed. But since our fathers angered the God of heaven, He delivered them into the hand of Nebuchadnezzar king of Babylon, the Chaldean who destroyed this temple and carried away the people to Babylon. In the first year of his reign, however, Cyrus king of Babylon issued a decree to rebuild this house of God. He also removed from the temple of Babylon the gold and silver articles belonging to the house of God, which Nebuchadnezzar had taken and carried there from the temple in Jerusalem. King Cyrus gave these articles to a man named Sheshbazzar, whom he appointed governor and instructed, ‘Take these articles, put them in the temple in Jerusalem, and let the house of God be rebuilt on its original site.’ So this Sheshbazzar came and laid the foundation of the house of God in Jerusalem, and from that time until now it has been under construction, but it has not yet been completed.”",
+      "label": "the elders of the Jews",
+      "checked": true
+    },
+    {
+      "id": "q5",
+      "from": [15, 16],
+      "to": [15, 133],
+      "text": "‘Take these articles, put them in the temple in Jerusalem, and let the house of God be rebuilt on its original site.’",
+      "who": "cyrus",
+      "checked": true,
+      "within": "q4"
+    }
+  ]
+}
