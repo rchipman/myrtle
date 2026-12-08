@@ -1,0 +1,34 @@
+{
+  "kind": "person",
+  "id": "adonijah",
+  "name": "Adonijah",
+  "say": {
+    "respell": "ad-oh-NY-juh"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "אֲדֹנִיָּהוּ",
+    "translit": "ʾAdoniyyahu"
+  },
+  "aliases": [],
+  "placeholder": "man",
+  "summary": "David's fourth son. As David lay dying he tried to make himself king, but Solomon was crowned instead, and later Solomon had him put to death.",
+  "claims": [
+    {
+      "text": "Adonijah son of Haggith exalted himself and said he would be king.",
+      "certainty": "scripture",
+      "refs": ["1Kgs 1:5"]
+    },
+    {
+      "text": "He asked Bathsheba to get him Abishag as a wife, and Solomon had Benaiah strike him down.",
+      "certainty": "scripture",
+      "refs": ["1Kgs 2:17", "1Kgs 2:25"]
+    }
+  ],
+  "tags": {
+    "passages": ["2Sam 3:4", "1Kgs 1-2"],
+    "people": ["david", "solomon", "joab", "abiathar", "bathsheba", "abishag"],
+    "places": ["jerusalem"]
+  },
+  "status": "draft"
+}

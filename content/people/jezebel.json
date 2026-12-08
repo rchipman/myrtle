@@ -1,0 +1,39 @@
+{
+  "kind": "person",
+  "id": "jezebel",
+  "name": "Jezebel",
+  "say": {
+    "respell": "JEZ-uh-bel"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "אִיזֶבֶל",
+    "translit": "ʾIzevel"
+  },
+  "aliases": [],
+  "placeholder": "woman",
+  "summary": "A princess of Sidon who married King Ahab. She promoted the worship of Baal, hunted the LORD's prophets and arranged Naboth's death.",
+  "claims": [
+    {
+      "text": "Jezebel was the daughter of Ethbaal king of the Sidonians.",
+      "certainty": "scripture",
+      "refs": ["1Kgs 16:31"]
+    },
+    {
+      "text": "She killed the prophets of the LORD, and 450 prophets of Baal ate at her table.",
+      "certainty": "scripture",
+      "refs": ["1Kgs 18:4", "1Kgs 18:19"]
+    },
+    {
+      "text": "She wrote letters in Ahab's name so that Naboth would be falsely accused and stoned.",
+      "certainty": "scripture",
+      "refs": ["1Kgs 21:8-13"]
+    }
+  ],
+  "tags": {
+    "passages": ["1Kgs 16:31", "1Kgs 18-19", "1Kgs 21", "2Kgs 9:30-37"],
+    "people": ["ahab", "elijah", "naboth"],
+    "places": ["sidon", "jezreel", "samaria"]
+  },
+  "status": "draft"
+}

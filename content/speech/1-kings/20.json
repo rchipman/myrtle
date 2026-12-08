@@ -1,0 +1,360 @@
+{
+  "book": "1-kings",
+  "chapter": 20,
+  "quotes": [
+    {
+      "id": "q1",
+      "from": [3, 8],
+      "to": [3, 114],
+      "text": "“This is what Ben-hadad says: ‘Your silver and gold are mine, and your best wives and children are mine!’”",
+      "checked": true,
+      "label": "Ben-hadad’s messengers"
+    },
+    {
+      "id": "q2",
+      "from": [3, 38],
+      "to": [3, 113],
+      "text": "‘Your silver and gold are mine, and your best wives and children are mine!’",
+      "checked": true,
+      "within": "q1",
+      "who": "ben-hadad"
+    },
+    {
+      "id": "q3",
+      "from": [4, 32],
+      "to": [4, 108],
+      "text": "“Just as you say, my lord the king: I am yours, along with all that I have.”",
+      "checked": true,
+      "who": "ahab"
+    },
+    {
+      "id": "q4",
+      "from": [5, 35],
+      "to": [6, 169],
+      "text": "“This is what Ben-hadad says: ‘I have sent to you to demand your silver, your gold, your wives, and your children. But about this time tomorrow I will send my servants to search your palace and the houses of your servants. They will seize and carry away all that is precious to you.’”",
+      "checked": true,
+      "label": "Ben-hadad’s messengers"
+    },
+    {
+      "id": "q5",
+      "from": [5, 65],
+      "to": [6, 168],
+      "text": "‘I have sent to you to demand your silver, your gold, your wives, and your children. But about this time tomorrow I will send my servants to search your palace and the houses of your servants. They will seize and carry away all that is precious to you.’",
+      "checked": true,
+      "within": "q4",
+      "who": "ben-hadad"
+    },
+    {
+      "id": "q6",
+      "from": [7, 70],
+      "to": [7, 222],
+      "text": "“Please take note and see that this man is looking for trouble, for when he demanded my wives, my children, my silver, and my gold, I did not deny him.”",
+      "checked": true,
+      "who": "ahab"
+    },
+    {
+      "id": "q7",
+      "from": [8, 40],
+      "to": [8, 87],
+      "text": "“Do not listen to him or consent to his terms.”",
+      "checked": true,
+      "label": "the elders and the people"
+    },
+    {
+      "id": "q8",
+      "from": [9, 46],
+      "to": [9, 164],
+      "text": "“Tell my lord the king, ‘All that you demanded of your servant the first time I will do, but this thing I cannot do.’”",
+      "checked": true,
+      "who": "ahab"
+    },
+    {
+      "id": "q9",
+      "from": [9, 70],
+      "to": [9, 163],
+      "text": "‘All that you demanded of your servant the first time I will do, but this thing I cannot do.’",
+      "checked": true,
+      "within": "q8",
+      "who": "ahab"
+    },
+    {
+      "id": "q10",
+      "from": [10, 45],
+      "to": [10, 167],
+      "text": "“May the gods deal with me, and ever so severely, if enough dust remains of Samaria for each of my men to have a handful.”",
+      "checked": true,
+      "who": "ben-hadad"
+    },
+    {
+      "id": "q11",
+      "from": [11, 32],
+      "to": [11, 115],
+      "text": "“Tell him: ‘The one putting on his armor should not boast like one taking it off.’”",
+      "checked": true,
+      "who": "ahab"
+    },
+    {
+      "id": "q12",
+      "from": [11, 43],
+      "to": [11, 114],
+      "text": "‘The one putting on his armor should not boast like one taking it off.’",
+      "checked": true,
+      "within": "q11",
+      "who": "ahab"
+    },
+    {
+      "id": "q13",
+      "from": [12, 114],
+      "to": [12, 136],
+      "text": "“Take your positions.”",
+      "checked": true,
+      "who": "ben-hadad"
+    },
+    {
+      "id": "q14",
+      "from": [13, 65],
+      "to": [13, 225],
+      "text": "“This is what the LORD says: ‘Do you see this entire great army? Behold, I will deliver it into your hand this very day, and you will know that I am the LORD.’”",
+      "checked": true,
+      "label": "a prophet"
+    },
+    {
+      "id": "q15",
+      "from": [13, 94],
+      "to": [13, 224],
+      "text": "‘Do you see this entire great army? Behold, I will deliver it into your hand this very day, and you will know that I am the LORD.’",
+      "checked": true,
+      "within": "q14",
+      "who": "lord"
+    },
+    {
+      "id": "q16",
+      "from": [14, 0],
+      "to": [14, 10],
+      "text": "“By whom?”",
+      "checked": true,
+      "who": "ahab"
+    },
+    {
+      "id": "q17",
+      "from": [14, 48],
+      "to": [14, 128],
+      "text": "“This is what the LORD says: ‘By the young officers of the district governors.’”",
+      "checked": true,
+      "label": "a prophet"
+    },
+    {
+      "id": "q18",
+      "from": [14, 77],
+      "to": [14, 127],
+      "text": "‘By the young officers of the district governors.’",
+      "checked": true,
+      "within": "q17",
+      "who": "lord"
+    },
+    {
+      "id": "q19",
+      "from": [14, 129],
+      "to": [14, 157],
+      "text": "“Who will start the battle?”",
+      "checked": true,
+      "who": "ahab"
+    },
+    {
+      "id": "q20",
+      "from": [14, 170],
+      "to": [14, 181],
+      "text": "“You will,”",
+      "checked": true,
+      "label": "a prophet"
+    },
+    {
+      "id": "q21",
+      "from": [17, 124],
+      "to": [17, 158],
+      "text": "“Men are marching out of Samaria.”",
+      "checked": true,
+      "label": "Ben-hadad’s scouts"
+    },
+    {
+      "id": "q22",
+      "from": [18, 0],
+      "to": [18, 36],
+      "text": "“If they have marched out in peace,”",
+      "checked": true,
+      "who": "ben-hadad"
+    },
+    {
+      "id": "q23",
+      "from": [18, 46],
+      "to": [18, 120],
+      "text": "“take them alive. Even if they have marched out for war, take them alive.”",
+      "checked": true,
+      "who": "ben-hadad"
+    },
+    {
+      "id": "q24",
+      "from": [22, 63],
+      "to": [22, 190],
+      "text": "“Go and strengthen your position, and take note what you must do, for in the spring the king of Aram will come up against you.”",
+      "checked": true,
+      "label": "the prophet"
+    },
+    {
+      "id": "q25",
+      "from": [23, 57],
+      "to": [25, 169],
+      "text": "“Their gods are gods of the hills. That is why they prevailed over us. Instead, we should fight them on the plains; surely then we will prevail. So do this: Dismiss all the kings from their positions and replace them with other officers. And you must raise an army like the one you have lost—horse for horse and chariot for chariot—so we can fight the Israelites on the plain, where we will surely prevail.”",
+      "checked": true,
+      "label": "Ben-hadad’s servants"
+    },
+    {
+      "id": "q26",
+      "from": [28, 60],
+      "to": [28, 272],
+      "text": "“This is what the LORD says: ‘Because the Arameans have said that the LORD is a god of the hills and not of the valleys, I will deliver all this great army into your hand. Then you will know that I am the LORD.’”",
+      "checked": true,
+      "label": "the man of God"
+    },
+    {
+      "id": "q27",
+      "from": [28, 89],
+      "to": [28, 271],
+      "text": "‘Because the Arameans have said that the LORD is a god of the hills and not of the valleys, I will deliver all this great army into your hand. Then you will know that I am the LORD.’",
+      "checked": true,
+      "within": "q26",
+      "who": "lord"
+    },
+    {
+      "id": "q28",
+      "from": [31, 44],
+      "to": [31, 251],
+      "text": "“Look now, we have heard that the kings of the house of Israel are merciful. Let us go out to the king of Israel with sackcloth around our waists and ropes around our heads. Perhaps he will spare your life.”",
+      "checked": true,
+      "label": "Ben-hadad’s servants"
+    },
+    {
+      "id": "q29",
+      "from": [32, 110],
+      "to": [32, 164],
+      "text": "“Your servant Ben-hadad says, ‘Please spare my life.’”",
+      "checked": true,
+      "label": "Ben-hadad’s servants"
+    },
+    {
+      "id": "q30",
+      "from": [32, 140],
+      "to": [32, 163],
+      "text": "‘Please spare my life.’",
+      "checked": true,
+      "within": "q29",
+      "who": "ben-hadad"
+    },
+    {
+      "id": "q31",
+      "from": [32, 188],
+      "to": [32, 226],
+      "text": "“Is he still alive? He is my brother.”",
+      "checked": true,
+      "who": "ahab"
+    },
+    {
+      "id": "q32",
+      "from": [33, 96],
+      "to": [33, 126],
+      "text": "“Yes, your brother Ben-hadad.”",
+      "checked": true,
+      "label": "Ben-hadad’s servants"
+    },
+    {
+      "id": "q33",
+      "from": [33, 127],
+      "to": [33, 144],
+      "text": "“Go and get him!”",
+      "checked": true,
+      "who": "ahab"
+    },
+    {
+      "id": "q34",
+      "from": [34, 23],
+      "to": [34, 162],
+      "text": "“I will restore the cities my father took from your father; you may set up your own marketplaces in Damascus, as my father did in Samaria.”",
+      "checked": true,
+      "who": "ben-hadad"
+    },
+    {
+      "id": "q35",
+      "from": [34, 163],
+      "to": [34, 194],
+      "text": "“By this treaty I release you,”",
+      "checked": true,
+      "who": "ahab"
+    },
+    {
+      "id": "q36",
+      "from": [35, 91],
+      "to": [35, 111],
+      "text": "“Strike me, please!”",
+      "checked": true,
+      "label": "one of the sons of the prophets"
+    },
+    {
+      "id": "q37",
+      "from": [36, 30],
+      "to": [36, 134],
+      "text": "“Because you have not obeyed the voice of the LORD, as soon as you depart from me a lion will kill you.”",
+      "checked": true,
+      "label": "one of the sons of the prophets"
+    },
+    {
+      "id": "q38",
+      "from": [37, 45],
+      "to": [37, 65],
+      "text": "“Strike me, please!”",
+      "checked": true,
+      "label": "one of the sons of the prophets"
+    },
+    {
+      "id": "q39",
+      "from": [39, 49],
+      "to": [40, 69],
+      "text": "“Your servant had marched out into the middle of the battle, when suddenly a man came over with a captive and told me, ‘Guard this man! If he goes missing for any reason, your life will be exchanged for his life, or you will weigh out a talent of silver.’ But while your servant was busy here and there, the man disappeared.”",
+      "checked": true,
+      "label": "one of the sons of the prophets"
+    },
+    {
+      "id": "q40",
+      "from": [39, 168],
+      "to": [39, 304],
+      "text": "‘Guard this man! If he goes missing for any reason, your life will be exchanged for his life, or you will weigh out a talent of silver.’",
+      "checked": true,
+      "within": "q39",
+      "label": "a soldier, in the prophet’s story"
+    },
+    {
+      "id": "q41",
+      "from": [40, 106],
+      "to": [40, 170],
+      "text": "“So shall your judgment be; you have pronounced it on yourself.”",
+      "checked": true,
+      "who": "ahab"
+    },
+    {
+      "id": "q42",
+      "from": [42, 34],
+      "to": [42, 218],
+      "text": "“This is what the LORD says: ‘Because you have let slip from your hand the man I had devoted to destruction, your life will be exchanged for his life, and your people for his people.’”",
+      "checked": true,
+      "label": "one of the sons of the prophets"
+    },
+    {
+      "id": "q43",
+      "from": [42, 63],
+      "to": [42, 217],
+      "text": "‘Because you have let slip from your hand the man I had devoted to destruction, your life will be exchanged for his life, and your people for his people.’",
+      "checked": true,
+      "within": "q42",
+      "who": "lord"
+    }
+  ]
+}

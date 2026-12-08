@@ -1,0 +1,34 @@
+{
+  "kind": "person",
+  "id": "obadiah",
+  "name": "Obadiah",
+  "say": {
+    "respell": "oh-buh-DY-uh"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "עֹבַדְיָהוּ",
+    "translit": "ʿOvadyahu"
+  },
+  "aliases": [],
+  "placeholder": "man",
+  "summary": "The manager of Ahab's palace who feared the LORD. He hid a hundred prophets in caves when Jezebel was killing them.",
+  "claims": [
+    {
+      "text": "Obadiah feared the LORD greatly.",
+      "certainty": "scripture",
+      "refs": ["1Kgs 18:3"]
+    },
+    {
+      "text": "He hid a hundred prophets in two caves, fifty in each, and fed them bread and water.",
+      "certainty": "scripture",
+      "refs": ["1Kgs 18:4"]
+    }
+  ],
+  "tags": {
+    "passages": ["1Kgs 18:3-16"],
+    "people": ["ahab", "elijah", "jezebel"],
+    "places": ["samaria"]
+  },
+  "status": "draft"
+}

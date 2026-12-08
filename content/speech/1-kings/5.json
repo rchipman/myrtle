@@ -1,0 +1,39 @@
+{
+  "book": "1-kings",
+  "chapter": 5,
+  "quotes": [
+    {
+      "id": "q1",
+      "from": [3, 0],
+      "to": [6, 239],
+      "text": "“As you are well aware, due to the wars waged on all sides against my father David, he could not build a house for the Name of the LORD his God until the LORD had put his enemies under his feet. But now the LORD my God has given me rest on every side, and there is no adversary or crisis. So behold, I plan to build a house for the Name of the LORD my God, according to what the LORD said to my father David: ‘I will put your son on your throne in your place, and he will build the house for My Name.’ Now therefore, order that cedars of Lebanon be cut down for me. My servants will be with your servants, and I will pay your servants whatever wages you set, for you know that there are none among us as skilled in logging as the Sidonians.”",
+      "checked": true,
+      "who": "solomon"
+    },
+    {
+      "id": "q2",
+      "from": [5, 120],
+      "to": [5, 212],
+      "text": "‘I will put your son on your throne in your place, and he will build the house for My Name.’",
+      "checked": true,
+      "within": "q1",
+      "who": "lord"
+    },
+    {
+      "id": "q3",
+      "from": [7, 69],
+      "to": [7, 154],
+      "text": "“Blessed be the LORD this day! He has given David a wise son over this great people!”",
+      "checked": true,
+      "who": "hiram"
+    },
+    {
+      "id": "q4",
+      "from": [8, 44],
+      "to": [9, 256],
+      "text": "“I have received your message; I will do all you desire regarding the cedar and cypress timber. My servants will haul the logs from Lebanon to the Sea, and I will float them as rafts by sea to the place you specify. There I will separate the logs, and you can take them away. And in exchange, you can meet my needs by providing my household with food.”",
+      "checked": true,
+      "who": "hiram"
+    }
+  ]
+}

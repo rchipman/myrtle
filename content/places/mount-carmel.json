@@ -1,0 +1,45 @@
+{
+  "kind": "place",
+  "id": "mount-carmel",
+  "name": "Mount Carmel",
+  "say": {
+    "respell": "KAR-mel"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "כַּרְמֶל",
+    "translit": "Karmel"
+  },
+  "aliases": [],
+  "placeholder": "place-israel",
+  "summary": "A mountain ridge running down to the Mediterranean coast in northern Israel, where Elijah faced the prophets of Baal. Not the town of Carmel in Judah.",
+  "claims": [
+    {
+      "text": "Elijah asked Ahab to gather all Israel and the prophets of Baal to him on Mount Carmel.",
+      "certainty": "scripture",
+      "refs": ["1Kgs 18:19"]
+    },
+    {
+      "text": "Elijah went up to the top of Carmel and bowed down to pray for rain.",
+      "certainty": "scripture",
+      "refs": ["1Kgs 18:42"]
+    },
+    {
+      "text": "Tradition places the contest at El-Muhraqa, on the southeast end of the ridge, where a Carmelite monastery now stands.",
+      "certainty": "tradition",
+      "sources": ["wikipedia-mount-carmel"]
+    }
+  ],
+  "tags": {
+    "passages": ["1Kgs 18:19-46", "2Kgs 2:25", "2Kgs 4:25"],
+    "people": ["elijah", "ahab"],
+    "places": ["kishon", "jezreel"]
+  },
+  "location": {
+    "lat": 32.729350157734,
+    "lon": 35.04978957235391,
+    "confidence": "uncertain",
+    "sources": ["stepbible-tipnr"]
+  },
+  "status": "draft"
+}

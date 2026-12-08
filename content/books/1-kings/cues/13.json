@@ -1,0 +1,49 @@
+{
+  "cues": [
+    {
+      "at": "1-6",
+      "to": "event:altar-split-at-bethel"
+    },
+    {
+      "at": "11-32",
+      "to": "thing",
+      "title": "The old prophet",
+      "text": "An unnamed old prophet from Bethel lies to the man of God to bring him home. The story leaves readers asking which word to trust."
+    },
+    {
+      "at": "33-34",
+      "to": "name:jeroboam"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-10",
+      "title": "A man of God from Judah",
+      "place": "bethel",
+      "cast": ["jeroboam"],
+      "notes": [
+        {
+          "at": "2",
+          "text": "Josiah is named here nearly three hundred years before he lived. 2 Kings 23 tells how he burned bones on this altar."
+        }
+      ]
+    },
+    {
+      "at": "11-32",
+      "title": "The old prophet",
+      "place": "bethel",
+      "notes": [
+        {
+          "at": "24",
+          "text": "The lion stands by the body and does not eat it or the donkey. It is no ordinary attack."
+        }
+      ]
+    },
+    {
+      "at": "33-34",
+      "title": "Jeroboam keeps on",
+      "place": "bethel",
+      "cast": ["jeroboam"]
+    }
+  ]
+}

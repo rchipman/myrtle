@@ -1,0 +1,60 @@
+{
+  "cues": [
+    {
+      "at": "1-12",
+      "to": "event:ben-hadad-besieges-samaria"
+    },
+    {
+      "at": "13-21",
+      "to": "god"
+    },
+    {
+      "at": "22-30",
+      "to": "event:battle-of-aphek"
+    },
+    {
+      "at": "31-34",
+      "to": "name:ben-hadad"
+    },
+    {
+      "at": "35-43",
+      "to": "idea:ahabs-last-battle"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-21",
+      "title": "Samaria besieged",
+      "place": "samaria",
+      "cast": ["ahab", "ben-hadad"],
+      "notes": [
+        {
+          "at": "11",
+          "text": "Ahab answers with a soldier's proverb: do not boast before the battle is over."
+        }
+      ]
+    },
+    {
+      "at": "22-34",
+      "title": "The battle of Aphek",
+      "place": "aphek-1kgs-20-26",
+      "cast": ["ahab", "ben-hadad"],
+      "notes": [
+        {
+          "at": "23",
+          "text": "The Arameans think Israel's God rules only the hills."
+        },
+        {
+          "at": "34",
+          "text": "Markets in each other's capitals made this a trade deal as well as a peace."
+        }
+      ]
+    },
+    {
+      "at": "35-43",
+      "title": "A prophet in disguise",
+      "place": "samaria",
+      "cast": ["ahab"]
+    }
+  ]
+}

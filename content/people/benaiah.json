@@ -1,0 +1,33 @@
+{
+  "kind": "person",
+  "id": "benaiah",
+  "name": "Benaiah",
+  "say": {
+    "respell": "beh-NY-uh"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "בְּנָיָהוּ",
+    "translit": "Benayahu"
+  },
+  "aliases": [],
+  "placeholder": "man",
+  "summary": "Son of Jehoiada, one of David's mighty warriors and captain of his bodyguard. He backed Solomon and became commander of the army.",
+  "claims": [
+    {
+      "text": "Benaiah son of Jehoiada was over David's Cherethites and Pelethites.",
+      "certainty": "scripture",
+      "refs": ["2Sam 8:18"]
+    },
+    {
+      "text": "Solomon put Benaiah over the army in place of Joab.",
+      "certainty": "scripture",
+      "refs": ["1Kgs 2:35"]
+    }
+  ],
+  "tags": {
+    "passages": ["2Sam 23:20-23", "1Kgs 1-2"],
+    "people": ["david", "solomon", "joab", "adonijah", "shimei"]
+  },
+  "status": "draft"
+}

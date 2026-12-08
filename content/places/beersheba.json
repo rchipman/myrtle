@@ -1,0 +1,50 @@
+{
+  "kind": "place",
+  "id": "beersheba",
+  "name": "Beersheba",
+  "say": {
+    "respell": "beer-SHEE-buh"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "בְּאֵר שֶׁבַע",
+    "translit": "Beʾer Shevaʿ"
+  },
+  "aliases": [],
+  "placeholder": "place-patriarchs",
+  "summary": "A town in the far south of Judah, linked with Abraham and Isaac. Elijah left his servant there when he fled from Jezebel.",
+  "claims": [
+    {
+      "text": "Abraham and Abimelech swore an oath at Beersheba.",
+      "certainty": "scripture",
+      "refs": ["Gen 21:31"]
+    },
+    {
+      "text": "Elijah came to Beersheba of Judah, left his servant there and went a day's journey into the wilderness.",
+      "certainty": "scripture",
+      "refs": ["1Kgs 19:3-4"]
+    },
+    {
+      "text": "Israel from Dan to Beersheba is the Bible's phrase for the whole land, north to south.",
+      "certainty": "scripture",
+      "refs": ["1Kgs 4:25"]
+    },
+    {
+      "text": "Tel Be'er Sheva is a World Heritage Site east of the modern city.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-tel-beer-sheva"]
+    }
+  ],
+  "tags": {
+    "passages": ["Gen 21:31", "Gen 26:23-33", "1Kgs 19:3"],
+    "people": ["elijah"],
+    "places": ["dan"]
+  },
+  "location": {
+    "lat": 31.244722,
+    "lon": 34.840833,
+    "confidence": "likely",
+    "sources": ["openbible-geocoding"]
+  },
+  "status": "draft"
+}

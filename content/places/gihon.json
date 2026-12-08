@@ -1,0 +1,45 @@
+{
+  "kind": "place",
+  "id": "gihon",
+  "name": "Gihon Spring",
+  "say": {
+    "respell": "GY-hon"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "גִּיחוֹן",
+    "translit": "Giḥon"
+  },
+  "aliases": [],
+  "placeholder": "place-israel",
+  "summary": "The main spring of ancient Jerusalem, below the City of David. Solomon was anointed king there.",
+  "claims": [
+    {
+      "text": "Zadok the priest anointed Solomon at Gihon.",
+      "certainty": "scripture",
+      "refs": ["1Kgs 1:38-39"]
+    },
+    {
+      "text": "Hezekiah later blocked the upper outlet of the Gihon and channeled it to the west side of the City of David.",
+      "certainty": "scripture",
+      "refs": ["2Chr 32:30"]
+    },
+    {
+      "text": "The Gihon Spring is in the Kidron Valley and was Jerusalem's main water source.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-gihon-spring"]
+    }
+  ],
+  "tags": {
+    "passages": ["1Kgs 1:33-45", "2Chr 32:30"],
+    "people": ["solomon", "zadok", "nathan", "benaiah"],
+    "places": ["jerusalem", "kidron-valley"]
+  },
+  "location": {
+    "lat": 31.772919,
+    "lon": 35.236383,
+    "confidence": "certain",
+    "sources": ["openbible-geocoding"]
+  },
+  "status": "draft"
+}

@@ -1,0 +1,181 @@
+{
+  "book": "1-kings",
+  "chapter": 21,
+  "quotes": [
+    {
+      "id": "q1",
+      "from": [2, 24],
+      "to": [2, 210],
+      "text": "“Give me your vineyard to use as a vegetable garden, since it is next to my palace. I will give you a better vineyard in its place—or if you prefer, I will give you its value in silver.”",
+      "checked": true,
+      "who": "ahab"
+    },
+    {
+      "id": "q2",
+      "from": [3, 20],
+      "to": [3, 91],
+      "text": "“The LORD forbid that I should give you the inheritance of my fathers.”",
+      "checked": true,
+      "who": "naboth"
+    },
+    {
+      "id": "q3",
+      "from": [4, 89],
+      "to": [4, 141],
+      "text": "“I will not give you the inheritance of my fathers.”",
+      "checked": true,
+      "who": "naboth"
+    },
+    {
+      "id": "q4",
+      "from": [5, 41],
+      "to": [5, 88],
+      "text": "“Why are you so sullen that you refuse to eat?”",
+      "checked": true,
+      "who": "jezebel"
+    },
+    {
+      "id": "q5",
+      "from": [6, 15],
+      "to": [6, 221],
+      "text": "“Because I spoke to Naboth the Jezreelite and told him, ‘Give me your vineyard for silver, or if you wish, I will give you another vineyard in its place.’ And he replied, ‘I will not give you my vineyard!’”",
+      "checked": true,
+      "who": "ahab"
+    },
+    {
+      "id": "q6",
+      "from": [6, 71],
+      "to": [6, 169],
+      "text": "‘Give me your vineyard for silver, or if you wish, I will give you another vineyard in its place.’",
+      "checked": true,
+      "within": "q5",
+      "who": "ahab"
+    },
+    {
+      "id": "q7",
+      "from": [6, 186],
+      "to": [6, 220],
+      "text": "‘I will not give you my vineyard!’",
+      "checked": true,
+      "within": "q5",
+      "who": "naboth"
+    },
+    {
+      "id": "q8",
+      "from": [7, 34],
+      "to": [7, 163],
+      "text": "“Do you not reign over Israel? Get up, eat some food, and be cheerful, for I will get you the vineyard of Naboth the Jezreelite.”",
+      "checked": true,
+      "who": "jezebel"
+    },
+    {
+      "id": "q9",
+      "from": [9, 26],
+      "to": [10, 143],
+      "text": "“Proclaim a fast and give Naboth a seat of honor among the people. But seat two scoundrels opposite him and have them testify, ‘You have cursed both God and the king!’ Then take him out and stone him to death.”",
+      "checked": true,
+      "who": "jezebel"
+    },
+    {
+      "id": "q10",
+      "from": [10, 60],
+      "to": [10, 100],
+      "text": "‘You have cursed both God and the king!’",
+      "checked": true,
+      "within": "q9",
+      "label": "the two witnesses"
+    },
+    {
+      "id": "q11",
+      "from": [13, 119],
+      "to": [13, 161],
+      "text": "“Naboth has cursed both God and the king!”",
+      "checked": true,
+      "label": "the two witnesses"
+    },
+    {
+      "id": "q12",
+      "from": [14, 32],
+      "to": [14, 66],
+      "text": "“Naboth has been stoned to death.”",
+      "checked": true,
+      "label": "the elders of Jezreel"
+    },
+    {
+      "id": "q13",
+      "from": [15, 75],
+      "to": [15, 228],
+      "text": "“Get up and take possession of the vineyard of Naboth the Jezreelite, who refused to give it to you for silver. For Naboth is no longer alive, but dead.”",
+      "checked": true,
+      "who": "jezebel"
+    },
+    {
+      "id": "q14",
+      "from": [18, 0],
+      "to": [19, 262],
+      "text": "“Get up and go down to meet Ahab king of Israel, who is in Samaria. See, he is in the vineyard of Naboth, where he has gone to take possession of it. Tell him that this is what the LORD says: ‘Have you not murdered a man and seized his land?’ Then tell him that this is also what the LORD says: ‘In the place where the dogs licked up the blood of Naboth, there also the dogs will lick up your blood—yes, yours!’”",
+      "checked": true,
+      "who": "lord"
+    },
+    {
+      "id": "q15",
+      "from": [19, 42],
+      "to": [19, 92],
+      "text": "‘Have you not murdered a man and seized his land?’",
+      "checked": true,
+      "within": "q14",
+      "who": "lord"
+    },
+    {
+      "id": "q16",
+      "from": [19, 145],
+      "to": [19, 261],
+      "text": "‘In the place where the dogs licked up the blood of Naboth, there also the dogs will lick up your blood—yes, yours!’",
+      "checked": true,
+      "within": "q14",
+      "who": "lord"
+    },
+    {
+      "id": "q17",
+      "from": [20, 39],
+      "to": [20, 76],
+      "text": "“So you have found me out, my enemy.”",
+      "checked": true,
+      "who": "ahab"
+    },
+    {
+      "id": "q18",
+      "from": [20, 89],
+      "to": [24, 141],
+      "text": "“I have found you out because you have sold yourself to do evil in the sight of the LORD. This is what the LORD says: ‘I will bring calamity on you and consume your descendants; I will cut off from Ahab every male in Israel, both slave and free. I will make your house like that of Jeroboam son of Nebat and like that of Baasha son of Ahijah, because you have provoked My anger and caused Israel to sin.’ And the LORD also speaks concerning Jezebel: ‘The dogs will devour Jezebel by the wall of Jezreel.’ Anyone belonging to Ahab who dies in the city will be eaten by dogs, and anyone who dies in the field will be eaten by the birds of the air.”",
+      "checked": true,
+      "who": "elijah"
+    },
+    {
+      "id": "q19",
+      "from": [21, 28],
+      "to": [22, 158],
+      "text": "‘I will bring calamity on you and consume your descendants; I will cut off from Ahab every male in Israel, both slave and free. I will make your house like that of Jeroboam son of Nebat and like that of Baasha son of Ahijah, because you have provoked My anger and caused Israel to sin.’",
+      "checked": true,
+      "within": "q18",
+      "who": "lord"
+    },
+    {
+      "id": "q20",
+      "from": [23, 45],
+      "to": [23, 99],
+      "text": "‘The dogs will devour Jezebel by the wall of Jezreel.’",
+      "checked": true,
+      "within": "q18",
+      "who": "lord"
+    },
+    {
+      "id": "q21",
+      "from": [29, 0],
+      "to": [29, 203],
+      "text": "“Have you seen how Ahab has humbled himself before Me? Because he has humbled himself before Me, I will not bring the calamity during his days, but I will bring it upon his house in the days of his son.”",
+      "checked": true,
+      "who": "lord"
+    }
+  ]
+}

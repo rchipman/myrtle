@@ -1,0 +1,64 @@
+{
+  "id": "a-kingdom-made-secure-quiz",
+  "idea": "a-kingdom-made-secure",
+  "book": "1-kings",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What did David tell Solomon to keep, as written in the Law of Moses?",
+      "choices": [
+        "The LORD's statutes and commandments",
+        "The treaty with Egypt",
+        "The tribal borders",
+        "The list of his mighty men"
+      ],
+      "answer": 0,
+      "explanation": "And keep the charge of the LORD your God to walk in His ways and to keep His statutes, commandments, ordinances, and decrees, as written in the Law of Moses, so that you may prosper in all you do and wherever you turn,",
+      "ref": "1Kgs 2:3",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What did Adonijah ask Bathsheba to request for him?",
+      "choices": [
+        "Gold from the treasury",
+        "Abishag as his wife",
+        "A city of his own",
+        "A seat at the king's table"
+      ],
+      "answer": 1,
+      "explanation": "Adonijah replied, Please speak to King Solomon, since he will not turn you down. Let him give me Abishag the Shunammite as my wife.",
+      "ref": "1Kgs 2:17",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "Where was Abiathar the priest sent?",
+      "choices": [
+        "To Gath",
+        "To Hebron",
+        "To his fields in Anathoth",
+        "To Egypt"
+      ],
+      "answer": 2,
+      "explanation": "Then the king said to Abiathar the priest, Go back to your fields in Anathoth. Even though you deserve to die, I will not put you to death at this time, since you carried the ark of the Lord GOD before my father David, and you suffered through all that my father suffered.",
+      "ref": "1Kgs 2:26",
+      "page": 2
+    },
+    {
+      "id": "q4",
+      "prompt": "What was Shimei forbidden to do?",
+      "choices": [
+        "Cross the Kidron Valley",
+        "Eat at the king's table",
+        "Own slaves",
+        "Enter the Temple"
+      ],
+      "answer": 0,
+      "explanation": "On the day you go out and cross the Kidron Valley, know for sure that you will die; your blood will be on your own head.",
+      "ref": "1Kgs 2:37",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

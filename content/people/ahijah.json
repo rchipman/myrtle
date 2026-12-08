@@ -1,0 +1,34 @@
+{
+  "kind": "person",
+  "id": "ahijah",
+  "name": "Ahijah",
+  "say": {
+    "respell": "uh-HY-juh"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "אֲחִיָּהוּ",
+    "translit": "ʾAḥiyyahu"
+  },
+  "aliases": [],
+  "placeholder": "man",
+  "summary": "A prophet from Shiloh. He told Jeroboam he would rule ten tribes, and later foretold the fall of Jeroboam's house.",
+  "claims": [
+    {
+      "text": "Ahijah the Shilonite tore his new cloak into twelve pieces and gave ten to Jeroboam.",
+      "certainty": "scripture",
+      "refs": ["1Kgs 11:29-31"]
+    },
+    {
+      "text": "When Ahijah was old and blind, Jeroboam's wife came to him in disguise, and he told her their son would die.",
+      "certainty": "scripture",
+      "refs": ["1Kgs 14:4-12"]
+    }
+  ],
+  "tags": {
+    "passages": ["1Kgs 11:29-39", "1Kgs 14:1-18"],
+    "people": ["jeroboam", "solomon"],
+    "places": ["shiloh"]
+  },
+  "status": "draft"
+}

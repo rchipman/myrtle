@@ -1,0 +1,94 @@
+{
+  "cues": [
+    {
+      "at": "1-16",
+      "to": "name:obadiah"
+    },
+    {
+      "at": "17-19",
+      "to": "name:ahab"
+    },
+    {
+      "at": "20-24",
+      "to": "idea:fire-on-mount-carmel"
+    },
+    {
+      "at": "25-29",
+      "to": "name:baal"
+    },
+    {
+      "at": "30-39",
+      "to": "event:fire-on-carmel"
+    },
+    {
+      "at": "40",
+      "to": "event:prophets-at-kishon"
+    },
+    {
+      "at": "41-45",
+      "to": "god"
+    },
+    {
+      "at": "46",
+      "to": "event:elijah-runs-to-jezreel"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-16",
+      "title": "Obadiah meets Elijah",
+      "place": "samaria",
+      "cast": ["obadiah", "elijah", "ahab"],
+      "notes": [
+        {
+          "at": "4",
+          "text": "Obadiah hid a hundred prophets in two caves while Jezebel hunted them."
+        }
+      ]
+    },
+    {
+      "at": "17-19",
+      "title": "Troubler of Israel",
+      "place": "samaria",
+      "cast": ["ahab", "elijah"]
+    },
+    {
+      "at": "20-40",
+      "title": "Fire on Carmel",
+      "place": "mount-carmel",
+      "cast": ["elijah"],
+      "notes": [
+        {
+          "at": "21",
+          "text": "The Hebrew pictures people limping back and forth between two choices."
+        },
+        {
+          "at": "27",
+          "text": "Elijah mocks Baal: perhaps he is thinking, or busy, or away, or asleep."
+        },
+        {
+          "at": "31",
+          "text": "Twelve stones stand for all twelve tribes, though the kingdom was now split."
+        }
+      ]
+    },
+    {
+      "at": "41-45",
+      "title": "Rain at last",
+      "place": "mount-carmel",
+      "cast": ["elijah", "ahab"],
+      "notes": [
+        {
+          "at": "44",
+          "text": "A cloud as small as a man's hand rises from the sea, the first sign of the storm."
+        }
+      ]
+    },
+    {
+      "at": "46",
+      "title": "Running to Jezreel",
+      "place": "jezreel",
+      "cast": ["elijah", "ahab"]
+    }
+  ]
+}

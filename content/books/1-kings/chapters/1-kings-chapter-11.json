@@ -1,0 +1,32 @@
+{
+  "id": "1-kings-chapter-11",
+  "book": "1-kings",
+  "chapter": 11,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "How many wives did Solomon have?",
+      "choices": ["Seventy", "Seven hundred", "Forty", "Three hundred"],
+      "answer": 1,
+      "explanation": "He had seven hundred wives of royal birth and three hundred concubines",
+      "ref": "1Kgs 11:3"
+    },
+    {
+      "id": "q2",
+      "prompt": "What did the prophet Ahijah tear into twelve pieces?",
+      "choices": ["A scroll", "His new cloak", "A loaf of bread", "A clay jar"],
+      "answer": 1,
+      "explanation": "And Ahijah took hold of the new cloak he was wearing, tore it into twelve pieces,",
+      "ref": "1Kgs 11:30"
+    },
+    {
+      "id": "q3",
+      "prompt": "Where did Jeroboam flee when Solomon tried to kill him?",
+      "choices": ["Damascus", "Egypt", "Moab", "Tyre"],
+      "answer": 1,
+      "explanation": "Solomon therefore sought to kill Jeroboam. But Jeroboam arose and fled to Egypt, to Shishak king of Egypt, where he remained until the death of Solomon.",
+      "ref": "1Kgs 11:40"
+    }
+  ],
+  "status": "draft"
+}

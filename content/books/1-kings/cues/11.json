@@ -1,0 +1,78 @@
+{
+  "cues": [
+    {
+      "at": "1-13",
+      "to": "idea:solomons-heart-turns"
+    },
+    {
+      "at": "14-22",
+      "to": "name:hadad"
+    },
+    {
+      "at": "23-25",
+      "to": "name:rezon"
+    },
+    {
+      "at": "26-40",
+      "to": "name:ahijah"
+    },
+    {
+      "at": "41-43",
+      "to": "name:rehoboam"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-13",
+      "title": "Solomon's wives",
+      "place": "jerusalem",
+      "cast": ["solomon"],
+      "notes": [
+        {
+          "at": "5",
+          "text": "Ashtoreth was a goddess of the Sidonians, and Milcom was the god of the Ammonites."
+        },
+        {
+          "at": "7",
+          "text": "Chemosh was the god of Moab. The Mesha Stele, a Moabite stone from the 800s BC, names him too."
+        }
+      ]
+    },
+    {
+      "at": "14-22",
+      "title": "Hadad of Edom",
+      "place": "egypt",
+      "cast": ["hadad", "tahpenes"]
+    },
+    {
+      "at": "23-25",
+      "title": "Rezon of Damascus",
+      "place": "damascus",
+      "cast": ["rezon"]
+    },
+    {
+      "at": "26-40",
+      "title": "The torn cloak",
+      "place": "jerusalem",
+      "cast": ["jeroboam", "ahijah", "solomon"],
+      "notes": [
+        {
+          "at": "30",
+          "text": "Twelve pieces stand for the twelve tribes. Jeroboam gets ten, and one stays with David's line."
+        }
+      ]
+    },
+    {
+      "at": "41-43",
+      "title": "Solomon dies",
+      "place": "jerusalem",
+      "cast": ["solomon", "rehoboam"],
+      "notes": [
+        {
+          "at": "41",
+          "text": "The Book of the Acts of Solomon is a record the writer could read. It is now lost."
+        }
+      ]
+    }
+  ]
+}

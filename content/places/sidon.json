@@ -1,0 +1,51 @@
+{
+  "kind": "place",
+  "id": "sidon",
+  "name": "Sidon",
+  "say": {
+    "respell": "SY-dun"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "צִידוֹן",
+    "translit": "Tsidon"
+  },
+  "aliases": [],
+  "placeholder": "place-israel",
+  "summary": "A Phoenician port city north of Tyre. Jezebel was the daughter of its king, and Zarephath belonged to it.",
+  "claims": [
+    {
+      "text": "Jezebel was the daughter of Ethbaal king of the Sidonians.",
+      "certainty": "scripture",
+      "refs": ["1Kgs 16:31"]
+    },
+    {
+      "text": "God sent Elijah to Zarephath of Sidon.",
+      "certainty": "scripture",
+      "refs": ["1Kgs 17:9"]
+    },
+    {
+      "text": "Sidon was one of the oldest Phoenician cities; it is in modern Lebanon.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-sidon"]
+    }
+  ],
+  "tags": {
+    "passages": [
+      "Gen 10:19",
+      "1Kgs 11:1",
+      "1Kgs 16:31",
+      "1Kgs 17:9",
+      "Luke 4:26"
+    ],
+    "people": ["jezebel", "elijah"],
+    "places": ["tyre", "zarephath"]
+  },
+  "location": {
+    "lat": 33.560985,
+    "lon": 35.371944,
+    "confidence": "certain",
+    "sources": ["openbible-geocoding"]
+  },
+  "status": "draft"
+}

@@ -1,0 +1,39 @@
+{
+  "kind": "person",
+  "id": "asa",
+  "name": "Asa",
+  "say": {
+    "respell": "AY-suh"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "אָסָא",
+    "translit": "ʾAsa"
+  },
+  "aliases": [],
+  "placeholder": "man",
+  "summary": "A king of Judah who reigned forty-one years. He removed idols, and the writer says his heart was fully devoted to the LORD.",
+  "claims": [
+    {
+      "text": "Asa did what was right in the eyes of the LORD, as his father David had done.",
+      "certainty": "scripture",
+      "refs": ["1Kgs 15:11"]
+    },
+    {
+      "text": "He removed his grandmother Maacah as queen mother because she had made an Asherah pole.",
+      "certainty": "scripture",
+      "refs": ["1Kgs 15:13"]
+    },
+    {
+      "text": "Asa paid Ben-hadad of Aram to break his treaty with Baasha of Israel.",
+      "certainty": "scripture",
+      "refs": ["1Kgs 15:18-20"]
+    }
+  ],
+  "tags": {
+    "passages": ["1Kgs 15:9-24"],
+    "people": ["ben-hadad", "jehoshaphat"],
+    "places": ["jerusalem", "damascus"]
+  },
+  "status": "draft"
+}

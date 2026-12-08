@@ -1,0 +1,94 @@
+{
+  "cues": [
+    {
+      "at": "1-4",
+      "to": "name:abishag"
+    },
+    {
+      "at": "5-10",
+      "to": "event:adonijahs-feast"
+    },
+    {
+      "at": "11-27",
+      "to": "name:nathan"
+    },
+    {
+      "at": "28-37",
+      "to": "name:zadok"
+    },
+    {
+      "at": "38-40",
+      "to": "event:solomon-anointed-at-gihon"
+    },
+    {
+      "at": "41-49",
+      "to": "idea:long-live-king-solomon"
+    },
+    {
+      "at": "50-53",
+      "to": "word:horns-of-the-altar"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-4",
+      "title": "An old king",
+      "place": "jerusalem",
+      "cast": ["david", "abishag"],
+      "notes": [
+        {
+          "at": "3",
+          "text": "Abishag came from Shunem, a town in the north near the Jezreel Valley."
+        }
+      ]
+    },
+    {
+      "at": "5-10",
+      "title": "Adonijah's feast",
+      "place": "en-rogel",
+      "cast": ["adonijah", "joab", "abiathar"],
+      "notes": [
+        {
+          "at": "6",
+          "text": "Like Absalom before him, Adonijah is handsome, and his father never corrected him."
+        }
+      ]
+    },
+    {
+      "at": "11-27",
+      "title": "Nathan and Bathsheba",
+      "place": "jerusalem",
+      "cast": ["nathan", "bathsheba", "david"],
+      "notes": [
+        {
+          "at": "13",
+          "text": "David's promise that Solomon would reign is not told earlier in the Bible. We hear of it first here."
+        }
+      ]
+    },
+    {
+      "at": "28-40",
+      "title": "Anointed at Gihon",
+      "place": "gihon",
+      "cast": ["david", "zadok", "nathan", "benaiah", "solomon"],
+      "notes": [
+        {
+          "at": "33",
+          "text": "Riding the king's own mule showed everyone that David had chosen Solomon."
+        }
+      ]
+    },
+    {
+      "at": "41-53",
+      "title": "The guests scatter",
+      "place": "en-rogel",
+      "cast": ["adonijah", "solomon"],
+      "notes": [
+        {
+          "at": "50",
+          "text": "Holding the horns of the altar was a plea for mercy. Exodus 21:14 says a murderer could be taken even from there."
+        }
+      ]
+    }
+  ]
+}

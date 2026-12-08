@@ -110,6 +110,13 @@ today.
 | Agag | 1 Samuel, "Obedience is better than sacrifice"; person page | Amalekite king brought before Samuel in chains (1Sam 15:32). No killing shown |
 | Ahimelech, Abiathar | 1 Samuel, "The bread of the Presence"; person pages | Priest of Nob handing David the holy bread and Goliath's sword (1Sam 21:6, 9); his son Abiathar escaping with the ephod (1Sam 22:20; 23:6) |
 | Doeg | 1 Samuel, "The bread of the Presence"; person page | Edomite, Saul's chief herdsman, watching at Nob (1Sam 21:7). No massacre shown |
+| Solomon | 1 Kings, "Long live King Solomon" to "Solomon's heart turns"; person page | Young king anointed at Gihon on David's mule (1Kgs 1:38-39), later on the ivory throne (1Kgs 10:18-20); Iron Age II dress. **Commons** in place: Tissot, *Solomon Dedicates the Temple at Jerusalem*. Poussin's *Judgment of Solomon* left out (dead child shown) |
+| Elijah (1 Kings) | 1 Kings, "Elijah and the widow" to "Naboth's vineyard"; person page | Hairy cloak and leather belt (2Kgs 1:8); at Cherith, on Carmel, under the broom tree, at the cave on Horeb. Never God as a figure in the fire or the voice. **Commons** in place: Guercino, *Elijah Fed by Ravens*; Allston, *Elijah in the Desert* |
+| Ahab, Jezebel | 1 Kings, "Fire on Mount Carmel", "Naboth's vineyard", "Ahab's last battle"; person pages | Ahab, king of Israel at Samaria in an ivory house (1Kgs 22:39); Jezebel, Phoenician princess of Sidon, writing letters with the king's seal (1Kgs 21:8). No caricature; no deaths shown |
+| Naboth | 1 Kings, "Naboth's vineyard"; person page | Farmer of Jezreel in his vineyard by the palace (1Kgs 21:1). No stoning shown. **Commons** in place: Smetham, *Naboth in his Vineyard* |
+| The queen of Sheba | 1 Kings, "The queen of Sheba"; person page | Royal visitor with camels, spices and gold (1Kgs 10:2); her homeland is debated (Arabia or Africa), so no one fixed look. **Commons** in place: Claude Lorrain, *Seaport with the Embarkation of the Queen of Sheba* |
+| Jeroboam, Rehoboam, Ahijah | 1 Kings, "Solomon's heart turns", "To your tents", "Golden calves"; person pages | Ahijah tearing his new cloak into twelve pieces (1Kgs 11:30); Rehoboam at Shechem; Jeroboam at the altar of Bethel |
+| Obadiah, Micaiah, the widow of Zarephath | 1 Kings, Elijah ideas and "Ahab's last battle"; person pages | Obadiah hiding prophets in caves with bread and water (1Kgs 18:4); Micaiah alone before two kings (1Kgs 22); the widow gathering sticks (1Kgs 17:10) |
 | Pontius Pilate | Whole Story stop 16; person page | Roman equestrian prefect, toga, AD 30 |
 | Judas Iscariot | person page | No caricature; plain, troubled |
 | Mary Magdalene | person page | First witness at the tomb (John 20) |

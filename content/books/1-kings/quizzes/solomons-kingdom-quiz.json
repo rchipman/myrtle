@@ -1,0 +1,54 @@
+{
+  "id": "solomons-kingdom-quiz",
+  "idea": "solomons-kingdom",
+  "book": "1-kings",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Where did the people live securely, each under their own vine and fig tree?",
+      "choices": [
+        "From Dan to Beersheba",
+        "From Egypt to Babylon",
+        "Only in Jerusalem",
+        "From Tyre to Sidon"
+      ],
+      "answer": 0,
+      "explanation": "Throughout the days of Solomon, Judah and Israel dwelt securely from Dan to Beersheba, each man under his own vine and his own fig tree.",
+      "ref": "1Kgs 4:25",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "Who was in charge of the forced labor?",
+      "choices": ["Benaiah", "Adoniram", "Zadok", "Hiram"],
+      "answer": 1,
+      "explanation": "He sent them to Lebanon in monthly shifts of 10,000 men, so that they would spend one month in Lebanon and two months at home. And Adoniram was in charge of the forced labor.",
+      "ref": "1Kgs 5:14",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "Which three cities did Solomon build with forced labor?",
+      "choices": [
+        "Jericho, Ai and Gibeon",
+        "Hazor, Megiddo and Gezer",
+        "Tyre, Sidon and Gaza",
+        "Hebron, Bethel and Shiloh"
+      ],
+      "answer": 1,
+      "explanation": "This is the account of the forced labor that King Solomon imposed to build the house of the LORD, his own palace, the supporting terraces, and the wall of Jerusalem, as well as Hazor, Megiddo, and Gezer.",
+      "ref": "1Kgs 9:15",
+      "page": 2
+    },
+    {
+      "id": "q4",
+      "prompt": "Where did Solomon's ships sail from to bring back gold?",
+      "choices": ["Joppa", "Ezion-geber", "Tyre", "Gaza"],
+      "answer": 1,
+      "explanation": "King Solomon also assembled a fleet of ships at Ezion-geber, which is near Eloth in Edom, on the shore of the Red Sea.",
+      "ref": "1Kgs 9:26",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

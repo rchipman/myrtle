@@ -1,0 +1,303 @@
+{
+  "book": "1-kings",
+  "chapter": 1,
+  "quotes": [
+    {
+      "id": "q1",
+      "from": [2, 29],
+      "to": [2, 158],
+      "text": "“Let us search for a young virgin for our lord the king, to attend to him and care for him and lie by his side to keep him warm.”",
+      "checked": true,
+      "label": "David’s servants"
+    },
+    {
+      "id": "q2",
+      "from": [5, 79],
+      "to": [5, 96],
+      "text": "“I will be king!”",
+      "checked": true,
+      "who": "adonijah"
+    },
+    {
+      "id": "q3",
+      "from": [6, 54],
+      "to": [6, 80],
+      "text": "“Why do you act this way?”",
+      "checked": true,
+      "who": "david"
+    },
+    {
+      "id": "q4",
+      "from": [11, 53],
+      "to": [14, 105],
+      "text": "“Have you not heard that Adonijah son of Haggith has become king, and our lord David does not know it? Now please, come and let me advise you. Save your own life and the life of your son Solomon. Go at once to King David and say, ‘My lord the king, did you not swear to your maidservant, “Surely your son Solomon will reign after me, and he will sit on my throne”? Why then has Adonijah become king?’ Then, while you are still there speaking with the king, I will come in after you and confirm your words.”",
+      "checked": true,
+      "who": "nathan"
+    },
+    {
+      "id": "q5",
+      "from": [13, 34],
+      "to": [13, 204],
+      "text": "‘My lord the king, did you not swear to your maidservant, “Surely your son Solomon will reign after me, and he will sit on my throne”? Why then has Adonijah become king?’",
+      "checked": true,
+      "within": "q4",
+      "who": "bathsheba"
+    },
+    {
+      "id": "q6",
+      "from": [13, 92],
+      "to": [13, 167],
+      "text": "“Surely your son Solomon will reign after me, and he will sit on my throne”",
+      "checked": true,
+      "within": "q5",
+      "who": "david"
+    },
+    {
+      "id": "q7",
+      "from": [16, 59],
+      "to": [16, 81],
+      "text": "“What is your desire?”",
+      "checked": true,
+      "who": "david"
+    },
+    {
+      "id": "q8",
+      "from": [17, 0],
+      "to": [17, 10],
+      "text": "“My lord,”",
+      "checked": true,
+      "who": "bathsheba"
+    },
+    {
+      "id": "q9",
+      "from": [17, 24],
+      "to": [21, 108],
+      "text": "“you yourself swore to your maidservant by the LORD your God: ‘Surely your son Solomon will reign after me, and he will sit on my throne.’ But now, behold, Adonijah has become king, and you, my lord the king, do not know it. And he has sacrificed an abundance of oxen, fattened calves, and sheep, and has invited all the other sons of the king, as well as Abiathar the priest and Joab the commander of the army. But he has not invited your servant Solomon. And as for you, my lord the king, the eyes of all Israel are upon you to tell them who will sit on the throne of my lord the king after him. Otherwise, when my lord the king rests with his fathers, I and my son Solomon will be counted as criminals.”",
+      "checked": true,
+      "who": "bathsheba"
+    },
+    {
+      "id": "q10",
+      "from": [17, 86],
+      "to": [17, 162],
+      "text": "‘Surely your son Solomon will reign after me, and he will sit on my throne.’",
+      "checked": true,
+      "within": "q9",
+      "who": "david"
+    },
+    {
+      "id": "q11",
+      "from": [23, 22],
+      "to": [23, 51],
+      "text": "“Nathan the prophet is here.”",
+      "checked": true,
+      "label": "the king’s servants"
+    },
+    {
+      "id": "q12",
+      "from": [24, 0],
+      "to": [24, 19],
+      "text": "“My lord the king,”",
+      "checked": true,
+      "who": "nathan"
+    },
+    {
+      "id": "q13",
+      "from": [24, 33],
+      "to": [27, 121],
+      "text": "“did you say, ‘Adonijah will reign after me, and he will sit on my throne’? For today he has gone down and sacrificed an abundance of oxen, fattened calves, and sheep, and has invited all the sons of the king, the commanders of the army, and Abiathar the priest. And behold, they are eating and drinking before him, saying, ‘Long live King Adonijah!’ But me your servant he has not invited, nor Zadok the priest, nor Benaiah son of Jehoiada, nor your servant Solomon. Has my lord the king let this happen without informing your servant who should sit on the throne after my lord the king?”",
+      "checked": true,
+      "who": "nathan"
+    },
+    {
+      "id": "q14",
+      "from": [24, 47],
+      "to": [24, 107],
+      "text": "‘Adonijah will reign after me, and he will sit on my throne’",
+      "checked": true,
+      "within": "q13",
+      "who": "david"
+    },
+    {
+      "id": "q15",
+      "from": [25, 248],
+      "to": [25, 274],
+      "text": "‘Long live King Adonijah!’",
+      "checked": true,
+      "within": "q13",
+      "label": "Adonijah’s guests"
+    },
+    {
+      "id": "q16",
+      "from": [28, 22],
+      "to": [28, 49],
+      "text": "“Call in Bathsheba for me.”",
+      "checked": true,
+      "who": "david"
+    },
+    {
+      "id": "q17",
+      "from": [29, 36],
+      "to": [30, 178],
+      "text": "“As surely as the LORD lives, who has redeemed my life from all distress, I will carry out this very day exactly what I swore to you by the LORD, the God of Israel: Surely your son Solomon will reign after me, and he will sit on my throne in my place.”",
+      "checked": true,
+      "who": "david"
+    },
+    {
+      "id": "q18",
+      "from": [31, 57],
+      "to": [31, 95],
+      "text": "“May my lord King David live forever!”",
+      "checked": true,
+      "who": "bathsheba"
+    },
+    {
+      "id": "q19",
+      "from": [32, 22],
+      "to": [32, 105],
+      "text": "“Call in for me Zadok the priest, Nathan the prophet, and Benaiah son of Jehoiada.”",
+      "checked": true,
+      "who": "david"
+    },
+    {
+      "id": "q20",
+      "from": [33, 0],
+      "to": [33, 28],
+      "text": "“Take my servants with you,”",
+      "checked": true,
+      "who": "david"
+    },
+    {
+      "id": "q21",
+      "from": [33, 44],
+      "to": [35, 147],
+      "text": "“Set my son Solomon on my own mule and take him down to Gihon. There Zadok the priest and Nathan the prophet are to anoint him king over Israel. You are to blow the ram’s horn and declare, ‘Long live King Solomon!’ Then you shall go up with him, and he is to come and sit on my throne and reign in my place. For I have appointed him ruler over Israel and Judah.”",
+      "checked": true,
+      "who": "david"
+    },
+    {
+      "id": "q22",
+      "from": [34, 126],
+      "to": [34, 151],
+      "text": "‘Long live King Solomon!’",
+      "checked": true,
+      "within": "q21",
+      "label": "Zadok and Nathan"
+    },
+    {
+      "id": "q23",
+      "from": [36, 0],
+      "to": [36, 7],
+      "text": "“Amen,”",
+      "checked": true,
+      "who": "benaiah"
+    },
+    {
+      "id": "q24",
+      "from": [36, 41],
+      "to": [37, 136],
+      "text": "“May the LORD, the God of my lord the king, so declare it. Just as the LORD was with my lord the king, so may He be with Solomon and make his throne even greater than that of my lord King David.”",
+      "checked": true,
+      "who": "benaiah"
+    },
+    {
+      "id": "q25",
+      "from": [39, 142],
+      "to": [39, 167],
+      "text": "“Long live King Solomon!”",
+      "checked": true,
+      "label": "the people"
+    },
+    {
+      "id": "q26",
+      "from": [41, 104],
+      "to": [41, 144],
+      "text": "“Why is the city in such a loud uproar?”",
+      "checked": true,
+      "who": "joab"
+    },
+    {
+      "id": "q27",
+      "from": [42, 78],
+      "to": [42, 88],
+      "text": "“Come in,”",
+      "checked": true,
+      "who": "adonijah"
+    },
+    {
+      "id": "q28",
+      "from": [42, 104],
+      "to": [42, 165],
+      "text": "“for you are a man of valor. You must be bringing good news.”",
+      "checked": true,
+      "who": "adonijah"
+    },
+    {
+      "id": "q29",
+      "from": [43, 0],
+      "to": [43, 13],
+      "text": "“Not at all,”",
+      "checked": true,
+      "who": "jonathan-2sam-15-27"
+    },
+    {
+      "id": "q30",
+      "from": [43, 32],
+      "to": [48, 123],
+      "text": "“Our lord King David has made Solomon king. And with Solomon, the king has sent Zadok the priest, Nathan the prophet, and Benaiah son of Jehoiada, along with the Cherethites and Pelethites, and they have set him on the king’s mule. Zadok the priest and Nathan the prophet have anointed him king at Gihon, and they have gone up from there with rejoicing that rings out in the city. That is the noise you hear. Moreover, Solomon has taken his seat on the royal throne. The king’s servants have also gone to congratulate our lord King David, saying, ‘May your God make the name of Solomon more famous than your own name, and may He make his throne greater than your throne.’ And the king has bowed in worship on his bed, saying, ‘Blessed be the LORD, the God of Israel! Today He has provided one to sit on my throne, and my eyes have seen it.’”",
+      "checked": true,
+      "who": "jonathan-2sam-15-27"
+    },
+    {
+      "id": "q31",
+      "from": [47, 80],
+      "to": [47, 204],
+      "text": "‘May your God make the name of Solomon more famous than your own name, and may He make his throne greater than your throne.’",
+      "checked": true,
+      "within": "q30",
+      "label": "the king’s servants"
+    },
+    {
+      "id": "q32",
+      "from": [48, 8],
+      "to": [48, 122],
+      "text": "‘Blessed be the LORD, the God of Israel! Today He has provided one to sit on my throne, and my eyes have seen it.’",
+      "checked": true,
+      "within": "q30",
+      "who": "david"
+    },
+    {
+      "id": "q33",
+      "from": [51, 28],
+      "to": [51, 197],
+      "text": "“Behold, Adonijah fears King Solomon, and he has taken hold of the horns of the altar, saying, ‘Let King Solomon first swear to me not to put his servant to the sword.’”",
+      "checked": true,
+      "label": "a messenger"
+    },
+    {
+      "id": "q34",
+      "from": [51, 123],
+      "to": [51, 196],
+      "text": "‘Let King Solomon first swear to me not to put his servant to the sword.’",
+      "checked": true,
+      "within": "q33",
+      "who": "adonijah"
+    },
+    {
+      "id": "q35",
+      "from": [52, 21],
+      "to": [52, 143],
+      "text": "“If he is a man of character, not a single hair of his will fall to the ground. But if evil is found in him, he will die.”",
+      "checked": true,
+      "who": "solomon"
+    },
+    {
+      "id": "q36",
+      "from": [53, 120],
+      "to": [53, 138],
+      "text": "“Go to your home.”",
+      "checked": true,
+      "who": "solomon"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "kind": "person",
+  "id": "rehoboam",
+  "name": "Rehoboam",
+  "say": {
+    "respell": "ree-uh-BOH-um"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "רְחַבְעָם",
+    "translit": "Reḥavʿam"
+  },
+  "aliases": [],
+  "placeholder": "man",
+  "summary": "Solomon's son and the first king of Judah after the split. He refused to lighten the people's load, and the northern tribes broke away.",
+  "claims": [
+    {
+      "text": "Rehoboam rejected the counsel of the elders and followed the young men who grew up with him.",
+      "certainty": "scripture",
+      "refs": ["1Kgs 12:8"]
+    },
+    {
+      "text": "In his fifth year Shishak king of Egypt attacked Jerusalem and carried off the treasures of the Temple.",
+      "certainty": "scripture",
+      "refs": ["1Kgs 14:25-26"]
+    }
+  ],
+  "tags": {
+    "passages": ["1Kgs 11:43", "1Kgs 12:1-24", "1Kgs 14:21-31"],
+    "people": ["solomon", "jeroboam", "shishak"],
+    "places": ["shechem", "jerusalem", "egypt"]
+  },
+  "status": "draft"
+}

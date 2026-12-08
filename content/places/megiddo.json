@@ -1,0 +1,40 @@
+{
+  "kind": "place",
+  "id": "megiddo",
+  "name": "Megiddo",
+  "say": {
+    "respell": "meh-GID-oh"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "מְגִדּוֹ",
+    "translit": "Megiddo"
+  },
+  "aliases": [],
+  "placeholder": "place-israel",
+  "summary": "A fortress city overlooking the Jezreel Valley. Solomon rebuilt it, and its ruins are among the most dug sites in Israel.",
+  "claims": [
+    {
+      "text": "Solomon used forced labor to build Hazor, Megiddo and Gezer.",
+      "certainty": "scripture",
+      "refs": ["1Kgs 9:15"]
+    },
+    {
+      "text": "Tel Megiddo has more than twenty layers of settlement and is a World Heritage Site.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-tel-megiddo"]
+    }
+  ],
+  "tags": {
+    "passages": ["Josh 12:21", "1Kgs 4:12", "1Kgs 9:15"],
+    "people": ["solomon"],
+    "places": ["hazor", "gezer", "jezreel"]
+  },
+  "location": {
+    "lat": 32.585278,
+    "lon": 35.184444,
+    "confidence": "certain",
+    "sources": ["openbible-geocoding"]
+  },
+  "status": "draft"
+}

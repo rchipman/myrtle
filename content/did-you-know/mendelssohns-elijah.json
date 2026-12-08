@@ -1,0 +1,30 @@
+{
+  "id": "mendelssohns-elijah",
+  "title": "Mendelssohn wrote Elijah in two languages at once",
+  "claim": {
+    "text": "Felix Mendelssohn's oratorio Elijah tells the stories of 1 Kings with a full orchestra and choir. He wrote it in German and English side by side. It was first sung in English at Birmingham Town Hall on 26 August 1846, with Mendelssohn conducting. The German version was first heard on his birthday in 1848, a few months after he died.",
+    "certainty": "consensus",
+    "sources": ["wikipedia-elijah-oratorio"]
+  },
+  "tags": {
+    "passages": ["1Kgs 18:36-39"],
+    "people": ["elijah"],
+    "places": ["mount-carmel"],
+    "time": {
+      "from": 1846,
+      "to": 1846,
+      "certainty": "consensus",
+      "sources": ["wikipedia-elijah-oratorio"]
+    }
+  },
+  "image": {
+    "src": "/art/facts/mendelssohn.webp",
+    "alt": "A portrait of a pale young man with dark curly hair, a white collar and a black coat.",
+    "title": "Eduard Magnus, Felix Mendelssohn Bartholdy, 1846",
+    "credit": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Felix_Mendelssohn_Bartholdy_-_Edward_Magnus_1846.jpg",
+    "status": "draft"
+  },
+  "from": "/read/1-kings/fire-on-mount-carmel",
+  "status": "draft"
+}

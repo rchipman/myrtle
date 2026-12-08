@@ -1,0 +1,42 @@
+{
+  "id": "1-kings-chapter-5",
+  "book": "1-kings",
+  "chapter": 5,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Which king sent cedar and cypress logs for the Temple?",
+      "choices": [
+        "Pharaoh of Egypt",
+        "Hiram king of Tyre",
+        "Ben-hadad of Aram",
+        "The king of Moab"
+      ],
+      "answer": 1,
+      "explanation": "So Hiram provided Solomon with all the cedar and cypress timber he wanted,",
+      "ref": "1Kgs 5:10"
+    },
+    {
+      "id": "q2",
+      "prompt": "Why had David not built a house for the LORD?",
+      "choices": [
+        "He had no money",
+        "Because of the wars waged against him on every side",
+        "The prophets forbade it",
+        "He forgot"
+      ],
+      "answer": 1,
+      "explanation": "As you are well aware, due to the wars waged on all sides against my father David, he could not build a house for the Name of the LORD his God until the LORD had put his enemies under his feet.",
+      "ref": "1Kgs 5:3"
+    },
+    {
+      "id": "q3",
+      "prompt": "How many men were drafted from all Israel as forced labor?",
+      "choices": ["3,000", "30,000", "300", "300,000"],
+      "answer": 1,
+      "explanation": "Then King Solomon conscripted a labor force of 30,000 men from all Israel.",
+      "ref": "1Kgs 5:13"
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,60 @@
+{
+  "cues": [
+    {
+      "at": "1-18",
+      "to": "name:ahijah"
+    },
+    {
+      "at": "19-20",
+      "to": "name:nadab-1kgs-14-20"
+    },
+    {
+      "at": "21-24",
+      "to": "name:rehoboam"
+    },
+    {
+      "at": "25-28",
+      "to": "event:shishak-takes-treasure"
+    },
+    {
+      "at": "29-31",
+      "to": "idea:kings-after-the-split"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-18",
+      "title": "A queen in disguise",
+      "place": "shiloh",
+      "cast": ["jeroboam", "ahijah", "abijah-1kgs-14-1"],
+      "notes": [
+        {
+          "at": "4",
+          "text": "Ahijah could no longer see, but the disguise is no use. God has already told him who is coming."
+        }
+      ]
+    },
+    {
+      "at": "19-20",
+      "title": "Jeroboam dies",
+      "place": "tirzah",
+      "cast": ["jeroboam", "nadab-1kgs-14-20"]
+    },
+    {
+      "at": "21-31",
+      "title": "Rehoboam's reign",
+      "place": "jerusalem",
+      "cast": ["rehoboam", "shishak"],
+      "notes": [
+        {
+          "at": "25",
+          "text": "Shishak is usually linked to Pharaoh Shoshenq I. A list of towns he claims to have taken is carved at Karnak in Egypt."
+        },
+        {
+          "at": "27",
+          "text": "Bronze shields took the place of the gold ones, a picture of a poorer kingdom."
+        }
+      ]
+    }
+  ]
+}

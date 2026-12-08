@@ -1,0 +1,151 @@
+{
+  "id": "1-kings",
+  "osis": "1Kgs",
+  "title": "1 Kings",
+  "genre": "history",
+  "bigIdea": "Solomon builds the Temple and rules in splendor, but his heart turns to other gods. Then the kingdom splits, and the prophet Elijah stands almost alone against Ahab, Jezebel and Baal.",
+  "context": {
+    "author": {
+      "text": "Who wrote the books of Kings is not known.",
+      "certainty": "debated",
+      "sources": ["wikipedia-books-of-kings"],
+      "positions": [
+        {
+          "label": "Jeremiah",
+          "text": "The Babylonian Talmud says that the prophet Jeremiah wrote his own book, the book of Kings, and Lamentations.",
+          "sources": ["talmud-bava-batra-14b-15a", "wikipedia-books-of-kings"]
+        },
+        {
+          "label": "Later historians",
+          "text": "Most modern scholars follow Martin Noth in reading Kings as the last part of a longer history, Joshua to Kings, shaped by the ideas of Deuteronomy. Many think it had a first edition in the late 600s BC and a final one in the mid 500s BC.",
+          "sources": ["wikipedia-books-of-kings", "wikipedia-deuteronomist"]
+        }
+      ]
+    },
+    "setting": {
+      "text": "1 Kings begins in Jerusalem as King David grows old and Solomon takes the throne. It follows the building of the Temple, the split into two kingdoms, Israel in the north and Judah in the south, and the prophet Elijah's struggle with King Ahab, and it ends soon after Ahab dies in battle.",
+      "certainty": "scripture",
+      "refs": [
+        "1Kgs 1:1",
+        "1Kgs 6:1",
+        "1Kgs 12:19-20",
+        "1Kgs 17:1",
+        "1Kgs 22:37"
+      ]
+    },
+    "date": {
+      "text": "Its story runs from about 970 to 850 BC. When it was written is debated. The book itself names older records it drew on, such as the Book of the Acts of Solomon and the chronicles of the kings of Israel and of Judah.",
+      "certainty": "debated",
+      "refs": ["1Kgs 11:41", "1Kgs 14:19", "1Kgs 14:29"],
+      "sources": ["wikipedia-books-of-kings"],
+      "positions": [
+        {
+          "label": "During the exile",
+          "text": "Many scholars think the history was finished in the mid 500s BC, after Jerusalem fell to Babylon, since 2 Kings ends with a king of Judah held in Babylon.",
+          "sources": ["wikipedia-books-of-kings"]
+        },
+        {
+          "label": "In layers",
+          "text": "Others see earlier editions inside it, one from the time of King Josiah in the late 600s BC and perhaps older ones from the 700s BC, later brought up to date.",
+          "sources": ["wikipedia-books-of-kings"]
+        }
+      ]
+    },
+    "manuscripts": {
+      "text": "Pieces of Kings survive among the Dead Sea Scrolls: a scroll from Cave 5 has parts of 1 Kings 1, one from Cave 4 has parts of 1 Kings 7 and 8, and one from Cave 6 has 94 small fragments. The oldest complete Hebrew copy is in the Aleppo Codex, from the 10th century AD. The Greek Septuagint counted Samuel and Kings as four books of Kingdoms, so 1 Kings was once called 3 Kings.",
+      "certainty": "consensus",
+      "sources": [
+        "wikipedia-books-of-kings",
+        "wikipedia-dead-sea-scrolls",
+        "wikipedia-aleppo-codex",
+        "wikipedia-septuagint"
+      ]
+    }
+  },
+  "storyPlace": "kingdom",
+  "readingMinutes": 115,
+  "arcs": [
+    {
+      "id": "solomon-takes-the-throne",
+      "title": "Solomon takes the throne",
+      "range": "1Kgs 1-2",
+      "summary": "As David lies old and cold, his son Adonijah claims the crown, but Nathan and Bathsheba see that Solomon is anointed instead. David dies, and Solomon deals with his rivals until the kingdom is secure in his hands.",
+      "era": "kingdom"
+    },
+    {
+      "id": "solomons-glory",
+      "title": "Solomon's glory",
+      "range": "1Kgs 3-10",
+      "summary": "God gives Solomon a wise and discerning heart, and his fame spreads to the far corners of the world. He builds the Temple in Jerusalem, prays at its dedication, and grows richer than any king of his day.",
+      "era": "kingdom"
+    },
+    {
+      "id": "the-kingdom-torn",
+      "title": "The kingdom torn in two",
+      "range": "1Kgs 11-16",
+      "summary": "Solomon's foreign wives turn his heart to other gods, and the prophet Ahijah says ten tribes will be torn away. Under Rehoboam the north breaks off to follow Jeroboam, and a line of short-lived kings follows until Omri builds Samaria.",
+      "era": "divided-kingdom"
+    },
+    {
+      "id": "elijah",
+      "title": "Elijah and Ahab",
+      "range": "1Kgs 17-22",
+      "summary": "Ahab marries Jezebel and serves Baal, and the prophet Elijah announces a drought. Elijah calls down fire on Mount Carmel, hears God in a gentle whisper at Horeb, and condemns Ahab for Naboth's murder before the king dies in battle.",
+      "era": "divided-kingdom"
+    }
+  ],
+  "tags": {
+    "passages": [
+      "1Kgs 3:9",
+      "1Kgs 8:27",
+      "1Kgs 11:11",
+      "1Kgs 12:16",
+      "1Kgs 18:21",
+      "1Kgs 19:12",
+      "1Kgs 21:19"
+    ],
+    "people": [
+      "solomon",
+      "david",
+      "bathsheba",
+      "nathan",
+      "zadok",
+      "adonijah",
+      "hiram",
+      "queen-of-sheba",
+      "jeroboam",
+      "rehoboam",
+      "ahijah",
+      "omri",
+      "ahab",
+      "jezebel",
+      "elijah",
+      "elisha",
+      "naboth",
+      "micaiah"
+    ],
+    "places": [
+      "jerusalem",
+      "jerusalem-temple",
+      "gibeon",
+      "shechem",
+      "bethel",
+      "dan",
+      "samaria",
+      "mount-carmel",
+      "jezreel",
+      "mount-sinai",
+      "zarephath",
+      "ramoth-gilead"
+    ],
+    "themes": [
+      "kingdom-of-god",
+      "covenant",
+      "sin",
+      "providence",
+      "faith",
+      "loyalty"
+    ]
+  },
+  "status": "draft"
+}

@@ -1,0 +1,37 @@
+{
+  "id": "1-kings-chapter-6",
+  "book": "1-kings",
+  "chapter": 6,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What was not heard in the Temple while it was being built?",
+      "choices": [
+        "Singing",
+        "Any hammer, chisel, or iron tool",
+        "Prayer",
+        "Trumpets"
+      ],
+      "answer": 1,
+      "explanation": "The temple was constructed using finished stones cut at the quarry, so that no hammer or chisel or any other iron tool was heard in the temple while it was being built.",
+      "ref": "1Kgs 6:7"
+    },
+    {
+      "id": "q2",
+      "prompt": "How long did it take Solomon to build the Temple?",
+      "choices": ["One year", "Seven years", "Twenty years", "Forty years"],
+      "answer": 1,
+      "explanation": "In the eleventh year, in the month of Bul, the eighth month, the temple was finished in every detail and according to every specification. So he built the temple in seven years.",
+      "ref": "1Kgs 6:38"
+    },
+    {
+      "id": "q3",
+      "prompt": "What did Solomon overlay the inner sanctuary with?",
+      "choices": ["Bronze", "Pure gold", "Silver", "Ivory"],
+      "answer": 1,
+      "explanation": "The inner sanctuary was twenty cubits long, twenty cubits wide, and twenty cubits high. He overlaid the inside with pure gold, and he also overlaid the altar of cedar.",
+      "ref": "1Kgs 6:20"
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,50 @@
+{
+  "cues": [
+    {
+      "at": "1-4",
+      "to": "name:naboth"
+    },
+    {
+      "at": "5-16",
+      "to": "idea:naboths-vineyard"
+    },
+    {
+      "at": "17-24",
+      "to": "name:elijah"
+    },
+    {
+      "at": "25-29",
+      "to": "name:ahab"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-16",
+      "title": "Naboth's vineyard",
+      "place": "jezreel",
+      "cast": ["naboth", "ahab", "jezebel"],
+      "notes": [
+        {
+          "at": "3",
+          "text": "Naboth will not sell, because the law kept family land in the family, as Leviticus 25:23 says."
+        },
+        {
+          "at": "10",
+          "text": "Two witnesses were needed for a death sentence under Deuteronomy 17:6. Jezebel makes sure she has two."
+        }
+      ]
+    },
+    {
+      "at": "17-29",
+      "title": "Elijah meets Ahab",
+      "place": "jezreel",
+      "cast": ["elijah", "ahab"],
+      "notes": [
+        {
+          "at": "29",
+          "text": "Because Ahab humbles himself, the disaster is put off until his son's days."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "kind": "place",
+  "id": "ezion-geber",
+  "name": "Ezion-geber",
+  "say": {
+    "respell": "EE-zee-on-GEE-ber"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "עֶצְיוֹן גֶּבֶר",
+    "translit": "ʿEtsyon Gever"
+  },
+  "aliases": [],
+  "placeholder": "place-patriarchs",
+  "summary": "A port near Elath on the Red Sea where Solomon built a fleet of ships. Its exact site is not certain.",
+  "claims": [
+    {
+      "text": "King Solomon built ships at Ezion-geber, near Elath on the shore of the Red Sea.",
+      "certainty": "scripture",
+      "refs": ["1Kgs 9:26"]
+    },
+    {
+      "text": "Jehoshaphat's ships were wrecked at Ezion-geber.",
+      "certainty": "scripture",
+      "refs": ["1Kgs 22:48"]
+    },
+    {
+      "text": "Tell el-Kheleifeh near Aqaba was once identified as Ezion-geber, but the identification is now doubted.",
+      "certainty": "speculative",
+      "sources": ["wikipedia-ezion-geber"]
+    }
+  ],
+  "tags": {
+    "passages": ["Num 33:35", "1Kgs 9:26-28", "1Kgs 22:48"],
+    "people": ["solomon", "hiram", "jehoshaphat"]
+  },
+  "location": {
+    "lat": 29.462839,
+    "lon": 34.86005,
+    "confidence": "uncertain",
+    "sources": ["openbible-geocoding"]
+  },
+  "status": "draft"
+}

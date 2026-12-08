@@ -1,0 +1,39 @@
+{
+  "kind": "person",
+  "id": "hiram",
+  "name": "Hiram",
+  "say": {
+    "respell": "HY-rum"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "חִירָם",
+    "translit": "Ḥiram"
+  },
+  "aliases": [],
+  "placeholder": "man",
+  "summary": "King of Tyre and friend of David and Solomon. He sent cedar, cypress and skilled workers for the Temple in exchange for grain and oil.",
+  "claims": [
+    {
+      "text": "Hiram king of Tyre sent cedar and cypress logs, and Solomon gave him wheat and olive oil each year.",
+      "certainty": "scripture",
+      "refs": ["1Kgs 5:10-11"]
+    },
+    {
+      "text": "Hiram and Solomon made a treaty.",
+      "certainty": "scripture",
+      "refs": ["1Kgs 5:12"]
+    },
+    {
+      "text": "Josephus, quoting older Tyrian records, names Hiram as a king of Tyre; most historians think he ruled in the 10th century BC.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-hiram-i", "josephus-antiquities-8"]
+    }
+  ],
+  "tags": {
+    "passages": ["2Sam 5:11", "1Kgs 5", "1Kgs 9:10-14", "1Kgs 9:26-28"],
+    "people": ["david", "solomon"],
+    "places": ["tyre"]
+  },
+  "status": "draft"
+}

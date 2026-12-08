@@ -1,0 +1,39 @@
+{
+  "kind": "person",
+  "id": "jeroboam",
+  "name": "Jeroboam",
+  "say": {
+    "respell": "jair-uh-BOH-um"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "יָרָבְעָם",
+    "translit": "Yarovʿam"
+  },
+  "aliases": [],
+  "placeholder": "man",
+  "summary": "An official of Solomon who became the first king of the northern kingdom of Israel. He set up golden calves at Bethel and Dan.",
+  "claims": [
+    {
+      "text": "The prophet Ahijah tore his cloak into twelve pieces and gave Jeroboam ten.",
+      "certainty": "scripture",
+      "refs": ["1Kgs 11:29-31"]
+    },
+    {
+      "text": "Jeroboam made two golden calves and put one in Bethel and the other in Dan.",
+      "certainty": "scripture",
+      "refs": ["1Kgs 12:28-29"]
+    },
+    {
+      "text": "Jeroboam reigned twenty-two years.",
+      "certainty": "scripture",
+      "refs": ["1Kgs 14:20"]
+    }
+  ],
+  "tags": {
+    "passages": ["1Kgs 11:26-40", "1Kgs 12-14"],
+    "people": ["solomon", "ahijah", "rehoboam"],
+    "places": ["bethel", "dan", "shechem", "egypt", "tirzah"]
+  },
+  "status": "draft"
+}

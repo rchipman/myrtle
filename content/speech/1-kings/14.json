@@ -1,0 +1,39 @@
+{
+  "book": "1-kings",
+  "chapter": 14,
+  "quotes": [
+    {
+      "id": "q1",
+      "from": [2, 31],
+      "to": [3, 128],
+      "text": "“Now get up, disguise yourself so they will not recognize you as my wife, and go to Shiloh. For Ahijah the prophet is there; it was he who spoke about my kingship over this people. Take with you ten loaves of bread, some cakes, and a jar of honey, and go to him. He will tell you what will become of the boy.”",
+      "checked": true,
+      "who": "jeroboam"
+    },
+    {
+      "id": "q2",
+      "from": [5, 33],
+      "to": [5, 200],
+      "text": "“Behold, the wife of Jeroboam is coming to ask you about her son, for he is ill. You are to say such and such to her, because when she arrives, she will be disguised.”",
+      "checked": true,
+      "who": "lord"
+    },
+    {
+      "id": "q3",
+      "from": [6, 71],
+      "to": [16, 107],
+      "text": "“Come in, wife of Jeroboam! Why are you disguised? For I have been sent to you with bad news. Go, tell Jeroboam that this is what the LORD, the God of Israel, says: ‘I raised you up from among the people and appointed you ruler over My people Israel. I tore the kingdom away from the house of David and gave it to you. But you have not been like My servant David, who kept My commandments and followed Me with all his heart, doing only what was right in My eyes. You have done more evil than all who came before you. You have proceeded to make for yourself other gods and molten images to provoke Me, and you have flung Me behind your back. Because of all this, behold, I am bringing disaster on the house of Jeroboam: I will cut off from Jeroboam every male, both slave and free, in Israel; I will burn up the house of Jeroboam as one burns up dung until it is gone! Anyone belonging to Jeroboam who dies in the city will be eaten by dogs, and anyone who dies in the field will be eaten by the birds of the air.’ For the LORD has spoken. As for you, get up and go home. When your feet enter the city, the child will die. All Israel will mourn for him and bury him. For this is the only one belonging to Jeroboam who will receive a proper burial, because only in him has the LORD, the God of Israel, found any good in the house of Jeroboam. Moreover, the LORD will raise up for Himself a king over Israel who will cut off the house of Jeroboam. This is the day—yes, even today! For the LORD will strike Israel as a reed is shaken in the water. He will uproot Israel from this good land that He gave their fathers, and He will scatter them beyond the Euphrates, because they have made their Asherah poles, provoking the LORD to anger. So He will give Israel over on account of the sins Jeroboam has committed and has caused Israel to commit.”",
+      "checked": true,
+      "who": "ahijah"
+    },
+    {
+      "id": "q4",
+      "from": [7, 71],
+      "to": [11, 145],
+      "text": "‘I raised you up from among the people and appointed you ruler over My people Israel. I tore the kingdom away from the house of David and gave it to you. But you have not been like My servant David, who kept My commandments and followed Me with all his heart, doing only what was right in My eyes. You have done more evil than all who came before you. You have proceeded to make for yourself other gods and molten images to provoke Me, and you have flung Me behind your back. Because of all this, behold, I am bringing disaster on the house of Jeroboam: I will cut off from Jeroboam every male, both slave and free, in Israel; I will burn up the house of Jeroboam as one burns up dung until it is gone! Anyone belonging to Jeroboam who dies in the city will be eaten by dogs, and anyone who dies in the field will be eaten by the birds of the air.’",
+      "checked": true,
+      "within": "q3",
+      "who": "lord"
+    }
+  ]
+}

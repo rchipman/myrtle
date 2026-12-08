@@ -1,0 +1,39 @@
+{
+  "kind": "person",
+  "id": "queen-of-sheba",
+  "name": "Queen of Sheba",
+  "say": {
+    "respell": "SHEE-buh"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "מַלְכָּה",
+    "translit": "Malkat Sheva"
+  },
+  "aliases": [],
+  "placeholder": "woman",
+  "summary": "A queen who came from a distant land to test Solomon with hard questions. She left amazed at his wisdom and wealth.",
+  "claims": [
+    {
+      "text": "The queen of Sheba heard of Solomon's fame and came to test him with hard questions.",
+      "certainty": "scripture",
+      "refs": ["1Kgs 10:1"]
+    },
+    {
+      "text": "She gave Solomon 120 talents of gold, spices and precious stones.",
+      "certainty": "scripture",
+      "refs": ["1Kgs 10:10"]
+    },
+    {
+      "text": "Jesus said the queen of the South would rise at the judgment, since she came from the ends of the earth to hear Solomon.",
+      "certainty": "scripture",
+      "refs": ["Matt 12:42"]
+    }
+  ],
+  "tags": {
+    "passages": ["1Kgs 10:1-13", "2Chr 9:1-12", "Matt 12:42"],
+    "people": ["solomon"],
+    "places": ["sheba", "jerusalem"]
+  },
+  "status": "draft"
+}

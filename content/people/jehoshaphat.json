@@ -1,0 +1,34 @@
+{
+  "kind": "person",
+  "id": "jehoshaphat",
+  "name": "Jehoshaphat",
+  "say": {
+    "respell": "jeh-HOSH-uh-fat"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "יְהוֹשָׁפָט",
+    "translit": "Yehoshafat"
+  },
+  "aliases": [],
+  "placeholder": "man",
+  "summary": "Son of Asa and king of Judah. He joined Ahab against Aram at Ramoth-gilead but first asked for a prophet of the LORD.",
+  "claims": [
+    {
+      "text": "Jehoshaphat told Ahab, I am as you are, my people as your people.",
+      "certainty": "scripture",
+      "refs": ["1Kgs 22:4"]
+    },
+    {
+      "text": "Jehoshaphat walked in the way of his father Asa, though the high places were not taken away.",
+      "certainty": "scripture",
+      "refs": ["1Kgs 22:43"]
+    }
+  ],
+  "tags": {
+    "passages": ["1Kgs 15:24", "1Kgs 22"],
+    "people": ["asa", "ahab", "micaiah"],
+    "places": ["jerusalem", "ramoth-gilead"]
+  },
+  "status": "draft"
+}

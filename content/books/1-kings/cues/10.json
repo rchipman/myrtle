@@ -1,0 +1,60 @@
+{
+  "cues": [
+    {
+      "at": "1-5",
+      "to": "event:queen-of-sheba-visits"
+    },
+    {
+      "at": "6-13",
+      "to": "idea:the-queen-of-sheba"
+    },
+    {
+      "at": "14-22",
+      "to": "thing",
+      "title": "The ivory throne",
+      "text": "Solomon's throne was ivory overlaid with gold, with six steps and twelve lions. The text says nothing like it was made in any kingdom."
+    },
+    {
+      "at": "23-29",
+      "to": "name:egypt"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-13",
+      "title": "The queen's visit",
+      "place": "jerusalem",
+      "cast": ["queen-of-sheba", "solomon"],
+      "notes": [
+        {
+          "at": "1",
+          "text": "Sheba is often placed in southern Arabia, in what is now Yemen. Ethiopian tradition places it in Africa."
+        }
+      ]
+    },
+    {
+      "at": "14-22",
+      "title": "Gold and ivory",
+      "place": "jerusalem",
+      "cast": ["solomon"],
+      "notes": [
+        {
+          "at": "22",
+          "text": "Ships of Tarshish were probably large ships built for long trading trips."
+        }
+      ]
+    },
+    {
+      "at": "23-29",
+      "title": "Horses and chariots",
+      "place": "jerusalem",
+      "cast": ["solomon"],
+      "notes": [
+        {
+          "at": "28",
+          "text": "Deuteronomy 17:16 warns a king not to gather many horses or send people back to Egypt for them."
+        }
+      ]
+    }
+  ]
+}

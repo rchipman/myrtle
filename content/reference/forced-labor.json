@@ -1,0 +1,31 @@
+{
+  "id": "forced-labor",
+  "kind": "custom",
+  "placeholder": "man",
+  "term": "forced labor",
+  "forms": [],
+  "summary": "Unpaid work that a king required of his people for a set time each year, to build cities, walls and temples.",
+  "body": [
+    "Forced labor was work a ruler made his subjects do without pay, usually for a set stretch of time. Rulers in Egypt and Mesopotamia used it to build canals, walls and temples. Historians call it a corvée. It worked like a tax paid in work instead of money.",
+    "Solomon drafted 30,000 men from Israel and sent them to Lebanon in shifts of 10,000, one month there and two at home (1 Kings 5:13-14). The writer adds that he made no Israelites slaves (1 Kings 9:22). But when Solomon died, the people asked for a lighter load. Rehoboam refused, and the man in charge of the forced labor was stoned (1 Kings 12:18)."
+  ],
+  "refs": ["1Kgs 5:13-14", "1Kgs 9:15", "1Kgs 9:22", "1Kgs 12:4", "1Kgs 12:18"],
+  "claims": [
+    {
+      "text": "Solomon conscripted a labor force of 30,000 men and sent them to Lebanon in monthly shifts of 10,000.",
+      "certainty": "scripture",
+      "refs": ["1Kgs 5:13-14"]
+    },
+    {
+      "text": "All Israel stoned Adoram, who was in charge of the forced labor.",
+      "certainty": "scripture",
+      "refs": ["1Kgs 12:18"]
+    },
+    {
+      "text": "A corvée is unpaid labor demanded for limited periods each year, a kind of tax; it existed in ancient Egypt and Sumer among many other places.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-corvee"]
+    }
+  ],
+  "status": "draft"
+}

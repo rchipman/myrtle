@@ -1,0 +1,42 @@
+{
+  "id": "1-kings-chapter-14",
+  "book": "1-kings",
+  "chapter": 14,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "How did Jeroboam's wife go to the prophet Ahijah?",
+      "choices": [
+        "With an army",
+        "In disguise",
+        "At night with torches",
+        "With a gift of gold"
+      ],
+      "answer": 1,
+      "explanation": "and Jeroboam said to his wife, Now get up, disguise yourself so they will not recognize you as my wife, and go to Shiloh.",
+      "ref": "1Kgs 14:2"
+    },
+    {
+      "id": "q2",
+      "prompt": "Which king of Egypt attacked Jerusalem in Rehoboam's fifth year?",
+      "choices": ["Pharaoh Neco", "Shishak", "Ramesses", "So"],
+      "answer": 1,
+      "explanation": "In the fifth year of Rehoboam's reign, Shishak king of Egypt attacked Jerusalem.",
+      "ref": "1Kgs 14:25"
+    },
+    {
+      "id": "q3",
+      "prompt": "What did Rehoboam make to replace the gold shields?",
+      "choices": [
+        "Silver shields",
+        "Bronze shields",
+        "Iron shields",
+        "Wooden shields"
+      ],
+      "answer": 1,
+      "explanation": "Then King Rehoboam made bronze shields in their place and committed them to the care of the captains of the guard on duty at the entrance to the royal palace.",
+      "ref": "1Kgs 14:27"
+    }
+  ],
+  "status": "draft"
+}

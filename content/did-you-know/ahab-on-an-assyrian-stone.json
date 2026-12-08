@@ -1,0 +1,31 @@
+{
+  "id": "ahab-on-an-assyrian-stone",
+  "title": "An Assyrian stone says Ahab brought 2,000 chariots",
+  "claim": {
+    "text": "The oldest mention of Ahab outside the Bible is on a stone of the Assyrian king Shalmaneser III. It lists the kings who fought him at Qarqar in Syria about 853 BC, and says Ahab of Israel sent 2,000 chariots and 10,000 soldiers. The Bible never mentions this battle. Nadav Na'aman thinks 2,000 is a copying mistake for 200.",
+    "certainty": "consensus",
+    "sources": ["wikipedia-kurkh-monoliths", "wikipedia-battle-of-qarqar"]
+  },
+  "tags": {
+    "passages": ["1Kgs 22:39"],
+    "people": ["ahab"],
+    "places": [],
+    "time": {
+      "from": -853,
+      "to": -853,
+      "certainty": "consensus",
+      "sources": ["wikipedia-battle-of-qarqar"],
+      "note": "The battle of Qarqar."
+    }
+  },
+  "image": {
+    "src": "/art/facts/kurkh-monolith.webp",
+    "alt": "A tall, round-topped stone slab covered in rows of wedge-shaped writing, a king carved in the upper part.",
+    "title": "The Kurkh Monolith of Shalmaneser III, British Museum",
+    "credit": "CC BY-SA 4.0, Osama Shukir Muhammed Amin FRCP(Glasg), via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kurkh_stele_of_Shalmaneser_III._From_Diyarbak%C4%B1r,_southern_Turkey._British_Museum.jpg",
+    "status": "draft"
+  },
+  "from": "/read/1-kings/ahabs-last-battle",
+  "status": "draft"
+}

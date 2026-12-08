@@ -1,0 +1,74 @@
+{
+  "cues": [
+    {
+      "at": "1-9",
+      "to": "event:temple-dedicated"
+    },
+    {
+      "at": "10-11",
+      "to": "god"
+    },
+    {
+      "at": "12-21",
+      "to": "name:solomon"
+    },
+    {
+      "at": "22-53",
+      "to": "idea:solomons-prayer"
+    },
+    {
+      "at": "54-66",
+      "to": "thing",
+      "title": "The Feast of Tabernacles",
+      "text": "The feast in the seventh month was most likely the Feast of Tabernacles, when Israel lived in shelters to remember the desert."
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-11",
+      "title": "The ark comes in",
+      "place": "jerusalem",
+      "cast": ["solomon"],
+      "notes": [
+        {
+          "at": "9",
+          "text": "Only the two stone tablets were left in the ark. Hebrews 9:4 also lists the manna jar and Aaron's staff."
+        }
+      ]
+    },
+    {
+      "at": "12-21",
+      "title": "Solomon blesses the people",
+      "place": "jerusalem",
+      "cast": ["solomon", "david"]
+    },
+    {
+      "at": "22-53",
+      "title": "Solomon's prayer",
+      "place": "jerusalem",
+      "cast": ["solomon"],
+      "notes": [
+        {
+          "at": "27",
+          "text": "Solomon says even the highest heaven cannot hold God, much less a house."
+        },
+        {
+          "at": "46",
+          "text": "The prayer looks ahead to a time when Israel might be taken captive to a far land."
+        }
+      ]
+    },
+    {
+      "at": "54-66",
+      "title": "Blessing and feast",
+      "place": "jerusalem",
+      "cast": ["solomon"],
+      "notes": [
+        {
+          "at": "63",
+          "text": "The writer counts 22,000 oxen and 120,000 sheep, a sign of how great the day was."
+        }
+      ]
+    }
+  ]
+}

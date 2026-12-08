@@ -1,0 +1,34 @@
+{
+  "kind": "person",
+  "id": "shimei",
+  "name": "Shimei",
+  "say": {
+    "respell": "SHIM-ee-eye"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "שִׁמְעִי",
+    "translit": "Shimʿi"
+  },
+  "aliases": [],
+  "placeholder": "man",
+  "summary": "A man of Saul's family who cursed David as he fled from Absalom. Solomon ordered him to stay in Jerusalem, and he died when he left.",
+  "claims": [
+    {
+      "text": "Shimei son of Gera cursed David and threw stones at him.",
+      "certainty": "scripture",
+      "refs": ["2Sam 16:5-7"]
+    },
+    {
+      "text": "Solomon told Shimei he would die on the day he crossed the Kidron. Shimei went to Gath after runaway slaves, and Benaiah struck him down.",
+      "certainty": "scripture",
+      "refs": ["1Kgs 2:36-37", "1Kgs 2:39-46"]
+    }
+  ],
+  "tags": {
+    "passages": ["2Sam 16:5-13", "2Sam 19:16-23", "1Kgs 2:8-9", "1Kgs 2:36-46"],
+    "people": ["david", "solomon", "benaiah"],
+    "places": ["jerusalem", "kidron-valley", "gath"]
+  },
+  "status": "draft"
+}

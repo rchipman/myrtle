@@ -1,0 +1,42 @@
+{
+  "id": "1-kings-chapter-9",
+  "book": "1-kings",
+  "chapter": 9,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Which three cities did Solomon build with forced labor?",
+      "choices": [
+        "Bethel, Dan and Shiloh",
+        "Hazor, Megiddo and Gezer",
+        "Tyre, Sidon and Gaza",
+        "Hebron, Jericho and Ai"
+      ],
+      "answer": 1,
+      "explanation": "This is the account of the forced labor that King Solomon imposed to build the house of the LORD, his own palace, the supporting terraces, and the wall of Jerusalem, as well as Hazor, Megiddo, and Gezer.",
+      "ref": "1Kgs 9:15"
+    },
+    {
+      "id": "q2",
+      "prompt": "What did Hiram think of the twenty towns Solomon gave him in Galilee?",
+      "choices": [
+        "They delighted him",
+        "They did not please him",
+        "He gave them back to Egypt",
+        "He never saw them"
+      ],
+      "answer": 1,
+      "explanation": "So Hiram went out from Tyre to inspect the towns that Solomon had given him, but he was not pleased with them.",
+      "ref": "1Kgs 9:12"
+    },
+    {
+      "id": "q3",
+      "prompt": "Where did Solomon build a fleet of ships?",
+      "choices": ["Joppa", "Ezion-geber, near Eloth", "Tyre", "Ashkelon"],
+      "answer": 1,
+      "explanation": "King Solomon also assembled a fleet of ships at Ezion-geber, which is near Eloth in Edom, on the shore of the Red Sea.",
+      "ref": "1Kgs 9:26"
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,60 @@
+{
+  "cues": [
+    {
+      "at": "1-19",
+      "to": "thing",
+      "title": "Twelve districts",
+      "text": "Solomon divides the land into twelve districts, each with a governor. Each one must feed the king's court for one month of the year."
+    },
+    {
+      "at": "20-24",
+      "to": "word:cor"
+    },
+    {
+      "at": "25-28",
+      "to": "idea:solomons-kingdom"
+    },
+    {
+      "at": "29-34",
+      "to": "name:solomon"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-19",
+      "title": "Solomon's officials",
+      "place": "jerusalem",
+      "cast": ["solomon", "zadok", "benaiah"],
+      "notes": [
+        {
+          "at": "6",
+          "text": "Adoniram was in charge of the forced labor, a hard job that would cause trouble later."
+        }
+      ]
+    },
+    {
+      "at": "20-28",
+      "title": "Food for one day",
+      "place": "jerusalem",
+      "cast": ["solomon"],
+      "notes": [
+        {
+          "at": "25",
+          "text": "From Dan to Beersheba means from the far north of the land to the far south."
+        }
+      ]
+    },
+    {
+      "at": "29-34",
+      "title": "Wiser than all",
+      "place": "jerusalem",
+      "cast": ["solomon"],
+      "notes": [
+        {
+          "at": "32",
+          "text": "Three thousand proverbs is far more than the Book of Proverbs holds."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "cues": [
+    {
+      "at": "1-9",
+      "to": "god"
+    },
+    {
+      "at": "10-14",
+      "to": "name:hiram"
+    },
+    {
+      "at": "15-17",
+      "to": "event:solomon-builds-gezer"
+    },
+    {
+      "at": "18-25",
+      "to": "word:forced-labor"
+    },
+    {
+      "at": "26-28",
+      "to": "event:fleet-at-ezion-geber"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-9",
+      "title": "God appears again",
+      "place": "jerusalem",
+      "cast": ["solomon"],
+      "notes": [
+        {
+          "at": "6",
+          "text": "This time the promise comes with a warning: turn away, and the Temple will be a ruin."
+        }
+      ]
+    },
+    {
+      "at": "10-14",
+      "title": "Twenty towns for Hiram",
+      "place": "jerusalem",
+      "cast": ["hiram", "solomon"],
+      "notes": [
+        {
+          "at": "13",
+          "text": "Hiram calls the towns the land of Cabul, which may sound like as good as nothing."
+        }
+      ]
+    },
+    {
+      "at": "15-25",
+      "title": "Builders and laborers",
+      "place": "jerusalem",
+      "cast": ["solomon"],
+      "notes": [
+        {
+          "at": "15",
+          "text": "Archaeologists debate whether the big gates at Hazor, Megiddo and Gezer come from Solomon's time or later."
+        },
+        {
+          "at": "16",
+          "text": "Pharaoh gave Gezer to his daughter as a wedding gift."
+        }
+      ]
+    },
+    {
+      "at": "26-28",
+      "title": "Ships to Ophir",
+      "place": "ezion-geber",
+      "cast": ["solomon", "hiram"],
+      "notes": [
+        {
+          "at": "28",
+          "text": "No one knows for sure where Ophir was. Ideas range from Arabia to East Africa and India."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "cues": [
+    {
+      "at": "1-7",
+      "to": "name:jehu-1kgs-16-1"
+    },
+    {
+      "at": "8-14",
+      "to": "name:elah"
+    },
+    {
+      "at": "15-20",
+      "to": "event:zimri-burns-palace"
+    },
+    {
+      "at": "21-23",
+      "to": "name:omri"
+    },
+    {
+      "at": "24-28",
+      "to": "event:omri-founds-samaria"
+    },
+    {
+      "at": "29-33",
+      "to": "name:jezebel"
+    },
+    {
+      "at": "34",
+      "to": "name:hiel"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-7",
+      "title": "A word against Baasha",
+      "place": "tirzah",
+      "cast": ["jehu-1kgs-16-1", "baasha"]
+    },
+    {
+      "at": "8-14",
+      "title": "Elah and Zimri",
+      "place": "tirzah",
+      "cast": ["elah", "zimri"],
+      "notes": [
+        {
+          "at": "9",
+          "text": "Elah is getting drunk in a steward's house when his own officer kills him."
+        }
+      ]
+    },
+    {
+      "at": "15-20",
+      "title": "Seven days",
+      "place": "tirzah",
+      "cast": ["zimri", "omri"]
+    },
+    {
+      "at": "21-28",
+      "title": "Omri",
+      "place": "samaria",
+      "cast": ["omri", "tibni"],
+      "notes": [
+        {
+          "at": "24",
+          "text": "Assyrian records later call Israel the house of Omri, a sign of how well known he was."
+        }
+      ]
+    },
+    {
+      "at": "29-34",
+      "title": "Ahab and Jezebel",
+      "place": "samaria",
+      "cast": ["ahab", "jezebel", "ethbaal", "hiel"],
+      "notes": [
+        {
+          "at": "31",
+          "text": "Ethbaal was king of the Sidonians, so Jezebel was a Phoenician princess."
+        },
+        {
+          "at": "34",
+          "text": "The writer sees here the curse Joshua spoke on whoever rebuilt Jericho, in Joshua 6:26."
+        }
+      ]
+    }
+  ]
+}

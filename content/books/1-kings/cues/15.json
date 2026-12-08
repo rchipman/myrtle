@@ -1,0 +1,76 @@
+{
+  "cues": [
+    {
+      "at": "1-8",
+      "to": "name:abijah"
+    },
+    {
+      "at": "9-15",
+      "to": "name:asa"
+    },
+    {
+      "at": "16-22",
+      "to": "name:ben-hadad"
+    },
+    {
+      "at": "23-24",
+      "to": "name:jehoshaphat"
+    },
+    {
+      "at": "25-32",
+      "to": "name:baasha"
+    },
+    {
+      "at": "33-34",
+      "to": "idea:kings-after-the-split"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-8",
+      "title": "Abijam of Judah",
+      "place": "jerusalem",
+      "cast": ["abijah"],
+      "notes": [
+        {
+          "at": "1",
+          "text": "The king called Abijam here is called Abijah in Chronicles."
+        }
+      ]
+    },
+    {
+      "at": "9-24",
+      "title": "Asa of Judah",
+      "place": "jerusalem",
+      "cast": ["asa", "baasha", "ben-hadad"],
+      "notes": [
+        {
+          "at": "13",
+          "text": "Asa even removes his grandmother Maacah as queen mother because of her Asherah pole."
+        },
+        {
+          "at": "18",
+          "text": "Asa pays Ben-hadad of Aram with Temple silver and gold to turn against Baasha."
+        }
+      ]
+    },
+    {
+      "at": "25-32",
+      "title": "Nadab and Baasha",
+      "place": "gibbethon",
+      "cast": ["nadab-1kgs-14-20", "baasha"],
+      "notes": [
+        {
+          "at": "29",
+          "text": "Baasha wipes out Jeroboam's family, as Ahijah had warned in chapter 14."
+        }
+      ]
+    },
+    {
+      "at": "33-34",
+      "title": "Baasha in Tirzah",
+      "place": "tirzah",
+      "cast": ["baasha"]
+    }
+  ]
+}

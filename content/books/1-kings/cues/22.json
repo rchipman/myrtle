@@ -1,0 +1,76 @@
+{
+  "cues": [
+    {
+      "at": "1-9",
+      "to": "name:jehoshaphat"
+    },
+    {
+      "at": "10-28",
+      "to": "name:micaiah"
+    },
+    {
+      "at": "29-38",
+      "to": "event:ahab-dies-at-ramoth-gilead"
+    },
+    {
+      "at": "39-40",
+      "to": "idea:ahabs-last-battle"
+    },
+    {
+      "at": "41-50",
+      "to": "name:jehoshaphat"
+    },
+    {
+      "at": "51-53",
+      "to": "name:ahaziah-1kgs-22-40"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-28",
+      "title": "Micaiah's vision",
+      "place": "samaria",
+      "cast": ["ahab", "jehoshaphat", "micaiah", "zedekiah-1kgs-22-11"],
+      "notes": [
+        {
+          "at": "11",
+          "text": "Iron horns stood for strength to gore an enemy."
+        },
+        {
+          "at": "17",
+          "text": "Sheep without a shepherd means Israel will lose its king."
+        }
+      ]
+    },
+    {
+      "at": "29-40",
+      "title": "Ahab dies",
+      "place": "ramoth",
+      "cast": ["ahab", "jehoshaphat"],
+      "notes": [
+        {
+          "at": "38",
+          "text": "Readers hear an echo of Elijah's word in 21:19, though here it happens at Samaria."
+        }
+      ]
+    },
+    {
+      "at": "41-50",
+      "title": "Jehoshaphat of Judah",
+      "place": "jerusalem",
+      "cast": ["jehoshaphat"],
+      "notes": [
+        {
+          "at": "48",
+          "text": "Jehoshaphat's ships were wrecked at Ezion-geber and never reached Ophir."
+        }
+      ]
+    },
+    {
+      "at": "51-53",
+      "title": "Ahaziah of Israel",
+      "place": "samaria",
+      "cast": ["ahaziah-1kgs-22-40"]
+    }
+  ]
+}

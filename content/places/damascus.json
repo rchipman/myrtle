@@ -1,0 +1,50 @@
+{
+  "kind": "place",
+  "id": "damascus",
+  "name": "Damascus",
+  "say": {
+    "respell": "duh-MASS-kus"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "דַּמֶּשֶׂק",
+    "translit": "Dammeseq"
+  },
+  "aliases": [],
+  "placeholder": "place-israel",
+  "summary": "The capital of Aram, northeast of Israel. Its kings were often at war with Israel. Elijah was sent there to anoint a king.",
+  "claims": [
+    {
+      "text": "Ben-hadad king of Aram lived in Damascus.",
+      "certainty": "scripture",
+      "refs": ["1Kgs 15:18"]
+    },
+    {
+      "text": "The LORD told Elijah to go to the Desert of Damascus and anoint Hazael king over Aram.",
+      "certainty": "scripture",
+      "refs": ["1Kgs 19:15"]
+    },
+    {
+      "text": "Damascus is one of the oldest continuously inhabited cities in the world.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-damascus"]
+    }
+  ],
+  "tags": {
+    "passages": [
+      "Gen 14:15",
+      "1Kgs 11:24",
+      "1Kgs 15:18",
+      "1Kgs 19:15",
+      "Acts 9"
+    ],
+    "people": ["ben-hadad", "elijah"]
+  },
+  "location": {
+    "lat": 33.511112,
+    "lon": 36.30639,
+    "confidence": "certain",
+    "sources": ["openbible-geocoding"]
+  },
+  "status": "draft"
+}

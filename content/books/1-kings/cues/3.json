@@ -1,0 +1,62 @@
+{
+  "cues": [
+    {
+      "at": "1-3",
+      "to": "name:pharaoh-1kgs-3-1"
+    },
+    {
+      "at": "4-5",
+      "to": "event:solomons-dream"
+    },
+    {
+      "at": "6-15",
+      "to": "idea:an-understanding-heart"
+    },
+    {
+      "at": "16-28",
+      "to": "idea:the-judgment-of-solomon"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-3",
+      "title": "A marriage with Egypt",
+      "place": "jerusalem",
+      "cast": ["solomon", "pharaoh-1kgs-3-1"],
+      "notes": [
+        {
+          "at": "1",
+          "text": "A pharaoh giving his daughter to a foreign king would have been a sign of Israel's new standing."
+        }
+      ]
+    },
+    {
+      "at": "4-15",
+      "title": "The dream at Gibeon",
+      "place": "gibeon",
+      "cast": ["solomon"],
+      "notes": [
+        {
+          "at": "4",
+          "text": "A thousand burnt offerings was a huge gift, far more than any family could give."
+        },
+        {
+          "at": "9",
+          "text": "The Hebrew for an understanding heart is literally a listening heart."
+        }
+      ]
+    },
+    {
+      "at": "16-28",
+      "title": "Two mothers",
+      "place": "jerusalem",
+      "cast": ["solomon"],
+      "notes": [
+        {
+          "at": "25",
+          "text": "The order is a test. Only the real mother would give up her child to save him."
+        }
+      ]
+    }
+  ]
+}

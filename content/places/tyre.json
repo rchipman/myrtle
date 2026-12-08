@@ -1,0 +1,45 @@
+{
+  "kind": "place",
+  "id": "tyre",
+  "name": "Tyre",
+  "say": {
+    "respell": "TIRE"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "צֹר",
+    "translit": "Tsor"
+  },
+  "aliases": [],
+  "placeholder": "place-israel",
+  "summary": "A Phoenician port city on the coast north of Israel. Its king Hiram traded cedar and skilled workers to Solomon.",
+  "claims": [
+    {
+      "text": "Hiram king of Tyre sent cedar to Solomon for the Temple.",
+      "certainty": "scripture",
+      "refs": ["1Kgs 5:1", "1Kgs 5:10"]
+    },
+    {
+      "text": "Hiram the bronze worker came from Tyre.",
+      "certainty": "scripture",
+      "refs": ["1Kgs 7:13-14"]
+    },
+    {
+      "text": "Tyre was a leading Phoenician trading city; its site is in modern Lebanon.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-tyre-lebanon"]
+    }
+  ],
+  "tags": {
+    "passages": ["1Kgs 5", "1Kgs 7:13-14", "1Kgs 9:11-14"],
+    "people": ["hiram", "solomon"],
+    "places": ["sidon"]
+  },
+  "location": {
+    "lat": 33.270833,
+    "lon": 35.196111,
+    "confidence": "certain",
+    "sources": ["openbible-geocoding"]
+  },
+  "status": "draft"
+}

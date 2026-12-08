@@ -1,0 +1,72 @@
+{
+  "cues": [
+    {
+      "at": "1-15",
+      "to": "name:rehoboam"
+    },
+    {
+      "at": "16-20",
+      "to": "idea:to-your-tents-o-israel"
+    },
+    {
+      "at": "21-24",
+      "to": "name:shemaiah"
+    },
+    {
+      "at": "25-27",
+      "to": "name:jeroboam"
+    },
+    {
+      "at": "28-33",
+      "to": "event:golden-calves"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-15",
+      "title": "Rehoboam at Shechem",
+      "place": "shechem",
+      "cast": ["rehoboam", "jeroboam"],
+      "notes": [
+        {
+          "at": "11",
+          "text": "Scorpions were probably whips with sharp metal barbs."
+        }
+      ]
+    },
+    {
+      "at": "16-20",
+      "title": "To your tents",
+      "place": "shechem",
+      "cast": ["rehoboam", "jeroboam"],
+      "notes": [
+        {
+          "at": "18",
+          "text": "Adoram ran the forced labor. Sending him north showed Rehoboam still had not listened."
+        }
+      ]
+    },
+    {
+      "at": "21-24",
+      "title": "No war with Israel",
+      "place": "jerusalem",
+      "cast": ["rehoboam", "shemaiah"]
+    },
+    {
+      "at": "25-33",
+      "title": "Calves at Bethel and Dan",
+      "place": "bethel",
+      "cast": ["jeroboam"],
+      "notes": [
+        {
+          "at": "28",
+          "text": "Jeroboam's words echo what the people said about the golden calf in Exodus 32:4."
+        },
+        {
+          "at": "29",
+          "text": "Bethel sat near the southern edge of his kingdom, and Dan in the far north."
+        }
+      ]
+    }
+  ]
+}

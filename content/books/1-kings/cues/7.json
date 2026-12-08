@@ -1,0 +1,78 @@
+{
+  "cues": [
+    {
+      "at": "1-12",
+      "to": "thing",
+      "title": "The House of the Forest of Lebanon",
+      "text": "A great hall in Solomon's palace, set on rows of cedar pillars. Its name may come from those pillars, which looked like a forest."
+    },
+    {
+      "at": "13-22",
+      "to": "name:hiram-1kgs-7-13"
+    },
+    {
+      "at": "23-39",
+      "to": "thing",
+      "title": "The bronze sea",
+      "text": "A huge round bronze basin, 10 cubits across, set on twelve bronze oxen facing out in four directions."
+    },
+    {
+      "at": "40-51",
+      "to": "idea:building-the-temple"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-12",
+      "title": "Solomon's palace",
+      "place": "jerusalem",
+      "cast": ["solomon"],
+      "notes": [
+        {
+          "at": "8",
+          "text": "Pharaoh's daughter got a house of her own, built like Solomon's hall."
+        }
+      ]
+    },
+    {
+      "at": "13-22",
+      "title": "Hiram the bronze worker",
+      "place": "jerusalem",
+      "cast": ["hiram-1kgs-7-13"],
+      "notes": [
+        {
+          "at": "14",
+          "text": "His mother was a widow from Naphtali, and his father was a man of Tyre."
+        },
+        {
+          "at": "21",
+          "text": "Jachin may mean He establishes, and Boaz may mean In him is strength."
+        }
+      ]
+    },
+    {
+      "at": "23-39",
+      "title": "The sea and the stands",
+      "place": "jerusalem",
+      "cast": ["hiram-1kgs-7-13"],
+      "notes": [
+        {
+          "at": "26",
+          "text": "Two thousand baths is roughly 11,000 gallons of water."
+        }
+      ]
+    },
+    {
+      "at": "40-51",
+      "title": "Finishing the work",
+      "place": "jerusalem",
+      "cast": ["hiram-1kgs-7-13", "solomon", "david"],
+      "notes": [
+        {
+          "at": "46",
+          "text": "The bronze was cast in clay molds in the Jordan plain."
+        }
+      ]
+    }
+  ]
+}

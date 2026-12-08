@@ -1,0 +1,46 @@
+{
+  "cues": [
+    {
+      "at": "1-5",
+      "to": "name:hiram"
+    },
+    {
+      "at": "6-12",
+      "to": "event:cedars-from-lebanon"
+    },
+    {
+      "at": "13-18",
+      "to": "word:forced-labor"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-12",
+      "title": "A deal with Hiram",
+      "place": "jerusalem",
+      "cast": ["hiram", "solomon"],
+      "notes": [
+        {
+          "at": "6",
+          "text": "Lebanon's cedars were prized across the ancient world for their size and their sweet-smelling wood."
+        },
+        {
+          "at": "9",
+          "text": "The logs would be tied into rafts and floated down the coast."
+        }
+      ]
+    },
+    {
+      "at": "13-18",
+      "title": "Workers for the Temple",
+      "place": "lebanon",
+      "cast": ["solomon"],
+      "notes": [
+        {
+          "at": "17",
+          "text": "Large cut stones in the foundation gave the Temple a solid base."
+        }
+      ]
+    }
+  ]
+}

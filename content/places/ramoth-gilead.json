@@ -1,0 +1,45 @@
+{
+  "kind": "place",
+  "id": "ramoth-gilead",
+  "name": "Ramoth-gilead",
+  "say": {
+    "respell": "RAY-moth-GIL-ee-ud"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "רָאמוֹת",
+    "translit": "Ramot Gilʿad"
+  },
+  "aliases": ["Ramoth"],
+  "placeholder": "place-israel",
+  "summary": "A walled town east of the Jordan in Gilead. Ahab died in battle trying to take it back from Aram.",
+  "claims": [
+    {
+      "text": "Ahab asked Jehoshaphat to go with him to fight for Ramoth-gilead.",
+      "certainty": "scripture",
+      "refs": ["1Kgs 22:3-4"]
+    },
+    {
+      "text": "Ahab was struck by an arrow there and died that evening.",
+      "certainty": "scripture",
+      "refs": ["1Kgs 22:34-35"]
+    },
+    {
+      "text": "Its site is debated; one common proposal is Tell er-Rumeith in northern Jordan.",
+      "certainty": "speculative",
+      "sources": ["wikipedia-ramoth-gilead"]
+    }
+  ],
+  "tags": {
+    "passages": ["Deut 4:43", "1Kgs 4:13", "1Kgs 22", "2Kgs 9:1-14"],
+    "people": ["ahab", "jehoshaphat", "micaiah"],
+    "places": ["gilead"]
+  },
+  "location": {
+    "lat": 32.499852,
+    "lon": 36.014988,
+    "confidence": "certain",
+    "sources": ["openbible-geocoding"]
+  },
+  "status": "draft"
+}

@@ -1,0 +1,45 @@
+{
+  "kind": "place",
+  "id": "zarephath",
+  "name": "Zarephath",
+  "say": {
+    "respell": "ZAIR-uh-fath"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "צָרְפַת",
+    "translit": "Tsarefat"
+  },
+  "aliases": [],
+  "placeholder": "place-israel",
+  "summary": "A coastal town of Sidon where a widow fed Elijah during the drought. Jesus mentioned her in his first sermon at Nazareth.",
+  "claims": [
+    {
+      "text": "The LORD sent Elijah to Zarephath of Sidon, where a widow would feed him.",
+      "certainty": "scripture",
+      "refs": ["1Kgs 17:9"]
+    },
+    {
+      "text": "Jesus said Elijah was sent to none of Israel's widows except one in Zarephath.",
+      "certainty": "scripture",
+      "refs": ["Luke 4:25-26"]
+    },
+    {
+      "text": "Zarephath is identified with Sarepta, a site on the Lebanese coast between Tyre and Sidon.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-sarepta"]
+    }
+  ],
+  "tags": {
+    "passages": ["1Kgs 17:8-24", "Luke 4:26"],
+    "people": ["elijah"],
+    "places": ["sidon", "tyre"]
+  },
+  "location": {
+    "lat": 33.464227,
+    "lon": 35.295136,
+    "confidence": "certain",
+    "sources": ["openbible-geocoding"]
+  },
+  "status": "draft"
+}

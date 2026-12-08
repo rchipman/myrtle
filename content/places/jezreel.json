@@ -1,0 +1,45 @@
+{
+  "kind": "place",
+  "id": "jezreel",
+  "name": "Jezreel",
+  "say": {
+    "respell": "JEZ-reel"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "יִזְרְעֶאל",
+    "translit": "Yizreʿel"
+  },
+  "aliases": [],
+  "placeholder": "place-israel",
+  "summary": "A town on the edge of the Jezreel Valley where King Ahab had a palace. Naboth's vineyard was there.",
+  "claims": [
+    {
+      "text": "Elijah ran ahead of Ahab's chariot all the way to Jezreel.",
+      "certainty": "scripture",
+      "refs": ["1Kgs 18:46"]
+    },
+    {
+      "text": "Naboth the Jezreelite had a vineyard in Jezreel, beside Ahab's palace.",
+      "certainty": "scripture",
+      "refs": ["1Kgs 21:1"]
+    },
+    {
+      "text": "Excavations at Tel Jezreel uncovered a royal enclosure that the diggers dated to the time of the Omride kings.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-tel-jezreel"]
+    }
+  ],
+  "tags": {
+    "passages": ["Josh 19:18", "1Kgs 18:45-46", "1Kgs 21", "2Kgs 9"],
+    "people": ["ahab", "jezebel", "naboth", "elijah"],
+    "places": ["mount-carmel", "samaria"]
+  },
+  "location": {
+    "lat": 32.5559631396043,
+    "lon": 35.33078927843792,
+    "confidence": "uncertain",
+    "sources": ["stepbible-tipnr"]
+  },
+  "status": "draft"
+}

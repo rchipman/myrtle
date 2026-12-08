@@ -1,0 +1,86 @@
+{
+  "cues": [
+    {
+      "at": "1-12",
+      "to": "idea:a-kingdom-made-secure"
+    },
+    {
+      "at": "13-25",
+      "to": "name:adonijah"
+    },
+    {
+      "at": "26-27",
+      "to": "name:abiathar"
+    },
+    {
+      "at": "28-35",
+      "to": "word:horns-of-the-altar"
+    },
+    {
+      "at": "36-46",
+      "to": "name:shimei"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-12",
+      "title": "David's last words",
+      "place": "jerusalem",
+      "cast": ["david", "solomon", "joab", "shimei"],
+      "notes": [
+        {
+          "at": "10",
+          "text": "The City of David was the oldest part of Jerusalem, on the ridge south of where the Temple would stand."
+        }
+      ]
+    },
+    {
+      "at": "13-25",
+      "title": "Adonijah asks for Abishag",
+      "place": "jerusalem",
+      "cast": ["adonijah", "bathsheba", "solomon", "benaiah"],
+      "notes": [
+        {
+          "at": "22",
+          "text": "Taking a king's woman could be a claim to his throne. Absalom did something like it with David's concubines in 2 Samuel 16."
+        }
+      ]
+    },
+    {
+      "at": "26-27",
+      "title": "Abiathar sent home",
+      "place": "anathoth",
+      "cast": ["abiathar", "solomon"],
+      "notes": [
+        {
+          "at": "27",
+          "text": "The writer links this to the word against Eli's family at Shiloh in 1 Samuel 2."
+        }
+      ]
+    },
+    {
+      "at": "28-35",
+      "title": "Joab at the altar",
+      "place": "jerusalem",
+      "cast": ["joab", "benaiah", "solomon"],
+      "notes": [
+        {
+          "at": "35",
+          "text": "Zadok's family held the high priesthood from now on."
+        }
+      ]
+    },
+    {
+      "at": "36-46",
+      "title": "Shimei crosses the brook",
+      "place": "jerusalem",
+      "cast": ["shimei", "solomon"],
+      "notes": [
+        {
+          "at": "39",
+          "text": "Gath was a Philistine city, so Shimei's slaves had run across the border."
+        }
+      ]
+    }
+  ]
+}

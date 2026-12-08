@@ -1,0 +1,62 @@
+{
+  "cues": [
+    {
+      "at": "1-2",
+      "to": "name:jezebel"
+    },
+    {
+      "at": "3-8",
+      "to": "event:elijah-under-the-broom-tree"
+    },
+    {
+      "at": "9-18",
+      "to": "idea:a-still-small-voice"
+    },
+    {
+      "at": "19-21",
+      "to": "word:mantle"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-8",
+      "title": "Under the broom tree",
+      "place": "beersheba",
+      "cast": ["elijah", "jezebel"],
+      "notes": [
+        {
+          "at": "4",
+          "text": "A broom tree is a desert shrub that gives a little shade."
+        },
+        {
+          "at": "8",
+          "text": "Forty days and nights recalls Moses' forty days on the same mountain in Exodus 24:18."
+        }
+      ]
+    },
+    {
+      "at": "9-18",
+      "title": "At Horeb",
+      "place": "sinai",
+      "cast": ["elijah"],
+      "notes": [
+        {
+          "at": "15",
+          "text": "In 2 Kings, Hazael and Jehu both rise to power after Elisha has taken Elijah's place."
+        }
+      ]
+    },
+    {
+      "at": "19-21",
+      "title": "Elisha follows",
+      "place": "abel-meholah",
+      "cast": ["elijah", "elisha"],
+      "notes": [
+        {
+          "at": "21",
+          "text": "Killing his oxen and burning their gear shows Elisha is not going back."
+        }
+      ]
+    }
+  ]
+}

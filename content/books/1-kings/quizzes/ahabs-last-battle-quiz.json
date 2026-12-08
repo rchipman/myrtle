@@ -1,0 +1,59 @@
+{
+  "id": "ahabs-last-battle-quiz",
+  "idea": "ahabs-last-battle",
+  "book": "1-kings",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What did Ben-hadad's servants say about Israel's God?",
+      "choices": [
+        "He is a god of the sea",
+        "Their gods are gods of the hills",
+        "He is the god of Egypt",
+        "He has no power"
+      ],
+      "answer": 1,
+      "explanation": "Their gods are gods of the hills. That is why they prevailed over us.",
+      "ref": "1Kgs 20:23",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "Which king of Judah joined Ahab against Ramoth-gilead?",
+      "choices": ["Asa", "Rehoboam", "Jehoshaphat", "Hezekiah"],
+      "answer": 2,
+      "explanation": "So he asked Jehoshaphat, Will you go with me to fight against Ramoth-gilead? Jehoshaphat answered the king of Israel, I am as you are, my people are your people, and my horses are your horses.",
+      "ref": "1Kgs 22:4",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "What did Micaiah promise to speak?",
+      "choices": [
+        "Whatever the king wanted",
+        "Whatever the LORD told him",
+        "Only good news",
+        "Nothing at all"
+      ],
+      "answer": 1,
+      "explanation": "As surely as the LORD lives, I will speak whatever the LORD tells me.",
+      "ref": "1Kgs 22:14",
+      "page": 2
+    },
+    {
+      "id": "q4",
+      "prompt": "How was Ahab wounded?",
+      "choices": [
+        "By a sword in single combat",
+        "By an arrow shot without special aim",
+        "By a falling wall",
+        "By his own servant"
+      ],
+      "answer": 1,
+      "explanation": "However, a certain man drew his bow without taking special aim, and he struck the king of Israel between the joints of his armor.",
+      "ref": "1Kgs 22:34",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

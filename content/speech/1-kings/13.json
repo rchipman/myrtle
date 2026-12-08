@@ -1,0 +1,205 @@
+{
+  "book": "1-kings",
+  "chapter": 13,
+  "quotes": [
+    {
+      "id": "q1",
+      "from": [2, 60],
+      "to": [2, 294],
+      "text": "“O altar, O altar, this is what the LORD says: ‘A son named Josiah will be born to the house of David, and upon you he will sacrifice the priests of the high places who burn incense upon you, and human bones will be burned upon you.’”",
+      "checked": true,
+      "label": "the man of God from Judah"
+    },
+    {
+      "id": "q2",
+      "from": [2, 107],
+      "to": [2, 293],
+      "text": "‘A son named Josiah will be born to the house of David, and upon you he will sacrifice the priests of the high places who burn incense upon you, and human bones will be burned upon you.’",
+      "checked": true,
+      "within": "q1",
+      "who": "lord"
+    },
+    {
+      "id": "q3",
+      "from": [3, 45],
+      "to": [3, 159],
+      "text": "“The LORD has spoken this sign: ‘Surely the altar will be split apart, and the ashes upon it will be poured out.’”",
+      "checked": true,
+      "label": "the man of God from Judah"
+    },
+    {
+      "id": "q4",
+      "from": [3, 77],
+      "to": [3, 158],
+      "text": "‘Surely the altar will be split apart, and the ashes upon it will be poured out.’",
+      "checked": true,
+      "within": "q3",
+      "who": "lord"
+    },
+    {
+      "id": "q5",
+      "from": [4, 153],
+      "to": [4, 165],
+      "text": "“Seize him!”",
+      "checked": true,
+      "who": "jeroboam"
+    },
+    {
+      "id": "q6",
+      "from": [6, 43],
+      "to": [6, 123],
+      "text": "“Intercede with the LORD your God and pray for me that my hand may be restored.”",
+      "checked": true,
+      "who": "jeroboam"
+    },
+    {
+      "id": "q7",
+      "from": [7, 38],
+      "to": [7, 109],
+      "text": "“Come home with me and refresh yourself, and I will give you a reward.”",
+      "checked": true,
+      "who": "jeroboam"
+    },
+    {
+      "id": "q8",
+      "from": [8, 28],
+      "to": [9, 129],
+      "text": "“If you were to give me half your possessions, I still would not go with you, nor would I eat bread or drink water in this place. For this is what I was commanded by the word of the LORD: ‘You must not eat bread or drink water or return by the way you came.’”",
+      "checked": true,
+      "label": "the man of God from Judah"
+    },
+    {
+      "id": "q9",
+      "from": [9, 58],
+      "to": [9, 128],
+      "text": "‘You must not eat bread or drink water or return by the way you came.’",
+      "checked": true,
+      "within": "q8",
+      "who": "lord"
+    },
+    {
+      "id": "q10",
+      "from": [12, 0],
+      "to": [12, 22],
+      "text": "“Which way did he go?”",
+      "checked": true,
+      "label": "the old prophet of Bethel"
+    },
+    {
+      "id": "q11",
+      "from": [13, 33],
+      "to": [13, 60],
+      "text": "“Saddle the donkey for me.”",
+      "checked": true,
+      "label": "the old prophet of Bethel"
+    },
+    {
+      "id": "q12",
+      "from": [14, 81],
+      "to": [14, 126],
+      "text": "“Are you the man of God who came from Judah?”",
+      "checked": true,
+      "label": "the old prophet of Bethel"
+    },
+    {
+      "id": "q13",
+      "from": [14, 127],
+      "to": [14, 134],
+      "text": "“I am,”",
+      "checked": true,
+      "label": "the man of God from Judah"
+    },
+    {
+      "id": "q14",
+      "from": [15, 39],
+      "to": [15, 78],
+      "text": "“Come home with me and eat some bread.”",
+      "checked": true,
+      "label": "the old prophet of Bethel"
+    },
+    {
+      "id": "q15",
+      "from": [16, 21],
+      "to": [17, 123],
+      "text": "“I cannot go home with you, and I will not eat bread or drink water with you in this place. For I have been told by the word of the LORD: ‘You must not eat bread or drink water there or return by the way you came.’”",
+      "checked": true,
+      "label": "the man of God from Judah"
+    },
+    {
+      "id": "q16",
+      "from": [17, 46],
+      "to": [17, 122],
+      "text": "‘You must not eat bread or drink water there or return by the way you came.’",
+      "checked": true,
+      "within": "q15",
+      "who": "lord"
+    },
+    {
+      "id": "q17",
+      "from": [18, 26],
+      "to": [18, 197],
+      "text": "“I too am a prophet like you, and an angel spoke to me by the word of the LORD, saying, ‘Bring him back with you to your house, so that he may eat bread and drink water.’”",
+      "checked": true,
+      "label": "the old prophet of Bethel"
+    },
+    {
+      "id": "q18",
+      "from": [18, 114],
+      "to": [18, 196],
+      "text": "‘Bring him back with you to your house, so that he may eat bread and drink water.’",
+      "checked": true,
+      "within": "q17",
+      "label": "an angel, as the old prophet claims",
+      "note": "The next words say the old prophet was lying to him (1 Kgs 13:18)."
+    },
+    {
+      "id": "q19",
+      "from": [21, 69],
+      "to": [22, 148],
+      "text": "“This is what the LORD says: ‘Because you have defied the word of the LORD and have not kept the commandment that the LORD your God gave you, but you went back and ate bread and drank water in the place where He told you not to do so, your body shall never reach the tomb of your fathers.’”",
+      "checked": true,
+      "label": "the old prophet of Bethel"
+    },
+    {
+      "id": "q20",
+      "from": [21, 98],
+      "to": [22, 147],
+      "text": "‘Because you have defied the word of the LORD and have not kept the commandment that the LORD your God gave you, but you went back and ate bread and drank water in the place where He told you not to do so, your body shall never reach the tomb of your fathers.’",
+      "checked": true,
+      "within": "q19",
+      "who": "lord"
+    },
+    {
+      "id": "q21",
+      "from": [26, 80],
+      "to": [26, 284],
+      "text": "“It is the man of God who disobeyed the command of the LORD. Therefore the LORD has delivered him to the lion, and it has mauled him and killed him, according to the word that the LORD had spoken to him.”",
+      "checked": true,
+      "label": "the old prophet of Bethel"
+    },
+    {
+      "id": "q22",
+      "from": [27, 42],
+      "to": [27, 69],
+      "text": "“Saddle the donkey for me.”",
+      "checked": true,
+      "label": "the old prophet of Bethel"
+    },
+    {
+      "id": "q23",
+      "from": [30, 67],
+      "to": [30, 84],
+      "text": "“Oh, my brother!”",
+      "checked": true,
+      "label": "the mourners"
+    },
+    {
+      "id": "q24",
+      "from": [31, 55],
+      "to": [32, 184],
+      "text": "“When I die, you must bury me in the tomb where the man of God is buried. Lay my bones beside his bones, for the message that he cried out by the word of the LORD against the altar in Bethel and against all the shrines on the high places in the cities of Samaria will surely come to pass.”",
+      "checked": true,
+      "label": "the old prophet of Bethel"
+    }
+  ]
+}

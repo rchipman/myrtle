@@ -1,0 +1,109 @@
+{
+  "id": "ahabs-last-battle",
+  "book": "1-kings",
+  "arc": "elijah",
+  "order": 5,
+  "title": "Ahab's last battle",
+  "body": [
+    "Ben-hadad king of Aram besieges Samaria with thirty-two allied kings. A prophet tells Ahab that God will give him victory, so that he will know I am the LORD, and Israel wins. The Arameans say Israel's God is a god of the hills, and fight next on the plain at Aphek. They lose again. But Ahab lets Ben-hadad go with a treaty, and a prophet rebukes him for it.",
+    "Three years later, Ahab asks Jehoshaphat king of Judah to help take Ramoth-gilead back from Aram. Four hundred prophets say, Go up. Jehoshaphat asks for one more, and Ahab admits there is Micaiah, but I hate him. Micaiah says, **I will speak whatever the LORD tells me.** He sees Israel scattered like sheep without a shepherd, and a lying spirit in the mouths of Ahab's prophets.",
+    "Ahab has Micaiah thrown in prison and goes into battle in disguise. A man draws his bow at random, and the arrow strikes Ahab between the joints of his armor. Propped up in his chariot, he dies at evening. In Samaria, dogs lick his blood as the word of the LORD had said. His son Ahaziah reigns after him and serves Baal."
+  ],
+  "heads": ["One true prophet", "A random arrow"],
+  "verses": ["1Kgs 20:1-43", "1Kgs 22:1-28", "1Kgs 22:29-53"],
+  "deeper": [
+    "An Assyrian record names Ahab. The Kurkh Monolith of Shalmaneser III describes the battle of Qarqar in Syria, about 853 BC, where twelve kings stood against Assyria. Among them is A-ha-ab-bu Sir-ila-a-a, Ahab the Israelite, with 2,000 chariots and 10,000 soldiers. The Bible does not mention the battle. Some scholars, such as Nadav Na'aman, suspect a scribal error and suggest 200 chariots. Others think the number includes allies, or that stables at Megiddo show Israel really was a major military power.",
+    "The Tel Dan Stele, an Aramaic inscription from about 840 BC, has a king of Aram, most likely Hazael, boast of killing a son of Ahab and a king of the House of David. Most scholars accept the reading House of David, the oldest outside mention of David's line. A few, such as Niels Peter Lemche, have proposed other readings.",
+    "Micaiah's vision of God's council, with a lying spirit sent to Ahab's prophets, troubles many readers. Some read it as God giving Ahab over to the lies he preferred. Others note the vision itself warns Ahab, giving him a last chance."
+  ],
+  "quotes": [
+    {
+      "ref": "1Kgs 22:14",
+      "translation": "BSB",
+      "text": "As surely as the LORD lives, I will speak whatever the LORD tells me."
+    },
+    {
+      "ref": "1Kgs 22:17",
+      "translation": "BSB",
+      "text": "I saw all Israel scattered on the hills like sheep without a shepherd."
+    },
+    {
+      "ref": "1Kgs 22:34",
+      "translation": "BSB",
+      "text": "However, a certain man drew his bow without taking special aim, and he struck the king of Israel between the joints of his armor."
+    }
+  ],
+  "whereToRead": ["1Kgs 20:1-43", "1Kgs 22:1-28", "1Kgs 22:29-53"],
+  "claims": [
+    {
+      "text": "Ben-hadad of Aram besieged Samaria with thirty-two kings.",
+      "certainty": "scripture",
+      "refs": ["1Kgs 20:1"]
+    },
+    {
+      "text": "Ahab made a treaty with Ben-hadad and let him go.",
+      "certainty": "scripture",
+      "refs": ["1Kgs 20:34"]
+    },
+    {
+      "text": "Micaiah alone foretold disaster for Ahab at Ramoth-gilead.",
+      "certainty": "scripture",
+      "refs": ["1Kgs 22:17"]
+    },
+    {
+      "text": "Ahab was struck by a random arrow and died in his chariot.",
+      "certainty": "scripture",
+      "refs": ["1Kgs 22:34-35"]
+    },
+    {
+      "text": "The Kurkh Monolith of Shalmaneser III lists Ahab the Israelite among the kings at the battle of Qarqar.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-kurkh-monoliths", "wikipedia-battle-of-qarqar"]
+    },
+    {
+      "text": "The size of Ahab's force on the Kurkh Monolith is debated.",
+      "certainty": "debated",
+      "sources": ["wikipedia-battle-of-qarqar"],
+      "positions": [
+        {
+          "label": "A scribal error",
+          "text": "Nadav Na'aman suggests the 2,000 chariots is a mistake for 200.",
+          "sources": ["wikipedia-kurkh-monoliths", "wikipedia-battle-of-qarqar"]
+        },
+        {
+          "label": "A real power",
+          "text": "Others take the size to show Israel was a major military power in the 9th century BC, pointing to large stables found at Megiddo, or count allied troops under Ahab.",
+          "sources": ["wikipedia-battle-of-qarqar"]
+        }
+      ]
+    },
+    {
+      "text": "Most scholars read 'House of David' on the Tel Dan Stele, but some dispute the reading.",
+      "certainty": "debated",
+      "sources": ["wikipedia-tel-dan-stele"],
+      "positions": [
+        {
+          "label": "House of David",
+          "text": "The majority, following Biran and Naveh, read bytdwd as the House of David, meaning the kingdom of Judah.",
+          "sources": ["wikipedia-tel-dan-stele"]
+        },
+        {
+          "label": "Another meaning",
+          "text": "Scholars of the Copenhagen school, such as Niels Peter Lemche, have suggested it could be a place name or another word.",
+          "sources": ["wikipedia-tel-dan-stele"]
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "passages": ["1Kgs 20:1-43", "1Kgs 22:1-53"],
+    "people": ["ahab", "ben-hadad", "jehoshaphat", "micaiah"],
+    "places": ["samaria", "ramoth-gilead", "damascus", "aphek"],
+    "themes": ["sin", "providence"]
+  },
+  "card": {
+    "summary": "Four hundred prophets promise Ahab victory. One, Micaiah, tells the truth, and a random arrow finds the king.",
+    "quote": 0
+  },
+  "status": "draft"
+}

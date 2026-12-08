@@ -1,0 +1,299 @@
+{
+  "book": "1-kings",
+  "chapter": 2,
+  "quotes": [
+    {
+      "id": "q1",
+      "from": [2, 0],
+      "to": [9, 150],
+      "text": "“I am about to go the way of all the earth. So be strong and prove yourself a man. And keep the charge of the LORD your God to walk in His ways and to keep His statutes, commandments, ordinances, and decrees, as written in the Law of Moses, so that you may prosper in all you do and wherever you turn, and so that the LORD may fulfill His promise to me: ‘If your descendants take heed to walk faithfully before Me with all their heart and soul, you will never fail to have a man on the throne of Israel.’ Moreover, you know what Joab son of Zeruiah did to me—what he did to Abner son of Ner and Amasa son of Jether, the two commanders of the armies of Israel. He killed them in peacetime to avenge the blood of war. He stained with the blood of war the belt around his waist and the sandals on his feet. So act according to your wisdom, and do not let his gray head go down to Sheol in peace. But show loving devotion to the sons of Barzillai the Gileadite, and let them be among those who eat at your table, because they stood by me when I fled from your brother Absalom. Keep an eye on Shimei the son of Gera, the Benjamite from Bahurim who is with you. He called down bitter curses against me on the day I went to Mahanaim, but when he came down to meet me at the Jordan, I swore to him by the LORD: ‘I will never put you to the sword.’ Now therefore, do not hold him guiltless, for you are a wise man. You know what you ought to do to him to bring his gray head down to Sheol in blood.”",
+      "checked": true,
+      "who": "david"
+    },
+    {
+      "id": "q2",
+      "from": [4, 52],
+      "to": [4, 202],
+      "text": "‘If your descendants take heed to walk faithfully before Me with all their heart and soul, you will never fail to have a man on the throne of Israel.’",
+      "checked": true,
+      "within": "q1",
+      "who": "lord"
+    },
+    {
+      "id": "q3",
+      "from": [8, 230],
+      "to": [8, 266],
+      "text": "‘I will never put you to the sword.’",
+      "checked": true,
+      "within": "q1",
+      "who": "david"
+    },
+    {
+      "id": "q4",
+      "from": [13, 84],
+      "to": [13, 107],
+      "text": "“Do you come in peace?”",
+      "checked": true,
+      "who": "bathsheba"
+    },
+    {
+      "id": "q5",
+      "from": [13, 108],
+      "to": [13, 124],
+      "text": "“Yes, in peace,”",
+      "checked": true,
+      "who": "adonijah"
+    },
+    {
+      "id": "q6",
+      "from": [14, 14],
+      "to": [14, 45],
+      "text": "“I have something to tell you.”",
+      "checked": true,
+      "who": "adonijah"
+    },
+    {
+      "id": "q7",
+      "from": [14, 46],
+      "to": [14, 55],
+      "text": "“Say it,”",
+      "checked": true,
+      "who": "bathsheba"
+    },
+    {
+      "id": "q8",
+      "from": [15, 0],
+      "to": [15, 38],
+      "text": "“You know that the kingship was mine,”",
+      "checked": true,
+      "who": "adonijah"
+    },
+    {
+      "id": "q9",
+      "from": [15, 48],
+      "to": [16, 55],
+      "text": "“All Israel expected that I should reign, but the kingship has turned to my brother, for it has come to him from the LORD. So now I have just one request of you; do not deny me.”",
+      "checked": true,
+      "who": "adonijah"
+    },
+    {
+      "id": "q10",
+      "from": [16, 56],
+      "to": [16, 77],
+      "text": "“State your request,”",
+      "checked": true,
+      "who": "bathsheba"
+    },
+    {
+      "id": "q11",
+      "from": [17, 18],
+      "to": [17, 133],
+      "text": "“Please speak to King Solomon, since he will not turn you down. Let him give me Abishag the Shunammite as my wife.”",
+      "checked": true,
+      "who": "adonijah"
+    },
+    {
+      "id": "q12",
+      "from": [18, 0],
+      "to": [18, 12],
+      "text": "“Very well,”",
+      "checked": true,
+      "who": "bathsheba"
+    },
+    {
+      "id": "q13",
+      "from": [18, 32],
+      "to": [18, 67],
+      "text": "“I will speak to the king for you.”",
+      "checked": true,
+      "who": "bathsheba"
+    },
+    {
+      "id": "q14",
+      "from": [20, 0],
+      "to": [20, 39],
+      "text": "“I have just one small request of you,”",
+      "checked": true,
+      "who": "bathsheba"
+    },
+    {
+      "id": "q15",
+      "from": [20, 50],
+      "to": [20, 67],
+      "text": "“Do not deny me.”",
+      "checked": true,
+      "who": "bathsheba"
+    },
+    {
+      "id": "q16",
+      "from": [20, 68],
+      "to": [20, 99],
+      "text": "“Make your request, my mother,”",
+      "checked": true,
+      "who": "solomon"
+    },
+    {
+      "id": "q17",
+      "from": [20, 118],
+      "to": [20, 144],
+      "text": "“for I will not deny you.”",
+      "checked": true,
+      "who": "solomon"
+    },
+    {
+      "id": "q18",
+      "from": [21, 19],
+      "to": [21, 94],
+      "text": "“Let Abishag the Shunammite be given to your brother Adonijah as his wife.”",
+      "checked": true,
+      "who": "bathsheba"
+    },
+    {
+      "id": "q19",
+      "from": [22, 34],
+      "to": [22, 224],
+      "text": "“Why do you request Abishag the Shunammite for Adonijah? Since he is my older brother, you might as well request the kingdom for him and for Abiathar the priest and for Joab son of Zeruiah!”",
+      "checked": true,
+      "who": "solomon"
+    },
+    {
+      "id": "q20",
+      "from": [23, 37],
+      "to": [24, 203],
+      "text": "“May God punish me, and ever so severely, if Adonijah has not made this request at the expense of his life. And now, as surely as the LORD lives—the One who established me, who set me on the throne of my father David, and who founded for me a dynasty as He promised—surely Adonijah shall be put to death today!”",
+      "checked": true,
+      "who": "solomon"
+    },
+    {
+      "id": "q21",
+      "from": [26, 43],
+      "to": [26, 274],
+      "text": "“Go back to your fields in Anathoth. Even though you deserve to die, I will not put you to death at this time, since you carried the ark of the Lord GOD before my father David, and you suffered through all that my father suffered.”",
+      "checked": true,
+      "who": "solomon"
+    },
+    {
+      "id": "q22",
+      "from": [29, 33],
+      "to": [29, 101],
+      "text": "“Joab has fled to the tent of the LORD and is now beside the altar.”",
+      "checked": true,
+      "label": "a messenger"
+    },
+    {
+      "id": "q23",
+      "from": [29, 151],
+      "to": [29, 173],
+      "text": "“Go, strike him down!”",
+      "checked": true,
+      "who": "solomon"
+    },
+    {
+      "id": "q24",
+      "from": [30, 59],
+      "to": [30, 87],
+      "text": "“The king says, ‘Come out!’”",
+      "checked": true,
+      "who": "benaiah"
+    },
+    {
+      "id": "q25",
+      "from": [30, 75],
+      "to": [30, 86],
+      "text": "‘Come out!’",
+      "checked": true,
+      "within": "q24",
+      "who": "solomon"
+    },
+    {
+      "id": "q26",
+      "from": [30, 106],
+      "to": [30, 128],
+      "text": "“No, I will die here.”",
+      "checked": true,
+      "who": "joab"
+    },
+    {
+      "id": "q27",
+      "from": [30, 181],
+      "to": [30, 212],
+      "text": "“This is how Joab answered me.”",
+      "checked": true,
+      "who": "benaiah"
+    },
+    {
+      "id": "q28",
+      "from": [31, 22],
+      "to": [33, 182],
+      "text": "“Do just as he says. Strike him down and bury him, and so remove from me and from the house of my father the innocent blood that Joab shed. The LORD will bring his bloodshed back upon his own head, for without the knowledge of my father David he struck down two men more righteous and better than he when he put to the sword Abner son of Ner, commander of Israel’s army, and Amasa son of Jether, commander of Judah’s army. Their blood will come back upon the heads of Joab and his descendants forever; but for David, his descendants, his house, and his throne, there shall be peace from the LORD forever.”",
+      "checked": true,
+      "who": "solomon"
+    },
+    {
+      "id": "q29",
+      "from": [36, 47],
+      "to": [37, 121],
+      "text": "“Build a house for yourself in Jerusalem and live there, but do not go anywhere else. On the day you go out and cross the Kidron Valley, know for sure that you will die; your blood will be on your own head.”",
+      "checked": true,
+      "who": "solomon"
+    },
+    {
+      "id": "q30",
+      "from": [38, 0],
+      "to": [38, 23],
+      "text": "“The sentence is fair,”",
+      "checked": true,
+      "who": "shimei"
+    },
+    {
+      "id": "q31",
+      "from": [38, 40],
+      "to": [38, 94],
+      "text": "“Your servant will do as my lord the king has spoken.”",
+      "checked": true,
+      "who": "shimei"
+    },
+    {
+      "id": "q32",
+      "from": [39, 120],
+      "to": [39, 152],
+      "text": "“Look, your slaves are in Gath.”",
+      "checked": true,
+      "label": "a messenger"
+    },
+    {
+      "id": "q33",
+      "from": [42, 42],
+      "to": [43, 80],
+      "text": "“Did I not make you swear by the LORD and warn you, ‘On the day you leave and go elsewhere, know for sure that you will die’? And you told me, ‘The sentence is fair; I will comply.’ So why have you not kept your oath to the LORD and the command that I gave you?”",
+      "checked": true,
+      "who": "solomon"
+    },
+    {
+      "id": "q34",
+      "from": [42, 94],
+      "to": [42, 166],
+      "text": "‘On the day you leave and go elsewhere, know for sure that you will die’",
+      "checked": true,
+      "within": "q33",
+      "who": "solomon"
+    },
+    {
+      "id": "q35",
+      "from": [42, 185],
+      "to": [42, 223],
+      "text": "‘The sentence is fair; I will comply.’",
+      "checked": true,
+      "within": "q33",
+      "who": "shimei"
+    },
+    {
+      "id": "q36",
+      "from": [44, 20],
+      "to": [45, 96],
+      "text": "“You know in your heart all the evil that you did to my father David. Therefore the LORD will bring your evil back upon your head. But King Solomon will be blessed and David’s throne will remain secure before the LORD forever.”",
+      "checked": true,
+      "who": "solomon"
+    }
+  ]
+}

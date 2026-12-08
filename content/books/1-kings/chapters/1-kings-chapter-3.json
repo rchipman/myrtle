@@ -1,0 +1,42 @@
+{
+  "id": "1-kings-chapter-3",
+  "book": "1-kings",
+  "chapter": 3,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Where did the LORD appear to Solomon in a dream?",
+      "choices": ["Jerusalem", "Gibeon", "Bethel", "Shiloh"],
+      "answer": 1,
+      "explanation": "One night at Gibeon the LORD appeared to Solomon in a dream, and God said, Ask, and I will give it to you!",
+      "ref": "1Kgs 3:5"
+    },
+    {
+      "id": "q2",
+      "prompt": "What did Solomon ask God to give him?",
+      "choices": [
+        "Long life",
+        "Riches",
+        "An understanding heart to judge the people",
+        "Victory over his enemies"
+      ],
+      "answer": 2,
+      "explanation": "Therefore give Your servant an understanding heart to judge Your people and to discern between good and evil.",
+      "ref": "1Kgs 3:9"
+    },
+    {
+      "id": "q3",
+      "prompt": "What did the king order when two women both claimed the living baby?",
+      "choices": [
+        "Give the baby to the older woman",
+        "Bring a sword and cut the living child in two",
+        "Ask the priests to decide",
+        "Send them both away"
+      ],
+      "answer": 1,
+      "explanation": "The king continued, Bring me a sword. So they brought him a sword, and the king declared, Cut the living child in two and give half to one and half to the other.",
+      "ref": "1Kgs 3:24-25"
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,58 @@
+{
+  "cues": [
+    {
+      "at": "1-10",
+      "to": "idea:building-the-temple"
+    },
+    {
+      "at": "11-13",
+      "to": "god"
+    },
+    {
+      "at": "14-38",
+      "to": "thing",
+      "title": "The Most Holy Place",
+      "text": "The inner room was a perfect cube, 20 cubits each way, lined with gold. It would hold the ark of the covenant."
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-10",
+      "title": "The house is built",
+      "place": "jerusalem",
+      "cast": ["solomon"],
+      "notes": [
+        {
+          "at": "1",
+          "text": "Some readers take the 480 years as an exact count. Others read it as twelve generations of forty years."
+        },
+        {
+          "at": "7",
+          "text": "No hammer or iron tool was heard at the site. The stone was cut at the quarry."
+        }
+      ]
+    },
+    {
+      "at": "11-13",
+      "title": "A promise",
+      "place": "jerusalem",
+      "cast": ["solomon"]
+    },
+    {
+      "at": "14-38",
+      "title": "Cedar and gold",
+      "place": "jerusalem",
+      "cast": ["solomon"],
+      "notes": [
+        {
+          "at": "23",
+          "text": "Each of the two olivewood cherubim stood about 15 feet tall."
+        },
+        {
+          "at": "38",
+          "text": "The Temple took seven years. Solomon's own palace took thirteen, as chapter 7 says."
+        }
+      ]
+    }
+  ]
+}

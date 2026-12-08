@@ -1,0 +1,45 @@
+{
+  "kind": "place",
+  "id": "gezer",
+  "name": "Gezer",
+  "say": {
+    "respell": "GEE-zer"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "גֶּזֶר",
+    "translit": "Gezer"
+  },
+  "aliases": [],
+  "placeholder": "place-israel",
+  "summary": "A city on the road between the coast and Jerusalem. A pharaoh captured it and gave it to his daughter, Solomon's wife, and Solomon rebuilt it.",
+  "claims": [
+    {
+      "text": "Pharaoh captured Gezer, burned it and gave it as a dowry to his daughter, Solomon's wife.",
+      "certainty": "scripture",
+      "refs": ["1Kgs 9:16"]
+    },
+    {
+      "text": "Solomon rebuilt Gezer along with Hazor and Megiddo.",
+      "certainty": "scripture",
+      "refs": ["1Kgs 9:15"]
+    },
+    {
+      "text": "Tel Gezer has a six-chambered gate that archaeologists date differently, which feeds the debate over Solomon's kingdom.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-gezer"]
+    }
+  ],
+  "tags": {
+    "passages": ["Josh 10:33", "1Kgs 9:15-17"],
+    "people": ["solomon"],
+    "places": ["hazor", "megiddo", "egypt"]
+  },
+  "location": {
+    "lat": 31.859167,
+    "lon": 34.919167,
+    "confidence": "certain",
+    "sources": ["openbible-geocoding"]
+  },
+  "status": "draft"
+}

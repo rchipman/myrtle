@@ -1,0 +1,353 @@
+{
+  "book": "1-kings",
+  "chapter": 22,
+  "quotes": [
+    {
+      "id": "q1",
+      "from": [3, 26],
+      "to": [3, 136],
+      "text": "“Do you not know that Ramoth-gilead is ours, but we have failed to take it from the hand of the king of Aram?”",
+      "checked": true,
+      "who": "ahab"
+    },
+    {
+      "id": "q2",
+      "from": [4, 25],
+      "to": [4, 78],
+      "text": "“Will you go with me to fight against Ramoth-gilead?”",
+      "checked": true,
+      "who": "ahab"
+    },
+    {
+      "id": "q3",
+      "from": [4, 120],
+      "to": [4, 196],
+      "text": "“I am as you are, my people are your people, and my horses are your horses.”",
+      "checked": true,
+      "who": "jehoshaphat"
+    },
+    {
+      "id": "q4",
+      "from": [5, 49],
+      "to": [5, 97],
+      "text": "“Please inquire first for the word of the LORD.”",
+      "checked": true,
+      "who": "jehoshaphat"
+    },
+    {
+      "id": "q5",
+      "from": [6, 86],
+      "to": [6, 150],
+      "text": "“Should I go to war against Ramoth-gilead, or should I refrain?”",
+      "checked": true,
+      "who": "ahab"
+    },
+    {
+      "id": "q6",
+      "from": [6, 151],
+      "to": [6, 159],
+      "text": "“Go up,”",
+      "checked": true,
+      "label": "the prophets"
+    },
+    {
+      "id": "q7",
+      "from": [6, 174],
+      "to": [6, 231],
+      "text": "“and the Lord will deliver it into the hand of the king.”",
+      "checked": true,
+      "label": "the prophets"
+    },
+    {
+      "id": "q8",
+      "from": [7, 23],
+      "to": [7, 94],
+      "text": "“Is there not still a prophet of the LORD here of whom we can inquire?”",
+      "checked": true,
+      "who": "jehoshaphat"
+    },
+    {
+      "id": "q9",
+      "from": [8, 29],
+      "to": [8, 201],
+      "text": "“There is still one man through whom we can inquire of the LORD, but I hate him because he never prophesies anything good for me, but only bad. He is Micaiah son of Imlah.”",
+      "checked": true,
+      "who": "ahab"
+    },
+    {
+      "id": "q10",
+      "from": [8, 202],
+      "to": [8, 233],
+      "text": "“The king should not say that!”",
+      "checked": true,
+      "who": "jehoshaphat"
+    },
+    {
+      "id": "q11",
+      "from": [9, 60],
+      "to": [9, 97],
+      "text": "“Bring Micaiah son of Imlah at once.”",
+      "checked": true,
+      "who": "ahab"
+    },
+    {
+      "id": "q12",
+      "from": [11, 76],
+      "to": [11, 175],
+      "text": "“This is what the LORD says: ‘With these you shall gore the Arameans until they are finished off.’”",
+      "checked": true,
+      "who": "zedekiah-1kgs-22-11",
+      "note": "Zedekiah claims to speak for the LORD, but Micaiah says a lying spirit is in the prophets’ mouths (1 Kgs 22:22-23)."
+    },
+    {
+      "id": "q13",
+      "from": [11, 105],
+      "to": [11, 174],
+      "text": "‘With these you shall gore the Arameans until they are finished off.’",
+      "checked": true,
+      "within": "q12",
+      "who": "zedekiah-1kgs-22-11",
+      "note": "Zedekiah claims to speak for the LORD, but Micaiah says a lying spirit is in the prophets’ mouths (1 Kgs 22:22-23)."
+    },
+    {
+      "id": "q14",
+      "from": [12, 56],
+      "to": [12, 149],
+      "text": "“Go up to Ramoth-gilead and triumph, for the LORD will deliver it into the hand of the king.”",
+      "checked": true,
+      "label": "the prophets"
+    },
+    {
+      "id": "q15",
+      "from": [13, 64],
+      "to": [13, 208],
+      "text": "“Behold now, with one accord the words of the prophets are favorable to the king. So please let your words be like theirs, and speak favorably.”",
+      "checked": true,
+      "label": "the messenger"
+    },
+    {
+      "id": "q16",
+      "from": [14, 18],
+      "to": [14, 89],
+      "text": "“As surely as the LORD lives, I will speak whatever the LORD tells me.”",
+      "checked": true,
+      "who": "micaiah"
+    },
+    {
+      "id": "q17",
+      "from": [15, 42],
+      "to": [15, 117],
+      "text": "“Micaiah, should we go to war against Ramoth-gilead, or should we refrain?”",
+      "checked": true,
+      "who": "ahab"
+    },
+    {
+      "id": "q18",
+      "from": [15, 118],
+      "to": [15, 138],
+      "text": "“Go up and triumph,”",
+      "checked": true,
+      "who": "micaiah"
+    },
+    {
+      "id": "q19",
+      "from": [15, 156],
+      "to": [15, 213],
+      "text": "“for the LORD will deliver it into the hand of the king.”",
+      "checked": true,
+      "who": "micaiah"
+    },
+    {
+      "id": "q20",
+      "from": [16, 26],
+      "to": [16, 127],
+      "text": "“How many times must I make you swear not to tell me anything but the truth in the name of the LORD?”",
+      "checked": true,
+      "who": "ahab"
+    },
+    {
+      "id": "q21",
+      "from": [17, 21],
+      "to": [17, 178],
+      "text": "“I saw all Israel scattered on the hills like sheep without a shepherd. And the LORD said, ‘These people have no master; let each one return home in peace.’”",
+      "checked": true,
+      "who": "micaiah"
+    },
+    {
+      "id": "q22",
+      "from": [17, 112],
+      "to": [17, 177],
+      "text": "‘These people have no master; let each one return home in peace.’",
+      "checked": true,
+      "within": "q21",
+      "who": "lord"
+    },
+    {
+      "id": "q23",
+      "from": [18, 45],
+      "to": [18, 117],
+      "text": "“Did I not tell you that he never prophesies good for me, but only bad?”",
+      "checked": true,
+      "who": "ahab"
+    },
+    {
+      "id": "q24",
+      "from": [19, 19],
+      "to": [23, 140],
+      "text": "“Therefore hear the word of the LORD: I saw the LORD sitting on His throne, and all the host of heaven standing by Him on His right and on His left. And the LORD said, ‘Who will entice Ahab to march up and fall at Ramoth-gilead?’ And one suggested this, and another that. Then a spirit came forward, stood before the LORD, and said, ‘I will entice him.’ ‘By what means?’ asked the LORD. And he replied, ‘I will go out and be a lying spirit in the mouths of all his prophets.’ ‘You will surely entice him and prevail,’ said the LORD. ‘Go and do it.’ So you see, the LORD has put a lying spirit in the mouths of all these prophets of yours, and the LORD has pronounced disaster against you.”",
+      "checked": true,
+      "who": "micaiah"
+    },
+    {
+      "id": "q25",
+      "from": [20, 19],
+      "to": [20, 80],
+      "text": "‘Who will entice Ahab to march up and fall at Ramoth-gilead?’",
+      "checked": true,
+      "within": "q24",
+      "who": "lord"
+    },
+    {
+      "id": "q26",
+      "from": [21, 61],
+      "to": [21, 81],
+      "text": "‘I will entice him.’",
+      "checked": true,
+      "within": "q24",
+      "label": "a spirit"
+    },
+    {
+      "id": "q27",
+      "from": [21, 82],
+      "to": [21, 98],
+      "text": "‘By what means?’",
+      "checked": true,
+      "within": "q24",
+      "who": "lord"
+    },
+    {
+      "id": "q28",
+      "from": [22, 16],
+      "to": [22, 88],
+      "text": "‘I will go out and be a lying spirit in the mouths of all his prophets.’",
+      "checked": true,
+      "within": "q24",
+      "label": "a spirit"
+    },
+    {
+      "id": "q29",
+      "from": [22, 89],
+      "to": [22, 130],
+      "text": "‘You will surely entice him and prevail,’",
+      "checked": true,
+      "within": "q24",
+      "who": "lord"
+    },
+    {
+      "id": "q30",
+      "from": [22, 146],
+      "to": [22, 161],
+      "text": "‘Go and do it.’",
+      "checked": true,
+      "within": "q24",
+      "who": "lord"
+    },
+    {
+      "id": "q31",
+      "from": [24, 82],
+      "to": [24, 167],
+      "text": "“Which way did the Spirit of the LORD go when He departed from me to speak with you?”",
+      "checked": true,
+      "who": "zedekiah-1kgs-22-11"
+    },
+    {
+      "id": "q32",
+      "from": [25, 17],
+      "to": [25, 88],
+      "text": "“You will soon see, on that day when you go and hide in an inner room.”",
+      "checked": true,
+      "who": "micaiah"
+    },
+    {
+      "id": "q33",
+      "from": [26, 33],
+      "to": [27, 129],
+      "text": "“Take Micaiah and return him to Amon the governor of the city and to Joash the king’s son, and tell them that this is what the king says: ‘Put this man in prison and feed him only bread and water until I return safely.’”",
+      "checked": true,
+      "who": "ahab"
+    },
+    {
+      "id": "q34",
+      "from": [27, 47],
+      "to": [27, 128],
+      "text": "‘Put this man in prison and feed him only bread and water until I return safely.’",
+      "checked": true,
+      "within": "q33",
+      "who": "ahab"
+    },
+    {
+      "id": "q35",
+      "from": [28, 21],
+      "to": [28, 85],
+      "text": "“If you ever return safely, the LORD has not spoken through me.”",
+      "checked": true,
+      "who": "micaiah"
+    },
+    {
+      "id": "q36",
+      "from": [28, 101],
+      "to": [28, 129],
+      "text": "“Take heed, all you people!”",
+      "checked": true,
+      "who": "micaiah"
+    },
+    {
+      "id": "q37",
+      "from": [30, 44],
+      "to": [30, 119],
+      "text": "“I will disguise myself and go into battle, but you wear your royal robes.”",
+      "checked": true,
+      "who": "ahab"
+    },
+    {
+      "id": "q38",
+      "from": [31, 68],
+      "to": [31, 138],
+      "text": "“Do not fight with anyone, small or great, except the king of Israel.”",
+      "checked": true,
+      "label": "the king of Aram"
+    },
+    {
+      "id": "q39",
+      "from": [32, 56],
+      "to": [32, 92],
+      "text": "“Surely this is the king of Israel!”",
+      "checked": true,
+      "label": "the chariot commanders"
+    },
+    {
+      "id": "q40",
+      "from": [34, 166],
+      "to": [34, 234],
+      "text": "“Turn around and take me out of the battle, for I am badly wounded!”",
+      "checked": true,
+      "who": "ahab"
+    },
+    {
+      "id": "q41",
+      "from": [36, 54],
+      "to": [36, 113],
+      "text": "“Every man to his own city, and every man to his own land!”",
+      "checked": true,
+      "label": "a cry in the army"
+    },
+    {
+      "id": "q42",
+      "from": [49, 54],
+      "to": [49, 96],
+      "text": "“Let my servants sail with your servants,”",
+      "checked": true,
+      "who": "ahaziah-1kgs-22-40"
+    }
+  ]
+}

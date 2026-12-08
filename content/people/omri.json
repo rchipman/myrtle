@@ -1,0 +1,39 @@
+{
+  "kind": "person",
+  "id": "omri",
+  "name": "Omri",
+  "say": {
+    "respell": "OM-ree"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "עׇמְרִי",
+    "translit": "ʿOmri"
+  },
+  "aliases": [],
+  "placeholder": "man",
+  "summary": "A commander who became king of Israel and built Samaria as his capital. Assyrian records later called Israel the House of Omri.",
+  "claims": [
+    {
+      "text": "Omri bought the hill of Samaria for two talents of silver and built a city on it.",
+      "certainty": "scripture",
+      "refs": ["1Kgs 16:24"]
+    },
+    {
+      "text": "Omri did evil in the eyes of the LORD, more than all who were before him.",
+      "certainty": "scripture",
+      "refs": ["1Kgs 16:25"]
+    },
+    {
+      "text": "The Mesha Stele says Omri oppressed Moab, and Assyrian texts call Israel the land of the House of Omri.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-omri", "wikipedia-mesha-stele"]
+    }
+  ],
+  "tags": {
+    "passages": ["1Kgs 16:15-28"],
+    "people": ["ahab"],
+    "places": ["samaria", "tirzah", "moab"]
+  },
+  "status": "draft"
+}

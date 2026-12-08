@@ -1,0 +1,47 @@
+{
+  "id": "1-kings-chapter-17",
+  "book": "1-kings",
+  "chapter": 17,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What did ravens bring to Elijah at the Brook Cherith?",
+      "choices": [
+        "Water and fruit",
+        "Bread and meat",
+        "Honey and milk",
+        "Fish and grain"
+      ],
+      "answer": 1,
+      "explanation": "The ravens would bring him bread and meat in the morning and evening, and he would drink from the brook.",
+      "ref": "1Kgs 17:6"
+    },
+    {
+      "id": "q2",
+      "prompt": "What did the widow of Zarephath have left?",
+      "choices": [
+        "Some figs",
+        "A handful of flour and a little oil",
+        "A loaf and a fish",
+        "Nothing at all"
+      ],
+      "answer": 1,
+      "explanation": "only a handful of flour in a jar and a little oil in a jug.",
+      "ref": "1Kgs 17:12"
+    },
+    {
+      "id": "q3",
+      "prompt": "What did the widow say after Elijah raised her son?",
+      "choices": [
+        "Now I know that you are a man of God",
+        "Go away from my house",
+        "Tell no one",
+        "Bless the LORD of Baal"
+      ],
+      "answer": 0,
+      "explanation": "Then the woman said to Elijah, Now I know that you are a man of God and that the word of the LORD from your mouth is truth.",
+      "ref": "1Kgs 17:24"
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,36 @@
+{
+  "id": "horns-of-the-altar",
+  "kind": "custom",
+  "placeholder": "artifact-altar",
+  "term": "horns of the altar",
+  "forms": [],
+  "summary": "Raised corners on an altar. A person in danger might run and grab them, hoping to be spared.",
+  "body": [
+    "The great altar of the tabernacle had a horn on each of its four corners, made of one piece with it (Exodus 27:2). Priests put blood from some sacrifices on these horns. They were the holiest part of the altar.",
+    "In 1 Kings two men run to the altar and take hold of its horns, hoping holiness will protect them. Adonijah does it and Solomon spares him for a time (1 Kings 1:50-53). Joab does it later, but Solomon has him killed there (1 Kings 2:28-34). Exodus had said a deliberate murderer could be taken even from the altar (Exodus 21:14). It is a little like claiming sanctuary in a church in the Middle Ages."
+  ],
+  "refs": ["Exod 27:2", "Exod 21:14", "1Kgs 1:50-53", "1Kgs 2:28-34"],
+  "claims": [
+    {
+      "text": "The altar had a horn on each of its four corners, of one piece with it.",
+      "certainty": "scripture",
+      "refs": ["Exod 27:2"]
+    },
+    {
+      "text": "Adonijah, afraid of Solomon, took hold of the horns of the altar.",
+      "certainty": "scripture",
+      "refs": ["1Kgs 1:50"]
+    },
+    {
+      "text": "Joab fled to the tent of the LORD and took hold of the horns of the altar.",
+      "certainty": "scripture",
+      "refs": ["1Kgs 2:28"]
+    },
+    {
+      "text": "The altar of burnt offering had projections called horns, keranot, at its four corners; Moses put blood on them to purify the altar.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-altar-bible"]
+    }
+  ],
+  "status": "draft"
+}

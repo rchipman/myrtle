@@ -1,0 +1,48 @@
+{
+  "kind": "person",
+  "id": "ahab",
+  "name": "Ahab",
+  "say": {
+    "respell": "AY-hab"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "אַחְאָב",
+    "translit": "ʾAḥʾav"
+  },
+  "aliases": [],
+  "placeholder": "man",
+  "summary": "Son of Omri and king of Israel, husband of Jezebel. He served Baal, clashed with Elijah, and died in battle at Ramoth-gilead.",
+  "claims": [
+    {
+      "text": "Ahab married Jezebel daughter of Ethbaal king of the Sidonians, and served Baal.",
+      "certainty": "scripture",
+      "refs": ["1Kgs 16:31"]
+    },
+    {
+      "text": "Ahab disguised himself in battle at Ramoth-gilead and was struck by a random arrow.",
+      "certainty": "scripture",
+      "refs": ["1Kgs 22:30", "1Kgs 22:34"]
+    },
+    {
+      "text": "An Assyrian monument, the Kurkh Monolith, lists Ahab the Israelite with 2,000 chariots at the battle of Qarqar in about 853 BC.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-kurkh-monoliths", "wikipedia-ahab"]
+    }
+  ],
+  "tags": {
+    "passages": ["1Kgs 16:29-22:40"],
+    "people": [
+      "omri",
+      "jezebel",
+      "elijah",
+      "naboth",
+      "micaiah",
+      "jehoshaphat",
+      "ben-hadad",
+      "obadiah"
+    ],
+    "places": ["samaria", "jezreel", "mount-carmel", "ramoth-gilead"]
+  },
+  "status": "draft"
+}

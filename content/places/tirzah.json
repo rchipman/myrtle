@@ -1,0 +1,45 @@
+{
+  "kind": "place",
+  "id": "tirzah",
+  "name": "Tirzah",
+  "say": {
+    "respell": "TUR-zuh"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "תִּרְצָה",
+    "translit": "Tirtsah"
+  },
+  "aliases": [],
+  "placeholder": "place-israel",
+  "summary": "An early capital of the northern kingdom of Israel, before Omri built Samaria.",
+  "claims": [
+    {
+      "text": "Baasha reigned over Israel in Tirzah.",
+      "certainty": "scripture",
+      "refs": ["1Kgs 15:33"]
+    },
+    {
+      "text": "Omri reigned six years in Tirzah, then bought the hill of Samaria.",
+      "certainty": "scripture",
+      "refs": ["1Kgs 16:23-24"]
+    },
+    {
+      "text": "Tirzah is usually identified with Tell el-Farah North, near Nablus.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-tirzah"]
+    }
+  ],
+  "tags": {
+    "passages": ["1Kgs 14:17", "1Kgs 15:33", "1Kgs 16:6-24"],
+    "people": ["jeroboam", "omri"],
+    "places": ["samaria"]
+  },
+  "location": {
+    "lat": 32.2874,
+    "lon": 35.3378,
+    "confidence": "likely",
+    "sources": ["openbible-geocoding"]
+  },
+  "status": "draft"
+}

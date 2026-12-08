@@ -1,0 +1,33 @@
+{
+  "kind": "person",
+  "id": "abishag",
+  "name": "Abishag",
+  "say": {
+    "respell": "AB-ih-shag"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "אֲבִישַׁג",
+    "translit": "ʾAvishag"
+  },
+  "aliases": [],
+  "placeholder": "woman",
+  "summary": "A young woman from Shunem who cared for King David in his old age. Adonijah's request to marry her cost him his life.",
+  "claims": [
+    {
+      "text": "Abishag the Shunammite was brought to serve the aged King David and keep him warm.",
+      "certainty": "scripture",
+      "refs": ["1Kgs 1:3-4"]
+    },
+    {
+      "text": "Solomon treated Adonijah's request for Abishag as a bid for the throne.",
+      "certainty": "scripture",
+      "refs": ["1Kgs 2:22"]
+    }
+  ],
+  "tags": {
+    "passages": ["1Kgs 1:1-4", "1Kgs 2:13-25"],
+    "people": ["david", "adonijah", "solomon", "bathsheba"]
+  },
+  "status": "draft"
+}

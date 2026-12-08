@@ -1,0 +1,45 @@
+{
+  "id": "an-understanding-heart-quiz",
+  "idea": "an-understanding-heart",
+  "book": "1-kings",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Where did God appear to Solomon in a dream?",
+      "choices": ["Shiloh", "Gibeon", "Bethel", "Hebron"],
+      "answer": 1,
+      "explanation": "One night at Gibeon the LORD appeared to Solomon in a dream, and God said, Ask, and I will give it to you!",
+      "ref": "1Kgs 3:5",
+      "page": 2
+    },
+    {
+      "id": "q2",
+      "prompt": "What did Solomon ask God for?",
+      "choices": [
+        "Long life",
+        "Victory over his enemies",
+        "An understanding heart to judge the people",
+        "Great riches"
+      ],
+      "answer": 2,
+      "explanation": "Therefore give Your servant an understanding heart to judge Your people and to discern between good and evil. For who is able to govern this great people of Yours?",
+      "ref": "1Kgs 3:9",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "What kind of heart did God promise to give Solomon?",
+      "choices": [
+        "A brave and fearless heart",
+        "A wise and discerning heart",
+        "A cheerful heart",
+        "A heart of stone"
+      ],
+      "answer": 1,
+      "explanation": "I will give you a wise and discerning heart, so that there will never have been another like you, nor will there ever be.",
+      "ref": "1Kgs 3:12",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,42 @@
+{
+  "id": "1-kings-chapter-7",
+  "book": "1-kings",
+  "chapter": 7,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "How long did Solomon take to build his own palace?",
+      "choices": [
+        "Seven years",
+        "Thirteen years",
+        "Three years",
+        "Twenty years"
+      ],
+      "answer": 1,
+      "explanation": "Solomon, however, took thirteen years to complete the construction of his entire palace.",
+      "ref": "1Kgs 7:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "What were the two bronze pillars of the Temple named?",
+      "choices": [
+        "Joshua and Caleb",
+        "Jachin and Boaz",
+        "Zion and Moriah",
+        "Urim and Thummim"
+      ],
+      "answer": 1,
+      "explanation": "Thus he set up the pillars at the portico of the temple. The pillar to the south he named Jachin, and the pillar to the north he named Boaz.",
+      "ref": "1Kgs 7:21"
+    },
+    {
+      "id": "q3",
+      "prompt": "What did Solomon make of cast metal, ten cubits from rim to rim?",
+      "choices": ["The altar", "The Sea", "The ark", "The lampstand"],
+      "answer": 1,
+      "explanation": "He also made the Sea of cast metal. It was circular in shape, measuring ten cubits from rim to rim,",
+      "ref": "1Kgs 7:23"
+    }
+  ],
+  "status": "draft"
+}

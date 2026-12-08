@@ -1,0 +1,45 @@
+{
+  "kind": "place",
+  "id": "sheba",
+  "name": "Sheba",
+  "say": {
+    "respell": "SHEE-buh"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "שְׁבָא",
+    "translit": "Sheva"
+  },
+  "aliases": [],
+  "placeholder": "place-patriarchs",
+  "summary": "A distant kingdom whose queen visited Solomon. Many place it in southern Arabia, in what is now Yemen, while Ethiopian tradition places it in Ethiopia.",
+  "claims": [
+    {
+      "text": "The queen of Sheba came to Jerusalem with camels carrying spices, gold and precious stones.",
+      "certainty": "scripture",
+      "refs": ["1Kgs 10:1-2"]
+    },
+    {
+      "text": "Where Sheba was is debated.",
+      "certainty": "debated",
+      "sources": ["wikipedia-sheba"],
+      "positions": [
+        {
+          "label": "Southern Arabia",
+          "text": "Many historians link Sheba with the kingdom of Saba in what is now Yemen, known for the incense trade.",
+          "sources": ["wikipedia-sheba"]
+        },
+        {
+          "label": "Ethiopia",
+          "text": "Ethiopian tradition, in the Kebra Nagast, says the queen came from Ethiopia.",
+          "sources": ["wikipedia-queen-of-sheba"]
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "passages": ["1Kgs 10:1-13", "Matt 12:42"],
+    "people": ["queen-of-sheba", "solomon"]
+  },
+  "status": "draft"
+}

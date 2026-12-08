@@ -1,0 +1,45 @@
+{
+  "id": "elijah-and-the-widow-quiz",
+  "idea": "elijah-and-the-widow",
+  "book": "1-kings",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Who brought food to Elijah by the Brook of Cherith?",
+      "choices": ["Angels", "Ravens", "Shepherds", "Obadiah"],
+      "answer": 1,
+      "explanation": "The ravens would bring him bread and meat in the morning and evening, and he would drink from the brook.",
+      "ref": "1Kgs 17:6",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What did the widow of Zarephath have left when Elijah met her?",
+      "choices": [
+        "A bag of silver",
+        "A handful of flour and a little oil",
+        "A field of barley",
+        "Nothing at all"
+      ],
+      "answer": 1,
+      "explanation": "only a handful of flour in a jar and a little oil in a jug.",
+      "ref": "1Kgs 17:12",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "What happened when Elijah cried out to the LORD for the widow's son?",
+      "choices": [
+        "The boy's life returned",
+        "It began to rain",
+        "The widow moved away",
+        "Nothing happened"
+      ],
+      "answer": 0,
+      "explanation": "And the LORD listened to the voice of Elijah, and the child's life returned to him, and he lived.",
+      "ref": "1Kgs 17:22",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

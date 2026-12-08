@@ -1,0 +1,58 @@
+{
+  "id": "golden-calves-quiz",
+  "idea": "golden-calves",
+  "book": "1-kings",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Why did Jeroboam make the golden calves?",
+      "choices": [
+        "To honor Egypt",
+        "So his people would not go to Jerusalem to worship",
+        "Because the priests asked him",
+        "To pay for a war"
+      ],
+      "answer": 1,
+      "explanation": "If these people go up to offer sacrifices in the house of the LORD at Jerusalem, their hearts will return to their lord, Rehoboam king of Judah; then they will kill me and return to Rehoboam king of Judah.",
+      "ref": "1Kgs 12:27"
+    },
+    {
+      "id": "q2",
+      "prompt": "Where did Jeroboam set the two calves?",
+      "choices": [
+        "Bethel and Dan",
+        "Shechem and Shiloh",
+        "Samaria and Jezreel",
+        "Gilgal and Gibeon"
+      ],
+      "answer": 0,
+      "explanation": "One calf he set up in Bethel, and the other in Dan.",
+      "ref": "1Kgs 12:29",
+      "page": 1
+    },
+    {
+      "id": "q3",
+      "prompt": "What king did the man of God name in his prophecy against the altar?",
+      "choices": ["Hezekiah", "Josiah", "Ahab", "David"],
+      "answer": 1,
+      "explanation": "And he cried out against the altar by the word of the LORD, O altar, O altar, this is what the LORD says: A son named Josiah will be born to the house of David, and upon you he will sacrifice the priests of the high places who burn incense upon you, and human bones will be burned upon you.",
+      "ref": "1Kgs 13:2",
+      "page": 3
+    },
+    {
+      "id": "q4",
+      "prompt": "What happened to Jeroboam's hand when he pointed at the man of God?",
+      "choices": [
+        "It caught fire",
+        "It withered",
+        "It turned white",
+        "Nothing at all"
+      ],
+      "answer": 1,
+      "explanation": "Now when King Jeroboam, who was at the altar in Bethel, heard the word that the man of God had cried out against it, he stretched out his hand and said, Seize him! But the hand he stretched out toward him withered, so that he could not pull it back.",
+      "ref": "1Kgs 13:4",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

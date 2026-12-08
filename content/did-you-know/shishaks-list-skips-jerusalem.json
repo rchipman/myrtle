@@ -1,0 +1,31 @@
+{
+  "id": "shishaks-list-skips-jerusalem",
+  "title": "Shishak's list of towns leaves out Jerusalem",
+  "claim": {
+    "text": "Most historians identify Shishak with Pharaoh Shoshenq I. On a temple gate at Karnak in Egypt, he carved the names of about 156 towns he took in Canaan, about 925 BC. Megiddo is there, but Jerusalem is not, even though 1 Kings says Shishak came up against it. Historians still debate why.",
+    "certainty": "consensus",
+    "sources": ["wikipedia-shoshenq-i", "wikipedia-bubastite-portal"]
+  },
+  "tags": {
+    "passages": ["1Kgs 14:25-26"],
+    "people": ["shishak"],
+    "places": ["jerusalem", "megiddo"],
+    "time": {
+      "from": -925,
+      "to": -925,
+      "certainty": "debated",
+      "sources": ["wikipedia-bubastite-portal"],
+      "note": "The campaign is dated about 925 BC."
+    }
+  },
+  "image": {
+    "src": "/art/facts/bubastite-portal.webp",
+    "alt": "A tall stone gateway with columns in a temple wall under a blue sky.",
+    "title": "The Bubastite Portal at Karnak, Egypt",
+    "credit": "CC BY 3.0, Olaf Tausch, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Karnak_Tempel_Bubastis-Portal_03.jpg",
+    "status": "draft"
+  },
+  "from": "/read/1-kings/kings-after-the-split",
+  "status": "draft"
+}

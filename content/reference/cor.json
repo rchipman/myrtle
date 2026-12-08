@@ -1,0 +1,54 @@
+{
+  "id": "cor",
+  "kind": "volume",
+  "placeholder": "artifact-measure",
+  "term": "cor",
+  "forms": ["cors"],
+  "summary": "The largest dry measure in the Bible, the same as a homer: ten ephahs, about 220 litres (58 US gal). Older tables give up to about 364 litres.",
+  "body": [
+    "A cor was a measure for grain and flour, the same size as a homer. Ezekiel spells it out: a cor is ten baths, or one homer (Ezekiel 45:14). On the usual estimate it held about 220 litres, roughly what a large household trash can holds today.",
+    "Solomon's palace went through thirty cors of fine flour and sixty cors of meal in a single day (1 Kings 4:22). Each year he paid Hiram of Tyre 20,000 cors of wheat for timber (1 Kings 5:11). That is about 4.4 million litres of wheat a year on the 220-litre estimate."
+  ],
+  "modern": {
+    "quantity": "volume",
+    "min": 220,
+    "max": 364.4,
+    "assumed": 220
+  },
+  "refs": ["1Kgs 4:22", "1Kgs 5:11", "Ezek 45:14"],
+  "claims": [
+    {
+      "text": "A cor is ten baths, the same as one homer.",
+      "certainty": "scripture",
+      "refs": ["Ezek 45:14"]
+    },
+    {
+      "text": "Solomon's daily provisions included thirty cors of fine flour and sixty cors of meal.",
+      "certainty": "scripture",
+      "refs": ["1Kgs 4:22"]
+    },
+    {
+      "text": "The homer, also called the kor, equals ten baths, about 220 litres.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-homer-unit"]
+    },
+    {
+      "text": "Estimates of the cor's size differ.",
+      "certainty": "debated",
+      "sources": ["ej-weights-and-measures", "je-weights-and-measures"],
+      "positions": [
+        {
+          "label": "About 220 litres",
+          "text": "The Encyclopaedia Judaica gives the ephah and the bath as about 22 litres, so a cor of ten would be about 220 litres.",
+          "sources": ["ej-weights-and-measures"]
+        },
+        {
+          "label": "About 364 litres",
+          "text": "The 1906 Jewish Encyclopedia lists the biblical ephah as 36.44 litres, which makes a cor of ten about 364 litres.",
+          "sources": ["je-weights-and-measures"]
+        }
+      ]
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,112 @@
+{
+  "id": "kings-after-the-split",
+  "book": "1-kings",
+  "arc": "the-kingdom-torn",
+  "order": 4,
+  "title": "Kings after the split",
+  "body": [
+    "Now there are two kingdoms: Israel in the north and Judah in the south. Jeroboam's son falls ill, and Jeroboam sends his wife in disguise to the old prophet Ahijah, now blind. Ahijah knows her at once and gives hard news: the boy will die, and Jeroboam's house will be swept away. In Judah, in Rehoboam's fifth year, **Shishak king of Egypt** attacks Jerusalem and carries off the Temple treasures, even Solomon's gold shields. Rehoboam makes bronze ones instead.",
+    "Kings come and go quickly in the north. Baasha kills Jeroboam's son Nadab and wipes out his family. Zimri kills Baasha's son Elah and rules seven days before burning the palace down on himself. In Judah, King Asa removes idols and even deposes his own grandmother for making an Asherah pole.",
+    "Then Omri, an army commander, wins a civil war. He buys a hill from a man named Shemer and builds a new capital, Samaria. The text gives Omri only a few verses and says he did more evil than all before him. His son Ahab reigns twenty-two years, marries Jezebel, a princess of Sidon, and builds a temple for Baal in Samaria."
+  ],
+  "heads": ["Kings come and go", "Omri and Ahab"],
+  "verses": ["1Kgs 14:1-31", "1Kgs 15:1-16:20", "1Kgs 16:21-34"],
+  "deeper": [
+    "Egyptian records tell of the same pharaoh. Shoshenq I, founder of Egypt's 22nd dynasty, carved a list of towns he took in Canaan on the Bubastite Portal at Karnak, and a fragment of his victory stele was found at Megiddo. Most scholars identify him with the Bible's Shishak, about 925 BC. Jerusalem is not on the surviving list. Kenneth Kitchen and others think Rehoboam paid tribute and so the city was spared. Israel Finkelstein doubts the looting story and calls it a theological construct.",
+    "Omri gets six verses in the Bible, but other nations remembered him. Assyrian kings called Israel the House of Omri for more than a century. The Mesha Stele, a Moabite inscription from about 840 BC, says Omri humbled Moab for many days, matching 2 Kings 3, which tells of Moab's revolt.",
+    "Archaeologists found the remains of Omri's Samaria, including carved ivory pieces of the kind 1 Kings 22:39 means by Ahab's ivory palace. Some modern historians think Omri's kingdom was the first true state in the land, larger and richer than Judah at the time.",
+    "The writer judges each king by faithfulness, not by power. That is why a strong king like Omri gets so little space."
+  ],
+  "quotes": [
+    {
+      "ref": "1Kgs 14:25-26",
+      "translation": "BSB",
+      "text": "In the fifth year of Rehoboam’s reign, Shishak king of Egypt attacked Jerusalem. He seized the treasures of the house of the LORD and of the royal palace. He took everything, including all the gold shields that Solomon had made."
+    },
+    {
+      "ref": "1Kgs 15:11",
+      "translation": "BSB",
+      "text": "And Asa did what was right in the eyes of the LORD, as his father David had done."
+    },
+    {
+      "ref": "1Kgs 16:24",
+      "translation": "BSB",
+      "text": "He bought the hill of Samaria from Shemer for two talents of silver and built a city there, calling it Samaria after the name of Shemer, who had owned the hill."
+    }
+  ],
+  "whereToRead": ["1Kgs 14:1-31", "1Kgs 15:1-16:20", "1Kgs 16:21-34"],
+  "claims": [
+    {
+      "text": "Shishak king of Egypt attacked Jerusalem in Rehoboam's fifth year and took the Temple treasures.",
+      "certainty": "scripture",
+      "refs": ["1Kgs 14:25-26"]
+    },
+    {
+      "text": "Zimri reigned seven days in Tirzah.",
+      "certainty": "scripture",
+      "refs": ["1Kgs 16:15"]
+    },
+    {
+      "text": "Omri bought the hill of Samaria from Shemer for two talents of silver.",
+      "certainty": "scripture",
+      "refs": ["1Kgs 16:24"]
+    },
+    {
+      "text": "Ahab married Jezebel daughter of Ethbaal king of the Sidonians.",
+      "certainty": "scripture",
+      "refs": ["1Kgs 16:31"]
+    },
+    {
+      "text": "Shoshenq I recorded his campaign in Canaan on the Bubastite Portal at Karnak, and a fragment of his stele was found at Megiddo.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-shoshenq-i", "wikipedia-bubastite-portal"]
+    },
+    {
+      "text": "Scholars disagree on how Shishak's campaign relates to the Bible's account of Jerusalem.",
+      "certainty": "debated",
+      "sources": ["wikipedia-shishak"],
+      "positions": [
+        {
+          "label": "Tribute spared the city",
+          "text": "Kenneth Kitchen and others think Rehoboam paid Shishak off, which is why Jerusalem is missing from the Karnak list while the Bible says the treasures were taken.",
+          "sources": ["wikipedia-shishak", "wikipedia-shoshenq-i"]
+        },
+        {
+          "label": "A later theological story",
+          "text": "Israel Finkelstein argues Jerusalem was a small place in the 10th century BC and that the looting story is a theological construct rather than a historical report.",
+          "sources": ["wikipedia-shishak"]
+        }
+      ]
+    },
+    {
+      "text": "The Mesha Stele says Omri king of Israel oppressed Moab for many days.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-mesha-stele"]
+    },
+    {
+      "text": "Assyrian records called the kingdom of Israel the House of Omri.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-omri"]
+    }
+  ],
+  "tags": {
+    "passages": ["1Kgs 14:1-31", "1Kgs 15:1-34", "1Kgs 16:1-34"],
+    "people": [
+      "jeroboam",
+      "ahijah",
+      "rehoboam",
+      "shishak",
+      "asa",
+      "omri",
+      "ahab",
+      "jezebel"
+    ],
+    "places": ["tirzah", "samaria", "jerusalem", "shiloh", "egypt"],
+    "themes": ["sin", "kingdom-of-god"]
+  },
+  "card": {
+    "summary": "After the split, kings rise and fall fast. Shishak of Egypt raids Jerusalem, and Omri builds Samaria for his son Ahab.",
+    "quote": 2
+  },
+  "status": "draft"
+}

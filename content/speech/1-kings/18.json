@@ -1,0 +1,291 @@
+{
+  "book": "1-kings",
+  "chapter": 18,
+  "quotes": [
+    {
+      "id": "q1",
+      "from": [1, 90],
+      "to": [1, 173],
+      "text": "“Go and present yourself to Ahab, and I will send rain upon the face of the earth.”",
+      "checked": true,
+      "who": "lord"
+    },
+    {
+      "id": "q2",
+      "from": [5, 27],
+      "to": [5, 198],
+      "text": "“Go throughout the land to every spring and every valley. Perhaps we will find grass to keep the horses and mules alive so that we will not have to destroy any livestock.”",
+      "checked": true,
+      "who": "ahab"
+    },
+    {
+      "id": "q3",
+      "from": [7, 113],
+      "to": [7, 141],
+      "text": "“Is it you, my lord Elijah?”",
+      "checked": true,
+      "who": "obadiah"
+    },
+    {
+      "id": "q4",
+      "from": [8, 0],
+      "to": [8, 10],
+      "text": "“It is I,”",
+      "checked": true,
+      "who": "elijah"
+    },
+    {
+      "id": "q5",
+      "from": [8, 24],
+      "to": [8, 64],
+      "text": "“Go tell your master, ‘Elijah is here!’”",
+      "checked": true,
+      "who": "elijah"
+    },
+    {
+      "id": "q6",
+      "from": [8, 46],
+      "to": [8, 63],
+      "text": "‘Elijah is here!’",
+      "checked": true,
+      "within": "q5",
+      "who": "obadiah"
+    },
+    {
+      "id": "q7",
+      "from": [9, 21],
+      "to": [14, 75],
+      "text": "“How have I sinned, that you are handing your servant over to Ahab to put me to death? As surely as the LORD your God lives, there is no nation or kingdom where my lord has not sent someone to search for you. When they said, ‘He is not here,’ he made that kingdom or nation swear that they had not found you. And now you say, ‘Go tell your master that Elijah is here!’ I do not know where the Spirit of the LORD may carry you off when I leave you. Then when I go and tell Ahab and he does not find you, he will kill me. But I, your servant, have feared the LORD from my youth. Was it not reported to my lord what I did when Jezebel slaughtered the prophets of the LORD? I hid a hundred prophets of the LORD, fifty men per cave, and I provided them with food and water. And now you say, ‘Go tell your lord that Elijah is here!’ He will kill me!”",
+      "checked": true,
+      "who": "obadiah"
+    },
+    {
+      "id": "q8",
+      "from": [10, 138],
+      "to": [10, 155],
+      "text": "‘He is not here,’",
+      "checked": true,
+      "within": "q7",
+      "label": "the nations and kingdoms"
+    },
+    {
+      "id": "q9",
+      "from": [11, 17],
+      "to": [11, 59],
+      "text": "‘Go tell your master that Elijah is here!’",
+      "checked": true,
+      "within": "q7",
+      "who": "elijah"
+    },
+    {
+      "id": "q10",
+      "from": [14, 17],
+      "to": [14, 57],
+      "text": "‘Go tell your lord that Elijah is here!’",
+      "checked": true,
+      "within": "q7",
+      "who": "elijah"
+    },
+    {
+      "id": "q11",
+      "from": [15, 18],
+      "to": [15, 115],
+      "text": "“As surely as the LORD of Hosts lives, before whom I stand, I will present myself to Ahab today.”",
+      "checked": true,
+      "who": "elijah"
+    },
+    {
+      "id": "q12",
+      "from": [17, 38],
+      "to": [17, 74],
+      "text": "“Is that you, O troubler of Israel?”",
+      "checked": true,
+      "who": "ahab"
+    },
+    {
+      "id": "q13",
+      "from": [18, 0],
+      "to": [18, 29],
+      "text": "“I have not troubled Israel,”",
+      "checked": true,
+      "who": "elijah"
+    },
+    {
+      "id": "q14",
+      "from": [18, 46],
+      "to": [19, 174],
+      "text": "“but you and your father’s house have, for you have forsaken the commandments of the LORD and have followed the Baals. Now summon all Israel to meet me on Mount Carmel, along with the four hundred and fifty prophets of Baal and the four hundred prophets of Asherah who eat at Jezebel’s table.”",
+      "checked": true,
+      "who": "elijah"
+    },
+    {
+      "id": "q15",
+      "from": [21, 48],
+      "to": [21, 159],
+      "text": "“How long will you waver between two opinions? If the LORD is God, follow Him. But if Baal is God, follow him.”",
+      "checked": true,
+      "who": "elijah"
+    },
+    {
+      "id": "q16",
+      "from": [22, 32],
+      "to": [24, 124],
+      "text": "“I am the only remaining prophet of the LORD, but Baal has four hundred and fifty prophets. Get two bulls for us. Let the prophets of Baal choose one bull for themselves, cut it into pieces, and place it on the wood but not light the fire. And I will prepare the other bull and place it on the wood but not light the fire. Then you may call on the name of your god, and I will call on the name of the LORD. The God who answers by fire, He is God.”",
+      "checked": true,
+      "who": "elijah"
+    },
+    {
+      "id": "q17",
+      "from": [24, 154],
+      "to": [24, 177],
+      "text": "“What you say is good.”",
+      "checked": true,
+      "label": "the people"
+    },
+    {
+      "id": "q18",
+      "from": [25, 42],
+      "to": [25, 185],
+      "text": "“Since you are so numerous, choose for yourselves one bull and prepare it first. Then call on the name of your god, but do not light the fire.”",
+      "checked": true,
+      "who": "elijah"
+    },
+    {
+      "id": "q19",
+      "from": [26, 123],
+      "to": [26, 143],
+      "text": "“O Baal, answer us!”",
+      "checked": true,
+      "label": "the prophets of Baal"
+    },
+    {
+      "id": "q20",
+      "from": [27, 44],
+      "to": [27, 182],
+      "text": "“Shout louder, for he is a god! Perhaps he is deep in thought, or occupied, or on a journey. Perhaps he is sleeping and must be awakened!”",
+      "checked": true,
+      "who": "elijah"
+    },
+    {
+      "id": "q21",
+      "from": [30, 36],
+      "to": [30, 54],
+      "text": "“Come near to me.”",
+      "checked": true,
+      "who": "elijah"
+    },
+    {
+      "id": "q22",
+      "from": [31, 120],
+      "to": [31, 148],
+      "text": "“Israel shall be your name.”",
+      "checked": true,
+      "who": "lord"
+    },
+    {
+      "id": "q23",
+      "from": [34, 10],
+      "to": [34, 83],
+      "text": "“Fill four waterpots and pour the water on the offering and on the wood.”",
+      "checked": true,
+      "who": "elijah"
+    },
+    {
+      "id": "q24",
+      "from": [34, 84],
+      "to": [34, 106],
+      "text": "“Do it a second time,”",
+      "checked": true,
+      "who": "elijah"
+    },
+    {
+      "id": "q25",
+      "from": [34, 147],
+      "to": [34, 168],
+      "text": "“Do it a third time,”",
+      "checked": true,
+      "who": "elijah"
+    },
+    {
+      "id": "q26",
+      "from": [36, 88],
+      "to": [37, 139],
+      "text": "“O LORD, God of Abraham, Isaac, and Israel, let it be known this day that You are God in Israel and that I am Your servant and have done all these things at Your command. Answer me, O LORD! Answer me, so that this people will know that You, the LORD, are God, and that You have turned their hearts back again.”",
+      "checked": true,
+      "who": "elijah"
+    },
+    {
+      "id": "q27",
+      "from": [39, 59],
+      "to": [39, 102],
+      "text": "“The LORD, He is God! The LORD, He is God!”",
+      "checked": true,
+      "label": "the people"
+    },
+    {
+      "id": "q28",
+      "from": [40, 26],
+      "to": [40, 87],
+      "text": "“Seize the prophets of Baal! Do not let a single one escape.”",
+      "checked": true,
+      "who": "elijah"
+    },
+    {
+      "id": "q29",
+      "from": [41, 25],
+      "to": [41, 88],
+      "text": "“Go up, eat and drink, for there is the sound of a heavy rain.”",
+      "checked": true,
+      "who": "elijah"
+    },
+    {
+      "id": "q30",
+      "from": [43, 0],
+      "to": [43, 29],
+      "text": "“Go and look toward the sea,”",
+      "checked": true,
+      "who": "elijah"
+    },
+    {
+      "id": "q31",
+      "from": [43, 99],
+      "to": [43, 124],
+      "text": "“There is nothing there.”",
+      "checked": true,
+      "label": "Elijah’s servant"
+    },
+    {
+      "id": "q32",
+      "from": [43, 150],
+      "to": [43, 160],
+      "text": "“Go back.”",
+      "checked": true,
+      "who": "elijah"
+    },
+    {
+      "id": "q33",
+      "from": [44, 42],
+      "to": [44, 106],
+      "text": "“There is a cloud as small as a man’s hand rising from the sea.”",
+      "checked": true,
+      "label": "Elijah’s servant"
+    },
+    {
+      "id": "q34",
+      "from": [44, 127],
+      "to": [44, 208],
+      "text": "“Go and tell Ahab, ‘Prepare your chariot and go down before the rain stops you.’”",
+      "checked": true,
+      "who": "elijah"
+    },
+    {
+      "id": "q35",
+      "from": [44, 146],
+      "to": [44, 207],
+      "text": "‘Prepare your chariot and go down before the rain stops you.’",
+      "checked": true,
+      "within": "q34",
+      "who": "elijah"
+    }
+  ]
+}

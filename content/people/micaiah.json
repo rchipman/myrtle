@@ -1,0 +1,39 @@
+{
+  "kind": "person",
+  "id": "micaiah",
+  "name": "Micaiah",
+  "say": {
+    "respell": "my-KAY-uh"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "מִיכָיְהוּ",
+    "translit": "Mikhayehu"
+  },
+  "aliases": [],
+  "placeholder": "man",
+  "summary": "A prophet, son of Imlah, who told Ahab the truth when four hundred other prophets promised victory. He was jailed for it.",
+  "claims": [
+    {
+      "text": "Ahab said he hated Micaiah because he never prophesied anything good about him.",
+      "certainty": "scripture",
+      "refs": ["1Kgs 22:8"]
+    },
+    {
+      "text": "Micaiah said he would speak only what the LORD told him.",
+      "certainty": "scripture",
+      "refs": ["1Kgs 22:14"]
+    },
+    {
+      "text": "Ahab ordered Micaiah held in prison on bread and water until he came back safely.",
+      "certainty": "scripture",
+      "refs": ["1Kgs 22:27"]
+    }
+  ],
+  "tags": {
+    "passages": ["1Kgs 22:1-38"],
+    "people": ["ahab", "jehoshaphat"],
+    "places": ["samaria", "ramoth-gilead"]
+  },
+  "status": "draft"
+}

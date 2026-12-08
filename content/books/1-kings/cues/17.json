@@ -1,0 +1,62 @@
+{
+  "cues": [
+    {
+      "at": "1",
+      "to": "name:elijah"
+    },
+    {
+      "at": "2-7",
+      "to": "event:ravens-feed-elijah"
+    },
+    {
+      "at": "8-16",
+      "to": "event:widow-of-zarephath"
+    },
+    {
+      "at": "17-24",
+      "to": "idea:elijah-and-the-widow"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-7",
+      "title": "By the brook",
+      "place": "cherith",
+      "cast": ["elijah", "ahab"],
+      "notes": [
+        {
+          "at": "1",
+          "text": "Elijah's name means My God is the LORD."
+        },
+        {
+          "at": "6",
+          "text": "Many readers note that Baal was worshiped as a storm god who brought rain. A drought struck at his claim."
+        }
+      ]
+    },
+    {
+      "at": "8-16",
+      "title": "Flour and oil",
+      "place": "zarephath",
+      "cast": ["elijah"],
+      "notes": [
+        {
+          "at": "9",
+          "text": "Zarephath was a town of Sidon, Jezebel's home country."
+        }
+      ]
+    },
+    {
+      "at": "17-24",
+      "title": "The widow's son",
+      "place": "zarephath",
+      "cast": ["elijah"],
+      "notes": [
+        {
+          "at": "24",
+          "text": "Jesus points to this widow in Luke 4:26."
+        }
+      ]
+    }
+  ]
+}

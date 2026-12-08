@@ -1,0 +1,39 @@
+{
+  "kind": "person",
+  "id": "ben-hadad",
+  "name": "Ben-hadad",
+  "say": {
+    "respell": "ben-HAY-dad"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "בֶּן־הֲדַד",
+    "translit": "Ben-Hadad"
+  },
+  "aliases": [],
+  "placeholder": "man",
+  "summary": "The name of kings of Aram at Damascus. In 1 Kings one is paid by Asa to attack Israel, and one later fights Ahab.",
+  "claims": [
+    {
+      "text": "Asa sent silver and gold to Ben-hadad son of Tabrimmon, king of Aram, who lived in Damascus.",
+      "certainty": "scripture",
+      "refs": ["1Kgs 15:18"]
+    },
+    {
+      "text": "Ben-hadad besieged Samaria and was defeated by Ahab, who then spared him.",
+      "certainty": "scripture",
+      "refs": ["1Kgs 20:1", "1Kgs 20:21", "1Kgs 20:34"]
+    },
+    {
+      "text": "Historians debate whether the Ben-hadads of Kings are one king or several, and how they fit Aramean and Assyrian records.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-ben-hadad-i"]
+    }
+  ],
+  "tags": {
+    "passages": ["1Kgs 15:18-20", "1Kgs 20"],
+    "people": ["asa", "ahab"],
+    "places": ["damascus", "samaria", "aphek"]
+  },
+  "status": "draft"
+}
