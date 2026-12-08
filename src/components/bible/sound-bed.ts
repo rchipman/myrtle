@@ -15,7 +15,7 @@
  * Safari on iPhone ignores an audio element's volume; where Web Audio is
  * missing they fall back to the element's own volume.
  */
-import { useEffect, useRef } from "react";
+import { useEffect } from "react";
 
 export type BedKind = "music" | "sound";
 export type BedClip = { id: string; src: string; gain: number; kind: BedKind };
@@ -32,22 +32,104 @@ export const MIX_KEY = "myrtle:read-mix";
 /** The old on/off switch ("off" turns both layers off). */
 export const BED_KEY = "myrtle:read-bed";
 
-type Track = { el: HTMLAudioElement; gain: GainNode | null; tween?: number };
+type Track = {
+  el: HTMLAudioElement;
+  gain: GainNode | null;
+  kind: BedKind;
+  tween?: number;
+};
+
+/**
+ * Kept for the page's life, not the chapter's: when autoplay carries on to
+ * the next chapter the music goes on under the page change, the same piece
+ * unbroken or crossfaded into the next chapter's (Rob, 2026-12-08: "have the
+ * music cross fade to the music from the next chapter so there is no pause").
+ */
+let ctx: AudioContext | null = null;
+const tracks = new Map<string, Track>();
+/** The clip each layer last asked for. */
+const lastClip: Partial<Record<BedKind, string>> = {};
+/** Until when a layer waits for the next chapter to take it up. */
+const handing: Partial<Record<BedKind, number>> = {};
+/** How long the next chapter has to start before the bed fades out. */
+const HANDOFF_MS = 9000;
+
+function audioContext() {
+  if (typeof AudioContext === "undefined") return null;
+  ctx ??= new AudioContext();
+  void ctx.resume();
+  return ctx;
+}
+
+function track(clip: BedClip) {
+  let t = tracks.get(clip.id);
+  if (t) return t;
+  const el = new Audio();
+  el.crossOrigin = "anonymous";
+  el.loop = true;
+  el.preload = "auto";
+  el.src = clip.src;
+  let gain: GainNode | null = null;
+  if (ctx) {
+    gain = ctx.createGain();
+    gain.gain.value = 0;
+    ctx.createMediaElementSource(el).connect(gain);
+    gain.connect(ctx.destination);
+  } else el.volume = 0;
+  t = { el, gain, kind: clip.kind };
+  tracks.set(clip.id, t);
+  return t;
+}
+
+function fade(t: Track, level: number, secs: number) {
+  const { el, gain } = t;
+  if (level > 0 && el.paused) void el.play().catch(() => {});
+  if (gain && ctx) {
+    const now = ctx.currentTime;
+    gain.gain.cancelScheduledValues(now);
+    gain.gain.setValueAtTime(gain.gain.value, now);
+    gain.gain.linearRampToValueAtTime(level, now + secs);
+  } else {
+    cancelAnimationFrame(t.tween ?? 0);
+    const from = el.volume;
+    const begun = performance.now();
+    const stepIt = () => {
+      const k = Math.min((performance.now() - begun) / (secs * 1000), 1);
+      el.volume = from + (level - from) * k;
+      if (k < 1) t.tween = requestAnimationFrame(stepIt);
+    };
+    stepIt();
+  }
+  if (level === 0)
+    window.setTimeout(
+      () => {
+        const g = t.gain?.gain.value ?? el.volume;
+        if (g < 0.001) el.pause();
+      },
+      secs * 1000 + 100,
+    );
+}
+
+/** Fade a whole layer out. */
+function hush(kind: BedKind) {
+  lastClip[kind] = undefined;
+  for (const t of tracks.values()) if (t.kind === kind) fade(t, 0, FADE);
+}
 
 export function useSoundBed({
+  kind,
   beds,
   verse,
   playing,
   level,
 }: {
+  kind: BedKind;
   beds: Bed[];
   verse: number;
   playing: boolean;
   /** The reader's slider for this layer; 0 is off. */
   level: number;
 }) {
-  const ctx = useRef<AudioContext | null>(null);
-  const tracks = useRef(new Map<string, Track>());
   // before the first verse is reached the first stretch's bed is already up
   const at = verse < 1 ? 1 : verse;
   const on = level > 0;
@@ -59,94 +141,50 @@ export function useSoundBed({
   /** Call from the click that starts the reading: an iPhone opens audio
    * only inside a tap. */
   function prime() {
-    if (!on || !beds.length || typeof AudioContext === "undefined") return;
-    ctx.current ??= new AudioContext();
-    void ctx.current.resume();
+    if (on && beds.length) audioContext();
   }
 
-  function track(clip: BedClip) {
-    let t = tracks.current.get(clip.id);
-    if (t) return t;
-    const el = new Audio();
-    el.crossOrigin = "anonymous";
-    el.loop = true;
-    el.preload = "auto";
-    el.src = clip.src;
-    let gain: GainNode | null = null;
-    if (ctx.current) {
-      gain = ctx.current.createGain();
-      gain.gain.value = 0;
-      ctx.current.createMediaElementSource(el).connect(gain);
-      gain.connect(ctx.current.destination);
-    } else el.volume = 0;
-    t = { el, gain };
-    tracks.current.set(clip.id, t);
-    return t;
+  /** Autoplay is about to open the next chapter: keep the bed going for it. */
+  function handOff() {
+    if (lastClip[kind]) handing[kind] = Date.now() + HANDOFF_MS;
   }
-
-  function fade(t: Track, level: number, secs: number) {
-    const { el, gain } = t;
-    if (level > 0 && el.paused) void el.play().catch(() => {});
-    if (gain && ctx.current) {
-      const now = ctx.current.currentTime;
-      gain.gain.cancelScheduledValues(now);
-      gain.gain.setValueAtTime(gain.gain.value, now);
-      gain.gain.linearRampToValueAtTime(level, now + secs);
-    } else {
-      cancelAnimationFrame(t.tween ?? 0);
-      const from = el.volume;
-      const begun = performance.now();
-      const stepIt = () => {
-        const k = Math.min((performance.now() - begun) / (secs * 1000), 1);
-        el.volume = from + (level - from) * k;
-        if (k < 1) t.tween = requestAnimationFrame(stepIt);
-      };
-      stepIt();
-    }
-    if (level === 0)
-      window.setTimeout(
-        () => {
-          const g = t.gain?.gain.value ?? el.volume;
-          if (g < 0.001) el.pause();
-        },
-        secs * 1000 + 100,
-      );
-  }
-
-  const last = useRef<string | undefined>(undefined);
 
   useEffect(() => {
+    // the next chapter's reading has begun: this page has the bed now
+    if (playing) handing[kind] = undefined;
+    else if ((handing[kind] ?? 0) > Date.now()) return;
     if (want) {
-      ctx.current ??=
-        typeof AudioContext === "undefined" ? null : new AudioContext();
-      void ctx.current?.resume();
+      audioContext();
       track(want);
     }
     // a new clip crossfades; the same clip follows the slider at once
-    const secs = last.current === want?.id ? NUDGE : FADE;
-    last.current = want?.id;
-    for (const [id, t] of tracks.current)
-      fade(
-        t,
-        id === want?.id ? Math.min(want.gain, 1.5) * LEVEL * level : 0,
-        secs,
-      );
+    const secs = lastClip[kind] === want?.id ? NUDGE : FADE;
+    lastClip[kind] = want?.id;
+    for (const [id, t] of tracks)
+      if (t.kind === kind)
+        fade(
+          t,
+          id === want?.id ? Math.min(want.gain, 1.5) * LEVEL * level : 0,
+          secs,
+        );
     // the bed changes with the clip wanted and the slider, nothing else
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [want?.id, level]);
+  }, [want?.id, level, playing]);
 
-  useEffect(() => {
-    const all = tracks.current;
-    return () => {
-      for (const t of all.values()) {
-        t.el.pause();
-        t.el.removeAttribute("src");
-      }
-      all.clear();
-      void ctx.current?.close();
-      ctx.current = null;
-    };
-  }, []);
+  useEffect(
+    () => () => {
+      const until = handing[kind] ?? 0;
+      if (until <= Date.now()) return hush(kind);
+      // the next chapter takes it up, or it fades
+      window.setTimeout(() => {
+        if (handing[kind] === until) {
+          handing[kind] = undefined;
+          hush(kind);
+        }
+      }, until - Date.now());
+    },
+    [kind],
+  );
 
-  return { prime, active: !!want, clip: want?.id };
+  return { prime, handOff, active: !!want, clip: want?.id };
 }

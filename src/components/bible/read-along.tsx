@@ -64,6 +64,8 @@ const FOCUS_KEY = "myrtle:read-focus";
 const PANEL_KEY = "myrtle:read-panel";
 /** How long a new piece of music names itself. */
 const TUNE_MS = 7000;
+/** The piece last named, across chapters. */
+let namedTune: string | undefined;
 /** Text inside a verse that is not the verse's words. */
 const NOT_TEXT =
   'sup, svg, [popover], [aria-hidden="true"], [role="tooltip"], .sr-only';
@@ -316,16 +318,20 @@ export function ReadAlong({
   }, [mix.voice, version]);
   const musicBeds = beds.filter((b) => b.clip.kind === "music");
   const soundBeds = beds.filter((b) => b.clip.kind === "sound");
+  // through the countdown the bed plays on, into the next chapter
+  const counting = left !== null;
   const music = useSoundBed({
+    kind: "music",
     beds: musicBeds,
     verse: bedVerse,
-    playing,
+    playing: playing || counting,
     level: mix.music,
   });
   const sound = useSoundBed({
+    kind: "sound",
     beds: soundBeds,
     verse: bedVerse,
-    playing,
+    playing: playing || counting,
     level: mix.sound,
   });
   const credited = bedCredits.filter((c) => mix[c.kind] > 0);
@@ -335,10 +341,10 @@ export function ReadAlong({
   const [tune, setTune] = useState<string>();
   const [tuneShown, setTuneShown] = useState<string>();
   if (tune && tune !== tuneShown) setTuneShown(tune);
-  const namedTune = useRef<string>(undefined);
   useEffect(() => {
-    if (!music.clip || music.clip === namedTune.current) return;
-    namedTune.current = music.clip;
+    // a piece carried on into this chapter has already been named
+    if (!music.clip || music.clip === namedTune) return;
+    namedTune = music.clip;
     setTune(music.clip);
   }, [music.clip]);
   useEffect(() => {
@@ -715,6 +721,8 @@ export function ReadAlong({
     if (!next) return;
     // the page to start on, so an ask no player takes up goes stale
     sessionStorage.setItem(AUTOSTART_KEY, next.href);
+    music.handOff();
+    sound.handOff();
     router.push(next.href);
     // the page left stays mounted, hidden, for going back: leave it closed
     setLeft(null);
