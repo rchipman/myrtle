@@ -1,3 +1,4 @@
+import { glossed } from "@/components/myrtle/glossed";
 import { Disclosure } from "@/components/myrtle/disclosure";
 import { SourcesList } from "@/components/myrtle/sources-list";
 import type { bookReception } from "@/lib/content/site-content";
@@ -18,6 +19,11 @@ export function ThroughTheAges({
   title: string;
   reception: NonNullable<ReturnType<typeof bookReception>>;
 }) {
+  // Names and old words marked once across the intro and entries (glossed.tsx).
+  const [intro, ...texts] = glossed(
+    [reception.intro, ...reception.entries.map((e) => e.text)],
+    "ages",
+  );
   return (
     <section
       id="ages"
@@ -33,10 +39,10 @@ export function ThroughTheAges({
         )}
       </h2>
       <p className="mt-(--space-2) max-w-2xl font-read text-read--1 leading-read text-ink-muted">
-        {reception.intro}
+        {intro}
       </p>
       <ol className="mt-(--space-4) max-w-3xl">
-        {reception.entries.map((e) => (
+        {reception.entries.map((e, i) => (
           <li
             key={e.id}
             className="relative grid gap-x-(--space-4) border-l border-rule pb-(--space-5) pl-(--space-4) last:pb-0 sm:grid-cols-[9rem_minmax(0,1fr)] sm:border-l-0 sm:pl-0"
@@ -66,7 +72,7 @@ export function ThroughTheAges({
                 </span>
               </p>
               <p className="mt-1.5 font-read text-read--1 leading-read text-ink">
-                {e.text}
+                {texts[i]}
               </p>
               {e.quote && (
                 <figure className="mt-(--space-2) border-l-2 border-rule-strong pl-3">

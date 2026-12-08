@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { ReadyCards } from "@/components/progress/ready-cards";
 import { passageCards } from "@/lib/content/passage-cards";
-import { DatedText } from "@/components/myrtle/date-chip";
+import { glossed } from "@/components/myrtle/glossed";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ArrowRight, BookOpen, ScrollText } from "lucide-react";
@@ -103,6 +103,14 @@ export default async function Page({ params }: PageProps<"/read/[book]">) {
   );
   const claims = contextRows.map((r) => r.claim);
   const debated = contextRows.filter((r) => r.claim.positions.length > 0);
+  // Names and old words marked once across the page's prose (glossed.tsx).
+  const proseTexts = [
+    ...contextRows.map((r) => r.claim.text),
+    ...debated.flatMap((r) => r.claim.positions.map((p) => p.text)),
+    ...arcs.map(({ arc }) => arc.summary ?? ""),
+  ];
+  const prose = glossed(proseTexts, `book-${book.id}`);
+  const say = (text: string) => prose[proseTexts.indexOf(text)] ?? text;
   const sources = sourcesById(claimSourceIds(claims));
   const hero = bookArt(book.id, "hero");
   const catalogBook = journeyCatalog().books.find((b) => b.id === book.id);
@@ -287,7 +295,7 @@ export default async function Page({ params }: PageProps<"/read/[book]">) {
                   <CertaintyBadge level={claim.certainty} compact />
                 </dt>
                 <dd className="mt-1.5 font-reading text-base leading-relaxed text-ink">
-                  <DatedText text={claim.text} />
+                  {say(claim.text)}
                 </dd>
               </div>
             </div>
@@ -317,7 +325,7 @@ export default async function Page({ params }: PageProps<"/read/[book]">) {
                           {p.label}
                         </dt>
                         <dd className="mt-0.5 font-reading text-base leading-relaxed text-ink-muted">
-                          <DatedText text={p.text} />
+                          {say(p.text)}
                         </dd>
                       </div>
                     ))}
@@ -409,7 +417,7 @@ export default async function Page({ params }: PageProps<"/read/[book]">) {
               </h2>
               {arc.summary && (
                 <p className="mt-2 font-read text-read--1 leading-read text-ink-muted">
-                  {arc.summary}
+                  {say(arc.summary)}
                 </p>
               )}
               {partIdeas[0] && (

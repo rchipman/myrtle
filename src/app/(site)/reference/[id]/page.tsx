@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { glossed } from "@/components/myrtle/glossed";
 import { notFound } from "next/navigation";
 import { ClaimLine } from "@/components/myrtle/claim-line";
 import { ReadingSurface } from "@/components/myrtle/reading-surface";
@@ -44,6 +45,11 @@ export default async function Page({ params }: PageProps<"/reference/[id]">) {
 
   const modern = entry.modern && describeModern(entry.modern);
   const sources = sourcesById(claimSourceIds(entry.claims));
+  const [summary, ...body] = glossed(
+    [entry.summary, ...entry.body],
+    `ref-${entry.id}`,
+    { selfTerm: entry.id },
+  );
 
   return (
     <div className="pb-16">
@@ -58,9 +64,7 @@ export default async function Page({ params }: PageProps<"/reference/[id]">) {
             <h1 className="mt-2 font-read text-read-3 leading-read-tight font-medium text-balance first-letter:uppercase">
               {entry.term}
             </h1>
-            <p className="mt-3 font-sans text-base text-ink-muted">
-              {entry.summary}
-            </p>
+            <p className="mt-3 font-sans text-base text-ink-muted">{summary}</p>
           </header>
 
           {modern && (
@@ -80,7 +84,7 @@ export default async function Page({ params }: PageProps<"/reference/[id]">) {
           )}
 
           <div className="prose-myrtle mt-6">
-            {entry.body.map((text, i) => (
+            {body.map((text, i) => (
               <p key={i}>{text}</p>
             ))}
           </div>

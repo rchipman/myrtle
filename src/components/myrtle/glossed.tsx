@@ -12,7 +12,9 @@ import { ProseText } from "./prose-text";
  * with its card (Rob, 2026-12-08: "or just everywhere maybe, as a rule"). Pass
  * every run of text on the page (or in one section) together: each name is
  * marked once, at its first appearance across them all. Server only; the
- * reader picks how they are marked, or none (lib/prefs.ts, marks).
+ * reader picks how they are marked, or none (lib/prefs.ts, marks). On a
+ * page about one name or word, pass it as `self` ("person-elijah") or
+ * `selfTerm` (a Then & Now id) so it doesn't mark itself.
  *
  *   const say = glossed([a.text, b.text], "how");
  *   <p>{say[0]}</p> <p>{say[1]}</p>
@@ -20,10 +22,11 @@ import { ProseText } from "./prose-text";
 export function glossed(
   texts: string[],
   idPrefix: string,
-  opts: { self?: string } = {},
+  opts: { self?: string; selfTerm?: string } = {},
 ): ReactNode[] {
   const { mentions, views } = textMentions(texts, {}, opts.self);
-  const chipped = chipParagraphs(texts, visibleReference(), mentions);
+  const marked = visibleReference().filter((t) => t.id !== opts.selfTerm);
+  const chipped = chipParagraphs(texts, marked, mentions);
   const terms = thenNowViews();
   return chipped.map((segments, i) => (
     <ProseText
