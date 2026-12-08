@@ -52,3 +52,16 @@ export function chapterBeds(osis: string, chapter: number) {
   }
   return { beds, credits: used };
 }
+
+/** Every clip we host, with the chapters it plays under, for the page that
+ * lets a reader hear each one on its own (/sounds). */
+export function allBeds() {
+  const data = load();
+  return Object.entries(data.clips).map(([id, src]) => ({
+    id,
+    ...src,
+    chapters: Object.entries(data.chapters)
+      .filter(([, list]) => list.some((b) => b.clip === id))
+      .map(([key]) => key),
+  }));
+}
