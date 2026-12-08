@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import { ImageIcon } from "lucide-react";
 import { SceneVignette } from "@/components/myrtle/scene";
@@ -6,6 +7,7 @@ import { pathIndex, type VisiblePath } from "@/lib/content/paths";
 import type { Award } from "@/lib/content/schema";
 import { getScene } from "@/lib/scenes";
 import { pathHref } from "@/lib/path-href";
+import { pathPlain } from "@/lib/path-art";
 import { CARD } from "@/lib/ui";
 import { cn } from "@/lib/cn";
 
@@ -27,6 +29,8 @@ export function PathChoiceCard({
   const info = pathIndex(path.id);
   const minutes = path.sessions.reduce((n, s) => n + s.minutes, 0);
   const H = headingLevel === 2 ? "h2" : "h3";
+  const scene = path.scene && getScene(path.scene) ? path.scene : undefined;
+  const plain = pathPlain(path.id);
   return (
     <Link
       href={pathHref(path.id)}
@@ -35,9 +39,31 @@ export function PathChoiceCard({
         "group flex h-full flex-col gap-(--space-3) hover:border-rule-strong focus-visible:outline-2 focus-visible:outline-focus",
       )}
     >
-      {path.scene && getScene(path.scene) ? (
-        <SceneVignette id={path.scene} sizes={sizes} caption={false} />
-      ) : (
+      {scene ? (
+        <div data-ai-art-main={plain ? "" : undefined}>
+          <SceneVignette id={scene} sizes={sizes} caption={false} />
+        </div>
+      ) : null}
+      {plain && (
+        <figure data-ai-art-alt={scene ? "" : undefined}>
+          <div className="relative aspect-[1376/768] overflow-hidden bg-surface-sunken">
+            <Image
+              src={plain.src}
+              alt={plain.alt}
+              fill
+              sizes={sizes}
+              className="object-cover"
+              style={{
+                objectPosition: `${(plain.focus?.[0] ?? 0.5) * 100}% ${(plain.focus?.[1] ?? 0.5) * 100}%`,
+              }}
+            />
+          </div>
+          <figcaption className="mt-(--space-1) type-ui-caption text-ink-muted">
+            {plain.title}
+          </figcaption>
+        </figure>
+      )}
+      {!scene && !plain && (
         <div className="art-placeholder scene-slot grid aspect-[1376/768] place-items-center">
           <ImageIcon aria-hidden className="size-8 text-ink-muted/60" />
         </div>
