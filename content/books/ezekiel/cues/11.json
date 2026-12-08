@@ -1,0 +1,95 @@
+{
+  "cues": [
+    {
+      "at": "1-13",
+      "to": "event:pelatiah-falls-dead"
+    },
+    {
+      "at": "14-16",
+      "to": "god"
+    },
+    {
+      "at": "17-21",
+      "to": "idea:a-new-heart"
+    },
+    {
+      "at": "22-23",
+      "to": "event:the-glory-on-the-mountain"
+    },
+    {
+      "at": "24-25",
+      "to": "name:chaldea"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-12",
+      "title": "Twenty-five men at the gate",
+      "place": "jerusalem",
+      "cast": [
+        "ezekiel",
+        "jaazaniah",
+        "azzur",
+        "pelatiah",
+        "benaiah-ezek-11-1"
+      ],
+      "notes": [
+        {
+          "at": "1",
+          "text": "This Jaazaniah, son of Azzur, is a different man from the Jaazaniah son of Shaphan in 8:11."
+        },
+        {
+          "at": "3",
+          "text": "The leaders' saying meant the pot keeps the meat safe from the fire: the city walls would protect them. God turns the picture around."
+        },
+        {
+          "at": "3",
+          "text": "Is not the time near to build houses may mock Jeremiah's letter telling the exiles to build houses in Babylon (Jeremiah 29:5), some readers think."
+        }
+      ]
+    },
+    {
+      "at": "13",
+      "title": "Pelatiah falls dead",
+      "place": "jerusalem",
+      "cast": ["ezekiel", "pelatiah"],
+      "notes": [
+        {
+          "at": "13",
+          "text": "Pelatiah's name means the LORD rescues. His sudden death turned his name into a question."
+        }
+      ]
+    },
+    {
+      "at": "14-21",
+      "title": "A heart of flesh",
+      "cast": ["ezekiel"],
+      "notes": [
+        {
+          "at": "15",
+          "text": "The people left in Jerusalem said the exiles were cut off from the LORD and had lost their land. God answers that the exiles are the ones he will gather."
+        },
+        {
+          "at": "16",
+          "text": "A sanctuary for a little while: the Talmud reads this as the synagogues and houses of study of the exile, small sanctuaries while the temple lay in ruins."
+        }
+      ]
+    },
+    {
+      "at": "22-25",
+      "title": "The glory on the mountain",
+      "place": "mount-of-olives",
+      "cast": ["ezekiel"],
+      "notes": [
+        {
+          "at": "23",
+          "text": "The mountain east of the city is the Mount of Olives. A Jewish midrash says God's presence waited there three and a half years, hoping the people would turn back."
+        },
+        {
+          "at": "24",
+          "text": "Ezekiel comes out of the vision back in Chaldea, still sitting in his house before the elders of 8:1."
+        }
+      ]
+    }
+  ]
+}

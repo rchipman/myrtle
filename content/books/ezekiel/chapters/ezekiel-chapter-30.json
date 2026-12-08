@@ -1,0 +1,42 @@
+{
+  "id": "ezekiel-chapter-30",
+  "book": "ezekiel",
+  "chapter": 30,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What day did Ezekiel say was near?",
+      "choices": [
+        "The day of harvest",
+        "The day of the new moon",
+        "The day of the king's crowning",
+        "The Day of the LORD"
+      ],
+      "answer": 3,
+      "explanation": "For the day is near, the Day of the LORD is near.",
+      "ref": "Ezek 30:3"
+    },
+    {
+      "id": "q2",
+      "prompt": "By whose hand would God end the hordes of Egypt?",
+      "choices": [
+        "Cyrus king of Persia",
+        "The king of Assyria",
+        "Nebuchadnezzar king of Babylon",
+        "The princes of Tyre"
+      ],
+      "answer": 2,
+      "explanation": "I will put an end to the hordes of Egypt by the hand of Nebuchadnezzar king of Babylon.",
+      "ref": "Ezek 30:10"
+    },
+    {
+      "id": "q3",
+      "prompt": "What had God broken of Pharaoh's?",
+      "choices": ["His crown", "His arm", "His chariot", "His staff"],
+      "answer": 1,
+      "explanation": "Son of man, I have broken the arm of Pharaoh king of Egypt.",
+      "ref": "Ezek 30:21"
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,37 @@
+{
+  "id": "ezekiel-chapter-3",
+  "book": "ezekiel",
+  "chapter": 3,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "How did the scroll taste when Ezekiel ate it?",
+      "choices": [
+        "Bitter as gall",
+        "Salty as tears",
+        "As sweet as honey",
+        "It had no taste"
+      ],
+      "answer": 2,
+      "explanation": "So I ate, and it was as sweet as honey in my mouth.",
+      "ref": "Ezek 3:3"
+    },
+    {
+      "id": "q2",
+      "prompt": "How long did Ezekiel sit overwhelmed among the exiles at Tel-abib?",
+      "choices": ["Three days", "Seven days", "Forty days", "A full year"],
+      "answer": 1,
+      "explanation": "for seven days I sat where they sat and remained there among them, overwhelmed",
+      "ref": "Ezek 3:15"
+    },
+    {
+      "id": "q3",
+      "prompt": "What did God make Ezekiel for the house of Israel?",
+      "choices": ["A watchman", "A judge", "A shepherd", "A king"],
+      "answer": 0,
+      "explanation": "I have made you a watchman for the house of Israel",
+      "ref": "Ezek 3:17"
+    }
+  ],
+  "status": "draft"
+}

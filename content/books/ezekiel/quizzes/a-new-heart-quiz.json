@@ -1,0 +1,59 @@
+{
+  "id": "a-new-heart-quiz",
+  "idea": "a-new-heart",
+  "book": "ezekiel",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Why does God say he will act in 36:22?",
+      "choices": [
+        "Because Israel deserved it",
+        "For the sake of his holy name",
+        "Because the nations asked him to",
+        "Because the temple was rebuilt"
+      ],
+      "answer": 1,
+      "explanation": "but for My holy name",
+      "ref": "Ezek 36:22",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What will God sprinkle on his people?",
+      "choices": ["Clean water", "Oil", "Ashes", "Blood"],
+      "answer": 0,
+      "explanation": "I will also sprinkle clean water on you",
+      "ref": "Ezek 36:25",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "What will God remove from them?",
+      "choices": [
+        "Their land",
+        "Their heart of stone",
+        "Their language",
+        "Their kings"
+      ],
+      "answer": 1,
+      "explanation": "I will remove your heart of stone",
+      "ref": "Ezek 36:26",
+      "page": 2
+    },
+    {
+      "id": "q4",
+      "prompt": "What will the desolate land become like?",
+      "choices": [
+        "The garden of Eden",
+        "Babylon",
+        "The desert of Sinai",
+        "The sea"
+      ],
+      "answer": 0,
+      "explanation": "like the garden of Eden",
+      "ref": "Ezek 36:35",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

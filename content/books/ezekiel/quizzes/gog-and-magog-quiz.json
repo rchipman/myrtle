@@ -1,0 +1,54 @@
+{
+  "id": "gog-and-magog-quiz",
+  "idea": "gog-and-magog",
+  "book": "ezekiel",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Gog is the chief prince of which places?",
+      "choices": [
+        "Moab and Ammon",
+        "Meshech and Tubal",
+        "Tyre and Sidon",
+        "Egypt and Cush"
+      ],
+      "answer": 1,
+      "explanation": "the chief prince of Meshech and Tubal",
+      "ref": "Ezek 38:2",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "From which direction does Gog come?",
+      "choices": [
+        "The far north",
+        "The far south",
+        "The western sea",
+        "The eastern desert"
+      ],
+      "answer": 0,
+      "explanation": "out of the far north",
+      "ref": "Ezek 38:15",
+      "page": 1
+    },
+    {
+      "id": "q3",
+      "prompt": "How long will Israel spend burying Gog's hordes?",
+      "choices": ["Seven days", "Seven months", "Seven years", "Forty years"],
+      "answer": 1,
+      "explanation": "For seven months",
+      "ref": "Ezek 39:12",
+      "page": 2
+    },
+    {
+      "id": "q4",
+      "prompt": "What does God promise to pour out on the house of Israel?",
+      "choices": ["Fire", "My Spirit", "Hail", "Gold"],
+      "answer": 1,
+      "explanation": "I will pour out My Spirit on the house of Israel",
+      "ref": "Ezek 39:29",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

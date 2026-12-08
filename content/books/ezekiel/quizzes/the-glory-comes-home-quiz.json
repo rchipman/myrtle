@@ -1,0 +1,64 @@
+{
+  "id": "the-glory-comes-home-quiz",
+  "idea": "the-glory-comes-home",
+  "book": "ezekiel",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What was the man in Ezekiel's vision holding?",
+      "choices": [
+        "A sword and a shield",
+        "A linen cord and a measuring rod",
+        "A scroll and a pen",
+        "A lamp and a trumpet"
+      ],
+      "answer": 1,
+      "explanation": "a linen cord and a measuring rod",
+      "ref": "Ezek 40:3",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "From which direction did the glory of God come back?",
+      "choices": [
+        "From the north",
+        "From the east",
+        "From the west",
+        "From the south"
+      ],
+      "answer": 1,
+      "explanation": "coming from the east",
+      "ref": "Ezek 43:2",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "What was God's voice like?",
+      "choices": [
+        "A whisper",
+        "The roar of many waters",
+        "A trumpet",
+        "Thunder in the north"
+      ],
+      "answer": 1,
+      "explanation": "like the roar of many waters",
+      "ref": "Ezek 43:2",
+      "page": 2
+    },
+    {
+      "id": "q4",
+      "prompt": "Why was the east gate to remain shut?",
+      "choices": [
+        "Because enemies might enter",
+        "Because the LORD had entered through it",
+        "Because it was broken",
+        "Because it faced Babylon"
+      ],
+      "answer": 1,
+      "explanation": "because the LORD, the God of Israel, has entered through it",
+      "ref": "Ezek 44:2",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

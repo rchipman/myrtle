@@ -1,0 +1,42 @@
+{
+  "id": "ezekiel-chapter-32",
+  "book": "ezekiel",
+  "chapter": 32,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "To what two creatures is Pharaoh compared in the lament?",
+      "choices": [
+        "An eagle and a serpent",
+        "A lion and a monster in the seas",
+        "A bear and a wolf",
+        "A bull and a crocodile"
+      ],
+      "answer": 1,
+      "explanation": "You are like a lion among the nations; you are like a monster in the seas.",
+      "ref": "Ezek 32:2"
+    },
+    {
+      "id": "q2",
+      "prompt": "What did God say he would spread over Pharaoh?",
+      "choices": ["His net", "A cloud", "A cloak", "His wings"],
+      "answer": 0,
+      "explanation": "I will spread My net over you with a company of many peoples",
+      "ref": "Ezek 32:3"
+    },
+    {
+      "id": "q3",
+      "prompt": "Who will chant the lament over Egypt?",
+      "choices": [
+        "The priests of the temple",
+        "The sailors of Tyre",
+        "The elders of Israel",
+        "The daughters of the nations"
+      ],
+      "answer": 3,
+      "explanation": "the daughters of the nations will chant it",
+      "ref": "Ezek 32:16"
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "ezekiel-chapter-46",
+  "book": "ezekiel",
+  "chapter": 46,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "On which days was the east gate of the inner court to be opened?",
+      "choices": [
+        "On every day of the week",
+        "Only on the Day of Atonement",
+        "Only when the king died",
+        "On the Sabbath and the New Moon"
+      ],
+      "answer": 3,
+      "explanation": "but on the Sabbath day and on the day of the New Moon it shall be opened.",
+      "ref": "Ezek 46:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "If someone entered by the north gate to worship at the feasts, how must he leave?",
+      "choices": [
+        "By the same north gate",
+        "By the east gate",
+        "By the south gate",
+        "By the west gate"
+      ],
+      "answer": 2,
+      "explanation": "whoever enters by the north gate to worship must go out by the south gate",
+      "ref": "Ezek 46:9"
+    },
+    {
+      "id": "q3",
+      "prompt": "What was to be offered every morning as a daily burnt offering?",
+      "choices": [
+        "A young bull",
+        "A year-old lamb",
+        "Two turtledoves",
+        "A ram"
+      ],
+      "answer": 1,
+      "explanation": "And you shall provide an unblemished year-old lamb as a daily burnt offering to the LORD",
+      "ref": "Ezek 46:13"
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,82 @@
+{
+  "cues": [
+    {
+      "at": "1-2",
+      "to": "event:the-siege-begins"
+    },
+    {
+      "at": "6",
+      "to": "word:casting-lots"
+    },
+    {
+      "at": "3-14",
+      "to": "god"
+    },
+    {
+      "at": "24",
+      "to": "name:ezekiel"
+    },
+    {
+      "at": "15-18",
+      "to": "event:ezekiels-wife-dies"
+    },
+    {
+      "at": "19-27",
+      "to": "idea:the-delight-of-your-eyes"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-14",
+      "title": "The pot on the fire",
+      "place": "tel-abib",
+      "cast": ["ezekiel"],
+      "notes": [
+        {
+          "at": "1",
+          "text": "The ninth year, tenth month, tenth day was about January 588 BC. Second Kings 25:1 gives the same date for the start of the siege."
+        },
+        {
+          "at": "2",
+          "text": "Writing down the date was a test. News would take months to arrive, and then the exiles could check that the prophet had known the very day."
+        },
+        {
+          "at": "7",
+          "text": "The law said spilled blood must be covered with earth (Leviticus 17:13). Blood left on bare rock cries out, like Abel's (Genesis 4:10)."
+        }
+      ]
+    },
+    {
+      "at": "15-24",
+      "title": "The desire of your eyes",
+      "place": "tel-abib",
+      "cast": ["ezekiel", "a-wife-of-ezekiel"],
+      "notes": [
+        {
+          "at": "16",
+          "text": "This is the only time Ezekiel speaks of his wife. The book never gives her name."
+        },
+        {
+          "at": "17",
+          "text": "Mourners took off their turbans and sandals, covered their lips and ate bread brought by neighbors. Ezekiel is told to do none of it."
+        },
+        {
+          "at": "24",
+          "text": "This is the only place after 1:3 where Ezekiel's name appears in his book. God names him here as the sign."
+        }
+      ]
+    },
+    {
+      "at": "25-27",
+      "title": "Your mouth will be opened",
+      "place": "tel-abib",
+      "cast": ["ezekiel"],
+      "notes": [
+        {
+          "at": "26",
+          "text": "The fugitive arrives in 33:21, nearly three years later by the book's own dates."
+        }
+      ]
+    }
+  ]
+}

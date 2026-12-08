@@ -1,0 +1,79 @@
+{
+  "cues": [
+    {
+      "at": "1-7",
+      "to": "event:the-monster-of-the-nile"
+    },
+    {
+      "at": "8-16",
+      "to": "idea:pharaoh-of-the-nile"
+    },
+    {
+      "at": "17-20",
+      "to": "event:egypt-as-wages"
+    },
+    {
+      "at": "21",
+      "to": "thing",
+      "title": "A horn to sprout",
+      "text": "A horn stands for strength, as an animal's horns are its strength. God promises new strength for Israel in the very years the nations are humbled."
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-7",
+      "title": "The monster in the river",
+      "place": "egypt",
+      "cast": ["pharaoh"],
+      "notes": [
+        {
+          "at": "1",
+          "text": "The tenth year, tenth month, twelfth day comes to about January 587 BC, while Babylon's army was besieging Jerusalem."
+        },
+        {
+          "at": "3",
+          "text": "The Hebrew word for monster, tannin, is used of great sea creatures and serpents. Here it is most likely the Nile crocodile, a fitting picture of a king of the river."
+        },
+        {
+          "at": "6",
+          "text": "Judah had leaned on Egypt against Babylon. Pharaoh's army marched out during the siege and then turned back (Jeremiah 37:5-7)."
+        }
+      ]
+    },
+    {
+      "at": "8-16",
+      "title": "Forty years of ruin",
+      "place": "egypt",
+      "notes": [
+        {
+          "at": "10",
+          "text": "Migdol was in the far north of Egypt and Syene, today's Aswan, in the far south, so this means the whole land."
+        },
+        {
+          "at": "14",
+          "text": "Pathros was Upper Egypt, the long southern valley of the Nile."
+        }
+      ]
+    },
+    {
+      "at": "17-21",
+      "title": "Egypt as Babylon's pay",
+      "place": "egypt",
+      "cast": ["nebuchadnezzar"],
+      "notes": [
+        {
+          "at": "17",
+          "text": "The twenty-seventh year is about April 571 BC, the latest date in the book. It was placed here with the other words about Egypt, out of time order."
+        },
+        {
+          "at": "18",
+          "text": "Heads rubbed bald and shoulders rubbed raw come from years of carrying baskets of earth and stone for siege ramps."
+        },
+        {
+          "at": "20",
+          "text": "The book itself admits the siege of Tyre did not pay as expected, and gives a new word about Egypt. A broken Babylonian tablet records a campaign against Egypt in about 568 BC."
+        }
+      ]
+    }
+  ]
+}

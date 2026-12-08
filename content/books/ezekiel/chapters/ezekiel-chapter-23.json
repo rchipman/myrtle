@@ -1,0 +1,42 @@
+{
+  "id": "ezekiel-chapter-23",
+  "book": "ezekiel",
+  "chapter": 23,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What were the names of the two sisters?",
+      "choices": [
+        "Oholah and Oholibah",
+        "Leah and Rachel",
+        "Mahlah and Noah",
+        "Orpah and Ruth"
+      ],
+      "answer": 0,
+      "explanation": "The older was named Oholah, and her sister was named Oholibah.",
+      "ref": "Ezek 23:4"
+    },
+    {
+      "id": "q2",
+      "prompt": "Which city does Oholibah stand for?",
+      "choices": ["Samaria", "Jerusalem", "Babylon", "Tyre"],
+      "answer": 1,
+      "explanation": "Oholah is Samaria, and Oholibah is Jerusalem",
+      "ref": "Ezek 23:4"
+    },
+    {
+      "id": "q3",
+      "prompt": "What will Oholibah be made to drink?",
+      "choices": [
+        "Water from a broken cistern",
+        "Her sister's cup",
+        "The wine of Egypt",
+        "Bitter water"
+      ],
+      "answer": 1,
+      "explanation": "You will drink your sister’s cup",
+      "ref": "Ezek 23:32"
+    }
+  ],
+  "status": "draft"
+}

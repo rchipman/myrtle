@@ -1,0 +1,64 @@
+{
+  "cues": [
+    {
+      "at": "1-9",
+      "to": "name:assyria"
+    },
+    {
+      "at": "10-14",
+      "to": "thing",
+      "title": "Felled by the ruler of the nations",
+      "text": "The ruler of the nations who cut down the cedar is Babylon, which with the Medes destroyed Nineveh, Assyria's capital, about 612 BC. Pharaoh is meant to see his own future in it."
+    },
+    {
+      "at": "15-18",
+      "to": "thing",
+      "title": "Sheol",
+      "text": "Sheol is the Hebrew name for the place of the dead, pictured as deep under the earth. Ezekiel shows even the proudest powers going down there."
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-9",
+      "title": "The cedar that touched the clouds",
+      "place": "egypt",
+      "cast": ["pharaoh"],
+      "notes": [
+        {
+          "at": "1",
+          "text": "The eleventh year, third month, first day is about June 587 BC, during the last weeks of the siege of Jerusalem."
+        },
+        {
+          "at": "6",
+          "text": "A great tree that shelters birds and beasts was an old picture of a king who protects many peoples. Daniel 4 uses the same picture for Nebuchadnezzar."
+        },
+        {
+          "at": "8",
+          "text": "The plane tree is a tall shade tree with spreading branches, common along rivers in the Near East."
+        }
+      ]
+    },
+    {
+      "at": "10-14",
+      "title": "Cut down and left",
+      "place": "assyria",
+      "notes": [
+        {
+          "at": "12",
+          "text": "Assyria had ruled from Egypt to Iran for about two hundred years. Within a few years of Nineveh's fall, the empire was gone."
+        }
+      ]
+    },
+    {
+      "at": "15-18",
+      "title": "The trees of Eden mourn",
+      "place": "egypt",
+      "notes": [
+        {
+          "at": "18",
+          "text": "The closing line turns the whole parable on its listener: “This is Pharaoh and all his multitude.”"
+        }
+      ]
+    }
+  ]
+}

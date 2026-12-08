@@ -1,0 +1,59 @@
+{
+  "id": "signs-in-the-street-quiz",
+  "idea": "signs-in-the-street",
+  "book": "ezekiel",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What did Ezekiel draw the city of Jerusalem on?",
+      "choices": [
+        "A clay brick",
+        "A scroll",
+        "The temple wall",
+        "A piece of wood"
+      ],
+      "answer": 0,
+      "explanation": "take a brick, place it before you",
+      "ref": "Ezek 4:1",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "How many days was Ezekiel to lie on his left side?",
+      "choices": ["40", "70", "390", "1,000"],
+      "answer": 2,
+      "explanation": "For I have assigned to you 390 days, according to the number of years of their iniquity.",
+      "ref": "Ezek 4:5",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "What did Ezekiel do with the hair he shaved off?",
+      "choices": [
+        "Buried it all",
+        "Divided it into thirds",
+        "Gave it to the priests",
+        "Kept it in a jar"
+      ],
+      "answer": 1,
+      "explanation": "you are to burn up a third of the hair inside the city",
+      "ref": "Ezek 5:2",
+      "page": 3
+    },
+    {
+      "id": "q4",
+      "prompt": "What did Ezekiel tell the people when he dug through the wall with his bags?",
+      "choices": [
+        "I am going home",
+        "I am a sign to you",
+        "The king is coming",
+        "Follow me"
+      ],
+      "answer": 1,
+      "explanation": "I am a sign to you",
+      "ref": "Ezek 12:11",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

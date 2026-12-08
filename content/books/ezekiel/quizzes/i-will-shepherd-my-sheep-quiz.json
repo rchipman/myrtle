@@ -1,0 +1,59 @@
+{
+  "id": "i-will-shepherd-my-sheep-quiz",
+  "idea": "i-will-shepherd-my-sheep",
+  "book": "ezekiel",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What was wrong with the shepherds of Israel?",
+      "choices": [
+        "They only fed themselves",
+        "They had too many sheep",
+        "They lived in Babylon",
+        "They were too young"
+      ],
+      "answer": 0,
+      "explanation": "who only feed themselves",
+      "ref": "Ezek 34:2",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "Who did God say would search for his flock?",
+      "choices": [
+        "The priests",
+        "God himself",
+        "The king of Babylon",
+        "The elders"
+      ],
+      "answer": 1,
+      "explanation": "I Myself will search for My flock",
+      "ref": "Ezek 34:11",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "Which of these does God promise to do in 34:16?",
+      "choices": [
+        "Bind up the broken",
+        "Sell the weak",
+        "Leave the lost",
+        "Build a new fence"
+      ],
+      "answer": 0,
+      "explanation": "bind up the broken",
+      "ref": "Ezek 34:16",
+      "page": 2
+    },
+    {
+      "id": "q4",
+      "prompt": "Whom will God appoint as the one shepherd?",
+      "choices": ["Moses", "My servant David", "Nebuchadnezzar", "Ezekiel"],
+      "answer": 1,
+      "explanation": "one shepherd, My servant David",
+      "ref": "Ezek 34:23",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

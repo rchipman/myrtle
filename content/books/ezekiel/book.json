@@ -1,0 +1,118 @@
+{
+  "id": "ezekiel",
+  "osis": "Ezek",
+  "title": "Ezekiel",
+  "genre": "prophets",
+  "bigIdea": "A priest in exile sees God's glory by a river in Babylon. He watches it leave the temple before Jerusalem falls, then sees it come home to a new temple.",
+  "context": {
+    "author": {
+      "text": "The book speaks in the voice of Ezekiel, a priest, the son of Buzi, taken to Babylon with King Jehoiachin. Tradition holds that his words are his own, and most modern scholars agree that much of the book goes back to him, with later additions.",
+      "certainty": "debated",
+      "refs": ["Ezek 1:1-3"],
+      "sources": [
+        "wikipedia-book-of-ezekiel",
+        "je-ezekiel",
+        "talmud-bava-batra-14b-15a"
+      ],
+      "positions": [
+        {
+          "label": "Ezekiel's own words",
+          "text": "Jewish and Christian tradition reads the book as the prophet's own record, told in the first person and dated year by year. The Talmud (Bava Batra 15a) says the Men of the Great Assembly wrote the book down, which tradition took as copying out what the prophet had said.",
+          "sources": ["talmud-bava-batra-14b-15a", "wikipedia-book-of-ezekiel"]
+        },
+        {
+          "label": "The prophet and his followers",
+          "text": "Most scholars today accept that the core of the book comes from Ezekiel, but think a school of his followers added to it and reworked it. Walther Zimmerli traced how spoken oracles became a written book over time, while Moshe Greenberg read the book as much more of a single whole.",
+          "sources": ["wikipedia-book-of-ezekiel"]
+        },
+        {
+          "label": "A much later book",
+          "text": "In the early 1900s, C. C. Torrey and others argued that the book was written or heavily rewritten long after the exile, some placing it as late as the 200s BC. Few scholars hold this view today.",
+          "sources": ["wikipedia-book-of-ezekiel"]
+        }
+      ]
+    },
+    "setting": {
+      "text": "Ezekiel lives among the exiles from Judah at Tel-abib by the River Kebar in Babylonia, in his own house, where the elders come to sit before him. Jerusalem is still standing for the first half of the book, and falls in the middle of it.",
+      "certainty": "scripture",
+      "refs": ["Ezek 1:1-3", "Ezek 3:15", "Ezek 8:1", "Ezek 33:21"]
+    },
+    "date": {
+      "text": "The book dates its visions by the years of King Jehoiachin's exile, from the fifth year (about 593 BC) to the twenty-seventh (about 571 BC). Scholars debate how long the editing went on after that.",
+      "certainty": "consensus",
+      "refs": ["Ezek 1:2", "Ezek 29:17"],
+      "sources": ["wikipedia-book-of-ezekiel", "je-ezekiel"]
+    },
+    "manuscripts": {
+      "text": "Only small pieces of Ezekiel survive among the Dead Sea Scrolls, including a scroll from Masada of about AD 1 to 50 with part of chapter 37. The Greek translation is a little shorter than the Hebrew, and Papyrus 967, copied in the 200s AD, is one of its oldest copies. The oldest complete Hebrew copies include the Cairo Codex of 895 and the Leningrad Codex of 1008.",
+      "certainty": "consensus",
+      "sources": [
+        "wikipedia-book-of-ezekiel",
+        "wikipedia-ezekiel-37",
+        "wikipedia-papyrus-967",
+        "wikipedia-leningrad-codex"
+      ]
+    }
+  },
+  "storyPlace": "exile",
+  "readingMinutes": 180,
+  "arcs": [
+    {
+      "id": "the-call-by-the-river",
+      "title": "The call by the river",
+      "range": "Ezek 1-3",
+      "summary": "By a river in Babylon, Ezekiel sees the glory of God on a throne carried by living creatures and wheels. God feeds him a scroll and makes him a watchman for Israel."
+    },
+    {
+      "id": "jerusalem-will-fall",
+      "title": "Jerusalem will fall",
+      "range": "Ezek 4-24",
+      "summary": "Ezekiel acts out the siege in the street and sees God's glory leave a temple full of idols. Year after year he warns that the city will fall, until the day his own wife dies and the siege begins."
+    },
+    {
+      "id": "against-the-nations",
+      "title": "Against the nations",
+      "range": "Ezek 25-32",
+      "summary": "God speaks against Judah's neighbors, above all the proud trading city of Tyre and Pharaoh of Egypt. Every one of them will know that he is the LORD."
+    },
+    {
+      "id": "new-heart-new-life",
+      "title": "A new heart and new life",
+      "range": "Ezek 33-39",
+      "summary": "News comes that the city has fallen, and Ezekiel's message turns to hope. God will shepherd his people himself, give them a new heart, raise a valley of dry bones and defend them against Gog."
+    },
+    {
+      "id": "the-new-temple",
+      "title": "The new temple",
+      "range": "Ezek 40-48",
+      "summary": "In a vision Ezekiel is shown a new temple, measured gate by gate. The glory of the LORD comes back, a river flows out to heal the land, and the city is named The LORD Is There."
+    }
+  ],
+  "tags": {
+    "passages": [
+      "Ezek 1:26-28",
+      "Ezek 3:1-3",
+      "Ezek 3:17",
+      "Ezek 10:18-19",
+      "Ezek 18:31-32",
+      "Ezek 34:11-16",
+      "Ezek 36:26",
+      "Ezek 37:1-14",
+      "Ezek 43:1-5",
+      "Ezek 47:1-12",
+      "Ezek 48:35"
+    ],
+    "people": ["ezekiel", "jehoiachin", "zedekiah", "nebuchadnezzar"],
+    "places": [
+      "chebar",
+      "tel-abib",
+      "babylon",
+      "jerusalem",
+      "jerusalem-temple",
+      "tyre",
+      "egypt"
+    ],
+    "themes": ["sin", "hope", "covenant", "nations"]
+  },
+  "status": "draft"
+}

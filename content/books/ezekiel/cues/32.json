@@ -1,0 +1,60 @@
+{
+  "cues": [
+    {
+      "at": "1-10",
+      "to": "idea:pharaoh-of-the-nile"
+    },
+    {
+      "at": "11-16",
+      "to": "name:babylon"
+    },
+    {
+      "at": "17-32",
+      "to": "thing",
+      "title": "The roll call of the dead",
+      "text": "Ezekiel takes Egypt on a tour of the world of the dead, where the great powers lie in rows: Assyria, Elam, Meshech and Tubal, Edom, Sidon. Each once spread terror, and each now lies among the slain."
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-16",
+      "title": "A lament for Pharaoh",
+      "place": "egypt",
+      "cast": ["pharaoh"],
+      "notes": [
+        {
+          "at": "1",
+          "text": "The twelfth year, twelfth month, first day is about March 585 BC, after Jerusalem had fallen."
+        },
+        {
+          "at": "3",
+          "text": "Netting a crocodile or a hippopotamus was a royal hunt in Egyptian art. Here God is the hunter and Pharaoh the prey."
+        },
+        {
+          "at": "7",
+          "text": "Egypt worshiped the sun god Ra above all, and Pharaoh was called his son. Darkening the sun and moon strikes at that faith itself."
+        }
+      ]
+    },
+    {
+      "at": "17-32",
+      "title": "Egypt goes down to the Pit",
+      "place": "egypt",
+      "cast": ["pharaoh"],
+      "notes": [
+        {
+          "at": "22",
+          "text": "Assyria and Elam were two of the great empires of the age. Elam was east of Babylon, in what is now southwest Iran."
+        },
+        {
+          "at": "27",
+          "text": "Warriors of old were buried with honor, their swords under their heads and shields over them. Finds of weapons in ancient warriors' graves show how real that custom was."
+        },
+        {
+          "at": "31",
+          "text": "There is a grim irony here: Pharaoh's only comfort among the dead is that everyone else fell too."
+        }
+      ]
+    }
+  ]
+}

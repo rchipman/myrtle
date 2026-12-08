@@ -1,0 +1,79 @@
+{
+  "cues": [
+    {
+      "at": "1-9",
+      "to": "idea:pharaoh-of-the-nile"
+    },
+    {
+      "at": "10-12",
+      "to": "name:nebuchadnezzar"
+    },
+    {
+      "at": "13-19",
+      "to": "thing",
+      "title": "The cities of Egypt",
+      "text": "Verses 13 to 18 name eight Egyptian cities, from Memphis and On near the Nile delta to Thebes in the far south. It is a roll call of the whole land."
+    },
+    {
+      "at": "20-26",
+      "to": "event:pharaohs-arm-broken"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-9",
+      "title": "The day of Egypt's doom",
+      "place": "egypt",
+      "notes": [
+        {
+          "at": "5",
+          "text": "Cush is the land south of Egypt, in what is now Sudan, and Put is probably Libya. Lud may be Lydia in Asia Minor, whose soldiers served Egypt as hired troops."
+        },
+        {
+          "at": "9",
+          "text": "Messengers going by ship up the Nile would bring the news south to Cush, where people felt safe far from the fighting."
+        }
+      ]
+    },
+    {
+      "at": "10-19",
+      "title": "Fire in every city",
+      "place": "egypt",
+      "cast": ["nebuchadnezzar"],
+      "notes": [
+        {
+          "at": "13",
+          "text": "Memphis was Egypt's old capital near today's Cairo, full of temples and statues of gods."
+        },
+        {
+          "at": "17",
+          "text": "On is the city the Greeks called Heliopolis, “city of the sun,” the center of sun worship. Pi-beseth is Bubastis, home of the cat goddess Bastet."
+        },
+        {
+          "at": "18",
+          "text": "Tahpanhes was a fortress on Egypt's eastern border. Jeremiah was taken there by Judeans who fled after Jerusalem fell (Jeremiah 43:7)."
+        }
+      ]
+    },
+    {
+      "at": "20-26",
+      "title": "Pharaoh's broken arm",
+      "place": "egypt",
+      "cast": ["pharaoh"],
+      "notes": [
+        {
+          "at": "20",
+          "text": "The eleventh year, first month, seventh day is about April 587 BC, a few months after Egypt's army had failed to break the siege of Jerusalem."
+        },
+        {
+          "at": "21",
+          "text": "A splint and a bandage were real ancient medicine; Egyptian doctors' papyri describe setting broken bones. This arm is left unbound and will not heal."
+        },
+        {
+          "at": "22",
+          "text": "The pharaoh then was Hophra, called Apries by the Greeks. Jeremiah 44:30 names him."
+        }
+      ]
+    }
+  ]
+}

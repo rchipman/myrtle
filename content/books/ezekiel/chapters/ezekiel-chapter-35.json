@@ -1,0 +1,42 @@
+{
+  "id": "ezekiel-chapter-35",
+  "book": "ezekiel",
+  "chapter": 35,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Against which mountain did God tell Ezekiel to set his face?",
+      "choices": ["Mount Seir", "Mount Sinai", "Mount Carmel", "Mount Hermon"],
+      "answer": 0,
+      "explanation": "Son of man, set your face against Mount Seir and prophesy against it",
+      "ref": "Ezek 35:2"
+    },
+    {
+      "id": "q2",
+      "prompt": "What did Mount Seir harbor against the Israelites?",
+      "choices": [
+        "A secret treaty",
+        "A debt of silver",
+        "A stolen idol",
+        "An ancient hatred"
+      ],
+      "answer": 3,
+      "explanation": "Because you harbored an ancient hatred",
+      "ref": "Ezek 35:5"
+    },
+    {
+      "id": "q3",
+      "prompt": "What did Edom say about the two nations and countries?",
+      "choices": [
+        "“We will defend them”",
+        "“They are our brothers”",
+        "“They will be ours, and we will possess them”",
+        "“Let them rebuild”"
+      ],
+      "answer": 2,
+      "explanation": "These two nations and countries will be ours, and we will possess them",
+      "ref": "Ezek 35:10"
+    }
+  ],
+  "status": "draft"
+}

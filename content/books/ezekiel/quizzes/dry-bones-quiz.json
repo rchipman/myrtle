@@ -1,0 +1,59 @@
+{
+  "id": "dry-bones-quiz",
+  "idea": "dry-bones",
+  "book": "ezekiel",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What did Ezekiel answer when God asked if the bones could live?",
+      "choices": [
+        "Yes, surely",
+        "No, never",
+        "O Lord GOD, only You know",
+        "Ask the elders"
+      ],
+      "answer": 2,
+      "explanation": "only You know",
+      "ref": "Ezek 37:3",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What was missing after sinews, flesh and skin covered the bones?",
+      "choices": ["Clothes", "Breath", "Names", "Weapons"],
+      "answer": 1,
+      "explanation": "there was no breath in them",
+      "ref": "Ezek 37:8",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "What were the people saying in 37:11?",
+      "choices": [
+        "Our bones are dried up, and our hope has perished",
+        "We will go home soon",
+        "Babylon is our home now",
+        "The LORD is with us"
+      ],
+      "answer": 0,
+      "explanation": "Our bones are dried up, and our hope has perished",
+      "ref": "Ezek 37:11",
+      "page": 3
+    },
+    {
+      "id": "q4",
+      "prompt": "What did Ezekiel do with the two sticks?",
+      "choices": [
+        "Burned them",
+        "Joined them into one stick",
+        "Planted them",
+        "Broke them"
+      ],
+      "answer": 1,
+      "explanation": "join them together into one stick",
+      "ref": "Ezek 37:17",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

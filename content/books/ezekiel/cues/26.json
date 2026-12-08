@@ -1,0 +1,87 @@
+{
+  "cues": [
+    {
+      "at": "1-6",
+      "to": "idea:the-fall-of-tyre"
+    },
+    {
+      "at": "7-14",
+      "to": "event:tyre-scraped-bare"
+    },
+    {
+      "at": "15-18",
+      "to": "thing",
+      "title": "The princes of the sea",
+      "text": "The rulers of the trading cities around the Mediterranean are pictured stepping down and sitting in the dust. Tyre's fall would shake every port that lived by its trade."
+    },
+    {
+      "at": "19-21",
+      "to": "thing",
+      "title": "The Pit",
+      "text": "The Pit is a picture of the grave and the world of the dead. Ezekiel sends proud cities down to it again and again in chapters 26 to 32."
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-6",
+      "title": "Tyre gloats over Jerusalem",
+      "place": "tyre",
+      "notes": [
+        {
+          "at": "1",
+          "text": "The twelfth year of the exile is about 587 or 586 BC, around the time Jerusalem fell."
+        },
+        {
+          "at": "2",
+          "text": "Tyre and Jerusalem were trading rivals. With Jerusalem gone, the roads and trade it controlled could flow to Tyre instead."
+        },
+        {
+          "at": "4",
+          "text": "Tyre's name in Hebrew, Tsor, means “rock.” The city stood on a rocky island just off the coast of what is now Lebanon."
+        }
+      ]
+    },
+    {
+      "at": "7-14",
+      "title": "Nebuchadnezzar at the walls",
+      "place": "tyre",
+      "cast": ["nebuchadnezzar"],
+      "notes": [
+        {
+          "at": "7",
+          "text": "“King of kings” was a real title of the great Mesopotamian rulers, who had lesser kings under them."
+        },
+        {
+          "at": "8",
+          "text": "The Jewish historian Josephus says Nebuchadnezzar besieged Tyre for thirteen years. The island held out, and Tyre made terms with Babylon in the end."
+        },
+        {
+          "at": "12",
+          "text": "About 332 BC Alexander the Great built a causeway out to the island and took Tyre. He used rubble from the old town on the shore. Many readers see verse 12 in that. Others read these verses as about Nebuchadnezzar alone, since Tyre was rebuilt and the city of Sur in Lebanon stands there today."
+        }
+      ]
+    },
+    {
+      "at": "15-18",
+      "title": "The coastlands tremble",
+      "place": "tyre",
+      "notes": [
+        {
+          "at": "16",
+          "text": "Stepping down from a throne, taking off fine robes and sitting on the ground were the signs of a ruler in mourning."
+        }
+      ]
+    },
+    {
+      "at": "19-21",
+      "title": "Down to the Pit",
+      "place": "tyre",
+      "notes": [
+        {
+          "at": "19",
+          "text": "“The deep” is the great sea, which for ancient people stood for chaos. The sea that made Tyre rich is pictured rising to swallow it."
+        }
+      ]
+    }
+  ]
+}

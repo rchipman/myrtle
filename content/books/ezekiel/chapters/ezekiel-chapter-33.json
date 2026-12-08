@@ -1,0 +1,47 @@
+{
+  "id": "ezekiel-chapter-33",
+  "book": "ezekiel",
+  "chapter": 33,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What does the watchman blow to warn the people?",
+      "choices": [
+        "A silver trumpet",
+        "A bronze bell",
+        "The ram's horn",
+        "A reed pipe"
+      ],
+      "answer": 2,
+      "explanation": "he sees the sword coming against that land and blows the ram’s horn to warn the people.",
+      "ref": "Ezek 33:3"
+    },
+    {
+      "id": "q2",
+      "prompt": "What did God say he takes no pleasure in?",
+      "choices": [
+        "The prayers of the proud",
+        "The death of the wicked",
+        "The sacrifices of the nations",
+        "The songs of the exiles"
+      ],
+      "answer": 1,
+      "explanation": "I take no pleasure in the death of the wicked",
+      "ref": "Ezek 33:11"
+    },
+    {
+      "id": "q3",
+      "prompt": "What did the fugitive from Jerusalem report to Ezekiel?",
+      "choices": [
+        "“The city has been taken!”",
+        "“The king has escaped!”",
+        "“Egypt has sent help!”",
+        "“The temple still stands!”"
+      ],
+      "answer": 0,
+      "explanation": "The city has been taken!",
+      "ref": "Ezek 33:21"
+    }
+  ],
+  "status": "draft"
+}

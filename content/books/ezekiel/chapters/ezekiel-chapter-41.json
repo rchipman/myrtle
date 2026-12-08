@@ -1,0 +1,47 @@
+{
+  "id": "ezekiel-chapter-41",
+  "book": "ezekiel",
+  "chapter": 41,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "How long was the outer sanctuary of the temple?",
+      "choices": [
+        "Twenty cubits",
+        "Sixty cubits",
+        "Forty cubits",
+        "A hundred cubits"
+      ],
+      "answer": 2,
+      "explanation": "He also measured the length of the outer sanctuary to be forty cubits",
+      "ref": "Ezek 41:2"
+    },
+    {
+      "id": "q2",
+      "prompt": "What did the man call the room twenty cubits long and twenty cubits wide?",
+      "choices": [
+        "The treasury",
+        "The Most Holy Place",
+        "The priests' kitchen",
+        "The king's chamber"
+      ],
+      "answer": 1,
+      "explanation": "This is the Most Holy Place.",
+      "ref": "Ezek 41:4"
+    },
+    {
+      "id": "q3",
+      "prompt": "What two faces did each carved cherub have?",
+      "choices": [
+        "A man and a young lion",
+        "An eagle and an ox",
+        "A lion and an eagle",
+        "A man and an ox"
+      ],
+      "answer": 0,
+      "explanation": "the face of a man was toward the palm tree on one side, and the face of a young lion was toward the palm tree on the other side.",
+      "ref": "Ezek 41:19"
+    }
+  ],
+  "status": "draft"
+}

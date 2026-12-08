@@ -1,0 +1,74 @@
+{
+  "book": "ezekiel",
+  "chapter": 11,
+  "quotes": [
+    {
+      "id": "q1",
+      "from": [2, 25],
+      "to": [4, 57],
+      "text": "“Son of man, these are the men who plot evil and give wicked counsel in this city. They are saying, ‘Is not the time near to build houses? The city is the cooking pot, and we are the meat.’ Therefore prophesy against them; prophesy, O son of man!”",
+      "checked": true,
+      "who": "lord"
+    },
+    {
+      "id": "q2",
+      "from": [3, 17],
+      "to": [3, 106],
+      "text": "‘Is not the time near to build houses? The city is the cooking pot, and we are the meat.’",
+      "checked": true,
+      "within": "q1",
+      "label": "the leaders of Jerusalem"
+    },
+    {
+      "id": "q3",
+      "from": [5, 96],
+      "to": [12, 178],
+      "text": "“That is what you are thinking, O house of Israel; and I know the thoughts that arise in your minds. You have multiplied those you killed in this city and filled its streets with the dead. Therefore this is what the Lord GOD says: The slain you have laid within this city are the meat, and the city is the pot; but I will remove you from it. You fear the sword, so I will bring the sword against you, declares the Lord GOD. I will bring you out of the city and deliver you into the hands of foreigners, and I will execute judgments against you. You will fall by the sword, and I will judge you even to the borders of Israel. Then you will know that I am the LORD. The city will not be a pot for you, nor will you be the meat within it. I will judge you even to the borders of Israel. Then you will know that I am the LORD. For you have neither followed My statutes nor practiced My ordinances, but you have conformed to the ordinances of the nations around you.”",
+      "checked": true,
+      "who": "lord"
+    },
+    {
+      "id": "q4",
+      "from": [13, 108],
+      "to": [13, 179],
+      "text": "“Oh, Lord GOD, will You bring the remnant of Israel to a complete end?”",
+      "checked": true,
+      "who": "ezekiel"
+    },
+    {
+      "id": "q5",
+      "from": [15, 0],
+      "to": [21, 150],
+      "text": "“Son of man, your brothers—your relatives, your fellow exiles, and the whole house of Israel—are those of whom the people of Jerusalem have said, ‘They are far away from the LORD; this land has been given to us as a possession.’ Therefore declare that this is what the Lord GOD says: ‘Although I sent them far away among the nations and scattered them among the countries, yet for a little while I have been a sanctuary for them in the countries to which they have gone.’ Therefore declare that this is what the Lord GOD says: ‘I will gather you from the peoples and assemble you from the countries to which you have been scattered, and I will give back to you the land of Israel.’ When they return to it, they will remove all its detestable things and all its abominations. And I will give them singleness of heart and put a new spirit within them; I will remove their heart of stone and give them a heart of flesh, so that they may follow My statutes, keep My ordinances, and practice them. Then they will be My people, and I will be their God. But as for those whose hearts pursue detestable things and abominations, I will bring their conduct down upon their own heads, declares the Lord GOD.”",
+      "checked": true,
+      "who": "lord"
+    },
+    {
+      "id": "q6",
+      "from": [15, 146],
+      "to": [15, 228],
+      "text": "‘They are far away from the LORD; this land has been given to us as a possession.’",
+      "checked": true,
+      "within": "q5",
+      "label": "the people of Jerusalem"
+    },
+    {
+      "id": "q7",
+      "from": [16, 55],
+      "to": [16, 242],
+      "text": "‘Although I sent them far away among the nations and scattered them among the countries, yet for a little while I have been a sanctuary for them in the countries to which they have gone.’",
+      "checked": true,
+      "within": "q5",
+      "who": "lord"
+    },
+    {
+      "id": "q8",
+      "from": [17, 55],
+      "to": [17, 209],
+      "text": "‘I will gather you from the peoples and assemble you from the countries to which you have been scattered, and I will give back to you the land of Israel.’",
+      "checked": true,
+      "within": "q5",
+      "who": "lord"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "ezekiel-chapter-11",
+  "book": "ezekiel",
+  "chapter": 11,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What saying did the leaders use about the city?",
+      "choices": [
+        "“The city is the cooking pot, and we are the meat.”",
+        "“The city is a rock that cannot fall.”",
+        "“The city is a vine and we are its branches.”",
+        "“The city is a fortress and we are its walls.”"
+      ],
+      "answer": 0,
+      "explanation": "The city is the cooking pot, and we are the meat.",
+      "ref": "Ezek 11:3"
+    },
+    {
+      "id": "q2",
+      "prompt": "What happened to Pelatiah son of Benaiah as Ezekiel was prophesying?",
+      "choices": [
+        "He repented",
+        "He fled to Egypt",
+        "He died",
+        "He was taken to Babylon"
+      ],
+      "answer": 2,
+      "explanation": "Now as I was prophesying, Pelatiah son of Benaiah died.",
+      "ref": "Ezek 11:13"
+    },
+    {
+      "id": "q3",
+      "prompt": "What does God promise to give in place of a heart of stone?",
+      "choices": [
+        "A heart of gold",
+        "A heart of flesh",
+        "A heart of fire",
+        "A heart of iron"
+      ],
+      "answer": 1,
+      "explanation": "I will remove their heart of stone and give them a heart of flesh",
+      "ref": "Ezek 11:19"
+    }
+  ],
+  "status": "draft"
+}

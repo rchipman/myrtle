@@ -1,0 +1,42 @@
+{
+  "id": "ezekiel-chapter-9",
+  "book": "ezekiel",
+  "chapter": 9,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What did the man clothed in linen carry at his side?",
+      "choices": ["A sword", "A writing kit", "A measuring rod", "A trumpet"],
+      "answer": 1,
+      "explanation": "another man clothed in linen who had a writing kit at his side",
+      "ref": "Ezek 9:2"
+    },
+    {
+      "id": "q2",
+      "prompt": "Who was to be marked on the forehead?",
+      "choices": [
+        "The priests and Levites",
+        "Those sighing and groaning over the abominations",
+        "Everyone born in Jerusalem",
+        "The elders of the city"
+      ],
+      "answer": 1,
+      "explanation": "put a mark on the foreheads of the men sighing and groaning over all the abominations",
+      "ref": "Ezek 9:4"
+    },
+    {
+      "id": "q3",
+      "prompt": "Where were the executioners told to begin?",
+      "choices": [
+        "At the king's palace",
+        "At the city gate",
+        "At God's sanctuary",
+        "At the city wall"
+      ],
+      "answer": 2,
+      "explanation": "Now begin at My sanctuary.",
+      "ref": "Ezek 9:6"
+    }
+  ],
+  "status": "draft"
+}

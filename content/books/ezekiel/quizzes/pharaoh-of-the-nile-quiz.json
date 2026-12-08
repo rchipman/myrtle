@@ -1,0 +1,59 @@
+{
+  "id": "pharaoh-of-the-nile-quiz",
+  "idea": "pharaoh-of-the-nile",
+  "book": "ezekiel",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What did Pharaoh say about the Nile?",
+      "choices": [
+        "The Nile is mine; I made it myself",
+        "The Nile belongs to God",
+        "The Nile is drying up",
+        "The Nile flows to Babylon"
+      ],
+      "answer": 0,
+      "explanation": "‘The Nile is mine; I made it myself.’",
+      "ref": "Ezek 29:3",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What had Egypt been to the house of Israel?",
+      "choices": ["A strong wall", "A staff of reed", "A shepherd", "A father"],
+      "answer": 1,
+      "explanation": "a staff of reed",
+      "ref": "Ezek 29:6",
+      "page": 1
+    },
+    {
+      "id": "q3",
+      "prompt": "What did God say he had broken?",
+      "choices": [
+        "Pharaoh's crown",
+        "The arm of Pharaoh",
+        "The walls of Memphis",
+        "Pharaoh's ships"
+      ],
+      "answer": 1,
+      "explanation": "I have broken the arm of Pharaoh",
+      "ref": "Ezek 30:21",
+      "page": 2
+    },
+    {
+      "id": "q4",
+      "prompt": "In chapter 31, what tree pictures Assyria's greatness?",
+      "choices": [
+        "An olive tree",
+        "A cedar in Lebanon",
+        "A fig tree",
+        "A palm"
+      ],
+      "answer": 1,
+      "explanation": "a cedar in Lebanon",
+      "ref": "Ezek 31:3",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,59 @@
+{
+  "id": "eat-this-scroll-quiz",
+  "idea": "eat-this-scroll",
+  "book": "ezekiel",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What was written on the scroll God gave Ezekiel?",
+      "choices": [
+        "Laws for the temple",
+        "Lamentation, mourning and woe",
+        "The names of the tribes",
+        "A song of praise"
+      ],
+      "answer": 1,
+      "explanation": "lamentation, mourning, and woe",
+      "ref": "Ezek 2:10",
+      "page": 2
+    },
+    {
+      "id": "q2",
+      "prompt": "How did the scroll taste?",
+      "choices": [
+        "Bitter as gall",
+        "As sweet as honey",
+        "Like dust",
+        "Like salt"
+      ],
+      "answer": 1,
+      "explanation": "it was as sweet as honey in my mouth",
+      "ref": "Ezek 3:3",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "What did God say would happen whether the people listened or not?",
+      "choices": [
+        "They would make him king",
+        "They would know a prophet had been among them",
+        "They would go home at once",
+        "They would build a new temple"
+      ],
+      "answer": 1,
+      "explanation": "they will know that a prophet has been among them",
+      "ref": "Ezek 2:5",
+      "page": 3
+    },
+    {
+      "id": "q4",
+      "prompt": "How long did Ezekiel sit among the exiles at Tel-abib?",
+      "choices": ["Three days", "Seven days", "Forty days", "A year"],
+      "answer": 1,
+      "explanation": "for seven days I sat where they sat",
+      "ref": "Ezek 3:15",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

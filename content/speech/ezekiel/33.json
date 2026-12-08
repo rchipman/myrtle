@@ -1,0 +1,138 @@
+{
+  "book": "ezekiel",
+  "chapter": 33,
+  "quotes": [
+    {
+      "id": "q1",
+      "from": [2, 0],
+      "to": [20, 119],
+      "text": "“Son of man, speak to your people and tell them: ‘Suppose I bring the sword against a land, and the people of that land choose a man from among them, appointing him as their watchman, and he sees the sword coming against that land and blows the ram’s horn to warn the people. Then if anyone hears the sound of the horn but fails to heed the warning, and the sword comes and takes him away, his blood will be on his own head. Since he heard the sound of the horn but failed to heed the warning, his blood will be on his own head. If he had heeded the warning, he would have saved his life. But if the watchman sees the sword coming and fails to blow the horn to warn the people, and the sword comes and takes away a life, then that one will be taken away in his iniquity, but I will hold the watchman accountable for his blood.’ As for you, O son of man, I have made you a watchman for the house of Israel; so hear the word from My mouth and give them the warning from Me. If I say to the wicked, ‘O wicked man, you will surely die,’ but you do not speak out to dissuade him from his way, then that wicked man will die in his iniquity, yet I will hold you accountable for his blood. But if you warn the wicked man to turn from his way, and he does not turn from it, he will die in his iniquity, but you will have saved your life. Now as for you, son of man, tell the house of Israel that this is what they have said: ‘Our transgressions and our sins are heavy upon us, and we are wasting away because of them! How can we live?’ Say to them: ‘As surely as I live, declares the Lord GOD, I take no pleasure in the death of the wicked, but rather that the wicked should turn from their ways and live. Turn! Turn from your evil ways! For why should you die, O house of Israel?’ Therefore, son of man, say to your people: ‘The righteousness of the righteous man will not deliver him in the day of his transgression; neither will the wickedness of the wicked man cause him to stumble on the day he turns from his wickedness. Nor will the righteous man be able to survive by his righteousness on the day he sins.’ If I tell the righteous man that he will surely live, but he then trusts in his righteousness and commits iniquity, then none of his righteous works will be remembered; he will die because of the iniquity he has committed. But if I tell the wicked man, ‘You will surely die,’ and he turns from his sin and does what is just and right— if he restores a pledge, makes restitution for what he has stolen, and walks in the statutes of life without practicing iniquity—then he will surely live; he will not die. None of the sins he has committed will be held against him. He has done what is just and right; he will surely live. Yet your people say, ‘The way of the Lord is not just.’ But it is their way that is not just. If a righteous man turns from his righteousness and commits iniquity, he will die for it. But if a wicked man turns from his wickedness and does what is just and right, he will live because of this. Yet you say, ‘The way of the Lord is not just.’ But I will judge each of you according to his ways, O house of Israel.”",
+      "checked": true,
+      "who": "lord"
+    },
+    {
+      "id": "q2",
+      "from": [2, 49],
+      "to": [6, 238],
+      "text": "‘Suppose I bring the sword against a land, and the people of that land choose a man from among them, appointing him as their watchman, and he sees the sword coming against that land and blows the ram’s horn to warn the people. Then if anyone hears the sound of the horn but fails to heed the warning, and the sword comes and takes him away, his blood will be on his own head. Since he heard the sound of the horn but failed to heed the warning, his blood will be on his own head. If he had heeded the warning, he would have saved his life. But if the watchman sees the sword coming and fails to blow the horn to warn the people, and the sword comes and takes away a life, then that one will be taken away in his iniquity, but I will hold the watchman accountable for his blood.’",
+      "checked": true,
+      "within": "q1",
+      "who": "lord"
+    },
+    {
+      "id": "q3",
+      "from": [8, 24],
+      "to": [8, 60],
+      "text": "‘O wicked man, you will surely die,’",
+      "checked": true,
+      "within": "q1",
+      "who": "lord"
+    },
+    {
+      "id": "q4",
+      "from": [10, 87],
+      "to": [10, 197],
+      "text": "‘Our transgressions and our sins are heavy upon us, and we are wasting away because of them! How can we live?’",
+      "checked": true,
+      "within": "q1",
+      "label": "the house of Israel"
+    },
+    {
+      "id": "q5",
+      "from": [11, 13],
+      "to": [11, 245],
+      "text": "‘As surely as I live, declares the Lord GOD, I take no pleasure in the death of the wicked, but rather that the wicked should turn from their ways and live. Turn! Turn from your evil ways! For why should you die, O house of Israel?’",
+      "checked": true,
+      "within": "q1",
+      "who": "lord"
+    },
+    {
+      "id": "q6",
+      "from": [12, 43],
+      "to": [12, 332],
+      "text": "‘The righteousness of the righteous man will not deliver him in the day of his transgression; neither will the wickedness of the wicked man cause him to stumble on the day he turns from his wickedness. Nor will the righteous man be able to survive by his righteousness on the day he sins.’",
+      "checked": true,
+      "within": "q1",
+      "who": "lord"
+    },
+    {
+      "id": "q7",
+      "from": [14, 30],
+      "to": [14, 52],
+      "text": "‘You will surely die,’",
+      "checked": true,
+      "within": "q1",
+      "who": "lord"
+    },
+    {
+      "id": "q8",
+      "from": [17, 21],
+      "to": [17, 55],
+      "text": "‘The way of the Lord is not just.’",
+      "checked": true,
+      "within": "q1",
+      "label": "the house of Israel"
+    },
+    {
+      "id": "q9",
+      "from": [20, 13],
+      "to": [20, 47],
+      "text": "‘The way of the Lord is not just.’",
+      "checked": true,
+      "within": "q1",
+      "label": "the house of Israel"
+    },
+    {
+      "id": "q10",
+      "from": [21, 122],
+      "to": [21, 148],
+      "text": "“The city has been taken!”",
+      "checked": true,
+      "label": "the survivor from Jerusalem"
+    },
+    {
+      "id": "q11",
+      "from": [24, 0],
+      "to": [33, 105],
+      "text": "“Son of man, those living in the ruins in the land of Israel are saying, ‘Abraham was only one man, yet he possessed the land. But we are many; surely the land has been given to us as a possession.’ Therefore tell them that this is what the Lord GOD says: ‘You eat meat with the blood in it, lift up your eyes to your idols, and shed blood. Should you then possess the land? You have relied on your swords, you have committed detestable acts, and each of you has defiled his neighbor’s wife. Should you then possess the land?’ Tell them that this is what the Lord GOD says: ‘As surely as I live, those in the ruins will fall by the sword, those in the open field I will give to be devoured by wild animals, and those in the strongholds and caves will die by plague. I will make the land a desolate waste, and the pride of her strength will come to an end. The mountains of Israel will become desolate, so that no one will pass through. Then they will know that I am the LORD, when I have made the land a desolate waste because of all the abominations they have committed.’ As for you, son of man, your people are talking about you near the city walls and in the doorways of their houses. One speaks to another, each saying to his brother, ‘Come and hear the message that has come from the LORD!’ So My people come to you as usual, sit before you, and hear your words; but they do not put them into practice. Although they express love with their mouths, their hearts pursue dishonest gain. Indeed, you are to them like a singer of love songs with a beautiful voice, who skillfully plays an instrument. They hear your words but do not put them into practice. So when it comes to pass—and surely it will come—then they will know that a prophet has been among them.”",
+      "checked": true,
+      "who": "lord"
+    },
+    {
+      "id": "q12",
+      "from": [24, 73],
+      "to": [24, 198],
+      "text": "‘Abraham was only one man, yet he possessed the land. But we are many; surely the land has been given to us as a possession.’",
+      "checked": true,
+      "within": "q11",
+      "label": "those living in the ruins"
+    },
+    {
+      "id": "q13",
+      "from": [25, 57],
+      "to": [26, 151],
+      "text": "‘You eat meat with the blood in it, lift up your eyes to your idols, and shed blood. Should you then possess the land? You have relied on your swords, you have committed detestable acts, and each of you has defiled his neighbor’s wife. Should you then possess the land?’",
+      "checked": true,
+      "within": "q11",
+      "who": "lord"
+    },
+    {
+      "id": "q14",
+      "from": [27, 47],
+      "to": [29, 136],
+      "text": "‘As surely as I live, those in the ruins will fall by the sword, those in the open field I will give to be devoured by wild animals, and those in the strongholds and caves will die by plague. I will make the land a desolate waste, and the pride of her strength will come to an end. The mountains of Israel will become desolate, so that no one will pass through. Then they will know that I am the LORD, when I have made the land a desolate waste because of all the abominations they have committed.’",
+      "checked": true,
+      "within": "q11",
+      "who": "lord"
+    },
+    {
+      "id": "q15",
+      "from": [30, 166],
+      "to": [30, 222],
+      "text": "‘Come and hear the message that has come from the LORD!’",
+      "checked": true,
+      "within": "q11",
+      "label": "the exiles"
+    }
+  ]
+}

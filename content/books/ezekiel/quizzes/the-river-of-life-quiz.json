@@ -1,0 +1,64 @@
+{
+  "id": "the-river-of-life-quiz",
+  "idea": "the-river-of-life",
+  "book": "ezekiel",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Where did the water come from?",
+      "choices": [
+        "From a spring in Babylon",
+        "From under the threshold of the temple",
+        "From the Jordan River",
+        "From the clouds"
+      ],
+      "answer": 1,
+      "explanation": "water flowing from under the threshold of the temple",
+      "ref": "Ezek 47:1",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "How deep was the water after the fourth thousand cubits?",
+      "choices": [
+        "Ankle deep",
+        "Knee deep",
+        "A river that could not be crossed",
+        "Dried up"
+      ],
+      "answer": 2,
+      "explanation": "a river that I could not cross",
+      "ref": "Ezek 47:5",
+      "page": 1
+    },
+    {
+      "id": "q3",
+      "prompt": "What happens to the Dead Sea when the river reaches it?",
+      "choices": [
+        "It dries up",
+        "Its water becomes fresh",
+        "It turns red",
+        "It freezes"
+      ],
+      "answer": 1,
+      "explanation": "the water there becomes fresh",
+      "ref": "Ezek 47:8",
+      "page": 2
+    },
+    {
+      "id": "q4",
+      "prompt": "What will be the name of the city?",
+      "choices": [
+        "New Babylon",
+        "The City of David",
+        "THE LORD IS THERE",
+        "Zion the Great"
+      ],
+      "answer": 2,
+      "explanation": "THE LORD IS THERE",
+      "ref": "Ezek 48:35",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

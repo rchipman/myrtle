@@ -1,0 +1,92 @@
+{
+  "cues": [
+    {
+      "at": "1-7",
+      "to": "god"
+    },
+    {
+      "at": "8-17",
+      "to": "thing",
+      "title": "The song of the sword",
+      "text": "Verses 9 to 17 are a poem, perhaps chanted as Ezekiel clapped his hands and struck his thigh. The sword is Babylon's, but God calls it His own."
+    },
+    {
+      "at": "18-22",
+      "to": "event:the-king-at-the-fork"
+    },
+    {
+      "at": "23-27",
+      "to": "name:zedekiah"
+    },
+    {
+      "at": "28-32",
+      "to": "name:ammon"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-7",
+      "title": "The sword drawn",
+      "cast": ["ezekiel"],
+      "notes": [
+        {
+          "at": "3",
+          "text": "Cutting off both the righteous and the wicked seems to clash with chapter 18. Readers often explain that a nation's fall strikes everyone, while each person still answers to God for their own life."
+        },
+        {
+          "at": "6",
+          "text": "Ezekiel's groaning is part of the message. The exiles see his grief before they hear the reason."
+        }
+      ]
+    },
+    {
+      "at": "8-17",
+      "title": "Sharpened and polished",
+      "cast": ["ezekiel"],
+      "notes": [
+        {
+          "at": "10",
+          "text": "The Hebrew of verses 10 and 13 is some of the hardest in the book, and translations differ widely."
+        },
+        {
+          "at": "12",
+          "text": "Striking the thigh was a gesture of grief and shame (Jeremiah 31:19)."
+        }
+      ]
+    },
+    {
+      "at": "18-27",
+      "title": "The king at the fork",
+      "cast": ["nebuchadnezzar", "zedekiah"],
+      "notes": [
+        {
+          "at": "21",
+          "text": "Shaking arrows, asking household idols and reading a sheep's liver were all ways to seek omens. Clay models of livers marked for diviners have been found in Mesopotamia and in Canaan."
+        },
+        {
+          "at": "26",
+          "text": "The turban is the word the law uses for the high priest's headdress. Set beside the crown, it means both priest and king lose their place."
+        },
+        {
+          "at": "27",
+          "text": "Until He comes to whom it belongs echoes Jacob's blessing on Judah (Genesis 49:10). Jewish and Christian readers alike have heard in it the hope of a coming king."
+        }
+      ]
+    },
+    {
+      "at": "28-32",
+      "title": "Against the Ammonites",
+      "place": "ammon",
+      "notes": [
+        {
+          "at": "28",
+          "text": "Ammon lay east of the Jordan, around its capital Rabbah, today's Amman in Jordan."
+        },
+        {
+          "at": "30",
+          "text": "Return the sword to its sheath: Ammon's own sword is put away, and God will judge Ammon in its own land."
+        }
+      ]
+    }
+  ]
+}

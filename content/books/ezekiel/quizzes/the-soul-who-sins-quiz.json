@@ -1,0 +1,64 @@
+{
+  "id": "the-soul-who-sins-quiz",
+  "idea": "the-soul-who-sins",
+  "book": "ezekiel",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What was the proverb the exiles quoted?",
+      "choices": [
+        "Pride goes before a fall",
+        "The fathers have eaten sour grapes, and the teeth of the children are set on edge",
+        "As the mother, so the daughter",
+        "The early bird catches the worm"
+      ],
+      "answer": 1,
+      "explanation": "The fathers have eaten sour grapes, and the teeth of the children are set on edge",
+      "ref": "Ezek 18:2",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "According to 18:20, who bears a father's iniquity?",
+      "choices": [
+        "His son",
+        "His grandson",
+        "Not his son; each bears his own",
+        "The whole tribe"
+      ],
+      "answer": 2,
+      "explanation": "A son will not bear the iniquity of his father",
+      "ref": "Ezek 18:20",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "What happens to a wicked person who turns from all his sins?",
+      "choices": [
+        "He will surely live",
+        "He must still die",
+        "He must leave the land",
+        "He must pay a fine"
+      ],
+      "answer": 0,
+      "explanation": "he will surely live",
+      "ref": "Ezek 18:21",
+      "page": 3
+    },
+    {
+      "id": "q4",
+      "prompt": "What does God tell the house of Israel to fashion for themselves?",
+      "choices": [
+        "A new temple",
+        "A new heart and a new spirit",
+        "A golden calf",
+        "New city walls"
+      ],
+      "answer": 1,
+      "explanation": "fashion for yourselves a new heart and a new spirit",
+      "ref": "Ezek 18:31",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

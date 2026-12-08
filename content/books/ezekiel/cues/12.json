@@ -1,0 +1,89 @@
+{
+  "cues": [
+    {
+      "at": "1-7",
+      "to": "event:baggage-through-the-wall"
+    },
+    {
+      "at": "8-9",
+      "to": "idea:signs-in-the-street"
+    },
+    {
+      "at": "10-16",
+      "to": "name:zedekiah"
+    },
+    {
+      "at": "17-20",
+      "to": "idea:signs-in-the-street"
+    },
+    {
+      "at": "21-28",
+      "to": "god"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-7",
+      "title": "Bags packed for exile",
+      "place": "tel-abib",
+      "cast": ["ezekiel"],
+      "notes": [
+        {
+          "at": "3",
+          "text": "An exile's bag held little: a mat, a water skin, a bowl and some food. Assyrian carvings show captives walking with sacks over their shoulders."
+        },
+        {
+          "at": "5",
+          "text": "Houses in Babylonia were built of sun-dried mud brick, soft enough to dig through by hand."
+        }
+      ]
+    },
+    {
+      "at": "8-16",
+      "title": "The prince in the dark",
+      "place": "tel-abib",
+      "cast": ["ezekiel"],
+      "notes": [
+        {
+          "at": "10",
+          "text": "The Hebrew word for burden, massa, means both a load to carry and a message from God. Ezekiel's baggage is both."
+        },
+        {
+          "at": "12",
+          "text": "This came true when Zedekiah slipped out of Jerusalem by night through a gap in the wall (2 Kings 25:4)."
+        },
+        {
+          "at": "13",
+          "text": "He will not see it: Zedekiah was blinded at Riblah before he was taken to Babylon, and he died there (2 Kings 25:7)."
+        }
+      ]
+    },
+    {
+      "at": "17-20",
+      "title": "Bread with trembling",
+      "place": "tel-abib",
+      "cast": ["ezekiel"],
+      "notes": [
+        {
+          "at": "18",
+          "text": "Ezekiel acts out fear at his own table so the exiles can see how the people back home will eat."
+        }
+      ]
+    },
+    {
+      "at": "21-28",
+      "title": "Every vision fulfilled",
+      "cast": ["ezekiel"],
+      "notes": [
+        {
+          "at": "22",
+          "text": "The proverb mocked prophets whose warnings never seemed to come true."
+        },
+        {
+          "at": "27",
+          "text": "Some did not deny Ezekiel's words; they only pushed them far into the future. God's answer is that the delay is over."
+        }
+      ]
+    }
+  ]
+}

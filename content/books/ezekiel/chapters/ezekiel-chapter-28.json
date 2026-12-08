@@ -1,0 +1,42 @@
+{
+  "id": "ezekiel-chapter-28",
+  "book": "ezekiel",
+  "chapter": 28,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What did the ruler of Tyre claim about himself?",
+      "choices": [
+        "“I am the son of Pharaoh”",
+        "“I am a god”",
+        "“I am the wisest of men”",
+        "“I am the last king”"
+      ],
+      "answer": 1,
+      "explanation": "I am a god; I sit in the seat of gods in the heart of the sea.",
+      "ref": "Ezek 28:2"
+    },
+    {
+      "id": "q2",
+      "prompt": "Whom was the ruler of Tyre said to be wiser than?",
+      "choices": ["Daniel", "Solomon", "Moses", "Joseph"],
+      "answer": 0,
+      "explanation": "Behold, you are wiser than Daniel",
+      "ref": "Ezek 28:3"
+    },
+    {
+      "id": "q3",
+      "prompt": "Where was the king of Tyre pictured as having been, in the lament?",
+      "choices": [
+        "In Egypt, by the Nile",
+        "On the top of Mount Sinai",
+        "In the courts of Babylon",
+        "In Eden, the garden of God"
+      ],
+      "answer": 3,
+      "explanation": "You were in Eden, the garden of God.",
+      "ref": "Ezek 28:13"
+    }
+  ],
+  "status": "draft"
+}

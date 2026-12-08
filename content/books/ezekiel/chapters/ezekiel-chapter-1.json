@@ -1,0 +1,42 @@
+{
+  "id": "ezekiel-chapter-1",
+  "book": "ezekiel",
+  "chapter": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Where was Ezekiel when the heavens opened?",
+      "choices": [
+        "By the River Euphrates at Babylon",
+        "By the River Kebar among the exiles",
+        "In the temple court in Jerusalem",
+        "On Mount Carmel"
+      ],
+      "answer": 1,
+      "explanation": "while I was among the exiles by the River Kebar, the heavens opened",
+      "ref": "Ezek 1:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "Besides a man, a lion and an ox, what face did each living creature have?",
+      "choices": ["A dove", "A bull", "An eagle", "A serpent"],
+      "answer": 2,
+      "explanation": "and also the face of an eagle",
+      "ref": "Ezek 1:10"
+    },
+    {
+      "id": "q3",
+      "prompt": "What did the rims of the wheels look like?",
+      "choices": [
+        "Covered in gold",
+        "Full of eyes all around",
+        "Burning with fire",
+        "Hidden in cloud"
+      ],
+      "answer": 1,
+      "explanation": "all four rims were full of eyes all around",
+      "ref": "Ezek 1:18"
+    }
+  ],
+  "status": "draft"
+}

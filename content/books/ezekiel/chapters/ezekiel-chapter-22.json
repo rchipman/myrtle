@@ -1,0 +1,42 @@
+{
+  "id": "ezekiel-chapter-22",
+  "book": "ezekiel",
+  "chapter": 22,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What does God call Jerusalem in this chapter?",
+      "choices": [
+        "The city of bloodshed",
+        "The city of peace",
+        "The faithful city",
+        "The city of David"
+      ],
+      "answer": 0,
+      "explanation": "Will you pass judgment on the city of bloodshed?",
+      "ref": "Ezek 22:2"
+    },
+    {
+      "id": "q2",
+      "prompt": "What has the house of Israel become to God?",
+      "choices": ["Gold", "Dross", "Clay", "Ash"],
+      "answer": 1,
+      "explanation": "the house of Israel has become dross to Me",
+      "ref": "Ezek 22:18"
+    },
+    {
+      "id": "q3",
+      "prompt": "What did God search for but not find?",
+      "choices": [
+        "A king to rule justly",
+        "A man to stand in the gap",
+        "A priest to offer sacrifice",
+        "A prophet who spoke truth"
+      ],
+      "answer": 1,
+      "explanation": "I searched for a man among them to repair the wall and stand in the gap before Me",
+      "ref": "Ezek 22:30"
+    }
+  ],
+  "status": "draft"
+}

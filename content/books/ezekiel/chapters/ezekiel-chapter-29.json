@@ -1,0 +1,47 @@
+{
+  "id": "ezekiel-chapter-29",
+  "book": "ezekiel",
+  "chapter": 29,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What did Pharaoh say about the Nile?",
+      "choices": [
+        "“The Nile is a gift of the gods”",
+        "“The Nile will never run dry”",
+        "“The Nile is mine; I made it myself”",
+        "“The Nile belongs to Babylon”"
+      ],
+      "answer": 2,
+      "explanation": "The Nile is mine; I made it myself.",
+      "ref": "Ezek 29:3"
+    },
+    {
+      "id": "q2",
+      "prompt": "What had Egypt been to the house of Israel?",
+      "choices": [
+        "A wall of iron",
+        "A staff of reeds",
+        "A shepherd's rod",
+        "A strong tower"
+      ],
+      "answer": 1,
+      "explanation": "For you were only a staff of reeds to the house of Israel.",
+      "ref": "Ezek 29:6"
+    },
+    {
+      "id": "q3",
+      "prompt": "What would God give Nebuchadnezzar as wages for his army's labor against Tyre?",
+      "choices": [
+        "The land of Egypt",
+        "The city of Sidon",
+        "The treasures of Jerusalem",
+        "The island of Cyprus"
+      ],
+      "answer": 0,
+      "explanation": "I will give the land of Egypt to Nebuchadnezzar king of Babylon",
+      "ref": "Ezek 29:19"
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,55 @@
+{
+  "kind": "person",
+  "id": "ezekiel",
+  "name": "Ezekiel",
+  "say": {
+    "respell": "ih-ZEE-kee-ul"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "יְחֶזְקֵאל",
+    "translit": "Yehezqel",
+    "meaning": "God strengthens"
+  },
+  "aliases": [],
+  "placeholder": "man",
+  "summary": "A priest, the son of Buzi, taken to Babylon with King Jehoiachin. By the River Kebar he saw the glory of God and spoke for him to the exiles for over twenty years.",
+  "claims": [
+    {
+      "text": "Ezekiel was a priest, the son of Buzi, and the word of the LORD came to him among the exiles by the River Kebar.",
+      "certainty": "scripture",
+      "refs": ["Ezek 1:1-3"]
+    },
+    {
+      "text": "He lived among the exiles at Tel-abib, and the elders of Judah came to sit before him in his house.",
+      "certainty": "scripture",
+      "refs": ["Ezek 3:15", "Ezek 8:1"]
+    },
+    {
+      "text": "God called him a sign to Israel, and told him not to mourn openly when his wife died.",
+      "certainty": "scripture",
+      "refs": ["Ezek 24:15-24"]
+    },
+    {
+      "text": "His name is usually explained as God strengthens, or may God strengthen.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-ezekiel"]
+    },
+    {
+      "text": "A tomb said to be Ezekiel's stands at al-Kifl in Iraq, near Babylon. It was long a Jewish pilgrimage site, and a mosque was later built over it.",
+      "certainty": "tradition",
+      "sources": ["wikipedia-ezekiel"]
+    }
+  ],
+  "tags": {
+    "passages": [
+      "Ezek 1:1-3",
+      "Ezek 2:1-3:15",
+      "Ezek 24:15-27",
+      "Ezek 33:21-22"
+    ],
+    "people": ["jehoiachin"],
+    "places": ["chebar", "tel-abib", "babylon"]
+  },
+  "status": "draft"
+}

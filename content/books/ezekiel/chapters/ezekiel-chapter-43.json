@@ -1,0 +1,42 @@
+{
+  "id": "ezekiel-chapter-43",
+  "book": "ezekiel",
+  "chapter": 43,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "From which direction did Ezekiel see the glory of the God of Israel coming?",
+      "choices": [
+        "From the east",
+        "From the north",
+        "From the west",
+        "From the south"
+      ],
+      "answer": 0,
+      "explanation": "and I saw the glory of the God of Israel coming from the east.",
+      "ref": "Ezek 43:2"
+    },
+    {
+      "id": "q2",
+      "prompt": "What was God's voice like?",
+      "choices": [
+        "A gentle whisper",
+        "A trumpet blast",
+        "Rolling thunder",
+        "The roar of many waters"
+      ],
+      "answer": 3,
+      "explanation": "His voice was like the roar of many waters",
+      "ref": "Ezek 43:2"
+    },
+    {
+      "id": "q3",
+      "prompt": "For how many days were the priests to make atonement for the altar and cleanse it?",
+      "choices": ["Three days", "Ten days", "Seven days", "Forty days"],
+      "answer": 2,
+      "explanation": "For seven days the priests are to make atonement for the altar and cleanse it",
+      "ref": "Ezek 43:26"
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "ezekiel-chapter-27",
+  "book": "ezekiel",
+  "chapter": 27,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What did Tyre say about itself?",
+      "choices": [
+        "“I am perfect in beauty”",
+        "“I am older than the sea”",
+        "“I am the queen of the nations”",
+        "“I will never fall”"
+      ],
+      "answer": 0,
+      "explanation": "I am perfect in beauty.",
+      "ref": "Ezek 27:3"
+    },
+    {
+      "id": "q2",
+      "prompt": "In the lament, Tyre is pictured as what?",
+      "choices": [
+        "A tall cedar",
+        "A lion in the forest",
+        "A city on a hill",
+        "A great ship"
+      ],
+      "answer": 3,
+      "explanation": "Of embroidered fine linen from Egypt they made your sail",
+      "ref": "Ezek 27:7"
+    },
+    {
+      "id": "q3",
+      "prompt": "What did Tyre's builders take from Lebanon?",
+      "choices": [
+        "Stone for its walls",
+        "Silver for its coins",
+        "A cedar to make its mast",
+        "Horses for its army"
+      ],
+      "answer": 2,
+      "explanation": "They took a cedar from Lebanon to make a mast for you.",
+      "ref": "Ezek 27:5"
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,42 @@
+{
+  "cues": [
+    {
+      "at": "1",
+      "to": "word:son-of-man"
+    },
+    {
+      "at": "2-10",
+      "to": "idea:eat-this-scroll"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-7",
+      "title": "Stand up, son of man",
+      "place": "chebar",
+      "cast": ["ezekiel"],
+      "notes": [
+        {
+          "at": "4",
+          "text": "This is what the Lord GOD says becomes the book's signature line. Lord GOD stands for the Hebrew Adonai YHWH, the Lord whose name is the LORD."
+        },
+        {
+          "at": "5",
+          "text": "God does not promise that anyone will listen. Success is simply that they will know that a prophet has been among them."
+        }
+      ]
+    },
+    {
+      "at": "8-10",
+      "title": "A scroll in a hand",
+      "place": "chebar",
+      "cast": ["ezekiel"],
+      "notes": [
+        {
+          "at": "10",
+          "text": "Scrolls were usually written on one side only. One filled front and back has no room left for anything else."
+        }
+      ]
+    }
+  ]
+}

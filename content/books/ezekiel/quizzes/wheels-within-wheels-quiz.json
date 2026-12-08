@@ -1,0 +1,64 @@
+{
+  "id": "wheels-within-wheels-quiz",
+  "idea": "wheels-within-wheels",
+  "book": "ezekiel",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Where was Ezekiel when the heavens opened?",
+      "choices": [
+        "In the temple in Jerusalem",
+        "By the River Kebar among the exiles",
+        "On Mount Sinai",
+        "In the palace of Babylon"
+      ],
+      "answer": 1,
+      "explanation": "while I was among the exiles by the River Kebar",
+      "ref": "Ezek 1:1",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "How does Ezekiel describe the workmanship of the wheels?",
+      "choices": [
+        "Like a chariot of gold",
+        "Like a wheel within a wheel",
+        "Like a potter's wheel",
+        "Like the wheel of a ship"
+      ],
+      "answer": 1,
+      "explanation": "a wheel within a wheel",
+      "ref": "Ezek 1:16",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "Which four faces did each living creature have?",
+      "choices": [
+        "A man, a lion, an ox and an eagle",
+        "A man, a bear, a horse and a dove",
+        "A lion, a lamb, a wolf and a hawk",
+        "Four human faces"
+      ],
+      "answer": 0,
+      "explanation": "The form of their faces was that of a man, and each of the four had the face of a lion on the right side, the face of an ox on the left side, and also the face of an eagle.",
+      "ref": "Ezek 1:10",
+      "page": 4
+    },
+    {
+      "id": "q4",
+      "prompt": "What did Ezekiel do when he saw the likeness of the glory of the LORD?",
+      "choices": [
+        "He ran away",
+        "He fell facedown",
+        "He wrote it on a scroll",
+        "He sang a song"
+      ],
+      "answer": 1,
+      "explanation": "I fell facedown",
+      "ref": "Ezek 1:28",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,46 @@
+{
+  "kind": "place",
+  "id": "tel-abib",
+  "name": "Tel-abib",
+  "say": {
+    "respell": "tel-AY-bib"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "תֵּל אָבִיב",
+    "translit": "Tel Aviv",
+    "meaning": "mound of the barley ear"
+  },
+  "aliases": ["Tel Abib"],
+  "placeholder": "place-exile",
+  "summary": "The settlement of Judean exiles by the River Kebar where Ezekiel lived. Its site has never been found. Modern Tel Aviv takes its name from it.",
+  "claims": [
+    {
+      "text": "Ezekiel came to the exiles at Tel-abib by the River Kebar and sat among them for seven days, overwhelmed.",
+      "certainty": "scripture",
+      "refs": ["Ezek 3:15"]
+    },
+    {
+      "text": "It was an unidentified mound on the Kebar canal, near Nippur in what is now Iraq.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-chebar"]
+    },
+    {
+      "text": "The city of Tel Aviv, founded in 1909, took its name from Nahum Sokolow's Hebrew title for Herzl's novel Altneuland, which he borrowed from this verse.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-tel-aviv"]
+    }
+  ],
+  "tags": {
+    "passages": ["Ezek 3:15"],
+    "people": ["ezekiel"],
+    "places": ["chebar", "babylon"]
+  },
+  "location": {
+    "lat": 32.126111,
+    "lon": 45.230833,
+    "confidence": "uncertain",
+    "sources": ["openbible-geocoding"]
+  },
+  "status": "draft"
+}

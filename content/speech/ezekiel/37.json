@@ -1,0 +1,136 @@
+{
+  "book": "ezekiel",
+  "chapter": 37,
+  "quotes": [
+    {
+      "id": "q1",
+      "from": [3, 18],
+      "to": [3, 61],
+      "text": "“Son of man, can these bones come to life?”",
+      "checked": true,
+      "who": "lord"
+    },
+    {
+      "id": "q2",
+      "from": [3, 62],
+      "to": [3, 75],
+      "text": "“O Lord GOD,”",
+      "checked": true,
+      "who": "ezekiel"
+    },
+    {
+      "id": "q3",
+      "from": [3, 87],
+      "to": [3, 103],
+      "text": "“only You know.”",
+      "checked": true,
+      "who": "ezekiel"
+    },
+    {
+      "id": "q4",
+      "from": [4, 19],
+      "to": [6, 183],
+      "text": "“Prophesy concerning these bones and tell them, ‘Dry bones, hear the word of the LORD! This is what the Lord GOD says to these bones: I will cause breath to enter you, and you will come to life. I will attach tendons to you and make flesh grow upon you and cover you with skin. I will put breath within you so that you will come to life. Then you will know that I am the LORD.’”",
+      "checked": true,
+      "who": "lord"
+    },
+    {
+      "id": "q5",
+      "from": [4, 67],
+      "to": [6, 182],
+      "text": "‘Dry bones, hear the word of the LORD! This is what the Lord GOD says to these bones: I will cause breath to enter you, and you will come to life. I will attach tendons to you and make flesh grow upon you and cover you with skin. I will put breath within you so that you will come to life. Then you will know that I am the LORD.’",
+      "checked": true,
+      "within": "q4",
+      "who": "lord"
+    },
+    {
+      "id": "q6",
+      "from": [9, 20],
+      "to": [9, 213],
+      "text": "“Prophesy to the breath; prophesy, son of man, and tell the breath that this is what the Lord GOD says: Come from the four winds, O breath, and breathe into these slain, so that they may live!”",
+      "checked": true,
+      "who": "lord"
+    },
+    {
+      "id": "q7",
+      "from": [11, 20],
+      "to": [14, 175],
+      "text": "“Son of man, these bones are the whole house of Israel. Look, they are saying, ‘Our bones are dried up, and our hope has perished; we are cut off.’ Therefore prophesy and tell them that this is what the Lord GOD says: ‘O My people, I will open your graves and bring you up from them, and I will bring you back to the land of Israel. Then you, My people, will know that I am the LORD, when I open your graves and bring you up from them. I will put My Spirit in you and you will live, and I will settle you in your own land. Then you will know that I, the LORD, have spoken, and I will do it, declares the LORD.’”",
+      "checked": true,
+      "who": "lord"
+    },
+    {
+      "id": "q8",
+      "from": [11, 99],
+      "to": [11, 167],
+      "text": "‘Our bones are dried up, and our hope has perished; we are cut off.’",
+      "checked": true,
+      "within": "q7",
+      "label": "the house of Israel"
+    },
+    {
+      "id": "q9",
+      "from": [12, 70],
+      "to": [14, 174],
+      "text": "‘O My people, I will open your graves and bring you up from them, and I will bring you back to the land of Israel. Then you, My people, will know that I am the LORD, when I open your graves and bring you up from them. I will put My Spirit in you and you will live, and I will settle you in your own land. Then you will know that I, the LORD, have spoken, and I will do it, declares the LORD.’",
+      "checked": true,
+      "within": "q7",
+      "who": "lord"
+    },
+    {
+      "id": "q10",
+      "from": [16, 0],
+      "to": [28, 102],
+      "text": "“And you, son of man, take a single stick and write on it: ‘Belonging to Judah and to the Israelites associated with him.’ Then take another stick and write on it: ‘Belonging to Joseph—the stick of Ephraim—and to all the house of Israel associated with him.’ Then join them together into one stick, so that they become one in your hand. When your people ask you, ‘Won’t you explain to us what you mean by these?’ you are to tell them that this is what the Lord GOD says: ‘I will take the stick of Joseph, which is in the hand of Ephraim, and the tribes of Israel associated with him, and I will put them together with the stick of Judah. I will make them into a single stick, and they will become one in My hand.’ When the sticks on which you write are in your hand and in full view of the people, you are to tell them that this is what the Lord GOD says: ‘I will take the Israelites out of the nations to which they have gone, and I will gather them from all around and bring them into their own land. I will make them one nation in the land, on the mountains of Israel, and one king will rule over all of them. Then they will no longer be two nations and will never again be divided into two kingdoms. They will no longer defile themselves with their idols or detestable images, or with any of their transgressions. I will save them from all their apostasies by which they sinned, and I will cleanse them. Then they will be My people, and I will be their God. My servant David will be king over them, and there will be one shepherd for all of them. They will follow My ordinances and keep and observe My statutes. They will live in the land that I gave to My servant Jacob, where your fathers lived. They will live there forever with their children and grandchildren, and My servant David will be their prince forever. And I will make a covenant of peace with them; it will be an everlasting covenant. I will establish them and multiply them, and I will set My sanctuary among them forever. My dwelling place will be with them; I will be their God, and they will be My people. Then the nations will know that I the LORD sanctify Israel, when My sanctuary is among them forever.’”",
+      "checked": true,
+      "who": "lord"
+    },
+    {
+      "id": "q11",
+      "from": [16, 59],
+      "to": [16, 122],
+      "text": "‘Belonging to Judah and to the Israelites associated with him.’",
+      "checked": true,
+      "within": "q10",
+      "label": "written on the stick",
+      "note": "Words Ezekiel writes on the first stick at God's command."
+    },
+    {
+      "id": "q12",
+      "from": [16, 164],
+      "to": [16, 258],
+      "text": "‘Belonging to Joseph—the stick of Ephraim—and to all the house of Israel associated with him.’",
+      "checked": true,
+      "within": "q10",
+      "label": "written on the stick",
+      "note": "Words Ezekiel writes on the second stick at God's command."
+    },
+    {
+      "id": "q13",
+      "from": [18, 26],
+      "to": [18, 75],
+      "text": "‘Won’t you explain to us what you mean by these?’",
+      "checked": true,
+      "within": "q10",
+      "label": "the exiles"
+    },
+    {
+      "id": "q14",
+      "from": [19, 58],
+      "to": [19, 300],
+      "text": "‘I will take the stick of Joseph, which is in the hand of Ephraim, and the tribes of Israel associated with him, and I will put them together with the stick of Judah. I will make them into a single stick, and they will become one in My hand.’",
+      "checked": true,
+      "within": "q10",
+      "who": "lord"
+    },
+    {
+      "id": "q15",
+      "from": [21, 58],
+      "to": [28, 101],
+      "text": "‘I will take the Israelites out of the nations to which they have gone, and I will gather them from all around and bring them into their own land. I will make them one nation in the land, on the mountains of Israel, and one king will rule over all of them. Then they will no longer be two nations and will never again be divided into two kingdoms. They will no longer defile themselves with their idols or detestable images, or with any of their transgressions. I will save them from all their apostasies by which they sinned, and I will cleanse them. Then they will be My people, and I will be their God. My servant David will be king over them, and there will be one shepherd for all of them. They will follow My ordinances and keep and observe My statutes. They will live in the land that I gave to My servant Jacob, where your fathers lived. They will live there forever with their children and grandchildren, and My servant David will be their prince forever. And I will make a covenant of peace with them; it will be an everlasting covenant. I will establish them and multiply them, and I will set My sanctuary among them forever. My dwelling place will be with them; I will be their God, and they will be My people. Then the nations will know that I the LORD sanctify Israel, when My sanctuary is among them forever.’",
+      "checked": true,
+      "within": "q10",
+      "who": "lord"
+    }
+  ]
+}

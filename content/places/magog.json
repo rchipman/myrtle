@@ -1,0 +1,67 @@
+{
+  "kind": "place",
+  "id": "magog",
+  "name": "Magog",
+  "say": {
+    "respell": "MAY-gog"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "מָגוֹג",
+    "translit": "Magog"
+  },
+  "aliases": [],
+  "placeholder": "place-mountain",
+  "summary": "The land of Gog, chief prince of Meshech and Tubal, who comes from the far north against Israel in Ezekiel 38 and 39. Where it was, or whether it is a real place at all, is debated.",
+  "claims": [
+    {
+      "text": "Magog is named as a son of Japheth in the table of nations.",
+      "certainty": "scripture",
+      "refs": ["Gen 10:2"]
+    },
+    {
+      "text": "Ezekiel is told to set his face against Gog, of the land of Magog, the chief prince of Meshech and Tubal.",
+      "certainty": "scripture",
+      "refs": ["Ezek 38:2"]
+    },
+    {
+      "text": "Revelation names Gog and Magog as the nations gathered for battle at the end of the thousand years.",
+      "certainty": "scripture",
+      "refs": ["Rev 20:7-8"]
+    },
+    {
+      "text": "Readers disagree on what Magog stands for.",
+      "certainty": "debated",
+      "sources": ["wikipedia-gog-and-magog"],
+      "positions": [
+        {
+          "label": "A real land in Anatolia",
+          "text": "Many link it to the Assyrian name for the land of Gyges, that is, Lydia in what is now Turkey, near Meshech and Tubal.",
+          "sources": ["wikipedia-gog-and-magog"]
+        },
+        {
+          "label": "A symbol of the enemy",
+          "text": "Daniel Block and others read these far-off, warlike peoples as symbols of the archetypal enemy rising against God and his people.",
+          "sources": ["wikipedia-gog-and-magog"]
+        },
+        {
+          "label": "A code name",
+          "text": "A minority view takes Magog as a cipher for Babylon.",
+          "sources": ["wikipedia-gog-and-magog"]
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "passages": ["Gen 10:2", "Ezek 38:1-6", "Ezek 39:1-6", "Rev 20:7-9"],
+    "people": [],
+    "places": []
+  },
+  "location": {
+    "lat": 38.488333,
+    "lon": 28.040278,
+    "confidence": "uncertain",
+    "sources": ["openbible-geocoding", "wikipedia-gog-and-magog"]
+  },
+  "status": "draft"
+}

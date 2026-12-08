@@ -1,0 +1,79 @@
+{
+  "book": "ezekiel",
+  "chapter": 9,
+  "quotes": [
+    {
+      "id": "q1",
+      "from": [1, 51],
+      "to": [1, 134],
+      "text": "“Draw near, O executioners of the city, each with a weapon of destruction in hand.”",
+      "checked": true,
+      "who": "lord"
+    },
+    {
+      "id": "q2",
+      "from": [4, 0],
+      "to": [4, 38],
+      "text": "“Go throughout the city of Jerusalem,”",
+      "checked": true,
+      "who": "lord"
+    },
+    {
+      "id": "q3",
+      "from": [4, 54],
+      "to": [4, 162],
+      "text": "“and put a mark on the foreheads of the men sighing and groaning over all the abominations committed there.”",
+      "checked": true,
+      "who": "lord"
+    },
+    {
+      "id": "q4",
+      "from": [5, 42],
+      "to": [6, 145],
+      "text": "“Follow him through the city and start killing; do not show pity or spare anyone! Slaughter the old men, the young men and maidens, the women and children; but do not go near anyone who has the mark. Now begin at My sanctuary.”",
+      "checked": true,
+      "who": "lord"
+    },
+    {
+      "id": "q5",
+      "from": [7, 19],
+      "to": [7, 84],
+      "text": "“Defile the temple and fill the courts with the slain. Go forth!”",
+      "checked": true,
+      "who": "lord"
+    },
+    {
+      "id": "q6",
+      "from": [8, 78],
+      "to": [8, 183],
+      "text": "“Oh, Lord GOD, when You pour out Your wrath on Jerusalem, will You destroy the entire remnant of Israel?”",
+      "checked": true,
+      "who": "ezekiel"
+    },
+    {
+      "id": "q7",
+      "from": [9, 12],
+      "to": [10, 125],
+      "text": "“The iniquity of the house of Israel and Judah is exceedingly great. The land is full of bloodshed, and the city is full of perversity. For they say, ‘The LORD has forsaken the land; the LORD does not see.’ But as for Me, I will not look on them with pity, nor will I spare them. I will bring their deeds down upon their own heads.”",
+      "checked": true,
+      "who": "lord"
+    },
+    {
+      "id": "q8",
+      "from": [9, 162],
+      "to": [9, 218],
+      "text": "‘The LORD has forsaken the land; the LORD does not see.’",
+      "checked": true,
+      "within": "q7",
+      "label": "the people of Israel and Judah"
+    },
+    {
+      "id": "q9",
+      "from": [11, 78],
+      "to": [11, 109],
+      "text": "“I have done as You commanded.”",
+      "checked": true,
+      "label": "the man in linen"
+    }
+  ]
+}

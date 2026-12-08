@@ -1,0 +1,42 @@
+{
+  "id": "ezekiel-chapter-48",
+  "book": "ezekiel",
+  "chapter": 48,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Which tribe's portion was at the northern frontier?",
+      "choices": ["Judah", "Dan", "Gad", "Benjamin"],
+      "answer": 1,
+      "explanation": "At the northern frontier, Dan will have one portion",
+      "ref": "Ezek 48:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "After whom would the gates of the city be named?",
+      "choices": [
+        "The tribes of Israel",
+        "The kings of Judah",
+        "The prophets",
+        "The twelve months"
+      ],
+      "answer": 0,
+      "explanation": "the gates of the city will be named after the tribes of Israel",
+      "ref": "Ezek 48:31"
+    },
+    {
+      "id": "q3",
+      "prompt": "What would be the name of the city from that day on?",
+      "choices": [
+        "CITY OF PEACE",
+        "NEW JERUSALEM",
+        "HOUSE OF BREAD",
+        "THE LORD IS THERE"
+      ],
+      "answer": 3,
+      "explanation": "from that day on the name of the city will be: THE LORD IS THERE.",
+      "ref": "Ezek 48:35"
+    }
+  ],
+  "status": "draft"
+}

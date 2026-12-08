@@ -1,0 +1,47 @@
+{
+  "id": "ezekiel-chapter-12",
+  "book": "ezekiel",
+  "chapter": 12,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "How did Ezekiel carry his belongings out for exile?",
+      "choices": [
+        "On a donkey",
+        "Through a hole he dug in the wall",
+        "Through the city gate at noon",
+        "By boat on the river"
+      ],
+      "answer": 1,
+      "explanation": "in the evening I dug through the wall by hand",
+      "ref": "Ezek 12:7"
+    },
+    {
+      "id": "q2",
+      "prompt": "Why would the prince cover his face as he went out?",
+      "choices": [
+        "To hide his shame",
+        "So he could not see the land",
+        "To keep out the dust",
+        "So no one would know him"
+      ],
+      "answer": 1,
+      "explanation": "He will cover his face so he cannot see the land.",
+      "ref": "Ezek 12:12"
+    },
+    {
+      "id": "q3",
+      "prompt": "What proverb did people say in the land of Israel?",
+      "choices": [
+        "“The days go by, and every vision fails”",
+        "“Like mother, like daughter”",
+        "“The city is the cooking pot”",
+        "“The LORD does not see us”"
+      ],
+      "answer": 0,
+      "explanation": "The days go by, and every vision fails",
+      "ref": "Ezek 12:22"
+    }
+  ],
+  "status": "draft"
+}

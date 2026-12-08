@@ -1,0 +1,42 @@
+{
+  "id": "ezekiel-chapter-40",
+  "book": "ezekiel",
+  "chapter": 40,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What did the man whose appearance was like bronze hold in his hand?",
+      "choices": [
+        "A sword and a shield",
+        "A linen cord and a measuring rod",
+        "A scroll and a pen",
+        "A lamp and a key"
+      ],
+      "answer": 1,
+      "explanation": "He was standing in the gateway with a linen cord and a measuring rod in his hand.",
+      "ref": "Ezek 40:3"
+    },
+    {
+      "id": "q2",
+      "prompt": "What did the man tell Ezekiel to do with everything he saw?",
+      "choices": [
+        "Report it to the house of Israel",
+        "Keep it secret",
+        "Write it on the temple wall",
+        "Tell it to the king of Babylon"
+      ],
+      "answer": 0,
+      "explanation": "Report to the house of Israel everything you see.",
+      "ref": "Ezek 40:4"
+    },
+    {
+      "id": "q3",
+      "prompt": "What decorated the side pillars of the gates?",
+      "choices": ["Lions", "Pomegranates", "Eagles", "Palm trees"],
+      "answer": 3,
+      "explanation": "Each side pillar was decorated with palm trees.",
+      "ref": "Ezek 40:16"
+    }
+  ],
+  "status": "draft"
+}

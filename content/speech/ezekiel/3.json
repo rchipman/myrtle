@@ -1,0 +1,123 @@
+{
+  "book": "ezekiel",
+  "chapter": 3,
+  "quotes": [
+    {
+      "id": "q1",
+      "from": [1, 0],
+      "to": [1, 13],
+      "text": "“Son of man,”",
+      "checked": true,
+      "who": "lord"
+    },
+    {
+      "id": "q2",
+      "from": [1, 29],
+      "to": [1, 113],
+      "text": "“eat what you find here. Eat this scroll, then go and speak to the house of Israel.”",
+      "checked": true,
+      "who": "lord"
+    },
+    {
+      "id": "q3",
+      "from": [3, 0],
+      "to": [3, 13],
+      "text": "“Son of man,”",
+      "checked": true,
+      "who": "lord"
+    },
+    {
+      "id": "q4",
+      "from": [3, 29],
+      "to": [3, 90],
+      "text": "“eat and fill your stomach with this scroll I am giving you.”",
+      "checked": true,
+      "who": "lord"
+    },
+    {
+      "id": "q5",
+      "from": [4, 20],
+      "to": [9, 158],
+      "text": "“Son of man, go now to the house of Israel and speak My words to them. For you are not being sent to a people of unfamiliar speech or difficult language, but to the house of Israel— not to the many peoples of unfamiliar speech and difficult language whose words you cannot understand. Surely if I had sent you to them, they would have listened to you. But the house of Israel will be unwilling to listen to you, since they are unwilling to listen to Me. For the whole house of Israel is hard-headed and hard-hearted. Behold, I will make your face as hard as their faces, and your forehead as hard as their foreheads. I will make your forehead like a diamond, harder than flint. Do not be afraid of them or dismayed at their presence, even though they are a rebellious house.”",
+      "checked": true,
+      "who": "lord"
+    },
+    {
+      "id": "q6",
+      "from": [10, 0],
+      "to": [10, 13],
+      "text": "“Son of man,”",
+      "checked": true,
+      "who": "lord"
+    },
+    {
+      "id": "q7",
+      "from": [10, 24],
+      "to": [11, 135],
+      "text": "“listen carefully to all the words I speak to you, and take them to heart. Go to your people, the exiles; speak to them and tell them, ‘This is what the Lord GOD says,’ whether they listen or refuse to listen.”",
+      "checked": true,
+      "who": "lord"
+    },
+    {
+      "id": "q8",
+      "from": [11, 60],
+      "to": [11, 93],
+      "text": "‘This is what the Lord GOD says,’",
+      "checked": true,
+      "within": "q7",
+      "who": "lord"
+    },
+    {
+      "id": "q9",
+      "from": [12, 76],
+      "to": [12, 133],
+      "text": "“Blessed be the glory of the LORD in His dwelling place!”",
+      "checked": true,
+      "label": "the living creatures",
+      "note": "Ezekiel hears the praise as the rumble of the creatures' wings and wheels (3:13). No speaker is named, so it stays a label and not gold."
+    },
+    {
+      "id": "q10",
+      "from": [17, 0],
+      "to": [21, 153],
+      "text": "“Son of man, I have made you a watchman for the house of Israel. Whenever you hear a word from My mouth, give them a warning from Me. If I say to the wicked man, ‘You will surely die,’ but you do not warn him or speak out to warn him from his wicked way to save his life, that wicked man will die in his iniquity, and I will hold you responsible for his blood. But if you warn a wicked man and he does not turn from his wickedness and his wicked way, he will die in his iniquity, but you will have saved yourself. Now if a righteous man turns from his righteousness and commits iniquity, and I put a stumbling block before him, he will die. If you did not warn him, he will die in his sin, and the righteous acts he did will not be remembered. And I will hold you responsible for his blood. But if you warn the righteous man not to sin, and he does not sin, he will indeed live because he heeded your warning, and you will have saved yourself.”",
+      "checked": true,
+      "who": "lord"
+    },
+    {
+      "id": "q11",
+      "from": [18, 28],
+      "to": [18, 50],
+      "text": "‘You will surely die,’",
+      "checked": true,
+      "within": "q10",
+      "who": "lord"
+    },
+    {
+      "id": "q12",
+      "from": [22, 63],
+      "to": [22, 126],
+      "text": "“Get up, go out to the plain, and there I will speak with you.”",
+      "checked": true,
+      "who": "lord"
+    },
+    {
+      "id": "q13",
+      "from": [24, 77],
+      "to": [27, 213],
+      "text": "“Go, shut yourself inside your house. And you, son of man, they will tie with ropes, and you will be bound so that you cannot go out among the people. I will make your tongue stick to the roof of your mouth, and you will be silent and unable to rebuke them, though they are a rebellious house. But when I speak with you, I will open your mouth, and you are to tell them, ‘This is what the Lord GOD says.’ Whoever listens, let him listen; and whoever refuses, let him refuse, for they are a rebellious house.",
+      "checked": true,
+      "open": true,
+      "who": "lord"
+    },
+    {
+      "id": "q14",
+      "from": [27, 77],
+      "to": [27, 110],
+      "text": "‘This is what the Lord GOD says.’",
+      "checked": true,
+      "within": "q13",
+      "who": "lord"
+    }
+  ]
+}

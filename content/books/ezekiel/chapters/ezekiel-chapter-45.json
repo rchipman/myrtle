@@ -1,0 +1,42 @@
+{
+  "id": "ezekiel-chapter-45",
+  "book": "ezekiel",
+  "chapter": 45,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "How large was the section for the sanctuary?",
+      "choices": [
+        "100 cubits square",
+        "5,000 cubits square",
+        "500 cubits square",
+        "25,000 cubits square"
+      ],
+      "answer": 2,
+      "explanation": "a section for the sanctuary 500 cubits square",
+      "ref": "Ezek 45:2"
+    },
+    {
+      "id": "q2",
+      "prompt": "What did God tell the princes of Israel to stop doing?",
+      "choices": [
+        "Building palaces",
+        "Dispossessing his people",
+        "Marrying foreign wives",
+        "Going to war"
+      ],
+      "answer": 1,
+      "explanation": "Stop dispossessing My people",
+      "ref": "Ezek 45:9"
+    },
+    {
+      "id": "q3",
+      "prompt": "How many gerahs would make a shekel?",
+      "choices": ["Twenty", "Ten", "Twelve", "Sixty"],
+      "answer": 0,
+      "explanation": "The shekel will consist of twenty gerahs.",
+      "ref": "Ezek 45:12"
+    }
+  ],
+  "status": "draft"
+}

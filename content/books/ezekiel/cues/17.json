@@ -1,0 +1,75 @@
+{
+  "cues": [
+    {
+      "at": "2",
+      "to": "word:parable"
+    },
+    {
+      "at": "3-10",
+      "to": "thing",
+      "title": "Two eagles",
+      "text": "The first eagle is Nebuchadnezzar of Babylon and the second is the king of Egypt. The vine between them is Judah under Zedekiah, bending toward Egypt for help."
+    },
+    {
+      "at": "11-21",
+      "to": "name:zedekiah"
+    },
+    {
+      "at": "22-24",
+      "to": "god"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-10",
+      "title": "Two eagles and a vine",
+      "notes": [
+        {
+          "at": "3",
+          "text": "Cedars of Lebanon were the finest timber of the ancient world. Kings from Egypt to Babylon had them cut for palaces and temples."
+        },
+        {
+          "at": "4",
+          "text": "The land of merchants is Babylonia, famous for its trade. In 16:29 the same name is given to Chaldea."
+        },
+        {
+          "at": "10",
+          "text": "The east wind is the hot, dry wind off the desert, the sirocco, which can wither crops in a day."
+        }
+      ]
+    },
+    {
+      "at": "11-21",
+      "title": "The riddle explained",
+      "cast": ["nebuchadnezzar", "jehoiachin", "zedekiah"],
+      "notes": [
+        {
+          "at": "13",
+          "text": "Zedekiah swore loyalty to Nebuchadnezzar in God's name (2 Chronicles 36:13). So God calls the broken oath his own (17:19)."
+        },
+        {
+          "at": "15",
+          "text": "A letter found at Lachish, written about this time, says a Judean commander went down to Egypt, perhaps on just such a mission."
+        },
+        {
+          "at": "18",
+          "text": "He gave his hand in pledge: a handclasp sealed an oath, as it still does."
+        }
+      ]
+    },
+    {
+      "at": "22-24",
+      "title": "A sprig on a high mountain",
+      "notes": [
+        {
+          "at": "22",
+          "text": "The tender sprig is often read as a coming king from David's line. Both Jewish and Christian readers have taken it as a hope for the Messiah."
+        },
+        {
+          "at": "23",
+          "text": "Jesus' parable of the mustard seed ends with birds nesting in its shade (Mark 4:32), and many readers trace the picture to this verse."
+        }
+      ]
+    }
+  ]
+}
