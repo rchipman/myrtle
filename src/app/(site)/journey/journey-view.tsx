@@ -57,7 +57,7 @@ import {
   type ImportResult,
   type MarkRecord,
 } from "@/lib/progress/model";
-import { MyMarks } from "@/components/bible/my-marks";
+import { AllMarks } from "@/components/progress/all-marks";
 import {
   awardProgress,
   questionKey,
@@ -184,8 +184,8 @@ export function JourneyView({
           <Books j={j} />
         </div>
       ) : section === "marks" ? (
-        <div className="mt-8 max-w-2xl">
-          <AllMarks j={j} />
+        <div className="mt-8 max-w-3xl">
+          <AllMarks progress={j.progress} />
         </div>
       ) : section === "settings" ? (
         <div className="mt-8 max-w-2xl space-y-14">
@@ -1426,35 +1426,6 @@ function marksDetail(marks: MarkRecord[]) {
   ]
     .filter(Boolean)
     .join(" · ");
-}
-
-/**
- * Every verse the reader has kept, book by book in Bible order (Rob,
- * 2026-12-07: "my journey doesn't show notes, highlights or bookmarks").
- * Each row goes to its chapter and opens the verse there.
- */
-function AllMarks({ j }: { j: Journey }) {
-  const marks = liveMarks(j.progress);
-  if (!marks.length)
-    return (
-      <p className="font-ui text-ink-muted">
-        Nothing kept yet. While you read, tap a verse to highlight it, add a
-        note or save it, and it will be here.
-      </p>
-    );
-  const books = new Set(marks.map((m) => m.book));
-  return (
-    <div className="space-y-10">
-      {BOOKS.filter((b) => books.has(bookSlug(b))).map((b) => (
-        <MyMarks
-          key={b.osis}
-          book={bookSlug(b)}
-          osis={b.osis}
-          heading={b.name}
-        />
-      ))}
-    </div>
-  );
 }
 
 /* ---------- bookmarks ---------- */

@@ -463,3 +463,4 @@ Rob asked for bold to reinforce key points, and for the words of God and Jesus t
 - 2026-12-07: The Books fan on the hub wears each book's cover plate in miniature (the flower between gilt rules, the book's name), as on the closed book (Rob).
 - 2026-12-07: My Journey gets a Notes and highlights page (/journey/marks) and a hub row: every kept verse, book by book in Bible order, each going to its chapter (Rob).
 - 2026-12-07: The road row's current station sits on top of its neighbours so its whole ring shows; half hidden, it read as a stray darker border (Rob).
+- 2026-12-07: Notes and highlights page shows each kept verse as a card with its words (in the highlight's colour), its note, and its date. You can filter by kind and sort in Bible order or newest first. The verse text comes from a small /api/verses/[tr]/[book]/[chapter] route, because marks live in the browser.
