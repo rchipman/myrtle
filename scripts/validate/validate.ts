@@ -274,7 +274,11 @@ export function validate(
   }
 
   // ---- opened-book pictures: the book exists, every image exists, no image twice
-  const bookIds = new Set(content.books.map((b) => b.id));
+  // Any of the 66 books, so a cover can be chosen before its book is written.
+  const bookIds = new Set([
+    ...content.books.map((b) => b.id),
+    ...BOOKS.map(bookSlug),
+  ]);
   const bookSrcs = new Map<string, string>();
   for (const a of content.bookArt) {
     if (!bookIds.has(a.book)) err(a.file, a.book, `unknown book "${a.book}"`);
