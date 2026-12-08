@@ -1,0 +1,117 @@
+{
+  "cues": [
+    {
+      "at": "1-10",
+      "to": "name:zacchaeus"
+    },
+    {
+      "at": "11-27",
+      "to": "thing",
+      "title": "A mina",
+      "text": "A mina was most likely a silver coin worth a hundred drachmas, about a hundred days’ wages. Each servant gets one, a real sum to trade with."
+    },
+    {
+      "at": "28-40",
+      "to": "name:mount-of-olives"
+    },
+    {
+      "at": "41-44",
+      "to": "name:jerusalem"
+    },
+    {
+      "at": "45-48",
+      "to": "thing",
+      "title": "A den of robbers",
+      "text": "Jesus joins two prophets. Isaiah 56:7 calls the temple a house of prayer, and Jeremiah 7:11 warns that it has become a den of robbers."
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-10",
+      "title": "Zacchaeus up a tree",
+      "place": "jericho",
+      "cast": ["jesus"],
+      "notes": [
+        {
+          "at": "2",
+          "text": "Zacchaeus is a “chief tax collector,” a title found nowhere else in the Bible."
+        },
+        {
+          "at": "8",
+          "text": "Fourfold is what the law asked from a man who stole a sheep (Exodus 22:1). For other cheating it asked the sum plus a fifth (Leviticus 6:5)."
+        },
+        {
+          "at": "10",
+          "text": "The words echo Ezekiel 34:16, where God promises to be the shepherd who will “seek the lost.”"
+        }
+      ]
+    },
+    {
+      "at": "11-27",
+      "title": "Ten servants and ten minas",
+      "cast": ["jesus"],
+      "notes": [
+        {
+          "at": "11",
+          "text": "Luke tells why Jesus told this story: the crowd expected the kingdom to come at once, as soon as he reached Jerusalem."
+        },
+        {
+          "at": "14",
+          "text": "This story has two threads: servants who are tested, and citizens who refuse their king. Matthew’s parable of the talents has only the first (Matthew 25:14-30)."
+        }
+      ]
+    },
+    {
+      "at": "28-40",
+      "title": "The king rides down the Mount of Olives",
+      "place": "mount-of-olives",
+      "cast": ["jesus"],
+      "notes": [
+        {
+          "at": "30",
+          "text": "Zechariah 9:9 pictures Jerusalem’s king coming humbly on a colt. Luke does not quote it, but many readers hear it here."
+        },
+        {
+          "at": "36",
+          "text": "When Jehu was proclaimed king, the soldiers spread their cloaks under him (2 Kings 9:13)."
+        },
+        {
+          "at": "38",
+          "text": "Only Luke has “Peace in heaven and glory in the highest.” It answers the angels’ song at Jesus’ birth in 2:14."
+        }
+      ]
+    },
+    {
+      "at": "41-44",
+      "title": "Tears over the city",
+      "place": "jerusalem",
+      "cast": ["jesus"],
+      "notes": [
+        {
+          "at": "41",
+          "text": "Jesus weeps here, on the way into the city. The crowd is singing at the same moment."
+        },
+        {
+          "at": "44",
+          "text": "The words picture a siege: a barricade, a city hemmed in, walls thrown down stone by stone."
+        }
+      ]
+    },
+    {
+      "at": "45-48",
+      "title": "Back in the temple",
+      "place": "jerusalem",
+      "cast": ["jesus"],
+      "notes": [
+        {
+          "at": "46",
+          "text": "Isaiah’s line goes on: “for all the nations.” Mark keeps those words (Mark 11:17); Luke, like Matthew, stops before them."
+        },
+        {
+          "at": "48",
+          "text": "The leaders want him dead but cannot act. The people hanging on his words protect him, for now."
+        }
+      ]
+    }
+  ]
+}

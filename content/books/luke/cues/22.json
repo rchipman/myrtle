@@ -1,0 +1,183 @@
+{
+  "cues": [
+    {
+      "at": "1-6",
+      "to": "name:judas"
+    },
+    {
+      "at": "7-13",
+      "to": "word:unleavened-bread"
+    },
+    {
+      "at": "14-23",
+      "to": "thing",
+      "title": "The new covenant",
+      "text": "Jeremiah promised that God would make “a new covenant” with Israel and write his law on their hearts (Jeremiah 31:31-33). Jesus names his cup by those words."
+    },
+    {
+      "at": "24-38",
+      "to": "name:peter"
+    },
+    {
+      "at": "39-46",
+      "to": "name:mount-of-olives"
+    },
+    {
+      "at": "47-53",
+      "to": "word:high-priest"
+    },
+    {
+      "at": "54-62",
+      "to": "name:peter"
+    },
+    {
+      "at": "63-71",
+      "to": "word:son-of-man"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-6",
+      "title": "Satan enters Judas",
+      "cast": ["jesus"],
+      "notes": [
+        {
+          "at": "3",
+          "text": "Luke last spoke of Satan when the devil left Jesus “until an opportune time” (Luke 4:13). Here he returns."
+        },
+        {
+          "at": "6",
+          "text": "The leaders need Jesus taken away from the crowds who protect him, as 19:48 and 20:19 showed."
+        }
+      ]
+    },
+    {
+      "at": "7-13",
+      "title": "Preparing the Passover",
+      "place": "jerusalem",
+      "cast": ["jesus"],
+      "notes": [
+        {
+          "at": "7",
+          "text": "The feast is set out in Exodus 12. The lamb was killed at twilight and eaten that night with unleavened bread (Exodus 12:6-8)."
+        },
+        {
+          "at": "12",
+          "text": "As with the colt in 19:32, the disciples find everything “just as Jesus had told them.”"
+        }
+      ]
+    },
+    {
+      "at": "14-23",
+      "title": "The last supper",
+      "place": "jerusalem",
+      "cast": ["jesus"],
+      "notes": [
+        {
+          "at": "17",
+          "text": "Luke alone has two cups, one before the bread and one after supper. Some old copies leave out verse 20 and keep only the first."
+        },
+        {
+          "at": "19",
+          "text": "Paul hands on almost the same words in 1 Corinthians 11:24-25, including “do this in remembrance of Me.”"
+        },
+        {
+          "at": "21",
+          "text": "The betrayer is at the table and shares the meal. Luke does not say who until the arrest."
+        }
+      ]
+    },
+    {
+      "at": "24-38",
+      "title": "Last words at the table",
+      "place": "jerusalem",
+      "cast": ["jesus"],
+      "notes": [
+        {
+          "at": "25",
+          "text": "Rulers liked to be called benefactors, givers of good gifts. Jesus says his followers lead by serving instead."
+        },
+        {
+          "at": "31",
+          "text": "Satan has asked for “all of you,” but Jesus has prayed for Simon, who is then to strengthen the rest."
+        },
+        {
+          "at": "37",
+          "text": "The quotation is Isaiah 53:12, from the song of the servant who suffers for others. Soon Jesus is crucified between two criminals."
+        }
+      ]
+    },
+    {
+      "at": "39-46",
+      "title": "Praying on the Mount of Olives",
+      "place": "mount-of-olives",
+      "cast": ["jesus"],
+      "notes": [
+        {
+          "at": "39",
+          "text": "Luke says Jesus went “as usual,” which is how Judas knew where to find him."
+        },
+        {
+          "at": "42",
+          "text": "In the Prophets the “cup” is often the cup of God’s anger that the guilty must drink (Isaiah 51:17)."
+        },
+        {
+          "at": "44",
+          "text": "Some old copies do not have verses 43 and 44. Luke says the sweat was “like” drops of blood."
+        }
+      ]
+    },
+    {
+      "at": "47-53",
+      "title": "Betrayed with a kiss",
+      "place": "mount-of-olives",
+      "cast": ["jesus"],
+      "notes": [
+        {
+          "at": "47",
+          "text": "In Luke, Jesus names what Judas is doing before the kiss lands."
+        },
+        {
+          "at": "50",
+          "text": "John names the man who struck: Simon Peter. He also names the servant: Malchus (John 18:10)."
+        },
+        {
+          "at": "51",
+          "text": "Only Luke tells that Jesus healed the ear. It is his last healing."
+        }
+      ]
+    },
+    {
+      "at": "54-62",
+      "title": "Peter by the fire",
+      "place": "jerusalem",
+      "cast": ["jesus"],
+      "notes": [
+        {
+          "at": "59",
+          "text": "Matthew says Peter’s accent gave him away (Matthew 26:73)."
+        },
+        {
+          "at": "61",
+          "text": "Only Luke says that the Lord turned and looked at Peter."
+        }
+      ]
+    },
+    {
+      "at": "63-71",
+      "title": "Mocked and questioned",
+      "place": "jerusalem",
+      "cast": ["jesus"],
+      "notes": [
+        {
+          "at": "64",
+          "text": "They blindfold him and tell him to prophesy, while his own prophecy about Peter has just come true in the courtyard."
+        },
+        {
+          "at": "69",
+          "text": "Jesus joins two passages: the Son of Man of Daniel 7:13 and the one seated at God’s right hand in Psalm 110:1."
+        }
+      ]
+    }
+  ]
+}

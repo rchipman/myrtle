@@ -1,0 +1,115 @@
+{
+  "cues": [
+    {
+      "at": "1-8",
+      "to": "word:baptism"
+    },
+    {
+      "at": "9-18",
+      "to": "thing",
+      "title": "The vineyard",
+      "text": "Isaiah sang of a vineyard that gave only bad grapes and said, “The vineyard of the LORD of Hosts is the house of Israel” (Isaiah 5:7). Jesus’ listeners knew the picture."
+    },
+    {
+      "at": "19-26",
+      "to": "word:denarius"
+    },
+    {
+      "at": "27-40",
+      "to": "word:sadducee"
+    },
+    {
+      "at": "41-44",
+      "to": "name:david"
+    },
+    {
+      "at": "45-47",
+      "to": "word:scribe"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-8",
+      "title": "By what authority?",
+      "place": "jerusalem",
+      "cast": ["jesus"],
+      "notes": [
+        {
+          "at": "6",
+          "text": "The leaders fear being stoned by the people. They are trapped by their own question."
+        }
+      ]
+    },
+    {
+      "at": "9-18",
+      "title": "The tenants who killed the son",
+      "cast": ["jesus"],
+      "notes": [
+        {
+          "at": "13",
+          "text": "“My beloved son” is what the voice from heaven called Jesus at his baptism (Luke 3:22)."
+        },
+        {
+          "at": "17",
+          "text": "The line is Psalm 118:22. Jesus is the rejected stone, and the builders are the leaders listening."
+        },
+        {
+          "at": "18",
+          "text": "A stone that crushes recalls Daniel 2:34, where a stone not cut by human hands smashes a great statue."
+        }
+      ]
+    },
+    {
+      "at": "19-26",
+      "title": "Taxes to Caesar",
+      "cast": ["jesus"],
+      "notes": [
+        {
+          "at": "20",
+          "text": "The question is a trap either way. “Yes” angers the people; “no” could be reported to the governor."
+        },
+        {
+          "at": "24",
+          "text": "“Image” is the word used when God made people “in His own image” (Genesis 1:27). Many readers hear Jesus asking what bears God’s image."
+        }
+      ]
+    },
+    {
+      "at": "27-40",
+      "title": "Seven brothers and one widow",
+      "cast": ["jesus"],
+      "notes": [
+        {
+          "at": "28",
+          "text": "The law is Deuteronomy 25:5. The brother who married the widow kept his dead brother’s name alive."
+        },
+        {
+          "at": "37",
+          "text": "God spoke to Moses from the bush as the God of Abraham, Isaac and Jacob (Exodus 3:6), long after they had died. Jesus reads that as a sign that they live to God."
+        }
+      ]
+    },
+    {
+      "at": "41-44",
+      "title": "David’s son and David’s Lord",
+      "cast": ["jesus"],
+      "notes": [
+        {
+          "at": "42",
+          "text": "The psalm is Psalm 110:1. David calls the coming king “my Lord,” and a father did not call his own son lord."
+        }
+      ]
+    },
+    {
+      "at": "45-47",
+      "title": "Beware of the scribes",
+      "cast": ["jesus"],
+      "notes": [
+        {
+          "at": "47",
+          "text": "The warning about widows sets up the next scene, where a poor widow gives all she has."
+        }
+      ]
+    }
+  ]
+}

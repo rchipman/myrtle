@@ -1,0 +1,65 @@
+{
+  "cues": [
+    {
+      "at": "1-7",
+      "to": "word:tax-collector"
+    },
+    {
+      "at": "8-10",
+      "to": "thing",
+      "title": "Ten silver coins",
+      "text": "The coin is the drachma, a Greek silver coin worth about a day’s wage. One coin in ten was worth searching the whole house for."
+    },
+    {
+      "at": "11-32",
+      "to": "word:repentance"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-7",
+      "title": "The lost sheep",
+      "cast": ["jesus"],
+      "notes": [
+        {
+          "at": "2",
+          "text": "The complaint is that Jesus eats with such people. He answers with three stories of something lost and found."
+        },
+        {
+          "at": "4",
+          "text": "Ezekiel blamed Israel’s leaders, its shepherds, for never searching for the lost (Ezekiel 34:4). Here the shepherd leaves ninety-nine to find one."
+        }
+      ]
+    },
+    {
+      "at": "8-10",
+      "title": "The lost coin",
+      "cast": ["jesus"],
+      "notes": [
+        {
+          "at": "8",
+          "text": "The three stories grow closer to home: one sheep in a hundred, one coin in ten, then one son in two."
+        }
+      ]
+    },
+    {
+      "at": "11-32",
+      "title": "A father and two sons",
+      "cast": ["jesus"],
+      "notes": [
+        {
+          "at": "12",
+          "text": "The law gave the older son a double share (Deuteronomy 21:17). With two sons, the younger’s share was a third."
+        },
+        {
+          "at": "15",
+          "text": "Pigs were unclean under the law (Leviticus 11:7). Feeding them for a foreigner was as low as a Jewish son could fall."
+        },
+        {
+          "at": "22",
+          "text": "A ring and a robe were what Pharaoh gave Joseph when he raised him to power (Genesis 41:42). The son came hoping to be a hired hand."
+        }
+      ]
+    }
+  ]
+}

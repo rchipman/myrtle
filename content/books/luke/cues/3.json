@@ -1,0 +1,110 @@
+{
+  "cues": [
+    {
+      "at": "1-6",
+      "to": "thing",
+      "title": "Luke’s date",
+      "text": "Luke fixes the year by naming seven rulers, from the emperor down to the high priests. By the most common count, the fifteenth year of Tiberius fell in the late 20s AD."
+    },
+    {
+      "at": "7-14",
+      "to": "word:repentance"
+    },
+    {
+      "at": "15-20",
+      "to": "word:threshing-floor"
+    },
+    {
+      "at": "21-22",
+      "to": "word:baptism"
+    },
+    {
+      "at": "23-38",
+      "to": "thing",
+      "title": "Two family lines",
+      "text": "Matthew’s list runs forward from Abraham through Solomon. Luke’s runs backward through David’s son Nathan and does not stop until Adam. Christians have long explained the difference in several ways, and none is agreed."
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-6",
+      "title": "The word comes to John",
+      "place": "jordan",
+      "notes": [
+        {
+          "at": "1",
+          "text": "“Tetrarch” first meant the ruler of a quarter. When Herod the Great died, his kingdom was divided, and this Herod, his son Antipas, received Galilee."
+        },
+        {
+          "at": "2",
+          "text": "Luke says “the word of God came to John,” the way the Old Testament speaks of its prophets (Jeremiah 1:2; Hosea 1:1)."
+        },
+        {
+          "at": "4",
+          "text": "All four Gospels quote Isaiah 40:3 for John. Only Luke carries the quote on to the line “all humanity will see God’s salvation.”"
+        }
+      ]
+    },
+    {
+      "at": "7-14",
+      "title": "What should we do?",
+      "place": "jordan",
+      "cast": ["john"],
+      "notes": [
+        {
+          "at": "11",
+          "text": "A tunic was the garment worn under the cloak. A second one was a spare."
+        },
+        {
+          "at": "14",
+          "text": "John tells neither the tax collectors nor the soldiers to leave their work. He tells them to do it honestly."
+        }
+      ]
+    },
+    {
+      "at": "15-20",
+      "title": "One more powerful is coming",
+      "place": "jordan",
+      "notes": [
+        {
+          "at": "16",
+          "text": "Untying a master’s sandals was a task for the humblest slave in a house."
+        },
+        {
+          "at": "19",
+          "text": "Luke tells of John’s arrest early and out of order, to finish his story before turning to Jesus. Mark 6:17-29 tells how it ended."
+        }
+      ]
+    },
+    {
+      "at": "21-22",
+      "title": "Jesus is baptized",
+      "place": "jordan",
+      "notes": [
+        {
+          "at": "21",
+          "text": "Only Luke says Jesus was praying when heaven opened. He shows Jesus at prayer before most of the turning points in this Gospel."
+        }
+      ]
+    },
+    {
+      "at": "23-38",
+      "title": "The family line back to Adam",
+      "cast": ["jesus"],
+      "notes": [
+        {
+          "at": "23",
+          "text": "Thirty was the age when Joseph entered Pharaoh’s service and when David became king (Genesis 41:46; 2 Samuel 5:4)."
+        },
+        {
+          "at": "31",
+          "text": "From Abraham to David the names match Matthew 1:2-6. After David the two lists part, and meet again only at Shealtiel and Zerubbabel."
+        },
+        {
+          "at": "38",
+          "text": "Matthew begins with Abraham, the father of Israel. Luke ends with Adam, the father of everyone."
+        }
+      ]
+    }
+  ]
+}

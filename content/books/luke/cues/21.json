@@ -1,0 +1,121 @@
+{
+  "cues": [
+    {
+      "at": "1-4",
+      "to": "word:widows-copper-coins"
+    },
+    {
+      "at": "5-9",
+      "to": "thing",
+      "title": "The temple’s end",
+      "text": "Roman armies under Titus took Jerusalem in the year 70, about forty years after Jesus spoke, and destroyed the temple. Most scholars date Luke’s Gospel to about 80 to 90, after these events."
+    },
+    {
+      "at": "10-19",
+      "to": "word:disciple"
+    },
+    {
+      "at": "20-24",
+      "to": "name:jerusalem"
+    },
+    {
+      "at": "25-36",
+      "to": "word:son-of-man"
+    },
+    {
+      "at": "37-38",
+      "to": "name:mount-of-olives"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-4",
+      "title": "A poor widow’s gift",
+      "place": "jerusalem",
+      "cast": ["jesus"],
+      "notes": [
+        {
+          "at": "4",
+          "text": "The rich gave “out of their surplus.” Jesus measures a gift by what is left afterward, not by its size."
+        }
+      ]
+    },
+    {
+      "at": "5-9",
+      "title": "Not one stone on another",
+      "place": "jerusalem",
+      "cast": ["jesus"],
+      "notes": [
+        {
+          "at": "5",
+          "text": "Herod the Great had begun rebuilding and enlarging the temple some years before Jesus was born."
+        },
+        {
+          "at": "6",
+          "text": "Jesus said the same about the whole city as he wept over it in 19:44."
+        }
+      ]
+    },
+    {
+      "at": "10-19",
+      "title": "Witnesses before kings",
+      "cast": ["jesus"],
+      "notes": [
+        {
+          "at": "12",
+          "text": "Luke’s second book, Acts, shows this happening: the apostles before councils, Paul before governors and King Agrippa (Acts 4; 24-26)."
+        },
+        {
+          "at": "18",
+          "text": "In 12:7 Jesus said the hairs of their heads are all numbered. Here he promises not one of them will perish."
+        }
+      ]
+    },
+    {
+      "at": "20-24",
+      "title": "Jerusalem surrounded",
+      "cast": ["jesus"],
+      "notes": [
+        {
+          "at": "20",
+          "text": "Mark and Matthew speak here of “the abomination of desolation” (Mark 13:14). Luke speaks plainly of armies around the city."
+        },
+        {
+          "at": "21",
+          "text": "Fleeing to the mountains was the old way to escape an invading army, as Lot was told to do (Genesis 19:17)."
+        }
+      ]
+    },
+    {
+      "at": "25-36",
+      "title": "The Son of Man on the clouds",
+      "cast": ["jesus"],
+      "notes": [
+        {
+          "at": "27",
+          "text": "The picture comes from Daniel 7:13, where “one like a son of man” comes with the clouds of heaven."
+        },
+        {
+          "at": "29",
+          "text": "Mark speaks only of the fig tree (Mark 13:28). Luke adds “and all the trees.”"
+        },
+        {
+          "at": "34",
+          "text": "A snare is a bird trap that springs shut without warning."
+        }
+      ]
+    },
+    {
+      "at": "37-38",
+      "title": "Days in the temple, nights on the hill",
+      "place": "mount-of-olives",
+      "cast": ["jesus"],
+      "notes": [
+        {
+          "at": "37",
+          "text": "Acts 1:12 says the Mount of Olives is near the city, “a Sabbath day’s journey away.”"
+        }
+      ]
+    }
+  ]
+}

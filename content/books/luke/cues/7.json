@@ -1,0 +1,103 @@
+{
+  "cues": [
+    {
+      "at": "1-10",
+      "to": "word:centurion"
+    },
+    {
+      "at": "11-17",
+      "to": "name:nain"
+    },
+    {
+      "at": "18-23",
+      "to": "name:john"
+    },
+    {
+      "at": "24-35",
+      "to": "word:prophet"
+    },
+    {
+      "at": "36-50",
+      "to": "word:denarius"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-10",
+      "title": "A centurion’s faith",
+      "place": "capernaum",
+      "notes": [
+        {
+          "at": "3",
+          "text": "In Luke the centurion never meets Jesus. He sends Jewish elders and then friends; Matthew tells the story more briefly, as if he came himself (Matthew 8:5-13)."
+        },
+        {
+          "at": "9",
+          "text": "Jesus “marveled” only twice in the Gospels: here at a foreigner’s faith, and at the unbelief of his own hometown (Mark 6:6)."
+        }
+      ]
+    },
+    {
+      "at": "11-17",
+      "title": "A widow’s only son",
+      "place": "nain",
+      "notes": [
+        {
+          "at": "12",
+          "text": "A widow with no son had no one to provide for her. Luke notes three “only” children that Jesus helps (here, 8:42 and 9:38)."
+        },
+        {
+          "at": "15",
+          "text": "“Gave him back to his mother” repeats what is said of Elijah and the widow’s son in 1 Kings 17:23. The crowd answers, “A great prophet has appeared.”"
+        }
+      ]
+    },
+    {
+      "at": "18-23",
+      "title": "John’s question from prison",
+      "notes": [
+        {
+          "at": "19",
+          "text": "John is in Herod’s prison (Luke 3:20). He had foretold one who would bring fire and judgment, and what he hears about is healing."
+        },
+        {
+          "at": "22",
+          "text": "The answer is built from Isaiah’s pictures of the age to come: blind eyes opened, the lame leaping, good news for the poor (Isaiah 35:5-6; 61:1)."
+        }
+      ]
+    },
+    {
+      "at": "24-35",
+      "title": "More than a prophet",
+      "cast": ["john"],
+      "notes": [
+        {
+          "at": "27",
+          "text": "The words come from Malachi 3:1, where God promises to send “My messenger” to prepare His way."
+        },
+        {
+          "at": "32",
+          "text": "The children’s game is weddings and funerals. One group will not play either: John was too stern for them and Jesus too glad."
+        }
+      ]
+    },
+    {
+      "at": "36-50",
+      "title": "A woman with a jar of perfume",
+      "notes": [
+        {
+          "at": "36",
+          "text": "Guests at a formal meal lay on couches, leaning on one elbow, with their feet stretched out behind them. That is how the woman could reach his feet."
+        },
+        {
+          "at": "44",
+          "text": "Water for the feet, a kiss and oil were the welcome a host could offer. Simon had given none of them."
+        },
+        {
+          "at": "49",
+          "text": "The guests ask the same question the scribes asked when the paralyzed man was forgiven (Luke 5:21)."
+        }
+      ]
+    }
+  ]
+}

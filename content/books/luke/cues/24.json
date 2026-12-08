@@ -1,0 +1,98 @@
+{
+  "cues": [
+    {
+      "at": "1-12",
+      "to": "name:mary-magdalene"
+    },
+    {
+      "at": "13-35",
+      "to": "idea:beginning-with-moses"
+    },
+    {
+      "at": "36-49",
+      "to": "word:apostle"
+    },
+    {
+      "at": "50-53",
+      "to": "name:bethany"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-12",
+      "title": "The empty tomb",
+      "place": "jerusalem",
+      "cast": ["jesus"],
+      "notes": [
+        {
+          "at": "4",
+          "text": "Luke calls the angels “two men,” as he did Moses and Elijah on the mountain (9:30). Two men in white appear again when Jesus is taken up (Acts 1:10)."
+        },
+        {
+          "at": "10",
+          "text": "These are the women who followed from Galilee and saw where he was laid (23:55). The first news of Easter comes through them."
+        },
+        {
+          "at": "12",
+          "text": "John tells a fuller story, with a second disciple who outran Peter to the tomb (John 20:3-4)."
+        }
+      ]
+    },
+    {
+      "at": "13-35",
+      "title": "The road to Emmaus",
+      "place": "emmaus",
+      "cast": ["jesus"],
+      "notes": [
+        {
+          "at": "13",
+          "text": "The Greek gives the distance as sixty stadia, about 7 miles (11 km). Where Emmaus was is not known for certain; several villages have been proposed."
+        },
+        {
+          "at": "18",
+          "text": "Cleopas is named; his companion is not. John 19:25 names a Mary “the wife of Clopas” at the cross."
+        },
+        {
+          "at": "34",
+          "text": "Paul’s list of those who saw the risen Jesus also puts Peter first: “He appeared to Cephas and then to the Twelve” (1 Corinthians 15:5)."
+        }
+      ]
+    },
+    {
+      "at": "36-49",
+      "title": "Hands, feet and broiled fish",
+      "place": "jerusalem",
+      "cast": ["jesus"],
+      "notes": [
+        {
+          "at": "39",
+          "text": "Luke stresses the body: hands and feet to see, flesh and bones to touch, food to eat. The risen Jesus is not a ghost."
+        },
+        {
+          "at": "44",
+          "text": "On the road it was “Moses and all the Prophets” (verse 27). Here Jesus adds the Psalms."
+        },
+        {
+          "at": "49",
+          "text": "“The promise of My Father” is the Holy Spirit. Luke’s second book opens with the same promise and its coming at Pentecost (Acts 1:4-5; 2:1-4)."
+        }
+      ]
+    },
+    {
+      "at": "50-53",
+      "title": "Carried up into heaven",
+      "place": "bethany",
+      "cast": ["jesus"],
+      "notes": [
+        {
+          "at": "50",
+          "text": "Jesus lifts up his hands and blesses them, as the high priest Aaron did over the people (Leviticus 9:22)."
+        },
+        {
+          "at": "53",
+          "text": "Luke ends where he began: in the temple, with people praising God. The first scene was Zechariah at the altar in chapter 1."
+        }
+      ]
+    }
+  ]
+}

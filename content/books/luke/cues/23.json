@@ -1,0 +1,166 @@
+{
+  "cues": [
+    {
+      "at": "1-5",
+      "to": "name:pilate"
+    },
+    {
+      "at": "6-12",
+      "to": "name:herod"
+    },
+    {
+      "at": "13-25",
+      "to": "name:barabbas"
+    },
+    {
+      "at": "26-31",
+      "to": "name:simon-matt-27-32"
+    },
+    {
+      "at": "32-43",
+      "to": "word:crucifixion"
+    },
+    {
+      "at": "44-49",
+      "to": "word:ninth-hour"
+    },
+    {
+      "at": "50-56",
+      "to": "name:joseph-matt-27-57"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-5",
+      "title": "Before Pilate",
+      "place": "jerusalem",
+      "cast": ["jesus"],
+      "notes": [
+        {
+          "at": "2",
+          "text": "The charges are political: stirring up the nation, forbidding taxes, claiming to be a king. Luke’s readers know the tax charge is false (20:25)."
+        },
+        {
+          "at": "4",
+          "text": "This is the first of three times Pilate says he finds no case against Jesus (verses 4, 14 and 22)."
+        }
+      ]
+    },
+    {
+      "at": "6-12",
+      "title": "Before Herod",
+      "place": "jerusalem",
+      "cast": ["jesus"],
+      "notes": [
+        {
+          "at": "8",
+          "text": "Herod hoped to see a miracle. Jesus gives him neither a sign nor a single word."
+        },
+        {
+          "at": "12",
+          "text": "Only Luke tells of this meeting. In Acts 4:27 the church’s prayer names Herod and Pontius Pilate together as those who conspired against Jesus."
+        }
+      ]
+    },
+    {
+      "at": "13-25",
+      "title": "The crowd chooses Barabbas",
+      "place": "jerusalem",
+      "cast": ["jesus"],
+      "notes": [
+        {
+          "at": "16",
+          "text": "Some later copies add verse 17, about a custom of freeing one prisoner at the feast, as in Mark 15:6."
+        },
+        {
+          "at": "19",
+          "text": "Barabbas was held for the very crime Jesus is falsely charged with: stirring up rebellion."
+        },
+        {
+          "at": "25",
+          "text": "Luke says Pilate handed Jesus over “to their will.” He tells nothing of Pilate washing his hands, which is in Matthew 27:24."
+        }
+      ]
+    },
+    {
+      "at": "26-31",
+      "title": "The road to the Skull",
+      "place": "jerusalem",
+      "cast": ["jesus"],
+      "notes": [
+        {
+          "at": "26",
+          "text": "Cyrene was a Greek city in what is now eastern Libya. Mark names Simon’s sons, Alexander and Rufus (Mark 15:21)."
+        },
+        {
+          "at": "26",
+          "text": "Simon carries the cross “behind Jesus,” the very picture of a disciple Jesus gave in 9:23."
+        },
+        {
+          "at": "30",
+          "text": "Jesus quotes Hosea 10:8, a cry of people who would rather be buried than face what is coming."
+        }
+      ]
+    },
+    {
+      "at": "32-43",
+      "title": "Crucified between criminals",
+      "place": "golgotha",
+      "cast": ["jesus"],
+      "notes": [
+        {
+          "at": "33",
+          "text": "“The Skull” is Kranion in Greek and Calvariae in the Latin Bible, which gives the English “Calvary.” Mark and John call it Golgotha (Mark 15:22)."
+        },
+        {
+          "at": "34",
+          "text": "Some old copies leave out Jesus’ prayer, “Father, forgive them.” The dividing of his clothes recalls Psalm 22:18."
+        },
+        {
+          "at": "43",
+          "text": "“Paradise” appears only three times in the New Testament: here, in 2 Corinthians 12:4 and in Revelation 2:7, where it holds the tree of life."
+        }
+      ]
+    },
+    {
+      "at": "44-49",
+      "title": "Darkness and death",
+      "place": "golgotha",
+      "cast": ["jesus"],
+      "notes": [
+        {
+          "at": "44",
+          "text": "The sixth to the ninth hour is noon to three in the afternoon."
+        },
+        {
+          "at": "46",
+          "text": "Jesus’ last words are Psalm 31:5, a prayer of trust. Mark gives instead the cry “My God, My God, why have You forsaken Me?” from Psalm 22:1 (Mark 15:34)."
+        },
+        {
+          "at": "47",
+          "text": "The centurion calls Jesus “a righteous man,” which can also be read as “an innocent man.” He says what Pilate said three times."
+        }
+      ]
+    },
+    {
+      "at": "50-56",
+      "title": "Laid in a new tomb",
+      "place": "jerusalem",
+      "cast": ["jesus"],
+      "notes": [
+        {
+          "at": "51",
+          "text": "Luke says Joseph had not agreed with the council. The place of his home, Arimathea, is not known for certain today."
+        },
+        {
+          "at": "53",
+          "text": "The law said an executed man’s body must not hang overnight but be buried the same day (Deuteronomy 21:22-23)."
+        },
+        {
+          "at": "56",
+          "text": "The women stop their work for the Sabbath “according to the commandment.” Even in grief, they keep the law."
+        }
+      ]
+    }
+  ]
+}

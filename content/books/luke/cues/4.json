@@ -1,0 +1,108 @@
+{
+  "cues": [
+    {
+      "at": "1-13",
+      "to": "name:satan"
+    },
+    {
+      "at": "14-22",
+      "to": "thing",
+      "title": "The synagogue reading",
+      "text": "Luke shows the order of a Sabbath meeting. A reader stands, an attendant hands him the scroll, he reads, gives it back and sits down to teach."
+    },
+    {
+      "at": "23-30",
+      "to": "word:prophet"
+    },
+    {
+      "at": "31-37",
+      "to": "name:capernaum"
+    },
+    {
+      "at": "38-44",
+      "to": "name:peter"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-13",
+      "title": "Forty days in the wilderness",
+      "notes": [
+        {
+          "at": "2",
+          "text": "Israel spent forty years in the wilderness and Moses forty days on Sinai without food (Exodus 34:28)."
+        },
+        {
+          "at": "4",
+          "text": "Jesus answers each time from Deuteronomy (8:3; 6:13; 6:16), from Moses’ speeches about Israel’s own testing in the wilderness."
+        },
+        {
+          "at": "10",
+          "text": "The devil quotes Scripture too, from Psalm 91:11-12."
+        }
+      ]
+    },
+    {
+      "at": "14-22",
+      "title": "The scroll of Isaiah",
+      "place": "nazareth",
+      "notes": [
+        {
+          "at": "17",
+          "text": "A scroll of Isaiah was made of sheets of parchment sewn end to end. The one found among the Dead Sea Scrolls is about 24 feet (7 m) long."
+        },
+        {
+          "at": "18",
+          "text": "The reading is Isaiah 61:1-2, with a line from Isaiah 58:6. Jesus stops in the middle of a sentence, before “the day of our God’s vengeance.”"
+        },
+        {
+          "at": "19",
+          "text": "“The year of the LORD’s favor” echoes the Jubilee of Leviticus 25, the year when debts were lifted and slaves went free."
+        }
+      ]
+    },
+    {
+      "at": "23-30",
+      "title": "Driven out of his hometown",
+      "place": "nazareth",
+      "cast": ["jesus"],
+      "notes": [
+        {
+          "at": "26",
+          "text": "Both of his examples are foreigners. The widow lived in Sidon (1 Kings 17:9) and Naaman led the army of Aram, which is Syria (2 Kings 5:1)."
+        },
+        {
+          "at": "28",
+          "text": "The mood turns in a moment. The same people who “spoke well of Him” in verse 22 now try to kill him."
+        }
+      ]
+    },
+    {
+      "at": "31-37",
+      "title": "A Sabbath in Capernaum",
+      "place": "capernaum",
+      "notes": [
+        {
+          "at": "31",
+          "text": "Luke says “went down” because Nazareth sits in the hills and Capernaum on the shore of the Sea of Galilee, well below sea level."
+        }
+      ]
+    },
+    {
+      "at": "38-44",
+      "title": "Simon’s house at sunset",
+      "place": "capernaum",
+      "cast": ["jesus"],
+      "notes": [
+        {
+          "at": "40",
+          "text": "The Sabbath ended at sunset. Carrying a sick person counted as work, so people waited until then."
+        },
+        {
+          "at": "44",
+          "text": "Many old copies read “Judea” here, as the BSB does, and others read “Galilee.” Luke sometimes uses “Judea” for the whole land of the Jews."
+        }
+      ]
+    }
+  ]
+}

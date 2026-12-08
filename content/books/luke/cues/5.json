@@ -1,0 +1,105 @@
+{
+  "cues": [
+    {
+      "at": "1-11",
+      "to": "name:peter"
+    },
+    {
+      "at": "12-16",
+      "to": "thing",
+      "title": "Show yourself to the priest",
+      "text": "Leviticus 14 set out how a healed person was examined by a priest and brought an offering before going home. Only then could he live among his neighbors again."
+    },
+    {
+      "at": "17-26",
+      "to": "word:son-of-man"
+    },
+    {
+      "at": "27-32",
+      "to": "word:tax-collector"
+    },
+    {
+      "at": "33-39",
+      "to": "word:parable"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-11",
+      "title": "A catch that nearly sinks the boats",
+      "place": "chinnereth",
+      "notes": [
+        {
+          "at": "1",
+          "text": "Luke never calls this water a sea. For him it is “the lake,” named here after Gennesaret, the plain on its western shore."
+        },
+        {
+          "at": "5",
+          "text": "Simon has already met Jesus, who healed his mother-in-law in chapter 4. Here he calls him “Master” before the catch and “Lord” after it."
+        },
+        {
+          "at": "10",
+          "text": "James and John are Simon’s partners in the business. The three of them become the inner circle of the Twelve (Luke 8:51; 9:28)."
+        }
+      ]
+    },
+    {
+      "at": "12-16",
+      "title": "A man covered with leprosy",
+      "notes": [
+        {
+          "at": "13",
+          "text": "Under the law a person with this disease lived apart and called out “Unclean!” (Leviticus 13:45-46). Jesus touches him before he heals him."
+        }
+      ]
+    },
+    {
+      "at": "17-26",
+      "title": "Lowered through the roof",
+      "notes": [
+        {
+          "at": "19",
+          "text": "Mark says the friends “made an opening” in the roof (Mark 2:4). Luke, writing for readers in Greek cities, speaks of tiles."
+        },
+        {
+          "at": "21",
+          "text": "This is the first time the Pharisees appear in Luke, and the first charge against Jesus: blasphemy."
+        },
+        {
+          "at": "24",
+          "text": "“Son of Man” is used here for the first time in Luke. It is the name Jesus most often uses for himself."
+        }
+      ]
+    },
+    {
+      "at": "27-32",
+      "title": "Levi leaves the tax booth",
+      "cast": ["jesus"],
+      "notes": [
+        {
+          "at": "27",
+          "text": "Matthew’s Gospel tells the same story about a man named Matthew (Matthew 9:9). Many readers take Levi and Matthew to be one person with two names."
+        },
+        {
+          "at": "32",
+          "text": "Only Luke adds the words “to repentance” to this saying. Turning back to God is one of his favorite themes."
+        }
+      ]
+    },
+    {
+      "at": "33-39",
+      "title": "New wine and old wineskins",
+      "cast": ["jesus"],
+      "notes": [
+        {
+          "at": "34",
+          "text": "The Old Testament often pictures God as a husband to his people (Isaiah 54:5; Hosea 2:16). A wedding feast could last seven days (Judges 14:12), and no one fasted at a wedding."
+        },
+        {
+          "at": "39",
+          "text": "The line about old wine is found only in Luke. It explains with a smile why people cling to what they know."
+        }
+      ]
+    }
+  ]
+}

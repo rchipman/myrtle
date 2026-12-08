@@ -1,0 +1,117 @@
+{
+  "cues": [
+    {
+      "at": "1-8",
+      "to": "word:parable"
+    },
+    {
+      "at": "9-14",
+      "to": "word:tithe"
+    },
+    {
+      "at": "15-17",
+      "to": "word:disciple"
+    },
+    {
+      "at": "18-30",
+      "to": "name:peter"
+    },
+    {
+      "at": "31-34",
+      "to": "word:son-of-man"
+    },
+    {
+      "at": "35-43",
+      "to": "name:jericho"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-8",
+      "title": "The widow and the unjust judge",
+      "cast": ["jesus"],
+      "notes": [
+        {
+          "at": "3",
+          "text": "The law singled out widows for protection: “You must not mistreat any widow or orphan” (Exodus 22:22)."
+        },
+        {
+          "at": "6",
+          "text": "The point runs from small to great. If even a bad judge gives in, how much more will God answer."
+        }
+      ]
+    },
+    {
+      "at": "9-14",
+      "title": "Two men praying in the temple",
+      "cast": ["jesus"],
+      "notes": [
+        {
+          "at": "12",
+          "text": "The law asked for one day a year of humbling oneself, the Day of Atonement (Leviticus 16:29). The Pharisee fasts twice a week."
+        },
+        {
+          "at": "13",
+          "text": "Beating the breast was a sign of grief. The crowd at the cross does the same (Luke 23:48)."
+        },
+        {
+          "at": "14",
+          "text": "The last line has already been said once at a dinner table, in Luke 14:11."
+        }
+      ]
+    },
+    {
+      "at": "15-17",
+      "title": "Let the children come",
+      "cast": ["jesus"],
+      "notes": [
+        {
+          "at": "15",
+          "text": "Mark says “little children” (Mark 10:13). Luke says “babies,” younger still."
+        }
+      ]
+    },
+    {
+      "at": "18-30",
+      "title": "A rich ruler’s question",
+      "cast": ["jesus"],
+      "notes": [
+        {
+          "at": "20",
+          "text": "Jesus lists commands from the second half of the Ten Commandments, the ones about how to treat other people (Exodus 20:12-16)."
+        },
+        {
+          "at": "23",
+          "text": "In the next chapter a rich tax collector gives half of what he owns to the poor without being asked (Luke 19:8)."
+        }
+      ]
+    },
+    {
+      "at": "31-34",
+      "title": "Going up to Jerusalem",
+      "cast": ["jesus"],
+      "notes": [
+        {
+          "at": "34",
+          "text": "Luke says three times in one verse that the disciples did not understand. Only after Easter does Jesus open their minds to understand (Luke 24:45)."
+        }
+      ]
+    },
+    {
+      "at": "35-43",
+      "title": "A blind beggar at Jericho",
+      "place": "jericho",
+      "cast": ["jesus"],
+      "notes": [
+        {
+          "at": "35",
+          "text": "Mark names the man: Bartimaeus, son of Timaeus (Mark 10:46). Luke leaves him nameless."
+        },
+        {
+          "at": "38",
+          "text": "He is the first in Luke to call Jesus “Son of David,” a royal title. The crowd tries to hush him."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "cues": [
+    {
+      "at": "1-5",
+      "to": "word:sabbath"
+    },
+    {
+      "at": "6-11",
+      "to": "word:scribe"
+    },
+    {
+      "at": "12-16",
+      "to": "word:apostle"
+    },
+    {
+      "at": "17-26",
+      "to": "thing",
+      "title": "The sermon on the plain",
+      "text": "Matthew sets a longer form of this teaching on a mountain (Matthew 5 to 7). Luke sets it “on a level place” and gives four blessings matched by four woes."
+    },
+    {
+      "at": "37-49",
+      "to": "word:disciple"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-5",
+      "title": "Grain picked on the Sabbath",
+      "notes": [
+        {
+          "at": "1",
+          "text": "Picking a neighbor’s grain by hand was allowed (Deuteronomy 23:25). The complaint is that rubbing it out counted as work on the day of rest."
+        },
+        {
+          "at": "3",
+          "text": "The story is in 1 Samuel 21:1-6. The bread was twelve loaves set out before God each week, which only the priests were to eat (Leviticus 24:5-9)."
+        }
+      ]
+    },
+    {
+      "at": "6-11",
+      "title": "A withered hand healed",
+      "notes": [
+        {
+          "at": "6",
+          "text": "Only Luke says it was the man’s right hand. He often adds small details like this to healing stories."
+        }
+      ]
+    },
+    {
+      "at": "12-16",
+      "title": "A night of prayer, then the Twelve",
+      "cast": ["jesus"],
+      "notes": [
+        {
+          "at": "13",
+          "text": "Twelve matches the twelve tribes of Israel. Later Jesus tells them they will “sit on thrones, judging the twelve tribes” (Luke 22:30)."
+        },
+        {
+          "at": "15",
+          "text": "Mark’s list has Thaddaeus where Luke has “Judas son of James” (Mark 3:18). Many readers think they are the same man."
+        }
+      ]
+    },
+    {
+      "at": "17-26",
+      "title": "Blessings and woes",
+      "place": "galilee",
+      "cast": ["jesus"],
+      "notes": [
+        {
+          "at": "20",
+          "text": "Matthew has “poor in spirit” (Matthew 5:3). Luke has simply “you who are poor,” spoken straight to the disciples."
+        },
+        {
+          "at": "24",
+          "text": "The woes are found only in Luke. They pick up Mary’s song in chapter 1: the hungry filled, the rich sent away empty."
+        }
+      ]
+    },
+    {
+      "at": "27-36",
+      "title": "Love your enemies",
+      "place": "galilee",
+      "cast": ["jesus"],
+      "notes": [
+        {
+          "at": "29",
+          "text": "The cloak was the outer garment and the tunic the one beneath it. A robber grabs the cloak first."
+        },
+        {
+          "at": "31",
+          "text": "This saying is often called the Golden Rule. Leviticus 19:18 had already said, “Love your neighbor as yourself.”"
+        }
+      ]
+    },
+    {
+      "at": "37-49",
+      "title": "Specks, beams and two builders",
+      "place": "galilee",
+      "cast": ["jesus"],
+      "notes": [
+        {
+          "at": "38",
+          "text": "People carried grain home in a fold of the robe above the belt. A fair seller pressed the grain down and shook it so the measure was truly full."
+        },
+        {
+          "at": "41",
+          "text": "The beam is a roof timber. The picture is meant to be funny: a man with a log in his eye offering to help with a speck of dust."
+        }
+      ]
+    }
+  ]
+}

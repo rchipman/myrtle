@@ -1,0 +1,127 @@
+{
+  "cues": [
+    {
+      "at": "1-7",
+      "to": "idea:no-room"
+    },
+    {
+      "at": "8-20",
+      "to": "idea:shepherds-and-angels"
+    },
+    {
+      "at": "21-24",
+      "to": "word:firstborn"
+    },
+    {
+      "at": "25-35",
+      "to": "idea:simeon-and-anna"
+    },
+    {
+      "at": "36-40",
+      "to": "name:anna"
+    },
+    {
+      "at": "41-52",
+      "to": "thing",
+      "title": "The Passover journey",
+      "text": "Families from Galilee walked to Jerusalem together for the feast, in a large company of relatives and neighbors. That is how a boy could be missing for a whole day before anyone knew."
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-7",
+      "title": "The birth in Bethlehem",
+      "place": "bethlehem",
+      "notes": [
+        {
+          "at": "1",
+          "text": "Augustus ruled the Roman Empire for about forty years and was dead years before Jesus began to preach. He is the only emperor Luke names besides Tiberius."
+        },
+        {
+          "at": "4",
+          "text": "Bethlehem was the town where David grew up and was anointed king (1 Samuel 16:1-13). It lies about 6 miles (10 km) south of Jerusalem."
+        }
+      ]
+    },
+    {
+      "at": "8-20",
+      "title": "Shepherds hear the news",
+      "place": "bethlehem",
+      "cast": ["jesus"],
+      "notes": [
+        {
+          "at": "13",
+          "text": "“Host” is an old word for an army. The shepherds see an army of angels, and its song is about peace."
+        },
+        {
+          "at": "19",
+          "text": "Luke twice says that Mary kept these things in her heart, here and in verse 51. Many readers have wondered whether her memories were among his sources."
+        }
+      ]
+    },
+    {
+      "at": "21-24",
+      "title": "Named and brought to the temple",
+      "place": "jerusalem",
+      "cast": ["mary", "joseph-matt-1-16"],
+      "notes": [
+        {
+          "at": "22",
+          "text": "The law gave a mother forty days after the birth of a son before she came to the sanctuary (Leviticus 12:2-4). Bethlehem to Jerusalem was a short walk."
+        },
+        {
+          "at": "23",
+          "text": "Luke quotes Exodus 13:2. After the first Passover, every firstborn son in Israel was counted as belonging to God."
+        }
+      ]
+    },
+    {
+      "at": "25-35",
+      "title": "Simeon holds the child",
+      "place": "jerusalem",
+      "cast": ["mary", "joseph-matt-1-16"],
+      "notes": [
+        {
+          "at": "32",
+          "text": "“A light for the Gentiles” comes from Isaiah’s songs about the servant of the LORD (Isaiah 42:6; 49:6). Simeon is the first person in Luke to say the child is for the nations too."
+        },
+        {
+          "at": "35",
+          "text": "Simeon’s blessing ends with a warning. It is the first hint in Luke that the story will bring Mary grief."
+        }
+      ]
+    },
+    {
+      "at": "36-40",
+      "title": "Anna gives thanks",
+      "place": "jerusalem",
+      "cast": ["jesus"],
+      "notes": [
+        {
+          "at": "36",
+          "text": "Asher was a northern tribe. Assyria had conquered its land in about 723 BC, more than 700 years before, yet Anna’s family still knew its line."
+        },
+        {
+          "at": "39",
+          "text": "Luke goes straight from the temple to Nazareth. Matthew tells of wise men and a flight to Egypt in these years; Luke does not."
+        }
+      ]
+    },
+    {
+      "at": "41-52",
+      "title": "Twelve years old in the temple",
+      "place": "jerusalem",
+      "cast": ["mary", "joseph-matt-1-16"],
+      "notes": [
+        {
+          "at": "46",
+          "text": "“After three days” likely counts one day out, one day back and a day of searching the city."
+        },
+        {
+          "at": "49",
+          "text": "These are the first words Jesus speaks in Luke. Mary says “your father and I”; he answers about “My Father’s house.”"
+        }
+      ]
+    }
+  ]
+}

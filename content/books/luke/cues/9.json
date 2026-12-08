@@ -1,0 +1,143 @@
+{
+  "cues": [
+    {
+      "at": "1-9",
+      "to": "name:herod"
+    },
+    {
+      "at": "10-17",
+      "to": "name:bethsaida"
+    },
+    {
+      "at": "18-27",
+      "to": "thing",
+      "title": "The Christ",
+      "text": "“Christ” is the Greek form of the Hebrew “Messiah.” Both mean “the anointed one,” the king God had promised to send."
+    },
+    {
+      "at": "28-36",
+      "to": "thing",
+      "title": "Moses and Elijah",
+      "text": "Moses gave the Law and Elijah stood for the prophets. Both had met God on a mountain, and both left the world in ways out of the ordinary (Deuteronomy 34:5-6; 2 Kings 2:11)."
+    },
+    {
+      "at": "37-50",
+      "to": "word:disciple"
+    },
+    {
+      "at": "51-62",
+      "to": "thing",
+      "title": "The road to Jerusalem",
+      "text": "From this verse to chapter 19, Luke tells the story as one long journey to Jerusalem. Much of what he alone records, such as the Good Samaritan and the lost son, falls in these ten chapters."
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-9",
+      "title": "The Twelve sent out; Herod wonders",
+      "place": "galilee",
+      "cast": ["jesus"],
+      "notes": [
+        {
+          "at": "3",
+          "text": "They are to travel with nothing spare, so that they must depend on the people who take them in."
+        },
+        {
+          "at": "9",
+          "text": "Luke does not tell how John died. He reports it only in Herod’s own words. Herod gets his wish to see Jesus at the trial (Luke 23:8)."
+        }
+      ]
+    },
+    {
+      "at": "10-17",
+      "title": "Five loaves and two fish",
+      "place": "bethsaida",
+      "cast": ["jesus"],
+      "notes": [
+        {
+          "at": "13",
+          "text": "Elisha once fed a hundred men with twenty barley loaves, and there was some left over (2 Kings 4:42-44). Here the numbers are far greater."
+        },
+        {
+          "at": "16",
+          "text": "Jesus takes, blesses, breaks and gives. Luke uses the same four actions at the last supper and at the table in Emmaus (Luke 22:19; 24:30)."
+        },
+        {
+          "at": "17",
+          "text": "This is the only miracle of Jesus told in all four Gospels."
+        }
+      ]
+    },
+    {
+      "at": "18-27",
+      "title": "Who do you say I am?",
+      "notes": [
+        {
+          "at": "18",
+          "text": "Once more Luke shows Jesus praying before a turning point. Matthew and Mark set this scene near Caesarea Philippi; Luke names no place."
+        },
+        {
+          "at": "22",
+          "text": "This is the first of several times Jesus tells the disciples he will be killed and raised."
+        },
+        {
+          "at": "23",
+          "text": "Only Luke has the word “daily.” Before anyone knew how Jesus would die, a cross meant a condemned man carrying the beam to his own execution."
+        }
+      ]
+    },
+    {
+      "at": "28-36",
+      "title": "His face changed on the mountain",
+      "cast": ["jesus"],
+      "notes": [
+        {
+          "at": "31",
+          "text": "The Greek word for “departure” here is exodos. Many readers hear in it Israel’s exodus from Egypt."
+        },
+        {
+          "at": "33",
+          "text": "The shelters are booths of branches, like those built for the Feast of Tabernacles (Leviticus 23:42)."
+        },
+        {
+          "at": "35",
+          "text": "“Listen to Him” echoes what Moses said of the prophet to come: “You must listen to him” (Deuteronomy 18:15)."
+        }
+      ]
+    },
+    {
+      "at": "37-50",
+      "title": "A boy healed and a lesson on greatness",
+      "notes": [
+        {
+          "at": "44",
+          "text": "The crowd is marveling, and Jesus picks that moment to speak of being handed over."
+        },
+        {
+          "at": "48",
+          "text": "A small child had no rank at all. Jesus puts the child “beside Him,” in the place of honor."
+        }
+      ]
+    },
+    {
+      "at": "51-62",
+      "title": "He sets out for Jerusalem",
+      "place": "samaria",
+      "cast": ["jesus"],
+      "notes": [
+        {
+          "at": "53",
+          "text": "Samaritans worshiped on Mount Gerizim, not in Jerusalem, and the two peoples kept apart (John 4:9, 20). Pilgrims heading for the temple were not welcome."
+        },
+        {
+          "at": "54",
+          "text": "Elijah had called down fire on soldiers sent from the king of Samaria (2 Kings 1:10). James and John want to do the same."
+        },
+        {
+          "at": "61",
+          "text": "When Elijah called Elisha from the plow, Elisha asked to kiss his parents goodbye, and Elijah let him (1 Kings 19:19-20). Jesus asks for more."
+        }
+      ]
+    }
+  ]
+}

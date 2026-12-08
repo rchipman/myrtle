@@ -1,0 +1,119 @@
+{
+  "cues": [
+    {
+      "at": "1-4",
+      "to": "name:theophilus"
+    },
+    {
+      "at": "5-25",
+      "to": "idea:zechariah-in-the-temple"
+    },
+    {
+      "at": "26-38",
+      "to": "idea:gabriel-and-mary"
+    },
+    {
+      "at": "39-56",
+      "to": "idea:marys-song"
+    },
+    {
+      "at": "57-66",
+      "to": "idea:his-name-is-john"
+    },
+    {
+      "at": "67-80",
+      "to": "thing",
+      "title": "A horn of salvation",
+      "text": "A horn stood for strength, as a ram or a bull is strong in its horns. David called God “the horn of my salvation” in Psalm 18:2, and Zechariah uses the picture for the coming king from David’s house."
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-4",
+      "title": "Luke explains why he writes",
+      "notes": [
+        {
+          "at": "3",
+          "text": "“Most excellent” was how people addressed a high Roman official. In Acts, the same words are used for the governors Felix and Festus (Acts 24:3; 26:25)."
+        },
+        {
+          "at": "4",
+          "text": "The book of Acts opens by greeting Theophilus again and calling this Gospel “my first book.” The two were written as one work in two parts."
+        }
+      ]
+    },
+    {
+      "at": "5-25",
+      "title": "An angel beside the altar",
+      "place": "jerusalem",
+      "notes": [
+        {
+          "at": "15",
+          "text": "No wine or strong drink was the first rule of the Nazirite vow in Numbers 6:3. Samson and Samuel were also set apart this way before they were born."
+        },
+        {
+          "at": "17",
+          "text": "The last lines of the Old Testament promise that Elijah will come and “turn the hearts of the fathers to their children” (Malachi 4:5-6). Gabriel quotes them here."
+        }
+      ]
+    },
+    {
+      "at": "26-38",
+      "title": "Gabriel comes to Mary",
+      "place": "nazareth",
+      "notes": [
+        {
+          "at": "26",
+          "text": "Nazareth is never named in the Old Testament. Luke has to tell his readers it is “a town in Galilee.”"
+        },
+        {
+          "at": "34",
+          "text": "Zechariah and Mary both ask the angel a question. Zechariah asks for proof and is struck silent; Mary asks how it will happen and is given an answer."
+        }
+      ]
+    },
+    {
+      "at": "39-56",
+      "title": "Mary visits Elizabeth",
+      "place": "judea",
+      "notes": [
+        {
+          "at": "46",
+          "text": "Mary’s song echoes the prayer of Hannah, who also waited for a child. Hannah’s prayer begins “My heart rejoices in the LORD” and tells of the hungry fed and the mighty broken (1 Samuel 2:1-8)."
+        }
+      ]
+    },
+    {
+      "at": "57-66",
+      "title": "The baby is named",
+      "place": "judea",
+      "cast": ["elizabeth", "zechariah"],
+      "notes": [
+        {
+          "at": "59",
+          "text": "Abraham was told to circumcise every boy “when he is eight days old” (Genesis 17:12). Here the naming is done on the same day."
+        },
+        {
+          "at": "62",
+          "text": "The neighbors make signs to Zechariah, as if he could not hear them. Some readers take this to mean he was deaf as well as mute; others doubt it."
+        }
+      ]
+    },
+    {
+      "at": "67-80",
+      "title": "Zechariah’s song",
+      "place": "judea",
+      "cast": ["john"],
+      "notes": [
+        {
+          "at": "76",
+          "text": "The song turns here. Verses 68 to 75 praise God for a rescuer from David’s line; from verse 76 Zechariah speaks to his own baby son."
+        },
+        {
+          "at": "80",
+          "text": "Luke leaves John in the wilderness and does not mention him again until he is a grown man, in chapter 3."
+        }
+      ]
+    }
+  ]
+}

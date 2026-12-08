@@ -1,0 +1,119 @@
+{
+  "cues": [
+    {
+      "at": "1-3",
+      "to": "name:mary-magdalene"
+    },
+    {
+      "at": "4-18",
+      "to": "word:parable"
+    },
+    {
+      "at": "22-25",
+      "to": "thing",
+      "title": "Storms on the lake",
+      "text": "The lake lies in a deep bowl with hills on every side, and wind can come down on it suddenly. Luke says the storm “came down,” which fits the place."
+    },
+    {
+      "at": "26-39",
+      "to": "name:legion"
+    },
+    {
+      "at": "40-56",
+      "to": "name:jairus"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-3",
+      "title": "The women who traveled with him",
+      "place": "galilee",
+      "cast": ["jesus"],
+      "notes": [
+        {
+          "at": "3",
+          "text": "Joanna’s husband ran the household of Herod Antipas, the ruler who had put John in prison. She appears again at the empty tomb (Luke 24:10)."
+        },
+        {
+          "at": "3",
+          "text": "Only Luke tells us who paid for the journeys. These women gave from their own money."
+        }
+      ]
+    },
+    {
+      "at": "4-18",
+      "title": "The sower and the lamp",
+      "place": "galilee",
+      "cast": ["jesus"],
+      "notes": [
+        {
+          "at": "5",
+          "text": "A sower walked the field throwing seed by hand from a bag, so some always landed on the path and the edges."
+        },
+        {
+          "at": "10",
+          "text": "The quotation is from Isaiah 6:9, from the day Isaiah was sent to a people who would not listen."
+        },
+        {
+          "at": "16",
+          "text": "A house lamp was a small clay bowl of olive oil with a wick. It gave little light, so it was set up high."
+        }
+      ]
+    },
+    {
+      "at": "19-21",
+      "title": "His mother and brothers",
+      "place": "galilee",
+      "cast": ["jesus"]
+    },
+    {
+      "at": "22-25",
+      "title": "A storm on the lake",
+      "place": "chinnereth",
+      "cast": ["jesus"],
+      "notes": [
+        {
+          "at": "25",
+          "text": "In the Psalms it is God who stills the sea: “He calmed the storm to a whisper” (Psalm 107:29). That is why the disciples ask who this is."
+        }
+      ]
+    },
+    {
+      "at": "26-39",
+      "title": "The man called Legion",
+      "place": "gerasa",
+      "notes": [
+        {
+          "at": "26",
+          "text": "This is the only time in Luke that Jesus crosses to the Gentile side of the lake. The herd of pigs shows it: pigs were unclean under the law (Leviticus 11:7)."
+        },
+        {
+          "at": "30",
+          "text": "A legion was the largest unit of the Roman army, several thousand soldiers."
+        },
+        {
+          "at": "39",
+          "text": "Jesus says, “how much God has done for you.” The man tells “how much Jesus had done for him.”"
+        }
+      ]
+    },
+    {
+      "at": "40-56",
+      "title": "Jairus’s daughter and a woman in the crowd",
+      "notes": [
+        {
+          "at": "43",
+          "text": "The girl is twelve years old and the woman has been ill for twelve years. Luke weaves the two stories into one."
+        },
+        {
+          "at": "44",
+          "text": "The fringe was the tassel the law told Israelites to wear on the corners of their garments (Numbers 15:38). Her illness made her unclean under Leviticus 15:25, and so was anyone she touched."
+        },
+        {
+          "at": "54",
+          "text": "Mark keeps the words in the language Jesus spoke: “Talitha koum” (Mark 5:41). Luke gives only the meaning."
+        }
+      ]
+    }
+  ]
+}
