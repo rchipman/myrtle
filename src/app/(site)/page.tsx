@@ -3,9 +3,11 @@ import { DidYouKnowCard } from "@/components/home/did-you-know-card";
 import { DoorCards } from "@/components/home/door-cards";
 import { Hero } from "@/components/home/hero";
 import { PathCard } from "@/components/home/path-card";
+import { Bookshelf } from "@/components/myrtle/bookshelf";
 import { DropCapParagraph } from "@/components/myrtle/drop-cap";
 import { FirstVisit } from "@/components/path/first-visit";
 import { RuledHeading, SprigDivider } from "@/components/myrtle/ornament";
+import { shelfGroups } from "@/lib/content/shelf";
 import { factView, verseViews, visibleFacts } from "@/lib/content/site-content";
 import { JOURNEY } from "@/lib/story";
 import { cn } from "@/lib/cn";
@@ -64,6 +66,11 @@ export default function Home() {
             </Link>
           </p>
         </aside>
+      </section>
+
+      {/* The books it walks through, right under the line that says so (Rob). */}
+      <section aria-label="The books of the Bible">
+        <Bookshelf groups={shelfGroups()} />
       </section>
 
       <section aria-labelledby="doors" className="space-y-(--space-5)">
