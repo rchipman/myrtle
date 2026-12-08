@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { ArrowRight, MapPin } from "lucide-react";
+import { ArrowRight, ArrowUpRight, MapPin } from "lucide-react";
 import { MapLink } from "@/components/bible/map-link";
 import { KIND_LABEL } from "@/lib/entity-kind";
 import type { MentionView } from "./mention-chip";
@@ -13,6 +13,27 @@ const BOOKS_SHOWN = 8;
 const heading = "type-ui-overline text-ink-muted";
 const link =
   "font-medium text-ink underline decoration-rule-strong underline-offset-2 hover:decoration-ink";
+
+/**
+ * The place as it looks today, in Google Maps (Rob, 2026-12-08: "a street
+ * view or link to google maps ... to see what that area is like today where
+ * feasible"): the satellite view and Street View at the point. Plain links
+ * with Google's public URL scheme, no key and nothing sent until the reader
+ * clicks; only where the spot is certain or likely, never for a guess.
+ */
+const todayLinks = (lat: number, lon: number) => {
+  const at = `${lat.toFixed(5)},${lon.toFixed(5)}`;
+  return [
+    {
+      label: "Satellite view",
+      href: `https://www.google.com/maps/@?api=1&map_action=map&center=${at}&zoom=15&basemap=satellite`,
+    },
+    {
+      label: "Street View",
+      href: `https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=${at}`,
+    },
+  ];
+};
 
 /**
  * A name's entry in the reader's side panel (Rob, 2026-12-07: "a brief
@@ -97,6 +118,26 @@ export function MentionEntry({ view }: { view: MentionView }) {
           )}
         </p>
       )}
+      {view.map?.spot &&
+        (view.map.spot.confidence === "certain" ||
+          view.map.spot.confidence === "likely") && (
+          <p className="mt-2 flex flex-wrap items-baseline gap-x-4 gap-y-1.5">
+            <span className="text-ink-muted">Today:</span>
+            {todayLinks(view.map.spot.lat, view.map.spot.lon).map((t) => (
+              <a
+                key={t.label}
+                href={t.href}
+                target="_blank"
+                rel="noopener noreferrer"
+                className={`${link} inline-flex items-center gap-1`}
+              >
+                {t.label}
+                <ArrowUpRight aria-hidden className="size-3.5" />
+                <span className="sr-only"> (opens Google Maps)</span>
+              </a>
+            ))}
+          </p>
+        )}
 
       {where && where.here.length > 0 && (
         <section className="mt-(--space-4)">

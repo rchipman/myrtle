@@ -121,7 +121,8 @@ are Powers in the eras they were kingdoms.)
 
 1. **In short**
 2. **Today:** the modern site and country, distance and direction from a city
-   the reader knows
+   the reader knows, and links to see it now (Google Maps satellite view and
+   Street View, where the spot is certain or likely)
 3. **Size:** population estimate and area, by its peak; village, town or city
 4. **Setting:** the landscape around it, water, roads
 5. **Who ruled it:** a short timeline by era
@@ -136,7 +137,8 @@ are Powers in the eras they were kingdoms.)
 ## Landmark (mountain, river, sea, spring, valley, desert, camp)
 
 1. **In short**
-2. **Today:** modern name and country, distance from a city the reader knows
+2. **Today:** modern name and country, distance from a city the reader knows,
+   and the satellite and Street View links
 3. **Facts:** height, length, depth, or area
 4. **Landscape:** climate, plants and animals
 5. **Its part in life:** border, crossing, water source, trade route, refuge
