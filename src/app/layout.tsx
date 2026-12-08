@@ -14,7 +14,7 @@ import { CameFromRecorder } from "@/components/shell/came-from";
 export const metadata: Metadata = {
   title: { default: "Myrtle", template: "%s · Myrtle" },
   description:
-    "The whole story of the Bible, in plain words: its people, places and big ideas, with every claim showing its sources.",
+    "Step into the world of the Bible: the text itself, read aloud and set among its people, places, maps, art and history, with every claim showing its sources.",
 };
 
 export const viewport: Viewport = {

@@ -43,11 +43,12 @@ export function Hero({ as: Heading = "h1" }: { as?: "h1" | "h2" }) {
           className="absolute -inset-x-10 -inset-y-8 -z-10 rounded-[3rem] bg-page/80 blur-2xl"
         />
         <Heading className="type-headline-l text-balance lg:type-headline-xl">
-          The whole story of the Bible, in plain words.
+          Step into the world of the Bible.
         </Heading>
-        <p className="mt-(--space-4) max-w-[32ch] type-lead text-ink-muted">
-          From Creation through the early church and beyond. Every claim shows
-          its sources and how sure we can be.
+        <p className="mt-(--space-4) max-w-[36ch] type-lead text-ink-muted">
+          The Bible itself, read aloud and set in its world: the people, places,
+          maps, art and history around every chapter. Every claim shows its
+          sources and how sure we can be.
         </p>
         <div className="mt-(--space-6) flex flex-wrap gap-(--space-3)">
           {/* the welcome's two ways in, in the same words (Rob, 2026-12-08) */}
