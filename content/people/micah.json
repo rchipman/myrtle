@@ -1,0 +1,56 @@
+{
+  "kind": "person",
+  "id": "micah",
+  "name": "Micah",
+  "aliases": [],
+  "say": {
+    "respell": "MY-kuh"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "מִיכָה",
+    "translit": "Mikhah"
+  },
+  "placeholder": "man-patriarchs",
+  "summary": "A man in the hill country of Ephraim who made an idol with silver he had taken from his mother. The Danites stole the idol and his priest.",
+  "claims": [
+    {
+      "text": "Micah returned eleven hundred shekels of silver to his mother, and an idol was made from part of it.",
+      "certainty": "scripture",
+      "refs": ["Judg 17:2-4"]
+    },
+    {
+      "text": "He hired a young Levite as his priest.",
+      "certainty": "scripture",
+      "refs": ["Judg 17:10-13"]
+    },
+    {
+      "text": "The Danites took his idol and his priest to Laish.",
+      "certainty": "scripture",
+      "refs": ["Judg 18:14-27"]
+    },
+    {
+      "text": "Scholars read the story of Micah's idol as a critique, but of whom is debated.",
+      "certainty": "debated",
+      "sources": ["wikipedia-book-of-judges", "wikipedia-micahs-idol"],
+      "positions": [
+        {
+          "label": "A slur on Dan",
+          "text": "Many textual scholars think it was meant to discredit the later shrine at Dan.",
+          "sources": ["wikipedia-micahs-idol"]
+        },
+        {
+          "label": "A case for a king",
+          "text": "Others stress the refrain that there was no king, and read it as an argument for kingship.",
+          "sources": ["wikipedia-book-of-judges"]
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "passages": ["Judg 17:1-18:31"],
+    "people": [],
+    "places": ["dan"]
+  },
+  "status": "draft"
+}

@@ -1,0 +1,33 @@
+{
+  "book": "judges",
+  "chapter": 2,
+  "quotes": [
+    {
+      "id": "q1",
+      "from": [1, 66],
+      "to": [3, 143],
+      "text": "“I brought you up out of Egypt and led you into the land that I had promised to your fathers, and I said, ‘I will never break My covenant with you, and you are not to make a covenant with the people of this land, but you shall tear down their altars.’ Yet you have not obeyed My voice. What is this you have done? So now I tell you that I will not drive out these people before you; they will be thorns in your sides, and their gods will be a snare to you.”",
+      "checked": true,
+      "label": "the angel of the LORD",
+      "note": "The angel of the LORD speaks for God here; readers differ on whether the angel is God himself or a messenger."
+    },
+    {
+      "id": "q2",
+      "from": [1, 172],
+      "to": [2, 103],
+      "text": "‘I will never break My covenant with you, and you are not to make a covenant with the people of this land, but you shall tear down their altars.’",
+      "checked": true,
+      "within": "q1",
+      "label": "the angel of the LORD",
+      "note": "The angel of the LORD speaks for God here; readers differ on whether the angel is God himself or a messenger."
+    },
+    {
+      "id": "q3",
+      "from": [20, 61],
+      "to": [22, 108],
+      "text": "“Because this nation has transgressed the covenant I laid down for their fathers and has not heeded My voice, I will no longer drive out before them any of the nations Joshua left when he died. In this way I will test whether Israel will keep the way of the LORD by walking in it as their fathers did.”",
+      "checked": true,
+      "who": "lord"
+    }
+  ]
+}

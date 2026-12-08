@@ -1,0 +1,59 @@
+{
+  "id": "ehud-the-left-handed-quiz",
+  "idea": "ehud-the-left-handed",
+  "book": "judges",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Which king ruled over Israel before Ehud?",
+      "choices": [
+        "Eglon of Moab",
+        "Jabin of Hazor",
+        "Sisera of Harosheth",
+        "Cushan-rishathaim"
+      ],
+      "answer": 0,
+      "explanation": "The Israelites served Eglon king of Moab eighteen years.",
+      "ref": "Judg 3:14",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What was unusual about Ehud?",
+      "choices": [
+        "He was very tall",
+        "He was left-handed",
+        "He was a priest",
+        "He was blind"
+      ],
+      "answer": 1,
+      "explanation": "He raised up Ehud son of Gera, a left-handed Benjamite.",
+      "ref": "Judg 3:15",
+      "page": 1
+    },
+    {
+      "id": "q3",
+      "prompt": "What did Ehud tell the king before he struck?",
+      "choices": [
+        "I bring more silver",
+        "Israel surrenders",
+        "I have a word from God for you",
+        "Your army is coming"
+      ],
+      "answer": 2,
+      "explanation": "I have a word from God for you, Ehud said, and the king rose from his seat.",
+      "ref": "Judg 3:20",
+      "page": 2
+    },
+    {
+      "id": "q4",
+      "prompt": "What did Shamgar use against the Philistines?",
+      "choices": ["A jawbone", "A sling", "A tent peg", "An oxgoad"],
+      "answer": 3,
+      "explanation": "He struck down six hundred Philistines with an oxgoad.",
+      "ref": "Judg 3:31",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

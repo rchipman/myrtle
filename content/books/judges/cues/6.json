@@ -1,0 +1,62 @@
+{
+  "cues": [
+    {
+      "at": "1-10",
+      "to": "name:midian"
+    },
+    {
+      "at": "11-24",
+      "to": "event:gideon-called"
+    },
+    {
+      "at": "25-32",
+      "to": "word:asherah-pole"
+    },
+    {
+      "at": "33-40",
+      "to": "idea:the-fleece"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-10",
+      "title": "Midian like locusts",
+      "notes": [
+        {
+          "at": "5",
+          "text": "Camels let desert raiders travel far and fast, then disappear again with the harvest."
+        }
+      ]
+    },
+    {
+      "at": "11-24",
+      "title": "The angel in Ophrah",
+      "place": "ophrah",
+      "cast": ["gideon"],
+      "notes": [
+        {
+          "at": "11",
+          "text": "Threshing in a winepress was a way to hide grain. A winepress was a pit cut into rock, out of sight."
+        }
+      ]
+    },
+    {
+      "at": "25-32",
+      "title": "Baal's altar torn down",
+      "place": "ophrah",
+      "cast": ["gideon", "joash"]
+    },
+    {
+      "at": "33-40",
+      "title": "The fleece",
+      "place": "ophrah",
+      "cast": ["gideon"],
+      "notes": [
+        {
+          "at": "37",
+          "text": "Wool soaks up dew. A wet fleece on dry ground, or the reverse, would be hard to explain as chance."
+        }
+      ]
+    }
+  ]
+}

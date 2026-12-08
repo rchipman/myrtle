@@ -1,0 +1,59 @@
+{
+  "id": "the-lord-will-rule-over-you-quiz",
+  "idea": "the-lord-will-rule-over-you",
+  "book": "judges",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What did the people ask Gideon to do?",
+      "choices": [
+        "Rule over them, with his son and grandson",
+        "Build a temple",
+        "Lead them back to Egypt",
+        "Fight the Philistines"
+      ],
+      "answer": 0,
+      "explanation": "Rule over us, you and your son and grandson.",
+      "ref": "Judg 8:22",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What was Gideon's answer?",
+      "choices": [
+        "Yes, gladly",
+        "The LORD shall rule over you",
+        "Only my son will rule",
+        "Ask Deborah"
+      ],
+      "answer": 1,
+      "explanation": "I will not rule over you, nor will my son. The LORD shall rule over you.",
+      "ref": "Judg 8:23",
+      "page": 1
+    },
+    {
+      "id": "q3",
+      "prompt": "What did Gideon make from the gold earrings?",
+      "choices": ["A crown", "A golden calf", "An ephod", "A lampstand"],
+      "answer": 2,
+      "explanation": "From all this Gideon made an ephod, which he placed in Ophrah.",
+      "ref": "Judg 8:27",
+      "page": 2
+    },
+    {
+      "id": "q4",
+      "prompt": "What did Israel do as soon as Gideon died?",
+      "choices": [
+        "Made Abimelech king",
+        "Built a temple",
+        "Went to war with Moab",
+        "Turned to the Baals"
+      ],
+      "answer": 3,
+      "explanation": "They prostituted themselves with the Baals and set up Baal-berith as their god.",
+      "ref": "Judg 8:33",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

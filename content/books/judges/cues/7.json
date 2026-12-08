@@ -1,0 +1,70 @@
+{
+  "cues": [
+    {
+      "at": "1-8",
+      "to": "idea:gideons-three-hundred"
+    },
+    {
+      "at": "9-15",
+      "to": "name:purah"
+    },
+    {
+      "at": "16-22",
+      "to": "word:rams-horn"
+    },
+    {
+      "at": "23-25",
+      "to": "name:oreb"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-8",
+      "title": "Too many men",
+      "place": "harod",
+      "cast": ["gideon"],
+      "notes": [
+        {
+          "at": "5",
+          "text": "Scholars and preachers have argued for centuries about why lapping men were chosen. The text only says God chose them."
+        }
+      ]
+    },
+    {
+      "at": "9-15",
+      "title": "A dream of a barley loaf",
+      "place": "moreh",
+      "cast": ["gideon", "purah"],
+      "notes": [
+        {
+          "at": "13",
+          "text": "Barley was the cheaper grain, often eaten by the poor. A barley loaf is a picture of small, farming Israel."
+        }
+      ]
+    },
+    {
+      "at": "16-22",
+      "title": "Horns, jars and torches",
+      "place": "moreh",
+      "cast": ["gideon"],
+      "notes": [
+        {
+          "at": "19",
+          "text": "The middle watch began around ten at night. The new guards had just taken their posts."
+        }
+      ]
+    },
+    {
+      "at": "23-25",
+      "title": "Oreb and Zeeb",
+      "place": "jordan",
+      "cast": ["oreb", "zeeb"],
+      "notes": [
+        {
+          "at": "25",
+          "text": "Oreb means raven and Zeeb means wolf."
+        }
+      ]
+    }
+  ]
+}

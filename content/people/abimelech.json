@@ -1,0 +1,44 @@
+{
+  "kind": "person",
+  "id": "abimelech",
+  "name": "Abimelech",
+  "aliases": [],
+  "say": {
+    "respell": "uh-BIM-uh-lek"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "אֲבִימֶלֶךְ",
+    "translit": "ʾAvimelekh"
+  },
+  "placeholder": "man-patriarchs",
+  "summary": "A son of Gideon who killed seventy of his brothers to rule Shechem. He reigned three years and died at Thebez.",
+  "claims": [
+    {
+      "text": "Abimelech killed his seventy brothers on one stone, and only Jotham escaped.",
+      "certainty": "scripture",
+      "refs": ["Judg 9:5"]
+    },
+    {
+      "text": "The leaders of Shechem made him king.",
+      "certainty": "scripture",
+      "refs": ["Judg 9:6"]
+    },
+    {
+      "text": "A woman dropped a millstone on him at Thebez, and he died.",
+      "certainty": "scripture",
+      "refs": ["Judg 9:53-54"]
+    },
+    {
+      "text": "Jotham's fable against him is one of very few fables in the Hebrew Bible.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-jothams-parable"]
+    }
+  ],
+  "tags": {
+    "passages": ["Judg 9:1-57"],
+    "people": ["gideon"],
+    "places": ["shechem"]
+  },
+  "status": "draft"
+}

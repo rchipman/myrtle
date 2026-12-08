@@ -1,0 +1,51 @@
+{
+  "kind": "person",
+  "id": "sisera",
+  "name": "Sisera",
+  "aliases": [],
+  "say": {
+    "respell": "SIS-er-uh"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "סִיסְרָא",
+    "translit": "Sisra"
+  },
+  "placeholder": "man-patriarchs",
+  "summary": "The commander of the Canaanite army of King Jabin, with nine hundred iron chariots. He fled on foot from Barak and died in Jael's tent.",
+  "claims": [
+    {
+      "text": "Sisera commanded Jabin's army and had nine hundred chariots of iron.",
+      "certainty": "scripture",
+      "refs": ["Judg 4:2-3"]
+    },
+    {
+      "text": "Deborah's song pictures his mother waiting at the window for him to come home.",
+      "certainty": "scripture",
+      "refs": ["Judg 5:28"]
+    },
+    {
+      "text": "The Song of Deborah, which tells of Sisera's death, may be very old, but its date is debated.",
+      "certainty": "debated",
+      "sources": ["wikipedia-deborah"],
+      "positions": [
+        {
+          "label": "Very early",
+          "text": "Michael Coogan dates it as early as the 12th century BC.",
+          "sources": ["wikipedia-deborah"]
+        },
+        {
+          "label": "Later",
+          "text": "Israel Finkelstein sets its background in the early 10th century BC, and Serge Frolov dates the text to about 700 to 450 BC.",
+          "sources": ["wikipedia-deborah"]
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "passages": ["Judg 4:2-22", "Judg 5:20-30"],
+    "people": ["barak", "jael", "deborah"],
+    "places": ["kishon"]
+  },
+  "status": "draft"
+}

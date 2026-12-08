@@ -1,0 +1,37 @@
+{
+  "id": "judges-chapter-12",
+  "book": "judges",
+  "chapter": 12,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "How did Ephraim threaten Jephthah?",
+      "choices": [
+        "To take his cattle",
+        "To burn his house down with him inside",
+        "To join the Ammonites",
+        "To make a new judge"
+      ],
+      "answer": 1,
+      "explanation": "We will burn your house down with you inside!",
+      "ref": "Judg 12:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "How many Ephraimites were killed at the fords of the Jordan?",
+      "choices": ["4,200", "12,000", "42,000", "420,000"],
+      "answer": 2,
+      "explanation": "So at that time 42,000 Ephraimites were killed.",
+      "ref": "Judg 12:6"
+    },
+    {
+      "id": "q3",
+      "prompt": "Which judge came from Bethlehem?",
+      "choices": ["Elon", "Abdon", "Tola", "Ibzan"],
+      "answer": 3,
+      "explanation": "After Jephthah, Ibzan of Bethlehem judged Israel.",
+      "ref": "Judg 12:8"
+    }
+  ],
+  "status": "draft"
+}

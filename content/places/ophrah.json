@@ -1,0 +1,40 @@
+{
+  "kind": "place",
+  "id": "ophrah",
+  "name": "Ophrah",
+  "say": {
+    "respell": "OF-ruh"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "עׇפְרָה",
+    "translit": "ʿOfrah"
+  },
+  "aliases": [],
+  "placeholder": "place-israel",
+  "summary": "Gideon's hometown in Manasseh, where he built the altar called The LORD Is Peace. Its exact site is unknown.",
+  "claims": [
+    {
+      "text": "The angel of the LORD sat under the oak in Ophrah, where Gideon was threshing wheat.",
+      "certainty": "scripture",
+      "refs": ["Judg 6:11"]
+    },
+    {
+      "text": "Gideon built an altar there called The LORD Is Peace, and later set up a gold ephod there.",
+      "certainty": "scripture",
+      "refs": ["Judg 6:24", "Judg 8:27"]
+    }
+  ],
+  "tags": {
+    "passages": ["Judg 6:11-24", "Judg 8:27", "Judg 9:5"],
+    "people": ["gideon", "abimelech"],
+    "places": []
+  },
+  "location": {
+    "lat": 32.6057,
+    "lon": 35.29,
+    "confidence": "uncertain",
+    "sources": ["openbible-geocoding"]
+  },
+  "status": "draft"
+}

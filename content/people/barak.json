@@ -1,0 +1,39 @@
+{
+  "kind": "person",
+  "id": "barak",
+  "name": "Barak",
+  "aliases": [],
+  "say": {
+    "respell": "BAIR-uk"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "בָּרָק",
+    "translit": "Baraq"
+  },
+  "placeholder": "man-patriarchs",
+  "summary": "The commander Deborah sent against Sisera. He would not go unless she went too, and he led ten thousand men down from Mount Tabor.",
+  "claims": [
+    {
+      "text": "Barak said he would go only if Deborah went with him.",
+      "certainty": "scripture",
+      "refs": ["Judg 4:8"]
+    },
+    {
+      "text": "Barak came down from Mount Tabor with ten thousand men and routed Sisera's army.",
+      "certainty": "scripture",
+      "refs": ["Judg 4:14-16"]
+    },
+    {
+      "text": "Hebrews names Barak among those who acted by faith.",
+      "certainty": "scripture",
+      "refs": ["Heb 11:32"]
+    }
+  ],
+  "tags": {
+    "passages": ["Judg 4:6-5:15", "Heb 11:32"],
+    "people": ["deborah", "sisera"],
+    "places": ["mount-tabor", "kishon"]
+  },
+  "status": "draft"
+}

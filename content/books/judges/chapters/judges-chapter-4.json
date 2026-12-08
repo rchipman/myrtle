@@ -1,0 +1,37 @@
+{
+  "id": "judges-chapter-4",
+  "book": "judges",
+  "chapter": 4,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "In which city did Jabin king of Canaan reign?",
+      "choices": ["Megiddo", "Hazor", "Jericho", "Shechem"],
+      "answer": 1,
+      "explanation": "The LORD sold them into the hand of Jabin king of Canaan, who reigned in Hazor.",
+      "ref": "Judg 4:2"
+    },
+    {
+      "id": "q2",
+      "prompt": "How many chariots of iron did Jabin have?",
+      "choices": [
+        "Three hundred",
+        "Six hundred",
+        "Nine hundred",
+        "Twelve hundred"
+      ],
+      "answer": 2,
+      "explanation": "Jabin had nine hundred chariots of iron.",
+      "ref": "Judg 4:3"
+    },
+    {
+      "id": "q3",
+      "prompt": "What did Jael give Sisera when he asked for water?",
+      "choices": ["Wine", "Bread", "Honey", "Milk"],
+      "answer": 3,
+      "explanation": "She opened a skin of milk, gave him a drink, and covered him again.",
+      "ref": "Judg 4:19"
+    }
+  ],
+  "status": "draft"
+}

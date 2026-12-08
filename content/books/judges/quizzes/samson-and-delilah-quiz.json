@@ -1,0 +1,59 @@
+{
+  "id": "samson-and-delilah-quiz",
+  "idea": "samson-and-delilah",
+  "book": "judges",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "How much did each Philistine lord offer Delilah?",
+      "choices": [
+        "Eleven hundred shekels of silver",
+        "Thirty pieces of silver",
+        "A field in Gaza",
+        "A gold crown"
+      ],
+      "answer": 0,
+      "explanation": "Each one of us will give you eleven hundred shekels of silver.",
+      "ref": "Judg 16:5",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What was the true secret of Samson's strength?",
+      "choices": [
+        "Fresh bowstrings",
+        "His uncut hair as a Nazirite",
+        "A magic ring",
+        "His mother's prayers"
+      ],
+      "answer": 1,
+      "explanation": "My hair has never been cut, because I have been a Nazirite to God.",
+      "ref": "Judg 16:17",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "What did Samson not know when he woke?",
+      "choices": [
+        "That he was in Gaza",
+        "That Delilah had left",
+        "That the LORD had departed from him",
+        "That it was night"
+      ],
+      "answer": 2,
+      "explanation": "He did not know that the LORD had departed from him.",
+      "ref": "Judg 16:20",
+      "page": 2
+    },
+    {
+      "id": "q4",
+      "prompt": "Which god's temple did Samson bring down?",
+      "choices": ["Baal", "Chemosh", "Molech", "Dagon"],
+      "answer": 3,
+      "explanation": "The lords of the Philistines gathered to offer a great sacrifice to their god Dagon.",
+      "ref": "Judg 16:23",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,185 @@
+{
+  "events": [
+    {
+      "id": "othniel-takes-debir",
+      "title": "Othniel takes Debir",
+      "kind": "battle",
+      "ref": "Judg 1:11-15",
+      "text": "Caleb promises his daughter Acsah to whoever takes Kiriath-sepher, and his nephew Othniel captures it.",
+      "place": "debir",
+      "status": "draft"
+    },
+    {
+      "id": "weeping-at-bochim",
+      "title": "The people weep at Bochim",
+      "kind": "other",
+      "ref": "Judg 2:1-5",
+      "text": "The angel of the LORD warns that the peoples left in the land will be thorns in Israel’s sides, and the people weep.",
+      "location": {
+        "name": "Bochim, near Bethel (place unknown)",
+        "lat": 31.93,
+        "lon": 35.24,
+        "confidence": "uncertain"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "ehud-and-eglon",
+      "title": "Ehud kills Eglon king of Moab",
+      "kind": "battle",
+      "ref": "Judg 3:12-30",
+      "text": "Ehud brings tribute to Eglon, who has taken the City of Palms, and kills him in his upper room.",
+      "place": "jericho",
+      "status": "draft"
+    },
+    {
+      "id": "deborahs-palm",
+      "title": "Deborah judges under her palm",
+      "kind": "meeting",
+      "ref": "Judg 4:4-5",
+      "text": "The prophet Deborah sits under a palm tree between Ramah and Bethel, and Israel comes to her for judgment.",
+      "location": {
+        "name": "The Palm of Deborah, between Ramah and Bethel",
+        "lat": 31.9,
+        "lon": 35.22,
+        "confidence": "uncertain"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "battle-of-the-kishon",
+      "title": "Sisera’s chariots routed at the Kishon",
+      "kind": "battle",
+      "ref": "Judg 4:12-16",
+      "text": "Barak leads ten thousand men down from Mount Tabor, and the LORD throws Sisera’s army into confusion by the Kishon.",
+      "place": "kishon",
+      "status": "draft"
+    },
+    {
+      "id": "jael-and-sisera",
+      "title": "Jael kills Sisera in her tent",
+      "kind": "death",
+      "ref": "Judg 4:17-22",
+      "text": "Sisera flees on foot to the tent of Jael near Kedesh, and she kills him while he sleeps.",
+      "place": "zaanannim",
+      "status": "draft"
+    },
+    {
+      "id": "gideon-called",
+      "title": "Gideon called at Ophrah",
+      "kind": "meeting",
+      "ref": "Judg 6:11-24",
+      "text": "The angel of the LORD finds Gideon threshing wheat in a winepress and calls him a mighty man of valor.",
+      "place": "ophrah",
+      "status": "draft"
+    },
+    {
+      "id": "gideon-at-harod",
+      "title": "Gideon’s three hundred at Harod",
+      "kind": "battle",
+      "ref": "Judg 7:1-22",
+      "text": "God cuts Gideon’s army to three hundred at the spring of Harod, and they rout Midian with horns, jars and torches.",
+      "place": "harod",
+      "status": "draft"
+    },
+    {
+      "id": "abimelech-crowned",
+      "title": "Abimelech made king at Shechem",
+      "kind": "other",
+      "ref": "Judg 9:1-6",
+      "text": "The leaders of Shechem make Abimelech king after he kills his seventy brothers.",
+      "place": "shechem",
+      "status": "draft"
+    },
+    {
+      "id": "jothams-fable",
+      "title": "Jotham calls from Mount Gerizim",
+      "kind": "other",
+      "ref": "Judg 9:7-21",
+      "text": "Jotham shouts down the story of the trees who make a thornbush their king.",
+      "place": "mount-gerizim",
+      "status": "draft"
+    },
+    {
+      "id": "abimelech-dies",
+      "title": "Abimelech dies at Thebez",
+      "kind": "death",
+      "ref": "Judg 9:50-55",
+      "text": "A woman drops a millstone on Abimelech from the tower of Thebez.",
+      "place": "thebez",
+      "status": "draft"
+    },
+    {
+      "id": "jephthah-and-ammon",
+      "title": "Jephthah defeats Ammon",
+      "kind": "battle",
+      "ref": "Judg 11:29-33",
+      "text": "Jephthah makes his vow and leads Gilead to victory over the Ammonites.",
+      "place": "gilead",
+      "status": "draft"
+    },
+    {
+      "id": "shibboleth-at-the-fords",
+      "title": "Shibboleth at the fords of the Jordan",
+      "kind": "battle",
+      "ref": "Judg 12:4-6",
+      "text": "The men of Gilead hold the fords and kill those who cannot say Shibboleth.",
+      "place": "jordan",
+      "status": "draft"
+    },
+    {
+      "id": "samson-at-timnah",
+      "title": "Samson’s wedding at Timnah",
+      "kind": "meeting",
+      "ref": "Judg 14:1-20",
+      "text": "Samson marries a Philistine woman of Timnah and tells his riddle at the wedding feast.",
+      "place": "timnah",
+      "status": "draft"
+    },
+    {
+      "id": "samson-at-lehi",
+      "title": "A thousand men at Lehi",
+      "kind": "battle",
+      "ref": "Judg 15:9-17",
+      "text": "Handed over bound by Judah, Samson breaks the ropes and kills a thousand Philistines with a jawbone.",
+      "place": "lehi",
+      "status": "draft"
+    },
+    {
+      "id": "temple-of-dagon",
+      "title": "Samson brings down Dagon’s temple",
+      "kind": "death",
+      "ref": "Judg 16:23-30",
+      "text": "Blind and mocked at a feast in Gaza, Samson pushes the pillars and the temple falls.",
+      "place": "gaza",
+      "status": "draft"
+    },
+    {
+      "id": "danites-take-laish",
+      "title": "The Danites take Laish",
+      "kind": "battle",
+      "ref": "Judg 18:27-31",
+      "text": "The Danites burn the quiet town of Laish, rebuild it as Dan and set up Micah’s idol.",
+      "place": "dan",
+      "status": "draft"
+    },
+    {
+      "id": "crime-at-gibeah",
+      "title": "The crime at Gibeah and the war on Benjamin",
+      "kind": "battle",
+      "ref": "Judg 19:22-20:48",
+      "text": "The abuse and death of the Levite’s concubine leads all Israel to war against Benjamin.",
+      "place": "gibeah",
+      "status": "draft"
+    },
+    {
+      "id": "dancers-at-shiloh",
+      "title": "The dancers at Shiloh",
+      "kind": "other",
+      "ref": "Judg 21:19-23",
+      "text": "The surviving Benjamites are told to seize wives from the young women dancing at the yearly feast at Shiloh.",
+      "place": "shiloh",
+      "status": "draft"
+    }
+  ]
+}

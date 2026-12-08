@@ -1,0 +1,39 @@
+{
+  "kind": "person",
+  "id": "deborah",
+  "name": "Deborah",
+  "aliases": [],
+  "say": {
+    "respell": "DEB-er-uh"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "דְּבוֹרָה",
+    "translit": "Devorah"
+  },
+  "placeholder": "woman-patriarchs",
+  "summary": "A prophetess who judged Israel under a palm tree in the hill country of Ephraim. She sent Barak to fight Sisera, and the song in Judges 5 is sung in her name.",
+  "claims": [
+    {
+      "text": "Deborah, a prophetess and the wife of Lappidoth, was judging Israel and sat under the Palm of Deborah between Ramah and Bethel.",
+      "certainty": "scripture",
+      "refs": ["Judg 4:4-5"]
+    },
+    {
+      "text": "She called herself a mother in Israel.",
+      "certainty": "scripture",
+      "refs": ["Judg 5:7"]
+    },
+    {
+      "text": "She is the only woman judge named in the Hebrew Bible. Her name means bee.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-deborah"]
+    }
+  ],
+  "tags": {
+    "passages": ["Judg 4:1-5:31"],
+    "people": ["barak", "jael", "sisera"],
+    "places": ["mount-tabor", "bethel"]
+  },
+  "status": "draft"
+}

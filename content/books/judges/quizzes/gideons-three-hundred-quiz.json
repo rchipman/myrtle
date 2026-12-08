@@ -1,0 +1,59 @@
+{
+  "id": "gideons-three-hundred-quiz",
+  "idea": "gideons-three-hundred",
+  "book": "judges",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Why did God say Gideon had too many men?",
+      "choices": [
+        "Israel would boast that its own hand saved it",
+        "There was not enough food",
+        "The camp was too small",
+        "They were not trained"
+      ],
+      "answer": 0,
+      "explanation": "Lest Israel glorify themselves over Me, saying, My own hand has saved me.",
+      "ref": "Judg 7:2",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "How many men did Gideon keep?",
+      "choices": ["Thirty", "Three hundred", "Three thousand", "Ten thousand"],
+      "answer": 1,
+      "explanation": "The number of those who lapped the water was three hundred men.",
+      "ref": "Judg 7:6",
+      "page": 1
+    },
+    {
+      "id": "q3",
+      "prompt": "What did the Midianite soldier dream about?",
+      "choices": [
+        "A falling star",
+        "A flood",
+        "A loaf of barley bread",
+        "A lion"
+      ],
+      "answer": 2,
+      "explanation": "I saw a loaf of barley bread come tumbling into the Midianite camp.",
+      "ref": "Judg 7:13",
+      "page": 2
+    },
+    {
+      "id": "q4",
+      "prompt": "What did Gideon's men shout?",
+      "choices": [
+        "The walls will fall",
+        "Long live the king",
+        "Midian has fallen",
+        "A sword for the LORD and for Gideon"
+      ],
+      "answer": 3,
+      "explanation": "They shouted, A sword for the LORD and for Gideon!",
+      "ref": "Judg 7:20",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

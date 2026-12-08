@@ -1,0 +1,92 @@
+{
+  "id": "the-song-of-deborah",
+  "book": "judges",
+  "arc": "early-judges",
+  "order": 5,
+  "title": "The Song of Deborah",
+  "body": [
+    "After the battle Deborah and Barak sing. Their song tells the same story as a poem. Before the war the roads were empty and village life had stopped, until I, Deborah, arose, **a mother in Israel**. The LORD marched out, the earth shook and the mountains quaked.",
+    "The song names who came and who stayed home. Ephraim, Benjamin, Zebulun, Naphtali and Issachar came down to fight. Reuben sat among the sheepfolds, Dan lingered by the ships, and Asher stayed at the coast. From the heavens the stars fought against Sisera, and the River Kishon swept his army away.",
+    "The song ends with two women. Most blessed among women is Jael, it sings, and it tells her deed in vivid poetry. Then it turns to Sisera's mother, peering through her window and asking why his chariot is so slow. Her ladies assure her he must be dividing the spoil. The song closes with a prayer that the LORD's friends shine like the rising sun."
+  ],
+  "heads": ["Who came and who stayed home", "Two women"],
+  "verses": ["Judg 5:1-11", "Judg 5:12-23", "Judg 5:24-31"],
+  "deeper": [
+    "The song is a separate telling of chapter 4, and the two do not match in every detail. In the poem, six tribes fight, while the story in prose names only Zebulun and Naphtali (Judg 4:6; 5:14-18).",
+    "Susan Niditch points out that the song celebrates two women, Deborah and Jael, and sets them beside a third, the mother of Sisera waiting at her window.",
+    "The stars fighting from their courses and the flooding Kishon may picture a storm that bogged down the chariots, but the song itself gives the victory to the LORD (Judg 5:4, 20-21)."
+  ],
+  "quotes": [
+    {
+      "ref": "Judg 5:7",
+      "translation": "BSB",
+      "text": "Life in the villages ceased; it ended in Israel, until I, Deborah, arose, a mother in Israel."
+    },
+    {
+      "ref": "Judg 5:20",
+      "translation": "BSB",
+      "text": "From the heavens the stars fought; from their courses they fought against Sisera."
+    },
+    {
+      "ref": "Judg 5:28",
+      "translation": "BSB",
+      "text": "Sisera’s mother looked through the window; she peered through the lattice and lamented: ‘Why is his chariot so long in coming? What has delayed the clatter of his chariots?’"
+    }
+  ],
+  "whereToRead": ["Judg 5:1-31"],
+  "claims": [
+    {
+      "text": "Deborah and Barak sang a song on the day of the victory.",
+      "certainty": "scripture",
+      "refs": ["Judg 5:1"]
+    },
+    {
+      "text": "Deborah calls herself a mother in Israel.",
+      "certainty": "scripture",
+      "refs": ["Judg 5:7"]
+    },
+    {
+      "text": "The song praises some tribes for coming and blames Reuben, Gilead, Dan and Asher for staying away.",
+      "certainty": "scripture",
+      "refs": ["Judg 5:14-18"]
+    },
+    {
+      "text": "The song says the stars fought against Sisera and the Kishon swept the enemy away.",
+      "certainty": "scripture",
+      "refs": ["Judg 5:20-21"]
+    },
+    {
+      "text": "The song pictures Sisera's mother at her window, waiting for him.",
+      "certainty": "scripture",
+      "refs": ["Judg 5:28-30"]
+    },
+    {
+      "text": "The Song of Deborah may be one of the oldest pieces of Hebrew poetry, but its date is debated.",
+      "certainty": "debated",
+      "sources": ["wikipedia-deborah", "wikipedia-song-of-deborah"],
+      "positions": [
+        {
+          "label": "Very early",
+          "text": "Michael Coogan dates it as early as the 12th century BC, and Ronald Hendel and Jan Joosten place it before or at the start of the monarchy.",
+          "sources": ["wikipedia-deborah"]
+        },
+        {
+          "label": "Later",
+          "text": "Israel Finkelstein sets its background in the early 10th century BC, and Serge Frolov dates the text to about 700 to 450 BC.",
+          "sources": ["wikipedia-deborah"]
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "passages": ["Judg 5:1-31"],
+    "people": ["deborah", "barak", "jael", "sisera"],
+    "places": ["kishon", "mount-tabor"],
+    "themes": ["faith", "loyalty"]
+  },
+  "card": {
+    "summary": "Deborah and Barak sing the victory: the tribes who came, the tribes who stayed home, and the stars that fought against Sisera.",
+    "quote": 1
+  },
+  "status": "draft"
+}

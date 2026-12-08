@@ -1,0 +1,42 @@
+{
+  "id": "judges-chapter-7",
+  "book": "judges",
+  "chapter": 7,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Where did Gideon and his men camp?",
+      "choices": [
+        "By the Dead Sea",
+        "At Mount Tabor",
+        "Beside the spring of Harod",
+        "At Shiloh"
+      ],
+      "answer": 2,
+      "explanation": "Jerubbaal and all the men with him camped beside the spring of Harod.",
+      "ref": "Judg 7:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "How many men turned back because they were afraid?",
+      "choices": [
+        "Three hundred",
+        "Ten thousand",
+        "Thirty-two thousand",
+        "Twenty-two thousand"
+      ],
+      "answer": 3,
+      "explanation": "So twenty-two thousand of them turned back, but ten thousand remained.",
+      "ref": "Judg 7:3"
+    },
+    {
+      "id": "q3",
+      "prompt": "Which servant went down with Gideon to the enemy camp?",
+      "choices": ["Purah", "Jether", "Zebul", "Gaal"],
+      "answer": 0,
+      "explanation": "Go down to the camp with your servant Purah and listen to what they are saying.",
+      "ref": "Judg 7:10-11"
+    }
+  ],
+  "status": "draft"
+}

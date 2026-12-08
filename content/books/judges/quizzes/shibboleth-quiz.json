@@ -1,0 +1,49 @@
+{
+  "id": "shibboleth-quiz",
+  "idea": "shibboleth",
+  "book": "judges",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Why were the men of Ephraim angry with Jephthah?",
+      "choices": [
+        "He fought Ammon without calling them",
+        "He took their land",
+        "He married an Ephraimite",
+        "He moved the ark"
+      ],
+      "answer": 0,
+      "explanation": "Why have you crossed over to fight the Ammonites without calling us to go with you?",
+      "ref": "Judg 12:1",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What word did the Gileadites ask fugitives to say?",
+      "choices": ["Shalom", "Shibboleth", "Hallelujah", "Amen"],
+      "answer": 1,
+      "explanation": "They told him, Please say Shibboleth.",
+      "ref": "Judg 12:6",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "How long did Jephthah judge Israel?",
+      "choices": ["Twenty years", "Forty years", "Six years", "Eighty years"],
+      "answer": 2,
+      "explanation": "Jephthah judged Israel six years.",
+      "ref": "Judg 12:7",
+      "page": 2
+    },
+    {
+      "id": "q4",
+      "prompt": "Whose sons and grandsons rode on seventy donkeys?",
+      "choices": ["Ibzan", "Elon", "Jair", "Abdon"],
+      "answer": 3,
+      "explanation": "Abdon had forty sons and thirty grandsons, who rode on seventy donkeys.",
+      "ref": "Judg 12:13-14",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

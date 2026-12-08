@@ -1,0 +1,45 @@
+{
+  "kind": "place",
+  "id": "dan",
+  "name": "Dan",
+  "say": {
+    "respell": "DAN"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "דָּן",
+    "translit": "Dan"
+  },
+  "aliases": ["Laish"],
+  "placeholder": "place-israel",
+  "summary": "A city at the foot of Mount Hermon, by one of the springs of the Jordan. It was called Laish until the Danites took it, and from Dan to Beersheba became a way of saying all Israel.",
+  "claims": [
+    {
+      "text": "The Danites burned Laish, rebuilt it and named it Dan.",
+      "certainty": "scripture",
+      "refs": ["Judg 18:27-29"]
+    },
+    {
+      "text": "Israel came out from Dan to Beersheba.",
+      "certainty": "scripture",
+      "refs": ["Judg 20:1"]
+    },
+    {
+      "text": "The site, Tel Dan, was lived in from the Early Bronze Age through the Iron Age. Its mudbrick gate is dated to about 1750 BC.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-tel-dan"]
+    }
+  ],
+  "tags": {
+    "passages": ["Judg 18:1-31", "Judg 20:1", "1Kgs 12:29"],
+    "people": ["micah"],
+    "places": []
+  },
+  "location": {
+    "lat": 33.24866,
+    "lon": 35.652483,
+    "confidence": "certain",
+    "sources": ["openbible-geocoding"]
+  },
+  "status": "draft"
+}

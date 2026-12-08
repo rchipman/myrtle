@@ -1,0 +1,45 @@
+{
+  "kind": "place",
+  "id": "gaza",
+  "name": "Gaza",
+  "say": {
+    "respell": "GAH-zuh"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "עַזָּה",
+    "translit": "ʿAzzah"
+  },
+  "aliases": [],
+  "placeholder": "place-israel",
+  "summary": "One of the five Philistine cities, on the coast of southern Canaan. Samson carried off its gate and died in its temple of Dagon.",
+  "claims": [
+    {
+      "text": "Samson pulled up the doors of the city gate of Gaza and carried them off.",
+      "certainty": "scripture",
+      "refs": ["Judg 16:1-3"]
+    },
+    {
+      "text": "The Philistines brought the blinded Samson to Gaza and set him grinding grain.",
+      "certainty": "scripture",
+      "refs": ["Judg 16:21"]
+    },
+    {
+      "text": "Gaza was one of five Philistine cities, with Ashdod, Ashkelon, Ekron and Gath.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-philistines"]
+    }
+  ],
+  "tags": {
+    "passages": ["Judg 16:1-31", "Acts 8:26"],
+    "people": ["samson"],
+    "places": []
+  },
+  "location": {
+    "lat": 31.504,
+    "lon": 34.4644,
+    "confidence": "certain",
+    "sources": ["openbible-geocoding"]
+  },
+  "status": "draft"
+}

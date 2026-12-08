@@ -1,0 +1,51 @@
+{
+  "kind": "person",
+  "id": "jael",
+  "name": "Jael",
+  "aliases": [],
+  "say": {
+    "respell": "JAY-ul"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "יָעֵל",
+    "translit": "Yaʿel"
+  },
+  "placeholder": "woman-patriarchs",
+  "summary": "The wife of Heber the Kenite. When Sisera fled to her tent, she killed him, and Deborah's song calls her most blessed of women in tents.",
+  "claims": [
+    {
+      "text": "Jael killed Sisera in her tent with a tent peg.",
+      "certainty": "scripture",
+      "refs": ["Judg 4:17-21"]
+    },
+    {
+      "text": "Deborah's song calls Jael most blessed among women.",
+      "certainty": "scripture",
+      "refs": ["Judg 5:24"]
+    },
+    {
+      "text": "Readers have judged Jael very differently.",
+      "certainty": "debated",
+      "sources": ["wikipedia-jael"],
+      "positions": [
+        {
+          "label": "A heroine",
+          "text": "The Song of Deborah calls her most blessed of women, and the Talmud says she acted for the sake of Heaven.",
+          "sources": ["wikipedia-jael"]
+        },
+        {
+          "label": "A survivor",
+          "text": "Carol Newsom and Sharon Ringe see her as a survivor caught up in her husband's politics.",
+          "sources": ["wikipedia-jael"]
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "passages": ["Judg 4:17-22", "Judg 5:24-27"],
+    "people": ["sisera", "deborah"],
+    "places": []
+  },
+  "status": "draft"
+}

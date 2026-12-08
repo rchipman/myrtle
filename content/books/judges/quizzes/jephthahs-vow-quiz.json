@@ -1,0 +1,54 @@
+{
+  "id": "jephthahs-vow-quiz",
+  "idea": "jephthahs-vow",
+  "book": "judges",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Who oppressed Gilead before Jephthah?",
+      "choices": [
+        "The Ammonites",
+        "The Moabites",
+        "The Midianites",
+        "The Philistines"
+      ],
+      "answer": 0,
+      "explanation": "They harassed and oppressed the Israelites in Gilead for eighteen years.",
+      "ref": "Judg 10:8",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "Why had Jephthah been driven out?",
+      "choices": [
+        "He stole from his father",
+        "His mother was a prostitute",
+        "He worshiped Baal",
+        "He killed a man"
+      ],
+      "answer": 1,
+      "explanation": "You shall have no inheritance in our father's house, because you are the son of another woman.",
+      "ref": "Judg 11:2",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "Who came out first to meet Jephthah?",
+      "choices": ["A goat", "His servant", "His daughter", "His wife"],
+      "answer": 2,
+      "explanation": "There was his daughter coming out to meet him with tambourines and dancing!",
+      "ref": "Judg 11:34",
+      "page": 3
+    },
+    {
+      "id": "q4",
+      "prompt": "How many days each year did the young women remember her?",
+      "choices": ["One", "Seven", "Forty", "Four"],
+      "answer": 3,
+      "explanation": "Each year the young women of Israel go out for four days to lament the daughter of Jephthah.",
+      "ref": "Judg 11:40",
+      "page": 4
+    }
+  ],
+  "status": "draft"
+}

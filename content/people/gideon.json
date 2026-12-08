@@ -1,0 +1,56 @@
+{
+  "kind": "person",
+  "id": "gideon",
+  "name": "Gideon",
+  "aliases": ["Jerubbaal"],
+  "say": {
+    "respell": "GID-ee-un"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "גִּדְעוֹן",
+    "translit": "Gidʿon"
+  },
+  "placeholder": "man-patriarchs",
+  "summary": "A farmer from Ophrah who was hiding his wheat from Midian when the angel of the LORD called him. With three hundred men he routed the Midianite camp, then refused to be king.",
+  "claims": [
+    {
+      "text": "Gideon was threshing wheat in a winepress to hide it from the Midianites.",
+      "certainty": "scripture",
+      "refs": ["Judg 6:11"]
+    },
+    {
+      "text": "He tested God twice with a fleece.",
+      "certainty": "scripture",
+      "refs": ["Judg 6:36-40"]
+    },
+    {
+      "text": "He refused to rule, saying the LORD would rule over Israel.",
+      "certainty": "scripture",
+      "refs": ["Judg 8:23"]
+    },
+    {
+      "text": "The meaning of his other name, Jerubbaal, is debated.",
+      "certainty": "debated",
+      "sources": ["wikipedia-gideon"],
+      "positions": [
+        {
+          "label": "Let Baal contend",
+          "text": "The Bible explains it as let Baal contend with him, because he tore down Baal's altar.",
+          "sources": ["wikipedia-gideon"]
+        },
+        {
+          "label": "Let Baal be great",
+          "text": "Lester Grabbe calls that explanation unlikely and suggests it first meant let Baal be great.",
+          "sources": ["wikipedia-gideon"]
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "passages": ["Judg 6:1-8:35", "Heb 11:32"],
+    "people": ["abimelech"],
+    "places": ["ophrah", "midian"]
+  },
+  "status": "draft"
+}

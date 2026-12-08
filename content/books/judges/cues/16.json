@@ -1,0 +1,57 @@
+{
+  "cues": [
+    {
+      "at": "1-3",
+      "to": "name:gaza"
+    },
+    {
+      "at": "4-22",
+      "to": "idea:samson-and-delilah"
+    },
+    {
+      "at": "23-31",
+      "to": "event:temple-of-dagon"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-3",
+      "title": "The gates of Gaza",
+      "place": "gaza",
+      "cast": ["samson"],
+      "notes": [
+        {
+          "at": "3",
+          "text": "Hebron is more than 60 kilometers from Gaza and far up in the hills. The feat is meant to amaze."
+        }
+      ]
+    },
+    {
+      "at": "4-22",
+      "title": "Samson and Delilah",
+      "cast": ["samson", "delilah"],
+      "notes": [
+        {
+          "at": "5",
+          "text": "Eleven hundred shekels from each lord was a fortune. The same sum appears in the next chapter."
+        }
+      ]
+    },
+    {
+      "at": "23-31",
+      "title": "Dagon's temple",
+      "place": "gaza",
+      "cast": ["samson"],
+      "notes": [
+        {
+          "at": "23",
+          "text": "Dagon, or Dagan, was worshiped for centuries in Syria, where he was thought to give good harvests. Only the Bible names him as god of the Philistines."
+        },
+        {
+          "at": "29",
+          "text": "Archaeologists have dug up Philistine temples from these centuries at Tell Qasile, in what is now Tel Aviv."
+        }
+      ]
+    }
+  ]
+}

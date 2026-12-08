@@ -1,0 +1,37 @@
+{
+  "id": "judges-chapter-20",
+  "book": "judges",
+  "chapter": 20,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Where did the Israelites assemble before the LORD?",
+      "choices": ["Shiloh", "Mizpah", "Gilgal", "Hebron"],
+      "answer": 1,
+      "explanation": "The congregation assembled as one man before the LORD at Mizpah.",
+      "ref": "Judg 20:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "How many select left-handers did Benjamin have?",
+      "choices": ["Seventy", "Three hundred", "Seven hundred", "Two thousand"],
+      "answer": 2,
+      "explanation": "There were 700 select left-handers, each of whom could sling a stone at a hair.",
+      "ref": "Judg 20:16"
+    },
+    {
+      "id": "q3",
+      "prompt": "Which priest served before the ark at Bethel in those days?",
+      "choices": [
+        "Eli",
+        "Samuel",
+        "Jonathan son of Gershom",
+        "Phinehas son of Eleazar"
+      ],
+      "answer": 3,
+      "explanation": "Phinehas son of Eleazar, the son of Aaron, served before it.",
+      "ref": "Judg 20:27-28"
+    }
+  ],
+  "status": "draft"
+}

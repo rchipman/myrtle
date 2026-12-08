@@ -1,0 +1,92 @@
+{
+  "id": "shibboleth",
+  "book": "judges",
+  "arc": "jephthah",
+  "order": 12,
+  "title": "Say Shibboleth",
+  "body": [
+    "Ephraim is angry. Why did you fight Ammon without calling us, its men ask Jephthah. We will burn your house down with you inside! Jephthah answers that he did call them, and they did not come. The quarrel turns into a war between the tribes, and the men of Gilead defeat Ephraim.",
+    "The Gileadites hold the fords of the Jordan. When a man tries to cross, they ask if he is from Ephraim. If he says no, they tell him: say **Shibboleth**. Ephraimites say Sibboleth, because they cannot make the sound. Those who fail the test are killed, forty-two thousand in all.",
+    "Jephthah judges six years and dies. After him come three judges the book barely describes. Ibzan of Bethlehem has thirty sons and thirty daughters. Elon judges ten years. Abdon has forty sons and thirty grandsons who ride on seventy donkeys."
+  ],
+  "heads": ["Say Shibboleth", "Small judges"],
+  "verses": ["Judg 12:1-4", "Judg 12:5-7", "Judg 12:8-15"],
+  "deeper": [
+    "Shibboleth is the Hebrew word for an ear of grain, or sometimes a stream. In English it has come to mean any word, custom or sign that marks who belongs to a group.",
+    "Scholars still debate how the test worked. E. A. Speiser thought the word began with a sound Ephraimites could not say; Ronald Hendel thought they heard the Gileadite sound as an s and copied it.",
+    "Ephraim also complained to Gideon about being left out, but Gideon calmed them with gentle words (Judg 8:1-3). Jephthah answers with war, a sign of how much worse things have grown."
+  ],
+  "quotes": [
+    {
+      "ref": "Judg 12:6",
+      "translation": "BSB",
+      "text": "they told him, “Please say Shibboleth.” If he said, “Sibboleth,” because he could not pronounce it correctly, they seized him and killed him at the fords of the Jordan."
+    },
+    {
+      "ref": "Judg 12:5",
+      "translation": "BSB",
+      "text": "The Gileadites captured the fords of the Jordan leading to Ephraim, and whenever a fugitive from Ephraim would say, “Let me cross over,” the Gileadites would ask him, “Are you an Ephraimite?” If he answered, “No,”"
+    },
+    {
+      "ref": "Judg 12:7",
+      "translation": "BSB",
+      "text": "Jephthah judged Israel six years, and when he died, he was buried in one of the cities of Gilead."
+    }
+  ],
+  "whereToRead": ["Judg 12:1-15", "Judg 8:1-3"],
+  "claims": [
+    {
+      "text": "The men of Ephraim threatened to burn Jephthah's house down.",
+      "certainty": "scripture",
+      "refs": ["Judg 12:1"]
+    },
+    {
+      "text": "The Gileadites held the fords of the Jordan and asked fugitives to say Shibboleth.",
+      "certainty": "scripture",
+      "refs": ["Judg 12:5-6"]
+    },
+    {
+      "text": "Jephthah judged Israel six years.",
+      "certainty": "scripture",
+      "refs": ["Judg 12:7"]
+    },
+    {
+      "text": "Ibzan, Elon and Abdon judged Israel after Jephthah.",
+      "certainty": "scripture",
+      "refs": ["Judg 12:8-15"]
+    },
+    {
+      "text": "In English, a shibboleth is a word or custom that marks who is an insider.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-shibboleth"]
+    },
+    {
+      "text": "Exactly how the Ephraimites mispronounced the word is debated.",
+      "certainty": "debated",
+      "sources": ["wikipedia-shibboleth"],
+      "positions": [
+        {
+          "label": "A sound they lacked",
+          "text": "E. A. Speiser argued the word began with a sound the Ephraimites could not produce.",
+          "sources": ["wikipedia-shibboleth"]
+        },
+        {
+          "label": "A sound they misheard",
+          "text": "Ronald Hendel argued they heard the Gileadite sound as s and repeated it that way.",
+          "sources": ["wikipedia-shibboleth"]
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "passages": ["Judg 12:1-15"],
+    "people": ["jephthah"],
+    "places": ["gilead", "jordan-river", "bethlehem"],
+    "themes": ["sin", "loyalty"]
+  },
+  "card": {
+    "summary": "A quarrel between tribes turns into war, and a single word at the river decides who lives. Shibboleth became an English word.",
+    "quote": 0
+  },
+  "status": "draft"
+}

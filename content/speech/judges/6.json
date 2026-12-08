@@ -1,0 +1,202 @@
+{
+  "book": "judges",
+  "chapter": 6,
+  "quotes": [
+    {
+      "id": "q1",
+      "from": [8, 39],
+      "to": [10, 139],
+      "text": "“This is what the LORD, the God of Israel, says: I brought you up out of Egypt, out of the house of slavery. I delivered you out of the hands of Egypt and all your oppressors. I drove them out before you and gave you their land. And I said to you: ‘I am the LORD your God. You must not fear the gods of the Amorites, in whose land you dwell.’ But you did not obey Me.”",
+      "checked": true,
+      "label": "a prophet"
+    },
+    {
+      "id": "q2",
+      "from": [10, 19],
+      "to": [10, 113],
+      "text": "‘I am the LORD your God. You must not fear the gods of the Amorites, in whose land you dwell.’",
+      "checked": true,
+      "within": "q1",
+      "who": "lord"
+    },
+    {
+      "id": "q3",
+      "from": [12, 55],
+      "to": [12, 101],
+      "text": "“The LORD is with you, O mighty man of valor.”",
+      "checked": true,
+      "label": "the angel of the LORD",
+      "note": "The angel of the LORD speaks for God here; readers differ on whether the angel is God himself or a messenger."
+    },
+    {
+      "id": "q4",
+      "from": [13, 0],
+      "to": [13, 18],
+      "text": "“Please, my Lord,”",
+      "checked": true,
+      "who": "gideon"
+    },
+    {
+      "id": "q5",
+      "from": [13, 35],
+      "to": [13, 283],
+      "text": "“if the LORD is with us, why has all this happened to us? And where are all His wonders of which our fathers told us, saying, ‘Has not the LORD brought us up out of Egypt?’ But now the LORD has forsaken us and delivered us into the hand of Midian.”",
+      "checked": true,
+      "who": "gideon"
+    },
+    {
+      "id": "q6",
+      "from": [13, 161],
+      "to": [13, 207],
+      "text": "‘Has not the LORD brought us up out of Egypt?’",
+      "checked": true,
+      "within": "q5",
+      "label": "our fathers"
+    },
+    {
+      "id": "q7",
+      "from": [14, 33],
+      "to": [14, 125],
+      "text": "“Go in the strength you have and save Israel from the hand of Midian. Am I not sending you?”",
+      "checked": true,
+      "who": "lord"
+    },
+    {
+      "id": "q8",
+      "from": [15, 0],
+      "to": [15, 18],
+      "text": "“Please, my Lord,”",
+      "checked": true,
+      "who": "gideon"
+    },
+    {
+      "id": "q9",
+      "from": [15, 35],
+      "to": [15, 147],
+      "text": "“how can I save Israel? Indeed, my clan is the weakest in Manasseh, and I am the youngest in my father’s house.”",
+      "checked": true,
+      "who": "gideon"
+    },
+    {
+      "id": "q10",
+      "from": [16, 0],
+      "to": [16, 28],
+      "text": "“Surely I will be with you,”",
+      "checked": true,
+      "who": "lord"
+    },
+    {
+      "id": "q11",
+      "from": [16, 47],
+      "to": [16, 104],
+      "text": "“and you will strike down all the Midianites as one man.”",
+      "checked": true,
+      "who": "lord"
+    },
+    {
+      "id": "q12",
+      "from": [17, 17],
+      "to": [18, 108],
+      "text": "“If I have found favor in Your sight, give me a sign that it is You speaking with me. Please do not depart from this place until I return to You. Let me bring my offering and set it before You.”",
+      "checked": true,
+      "who": "gideon"
+    },
+    {
+      "id": "q13",
+      "from": [18, 128],
+      "to": [18, 159],
+      "text": "“I will stay until you return.”",
+      "checked": true,
+      "who": "lord"
+    },
+    {
+      "id": "q14",
+      "from": [20, 34],
+      "to": [20, 122],
+      "text": "“Take the meat and the unleavened bread, lay them on this rock, and pour out the broth.”",
+      "checked": true,
+      "label": "the angel of the LORD",
+      "note": "The angel of the LORD speaks for God here; readers differ on whether the angel is God himself or a messenger."
+    },
+    {
+      "id": "q15",
+      "from": [22, 65],
+      "to": [22, 131],
+      "text": "“Oh no, Lord GOD! I have seen the angel of the LORD face to face!”",
+      "checked": true,
+      "who": "gideon"
+    },
+    {
+      "id": "q16",
+      "from": [23, 26],
+      "to": [23, 86],
+      "text": "“Peace be with you. Do not be afraid, for you will not die.”",
+      "checked": true,
+      "who": "lord"
+    },
+    {
+      "id": "q17",
+      "from": [25, 44],
+      "to": [26, 185],
+      "text": "“Take your father’s young bull and a second bull seven years old, tear down your father’s altar to Baal, and cut down the Asherah pole beside it. Then build a proper altar to the LORD your God on the top of this stronghold. And with the wood of the Asherah pole you cut down, take the second bull and offer it as a burnt offering.”",
+      "checked": true,
+      "who": "lord"
+    },
+    {
+      "id": "q18",
+      "from": [29, 0],
+      "to": [29, 15],
+      "text": "“Who did this?”",
+      "checked": true,
+      "label": "the men of the city"
+    },
+    {
+      "id": "q19",
+      "from": [29, 102],
+      "to": [29, 131],
+      "text": "“Gideon son of Joash did it.”",
+      "checked": true,
+      "label": "the men of the city"
+    },
+    {
+      "id": "q20",
+      "from": [30, 40],
+      "to": [30, 153],
+      "text": "“Bring out your son. He must die, because he has torn down Baal’s altar and cut down the Asherah pole beside it.”",
+      "checked": true,
+      "label": "the men of the city"
+    },
+    {
+      "id": "q21",
+      "from": [31, 45],
+      "to": [31, 248],
+      "text": "“Are you contending for Baal? Are you trying to save him? Whoever pleads his case will be put to death by morning! If Baal is a god, let him contend for himself with the one who has torn down his altar.”",
+      "checked": true,
+      "who": "joash-judg-6-11"
+    },
+    {
+      "id": "q22",
+      "from": [32, 60],
+      "to": [32, 88],
+      "text": "“Let Baal contend with him,”",
+      "checked": true,
+      "label": "the name Jerubbaal"
+    },
+    {
+      "id": "q23",
+      "from": [36, 25],
+      "to": [37, 210],
+      "text": "“If You are going to save Israel by my hand, as You have said, then behold, I will place a fleece of wool on the threshing floor. If there is dew only on the fleece and all the ground is dry, then I will know that You are going to save Israel by my hand, as You have said.”",
+      "checked": true,
+      "who": "gideon"
+    },
+    {
+      "id": "q24",
+      "from": [39, 25],
+      "to": [39, 184],
+      "text": "“Do not be angry with me; let me speak one more time. Please allow me one more test with the fleece. This time let it be dry, and the ground covered with dew.”",
+      "checked": true,
+      "who": "gideon"
+    }
+  ]
+}

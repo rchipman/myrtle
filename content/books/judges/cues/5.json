@@ -1,0 +1,61 @@
+{
+  "cues": [
+    {
+      "at": "1-11",
+      "to": "idea:the-song-of-deborah"
+    },
+    {
+      "at": "12-23",
+      "to": "name:kishon"
+    },
+    {
+      "at": "24-27",
+      "to": "name:jael"
+    },
+    {
+      "at": "28-31",
+      "to": "name:sisera"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-11",
+      "title": "A mother in Israel",
+      "cast": ["deborah", "barak"],
+      "notes": [
+        {
+          "at": "4",
+          "text": "Seir and Edom lie to the south. The song pictures the LORD marching from there, as he did when Israel came out of the wilderness."
+        }
+      ]
+    },
+    {
+      "at": "12-23",
+      "title": "Who came and who stayed home",
+      "place": "kishon",
+      "cast": ["deborah", "barak"],
+      "notes": [
+        {
+          "at": "23",
+          "text": "Meroz is otherwise unknown. It is cursed for not coming to help, not for anything it did."
+        }
+      ]
+    },
+    {
+      "at": "24-27",
+      "title": "Most blessed of women",
+      "cast": ["jael", "sisera"]
+    },
+    {
+      "at": "28-31",
+      "title": "Sisera's mother at the window",
+      "cast": ["sisera"],
+      "notes": [
+        {
+          "at": "30",
+          "text": "The women imagine the army dividing spoil. Readers know Sisera is already dead."
+        }
+      ]
+    }
+  ]
+}

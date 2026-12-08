@@ -1,0 +1,135 @@
+{
+  "id": "judges",
+  "osis": "Judg",
+  "title": "Judges",
+  "genre": "history",
+  "bigIdea": "Again and again Israel turns from God, falls to its enemies, cries out and is saved by a judge. Each time things get worse, until everyone does what is right in his own eyes.",
+  "context": {
+    "author": {
+      "text": "The Book of Judges is anonymous. Jewish tradition credits the prophet Samuel; most modern scholars see it as part of a larger history edited centuries later.",
+      "certainty": "debated",
+      "sources": ["wikipedia-book-of-judges"],
+      "positions": [
+        {
+          "label": "Samuel",
+          "text": "The Babylonian Talmud says that Samuel wrote his own book, the book of Judges and the book of Ruth.",
+          "sources": ["talmud-bava-batra-14b"]
+        },
+        {
+          "label": "The Deuteronomistic history",
+          "text": "Many modern scholars see Judges as part of a history running from Deuteronomy to Kings. Martin Noth dated it to the exile; Frank Moore Cross saw a first edition under King Josiah.",
+          "sources": ["wikipedia-book-of-judges", "wikipedia-deuteronomist"]
+        }
+      ]
+    },
+    "setting": {
+      "text": "Judges is set in the land of Canaan after the death of Joshua and before Israel had a king. Leaders called judges rise in different tribes to rescue Israel from its enemies.",
+      "certainty": "scripture",
+      "refs": ["Judg 1:1", "Judg 2:16", "Judg 21:25"]
+    },
+    "date": {
+      "text": "Its stories are set in the centuries before the kings, perhaps about 1200 to 1050 BC, but when it was written is debated. Many scholars date its final form to about the 7th or 6th century BC, while the Song of Deborah is often dated much earlier.",
+      "certainty": "debated",
+      "sources": ["wikipedia-book-of-judges"],
+      "positions": [
+        {
+          "label": "Late edition",
+          "text": "Noth placed the book's editing during the exile in the 6th century BC; Cross placed a first edition late in the 7th century BC under Josiah.",
+          "sources": ["wikipedia-book-of-judges"]
+        },
+        {
+          "label": "Old material inside",
+          "text": "Many scholars date the Song of Deborah to about the 12th or 11th century BC, which would make it one of the oldest pieces of Hebrew writing.",
+          "sources": ["wikipedia-book-of-judges", "wikipedia-song-of-deborah"]
+        }
+      ]
+    },
+    "manuscripts": {
+      "text": "Fragments of Judges were found among the Dead Sea Scrolls in Caves 1 and 4 at Qumran. A Greek copy, the Codex Colberto-Sarravianus, is from about AD 400. The earliest complete Hebrew copy is in the Aleppo Codex, from the 10th century AD.",
+      "certainty": "consensus",
+      "sources": [
+        "wikipedia-book-of-judges",
+        "wikipedia-dead-sea-scrolls",
+        "wikipedia-aleppo-codex"
+      ]
+    }
+  },
+  "storyPlace": "conquest-judges",
+  "readingMinutes": 95,
+  "arcs": [
+    {
+      "id": "thorns",
+      "title": "Thorns in the land",
+      "range": "Judg 1:1-3:6",
+      "summary": "After Joshua dies, the tribes fail to drive out the Canaanites. A new generation forgets the LORD, and the book sets out the cycle that will repeat.",
+      "era": "conquest-judges"
+    },
+    {
+      "id": "early-judges",
+      "title": "The early judges",
+      "range": "Judg 3:7-5:31",
+      "summary": "Othniel, left-handed Ehud and Shamgar rescue Israel. Deborah and Barak defeat Sisera, and Jael finishes the battle with a tent peg.",
+      "era": "conquest-judges"
+    },
+    {
+      "id": "gideon-and-abimelech",
+      "title": "Gideon and Abimelech",
+      "range": "Judg 6-9",
+      "summary": "A fearful farmer routs Midian with three hundred men and refuses to be king. His son Abimelech murders his brothers to seize a crown.",
+      "era": "conquest-judges"
+    },
+    {
+      "id": "jephthah",
+      "title": "Jephthah",
+      "range": "Judg 10-12",
+      "summary": "An outcast becomes Gilead's leader against Ammon. His rash vow costs him his only daughter, and a password divides the tribes.",
+      "era": "conquest-judges"
+    },
+    {
+      "id": "samson",
+      "title": "Samson",
+      "range": "Judg 13-16",
+      "summary": "A Nazirite with great strength fights the Philistines alone. Delilah betrays his secret, and he dies bringing down Dagon's temple.",
+      "era": "conquest-judges"
+    },
+    {
+      "id": "no-king",
+      "title": "No king in Israel",
+      "range": "Judg 17-21",
+      "summary": "A stolen idol, a tribe on the move, a crime at Gibeah and a civil war. Everyone does what is right in their own eyes.",
+      "era": "conquest-judges"
+    }
+  ],
+  "tags": {
+    "passages": ["Judg 1-21"],
+    "people": [
+      "othniel",
+      "ehud",
+      "deborah",
+      "barak",
+      "jael",
+      "sisera",
+      "gideon",
+      "abimelech",
+      "jephthah",
+      "samson",
+      "delilah",
+      "micah"
+    ],
+    "places": [
+      "bethel",
+      "mount-tabor",
+      "kishon",
+      "ophrah",
+      "shechem",
+      "gilead",
+      "zorah",
+      "gaza",
+      "dan",
+      "gibeah",
+      "shiloh"
+    ],
+    "themes": ["sin", "faith", "covenant", "loyalty"]
+  },
+  "status": "draft"
+}

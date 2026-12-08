@@ -3041,6 +3041,213 @@
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:AMK_-_Urnenfelderzeit_Rennweg_Urne.jpg",
         "status": "draft"
       }
+    },
+    {
+      "id": "sea-peoples-delta",
+      "title": "Ramesses III drives back the Sea Peoples",
+      "year": {
+        "from": -1178,
+        "to": -1175,
+        "certainty": "consensus",
+        "sources": ["wikipedia-sea-peoples", "wikipedia-medinet-habu"]
+      },
+      "about": true,
+      "region": "Egypt",
+      "location": {
+        "place": "Medinet Habu, Thebes",
+        "lat": 25.719,
+        "lon": 32.601,
+        "confidence": "certain"
+      },
+      "claim": {
+        "text": "About 1177 BC Ramesses III of Egypt beats back a band of Sea Peoples, the Peleset among them. He has the war carved on the walls of his temple at Medinet Habu.",
+        "certainty": "consensus",
+        "sources": ["wikipedia-sea-peoples", "wikipedia-medinet-habu"]
+      },
+      "detail": "The temple inscription names the allies as the Peleset, Theker, Shekelesh, Denyen and Weshesh. Many scholars link the Peleset with the Philistines of the Bible, who settled on the coast of Canaan in these years. Earlier scholars blamed the Sea Peoples for the Bronze Age collapse, but recent work tends to see them as refugees from a crisis already under way.",
+      "status": "draft",
+      "realms": ["New Kingdom of Egypt"],
+      "image": {
+        "src": "/art/world/sea-peoples-delta.webp",
+        "alt": "A line drawing of a row of captives in tall feathered headdresses, their arms bound, walking in file.",
+        "title": "Peleset captives, drawn from the reliefs at Medinet Habu by Lepsius, 1859",
+        "credit": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Peleset_among_prisoners_from_Battle_of_the_Nile_Delta.jpg",
+        "status": "draft"
+      }
+    },
+    {
+      "id": "harem-conspiracy",
+      "title": "Plotters in the palace kill Ramesses III",
+      "year": {
+        "from": -1155,
+        "to": -1155,
+        "certainty": "consensus",
+        "sources": ["wikipedia-harem-conspiracy"]
+      },
+      "about": true,
+      "region": "Egypt",
+      "location": {
+        "place": "Thebes",
+        "lat": 25.7,
+        "lon": 32.64,
+        "confidence": "approximate"
+      },
+      "claim": {
+        "text": "About 1155 BC Tiye, a lesser wife of Ramesses III, plots to put her son Pentawer on the throne; the king is killed, but the plot fails.",
+        "certainty": "consensus",
+        "sources": ["wikipedia-harem-conspiracy"]
+      },
+      "detail": "The trials of the plotters are recorded in the Judicial Papyrus of Turin. It was long thought the king survived the attack for a while, but CT scans of his mummy suggest the attack killed him quickly. His chosen heir, Ramesses IV, took the throne and the leaders of the plot were put to death.",
+      "status": "draft",
+      "realms": ["New Kingdom of Egypt"],
+      "image": {
+        "src": "/art/world/harem-conspiracy.webp",
+        "alt": "A long, pale brown papyrus scroll under glass, its faint lines of writing running across a museum wall.",
+        "title": "The Judicial Papyrus of Turin, Museo Egizio, Turin",
+        "credit": "CC BY-SA 4.0, Khruner, via Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Papyrus_judicial_Turin.jpg",
+        "status": "draft"
+      }
+    },
+    {
+      "id": "nebuchadnezzar-i-marduk",
+      "title": "A Babylonian king brings Marduk home from Elam",
+      "year": {
+        "from": -1121,
+        "to": -1100,
+        "certainty": "consensus",
+        "sources": ["wikipedia-nebuchadnezzar-i"]
+      },
+      "about": true,
+      "region": "Iraq and Iran",
+      "location": {
+        "place": "Babylon",
+        "lat": 32.536,
+        "lon": 44.421,
+        "confidence": "certain"
+      },
+      "claim": {
+        "text": "Nebuchadnezzar I of Babylon, who reigned about 1121 to 1100 BC, defeats Elam and brings the statue of the god Marduk back to Babylon.",
+        "certainty": "consensus",
+        "sources": ["wikipedia-nebuchadnezzar-i"]
+      },
+      "detail": "The Elamites had carried the statue away a generation earlier. A boundary stone from his reign tells of a raid in the burning heat of summer, when even the horses grew weak. Babylonian hymns and poems celebrated the victory for centuries. He is a different king from the later Nebuchadnezzar who appears in the Bible.",
+      "status": "draft",
+      "realms": ["Babylonia", "Elam"],
+      "image": {
+        "src": "/art/world/nebuchadnezzar-i-marduk.webp",
+        "alt": "A drawing of a carved boundary stone covered in symbols: a long snake, an altar and animals on stands.",
+        "title": "Boundary stone of Nebuchadnezzar I, drawing by T. G. Pinches, 1905",
+        "credit": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kudurru_of_Nebuchadnezzar_I_with_inscription.jpg",
+        "status": "draft"
+      }
+    },
+    {
+      "id": "san-lorenzo-olmec",
+      "title": "The Olmec build Mesoamerica's largest city",
+      "year": {
+        "from": -1200,
+        "to": -900,
+        "certainty": "consensus",
+        "sources": [
+          "wikipedia-san-lorenzo-tenochtitlan",
+          "wikipedia-olmec-colossal-heads"
+        ]
+      },
+      "about": true,
+      "region": "Mexico",
+      "location": {
+        "place": "San Lorenzo, Veracruz",
+        "lat": 17.75,
+        "lon": -94.76,
+        "confidence": "certain"
+      },
+      "claim": {
+        "text": "From about 1200 to 900 BC, San Lorenzo in Veracruz is the largest city in Mesoamerica and the chief center of the Olmec.",
+        "certainty": "consensus",
+        "sources": [
+          "wikipedia-san-lorenzo-tenochtitlan",
+          "wikipedia-olmec-colossal-heads"
+        ]
+      },
+      "detail": "San Lorenzo is best known for its colossal stone heads, up to 3 meters tall and some weighing 28 tonnes or more. The basalt was brought from the Tuxtlas mountains, though how is still unclear. Many think the heads are portraits of rulers. By about 800 BC few people still lived there.",
+      "status": "draft",
+      "image": {
+        "src": "/art/world/san-lorenzo-olmec.webp",
+        "alt": "A huge round stone head with a close-fitting helmet, full lips and a broad nose, lit warmly against a dark wall.",
+        "title": "Colossal Head 2 from San Lorenzo, National Museum of Anthropology, Mexico City",
+        "credit": "CC BY 2.0, rosemania, via Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:San_Lorenzo_Colossal_Head_2,_from_Veracruz.jpg",
+        "status": "draft"
+      }
+    },
+    {
+      "id": "lapita-voyagers",
+      "title": "Lapita seafarers sail out into the Pacific",
+      "year": {
+        "from": -1200,
+        "to": -1000,
+        "certainty": "consensus",
+        "sources": ["wikipedia-lapita-culture"]
+      },
+      "about": true,
+      "region": "Pacific (Melanesia)",
+      "location": {
+        "place": "Bourewa, Fiji",
+        "lat": -18.23,
+        "lon": 177.66,
+        "confidence": "approximate"
+      },
+      "claim": {
+        "text": "After about 1200 BC the Lapita people sail east to the Solomons, Vanuatu and New Caledonia. By about 1000 BC they reach Fiji and Tonga.",
+        "certainty": "consensus",
+        "sources": ["wikipedia-lapita-culture"]
+      },
+      "detail": "The Lapita are known by their pottery, stamped with fine toothed patterns. More than 200 of their sites have been found, spread over 4,000 kilometers. They traded obsidian, stone and shells over long distances, and they are thought to be ancestors of the Polynesians.",
+      "status": "draft",
+      "image": {
+        "src": "/art/world/lapita-voyagers.webp",
+        "alt": "A curved piece of a reddish clay pot rim, stamped with arches and bands of pale dotted lines, beside a scale bar.",
+        "title": "Lapita pottery from Bourewa, Fiji, about 3,000 years old",
+        "credit": "CC BY-SA 4.0, Patrick Nunn, via Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Decorated_piece_of_Lapita_pottery_from_the_Bourewa_site_in_Fiji.jpg",
+        "status": "draft"
+      }
+    },
+    {
+      "id": "rigveda-hymns",
+      "title": "Poets in northwest India compose the Rigveda",
+      "year": {
+        "from": -1500,
+        "to": -1000,
+        "certainty": "consensus",
+        "sources": ["wikipedia-rigveda"]
+      },
+      "about": true,
+      "region": "India and Pakistan",
+      "location": {
+        "place": "Punjab",
+        "lat": 31.0,
+        "lon": 74.0,
+        "confidence": "approximate"
+      },
+      "claim": {
+        "text": "Most of the Rigveda, a collection of 1,028 Sanskrit hymns, is composed in the northwest of the Indian subcontinent, most likely between about 1500 and 1000 BC.",
+        "certainty": "consensus",
+        "sources": ["wikipedia-rigveda"]
+      },
+      "detail": "The Rigveda is the oldest of the four Vedas, sacred texts of Hinduism. For centuries it was passed on by memory, using methods so careful that its sounds are thought to have changed very little. It was written down much later; the oldest manuscripts are only about a thousand years old.",
+      "status": "draft",
+      "image": {
+        "src": "/art/world/rigveda-hymns.webp",
+        "alt": "A page of old paper filled with neat lines of black Sanskrit letters, with red marks at the edges.",
+        "title": "A Rigveda manuscript in Devanagari script, India, early 1800s",
+        "credit": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rigveda_MS2097.jpg",
+        "status": "draft"
+      }
     }
   ]
 }

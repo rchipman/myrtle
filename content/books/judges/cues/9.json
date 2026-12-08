@@ -1,0 +1,64 @@
+{
+  "cues": [
+    {
+      "at": "1-6",
+      "to": "event:abimelech-crowned"
+    },
+    {
+      "at": "7-21",
+      "to": "idea:the-thornbush-king"
+    },
+    {
+      "at": "22-49",
+      "to": "name:gaal"
+    },
+    {
+      "at": "50-57",
+      "to": "word:millstone"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-6",
+      "title": "Seventy brothers killed",
+      "place": "shechem",
+      "cast": ["abimelech"],
+      "notes": [
+        {
+          "at": "5",
+          "text": "Killing a king's brothers to remove rivals was common in the ancient world."
+        }
+      ]
+    },
+    {
+      "at": "7-21",
+      "title": "Jotham's story",
+      "place": "mount-gerizim",
+      "cast": ["jotham"]
+    },
+    {
+      "at": "22-49",
+      "title": "Shechem turns on Abimelech",
+      "place": "shechem",
+      "cast": ["abimelech", "gaal", "zebul"],
+      "notes": [
+        {
+          "at": "45",
+          "text": "Sowing a city with salt was a sign of curse, marking the place as ruined for good."
+        }
+      ]
+    },
+    {
+      "at": "50-57",
+      "title": "Thebez",
+      "place": "thebez",
+      "cast": ["abimelech"],
+      "notes": [
+        {
+          "at": "53",
+          "text": "The upper millstone was the hand stone, small enough for a woman to lift and drop."
+        }
+      ]
+    }
+  ]
+}

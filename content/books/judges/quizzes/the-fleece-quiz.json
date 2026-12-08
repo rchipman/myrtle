@@ -1,0 +1,59 @@
+{
+  "id": "the-fleece-quiz",
+  "idea": "the-fleece",
+  "book": "judges",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Where did the Midianites camp?",
+      "choices": [
+        "In the Valley of Jezreel",
+        "At Mount Tabor",
+        "By the Dead Sea",
+        "At Shiloh"
+      ],
+      "answer": 0,
+      "explanation": "They crossed over the Jordan and camped in the Valley of Jezreel.",
+      "ref": "Judg 6:33",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What was the first sign Gideon asked for?",
+      "choices": [
+        "Fire on the altar",
+        "Dew only on the fleece",
+        "Rain in summer",
+        "A voice from heaven"
+      ],
+      "answer": 1,
+      "explanation": "If there is dew only on the fleece and all the ground is dry, then I will know.",
+      "ref": "Judg 6:37",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "How much water did Gideon wring from the fleece?",
+      "choices": ["A few drops", "A jar full", "A bowlful", "None"],
+      "answer": 2,
+      "explanation": "He squeezed the fleece and wrung out the dew, a bowlful of water.",
+      "ref": "Judg 6:38",
+      "page": 2
+    },
+    {
+      "id": "q4",
+      "prompt": "What was the second sign?",
+      "choices": [
+        "The fleece burned",
+        "Both wet",
+        "Both dry",
+        "The fleece dry and the ground wet"
+      ],
+      "answer": 3,
+      "explanation": "Only the fleece was dry, and dew covered the ground.",
+      "ref": "Judg 6:40",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,42 @@
+{
+  "id": "judges-chapter-1",
+  "book": "judges",
+  "chapter": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Who did the LORD say should go up first against the Canaanites?",
+      "choices": ["Judah", "Benjamin", "Ephraim", "Dan"],
+      "answer": 0,
+      "explanation": "Judah shall go up, answered the LORD.",
+      "ref": "Judg 1:2"
+    },
+    {
+      "id": "q2",
+      "prompt": "What did Caleb promise to the man who captured Kiriath-sepher?",
+      "choices": [
+        "A field of vines",
+        "His daughter Acsah in marriage",
+        "A hundred shekels",
+        "The city of Hebron"
+      ],
+      "answer": 1,
+      "explanation": "To the man who captures Kiriath-sepher, I will give my daughter Acsah in marriage.",
+      "ref": "Judg 1:12"
+    },
+    {
+      "id": "q3",
+      "prompt": "Why could Judah not drive out the people of the plains?",
+      "choices": [
+        "They were giants",
+        "They had high walls",
+        "They had chariots of iron",
+        "They made a treaty"
+      ],
+      "answer": 2,
+      "explanation": "They could not drive out the inhabitants of the plains because they had chariots of iron.",
+      "ref": "Judg 1:19"
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,97 @@
+{
+  "id": "no-king-in-israel",
+  "book": "judges",
+  "arc": "no-king",
+  "order": 15,
+  "title": "No king in Israel",
+  "body": [
+    "A man named Micah, from the hills of Ephraim, confesses he took eleven hundred shekels of silver from his mother. She blesses him and has part of it made into an idol. Micah sets up a shrine with an ephod and household gods. In those days, the book says, **there was no king** in Israel.",
+    "A young Levite from Bethlehem wanders by, looking for a place to live. Micah hires him as his priest for ten shekels a year, clothes and food. Now I know the LORD will be good to me, Micah says, because I have a Levite for a priest.",
+    "The tribe of Dan has no land of its own. Six hundred armed Danites pass Micah's house, take his idol and ephod, and invite the Levite to be priest to a whole tribe. He goes gladly. The Danites burn the quiet town of Laish, rebuild it as Dan and set up the idol. The priest's name is Jonathan, a descendant of Moses."
+  ],
+  "heads": ["A priest for hire", "The Danites take Laish"],
+  "verses": ["Judg 17:1-6", "Judg 17:7-13", "Judg 18:1-31"],
+  "deeper": [
+    "The book says this priesthood lasted until the captivity of the land. That is usually taken to mean the Assyrian conquest of the north in 733 or 732 BC, though a few read it as the day the ark was captured.",
+    "Dan later became one of the two places where King Jeroboam set up a golden calf (1Kgs 12:28-30). Excavations at Tel Dan have found a city gate from about 1750 BC and the Tel Dan Stele, which mentions the House of David.",
+    "The book never says outright that Micah's shrine was wrong. The refrain about there being no king, and everyone doing what was right in his own eyes, carries the judgment (Judg 17:6)."
+  ],
+  "quotes": [
+    {
+      "ref": "Judg 17:6",
+      "translation": "BSB",
+      "text": "In those days there was no king in Israel; everyone did what was right in his own eyes."
+    },
+    {
+      "ref": "Judg 17:13",
+      "translation": "BSB",
+      "text": "Then Micah said, “Now I know that the LORD will be good to me, because a Levite has become my priest.”"
+    },
+    {
+      "ref": "Judg 18:30",
+      "translation": "BSB",
+      "text": "The Danites set up idols for themselves, and Jonathan son of Gershom, the son of Moses, and his sons were priests for the tribe of Dan until the day of the captivity of the land."
+    }
+  ],
+  "whereToRead": ["Judg 17:1-18:31", "1Kgs 12:28-30"],
+  "claims": [
+    {
+      "text": "Micah's mother had an idol made from two hundred shekels of silver.",
+      "certainty": "scripture",
+      "refs": ["Judg 17:4"]
+    },
+    {
+      "text": "Micah hired a young Levite from Bethlehem as his priest.",
+      "certainty": "scripture",
+      "refs": ["Judg 17:10-12"]
+    },
+    {
+      "text": "Six hundred Danites took Micah's idol, ephod and priest.",
+      "certainty": "scripture",
+      "refs": ["Judg 18:16-20"]
+    },
+    {
+      "text": "The Danites burned Laish, rebuilt it and named it Dan.",
+      "certainty": "scripture",
+      "refs": ["Judg 18:27-29"]
+    },
+    {
+      "text": "Jonathan son of Gershom, the son of Moses, and his sons were priests for Dan.",
+      "certainty": "scripture",
+      "refs": ["Judg 18:30"]
+    },
+    {
+      "text": "Tel Dan, the site of ancient Laish and Dan, has a mudbrick city gate from about 1750 BC.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-tel-dan"]
+    },
+    {
+      "text": "Scholars read the story of Micah's idol as a critique, but of whom is debated.",
+      "certainty": "debated",
+      "sources": ["wikipedia-micahs-idol", "wikipedia-book-of-judges"],
+      "positions": [
+        {
+          "label": "A slur on Dan",
+          "text": "Many textual scholars think the story was meant to discredit the later shrine at Dan.",
+          "sources": ["wikipedia-micahs-idol"]
+        },
+        {
+          "label": "A case for a king",
+          "text": "Others stress the refrain that there was no king, and read these chapters as an argument for kingship.",
+          "sources": ["wikipedia-book-of-judges"]
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "passages": ["Judg 17:1-18:31"],
+    "people": ["micah"],
+    "places": ["dan", "bethlehem", "zorah", "shiloh"],
+    "themes": ["sin", "law"]
+  },
+  "card": {
+    "summary": "A homemade idol, a priest for hire and a tribe that steals both. In those days there was no king in Israel.",
+    "quote": 0
+  },
+  "status": "draft"
+}

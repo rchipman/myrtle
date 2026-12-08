@@ -1,0 +1,64 @@
+{
+  "cues": [
+    {
+      "at": "1-5",
+      "to": "idea:deborah-and-barak"
+    },
+    {
+      "at": "6-16",
+      "to": "event:battle-of-the-kishon"
+    },
+    {
+      "at": "17-22",
+      "to": "event:jael-and-sisera"
+    },
+    {
+      "at": "23-24",
+      "to": "name:jabin"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-5",
+      "title": "Deborah under the palm",
+      "place": "ramah",
+      "cast": ["deborah"],
+      "notes": [
+        {
+          "at": "3",
+          "text": "Chariots of iron were the tanks of their day, fast on flat ground but useless in the hills or in mud."
+        }
+      ]
+    },
+    {
+      "at": "6-16",
+      "title": "Barak at Mount Tabor",
+      "place": "mount-tabor",
+      "cast": ["barak", "deborah", "sisera"],
+      "notes": [
+        {
+          "at": "11",
+          "text": "The Kenites were a clan linked to Moses' father-in-law. Heber had moved north, away from the rest of them."
+        }
+      ]
+    },
+    {
+      "at": "17-22",
+      "title": "In Jael's tent",
+      "place": "zaanannim",
+      "cast": ["jael", "sisera", "barak"],
+      "notes": [
+        {
+          "at": "17",
+          "text": "Heber's clan was at peace with Jabin, so Sisera expects to be safe in Jael's tent."
+        }
+      ]
+    },
+    {
+      "at": "23-24",
+      "title": "Jabin is subdued",
+      "place": "hazor",
+      "cast": ["jabin"]
+    }
+  ]
+}

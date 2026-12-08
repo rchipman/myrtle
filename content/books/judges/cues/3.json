@@ -1,0 +1,66 @@
+{
+  "cues": [
+    {
+      "at": "1-6",
+      "to": "name:philistia"
+    },
+    {
+      "at": "7-11",
+      "to": "name:othniel"
+    },
+    {
+      "at": "12-30",
+      "to": "idea:ehud-the-left-handed"
+    },
+    {
+      "at": "31",
+      "to": "word:oxgoad"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-6",
+      "title": "Nations left to test Israel"
+    },
+    {
+      "at": "7-11",
+      "title": "Othniel",
+      "place": "debir",
+      "cast": ["othniel", "cushan-rishathaim"],
+      "notes": [
+        {
+          "at": "8",
+          "text": "Aram-naharaim means Aram of the two rivers, the land between the upper Euphrates and its tributaries, far to the north."
+        }
+      ]
+    },
+    {
+      "at": "12-30",
+      "title": "Ehud and Eglon",
+      "place": "jericho",
+      "cast": ["ehud", "eglon"],
+      "notes": [
+        {
+          "at": "13",
+          "text": "The City of Palms is Jericho, which Joshua had burned. Eglon seems to have set up a base near its ruins."
+        },
+        {
+          "at": "19",
+          "text": "The idols near Gilgal may be the twelve stones Joshua set up there, or carved stones of some kind. The word is unclear."
+        }
+      ]
+    },
+    {
+      "at": "31",
+      "title": "Shamgar",
+      "place": "philistia",
+      "cast": ["shamgar"],
+      "notes": [
+        {
+          "at": "31",
+          "text": "Anath was also the name of a Canaanite war goddess. Some readers think Shamgar was not an Israelite."
+        }
+      ]
+    }
+  ]
+}

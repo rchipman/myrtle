@@ -1,0 +1,42 @@
+{
+  "id": "judges-chapter-6",
+  "book": "judges",
+  "chapter": 6,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "How long did Midian oppress Israel?",
+      "choices": ["Three years", "Twelve years", "Forty years", "Seven years"],
+      "answer": 3,
+      "explanation": "He delivered them into the hand of Midian for seven years.",
+      "ref": "Judg 6:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "What did the angel of the LORD do with the tip of his staff?",
+      "choices": [
+        "Touched the meat and bread, and fire consumed it",
+        "Struck a rock for water",
+        "Wrote on the ground",
+        "Pointed toward Midian"
+      ],
+      "answer": 0,
+      "explanation": "He touched the meat and the unleavened bread, and fire flared from the rock and consumed them.",
+      "ref": "Judg 6:21"
+    },
+    {
+      "id": "q3",
+      "prompt": "Where did Gideon place the fleece?",
+      "choices": [
+        "On the altar",
+        "On the threshing floor",
+        "On the roof",
+        "By the spring"
+      ],
+      "answer": 1,
+      "explanation": "I will place a fleece of wool on the threshing floor.",
+      "ref": "Judg 6:37"
+    }
+  ],
+  "status": "draft"
+}

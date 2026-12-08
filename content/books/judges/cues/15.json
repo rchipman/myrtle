@@ -1,0 +1,54 @@
+{
+  "cues": [
+    {
+      "at": "1-8",
+      "to": "name:samson"
+    },
+    {
+      "at": "9-17",
+      "to": "event:samson-at-lehi"
+    },
+    {
+      "at": "18-20",
+      "to": "name:lehi"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-8",
+      "title": "Foxes and torches",
+      "place": "timnah",
+      "cast": ["samson"],
+      "notes": [
+        {
+          "at": "5",
+          "text": "Wheat harvest came in late spring, when the fields were dry and burned easily."
+        }
+      ]
+    },
+    {
+      "at": "9-17",
+      "title": "A thousand with a jawbone",
+      "place": "lehi",
+      "cast": ["samson"],
+      "notes": [
+        {
+          "at": "16",
+          "text": "The verse is a pun. The Hebrew for donkey and for heap sound the same."
+        }
+      ]
+    },
+    {
+      "at": "18-20",
+      "title": "Water from the hollow",
+      "place": "lehi",
+      "cast": ["samson"],
+      "notes": [
+        {
+          "at": "19",
+          "text": "En-hakkore means the spring of the one who called."
+        }
+      ]
+    }
+  ]
+}

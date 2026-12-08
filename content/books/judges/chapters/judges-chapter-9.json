@@ -1,0 +1,37 @@
+{
+  "id": "judges-chapter-9",
+  "book": "judges",
+  "chapter": 9,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Where did the money Abimelech used to hire men come from?",
+      "choices": [
+        "The temple of Baal-berith",
+        "His father's treasury",
+        "The Philistines",
+        "Midianite plunder"
+      ],
+      "answer": 0,
+      "explanation": "They gave him seventy shekels of silver from the temple of Baal-berith.",
+      "ref": "Judg 9:4"
+    },
+    {
+      "id": "q2",
+      "prompt": "Which son of Gideon survived by hiding?",
+      "choices": ["Jether", "Jotham", "Gaal", "Zebul"],
+      "answer": 1,
+      "explanation": "But Jotham, the youngest son of Jerubbaal, survived, because he hid himself.",
+      "ref": "Judg 9:5"
+    },
+    {
+      "id": "q3",
+      "prompt": "What did Abimelech sow the ruined city of Shechem with?",
+      "choices": ["Thorns", "Ashes", "Salt", "Barley"],
+      "answer": 2,
+      "explanation": "He demolished the city and sowed it with salt.",
+      "ref": "Judg 9:45"
+    }
+  ],
+  "status": "draft"
+}

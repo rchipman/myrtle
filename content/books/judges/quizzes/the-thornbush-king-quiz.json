@@ -1,0 +1,59 @@
+{
+  "id": "the-thornbush-king-quiz",
+  "idea": "the-thornbush-king",
+  "book": "judges",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "How many of his brothers did Abimelech kill?",
+      "choices": ["Seventy", "Seven", "Twelve", "A hundred"],
+      "answer": 0,
+      "explanation": "He murdered his seventy brothers, the sons of Jerubbaal, on one stone.",
+      "ref": "Judg 9:5",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "Which tree finally agreed to be king?",
+      "choices": [
+        "The olive tree",
+        "The thornbush",
+        "The fig tree",
+        "The cedar"
+      ],
+      "answer": 1,
+      "explanation": "Finally all the trees said to the thornbush, Come and reign over us.",
+      "ref": "Judg 9:14",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "Where did Jotham shout his fable?",
+      "choices": [
+        "From the city gate",
+        "From Mount Tabor",
+        "From Mount Gerizim",
+        "From the tower of Shechem"
+      ],
+      "answer": 2,
+      "explanation": "He climbed to the top of Mount Gerizim, raised his voice and cried out.",
+      "ref": "Judg 9:7",
+      "page": 2
+    },
+    {
+      "id": "q4",
+      "prompt": "How did Abimelech die?",
+      "choices": [
+        "In battle with Midian",
+        "He fell from a tower",
+        "He was struck by lightning",
+        "A woman dropped a millstone on him"
+      ],
+      "answer": 3,
+      "explanation": "A woman dropped an upper millstone on Abimelech's head.",
+      "ref": "Judg 9:53",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

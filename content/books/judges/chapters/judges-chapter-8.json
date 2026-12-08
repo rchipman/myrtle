@@ -1,0 +1,37 @@
+{
+  "id": "judges-chapter-8",
+  "book": "judges",
+  "chapter": 8,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Which two kings of Midian did Gideon pursue?",
+      "choices": [
+        "Oreb and Zeeb",
+        "Zebah and Zalmunna",
+        "Jabin and Sisera",
+        "Sihon and Og"
+      ],
+      "answer": 1,
+      "explanation": "I am still pursuing Zebah and Zalmunna, the kings of Midian.",
+      "ref": "Judg 8:5"
+    },
+    {
+      "id": "q2",
+      "prompt": "What did Gideon ask each man to give him from the plunder?",
+      "choices": ["A sword", "A camel", "A gold earring", "A cloak"],
+      "answer": 2,
+      "explanation": "Each of you give me an earring from his plunder.",
+      "ref": "Judg 8:24"
+    },
+    {
+      "id": "q3",
+      "prompt": "How many sons did Gideon have of his own?",
+      "choices": ["Twelve", "Thirty", "A hundred", "Seventy"],
+      "answer": 3,
+      "explanation": "Gideon had seventy sons of his own, since he had many wives.",
+      "ref": "Judg 8:30"
+    }
+  ],
+  "status": "draft"
+}

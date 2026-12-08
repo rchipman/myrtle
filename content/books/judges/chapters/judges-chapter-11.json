@@ -1,0 +1,42 @@
+{
+  "id": "judges-chapter-11",
+  "book": "judges",
+  "chapter": 11,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Where had Jephthah fled from his brothers?",
+      "choices": [
+        "Moab",
+        "Egypt",
+        "The land of Tob",
+        "The hill country of Ephraim"
+      ],
+      "answer": 2,
+      "explanation": "Jephthah fled from his brothers and settled in the land of Tob.",
+      "ref": "Judg 11:3"
+    },
+    {
+      "id": "q2",
+      "prompt": "How long did Jephthah say Israel had lived in Heshbon and Aroer?",
+      "choices": [
+        "Forty years",
+        "One hundred years",
+        "Four hundred years",
+        "Three hundred years"
+      ],
+      "answer": 3,
+      "explanation": "For three hundred years Israel has lived in Heshbon, Aroer, and their villages.",
+      "ref": "Judg 11:26"
+    },
+    {
+      "id": "q3",
+      "prompt": "How long did Jephthah's daughter go to the mountains with her friends?",
+      "choices": ["Two months", "Seven days", "A year", "Forty days"],
+      "answer": 0,
+      "explanation": "He sent her away for two months.",
+      "ref": "Judg 11:38"
+    }
+  ],
+  "status": "draft"
+}

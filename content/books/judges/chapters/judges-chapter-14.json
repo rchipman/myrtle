@@ -1,0 +1,32 @@
+{
+  "id": "judges-chapter-14",
+  "book": "judges",
+  "chapter": 14,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "In which town did Samson see the Philistine woman he wanted to marry?",
+      "choices": ["Gaza", "Ashkelon", "Zorah", "Timnah"],
+      "answer": 3,
+      "explanation": "Samson went down to Timnah, where he saw a young Philistine woman.",
+      "ref": "Judg 14:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "How many companions did the Philistines give Samson at the feast?",
+      "choices": ["Thirty", "Seven", "Twelve", "Forty"],
+      "answer": 0,
+      "explanation": "They selected thirty men to accompany him.",
+      "ref": "Judg 14:11"
+    },
+    {
+      "id": "q3",
+      "prompt": "Where did Samson go to get thirty sets of clothes?",
+      "choices": ["Gaza", "Ashkelon", "Hebron", "Lehi"],
+      "answer": 1,
+      "explanation": "He went down to Ashkelon, killed thirty of their men, and took their apparel.",
+      "ref": "Judg 14:19"
+    }
+  ],
+  "status": "draft"
+}

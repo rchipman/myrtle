@@ -1,0 +1,58 @@
+{
+  "cues": [
+    {
+      "at": "1-5",
+      "to": "event:weeping-at-bochim"
+    },
+    {
+      "at": "6-10",
+      "to": "name:joshua"
+    },
+    {
+      "at": "11-15",
+      "to": "name:baal"
+    },
+    {
+      "at": "16-23",
+      "to": "idea:the-cycle-of-the-judges"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-5",
+      "title": "Weeping at Bochim",
+      "place": "gilgal",
+      "notes": [
+        {
+          "at": "5",
+          "text": "Bochim means weepers. Its location is unknown, though it may have been near Bethel."
+        }
+      ]
+    },
+    {
+      "at": "6-10",
+      "title": "A generation that did not know the LORD",
+      "cast": ["joshua"],
+      "notes": [
+        {
+          "at": "10",
+          "text": "Knowing the LORD in the Bible means more than knowing facts about him. It means a living relationship of trust."
+        }
+      ]
+    },
+    {
+      "at": "11-15",
+      "title": "Baal and the Ashtoreths",
+      "notes": [
+        {
+          "at": "13",
+          "text": "Baal was a Canaanite storm god who was thought to send rain. Ashtoreth was a goddess linked with fertility and war."
+        }
+      ]
+    },
+    {
+      "at": "16-23",
+      "title": "The LORD raises up judges"
+    }
+  ]
+}

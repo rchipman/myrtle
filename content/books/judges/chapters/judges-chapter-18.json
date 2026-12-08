@@ -1,0 +1,42 @@
+{
+  "id": "judges-chapter-18",
+  "book": "judges",
+  "chapter": 18,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "How many spies did the Danites send out?",
+      "choices": ["Two", "Twelve", "Six hundred", "Five"],
+      "answer": 3,
+      "explanation": "The Danites sent out five men from their clans to spy out the land.",
+      "ref": "Judg 18:2"
+    },
+    {
+      "id": "q2",
+      "prompt": "How many armed Danites set out from Zorah and Eshtaol?",
+      "choices": [
+        "Six hundred",
+        "Three hundred",
+        "Two thousand",
+        "Ten thousand"
+      ],
+      "answer": 0,
+      "explanation": "Six hundred Danites departed from Zorah and Eshtaol, armed with weapons of war.",
+      "ref": "Judg 18:11"
+    },
+    {
+      "id": "q3",
+      "prompt": "Why could no one rescue Laish?",
+      "choices": [
+        "Its walls had fallen",
+        "It was far from Sidon and had no alliance",
+        "Its king had fled",
+        "It was a holy city"
+      ],
+      "answer": 1,
+      "explanation": "The city was far from Sidon and had no alliance with anyone.",
+      "ref": "Judg 18:28"
+    }
+  ],
+  "status": "draft"
+}

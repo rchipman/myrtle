@@ -1,0 +1,42 @@
+{
+  "id": "judges-chapter-10",
+  "book": "judges",
+  "chapter": 10,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Which judge had thirty sons who rode on thirty donkeys?",
+      "choices": ["Tola", "Ibzan", "Abdon", "Jair"],
+      "answer": 3,
+      "explanation": "Jair had thirty sons who rode on thirty donkeys.",
+      "ref": "Judg 10:3-4"
+    },
+    {
+      "id": "q2",
+      "prompt": "How long did the Ammonites oppress the Israelites in Gilead?",
+      "choices": [
+        "Eighteen years",
+        "Eight years",
+        "Twenty-three years",
+        "Forty years"
+      ],
+      "answer": 0,
+      "explanation": "They did so for eighteen years to all the Israelites on the other side of the Jordan.",
+      "ref": "Judg 10:8"
+    },
+    {
+      "id": "q3",
+      "prompt": "What did the LORD tell the Israelites to do when they cried out?",
+      "choices": [
+        "Go to Shiloh",
+        "Cry out to the gods they had chosen",
+        "Send for Jephthah",
+        "Offer a sacrifice"
+      ],
+      "answer": 1,
+      "explanation": "Go and cry out to the gods you have chosen. Let them save you in your time of trouble.",
+      "ref": "Judg 10:14"
+    }
+  ],
+  "status": "draft"
+}

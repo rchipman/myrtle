@@ -1,0 +1,45 @@
+{
+  "kind": "place",
+  "id": "gilead",
+  "name": "Gilead",
+  "say": {
+    "respell": "GIL-ee-ud"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "גִּלְעָד",
+    "translit": "Gilʿad"
+  },
+  "aliases": [],
+  "placeholder": "place-israel",
+  "summary": "The hilly land east of the Jordan, famous for its balm. Jephthah came from Gilead and fought the Ammonites from there.",
+  "claims": [
+    {
+      "text": "Jephthah the Gileadite was a mighty man of valor.",
+      "certainty": "scripture",
+      "refs": ["Judg 11:1"]
+    },
+    {
+      "text": "The Gileadites held the fords of the Jordan against Ephraim.",
+      "certainty": "scripture",
+      "refs": ["Judg 12:5-6"]
+    },
+    {
+      "text": "Jeremiah asks whether there is no balm in Gilead.",
+      "certainty": "scripture",
+      "refs": ["Jer 8:22"]
+    }
+  ],
+  "tags": {
+    "passages": ["Judg 10:17-12:7", "Jer 8:22"],
+    "people": ["jephthah"],
+    "places": []
+  },
+  "location": {
+    "lat": 32.187016,
+    "lon": 35.69211,
+    "confidence": "likely",
+    "sources": ["openbible-geocoding"]
+  },
+  "status": "draft"
+}

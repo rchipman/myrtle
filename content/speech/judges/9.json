@@ -1,0 +1,210 @@
+{
+  "book": "judges",
+  "chapter": 9,
+  "quotes": [
+    {
+      "id": "q1",
+      "from": [2, 0],
+      "to": [2, 185],
+      "text": "“Please ask all the leaders of Shechem, ‘Is it better for you that seventy men, all the sons of Jerubbaal, rule over you, or just one man?’ Remember that I am your own flesh and blood.”",
+      "checked": true,
+      "who": "abimelech"
+    },
+    {
+      "id": "q2",
+      "from": [2, 40],
+      "to": [2, 139],
+      "text": "‘Is it better for you that seventy men, all the sons of Jerubbaal, rule over you, or just one man?’",
+      "checked": true,
+      "within": "q1",
+      "who": "abimelech"
+    },
+    {
+      "id": "q3",
+      "from": [3, 173],
+      "to": [3, 193],
+      "text": "“He is our brother.”",
+      "checked": true,
+      "label": "the leaders of Shechem"
+    },
+    {
+      "id": "q4",
+      "from": [7, 107],
+      "to": [20, 176],
+      "text": "“Listen to me, O leaders of Shechem, and may God listen to you. One day the trees set out to anoint a king for themselves. They said to the olive tree, ‘Reign over us.’ But the olive tree replied, ‘Should I stop giving my oil that honors both God and man, to hold sway over the trees?’ Then the trees said to the fig tree, ‘Come and reign over us.’ But the fig tree replied, ‘Should I stop giving my sweetness and my good fruit, to hold sway over the trees?’ Then the trees said to the grapevine, ‘Come and reign over us.’ But the grapevine replied, ‘Should I stop giving my wine that cheers both God and man, to hold sway over the trees?’ Finally all the trees said to the thornbush, ‘Come and reign over us.’ But the thornbush replied, ‘If you really are anointing me as king over you, come and find refuge in my shade. But if not, may fire come out of the thornbush and consume the cedars of Lebanon.’ Now if you have acted faithfully and honestly in making Abimelech king, if you have done well by Jerubbaal and his family, and if you have done to him as he deserves— for my father fought for you and risked his life to deliver you from the hand of Midian, but you have risen up against my father’s house this day and killed his seventy sons on a single stone, and you have made Abimelech, the son of his maidservant, king over the leaders of Shechem because he is your brother— if you have acted faithfully and honestly toward Jerubbaal and his house this day, then may you rejoice in Abimelech, and he in you. But if not, may fire come from Abimelech and consume the leaders of Shechem and Beth-millo, and may fire come from the leaders of Shechem and Beth-millo and consume Abimelech.”",
+      "checked": true,
+      "who": "jotham-judg-9-5"
+    },
+    {
+      "id": "q5",
+      "from": [8, 88],
+      "to": [8, 104],
+      "text": "‘Reign over us.’",
+      "checked": true,
+      "within": "q4",
+      "label": "the trees"
+    },
+    {
+      "id": "q6",
+      "from": [9, 28],
+      "to": [9, 116],
+      "text": "‘Should I stop giving my oil that honors both God and man, to hold sway over the trees?’",
+      "checked": true,
+      "within": "q4",
+      "label": "the olive tree"
+    },
+    {
+      "id": "q7",
+      "from": [10, 37],
+      "to": [10, 62],
+      "text": "‘Come and reign over us.’",
+      "checked": true,
+      "within": "q4",
+      "label": "the trees"
+    },
+    {
+      "id": "q8",
+      "from": [11, 26],
+      "to": [11, 109],
+      "text": "‘Should I stop giving my sweetness and my good fruit, to hold sway over the trees?’",
+      "checked": true,
+      "within": "q4",
+      "label": "the fig tree"
+    },
+    {
+      "id": "q9",
+      "from": [12, 38],
+      "to": [12, 63],
+      "text": "‘Come and reign over us.’",
+      "checked": true,
+      "within": "q4",
+      "label": "the trees"
+    },
+    {
+      "id": "q10",
+      "from": [13, 27],
+      "to": [13, 116],
+      "text": "‘Should I stop giving my wine that cheers both God and man, to hold sway over the trees?’",
+      "checked": true,
+      "within": "q4",
+      "label": "the grapevine"
+    },
+    {
+      "id": "q11",
+      "from": [14, 45],
+      "to": [14, 70],
+      "text": "‘Come and reign over us.’",
+      "checked": true,
+      "within": "q4",
+      "label": "the trees"
+    },
+    {
+      "id": "q12",
+      "from": [15, 27],
+      "to": [15, 193],
+      "text": "‘If you really are anointing me as king over you, come and find refuge in my shade. But if not, may fire come out of the thornbush and consume the cedars of Lebanon.’",
+      "checked": true,
+      "within": "q4",
+      "label": "the thornbush"
+    },
+    {
+      "id": "q13",
+      "from": [28, 28],
+      "to": [29, 124],
+      "text": "“Who is Abimelech, and who is Shechem, that we should serve him? Is he not the son of Jerubbaal, and is not Zebul his officer? You are to serve the men of Hamor, the father of Shechem. Why should we serve Abimelech? If only this people were under my authority, I would remove Abimelech; I would say to him, ‘Muster your army and come out!’”",
+      "checked": true,
+      "who": "gaal"
+    },
+    {
+      "id": "q14",
+      "from": [29, 91],
+      "to": [29, 123],
+      "text": "‘Muster your army and come out!’",
+      "checked": true,
+      "within": "q13",
+      "who": "gaal"
+    },
+    {
+      "id": "q15",
+      "from": [31, 52],
+      "to": [33, 146],
+      "text": "“Look, Gaal son of Ebed and his brothers have come to Shechem and are stirring up the city against you. Now then, tonight you and the people with you are to come and lie in wait in the fields. And in the morning at sunrise, get up and advance against the city. When Gaal and his men come out against you, do to them whatever you are able.”",
+      "checked": true,
+      "who": "zebul"
+    },
+    {
+      "id": "q16",
+      "from": [36, 44],
+      "to": [36, 94],
+      "text": "“Look, people are coming down from the mountains!”",
+      "checked": true,
+      "who": "gaal"
+    },
+    {
+      "id": "q17",
+      "from": [36, 114],
+      "to": [36, 166],
+      "text": "“The shadows of the mountains look like men to you.”",
+      "checked": true,
+      "who": "zebul"
+    },
+    {
+      "id": "q18",
+      "from": [37, 26],
+      "to": [37, 140],
+      "text": "“Look, people are coming down from the center of the land, and one company is coming by way of the Diviners’ Oak.”",
+      "checked": true,
+      "who": "gaal"
+    },
+    {
+      "id": "q19",
+      "from": [38, 0],
+      "to": [38, 29],
+      "text": "“Where is your gloating now?”",
+      "checked": true,
+      "who": "zebul"
+    },
+    {
+      "id": "q20",
+      "from": [38, 45],
+      "to": [38, 168],
+      "text": "“You said, ‘Who is Abimelech that we should serve him?’ Are these not the people you ridiculed? Go out now and fight them!”",
+      "checked": true,
+      "who": "zebul"
+    },
+    {
+      "id": "q21",
+      "from": [38, 56],
+      "to": [38, 100],
+      "text": "‘Who is Abimelech that we should serve him?’",
+      "checked": true,
+      "within": "q20",
+      "who": "gaal"
+    },
+    {
+      "id": "q22",
+      "from": [48, 164],
+      "to": [48, 204],
+      "text": "“Hurry and do what you have seen me do.”",
+      "checked": true,
+      "who": "abimelech"
+    },
+    {
+      "id": "q23",
+      "from": [54, 44],
+      "to": [54, 117],
+      "text": "“Draw your sword and kill me, lest they say of me, ‘A woman killed him.’”",
+      "checked": true,
+      "who": "abimelech"
+    },
+    {
+      "id": "q24",
+      "from": [54, 95],
+      "to": [54, 116],
+      "text": "‘A woman killed him.’",
+      "checked": true,
+      "within": "q23",
+      "label": "people"
+    }
+  ]
+}

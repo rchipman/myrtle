@@ -1,0 +1,37 @@
+{
+  "id": "judges-chapter-17",
+  "book": "judges",
+  "chapter": 17,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "How many shekels did Micah's mother give to the silversmith?",
+      "choices": ["Two hundred", "Ten", "Eleven hundred", "Seventy"],
+      "answer": 0,
+      "explanation": "She took two hundred shekels of silver and gave them to a silversmith.",
+      "ref": "Judg 17:4"
+    },
+    {
+      "id": "q2",
+      "prompt": "Where was the young Levite from?",
+      "choices": ["Shiloh", "Bethlehem in Judah", "Dan", "Shechem"],
+      "answer": 1,
+      "explanation": "There was a young Levite from Bethlehem in Judah.",
+      "ref": "Judg 17:7"
+    },
+    {
+      "id": "q3",
+      "prompt": "Whom did Micah first ordain as his priest?",
+      "choices": [
+        "His brother",
+        "A Philistine",
+        "One of his sons",
+        "An Ephraimite elder"
+      ],
+      "answer": 2,
+      "explanation": "He made an ephod and some household idols, and ordained one of his sons as his priest.",
+      "ref": "Judg 17:5"
+    }
+  ],
+  "status": "draft"
+}

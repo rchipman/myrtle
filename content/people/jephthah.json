@@ -1,0 +1,56 @@
+{
+  "kind": "person",
+  "id": "jephthah",
+  "name": "Jephthah",
+  "aliases": [],
+  "say": {
+    "respell": "JEF-thuh"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "יִפְתָּח",
+    "translit": "Yiftaḥ"
+  },
+  "placeholder": "man-patriarchs",
+  "summary": "A warrior from Gilead, driven out by his brothers, who was called back to fight the Ammonites. His rash vow cost him his only daughter.",
+  "claims": [
+    {
+      "text": "Jephthah was the son of a prostitute and was driven out by his half brothers.",
+      "certainty": "scripture",
+      "refs": ["Judg 11:1-3"]
+    },
+    {
+      "text": "He vowed to offer whatever came out of his door to meet him, and his daughter came out.",
+      "certainty": "scripture",
+      "refs": ["Judg 11:30-35"]
+    },
+    {
+      "text": "Hebrews names him among those who acted by faith.",
+      "certainty": "scripture",
+      "refs": ["Heb 11:32"]
+    },
+    {
+      "text": "Readers disagree about what happened to his daughter.",
+      "certainty": "debated",
+      "sources": ["wikipedia-jephthah"],
+      "positions": [
+        {
+          "label": "She was sacrificed",
+          "text": "The text says he did to her as he had vowed, and John Chrysostom held that God allowed it as a warning against rash vows.",
+          "sources": ["wikipedia-jephthah"]
+        },
+        {
+          "label": "She was set apart",
+          "text": "David Kimhi and Gersonides held that she was kept apart, unmarried, for the rest of her life.",
+          "sources": ["wikipedia-jephthah"]
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "passages": ["Judg 10:6-12:7", "Heb 11:32"],
+    "people": [],
+    "places": ["gilead"]
+  },
+  "status": "draft"
+}

@@ -1,0 +1,59 @@
+{
+  "id": "thorns-in-your-sides-quiz",
+  "idea": "thorns-in-your-sides",
+  "book": "judges",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Which tribe did the LORD say should go up first?",
+      "choices": ["Judah", "Benjamin", "Ephraim", "Dan"],
+      "answer": 0,
+      "explanation": "Judah shall go up, answered the LORD.",
+      "ref": "Judg 1:2",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "Why could Judah not drive out the people of the plains?",
+      "choices": [
+        "They had high walls",
+        "They had chariots of iron",
+        "They were giants",
+        "They made peace"
+      ],
+      "answer": 1,
+      "explanation": "They could not drive out the inhabitants of the plains because they had chariots of iron.",
+      "ref": "Judg 1:19",
+      "page": 1
+    },
+    {
+      "id": "q3",
+      "prompt": "What did Israel do with the Canaanites when it grew stronger?",
+      "choices": [
+        "Drove them all out",
+        "Married all their kings",
+        "Put them to forced labor",
+        "Sent them to Egypt"
+      ],
+      "answer": 2,
+      "explanation": "They pressed the Canaanites into forced labor, but never drove them out completely.",
+      "ref": "Judg 1:28",
+      "page": 2
+    },
+    {
+      "id": "q4",
+      "prompt": "What did the angel say the peoples would become?",
+      "choices": [
+        "Servants in the fields",
+        "Friends and allies",
+        "Priests of the LORD",
+        "Thorns in their sides"
+      ],
+      "answer": 3,
+      "explanation": "They will be thorns in your sides, and their gods will be a snare to you.",
+      "ref": "Judg 2:3",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

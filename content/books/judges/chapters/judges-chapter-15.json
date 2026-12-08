@@ -1,0 +1,32 @@
+{
+  "id": "judges-chapter-15",
+  "book": "judges",
+  "chapter": 15,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "How many foxes did Samson catch?",
+      "choices": ["Thirty", "Seventy", "Three hundred", "A thousand"],
+      "answer": 2,
+      "explanation": "Samson went out and caught three hundred foxes.",
+      "ref": "Judg 15:4"
+    },
+    {
+      "id": "q2",
+      "prompt": "How many men of Judah came to the rock of Etam to bind Samson?",
+      "choices": ["Three hundred", "Ten thousand", "Thirty", "Three thousand"],
+      "answer": 3,
+      "explanation": "Three thousand men of Judah went to the cave at the rock of Etam.",
+      "ref": "Judg 15:11"
+    },
+    {
+      "id": "q3",
+      "prompt": "How long did Samson judge Israel?",
+      "choices": ["Twenty years", "Seven years", "Forty years", "Eighty years"],
+      "answer": 0,
+      "explanation": "Samson judged Israel for twenty years in the days of the Philistines.",
+      "ref": "Judg 15:20"
+    }
+  ],
+  "status": "draft"
+}

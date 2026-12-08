@@ -1,0 +1,45 @@
+{
+  "kind": "place",
+  "id": "kishon",
+  "name": "Kishon",
+  "say": {
+    "respell": "KY-shon"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "קִישׁוֹן",
+    "translit": "Qishon"
+  },
+  "aliases": [],
+  "placeholder": "place-israel",
+  "summary": "A river that drains the Jezreel Valley west to the Mediterranean near Haifa. Deborah's song says it swept Sisera's army away.",
+  "claims": [
+    {
+      "text": "Sisera gathered his chariots at the River Kishon.",
+      "certainty": "scripture",
+      "refs": ["Judg 4:7", "Judg 4:13"]
+    },
+    {
+      "text": "Deborah's song says the River Kishon swept the enemy away.",
+      "certainty": "scripture",
+      "refs": ["Judg 5:21"]
+    },
+    {
+      "text": "Elijah later killed the prophets of Baal by the Kishon.",
+      "certainty": "scripture",
+      "refs": ["1Kgs 18:40"]
+    }
+  ],
+  "tags": {
+    "passages": ["Judg 4:7-13", "Judg 5:21", "1Kgs 18:40"],
+    "people": ["sisera", "barak"],
+    "places": ["mount-tabor"]
+  },
+  "location": {
+    "lat": 32.816667,
+    "lon": 35.033333,
+    "confidence": "certain",
+    "sources": ["openbible-geocoding"]
+  },
+  "status": "draft"
+}

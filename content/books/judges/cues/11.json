@@ -1,0 +1,64 @@
+{
+  "cues": [
+    {
+      "at": "1-11",
+      "to": "name:jephthah"
+    },
+    {
+      "at": "12-28",
+      "to": "name:ammon"
+    },
+    {
+      "at": "29-33",
+      "to": "event:jephthah-and-ammon"
+    },
+    {
+      "at": "34-40",
+      "to": "idea:jephthahs-vow"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-11",
+      "title": "The outcast called home",
+      "place": "tob",
+      "cast": ["jephthah"],
+      "notes": [
+        {
+          "at": "3",
+          "text": "Worthless men here means men without land or family ties, outlaws who followed a strong leader."
+        }
+      ]
+    },
+    {
+      "at": "12-28",
+      "title": "A message to Ammon",
+      "place": "gilead",
+      "cast": ["jephthah"],
+      "notes": [
+        {
+          "at": "24",
+          "text": "Chemosh was the god of Moab. Jephthah may be speaking loosely, or Ammon may have honored him too."
+        }
+      ]
+    },
+    {
+      "at": "29-33",
+      "title": "The vow and the victory",
+      "place": "gilead",
+      "cast": ["jephthah"]
+    },
+    {
+      "at": "34-40",
+      "title": "His daughter comes out",
+      "place": "mizpah",
+      "cast": ["jephthah"],
+      "notes": [
+        {
+          "at": "34",
+          "text": "Women came out with tambourines and dancing to welcome victors, as Miriam did at the sea (Exodus 15:20)."
+        }
+      ]
+    }
+  ]
+}

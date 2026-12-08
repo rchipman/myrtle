@@ -1,0 +1,44 @@
+{
+  "kind": "person",
+  "id": "samson",
+  "name": "Samson",
+  "aliases": [],
+  "say": {
+    "respell": "SAM-sun"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "שִׁמְשׁוֹן",
+    "translit": "Shimshon"
+  },
+  "placeholder": "man-patriarchs",
+  "summary": "A Nazirite from Zorah with great strength, who fought the Philistines alone. Delilah betrayed his secret, and he died pulling down the temple of Dagon in Gaza.",
+  "claims": [
+    {
+      "text": "An angel told his mother that he would be a Nazirite from the womb.",
+      "certainty": "scripture",
+      "refs": ["Judg 13:3-5"]
+    },
+    {
+      "text": "He judged Israel twenty years.",
+      "certainty": "scripture",
+      "refs": ["Judg 16:31"]
+    },
+    {
+      "text": "He died when the temple of Dagon fell on the Philistines.",
+      "certainty": "scripture",
+      "refs": ["Judg 16:29-30"]
+    },
+    {
+      "text": "His name is linked to the Hebrew word for sun. Most scholars today read him as a folk hero rather than a sun myth.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-samson"]
+    }
+  ],
+  "tags": {
+    "passages": ["Judg 13:1-16:31", "Heb 11:32"],
+    "people": ["delilah"],
+    "places": ["zorah", "gaza"]
+  },
+  "status": "draft"
+}

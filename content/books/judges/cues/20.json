@@ -1,0 +1,52 @@
+{
+  "cues": [
+    {
+      "at": "1-11",
+      "to": "name:mizpah"
+    },
+    {
+      "at": "12-28",
+      "to": "name:phinehas"
+    },
+    {
+      "at": "29-48",
+      "to": "event:crime-at-gibeah"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-11",
+      "title": "All Israel at Mizpah",
+      "place": "mizpah",
+      "notes": [
+        {
+          "at": "1",
+          "text": "From Dan to Beersheba means from the far north to the far south: the whole nation."
+        }
+      ]
+    },
+    {
+      "at": "12-28",
+      "title": "Two defeats",
+      "place": "gibeah",
+      "cast": ["phinehas"],
+      "notes": [
+        {
+          "at": "28",
+          "text": "Phinehas, Aaron's grandson, was a young man in the wilderness. This places the story early in the time of the judges."
+        }
+      ]
+    },
+    {
+      "at": "29-48",
+      "title": "An ambush",
+      "place": "gibeah",
+      "notes": [
+        {
+          "at": "47",
+          "text": "Six hundred men is all that is left of a whole tribe."
+        }
+      ]
+    }
+  ]
+}

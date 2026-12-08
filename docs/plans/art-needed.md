@@ -91,6 +91,15 @@ today.
 | Othniel, Achsah | Joshua, "Caleb's mountain"; person pages | Achsah on a donkey asking her father for springs (Josh 15:18-19); Othniel, young warrior, later the first judge |
 | Adoni-zedek, Jabin | Joshua, "The Gibeonite trick" and "Hazor"; person pages | Canaanite kings of Jerusalem and Hazor, Late Bronze Age dress; no gore |
 | Daughters of Zelophehad | Joshua, "Lots at Shiloh"; person page (zelophehad) | Five sisters standing together before Eleazar and Joshua (Josh 17:3-6) |
+| Deborah | Judges, "Deborah and Barak" and "The Song of Deborah"; person page | Prophet and judge seated under a palm between Ramah and Bethel (Judg 4:4-5); Iron Age I hill-country dress, mature, authoritative. **Commons** in place: Tissot, *Deborah beneath the palm tree* |
+| Barak | Judges, "Deborah and Barak"; person page | Commander from Kedesh in Naphtali, at Mount Tabor with ten thousand men (Judg 4:6, 14) |
+| Jael, Sisera | Judges, "The Song of Deborah"; person pages | Jael, a Kenite woman at her tent door with a skin of milk (Judg 4:18-19; 5:25); Sisera, Canaanite general with iron chariots. No tent peg in use, no body |
+| Ehud | Judges, "Ehud the left-handed"; person page | Left-handed Benjaminite carrying tribute to Moab (Judg 3:15); the dagger hidden, never in use |
+| Gideon | Judges, Gideon ideas; person page | Young farmer threshing wheat in a winepress (Judg 6:11), later a leader with trumpet and torch-jar (Judg 7:20). **Commons** in place: Doré, *Gideon chooses three hundred*; Bouts, *Gideon and the fleece*; Tissot, *Fire on Gideon's altar* |
+| Abimelech, Jotham | Judges, "The thornbush king"; person pages | Abimelech, son of Gideon made king at Shechem; Jotham calling from Mount Gerizim (Judg 9:7). No killing shown |
+| Jephthah and his daughter | Judges, "Jephthah's vow"; person page | Gileadite warrior; his daughter coming out with tambourines and dancing (Judg 11:34). No altar scene. **Commons** in place: Tissot, *Jephthah's daughter*; Doré, the mourning in the hills |
+| Samson, Delilah | Judges, "A Nazirite from the womb" and "Samson and Delilah"; person pages | Samson with long uncut hair (seven locks, Judg 16:13), strong, Iron Age I; Delilah of the Valley of Sorek, dressed modestly. **Commons** in place: Doré, *Samson Carrying Away the Gates of Gaza*. The Delilah scenes tried were left out (possible nudity) |
+| Micah | Judges, "No king in Israel"; person page | Man of the hill country of Ephraim with his house shrine, ephod and household idols (Judg 17:5) |
 | Pontius Pilate | Whole Story stop 16; person page | Roman equestrian prefect, toga, AD 30 |
 | Judas Iscariot | person page | No caricature; plain, troubled |
 | Mary Magdalene | person page | First witness at the tomb (John 20) |
@@ -119,6 +128,13 @@ today.
 | The altar of witness | Joshua, "The altar of witness" | A great stone altar by the Jordan; Phinehas and the eastern tribes talking, not fighting (Josh 22) |
 | As for me and my house | Joshua, "As for me and my house" | Old Joshua at Shechem, a standing stone under an oak, the tribes gathered (Josh 24:26) |
 | Not one promise failed | Joshua, "Not one promise failed" | A city of refuge with its gate open; villages at peace (Josh 20 to 21) |
+| Thorns in your sides | Judges, "Thorns in your sides" | The angel of the LORD at Bochim and the people weeping (Judg 2:1-5); never God as a figure |
+| Ehud's tribute | Judges, "Ehud the left-handed" | Ehud leaving Eglon's cool upper room and the locked doors (Judg 3:23); no body. Commons tried: Medhurst's print left out (body visible) |
+| Gideon refuses the crown | Judges, "The LORD will rule over you" | Gideon before the men of Israel, waving away a crown; the gold earrings for the ephod (Judg 8:22-27) |
+| Say Shibboleth | Judges, "Say Shibboleth" | Men of Gilead at a ford of the Jordan, one stopping a traveler to say the word (Judg 12:5-6); no killing |
+| The angel and Manoah | Judges, "A Nazirite from the womb" | Manoah and his wife at a rock altar, a flame rising toward the sky (Judg 13:19-20); the angel only as flame or light |
+| No king in Israel | Judges, "No king in Israel" | The Danites carrying away Micah's ephod and idols on the road north (Judg 18:17-20) |
+| The crime at Gibeah | Judges, "The crime at Gibeah" | An old man of Ephraim welcoming travelers in Gibeah's square at evening (Judg 19:16-21). Nothing of the crime; no body |
 | Zechariah in the temple | Christmas stop 3 | Incense altar, smoke, the angel at its right side (Luke 1:11) |
 
 The Commons paintings are drafts, cited where they show; a Myrtle painting can still replace any of them. A stop's `picture` heads its session and fills its medallion unless the spotlight has a real portrait (a stand-in gives way to the painting).

@@ -1,0 +1,45 @@
+{
+  "kind": "place",
+  "id": "zorah",
+  "name": "Zorah",
+  "say": {
+    "respell": "ZOR-uh"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "צׇרְעָה",
+    "translit": "Tzorʿah"
+  },
+  "aliases": [],
+  "placeholder": "place-israel",
+  "summary": "A town in the low hills west of Jerusalem, home of Manoah and Samson. Samson was buried between Zorah and Eshtaol.",
+  "claims": [
+    {
+      "text": "Manoah, Samson's father, was a Danite from Zorah.",
+      "certainty": "scripture",
+      "refs": ["Judg 13:2"]
+    },
+    {
+      "text": "Samson was buried between Zorah and Eshtaol.",
+      "certainty": "scripture",
+      "refs": ["Judg 16:31"]
+    },
+    {
+      "text": "The Danites sent out men from Zorah and Eshtaol to look for land.",
+      "certainty": "scripture",
+      "refs": ["Judg 18:2"]
+    }
+  ],
+  "tags": {
+    "passages": ["Judg 13:2-25", "Judg 16:31", "Judg 18:2-11"],
+    "people": ["samson"],
+    "places": []
+  },
+  "location": {
+    "lat": 31.773992,
+    "lon": 34.985289,
+    "confidence": "likely",
+    "sources": ["openbible-geocoding"]
+  },
+  "status": "draft"
+}

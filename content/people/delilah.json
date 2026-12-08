@@ -1,0 +1,51 @@
+{
+  "kind": "person",
+  "id": "delilah",
+  "name": "Delilah",
+  "aliases": [],
+  "say": {
+    "respell": "dih-LY-luh"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "דְּלִילָה",
+    "translit": "Delilah"
+  },
+  "placeholder": "woman-patriarchs",
+  "summary": "The woman from the Valley of Sorek whom Samson loved. The Philistine lords paid her to learn the secret of his strength.",
+  "claims": [
+    {
+      "text": "Each Philistine lord promised her eleven hundred shekels of silver.",
+      "certainty": "scripture",
+      "refs": ["Judg 16:5"]
+    },
+    {
+      "text": "She had his hair shaved while he slept, and his strength left him.",
+      "certainty": "scripture",
+      "refs": ["Judg 16:19"]
+    },
+    {
+      "text": "Delilah's people are not named, and readers disagree about them.",
+      "certainty": "debated",
+      "sources": ["wikipedia-delilah"],
+      "positions": [
+        {
+          "label": "A Philistine",
+          "text": "Many readers assume she was a Philistine, since she works with the Philistine lords.",
+          "sources": ["wikipedia-delilah"]
+        },
+        {
+          "label": "Not stated",
+          "text": "J. Cheryl Exum notes the Bible never says so and calls the arguments either way inconclusive.",
+          "sources": ["wikipedia-delilah"]
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "passages": ["Judg 16:4-21"],
+    "people": ["samson"],
+    "places": []
+  },
+  "status": "draft"
+}

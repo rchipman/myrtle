@@ -1,0 +1,50 @@
+{
+  "cues": [
+    {
+      "at": "1-5",
+      "to": "name:tola"
+    },
+    {
+      "at": "6-16",
+      "to": "idea:jephthahs-vow"
+    },
+    {
+      "at": "17-18",
+      "to": "name:gilead"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-2",
+      "title": "Tola",
+      "place": "shamir",
+      "cast": ["tola"]
+    },
+    {
+      "at": "3-5",
+      "title": "Jair",
+      "cast": ["jair"],
+      "notes": [
+        {
+          "at": "4",
+          "text": "Riding donkeys was a sign of rank. Thirty sons on thirty donkeys means a wealthy, important family."
+        }
+      ]
+    },
+    {
+      "at": "6-16",
+      "title": "Let your chosen gods save you",
+      "notes": [
+        {
+          "at": "16",
+          "text": "The LORD could no longer bear Israel's misery. Some translations say his soul was grieved."
+        }
+      ]
+    },
+    {
+      "at": "17-18",
+      "title": "Who will lead?",
+      "place": "gilead"
+    }
+  ]
+}

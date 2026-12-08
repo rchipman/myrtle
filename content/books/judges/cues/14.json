@@ -1,0 +1,54 @@
+{
+  "cues": [
+    {
+      "at": "1-7",
+      "to": "event:samson-at-timnah"
+    },
+    {
+      "at": "8-14",
+      "to": "idea:a-nazirite-from-the-womb"
+    },
+    {
+      "at": "15-20",
+      "to": "name:ashkelon"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-7",
+      "title": "The lion on the road to Timnah",
+      "place": "timnah",
+      "cast": ["samson", "manoah"],
+      "notes": [
+        {
+          "at": "3",
+          "text": "Uncircumcised was a scornful name for the Philistines, who did not practice circumcision as Israel did."
+        }
+      ]
+    },
+    {
+      "at": "8-14",
+      "title": "The riddle",
+      "place": "timnah",
+      "cast": ["samson"],
+      "notes": [
+        {
+          "at": "12",
+          "text": "A wedding feast lasted seven days. Thirty sets of clothes was a large bet."
+        }
+      ]
+    },
+    {
+      "at": "15-20",
+      "title": "The riddle is solved",
+      "place": "timnah",
+      "cast": ["samson"],
+      "notes": [
+        {
+          "at": "18",
+          "text": "Plowing with my heifer means using my wife. Samson knows how they got the answer."
+        }
+      ]
+    }
+  ]
+}

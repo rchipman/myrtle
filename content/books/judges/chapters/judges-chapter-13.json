@@ -1,0 +1,42 @@
+{
+  "id": "judges-chapter-13",
+  "book": "judges",
+  "chapter": 13,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "How long were the Israelites under the Philistines?",
+      "choices": [
+        "Forty years",
+        "Eighteen years",
+        "Twenty years",
+        "Eighty years"
+      ],
+      "answer": 0,
+      "explanation": "He delivered them into the hand of the Philistines for forty years.",
+      "ref": "Judg 13:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "From which tribe was Manoah?",
+      "choices": ["Judah", "Dan", "Benjamin", "Ephraim"],
+      "answer": 1,
+      "explanation": "There was a man from Zorah named Manoah, from the clan of the Danites.",
+      "ref": "Judg 13:2"
+    },
+    {
+      "id": "q3",
+      "prompt": "How did the angel of the LORD leave Manoah and his wife?",
+      "choices": [
+        "He walked away into the hills",
+        "He vanished in a cloud",
+        "He ascended in the flame from the altar",
+        "He rode away on a donkey"
+      ],
+      "answer": 2,
+      "explanation": "When the flame went up from the altar, the angel of the LORD ascended in the flame.",
+      "ref": "Judg 13:20"
+    }
+  ],
+  "status": "draft"
+}

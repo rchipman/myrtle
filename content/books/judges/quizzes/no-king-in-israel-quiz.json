@@ -1,0 +1,54 @@
+{
+  "id": "no-king-in-israel-quiz",
+  "idea": "no-king-in-israel",
+  "book": "judges",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "How much silver had Micah taken from his mother?",
+      "choices": [
+        "Eleven hundred shekels",
+        "Thirty shekels",
+        "Ten talents",
+        "Two hundred shekels"
+      ],
+      "answer": 0,
+      "explanation": "The eleven hundred shekels of silver that were taken from you, I took it.",
+      "ref": "Judg 17:2",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What did Micah pay the Levite each year?",
+      "choices": [
+        "A field and a house",
+        "Ten shekels, a suit of clothes and food",
+        "A tenth of his flocks",
+        "Nothing"
+      ],
+      "answer": 1,
+      "explanation": "I will give you ten shekels of silver per year, a suit of clothes, and your provisions.",
+      "ref": "Judg 17:10",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "What was the town of Dan called before?",
+      "choices": ["Shiloh", "Hazor", "Laish", "Bethel"],
+      "answer": 2,
+      "explanation": "They named it Dan, though the city was formerly named Laish.",
+      "ref": "Judg 18:29",
+      "page": 3
+    },
+    {
+      "id": "q4",
+      "prompt": "Whose descendant was the priest Jonathan?",
+      "choices": ["Aaron", "Joshua", "Caleb", "Moses"],
+      "answer": 3,
+      "explanation": "Jonathan son of Gershom, the son of Moses, and his sons were priests for the tribe of Dan.",
+      "ref": "Judg 18:30",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

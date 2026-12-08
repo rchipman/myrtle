@@ -1,0 +1,45 @@
+{
+  "cues": [
+    {
+      "at": "1-10",
+      "to": "word:concubine"
+    },
+    {
+      "at": "11-21",
+      "to": "name:gibeah"
+    },
+    {
+      "at": "22-30",
+      "to": "idea:the-levite-and-his-concubine"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-10",
+      "title": "A visit to Bethlehem",
+      "place": "bethlehem",
+      "notes": [
+        {
+          "at": "4",
+          "text": "The father keeps the Levite for days of eating and drinking. Hospitality was a point of honor."
+        }
+      ]
+    },
+    {
+      "at": "11-21",
+      "title": "No room in Gibeah",
+      "place": "gibeah",
+      "notes": [
+        {
+          "at": "15",
+          "text": "Travelers waited in the town square for someone to offer a bed. No one coming forward was a deep shame for a town."
+        }
+      ]
+    },
+    {
+      "at": "22-30",
+      "title": "A night of terror",
+      "place": "gibeah"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "id": "deborah-and-barak-quiz",
+  "idea": "deborah-and-barak",
+  "book": "judges",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "How long had Jabin oppressed Israel?",
+      "choices": ["Twenty years", "Eight years", "Forty years", "Eighty years"],
+      "answer": 0,
+      "explanation": "He had harshly oppressed the Israelites for twenty years.",
+      "ref": "Judg 4:3",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "Where did Deborah sit to judge Israel?",
+      "choices": [
+        "In the gate of Shiloh",
+        "Under a palm tree between Ramah and Bethel",
+        "On Mount Tabor",
+        "By the River Kishon"
+      ],
+      "answer": 1,
+      "explanation": "She would sit under the Palm of Deborah between Ramah and Bethel.",
+      "ref": "Judg 4:5",
+      "page": 1
+    },
+    {
+      "id": "q3",
+      "prompt": "What did Barak ask before he would go?",
+      "choices": [
+        "A sign from heaven",
+        "More chariots",
+        "That Deborah go with him",
+        "A promise of the crown"
+      ],
+      "answer": 2,
+      "explanation": "If you will go with me, I will go. But if you will not go with me, I will not go.",
+      "ref": "Judg 4:8",
+      "page": 2
+    },
+    {
+      "id": "q4",
+      "prompt": "In whose tent did Sisera hide?",
+      "choices": ["Deborah's", "Barak's", "Jabin's", "Jael's"],
+      "answer": 3,
+      "explanation": "Sisera fled on foot to the tent of Jael, the wife of Heber the Kenite.",
+      "ref": "Judg 4:17",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

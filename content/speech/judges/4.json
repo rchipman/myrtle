@@ -1,0 +1,113 @@
+{
+  "book": "judges",
+  "chapter": 4,
+  "quotes": [
+    {
+      "id": "q1",
+      "from": [6, 75],
+      "to": [7, 148],
+      "text": "“Surely the LORD, the God of Israel, is commanding you: ‘Go and march to Mount Tabor, taking with you ten thousand men of Naphtali and Zebulun. And I will draw out Sisera the commander of Jabin’s army, his chariots, and his troops to the River Kishon, and I will deliver him into your hand.’”",
+      "checked": true,
+      "who": "deborah"
+    },
+    {
+      "id": "q2",
+      "from": [6, 131],
+      "to": [7, 147],
+      "text": "‘Go and march to Mount Tabor, taking with you ten thousand men of Naphtali and Zebulun. And I will draw out Sisera the commander of Jabin’s army, his chariots, and his troops to the River Kishon, and I will deliver him into your hand.’",
+      "checked": true,
+      "within": "q1",
+      "who": "lord"
+    },
+    {
+      "id": "q3",
+      "from": [8, 19],
+      "to": [8, 102],
+      "text": "“If you will go with me, I will go; but if you will not go with me, I will not go.”",
+      "checked": true,
+      "who": "barak"
+    },
+    {
+      "id": "q4",
+      "from": [9, 0],
+      "to": [9, 31],
+      "text": "“I will certainly go with you,”",
+      "checked": true,
+      "who": "deborah"
+    },
+    {
+      "id": "q5",
+      "from": [9, 49],
+      "to": [9, 169],
+      "text": "“but the road you are taking will bring you no honor, because the LORD will be selling Sisera into the hand of a woman.”",
+      "checked": true,
+      "who": "deborah"
+    },
+    {
+      "id": "q6",
+      "from": [14, 28],
+      "to": [14, 141],
+      "text": "“Arise, for this is the day that the LORD has delivered Sisera into your hand. Has not the LORD gone before you?”",
+      "checked": true,
+      "who": "deborah"
+    },
+    {
+      "id": "q7",
+      "from": [18, 47],
+      "to": [18, 101],
+      "text": "“Come in, my lord. Come in with me. Do not be afraid.”",
+      "checked": true,
+      "who": "jael"
+    },
+    {
+      "id": "q8",
+      "from": [19, 20],
+      "to": [19, 79],
+      "text": "“Please give me a little water to drink, for I am thirsty.”",
+      "checked": true,
+      "who": "sisera"
+    },
+    {
+      "id": "q9",
+      "from": [20, 0],
+      "to": [20, 36],
+      "text": "“Stand at the entrance to the tent,”",
+      "checked": true,
+      "who": "sisera"
+    },
+    {
+      "id": "q10",
+      "from": [20, 46],
+      "to": [20, 115],
+      "text": "“and if anyone comes and asks you, ‘Is there a man here?’ say, ‘No.’”",
+      "checked": true,
+      "who": "sisera"
+    },
+    {
+      "id": "q11",
+      "from": [20, 81],
+      "to": [20, 103],
+      "text": "‘Is there a man here?’",
+      "checked": true,
+      "within": "q10",
+      "label": "someone at the door"
+    },
+    {
+      "id": "q12",
+      "from": [20, 109],
+      "to": [20, 114],
+      "text": "‘No.’",
+      "checked": true,
+      "within": "q10",
+      "who": "jael"
+    },
+    {
+      "id": "q13",
+      "from": [22, 85],
+      "to": [22, 137],
+      "text": "“Come, and I will show you the man you are seeking.”",
+      "checked": true,
+      "who": "jael"
+    }
+  ]
+}

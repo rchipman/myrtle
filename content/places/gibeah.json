@@ -1,0 +1,50 @@
+{
+  "kind": "place",
+  "id": "gibeah",
+  "name": "Gibeah",
+  "say": {
+    "respell": "GIB-ee-uh"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "גִּבְעָה",
+    "translit": "Givʿah"
+  },
+  "aliases": [],
+  "placeholder": "place-israel",
+  "summary": "A town of Benjamin just north of Jerusalem. The crime there in Judges 19 set off a war against the whole tribe, and it was later Saul's home.",
+  "claims": [
+    {
+      "text": "The Levite and his concubine stopped for the night in Gibeah.",
+      "certainty": "scripture",
+      "refs": ["Judg 19:14-15"]
+    },
+    {
+      "text": "Israel fought Benjamin at Gibeah.",
+      "certainty": "scripture",
+      "refs": ["Judg 20:19-48"]
+    },
+    {
+      "text": "Hosea speaks of the days of Gibeah as a byword for corruption.",
+      "certainty": "scripture",
+      "refs": ["Hos 9:9"]
+    },
+    {
+      "text": "Gibeah was Saul's home.",
+      "certainty": "scripture",
+      "refs": ["1Sam 10:26"]
+    }
+  ],
+  "tags": {
+    "passages": ["Judg 19:12-20:48", "Hos 9:9", "1Sam 10:26"],
+    "people": [],
+    "places": ["bethlehem"]
+  },
+  "location": {
+    "lat": 31.823113,
+    "lon": 35.230718,
+    "confidence": "likely",
+    "sources": ["openbible-geocoding"]
+  },
+  "status": "draft"
+}

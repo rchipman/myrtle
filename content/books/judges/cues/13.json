@@ -1,0 +1,48 @@
+{
+  "cues": [
+    {
+      "at": "1-7",
+      "to": "word:nazirite"
+    },
+    {
+      "at": "8-23",
+      "to": "name:manoah"
+    },
+    {
+      "at": "24-25",
+      "to": "name:samson"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-7",
+      "title": "A son is promised",
+      "place": "zorah",
+      "cast": ["manoah"]
+    },
+    {
+      "at": "8-23",
+      "title": "Manoah asks the angel's name",
+      "place": "zorah",
+      "cast": ["manoah"],
+      "notes": [
+        {
+          "at": "22",
+          "text": "Manoah fears they will die because they have seen God. His wife reasons that the LORD would not have accepted their offering if he meant to kill them."
+        }
+      ]
+    },
+    {
+      "at": "24-25",
+      "title": "Samson is born",
+      "place": "mahaneh-dan",
+      "cast": ["samson"],
+      "notes": [
+        {
+          "at": "24",
+          "text": "The name Samson comes from shemesh, the Hebrew word for sun. Beth Shemesh, house of the sun, was nearby."
+        }
+      ]
+    }
+  ]
+}

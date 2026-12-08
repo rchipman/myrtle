@@ -1,0 +1,44 @@
+{
+  "cues": [
+    {
+      "at": "1-14",
+      "to": "name:jabesh"
+    },
+    {
+      "at": "15-24",
+      "to": "event:dancers-at-shiloh"
+    },
+    {
+      "at": "25",
+      "to": "idea:no-king-in-israel"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-14",
+      "title": "One tribe is missing",
+      "place": "mizpah",
+      "notes": [
+        {
+          "at": "8",
+          "text": "Jabesh-gilead later had close ties with Benjamin. Saul, a Benjamite, rescues it (1 Samuel 11)."
+        }
+      ]
+    },
+    {
+      "at": "15-24",
+      "title": "The dancers at Shiloh",
+      "place": "shiloh",
+      "notes": [
+        {
+          "at": "21",
+          "text": "The vineyards suggest a grape harvest festival. Jewish tradition later linked it to Tu B'Av in midsummer."
+        }
+      ]
+    },
+    {
+      "at": "25",
+      "title": "Everyone did what was right in his own eyes"
+    }
+  ]
+}

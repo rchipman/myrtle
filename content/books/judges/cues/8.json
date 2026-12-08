@@ -1,0 +1,63 @@
+{
+  "cues": [
+    {
+      "at": "1-3",
+      "to": "name:ephraim"
+    },
+    {
+      "at": "4-21",
+      "to": "name:zebah"
+    },
+    {
+      "at": "22-27",
+      "to": "word:ephod"
+    },
+    {
+      "at": "28-35",
+      "to": "idea:the-lord-will-rule-over-you"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-3",
+      "title": "A soft answer to Ephraim",
+      "cast": ["gideon"],
+      "notes": [
+        {
+          "at": "2",
+          "text": "The gleanings of Ephraim are the leftovers after harvest. Gideon says Ephraim's leftovers beat his own clan's whole crop."
+        }
+      ]
+    },
+    {
+      "at": "4-21",
+      "title": "The kings of Midian",
+      "place": "succoth",
+      "cast": ["gideon", "zebah", "zalmunna"],
+      "notes": [
+        {
+          "at": "20",
+          "text": "Jether is a boy. Killing an enemy king was an honor, and Gideon offers it to his son."
+        }
+      ]
+    },
+    {
+      "at": "22-27",
+      "title": "The ephod in Ophrah",
+      "place": "ophrah",
+      "cast": ["gideon"],
+      "notes": [
+        {
+          "at": "26",
+          "text": "Seventeen hundred shekels of gold is about 20 kilograms."
+        }
+      ]
+    },
+    {
+      "at": "28-35",
+      "title": "Forty years of rest",
+      "place": "ophrah",
+      "cast": ["gideon", "abimelech"]
+    }
+  ]
+}

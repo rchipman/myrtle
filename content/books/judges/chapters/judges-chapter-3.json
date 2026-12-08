@@ -1,0 +1,37 @@
+{
+  "id": "judges-chapter-3",
+  "book": "judges",
+  "chapter": 3,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "How long did Israel serve Cushan-rishathaim?",
+      "choices": [
+        "Eighteen years",
+        "Twenty years",
+        "Eight years",
+        "Forty years"
+      ],
+      "answer": 2,
+      "explanation": "The Israelites served him eight years.",
+      "ref": "Judg 3:8"
+    },
+    {
+      "id": "q2",
+      "prompt": "How long was the sword Ehud made?",
+      "choices": ["A span", "Two cubits", "As long as a spear", "A cubit"],
+      "answer": 3,
+      "explanation": "Ehud had made for himself a double-edged sword a cubit long.",
+      "ref": "Judg 3:16"
+    },
+    {
+      "id": "q3",
+      "prompt": "How many Philistines did Shamgar strike down with an oxgoad?",
+      "choices": ["Six hundred", "Sixty", "Three hundred", "A thousand"],
+      "answer": 0,
+      "explanation": "He struck down six hundred Philistines with an oxgoad.",
+      "ref": "Judg 3:31"
+    }
+  ],
+  "status": "draft"
+}

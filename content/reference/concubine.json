@@ -1,0 +1,30 @@
+{
+  "id": "concubine",
+  "kind": "role",
+  "term": "concubine",
+  "forms": ["concubines"],
+  "summary": "A woman joined to a man as a wife of lower rank, without the full rights a wife had. Gideon and the Levite of Judges 19 had one.",
+  "body": [
+    "In the Hebrew Bible a concubine, pilegesh in Hebrew, lived with a man as a kind of second-class wife. Her children could be part of the family, but she lacked a wife's full standing. Later rabbis said the difference was the marriage contract, the ketubah, which a wife had and a concubine did not.",
+    "Abraham, Jacob, Gideon and David all had concubines. Gideon's concubine in Shechem was the mother of Abimelech (Judges 8:31). The Levite's concubine in Judges 19 has no name and never speaks, and her death leads to civil war."
+  ],
+  "refs": ["Judg 8:31", "Judg 19:1-30", "Gen 22:24"],
+  "claims": [
+    {
+      "text": "Gideon's concubine in Shechem bore him Abimelech, and a Levite's concubine is at the center of Judges 19.",
+      "certainty": "scripture",
+      "refs": ["Judg 8:31", "Judg 19:1"]
+    },
+    {
+      "text": "A pilegesh had a lower legal and social status than a wife. The Talmud links the difference to the ketubah, the marriage contract.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-pilegesh"]
+    },
+    {
+      "text": "The story of the Levite's concubine is one of the darkest in the Bible.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-levites-concubine", "trible-texts-of-terror"]
+    }
+  ],
+  "status": "draft"
+}

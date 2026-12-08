@@ -1,0 +1,52 @@
+{
+  "cues": [
+    {
+      "at": "1-10",
+      "to": "name:dan"
+    },
+    {
+      "at": "11-26",
+      "to": "word:ephod"
+    },
+    {
+      "at": "27-31",
+      "to": "event:danites-take-laish"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-10",
+      "title": "Five spies",
+      "place": "zorah",
+      "notes": [
+        {
+          "at": "7",
+          "text": "Laish lived like the Sidonians, quiet and trusting. It had no walls worth mentioning and no allies."
+        }
+      ]
+    },
+    {
+      "at": "11-26",
+      "title": "The Danites take Micah's gods",
+      "cast": ["micah"],
+      "notes": [
+        {
+          "at": "24",
+          "text": "Micah's cry, you took the gods I made, shows the problem. A god you can make can be stolen."
+        }
+      ]
+    },
+    {
+      "at": "27-31",
+      "title": "Laish becomes Dan",
+      "place": "dan",
+      "cast": ["jonathan-judg-18-30"],
+      "notes": [
+        {
+          "at": "31",
+          "text": "The house of God in Shiloh was where the tabernacle stood at this time."
+        }
+      ]
+    }
+  ]
+}

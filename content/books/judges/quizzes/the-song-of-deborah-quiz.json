@@ -1,0 +1,49 @@
+{
+  "id": "the-song-of-deborah-quiz",
+  "idea": "the-song-of-deborah",
+  "book": "judges",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What does Deborah call herself in the song?",
+      "choices": [
+        "A mother in Israel",
+        "A queen in Israel",
+        "A judge of nations",
+        "A daughter of Zion"
+      ],
+      "answer": 0,
+      "explanation": "Until I, Deborah, arose, a mother in Israel.",
+      "ref": "Judg 5:7",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "Which tribe does the song say sat among the sheepfolds?",
+      "choices": ["Zebulun", "Reuben", "Naphtali", "Benjamin"],
+      "answer": 1,
+      "explanation": "Why did you sit among the sheepfolds to hear the whistling for the flocks?",
+      "ref": "Judg 5:16",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "What does the song say fought against Sisera from the heavens?",
+      "choices": ["The angels", "The sun and moon", "The stars", "The wind"],
+      "answer": 2,
+      "explanation": "From the heavens the stars fought; from their courses they fought against Sisera.",
+      "ref": "Judg 5:20",
+      "page": 2
+    },
+    {
+      "id": "q4",
+      "prompt": "Who looked through the window waiting for Sisera?",
+      "choices": ["Jael", "Deborah", "His wife", "His mother"],
+      "answer": 3,
+      "explanation": "Sisera's mother looked through the window and lamented.",
+      "ref": "Judg 5:28",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

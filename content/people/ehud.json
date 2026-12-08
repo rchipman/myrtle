@@ -1,0 +1,51 @@
+{
+  "kind": "person",
+  "id": "ehud",
+  "name": "Ehud",
+  "aliases": [],
+  "say": {
+    "respell": "EE-hud"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "אֵהוּד",
+    "translit": "ʾEhud"
+  },
+  "placeholder": "man-patriarchs",
+  "summary": "A left-handed man of Benjamin who freed Israel from Eglon, king of Moab. He hid a short sword on his right thigh and struck the king alone in his room.",
+  "claims": [
+    {
+      "text": "Ehud son of Gera, a left-handed Benjamite, was raised up as a deliverer against Eglon king of Moab.",
+      "certainty": "scripture",
+      "refs": ["Judg 3:15"]
+    },
+    {
+      "text": "After Ehud's victory the land had rest for eighty years.",
+      "certainty": "scripture",
+      "refs": ["Judg 3:30"]
+    },
+    {
+      "text": "Scholars read the Ehud story in different ways.",
+      "certainty": "debated",
+      "sources": ["wikipedia-ehud"],
+      "positions": [
+        {
+          "label": "A local folk tale",
+          "text": "Michael Coogan reads it as a local folk tale that the editors of the history later shaped.",
+          "sources": ["wikipedia-ehud"]
+        },
+        {
+          "label": "An unlikely hero",
+          "text": "Barry Webb reads Ehud as a most unlikely hero whom the LORD used.",
+          "sources": ["wikipedia-ehud"]
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "passages": ["Judg 3:12-30"],
+    "people": [],
+    "places": ["moab"]
+  },
+  "status": "draft"
+}

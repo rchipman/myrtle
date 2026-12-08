@@ -1,0 +1,42 @@
+{
+  "id": "judges-chapter-19",
+  "book": "judges",
+  "chapter": 19,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Where was the Levite's concubine from?",
+      "choices": ["Gibeah", "Jerusalem", "Bethlehem in Judah", "Shiloh"],
+      "answer": 2,
+      "explanation": "He took for himself a concubine from Bethlehem in Judah.",
+      "ref": "Judg 19:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "Why would the Levite not stop at Jebus?",
+      "choices": [
+        "It was too far",
+        "Its gate was shut",
+        "There was a festival there",
+        "It was a city of foreigners"
+      ],
+      "answer": 3,
+      "explanation": "We will not turn aside to the city of foreigners, where there are no Israelites.",
+      "ref": "Judg 19:12"
+    },
+    {
+      "id": "q3",
+      "prompt": "Who finally took the travelers in at Gibeah?",
+      "choices": [
+        "An old man from the hill country of Ephraim",
+        "The priest of Gibeah",
+        "A Benjamite elder",
+        "A widow"
+      ],
+      "answer": 0,
+      "explanation": "An old man from the hill country of Ephraim, who was residing in Gibeah, came in from his work.",
+      "ref": "Judg 19:16-20"
+    }
+  ],
+  "status": "draft"
+}
