@@ -24,7 +24,7 @@ export const DOOR_SCENES: Record<string, string> = {
 const DOOR_PLAIN: Record<string, [string, BookArtSlotKey]> = {
   "/read": ["genesis", "date"], // Ezra the scribe at his book cupboard
   "/atlas": ["zechariah", "setting"], // Lear, Jerusalem from the Mount of Olives
-  "/paths": ["numbers", "setting"], // the Zin Valley, the wilderness road
+  "/paths": ["ruth", "hero"], // Poussin, Summer (Ruth and Boaz)
   "/beyond": ["romans", "audience"], // Bellotto, Ruins of the Forum, Rome
 };
 
