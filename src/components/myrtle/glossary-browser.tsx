@@ -202,12 +202,20 @@ export function GlossaryBrowser({
   );
 }
 
+/**
+ * One entry. When it has a sheet the whole entry is the link to it (Rob,
+ * 2026-12-08: "read the full sheet is repeated too much ... clicking the
+ * entry jumps to the detail page"): the name's link stretches over the card,
+ * an arrow sits at the right, and the card shades on hover. The speaker and
+ * the "Read in" and deep-dive links sit above it and keep their own clicks.
+ */
 function Entry({ entry: e }: { entry: GlossaryEntry }) {
   const rest = e.appears.length - SHOWN;
+  const above = "relative z-10";
   return (
     <article
       id={e.key}
-      className="glossary-entry -mx-2 flex scroll-mt-48 items-start gap-(--space-3) rounded-md p-2"
+      className={`glossary-entry group relative isolate -mx-2 flex scroll-mt-48 items-start gap-(--space-3) rounded-md p-2 ${e.more ? "transition-colors hover:bg-surface-sunken" : ""}`}
     >
       <Portrait
         id={e.portrait ?? ""}
@@ -215,7 +223,7 @@ function Entry({ entry: e }: { entry: GlossaryEntry }) {
         kind={e.key.split("-")[0]}
         size={56}
       />
-      <div className="min-w-0">
+      <div className="min-w-0 flex-1">
         <p className="type-ui-overline text-ink-muted">
           {e.label}
           {e.aliases.length > 0 && e.group !== "Measures and money" && (
@@ -226,9 +234,23 @@ function Entry({ entry: e }: { entry: GlossaryEntry }) {
           )}
         </p>
         <h3 className="font-reading text-[1.1875rem] leading-snug text-ink">
-          {e.name}
+          {e.more ? (
+            <Link
+              href={e.more}
+              className="after:absolute after:inset-0 after:rounded-md focus-visible:outline-none focus-visible:after:outline-2 focus-visible:after:outline-offset-1 focus-visible:after:outline-focus"
+            >
+              {e.name}
+              <span className="sr-only">
+                {e.more.startsWith("/reference/")
+                  ? ": then and now"
+                  : ": full sheet"}
+              </span>
+            </Link>
+          ) : (
+            e.name
+          )}
         </h3>
-        {e.say && <SayName name={e.name} say={e.say} />}
+        {e.say && <SayName name={e.name} say={e.say} className={above} />}
         <p className="mt-0.5 font-reading text-[0.9375rem] leading-snug text-ink-muted">
           {e.summary}
         </p>
@@ -241,7 +263,7 @@ function Entry({ entry: e }: { entry: GlossaryEntry }) {
                 {i > 0 && ", "}
                 <Link
                   href={a.href}
-                  className="text-ink underline decoration-rule-strong underline-offset-4 hover:decoration-ink"
+                  className="relative z-10 text-ink underline decoration-rule-strong underline-offset-4 hover:decoration-ink"
                 >
                   {a.title}
                 </Link>
@@ -250,27 +272,22 @@ function Entry({ entry: e }: { entry: GlossaryEntry }) {
             {rest > 0 && ` and ${rest} more`}
           </p>
         )}
-        {e.more && (
-          <Link
-            href={e.more}
-            className="mt-1.5 inline-flex items-center gap-1 type-ui-caption text-ink underline decoration-rule-strong underline-offset-4 hover:decoration-ink"
-          >
-            {e.more.startsWith("/reference/")
-              ? "Then and now"
-              : "Read the full sheet"}
-            <ArrowRight aria-hidden className="size-3.5" />
-          </Link>
-        )}
         {e.dive && (
           <Link
             href={e.dive}
-            className="mt-1.5 inline-flex items-center gap-1 type-ui-caption text-ink underline decoration-rule-strong underline-offset-4 hover:decoration-ink"
+            className="relative z-10 mt-1.5 inline-flex items-center gap-1 type-ui-caption text-ink underline decoration-rule-strong underline-offset-4 hover:decoration-ink"
           >
             Take the deep dive
             <ArrowRight aria-hidden className="size-3.5" />
           </Link>
         )}
       </div>
+      {e.more && (
+        <ArrowRight
+          aria-hidden
+          className="mt-1 size-4 shrink-0 self-center text-ink-muted transition-transform group-hover:translate-x-0.5 group-hover:text-ink"
+        />
+      )}
     </article>
   );
 }
