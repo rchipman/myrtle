@@ -461,3 +461,5 @@ Rob asked for bold to reinforce key points, and for the words of God and Jesus t
 - 2026-12-07: Daniel and Zechariah pictures (Commons, public domain or CC, all draft): book author/setting/manuscripts slots, 29 Daniel and 7 Zechariah idea pictures, 12 chapter pictures (Dan 7 a new Doré). Unfilled slots keep their briefs; daniels-prayer and seven Zechariah ideas found nothing fitting.
 - 2026-12-07: The hub's At a glance card now has three small fans, one over each number: card faces, book paintings and award tiles, earned in colour first and the rest muted. The middle number counts chapters read, not whole books, since reading the Bible is a long road and every chapter counts (Rob).
 - 2026-12-07: The Books fan on the hub wears each book's cover plate in miniature (the flower between gilt rules, the book's name), as on the closed book (Rob).
+- 2026-12-07: My Journey gets a Notes and highlights page (/journey/marks) and a hub row: every kept verse, book by book in Bible order, each going to its chapter (Rob).
+- 2026-12-07: The road row's current station sits on top of its neighbours so its whole ring shows; half hidden, it read as a stray darker border (Rob).

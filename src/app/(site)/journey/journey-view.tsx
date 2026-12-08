@@ -10,6 +10,7 @@ import {
   ChevronRight,
   Flame,
   Footprints,
+  NotebookPen,
   Highlighter,
   Layers,
   Map as MapIcon,
@@ -50,7 +51,13 @@ import { CollectibleCard } from "@/components/progress/collectible-card";
 import type { CardFaceDisplay } from "@/lib/card-faces";
 import { useJourney, type JourneyData } from "@/lib/progress/hooks";
 import { journeySummary } from "@/lib/progress/milestones";
-import { parseImportFile, type ImportResult } from "@/lib/progress/model";
+import {
+  liveMarks,
+  parseImportFile,
+  type ImportResult,
+  type MarkRecord,
+} from "@/lib/progress/model";
+import { MyMarks } from "@/components/bible/my-marks";
 import {
   awardProgress,
   questionKey,
@@ -86,13 +93,14 @@ const quoteView = (q: NonNullable<Award["quote"]>) => ({
 
 /** The parts of My Journey that have their own page (Rob, 2026-12-07). */
 export type JourneySection =
-  "road" | "due" | "cards" | "books" | "awards" | "settings";
+  "road" | "due" | "cards" | "books" | "marks" | "awards" | "settings";
 
 const SECTION_TITLE: Record<JourneySection, string> = {
   road: "The road",
   due: "Review now",
   cards: "Cards",
   books: "Books of the Bible",
+  marks: "Notes and highlights",
   awards: "Awards",
   settings: "Settings",
 };
@@ -174,6 +182,10 @@ export function JourneyView({
         <div className="mt-8 space-y-14 [&>section:first-child>h2:first-child]:sr-only">
           <Bookmarks j={j} data={data} faces={faces} />
           <Books j={j} />
+        </div>
+      ) : section === "marks" ? (
+        <div className="mt-8 max-w-2xl">
+          <AllMarks j={j} />
         </div>
       ) : section === "settings" ? (
         <div className="mt-8 max-w-2xl space-y-14">
@@ -407,6 +419,12 @@ function Hub({
             icon={BookOpen}
             title="Books of the Bible"
             detail={`${booksRead} of 66 read · ${ideasDone} ${ideasDone === 1 ? "deck" : "decks"} complete`}
+          />
+          <HubRow
+            href="/journey/marks"
+            icon={NotebookPen}
+            title="Notes and highlights"
+            detail={marksDetail(liveMarks(j.progress))}
           />
           <HubRow
             href="/journey/awards"
@@ -692,8 +710,10 @@ function Thumb({
     <span
       className={cn(
         "flex rounded-full bg-surface-raised ring-2 ring-surface-raised",
-        current && "ring-ink",
+        // you are here: on top of its neighbours, so the whole ring shows
+        current && "relative z-10 ring-ink",
       )}
+      title={current ? "You are here" : undefined}
     >
       {portrait ? (
         <Portrait
@@ -1388,6 +1408,52 @@ function AwardCard({
         <AwardMeaning a={a} />
       </div>
     </li>
+  );
+}
+
+/* ---------- notes and highlights ---------- */
+
+/** "3 notes · 5 highlights · 1 saved", or a nudge when there are none. */
+function marksDetail(marks: MarkRecord[]) {
+  if (!marks.length) return "Tap a verse while you read to keep it here";
+  const notes = marks.filter((m) => m.note).length;
+  const lit = marks.filter((m) => m.tone).length;
+  const saved = marks.filter((m) => !m.note && !m.tone).length;
+  return [
+    notes && `${notes} ${notes === 1 ? "note" : "notes"}`,
+    lit && `${lit} ${lit === 1 ? "highlight" : "highlights"}`,
+    saved && `${saved} saved`,
+  ]
+    .filter(Boolean)
+    .join(" · ");
+}
+
+/**
+ * Every verse the reader has kept, book by book in Bible order (Rob,
+ * 2026-12-07: "my journey doesn't show notes, highlights or bookmarks").
+ * Each row goes to its chapter and opens the verse there.
+ */
+function AllMarks({ j }: { j: Journey }) {
+  const marks = liveMarks(j.progress);
+  if (!marks.length)
+    return (
+      <p className="font-ui text-ink-muted">
+        Nothing kept yet. While you read, tap a verse to highlight it, add a
+        note or save it, and it will be here.
+      </p>
+    );
+  const books = new Set(marks.map((m) => m.book));
+  return (
+    <div className="space-y-10">
+      {BOOKS.filter((b) => books.has(bookSlug(b))).map((b) => (
+        <MyMarks
+          key={b.osis}
+          book={bookSlug(b)}
+          osis={b.osis}
+          heading={b.name}
+        />
+      ))}
+    </div>
   );
 }
 
