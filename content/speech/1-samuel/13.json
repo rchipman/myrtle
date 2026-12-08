@@ -1,0 +1,81 @@
+{
+  "book": "1-samuel",
+  "chapter": 13,
+  "quotes": [
+    {
+      "id": "q1",
+      "from": [3, 148],
+      "to": [3, 171],
+      "text": "“Let the Hebrews hear!”",
+      "checked": true,
+      "who": "saul"
+    },
+    {
+      "id": "q2",
+      "from": [4, 31],
+      "to": [4, 136],
+      "text": "“Saul has attacked an outpost of the Philistines, and now Israel has become a stench to the Philistines!”",
+      "checked": true,
+      "who": "israel",
+      "label": "word throughout Israel"
+    },
+    {
+      "id": "q3",
+      "from": [9, 12],
+      "to": [9, 66],
+      "text": "“Bring me the burnt offering and the peace offerings.”",
+      "checked": true,
+      "who": "saul"
+    },
+    {
+      "id": "q4",
+      "from": [11, 0],
+      "to": [11, 21],
+      "text": "“What have you done?”",
+      "checked": true,
+      "who": "samuel"
+    },
+    {
+      "id": "q5",
+      "from": [11, 54],
+      "to": [12, 159],
+      "text": "“When I saw that the troops were deserting me, and that you did not come at the appointed time and the Philistines were gathering at Michmash, I thought, ‘Now the Philistines will descend upon me at Gilgal, and I have not sought the favor of the LORD.’ So I felt compelled to offer the burnt offering.”",
+      "checked": true,
+      "who": "saul"
+    },
+    {
+      "id": "q6",
+      "from": [12, 11],
+      "to": [12, 109],
+      "text": "‘Now the Philistines will descend upon me at Gilgal, and I have not sought the favor of the LORD.’",
+      "checked": true,
+      "within": "q5",
+      "who": "saul"
+    },
+    {
+      "id": "q7",
+      "from": [13, 0],
+      "to": [13, 27],
+      "text": "“You have acted foolishly,”",
+      "checked": true,
+      "who": "samuel"
+    },
+    {
+      "id": "q8",
+      "from": [13, 45],
+      "to": [14, 176],
+      "text": "“You have not kept the command that the LORD your God gave you; if you had, the LORD would have established your kingdom over Israel for all time. But now your kingdom will not endure; the LORD has sought a man after His own heart and appointed him ruler over His people, because you have not kept the command of the LORD.”",
+      "checked": true,
+      "who": "samuel"
+    },
+    {
+      "id": "q9",
+      "from": [19, 94],
+      "to": [19, 153],
+      "text": "“The Hebrews must not be allowed to make swords or spears.”",
+      "checked": true,
+      "who": "philistia",
+      "label": "the Philistines"
+    }
+  ]
+}

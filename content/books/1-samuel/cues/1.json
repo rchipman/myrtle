@@ -1,0 +1,66 @@
+{
+  "cues": [
+    {
+      "at": "1-8",
+      "to": "name:hannah"
+    },
+    {
+      "at": "9-18",
+      "to": "idea:hannahs-prayer"
+    },
+    {
+      "at": "19-28",
+      "to": "name:samuel"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-8",
+      "title": "A family at Shiloh",
+      "place": "shiloh",
+      "cast": ["elkanah", "hannah", "peninnah", "eli"],
+      "notes": [
+        {
+          "at": "3",
+          "text": "Shiloh held the tabernacle and the ark in these years. It was the place Israel went up to worship."
+        },
+        {
+          "at": "6",
+          "text": "In the Bible, having no children was a deep sorrow and often a public shame. Peninnah uses it to wound Hannah."
+        }
+      ]
+    },
+    {
+      "at": "9-18",
+      "title": "Hannah's vow",
+      "place": "shiloh",
+      "cast": ["hannah", "eli"],
+      "notes": [
+        {
+          "at": "11",
+          "text": "Promising that no razor would touch his head is like the Nazirite vow in Numbers 6. Samson was also set apart from birth."
+        },
+        {
+          "at": "13",
+          "text": "People usually prayed out loud. Eli sees her lips move with no sound and decides she must be drunk."
+        }
+      ]
+    },
+    {
+      "at": "19-28",
+      "title": "Asked of the LORD",
+      "place": "ramah",
+      "cast": ["hannah", "elkanah", "samuel", "eli"],
+      "notes": [
+        {
+          "at": "20",
+          "text": "The name Samuel sounds like the Hebrew for asked of God, though it does not spell it exactly."
+        },
+        {
+          "at": "24",
+          "text": "Children were often nursed for two or three years in the ancient world, so Samuel was still small when she left him."
+        }
+      ]
+    }
+  ]
+}

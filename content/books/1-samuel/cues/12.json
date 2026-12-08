@@ -1,0 +1,60 @@
+{
+  "cues": [
+    {
+      "at": "1-5",
+      "to": "name:samuel"
+    },
+    {
+      "at": "6-15",
+      "to": "thing",
+      "title": "Samuel looks back",
+      "text": "Samuel retells Israel's story, from Moses to the judges, to show how often God rescued them."
+    },
+    {
+      "at": "16-25",
+      "to": "god"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-5",
+      "title": "Whose ox have I taken?",
+      "place": "gilgal",
+      "cast": ["samuel"],
+      "notes": [
+        {
+          "at": "3",
+          "text": "Samuel lists the very things he warned a king would take in chapter 8. He has taken none of them."
+        }
+      ]
+    },
+    {
+      "at": "6-15",
+      "title": "The story so far",
+      "place": "gilgal",
+      "cast": ["samuel"],
+      "notes": [
+        {
+          "at": "11",
+          "text": "Jerubbaal is Gideon. Many Hebrew copies read Bedan, a name not found in Judges. The BSB follows old Greek and Syriac copies that read Barak."
+        }
+      ]
+    },
+    {
+      "at": "16-25",
+      "title": "Thunder at harvest",
+      "place": "gilgal",
+      "cast": ["samuel"],
+      "notes": [
+        {
+          "at": "17",
+          "text": "Rain almost never falls in the wheat harvest, in early summer, so thunder then would be a clear sign."
+        },
+        {
+          "at": "23",
+          "text": "Samuel treats it as a sin to stop praying for the people."
+        }
+      ]
+    }
+  ]
+}

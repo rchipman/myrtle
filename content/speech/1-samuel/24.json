@@ -1,0 +1,98 @@
+{
+  "book": "1-samuel",
+  "chapter": 24,
+  "quotes": [
+    {
+      "id": "q1",
+      "from": [1, 68],
+      "to": [1, 108],
+      "text": "“David is in the wilderness of En-gedi.”",
+      "checked": true,
+      "label": "a report to Saul"
+    },
+    {
+      "id": "q2",
+      "from": [4, 28],
+      "to": [4, 169],
+      "text": "“This is the day about which the LORD said to you, ‘Behold, I will deliver your enemy into your hand, that you may do with him as you wish.’”",
+      "checked": true,
+      "label": "David’s men"
+    },
+    {
+      "id": "q3",
+      "from": [4, 79],
+      "to": [4, 168],
+      "text": "‘Behold, I will deliver your enemy into your hand, that you may do with him as you wish.’",
+      "checked": true,
+      "within": "q2",
+      "label": "David’s men"
+    },
+    {
+      "id": "q4",
+      "from": [6, 23],
+      "to": [6, 176],
+      "text": "“The LORD forbid that I should do such a thing to my master, the LORD’s anointed. May I never lift my hand against him, since he is the LORD’s anointed.”",
+      "checked": true,
+      "who": "david"
+    },
+    {
+      "id": "q5",
+      "from": [8, 72],
+      "to": [8, 91],
+      "text": "“My lord the king!”",
+      "checked": true,
+      "who": "david"
+    },
+    {
+      "id": "q6",
+      "from": [9, 18],
+      "to": [15, 125],
+      "text": "“Why do you listen to the words of men who say, ‘Look, David intends to harm you’? Behold, this day you have seen with your own eyes that the LORD delivered you into my hand in the cave. I was told to kill you, but I spared you and said, ‘I will not lift my hand against my lord, since he is the LORD’s anointed.’ See, my father, look at the corner of your robe in my hand. For I cut it off, but I did not kill you. Know and see that there is no evil or rebellion in my hands. I have not sinned against you, even though you are hunting me down to take my life. May the LORD judge between you and me, and may the LORD take vengeance on you, but my hand will never be against you. As the old proverb says, ‘Wickedness proceeds from the wicked.’ But my hand will never be against you. Against whom has the king of Israel come out? Whom are you pursuing? A dead dog? A flea? May the LORD be our judge and decide between you and me. May He take notice and plead my case and deliver me from your hand.”",
+      "checked": true,
+      "who": "david"
+    },
+    {
+      "id": "q7",
+      "from": [9, 66],
+      "to": [9, 99],
+      "text": "‘Look, David intends to harm you’",
+      "checked": true,
+      "within": "q6",
+      "who": "david"
+    },
+    {
+      "id": "q8",
+      "from": [10, 155],
+      "to": [10, 230],
+      "text": "‘I will not lift my hand against my lord, since he is the LORD’s anointed.’",
+      "checked": true,
+      "within": "q6",
+      "who": "david"
+    },
+    {
+      "id": "q9",
+      "from": [13, 25],
+      "to": [13, 63],
+      "text": "‘Wickedness proceeds from the wicked.’",
+      "checked": true,
+      "within": "q6",
+      "who": "david"
+    },
+    {
+      "id": "q10",
+      "from": [16, 63],
+      "to": [16, 98],
+      "text": "“Is that your voice, David my son?”",
+      "checked": true,
+      "who": "saul"
+    },
+    {
+      "id": "q11",
+      "from": [17, 19],
+      "to": [21, 117],
+      "text": "“You are more righteous than I, for you have rewarded me with good, though I have rewarded you with evil. And you have declared this day how you have treated me well, for when the LORD delivered me into your hand, you did not kill me. When a man finds his enemy, does he let him go away unharmed? May the LORD reward you with good for what you have done for me this day. Now I know for sure that you will be king and that the kingdom of Israel will be established in your hands. So now, swear to me by the LORD that you will not cut off my descendants or wipe out my name from my father’s house.”",
+      "checked": true,
+      "who": "saul"
+    }
+  ]
+}

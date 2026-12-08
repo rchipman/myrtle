@@ -1,0 +1,37 @@
+{
+  "id": "1-samuel-chapter-5",
+  "book": "1-samuel",
+  "chapter": 5,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "To which city did the Philistines first take the ark?",
+      "choices": ["Ashdod", "Gaza", "Ekron", "Ashkelon"],
+      "answer": 0,
+      "explanation": "After the Philistines had captured the ark of God, they took it from Ebenezer to Ashdod.",
+      "ref": "1Sam 5:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "What was left of Dagon on the second morning?",
+      "choices": [
+        "Only his head",
+        "Only his torso",
+        "Only his hands",
+        "Nothing at all"
+      ],
+      "answer": 1,
+      "explanation": "His head and his hands were broken off and lying on the threshold. Only the torso remained.",
+      "ref": "1Sam 5:4"
+    },
+    {
+      "id": "q3",
+      "prompt": "What did the LORD strike the people of Ashdod with?",
+      "choices": ["Blindness", "Hail", "Tumors", "Locusts"],
+      "answer": 2,
+      "explanation": "He ravaged them and afflicted them with tumors.",
+      "ref": "1Sam 5:6"
+    }
+  ],
+  "status": "draft"
+}

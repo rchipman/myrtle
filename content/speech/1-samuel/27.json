@@ -1,0 +1,79 @@
+{
+  "book": "1-samuel",
+  "chapter": 27,
+  "quotes": [
+    {
+      "id": "q1",
+      "from": [1, 33],
+      "to": [1, 263],
+      "text": "“One of these days now I will be swept away by the hand of Saul. There is nothing better for me than to escape to the land of the Philistines. Then Saul will stop searching for me all over Israel, and I will slip out of his hand.”",
+      "checked": true,
+      "who": "david"
+    },
+    {
+      "id": "q2",
+      "from": [5, 27],
+      "to": [5, 203],
+      "text": "“If I have found favor in your eyes, let me be assigned a place in one of the outlying towns, so I can live there. For why should your servant live in the royal city with you?”",
+      "checked": true,
+      "who": "david"
+    },
+    {
+      "id": "q3",
+      "from": [10, 19],
+      "to": [10, 48],
+      "text": "“What have you raided today?”",
+      "checked": true,
+      "who": "achish"
+    },
+    {
+      "id": "q4",
+      "from": [10, 72],
+      "to": [10, 93],
+      "text": "“The Negev of Judah,”",
+      "checked": true,
+      "who": "david"
+    },
+    {
+      "id": "q5",
+      "from": [10, 97],
+      "to": [10, 122],
+      "text": "“The Negev of Jerahmeel,”",
+      "checked": true,
+      "who": "david"
+    },
+    {
+      "id": "q6",
+      "from": [10, 126],
+      "to": [10, 153],
+      "text": "“The Negev of the Kenites.”",
+      "checked": true,
+      "who": "david"
+    },
+    {
+      "id": "q7",
+      "from": [11, 77],
+      "to": [11, 143],
+      "text": "“Otherwise they will report us, saying, ‘This is what David did.’”",
+      "checked": true,
+      "who": "david"
+    },
+    {
+      "id": "q8",
+      "from": [11, 117],
+      "to": [11, 142],
+      "text": "‘This is what David did.’",
+      "checked": true,
+      "within": "q7",
+      "who": "david"
+    },
+    {
+      "id": "q9",
+      "from": [12, 35],
+      "to": [12, 131],
+      "text": "“Since he has made himself an utter stench to his people Israel, he will be my servant forever.”",
+      "checked": true,
+      "who": "achish"
+    }
+  ]
+}

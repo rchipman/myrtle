@@ -1,0 +1,44 @@
+{
+  "kind": "place",
+  "id": "ekron",
+  "name": "Ekron",
+  "say": {
+    "respell": "EK-ron"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "עֶקְרוֹן",
+    "translit": "ʿEqron"
+  },
+  "aliases": [],
+  "placeholder": "place-israel",
+  "summary": "A Philistine city. When the ark came there, its people cried out to send it back to Israel.",
+  "claims": [
+    {
+      "text": "The people of Ekron cried out when the ark arrived.",
+      "certainty": "scripture",
+      "refs": ["1Sam 5:10"]
+    },
+    {
+      "text": "The Israelites chased the Philistines as far as the gates of Ekron.",
+      "certainty": "scripture",
+      "refs": ["1Sam 17:52"]
+    },
+    {
+      "text": "It is Tel Miqne. An inscription found there in 1996 made the match stronger.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-ekron"]
+    }
+  ],
+  "tags": {
+    "passages": ["1Sam 5:10-12", "1Sam 6:16-17", "1Sam 17:52"],
+    "people": []
+  },
+  "location": {
+    "lat": 31.7775,
+    "lon": 34.851944,
+    "confidence": "certain",
+    "sources": ["openbible-geocoding"]
+  },
+  "status": "draft"
+}

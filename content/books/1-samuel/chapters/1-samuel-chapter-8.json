@@ -1,0 +1,37 @@
+{
+  "id": "1-samuel-chapter-8",
+  "book": "1-samuel",
+  "chapter": 8,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What were the names of Samuel's sons?",
+      "choices": [
+        "Hophni and Phinehas",
+        "Joel and Abijah",
+        "Jonathan and Ishvi",
+        "Eliab and Shammah"
+      ],
+      "answer": 1,
+      "explanation": "The name of his firstborn son was Joel, and the name of his second was Abijah.",
+      "ref": "1Sam 8:2"
+    },
+    {
+      "id": "q2",
+      "prompt": "Where were Samuel's sons judges?",
+      "choices": ["Shiloh", "Ramah", "Beersheba", "Mizpah"],
+      "answer": 2,
+      "explanation": "They were judges in Beersheba.",
+      "ref": "1Sam 8:2"
+    },
+    {
+      "id": "q3",
+      "prompt": "What share of the grain did Samuel say a king would take?",
+      "choices": ["A half", "A third", "All of it", "A tenth"],
+      "answer": 3,
+      "explanation": "He will take a tenth of your grain and your vineyards.",
+      "ref": "1Sam 8:15"
+    }
+  ],
+  "status": "draft"
+}

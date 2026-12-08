@@ -1,0 +1,26 @@
+{
+  "id": "sling",
+  "kind": "custom",
+  "placeholder": "artifact",
+  "term": "sling",
+  "forms": ["slings", "slingers"],
+  "summary": "Two cords with a pouch between them, swung to hurl a stone. It was a shepherd's tool and a soldier's weapon.",
+  "body": [
+    "A sling is two long cords with a small pouch in the middle. The slinger puts a stone in the pouch, swings it around, and lets one cord go. Today the closest thing is a pitcher throwing a fastball, only much faster and from farther away.",
+    "Shepherds used slings to drive off wild animals, and armies used trained slingers. Judges says Benjamin had 700 left-handers who could each “sling a stone at a hair without missing” (Judges 20:16). David faced Goliath with “his sling in hand” and five smooth stones (1 Samuel 17:40)."
+  ],
+  "refs": ["Judg 20:16", "1Sam 17:40", "1Sam 17:49", "1Sam 25:29"],
+  "claims": [
+    {
+      "text": "David chose five smooth stones and went out to Goliath with his sling.",
+      "certainty": "scripture",
+      "refs": ["1Sam 17:40"]
+    },
+    {
+      "text": "The sling was easy to make and was the weapon of choice for shepherds guarding their flocks.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-sling-weapon"]
+    }
+  ],
+  "status": "draft"
+}

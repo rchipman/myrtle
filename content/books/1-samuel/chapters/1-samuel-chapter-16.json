@@ -1,0 +1,37 @@
+{
+  "id": "1-samuel-chapter-16",
+  "book": "1-samuel",
+  "chapter": 16,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What did God tell Samuel to say he had come to do in Bethlehem?",
+      "choices": [
+        "Buy sheep",
+        "Sacrifice to the LORD",
+        "Visit Jesse",
+        "Judge the town"
+      ],
+      "answer": 1,
+      "explanation": "Take a heifer with you and say, I have come to sacrifice to the LORD.",
+      "ref": "1Sam 16:2"
+    },
+    {
+      "id": "q2",
+      "prompt": "How many of Jesse's sons passed before Samuel first?",
+      "choices": ["Three", "Five", "Seven", "Twelve"],
+      "answer": 2,
+      "explanation": "Thus Jesse presented seven of his sons to Samuel.",
+      "ref": "1Sam 16:10"
+    },
+    {
+      "id": "q3",
+      "prompt": "What job did David get in Saul's service?",
+      "choices": ["Cook", "Priest", "Judge", "Armor-bearer"],
+      "answer": 3,
+      "explanation": "Saul loved him very much, and David became his armor-bearer.",
+      "ref": "1Sam 16:21"
+    }
+  ],
+  "status": "draft"
+}

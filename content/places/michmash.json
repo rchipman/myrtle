@@ -1,0 +1,44 @@
+{
+  "kind": "place",
+  "id": "michmash",
+  "name": "Michmash",
+  "say": {
+    "respell": "MIK-mash"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "מִכְמָס",
+    "translit": "Mikhmas"
+  },
+  "aliases": [],
+  "placeholder": "place-israel",
+  "summary": "A town north of Jerusalem, across a steep pass from Geba. Jonathan climbed the cliffs here to attack a Philistine outpost.",
+  "claims": [
+    {
+      "text": "The Philistines camped at Michmash.",
+      "certainty": "scripture",
+      "refs": ["1Sam 13:5"]
+    },
+    {
+      "text": "Jonathan and his armor-bearer climbed up to the Philistine outpost.",
+      "certainty": "scripture",
+      "refs": ["1Sam 14:13"]
+    },
+    {
+      "text": "It is the village of Mukhmas, which keeps the old name. The Mishnah says its fine wheat was brought to the Temple.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-michmas"]
+    }
+  ],
+  "tags": {
+    "passages": ["1Sam 13:2-23", "1Sam 14:1-31"],
+    "people": ["saul", "jonathan"]
+  },
+  "location": {
+    "lat": 31.872817,
+    "lon": 35.276858,
+    "confidence": "likely",
+    "sources": ["openbible-geocoding"]
+  },
+  "status": "draft"
+}

@@ -1,0 +1,37 @@
+{
+  "id": "1-samuel-chapter-28",
+  "book": "1-samuel",
+  "chapter": 28,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Where did the Philistines camp before the battle?",
+      "choices": ["Gath", "Shunem", "Bethlehem", "Jericho"],
+      "answer": 1,
+      "explanation": "The Philistines assembled and camped at Shunem.",
+      "ref": "1Sam 28:4"
+    },
+    {
+      "id": "q2",
+      "prompt": "How did Saul go to Endor?",
+      "choices": [
+        "With his whole army",
+        "In his royal robes at noon",
+        "In disguise, at night",
+        "Alone on a chariot"
+      ],
+      "answer": 2,
+      "explanation": "Saul disguised himself by putting on different clothes, and he set out with two men. They came to the woman at night.",
+      "ref": "1Sam 28:8"
+    },
+    {
+      "id": "q3",
+      "prompt": "Where had Samuel been buried?",
+      "choices": ["Shiloh", "Gilgal", "Bethel", "Ramah"],
+      "answer": 3,
+      "explanation": "All Israel had mourned for him and buried him in Ramah, his own city.",
+      "ref": "1Sam 28:3"
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,64 @@
+{
+  "cues": [
+    {
+      "at": "1-5",
+      "to": "idea:jonathan-and-david"
+    },
+    {
+      "at": "6-16",
+      "to": "thing",
+      "title": "Saul has slain his thousands",
+      "text": "The women's victory song gives David ten times the credit, and Saul eyes David with jealousy from then on."
+    },
+    {
+      "at": "17-30",
+      "to": "name:michal"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-5",
+      "title": "A covenant of friends",
+      "place": "gibeah",
+      "cast": ["jonathan", "david", "saul"],
+      "notes": [
+        {
+          "at": "4",
+          "text": "Jonathan, the king's son, gives David his own robe and weapons, the signs of who would be king next."
+        }
+      ]
+    },
+    {
+      "at": "6-16",
+      "title": "A jealous king",
+      "place": "gibeah",
+      "cast": ["saul", "david"],
+      "notes": [
+        {
+          "at": "7",
+          "text": "In Hebrew poetry a thousand and ten thousand often go together. Saul hears it as an insult."
+        },
+        {
+          "at": "10",
+          "text": "Prophesied may mean raved here, as the same word is used of wild behavior."
+        }
+      ]
+    },
+    {
+      "at": "17-30",
+      "title": "The king's daughters",
+      "place": "gibeah",
+      "cast": ["saul", "merab", "michal", "david"],
+      "notes": [
+        {
+          "at": "20",
+          "text": "This is one of the very few places the Bible says that a woman loved a man."
+        },
+        {
+          "at": "25",
+          "text": "Instead of a bride-price in silver, Saul asks for proof of dead Philistines, hoping David will be killed."
+        }
+      ]
+    }
+  ]
+}

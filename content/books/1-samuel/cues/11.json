@@ -1,0 +1,62 @@
+{
+  "cues": [
+    {
+      "at": "1-5",
+      "to": "name:nahash"
+    },
+    {
+      "at": "6-11",
+      "to": "event:jabesh-rescued"
+    },
+    {
+      "at": "12-15",
+      "to": "event:saul-made-king-at-gilgal"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-5",
+      "title": "Siege of Jabesh",
+      "place": "jabesh",
+      "cast": ["nahash"],
+      "notes": [
+        {
+          "at": "2",
+          "text": "Putting out the right eye would make soldiers useless in battle and shame the whole town."
+        },
+        {
+          "at": "5",
+          "text": "Saul, now chosen as king, is still plowing his own fields."
+        }
+      ]
+    },
+    {
+      "at": "6-11",
+      "title": "Saul to the rescue",
+      "place": "jabesh",
+      "cast": ["saul"],
+      "notes": [
+        {
+          "at": "7",
+          "text": "In Judges 19 a Levite cut up a body and sent the pieces through Israel. Saul does it with oxen and a warning."
+        },
+        {
+          "at": "8",
+          "text": "Bezek is west of the Jordan, across from Jabesh, about a night's march away."
+        }
+      ]
+    },
+    {
+      "at": "12-15",
+      "title": "King at Gilgal",
+      "place": "gilgal",
+      "cast": ["saul", "samuel"],
+      "notes": [
+        {
+          "at": "13",
+          "text": "Saul shows mercy to the men who had doubted him."
+        }
+      ]
+    }
+  ]
+}

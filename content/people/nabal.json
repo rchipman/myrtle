@@ -1,0 +1,44 @@
+{
+  "kind": "person",
+  "id": "nabal",
+  "name": "Nabal",
+  "say": {
+    "respell": "NAY-bul"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "נָבָל",
+    "translit": "Naval"
+  },
+  "aliases": [],
+  "placeholder": "man",
+  "summary": "A rich sheep owner of Carmel who insulted David. His wife Abigail made peace, and ten days later the LORD struck him and he died.",
+  "claims": [
+    {
+      "text": "Nabal had three thousand sheep and a thousand goats.",
+      "certainty": "scripture",
+      "refs": ["1Sam 25:2"]
+    },
+    {
+      "text": "He refused food to David's men and asked, Who is this David?",
+      "certainty": "scripture",
+      "refs": ["1Sam 25:10-11"]
+    },
+    {
+      "text": "Abigail said his name means fool, and folly goes with him.",
+      "certainty": "scripture",
+      "refs": ["1Sam 25:25"]
+    },
+    {
+      "text": "About ten days later the LORD struck Nabal dead.",
+      "certainty": "scripture",
+      "refs": ["1Sam 25:38"]
+    }
+  ],
+  "tags": {
+    "passages": ["1Sam 25"],
+    "people": ["abigail", "david"],
+    "places": ["carmel"]
+  },
+  "status": "draft"
+}

@@ -1,0 +1,173 @@
+{
+  "book": "1-samuel",
+  "chapter": 10,
+  "quotes": [
+    {
+      "id": "q1",
+      "from": [1, 81],
+      "to": [8, 196],
+      "text": "“Has not the LORD anointed you ruler over His inheritance? When you leave me today, you will find two men at Rachel’s tomb in Zelzah on the border of Benjamin. They will say to you, ‘The donkeys you seek have been found, and now your father has stopped worrying about the donkeys and started worrying about you, asking, “What should I do about my son?”’ Then you will go on from there until you come to the Oak of Tabor. Three men going up to God at Bethel will meet you there, one carrying three young goats, another carrying three loaves of bread, and another carrying a skin of wine. They will greet you and give you two loaves of bread, which you will accept from their hands. After that you will come to Gibeah of God, where the Philistines have an outpost. As you approach the city, you will meet a group of prophets coming down from the high place, preceded by harps, tambourines, flutes, and lyres, and they will be prophesying. Then the Spirit of the LORD will rush upon you, and you will prophesy with them; and you will be transformed into a different person. When these signs have come, do as the occasion demands, for God is with you. And you shall go before me to Gilgal, and surely I will come to you to offer burnt offerings and to sacrifice peace offerings. Wait seven days until I come to you and show you what you are to do.”",
+      "checked": true,
+      "who": "samuel"
+    },
+    {
+      "id": "q2",
+      "from": [2, 123],
+      "to": [2, 294],
+      "text": "‘The donkeys you seek have been found, and now your father has stopped worrying about the donkeys and started worrying about you, asking, “What should I do about my son?”’",
+      "checked": true,
+      "within": "q1",
+      "label": "two men near Rachel’s tomb"
+    },
+    {
+      "id": "q3",
+      "from": [2, 261],
+      "to": [2, 293],
+      "text": "“What should I do about my son?”",
+      "checked": true,
+      "within": "q2",
+      "who": "kish"
+    },
+    {
+      "id": "q4",
+      "from": [11, 106],
+      "to": [11, 178],
+      "text": "“What has happened to the son of Kish? Is Saul also among the prophets?”",
+      "checked": true,
+      "label": "those who had known Saul"
+    },
+    {
+      "id": "q5",
+      "from": [12, 36],
+      "to": [12, 62],
+      "text": "“And who is their father?”",
+      "checked": true,
+      "label": "a man who lived there"
+    },
+    {
+      "id": "q6",
+      "from": [12, 95],
+      "to": [12, 129],
+      "text": "“Is Saul also among the prophets?”",
+      "checked": true,
+      "label": "a saying in Israel"
+    },
+    {
+      "id": "q7",
+      "from": [14, 44],
+      "to": [14, 63],
+      "text": "“Where did you go?”",
+      "checked": true,
+      "label": "Saul’s uncle"
+    },
+    {
+      "id": "q8",
+      "from": [14, 64],
+      "to": [14, 90],
+      "text": "“To look for the donkeys,”",
+      "checked": true,
+      "who": "saul"
+    },
+    {
+      "id": "q9",
+      "from": [14, 105],
+      "to": [14, 164],
+      "text": "“When we saw they were not to be found, we went to Samuel.”",
+      "checked": true,
+      "who": "saul"
+    },
+    {
+      "id": "q10",
+      "from": [15, 0],
+      "to": [15, 10],
+      "text": "“Tell me,”",
+      "checked": true,
+      "label": "Saul’s uncle"
+    },
+    {
+      "id": "q11",
+      "from": [15, 31],
+      "to": [15, 60],
+      "text": "“what did Samuel say to you?”",
+      "checked": true,
+      "label": "Saul’s uncle"
+    },
+    {
+      "id": "q12",
+      "from": [16, 18],
+      "to": [16, 66],
+      "text": "“He assured us that the donkeys had been found.”",
+      "checked": true,
+      "who": "saul"
+    },
+    {
+      "id": "q13",
+      "from": [18, 28],
+      "to": [19, 219],
+      "text": "“This is what the LORD, the God of Israel, says: ‘I brought Israel up out of Egypt, and I rescued you from the hands of the Egyptians and of all the kingdoms that oppressed you.’ But today you have rejected your God, who saves you from all your troubles and afflictions, and you have said to Him, ‘No, set a king over us.’ Now therefore present yourselves before the LORD by your tribes and clans.”",
+      "checked": true,
+      "who": "samuel"
+    },
+    {
+      "id": "q14",
+      "from": [18, 77],
+      "to": [18, 206],
+      "text": "‘I brought Israel up out of Egypt, and I rescued you from the hands of the Egyptians and of all the kingdoms that oppressed you.’",
+      "checked": true,
+      "within": "q13",
+      "who": "lord"
+    },
+    {
+      "id": "q15",
+      "from": [19, 118],
+      "to": [19, 143],
+      "text": "‘No, set a king over us.’",
+      "checked": true,
+      "within": "q13",
+      "who": "israel",
+      "label": "the people"
+    },
+    {
+      "id": "q16",
+      "from": [22, 36],
+      "to": [22, 64],
+      "text": "“Has the man come here yet?”",
+      "checked": true,
+      "who": "israel",
+      "label": "the people"
+    },
+    {
+      "id": "q17",
+      "from": [22, 87],
+      "to": [22, 137],
+      "text": "“Behold, he has hidden himself among the baggage.”",
+      "checked": true,
+      "who": "lord"
+    },
+    {
+      "id": "q18",
+      "from": [24, 31],
+      "to": [24, 119],
+      "text": "“Do you see the one the LORD has chosen? There is no one like him among all the people.”",
+      "checked": true,
+      "who": "samuel"
+    },
+    {
+      "id": "q19",
+      "from": [24, 148],
+      "to": [24, 169],
+      "text": "“Long live the king!”",
+      "checked": true,
+      "who": "israel",
+      "label": "the people"
+    },
+    {
+      "id": "q20",
+      "from": [27, 29],
+      "to": [27, 56],
+      "text": "“How can this man save us?”",
+      "checked": true,
+      "label": "some troublemakers"
+    }
+  ]
+}

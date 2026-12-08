@@ -1,0 +1,42 @@
+{
+  "id": "1-samuel-chapter-25",
+  "book": "1-samuel",
+  "chapter": 25,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "How many sheep did Nabal own?",
+      "choices": [
+        "Three thousand",
+        "Three hundred",
+        "A thousand",
+        "Ten thousand"
+      ],
+      "answer": 0,
+      "explanation": "He had three thousand sheep and a thousand goats.",
+      "ref": "1Sam 25:2"
+    },
+    {
+      "id": "q2",
+      "prompt": "How many men went with David against Nabal?",
+      "choices": ["Thirty", "About four hundred", "Six thousand", "Twelve"],
+      "answer": 1,
+      "explanation": "About four hundred men went up with David.",
+      "ref": "1Sam 25:13"
+    },
+    {
+      "id": "q3",
+      "prompt": "What happened to Nabal when Abigail told him the news?",
+      "choices": [
+        "He laughed",
+        "He ran to David",
+        "His heart failed and he became like a stone",
+        "He threw a feast"
+      ],
+      "answer": 2,
+      "explanation": "His heart failed within him, and he became like a stone.",
+      "ref": "1Sam 25:37"
+    }
+  ],
+  "status": "draft"
+}

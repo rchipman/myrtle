@@ -100,6 +100,16 @@ today.
 | Jephthah and his daughter | Judges, "Jephthah's vow"; person page | Gileadite warrior; his daughter coming out with tambourines and dancing (Judg 11:34). No altar scene. **Commons** in place: Tissot, *Jephthah's daughter*; Doré, the mourning in the hills |
 | Samson, Delilah | Judges, "A Nazirite from the womb" and "Samson and Delilah"; person pages | Samson with long uncut hair (seven locks, Judg 16:13), strong, Iron Age I; Delilah of the Valley of Sorek, dressed modestly. **Commons** in place: Doré, *Samson Carrying Away the Gates of Gaza*. The Delilah scenes tried were left out (possible nudity) |
 | Micah | Judges, "No king in Israel"; person page | Man of the hill country of Ephraim with his house shrine, ephod and household idols (Judg 17:5) |
+| Samuel | 1 Samuel, "Speak, LORD" to "The medium of Endor"; person page | Boy at Shiloh in a linen ephod (1Sam 2:18), later the old prophet with a horn of oil. **Commons** in place: Reynolds, *The Infant Samuel*; Copley, *Samuel and Eli* |
+| Hannah, Elkanah | 1 Samuel, "Hannah's prayer" and "Hannah's song"; person pages | Hannah praying silently at Shiloh (1Sam 1:13); Elkanah of Ramah with his household. **Commons** in place: Eeckhout, *The Infant Samuel Brought by Hannah to Eli* |
+| Eli | 1 Samuel, "Speak, LORD" and "The glory has departed"; person page | Old, heavy priest on a seat by the doorpost at Shiloh, eyes growing dim (1Sam 1:9; 3:2; 4:15) |
+| Jesse | 1 Samuel, "The LORD looks at the heart"; person page | Bethlehem farmer with eight sons; sending bread and cheese to the front (1Sam 17:17-18) |
+| Goliath | 1 Samuel, "David and Goliath"; person page | Philistine champion of Gath in bronze armor with a spear like a weaver's beam (1Sam 17:4-7). Never his head or body. Commons tried: Schindler's *David und Goliath* left out (David near nude) |
+| Abigail, Nabal | 1 Samuel, "Abigail"; person pages | Abigail on a donkey with loaded donkeys (1Sam 25:18-20); Nabal at his sheep-shearing feast. **Commons** in place: Rubens workshop, *David Meeting Abigail* |
+| Achish | 1 Samuel, "The bread of the Presence" and "Saul's last battle"; person page | Philistine king of Gath, Iron Age dress |
+| Agag | 1 Samuel, "Obedience is better than sacrifice"; person page | Amalekite king brought before Samuel in chains (1Sam 15:32). No killing shown |
+| Ahimelech, Abiathar | 1 Samuel, "The bread of the Presence"; person pages | Priest of Nob handing David the holy bread and Goliath's sword (1Sam 21:6, 9); his son Abiathar escaping with the ephod (1Sam 22:20; 23:6) |
+| Doeg | 1 Samuel, "The bread of the Presence"; person page | Edomite, Saul's chief herdsman, watching at Nob (1Sam 21:7). No massacre shown |
 | Pontius Pilate | Whole Story stop 16; person page | Roman equestrian prefect, toga, AD 30 |
 | Judas Iscariot | person page | No caricature; plain, troubled |
 | Mary Magdalene | person page | First witness at the tomb (John 20) |
@@ -135,6 +145,13 @@ today.
 | The angel and Manoah | Judges, "A Nazirite from the womb" | Manoah and his wife at a rock altar, a flame rising toward the sky (Judg 13:19-20); the angel only as flame or light |
 | No king in Israel | Judges, "No king in Israel" | The Danites carrying away Micah's ephod and idols on the road north (Judg 18:17-20) |
 | The crime at Gibeah | Judges, "The crime at Gibeah" | An old man of Ephraim welcoming travelers in Gibeah's square at evening (Judg 19:16-21). Nothing of the crime; no body |
+| The ark among the Philistines | 1 Samuel, "Thus far the LORD has helped us" | Dagon face down before the ark at Ashdod (1Sam 5:3); the cows pulling the cart to Beth-shemesh. Commons tried: Doré's *Ark Is Returned to Beth-shemesh* left out (the sacrificed cows lie in front) |
+| Ichabod | 1 Samuel, "The glory has departed" | The runner with torn clothes reaching Shiloh; Eli on his seat by the road (1Sam 4:12-13). No bodies |
+| Jonathan's climb | 1 Samuel, "Jonathan at Michmash" | Two men climbing the rocky crag between Bozez and Seneh (1Sam 14:4-13) |
+| The valley of Elah | 1 Samuel, "David and Goliath" | **Commons** in place: photo of the Elah valley (CC0). Still wanted: David choosing five stones from the stream (1Sam 17:40); no head, no body |
+| In the cave | 1 Samuel, "The LORD's anointed" | David cutting a corner from Saul's robe in the dark (1Sam 24:4). **Commons** in place: Doré, *David Shows Saul How He Spared His Life* |
+| The medium of Endor | 1 Samuel, "The medium of Endor" | **Commons** in place: Doré, *Saul and the Witch of Endor*. Readings differ on who appeared; never God as a figure |
+| Gilboa | 1 Samuel, "Saul's last battle" | **Commons** in place: photo on Mount Gilboa (CC BY-SA 3.0). No bodies on the wall of Beth-shan |
 | Zechariah in the temple | Christmas stop 3 | Incense altar, smoke, the angel at its right side (Luke 1:11) |
 
 The Commons paintings are drafts, cited where they show; a Myrtle painting can still replace any of them. A stop's `picture` heads its session and fills its medallion unless the spotlight has a real portrait (a stand-in gives way to the painting).

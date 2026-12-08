@@ -1,0 +1,72 @@
+{
+  "cues": [
+    {
+      "at": "1-6",
+      "to": "name:ziklag"
+    },
+    {
+      "at": "7-15",
+      "to": "word:ephod"
+    },
+    {
+      "at": "16-25",
+      "to": "event:ziklag-raided"
+    },
+    {
+      "at": "26-31",
+      "to": "thing",
+      "title": "Gifts for Judah",
+      "text": "David sends some of the plunder to the elders of the towns of Judah, friends he will need when he becomes king."
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-6",
+      "title": "Ziklag burned",
+      "place": "ziklag",
+      "cast": ["david", "ahinoam", "abigail"],
+      "notes": [
+        {
+          "at": "6",
+          "text": "His own men talk of stoning him. David finds strength in the LORD."
+        }
+      ]
+    },
+    {
+      "at": "7-15",
+      "title": "An Egyptian in a field",
+      "place": "besor",
+      "cast": ["david", "abiathar"],
+      "notes": [
+        {
+          "at": "12",
+          "text": "Three days without food or water had nearly killed him. A cake of figs and two clusters of raisins bring him back."
+        }
+      ]
+    },
+    {
+      "at": "16-25",
+      "title": "Rescue",
+      "place": "besor",
+      "cast": ["david"],
+      "notes": [
+        {
+          "at": "24",
+          "text": "David makes a rule that those who guard the supplies share like those who fight. It became law in Israel."
+        }
+      ]
+    },
+    {
+      "at": "26-31",
+      "title": "Gifts to the elders",
+      "place": "ziklag",
+      "cast": ["david"],
+      "notes": [
+        {
+          "at": "31",
+          "text": "Hebron, the last town named, is where David will be made king of Judah (2 Samuel 2:4)."
+        }
+      ]
+    }
+  ]
+}

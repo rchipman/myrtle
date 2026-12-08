@@ -1,0 +1,42 @@
+{
+  "id": "1-samuel-chapter-17",
+  "book": "1-samuel",
+  "chapter": 17,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Which three sons of Jesse followed Saul to battle?",
+      "choices": [
+        "Eliab, Abinadab and Shammah",
+        "Joab, Abishai and Asahel",
+        "Hophni, Phinehas and Ichabod",
+        "Jonathan, Ishvi and Malchishua"
+      ],
+      "answer": 0,
+      "explanation": "Eliab the firstborn, Abinadab the second, and Shammah the third.",
+      "ref": "1Sam 17:13"
+    },
+    {
+      "id": "q2",
+      "prompt": "For how many days did Goliath come out?",
+      "choices": ["Seven", "Forty", "Three", "Twelve"],
+      "answer": 1,
+      "explanation": "For forty days the Philistine came forward every morning and evening to take his stand.",
+      "ref": "1Sam 17:16"
+    },
+    {
+      "id": "q3",
+      "prompt": "What did Saul try to dress David in?",
+      "choices": [
+        "A priest's robe",
+        "Goliath's armor",
+        "His own tunic, helmet and armor",
+        "A shepherd's cloak"
+      ],
+      "answer": 2,
+      "explanation": "Then Saul clothed David in his own tunic, put a bronze helmet on his head, and dressed him in armor.",
+      "ref": "1Sam 17:38"
+    }
+  ],
+  "status": "draft"
+}

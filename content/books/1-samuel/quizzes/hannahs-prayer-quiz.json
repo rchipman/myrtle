@@ -1,0 +1,54 @@
+{
+  "id": "hannahs-prayer-quiz",
+  "idea": "hannahs-prayer",
+  "book": "1-samuel",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Why did Eli think Hannah was drunk?",
+      "choices": [
+        "Her lips moved but no sound came out",
+        "She was singing loudly",
+        "She fell asleep in the doorway",
+        "She spilled wine on the altar"
+      ],
+      "answer": 0,
+      "explanation": "Hannah was praying in her heart; her lips were moving but her voice could not be heard, so Eli thought she was drunk.",
+      "ref": "1Sam 1:13",
+      "page": 2
+    },
+    {
+      "id": "q2",
+      "prompt": "What did Hannah promise about her son?",
+      "choices": [
+        "He would be a king",
+        "He would serve the LORD all his life",
+        "He would be a soldier",
+        "He would live in Egypt"
+      ],
+      "answer": 1,
+      "explanation": "She vowed that if God gave her a son, she would give him to the LORD all the days of his life.",
+      "ref": "1Sam 1:11",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "Who taunted Hannah year after year?",
+      "choices": ["Eli", "Elkanah", "Peninnah", "Hophni"],
+      "answer": 2,
+      "explanation": "Peninnah had children but Hannah had none, and her rival would provoke her viciously to taunt her.",
+      "ref": "1Sam 1:2-6",
+      "page": 1
+    },
+    {
+      "id": "q4",
+      "prompt": "Where did Hannah bring Samuel when he was weaned?",
+      "choices": ["Bethlehem", "Jerusalem", "Gilgal", "Shiloh"],
+      "answer": 3,
+      "explanation": "Once he was weaned, she took the boy to the house of the LORD at Shiloh.",
+      "ref": "1Sam 1:24",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

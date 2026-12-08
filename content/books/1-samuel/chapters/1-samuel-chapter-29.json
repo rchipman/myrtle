@@ -1,0 +1,37 @@
+{
+  "id": "1-samuel-chapter-29",
+  "book": "1-samuel",
+  "chapter": 29,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Where did the Philistines gather their forces?",
+      "choices": ["Aphek", "Ashdod", "Gaza", "Ziklag"],
+      "answer": 0,
+      "explanation": "The Philistines gathered all their forces at Aphek.",
+      "ref": "1Sam 29:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "What did Achish compare David to?",
+      "choices": ["A lion", "An angel of God", "A giant", "A prophet"],
+      "answer": 1,
+      "explanation": "I know that you are as pleasing in my sight as an angel of God.",
+      "ref": "1Sam 29:9"
+    },
+    {
+      "id": "q3",
+      "prompt": "Why did the Philistine commanders not want David?",
+      "choices": [
+        "He was too young",
+        "He was sick",
+        "He might turn against them in battle",
+        "He had no sword"
+      ],
+      "answer": 2,
+      "explanation": "He must not go down with us into battle only to become our adversary during the battle.",
+      "ref": "1Sam 29:4"
+    }
+  ],
+  "status": "draft"
+}

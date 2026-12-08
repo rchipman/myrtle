@@ -1,0 +1,47 @@
+{
+  "book": "1-samuel",
+  "chapter": 5,
+  "quotes": [
+    {
+      "id": "q1",
+      "from": [7, 62],
+      "to": [7, 178],
+      "text": "“The ark of the God of Israel must not stay here with us, because His hand is heavy upon us and upon our god Dagon.”",
+      "checked": true,
+      "label": "the men of Ashdod"
+    },
+    {
+      "id": "q2",
+      "from": [8, 69],
+      "to": [8, 122],
+      "text": "“What shall we do with the ark of the God of Israel?”",
+      "checked": true,
+      "label": "the men of Ashdod"
+    },
+    {
+      "id": "q3",
+      "from": [8, 123],
+      "to": [8, 150],
+      "text": "“It must be moved to Gath,”",
+      "checked": true,
+      "who": "philistia",
+      "label": "the Philistine rulers"
+    },
+    {
+      "id": "q4",
+      "from": [10, 82],
+      "to": [10, 169],
+      "text": "“They have brought us the ark of the God of Israel in order to kill us and our people!”",
+      "checked": true,
+      "label": "the people of Ekron"
+    },
+    {
+      "id": "q5",
+      "from": [11, 79],
+      "to": [11, 193],
+      "text": "“Send away the ark of the God of Israel. It must return to its place, so that it will not kill us and our people!”",
+      "checked": true,
+      "label": "the people of Ekron"
+    }
+  ]
+}

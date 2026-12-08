@@ -1,0 +1,44 @@
+{
+  "kind": "place",
+  "id": "nob",
+  "name": "Nob",
+  "say": {
+    "respell": "NOB"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "נֹב",
+    "translit": "Nov"
+  },
+  "aliases": [],
+  "placeholder": "place-israel",
+  "summary": "A town of priests near Jerusalem. Ahimelech fed David there, and Saul had its priests killed.",
+  "claims": [
+    {
+      "text": "David came to Ahimelech the priest at Nob.",
+      "certainty": "scripture",
+      "refs": ["1Sam 21:1"]
+    },
+    {
+      "text": "Doeg struck down Nob, the city of priests.",
+      "certainty": "scripture",
+      "refs": ["1Sam 22:19"]
+    },
+    {
+      "text": "Its exact site near Jerusalem is not known.",
+      "certainty": "speculative",
+      "sources": ["wikipedia-nob-israel"]
+    }
+  ],
+  "tags": {
+    "passages": ["1Sam 21:1-9", "1Sam 22:9-19"],
+    "people": ["ahimelech", "david", "doeg"]
+  },
+  "location": {
+    "lat": 31.7925,
+    "lon": 35.244167,
+    "confidence": "uncertain",
+    "sources": ["openbible-geocoding"]
+  },
+  "status": "draft"
+}

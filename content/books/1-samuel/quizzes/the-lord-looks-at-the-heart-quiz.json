@@ -1,0 +1,54 @@
+{
+  "id": "the-lord-looks-at-the-heart-quiz",
+  "idea": "the-lord-looks-at-the-heart",
+  "book": "1-samuel",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What did God tell Samuel he looks at?",
+      "choices": ["The heart", "Height", "Strength", "Riches"],
+      "answer": 0,
+      "explanation": "Man sees the outward appearance, but the LORD sees the heart.",
+      "ref": "1Sam 16:7",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "Where was David when Samuel came?",
+      "choices": [
+        "In the army",
+        "Tending the sheep",
+        "At the palace",
+        "In Egypt"
+      ],
+      "answer": 1,
+      "explanation": "There is still the youngest, Jesse replied, but he is tending the sheep.",
+      "ref": "1Sam 16:11",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "What did Samuel use to anoint David?",
+      "choices": ["Water from the Jordan", "Wine", "A horn of oil", "Ashes"],
+      "answer": 2,
+      "explanation": "So Samuel took the horn of oil and anointed him in the presence of his brothers.",
+      "ref": "1Sam 16:13",
+      "page": 2
+    },
+    {
+      "id": "q4",
+      "prompt": "How did David help Saul when the troubling spirit came?",
+      "choices": [
+        "He prayed",
+        "He told stories",
+        "He fetched Samuel",
+        "He played the harp"
+      ],
+      "answer": 3,
+      "explanation": "Whenever the spirit from God came upon Saul, David would pick up his harp and play.",
+      "ref": "1Sam 16:23",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

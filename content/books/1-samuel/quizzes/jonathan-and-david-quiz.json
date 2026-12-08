@@ -1,0 +1,64 @@
+{
+  "id": "jonathan-and-david-quiz",
+  "idea": "jonathan-and-david",
+  "book": "1-samuel",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What did Jonathan give David?",
+      "choices": [
+        "His robe, sword, bow and belt",
+        "A crown",
+        "A field",
+        "His horse"
+      ],
+      "answer": 0,
+      "explanation": "Jonathan removed the robe he was wearing and gave it to David, along with his tunic, his sword, his bow, and his belt.",
+      "ref": "1Sam 18:4",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What song made Saul jealous?",
+      "choices": [
+        "The LORD is my shepherd",
+        "Saul has slain his thousands, and David his tens of thousands",
+        "How the mighty have fallen",
+        "Hannah's song"
+      ],
+      "answer": 1,
+      "explanation": "Saul has slain his thousands, and David his tens of thousands.",
+      "ref": "1Sam 18:7",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "What did Michal put in David's bed?",
+      "choices": [
+        "A sheep",
+        "A pile of clothes",
+        "A household idol",
+        "His sword"
+      ],
+      "answer": 2,
+      "explanation": "Michal took a household idol and laid it in the bed, placed some goat hair on its head, and covered it with a garment.",
+      "ref": "1Sam 19:13",
+      "page": 2
+    },
+    {
+      "id": "q4",
+      "prompt": "What signal did Jonathan use to warn David?",
+      "choices": [
+        "A trumpet",
+        "A fire on the hill",
+        "A letter",
+        "Shooting arrows"
+      ],
+      "answer": 3,
+      "explanation": "I will shoot three arrows to the side of it, as if I were aiming at a target.",
+      "ref": "1Sam 20:20",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

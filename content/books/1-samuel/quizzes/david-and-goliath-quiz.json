@@ -1,0 +1,54 @@
+{
+  "id": "david-and-goliath-quiz",
+  "idea": "david-and-goliath",
+  "book": "1-samuel",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Where did Goliath come from?",
+      "choices": ["Gath", "Gaza", "Egypt", "Moab"],
+      "answer": 0,
+      "explanation": "Then a champion named Goliath, who was from Gath, came out from the Philistine camp.",
+      "ref": "1Sam 17:4",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What animals had David fought while keeping sheep?",
+      "choices": [
+        "Wolves and foxes",
+        "A lion and a bear",
+        "A snake and a hawk",
+        "A leopard and a boar"
+      ],
+      "answer": 1,
+      "explanation": "The LORD, who delivered me from the claws of the lion and the bear, will deliver me from the hand of this Philistine.",
+      "ref": "1Sam 17:37",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "How many stones did David pick from the brook?",
+      "choices": ["One", "Three", "Five", "Twelve"],
+      "answer": 2,
+      "explanation": "He selected five smooth stones from the brook, and put them in the pouch of his shepherd's bag.",
+      "ref": "1Sam 17:40",
+      "page": 2
+    },
+    {
+      "id": "q4",
+      "prompt": "In whose name did David say he came?",
+      "choices": [
+        "In the name of Saul",
+        "In his father's name",
+        "In the name of Israel's elders",
+        "In the name of the LORD of Hosts"
+      ],
+      "answer": 3,
+      "explanation": "I come against you in the name of the LORD of Hosts, the God of the armies of Israel.",
+      "ref": "1Sam 17:45",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

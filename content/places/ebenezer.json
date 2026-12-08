@@ -1,0 +1,44 @@
+{
+  "kind": "place",
+  "id": "ebenezer",
+  "name": "Ebenezer",
+  "say": {
+    "respell": "eb-en-EE-zer"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "אֶבֶן הָעֵזֶר",
+    "translit": "ʾEven haʿEzer"
+  },
+  "aliases": [],
+  "placeholder": "place-israel",
+  "summary": "The place where Israel lost the ark to the Philistines, and later the name of a stone Samuel set up after a victory. The name means stone of help.",
+  "claims": [
+    {
+      "text": "Israel camped at Ebenezer and lost the battle and the ark.",
+      "certainty": "scripture",
+      "refs": ["1Sam 4:1-11"]
+    },
+    {
+      "text": "Samuel set up a stone and named it Ebenezer, saying, Thus far the LORD has helped us.",
+      "certainty": "scripture",
+      "refs": ["1Sam 7:12"]
+    },
+    {
+      "text": "Its site is not known for sure. Some place the battle site near Aphek.",
+      "certainty": "speculative",
+      "sources": ["wikipedia-eben-ezer"]
+    }
+  ],
+  "tags": {
+    "passages": ["1Sam 4:1", "1Sam 5:1", "1Sam 7:12"],
+    "people": ["samuel"]
+  },
+  "location": {
+    "lat": 32.1046,
+    "lon": 34.9645,
+    "confidence": "likely",
+    "sources": ["openbible-geocoding"]
+  },
+  "status": "draft"
+}

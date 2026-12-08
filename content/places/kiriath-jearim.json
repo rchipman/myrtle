@@ -1,0 +1,49 @@
+{
+  "kind": "place",
+  "id": "kiriath-jearim",
+  "name": "Kiriath-jearim",
+  "say": {
+    "respell": "KIR-ee-ath-JEE-uh-rim"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "קִרְיַת יְעָרִים",
+    "translit": "Qiryat Yeʿarim"
+  },
+  "aliases": [],
+  "placeholder": "place-israel",
+  "summary": "A town in the hills west of Jerusalem. The ark stayed there in Abinadab's house for twenty years.",
+  "claims": [
+    {
+      "text": "The men of Kiriath-jearim took the ark into Abinadab's house.",
+      "certainty": "scripture",
+      "refs": ["1Sam 7:1"]
+    },
+    {
+      "text": "The ark stayed there a long time, twenty years.",
+      "certainty": "scripture",
+      "refs": ["1Sam 7:2"]
+    },
+    {
+      "text": "David later brought the ark up from there.",
+      "certainty": "scripture",
+      "refs": ["2Sam 6:2"]
+    },
+    {
+      "text": "Its name means city of forests. It is placed near Abu Ghosh.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-kiriath-jearim"]
+    }
+  ],
+  "tags": {
+    "passages": ["1Sam 6:21-7:2", "2Sam 6:2"],
+    "people": ["samuel"]
+  },
+  "location": {
+    "lat": 31.808957,
+    "lon": 35.10378,
+    "confidence": "certain",
+    "sources": ["openbible-geocoding"]
+  },
+  "status": "draft"
+}

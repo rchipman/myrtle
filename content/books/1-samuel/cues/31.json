@@ -1,0 +1,62 @@
+{
+  "cues": [
+    {
+      "at": "1-6",
+      "to": "event:saul-dies-on-gilboa"
+    },
+    {
+      "at": "7-10",
+      "to": "name:beth-shean"
+    },
+    {
+      "at": "11-13",
+      "to": "event:jabesh-buries-saul"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-6",
+      "title": "Gilboa",
+      "place": "mount-gilboa",
+      "cast": ["saul", "jonathan", "abinadab", "malchi-shua"],
+      "notes": [
+        {
+          "at": "4",
+          "text": "The Amalekite in 2 Samuel 1 tells a different story about how Saul died."
+        },
+        {
+          "at": "6",
+          "text": "Saul's son Ish-bosheth was not in the battle. He will rule for a short time after Saul."
+        }
+      ]
+    },
+    {
+      "at": "7-10",
+      "title": "The wall of Beth-shan",
+      "place": "beth-shean",
+      "cast": ["saul"],
+      "notes": [
+        {
+          "at": "10",
+          "text": "Hanging an enemy king's body on the wall was meant to shame him and his people."
+        }
+      ]
+    },
+    {
+      "at": "11-13",
+      "title": "Loyal Jabesh",
+      "place": "jabesh",
+      "cast": ["saul"],
+      "notes": [
+        {
+          "at": "11",
+          "text": "Saul's first act as king was to save Jabesh (chapter 11). The town repays him at the end."
+        },
+        {
+          "at": "13",
+          "text": "Fasting seven days was full mourning, as Joseph's family mourned Jacob (Genesis 50:10)."
+        }
+      ]
+    }
+  ]
+}

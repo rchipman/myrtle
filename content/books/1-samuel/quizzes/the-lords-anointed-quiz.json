@@ -1,0 +1,59 @@
+{
+  "id": "the-lords-anointed-quiz",
+  "idea": "the-lords-anointed",
+  "book": "1-samuel",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What did David cut from Saul in the cave?",
+      "choices": [
+        "A corner of his robe",
+        "A lock of hair",
+        "His belt",
+        "His sandal strap"
+      ],
+      "answer": 0,
+      "explanation": "Then David crept up and stealthily cut off a corner of Saul's robe.",
+      "ref": "1Sam 24:4",
+      "page": 2
+    },
+    {
+      "id": "q2",
+      "prompt": "Why would David not kill Saul?",
+      "choices": [
+        "He was afraid of Abner",
+        "Saul was the LORD's anointed",
+        "Saul was too strong",
+        "Samuel had forbidden it"
+      ],
+      "answer": 1,
+      "explanation": "May I never lift my hand against him, since he is the LORD's anointed.",
+      "ref": "1Sam 24:6",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "What did David take from the sleeping Saul's camp?",
+      "choices": [
+        "His crown",
+        "His horse",
+        "His spear and water jug",
+        "His shield"
+      ],
+      "answer": 2,
+      "explanation": "So David took the spear and water jug by Saul's head, and they departed.",
+      "ref": "1Sam 26:12",
+      "page": 3
+    },
+    {
+      "id": "q4",
+      "prompt": "Who came to strengthen David's hand in God at Horesh?",
+      "choices": ["Samuel", "Abigail", "Gad", "Jonathan"],
+      "answer": 3,
+      "explanation": "And Saul's son Jonathan came to David in Horesh and strengthened his hand in God.",
+      "ref": "1Sam 23:16",
+      "page": 1
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,55 @@
+{
+  "cues": [
+    {
+      "at": "1-13",
+      "to": "idea:the-lord-looks-at-the-heart"
+    },
+    {
+      "at": "14-23",
+      "to": "thing",
+      "title": "David the harpist",
+      "text": "A troubling spirit torments Saul, and his servants send for a young musician from Bethlehem."
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-13",
+      "title": "The youngest son",
+      "place": "bethlehem",
+      "cast": [
+        "samuel",
+        "jesse",
+        "eliab",
+        "abinadab-1sam-16-8",
+        "shimeah",
+        "david"
+      ],
+      "notes": [
+        {
+          "at": "4",
+          "text": "The elders tremble because a prophet's visit could mean judgment."
+        },
+        {
+          "at": "11",
+          "text": "The youngest of eight would usually inherit the least. Keeping sheep was work for the least important son."
+        }
+      ]
+    },
+    {
+      "at": "14-23",
+      "title": "A harp for the king",
+      "place": "gibeah",
+      "cast": ["saul", "david"],
+      "notes": [
+        {
+          "at": "14",
+          "text": "The text says the spirit came from the LORD. Readers have long struggled with how to understand this."
+        },
+        {
+          "at": "21",
+          "text": "David enters Saul's service before Goliath. Chapter 17 then tells the story as if Saul does not know him."
+        }
+      ]
+    }
+  ]
+}

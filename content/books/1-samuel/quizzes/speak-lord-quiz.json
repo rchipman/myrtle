@@ -1,0 +1,54 @@
+{
+  "id": "speak-lord-quiz",
+  "idea": "speak-lord",
+  "book": "1-samuel",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Whom did Samuel think was calling him?",
+      "choices": ["Eli", "His mother", "An angel", "Hophni"],
+      "answer": 0,
+      "explanation": "Samuel ran to Eli and said, Here I am, for you have called me.",
+      "ref": "1Sam 3:5",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "How many times did the voice call before Eli understood?",
+      "choices": ["Once", "Three times", "Seven times", "Ten times"],
+      "answer": 1,
+      "explanation": "When the LORD called Samuel a third time, Eli discerned that the LORD was calling the boy.",
+      "ref": "1Sam 3:8",
+      "page": 1
+    },
+    {
+      "id": "q3",
+      "prompt": "What did Eli tell Samuel to say?",
+      "choices": [
+        "Who are you?",
+        "Leave me alone",
+        "Speak, LORD, for your servant is listening",
+        "Send someone else"
+      ],
+      "answer": 2,
+      "explanation": "If He calls you, say, Speak, LORD, for Your servant is listening.",
+      "ref": "1Sam 3:9",
+      "page": 2
+    },
+    {
+      "id": "q4",
+      "prompt": "How did Eli respond to the hard message?",
+      "choices": [
+        "He was angry at Samuel",
+        "He ran away",
+        "He made a sacrifice",
+        "He said, Let the LORD do what is good in his eyes"
+      ],
+      "answer": 3,
+      "explanation": "He is the LORD; let Him do what is good in His eyes.",
+      "ref": "1Sam 3:18",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

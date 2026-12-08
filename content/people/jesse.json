@@ -1,0 +1,44 @@
+{
+  "kind": "person",
+  "id": "jesse",
+  "name": "Jesse",
+  "say": {
+    "respell": "JES-ee"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "יִשַׁי",
+    "translit": "Yishai"
+  },
+  "aliases": [],
+  "placeholder": "man",
+  "summary": "A man of Bethlehem and the father of David. Samuel came to his house to anoint a new king from among his sons.",
+  "claims": [
+    {
+      "text": "Jesse of Bethlehem was Obed's son and Ruth's grandson.",
+      "certainty": "scripture",
+      "refs": ["Ruth 4:17"]
+    },
+    {
+      "text": "Jesse made seven of his sons pass before Samuel, and then David was brought in from the sheep.",
+      "certainty": "scripture",
+      "refs": ["1Sam 16:10-12"]
+    },
+    {
+      "text": "David took his father and mother to Moab for safety.",
+      "certainty": "scripture",
+      "refs": ["1Sam 22:3-4"]
+    },
+    {
+      "text": "David is sometimes called simply the son of Jesse. Christian art shows Jesus' family line as the Tree of Jesse.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-jesse-biblical-figure"]
+    }
+  ],
+  "tags": {
+    "passages": ["Ruth 4:17-22", "1Sam 16-17", "1Sam 22:3-4"],
+    "people": ["david", "samuel"],
+    "places": ["bethlehem"]
+  },
+  "status": "draft"
+}

@@ -1,0 +1,37 @@
+{
+  "id": "1-samuel-chapter-7",
+  "book": "1-samuel",
+  "chapter": 7,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Whose house in Kiriath-jearim received the ark?",
+      "choices": ["Obed-edom", "Jesse", "Abinadab", "Elkanah"],
+      "answer": 2,
+      "explanation": "They brought it into the house of Abinadab on the hill.",
+      "ref": "1Sam 7:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "What did the people pour out before the LORD at Mizpah?",
+      "choices": ["Oil", "Wine", "Blood", "Water"],
+      "answer": 3,
+      "explanation": "They drew water and poured it out before the LORD.",
+      "ref": "1Sam 7:6"
+    },
+    {
+      "id": "q3",
+      "prompt": "Which three towns did Samuel visit on his yearly circuit?",
+      "choices": [
+        "Bethel, Gilgal and Mizpah",
+        "Gath, Gaza and Ekron",
+        "Hebron, Bethlehem and Jerusalem",
+        "Dan, Shiloh and Gibeah"
+      ],
+      "answer": 0,
+      "explanation": "He went on a circuit from Bethel to Gilgal to Mizpah, judging Israel in all these places.",
+      "ref": "1Sam 7:16"
+    }
+  ],
+  "status": "draft"
+}

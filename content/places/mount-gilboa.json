@@ -1,0 +1,49 @@
+{
+  "kind": "place",
+  "id": "mount-gilboa",
+  "name": "Mount Gilboa",
+  "say": {
+    "respell": "gil-BOH-uh"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "גִּלְבֹּעַ",
+    "translit": "Har haGilboaʿ"
+  },
+  "aliases": ["Gilboa"],
+  "placeholder": "place-israel",
+  "summary": "A ridge above the Jezreel Valley. Saul and three of his sons died there fighting the Philistines.",
+  "claims": [
+    {
+      "text": "Saul camped at Gilboa.",
+      "certainty": "scripture",
+      "refs": ["1Sam 28:4"]
+    },
+    {
+      "text": "The men of Israel fell slain on Mount Gilboa, and Saul died there.",
+      "certainty": "scripture",
+      "refs": ["1Sam 31:1-6"]
+    },
+    {
+      "text": "David cursed the mountains of Gilboa in his lament.",
+      "certainty": "scripture",
+      "refs": ["2Sam 1:21"]
+    },
+    {
+      "text": "It looks down on the Harod Valley to the north.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-mount-gilboa"]
+    }
+  ],
+  "tags": {
+    "passages": ["1Sam 28:4", "1Sam 31:1-8", "2Sam 1:6", "2Sam 1:21"],
+    "people": ["saul", "jonathan"]
+  },
+  "location": {
+    "lat": 32.433889,
+    "lon": 35.414444,
+    "confidence": "uncertain",
+    "sources": ["openbible-geocoding"]
+  },
+  "status": "draft"
+}

@@ -1,0 +1,42 @@
+{
+  "id": "1-samuel-chapter-21",
+  "book": "1-samuel",
+  "chapter": 21,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What did Ahimelech ask before giving the holy bread?",
+      "choices": [
+        "Whether the young men had kept themselves from women",
+        "Whether David had money",
+        "Whether Saul had sent him",
+        "Whether it was the Sabbath"
+      ],
+      "answer": 0,
+      "explanation": "Provided that the young men have kept themselves from women.",
+      "ref": "1Sam 21:4"
+    },
+    {
+      "id": "q2",
+      "prompt": "Who was there that day, detained before the LORD?",
+      "choices": ["Abner", "Doeg the Edomite", "Jonathan", "Gad"],
+      "answer": 1,
+      "explanation": "One of Saul's servants was there that day, detained before the LORD. His name was Doeg the Edomite.",
+      "ref": "1Sam 21:7"
+    },
+    {
+      "id": "q3",
+      "prompt": "What did the servants of Achish say about David?",
+      "choices": [
+        "That he was a priest",
+        "That he was Saul's son",
+        "That women sang of him killing tens of thousands",
+        "That he was from Gath"
+      ],
+      "answer": 2,
+      "explanation": "Is this not the one about whom they sing in their dances: Saul has slain his thousands, and David his tens of thousands?",
+      "ref": "1Sam 21:11"
+    }
+  ],
+  "status": "draft"
+}

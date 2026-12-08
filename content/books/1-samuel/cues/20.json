@@ -1,0 +1,64 @@
+{
+  "cues": [
+    {
+      "at": "1-23",
+      "to": "idea:jonathan-and-david"
+    },
+    {
+      "at": "24-34",
+      "to": "word:new-moon"
+    },
+    {
+      "at": "35-42",
+      "to": "thing",
+      "title": "The arrows",
+      "text": "Jonathan shoots arrows past his servant boy as a secret signal that David must flee."
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-23",
+      "title": "A plan in the field",
+      "place": "gibeah",
+      "cast": ["david", "jonathan"],
+      "notes": [
+        {
+          "at": "8",
+          "text": "Kindness here is the Hebrew word hesed, loyal love that keeps a promise."
+        },
+        {
+          "at": "15",
+          "text": "David keeps this promise later, when he takes in Jonathan's son Mephibosheth (2 Samuel 9)."
+        }
+      ]
+    },
+    {
+      "at": "24-34",
+      "title": "An empty seat",
+      "place": "gibeah",
+      "cast": ["saul", "jonathan", "abner"],
+      "notes": [
+        {
+          "at": "26",
+          "text": "Saul guesses David is ritually unclean and so can't come to the holy meal."
+        },
+        {
+          "at": "31",
+          "text": "Saul says it out loud: as long as David lives, Jonathan will never be king."
+        }
+      ]
+    },
+    {
+      "at": "35-42",
+      "title": "Goodbye",
+      "place": "ezel-stone",
+      "cast": ["jonathan", "david"],
+      "notes": [
+        {
+          "at": "41",
+          "text": "David bows three times, a sign of deep respect for the king's son."
+        }
+      ]
+    }
+  ]
+}

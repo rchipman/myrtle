@@ -1,0 +1,119 @@
+{
+  "id": "sauls-last-battle",
+  "book": "1-samuel",
+  "arc": "gilboa",
+  "order": 2,
+  "title": "Saul's last battle",
+  "body": [
+    "David has been living among the Philistines at Ziklag, a town Achish gave him. When the Philistines march north against Saul, David's men march with Achish. But the Philistine commanders do not trust him and send him home. He arrives to find Ziklag burned. Amalekite raiders have carried off every wife and child, and his own men talk of stoning him. **David found strength** in the LORD his God.",
+    "David chases the raiders, guided by a sick Egyptian slave they had left behind. He recovers everyone and everything. Some of his men do not want to share the plunder with two hundred who were too tired to keep up. David says no. Those who guard the supplies get the same share as those who fight. It becomes a rule in Israel.",
+    "Meanwhile on Mount Gilboa the Philistines overrun Israel. Jonathan and two of his brothers are killed. Saul is badly wounded by archers. He begs his armor-bearer to kill him, and when the man refuses, Saul falls on his own sword. The Philistines hang the bodies on the wall of Beth-shan. The men of Jabesh, whom Saul once rescued, march all night to bring them home and bury them."
+  ],
+  "heads": ["The rescue from Ziklag", "Gilboa"],
+  "verses": ["1Sam 27:1-30:6", "1Sam 30:7-31", "1Sam 31:1-13"],
+  "deeper": [
+    "2 Samuel 1 gives a different account. An Amalekite tells David that he killed the wounded Saul himself and brings Saul's crown. Josephus combined the two: Saul could not drive the sword in, so he asked the Amalekite to finish it. Many readers think the Amalekite was lying to win David's favor.",
+    "Archaeology shows that Beth-shan had been an Egyptian base in the Late Bronze Age, and it was probably under Philistine control in Saul's day.",
+    "While at Ziklag, David raided the peoples of the south and told Achish he was raiding Judah (1 Sam 27:8-12). The book does not hide how ruthless and cunning he could be.",
+    "The story continues in 2 Samuel 1, when news of Gilboa reaches David and he sings, How the mighty have fallen."
+  ],
+  "quotes": [
+    {
+      "ref": "1Sam 30:6",
+      "translation": "BSB",
+      "text": "And David was greatly distressed because the people spoke of stoning him, because the soul of every man grieved for his sons and daughters. But David found strength in the LORD his God."
+    },
+    {
+      "ref": "1Sam 30:24",
+      "translation": "BSB",
+      "text": "Who will listen to your proposal? The share of the one who went to battle will match the share of the one who stayed with the supplies. They will share alike.”"
+    },
+    {
+      "ref": "1Sam 31:13",
+      "translation": "BSB",
+      "text": "Then they took their bones and buried them under the tamarisk tree in Jabesh, and they fasted seven days."
+    }
+  ],
+  "whereToRead": [
+    "1Sam 27:1-12",
+    "1Sam 29:1-11",
+    "1Sam 30:1-31",
+    "1Sam 31:1-13",
+    "2Sam 1:1-16"
+  ],
+  "claims": [
+    {
+      "text": "Achish gave David the town of Ziklag.",
+      "certainty": "scripture",
+      "refs": ["1Sam 27:6"]
+    },
+    {
+      "text": "The Philistine commanders refused to let David go into battle with them.",
+      "certainty": "scripture",
+      "refs": ["1Sam 29:9"]
+    },
+    {
+      "text": "David found strength in the LORD when his men spoke of stoning him at Ziklag.",
+      "certainty": "scripture",
+      "refs": ["1Sam 30:6"]
+    },
+    {
+      "text": "David ruled that those who stayed with the supplies would share alike with those who went to battle.",
+      "certainty": "scripture",
+      "refs": ["1Sam 30:24-25"]
+    },
+    {
+      "text": "Saul fell on his own sword when his armor-bearer refused to kill him.",
+      "certainty": "scripture",
+      "refs": ["1Sam 31:4"]
+    },
+    {
+      "text": "The men of Jabesh-gilead took the bodies from the wall of Beth-shan and buried the bones under a tamarisk tree.",
+      "certainty": "scripture",
+      "refs": ["1Sam 31:11-13"]
+    },
+    {
+      "text": "The Bible gives two accounts of Saul's death, and readers explain them differently.",
+      "certainty": "debated",
+      "sources": ["wikipedia-saul", "josephus-antiquities-6"],
+      "positions": [
+        {
+          "label": "The Amalekite lied",
+          "text": "Since only the Amalekite reports the second version, some scholars think he made it up to win favor with David.",
+          "sources": ["wikipedia-saul"]
+        },
+        {
+          "label": "Both are true",
+          "text": "Josephus says Saul could not finish the act himself and asked the Amalekite to kill him.",
+          "sources": ["wikipedia-saul", "josephus-antiquities-6"]
+        },
+        {
+          "label": "Two sources",
+          "text": "Some critics think the stories come from different sources, though others ask why an editor would leave the clash in.",
+          "sources": ["wikipedia-saul"]
+        }
+      ]
+    },
+    {
+      "text": "Beth-shan was an Egyptian center in the Late Bronze Age and probably under Philistine control in Saul's time.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-beit-shean"]
+    }
+  ],
+  "tags": {
+    "passages": [
+      "1Sam 27:1-12",
+      "1Sam 29:1-11",
+      "1Sam 30:1-31",
+      "1Sam 31:1-13"
+    ],
+    "people": ["david", "achish", "saul", "jonathan"],
+    "places": ["ziklag", "aphek", "mount-gilboa", "beth-shean", "jabesh"],
+    "themes": ["loyalty", "providence"]
+  },
+  "card": {
+    "summary": "Sent home by the Philistines, David rescues the captives of Ziklag. On Mount Gilboa Saul and Jonathan die, and the men of Jabesh bury them.",
+    "quote": 0
+  },
+  "status": "draft"
+}

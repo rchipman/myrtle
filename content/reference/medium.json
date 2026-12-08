@@ -1,0 +1,31 @@
+{
+  "id": "medium",
+  "kind": "role",
+  "placeholder": "woman",
+  "term": "medium",
+  "forms": ["mediums", "spiritist", "spiritists"],
+  "summary": "Someone who claimed to call up the spirits of the dead. Israel's law forbade it, but Saul went to a medium at Endor.",
+  "body": [
+    "A medium claimed to speak with the dead and bring up their spirits to answer questions. People went to mediums to learn the future. Israel's law said not to: “You must not turn to mediums or spiritists” (Leviticus 19:31).",
+    "Saul had driven the mediums out of the land (1 Samuel 28:3). Yet when God would not answer him before his last battle, he asked his servants to find one, and they sent him to a woman at Endor (1 Samuel 28:7). Readers still argue over what really happened there."
+  ],
+  "refs": ["Lev 19:31", "Deut 18:10-12", "1Sam 28:3-25"],
+  "claims": [
+    {
+      "text": "Saul had removed the mediums and spiritists from the land.",
+      "certainty": "scripture",
+      "refs": ["1Sam 28:3"]
+    },
+    {
+      "text": "Saul asked his servants to find a woman who was a medium, and they named one at Endor.",
+      "certainty": "scripture",
+      "refs": ["1Sam 28:7"]
+    },
+    {
+      "text": "The Hebrew calls her a woman who has an ov. Harry Hoffner suggested the word meant a ritual pit for calling up the dead.",
+      "certainty": "speculative",
+      "sources": ["wikipedia-witch-of-endor"]
+    }
+  ],
+  "status": "draft"
+}

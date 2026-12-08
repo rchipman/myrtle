@@ -1,0 +1,44 @@
+{
+  "kind": "place",
+  "id": "adullam",
+  "name": "Adullam",
+  "say": {
+    "respell": "uh-DUL-um"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "עֲדֻלָּם",
+    "translit": "ʿAdullam"
+  },
+  "aliases": [],
+  "placeholder": "place-israel",
+  "summary": "A town above the Valley of Elah. David hid in a cave there, and his family and four hundred men joined him.",
+  "claims": [
+    {
+      "text": "David escaped to the cave of Adullam.",
+      "certainty": "scripture",
+      "refs": ["1Sam 22:1"]
+    },
+    {
+      "text": "About four hundred men who were distressed, in debt or discontented gathered to him.",
+      "certainty": "scripture",
+      "refs": ["1Sam 22:2"]
+    },
+    {
+      "text": "It is Khirbet esh-Sheikh Madhkur, on a hill above the Elah valley.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-adullam"]
+    }
+  ],
+  "tags": {
+    "passages": ["1Sam 22:1-2", "2Sam 23:13"],
+    "people": ["david"]
+  },
+  "location": {
+    "lat": 31.651667,
+    "lon": 35.001667,
+    "confidence": "likely",
+    "sources": ["openbible-geocoding"]
+  },
+  "status": "draft"
+}

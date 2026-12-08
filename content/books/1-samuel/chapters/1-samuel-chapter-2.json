@@ -1,0 +1,42 @@
+{
+  "id": "1-samuel-chapter-2",
+  "book": "1-samuel",
+  "chapter": 2,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What did Samuel wear as a boy serving before the LORD?",
+      "choices": [
+        "A purple robe",
+        "A coat of mail",
+        "Sackcloth",
+        "A linen ephod"
+      ],
+      "answer": 3,
+      "explanation": "Samuel was ministering before the LORD, a boy wearing a linen ephod.",
+      "ref": "1Sam 2:18"
+    },
+    {
+      "id": "q2",
+      "prompt": "What did Hannah bring Samuel each year?",
+      "choices": ["A little robe", "A harp", "A sword", "A lamb"],
+      "answer": 0,
+      "explanation": "Each year his mother would make him a little robe and bring it to him.",
+      "ref": "1Sam 2:19"
+    },
+    {
+      "id": "q3",
+      "prompt": "How did the servant of the priest take the meat?",
+      "choices": [
+        "With a basket",
+        "With a three-pronged fork",
+        "With a knife",
+        "With his bare hands"
+      ],
+      "answer": 1,
+      "explanation": "The servant of the priest would come with a three-pronged meat fork.",
+      "ref": "1Sam 2:13-14"
+    }
+  ],
+  "status": "draft"
+}

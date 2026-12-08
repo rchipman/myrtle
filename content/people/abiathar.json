@@ -1,0 +1,49 @@
+{
+  "kind": "person",
+  "id": "abiathar",
+  "name": "Abiathar",
+  "say": {
+    "respell": "uh-BYE-uh-thar"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "אֶבְיָתָר",
+    "translit": "ʾEvyatar"
+  },
+  "aliases": [],
+  "placeholder": "man",
+  "summary": "The one priest who escaped Saul's killing at Nob. He fled to David with the ephod and served as David's priest for many years.",
+  "claims": [
+    {
+      "text": "Abiathar escaped and fled to David.",
+      "certainty": "scripture",
+      "refs": ["1Sam 22:20-23"]
+    },
+    {
+      "text": "He came down with the ephod in his hand.",
+      "certainty": "scripture",
+      "refs": ["1Sam 23:6"]
+    },
+    {
+      "text": "David asked the LORD through the ephod that Abiathar brought.",
+      "certainty": "scripture",
+      "refs": ["1Sam 30:7-8"]
+    },
+    {
+      "text": "Solomon later sent him away to his fields in Anathoth.",
+      "certainty": "scripture",
+      "refs": ["1Kgs 2:26-27"]
+    },
+    {
+      "text": "He was the last of Eli's family to serve as high priest.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-abiathar"]
+    }
+  ],
+  "tags": {
+    "passages": ["1Sam 22:20-23", "1Sam 23:6-9", "1Sam 30:7"],
+    "people": ["ahimelech", "david"],
+    "places": ["nob", "keilah"]
+  },
+  "status": "draft"
+}

@@ -1,0 +1,80 @@
+{
+  "cues": [
+    {
+      "at": "1-15",
+      "to": "idea:jonathan-at-michmash"
+    },
+    {
+      "at": "16-23",
+      "to": "event:jonathan-at-michmash"
+    },
+    {
+      "at": "24-46",
+      "to": "thing",
+      "title": "A rash oath",
+      "text": "Saul forbids anyone to eat until evening. Jonathan, who did not hear, eats honey and is nearly put to death."
+    },
+    {
+      "at": "47-52",
+      "to": "name:saul"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-15",
+      "title": "Up the cliff",
+      "place": "michmash",
+      "cast": ["jonathan"],
+      "notes": [
+        {
+          "at": "4",
+          "text": "Bozez and Seneh may mean slippery and thorny. The steep pass between Michmash and Geba is still there today."
+        },
+        {
+          "at": "6",
+          "text": "Uncircumcised was an insult for the Philistines, who did not share Israel's covenant sign."
+        }
+      ]
+    },
+    {
+      "at": "16-23",
+      "title": "Panic in the camp",
+      "place": "michmash",
+      "cast": ["saul"],
+      "notes": [
+        {
+          "at": "18",
+          "text": "Some ancient copies say Saul asked for the ephod here, not the ark. The ark was at Kiriath-jearim (7:2)."
+        }
+      ]
+    },
+    {
+      "at": "24-46",
+      "title": "Honey in the woods",
+      "place": "michmash",
+      "cast": ["saul", "jonathan"],
+      "notes": [
+        {
+          "at": "32",
+          "text": "The Law forbade eating meat with the blood still in it (Leviticus 17:10-12). The starving troops break the rule."
+        },
+        {
+          "at": "45",
+          "text": "The people ransom Jonathan, overruling the king."
+        }
+      ]
+    },
+    {
+      "at": "47-52",
+      "title": "Saul's wars and family",
+      "place": "gibeah",
+      "cast": ["saul", "jonathan", "michal", "merab", "abner"],
+      "notes": [
+        {
+          "at": "49",
+          "text": "Ishvi may be another name for Ish-bosheth, who ruled after Saul in 2 Samuel 2."
+        }
+      ]
+    }
+  ]
+}

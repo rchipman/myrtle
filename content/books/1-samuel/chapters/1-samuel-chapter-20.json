@@ -1,0 +1,37 @@
+{
+  "id": "1-samuel-chapter-20",
+  "book": "1-samuel",
+  "chapter": 20,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What feast was coming when David hid in the field?",
+      "choices": ["Passover", "The New Moon", "The harvest", "A wedding"],
+      "answer": 1,
+      "explanation": "Tomorrow is the New Moon, and I am supposed to dine with the king.",
+      "ref": "1Sam 20:5"
+    },
+    {
+      "id": "q2",
+      "prompt": "What did Saul throw at Jonathan?",
+      "choices": ["A cup", "A stone", "A spear", "His sandal"],
+      "answer": 2,
+      "explanation": "Then Saul hurled his spear at Jonathan to kill him.",
+      "ref": "1Sam 20:33"
+    },
+    {
+      "id": "q3",
+      "prompt": "Beside which stone did David hide?",
+      "choices": [
+        "Ebenezer",
+        "The stone of Bohan",
+        "The great stone of Abel",
+        "The stone Ezel"
+      ],
+      "answer": 3,
+      "explanation": "Go to the place where you hid on the day this trouble began, and remain beside the stone Ezel.",
+      "ref": "1Sam 20:19"
+    }
+  ],
+  "status": "draft"
+}

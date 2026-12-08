@@ -1,0 +1,199 @@
+{
+  "book": "1-samuel",
+  "chapter": 16,
+  "quotes": [
+    {
+      "id": "q1",
+      "from": [1, 29],
+      "to": [1, 244],
+      "text": "“How long are you going to mourn for Saul, since I have rejected him as king over Israel? Fill your horn with oil and go. I am sending you to Jesse of Bethlehem, for I have selected from his sons a king for Myself.”",
+      "checked": true,
+      "who": "lord"
+    },
+    {
+      "id": "q2",
+      "from": [2, 0],
+      "to": [2, 15],
+      "text": "“How can I go?”",
+      "checked": true,
+      "who": "samuel"
+    },
+    {
+      "id": "q3",
+      "from": [2, 30],
+      "to": [2, 65],
+      "text": "“Saul will hear of it and kill me!”",
+      "checked": true,
+      "who": "samuel"
+    },
+    {
+      "id": "q4",
+      "from": [2, 85],
+      "to": [3, 121],
+      "text": "“Take a heifer with you and say, ‘I have come to sacrifice to the LORD.’ Then invite Jesse to the sacrifice, and I will show you what you are to do. You are to anoint for Me the one I indicate.”",
+      "checked": true,
+      "who": "lord"
+    },
+    {
+      "id": "q5",
+      "from": [2, 118],
+      "to": [2, 157],
+      "text": "‘I have come to sacrifice to the LORD.’",
+      "checked": true,
+      "within": "q4",
+      "who": "lord"
+    },
+    {
+      "id": "q6",
+      "from": [4, 122],
+      "to": [4, 145],
+      "text": "“Do you come in peace?”",
+      "checked": true,
+      "label": "the elders of Bethlehem"
+    },
+    {
+      "id": "q7",
+      "from": [5, 0],
+      "to": [5, 11],
+      "text": "“In peace,”",
+      "checked": true,
+      "who": "samuel"
+    },
+    {
+      "id": "q8",
+      "from": [5, 24],
+      "to": [5, 120],
+      "text": "“I have come to sacrifice to the LORD. Consecrate yourselves and come with me to the sacrifice.”",
+      "checked": true,
+      "who": "samuel"
+    },
+    {
+      "id": "q9",
+      "from": [6, 46],
+      "to": [6, 92],
+      "text": "“Surely here before the LORD is His anointed.”",
+      "checked": true,
+      "who": "samuel"
+    },
+    {
+      "id": "q10",
+      "from": [7, 29],
+      "to": [7, 198],
+      "text": "“Do not consider his appearance or height, for I have rejected him; the LORD does not see as man does. For man sees the outward appearance, but the LORD sees the heart.”",
+      "checked": true,
+      "who": "lord"
+    },
+    {
+      "id": "q11",
+      "from": [8, 66],
+      "to": [8, 108],
+      "text": "“The LORD has not chosen this one either.”",
+      "checked": true,
+      "who": "samuel"
+    },
+    {
+      "id": "q12",
+      "from": [9, 47],
+      "to": [9, 89],
+      "text": "“The LORD has not chosen this one either.”",
+      "checked": true,
+      "who": "samuel"
+    },
+    {
+      "id": "q13",
+      "from": [10, 75],
+      "to": [10, 114],
+      "text": "“The LORD has not chosen any of these.”",
+      "checked": true,
+      "who": "samuel"
+    },
+    {
+      "id": "q14",
+      "from": [11, 22],
+      "to": [11, 56],
+      "text": "“Are these all the sons you have?”",
+      "checked": true,
+      "who": "samuel"
+    },
+    {
+      "id": "q15",
+      "from": [11, 57],
+      "to": [11, 87],
+      "text": "“There is still the youngest,”",
+      "checked": true,
+      "who": "jesse"
+    },
+    {
+      "id": "q16",
+      "from": [11, 103],
+      "to": [11, 133],
+      "text": "“but he is tending the sheep.”",
+      "checked": true,
+      "who": "jesse"
+    },
+    {
+      "id": "q17",
+      "from": [11, 134],
+      "to": [11, 149],
+      "text": "“Send for him,”",
+      "checked": true,
+      "who": "samuel"
+    },
+    {
+      "id": "q18",
+      "from": [11, 166],
+      "to": [11, 217],
+      "text": "“For we will not sit down to eat until he arrives.”",
+      "checked": true,
+      "who": "samuel"
+    },
+    {
+      "id": "q19",
+      "from": [12, 135],
+      "to": [12, 176],
+      "text": "“Rise and anoint him, for he is the one.”",
+      "checked": true,
+      "who": "lord"
+    },
+    {
+      "id": "q20",
+      "from": [15, 29],
+      "to": [16, 188],
+      "text": "“Surely a spirit of distress from God is tormenting you. Let our lord command your servants here to seek out someone who can skillfully play the harp. Whenever the spirit of distress from God is upon you, he is to play it, and you will be well.”",
+      "checked": true,
+      "label": "Saul’s servants"
+    },
+    {
+      "id": "q21",
+      "from": [17, 33],
+      "to": [17, 87],
+      "text": "“Find me someone who plays well, and bring him to me.”",
+      "checked": true,
+      "who": "saul"
+    },
+    {
+      "id": "q22",
+      "from": [18, 30],
+      "to": [18, 192],
+      "text": "“I have seen a son of Jesse of Bethlehem who knows how to play the harp. He is a mighty man of valor, a warrior, eloquent and handsome, and the LORD is with him.”",
+      "checked": true,
+      "label": "one of the young men"
+    },
+    {
+      "id": "q23",
+      "from": [19, 43],
+      "to": [19, 91],
+      "text": "“Send me your son David, who is with the sheep.”",
+      "checked": true,
+      "who": "saul"
+    },
+    {
+      "id": "q24",
+      "from": [22, 38],
+      "to": [22, 98],
+      "text": "“Let David remain in my service, for I am pleased with him.”",
+      "checked": true,
+      "who": "saul"
+    }
+  ]
+}

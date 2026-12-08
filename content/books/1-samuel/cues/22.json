@@ -1,0 +1,62 @@
+{
+  "cues": [
+    {
+      "at": "1-5",
+      "to": "event:cave-of-adullam"
+    },
+    {
+      "at": "6-19",
+      "to": "event:priests-of-nob-killed"
+    },
+    {
+      "at": "20-23",
+      "to": "name:abiathar"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-5",
+      "title": "A band of outcasts",
+      "place": "adullam",
+      "cast": ["david", "gad-1sam-22-5"],
+      "notes": [
+        {
+          "at": "3",
+          "text": "Ruth was from Moab and was David's great-grandmother (Ruth 4:17), which may be why he trusted the king of Moab."
+        },
+        {
+          "at": "5",
+          "text": "Gad becomes David's prophet. He appears again in 2 Samuel 24."
+        }
+      ]
+    },
+    {
+      "at": "6-19",
+      "title": "Saul under the tamarisk",
+      "place": "gibeah",
+      "cast": ["saul", "doeg", "ahimelech"],
+      "notes": [
+        {
+          "at": "7",
+          "text": "Saul reminds his men, all from Benjamin, that David from Judah won't reward them."
+        },
+        {
+          "at": "17",
+          "text": "Saul's guards refuse to kill the priests. Only the foreigner Doeg will do it."
+        }
+      ]
+    },
+    {
+      "at": "20-23",
+      "title": "One priest escapes",
+      "place": "adullam",
+      "cast": ["abiathar", "david"],
+      "notes": [
+        {
+          "at": "22",
+          "text": "David takes the blame for the deaths, because he knew Doeg had seen him at Nob."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "id": "1-samuel-chapter-19",
+  "book": "1-samuel",
+  "chapter": 19,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Where did David flee to Samuel?",
+      "choices": ["Gath", "Bethlehem", "Ramah", "Hebron"],
+      "answer": 2,
+      "explanation": "David fled and escaped, and he went to Samuel at Ramah.",
+      "ref": "1Sam 19:18"
+    },
+    {
+      "id": "q2",
+      "prompt": "How did Michal help David escape?",
+      "choices": [
+        "She hid him in a well",
+        "She dressed him as a woman",
+        "She sent him in a cart",
+        "She let him down through a window"
+      ],
+      "answer": 3,
+      "explanation": "So Michal lowered David from the window, and he fled and escaped.",
+      "ref": "1Sam 19:12"
+    },
+    {
+      "id": "q3",
+      "prompt": "What happened to Saul's messengers at Naioth?",
+      "choices": [
+        "They prophesied",
+        "They fell asleep",
+        "They were struck blind",
+        "They joined David"
+      ],
+      "answer": 0,
+      "explanation": "The Spirit of God came upon Saul's messengers, and they also began to prophesy.",
+      "ref": "1Sam 19:20"
+    }
+  ],
+  "status": "draft"
+}

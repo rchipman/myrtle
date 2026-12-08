@@ -1,0 +1,310 @@
+{
+  "book": "1-samuel",
+  "chapter": 14,
+  "quotes": [
+    {
+      "id": "q1",
+      "from": [1, 70],
+      "to": [1, 140],
+      "text": "“Come, let us cross over to the Philistine outpost on the other side.”",
+      "checked": true,
+      "who": "jonathan"
+    },
+    {
+      "id": "q2",
+      "from": [6, 50],
+      "to": [6, 228],
+      "text": "“Come, let us cross over to the outpost of these uncircumcised men. Perhaps the LORD will work on our behalf. Nothing can hinder the LORD from saving, whether by many or by few.”",
+      "checked": true,
+      "who": "jonathan"
+    },
+    {
+      "id": "q3",
+      "from": [7, 26],
+      "to": [7, 97],
+      "text": "“Do all that is in your heart. Go ahead; I am with you heart and soul.”",
+      "checked": true,
+      "label": "Jonathan’s armor-bearer"
+    },
+    {
+      "id": "q4",
+      "from": [8, 0],
+      "to": [8, 12],
+      "text": "“Very well,”",
+      "checked": true,
+      "who": "jonathan"
+    },
+    {
+      "id": "q5",
+      "from": [8, 28],
+      "to": [10, 130],
+      "text": "“we will cross over toward these men and show ourselves to them. If they say, ‘Wait until we come to you,’ then we will stay where we are and will not go up to them. But if they say, ‘Come on up,’ then we will go up, because this will be our sign that the LORD has delivered them into our hands.”",
+      "checked": true,
+      "who": "jonathan"
+    },
+    {
+      "id": "q6",
+      "from": [9, 13],
+      "to": [9, 41],
+      "text": "‘Wait until we come to you,’",
+      "checked": true,
+      "within": "q5",
+      "who": "jonathan"
+    },
+    {
+      "id": "q7",
+      "from": [10, 17],
+      "to": [10, 30],
+      "text": "‘Come on up,’",
+      "checked": true,
+      "within": "q5",
+      "who": "jonathan"
+    },
+    {
+      "id": "q8",
+      "from": [11, 87],
+      "to": [11, 161],
+      "text": "“Look, the Hebrews are coming out of the holes in which they were hiding!”",
+      "checked": true,
+      "who": "philistia",
+      "label": "the Philistines"
+    },
+    {
+      "id": "q9",
+      "from": [12, 71],
+      "to": [12, 116],
+      "text": "“Come on up, and we will teach you a lesson!”",
+      "checked": true,
+      "label": "the men of the outpost"
+    },
+    {
+      "id": "q10",
+      "from": [12, 117],
+      "to": [12, 129],
+      "text": "“Follow me,”",
+      "checked": true,
+      "who": "jonathan"
+    },
+    {
+      "id": "q11",
+      "from": [12, 162],
+      "to": [12, 220],
+      "text": "“for the LORD has delivered them into the hand of Israel.”",
+      "checked": true,
+      "who": "jonathan"
+    },
+    {
+      "id": "q12",
+      "from": [17, 43],
+      "to": [17, 83],
+      "text": "“Call the roll and see who has left us.”",
+      "checked": true,
+      "who": "saul"
+    },
+    {
+      "id": "q13",
+      "from": [18, 26],
+      "to": [18, 49],
+      "text": "“Bring the ark of God.”",
+      "checked": true,
+      "who": "saul"
+    },
+    {
+      "id": "q14",
+      "from": [19, 126],
+      "to": [19, 147],
+      "text": "“Withdraw your hand.”",
+      "checked": true,
+      "who": "saul"
+    },
+    {
+      "id": "q15",
+      "from": [24, 103],
+      "to": [24, 201],
+      "text": "“Cursed is the man who eats any food before evening, before I have taken vengeance on my enemies.”",
+      "checked": true,
+      "who": "saul"
+    },
+    {
+      "id": "q16",
+      "from": [28, 35],
+      "to": [28, 168],
+      "text": "“Your father bound the troops with a solemn oath, saying, ‘Cursed is the man who eats food today.’ That is why the people are faint.”",
+      "checked": true,
+      "label": "one of the soldiers"
+    },
+    {
+      "id": "q17",
+      "from": [28, 93],
+      "to": [28, 133],
+      "text": "‘Cursed is the man who eats food today.’",
+      "checked": true,
+      "within": "q16",
+      "who": "saul"
+    },
+    {
+      "id": "q18",
+      "from": [29, 0],
+      "to": [29, 44],
+      "text": "“My father has brought trouble to the land,”",
+      "checked": true,
+      "who": "jonathan"
+    },
+    {
+      "id": "q19",
+      "from": [29, 63],
+      "to": [30, 186],
+      "text": "“Just look at how my eyes have brightened because I tasted a little of this honey. How much better it would have been if the troops had eaten freely today from the plunder they took from their enemies! Would not the slaughter of the Philistines have been much greater?”",
+      "checked": true,
+      "who": "jonathan"
+    },
+    {
+      "id": "q20",
+      "from": [33, 31],
+      "to": [33, 121],
+      "text": "“Look, the troops are sinning against the LORD by eating meat with the blood still in it.”",
+      "checked": true,
+      "label": "some of the troops"
+    },
+    {
+      "id": "q21",
+      "from": [33, 122],
+      "to": [33, 146],
+      "text": "“You have broken faith,”",
+      "checked": true,
+      "who": "saul"
+    },
+    {
+      "id": "q22",
+      "from": [33, 158],
+      "to": [33, 197],
+      "text": "“Roll a large stone over here at once.”",
+      "checked": true,
+      "who": "saul"
+    },
+    {
+      "id": "q23",
+      "from": [34, 14],
+      "to": [34, 211],
+      "text": "“Go among the troops and tell them, ‘Each man must bring me his ox or his sheep, slaughter them in this place, and then eat. Do not sin against the LORD by eating meat with the blood still in it.’”",
+      "checked": true,
+      "who": "saul"
+    },
+    {
+      "id": "q24",
+      "from": [34, 50],
+      "to": [34, 210],
+      "text": "‘Each man must bring me his ox or his sheep, slaughter them in this place, and then eat. Do not sin against the LORD by eating meat with the blood still in it.’",
+      "checked": true,
+      "within": "q23",
+      "who": "saul"
+    },
+    {
+      "id": "q25",
+      "from": [36, 15],
+      "to": [36, 113],
+      "text": "“Let us go down after the Philistines by night and plunder them until dawn, leaving no man alive!”",
+      "checked": true,
+      "who": "saul"
+    },
+    {
+      "id": "q26",
+      "from": [36, 114],
+      "to": [36, 142],
+      "text": "“Do what seems good to you,”",
+      "checked": true,
+      "who": "israel",
+      "label": "the troops"
+    },
+    {
+      "id": "q27",
+      "from": [36, 184],
+      "to": [36, 211],
+      "text": "“We must consult God here.”",
+      "checked": true,
+      "label": "the priest"
+    },
+    {
+      "id": "q28",
+      "from": [37, 25],
+      "to": [37, 109],
+      "text": "“Shall I go down after the Philistines? Will You give them into the hand of Israel?”",
+      "checked": true,
+      "who": "saul"
+    },
+    {
+      "id": "q29",
+      "from": [38, 21],
+      "to": [39, 90],
+      "text": "“Come here, all you leaders of the troops, and let us investigate how this sin has occurred today. As surely as the LORD who saves Israel lives, even if it is my son Jonathan, he must die!”",
+      "checked": true,
+      "who": "saul"
+    },
+    {
+      "id": "q30",
+      "from": [40, 30],
+      "to": [40, 110],
+      "text": "“You stand on one side, and I and my son Jonathan will stand on the other side.”",
+      "checked": true,
+      "who": "saul"
+    },
+    {
+      "id": "q31",
+      "from": [40, 111],
+      "to": [40, 139],
+      "text": "“Do what seems good to you,”",
+      "checked": true,
+      "who": "israel",
+      "label": "the troops"
+    },
+    {
+      "id": "q32",
+      "from": [41, 45],
+      "to": [41, 224],
+      "text": "“Why have You not answered Your servant this day? If the fault is with me or my son Jonathan, respond with Urim, but if the fault is with the men of Israel, respond with Thummim.”",
+      "checked": true,
+      "who": "saul"
+    },
+    {
+      "id": "q33",
+      "from": [42, 16],
+      "to": [42, 62],
+      "text": "“Cast the lot between me and my son Jonathan.”",
+      "checked": true,
+      "who": "saul"
+    },
+    {
+      "id": "q34",
+      "from": [43, 0],
+      "to": [43, 29],
+      "text": "“Tell me what you have done,”",
+      "checked": true,
+      "who": "saul"
+    },
+    {
+      "id": "q35",
+      "from": [43, 72],
+      "to": [43, 169],
+      "text": "“I only tasted a little honey with the end of the staff that was in my hand. And now I must die?”",
+      "checked": true,
+      "who": "jonathan"
+    },
+    {
+      "id": "q36",
+      "from": [44, 19],
+      "to": [44, 98],
+      "text": "“May God punish me, and ever so severely, if you, Jonathan, do not surely die!”",
+      "checked": true,
+      "who": "saul"
+    },
+    {
+      "id": "q37",
+      "from": [45, 29],
+      "to": [45, 241],
+      "text": "“Must Jonathan die—he who accomplished such a great deliverance for Israel? Never! As surely as the LORD lives, not a hair of his head will fall to the ground, for with God’s help he has accomplished this today.”",
+      "checked": true,
+      "who": "israel",
+      "label": "the troops"
+    }
+  ]
+}

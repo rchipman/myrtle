@@ -1,0 +1,39 @@
+{
+  "kind": "place",
+  "id": "beth-shean",
+  "name": "Beth-shan",
+  "say": {
+    "respell": "beth-SHAN"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "בֵּית שְׁאָן",
+    "translit": "Bet Sheʾan"
+  },
+  "aliases": ["Beth-shean"],
+  "placeholder": "place-israel",
+  "summary": "A city where the Jezreel Valley meets the Jordan Valley. The Philistines hung Saul's body on its wall.",
+  "claims": [
+    {
+      "text": "The Philistines fastened Saul's body to the wall of Beth-shan.",
+      "certainty": "scripture",
+      "refs": ["1Sam 31:10"]
+    },
+    {
+      "text": "It had been a major Egyptian center in the Late Bronze Age. It probably came under Philistine control in Saul's time.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-beit-shean"]
+    }
+  ],
+  "tags": {
+    "passages": ["Josh 17:11", "1Sam 31:10-12"],
+    "people": ["saul"]
+  },
+  "location": {
+    "lat": 32.503611,
+    "lon": 35.503056,
+    "confidence": "likely",
+    "sources": ["openbible-geocoding"]
+  },
+  "status": "draft"
+}

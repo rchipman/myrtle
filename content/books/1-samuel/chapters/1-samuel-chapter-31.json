@@ -1,0 +1,42 @@
+{
+  "id": "1-samuel-chapter-31",
+  "book": "1-samuel",
+  "chapter": 31,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Which of Saul's sons were killed on Mount Gilboa?",
+      "choices": [
+        "Jonathan and Ish-bosheth",
+        "Eliab and Shammah",
+        "Jonathan, Abinadab and Malchishua",
+        "Hophni and Phinehas"
+      ],
+      "answer": 2,
+      "explanation": "They killed Saul's sons Jonathan, Abinadab, and Malchishua.",
+      "ref": "1Sam 31:2"
+    },
+    {
+      "id": "q2",
+      "prompt": "Where did the Philistines put Saul's armor?",
+      "choices": [
+        "In Goliath's house",
+        "At Gath",
+        "In the sea",
+        "In the temple of the Ashtoreths"
+      ],
+      "answer": 3,
+      "explanation": "They put his armor in the temple of the Ashtoreths.",
+      "ref": "1Sam 31:10"
+    },
+    {
+      "id": "q3",
+      "prompt": "How long did the men of Jabesh fast?",
+      "choices": ["Seven days", "Three days", "Forty days", "One day"],
+      "answer": 0,
+      "explanation": "They buried them under the tamarisk tree in Jabesh, and they fasted seven days.",
+      "ref": "1Sam 31:13"
+    }
+  ],
+  "status": "draft"
+}

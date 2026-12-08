@@ -1,0 +1,59 @@
+{
+  "id": "ebenezer-quiz",
+  "idea": "ebenezer",
+  "book": "1-samuel",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What happened to the statue of Dagon?",
+      "choices": [
+        "It fell face down before the ark",
+        "It was carried to Shiloh",
+        "It was covered in gold",
+        "It began to speak"
+      ],
+      "answer": 0,
+      "explanation": "There was Dagon, fallen on his face before the ark of the LORD.",
+      "ref": "1Sam 5:3",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "How did the Philistines send the ark back?",
+      "choices": [
+        "On a ship",
+        "On a new cart pulled by two cows",
+        "Carried by priests",
+        "On a camel"
+      ],
+      "answer": 1,
+      "explanation": "They took two milk cows, hitched them to the cart and put the ark of the LORD on it.",
+      "ref": "1Sam 6:10-11",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "Where did the ark stay for twenty years?",
+      "choices": ["Gath", "Bethlehem", "Kiriath-jearim", "Hebron"],
+      "answer": 2,
+      "explanation": "The ark remained at Kiriath-jearim a long time, twenty years in all.",
+      "ref": "1Sam 7:2",
+      "page": 2
+    },
+    {
+      "id": "q4",
+      "prompt": "What does Ebenezer mean?",
+      "choices": [
+        "House of bread",
+        "Hill of God",
+        "Place of tears",
+        "Stone of help"
+      ],
+      "answer": 3,
+      "explanation": "He named it Ebenezer, saying, Thus far the LORD has helped us.",
+      "ref": "1Sam 7:12",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

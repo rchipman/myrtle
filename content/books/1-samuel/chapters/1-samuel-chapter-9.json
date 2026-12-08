@@ -1,0 +1,37 @@
+{
+  "id": "1-samuel-chapter-9",
+  "book": "1-samuel",
+  "chapter": 9,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What was the prophet formerly called?",
+      "choices": ["The seer", "The judge", "The elder", "The watchman"],
+      "answer": 0,
+      "explanation": "The prophet of today was formerly called the seer.",
+      "ref": "1Sam 9:9"
+    },
+    {
+      "id": "q2",
+      "prompt": "How much silver did Saul's servant offer the seer?",
+      "choices": [
+        "Ten shekels",
+        "A quarter shekel",
+        "A talent",
+        "Thirty pieces"
+      ],
+      "answer": 1,
+      "explanation": "I have here in my hand a quarter shekel of silver.",
+      "ref": "1Sam 9:8"
+    },
+    {
+      "id": "q3",
+      "prompt": "What did the cook set before Saul at the feast?",
+      "choices": ["The head", "The fat", "The leg", "Bread only"],
+      "answer": 2,
+      "explanation": "So the cook picked up the leg and what was attached to it and set it before Saul.",
+      "ref": "1Sam 9:24"
+    }
+  ],
+  "status": "draft"
+}

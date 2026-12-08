@@ -1,0 +1,61 @@
+{
+  "kind": "person",
+  "id": "goliath",
+  "name": "Goliath",
+  "say": {
+    "respell": "guh-LYE-uth"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "גׇּלְיַת",
+    "translit": "Golyat"
+  },
+  "aliases": [],
+  "placeholder": "man",
+  "summary": "The Philistine champion from Gath who challenged Israel's army in the Valley of Elah. The young David killed him with a sling and a stone.",
+  "claims": [
+    {
+      "text": "Goliath of Gath came out from the Philistine camp as their champion.",
+      "certainty": "scripture",
+      "refs": ["1Sam 17:4"]
+    },
+    {
+      "text": "He defied the armies of Israel for forty days.",
+      "certainty": "scripture",
+      "refs": ["1Sam 17:10", "1Sam 17:16"]
+    },
+    {
+      "text": "David struck him in the forehead with a stone from his sling.",
+      "certainty": "scripture",
+      "refs": ["1Sam 17:49"]
+    },
+    {
+      "text": "Another verse says Elhanan of Bethlehem killed Goliath the Gittite.",
+      "certainty": "scripture",
+      "refs": ["2Sam 21:19"]
+    },
+    {
+      "text": "The Hebrew text makes him six cubits and a span tall, about 9 feet 9 inches. The Dead Sea Scrolls, the Septuagint and Josephus give four cubits and a span, about 6 feet 9 inches.",
+      "certainty": "debated",
+      "sources": ["wikipedia-goliath"],
+      "positions": [
+        {
+          "label": "Smaller number first",
+          "text": "Many scholars think the smaller height is older, and the larger number grew as the text was copied.",
+          "sources": ["wikipedia-goliath"]
+        },
+        {
+          "label": "Larger number first",
+          "text": "A few have suggested the reverse: the larger number came first and was later reduced.",
+          "sources": ["wikipedia-goliath"]
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "passages": ["1Sam 17", "1Sam 21:9", "2Sam 21:19"],
+    "people": ["david", "saul"],
+    "places": ["gath", "elah-valley"]
+  },
+  "status": "draft"
+}

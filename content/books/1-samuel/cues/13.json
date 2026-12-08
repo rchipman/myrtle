@@ -1,0 +1,60 @@
+{
+  "cues": [
+    {
+      "at": "1-7",
+      "to": "name:philistia"
+    },
+    {
+      "at": "8-15",
+      "to": "thing",
+      "title": "Saul does not wait",
+      "text": "Saul offers the burnt offering himself instead of waiting for Samuel, and Samuel tells him his kingdom will not last."
+    },
+    {
+      "at": "19-22",
+      "to": "word:pim"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-7",
+      "title": "War with the Philistines",
+      "place": "michmash",
+      "cast": ["saul", "jonathan"],
+      "notes": [
+        {
+          "at": "1",
+          "text": "The Hebrew numbers for Saul's age and years as king are damaged or missing. The BSB fills the gap one way, and other translations fill it differently."
+        },
+        {
+          "at": "6",
+          "text": "Caves, cliffs and cisterns are all over the hill country, good places to hide."
+        }
+      ]
+    },
+    {
+      "at": "8-15",
+      "title": "Seven days at Gilgal",
+      "place": "gilgal",
+      "cast": ["saul", "samuel"],
+      "notes": [
+        {
+          "at": "14",
+          "text": "Paul quotes this line about a man after God's own heart when he speaks of David (Acts 13:22)."
+        }
+      ]
+    },
+    {
+      "at": "16-23",
+      "title": "No blacksmith in Israel",
+      "place": "michmash",
+      "cast": ["saul", "jonathan"],
+      "notes": [
+        {
+          "at": "19",
+          "text": "Keeping blacksmiths away kept swords and spears away. Only Saul and Jonathan had them (13:22)."
+        }
+      ]
+    }
+  ]
+}

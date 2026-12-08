@@ -1,0 +1,54 @@
+{
+  "id": "bread-of-the-presence-quiz",
+  "idea": "bread-of-the-presence",
+  "book": "1-samuel",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What bread did Ahimelech give David?",
+      "choices": [
+        "The Bread of the Presence",
+        "Barley loaves",
+        "Manna",
+        "Bread from Bethlehem"
+      ],
+      "answer": 0,
+      "explanation": "The priest gave him the consecrated bread, since there was no bread there but the Bread of the Presence.",
+      "ref": "1Sam 21:6",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "Whose sword did David take at Nob?",
+      "choices": ["Saul's", "Goliath's", "Jonathan's", "Samuel's"],
+      "answer": 1,
+      "explanation": "The sword of Goliath the Philistine, whom you killed in the Valley of Elah, is here.",
+      "ref": "1Sam 21:9",
+      "page": 1
+    },
+    {
+      "id": "q3",
+      "prompt": "How did David escape from Achish of Gath?",
+      "choices": [
+        "He hid in a basket",
+        "He paid a bribe",
+        "He pretended to be mad",
+        "He climbed the wall"
+      ],
+      "answer": 2,
+      "explanation": "He changed his behavior before them and feigned madness in their hands.",
+      "ref": "1Sam 21:13",
+      "page": 2
+    },
+    {
+      "id": "q4",
+      "prompt": "Which priest's son escaped the massacre at Nob?",
+      "choices": ["Hophni", "Ichabod", "Zadok", "Abiathar"],
+      "answer": 3,
+      "explanation": "One of the sons of Ahimelech son of Ahitub escaped. His name was Abiathar, and he fled to David.",
+      "ref": "1Sam 22:20",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,37 @@
+{
+  "id": "1-samuel-chapter-14",
+  "book": "1-samuel",
+  "chapter": 14,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What were the names of the two cliffs at the pass?",
+      "choices": [
+        "Gerizim and Ebal",
+        "Tabor and Hermon",
+        "Zion and Moriah",
+        "Bozez and Seneh"
+      ],
+      "answer": 3,
+      "explanation": "One was named Bozez and the other Seneh.",
+      "ref": "1Sam 14:4"
+    },
+    {
+      "id": "q2",
+      "prompt": "What sign did Jonathan look for from the Philistines?",
+      "choices": ["Come on up", "Silence", "A trumpet blast", "A fire"],
+      "answer": 0,
+      "explanation": "But if they say, Come on up, then we will go up, because this will be our sign.",
+      "ref": "1Sam 14:10"
+    },
+    {
+      "id": "q3",
+      "prompt": "Who was the commander of Saul's army?",
+      "choices": ["Joab", "Abner", "Doeg", "Abishai"],
+      "answer": 1,
+      "explanation": "The commander of his army was Abner son of Ner, the uncle of Saul.",
+      "ref": "1Sam 14:50"
+    }
+  ],
+  "status": "draft"
+}

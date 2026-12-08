@@ -1,0 +1,39 @@
+{
+  "kind": "person",
+  "id": "agag",
+  "name": "Agag",
+  "say": {
+    "respell": "AY-gag"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "אֲגָג",
+    "translit": "ʾAgag"
+  },
+  "aliases": [],
+  "placeholder": "man",
+  "summary": "The king of the Amalekites whom Saul spared against the LORD's command. Samuel put him to death at Gilgal.",
+  "claims": [
+    {
+      "text": "Saul took Agag alive and spared him with the best of the flocks.",
+      "certainty": "scripture",
+      "refs": ["1Sam 15:8-9"]
+    },
+    {
+      "text": "Samuel put Agag to death before the LORD at Gilgal.",
+      "certainty": "scripture",
+      "refs": ["1Sam 15:32-33"]
+    },
+    {
+      "text": "Agag may have been a title for the kings of Amalek, as Pharaoh was for Egypt. Haman in Esther is called an Agagite.",
+      "certainty": "speculative",
+      "sources": ["wikipedia-agag", "wikipedia-amalek"]
+    }
+  ],
+  "tags": {
+    "passages": ["1Sam 15"],
+    "people": ["saul", "samuel"],
+    "places": ["gilgal"]
+  },
+  "status": "draft"
+}

@@ -1,0 +1,44 @@
+{
+  "kind": "person",
+  "id": "ahimelech",
+  "name": "Ahimelech",
+  "say": {
+    "respell": "uh-HIM-uh-lek"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "אֲחִימֶלֶךְ",
+    "translit": "ʾAḥimelekh"
+  },
+  "aliases": [],
+  "placeholder": "man",
+  "summary": "The chief priest at Nob who gave David holy bread and Goliath's sword. Saul had him and the priests of Nob killed.",
+  "claims": [
+    {
+      "text": "Ahimelech gave David the consecrated bread and the sword of Goliath.",
+      "certainty": "scripture",
+      "refs": ["1Sam 21:1-9"]
+    },
+    {
+      "text": "Doeg reported it, and Saul ordered the priests killed.",
+      "certainty": "scripture",
+      "refs": ["1Sam 22:9-18"]
+    },
+    {
+      "text": "Jesus pointed to the story when his disciples picked grain on the Sabbath.",
+      "certainty": "scripture",
+      "refs": ["Mark 2:25-26"]
+    },
+    {
+      "text": "He came from the family of Eli. In Mark the high priest is named as Abiathar, his son.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-ahimelech"]
+    }
+  ],
+  "tags": {
+    "passages": ["1Sam 21:1-9", "1Sam 22:9-20"],
+    "people": ["david", "saul", "doeg", "abiathar"],
+    "places": ["nob"]
+  },
+  "status": "draft"
+}

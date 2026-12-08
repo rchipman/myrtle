@@ -1,0 +1,102 @@
+{
+  "cues": [
+    {
+      "at": "1-11",
+      "to": "name:goliath"
+    },
+    {
+      "at": "12-30",
+      "to": "name:david"
+    },
+    {
+      "at": "31-40",
+      "to": "word:sling"
+    },
+    {
+      "at": "41-54",
+      "to": "idea:david-and-goliath"
+    },
+    {
+      "at": "55-58",
+      "to": "name:abner"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-11",
+      "title": "The champion",
+      "place": "elah-valley",
+      "cast": ["goliath", "saul"],
+      "notes": [
+        {
+          "at": "4",
+          "text": "The Dead Sea Scrolls and the Greek Bible make him four cubits and a span, about 6 feet 9 inches. The standard Hebrew text says six."
+        },
+        {
+          "at": "8",
+          "text": "Settling a war by single combat between champions is found in Homer's Iliad too."
+        }
+      ]
+    },
+    {
+      "at": "12-30",
+      "title": "Cheese for the commander",
+      "place": "elah-valley",
+      "cast": ["jesse", "david", "eliab"],
+      "notes": [
+        {
+          "at": "18",
+          "text": "Ten cheeses for the commander was a gift to make sure the brothers were treated well."
+        },
+        {
+          "at": "28",
+          "text": "Eliab's anger sounds like Joseph's brothers. The youngest brother is mocked before he is proved right."
+        }
+      ]
+    },
+    {
+      "at": "31-40",
+      "title": "Saul's armor",
+      "place": "elah-valley",
+      "cast": ["david", "saul"],
+      "notes": [
+        {
+          "at": "34",
+          "text": "Lions and bears both lived in Israel in Bible times."
+        },
+        {
+          "at": "39",
+          "text": "David has never tried armor. He goes with what he knows: a staff, a sling and stones."
+        }
+      ]
+    },
+    {
+      "at": "41-54",
+      "title": "The battle is the LORD's",
+      "place": "elah-valley",
+      "cast": ["david", "goliath"],
+      "notes": [
+        {
+          "at": "43",
+          "text": "Coming at him with sticks is how one would chase off a dog. Goliath feels insulted."
+        },
+        {
+          "at": "52",
+          "text": "Shaaraim may be Khirbet Qeiyafa, a fortress dug on the hill above the valley."
+        }
+      ]
+    },
+    {
+      "at": "55-58",
+      "title": "Whose son is he?",
+      "place": "elah-valley",
+      "cast": ["saul", "abner", "david"],
+      "notes": [
+        {
+          "at": "55",
+          "text": "Saul asks a question his own court should know the answer to. The main old Greek text leaves out these verses, along with others in chapters 17 and 18."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "id": "1-samuel-chapter-6",
+  "book": "1-samuel",
+  "chapter": 6,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "How long was the ark in Philistine country?",
+      "choices": ["Seven days", "Seven years", "Forty days", "Seven months"],
+      "answer": 3,
+      "explanation": "The ark of the LORD had been in the land of the Philistines for seven months.",
+      "ref": "1Sam 6:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "What gold objects did the Philistines send back with the ark?",
+      "choices": [
+        "Five gold tumors and five gold rats",
+        "A golden calf",
+        "Twelve gold rings",
+        "A gold crown"
+      ],
+      "answer": 0,
+      "explanation": "Five gold tumors and five gold rats, according to the number of the lords of the Philistines.",
+      "ref": "1Sam 6:4"
+    },
+    {
+      "id": "q3",
+      "prompt": "Where did the cows stop?",
+      "choices": [
+        "At the gate of Shiloh",
+        "At a large rock in the field of Joshua of Beth-shemesh",
+        "At the Jordan",
+        "At Gath"
+      ],
+      "answer": 1,
+      "explanation": "The cart came to the field of Joshua of Beth-shemesh and stopped there near a large rock.",
+      "ref": "1Sam 6:14"
+    }
+  ],
+  "status": "draft"
+}

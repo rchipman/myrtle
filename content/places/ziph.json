@@ -1,0 +1,49 @@
+{
+  "kind": "place",
+  "id": "ziph",
+  "name": "Ziph",
+  "say": {
+    "respell": "ZIF"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "זִיף",
+    "translit": "Zif"
+  },
+  "aliases": [],
+  "placeholder": "place-israel",
+  "summary": "A town in the dry hills south of Hebron. David hid in the wilderness nearby, and twice the people of Ziph told Saul where he was.",
+  "claims": [
+    {
+      "text": "Ziph was one of the towns in the hill country of Judah.",
+      "certainty": "scripture",
+      "refs": ["Josh 15:55"]
+    },
+    {
+      "text": "David stayed in the strongholds of the Wilderness of Ziph while Saul searched for him.",
+      "certainty": "scripture",
+      "refs": ["1Sam 23:14"]
+    },
+    {
+      "text": "The Ziphites went to Saul at Gibeah to tell him where David was hiding.",
+      "certainty": "scripture",
+      "refs": ["1Sam 23:19", "1Sam 26:1"]
+    },
+    {
+      "text": "In the Wilderness of Ziph, David took the spear and water jug from beside the sleeping Saul.",
+      "certainty": "scripture",
+      "refs": ["1Sam 26:2", "1Sam 26:12"]
+    }
+  ],
+  "tags": {
+    "passages": ["1Sam 23:14-24", "1Sam 26:1-25"],
+    "people": ["david", "saul"]
+  },
+  "location": {
+    "lat": 31.47475,
+    "lon": 35.13514,
+    "confidence": "certain",
+    "sources": ["openbible-geocoding"]
+  },
+  "status": "draft"
+}

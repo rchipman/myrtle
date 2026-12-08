@@ -1,0 +1,142 @@
+{
+  "id": "1-samuel",
+  "osis": "1Sam",
+  "title": "1 Samuel",
+  "genre": "history",
+  "bigIdea": "Hannah's son Samuel leads Israel when the people ask for a king. God gives them Saul, then rejects him and chooses the shepherd boy David, who waits years on the run before the crown is his.",
+  "context": {
+    "author": {
+      "text": "Who wrote the books of Samuel is not known.",
+      "certainty": "debated",
+      "sources": ["wikipedia-books-of-samuel"],
+      "positions": [
+        {
+          "label": "Samuel, Gad and Nathan",
+          "text": "The Babylonian Talmud says Samuel wrote the book up to 1 Samuel 25, where his death is told, and that the prophets Gad and Nathan wrote the rest.",
+          "sources": ["wikipedia-books-of-samuel", "talmud-bava-batra-14b-15a"]
+        },
+        {
+          "label": "Later historians",
+          "text": "Most modern scholars see it as part of a longer history (Joshua to Kings) put together from older sources around 630 to 540 BC.",
+          "sources": ["wikipedia-books-of-samuel"]
+        }
+      ]
+    },
+    "setting": {
+      "text": "1 Samuel begins at the sanctuary of Shiloh in the last days of the judges. It follows Samuel, Israel's first king Saul, and young David, and ends with Saul's death in battle on Mount Gilboa.",
+      "certainty": "scripture",
+      "refs": ["1Sam 1:3", "1Sam 8:5", "1Sam 16:13", "1Sam 31:6"]
+    },
+    "date": {
+      "text": "Its story is set in about the late 11th century BC. When it was written is debated, and some scholars find signs of several older sources inside it, some for having a king and some against.",
+      "certainty": "debated",
+      "sources": ["wikipedia-books-of-samuel"],
+      "positions": [
+        {
+          "label": "A late compilation",
+          "text": "Many scholars date the larger history it belongs to between about 630 and 540 BC. Donald Redford argued it has too many details from later times to have been put together in the 11th century BC.",
+          "sources": ["wikipedia-books-of-samuel"]
+        },
+        {
+          "label": "Early sources",
+          "text": "Scholars such as David Tsumura and John Walton argue that its sources are early, and Walton saw no persuasive reason to date them later than the early 10th century BC.",
+          "sources": ["wikipedia-books-of-samuel"]
+        }
+      ]
+    },
+    "manuscripts": {
+      "text": "Large parts of 1 Samuel survive in the Samuel scrolls from Cave 4 at Qumran, copied in the 2nd and 1st centuries BC. Their text is often closer to the first Greek translation than to the Hebrew text Jews use today. The oldest complete Hebrew copy is in the Aleppo Codex, from the 10th century AD.",
+      "certainty": "consensus",
+      "sources": [
+        "wikipedia-books-of-samuel",
+        "wikipedia-dead-sea-scrolls",
+        "wikipedia-aleppo-codex"
+      ]
+    }
+  },
+  "storyPlace": "kingdom",
+  "readingMinutes": 115,
+  "arcs": [
+    {
+      "id": "samuel",
+      "title": "Samuel",
+      "range": "1Sam 1-7",
+      "summary": "Hannah's prayer is answered with a son. Samuel hears God's call at Shiloh, the ark is lost and returned, and Samuel leads Israel.",
+      "era": "conquest-judges"
+    },
+    {
+      "id": "a-king",
+      "title": "A king like the nations",
+      "range": "1Sam 8-15",
+      "summary": "The people ask for a king, and Saul is chosen. He wins battles but disobeys, and God rejects him as king.",
+      "era": "kingdom"
+    },
+    {
+      "id": "david-and-saul",
+      "title": "David and Saul",
+      "range": "1Sam 16-20",
+      "summary": "Samuel anoints the shepherd David. David kills Goliath, wins Jonathan's friendship and Saul's jealousy, and must flee.",
+      "era": "kingdom"
+    },
+    {
+      "id": "on-the-run",
+      "title": "On the run",
+      "range": "1Sam 21-27",
+      "summary": "David hides in caves and deserts with a band of outlaws. Twice he could kill Saul, and twice he spares him.",
+      "era": "kingdom"
+    },
+    {
+      "id": "gilboa",
+      "title": "The end of Saul",
+      "range": "1Sam 28-31",
+      "summary": "Saul seeks out a medium the night before battle. He and his sons die on Mount Gilboa, and the way opens for David to be king.",
+      "era": "kingdom"
+    }
+  ],
+  "tags": {
+    "passages": ["1Sam 1-31"],
+    "people": [
+      "samuel",
+      "hannah",
+      "eli",
+      "saul",
+      "jonathan",
+      "david",
+      "jesse",
+      "goliath",
+      "michal",
+      "abner",
+      "achish",
+      "abigail",
+      "nabal",
+      "agag",
+      "ahimelech",
+      "abiathar"
+    ],
+    "places": [
+      "shiloh",
+      "ramah",
+      "mizpah",
+      "gibeah",
+      "gilgal",
+      "bethlehem",
+      "elah-valley",
+      "gath",
+      "nob",
+      "adullam",
+      "engedi",
+      "ziklag",
+      "en-dor",
+      "mount-gilboa"
+    ],
+    "themes": [
+      "faith",
+      "messiah",
+      "loyalty",
+      "providence",
+      "sin",
+      "kingdom-of-god"
+    ]
+  },
+  "status": "draft"
+}

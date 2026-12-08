@@ -1,0 +1,49 @@
+{
+  "kind": "person",
+  "id": "hannah",
+  "name": "Hannah",
+  "say": {
+    "respell": "HAN-uh"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "חַנָּה",
+    "translit": "Ḥannah"
+  },
+  "aliases": [],
+  "placeholder": "woman",
+  "summary": "Elkanah's wife, who had no children and prayed at Shiloh for a son. She gave her son Samuel to serve the LORD and sang a song of praise.",
+  "claims": [
+    {
+      "text": "Hannah had no children, and her rival Peninnah taunted her.",
+      "certainty": "scripture",
+      "refs": ["1Sam 1:2-6"]
+    },
+    {
+      "text": "She vowed that if the LORD gave her a son, she would give him to the LORD.",
+      "certainty": "scripture",
+      "refs": ["1Sam 1:11"]
+    },
+    {
+      "text": "Eli thought she was drunk, then blessed her.",
+      "certainty": "scripture",
+      "refs": ["1Sam 1:13-17"]
+    },
+    {
+      "text": "After Samuel, she had three more sons and two daughters.",
+      "certainty": "scripture",
+      "refs": ["1Sam 2:21"]
+    },
+    {
+      "text": "Her song in 1 Samuel 2 is close to the song of Mary in Luke 1, the Magnificat.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-song-of-hannah"]
+    }
+  ],
+  "tags": {
+    "passages": ["1Sam 1:1-2:21"],
+    "people": ["elkanah", "samuel", "eli"],
+    "places": ["shiloh", "ramah"]
+  },
+  "status": "draft"
+}

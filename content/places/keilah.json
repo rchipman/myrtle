@@ -1,0 +1,44 @@
+{
+  "kind": "place",
+  "id": "keilah",
+  "name": "Keilah",
+  "say": {
+    "respell": "kee-EYE-luh"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "קְעִילָה",
+    "translit": "Qeʿilah"
+  },
+  "aliases": [],
+  "placeholder": "place-israel",
+  "summary": "A walled town of Judah in the low hills. David saved it from the Philistines, but had to flee when its people were ready to hand him to Saul.",
+  "claims": [
+    {
+      "text": "Keilah was one of the towns of Judah.",
+      "certainty": "scripture",
+      "refs": ["Josh 15:44"]
+    },
+    {
+      "text": "David fought the Philistines and saved the people of Keilah.",
+      "certainty": "scripture",
+      "refs": ["1Sam 23:5"]
+    },
+    {
+      "text": "The LORD told David that the people of Keilah would hand him over to Saul, so he left.",
+      "certainty": "scripture",
+      "refs": ["1Sam 23:12-13"]
+    }
+  ],
+  "tags": {
+    "passages": ["1Sam 23:1-13"],
+    "people": ["david", "abiathar", "saul"]
+  },
+  "location": {
+    "lat": 31.6137,
+    "lon": 35.0036,
+    "confidence": "likely",
+    "sources": ["openbible-geocoding"]
+  },
+  "status": "draft"
+}

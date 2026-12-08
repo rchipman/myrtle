@@ -1,0 +1,58 @@
+{
+  "cues": [
+    {
+      "at": "1-10",
+      "to": "idea:speak-lord"
+    },
+    {
+      "at": "11-18",
+      "to": "name:eli"
+    },
+    {
+      "at": "19-21",
+      "to": "word:prophet"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-10",
+      "title": "A voice in the night",
+      "place": "shiloh",
+      "cast": ["samuel", "eli"],
+      "notes": [
+        {
+          "at": "3",
+          "text": "The lamp of God burned through the night until morning (Exodus 27:21), so this is the dark hour before dawn."
+        },
+        {
+          "at": "7",
+          "text": "Samuel served at the shrine, but God had not yet spoken to him directly."
+        }
+      ]
+    },
+    {
+      "at": "11-18",
+      "title": "Samuel tells Eli",
+      "place": "shiloh",
+      "cast": ["samuel", "eli"],
+      "notes": [
+        {
+          "at": "18",
+          "text": "Eli does not argue. He accepts the hard word as God's right to give."
+        }
+      ]
+    },
+    {
+      "at": "19-21",
+      "title": "A prophet for all Israel",
+      "place": "shiloh",
+      "cast": ["samuel"],
+      "notes": [
+        {
+          "at": "20",
+          "text": "From Dan to Beersheba means from the far north to the far south, the whole land."
+        }
+      ]
+    }
+  ]
+}

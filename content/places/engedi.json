@@ -1,0 +1,44 @@
+{
+  "kind": "place",
+  "id": "engedi",
+  "name": "Engedi",
+  "say": {
+    "respell": "en-GED-ee"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "עֵין גֶּדִי",
+    "translit": "ʿEin Gedi"
+  },
+  "aliases": ["En-gedi", "Ein Gedi"],
+  "placeholder": "place-israel",
+  "summary": "An oasis with springs by the Dead Sea. David spared Saul's life in a cave there.",
+  "claims": [
+    {
+      "text": "David lived in the strongholds of Engedi.",
+      "certainty": "scripture",
+      "refs": ["1Sam 23:29"]
+    },
+    {
+      "text": "In a cave there, David cut off the corner of Saul's robe.",
+      "certainty": "scripture",
+      "refs": ["1Sam 24:3-4"]
+    },
+    {
+      "text": "Its name means spring of the young goat. It is now a nature reserve and an archaeological park.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-ein-gedi-archaeological-site"]
+    }
+  ],
+  "tags": {
+    "passages": ["1Sam 23:29-24:22"],
+    "people": ["david", "saul"]
+  },
+  "location": {
+    "lat": 31.45,
+    "lon": 35.383333,
+    "confidence": "certain",
+    "sources": ["openbible-geocoding"]
+  },
+  "status": "draft"
+}

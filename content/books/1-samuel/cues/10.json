@@ -1,0 +1,68 @@
+{
+  "cues": [
+    {
+      "at": "1-8",
+      "to": "word:anoint"
+    },
+    {
+      "at": "9-16",
+      "to": "thing",
+      "title": "Is Saul also among the prophets?",
+      "text": "Saul joins a band of prophets and prophesies, and people who knew him are amazed. The question became a saying."
+    },
+    {
+      "at": "17-27",
+      "to": "event:saul-chosen-at-mizpah"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-8",
+      "title": "Three signs",
+      "place": "zelzah",
+      "cast": ["samuel", "saul"],
+      "notes": [
+        {
+          "at": "1",
+          "text": "Samuel calls him ruler, not yet king. The word means a leader chosen by God."
+        },
+        {
+          "at": "5",
+          "text": "Bands of prophets played music to prepare for prophecy. Elisha later asks for a harpist for the same reason (2 Kings 3:15)."
+        },
+        {
+          "at": "8",
+          "text": "This order to wait seven days at Gilgal comes back in chapter 13, when Saul does not wait."
+        }
+      ]
+    },
+    {
+      "at": "9-16",
+      "title": "A new heart",
+      "place": "gibeath-elohim",
+      "cast": ["saul"],
+      "notes": [
+        {
+          "at": "16",
+          "text": "Saul tells his uncle about the donkeys but keeps quiet about the kingdom."
+        }
+      ]
+    },
+    {
+      "at": "17-27",
+      "title": "Hidden in the baggage",
+      "place": "mizpah",
+      "cast": ["samuel", "saul"],
+      "notes": [
+        {
+          "at": "20",
+          "text": "Casting lots narrowed down tribe, then clan, then family, the same way Achan was found in Joshua 7."
+        },
+        {
+          "at": "27",
+          "text": "Some men bring no gift, a sign they will not honor him. Saul says nothing yet."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "kind": "person",
+  "id": "achish",
+  "name": "Achish",
+  "say": {
+    "respell": "AY-kish"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "אָכִישׁ",
+    "translit": "ʾAkhish"
+  },
+  "aliases": ["Abimelech"],
+  "placeholder": "man",
+  "summary": "The Philistine king of Gath. David twice fled to him from Saul, and Achish gave him the town of Ziklag.",
+  "claims": [
+    {
+      "text": "David fled to Achish king of Gath and pretended to be insane.",
+      "certainty": "scripture",
+      "refs": ["1Sam 21:10-15"]
+    },
+    {
+      "text": "Later Achish son of Maoch gave David Ziklag.",
+      "certainty": "scripture",
+      "refs": ["1Sam 27:2-6"]
+    },
+    {
+      "text": "Achish trusted David, but the Philistine commanders sent him away before Gilboa.",
+      "certainty": "scripture",
+      "refs": ["1Sam 29:6-11"]
+    },
+    {
+      "text": "The heading of Psalm 34 calls him Abimelech. The name Achish may be a Philistine royal name.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-achish", "wikipedia-psalm-34"]
+    }
+  ],
+  "tags": {
+    "passages": ["1Sam 21:10-15", "1Sam 27-29"],
+    "people": ["david"],
+    "places": ["gath", "ziklag"]
+  },
+  "status": "draft"
+}

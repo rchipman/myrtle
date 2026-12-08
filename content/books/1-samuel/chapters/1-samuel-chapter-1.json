@@ -1,0 +1,42 @@
+{
+  "id": "1-samuel-chapter-1",
+  "book": "1-samuel",
+  "chapter": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Which town in the hill country of Ephraim was Elkanah from?",
+      "choices": ["Ramathaim-zophim", "Bethlehem", "Gibeah", "Hebron"],
+      "answer": 0,
+      "explanation": "There was a man named Elkanah who was from Ramathaim-zophim in the hill country of Ephraim.",
+      "ref": "1Sam 1:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "What did Elkanah give Hannah at the yearly sacrifice?",
+      "choices": [
+        "A new robe",
+        "A double portion",
+        "A golden ring",
+        "Nothing at all"
+      ],
+      "answer": 1,
+      "explanation": "But to Hannah he would give a double portion, for he loved her.",
+      "ref": "1Sam 1:5"
+    },
+    {
+      "id": "q3",
+      "prompt": "What did Hannah bring along with the boy to Shiloh?",
+      "choices": [
+        "Two doves",
+        "A lamb and oil",
+        "A three-year-old bull, flour and wine",
+        "Gold and silver"
+      ],
+      "answer": 2,
+      "explanation": "Hannah took the boy with her, along with a three-year-old bull, an ephah of flour, and a skin of wine.",
+      "ref": "1Sam 1:24"
+    }
+  ],
+  "status": "draft"
+}

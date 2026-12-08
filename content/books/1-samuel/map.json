@@ -1,0 +1,297 @@
+{
+  "events": [
+    {
+      "id": "hannah-prays-at-shiloh",
+      "title": "Hannah prays at Shiloh",
+      "kind": "meeting",
+      "ref": "1Sam 1:9-18",
+      "text": "Hannah prays for a son at the house of the LORD, and Eli at first thinks she is drunk.",
+      "place": "shiloh",
+      "status": "draft"
+    },
+    {
+      "id": "samuel-called",
+      "title": "The LORD calls Samuel",
+      "kind": "meeting",
+      "ref": "1Sam 3:1-10",
+      "text": "The boy Samuel hears his name in the night and answers, Speak, for Your servant is listening.",
+      "place": "shiloh",
+      "status": "draft"
+    },
+    {
+      "id": "ark-captured",
+      "title": "The ark is captured",
+      "kind": "battle",
+      "ref": "1Sam 4:1-11",
+      "text": "The Philistines camped at Aphek beat Israel at Ebenezer, kill Hophni and Phinehas, and take the ark.",
+      "place": "ebenezer",
+      "status": "draft"
+    },
+    {
+      "id": "eli-dies",
+      "title": "Eli falls at the news",
+      "kind": "death",
+      "ref": "1Sam 4:12-18",
+      "text": "A runner reaches Shiloh with the news, and the old priest falls from his seat and dies.",
+      "place": "shiloh",
+      "status": "draft"
+    },
+    {
+      "id": "dagon-falls",
+      "title": "Dagon falls before the ark",
+      "kind": "other",
+      "ref": "1Sam 5:1-5",
+      "text": "The ark is set in the temple of Dagon at Ashdod, and twice the statue is found face down before it.",
+      "place": "ashdod",
+      "status": "draft"
+    },
+    {
+      "id": "ark-comes-home",
+      "title": "The cows bring the ark home",
+      "kind": "other",
+      "ref": "1Sam 6:10-16",
+      "text": "Two cows pull the ark on a new cart straight to Beth-shemesh, where people harvesting wheat rejoice.",
+      "place": "beth-shemesh",
+      "status": "draft"
+    },
+    {
+      "id": "ark-at-kiriath-jearim",
+      "title": "The ark rests at Kiriath-jearim",
+      "kind": "other",
+      "ref": "1Sam 7:1-2",
+      "text": "The ark stays in the house of Abinadab on the hill for twenty years.",
+      "place": "kiriath-jearim",
+      "status": "draft"
+    },
+    {
+      "id": "stone-of-help",
+      "title": "Samuel sets up Ebenezer",
+      "kind": "battle",
+      "ref": "1Sam 7:5-12",
+      "text": "Israel gathers at Mizpah, the LORD thunders against the Philistines, and Samuel sets up the stone of help.",
+      "place": "mizpah",
+      "status": "draft"
+    },
+    {
+      "id": "elders-ask-for-a-king",
+      "title": "The elders ask for a king",
+      "kind": "meeting",
+      "ref": "1Sam 8:4-22",
+      "text": "The elders come to Samuel at Ramah and ask for a king like all the other nations.",
+      "place": "ramah",
+      "status": "draft"
+    },
+    {
+      "id": "saul-anointed",
+      "title": "Samuel anoints Saul",
+      "kind": "meeting",
+      "ref": "1Sam 9:25-10:1",
+      "text": "Saul comes looking for lost donkeys, and Samuel pours oil on his head at the edge of town.",
+      "location": {
+        "name": "An unnamed town in Zuph, perhaps Ramah",
+        "lat": 31.85434,
+        "lon": 35.23161,
+        "confidence": "uncertain"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "saul-chosen-at-mizpah",
+      "title": "Saul chosen by lot",
+      "kind": "meeting",
+      "ref": "1Sam 10:17-24",
+      "text": "The lot falls on Saul at Mizpah, but he has hidden among the baggage.",
+      "place": "mizpah",
+      "status": "draft"
+    },
+    {
+      "id": "jabesh-rescued",
+      "title": "Saul rescues Jabesh-gilead",
+      "kind": "battle",
+      "ref": "1Sam 11:1-11",
+      "text": "Saul rallies the tribes and breaks the Ammonite siege of Jabesh in the morning watch.",
+      "place": "jabesh",
+      "status": "draft"
+    },
+    {
+      "id": "saul-made-king-at-gilgal",
+      "title": "Saul made king at Gilgal",
+      "kind": "meeting",
+      "ref": "1Sam 11:14-15",
+      "text": "All the people go to Gilgal and make Saul king before the LORD.",
+      "place": "gilgal",
+      "status": "draft"
+    },
+    {
+      "id": "jonathan-at-michmash",
+      "title": "Jonathan climbs to the outpost",
+      "kind": "battle",
+      "ref": "1Sam 14:1-23",
+      "text": "Jonathan and his armor-bearer climb the cliff to the Philistine outpost, and panic spreads through the camp.",
+      "place": "michmash",
+      "status": "draft"
+    },
+    {
+      "id": "samuel-and-agag",
+      "title": "Samuel rejects Saul at Gilgal",
+      "kind": "other",
+      "ref": "1Sam 15:12-35",
+      "text": "Saul spares King Agag and the best animals of Amalek, and Samuel tells him the LORD has rejected him as king.",
+      "place": "gilgal",
+      "status": "draft"
+    },
+    {
+      "id": "david-anointed",
+      "title": "Samuel anoints David",
+      "kind": "meeting",
+      "ref": "1Sam 16:1-13",
+      "text": "Samuel passes over seven of Jesse's sons and anoints the youngest, who was out with the sheep.",
+      "place": "bethlehem",
+      "status": "draft"
+    },
+    {
+      "id": "david-and-goliath",
+      "title": "David and Goliath",
+      "kind": "battle",
+      "ref": "1Sam 17:1-54",
+      "text": "In the Valley of Elah, the young David faces the Philistine champion with a sling and a stone.",
+      "place": "elah-valley",
+      "status": "draft"
+    },
+    {
+      "id": "michal-saves-david",
+      "title": "Michal lets David down from a window",
+      "kind": "other",
+      "ref": "1Sam 19:11-17",
+      "text": "Michal warns David, lowers him through a window, and puts an idol in his bed.",
+      "place": "gibeah",
+      "status": "draft"
+    },
+    {
+      "id": "bread-at-nob",
+      "title": "Holy bread at Nob",
+      "kind": "meeting",
+      "ref": "1Sam 21:1-9",
+      "text": "Ahimelech the priest gives David the Bread of the Presence and the sword of Goliath.",
+      "place": "nob",
+      "status": "draft"
+    },
+    {
+      "id": "david-at-gath",
+      "title": "David acts mad at Gath",
+      "kind": "other",
+      "ref": "1Sam 21:10-15",
+      "text": "Afraid of King Achish, David pretends to be insane and scratches on the doors of the gate.",
+      "place": "gath",
+      "status": "draft"
+    },
+    {
+      "id": "cave-of-adullam",
+      "title": "The cave of Adullam",
+      "kind": "meeting",
+      "ref": "1Sam 22:1-2",
+      "text": "David hides in a cave, and about four hundred men who were distressed, in debt or discontented gather to him.",
+      "place": "adullam",
+      "status": "draft"
+    },
+    {
+      "id": "priests-of-nob-killed",
+      "title": "Saul kills the priests of Nob",
+      "kind": "death",
+      "ref": "1Sam 22:9-19",
+      "text": "Doeg the Edomite carries out Saul's order and kills eighty-five priests.",
+      "place": "nob",
+      "status": "draft"
+    },
+    {
+      "id": "keilah-saved",
+      "title": "David saves Keilah",
+      "kind": "battle",
+      "ref": "1Sam 23:1-5",
+      "text": "David asks the LORD, attacks the Philistines and saves the town of Keilah.",
+      "place": "keilah",
+      "status": "draft"
+    },
+    {
+      "id": "saul-spared-at-engedi",
+      "title": "David spares Saul in a cave",
+      "kind": "meeting",
+      "ref": "1Sam 24:1-22",
+      "text": "David cuts off the corner of Saul's robe in a cave at Engedi but will not harm the LORD's anointed.",
+      "place": "engedi",
+      "status": "draft"
+    },
+    {
+      "id": "abigail-meets-david",
+      "title": "Abigail meets David",
+      "kind": "meeting",
+      "ref": "1Sam 25:18-35",
+      "text": "Abigail rides out with food and turns David back from taking revenge on her husband.",
+      "place": "carmel",
+      "status": "draft"
+    },
+    {
+      "id": "spear-and-jug",
+      "title": "David takes Saul's spear and jug",
+      "kind": "other",
+      "ref": "1Sam 26:1-12",
+      "text": "In the wilderness of Ziph, David creeps into the sleeping camp and takes the spear by Saul's head.",
+      "place": "ziph",
+      "status": "draft"
+    },
+    {
+      "id": "ziklag-given",
+      "title": "Achish gives David Ziklag",
+      "kind": "other",
+      "ref": "1Sam 27:5-7",
+      "text": "David lives among the Philistines, and Achish gives him the town of Ziklag.",
+      "place": "ziklag",
+      "status": "draft"
+    },
+    {
+      "id": "saul-at-endor",
+      "title": "Saul visits the medium of Endor",
+      "kind": "meeting",
+      "ref": "1Sam 28:7-25",
+      "text": "The night before the battle, Saul asks a medium to bring up Samuel.",
+      "place": "en-dor",
+      "status": "draft"
+    },
+    {
+      "id": "david-sent-back",
+      "title": "The Philistines send David back",
+      "kind": "other",
+      "ref": "1Sam 29:1-11",
+      "text": "At Aphek the Philistine commanders refuse to march with David, and Achish sends him home.",
+      "place": "aphek",
+      "status": "draft"
+    },
+    {
+      "id": "ziklag-raided",
+      "title": "David rescues the captives of Ziklag",
+      "kind": "battle",
+      "ref": "1Sam 30:1-20",
+      "text": "The Amalekites burn Ziklag and take its families, and David chases them down and brings everyone back.",
+      "place": "ziklag",
+      "status": "draft"
+    },
+    {
+      "id": "saul-dies-on-gilboa",
+      "title": "Saul dies on Mount Gilboa",
+      "kind": "death",
+      "ref": "1Sam 31:1-6",
+      "text": "The Philistines defeat Israel, kill Jonathan and two of his brothers, and Saul falls on his own sword.",
+      "place": "mount-gilboa",
+      "status": "draft"
+    },
+    {
+      "id": "jabesh-buries-saul",
+      "title": "The men of Jabesh bury Saul",
+      "kind": "other",
+      "ref": "1Sam 31:11-13",
+      "text": "The men of Jabesh walk all night, take the bodies from the wall of Beth-shan, and bury their bones under a tamarisk.",
+      "place": "jabesh",
+      "status": "draft"
+    }
+  ]
+}

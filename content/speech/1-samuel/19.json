@@ -1,0 +1,103 @@
+{
+  "book": "1-samuel",
+  "chapter": 19,
+  "quotes": [
+    {
+      "id": "q1",
+      "from": [2, 28],
+      "to": [3, 138],
+      "text": "“My father Saul intends to kill you. Be on your guard in the morning; find a secret place and hide there. I will go out and stand beside my father in the field where you are, so I can ask about you. And if I find out anything, I will tell you.”",
+      "checked": true,
+      "who": "jonathan"
+    },
+    {
+      "id": "q2",
+      "from": [4, 70],
+      "to": [5, 221],
+      "text": "“The king should not sin against his servant David; he has not sinned against you. In fact, his actions have been highly beneficial to you. He took his life in his hands when he struck down the Philistine, and the LORD worked a great salvation for all Israel. You saw it and rejoiced, so why would you sin against innocent blood by killing David for no reason?”",
+      "checked": true,
+      "who": "jonathan"
+    },
+    {
+      "id": "q3",
+      "from": [6, 58],
+      "to": [6, 120],
+      "text": "“As surely as the LORD lives, David will not be put to death.”",
+      "checked": true,
+      "who": "saul"
+    },
+    {
+      "id": "q4",
+      "from": [11, 121],
+      "to": [11, 190],
+      "text": "“If you do not run for your life tonight, tomorrow you will be dead!”",
+      "checked": true,
+      "who": "michal"
+    },
+    {
+      "id": "q5",
+      "from": [14, 59],
+      "to": [14, 71],
+      "text": "“He is ill.”",
+      "checked": true,
+      "who": "michal"
+    },
+    {
+      "id": "q6",
+      "from": [15, 62],
+      "to": [15, 112],
+      "text": "“Bring him up to me in his bed so I can kill him.”",
+      "checked": true,
+      "who": "saul"
+    },
+    {
+      "id": "q7",
+      "from": [17, 25],
+      "to": [17, 104],
+      "text": "“Why did you deceive me like this? You sent my enemy away, and he has escaped!”",
+      "checked": true,
+      "who": "saul"
+    },
+    {
+      "id": "q8",
+      "from": [17, 121],
+      "to": [17, 177],
+      "text": "“He said to me, ‘Help me get away, or I will kill you!’”",
+      "checked": true,
+      "who": "michal"
+    },
+    {
+      "id": "q9",
+      "from": [17, 137],
+      "to": [17, 176],
+      "text": "‘Help me get away, or I will kill you!’",
+      "checked": true,
+      "within": "q8",
+      "who": "michal"
+    },
+    {
+      "id": "q10",
+      "from": [22, 92],
+      "to": [22, 121],
+      "text": "“Where are Samuel and David?”",
+      "checked": true,
+      "who": "saul"
+    },
+    {
+      "id": "q11",
+      "from": [22, 122],
+      "to": [22, 143],
+      "text": "“At Naioth in Ramah,”",
+      "checked": true,
+      "label": "someone"
+    },
+    {
+      "id": "q12",
+      "from": [24, 147],
+      "to": [24, 181],
+      "text": "“Is Saul also among the prophets?”",
+      "checked": true,
+      "label": "a saying in Israel"
+    }
+  ]
+}

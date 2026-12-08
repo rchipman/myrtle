@@ -1,0 +1,59 @@
+{
+  "id": "give-us-a-king-quiz",
+  "idea": "give-us-a-king",
+  "book": "1-samuel",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Why were the elders unhappy with Samuel's sons?",
+      "choices": [
+        "They took bribes and perverted justice",
+        "They were too young",
+        "They lived in Egypt",
+        "They would not fight"
+      ],
+      "answer": 0,
+      "explanation": "His sons did not walk in his ways. They turned toward dishonest gain, took bribes and perverted justice.",
+      "ref": "1Sam 8:3",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What did the elders want a king to be like?",
+      "choices": [
+        "Like Moses",
+        "Like all the other nations",
+        "Like Samuel",
+        "Like the judges"
+      ],
+      "answer": 1,
+      "explanation": "Now appoint a king to judge us like all the other nations.",
+      "ref": "1Sam 8:5",
+      "page": 1
+    },
+    {
+      "id": "q3",
+      "prompt": "Whom did God say the people had rejected?",
+      "choices": ["Samuel", "Eli", "God himself", "The elders"],
+      "answer": 2,
+      "explanation": "It is not you they have rejected, but they have rejected Me as their king.",
+      "ref": "1Sam 8:7",
+      "page": 2
+    },
+    {
+      "id": "q4",
+      "prompt": "What did Samuel warn a king would take?",
+      "choices": [
+        "Only taxes on gold",
+        "Nothing at all",
+        "Only their weapons",
+        "Their sons, daughters and best fields"
+      ],
+      "answer": 3,
+      "explanation": "He will take your sons ... your daughters ... and the best of your fields and vineyards.",
+      "ref": "1Sam 8:11-14",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

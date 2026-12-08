@@ -1,0 +1,49 @@
+{
+  "kind": "person",
+  "id": "eli",
+  "name": "Eli",
+  "say": {
+    "respell": "EE-lye"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "עֵלִי",
+    "translit": "ʿEli"
+  },
+  "aliases": [],
+  "placeholder": "man",
+  "summary": "The old priest at Shiloh who raised Samuel. His sons were wicked, and when he heard that the ark was taken, he fell and died.",
+  "claims": [
+    {
+      "text": "Eli was priest at Shiloh, where his sons Hophni and Phinehas served.",
+      "certainty": "scripture",
+      "refs": ["1Sam 1:3", "1Sam 1:9"]
+    },
+    {
+      "text": "Eli's sons treated the LORD's offering with contempt, and he did not stop them.",
+      "certainty": "scripture",
+      "refs": ["1Sam 2:12-17", "1Sam 3:13"]
+    },
+    {
+      "text": "Eli told the boy Samuel to answer, Speak, for Your servant is listening.",
+      "certainty": "scripture",
+      "refs": ["1Sam 3:9"]
+    },
+    {
+      "text": "When he heard the ark was captured, Eli fell backward and broke his neck. He had judged Israel forty years.",
+      "certainty": "scripture",
+      "refs": ["1Sam 4:18"]
+    },
+    {
+      "text": "He is usually dated to about the 11th century BC.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-eli-biblical-figure"]
+    }
+  ],
+  "tags": {
+    "passages": ["1Sam 1-4"],
+    "people": ["samuel", "hannah"],
+    "places": ["shiloh"]
+  },
+  "status": "draft"
+}

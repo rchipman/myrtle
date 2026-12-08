@@ -1,0 +1,37 @@
+{
+  "id": "1-samuel-chapter-22",
+  "book": "1-samuel",
+  "chapter": 22,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Where did David take his parents for safety?",
+      "choices": ["Egypt", "Gath", "Ammon", "Moab"],
+      "answer": 3,
+      "explanation": "From there David went to Mizpeh of Moab, where he said to the king of Moab, Please let my father and mother stay with you.",
+      "ref": "1Sam 22:3"
+    },
+    {
+      "id": "q2",
+      "prompt": "Which prophet told David to go into the land of Judah?",
+      "choices": ["Gad", "Nathan", "Samuel", "Elijah"],
+      "answer": 0,
+      "explanation": "Then the prophet Gad said to David, Do not stay in the stronghold. Depart and go into the land of Judah.",
+      "ref": "1Sam 22:5"
+    },
+    {
+      "id": "q3",
+      "prompt": "Where was Saul sitting when he heard David had been found?",
+      "choices": [
+        "On his throne in Jerusalem",
+        "Under the tamarisk tree on the hill at Gibeah",
+        "At the gate of Ramah",
+        "In a cave"
+      ],
+      "answer": 1,
+      "explanation": "Saul was sitting under the tamarisk tree on the hill at Gibeah, with his spear in hand.",
+      "ref": "1Sam 22:6"
+    }
+  ],
+  "status": "draft"
+}

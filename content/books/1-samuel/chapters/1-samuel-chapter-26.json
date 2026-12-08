@@ -1,0 +1,37 @@
+{
+  "id": "1-samuel-chapter-26",
+  "book": "1-samuel",
+  "chapter": 26,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Who went down with David into Saul's camp?",
+      "choices": ["Joab", "Jonathan", "Ahimelech the Hittite", "Abishai"],
+      "answer": 3,
+      "explanation": "Abishai replied, I will go with you.",
+      "ref": "1Sam 26:6"
+    },
+    {
+      "id": "q2",
+      "prompt": "Whom did David scold for not guarding the king?",
+      "choices": ["Abner", "Doeg", "Achish", "Jonathan"],
+      "answer": 0,
+      "explanation": "Then David called out to the troops and to Abner son of Ner.",
+      "ref": "1Sam 26:14"
+    },
+    {
+      "id": "q3",
+      "prompt": "Why could no one wake up in Saul's camp?",
+      "choices": [
+        "They were drunk",
+        "A deep sleep from the LORD had fallen on them",
+        "They were sick",
+        "It was too dark"
+      ],
+      "answer": 1,
+      "explanation": "They all remained asleep, because a deep sleep from the LORD had fallen on them.",
+      "ref": "1Sam 26:12"
+    }
+  ],
+  "status": "draft"
+}

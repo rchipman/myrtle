@@ -1,0 +1,47 @@
+{
+  "id": "1-samuel-chapter-24",
+  "book": "1-samuel",
+  "chapter": 24,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "How many men did Saul take to look for David at Engedi?",
+      "choices": [
+        "Three hundred",
+        "Three thousand",
+        "Six hundred",
+        "Ten thousand"
+      ],
+      "answer": 1,
+      "explanation": "So Saul took three thousand chosen men from all Israel and went to look for David.",
+      "ref": "1Sam 24:2"
+    },
+    {
+      "id": "q2",
+      "prompt": "What did David call himself when he spoke to Saul?",
+      "choices": [
+        "A lion",
+        "A prince",
+        "A dead dog and a flea",
+        "A shepherd king"
+      ],
+      "answer": 2,
+      "explanation": "Whom are you pursuing? A dead dog? A flea?",
+      "ref": "1Sam 24:14"
+    },
+    {
+      "id": "q3",
+      "prompt": "What did Saul ask David to swear?",
+      "choices": [
+        "To leave Israel",
+        "To give back the robe",
+        "To marry Merab",
+        "Not to cut off his descendants"
+      ],
+      "answer": 3,
+      "explanation": "Now therefore swear to me by the LORD that you will not cut off my descendants.",
+      "ref": "1Sam 24:21"
+    }
+  ],
+  "status": "draft"
+}

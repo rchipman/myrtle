@@ -1,0 +1,58 @@
+{
+  "cues": [
+    {
+      "at": "1-12",
+      "to": "event:spear-and-jug"
+    },
+    {
+      "at": "13-20",
+      "to": "name:abner"
+    },
+    {
+      "at": "21-25",
+      "to": "idea:the-lords-anointed"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-12",
+      "title": "Into the sleeping camp",
+      "place": "ziph",
+      "cast": ["david", "abishai", "saul", "abner"],
+      "notes": [
+        {
+          "at": "6",
+          "text": "Abishai is Joab's brother. Both are fierce soldiers, and both often want to strike first."
+        },
+        {
+          "at": "10",
+          "text": "David leaves Saul's death to God: sickness, old age, or battle."
+        }
+      ]
+    },
+    {
+      "at": "13-20",
+      "title": "Shouting across the valley",
+      "place": "ziph",
+      "cast": ["david", "abner", "saul"],
+      "notes": [
+        {
+          "at": "19",
+          "text": "Being driven out of Israel meant being cut off from worship of the LORD, as if told to serve other gods."
+        }
+      ]
+    },
+    {
+      "at": "21-25",
+      "title": "The last meeting",
+      "place": "ziph",
+      "cast": ["saul", "david"],
+      "notes": [
+        {
+          "at": "25",
+          "text": "Saul and David never see each other again."
+        }
+      ]
+    }
+  ]
+}

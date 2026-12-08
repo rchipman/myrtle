@@ -1,0 +1,37 @@
+{
+  "id": "1-samuel-chapter-13",
+  "book": "1-samuel",
+  "chapter": 13,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "How many men did Saul keep with him at first?",
+      "choices": [
+        "Two thousand",
+        "Three hundred",
+        "Ten thousand",
+        "Thirty thousand"
+      ],
+      "answer": 0,
+      "explanation": "Two thousand were with Saul at Michmash and in the hill country of Bethel.",
+      "ref": "1Sam 13:2"
+    },
+    {
+      "id": "q2",
+      "prompt": "How many days did Saul wait for Samuel?",
+      "choices": ["Three", "Seven", "Ten", "Forty"],
+      "answer": 1,
+      "explanation": "Saul waited seven days for the time appointed by Samuel.",
+      "ref": "1Sam 13:8"
+    },
+    {
+      "id": "q3",
+      "prompt": "What did the Philistines charge to sharpen a plowshare?",
+      "choices": ["A shekel", "A talent", "A pim", "A loaf"],
+      "answer": 2,
+      "explanation": "The charge was a pim for sharpening a plowshare or mattock.",
+      "ref": "1Sam 13:21"
+    }
+  ],
+  "status": "draft"
+}

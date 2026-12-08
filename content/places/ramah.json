@@ -1,0 +1,67 @@
+{
+  "kind": "place",
+  "id": "ramah",
+  "name": "Ramah",
+  "say": {
+    "respell": "RAY-muh"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "רָמָה",
+    "translit": "Ramah"
+  },
+  "aliases": ["Ramathaim-zophim"],
+  "placeholder": "place-israel",
+  "summary": "Samuel's hometown in the hills north of Jerusalem. He was born, judged Israel and was buried there.",
+  "claims": [
+    {
+      "text": "Elkanah and Hannah went home to Ramah.",
+      "certainty": "scripture",
+      "refs": ["1Sam 1:19"]
+    },
+    {
+      "text": "Samuel always returned to Ramah, where his home was.",
+      "certainty": "scripture",
+      "refs": ["1Sam 7:17"]
+    },
+    {
+      "text": "The elders of Israel came to Samuel at Ramah to ask for a king.",
+      "certainty": "scripture",
+      "refs": ["1Sam 8:4"]
+    },
+    {
+      "text": "Where Ramah stood is debated.",
+      "certainty": "debated",
+      "sources": ["wikipedia-ramah-in-benjamin"],
+      "positions": [
+        {
+          "label": "al-Ram",
+          "text": "It is usually placed at al-Ram, about 5 miles north of Jerusalem.",
+          "sources": ["wikipedia-ramah-in-benjamin"]
+        },
+        {
+          "label": "Nabi Samwil",
+          "text": "The historian Nadav Na'aman preferred Nabi Samwil.",
+          "sources": ["wikipedia-ramah-in-benjamin"]
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "passages": [
+      "1Sam 1:19",
+      "1Sam 7:17",
+      "1Sam 8:4",
+      "1Sam 19:18",
+      "1Sam 25:1"
+    ],
+    "people": ["samuel", "hannah", "elkanah", "david"]
+  },
+  "location": {
+    "lat": 31.85434,
+    "lon": 35.23161,
+    "confidence": "certain",
+    "sources": ["openbible-geocoding"]
+  },
+  "status": "draft"
+}

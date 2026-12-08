@@ -1,0 +1,37 @@
+{
+  "id": "1-samuel-chapter-18",
+  "book": "1-samuel",
+  "chapter": 18,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Whom did Saul first promise to David as a wife?",
+      "choices": ["Michal", "Abigail", "Ahinoam", "Merab"],
+      "answer": 3,
+      "explanation": "Here is my older daughter Merab. I will give her to you as your wife.",
+      "ref": "1Sam 18:17"
+    },
+    {
+      "id": "q2",
+      "prompt": "Why was Saul afraid of David?",
+      "choices": [
+        "The LORD was with David and had left Saul",
+        "David had an army",
+        "David was taller",
+        "Samuel had told him"
+      ],
+      "answer": 0,
+      "explanation": "Saul was afraid of David, because the LORD was with David but had departed from Saul.",
+      "ref": "1Sam 18:12"
+    },
+    {
+      "id": "q3",
+      "prompt": "How many Philistines did David kill as a bride-price?",
+      "choices": ["One hundred", "Two hundred", "Fifty", "One thousand"],
+      "answer": 1,
+      "explanation": "David and his men set out and killed two hundred Philistines.",
+      "ref": "1Sam 18:27"
+    }
+  ],
+  "status": "draft"
+}

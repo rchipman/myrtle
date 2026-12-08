@@ -1,0 +1,62 @@
+{
+  "cues": [
+    {
+      "at": "1-6",
+      "to": "name:saul"
+    },
+    {
+      "at": "7-14",
+      "to": "word:medium"
+    },
+    {
+      "at": "15-25",
+      "to": "idea:the-medium-of-endor"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-6",
+      "title": "No answer",
+      "place": "shunem",
+      "cast": ["saul", "achish", "david"],
+      "notes": [
+        {
+          "at": "6",
+          "text": "Dreams, Urim and prophets were the three ways to ask God. All three are silent."
+        }
+      ]
+    },
+    {
+      "at": "7-14",
+      "title": "The woman of Endor",
+      "place": "en-dor",
+      "cast": ["saul", "samuel"],
+      "notes": [
+        {
+          "at": "8",
+          "text": "Endor lay behind the Philistine camp at Shunem. Saul has to slip past the enemy at night."
+        },
+        {
+          "at": "13",
+          "text": "The word for god here, elohim, can mean a spirit or a mighty being, not only God."
+        }
+      ]
+    },
+    {
+      "at": "15-25",
+      "title": "Samuel speaks",
+      "place": "en-dor",
+      "cast": ["saul", "samuel"],
+      "notes": [
+        {
+          "at": "19",
+          "text": "With me means among the dead, not in a place of punishment."
+        },
+        {
+          "at": "24",
+          "text": "The woman kills a fattened calf for the king. It is the last meal of his life."
+        }
+      ]
+    }
+  ]
+}

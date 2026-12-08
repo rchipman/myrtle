@@ -1,0 +1,42 @@
+{
+  "id": "1-samuel-chapter-30",
+  "book": "1-samuel",
+  "chapter": 30,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Who guided David to the Amalekite raiders?",
+      "choices": [
+        "A Philistine scout",
+        "Abiathar",
+        "An Ammonite",
+        "An Egyptian slave"
+      ],
+      "answer": 3,
+      "explanation": "I am a young Egyptian, the servant of an Amalekite.",
+      "ref": "1Sam 30:13"
+    },
+    {
+      "id": "q2",
+      "prompt": "How many of David's men were too tired to cross the brook Besor?",
+      "choices": ["Two hundred", "Four hundred", "Six hundred", "Fifty"],
+      "answer": 0,
+      "explanation": "Two hundred men stayed behind, too exhausted to cross the brook of Besor.",
+      "ref": "1Sam 30:10"
+    },
+    {
+      "id": "q3",
+      "prompt": "How did David find out what to do after Ziklag was burned?",
+      "choices": [
+        "He asked Achish",
+        "He asked the LORD through the ephod",
+        "He cast a spell",
+        "He waited for Samuel"
+      ],
+      "answer": 1,
+      "explanation": "David said to Abiathar the priest, Bring me the ephod.",
+      "ref": "1Sam 30:7-8"
+    }
+  ],
+  "status": "draft"
+}

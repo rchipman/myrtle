@@ -1,0 +1,48 @@
+{
+  "cues": [
+    {
+      "at": "1-5",
+      "to": "event:dagon-falls"
+    },
+    {
+      "at": "6-12",
+      "to": "thing",
+      "title": "Passing the ark around",
+      "text": "Each Philistine city that takes the ark is struck with panic and tumors, until the people of Ekron beg to send it back."
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-5",
+      "title": "The ark in Dagon's temple",
+      "place": "ashdod",
+      "cast": ["dagon"],
+      "notes": [
+        {
+          "at": "2",
+          "text": "Placing a captured god's symbol in your own temple showed that your god had won."
+        },
+        {
+          "at": "4",
+          "text": "Head and hands were cut from defeated enemies. Now the statue of Dagon lies like a beaten soldier."
+        }
+      ]
+    },
+    {
+      "at": "6-12",
+      "title": "Tumors in the cities",
+      "place": "ashdod",
+      "cast": [],
+      "notes": [
+        {
+          "at": "8",
+          "text": "The five lords of the Philistines each ruled one city: Ashdod, Gaza, Ashkelon, Gath and Ekron (6:17)."
+        },
+        {
+          "at": "10",
+          "text": "Ekron was the closest of the cities to Israel's border, a fitting place to send it back from."
+        }
+      ]
+    }
+  ]
+}

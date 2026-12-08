@@ -1,0 +1,49 @@
+{
+  "kind": "place",
+  "id": "carmel",
+  "name": "Carmel",
+  "say": {
+    "respell": "KAR-mel"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "כַּרְמֶל",
+    "translit": "Karmel"
+  },
+  "aliases": [],
+  "placeholder": "place-israel",
+  "summary": "A town in the hill country of Judah, south of Hebron, not the better-known Mount Carmel in the north. Nabal sheared his sheep there.",
+  "claims": [
+    {
+      "text": "Carmel was one of the towns in the hill country of Judah.",
+      "certainty": "scripture",
+      "refs": ["Josh 15:55"]
+    },
+    {
+      "text": "Saul set up a monument for himself at Carmel.",
+      "certainty": "scripture",
+      "refs": ["1Sam 15:12"]
+    },
+    {
+      "text": "Nabal lived in Maon but kept his business and his flocks in Carmel.",
+      "certainty": "scripture",
+      "refs": ["1Sam 25:2"]
+    },
+    {
+      "text": "Abigail, David's wife, came from Carmel.",
+      "certainty": "scripture",
+      "refs": ["1Sam 27:3"]
+    }
+  ],
+  "tags": {
+    "passages": ["1Sam 15:12", "1Sam 25:2-40"],
+    "people": ["nabal", "abigail", "david", "saul"]
+  },
+  "location": {
+    "lat": 31.422876,
+    "lon": 35.132952,
+    "confidence": "likely",
+    "sources": ["openbible-geocoding"]
+  },
+  "status": "draft"
+}

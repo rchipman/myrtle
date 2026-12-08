@@ -1,0 +1,44 @@
+{
+  "kind": "place",
+  "id": "ashdod",
+  "name": "Ashdod",
+  "say": {
+    "respell": "ASH-dod"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "אַשְׁדּוֹד",
+    "translit": "ʾAshdod"
+  },
+  "aliases": ["Azotus"],
+  "placeholder": "place-israel",
+  "summary": "A Philistine city near the coast. The captured ark was set beside Dagon in its temple there.",
+  "claims": [
+    {
+      "text": "The Philistines took the ark to Ashdod and set it in the temple of Dagon.",
+      "certainty": "scripture",
+      "refs": ["1Sam 5:1-2"]
+    },
+    {
+      "text": "The LORD struck the people of Ashdod with tumors.",
+      "certainty": "scripture",
+      "refs": ["1Sam 5:6"]
+    },
+    {
+      "text": "The ancient city was a busy trading center. Modern Ashdod, built in 1956, lies a few miles from it.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-ashdod"]
+    }
+  ],
+  "tags": {
+    "passages": ["1Sam 5:1-8", "1Sam 6:17"],
+    "people": []
+  },
+  "location": {
+    "lat": 31.7572,
+    "lon": 34.6578,
+    "confidence": "certain",
+    "sources": ["openbible-geocoding"]
+  },
+  "status": "draft"
+}

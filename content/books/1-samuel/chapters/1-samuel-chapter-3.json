@@ -1,0 +1,47 @@
+{
+  "id": "1-samuel-chapter-3",
+  "book": "1-samuel",
+  "chapter": 3,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "How was the word of the LORD in those days?",
+      "choices": [
+        "Heard every day",
+        "Written on stone",
+        "Rare",
+        "Spoken only in Egypt"
+      ],
+      "answer": 2,
+      "explanation": "In those days the word of the LORD was rare, and visions were scarce.",
+      "ref": "1Sam 3:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "Where was Samuel lying down when the LORD called?",
+      "choices": [
+        "In his mother's house",
+        "In a field",
+        "On the roof",
+        "In the temple of the LORD"
+      ],
+      "answer": 3,
+      "explanation": "Samuel was lying down in the temple of the LORD, where the ark of God was located.",
+      "ref": "1Sam 3:3"
+    },
+    {
+      "id": "q3",
+      "prompt": "What did Samuel open in the morning?",
+      "choices": [
+        "The doors of the house of the LORD",
+        "A scroll",
+        "The city gate",
+        "A jar of oil"
+      ],
+      "answer": 0,
+      "explanation": "Samuel lay down until the morning; then he opened the doors of the house of the LORD.",
+      "ref": "1Sam 3:15"
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,59 @@
+{
+  "id": "sauls-last-battle-quiz",
+  "idea": "sauls-last-battle",
+  "book": "1-samuel",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Which town did Achish give David?",
+      "choices": ["Ziklag", "Gath", "Hebron", "Ekron"],
+      "answer": 0,
+      "explanation": "That day Achish gave him Ziklag, and to this day it still belongs to the kings of Judah.",
+      "ref": "1Sam 27:6",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "Who burned Ziklag and took the families captive?",
+      "choices": [
+        "The Philistines",
+        "The Amalekites",
+        "Saul's army",
+        "The Moabites"
+      ],
+      "answer": 1,
+      "explanation": "The Amalekites had raided the Negev, attacked Ziklag, and burned it down.",
+      "ref": "1Sam 30:1",
+      "page": 1
+    },
+    {
+      "id": "q3",
+      "prompt": "What rule did David make about the plunder?",
+      "choices": [
+        "The fighters get it all",
+        "It goes to the king",
+        "Those who stayed with the supplies share alike",
+        "It is burned"
+      ],
+      "answer": 2,
+      "explanation": "The share of the one who went to battle will match the share of the one who stayed with the supplies. They will share alike.",
+      "ref": "1Sam 30:24",
+      "page": 2
+    },
+    {
+      "id": "q4",
+      "prompt": "Who buried Saul and his sons?",
+      "choices": [
+        "The Philistines",
+        "David's men",
+        "The priests of Nob",
+        "The men of Jabesh-gilead"
+      ],
+      "answer": 3,
+      "explanation": "Then they took their bones and buried them under the tamarisk tree in Jabesh, and they fasted seven days.",
+      "ref": "1Sam 31:11-13",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

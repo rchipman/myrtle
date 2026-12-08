@@ -1,0 +1,54 @@
+{
+  "id": "abigail-quiz",
+  "idea": "abigail",
+  "book": "1-samuel",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What did Nabal say when David asked for food?",
+      "choices": [
+        "Who is David?",
+        "Come and feast with us",
+        "Take all you want",
+        "Ask my wife"
+      ],
+      "answer": 0,
+      "explanation": "But Nabal asked them, Who is David? Who is this son of Jesse?",
+      "ref": "1Sam 25:10",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What did Abigail say Nabal's name means?",
+      "choices": ["Strong", "Fool", "Rich", "Shepherd"],
+      "answer": 1,
+      "explanation": "He lives up to his name: His name means Fool, and folly accompanies him.",
+      "ref": "1Sam 25:25",
+      "page": 3
+    },
+    {
+      "id": "q3",
+      "prompt": "What did Abigail keep David from?",
+      "choices": [
+        "Leaving Israel",
+        "Marrying Michal",
+        "Bloodshed and avenging himself",
+        "Fighting Goliath"
+      ],
+      "answer": 2,
+      "explanation": "Blessed are you, because today you kept me from bloodshed and from avenging myself by my own hand.",
+      "ref": "1Sam 25:33",
+      "page": 3
+    },
+    {
+      "id": "q4",
+      "prompt": "Where was Samuel buried?",
+      "choices": ["Shiloh", "Bethlehem", "Gilgal", "Ramah"],
+      "answer": 3,
+      "explanation": "When Samuel died, all Israel gathered to mourn for him; and they buried him at his home in Ramah.",
+      "ref": "1Sam 25:1",
+      "page": 1
+    }
+  ],
+  "status": "draft"
+}

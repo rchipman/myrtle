@@ -1,0 +1,132 @@
+{
+  "book": "1-samuel",
+  "status": "draft",
+  "intro": "1 Samuel tells how Israel got its first kings. Readers have taken Hannah as a model of prayer, argued for centuries over the ghost at Endor and the war on Amalek, and debated what history lies behind Saul and David.",
+  "entries": [
+    {
+      "id": "inside-the-bible",
+      "era": "Inside the Bible",
+      "date": "about 400 BC to AD 90",
+      "who": "Chronicles, the Psalms, Mark and Acts",
+      "tradition": "Other",
+      "text": "Later books look back on 1 Samuel. Chronicles says Saul died partly because he asked a medium for guidance instead of the LORD. The headings of Psalms 34, 52 and 57 tie those songs to David's flight from Saul. In Mark, Jesus recalls David eating the holy bread, and in Acts, Paul retells how God chose David in place of Saul.",
+      "quote": {
+        "text": "I have found David son of Jesse a man after My own heart; he will carry out My will in its entirety.",
+        "source": "bsb",
+        "where": "Acts 13:22 (BSB)"
+      },
+      "sources": ["bsb", "wikipedia-witch-of-endor", "wikipedia-psalm-34"]
+    },
+    {
+      "id": "josephus",
+      "era": "Second Temple",
+      "date": "about AD 94",
+      "who": "Josephus",
+      "entity": "josephus",
+      "tradition": "Jewish",
+      "text": "The historian Josephus retold 1 Samuel in Book 6 of his Antiquities. He takes the scene at Endor at face value and stops the story to praise the woman. Though Saul had banned her craft, she fed him with the only calf she had, knowing she would get nothing back.",
+      "quote": {
+        "text": "Now it is but just to recommend the generosity of this woman",
+        "source": "josephus-antiquities-6",
+        "where": "Antiquities of the Jews 6.14.4 (tr. Whiston)"
+      },
+      "sources": ["josephus-antiquities-6"]
+    },
+    {
+      "id": "origen-and-eustathius",
+      "era": "Church fathers",
+      "date": "about 240 to 330",
+      "who": "Origen and Eustathius of Antioch",
+      "tradition": "Other",
+      "text": "Early Christians argued over Endor. Origen read the story as written: Samuel really came up and spoke. Almost a century later, Bishop Eustathius of Antioch wrote a whole book against him. He said a demon took Samuel's shape, and that Saul himself saw nothing but only heard the woman's words.",
+      "sources": ["greer-mitchell-belly-myther"]
+    },
+    {
+      "id": "talmud",
+      "era": "Rabbinic",
+      "date": "about 500 to 600",
+      "who": "The Babylonian Talmud",
+      "tradition": "Jewish",
+      "text": "The Talmud learns how to pray from Hannah: the heart must be in it, the lips must move, and the voice stays quiet. Another passage imagines Saul arguing that he should spare Amalek's children and animals. A heavenly voice answers him with words from Ecclesiastes about not being overly righteous.",
+      "quote": {
+        "text": "Do not be more merciful than the Creator Himself",
+        "source": "talmud-yoma-22b",
+        "where": "Yoma 22b (William Davidson tr.)"
+      },
+      "sources": ["talmud-berakhot-31a-b", "talmud-yoma-22b"]
+    },
+    {
+      "id": "rashi-and-maimonides",
+      "era": "Medieval",
+      "date": "about 1100 to 1180",
+      "who": "Rashi and Maimonides",
+      "tradition": "Jewish",
+      "text": "Rashi explains that Samuel rose at Endor in an unusual way, upright, out of honor for Saul. Maimonides counted the commands about Amalek in his code of Jewish law. Many rabbis, Maimonides among them, ruled that the command belongs only to a king or an organized community, never to one person acting alone.",
+      "sources": ["sefaria-rashi-on-i-samuel-28-12", "wikipedia-amalek"]
+    },
+    {
+      "id": "luther-and-calvin",
+      "era": "Early modern",
+      "date": "about 1520 to 1560",
+      "who": "Martin Luther and John Calvin",
+      "tradition": "Protestant",
+      "text": "The Reformers did not think Samuel truly came back. Martin Luther, who believed the dead were not awake, called the figure the Devil's ghost. John Calvin said it was a spectre. Most Christian teachers, from Augustine to Calvin, read the command against Amalek as real history, according to the scholar Christian Hofreiter.",
+      "quote": {
+        "text": "it was not the real Samuel, but a spectre.",
+        "source": "wikipedia-witch-of-endor",
+        "where": "John Calvin, as quoted in Witch of Endor (Wikipedia)"
+      },
+      "sources": ["wikipedia-witch-of-endor", "wikipedia-amalek"]
+    },
+    {
+      "id": "handel",
+      "era": "Early modern",
+      "date": "about 1738",
+      "who": "George Frideric Handel",
+      "tradition": "Protestant",
+      "text": "Handel's oratorio Saul, written in 1738, follows Saul's slide from admiring David to hating him. It includes the witch of Endor and ends with the Dead March, a funeral piece for Saul and Jonathan that became famous on its own.",
+      "sources": ["wikipedia-saul-handel", "wikipedia-witch-of-endor"]
+    },
+    {
+      "id": "oscar-wilde",
+      "era": "Public life",
+      "date": "about 1895",
+      "who": "Oscar Wilde",
+      "tradition": "Other",
+      "text": "At his trial in 1895, the writer Oscar Wilde named David and Jonathan as an example of deep love between men. Jewish tradition has long held up their friendship as love that does not depend on getting something back. Since the 1970s, some writers, such as Tom Horner and John Boswell, have read a romance in it, while others read it as close friendship.",
+      "quote": {
+        "text": "Such a great affection of an elder for a younger man as there was between David and Jonathan",
+        "source": "wikipedia-david-and-jonathan",
+        "where": "Oscar Wilde at his trial, as quoted in David and Jonathan (Wikipedia)"
+      },
+      "sources": ["wikipedia-david-and-jonathan"]
+    },
+    {
+      "id": "goliath-texts",
+      "era": "Modern",
+      "date": "about 1900 to today",
+      "who": "Critical scholars",
+      "tradition": "Critical",
+      "text": "Scholars have long noticed that 2 Samuel 21:19 credits Elhanan with killing Goliath, and many think that note is the older account. The old Greek Bible has a shorter David and Goliath story. Some scholars think the longer Hebrew story added material, and others think the Greek trimmed it. The Dead Sea Scrolls and the Greek give Goliath about 4 cubits, not 6.",
+      "sources": ["wikipedia-goliath"]
+    },
+    {
+      "id": "amalek-today",
+      "era": "Modern",
+      "date": "about 1900 to today",
+      "who": "Jewish teachers and modern historians",
+      "tradition": "Other",
+      "text": "Some Hasidic teachers, above all the Baal Shem Tov, saw Amalek as a picture of mocking God. On the Sabbath before Purim, Jews read the command to remember Amalek. Haman, the villain of Esther, is called an Agagite. Some modern historians, such as Norman Naimark, call the command in chapter 15 genocidal.",
+      "sources": ["wikipedia-amalek"]
+    },
+    {
+      "id": "qeiyafa",
+      "era": "Modern",
+      "date": "about 2007 to today",
+      "who": "Archaeologists",
+      "tradition": "Critical",
+      "text": "Since 2007, the fortress of Khirbet Qeiyafa above the Valley of Elah has fed the debate about Saul and David. Its excavators, Yosef Garfinkel and Saar Ganor, date it to about 1000 BC and call it a town of David's kingdom. Israel Finkelstein and others question that and suggest a longer date range or a different owner.",
+      "sources": ["wikipedia-khirbet-qeiyafa"]
+    }
+  ]
+}

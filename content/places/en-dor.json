@@ -1,0 +1,44 @@
+{
+  "kind": "place",
+  "id": "en-dor",
+  "name": "Endor",
+  "say": {
+    "respell": "EN-dor"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "עֵין־דֹּר",
+    "translit": "ʿEin Dor"
+  },
+  "aliases": ["En-dor"],
+  "placeholder": "place-israel",
+  "summary": "A town in the Jezreel Valley near Mount Tabor. Saul went there by night to ask a medium to call up Samuel.",
+  "claims": [
+    {
+      "text": "There was a medium at Endor.",
+      "certainty": "scripture",
+      "refs": ["1Sam 28:7"]
+    },
+    {
+      "text": "Saul came to the woman at night in disguise.",
+      "certainty": "scripture",
+      "refs": ["1Sam 28:8"]
+    },
+    {
+      "text": "It lay between the Hill of Moreh and Mount Tabor.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-endor-village"]
+    }
+  ],
+  "tags": {
+    "passages": ["Josh 17:11", "1Sam 28:7-25", "Ps 83:10"],
+    "people": ["saul", "samuel"]
+  },
+  "location": {
+    "lat": 32.643614,
+    "lon": 35.390222,
+    "confidence": "likely",
+    "sources": ["openbible-geocoding"]
+  },
+  "status": "draft"
+}

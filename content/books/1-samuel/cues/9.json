@@ -1,0 +1,62 @@
+{
+  "cues": [
+    {
+      "at": "1-14",
+      "to": "idea:saul-and-the-lost-donkeys"
+    },
+    {
+      "at": "15-24",
+      "to": "word:high-place"
+    },
+    {
+      "at": "25-27",
+      "to": "event:saul-anointed"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-14",
+      "title": "Looking for donkeys",
+      "place": "zuph-1sam-9-5",
+      "cast": ["saul", "kish"],
+      "notes": [
+        {
+          "at": "2",
+          "text": "Saul is introduced by his looks, taller than everyone. Later God will tell Samuel not to judge by height (16:7)."
+        },
+        {
+          "at": "9",
+          "text": "A note from a later writer, explaining an older word to readers of his own day."
+        }
+      ]
+    },
+    {
+      "at": "15-24",
+      "title": "A seat at the head",
+      "place": "zuph-1sam-9-5",
+      "cast": ["samuel", "saul"],
+      "notes": [
+        {
+          "at": "21",
+          "text": "Benjamin was the smallest tribe, and it had nearly been wiped out in Judges 20."
+        },
+        {
+          "at": "24",
+          "text": "Samuel had told the cook to save the best portion for a guest he had not yet met."
+        }
+      ]
+    },
+    {
+      "at": "25-27",
+      "title": "On the roof",
+      "place": "zuph-1sam-9-5",
+      "cast": ["samuel", "saul"],
+      "notes": [
+        {
+          "at": "25",
+          "text": "Flat roofs were used for sleeping in warm weather, and for private talks."
+        }
+      ]
+    }
+  ]
+}

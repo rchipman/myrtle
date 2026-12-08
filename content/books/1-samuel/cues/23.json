@@ -1,0 +1,62 @@
+{
+  "cues": [
+    {
+      "at": "1-14",
+      "to": "event:keilah-saved"
+    },
+    {
+      "at": "15-18",
+      "to": "name:jonathan"
+    },
+    {
+      "at": "19-29",
+      "to": "name:ziph"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-14",
+      "title": "Saving Keilah",
+      "place": "keilah",
+      "cast": ["david", "abiathar", "saul"],
+      "notes": [
+        {
+          "at": "6",
+          "text": "With the ephod David can ask the LORD yes or no questions, as he does in verses 9-12."
+        },
+        {
+          "at": "12",
+          "text": "David saved the town, but its people would hand him over. He leaves before Saul arrives."
+        }
+      ]
+    },
+    {
+      "at": "15-18",
+      "title": "Jonathan finds David",
+      "place": "horesh",
+      "cast": ["jonathan", "david"],
+      "notes": [
+        {
+          "at": "17",
+          "text": "Jonathan is ready to be second to David. This is their last meeting in the book."
+        }
+      ]
+    },
+    {
+      "at": "19-29",
+      "title": "The Rock of Escape",
+      "place": "maon",
+      "cast": ["david", "saul"],
+      "notes": [
+        {
+          "at": "26",
+          "text": "Saul and David are on opposite sides of the same mountain, closing in."
+        },
+        {
+          "at": "28",
+          "text": "Sela-hammahlekoth may mean rock of parting or rock of escape."
+        }
+      ]
+    }
+  ]
+}

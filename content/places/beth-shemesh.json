@@ -1,0 +1,49 @@
+{
+  "kind": "place",
+  "id": "beth-shemesh",
+  "name": "Beth-shemesh",
+  "say": {
+    "respell": "beth-SHEE-mesh"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "בֵּית שֶׁמֶשׁ",
+    "translit": "Bet Shemesh"
+  },
+  "aliases": [],
+  "placeholder": "place-israel",
+  "summary": "A town of Judah on the edge of Philistine country. The cows pulling the ark came home there, and the people rejoiced to see it.",
+  "claims": [
+    {
+      "text": "The cows went straight up the road to Beth-shemesh.",
+      "certainty": "scripture",
+      "refs": ["1Sam 6:12"]
+    },
+    {
+      "text": "The people harvesting wheat saw the ark and rejoiced.",
+      "certainty": "scripture",
+      "refs": ["1Sam 6:13"]
+    },
+    {
+      "text": "Some looked into the ark, and the LORD struck them down.",
+      "certainty": "scripture",
+      "refs": ["1Sam 6:19"]
+    },
+    {
+      "text": "Its name means house of the sun. It is Tel Beit Shemesh, identified by Edward Robinson in the 1830s.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-tel-beit-shemesh"]
+    }
+  ],
+  "tags": {
+    "passages": ["1Sam 6:9-21"],
+    "people": []
+  },
+  "location": {
+    "lat": 31.750621,
+    "lon": 34.974744,
+    "confidence": "certain",
+    "sources": ["openbible-geocoding"]
+  },
+  "status": "draft"
+}

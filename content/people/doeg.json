@@ -1,0 +1,44 @@
+{
+  "kind": "person",
+  "id": "doeg",
+  "name": "Doeg",
+  "say": {
+    "respell": "DOH-eg"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "דֹּאֵג",
+    "translit": "Doʾeg"
+  },
+  "aliases": [],
+  "placeholder": "man",
+  "summary": "An Edomite who was Saul's chief shepherd. He saw David at Nob, told Saul, and killed the priests when no one else would.",
+  "claims": [
+    {
+      "text": "Doeg the Edomite, the chief of Saul's shepherds, was at Nob that day.",
+      "certainty": "scripture",
+      "refs": ["1Sam 21:7"]
+    },
+    {
+      "text": "He told Saul that Ahimelech had helped David.",
+      "certainty": "scripture",
+      "refs": ["1Sam 22:9-10"]
+    },
+    {
+      "text": "When Saul's guards refused, Doeg killed eighty-five priests.",
+      "certainty": "scripture",
+      "refs": ["1Sam 22:17-18"]
+    },
+    {
+      "text": "The heading of Psalm 52 ties that psalm to Doeg.",
+      "certainty": "scripture",
+      "refs": ["Ps 52:1"]
+    }
+  ],
+  "tags": {
+    "passages": ["1Sam 21:7", "1Sam 22:9-22"],
+    "people": ["saul", "ahimelech"],
+    "places": ["nob"]
+  },
+  "status": "draft"
+}

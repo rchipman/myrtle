@@ -1,0 +1,66 @@
+{
+  "cues": [
+    {
+      "at": "1-9",
+      "to": "word:devoted-to-destruction"
+    },
+    {
+      "at": "10-23",
+      "to": "idea:obedience-is-better-than-sacrifice"
+    },
+    {
+      "at": "24-35",
+      "to": "event:samuel-and-agag"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-9",
+      "title": "War on Amalek",
+      "place": "amalek",
+      "cast": ["saul", "agag"],
+      "notes": [
+        {
+          "at": "2",
+          "text": "Exodus 17 and Deuteronomy 25 tell how Amalek attacked Israel's weakest stragglers in the desert."
+        },
+        {
+          "at": "6",
+          "text": "The Kenites were the family of Moses' father-in-law, and they had lived among Israel."
+        }
+      ]
+    },
+    {
+      "at": "10-23",
+      "title": "The bleating of sheep",
+      "place": "gilgal",
+      "cast": ["samuel", "saul"],
+      "notes": [
+        {
+          "at": "11",
+          "text": "The word regret is used of God here and in verse 35. In verse 29 Samuel says God does not change his mind like a man."
+        },
+        {
+          "at": "22",
+          "text": "The prophets come back to this idea again and again, as in Hosea 6:6."
+        }
+      ]
+    },
+    {
+      "at": "24-35",
+      "title": "A torn robe",
+      "place": "gilgal",
+      "cast": ["samuel", "saul", "agag"],
+      "notes": [
+        {
+          "at": "27",
+          "text": "A torn robe pictures a torn kingdom. Ahijah later tears a cloak to show Jeroboam the same thing (1 Kings 11:30)."
+        },
+        {
+          "at": "35",
+          "text": "Samuel and Saul never meet again in life. They meet once more at Endor in chapter 28."
+        }
+      ]
+    }
+  ]
+}

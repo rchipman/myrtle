@@ -1,0 +1,37 @@
+{
+  "id": "1-samuel-chapter-10",
+  "book": "1-samuel",
+  "chapter": 10,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Where would Saul meet two men near Rachel's tomb?",
+      "choices": ["At Gilgal", "At Bethel", "At Mizpah", "At Zelzah"],
+      "answer": 3,
+      "explanation": "You will find two men near Rachel's tomb at Zelzah on the border of Benjamin.",
+      "ref": "1Sam 10:2"
+    },
+    {
+      "id": "q2",
+      "prompt": "What saying began when Saul prophesied?",
+      "choices": [
+        "Is Saul also among the prophets?",
+        "Long live the king",
+        "The battle is the LORD's",
+        "Here I am"
+      ],
+      "answer": 0,
+      "explanation": "That is why it became a saying: Is Saul also among the prophets?",
+      "ref": "1Sam 10:12"
+    },
+    {
+      "id": "q3",
+      "prompt": "What did the people shout when Saul was presented?",
+      "choices": ["Hosanna!", "Long live the king!", "Amen!", "To your tents!"],
+      "answer": 1,
+      "explanation": "And all the people shouted, Long live the king!",
+      "ref": "1Sam 10:24"
+    }
+  ],
+  "status": "draft"
+}

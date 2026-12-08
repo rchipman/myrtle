@@ -1,0 +1,40 @@
+{
+  "cues": [
+    {
+      "at": "1-7",
+      "to": "event:ziklag-given"
+    },
+    {
+      "at": "8-12",
+      "to": "thing",
+      "title": "A double life",
+      "text": "David raids Israel's old enemies but tells Achish he is raiding Judah, and leaves no one alive to report the truth."
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-7",
+      "title": "Back to Gath",
+      "place": "gath",
+      "cast": ["david", "achish", "maoch"],
+      "notes": [
+        {
+          "at": "6",
+          "text": "Ziklag belonging to the kings of Judah is a note from a later writer."
+        }
+      ]
+    },
+    {
+      "at": "8-12",
+      "title": "Raids from Ziklag",
+      "place": "ziklag",
+      "cast": ["david", "achish"],
+      "notes": [
+        {
+          "at": "11",
+          "text": "This part of David's story is grim, and the text does not hide it."
+        }
+      ]
+    }
+  ]
+}

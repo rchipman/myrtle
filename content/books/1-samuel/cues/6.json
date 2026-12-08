@@ -1,0 +1,64 @@
+{
+  "cues": [
+    {
+      "at": "1-9",
+      "to": "thing",
+      "title": "A test with cows",
+      "text": "The Philistine priests set a test: if two cows that have never been yoked leave their calves and walk to Israel, the plague came from Israel's God."
+    },
+    {
+      "at": "10-16",
+      "to": "event:ark-comes-home"
+    },
+    {
+      "at": "19-21",
+      "to": "name:beth-shemesh"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-9",
+      "title": "What to do with the ark",
+      "place": "philistia",
+      "cast": [],
+      "notes": [
+        {
+          "at": "5",
+          "text": "Models of the trouble were offered to the god to ask for healing. Here they are gold tumors and gold rats."
+        },
+        {
+          "at": "6",
+          "text": "Even the Philistine priests remember how Pharaoh hardened his heart."
+        }
+      ]
+    },
+    {
+      "at": "10-18",
+      "title": "Cows on the road",
+      "place": "beth-shemesh",
+      "cast": [],
+      "notes": [
+        {
+          "at": "12",
+          "text": "Cows would normally turn back toward their calves. These lowed as they went but walked straight on."
+        },
+        {
+          "at": "15",
+          "text": "Beth-shemesh was a town of priests (Joshua 21:16), so Levites were close at hand to lift the ark."
+        }
+      ]
+    },
+    {
+      "at": "19-21",
+      "title": "Too holy to look at",
+      "place": "beth-shemesh",
+      "cast": [],
+      "notes": [
+        {
+          "at": "19",
+          "text": "Ancient copies differ on the number. Most Hebrew copies say fifty thousand and seventy men, and a few say only seventy, as here."
+        }
+      ]
+    }
+  ]
+}

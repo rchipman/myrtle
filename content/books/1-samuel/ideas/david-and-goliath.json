@@ -1,0 +1,127 @@
+{
+  "id": "david-and-goliath",
+  "book": "1-samuel",
+  "arc": "david-and-saul",
+  "order": 2,
+  "title": "David and Goliath",
+  "body": [
+    "The Philistines and Israel face each other across the Valley of Elah. Every morning and evening for forty days, a giant champion from Gath named Goliath steps out in bronze armor and shouts: Give me a man to fight! Saul and his army are terrified. Then David arrives with food for his older brothers and hears the challenge.",
+    "Who is this Philistine, David asks, that he should defy **the armies of the living God?** Saul says he is only a boy. David answers that he has killed a lion and a bear to save his sheep, and the LORD will save him again. Saul's armor is too heavy, so David takes it off. He picks five smooth stones from the stream and walks out with his sling.",
+    "Goliath laughs at him. David answers, You come against me with sword and spear, but I come against you in the name of the LORD. He slings one stone. It sinks into Goliath's forehead, and the giant falls face down. The Philistines run, and Israel chases them back to Gath and Ekron. The battle is the LORD's, David had said."
+  ],
+  "heads": ["Not by sword or spear", "One stone"],
+  "verses": ["1Sam 17:1-24", "1Sam 17:25-40", "1Sam 17:41-58"],
+  "deeper": [
+    "Ancient copies disagree about Goliath's height. The traditional Hebrew text says six cubits and a span, about 9 feet 9 inches. The Dead Sea Scroll of Samuel, the Greek Septuagint and Josephus say four cubits and a span, about 6 feet 9 inches. Many scholars think the larger number crept in as the text was copied.",
+    "The Greek Septuagint also tells a shorter version of the story, without some of the scenes in the Hebrew. Scholars disagree about which version is older.",
+    "A sling was a serious weapon, not a toy. Judges 20:16 describes slingers who could hit a hair, and a slung stone could travel hundreds of meters.",
+    "Excavators at Tell es-Safi, probably ancient Gath, found a pottery piece from about the 10th or 9th century BC with two names, ALWT and WLT, that are related to the name Goliath. Aren Maeir says it shows the name fits that time and culture."
+  ],
+  "quotes": [
+    {
+      "ref": "1Sam 17:45",
+      "translation": "BSB",
+      "text": "But David said to the Philistine, “You come against me with sword and spear and javelin, but I come against you in the name of the LORD of Hosts, the God of the armies of Israel, whom you have defied."
+    },
+    {
+      "ref": "1Sam 17:47",
+      "translation": "BSB",
+      "text": "And all those assembled here will know that it is not by sword or spear that the LORD saves; for the battle is the LORD’s, and He will give all of you into our hands.”"
+    },
+    {
+      "ref": "1Sam 17:40",
+      "translation": "BSB",
+      "text": "And David took his staff in his hand, selected five smooth stones from the brook, and put them in the pouch of his shepherd’s bag. And with his sling in hand, he approached the Philistine."
+    }
+  ],
+  "whereToRead": ["1Sam 17:1-58", "2Sam 21:19", "1Chr 20:5"],
+  "claims": [
+    {
+      "text": "Goliath came out of the Philistine camp and challenged Israel to send a man to fight him.",
+      "certainty": "scripture",
+      "refs": ["1Sam 17:4", "1Sam 17:10"]
+    },
+    {
+      "text": "David said the LORD who saved him from the lion and the bear would save him from the Philistine.",
+      "certainty": "scripture",
+      "refs": ["1Sam 17:37"]
+    },
+    {
+      "text": "David chose five smooth stones from the brook and approached with his sling in hand.",
+      "certainty": "scripture",
+      "refs": ["1Sam 17:40"]
+    },
+    {
+      "text": "David struck Goliath on the forehead with a stone, and he fell face down.",
+      "certainty": "scripture",
+      "refs": ["1Sam 17:49"]
+    },
+    {
+      "text": "Ancient copies give Goliath's height as either six cubits and a span or four cubits and a span.",
+      "certainty": "consensus",
+      "sources": [
+        "wikipedia-goliath",
+        "wikipedia-dead-sea-scrolls",
+        "josephus-antiquities-6"
+      ]
+    },
+    {
+      "text": "Another verse, 2 Samuel 21:19, says Goliath of Gath was killed by Elhanan of Bethlehem, and readers explain this in different ways.",
+      "certainty": "debated",
+      "sources": ["wikipedia-goliath"],
+      "positions": [
+        {
+          "label": "The brother of Goliath",
+          "text": "The Chronicler says Elhanan killed Lahmi, the brother of Goliath (1 Chr 20:5), and many translations, including the BSB, follow this in 2 Samuel 21:19.",
+          "sources": ["wikipedia-goliath", "bsb"]
+        },
+        {
+          "label": "Elhanan was David",
+          "text": "Rashi and the Aramaic Targum read Elhanan as another name for David himself.",
+          "sources": [
+            "sefaria-rashi-on-ii-samuel-21-19",
+            "sefaria-targum-jonathan-ii-samuel-21-19"
+          ]
+        },
+        {
+          "label": "Two traditions",
+          "text": "Many critical scholars think the short note about Elhanan is older, and that the famous deed was later told of David. Most of them see the Chronicles wording as a harmonization.",
+          "sources": ["wikipedia-goliath"]
+        }
+      ]
+    },
+    {
+      "text": "Whether the 10th century BC kingdom of Saul and David was large or small is debated, and the fortress at Khirbet Qeiyafa above the Valley of Elah is part of that debate.",
+      "certainty": "debated",
+      "sources": ["wikipedia-khirbet-qeiyafa", "wikipedia-saul"],
+      "positions": [
+        {
+          "label": "A Judean fortress",
+          "text": "The excavator Yosef Garfinkel dates Qeiyafa to about 1000 BC, identifies it with Shaaraim of 1 Samuel 17:52 and sees it as a Judean town from the time of David.",
+          "sources": ["wikipedia-khirbet-qeiyafa"]
+        },
+        {
+          "label": "Not clearly Judean",
+          "text": "Nadav Naaman and others think it was Canaanite, and Israel Finkelstein suggests it may belong to an early northern Israelite kingdom.",
+          "sources": ["wikipedia-khirbet-qeiyafa"]
+        },
+        {
+          "label": "A real but small kingdom",
+          "text": "William Dever and Amihai Mazar argue the reigns of Saul and David are reasonably well attested, while Finkelstein sees the united kingdom as largely a later idea.",
+          "sources": ["wikipedia-saul"]
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "passages": ["1Sam 17:1-58"],
+    "people": ["david", "goliath", "saul", "jesse", "abner"],
+    "places": ["elah-valley", "gath", "ekron"],
+    "themes": ["faith", "providence"]
+  },
+  "card": {
+    "summary": "A shepherd boy faces the giant champion of Gath with a sling and five stones. The battle is the LORD's, David says, and Goliath falls.",
+    "quote": 0
+  },
+  "status": "draft"
+}

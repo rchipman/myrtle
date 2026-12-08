@@ -1,0 +1,26 @@
+{
+  "id": "high-place",
+  "kind": "word",
+  "placeholder": "artifact-altar",
+  "term": "high place",
+  "forms": ["high places"],
+  "summary": "An outdoor place of worship, often on a hilltop, with an altar or standing stones. Samuel led a sacrifice and meal at one.",
+  "body": [
+    "A high place was an open-air shrine, usually on a hill, with an altar and sometimes standing stones. A town might hold its sacrifices and shared meals there. It is a bit like a town's chapel, used before there was one great temple.",
+    "When Saul looks for Samuel, the girls of the town say the people “have a sacrifice on the high place” and are waiting for the seer to bless it (1 Samuel 9:12-13). Later the kings of Judah were praised or blamed for whether they tore the high places down, because worship was meant to be at the temple in Jerusalem."
+  ],
+  "refs": ["1Sam 9:12-25", "1Sam 10:5", "1Kgs 3:2"],
+  "claims": [
+    {
+      "text": "The people of the town held a sacrifice on the high place and waited for Samuel to bless it.",
+      "certainty": "scripture",
+      "refs": ["1Sam 9:12-13"]
+    },
+    {
+      "text": "High places were simple hilltop shrines with platforms, altars or standing stones. Later reforms tore many of them down to bring worship to one center.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-high-place"]
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,103 @@
+{
+  "book": "1-samuel",
+  "chapter": 21,
+  "quotes": [
+    {
+      "id": "q1",
+      "from": [1, 106],
+      "to": [1, 150],
+      "text": "“Why are you alone? Why is no one with you?”",
+      "checked": true,
+      "who": "ahimelech"
+    },
+    {
+      "id": "q2",
+      "from": [2, 0],
+      "to": [2, 34],
+      "text": "“The king has given me a mission,”",
+      "checked": true,
+      "who": "david"
+    },
+    {
+      "id": "q3",
+      "from": [2, 50],
+      "to": [3, 92],
+      "text": "“He told me no one is to know about the mission on which I am sending you. And I have directed my young men to meet me at a certain place. Now then, what do you have on hand? Give me five loaves of bread, or whatever can be found.”",
+      "checked": true,
+      "who": "david"
+    },
+    {
+      "id": "q4",
+      "from": [4, 0],
+      "to": [4, 35],
+      "text": "“There is no common bread on hand,”",
+      "checked": true,
+      "who": "ahimelech"
+    },
+    {
+      "id": "q5",
+      "from": [4, 56],
+      "to": [4, 154],
+      "text": "“but there is some consecrated bread—provided that the young men have kept themselves from women.”",
+      "checked": true,
+      "who": "ahimelech"
+    },
+    {
+      "id": "q6",
+      "from": [5, 16],
+      "to": [5, 172],
+      "text": "“Women have indeed been kept from us, as is usual when I set out. And the bodies of the young men are holy even on common missions. How much more so today!”",
+      "checked": true,
+      "who": "david"
+    },
+    {
+      "id": "q7",
+      "from": [8, 28],
+      "to": [8, 172],
+      "text": "“Is there not a spear or sword on hand here? For I have brought neither my sword nor my weapons with me, because the king’s mission was urgent.”",
+      "checked": true,
+      "who": "david"
+    },
+    {
+      "id": "q8",
+      "from": [9, 20],
+      "to": [9, 220],
+      "text": "“The sword of Goliath the Philistine, whom you killed in the Valley of Elah, is here; it is wrapped in a cloth behind the ephod. If you want, you may take it. For there is no other but this one here.”",
+      "checked": true,
+      "who": "ahimelech"
+    },
+    {
+      "id": "q9",
+      "from": [9, 237],
+      "to": [9, 276],
+      "text": "“There is none like it; give it to me.”",
+      "checked": true,
+      "who": "david"
+    },
+    {
+      "id": "q10",
+      "from": [11, 40],
+      "to": [11, 200],
+      "text": "“Is this not David, the king of the land? Did they not sing about him in their dances, saying: ‘Saul has slain his thousands, and David his tens of thousands’?”",
+      "checked": true,
+      "label": "the servants of Achish"
+    },
+    {
+      "id": "q11",
+      "from": [11, 135],
+      "to": [11, 198],
+      "text": "‘Saul has slain his thousands, and David his tens of thousands’",
+      "checked": true,
+      "within": "q10",
+      "label": "the servants of Achish"
+    },
+    {
+      "id": "q12",
+      "from": [14, 34],
+      "to": [15, 113],
+      "text": "“Look, you can see that the man is insane! Why have you brought him to me? Am I in need of madmen, that you have brought this man to rave in my presence? Must this man come into my house?”",
+      "checked": true,
+      "who": "achish"
+    }
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "book": "1-samuel",
+  "chapter": 18,
+  "quotes": [
+    {
+      "id": "q1",
+      "from": [7, 40],
+      "to": [7, 104],
+      "text": "“Saul has slain his thousands, and David his tens of thousands.”",
+      "checked": true,
+      "label": "the women dancing"
+    },
+    {
+      "id": "q2",
+      "from": [8, 45],
+      "to": [8, 93],
+      "text": "“They have ascribed tens of thousands to David,”",
+      "checked": true,
+      "who": "saul"
+    },
+    {
+      "id": "q3",
+      "from": [8, 103],
+      "to": [8, 169],
+      "text": "“but only thousands to me. What more can he have but the kingdom?”",
+      "checked": true,
+      "who": "saul"
+    },
+    {
+      "id": "q4",
+      "from": [11, 28],
+      "to": [11, 59],
+      "text": "“I will pin David to the wall.”",
+      "checked": true,
+      "who": "saul"
+    },
+    {
+      "id": "q5",
+      "from": [17, 25],
+      "to": [17, 148],
+      "text": "“Here is my older daughter Merab. I will give her to you in marriage. Only be valiant for me and fight the LORD’s battles.”",
+      "checked": true,
+      "who": "saul"
+    },
+    {
+      "id": "q6",
+      "from": [17, 172],
+      "to": [17, 259],
+      "text": "“I need not raise my hand against him; let the hand of the Philistines be against him.”",
+      "checked": true,
+      "who": "saul"
+    },
+    {
+      "id": "q7",
+      "from": [18, 24],
+      "to": [18, 137],
+      "text": "“Who am I, and what is my family or my father’s clan in Israel, that I should become the son-in-law of the king?”",
+      "checked": true,
+      "who": "david"
+    },
+    {
+      "id": "q8",
+      "from": [21, 0],
+      "to": [21, 27],
+      "text": "“I will give her to David,”",
+      "checked": true,
+      "who": "saul"
+    },
+    {
+      "id": "q9",
+      "from": [21, 42],
+      "to": [21, 130],
+      "text": "“so that she may be a snare to him, and the hand of the Philistines may be against him.”",
+      "checked": true,
+      "who": "saul"
+    },
+    {
+      "id": "q10",
+      "from": [21, 154],
+      "to": [21, 203],
+      "text": "“For a second time now you can be my son-in-law.”",
+      "checked": true,
+      "who": "saul"
+    },
+    {
+      "id": "q11",
+      "from": [22, 32],
+      "to": [22, 181],
+      "text": "“Speak to David privately and tell him, ‘Behold, the king is pleased with you, and all his servants love you. Now therefore, become his son-in-law.’”",
+      "checked": true,
+      "who": "saul"
+    },
+    {
+      "id": "q12",
+      "from": [22, 72],
+      "to": [22, 180],
+      "text": "‘Behold, the king is pleased with you, and all his servants love you. Now therefore, become his son-in-law.’",
+      "checked": true,
+      "within": "q11",
+      "who": "saul"
+    },
+    {
+      "id": "q13",
+      "from": [23, 67],
+      "to": [23, 175],
+      "text": "“Does it seem trivial in your sight to be the son-in-law of the king? I am a poor man and lightly esteemed.”",
+      "checked": true,
+      "who": "david"
+    },
+    {
+      "id": "q14",
+      "from": [25, 14],
+      "to": [25, 125],
+      "text": "“Say to David, ‘The king desires no other dowry but a hundred Philistine foreskins as revenge on his enemies.’”",
+      "checked": true,
+      "who": "saul"
+    },
+    {
+      "id": "q15",
+      "from": [25, 29],
+      "to": [25, 124],
+      "text": "‘The king desires no other dowry but a hundred Philistine foreskins as revenge on his enemies.’",
+      "checked": true,
+      "within": "q14",
+      "who": "saul"
+    }
+  ]
+}

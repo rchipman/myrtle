@@ -1,0 +1,58 @@
+{
+  "cues": [
+    {
+      "at": "1-7",
+      "to": "idea:the-lords-anointed"
+    },
+    {
+      "at": "8-15",
+      "to": "name:david"
+    },
+    {
+      "at": "16-22",
+      "to": "event:saul-spared-at-engedi"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-7",
+      "title": "In the cave",
+      "place": "engedi",
+      "cast": ["saul", "david"],
+      "notes": [
+        {
+          "at": "3",
+          "text": "Relieve himself is a polite way to say he went to the toilet."
+        },
+        {
+          "at": "5",
+          "text": "Cutting a robe was like cutting the king's authority. Even that small act troubles David."
+        }
+      ]
+    },
+    {
+      "at": "8-15",
+      "title": "My lord the king",
+      "place": "engedi",
+      "cast": ["david", "saul"],
+      "notes": [
+        {
+          "at": "13",
+          "text": "David quotes an old proverb: wicked deeds come from wicked people. He means he is not one."
+        }
+      ]
+    },
+    {
+      "at": "16-22",
+      "title": "Saul weeps",
+      "place": "engedi",
+      "cast": ["saul", "david"],
+      "notes": [
+        {
+          "at": "21",
+          "text": "In that world a new king often killed the old king's family. Saul asks David to promise not to."
+        }
+      ]
+    }
+  ]
+}

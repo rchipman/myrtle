@@ -1,0 +1,112 @@
+{
+  "book": "1-samuel",
+  "chapter": 11,
+  "quotes": [
+    {
+      "id": "q1",
+      "from": [1, 101],
+      "to": [1, 148],
+      "text": "“Make a treaty with us, and we will serve you.”",
+      "checked": true,
+      "label": "the men of Jabesh"
+    },
+    {
+      "id": "q2",
+      "from": [2, 33],
+      "to": [2, 158],
+      "text": "“I will make a treaty with you on one condition, that I may put out everyone’s right eye and bring reproach upon all Israel.”",
+      "checked": true,
+      "who": "nahash"
+    },
+    {
+      "id": "q3",
+      "from": [3, 0],
+      "to": [3, 26],
+      "text": "“Hold off for seven days,”",
+      "checked": true,
+      "label": "the elders of Jabesh"
+    },
+    {
+      "id": "q4",
+      "from": [3, 57],
+      "to": [3, 161],
+      "text": "“and let us send messengers throughout Israel. If there is no one to save us, we will surrender to you.”",
+      "checked": true,
+      "label": "the elders of Jabesh"
+    },
+    {
+      "id": "q5",
+      "from": [5, 62],
+      "to": [5, 89],
+      "text": "“What troubles the people?”",
+      "checked": true,
+      "who": "saul"
+    },
+    {
+      "id": "q6",
+      "from": [5, 102],
+      "to": [5, 125],
+      "text": "“Why are they weeping?”",
+      "checked": true,
+      "who": "saul"
+    },
+    {
+      "id": "q7",
+      "from": [7, 118],
+      "to": [7, 210],
+      "text": "“This is what will be done to the oxen of anyone who does not march behind Saul and Samuel.”",
+      "checked": true,
+      "who": "saul"
+    },
+    {
+      "id": "q8",
+      "from": [9, 45],
+      "to": [9, 142],
+      "text": "“Tell the men of Jabesh-gilead: ‘Deliverance will be yours tomorrow by the time the sun is hot.’”",
+      "checked": true,
+      "label": "Saul’s army"
+    },
+    {
+      "id": "q9",
+      "from": [9, 77],
+      "to": [9, 141],
+      "text": "‘Deliverance will be yours tomorrow by the time the sun is hot.’",
+      "checked": true,
+      "within": "q8",
+      "label": "Saul’s army"
+    },
+    {
+      "id": "q10",
+      "from": [10, 39],
+      "to": [10, 118],
+      "text": "“Tomorrow we will come out, and you can do with us whatever seems good to you.”",
+      "checked": true,
+      "label": "the men of Jabesh"
+    },
+    {
+      "id": "q11",
+      "from": [12, 32],
+      "to": [12, 120],
+      "text": "“Who said that Saul should not reign over us? Bring those men here so we can kill them!”",
+      "checked": true,
+      "who": "israel",
+      "label": "the people"
+    },
+    {
+      "id": "q12",
+      "from": [13, 18],
+      "to": [13, 109],
+      "text": "“No one shall be put to death this day, for today the LORD has worked salvation in Israel.”",
+      "checked": true,
+      "who": "saul"
+    },
+    {
+      "id": "q13",
+      "from": [14, 32],
+      "to": [14, 89],
+      "text": "“Come, let us go to Gilgal and renew the kingship there.”",
+      "checked": true,
+      "who": "samuel"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "kind": "place",
+  "id": "gath",
+  "name": "Gath",
+  "say": {
+    "respell": "GATH"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "גַּת",
+    "translit": "Gat"
+  },
+  "aliases": [],
+  "placeholder": "place-israel",
+  "summary": "One of the five Philistine cities, near the border with Judah. It was Goliath's hometown, and David twice took refuge with its king.",
+  "claims": [
+    {
+      "text": "Goliath came from Gath.",
+      "certainty": "scripture",
+      "refs": ["1Sam 17:4"]
+    },
+    {
+      "text": "David fled to Achish king of Gath.",
+      "certainty": "scripture",
+      "refs": ["1Sam 21:10", "1Sam 27:2"]
+    },
+    {
+      "text": "Its name means winepress. The site most favored is Tell es-Safi, where Aren Maeir leads the dig.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-gath-city", "wikipedia-goliath"]
+    }
+  ],
+  "tags": {
+    "passages": ["1Sam 5:8-9", "1Sam 17:4", "1Sam 21:10-15", "1Sam 27:2-4"],
+    "people": ["goliath", "achish", "david"]
+  },
+  "location": {
+    "lat": 31.69972,
+    "lon": 34.84694,
+    "confidence": "likely",
+    "sources": ["openbible-geocoding"]
+  },
+  "status": "draft"
+}

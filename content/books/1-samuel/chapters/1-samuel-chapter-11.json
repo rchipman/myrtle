@@ -1,0 +1,32 @@
+{
+  "id": "1-samuel-chapter-11",
+  "book": "1-samuel",
+  "chapter": 11,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What did Saul cut in pieces to call the tribes?",
+      "choices": ["A cloak", "A scroll", "A pair of oxen", "A sheep"],
+      "answer": 2,
+      "explanation": "He took a pair of oxen, cut them into pieces, and sent them by messengers throughout the land of Israel.",
+      "ref": "1Sam 11:7"
+    },
+    {
+      "id": "q2",
+      "prompt": "How many divisions did Saul make of his troops?",
+      "choices": ["Two", "Twelve", "Seven", "Three"],
+      "answer": 3,
+      "explanation": "Saul organized the troops into three divisions.",
+      "ref": "1Sam 11:11"
+    },
+    {
+      "id": "q3",
+      "prompt": "How long did Jabesh ask Nahash to wait?",
+      "choices": ["Seven days", "Three days", "Forty days", "A year"],
+      "answer": 0,
+      "explanation": "Give us seven days so we may send messengers throughout Israel.",
+      "ref": "1Sam 11:3"
+    }
+  ],
+  "status": "draft"
+}

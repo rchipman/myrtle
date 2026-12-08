@@ -1,0 +1,59 @@
+{
+  "id": "jonathan-at-michmash-quiz",
+  "idea": "jonathan-at-michmash",
+  "book": "1-samuel",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Why did Samuel say Saul's kingdom would not last?",
+      "choices": [
+        "He did not keep the LORD's command",
+        "He lost a battle",
+        "He married a Philistine",
+        "He moved to Jerusalem"
+      ],
+      "answer": 0,
+      "explanation": "Your kingdom will not endure ... because you have not kept the command of the LORD.",
+      "ref": "1Sam 13:14",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "Why did Israel have so few swords?",
+      "choices": [
+        "They had sold them",
+        "The Philistines would not let them have blacksmiths",
+        "They did not need them",
+        "Samuel forbade them"
+      ],
+      "answer": 1,
+      "explanation": "No blacksmith could be found in all the land of Israel, because the Philistines had said, The Hebrews must not be allowed to make swords or spears.",
+      "ref": "1Sam 13:19",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "What did Jonathan say about the LORD?",
+      "choices": [
+        "He only saves the strong",
+        "He is asleep",
+        "Nothing can hinder him from saving, by many or by few",
+        "He fights only at night"
+      ],
+      "answer": 2,
+      "explanation": "Nothing can hinder the LORD from saving, whether by many or by few.",
+      "ref": "1Sam 14:6",
+      "page": 2
+    },
+    {
+      "id": "q4",
+      "prompt": "What did Jonathan eat that broke Saul's oath?",
+      "choices": ["Bread", "Figs", "Meat", "Honey"],
+      "answer": 3,
+      "explanation": "He reached out the end of the staff in his hand, dipped it into the honeycomb, and put his hand to his mouth.",
+      "ref": "1Sam 14:27",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

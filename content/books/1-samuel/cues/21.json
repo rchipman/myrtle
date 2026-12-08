@@ -1,0 +1,50 @@
+{
+  "cues": [
+    {
+      "at": "1-6",
+      "to": "idea:bread-of-the-presence"
+    },
+    {
+      "at": "7-9",
+      "to": "name:doeg"
+    },
+    {
+      "at": "10-15",
+      "to": "event:david-at-gath"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-9",
+      "title": "Holy bread and a sword",
+      "place": "nob",
+      "cast": ["david", "ahimelech", "doeg"],
+      "notes": [
+        {
+          "at": "1",
+          "text": "Ahimelech trembles because David arrives alone. A famous commander with no men looked like trouble."
+        },
+        {
+          "at": "9",
+          "text": "Goliath's sword had been kept at the shrine, wrapped in a cloth behind the ephod."
+        }
+      ]
+    },
+    {
+      "at": "10-15",
+      "title": "David acts mad",
+      "place": "gath",
+      "cast": ["david", "achish"],
+      "notes": [
+        {
+          "at": "10",
+          "text": "Going to Gath with Goliath's sword shows how desperate David is."
+        },
+        {
+          "at": "13",
+          "text": "The heading of Psalm 34 ties that psalm to this moment, though it names the king Abimelech."
+        }
+      ]
+    }
+  ]
+}

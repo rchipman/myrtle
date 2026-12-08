@@ -1,0 +1,42 @@
+{
+  "id": "1-samuel-chapter-12",
+  "book": "1-samuel",
+  "chapter": 12,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What did Samuel ask the people to testify about him?",
+      "choices": [
+        "Whether he had won battles",
+        "Whether he had taken anyone's ox or donkey",
+        "How long he had lived",
+        "Who his father was"
+      ],
+      "answer": 1,
+      "explanation": "Whose ox or donkey have I taken? Whom have I cheated or oppressed?",
+      "ref": "1Sam 12:3"
+    },
+    {
+      "id": "q2",
+      "prompt": "What did the LORD send during the wheat harvest as a sign?",
+      "choices": ["Snow", "Locusts", "Thunder and rain", "A rainbow"],
+      "answer": 2,
+      "explanation": "Samuel called to the LORD, and on that day the LORD sent thunder and rain.",
+      "ref": "1Sam 12:18"
+    },
+    {
+      "id": "q3",
+      "prompt": "What did Samuel promise never to stop doing for the people?",
+      "choices": [
+        "Judging them",
+        "Fighting for them",
+        "Feeding them",
+        "Praying for them"
+      ],
+      "answer": 3,
+      "explanation": "As for me, far be it from me that I should sin against the LORD by ceasing to pray for you.",
+      "ref": "1Sam 12:23"
+    }
+  ],
+  "status": "draft"
+}

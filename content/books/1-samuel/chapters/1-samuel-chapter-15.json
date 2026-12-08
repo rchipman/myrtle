@@ -1,0 +1,42 @@
+{
+  "id": "1-samuel-chapter-15",
+  "book": "1-samuel",
+  "chapter": 15,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Which people did Saul warn to leave the Amalekites?",
+      "choices": [
+        "The Moabites",
+        "The Hittites",
+        "The Kenites",
+        "The Edomites"
+      ],
+      "answer": 2,
+      "explanation": "Saul said to the Kenites, Go on, get away from the Amalekites.",
+      "ref": "1Sam 15:6"
+    },
+    {
+      "id": "q2",
+      "prompt": "What did Saul set up for himself at Carmel?",
+      "choices": ["A tent", "An altar to Baal", "A watchtower", "A monument"],
+      "answer": 3,
+      "explanation": "Saul has gone to Carmel, and behold, he has set up a monument for himself.",
+      "ref": "1Sam 15:12"
+    },
+    {
+      "id": "q3",
+      "prompt": "What did Samuel hear that showed Saul had disobeyed?",
+      "choices": [
+        "The bleating of sheep",
+        "Trumpets",
+        "Singing",
+        "A crying child"
+      ],
+      "answer": 0,
+      "explanation": "What then is this bleating of sheep in my ears?",
+      "ref": "1Sam 15:14"
+    }
+  ],
+  "status": "draft"
+}

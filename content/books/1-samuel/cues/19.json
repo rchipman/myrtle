@@ -1,0 +1,54 @@
+{
+  "cues": [
+    {
+      "at": "1-7",
+      "to": "name:jonathan"
+    },
+    {
+      "at": "8-17",
+      "to": "event:michal-saves-david"
+    },
+    {
+      "at": "18-24",
+      "to": "name:naioth"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-7",
+      "title": "Jonathan speaks up",
+      "place": "gibeah",
+      "cast": ["jonathan", "saul", "david"],
+      "notes": [
+        {
+          "at": "6",
+          "text": "Saul swears an oath to spare David, but breaks it within a few verses."
+        }
+      ]
+    },
+    {
+      "at": "8-17",
+      "title": "Out the window",
+      "place": "gibeah",
+      "cast": ["saul", "david", "michal"],
+      "notes": [
+        {
+          "at": "13",
+          "text": "A household idol in David's house is a surprise. Rachel also stole her father's idols in Genesis 31."
+        }
+      ]
+    },
+    {
+      "at": "18-24",
+      "title": "Prophets at Naioth",
+      "place": "naioth",
+      "cast": ["samuel", "david", "saul"],
+      "notes": [
+        {
+          "at": "24",
+          "text": "The old saying from chapter 10 returns, now with a sad twist: Saul lies helpless before Samuel."
+        }
+      ]
+    }
+  ]
+}

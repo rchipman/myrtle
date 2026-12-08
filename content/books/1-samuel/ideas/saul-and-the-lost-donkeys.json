@@ -1,0 +1,103 @@
+{
+  "id": "saul-and-the-lost-donkeys",
+  "book": "1-samuel",
+  "arc": "a-king",
+  "order": 2,
+  "title": "Saul and the lost donkeys",
+  "body": [
+    "Saul son of Kish is a tall, handsome young man from the tribe of Benjamin. His father's donkeys wander off, and Saul spends three days looking for them. At last his servant suggests asking the seer in a nearby town. The seer is Samuel. God has already told him: tomorrow I will send you a man from Benjamin. Anoint him ruler over my people.",
+    "Samuel seats Saul at the head of a feast, and the next morning he pours oil on his head. Saul is amazed. Am I not from the smallest tribe? he asks. Later, at Mizpah, Samuel casts lots before all Israel. The lot falls on Saul, but he is **hiding among the baggage**. When they bring him out, he stands head and shoulders above everyone.",
+    "Not everyone is impressed. How can this man save us? some ask. Soon after, Nahash the Ammonite besieges Jabesh-gilead and threatens to gouge out every right eye. The Spirit of God rushes on Saul. He rallies the tribes, marches all night and rescues the town. At Gilgal the people crown him king, and Samuel gives a farewell speech."
+  ],
+  "heads": ["Anointed in secret", "The rescue of Jabesh"],
+  "verses": ["1Sam 9:1-27", "1Sam 10:1-27", "1Sam 11:1-12:25"],
+  "deeper": [
+    "The book tells three stories of how Saul became king: the private anointing (chapters 9 and 10), the lots at Mizpah (chapter 10) and the victory at Jabesh (chapter 11). André Lemaire thinks the third is probably the oldest tradition. Others read them as steps in one process, a private choice followed by public ones.",
+    "One Dead Sea Scroll of Samuel, 4QSam-a, has an extra paragraph before chapter 11 explaining that Nahash had already been gouging out the right eyes of Israelites east of the Jordan.",
+    "Saul's servant pays the seer with a quarter shekel of silver (1 Sam 9:8), a reminder that prophets in this period could be consulted for a fee.",
+    "The people of Jabesh never forget what Saul did for them. They will risk their lives for him at the end of the book (1 Sam 31:11-13)."
+  ],
+  "quotes": [
+    {
+      "ref": "1Sam 9:21",
+      "translation": "BSB",
+      "text": "Saul replied, “Am I not a Benjamite from the smallest tribe of Israel, and is not my clan the least of all the clans of Benjamin? So why would you say such a thing to me?”"
+    },
+    {
+      "ref": "1Sam 10:1",
+      "translation": "BSB",
+      "text": "Then Samuel took a flask of oil, poured it on Saul’s head, kissed him, and said, “Has not the LORD anointed you ruler over His inheritance?"
+    },
+    {
+      "ref": "1Sam 10:24",
+      "translation": "BSB",
+      "text": "Samuel said to all the people, “Do you see the one the LORD has chosen? There is no one like him among all the people.” And all the people shouted, “Long live the king!”"
+    }
+  ],
+  "whereToRead": [
+    "1Sam 9:1-27",
+    "1Sam 10:1-27",
+    "1Sam 11:1-15",
+    "1Sam 12:1-25"
+  ],
+  "claims": [
+    {
+      "text": "Saul was searching for his father's lost donkeys when he met Samuel.",
+      "certainty": "scripture",
+      "refs": ["1Sam 9:3", "1Sam 9:20"]
+    },
+    {
+      "text": "Samuel anointed Saul by pouring a flask of oil on his head.",
+      "certainty": "scripture",
+      "refs": ["1Sam 10:1"]
+    },
+    {
+      "text": "When the lot fell on Saul at Mizpah, he had hidden himself among the baggage.",
+      "certainty": "scripture",
+      "refs": ["1Sam 10:21-22"]
+    },
+    {
+      "text": "Nahash the Ammonite threatened to put out the right eye of everyone in Jabesh.",
+      "certainty": "scripture",
+      "refs": ["1Sam 11:2"]
+    },
+    {
+      "text": "After the victory, the people went to Gilgal and confirmed Saul as king.",
+      "certainty": "scripture",
+      "refs": ["1Sam 11:15"]
+    },
+    {
+      "text": "1 Samuel gives three accounts of how Saul became king, and scholars differ on how they fit together.",
+      "certainty": "debated",
+      "sources": ["wikipedia-saul"],
+      "positions": [
+        {
+          "label": "Separate traditions",
+          "text": "André Lemaire finds the third account, the victory at Jabesh, probably the most reliable tradition.",
+          "sources": ["wikipedia-saul"]
+        },
+        {
+          "label": "One process",
+          "text": "Others, such as the Pulpit Commentary, read the stories as a private selection followed by a public one.",
+          "sources": ["wikipedia-saul"]
+        }
+      ]
+    },
+    {
+      "text": "A Dead Sea Scroll of Samuel, 4QSam-a, has a paragraph about Nahash that is missing from the traditional Hebrew text.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-nahash-of-ammon", "wikipedia-dead-sea-scrolls"]
+    }
+  ],
+  "tags": {
+    "passages": ["1Sam 9:1-27", "1Sam 10:1-27", "1Sam 11:1-15", "1Sam 12:1-25"],
+    "people": ["saul", "samuel"],
+    "places": ["gibeah", "ramah", "mizpah", "jabesh", "gilgal"],
+    "themes": ["kingdom-of-god", "providence"]
+  },
+  "card": {
+    "summary": "Saul goes looking for lost donkeys and comes home anointed. Chosen by lot and proven at Jabesh, he becomes Israel's first king.",
+    "quote": 1
+  },
+  "status": "draft"
+}

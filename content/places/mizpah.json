@@ -1,0 +1,56 @@
+{
+  "kind": "place",
+  "id": "mizpah",
+  "name": "Mizpah",
+  "say": {
+    "respell": "MIZ-puh"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "מִצְפָּה",
+    "translit": "Mitspah"
+  },
+  "aliases": [],
+  "placeholder": "place-israel",
+  "summary": "A town of Benjamin where Israel gathered. Samuel prayed there, and there Saul was chosen king by lot.",
+  "claims": [
+    {
+      "text": "Israel gathered at Mizpah, and Samuel prayed for them.",
+      "certainty": "scripture",
+      "refs": ["1Sam 7:5-6"]
+    },
+    {
+      "text": "Samuel called the people to Mizpah, and Saul was chosen by lot.",
+      "certainty": "scripture",
+      "refs": ["1Sam 10:17-21"]
+    },
+    {
+      "text": "Its name means watchtower. Three sites near Jerusalem are often proposed for it.",
+      "certainty": "debated",
+      "sources": ["wikipedia-mizpah-in-benjamin"],
+      "positions": [
+        {
+          "label": "Tell en-Nasbeh",
+          "text": "A mound about 7.5 miles north of Jerusalem, the site most often named.",
+          "sources": ["wikipedia-mizpah-in-benjamin"]
+        },
+        {
+          "label": "Nabi Samwil or Shuafat",
+          "text": "Others suggest Nabi Samwil, a high hill about 5 miles northwest of Jerusalem, or the village of Shuafat.",
+          "sources": ["wikipedia-mizpah-in-benjamin"]
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "passages": ["Judg 20:1", "1Sam 7:5-16", "1Sam 10:17"],
+    "people": ["samuel", "saul"]
+  },
+  "location": {
+    "lat": 31.885136,
+    "lon": 35.216417,
+    "confidence": "certain",
+    "sources": ["openbible-geocoding"]
+  },
+  "status": "draft"
+}

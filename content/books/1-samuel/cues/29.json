@@ -1,0 +1,32 @@
+{
+  "cues": [
+    {
+      "at": "1-5",
+      "to": "thing",
+      "title": "Not trusted",
+      "text": "The Philistine commanders see Hebrews in their ranks and refuse to fight beside them."
+    },
+    {
+      "at": "6-11",
+      "to": "event:david-sent-back"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-11",
+      "title": "Sent home from Aphek",
+      "place": "aphek",
+      "cast": ["achish", "david"],
+      "notes": [
+        {
+          "at": "5",
+          "text": "The song about David's ten thousands follows him even here. He is famous for killing Philistines."
+        },
+        {
+          "at": "8",
+          "text": "David protests, but being sent home spares him from fighting his own people."
+        }
+      ]
+    }
+  ]
+}

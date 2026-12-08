@@ -1,0 +1,52 @@
+{
+  "cues": [
+    {
+      "at": "1-9",
+      "to": "event:elders-ask-for-a-king"
+    },
+    {
+      "at": "10-18",
+      "to": "thing",
+      "title": "The ways of a king",
+      "text": "Samuel warns that a king will take sons for his army, daughters for his kitchen, and a tenth of everything."
+    },
+    {
+      "at": "19-22",
+      "to": "idea:give-us-a-king"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-9",
+      "title": "Samuel's sons",
+      "place": "ramah",
+      "cast": ["samuel", "joel", "abijah-1sam-8-2"],
+      "notes": [
+        {
+          "at": "3",
+          "text": "Taking bribes was forbidden by the Law (Deuteronomy 16:19). Like Eli's sons, Samuel's did not follow their father."
+        },
+        {
+          "at": "7",
+          "text": "God tells Samuel the people are rejecting God, not him."
+        }
+      ]
+    },
+    {
+      "at": "10-22",
+      "title": "Like all the nations",
+      "place": "ramah",
+      "cast": ["samuel"],
+      "notes": [
+        {
+          "at": "11",
+          "text": "The word ways can also mean rights or rules. Samuel is reading out what a king will claim as his due."
+        },
+        {
+          "at": "20",
+          "text": "They want a king to fight their battles, though God had been fighting for them (7:10)."
+        }
+      ]
+    }
+  ]
+}

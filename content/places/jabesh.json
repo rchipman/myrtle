@@ -1,0 +1,49 @@
+{
+  "kind": "place",
+  "id": "jabesh",
+  "name": "Jabesh-gilead",
+  "say": {
+    "respell": "JAY-besh GIL-ee-ud"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "יָבֵשׁ",
+    "translit": "Yavesh Gilʿad"
+  },
+  "aliases": ["Jabesh"],
+  "placeholder": "place-israel",
+  "summary": "A town east of the Jordan. Saul rescued it from the Ammonites, and its men later carried his body home to bury it.",
+  "claims": [
+    {
+      "text": "Nahash the Ammonite besieged Jabesh-gilead.",
+      "certainty": "scripture",
+      "refs": ["1Sam 11:1"]
+    },
+    {
+      "text": "Saul rescued the town.",
+      "certainty": "scripture",
+      "refs": ["1Sam 11:11"]
+    },
+    {
+      "text": "Its men took the bodies of Saul and his sons from Beth-shan and buried them.",
+      "certainty": "scripture",
+      "refs": ["1Sam 31:11-13"]
+    },
+    {
+      "text": "Jabesh means dry. The town was in Gilead, in what is now northwest Jordan.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-jabesh-gilead"]
+    }
+  ],
+  "tags": {
+    "passages": ["Judg 21:8-14", "1Sam 11", "1Sam 31:11-13", "2Sam 2:4-7"],
+    "people": ["saul"]
+  },
+  "location": {
+    "lat": 32.40237,
+    "lon": 35.6823,
+    "confidence": "likely",
+    "sources": ["openbible-geocoding"]
+  },
+  "status": "draft"
+}

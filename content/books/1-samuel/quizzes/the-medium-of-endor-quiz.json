@@ -1,0 +1,64 @@
+{
+  "id": "the-medium-of-endor-quiz",
+  "idea": "the-medium-of-endor",
+  "book": "1-samuel",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "How did the LORD answer Saul before Endor?",
+      "choices": [
+        "He did not answer",
+        "By a dream",
+        "By Urim",
+        "Through a prophet"
+      ],
+      "answer": 0,
+      "explanation": "He inquired of the LORD, but the LORD did not answer him by dreams or Urim or prophets.",
+      "ref": "1Sam 28:6",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What did the woman see coming up?",
+      "choices": [
+        "A young soldier",
+        "An old man wearing a robe",
+        "A bright light",
+        "A fiery chariot"
+      ],
+      "answer": 1,
+      "explanation": "An old man is coming up, she replied. And he is wearing a robe.",
+      "ref": "1Sam 28:14",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "What did Samuel tell Saul about tomorrow?",
+      "choices": [
+        "He would win",
+        "David would surrender",
+        "He and his sons would be with Samuel",
+        "The rains would come"
+      ],
+      "answer": 2,
+      "explanation": "Tomorrow you and your sons will be with me.",
+      "ref": "1Sam 28:19",
+      "page": 3
+    },
+    {
+      "id": "q4",
+      "prompt": "What did the woman do for Saul before he left?",
+      "choices": [
+        "She hid him",
+        "She anointed him",
+        "She warned Jonathan",
+        "She cooked him a meal"
+      ],
+      "answer": 3,
+      "explanation": "The woman had a fattened calf at her house, and she quickly slaughtered it. She also took flour, kneaded it, and baked unleavened bread.",
+      "ref": "1Sam 28:24",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,44 @@
+{
+  "kind": "person",
+  "id": "abigail",
+  "name": "Abigail",
+  "say": {
+    "respell": "AB-ih-gayl"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "אֲבִיגַיִל",
+    "translit": "ʾAvigayil"
+  },
+  "aliases": [],
+  "placeholder": "woman",
+  "summary": "The wise wife of Nabal of Carmel. She stopped David from taking revenge, and after Nabal died she became David's wife.",
+  "claims": [
+    {
+      "text": "Abigail was intelligent and beautiful, but her husband Nabal was harsh.",
+      "certainty": "scripture",
+      "refs": ["1Sam 25:3"]
+    },
+    {
+      "text": "She met David on the road with food and turned him back from bloodshed.",
+      "certainty": "scripture",
+      "refs": ["1Sam 25:18-35"]
+    },
+    {
+      "text": "After Nabal died, David took her as his wife.",
+      "certainty": "scripture",
+      "refs": ["1Sam 25:39-42"]
+    },
+    {
+      "text": "Her son with David is named Chileab in Samuel and Daniel in Chronicles.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-abigail"]
+    }
+  ],
+  "tags": {
+    "passages": ["1Sam 25", "1Sam 30:5", "2Sam 3:3"],
+    "people": ["david", "nabal"],
+    "places": ["carmel"]
+  },
+  "status": "draft"
+}

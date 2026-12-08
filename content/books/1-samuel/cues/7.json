@@ -1,0 +1,62 @@
+{
+  "cues": [
+    {
+      "at": "1-2",
+      "to": "event:ark-at-kiriath-jearim"
+    },
+    {
+      "at": "3-11",
+      "to": "name:samuel"
+    },
+    {
+      "at": "12-17",
+      "to": "idea:ebenezer"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-2",
+      "title": "Twenty years",
+      "place": "kiriath-jearim",
+      "cast": ["abinadab-1sam-7-1", "eleazar-1sam-7-1"],
+      "notes": [
+        {
+          "at": "2",
+          "text": "The ark stays here until David brings it to Jerusalem (2 Samuel 6)."
+        }
+      ]
+    },
+    {
+      "at": "3-11",
+      "title": "Turning back at Mizpah",
+      "place": "mizpah",
+      "cast": ["samuel"],
+      "notes": [
+        {
+          "at": "4",
+          "text": "Baal and Ashtoreth were the god and goddess of the Canaanites, linked with rain and fertility."
+        },
+        {
+          "at": "6",
+          "text": "Pouring out water before the LORD is not a rite found in the Law. It may picture hearts poured out in sorrow."
+        }
+      ]
+    },
+    {
+      "at": "12-17",
+      "title": "The stone of help",
+      "place": "mizpah",
+      "cast": ["samuel"],
+      "notes": [
+        {
+          "at": "12",
+          "text": "Ebenezer is the same name as the place where Israel lost the ark in chapter 4. Now it marks a victory."
+        },
+        {
+          "at": "16",
+          "text": "Bethel, Gilgal and Mizpah were all old places of worship, close together in the hills north of Jerusalem."
+        }
+      ]
+    }
+  ]
+}

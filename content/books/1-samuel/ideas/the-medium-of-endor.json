@@ -1,0 +1,112 @@
+{
+  "id": "the-medium-of-endor",
+  "book": "1-samuel",
+  "arc": "gilboa",
+  "order": 1,
+  "title": "The medium of Endor",
+  "body": [
+    "Samuel is dead, and Saul has driven the mediums out of the land. Now the Philistines gather at Shunem, and Saul sees their army and trembles. He asks the LORD what to do, but there is no answer, not by dreams, nor by the sacred lots, nor by prophets. So Saul disguises himself and goes by night to a woman at Endor who calls up the dead.",
+    "Bring up Samuel, Saul tells her. Then the woman sees something and screams. You are Saul! she cries. Saul tells her not to fear. I see a god coming up out of the earth, she says, **an old man wearing a robe.** Saul knows it is Samuel and bows to the ground. Why have you disturbed me? the figure asks.",
+    "The message is the one Saul feared. The LORD has torn the kingdom from you and given it to David. Tomorrow you and your sons will be with me. Saul falls flat on the ground, weak with fear and hunger. The woman and his servants urge him to eat. She kills her fattened calf and bakes bread for him, and that night Saul goes out to his last battle."
+  ],
+  "heads": ["An old man in a robe", "A last meal"],
+  "verses": ["1Sam 28:1-10", "1Sam 28:11-14", "1Sam 28:15-25"],
+  "deeper": [
+    "The Hebrew calls her a woman who is mistress of an ob, a spirit of the dead. Joseph Blenkinsopp argues that witch is a later Christian label, and that she was a traditional spirit-medium, not a practitioner of harmful magic.",
+    "Josephus praised the woman's generosity. Though Saul had banned her trade, she showed him compassion and gave him the only calf she had.",
+    "Rashi, quoting an old midrash, says the woman screamed because Samuel came up upright, not in the way the dead usually rose, and so she guessed her guest was the king.",
+    "1 Chronicles 10:13 says Saul died partly because he consulted a medium instead of the LORD."
+  ],
+  "quotes": [
+    {
+      "ref": "1Sam 28:6",
+      "translation": "BSB",
+      "text": "He inquired of the LORD, but the LORD did not answer him by dreams or Urim or prophets."
+    },
+    {
+      "ref": "1Sam 28:12-14",
+      "translation": "BSB",
+      "text": "But when the woman saw Samuel, she cried out in a loud voice and said to Saul, “Why have you deceived me? You are Saul!” “Do not be afraid,” the king replied. “What do you see?” “I see a god coming up out of the earth,” the woman answered. “What does he look like?” asked Saul. “An old man is coming up,” she replied. “And he is wearing a robe.” So Saul knew that it was Samuel, and he bowed facedown in reverence."
+    },
+    {
+      "ref": "1Sam 28:20",
+      "translation": "BSB",
+      "text": "Immediately Saul fell flat on the ground, terrified by the words of Samuel. And his strength was gone, because he had not eaten anything all that day and night."
+    }
+  ],
+  "whereToRead": ["1Sam 28:1-25", "1Chr 10:13-14"],
+  "claims": [
+    {
+      "text": "Saul had removed the mediums and spiritists from the land.",
+      "certainty": "scripture",
+      "refs": ["1Sam 28:3"]
+    },
+    {
+      "text": "The LORD did not answer Saul by dreams, by Urim or by prophets.",
+      "certainty": "scripture",
+      "refs": ["1Sam 28:6"]
+    },
+    {
+      "text": "The woman cried out when she saw Samuel and realized her guest was Saul.",
+      "certainty": "scripture",
+      "refs": ["1Sam 28:12"]
+    },
+    {
+      "text": "Samuel said the LORD had torn the kingdom from Saul and given it to David.",
+      "certainty": "scripture",
+      "refs": ["1Sam 28:17"]
+    },
+    {
+      "text": "The woman killed her fattened calf and baked bread for Saul before he left.",
+      "certainty": "scripture",
+      "refs": ["1Sam 28:24-25"]
+    },
+    {
+      "text": "1 Chronicles says Saul died partly because he consulted a medium for guidance.",
+      "certainty": "scripture",
+      "refs": ["1Chr 10:13"]
+    },
+    {
+      "text": "Readers have long disagreed about who or what appeared to Saul at Endor.",
+      "certainty": "debated",
+      "sources": [
+        "wikipedia-witch-of-endor",
+        "greer-mitchell-belly-myther",
+        "sefaria-rashi-on-i-samuel-28-12"
+      ],
+      "positions": [
+        {
+          "label": "Really Samuel",
+          "text": "Origen argued that Samuel himself was really raised. The Talmud and Midrash also take it as Samuel, and Joyce Baldwin notes that the woman's scream suggests God did something she did not expect.",
+          "sources": ["greer-mitchell-belly-myther", "wikipedia-witch-of-endor"]
+        },
+        {
+          "label": "A spirit in disguise",
+          "text": "Eustathius of Antioch answered Origen that a demon took Samuel's form. Martin Luther called it the devil's ghost, and John Calvin said it was not the real Samuel but a specter.",
+          "sources": ["greer-mitchell-belly-myther", "wikipedia-witch-of-endor"]
+        },
+        {
+          "label": "A trick",
+          "text": "The Greek Septuagint calls her a ventriloquist, which may mean the translators thought she spoke the voice herself.",
+          "sources": ["wikipedia-witch-of-endor", "wikipedia-septuagint"]
+        }
+      ]
+    },
+    {
+      "text": "Josephus praised the woman of Endor for her kindness to Saul.",
+      "certainty": "tradition",
+      "sources": ["josephus-antiquities-6"]
+    }
+  ],
+  "tags": {
+    "passages": ["1Sam 28:1-25"],
+    "people": ["saul", "samuel"],
+    "places": ["en-dor", "mount-gilboa"],
+    "themes": ["sin", "providence"]
+  },
+  "card": {
+    "summary": "Facing the Philistines and silence from God, Saul visits a medium at Endor. A figure like Samuel rises and tells him he will die tomorrow.",
+    "quote": 0
+  },
+  "status": "draft"
+}

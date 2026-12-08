@@ -1,0 +1,59 @@
+{
+  "id": "the-glory-has-departed-quiz",
+  "idea": "the-glory-has-departed",
+  "book": "1-samuel",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Why did the elders bring the ark into battle?",
+      "choices": [
+        "So that it might save them from their enemies",
+        "To give it to the Philistines",
+        "To move it to Jerusalem",
+        "To clean it"
+      ],
+      "answer": 0,
+      "explanation": "Let us bring the ark of the covenant of the LORD from Shiloh, so that it may go with us to save us.",
+      "ref": "1Sam 4:3",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What happened to Eli when he heard the ark was captured?",
+      "choices": [
+        "He went to war",
+        "He fell and broke his neck",
+        "He became king",
+        "He went to find it"
+      ],
+      "answer": 1,
+      "explanation": "As soon as the ark of God was mentioned, Eli fell backward from his chair, broke his neck and died.",
+      "ref": "1Sam 4:18",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "What did Phinehas's wife name her son?",
+      "choices": ["Samuel", "Ahitub", "Ichabod", "Jonathan"],
+      "answer": 2,
+      "explanation": "She named the boy Ichabod, saying, The glory has departed from Israel.",
+      "ref": "1Sam 4:21",
+      "page": 3
+    },
+    {
+      "id": "q4",
+      "prompt": "Who were Eli's two sons killed in the battle?",
+      "choices": [
+        "Joel and Abijah",
+        "Saul and Jonathan",
+        "Nadab and Abihu",
+        "Hophni and Phinehas"
+      ],
+      "answer": 3,
+      "explanation": "The ark of God was captured, and Eli's two sons, Hophni and Phinehas, died.",
+      "ref": "1Sam 4:11",
+      "page": 1
+    }
+  ],
+  "status": "draft"
+}

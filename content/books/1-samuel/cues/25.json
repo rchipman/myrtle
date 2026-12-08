@@ -1,0 +1,80 @@
+{
+  "cues": [
+    {
+      "at": "1",
+      "to": "name:samuel"
+    },
+    {
+      "at": "2-13",
+      "to": "name:nabal"
+    },
+    {
+      "at": "14-35",
+      "to": "idea:abigail"
+    },
+    {
+      "at": "36-44",
+      "to": "thing",
+      "title": "A widow becomes a wife",
+      "text": "After Nabal dies, David asks Abigail to marry him, and she comes with five servant girls."
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1",
+      "title": "Samuel dies",
+      "place": "ramah",
+      "cast": ["samuel"],
+      "notes": [
+        {
+          "at": "1",
+          "text": "The book gives Samuel one short line. All Israel mourns him."
+        }
+      ]
+    },
+    {
+      "at": "2-13",
+      "title": "Shearing time",
+      "place": "carmel",
+      "cast": ["nabal", "david"],
+      "notes": [
+        {
+          "at": "8",
+          "text": "Shearing time was a feast. David's men had guarded Nabal's shepherds and expect a share."
+        },
+        {
+          "at": "10",
+          "text": "Nabal acts as if he has never heard of David, though David is already famous."
+        }
+      ]
+    },
+    {
+      "at": "14-35",
+      "title": "Abigail rides out",
+      "place": "carmel",
+      "cast": ["abigail", "david"],
+      "notes": [
+        {
+          "at": "25",
+          "text": "Nabal sounds like the Hebrew word for fool."
+        },
+        {
+          "at": "29",
+          "text": "The bundle of the living is a picture of life kept safe by God. It is still used on Jewish gravestones."
+        }
+      ]
+    },
+    {
+      "at": "36-44",
+      "title": "Nabal's end",
+      "place": "carmel",
+      "cast": ["nabal", "abigail", "david", "michal", "palti"],
+      "notes": [
+        {
+          "at": "44",
+          "text": "While David is on the run, Saul gives Michal to another man. David will take her back in 2 Samuel 3."
+        }
+      ]
+    }
+  ]
+}

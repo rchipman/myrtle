@@ -1,0 +1,31 @@
+{
+  "id": "bread-of-the-presence",
+  "kind": "word",
+  "placeholder": "artifact-altar",
+  "term": "Bread of the Presence",
+  "forms": ["consecrated bread", "showbread", "holy bread"],
+  "summary": "Twelve loaves kept on a table before the LORD in the tabernacle and changed every Sabbath. David ate some when he fled from Saul.",
+  "body": [
+    "The Bread of the Presence was twelve loaves set out in two rows on a gold table in the tabernacle. Each Sabbath fresh loaves replaced the old ones, and the priests ate the old bread in a holy place. Older English Bibles call it showbread.",
+    "At Nob, the priest Ahimelech had nothing else to give David's hungry men, so he gave them this holy bread (1 Samuel 21:6). Jesus later pointed to the story when people complained that his disciples picked grain on the Sabbath (Mark 2:25-26)."
+  ],
+  "refs": ["Lev 24:5-9", "1Sam 21:1-6", "Mark 2:25-26"],
+  "claims": [
+    {
+      "text": "Every Sabbath the bread was set out before the LORD.",
+      "certainty": "scripture",
+      "refs": ["Lev 24:8"]
+    },
+    {
+      "text": "Ahimelech gave David the Bread of the Presence, since there was no other bread.",
+      "certainty": "scripture",
+      "refs": ["1Sam 21:6"]
+    },
+    {
+      "text": "Twelve loaves of fine flour were set in two rows, and the priests ate them each week. Presence bread is a closer translation than showbread.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-showbread"]
+    }
+  ],
+  "status": "draft"
+}

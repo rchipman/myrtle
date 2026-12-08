@@ -1,0 +1,44 @@
+{
+  "kind": "place",
+  "id": "elah-valley",
+  "name": "Valley of Elah",
+  "say": {
+    "respell": "EE-luh"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "עֵמֶק הָאֵלָה",
+    "translit": "ʿEmeq haʾElah"
+  },
+  "aliases": ["Elah Valley"],
+  "placeholder": "place-israel",
+  "summary": "A wide valley in the low hills west of Bethlehem. The armies of Israel and the Philistines faced each other here when David fought Goliath.",
+  "claims": [
+    {
+      "text": "Saul and Israel camped in the Valley of Elah.",
+      "certainty": "scripture",
+      "refs": ["1Sam 17:2"]
+    },
+    {
+      "text": "The Philistines were on one hill and Israel on another, with the valley between them.",
+      "certainty": "scripture",
+      "refs": ["1Sam 17:3"]
+    },
+    {
+      "text": "Its name means valley of the terebinth tree. Azekah, Socoh and Khirbet Qeiyafa sit around it.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-valley-of-elah"]
+    }
+  ],
+  "tags": {
+    "passages": ["1Sam 17:1-3", "1Sam 17:19", "1Sam 21:9"],
+    "people": ["david", "goliath", "saul"]
+  },
+  "location": {
+    "lat": 31.67542,
+    "lon": 34.99802,
+    "confidence": "certain",
+    "sources": ["openbible-geocoding"]
+  },
+  "status": "draft"
+}

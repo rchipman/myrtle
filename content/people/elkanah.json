@@ -1,0 +1,44 @@
+{
+  "kind": "person",
+  "id": "elkanah",
+  "name": "Elkanah",
+  "say": {
+    "respell": "el-KAY-nuh"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "אֶלְקָנָה",
+    "translit": "ʾElqanah"
+  },
+  "aliases": [],
+  "placeholder": "man",
+  "summary": "A man of Ramah, the husband of Hannah and Peninnah and the father of Samuel. Every year he went up to Shiloh to worship.",
+  "claims": [
+    {
+      "text": "Elkanah was from Ramathaim-zophim in the hill country of Ephraim.",
+      "certainty": "scripture",
+      "refs": ["1Sam 1:1"]
+    },
+    {
+      "text": "He went up every year to worship at Shiloh.",
+      "certainty": "scripture",
+      "refs": ["1Sam 1:3"]
+    },
+    {
+      "text": "Am I not better to you than ten sons? he asked Hannah.",
+      "certainty": "scripture",
+      "refs": ["1Sam 1:8"]
+    },
+    {
+      "text": "His name means God has acquired.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-elkanah"]
+    }
+  ],
+  "tags": {
+    "passages": ["1Sam 1:1-2:20"],
+    "people": ["hannah", "samuel"],
+    "places": ["ramah", "shiloh"]
+  },
+  "status": "draft"
+}

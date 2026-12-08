@@ -1,0 +1,54 @@
+{
+  "kind": "person",
+  "id": "samuel",
+  "name": "Samuel",
+  "say": {
+    "respell": "SAM-yoo-ul"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "שְׁמוּאֵל",
+    "translit": "Shemuʾel"
+  },
+  "aliases": [],
+  "placeholder": "man",
+  "summary": "Hannah's son, raised at the shrine in Shiloh. He was a prophet and the last judge of Israel, and he anointed both Saul and David as king.",
+  "claims": [
+    {
+      "text": "Hannah named him Samuel, because she had asked the LORD for him.",
+      "certainty": "scripture",
+      "refs": ["1Sam 1:20"]
+    },
+    {
+      "text": "The LORD called Samuel by name in the night at Shiloh.",
+      "certainty": "scripture",
+      "refs": ["1Sam 3:4-10"]
+    },
+    {
+      "text": "Samuel judged Israel all the days of his life, going on a yearly circuit from Ramah.",
+      "certainty": "scripture",
+      "refs": ["1Sam 7:15-17"]
+    },
+    {
+      "text": "Samuel anointed Saul, and later anointed David in Bethlehem.",
+      "certainty": "scripture",
+      "refs": ["1Sam 10:1", "1Sam 16:13"]
+    },
+    {
+      "text": "All Israel mourned Samuel and buried him at Ramah.",
+      "certainty": "scripture",
+      "refs": ["1Sam 25:1"]
+    },
+    {
+      "text": "Samuel is honored as a prophet in Judaism, Christianity and Islam.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-samuel"]
+    }
+  ],
+  "tags": {
+    "passages": ["1Sam 1-16", "1Sam 19:18-24", "1Sam 25:1", "1Sam 28:3-20"],
+    "people": ["hannah", "elkanah", "eli", "saul", "david"],
+    "places": ["ramah", "shiloh", "mizpah"]
+  },
+  "status": "draft"
+}

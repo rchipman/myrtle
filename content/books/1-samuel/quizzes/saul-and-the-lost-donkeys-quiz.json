@@ -1,0 +1,59 @@
+{
+  "id": "saul-and-the-lost-donkeys-quiz",
+  "idea": "saul-and-the-lost-donkeys",
+  "book": "1-samuel",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What was Saul looking for when he met Samuel?",
+      "choices": [
+        "His father's donkeys",
+        "A lost sheep",
+        "His brother",
+        "A sword"
+      ],
+      "answer": 0,
+      "explanation": "One day the donkeys of Saul's father Kish wandered off, and Kish said to his son Saul, Take one of the servants and go look for the donkeys.",
+      "ref": "1Sam 9:3",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "Where was Saul hiding when the lot fell on him?",
+      "choices": [
+        "In a cave",
+        "Among the baggage",
+        "Under a tree",
+        "In the temple"
+      ],
+      "answer": 1,
+      "explanation": "He has hidden himself among the baggage.",
+      "ref": "1Sam 10:22",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "What did Nahash threaten to do to the people of Jabesh?",
+      "choices": [
+        "Burn their crops",
+        "Take their children",
+        "Put out their right eyes",
+        "Steal their sheep"
+      ],
+      "answer": 2,
+      "explanation": "I will make a treaty with you on one condition, that I may put out everyone's right eye.",
+      "ref": "1Sam 11:2",
+      "page": 3
+    },
+    {
+      "id": "q4",
+      "prompt": "Where did the people confirm Saul as king?",
+      "choices": ["Bethlehem", "Jerusalem", "Shiloh", "Gilgal"],
+      "answer": 3,
+      "explanation": "So all the people went to Gilgal and confirmed Saul as king in the presence of the LORD.",
+      "ref": "1Sam 11:15",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}
