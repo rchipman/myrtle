@@ -1,0 +1,49 @@
+{
+  "kind": "person",
+  "id": "naaman",
+  "name": "Naaman",
+  "say": {
+    "respell": "NAY-uh-mun"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "נַעֲמָן",
+    "translit": "Naʿaman"
+  },
+  "aliases": [],
+  "placeholder": "man",
+  "summary": "The commander of the army of Aram, a great soldier with a skin disease. At Elisha's word he washed seven times in the Jordan and was healed.",
+  "claims": [
+    {
+      "text": "Naaman, commander of the army of the king of Aram, was highly regarded and a mighty man of valor, but he had leprosy.",
+      "certainty": "scripture",
+      "refs": ["2Kgs 5:1"]
+    },
+    {
+      "text": "Elisha told him to wash seven times in the Jordan. Naaman was angry at first, but his servants persuaded him, and his flesh was restored.",
+      "certainty": "scripture",
+      "refs": ["2Kgs 5:10-14"]
+    },
+    {
+      "text": "Naaman returned and declared there was no God in all the earth except in Israel.",
+      "certainty": "scripture",
+      "refs": ["2Kgs 5:15"]
+    },
+    {
+      "text": "Jesus named Naaman the Syrian as the only leper cleansed in Elisha's time.",
+      "certainty": "scripture",
+      "refs": ["Luke 4:27"]
+    },
+    {
+      "text": "The Hebrew word for his disease is tzaraath, a skin disease often translated as leprosy.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-naaman"]
+    }
+  ],
+  "tags": {
+    "passages": ["2Kgs 5:1-19", "Luke 4:27"],
+    "people": ["elisha"],
+    "places": ["jordan-river"]
+  },
+  "status": "draft"
+}

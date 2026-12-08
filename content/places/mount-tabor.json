@@ -1,0 +1,62 @@
+{
+  "kind": "place",
+  "id": "mount-tabor",
+  "name": "Mount Tabor",
+  "say": {
+    "respell": "TAY-ber"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "תָּבוֹר",
+    "translit": "Tavor"
+  },
+  "aliases": ["Tabor"],
+  "placeholder": "place-israel",
+  "summary": "A dome-shaped hill rising alone at the east end of the Jezreel Valley. Barak gathered Israel's army there, and an old tradition places the Transfiguration on it.",
+  "claims": [
+    {
+      "text": "Deborah sent Barak to Mount Tabor with ten thousand men, and he came down from it to fight Sisera.",
+      "certainty": "scripture",
+      "refs": ["Judg 4:6", "Judg 4:14"]
+    },
+    {
+      "text": "A psalm pictures Tabor and Hermon shouting for joy at God's name.",
+      "certainty": "scripture",
+      "refs": ["Ps 89:12"]
+    },
+    {
+      "text": "The hill rises steeply from flat ground to 575 meters (1,886 feet), at the east end of the Jezreel Valley.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-mount-tabor"]
+    },
+    {
+      "text": "Which mountain saw the Transfiguration is debated. The Gospels say only \"a high mountain\" (Matthew 17:1).",
+      "certainty": "debated",
+      "sources": ["wikipedia-mount-tabor", "wikipedia-mount-hermon"],
+      "positions": [
+        {
+          "label": "Mount Tabor",
+          "text": "Origen, in the 3rd century, is the earliest writer known to name Tabor, and it became the traditional site.",
+          "sources": ["wikipedia-mount-tabor"]
+        },
+        {
+          "label": "Mount Hermon",
+          "text": "Some writers, such as R. T. France, think Hermon a likely site.",
+          "sources": ["wikipedia-mount-hermon"]
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "passages": ["Judg 4:6-14", "Ps 89:12", "Matt 17:1-8"],
+    "people": ["jesus", "peter"],
+    "places": ["mount-hermon", "nain"]
+  },
+  "location": {
+    "lat": 32.68625,
+    "lon": 35.392917,
+    "confidence": "certain",
+    "sources": ["openbible-geocoding"]
+  },
+  "status": "draft"
+}

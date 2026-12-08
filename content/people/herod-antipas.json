@@ -1,0 +1,59 @@
+{
+  "kind": "person",
+  "id": "herod-antipas",
+  "name": "Herod Antipas",
+  "say": {
+    "respell": "HAIR-ud AN-tih-pus"
+  },
+  "original": {
+    "lang": "greek",
+    "text": "Ἡρῴδης",
+    "translit": "Hērōdēs"
+  },
+  "aliases": ["Herod the tetrarch", "Antipas"],
+  "placeholder": "roman",
+  "summary": "A son of Herod the Great who ruled Galilee under Rome. He had John the Baptist beheaded and questioned Jesus before the crucifixion.",
+  "claims": [
+    {
+      "text": "Luke names Herod as tetrarch of Galilee when John the Baptist began to preach.",
+      "certainty": "scripture",
+      "refs": ["Luke 3:1"]
+    },
+    {
+      "text": "Herod married Herodias, his brother Philip's wife. John told him it was not lawful, and Herod later had John beheaded in prison.",
+      "certainty": "scripture",
+      "refs": ["Mark 6:17-28"]
+    },
+    {
+      "text": "Jesus called Herod \"that fox\" when told Herod wanted to kill him.",
+      "certainty": "scripture",
+      "refs": ["Luke 13:31-32"]
+    },
+    {
+      "text": "Pilate sent Jesus to Herod, who questioned and mocked him and sent him back. That day Herod and Pilate became friends.",
+      "certainty": "scripture",
+      "refs": ["Luke 23:6-12"]
+    },
+    {
+      "text": "Herod Antipas lived from about 20 BC to about AD 39. He was a son of Herod the Great and ruled Galilee and Perea as tetrarch, meaning \"ruler of a quarter.\"",
+      "certainty": "consensus",
+      "sources": ["wikipedia-herod-antipas"]
+    },
+    {
+      "text": "He built Tiberias on the Sea of Galilee as his capital. According to Josephus, the emperor Caligula sent him into exile in Gaul in AD 39.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-herod-antipas"]
+    }
+  ],
+  "tags": {
+    "passages": ["Luke 3:1", "Mark 6:14-29", "Luke 13:31-32", "Luke 23:6-12"],
+    "people": [
+      "herod-the-great",
+      "john-the-baptist",
+      "jesus",
+      "pontius-pilate"
+    ],
+    "places": ["galilee", "sea-of-galilee"]
+  },
+  "status": "draft"
+}

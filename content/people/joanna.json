@@ -1,0 +1,39 @@
+{
+  "kind": "person",
+  "id": "joanna",
+  "name": "Joanna",
+  "say": {
+    "respell": "jo-AN-uh"
+  },
+  "original": {
+    "lang": "greek",
+    "text": "Ἰωάννα",
+    "translit": "Iōanna"
+  },
+  "aliases": [],
+  "placeholder": "woman-first-century",
+  "summary": "A woman Jesus healed who helped support him from her own means. Her husband Chuza managed Herod's household. She was among the women at the empty tomb.",
+  "claims": [
+    {
+      "text": "Joanna was among the women healed by Jesus who traveled with him and supported the group from their own means. She was the wife of Chuza, the manager of Herod's household.",
+      "certainty": "scripture",
+      "refs": ["Luke 8:1-3"]
+    },
+    {
+      "text": "Joanna was one of the women who found the tomb empty and told the apostles.",
+      "certainty": "scripture",
+      "refs": ["Luke 24:1-3", "Luke 24:10"]
+    },
+    {
+      "text": "In Orthodox tradition she is honored as one of the Myrrhbearers, the women who brought spices to the tomb.",
+      "certainty": "tradition",
+      "sources": ["wikipedia-joanna-wife-of-chuza"]
+    }
+  ],
+  "tags": {
+    "passages": ["Luke 8:1-3", "Luke 24:1-10"],
+    "people": ["jesus", "mary-magdalene", "herod-antipas"],
+    "themes": ["discipleship", "resurrection"]
+  },
+  "status": "draft"
+}

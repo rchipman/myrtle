@@ -1,0 +1,40 @@
+{
+  "kind": "place",
+  "id": "chorazin",
+  "name": "Chorazin",
+  "say": {
+    "respell": "kor-AY-zin"
+  },
+  "original": {
+    "lang": "greek",
+    "text": "Χοραζίν",
+    "translit": "Chorazin"
+  },
+  "aliases": ["Korazim"],
+  "placeholder": "place-roman",
+  "summary": "A village in the hills above the Sea of Galilee. Jesus pronounced woe on it because it did not repent after seeing his miracles.",
+  "claims": [
+    {
+      "text": "Jesus said, \"Woe to you, Chorazin!\" because it had seen his miracles and not repented.",
+      "certainty": "scripture",
+      "refs": ["Matt 11:20-21", "Luke 10:13"]
+    },
+    {
+      "text": "Chorazin stood on the Korazim Plateau above the north shore of the Sea of Galilee, about 2.5 miles (4 km) from Capernaum. Its ruins, built mostly of black basalt, have a synagogue at the center.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-chorazin"]
+    }
+  ],
+  "tags": {
+    "passages": ["Matt 11:20-24", "Luke 10:13-15"],
+    "people": ["jesus"],
+    "places": ["capernaum", "bethsaida", "sea-of-galilee"]
+  },
+  "location": {
+    "lat": 32.911389,
+    "lon": 35.563889,
+    "confidence": "likely",
+    "sources": ["openbible-geocoding"]
+  },
+  "status": "draft"
+}

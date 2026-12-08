@@ -1,0 +1,26 @@
+{
+  "id": "satrap",
+  "kind": "role",
+  "term": "satrap",
+  "forms": ["satraps"],
+  "summary": "A governor of a province in the Persian Empire, ruling for the king. Roughly a regional governor with wide powers of his own.",
+  "body": [
+    "A satrap governed a province of the Persian Empire on the king's behalf. The word comes from Old Persian and means “protector of the province.” The Hebrew form appears in Esther 3:12.",
+    "In Daniel, Darius appoints 120 satraps under three administrators, one of them Daniel, and the jealous satraps look for a charge against him (Daniel 6:1-4). Esther mentions royal satraps receiving the king's orders (Esther 3:12).",
+    "The Persians used satraps widely from the time of Cyrus the Great, about 530 BC. A satrap acted as a viceroy and had a good deal of freedom. Today the word is used for any local ruler who serves a distant power, often with a hint of corruption."
+  ],
+  "refs": ["Dan 6:1-4", "Dan 3:2", "Esth 3:12"],
+  "claims": [
+    {
+      "text": "Darius appointed 120 satraps, with three administrators over them, Daniel among them.",
+      "certainty": "scripture",
+      "refs": ["Dan 6:1-4"]
+    },
+    {
+      "text": "A satrap was a provincial governor of the Persian Empire who ruled as the king's viceroy with considerable freedom. The Old Persian word means \"protector of the province.\"",
+      "certainty": "consensus",
+      "sources": ["wikipedia-satrap"]
+    }
+  ],
+  "status": "draft"
+}

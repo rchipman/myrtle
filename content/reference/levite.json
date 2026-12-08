@@ -1,0 +1,26 @@
+{
+  "id": "levite",
+  "kind": "role",
+  "term": "Levite",
+  "forms": ["Levites"],
+  "summary": "A member of the tribe of Levi, set apart to serve at the tabernacle and temple. Levites held no tribal land and lived on the people's tithes.",
+  "body": [
+    "The Levites descended from Levi, a son of Jacob. They were set apart to carry the ark and serve at the tabernacle (Deuteronomy 10:8-9). The priests, Aaron's family, were one branch of them. Other Levites helped the priests, sang and played music, served as guards and carried the holy things.",
+    "Levi received no share of the land, because “the LORD is their inheritance” (Deuteronomy 18:1-2). The other tribes supported them with tithes (Numbers 18:21). In Jesus' parable of the Good Samaritan, a priest and then a Levite pass by the wounded man (Luke 10:31-32).",
+    "Many Jewish families still trace Levite descent today, about 4 percent of Jews by one estimate, and keep certain roles in the synagogue."
+  ],
+  "refs": ["Deut 10:8-9", "Deut 18:1-2", "Num 18:21", "Luke 10:32"],
+  "claims": [
+    {
+      "text": "The tribe of Levi was set apart to carry the ark and serve, received no land inheritance, and was given the tithes of Israel.",
+      "certainty": "scripture",
+      "refs": ["Deut 10:8-9", "Deut 18:1-2", "Num 18:21"]
+    },
+    {
+      "text": "The priests were a branch of the Levites. Other Levites sang and played music, kept guard and carried. Levites make up about 4 percent of Jews today.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-levite"]
+    }
+  ],
+  "status": "draft"
+}

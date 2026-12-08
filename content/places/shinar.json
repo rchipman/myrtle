@@ -1,0 +1,55 @@
+{
+  "kind": "place",
+  "id": "shinar",
+  "name": "Shinar",
+  "say": {
+    "respell": "SHY-nar"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "שִׁנְעָר",
+    "translit": "Shinʿar"
+  },
+  "aliases": [],
+  "placeholder": "place-exile",
+  "summary": "The Hebrew Bible's name for southern Mesopotamia, the land of Babylon. Babel was built there, and Daniel says temple vessels were carried there.",
+  "claims": [
+    {
+      "text": "Genesis places Babylon and other early cities \"in the land of Shinar,\" and says people settled on a plain there to build Babel.",
+      "certainty": "scripture",
+      "refs": ["Gen 10:10", "Gen 11:2"]
+    },
+    {
+      "text": "Nebuchadnezzar carried articles from the house of God to the land of Shinar.",
+      "certainty": "scripture",
+      "refs": ["Dan 1:2"]
+    },
+    {
+      "text": "In Zechariah's vision, a basket holding wickedness is carried off to be housed in the land of Shinar.",
+      "certainty": "scripture",
+      "refs": ["Zech 5:11"]
+    },
+    {
+      "text": "Shinar occurs eight times in the Hebrew Bible, always meaning Babylonia. Where the name comes from is uncertain.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-shinar"]
+    },
+    {
+      "text": "The map point is the city of Babylon, standing for the whole region.",
+      "certainty": "consensus",
+      "sources": ["stepbible-tipnr", "openbible-geocoding"]
+    }
+  ],
+  "tags": {
+    "passages": ["Gen 10:10", "Gen 11:1-9", "Dan 1:2", "Zech 5:5-11"],
+    "people": ["nebuchadnezzar"],
+    "places": ["babylon", "babel"]
+  },
+  "location": {
+    "lat": 32.543333,
+    "lon": 44.422222,
+    "confidence": "likely",
+    "sources": ["openbible-geocoding"]
+  },
+  "status": "draft"
+}

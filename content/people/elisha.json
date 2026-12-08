@@ -1,0 +1,49 @@
+{
+  "kind": "person",
+  "id": "elisha",
+  "name": "Elisha",
+  "say": {
+    "respell": "ih-LY-shuh"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "אֱלִישָׁע",
+    "translit": "Elishaʿ"
+  },
+  "aliases": [],
+  "placeholder": "man",
+  "summary": "A prophet of Israel who followed Elijah and took up his work. Kings tells of many wonders in his time, among them the healing of Naaman.",
+  "claims": [
+    {
+      "text": "Elisha son of Shaphat was plowing when Elijah threw his cloak around him, and he left the oxen to follow Elijah.",
+      "certainty": "scripture",
+      "refs": ["1Kgs 19:16-21"]
+    },
+    {
+      "text": "Elisha asked Elijah for a double portion of his spirit. He saw Elijah taken up and took up his cloak.",
+      "certainty": "scripture",
+      "refs": ["2Kgs 2:9-15"]
+    },
+    {
+      "text": "Elisha raised the Shunammite woman's son and told Naaman to wash seven times in the Jordan.",
+      "certainty": "scripture",
+      "refs": ["2Kgs 4:32-37", "2Kgs 5:9-14"]
+    },
+    {
+      "text": "Jesus pointed out that of all the lepers in Elisha's day, only Naaman the Syrian was cleansed.",
+      "certainty": "scripture",
+      "refs": ["Luke 4:27"]
+    },
+    {
+      "text": "Elisha is honored as a prophet in Judaism, Christianity and Islam. The Quran calls him al-Yasa.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-elisha"]
+    }
+  ],
+  "tags": {
+    "passages": ["1Kgs 19:16-21", "2Kgs 2:1-15", "2Kgs 5:1-19", "Luke 4:27"],
+    "people": ["elijah", "naaman"],
+    "places": ["jordan-river"]
+  },
+  "status": "draft"
+}

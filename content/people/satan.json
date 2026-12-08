@@ -1,0 +1,72 @@
+{
+  "kind": "person",
+  "id": "satan",
+  "name": "Satan",
+  "say": {
+    "respell": "SAY-tun"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "שָׂטָן",
+    "translit": "satan",
+    "meaning": "adversary, accuser"
+  },
+  "aliases": ["the devil"],
+  "placeholder": "concept",
+  "summary": "The Bible's name for the adversary or accuser. In Job and Zechariah he accuses; in the Gospels he tempts Jesus. Traditions understand him in different ways.",
+  "claims": [
+    {
+      "text": "The Hebrew word satan is an ordinary noun meaning \"accuser\" or \"adversary.\"",
+      "certainty": "consensus",
+      "sources": ["wikipedia-satan"]
+    },
+    {
+      "text": "In Job, Satan comes among the heavenly beings and questions whether Job's faithfulness is real.",
+      "certainty": "scripture",
+      "refs": ["Job 1:6-12"]
+    },
+    {
+      "text": "Zechariah sees Satan standing beside Joshua the high priest to accuse him, and the LORD rebukes Satan.",
+      "certainty": "scripture",
+      "refs": ["Zech 3:1-2"]
+    },
+    {
+      "text": "The Gospels say the devil, or Satan, tempted Jesus in the wilderness, and Jesus refused him.",
+      "certainty": "scripture",
+      "refs": ["Matt 4:1-11", "Mark 1:13"]
+    },
+    {
+      "text": "Luke says Satan entered Judas Iscariot before the betrayal. Revelation calls the dragon \"that ancient serpent called the devil and Satan.\"",
+      "certainty": "scripture",
+      "refs": ["Luke 22:3", "Rev 12:9"]
+    },
+    {
+      "text": "Genesis does not name the serpent in Eden as Satan, though Christians often identify it with him. The Bible never describes what he looks like.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-satan"]
+    },
+    {
+      "text": "Traditions understand Satan in different ways.",
+      "certainty": "debated",
+      "sources": ["wikipedia-satan"],
+      "positions": [
+        {
+          "label": "Judaism",
+          "text": "Satan is seen as an agent under God's authority, often understood as a picture of the yetzer hara, the inclination to do wrong.",
+          "sources": ["wikipedia-satan"]
+        },
+        {
+          "label": "Christianity and Islam",
+          "text": "He is usually seen as a fallen angel, or in Islam a jinn, who rebelled against God and is allowed limited power for a time.",
+          "sources": ["wikipedia-satan"]
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "passages": ["Job 1:6-12", "Zech 3:1-2", "Matt 4:1-11", "Luke 22:3"],
+    "people": ["jesus", "joshua-the-high-priest", "judas-iscariot"],
+    "themes": ["sin"]
+  },
+  "status": "draft"
+}

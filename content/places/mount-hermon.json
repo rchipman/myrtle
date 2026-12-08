@@ -1,0 +1,50 @@
+{
+  "kind": "place",
+  "id": "mount-hermon",
+  "name": "Mount Hermon",
+  "say": {
+    "respell": "HER-mun"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "חֶרְמוֹן",
+    "translit": "Ḥermon"
+  },
+  "aliases": ["Hermon", "Sirion", "Senir"],
+  "placeholder": "place-israel",
+  "summary": "The tallest mountain near ancient Israel, at the southern end of the Anti-Lebanon range. Its snowmelt feeds the springs of the Jordan.",
+  "claims": [
+    {
+      "text": "Moses describes the land taken east of the Jordan as reaching to Mount Hermon, which the Sidonians call Sirion and the Amorites call Senir.",
+      "certainty": "scripture",
+      "refs": ["Deut 3:8-9"]
+    },
+    {
+      "text": "A psalm compares brothers living in unity to the dew of Hermon falling on the mountains of Zion.",
+      "certainty": "scripture",
+      "refs": ["Ps 133:3"]
+    },
+    {
+      "text": "Mount Hermon rises to 2,814 meters (9,232 feet). Snow covers its peaks for much of the year, and its melt water feeds springs that join to form the Jordan River.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-mount-hermon"]
+    },
+    {
+      "text": "Some writers, such as R. T. France, suggest Hermon as the site of the Transfiguration. The Gospels do not name the mountain.",
+      "certainty": "speculative",
+      "sources": ["wikipedia-mount-hermon"]
+    }
+  ],
+  "tags": {
+    "passages": ["Deut 3:8-9", "Josh 11:17", "Ps 133:3", "Ps 89:12"],
+    "people": ["moses"],
+    "places": ["jordan-river", "bashan", "mount-tabor", "zion"]
+  },
+  "location": {
+    "lat": 33.4,
+    "lon": 35.85,
+    "confidence": "certain",
+    "sources": ["openbible-geocoding"]
+  },
+  "status": "draft"
+}

@@ -1,0 +1,52 @@
+{
+  "kind": "person",
+  "id": "cleopas",
+  "name": "Cleopas",
+  "say": {
+    "respell": "KLEE-oh-pus"
+  },
+  "original": {
+    "lang": "greek",
+    "text": "Κλεοπᾶς",
+    "translit": "Kleopas"
+  },
+  "aliases": [],
+  "placeholder": "man-first-century",
+  "summary": "One of two followers walking to Emmaus on the day of the resurrection. Jesus walked with them, and they knew him only when he broke the bread.",
+  "claims": [
+    {
+      "text": "On the road to Emmaus, Jesus joined two followers. One of them, named Cleopas, asked whether he was the only visitor who did not know what had happened.",
+      "certainty": "scripture",
+      "refs": ["Luke 24:13-18"]
+    },
+    {
+      "text": "At the table Jesus broke the bread, and their eyes were opened. They hurried back to Jerusalem to tell the Eleven.",
+      "certainty": "scripture",
+      "refs": ["Luke 24:30-35"]
+    },
+    {
+      "text": "Whether Cleopas is the same man as Clopas, named in John 19:25, is debated.",
+      "certainty": "debated",
+      "sources": ["wikipedia-cleopas"],
+      "positions": [
+        {
+          "label": "The same man",
+          "text": "Catholic and Eastern Orthodox traditions hold that Cleopas is Clopas, whom they believe to be a brother of Joseph.",
+          "sources": ["wikipedia-cleopas"]
+        },
+        {
+          "label": "Two names",
+          "text": "Some writers take Cleopas as a short form of the Greek name Cleopatros and Clopas as a form of an Aramaic name, so the two may be different men.",
+          "sources": ["wikipedia-cleopas"]
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "passages": ["Luke 24:13-35"],
+    "people": ["jesus"],
+    "places": ["emmaus", "jerusalem"],
+    "themes": ["resurrection"]
+  },
+  "status": "draft"
+}

@@ -1,0 +1,55 @@
+{
+  "kind": "place",
+  "id": "jericho",
+  "name": "Jericho",
+  "say": {
+    "respell": "JAIR-ih-koh"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "יְרִיחוֹ",
+    "translit": "Yeriḥo"
+  },
+  "aliases": ["City of Palms"],
+  "placeholder": "place-israel",
+  "summary": "An oasis city in the Jordan Valley and one of the oldest towns on earth. Israel took it under Joshua, and Jesus passed through it on his way to Jerusalem.",
+  "claims": [
+    {
+      "text": "Jericho was shut tight against Israel. When the rams' horns sounded and the people shouted, its wall collapsed.",
+      "certainty": "scripture",
+      "refs": ["Josh 6:1-2", "Josh 6:20"]
+    },
+    {
+      "text": "Deuteronomy calls the Valley of Jericho the City of Palms.",
+      "certainty": "scripture",
+      "refs": ["Deut 34:3"]
+    },
+    {
+      "text": "Jesus healed a blind beggar near Jericho and stayed with Zacchaeus there. His parable of the Good Samaritan begins on the road from Jerusalem down to Jericho.",
+      "certainty": "scripture",
+      "refs": ["Mark 10:46", "Luke 19:1-10", "Luke 10:30"]
+    },
+    {
+      "text": "People first settled at Jericho's spring about 9000 BC. At 258 meters (846 feet) below sea level, it is the lowest city in the world.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-jericho"]
+    },
+    {
+      "text": "The ancient mound, Tell es-Sultan, became a UNESCO World Heritage Site in 2023. Most scholars do not accept the account of its fall in Joshua as history.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-jericho"]
+    }
+  ],
+  "tags": {
+    "passages": ["Josh 6", "Luke 19:1-10", "Mark 10:46-52", "Luke 10:30"],
+    "people": ["joshua", "jesus", "zacchaeus"],
+    "places": ["jordan-river", "jerusalem"]
+  },
+  "location": {
+    "lat": 31.851872,
+    "lon": 35.436238,
+    "confidence": "certain",
+    "sources": ["openbible-geocoding"]
+  },
+  "status": "draft"
+}

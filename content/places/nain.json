@@ -1,0 +1,50 @@
+{
+  "kind": "place",
+  "id": "nain",
+  "name": "Nain",
+  "say": {
+    "respell": "NAYN"
+  },
+  "original": {
+    "lang": "greek",
+    "text": "Ναΐν",
+    "translit": "Nain"
+  },
+  "aliases": [],
+  "placeholder": "place-roman",
+  "summary": "A village in Galilee where Jesus raised a widow's only son as his funeral left the town gate. It lies about two miles south of Mount Tabor.",
+  "claims": [
+    {
+      "text": "Near the gate of Nain, Jesus met the funeral of a widow's only son. He touched the coffin, told the young man to get up, and gave him back to his mother.",
+      "certainty": "scripture",
+      "refs": ["Luke 7:11-15"]
+    },
+    {
+      "text": "The crowd said, \"A great prophet has appeared among us!\" and the news spread.",
+      "certainty": "scripture",
+      "refs": ["Luke 7:16-17"]
+    },
+    {
+      "text": "The village of Nain lies about two miles (3.2 km) south of Mount Tabor.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-raising-of-the-son-of-the-widow-of-nain"]
+    },
+    {
+      "text": "Some writers see an echo of Elijah and Elisha, who each raised a mother's son. Nain lies very close to Shunem, where Elisha raised a boy.",
+      "certainty": "speculative",
+      "sources": ["wikipedia-raising-of-the-son-of-the-widow-of-nain"]
+    }
+  ],
+  "tags": {
+    "passages": ["Luke 7:11-17", "1Kgs 17:17-24", "2Kgs 4:32-37"],
+    "people": ["jesus", "elijah", "elisha"],
+    "places": ["galilee", "mount-tabor"]
+  },
+  "location": {
+    "lat": 32.630694,
+    "lon": 35.350139,
+    "confidence": "certain",
+    "sources": ["openbible-geocoding"]
+  },
+  "status": "draft"
+}

@@ -1,0 +1,31 @@
+{
+  "id": "passover",
+  "kind": "custom",
+  "term": "Passover",
+  "forms": [],
+  "summary": "Israel's spring festival remembering the escape from Egypt. Each family ate a lamb, and its blood on the doorframe was a sign.",
+  "body": [
+    "In Exodus, each family killed a lamb, brushed its blood on the doorframe and ate the meal dressed for travel. That night the LORD would pass over the houses marked with blood (Exodus 12:11-14, 21-23). Israel was told to keep the feast every year.",
+    "In Hebrew it is Pesach. It begins on the 15th day of Nisan, the first month, which now falls between late March and late April. It was one of three pilgrimage feasts, when many went up to Jerusalem. Jesus' family went every year (Luke 2:41), and Jesus shared his last meal with his disciples at Passover (Luke 22:7-8).",
+    "Jewish families still keep it today with the Seder meal, retelling the Exodus from a book called the Haggadah."
+  ],
+  "refs": ["Exod 12:11-14", "Exod 12:21-23", "Luke 22:7-8", "John 2:13"],
+  "claims": [
+    {
+      "text": "Israel was to slaughter a Passover lamb, put its blood on the doorframes and keep the feast every year as a remembrance.",
+      "certainty": "scripture",
+      "refs": ["Exod 12:11-14", "Exod 12:21-23"]
+    },
+    {
+      "text": "Jesus' parents went to Jerusalem every year for Passover, and Jesus sent Peter and John to prepare the Passover meal.",
+      "certainty": "scripture",
+      "refs": ["Luke 2:41", "Luke 22:7-8"]
+    },
+    {
+      "text": "Passover, Pesach in Hebrew, begins on 15 Nisan and is one of the three pilgrimage festivals. Today it is kept with a Seder meal and the Haggadah.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-passover"]
+    }
+  ],
+  "status": "draft"
+}

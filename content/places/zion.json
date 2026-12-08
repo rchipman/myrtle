@@ -1,0 +1,49 @@
+{
+  "kind": "place",
+  "id": "zion",
+  "name": "Zion",
+  "say": {
+    "respell": "ZY-un"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "צִיּוֹן",
+    "translit": "Tsiyyon"
+  },
+  "aliases": ["Mount Zion", "Daughter of Zion"],
+  "placeholder": "place-israel",
+  "summary": "First the Jebusite stronghold David captured in Jerusalem, the City of David. Later the name stood for the temple hill and the whole city.",
+  "claims": [
+    {
+      "text": "David captured the fortress of Zion, which became the City of David.",
+      "certainty": "scripture",
+      "refs": ["2Sam 5:6-7"]
+    },
+    {
+      "text": "The Psalms and the prophets use Zion for God's holy mountain and for Jerusalem itself.",
+      "certainty": "scripture",
+      "refs": ["Ps 2:6", "Zech 8:3"]
+    },
+    {
+      "text": "Zechariah calls on the Daughter of Zion to rejoice, for her king is coming on a donkey.",
+      "certainty": "scripture",
+      "refs": ["Zech 9:9"]
+    },
+    {
+      "text": "Over time the name Zion widened from David's fortress to the temple hill, the whole city of Jerusalem and the land. Where the word comes from is uncertain.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-zion"]
+    },
+    {
+      "text": "The hill called Mount Zion today is the Western Hill of Jerusalem, not the original City of David on the southeastern hill.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-zion"]
+    }
+  ],
+  "tags": {
+    "passages": ["2Sam 5:6-10", "Ps 2:6", "Zech 9:9"],
+    "people": ["david"],
+    "places": ["jerusalem", "jerusalem-temple"]
+  },
+  "status": "draft"
+}

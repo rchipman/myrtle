@@ -1,0 +1,45 @@
+{
+  "kind": "place",
+  "id": "bethphage",
+  "name": "Bethphage",
+  "say": {
+    "respell": "BETH-fuh-jee"
+  },
+  "original": {
+    "lang": "greek",
+    "text": "Βηθφαγή",
+    "translit": "Bēthphagē"
+  },
+  "aliases": [],
+  "placeholder": "place-roman",
+  "summary": "A village on the Mount of Olives, near Bethany. From there Jesus sent two disciples to bring the colt he rode into Jerusalem.",
+  "claims": [
+    {
+      "text": "As Jesus came near Jerusalem and reached Bethphage on the Mount of Olives, he sent two disciples to bring a donkey and her colt.",
+      "certainty": "scripture",
+      "refs": ["Matt 21:1-2", "Luke 19:29"]
+    },
+    {
+      "text": "The name comes from Aramaic and means \"house of unripe figs.\" The site is in the at-Tur neighborhood of East Jerusalem, about 2 km (1.2 miles) northwest of ancient Bethany.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-bethphage"]
+    },
+    {
+      "text": "Catholic and Greek Orthodox Palm Sunday processions into Jerusalem both start at Bethphage. The Franciscan church there stands on the foundations of a 12th-century crusader chapel.",
+      "certainty": "tradition",
+      "sources": ["wikipedia-bethphage"]
+    }
+  ],
+  "tags": {
+    "passages": ["Matt 21:1-11", "Mark 11:1-11", "Luke 19:28-40"],
+    "people": ["jesus"],
+    "places": ["mount-of-olives", "bethany", "jerusalem"]
+  },
+  "location": {
+    "lat": 31.777619,
+    "lon": 35.250839,
+    "confidence": "likely",
+    "sources": ["openbible-geocoding"]
+  },
+  "status": "draft"
+}

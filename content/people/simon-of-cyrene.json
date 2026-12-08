@@ -1,0 +1,49 @@
+{
+  "kind": "person",
+  "id": "simon-of-cyrene",
+  "name": "Simon of Cyrene",
+  "say": {
+    "respell": "SY-mun of sy-REE-nee"
+  },
+  "original": {
+    "lang": "greek",
+    "text": "Σίμων",
+    "translit": "Simōn"
+  },
+  "aliases": [],
+  "placeholder": "man-first-century",
+  "summary": "A man from Cyrene in North Africa whom Roman soldiers forced to carry the cross of Jesus. Mark names his sons, Alexander and Rufus.",
+  "claims": [
+    {
+      "text": "Coming in from the country, Simon of Cyrene was forced by the soldiers to carry the cross of Jesus. Mark calls him the father of Alexander and Rufus.",
+      "certainty": "scripture",
+      "refs": ["Mark 15:21"]
+    },
+    {
+      "text": "Matthew and Luke also tell how Simon was made to carry the cross. Luke says he carried it behind Jesus.",
+      "certainty": "scripture",
+      "refs": ["Matt 27:32", "Luke 23:26"]
+    },
+    {
+      "text": "Cyrene was a Greek city in what is now eastern Libya. It had a large Jewish community, and Cyrenian Jews had a synagogue in Jerusalem.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-simon-of-cyrene"]
+    },
+    {
+      "text": "Some have suggested that the Rufus greeted by Paul in Romans 16:13 was Simon's son. The text does not say so.",
+      "certainty": "speculative",
+      "sources": ["wikipedia-simon-of-cyrene"]
+    },
+    {
+      "text": "Simon carrying the cross is the fifth of the Stations of the Cross, a prayer walk used in many churches.",
+      "certainty": "tradition",
+      "sources": ["wikipedia-simon-of-cyrene"]
+    }
+  ],
+  "tags": {
+    "passages": ["Mark 15:21", "Matt 27:32", "Luke 23:26"],
+    "people": ["jesus"],
+    "places": ["golgotha", "jerusalem"]
+  },
+  "status": "draft"
+}

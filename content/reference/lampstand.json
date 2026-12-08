@@ -1,0 +1,26 @@
+{
+  "id": "lampstand",
+  "kind": "custom",
+  "term": "lampstand",
+  "forms": ["lampstands"],
+  "summary": "The seven-branched gold lamp of the tabernacle and temple, called the menorah. Today it is the emblem of the State of Israel.",
+  "body": [
+    "Exodus describes a lampstand hammered from one piece of pure gold, with six branches and seven lamps, to light the tabernacle (Exodus 25:31-37). Its Hebrew name is menorah. It burned fresh olive oil.",
+    "When the Romans destroyed the temple in Jerusalem, they carried the menorah to Rome. The Arch of Titus, still standing there, shows soldiers carrying it. In 1948 it became the emblem of the State of Israel.",
+    "In a vision Zechariah sees a solid gold lampstand between two olive trees (Zechariah 4:2-3). In Revelation, seven golden lampstands stand for seven churches (Revelation 1:20)."
+  ],
+  "refs": ["Exod 25:31-37", "Zech 4:2-3", "Rev 1:12", "Rev 1:20"],
+  "claims": [
+    {
+      "text": "The lampstand was hammered from pure gold, with six branches and seven lamps. Zechariah sees a gold lampstand, and Revelation's lampstands stand for churches.",
+      "certainty": "scripture",
+      "refs": ["Exod 25:31-32", "Exod 25:37", "Zech 4:2-3", "Rev 1:20"]
+    },
+    {
+      "text": "The Temple menorah was made of gold and burned olive oil. The Arch of Titus shows it carried off to Rome after AD 70, and it became Israel's emblem in 1948.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-temple-menorah"]
+    }
+  ],
+  "status": "draft"
+}

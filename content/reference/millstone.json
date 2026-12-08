@@ -1,0 +1,25 @@
+{
+  "id": "millstone",
+  "kind": "custom",
+  "term": "millstone",
+  "forms": ["millstones"],
+  "summary": "One of a pair of heavy stones for grinding grain into flour. Deuteronomy treats them as a family's livelihood.",
+  "body": [
+    "Millstones come in pairs: a fixed lower stone and an upper stone that moves on it, grinding the grain between them. In Bible times grinding was hard daily work, often done by women at small hand mills (Matthew 24:41). Hand mills are still used in some villages today.",
+    "Because a family could not make bread without them, Deuteronomy forbids taking a pair of millstones, or even the upper one, as security for a loan (Deuteronomy 24:6). Jesus says it would be better to have a large millstone hung around one's neck and be thrown into the sea than to cause a little one to stumble (Mark 9:42)."
+  ],
+  "refs": ["Deut 24:6", "Matt 18:6", "Mark 9:42", "Luke 17:2"],
+  "claims": [
+    {
+      "text": "Deuteronomy forbids taking millstones as security, and Jesus warns that a millstone around the neck would be better than causing a little one to stumble.",
+      "certainty": "scripture",
+      "refs": ["Deut 24:6", "Mark 9:42", "Matt 18:6"]
+    },
+    {
+      "text": "Millstones work in pairs, a fixed bedstone and a runner stone, grinding grain between them. Hand mills are still in daily use in some places.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-millstone"]
+    }
+  ],
+  "status": "draft"
+}

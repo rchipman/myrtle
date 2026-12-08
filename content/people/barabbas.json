@@ -1,0 +1,61 @@
+{
+  "kind": "person",
+  "id": "barabbas",
+  "name": "Barabbas",
+  "say": {
+    "respell": "buh-RAB-us"
+  },
+  "original": {
+    "lang": "greek",
+    "text": "Βαραββᾶς",
+    "translit": "Barabbas"
+  },
+  "aliases": [],
+  "placeholder": "man-first-century",
+  "summary": "A prisoner Pilate set free instead of Jesus when the crowd asked for him. The Gospels tie him to an uprising and a murder.",
+  "claims": [
+    {
+      "text": "Mark says Pilate's custom was to release a prisoner at the feast. Barabbas was held with rebels who had committed murder, and the crowd asked for him.",
+      "certainty": "scripture",
+      "refs": ["Mark 15:6-15"]
+    },
+    {
+      "text": "Luke says Barabbas had been put in prison for an uprising in the city and for murder. John calls him an insurrectionist.",
+      "certainty": "scripture",
+      "refs": ["Luke 23:18-19", "John 18:40"]
+    },
+    {
+      "text": "Some manuscripts of Matthew 27:16-17 give his full name as Jesus Barabbas.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-barabbas"]
+    },
+    {
+      "text": "Whether the custom of releasing a prisoner at Passover is historical is debated.",
+      "certainty": "debated",
+      "sources": ["wikipedia-barabbas"],
+      "positions": [
+        {
+          "label": "Questioned",
+          "text": "No record outside the Gospels mentions such a custom, which leads some to question it.",
+          "sources": ["wikipedia-barabbas"]
+        },
+        {
+          "label": "Accepted",
+          "text": "Other writers, such as N. T. Wright, accept it and point to similar pardons in other ancient writings.",
+          "sources": ["wikipedia-barabbas"]
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "passages": [
+      "Mark 15:6-15",
+      "Matt 27:15-26",
+      "Luke 23:18-25",
+      "John 18:39-40"
+    ],
+    "people": ["jesus", "pontius-pilate"],
+    "places": ["jerusalem"]
+  },
+  "status": "draft"
+}

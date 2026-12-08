@@ -1,0 +1,61 @@
+{
+  "kind": "person",
+  "id": "matthew-the-apostle",
+  "name": "Matthew",
+  "say": {
+    "respell": "MATH-yoo"
+  },
+  "original": {
+    "lang": "greek",
+    "text": "Ματθαῖος",
+    "translit": "Matthaios"
+  },
+  "aliases": ["Levi"],
+  "placeholder": "man-first-century",
+  "summary": "A tax collector whom Jesus called from his tax booth to follow him, one of the Twelve. Mark and Luke call him Levi. Tradition names him as the writer of the first Gospel.",
+  "claims": [
+    {
+      "text": "Jesus saw Matthew sitting at the tax booth and said, \"Follow Me,\" and he got up and followed.",
+      "certainty": "scripture",
+      "refs": ["Matt 9:9"]
+    },
+    {
+      "text": "Mark and Luke tell the same call of a tax collector named Levi, son of Alphaeus, who then hosted a great banquet for Jesus.",
+      "certainty": "scripture",
+      "refs": ["Mark 2:14", "Luke 5:27-29"]
+    },
+    {
+      "text": "Matthew appears in the lists of the twelve apostles.",
+      "certainty": "scripture",
+      "refs": ["Matt 10:3", "Acts 1:13"]
+    },
+    {
+      "text": "Who wrote the Gospel of Matthew is debated.",
+      "certainty": "debated",
+      "sources": ["wikipedia-matthew-the-apostle"],
+      "positions": [
+        {
+          "label": "Matthew",
+          "text": "Church tradition, first recorded by the bishop Papias, holds that Matthew wrote it. The view still has defenders.",
+          "sources": ["wikipedia-matthew-the-apostle"]
+        },
+        {
+          "label": "Unnamed writer",
+          "text": "Most scholars hold that the Gospel was written anonymously and later linked to Matthew.",
+          "sources": ["wikipedia-matthew-the-apostle"]
+        }
+      ]
+    },
+    {
+      "text": "Salerno Cathedral in southern Italy claims his tomb. Many Western churches remember him on September 21.",
+      "certainty": "tradition",
+      "sources": ["wikipedia-matthew-the-apostle"]
+    }
+  ],
+  "tags": {
+    "passages": ["Matt 9:9-13", "Mark 2:14-17", "Luke 5:27-32", "Matt 10:3"],
+    "people": ["jesus"],
+    "themes": ["discipleship", "grace"]
+  },
+  "status": "draft"
+}

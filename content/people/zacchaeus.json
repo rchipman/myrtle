@@ -1,0 +1,45 @@
+{
+  "kind": "person",
+  "id": "zacchaeus",
+  "name": "Zacchaeus",
+  "say": {
+    "respell": "za-KEE-us"
+  },
+  "original": {
+    "lang": "greek",
+    "text": "Ζακχαῖος",
+    "translit": "Zakchaios"
+  },
+  "aliases": [],
+  "placeholder": "man-first-century",
+  "summary": "A wealthy chief tax collector in Jericho who climbed a sycamore tree to see Jesus. After Jesus came to his house, he gave half his goods to the poor.",
+  "claims": [
+    {
+      "text": "Zacchaeus was a chief tax collector in Jericho and very wealthy. He was short, so he climbed a sycamore tree to see Jesus.",
+      "certainty": "scripture",
+      "refs": ["Luke 19:1-4"]
+    },
+    {
+      "text": "Jesus called him down and stayed at his house, and the crowd grumbled that he was the guest of a sinful man.",
+      "certainty": "scripture",
+      "refs": ["Luke 19:5-7"]
+    },
+    {
+      "text": "Zacchaeus promised half his possessions to the poor and to repay anyone he had cheated four times over. Jesus said salvation had come to his house.",
+      "certainty": "scripture",
+      "refs": ["Luke 19:8-10"]
+    },
+    {
+      "text": "His story is told only in Luke's Gospel. His title, chief tax collector, translates the Greek word architelōnēs.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-zacchaeus"]
+    }
+  ],
+  "tags": {
+    "passages": ["Luke 19:1-10"],
+    "people": ["jesus"],
+    "places": ["jericho"],
+    "themes": ["grace", "forgiveness"]
+  },
+  "status": "draft"
+}

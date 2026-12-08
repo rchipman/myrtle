@@ -1,0 +1,67 @@
+{
+  "kind": "place",
+  "id": "emmaus",
+  "name": "Emmaus",
+  "say": {
+    "respell": "ih-MAY-us"
+  },
+  "original": {
+    "lang": "greek",
+    "text": "Ἐμμαοῦς",
+    "translit": "Emmaous"
+  },
+  "aliases": [],
+  "placeholder": "place-roman",
+  "summary": "The village two followers were walking to when the risen Jesus joined them on the road. Luke puts it about seven miles from Jerusalem. Where it stood is not known for sure.",
+  "claims": [
+    {
+      "text": "On the day of the resurrection, two followers walked to Emmaus, about seven miles from Jerusalem, and Jesus came up and walked with them.",
+      "certainty": "scripture",
+      "refs": ["Luke 24:13-15"]
+    },
+    {
+      "text": "They recognized him when he broke the bread, and went straight back to Jerusalem.",
+      "certainty": "scripture",
+      "refs": ["Luke 24:30-35"]
+    },
+    {
+      "text": "Luke gives the distance as 60 stadia. A few manuscripts, among them Codex Sinaiticus, read 160 stadia.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-emmaus"]
+    },
+    {
+      "text": "Where Emmaus stood is debated.",
+      "certainty": "debated",
+      "sources": ["wikipedia-emmaus"],
+      "positions": [
+        {
+          "label": "Emmaus Nicopolis",
+          "text": "The church writer Eusebius was probably the first to name this town in the Ayalon Valley, later called Imwas. It is farther than seven miles, closer to the 160 stadia some manuscripts give.",
+          "sources": ["wikipedia-emmaus"]
+        },
+        {
+          "label": "Al-Qubeiba",
+          "text": "Another suggestion is this village on the road northwest of Jerusalem.",
+          "sources": ["wikipedia-emmaus"]
+        },
+        {
+          "label": "Motza",
+          "text": "The appearance was also remembered at Motza, about 4 miles (6 km) west of Jerusalem. The map point is in this area.",
+          "sources": ["wikipedia-emmaus"]
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "passages": ["Luke 24:13-35"],
+    "people": ["jesus", "cleopas"],
+    "places": ["jerusalem"]
+  },
+  "location": {
+    "lat": 31.79289,
+    "lon": 35.16419,
+    "confidence": "uncertain",
+    "sources": ["openbible-geocoding"]
+  },
+  "status": "draft"
+}

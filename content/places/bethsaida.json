@@ -1,0 +1,67 @@
+{
+  "kind": "place",
+  "id": "bethsaida",
+  "name": "Bethsaida",
+  "say": {
+    "respell": "beth-SAY-ih-duh"
+  },
+  "original": {
+    "lang": "greek",
+    "text": "Βηθσαϊδά",
+    "translit": "Bēthsaida"
+  },
+  "aliases": ["Julias"],
+  "placeholder": "place-roman",
+  "summary": "A fishing town on the north shore of the Sea of Galilee, home of Peter, Andrew and Philip. Jesus healed a blind man there. Its exact site is debated.",
+  "claims": [
+    {
+      "text": "Philip was from Bethsaida, the same town as Andrew and Peter.",
+      "certainty": "scripture",
+      "refs": ["John 1:44"]
+    },
+    {
+      "text": "At Bethsaida, Jesus led a blind man out of the village and healed him.",
+      "certainty": "scripture",
+      "refs": ["Mark 8:22-26"]
+    },
+    {
+      "text": "Jesus pronounced woe on Chorazin and Bethsaida because they did not repent after his miracles.",
+      "certainty": "scripture",
+      "refs": ["Matt 11:20-21", "Luke 10:13"]
+    },
+    {
+      "text": "The name means \"house of fishing.\" According to Josephus, Philip the tetrarch raised the village to a city in about AD 30 and renamed it Julias.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-bethsaida"]
+    },
+    {
+      "text": "Where Bethsaida stood is debated.",
+      "certainty": "debated",
+      "sources": ["wikipedia-bethsaida"],
+      "positions": [
+        {
+          "label": "El-Araj",
+          "text": "Recent finds at this site, where the upper Jordan enters the Sea of Galilee, have made it the favorite for many researchers.",
+          "sources": ["wikipedia-bethsaida"]
+        },
+        {
+          "label": "Et-Tell",
+          "text": "This mound east of the Jordan was long the front-runner and is still promoted by its excavators. The map point is here.",
+          "sources": ["wikipedia-bethsaida"]
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "passages": ["John 1:44", "Mark 8:22-26", "Luke 9:10", "Matt 11:21"],
+    "people": ["peter", "andrew", "philip", "jesus"],
+    "places": ["sea-of-galilee", "galilee", "chorazin"]
+  },
+  "location": {
+    "lat": 32.91038,
+    "lon": 35.63096,
+    "confidence": "uncertain",
+    "sources": ["openbible-geocoding"]
+  },
+  "status": "draft"
+}
