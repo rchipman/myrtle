@@ -16,6 +16,7 @@ import {
 import {
   assignCardImages,
   buildCards,
+  joinQuotes,
   type CardImage,
   type CardSpec,
   type IdeaArt,
@@ -26,7 +27,7 @@ import { Disclosure } from "./disclosure";
 import { DropCapParagraph, splitDropCap } from "./drop-cap";
 import { PassageReader } from "./passage-reader";
 import { ProseText } from "./prose-text";
-import { QuoteBlock } from "./quote-block";
+import { QuoteBlock, QuoteStack } from "./quote-block";
 import { WorkQuoteBlock } from "./work-quote";
 import { ReadingSurface } from "./reading-surface";
 import { SourcesList } from "./sources-list";
@@ -134,7 +135,10 @@ export function IdeaCards({
 }: IdeaCardsProps) {
   const further = withFurther && hasFurther(idea);
   const verses = paired ? idea.verses : undefined;
-  const cards = buildCards(idea, { further, paired: !!verses });
+  const cards = joinQuotes(
+    buildCards(idea, { further, paired: !!verses }),
+    (q) => !isWorkQuote(idea.quotes[q]),
+  );
   const verseView = (ref: string) => {
     const text = passageText("BSB", ref);
     return {
@@ -211,18 +215,23 @@ export function IdeaCards({
               />
             </>
           );
+        const view = (i: number) => {
+          const x = idea.quotes[i];
+          if (isWorkQuote(x)) throw new Error("joined a work quote");
+          return {
+            ref: isValidRef(x.ref) ? formatRef(x.ref) : x.ref,
+            translation: x.translation,
+            text: x.text,
+            segments: quoteSegs[i],
+            alt: quoteAlternate(x),
+          };
+        };
         return (
           <>
             {picture}
-            <QuoteBlock
+            <QuoteStack
               className="mt-5 max-w-(--read-measure)"
-              quote={{
-                ref: isValidRef(q.ref) ? formatRef(q.ref) : q.ref,
-                translation: q.translation,
-                text: q.text,
-                segments: quoteSegs[card.index],
-                alt: quoteAlternate(q),
-              }}
+              quotes={[card.index, ...(card.also ?? [])].map(view)}
             />
           </>
         );

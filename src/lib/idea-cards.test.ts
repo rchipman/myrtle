@@ -3,6 +3,7 @@ import { cardTiles, fallbackPortrait } from "./card-art";
 import type { CardArtManifest } from "./content/schema";
 import {
   assignCardImages,
+  joinQuotes,
   buildCards,
   quoteSlot,
   type CardImage,
@@ -204,5 +205,28 @@ describe("card art", () => {
     expect(fallbackPortrait([{ kind: "person", name: "Naomi" }])).toBe(
       undefined,
     );
+  });
+});
+
+describe("joinQuotes", () => {
+  it("joins quote cards in a row, Bible quotes only", () => {
+    const cards = joinQuotes(
+      [
+        { kind: "body", index: 0 },
+        { kind: "quote", index: 0 },
+        { kind: "body", index: 1 },
+        { kind: "quote", index: 1 },
+        { kind: "quote", index: 2 },
+        { kind: "quote", index: 3 },
+      ],
+      (q) => q !== 3,
+    );
+    expect(cards).toEqual([
+      { kind: "body", index: 0 },
+      { kind: "quote", index: 0 },
+      { kind: "body", index: 1 },
+      { kind: "quote", index: 1, also: [2] },
+      { kind: "quote", index: 3 },
+    ]);
   });
 });

@@ -15,7 +15,12 @@
 
 export type CardSpec =
   | { kind: "body"; index: number }
-  | { kind: "quote"; index: number }
+  | {
+      kind: "quote";
+      index: number;
+      /** Further quotes read straight after it, on the same card. */
+      also?: number[];
+    }
   | { kind: "further" };
 
 /**
@@ -81,4 +86,29 @@ export function assignCardImages(
     if (pick) used.add(pick.src);
     return pick;
   });
+}
+
+/**
+ * Quote cards that fall one after another are read as one passage card
+ * (Rob, 2026-12-08: "when multiple verses are stacked we should do something
+ * different"). `joins(q)` says whether quote q may join: Bible quotes only, so
+ * another writer's words never sit under the open book.
+ */
+export function joinQuotes(
+  cards: CardSpec[],
+  joins: (q: number) => boolean,
+): CardSpec[] {
+  const out: CardSpec[] = [];
+  for (const c of cards) {
+    const last = out.at(-1);
+    if (
+      c.kind === "quote" &&
+      last?.kind === "quote" &&
+      joins(c.index) &&
+      joins(last.index)
+    ) {
+      out[out.length - 1] = { ...last, also: [...(last.also ?? []), c.index] };
+    } else out.push(c);
+  }
+  return out;
 }

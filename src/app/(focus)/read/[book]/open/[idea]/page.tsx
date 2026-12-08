@@ -5,7 +5,7 @@ import { DropCapParagraph } from "@/components/myrtle/drop-cap";
 import { IdeaCardFlow } from "@/components/myrtle/idea-card-flow";
 import { IdeaPage, PagePicture } from "@/components/myrtle/idea-page-parts";
 import { ideaProse } from "@/components/myrtle/idea-prose";
-import { QuoteBlock } from "@/components/myrtle/quote-block";
+import { QuoteStack } from "@/components/myrtle/quote-block";
 import { ViewRecorder } from "@/components/progress/reading";
 import { EscapeTo } from "@/components/shell/escape-to";
 import { formatRef, isValidRef } from "@/lib/bible/reference";
@@ -92,24 +92,23 @@ export default async function Page({
     ) : null;
   };
 
-  const quotes = (page: number) =>
-    idea.quotes.flatMap((q, i) =>
+  // Passages that fall on the same page read as one (QuoteStack).
+  const quotes = (page: number) => {
+    const here = idea.quotes.flatMap((q, i) =>
       quoteSlot(i, idea.body.length) === page
         ? [
-            <QuoteBlock
-              key={i}
-              className="mt-5"
-              quote={{
-                ref: isValidRef(q.ref) ? formatRef(q.ref) : q.ref,
-                translation: q.translation,
-                text: q.text,
-                segments: quoteSegments(q),
-                alt: quoteAlternate(q),
-              }}
-            />,
+            {
+              ref: isValidRef(q.ref) ? formatRef(q.ref) : q.ref,
+              translation: q.translation,
+              text: q.text,
+              segments: quoteSegments(q),
+              alt: quoteAlternate(q),
+            },
           ]
         : [],
     );
+    return here.length ? <QuoteStack className="mt-5" quotes={here} /> : null;
+  };
 
   const pages: ReactNode[] = [
     ...prose.body.map((text, i) => (

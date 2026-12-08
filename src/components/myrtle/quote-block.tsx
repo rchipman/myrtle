@@ -44,20 +44,67 @@ export function QuoteBlock({
   className?: string;
 }) {
   const alt = quote.alt ?? alternate;
+  return (
+    <figure
+      className={cn("relative border-b border-rule pt-6 pb-4 pl-6", className)}
+    >
+      <VerseRule />
+      <Passage quote={alt ? { ...quote, alt } : quote} />
+    </figure>
+  );
+}
+
+/**
+ * Several passages read one after another (Rob, 2026-12-08: "when multiple
+ * verses are stacked we should do something different"): one figure under
+ * one open-book rule, each passage with its own reference and switch, parted
+ * by a short gilt mark rather than a full rule and a second book.
+ */
+export function QuoteStack({
+  quotes,
+  className,
+}: {
+  quotes: QuoteView[];
+  className?: string;
+}) {
+  if (quotes.length === 1)
+    return <QuoteBlock quote={quotes[0]} className={className} />;
+  return (
+    <figure
+      className={cn("relative border-b border-rule pt-6 pb-4 pl-6", className)}
+    >
+      <VerseRule />
+      {quotes.map((q, i) => (
+        <div key={q.ref + i}>
+          {i > 0 && (
+            <span
+              aria-hidden
+              className="my-(--space-4) flex items-center gap-2 text-gilt"
+            >
+              <span className="h-px w-6 bg-rule-strong" />
+              <span className="size-1.5 rotate-45 rounded-[1px] bg-gilt" />
+              <span className="h-px w-6 bg-rule-strong" />
+            </span>
+          )}
+          <Passage quote={q} />
+        </div>
+      ))}
+    </figure>
+  );
+}
+
+/** One passage: its words, in the chosen translation, and its caption. */
+function Passage({ quote }: { quote: QuoteView }) {
+  const alt = quote.alt;
   const versions = alt ? [quote, alt] : [quote];
   const global = useTranslation();
   // This quote's own choice, once the reader flips it; until then the site's.
   const [pick, setPick] = useState<Translation | null>(null);
   return (
-    <figure
-      className={cn(
-        "relative border-b border-rule pt-6 pb-4 pl-6",
-        alt && "tr-pair",
-        className,
-      )}
+    <div
+      className={cn(alt && "tr-pair")}
       data-pick={alt ? (pick ?? undefined) : undefined}
     >
-      <VerseRule />
       {versions.map((v) => (
         <blockquote
           key={v.translation}
@@ -70,7 +117,7 @@ export function QuoteBlock({
           </p>
         </blockquote>
       ))}
-      <figcaption className="mt-2 flex flex-wrap items-center gap-x-3 gap-y-1 font-ui text-xs text-ink-muted">
+      <div className="mt-2 flex flex-wrap items-center gap-x-3 gap-y-1 font-ui text-xs text-ink-muted">
         <cite className="font-semibold tracking-wide text-ink not-italic">
           {quote.ref}
         </cite>
@@ -91,7 +138,7 @@ export function QuoteBlock({
         {versions.some((v) => hasDivine(v.segments)) && (
           <span className="basis-full">{SPEECH_LEGEND}</span>
         )}
-      </figcaption>
-    </figure>
+      </div>
+    </div>
   );
 }
