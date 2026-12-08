@@ -110,6 +110,8 @@ export function HeroPaintings({
           </div>
         );
       })}
+      {/* a woven canvas over the paint, so the band reads as painted cloth */}
+      <div aria-hidden className="hero-canvas absolute inset-0" />
       {/* the paper wash, so the headline and buttons read over any painting */}
       <div aria-hidden className="hero-wash absolute inset-0" />
       <div className="absolute right-(--space-4) bottom-(--space-3) left-(--space-4) flex items-center justify-end gap-2 font-ui text-xs text-white [text-shadow:0_1px_3px_rgb(0_0_0/0.7)]">

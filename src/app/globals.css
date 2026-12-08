@@ -2238,6 +2238,24 @@ html[data-marks] .mention-glyph {
   animation-timing-function: linear;
   animation-fill-mode: forwards;
 }
+/* the canvas weave: fine warp and weft threads and a little tooth, laid
+   over the paint with overlay so light and dark both take it */
+.hero-canvas {
+  background:
+    repeating-linear-gradient(
+      0deg,
+      rgb(0 0 0 / 0.12) 0 1px,
+      transparent 1px 3px
+    ),
+    repeating-linear-gradient(
+      90deg,
+      rgb(255 255 255 / 0.1) 0 1px,
+      transparent 1px 3px
+    ),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.5 0 0 0 0 0.5 0 0 0 0 0.5 0 0 0 0.35 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  mix-blend-mode: overlay;
+  opacity: 0.9;
+}
 /* phones: the painting across the top, fading into the page under the text */
 .hero-wash {
   background: linear-gradient(

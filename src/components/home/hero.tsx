@@ -1,3 +1,4 @@
+import { Sprig } from "@/components/myrtle/ornament";
 import { ButtonLink } from "@/components/myrtle/button";
 import { bookArt } from "@/lib/book-art";
 import { OpeningScenes } from "@/components/myrtle/opening-scenes";
@@ -21,6 +22,17 @@ export function Hero({ as: Heading = "h1" }: { as?: "h1" | "h2" }) {
         className="absolute -top-(--space-6) -bottom-(--space-6) left-1/2 -z-10 w-screen -translate-x-1/2 lg:-top-(--space-7)"
       >
         <HeroPaintings paintings={PAINTINGS} className="h-full" />
+        {/* the band's foot: a rule with the sprig on it, as between sections */}
+        <div
+          aria-hidden
+          className="absolute inset-x-0 bottom-0 flex translate-y-1/2 items-center"
+        >
+          <span className="h-px flex-1 bg-rule-strong" />
+          <span className="rounded-full bg-page px-(--space-3)">
+            <Sprig />
+          </span>
+          <span className="h-px flex-1 bg-rule-strong" />
+        </div>
       </div>
       <div className="lg:col-span-5">
         <Heading className="type-headline-l text-balance lg:type-headline-xl">
