@@ -10,6 +10,7 @@ import {
   ChevronRight,
   Flame,
   Footprints,
+  Highlighter,
   Layers,
   Map as MapIcon,
   RotateCcw,
@@ -104,12 +105,15 @@ export function JourneyView({
   data,
   review,
   faces,
+  covers = {},
   section,
   pathCount = 0,
 }: {
   data: JourneyData;
   review: Record<string, ReviewQuestion>;
   faces: CardFaceDisplay[];
+  /** Each book's painting, by slug (the hub's Books fan). */
+  covers?: Record<string, BookCoverArt>;
   section?: JourneySection;
   /** How many paths there are to walk (the hub's Paths row). */
   pathCount?: number;
@@ -184,6 +188,7 @@ export function JourneyView({
           j={j}
           data={data}
           faces={faces}
+          covers={covers}
           review={review}
           title={title}
           pathCount={pathCount}
@@ -199,6 +204,7 @@ function Hub({
   j,
   data,
   faces,
+  covers,
   review,
   title,
   pathCount,
@@ -206,6 +212,7 @@ function Hub({
   j: Journey;
   data: JourneyData;
   faces: CardFaceDisplay[];
+  covers: Record<string, BookCoverArt>;
   review: Record<string, ReviewQuestion>;
   title: string;
   pathCount: number;
@@ -218,6 +225,9 @@ function Hub({
     .filter((c) => byIdea.has(c.idea))
     .sort((a, b) => b.collectedAt - a.collectedAt)
     .map((c) => byIdea.get(c.idea)!);
+  // Chapters, not whole books (Rob, 2026-12-07): reading the Bible is a long
+  // road, and every chapter on it counts.
+  const chaptersRead = j.bible.reduce((n, b) => n + b.chaptersRead, 0);
   const booksRead = j.bible.filter(
     (b) => b.chaptersTotal > 0 && b.chaptersRead === b.chaptersTotal,
   ).length;
@@ -286,32 +296,30 @@ function Hub({
 
       <section
         aria-label="At a glance"
-        className={cn(CARD, "mt-8 overflow-hidden p-0")}
+        className={cn(CARD, "mt-8 overflow-hidden px-2 pt-6 pb-6 sm:px-6")}
       >
-        <Link
-          href="/journey/cards"
-          aria-label={
-            newest.length > 0
-              ? "Your newest cards: see them all"
-              : "Cards: see what there is to collect"
-          }
-          className="block focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-focus"
-        >
-          <CardFan earned={newest} all={faces} />
-        </Link>
-        <dl className="relative -mt-6 grid grid-cols-3 gap-2 px-4 pb-6 sm:px-8">
-          <Stat value={j.collectedCount} label="Cards collected" />
-          <Stat
-            value={booksRead}
-            label={booksRead === 1 ? "Book read" : "Books read"}
+        <ul className="grid grid-cols-3 gap-2">
+          <Glance
+            href="/journey/cards"
+            value={j.collectedCount}
+            label="Cards collected"
+            fan={cardFan(newest, faces)}
           />
-          <Stat
+          <Glance
+            href="/journey/books"
+            value={chaptersRead}
+            label={chaptersRead === 1 ? "Chapter read" : "Chapters read"}
+            fan={bookFan(j, covers)}
+          />
+          <Glance
+            href="/journey/awards"
             value={awardsEarned}
             label={awardsEarned === 1 ? "Award earned" : "Awards earned"}
+            fan={awardFan(awards, earned)}
           />
-        </dl>
+        </ul>
         {newest.length === 0 && (
-          <p className="-mt-2 px-6 pb-6 text-center font-ui text-sm text-ink-muted">
+          <p className="mt-4 px-4 text-center font-ui text-sm text-ink-muted">
             Answer the questions at the end of a key idea to collect its card.
           </p>
         )}
@@ -428,85 +436,181 @@ function Hub({
   );
 }
 
-function Stat({
-  value,
-  label,
-  icon,
-}: {
-  value: number;
-  label: string;
-  icon?: ReactNode;
-}) {
-  return (
-    <div className="flex flex-col items-center text-center">
-      <dd className="flex items-center gap-1.5 font-reading text-4xl leading-none tabular-nums sm:text-5xl">
-        {icon}
-        {value}
-      </dd>
-      <dt className="order-last mt-1.5 font-ui text-sm text-balance text-ink-muted">
-        {label}
-      </dt>
-    </div>
-  );
+/** A book's painting, for the hub's Books fan. */
+export type BookCoverArt = { src: string; focus?: [number, number] };
+
+/** One card in an at-a-glance fan: earned ones in colour, the rest muted. */
+type FanItem = { key: string; got: boolean; face: ReactNode };
+
+const FAN_IMG = (got: boolean) =>
+  cn("object-cover", !got && "opacity-45 grayscale");
+
+/** Collected cards first, newest on top, then cards still to collect. */
+function cardFan(earned: CardFaceDisplay[], all: CardFaceDisplay[]) {
+  const got = new Set(earned.map((f) => f.idea));
+  return [
+    ...earned.filter((f) => f.image),
+    ...all.filter((f) => f.image && !got.has(f.idea)),
+  ]
+    .slice(0, 3)
+    .map<FanItem>((f) => ({
+      key: f.idea,
+      got: got.has(f.idea),
+      face: (
+        <Image
+          src={f.image!.src}
+          alt=""
+          fill
+          sizes="112px"
+          className={FAN_IMG(got.has(f.idea))}
+        />
+      ),
+    }));
+}
+
+/** Books read first, then books under way (both in colour), then the rest. */
+function bookFan(j: Journey, covers: Record<string, BookCoverArt>) {
+  const rank = (b: Journey["bible"][number]) =>
+    b.chaptersTotal > 0 && b.chaptersRead === b.chaptersTotal
+      ? 0
+      : b.chaptersRead > 0
+        ? 1
+        : 2;
+  return j.bible
+    .filter((b) => covers[b.id])
+    .map((b, i) => ({ b, i, r: rank(b) }))
+    .sort((x, y) => x.r - y.r || x.i - y.i)
+    .slice(0, 3)
+    .map<FanItem>(({ b, r }) => {
+      const c = covers[b.id];
+      const [fx, fy] = c.focus ?? [0.5, 0.5];
+      return {
+        key: b.id,
+        got: r < 2,
+        face: (
+          <>
+            <Image
+              src={c.src}
+              alt=""
+              fill
+              sizes="112px"
+              style={{ objectPosition: `${fx * 100}% ${fy * 100}%` }}
+              className={FAN_IMG(r < 2)}
+            />
+          </>
+        ),
+      };
+    });
+}
+
+const AWARD_ICON: Partial<Record<Award["kind"], LucideIcon>> = {
+  path: Footprints,
+  "deep-dive": BookOpen,
+  habit: Flame,
+  marks: Highlighter,
+};
+
+/** Awards earned first, then ones still to earn: a medal-like tile each. */
+function awardFan(awards: Award[], earned: Set<string>) {
+  return [
+    ...awards.filter((a) => earned.has(a.id)),
+    ...awards.filter((a) => !earned.has(a.id)),
+  ]
+    .slice(0, 3)
+    .map<FanItem>((a) => {
+      const got = earned.has(a.id);
+      const Icon = AWARD_ICON[a.kind] ?? AwardIcon;
+      return {
+        key: a.id,
+        got,
+        face: (
+          <span
+            className={cn(
+              "absolute inset-0 flex flex-col items-center justify-center gap-2 px-2 text-center",
+              !got && "opacity-55",
+            )}
+          >
+            <span
+              className={cn(
+                "grid size-11 place-items-center rounded-full border-2",
+                got
+                  ? "border-gilt text-gilt"
+                  : "border-rule-strong text-ink-muted",
+              )}
+            >
+              <Icon aria-hidden className="size-5" strokeWidth={1.75} />
+            </span>
+            <span
+              className={cn(
+                "line-clamp-3 font-reading text-sm leading-tight",
+                !got && "text-ink-muted",
+              )}
+            >
+              {a.title}
+            </span>
+          </span>
+        ),
+      };
+    });
 }
 
 /**
- * Up to five card pictures, fanned like a hand of cards and fading into the
- * stats below. Before any card is collected, the first few show faintly.
+ * One of the three at-a-glance numbers with a small fan of three cards above
+ * it (Rob, 2026-12-07): what is earned in colour on top, then what is still
+ * to come, muted. The whole column links to its page.
  */
-/**
- * Five cards fanned out: the newest collected in colour, on top and in the
- * middle, then cards still to collect, muted (Rob, 2026-12-07), so a new
- * reader with one card still sees a full hand of what there is to find.
- */
-function CardFan({
-  earned,
-  all,
+function Glance({
+  href,
+  value,
+  label,
+  fan,
 }: {
-  earned: CardFaceDisplay[];
-  all: CardFaceDisplay[];
+  href: string;
+  value: number;
+  label: string;
+  fan: FanItem[];
 }) {
-  const got = new Set(earned.map((f) => f.idea));
-  const shown = [
-    ...earned.filter((f) => f.image),
-    ...all.filter((f) => f.image && !got.has(f.idea)),
-  ].slice(0, 5);
-  // the newest in the middle, on top
-  const order = [3, 1, 0, 2, 4].filter((i) => i < shown.length);
+  // the first item in the middle, on top
+  const order = [1, 0, 2].filter((i) => i < fan.length);
   const mid = (order.length - 1) / 2;
   return (
-    <div aria-hidden className="relative h-52 overflow-hidden sm:h-60">
-      <div className="absolute inset-x-0 top-6 flex origin-top scale-[0.78] justify-center sm:scale-100">
-        {order.map((i, k) => {
-          const f = shown[i];
-          const d = k - mid;
-          return (
-            <div
-              key={f.idea}
-              className="absolute top-0 w-36 overflow-hidden rounded-lg border border-rule bg-surface-raised shadow-raised sm:w-40"
-              style={{
-                transform: `translateX(${d * 58}px) translateY(${Math.abs(d) * 14}px) rotate(${d * 8}deg)`,
-                zIndex: 10 - i,
-              }}
-            >
-              <div className="relative aspect-[4/5]">
-                <Image
-                  src={f.image!.src}
-                  alt=""
-                  fill
-                  sizes="160px"
-                  className={cn(
-                    "object-cover",
-                    !got.has(f.idea) && "opacity-45 grayscale",
-                  )}
-                />
-              </div>
-            </div>
-          );
-        })}
-      </div>
-      <div className="absolute inset-x-0 bottom-0 h-24 bg-gradient-to-t from-surface-raised to-transparent" />
-    </div>
+    <li>
+      <Link
+        href={href}
+        className="group flex flex-col items-center rounded-lg pb-2 text-center focus-visible:outline-2 focus-visible:outline-focus"
+      >
+        <span
+          aria-hidden
+          className="relative block h-32 w-full overflow-hidden sm:h-44"
+        >
+          <span className="absolute inset-x-0 top-2 flex origin-top scale-[0.62] justify-center transition-transform duration-300 group-hover:-translate-y-1 motion-reduce:transition-none sm:scale-100">
+            {order.map((i, k) => {
+              const it = fan[i];
+              const d = k - mid;
+              return (
+                <span
+                  key={it.key}
+                  className="absolute top-0 w-24 overflow-hidden rounded-lg border border-rule bg-surface-raised shadow-raised sm:w-28"
+                  style={{
+                    transform: `translateX(${d * 34}px) translateY(${Math.abs(d) * 8}px) rotate(${d * 9}deg)`,
+                    zIndex: 10 - i,
+                  }}
+                >
+                  <span className="relative block aspect-[4/5]">{it.face}</span>
+                </span>
+              );
+            })}
+          </span>
+          <span className="absolute inset-x-0 bottom-0 h-14 bg-gradient-to-t from-surface-raised to-transparent" />
+        </span>
+        <span className="relative -mt-5 block font-reading text-4xl leading-none tabular-nums sm:text-5xl">
+          {value}
+        </span>
+        <span className="block mt-1.5 font-ui text-sm text-balance text-ink-muted group-hover:text-ink">
+          {label}
+        </span>
+      </Link>
+    </li>
   );
 }
 

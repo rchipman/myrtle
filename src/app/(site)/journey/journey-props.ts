@@ -1,3 +1,4 @@
+import { bookArt } from "@/lib/book-art";
 import { displayFace } from "@/lib/card-faces";
 import { visiblePaths } from "@/lib/content/paths";
 import {
@@ -12,7 +13,7 @@ import {
   visibleQuizzes,
 } from "@/lib/content/site-content";
 import { questionKey } from "@/lib/progress/rules";
-import type { ReviewQuestion } from "./journey-view";
+import type { BookCoverArt, ReviewQuestion } from "./journey-view";
 
 /**
  * What every My Journey page is given. The pages are static: every reader
@@ -49,6 +50,13 @@ export function journeyProps() {
     },
     review,
     faces: cardFaces().map(displayFace),
+    // each book's painting, for the hub's Books fan (Rob, 2026-12-07)
+    covers: Object.fromEntries(
+      visibleBooks().flatMap((b) => {
+        const img = bookArt(b.id, "hero")?.image;
+        return img ? [[b.id, { src: img.src, focus: img.focus }]] : [];
+      }),
+    ) as Record<string, BookCoverArt>,
     pathCount: visiblePaths().length,
   };
 }
