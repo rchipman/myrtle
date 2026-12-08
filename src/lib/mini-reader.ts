@@ -34,6 +34,8 @@ export type MiniName = {
   href?: string;
   /** A place we have located: it on the Atlas. */
   atlas?: string;
+  /** That place's Atlas id, for the map to follow the reading. */
+  place?: string;
   img?: string;
 };
 
@@ -68,6 +70,17 @@ export const MINI_CLAIM = "myrtle:mini-claim";
 export const MINI_STOP = "myrtle:mini-stop";
 /** Start a chapter in the mini reader from anywhere ("Listen"). */
 export const MINI_START = "myrtle:mini-start";
+
+/** On the Atlas, the places the verse being read names (our ids): the map
+ * goes to them (Rob, 2026-12-08: the map following the reading, on the
+ * Atlas only). */
+export const MINI_PLACES = "myrtle:mini-places";
+const FOLLOW = "myrtle:map-follow";
+/** Whether the Atlas follows the reading: on unless turned off. */
+export const mapFollowOn = () =>
+  typeof localStorage === "undefined" || localStorage.getItem(FOLLOW) !== "off";
+export const setMapFollow = (on: boolean) =>
+  localStorage.setItem(FOLLOW, on ? "on" : "off");
 
 export type MiniClaim = { href: string; version: string; at?: number };
 

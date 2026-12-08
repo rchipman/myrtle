@@ -24,12 +24,15 @@ import { autoplayOn } from "@/lib/chapter-finish";
 import {
   MINI_CLAIM,
   MINI_HANDOFF,
+  MINI_PLACES,
   MINI_START,
   MINI_STOP,
   type MiniChapter,
   type MiniClaim,
   type MiniContext,
   type MiniHandoff,
+  mapFollowOn,
+  setMapFollow,
 } from "@/lib/mini-reader";
 import { readTranslation } from "@/lib/translation";
 import { readMix } from "./sound-mix";
@@ -304,6 +307,30 @@ export function MiniReader() {
     };
   }, [ctxKey, context?.key]);
 
+  // on the Atlas the map follows the reading: to the places each verse
+  // names, once each time they change
+  const onAtlas = path.startsWith("/atlas");
+  const [follow, setFollow] = useState(() =>
+    typeof window === "undefined" ? true : mapFollowOn(),
+  );
+  const sent = useRef("");
+  const ctx = context?.key === ctxKey ? context?.c : undefined;
+  const here = ctx?.places
+    .filter((p) => p.place && p.verses.includes(verse?.v ?? 0))
+    .map((p) => p.place!);
+  const hereKey = here?.join(" ") ?? "";
+  useEffect(() => {
+    if (!onAtlas || !follow || !hereKey || hereKey === sent.current) return;
+    sent.current = hereKey;
+    window.dispatchEvent(
+      new CustomEvent(MINI_PLACES, { detail: hereKey.split(" ") }),
+    );
+  }, [onAtlas, follow, hereKey]);
+  // a new chapter, or coming back to the Atlas: go to the places again
+  useEffect(() => {
+    sent.current = "";
+  }, [ctxKey, onAtlas]);
+
   // the verse being read stays in view in the open panel
   useEffect(() => {
     const ol = list.current;
@@ -391,7 +418,19 @@ export function MiniReader() {
         )}
         {open && tab === "context" && (
           <MiniContextPanel
-            context={context?.key === ctxKey ? context?.c : undefined}
+            follow={
+              onAtlas
+                ? {
+                    on: follow,
+                    set: (on) => {
+                      setMapFollow(on);
+                      setFollow(on);
+                      sent.current = "";
+                    },
+                  }
+                : undefined
+            }
+            context={ctx}
             loading={context?.key !== ctxKey}
             verse={verse?.v ?? 1}
           />

@@ -24,10 +24,13 @@ export function MiniContextPanel({
   context,
   loading,
   verse,
+  follow,
 }: {
   context?: MiniContext;
   loading: boolean;
   verse: number;
+  /** On the Atlas: whether the map follows the reading, and the switch. */
+  follow?: { on: boolean; set: (on: boolean) => void };
 }) {
   const box =
     "max-h-[min(22rem,45dvh)] overflow-y-auto border-b border-rule px-4 py-3";
@@ -42,6 +45,24 @@ export function MiniContextPanel({
   const ways = [context.era, context.book].filter(Boolean) as MiniLink[];
   return (
     <div className={cn(box, "space-y-4 text-sm")}>
+      {follow && (
+        <label className="flex cursor-pointer items-center gap-2.5 rounded-lg bg-ink/5 px-3 py-2">
+          <input
+            type="checkbox"
+            checked={follow.on}
+            onChange={(e) => follow.set(e.target.checked)}
+            className="size-4 accent-[var(--color-ink)]"
+          />
+          <span className="min-w-0 flex-1">
+            <span className="block text-ink">
+              Follow the reading on the map
+            </span>
+            <span className="block text-xs text-ink-muted">
+              The map goes to each place as it is read.
+            </span>
+          </span>
+        </label>
+      )}
       {ways.length > 0 && (
         <div className="flex flex-wrap gap-1.5">
           {context.era && (

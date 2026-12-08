@@ -26,7 +26,7 @@ function named(c: CastMember): MiniName {
     ...(c.ours && {
       href: dive?.href ?? `/glossary/${glossaryKey(c.ours.kind, c.ours.id)}`,
     }),
-    ...(atlas && { atlas: atlas.href }),
+    ...(atlas && c.ours && { atlas: atlas.href, place: c.ours.id }),
     // a painted face, not the stand-in every unpainted name shares
     ...(c.ours &&
       c.portrait &&

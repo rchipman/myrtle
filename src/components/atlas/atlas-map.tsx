@@ -26,6 +26,7 @@ import Link from "next/link";
 import {
   useCallback,
   useEffect,
+  useEffectEvent,
   useMemo,
   useRef,
   useState,
@@ -63,6 +64,7 @@ import { CONFIDENCE_LABEL } from "./types";
 import { Portrait } from "@/components/myrtle/portrait";
 import { FocusJourneyBadge } from "@/components/shell/journey-badge";
 import { cn } from "@/lib/cn";
+import { MINI_PLACES } from "@/lib/mini-reader";
 import { ERA_YEARS, ERAS, type EraId } from "@/lib/story";
 import {
   BORDER_YEARS,
@@ -268,7 +270,8 @@ export function AtlasMap({
   }, []);
 
   const choose = useCallback(
-    (id: string | null) => {
+    /** `maxZoom`: no closer than this (following a reading, the region stays in view). */
+    (id: string | null, maxZoom = 15) => {
       setFocus(id);
       if (id && !wide()) setListOpen(false);
       cover.current.detail = Boolean(id) || cover.current.detail;
@@ -283,7 +286,7 @@ export function AtlasMap({
       if (!p || !m) return;
       const to = {
         center: [p.at.lon, p.at.lat] as [number, number],
-        zoom: zoomFor(p),
+        zoom: Math.min(zoomFor(p), maxZoom),
         padding: padding(),
       };
       if (reduceMotion()) m.jumpTo(to);
@@ -330,6 +333,23 @@ export function AtlasMap({
       ),
     [pinned, padding],
   );
+
+  // the mini reader reading aloud: the map goes to the place each verse
+  // newly names (lib/mini-reader.ts) and opens its card; a verse naming
+  // only places already passed leaves the map where it is
+  const lastRead = useRef<string[]>([]);
+  const followReading = useEffectEvent((e: Event) => {
+    const ids = (e as CustomEvent<string[]>).detail;
+    const fresh = ids.filter((id) => !lastRead.current.includes(id));
+    lastRead.current = ids;
+    const to = fresh.findLast((id) => pinned.some((p) => p.id === id));
+    if (to) choose(to, 7.5);
+  });
+  useEffect(() => {
+    const on = (e: Event) => followReading(e);
+    window.addEventListener(MINI_PLACES, on);
+    return () => window.removeEventListener(MINI_PLACES, on);
+  }, []);
 
   const chooseEra = useCallback(
     (e: EraId | null) => {
