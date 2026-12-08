@@ -535,3 +535,4 @@ Rob asked for bold to reinforce key points, and for the words of God and Jesus t
 - Chapter map shows its powers legend (2026-12-08): the powers in view under the year, as on an era's map; folds into the year pill, open at first, about four rows then scrolls, since the dock is short.
 - A new piece of music names itself (2026-12-08): a chip above the speaker's, with title, composer and year (from the file's own tags; none shown where unknown), for seven seconds, only with music on.
 - Music carries into the next chapter (2026-12-08): on autoplay the bed plays through the countdown and is handed to the next chapter, the same piece unbroken or crossfaded into its first; if no reading starts within nine seconds it fades. A piece already named is not named again.
+- Music chip (2026-12-08): sits in the speaker chip's place, stacked above it while someone speaks; the speaker's height, title and composer on one line ending in an ellipsis when long.

@@ -983,7 +983,10 @@ export function ReadAlong({
           aria-live="polite"
           aria-hidden={!tune}
           className={cn(
-            "fixed bottom-52 left-3 z-40 flex max-w-[70vw] items-center gap-2.5 rounded-full border border-rule bg-surface-raised/95 py-1 pr-4 pl-1 font-ui shadow-raised backdrop-blur-sm transition-[opacity,translate] duration-200 ease-out motion-reduce:transition-none md:bottom-36 md:left-5 starting:translate-y-1.5 starting:opacity-0",
+            "fixed left-3 z-40 flex max-w-[60vw] items-center gap-2.5 rounded-full border border-rule bg-surface-raised/95 py-1 pr-4 pl-1 font-ui shadow-raised backdrop-blur-sm transition-[opacity,translate,bottom] duration-200 ease-out motion-reduce:transition-none md:left-5 starting:translate-y-1.5 starting:opacity-0",
+            // the speaker's place, or stacked above while someone speaks
+            // (Rob, 2026-12-08)
+            voice ? "bottom-52 md:bottom-36" : "bottom-36 md:bottom-20",
             tune && mix.music > 0
               ? "translate-y-0 opacity-100"
               : "pointer-events-none translate-y-1.5 opacity-0",
@@ -996,12 +999,14 @@ export function ReadAlong({
             <span className="block text-[0.6875rem] tracking-[0.12em] text-ink-muted uppercase">
               Music
             </span>
-            <span className="block truncate font-reading text-base leading-tight">
-              {piece.title}
-            </span>
-            <span className="block truncate text-xs text-ink-muted">
-              {piece.credit}
-              {piece.year ? `, ${piece.year}` : ""}
+            {/* one line, the speaker chip's height: what does not fit ends in an ellipsis (Rob, 2026-12-08) */}
+            <span className="block truncate leading-tight">
+              <span className="font-reading text-base">{piece.title}</span>
+              <span className="font-ui text-xs text-ink-muted">
+                {" · "}
+                {piece.credit}
+                {piece.year ? `, ${piece.year}` : ""}
+              </span>
             </span>
           </span>
         </div>
