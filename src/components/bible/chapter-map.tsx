@@ -7,6 +7,7 @@ import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
 import {
   ArrowRight,
+  ChevronDown,
   Image as Picture,
   Lightbulb,
   Map as MapIcon,
@@ -25,7 +26,13 @@ import {
   focusOn,
   showChapter,
 } from "@/components/atlas/book-layers";
-import { addPatterns, mapStyle, NO_ROUTE } from "@/components/atlas/map-style";
+import {
+  addPatterns,
+  mapStyle,
+  NO_ROUTE,
+  POWER_TINTS,
+  themeIsDark,
+} from "@/components/atlas/map-style";
 import { loadBook } from "@/components/atlas/load-book";
 import type { AtlasBook } from "@/components/atlas/types";
 import { atlasBookHref } from "@/lib/atlas-href";
@@ -87,6 +94,11 @@ export function ChapterMap({
   const shown = last && shownPicture(last, hideNudity);
   const [data, setData] = useState<AtlasBook | null>(null);
   const [failed, setFailed] = useState(false);
+  // the powers in view, as on an era's map (Rob, 2026-12-08: "put the powers
+  // legend on the map here as well")
+  const [legend, setLegend] = useState<
+    { name: string; tone: number; dark: boolean }[]
+  >([]);
   const box = useRef<HTMLDivElement>(null);
   const map = useRef<MlMap | null>(null);
 
@@ -139,6 +151,19 @@ export function ChapterMap({
         "bottom-right",
       );
       m.on("style.load", () => addBookLayers(m!, data, chapter));
+      m.on("idle", () => {
+        if (!m?.getLayer("empires")) return;
+        const dark = themeIsDark();
+        const seen = new Map<string, number>();
+        for (const f of m.queryRenderedFeatures({ layers: ["empires"] })) {
+          const name = f.properties?.name;
+          if (name && !seen.has(name)) seen.set(name, f.properties?.tone ?? 0);
+        }
+        const next = [...seen].map(([name, tone]) => ({ name, tone, dark }));
+        setLegend((old) =>
+          JSON.stringify(old) === JSON.stringify(next) ? old : next,
+        );
+      });
       m.once("load", () => {
         // framed again now the dock has its size
         m!.resize();
@@ -222,11 +247,49 @@ export function ChapterMap({
       <div className="relative h-64 bg-map-land">
         {/* MapLibre makes its container position: relative, so it fills a box */}
         <div ref={box} className="size-full" />
-        {year !== undefined && (
-          <p className="pointer-events-none absolute top-2 left-2 rounded-full bg-surface-raised/90 px-2 py-0.5 type-ui-caption text-ink-muted">
-            Powers {aboutYear(year)}
-          </p>
-        )}
+        {year !== undefined &&
+          (legend.length > 0 ? (
+            // the dock is short: the legend folds into its heading
+            <details
+              open
+              className="group absolute top-2 left-2 max-w-[calc(100%-1rem)] rounded-xl bg-surface-raised/90 type-ui-caption text-ink-muted shadow-raised"
+            >
+              <summary className="flex cursor-pointer list-none items-center gap-1 rounded-xl px-2 py-0.5 hover:text-ink focus-visible:outline-2 focus-visible:outline-focus [&::-webkit-details-marker]:hidden">
+                Powers {aboutYear(year)}
+                <ChevronDown
+                  aria-hidden
+                  className="size-3.5 transition-transform group-open:rotate-180 motion-reduce:transition-none"
+                />
+              </summary>
+              <ul
+                aria-label="Powers on the map"
+                className="grid max-h-[5.5rem] gap-0.5 overflow-y-auto px-2 pt-0.5 pb-1.5"
+              >
+                {legend.map((p) => {
+                  const tint =
+                    POWER_TINTS[p.dark ? "ink" : "paper"][p.tone] ??
+                    POWER_TINTS.paper[0];
+                  return (
+                    <li key={p.name} className="flex items-center gap-1.5">
+                      <span
+                        aria-hidden
+                        className="size-3 shrink-0 rounded-[3px] border border-dashed"
+                        style={{
+                          borderColor: tint,
+                          backgroundColor: `${tint}55`,
+                        }}
+                      />
+                      <span className="text-ink">{p.name}</span>
+                    </li>
+                  );
+                })}
+              </ul>
+            </details>
+          ) : (
+            <p className="pointer-events-none absolute top-2 left-2 rounded-full bg-surface-raised/90 px-2 py-0.5 type-ui-caption text-ink-muted">
+              Powers {aboutYear(year)}
+            </p>
+          ))}
         {(failed || (data && here === 0)) && (
           <p className="absolute inset-x-3 bottom-3 rounded-md bg-surface-raised/95 px-3 py-2 type-ui-caption text-ink-muted shadow-raised">
             {failed
