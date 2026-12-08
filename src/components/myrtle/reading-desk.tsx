@@ -14,6 +14,7 @@ import { chaptersRead } from "@/lib/progress/rules";
 import { bibleHref } from "@/lib/bible/bible-href";
 import { CARD } from "@/lib/ui";
 import { cn } from "@/lib/cn";
+import { BookCover } from "./book-cover";
 import { Jump, Meter, pickUp } from "./book-progress";
 
 const START_HERE: Array<{ slug: string; why: string }> = [
@@ -79,11 +80,20 @@ export function ReadingDesk({ books }: { books: ShelfBook[] }) {
                   "group block h-full hover:border-rule-strong focus-visible:outline-2 focus-visible:outline-focus",
                 )}
               >
-                <span className="font-reading text-2xl font-medium group-hover:underline">
-                  {b.name}
-                </span>
-                <span className="mt-(--space-2) block type-ui-body text-ink-muted">
-                  {why}
+                <span className="flex gap-(--space-4)">
+                  <BookCover
+                    cover={b.cover}
+                    sizes="96px"
+                    className="h-32 w-24"
+                  />
+                  <span>
+                    <span className="font-reading text-2xl font-medium group-hover:underline">
+                      {b.name}
+                    </span>
+                    <span className="mt-(--space-2) block type-ui-body text-ink-muted">
+                      {why}
+                    </span>
+                  </span>
                 </span>
               </Link>
             </li>
@@ -110,6 +120,11 @@ export function ReadingDesk({ books }: { books: ShelfBook[] }) {
                 return (
                   <li key={b.slug}>
                     <Jump href={openHref(b)}>
+                      <BookCover
+                        cover={b.cover}
+                        sizes="32px"
+                        className="mr-(--space-3) inline-block h-10 w-7 align-middle"
+                      />
                       {b.name}
                       <span className="ml-2 text-ink-muted tabular-nums">
                         {n} of {b.chapters}{" "}
@@ -135,40 +150,45 @@ function Current({ b, progress }: { b: ShelfBook; progress: ProgressState }) {
   const nextChapter = pickUp(chapterList, (c) => done.has(c));
   const nextIdea = pickUp(b.ideas, (i) => read.has(i.id));
   return (
-    <div className={cn(CARD, "font-ui text-sm")}>
-      <p className="type-ui-overline text-ink-muted">Where you left off</p>
-      <Link
-        href={openHref(b)}
-        className="mt-(--space-1) inline-block font-reading text-3xl font-medium hover:underline"
-      >
-        {b.name}
+    <div className={cn(CARD, "flex gap-(--space-5) font-ui text-sm")}>
+      <Link href={openHref(b)} tabIndex={-1} className="hidden sm:block">
+        <BookCover cover={b.cover} sizes="144px" className="h-48 w-36" />
       </Link>
-      <div className="mt-(--space-3) grid gap-(--space-3) sm:grid-cols-2">
-        <Meter label="Chapters read" n={done.size} of={b.chapters} />
-        {b.ideas.length > 0 && (
-          <Meter label="Cards read" n={cards} of={b.ideas.length} />
-        )}
-      </div>
-      {(nextIdea || nextChapter) && (
-        <div className="mt-(--space-3) space-y-1 border-t border-rule pt-(--space-2)">
-          {nextIdea && b.id && (
-            <Jump href={`/read/${b.id}/open/${nextIdea.id}`}>
-              {cards ? "Next card" : "First card"}: {nextIdea.title}
-            </Jump>
-          )}
-          {nextChapter && (
-            <Jump href={bibleHref(b.osis, nextChapter)}>
-              {done.size ? "Next chapter" : "Start reading"}: {b.name}{" "}
-              {nextChapter}
-            </Jump>
+      <div className="min-w-0 flex-1">
+        <p className="type-ui-overline text-ink-muted">Where you left off</p>
+        <Link
+          href={openHref(b)}
+          className="mt-(--space-1) inline-block font-reading text-3xl font-medium hover:underline"
+        >
+          {b.name}
+        </Link>
+        <div className="mt-(--space-3) grid gap-(--space-3) sm:grid-cols-2">
+          <Meter label="Chapters read" n={done.size} of={b.chapters} />
+          {b.ideas.length > 0 && (
+            <Meter label="Cards read" n={cards} of={b.ideas.length} />
           )}
         </div>
-      )}
-      {!nextIdea && !nextChapter && (
-        <p className="mt-(--space-3) text-ink-muted">
-          Every chapter read. Well done.
-        </p>
-      )}
+        {(nextIdea || nextChapter) && (
+          <div className="mt-(--space-3) space-y-1 border-t border-rule pt-(--space-2)">
+            {nextIdea && b.id && (
+              <Jump href={`/read/${b.id}/open/${nextIdea.id}`}>
+                {cards ? "Next card" : "First card"}: {nextIdea.title}
+              </Jump>
+            )}
+            {nextChapter && (
+              <Jump href={bibleHref(b.osis, nextChapter)}>
+                {done.size ? "Next chapter" : "Start reading"}: {b.name}{" "}
+                {nextChapter}
+              </Jump>
+            )}
+          </div>
+        )}
+        {!nextIdea && !nextChapter && (
+          <p className="mt-(--space-3) text-ink-muted">
+            Every chapter read. Well done.
+          </p>
+        )}
+      </div>
     </div>
   );
 }

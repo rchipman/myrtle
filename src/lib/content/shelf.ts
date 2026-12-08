@@ -75,6 +75,8 @@ export type ShelfBook = {
   themes: string[];
   /** The book's key ideas in order, to count the cards read and find the next. */
   ideas: Array<{ id: string; title: string }>;
+  /** The book's cover picture, if it has one (or its era sketch). */
+  cover?: { src: string; alt: string; focus?: [number, number] };
 };
 
 export type ShelfGroup = { genre: Genre; label: string; books: ShelfBook[] };
@@ -106,6 +108,7 @@ export function shelfGroups(): ShelfGroup[] {
         : [],
       themes: b ? topThemes(b, ideas) : [],
       ideas: ideas.map((i) => ({ id: i.id, title: i.title })),
+      cover: coverOf(bookSlug(info)),
     };
   });
   return GENRES.map((genre) => ({
@@ -309,4 +312,10 @@ export function threads(n = 8): { themes: Thread[]; people: Thread[] } {
         };
       });
   return { themes: top("theme"), people: top("person") };
+}
+
+/** A book's cover picture, for small thumbnails: src, alt and focus only. */
+export function coverOf(slug: string): ShelfBook["cover"] {
+  const img = bookArt(slug, "hero")?.image;
+  return img ? { src: img.src, alt: img.alt, focus: img.focus } : undefined;
 }

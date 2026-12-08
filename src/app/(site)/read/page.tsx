@@ -1,14 +1,24 @@
+import { Mic } from "lucide-react";
 import type { Metadata } from "next";
 import Link from "next/link";
+import Image from "next/image";
+import { CoverFan } from "@/components/myrtle/cover-fan";
 import { Bookshelf } from "@/components/myrtle/bookshelf";
+import { Portrait, PortraitPlaceholder } from "@/components/myrtle/portrait";
 import { ReadingDesk } from "@/components/myrtle/reading-desk";
 import { RuledHeading } from "@/components/myrtle/ornament";
 import { PathChoiceCard, pathAward } from "@/components/path/path-choice-card";
 import { bibleHref } from "@/lib/bible/bible-href";
-import { bookSlug } from "@/lib/bible/books";
+import { bookSlug, type BookInfo } from "@/lib/bible/books";
 import { DEBATED, storyArc } from "@/lib/content/arc";
 import { visiblePath } from "@/lib/content/paths";
-import { shelfGroups, threads, type Thread } from "@/lib/content/shelf";
+import { eraPlain } from "@/lib/era-art";
+import {
+  coverOf,
+  shelfGroups,
+  threads,
+  type Thread,
+} from "@/lib/content/shelf";
 import { journeyAwards, visibleBooks } from "@/lib/content/site-content";
 import { CARD } from "@/lib/ui";
 import { cn } from "@/lib/cn";
@@ -32,12 +42,24 @@ const VERSIONS = [
   {
     id: "BSB",
     name: "Berean Standard Bible",
-    text: "A modern English translation made straight from the Hebrew, Aramaic and Greek. Its makers gave it to the public domain in 2023, so anyone may use it freely. It is the text Myrtle shows first, and Bob Souer reads it aloud.",
+    text: "A modern English translation made straight from the Hebrew, Aramaic and Greek. Its makers gave it to the public domain in 2023, so anyone may use it freely. It is the text Myrtle shows first.",
+    narrator: {
+      name: "Bob Souer",
+      about:
+        "A narrator from near Pittsburgh who spent about 30 years in radio. His audiobooks have won an Audie Award and several Earphones Awards. He recorded the whole BSB and gave the reading to the public domain, which is why you can hear it here.",
+      href: "https://bobsouer.com/",
+    },
   },
   {
     id: "KJV",
     name: "King James Version",
-    text: "The English Bible of 1611, the one whose phrases fill English speech. Most printings today follow the 1769 edition. Switch to it from the My Journey menu; LibriVox volunteers read it aloud.",
+    text: "The English Bible of 1611, the one whose phrases fill English speech. Most printings today follow the 1769 edition. Switch to it from the My Journey menu.",
+    narrator: {
+      name: "Michael Armenta",
+      about:
+        "A LibriVox volunteer who read the whole King James Bible. LibriVox readers record books that are free to everyone and give their readings away too, so the recording belongs to the public.",
+      href: "https://librivox.org/",
+    },
   },
 ];
 
@@ -50,28 +72,25 @@ export default function Page() {
   const path = visiblePath("how-we-got-the-bible");
   return (
     <div className="space-y-(--space-7) pb-16">
-      <header className="max-w-2xl pt-6">
-        <h1 className="type-headline-l">Read</h1>
-        <p className="mt-3 type-lead text-ink-muted">
-          The whole Bible on one shelf. Take a book down, then choose how to
-          dive in: its key ideas one at a time, or the Bible text itself.
-        </p>
-        <p className="mt-3 type-ui-body text-ink-muted">
-          Looking for a name or a word?{" "}
+      <h1 className="sr-only">Read</h1>
+      <div className="pt-6">
+        <ReadingDesk books={books} />
+      </div>
+
+      <div className="space-y-(--space-3)">
+        <Bookshelf groups={groups} />
+        <p className="max-w-prose type-ui-caption text-ink-muted">
+          Take a book down to read its key ideas one at a time, or{" "}
+          <Link href="/bible" className={LINK}>
+            the text itself
+          </Link>
+          . Looking for a name or a word?{" "}
           <Link href="/glossary" className={LINK}>
             The glossary
           </Link>{" "}
-          has everyone and everything, A to Z. Or read{" "}
-          <Link href="/bible" className={LINK}>
-            the Bible itself
-          </Link>
-          , chapter by chapter.
+          has it, A to Z.
         </p>
-      </header>
-
-      <Bookshelf groups={groups} />
-
-      <ReadingDesk books={books} />
+      </div>
 
       <section aria-labelledby="arc" className="space-y-(--space-5)">
         <RuledHeading id="arc">The story, in order</RuledHeading>
@@ -81,41 +100,64 @@ export default function Page() {
           written in. Books in bold are written up on Myrtle.
         </p>
         <ol className="grid gap-(--space-4) sm:grid-cols-2 lg:grid-cols-3">
-          {arc.map((era, i) => (
-            <li key={era.id} className={cn(CARD, "font-ui text-sm")}>
-              <p className="type-ui-overline text-ink-muted">
-                {i + 1}
-                {era.when && <> · {era.when}</>}
-              </p>
-              <h3 className="mt-1 font-reading text-xl font-medium">
-                {era.label}
-              </h3>
-              <p className="mt-(--space-2) leading-relaxed">
-                {era.books.map((b, j) => {
-                  const id = written.get(b.osis);
-                  return (
-                    <span key={b.osis}>
-                      {j > 0 && ", "}
-                      <Link
-                        href={id ? `/read/${id}/open` : bibleHref(b.osis, 1)}
-                        className={cn(
-                          "underline decoration-rule underline-offset-4 hover:decoration-ink",
-                          id ? "font-semibold text-ink" : "text-ink-muted",
-                        )}
-                      >
-                        {b.name}
-                      </Link>
-                      {DEBATED.has(bookSlug(b)) && (
-                        <sup className="text-ink-muted" title="Date debated">
-                          *
-                        </sup>
-                      )}
-                    </span>
-                  );
-                })}
-              </p>
-            </li>
-          ))}
+          {arc.map((era, i) => {
+            const pic = eraPlain(era.id);
+            return (
+              <li
+                key={era.id}
+                className={cn(CARD, "overflow-hidden p-0 font-ui text-sm")}
+              >
+                <div className="relative border-b border-rule bg-surface-sunken">
+                  {pic && (
+                    <Image
+                      src={pic.src}
+                      alt=""
+                      fill
+                      sizes="(min-width: 64rem) 24rem, (min-width: 40rem) 50vw, 100vw"
+                      className="object-cover opacity-35 blur-[2px]"
+                      style={{
+                        objectPosition: `${(pic.focus?.[0] ?? 0.5) * 100}% ${(pic.focus?.[1] ?? 0.4) * 100}%`,
+                      }}
+                    />
+                  )}
+                  <CoverFan books={fanOf(era.books, written)} />
+                </div>
+                <div className="p-(--space-5)">
+                  <p className="type-ui-overline text-ink-muted">
+                    {i + 1}
+                    {era.when && <> · {era.when}</>}
+                  </p>
+                  <h3 className="mt-1 font-reading text-xl font-medium">
+                    {era.label}
+                  </h3>
+                  <p className="mt-(--space-2) leading-relaxed text-ink-muted">
+                    {era.books.map((b, k) => {
+                      const id = written.get(b.osis);
+                      return (
+                        <span key={b.osis}>
+                          {k > 0 && <span aria-hidden> · </span>}
+                          <Link
+                            href={
+                              id ? `/read/${id}/open` : bibleHref(b.osis, 1)
+                            }
+                            className={cn(
+                              "hover:underline",
+                              id && "font-semibold text-ink",
+                            )}
+                          >
+                            {b.name}
+                          </Link>
+                          {DEBATED.has(bookSlug(b)) && (
+                            <sup title="Date debated">*</sup>
+                          )}
+                        </span>
+                      );
+                    })}
+                  </p>
+                </div>
+              </li>
+            );
+          })}
         </ol>
         <p className="max-w-prose type-ui-caption text-ink-muted">
           * Scholars disagree about when these books are set or were written, so
@@ -134,7 +176,7 @@ export default function Page() {
           </p>
           <div className="grid gap-(--space-5) md:grid-cols-2">
             <ThreadList title="Themes" items={themes} />
-            <ThreadList title="People" items={people} />
+            <ThreadList title="People" items={people} portraits />
           </div>
         </section>
       )}
@@ -149,6 +191,33 @@ export default function Page() {
                 {v.name}
               </h3>
               <p className="mt-(--space-2) leading-relaxed">{v.text}</p>
+              <div className="mt-(--space-4) flex gap-(--space-3) border-t border-rule pt-(--space-4)">
+                <span
+                  aria-hidden
+                  className="grid size-11 shrink-0 place-items-center rounded-full bg-surface-sunken text-ink-muted"
+                >
+                  <Mic className="size-5" strokeWidth={1.5} />
+                </span>
+                <div>
+                  <p className="type-ui-overline text-ink-muted">
+                    Read aloud by
+                  </p>
+                  <p className="font-reading text-lg font-medium">
+                    {v.narrator.name}
+                  </p>
+                  <p className="mt-1 leading-relaxed text-ink-muted">
+                    {v.narrator.about}{" "}
+                    <a
+                      href={v.narrator.href}
+                      target="_blank"
+                      rel="noreferrer"
+                      className={LINK}
+                    >
+                      {new URL(v.narrator.href).hostname}
+                    </a>
+                  </p>
+                </div>
+              </div>
             </li>
           ))}
         </ul>
@@ -202,39 +271,78 @@ export default function Page() {
   );
 }
 
-function ThreadList({ title, items }: { title: string; items: Thread[] }) {
+function ThreadList({
+  title,
+  items,
+  portraits = false,
+}: {
+  title: string;
+  items: Thread[];
+  portraits?: boolean;
+}) {
   if (items.length === 0) return null;
   return (
     <div>
       <h3 className="type-ui-overline text-ink-muted">{title}</h3>
       <ul className="mt-(--space-2) divide-y divide-rule border-y border-rule">
         {items.map((t) => (
-          <li key={t.key} className="py-(--space-2) font-ui text-sm">
-            <Link
-              href={`/glossary#${t.key}`}
-              className="font-reading text-lg font-medium hover:underline"
-            >
-              {t.name}
-            </Link>
-            <span className="ml-2 text-ink-muted tabular-nums">
-              {t.books.length} {t.books.length === 1 ? "book" : "books"}
-            </span>
-            <p className="mt-0.5 text-ink-muted">
-              {t.books.map((b, i) => (
-                <span key={b.id}>
-                  {i > 0 && " · "}
-                  <Link
-                    href={`/read/${b.id}/open`}
-                    className="hover:text-ink hover:underline"
-                  >
-                    {b.name}
-                  </Link>
-                </span>
+          <li
+            key={t.key}
+            className="flex gap-(--space-3) py-(--space-2) font-ui text-sm"
+          >
+            {portraits &&
+              (t.portrait ? (
+                <Portrait id={t.portrait} size={44} />
+              ) : (
+                <PortraitPlaceholder size={44} kind="person" />
               ))}
-            </p>
+            <div className="min-w-0 flex-1">
+              <Link
+                href={`/glossary#${t.key}`}
+                className="font-reading text-lg font-medium hover:underline"
+              >
+                {t.name}
+              </Link>
+              <span className="ml-2 text-ink-muted tabular-nums">
+                {t.books.length} {t.books.length === 1 ? "book" : "books"}
+              </span>
+              <p className="mt-0.5 text-ink-muted">
+                {t.books.map((b, i) => (
+                  <span key={b.id}>
+                    {i > 0 && " · "}
+                    <Link
+                      href={`/read/${b.id}/open`}
+                      className="hover:text-ink hover:underline"
+                    >
+                      {b.name}
+                    </Link>
+                  </span>
+                ))}
+              </p>
+            </div>
           </li>
         ))}
       </ul>
     </div>
   );
+}
+
+/**
+ * An era's fan: its written books first, then books with a painting of
+ * their own (not an era sketch), in story order, up to three.
+ */
+function fanOf(books: BookInfo[], written: Map<string, string>) {
+  const rank = (b: BookInfo) => {
+    const c = coverOf(bookSlug(b));
+    return written.has(b.osis) ? 0 : c && !c.src.includes("/sketch/") ? 1 : 2;
+  };
+  return books
+    .map((b, i) => ({ b, i, r: rank(b) }))
+    .sort((x, y) => x.r - y.r || x.i - y.i)
+    .slice(0, 3)
+    .map(({ b }) => ({
+      key: b.osis,
+      name: b.name,
+      cover: coverOf(bookSlug(b)),
+    }));
 }
