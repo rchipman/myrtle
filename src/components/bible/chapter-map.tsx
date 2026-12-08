@@ -5,7 +5,13 @@ import type { Map as MlMap } from "maplibre-gl";
 import Image from "next/image";
 import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
-import { ArrowRight, Image as Picture, Map as MapIcon, X } from "lucide-react";
+import {
+  ArrowRight,
+  Image as Picture,
+  Lightbulb,
+  Map as MapIcon,
+  X,
+} from "lucide-react";
 import type { BookArtImage } from "@/lib/content/schema";
 import { cn } from "@/lib/cn";
 import { sourceName } from "@/components/myrtle/outside-picture";
@@ -71,6 +77,7 @@ export function ChapterMap({
   const focus = ask?.focus ?? null;
   // while listening, a picture over the map; the last stays to fade out
   const picture = panel?.picture ?? null;
+  const idea = panel?.idea ?? null;
   const [last, setLast] = useState<BookArtImage | null>(null);
   if (picture && picture !== last) setLast(picture);
   const [data, setData] = useState<AtlasBook | null>(null);
@@ -260,6 +267,24 @@ export function ChapterMap({
           </figure>
         )}
       </div>
+      {idea && (
+        <Link
+          key={idea.href}
+          href={idea.href}
+          className="follow-in flex items-center gap-2 border-t border-rule px-5 py-2.5 hover:bg-ink/5 focus-visible:outline-2 focus-visible:outline-focus"
+        >
+          <Lightbulb aria-hidden className="size-4 shrink-0 text-ink-muted" />
+          <span className="min-w-0 flex-1">
+            <span className="block type-ui-caption text-ink-muted">
+              {idea.card ? "Key idea · collect the card" : "Key idea"}
+            </span>
+            <span className="block truncate type-ui-label text-ink underline decoration-rule-strong underline-offset-4">
+              {idea.title}
+            </span>
+          </span>
+          <ArrowRight aria-hidden className="size-4 shrink-0 text-ink-muted" />
+        </Link>
+      )}
     </section>
   );
 }

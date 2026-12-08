@@ -69,11 +69,17 @@ type Panel = {
   /** While listening, a picture over the map (cue files' pictures). */
   picture: BookArtImage | null;
   setPicture: (p: BookArtImage | null) => void;
+  /** While listening, the key idea the verse reads, offered in the map's
+   * dock (Rob, 2026-12-07: "triggerable from ... where the map or art
+   * would be ... that ties everything together"). */
+  idea: DockIdea | null;
+  setIdea: (i: DockIdea | null) => void;
   /** In place of the panel's title: while listening, where the story is. */
   setHeading: (h: ReactNode) => void;
   /** Controls beside the title: the follow-along's view switch. */
   setTools: (t: ReactNode) => void;
 };
+export type DockIdea = { href: string; title: string; card: boolean };
 const PanelContext = createContext<Panel | null>(null);
 export const useReaderPanel = () => useContext(PanelContext);
 
@@ -102,6 +108,7 @@ export function ReaderShell({
   const [entry, setEntry] = useState<PanelEntry | null>(null);
   const [map, setMap] = useState<{ focus: string | null } | null>(null);
   const [picture, setPicture] = useState<BookArtImage | null>(null);
+  const [idea, setIdea] = useState<DockIdea | null>(null);
   const [said, setHeading] = useState<ReactNode>(null);
   const [tools, setTools] = useState<ReactNode>(null);
   /** The reader closed the map: the read-along doesn't open it again. */
@@ -191,6 +198,8 @@ export function ReaderShell({
         },
         picture,
         setPicture,
+        idea,
+        setIdea,
         setHeading,
         setTools,
       }}

@@ -406,6 +406,7 @@ export function ChapterPanel({
         ...(links.god && { god: links.god.verses }),
         ...(links.map && { map: links.map.name }),
         ...(links.pictures.length > 0 && { pictures: links.pictures }),
+        ...(cards?.ideas.length && { cards: cards.ideas.map((i) => i.idea) }),
         book: links.bookId,
         chapter: links.chapter,
       }}

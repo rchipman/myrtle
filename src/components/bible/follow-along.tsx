@@ -48,6 +48,8 @@ export type FollowData = {
   map?: string;
   /** Pictures for listening, over their verses. */
   pictures?: ChapterPicture[];
+  /** The key ideas with a card, by id: these open as the card. */
+  cards?: string[];
   book: string;
   chapter: number;
 };
@@ -199,7 +201,9 @@ function Following({
   const picture = listening
     ? data.pictures?.find((p) => p.from <= v && v <= p.to)?.image
     : undefined;
-  const auto = listening && Boolean(focus || picture);
+  const auto =
+    listening &&
+    Boolean(focus || picture || data.ideas.some((i) => i.verses?.includes(v)));
   useEffect(() => {
     if (!panel?.map && !auto) return;
     if (panel?.map && (!focus || panel.map.focus === focus)) return;
@@ -215,6 +219,24 @@ function Following({
     setPicture?.(picture ?? null);
   }, [picture, setPicture]);
   useEffect(() => () => setPicture?.(null), [setPicture]);
+
+  // the key idea the verse reads, in the dock while listening
+  const reading = listening
+    ? data.ideas.find((i) => i.verses?.includes(v))
+    : undefined;
+  const readingId = reading?.href.split("/").at(-1);
+  const card = Boolean(readingId && data.cards?.includes(readingId));
+  const ideaHref = card
+    ? `/read/${data.book}/open/${readingId}`
+    : reading?.href;
+  const ideaTitle = reading?.title;
+  const setIdea = panel?.setIdea;
+  useEffect(() => {
+    setIdea?.(
+      ideaHref && ideaTitle ? { href: ideaHref, title: ideaTitle, card } : null,
+    );
+  }, [ideaHref, ideaTitle, card, setIdea]);
+  useEffect(() => () => setIdea?.(null), [setIdea]);
 
   const cast = data.people.filter(
     (p) =>
