@@ -1,11 +1,19 @@
 "use client";
 import Link from "next/link";
 import { MonitorSmartphone, X } from "lucide-react";
-import { useEffect, useState } from "react";
+import { useEffect, useId, useState } from "react";
+import { Button } from "@/components/myrtle/button";
 import { Bookmark } from "@/components/myrtle/bookmark";
 import { Portrait, PortraitPlaceholder } from "@/components/myrtle/portrait";
-import { useJourney, type JourneyData } from "@/lib/progress/hooks";
-import { markSeen, progressIsSaved } from "@/lib/progress/store";
+import {
+  useJourney,
+  useProgress,
+  type JourneyData,
+} from "@/lib/progress/hooks";
+import { markSeen, progressIsSaved, setMode } from "@/lib/progress/store";
+import { READER_MODES } from "@/lib/progress/model";
+import { readerMode } from "@/lib/progress/rules";
+import { NAME_MAX, setName, useReaderName } from "@/lib/prefs";
 import { CARD } from "@/lib/ui";
 import { cn } from "@/lib/cn";
 import { nextMoment, type Moment } from "./moments";
@@ -17,40 +25,32 @@ import { nextMoment, type Moment } from "./moments";
  * never takes focus and stays until dismissed. The station's portrait turns
  * from monochrome to color (instantly under reduced motion). Several at once
  * are shown one after another; a jump past several stations shows only the
- * furthest.
+ * furthest. After the first award, once, it asks Explorer or Scholar and
+ * what to call the reader (ChoiceCard); the name then greets them on awards.
  */
 export function Celebrations({ data }: { data: JourneyData }) {
   const j = useJourney(data);
+  const name = useReaderName();
   const moment = j
-    ? nextMoment(j, j.progress.seen, data, { saved: progressIsSaved() })
+    ? nextMoment(j, j.progress.seen, data, { saved: progressIsSaved(), name })
     : null;
   return (
     <div
       aria-live="polite"
       className="pointer-events-none fixed inset-x-0 bottom-0 z-50 flex justify-center p-4 sm:justify-end sm:p-6"
     >
-      {moment && <MomentCard key={moment.keys.join()} moment={moment} />}
+      {moment?.choice ? (
+        <ChoiceCard key={moment.keys.join()} moment={moment} />
+      ) : moment ? (
+        <MomentCard key={moment.keys.join()} moment={moment} />
+      ) : null}
     </div>
   );
 }
 
 function MomentCard({ moment }: { moment: Moment }) {
-  const [revealed, setRevealed] = useState(false);
+  const revealed = useReveal(moment.keys);
   const dismiss = () => markSeen(moment.keys);
-
-  useEffect(() => {
-    const raf = requestAnimationFrame(() =>
-      requestAnimationFrame(() => setRevealed(true)),
-    );
-    const onKey = (e: KeyboardEvent) => {
-      if (e.key === "Escape") markSeen(moment.keys);
-    };
-    window.addEventListener("keydown", onKey);
-    return () => {
-      cancelAnimationFrame(raf);
-      window.removeEventListener("keydown", onKey);
-    };
-  }, [moment.keys]);
 
   return (
     <section
@@ -93,6 +93,7 @@ function MomentCard({ moment }: { moment: Moment }) {
           {moment.title}
         </span>
         <span className="mt-1 block font-ui text-sm text-ink-muted">
+          {moment.greeting ? `${moment.greeting} ` : ""}
           {moment.text}
         </span>
         <Link
@@ -113,4 +114,127 @@ function MomentCard({ moment }: { moment: Moment }) {
       </button>
     </section>
   );
+}
+
+/** Shared by both cards: fade and rise in, Escape dismisses. */
+function useReveal(keys: string[]) {
+  const [revealed, setRevealed] = useState(false);
+  useEffect(() => {
+    const raf = requestAnimationFrame(() =>
+      requestAnimationFrame(() => setRevealed(true)),
+    );
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === "Escape") markSeen(keys);
+    };
+    window.addEventListener("keydown", onKey);
+    return () => {
+      cancelAnimationFrame(raf);
+      window.removeEventListener("keydown", onKey);
+    };
+  }, [keys]);
+  return revealed;
+}
+
+/**
+ * The one-time question after the first award (Rob, 2026-12-07): Explorer or
+ * Scholar, which applies as soon as it is tapped, and an optional name, kept
+ * only on this device. Closing it without a name is fine; both can be changed
+ * later in the My Journey menu.
+ */
+function ChoiceCard({ moment }: { moment: Moment }) {
+  const revealed = useReveal(moment.keys);
+  const j = useJourneyMode();
+  const saved = useReaderName();
+  const [name, setDraft] = useState(saved ?? "");
+  const nameId = useId();
+  const hintId = useId();
+  const done = () => {
+    setName(name);
+    markSeen(moment.keys);
+  };
+
+  return (
+    <section
+      aria-label={moment.overline}
+      className={cn(
+        CARD,
+        "pointer-events-auto relative w-full max-w-sm pr-12 font-ui shadow-lift",
+        "transition duration-300 motion-reduce:transition-none",
+        revealed ? "translate-y-0 opacity-100" : "translate-y-2 opacity-0",
+      )}
+    >
+      <span className="block type-ui-overline text-ink-muted">
+        {moment.overline}
+      </span>
+      <h2 className="mt-0.5 font-reading text-xl leading-tight">
+        {moment.title}
+      </h2>
+      <p className="mt-1 text-sm text-ink-muted">{moment.text}</p>
+      <div
+        role="radiogroup"
+        aria-label="Mode"
+        className="mt-3 inline-flex rounded-pill border border-rule bg-surface-raised p-0.5"
+      >
+        {READER_MODES.map((m) => (
+          <button
+            key={m}
+            type="button"
+            role="radio"
+            aria-checked={j === m}
+            onClick={() => setMode(m)}
+            className={cn(
+              "inline-flex min-h-11 items-center rounded-pill px-4 text-sm capitalize transition-colors focus-visible:outline-2 focus-visible:outline-focus",
+              j === m
+                ? "bg-surface-sunken text-ink"
+                : "text-ink-muted hover:text-ink",
+            )}
+          >
+            {m}
+          </button>
+        ))}
+      </div>
+      <form
+        className="mt-4"
+        onSubmit={(e) => {
+          e.preventDefault();
+          done();
+        }}
+      >
+        <label htmlFor={nameId} className="block text-sm text-ink">
+          What should we call you?{" "}
+          <span className="text-ink-muted">(optional)</span>
+        </label>
+        <input
+          id={nameId}
+          type="text"
+          value={name}
+          onChange={(e) => setDraft(e.target.value)}
+          maxLength={NAME_MAX}
+          autoComplete="given-name"
+          aria-describedby={hintId}
+          className="mt-1 h-11 w-full rounded-lg border border-rule-strong bg-surface px-3 text-base text-ink placeholder:text-ink-muted focus-visible:outline-2 focus-visible:outline-focus"
+        />
+        <p id={hintId} className="mt-1 text-xs text-ink-muted">
+          A first name or nickname. It stays on this device.
+        </p>
+        <Button type="submit" className="mt-3">
+          Done
+        </Button>
+      </form>
+      <button
+        type="button"
+        onClick={() => markSeen(moment.keys)}
+        aria-label="Dismiss"
+        className="absolute top-2 right-2 inline-flex size-11 cursor-pointer items-center justify-center rounded-full text-ink-muted hover:text-ink focus-visible:outline-2 focus-visible:outline-focus"
+      >
+        <X aria-hidden className="size-4" />
+      </button>
+    </section>
+  );
+}
+
+/** The reader's current mode (Explorer until progress loads). */
+function useJourneyMode() {
+  const progress = useProgress();
+  return progress ? readerMode(progress) : "explorer";
 }

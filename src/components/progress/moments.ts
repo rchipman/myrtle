@@ -4,6 +4,7 @@
  * glad the reader is learning (docs/STYLE_GUIDE.md, "Feedback tone").
  */
 import {
+  CHOICE_NOTE_KEY,
   pendingCelebrations,
   SAVING_NOTE_KEY,
   type CelebrationSource,
@@ -19,6 +20,10 @@ export type Moment = {
   bookmark?: { art?: { src: string; focus: number } };
   /** Drawn as an icon in place of a portrait. */
   icon?: "device";
+  /** The one-time Explorer-or-Scholar and name question, drawn as a form. */
+  choice?: true;
+  /** "Well done, Rob." before the text, when the reader gave a name. */
+  greeting?: string;
   placeholder: string;
   /** Where the link goes, and what it says ("See your journey" if not given). */
   href: string;
@@ -127,15 +132,32 @@ export function savingMoment(saved: boolean): Moment {
 }
 
 /**
+ * Asked once, after the first award is celebrated: Explorer or Scholar, and
+ * what to call the reader. The card draws the choices (celebration.tsx).
+ */
+export function choiceMoment(): Moment {
+  return {
+    keys: [CHOICE_NOTE_KEY],
+    overline: "Your first award",
+    title: "How would you like to go on?",
+    text: "Explorer: read and listen freely, and answer questions when you like. Scholar: answer a chapter's questions to pass it. You can switch any time in the My Journey menu.",
+    choice: true,
+    placeholder: "Your way",
+    href: "/journey",
+  };
+}
+
+/**
  * The next celebration to show, or null. Order: a passed review, then the
  * furthest new station, then new cards (several at once are one note, never a
- * burst), then the one-time note on saving, then awards.
+ * burst), then the one-time note on saving, then awards, then (once the first
+ * award has been seen) the one-time choice. `name` greets the reader on awards.
  */
 export function nextMoment(
   summary: CelebrationSource,
   seen: Record<string, number>,
   data: MomentData,
-  { saved = true }: { saved?: boolean } = {},
+  { saved = true, name = null }: { saved?: boolean; name?: string | null } = {},
 ): Moment | null {
   const pending = pendingCelebrations(summary, data.stations, seen);
   const stationIndex = summary.station?.index ?? null;
@@ -197,6 +219,7 @@ export function nextMoment(
 
   if (pending.awards.length > 0) {
     const a = data.awards.find((x) => x.id === pending.awards[0])!;
+    const greeting = name ? `Well done, ${name}.` : undefined;
     // a progressive badge's tier: its level, and what it means
     const tiers = a.series
       ? data.awards.filter((x) => x.series === a.series)
@@ -207,6 +230,7 @@ export function nextMoment(
         overline: `Badge, level ${tiers.indexOf(a) + 1} of ${tiers.length}`,
         title: a.title,
         text: a.meaning?.[0] ?? a.summary,
+        greeting,
         placeholder: a.title,
         href: "/journey#awards",
       };
@@ -216,6 +240,7 @@ export function nextMoment(
       bookmark: a.kind === "bookmark" ? { art: a.art } : undefined,
       title: a.title,
       text: a.summary,
+      greeting,
       placeholder: a.title,
       href:
         a.kind === "bookmark" || a.kind === "book"
@@ -223,5 +248,7 @@ export function nextMoment(
           : "/journey#awards",
     };
   }
+
+  if (pending.choice) return choiceMoment();
   return null;
 }

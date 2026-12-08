@@ -878,6 +878,12 @@ export type CelebrationSource = {
 /** The one-time note on how saving works, after the first card or Path step. */
 export const SAVING_NOTE_KEY = "note:saving";
 
+/**
+ * The one-time question after the first award has been celebrated (Rob,
+ * 2026-12-07): Explorer or Scholar, and what to call the reader.
+ */
+export const CHOICE_NOTE_KEY = "note:mode-and-name";
+
 /** The reader has something worth saving: a card collected or a Path step done. */
 const hasSomethingSaved = (summary: CelebrationSource) =>
   (summary.cards?.length ?? 0) > 0 ||
@@ -899,6 +905,8 @@ export function pendingCelebrations(
   milestones: string[];
   /** Show the note on how saving works (once). */
   saving: boolean;
+  /** Ask Explorer or Scholar, and a name (once, after the first award is seen). */
+  choice: boolean;
 } {
   const reached = summary.station
     ? stations.slice(1, summary.station.index + 1)
@@ -917,6 +925,9 @@ export function pendingCelebrations(
       (id) => !(`milestone:${id}` in seen),
     ),
     saving: hasSomethingSaved(summary) && !(SAVING_NOTE_KEY in seen),
+    choice:
+      Object.keys(seen).some((k) => k.startsWith("award:")) &&
+      !(CHOICE_NOTE_KEY in seen),
   };
 }
 
@@ -934,5 +945,6 @@ export function reachedKeys(
     ...(summary.cards ?? []).map((c) => `card:${c.idea}`),
     ...(summary.passed ?? []).map((id) => `milestone:${id}`),
     ...(hasSomethingSaved(summary) ? [SAVING_NOTE_KEY] : []),
+    ...(summary.earned.length > 0 ? [CHOICE_NOTE_KEY] : []),
   ];
 }

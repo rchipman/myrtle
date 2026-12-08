@@ -154,6 +154,33 @@ describe("nextMoment", () => {
     ).toEqual(["award:seven-days"]);
   });
 
+  it("asks Explorer or Scholar and a name once, after the first award is seen", () => {
+    const summary = { ...none, earned: [{ id: "seven-days" }] };
+    expect(nextMoment(summary, {}, data)!.keys).toEqual(["award:seven-days"]);
+    const ask = nextMoment(summary, { "award:seven-days": 1 }, data)!;
+    expect(ask.keys).toEqual(["note:mode-and-name"]);
+    expect(ask.choice).toBe(true);
+    expect(
+      nextMoment(
+        summary,
+        { "award:seven-days": 1, "note:mode-and-name": 1 },
+        data,
+      ),
+    ).toBeNull();
+  });
+
+  it("greets the reader by name on awards, and only there", () => {
+    const summary = { ...none, earned: [{ id: "seven-days" }] };
+    expect(nextMoment(summary, {}, data, { name: "Rob" })!.greeting).toBe(
+      "Well done, Rob.",
+    );
+    expect(nextMoment(summary, {}, data)!.greeting).toBeUndefined();
+    const card = nextMoment({ ...none, cards: [{ idea: "a" }] }, {}, data, {
+      name: "Rob",
+    })!;
+    expect(card.greeting).toBeUndefined();
+  });
+
   it("never says fail or wrong", () => {
     const m = nextMoment({ ...none, passed: ["book:ruth"] }, {}, data)!;
     expect(`${m.overline} ${m.title} ${m.text}`).not.toMatch(/fail|wrong/i);

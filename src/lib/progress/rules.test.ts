@@ -229,6 +229,7 @@ describe("stations", () => {
       "card:loyal",
       "milestone:cards:10",
       "note:saving",
+      "note:mode-and-name",
     ]);
     const seen = Object.fromEntries(keys.map((k) => [k, 1]));
     const p = pendingCelebrations(summary, stations, seen);
@@ -236,6 +237,7 @@ describe("stations", () => {
       [],
     );
     expect(p.saving).toBe(false);
+    expect(p.choice).toBe(false);
   });
 });
 

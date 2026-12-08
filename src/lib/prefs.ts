@@ -8,6 +8,10 @@
  * Nothing here locks anything: the mode only decides what the Continue pill
  * offers and whether the Path's "start here?" bridge shows; familiarity
  * "new" opens the "Go deeper" layer by default.
+ *
+ * The reader's name (Rob, 2026-12-07) is optional, asked once after the first
+ * award, and lives only here on the device: it is never sent anywhere and is
+ * not in the progress file. Used sparingly: awards, quiz intros, the badge.
  */
 import { useSyncExternalStore } from "react";
 
@@ -25,6 +29,8 @@ export type Prefs = {
   chosenAt: number | null;
   /** When the reader closed the first-visit panel without choosing. */
   dismissedAt: number | null;
+  /** What to call the reader, or null if they'd rather not say. */
+  name: string | null;
 };
 
 export const DEFAULT_PREFS: Prefs = Object.freeze({
@@ -32,7 +38,30 @@ export const DEFAULT_PREFS: Prefs = Object.freeze({
   familiarity: null,
   chosenAt: null,
   dismissedAt: null,
+  name: null,
 }) as Prefs;
+
+/** Longest name kept; anything longer is cut. */
+export const NAME_MAX = 30;
+
+/**
+ * A name as typed, made safe to show: control and text-direction override
+ * characters dropped (joiners kept, for scripts and emoji that need them), spaces
+ * collapsed, trimmed and cut to NAME_MAX. Empty means no name.
+ */
+export function cleanName(v: unknown): string | null {
+  if (typeof v !== "string") return null;
+  const s = Array.from(
+    v
+      .replace(/[\p{Cc}\u202A-\u202E\u2066-\u2069]/gu, " ")
+      .replace(/\s+/g, " ")
+      .trim(),
+  )
+    .slice(0, NAME_MAX)
+    .join("")
+    .trim();
+  return s || null;
+}
 
 const pick = <T extends string>(allowed: readonly T[], v: unknown) =>
   allowed.includes(v as T) ? (v as T) : null;
@@ -56,6 +85,7 @@ export function parsePrefs(raw: string | null | undefined): Prefs {
     familiarity: pick(FAMILIARITY, o.familiarity),
     chosenAt: time(o.chosenAt),
     dismissedAt: time(o.dismissedAt),
+    name: cleanName(o.name),
   };
 }
 
@@ -119,6 +149,11 @@ export function dismissFirstVisit(at: number = Date.now()) {
   write({ ...getPrefs(), dismissedAt: at });
 }
 
+/** Sets or clears the reader's name. */
+export function setName(name: string | null) {
+  write({ ...getPrefs(), name: cleanName(name) });
+}
+
 export function subscribePrefs(onChange: () => void) {
   const onStorage = (e: StorageEvent) => {
     if (e.key === null || e.key === PREFS_KEY) onChange();
@@ -134,6 +169,11 @@ export function subscribePrefs(onChange: () => void) {
 /** The reader's prefs, or null on the server and during hydration. */
 export function usePrefs(): Prefs | null {
   return useSyncExternalStore(subscribePrefs, getPrefs, () => null);
+}
+
+/** The reader's name, or null if not given (and on the server). */
+export function useReaderName(): string | null {
+  return usePrefs()?.name ?? null;
 }
 
 /** For tests only. */

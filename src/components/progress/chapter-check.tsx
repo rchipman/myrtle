@@ -11,6 +11,7 @@ import { Button } from "@/components/myrtle/button";
 import { useProgress } from "@/lib/progress/hooks";
 import { latestRight, quizScore, readerMode } from "@/lib/progress/rules";
 import { OPEN_CHECK } from "@/lib/chapter-finish";
+import { useReaderName } from "@/lib/prefs";
 import { QuestionCard, Quiz, type QuizView } from "./quiz";
 
 export function ChapterCheck({
@@ -22,6 +23,9 @@ export function ChapterCheck({
   title: string;
 }) {
   const progress = useProgress();
+  const name = useReaderName();
+  // "OK, Rob, let's see what you learned." Only before the questions, never on an answer.
+  const hello = name ? `OK, ${name}, let's see what you learned. ` : "";
   const box = useRef<HTMLElement>(null);
   /** The questions in the order asked, fixed when the reader starts. */
   const [order, setOrder] = useState<string[] | null>(null);
@@ -59,7 +63,7 @@ export function ChapterCheck({
         <Quiz
           quiz={quiz}
           title={`Check ${title}`}
-          intro="A few questions on what you've just read. Get them all right to pass the chapter."
+          intro={`${hello}A few questions on what you've just read. Get them all right to pass the chapter.`}
           headingId="chapter-check"
         />
       </div>
@@ -94,7 +98,7 @@ export function ChapterCheck({
           <p className="mt-1 text-[0.9375rem] text-ink-muted">
             {allRight
               ? `You've answered all ${total} questions on ${title} right. Try them again any time.`
-              : `${total} questions on ${title}, one at a time. Stop whenever you like.`}
+              : `${hello}${total} questions on ${title}, one at a time. Stop whenever you like.`}
           </p>
           <Button variant="secondary" className="mt-4" onClick={start}>
             {allRight ? "Ask me again" : "Try a question"}

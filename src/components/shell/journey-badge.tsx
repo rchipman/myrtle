@@ -17,6 +17,7 @@ import {
 import { JourneyMenuPanel } from "./journey-menu";
 import { useJourney, type JourneyData } from "@/lib/progress/hooks";
 import { JOURNEY } from "@/lib/story";
+import { useReaderName } from "@/lib/prefs";
 import { cn } from "@/lib/cn";
 
 /**
@@ -39,6 +40,7 @@ export function JourneyBadge({
 }) {
   const path = usePathname();
   const j = useJourney(data);
+  const name = useReaderName();
   const menuId = useId();
   const buttonRef = useRef<HTMLButtonElement>(null);
   const menuRef = useRef<HTMLDivElement>(null);
@@ -79,7 +81,7 @@ export function JourneyBadge({
         aria-expanded={open}
         aria-label={
           s
-            ? `${JOURNEY.label}: ${s.traveler}, level ${s.order}, ${j.xp.total} XP${next ? `, ${j.station!.toNext} XP to the next level` : ""}. Menu`
+            ? `${JOURNEY.label}: ${name ? `${name}, ` : ""}${s.traveler}, level ${s.order}, ${j.xp.total} XP${next ? `, ${j.station!.toNext} XP to the next level` : ""}. Menu`
             : `${JOURNEY.label} menu`
         }
         className={cn(
@@ -118,9 +120,11 @@ export function JourneyBadge({
         </span>
         {compact ? null : s ? (
           <span aria-hidden className="flex flex-col items-start leading-none">
-            <span className="type-ui-label">{s.traveler}</span>
+            <span className="max-w-32 truncate type-ui-label">
+              {name ?? s.traveler}
+            </span>
             <span className="mt-0.5 font-ui text-[0.6875rem] text-ink-muted tabular-nums">
-              Level {s.order}
+              {name ? `${s.traveler} · ` : ""}Level {s.order}
             </span>
           </span>
         ) : (
