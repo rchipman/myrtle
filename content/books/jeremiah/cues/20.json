@@ -1,0 +1,65 @@
+{
+  "cues": [
+    {
+      "at": "1",
+      "to": "name:pashhur-jer-20-1"
+    },
+    {
+      "at": "1-6",
+      "to": "event:pashhur-and-the-stocks"
+    },
+    {
+      "at": "2",
+      "to": "name:benjamin-gate"
+    },
+    {
+      "at": "3",
+      "to": "thing",
+      "title": "Magor-missabib",
+      "text": "The name means terror on every side. Jeremiah often uses these words (6:25, 46:5), and his enemies throw them back at him (20:10)."
+    },
+    {
+      "at": "7-18",
+      "to": "idea:the-confessions"
+    },
+    {
+      "at": "9",
+      "to": "thing",
+      "title": "A fire in his bones",
+      "text": "Jeremiah wants to stop speaking but cannot. The phrase fire in my bones has been used ever since for a message a person cannot hold in."
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-6",
+      "title": "In the stocks",
+      "place": "benjamin-gate",
+      "cast": ["jeremiah", "pashhur-jer-20-1"],
+      "notes": [
+        {
+          "at": "1",
+          "text": "As chief official of the temple, Pashhur kept order there. He treats Jeremiah as a troublemaker."
+        },
+        {
+          "at": "4",
+          "text": "This is the first time the book names Babylon as the enemy from the north."
+        }
+      ]
+    },
+    {
+      "at": "7-18",
+      "title": "Cursed be the day",
+      "cast": ["jeremiah"],
+      "notes": [
+        {
+          "at": "7",
+          "text": "Jeremiah says God overpowered him. Some read this as anger, others as the honest prayer of a faithful man."
+        },
+        {
+          "at": "14",
+          "text": "Job also curses the day of his birth (Job 3)."
+        }
+      ]
+    }
+  ]
+}

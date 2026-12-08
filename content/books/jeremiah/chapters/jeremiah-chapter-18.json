@@ -1,0 +1,42 @@
+{
+  "id": "jeremiah-chapter-18",
+  "book": "jeremiah",
+  "chapter": 18,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Where did God send Jeremiah to hear his message?",
+      "choices": [
+        "The temple",
+        "The city gate",
+        "The king's palace",
+        "The potter's house"
+      ],
+      "answer": 3,
+      "explanation": "Go down at once to the potter's house",
+      "ref": "Jer 18:2"
+    },
+    {
+      "id": "q2",
+      "prompt": "What did the potter do when the vessel became flawed?",
+      "choices": [
+        "Formed it into another vessel",
+        "Threw it away",
+        "Sold it cheap",
+        "Fired it anyway"
+      ],
+      "answer": 0,
+      "explanation": "so he formed it into another vessel",
+      "ref": "Jer 18:4"
+    },
+    {
+      "id": "q3",
+      "prompt": "What did Jeremiah's accusers dig for him?",
+      "choices": ["A grave", "A pit", "A well", "A trench"],
+      "answer": 1,
+      "explanation": "Yet they have dug a pit for me.",
+      "ref": "Jer 18:20"
+    }
+  ],
+  "status": "draft"
+}

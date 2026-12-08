@@ -1,0 +1,54 @@
+{
+  "id": "before-i-formed-you-quiz",
+  "idea": "before-i-formed-you",
+  "book": "jeremiah",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Where were Jeremiah and his father priests?",
+      "choices": ["Anathoth", "Bethlehem", "Tekoa", "Shiloh"],
+      "answer": 0,
+      "explanation": "one of the priests in Anathoth in the territory of Benjamin.",
+      "ref": "Jer 1:1",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "Why did Jeremiah say he could not speak for God?",
+      "choices": [
+        "He was a herdsman",
+        "He was only a child",
+        "He had unclean lips",
+        "He was slow of tongue"
+      ],
+      "answer": 1,
+      "explanation": "I surely do not know how to speak, for I am only a child!",
+      "ref": "Jer 1:6",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "What did Jeremiah see in his first vision?",
+      "choices": [
+        "A basket of figs",
+        "A plumb line",
+        "A branch of an almond tree",
+        "A flying scroll"
+      ],
+      "answer": 2,
+      "explanation": "I see a branch of an almond tree",
+      "ref": "Jer 1:11",
+      "page": 3
+    },
+    {
+      "id": "q4",
+      "prompt": "From which direction would disaster come?",
+      "choices": ["The south", "The sea", "The east", "The north"],
+      "answer": 3,
+      "explanation": "Disaster from the north will be poured out on all who live in the land.",
+      "ref": "Jer 1:14",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

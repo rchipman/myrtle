@@ -4565,6 +4565,108 @@
         "src": "/art/world/pythagoras-in-croton.webp",
         "status": "draft"
       }
+    },
+    {
+      "id": "nineveh-falls",
+      "title": "Nineveh falls to the Medes and Babylonians",
+      "year": {
+        "from": -612,
+        "to": -612,
+        "certainty": "consensus",
+        "sources": ["wikipedia-fall-of-nineveh"]
+      },
+      "about": true,
+      "region": "Iraq",
+      "location": {
+        "place": "Nineveh (Mosul)",
+        "lat": 36.36,
+        "lon": 43.15,
+        "confidence": "certain"
+      },
+      "claim": {
+        "text": "In about 612 BC an army of Medes and Babylonians takes Nineveh. It was the capital of Assyria and one of the greatest cities in the world.",
+        "certainty": "consensus",
+        "sources": ["wikipedia-fall-of-nineveh"]
+      },
+      "detail": "Over the next few years the Assyrian Empire came to an end. Babylon became the center of a new empire, the one that later took Jerusalem in the days of Jeremiah. Digging shows that Nineveh shrank and emptied in the years after its fall.",
+      "status": "draft",
+      "realms": ["Neo-Assyrian Empire", "Babylonia"],
+      "image": {
+        "alt": "A wide gray photo of a rebuilt mud-brick city gate with tall towers on either side, standing on open ground.",
+        "title": "The Mashki Gate of Nineveh, rebuilt in modern times, Mosul, 2014",
+        "credit": "Photo: Omar Siddeeq Yousif, CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nineveh_-_Mashki_Gate.jpg",
+        "src": "/art/world/nineveh-falls.webp",
+        "status": "draft"
+      }
+    },
+    {
+      "id": "draco-writes-laws",
+      "title": "Draco writes down the laws of Athens",
+      "year": {
+        "from": -620,
+        "to": -620,
+        "certainty": "consensus",
+        "sources": ["wikipedia-draconian-constitution"]
+      },
+      "about": true,
+      "region": "Greece",
+      "location": {
+        "place": "Athens",
+        "lat": 37.97,
+        "lon": 23.72,
+        "confidence": "certain"
+      },
+      "claim": {
+        "text": "In about 620 BC the people of Athens ask Draco to write down their laws, so the rules no longer depend on what powerful men remember or claim.",
+        "certainty": "consensus",
+        "sources": ["wikipedia-draconian-constitution"]
+      },
+      "detail": "The written laws were set up where anyone who could read could see them. Many crimes were punished by death. That is why harsh rules are still called draconian, after his name.",
+      "status": "draft",
+      "realms": ["Greek City-States"],
+      "image": {
+        "alt": "An old engraving of a bearded man in a robe and headband, looking to the side.",
+        "title": "Draco, engraving by Max Karl Baldamus, 1833",
+        "credit": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Draco_engraving_from_1833_(cropped).jpg",
+        "src": "/art/world/draco-writes-laws.webp",
+        "status": "draft"
+      }
+    },
+    {
+      "id": "massalia-founded",
+      "title": "Greek settlers found Massalia, later Marseille",
+      "year": {
+        "from": -600,
+        "to": -600,
+        "certainty": "consensus",
+        "sources": ["wikipedia-massalia"]
+      },
+      "about": true,
+      "region": "France",
+      "location": {
+        "place": "Marseille",
+        "lat": 43.3,
+        "lon": 5.37,
+        "confidence": "certain"
+      },
+      "claim": {
+        "text": "In about 600 BC Greek settlers from Phocaea, in what is now Turkey, found a colony called Massalia on the south coast of what is now France.",
+        "certainty": "consensus",
+        "sources": ["wikipedia-massalia"]
+      },
+      "detail": "Massalia grew fast and became the center of Greek trade in the western Mediterranean, with outposts along the coasts of Spain, France and Italy. Its ruins lie under the modern city of Marseille, often called the oldest city in France.",
+      "status": "draft",
+      "realms": ["Greek City-States"],
+      "image": {
+        "alt": "A worn silver coin showing the head of a woman facing right.",
+        "title": "A silver drachm of Massalia, made between about 390 and 220 BC, Cabinet des Médailles, Paris",
+        "credit": "Photo: Marie-Lan Nguyen, CC BY 2.5",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Heavy_drachm_Massilia_CdM_Paris.jpg",
+        "src": "/art/world/massalia-founded.webp",
+        "status": "draft"
+      }
     }
   ]
 }

@@ -1,0 +1,94 @@
+{
+  "cues": [
+    {
+      "at": "1",
+      "to": "name:pashhur-jer-38-1"
+    },
+    {
+      "at": "1",
+      "to": "name:gedaliah-jer-38-1"
+    },
+    {
+      "at": "6",
+      "to": "event:lowered-into-the-cistern"
+    },
+    {
+      "at": "6",
+      "to": "idea:in-the-cistern"
+    },
+    {
+      "at": "6",
+      "to": "thing",
+      "title": "A cistern",
+      "text": "A pit cut into rock and plastered to store rainwater. In the dry season one could hold only mud."
+    },
+    {
+      "at": "7-13",
+      "to": "event:ebed-melech-rescues-jeremiah"
+    },
+    {
+      "at": "7",
+      "to": "name:ebed-melech"
+    },
+    {
+      "at": "14-28",
+      "to": "event:zedekiah-meets-jeremiah"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-6",
+      "title": "Into the cistern",
+      "place": "jerusalem",
+      "cast": [
+        "jeremiah",
+        "zedekiah",
+        "shephatiah-jer-38-1",
+        "gedaliah-jer-38-1",
+        "pashhur-jer-38-1"
+      ],
+      "notes": [
+        {
+          "at": "4",
+          "text": "The officials say Jeremiah is weakening the soldiers. Calling for surrender in a siege sounded like treason."
+        },
+        {
+          "at": "5",
+          "text": "The king hands Jeremiah over but admits he has no power over his own officials."
+        }
+      ]
+    },
+    {
+      "at": "7-13",
+      "title": "Ebed-melech to the rescue",
+      "place": "jerusalem",
+      "cast": ["ebed-melech", "zedekiah", "jeremiah"],
+      "notes": [
+        {
+          "at": "7",
+          "text": "Cush was the land south of Egypt, in what is now Sudan. Ebed-melech means servant of the king."
+        },
+        {
+          "at": "12",
+          "text": "The rags are a small, kind detail: he thinks of Jeremiah's arms."
+        }
+      ]
+    },
+    {
+      "at": "14-28",
+      "title": "The king's secret meeting",
+      "place": "jerusalem",
+      "cast": ["zedekiah", "jeremiah"],
+      "notes": [
+        {
+          "at": "19",
+          "text": "Zedekiah fears his own people more than he trusts God's word."
+        },
+        {
+          "at": "22",
+          "text": "The women's song turns the cistern back on the king: now his feet sink into the mire."
+        }
+      ]
+    }
+  ]
+}

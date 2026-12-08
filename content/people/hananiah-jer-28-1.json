@@ -1,0 +1,49 @@
+{
+  "kind": "person",
+  "id": "hananiah-jer-28-1",
+  "name": "Hananiah",
+  "say": {
+    "respell": "han-uh-NY-uh"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "חֲנַנְיָ֫הוּ",
+    "translit": "Chananyah"
+  },
+  "aliases": ["Hananiah son of Azzur"],
+  "placeholder": "man",
+  "summary": "A prophet from Gibeon who said Babylon's yoke would be broken within two years. He broke the yoke on Jeremiah's neck and died that same year.",
+  "claims": [
+    {
+      "text": "Hananiah son of Azzur, a prophet from Gibeon, said God had broken the yoke of the king of Babylon.",
+      "certainty": "scripture",
+      "refs": ["Jer 28:1-2"]
+    },
+    {
+      "text": "He said that within two years the articles of the temple would be brought back.",
+      "certainty": "scripture",
+      "refs": ["Jer 28:3"]
+    },
+    {
+      "text": "Hananiah took the yoke off Jeremiah's neck and broke it.",
+      "certainty": "scripture",
+      "refs": ["Jer 28:10"]
+    },
+    {
+      "text": "Hananiah died in the seventh month of that year.",
+      "certainty": "scripture",
+      "refs": ["Jer 28:17"]
+    },
+    {
+      "text": "The Talmud says Hananiah reasoned his message from Jeremiah's own words about Elam and spoke what God had not told him.",
+      "certainty": "tradition",
+      "sources": ["talmud-sanhedrin-89a"]
+    }
+  ],
+  "tags": {
+    "passages": ["Jer 28:1-17"],
+    "people": ["jeremiah", "nebuchadnezzar", "zedekiah"],
+    "places": ["gibeon", "jerusalem-temple"]
+  },
+  "status": "draft"
+}

@@ -1,0 +1,42 @@
+{
+  "id": "jeremiah-chapter-44",
+  "book": "jeremiah",
+  "chapter": 44,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "To whom did the people in Egypt say they would burn incense?",
+      "choices": [
+        "The god of Babylon",
+        "The Queen of Heaven",
+        "The sun",
+        "Baal of Peor"
+      ],
+      "answer": 1,
+      "explanation": "We will burn incense to the Queen of Heaven and offer drink offerings to her",
+      "ref": "Jer 44:17"
+    },
+    {
+      "id": "q2",
+      "prompt": "What did the women say they made in her image?",
+      "choices": [
+        "Clay statues",
+        "Silver jewelry",
+        "Sacrificial cakes",
+        "Woven cloths"
+      ],
+      "answer": 2,
+      "explanation": "that we made sacrificial cakes in her image",
+      "ref": "Jer 44:19"
+    },
+    {
+      "id": "q3",
+      "prompt": "Which Pharaoh did God say would be handed to his enemies?",
+      "choices": ["Neco", "Shishak", "So", "Hophra"],
+      "answer": 3,
+      "explanation": "I will deliver Pharaoh Hophra king of Egypt into the hands of his enemies",
+      "ref": "Jer 44:30"
+    }
+  ],
+  "status": "draft"
+}

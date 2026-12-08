@@ -1,0 +1,64 @@
+{
+  "cues": [
+    {
+      "at": "1-11",
+      "to": "idea:the-potters-house"
+    },
+    {
+      "at": "2-4",
+      "to": "event:at-the-potters-house"
+    },
+    {
+      "at": "14",
+      "to": "name:lebanon"
+    },
+    {
+      "at": "18-23",
+      "to": "idea:the-confessions"
+    },
+    {
+      "at": "18",
+      "to": "word:prophet"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-12",
+      "title": "At the potter's wheel",
+      "place": "jerusalem",
+      "cast": ["jeremiah"],
+      "notes": [
+        {
+          "at": "3",
+          "text": "A potter spun the wheel with his feet or a helper and shaped wet clay with his hands."
+        },
+        {
+          "at": "8",
+          "text": "God's warnings can be called off if a nation turns. Jonah's message to Nineveh is a famous example."
+        }
+      ]
+    },
+    {
+      "at": "13-17",
+      "title": "Snow on Lebanon",
+      "place": "lebanon",
+      "notes": [
+        {
+          "at": "14",
+          "text": "Snow lies on the mountains of Lebanon for much of the year. God's people leave him more easily than the snow leaves the peaks."
+        }
+      ]
+    },
+    {
+      "at": "18-23",
+      "title": "A pit for the prophet",
+      "cast": ["jeremiah"],
+      "notes": [
+        {
+          "at": "18",
+          "text": "Priest, wise man and prophet were the three kinds of teachers in Judah. Jeremiah's enemies are sure they can do without him."
+        }
+      ]
+    }
+  ]
+}

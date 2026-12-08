@@ -1,0 +1,74 @@
+{
+  "cues": [
+    {
+      "at": "1-6",
+      "to": "event:jeremiah-freed-at-ramah"
+    },
+    {
+      "at": "1",
+      "to": "name:ramah"
+    },
+    {
+      "at": "6",
+      "to": "name:mizpah"
+    },
+    {
+      "at": "8",
+      "to": "name:ishmael-2kgs-25-23"
+    },
+    {
+      "at": "8",
+      "to": "name:johanan"
+    },
+    {
+      "at": "14",
+      "to": "name:baalis"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-6",
+      "title": "Free at Ramah",
+      "place": "ramah",
+      "cast": ["jeremiah", "nebuzaradan"],
+      "notes": [
+        {
+          "at": "2",
+          "text": "The Babylonian captain sounds like a prophet himself, saying the disaster came from Israel's God."
+        },
+        {
+          "at": "4",
+          "text": "Jeremiah is offered a comfortable life in Babylon. He chooses to stay with the poor in the land."
+        }
+      ]
+    },
+    {
+      "at": "7-12",
+      "title": "Gedaliah at Mizpah",
+      "place": "mizpah",
+      "cast": ["gedaliah", "ishmael-2kgs-25-23", "johanan"],
+      "notes": [
+        {
+          "at": "7",
+          "text": "Mizpah, a few miles north of Jerusalem, became the new center of Judah after the capital was ruined."
+        },
+        {
+          "at": "12",
+          "text": "A rich harvest seemed a sign that life could go on."
+        }
+      ]
+    },
+    {
+      "at": "13-16",
+      "title": "A warning ignored",
+      "place": "mizpah",
+      "cast": ["johanan", "gedaliah", "baalis"],
+      "notes": [
+        {
+          "at": "14",
+          "text": "An impression of a seal naming Baalis, king of the Ammonites, has been found in Jordan. Some think it is the same man."
+        }
+      ]
+    }
+  ]
+}

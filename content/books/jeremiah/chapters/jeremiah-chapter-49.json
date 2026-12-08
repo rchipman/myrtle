@@ -1,0 +1,37 @@
+{
+  "id": "jeremiah-chapter-49",
+  "book": "jeremiah",
+  "chapter": 49,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What is the name of the Ammonite god in chapter 49?",
+      "choices": ["Milcom", "Chemosh", "Baal", "Nebo"],
+      "answer": 0,
+      "explanation": "Why then has Milcom taken possession of Gad?",
+      "ref": "Jer 49:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "Edom builds its nest as high as which bird?",
+      "choices": ["The dove", "The eagle", "The raven", "The stork"],
+      "answer": 1,
+      "explanation": "Though you elevate your nest like the eagle, even from there I will bring you down",
+      "ref": "Jer 49:16"
+    },
+    {
+      "id": "q3",
+      "prompt": "What does God promise for Elam in the last days?",
+      "choices": [
+        "To destroy it forever",
+        "To make it a desert",
+        "To restore Elam from captivity",
+        "To give it to Babylon"
+      ],
+      "answer": 2,
+      "explanation": "Yet in the last days, I will restore Elam from captivity",
+      "ref": "Jer 49:39"
+    }
+  ],
+  "status": "draft"
+}

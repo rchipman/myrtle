@@ -1,0 +1,42 @@
+{
+  "id": "jeremiah-chapter-50",
+  "book": "jeremiah",
+  "chapter": 50,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Which god of Babylon does 50:2 say is shattered?",
+      "choices": ["Chemosh", "Dagon", "Baal", "Marduk"],
+      "answer": 3,
+      "explanation": "Marduk is shattered",
+      "ref": "Jer 50:2"
+    },
+    {
+      "id": "q2",
+      "prompt": "From which direction does the nation come against Babylon?",
+      "choices": [
+        "From the north",
+        "From the south",
+        "From the sea",
+        "From Egypt"
+      ],
+      "answer": 0,
+      "explanation": "For a nation from the north will come against her",
+      "ref": "Jer 50:3"
+    },
+    {
+      "id": "q3",
+      "prompt": "What is Babylon called in 50:23?",
+      "choices": [
+        "The jewel of the east",
+        "The hammer of the whole earth",
+        "The lion of the plain",
+        "The city of gold"
+      ],
+      "answer": 1,
+      "explanation": "How the hammer of the whole earth lies broken and shattered!",
+      "ref": "Jer 50:23"
+    }
+  ],
+  "status": "draft"
+}

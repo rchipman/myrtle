@@ -1,0 +1,59 @@
+{
+  "id": "the-confessions-quiz",
+  "idea": "the-confessions",
+  "book": "jeremiah",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What does Jeremiah ask God in 12:1?",
+      "choices": [
+        "Why the way of the wicked prospers",
+        "When the exile will end",
+        "Who will be king",
+        "Where the ark is"
+      ],
+      "answer": 0,
+      "explanation": "Why does the way of the wicked prosper?",
+      "ref": "Jer 12:1",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What happens when Jeremiah tries to stop speaking God's word?",
+      "choices": [
+        "He falls asleep",
+        "It becomes a fire in his heart",
+        "He loses his voice",
+        "He is struck blind"
+      ],
+      "answer": 1,
+      "explanation": "His message becomes a fire burning in my heart, shut up in my bones",
+      "ref": "Jer 20:9",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "Who released Jeremiah from the stocks?",
+      "choices": ["Baruch", "Zedekiah", "Pashhur", "Gedaliah"],
+      "answer": 2,
+      "explanation": "when Pashhur released Jeremiah from the stocks",
+      "ref": "Jer 20:3",
+      "page": 2
+    },
+    {
+      "id": "q4",
+      "prompt": "What does Jeremiah wish his eyes were?",
+      "choices": [
+        "A lamp in the dark",
+        "Like an eagle's",
+        "Closed in sleep",
+        "A fountain of tears"
+      ],
+      "answer": 3,
+      "explanation": "and my eyes a fountain of tears!",
+      "ref": "Jer 9:1",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

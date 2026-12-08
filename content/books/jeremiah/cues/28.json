@@ -1,0 +1,52 @@
+{
+  "cues": [
+    {
+      "at": "1",
+      "to": "name:hananiah-jer-28-1"
+    },
+    {
+      "at": "1",
+      "to": "name:gibeon"
+    },
+    {
+      "at": "4",
+      "to": "name:jehoiachin"
+    },
+    {
+      "at": "8-9",
+      "to": "thing",
+      "title": "How to tell a true prophet",
+      "text": "Deuteronomy 18:22 gives the test: if what a prophet says does not happen, the LORD did not speak it."
+    },
+    {
+      "at": "10-11",
+      "to": "event:hananiah-breaks-the-yoke"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-11",
+      "title": "Two prophets in the temple",
+      "place": "jerusalem",
+      "cast": ["jeremiah", "hananiah-jer-28-1"],
+      "notes": [
+        {
+          "at": "6",
+          "text": "Jeremiah's Amen is sincere. He would like Hananiah to be right, but he does not think he is."
+        }
+      ]
+    },
+    {
+      "at": "12-17",
+      "title": "A yoke of iron",
+      "place": "jerusalem",
+      "cast": ["jeremiah", "hananiah-jer-28-1"],
+      "notes": [
+        {
+          "at": "17",
+          "text": "The fifth month to the seventh month is about two months."
+        }
+      ]
+    }
+  ]
+}

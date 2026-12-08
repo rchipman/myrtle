@@ -1,0 +1,67 @@
+{
+  "cues": [
+    {
+      "at": "2-3",
+      "to": "thing",
+      "title": "The love of your youth",
+      "text": "God remembers the wilderness years as a honeymoon, when Israel followed him like a bride."
+    },
+    {
+      "at": "8",
+      "to": "name:baal"
+    },
+    {
+      "at": "10",
+      "to": "name:kedar"
+    },
+    {
+      "at": "13",
+      "to": "idea:broken-cisterns"
+    },
+    {
+      "at": "16",
+      "to": "name:tahpanhes"
+    },
+    {
+      "at": "18",
+      "to": "name:euphrates"
+    },
+    {
+      "at": "20",
+      "to": "word:high-place"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-13",
+      "title": "Two evils",
+      "cast": ["jeremiah"],
+      "notes": [
+        {
+          "at": "10",
+          "text": "Cyprus lay far to the west and Kedar's tribes far to the east. From one end of the world to the other, no nation has swapped its gods."
+        },
+        {
+          "at": "13",
+          "text": "A cistern is a pit cut in rock to catch rainwater. A cracked one leaks, and the water is lost."
+        }
+      ]
+    },
+    {
+      "at": "14-37",
+      "title": "Running after other gods",
+      "place": "egypt",
+      "cast": ["jeremiah"],
+      "notes": [
+        {
+          "at": "18",
+          "text": "Judah kept looking for help from the great powers on either side: Egypt on the Nile and Assyria on the Euphrates."
+        },
+        {
+          "at": "27",
+          "text": "Calling a tree father and a stone mother mocks the wooden poles and standing stones used in other worship."
+        }
+      ]
+    }
+  ]
+}

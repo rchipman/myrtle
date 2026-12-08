@@ -1,0 +1,85 @@
+{
+  "cues": [
+    {
+      "at": "1",
+      "to": "name:jehoiakim"
+    },
+    {
+      "at": "1-9",
+      "to": "event:jeremiah-on-trial"
+    },
+    {
+      "at": "2-6",
+      "to": "idea:the-temple-sermon"
+    },
+    {
+      "at": "6",
+      "to": "name:shiloh"
+    },
+    {
+      "at": "18",
+      "to": "name:micah"
+    },
+    {
+      "at": "18",
+      "to": "name:hezekiah"
+    },
+    {
+      "at": "20-23",
+      "to": "event:uriah-brought-back"
+    },
+    {
+      "at": "22",
+      "to": "name:elnathan"
+    },
+    {
+      "at": "24",
+      "to": "name:ahikam"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-6",
+      "title": "In the temple courtyard",
+      "place": "jerusalem",
+      "cast": ["jeremiah", "jehoiakim"],
+      "notes": [
+        {
+          "at": "2",
+          "text": "Do not omit a word: Jeremiah is to give the whole message, even the parts that will make people angry."
+        }
+      ]
+    },
+    {
+      "at": "7-19",
+      "title": "Jeremiah on trial",
+      "place": "jerusalem",
+      "cast": ["jeremiah", "micah", "hezekiah"],
+      "notes": [
+        {
+          "at": "10",
+          "text": "City trials were held at a gate. The officials come from the palace and sit as judges."
+        },
+        {
+          "at": "18",
+          "text": "The elders quote Micah 3:12. This is the only place in the Bible where one prophet quotes another by name."
+        }
+      ]
+    },
+    {
+      "at": "20-24",
+      "title": "The prophet Uriah",
+      "cast": ["uriah-jer-26-20", "jehoiakim", "elnathan", "ahikam"],
+      "notes": [
+        {
+          "at": "20",
+          "text": "Uriah came from Kiriath-jearim, a town a few miles west of Jerusalem."
+        },
+        {
+          "at": "24",
+          "text": "Ahikam's father Shaphan was the royal scribe who read the scroll found in the temple to King Josiah (2 Kings 22)."
+        }
+      ]
+    }
+  ]
+}

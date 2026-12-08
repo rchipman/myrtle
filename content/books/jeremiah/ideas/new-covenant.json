@@ -2,26 +2,41 @@
   "id": "new-covenant",
   "book": "jeremiah",
   "arc": "consolation",
-  "order": 1,
+  "order": 10,
   "title": "A new covenant",
   "body": [
     "Jeremiah lived to see Jerusalem fall to Babylon. He had spent his life warning that Judah had broken its covenant with God. Yet in the darkest years he brought a promise: the days are coming when God will make a new covenant with Israel and Judah.",
     "It will not be like the covenant at Sinai, which the people broke. This time God will write his law on their hearts. Everyone, from the least to the greatest, will know him, and he will forgive their sin and remember it no more.",
-    "On the night before he died, Jesus took the cup after supper and said, “This cup is **the new covenant in my blood**.” Hebrews quotes Jeremiah's promise in full, and says Jesus has brought the better covenant it describes."
+    "On the night before he died, Jesus took the cup after supper and called it **the new covenant in his blood**. Hebrews quotes Jeremiah's promise in full, and says Jesus has brought the better covenant it describes."
   ],
+  "heads": ["Written on the heart", "The cup after supper"],
+  "verses": ["Jer 31:31", "Jer 31:32-34", "Luke 22:20"],
   "deeper": [
-    "Jewish readers see the new covenant as a renewal. Israel turns back to God's law, as it did under good kings like Hezekiah and Josiah. It does not replace the old covenant."
+    "Jewish readers see the new covenant as a renewal. Israel turns back to God's law, as it did under good kings like Hezekiah and Josiah. It does not replace the old covenant.",
+    "Christians hold that the new covenant began with Jesus. Many Protestants say it took effect at his death. The Catholic New American Bible pictures Christ as the testator, whose death puts his will into effect. Hebrews adds that by calling this covenant new, God has made the first one obsolete."
   ],
   "quotes": [
     {
       "ref": "Jer 31:31",
       "translation": "BSB",
-      "text": "Behold, the days are coming, declares the LORD, when I will make a new covenant with the house of Israel and with the house of Judah."
+      "text": "Behold, the days are coming, declares the LORD, when I will make a new covenant with the house of Israel and with the house of Judah.",
+      "speech": [
+        {
+          "who": "god",
+          "text": "Behold, the days are coming, declares the LORD, when I will make a new covenant with the house of Israel and with the house of Judah."
+        }
+      ]
     },
     {
       "ref": "Jer 31:33",
       "translation": "BSB",
-      "text": "“But this is the covenant I will make with the house of Israel after those days, declares the LORD. I will put My law in their minds and inscribe it on their hearts. And I will be their God, and they will be My people."
+      "text": "“But this is the covenant I will make with the house of Israel after those days, declares the LORD. I will put My law in their minds and inscribe it on their hearts. And I will be their God, and they will be My people.",
+      "speech": [
+        {
+          "who": "god",
+          "text": "But this is the covenant I will make with the house of Israel after those days, declares the LORD. I will put My law in their minds and inscribe it on their hearts. And I will be their God, and they will be My people."
+        }
+      ]
     },
     {
       "ref": "Luke 22:20",
@@ -50,6 +65,16 @@
       "text": "In Jewish understanding the “new covenant” is a renewed national commitment to God's law, like those under Asa, Hezekiah and Josiah.",
       "certainty": "consensus",
       "sources": ["wikipedia-new-covenant"]
+    },
+    {
+      "text": "Christians hold that the new covenant was instituted at the Last Supper; Protestants tend to hold it took effect with Christ's death, and the New American Bible describes Christ as the testator whose death puts his will into effect.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-jeremiah-31"]
+    },
+    {
+      "text": "Hebrews 8:8-13 quotes Jeremiah 31:31-34.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-jeremiah-31", "wikipedia-hebrews-8"]
     }
   ],
   "tags": {

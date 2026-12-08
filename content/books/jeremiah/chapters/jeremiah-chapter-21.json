@@ -1,0 +1,42 @@
+{
+  "id": "jeremiah-chapter-21",
+  "book": "jeremiah",
+  "chapter": 21,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Which king sent messengers to ask Jeremiah to inquire of the LORD?",
+      "choices": ["Zedekiah", "Jehoiakim", "Josiah", "Jehoiachin"],
+      "answer": 0,
+      "explanation": "when King Zedekiah sent to him Pashhur son of Malchijah",
+      "ref": "Jer 21:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "What two ways does God set before the people?",
+      "choices": [
+        "The way of the king and the way of the priest",
+        "The way of life and the way of death",
+        "The road to Egypt and the road to Babylon",
+        "The high road and the low road"
+      ],
+      "answer": 1,
+      "explanation": "I set before you the way of life and the way of death.",
+      "ref": "Jer 21:8"
+    },
+    {
+      "id": "q3",
+      "prompt": "Who will live, according to Jeremiah 21:9?",
+      "choices": [
+        "Whoever stays in the city",
+        "Whoever hides in the temple",
+        "Whoever surrenders to the Chaldeans",
+        "Whoever flees to Egypt"
+      ],
+      "answer": 2,
+      "explanation": "whoever goes out and surrenders to the Chaldeans who besiege you will live",
+      "ref": "Jer 21:9"
+    }
+  ],
+  "status": "draft"
+}

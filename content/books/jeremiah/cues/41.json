@@ -1,0 +1,76 @@
+{
+  "cues": [
+    {
+      "at": "1-3",
+      "to": "event:gedaliah-killed-at-mizpah"
+    },
+    {
+      "at": "1",
+      "to": "name:ishmael-2kgs-25-23"
+    },
+    {
+      "at": "1-2",
+      "to": "thing",
+      "title": "The Fast of Gedaliah",
+      "text": "Jewish tradition keeps a fast day in the seventh month, early in autumn, to remember Gedaliah's murder."
+    },
+    {
+      "at": "5",
+      "to": "name:shechem"
+    },
+    {
+      "at": "5",
+      "to": "name:samaria"
+    },
+    {
+      "at": "9",
+      "to": "name:asa"
+    },
+    {
+      "at": "12-14",
+      "to": "event:rescue-at-gibeon"
+    },
+    {
+      "at": "17",
+      "to": "name:bethlehem"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-10",
+      "title": "Murder at Mizpah",
+      "place": "mizpah",
+      "cast": ["ishmael-2kgs-25-23", "gedaliah"],
+      "notes": [
+        {
+          "at": "1",
+          "text": "Ishmael was of the royal family. He may have resented a governor who served Babylon."
+        },
+        {
+          "at": "5",
+          "text": "The pilgrims were mourning, perhaps for the burned temple, yet still bringing offerings."
+        },
+        {
+          "at": "9",
+          "text": "King Asa had fortified Mizpah about three hundred years before (1 Kings 15:22)."
+        }
+      ]
+    },
+    {
+      "at": "11-18",
+      "title": "Johanan's rescue",
+      "place": "gibeon",
+      "cast": ["johanan", "ishmael-2kgs-25-23"],
+      "notes": [
+        {
+          "at": "12",
+          "text": "The great pool in Gibeon is where the men of David and Saul's men met for a contest (2 Samuel 2:13)."
+        },
+        {
+          "at": "17",
+          "text": "Geruth Chimham may be a lodging place on the road south, near Bethlehem."
+        }
+      ]
+    }
+  ]
+}

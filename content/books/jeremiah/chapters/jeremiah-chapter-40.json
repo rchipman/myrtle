@@ -1,0 +1,37 @@
+{
+  "id": "jeremiah-chapter-40",
+  "book": "jeremiah",
+  "chapter": 40,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Where did Nebuzaradan release Jeremiah from his chains?",
+      "choices": ["At Babylon", "At Ramah", "At Mizpah", "At Riblah"],
+      "answer": 1,
+      "explanation": "after Nebuzaradan captain of the guard had released him at Ramah",
+      "ref": "Jer 40:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "Where did Jeremiah go to stay with Gedaliah?",
+      "choices": ["Bethel", "Hebron", "Mizpah", "Anathoth"],
+      "answer": 2,
+      "explanation": "So Jeremiah went to Gedaliah son of Ahikam at Mizpah",
+      "ref": "Jer 40:6"
+    },
+    {
+      "id": "q3",
+      "prompt": "What did Johanan warn Gedaliah about?",
+      "choices": [
+        "A flood coming",
+        "An army from Egypt",
+        "A famine in the land",
+        "A plan by Ishmael to kill him"
+      ],
+      "answer": 3,
+      "explanation": "has sent Ishmael son of Nethaniah to take your life?",
+      "ref": "Jer 40:14"
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,37 @@
+{
+  "id": "jeremiah-chapter-22",
+  "book": "jeremiah",
+  "chapter": 22,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "With what kind of wood did the king panel his palace?",
+      "choices": ["Olive", "Acacia", "Cypress", "Cedar"],
+      "answer": 3,
+      "explanation": "panels it with cedar, and paints it with vermilion.",
+      "ref": "Jer 22:14"
+    },
+    {
+      "id": "q2",
+      "prompt": "What does God say it means to know him?",
+      "choices": [
+        "To take up the cause of the poor and needy",
+        "To offer many sacrifices",
+        "To build a great palace",
+        "To win many battles"
+      ],
+      "answer": 0,
+      "explanation": "He took up the cause of the poor and needy",
+      "ref": "Jer 22:16"
+    },
+    {
+      "id": "q3",
+      "prompt": "Jehoiakim will be buried like what?",
+      "choices": ["A king", "A donkey", "A soldier", "A priest"],
+      "answer": 1,
+      "explanation": "He will be buried like a donkey",
+      "ref": "Jer 22:19"
+    }
+  ],
+  "status": "draft"
+}

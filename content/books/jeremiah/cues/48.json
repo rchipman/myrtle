@@ -1,0 +1,83 @@
+{
+  "cues": [
+    {
+      "at": "1",
+      "to": "name:moab"
+    },
+    {
+      "at": "1",
+      "to": "name:nebo"
+    },
+    {
+      "at": "7",
+      "to": "name:chemosh"
+    },
+    {
+      "at": "11",
+      "to": "thing",
+      "title": "Wine on its dregs",
+      "text": "Wine left too long on its sediment keeps a stale taste. Moab has never been poured out into exile, so it has never changed."
+    },
+    {
+      "at": "13",
+      "to": "name:bethel"
+    },
+    {
+      "at": "20",
+      "to": "name:arnon"
+    },
+    {
+      "at": "31-38",
+      "to": "thing",
+      "title": "God weeps for Moab",
+      "text": "Even over an enemy nation, the voice in this poem laments like a flute. Much of this chapter echoes Isaiah 15 and 16."
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-10",
+      "title": "Moab's towns fall",
+      "place": "moab",
+      "notes": [
+        {
+          "at": "1",
+          "text": "Moab lay east of the Dead Sea, in what is now Jordan."
+        },
+        {
+          "at": "7",
+          "text": "Chemosh was the national god of Moab, named on the Mesha Stele, a Moabite stone inscription."
+        }
+      ]
+    },
+    {
+      "at": "11-28",
+      "title": "Wine on its dregs",
+      "place": "moab",
+      "notes": [
+        {
+          "at": "13",
+          "text": "Bethel had a royal shrine with a golden calf in the northern kingdom (1 Kings 12:29)."
+        },
+        {
+          "at": "20",
+          "text": "The Arnon gorge was Moab's northern border."
+        }
+      ]
+    },
+    {
+      "at": "29-47",
+      "title": "A lament for Moab",
+      "place": "moab",
+      "notes": [
+        {
+          "at": "40",
+          "text": "The eagle may stand for Nebuchadnezzar, as in Ezekiel 17:3."
+        },
+        {
+          "at": "47",
+          "text": "The chapter ends with hope, a promise that Moab's fortunes will be restored."
+        }
+      ]
+    }
+  ]
+}

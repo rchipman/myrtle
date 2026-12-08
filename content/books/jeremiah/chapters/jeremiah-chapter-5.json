@@ -1,0 +1,42 @@
+{
+  "id": "jeremiah-chapter-5",
+  "book": "jeremiah",
+  "chapter": 5,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Whom does God tell Jeremiah to look for in Jerusalem?",
+      "choices": [
+        "A single person who acts justly",
+        "A brave soldier",
+        "A true prophet",
+        "A son of David"
+      ],
+      "answer": 0,
+      "explanation": "If you can find a single person, anyone who acts justly",
+      "ref": "Jer 5:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "What did God set as the boundary for the sea?",
+      "choices": ["The mountains", "The sand", "The rocks", "The clouds"],
+      "answer": 1,
+      "explanation": "the One who set the sand as the boundary for the sea",
+      "ref": "Jer 5:22"
+    },
+    {
+      "id": "q3",
+      "prompt": "Their houses are full of deceit like what?",
+      "choices": [
+        "Barns full of grain",
+        "Jars full of oil",
+        "Cages full of birds",
+        "Nets full of fish"
+      ],
+      "answer": 2,
+      "explanation": "Like cages full of birds, so their houses are full of deceit.",
+      "ref": "Jer 5:27"
+    }
+  ],
+  "status": "draft"
+}

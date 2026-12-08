@@ -1,0 +1,49 @@
+{
+  "kind": "person",
+  "id": "ebed-melech",
+  "name": "Ebed-melech",
+  "say": {
+    "respell": "EE-bed-MEE-lek"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "עֶ֫בֶד מֶ֫לֶךְ",
+    "translit": "Eved-melekh"
+  },
+  "aliases": [],
+  "placeholder": "man",
+  "summary": "A Cushite official in King Zedekiah's palace who spoke up for Jeremiah and pulled him out of a muddy cistern with ropes and old rags.",
+  "claims": [
+    {
+      "text": "Ebed-melech the Cushite, a court official in the palace, heard that Jeremiah had been put into the cistern.",
+      "certainty": "scripture",
+      "refs": ["Jer 38:7"]
+    },
+    {
+      "text": "He told the king that the men had acted wickedly and that Jeremiah would starve to death.",
+      "certainty": "scripture",
+      "refs": ["Jer 38:9"]
+    },
+    {
+      "text": "He lowered old rags with ropes so that Jeremiah could pad the ropes under his arms.",
+      "certainty": "scripture",
+      "refs": ["Jer 38:11-12"]
+    },
+    {
+      "text": "God promised to rescue Ebed-melech because he had trusted in him.",
+      "certainty": "scripture",
+      "refs": ["Jer 39:16-18"]
+    },
+    {
+      "text": "The name Ebed-melech is made of the Hebrew words for servant and king; whether it is a title or a personal name is debated.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-ebed-melech"]
+    }
+  ],
+  "tags": {
+    "passages": ["Jer 38:7-13", "Jer 39:15-18"],
+    "people": ["jeremiah", "zedekiah"],
+    "places": ["jerusalem"]
+  },
+  "status": "draft"
+}

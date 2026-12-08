@@ -1,0 +1,50 @@
+{
+  "kind": "place",
+  "id": "tahpanhes",
+  "name": "Tahpanhes",
+  "say": {
+    "respell": "TAH-puhn-heez"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "תַּחְפַּנְחֵס",
+    "translit": "Tachpanches"
+  },
+  "aliases": [],
+  "placeholder": "egyptian",
+  "summary": "An Egyptian border fortress in the eastern Nile Delta. The survivors from Judah fled there after Gedaliah was killed, taking Jeremiah with them.",
+  "claims": [
+    {
+      "text": "The survivors of Judah entered Egypt and went as far as Tahpanhes.",
+      "certainty": "scripture",
+      "refs": ["Jer 43:7"]
+    },
+    {
+      "text": "At Tahpanhes Jeremiah buried large stones in the brick pavement at the entrance to Pharaoh's palace.",
+      "certainty": "scripture",
+      "refs": ["Jer 43:9"]
+    },
+    {
+      "text": "Tahpanhes is the site now called Tell Defenneh, near Lake Manzala.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-tahpanhes"]
+    },
+    {
+      "text": "Flinders Petrie dug there in 1886 and tentatively linked a brick platform to the pavement in Jeremiah 43.",
+      "certainty": "speculative",
+      "sources": ["wikipedia-tahpanhes"]
+    }
+  ],
+  "tags": {
+    "passages": ["Jer 2:16", "Jer 43:7-13", "Jer 44:1"],
+    "people": ["jeremiah", "johanan", "nebuchadnezzar"],
+    "places": ["egypt"]
+  },
+  "location": {
+    "lat": 30.860556,
+    "lon": 32.171389,
+    "confidence": "certain",
+    "sources": ["openbible-geocoding"]
+  },
+  "status": "draft"
+}

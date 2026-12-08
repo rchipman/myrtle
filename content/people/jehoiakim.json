@@ -1,0 +1,60 @@
+{
+  "kind": "person",
+  "id": "jehoiakim",
+  "name": "Jehoiakim",
+  "say": {
+    "respell": "jih-HOY-uh-kim"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "יְהוֹיָקִים",
+    "translit": "Yehoyaqim"
+  },
+  "aliases": ["Eliakim"],
+  "placeholder": "man",
+  "summary": "A son of Josiah whom Pharaoh Neco made king of Judah. He burned Jeremiah's scroll piece by piece and had the prophet Uriah killed.",
+  "claims": [
+    {
+      "text": "Pharaoh Neco made Eliakim son of Josiah king and changed his name to Jehoiakim.",
+      "certainty": "scripture",
+      "refs": ["2Kgs 23:34"]
+    },
+    {
+      "text": "Jehoiakim was twenty-five when he became king and reigned eleven years in Jerusalem.",
+      "certainty": "scripture",
+      "refs": ["2Kgs 23:36"]
+    },
+    {
+      "text": "Jehoiakim had the prophet Uriah brought back from Egypt and put to the sword.",
+      "certainty": "scripture",
+      "refs": ["Jer 26:23"]
+    },
+    {
+      "text": "As the scroll of Jeremiah's words was read to him, Jehoiakim cut off the columns and threw them into the firepot.",
+      "certainty": "scripture",
+      "refs": ["Jer 36:23"]
+    },
+    {
+      "text": "Jehoiakim reigned from about 609 to 598 BC.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-jeremiah-26"]
+    }
+  ],
+  "tags": {
+    "passages": [
+      "2Kgs 23:34-24:6",
+      "Jer 22:18-19",
+      "Jer 26:20-23",
+      "Jer 36:1-32"
+    ],
+    "people": [
+      "josiah",
+      "neco",
+      "jeremiah",
+      "baruch",
+      "nebuchadnezzar",
+      "jehoiachin"
+    ]
+  },
+  "status": "draft"
+}

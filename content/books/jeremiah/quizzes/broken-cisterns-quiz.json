@@ -1,0 +1,64 @@
+{
+  "id": "broken-cisterns-quiz",
+  "idea": "broken-cisterns",
+  "book": "jeremiah",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What does God call himself in Jeremiah 2:13?",
+      "choices": [
+        "The fountain of living water",
+        "A rock of refuge",
+        "A shepherd",
+        "A strong tower"
+      ],
+      "answer": 0,
+      "explanation": "They have forsaken Me, the fountain of living water",
+      "ref": "Jer 2:13",
+      "page": 2
+    },
+    {
+      "id": "q2",
+      "prompt": "What is wrong with the cisterns the people dug?",
+      "choices": [
+        "They are too small",
+        "They are broken and cannot hold water",
+        "They are full of mud",
+        "They belong to Egypt"
+      ],
+      "answer": 1,
+      "explanation": "broken cisterns that cannot hold water.",
+      "ref": "Jer 2:13",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "What does God remember about Israel's youth?",
+      "choices": [
+        "Its great army",
+        "Its rich harvests",
+        "Its love as a bride",
+        "Its many kings"
+      ],
+      "answer": 2,
+      "explanation": "I remember the devotion of your youth, your love as a bride",
+      "ref": "Jer 2:2",
+      "page": 1
+    },
+    {
+      "id": "q4",
+      "prompt": "What does Jeremiah ask about Gilead?",
+      "choices": [
+        "Is there no wine there?",
+        "Is there no king there?",
+        "Is there no well there?",
+        "Is there no balm there?"
+      ],
+      "answer": 3,
+      "explanation": "Is there no balm in Gilead? Is no physician there?",
+      "ref": "Jer 8:22",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

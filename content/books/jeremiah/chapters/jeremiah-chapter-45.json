@@ -1,0 +1,47 @@
+{
+  "id": "jeremiah-chapter-45",
+  "book": "jeremiah",
+  "chapter": 45,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "To whom is the short message of chapter 45 spoken?",
+      "choices": [
+        "Baruch son of Neriah",
+        "Zedekiah",
+        "Ebed-melech",
+        "Gedaliah"
+      ],
+      "answer": 0,
+      "explanation": "This is the word that Jeremiah the prophet spoke to Baruch son of Neriah",
+      "ref": "Jer 45:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "What did God ask Baruch?",
+      "choices": [
+        "Why do you weep?",
+        "Do you seek great things for yourself?",
+        "Where is the scroll?",
+        "Will you go to Egypt?"
+      ],
+      "answer": 1,
+      "explanation": "do you seek great things for yourself? Stop seeking!",
+      "ref": "Jer 45:5"
+    },
+    {
+      "id": "q3",
+      "prompt": "What did God promise Baruch?",
+      "choices": [
+        "A house in Jerusalem",
+        "A seat at the king's table",
+        "His life wherever he went",
+        "A new scroll"
+      ],
+      "answer": 2,
+      "explanation": "but wherever you go, I will grant your life as a spoil of war.",
+      "ref": "Jer 45:5"
+    }
+  ],
+  "status": "draft"
+}

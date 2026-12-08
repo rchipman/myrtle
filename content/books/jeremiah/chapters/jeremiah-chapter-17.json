@@ -1,0 +1,42 @@
+{
+  "id": "jeremiah-chapter-17",
+  "book": "jeremiah",
+  "chapter": 17,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "With what is the sin of Judah written?",
+      "choices": [
+        "An iron stylus with a diamond point",
+        "Ink on a scroll",
+        "Chalk on a wall",
+        "Fire in the sky"
+      ],
+      "answer": 0,
+      "explanation": "The sin of Judah is written with an iron stylus, engraved with a diamond point",
+      "ref": "Jer 17:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "The one who trusts in the LORD is like what?",
+      "choices": [
+        "A shrub in the desert",
+        "A tree planted by the waters",
+        "A house on a rock",
+        "A strong tower"
+      ],
+      "answer": 1,
+      "explanation": "He is like a tree planted by the waters",
+      "ref": "Jer 17:8"
+    },
+    {
+      "id": "q3",
+      "prompt": "What does Jeremiah 17:9 say is deceitful above all things?",
+      "choices": ["The tongue", "The eyes", "The heart", "Riches"],
+      "answer": 2,
+      "explanation": "The heart is deceitful above all things",
+      "ref": "Jer 17:9"
+    }
+  ],
+  "status": "draft"
+}

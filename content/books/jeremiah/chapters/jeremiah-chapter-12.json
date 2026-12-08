@@ -1,0 +1,37 @@
+{
+  "id": "jeremiah-chapter-12",
+  "book": "jeremiah",
+  "chapter": 12,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What does Jeremiah ask God in 12:1?",
+      "choices": [
+        "Why the rain has stopped",
+        "Why the way of the wicked prospers",
+        "When the exile will end",
+        "Who the true prophets are"
+      ],
+      "answer": 1,
+      "explanation": "Why does the way of the wicked prosper?",
+      "ref": "Jer 12:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "If running with men wears him out, how can he compete with what?",
+      "choices": ["Lions", "Chariots", "Horses", "Eagles"],
+      "answer": 2,
+      "explanation": "how can you compete with horses?",
+      "ref": "Jer 12:5"
+    },
+    {
+      "id": "q3",
+      "prompt": "They sowed wheat but harvested what?",
+      "choices": ["Barley", "Chaff", "Nothing", "Thorns"],
+      "answer": 3,
+      "explanation": "They have sown wheat but harvested thorns.",
+      "ref": "Jer 12:13"
+    }
+  ],
+  "status": "draft"
+}

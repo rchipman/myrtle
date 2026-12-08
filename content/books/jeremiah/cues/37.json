@@ -1,0 +1,78 @@
+{
+  "cues": [
+    {
+      "at": "1",
+      "to": "name:zedekiah"
+    },
+    {
+      "at": "1",
+      "to": "name:jehoiachin"
+    },
+    {
+      "at": "3",
+      "to": "name:zephaniah"
+    },
+    {
+      "at": "5",
+      "to": "name:hophra"
+    },
+    {
+      "at": "11-15",
+      "to": "event:jeremiah-arrested-at-the-gate"
+    },
+    {
+      "at": "13",
+      "to": "name:benjamin-gate"
+    },
+    {
+      "at": "17",
+      "to": "event:zedekiah-meets-jeremiah"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-10",
+      "title": "Pharaoh's army comes and goes",
+      "place": "jerusalem",
+      "cast": ["jeremiah", "zedekiah", "zephaniah"],
+      "notes": [
+        {
+          "at": "5",
+          "text": "This Pharaoh is not named here. Jeremiah 44:30 names the Pharaoh of this time as Hophra."
+        },
+        {
+          "at": "10",
+          "text": "Even wounded Babylonians would be enough to burn the city."
+        }
+      ]
+    },
+    {
+      "at": "11-16",
+      "title": "Arrested at the gate",
+      "place": "jerusalem",
+      "cast": ["jeremiah", "irijah", "jonathan-jer-37-15"],
+      "notes": [
+        {
+          "at": "12",
+          "text": "To claim his portion may mean settling a family share of land in Benjamin, near his home town of Anathoth."
+        }
+      ]
+    },
+    {
+      "at": "17-21",
+      "title": "A secret question",
+      "place": "jerusalem",
+      "cast": ["zedekiah", "jeremiah"],
+      "notes": [
+        {
+          "at": "17",
+          "text": "The king asks in private. He seems to want a true word but is afraid of his own officials."
+        },
+        {
+          "at": "21",
+          "text": "The street of the bakers shows that trades in the city had their own streets."
+        }
+      ]
+    }
+  ]
+}

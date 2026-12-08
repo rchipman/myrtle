@@ -1,0 +1,42 @@
+{
+  "id": "jeremiah-chapter-31",
+  "book": "jeremiah",
+  "chapter": 31,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What kind of love does God say he has for Israel?",
+      "choices": [
+        "A love that comes and goes",
+        "A love for the strong only",
+        "An everlasting love",
+        "A love that must be earned"
+      ],
+      "answer": 2,
+      "explanation": "I have loved you with an everlasting love",
+      "ref": "Jer 31:3"
+    },
+    {
+      "id": "q2",
+      "prompt": "Who is weeping for her children in Ramah?",
+      "choices": ["Leah", "Sarah", "Hannah", "Rachel"],
+      "answer": 3,
+      "explanation": "Rachel weeping for her children",
+      "ref": "Jer 31:15"
+    },
+    {
+      "id": "q3",
+      "prompt": "Where will God write his law in the new covenant?",
+      "choices": [
+        "On their hearts",
+        "On tablets of stone",
+        "On the temple doors",
+        "On scrolls in Babylon"
+      ],
+      "answer": 0,
+      "explanation": "I will put My law in their minds and inscribe it on their hearts.",
+      "ref": "Jer 31:33"
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,83 @@
+{
+  "cues": [
+    {
+      "at": "1",
+      "to": "name:jehoiakim"
+    },
+    {
+      "at": "1",
+      "to": "name:nebuchadnezzar"
+    },
+    {
+      "at": "9",
+      "to": "word:devoted-to-destruction"
+    },
+    {
+      "at": "10",
+      "to": "word:millstone"
+    },
+    {
+      "at": "11-12",
+      "to": "idea:seventy-years"
+    },
+    {
+      "at": "15-17",
+      "to": "thing",
+      "title": "The cup of wrath",
+      "text": "A cup a person must drink stands for what is coming to them. Jesus prays in Gethsemane that a cup might pass from him (Mark 14:36)."
+    },
+    {
+      "at": "26",
+      "to": "thing",
+      "title": "Sheshach",
+      "text": "Sheshach is Babylon written in a simple code called atbash, where the first letter of the Hebrew alphabet stands for the last, and so on."
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-14",
+      "title": "Seventy years",
+      "place": "jerusalem",
+      "cast": ["jeremiah", "jehoiakim", "nebuchadnezzar"],
+      "notes": [
+        {
+          "at": "1",
+          "text": "The fourth year of Jehoiakim was about 605 BC, the year Nebuchadnezzar won at Carchemish and came to the throne."
+        },
+        {
+          "at": "9",
+          "text": "God calls Nebuchadnezzar My servant. He is the tool God uses, though he does not know it."
+        },
+        {
+          "at": "13",
+          "text": "The Greek translation of Jeremiah places its oracles against the nations right after this verse."
+        }
+      ]
+    },
+    {
+      "at": "15-29",
+      "title": "The cup for the nations",
+      "cast": ["jeremiah"],
+      "notes": [
+        {
+          "at": "20",
+          "text": "Uz, the Philistine cities, Edom, Moab and Ammon were Judah's neighbors. The list runs out to the farthest peoples."
+        },
+        {
+          "at": "25",
+          "text": "Elam and Media lay far to the east, in what is now Iran."
+        }
+      ]
+    },
+    {
+      "at": "30-38",
+      "title": "Wail, you shepherds",
+      "notes": [
+        {
+          "at": "30",
+          "text": "Amos 1:2 begins the same way: the LORD roars from Zion."
+        }
+      ]
+    }
+  ]
+}

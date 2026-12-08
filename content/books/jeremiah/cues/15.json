@@ -1,0 +1,64 @@
+{
+  "cues": [
+    {
+      "at": "1",
+      "to": "name:moses"
+    },
+    {
+      "at": "1",
+      "to": "name:samuel"
+    },
+    {
+      "at": "4",
+      "to": "name:manasseh"
+    },
+    {
+      "at": "10-21",
+      "to": "idea:the-confessions"
+    },
+    {
+      "at": "16",
+      "to": "thing",
+      "title": "Eating God's words",
+      "text": "Ezekiel is also told to eat a scroll, and it tastes sweet as honey (Ezekiel 3:1-3). Revelation 10:9-10 picks up the same picture."
+    },
+    {
+      "at": "20",
+      "to": "thing",
+      "title": "A wall of bronze",
+      "text": "God repeats the promise from Jeremiah's call in 1:18-19: they will fight you but not overcome you."
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-9",
+      "title": "Four kinds of destroyers",
+      "cast": ["jeremiah", "manasseh"],
+      "notes": [
+        {
+          "at": "1",
+          "text": "Moses and Samuel were both remembered for praying for Israel and being heard (Exodus 32, 1 Samuel 7)."
+        },
+        {
+          "at": "4",
+          "text": "Second Kings 21 and 24:3-4 also blame the fall of Judah on the sins of King Manasseh."
+        }
+      ]
+    },
+    {
+      "at": "10-21",
+      "title": "Woe to me, my mother",
+      "cast": ["jeremiah"],
+      "notes": [
+        {
+          "at": "10",
+          "text": "Lending and borrowing often led to quarrels. Jeremiah has done neither, yet everyone curses him."
+        },
+        {
+          "at": "19",
+          "text": "God calls Jeremiah himself to return, the same word he uses for the people."
+        }
+      ]
+    }
+  ]
+}

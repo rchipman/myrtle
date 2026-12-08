@@ -1,0 +1,67 @@
+{
+  "cues": [
+    {
+      "at": "1-4",
+      "to": "thing",
+      "title": "Bad shepherds",
+      "text": "Kings in the ancient Near East were often called shepherds of their people. Ezekiel 34 has the same charge against Israel's shepherds."
+    },
+    {
+      "at": "5-6",
+      "to": "thing",
+      "title": "A righteous Branch",
+      "text": "A new shoot from David's family tree. Jews and Christians have long read this as a promise of the Messiah. The name The LORD Our Righteousness may play on Zedekiah's name, which means the LORD is righteous."
+    },
+    {
+      "at": "7-8",
+      "to": "thing",
+      "title": "Out of the land of the north",
+      "text": "This repeats the promise of 16:14-15. The return from exile would be a new exodus."
+    },
+    {
+      "at": "14",
+      "to": "name:sodom"
+    },
+    {
+      "at": "29",
+      "to": "thing",
+      "title": "Fire and a hammer",
+      "text": "Jewish teachers compared a verse of Scripture to a rock that a hammer breaks into many sparks: one verse can carry many meanings."
+    },
+    {
+      "at": "33-40",
+      "to": "thing",
+      "title": "The burden of the LORD",
+      "text": "The Hebrew word massa means both a message and a heavy load. People were mocking Jeremiah by asking for his latest burden."
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-8",
+      "title": "The righteous Branch",
+      "cast": ["david"],
+      "notes": [
+        {
+          "at": "3",
+          "text": "God promises to gather the scattered flock himself, then give them good shepherds."
+        }
+      ]
+    },
+    {
+      "at": "9-40",
+      "title": "Prophets God did not send",
+      "place": "jerusalem",
+      "cast": ["jeremiah"],
+      "notes": [
+        {
+          "at": "18",
+          "text": "The council of the LORD pictures a heavenly court. A true prophet has stood there and heard God's word."
+        },
+        {
+          "at": "28",
+          "text": "Straw is light and useless next to grain. Dreams are not the same as the word of God."
+        }
+      ]
+    }
+  ]
+}

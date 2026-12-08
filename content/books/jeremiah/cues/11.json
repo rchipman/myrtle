@@ -1,0 +1,64 @@
+{
+  "cues": [
+    {
+      "at": "2-5",
+      "to": "thing",
+      "title": "The words of this covenant",
+      "text": "Many readers link this chapter to the scroll of the law found in the temple in Josiah's day (2 Kings 22-23)."
+    },
+    {
+      "at": "4",
+      "to": "thing",
+      "title": "The iron furnace",
+      "text": "A furnace hot enough to melt iron is a picture of Egypt, where Israel was enslaved."
+    },
+    {
+      "at": "13",
+      "to": "name:baal"
+    },
+    {
+      "at": "16",
+      "to": "thing",
+      "title": "An olive tree on fire",
+      "text": "Paul uses the picture of an olive tree and its broken branches for Israel in Romans 11:17-24."
+    },
+    {
+      "at": "18-23",
+      "to": "idea:the-confessions"
+    },
+    {
+      "at": "21",
+      "to": "name:anathoth"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-17",
+      "title": "The broken covenant",
+      "place": "jerusalem",
+      "cast": ["jeremiah"],
+      "notes": [
+        {
+          "at": "5",
+          "text": "Amen means so be it. Jeremiah agrees to the covenant God sets out."
+        },
+        {
+          "at": "14",
+          "text": "For the second time God tells Jeremiah not to pray for the people (see 7:16)."
+        }
+      ]
+    },
+    {
+      "at": "18-23",
+      "title": "A plot at home",
+      "place": "anathoth",
+      "cast": ["jeremiah"],
+      "notes": [
+        {
+          "at": "19",
+          "text": "Jeremiah's own townspeople plot to kill him. A lamb led to slaughter is the same picture used in Isaiah 53:7."
+        }
+      ]
+    }
+  ]
+}

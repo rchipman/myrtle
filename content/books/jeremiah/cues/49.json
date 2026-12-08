@@ -1,0 +1,114 @@
+{
+  "cues": [
+    {
+      "at": "1",
+      "to": "name:ammon"
+    },
+    {
+      "at": "1",
+      "to": "name:gad"
+    },
+    {
+      "at": "7",
+      "to": "name:edom"
+    },
+    {
+      "at": "7",
+      "to": "name:teman-jer-49-7"
+    },
+    {
+      "at": "8",
+      "to": "name:esau"
+    },
+    {
+      "at": "16",
+      "to": "thing",
+      "title": "Nest of the eagle",
+      "text": "Edom's cities were high in rocky mountains south of the Dead Sea. Obadiah 1-4 uses the same picture."
+    },
+    {
+      "at": "23",
+      "to": "name:damascus"
+    },
+    {
+      "at": "28",
+      "to": "name:kedar"
+    },
+    {
+      "at": "28",
+      "to": "name:hazor"
+    },
+    {
+      "at": "34",
+      "to": "name:elam"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-6",
+      "title": "The Ammonites",
+      "place": "ammon",
+      "notes": [
+        {
+          "at": "1",
+          "text": "Milcom was the god of the Ammonites. Their capital, Rabbah, is modern Amman in Jordan."
+        }
+      ]
+    },
+    {
+      "at": "7-22",
+      "title": "Edom",
+      "place": "edom",
+      "cast": ["esau"],
+      "notes": [
+        {
+          "at": "7",
+          "text": "Teman in Edom was known for its wise men. Job's friend Eliphaz was a Temanite."
+        },
+        {
+          "at": "9",
+          "text": "Verses 9 to 16 are very close to Obadiah 1-9."
+        }
+      ]
+    },
+    {
+      "at": "23-27",
+      "title": "Damascus",
+      "place": "damascus",
+      "notes": [
+        {
+          "at": "27",
+          "text": "Ben-hadad was the name of several kings of Damascus in earlier times."
+        }
+      ]
+    },
+    {
+      "at": "28-33",
+      "title": "Kedar and Hazor",
+      "place": "kedar",
+      "cast": ["nebuchadnezzar"],
+      "notes": [
+        {
+          "at": "28",
+          "text": "Kedar was an Arab people of the desert. This Hazor is probably a group of desert settlements, not the city in Galilee."
+        }
+      ]
+    },
+    {
+      "at": "34-39",
+      "title": "Elam",
+      "place": "elam",
+      "cast": ["zedekiah"],
+      "notes": [
+        {
+          "at": "34",
+          "text": "Elam lay east of Babylon in what is now southwest Iran."
+        },
+        {
+          "at": "35",
+          "text": "Elam was famous for its archers, so its bow stands for its strength."
+        }
+      ]
+    }
+  ]
+}

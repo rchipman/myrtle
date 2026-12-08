@@ -1,0 +1,42 @@
+{
+  "id": "jeremiah-chapter-42",
+  "book": "jeremiah",
+  "chapter": 42,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "How long did Jeremiah wait before the word of the LORD came?",
+      "choices": ["Three days", "Forty days", "Seven years", "Ten days"],
+      "answer": 3,
+      "explanation": "After ten days the word of the LORD came to Jeremiah",
+      "ref": "Jer 42:7"
+    },
+    {
+      "id": "q2",
+      "prompt": "What did God promise if the people stayed in the land?",
+      "choices": [
+        "To build them up and plant them",
+        "To send them to Babylon",
+        "To give them a new king at once",
+        "To make them rich in Egypt"
+      ],
+      "answer": 0,
+      "explanation": "then I will build you up and not tear you down; I will plant you and not uproot you",
+      "ref": "Jer 42:10"
+    },
+    {
+      "id": "q3",
+      "prompt": "Why did the people want to go to Egypt?",
+      "choices": [
+        "To trade there",
+        "To escape war and hunger",
+        "To find Jeremiah's family",
+        "To worship at a temple"
+      ],
+      "answer": 1,
+      "explanation": "where we will not see war or hear the sound of the ram's horn or hunger for bread",
+      "ref": "Jer 42:14"
+    }
+  ],
+  "status": "draft"
+}

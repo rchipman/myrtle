@@ -1,0 +1,37 @@
+{
+  "id": "jeremiah-chapter-35",
+  "book": "jeremiah",
+  "chapter": 35,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What did the Rechabites refuse when Jeremiah offered it?",
+      "choices": ["Bread", "Meat", "Wine", "Silver"],
+      "answer": 2,
+      "explanation": "We do not drink wine",
+      "ref": "Jer 35:6"
+    },
+    {
+      "id": "q2",
+      "prompt": "Where had Jonadab told the Rechabites to live?",
+      "choices": ["In stone houses", "In caves", "In the temple", "In tents"],
+      "answer": 3,
+      "explanation": "you must live in tents all your lives",
+      "ref": "Jer 35:7"
+    },
+    {
+      "id": "q3",
+      "prompt": "Why had the Rechabites come into Jerusalem?",
+      "choices": [
+        "To escape the armies of the Chaldeans",
+        "To worship at a feast",
+        "To sell their flocks",
+        "To serve the king"
+      ],
+      "answer": 0,
+      "explanation": "Come, let us go into Jerusalem to escape the armies of the Chaldeans and the Arameans.",
+      "ref": "Jer 35:11"
+    }
+  ],
+  "status": "draft"
+}

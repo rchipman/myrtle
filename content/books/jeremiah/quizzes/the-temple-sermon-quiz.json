@@ -1,0 +1,54 @@
+{
+  "id": "the-temple-sermon-quiz",
+  "idea": "the-temple-sermon",
+  "book": "jeremiah",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Where did God tell Jeremiah to stand?",
+      "choices": [
+        "In the gate of the house of the LORD",
+        "On the city wall",
+        "By the river",
+        "In the king's court"
+      ],
+      "answer": 0,
+      "explanation": "Stand in the gate of the house of the LORD and proclaim this message",
+      "ref": "Jer 7:2",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What does God ask if his house has become?",
+      "choices": ["A house of trade", "A den of robbers", "A ruin", "A palace"],
+      "answer": 1,
+      "explanation": "Has this house, which bears My Name, become a den of robbers in your sight?",
+      "ref": "Jer 7:11",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "Which place does God tell them to go and see?",
+      "choices": ["Bethel", "Gilgal", "Shiloh", "Samaria"],
+      "answer": 2,
+      "explanation": "But go now to the place in Shiloh where I first made a dwelling for My Name",
+      "ref": "Jer 7:12",
+      "page": 2
+    },
+    {
+      "id": "q4",
+      "prompt": "Who supported Jeremiah so he was not put to death?",
+      "choices": [
+        "Baruch son of Neriah",
+        "Pashhur son of Immer",
+        "Hananiah son of Azzur",
+        "Ahikam son of Shaphan"
+      ],
+      "answer": 3,
+      "explanation": "Nevertheless, Ahikam son of Shaphan supported Jeremiah",
+      "ref": "Jer 26:24",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

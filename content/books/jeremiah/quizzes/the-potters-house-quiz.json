@@ -1,0 +1,59 @@
+{
+  "id": "the-potters-house-quiz",
+  "idea": "the-potters-house",
+  "book": "jeremiah",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What did the potter do when the vessel became flawed?",
+      "choices": [
+        "He formed it into another vessel",
+        "He threw it away",
+        "He sold it cheaply",
+        "He fired it anyway"
+      ],
+      "answer": 0,
+      "explanation": "so he formed it into another vessel, as it seemed best for him to do.",
+      "ref": "Jer 18:4",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What does God say Israel is like in his hand?",
+      "choices": [
+        "Wheat on the threshing floor",
+        "Clay in the potter's hand",
+        "A seal on a ring",
+        "A sheep in the fold"
+      ],
+      "answer": 1,
+      "explanation": "Just like clay in the potter's hand, so are you in My hand",
+      "ref": "Jer 18:6",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "What will God do if a warned nation turns from its evil?",
+      "choices": [
+        "Send it into exile anyway",
+        "Give it to Babylon",
+        "Relent of the disaster",
+        "Make it a great empire"
+      ],
+      "answer": 2,
+      "explanation": "then I will relent of the disaster I had planned to bring.",
+      "ref": "Jer 18:8",
+      "page": 2
+    },
+    {
+      "id": "q4",
+      "prompt": "What did God tell Jeremiah to buy in chapter 19?",
+      "choices": ["A linen belt", "A field", "A yoke", "A clay jar"],
+      "answer": 3,
+      "explanation": "Go and buy a clay jar from a potter.",
+      "ref": "Jer 19:1",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

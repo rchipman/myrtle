@@ -1,0 +1,47 @@
+{
+  "id": "jeremiah-chapter-1",
+  "book": "jeremiah",
+  "chapter": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What did Jeremiah see in his first vision?",
+      "choices": [
+        "A branch of an almond tree",
+        "A burning bush",
+        "A plumb line",
+        "A basket of figs"
+      ],
+      "answer": 0,
+      "explanation": "I see a branch of an almond tree",
+      "ref": "Jer 1:11"
+    },
+    {
+      "id": "q2",
+      "prompt": "Which way was the boiling pot tilting?",
+      "choices": [
+        "From the south",
+        "From the north",
+        "From the sea",
+        "From the east"
+      ],
+      "answer": 1,
+      "explanation": "and it is tilting toward us from the north.",
+      "ref": "Jer 1:13"
+    },
+    {
+      "id": "q3",
+      "prompt": "God says he has made Jeremiah like what?",
+      "choices": [
+        "A tall cedar of Lebanon",
+        "A sharp sword",
+        "A fortified city, an iron pillar, and bronze walls",
+        "A shepherd with a staff"
+      ],
+      "answer": 2,
+      "explanation": "I have made you like a fortified city, an iron pillar, and bronze walls",
+      "ref": "Jer 1:18"
+    }
+  ],
+  "status": "draft"
+}

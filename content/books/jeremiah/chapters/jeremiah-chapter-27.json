@@ -1,0 +1,42 @@
+{
+  "id": "jeremiah-chapter-27",
+  "book": "jeremiah",
+  "chapter": 27,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What did God tell Jeremiah to make and put on his neck?",
+      "choices": ["A chain", "A rope", "A yoke", "A sackcloth band"],
+      "answer": 2,
+      "explanation": "Make for yourself a yoke out of leather straps and put it on your neck.",
+      "ref": "Jer 27:2"
+    },
+    {
+      "id": "q2",
+      "prompt": "What did Jeremiah tell Zedekiah to do?",
+      "choices": [
+        "Rebel against Babylon",
+        "Make a treaty with Egypt",
+        "Flee the city",
+        "Serve the king of Babylon and live"
+      ],
+      "answer": 3,
+      "explanation": "serve him and his people, and live!",
+      "ref": "Jer 27:12"
+    },
+    {
+      "id": "q3",
+      "prompt": "What did God say would happen to the temple articles left in Jerusalem?",
+      "choices": [
+        "They would be carried to Babylon",
+        "They would be hidden",
+        "They would be melted down",
+        "They would be sent to Egypt"
+      ],
+      "answer": 0,
+      "explanation": "They will be carried to Babylon",
+      "ref": "Jer 27:22"
+    }
+  ],
+  "status": "draft"
+}

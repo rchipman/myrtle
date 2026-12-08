@@ -1,0 +1,99 @@
+{
+  "cues": [
+    {
+      "at": "1",
+      "to": "name:jehoiakim"
+    },
+    {
+      "at": "4",
+      "to": "name:baruch"
+    },
+    {
+      "at": "4",
+      "to": "word:scribe"
+    },
+    {
+      "at": "10",
+      "to": "name:gemariah"
+    },
+    {
+      "at": "12",
+      "to": "name:elnathan"
+    },
+    {
+      "at": "22-23",
+      "to": "event:the-scroll-burned"
+    },
+    {
+      "at": "23",
+      "to": "idea:the-burned-scroll"
+    },
+    {
+      "at": "32",
+      "to": "thing",
+      "title": "A second scroll",
+      "text": "The new scroll had the same words and more. Many readers see in this story a picture of how the book of Jeremiah itself came to be written."
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-10",
+      "title": "Baruch reads the scroll",
+      "place": "jerusalem",
+      "cast": ["jeremiah", "baruch", "jehoiakim"],
+      "notes": [
+        {
+          "at": "1",
+          "text": "The fourth year of Jehoiakim was about 605 BC."
+        },
+        {
+          "at": "5",
+          "text": "Restricted may mean Jeremiah was banned from the temple after his sermon there."
+        },
+        {
+          "at": "9",
+          "text": "The ninth month fell in early winter."
+        }
+      ]
+    },
+    {
+      "at": "11-19",
+      "title": "Read to the officials",
+      "place": "jerusalem",
+      "cast": ["baruch", "gemariah", "elnathan"],
+      "notes": [
+        {
+          "at": "16",
+          "text": "The officials are afraid, but they want to protect Baruch and Jeremiah too."
+        }
+      ]
+    },
+    {
+      "at": "20-26",
+      "title": "The king burns the scroll",
+      "place": "jerusalem",
+      "cast": ["jehoiakim", "baruch", "jeremiah"],
+      "notes": [
+        {
+          "at": "23",
+          "text": "A scroll was written in columns. As each was read, the king cut it off and fed it to the fire."
+        },
+        {
+          "at": "24",
+          "text": "When his father Josiah heard a scroll read, he tore his clothes in grief (2 Kings 22:11). Jehoiakim does not."
+        }
+      ]
+    },
+    {
+      "at": "27-32",
+      "title": "The words written again",
+      "cast": ["jeremiah", "baruch"],
+      "notes": [
+        {
+          "at": "30",
+          "text": "Jehoiakim's son Jehoiachin reigned only three months before he was taken to Babylon."
+        }
+      ]
+    }
+  ]
+}

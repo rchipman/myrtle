@@ -1,0 +1,129 @@
+{
+  "id": "the-temple-sermon",
+  "book": "jeremiah",
+  "arc": "warnings",
+  "order": 3,
+  "title": "The temple sermon",
+  "body": [
+    "God sent Jeremiah to stand at the gate of the temple in Jerusalem and speak to everyone coming in to worship. His message was blunt. Do not trust the slogan the temple of the LORD, repeated three times like a charm. The building would not keep them safe while they stole, murdered and followed other gods.",
+    "God asks if his house has become **a den of robbers** in their eyes. Then he points them to Shiloh, where Israel once set up the Tent of Meeting, and tells them to go and see what he did to it. What happened to Shiloh, he warns, will happen to this house too. Jesus later quoted the words den of robbers when he cleared the temple.",
+    "Chapter 26 tells what happened after a sermon like this. Priests, prophets and people seized Jeremiah and shouted that he must die. Some elders recalled the prophet Micah, who had said in King Hezekiah's day that Zion would be plowed like a field, and Hezekiah had not killed him. Another prophet, Uriah, was killed by King Jehoiakim. Ahikam son of Shaphan protected Jeremiah."
+  ],
+  "heads": ["A den of robbers", "On trial for his life"],
+  "verses": ["Jer 7:2-10", "Jer 7:11-14", "Jer 26:8-24"],
+  "deeper": [
+    "Readers disagree about when the sermon in chapter 7 was given. The Cambridge Bible's Streane follows chapter 26 and places it at the start of Jehoiakim's reign. Wellhausen and Marti placed it a little earlier, in the crisis after King Josiah died.",
+    "In chapter 7 God also condemns Topheth in the Valley of Hinnom outside Jerusalem. The name of that valley later became Gehenna, the word Jesus uses for the place of judgment.",
+    "The elders in chapter 26 quote Micah 3:12 word for word, so that one prophet's words help save another."
+  ],
+  "quotes": [
+    {
+      "ref": "Jer 7:4",
+      "translation": "BSB",
+      "text": "Do not trust in deceptive words, saying: ‘This is the temple of the LORD, the temple of the LORD, the temple of the LORD.’",
+      "speech": [
+        {
+          "who": "god",
+          "text": "Do not trust in deceptive words, saying: ‘This is the temple of the LORD, the temple of the LORD, the temple of the LORD.’"
+        }
+      ]
+    },
+    {
+      "ref": "Jer 7:11",
+      "translation": "BSB",
+      "text": "Has this house, which bears My Name, become a den of robbers in your sight? Yes, I too have seen it, declares the LORD.",
+      "speech": [
+        {
+          "who": "god",
+          "text": "Has this house, which bears My Name, become a den of robbers in your sight? Yes, I too have seen it, declares the LORD."
+        }
+      ]
+    },
+    {
+      "ref": "Jer 26:18",
+      "translation": "BSB",
+      "text": "“Micah the Moreshite prophesied in the days of Hezekiah king of Judah and told all the people of Judah that this is what the LORD of Hosts says: ‘Zion will be plowed like a field, Jerusalem will become a heap of rubble, and the temple mount a wooded ridge.’"
+    }
+  ],
+  "whereToRead": ["Jer 7:1-15", "Jer 26:1-24", "Matt 21:12-13"],
+  "claims": [
+    {
+      "text": "God sent Jeremiah to stand in the gate of the house of the LORD.",
+      "certainty": "scripture",
+      "refs": ["Jer 7:2"]
+    },
+    {
+      "text": "Jeremiah warns against trusting the words \"the temple of the LORD.\"",
+      "certainty": "scripture",
+      "refs": ["Jer 7:4"]
+    },
+    {
+      "text": "God asks whether his house has become a den of robbers.",
+      "certainty": "scripture",
+      "refs": ["Jer 7:11"]
+    },
+    {
+      "text": "God warns he will do to this house what he did to Shiloh.",
+      "certainty": "scripture",
+      "refs": ["Jer 7:12-14", "Jer 26:6"]
+    },
+    {
+      "text": "Israel set up the Tent of Meeting at Shiloh.",
+      "certainty": "scripture",
+      "refs": ["Josh 18:1"]
+    },
+    {
+      "text": "Jesus said the temple had been made a den of robbers.",
+      "certainty": "scripture",
+      "refs": ["Matt 21:13"]
+    },
+    {
+      "text": "The priests, prophets and people seized Jeremiah, and the elders cited Micah's prophecy from Hezekiah's day.",
+      "certainty": "scripture",
+      "refs": ["Jer 26:8", "Jer 26:17-19", "Mic 3:12"]
+    },
+    {
+      "text": "King Jehoiakim had the prophet Uriah son of Shemaiah killed.",
+      "certainty": "scripture",
+      "refs": ["Jer 26:20-23"]
+    },
+    {
+      "text": "Ahikam son of Shaphan supported Jeremiah, so he was not put to death.",
+      "certainty": "scripture",
+      "refs": ["Jer 26:24"]
+    },
+    {
+      "text": "When was the sermon of Jeremiah 7 given?",
+      "certainty": "debated",
+      "sources": ["wikipedia-jeremiah-7"],
+      "positions": [
+        {
+          "label": "Early in Jehoiakim's reign",
+          "text": "Streane in the Cambridge Bible dates it to the start of Jehoiakim's reign, following Jeremiah 26:1.",
+          "sources": ["wikipedia-jeremiah-7"]
+        },
+        {
+          "label": "Just before Jehoiakim",
+          "text": "Wellhausen and Marti date it earlier, to the crisis after Josiah's death and before Jehoiakim took the throne.",
+          "sources": ["wikipedia-jeremiah-7"]
+        }
+      ]
+    },
+    {
+      "text": "The Valley of Hinnom later gave its name to Gehenna.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-jeremiah-7"]
+    }
+  ],
+  "tags": {
+    "passages": ["Jer 7:1-15", "Jer 26:1-24"],
+    "people": ["jeremiah", "jehoiakim", "micah-jer-26-18", "hezekiah", "jesus"],
+    "places": ["jerusalem-temple", "jerusalem", "shiloh", "zion"],
+    "themes": ["covenant", "sin", "righteousness"]
+  },
+  "card": {
+    "summary": "Jeremiah stands at the temple gate and warns that the building will not save them. They nearly kill him for it.",
+    "quote": 1
+  },
+  "status": "draft"
+}

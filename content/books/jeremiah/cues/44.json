@@ -1,0 +1,64 @@
+{
+  "cues": [
+    {
+      "at": "1",
+      "to": "name:migdol"
+    },
+    {
+      "at": "1",
+      "to": "name:memphis"
+    },
+    {
+      "at": "1",
+      "to": "name:pathros"
+    },
+    {
+      "at": "1",
+      "to": "event:queen-of-heaven-in-egypt"
+    },
+    {
+      "at": "17",
+      "to": "thing",
+      "title": "The Queen of Heaven",
+      "text": "A goddess worshiped with cakes and drink offerings, also named in 7:18. Many think she was a form of Ishtar or Astarte."
+    },
+    {
+      "at": "30",
+      "to": "name:hophra"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-14",
+      "title": "To the Jews in Egypt",
+      "place": "egypt",
+      "cast": ["jeremiah"],
+      "notes": [
+        {
+          "at": "1",
+          "text": "Migdol, Tahpanhes and Memphis were in northern Egypt. Pathros was the south, Upper Egypt."
+        },
+        {
+          "at": "14",
+          "text": "None will return except a few fugitives. A small hope is still left."
+        }
+      ]
+    },
+    {
+      "at": "15-30",
+      "title": "We will not listen",
+      "place": "pathros",
+      "cast": ["jeremiah", "hophra"],
+      "notes": [
+        {
+          "at": "18",
+          "text": "The people read their history the other way: things went wrong when they stopped serving the goddess, perhaps under Josiah's reforms."
+        },
+        {
+          "at": "30",
+          "text": "Hophra was overthrown by one of his own generals, Amasis, in about 570 BC."
+        }
+      ]
+    }
+  ]
+}

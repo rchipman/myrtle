@@ -1,0 +1,56 @@
+{
+  "cues": [
+    {
+      "at": "1",
+      "to": "idea:the-potters-house"
+    },
+    {
+      "at": "2",
+      "to": "name:potsherd-gate"
+    },
+    {
+      "at": "6",
+      "to": "name:topheth"
+    },
+    {
+      "at": "10-11",
+      "to": "event:the-broken-jar"
+    },
+    {
+      "at": "13",
+      "to": "thing",
+      "title": "Rooftop worship",
+      "text": "Flat roofs were used for living and for prayer. Some burned incense there to the sun, moon and stars."
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-13",
+      "title": "The broken jar",
+      "place": "potsherd-gate",
+      "cast": ["jeremiah"],
+      "notes": [
+        {
+          "at": "1",
+          "text": "A jar already fired cannot be reshaped, unlike wet clay in chapter 18."
+        },
+        {
+          "at": "2",
+          "text": "The Potsherd Gate may be named for the broken pottery thrown out there. It led down to the Valley of Ben-hinnom."
+        }
+      ]
+    },
+    {
+      "at": "14-15",
+      "title": "In the temple court",
+      "place": "jerusalem",
+      "cast": ["jeremiah"],
+      "notes": [
+        {
+          "at": "14",
+          "text": "Jeremiah repeats his message to everyone at the temple, which leads straight to his arrest in the next chapter."
+        }
+      ]
+    }
+  ]
+}

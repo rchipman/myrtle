@@ -1,0 +1,54 @@
+{
+  "id": "seventy-years-quiz",
+  "idea": "seventy-years",
+  "book": "jeremiah",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "In which king's fourth year did the word of chapter 25 come?",
+      "choices": ["Jehoiakim", "Josiah", "Zedekiah", "Hezekiah"],
+      "answer": 0,
+      "explanation": "in the fourth year of Jehoiakim son of Josiah king of Judah",
+      "ref": "Jer 25:1",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "How long would the nations serve the king of Babylon?",
+      "choices": [
+        "Forty years",
+        "Seventy years",
+        "Seven years",
+        "A hundred years"
+      ],
+      "answer": 1,
+      "explanation": "these nations will serve the king of Babylon for seventy years.",
+      "ref": "Jer 25:11",
+      "page": 1
+    },
+    {
+      "id": "q3",
+      "prompt": "What would God do when the seventy years were complete?",
+      "choices": [
+        "Make Babylon his people",
+        "Rebuild Babylon",
+        "Punish the king of Babylon",
+        "Send another flood"
+      ],
+      "answer": 2,
+      "explanation": "I will punish the king of Babylon and that nation",
+      "ref": "Jer 25:12",
+      "page": 1
+    },
+    {
+      "id": "q4",
+      "prompt": "Who understood from the sacred books that the desolation would last seventy years?",
+      "choices": ["Ezra", "Nehemiah", "Ezekiel", "Daniel"],
+      "answer": 3,
+      "explanation": "I, Daniel, understood from the sacred books",
+      "ref": "Dan 9:2",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

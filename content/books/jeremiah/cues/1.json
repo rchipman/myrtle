@@ -1,0 +1,82 @@
+{
+  "cues": [
+    {
+      "at": "1",
+      "to": "name:jeremiah"
+    },
+    {
+      "at": "1",
+      "to": "name:anathoth"
+    },
+    {
+      "at": "2",
+      "to": "name:josiah"
+    },
+    {
+      "at": "4-10",
+      "to": "idea:before-i-formed-you"
+    },
+    {
+      "at": "5",
+      "to": "word:prophet"
+    },
+    {
+      "at": "11-12",
+      "to": "thing",
+      "title": "Almond and watching",
+      "text": "In Hebrew the almond is shaqed and watching is shoqed. The almond tree blossoms early, so God's word to Jeremiah is a pun on watching."
+    },
+    {
+      "at": "13-16",
+      "to": "thing",
+      "title": "A boiling pot",
+      "text": "A pot tipped toward Judah from the north pictures an enemy army about to pour over the land. Later chapters name it as Babylon."
+    },
+    {
+      "at": "18",
+      "to": "event:jeremiah-called"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-3",
+      "title": "The words of Jeremiah",
+      "place": "anathoth",
+      "cast": [
+        "jeremiah",
+        "hilkiah-jer-1-1",
+        "josiah",
+        "jehoiakim",
+        "zedekiah"
+      ],
+      "notes": [
+        {
+          "at": "2",
+          "text": "The thirteenth year of Josiah was about 627 BC. Jeremiah went on speaking for some forty years."
+        }
+      ]
+    },
+    {
+      "at": "4-10",
+      "title": "Before you were born",
+      "cast": ["jeremiah"],
+      "notes": [
+        {
+          "at": "6",
+          "text": "The Hebrew word for child can also mean a young man. Jeremiah means he feels too young and unready to speak."
+        }
+      ]
+    },
+    {
+      "at": "11-19",
+      "title": "Almond branch and boiling pot",
+      "cast": ["jeremiah"],
+      "notes": [
+        {
+          "at": "15",
+          "text": "Kings setting up thrones at the city gates pictures foreign rulers sitting in judgment over Jerusalem."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "id": "in-the-cistern-quiz",
+  "idea": "in-the-cistern",
+  "book": "jeremiah",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What was in the cistern?",
+      "choices": ["Only mud", "Clean water", "Bones", "Grain"],
+      "answer": 0,
+      "explanation": "which had no water but only mud, and Jeremiah sank down into the mud.",
+      "ref": "Jer 38:6",
+      "page": 2
+    },
+    {
+      "id": "q2",
+      "prompt": "Who spoke up for Jeremiah?",
+      "choices": [
+        "Pashhur son of Malchijah",
+        "Ebed-melech the Cushite",
+        "Jucal son of Shelemiah",
+        "Irijah son of Shelemiah"
+      ],
+      "answer": 1,
+      "explanation": "Now Ebed-melech the Cushite, a court official in the royal palace",
+      "ref": "Jer 38:7",
+      "page": 3
+    },
+    {
+      "id": "q3",
+      "prompt": "How many men did the king send with Ebed-melech?",
+      "choices": ["Three", "Ten", "Thirty", "A hundred"],
+      "answer": 2,
+      "explanation": "Take thirty men from here with you",
+      "ref": "Jer 38:10",
+      "page": 3
+    },
+    {
+      "id": "q4",
+      "prompt": "What did Ebed-melech lower to Jeremiah with the ropes?",
+      "choices": [
+        "Bread and water",
+        "A ladder",
+        "A basket",
+        "Old rags and worn-out clothes"
+      ],
+      "answer": 3,
+      "explanation": "From there he took old rags and worn-out clothes and lowered them with ropes",
+      "ref": "Jer 38:11",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

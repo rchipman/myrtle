@@ -1,0 +1,55 @@
+{
+  "kind": "place",
+  "id": "anathoth",
+  "name": "Anathoth",
+  "say": {
+    "respell": "AN-uh-thoth"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "עֲנָתוֹת",
+    "translit": "Anatot"
+  },
+  "aliases": [],
+  "placeholder": "place-israel",
+  "summary": "A town of priests in the land of Benjamin, northeast of Jerusalem. Jeremiah came from there, and he bought his cousin's field there while Jerusalem was under siege.",
+  "claims": [
+    {
+      "text": "Anathoth was one of the towns given to the priests from the land of Benjamin.",
+      "certainty": "scripture",
+      "refs": ["Josh 21:17-18"]
+    },
+    {
+      "text": "Jeremiah son of Hilkiah was one of the priests in Anathoth.",
+      "certainty": "scripture",
+      "refs": ["Jer 1:1"]
+    },
+    {
+      "text": "The people of Anathoth threatened to kill Jeremiah if he kept prophesying.",
+      "certainty": "scripture",
+      "refs": ["Jer 11:21"]
+    },
+    {
+      "text": "Jeremiah bought the field in Anathoth from his cousin Hanamel for seventeen shekels of silver.",
+      "certainty": "scripture",
+      "refs": ["Jer 32:9"]
+    },
+    {
+      "text": "Anathoth is linked with the modern village of Anata, still known for its almonds.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-jeremiah-1"]
+    }
+  ],
+  "tags": {
+    "passages": ["Josh 21:18", "Jer 1:1", "Jer 11:21-23", "Jer 32:6-15"],
+    "people": ["jeremiah", "abiathar"],
+    "places": ["jerusalem"]
+  },
+  "location": {
+    "lat": 31.80752,
+    "lon": 35.25758,
+    "confidence": "uncertain",
+    "sources": ["openbible-geocoding"]
+  },
+  "status": "draft"
+}

@@ -1,0 +1,44 @@
+{
+  "cues": [
+    {
+      "at": "1",
+      "to": "name:jehoiachin"
+    },
+    {
+      "at": "1",
+      "to": "event:the-two-baskets-of-figs"
+    },
+    {
+      "at": "5",
+      "to": "thing",
+      "title": "Good figs",
+      "text": "Those taken away to Babylon with Jehoiachin in about 597 BC might seem the losers. God calls them the good figs he will bring back."
+    },
+    {
+      "at": "7",
+      "to": "idea:new-covenant"
+    },
+    {
+      "at": "8",
+      "to": "name:zedekiah"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-10",
+      "title": "Two baskets of figs",
+      "place": "jerusalem",
+      "cast": ["jeremiah", "jehoiachin", "zedekiah"],
+      "notes": [
+        {
+          "at": "1",
+          "text": "Taking craftsmen and metalsmiths left a land without people who could make weapons."
+        },
+        {
+          "at": "2",
+          "text": "Early figs ripen in early summer and were prized. Spoiled figs were fit only to be thrown out."
+        }
+      ]
+    }
+  ]
+}

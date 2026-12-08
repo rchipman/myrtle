@@ -1,0 +1,103 @@
+{
+  "cues": [
+    {
+      "at": "7",
+      "to": "thing",
+      "title": "A gold cup",
+      "text": "In 25:15 Jeremiah held a cup of wrath for the nations. Babylon was the cup. Revelation 17:4 picks up the picture."
+    },
+    {
+      "at": "11",
+      "to": "name:media"
+    },
+    {
+      "at": "27",
+      "to": "name:ararat"
+    },
+    {
+      "at": "41",
+      "to": "thing",
+      "title": "Sheshach again",
+      "text": "As in 25:26, Sheshach is Babylon in the atbash code."
+    },
+    {
+      "at": "44",
+      "to": "name:bel"
+    },
+    {
+      "at": "59",
+      "to": "name:seraiah-jer-51-59"
+    },
+    {
+      "at": "59-64",
+      "to": "event:scroll-sunk-in-the-euphrates"
+    },
+    {
+      "at": "63",
+      "to": "name:euphrates"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-14",
+      "title": "Flee from Babylon",
+      "place": "babylon",
+      "notes": [
+        {
+          "at": "1",
+          "text": "Leb-kamai hides the name Chaldea by swapping letters."
+        },
+        {
+          "at": "8",
+          "text": "Get her balm: the call to heal is a mocking echo of 8:22 and 46:11."
+        }
+      ]
+    },
+    {
+      "at": "15-19",
+      "title": "The Maker of all things",
+      "notes": [
+        {
+          "at": "15",
+          "text": "These verses repeat 10:12-16 almost word for word."
+        }
+      ]
+    },
+    {
+      "at": "20-58",
+      "title": "God's war club",
+      "place": "babylon",
+      "cast": ["nebuchadnezzar"],
+      "notes": [
+        {
+          "at": "20",
+          "text": "The war club seems to be Babylon itself, used by God and then judged in turn."
+        },
+        {
+          "at": "34",
+          "text": "Jerusalem speaks for herself here, like a person swallowed by a monster."
+        },
+        {
+          "at": "45",
+          "text": "Revelation 18:4 echoes this call: Come out of her, My people."
+        }
+      ]
+    },
+    {
+      "at": "59-64",
+      "title": "A scroll in the river",
+      "place": "babylon",
+      "cast": ["jeremiah", "seraiah-jer-51-59", "zedekiah"],
+      "notes": [
+        {
+          "at": "59",
+          "text": "Seraiah was Baruch's brother, since both are sons of Neriah, son of Mahseiah."
+        },
+        {
+          "at": "64",
+          "text": "Here end the words of Jeremiah. Chapter 52 was added from another source, much like 2 Kings 24 and 25."
+        }
+      ]
+    }
+  ]
+}

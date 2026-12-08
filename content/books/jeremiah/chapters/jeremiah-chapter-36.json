@@ -1,0 +1,47 @@
+{
+  "id": "jeremiah-chapter-36",
+  "book": "jeremiah",
+  "chapter": 36,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Who wrote down Jeremiah's words on the scroll?",
+      "choices": [
+        "Ezra",
+        "Baruch son of Neriah",
+        "Shaphan the scribe",
+        "Jehudi"
+      ],
+      "answer": 1,
+      "explanation": "Baruch wrote on a scroll all the words that the LORD had spoken to Jeremiah.",
+      "ref": "Jer 36:4"
+    },
+    {
+      "id": "q2",
+      "prompt": "What did King Jehoiakim do as the scroll was read?",
+      "choices": [
+        "Tore his clothes",
+        "Put it in the temple",
+        "Cut it and threw it into the fire",
+        "Sent it to Babylon"
+      ],
+      "answer": 2,
+      "explanation": "Jehoiakim would cut them off with a scribe's knife and throw them into the firepot",
+      "ref": "Jer 36:23"
+    },
+    {
+      "id": "q3",
+      "prompt": "What did Jeremiah do after the scroll was burned?",
+      "choices": [
+        "Gave up speaking",
+        "Fled to Egypt",
+        "Burned the king's palace",
+        "Had the words written on another scroll"
+      ],
+      "answer": 3,
+      "explanation": "Then Jeremiah took another scroll and gave it to the scribe Baruch son of Neriah",
+      "ref": "Jer 36:32"
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,71 @@
+{
+  "cues": [
+    {
+      "at": "1-2",
+      "to": "thing",
+      "title": "Bones in the sun",
+      "text": "Graves of kings and priests would be opened and the bones left under the sun, moon and stars they had worshiped."
+    },
+    {
+      "at": "7",
+      "to": "thing",
+      "title": "Birds that know the time",
+      "text": "Storks, doves and swifts fly over Israel each spring and autumn on their migrations."
+    },
+    {
+      "at": "8",
+      "to": "word:scribe"
+    },
+    {
+      "at": "16",
+      "to": "name:dan"
+    },
+    {
+      "at": "18-22",
+      "to": "idea:the-confessions"
+    },
+    {
+      "at": "22",
+      "to": "name:gilead"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-13",
+      "title": "Turning away and not returning",
+      "cast": ["jeremiah"],
+      "notes": [
+        {
+          "at": "6",
+          "text": "A horse charging into battle cannot stop or turn. That is how the people rush on in their own course."
+        },
+        {
+          "at": "11",
+          "text": "These words repeat Jeremiah 6:14 almost word for word."
+        }
+      ]
+    },
+    {
+      "at": "14-17",
+      "title": "Poisoned water",
+      "notes": [
+        {
+          "at": "16",
+          "text": "Dan was the first city in the north an invader would reach."
+        }
+      ]
+    },
+    {
+      "at": "18-22",
+      "title": "No balm in Gilead",
+      "place": "gilead",
+      "cast": ["jeremiah"],
+      "notes": [
+        {
+          "at": "22",
+          "text": "Gilead, east of the Jordan, was known for a healing balm made from tree resin (Genesis 37:25)."
+        }
+      ]
+    }
+  ]
+}

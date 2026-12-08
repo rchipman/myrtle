@@ -1,0 +1,37 @@
+{
+  "id": "jeremiah-chapter-7",
+  "book": "jeremiah",
+  "chapter": 7,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What does God ask if his house has become?",
+      "choices": [
+        "A house of prayer",
+        "A palace",
+        "A den of robbers",
+        "A marketplace"
+      ],
+      "answer": 2,
+      "explanation": "become a den of robbers in your sight?",
+      "ref": "Jer 7:11"
+    },
+    {
+      "id": "q2",
+      "prompt": "Which place does God tell the people to go and see?",
+      "choices": ["Bethel", "Gilgal", "Samaria", "Shiloh"],
+      "answer": 3,
+      "explanation": "But go now to the place in Shiloh",
+      "ref": "Jer 7:12"
+    },
+    {
+      "id": "q3",
+      "prompt": "For whom did the women knead dough to make cakes?",
+      "choices": ["The Queen of Heaven", "The priests", "The king", "The poor"],
+      "answer": 0,
+      "explanation": "to make cakes for the Queen of Heaven",
+      "ref": "Jer 7:18"
+    }
+  ],
+  "status": "draft"
+}

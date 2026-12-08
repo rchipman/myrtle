@@ -1,0 +1,54 @@
+{
+  "id": "flight-to-egypt-quiz",
+  "idea": "flight-to-egypt",
+  "book": "jeremiah",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Where did Jeremiah go to stay with Gedaliah?",
+      "choices": ["Mizpah", "Ramah", "Anathoth", "Bethlehem"],
+      "answer": 0,
+      "explanation": "So Jeremiah went to Gedaliah son of Ahikam at Mizpah",
+      "ref": "Jer 40:6",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "Who struck down Gedaliah?",
+      "choices": [
+        "Johanan son of Kareah",
+        "Ishmael son of Nethaniah",
+        "Nebuzaradan",
+        "Azariah son of Hoshaiah"
+      ],
+      "answer": 1,
+      "explanation": "Then Ishmael son of Nethaniah and the ten men who were with him got up and struck down Gedaliah",
+      "ref": "Jer 41:2",
+      "page": 1
+    },
+    {
+      "id": "q3",
+      "prompt": "How long did the people wait for the word of the LORD?",
+      "choices": ["Three days", "Seven days", "Ten days", "Forty days"],
+      "answer": 2,
+      "explanation": "After ten days the word of the LORD came to Jeremiah",
+      "ref": "Jer 42:7",
+      "page": 2
+    },
+    {
+      "id": "q4",
+      "prompt": "How far into Egypt did they go?",
+      "choices": [
+        "To Memphis",
+        "To the Nile",
+        "To Thebes",
+        "As far as Tahpanhes"
+      ],
+      "answer": 3,
+      "explanation": "and they went as far as Tahpanhes.",
+      "ref": "Jer 43:7",
+      "page": 2
+    }
+  ],
+  "status": "draft"
+}

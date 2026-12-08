@@ -1,0 +1,47 @@
+{
+  "cues": [
+    {
+      "at": "1",
+      "to": "name:philistia"
+    },
+    {
+      "at": "1",
+      "to": "name:gaza"
+    },
+    {
+      "at": "4",
+      "to": "name:caphtor"
+    },
+    {
+      "at": "5",
+      "to": "name:ashkelon"
+    },
+    {
+      "at": "6",
+      "to": "thing",
+      "title": "O sword of the LORD",
+      "text": "The prophet cries out for the sword to rest. The answer comes back: it cannot, because the LORD has sent it."
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-7",
+      "title": "The Philistines",
+      "place": "philistia",
+      "notes": [
+        {
+          "at": "1",
+          "text": "Which Pharaoh struck Gaza, and when, is not known for sure. Neco is one possibility."
+        },
+        {
+          "at": "4",
+          "text": "Caphtor is usually linked with Crete. Amos 9:7 says the Philistines came from there."
+        },
+        {
+          "at": "5",
+          "text": "Ashkelon was taken by Nebuchadnezzar in about 604 BC, according to the Babylonian Chronicle."
+        }
+      ]
+    }
+  ]
+}

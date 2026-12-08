@@ -1,0 +1,37 @@
+{
+  "id": "jeremiah-chapter-46",
+  "book": "jeremiah",
+  "chapter": 46,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Where was Pharaoh Neco's army defeated?",
+      "choices": [
+        "At Megiddo",
+        "At the Nile",
+        "At Jerusalem",
+        "At Carchemish on the Euphrates"
+      ],
+      "answer": 3,
+      "explanation": "which was defeated at Carchemish on the Euphrates River by Nebuchadnezzar king of Babylon",
+      "ref": "Jer 46:2"
+    },
+    {
+      "id": "q2",
+      "prompt": "Egypt rises like which river?",
+      "choices": ["The Nile", "The Jordan", "The Tigris", "The Kidron"],
+      "answer": 0,
+      "explanation": "Egypt rises like the Nile",
+      "ref": "Jer 46:8"
+    },
+    {
+      "id": "q3",
+      "prompt": "Where does God tell Egypt to go for balm?",
+      "choices": ["Lebanon", "Gilead", "Sheba", "Bashan"],
+      "answer": 1,
+      "explanation": "Go up to Gilead for balm, O Virgin Daughter of Egypt!",
+      "ref": "Jer 46:11"
+    }
+  ],
+  "status": "draft"
+}

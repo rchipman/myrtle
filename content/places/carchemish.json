@@ -1,0 +1,45 @@
+{
+  "kind": "place",
+  "id": "carchemish",
+  "name": "Carchemish",
+  "say": {
+    "respell": "KAR-kuh-mish"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "כַּרְכְּמִישׁ",
+    "translit": "Karkemish"
+  },
+  "aliases": [],
+  "placeholder": "place-exile",
+  "summary": "A city and river crossing on the Euphrates, on today's border of Turkey and Syria. There Nebuchadnezzar defeated Pharaoh Neco in about 605 BC.",
+  "claims": [
+    {
+      "text": "Neco marched up to fight at Carchemish by the Euphrates, and Josiah went out to confront him.",
+      "certainty": "scripture",
+      "refs": ["2Chr 35:20"]
+    },
+    {
+      "text": "Pharaoh Neco's army was defeated at Carchemish by Nebuchadnezzar in the fourth year of Jehoiakim.",
+      "certainty": "scripture",
+      "refs": ["Jer 46:2"]
+    },
+    {
+      "text": "At the battle of Carchemish in about 605 BC, the Babylonians under Nebuchadnezzar defeated Egypt and the last of the Assyrian army.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-battle-of-carchemish"]
+    }
+  ],
+  "tags": {
+    "passages": ["2Chr 35:20", "Isa 10:9", "Jer 46:2-12"],
+    "people": ["neco", "nebuchadnezzar", "josiah"],
+    "places": ["babylon", "egypt"]
+  },
+  "location": {
+    "lat": 36.829722,
+    "lon": 38.015,
+    "confidence": "likely",
+    "sources": ["openbible-geocoding"]
+  },
+  "status": "draft"
+}

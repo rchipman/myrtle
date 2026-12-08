@@ -1,0 +1,42 @@
+{
+  "id": "jeremiah-chapter-13",
+  "book": "jeremiah",
+  "chapter": 13,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What did God tell Jeremiah to buy and wear?",
+      "choices": [
+        "A linen loincloth",
+        "A sackcloth robe",
+        "A wooden yoke",
+        "A clay jar"
+      ],
+      "answer": 0,
+      "explanation": "Go and buy yourself a linen loincloth",
+      "ref": "Jer 13:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "Where did Jeremiah hide it?",
+      "choices": [
+        "In the temple",
+        "In a crevice of the rocks at Perath",
+        "Under his house",
+        "In the Jordan River"
+      ],
+      "answer": 1,
+      "explanation": "go at once to Perath and hide it there in a crevice of the rocks.",
+      "ref": "Jer 13:4"
+    },
+    {
+      "id": "q3",
+      "prompt": "Can the leopard change what?",
+      "choices": ["Its roar", "Its den", "Its spots", "Its prey"],
+      "answer": 2,
+      "explanation": "or the leopard his spots?",
+      "ref": "Jer 13:23"
+    }
+  ],
+  "status": "draft"
+}

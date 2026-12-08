@@ -1,0 +1,74 @@
+{
+  "cues": [
+    {
+      "at": "1",
+      "to": "name:babylon"
+    },
+    {
+      "at": "2",
+      "to": "name:bel"
+    },
+    {
+      "at": "2",
+      "to": "thing",
+      "title": "Bel and Marduk",
+      "text": "Marduk was the chief god of Babylon. Bel, meaning lord, was one of his titles."
+    },
+    {
+      "at": "4-5",
+      "to": "thing",
+      "title": "Weeping as they come",
+      "text": "Israel and Judah, split for centuries, come home together, seeking God."
+    },
+    {
+      "at": "23",
+      "to": "thing",
+      "title": "The hammer of the whole earth",
+      "text": "Babylon had smashed nation after nation. Now the hammer itself is broken."
+    },
+    {
+      "at": "34",
+      "to": "word:kinsman-redeemer"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-10",
+      "title": "Babylon is captured",
+      "place": "babylon",
+      "notes": [
+        {
+          "at": "3",
+          "text": "The nation from the north is not named here. In 51:11 it is the Medes."
+        },
+        {
+          "at": "8",
+          "text": "He-goats walk at the front of a flock. The exiles should be the first to leave."
+        }
+      ]
+    },
+    {
+      "at": "11-20",
+      "title": "A scattered flock",
+      "place": "babylon",
+      "cast": ["nebuchadnezzar"],
+      "notes": [
+        {
+          "at": "17",
+          "text": "Assyria took the northern kingdom in about 722 BC. Babylon took Judah more than a hundred years later."
+        }
+      ]
+    },
+    {
+      "at": "21-46",
+      "title": "The hammer broken",
+      "place": "babylon",
+      "notes": [
+        {
+          "at": "21",
+          "text": "Merathaim and Pekod are word plays. Merathaim can mean double rebellion; Pekod can mean punishment."
+        }
+      ]
+    }
+  ]
+}

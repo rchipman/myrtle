@@ -1,0 +1,78 @@
+{
+  "cues": [
+    {
+      "at": "9",
+      "to": "name:ephraim"
+    },
+    {
+      "at": "15",
+      "to": "idea:rachel-weeping"
+    },
+    {
+      "at": "15",
+      "to": "name:rachel"
+    },
+    {
+      "at": "29",
+      "to": "thing",
+      "title": "Sour grapes",
+      "text": "A saying that children pay for their parents' sins. Ezekiel 18 takes up the same proverb."
+    },
+    {
+      "at": "31-34",
+      "to": "idea:new-covenant"
+    },
+    {
+      "at": "38",
+      "to": "thing",
+      "title": "From tower to gate",
+      "text": "The tower of Hananel and the Corner Gate marked the north side of Jerusalem's wall. The rebuilt city would reach even the valley of burials."
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-14",
+      "title": "Everlasting love",
+      "cast": ["jacob"],
+      "notes": [
+        {
+          "at": "4",
+          "text": "Tambourines and dancing are how Miriam and the women celebrated at the Red Sea (Exodus 15:20)."
+        },
+        {
+          "at": "9",
+          "text": "Ephraim, the largest northern tribe, stands for the whole northern kingdom, taken by Assyria over a hundred years before."
+        }
+      ]
+    },
+    {
+      "at": "15-22",
+      "title": "Rachel weeping",
+      "cast": ["rachel", "ephraim"],
+      "notes": [
+        {
+          "at": "15",
+          "text": "Ramah was a town a few miles north of Jerusalem. Jeremiah 40:1 says the exiles were gathered there in chains."
+        },
+        {
+          "at": "22",
+          "text": "A woman will shelter a man is one of the hardest lines in Jeremiah. Readers have offered many guesses about its meaning."
+        }
+      ]
+    },
+    {
+      "at": "23-40",
+      "title": "A new covenant",
+      "notes": [
+        {
+          "at": "26",
+          "text": "Jeremiah wakes as if from a dream. The words of hope came to him like a pleasant sleep."
+        },
+        {
+          "at": "33",
+          "text": "The Letter to the Hebrews quotes these verses in full (Hebrews 8:8-12), the longest Old Testament quotation in the New Testament."
+        }
+      ]
+    }
+  ]
+}

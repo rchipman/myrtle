@@ -6,19 +6,55 @@
   "bigIdea": "A reluctant prophet warns Jerusalem of its fall, weeps when it comes, and holds out a new covenant beyond it.",
   "context": {
     "author": {
-      "text": "The book gives “the words of Jeremiah son of Hilkiah”; most scholars think his followers, perhaps including his scribe Baruch, edited and added to it.",
-      "certainty": "consensus",
-      "sources": ["wikipedia-book-of-jeremiah"]
+      "text": "The book gives “the words of Jeremiah son of Hilkiah,” and it says his scribe Baruch wrote down his words. How much of it comes from Jeremiah himself is debated.",
+      "certainty": "debated",
+      "sources": [
+        "wikipedia-book-of-jeremiah",
+        "mcconville-jeremiah-prophet-and-book",
+        "talmud-bava-batra-14b-15a"
+      ],
+      "positions": [
+        {
+          "label": "Jewish tradition",
+          "text": "The Talmud says Jeremiah wrote his own book, as well as Kings and Lamentations.",
+          "sources": ["talmud-bava-batra-14b-15a"]
+        },
+        {
+          "label": "Layers of sources",
+          "text": "Duhm held that only the poems were Jeremiah's own, and Mowinckel divided the book into poems, stories about the prophet and prose sermons.",
+          "sources": ["mcconville-jeremiah-prophet-and-book"]
+        },
+        {
+          "label": "Edited in the exile",
+          "text": "Hyatt, Thiel and Nicholson saw the prose as shaped by later editors during the exile. On this view, followers, perhaps including Baruch, edited and added to the book.",
+          "sources": [
+            "mcconville-jeremiah-prophet-and-book",
+            "wikipedia-book-of-jeremiah"
+          ]
+        },
+        {
+          "label": "Mostly from Jeremiah",
+          "text": "Bright credited Jeremiah with most or all of the material, and McConville argues the book may come quite genuinely from him.",
+          "sources": ["mcconville-jeremiah-prophet-and-book"]
+        }
+      ]
     },
     "setting": {
-      "text": "Jeremiah prophesied in Jerusalem in the last decades before it fell to Babylon in 587 BC.",
+      "text": "The book dates Jeremiah's call to the thirteenth year of King Josiah, about 627 BC. He prophesied in Jerusalem through the reigns of the last kings of Judah, saw the city fall to Babylon in about 587 or 586 BC, and was taken to Egypt after the murder of Gedaliah.",
       "certainty": "consensus",
-      "sources": ["wikipedia-book-of-jeremiah"]
+      "sources": [
+        "wikipedia-book-of-jeremiah",
+        "wikipedia-siege-of-jerusalem-587-bc"
+      ]
     },
     "date": {
-      "text": "The book survives in two versions, a longer Hebrew one and a shorter Greek one, edited over a long period.",
+      "text": "The book survives in two forms. The Greek is shorter than the standard Hebrew text, by about an eighth by one count and a fifth by another, and both forms were found among the Dead Sea Scrolls. It was edited over a long period, from the exile into later centuries.",
       "certainty": "consensus",
-      "sources": ["wikipedia-book-of-jeremiah"]
+      "sources": [
+        "wikipedia-book-of-jeremiah",
+        "tov-jeremiah-work-in-progress",
+        "terblanche-jeremiah-50-51"
+      ]
     }
   },
   "storyPlace": "divided-kingdom",
@@ -48,14 +84,34 @@
       "id": "the-nations",
       "title": "To the nations",
       "range": "Jer 46-52",
-      "era": "exile"
+      "era": "exile",
+      "summary": "Words against Egypt, Babylon and the other nations, and the fall of Jerusalem told again."
     }
   ],
   "tags": {
     "passages": ["Jer 1-52"],
-    "people": [],
-    "places": ["jerusalem"],
-    "themes": ["covenant", "hope"]
+    "people": [
+      "jeremiah",
+      "baruch",
+      "josiah",
+      "jehoiakim",
+      "zedekiah",
+      "nebuchadnezzar",
+      "gedaliah",
+      "ebed-melech",
+      "hananiah-jer-28-1",
+      "johanan"
+    ],
+    "places": [
+      "jerusalem",
+      "anathoth",
+      "babylon",
+      "egypt",
+      "tahpanhes",
+      "mizpah",
+      "ramah"
+    ],
+    "themes": ["covenant", "hope", "nations", "sin"]
   },
   "status": "draft"
 }

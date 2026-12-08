@@ -1,0 +1,54 @@
+{
+  "id": "the-burned-scroll-quiz",
+  "idea": "the-burned-scroll",
+  "book": "jeremiah",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Who wrote the scroll at Jeremiah's dictation?",
+      "choices": ["Baruch", "Seraiah", "Shaphan", "Gemariah"],
+      "answer": 0,
+      "explanation": "at the dictation of Jeremiah, Baruch wrote on a scroll",
+      "ref": "Jer 36:4",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "Where was the king sitting when the scroll was read?",
+      "choices": [
+        "On his throne at the gate",
+        "In his winter quarters by a fire",
+        "In the temple court",
+        "On the palace roof"
+      ],
+      "answer": 1,
+      "explanation": "the king was sitting in his winter quarters with a fire burning before him.",
+      "ref": "Jer 36:22",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "What did Jehoiakim use to cut off the columns?",
+      "choices": ["A sword", "A sickle", "A scribe's knife", "His bare hands"],
+      "answer": 2,
+      "explanation": "Jehoiakim would cut them off with a scribe's knife and throw them into the firepot",
+      "ref": "Jer 36:23",
+      "page": 2
+    },
+    {
+      "id": "q4",
+      "prompt": "What happened when the scroll was written again?",
+      "choices": [
+        "It was buried",
+        "It was sent to Egypt",
+        "It was lost",
+        "Many similar words were added"
+      ],
+      "answer": 3,
+      "explanation": "And many similar words were added to them.",
+      "ref": "Jer 36:32",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

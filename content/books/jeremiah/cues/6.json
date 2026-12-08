@@ -1,0 +1,69 @@
+{
+  "cues": [
+    {
+      "at": "1",
+      "to": "word:rams-horn"
+    },
+    {
+      "at": "6",
+      "to": "thing",
+      "title": "A siege ramp",
+      "text": "Attackers piled earth and stones against a city wall to roll battering rams up to it. The remains of such a ramp can still be seen at Lachish."
+    },
+    {
+      "at": "14",
+      "to": "thing",
+      "title": "Peace, peace",
+      "text": "The false prophets promised calm while danger grew. The same words come again in Jeremiah 8:11."
+    },
+    {
+      "at": "20",
+      "to": "word:sacrifice"
+    },
+    {
+      "at": "26",
+      "to": "word:sackcloth"
+    },
+    {
+      "at": "27-30",
+      "to": "thing",
+      "title": "Refining silver",
+      "text": "Silver ore was melted with lead and blasted with air so the lead carried off the dross. Here the fire burns, but no pure silver comes out."
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-8",
+      "title": "Flee from Jerusalem",
+      "place": "tekoa",
+      "cast": ["jeremiah"],
+      "notes": [
+        {
+          "at": "1",
+          "text": "Tekoa was a town south of Bethlehem, the home of the prophet Amos. A signal fire there would warn the hill country."
+        }
+      ]
+    },
+    {
+      "at": "9-21",
+      "title": "The ancient paths",
+      "place": "jerusalem",
+      "notes": [
+        {
+          "at": "16",
+          "text": "Rest for your souls are words Jesus echoes in Matthew 11:29."
+        }
+      ]
+    },
+    {
+      "at": "22-30",
+      "title": "From the land of the north",
+      "notes": [
+        {
+          "at": "23",
+          "text": "Daughter of Zion is a tender name for Jerusalem and its people."
+        }
+      ]
+    }
+  ]
+}

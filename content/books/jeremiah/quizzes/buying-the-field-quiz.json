@@ -1,0 +1,54 @@
+{
+  "id": "buying-the-field-quiz",
+  "idea": "buying-the-field",
+  "book": "jeremiah",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "From whom did Jeremiah buy the field?",
+      "choices": ["His cousin Hanamel", "King Zedekiah", "Baruch", "Gedaliah"],
+      "answer": 0,
+      "explanation": "So I bought the field in Anathoth from my cousin Hanamel",
+      "ref": "Jer 32:9",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "How much did Jeremiah pay?",
+      "choices": [
+        "Thirty pieces of silver",
+        "Seventeen shekels of silver",
+        "Four hundred shekels",
+        "A talent of gold"
+      ],
+      "answer": 1,
+      "explanation": "and I weighed out seventeen shekels of silver.",
+      "ref": "Jer 32:9",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "To whom did Jeremiah give the deed?",
+      "choices": ["Hanamel", "The king", "Baruch son of Neriah", "The priests"],
+      "answer": 2,
+      "explanation": "and I gave this deed to Baruch son of Neriah",
+      "ref": "Jer 32:12",
+      "page": 2
+    },
+    {
+      "id": "q4",
+      "prompt": "Where were the deeds to be kept?",
+      "choices": [
+        "In the temple",
+        "Under a stone",
+        "In the palace",
+        "In a clay jar"
+      ],
+      "answer": 3,
+      "explanation": "put them in a clay jar to preserve them for a long time.",
+      "ref": "Jer 32:14",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

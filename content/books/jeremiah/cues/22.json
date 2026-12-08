@@ -1,0 +1,83 @@
+{
+  "cues": [
+    {
+      "at": "3",
+      "to": "thing",
+      "title": "Foreigner, fatherless, widow",
+      "text": "These three had no family land or protector. The law of Moses names them again and again as people the king must defend."
+    },
+    {
+      "at": "11",
+      "to": "name:jehoahaz-2kgs-23-30"
+    },
+    {
+      "at": "13-17",
+      "to": "thing",
+      "title": "A palace built on unpaid work",
+      "text": "The king forces his own people to build without wages. God compares him to his father Josiah, who did justice."
+    },
+    {
+      "at": "18",
+      "to": "name:jehoiakim"
+    },
+    {
+      "at": "24",
+      "to": "name:jehoiachin"
+    },
+    {
+      "at": "26",
+      "to": "name:nehushta"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-9",
+      "title": "At the palace",
+      "place": "jerusalem",
+      "cast": ["jeremiah"],
+      "notes": [
+        {
+          "at": "6",
+          "text": "Gilead and Lebanon were famous for their forests. The palace was built of so much cedar it was nicknamed a forest (1 Kings 7:2)."
+        }
+      ]
+    },
+    {
+      "at": "10-12",
+      "title": "Shallum",
+      "cast": ["jehoahaz-2kgs-23-30"],
+      "notes": [
+        {
+          "at": "11",
+          "text": "Shallum is another name for King Jehoahaz, son of Josiah. Pharaoh Neco took him to Egypt after only three months (2 Kings 23:31-34)."
+        }
+      ]
+    },
+    {
+      "at": "13-23",
+      "title": "Woe to the palace builder",
+      "cast": ["jehoiakim", "josiah"],
+      "notes": [
+        {
+          "at": "19",
+          "text": "Second Kings 24:6 says only that Jehoiakim rested with his fathers. How he died and was buried is not told."
+        }
+      ]
+    },
+    {
+      "at": "24-30",
+      "title": "Coniah",
+      "cast": ["jehoiachin", "nehushta"],
+      "notes": [
+        {
+          "at": "24",
+          "text": "Coniah is a short form of Jeconiah, also called Jehoiachin. A signet ring was a king's seal, worn always and kept safe."
+        },
+        {
+          "at": "30",
+          "text": "Enroll this man as childless means none of his sons would rule. First Chronicles 3:17 still lists his children."
+        }
+      ]
+    }
+  ]
+}

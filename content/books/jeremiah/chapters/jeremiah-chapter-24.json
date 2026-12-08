@@ -1,0 +1,42 @@
+{
+  "id": "jeremiah-chapter-24",
+  "book": "jeremiah",
+  "chapter": 24,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What did the LORD show Jeremiah in front of the temple?",
+      "choices": [
+        "Two clay jars",
+        "Two baskets of figs",
+        "Two scrolls",
+        "Two olive trees"
+      ],
+      "answer": 1,
+      "explanation": "the LORD showed me two baskets of figs",
+      "ref": "Jer 24:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "Whom does God compare to the good figs?",
+      "choices": [
+        "The priests",
+        "The king's officials",
+        "The exiles from Judah",
+        "The people in Egypt"
+      ],
+      "answer": 2,
+      "explanation": "so I regard as good the exiles from Judah",
+      "ref": "Jer 24:5"
+    },
+    {
+      "id": "q3",
+      "prompt": "Which king is compared to the bad figs?",
+      "choices": ["Jehoiachin", "Nebuchadnezzar", "Pharaoh", "Zedekiah"],
+      "answer": 3,
+      "explanation": "so will I deal with Zedekiah king of Judah",
+      "ref": "Jer 24:8"
+    }
+  ],
+  "status": "draft"
+}

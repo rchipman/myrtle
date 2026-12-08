@@ -1,0 +1,106 @@
+{
+  "cues": [
+    {
+      "at": "1",
+      "to": "name:zedekiah"
+    },
+    {
+      "at": "1",
+      "to": "name:hamutal"
+    },
+    {
+      "at": "1",
+      "to": "name:libnah"
+    },
+    {
+      "at": "4-11",
+      "to": "event:zedekiah-captured"
+    },
+    {
+      "at": "12-13",
+      "to": "thing",
+      "title": "The temple burned",
+      "text": "Jewish tradition mourns the burning of both temples on Tisha B'Av, the ninth of the month of Av."
+    },
+    {
+      "at": "12",
+      "to": "name:nebuzaradan"
+    },
+    {
+      "at": "28-30",
+      "to": "thing",
+      "title": "Counting the exiles",
+      "text": "The total of 4,600 is much smaller than the numbers in 2 Kings 24:14-16. It may count only men, or only certain groups."
+    },
+    {
+      "at": "31",
+      "to": "name:evil-merodach"
+    },
+    {
+      "at": "31-34",
+      "to": "event:jehoiachin-released"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-11",
+      "title": "Zedekiah's end",
+      "place": "jerusalem",
+      "cast": ["zedekiah", "nebuchadnezzar"],
+      "notes": [
+        {
+          "at": "1",
+          "text": "This chapter closely follows 2 Kings 24:18 to 25:30."
+        },
+        {
+          "at": "7",
+          "text": "The gate between the two walls was in the south of the city, near the king's garden."
+        }
+      ]
+    },
+    {
+      "at": "12-23",
+      "title": "The temple destroyed",
+      "place": "jerusalem",
+      "cast": ["nebuzaradan"],
+      "notes": [
+        {
+          "at": "12",
+          "text": "The nineteenth year of Nebuchadnezzar was about 586 BC."
+        },
+        {
+          "at": "21",
+          "text": "Eighteen cubits is about 27 feet. The bronze was taken away as scrap metal."
+        }
+      ]
+    },
+    {
+      "at": "24-30",
+      "title": "Taken to Riblah and to exile",
+      "place": "riblah",
+      "cast": ["nebuzaradan", "seraiah", "zephaniah"],
+      "notes": [
+        {
+          "at": "24",
+          "text": "Seraiah the chief priest was an ancestor of Ezra the scribe (Ezra 7:1)."
+        }
+      ]
+    },
+    {
+      "at": "31-34",
+      "title": "Jehoiachin released",
+      "place": "babylon",
+      "cast": ["jehoiachin", "evil-merodach"],
+      "notes": [
+        {
+          "at": "31",
+          "text": "Evil-merodach is the Hebrew form of Amel-Marduk, who ruled Babylon for about two years."
+        },
+        {
+          "at": "34",
+          "text": "The book ends with a small light: a king of David's line is alive and eats at the king's table."
+        }
+      ]
+    }
+  ]
+}

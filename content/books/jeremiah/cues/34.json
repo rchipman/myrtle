@@ -1,0 +1,66 @@
+{
+  "cues": [
+    {
+      "at": "2",
+      "to": "name:zedekiah"
+    },
+    {
+      "at": "7",
+      "to": "event:lachish-and-azekah-hold-out"
+    },
+    {
+      "at": "7",
+      "to": "name:lachish"
+    },
+    {
+      "at": "7",
+      "to": "name:azekah"
+    },
+    {
+      "at": "8-11",
+      "to": "thing",
+      "title": "Freedom, then taken back",
+      "text": "The law said a Hebrew servant must go free after six years (Exodus 21:2). Under siege, Jerusalem's owners freed them, then took them back once the danger seemed to pass."
+    },
+    {
+      "at": "14",
+      "to": "word:year-of-release"
+    },
+    {
+      "at": "18",
+      "to": "thing",
+      "title": "Between the pieces",
+      "text": "An old way to make a covenant was to cut an animal in two and walk between the halves, as if to say: may this happen to me if I break my word. Compare Genesis 15."
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-7",
+      "title": "Word to Zedekiah",
+      "place": "jerusalem",
+      "cast": ["jeremiah", "zedekiah", "nebuchadnezzar"],
+      "notes": [
+        {
+          "at": "5",
+          "text": "Burning spices for a dead king was a royal honor. Second Chronicles 16:14 describes it for King Asa."
+        }
+      ]
+    },
+    {
+      "at": "8-22",
+      "title": "Freedom proclaimed and taken back",
+      "place": "jerusalem",
+      "cast": ["zedekiah"],
+      "notes": [
+        {
+          "at": "17",
+          "text": "God turns their word against them: they would not grant freedom, so he will grant them freedom to fall by the sword."
+        },
+        {
+          "at": "21",
+          "text": "The Babylonian army had pulled back for a while. Chapter 37 says why."
+        }
+      ]
+    }
+  ]
+}

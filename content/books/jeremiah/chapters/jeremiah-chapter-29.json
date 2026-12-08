@@ -1,0 +1,42 @@
+{
+  "id": "jeremiah-chapter-29",
+  "book": "jeremiah",
+  "chapter": 29,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What did Jeremiah tell the exiles to build in Babylon?",
+      "choices": ["Houses", "Altars", "Walls", "Ships"],
+      "answer": 0,
+      "explanation": "Build houses and settle down.",
+      "ref": "Jer 29:5"
+    },
+    {
+      "id": "q2",
+      "prompt": "Whose prosperity were the exiles told to seek?",
+      "choices": [
+        "Their own family only",
+        "The city where God sent them",
+        "Jerusalem only",
+        "The king of Egypt"
+      ],
+      "answer": 1,
+      "explanation": "Seek the prosperity of the city to which I have sent you as exiles.",
+      "ref": "Jer 29:7"
+    },
+    {
+      "id": "q3",
+      "prompt": "When will the people find God, according to 29:13?",
+      "choices": [
+        "When they return to Jerusalem",
+        "When the temple is rebuilt",
+        "When they search for him with all their heart",
+        "When they offer seventy sacrifices"
+      ],
+      "answer": 2,
+      "explanation": "when you search for Me with all your heart",
+      "ref": "Jer 29:13"
+    }
+  ],
+  "status": "draft"
+}

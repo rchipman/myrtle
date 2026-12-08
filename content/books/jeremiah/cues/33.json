@@ -1,0 +1,59 @@
+{
+  "cues": [
+    {
+      "at": "3",
+      "to": "thing",
+      "title": "Call to Me",
+      "text": "A favorite verse for prayer. In context it comes to a prophet locked up in a city about to fall."
+    },
+    {
+      "at": "11",
+      "to": "thing",
+      "title": "The voices of bride and bridegroom",
+      "text": "In 7:34, 16:9 and 25:10 God said these happy sounds would end. Here he promises them back."
+    },
+    {
+      "at": "15",
+      "to": "thing",
+      "title": "The Branch again",
+      "text": "This repeats 23:5-6. This time the name The LORD Our Righteousness is given to the city."
+    },
+    {
+      "at": "17",
+      "to": "name:david"
+    },
+    {
+      "at": "18",
+      "to": "word:levite"
+    },
+    {
+      "at": "26",
+      "to": "name:abraham"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-13",
+      "title": "Health and healing",
+      "place": "jerusalem",
+      "cast": ["jeremiah"],
+      "notes": [
+        {
+          "at": "4",
+          "text": "Houses were torn down so their stones could shore up the walls during the siege."
+        }
+      ]
+    },
+    {
+      "at": "14-26",
+      "title": "David and the Levites",
+      "cast": ["david"],
+      "notes": [
+        {
+          "at": "14",
+          "text": "The Greek translation of Jeremiah does not have verses 14 to 26. They are found only in the Hebrew text."
+        }
+      ]
+    }
+  ]
+}

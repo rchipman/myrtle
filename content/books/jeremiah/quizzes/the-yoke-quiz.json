@@ -1,0 +1,49 @@
+{
+  "id": "the-yoke-quiz",
+  "idea": "the-yoke",
+  "book": "jeremiah",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What did God tell Jeremiah to make and wear?",
+      "choices": ["A yoke", "A linen belt", "A crown", "Sackcloth"],
+      "answer": 0,
+      "explanation": "Make for yourself a yoke out of leather straps and put it on your neck.",
+      "ref": "Jer 27:2",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "Where was the prophet Hananiah from?",
+      "choices": ["Anathoth", "Gibeon", "Bethel", "Tekoa"],
+      "answer": 1,
+      "explanation": "the prophet Hananiah son of Azzur, who was from Gibeon",
+      "ref": "Jer 28:1",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "Within how long did Hananiah say the temple articles would return?",
+      "choices": ["Seventy years", "Seven days", "Two years", "Forty years"],
+      "answer": 2,
+      "explanation": "Within two years I will restore to this place all the articles of the house of the LORD",
+      "ref": "Jer 28:3",
+      "page": 2
+    },
+    {
+      "id": "q4",
+      "prompt": "What would replace the yoke of wood?",
+      "choices": [
+        "A yoke of gold",
+        "A yoke of bronze",
+        "No yoke at all",
+        "A yoke of iron"
+      ],
+      "answer": 3,
+      "explanation": "but in its place you have fashioned a yoke of iron.",
+      "ref": "Jer 28:13",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,78 @@
+{
+  "cues": [
+    {
+      "at": "2",
+      "to": "event:battle-of-carchemish"
+    },
+    {
+      "at": "2",
+      "to": "name:neco"
+    },
+    {
+      "at": "2",
+      "to": "name:carchemish"
+    },
+    {
+      "at": "2",
+      "to": "idea:babylon-will-fall"
+    },
+    {
+      "at": "9",
+      "to": "name:put"
+    },
+    {
+      "at": "11",
+      "to": "name:gilead"
+    },
+    {
+      "at": "18",
+      "to": "name:tabor"
+    },
+    {
+      "at": "18",
+      "to": "name:carmel"
+    },
+    {
+      "at": "25",
+      "to": "name:thebes"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-12",
+      "title": "Egypt at Carchemish",
+      "place": "carchemish",
+      "cast": ["neco", "nebuchadnezzar"],
+      "notes": [
+        {
+          "at": "1",
+          "text": "Chapters 46 to 51 are messages about the nations around Judah. In the Greek version they come in the middle of the book, after 25:13."
+        },
+        {
+          "at": "2",
+          "text": "The Babylonian Chronicle also tells of this battle, in about 605 BC, when Nebuchadnezzar was still crown prince."
+        },
+        {
+          "at": "9",
+          "text": "Egypt's army used hired soldiers from Cush, Put and Lydia."
+        }
+      ]
+    },
+    {
+      "at": "13-28",
+      "title": "Babylon comes to Egypt",
+      "place": "egypt",
+      "cast": ["nebuchadnezzar"],
+      "notes": [
+        {
+          "at": "18",
+          "text": "Tabor and Carmel stand out over the land around them, as Nebuchadnezzar would over the nations."
+        },
+        {
+          "at": "27",
+          "text": "These verses repeat 30:10-11 almost word for word."
+        }
+      ]
+    }
+  ]
+}

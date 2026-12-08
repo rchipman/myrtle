@@ -1,0 +1,63 @@
+{
+  "cues": [
+    {
+      "at": "3",
+      "to": "name:baruch"
+    },
+    {
+      "at": "5-7",
+      "to": "event:flight-to-egypt"
+    },
+    {
+      "at": "5",
+      "to": "idea:flight-to-egypt"
+    },
+    {
+      "at": "7",
+      "to": "name:tahpanhes"
+    },
+    {
+      "at": "8-13",
+      "to": "event:stones-at-tahpanhes"
+    },
+    {
+      "at": "13",
+      "to": "thing",
+      "title": "The temple of the sun",
+      "text": "Probably the great sun temple at the city the Greeks called Heliopolis, near modern Cairo. Its sacred pillars were obelisks."
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-7",
+      "title": "Taken to Egypt",
+      "cast": ["johanan", "jeremiah", "baruch"],
+      "notes": [
+        {
+          "at": "3",
+          "text": "The leaders blame Baruch, not God, for the message they do not want."
+        },
+        {
+          "at": "7",
+          "text": "Tahpanhes was a border fortress city on the eastern edge of the Nile Delta."
+        }
+      ]
+    },
+    {
+      "at": "8-13",
+      "title": "Stones at Pharaoh's palace",
+      "place": "tahpanhes",
+      "cast": ["jeremiah", "nebuchadnezzar"],
+      "notes": [
+        {
+          "at": "9",
+          "text": "Jeremiah acts out one more sign: Nebuchadnezzar's throne will stand on these very stones."
+        },
+        {
+          "at": "12",
+          "text": "A Babylonian text says Nebuchadnezzar fought against Egypt in about 568 BC, but how far he went into Egypt is not known."
+        }
+      ]
+    }
+  ]
+}

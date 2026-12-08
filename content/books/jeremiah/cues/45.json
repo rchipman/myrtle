@@ -1,0 +1,35 @@
+{
+  "cues": [
+    {
+      "at": "1",
+      "to": "name:baruch"
+    },
+    {
+      "at": "1",
+      "to": "name:jehoiakim"
+    },
+    {
+      "at": "5",
+      "to": "thing",
+      "title": "Do you seek great things?",
+      "text": "Baruch came from a family of royal officials. His brother Seraiah later served King Zedekiah (51:59)."
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-5",
+      "title": "A word for Baruch",
+      "cast": ["jeremiah", "baruch"],
+      "notes": [
+        {
+          "at": "1",
+          "text": "This message goes back to the year of the first scroll, about 605 BC, though it is placed here near the end of the story."
+        },
+        {
+          "at": "5",
+          "text": "God makes the same promise he made to Ebed-melech in 39:18: your life as a spoil of war."
+        }
+      ]
+    }
+  ]
+}

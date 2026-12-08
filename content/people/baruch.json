@@ -1,0 +1,61 @@
+{
+  "kind": "person",
+  "id": "baruch",
+  "name": "Baruch",
+  "say": {
+    "respell": "BAIR-ook"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "בָּרוּךְ",
+    "translit": "Barukh"
+  },
+  "aliases": [],
+  "placeholder": "man",
+  "summary": "Son of Neriah and Jeremiah's scribe. He wrote down the prophet's words, read them in the temple, wrote them again after the king burned them, and went with him to Egypt.",
+  "claims": [
+    {
+      "text": "Baruch wrote on a scroll all the words the LORD had spoken to Jeremiah, at Jeremiah's dictation.",
+      "certainty": "scripture",
+      "refs": ["Jer 36:4"]
+    },
+    {
+      "text": "Baruch read the scroll in the house of the LORD from the chamber of Gemariah.",
+      "certainty": "scripture",
+      "refs": ["Jer 36:10"]
+    },
+    {
+      "text": "Jeremiah gave the deed for the field at Anathoth to Baruch son of Neriah.",
+      "certainty": "scripture",
+      "refs": ["Jer 32:12"]
+    },
+    {
+      "text": "Baruch was taken to Egypt with Jeremiah.",
+      "certainty": "scripture",
+      "refs": ["Jer 43:6"]
+    },
+    {
+      "text": "A clay seal impression naming Berechyahu son of Neriyahu the scribe appeared on the antiquities market in 1975; its authenticity has been disputed.",
+      "certainty": "debated",
+      "sources": ["wikipedia-baruch-ben-neriah"],
+      "positions": [
+        {
+          "label": "Possibly his",
+          "text": "Hershel Shanks and others wondered whether a fingerprint on a second impression might be Baruch's own.",
+          "sources": ["wikipedia-baruch-ben-neriah"]
+        },
+        {
+          "label": "Probably forged",
+          "text": "Karel van der Toorn and many others consider the impressions forgeries.",
+          "sources": ["wikipedia-baruch-ben-neriah"]
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "passages": ["Jer 32:12-16", "Jer 36:1-32", "Jer 43:3-7", "Jer 45:1-5"],
+    "people": ["jeremiah", "jehoiakim"],
+    "places": ["jerusalem-temple", "egypt"]
+  },
+  "status": "draft"
+}

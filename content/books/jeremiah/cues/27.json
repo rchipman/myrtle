@@ -1,0 +1,72 @@
+{
+  "cues": [
+    {
+      "at": "2",
+      "to": "thing",
+      "title": "A yoke on the neck",
+      "text": "A yoke was a wooden bar tied over an ox's neck so it could pull a plow. Jeremiah wears one as a living sign: serve Babylon."
+    },
+    {
+      "at": "3",
+      "to": "name:edom"
+    },
+    {
+      "at": "3",
+      "to": "name:moab"
+    },
+    {
+      "at": "3",
+      "to": "name:ammon"
+    },
+    {
+      "at": "3",
+      "to": "name:tyre"
+    },
+    {
+      "at": "3",
+      "to": "name:sidon"
+    },
+    {
+      "at": "6",
+      "to": "name:nebuchadnezzar"
+    },
+    {
+      "at": "12",
+      "to": "idea:the-yoke"
+    },
+    {
+      "at": "20",
+      "to": "name:jehoiachin"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-11",
+      "title": "Envoys from five kings",
+      "place": "jerusalem",
+      "cast": ["jeremiah", "zedekiah", "nebuchadnezzar"],
+      "notes": [
+        {
+          "at": "1",
+          "text": "The Hebrew text says Jehoiakim here, but the rest of the chapter speaks to Zedekiah. Many translations, like the BSB, read Zedekiah."
+        },
+        {
+          "at": "3",
+          "text": "The envoys may have come to plan a revolt against Babylon together."
+        }
+      ]
+    },
+    {
+      "at": "12-22",
+      "title": "Serve and live",
+      "place": "jerusalem",
+      "cast": ["jeremiah", "zedekiah"],
+      "notes": [
+        {
+          "at": "19",
+          "text": "The pillars, the sea and the bases were huge bronze pieces made for Solomon's temple (1 Kings 7)."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "id": "jeremiah-chapter-11",
+  "book": "jeremiah",
+  "chapter": 11,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "The LORD once called his people what kind of tree?",
+      "choices": [
+        "A tall cedar",
+        "A fig tree",
+        "A flourishing olive tree",
+        "An almond tree"
+      ],
+      "answer": 2,
+      "explanation": "The LORD once called you a flourishing olive tree",
+      "ref": "Jer 11:16"
+    },
+    {
+      "id": "q2",
+      "prompt": "Jeremiah says he was like what, led to slaughter?",
+      "choices": ["A young ox", "A wild goat", "A dove", "A gentle lamb"],
+      "answer": 3,
+      "explanation": "For I was like a gentle lamb led to slaughter",
+      "ref": "Jer 11:19"
+    },
+    {
+      "id": "q3",
+      "prompt": "People from which town were seeking Jeremiah's life?",
+      "choices": ["Anathoth", "Jerusalem", "Bethlehem", "Tekoa"],
+      "answer": 0,
+      "explanation": "concerning the people of Anathoth who are seeking your life",
+      "ref": "Jer 11:21"
+    }
+  ],
+  "status": "draft"
+}

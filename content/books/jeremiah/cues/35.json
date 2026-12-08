@@ -1,0 +1,55 @@
+{
+  "cues": [
+    {
+      "at": "2",
+      "to": "event:rechabites-in-the-temple"
+    },
+    {
+      "at": "6",
+      "to": "name:jonadab"
+    },
+    {
+      "at": "6",
+      "to": "name:rechab"
+    },
+    {
+      "at": "7",
+      "to": "thing",
+      "title": "Living in tents",
+      "text": "The Rechabites kept a wanderer's life: no houses, no fields, no vineyards, no wine. Second Kings 10:15-23 tells of their founder Jonadab riding with King Jehu."
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-11",
+      "title": "Wine set before the Rechabites",
+      "place": "jerusalem",
+      "cast": ["jeremiah", "jaazaniah-jer-35-3", "jonadab"],
+      "notes": [
+        {
+          "at": "4",
+          "text": "The temple had side rooms for priests, officials and keepers of its doors."
+        },
+        {
+          "at": "11",
+          "text": "The Rechabites had moved into the city only to escape the armies."
+        }
+      ]
+    },
+    {
+      "at": "12-19",
+      "title": "A lesson from the Rechabites",
+      "cast": ["jonadab"],
+      "notes": [
+        {
+          "at": "14",
+          "text": "A family has kept a human father's word for about two hundred years, yet God's people have not kept his."
+        },
+        {
+          "at": "19",
+          "text": "To stand before God means to serve him, as priests and prophets did."
+        }
+      ]
+    }
+  ]
+}

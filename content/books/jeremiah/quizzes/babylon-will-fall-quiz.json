@@ -1,0 +1,54 @@
+{
+  "id": "babylon-will-fall-quiz",
+  "idea": "babylon-will-fall",
+  "book": "jeremiah",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Where was Pharaoh Neco's army defeated?",
+      "choices": [
+        "At Carchemish on the Euphrates",
+        "At Megiddo",
+        "At Riblah",
+        "At the Red Sea"
+      ],
+      "answer": 0,
+      "explanation": "which was defeated at Carchemish on the Euphrates River by Nebuchadnezzar king of Babylon",
+      "ref": "Jer 46:2",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "Which god of Babylon does Jeremiah say is shattered?",
+      "choices": ["Dagon", "Marduk", "Baal", "Molech"],
+      "answer": 1,
+      "explanation": "Bel is put to shame; Marduk is shattered",
+      "ref": "Jer 50:2",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "What was Seraiah to tie to the scroll before throwing it in the river?",
+      "choices": ["A rope", "A seal", "A stone", "A jar"],
+      "answer": 2,
+      "explanation": "tie a stone to it and cast it into the Euphrates.",
+      "ref": "Jer 51:63",
+      "page": 3
+    },
+    {
+      "id": "q4",
+      "prompt": "How does chapter 51 end?",
+      "choices": [
+        "Amen and amen",
+        "Praise the LORD",
+        "The book of the law is closed",
+        "Here end the words of Jeremiah"
+      ],
+      "answer": 3,
+      "explanation": "Here end the words of Jeremiah.",
+      "ref": "Jer 51:64",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

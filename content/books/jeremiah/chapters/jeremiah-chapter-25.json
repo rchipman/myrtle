@@ -1,0 +1,37 @@
+{
+  "id": "jeremiah-chapter-25",
+  "book": "jeremiah",
+  "chapter": 25,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "For how many years did Jeremiah say the nations would serve the king of Babylon?",
+      "choices": ["Seventy", "Forty", "Twelve", "Four hundred"],
+      "answer": 0,
+      "explanation": "these nations will serve the king of Babylon for seventy years.",
+      "ref": "Jer 25:11"
+    },
+    {
+      "id": "q2",
+      "prompt": "What did God tell Jeremiah to take from his hand?",
+      "choices": [
+        "A sword",
+        "A cup of the wine of wrath",
+        "A scroll",
+        "A staff"
+      ],
+      "answer": 1,
+      "explanation": "Take from My hand this cup of the wine of wrath",
+      "ref": "Jer 25:15"
+    },
+    {
+      "id": "q3",
+      "prompt": "How many years had Jeremiah been speaking by the fourth year of Jehoiakim?",
+      "choices": ["Seven", "Forty", "Twenty-three", "Twelve"],
+      "answer": 2,
+      "explanation": "twenty-three years",
+      "ref": "Jer 25:3"
+    }
+  ],
+  "status": "draft"
+}

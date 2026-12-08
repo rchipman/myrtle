@@ -1,0 +1,54 @@
+{
+  "id": "rachel-weeping-quiz",
+  "idea": "rachel-weeping",
+  "book": "jeremiah",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Where is the voice of weeping heard?",
+      "choices": ["Ramah", "Bethel", "Hebron", "Shiloh"],
+      "answer": 0,
+      "explanation": "A voice is heard in Ramah",
+      "ref": "Jer 31:15",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "Why does Rachel refuse to be comforted?",
+      "choices": [
+        "Because Jacob has died",
+        "Because her children are no more",
+        "Because the temple burned",
+        "Because of a famine"
+      ],
+      "answer": 1,
+      "explanation": "refusing to be comforted, because they are no more.",
+      "ref": "Jer 31:15",
+      "page": 1
+    },
+    {
+      "id": "q3",
+      "prompt": "From where will her children return?",
+      "choices": [
+        "From Egypt",
+        "From the wilderness",
+        "From the land of the enemy",
+        "From the sea"
+      ],
+      "answer": 2,
+      "explanation": "Then your children will return from the land of the enemy.",
+      "ref": "Jer 31:16",
+      "page": 2
+    },
+    {
+      "id": "q4",
+      "prompt": "Which Gospel quotes the words about Rachel weeping?",
+      "choices": ["Mark", "Luke", "John", "Matthew"],
+      "answer": 3,
+      "explanation": "A voice is heard in Ramah, weeping and great mourning",
+      "ref": "Matt 2:18",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

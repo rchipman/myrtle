@@ -1,0 +1,88 @@
+{
+  "cues": [
+    {
+      "at": "1",
+      "to": "name:zedekiah"
+    },
+    {
+      "at": "1",
+      "to": "name:nebuchadnezzar"
+    },
+    {
+      "at": "6-15",
+      "to": "event:field-at-anathoth"
+    },
+    {
+      "at": "6-15",
+      "to": "idea:buying-the-field"
+    },
+    {
+      "at": "7",
+      "to": "name:hanamel"
+    },
+    {
+      "at": "7",
+      "to": "word:kinsman-redeemer"
+    },
+    {
+      "at": "9",
+      "to": "word:shekel"
+    },
+    {
+      "at": "12",
+      "to": "name:baruch"
+    },
+    {
+      "at": "12",
+      "to": "name:neriah"
+    },
+    {
+      "at": "35",
+      "to": "name:molech"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-15",
+      "title": "Buying a field under siege",
+      "place": "jerusalem",
+      "cast": ["jeremiah", "zedekiah", "hanamel", "baruch"],
+      "notes": [
+        {
+          "at": "1",
+          "text": "The tenth year of Zedekiah was about 588 BC, a year or so before the city fell."
+        },
+        {
+          "at": "11",
+          "text": "A deed was written twice on one sheet. One copy was rolled and sealed; the other was left open to read."
+        }
+      ]
+    },
+    {
+      "at": "16-25",
+      "title": "Jeremiah prays",
+      "place": "jerusalem",
+      "cast": ["jeremiah"],
+      "notes": [
+        {
+          "at": "24",
+          "text": "Siege ramps were slopes of earth and stone built up to a city wall so that battering rams could reach it."
+        }
+      ]
+    },
+    {
+      "at": "26-44",
+      "title": "Is anything too difficult for Me?",
+      "notes": [
+        {
+          "at": "27",
+          "text": "God gives Jeremiah's own words back to him, now as a question."
+        },
+        {
+          "at": "44",
+          "text": "The hill country, the foothills and the Negev cover all of Judah, from north to south."
+        }
+      ]
+    }
+  ]
+}

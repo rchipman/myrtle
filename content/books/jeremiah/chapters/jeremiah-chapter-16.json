@@ -1,0 +1,42 @@
+{
+  "id": "jeremiah-chapter-16",
+  "book": "jeremiah",
+  "chapter": 16,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What does God tell Jeremiah not to do in this place?",
+      "choices": [
+        "Eat meat",
+        "Marry or have children",
+        "Travel to Egypt",
+        "Enter the temple"
+      ],
+      "answer": 1,
+      "explanation": "You must not marry or have sons or daughters in this place.",
+      "ref": "Jer 16:2"
+    },
+    {
+      "id": "q2",
+      "prompt": "From where will God bring his people back, in place of Egypt?",
+      "choices": [
+        "The islands",
+        "The desert of the south",
+        "The land of the north",
+        "The sea"
+      ],
+      "answer": 2,
+      "explanation": "who brought the Israelites up out of the land of the north",
+      "ref": "Jer 16:15"
+    },
+    {
+      "id": "q3",
+      "prompt": "Whom will God send first to catch the people?",
+      "choices": ["Soldiers", "Shepherds", "Angels", "Many fishermen"],
+      "answer": 3,
+      "explanation": "But for now I will send for many fishermen",
+      "ref": "Jer 16:16"
+    }
+  ],
+  "status": "draft"
+}

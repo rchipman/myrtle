@@ -1,0 +1,47 @@
+{
+  "cues": [
+    {
+      "at": "2",
+      "to": "thing",
+      "title": "The Book of Consolation",
+      "text": "Chapters 30 to 33 are often called the Book of Consolation, because nearly every word in them is hope."
+    },
+    {
+      "at": "7",
+      "to": "name:jacob"
+    },
+    {
+      "at": "9",
+      "to": "name:david"
+    },
+    {
+      "at": "22",
+      "to": "thing",
+      "title": "My people, your God",
+      "text": "This is the heart of the covenant, said again and again from Exodus 6:7 to Revelation 21:3."
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-11",
+      "title": "Write it in a book",
+      "cast": ["jeremiah", "jacob", "david"],
+      "notes": [
+        {
+          "at": "6",
+          "text": "Strong men clutching their stomachs like women in labor is a picture of sheer terror."
+        }
+      ]
+    },
+    {
+      "at": "12-24",
+      "title": "An incurable wound healed",
+      "notes": [
+        {
+          "at": "17",
+          "text": "The wound that no one could cure in verse 12 is the one God promises to heal."
+        }
+      ]
+    }
+  ]
+}

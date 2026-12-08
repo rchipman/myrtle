@@ -1,0 +1,71 @@
+{
+  "cues": [
+    {
+      "at": "1",
+      "to": "word:horns-of-the-altar"
+    },
+    {
+      "at": "2",
+      "to": "word:asherah-pole"
+    },
+    {
+      "at": "5-8",
+      "to": "thing",
+      "title": "Two plants",
+      "text": "Psalm 1 pictures the same pair: a tree by streams of water and chaff the wind blows away."
+    },
+    {
+      "at": "9-10",
+      "to": "thing",
+      "title": "The heart",
+      "text": "In Hebrew the heart is the center of thinking and choosing, not only feeling."
+    },
+    {
+      "at": "14-18",
+      "to": "idea:the-confessions"
+    },
+    {
+      "at": "21-22",
+      "to": "word:sabbath"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-11",
+      "title": "A tree by the water",
+      "notes": [
+        {
+          "at": "1",
+          "text": "A stylus is a writing tool. Sin cut into the heart with a diamond point cannot be rubbed out."
+        },
+        {
+          "at": "11",
+          "text": "The picture is a bird sitting on eggs that are not her own. The chicks do not stay with her, and riches gained unjustly do not stay either."
+        }
+      ]
+    },
+    {
+      "at": "12-18",
+      "title": "Heal me, O LORD",
+      "cast": ["jeremiah"],
+      "notes": [
+        {
+          "at": "15",
+          "text": "People mock Jeremiah because the disaster he warns of has not yet come."
+        }
+      ]
+    },
+    {
+      "at": "19-27",
+      "title": "Keep the Sabbath holy",
+      "place": "jerusalem",
+      "cast": ["jeremiah"],
+      "notes": [
+        {
+          "at": "19",
+          "text": "The gate of the people may be one of the main gates of the city, used by the king. Its place is not known."
+        }
+      ]
+    }
+  ]
+}

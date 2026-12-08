@@ -1,0 +1,55 @@
+{
+  "cues": [
+    {
+      "at": "3-5",
+      "to": "thing",
+      "title": "A tree made into a god",
+      "text": "The idol maker cuts a tree, carves it, covers it in silver and gold and nails it down so it will not fall over."
+    },
+    {
+      "at": "9",
+      "to": "name:tarshish"
+    },
+    {
+      "at": "11",
+      "to": "thing",
+      "title": "A verse in Aramaic",
+      "text": "Jeremiah 10:11 is written in Aramaic, the language of the empires, not Hebrew. It is the only such verse in the book."
+    },
+    {
+      "at": "16",
+      "to": "name:jacob"
+    },
+    {
+      "at": "23-24",
+      "to": "idea:the-confessions"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-16",
+      "title": "None like You",
+      "notes": [
+        {
+          "at": "2",
+          "text": "Signs in the heavens were eclipses and comets, which other nations read as warnings from their gods."
+        },
+        {
+          "at": "13",
+          "text": "Psalm 135:7 has almost the same words about clouds, lightning and the wind from God's storehouses."
+        }
+      ]
+    },
+    {
+      "at": "17-25",
+      "title": "My tent is destroyed",
+      "cast": ["jeremiah"],
+      "notes": [
+        {
+          "at": "20",
+          "text": "Jeremiah speaks as if he were the land itself, a mother whose tent is torn down and children gone."
+        }
+      ]
+    }
+  ]
+}

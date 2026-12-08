@@ -1,0 +1,59 @@
+{
+  "id": "letter-to-the-exiles-quiz",
+  "idea": "letter-to-the-exiles",
+  "book": "jeremiah",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Who carried the letter to Babylon?",
+      "choices": [
+        "Elasah and Gemariah",
+        "Baruch and Seraiah",
+        "Daniel and Ezekiel",
+        "Pashhur and Jucal"
+      ],
+      "answer": 0,
+      "explanation": "The letter was entrusted to Elasah son of Shaphan and Gemariah son of Hilkiah",
+      "ref": "Jer 29:3",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What were the exiles told to build?",
+      "choices": ["Altars", "Houses", "Ships", "Walls"],
+      "answer": 1,
+      "explanation": "Build houses and settle down. Plant gardens and eat their produce.",
+      "ref": "Jer 29:5",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "Why were they to pray for the city?",
+      "choices": [
+        "So they could leave sooner",
+        "Because it was holy",
+        "Because if it prospers, they too will prosper",
+        "To win the king's favor"
+      ],
+      "answer": 2,
+      "explanation": "for if it prospers, you too will prosper.",
+      "ref": "Jer 29:7",
+      "page": 2
+    },
+    {
+      "id": "q4",
+      "prompt": "What do God's plans give them?",
+      "choices": [
+        "Gold and silver",
+        "A new king",
+        "A quick return",
+        "A future and a hope"
+      ],
+      "answer": 3,
+      "explanation": "to give you a future and a hope.",
+      "ref": "Jer 29:11",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

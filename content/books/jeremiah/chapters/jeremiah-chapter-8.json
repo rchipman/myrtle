@@ -1,0 +1,37 @@
+{
+  "id": "jeremiah-chapter-8",
+  "book": "jeremiah",
+  "chapter": 8,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Which bird knows its appointed seasons?",
+      "choices": ["The eagle", "The stork", "The raven", "The sparrow"],
+      "answer": 1,
+      "explanation": "Even the stork in the sky knows her appointed seasons.",
+      "ref": "Jer 8:7"
+    },
+    {
+      "id": "q2",
+      "prompt": "Finish the cry: The harvest has passed, the summer has ended, but ...",
+      "choices": [
+        "the rain has come",
+        "the king is coming",
+        "we have not been saved",
+        "we are still here"
+      ],
+      "answer": 2,
+      "explanation": "but we have not been saved.",
+      "ref": "Jer 8:20"
+    },
+    {
+      "id": "q3",
+      "prompt": "Where does Jeremiah ask if there is no balm?",
+      "choices": ["In Egypt", "In Bashan", "In Lebanon", "In Gilead"],
+      "answer": 3,
+      "explanation": "Is there no balm in Gilead?",
+      "ref": "Jer 8:22"
+    }
+  ],
+  "status": "draft"
+}

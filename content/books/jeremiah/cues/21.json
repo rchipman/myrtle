@@ -1,0 +1,60 @@
+{
+  "cues": [
+    {
+      "at": "1",
+      "to": "name:zedekiah"
+    },
+    {
+      "at": "1",
+      "to": "name:pashhur-jer-21-1"
+    },
+    {
+      "at": "2",
+      "to": "name:nebuchadnezzar"
+    },
+    {
+      "at": "8-10",
+      "to": "thing",
+      "title": "Life or death",
+      "text": "Moses set life and death before Israel in Deuteronomy 30:19. Jeremiah's choice is harder to hear: surrender to Babylon and live."
+    },
+    {
+      "at": "12",
+      "to": "name:david"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-10",
+      "title": "Zedekiah asks for a miracle",
+      "place": "jerusalem",
+      "cast": [
+        "jeremiah",
+        "zedekiah",
+        "pashhur-jer-21-1",
+        "zephaniah",
+        "nebuchadnezzar"
+      ],
+      "notes": [
+        {
+          "at": "2",
+          "text": "The king hopes for a rescue like the one in Hezekiah's day, when the Assyrian army left Jerusalem (2 Kings 19)."
+        },
+        {
+          "at": "4",
+          "text": "Chaldeans is another name for the Babylonians, after the region of southern Iraq where their kings came from."
+        }
+      ]
+    },
+    {
+      "at": "11-14",
+      "title": "To the house of David",
+      "notes": [
+        {
+          "at": "12",
+          "text": "Judging cases in the morning, before the heat of the day, was the king's daily work."
+        }
+      ]
+    }
+  ]
+}

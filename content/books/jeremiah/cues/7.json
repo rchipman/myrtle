@@ -1,0 +1,69 @@
+{
+  "cues": [
+    {
+      "at": "1-15",
+      "to": "idea:the-temple-sermon"
+    },
+    {
+      "at": "2",
+      "to": "event:sermon-at-the-temple-gate"
+    },
+    {
+      "at": "12",
+      "to": "name:shiloh"
+    },
+    {
+      "at": "18",
+      "to": "thing",
+      "title": "The Queen of Heaven",
+      "text": "A goddess honored with cakes and drink offerings. Who she was is debated; Ishtar, Astarte and Asherah are all suggested."
+    },
+    {
+      "at": "21",
+      "to": "word:sacrifice"
+    },
+    {
+      "at": "31",
+      "to": "name:topheth"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-15",
+      "title": "At the temple gate",
+      "place": "jerusalem",
+      "cast": ["jeremiah"],
+      "notes": [
+        {
+          "at": "4",
+          "text": "Saying the temple of the LORD three times was like a lucky charm: God would never let his own house fall."
+        },
+        {
+          "at": "12",
+          "text": "Shiloh was where the tabernacle stood in the days of Eli and Samuel. Psalm 78:60 says God abandoned it."
+        }
+      ]
+    },
+    {
+      "at": "16-29",
+      "title": "Do not pray for this people",
+      "notes": [
+        {
+          "at": "23",
+          "text": "God says what he wanted first was not offerings but a people who listened to him."
+        }
+      ]
+    },
+    {
+      "at": "30-34",
+      "title": "The Valley of Slaughter",
+      "place": "topheth",
+      "notes": [
+        {
+          "at": "31",
+          "text": "Topheth was in the Valley of Ben-hinnom, south of Jerusalem. Its name later became Gehenna, a word for hell in the New Testament."
+        }
+      ]
+    }
+  ]
+}

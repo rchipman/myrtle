@@ -1,0 +1,42 @@
+{
+  "id": "jeremiah-chapter-2",
+  "book": "jeremiah",
+  "chapter": 2,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What does God call himself in Jeremiah 2:13?",
+      "choices": [
+        "The rock of salvation",
+        "The light of the nations",
+        "The good shepherd",
+        "The fountain of living water"
+      ],
+      "answer": 3,
+      "explanation": "They have forsaken Me, the fountain of living water",
+      "ref": "Jer 2:13"
+    },
+    {
+      "id": "q2",
+      "prompt": "What kind of cisterns did the people dig?",
+      "choices": [
+        "Broken cisterns that cannot hold water",
+        "Deep stone cisterns",
+        "Royal cisterns",
+        "Cisterns full of oil"
+      ],
+      "answer": 0,
+      "explanation": "broken cisterns that cannot hold water.",
+      "ref": "Jer 2:13"
+    },
+    {
+      "id": "q3",
+      "prompt": "God says he planted Israel like what?",
+      "choices": ["A cedar", "A choice vine", "An olive tree", "A fig tree"],
+      "answer": 1,
+      "explanation": "I had planted you like a choice vine from the very best seed.",
+      "ref": "Jer 2:21"
+    }
+  ],
+  "status": "draft"
+}

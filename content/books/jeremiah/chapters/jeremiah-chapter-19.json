@@ -1,0 +1,37 @@
+{
+  "id": "jeremiah-chapter-19",
+  "book": "jeremiah",
+  "chapter": 19,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What did God tell Jeremiah to buy from a potter?",
+      "choices": ["A lamp", "A cup", "A clay jar", "A plate"],
+      "answer": 2,
+      "explanation": "Go and buy a clay jar from a potter.",
+      "ref": "Jer 19:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "Near which gate did Jeremiah speak?",
+      "choices": [
+        "The Fish Gate",
+        "The Sheep Gate",
+        "The Water Gate",
+        "The Potsherd Gate"
+      ],
+      "answer": 3,
+      "explanation": "near the entrance of the Potsherd Gate",
+      "ref": "Jer 19:2"
+    },
+    {
+      "id": "q3",
+      "prompt": "What was Jeremiah to do with the jar?",
+      "choices": ["Shatter it", "Fill it with water", "Bury it", "Hide it"],
+      "answer": 0,
+      "explanation": "Then you are to shatter the jar in the presence of the men who accompany you",
+      "ref": "Jer 19:10"
+    }
+  ],
+  "status": "draft"
+}

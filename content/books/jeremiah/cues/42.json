@@ -1,0 +1,56 @@
+{
+  "cues": [
+    {
+      "at": "1",
+      "to": "name:johanan"
+    },
+    {
+      "at": "1",
+      "to": "name:jezaniah"
+    },
+    {
+      "at": "5-6",
+      "to": "thing",
+      "title": "A promise to obey",
+      "text": "The people swear to obey whatever God says, pleasant or not. The next chapter tests that promise."
+    },
+    {
+      "at": "10",
+      "to": "thing",
+      "title": "Build and plant",
+      "text": "These words echo Jeremiah's call in 1:10: to uproot and tear down, to build and to plant."
+    },
+    {
+      "at": "14",
+      "to": "word:rams-horn"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-6",
+      "title": "Pray for us",
+      "cast": ["johanan", "jezaniah", "jeremiah"],
+      "notes": [
+        {
+          "at": "2",
+          "text": "The remnant is small, the poorest of the land and a few soldiers."
+        }
+      ]
+    },
+    {
+      "at": "7-22",
+      "title": "Do not go to Egypt",
+      "cast": ["jeremiah", "johanan"],
+      "notes": [
+        {
+          "at": "7",
+          "text": "Jeremiah does not answer at once. He waits ten days for the word."
+        },
+        {
+          "at": "14",
+          "text": "Egypt looked safe and well fed. Jeremiah says the danger they flee will follow them there."
+        }
+      ]
+    }
+  ]
+}

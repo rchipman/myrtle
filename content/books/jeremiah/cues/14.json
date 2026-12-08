@@ -1,0 +1,55 @@
+{
+  "cues": [
+    {
+      "at": "1-6",
+      "to": "thing",
+      "title": "Drought",
+      "text": "Without rain the cisterns stay empty, the ground cracks, and even wild animals leave their young."
+    },
+    {
+      "at": "7-9",
+      "to": "word:repentance"
+    },
+    {
+      "at": "12",
+      "to": "word:sacrifice"
+    },
+    {
+      "at": "13-15",
+      "to": "word:prophet"
+    },
+    {
+      "at": "17",
+      "to": "idea:the-confessions"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-12",
+      "title": "The drought",
+      "place": "jerusalem",
+      "cast": ["jeremiah"],
+      "notes": [
+        {
+          "at": "8",
+          "text": "A traveler who stays only one night does not care about a town. The people ask why God acts like a stranger."
+        }
+      ]
+    },
+    {
+      "at": "13-22",
+      "title": "Prophets of lasting peace",
+      "cast": ["jeremiah"],
+      "notes": [
+        {
+          "at": "13",
+          "text": "Other prophets promised that no sword or famine would come. Jeremiah's fight with them runs through the book."
+        },
+        {
+          "at": "22",
+          "text": "Asking whether idols can bring rain is the same question Elijah posed on Mount Carmel in 1 Kings 18."
+        }
+      ]
+    }
+  ]
+}

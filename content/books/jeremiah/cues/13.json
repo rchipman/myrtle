@@ -1,0 +1,58 @@
+{
+  "cues": [
+    {
+      "at": "1-11",
+      "to": "event:linen-belt-at-perath"
+    },
+    {
+      "at": "4",
+      "to": "name:euphrates"
+    },
+    {
+      "at": "12-14",
+      "to": "thing",
+      "title": "Every wineskin",
+      "text": "Jeremiah repeats a common saying, then turns it: the people will be filled not with wine but with drunken confusion."
+    },
+    {
+      "at": "18",
+      "to": "thing",
+      "title": "The queen mother",
+      "text": "The king's mother held real power in Judah. Many think this verse means young King Jehoiachin and his mother Nehushta (2 Kings 24:8)."
+    },
+    {
+      "at": "23",
+      "to": "thing",
+      "title": "The leopard's spots",
+      "text": "Some habits run so deep that people cannot change them alone. The saying is still used in English."
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-11",
+      "title": "The ruined loincloth",
+      "place": "euphrates",
+      "cast": ["jeremiah"],
+      "notes": [
+        {
+          "at": "4",
+          "text": "Perath is the Hebrew name of the Euphrates, hundreds of miles away. Some think it means Parah, a spring near Anathoth, instead."
+        },
+        {
+          "at": "11",
+          "text": "A loincloth clings to the body. God meant Israel to cling to him that closely."
+        }
+      ]
+    },
+    {
+      "at": "12-27",
+      "title": "Wine, darkness and exile",
+      "notes": [
+        {
+          "at": "19",
+          "text": "The Negev is the dry south of Judah. Its towns would be shut up and empty."
+        }
+      ]
+    }
+  ]
+}
