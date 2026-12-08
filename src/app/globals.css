@@ -760,9 +760,22 @@ html .tr-pair[data-pick="KJV"] [data-tr="BSB"] {
 .spine[data-sketch] {
   box-shadow: 2px 0 3px -1px rgb(0 0 0 / 0.35);
 }
-.spine-written[data-sketch].is-out {
+/* Lifted, a binding keeps its roundness and casts down onto the board it
+   left: a tight contact shadow on hover, a long soft one when pulled out. */
+.spine[data-sketch] {
+  border-radius: 3px 3px 2px 2px;
+}
+.spine-written[data-sketch]:hover {
   box-shadow:
     2px 0 3px -1px rgb(0 0 0 / 0.35),
+    -1px 0 2px -1px rgb(0 0 0 / 0.25),
+    0 10px 9px -3px rgb(0 0 0 / 0.5);
+}
+.spine-written[data-sketch].is-out {
+  box-shadow:
+    2px 0 4px -1px rgb(0 0 0 / 0.4),
+    -2px 0 4px -1px rgb(0 0 0 / 0.3),
+    0 22px 18px -10px rgb(0 0 0 / 0.45),
     var(--shadow-lift);
 }
 ul:has(> li > .spine[data-sketch]) {
@@ -815,13 +828,56 @@ html[data-ai-art="off"] .spine[data-sketch] .spine-mark {
   padding: 0.4rem 0.15rem;
   border-radius: 2px;
 }
+/* The labels are old paper pasted on: tea-stained toward the edges, a few
+   foxing spots, a worn printed rule, sitting a little into the binding. */
 .spine[data-sketch^="dark"][data-plate] .spine-title > span {
-  background: rgb(28 20 14 / 0.75);
-  box-shadow: 0 0 0 1px rgb(214 180 110 / 0.45);
+  background:
+    radial-gradient(
+      circle at 30% 18%,
+      rgb(90 60 30 / 0.35) 0 1.5px,
+      transparent 2.5px
+    ),
+    radial-gradient(
+      circle at 72% 80%,
+      rgb(90 60 30 / 0.3) 0 1px,
+      transparent 2px
+    ),
+    radial-gradient(
+      ellipse at 50% 45%,
+      rgb(52 38 26 / 0.55),
+      rgb(24 16 10 / 0.8) 85%
+    );
+  box-shadow:
+    inset 0 0 0 1px rgb(214 180 110 / 0.22),
+    inset 0 0 4px rgb(0 0 0 / 0.6),
+    0 0 1px rgb(0 0 0 / 0.5);
 }
 .spine[data-sketch^="pale"][data-plate] .spine-title > span {
-  background: rgb(248 242 230 / 0.9);
-  box-shadow: 0 0 0 1px rgb(61 49 40 / 0.35);
+  background:
+    radial-gradient(
+      circle at 26% 22%,
+      rgb(150 100 50 / 0.28) 0 1.5px,
+      transparent 2.5px
+    ),
+    radial-gradient(
+      circle at 70% 70%,
+      rgb(150 100 50 / 0.22) 0 1px,
+      transparent 2px
+    ),
+    radial-gradient(
+      circle at 40% 88%,
+      rgb(150 100 50 / 0.18) 0 2px,
+      transparent 3.5px
+    ),
+    radial-gradient(
+      ellipse at 50% 45%,
+      rgb(244 234 212 / 0.92),
+      rgb(222 202 162 / 0.9) 90%
+    );
+  box-shadow:
+    inset 0 0 0 1px rgb(120 90 55 / 0.22),
+    inset 0 0 5px rgb(140 100 50 / 0.45),
+    0 0 1px rgb(61 49 40 / 0.4);
 }
 .spine[data-sketch^="dark"] .spine-title {
   text-shadow: 0 1px 2px rgb(0 0 0 / 0.7);
