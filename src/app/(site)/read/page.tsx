@@ -366,7 +366,7 @@ function ThreadList({
   return (
     <div>
       <h3 className="type-ui-overline text-ink-muted">{title}</h3>
-      <ul className="mt-(--space-2) divide-y divide-rule border-y border-rule">
+      <ul className="mt-(--space-2) divide-y divide-rule border-t border-rule">
         {items.map((t) => (
           <li
             key={t.key}

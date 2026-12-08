@@ -216,10 +216,19 @@ export function validate(
       );
     void id; // portraits may be drawn ahead of the entity's content file
   }
+  // A theme's sketch medallion (placeholder-theme-<theme>, Rob 2026-12-08)
+  // is a stand-in too, for a theme that exists.
+  const themeIds = new Set(
+    content.entities.filter((e) => e.kind === "theme").map((e) => e.id),
+  );
   for (const p of content.portraits.filter((p) => p.placeholder))
     if (
       !(PLACEHOLDER_KINDS as readonly string[]).includes(
         p.id.replace(/^placeholder-/, ""),
+      ) &&
+      !(
+        p.kind === "theme" &&
+        themeIds.has(p.id.replace(/^placeholder-theme-/, ""))
       )
     )
       err(
