@@ -237,9 +237,7 @@ export default function Page() {
                         <span key={b.osis}>
                           {k > 0 && <span aria-hidden> · </span>}
                           <Link
-                            href={
-                              id ? `/read/${id}` : bibleHref(b.osis, 1)
-                            }
+                            href={id ? `/read/${id}` : bibleHref(b.osis, 1)}
                             className={cn(
                               "hover:underline",
                               id && "font-semibold text-ink",
