@@ -1,0 +1,62 @@
+{
+  "id": "two-mountains-quiz",
+  "idea": "two-mountains",
+  "book": "deuteronomy",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What is Israel to set up on Mount Ebal?",
+      "choices": [
+        "A bronze snake on a pole",
+        "A tent for the ark",
+        "Plastered stones with the law written on them",
+        "A tower of cedar"
+      ],
+      "answer": 2,
+      "explanation": "Set up large stones on Mount Ebal, coat them with plaster and write on them all the words of this law.",
+      "ref": "Deut 27:4"
+    },
+    {
+      "id": "q2",
+      "prompt": "What happens on Mount Gerizim?",
+      "choices": [
+        "Six tribes stand to bless the people",
+        "Moses is buried",
+        "The spies report",
+        "The king is crowned"
+      ],
+      "answer": 0,
+      "explanation": "These tribes shall stand on Mount Gerizim to bless the people.",
+      "ref": "Deut 27:12"
+    },
+    {
+      "id": "q3",
+      "prompt": "Where does Moses say an obedient Israel will be blessed?",
+      "choices": [
+        "Only in Jerusalem",
+        "Only at harvest time",
+        "Only inside the camp",
+        "In the city and in the country"
+      ],
+      "answer": 3,
+      "explanation": "You will be blessed in the city and blessed in the country.",
+      "ref": "Deut 28:3",
+      "page": 1
+    },
+    {
+      "id": "q4",
+      "prompt": "How do the curses end?",
+      "choices": [
+        "With a flood",
+        "With Israel scattered among all the nations",
+        "With fire on the mountains",
+        "With a new king"
+      ],
+      "answer": 1,
+      "explanation": "The LORD will scatter you among all the nations, from one end of the earth to the other.",
+      "ref": "Deut 28:64",
+      "page": 2
+    }
+  ],
+  "status": "draft"
+}

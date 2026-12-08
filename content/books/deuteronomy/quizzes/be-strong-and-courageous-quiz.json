@@ -1,0 +1,57 @@
+{
+  "id": "be-strong-and-courageous-quiz",
+  "idea": "be-strong-and-courageous",
+  "book": "deuteronomy",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "How old is Moses when he says he cannot cross the Jordan?",
+      "choices": ["Eighty", "A hundred and twenty", "A hundred", "Seventy"],
+      "answer": 1,
+      "explanation": "I am now a hundred and twenty years old, and the LORD has said, You shall not cross the Jordan.",
+      "ref": "Deut 31:2"
+    },
+    {
+      "id": "q2",
+      "prompt": "Why should Joshua not be afraid?",
+      "choices": [
+        "His army is larger",
+        "The nations have fled",
+        "The LORD goes before him and will never leave him",
+        "Moses will come later"
+      ],
+      "answer": 2,
+      "explanation": "The LORD Himself goes before you; He will never leave you nor forsake you.",
+      "ref": "Deut 31:8"
+    },
+    {
+      "id": "q3",
+      "prompt": "How often is the law to be read aloud to all the people?",
+      "choices": [
+        "Every seven years",
+        "Every month",
+        "Every fifty years",
+        "Only once"
+      ],
+      "answer": 0,
+      "explanation": "At the end of every seven years, during the Feast of Tabernacles, read this law in the hearing of all Israel.",
+      "ref": "Deut 31:10-11",
+      "page": 1
+    },
+    {
+      "id": "q4",
+      "prompt": "Why does God have Moses write a song?",
+      "choices": [
+        "To celebrate a victory",
+        "To praise Joshua",
+        "To mark a feast day",
+        "To be a witness when the people turn away"
+      ],
+      "answer": 3,
+      "explanation": "Write down this song and teach it to the Israelites, so that it may be a witness for Me against them.",
+      "ref": "Deut 31:19",
+      "page": 2
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,58 @@
+{
+  "id": "choose-life-quiz",
+  "idea": "choose-life",
+  "book": "deuteronomy",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What will God do for a scattered Israel that turns back to him?",
+      "choices": [
+        "Leave them where they are",
+        "Gather them and bring them home",
+        "Give them a new law",
+        "Send them to Egypt"
+      ],
+      "answer": 1,
+      "explanation": "He will restore you from captivity and gather you from all the nations.",
+      "ref": "Deut 30:3"
+    },
+    {
+      "id": "q2",
+      "prompt": "Where does Moses say the word is?",
+      "choices": [
+        "Up in heaven",
+        "Beyond the sea",
+        "Very near, in your mouth and in your heart",
+        "Hidden in the ark"
+      ],
+      "answer": 2,
+      "explanation": "The word is very near you; it is in your mouth and in your heart, so that you may obey it.",
+      "ref": "Deut 30:14",
+      "page": 1
+    },
+    {
+      "id": "q3",
+      "prompt": "Whom does Moses call as witnesses?",
+      "choices": [
+        "Heaven and earth",
+        "Joshua and Caleb",
+        "The twelve tribes",
+        "The priests and Levites"
+      ],
+      "answer": 0,
+      "explanation": "I call heaven and earth as witnesses against you today.",
+      "ref": "Deut 30:19",
+      "page": 2
+    },
+    {
+      "id": "q4",
+      "prompt": "What does Moses urge the people to choose?",
+      "choices": ["A king", "The safest road", "The richest land", "Life"],
+      "answer": 3,
+      "explanation": "I have set before you life and death, blessing and cursing. Therefore choose life.",
+      "ref": "Deut 30:19",
+      "page": 2
+    }
+  ],
+  "status": "draft"
+}

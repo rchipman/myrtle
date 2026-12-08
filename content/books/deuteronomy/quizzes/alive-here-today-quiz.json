@@ -1,0 +1,63 @@
+{
+  "id": "alive-here-today-quiz",
+  "idea": "alive-here-today",
+  "book": "deuteronomy",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "With whom does Moses say God made the covenant at Horeb?",
+      "choices": [
+        "With Abraham alone",
+        "With the priests",
+        "With all of us who are alive here today",
+        "With the generation that died"
+      ],
+      "answer": 2,
+      "explanation": "He did not make this covenant with our fathers, but with all of us who are alive here today.",
+      "ref": "Deut 5:3"
+    },
+    {
+      "id": "q2",
+      "prompt": "What reason does Deuteronomy give for the Sabbath?",
+      "choices": [
+        "Israel was a slave in Egypt and God brought them out",
+        "The harvest needs a pause",
+        "The priests must rest",
+        "God rested after six days of creation"
+      ],
+      "answer": 0,
+      "explanation": "Remember that you were a slave in the land of Egypt. That is why the LORD commanded you to keep the Sabbath day.",
+      "ref": "Deut 5:15",
+      "page": 1
+    },
+    {
+      "id": "q3",
+      "prompt": "Who must be able to rest on the Sabbath as the family does?",
+      "choices": [
+        "Only the father",
+        "Only the Levites",
+        "Only free Israelites",
+        "The manservant and maidservant too"
+      ],
+      "answer": 3,
+      "explanation": "No one is to work, so that your manservant and maidservant may rest as you do.",
+      "ref": "Deut 5:14",
+      "page": 1
+    },
+    {
+      "id": "q4",
+      "prompt": "What did the leaders ask after hearing God's voice?",
+      "choices": [
+        "For a sign in the sky",
+        "That Moses listen and tell them what God says",
+        "To see God's face",
+        "To go back to Egypt"
+      ],
+      "answer": 1,
+      "explanation": "They asked Moses to go near and listen, and promised to listen and obey.",
+      "ref": "Deut 5:27",
+      "page": 2
+    }
+  ],
+  "status": "draft"
+}

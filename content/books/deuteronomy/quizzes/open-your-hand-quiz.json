@@ -1,0 +1,62 @@
+{
+  "id": "open-your-hand-quiz",
+  "idea": "open-your-hand",
+  "book": "deuteronomy",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What happens to debts at the end of every seven years?",
+      "choices": [
+        "They double",
+        "They pass to the priests",
+        "They are canceled",
+        "They are paid in grain"
+      ],
+      "answer": 2,
+      "explanation": "At the end of every seven years you must cancel debts.",
+      "ref": "Deut 15:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "What thought does Moses call wicked?",
+      "choices": [
+        "Holding back because the year of release is near",
+        "Lending to a foreigner",
+        "Selling a field",
+        "Asking a neighbor for help"
+      ],
+      "answer": 0,
+      "explanation": "Do not think, The year of release is near, and so give your poor brother nothing.",
+      "ref": "Deut 15:9",
+      "page": 1
+    },
+    {
+      "id": "q3",
+      "prompt": "How is a freed servant to be sent away?",
+      "choices": [
+        "With a letter to the elders",
+        "With nothing but his cloak",
+        "With a debt to repay",
+        "With gifts from the flock, threshing floor and winepress"
+      ],
+      "answer": 3,
+      "explanation": "Do not send him away empty-handed. Furnish him liberally from your flock, your threshing floor and your winepress.",
+      "ref": "Deut 15:13-14"
+    },
+    {
+      "id": "q4",
+      "prompt": "Why does Moses say the hand must stay open?",
+      "choices": [
+        "The king will check",
+        "There will never cease to be poor in the land",
+        "Foreigners are watching",
+        "The harvest may fail"
+      ],
+      "answer": 1,
+      "explanation": "There will never cease to be poor in the land; that is why I command you to open wide your hand.",
+      "ref": "Deut 15:11",
+      "page": 2
+    }
+  ],
+  "status": "draft"
+}

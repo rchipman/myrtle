@@ -1,0 +1,63 @@
+{
+  "id": "only-a-voice-quiz",
+  "idea": "only-a-voice",
+  "book": "deuteronomy",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What did the people see when God spoke at Horeb?",
+      "choices": [
+        "A figure on a throne",
+        "An angel with a sword",
+        "No form at all, only fire and darkness",
+        "A bright cloud shaped like a hand"
+      ],
+      "answer": 2,
+      "explanation": "You heard the sound of the words but saw no form; there was only a voice.",
+      "ref": "Deut 4:12"
+    },
+    {
+      "id": "q2",
+      "prompt": "What rule does Moses draw from that day?",
+      "choices": [
+        "Make no idol in any shape",
+        "Never climb the mountain again",
+        "Build an altar at Horeb",
+        "Keep silent when God speaks"
+      ],
+      "answer": 0,
+      "explanation": "Since they saw no form, they must not make an idol of any form or shape.",
+      "ref": "Deut 4:15-16",
+      "page": 1
+    },
+    {
+      "id": "q3",
+      "prompt": "Besides idols, what does Moses warn them not to worship?",
+      "choices": [
+        "The kings of the nations",
+        "The sun, moon and stars",
+        "The ark of the covenant",
+        "The bronze snake"
+      ],
+      "answer": 1,
+      "explanation": "When they look to the heavens, they must not be drawn to bow down to the sun, moon and stars.",
+      "ref": "Deut 4:19",
+      "page": 1
+    },
+    {
+      "id": "q4",
+      "prompt": "Why were the people shown these great things?",
+      "choices": [
+        "To make them rich",
+        "To frighten the nations",
+        "To test Moses",
+        "To know that the LORD is God and there is no other"
+      ],
+      "answer": 3,
+      "explanation": "You were shown these things so that you would know that the LORD is God; there is no other besides Him.",
+      "ref": "Deut 4:35",
+      "page": 2
+    }
+  ],
+  "status": "draft"
+}

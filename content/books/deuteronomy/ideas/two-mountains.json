@@ -1,0 +1,112 @@
+{
+  "id": "two-mountains",
+  "book": "deuteronomy",
+  "arc": "farewell",
+  "order": 1,
+  "title": "Two mountains",
+  "body": [
+    "Moses gives orders for a ceremony he will not live to see. Once across the Jordan, Israel is to set up large stones on Mount Ebal, coat them with plaster and write the law on them. Beside them goes an altar of uncut stones. Six tribes will stand on Mount Gerizim to bless, and six on Mount Ebal for the curse.",
+    "Then Moses spells out both paths. If Israel listens, blessing will overtake them: in the city and the country, in children, herds, basket and kneading bowl, coming in and going out. If they do not, the same list turns over into curses. The curses run nearly four times as long as the blessings.",
+    "The curses end in exile. Israel and its king will be taken to a nation they have not known and **scattered among all the nations**, with no resting place for the sole of the foot. The last line pictures a return to Egypt, where they offer themselves for sale as slaves and no one will buy."
+  ],
+  "heads": ["Blessed in the city", "Scattered among the nations"],
+  "verses": ["Deut 27:11-13", "Deut 28:1-6", "Deut 28:64-68"],
+  "deeper": [
+    "Joshua carries the ceremony out after crossing the Jordan (Josh 8:30-35). The two mountains face each other across the valley where the city of Nablus now lies. In 1980 the archaeologist Adam Zertal found a stone structure on Mount Ebal and suggested it might be Joshua's altar. A number of archaeologists dispute that.",
+    "The Samaritans hold that Mount Gerizim, not Jerusalem, is the place God chose, and they still go up it three times a year. Their Torah names Gerizim, not Ebal, as the place of the altar in Deut 27:4. This is the mountain the Samaritan woman points to when she speaks with Jesus (John 4:20).",
+    "Paul quotes the last curse of chapter 27 to say that all who rely on the law are under a curse. He then writes that Christ redeemed us from that curse by becoming a curse for us (Gal 3:10-13)."
+  ],
+  "quotes": [
+    {
+      "ref": "Deut 28:2-3",
+      "translation": "BSB",
+      "text": "And all these blessings will come upon you and overtake you, if you will obey the voice of the LORD your God: You will be blessed in the city and blessed in the country."
+    },
+    {
+      "ref": "Deut 27:26",
+      "translation": "BSB",
+      "text": "‘Cursed is he who does not put the words of this law into practice.’ And let all the people say, ‘Amen!’"
+    },
+    {
+      "ref": "Deut 28:65",
+      "translation": "BSB",
+      "text": "Among those nations you will find no repose, not even a resting place for the sole of your foot. There the LORD will give you a trembling heart, failing eyes, and a despairing soul."
+    }
+  ],
+  "whereToRead": [
+    "Deut 27:1-26",
+    "Deut 28:1-68",
+    "Josh 8:30-35",
+    "Gal 3:10-14"
+  ],
+  "claims": [
+    {
+      "text": "Israel was to write the law on plastered stones and build an altar of uncut stones on Mount Ebal.",
+      "certainty": "scripture",
+      "refs": ["Deut 27:2-6"]
+    },
+    {
+      "text": "Six tribes were to stand on Mount Gerizim to bless and six on Mount Ebal for the curse.",
+      "certainty": "scripture",
+      "refs": ["Deut 27:12-13"]
+    },
+    {
+      "text": "Obedience would bring blessing in city and country; disobedience would bring the matching curses.",
+      "certainty": "scripture",
+      "refs": ["Deut 28:1-6", "Deut 28:15-19"]
+    },
+    {
+      "text": "The curses end with Israel scattered among all the nations.",
+      "certainty": "scripture",
+      "refs": ["Deut 28:64-68"]
+    },
+    {
+      "text": "Joshua built the altar on Mount Ebal and read the blessings and the curses.",
+      "certainty": "scripture",
+      "refs": ["Josh 8:30-35"]
+    },
+    {
+      "text": "Paul quotes Deut 27:26 and says Christ redeemed us from the curse of the law.",
+      "certainty": "scripture",
+      "refs": ["Gal 3:10-13"]
+    },
+    {
+      "text": "Mount Gerizim and Mount Ebal flank the valley where Nablus lies, in the northern West Bank.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-mount-gerizim"]
+    },
+    {
+      "text": "Samaritans regard Mount Gerizim, rather than Jerusalem, as the place chosen by God, and still go up it three times a year. The Samaritan Pentateuch names Gerizim instead of Ebal in Deuteronomy 27:4.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-mount-gerizim"]
+    },
+    {
+      "text": "Whether the stone structure found on Mount Ebal in 1980 is the altar of Joshua 8 is debated.",
+      "certainty": "debated",
+      "sources": ["wikipedia-mount-ebal"],
+      "positions": [
+        {
+          "label": "Joshua's altar",
+          "text": "Adam Zertal, who found and excavated the structure, suggested it was possibly the altar described in the book of Joshua.",
+          "sources": ["wikipedia-mount-ebal"]
+        },
+        {
+          "label": "Not shown",
+          "text": "A number of archaeologists dispute that identification, though most accept that the site was used for early Israelite worship.",
+          "sources": ["wikipedia-mount-ebal"]
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "passages": ["Deut 27:1-26", "Deut 28:1-68"],
+    "people": ["moses", "joshua", "paul"],
+    "places": ["mount-ebal", "mount-gerizim", "jordan-river"],
+    "themes": ["blessing", "covenant", "law"]
+  },
+  "card": {
+    "summary": "From two facing mountains Israel is to hear blessing for keeping the covenant and curse for breaking it.",
+    "quote": 0
+  },
+  "status": "draft"
+}

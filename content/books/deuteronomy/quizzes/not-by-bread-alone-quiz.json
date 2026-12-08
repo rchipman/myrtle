@@ -1,0 +1,63 @@
+{
+  "id": "not-by-bread-alone-quiz",
+  "idea": "not-by-bread-alone",
+  "book": "deuteronomy",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Why did God feed Israel with manna?",
+      "choices": [
+        "To make them strong for war",
+        "To teach that man does not live on bread alone",
+        "Because the land had no grain",
+        "To reward their obedience"
+      ],
+      "answer": 1,
+      "explanation": "He gave them manna so they might understand that man lives on every word that comes from the mouth of the LORD.",
+      "ref": "Deut 8:3"
+    },
+    {
+      "id": "q2",
+      "prompt": "What does Moses fear Israel will say once they are rich?",
+      "choices": [
+        "The LORD has left us",
+        "The wilderness was better",
+        "Egypt was kinder to us",
+        "My own strength made this wealth"
+      ],
+      "answer": 3,
+      "explanation": "You might say in your heart, The power and strength of my hands have made this wealth for me.",
+      "ref": "Deut 8:17",
+      "page": 1
+    },
+    {
+      "id": "q3",
+      "prompt": "What are the people to do when they have eaten and are satisfied?",
+      "choices": [
+        "Bless the LORD for the good land",
+        "Store food for seven years",
+        "Fast for a day",
+        "Send gifts to the king"
+      ],
+      "answer": 0,
+      "explanation": "When you eat and are satisfied, you are to bless the LORD your God for the good land He has given you.",
+      "ref": "Deut 8:10",
+      "page": 1
+    },
+    {
+      "id": "q4",
+      "prompt": "How did Jesus answer the dare to turn stones into bread?",
+      "choices": [
+        "He called down fire",
+        "He said nothing at all",
+        "He quoted the line about bread alone",
+        "He turned the stones to dust"
+      ],
+      "answer": 2,
+      "explanation": "Jesus answered, It is written: Man shall not live on bread alone, but on every word that comes from the mouth of God.",
+      "ref": "Matt 4:4",
+      "page": 2
+    }
+  ],
+  "status": "draft"
+}

@@ -22,10 +22,24 @@
         }
       ]
     },
+    "setting": {
+      "text": "Deuteronomy is set on the plains of Moab, east of the Jordan, in the fortieth year after the exodus. Moses speaks to the generation about to cross the river, and the book ends with his death on Mount Nebo.",
+      "certainty": "scripture",
+      "refs": ["Deut 1:1-5", "Deut 34:1-5"]
+    },
     "date": {
       "text": "Most modern scholars date Deuteronomy between the 7th and 5th centuries BC.",
       "certainty": "consensus",
       "sources": ["wikipedia-book-of-deuteronomy"]
+    },
+    "manuscripts": {
+      "text": "Thirty-three copies of Deuteronomy were found among the Dead Sea Scrolls, which date from about the 3rd century BC to the 1st century AD. The Nash Papyrus, from about 150 to 100 BC, holds the Ten Commandments and the start of the Shema. The oldest complete Hebrew text is in the Leningrad Codex, copied in AD 1008.",
+      "certainty": "consensus",
+      "sources": [
+        "wikipedia-dead-sea-scrolls",
+        "wikipedia-nash-papyrus",
+        "wikipedia-leningrad-codex"
+      ]
     }
   },
   "storyPlace": "exodus",
@@ -52,9 +66,9 @@
   ],
   "tags": {
     "passages": ["Deut 1-34"],
-    "people": ["moses"],
-    "places": ["moab"],
-    "themes": ["law", "covenant", "love"]
+    "people": ["moses", "joshua"],
+    "places": ["moab", "jordan-river", "mount-nebo"],
+    "themes": ["law", "covenant", "love", "blessing"]
   },
   "status": "draft"
 }

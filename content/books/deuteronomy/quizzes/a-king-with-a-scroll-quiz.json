@@ -1,0 +1,58 @@
+{
+  "id": "a-king-with-a-scroll-quiz",
+  "idea": "a-king-with-a-scroll",
+  "book": "deuteronomy",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Who may be king over Israel?",
+      "choices": [
+        "Any strong foreigner",
+        "Only a priest",
+        "One of their own people, chosen by God",
+        "The oldest tribal leader"
+      ],
+      "answer": 2,
+      "explanation": "Appoint the king the LORD your God chooses, from among your brothers, not a foreigner.",
+      "ref": "Deut 17:15"
+    },
+    {
+      "id": "q2",
+      "prompt": "Which of these must the king not gather?",
+      "choices": ["Many horses", "Many scrolls", "Many judges", "Many altars"],
+      "answer": 0,
+      "explanation": "The king must not acquire many horses for himself or send the people back to Egypt for more.",
+      "ref": "Deut 17:16",
+      "page": 1
+    },
+    {
+      "id": "q3",
+      "prompt": "Why must the king not take many wives?",
+      "choices": [
+        "It would cost too much",
+        "The priests forbid it",
+        "Other kings would envy him",
+        "His heart would go astray"
+      ],
+      "answer": 3,
+      "explanation": "He must not take many wives for himself, lest his heart go astray.",
+      "ref": "Deut 17:17",
+      "page": 1
+    },
+    {
+      "id": "q4",
+      "prompt": "What must the king do when he takes the throne?",
+      "choices": [
+        "Build a new palace",
+        "Write himself a copy of the law",
+        "Count the army",
+        "Offer a thousand sacrifices"
+      ],
+      "answer": 1,
+      "explanation": "He must write for himself a copy of this instruction on a scroll in the presence of the Levitical priests.",
+      "ref": "Deut 17:18",
+      "page": 2
+    }
+  ],
+  "status": "draft"
+}

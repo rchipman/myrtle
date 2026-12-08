@@ -1,0 +1,63 @@
+{
+  "id": "the-view-from-nebo-quiz",
+  "idea": "the-view-from-nebo",
+  "book": "deuteronomy",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What does God show Moses from Mount Nebo?",
+      "choices": [
+        "The road back to Sinai",
+        "The armies of Canaan",
+        "The whole land he swore to give",
+        "The place of his grave"
+      ],
+      "answer": 2,
+      "explanation": "The LORD showed him the whole land, from Gilead as far as Dan.",
+      "ref": "Deut 34:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "What did God say when Moses pleaded to cross the Jordan?",
+      "choices": [
+        "That is enough; do not speak to Me again about this",
+        "You may cross for one day",
+        "Ask Joshua",
+        "Wait forty more days"
+      ],
+      "answer": 0,
+      "explanation": "That is enough, the LORD said. Do not speak to Me again about this matter.",
+      "ref": "Deut 3:26",
+      "page": 1
+    },
+    {
+      "id": "q3",
+      "prompt": "What does the text say about Moses' grave?",
+      "choices": [
+        "It is on top of Mount Nebo",
+        "It is in Jericho",
+        "Joshua marked it with stones",
+        "No one knows where it is"
+      ],
+      "answer": 3,
+      "explanation": "He was buried in a valley in the land of Moab, and no one to this day knows the location of his grave.",
+      "ref": "Deut 34:6",
+      "page": 2
+    },
+    {
+      "id": "q4",
+      "prompt": "How was Moses' health when he died at a hundred and twenty?",
+      "choices": [
+        "He was blind and weak",
+        "His eyes were not weak and his strength had not gone",
+        "He had been ill for a year",
+        "He could no longer speak"
+      ],
+      "answer": 1,
+      "explanation": "His eyes were not weak, and his vitality had not diminished.",
+      "ref": "Deut 34:7",
+      "page": 2
+    }
+  ],
+  "status": "draft"
+}

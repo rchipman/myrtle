@@ -1,0 +1,62 @@
+{
+  "id": "the-fewest-of-all-peoples-quiz",
+  "idea": "the-fewest-of-all-peoples",
+  "book": "deuteronomy",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Why does Moses say God chose Israel?",
+      "choices": [
+        "They were the largest nation",
+        "Because the LORD loved them and kept his oath",
+        "They were the wisest people",
+        "They had the strongest army"
+      ],
+      "answer": 1,
+      "explanation": "Because the LORD loved you and kept the oath He swore to your fathers, He brought you out.",
+      "ref": "Deut 7:8"
+    },
+    {
+      "id": "q2",
+      "prompt": "How does Moses describe Israel's size among the peoples?",
+      "choices": [
+        "The fewest of all",
+        "As many as the Egyptians",
+        "Twice the size of Moab",
+        "Too many to count"
+      ],
+      "answer": 0,
+      "explanation": "The LORD did not choose you because you were more numerous, for you were the fewest of all peoples.",
+      "ref": "Deut 7:7"
+    },
+    {
+      "id": "q3",
+      "prompt": "What must Israel not say once they hold the land?",
+      "choices": [
+        "The land is too small",
+        "Moses should have come with us",
+        "The LORD brought me in because of my righteousness",
+        "We should make a treaty"
+      ],
+      "answer": 2,
+      "explanation": "Do not say in your heart, Because of my righteousness the LORD has brought me in to possess this land.",
+      "ref": "Deut 9:4",
+      "page": 1
+    },
+    {
+      "id": "q4",
+      "prompt": "What did Moses do after he broke the tablets?",
+      "choices": [
+        "He left the camp for good",
+        "He chose a new high priest",
+        "He led the people back to Egypt",
+        "He prayed forty days and nights without food or water"
+      ],
+      "answer": 3,
+      "explanation": "He fell down before the LORD forty days and nights, and the LORD listened to him.",
+      "ref": "Deut 9:18-19",
+      "page": 2
+    }
+  ],
+  "status": "draft"
+}

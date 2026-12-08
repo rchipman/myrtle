@@ -1,0 +1,63 @@
+{
+  "id": "what-the-lord-asks-quiz",
+  "idea": "what-the-lord-asks",
+  "book": "deuteronomy",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What does Moses say the LORD asks of Israel?",
+      "choices": [
+        "A thousand burnt offerings",
+        "A temple of cedar",
+        "To fear him, love him and serve him with all the heart",
+        "To conquer every nation"
+      ],
+      "answer": 2,
+      "explanation": "What does the LORD ask of you but to fear Him, walk in His ways, love Him and serve Him with all your heart and soul?",
+      "ref": "Deut 10:12"
+    },
+    {
+      "id": "q2",
+      "prompt": "What does Moses tell the people to circumcise?",
+      "choices": [
+        "Their hearts",
+        "Their servants",
+        "Their fields",
+        "Their firstborn only"
+      ],
+      "answer": 0,
+      "explanation": "Circumcise your hearts, therefore, and stiffen your necks no more.",
+      "ref": "Deut 10:16",
+      "page": 1
+    },
+    {
+      "id": "q3",
+      "prompt": "Why must Israel love the foreigner?",
+      "choices": [
+        "Foreigners pay more tax",
+        "Foreigners own the land",
+        "The king commands it",
+        "They were foreigners themselves in Egypt"
+      ],
+      "answer": 3,
+      "explanation": "You also must love the foreigner, since you yourselves were foreigners in the land of Egypt.",
+      "ref": "Deut 10:19",
+      "page": 2
+    },
+    {
+      "id": "q4",
+      "prompt": "What does God give the foreigner, according to Moses?",
+      "choices": [
+        "Land and cattle",
+        "Food and clothing",
+        "Silver and gold",
+        "A seat at the gate"
+      ],
+      "answer": 1,
+      "explanation": "He loves the foreigner, giving him food and clothing.",
+      "ref": "Deut 10:18",
+      "page": 2
+    }
+  ],
+  "status": "draft"
+}

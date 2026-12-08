@@ -1,0 +1,58 @@
+{
+  "id": "eleven-days-forty-years-quiz",
+  "idea": "eleven-days-forty-years",
+  "book": "deuteronomy",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Where is Israel camped when Deuteronomy opens?",
+      "choices": [
+        "At the foot of Mount Sinai",
+        "East of the Jordan, in the land of Moab",
+        "At Kadesh-barnea",
+        "Beside the Red Sea"
+      ],
+      "answer": 1,
+      "explanation": "On the east side of the Jordan in the land of Moab, Moses began to explain this law.",
+      "ref": "Deut 1:5"
+    },
+    {
+      "id": "q2",
+      "prompt": "How long is the journey from Horeb to Kadesh-barnea?",
+      "choices": ["Eleven days", "Forty days", "Three months", "Seven weeks"],
+      "answer": 0,
+      "explanation": "It is an eleven-day journey from Horeb to Kadesh-barnea by way of Mount Seir.",
+      "ref": "Deut 1:2",
+      "page": 1
+    },
+    {
+      "id": "q3",
+      "prompt": "What did the people say in their tents at Kadesh?",
+      "choices": [
+        "The land is too poor to farm",
+        "Moses has lost his way",
+        "The LORD hates us",
+        "We should have stayed at Horeb"
+      ],
+      "answer": 2,
+      "explanation": "They grumbled that the LORD hated them and had brought them out of Egypt to be destroyed.",
+      "ref": "Deut 1:27",
+      "page": 1
+    },
+    {
+      "id": "q4",
+      "prompt": "How does Moses picture God's care in the wilderness?",
+      "choices": [
+        "As a king guarding his city",
+        "As a shepherd counting sheep",
+        "As a potter shaping clay",
+        "As a man carrying his son"
+      ],
+      "answer": 3,
+      "explanation": "The LORD your God carried you, as a man carries his son, all the way you traveled.",
+      "ref": "Deut 1:31",
+      "page": 2
+    }
+  ],
+  "status": "draft"
+}

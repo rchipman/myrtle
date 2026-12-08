@@ -1,0 +1,63 @@
+{
+  "id": "hear-o-israel-quiz",
+  "idea": "hear-o-israel",
+  "book": "deuteronomy",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "How is Israel to love the LORD?",
+      "choices": [
+        "With sacrifices and offerings",
+        "With all their heart, soul and strength",
+        "With fear and silence",
+        "With songs at the tabernacle"
+      ],
+      "answer": 1,
+      "explanation": "You shall love the LORD your God with all your heart and with all your soul and with all your strength.",
+      "ref": "Deut 6:5"
+    },
+    {
+      "id": "q2",
+      "prompt": "When are parents to talk about these words with their children?",
+      "choices": [
+        "Only on the Sabbath",
+        "Only at the feasts",
+        "At home, on the road, lying down and getting up",
+        "Once a year at Passover"
+      ],
+      "answer": 2,
+      "explanation": "Speak of them when you sit at home and when you walk along the road, when you lie down and when you get up.",
+      "ref": "Deut 6:7",
+      "page": 1
+    },
+    {
+      "id": "q3",
+      "prompt": "Where are the words to be written?",
+      "choices": [
+        "On the doorposts of the house and on the gates",
+        "On the walls of the tabernacle",
+        "On the stones of the altar",
+        "On the king's crown"
+      ],
+      "answer": 0,
+      "explanation": "Write them on the doorposts of your houses and on your gates.",
+      "ref": "Deut 6:9",
+      "page": 1
+    },
+    {
+      "id": "q4",
+      "prompt": "What did Jesus join to this command when asked which is the most important?",
+      "choices": [
+        "Honor your father and mother",
+        "Remember the Sabbath",
+        "You shall not murder",
+        "Love your neighbor as yourself"
+      ],
+      "answer": 3,
+      "explanation": "The second is this: Love your neighbor as yourself. No other commandment is greater than these.",
+      "ref": "Mark 12:31",
+      "page": 2
+    }
+  ],
+  "status": "draft"
+}

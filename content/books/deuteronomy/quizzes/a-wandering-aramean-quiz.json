@@ -1,0 +1,63 @@
+{
+  "id": "a-wandering-aramean-quiz",
+  "idea": "a-wandering-aramean",
+  "book": "deuteronomy",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What is the farmer to bring to the priest?",
+      "choices": [
+        "A tenth of his silver",
+        "The first of his produce in a basket",
+        "A lamb without blemish",
+        "A written scroll"
+      ],
+      "answer": 1,
+      "explanation": "Take some of the firstfruits of all your produce and put them in a basket.",
+      "ref": "Deut 26:2"
+    },
+    {
+      "id": "q2",
+      "prompt": "How does the farmer's declaration begin?",
+      "choices": [
+        "Hear, O Israel",
+        "The LORD is my shepherd",
+        "My father was a wandering Aramean",
+        "Blessed is the man"
+      ],
+      "answer": 2,
+      "explanation": "You are to declare, My father was a wandering Aramean, and he went down to Egypt few in number.",
+      "ref": "Deut 26:5",
+      "page": 1
+    },
+    {
+      "id": "q3",
+      "prompt": "Who is to rejoice with the farmer in the good things God has given?",
+      "choices": [
+        "The Levite and the foreigner",
+        "Only his own sons",
+        "The king's officials",
+        "The elders of the tribe"
+      ],
+      "answer": 0,
+      "explanation": "You shall rejoice, you, the Levite, and the foreigner dwelling among you.",
+      "ref": "Deut 26:11",
+      "page": 2
+    },
+    {
+      "id": "q4",
+      "prompt": "Who receives the tithe of the third year?",
+      "choices": [
+        "The king and his army",
+        "The priests alone",
+        "The builders of the altar",
+        "The Levite, the foreigner, the fatherless and the widow"
+      ],
+      "answer": 3,
+      "explanation": "Give it to the Levite, the foreigner, the fatherless and the widow, that they may eat and be filled.",
+      "ref": "Deut 26:12",
+      "page": 2
+    }
+  ],
+  "status": "draft"
+}
