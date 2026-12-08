@@ -28,11 +28,13 @@ import {
   MINI_STOP,
   type MiniChapter,
   type MiniClaim,
+  type MiniContext,
   type MiniHandoff,
 } from "@/lib/mini-reader";
 import { readTranslation } from "@/lib/translation";
 import { readMix } from "./sound-mix";
 import { useSoundBed } from "./sound-bed";
+import { MiniContextPanel } from "./mini-context";
 
 type Piece = { src: string; start: number; end: number; at: number };
 
@@ -59,6 +61,9 @@ export function MiniReader() {
   const [now, setNow] = useState(0);
   const [open, setOpen] = useState(false);
   const [text, setText] = useState<Record<string, string>>();
+  /** The open panel: the chapter's words, or what it touches. */
+  const [tab, setTab] = useState<"text" | "context">("text");
+  const [context, setContext] = useState<{ key: string; c?: MiniContext }>();
   const [failed, setFailed] = useState(false);
   const list = useRef<HTMLOListElement>(null);
 
@@ -286,6 +291,19 @@ export function MiniReader() {
     };
   }, [open, chapter, text]);
 
+  // what the chapter touches, ready for when it is asked for
+  const ctxKey = chapter && `${chapter.book}/${chapter.chapter}`;
+  useEffect(() => {
+    if (!ctxKey || context?.key === ctxKey) return;
+    let gone = false;
+    void fetch(`/api/chapter-context/${ctxKey}`)
+      .then((r) => (r.ok ? (r.json() as Promise<MiniContext>) : undefined))
+      .then((c) => !gone && setContext({ key: ctxKey, c }));
+    return () => {
+      gone = true;
+    };
+  }, [ctxKey, context?.key]);
+
   // the verse being read stays in view in the open panel
   useEffect(() => {
     const ol = list.current;
@@ -342,6 +360,43 @@ export function MiniReader() {
     >
       <div className="overflow-hidden rounded-2xl border border-rule bg-surface-raised/95 shadow-raised backdrop-blur-sm">
         {open && (
+          <div
+            role="tablist"
+            aria-label="Show"
+            className="flex gap-1 border-b border-rule px-3 pt-2"
+          >
+            {(
+              [
+                ["text", "The text"],
+                ["context", "In this chapter"],
+              ] as const
+            ).map(([id, name]) => (
+              <button
+                key={id}
+                type="button"
+                role="tab"
+                aria-selected={tab === id}
+                onClick={() => setTab(id)}
+                className={cn(
+                  "-mb-px border-b-2 px-2 pb-1.5 text-xs font-medium transition-colors focus-visible:outline-2 focus-visible:outline-focus",
+                  tab === id
+                    ? "border-ink text-ink"
+                    : "border-transparent text-ink-muted hover:text-ink",
+                )}
+              >
+                {name}
+              </button>
+            ))}
+          </div>
+        )}
+        {open && tab === "context" && (
+          <MiniContextPanel
+            context={context?.key === ctxKey ? context?.c : undefined}
+            loading={context?.key !== ctxKey}
+            verse={verse?.v ?? 1}
+          />
+        )}
+        {open && tab === "text" && (
           <ol
             ref={list}
             onClick={pickVerse}

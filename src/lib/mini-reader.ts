@@ -22,6 +22,33 @@ export type MiniChapter = {
   beds?: Bed[];
 };
 
+/** A place or person the chapter names, for the mini reader's "In this chapter". */
+export type MiniName = {
+  id: string;
+  name: string;
+  /** The verses that name them: lit while one of them is read. */
+  verses: number[];
+  about?: string;
+  /** Our deep dive on them, else their glossary entry; none for a name we
+   * have not written up. */
+  href?: string;
+  /** A place we have located: it on the Atlas. */
+  atlas?: string;
+  img?: string;
+};
+
+export type MiniLink = { href: string; title: string };
+
+/** What a chapter read aloud touches (src/lib/content/mini-context.ts). */
+export type MiniContext = {
+  era?: MiniLink;
+  book?: MiniLink;
+  places: MiniName[];
+  people: MiniName[];
+  dives: MiniLink[];
+  journeys: MiniLink[];
+};
+
 /** The reading handed over: where it had got to on the chapter's clock. */
 export type MiniHandoff = MiniChapter & {
   at: number;
