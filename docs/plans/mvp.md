@@ -122,6 +122,7 @@ Research uses no more than 2 sub-agents at a time (Rob).
 - New AI art (the art-needed log keeps growing)
 - World history and church history beyond the Beyond paths (M5)
 - Culture and music (M6)
+- A history panel on My Journey: past reviews and quiz scores over time (Rob, 2026-12-08)
 
 ## After the MVP: a roadmap page
 

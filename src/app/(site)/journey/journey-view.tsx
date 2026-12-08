@@ -15,7 +15,6 @@ import {
   Highlighter,
   Layers,
   Map as MapIcon,
-  RotateCcw,
   Upload,
   Settings2,
   type LucideIcon,
@@ -249,6 +248,21 @@ function Hub({
     (b) => b.chaptersTotal > 0 && b.chaptersRead === b.chaptersTotal,
   ).length;
   const due = j.due.filter((c) => questionKey(c.quiz, c.q) in review).length;
+  const cardsWaiting = j.waiting || j.pending.length > 0;
+  const reviewLink =
+    cardsWaiting || due > 0
+      ? {
+          href: cardsWaiting ? "/journey/review" : "/journey/due",
+          count: due,
+          detail: j.waiting
+            ? "Your next stop is ready: a short review opens the way"
+            : cardsWaiting
+              ? "A short review of your cards is ready"
+              : due === 1
+                ? "1 question is ready"
+                : `${due} questions are ready`,
+        }
+      : undefined;
   const awards = data.awards.filter((a) => !isBookmark(a) && a.kind !== "book");
   const earned = new Set(j.earned.map((a) => a.id));
   const awardsEarned = awards.filter((a) => earned.has(a.id)).length;
@@ -342,7 +356,7 @@ function Hub({
         )}
       </section>
 
-      {last && (
+      {(last || reviewLink) && (
         <div
           className={cn(
             CARD,
@@ -351,13 +365,34 @@ function Hub({
         >
           <div className="min-w-0">
             <p className="type-ui-overline text-ink-muted">
-              Pick up where you left off
+              {last ? "Pick up where you left off" : "Ready for you"}
             </p>
             <p className="mt-1 font-reading text-lg leading-snug">
-              {last.title}
+              {last?.title ?? reviewLink?.detail}
             </p>
           </div>
-          <ButtonLink href={last.href}>Continue reading</ButtonLink>
+          {/* One way into review, beside reading (Rob, 2026-12-08: "card
+              review and review now should be combined and moved up as a
+              secondary button"): the milestone card review while one is
+              waiting, else the questions due today. */}
+          <div className="flex flex-wrap gap-2">
+            {reviewLink && (
+              <ButtonLink
+                href={reviewLink.href}
+                variant={last ? "secondary" : "primary"}
+                aria-label={`Review: ${reviewLink.detail}`}
+                title={reviewLink.detail}
+              >
+                Review
+                {reviewLink.count > 0 && (
+                  <span className="ml-1.5 rounded-full bg-ink px-1.5 text-xs leading-5 font-medium text-surface tabular-nums">
+                    {reviewLink.count}
+                  </span>
+                )}
+              </ButtonLink>
+            )}
+            {last && <ButtonLink href={last.href}>Continue reading</ButtonLink>}
+          </div>
         </div>
       )}
 
@@ -381,31 +416,6 @@ function Hub({
               );
             })}
           </HubRow>
-          {(j.waiting || j.pending.length > 0) && (
-            <HubRow
-              href="/journey/review"
-              icon={Layers}
-              title="Card review"
-              detail={
-                j.waiting
-                  ? "Your next stop is ready: a short review opens the way"
-                  : "A short review of your cards is ready"
-              }
-            />
-          )}
-          <HubRow
-            href="/journey/due"
-            icon={RotateCcw}
-            title="Review now"
-            detail={
-              due === 0
-                ? "Nothing due today"
-                : due === 1
-                  ? "1 question is ready"
-                  : `${due} questions are ready`
-            }
-            badge={due > 0 ? due : undefined}
-          />
           <HubRow
             href="/journey/cards"
             icon={Layers}
