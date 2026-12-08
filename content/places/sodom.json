@@ -1,0 +1,49 @@
+{
+  "kind": "place",
+  "id": "sodom",
+  "name": "Sodom",
+  "say": {
+    "respell": "SOD-um"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "סְדֹם",
+    "translit": "Sedom"
+  },
+  "aliases": [],
+  "placeholder": "place-patriarchs",
+  "summary": "A city of the plain near the Dead Sea where Lot settled, destroyed with Gomorrah in Genesis 19. Later prophets name it as the picture of sudden, complete judgment.",
+  "claims": [
+    {
+      "text": "Lot pitched his tent toward Sodom, whose people were very wicked.",
+      "certainty": "scripture",
+      "refs": ["Gen 13:12-13"]
+    },
+    {
+      "text": "The LORD rained burning sulfur on Sodom and Gomorrah.",
+      "certainty": "scripture",
+      "refs": ["Gen 19:24-25"]
+    },
+    {
+      "text": "Lamentations says Jerusalem's punishment was greater than Sodom's, which was overthrown in an instant.",
+      "certainty": "scripture",
+      "refs": ["Lam 4:6"]
+    },
+    {
+      "text": "Its site is unknown. Some place it beside the Dead Sea at sites such as Bab edh-Dhra, or under the sea's southern basin, but the evidence is inconclusive.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-sodom-and-gomorrah"]
+    }
+  ],
+  "tags": {
+    "passages": ["Gen 13:10-13", "Gen 19:1-29", "Lam 4:6"],
+    "people": ["abraham"]
+  },
+  "location": {
+    "lat": 31.20849,
+    "lon": 35.449223,
+    "confidence": "uncertain",
+    "sources": ["openbible-geocoding"]
+  },
+  "status": "draft"
+}

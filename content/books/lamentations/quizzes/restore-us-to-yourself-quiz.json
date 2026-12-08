@@ -1,0 +1,59 @@
+{
+  "id": "restore-us-to-yourself-quiz",
+  "idea": "restore-us-to-yourself",
+  "book": "lamentations",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What must the people now pay for, according to verse 4?",
+      "choices": [
+        "Their land and houses",
+        "Their water and wood",
+        "Their bread and wine",
+        "Their oil and salt"
+      ],
+      "answer": 1,
+      "explanation": "We must buy the water we drink; our wood comes at a price.",
+      "ref": "Lam 5:4",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What do the people say about their fathers in verse 7?",
+      "choices": [
+        "They were righteous",
+        "They sinned, and we bear their punishment",
+        "They fled to Egypt",
+        "They rebuilt the walls"
+      ],
+      "answer": 1,
+      "explanation": "Our fathers sinned and are no more, but we bear their punishment.",
+      "ref": "Lam 5:7",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "What prowls on Mount Zion in verse 18?",
+      "choices": ["Lions", "Jackals", "Foxes", "Wolves"],
+      "answer": 2,
+      "explanation": "patrolled by foxes",
+      "ref": "Lam 5:18",
+      "page": 1
+    },
+    {
+      "id": "q4",
+      "prompt": "Why do synagogue readers repeat verse 21 after verse 22?",
+      "choices": [
+        "So the reading ends with hope",
+        "Because verse 22 is missing in Hebrew",
+        "To make 23 verses",
+        "Because verse 21 was added later"
+      ],
+      "answer": 0,
+      "explanation": "Restore us to Yourself, O LORD, so we may return",
+      "ref": "Lam 5:21",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "the-lord-like-an-enemy-quiz",
+  "idea": "the-lord-like-an-enemy",
+  "book": "lamentations",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What does the poet say the Lord has become like?",
+      "choices": ["A shepherd", "An enemy", "A stranger", "A king in exile"],
+      "answer": 1,
+      "explanation": "The Lord is like an enemy",
+      "ref": "Lam 2:5",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What was wrong with the visions of the prophets?",
+      "choices": [
+        "They were too frightening",
+        "They were empty and deceptive",
+        "They were written down too late",
+        "They were only for the king"
+      ],
+      "answer": 1,
+      "explanation": "The visions of your prophets were empty and deceptive",
+      "ref": "Lam 2:14",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "How is the city told to pour out her heart?",
+      "choices": ["Like oil", "Like wine", "Like water", "Like blood"],
+      "answer": 2,
+      "explanation": "Pour out your heart like water in the presence of the Lord.",
+      "ref": "Lam 2:19",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

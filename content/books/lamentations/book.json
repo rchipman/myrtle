@@ -1,0 +1,101 @@
+{
+  "id": "lamentations",
+  "osis": "Lam",
+  "title": "Lamentations",
+  "genre": "prophets",
+  "bigIdea": "Five poems of grief for Jerusalem after the Babylonians burned it. In the middle of the ruins, one voice remembers that the LORD's mercies are new every morning.",
+  "context": {
+    "author": {
+      "text": "The book does not name its author. Jewish and Christian tradition gave it to the prophet Jeremiah, and many modern scholars think it is the work of one or more unnamed poets.",
+      "certainty": "debated",
+      "sources": [
+        "wikipedia-book-of-lamentations",
+        "je-lamentations",
+        "talmud-bava-batra-14b-15a"
+      ],
+      "positions": [
+        {
+          "label": "Jeremiah wrote it",
+          "text": "The Talmud (Bava Batra 15a) says Jeremiah wrote Lamentations, and the Greek Septuagint opens the book with a line saying Jeremiah sat weeping and spoke this lament. Rashi even said it was the scroll King Jehoiakim burned in Jeremiah 36. The tradition may go back to 2 Chronicles 35:25, which says Jeremiah wrote laments for King Josiah.",
+          "sources": [
+            "talmud-bava-batra-14b-15a",
+            "brenton-lamentations-1",
+            "rashi-lamentations-1-1",
+            "je-lamentations"
+          ]
+        },
+        {
+          "label": "Unnamed poets",
+          "text": "By the 1800s German scholars doubted that Jeremiah wrote it, and today most scholars think the author is unknown. They point out that the book sits among the Writings in the Hebrew Bible, not beside Jeremiah, and that 2:9 says the prophets had no vision, an odd thing for a prophet to say.",
+          "sources": ["wikipedia-book-of-lamentations", "je-lamentations"]
+        },
+        {
+          "label": "One poet or several?",
+          "text": "Scholars who doubt Jeremiah still disagree among themselves. Some think each poem had its own poet, since the speaker changes from a woman in chapters 1 and 2 to a man in chapter 3. Others point to the shared style, words and setting and think one poet wrote them all.",
+          "sources": ["wikipedia-book-of-lamentations", "je-lamentations"]
+        }
+      ]
+    },
+    "setting": {
+      "text": "The Babylonian army besieged Jerusalem, broke through its walls, burned the temple and the city, and took many of its people into exile. The poems speak from the ruins: empty roads to Zion, hungry children in the streets, and a king captured.",
+      "certainty": "scripture",
+      "refs": ["2Kgs 25:1-11", "Jer 52:12-15", "Lam 1:3-4", "Lam 4:20"]
+    },
+    "date": {
+      "text": "Most scholars date the poems soon after Jerusalem fell in about 587 or 586 BC, and before the temple was rebuilt in about 516 BC. Some older critics thought chapters 1, 3 and 5 came later in the exile. The order of the letters in chapters 2 to 4 follows an older form of the Hebrew alphabet.",
+      "certainty": "consensus",
+      "sources": [
+        "wikipedia-book-of-lamentations",
+        "je-lamentations",
+        "wikipedia-siege-of-jerusalem-587-bc"
+      ]
+    },
+    "manuscripts": {
+      "text": "Four small Hebrew copies of Lamentations were found among the Dead Sea Scrolls, the oldest from about 30 to 1 BC. The Greek Septuagint survives in the great codices Vaticanus and Sinaiticus from the 300s AD. The oldest complete Hebrew copy is the Leningrad Codex of about 1008, since Lamentations has been missing from the Aleppo Codex since 1947.",
+      "certainty": "consensus",
+      "sources": [
+        "wikipedia-book-of-lamentations",
+        "wikipedia-dead-sea-scrolls",
+        "wikipedia-leningrad-codex",
+        "wikipedia-aleppo-codex"
+      ]
+    }
+  },
+  "storyPlace": "exile",
+  "readingMinutes": 15,
+  "arcs": [
+    {
+      "id": "the-city-weeps",
+      "title": "The city weeps",
+      "range": "Lam 1-2",
+      "summary": "Jerusalem sits alone like a widow, with no one to comfort her. The poet sees the LORD's anger in the broken walls and the children fainting in the streets."
+    },
+    {
+      "id": "hope-in-the-dark",
+      "title": "Hope in the dark",
+      "range": "Lam 3",
+      "summary": "One man tells how God's hand has crushed him. Then, at the very center of the book, he remembers that God's mercies are new every morning."
+    },
+    {
+      "id": "remember-us",
+      "title": "Remember us, O LORD",
+      "range": "Lam 4-5",
+      "summary": "The gold has grown dim and the king is captured. The book ends as a whole people prays to be brought back, and asks whether God has rejected them."
+    }
+  ],
+  "tags": {
+    "passages": [
+      "Lam 1:1",
+      "Lam 1:12",
+      "Lam 2:1",
+      "Lam 3:22-23",
+      "Lam 4:1",
+      "Lam 4:20",
+      "Lam 5:21-22"
+    ],
+    "people": ["jeremiah", "zedekiah", "nebuchadnezzar", "josiah"],
+    "places": ["jerusalem", "zion", "jerusalem-temple", "babylon", "edom"],
+    "themes": ["sin", "hope", "forgiveness"]
+  },
+  "status": "draft"
+}

@@ -1,0 +1,102 @@
+{
+  "id": "an-alphabet-of-tears",
+  "book": "lamentations",
+  "arc": "hope-in-the-dark",
+  "order": 4,
+  "title": "An alphabet of tears",
+  "body": [
+    "In Hebrew, the first four poems are alphabet poems, also called acrostics. Each verse of chapters 1, 2 and 4 begins with the next of the 22 letters of the Hebrew alphabet. Chapter 3 gives each letter three lines, which is why it has 66 verses. Chapter 5 has 22 lines too, but they do not follow the alphabet. English Bibles cannot show any of this.",
+    "Why write grief in alphabet order? Readers differ. Many see a sign of completeness, sorrow told from A to Z. An early editor of Jerome's Latin Bible thought such poems helped people learn them by heart. The rabbis of Eikhah Rabbah said Israel broke the law from the first letter to the last, so the lament runs the same way.",
+    "In chapters 2, 3 and 4 the letter pe comes before ayin, the reverse of the usual order. A copy of chapter 1 among the Dead Sea Scrolls does the same. Many scholars think this was an older order of the alphabet. The rabbis gave a reason of their own: pe means mouth and ayin means eye, and the people spoke with their mouths what their eyes had not seen.",
+    "Most lines also follow a beat called the qinah, the Hebrew word for a funeral song. A longer half-line of three beats is answered by a shorter one of two, so each line seems to stumble. The German scholar Karl Budde named the pattern in 1882. Chapter 5 drops this beat as well, and the book ends as a plain prayer."
+  ],
+  "heads": ["From A to Z", "Two letters swapped", "A limping beat"],
+  "verses": ["Lam 3:1-3", "Lam 1:22", "Lam 2:16-17", "Lam 5:1"],
+  "deeper": [
+    "Other alphabet poems in the Bible include Psalms 25, 34, 111, 112, 119 and 145, and the poem about the capable wife in Proverbs 31:10-31. Psalm 119 gives each letter eight verses.",
+    "Few English translations try to keep the qinah beat. Robert Alter's translation and the New American Bible Revised Edition are among those that do."
+  ],
+  "quotes": [
+    {
+      "ref": "Lam 2:1",
+      "translation": "BSB",
+      "text": "How the Lord has covered the Daughter of Zion with the cloud of His anger!"
+    },
+    {
+      "ref": "Lam 1:22",
+      "translation": "BSB",
+      "text": "For my groans are many, and my heart is faint."
+    }
+  ],
+  "whereToRead": ["Lam 3:1-66", "Ps 119:1-16", "Prov 31:10-31"],
+  "claims": [
+    {
+      "text": "Chapters 1, 2 and 4 each have 22 verses, one for each Hebrew letter in order, and chapter 3 gives each letter three verses.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-book-of-lamentations", "wikipedia-acrostic"]
+    },
+    {
+      "text": "Readers differ on why the poems follow the alphabet.",
+      "certainty": "debated",
+      "sources": [
+        "wikipedia-book-of-lamentations",
+        "jerome-preface-samuel-kings",
+        "je-lamentations"
+      ],
+      "positions": [
+        {
+          "label": "Completeness",
+          "text": "The alphabet is a sign of completeness, grief told from first letter to last.",
+          "sources": ["wikipedia-book-of-lamentations"]
+        },
+        {
+          "label": "A help to memory",
+          "text": "An early editor of Jerome thought alphabet poems helped people learn them by heart.",
+          "sources": ["jerome-preface-samuel-kings"]
+        },
+        {
+          "label": "Sin from aleph to tav",
+          "text": "The rabbis said Israel broke the law from the first letter to the last, so the lament follows the letters too.",
+          "sources": ["je-lamentations", "sefaria-eikhah-rabbah-1-1"]
+        }
+      ]
+    },
+    {
+      "text": "In chapters 2 to 4 pe comes before ayin, and a Dead Sea Scrolls copy of chapter 1 has the same order; many scholars think it is an older order of the alphabet.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-book-of-lamentations"]
+    },
+    {
+      "text": "The rabbis explained the order as the people speaking with the mouth what the eye had not seen.",
+      "certainty": "tradition",
+      "sources": ["je-lamentations"]
+    },
+    {
+      "text": "Karl Budde named the qinah meter, a line of three beats answered by two, in 1882.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-karl-budde", "je-kinah"]
+    },
+    {
+      "text": "Alphabet poems also appear in Psalms 25, 34, 111, 112, 119 and 145 and in Proverbs 31:10-31.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-acrostic"]
+    }
+  ],
+  "tags": {
+    "passages": [
+      "Lam 1:1-22",
+      "Lam 2:16-17",
+      "Lam 3:1-66",
+      "Ps 119:1-176",
+      "Prov 31:10-31"
+    ],
+    "people": [],
+    "places": [],
+    "themes": ["sin"]
+  },
+  "card": {
+    "summary": "Four of the five poems are Hebrew alphabet poems, each verse starting with the next letter: grief told from A to Z.",
+    "quote": 0
+  },
+  "status": "draft"
+}

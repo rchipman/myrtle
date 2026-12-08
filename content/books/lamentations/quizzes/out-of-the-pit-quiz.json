@@ -1,0 +1,50 @@
+{
+  "id": "out-of-the-pit-quiz",
+  "idea": "out-of-the-pit",
+  "book": "lamentations",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What do the people say after confessing their sin in verse 42?",
+      "choices": [
+        "You have forgiven us",
+        "You have not forgiven",
+        "We are not to blame",
+        "Our kings are to blame"
+      ],
+      "answer": 1,
+      "explanation": "We have sinned and rebelled; You have not forgiven.",
+      "ref": "Lam 3:42",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What did the man's enemies do to him?",
+      "choices": [
+        "Sold him to Egypt",
+        "Dropped him alive into a pit",
+        "Locked him in the temple",
+        "Took him to Babylon"
+      ],
+      "answer": 1,
+      "explanation": "They dropped me alive into a pit and cast stones upon me.",
+      "ref": "Lam 3:53",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "What did the LORD say when he drew near?",
+      "choices": [
+        "Go to Babylon",
+        "Do not be afraid",
+        "Return to Me",
+        "I have rejected you"
+      ],
+      "answer": 1,
+      "explanation": "You said, “Do not be afraid.”",
+      "ref": "Lam 3:57",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

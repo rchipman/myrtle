@@ -1,0 +1,42 @@
+{
+  "id": "lamentations-chapter-4",
+  "book": "lamentations",
+  "chapter": 4,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What are the precious sons of Zion now treated as?",
+      "choices": [
+        "Slaves of Egypt",
+        "Jars of clay",
+        "Priests of Babylon",
+        "Kings of the nations"
+      ],
+      "answer": 1,
+      "explanation": "are now esteemed as jars of clay",
+      "ref": "Lam 4:2"
+    },
+    {
+      "id": "q2",
+      "prompt": "What bird does the poet compare the cruel daughter of his people to?",
+      "choices": ["An eagle", "A dove", "An ostrich", "A raven"],
+      "answer": 2,
+      "explanation": "like an ostrich in the wilderness",
+      "ref": "Lam 4:3"
+    },
+    {
+      "id": "q3",
+      "prompt": "What did the kings of the earth not believe could happen?",
+      "choices": [
+        "That an enemy could enter the gates of Jerusalem",
+        "That Babylon could fall",
+        "That the temple was built",
+        "That Judah had a king"
+      ],
+      "answer": 0,
+      "explanation": "that an enemy or a foe could enter the gates of Jerusalem",
+      "ref": "Lam 4:12"
+    }
+  ],
+  "status": "draft"
+}

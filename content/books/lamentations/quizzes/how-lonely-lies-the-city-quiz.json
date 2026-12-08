@@ -1,0 +1,49 @@
+{
+  "id": "how-lonely-lies-the-city-quiz",
+  "idea": "how-lonely-lies-the-city",
+  "book": "lamentations",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What does the Hebrew word eikhah, the book's first word, mean?",
+      "choices": ["How", "Why", "Woe", "Remember"],
+      "answer": 0,
+      "explanation": "How lonely lies the city",
+      "ref": "Lam 1:1",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What does the city become in verse 1?",
+      "choices": ["A queen", "A widow", "A bride", "A mother of many"],
+      "answer": 1,
+      "explanation": "She who was great among the nations has become a widow.",
+      "ref": "Lam 1:1",
+      "page": 1
+    },
+    {
+      "id": "q3",
+      "prompt": "Why do the roads to Zion mourn?",
+      "choices": [
+        "They were washed away",
+        "No one comes to the appointed feasts",
+        "The enemy blocked them",
+        "The king closed the gates"
+      ],
+      "answer": 1,
+      "explanation": "because no one comes to her appointed feasts",
+      "ref": "Lam 1:4",
+      "page": 1
+    },
+    {
+      "id": "q4",
+      "prompt": "On which day do Jews read Lamentations?",
+      "choices": ["Passover", "Yom Kippur", "Tisha B'Av", "Purim"],
+      "answer": 2,
+      "explanation": "How lonely lies the city, once so full of people!",
+      "ref": "Lam 1:1",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

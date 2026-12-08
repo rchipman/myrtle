@@ -1,0 +1,64 @@
+{
+  "id": "is-this-nothing-to-you-quiz",
+  "idea": "is-this-nothing-to-you",
+  "book": "lamentations",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Whom does the city call to in verse 12?",
+      "choices": [
+        "Her priests",
+        "All who pass by",
+        "The king of Babylon",
+        "Her children"
+      ],
+      "answer": 1,
+      "explanation": "Is this nothing to you, all you who pass by?",
+      "ref": "Lam 1:12",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What does the city say about the LORD in verse 18?",
+      "choices": [
+        "He is righteous, and she rebelled",
+        "He forgot her",
+        "He was too weak to save her",
+        "He has no part in her trouble"
+      ],
+      "answer": 0,
+      "explanation": "The LORD is righteous, yet I rebelled against His command.",
+      "ref": "Lam 1:18",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "What picture does verse 15 use for the Lord's judgment?",
+      "choices": [
+        "A potter breaking a jar",
+        "A shepherd losing sheep",
+        "Grapes trampled in a winepress",
+        "A storm at sea"
+      ],
+      "answer": 2,
+      "explanation": "Like grapes in a winepress, the Lord has trampled the Virgin Daughter of Judah.",
+      "ref": "Lam 1:15",
+      "page": 1
+    },
+    {
+      "id": "q4",
+      "prompt": "Which famous oratorio sets verse 12?",
+      "choices": [
+        "Haydn's Creation",
+        "Handel's Messiah",
+        "Bach's Mass in B minor",
+        "Mendelssohn's Elijah"
+      ],
+      "answer": 1,
+      "explanation": "Is there any sorrow like mine",
+      "ref": "Lam 1:12",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "lamentations-chapter-5",
+  "book": "lamentations",
+  "chapter": 5,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Whom do the people say they submitted to for bread?",
+      "choices": [
+        "Edom and Moab",
+        "Egypt and Assyria",
+        "Tyre and Sidon",
+        "Persia and Media"
+      ],
+      "answer": 1,
+      "explanation": "We submitted to Egypt and Assyria to get enough bread.",
+      "ref": "Lam 5:6"
+    },
+    {
+      "id": "q2",
+      "prompt": "What has happened to the young men's music?",
+      "choices": [
+        "It is played in Babylon",
+        "It has stopped",
+        "It is louder than before",
+        "It is sung in the temple"
+      ],
+      "answer": 1,
+      "explanation": "the young men have stopped their music",
+      "ref": "Lam 5:14"
+    },
+    {
+      "id": "q3",
+      "prompt": "What do the people say about the LORD's reign?",
+      "choices": [
+        "It has ended",
+        "It is only in heaven",
+        "He reigns forever",
+        "It will begin after the exile"
+      ],
+      "answer": 2,
+      "explanation": "You, O LORD, reign forever",
+      "ref": "Lam 5:19"
+    }
+  ],
+  "status": "draft"
+}

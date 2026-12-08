@@ -1,0 +1,56 @@
+{
+  "kind": "place",
+  "id": "uz",
+  "name": "Uz",
+  "say": {
+    "respell": "UZ"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "עוּץ",
+    "translit": "ʿUts"
+  },
+  "aliases": ["the land of Uz"],
+  "placeholder": "place-patriarchs",
+  "summary": "The land where Job lived. Lamentations places the Daughter of Edom in the land of Uz, but where it lay, in Edom or in Aram, is debated.",
+  "claims": [
+    {
+      "text": "There was a man in the land of Uz whose name was Job.",
+      "certainty": "scripture",
+      "refs": ["Job 1:1"]
+    },
+    {
+      "text": "Lamentations speaks of the Daughter of Edom who dwells in the land of Uz.",
+      "certainty": "scripture",
+      "refs": ["Lam 4:21"]
+    },
+    {
+      "text": "Where Uz lay is debated.",
+      "certainty": "debated",
+      "sources": ["wikipedia-land-of-uz"],
+      "positions": [
+        {
+          "label": "In Edom",
+          "text": "Lamentations 4:21 ties Uz to Edom, in what is now southern Jordan.",
+          "sources": ["wikipedia-land-of-uz"]
+        },
+        {
+          "label": "In Aram",
+          "text": "Genesis names Uz as a son of Aram, and Rashi and a Dead Sea scroll place Uz in Aram, to the north.",
+          "sources": ["wikipedia-land-of-uz"]
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "passages": ["Job 1:1", "Jer 25:20", "Lam 4:21"],
+    "people": []
+  },
+  "location": {
+    "lat": 30.745843,
+    "lon": 35.603919,
+    "confidence": "uncertain",
+    "sources": ["openbible-geocoding"]
+  },
+  "status": "draft"
+}
