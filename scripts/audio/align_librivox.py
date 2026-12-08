@@ -24,6 +24,11 @@ of the next, a "*" between verses taking the notices at the join; its
 timings list both stretches as "pieces", on one clock that runs through
 them, and the reader hands over from one file to the next.
 
+Exodus 22 is not in the recording: part 7, titled "Ch. 11 - 22", ends
+with 21:36 and part 8 opens with 23:1 (heard 2026-12-07), so it has no KJV
+timings: there the KJV text shows without its player (the BSB still
+plays).
+
 Needs torch, torchaudio and soundfile (a scratch venv) and ffmpeg.
 """
 
@@ -45,7 +50,7 @@ ITEM = "https://archive.org/download/bible_kjv_complete_2001_librivox"
 # The parts: number, book, first and last chapter (from the item's titles).
 PARTS = """
 1 Gen 1 14; 2 Gen 15 24; 3 Gen 25 32; 4 Gen 33 43; 5 Gen 44 50
-6 Exod 1 10; 7 Exod 11 22; 8 Exod 23 33; 9 Exod 34 40
+6 Exod 1 10; 7 Exod 11 21; 8 Exod 23 33; 9 Exod 34 40
 10 Lev 1 11; 11 Lev 12 22; 12 Lev 23 27
 13 Num 1 9; 14 Num 10 20; 15 Num 21 30; 16 Num 31 36
 17 Deut 1 11; 18 Deut 12 25; 19 Deut 26 34
