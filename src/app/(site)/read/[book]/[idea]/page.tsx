@@ -151,9 +151,9 @@ export default async function Page({
         title={idea.title}
         href={`${base}/${idea.id}`}
       />
-      <article className="mt-6 max-w-5xl">
-        <div className="grid gap-(--space-6) md:grid-cols-[minmax(0,1fr)_minmax(0,22rem)] md:items-start">
-          <div>
+      <article className="mt-6">
+        <div className="grid gap-(--space-6) lg:grid-cols-[minmax(0,1fr)_22rem] lg:grid-rows-[auto_1fr] lg:items-start lg:gap-(--space-7)">
+          <div className="min-w-0">
             <p className="type-ui-overline text-ink-muted">
               {book.title}
               {arc && ` · ${arc.title}`} · idea {at} of {ideas.length}
@@ -162,108 +162,127 @@ export default async function Page({
               {idea.title}
             </h1>
             {idea.card?.summary && (
-              <p className="mt-(--space-3) font-read text-lg leading-relaxed text-pretty text-ink-muted">
+              <p className="mt-(--space-3) max-w-2xl font-read text-lg leading-relaxed text-pretty text-ink-muted">
                 {idea.card.summary}
               </p>
             )}
             <PathBridge idea={idea.id} />
+          </div>
 
-            <section aria-labelledby="expect" className="mt-(--space-5)">
-              <h2 id="expect" className="type-ui-overline text-ink-muted">
+          <div className="grid min-w-0 gap-(--space-5) md:grid-cols-2 md:gap-x-(--space-6) lg:col-start-1">
+            {highlights.length > 0 && (
+              <section aria-labelledby="highlights">
+                <h2 id="highlights" className="type-ui-overline text-ink-muted">
+                  Highlights
+                </h2>
+                <ol className="mt-(--space-2) space-y-(--space-1) font-read text-lg leading-snug">
+                  {highlights.map((h) => (
+                    <li key={h} className="flex items-baseline gap-3">
+                      <span
+                        aria-hidden
+                        className="size-1.5 shrink-0 translate-y-[-0.2em] rotate-45 rounded-[1px] bg-gilt"
+                      />
+                      {h}
+                    </li>
+                  ))}
+                </ol>
+              </section>
+            )}
+
+            {key && (
+              <section aria-labelledby="key-verse">
+                <h2 id="key-verse" className="type-ui-overline text-ink-muted">
+                  The key verse
+                </h2>
+                <QuoteBlock
+                  className="mt-(--space-2)"
+                  quote={{
+                    ref: isValidRef(key.ref) ? formatRef(key.ref) : key.ref,
+                    translation: key.translation,
+                    text: key.text,
+                    segments: quoteSegments(key),
+                    alt: quoteAlternate(key),
+                  }}
+                />
+              </section>
+            )}
+
+            <section aria-labelledby="where">
+              <h2 id="where" className="type-ui-overline text-ink-muted">
+                Read it in the Bible
+              </h2>
+              <ul className="mt-(--space-2) flex flex-wrap gap-2 font-ui text-sm">
+                {idea.whereToRead.map((ref) => {
+                  const to = verseHref(ref);
+                  const label = isValidRef(ref) ? formatRef(ref) : ref;
+                  return (
+                    <li key={ref}>
+                      {to ? (
+                        <Link
+                          href={to.href}
+                          className="inline-flex min-h-9 items-center rounded-full border border-rule px-3 hover:border-ink focus-visible:outline-2 focus-visible:outline-focus"
+                        >
+                          {label}
+                        </Link>
+                      ) : (
+                        <span className="inline-flex min-h-9 items-center px-3">
+                          {label}
+                        </span>
+                      )}
+                    </li>
+                  );
+                })}
+              </ul>
+            </section>
+          </div>
+
+          {/* the way in, floated right beside the summary (Rob, 2026-12-08) */}
+          <aside
+            aria-label="Start this idea"
+            className="overflow-hidden rounded-2xl border border-rule bg-surface-raised/90 shadow-raised backdrop-blur-[2px] max-lg:row-start-2 lg:sticky lg:top-24 lg:col-start-2 lg:row-span-2 lg:row-start-1"
+          >
+            {(slot || tile) && (
+              <PagePicture
+                slot={slot}
+                tile={tile}
+                preload
+                className="[&>div]:aspect-[16/9] [&>div]:rounded-none [&_figcaption]:px-4 [&_figcaption]:pt-2"
+              />
+            )}
+            <div className="p-4 pt-3">
+              <h2 className="type-ui-overline text-ink-muted">
                 What to expect
               </h2>
-              <p className="mt-1 font-ui text-base text-ink">
-                {pages} short {pages === 1 ? "page" : "pages"}, about {minutes}{" "}
-                minutes
-                {questions > 0 &&
-                  `, then ${questions} ${questions === 1 ? "question" : "questions"}`}
-                {hasCard && " and a card to collect"}.
-              </p>
-            </section>
-
-            <div className="mt-(--space-5)">
-              <IdeaStart
-                idea={idea.id}
-                href={`${base}/open/${idea.id}`}
-                catalog={catalog}
-                quiz={
-                  quiz && {
-                    id: quiz.id,
-                    questions: quiz.questions.map((q) => q.id),
+              <dl className="mt-2 grid grid-cols-4 gap-1.5 font-ui">
+                <Stat n={pages} label={pages === 1 ? "page" : "pages"} />
+                <Stat n={minutes} label="minutes" />
+                {questions > 0 && (
+                  <Stat
+                    n={questions}
+                    label={questions === 1 ? "question" : "questions"}
+                  />
+                )}
+                {hasCard && <Stat n={1} label="card" />}
+              </dl>
+              <div className="mt-3">
+                <IdeaStart
+                  idea={idea.id}
+                  href={`${base}/open/${idea.id}`}
+                  catalog={catalog}
+                  full
+                  quiz={
+                    quiz && {
+                      id: quiz.id,
+                      questions: quiz.questions.map((q) => q.id),
+                    }
                   }
-                }
-              />
+                />
+              </div>
             </div>
-          </div>
-          {(slot || tile) && <PagePicture slot={slot} tile={tile} preload />}
+          </aside>
         </div>
 
         <div className="mt-(--space-7) grid max-w-3xl gap-(--space-6)">
-          {highlights.length > 0 && (
-            <section aria-labelledby="highlights">
-              <h2 id="highlights" className="type-ui-overline text-ink-muted">
-                Highlights
-              </h2>
-              <ol className="mt-(--space-2) space-y-(--space-1) font-read text-lg">
-                {highlights.map((h) => (
-                  <li key={h} className="flex items-baseline gap-3">
-                    <span
-                      aria-hidden
-                      className="size-1.5 shrink-0 translate-y-[-0.2em] rotate-45 rounded-[1px] bg-gilt"
-                    />
-                    {h}
-                  </li>
-                ))}
-              </ol>
-            </section>
-          )}
-
-          {key && (
-            <section aria-labelledby="key-verse">
-              <h2 id="key-verse" className="type-ui-overline text-ink-muted">
-                The key verse
-              </h2>
-              <QuoteBlock
-                className="mt-(--space-2)"
-                quote={{
-                  ref: isValidRef(key.ref) ? formatRef(key.ref) : key.ref,
-                  translation: key.translation,
-                  text: key.text,
-                  segments: quoteSegments(key),
-                  alt: quoteAlternate(key),
-                }}
-              />
-            </section>
-          )}
-
-          <section aria-labelledby="where">
-            <h2 id="where" className="type-ui-overline text-ink-muted">
-              Read it in the Bible
-            </h2>
-            <ul className="mt-(--space-2) flex flex-wrap gap-2 font-ui text-sm">
-              {idea.whereToRead.map((ref) => {
-                const to = verseHref(ref);
-                const label = isValidRef(ref) ? formatRef(ref) : ref;
-                return (
-                  <li key={ref}>
-                    {to ? (
-                      <Link
-                        href={to.href}
-                        className="inline-flex min-h-9 items-center rounded-full border border-rule px-3 hover:border-ink focus-visible:outline-2 focus-visible:outline-focus"
-                      >
-                        {label}
-                      </Link>
-                    ) : (
-                      <span className="inline-flex min-h-9 items-center px-3">
-                        {label}
-                      </span>
-                    )}
-                  </li>
-                );
-              })}
-            </ul>
-          </section>
-
           {entities.length > 0 && (
             <section aria-labelledby="tagged">
               <h2 id="tagged" className="type-ui-overline text-ink-muted">
@@ -351,6 +370,20 @@ export default async function Page({
           </Link>
         )}
       </nav>
+    </div>
+  );
+}
+
+function Stat({ n, label }: { n: number; label: string }) {
+  return (
+    <div className="rounded-lg bg-surface-sunken/60 px-2 py-1.5 text-center">
+      <dt className="sr-only">{label}</dt>
+      <dd>
+        <span className="block font-read text-xl leading-none text-ink">
+          {n}
+        </span>
+        <span className="mt-1 block text-xs text-ink-muted">{label}</span>
+      </dd>
     </div>
   );
 }

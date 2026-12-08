@@ -19,8 +19,11 @@ export function IdeaStart({
   href,
   catalog,
   quiz,
+  full,
 }: {
   idea: string;
+  /** Full width at every size, as in the idea page's start card. */
+  full?: boolean;
   href: string;
   catalog?: CatalogBook;
   quiz?: { id: string; questions: string[] };
@@ -71,7 +74,10 @@ export function IdeaStart({
       )}
       <Link
         href={href}
-        className="group inline-flex min-h-14 w-full items-center justify-center gap-3 rounded-full bg-ink px-8 text-lg font-medium text-on-ink shadow-raised transition-colors hover:bg-ink/90 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus sm:w-auto"
+        className={cn(
+          "group inline-flex min-h-14 w-full items-center justify-center gap-3 rounded-full bg-ink px-8 text-lg font-medium text-on-ink shadow-raised transition-colors hover:bg-ink/90 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus",
+          !full && "sm:w-auto",
+        )}
       >
         {label}
         <ArrowRight
