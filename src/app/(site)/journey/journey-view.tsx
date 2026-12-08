@@ -547,7 +547,7 @@ function Thumb({
   return (
     <span
       className={cn(
-        "rounded-full bg-surface ring-2 ring-surface",
+        "flex rounded-full bg-surface-raised ring-2 ring-surface-raised",
         current && "ring-ink",
       )}
     >
@@ -569,7 +569,7 @@ function Thumb({
 
 function FaceThumb({ src }: { src: string }) {
   return (
-    <span className="relative size-10 overflow-hidden rounded-full bg-surface ring-2 ring-surface">
+    <span className="relative size-10 overflow-hidden rounded-full bg-surface-raised ring-2 ring-surface-raised">
       <Image src={src} alt="" fill sizes="40px" className="object-cover" />
     </span>
   );
