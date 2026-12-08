@@ -44,6 +44,8 @@ import type { VerseSpeech } from "@/lib/speech-tags";
 import { readTranslation, subscribeTranslation } from "@/lib/translation";
 import { sendNowVerse } from "@/lib/now-verse";
 import { PLAY_FROM } from "./verse-menu";
+import { useSoundBed, type Bed, type BedKind } from "./sound-bed";
+import { SoundMix, readMix, saveMix, type Mix } from "./sound-mix";
 import {
   AUTOPLAY_KEY,
   AUTOSTART_KEY,
@@ -116,8 +118,21 @@ export function ReadAlong({
   cues,
   prefix,
   next,
+  beds = [],
+  bedCredits = [],
 }: {
+  /** Who made each sound under the reading, and its licence. */
+  bedCredits?: Array<{
+    id: string;
+    kind: BedKind;
+    title: string;
+    credit: string;
+    license: string;
+    sourceUrl: string;
+  }>;
   audio: ChapterAudio;
+  /** The sound under the reading, by stretch of verses (sound-bed.ts). */
+  beds?: Bed[];
   /** The chapter after this one, to play next when it ends. */
   next?: { href: string; label: string };
   /** Each verse's spoken ranges, innermost first (as the text sets them). */
@@ -277,6 +292,39 @@ export function ReadAlong({
     // a browser that won't play unasked leaves the button to press
     void player.current?.play().catch(() => setOpen(false));
   }, [version]);
+  /** Three layers, each with its own level, kept per device (Rob,
+   * 2026-12-08: "three layers, music, effects, narration - with volume
+   * controls or toggling off"): the music and the sound of the scene on
+   * unless turned down. */
+  const [mix, setMix] = useState<Mix>({ voice: 1, music: 0.7, sound: 1 });
+  const [bedVerse, setBedVerse] = useState(-1);
+  useEffect(() => {
+    setMix(readMix());
+  }, []);
+  function setLevel(layer: keyof Mix, v: number) {
+    const m = { ...mix, [layer]: v };
+    setMix(m);
+    saveMix(m);
+  }
+  // the narrator's own volume (Safari on iPhone keeps it at full)
+  useEffect(() => {
+    for (const el of els.current) if (el) el.volume = mix.voice;
+  }, [mix.voice, version]);
+  const musicBeds = beds.filter((b) => b.clip.kind === "music");
+  const soundBeds = beds.filter((b) => b.clip.kind === "sound");
+  const music = useSoundBed({
+    beds: musicBeds,
+    verse: bedVerse,
+    playing,
+    level: mix.music,
+  });
+  const sound = useSoundBed({
+    beds: soundBeds,
+    verse: bedVerse,
+    playing,
+    level: mix.sound,
+  });
+  const credited = bedCredits.filter((c) => mix[c.kind] > 0);
   /** The panel follows the story (on unless turned off; Rob, 2026-12-07:
    * "allow the user to toggle off the context panel updates"). */
   const [panelOn, setPanelOn] = useState(true);
@@ -348,6 +396,7 @@ export function ReadAlong({
 
   function follow(v: number) {
     sendNowVerse(v, "audio");
+    setBedVerse(v);
     for (const el of document.querySelectorAll("[data-now-verse]"))
       el.removeAttribute("data-now-verse");
     if (v >= 0)
@@ -581,6 +630,8 @@ export function ReadAlong({
   }
 
   function start() {
+    music.prime();
+    sound.prime();
     setOpen(true);
     setFailed(false);
     void player.current?.play().catch(() => setFailed(true));
@@ -773,6 +824,14 @@ export function ReadAlong({
                   <span>{clock(audio.duration)}</span>
                 </label>
               )}
+              {beds.length > 0 && (
+                <SoundMix
+                  mix={mix}
+                  onLevel={setLevel}
+                  music={musicBeds.length > 0}
+                  sound={soundBeds.length > 0}
+                />
+              )}
               <button
                 type="button"
                 onClick={togglePanel}
@@ -908,6 +967,25 @@ export function ReadAlong({
             ? `, from ${audio.source}.`
             : " (public domain), from openbible.com."}{" "}
           Tap a verse number to hear it.
+          {credited.length > 0 && (
+            <>
+              {" "}
+              Music and sound:{" "}
+              {credited.map((c, i) => (
+                <span key={c.id}>
+                  {i > 0 && "; "}
+                  <a
+                    href={c.sourceUrl}
+                    className="underline decoration-rule-strong underline-offset-2 hover:text-ink"
+                  >
+                    {c.title}
+                  </a>
+                  , {c.credit} ({c.license})
+                </span>
+              ))}
+              .
+            </>
+          )}
         </p>
       )}
       {open && audio.narrator === "Bob Souer" && <NarratorCard />}

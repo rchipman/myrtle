@@ -27,6 +27,7 @@ import { bibleHref, bookFromSlug, neighbours } from "@/lib/bible/bible-href";
 import { chapterSpeakers, chapterView } from "@/lib/content/bible-chapter";
 import { chapterAudio } from "@/lib/content/chapter-audio";
 import { ReadAlong } from "@/components/bible/read-along";
+import { chapterBeds } from "@/lib/content/sound-beds";
 import { VerseMenu } from "@/components/bible/verse-menu";
 import { chapterLinks } from "@/lib/content/chapter-links";
 import { passageCards } from "@/lib/content/passage-cards";
@@ -163,6 +164,7 @@ export default async function Page({
     label: `${BOOK_BY_OSIS.get(after.osis)!.name} ${after.chapter}`,
   };
   const links = chapterLinks(book.osis, chapter);
+  const { beds, credits: bedCredits } = chapterBeds(book.osis, chapter);
   // the book's idea cards that cover this chapter, to collect while reading
   const here = passageCards(id).filter((c) => c.chapters.includes(chapter));
   const cards = here.length
@@ -263,6 +265,8 @@ export default async function Page({
                       )}
                       speakers={chapterSpeakers(blocks)}
                       cues={links.cues}
+                      beds={beds}
+                      bedCredits={bedCredits}
                       prefix={t.id.toLowerCase()}
                       next={next || undefined}
                     />
