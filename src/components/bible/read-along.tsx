@@ -22,6 +22,7 @@ import {
   SkipBack,
   SkipForward,
   Mic,
+  Music,
   PanelRight,
   TextCursorInput,
   Volume2,
@@ -61,6 +62,8 @@ type Word = { v: number; from: number; to: number; start: number; end: number };
 const SPEEDS = [1, 1.25, 1.5, 0.85];
 const FOCUS_KEY = "myrtle:read-focus";
 const PANEL_KEY = "myrtle:read-panel";
+/** How long a new piece of music names itself. */
+const TUNE_MS = 7000;
 /** Text inside a verse that is not the verse's words. */
 const NOT_TEXT =
   'sup, svg, [popover], [aria-hidden="true"], [role="tooltip"], .sr-only';
@@ -129,6 +132,7 @@ export function ReadAlong({
     credit: string;
     license: string;
     sourceUrl: string;
+    year?: number;
   }>;
   audio: ChapterAudio;
   /** The sound under the reading, by stretch of verses (sound-bed.ts). */
@@ -325,6 +329,24 @@ export function ReadAlong({
     level: mix.sound,
   });
   const credited = bedCredits.filter((c) => mix[c.kind] > 0);
+  // a new piece of music names itself for a moment, beside the speaker's
+  // chip (Rob, 2026-12-08: "when music changes ... say what it is and who
+  // wrote it and when"); the last stays while it fades out
+  const [tune, setTune] = useState<string>();
+  const [tuneShown, setTuneShown] = useState<string>();
+  if (tune && tune !== tuneShown) setTuneShown(tune);
+  const namedTune = useRef<string>(undefined);
+  useEffect(() => {
+    if (!music.clip || music.clip === namedTune.current) return;
+    namedTune.current = music.clip;
+    setTune(music.clip);
+  }, [music.clip]);
+  useEffect(() => {
+    if (!tune) return;
+    const t = window.setTimeout(() => setTune(undefined), TUNE_MS);
+    return () => window.clearTimeout(t);
+  }, [tune]);
+  const piece = bedCredits.find((c) => c.id === tuneShown);
   /** The panel follows the story (on unless turned off; Rob, 2026-12-07:
    * "allow the user to toggle off the context panel updates"). */
   const [panelOn, setPanelOn] = useState(true);
@@ -944,6 +966,34 @@ export function ReadAlong({
               )}
             >
               {said.name}
+            </span>
+          </span>
+        </div>
+      )}
+      {open && piece && (
+        <div
+          aria-live="polite"
+          aria-hidden={!tune}
+          className={cn(
+            "fixed bottom-52 left-3 z-40 flex max-w-[70vw] items-center gap-2.5 rounded-full border border-rule bg-surface-raised/95 py-1 pr-4 pl-1 font-ui shadow-raised backdrop-blur-sm transition-[opacity,translate] duration-200 ease-out motion-reduce:transition-none md:bottom-36 md:left-5 starting:translate-y-1.5 starting:opacity-0",
+            tune && mix.music > 0
+              ? "translate-y-0 opacity-100"
+              : "pointer-events-none translate-y-1.5 opacity-0",
+          )}
+        >
+          <span className="grid size-9 shrink-0 place-items-center rounded-full bg-surface-sunken text-ink-muted">
+            <Music aria-hidden className="size-4" />
+          </span>
+          <span className="min-w-0">
+            <span className="block text-[0.6875rem] tracking-[0.12em] text-ink-muted uppercase">
+              Music
+            </span>
+            <span className="block truncate font-reading text-base leading-tight">
+              {piece.title}
+            </span>
+            <span className="block truncate text-xs text-ink-muted">
+              {piece.credit}
+              {piece.year ? `, ${piece.year}` : ""}
             </span>
           </span>
         </div>

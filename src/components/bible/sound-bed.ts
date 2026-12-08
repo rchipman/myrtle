@@ -148,5 +148,5 @@ export function useSoundBed({
     };
   }, []);
 
-  return { prime, active: !!want };
+  return { prime, active: !!want, clip: want?.id };
 }

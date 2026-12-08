@@ -17,6 +17,8 @@ export type BedSource = {
   credit: string;
   license: string;
   sourceUrl: string;
+  /** When it was written, where known (music: from the file's own tags). */
+  year?: number;
   /** Loudness against the others, 1 as a rule. */
   gain?: number;
 };
