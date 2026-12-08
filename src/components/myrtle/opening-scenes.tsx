@@ -72,6 +72,8 @@ export function OpeningScenes({
         // the next painting not loaded yet: give it another hold
         if (!from || !to || !c || !to.complete || !to.naturalWidth)
           return schedule();
+        // hidden (AI art off shows the paintings instead): nothing to brush
+        if (!c.clientWidth || !c.clientHeight) return schedule();
         wipe.current = brushWipe(c, from, to, active * 31 + 7);
         wipe.current.cover();
         setIncoming(next);

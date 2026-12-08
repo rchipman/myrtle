@@ -1,9 +1,8 @@
-import Image from "next/image";
-import { ArtSwap } from "@/components/myrtle/art-swap";
 import { ButtonLink } from "@/components/myrtle/button";
 import { bookArt } from "@/lib/book-art";
 import { OpeningScenes } from "@/components/myrtle/opening-scenes";
 import { ChartFlourish } from "./chart-flourish";
+import { HeroPaintings, type HeroPainting } from "./hero-paintings";
 import { openingScenes, SCENE_SIZE, sceneSrc } from "@/lib/scenes";
 
 /**
@@ -13,10 +12,16 @@ import { openingScenes, SCENE_SIZE, sceneSrc } from "@/lib/scenes";
  * Stacks on small screens, text first.
  */
 export function Hero({ as: Heading = "h1" }: { as?: "h1" | "h2" }) {
-  // With AI art off, an openly licensed painting stands in for the scenes.
-  const plain = bookArt("genesis", "hero")?.image;
   return (
-    <section className="grid items-center gap-x-(--space-6) gap-y-(--space-6) lg:grid-cols-12">
+    <section className="hero-painted relative isolate grid items-center gap-x-(--space-6) gap-y-(--space-6) lg:grid-cols-12">
+      {/* AI art set to sketches or off: the books' paintings behind it all,
+          the whole width of the screen, from under the header to the cards */}
+      <div
+        data-ai-art-alt
+        className="absolute -top-(--space-6) -bottom-(--space-6) left-1/2 -z-10 w-screen -translate-x-1/2 lg:-top-(--space-7)"
+      >
+        <HeroPaintings paintings={PAINTINGS} className="h-full" />
+      </div>
       <div className="lg:col-span-5">
         <Heading className="type-headline-l text-balance lg:type-headline-xl">
           The whole story of the Bible, in plain words.
@@ -36,7 +41,9 @@ export function Hero({ as: Heading = "h1" }: { as?: "h1" | "h2" }) {
       {/* The chart sits behind the image's outer (top-right) edge, wide screens
           only, so it never reaches the headline, buttons or cards. */}
       <div className="relative isolate -mx-3 sm:mx-0 lg:col-span-7 lg:-mr-10">
-        <ChartFlourish className="pointer-events-none absolute -top-11 -right-32 -z-10 hidden w-[28.8rem] lg:block" />
+        <div data-ai-art-main>
+          <ChartFlourish className="pointer-events-none absolute -top-11 -right-32 -z-10 hidden w-[28.8rem] lg:block" />
+        </div>
         <div data-ai-art-main>
           <OpeningScenes
             sizes="(min-width: 64rem) 46rem, 100vw"
@@ -49,33 +56,37 @@ export function Hero({ as: Heading = "h1" }: { as?: "h1" | "h2" }) {
             }))}
           />
         </div>
-        {plain && (
-          <figure data-ai-art-alt>
-            <ArtSwap img={plain}>
-              {(pic, paired) => (
-                <Image
-                  src={pic.src}
-                  alt={pic.alt}
-                  width={1800}
-                  height={1279}
-                  sizes="(min-width: 64rem) 46rem, 100vw"
-                  loading={paired ? "lazy" : undefined}
-                  className="block w-full rounded-sm"
-                />
-              )}
-            </ArtSwap>
-            <figcaption className="mt-1 text-center font-ui text-xs text-ink-muted">
-              <ArtSwap img={plain}>
-                {(pic) => (
-                  <>
-                    {pic.title} · {pic.credit}
-                  </>
-                )}
-              </ArtSwap>
-            </figcaption>
-          </figure>
-        )}
       </div>
     </section>
   );
 }
+
+/** Wide paintings from the books' covers, in story order; a few with figures
+ * only small, so the headline's side of the screen stays quiet. None tagged
+ * with nudity, so no swap is needed. */
+const PAINTING_BOOKS = [
+  "genesis",
+  "exodus",
+  "deuteronomy",
+  "joshua",
+  "ruth",
+  "2-kings",
+  "jeremiah",
+  "jonah",
+  "matthew",
+  "john",
+];
+
+const PAINTINGS: HeroPainting[] = PAINTING_BOOKS.flatMap((b) => {
+  const img = bookArt(b, "hero")?.image;
+  if (!img || img.nudity || !img.src.startsWith("/art/books/")) return [];
+  return [
+    {
+      src: img.src,
+      alt: img.alt,
+      title: img.title,
+      credit: img.credit,
+      focus: (img.focus ?? [0.5, 0.5]) as [number, number],
+    },
+  ];
+});

@@ -2219,3 +2219,53 @@ html[data-marks] .mention-glyph {
   outline-offset: 2px;
   border-radius: 2px;
 }
+
+/* ---------- The home hero's paintings (hero-paintings.tsx) ----------
+ * With AI art set to sketches or off, the books' paintings fill the screen's
+ * width behind the hero (Rob, 2026-12-08: "bring ken burns back for these
+ * paintings and make them backgrounds"). Each pushes in slowly toward its
+ * subject; a paper wash keeps the headline's side readable. */
+@keyframes hero-ken-burns {
+  from {
+    transform: scale(1.04) translateX(0);
+  }
+  to {
+    transform: scale(1.16) translateX(var(--drift, 0));
+  }
+}
+.hero-ken-burns {
+  animation-name: hero-ken-burns;
+  animation-timing-function: linear;
+  animation-fill-mode: forwards;
+}
+/* phones: the painting across the top, fading into the page under the text */
+.hero-wash {
+  background: linear-gradient(
+    to bottom,
+    transparent 0%,
+    color-mix(in srgb, var(--page) 15%, transparent) 25%,
+    color-mix(in srgb, var(--page) 92%, transparent) 46%,
+    var(--page) 60%
+  );
+}
+html[data-ai-art] .hero-painted {
+  padding-top: min(52vw, 22rem);
+  padding-bottom: var(--space-6);
+}
+@media (min-width: 64rem) {
+  /* wide: the painting on the right, the page under the headline's column */
+  .hero-wash {
+    background: linear-gradient(
+      to right,
+      var(--page) 0%,
+      color-mix(in srgb, var(--page) 94%, transparent) calc(50% - 4rem),
+      color-mix(in srgb, var(--page) 45%, transparent) calc(50% + 6rem),
+      transparent calc(50% + 16rem)
+    );
+  }
+  html[data-ai-art] .hero-painted {
+    padding-top: 0;
+    padding-bottom: 0;
+    min-height: clamp(30rem, 68vh, 44rem);
+  }
+}
