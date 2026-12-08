@@ -42,7 +42,7 @@ import { BOOKS, bookSlug } from "@/lib/bible/books";
 import { formatRef, isValidRef } from "@/lib/bible/reference";
 import { canonGenre, GENRE_LABEL } from "@/lib/content/read";
 import type { Award } from "@/lib/content/schema";
-import { addDays, localDay, weekStart, type Day } from "@/lib/progress/dates";
+import { addDays, localDay, type Day } from "@/lib/progress/dates";
 import { CollectibleCard } from "@/components/progress/collectible-card";
 import type { CardFaceDisplay } from "@/lib/card-faces";
 import { useJourney, type JourneyData } from "@/lib/progress/hooks";
@@ -270,30 +270,7 @@ function Hub({
             </div>
           )}
         </div>
-        <aside
-          aria-label="Streak and progress file"
-          className="flex shrink-0 flex-col items-center gap-3 sm:items-end"
-        >
-          <StreakBadge j={j} />
-          <div className="flex gap-2">
-            <Button
-              variant="secondary"
-              onClick={downloadProgress}
-              className="h-9 gap-1.5 px-3 text-sm"
-            >
-              <Download aria-hidden className="size-4" />
-              Save progress
-            </Button>
-            <ButtonLink
-              variant="secondary"
-              href="/journey/settings#your-data"
-              className="h-9 gap-1.5 px-3 text-sm"
-            >
-              <Upload aria-hidden className="size-4" />
-              Load
-            </ButtonLink>
-          </div>
-        </aside>
+        <StreakBadge j={j} />
       </section>
 
       <section
@@ -1000,61 +977,103 @@ function Books({ j }: { j: Journey }) {
 
 /* ---------- streak ---------- */
 
-const WEEKDAYS = ["M", "T", "W", "T", "F", "S", "S"];
+const DAY_LETTER = ["S", "M", "T", "W", "T", "F", "S"];
 
 /**
- * The streak beside the hub's title (Rob, 2026-12-07): the count, this week
- * Monday to Sunday with active days filled and today ringed, and the longest.
+ * The streak beside the hub's title (Rob, 2026-12-07): the count, the last
+ * seven days with a run of active days joined into a chain and today ringed
+ * in gold, the longest run, and the progress file (save, load) as a footer.
  */
 function StreakBadge({ j }: { j: Journey }) {
   const active = new Set(j.days);
-  const monday = weekStart(j.today);
-  const week: Day[] = Array.from({ length: 7 }, (_, i) => addDays(monday, i));
+  const days: Day[] = Array.from({ length: 7 }, (_, i) =>
+    addDays(j.today, i - 6),
+  );
   const n = j.streak.current;
+  const on = days.map((d) => active.has(d));
+  const FOOT =
+    "inline-flex min-h-11 flex-1 items-center justify-center gap-1.5 text-xs text-ink-muted transition-colors hover:bg-surface-sunken hover:text-ink focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-focus";
   return (
-    <div className="rounded-lg border border-rule bg-surface-raised px-4 py-3 font-ui">
-      <p className="flex items-baseline gap-2">
-        <Flame aria-hidden className="size-5 self-center" />
-        <span className="font-reading text-3xl leading-none tabular-nums">
-          {n}
-        </span>
-        <span className="text-sm text-ink-muted">
-          {n === 1 ? "day" : "days"} in a row
-        </span>
-      </p>
-      <ol
-        aria-label={`This week: active on ${week.filter((d) => active.has(d)).length} of ${week.filter((d) => d <= j.today).length} days so far`}
-        className="mt-2 grid grid-cols-7 gap-1"
-      >
-        {week.map((d, i) => (
-          <li
-            key={d}
-            aria-hidden
-            title={d}
-            className="flex flex-col items-center gap-0.5"
-          >
-            <span className="text-[0.625rem] text-ink-muted">
-              {WEEKDAYS[i]}
-            </span>
-            <span
-              className={cn(
-                "size-4 rounded-full border",
-                d > j.today
-                  ? "border-dashed border-rule"
-                  : active.has(d)
-                    ? "border-ink bg-ink"
-                    : "border-rule-strong",
-                d === j.today &&
-                  "ring-2 ring-ink ring-offset-1 ring-offset-surface-raised",
-              )}
+    <aside
+      aria-label="Streak and progress file"
+      className="w-64 shrink-0 overflow-hidden rounded-lg border border-rule bg-surface-raised font-ui shadow-sm"
+    >
+      <div className="px-4 pt-3 pb-3">
+        <div className="flex items-center justify-between gap-3">
+          <p className="flex items-center gap-2">
+            <Flame
+              aria-hidden
+              className={cn("size-6", n > 0 ? "text-gilt" : "text-ink-muted")}
             />
-          </li>
-        ))}
-      </ol>
-      <p className="mt-2 text-xs text-ink-muted">
-        Longest: {j.streak.longest} {j.streak.longest === 1 ? "day" : "days"}
-      </p>
-    </div>
+            <span className="font-reading text-3xl leading-none tabular-nums">
+              {n}
+            </span>
+            <span className="text-sm leading-tight text-ink-muted">
+              {n === 1 ? "day" : "days"}
+              <br />
+              in a row
+            </span>
+          </p>
+          <p className="text-right text-xs leading-tight text-ink-muted">
+            Best
+            <span className="block font-reading text-lg text-ink tabular-nums">
+              {j.streak.longest}
+            </span>
+          </p>
+        </div>
+        <ol
+          aria-label={`The last seven days: active on ${on.filter(Boolean).length}`}
+          className="mt-3 grid grid-cols-7"
+        >
+          {days.map((d, i) => {
+            const today = i === 6;
+            return (
+              <li
+                key={d}
+                aria-hidden
+                title={d}
+                className="relative flex flex-col items-center gap-1"
+              >
+                {on[i] && i > 0 && on[i - 1] && (
+                  <span className="absolute top-[0.4375rem] right-1/2 left-0 h-1 bg-ink" />
+                )}
+                {on[i] && i < 6 && on[i + 1] && (
+                  <span className="absolute top-[0.4375rem] right-0 left-1/2 h-1 bg-ink" />
+                )}
+                <span
+                  className={cn(
+                    "relative size-[1.125rem] rounded-full border-2",
+                    on[i]
+                      ? "border-ink bg-ink"
+                      : "border-rule bg-surface-raised",
+                    today &&
+                      "ring-2 ring-gilt ring-offset-2 ring-offset-surface-raised",
+                  )}
+                />
+                <span
+                  className={cn(
+                    "text-[0.625rem]",
+                    today ? "font-semibold text-ink" : "text-ink-muted",
+                  )}
+                >
+                  {DAY_LETTER[new Date(`${d}T12:00:00`).getDay()]}
+                </span>
+              </li>
+            );
+          })}
+        </ol>
+      </div>
+      <div className="flex divide-x divide-rule border-t border-rule">
+        <button type="button" onClick={downloadProgress} className={FOOT}>
+          <Download aria-hidden className="size-3.5" />
+          Save progress
+        </button>
+        <Link href="/journey/settings#your-data" className={FOOT}>
+          <Upload aria-hidden className="size-3.5" />
+          Load
+        </Link>
+      </div>
+    </aside>
   );
 }
 
