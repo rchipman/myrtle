@@ -1,4 +1,5 @@
 import { bookArt, eraSketchSrc } from "@/lib/book-art";
+import { BOOKS, bookSlug } from "@/lib/bible/books";
 import { swapPart } from "@/components/myrtle/art-swap";
 import { displayFace } from "@/lib/card-faces";
 import { visiblePaths } from "@/lib/content/paths";
@@ -14,7 +15,11 @@ import {
   visibleQuizzes,
 } from "@/lib/content/site-content";
 import { questionKey } from "@/lib/progress/rules";
-import type { BookCoverArt, ReviewQuestion } from "./journey-view";
+import type {
+  BookCoverArt,
+  DeckStandins,
+  ReviewQuestion,
+} from "./journey-view";
 
 /**
  * What every My Journey page is given. The pages are static: every reader
@@ -63,13 +68,30 @@ export function journeyProps() {
                   src: img.src,
                   focus: img.focus,
                   ...swapPart(img),
-                  sketch: eraSketchSrc(b.id),
                 },
               ],
             ]
           : [];
       }),
     ) as Record<string, BookCoverArt>,
+    // every book's deck-back stand-ins, written up or not (Rob, 2026-12-08)
+    backs: Object.fromEntries(
+      BOOKS.map((info) => {
+        const id = bookSlug(info);
+        const img = bookArt(id, "hero")?.image;
+        const src = img?.swap?.src ?? img?.src;
+        return [
+          id,
+          {
+            sketch: eraSketchSrc(id),
+            cc:
+              src && !src.includes("/art/covers/")
+                ? { src, focus: (img?.focus?.[0] ?? 0.5) * 100 }
+                : undefined,
+          },
+        ];
+      }),
+    ) as Record<string, DeckStandins>,
     pathCount: visiblePaths().length,
   };
 }
