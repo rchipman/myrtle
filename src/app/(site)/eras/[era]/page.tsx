@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { SectionNav } from "@/components/myrtle/section-nav";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ArrowLeft, ArrowRight, Crown, MapPin } from "lucide-react";
@@ -176,29 +177,11 @@ export default async function EraDoorPage({
       </header>
 
       {/* On this page: one line, the story ribbon's marks between. */}
-      <nav
-        aria-labelledby="contents"
-        className="mt-(--space-6) flex flex-wrap items-center gap-x-(--space-3) gap-y-2 border-y border-rule py-(--space-3) font-sans text-sm"
-      >
-        <h2 id="contents" className={`${OVERLINE} mr-(--space-2)`}>
-          On this page
-        </h2>
-        <ol className="flex flex-wrap items-center gap-x-(--space-3) gap-y-2">
-          {contents.map(([id, label], i) => (
-            <li key={id} className="flex items-center gap-x-(--space-3)">
-              {i > 0 && (
-                <span
-                  aria-hidden
-                  className="size-1 rotate-45 rounded-[1px] bg-gilt"
-                />
-              )}
-              <a href={`#${id}`} className="contents-link">
-                {label}
-              </a>
-            </li>
-          ))}
-        </ol>
-      </nav>
+      <SectionNav
+        title={door.title}
+        sections={contents}
+        className="mt-(--space-6)"
+      />
 
       {/* In short, and the quick facts as the book page's context cards. */}
       <section

@@ -10,7 +10,8 @@
  *     stored for this: the retired "guided or explore" setting used to pick
  *     between the two (Rob, 2026-12-08).
  *
- * Hidden on the Path's own pages (they carry their own way on), when there is
+ * Hidden on the Path's own pages and on a book's page when what was read last
+ * is in that book (they carry their own way on), when there is
  * nothing to continue, and for the rest of the tab once closed.
  */
 import Link from "next/link";
@@ -91,7 +92,13 @@ export function ContinuePill() {
   if (onStory && session) {
     label = `Continue: Step ${current.n} · ${session.title}`;
     href = `/path/${session.id}`;
-  } else if (last && last.href !== pathname) {
+  } else if (
+    last &&
+    last.href !== pathname &&
+    // a book's page offers its own way on into that book (its cover's
+    // Continue), so the pill doesn't name a second place in the same book
+    !(pathname.startsWith("/read/") && last.href.startsWith(`${pathname}/`))
+  ) {
     label = `Continue: ${last.title}`;
     href = last.href;
   }

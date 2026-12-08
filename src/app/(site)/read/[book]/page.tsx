@@ -1,48 +1,38 @@
 import type { Metadata } from "next";
-import { ReadyCards } from "@/components/progress/ready-cards";
-import { passageCards } from "@/lib/content/passage-cards";
-import { glossed } from "@/components/myrtle/glossed";
+import { SectionNav } from "@/components/myrtle/section-nav";
+import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { ArrowRight, BookOpen, ScrollText } from "lucide-react";
-import { ChapterGrid } from "@/components/bible/chapter-grid";
-import { BookTestLink } from "@/components/bible/book-test-link";
-import { BookNumbers } from "@/components/bible/book-numbers";
-import { ThroughTheAges } from "@/components/bible/through-the-ages";
-import { MyMarks } from "@/components/bible/my-marks";
-import { BOOK_BY_OSIS, bookSlug } from "@/lib/bible/books";
-import { bookStats } from "@/lib/bible/stats";
-import { BookArt } from "@/components/myrtle/book-art";
-import { Flower } from "@/components/myrtle/brand";
+import { ArrowLeft, ScrollText } from "lucide-react";
+import { BookTestPanel } from "@/components/bible/book-test-panel";
+import { ArtSwap } from "@/components/myrtle/art-swap";
+import { BookCredits } from "@/components/myrtle/book-credits";
+import { BookJump } from "@/components/myrtle/book-jump";
+import { EraAtlas } from "@/components/eras/era-atlas";
+import { atlasPlaces } from "@/lib/atlas";
+import { BORDER_YEARS } from "@/lib/borders";
+import { glossaryKey } from "@/lib/glossary";
 import { CertaintyBadge } from "@/components/myrtle/certainty-badge";
-import { Disclosure } from "@/components/myrtle/disclosure";
+import { DatedText } from "@/components/myrtle/date-chip";
+import { eraSketchSrc } from "@/components/myrtle/era-sketch";
+import { Flower } from "@/components/myrtle/brand";
 import { FocusStart } from "@/components/myrtle/focus-start";
-import { HereMark } from "@/components/myrtle/here-mark";
-import { PassageReader } from "@/components/myrtle/passage-reader";
-import { SourcesList } from "@/components/myrtle/sources-list";
-import { Quiz } from "@/components/progress/quiz";
-import {
-  BookProgressLine,
-  IdeaStatus,
-  ViewRecorder,
-} from "@/components/progress/reading";
-import { Breadcrumb } from "@/components/shell/breadcrumb";
-import { expandRef, formatRef, isValidRef } from "@/lib/bible/reference";
+import { Portrait } from "@/components/myrtle/portrait";
+import { BookProgressLine, IdeaStatus } from "@/components/progress/reading";
+import { BOOK_BY_OSIS } from "@/lib/bible/books";
 import { bookArt } from "@/lib/book-art";
-import { claimSourceIds, GENRE_LABEL, teaser } from "@/lib/content/read";
-import type { BookArtSlotKey } from "@/lib/content/schema";
+import { cn } from "@/lib/cn";
+import { teaser } from "@/lib/content/read";
+import { openBook, type CastMember, type OpenBook } from "@/lib/content/shelf";
 import {
-  bookQuiz,
-  bookReception,
   journeyCatalog,
-  quizView,
-  sourcesById,
-  visibleArcs,
   visibleBook,
   visibleBooks,
+  visibleIdeas,
   visibleQuizzes,
 } from "@/lib/content/site-content";
-import { ERAS } from "@/lib/story";
+import { ideaPageArt } from "@/lib/idea-art";
+import { ERAS, type EraId } from "@/lib/story";
 import { FOCUS_QUIET } from "@/lib/ui";
 
 /** With Cache Components a dynamic route needs at least one param; a placeholder 404s. */
@@ -55,530 +45,723 @@ export function generateStaticParams() {
 
 export async function generateMetadata({
   params,
-}: PageProps<"/read/[book]">): Promise<Metadata> {
+}: {
+  params: Promise<{ book: string }>;
+}): Promise<Metadata> {
   const book = visibleBook((await params).book);
   return book ? { title: book.title, description: book.bigIdea } : {};
 }
 
-const refLabel = (ref: string) => (isValidRef(ref) ? formatRef(ref) : ref);
-/** How long a part is, in verses, so the book's shape is drawn to scale. */
-const verses = (ref: string) => (isValidRef(ref) ? expandRef(ref).length : 1);
+/** Lets notFound() return a real 404, as on the book pages. */
+export const instant = false;
 
 const OVERLINE =
   "font-sans text-xs font-semibold tracking-[0.14em] text-ink-muted uppercase";
 
 /**
- * The whole page depends on the URL, so there is no shared shell to prefetch; opting out
- * of instant-navigation validation lets `notFound()` return a real 404 status.
+ * A book's overview as a web page (Rob, 2026-12-08, a demo: "lets try a book
+ * overview page instead of the prologue flip style ... we'll keep the idea
+ * overview page and the launch button to a focus view"; "similar but not
+ * identical to the new era overview"). The prologue's matter, unbound: the
+ * cover framed beside the title over the book's own sketch, the facts, the
+ * stories in order under the book's parts with its people beside them, and
+ * the two ways in. Each story opens its idea page, whose button starts the
+ * focus reading.
  */
-export const instant = false;
-
-/**
- * A book's overview: the picture and the short version with the way into
- * focus mode, the five things to know before reading (each with its
- * picture), the book's shape drawn to scale, then its parts, each idea a
- * row that opens in focus mode. Leaving focus mode comes back here at the
- * idea (#idea-<id>), highlighted.
- */
-export default async function Page({ params }: PageProps<"/read/[book]">) {
-  const book = visibleBook((await params).book);
-  if (!book) notFound();
-
-  const arcs = visibleArcs(book.id);
-  const ideas = arcs.flatMap((a) => a.ideas);
-  const reception = bookReception(book.id);
-  const era = ERAS.find((e) => e.id === book.storyPlace)?.label;
-  const contextRows = (
-    [
-      ["Author", "author", book.context.author],
-      ["Written for", "audience", book.context.audience],
-      ["Setting", "setting", book.context.setting],
-      ["Written", "date", book.context.date],
-      ["Earliest copies", "manuscripts", book.context.manuscripts],
-    ] as const
-  ).flatMap(([label, slot, claim]) =>
-    claim
-      ? [{ label, claim, art: bookArt(book.id, slot as BookArtSlotKey) }]
-      : [],
+export default async function BookOverviewPage({
+  params,
+}: {
+  params: Promise<{ book: string }>;
+}) {
+  const found = visibleBook((await params).book);
+  if (!found) notFound();
+  const book = openBook(found);
+  const era = ERAS.find((e) => e.id === found.storyPlace)?.label;
+  const ideas = visibleIdeas(book.id);
+  // The card's line where there is one (the heart of the idea), else the
+  // opening sentence.
+  const summary = new Map(
+    ideas.map((i) => [i.id, i.card?.summary ?? teaser(i.body[0])]),
   );
-  const claims = contextRows.map((r) => r.claim);
-  const debated = contextRows.filter((r) => r.claim.positions.length > 0);
-  // Names and old words marked once across the page's prose (glossed.tsx).
-  const proseTexts = [
-    ...contextRows.map((r) => r.claim.text),
-    ...debated.flatMap((r) => r.claim.positions.map((p) => p.text)),
-    ...arcs.map(({ arc }) => arc.summary ?? ""),
-  ];
-  const prose = glossed(proseTexts, `book-${book.id}`);
-  const say = (text: string) => prose[proseTexts.indexOf(text)] ?? text;
-  const sources = sourcesById(claimSourceIds(claims));
-  const hero = bookArt(book.id, "hero");
-  const catalogBook = journeyCatalog().books.find((b) => b.id === book.id);
+  // Each story's first painting, as on its idea page; else its number.
+  const pictureOf = (id: string) =>
+    ideaPageArt(book.id, id).find((slot) => slot.image)?.image;
   const quizzes = visibleQuizzes(book.id);
-  const quizFor = (ideaId: string) => {
-    const q = quizzes.find((x) => x.idea === ideaId);
+  const quizFor = (idea: string) => {
+    const q = quizzes.find((x) => x.idea === idea);
     return q
       ? { id: q.id, questions: q.questions.map((x) => x.id) }
       : undefined;
   };
-  const review = bookQuiz(book.id);
-  const total = arcs.reduce((n, { arc }) => n + verses(arc.range), 0);
-  const focus = (ideaId: string) => `/read/${book.id}/open/${ideaId}`;
-  let counter = 0;
-  const bible = BOOK_BY_OSIS.get(book.osis);
-  const stats = bookStats(book.osis);
+  const catalog = journeyCatalog().books.find((b) => b.id === book.id);
+  const chapters = BOOK_BY_OSIS.get(book.osis)?.chapters ?? 0;
+  const ideaHref = (id: string) => `/read/${book.id}/${id}`;
+  const img = book.hero?.image;
+  let n = 0;
+  // The books either side on the shelf, as an era's door shows its
+  // neighbours (Rob, 2026-12-08: "the current book and next and previous").
+  const shelf = visibleBooks();
+  const at = shelf.findIndex((b) => b.id === book.id);
+  const near = (b?: (typeof shelf)[number]) =>
+    b && {
+      title: b.title,
+      href: `/read/${b.id}`,
+      src: bookArt(b.id, "hero")?.image?.src,
+    };
+
+  // The places its ideas name, on the era's map (Rob, 2026-12-08: "add
+  // the atlas piece as well"), sized by how often, as on an era front door.
+  const eraId = found.storyPlace as EraId;
+  const mapPlaces = atlasPlaces().flatMap((p) => {
+    const here = p.appears.filter((a) => a.book === book.title).length;
+    return p.at && here > 0
+      ? [
+          {
+            name: p.name,
+            lat: p.at.lat,
+            lon: p.at.lon,
+            weight: here,
+            href: `/glossary/${glossaryKey("place", p.id)}`,
+          },
+        ]
+      : [];
+  });
+
+  const contents = [
+    book.context.length > 0 && ["about", "About the book"],
+    book.parts.length > 0 && ["stories", "How it unfolds"],
+    book.people.length + book.places.length > 0 && ["cast", "Who and where"],
+    mapPlaces.length > 0 && ["map", "The map"],
+  ].filter(Boolean) as [string, string][];
 
   return (
-    <div className="pb-16">
-      <Breadcrumb
-        items={[{ label: "Read", href: "/read" }, { label: book.title }]}
+    <div className="relative isolate pb-16">
+      {/* The book's own sketch across the top, faint, fading out under the
+          cover (Rob, 2026-12-08: "drop the blurred background and do a
+          sketch for the book"); a book without one yet shows its era's.
+          Gone with AI art off, as the other sketches are. */}
+      <div
+        aria-hidden
+        className="pointer-events-none absolute top-0 left-1/2 -z-10 -mt-(--space-6) h-[36rem] w-screen -translate-x-1/2 bg-cover bg-[center_35%] opacity-35 mask-b-from-40% mask-b-to-100% lg:-mt-(--space-7) dark:opacity-15 [html[data-ai-art=off]_&]:hidden"
+        style={{
+          backgroundImage: `url(${bookSketchSrc(book.id, found.storyPlace as EraId)})`,
+        }}
       />
-      <ViewRecorder
-        kind="book"
-        id={book.id}
-        title={book.title}
-        href={`/read/${book.id}`}
-      />
-      <HereMark />
-
-      {/* The cover (Rob, 2026-12-06): the painting with a plate holding only
-          the book's name and era, as on the opened book's cover; under it
-          the facts and the ways in. */}
-      <header className="mt-6">
-        {hero ? (
-          <BookArt
-            slot={hero}
-            shape="banner"
-            preload
-            sizes="(min-width: 80rem) 80rem, 100vw"
-          >
-            <CoverPlate
-              title={book.title}
-              era={era ?? GENRE_LABEL[book.genre]}
-            />
-          </BookArt>
-        ) : (
-          <CoverPlate title={book.title} era={era ?? GENRE_LABEL[book.genre]} />
-        )}
-        {/* One line: the facts, then the ways in with the main one last
-            (as in the opened book's bar); progress runs under it all. */}
-        <div className="mt-(--space-4) flex flex-wrap items-center justify-between gap-x-(--space-5) gap-y-(--space-3)">
-          <p className="flex flex-wrap items-center gap-x-2 gap-y-1 font-sans text-xs font-medium tracking-[0.14em] text-ink-muted uppercase">
-            <span>{GENRE_LABEL[book.genre]}</span>
-            <span aria-hidden>·</span>
-            <span>{book.readingMinutes} min read</span>
-            <span aria-hidden>·</span>
-            <span>
-              {ideas.length} {ideas.length === 1 ? "idea" : "ideas"}
-            </span>
-          </p>
-          <div className="flex flex-wrap items-center gap-(--space-2)">
-            <a href="#chapters" className={FOCUS_QUIET}>
-              <ScrollText aria-hidden className="size-4" />
-              Read the Bible text
-            </a>
-            <Link href={`/read/${book.id}/open`} className={FOCUS_QUIET}>
-              <BookOpen aria-hidden className="size-4" />
-              Open the book
+      {/* The cover: the words on the left, centred on the painting framed
+          on the right, its caption and the books either side under it (an
+          era's door runs its sketch across the whole width instead). No
+          breadcrumb: one way back to the shelf (Rob, 2026-12-08). */}
+      <header className="mt-(--space-5) grid lg:grid-cols-[minmax(0,1fr)_minmax(0,36rem)] lg:gap-x-(--space-7)">
+        <div className="order-1 self-center max-lg:mb-(--space-6) lg:col-start-1 lg:row-start-1">
+          <div className="mb-(--space-5) flex flex-wrap items-center justify-between gap-x-(--space-4) gap-y-(--space-2)">
+            <Link
+              href="/read"
+              className="group inline-flex items-center gap-1.5 font-sans text-sm text-ink-muted hover:text-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus"
+            >
+              <ArrowLeft
+                aria-hidden
+                className="size-4 transition-transform group-hover:-translate-x-0.5 motion-reduce:transition-none"
+              />
+              All books
             </Link>
-            <FocusStart
+            <BookJump
               book={book.id}
-              ideas={ideas.map((i) => ({ id: i.id, title: i.title }))}
+              osis={book.osis}
+              name={book.title}
+              parts={book.parts.map((p) => ({
+                title: p.title,
+                ideas: p.stories.map((s) => ({
+                  id: s.id,
+                  title: s.title,
+                  href: `/read/${book.id}/${s.id}`,
+                })),
+              }))}
             />
           </div>
+          <span aria-hidden className="flex items-center gap-3">
+            <svg viewBox="-26 -26 52 52" className="size-6">
+              <Flower />
+            </svg>
+            <span className="h-px w-16 bg-gilt" />
+          </span>
+          <p className={`mt-(--space-3) ${OVERLINE}`}>
+            {book.genre}
+            {era && <> · {era}</>}
+            {book.draft && <> · Draft</>}
+          </p>
+          <h1 className="mt-(--space-1) font-read text-5xl leading-none font-medium text-ink md:text-6xl">
+            {book.title}
+          </h1>
+          <p className="mt-(--space-4) max-w-xl font-read text-read-1 leading-read-tight text-pretty text-ink-muted italic">
+            {book.bigIdea}
+          </p>
+          <p className="mt-(--space-4) type-ui-caption text-ink-muted">
+            {book.readingMinutes} min read · {book.ideas.length}{" "}
+            {book.ideas.length === 1 ? "idea" : "ideas"} · {chapters}{" "}
+            {chapters === 1 ? "chapter" : "chapters"}
+          </p>
+          <div className="mt-(--space-4) flex flex-wrap items-center gap-(--space-2)">
+            <FocusStart book={book.id} ideas={book.ideas} />
+            {/* opens the Chapters sheet at the top */}
+            <button
+              type="button"
+              popoverTarget="book-chapters"
+              className={FOCUS_QUIET}
+            >
+              <ScrollText aria-hidden className="size-4" />
+              Read the Bible text
+            </button>
+          </div>
+          {catalog && (
+            <BookProgressLine book={catalog} className="mt-(--space-4)" />
+          )}
         </div>
-        {catalogBook && (
-          <BookProgressLine book={catalogBook} className="mt-(--space-4)" />
+        {img ? (
+          <figure className="contents">
+            <div className="relative order-2 aspect-[4/3] overflow-hidden rounded-md border border-rule shadow-raised lg:col-start-2 lg:row-start-1">
+              <ArtSwap img={img}>
+                {(pic, paired) => {
+                  const [fx, fy] = pic.focus ?? [0.5, 0.4];
+                  return (
+                    <Image
+                      src={pic.src}
+                      alt={pic.alt}
+                      fill
+                      preload={!paired}
+                      loading={paired ? "lazy" : undefined}
+                      sizes="(min-width: 64rem) 36rem, 100vw"
+                      style={{ objectPosition: `${fx * 100}% ${fy * 100}%` }}
+                      className="object-cover"
+                    />
+                  );
+                }}
+              </ArtSwap>
+            </div>
+            <figcaption className="order-3 mt-(--space-2) type-ui-caption text-ink-muted lg:col-start-2 lg:row-start-2">
+              <ArtSwap img={img}>{(pic) => pic.title}</ArtSwap>
+            </figcaption>
+          </figure>
+        ) : (
+          <div className="art-placeholder order-2 aspect-[4/3] rounded-md lg:col-start-2 lg:row-start-1" />
         )}
-        {catalogBook && (
-          <ReadyCards
-            book={book.id}
-            cards={passageCards(book.id)}
-            catalog={catalogBook}
-            className="mt-(--space-3)"
-          />
-        )}
+        <BookNeighbours
+          title={book.title}
+          src={img?.src}
+          prev={near(shelf[at - 1])}
+          next={near(shelf[at + 1])}
+          className="order-4 mt-(--space-4) lg:col-start-2 lg:row-start-3"
+        />
       </header>
 
-      {/* The page is long (Rob, 2026-12-07): its contents, with the two ways
-          straight in, the first idea and the text. */}
-      <nav
-        aria-labelledby="contents"
-        className="mt-(--space-6) rounded-lg border border-rule px-(--space-4) py-(--space-3)"
-      >
-        <div className="flex flex-wrap items-baseline justify-between gap-x-(--space-4) gap-y-1">
-          <h2 id="contents" className={OVERLINE}>
-            On this page
-          </h2>
-          <p className="flex flex-wrap gap-x-(--space-4) gap-y-1 font-sans text-sm">
-            {ideas[0] && (
-              <a href={`#idea-${ideas[0].id}`} className="contents-link">
-                Skip to the first idea
-              </a>
-            )}
-            <a href="#chapters" className="contents-link">
-              Skip to the Bible text
-            </a>
-          </p>
-        </div>
-        <ol className="mt-(--space-2) columns-1 gap-x-(--space-5) font-sans text-sm sm:columns-2 lg:columns-3 [&>li]:break-inside-avoid [&>li]:py-0.5">
-          <li>
-            <a href="#context" className="contents-link">
-              Before you read
-            </a>
-          </li>
-          {arcs.length > 1 && (
-            <li>
-              <a href="#shape" className="contents-link">
-                The shape of {book.title}
-              </a>
-            </li>
-          )}
-          {arcs.map(({ arc }, i) => (
-            <li key={arc.id}>
-              <a href={`#arc-${arc.id}`} className="contents-link">
-                <span className="text-ink-muted tabular-nums">{i + 1}.</span>{" "}
-                {arc.title}
-              </a>
-            </li>
-          ))}
-          {stats && (
-            <li>
-              <a href="#numbers" className="contents-link">
-                By the numbers
-              </a>
-            </li>
-          )}
-          {reception && (
-            <li>
-              <a href="#ages" className="contents-link">
-                Through the ages
-              </a>
-            </li>
-          )}
-          <li>
-            <a href="#chapters" className="contents-link">
-              Read {book.title} itself
-            </a>
-          </li>
-          {review && (
-            <li>
-              <a href="#review" className="contents-link">
-                Test yourself
-              </a>
-            </li>
-          )}
-        </ol>
-      </nav>
+      {/* On this page: one line, as on an era's door. */}
+      <SectionNav
+        title={book.title}
+        sections={contents}
+        className="mt-(--space-7)"
+      />
 
-      {/* Before you read: five cards, each with its picture. */}
-      <section aria-labelledby="context" className="mt-(--space-7)">
-        <h2 id="context" className={OVERLINE}>
-          Before you read
-        </h2>
-        <dl className="mt-(--space-3) grid gap-(--space-4) sm:grid-cols-2 lg:grid-cols-[repeat(auto-fit,minmax(13rem,1fr))]">
-          {contextRows.map(({ label, claim, art }) => (
-            <div
-              key={label}
-              className="flex flex-col overflow-hidden rounded-md border border-rule bg-surface-raised shadow-raised"
-            >
-              {art && (
-                <BookArt
-                  slot={art}
-                  shape="card"
-                  sizes="(min-width: 64rem) 16rem, (min-width: 40rem) 50vw, 100vw"
-                />
-              )}
-              <div className="p-(--space-4)">
-                <dt className="flex flex-wrap items-center gap-2 type-ui-label text-ink">
-                  {label}
-                  <CertaintyBadge level={claim.certainty} compact />
-                </dt>
-                <dd className="mt-1.5 font-reading text-base leading-relaxed text-ink">
-                  {say(claim.text)}
-                </dd>
-              </div>
-            </div>
-          ))}
-        </dl>
-        {(debated.length > 0 || sources.length > 0) && (
-          <Disclosure
-            title="Where scholars differ, and how we know"
-            hint={
-              debated.length > 0
-                ? `${debated.length} debated ${debated.length === 1 ? "question" : "questions"}`
-                : undefined
-            }
-            className="mt-(--space-4)"
-          >
-            <div className="space-y-(--space-5) px-4 pb-4">
-              {debated.map(({ label, claim }) => (
-                <section key={label}>
-                  <h3 className="type-ui-label text-ink">{label}</h3>
-                  <dl className="mt-2 grid gap-(--space-3) md:grid-cols-2 xl:grid-cols-3">
-                    {claim.positions.map((p) => (
-                      <div
-                        key={p.label}
-                        className="border-l-2 border-rule pl-3"
-                      >
-                        <dt className="font-ui text-[0.8125rem] font-semibold text-ink">
-                          {p.label}
-                        </dt>
-                        <dd className="mt-0.5 font-reading text-base leading-relaxed text-ink-muted">
-                          {say(p.text)}
-                        </dd>
-                      </div>
-                    ))}
-                  </dl>
-                </section>
-              ))}
-              {sources.length > 0 && (
-                <SourcesList sources={sources} heading={null} />
-              )}
-              <p className="font-ui text-sm text-ink-muted">
-                <Link
-                  href={`/sources?in=${encodeURIComponent(book.title)}#all`}
-                  className="text-ink underline decoration-rule-strong underline-offset-4 hover:decoration-ink"
-                >
-                  Every source behind {book.title}
-                </Link>
-                , and how we label what we know.
-              </p>
-            </div>
-          </Disclosure>
-        )}
-      </section>
-
-      {/* The book's shape: its parts drawn to scale by length in verses. */}
-      {arcs.length > 1 && (
-        <nav
-          aria-labelledby="shape"
-          className="mt-(--space-7) border-t border-rule pt-(--space-5)"
-        >
-          <h2 id="shape" className={OVERLINE}>
-            The shape of {book.title}
-          </h2>
-          <ol className="mt-(--space-3) flex flex-col gap-(--space-2) sm:flex-row sm:gap-1.5">
-            {arcs.map(({ arc }, i) => {
-              const share = verses(arc.range) / total;
-              return (
-                <li
-                  key={arc.id}
-                  className="min-w-0 sm:flex-(--grow)"
-                  style={
-                    {
-                      "--grow": `${share} 1 0%`,
-                      "--share": `${Math.max(share * 100, 8)}%`,
-                    } as React.CSSProperties
-                  }
-                >
-                  <a
-                    href={`#arc-${arc.id}`}
-                    className="group block rounded-sm focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus"
-                  >
-                    <span
-                      aria-hidden
-                      className={`block h-2 w-(--share) rounded-full transition-colors group-hover:bg-ink sm:w-full ${["bg-ink/80", "bg-ink/55", "bg-ink/35"][i % 3]}`}
-                    />
-                    <span className="mt-1.5 block truncate type-ui-caption text-ink-muted group-hover:text-ink">
-                      <span className="tabular-nums">{i + 1}</span>{" "}
-                      <span className="text-ink">{arc.title}</span>
-                      <span className="sm:hidden">
-                        {" "}
-                        · {refLabel(arc.range)}
-                      </span>
-                    </span>
-                  </a>
-                </li>
-              );
-            })}
-          </ol>
-        </nav>
-      )}
-
-      {/* The parts: each a chapter, its ideas rows that open in focus mode. */}
-      <div className="mt-(--space-6) divide-y divide-rule border-y border-rule">
-        {arcs.map(({ arc, ideas: partIdeas }, i) => (
-          <section
-            key={arc.id}
-            id={`arc-${arc.id}`}
-            aria-labelledby={`arc-${arc.id}-title`}
-            className="grid scroll-mt-28 gap-(--space-4) py-(--space-6) lg:grid-cols-[18rem_minmax(0,1fr)] lg:gap-(--space-7)"
-          >
-            <div>
-              <p className={OVERLINE}>
-                Part {i + 1} · {refLabel(arc.range)}
-              </p>
-              <h2
-                id={`arc-${arc.id}-title`}
-                className="mt-1 font-read text-read-2 leading-read-tight font-medium text-balance"
-              >
-                {arc.title}
-              </h2>
-              {arc.summary && (
-                <p className="mt-2 font-read text-read--1 leading-read text-ink-muted">
-                  {say(arc.summary)}
-                </p>
-              )}
-              {partIdeas[0] && (
-                <Link
-                  href={focus(partIdeas[0].id)}
-                  className={`${FOCUS_QUIET} -ml-3 mt-2`}
-                >
-                  Read this part in focus
-                  <ArrowRight aria-hidden className="size-4" />
-                </Link>
-              )}
-            </div>
-
-            {partIdeas.length === 0 ? (
-              <p className="font-sans text-sm text-ink-muted">
-                Ideas for this part are on the way.
-              </p>
-            ) : (
-              <ol className="divide-y divide-rule">
-                {partIdeas.map((idea) => (
-                  <li
-                    key={idea.id}
-                    id={`idea-${idea.id}`}
-                    className="scroll-mt-28"
-                  >
-                    <Link
-                      href={focus(idea.id)}
-                      aria-label={`${idea.title}: read in focus mode`}
-                      className="idea-row group grid grid-cols-[2.25rem_minmax(0,1fr)_auto] items-baseline gap-x-(--space-3) rounded-sm px-2 py-(--space-3) transition-colors hover:bg-surface-sunken/60 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus"
-                    >
-                      <span className="text-right font-read text-read-1 text-ink-muted tabular-nums">
-                        {++counter}
-                      </span>
-                      <span>
-                        <span className="flex flex-wrap items-baseline gap-2 font-read text-read-1 leading-read-tight font-medium text-balance">
-                          {idea.title}
-                        </span>
-                        <span className="mt-1 block font-read text-read--1 leading-snug text-ink-muted">
-                          {teaser(idea.body[0])}
-                        </span>
-                        <IdeaStatus idea={idea.id} quiz={quizFor(idea.id)} />
-                      </span>
-                      <span
-                        aria-hidden
-                        className="inline-flex items-center gap-1 self-center type-ui-caption text-ink-muted opacity-60 transition group-hover:text-ink group-hover:opacity-100"
-                      >
-                        <span className="max-sm:hidden">Focus</span>
-                        <ArrowRight className="size-4" />
-                      </span>
-                    </Link>
-                  </li>
-                ))}
-              </ol>
-            )}
-          </section>
-        ))}
-      </div>
-
-      {/* The reader's own highlights and notes in this book (none: nothing). */}
-      {bible && (
-        <MyMarks
-          book={bookSlug(bible)}
-          osis={book.osis}
-          heading={`Your notes in ${book.title}`}
-          className="mt-(--space-7) border-t border-rule pt-(--space-5)"
-        />
-      )}
-
-      {stats && (
-        <BookNumbers stats={stats} title={book.title} osis={book.osis} />
-      )}
-
-      {reception && <ThroughTheAges title={book.title} reception={reception} />}
-
-      {/* The book's own text, chapter by chapter, in the reader. */}
-      <section
-        id="chapters"
-        aria-labelledby="chapters-title"
-        className="mt-(--space-7) scroll-mt-28"
-      >
-        <h2 id="chapters-title" className={OVERLINE}>
-          Read {book.title} itself
-        </h2>
-        <p className="mt-(--space-2) max-w-2xl font-read text-read--1 leading-read text-ink-muted">
-          The whole text, chapter by chapter, with every person and place it
-          names explained as you go.
-        </p>
-        <ChapterGrid
-          osis={book.osis}
-          size="lg"
-          summary
-          quizzes={catalogBook?.chapters}
-          className="mt-(--space-3)"
-        />
-        {catalogBook?.chapters?.length &&
-        catalogBook.chapters.length ===
-          BOOK_BY_OSIS.get(book.osis)?.chapters ? (
-          <BookTestLink
-            book={book.id}
-            title={book.title}
-            chapters={catalogBook.chapters}
-            className="mt-(--space-4) max-w-xl"
-          />
-        ) : null}
-      </section>
-
-      {review && (
+      {book.context.length > 0 && (
         <section
-          id="review"
-          aria-labelledby="book-review-open"
-          className="mt-(--space-7) scroll-mt-28"
+          id="about"
+          aria-labelledby="about-title"
+          className="mt-(--space-8) scroll-mt-28"
         >
-          <Disclosure
-            title={
-              <span id="book-review-open">Test yourself on {book.title}</span>
-            }
-            hint={`${review.questions.length} questions from across the whole book`}
-          >
-            <div className="px-4 pb-4">
-              <Quiz
-                quiz={quizView(review)}
-                title={`${book.title} review`}
-                intro="Questions from across the whole book."
-                headingId="book-review"
-                refPanels={Object.fromEntries(
-                  review.questions.map((q) => [
-                    q.id,
-                    <PassageReader
-                      key={q.id}
-                      refs={[q.ref]}
-                      idPrefix={`${review.id}-${q.id}`}
-                    />,
-                  ]),
-                )}
-              />
-            </div>
-          </Disclosure>
+          <SectionHead id="about-title" title="About the book" />
+          <AboutBook
+            book={book}
+            chapters={chapters}
+            className="mt-(--space-5)"
+          />
         </section>
       )}
+
+      {/* The stories under the book's parts; who and where beside them. */}
+      <div className="mt-(--space-8) grid gap-(--space-7) lg:grid-cols-[minmax(0,1fr)_20rem]">
+        {book.parts.length > 0 && (
+          <section
+            id="stories"
+            aria-labelledby="stories-title"
+            className="scroll-mt-28"
+          >
+            <SectionHead id="stories-title" title="How it unfolds" />
+            <p className="mt-(--space-2) max-w-prose font-read text-read--1 leading-read text-ink-muted">
+              Each story is one key idea. Open one to see what it holds, then
+              read it in focus.
+            </p>
+            <div className="mt-(--space-5) space-y-(--space-6)">
+              {book.parts.map((part, p) => (
+                <div
+                  key={part.id}
+                  id={`arc-${part.id}`}
+                  className="scroll-mt-28"
+                >
+                  <p className={OVERLINE}>
+                    Part {p + 1} · {part.range}
+                  </p>
+                  <h3 className="mt-0.5 font-read text-read-1 leading-read-tight font-medium">
+                    {part.title}
+                  </h3>
+                  <ol className="relative mt-(--space-4) space-y-(--space-4) before:absolute before:top-2 before:bottom-2 before:left-[23px] before:w-0.5 before:bg-gilt/40">
+                    {part.stories.map((s) => {
+                      const pic = pictureOf(s.id);
+                      return (
+                        <li
+                          key={s.id}
+                          id={`idea-${s.id}`}
+                          className="relative flex scroll-mt-28 gap-(--space-4)"
+                        >
+                          <RoundPic
+                            src={pic?.src}
+                            focus={pic?.focus}
+                            n={++n}
+                            size={48}
+                          />
+                          <div className="min-w-0 pt-0.5">
+                            <p className="type-ui-caption text-ink-muted tabular-nums">
+                              {s.passage}
+                            </p>
+                            <h4 className="font-read text-read-0 leading-read-tight font-medium text-balance">
+                              <Link
+                                href={ideaHref(s.id)}
+                                className="hover:underline hover:decoration-rule-strong hover:underline-offset-4 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus"
+                              >
+                                {s.title}
+                              </Link>
+                            </h4>
+                            {summary.get(s.id) && (
+                              <p className="mt-1 font-read text-read--1 leading-snug text-ink-muted">
+                                {summary.get(s.id)}
+                              </p>
+                            )}
+                            <IdeaStatus idea={s.id} quiz={quizFor(s.id)} />
+                          </div>
+                        </li>
+                      );
+                    })}
+                  </ol>
+                </div>
+              ))}
+            </div>
+          </section>
+        )}
+
+        {book.people.length + book.places.length > 0 && (
+          <aside id="cast" aria-label="Who and where" className="scroll-mt-28">
+            {book.people.length > 0 && (
+              <Cast
+                title="Key players"
+                cast={book.people.slice(0, 8)}
+                href={ideaHref}
+              />
+            )}
+            {book.places.length > 0 && (
+              <div className={book.people.length > 0 ? "mt-(--space-6)" : ""}>
+                <Cast
+                  title="Places"
+                  cast={book.places.slice(0, 6)}
+                  href={ideaHref}
+                />
+              </div>
+            )}
+          </aside>
+        )}
+      </div>
+
+      {mapPlaces.length > 0 && (
+        <section
+          id="map"
+          aria-labelledby="map-title"
+          className="mt-(--space-8) scroll-mt-28"
+        >
+          <SectionHead id="map-title" title="The map" />
+          <div className="mt-(--space-3)">
+            <EraAtlas
+              era={eraId}
+              places={mapPlaces}
+              year={BORDER_YEARS[eraId]}
+              // no count here: the facts' Places counts the key ideas' places,
+              // the map every place the book names, and two numbers jar
+              note={`The places ${book.title} names; the larger, the more often.`}
+            />
+          </div>
+        </section>
+      )}
+
+      {/* No "How to dive in" (Rob, 2026-12-08: "rework or drop"): the
+          cover already starts the ideas, and its Chapters and Key ideas open
+          either. What only it had, the whole-book test, closes the page. */}
+      {catalog?.chapters?.length === chapters && (
+        <BookTestPanel
+          id="test"
+          sketch={bookSketchSrc(book.id, found.storyPlace as EraId)}
+          book={book.id}
+          osis={book.osis}
+          title={book.title}
+          chapters={catalog.chapters}
+          className="mt-(--space-8)"
+        />
+      )}
+
+      <BookCredits book={book} />
     </div>
   );
 }
 
-/** The plate on the cover: Myrtle's flower between gilt rules, the era, the name. */
-function CoverPlate({ title, era }: { title: string; era: string }) {
+/** The book's own sketch (public/art/covers/sketch/books), else its era's. */
+const BOOK_SKETCHES = new Set(["1-kings"]);
+function bookSketchSrc(book: string, era?: EraId) {
+  if (BOOK_SKETCHES.has(book)) return `/art/covers/sketch/books/${book}.webp`;
+  return eraSketchSrc(era ?? "kingdom");
+}
+
+type Context = OpenBook["context"][number];
+
+/**
+ * What's known about the book, laid out to be read, not boxed (Rob,
+ * 2026-12-08: "this can be improved visually"): the setting as the lead, the
+ * longer facts in ruled columns under it, and the short ones beside, with the
+ * book's own numbers, as an at-a-glance panel.
+ */
+function AboutBook({
+  book,
+  chapters,
+  className,
+}: {
+  book: OpenBook;
+  chapters: number;
+  className?: string;
+}) {
+  const short = (c: Context) => c.text.length <= 100 && !c.art?.image;
+  const long = book.context.filter((c) => !short(c));
+  const lead =
+    long.find((c) => c.label === "Setting") ??
+    [...long].sort((a, b) => b.text.length - a.text.length)[0];
+  const rest = long.filter((c) => c !== lead);
+  const glance: Array<[string, React.ReactNode]> = [
+    ...book.context.filter(short).map((c): [string, React.ReactNode] => [
+      c.label,
+      <>
+        <DatedText text={c.text} />{" "}
+        <CertaintyBadge level={c.certainty} compact />
+      </>,
+    ]),
+    ["Chapters", chapters],
+    ["Key ideas", book.ideas.length],
+    ...(book.people.length > 0
+      ? [["People", book.people.length] as [string, React.ReactNode]]
+      : []),
+    ...(book.places.length > 0
+      ? [["Places", book.places.length] as [string, React.ReactNode]]
+      : []),
+  ];
+
   return (
-    <div className="book-cover-plate book-banner-plate">
-      <span
-        aria-hidden
-        className="mb-(--space-2) flex items-center justify-center gap-3"
+    <div
+      className={cn(
+        "grid gap-(--space-6) lg:grid-cols-[minmax(0,1fr)_18rem] lg:gap-(--space-7)",
+        className,
+      )}
+    >
+      <div>
+        {lead && (
+          <div
+            className={cn(
+              lead.art?.image &&
+                "grid items-start gap-(--space-5) md:grid-cols-[minmax(0,1fr)_15rem]",
+            )}
+          >
+            <div>
+              <Label c={lead} />
+              <p className="mt-(--space-2) max-w-[62ch] font-read text-read-1 leading-read text-pretty text-ink">
+                <DatedText text={lead.text} />
+              </p>
+            </div>
+            {lead.art?.image && <FactPicture slot={lead.art} wide />}
+          </div>
+        )}
+        {rest.length > 0 && (
+          <dl className="mt-(--space-6) grid gap-x-(--space-6) gap-y-(--space-5) md:grid-cols-2">
+            {rest.map((c) => (
+              <div
+                key={c.label}
+                className="border-t border-gilt/50 pt-(--space-3)"
+              >
+                {c.art?.image && (
+                  <div className="float-right mb-2 ml-(--space-4) w-24 sm:w-28">
+                    <FactPicture slot={c.art} />
+                  </div>
+                )}
+                <dt>
+                  <Label c={c} />
+                </dt>
+                <dd className="mt-(--space-2) font-read text-read-0 leading-read text-pretty text-ink">
+                  <DatedText text={c.text} />
+                </dd>
+              </div>
+            ))}
+          </dl>
+        )}
+      </div>
+      <aside
+        aria-label="At a glance"
+        className="self-start rounded-md border border-rule bg-surface-raised/80 p-(--space-4) shadow-raised"
       >
-        <span className="h-px w-10 bg-gilt" />
-        <svg viewBox="-26 -26 52 52" className="size-6">
-          <Flower />
-        </svg>
-        <span className="h-px w-10 bg-gilt" />
-      </span>
-      <p className="type-ui-overline text-ink-muted">{era}</p>
-      <h1 className="mt-(--space-1) font-read text-read-4 leading-read-tight font-medium">
-        {title}
-      </h1>
+        <p className={OVERLINE}>At a glance</p>
+        <dl className="mt-(--space-2) divide-y divide-rule">
+          {glance.map(([label, value]) => (
+            <div key={label} className="py-(--space-2)">
+              <dt className="type-ui-caption text-ink-muted">{label}</dt>
+              <dd className="mt-0.5 font-read text-read-0 leading-snug text-ink tabular-nums">
+                {value}
+              </dd>
+            </div>
+          ))}
+        </dl>
+      </aside>
     </div>
+  );
+}
+
+/** A fact's picture, its title as the caption (credited at the page's foot). */
+function FactPicture({
+  slot,
+  wide,
+}: {
+  slot: NonNullable<Context["art"]>;
+  wide?: boolean;
+}) {
+  const img = slot.image!;
+  return (
+    <figure>
+      <div
+        className={cn(
+          "relative overflow-hidden rounded-sm border border-rule shadow-raised",
+          wide ? "aspect-[4/3]" : "aspect-[3/4]",
+        )}
+      >
+        <ArtSwap img={img}>
+          {(pic, paired) => {
+            const [fx, fy] = pic.focus ?? [0.5, 0.4];
+            return (
+              <Image
+                src={pic.src}
+                alt={pic.alt}
+                fill
+                loading={paired ? "lazy" : undefined}
+                sizes={wide ? "15rem" : "7rem"}
+                style={{ objectPosition: `${fx * 100}% ${fy * 100}%` }}
+                className="object-cover"
+              />
+            );
+          }}
+        </ArtSwap>
+      </div>
+      <figcaption
+        className={cn(
+          "mt-1.5 type-ui-caption text-ink-muted",
+          !wide && "line-clamp-4",
+        )}
+      >
+        <ArtSwap img={img}>{(pic) => pic.title}</ArtSwap>
+      </figcaption>
+    </figure>
+  );
+}
+
+function Label({ c }: { c: Context }) {
+  return (
+    <span className="flex flex-wrap items-center gap-2">
+      <span className={OVERLINE}>{c.label}</span>
+      <CertaintyBadge level={c.certainty} compact />
+    </span>
+  );
+}
+
+/** A section's title in the reading face, with a rule out to the edge. */
+function SectionHead({ id, title }: { id: string; title: string }) {
+  return (
+    <div className="flex items-end gap-(--space-4)">
+      <h2
+        id={id}
+        className="font-read text-read-2 leading-read-tight font-medium text-balance text-ink"
+      >
+        {title}
+      </h2>
+      <span aria-hidden className="mb-2.5 h-px flex-1 bg-rule" />
+    </div>
+  );
+}
+
+/** A story's medallion: its card picture in a gilt ring, else its number. */
+function RoundPic({
+  src,
+  focus,
+  n,
+  size,
+}: {
+  src?: string;
+  focus?: [number, number];
+  n: number;
+  size: number;
+}) {
+  return (
+    <span
+      aria-hidden
+      className="relative grid shrink-0 place-items-center overflow-hidden rounded-full border-2 border-gilt bg-surface-sunken font-read text-read-0 text-ink-muted tabular-nums"
+      style={{ width: size, height: size }}
+    >
+      {src ? (
+        <Image
+          src={src}
+          alt=""
+          fill
+          sizes={`${size * 2}px`}
+          style={
+            focus && {
+              objectPosition: `${focus[0] * 100}% ${focus[1] * 100}%`,
+            }
+          }
+          className="rounded-full object-cover p-[3px]"
+        />
+      ) : (
+        n
+      )}
+    </span>
+  );
+}
+
+function Cast({
+  title,
+  cast,
+  href,
+}: {
+  title: string;
+  cast: CastMember[];
+  href: (idea: string) => string;
+}) {
+  return (
+    <>
+      <h2 className={OVERLINE}>{title}</h2>
+      <ul className="mt-(--space-2) divide-y divide-rule border-y border-rule">
+        {cast.map((c) => (
+          <li key={c.id}>
+            <Link
+              href={href(c.first.id)}
+              className="flex items-center gap-(--space-3) px-2 py-(--space-2) transition-colors hover:bg-surface-sunken/60 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus"
+            >
+              <Portrait
+                id={c.portrait ?? ""}
+                alt={c.portrait ? "" : c.name}
+                kind="person"
+                size={40}
+              />
+              <span className="min-w-0">
+                <span className="block font-read text-read-0 leading-snug text-ink">
+                  {c.name}
+                </span>
+                <span className="block type-ui-caption text-ink-muted">
+                  {c.count === 1 ? "In 1 story" : `In ${c.count} stories`}
+                </span>
+              </span>
+            </Link>
+          </li>
+        ))}
+      </ul>
+    </>
+  );
+}
+
+type Near = { title: string; href: string; src?: string };
+
+/**
+ * This book between the ones either side on the shelf: the era door's
+ * medallion line, here under the framed painting, the neighbours named.
+ */
+function BookNeighbours({
+  title,
+  src,
+  prev,
+  next,
+  className,
+}: {
+  title: string;
+  src?: string;
+  prev?: Near;
+  next?: Near;
+  className?: string;
+}) {
+  return (
+    <nav
+      aria-label="The books either side"
+      className={cn("grid grid-cols-[1fr_auto_1fr] items-center", className)}
+    >
+      <span className="flex min-w-0 items-center justify-end">
+        {prev && (
+          <>
+            <Side book={prev} side="before" />
+            <span aria-hidden className="h-px w-4 shrink-0 bg-gilt sm:w-8" />
+          </>
+        )}
+      </span>
+      <span aria-current="page" aria-label={`This book: ${title}`}>
+        <Thumb src={src} label={title} size={52} />
+      </span>
+      <span className="flex min-w-0 items-center">
+        {next && (
+          <>
+            <span aria-hidden className="h-px w-4 shrink-0 bg-gilt sm:w-8" />
+            <Side book={next} side="after" />
+          </>
+        )}
+      </span>
+    </nav>
+  );
+}
+
+function Side({ book, side }: { book: Near; side: "before" | "after" }) {
+  return (
+    <Link
+      href={book.href}
+      aria-label={`${side === "before" ? "Previous" : "Next"} book: ${book.title}`}
+      className={cn(
+        "group flex min-w-0 items-center gap-2 rounded-full p-1 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus",
+        side === "before" && "flex-row-reverse",
+      )}
+    >
+      <Thumb src={book.src} label={book.title} size={34} />
+      <span className="truncate font-sans text-xs text-ink-muted group-hover:text-ink">
+        {book.title}
+      </span>
+    </Link>
+  );
+}
+
+function Thumb({
+  src,
+  label,
+  size,
+}: {
+  src?: string;
+  label: string;
+  size: number;
+}) {
+  return (
+    <span
+      aria-hidden
+      className="relative grid shrink-0 place-items-center overflow-hidden rounded-full border-2 border-gilt bg-surface-sunken font-read text-ink-muted"
+      style={{ width: size, height: size }}
+    >
+      {src ? (
+        <Image
+          src={src}
+          alt=""
+          fill
+          sizes={`${size}px`}
+          className="rounded-full object-cover p-[2px]"
+        />
+      ) : (
+        label.slice(0, 1)
+      )}
+    </span>
   );
 }

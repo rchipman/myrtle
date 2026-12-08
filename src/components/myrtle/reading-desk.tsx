@@ -29,7 +29,7 @@ const START_HERE: Array<{ slug: string; why: string }> = [
 ];
 
 const openHref = (b: ShelfBook) =>
-  b.id ? `/read/${b.id}/open` : bibleHref(b.osis, 1);
+  b.id ? `/read/${b.id}` : bibleHref(b.osis, 1);
 
 /** When the reader last touched each book: a card read, a chapter marked or opened. */
 function lastTouched(state: ProgressState, books: ShelfBook[]) {

@@ -320,7 +320,7 @@ function Result({
           Take a fresh test
         </Button>
         <ButtonLink
-          href={`/read/${book}/open#dive-in`}
+          href={`/read/${book}#test`}
           variant={passed ? "primary" : "secondary"}
         >
           Back to {title}

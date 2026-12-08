@@ -228,7 +228,7 @@ export function Bookshelf({ groups }: { groups: ShelfGroup[] }) {
                           </Link>
                         </li>
                       );
-                    const href = `/read/${id}/open`;
+                    const href = `/read/${id}`;
                     return (
                       <li key={b.osis}>
                         <Link

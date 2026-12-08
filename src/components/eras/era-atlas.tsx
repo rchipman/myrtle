@@ -35,9 +35,15 @@ export function EraAtlas({
   era,
   places,
   year,
+  note,
+  href,
 }: {
   era: EraId;
   places: EraAtlasPlace[];
+  /** The line under the map; a book's overview says its own (2026-12-08). */
+  note?: string;
+  /** Where "Open in the Atlas" goes; the era by default. */
+  href?: string;
   /** The year its borders are drawn for, for the corner label. */
   year?: number;
 }) {
@@ -245,11 +251,11 @@ export function EraAtlas({
       </div>
       <div className="flex flex-wrap items-center justify-between gap-x-5 gap-y-1.5 border-t border-rule px-4 py-2.5 font-sans text-sm">
         <span className="text-ink-muted">
-          {places.length} places this era&rsquo;s stories name; the larger, the
-          more often.
+          {note ??
+            `${places.length} places this era’s stories name; the larger, the more often.`}
         </span>
         <Link
-          href={`/atlas?era=${era}`}
+          href={href ?? `/atlas?era=${era}`}
           className="inline-flex items-center gap-1 font-medium text-ink underline decoration-rule-strong underline-offset-4 hover:decoration-ink"
         >
           <MapPin aria-hidden className="size-3.5" />

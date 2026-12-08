@@ -40,7 +40,7 @@ export default async function Page({ params }: PageProps<"/read/[book]/test">) {
   const info = BOOKS.find((b) => bookSlug(b) === found?.id);
   const quizzes = found ? chapterQuizzes(found.id) : [];
   if (!found || !info || quizzes.length === 0) notFound();
-  const back = `/read/${found.id}/open#dive-in`;
+  const back = `/read/${found.id}#test`;
   return (
     <div className="pb-16">
       <FocusBar

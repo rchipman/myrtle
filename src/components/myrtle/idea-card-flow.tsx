@@ -228,9 +228,9 @@ export function IdeaCardFlow({
       </Link>
     );
     back = (
-      <Link href={`/read/${book}#dive-in`} className={FOCUS_QUIET}>
+      <Link href={`/read/${book}#stories`} className={FOCUS_QUIET}>
         <ArrowLeft aria-hidden className="size-4" />
-        <span className="max-sm:sr-only">Back to the deck</span>
+        <span className="max-sm:sr-only">Back to the book</span>
       </Link>
     );
   }

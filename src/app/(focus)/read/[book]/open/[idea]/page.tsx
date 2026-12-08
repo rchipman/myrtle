@@ -76,8 +76,8 @@ export default async function Page({
   const { next } = neighbours(ideas, idea.id);
   const open = `/read/${book.id}/open`;
   // Back where the card was opened from (came-from.tsx); opened straight
-  // from a link elsewhere, the opened book's ways in.
-  const leave = `/read/${book.id}/open#dive-in`;
+  // from a link elsewhere, the idea's own page.
+  const leave = `/read/${book.id}/${idea.id}`;
   const at = ideas.findIndex((i) => i.id === idea.id) + 1;
 
   const prose = ideaProse(idea, idea.id);
@@ -177,7 +177,7 @@ export default async function Page({
         leave={leave}
         next={next && { href: `${open}/${next.id}`, title: next.title }}
         finish={{
-          href: `/read/${book.id}#dive-in`,
+          href: `/read/${book.id}#idea-${idea.id}`,
           title: `Back to ${book.title}`,
         }}
         readMore={`/read/${book.id}/${idea.id}`}

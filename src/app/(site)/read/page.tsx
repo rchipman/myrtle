@@ -238,7 +238,7 @@ export default function Page() {
                           {k > 0 && <span aria-hidden> · </span>}
                           <Link
                             href={
-                              id ? `/read/${id}/open` : bibleHref(b.osis, 1)
+                              id ? `/read/${id}` : bibleHref(b.osis, 1)
                             }
                             className={cn(
                               "hover:underline",
@@ -422,7 +422,7 @@ function ThreadList({
                   <span key={b.id}>
                     {i > 0 && " · "}
                     <Link
-                      href={`/read/${b.id}/open`}
+                      href={`/read/${b.id}`}
                       className="hover:text-ink hover:underline"
                     >
                       {b.name}
