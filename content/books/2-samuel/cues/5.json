@@ -1,0 +1,94 @@
+{
+  "cues": [
+    {
+      "at": "1-5",
+      "to": "idea:king-in-hebron"
+    },
+    {
+      "at": "6-10",
+      "to": "idea:city-of-david"
+    },
+    {
+      "at": "11-16",
+      "to": "name:hiram"
+    },
+    {
+      "at": "17-25",
+      "to": "name:baal-perazim"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-5",
+      "title": "King over all Israel",
+      "place": "hebron",
+      "cast": ["david"],
+      "notes": [
+        {
+          "at": "2",
+          "text": "\"Shepherd My people\" fits David's past. He was out with the sheep when Samuel came for him (1 Samuel 16:11)."
+        },
+        {
+          "at": "4",
+          "text": "Thirty is also Joseph's age when he entered Pharaoh's service (Genesis 41:46). Luke 3:23 says Jesus was about thirty when he began his work."
+        }
+      ]
+    },
+    {
+      "at": "6-10",
+      "title": "The fortress of Zion",
+      "place": "jerusalem",
+      "cast": ["david", "jebusites"],
+      "notes": [
+        {
+          "at": "6",
+          "text": "Joshua 15:8 runs Judah's border along the Jebusite slope, and Joshua 18:28 lists Jebus among Benjamin's towns. The city sat right between the two tribes."
+        },
+        {
+          "at": "8",
+          "text": "The Hebrew word for \"water shaft\" is rare, and its meaning is debated. In 1867 the British engineer Charles Warren found a shaft near the Gihon Spring, and some link it to this verse. Others doubt the link."
+        },
+        {
+          "at": "9",
+          "text": "The supporting terraces are called the Millo in Hebrew. Solomon later kept building them (1 Kings 9:15)."
+        }
+      ]
+    },
+    {
+      "at": "11-16",
+      "title": "Cedar and sons",
+      "place": "jerusalem",
+      "cast": ["hiram", "solomon", "nathan-2sam-5-14"],
+      "notes": [
+        {
+          "at": "11",
+          "text": "Hiram of Tyre later sent cedar for Solomon's temple as well (1 Kings 5:1-10)."
+        },
+        {
+          "at": "14",
+          "text": "This Nathan is a son of David, not the prophet. Luke 3:31 traces Jesus' family line through him, while Matthew 1:6 runs it through Solomon."
+        }
+      ]
+    },
+    {
+      "at": "17-25",
+      "title": "Two victories over the Philistines",
+      "place": "rephaim-valley",
+      "cast": ["david"],
+      "notes": [
+        {
+          "at": "19",
+          "text": "As in 2:1, David asks the LORD before he moves. The second time, the answer comes with a different plan."
+        },
+        {
+          "at": "20",
+          "text": "Isaiah 28:21 looks back on this day, when the LORD \"will rise up as at Mount Perazim.\""
+        },
+        {
+          "at": "21",
+          "text": "1 Chronicles 14:12 adds that David had the captured idols burned."
+        }
+      ]
+    }
+  ]
+}

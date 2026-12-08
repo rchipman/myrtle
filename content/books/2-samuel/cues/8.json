@@ -1,0 +1,107 @@
+{
+  "cues": [
+    {
+      "at": "1-2",
+      "to": "name:moab"
+    },
+    {
+      "at": "3-8",
+      "to": "name:hadadezer"
+    },
+    {
+      "at": "9-12",
+      "to": "name:toi"
+    },
+    {
+      "at": "13-14",
+      "to": "name:edom"
+    },
+    {
+      "at": "15-18",
+      "to": "name:zadok"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-2",
+      "title": "Philistines and Moab",
+      "cast": ["david"],
+      "notes": [
+        {
+          "at": "2",
+          "text": "The harsh treatment of Moab stands out. David's great-grandmother Ruth came from Moab (Ruth 4:17), and he had once left his parents in the care of Moab's king (1 Samuel 22:3-4)."
+        }
+      ]
+    },
+    {
+      "at": "3-8",
+      "title": "Hadadezer of Zobah",
+      "place": "zobah",
+      "cast": ["david", "hadadezer"],
+      "notes": [
+        {
+          "at": "4",
+          "text": "Joshua was told to hamstring enemy horses too (Joshua 11:6). David keeps only a hundred chariot horses for himself."
+        },
+        {
+          "at": "7",
+          "text": "The gold shields and the bronze from Hadadezer's cities go back to Jerusalem."
+        }
+      ]
+    },
+    {
+      "at": "9-12",
+      "title": "Gifts from Hamath",
+      "place": "hamath",
+      "cast": ["toi", "joram-2sam-8-10"],
+      "notes": [
+        {
+          "at": "11",
+          "text": "David does not keep the gifts. He dedicates the silver, gold, and bronze to the LORD."
+        }
+      ]
+    },
+    {
+      "at": "13-14",
+      "title": "The Valley of Salt",
+      "place": "salt-valley",
+      "cast": ["david"],
+      "notes": [
+        {
+          "at": "13",
+          "text": "The title of Psalm 60 links that psalm to this war. It says Joab struck down 12,000 Edomites in the Valley of Salt."
+        }
+      ]
+    },
+    {
+      "at": "15-18",
+      "title": "David's officers",
+      "place": "jerusalem",
+      "cast": [
+        "joab",
+        "jehoshaphat-2sam-8-16",
+        "zadok",
+        "seraiah-2sam-8-17",
+        "benaiah"
+      ],
+      "notes": [
+        {
+          "at": "15",
+          "text": "After the list of wars, the chapter names what a king is for: justice and righteousness for all his people."
+        },
+        {
+          "at": "17",
+          "text": "Zadok's family later held the priesthood. Ezekiel 44:15 names the priests descended from Zadok as the faithful ones."
+        },
+        {
+          "at": "18",
+          "text": "Benaiah, captain of the bodyguard, later replaces Joab as army commander under Solomon (1 Kings 2:35)."
+        },
+        {
+          "at": "18",
+          "text": "Where this verse calls David's sons \"priestly leaders,\" 1 Chronicles 18:17 calls them \"chief officials at the king's side.\""
+        }
+      ]
+    }
+  ]
+}

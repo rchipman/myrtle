@@ -1,0 +1,97 @@
+{
+  "cues": [
+    {
+      "at": "1-5",
+      "to": "idea:david-and-bathsheba"
+    },
+    {
+      "at": "6-13",
+      "to": "name:uriah"
+    },
+    {
+      "at": "14-25",
+      "to": "name:abimelech"
+    },
+    {
+      "at": "26-27",
+      "to": "name:bathsheba"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-5",
+      "title": "From the palace roof",
+      "place": "jerusalem",
+      "cast": ["david", "bathsheba"],
+      "notes": [
+        {
+          "at": "1",
+          "text": "Spring was the season when kings went to war. This time the king stays home."
+        },
+        {
+          "at": "2",
+          "text": "Flat roofs were living space in Israel. Rahab hid the spies among the flax on hers (Joshua 2:6)."
+        },
+        {
+          "at": "3",
+          "text": "Bathsheba's father Eliam may be the Eliam son of Ahithophel listed among David's mighty men (23:34). Uriah is on that list too (23:39)."
+        },
+        {
+          "at": "4",
+          "text": "The note about purification tells the reader she was not already pregnant. The child can only be David's."
+        }
+      ]
+    },
+    {
+      "at": "6-13",
+      "title": "Uriah will not go home",
+      "place": "jerusalem",
+      "cast": ["uriah", "david"],
+      "notes": [
+        {
+          "at": "11",
+          "text": "Uriah, a Hittite, speaks like a loyal Israelite soldier. He will not enjoy his home while the ark and the army sleep in tents."
+        },
+        {
+          "at": "13",
+          "text": "Even drunk, Uriah does not go home."
+        }
+      ]
+    },
+    {
+      "at": "14-25",
+      "title": "A letter for Joab",
+      "cast": ["joab", "uriah"],
+      "notes": [
+        {
+          "at": "14",
+          "text": "Uriah carries his own death order to Joab."
+        },
+        {
+          "at": "21",
+          "text": "Joab expects David to recall Judges 9:53, where a woman on a tower dropped a millstone and killed Abimelech."
+        },
+        {
+          "at": "25",
+          "text": "\"The sword devours one as well as another\" echoes Abner's plea in 2:26, now used as an excuse."
+        }
+      ]
+    },
+    {
+      "at": "26-27",
+      "title": "Evil in the LORD's sight",
+      "place": "jerusalem",
+      "cast": ["bathsheba", "david"],
+      "notes": [
+        {
+          "at": "26",
+          "text": "She is called \"Uriah's wife\" here, not by name. Matthew 1:6 names her the same way."
+        },
+        {
+          "at": "27",
+          "text": "Until this last line, the chapter never says what God thinks. The verdict comes in a single sentence."
+        }
+      ]
+    }
+  ]
+}

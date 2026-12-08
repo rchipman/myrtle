@@ -1,0 +1,50 @@
+{
+  "cues": [
+    {
+      "at": "1-5",
+      "to": "name:ziba"
+    },
+    {
+      "at": "6-13",
+      "to": "idea:a-seat-at-the-kings-table"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-5",
+      "title": "Anyone left of Saul's house?",
+      "place": "jerusalem",
+      "cast": ["david", "ziba"],
+      "notes": [
+        {
+          "at": "1",
+          "text": "David is keeping a promise. Jonathan had asked him never to cut off kindness from his household (1 Samuel 20:14-15)."
+        },
+        {
+          "at": "4",
+          "text": "Machir son of Ammiel, who sheltered Jonathan's son, shows up again in 17:27 with food for David in his own exile."
+        }
+      ]
+    },
+    {
+      "at": "6-13",
+      "title": "A seat at the king's table",
+      "place": "jerusalem",
+      "cast": ["mephibosheth", "david", "ziba", "micah-2sam-9-12"],
+      "notes": [
+        {
+          "at": "6",
+          "text": "Mephibosheth falls facedown. A grandson of the old king had good reason to fear the new one."
+        },
+        {
+          "at": "8",
+          "text": "\"Dead dog\" was a phrase of deep humility. David once used it of himself before Saul (1 Samuel 24:14)."
+        },
+        {
+          "at": "12",
+          "text": "1 Chronicles 8:35 lists Micah's sons, so Saul's family line goes on through this boy."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "cues": [
+    {
+      "at": "1-7",
+      "to": "name:jesse"
+    },
+    {
+      "at": "8-12",
+      "to": "name:jashobeam"
+    },
+    {
+      "at": "13-17",
+      "to": "idea:water-from-bethlehem"
+    },
+    {
+      "at": "18-23",
+      "to": "name:benaiah"
+    },
+    {
+      "at": "24-39",
+      "to": "name:uriah"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-7",
+      "title": "David's last words",
+      "cast": ["david"],
+      "notes": [
+        {
+          "at": "1",
+          "text": "\"The sweet psalmist of Israel\" names David as the singer of Israel's songs."
+        },
+        {
+          "at": "4",
+          "text": "A just ruler is pictured as sunrise after rain, shining on new grass."
+        },
+        {
+          "at": "5",
+          "text": "The \"everlasting covenant\" is the promise Nathan brought in chapter 7."
+        }
+      ]
+    },
+    {
+      "at": "8-12",
+      "title": "The Three",
+      "cast": ["jashobeam", "eleazar-2sam-23-9", "shammah-2sam-23-11"],
+      "notes": [
+        {
+          "at": "8",
+          "text": "1 Chronicles 11:11 calls him Jashobeam and gives three hundred men, not eight hundred."
+        },
+        {
+          "at": "10",
+          "text": "Eleazar fights until his hand is stuck to his sword."
+        },
+        {
+          "at": "12",
+          "text": "Shammah defends a lentil field alone. As with Eleazar, the text credits the LORD for the victory."
+        }
+      ]
+    },
+    {
+      "at": "13-17",
+      "title": "Water from Bethlehem",
+      "place": "adullam",
+      "cast": ["david"],
+      "notes": [
+        {
+          "at": "14",
+          "text": "Bethlehem was David's hometown, now held by a Philistine garrison."
+        },
+        {
+          "at": "16",
+          "text": "Pouring out water before the LORD was an act of worship at Mizpah too (1 Samuel 7:6)."
+        }
+      ]
+    },
+    {
+      "at": "18-23",
+      "title": "Abishai and Benaiah",
+      "cast": ["abishai", "benaiah"],
+      "notes": [
+        {
+          "at": "18",
+          "text": "Abishai is honored here, the same nephew David kept holding back from Shimei (16:9-11)."
+        },
+        {
+          "at": "20",
+          "text": "Benaiah goes down into a pit on a snowy day and kills a lion."
+        },
+        {
+          "at": "21",
+          "text": "He takes the Egyptian's spear and kills him with it, the way David used Goliath's own sword (1 Samuel 17:51)."
+        }
+      ]
+    },
+    {
+      "at": "24-39",
+      "title": "The Thirty",
+      "cast": ["asahel", "elhanan-2sam-23-24", "uriah"],
+      "notes": [
+        {
+          "at": "24",
+          "text": "Asahel heads the list, though Abner killed him early in David's reign (2:23)."
+        },
+        {
+          "at": "37",
+          "text": "Zelek the Ammonite and others show that David's best fighters included foreigners."
+        },
+        {
+          "at": "39",
+          "text": "The list ends with Uriah the Hittite. The reader is left with the name of the man David betrayed."
+        }
+      ]
+    }
+  ]
+}

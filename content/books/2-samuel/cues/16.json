@@ -1,0 +1,93 @@
+{
+  "cues": [
+    {
+      "at": "1-4",
+      "to": "name:ziba"
+    },
+    {
+      "at": "5-14",
+      "to": "name:shimei"
+    },
+    {
+      "at": "15-19",
+      "to": "idea:absaloms-revolt"
+    },
+    {
+      "at": "20-23",
+      "to": "name:ahithophel"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-4",
+      "title": "Ziba's gift",
+      "cast": ["ziba", "david"],
+      "notes": [
+        {
+          "at": "3",
+          "text": "Ziba's claim about his master will be tested when Mephibosheth tells his side in 19:24-30."
+        },
+        {
+          "at": "4",
+          "text": "David decides on the spot, without hearing from Mephibosheth."
+        }
+      ]
+    },
+    {
+      "at": "5-14",
+      "title": "Shimei's curses",
+      "place": "bahurim",
+      "cast": ["shimei", "abishai", "david"],
+      "notes": [
+        {
+          "at": "8",
+          "text": "Shimei calls David a man of bloodshed against Saul's house. He does not say which deaths he has in mind."
+        },
+        {
+          "at": "11",
+          "text": "David reasons that if his own son wants him dead, a Benjamite's curses are a small thing."
+        },
+        {
+          "at": "13",
+          "text": "Shimei keeps pace along the opposite ridge, throwing stones and dust the whole way."
+        },
+        {
+          "at": "14",
+          "text": "David did not forget this day. Near his death he warns Solomon about Shimei (1 Kings 2:8-9)."
+        }
+      ]
+    },
+    {
+      "at": "15-19",
+      "title": "Long live the king",
+      "place": "jerusalem",
+      "cast": ["absalom", "hushai", "ahithophel"],
+      "notes": [
+        {
+          "at": "16",
+          "text": "Hushai shouts \"Long live the king!\" without saying which king he means."
+        },
+        {
+          "at": "18",
+          "text": "His answer is carefully two-sided. \"The one chosen by the LORD\" could just as well mean David."
+        }
+      ]
+    },
+    {
+      "at": "20-23",
+      "title": "A tent on the roof",
+      "place": "jerusalem",
+      "cast": ["absalom", "ahithophel"],
+      "notes": [
+        {
+          "at": "22",
+          "text": "The palace roof is where David first saw Bathsheba (11:2)."
+        },
+        {
+          "at": "23",
+          "text": "Ahithophel's advice was treated almost like a word from God. That raises the stakes for the contest in the next chapter."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "cues": [
+    {
+      "at": "1-9",
+      "to": "word:census"
+    },
+    {
+      "at": "10-17",
+      "to": "name:gad-1sam-22-5"
+    },
+    {
+      "at": "18-25",
+      "to": "idea:the-threshing-floor"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-9",
+      "title": "The census",
+      "cast": ["joab", "david"],
+      "notes": [
+        {
+          "at": "1",
+          "text": "1 Chronicles 21:1 tells this story differently. There, Satan stirs David to take the census."
+        },
+        {
+          "at": "3",
+          "text": "Joab, who rarely shrinks from a hard act, objects to this one."
+        },
+        {
+          "at": "8",
+          "text": "The count takes nine months and twenty days and runs the whole land from Dan to Beersheba."
+        },
+        {
+          "at": "9",
+          "text": "1 Chronicles 21:5 gives different totals: 1,100,000 for Israel and 470,000 for Judah."
+        }
+      ]
+    },
+    {
+      "at": "10-17",
+      "title": "Three choices",
+      "cast": ["gad-1sam-22-5", "david"],
+      "notes": [
+        {
+          "at": "11",
+          "text": "Gad the prophet had advised David long before, when he hid from Saul (1 Samuel 22:5)."
+        },
+        {
+          "at": "14",
+          "text": "David would rather fall into God's hands than people's, because God's mercies are great."
+        },
+        {
+          "at": "17",
+          "text": "David calls himself the shepherd and the people sheep, and asks to bear the blame himself."
+        }
+      ]
+    },
+    {
+      "at": "18-25",
+      "title": "An altar on a threshing floor",
+      "place": "jerusalem",
+      "cast": ["gad-1sam-22-5", "ornan", "david"],
+      "notes": [
+        {
+          "at": "18",
+          "text": "2 Chronicles 3:1 says Solomon later built the temple on this threshing floor, on Mount Moriah."
+        },
+        {
+          "at": "24",
+          "text": "1 Chronicles 21:25 says David paid six hundred shekels of gold for the site. Here it is fifty shekels of silver for the floor and oxen."
+        },
+        {
+          "at": "25",
+          "text": "The book ends with an altar and an answered prayer, not with David's death."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "cues": [
+    {
+      "at": "1-20",
+      "to": "name:tekoa"
+    },
+    {
+      "at": "21-24",
+      "to": "idea:the-sword-in-davids-house"
+    },
+    {
+      "at": "25-27",
+      "to": "word:shekel"
+    },
+    {
+      "at": "28-33",
+      "to": "name:absalom"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-20",
+      "title": "The woman of Tekoa",
+      "place": "jerusalem",
+      "cast": ["joab", "david"],
+      "notes": [
+        {
+          "at": "2",
+          "text": "The prophet Amos later came from Tekoa (Amos 1:1)."
+        },
+        {
+          "at": "6",
+          "text": "Her story of two brothers fighting in a field may remind readers of Cain and Abel (Genesis 4:8)."
+        },
+        {
+          "at": "13",
+          "text": "Like Nathan in chapter 12, she gets the king to judge a made-up case and then turns it back on him."
+        },
+        {
+          "at": "19",
+          "text": "David sees Joab's hand behind the whole act."
+        }
+      ]
+    },
+    {
+      "at": "21-24",
+      "title": "Home, but not forgiven",
+      "place": "jerusalem",
+      "cast": ["joab", "absalom", "david"],
+      "notes": [
+        {
+          "at": "24",
+          "text": "Absalom may come back to Jerusalem, but not into his father's sight."
+        }
+      ]
+    },
+    {
+      "at": "25-27",
+      "title": "Absalom's hair",
+      "place": "jerusalem",
+      "cast": ["absalom", "tamar-2sam-14-27"],
+      "notes": [
+        {
+          "at": "25",
+          "text": "No one in Israel is praised more for his looks."
+        },
+        {
+          "at": "26",
+          "text": "Readers often connect his heavy head of hair with 18:9, where his head is caught in an oak."
+        },
+        {
+          "at": "27",
+          "text": "His daughter shares the name of his sister Tamar. Yet 18:18 says he had no son to carry on his name, and readers have long puzzled over the three sons named here."
+        }
+      ]
+    },
+    {
+      "at": "28-33",
+      "title": "Joab's barley field",
+      "place": "jerusalem",
+      "cast": ["absalom", "joab", "david"],
+      "notes": [
+        {
+          "at": "30",
+          "text": "Setting a field on fire at harvest gets Joab's attention when two messages did not."
+        },
+        {
+          "at": "33",
+          "text": "The king kisses Absalom. The text records no words between them."
+        }
+      ]
+    }
+  ]
+}

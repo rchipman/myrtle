@@ -1,0 +1,79 @@
+{
+  "cues": [
+    {
+      "at": "1-3",
+      "to": "name:rechab-2sam-4-2"
+    },
+    {
+      "at": "4",
+      "to": "name:mephibosheth"
+    },
+    {
+      "at": "5-8",
+      "to": "name:baanah"
+    },
+    {
+      "at": "9-12",
+      "to": "name:ziklag"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-3",
+      "title": "Two raiders from Beeroth",
+      "cast": ["ish-bosheth", "baanah", "rechab-2sam-4-2"],
+      "notes": [
+        {
+          "at": "1",
+          "text": "With Abner dead, the northern kingdom loses its strongman, and Ish-bosheth loses his nerve."
+        },
+        {
+          "at": "2",
+          "text": "Beeroth was one of the Gibeonite towns that made a treaty with Joshua (Joshua 9:17)."
+        }
+      ]
+    },
+    {
+      "at": "4",
+      "title": "A boy who fell",
+      "cast": ["mephibosheth"],
+      "notes": [
+        {
+          "at": "4",
+          "text": "1 Chronicles 8:34 calls Jonathan's son Merib-baal. His fall at five years old leaves him lame for life."
+        }
+      ]
+    },
+    {
+      "at": "5-8",
+      "title": "Murder at midday",
+      "cast": ["rechab-2sam-4-2", "baanah", "ish-bosheth", "david"],
+      "notes": [
+        {
+          "at": "5",
+          "text": "The killers come in the heat of the day, while the house is resting."
+        },
+        {
+          "at": "7",
+          "text": "They carry the head all night through the Arabah, the Jordan valley, the same road Abner took in 2:29."
+        }
+      ]
+    },
+    {
+      "at": "9-12",
+      "title": "David's answer",
+      "place": "hebron",
+      "cast": ["david", "rechab-2sam-4-2", "baanah"],
+      "notes": [
+        {
+          "at": "10",
+          "text": "David points back to the Amalekite of chapter 1. Bringing him a dead rival is no way to win his favor."
+        },
+        {
+          "at": "12",
+          "text": "Ish-bosheth's head is buried in the tomb of Abner, the man who had made him king."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "cues": [
+    {
+      "at": "1-3",
+      "to": "name:nathan"
+    },
+    {
+      "at": "4-17",
+      "to": "idea:davids-son"
+    },
+    {
+      "at": "18-29",
+      "to": "god"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-3",
+      "title": "A house of cedar",
+      "place": "jerusalem",
+      "cast": ["david", "nathan"],
+      "notes": [
+        {
+          "at": "2",
+          "text": "Nathan the prophet appears here for the first time. He will come back with a very different message in chapter 12."
+        },
+        {
+          "at": "3",
+          "text": "Nathan says yes at first. That same night the answer changes."
+        }
+      ]
+    },
+    {
+      "at": "4-17",
+      "title": "A house for David",
+      "cast": ["nathan"],
+      "notes": [
+        {
+          "at": "5",
+          "text": "The promise plays on the word \"house.\" David offers to build God a house, a temple. God promises to build David a house, a royal family."
+        },
+        {
+          "at": "13",
+          "text": "1 Chronicles 22:8 gives another reason David did not build the temple: he had shed much blood in war."
+        },
+        {
+          "at": "14",
+          "text": "Hebrews 1:5 quotes \"I will be His Father, and He will be My Son\" and applies it to Jesus."
+        },
+        {
+          "at": "15",
+          "text": "Saul is the warning case. God's loving devotion was taken from him, but it will not be taken from David's son."
+        }
+      ]
+    },
+    {
+      "at": "18-29",
+      "title": "Who am I?",
+      "place": "jerusalem",
+      "cast": ["david"],
+      "notes": [
+        {
+          "at": "18",
+          "text": "David \"sat before the LORD,\" most likely at the tent where the ark now rested (6:17)."
+        },
+        {
+          "at": "20",
+          "text": "David calls himself \"Your servant\" ten times in this prayer."
+        },
+        {
+          "at": "23",
+          "text": "The prayer reaches back to Egypt. David sees his own house as part of the story of the whole people."
+        }
+      ]
+    }
+  ]
+}

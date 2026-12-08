@@ -1,0 +1,140 @@
+{
+  "cues": [
+    {
+      "at": "1-8",
+      "to": "idea:o-my-son-absalom"
+    },
+    {
+      "at": "9-15",
+      "to": "name:amasa"
+    },
+    {
+      "at": "16-23",
+      "to": "name:shimei"
+    },
+    {
+      "at": "24-30",
+      "to": "idea:a-seat-at-the-kings-table"
+    },
+    {
+      "at": "31-40",
+      "to": "name:chimham"
+    },
+    {
+      "at": "41-43",
+      "to": "name:gilgal"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-8",
+      "title": "Joab rebukes the king",
+      "place": "mahanaim",
+      "cast": ["joab", "david"],
+      "notes": [
+        {
+          "at": "3",
+          "text": "The winning army slips back into town like a beaten one."
+        },
+        {
+          "at": "5",
+          "text": "Joab, who killed Absalom, now tells the king to stop grieving him."
+        },
+        {
+          "at": "8",
+          "text": "The king sits in the gate again, where Absalom once stood to steal hearts (15:2)."
+        }
+      ]
+    },
+    {
+      "at": "9-15",
+      "title": "Bringing back the king",
+      "cast": ["zadok", "abiathar", "amasa", "david"],
+      "notes": [
+        {
+          "at": "10",
+          "text": "The tribes admit they had anointed Absalom. Now they argue about bringing David back."
+        },
+        {
+          "at": "13",
+          "text": "David offers Joab's command to Amasa, Absalom's general. It is a bid for Judah's loyalty, and a blow to Joab."
+        }
+      ]
+    },
+    {
+      "at": "16-23",
+      "title": "Shimei at the Jordan",
+      "place": "jordan",
+      "cast": ["shimei", "ziba", "abishai", "david"],
+      "notes": [
+        {
+          "at": "17",
+          "text": "Shimei arrives with a thousand men of Benjamin. Sparing him helps win back Saul's tribe."
+        },
+        {
+          "at": "20",
+          "text": "\"House of Joseph\" here means the northern tribes. Shimei makes a point of being the first of them to come."
+        },
+        {
+          "at": "23",
+          "text": "The king swears an oath that Shimei will not die."
+        }
+      ]
+    },
+    {
+      "at": "24-30",
+      "title": "Mephibosheth's side",
+      "place": "jordan",
+      "cast": ["mephibosheth", "david"],
+      "notes": [
+        {
+          "at": "24",
+          "text": "Unwashed feet, an untrimmed mustache, and dirty clothes were signs of mourning. He kept them the whole time the king was gone."
+        },
+        {
+          "at": "29",
+          "text": "David splits the land and never says who lied."
+        },
+        {
+          "at": "30",
+          "text": "Mephibosheth tells the king that Ziba can have it all. The king's safe return is enough for him."
+        }
+      ]
+    },
+    {
+      "at": "31-40",
+      "title": "Barzillai says goodbye",
+      "place": "jordan",
+      "cast": ["barzillai", "chimham", "david"],
+      "notes": [
+        {
+          "at": "35",
+          "text": "At eighty, Barzillai lists what age has taken from him: taste, hearing, and the joy of singers."
+        },
+        {
+          "at": "37",
+          "text": "Jeremiah 41:17 mentions Geruth Chimham near Bethlehem, a place that may carry this Chimham's name."
+        },
+        {
+          "at": "39",
+          "text": "The king kisses Barzillai and blesses him before they part."
+        }
+      ]
+    },
+    {
+      "at": "41-43",
+      "title": "Ten shares in the king",
+      "place": "gilgal",
+      "notes": [
+        {
+          "at": "42",
+          "text": "Judah answers that the king is their relative, and that they took nothing for it."
+        },
+        {
+          "at": "43",
+          "text": "Israel claims ten shares, Judah one. The quarrel opens the door to Sheba's revolt in the next chapter."
+        }
+      ]
+    }
+  ]
+}

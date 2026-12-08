@@ -1,0 +1,124 @@
+{
+  "cues": [
+    {
+      "at": "1-5",
+      "to": "idea:king-in-hebron"
+    },
+    {
+      "at": "6-11",
+      "to": "name:rizpah"
+    },
+    {
+      "at": "12-21",
+      "to": "name:michal"
+    },
+    {
+      "at": "22-30",
+      "to": "word:city-gate"
+    },
+    {
+      "at": "31-39",
+      "to": "name:abner"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-5",
+      "title": "Sons born in Hebron",
+      "place": "hebron",
+      "cast": [
+        "amnon",
+        "chileab",
+        "absalom",
+        "adonijah",
+        "shephatiah-2sam-3-4",
+        "ithream"
+      ],
+      "notes": [
+        {
+          "at": "2",
+          "text": "Three of these sons, Amnon, Absalom, and Adonijah, return later at the center of the fight over David's throne."
+        },
+        {
+          "at": "3",
+          "text": "Absalom's mother was a king's daughter from Geshur. Absalom will run to his grandfather Talmai there in chapter 13."
+        }
+      ]
+    },
+    {
+      "at": "6-11",
+      "title": "Abner and Rizpah",
+      "cast": ["abner", "ish-bosheth", "rizpah"],
+      "notes": [
+        {
+          "at": "7",
+          "text": "Sleeping with a king's concubine could look like a claim to his throne. Absalom does the same in 16:22, and Solomon reads Adonijah's request in that light (1 Kings 2:22)."
+        },
+        {
+          "at": "10",
+          "text": "\"From Dan to Beersheba\" means the whole land, from the far north to the far south."
+        }
+      ]
+    },
+    {
+      "at": "12-21",
+      "title": "Michal brought back",
+      "place": "hebron",
+      "cast": ["abner", "david", "michal", "palti"],
+      "notes": [
+        {
+          "at": "14",
+          "text": "The hundred foreskins were Saul's bride price for Michal (1 Samuel 18:25). David had brought two hundred (18:27)."
+        },
+        {
+          "at": "16",
+          "text": "The text gives Paltiel no words at all, only tears, as he follows Michal as far as Bahurim."
+        },
+        {
+          "at": "20",
+          "text": "David hosts Abner with a feast, a sign that the two have made peace."
+        }
+      ]
+    },
+    {
+      "at": "22-30",
+      "title": "Murder in the gateway",
+      "place": "hebron",
+      "cast": ["joab", "abner", "abishai"],
+      "notes": [
+        {
+          "at": "25",
+          "text": "Joab tells David that Abner came as a spy. The reader knows he also has a brother to avenge."
+        },
+        {
+          "at": "27",
+          "text": "Hebron was one of the cities of refuge, set apart to protect people from blood revenge (Joshua 20:7). Joab kills Abner right at its gate."
+        },
+        {
+          "at": "29",
+          "text": "David's curse names illness, a crutch, the sword, and hunger. He wants Joab's family, not his own, to carry the blame."
+        }
+      ]
+    },
+    {
+      "at": "31-39",
+      "title": "The king walks behind the bier",
+      "place": "hebron",
+      "cast": ["david", "joab"],
+      "notes": [
+        {
+          "at": "31",
+          "text": "David makes Joab himself tear his clothes and mourn for the man he killed."
+        },
+        {
+          "at": "33",
+          "text": "This short lament is the book's second song, after the Song of the Bow in chapter 1."
+        },
+        {
+          "at": "39",
+          "text": "\"Sons of Zeruiah\" becomes David's phrase for his hard nephews. He says it again in 16:10 and 19:22."
+        }
+      ]
+    }
+  ]
+}

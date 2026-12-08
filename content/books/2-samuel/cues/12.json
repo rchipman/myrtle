@@ -1,0 +1,106 @@
+{
+  "cues": [
+    {
+      "at": "1-6",
+      "to": "idea:you-are-that-man"
+    },
+    {
+      "at": "7-12",
+      "to": "god"
+    },
+    {
+      "at": "13-23",
+      "to": "name:nathan"
+    },
+    {
+      "at": "24-25",
+      "to": "name:solomon"
+    },
+    {
+      "at": "26-31",
+      "to": "word:talent"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-6",
+      "title": "The poor man's lamb",
+      "place": "jerusalem",
+      "cast": ["nathan", "david"],
+      "notes": [
+        {
+          "at": "3",
+          "text": "The lamb ate from the poor man's plate, drank from his cup, and slept in his arms. The story makes the loss personal."
+        },
+        {
+          "at": "6",
+          "text": "Paying four times over was the law's penalty for a stolen sheep (Exodus 22:1)."
+        }
+      ]
+    },
+    {
+      "at": "7-12",
+      "title": "The verdict",
+      "place": "jerusalem",
+      "cast": ["nathan", "david"],
+      "notes": [
+        {
+          "at": "9",
+          "text": "Nathan names both wrongs: taking Uriah's wife, and killing Uriah with an Ammonite sword."
+        },
+        {
+          "at": "11",
+          "text": "What David did in secret will happen in public. It comes true in 16:22, on the palace roof."
+        }
+      ]
+    },
+    {
+      "at": "13-23",
+      "title": "I have sinned",
+      "place": "jerusalem",
+      "cast": ["david", "nathan"],
+      "notes": [
+        {
+          "at": "13",
+          "text": "The title of Psalm 51 places that psalm here, after Nathan came to David about Bathsheba."
+        },
+        {
+          "at": "16",
+          "text": "David lies on the ground in sackcloth, the rough cloth worn in grief, and will not eat."
+        },
+        {
+          "at": "22",
+          "text": "David surprises his servants. He fasts while there is hope, then gets up and eats once there is none."
+        }
+      ]
+    },
+    {
+      "at": "24-25",
+      "title": "Jedidiah",
+      "place": "jerusalem",
+      "cast": ["bathsheba", "solomon", "nathan"],
+      "notes": [
+        {
+          "at": "25",
+          "text": "Nathan brings Solomon a second name, Jedidiah. The text gives the reason: \"because the LORD loved him.\""
+        }
+      ]
+    },
+    {
+      "at": "26-31",
+      "title": "The crown of Rabbah",
+      "place": "ammon",
+      "cast": ["joab", "david"],
+      "notes": [
+        {
+          "at": "28",
+          "text": "Joab calls David in so the city will not be named after Joab. The general once again guards the king's name."
+        },
+        {
+          "at": "31",
+          "text": "1 Chronicles 20:1-3 tells this same siege but leaves out Bathsheba and Uriah entirely."
+        }
+      ]
+    }
+  ]
+}

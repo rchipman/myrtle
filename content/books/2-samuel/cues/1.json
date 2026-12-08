@@ -1,0 +1,73 @@
+{
+  "cues": [
+    {
+      "at": "1-10",
+      "to": "name:saul"
+    },
+    {
+      "at": "11-16",
+      "to": "word:anoint"
+    },
+    {
+      "at": "17-27",
+      "to": "idea:how-the-mighty-have-fallen"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-10",
+      "title": "News from Mount Gilboa",
+      "place": "ziklag",
+      "cast": ["david"],
+      "notes": [
+        {
+          "at": "1",
+          "text": "David is back in Ziklag after a raid on the Amalekites. They had burned the town while he was away (1 Samuel 30:1)."
+        },
+        {
+          "at": "2",
+          "text": "Torn clothes and dust on the head were signs of grief. The runner arrives dressed as a mourner before he says a word."
+        },
+        {
+          "at": "10",
+          "text": "His story does not match 1 Samuel 31:4, where Saul falls on his own sword. Many readers think the Amalekite made up his part to win a reward."
+        }
+      ]
+    },
+    {
+      "at": "11-16",
+      "title": "The LORD's anointed",
+      "place": "ziklag",
+      "cast": ["david"],
+      "notes": [
+        {
+          "at": "12",
+          "text": "David's men fast until evening, not only for Saul and Jonathan but for the whole army that fell."
+        },
+        {
+          "at": "14",
+          "text": "David had twice refused to harm Saul himself, calling him the LORD's anointed (1 Samuel 24:6 and 26:9). He holds this stranger to the same rule."
+        }
+      ]
+    },
+    {
+      "at": "17-27",
+      "title": "The Song of the Bow",
+      "cast": ["david", "saul", "jonathan"],
+      "notes": [
+        {
+          "at": "18",
+          "text": "The Book of Jashar was a collection of songs that no longer survives. Joshua 10:13 quotes from it too."
+        },
+        {
+          "at": "20",
+          "text": "Gath and Ashkelon were two of the five Philistine cities (Joshua 13:3). David does not want the enemy's streets to hear the news."
+        },
+        {
+          "at": "26",
+          "text": "Jonathan had made a covenant with David because he loved him as himself (1 Samuel 18:3). The lament saves its most personal line for him."
+        }
+      ]
+    }
+  ]
+}

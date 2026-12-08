@@ -1,0 +1,68 @@
+{
+  "cues": [
+    {
+      "at": "1-5",
+      "to": "name:hanun"
+    },
+    {
+      "at": "6-14",
+      "to": "name:abishai"
+    },
+    {
+      "at": "15-19",
+      "to": "name:shobach"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-5",
+      "title": "Shaved and sent home",
+      "cast": ["hanun", "david"],
+      "notes": [
+        {
+          "at": "2",
+          "text": "Hanun's father Nahash may be the Ammonite king who besieged Jabesh in Saul's day (1 Samuel 11:1). The text does not say what kindness he showed David."
+        },
+        {
+          "at": "4",
+          "text": "Half a beard and a robe cut short at the hips were a public shame. David lets the men wait in Jericho until their beards grow back."
+        }
+      ]
+    },
+    {
+      "at": "6-14",
+      "title": "Two brothers, two fronts",
+      "cast": ["joab", "abishai"],
+      "notes": [
+        {
+          "at": "6",
+          "text": "Ammon hires Aramean troops from several small kingdoms to the north."
+        },
+        {
+          "at": "11",
+          "text": "Joab and Abishai agree to rescue each other. Caught between two armies, they split their forces."
+        },
+        {
+          "at": "12",
+          "text": "Joab fights hard but leaves the outcome to the LORD."
+        }
+      ]
+    },
+    {
+      "at": "15-19",
+      "title": "Battle at Helam",
+      "place": "helam",
+      "cast": ["david", "shobach", "hadadezer"],
+      "notes": [
+        {
+          "at": "18",
+          "text": "1 Chronicles 19:18 gives 7,000 charioteers instead of 700. Numbers sometimes differ between copies and between books."
+        },
+        {
+          "at": "19",
+          "text": "The Arameans make peace. Ammon now stands alone, which sets up the siege of chapter 11."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "cues": [
+    {
+      "at": "1-14",
+      "to": "name:tamar"
+    },
+    {
+      "at": "15-22",
+      "to": "idea:the-sword-in-davids-house"
+    },
+    {
+      "at": "23-29",
+      "to": "name:absalom"
+    },
+    {
+      "at": "30-39",
+      "to": "name:geshur"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-14",
+      "title": "Jonadab's plan",
+      "place": "jerusalem",
+      "cast": ["amnon", "tamar", "jonadab-2sam-13-3", "david"],
+      "notes": [
+        {
+          "at": "3",
+          "text": "Jonadab is David's nephew, the son of his brother Shimeah. In 1 Samuel 16:9 the same brother is called Shammah."
+        },
+        {
+          "at": "12",
+          "text": "Leviticus 18:9 forbade relations with a half-sister. Tamar calls the act something that \"should never be done in Israel.\""
+        },
+        {
+          "at": "13",
+          "text": "Tamar asks Amnon to speak to the king. The text leaves open whether David would really have allowed such a marriage."
+        }
+      ]
+    },
+    {
+      "at": "15-22",
+      "title": "A torn robe",
+      "place": "jerusalem",
+      "cast": ["tamar", "amnon", "absalom", "david"],
+      "notes": [
+        {
+          "at": "15",
+          "text": "Amnon's love turns to hatred the moment he has what he wanted."
+        },
+        {
+          "at": "18",
+          "text": "The BSB uses the same words, \"robe of many colors,\" for Joseph's robe in Genesis 37:3."
+        },
+        {
+          "at": "21",
+          "text": "David is furious, but the text records nothing he does about it. Absalom waits two years."
+        }
+      ]
+    },
+    {
+      "at": "23-29",
+      "title": "Shearing at Baal-hazor",
+      "place": "baal-hazor",
+      "cast": ["absalom", "amnon"],
+      "notes": [
+        {
+          "at": "23",
+          "text": "Sheep shearing was a time for feasting. Nabal was celebrating his shearing when David's men came asking for food (1 Samuel 25:2-8)."
+        },
+        {
+          "at": "29",
+          "text": "The king's sons flee on mules. A mule will carry Absalom to his own end in 18:9."
+        }
+      ]
+    },
+    {
+      "at": "30-39",
+      "title": "Only Amnon is dead",
+      "cast": ["david", "jonadab-2sam-13-3", "absalom", "talmai"],
+      "notes": [
+        {
+          "at": "30",
+          "text": "The first report is far worse than the truth. For a while David believes all his sons are dead."
+        },
+        {
+          "at": "32",
+          "text": "Jonadab, who planned Amnon's trap, also saw Absalom's revenge coming."
+        },
+        {
+          "at": "38",
+          "text": "Absalom stays in Geshur three years. With Amnon gone, he is now the oldest son the story follows."
+        }
+      ]
+    }
+  ]
+}

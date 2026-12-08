@@ -1,0 +1,105 @@
+{
+  "cues": [
+    {
+      "at": "1-5",
+      "to": "name:ittai"
+    },
+    {
+      "at": "6-8",
+      "to": "name:forest-ephraim"
+    },
+    {
+      "at": "9-18",
+      "to": "name:absalom"
+    },
+    {
+      "at": "19-33",
+      "to": "idea:o-my-son-absalom"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-5",
+      "title": "Gently, for my sake",
+      "place": "mahanaim",
+      "cast": ["david", "joab", "abishai", "ittai"],
+      "notes": [
+        {
+          "at": "2",
+          "text": "David splits the army three ways and gives a third to Ittai, the foreigner who swore to stay with him (15:21)."
+        },
+        {
+          "at": "3",
+          "text": "The troops tell the king he is worth ten thousand of them and must stay behind."
+        },
+        {
+          "at": "5",
+          "text": "Everyone hears the order to treat Absalom gently. That matters when one soldier refuses to touch him."
+        }
+      ]
+    },
+    {
+      "at": "6-8",
+      "title": "The forest devours",
+      "place": "forest-ephraim",
+      "notes": [
+        {
+          "at": "8",
+          "text": "The forest kills more men than the sword. The rough country itself fights against Absalom's army."
+        }
+      ]
+    },
+    {
+      "at": "9-18",
+      "title": "Caught in the oak",
+      "place": "forest-ephraim",
+      "cast": ["absalom", "joab"],
+      "notes": [
+        {
+          "at": "9",
+          "text": "Riding a mule could be a royal sign. David later has Solomon set on his own mule for his anointing (1 Kings 1:33)."
+        },
+        {
+          "at": "12",
+          "text": "The soldier would not do it for a thousand shekels, a hundred times Joab's offer."
+        },
+        {
+          "at": "14",
+          "text": "Once again Joab kills a man David wanted spared, as he did with Abner (3:27)."
+        },
+        {
+          "at": "17",
+          "text": "Absalom, who set up a pillar to keep his name, ends under a heap of stones in a forest pit."
+        },
+        {
+          "at": "18",
+          "text": "A monument called the Tomb of Absalom stands in Jerusalem's Kidron Valley today. Scholars date it to about the first century AD, long after Absalom. For centuries, people passing by threw stones at it."
+        }
+      ]
+    },
+    {
+      "at": "19-33",
+      "title": "Two runners",
+      "place": "mahanaim",
+      "cast": ["ahimaaz", "joab", "david"],
+      "notes": [
+        {
+          "at": "20",
+          "text": "Joab knows the king. As 4:10 showed, a runner with news of a rival's death may not find a welcome."
+        },
+        {
+          "at": "23",
+          "text": "Ahimaaz takes the plain and outruns the Cushite, but he arrives without the one piece of news that matters."
+        },
+        {
+          "at": "29",
+          "text": "Asked straight out about Absalom, Ahimaaz dodges the question."
+        },
+        {
+          "at": "33",
+          "text": "David's cry repeats \"my son\" five times."
+        }
+      ]
+    }
+  ]
+}
