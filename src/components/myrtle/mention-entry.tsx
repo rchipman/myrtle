@@ -3,6 +3,7 @@ import { ArrowRight, MapPin } from "lucide-react";
 import { MapLink } from "@/components/bible/map-link";
 import { KIND_LABEL } from "@/lib/entity-kind";
 import type { MentionView } from "./mention-chip";
+import { PlaceMap } from "./place-map";
 import { Portrait } from "./portrait";
 import { OriginalName, SayName } from "./say-name";
 
@@ -64,6 +65,14 @@ export function MentionEntry({ view }: { view: MentionView }) {
       )}
       {view.original && (
         <OriginalName original={view.original} className="mt-2" />
+      )}
+      {view.map?.spot && (
+        <PlaceMap
+          id={`entry-${view.key}`}
+          name={view.name}
+          spot={view.map.spot}
+          className="mt-3"
+        />
       )}
       {(view.glossary !== false || view.map) && (
         <p className="mt-3 flex flex-wrap gap-x-4 gap-y-1.5">

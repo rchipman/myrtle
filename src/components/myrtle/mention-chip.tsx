@@ -9,6 +9,7 @@ import { KIND_LABEL } from "@/lib/entity-kind";
 import { ChipHoverCard } from "./chip-hover-card";
 import { MentionButton } from "./mention-button";
 import { MentionEntry } from "./mention-entry";
+import { PlaceMap, type PlaceMapSpot } from "./place-map";
 import type { FeatureLink, NameWhere } from "@/lib/content/name-reach";
 
 /** An entity as a mention card shows it; `key` is its glossary anchor. */
@@ -19,7 +20,7 @@ export type MentionView = EntityView & {
   /** Whether it has a glossary entry to link to (default yes). */
   glossary?: boolean;
   /** A place in the reader: the Atlas following the book at this chapter, and the place's index id. */
-  map?: { href: string; focus: string };
+  map?: { href: string; focus: string; spot?: PlaceMapSpot };
   /** In the reader: where else the Bible names it (src/lib/content/name-reach.ts). */
   where?: NameWhere;
   /** In the reader: Path steps and Atlas journeys that feature it. */
@@ -107,6 +108,14 @@ export function MentionCards({
       </span>
       {view.original && (
         <OriginalName original={view.original} className="mt-2" />
+      )}
+      {view.map?.spot && (
+        <PlaceMap
+          id={`${popId}${h ? "-s" : ""}`}
+          name={view.name}
+          spot={view.map.spot}
+          className="mt-2.5"
+        />
       )}
       {view.glossary !== false && (
         <Link

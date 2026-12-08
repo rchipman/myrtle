@@ -34,6 +34,8 @@ export type Chart = {
   lakes: string;
   /** lon/lat to chart units. */
   at: (lon: number, lat: number) => Pt;
+  /** Any lon/lat ring (a realm's outline), cut to the window: a closed path, or "". */
+  ring: (ring: Pt[]) => string;
 };
 
 const unpack = (flat: number[]) => {
@@ -157,6 +159,10 @@ export function chartFor(w: ChartWindow): Chart {
     rivers: lines(WORLD_DATA.rivers),
     lakes: rings(WORLD_DATA.lakes),
     at,
+    ring: (r) => {
+      const cut = clipRing(r, pad);
+      return cut.length > 2 ? d(cut, true) : "";
+    },
   };
 }
 

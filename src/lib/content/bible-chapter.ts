@@ -24,7 +24,7 @@ import { BOOK_BY_OSIS, bookSlug } from "@/lib/bible/books";
 import { atlasBookHref } from "@/lib/atlas-href";
 import { getContent, toEntityView } from "./site-content";
 import { nameStandInKind, standIn } from "@/lib/art";
-import { featuredIn, nameWhere } from "./name-reach";
+import { chapterEra, featuredIn, nameWhere } from "./name-reach";
 import {
   speechByVerse,
   type SpeechFile,
@@ -146,6 +146,8 @@ export function chapterView(
   const ours = ownViews();
   const speech = chapterSpeech(translation, book, chapter, data.verses);
   const views = new Map<string, MentionView>();
+  // the powers a place's little map shows (src/components/myrtle/place-map.tsx)
+  const era = chapterEra(book, chapter);
   const blocks: ChapterBlock[] = [];
   let current: ChapterVerse[] | null = null;
   let seen = new Set<string>();
@@ -182,7 +184,16 @@ export function chapterView(
         e.kind === "place" && e.location && e.location.confidence !== "unknown"
           ? {
               ...view,
-              map: { href: atlasBookHref(slug, chapter, e.id), focus: e.id },
+              map: {
+                href: atlasBookHref(slug, chapter, e.id),
+                focus: e.id,
+                spot: {
+                  lat: e.location.lat,
+                  lon: e.location.lon,
+                  confidence: e.location.confidence,
+                  ...(era && { era }),
+                },
+              },
             }
           : view,
       );
