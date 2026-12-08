@@ -1106,9 +1106,11 @@ export function AtlasMap({
           aria-label="Map of the places in the books so far"
         />
       </div>
-      {power && realm?.era === era && (
+      {power && realm?.era === era && !hover && (
         // the era's power under the pointer: a mouse-only aid, the places'
-        // cards say who ruled them for everyone
+        // cards say who ruled them for everyone. Over a pin it rides on the
+        // pin's own card instead (Rob, 2026-12-08: "tack the power onto the
+        // location card ... instead of having two cards showing")
         <div
           aria-hidden
           className="pointer-events-none absolute z-20 w-max max-w-64 rounded-lg border border-rule bg-surface-raised px-3 py-2 shadow-raised"
@@ -1157,6 +1159,19 @@ export function AtlasMap({
             steps={stepsOf.get(place.id)}
             stops={trip?.stops.filter((st) => st.place === place.id)}
             hovered={place.id === hover}
+            held={
+              place.id === hover && power && realm?.era === era
+                ? {
+                    name: power.name,
+                    color: power.color,
+                    when: powers[power.name]?.when,
+                    year:
+                      realm.year < 0
+                        ? `about ${-realm.year} BC`
+                        : `about AD ${realm.year}`,
+                  }
+                : undefined
+            }
             onHover={(on) => setHover(on ? place.id : null)}
             onChoose={() => {
               setHover(null);
@@ -1396,6 +1411,7 @@ function Pin({
   steps,
   stops,
   hovered,
+  held,
   onHover,
   onChoose,
 }: {
@@ -1410,6 +1426,8 @@ function Pin({
   /** Its stops on the journey shown, for the card. */
   stops?: AtlasJourney["stops"];
   hovered: boolean;
+  /** The era's power under the pointer, shown at the foot of its card. */
+  held?: { name: string; color: string; when?: string; year: string };
   onHover: (on: boolean) => void;
   onChoose: () => void;
 }) {
@@ -1517,6 +1535,24 @@ function Pin({
               ? `${place.appears.length} ${place.appears.length === 1 ? "idea" : "ideas"} · ${eras.join(", ")}`
               : "Not in an idea yet"}
           </p>
+          {held && (
+            <div className="-mx-3 mt-3 -mb-3 rounded-b-lg border-t border-rule bg-surface-sunken px-3 py-2">
+              <p className="flex items-center gap-2 type-ui-caption text-ink">
+                <span
+                  className="size-2.5 shrink-0 rounded-full"
+                  style={{ background: held.color }}
+                />
+                <span>
+                  <span className="text-ink-muted">Within </span>
+                  {held.name}
+                </span>
+              </p>
+              <p className="mt-0.5 pl-4.5 type-ui-caption text-ink-muted">
+                {held.when ? `${held.when}. ` : ""}Its borders {held.year},
+                approximate
+              </p>
+            </div>
+          )}
         </div>
       )}
     </div>
