@@ -242,6 +242,7 @@ export function validate(
         p.id.replace(/^placeholder-/, ""),
       ) &&
       !p.id.startsWith("placeholder-canon-") &&
+      !p.id.startsWith("placeholder-hub-") &&
       !(
         p.kind === "theme" &&
         themeIds.has(p.id.replace(/^placeholder-theme-/, ""))

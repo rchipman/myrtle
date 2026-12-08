@@ -32,9 +32,14 @@ export default function SiteLayout({ children }: LayoutProps<"/">) {
         >
           {children}
         </main>
+        {/* Sticky, not fixed (Rob, 2026-12-08): it floats at the foot of the
+            screen but comes to rest above the footer's line, never over its
+            links. A zero-height rail; the pill hangs up from it. */}
+        <div className="sticky bottom-(--space-4) z-40 h-0 print:hidden">
+          <ContinuePill />
+        </div>
         <SiteFooter />
       </div>
-      <ContinuePill />
       <DepthDefaults />
       <Celebrations data={journey} />
     </PathProvider>

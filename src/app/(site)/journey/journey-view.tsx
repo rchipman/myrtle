@@ -396,10 +396,11 @@ function Hub({
         </div>
       )}
 
-      <nav aria-label="Your journey" className="mt-8">
+      <nav aria-label="Your journey" className="mt-6">
         <ul className={cn(CARD, "divide-y divide-rule p-0")}>
           <HubRow
             href="/journey/road"
+            sketch="road"
             icon={MapIcon}
             title="The road"
             detail={`${s.place} · station ${s.order} of ${data.stations.length}`}
@@ -418,6 +419,7 @@ function Hub({
           </HubRow>
           <HubRow
             href="/journey/cards"
+            sketch="cards"
             icon={Layers}
             title="Cards"
             detail={`${j.collectedCount} of ${faces.length} collected`}
@@ -430,18 +432,21 @@ function Hub({
           </HubRow>
           <HubRow
             href="/journey/books"
+            sketch="books"
             icon={BookOpen}
             title="Books of the Bible"
             detail={`${booksRead} of 66 read · ${ideasDone} ${ideasDone === 1 ? "deck" : "decks"} complete`}
           />
           <HubRow
             href="/journey/marks"
+            sketch="notes"
             icon={NotebookPen}
             title="Notes and highlights"
             detail={marksDetail(liveMarks(j.progress))}
           />
           <HubRow
             href="/journey/awards"
+            sketch="awards"
             icon={AwardIcon}
             title="Awards"
             detail={`${awardsEarned} of ${awards.length} earned`}
@@ -449,6 +454,7 @@ function Hub({
           {pathCount > 0 && (
             <HubRow
               href="/paths"
+              sketch="paths"
               icon={Footprints}
               title="Paths"
               detail={`${pathCount} guided ${pathCount === 1 ? "path" : "paths"}, a few minutes a step`}
@@ -457,9 +463,10 @@ function Hub({
         </ul>
       </nav>
 
-      <ul className={cn(CARD, "mt-4 p-0")}>
+      <ul className={cn(CARD, "mt-6 p-0")}>
         <HubRow
           href="/journey/settings"
+          sketch="settings"
           icon={Settings2}
           title="Settings"
           detail="How you read, and your progress file"
@@ -683,10 +690,13 @@ function HubRow({
   title,
   detail,
   badge,
+  sketch,
   children,
 }: {
   href: string;
   icon: LucideIcon;
+  /** A placeholder-hub-<sketch> medallion in place of the bare icon. */
+  sketch?: string;
   title: string;
   detail: string;
   badge?: number;
@@ -698,12 +708,38 @@ function HubRow({
         href={href}
         className="flex min-h-16 items-center gap-4 px-5 py-4 transition-colors hover:bg-surface-sunken focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-focus sm:px-6"
       >
-        <span
-          aria-hidden
-          className="flex size-11 shrink-0 items-center justify-center rounded-full border border-rule-strong bg-surface text-ink-muted shadow-[inset_0_0_0_3px_var(--color-surface-raised),inset_0_0_0_4px_var(--color-rule)]"
-        >
-          <Icon className="size-5" strokeWidth={1.5} />
-        </span>
+        {sketch ? (
+          // Its sketch medallion (Rob, 2026-12-08: "can get some sketches for
+          // the categories there"), a stand-in that follows the AI art
+          // setting: with it off, the row's own icon shows instead.
+          <span
+            aria-hidden
+            className="relative size-11 shrink-0 rounded-full p-[1.5px]"
+            style={{ background: "var(--medallion-canvas)" }}
+          >
+            <Image
+              src={`/art/portraits/placeholder-hub-${sketch}-medallion.webp`}
+              alt=""
+              width={44}
+              height={44}
+              sizes="44px"
+              className="block size-full rounded-full object-cover"
+            />
+            <span
+              data-ai-art-icon
+              className="absolute inset-0 items-center justify-center rounded-full border border-rule-strong bg-surface text-ink-muted"
+            >
+              <Icon className="size-5" strokeWidth={1.5} />
+            </span>
+          </span>
+        ) : (
+          <span
+            aria-hidden
+            className="flex size-11 shrink-0 items-center justify-center rounded-full border border-rule-strong bg-surface text-ink-muted shadow-[inset_0_0_0_3px_var(--color-surface-raised),inset_0_0_0_4px_var(--color-rule)]"
+          >
+            <Icon className="size-5" strokeWidth={1.5} />
+          </span>
+        )}
         <span className="min-w-0 flex-1">
           <span className="flex items-center gap-2 font-reading text-xl leading-tight">
             {title}
