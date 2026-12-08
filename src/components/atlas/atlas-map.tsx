@@ -21,7 +21,7 @@
 import { ArtSwap } from "@/components/myrtle/art-swap";
 import "maplibre-gl/dist/maplibre-gl.css";
 import type { GeoJSONSource, Map as MlMap, Marker } from "maplibre-gl";
-import { Globe2, List, X } from "lucide-react";
+import { ChevronDown, ChevronUp, Globe2, List, X } from "lucide-react";
 import Link from "next/link";
 import {
   useCallback,
@@ -52,7 +52,7 @@ import {
   themeIsDark,
   watchTheme,
 } from "./map-style";
-import { AtlasTimeline } from "./atlas-timeline";
+import { AtlasTimeline, EraArt } from "./atlas-timeline";
 import type {
   AtlasJourney,
   AtlasMoment,
@@ -191,6 +191,16 @@ export function AtlasMap({
   const beat = moments.find((m) => m.id === moment) ?? null;
   const dock = useRef<HTMLDivElement>(null);
   const [dockH, setDockH] = useState(96);
+  /** The era strip folded down to one small button, to give the map room. */
+  const [small, setSmall] = useState(false);
+  /** Listening folds it once; after that the reader decides. */
+  const foldedForListening = useRef(false);
+  // the mini player drops into the corner the folded strip leaves free
+  useEffect(() => {
+    const html = document.documentElement;
+    html.toggleAttribute("data-eras-folded", small);
+    return () => html.removeAttribute("data-eras-folded");
+  }, [small]);
   const trip = journeys.find((j) => j.id === journey) ?? null;
   /** The stop being shown (an index), or null for the whole journey. */
   const [step, setStep] = useState<number | null>(null);
@@ -395,6 +405,10 @@ export function AtlasMap({
     const to = (e as CustomEvent<EraId>).detail;
     lastRead.current = [];
     toldPowers.current = new Set();
+    if (!foldedForListening.current) {
+      foldedForListening.current = true;
+      setSmall(true);
+    }
     if (to !== era) chooseEra(to);
   });
   useEffect(() => {
@@ -1401,19 +1415,47 @@ export function AtlasMap({
         ref={dock}
         className="absolute inset-x-2 bottom-2 z-20 md:inset-x-3 md:bottom-3"
       >
-        <AtlasTimeline
-          counts={counts}
-          era={era}
-          onEra={chooseEra}
-          moments={moments}
-          moment={moment}
-          onMoment={chooseMoment}
-          onPreview={setPreview}
-          journeys={journeys}
-          journey={journey}
-          onJourney={chooseJourney}
-          className="mx-auto max-w-6xl"
-        />
+        {small && (
+          <button
+            type="button"
+            onClick={() => setSmall(false)}
+            aria-expanded={false}
+            aria-controls="atlas-eras"
+            className="inline-flex items-center gap-2 rounded-full border border-rule bg-surface-raised/95 py-1 pr-3 pl-1 type-ui-caption text-ink shadow-raised backdrop-blur-sm hover:bg-surface-sunken focus-visible:outline-2 focus-visible:outline-focus"
+          >
+            <EraArt era={era} on={false} />
+            <span>{ERAS.find((e) => e.id === era)?.label ?? "All eras"}</span>
+            <ChevronUp aria-hidden className="size-4 text-ink-muted" />
+            <span className="sr-only">Show the eras</span>
+          </button>
+        )}
+        <div
+          id="atlas-eras"
+          className={cn("relative mx-auto max-w-6xl", small && "hidden")}
+        >
+          <button
+            type="button"
+            onClick={() => setSmall(true)}
+            aria-expanded
+            aria-controls="atlas-eras"
+            className="absolute -top-8 left-1/2 inline-flex h-7 -translate-x-1/2 items-center gap-1 rounded-full border border-rule bg-surface-raised/95 px-2.5 type-ui-caption text-ink-muted shadow-raised backdrop-blur-sm hover:text-ink focus-visible:outline-2 focus-visible:outline-focus"
+          >
+            <ChevronDown aria-hidden className="size-3.5" />
+            Hide eras
+          </button>
+          <AtlasTimeline
+            counts={counts}
+            era={era}
+            onEra={chooseEra}
+            moments={moments}
+            moment={moment}
+            onMoment={chooseMoment}
+            onPreview={setPreview}
+            journeys={journeys}
+            journey={journey}
+            onJourney={chooseJourney}
+          />
+        </div>
       </div>
     </div>
   );
@@ -1458,6 +1500,12 @@ function Slide({
         // the mini player opened on the right: the card goes to the left
         dodge &&
           "md:[html[data-mini-open]_&]:right-auto md:[html[data-mini-open]_&]:left-3",
+        // the closed mini player sits under it: the card stops above it
+        dodge &&
+          cn(
+            "md:[html[data-mini-on]:not([data-mini-open])_&]:bottom-[max(calc(var(--dock)+1.5rem),12.5rem)]",
+            "md:[html[data-mini-on][data-eras-folded]:not([data-mini-open])_&]:bottom-[max(calc(var(--dock)+1.5rem),6.75rem)]",
+          ),
       )}
       data-dodge={dodge || undefined}
     >

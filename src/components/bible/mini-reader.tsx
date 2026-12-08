@@ -351,7 +351,11 @@ export function MiniReader() {
   useEffect(() => {
     const html = document.documentElement;
     html.toggleAttribute("data-mini-open", open && shown);
-    return () => html.removeAttribute("data-mini-open");
+    html.toggleAttribute("data-mini-on", shown);
+    return () => {
+      html.removeAttribute("data-mini-open");
+      html.removeAttribute("data-mini-on");
+    };
   }, [open, shown]);
 
   // the verse being read stays in view in the open panel
@@ -413,8 +417,9 @@ export function MiniReader() {
         aria-label={`Reading aloud: ${chapter.label}`}
         className={cn(
           "fixed inset-x-3 bottom-3 z-40 font-ui transition-[opacity,translate] duration-300 sm:inset-x-auto sm:right-5 sm:bottom-5 sm:w-[24rem] starting:translate-y-2 starting:opacity-0",
-          // the Atlas keeps its era timeline along the bottom
-          path.startsWith("/atlas") && "bottom-32 sm:bottom-28",
+          // the Atlas keeps its era timeline along the bottom, unless folded
+          path.startsWith("/atlas") &&
+            "bottom-32 sm:bottom-28 [html[data-eras-folded]_&]:bottom-16 sm:[html[data-eras-folded]_&]:bottom-5",
         )}
       >
         <div className="overflow-hidden rounded-2xl border border-rule bg-surface-raised/95 shadow-raised backdrop-blur-sm">
