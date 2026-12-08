@@ -1,0 +1,50 @@
+{
+  "id": "the-flying-scroll-quiz",
+  "idea": "the-flying-scroll",
+  "book": "zechariah",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "How big was the flying scroll?",
+      "choices": [
+        "Twenty cubits by ten cubits",
+        "Three cubits by one",
+        "As big as a city",
+        "The size of a hand"
+      ],
+      "answer": 0,
+      "explanation": "I see a flying scroll, twenty cubits long and ten cubits wide.",
+      "ref": "Zech 5:2"
+    },
+    {
+      "id": "q2",
+      "prompt": "Who was the scroll's curse against?",
+      "choices": [
+        "Foreigners and priests",
+        "The thief and the one who swears falsely",
+        "Kings and soldiers",
+        "Farmers who skipped the tithe"
+      ],
+      "answer": 1,
+      "explanation": "Every thief will be removed; and every perjurer will be removed.",
+      "ref": "Zech 5:3"
+    },
+    {
+      "id": "q3",
+      "prompt": "What did the angel call the woman in the basket?",
+      "choices": ["Folly", "Babylon", "Wickedness", "Idolatry"],
+      "answer": 2,
+      "explanation": "This is Wickedness, he said.",
+      "ref": "Zech 5:8"
+    },
+    {
+      "id": "q4",
+      "prompt": "Where was the basket taken?",
+      "choices": ["Egypt", "The Dead Sea", "Mount Sinai", "The land of Shinar"],
+      "answer": 3,
+      "explanation": "To build a house for it in the land of Shinar.",
+      "ref": "Zech 5:11"
+    }
+  ],
+  "status": "draft"
+}

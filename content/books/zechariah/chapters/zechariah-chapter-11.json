@@ -1,0 +1,42 @@
+{
+  "id": "zechariah-chapter-11",
+  "book": "zechariah",
+  "chapter": 11,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What wages were weighed out for the shepherd?",
+      "choices": [
+        "Ten shekels of gold",
+        "Thirty pieces of silver",
+        "Fifty pieces of silver",
+        "A flock of sheep"
+      ],
+      "answer": 1,
+      "explanation": "So they weighed out my wages, thirty pieces of silver.",
+      "ref": "Zech 11:12"
+    },
+    {
+      "id": "q2",
+      "prompt": "Where did the LORD tell him to throw the silver?",
+      "choices": [
+        "Into the river",
+        "On the altar",
+        "To the potter",
+        "Into the street"
+      ],
+      "answer": 2,
+      "explanation": "Throw it to the potter. So he threw the thirty pieces of silver to the potter in the house of the LORD.",
+      "ref": "Zech 11:13"
+    },
+    {
+      "id": "q3",
+      "prompt": "How many shepherds did he dismiss in one month?",
+      "choices": ["Three", "Two", "Seven", "Twelve"],
+      "answer": 0,
+      "explanation": "In one month I dismissed three shepherds.",
+      "ref": "Zech 11:8"
+    }
+  ],
+  "status": "draft"
+}

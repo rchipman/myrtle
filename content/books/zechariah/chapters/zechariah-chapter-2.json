@@ -1,0 +1,42 @@
+{
+  "id": "zechariah-chapter-2",
+  "book": "zechariah",
+  "chapter": 2,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Why did the man go out with a measuring line?",
+      "choices": [
+        "To divide the land among the tribes",
+        "To measure Jerusalem's width and length",
+        "To mark out the temple court",
+        "To survey the road to Babylon"
+      ],
+      "answer": 1,
+      "explanation": "He was going to measure Jerusalem, to see how wide and long it is.",
+      "ref": "Zech 2:2"
+    },
+    {
+      "id": "q2",
+      "prompt": "From which land are the exiles told to flee?",
+      "choices": ["Egypt", "Edom", "The land of the north", "Moab"],
+      "answer": 2,
+      "explanation": "Flee from the land of the north, declares the LORD.",
+      "ref": "Zech 2:6"
+    },
+    {
+      "id": "q3",
+      "prompt": "Whoever touches God's people touches what?",
+      "choices": [
+        "The hem of His robe",
+        "The temple altar",
+        "His holy mountain",
+        "The apple of His eye"
+      ],
+      "answer": 3,
+      "explanation": "Whoever touches you touches the apple of His eye.",
+      "ref": "Zech 2:8"
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,37 @@
+{
+  "id": "return-to-me-quiz",
+  "idea": "return-to-me",
+  "book": "zechariah",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What was Zechariah's first message from God?",
+      "choices": [
+        "Build a wall around Jerusalem",
+        "Return to Me, and I will return to you",
+        "Go back to Babylon",
+        "Choose a new king"
+      ],
+      "answer": 1,
+      "explanation": "Return to Me, declares the LORD of Hosts, and I will return to you.",
+      "ref": "Zech 1:3"
+    },
+    {
+      "id": "q2",
+      "prompt": "Which Persian king was ruling when Zechariah began?",
+      "choices": ["Cyrus", "Xerxes", "Darius", "Artaxerxes"],
+      "answer": 2,
+      "explanation": "In the eighth month of the second year of Darius, the word of the LORD came to Zechariah.",
+      "ref": "Zech 1:1"
+    },
+    {
+      "id": "q3",
+      "prompt": "Which other prophet does Ezra name beside Zechariah?",
+      "choices": ["Haggai", "Malachi", "Jeremiah", "Daniel"],
+      "answer": 0,
+      "explanation": "The elders prospered through the prophesying of Haggai the prophet and Zechariah son of Iddo.",
+      "ref": "Ezra 6:14"
+    }
+  ],
+  "status": "draft"
+}

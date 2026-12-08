@@ -1,0 +1,42 @@
+{
+  "id": "zechariah-chapter-5",
+  "book": "zechariah",
+  "chapter": 5,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What did Zechariah see flying?",
+      "choices": ["An eagle", "A chariot", "A scroll", "A basket of figs"],
+      "answer": 2,
+      "explanation": "I see a flying scroll, twenty cubits long and ten cubits wide.",
+      "ref": "Zech 5:2"
+    },
+    {
+      "id": "q2",
+      "prompt": "What covered the measuring basket?",
+      "choices": [
+        "A lead cover",
+        "A linen cloth",
+        "A gold lid",
+        "A wooden plank"
+      ],
+      "answer": 0,
+      "explanation": "The cover of lead was raised, and there was a woman sitting inside the basket.",
+      "ref": "Zech 5:7"
+    },
+    {
+      "id": "q3",
+      "prompt": "What kind of wings did the two women have?",
+      "choices": [
+        "Like an eagle's",
+        "Like a dove's",
+        "Like an angel's",
+        "Like a stork's"
+      ],
+      "answer": 3,
+      "explanation": "They had wings like those of a stork.",
+      "ref": "Zech 5:9"
+    }
+  ],
+  "status": "draft"
+}

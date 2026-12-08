@@ -1,0 +1,47 @@
+{
+  "id": "children-in-the-streets-quiz",
+  "idea": "children-in-the-streets",
+  "book": "zechariah",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What will Jerusalem be called?",
+      "choices": [
+        "The City of Truth",
+        "The City of Kings",
+        "The New Babylon",
+        "The City of Gold"
+      ],
+      "answer": 0,
+      "explanation": "Then Jerusalem will be called the City of Truth.",
+      "ref": "Zech 8:3"
+    },
+    {
+      "id": "q2",
+      "prompt": "Who will fill the streets of the city?",
+      "choices": [
+        "Soldiers on parade",
+        "Merchants and traders",
+        "Boys and girls playing",
+        "Priests in procession"
+      ],
+      "answer": 2,
+      "explanation": "The streets of the city will be filled with boys and girls playing there.",
+      "ref": "Zech 8:5"
+    },
+    {
+      "id": "q3",
+      "prompt": "What will ten men from the nations do?",
+      "choices": [
+        "Attack the city",
+        "Grasp the robe of a Jew and ask to go with him",
+        "Bring tribute to the king",
+        "Build a new temple"
+      ],
+      "answer": 1,
+      "explanation": "Ten men will tightly grasp the robe of a Jew, saying, Let us go with you, for we have heard that God is with you.",
+      "ref": "Zech 8:23"
+    }
+  ],
+  "status": "draft"
+}

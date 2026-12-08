@@ -1,0 +1,50 @@
+{
+  "id": "not-by-might-quiz",
+  "idea": "not-by-might",
+  "book": "zechariah",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What stood on either side of the golden lampstand?",
+      "choices": ["Two angels", "Two olive trees", "Two pillars", "Two lions"],
+      "answer": 1,
+      "explanation": "There are also two olive trees beside it, one on the right side of the bowl and the other on its left.",
+      "ref": "Zech 4:3"
+    },
+    {
+      "id": "q2",
+      "prompt": "How does God say the work will be done?",
+      "choices": [
+        "By the king's army",
+        "By Persian gold",
+        "By My Spirit",
+        "By many workers"
+      ],
+      "answer": 2,
+      "explanation": "Not by might nor by power, but by My Spirit, says the LORD of Hosts.",
+      "ref": "Zech 4:6"
+    },
+    {
+      "id": "q3",
+      "prompt": "Whose hands would complete the temple?",
+      "choices": ["Zerubbabel's", "Joshua's", "Darius'", "Zechariah's"],
+      "answer": 0,
+      "explanation": "The hands of Zerubbabel have laid the foundation of this house, and his hands will complete it.",
+      "ref": "Zech 4:9"
+    },
+    {
+      "id": "q4",
+      "prompt": "What question does God ask about the small beginnings?",
+      "choices": [
+        "Who will pay for it?",
+        "Why so slow?",
+        "Where is the gold?",
+        "Who has despised the day of small things?"
+      ],
+      "answer": 3,
+      "explanation": "For who has despised the day of small things?",
+      "ref": "Zech 4:10"
+    }
+  ],
+  "status": "draft"
+}

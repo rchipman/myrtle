@@ -19,6 +19,11 @@
       "text": "Most scholars date chapters 9 to 14, called Second Zechariah, to the 5th century BC.",
       "certainty": "consensus",
       "sources": ["wikipedia-book-of-zechariah"]
+    },
+    "manuscripts": {
+      "text": "A Greek scroll of the Twelve Prophets found at Nahal Hever, copied about 50 BC to AD 50, includes Zechariah. The oldest complete Hebrew text is in the Leningrad Codex, copied in AD 1008.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-book-of-zechariah", "wikipedia-leningrad-codex"]
     }
   },
   "storyPlace": "return",
@@ -39,7 +44,7 @@
   ],
   "tags": {
     "passages": ["Zech 1-14"],
-    "people": [],
+    "people": ["david", "jesus"],
     "places": ["jerusalem"],
     "themes": ["messiah", "hope"]
   },

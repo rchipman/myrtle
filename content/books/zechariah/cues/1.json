@@ -1,0 +1,74 @@
+{
+  "cues": [
+    {
+      "at": "1-6",
+      "to": "idea:return-to-me"
+    },
+    {
+      "at": "7-11",
+      "to": "idea:rider-among-the-myrtles"
+    },
+    {
+      "at": "12-17",
+      "to": "name:jerusalem"
+    },
+    {
+      "at": "18-21",
+      "to": "thing",
+      "title": "Horns",
+      "text": "In the Bible a horn often stands for strength, like the horns of a bull. A king or nation “lifting its horn” is showing off its power."
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-6",
+      "title": "A call to come back",
+      "place": "jerusalem",
+      "notes": [
+        {
+          "at": "1",
+          "text": "Haggai had started speaking two months earlier, in the sixth month of the same year. The two prophets worked side by side (Haggai 1:1)."
+        },
+        {
+          "at": "6",
+          "text": "The people answer this time. They admit that God dealt with them as their ways deserved, which is the turning the prophet asked for."
+        }
+      ]
+    },
+    {
+      "at": "7-11",
+      "title": "Horses among the myrtles",
+      "cast": ["zechariah-ezra-5-1"],
+      "notes": [
+        {
+          "at": "7",
+          "text": "Shebat falls in about January or February, three months after Zechariah's first message in the eighth month."
+        },
+        {
+          "at": "8",
+          "text": "Nehemiah 8:15 later sends people into the hill country to gather myrtle branches for the shelters of the Feast of Tabernacles."
+        }
+      ]
+    },
+    {
+      "at": "12-17",
+      "title": "How long, LORD?",
+      "cast": ["zechariah-ezra-5-1"],
+      "notes": [
+        {
+          "at": "12",
+          "text": "The seventy years recall Jeremiah's warning that the exile would last seventy years (Jeremiah 25:11)."
+        },
+        {
+          "at": "16",
+          "text": "A measuring line stretched over a city usually meant demolition (2 Kings 21:13). Here it is turned around: the line now marks out rebuilding."
+        }
+      ]
+    },
+    {
+      "at": "18-21",
+      "title": "Four horns, four craftsmen",
+      "cast": ["zechariah-ezra-5-1"]
+    }
+  ]
+}

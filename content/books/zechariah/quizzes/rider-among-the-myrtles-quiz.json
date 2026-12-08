@@ -1,0 +1,55 @@
+{
+  "id": "rider-among-the-myrtles-quiz",
+  "idea": "rider-among-the-myrtles",
+  "book": "zechariah",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Where was the man on the red horse standing?",
+      "choices": [
+        "By the Jordan River",
+        "On the temple steps",
+        "At the gate of Babylon",
+        "Among the myrtle trees in a hollow"
+      ],
+      "answer": 3,
+      "explanation": "He was standing among the myrtle trees in the hollow.",
+      "ref": "Zech 1:8"
+    },
+    {
+      "id": "q2",
+      "prompt": "What did the riders report about the earth?",
+      "choices": [
+        "It was at war",
+        "It was at rest and quiet",
+        "It was in famine",
+        "It was flooded"
+      ],
+      "answer": 1,
+      "explanation": "We have patrolled the earth, and behold, all the earth is at rest and tranquil.",
+      "ref": "Zech 1:11"
+    },
+    {
+      "id": "q3",
+      "prompt": "What did God promise for Jerusalem?",
+      "choices": [
+        "He would return with mercy and His house would be rebuilt",
+        "It would stay empty",
+        "Its people would move to Egypt",
+        "A new city would replace it"
+      ],
+      "answer": 0,
+      "explanation": "I will return to Jerusalem with mercy, and there My house will be rebuilt.",
+      "ref": "Zech 1:16"
+    },
+    {
+      "id": "q4",
+      "prompt": "What came to throw down the four horns?",
+      "choices": ["Four kings", "Four winds", "Four craftsmen", "Four lions"],
+      "answer": 2,
+      "explanation": "The craftsmen have come to terrify them and throw down these horns of the nations.",
+      "ref": "Zech 1:21"
+    }
+  ],
+  "status": "draft"
+}

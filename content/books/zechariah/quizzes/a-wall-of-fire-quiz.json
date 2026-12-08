@@ -1,0 +1,42 @@
+{
+  "id": "a-wall-of-fire-quiz",
+  "idea": "a-wall-of-fire",
+  "book": "zechariah",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What was the man in the vision carrying?",
+      "choices": ["A sword", "A measuring line", "A trumpet", "A lamp"],
+      "answer": 1,
+      "explanation": "I lifted up my eyes and saw a man with a measuring line in his hand.",
+      "ref": "Zech 2:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "Why would Jerusalem be a city without walls?",
+      "choices": [
+        "Its enemies were gone",
+        "It would be too poor to build them",
+        "So many people and animals would live there",
+        "The stone had run out"
+      ],
+      "answer": 2,
+      "explanation": "Jerusalem will be a city without walls because of the multitude of men and livestock within it.",
+      "ref": "Zech 2:4"
+    },
+    {
+      "id": "q3",
+      "prompt": "What will God be around the city?",
+      "choices": [
+        "A wall of fire",
+        "A river",
+        "A cloud",
+        "A ring of mountains"
+      ],
+      "answer": 0,
+      "explanation": "I will be a wall of fire around it, declares the LORD.",
+      "ref": "Zech 2:5"
+    }
+  ],
+  "status": "draft"
+}

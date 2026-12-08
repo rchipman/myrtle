@@ -1,0 +1,42 @@
+{
+  "id": "zechariah-chapter-9",
+  "book": "zechariah",
+  "chapter": 9,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Which city will cease to have a king?",
+      "choices": ["Ashdod", "Gaza", "Ekron", "Tyre"],
+      "answer": 1,
+      "explanation": "Gaza will writhe in agony, and there will cease to be a king in Gaza.",
+      "ref": "Zech 9:5"
+    },
+    {
+      "id": "q2",
+      "prompt": "What animal is Zion's king riding?",
+      "choices": [
+        "A war horse",
+        "A camel",
+        "A donkey, a colt, the foal of a donkey",
+        "A mule"
+      ],
+      "answer": 2,
+      "explanation": "Humble and riding on a donkey, on a colt, the foal of a donkey.",
+      "ref": "Zech 9:9"
+    },
+    {
+      "id": "q3",
+      "prompt": "How far will the king's dominion extend?",
+      "choices": [
+        "From sea to sea, from the Euphrates to the ends of the earth",
+        "From Dan to Beersheba",
+        "From Egypt to Assyria",
+        "From Jerusalem to Bethel"
+      ],
+      "answer": 0,
+      "explanation": "His dominion will extend from sea to sea, and from the Euphrates to the ends of the earth.",
+      "ref": "Zech 9:10"
+    }
+  ],
+  "status": "draft"
+}

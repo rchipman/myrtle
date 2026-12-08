@@ -1,0 +1,37 @@
+{
+  "id": "zechariah-chapter-4",
+  "book": "zechariah",
+  "chapter": 4,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "How many lamps were on the golden lampstand?",
+      "choices": ["Seven", "Twelve", "Three", "Ten"],
+      "answer": 0,
+      "explanation": "A solid gold lampstand with a bowl at the top and seven lamps on it.",
+      "ref": "Zech 4:2"
+    },
+    {
+      "id": "q2",
+      "prompt": "What would the great mountain become before Zerubbabel?",
+      "choices": ["A fortress", "A quarry", "A holy hill", "A plain"],
+      "answer": 3,
+      "explanation": "What are you, O great mountain? Before Zerubbabel you will become a plain.",
+      "ref": "Zech 4:7"
+    },
+    {
+      "id": "q3",
+      "prompt": "What will the people shout when the capstone is brought out?",
+      "choices": [
+        "Hosanna!",
+        "Grace, grace to it!",
+        "The LORD is King!",
+        "Amen and amen!"
+      ],
+      "answer": 1,
+      "explanation": "He will bring forth the capstone accompanied by shouts of Grace, grace to it!",
+      "ref": "Zech 4:7"
+    }
+  ],
+  "status": "draft"
+}

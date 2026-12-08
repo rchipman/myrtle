@@ -1,0 +1,47 @@
+{
+  "id": "the-two-staffs-quiz",
+  "idea": "the-two-staffs",
+  "book": "zechariah",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Why do the people wander like sheep?",
+      "choices": [
+        "They are lost in the desert",
+        "For lack of a shepherd",
+        "They have too many leaders",
+        "The rains failed"
+      ],
+      "answer": 1,
+      "explanation": "The people wander like sheep, oppressed for lack of a shepherd.",
+      "ref": "Zech 10:2"
+    },
+    {
+      "id": "q2",
+      "prompt": "What did the prophet name his two staffs?",
+      "choices": [
+        "Peace and Truth",
+        "Law and Grace",
+        "Judah and Israel",
+        "Favor and Union"
+      ],
+      "answer": 3,
+      "explanation": "I took for myself two staffs, calling one Favor and the other Union.",
+      "ref": "Zech 11:7"
+    },
+    {
+      "id": "q3",
+      "prompt": "What did breaking the staff called Union end?",
+      "choices": [
+        "The brotherhood between Judah and Israel",
+        "The covenant with Noah",
+        "The temple offerings",
+        "The king's reign"
+      ],
+      "answer": 0,
+      "explanation": "I cut in two my second staff called Union, breaking the brotherhood between Judah and Israel.",
+      "ref": "Zech 11:14"
+    }
+  ],
+  "status": "draft"
+}

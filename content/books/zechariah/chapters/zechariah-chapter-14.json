@@ -1,0 +1,42 @@
+{
+  "id": "zechariah-chapter-14",
+  "book": "zechariah",
+  "chapter": 14,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Which mountain will be split in two?",
+      "choices": [
+        "Mount Zion",
+        "The Mount of Olives",
+        "Mount Carmel",
+        "Mount Sinai"
+      ],
+      "answer": 1,
+      "explanation": "The Mount of Olives will be split in two from east to west.",
+      "ref": "Zech 14:4"
+    },
+    {
+      "id": "q2",
+      "prompt": "What will there be at evening time on that day?",
+      "choices": ["Light", "A great storm", "Darkness", "A trumpet call"],
+      "answer": 0,
+      "explanation": "There will be light at evening time.",
+      "ref": "Zech 14:7"
+    },
+    {
+      "id": "q3",
+      "prompt": "What happens to a nation that does not go up to worship the King?",
+      "choices": [
+        "It loses its king",
+        "Its cities burn",
+        "It is sent into exile",
+        "It will have no rain"
+      ],
+      "answer": 3,
+      "explanation": "If any of the families of the earth will not go up to Jerusalem to worship the King, the LORD of Hosts, the rain will not fall on them.",
+      "ref": "Zech 14:17"
+    }
+  ],
+  "status": "draft"
+}

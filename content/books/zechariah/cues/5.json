@@ -1,0 +1,53 @@
+{
+  "cues": [
+    {
+      "at": "1-4",
+      "to": "idea:the-flying-scroll"
+    },
+    {
+      "at": "5-8",
+      "to": "thing",
+      "title": "The measuring basket",
+      "text": "The Hebrew word is ephah, a container for measuring grain that held about 22 litres. Its lead lid turns it into a heavy prison."
+    },
+    {
+      "at": "9-11",
+      "to": "word:cubit"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-4",
+      "title": "The flying scroll",
+      "cast": ["zechariah-ezra-5-1"],
+      "notes": [
+        {
+          "at": "3",
+          "text": "Both crimes named are forbidden in the Ten Commandments: misusing God's name and stealing (Exodus 20:7, 15)."
+        }
+      ]
+    },
+    {
+      "at": "5-8",
+      "title": "A woman in a basket",
+      "cast": ["zechariah-ezra-5-1"],
+      "notes": [
+        {
+          "at": "7",
+          "text": "Lead was the heaviest common metal of the time. Exodus 15:10 says Pharaoh's army sank “like lead.”"
+        }
+      ]
+    },
+    {
+      "at": "9-11",
+      "title": "Carried off on stork wings",
+      "cast": ["zechariah-ezra-5-1"],
+      "notes": [
+        {
+          "at": "9",
+          "text": "The stork was on the Law's list of unclean birds (Leviticus 11:19), a fitting carrier for an unclean load."
+        }
+      ]
+    }
+  ]
+}

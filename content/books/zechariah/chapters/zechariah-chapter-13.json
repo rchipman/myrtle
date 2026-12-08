@@ -1,0 +1,37 @@
+{
+  "id": "zechariah-chapter-13",
+  "book": "zechariah",
+  "chapter": 13,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What will be opened for the house of David to cleanse them?",
+      "choices": ["A fountain", "A gate", "A storehouse", "A scroll"],
+      "answer": 0,
+      "explanation": "A fountain will be opened to the house of David and the people of Jerusalem, to cleanse them.",
+      "ref": "Zech 13:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "What will a false prophet claim to be instead of a prophet?",
+      "choices": [
+        "A priest",
+        "A shepherd",
+        "A merchant",
+        "Someone who works the land"
+      ],
+      "answer": 3,
+      "explanation": "He will say, I am not a prophet; I work the land.",
+      "ref": "Zech 13:5"
+    },
+    {
+      "id": "q3",
+      "prompt": "What part of the people will be brought through the fire and refined?",
+      "choices": ["Half", "A tenth", "A third", "Two thirds"],
+      "answer": 2,
+      "explanation": "This third I will bring through the fire; I will refine them like silver.",
+      "ref": "Zech 13:9"
+    }
+  ],
+  "status": "draft"
+}

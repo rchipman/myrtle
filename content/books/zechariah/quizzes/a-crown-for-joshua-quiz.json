@@ -1,0 +1,42 @@
+{
+  "id": "a-crown-for-joshua-quiz",
+  "idea": "a-crown-for-joshua",
+  "book": "zechariah",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Where did the four chariots come from?",
+      "choices": [
+        "Out of the sea",
+        "From between two mountains of bronze",
+        "Down from the clouds",
+        "Out of the temple"
+      ],
+      "answer": 1,
+      "explanation": "I saw four chariots coming out from between two mountains, mountains of bronze.",
+      "ref": "Zech 6:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "Whose head did Zechariah set the crown on?",
+      "choices": [
+        "Zerubbabel's",
+        "Darius'",
+        "Joshua the high priest's",
+        "His own"
+      ],
+      "answer": 2,
+      "explanation": "Make an ornate crown, and set it on the head of the high priest, Joshua son of Jehozadak.",
+      "ref": "Zech 6:11"
+    },
+    {
+      "id": "q3",
+      "prompt": "What will the man called the Branch build?",
+      "choices": ["The temple of the LORD", "A wall", "A palace", "A ship"],
+      "answer": 0,
+      "explanation": "He will branch out from His place and build the temple of the LORD.",
+      "ref": "Zech 6:12"
+    }
+  ],
+  "status": "draft"
+}

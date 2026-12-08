@@ -1,0 +1,59 @@
+{
+  "cues": [
+    {
+      "at": "1-5",
+      "to": "idea:a-wall-of-fire"
+    },
+    {
+      "at": "6-9",
+      "to": "name:babylon"
+    },
+    {
+      "at": "10-13",
+      "to": "name:judah"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-5",
+      "title": "The man with the measuring line",
+      "place": "jerusalem",
+      "cast": ["zechariah-ezra-5-1"],
+      "notes": [
+        {
+          "at": "4",
+          "text": "Ezekiel 38:11 describes a land of unwalled villages where people live without walls, bars or gates. Here Jerusalem itself becomes that kind of open, settled place."
+        }
+      ]
+    },
+    {
+      "at": "6-9",
+      "title": "Escape from Babylon",
+      "notes": [
+        {
+          "at": "6",
+          "text": "Jeremiah had warned that disaster would come “from the north” (Jeremiah 1:14). Now the call is to leave that northern land and come home."
+        },
+        {
+          "at": "8",
+          "text": "In verse 9 the nations that plundered Judah become plunder for their own servants. The robbers end up robbed."
+        }
+      ]
+    },
+    {
+      "at": "10-13",
+      "title": "Sing, Daughter of Zion",
+      "place": "jerusalem",
+      "notes": [
+        {
+          "at": "12",
+          "text": "This verse is the only place in the Bible that uses the phrase “the Holy Land.”"
+        },
+        {
+          "at": "13",
+          "text": "“Be silent before the LORD” echoes Habakkuk 2:20 and Zephaniah 1:7, calls to hush before God acts."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "id": "fasts-into-feasts-quiz",
+  "idea": "fasts-into-feasts",
+  "book": "zechariah",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Where did the men who asked about fasting come from?",
+      "choices": ["Babylon", "Samaria", "Bethel", "Egypt"],
+      "answer": 2,
+      "explanation": "The people of Bethel had sent Sharezer and Regem-melech to plead before the LORD.",
+      "ref": "Zech 7:2"
+    },
+    {
+      "id": "q2",
+      "prompt": "What did God ask about their fasting?",
+      "choices": [
+        "Whether it was long enough",
+        "Whether it was really for Him",
+        "Whether the priests approved",
+        "Whether they had used sackcloth"
+      ],
+      "answer": 1,
+      "explanation": "Was it really for Me that you fasted?",
+      "ref": "Zech 7:5"
+    },
+    {
+      "id": "q3",
+      "prompt": "Who must not be oppressed?",
+      "choices": [
+        "Kings and priests",
+        "The rich",
+        "Soldiers",
+        "The widow, the fatherless, the foreigner and the poor"
+      ],
+      "answer": 3,
+      "explanation": "Do not oppress the widow or the fatherless, the foreigner or the poor.",
+      "ref": "Zech 7:10"
+    },
+    {
+      "id": "q4",
+      "prompt": "What will the fasts become?",
+      "choices": [
+        "Times of joy and cheerful feasts",
+        "Longer fasts",
+        "Days of war",
+        "Forgotten days"
+      ],
+      "answer": 0,
+      "explanation": "The fasts will become times of joy and gladness, cheerful feasts for the house of Judah.",
+      "ref": "Zech 8:19"
+    }
+  ],
+  "status": "draft"
+}

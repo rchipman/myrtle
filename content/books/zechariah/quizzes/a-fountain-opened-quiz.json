@@ -1,0 +1,50 @@
+{
+  "id": "a-fountain-opened-quiz",
+  "idea": "a-fountain-opened",
+  "book": "zechariah",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What will be opened to cleanse Jerusalem from sin?",
+      "choices": ["A gate", "A storehouse", "A tomb", "A fountain"],
+      "answer": 3,
+      "explanation": "On that day a fountain will be opened to the house of David and the people of Jerusalem, to cleanse them from sin.",
+      "ref": "Zech 13:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "What happens when the Shepherd is struck?",
+      "choices": [
+        "The sheep are scattered",
+        "The wolves flee",
+        "The flock grows",
+        "The sheep go to the temple"
+      ],
+      "answer": 0,
+      "explanation": "Strike the Shepherd, and the sheep will be scattered.",
+      "ref": "Zech 13:7"
+    },
+    {
+      "id": "q3",
+      "prompt": "How will the remaining third be refined?",
+      "choices": [
+        "Like wheat on a threshing floor",
+        "Like silver in the fire",
+        "Like water in a well",
+        "Like clay on a wheel"
+      ],
+      "answer": 1,
+      "explanation": "This third I will bring through the fire; I will refine them like silver.",
+      "ref": "Zech 13:9"
+    },
+    {
+      "id": "q4",
+      "prompt": "Who quoted “I will strike the Shepherd” on the night of his arrest?",
+      "choices": ["Peter", "Judas", "Jesus", "John the Baptist"],
+      "answer": 2,
+      "explanation": "Jesus said to them, You will all fall away, for it is written: I will strike the Shepherd.",
+      "ref": "Mark 14:27"
+    }
+  ],
+  "status": "draft"
+}

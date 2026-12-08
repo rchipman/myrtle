@@ -1,0 +1,42 @@
+{
+  "id": "zechariah-chapter-6",
+  "book": "zechariah",
+  "chapter": 6,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What color were the horses of the second chariot?",
+      "choices": ["White", "Black", "Red", "Dappled"],
+      "answer": 1,
+      "explanation": "The first chariot had red horses, the second black horses.",
+      "ref": "Zech 6:2"
+    },
+    {
+      "id": "q2",
+      "prompt": "What was Zechariah told to make from the silver and gold?",
+      "choices": [
+        "A lampstand",
+        "A new altar",
+        "An ornate crown",
+        "Temple bowls"
+      ],
+      "answer": 2,
+      "explanation": "Take the silver and gold, make an ornate crown, and set it on the head of the high priest.",
+      "ref": "Zech 6:11"
+    },
+    {
+      "id": "q3",
+      "prompt": "Where was the crown kept afterward?",
+      "choices": [
+        "In the temple of the LORD as a memorial",
+        "In Zerubbabel's house",
+        "In the treasury of Darius",
+        "Buried under the altar"
+      ],
+      "answer": 0,
+      "explanation": "The crown will reside in the temple of the LORD as a memorial.",
+      "ref": "Zech 6:14"
+    }
+  ],
+  "status": "draft"
+}

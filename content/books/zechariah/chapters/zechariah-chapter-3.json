@@ -1,0 +1,42 @@
+{
+  "id": "zechariah-chapter-3",
+  "book": "zechariah",
+  "chapter": 3,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What does the LORD call Joshua when He rebukes Satan?",
+      "choices": [
+        "A firebrand snatched from the fire",
+        "A lamb without blemish",
+        "A tree planted by water",
+        "A stone the builders rejected"
+      ],
+      "answer": 0,
+      "explanation": "Is not this man a firebrand snatched from the fire?",
+      "ref": "Zech 3:2"
+    },
+    {
+      "id": "q2",
+      "prompt": "What was set before Joshua with seven eyes on it?",
+      "choices": ["A crown", "A stone", "A lampstand", "A scroll"],
+      "answer": 1,
+      "explanation": "See the stone I have set before Joshua; on that one stone are seven eyes.",
+      "ref": "Zech 3:9"
+    },
+    {
+      "id": "q3",
+      "prompt": "Under what will neighbors invite each other to sit?",
+      "choices": [
+        "A tent",
+        "A palm tree",
+        "Their vine and fig tree",
+        "The city gate"
+      ],
+      "answer": 2,
+      "explanation": "Each of you will invite his neighbor to sit under his vine and fig tree.",
+      "ref": "Zech 3:10"
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,51 @@
+{
+  "cues": [
+    {
+      "at": "1-5",
+      "to": "thing",
+      "title": "The lampstand",
+      "text": "The temple lampstand, or menorah, was made of pure gold with seven lamps (Exodus 25:31-37). Zechariah's has a bowl on top that feeds oil to every lamp, with no one needed to fill it."
+    },
+    {
+      "at": "6-10",
+      "to": "idea:not-by-might"
+    },
+    {
+      "at": "11-14",
+      "to": "word:anoint"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-5",
+      "title": "Woken to see a lampstand",
+      "cast": ["zechariah-ezra-5-1"],
+      "notes": [
+        {
+          "at": "3",
+          "text": "The tabernacle lamps burned pure oil of pressed olives (Exodus 27:20). Here the trees seem to supply the oil straight from the branch."
+        }
+      ]
+    },
+    {
+      "at": "6-10",
+      "title": "A word for Zerubbabel",
+      "place": "jerusalem",
+      "notes": [
+        {
+          "at": "9",
+          "text": "Ezra 3:8-10 tells how the foundation was laid under Zerubbabel and Joshua in the second year after the return."
+        },
+        {
+          "at": "10",
+          "text": "A plumb line is a weight on a string that builders hang to check that a wall is straight. Seeing it in Zerubbabel's hand means the work is really under way."
+        }
+      ]
+    },
+    {
+      "at": "11-14",
+      "title": "Two olive trees",
+      "cast": ["zechariah-ezra-5-1"]
+    }
+  ]
+}
