@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { ArrowLeft, ArrowRight } from "lucide-react";
 import { DidYouKnowCard } from "@/components/home/did-you-know-card";
 import { EntityRow } from "@/components/myrtle/entity-chip";
 import { PagePicture } from "@/components/myrtle/idea-page-parts";
@@ -29,6 +28,7 @@ import {
 import { factsForIdea } from "@/lib/did-you-know";
 import { stripEmphasis } from "@/lib/emphasis";
 import { ideaPageArt } from "@/lib/idea-art";
+import { IdeaNeighbour } from "@/components/myrtle/idea-neighbour";
 import { bookArt } from "@/lib/book-art";
 import { eraSketchSrc } from "@/components/myrtle/era-sketch";
 import type { EraId } from "@/lib/story";
@@ -317,57 +317,38 @@ export default async function Page({
 
       <nav
         aria-label="Ideas in this book"
-        className="mt-12 grid max-w-3xl gap-4 border-t border-rule pt-6 sm:grid-cols-2"
+        className="mt-(--space-8) grid gap-(--space-3) border-t border-rule pt-(--space-5) sm:grid-cols-2"
       >
         {prev ? (
-          <Link
+          <IdeaNeighbour
+            dir="prev"
             href={`${base}/${prev.id}`}
-            rel="prev"
-            className="group flex items-start gap-3 rounded-xl border border-rule bg-surface p-4 transition-colors hover:border-ink-muted"
-          >
-            <ArrowLeft aria-hidden className="mt-1 size-4 shrink-0" />
-            <span>
-              <span className="block font-sans text-xs tracking-[0.12em] text-ink-muted uppercase">
-                Previous idea
-              </span>
-              <span className="mt-0.5 block font-serif text-lg leading-snug">
-                {prev.title}
-              </span>
-            </span>
-          </Link>
+            overline={`Previous · idea ${at - 1} of ${ideas.length}`}
+            title={prev.title}
+            summary={prev.card?.summary}
+            art={neighbourArt(book.id, prev.id)}
+          />
         ) : (
-          <span />
+          <span className="max-sm:hidden" />
         )}
         {next ? (
-          <Link
+          <IdeaNeighbour
+            dir="next"
             href={`${base}/${next.id}`}
-            rel="next"
-            className="group flex items-start justify-end gap-3 rounded-xl border border-rule bg-surface p-4 text-right transition-colors hover:border-ink-muted"
-          >
-            <span>
-              <span className="block font-sans text-xs tracking-[0.12em] text-ink-muted uppercase">
-                Next idea
-              </span>
-              <span className="mt-0.5 block font-serif text-lg leading-snug">
-                {next.title}
-              </span>
-            </span>
-            <ArrowRight aria-hidden className="mt-1 size-4 shrink-0" />
-          </Link>
+            overline={`Next · idea ${at + 1} of ${ideas.length}`}
+            title={next.title}
+            summary={next.card?.summary}
+            art={neighbourArt(book.id, next.id)}
+          />
         ) : (
-          <Link
+          <IdeaNeighbour
+            dir="next"
             href={base}
-            className="flex items-start justify-end gap-3 rounded-xl border border-rule bg-surface p-4 text-right transition-colors hover:border-ink-muted"
-          >
-            <span>
-              <span className="block font-sans text-xs tracking-[0.12em] text-ink-muted uppercase">
-                The last idea in this book
-              </span>
-              <span className="mt-0.5 block font-serif text-lg leading-snug">
-                Back to {book.title}
-              </span>
-            </span>
-          </Link>
+            overline="The last idea in this book"
+            title={`Back to ${book.title}`}
+            summary={book.bigIdea}
+            art={bookArt(book.id, "hero")?.image}
+          />
         )}
       </nav>
     </div>
@@ -385,5 +366,13 @@ function Stat({ n, label }: { n: number; label: string }) {
         <span className="mt-1 block text-xs text-ink-muted">{label}</span>
       </dd>
     </div>
+  );
+}
+
+/** A neighbouring idea's own painting, or the book's. */
+function neighbourArt(book: string, idea: string) {
+  return (
+    ideaPageArt(book, idea).find((x) => x.image)?.image ??
+    bookArt(book, "hero")?.image
   );
 }
