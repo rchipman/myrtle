@@ -996,17 +996,14 @@ export function ReadAlong({
             <Music aria-hidden className="size-4" />
           </span>
           <span className="min-w-0">
-            <span className="block text-[0.6875rem] tracking-[0.12em] text-ink-muted uppercase">
-              Music
+            {/* no eyebrow: the note says it is music (Rob, 2026-12-08); the speaker chip's height, long names end in an ellipsis */}
+            <span className="sr-only">Music: </span>
+            <span className="block truncate font-reading text-base leading-tight">
+              {piece.title}
             </span>
-            {/* one line, the speaker chip's height: what does not fit ends in an ellipsis (Rob, 2026-12-08) */}
-            <span className="block truncate leading-tight">
-              <span className="font-reading text-base">{piece.title}</span>
-              <span className="font-ui text-xs text-ink-muted">
-                {" · "}
-                {piece.credit}
-                {piece.year ? `, ${piece.year}` : ""}
-              </span>
+            <span className="block truncate text-xs text-ink-muted">
+              {piece.credit}
+              {piece.year ? `, ${piece.year}` : ""}
             </span>
           </span>
         </div>
