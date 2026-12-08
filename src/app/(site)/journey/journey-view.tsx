@@ -5,6 +5,7 @@ import {
   Award as AwardIcon,
   BookOpen,
   Check,
+  Download,
   ChevronLeft,
   ChevronRight,
   Flame,
@@ -12,6 +13,7 @@ import {
   Layers,
   Map as MapIcon,
   RotateCcw,
+  Upload,
   Settings2,
   type LucideIcon,
 } from "lucide-react";
@@ -153,7 +155,6 @@ export function JourneyView({
         <div className="mt-8 space-y-14">
           <Where j={j} />
           <Road j={j} data={data} />
-          <Streak j={j} />
         </div>
       ) : section === "due" ? (
         <div className="mt-8 [&>section:first-child>h2:first-child]:sr-only">
@@ -222,6 +223,7 @@ function Hub({
   const due = j.due.filter((c) => questionKey(c.quiz, c.q) in review).length;
   const awards = data.awards.filter((a) => !isBookmark(a) && a.kind !== "book");
   const earned = new Set(j.earned.map((a) => a.id));
+  const awardsEarned = awards.filter((a) => earned.has(a.id)).length;
   const ideasDone = j.books.filter((b) => b.complete).length;
   const near = data.stations.slice(
     Math.max(0, pos.index - 2),
@@ -268,10 +270,31 @@ function Hub({
             </div>
           )}
         </div>
+        <aside
+          aria-label="Streak and progress file"
+          className="flex shrink-0 flex-col items-center gap-3 sm:items-end"
+        >
+          <StreakBadge j={j} />
+          <div className="flex gap-2">
+            <Button
+              variant="secondary"
+              onClick={downloadProgress}
+              className="h-9 gap-1.5 px-3 text-sm"
+            >
+              <Download aria-hidden className="size-4" />
+              Save progress
+            </Button>
+            <ButtonLink
+              variant="secondary"
+              href="/journey/settings#your-data"
+              className="h-9 gap-1.5 px-3 text-sm"
+            >
+              <Upload aria-hidden className="size-4" />
+              Load
+            </ButtonLink>
+          </div>
+        </aside>
       </section>
-      <div className="max-w-2xl">
-        <GateNotice j={j} />
-      </div>
 
       <section
         aria-label="At a glance"
@@ -298,9 +321,8 @@ function Hub({
             label={booksRead === 1 ? "Book read" : "Books read"}
           />
           <Stat
-            value={j.streak.current}
-            label={j.streak.current === 1 ? "Day in a row" : "Days in a row"}
-            icon={<Flame aria-hidden className="size-6" />}
+            value={awardsEarned}
+            label={awardsEarned === 1 ? "Award earned" : "Awards earned"}
           />
         </dl>
         {newest.length === 0 && (
@@ -349,6 +371,18 @@ function Hub({
               );
             })}
           </HubRow>
+          {(j.waiting || j.pending.length > 0) && (
+            <HubRow
+              href="/journey/review"
+              icon={Layers}
+              title="Card review"
+              detail={
+                j.waiting
+                  ? "Your next stop is ready: a short review opens the way"
+                  : "A short review of your cards is ready"
+              }
+            />
+          )}
           <HubRow
             href="/journey/due"
             icon={RotateCcw}
@@ -384,7 +418,7 @@ function Hub({
             href="/journey/awards"
             icon={AwardIcon}
             title="Awards"
-            detail={`${awards.filter((a) => earned.has(a.id)).length} of ${awards.length} earned`}
+            detail={`${awardsEarned} of ${awards.length} earned`}
           />
           {pathCount > 0 && (
             <HubRow
@@ -966,73 +1000,61 @@ function Books({ j }: { j: Journey }) {
 
 /* ---------- streak ---------- */
 
-const WEEKS = 6;
 const WEEKDAYS = ["M", "T", "W", "T", "F", "S", "S"];
 
-function Streak({ j }: { j: Journey }) {
+/**
+ * The streak beside the hub's title (Rob, 2026-12-07): the count, this week
+ * Monday to Sunday with active days filled and today ringed, and the longest.
+ */
+function StreakBadge({ j }: { j: Journey }) {
   const active = new Set(j.days);
-  const first = addDays(weekStart(j.today), -7 * (WEEKS - 1));
-  const days: Day[] = Array.from({ length: WEEKS * 7 }, (_, i) =>
-    addDays(first, i),
-  );
-  const shown = days.filter((d) => d <= j.today && active.has(d)).length;
+  const monday = weekStart(j.today);
+  const week: Day[] = Array.from({ length: 7 }, (_, i) => addDays(monday, i));
+  const n = j.streak.current;
   return (
-    <section aria-labelledby="streak">
-      <RuledHeading id="streak">Streak</RuledHeading>
-      <div className="mt-6 flex flex-wrap items-start gap-8">
-        <div className="font-ui">
-          <p className="flex items-center gap-2 font-reading text-4xl tabular-nums">
-            <Flame aria-hidden className="size-7" />
-            {j.streak.current}
-            <span className="font-ui text-base text-ink-muted">
-              {j.streak.current === 1 ? "day" : "days"} in a row
-            </span>
-          </p>
-          <p className="mt-1 text-sm text-ink-muted">
-            Longest: {j.streak.longest}{" "}
-            {j.streak.longest === 1 ? "day" : "days"}. A day counts when you
-            read an idea or answer a question.
-          </p>
-        </div>
-        <div>
-          <div
-            role="img"
-            aria-label={`Active on ${shown} of the last ${WEEKS} weeks' days`}
-            className="grid grid-cols-7 gap-1.5"
+    <div className="rounded-lg border border-rule bg-surface-raised px-4 py-3 font-ui">
+      <p className="flex items-baseline gap-2">
+        <Flame aria-hidden className="size-5 self-center" />
+        <span className="font-reading text-3xl leading-none tabular-nums">
+          {n}
+        </span>
+        <span className="text-sm text-ink-muted">
+          {n === 1 ? "day" : "days"} in a row
+        </span>
+      </p>
+      <ol
+        aria-label={`This week: active on ${week.filter((d) => active.has(d)).length} of ${week.filter((d) => d <= j.today).length} days so far`}
+        className="mt-2 grid grid-cols-7 gap-1"
+      >
+        {week.map((d, i) => (
+          <li
+            key={d}
+            aria-hidden
+            title={d}
+            className="flex flex-col items-center gap-0.5"
           >
-            {WEEKDAYS.map((w, i) => (
-              <span
-                key={i}
-                aria-hidden
-                className="text-center font-ui text-[0.6875rem] text-ink-muted"
-              >
-                {w}
-              </span>
-            ))}
-            {days.map((d) => {
-              const future = d > j.today;
-              return (
-                <span
-                  key={d}
-                  aria-hidden
-                  title={d}
-                  className={cn(
-                    "size-6 rounded-sm border",
-                    future
-                      ? "border-dashed border-rule"
-                      : active.has(d)
-                        ? "border-ink bg-ink"
-                        : "border-rule bg-surface-raised",
-                    d === j.today &&
-                      "ring-2 ring-ink ring-offset-2 ring-offset-page",
-                  )}
-                />
-              );
-            })}
-          </div>
-        </div>
-      </div>
-    </section>
+            <span className="text-[0.625rem] text-ink-muted">
+              {WEEKDAYS[i]}
+            </span>
+            <span
+              className={cn(
+                "size-4 rounded-full border",
+                d > j.today
+                  ? "border-dashed border-rule"
+                  : active.has(d)
+                    ? "border-ink bg-ink"
+                    : "border-rule-strong",
+                d === j.today &&
+                  "ring-2 ring-ink ring-offset-1 ring-offset-surface-raised",
+              )}
+            />
+          </li>
+        ))}
+      </ol>
+      <p className="mt-2 text-xs text-ink-muted">
+        Longest: {j.streak.longest} {j.streak.longest === 1 ? "day" : "days"}
+      </p>
+    </div>
   );
 }
 
@@ -1478,6 +1500,18 @@ function Step({
 
 type Pending = Extract<ImportResult, { ok: true }>;
 
+/** Saves this browser's progress as a dated JSON file. */
+function downloadProgress() {
+  const now = Date.now();
+  const blob = new Blob([exportProgress(now)], { type: "application/json" });
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement("a");
+  a.href = url;
+  a.download = `myrtle-progress-${localDay(now)}.json`;
+  a.click();
+  URL.revokeObjectURL(url);
+}
+
 function YourData({ data }: { data: JourneyData }) {
   const input = useRef<HTMLInputElement>(null);
   const [pending, setPending] = useState<Pending | null>(null);
@@ -1487,14 +1521,7 @@ function YourData({ data }: { data: JourneyData }) {
   } | null>(null);
 
   function download() {
-    const now = Date.now();
-    const blob = new Blob([exportProgress(now)], { type: "application/json" });
-    const url = URL.createObjectURL(blob);
-    const a = document.createElement("a");
-    a.href = url;
-    a.download = `myrtle-progress-${localDay(now)}.json`;
-    a.click();
-    URL.revokeObjectURL(url);
+    downloadProgress();
     setMessage({ error: false, text: "Your progress file is downloading." });
   }
 
