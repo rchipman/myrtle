@@ -92,16 +92,21 @@ are Powers in the eras they were kingdoms.)
 9. **Israel and this power:** ally, master, threat, rescuer, with the key events
 10. **Government and power structure:** king, nobles, governors, army
 11. **Religion:** gods, temples, priests, beliefs
-12. **Culture:** art, clothing, food, entertainment, architecture, language and
-    writing
-13. **Trade and wealth**
-14. **Army and war**
-15. **Gifts to the world:** for example writing from Sumer, the alphabet from
+12. **Culture:** art, clothing, food, entertainment, architecture
+13. **Language:** what they spoke and wrote (and the script), whether it
+    survives today and who speaks it, a sample of their writing (a photo of a
+    real inscription or tablet, with a short line translated), and, where a
+    sound recording or careful reconstruction exists, how it sounded (for
+    example Aramaic still spoken in Maaloula, Syria; Coptic still sung in
+    Egyptian churches; Akkadian read aloud by scholars)
+14. **Trade and wealth**
+15. **Army and war**
+16. **Gifts to the world:** for example writing from Sumer, the alphabet from
     the Phoenicians, roads and law from Rome
-16. **The fall:** cause, and who took its place (if gone)
-17. **What survives:** famous finds and where to see them (for example the
+17. **The fall:** cause, and who took its place (if gone)
+18. **What survives:** famous finds and where to see them (for example the
     Cyrus Cylinder, British Museum)
-18. **Today:** the modern countries on its land
+19. **Today:** the modern countries on its land
 
 ## Land (region)
 
@@ -155,7 +160,12 @@ A camp adds **On the route:** the stop before and after, on the journey map.
 1. **In short**
 2. **Where and when:** homeland (map) and era span
 3. **Family line:** where Genesis 10 or the text places them, if it does
-4. **Language**
+4. **Language:** what they spoke and wrote (and the script), whether it
+   survives today and who speaks it, a sample of their writing (a photo of a
+   real inscription or tablet, with a short line translated), and, where a
+   sound recording or careful reconstruction exists, how it sounded (for
+   example Aramaic still spoken in Maaloula, Syria; Coptic still sung in
+   Egyptian churches; Akkadian read aloud by scholars)
 5. **Way of life:** herders, farmers, traders, sea raiders, city dwellers
 6. **Dress and look:** from art of the time where possible
 7. **Government:** city kings, chiefs, councils
