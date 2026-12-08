@@ -7,6 +7,8 @@ import { ArrowLeft, ScrollText } from "lucide-react";
 import { BookTestPanel } from "@/components/bible/book-test-panel";
 import { ArtSwap } from "@/components/myrtle/art-swap";
 import { BookCredits } from "@/components/myrtle/book-credits";
+import { ChapterListen } from "@/components/bible/chapter-grid";
+import { narratedChapters } from "@/lib/content/chapter-audio";
 import { BookJump } from "@/components/myrtle/book-jump";
 import { EraAtlas } from "@/components/eras/era-atlas";
 import { atlasPlaces } from "@/lib/atlas";
@@ -211,6 +213,11 @@ export default async function BookOverviewPage({
               <ScrollText aria-hidden className="size-4" />
               Read the Bible text
             </button>
+            <ChapterListen
+              osis={book.osis}
+              narrated={narratedChapters(book.osis)}
+              className={FOCUS_QUIET}
+            />
           </div>
           {catalog && (
             <BookProgressLine book={catalog} className="mt-(--space-4)" />

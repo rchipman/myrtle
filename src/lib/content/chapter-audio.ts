@@ -6,7 +6,7 @@
  * from their sites; nothing is hosted here.
  */
 import "server-only";
-import { existsSync, readFileSync } from "node:fs";
+import { existsSync, readdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 
 export type ChapterAudio = {
@@ -48,4 +48,18 @@ export function chapterAudio(
   );
   if (!existsSync(file)) return undefined;
   return JSON.parse(readFileSync(file, "utf8")) as ChapterAudio;
+}
+
+/** The book's chapters read aloud in this version, in order. */
+export function narratedChapters(
+  osis: string,
+  version: "BSB" | "KJV" = "BSB",
+): number[] {
+  const dir = join(process.cwd(), "data/audio", version.toLowerCase(), osis);
+  if (!existsSync(dir)) return [];
+  return readdirSync(dir)
+    .map((f) => /^(\d+)\.json$/.exec(f)?.[1])
+    .filter((n): n is string => !!n)
+    .map(Number)
+    .sort((a, b) => a - b);
 }

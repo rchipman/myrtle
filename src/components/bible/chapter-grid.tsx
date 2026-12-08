@@ -10,13 +10,14 @@
  */
 import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
-import { ArrowRight, Check } from "lucide-react";
+import { ArrowRight, Check, Headphones } from "lucide-react";
 import { BOOK_BY_OSIS, bookSlug } from "@/lib/bible/books";
 import { bibleHref } from "@/lib/bible/bible-href";
 import { useProgress } from "@/lib/progress/hooks";
 import { chaptersRead, chaptersOpened } from "@/lib/progress/rules";
 import { passedChapters, type ChapterQuizRef } from "@/lib/progress/chapters";
 import { cn } from "@/lib/cn";
+import { listenTo } from "@/lib/mini-reader";
 
 export function ChapterGrid({
   osis,
@@ -234,6 +235,40 @@ export function ChapterStart({
       {last ? `Continue at chapter ${last}` : "Start at chapter 1"}
       <ArrowRight aria-hidden className="size-4" />
     </Link>
+  );
+}
+
+/**
+ * Listening to a book from its page: the chapter opened last, else the first
+ * read aloud, in the mini reader while the reader stays where they are. Only
+ * chapters with a reading count; with none, no button.
+ */
+export function ChapterListen({
+  osis,
+  narrated,
+  className,
+}: {
+  osis: string;
+  /** The book's chapters that have a reading (BSB), in order. */
+  narrated: number[];
+  className?: string;
+}) {
+  const { book, last } = useChapterProgress(osis);
+  if (!book || narrated.length === 0) return null;
+  const n = narrated.includes(last) ? last : narrated[0];
+  return (
+    <button
+      type="button"
+      onClick={() => listenTo(bookSlug(book), n)}
+      className={className}
+    >
+      <Headphones aria-hidden className="size-4" />
+      Listen
+      <span className="sr-only">
+        {" "}
+        to {book.name} {n}
+      </span>
+    </button>
   );
 }
 
