@@ -2,6 +2,7 @@
  * What the Read shelf and an opened book need, built from loaded content:
  * every one of the 66 books as a spine, and a written book's two pages.
  */
+import { swapPart, type SwapFields } from "@/components/myrtle/art-swap";
 import { BOOKS } from "@/lib/bible/books";
 import { bookArt, type ArtSlot } from "@/lib/book-art";
 import { canonGenre, GENRE_LABEL, spineSize, type Genre } from "./read";
@@ -76,7 +77,14 @@ export type ShelfBook = {
   /** The book's key ideas in order, to count the cards read and find the next. */
   ideas: Array<{ id: string; title: string }>;
   /** The book's cover picture, if it has one (or its era sketch). */
-  cover?: { src: string; alt: string; focus?: [number, number] };
+  cover?: {
+    src: string;
+    alt: string;
+    focus?: [number, number];
+    /** An artwork with nudity, and the picture shown when the reader hides it. */
+    nudity?: true;
+    swap?: SwapFields;
+  };
 };
 
 export type ShelfGroup = { genre: Genre; label: string; books: ShelfBook[] };
@@ -314,8 +322,10 @@ export function threads(n = 8): { themes: Thread[]; people: Thread[] } {
   return { themes: top("theme"), people: top("person") };
 }
 
-/** A book's cover picture, for small thumbnails: src, alt and focus only. */
+/** A book's cover picture, for small thumbnails: src, alt and focus, and its nudity swap. */
 export function coverOf(slug: string): ShelfBook["cover"] {
   const img = bookArt(slug, "hero")?.image;
-  return img ? { src: img.src, alt: img.alt, focus: img.focus } : undefined;
+  return img
+    ? { src: img.src, alt: img.alt, focus: img.focus, ...swapPart(img) }
+    : undefined;
 }

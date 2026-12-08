@@ -11,8 +11,10 @@ import {
   hasAnswered,
   parsePrefs,
   setAiArt,
+  setHideNudity,
   setName,
 } from "./prefs";
+import { nudityBootScript } from "./ai-art";
 
 describe("cleanName", () => {
   it("trims, collapses spaces and treats empty as no name", () => {
@@ -48,6 +50,7 @@ describe("parsePrefs", () => {
       dismissedAt: null,
       name: null,
       aiArt: "all",
+      hideNudity: false,
     });
     expect(parsePrefs(JSON.stringify({ chosenAt: -1 })).chosenAt).toBeNull();
     expect(parsePrefs(JSON.stringify({ aiArt: false })).aiArt).toBe("off");
@@ -55,6 +58,16 @@ describe("parsePrefs", () => {
       "sketches",
     );
     expect(parsePrefs(JSON.stringify({ aiArt: "no" })).aiArt).toBe("all");
+  });
+  it("hides nudity only when hideNudity is exactly true", () => {
+    expect(DEFAULT_PREFS.hideNudity).toBe(false);
+    expect(parsePrefs(JSON.stringify({ hideNudity: true })).hideNudity).toBe(
+      true,
+    );
+    for (const v of [false, "true", 1, null, {}])
+      expect(parsePrefs(JSON.stringify({ hideNudity: v })).hideNudity).toBe(
+        false,
+      );
   });
 });
 
@@ -101,6 +114,7 @@ describe("prefs store", () => {
       dismissedAt: null,
       name: null,
       aiArt: "all",
+      hideNudity: false,
     });
     expect(JSON.parse(data.get(PREFS_KEY)!).mode).toBe("explore");
   });
@@ -111,6 +125,43 @@ describe("prefs store", () => {
     expect(getPrefs().name).toBe("Rob");
     setAiArt("all");
     expect(getPrefs().aiArt).toBe("all");
+  });
+  it("hides artworks with nudity and shows them again, keeping the rest", () => {
+    const root = { dataset: {} as Record<string, string> };
+    (globalThis as Record<string, unknown>).document = {
+      documentElement: root,
+    };
+    try {
+      setName("Rob");
+      setAiArt("off");
+      setHideNudity(true);
+      expect(getPrefs()).toMatchObject({
+        hideNudity: true,
+        aiArt: "off",
+        name: "Rob",
+      });
+      expect(JSON.parse(data.get(PREFS_KEY)!).hideNudity).toBe(true);
+      expect(root.dataset.nudity).toBe("hide");
+      setHideNudity(false);
+      expect(getPrefs().hideNudity).toBe(false);
+      expect(root.dataset.nudity).toBeUndefined();
+    } finally {
+      delete (globalThis as Record<string, unknown>).document;
+    }
+  });
+  it("sets data-nudity before first paint only when the reader hid nudity", () => {
+    const boot = (stored: string | null) => {
+      const root = { dataset: {} as Record<string, string> };
+      new Function("localStorage", "document", nudityBootScript)(
+        { getItem: () => stored },
+        { documentElement: root },
+      );
+      return root.dataset.nudity;
+    };
+    expect(boot(JSON.stringify({ hideNudity: true }))).toBe("hide");
+    expect(boot(JSON.stringify({ hideNudity: false }))).toBeUndefined();
+    expect(boot(null)).toBeUndefined();
+    expect(boot("{not json")).toBeUndefined();
   });
   it("remembers a dismissal without a choice", () => {
     dismissFirstVisit(300);

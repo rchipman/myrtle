@@ -1,4 +1,5 @@
 import Image from "next/image";
+import { ArtSwap } from "./art-swap";
 import type { ShelfBook } from "@/lib/content/shelf";
 import { cn } from "@/lib/cn";
 
@@ -18,7 +19,6 @@ export function BookCover({
   className?: string;
   alt?: string;
 }) {
-  const [x, y] = cover?.focus ?? [0.5, 0.4];
   return (
     <span
       aria-hidden={alt ? undefined : true}
@@ -29,14 +29,22 @@ export function BookCover({
       )}
     >
       {cover && (
-        <Image
-          src={cover.src}
-          alt={alt}
-          fill
-          sizes={sizes}
-          className="object-cover"
-          style={{ objectPosition: `${x * 100}% ${y * 100}%` }}
-        />
+        <ArtSwap img={cover}>
+          {(pic, paired) => {
+            const [x, y] = pic.focus ?? [0.5, 0.4];
+            return (
+              <Image
+                src={pic.src}
+                alt={alt}
+                fill
+                sizes={sizes}
+                loading={paired ? "lazy" : undefined}
+                className="object-cover"
+                style={{ objectPosition: `${x * 100}% ${y * 100}%` }}
+              />
+            );
+          }}
+        </ArtSwap>
       )}
     </span>
   );

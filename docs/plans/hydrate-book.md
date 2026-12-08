@@ -260,6 +260,20 @@ else happens with the book.
   known Commons candidate **Commons**.
 - **Placeholders**: every new entity names its stand-in medallion
   (`placeholder`) by kind, sex, era and setting.
+- **What a picture may show** (Rob, 2026-12-08):
+  - Historical, openly licensed art may show God. AI art shows God only
+    as a hand, never a face or a figure.
+  - Nudity is allowed in historical art, but tag it: visible genitals or
+    buttocks (nude infants and putti too) or a woman's bare breasts; a
+    bare male chest doesn't count. Set `nudity: true` and give a `swap`,
+    the picture shown when the reader turns on "Hide artworks with
+    nudity". Usually the swap is the same work cropped so the nudity is
+    out of frame, made with sharp and saved beside it as
+    `<name>-swap.webp`. Give it its own `alt`, a `title` ending
+    "(detail)", the original's `credit` plus ", cropped", the same
+    `sourceUrl`, a `focus` and `status`. A swap never has nudity itself.
+    The validator checks all of this, the swap's file and its licence.
+  - Still avoid gore: no bodies, wounds or executions in detail.
 
 ## 7. Sources
 

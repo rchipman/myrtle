@@ -32,8 +32,10 @@ import { applyTranslation } from "@/lib/translation";
 import {
   NAME_MAX,
   setAiArt,
+  setHideNudity,
   setName,
   useAiArt,
+  useHideNudity,
   useReaderName,
 } from "@/lib/prefs";
 import { cn } from "@/lib/cn";
@@ -119,6 +121,7 @@ export function JourneyMenuPanel({
         <Setting label="AI art">
           <AiArtToggle />
         </Setting>
+        <NuditySwitch />
         <NameSetting />
         <button
           type="button"
@@ -263,6 +266,48 @@ function NameSetting() {
         }}
         className="h-8 w-36 rounded-pill border border-rule bg-surface-raised px-3 text-base text-ink placeholder:text-ink-muted focus-visible:outline-2 focus-visible:outline-focus sm:text-xs"
       />
+    </div>
+  );
+}
+
+/**
+ * Hide artworks with nudity (prefs.ts hideNudity; also in Settings). Off by
+ * default (Rob, 2026-12-08); on, each tagged artwork shows its swap.
+ */
+function NuditySwitch() {
+  const hide = useHideNudity();
+  const label = useId();
+  const note = useId();
+  return (
+    <div className="flex min-h-11 items-center justify-between gap-3 px-2 py-1">
+      <span className="flex min-w-0 flex-col">
+        <span id={label}>Hide artworks with nudity</span>
+        <span id={note} className="text-xs text-ink-muted">
+          Shows another picture in place of paintings and statues with nudity.
+        </span>
+      </span>
+      <button
+        type="button"
+        role="switch"
+        aria-checked={hide}
+        aria-labelledby={label}
+        aria-describedby={note}
+        onClick={() => setHideNudity(!hide)}
+        className={cn(
+          "inline-flex h-8 w-14 shrink-0 items-center rounded-pill border border-rule bg-surface-raised p-0.5 transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus",
+          hide && "border-ink",
+        )}
+      >
+        <span
+          aria-hidden
+          className={cn(
+            "size-6 rounded-full transition-transform motion-reduce:transition-none",
+            hide
+              ? "translate-x-6 bg-ink"
+              : "bg-surface-sunken shadow-[0_0_0_1px_var(--rule-strong)]",
+          )}
+        />
+      </button>
     </div>
   );
 }

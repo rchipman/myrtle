@@ -1610,6 +1610,19 @@ html[data-ai-art] [data-ai-art-main] {
   display: none !important;
 }
 
+/* ---------- Hide artworks with nudity ----------
+ * Rob, 2026-12-08: historical art shows as it is by default. A picture tagged
+ * `nudity: true` renders twice in the same frame (components/myrtle/art-swap.tsx):
+ * the artwork [data-art-nude] and its swap [data-art-swap]. Exactly one shows;
+ * <html data-nudity="hide"> is set by the prefs (lib/prefs.ts) and before first
+ * paint (lib/ai-art.ts, nudityBootScript). */
+html[data-nudity="hide"] [data-art-nude] {
+  display: none !important;
+}
+html:not([data-nudity="hide"]) [data-art-swap] {
+  display: none !important;
+}
+
 /* Back from focus mode (/read/genesis#idea-…): the idea you were reading. */
 [data-here] > .idea-row,
 :target > .idea-row {

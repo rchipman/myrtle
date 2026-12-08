@@ -11,6 +11,7 @@ import {
   Search,
   type LucideIcon,
 } from "lucide-react";
+import { ArtSwap } from "@/components/myrtle/art-swap";
 import type { Metadata } from "next";
 import Link from "next/link";
 import Image from "next/image";
@@ -197,16 +198,21 @@ export default function Page() {
               >
                 <div className="relative border-b border-rule bg-surface-sunken">
                   {pic && (
-                    <Image
-                      src={pic.src}
-                      alt=""
-                      fill
-                      sizes="(min-width: 64rem) 24rem, (min-width: 40rem) 50vw, 100vw"
-                      className="object-cover opacity-35 blur-[2px]"
-                      style={{
-                        objectPosition: `${(pic.focus?.[0] ?? 0.5) * 100}% ${(pic.focus?.[1] ?? 0.4) * 100}%`,
-                      }}
-                    />
+                    <ArtSwap img={pic}>
+                      {(p, paired) => (
+                        <Image
+                          src={p.src}
+                          alt=""
+                          fill
+                          sizes="(min-width: 64rem) 24rem, (min-width: 40rem) 50vw, 100vw"
+                          loading={paired ? "lazy" : undefined}
+                          className="object-cover opacity-35 blur-[2px]"
+                          style={{
+                            objectPosition: `${(p.focus?.[0] ?? 0.5) * 100}% ${(p.focus?.[1] ?? 0.4) * 100}%`,
+                          }}
+                        />
+                      )}
+                    </ArtSwap>
                   )}
                   <CoverFan books={fanOf(era.books, written)} />
                 </div>

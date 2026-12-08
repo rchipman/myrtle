@@ -774,6 +774,15 @@
         "title": "The Capitoline Wolf, Capitoline Museums, Rome",
         "credit": "Public domain",
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:Capitoline_she-wolf_Musei_Capitolini_MC1181.jpg",
+        "nudity": true,
+        "swap": {
+          "src": "/art/world/founding-of-rome-swap.webp",
+          "alt": "Detail of the bronze she-wolf, her head turned and her jaws open",
+          "title": "The Capitoline Wolf, Capitoline Museums, Rome (detail)",
+          "credit": "Public domain, cropped",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Capitoline_she-wolf_Musei_Capitolini_MC1181.jpg",
+          "status": "draft"
+        },
         "status": "draft"
       }
     },
@@ -1556,6 +1565,16 @@
         "title": "Reginald Arthur, The Death of Cleopatra, 1892",
         "credit": "Public domain",
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Death_of_Cleopatra_arthur.jpg",
+        "nudity": true,
+        "swap": {
+          "src": "/art/world/death-of-cleopatra-swap.webp",
+          "alt": "Detail of the painting: a servant in green lies fallen beside a couch",
+          "title": "Reginald Arthur, The Death of Cleopatra, 1892 (detail)",
+          "credit": "Public domain, cropped",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Death_of_Cleopatra_arthur.jpg",
+          "focus": [0.5, 0.4],
+          "status": "draft"
+        },
         "status": "draft"
       }
     },

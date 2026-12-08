@@ -1,4 +1,5 @@
 import Image from "next/image";
+import { ArtSwap } from "./art-swap";
 import { Flower } from "@/components/myrtle/brand";
 import type { ShelfBook } from "@/lib/content/shelf";
 
@@ -20,7 +21,6 @@ export function CoverFan({
       {order.map((i, k) => {
         const b = fan[i];
         const d = k - mid;
-        const [fx, fy] = b.cover?.focus ?? [0.5, 0.4];
         return (
           <span
             key={b.key}
@@ -32,14 +32,22 @@ export function CoverFan({
           >
             <span className="relative block aspect-[4/5]">
               {b.cover && (
-                <Image
-                  src={b.cover.src}
-                  alt=""
-                  fill
-                  sizes="112px"
-                  className="object-cover"
-                  style={{ objectPosition: `${fx * 100}% ${fy * 100}%` }}
-                />
+                <ArtSwap img={b.cover}>
+                  {(pic, paired) => {
+                    const [fx, fy] = pic.focus ?? [0.5, 0.4];
+                    return (
+                      <Image
+                        src={pic.src}
+                        alt=""
+                        fill
+                        sizes="112px"
+                        loading={paired ? "lazy" : undefined}
+                        className="object-cover"
+                        style={{ objectPosition: `${fx * 100}% ${fy * 100}%` }}
+                      />
+                    );
+                  }}
+                </ArtSwap>
               )}
               <span className="absolute inset-x-2 bottom-2.5 rounded-sm border border-rule-strong bg-surface-raised/92 px-1 pt-1.5 pb-1.5 text-center shadow-[0_0.25rem_0.75rem_rgb(0_0_0/0.25)] outline outline-offset-2 outline-surface-raised/80">
                 <span className="flex items-center justify-center gap-1">

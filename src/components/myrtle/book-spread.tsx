@@ -11,6 +11,7 @@ import { IdeaDeck, type DeckIdea } from "@/components/progress/idea-deck";
 import type { CatalogBook } from "@/lib/progress/rules";
 import { DatedText } from "./date-chip";
 import { BookArt } from "./book-art";
+import { ArtSwap } from "./art-swap";
 import { CertaintyBadge } from "./certainty-badge";
 import { Portrait } from "./portrait";
 import { Flower } from "./brand";
@@ -24,22 +25,29 @@ import type { Flow, FlowBlock } from "./book-flow";
  */
 export function BookCover({ book }: { book: OpenBook }) {
   const img = book.hero?.image;
-  const [fx, fy] = img?.focus ?? [0.5, 0.5];
   return (
     <article
       aria-labelledby="book-title"
       className={cn("book-cover", !img && "art-placeholder")}
     >
       {img && (
-        <Image
-          src={img.src}
-          alt={img.alt}
-          fill
-          preload
-          sizes="(min-width: 72rem) 72rem, 100vw"
-          style={{ objectPosition: `${fx * 100}% ${fy * 100}%` }}
-          className="object-cover"
-        />
+        <ArtSwap img={img}>
+          {(pic, paired) => {
+            const [fx, fy] = pic.focus ?? [0.5, 0.5];
+            return (
+              <Image
+                src={pic.src}
+                alt={pic.alt}
+                fill
+                preload={!paired}
+                loading={paired ? "lazy" : undefined}
+                sizes="(min-width: 72rem) 72rem, 100vw"
+                style={{ objectPosition: `${fx * 100}% ${fy * 100}%` }}
+                className="object-cover"
+              />
+            );
+          }}
+        </ArtSwap>
       )}
       <div className="book-cover-plate">
         {/* Myrtle's mark on every cover: the flower between gilt rules. */}
@@ -64,7 +72,11 @@ export function BookCover({ book }: { book: OpenBook }) {
           {book.bigIdea}
         </p>
       </div>
-      {img && <p className="book-cover-credit">{img.title}</p>}
+      {img && (
+        <p className="book-cover-credit">
+          <ArtSwap img={img}>{(pic) => pic.title}</ArtSwap>
+        </p>
+      )}
     </article>
   );
 }
@@ -79,7 +91,18 @@ export function BookBackdrop({ book }: { book: OpenBook }) {
   if (!img) return null;
   return (
     <div aria-hidden className="book-backdrop">
-      <Image src={img.src} alt="" fill sizes="96px" className="object-cover" />
+      <ArtSwap img={img}>
+        {(pic, paired) => (
+          <Image
+            src={pic.src}
+            alt=""
+            fill
+            sizes="96px"
+            loading={paired ? "lazy" : undefined}
+            className="object-cover"
+          />
+        )}
+      </ArtSwap>
     </div>
   );
 }
@@ -121,13 +144,19 @@ function Credits({ book }: { book: OpenBook }) {
       <ul className="flex flex-wrap gap-x-(--space-3) gap-y-1">
         {creditsOf(book).map((img) => (
           <li key={img.src}>
-            {img.title} ·{" "}
-            <a
-              href={img.sourceUrl}
-              className="underline decoration-rule-strong underline-offset-2 hover:text-ink"
-            >
-              {img.credit}
-            </a>
+            <ArtSwap img={img}>
+              {(pic) => (
+                <>
+                  {pic.title} ·{" "}
+                  <a
+                    href={pic.sourceUrl}
+                    className="underline decoration-rule-strong underline-offset-2 hover:text-ink"
+                  >
+                    {pic.credit}
+                  </a>
+                </>
+              )}
+            </ArtSwap>
           </li>
         ))}
       </ul>

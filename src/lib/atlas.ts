@@ -5,6 +5,7 @@
  * only; the page hands it to the map.
  */
 import "server-only";
+import { swapPart } from "@/components/myrtle/art-swap";
 import { getPortrait } from "@/lib/art";
 import { isVisible } from "@/lib/content/load";
 import type { Place } from "@/lib/content/schema";
@@ -136,6 +137,7 @@ export function atlasWorldEvents(): AtlasWorldEvent[] {
           credit: e.image.credit,
           sourceUrl: e.image.sourceUrl,
           focus: e.image.focus,
+          ...swapPart(e.image),
         },
       }),
       region: e.region,

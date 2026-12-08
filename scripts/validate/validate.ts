@@ -7,6 +7,8 @@
  *     quotation-mark style are normalised)
  *   - ids are unique; tags, sources, portraits, books and arcs resolve
  *   - idea-card tiles point at real ideas and at images that exist in public/
+ *   - every picture names an open licence, and an artwork with nudity has a
+ *     swap that exists, is openly licensed and has no nudity itself
  *   - original prose passes the style lint (docs/STYLE_GUIDE.md)
  *
  * Usage: npm run validate [-- --strict]   (--strict turns warnings into failures)
@@ -29,6 +31,7 @@ import {
   type Claim,
   type Quote,
   type WorkQuote,
+  type BookArtImage,
   type Status,
   type Tags,
 } from "../../src/lib/content/schema";
@@ -38,6 +41,7 @@ import { emphasisBalanced, emphasisPhrases } from "../../src/lib/emphasis";
 import { sessionStatus } from "../../src/lib/progress/path";
 import { ERAS } from "../../src/lib/story";
 import { checkCues } from "./cues";
+import { checkPicture } from "./pictures";
 import { checkSpeech } from "./speech";
 
 export function validate(
@@ -58,6 +62,11 @@ export function validate(
     issues.push({ file, path, message, level: "error" });
   const warn = (file: string, path: string, message: string) =>
     issues.push({ file, path, message, level: "warning" });
+  /** Licence and nudity-swap checks for one picture record. */
+  const picture = (file: string, at: string, img: BookArtImage) => {
+    for (const x of checkPicture(img, at, fileExists))
+      err(file, x.path, x.message);
+  };
 
   // ---- ids are unique within their namespace
   const seen = new Map<string, string>();
@@ -298,6 +307,7 @@ export function validate(
       const at = `${a.book}.${slot}.image`;
       if (!fileExists(img.src))
         err(a.file, `${at}.src`, `image "${img.src}" not found under public/`);
+      picture(a.file, at, img);
       const prev = bookSrcs.get(img.src);
       if (prev)
         err(
@@ -340,6 +350,7 @@ export function validate(
         `${at}.src`,
         `image "${a.image.src}" not found under public/`,
       );
+    picture(a.file, `${at}.image`, a.image);
     const prev = bookSrcs.get(a.image.src);
     if (prev)
       err(
@@ -366,6 +377,7 @@ export function validate(
       const at = `${a.idea}.${n}.image`;
       if (!fileExists(img.src))
         err(a.file, `${at}.src`, `image "${img.src}" not found under public/`);
+      picture(a.file, at, img);
       const prev = ideaSrcs.get(img.src);
       if (prev)
         err(
@@ -566,6 +578,7 @@ export function validate(
         "image.src",
         `image "${f.image.src}" not found under public/`,
       );
+    picture(f.file, "image", f.image);
     if (!siteTarget(f.from, content))
       err(f.file, "from", `"${f.from}" is not a page in Myrtle`);
   }
@@ -604,6 +617,15 @@ export function validate(
         );
       claim(file, `${at}.claim`, e.claim);
       prose(file, `${at}.claim.text`, [e.claim.text]);
+      if (e.image) {
+        if (!fileExists(e.image.src))
+          err(
+            file,
+            `${at}.image.src`,
+            `image "${e.image.src}" not found under public/`,
+          );
+        picture(file, `${at}.image`, e.image);
+      }
     });
   }
 
@@ -812,6 +834,7 @@ export function validate(
             `${at}.picture.src`,
             `image "${s.picture.src}" not found under public/`,
           );
+        picture(p.file, `${at}.picture`, s.picture);
         if (published && s.picture.status === "draft")
           err(
             p.file,

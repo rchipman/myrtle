@@ -4,6 +4,7 @@ import { ArrowLeft, ArrowRight, ChevronRight } from "lucide-react";
 import { useEffect, useRef, useState, type ReactNode } from "react";
 import { FocusCard } from "@/components/myrtle/focus-card";
 import { cn } from "@/lib/cn";
+import type { Backdrop } from "@/components/myrtle/art-swap";
 import { FLOW_CHANGE, readFlow, sendFlow, type FlowSnapshot } from "@/lib/flow";
 
 export type SessionStep = {
@@ -27,7 +28,7 @@ export type SessionStep = {
   content: ReactNode;
   /** A picture to show faint behind the card on a wider screen; a step
    * without one keeps the picture before it. */
-  backdrop?: string;
+  backdrop?: Backdrop;
   /** The step asks questions: its segment of the bar ends in a diamond. */
   quiz?: boolean;
 };

@@ -5,6 +5,7 @@ import type { ArtSlot } from "@/lib/book-art";
 import type { CardImage } from "@/lib/idea-cards";
 import { cn } from "@/lib/cn";
 import { ReadingSurface } from "./reading-surface";
+import { ArtSwap } from "./art-swap";
 
 /**
  * One page of an idea card: the words first, at the top; the picture below
@@ -72,7 +73,6 @@ export function PagePicture({
   );
   const img = slot?.image;
   if (img) {
-    const [fx, fy] = img.focus ?? [0.5, 0.5];
     return (
       <figure
         className={cn(
@@ -82,28 +82,42 @@ export function PagePicture({
         )}
       >
         <div className={cn(frame, "bg-surface-sunken")}>
-          <Image
-            src={img.src}
-            alt={img.alt}
-            fill
-            sizes={
-              wide
-                ? "(min-width: 48rem) 50rem, 100vw"
-                : "(min-width: 48rem) 20rem, 100vw"
-            }
-            preload={preload}
-            style={{ objectPosition: `${fx * 100}% ${fy * 100}%` }}
-            className="object-cover"
-          />
+          <ArtSwap img={img}>
+            {(pic, paired) => {
+              const [fx, fy] = pic.focus ?? [0.5, 0.5];
+              return (
+                <Image
+                  src={pic.src}
+                  alt={pic.alt}
+                  fill
+                  sizes={
+                    wide
+                      ? "(min-width: 48rem) 50rem, 100vw"
+                      : "(min-width: 48rem) 20rem, 100vw"
+                  }
+                  preload={preload && !paired}
+                  loading={paired ? "lazy" : undefined}
+                  style={{ objectPosition: `${fx * 100}% ${fy * 100}%` }}
+                  className="object-cover"
+                />
+              );
+            }}
+          </ArtSwap>
         </div>
         <figcaption className="mt-1.5 type-ui-caption text-pretty text-ink-muted">
-          {img.title} ·{" "}
-          <a
-            href={img.sourceUrl}
-            className="underline decoration-rule-strong underline-offset-2 hover:text-ink"
-          >
-            {img.credit}
-          </a>
+          <ArtSwap img={img}>
+            {(pic) => (
+              <>
+                {pic.title} ·{" "}
+                <a
+                  href={pic.sourceUrl}
+                  className="underline decoration-rule-strong underline-offset-2 hover:text-ink"
+                >
+                  {pic.credit}
+                </a>
+              </>
+            )}
+          </ArtSwap>
         </figcaption>
       </figure>
     );

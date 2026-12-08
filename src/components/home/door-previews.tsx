@@ -1,4 +1,5 @@
 import Image from "next/image";
+import { ArtSwap } from "@/components/myrtle/art-swap";
 import { bookArt } from "@/lib/book-art";
 import type { BookArtSlotKey } from "@/lib/content/schema";
 import { getScene, sceneSrc } from "@/lib/scenes";
@@ -53,19 +54,24 @@ export function ScenePreview({
             aria-hidden
             className="relative h-32 overflow-hidden rounded-sm border border-rule bg-surface-sunken"
           >
-            <Image
-              src={plain.src}
-              alt=""
-              fill
-              sizes="(min-width: 64rem) 16rem, (min-width: 40rem) 50vw, 100vw"
-              style={{
-                objectPosition: `${(plain.focus?.[0] ?? 0.5) * 100}% ${(plain.focus?.[1] ?? 0.5) * 100}%`,
-              }}
-              className="object-cover"
-            />
+            <ArtSwap img={plain}>
+              {(pic, paired) => (
+                <Image
+                  src={pic.src}
+                  alt=""
+                  fill
+                  sizes="(min-width: 64rem) 16rem, (min-width: 40rem) 50vw, 100vw"
+                  loading={paired ? "lazy" : undefined}
+                  style={{
+                    objectPosition: `${(pic.focus?.[0] ?? 0.5) * 100}% ${(pic.focus?.[1] ?? 0.5) * 100}%`,
+                  }}
+                  className="object-cover"
+                />
+              )}
+            </ArtSwap>
           </div>
           <span className="mt-(--space-1) block type-ui-caption text-ink-muted">
-            {plain.title}
+            <ArtSwap img={plain}>{(pic) => pic.title}</ArtSwap>
           </span>
         </div>
       )}

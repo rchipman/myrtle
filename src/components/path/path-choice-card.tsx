@@ -1,4 +1,5 @@
 import Image from "next/image";
+import { ArtSwap } from "@/components/myrtle/art-swap";
 import Link from "next/link";
 import { ImageIcon } from "lucide-react";
 import { SceneVignette } from "@/components/myrtle/scene";
@@ -47,19 +48,24 @@ export function PathChoiceCard({
       {plain && (
         <figure data-ai-art-alt={scene ? "" : undefined}>
           <div className="relative aspect-[1376/768] overflow-hidden bg-surface-sunken">
-            <Image
-              src={plain.src}
-              alt={plain.alt}
-              fill
-              sizes={sizes}
-              className="object-cover"
-              style={{
-                objectPosition: `${(plain.focus?.[0] ?? 0.5) * 100}% ${(plain.focus?.[1] ?? 0.5) * 100}%`,
-              }}
-            />
+            <ArtSwap img={plain}>
+              {(pic, paired) => (
+                <Image
+                  src={pic.src}
+                  alt={pic.alt}
+                  fill
+                  sizes={sizes}
+                  loading={paired ? "lazy" : undefined}
+                  className="object-cover"
+                  style={{
+                    objectPosition: `${(pic.focus?.[0] ?? 0.5) * 100}% ${(pic.focus?.[1] ?? 0.5) * 100}%`,
+                  }}
+                />
+              )}
+            </ArtSwap>
           </div>
           <figcaption className="mt-(--space-1) type-ui-caption text-ink-muted">
-            {plain.title}
+            <ArtSwap img={plain}>{(pic) => pic.title}</ArtSwap>
           </figcaption>
         </figure>
       )}

@@ -1,4 +1,5 @@
 import Image from "next/image";
+import { ArtSwap } from "@/components/myrtle/art-swap";
 import { ButtonLink } from "@/components/myrtle/button";
 import { bookArt } from "@/lib/book-art";
 import { OpeningScenes } from "@/components/myrtle/opening-scenes";
@@ -49,16 +50,27 @@ export function Hero({ as: Heading = "h1" }: { as?: "h1" | "h2" }) {
         </div>
         {plain && (
           <figure data-ai-art-alt>
-            <Image
-              src={plain.src}
-              alt={plain.alt}
-              width={1800}
-              height={1279}
-              sizes="(min-width: 64rem) 46rem, 100vw"
-              className="block w-full rounded-sm"
-            />
+            <ArtSwap img={plain}>
+              {(pic, paired) => (
+                <Image
+                  src={pic.src}
+                  alt={pic.alt}
+                  width={1800}
+                  height={1279}
+                  sizes="(min-width: 64rem) 46rem, 100vw"
+                  loading={paired ? "lazy" : undefined}
+                  className="block w-full rounded-sm"
+                />
+              )}
+            </ArtSwap>
             <figcaption className="mt-1 text-center font-ui text-xs text-ink-muted">
-              {plain.title} · {plain.credit}
+              <ArtSwap img={plain}>
+                {(pic) => (
+                  <>
+                    {pic.title} · {pic.credit}
+                  </>
+                )}
+              </ArtSwap>
             </figcaption>
           </figure>
         )}

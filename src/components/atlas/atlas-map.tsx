@@ -18,6 +18,7 @@
  * it (Prev, Next, the arrow keys, or Play; `&stop=3`) flies from stop to
  * stop, the legs ahead faint until they are walked.
  */
+import { ArtSwap } from "@/components/myrtle/art-swap";
 import "maplibre-gl/dist/maplibre-gl.css";
 import type { GeoJSONSource, Map as MlMap, Marker } from "maplibre-gl";
 import { Globe2, List, X } from "lucide-react";
@@ -1624,14 +1625,19 @@ function EventPin({
         >
           <div className="flex items-center gap-2.5">
             {event.image ? (
-              // eslint-disable-next-line @next/next/no-img-element -- a small, fixed thumbnail
-              <img
-                src={event.image.src}
-                alt=""
-                width={44}
-                height={44}
-                className="size-11 shrink-0 rounded-md border border-rule object-cover"
-              />
+              <ArtSwap img={event.image}>
+                {(pic, paired) => (
+                  // eslint-disable-next-line @next/next/no-img-element -- a small, fixed thumbnail
+                  <img
+                    src={pic.src}
+                    alt=""
+                    width={44}
+                    height={44}
+                    loading={paired ? "lazy" : undefined}
+                    className="size-11 shrink-0 rounded-md border border-rule object-cover"
+                  />
+                )}
+              </ArtSwap>
             ) : (
               <span className="grid size-11 shrink-0 place-items-center rounded-md border border-rule bg-gilt/15 text-ink-muted">
                 <Globe2 className="size-5" strokeWidth={1.75} />
@@ -1657,7 +1663,11 @@ function EventPin({
           )}
           <p className="mt-2 type-ui-caption text-ink-muted">
             Elsewhere in the world
-            {event.image && <> · Picture: {event.image.credit}</>}
+            {event.image && (
+              <ArtSwap img={event.image}>
+                {(pic) => <> · Picture: {pic.credit}</>}
+              </ArtSwap>
+            )}
           </p>
         </div>
       )}

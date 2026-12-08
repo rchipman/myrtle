@@ -4,6 +4,7 @@
  * people, places, objects and ideas it is about, each weighted by how much
  * the stop leans on it (see `cloudFor`).
  */
+import { swapPart, type SwapFields } from "@/components/myrtle/art-swap";
 import "server-only";
 import { getPortrait, portraitSrc } from "@/lib/art";
 import { stopCards } from "@/lib/progress/stops";
@@ -42,6 +43,9 @@ export type PathStop = {
     kind: "portrait" | "tile" | "scene";
     /** Where a round crop should centre (x, y as fractions). */
     focus?: [number, number];
+    /** An artwork with nudity, and the picture shown when the reader hides it. */
+    nudity?: true;
+    swap?: SwapFields;
   };
   cards: string[];
   ideas: string[];
@@ -132,6 +136,7 @@ export function pathStops(pathId?: string): PathStop[] {
             alt: s.picture.alt,
             kind: "scene" as const,
             ...(s.picture.focus && { focus: s.picture.focus }),
+            ...swapPart(s.picture),
           }
         : face
           ? { src: face.src, alt: face.alt, kind: face.kind }

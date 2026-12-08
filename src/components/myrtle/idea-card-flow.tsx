@@ -12,6 +12,7 @@ import { markSeen, recordQuizAnswer } from "@/lib/progress/store";
 import { FOCUS_PRIMARY, FOCUS_QUIET } from "@/lib/ui";
 import { useChoiceKeys } from "@/lib/choice-keys";
 import { FocusCard } from "./focus-card";
+import type { Backdrop } from "./art-swap";
 import { GrowingSprig } from "./growing-sprig";
 import { QuizChoice, type ChoiceState } from "./quiz-choice";
 
@@ -66,7 +67,7 @@ export function IdeaCardFlow({
    * The painting or photo behind each page (opening first), shown faintly
    * across the screen behind the card on a wider screen.
    */
-  backdrops?: (string | undefined)[];
+  backdrops?: (Backdrop | undefined)[];
 }) {
   const leaveTo = useCameFrom(leave);
   const questions = quiz?.questions ?? [];

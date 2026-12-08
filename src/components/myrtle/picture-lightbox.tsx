@@ -5,12 +5,17 @@
  * small round button over the picture's corner opens a native modal
  * <dialog>: the whole picture, uncropped, with its label under it. Escape,
  * the close button or a click anywhere but the credit link closes it.
+ *
+ * A picture with a nudity swap opens whichever one is showing: the swap when
+ * the reader hides artworks with nudity (components/myrtle/art-swap.tsx).
  */
 import { useRef } from "react";
 import Image from "next/image";
 import { Maximize2, X } from "lucide-react";
 import { cn } from "@/lib/cn";
 import { sourceName } from "@/lib/source-name";
+import { useHideNudity } from "@/lib/prefs";
+import { shownPicture, type SwapFields } from "@/components/myrtle/art-swap";
 
 export type LightboxPicture = {
   src: string;
@@ -18,10 +23,14 @@ export type LightboxPicture = {
   title?: string;
   credit?: string;
   sourceUrl?: string;
+  focus?: readonly [number, number];
+  nudity?: true;
+  /** Shown instead when the reader hides artworks with nudity. */
+  swap?: SwapFields;
 };
 
 export function PictureLightbox({
-  img,
+  img: picture,
   className,
   tabIndex,
 }: {
@@ -31,6 +40,7 @@ export function PictureLightbox({
   tabIndex?: number;
 }) {
   const box = useRef<HTMLDialogElement>(null);
+  const img = shownPicture(picture, useHideNudity());
   const name = img.title ?? "the picture";
   return (
     <>

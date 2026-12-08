@@ -16,6 +16,8 @@ import type { BookArtImage } from "@/lib/content/schema";
 import { cn } from "@/lib/cn";
 import { sourceName } from "@/components/myrtle/outside-picture";
 import { PictureLightbox } from "@/components/myrtle/picture-lightbox";
+import { shownPicture } from "@/components/myrtle/art-swap";
+import { useHideNudity } from "@/lib/prefs";
 import { useReaderPanel } from "./reader-shell";
 import {
   addBookLayers,
@@ -80,6 +82,9 @@ export function ChapterMap({
   const idea = panel?.idea ?? null;
   const [last, setLast] = useState<BookArtImage | null>(null);
   if (picture && picture !== last) setLast(picture);
+  // the swap, when the reader hides artworks with nudity (art-swap.tsx)
+  const hideNudity = useHideNudity();
+  const shown = last && shownPicture(last, hideNudity);
   const [data, setData] = useState<AtlasBook | null>(null);
   const [failed, setFailed] = useState(false);
   const box = useRef<HTMLDivElement>(null);
@@ -229,7 +234,7 @@ export function ChapterMap({
               : "This chapter names no place we can pin. The faint dots are the places named before it."}
           </p>
         )}
-        {last && (
+        {shown && (
           <figure
             aria-hidden={!picture}
             className={cn(
@@ -238,29 +243,29 @@ export function ChapterMap({
             )}
           >
             <Image
-              key={last.src}
-              src={last.src}
-              alt={last.alt}
+              key={shown.src}
+              src={shown.src}
+              alt={shown.alt}
               fill
               sizes="(min-width: 80rem) 24rem, 22rem"
               style={{
-                objectPosition: `${(last.focus?.[0] ?? 0.5) * 100}% ${(last.focus?.[1] ?? 0.5) * 100}%`,
+                objectPosition: `${(shown.focus?.[0] ?? 0.5) * 100}% ${(shown.focus?.[1] ?? 0.5) * 100}%`,
               }}
               className="follow-in object-cover"
             />
-            <PictureLightbox img={last} tabIndex={picture ? undefined : -1} />
+            <PictureLightbox img={shown} tabIndex={picture ? undefined : -1} />
             <figcaption className="absolute inset-x-0 bottom-0 bg-linear-to-t from-black/75 to-transparent px-3 pt-6 pb-2 type-ui-caption text-white/90">
-              <span className="line-clamp-2">{last.title}.</span>
+              <span className="line-clamp-2">{shown.title}.</span>
               <span className="text-white/75">
-                {last.credit}, via{" "}
+                {shown.credit}, via{" "}
                 <a
-                  href={last.sourceUrl}
+                  href={shown.sourceUrl}
                   target="_blank"
                   rel="noopener noreferrer"
                   tabIndex={picture ? undefined : -1}
                   className="underline decoration-white/50 underline-offset-2 hover:decoration-white"
                 >
-                  {sourceName(last.sourceUrl)}
+                  {sourceName(shown.sourceUrl)}
                 </a>
               </span>
             </figcaption>

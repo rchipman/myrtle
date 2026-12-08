@@ -24,6 +24,7 @@ import {
 } from "@/lib/content/site-content";
 import { stripEmphasis } from "@/lib/emphasis";
 import { ideaPageArt } from "@/lib/idea-art";
+import { backdropOf } from "@/components/myrtle/art-swap";
 import { quoteSlot } from "@/lib/idea-cards";
 
 /** With Cache Components a dynamic route needs at least one param; a placeholder 404s. */
@@ -181,9 +182,8 @@ export default async function Page({
           title: `Back to ${book.title}`,
         }}
         readMore={`/read/${book.id}/${idea.id}`}
-        backdrops={Array.from(
-          { length: pages.length + 1 },
-          (_, n) => slots[n]?.image?.src,
+        backdrops={Array.from({ length: pages.length + 1 }, (_, n) =>
+          backdropOf(slots[n]?.image),
         )}
       />
     </>

@@ -14,6 +14,7 @@
  * moment lights its places on the map and shows its recap; choosing it
  * frames them and opens it in the side panel.
  */
+import { ArtSwap } from "@/components/myrtle/art-swap";
 import Image from "next/image";
 import { Route } from "lucide-react";
 import { useEffect, useRef, useState } from "react";
@@ -86,19 +87,24 @@ function EraArt({ era, on }: { era: EraId | null; on: boolean }) {
         />
       ) : null}
       {src && plain && (
-        <Image
-          src={plain.src}
-          alt=""
-          width={36}
-          height={36}
-          sizes="40px"
-          data-on={on || undefined}
-          data-ai-art-alt
-          style={{
-            objectPosition: `${(plain.focus?.[0] ?? 0.5) * 100}% ${(plain.focus?.[1] ?? 0.5) * 100}%`,
-          }}
-          className="atlas-era-art absolute inset-[2px] block size-[calc(100%-4px)] rounded-full object-cover"
-        />
+        <ArtSwap img={plain}>
+          {(pic, paired) => (
+            <Image
+              src={pic.src}
+              alt=""
+              width={36}
+              height={36}
+              sizes="40px"
+              loading={paired ? "lazy" : undefined}
+              data-on={on || undefined}
+              data-ai-art-alt
+              style={{
+                objectPosition: `${(pic.focus?.[0] ?? 0.5) * 100}% ${(pic.focus?.[1] ?? 0.5) * 100}%`,
+              }}
+              className="atlas-era-art absolute inset-[2px] block size-[calc(100%-4px)] rounded-full object-cover"
+            />
+          )}
+        </ArtSwap>
       )}
       {!src && (
         // "All": the whole story, a plain ring

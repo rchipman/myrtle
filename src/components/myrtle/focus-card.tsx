@@ -4,6 +4,8 @@ import Link from "next/link";
 import { X } from "lucide-react";
 import { useEffect, useRef, useState, type ReactNode, type Ref } from "react";
 import { cn } from "@/lib/cn";
+import type { Backdrop } from "./art-swap";
+import { useHideNudity } from "@/lib/prefs";
 import { FocusJourneyBadge } from "@/components/shell/journey-badge";
 
 export type FocusProgress = {
@@ -41,7 +43,7 @@ export function FocusCard({
   status,
   leave,
   progress,
-  backdrop,
+  backdrop: picture,
   onForward,
   onBack,
   scroller,
@@ -57,7 +59,8 @@ export function FocusCard({
   status: ReactNode;
   leave: { href: string; label: string };
   progress: FocusProgress;
-  backdrop?: string;
+  /** The picture faint behind the card: the swap shows when the reader hides nudity. */
+  backdrop?: Backdrop;
   onForward: (() => void) | null;
   onBack: (() => void) | null;
   scroller?: Ref<HTMLDivElement>;
@@ -65,6 +68,11 @@ export function FocusCard({
   className?: string;
   children: ReactNode;
 }) {
+  const hideNudity = useHideNudity();
+  const backdrop =
+    typeof picture === "string"
+      ? picture
+      : picture && (hideNudity ? picture.swap : picture.src);
   // The last two pictures, so the new one fades in over the old.
   const [layers, setLayers] = useState<string[]>(backdrop ? [backdrop] : []);
   if (backdrop && layers.at(-1) !== backdrop)

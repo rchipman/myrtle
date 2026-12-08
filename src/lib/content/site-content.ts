@@ -4,6 +4,7 @@
  * SHOW_DRAFTS is on).
  */
 import "server-only";
+import { swapPart } from "@/components/myrtle/art-swap";
 import { cache } from "react";
 import { getPortrait } from "@/lib/art";
 import { ideaCardArt } from "@/lib/card-art";
@@ -197,6 +198,7 @@ export function factView(f: DidYouKnow): DidYouKnowView {
       credit: f.image.credit,
       sourceUrl: f.image.sourceUrl,
       focus: f.image.focus,
+      ...swapPart(f.image),
     },
     // The validator makes sure the page exists.
     from: siteTarget(f.from, getContent()) ?? { href: f.from, label: f.title },

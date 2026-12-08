@@ -11,6 +11,7 @@ import type { Issue } from "../../src/lib/content/load";
 import { lintProse } from "../../src/lib/content/style";
 import { cueVerses, type CueFile } from "../../src/lib/cues";
 import { BookArtImage } from "../../src/lib/content/schema";
+import { checkPicture } from "./pictures";
 
 const json = <T>(file: string) => JSON.parse(readFileSync(file, "utf8")) as T;
 
@@ -110,6 +111,15 @@ export function checkCues(root = process.cwd()): Issue[] {
           );
         if (!existsSync(join(root, "public", p.image.src)))
           bad(`no file at public${p.image.src}`);
+        for (const x of checkPicture(parsed.data, "image", (src) =>
+          existsSync(join(root, "public", src)),
+        ))
+          issues.push({
+            file,
+            path: `${path}.${x.path}`,
+            message: x.message,
+            level: "error",
+          });
       });
       if (cueFile.scenes?.length && next !== last + 1)
         issues.push({

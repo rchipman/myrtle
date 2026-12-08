@@ -1,4 +1,5 @@
 import type { EntityView } from "@/components/myrtle/entity-chip";
+import type { SwapFields } from "@/components/myrtle/art-swap";
 import type { LocationConfidence } from "@/lib/content/schema";
 import type { EraId } from "@/lib/story";
 
@@ -67,6 +68,9 @@ export type AtlasWorldEvent = {
     sourceUrl: string;
     /** Where crops should centre (x, y as fractions). */
     focus?: [number, number];
+    /** An artwork with nudity, and the picture shown when the reader hides it. */
+    nudity?: true;
+    swap?: SwapFields;
   };
   region: string;
   /** The powers it names, by Cliopatria name (their cards: AtlasPower). */

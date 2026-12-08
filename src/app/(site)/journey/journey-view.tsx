@@ -1,4 +1,5 @@
 "use client";
+import { ArtSwap, type SwapFields } from "@/components/myrtle/art-swap";
 import Image from "next/image";
 import Link from "next/link";
 import {
@@ -456,7 +457,14 @@ function Hub({
 }
 
 /** A book's painting, for the hub's Books fan. */
-export type BookCoverArt = { src: string; focus?: [number, number] };
+export type BookCoverArt = {
+  src: string;
+  alt?: string;
+  focus?: [number, number];
+  /** An artwork with nudity, and the picture shown when the reader hides it. */
+  nudity?: true;
+  swap?: SwapFields;
+};
 
 /** One card in an at-a-glance fan: earned ones in colour, the rest muted. */
 type FanItem = { key: string; got: boolean; face: ReactNode };
@@ -502,20 +510,27 @@ function bookFan(j: Journey, covers: Record<string, BookCoverArt>) {
     .slice(0, 3)
     .map<FanItem>(({ b, r }) => {
       const c = covers[b.id];
-      const [fx, fy] = c.focus ?? [0.5, 0.5];
       return {
         key: b.id,
         got: r < 2,
         face: (
           <>
-            <Image
-              src={c.src}
-              alt=""
-              fill
-              sizes="112px"
-              style={{ objectPosition: `${fx * 100}% ${fy * 100}%` }}
-              className={FAN_IMG(r < 2)}
-            />
+            <ArtSwap img={{ alt: "", ...c }}>
+              {(pic, paired) => {
+                const [fx, fy] = pic.focus ?? [0.5, 0.5];
+                return (
+                  <Image
+                    src={pic.src}
+                    alt=""
+                    fill
+                    sizes="112px"
+                    loading={paired ? "lazy" : undefined}
+                    style={{ objectPosition: `${fx * 100}% ${fy * 100}%` }}
+                    className={FAN_IMG(r < 2)}
+                  />
+                );
+              }}
+            </ArtSwap>
             {/* the book's cover plate, in miniature (Rob, 2026-12-07) */}
             <span className="absolute inset-x-2 bottom-2.5 rounded-sm border border-rule-strong bg-surface-raised/92 px-1 pt-1.5 pb-1.5 text-center shadow-[0_0.25rem_0.75rem_rgb(0_0_0/0.25)] outline outline-offset-2 outline-surface-raised/80">
               <span className="flex items-center justify-center gap-1">

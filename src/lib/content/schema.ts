@@ -1233,7 +1233,7 @@ export type Award = z.infer<typeof Award>;
  * Images are openly licensed (public-domain paintings, photos of statues and
  * manuscripts), credited where they show.
  */
-export const BookArtImage = z.object({
+const BookArtImageFields = {
   src: z
     .string()
     .regex(
@@ -1251,6 +1251,26 @@ export const BookArtImage = z.object({
     .tuple([z.number().min(0).max(1), z.number().min(0).max(1)])
     .optional(),
   status: Status,
+};
+
+/**
+ * The picture shown in place of an artwork with nudity when the reader turns
+ * on "Hide artworks with nudity". Usually the same work cropped so the nudity
+ * is out of frame. A swap never has nudity or a swap of its own: the object is
+ * loose so scripts/validate can see (and reject) those keys if they appear.
+ */
+export const ArtSwap = z.looseObject(BookArtImageFields);
+export type ArtSwap = z.infer<typeof ArtSwap>;
+
+export const BookArtImage = z.object({
+  ...BookArtImageFields,
+  /**
+   * The artwork shows nudity (visible genitals or buttocks, nude infants and
+   * putti included, or a woman's bare breasts). Needs a `swap`.
+   */
+  nudity: z.literal(true).optional(),
+  /** What shows instead when the reader hides artworks with nudity. */
+  swap: ArtSwap.optional(),
 });
 export type BookArtImage = z.infer<typeof BookArtImage>;
 

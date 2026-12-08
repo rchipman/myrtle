@@ -389,6 +389,80 @@ describe("content validator", () => {
     expect(errs).toMatch(/must cite at least one passage/);
     expect(errs).toMatch(/must match the file name/);
   });
+  describe("pictures with nudity", () => {
+    const IMAGE = {
+      src: "/art/ideas/mark/cranach-children.webp",
+      alt: "Mothers bring babies to Jesus.",
+      title: "Lucas Cranach the Elder, Christ Blessing the Children",
+      credit: "Public domain",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:X.jpg",
+      status: "draft",
+    };
+    const SWAP = {
+      ...IMAGE,
+      src: "/art/ideas/mark/cranach-children-swap.webp",
+      alt: "Children in red and green reach up to the grown-ups.",
+      title: "Lucas Cranach the Elder, Christ Blessing the Children (detail)",
+      credit: "Public domain, cropped",
+    };
+    const fact = (image: object) => ({
+      "did-you-know/kids.json": {
+        id: "kids",
+        title: "Jesus blessed the children",
+        claim: {
+          text: "Jesus blessed the children.",
+          certainty: "scripture",
+          refs: ["Mark 10:16"],
+        },
+        tags: {},
+        image,
+        from: "/bible/ruth/1",
+        status: "draft",
+      },
+    });
+    const errsFor = (image: object) => run(fact(image)).join("\n");
+
+    it("accepts an artwork with nudity and its swap, and one without either", () => {
+      expect(run(fact({ ...IMAGE, nudity: true, swap: SWAP }))).toEqual([]);
+      expect(run(fact(IMAGE))).toEqual([]);
+    });
+    it("needs a swap for nudity, and a swap only for nudity", () => {
+      expect(errsFor({ ...IMAGE, nudity: true })).toMatch(
+        /image\.swap: an artwork marked nudity: true needs a swap/,
+      );
+      expect(errsFor({ ...IMAGE, swap: SWAP })).toMatch(
+        /a swap is only for an artwork marked nudity: true/,
+      );
+    });
+    it("checks the swap's file, licence and own nudity", () => {
+      const nude = { ...IMAGE, nudity: true };
+      expect(
+        errsFor({
+          ...nude,
+          swap: { ...SWAP, src: "/art/ideas/mark/missing-swap.webp" },
+        }),
+      ).toMatch(
+        /image\.swap\.src: image "\/art\/ideas\/mark\/missing-swap.webp" not found/,
+      );
+      expect(
+        errsFor({
+          ...nude,
+          swap: { ...SWAP, credit: "Photo: Someone, CC BY-NC 4.0" },
+        }),
+      ).toMatch(/image\.swap\.credit: .* doesn't name an open licence/);
+      expect(errsFor({ ...nude, swap: { ...SWAP, nudity: true } })).toMatch(
+        /a swap can't have nudity or a swap of its own/,
+      );
+      expect(errsFor({ ...nude, swap: { ...SWAP, src: IMAGE.src } })).toMatch(
+        /the swap must be a different picture/,
+      );
+    });
+    it("checks every picture's licence", () => {
+      expect(errsFor({ ...IMAGE, credit: "Getty Images" })).toMatch(
+        /image\.credit: "Getty Images" doesn't name an open licence/,
+      );
+    });
+  });
   it("checks Then & Now entries", () => {
     const CUBIT = {
       id: "cubit",

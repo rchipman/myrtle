@@ -14,6 +14,7 @@ import {
   dismissFirstVisit,
   hasAnswered,
   setAiArt,
+  setHideNudity,
   type AiArt,
   usePrefs,
   type Familiarity,
@@ -114,6 +115,7 @@ export function FirstVisit() {
 /** The small settings row on My Journey: change either choice any time. */
 export function PrefsRow() {
   const prefs = usePrefs();
+  const nudityNote = useId();
   if (!prefs) return null;
   const group = (
     legend: string,
@@ -175,6 +177,24 @@ export function PrefsRow() {
         prefs.aiArt,
         (v) => setAiArt(v as AiArt),
       )}
+      {/* Rob, 2026-12-08: historical art shows as it is unless the reader
+          turns this on; each tagged artwork then shows its swap (art-swap.tsx). */}
+      <div className="flex flex-col gap-1">
+        <label className="inline-flex min-h-9 w-fit cursor-pointer items-center gap-1.5 rounded-pill border border-rule px-3 type-ui-caption text-ink has-checked:border-ink has-checked:bg-ink/5 has-focus-visible:outline-2 has-focus-visible:outline-offset-2 has-focus-visible:outline-focus">
+          <input
+            type="checkbox"
+            role="switch"
+            checked={prefs.hideNudity}
+            onChange={(e) => setHideNudity(e.target.checked)}
+            aria-describedby={nudityNote}
+            className="accent-ink"
+          />
+          Hide artworks with nudity
+        </label>
+        <p id={nudityNote} className="type-ui-caption text-ink-muted">
+          Shows another picture in place of paintings and statues with nudity.
+        </p>
+      </div>
     </div>
   );
 }

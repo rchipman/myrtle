@@ -3,6 +3,7 @@ import type React from "react";
 import { ImageIcon } from "lucide-react";
 import type { ArtSlot } from "@/lib/book-art";
 import { cn } from "@/lib/cn";
+import { ArtSwap } from "./art-swap";
 
 const caption = (shape: "hero" | "banner") =>
   cn(
@@ -67,19 +68,26 @@ export function BookArt({
       </figure>
     );
 
-  const [fx, fy] = img.focus ?? [0.5, 0.5];
   return (
     <figure className={className}>
       <div className={frame}>
-        <Image
-          src={img.src}
-          alt={img.alt}
-          fill
-          sizes={sizes}
-          preload={preload}
-          style={{ objectPosition: `${fx * 100}% ${fy * 100}%` }}
-          className="object-cover"
-        />
+        <ArtSwap img={img}>
+          {(pic, paired) => {
+            const [fx, fy] = pic.focus ?? [0.5, 0.5];
+            return (
+              <Image
+                src={pic.src}
+                alt={pic.alt}
+                fill
+                sizes={sizes}
+                preload={preload && !paired}
+                loading={paired ? "lazy" : undefined}
+                style={{ objectPosition: `${fx * 100}% ${fy * 100}%` }}
+                className="object-cover"
+              />
+            );
+          }}
+        </ArtSwap>
         {children && (
           <div className="absolute inset-0 grid place-items-center">
             {children}
@@ -87,7 +95,9 @@ export function BookArt({
         )}
       </div>
       {(shape === "hero" || shape === "banner") && (
-        <figcaption className={caption(shape)}>{img.title}</figcaption>
+        <figcaption className={caption(shape)}>
+          <ArtSwap img={img}>{(pic) => pic.title}</ArtSwap>
+        </figcaption>
       )}
     </figure>
   );

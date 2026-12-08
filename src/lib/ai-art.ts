@@ -11,3 +11,10 @@
 export const PREFS_KEY = "myrtle-prefs";
 
 export const aiArtBootScript = `(()=>{try{var p=JSON.parse(localStorage.getItem("${PREFS_KEY}")||"{}");var v=p&&p.aiArt===false?"off":p&&p.aiArt;if(v==="off"||v==="sketches")document.documentElement.dataset.aiArt=v;}catch(e){}})();`;
+
+/**
+ * Hide artworks with nudity (Rob, 2026-12-08; lib/prefs.ts, hideNudity): sets
+ * <html data-nudity="hide"> before first paint, so a tagged artwork never
+ * flashes before its swap (see globals.css, "Hide artworks with nudity").
+ */
+export const nudityBootScript = `(()=>{try{var p=JSON.parse(localStorage.getItem("${PREFS_KEY}")||"{}");if(p&&p.hideNudity===true)document.documentElement.dataset.nudity="hide";}catch(e){}})();`;

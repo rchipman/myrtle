@@ -1,4 +1,4 @@
-import { aiArtBootScript } from "@/lib/ai-art";
+import { aiArtBootScript, nudityBootScript } from "@/lib/ai-art";
 import { translationBootScript } from "@/lib/translation";
 import type { Metadata, Viewport } from "next";
 import { fontVariables } from "@/lib/fonts";
@@ -21,7 +21,8 @@ export const viewport: Viewport = {
 };
 
 /*
- * data-theme and the Reading Settings attributes (data-read-*, data-contrast) are set by an inline
+ * data-theme, the Reading Settings attributes (data-read-*, data-contrast) and the
+ * art settings (data-ai-art, data-nudity) are set by an inline
  * script before first paint, so there is no flash of the wrong theme. The server
  * renders data-theme="parchment"; suppressHydrationWarning covers the swap.
  */
@@ -40,7 +41,8 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
               themeBootScript +
               readingBootScript +
               translationBootScript +
-              aiArtBootScript,
+              aiArtBootScript +
+              nudityBootScript,
           }}
         />
       </head>

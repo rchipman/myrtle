@@ -55,6 +55,7 @@ import { ideaPageArt } from "@/lib/idea-art";
 import { ERAS } from "@/lib/story";
 import { CARD } from "@/lib/ui";
 import { cn } from "@/lib/cn";
+import { backdropOf } from "@/components/myrtle/art-swap";
 
 /** With Cache Components a dynamic route needs at least one param; a placeholder 404s. */
 export function generateStaticParams() {
@@ -243,8 +244,8 @@ export default async function Page({ params }: PageProps<"/path/[session]">) {
   // idea's painting (its checkpoint keeps it), the place, back to the opening
   // picture to reflect, and a glimpse of the next session's first idea.
   const ideaArt = (k: { book: string; id: string }) =>
-    ideaPageArt(k.book, k.id).find((a) => a.image)?.image?.src;
-  const opening = session.picture?.src ?? sceneArt;
+    backdropOf(ideaPageArt(k.book, k.id).find((a) => a.image)?.image);
+  const opening = backdropOf(session.picture) ?? sceneArt;
   const nextIdea = nextSession?.ideaViews[0];
   const steps: SessionStep[] = [
     {

@@ -10,6 +10,7 @@ import {
   ChevronRight,
   Lightbulb,
 } from "lucide-react";
+import { ArtSwap, type SwapFields } from "@/components/myrtle/art-swap";
 import { CertaintyBadge } from "@/components/myrtle/certainty-badge";
 import type { Certainty } from "@/lib/content/schema";
 import { bookFromSlug } from "@/lib/bible/bible-href";
@@ -36,6 +37,9 @@ export type DidYouKnowView = {
     credit: string;
     sourceUrl: string;
     focus?: [number, number];
+    /** An artwork with nudity, and the picture shown when the reader hides it. */
+    nudity?: true;
+    swap?: SwapFields;
   };
   /** The page in Myrtle the fact comes from. */
   from: { href: string; label: string };
@@ -165,33 +169,46 @@ export function DidYouKnowCard({
       </aside>
     );
 
-  const [fx, fy] = fact.image.focus ?? [0.5, 0.5];
   return (
     <aside aria-labelledby={`dyk-${fact.id}`} className={frame} {...hide}>
       {/* The same band as the path card beside it, so the two sit level. */}
       <figure className="-mx-2 -mt-2">
         <div className="relative aspect-[3/1] w-full overflow-hidden rounded-lg bg-surface-sunken">
-          <Image
-            src={fact.image.src}
-            alt={fact.image.alt}
-            fill
-            sizes="(min-width: 64rem) 36rem, 100vw"
-            style={{ objectPosition: `${fx * 100}% ${fy * 100}%` }}
-            className="object-cover"
-          />
+          <ArtSwap img={fact.image}>
+            {(pic, paired) => {
+              const [fx, fy] = pic.focus ?? [0.5, 0.5];
+              return (
+                <Image
+                  src={pic.src}
+                  alt={pic.alt}
+                  fill
+                  sizes="(min-width: 64rem) 36rem, 100vw"
+                  loading={paired ? "lazy" : undefined}
+                  style={{ objectPosition: `${fx * 100}% ${fy * 100}%` }}
+                  className="object-cover"
+                />
+              );
+            }}
+          </ArtSwap>
         </div>
         {/* One line, like the path card's: the title gives way, the credit (which the licence requires) never does. */}
         <figcaption className="mt-1 flex justify-center gap-1 font-ui text-xs text-ink-muted">
-          <a
-            href={fact.image.sourceUrl}
-            rel="noopener noreferrer"
-            target="_blank"
-            title={fact.image.title}
-            className="min-w-0 truncate underline decoration-rule underline-offset-2 hover:decoration-ink"
-          >
-            {fact.image.title}
-          </a>
-          <span className="shrink-0">· {fact.image.credit}</span>
+          <ArtSwap img={fact.image}>
+            {(pic) => (
+              <>
+                <a
+                  href={pic.sourceUrl}
+                  rel="noopener noreferrer"
+                  target="_blank"
+                  title={pic.title}
+                  className="min-w-0 truncate underline decoration-rule underline-offset-2 hover:decoration-ink"
+                >
+                  {pic.title}
+                </a>
+                <span className="shrink-0">· {pic.credit}</span>
+              </>
+            )}
+          </ArtSwap>
         </figcaption>
       </figure>
       <div className="mt-(--space-2) flex items-center justify-between gap-(--space-2)">

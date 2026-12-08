@@ -6,6 +6,7 @@
  * stops in order to step through; or a moment of an era's own timeline, its
  * recap and places. On phones either one is a sheet over the lower map.
  */
+import { ArtSwap } from "@/components/myrtle/art-swap";
 import Link from "next/link";
 import {
   ArrowLeft,
@@ -745,27 +746,38 @@ export function EventDetail({
       {e.image && (
         // the hover card's picture, larger, at the top of the card
         <figure className="mb-(--space-3)">
-          {/* eslint-disable-next-line @next/next/no-img-element -- a small local webp, already sized */}
-          <img
-            src={e.image.src}
-            alt={e.image.alt}
-            className="aspect-[3/2] w-full rounded-lg border border-rule bg-surface-sunken object-cover"
-            style={
-              e.image.focus && {
-                objectPosition: `${e.image.focus[0] * 100}% ${e.image.focus[1] * 100}%`,
-              }
-            }
-          />
+          <ArtSwap img={e.image}>
+            {(pic, paired) => (
+              // eslint-disable-next-line @next/next/no-img-element -- a small local webp, already sized
+              <img
+                src={pic.src}
+                alt={pic.alt}
+                loading={paired ? "lazy" : undefined}
+                className="aspect-[3/2] w-full rounded-lg border border-rule bg-surface-sunken object-cover"
+                style={
+                  pic.focus && {
+                    objectPosition: `${pic.focus[0] * 100}% ${pic.focus[1] * 100}%`,
+                  }
+                }
+              />
+            )}
+          </ArtSwap>
           <figcaption className="mt-1 type-ui-caption text-ink-muted">
-            {e.image.title}.{" "}
-            <a
-              href={e.image.sourceUrl}
-              rel="noopener noreferrer"
-              target="_blank"
-              className="underline decoration-rule-strong underline-offset-4 hover:decoration-ink"
-            >
-              {e.image.credit}
-            </a>
+            <ArtSwap img={e.image}>
+              {(pic) => (
+                <>
+                  {pic.title}.{" "}
+                  <a
+                    href={pic.sourceUrl}
+                    rel="noopener noreferrer"
+                    target="_blank"
+                    className="underline decoration-rule-strong underline-offset-4 hover:decoration-ink"
+                  >
+                    {pic.credit}
+                  </a>
+                </>
+              )}
+            </ArtSwap>
           </figcaption>
         </figure>
       )}

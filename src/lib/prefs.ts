@@ -41,6 +41,12 @@ export type Prefs = {
    * falling back to a kind icon, the hatched slot or a Commons twin.
    */
   aiArt: AiArt;
+  /**
+   * Hide artworks with nudity (Rob, 2026-12-08). Historical art shows as it
+   * is by default; when this is on, each picture tagged `nudity: true` is
+   * swapped for its `swap` (usually a crop of the same work). Off by default.
+   */
+  hideNudity: boolean;
 };
 
 export const AI_ART = ["all", "sketches", "off"] as const;
@@ -53,6 +59,7 @@ export const DEFAULT_PREFS: Prefs = Object.freeze({
   dismissedAt: null,
   name: null,
   aiArt: "all",
+  hideNudity: false,
 }) as Prefs;
 
 /** Longest name kept; anything longer is cut. */
@@ -102,6 +109,7 @@ export function parsePrefs(raw: string | null | undefined): Prefs {
     name: cleanName(o.name),
     // false is the old two-way "off"
     aiArt: o.aiArt === false ? "off" : (pick(AI_ART, o.aiArt) ?? "all"),
+    hideNudity: o.hideNudity === true,
   };
 }
 
@@ -183,10 +191,24 @@ function applyAiArt(v: AiArt) {
   else document.documentElement.dataset.aiArt = v;
 }
 
+/** Hides or shows artworks with nudity, at once, on every page. */
+export function setHideNudity(v: boolean) {
+  write({ ...getPrefs(), hideNudity: v });
+  applyHideNudity(v);
+}
+
+/** The root attribute the CSS keys on (see globals.css, "Hide artworks with nudity"). */
+function applyHideNudity(v: boolean) {
+  if (typeof document === "undefined") return;
+  if (v) document.documentElement.dataset.nudity = "hide";
+  else delete document.documentElement.dataset.nudity;
+}
+
 export function subscribePrefs(onChange: () => void) {
   const onStorage = (e: StorageEvent) => {
     if (e.key === null || e.key === PREFS_KEY) {
       applyAiArt(getPrefs().aiArt);
+      applyHideNudity(getPrefs().hideNudity);
       onChange();
     }
   };
@@ -206,6 +228,11 @@ export function usePrefs(): Prefs | null {
 /** Which AI-assisted art shows ("all" on the server and before hydration). */
 export function useAiArt(): AiArt {
   return usePrefs()?.aiArt ?? "all";
+}
+
+/** Whether artworks with nudity are swapped (false on the server and before hydration). */
+export function useHideNudity(): boolean {
+  return usePrefs()?.hideNudity ?? false;
 }
 
 /** The reader's name, or null if not given (and on the server). */

@@ -3,13 +3,15 @@ import type { BookArtImage } from "@/lib/content/schema";
 import { cn } from "@/lib/cn";
 import { PictureLightbox } from "@/components/myrtle/picture-lightbox";
 import { sourceName } from "@/lib/source-name";
+import { ArtSwap } from "@/components/myrtle/art-swap";
 
 export { sourceName };
 
 /**
  * An outside picture (a public-domain painting, photo or manuscript):
  * rounded, as outside media are, and cited under it with its museum label,
- * credit and source.
+ * credit and source. An artwork with nudity shows with its swap in the same
+ * frame, one at a time (components/myrtle/art-swap.tsx).
  */
 export function OutsidePicture({
   img,
@@ -25,32 +27,45 @@ export function OutsidePicture({
   preload?: boolean;
   className?: string;
 }) {
-  const [fx, fy] = img.focus ?? [0.5, 0.5];
   return (
     <figure className={className}>
       <div className={cn("relative w-full overflow-hidden rounded-md", aspect)}>
-        <Image
-          src={img.src}
-          alt={img.alt}
-          fill
-          sizes={sizes}
-          preload={preload}
-          style={{ objectPosition: `${fx * 100}% ${fy * 100}%` }}
-          className="object-cover"
-        />
+        <ArtSwap img={img}>
+          {(pic, paired) => {
+            const [fx, fy] = pic.focus ?? [0.5, 0.5];
+            return (
+              <Image
+                src={pic.src}
+                alt={pic.alt}
+                fill
+                sizes={sizes}
+                preload={preload && !paired}
+                loading={paired ? "lazy" : undefined}
+                style={{ objectPosition: `${fx * 100}% ${fy * 100}%` }}
+                className="object-cover"
+              />
+            );
+          }}
+        </ArtSwap>
         <PictureLightbox img={img} />
       </div>
       <figcaption className="pt-2 type-ui-caption text-ink-muted">
-        <span className="text-ink">{img.title}.</span> {img.credit}, via{" "}
-        <a
-          href={img.sourceUrl}
-          className="underline decoration-rule-strong underline-offset-2 hover:text-ink hover:decoration-ink"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          {sourceName(img.sourceUrl)}
-        </a>
-        .
+        <ArtSwap img={img}>
+          {(pic) => (
+            <>
+              <span className="text-ink">{pic.title}.</span> {pic.credit}, via{" "}
+              <a
+                href={pic.sourceUrl}
+                className="underline decoration-rule-strong underline-offset-2 hover:text-ink hover:decoration-ink"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                {sourceName(pic.sourceUrl)}
+              </a>
+              .
+            </>
+          )}
+        </ArtSwap>
       </figcaption>
     </figure>
   );

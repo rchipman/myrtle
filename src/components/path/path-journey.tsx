@@ -17,6 +17,7 @@
  * (lib/content/path-stops.ts). Under reduced motion everything still moves
  * between states, just without travel, float or parallax.
  */
+import { ArtSwap } from "@/components/myrtle/art-swap";
 import {
   useCallback,
   useEffect,
@@ -435,20 +436,25 @@ function StopToken({
         style={{ borderWidth: grown ? 7 : 7 * (size / small) * 0.35 }}
       >
         {stop.image.src && (
-          // eslint-disable-next-line @next/next/no-img-element -- scaled by transform; next/image would refetch per size
-          <img
-            src={stop.image.src}
-            alt=""
-            style={
-              stop.image.focus && {
-                objectPosition: `${stop.image.focus[0] * 100}% ${stop.image.focus[1] * 100}%`,
-              }
-            }
-            className={cn(
-              "size-full object-cover",
-              !state.open && "opacity-55 grayscale",
+          <ArtSwap img={stop.image}>
+            {(pic, paired) => (
+              // eslint-disable-next-line @next/next/no-img-element -- scaled by transform; next/image would refetch per size
+              <img
+                src={pic.src}
+                alt=""
+                loading={paired ? "lazy" : undefined}
+                style={
+                  pic.focus && {
+                    objectPosition: `${pic.focus[0] * 100}% ${pic.focus[1] * 100}%`,
+                  }
+                }
+                className={cn(
+                  "size-full object-cover",
+                  !state.open && "opacity-55 grayscale",
+                )}
+              />
             )}
-          />
+          </ArtSwap>
         )}
       </span>
       {state.mastered && grown && (

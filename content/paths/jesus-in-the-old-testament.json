@@ -214,6 +214,15 @@
         "credit": "CC0, National Gallery of Art",
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sir_Peter_Paul_Rubens,_The_Meeting_of_Abraham_and_Melchizedek,_c._1626,_NGA_45640.jpg",
         "focus": [0.55, 0.5],
+        "nudity": true,
+        "swap": {
+          "src": "/art/chapters/gen-14-swap.webp",
+          "alt": "Detail: Abram in armour bows to receive loaves from Melchizedek, a robed priest-king on the steps.",
+          "title": "Peter Paul Rubens, The Meeting of Abraham and Melchizedek, about 1626. National Gallery of Art, Washington (detail)",
+          "credit": "CC0, National Gallery of Art, cropped",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sir_Peter_Paul_Rubens,_The_Meeting_of_Abraham_and_Melchizedek,_c._1626,_NGA_45640.jpg",
+          "status": "draft"
+        },
         "status": "draft"
       },
       "quizzes": ["priest-and-king-quiz"],
@@ -317,6 +326,15 @@
         "credit": "Public domain",
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pieter_Lastman_-_Jonah_and_the_Whale_-_Google_Art_Project.jpg",
         "focus": [0.55, 0.5],
+        "nudity": true,
+        "swap": {
+          "src": "/art/chapters/jonah-2-swap.webp",
+          "alt": "Detail: Jonah, flung out of the great fish's mouth, throws up an arm against a pale sky.",
+          "title": "Pieter Lastman, Jonah and the Whale, 1621. Museum Kunstpalast, Düsseldorf (detail)",
+          "credit": "Public domain, cropped",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pieter_Lastman_-_Jonah_and_the_Whale_-_Google_Art_Project.jpg",
+          "status": "draft"
+        },
         "status": "draft"
       },
       "quizzes": ["three-days-in-the-fish-quiz"],
