@@ -286,10 +286,7 @@ function Hub({
           }
           className="block focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-focus"
         >
-          <CardFan
-            faces={newest.length > 0 ? newest : faces}
-            faint={newest.length === 0}
-          />
+          <CardFan earned={newest} all={faces} />
         </Link>
         <dl className="relative -mt-6 grid grid-cols-3 gap-2 px-4 pb-6 sm:px-8">
           <Stat value={j.collectedCount} label="Cards collected" />
@@ -446,25 +443,29 @@ function Stat({
  * Up to five card pictures, fanned like a hand of cards and fading into the
  * stats below. Before any card is collected, the first few show faintly.
  */
+/**
+ * Five cards fanned out: the newest collected in colour, on top and in the
+ * middle, then cards still to collect, muted (Rob, 2026-12-07), so a new
+ * reader with one card still sees a full hand of what there is to find.
+ */
 function CardFan({
-  faces,
-  faint,
+  earned,
+  all,
 }: {
-  faces: CardFaceDisplay[];
-  faint: boolean;
+  earned: CardFaceDisplay[];
+  all: CardFaceDisplay[];
 }) {
-  const shown = faces.filter((f) => f.image).slice(0, 5);
+  const got = new Set(earned.map((f) => f.idea));
+  const shown = [
+    ...earned.filter((f) => f.image),
+    ...all.filter((f) => f.image && !got.has(f.idea)),
+  ].slice(0, 5);
   // the newest in the middle, on top
   const order = [3, 1, 0, 2, 4].filter((i) => i < shown.length);
   const mid = (order.length - 1) / 2;
   return (
     <div aria-hidden className="relative h-52 overflow-hidden sm:h-60">
-      <div
-        className={cn(
-          "absolute inset-x-0 top-6 flex origin-top scale-[0.78] justify-center sm:scale-100",
-          faint && "opacity-50 grayscale",
-        )}
-      >
+      <div className="absolute inset-x-0 top-6 flex origin-top scale-[0.78] justify-center sm:scale-100">
         {order.map((i, k) => {
           const f = shown[i];
           const d = k - mid;
@@ -483,7 +484,10 @@ function CardFan({
                   alt=""
                   fill
                   sizes="160px"
-                  className="object-cover"
+                  className={cn(
+                    "object-cover",
+                    !got.has(f.idea) && "opacity-45 grayscale",
+                  )}
                 />
               </div>
             </div>
