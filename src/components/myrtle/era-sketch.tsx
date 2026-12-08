@@ -25,7 +25,41 @@ export const eraSketchSrc = (era: EraId) =>
   `/art/covers/sketch/${ERA_SKETCH[era] ?? "hill-town"}.webp`;
 
 /** Books with their own sketch (public/art/covers/sketch/books). */
-const BOOK_SKETCHES = new Set(["1-kings"]);
+const BOOK_SKETCHES = new Set([
+  "1-kings",
+  "1-samuel",
+  "2-kings",
+  "2-samuel",
+  "amos",
+  "daniel",
+  "deuteronomy",
+  "esther",
+  "exodus",
+  "ezekiel",
+  "ezra",
+  "genesis",
+  "haggai",
+  "hosea",
+  "isaiah",
+  "jeremiah",
+  "john",
+  "jonah",
+  "joshua",
+  "judges",
+  "lamentations",
+  "leviticus",
+  "luke",
+  "malachi",
+  "mark",
+  "matthew",
+  "micah",
+  "nehemiah",
+  "numbers",
+  "psalms",
+  "romans",
+  "ruth",
+  "zechariah",
+]);
 
 /**
  * The book's own sketch, for the top of its page and its ideas' pages (Rob,
