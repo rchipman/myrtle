@@ -1,0 +1,119 @@
+{
+  "id": "micah",
+  "osis": "Mic",
+  "title": "Micah",
+  "genre": "prophets",
+  "bigIdea": "A country prophet warns that Jerusalem's greed will bring it down. He also sees swords beaten into plowshares, a ruler from little Bethlehem, and a God who throws sins into the sea.",
+  "context": {
+    "author": {
+      "text": "The book names Micah of Moresheth as the prophet whose words it records. How much of the book comes from him and how much from later hands is debated.",
+      "certainty": "debated",
+      "refs": ["Mic 1:1"],
+      "sources": ["wikipedia-book-of-micah", "eb1911-micah", "je-micah-book"],
+      "positions": [
+        {
+          "label": "Mostly Micah's own words",
+          "text": "Older Jewish and Christian readers took the whole book as Micah's. In the early 1900s, S. R. Driver and G. A. Smith still kept more of it with Micah than other critics did, and Driver thought the book collects parts of Micah's speeches.",
+          "sources": ["eb1911-micah"]
+        },
+        {
+          "label": "Only chapters 1 to 3",
+          "text": "Scholars such as Stade, Wellhausen and Marti argued that only the first three chapters surely go back to Micah. The Jewish Encyclopedia of 1906 called this view generally accepted, and some, but not all, scholars still hold it.",
+          "sources": [
+            "je-micah-book",
+            "eb1911-micah",
+            "wikipedia-book-of-micah"
+          ]
+        },
+        {
+          "label": "A long growth",
+          "text": "A 2021 handbook on the Minor Prophets says the book grew over a long time, with its last stage in the Persian period or later. Whether it was mostly written then, or only finished then, is still argued.",
+          "sources": ["wikipedia-book-of-micah"]
+        }
+      ]
+    },
+    "setting": {
+      "text": "Micah preached in Judah in the days of Jotham, Ahaz and Hezekiah. In his lifetime Assyria took Samaria and carried Israel away. Later Sennacherib of Assyria captured the fortified towns of Judah, including those in the low hills where Micah lived, and threatened Jerusalem.",
+      "certainty": "scripture",
+      "refs": ["Mic 1:1", "2Kgs 17:5-6", "2Kgs 18:13-17", "Jer 26:18"]
+    },
+    "date": {
+      "text": "Micah was active from about 740 to 700 BC, in the reigns named in his first verse. Jeremiah 26 places him in Hezekiah's reign. Many readers link his lament for the towns of Judah to Sennacherib's invasion of about 701 BC.",
+      "certainty": "consensus",
+      "refs": ["Mic 1:1", "Jer 26:18"],
+      "sources": [
+        "wikipedia-micah-prophet",
+        "wikipedia-book-of-micah",
+        "eb1911-micah"
+      ]
+    },
+    "manuscripts": {
+      "text": "Pieces of Micah survive among the Dead Sea Scrolls, including a Qumran scroll copied about 25 BC and a Minor Prophets scroll from Wadi Murabba'at. Pieces of a Greek scroll were found at Nahal Hever, and a Qumran scroll explains Micah line by line. The oldest Hebrew codices with Micah date from about 895 on.",
+      "certainty": "consensus",
+      "sources": [
+        "wikipedia-book-of-micah",
+        "wikipedia-wadi-murabbaat",
+        "wikipedia-pesher",
+        "wikipedia-dead-sea-scrolls",
+        "wikipedia-leningrad-codex"
+      ]
+    }
+  },
+  "storyPlace": "divided-kingdom",
+  "readingMinutes": 15,
+  "arcs": [
+    {
+      "id": "hear-o-peoples",
+      "title": "Hear, O peoples",
+      "range": "Mic 1-2",
+      "summary": "The LORD comes down to judge Samaria and Jerusalem. Micah mourns for the towns of his home hills and condemns the rich who seize the fields of the poor."
+    },
+    {
+      "id": "zion-plowed-and-raised",
+      "title": "Zion plowed and raised",
+      "range": "Mic 3-5",
+      "summary": "Corrupt leaders will see Zion plowed like a field. Then the mountain of the LORD rises, swords become plowshares, and a ruler comes from little Bethlehem."
+    },
+    {
+      "id": "the-lords-case",
+      "title": "The LORD's case",
+      "range": "Mic 6-7",
+      "summary": "God brings a case against his people and shows them what is good. The book ends with a song to the God who throws sins into the sea."
+    }
+  ],
+  "tags": {
+    "passages": [
+      "Mic 1:1",
+      "Mic 1:10",
+      "Mic 2:1",
+      "Mic 3:12",
+      "Mic 4:3",
+      "Mic 5:2",
+      "Mic 6:8",
+      "Mic 7:18-20"
+    ],
+    "people": [
+      "micah-jer-26-18",
+      "jotham",
+      "ahaz",
+      "hezekiah",
+      "isaiah",
+      "jeremiah",
+      "sennacherib",
+      "balak",
+      "balaam"
+    ],
+    "places": [
+      "moresheth",
+      "samaria",
+      "jerusalem",
+      "zion",
+      "lachish",
+      "bethlehem",
+      "assyria",
+      "babylon"
+    ],
+    "themes": ["sin", "righteousness", "messiah", "forgiveness", "hope"]
+  },
+  "status": "draft"
+}

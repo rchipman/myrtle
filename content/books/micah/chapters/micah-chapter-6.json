@@ -1,0 +1,32 @@
+{
+  "id": "micah-chapter-6",
+  "book": "micah",
+  "chapter": 6,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Before what does God tell Israel to plead its case?",
+      "choices": ["The kings", "The mountains", "The sea", "The priests"],
+      "answer": 1,
+      "explanation": "plead your case before the mountains",
+      "ref": "Mic 6:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "Which king of Moab does God tell his people to remember?",
+      "choices": ["Eglon", "Mesha", "Balak", "Og"],
+      "answer": 2,
+      "explanation": "remember what Balak king of Moab counseled",
+      "ref": "Mic 6:5"
+    },
+    {
+      "id": "q3",
+      "prompt": "Whose statutes have the people kept?",
+      "choices": ["David's", "Omri's", "Solomon's", "Moses'"],
+      "answer": 1,
+      "explanation": "You have kept the statutes of Omri",
+      "ref": "Mic 6:16"
+    }
+  ],
+  "status": "draft"
+}

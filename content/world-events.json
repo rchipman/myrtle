@@ -4159,6 +4159,242 @@
         "src": "/art/world/shabaka-stone.webp",
         "status": "draft"
       }
+    },
+    {
+      "id": "sargon-sacks-musasir",
+      "title": "Assyria's Sargon II strikes Urartu's holy city",
+      "year": {
+        "from": -714,
+        "to": -714,
+        "certainty": "consensus",
+        "sources": ["wikipedia-musasir"]
+      },
+      "about": false,
+      "region": "Iraq and Iran (Urartu)",
+      "location": {
+        "place": "Musasir, Zagros mountains",
+        "lat": 36.0,
+        "lon": 46.0,
+        "confidence": "approximate"
+      },
+      "claim": {
+        "text": "In 714 BC, the Assyrian king Sargon II claims victory over the seven kings of Urartu. A carving in his palace shows the temple of Musasir, Urartu's holy city.",
+        "certainty": "consensus",
+        "sources": ["wikipedia-musasir"]
+      },
+      "detail": "Musasir's temple was built in about 825 BC for Haldi, the god of the city. Nobody knows exactly where Musasir stood, but every guess points to the Zagros mountains south of Lake Urmia. The palace carving is known today from a drawing by the French artist Eugène Flandin.",
+      "status": "draft",
+      "realms": ["Neo-Assyrian Empire", "Kingdom of Urartu"],
+      "image": {
+        "src": "/art/world/sargon-sacks-musasir.webp",
+        "alt": "A drawing of an Assyrian stone carving: soldiers carry goods out of a temple with a pointed roof and columns, set on a hill.",
+        "title": "Eugène Flandin's drawing of the Musasir relief from Sargon II's palace at Khorsabad, 1849",
+        "credit": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Khorsabad_Salle_XIII._Bas-relief_4_-_sac_de_Musasir.jpg",
+        "status": "draft"
+      }
+    },
+    {
+      "id": "biskupin-built",
+      "title": "A fortified village of oak rises on a lake in Poland",
+      "year": {
+        "from": -747,
+        "to": -722,
+        "certainty": "consensus",
+        "sources": ["wikipedia-biskupin"]
+      },
+      "about": true,
+      "region": "Poland",
+      "location": {
+        "place": "Biskupin",
+        "lat": 52.79,
+        "lon": 17.74,
+        "confidence": "certain"
+      },
+      "claim": {
+        "text": "In north-central Poland, people build a fortified village of oak and pine log houses on an island in a lake. Tree rings show the oak was cut between 747 and 722 BC.",
+        "certainty": "consensus",
+        "sources": ["wikipedia-biskupin"]
+      },
+      "detail": "Biskupin had about 100 log houses in tidy rows, each for 10 to 12 people, behind a wooden wall more than 450 metres long. The streets were paved with wooden planks over the wet ground. A schoolteacher and his students found the site in 1933. Today it is an open-air museum with rebuilt houses.",
+      "status": "draft",
+      "image": {
+        "src": "/art/world/biskupin-built.webp",
+        "alt": "A rebuilt wooden gate and log wall of an ancient village, with a grassy bank in front.",
+        "title": "The rebuilt gate of Biskupin",
+        "credit": "Photo: Przemek Pietrak, CC BY 3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Biskupin_-_Gate.jpg",
+        "status": "draft"
+      }
+    },
+    {
+      "id": "hesiod-works-and-days",
+      "title": "Hesiod writes a poem against crooked judges",
+      "year": {
+        "from": -700,
+        "to": -700,
+        "certainty": "consensus",
+        "sources": ["wikipedia-works-and-days", "wikipedia-hesiod"]
+      },
+      "about": true,
+      "region": "Greece",
+      "location": {
+        "place": "Ascra, Boeotia",
+        "lat": 38.35,
+        "lon": 23.08,
+        "confidence": "approximate"
+      },
+      "claim": {
+        "text": "In about 700 BC, the Greek poet Hesiod writes Works and Days, a long poem of advice about farming and how to live.",
+        "certainty": "consensus",
+        "sources": ["wikipedia-works-and-days"]
+      },
+      "detail": "Hesiod writes to his brother Perses, who he says bribed the lords to judge a quarrel over their farm in his favor. The poem attacks judges who pocket bribes, and praises honest work. Hesiod's family farm was near Ascra, a hamlet in Boeotia he called cruel in winter and hard in summer.",
+      "status": "draft",
+      "realms": ["Greek City-States"],
+      "image": {
+        "src": "/art/world/hesiod-works-and-days.webp",
+        "alt": "A marble bust of a bearded old man with a lined face, in a museum.",
+        "title": "A Roman bust once thought to show Hesiod, Neues Museum, Berlin",
+        "credit": "Photo: Yair Haklai, CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bust_of_Hesiod_(%3F)-Ancient_Roman_busts_in_the_Neues_Museum.jpg",
+        "status": "draft"
+      }
+    },
+    {
+      "id": "brihadaranyaka-upanishad",
+      "title": "One of the oldest Upanishads takes shape in India",
+      "year": {
+        "from": -700,
+        "to": -500,
+        "certainty": "consensus",
+        "sources": ["wikipedia-brihadaranyaka-upanishad"]
+      },
+      "about": true,
+      "region": "India",
+      "location": {
+        "place": "Mithila",
+        "lat": 26.6,
+        "lon": 85.9,
+        "confidence": "approximate"
+      },
+      "claim": {
+        "text": "In northern India, the Brihadaranyaka Upanishad, one of the first Upanishads, is composed, probably in the 600s or 500s BC.",
+        "certainty": "consensus",
+        "sources": ["wikipedia-brihadaranyaka-upanishad"]
+      },
+      "detail": "It is a Hindu scripture about the Self, or Atman, and ultimate reality, or Brahman. Much of it centers on the sage Yajnavalkya, including a debate among sages at the court of King Janaka in Mithila and a talk with his wife Maitreyi about love. Its date is uncertain and still argued over.",
+      "status": "draft",
+      "image": {
+        "src": "/art/world/brihadaranyaka-upanishad.webp",
+        "alt": "A page of Sanskrit writing in Devanagari script.",
+        "title": "Verses 1.3.1 to 1.3.4 of the Brihadaranyaka Upanishad in Sanskrit",
+        "credit": "Image: Ms Sarah Welch, CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Brihadaranyaka_Upanishad_verses_1.3.1_to_1.3.4,_Shatapatha_Brahmana,_Shukla_Yajurveda,_Sanskrit,_Devanagari.jpg",
+        "status": "draft"
+      }
+    },
+    {
+      "id": "chu-ruler-takes-title-of-king",
+      "title": "The ruler of Chu calls himself king",
+      "year": {
+        "from": -704,
+        "to": -704,
+        "certainty": "consensus",
+        "sources": ["wikipedia-king-wu-of-chu"]
+      },
+      "about": false,
+      "region": "China",
+      "location": {
+        "place": "State of Chu",
+        "lat": 31.0,
+        "lon": 112.2,
+        "confidence": "approximate"
+      },
+      "claim": {
+        "text": "In 704 BC, Xiong Che, ruler of the state of Chu in southern China, takes the title of king. He is the first ruler under the Zhou kings to do so.",
+        "certainty": "consensus",
+        "sources": ["wikipedia-king-wu-of-chu"]
+      },
+      "detail": "Chu was one of many states that owed loyalty to the Zhou kings, and its ruler had held the lower title of viscount. He called the other states to a meeting at Shenlu, and when the state of Sui stayed away, his army attacked it. He is remembered as King Wu of Chu.",
+      "status": "draft",
+      "realms": ["Chu", "Eastern Zhou"],
+      "image": {
+        "src": "/art/world/chu-ruler-takes-title-of-king.webp",
+        "alt": "A bronze cooking pot on three legs with two handles and a lid.",
+        "title": "A bronze ding from the state of Chu, made centuries later in the Warring States period",
+        "credit": "Photo: Gary Lee Todd, CC0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Warring_States_Bronze_Ding,_Chu_State.jpg",
+        "status": "draft"
+      }
+    },
+    {
+      "id": "gyges-rules-lydia",
+      "title": "Gyges seizes the throne of Lydia",
+      "year": {
+        "from": -680,
+        "to": -680,
+        "certainty": "consensus",
+        "sources": ["wikipedia-gyges-of-lydia"]
+      },
+      "about": true,
+      "region": "Turkey",
+      "location": {
+        "place": "Sardis",
+        "lat": 38.49,
+        "lon": 28.04,
+        "confidence": "approximate"
+      },
+      "claim": {
+        "text": "In about 680 BC, Gyges seizes the throne of Lydia, in western Turkey, and founds a new line of kings.",
+        "certainty": "consensus",
+        "sources": ["wikipedia-gyges-of-lydia"]
+      },
+      "detail": "Greek stories say he killed King Candaules and married his widow. Assyrian records call him Guggu, king of Luddi, who sent envoys to Nineveh. He gave so much gold and silver to the oracle at Delphi that Herodotus said most of the silver there came from him. He died fighting the Cimmerians in 644 BC.",
+      "status": "draft",
+      "realms": ["Lydia"],
+      "image": {
+        "src": "/art/world/gyges-rules-lydia.webp",
+        "alt": "A huge grassy burial mound rising from a flat plain.",
+        "title": "A royal burial mound at Bin Tepe near Sardis. One mound here was long called the tomb of Gyges, but it was built at least 40 years after his reign.",
+        "credit": "Photo: Jona Lendering, CC0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bin_Tepe,_large_tumulus.jpg",
+        "status": "draft"
+      }
+    },
+    {
+      "id": "jerwan-aqueduct",
+      "title": "Sennacherib bridges a valley to water Nineveh",
+      "year": {
+        "from": -703,
+        "to": -690,
+        "certainty": "consensus",
+        "sources": ["wikipedia-jerwan"]
+      },
+      "about": true,
+      "region": "Iraq",
+      "location": {
+        "place": "Jerwan, north of Mosul",
+        "lat": 36.67,
+        "lon": 43.4,
+        "confidence": "approximate"
+      },
+      "claim": {
+        "text": "Between 703 and 690 BC, the Assyrian king Sennacherib builds a canal to water the gardens of Nineveh, with a great stone aqueduct at Jerwan.",
+        "certainty": "consensus",
+        "sources": ["wikipedia-jerwan"]
+      },
+      "detail": "The aqueduct carried the canal across a river on stone arches, built from more than two million cut stones. An inscription on it gives the king's own words: Over steep-sided valleys I spanned an aqueduct of white limestone blocks. Some call it the oldest aqueduct in the world, five centuries older than anything the Romans built.",
+      "status": "draft",
+      "realms": ["Neo-Assyrian Empire"],
+      "image": {
+        "src": "/art/world/jerwan-aqueduct.webp",
+        "alt": "Rows of large cut limestone blocks, the ruins of an ancient aqueduct, in dry ground.",
+        "title": "Ruins of the Jerwan aqueduct, Iraq",
+        "credit": "Photo: Levi Clancy, CC0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jerwan_archaeological_site,_part_of_Neo-Assyrian_king_Sennacherib%27s_canal_system_06.jpg",
+        "status": "draft"
+      }
     }
   ]
 }

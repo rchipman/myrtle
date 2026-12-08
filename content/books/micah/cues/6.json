@@ -1,0 +1,86 @@
+{
+  "cues": [
+    {
+      "at": "1-3",
+      "to": "god"
+    },
+    {
+      "at": "4",
+      "to": "event:out-of-egypt"
+    },
+    {
+      "at": "5",
+      "to": "event:shittim-to-gilgal"
+    },
+    {
+      "at": "6-7",
+      "to": "word:sacrifice"
+    },
+    {
+      "at": "8",
+      "to": "idea:what-does-the-lord-require"
+    },
+    {
+      "at": "9-10",
+      "to": "word:ephah"
+    },
+    {
+      "at": "11-12",
+      "to": "thing",
+      "title": "Dishonest scales",
+      "text": "Merchants weighed silver on hand scales. False weights let them cheat the buyer."
+    },
+    {
+      "at": "13-15",
+      "to": "god"
+    },
+    {
+      "at": "16",
+      "to": "name:ahab"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-5",
+      "title": "The LORD's case",
+      "cast": ["moses", "aaron", "miriam", "balak", "balaam"],
+      "notes": [
+        {
+          "at": "2",
+          "text": "The mountains act like a jury in a courtroom."
+        },
+        {
+          "at": "5",
+          "text": "Balak, king of Moab, hired Balaam to curse Israel, but Balaam blessed them instead (Numbers 22 to 24)."
+        }
+      ]
+    },
+    {
+      "at": "6-8",
+      "title": "What is good",
+      "cast": ["micah-jer-26-18"],
+      "notes": [
+        {
+          "at": "7",
+          "text": "Offering a firstborn child was a practice of other nations that the law forbade. The questions grow bigger to show that God cannot be bought."
+        }
+      ]
+    },
+    {
+      "at": "9-16",
+      "title": "The city on trial",
+      "place": "jerusalem",
+      "cast": ["omri", "ahab"],
+      "notes": [
+        {
+          "at": "10",
+          "text": "A short ephah was a measuring basket made too small, to cheat buyers of grain."
+        },
+        {
+          "at": "16",
+          "text": "Omri and his son Ahab were kings of Israel known for worshiping Baal."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "kind": "person",
+  "id": "micah-jer-26-18",
+  "name": "Micah",
+  "say": {
+    "respell": "MY-kuh"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "מִיכָה",
+    "translit": "Mikhah"
+  },
+  "aliases": ["Micah the Moreshite"],
+  "placeholder": "man",
+  "summary": "A prophet from Moresheth in the low hills of Judah who spoke in the days of Jotham, Ahaz and Hezekiah. His book is the sixth of the twelve Minor Prophets.",
+  "claims": [
+    {
+      "text": "The word of the LORD came to Micah the Moreshite in the days of Jotham, Ahaz and Hezekiah.",
+      "certainty": "scripture",
+      "refs": ["Mic 1:1"]
+    },
+    {
+      "text": "Micah said he was filled with power by the Spirit of the LORD, to declare to Jacob his transgression.",
+      "certainty": "scripture",
+      "refs": ["Mic 3:8"]
+    },
+    {
+      "text": "Elders in Jeremiah's day remembered that Micah prophesied Zion would be plowed like a field, and that Hezekiah did not put him to death.",
+      "certainty": "scripture",
+      "refs": ["Jer 26:18-19"]
+    },
+    {
+      "text": "Micah was active from about 740 to 700 BC and lived through Sennacherib's invasion of 701 BC.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-micah-prophet", "wikipedia-book-of-micah"]
+    },
+    {
+      "text": "The name Micah means Who is like the LORD?",
+      "certainty": "consensus",
+      "sources": ["wikipedia-micah-prophet"]
+    },
+    {
+      "text": "No father's name is given for Micah, which may mean he came from the common people.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-micah-prophet"]
+    },
+    {
+      "text": "Jerome said a church was built over Micah's tomb near his home town, and his relics were said to be found there in the 300s.",
+      "certainty": "tradition",
+      "sources": ["wikipedia-moresheth-gath", "wikipedia-micah-prophet"]
+    }
+  ],
+  "tags": {
+    "passages": ["Mic 1:1", "Mic 3:8", "Jer 26:18"],
+    "people": ["jotham", "ahaz", "hezekiah", "jeremiah"],
+    "places": ["moresheth", "jerusalem", "samaria"]
+  },
+  "status": "draft"
+}

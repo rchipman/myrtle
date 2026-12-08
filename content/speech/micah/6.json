@@ -1,0 +1,31 @@
+{
+  "book": "micah",
+  "chapter": 6,
+  "quotes": [
+    {
+      "id": "q1",
+      "from": [1, 29],
+      "to": [5, 198],
+      "text": "“Arise, plead your case before the mountains, and let the hills hear your voice. Hear, O mountains, the LORD’s indictment, you enduring foundations of the earth. For the LORD has a case against His people, and He will argue it against Israel: ‘My people, what have I done to you? Testify against Me how I have wearied you! For I brought you up from the land of Egypt and redeemed you from the house of slavery. I sent Moses before you, as well as Aaron and Miriam. My people, remember what Balak king of Moab counseled and what Balaam son of Beor answered. Remember your journey from Shittim to Gilgal, so that you may acknowledge the righteousness of the LORD.’”",
+      "checked": true,
+      "who": "lord"
+    },
+    {
+      "id": "q2",
+      "from": [3, 0],
+      "to": [5, 197],
+      "text": "‘My people, what have I done to you? Testify against Me how I have wearied you! For I brought you up from the land of Egypt and redeemed you from the house of slavery. I sent Moses before you, as well as Aaron and Miriam. My people, remember what Balak king of Moab counseled and what Balaam son of Beor answered. Remember your journey from Shittim to Gilgal, so that you may acknowledge the righteousness of the LORD.’",
+      "checked": true,
+      "within": "q1",
+      "who": "lord"
+    },
+    {
+      "id": "q3",
+      "from": [9, 88],
+      "to": [16, 231],
+      "text": "“Heed the rod and the One who ordained it. Can I forget any longer, O house of the wicked, the treasures of wickedness and the short ephah, which is accursed? Can I excuse dishonest scales or bags of false weights? For the wealthy of the city are full of violence, and its residents speak lies; their tongues are deceitful in their mouths. Therefore I am striking you severely, to ruin you because of your sins. You will eat but not be satisfied, and your hunger will remain with you. What you acquire, you will not preserve; and what you save, I will give to the sword. You will sow but not reap; you will press olives but not anoint yourselves with oil; you will tread grapes but not drink the wine. You have kept the statutes of Omri and all the practices of Ahab’s house; you have followed their counsel. Therefore I will make you a desolation, and your inhabitants an object of contempt; you will bear the scorn of the nations.”",
+      "checked": true,
+      "who": "lord"
+    }
+  ]
+}

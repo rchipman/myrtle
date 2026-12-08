@@ -1,0 +1,42 @@
+{
+  "id": "micah-chapter-2",
+  "book": "micah",
+  "chapter": 2,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "When do the wicked carry out the evil they plot?",
+      "choices": [
+        "At midnight",
+        "At morning's light",
+        "On the Sabbath",
+        "At harvest"
+      ],
+      "answer": 1,
+      "explanation": "At morning’s light they accomplish it",
+      "ref": "Mic 2:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "What do they take from a man?",
+      "choices": ["His sheep", "His home", "His sword", "His name"],
+      "answer": 1,
+      "explanation": "They deprive a man of his home",
+      "ref": "Mic 2:2"
+    },
+    {
+      "id": "q3",
+      "prompt": "How will God bring the remnant together?",
+      "choices": [
+        "Like sheep in a pen",
+        "Like fish in a net",
+        "Like stars in the sky",
+        "Like bricks in a wall"
+      ],
+      "answer": 0,
+      "explanation": "I will bring them together like sheep in a pen",
+      "ref": "Mic 2:12"
+    }
+  ],
+  "status": "draft"
+}

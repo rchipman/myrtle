@@ -1,0 +1,72 @@
+{
+  "cues": [
+    {
+      "at": "1",
+      "to": "thing",
+      "title": "A blow to the cheek",
+      "text": "Striking someone's cheek was a deep insult. Here it shows Israel's ruler shamed under siege."
+    },
+    {
+      "at": "2-5",
+      "to": "idea:bethlehem-ephrathah"
+    },
+    {
+      "at": "6",
+      "to": "event:land-of-nimrod"
+    },
+    {
+      "at": "7-9",
+      "to": "thing",
+      "title": "Dew and lion",
+      "text": "The remnant is pictured two ways: as gentle dew that brings life, and as a lion no one can stop."
+    },
+    {
+      "at": "10-14",
+      "to": "word:asherah-pole"
+    },
+    {
+      "at": "15",
+      "to": "god"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-6",
+      "title": "A ruler from Bethlehem",
+      "place": "bethlehem",
+      "cast": ["david", "nimrod"],
+      "notes": [
+        {
+          "at": "2",
+          "text": "Bethlehem was the home town of David. Ephrathah was an old name for the area."
+        },
+        {
+          "at": "6",
+          "text": "Nimrod was the mighty hunter of Genesis 10, linked there with the cities of Assyria."
+        }
+      ]
+    },
+    {
+      "at": "7-9",
+      "title": "The remnant of Jacob",
+      "cast": ["jacob"],
+      "notes": [
+        {
+          "at": "7",
+          "text": "Dew was vital in a land with a long dry season."
+        }
+      ]
+    },
+    {
+      "at": "10-15",
+      "title": "Idols cut off",
+      "cast": [],
+      "notes": [
+        {
+          "at": "10",
+          "text": "Horses and chariots were the tanks of the ancient world. God will remove what Judah trusted in."
+        }
+      ]
+    }
+  ]
+}

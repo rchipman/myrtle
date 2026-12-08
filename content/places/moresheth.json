@@ -1,0 +1,54 @@
+{
+  "kind": "place",
+  "id": "moresheth",
+  "name": "Moresheth",
+  "say": {
+    "respell": "MOR-uh-sheth"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "מוֹרֶשֶׁת גַּת",
+    "translit": "Moreshet Gat"
+  },
+  "aliases": ["Moresheth-gath"],
+  "placeholder": "place-israel",
+  "summary": "A small town in the low hills of Judah, southwest of Jerusalem. It was the home of the prophet Micah.",
+  "claims": [
+    {
+      "text": "Micah is called the Moreshite, a man of Moresheth.",
+      "certainty": "scripture",
+      "refs": ["Mic 1:1", "Jer 26:18"]
+    },
+    {
+      "text": "Micah tells Judah to send farewell gifts to Moresheth-gath.",
+      "certainty": "scripture",
+      "refs": ["Mic 1:14"]
+    },
+    {
+      "text": "Moresheth-gath has been tentatively placed at Tell ej-Judeideh, about 2 kilometers north of Beit Guvrin.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-moresheth-gath"]
+    },
+    {
+      "text": "The Aramaic Targum on Micah 1:1 reads Micah the Moreshite as Micah of Maresha.",
+      "certainty": "tradition",
+      "sources": ["wikipedia-moresheth-gath"]
+    },
+    {
+      "text": "Jerome wrote that a church stood over Micah's tomb near the town, and the Madaba Map shows a church of Saint Micah nearby.",
+      "certainty": "tradition",
+      "sources": ["wikipedia-moresheth-gath"]
+    }
+  ],
+  "tags": {
+    "passages": ["Mic 1:1", "Mic 1:14", "Jer 26:18"],
+    "people": ["micah-jer-26-18"]
+  },
+  "location": {
+    "lat": 31.60393,
+    "lon": 34.90238,
+    "confidence": "uncertain",
+    "sources": ["openbible-geocoding"]
+  },
+  "status": "draft"
+}

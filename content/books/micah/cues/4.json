@@ -1,0 +1,78 @@
+{
+  "cues": [
+    {
+      "at": "1-2",
+      "to": "event:mountain-of-the-lord"
+    },
+    {
+      "at": "3-4",
+      "to": "idea:swords-into-plowshares"
+    },
+    {
+      "at": "5",
+      "to": "thing",
+      "title": "Walking in the name",
+      "text": "Other nations follow their own gods, but Israel will walk with the LORD."
+    },
+    {
+      "at": "6-8",
+      "to": "god"
+    },
+    {
+      "at": "9-10",
+      "to": "event:to-babylon-and-back"
+    },
+    {
+      "at": "11-12",
+      "to": "word:threshing-floor"
+    },
+    {
+      "at": "13",
+      "to": "thing",
+      "title": "Horns of iron",
+      "text": "An ox treading grain on a threshing floor needed strong hooves. Zion is pictured as that ox."
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-5",
+      "title": "The mountain of the LORD",
+      "place": "jerusalem",
+      "cast": [],
+      "notes": [
+        {
+          "at": "1",
+          "text": "Isaiah 2:2-4 has almost the same words."
+        },
+        {
+          "at": "4",
+          "text": "The vine and fig tree are a picture of peace and plenty, like 1 Kings 4:25 in Solomon's day."
+        }
+      ]
+    },
+    {
+      "at": "6-8",
+      "title": "The lame gathered",
+      "place": "jerusalem",
+      "cast": [],
+      "notes": [
+        {
+          "at": "8",
+          "text": "The watchtower of the flock was a tower from which shepherds kept watch."
+        }
+      ]
+    },
+    {
+      "at": "9-13",
+      "title": "Like a woman in labor",
+      "place": "babylon",
+      "cast": [],
+      "notes": [
+        {
+          "at": "10",
+          "text": "Babylon was far off in Micah's day. Its armies took Jerusalem more than a century later."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "book": "micah",
+  "chapter": 2,
+  "quotes": [
+    {
+      "id": "q1",
+      "from": [3, 38],
+      "to": [4, 233],
+      "text": "“I am planning against this nation a disaster from which you cannot free your necks. Then you will not walk so proudly, for it will be a time of calamity. In that day they will take up a proverb against you and taunt you with this bitter lamentation: ‘We are utterly ruined! He has changed the portion of my people. How He has removed it from me! He has allotted our fields to traitors.’”",
+      "checked": true,
+      "who": "lord"
+    },
+    {
+      "id": "q2",
+      "from": [4, 96],
+      "to": [4, 232],
+      "text": "‘We are utterly ruined! He has changed the portion of my people. How He has removed it from me! He has allotted our fields to traitors.’",
+      "checked": true,
+      "within": "q1",
+      "label": "the people"
+    },
+    {
+      "id": "q3",
+      "from": [6, 0],
+      "to": [6, 16],
+      "text": "“Do not preach,”",
+      "checked": true,
+      "label": "the false preachers"
+    },
+    {
+      "id": "q4",
+      "from": [6, 30],
+      "to": [6, 90],
+      "text": "“Do not preach these things; disgrace will not overtake us.”",
+      "checked": true,
+      "label": "the false preachers"
+    },
+    {
+      "id": "q5",
+      "from": [7, 37],
+      "to": [7, 105],
+      "text": "“Is the Spirit of the LORD impatient? Are these the things He does?”",
+      "checked": true,
+      "label": "the house of Jacob"
+    },
+    {
+      "id": "q6",
+      "from": [11, 47],
+      "to": [11, 95],
+      "text": "“I will preach to you of wine and strong drink,”",
+      "checked": true,
+      "label": "a man of wind"
+    }
+  ]
+}

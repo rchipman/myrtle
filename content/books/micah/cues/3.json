@@ -1,0 +1,70 @@
+{
+  "cues": [
+    {
+      "at": "1-3",
+      "to": "name:micah-jer-26-18"
+    },
+    {
+      "at": "4",
+      "to": "god"
+    },
+    {
+      "at": "5-7",
+      "to": "word:prophet"
+    },
+    {
+      "at": "8",
+      "to": "idea:zion-plowed-like-a-field"
+    },
+    {
+      "at": "9-11",
+      "to": "thing",
+      "title": "Leaning on the LORD",
+      "text": "The leaders think the temple keeps them safe, so they say no disaster can come."
+    },
+    {
+      "at": "12",
+      "to": "event:zion-plowed"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-4",
+      "title": "Leaders like butchers",
+      "cast": ["micah-jer-26-18"],
+      "notes": [
+        {
+          "at": "2",
+          "text": "Micah uses the picture of a butcher to show how the leaders treat the poor."
+        }
+      ]
+    },
+    {
+      "at": "5-8",
+      "title": "Prophets for hire",
+      "cast": ["micah-jer-26-18"],
+      "notes": [
+        {
+          "at": "5",
+          "text": "These prophets promise peace to anyone who feeds them."
+        },
+        {
+          "at": "8",
+          "text": "Micah sets himself against the paid prophets. His power, he says, comes from the Spirit of the LORD."
+        }
+      ]
+    },
+    {
+      "at": "9-12",
+      "title": "Zion plowed",
+      "place": "jerusalem",
+      "cast": ["micah-jer-26-18", "hezekiah"],
+      "notes": [
+        {
+          "at": "12",
+          "text": "Generations later, elders quoted this verse to save Jeremiah's life (Jeremiah 26:18)."
+        }
+      ]
+    }
+  ]
+}

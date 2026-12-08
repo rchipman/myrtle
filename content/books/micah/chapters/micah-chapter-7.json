@@ -1,0 +1,32 @@
+{
+  "id": "micah-chapter-7",
+  "book": "micah",
+  "chapter": 7,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What does Micah find none of in the vineyard?",
+      "choices": ["Leaves", "A cluster to eat", "Workers", "Water"],
+      "answer": 1,
+      "explanation": "there is no cluster to eat",
+      "ref": "Mic 7:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "Where does Micah say he will look?",
+      "choices": ["To Egypt", "To the LORD", "To the king", "To the hills"],
+      "answer": 1,
+      "explanation": "But as for me, I will look to the LORD",
+      "ref": "Mic 7:7"
+    },
+    {
+      "id": "q3",
+      "prompt": "To whom will God show loving devotion, as he swore?",
+      "choices": ["Abraham", "Pharaoh", "Nimrod", "Balaam"],
+      "answer": 0,
+      "explanation": "loving devotion to Abraham",
+      "ref": "Mic 7:20"
+    }
+  ],
+  "status": "draft"
+}

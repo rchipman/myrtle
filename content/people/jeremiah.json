@@ -1,0 +1,49 @@
+{
+  "kind": "person",
+  "id": "jeremiah",
+  "name": "Jeremiah",
+  "say": {
+    "respell": "jair-uh-MY-uh"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "יִרְמְיָהוּ",
+    "translit": "Yirmeyahu"
+  },
+  "aliases": [],
+  "placeholder": "man",
+  "summary": "A prophet from a priestly family of Anathoth who warned Judah in its last years before Babylon destroyed Jerusalem. The book of Jeremiah carries his words.",
+  "claims": [
+    {
+      "text": "Jeremiah was the son of Hilkiah, one of the priests in Anathoth in the territory of Benjamin.",
+      "certainty": "scripture",
+      "refs": ["Jer 1:1"]
+    },
+    {
+      "text": "When God called him, Jeremiah said he did not know how to speak, for he was only a child.",
+      "certainty": "scripture",
+      "refs": ["Jer 1:6"]
+    },
+    {
+      "text": "When Jeremiah was put on trial for warning that the temple would fall, elders defended him by quoting Micah.",
+      "certainty": "scripture",
+      "refs": ["Jer 26:8-19"]
+    },
+    {
+      "text": "Ahikam son of Shaphan supported Jeremiah, so he was not put to death.",
+      "certainty": "scripture",
+      "refs": ["Jer 26:24"]
+    },
+    {
+      "text": "Jeremiah 26 is set at the start of the reign of Jehoiakim, who ruled from about 609 to 598 BC.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-jeremiah-26"]
+    }
+  ],
+  "tags": {
+    "passages": ["Jer 1:1-10", "Jer 26:1-24"],
+    "people": ["micah-jer-26-18", "hezekiah"],
+    "places": ["jerusalem", "babylon"]
+  },
+  "status": "draft"
+}

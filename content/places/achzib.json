@@ -1,0 +1,50 @@
+{
+  "kind": "place",
+  "id": "achzib",
+  "name": "Achzib",
+  "say": {
+    "respell": "AK-zib"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "אַכְזִיב",
+    "translit": "Akhziv"
+  },
+  "aliases": ["Chezib"],
+  "placeholder": "place-israel",
+  "summary": "A town in the low hills of Judah. Its name sounds like the Hebrew word for a lie, and Micah plays on that.",
+  "claims": [
+    {
+      "text": "Judah's son Shelah was born at Chezib.",
+      "certainty": "scripture",
+      "refs": ["Gen 38:5"]
+    },
+    {
+      "text": "Achzib was one of the towns of Judah, listed with Keilah and Mareshah.",
+      "certainty": "scripture",
+      "refs": ["Josh 15:44"]
+    },
+    {
+      "text": "Micah says the houses of Achzib will prove deceptive to the kings of Israel.",
+      "certainty": "scripture",
+      "refs": ["Mic 1:14"]
+    },
+    {
+      "text": "Calvin pointed out the sound play between Achzib and the Hebrew word for a lie.",
+      "certainty": "tradition",
+      "sources": ["calvin-jonah-micah-nahum"]
+    }
+  ],
+  "tags": {
+    "passages": ["Gen 38:5", "Josh 15:44", "Mic 1:14"],
+    "people": ["micah-jer-26-18"],
+    "places": ["mareshah"]
+  },
+  "location": {
+    "lat": 31.642074,
+    "lon": 34.953019,
+    "confidence": "likely",
+    "sources": ["openbible-geocoding"]
+  },
+  "status": "draft"
+}

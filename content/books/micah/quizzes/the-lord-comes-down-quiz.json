@@ -1,0 +1,54 @@
+{
+  "id": "the-lord-comes-down-quiz",
+  "idea": "the-lord-comes-down",
+  "book": "micah",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "In the days of which kings of Judah did Micah speak?",
+      "choices": [
+        "Saul, David and Solomon",
+        "Jotham, Ahaz and Hezekiah",
+        "Josiah, Jehoiakim and Zedekiah",
+        "Asa, Jehoshaphat and Joram"
+      ],
+      "answer": 1,
+      "explanation": "in the days of Jotham, Ahaz, and Hezekiah, kings of Judah",
+      "ref": "Mic 1:1",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What is the transgression of Jacob, according to Micah?",
+      "choices": ["Bethel", "Egypt", "Samaria", "Gath"],
+      "answer": 2,
+      "explanation": "What is the transgression of Jacob? Is it not Samaria?",
+      "ref": "Mic 1:5",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "What will the mountains do beneath the LORD?",
+      "choices": ["Melt", "Sing", "Rise up", "Turn to gold"],
+      "answer": 0,
+      "explanation": "The mountains will melt beneath Him",
+      "ref": "Mic 1:4",
+      "page": 2
+    },
+    {
+      "id": "q4",
+      "prompt": "How far has Samaria's wound reached?",
+      "choices": [
+        "The Jordan River",
+        "The gate of Jerusalem",
+        "The sea",
+        "Egypt"
+      ],
+      "answer": 1,
+      "explanation": "it has approached the gate of my people, as far as Jerusalem itself.",
+      "ref": "Mic 1:9",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

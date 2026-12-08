@@ -1,0 +1,54 @@
+{
+  "id": "swords-into-plowshares-quiz",
+  "idea": "swords-into-plowshares",
+  "book": "micah",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What will the nations beat their swords into?",
+      "choices": ["Crowns", "Plowshares", "Shields", "Coins"],
+      "answer": 1,
+      "explanation": "Then they will beat their swords into plowshares",
+      "ref": "Mic 4:3",
+      "page": 2
+    },
+    {
+      "id": "q2",
+      "prompt": "What will they beat their spears into?",
+      "choices": [
+        "Pruning hooks",
+        "Walking sticks",
+        "Fishing poles",
+        "Tent pegs"
+      ],
+      "answer": 0,
+      "explanation": "their spears into pruning hooks",
+      "ref": "Mic 4:3",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "Under what will each man sit?",
+      "choices": [
+        "His own roof",
+        "His own vine and fig tree",
+        "The city gate",
+        "A great oak"
+      ],
+      "answer": 1,
+      "explanation": "each man will sit under his own vine and under his own fig tree",
+      "ref": "Mic 4:4",
+      "page": 2
+    },
+    {
+      "id": "q4",
+      "prompt": "Which prophet turned the saying around, calling for plowshares to become swords?",
+      "choices": ["Hosea", "Amos", "Joel", "Jonah"],
+      "answer": 2,
+      "explanation": "Beat your plowshares into swords",
+      "ref": "Joel 3:10",
+      "page": 4
+    }
+  ],
+  "status": "draft"
+}

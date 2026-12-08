@@ -1,0 +1,92 @@
+{
+  "cues": [
+    {
+      "at": "1",
+      "to": "name:micah-jer-26-18"
+    },
+    {
+      "at": "2-4",
+      "to": "god"
+    },
+    {
+      "at": "5-7",
+      "to": "event:samaria-made-a-ruin"
+    },
+    {
+      "at": "8-9",
+      "to": "idea:the-lord-comes-down"
+    },
+    {
+      "at": "10",
+      "to": "event:tell-it-not-in-gath"
+    },
+    {
+      "at": "11-12",
+      "to": "idea:tell-it-not-in-gath"
+    },
+    {
+      "at": "13",
+      "to": "event:chariots-of-lachish"
+    },
+    {
+      "at": "14",
+      "to": "name:moresheth"
+    },
+    {
+      "at": "15",
+      "to": "event:glory-comes-to-adullam"
+    },
+    {
+      "at": "16",
+      "to": "thing",
+      "title": "Bald as an eagle",
+      "text": "Shaving the head was a sign of mourning. The people will mourn for children taken into exile."
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-7",
+      "title": "The LORD comes down",
+      "place": "samaria",
+      "cast": ["micah-jer-26-18", "jotham", "ahaz", "hezekiah"],
+      "notes": [
+        {
+          "at": "1",
+          "text": "Jotham, Ahaz and Hezekiah ruled Judah one after another in the second half of the 700s BC."
+        },
+        {
+          "at": "6",
+          "text": "Assyria captured Samaria in about 722 BC, during Micah's lifetime."
+        }
+      ]
+    },
+    {
+      "at": "8-9",
+      "title": "Micah mourns",
+      "place": "jerusalem",
+      "cast": ["micah-jer-26-18"],
+      "notes": [
+        {
+          "at": "8",
+          "text": "Walking barefoot was a sign of mourning and shame. Isaiah did the same as a sign in Isaiah 20."
+        }
+      ]
+    },
+    {
+      "at": "10-16",
+      "title": "The towns of the low hills",
+      "place": "lachish",
+      "cast": ["micah-jer-26-18"],
+      "notes": [
+        {
+          "at": "10",
+          "text": "Beth-leaphrah means house of dust. Many town names in these verses are wordplays in Hebrew."
+        },
+        {
+          "at": "14",
+          "text": "Achzib sounds like the Hebrew word for a lie, so its houses prove deceptive."
+        }
+      ]
+    }
+  ]
+}

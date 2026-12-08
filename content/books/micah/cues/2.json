@@ -1,0 +1,71 @@
+{
+  "cues": [
+    {
+      "at": "1-2",
+      "to": "idea:woe-to-those-who-plot"
+    },
+    {
+      "at": "3-5",
+      "to": "god"
+    },
+    {
+      "at": "6-7",
+      "to": "word:prophet"
+    },
+    {
+      "at": "8-9",
+      "to": "thing",
+      "title": "Robes and homes",
+      "text": "Micah accuses the powerful of stripping coats from travelers and driving widows' families from their homes."
+    },
+    {
+      "at": "10-11",
+      "to": "thing",
+      "title": "A man of wind",
+      "text": "Micah mocks the kind of preacher the people want: one who promises plenty to drink."
+    },
+    {
+      "at": "12-13",
+      "to": "god"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-5",
+      "title": "Plotting on their beds",
+      "cast": ["micah-jer-26-18"],
+      "notes": [
+        {
+          "at": "2",
+          "text": "Family land was meant to pass down from parent to child. Leviticus 25:23 says the land belongs to the LORD."
+        },
+        {
+          "at": "5",
+          "text": "Dividing the land by lot recalls the days of Joshua, when each tribe received its share."
+        }
+      ]
+    },
+    {
+      "at": "6-11",
+      "title": "Do not preach",
+      "cast": ["micah-jer-26-18"],
+      "notes": [
+        {
+          "at": "6",
+          "text": "The people tell Micah to stop preaching, using the same word they use for his preaching."
+        }
+      ]
+    },
+    {
+      "at": "12-13",
+      "title": "The remnant gathered",
+      "cast": ["micah-jer-26-18"],
+      "notes": [
+        {
+          "at": "13",
+          "text": "The one who breaks open the way leads the flock out like a shepherd, with the LORD at its head."
+        }
+      ]
+    }
+  ]
+}

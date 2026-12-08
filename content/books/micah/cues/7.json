@@ -1,0 +1,77 @@
+{
+  "cues": [
+    {
+      "at": "1",
+      "to": "word:gleaning"
+    },
+    {
+      "at": "2-4",
+      "to": "thing",
+      "title": "A hedge of thorns",
+      "text": "Even the best people are like briers: whoever touches them gets hurt."
+    },
+    {
+      "at": "5-6",
+      "to": "thing",
+      "title": "A divided household",
+      "text": "Jesus echoes these words in Matthew 10:35-36."
+    },
+    {
+      "at": "7-10",
+      "to": "name:micah-jer-26-18"
+    },
+    {
+      "at": "11-13",
+      "to": "thing",
+      "title": "Walls rebuilt",
+      "text": "Micah looks ahead to a day when Jerusalem's walls are built again."
+    },
+    {
+      "at": "14-17",
+      "to": "event:graze-in-bashan-and-gilead"
+    },
+    {
+      "at": "18-20",
+      "to": "idea:who-is-a-god-like-you"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-6",
+      "title": "No one upright",
+      "cast": ["micah-jer-26-18"],
+      "notes": [
+        {
+          "at": "1",
+          "text": "Gleaning was gathering what was left after the harvest. Micah finds nothing left at all."
+        }
+      ]
+    },
+    {
+      "at": "7-13",
+      "title": "I will arise",
+      "cast": ["micah-jer-26-18"],
+      "notes": [
+        {
+          "at": "8",
+          "text": "The enemy here is spoken of as a woman, perhaps a city that mocked Jerusalem."
+        }
+      ]
+    },
+    {
+      "at": "14-20",
+      "title": "Who is a God like You?",
+      "cast": ["micah-jer-26-18", "jacob", "abraham"],
+      "notes": [
+        {
+          "at": "14",
+          "text": "Bashan and Gilead, east of the Jordan, were known for rich pasture."
+        },
+        {
+          "at": "19",
+          "text": "Jewish communities read verses 18 to 20 on Yom Kippur, and the Tashlikh ceremony takes its name from cast in verse 19."
+        }
+      ]
+    }
+  ]
+}

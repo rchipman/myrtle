@@ -1,0 +1,54 @@
+{
+  "id": "woe-to-those-who-plot-quiz",
+  "idea": "woe-to-those-who-plot",
+  "book": "micah",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Where do the wicked plot evil?",
+      "choices": [
+        "In the city gate",
+        "On their beds",
+        "In the temple",
+        "At the market"
+      ],
+      "answer": 1,
+      "explanation": "plot evil on their beds!",
+      "ref": "Mic 2:1",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What do the powerful covet and seize?",
+      "choices": ["Fields", "Horses", "Gold", "Swords"],
+      "answer": 0,
+      "explanation": "They covet fields and seize them",
+      "ref": "Mic 2:2",
+      "page": 1
+    },
+    {
+      "id": "q3",
+      "prompt": "What did the people tell Micah?",
+      "choices": ["Go home", "Do not preach", "Speak louder", "Write it down"],
+      "answer": 1,
+      "explanation": "“Do not preach,” they preach.",
+      "ref": "Mic 2:6",
+      "page": 3
+    },
+    {
+      "id": "q4",
+      "prompt": "What would a man of wind promise to preach about?",
+      "choices": [
+        "Peace and safety",
+        "Wine and strong drink",
+        "Gold and silver",
+        "Rain and harvest"
+      ],
+      "answer": 1,
+      "explanation": "I will preach to you of wine and strong drink",
+      "ref": "Mic 2:11",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

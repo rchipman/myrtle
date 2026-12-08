@@ -1,0 +1,44 @@
+{
+  "kind": "person",
+  "id": "balak",
+  "name": "Balak",
+  "say": {
+    "respell": "BAY-lak"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "בָּלָק",
+    "translit": "Balaq"
+  },
+  "aliases": [],
+  "placeholder": "man",
+  "summary": "A king of Moab who hired the seer Balaam to curse Israel on its way to the promised land. Instead Balaam blessed them.",
+  "claims": [
+    {
+      "text": "Balak son of Zippor saw what Israel had done to the Amorites.",
+      "certainty": "scripture",
+      "refs": ["Num 22:2"]
+    },
+    {
+      "text": "Balak asked Balaam to come and curse Israel, because they were too mighty for him.",
+      "certainty": "scripture",
+      "refs": ["Num 22:6"]
+    },
+    {
+      "text": "Balak complained that Balaam had blessed Israel three times instead of cursing them.",
+      "certainty": "scripture",
+      "refs": ["Num 24:10"]
+    },
+    {
+      "text": "Micah tells Israel to remember what Balak king of Moab counseled and what Balaam answered.",
+      "certainty": "scripture",
+      "refs": ["Mic 6:5"]
+    }
+  ],
+  "tags": {
+    "passages": ["Num 22:1-6", "Num 24:10", "Mic 6:5"],
+    "people": ["balaam"],
+    "places": ["moab"]
+  },
+  "status": "draft"
+}

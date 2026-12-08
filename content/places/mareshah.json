@@ -1,0 +1,55 @@
+{
+  "kind": "place",
+  "id": "mareshah",
+  "name": "Mareshah",
+  "say": {
+    "respell": "muh-REE-shuh"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "מָרֵשָׁה",
+    "translit": "Mareshah"
+  },
+  "aliases": [],
+  "placeholder": "place-israel",
+  "summary": "A town in the low hills of Judah near Lachish. Its mound, Tel Maresha, has been excavated and is part of a World Heritage site.",
+  "claims": [
+    {
+      "text": "Mareshah was one of the towns of Judah, listed with Keilah and Achzib.",
+      "certainty": "scripture",
+      "refs": ["Josh 15:44"]
+    },
+    {
+      "text": "Rehoboam built Mareshah up as one of Judah's fortified cities.",
+      "certainty": "scripture",
+      "refs": ["2Chr 11:5-8"]
+    },
+    {
+      "text": "Zerah the Cushite advanced with his army as far as Mareshah.",
+      "certainty": "scripture",
+      "refs": ["2Chr 14:9"]
+    },
+    {
+      "text": "Micah warns that a conqueror will come against Mareshah.",
+      "certainty": "scripture",
+      "refs": ["Mic 1:15"]
+    },
+    {
+      "text": "Tel Maresha lies about 1.5 kilometers south of Beit Guvrin. In later centuries the town was known as Marisa.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-maresha"]
+    }
+  ],
+  "tags": {
+    "passages": ["Josh 15:44", "2Chr 11:8", "Mic 1:15"],
+    "people": ["micah-jer-26-18"],
+    "places": ["lachish", "moresheth"]
+  },
+  "location": {
+    "lat": 31.592963,
+    "lon": 34.898241,
+    "confidence": "certain",
+    "sources": ["openbible-geocoding"]
+  },
+  "status": "draft"
+}

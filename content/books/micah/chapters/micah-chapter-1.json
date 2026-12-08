@@ -1,0 +1,37 @@
+{
+  "id": "micah-chapter-1",
+  "book": "micah",
+  "chapter": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What does Micah say the mountains will do beneath the LORD?",
+      "choices": ["Shake", "Melt", "Sing", "Bow down"],
+      "answer": 1,
+      "explanation": "The mountains will melt beneath Him",
+      "ref": "Mic 1:4"
+    },
+    {
+      "id": "q2",
+      "prompt": "What will Samaria become?",
+      "choices": ["A royal city", "A heap of rubble", "A lake", "A desert"],
+      "answer": 1,
+      "explanation": "I will make Samaria a heap of rubble in the open field",
+      "ref": "Mic 1:6"
+    },
+    {
+      "id": "q3",
+      "prompt": "What is the dweller of Lachish told to do?",
+      "choices": [
+        "Harness the chariot horses",
+        "Close the gates",
+        "Light a fire",
+        "Blow the ram's horn"
+      ],
+      "answer": 0,
+      "explanation": "Harness your chariot horses, O dweller of Lachish.",
+      "ref": "Mic 1:13"
+    }
+  ],
+  "status": "draft"
+}
