@@ -1,0 +1,42 @@
+{
+  "id": "john-chapter-1",
+  "book": "john",
+  "chapter": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What does John say was in the beginning?",
+      "choices": ["The Law", "The Word", "The temple", "The people of Israel"],
+      "answer": 1,
+      "explanation": "In the beginning was the Word, and the Word was with God, and the Word was God.",
+      "ref": "John 1:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "What did John the Baptist say he saw come down and rest on Jesus?",
+      "choices": [
+        "A cloud of fire",
+        "An angel",
+        "A bright star",
+        "The Spirit, like a dove"
+      ],
+      "answer": 3,
+      "explanation": "I saw the Spirit descending from heaven like a dove and resting on Him.",
+      "ref": "John 1:32"
+    },
+    {
+      "id": "q3",
+      "prompt": "Who first brought Simon to Jesus?",
+      "choices": [
+        "His brother Andrew",
+        "Philip",
+        "John the Baptist",
+        "Nathanael"
+      ],
+      "answer": 0,
+      "explanation": "Andrew first found his brother Simon and told him, “We have found the Messiah.”",
+      "ref": "John 1:41"
+    }
+  ],
+  "status": "draft"
+}

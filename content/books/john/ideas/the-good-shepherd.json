@@ -1,0 +1,74 @@
+{
+  "id": "the-good-shepherd",
+  "book": "john",
+  "arc": "signs",
+  "order": 8,
+  "title": "The good shepherd",
+  "body": [
+    "Jesus speaks about a sheepfold. A thief climbs in some other way, but the shepherd comes in by the gate. The sheep know his voice. He calls his own sheep by name and leads them out, and they follow him. A stranger's voice they will not follow.",
+    "“I am the good shepherd,” Jesus says. A hired hand runs when he sees the wolf coming, because the sheep are not his. The good shepherd lays down his life for the sheep. He has other sheep too, not of this fold, and there will be one flock and one shepherd.",
+    "At the Feast of Dedication, in winter, people crowd around him in the temple: if you are the Christ, tell us plainly. My sheep hear my voice, he answers, and no one can snatch them out of my Father's hand. “I and the Father are one.” They pick up stones."
+  ],
+  "heads": ["Lays down his life", "In winter, at Dedication"],
+  "verses": ["John 10:3-4", "John 10:11-16", "John 10:27-30"],
+  "deeper": [
+    "The picture is an old one. Psalm 23 begins “The LORD is my shepherd,” and in Ezekiel 34 God promises to search for his scattered flock himself after Israel's rulers failed as shepherds.",
+    "The Good Shepherd is the most common picture of Christ in the Roman catacombs: a young man with a lamb across his shoulders. The figure was borrowed from an older pagan image of a ram-bearer, and at first it may not have been meant as a portrait of Jesus at all."
+  ],
+  "quotes": [
+    {
+      "ref": "John 10:11",
+      "translation": "BSB",
+      "text": "I am the good shepherd. The good shepherd lays down His life for the sheep."
+    },
+    {
+      "ref": "John 10:27-28",
+      "translation": "BSB",
+      "text": "My sheep listen to My voice; I know them, and they follow Me. I give them eternal life, and they will never perish. No one can snatch them out of My hand."
+    },
+    {
+      "ref": "John 10:14",
+      "translation": "BSB",
+      "text": "I am the good shepherd. I know My sheep and My sheep know Me,"
+    }
+  ],
+  "whereToRead": ["John 10:1-42", "Ps 23:1-6", "Ezek 34:11-16"],
+  "claims": [
+    {
+      "text": "Jesus said the sheep know the shepherd's voice, and he calls them by name and leads them out.",
+      "certainty": "scripture",
+      "refs": ["John 10:3-4"]
+    },
+    {
+      "text": "Jesus said, “I am the good shepherd,” who lays down his life for the sheep, unlike the hired hand who runs from the wolf.",
+      "certainty": "scripture",
+      "refs": ["John 10:11-13"]
+    },
+    {
+      "text": "At the Feast of Dedication in winter, Jesus said no one could snatch his sheep from his Father's hand, and “I and the Father are one.”",
+      "certainty": "scripture",
+      "refs": ["John 10:22-30"]
+    },
+    {
+      "text": "Psalm 23 calls the LORD a shepherd, and in Ezekiel 34 God promises to search for his flock himself.",
+      "certainty": "scripture",
+      "refs": ["Ps 23:1", "Ezek 34:2", "Ezek 34:11"]
+    },
+    {
+      "text": "The Good Shepherd, a young man carrying a lamb, is the most common symbolic image of Christ in the Roman catacombs. It was adapted from the pagan ram-bearer figure and may first not have been understood as a portrait of Jesus.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-good-shepherd"]
+    }
+  ],
+  "tags": {
+    "passages": ["John 10:1-30"],
+    "people": ["jesus"],
+    "places": ["jerusalem-temple"],
+    "themes": ["love", "messiah"]
+  },
+  "card": {
+    "summary": "Jesus calls himself the good shepherd, who knows his sheep by name and lays down his life for them.",
+    "quote": 0
+  },
+  "status": "draft"
+}

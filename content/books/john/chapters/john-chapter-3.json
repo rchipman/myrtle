@@ -1,0 +1,47 @@
+{
+  "id": "john-chapter-3",
+  "book": "john",
+  "chapter": 3,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What was Nicodemus?",
+      "choices": [
+        "A tax collector",
+        "A Pharisee and a leader of the Jews",
+        "A Roman officer",
+        "A fisherman"
+      ],
+      "answer": 1,
+      "explanation": "Now there was a Pharisee named Nicodemus, a leader of the Jews.",
+      "ref": "John 3:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "Why does John say God sent his Son into the world?",
+      "choices": [
+        "To condemn the world",
+        "To rebuild the temple",
+        "To save the world through him",
+        "To rule from Jerusalem"
+      ],
+      "answer": 2,
+      "explanation": "God did not send His Son into the world to condemn the world, but to save the world through Him.",
+      "ref": "John 3:17"
+    },
+    {
+      "id": "q3",
+      "prompt": "What did John the Baptist say about Jesus when his disciples worried about Jesus' crowds?",
+      "choices": [
+        "“He must increase; I must decrease”",
+        "“He should come and join us”",
+        "“Tell him to baptize elsewhere”",
+        "“Let us go and question him”"
+      ],
+      "answer": 0,
+      "explanation": "He must increase; I must decrease.",
+      "ref": "John 3:30"
+    }
+  ],
+  "status": "draft"
+}

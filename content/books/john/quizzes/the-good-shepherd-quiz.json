@@ -1,0 +1,59 @@
+{
+  "id": "the-good-shepherd-quiz",
+  "idea": "the-good-shepherd",
+  "book": "john",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "How do the sheep know which one to follow?",
+      "choices": [
+        "By his staff",
+        "By his voice",
+        "By the color of his cloak",
+        "By the time of day"
+      ],
+      "answer": 1,
+      "explanation": "His sheep follow him because they know his voice.",
+      "ref": "John 10:4",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What does the hired hand do when the wolf comes?",
+      "choices": [
+        "Fights it off",
+        "Calls the owner",
+        "Abandons the sheep and runs away",
+        "Hides the sheep in the fold"
+      ],
+      "answer": 2,
+      "explanation": "When he sees the wolf coming, he abandons the sheep and runs away.",
+      "ref": "John 10:12",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "At which feast did people ask Jesus to say plainly if he was the Christ?",
+      "choices": ["Passover", "Tabernacles", "Dedication", "Pentecost"],
+      "answer": 2,
+      "explanation": "At that time the Feast of Dedication took place in Jerusalem. It was winter.",
+      "ref": "John 10:22",
+      "page": 3
+    },
+    {
+      "id": "q4",
+      "prompt": "What is the Good Shepherd's place in the art of the Roman catacombs?",
+      "choices": [
+        "It never appears there",
+        "It is the most common picture of Christ",
+        "It shows only Moses",
+        "It appears only on coins"
+      ],
+      "answer": 1,
+      "explanation": "The Good Shepherd is the most common symbolic image of Christ in the catacombs.",
+      "ref": "John 10:11",
+      "page": 5
+    }
+  ],
+  "status": "draft"
+}

@@ -25,6 +25,11 @@
         }
       ]
     },
+    "setting": {
+      "text": "John's story moves between Galilee, Samaria and Judea. Much of it takes place in Jerusalem during the Jewish feasts, ending with Passover week.",
+      "certainty": "scripture",
+      "refs": ["John 2:13", "John 4:3-5", "John 7:2", "John 10:22", "John 12:1"]
+    },
     "date": {
       "text": "Most date John last of the four Gospels.",
       "certainty": "debated",
@@ -41,6 +46,11 @@
           "sources": ["wikipedia-gospel-of-john"]
         }
       ]
+    },
+    "manuscripts": {
+      "text": "One of the oldest known pieces of the New Testament is a scrap of John 18, called P52, kept in Manchester, England. It is usually dated to the first half of the 2nd century, though some place it nearer AD 200. A papyrus book in Geneva, P66, holds most of John; its editor dated it about AD 200, while others have argued for dates from the 2nd to the 4th century.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-rylands-p52", "wikipedia-papyrus-66"]
     }
   },
   "storyPlace": "jesus",
@@ -67,9 +77,25 @@
   ],
   "tags": {
     "passages": ["John 1-21"],
-    "people": ["jesus", "john-son-of-zebedee", "peter", "john-the-baptist"],
-    "places": ["galilee", "jerusalem"],
-    "themes": ["love", "faith", "resurrection"]
+    "people": [
+      "jesus",
+      "john-son-of-zebedee",
+      "peter",
+      "john-the-baptist",
+      "mary-mother-of-jesus",
+      "mary-magdalene",
+      "judas-iscariot",
+      "pontius-pilate"
+    ],
+    "places": [
+      "galilee",
+      "jerusalem",
+      "bethany",
+      "sea-of-galilee",
+      "capernaum",
+      "golgotha"
+    ],
+    "themes": ["love", "faith", "resurrection", "messiah", "discipleship"]
   },
   "status": "draft"
 }

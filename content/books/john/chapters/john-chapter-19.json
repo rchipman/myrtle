@@ -1,0 +1,47 @@
+{
+  "id": "john-chapter-19",
+  "book": "john",
+  "chapter": 19,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What did the chief priests and officers shout when Pilate brought Jesus out?",
+      "choices": [
+        "“Release him!”",
+        "“Crucify Him! Crucify Him!”",
+        "“Send him to Herod!”",
+        "“Let him speak!”"
+      ],
+      "answer": 1,
+      "explanation": "As soon as the chief priests and officers saw Him, they shouted, “Crucify Him! Crucify Him!”",
+      "ref": "John 19:6"
+    },
+    {
+      "id": "q2",
+      "prompt": "What did the soldiers do with Jesus' seamless tunic?",
+      "choices": [
+        "Tore it into four pieces",
+        "Gave it to his mother",
+        "Burned it",
+        "Cast lots for it"
+      ],
+      "answer": 3,
+      "explanation": "“Let us not tear it,” they said to one another. “Instead, let us cast lots to see who will get it.”",
+      "ref": "John 19:24"
+    },
+    {
+      "id": "q3",
+      "prompt": "What came out when a soldier pierced Jesus' side?",
+      "choices": [
+        "Blood and water",
+        "Only blood",
+        "Only water",
+        "Nothing at all"
+      ],
+      "answer": 0,
+      "explanation": "Instead, one of the soldiers pierced His side with a spear, and immediately blood and water flowed out.",
+      "ref": "John 19:34"
+    }
+  ],
+  "status": "draft"
+}

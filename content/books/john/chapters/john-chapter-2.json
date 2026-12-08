@@ -1,0 +1,42 @@
+{
+  "id": "john-chapter-2",
+  "book": "john",
+  "chapter": 2,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What ran out at the wedding in Cana?",
+      "choices": ["Bread", "Oil for the lamps", "The wine", "Water"],
+      "answer": 2,
+      "explanation": "When the wine ran out, Jesus' mother said to Him, “They have no more wine.”",
+      "ref": "John 2:3"
+    },
+    {
+      "id": "q2",
+      "prompt": "What did Jesus make to drive the sellers out of the temple courts?",
+      "choices": [
+        "A whip out of cords",
+        "A wooden staff",
+        "A trumpet blast",
+        "A written order"
+      ],
+      "answer": 0,
+      "explanation": "So He made a whip out of cords and drove all from the temple courts.",
+      "ref": "John 2:15"
+    },
+    {
+      "id": "q3",
+      "prompt": "What did Jesus say he would raise up in three days?",
+      "choices": [
+        "A new kingdom",
+        "Lazarus",
+        "The walls of Jerusalem",
+        "This temple, once destroyed"
+      ],
+      "answer": 3,
+      "explanation": "Jesus answered, “Destroy this temple, and in three days I will raise it up again.”",
+      "ref": "John 2:19"
+    }
+  ],
+  "status": "draft"
+}

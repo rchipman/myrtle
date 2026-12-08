@@ -1,0 +1,42 @@
+{
+  "id": "john-chapter-14",
+  "book": "john",
+  "chapter": 14,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What did Jesus say is in his Father's house?",
+      "choices": [
+        "A golden lampstand",
+        "Many rooms",
+        "A great feast",
+        "The ark of the covenant"
+      ],
+      "answer": 1,
+      "explanation": "In My Father's house are many rooms.",
+      "ref": "John 14:2"
+    },
+    {
+      "id": "q2",
+      "prompt": "Which disciple asked Jesus to show them the Father?",
+      "choices": ["Thomas", "Judas (not Iscariot)", "Peter", "Philip"],
+      "answer": 3,
+      "explanation": "Philip said to Him, “Lord, show us the Father, and that will be enough for us.”",
+      "ref": "John 14:8"
+    },
+    {
+      "id": "q3",
+      "prompt": "What did Jesus say the Holy Spirit would do?",
+      "choices": [
+        "Teach them all things and remind them of what he said",
+        "Give them gold and silver",
+        "Build a new temple",
+        "Make them kings"
+      ],
+      "answer": 0,
+      "explanation": "But the Advocate, the Holy Spirit... will teach you all things and will remind you of everything I have told you.",
+      "ref": "John 14:26"
+    }
+  ],
+  "status": "draft"
+}

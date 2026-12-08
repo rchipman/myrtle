@@ -1,0 +1,42 @@
+{
+  "id": "john-chapter-18",
+  "book": "john",
+  "chapter": 18,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Across which valley was the garden where Jesus was arrested?",
+      "choices": [
+        "The Jordan Valley",
+        "The Kidron Valley",
+        "The Valley of Hinnom",
+        "The Jezreel Valley"
+      ],
+      "answer": 1,
+      "explanation": "Jesus went out with His disciples across the Kidron Valley, where they entered a garden.",
+      "ref": "John 18:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "What was the name of the servant whose ear Peter cut off?",
+      "choices": ["Malchus", "Barabbas", "Annas", "Caiaphas"],
+      "answer": 0,
+      "explanation": "Simon Peter drew his sword and struck the servant of the high priest, cutting off his right ear. The servant's name was Malchus.",
+      "ref": "John 18:10"
+    },
+    {
+      "id": "q3",
+      "prompt": "Whom did the crowd ask Pilate to release instead of Jesus?",
+      "choices": [
+        "Lazarus",
+        "Joseph of Arimathea",
+        "Simon of Cyrene",
+        "Barabbas"
+      ],
+      "answer": 3,
+      "explanation": "“Not this man,” they shouted, “but Barabbas!”",
+      "ref": "John 18:40"
+    }
+  ],
+  "status": "draft"
+}

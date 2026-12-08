@@ -1,0 +1,54 @@
+{
+  "id": "born-from-above-quiz",
+  "idea": "born-from-above",
+  "book": "john",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "When did Nicodemus come to Jesus?",
+      "choices": [
+        "At night",
+        "At the wedding at Cana",
+        "On the Sabbath in the temple",
+        "At dawn by the lake"
+      ],
+      "answer": 0,
+      "explanation": "He came to Jesus at night.",
+      "ref": "John 3:2",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What did Jesus compare everyone born of the Spirit to?",
+      "choices": ["A seed", "The wind", "A river", "A lamp"],
+      "answer": 1,
+      "explanation": "The wind blows where it wishes... So it is with everyone born of the Spirit.",
+      "ref": "John 3:8",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "What did Jesus say the Son of Man must be lifted up like?",
+      "choices": [
+        "The ark of the covenant",
+        "Isaac on the altar",
+        "The snake Moses lifted up in the wilderness",
+        "Elijah in the whirlwind"
+      ],
+      "answer": 2,
+      "explanation": "Just as Moses lifted up the snake in the wilderness, so the Son of Man must be lifted up.",
+      "ref": "John 3:14",
+      "page": 3
+    },
+    {
+      "id": "q4",
+      "prompt": "What else can the Greek word for “again” mean in “born again”?",
+      "choices": ["From water", "From above", "Twice", "In secret"],
+      "answer": 1,
+      "explanation": "The Greek word can mean “again” or “from above.”",
+      "ref": "John 3:3",
+      "page": 4
+    }
+  ],
+  "status": "draft"
+}

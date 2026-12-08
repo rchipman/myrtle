@@ -1,0 +1,94 @@
+{
+  "id": "bread-of-life",
+  "book": "john",
+  "arc": "signs",
+  "order": 6,
+  "title": "The bread of life",
+  "body": [
+    "Near Passover a large crowd follows Jesus to a hillside by the Sea of Galilee. Philip says two hundred denarii would not buy them each a bite. Andrew finds a boy with five barley loaves and two small fish. Jesus gives thanks and feeds about five thousand men, and twelve baskets of pieces are left over.",
+    "The next day the crowd finds him at Capernaum and asks for a sign. Our fathers ate manna in the wilderness, they say. Jesus answers that his Father gives the true bread from heaven. Then he says it plainly: “I am the bread of life.”",
+    "He goes further: whoever eats his flesh and drinks his blood has eternal life. Many disciples find this too hard and turn back. Jesus asks the Twelve if they want to leave too. Peter answers for them: Lord, to whom would we go? You have the words of eternal life."
+  ],
+  "heads": ["Bread from heaven", "To whom would we go?"],
+  "verses": ["John 6:9-13", "John 6:31-35", "John 6:66-69"],
+  "deeper": [
+    "“I am the bread of life” is the first of seven sayings in John where Jesus says “I am” with a picture: bread, light, the gate, the good shepherd, the resurrection, the way, and the vine.",
+    "Christians have long debated how to read the words about eating his flesh. Augustine and John Chrysostom tied them to the Lord's Supper, and Chrysostom urged taking them literally. Catholic writers read the passage as a promise kept at the Last Supper. Some modern scholars read the eating as a picture or metaphor rather than a sacrament."
+  ],
+  "quotes": [
+    {
+      "ref": "John 6:35",
+      "translation": "BSB",
+      "text": "Jesus answered, “I am the bread of life. Whoever comes to Me will never hunger, and whoever believes in Me will never thirst."
+    },
+    {
+      "ref": "John 6:68",
+      "translation": "BSB",
+      "text": "Simon Peter replied, “Lord, to whom would we go? You have the words of eternal life."
+    },
+    {
+      "ref": "John 6:9",
+      "translation": "BSB",
+      "text": "“Here is a boy with five barley loaves and two small fish. But what difference will these make among so many?”"
+    }
+  ],
+  "whereToRead": ["John 6:1-71", "Exod 16:11-15"],
+  "claims": [
+    {
+      "text": "Jesus fed about five thousand men with a boy's five barley loaves and two small fish, and twelve baskets of pieces were left.",
+      "certainty": "scripture",
+      "refs": ["John 6:9-13"]
+    },
+    {
+      "text": "In the synagogue at Capernaum Jesus said, “I am the bread of life,” and spoke of the manna in the wilderness.",
+      "certainty": "scripture",
+      "refs": ["John 6:31-35", "John 6:59"]
+    },
+    {
+      "text": "Many disciples turned back, and Peter said, “Lord, to whom would we go? You have the words of eternal life.”",
+      "certainty": "scripture",
+      "refs": ["John 6:66-68"]
+    },
+    {
+      "text": "John records seven “I am” sayings with pictures: bread, light, gate, good shepherd, resurrection, way, and vine.",
+      "certainty": "scripture",
+      "refs": [
+        "John 6:35",
+        "John 8:12",
+        "John 10:9",
+        "John 10:11",
+        "John 11:25",
+        "John 14:6",
+        "John 15:1"
+      ]
+    },
+    {
+      "text": "Whether Jesus' words about eating his flesh refer to the Eucharist is debated.",
+      "certainty": "debated",
+      "sources": ["wikipedia-bread-of-life-discourse"],
+      "positions": [
+        {
+          "label": "Eucharistic",
+          "text": "Augustine and John Chrysostom connected the words to the Eucharist; Catholic writers such as Friedrich Justus Knecht read them as a promise fulfilled at the Last Supper.",
+          "sources": ["wikipedia-bread-of-life-discourse"]
+        },
+        {
+          "label": "Metaphor",
+          "text": "Some modern scholars, such as Jan Heilmann, read the eating of flesh as a conceptual metaphor rather than a sacrament.",
+          "sources": ["wikipedia-bread-of-life-discourse"]
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "passages": ["John 6:1-71"],
+    "people": ["jesus", "peter", "moses"],
+    "places": ["sea-of-galilee", "capernaum"],
+    "themes": ["faith", "passover"]
+  },
+  "card": {
+    "summary": "Jesus feeds five thousand with five loaves and two fish, then tells the crowd, “I am the bread of life.”",
+    "quote": 0
+  },
+  "status": "draft"
+}

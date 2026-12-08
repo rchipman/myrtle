@@ -1,0 +1,42 @@
+{
+  "id": "john-chapter-13",
+  "book": "john",
+  "chapter": 13,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Who leaned back against Jesus to ask who would betray him?",
+      "choices": ["Peter", "The disciple whom Jesus loved", "Judas", "Thomas"],
+      "answer": 1,
+      "explanation": "The disciple whom Jesus loved was reclining at His side. Leaning back against Jesus, he asked, “Lord, who is it?”",
+      "ref": "John 13:23-25"
+    },
+    {
+      "id": "q2",
+      "prompt": "How did Jesus show who would betray him?",
+      "choices": [
+        "He pointed at him",
+        "He gave him a piece of bread he had dipped",
+        "He named him aloud",
+        "He washed his feet last"
+      ],
+      "answer": 1,
+      "explanation": "Then He dipped the morsel and gave it to Judas, the son of Simon Iscariot.",
+      "ref": "John 13:26"
+    },
+    {
+      "id": "q3",
+      "prompt": "What did Jesus tell Peter he would do before the rooster crowed?",
+      "choices": [
+        "Run away to Galilee",
+        "Deny him three times",
+        "Draw a sword",
+        "Fall asleep"
+      ],
+      "answer": 1,
+      "explanation": "Truly, truly, I tell you, before the rooster crows, you will deny Me three times.",
+      "ref": "John 13:38"
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,42 @@
+{
+  "id": "john-chapter-8",
+  "book": "john",
+  "chapter": 8,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What did Jesus say the truth would do?",
+      "choices": [
+        "Make you rich",
+        "Set you free",
+        "Make you strong",
+        "Bring you peace"
+      ],
+      "answer": 1,
+      "explanation": "Then you will know the truth, and the truth will set you free.",
+      "ref": "John 8:32"
+    },
+    {
+      "id": "q2",
+      "prompt": "Which ancestor did the crowd keep naming as their father?",
+      "choices": ["Moses", "David", "Abraham", "Jacob"],
+      "answer": 2,
+      "explanation": "“Abraham is our father,” they replied.",
+      "ref": "John 8:39"
+    },
+    {
+      "id": "q3",
+      "prompt": "What did the crowd do when Jesus said, “Before Abraham was born, I am”?",
+      "choices": [
+        "They picked up stones to throw at him",
+        "They worshiped him",
+        "They left quietly",
+        "They asked for a sign"
+      ],
+      "answer": 0,
+      "explanation": "At this, they picked up stones to throw at Him.",
+      "ref": "John 8:59"
+    }
+  ],
+  "status": "draft"
+}

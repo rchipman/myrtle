@@ -1,0 +1,64 @@
+{
+  "id": "my-lord-and-my-god-quiz",
+  "idea": "my-lord-and-my-god",
+  "book": "john",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What were Jesus' first words to the disciples behind locked doors?",
+      "choices": [
+        "“Do not be afraid”",
+        "“Peace be with you!”",
+        "“Why did you doubt?”",
+        "“Follow Me”"
+      ],
+      "answer": 1,
+      "explanation": "Jesus came and stood among them. “Peace be with you!” He said to them.",
+      "ref": "John 20:19",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What did Thomas say he needed before he would believe?",
+      "choices": [
+        "To hear Jesus speak",
+        "To see the nail marks and touch the wounds",
+        "To see an angel",
+        "To visit the tomb"
+      ],
+      "answer": 1,
+      "explanation": "“Unless I see the nail marks in His hands... and put my hand into His side, I will never believe.”",
+      "ref": "John 20:25",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "What did Thomas say when he saw Jesus?",
+      "choices": [
+        "“Rabboni!”",
+        "“It is a ghost!”",
+        "“My Lord and my God!”",
+        "“Lord, to whom would we go?”"
+      ],
+      "answer": 2,
+      "explanation": "Thomas replied, “My Lord and my God!”",
+      "ref": "John 20:28",
+      "page": 2
+    },
+    {
+      "id": "q4",
+      "prompt": "Why does John say he wrote his Gospel?",
+      "choices": [
+        "To record the law",
+        "So that you may believe and have life in Jesus' name",
+        "To list the kings of Israel",
+        "To answer the Pharisees"
+      ],
+      "answer": 1,
+      "explanation": "These are written so that you may believe that Jesus is the Christ, the Son of God, and that by believing you may have life in His name.",
+      "ref": "John 20:31",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

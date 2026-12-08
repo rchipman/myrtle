@@ -1,0 +1,59 @@
+{
+  "id": "it-is-finished-quiz",
+  "idea": "it-is-finished",
+  "book": "john",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "In which languages was the notice on the cross written?",
+      "choices": [
+        "Hebrew, Latin and Greek",
+        "Aramaic and Egyptian",
+        "Latin only",
+        "Greek and Persian"
+      ],
+      "answer": 0,
+      "explanation": "It was written in Hebrew, Latin, and Greek.",
+      "ref": "John 19:20",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What did Jesus say to his mother from the cross?",
+      "choices": [
+        "“Go back to Nazareth”",
+        "“Woman, here is your son”",
+        "“Do not weep for me”",
+        "“Pray for them”"
+      ],
+      "answer": 1,
+      "explanation": "He said to His mother, “Woman, here is your son.”",
+      "ref": "John 19:26",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "What were Jesus' last words in John's account?",
+      "choices": [
+        "“Father, forgive them”",
+        "“It is finished”",
+        "“Into Your hands”",
+        "“Peace be with you”"
+      ],
+      "answer": 1,
+      "explanation": "When Jesus had received the sour wine, He said, “It is finished.”",
+      "ref": "John 19:30",
+      "page": 3
+    },
+    {
+      "id": "q4",
+      "prompt": "Who brought about seventy-five pounds of myrrh and aloes for the burial?",
+      "choices": ["Peter", "Mary Magdalene", "Nicodemus", "Lazarus"],
+      "answer": 2,
+      "explanation": "Nicodemus... also brought a mixture of myrrh and aloes, about seventy-five pounds.",
+      "ref": "John 19:39",
+      "page": 4
+    }
+  ],
+  "status": "draft"
+}

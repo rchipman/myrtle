@@ -1,0 +1,64 @@
+{
+  "id": "what-is-truth-quiz",
+  "idea": "what-is-truth",
+  "book": "john",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What happened when Jesus said “I am He” to the soldiers?",
+      "choices": [
+        "They ran away",
+        "They drew back and fell to the ground",
+        "They knelt and worshiped",
+        "They arrested Peter instead"
+      ],
+      "answer": 1,
+      "explanation": "When Jesus said, “I am He,” they drew back and fell to the ground.",
+      "ref": "John 18:6",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What happened right after Peter's third denial?",
+      "choices": [
+        "The temple curtain tore",
+        "A rooster crowed",
+        "Jesus looked at him",
+        "Peter ran to the tomb"
+      ],
+      "answer": 1,
+      "explanation": "Peter denied it once more, and immediately a rooster crowed.",
+      "ref": "John 18:27",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "What did Jesus tell Pilate about his kingdom?",
+      "choices": [
+        "It would begin at Passover",
+        "It is not of this world",
+        "It belonged to Caesar",
+        "It was in Galilee"
+      ],
+      "answer": 1,
+      "explanation": "“My kingdom is not of this world.”",
+      "ref": "John 18:36",
+      "page": 3
+    },
+    {
+      "id": "q4",
+      "prompt": "Which scene of John is on P52, one of the oldest known scraps of the Gospel?",
+      "choices": [
+        "The wedding at Cana",
+        "Jesus before Pilate",
+        "The feeding of the five thousand",
+        "Breakfast by the sea"
+      ],
+      "answer": 1,
+      "explanation": "P52 preserves parts of John 18:31-33 and 37-38, from Jesus' trial before Pilate.",
+      "ref": "John 18:31-38",
+      "page": 6
+    }
+  ],
+  "status": "draft"
+}

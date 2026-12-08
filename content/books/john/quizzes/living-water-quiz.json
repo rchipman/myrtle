@@ -1,0 +1,64 @@
+{
+  "id": "living-water-quiz",
+  "idea": "living-water",
+  "book": "john",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Where did Jesus sit down to rest in Samaria?",
+      "choices": [
+        "By the Jordan River",
+        "By Jacob's well",
+        "In the synagogue",
+        "Under a fig tree"
+      ],
+      "answer": 1,
+      "explanation": "Jacob's well was there, and Jesus, weary from His journey, sat down by the well.",
+      "ref": "John 4:6",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What did Jesus say about the water he gives?",
+      "choices": [
+        "It must be drawn at dawn",
+        "Whoever drinks it will never thirst",
+        "It comes from the temple",
+        "It is only for Israel"
+      ],
+      "answer": 1,
+      "explanation": "Whoever drinks the water I give him will never thirst.",
+      "ref": "John 4:14",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "What did the woman leave behind when she went back to town?",
+      "choices": [
+        "Her water jar",
+        "Her cloak",
+        "Her sandals",
+        "Her bucket and rope"
+      ],
+      "answer": 0,
+      "explanation": "The woman left her water jar, went back into the town, and said to the people, “Come, see a man...”",
+      "ref": "John 4:28",
+      "page": 4
+    },
+    {
+      "id": "q4",
+      "prompt": "By what name do Eastern Orthodox Christians honor the woman at the well?",
+      "choices": [
+        "Saint Helena",
+        "Saint Photini",
+        "Saint Lydia",
+        "Saint Thecla"
+      ],
+      "answer": 1,
+      "explanation": "Orthodox tradition calls her Saint Photini, “the enlightened one.”",
+      "ref": "John 4:39",
+      "page": 6
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,42 @@
+{
+  "id": "john-chapter-20",
+  "book": "john",
+  "chapter": 20,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Which disciple reached the tomb first?",
+      "choices": ["Peter", "Thomas", "The other disciple", "Andrew"],
+      "answer": 2,
+      "explanation": "The two were running together, but the other disciple outran Peter and reached the tomb first.",
+      "ref": "John 20:4"
+    },
+    {
+      "id": "q2",
+      "prompt": "What did Mary see when she looked into the tomb?",
+      "choices": [
+        "Two angels in white",
+        "Roman guards",
+        "Peter weeping",
+        "A young man in a robe"
+      ],
+      "answer": 0,
+      "explanation": "And she saw two angels in white sitting where the body of Jesus had lain.",
+      "ref": "John 20:12"
+    },
+    {
+      "id": "q3",
+      "prompt": "What did Jesus do when he said, “Receive the Holy Spirit”?",
+      "choices": [
+        "Laid his hands on them",
+        "Breathed on them",
+        "Broke bread",
+        "Raised his hands to heaven"
+      ],
+      "answer": 1,
+      "explanation": "When He had said this, He breathed on them and said, “Receive the Holy Spirit.”",
+      "ref": "John 20:22"
+    }
+  ],
+  "status": "draft"
+}

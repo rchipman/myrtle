@@ -1,0 +1,47 @@
+{
+  "id": "john-chapter-21",
+  "book": "john",
+  "chapter": 21,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What did Peter say when he decided what to do in Galilee?",
+      "choices": [
+        "“Let us go to Jerusalem”",
+        "“Let us pray”",
+        "“I am going fishing”",
+        "“Let us wait here”"
+      ],
+      "answer": 2,
+      "explanation": "“I am going fishing,” said Simon Peter.",
+      "ref": "John 21:3"
+    },
+    {
+      "id": "q2",
+      "prompt": "What did Peter do when he heard, “It is the Lord!”?",
+      "choices": [
+        "Hid in the boat",
+        "Put on his outer garment and jumped into the sea",
+        "Rowed faster",
+        "Fell asleep"
+      ],
+      "answer": 1,
+      "explanation": "As soon as Simon Peter heard that it was the Lord, he put on his outer garment and jumped into the sea.",
+      "ref": "John 21:7"
+    },
+    {
+      "id": "q3",
+      "prompt": "What does John say about all the other things Jesus did?",
+      "choices": [
+        "They were kept secret",
+        "They were written in the law",
+        "They were forgotten",
+        "The world could not contain the books if every one were written"
+      ],
+      "answer": 3,
+      "explanation": "If all of them were written down, I suppose that not even the world itself would have space for the books that would be written.",
+      "ref": "John 21:25"
+    }
+  ],
+  "status": "draft"
+}

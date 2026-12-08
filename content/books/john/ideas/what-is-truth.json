@@ -1,0 +1,80 @@
+{
+  "id": "what-is-truth",
+  "book": "john",
+  "arc": "glory",
+  "order": 12,
+  "title": "What is truth?",
+  "body": [
+    "In a garden across the Kidron Valley, Judas arrives with soldiers and officers carrying torches. Jesus steps forward and says, “I am He,” and they fall back to the ground. Peter draws a sword and cuts off a servant's ear, but Jesus tells him to put it away. They bind Jesus and take him to the high priest.",
+    "Peter follows into the high priest's courtyard and warms himself by a charcoal fire. Three times he is asked if he is one of Jesus' disciples. Three times he says he is not, and a rooster crows.",
+    "At dawn Jesus is taken to the Roman governor, Pontius Pilate. Are you the King of the Jews? Pilate asks. My kingdom is not of this world, Jesus answers. I came to testify to the truth. “What is truth?” Pilate asks, and goes out to say he finds no charge against him.",
+    "Pilate has Jesus flogged. Soldiers crown him with thorns and dress him in purple. Pilate brings him out and says, “Here is the man!” He tries to release him, but the chief priests shout for crucifixion, and Pilate hands him over."
+  ],
+  "heads": ["Three denials", "Before Pilate", "Here is the man"],
+  "verses": ["John 18:4-6", "John 18:25-27", "John 18:36-38", "John 19:4-6"],
+  "deeper": [
+    "Pilate's question, in Latin Quid est veritas?, has been read in many ways. He may have been mocking the trial, or musing that truth is hard to pin down. Francis Bacon opened his essay Of Truth with “jesting Pilate,” who would not stay for an answer. The painter Nikolai Ge made the scene in 1890.",
+    "One of the oldest known scraps of John holds a few lines of this very scene, from John 18:31-33 and 37-38. Called P52, it is kept in Manchester, England. It is usually dated to the first half of the 2nd century, though some recent research places it nearer the year 200."
+  ],
+  "quotes": [
+    {
+      "ref": "John 18:38",
+      "translation": "BSB",
+      "text": "“What is truth?” Pilate asked. And having said this, he went out again to the Jews and told them, “I find no basis for a charge against Him."
+    },
+    {
+      "ref": "John 18:36",
+      "translation": "BSB",
+      "text": "Jesus answered, “My kingdom is not of this world; if it were, My servants would fight to prevent My arrest by the Jews. But now My kingdom is not of this realm.”"
+    },
+    {
+      "ref": "John 19:5",
+      "translation": "BSB",
+      "text": "When Jesus came out wearing the crown of thorns and the purple robe, Pilate said to them, “Here is the man!”"
+    }
+  ],
+  "whereToRead": ["John 18:1-19:16"],
+  "claims": [
+    {
+      "text": "When the soldiers came for Jesus in the garden he said, “I am He,” and they drew back and fell to the ground. Peter cut off the ear of the high priest's servant Malchus.",
+      "certainty": "scripture",
+      "refs": ["John 18:4-11"]
+    },
+    {
+      "text": "Peter denied three times that he was Jesus' disciple, and a rooster crowed.",
+      "certainty": "scripture",
+      "refs": ["John 18:17", "John 18:25-27"]
+    },
+    {
+      "text": "Jesus told Pilate his kingdom is not of this world and that he came to testify to the truth; Pilate asked, “What is truth?”",
+      "certainty": "scripture",
+      "refs": ["John 18:36-38"]
+    },
+    {
+      "text": "Pilate had Jesus flogged, said he found no basis for a charge, and then handed him over to be crucified.",
+      "certainty": "scripture",
+      "refs": ["John 19:1-16"]
+    },
+    {
+      "text": "John 18:38 has been read as Pilate jesting that the trial was a mockery, or as a sincere reflection that truth is hard to ascertain. Francis Bacon's essay Of Truth opens with it, and Nikolai Ge painted the scene in 1890.",
+      "certainty": "tradition",
+      "sources": ["wikipedia-quid-est-veritas"]
+    },
+    {
+      "text": "Rylands Papyrus P52, held in Manchester, preserves parts of John 18:31-33 and 18:37-38. It is usually dated to the first half of the 2nd century; some recent research points nearer 200.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-rylands-p52"]
+    }
+  ],
+  "tags": {
+    "passages": ["John 18:1-19:16"],
+    "people": ["jesus", "peter", "judas-iscariot", "pontius-pilate"],
+    "places": ["jerusalem"],
+    "themes": ["kingdom-of-god"]
+  },
+  "card": {
+    "summary": "Arrested and denied by Peter, Jesus stands before Pilate and says he came to testify to the truth. “What is truth?” Pilate asks.",
+    "quote": 1
+  },
+  "status": "draft"
+}

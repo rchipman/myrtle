@@ -1,0 +1,59 @@
+{
+  "id": "bread-of-life-quiz",
+  "idea": "bread-of-life",
+  "book": "john",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What food did the boy have?",
+      "choices": [
+        "Seven loaves and a few fish",
+        "Five barley loaves and two small fish",
+        "Figs and cheese",
+        "Twelve loaves"
+      ],
+      "answer": 1,
+      "explanation": "Here is a boy with five barley loaves and two small fish.",
+      "ref": "John 6:9",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "How many baskets of leftover pieces were gathered?",
+      "choices": ["Three", "Seven", "Twelve", "Forty"],
+      "answer": 2,
+      "explanation": "They filled twelve baskets with the pieces of the five barley loaves.",
+      "ref": "John 6:13",
+      "page": 1
+    },
+    {
+      "id": "q3",
+      "prompt": "Which Old Testament food did the crowd bring up?",
+      "choices": [
+        "The manna in the wilderness",
+        "The quail at Kibroth",
+        "Elijah's bread from the ravens",
+        "The Passover lamb"
+      ],
+      "answer": 0,
+      "explanation": "Our fathers ate the manna in the wilderness.",
+      "ref": "John 6:31",
+      "page": 2
+    },
+    {
+      "id": "q4",
+      "prompt": "What did Peter say when Jesus asked if the Twelve wanted to leave?",
+      "choices": [
+        "“We will go back to fishing”",
+        "“Show us a sign first”",
+        "“Lord, to whom would we go?”",
+        "“Let us go with John”"
+      ],
+      "answer": 2,
+      "explanation": "Simon Peter replied, “Lord, to whom would we go? You have the words of eternal life.”",
+      "ref": "John 6:68",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

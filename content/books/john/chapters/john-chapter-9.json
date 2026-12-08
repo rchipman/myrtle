@@ -1,0 +1,47 @@
+{
+  "id": "john-chapter-9",
+  "book": "john",
+  "chapter": 9,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Why were the blind man's parents afraid to answer the Pharisees?",
+      "choices": [
+        "They had not seen the healing",
+        "They were Samaritans",
+        "They owed money to the temple",
+        "Anyone who confessed Jesus as Christ would be put out of the synagogue"
+      ],
+      "answer": 3,
+      "explanation": "The Jews had already determined that anyone who confessed Jesus as the Christ would be put out of the synagogue.",
+      "ref": "John 9:22"
+    },
+    {
+      "id": "q2",
+      "prompt": "What did the parents tell the Pharisees to do?",
+      "choices": [
+        "Ask Jesus",
+        "Ask their son, who was old enough to speak for himself",
+        "Ask the priest",
+        "Wait until the Sabbath was over"
+      ],
+      "answer": 1,
+      "explanation": "Ask him. He is old enough to speak for himself.",
+      "ref": "John 9:21"
+    },
+    {
+      "id": "q3",
+      "prompt": "What did the man do when Jesus told him he was the Son of Man?",
+      "choices": [
+        "He went home",
+        "He asked for proof",
+        "He said, “Lord, I believe,” and worshiped him",
+        "He ran to tell his parents"
+      ],
+      "answer": 2,
+      "explanation": "“Lord, I believe,” he said. And he worshiped Jesus.",
+      "ref": "John 9:38"
+    }
+  ],
+  "status": "draft"
+}

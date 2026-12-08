@@ -1,0 +1,47 @@
+{
+  "id": "john-chapter-5",
+  "book": "john",
+  "chapter": 5,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "How long had the man at the Pool of Bethesda been disabled?",
+      "choices": [
+        "Twelve years",
+        "Eighteen years",
+        "Since birth",
+        "Thirty-eight years"
+      ],
+      "answer": 3,
+      "explanation": "One man there had been an invalid for thirty-eight years.",
+      "ref": "John 5:5"
+    },
+    {
+      "id": "q2",
+      "prompt": "What did Jesus tell the man to do?",
+      "choices": [
+        "Get up, pick up his mat, and walk",
+        "Wash in the pool",
+        "Go show himself to the priest",
+        "Wait for the water to stir"
+      ],
+      "answer": 0,
+      "explanation": "Then Jesus told him, “Get up, pick up your mat, and walk.”",
+      "ref": "John 5:8"
+    },
+    {
+      "id": "q3",
+      "prompt": "Why did the leaders object when they saw the healed man?",
+      "choices": [
+        "He was a Samaritan",
+        "It was the Sabbath and he was carrying his mat",
+        "He had no money for an offering",
+        "He was in the temple"
+      ],
+      "answer": 1,
+      "explanation": "It is the Sabbath! It is unlawful for you to carry your mat.",
+      "ref": "John 5:10"
+    }
+  ],
+  "status": "draft"
+}

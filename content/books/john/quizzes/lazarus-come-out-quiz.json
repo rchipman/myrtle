@@ -1,0 +1,59 @@
+{
+  "id": "lazarus-come-out-quiz",
+  "idea": "lazarus-come-out",
+  "book": "john",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "How long had Lazarus been in the tomb when Jesus arrived?",
+      "choices": ["One day", "Three days", "Four days", "A week"],
+      "answer": 2,
+      "explanation": "Jesus found that Lazarus had already spent four days in the tomb.",
+      "ref": "John 11:17",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What did Jesus tell Martha he is?",
+      "choices": [
+        "The light of the world",
+        "The resurrection and the life",
+        "The bread of life",
+        "The true vine"
+      ],
+      "answer": 1,
+      "explanation": "“I am the resurrection and the life. Whoever believes in Me will live, even though he dies.”",
+      "ref": "John 11:25",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "How did Lazarus come out of the tomb?",
+      "choices": [
+        "Carried by his sisters",
+        "With hands and feet bound in strips of linen",
+        "Dressed in white",
+        "Through a back opening"
+      ],
+      "answer": 1,
+      "explanation": "The man who had been dead came out with his hands and feet bound in strips of linen.",
+      "ref": "John 11:44",
+      "page": 3
+    },
+    {
+      "id": "q4",
+      "prompt": "What happened among the chief priests and Pharisees after this sign?",
+      "choices": [
+        "They believed in Jesus",
+        "They plotted to kill him",
+        "They left Jerusalem",
+        "They asked Lazarus to teach them"
+      ],
+      "answer": 1,
+      "explanation": "So from that day on they plotted to kill Him.",
+      "ref": "John 11:53",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,59 @@
+{
+  "id": "the-way-the-truth-and-the-life-quiz",
+  "idea": "the-way-the-truth-and-the-life",
+  "book": "john",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Which disciple said, “We do not know where You are going, so how can we know the way?”",
+      "choices": ["Peter", "Thomas", "Philip", "Judas Iscariot"],
+      "answer": 1,
+      "explanation": "“Lord,” said Thomas, “we do not know where You are going, so how can we know the way?”",
+      "ref": "John 14:5",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "How did Jesus answer him?",
+      "choices": [
+        "“Follow the river”",
+        "“Ask the Spirit”",
+        "“I am the way and the truth and the life”",
+        "“Wait in Jerusalem”"
+      ],
+      "answer": 2,
+      "explanation": "Jesus answered, “I am the way and the truth and the life.”",
+      "ref": "John 14:6",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "Whom did Jesus say the Father would send to be with the disciples forever?",
+      "choices": [
+        "Another Advocate, the Spirit of truth",
+        "An angel",
+        "Elijah",
+        "A new high priest"
+      ],
+      "answer": 0,
+      "explanation": "He will give you another Advocate to be with you forever, the Spirit of truth.",
+      "ref": "John 14:16-17",
+      "page": 3
+    },
+    {
+      "id": "q4",
+      "prompt": "In the picture of the vine, who are the branches?",
+      "choices": [
+        "The prophets",
+        "The disciples",
+        "The angels",
+        "The kings of Israel"
+      ],
+      "answer": 1,
+      "explanation": "“I am the vine and you are the branches.”",
+      "ref": "John 15:5",
+      "page": 4
+    }
+  ],
+  "status": "draft"
+}

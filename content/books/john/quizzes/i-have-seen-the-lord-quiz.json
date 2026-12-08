@@ -1,0 +1,59 @@
+{
+  "id": "i-have-seen-the-lord-quiz",
+  "idea": "i-have-seen-the-lord",
+  "book": "john",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What did Mary Magdalene find when she came to the tomb?",
+      "choices": [
+        "Soldiers asleep",
+        "The stone removed from the entrance",
+        "The other women already there",
+        "The tomb sealed shut"
+      ],
+      "answer": 1,
+      "explanation": "She saw that the stone had been removed from the entrance.",
+      "ref": "John 20:1",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "Who did Mary at first think Jesus was?",
+      "choices": ["An angel", "The gardener", "Peter", "A soldier"],
+      "answer": 1,
+      "explanation": "Thinking He was the gardener, she said, “Sir, if you have carried Him off, tell me where.”",
+      "ref": "John 20:15",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "When did Mary recognize Jesus?",
+      "choices": [
+        "When he broke bread",
+        "When he said her name",
+        "When she saw his hands",
+        "When the angels told her"
+      ],
+      "answer": 1,
+      "explanation": "Jesus said to her, “Mary.” She turned and said to Him in Hebrew, “Rabboni!”",
+      "ref": "John 20:16",
+      "page": 2
+    },
+    {
+      "id": "q4",
+      "prompt": "What title did medieval writers give Mary Magdalene?",
+      "choices": [
+        "Mother of the church",
+        "Apostle to the apostles",
+        "Queen of heaven",
+        "First bishop"
+      ],
+      "answer": 1,
+      "explanation": "From the 1100s writers called her “the apostle to the apostles.”",
+      "ref": "John 20:18",
+      "page": 4
+    }
+  ],
+  "status": "draft"
+}

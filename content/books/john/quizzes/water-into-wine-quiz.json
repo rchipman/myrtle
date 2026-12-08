@@ -1,0 +1,64 @@
+{
+  "id": "water-into-wine-quiz",
+  "idea": "water-into-wine",
+  "book": "john",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What did Mary tell the servants at the wedding?",
+      "choices": [
+        "“Fetch more wine from the town”",
+        "“Do whatever He tells you”",
+        "“Ask the bridegroom”",
+        "“Wait until evening”"
+      ],
+      "answer": 1,
+      "explanation": "His mother said to the servants, “Do whatever He tells you.”",
+      "ref": "John 2:5",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What were the six stone jars used for?",
+      "choices": [
+        "Storing wine",
+        "Jewish rites of purification",
+        "Carrying oil",
+        "Collecting rain"
+      ],
+      "answer": 1,
+      "explanation": "Six stone water jars had been set there for the Jewish rites of purification.",
+      "ref": "John 2:6",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "What surprised the master of the banquet?",
+      "choices": [
+        "The jars were empty",
+        "The bridegroom had saved the fine wine until now",
+        "Jesus had left",
+        "The wine was mixed with water"
+      ],
+      "answer": 1,
+      "explanation": "“Everyone serves the fine wine first... But you have saved the fine wine until now!”",
+      "ref": "John 2:10",
+      "page": 2
+    },
+    {
+      "id": "q4",
+      "prompt": "What does John call what happened at Cana?",
+      "choices": [
+        "The first of Jesus' signs",
+        "His last miracle",
+        "A parable",
+        "A dream"
+      ],
+      "answer": 0,
+      "explanation": "Jesus performed this, the first of His signs, at Cana in Galilee.",
+      "ref": "John 2:11",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

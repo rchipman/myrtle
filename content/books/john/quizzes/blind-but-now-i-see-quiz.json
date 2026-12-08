@@ -1,0 +1,64 @@
+{
+  "id": "blind-but-now-i-see-quiz",
+  "idea": "blind-but-now-i-see",
+  "book": "john",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What did the disciples ask about the man born blind?",
+      "choices": [
+        "Who would heal him",
+        "Who sinned, this man or his parents",
+        "Why he begged at the temple",
+        "Where his family lived"
+      ],
+      "answer": 1,
+      "explanation": "“Rabbi, who sinned, this man or his parents, that he was born blind?”",
+      "ref": "John 9:2",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "Where did Jesus send the man to wash?",
+      "choices": [
+        "The Jordan River",
+        "The Pool of Bethesda",
+        "The Pool of Siloam",
+        "Jacob's well"
+      ],
+      "answer": 2,
+      "explanation": "“Go, wash in the Pool of Siloam” (which means “Sent”).",
+      "ref": "John 9:7",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "What did the man say he knew for sure?",
+      "choices": [
+        "That Jesus was Elijah",
+        "That he was blind, but now he sees",
+        "That the Pharisees were right",
+        "That the Sabbath was broken"
+      ],
+      "answer": 1,
+      "explanation": "“There is one thing I do know: I was blind, but now I see!”",
+      "ref": "John 9:25",
+      "page": 3
+    },
+    {
+      "id": "q4",
+      "prompt": "How was the Pool of Siloam found again in 2004?",
+      "choices": [
+        "By divers in the Dead Sea",
+        "During digging for a sewer",
+        "In an old map in Rome",
+        "By a shepherd looking for a goat"
+      ],
+      "answer": 1,
+      "explanation": "Workers digging for a sewer struck its stone steps.",
+      "ref": "John 9:7",
+      "page": 4
+    }
+  ],
+  "status": "draft"
+}

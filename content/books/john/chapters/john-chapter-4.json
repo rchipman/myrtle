@@ -1,0 +1,47 @@
+{
+  "id": "john-chapter-4",
+  "book": "john",
+  "chapter": 4,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Why had Jesus' disciples gone into the town while he waited at the well?",
+      "choices": [
+        "To find a boat",
+        "To buy food",
+        "To find the woman's husband",
+        "To fetch the rest of the disciples"
+      ],
+      "answer": 1,
+      "explanation": "His disciples had gone into the town to buy food.",
+      "ref": "John 4:8"
+    },
+    {
+      "id": "q2",
+      "prompt": "What did Jesus tell the disciples was his food?",
+      "choices": [
+        "Bread from heaven",
+        "Fish from the lake",
+        "To do the will of the One who sent him",
+        "Prayer and fasting"
+      ],
+      "answer": 2,
+      "explanation": "My food is to do the will of Him who sent Me and to finish His work.",
+      "ref": "John 4:34"
+    },
+    {
+      "id": "q3",
+      "prompt": "How was the royal official's son in Capernaum healed?",
+      "choices": [
+        "Jesus spoke the word from a distance",
+        "Jesus touched him",
+        "He washed in a pool",
+        "His father put Jesus' cloak on him"
+      ],
+      "answer": 0,
+      "explanation": "“Go,” said Jesus. “Your son will live.” The man took Jesus at His word and departed.",
+      "ref": "John 4:50"
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,49 @@
+{
+  "id": "come-and-see-quiz",
+  "idea": "come-and-see",
+  "book": "john",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What did John the Baptist call Jesus when he saw him coming?",
+      "choices": [
+        "The Son of David",
+        "The Lamb of God",
+        "The Prophet like Moses",
+        "The Light of Israel"
+      ],
+      "answer": 1,
+      "explanation": "John saw Jesus and said, “Look, the Lamb of God, who takes away the sin of the world!”",
+      "ref": "John 1:29",
+      "page": 2
+    },
+    {
+      "id": "q2",
+      "prompt": "What did Jesus say to the two disciples who asked where he was staying?",
+      "choices": ["“Follow me later”", "“Go back to John”", "“Come and see”"],
+      "answer": 2,
+      "explanation": "“Come and see,” He replied, and they spent that day with Him.",
+      "ref": "John 1:39",
+      "page": 3
+    },
+    {
+      "id": "q3",
+      "prompt": "What new name did Jesus give Simon?",
+      "choices": ["Cephas, or Peter", "Didymus", "Boanerges", "Barnabas"],
+      "answer": 0,
+      "explanation": "“You are Simon son of John. You will be called Cephas” (which is translated as Peter).",
+      "ref": "John 1:42",
+      "page": 3
+    },
+    {
+      "id": "q4",
+      "prompt": "Who asked whether anything good could come from Nazareth?",
+      "choices": ["Andrew", "Philip", "John the Baptist", "Nathanael"],
+      "answer": 3,
+      "explanation": "“Can anything good come from Nazareth?” Nathanael asked.",
+      "ref": "John 1:46",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}
