@@ -1,0 +1,47 @@
+{
+  "id": "matthew-chapter-24",
+  "book": "matthew",
+  "chapter": 24,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What did Jesus say would happen to the temple buildings?",
+      "choices": [
+        "They would be made bigger",
+        "Not one stone would be left on another",
+        "They would be covered in gold",
+        "They would be moved to Galilee"
+      ],
+      "answer": 1,
+      "explanation": "Not one stone here will be left on another; every one will be thrown down.",
+      "ref": "Matt 24:2"
+    },
+    {
+      "id": "q2",
+      "prompt": "Where did Jesus sit when the disciples asked about the end of the age?",
+      "choices": [
+        "In the temple",
+        "In a boat",
+        "On the Mount of Olives",
+        "In Capernaum"
+      ],
+      "answer": 2,
+      "explanation": "While Jesus was sitting on the Mount of Olives, the disciples came to Him privately.",
+      "ref": "Matt 24:3"
+    },
+    {
+      "id": "q3",
+      "prompt": "What did Jesus say about the day and hour of his coming?",
+      "choices": [
+        "No one knows, not even the angels",
+        "It is written in Daniel",
+        "It will come in one year",
+        "Only the priests know"
+      ],
+      "answer": 0,
+      "explanation": "No one knows about that day or hour, not even the angels in heaven, nor the Son, but only the Father.",
+      "ref": "Matt 24:36"
+    }
+  ],
+  "status": "draft"
+}

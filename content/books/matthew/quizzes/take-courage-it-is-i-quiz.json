@@ -1,0 +1,59 @@
+{
+  "id": "take-courage-it-is-i-quiz",
+  "idea": "take-courage-it-is-i",
+  "book": "matthew",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "When did Jesus come to the disciples walking on the sea?",
+      "choices": [
+        "At noon",
+        "In the fourth watch of the night",
+        "At sunset",
+        "At the third hour"
+      ],
+      "answer": 1,
+      "explanation": "During the fourth watch of the night, Jesus went out to them, walking on the sea.",
+      "ref": "Matt 14:25",
+      "page": 2
+    },
+    {
+      "id": "q2",
+      "prompt": "What did the disciples think Jesus was when they first saw him?",
+      "choices": ["An angel", "Elijah", "A fisherman", "A ghost"],
+      "answer": 3,
+      "explanation": "They were terrified. “It's a ghost!” they said, and cried out in fear.",
+      "ref": "Matt 14:26",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "Why did Peter begin to sink?",
+      "choices": [
+        "He saw the strength of the wind and was afraid",
+        "He was carrying a net",
+        "Jesus told him to go back",
+        "A wave hit the boat"
+      ],
+      "answer": 0,
+      "explanation": "When he saw the strength of the wind, he was afraid and, beginning to sink, cried out, “Lord, save me!”",
+      "ref": "Matt 14:30",
+      "page": 3
+    },
+    {
+      "id": "q4",
+      "prompt": "What did those in the boat say afterward?",
+      "choices": [
+        "“Who can this be?”",
+        "“Let us go back to shore”",
+        "“Truly You are the Son of God!”",
+        "“Teacher, we are perishing”"
+      ],
+      "answer": 2,
+      "explanation": "Those who were in the boat worshiped Him, saying, “Truly You are the Son of God!”",
+      "ref": "Matt 14:33",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

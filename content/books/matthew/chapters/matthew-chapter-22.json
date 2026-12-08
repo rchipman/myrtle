@@ -1,0 +1,42 @@
+{
+  "id": "matthew-chapter-22",
+  "book": "matthew",
+  "chapter": 22,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What happened to the guest who came to the wedding banquet without wedding clothes?",
+      "choices": [
+        "He was given a robe",
+        "He was thrown into the outer darkness",
+        "He was made to serve",
+        "He was seated last"
+      ],
+      "answer": 1,
+      "explanation": "Tie him hand and foot, and throw him into the outer darkness.",
+      "ref": "Matt 22:13"
+    },
+    {
+      "id": "q2",
+      "prompt": "Whose image was on the coin used to pay taxes?",
+      "choices": ["Herod's", "Caesar's", "Moses'", "The high priest's"],
+      "answer": 1,
+      "explanation": "“Caesar's,” they answered. So Jesus told them, “Give to Caesar what is Caesar's, and to God what is God's.”",
+      "ref": "Matt 22:21"
+    },
+    {
+      "id": "q3",
+      "prompt": "Which did Jesus call the greatest commandment?",
+      "choices": [
+        "Keep the Sabbath holy",
+        "Honor your father and mother",
+        "Do not steal",
+        "Love the Lord your God with all your heart, soul and mind"
+      ],
+      "answer": 3,
+      "explanation": "Love the Lord your God with all your heart and with all your soul and with all your mind. This is the first and greatest commandment.",
+      "ref": "Matt 22:37-38"
+    }
+  ],
+  "status": "draft"
+}

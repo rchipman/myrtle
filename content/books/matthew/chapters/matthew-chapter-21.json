@@ -1,0 +1,37 @@
+{
+  "id": "matthew-chapter-21",
+  "book": "matthew",
+  "chapter": 21,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What did Jesus ride into Jerusalem?",
+      "choices": ["A horse", "A chariot", "A donkey and a colt", "A camel"],
+      "answer": 2,
+      "explanation": "They brought the donkey and the colt and laid their cloaks on them, and Jesus sat on them.",
+      "ref": "Matt 21:7"
+    },
+    {
+      "id": "q2",
+      "prompt": "What happened to the fig tree that had no fruit?",
+      "choices": [
+        "It withered at once",
+        "It grew fruit overnight",
+        "It was cut down by the disciples",
+        "It was sold"
+      ],
+      "answer": 0,
+      "explanation": "“May you never bear fruit again!” And immediately the tree withered.",
+      "ref": "Matt 21:19"
+    },
+    {
+      "id": "q3",
+      "prompt": "In the parable of the tenants, whom did the tenants kill last?",
+      "choices": ["The owner", "A priest", "A traveler", "The owner's son"],
+      "answer": 3,
+      "explanation": "They seized the son, threw him out of the vineyard, and killed him.",
+      "ref": "Matt 21:39"
+    }
+  ],
+  "status": "draft"
+}

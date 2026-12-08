@@ -1,0 +1,54 @@
+{
+  "id": "a-tax-collector-called-matthew-quiz",
+  "idea": "a-tax-collector-called-matthew",
+  "book": "matthew",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Where was Matthew when Jesus called him?",
+      "choices": [
+        "Mending nets by the lake",
+        "Praying in the synagogue",
+        "Sitting at the tax booth",
+        "Working in a vineyard"
+      ],
+      "answer": 2,
+      "explanation": "He saw a man named Matthew sitting at the tax booth.",
+      "ref": "Matt 9:9",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What did the Pharisees object to?",
+      "choices": [
+        "Jesus healing on the Sabbath",
+        "Jesus teaching in the temple",
+        "Jesus paying taxes",
+        "Jesus eating with tax collectors and sinners"
+      ],
+      "answer": 3,
+      "explanation": "They asked why your Teacher eats with tax collectors and sinners.",
+      "ref": "Matt 9:11",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "Which prophet did Jesus quote: “I desire mercy, not sacrifice”?",
+      "choices": ["Isaiah", "Hosea", "Jeremiah", "Micah"],
+      "answer": 1,
+      "explanation": "The words come from Hosea 6:6.",
+      "ref": "Matt 9:13",
+      "page": 2
+    },
+    {
+      "id": "q4",
+      "prompt": "What do Mark and Luke call the tax collector?",
+      "choices": ["Zacchaeus", "Simon", "Levi", "Thaddaeus"],
+      "answer": 2,
+      "explanation": "Mark and Luke tell the same call of a tax collector named Levi.",
+      "ref": "Mark 2:14",
+      "page": 4
+    }
+  ],
+  "status": "draft"
+}

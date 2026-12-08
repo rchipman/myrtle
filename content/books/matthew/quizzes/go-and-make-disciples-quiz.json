@@ -1,0 +1,64 @@
+{
+  "id": "go-and-make-disciples-quiz",
+  "idea": "go-and-make-disciples",
+  "book": "matthew",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Who went to see the tomb at dawn?",
+      "choices": [
+        "Mary Magdalene and the other Mary",
+        "Peter and John",
+        "Joseph of Arimathea",
+        "The chief priests"
+      ],
+      "answer": 0,
+      "explanation": "Mary Magdalene and the other Mary went to see the tomb.",
+      "ref": "Matt 28:1",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What did the chief priests pay the guards to say?",
+      "choices": [
+        "That an angel had come",
+        "That Jesus was still in the tomb",
+        "That the disciples stole the body while they slept",
+        "That the stone never moved"
+      ],
+      "answer": 2,
+      "explanation": "“You are to say, ‘His disciples came by night and stole Him away while we were asleep.’”",
+      "ref": "Matt 28:13",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "Where did the eleven disciples meet Jesus at the end of the Gospel?",
+      "choices": [
+        "In the upper room",
+        "On the road to Emmaus",
+        "In the temple courts",
+        "On a mountain in Galilee"
+      ],
+      "answer": 3,
+      "explanation": "The eleven disciples went to Galilee, to the mountain Jesus had designated.",
+      "ref": "Matt 28:16",
+      "page": 3
+    },
+    {
+      "id": "q4",
+      "prompt": "What did Jesus promise at the very end?",
+      "choices": [
+        "To return within a year",
+        "To be with them always, to the end of the age",
+        "To give them the land of Israel",
+        "To send fire from heaven"
+      ],
+      "answer": 1,
+      "explanation": "“And surely I am with you always, even to the end of the age.”",
+      "ref": "Matt 28:20",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

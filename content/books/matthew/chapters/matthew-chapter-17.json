@@ -1,0 +1,47 @@
+{
+  "id": "matthew-chapter-17",
+  "book": "matthew",
+  "chapter": 17,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Who appeared with Jesus on the mountain?",
+      "choices": [
+        "Abraham and Isaac",
+        "David and Solomon",
+        "Moses and Elijah",
+        "Isaiah and Daniel"
+      ],
+      "answer": 2,
+      "explanation": "Moses and Elijah appeared before them, talking with Jesus.",
+      "ref": "Matt 17:3"
+    },
+    {
+      "id": "q2",
+      "prompt": "Faith as small as what could move a mountain, Jesus said?",
+      "choices": [
+        "A mustard seed",
+        "A grain of sand",
+        "A drop of water",
+        "A sparrow"
+      ],
+      "answer": 0,
+      "explanation": "If you have faith the size of a mustard seed, you can say to this mountain, “Move from here to there,” and it will move.",
+      "ref": "Matt 17:20"
+    },
+    {
+      "id": "q3",
+      "prompt": "Where did Peter find the coin to pay the temple tax?",
+      "choices": [
+        "In his purse",
+        "Under a rock",
+        "In the temple box",
+        "In the mouth of a fish"
+      ],
+      "answer": 3,
+      "explanation": "Take the first fish you catch. When you open its mouth, you will find a four-drachma coin.",
+      "ref": "Matt 17:27"
+    }
+  ],
+  "status": "draft"
+}

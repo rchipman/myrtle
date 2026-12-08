@@ -1,0 +1,50 @@
+{
+  "id": "treasure-hidden-in-a-field-quiz",
+  "idea": "treasure-hidden-in-a-field",
+  "book": "matthew",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Where did Jesus sit while he told the parables in chapter 13?",
+      "choices": [
+        "In a boat by the shore",
+        "On the temple steps",
+        "Under a fig tree",
+        "On a rooftop"
+      ],
+      "answer": 0,
+      "explanation": "He got into a boat and sat down, while all the people stood on the shore.",
+      "ref": "Matt 13:2",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "The kingdom of heaven is like a mustard seed because...",
+      "choices": [
+        "It is bitter at first",
+        "It must be planted on rock",
+        "It grows only in Galilee",
+        "The smallest seed grows into a tree"
+      ],
+      "answer": 3,
+      "explanation": "It is the smallest of all seeds, yet it grows into the largest of garden plants and becomes a tree.",
+      "ref": "Matt 13:32",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "What did the man do after finding treasure hidden in a field?",
+      "choices": [
+        "Took it to the priest",
+        "Hid it again and sold all he had to buy the field",
+        "Shared it with his neighbors",
+        "Reported it to the king"
+      ],
+      "answer": 1,
+      "explanation": "He hid it again, and in his joy he went and sold all he had and bought that field.",
+      "ref": "Matt 13:44",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,42 @@
+{
+  "id": "matthew-chapter-8",
+  "book": "matthew",
+  "chapter": 8,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Why did Jesus marvel at the centurion?",
+      "choices": [
+        "He was very rich",
+        "Jesus had not found such great faith in Israel",
+        "He offered Jesus a horse",
+        "He was a Pharisee"
+      ],
+      "answer": 1,
+      "explanation": "Jesus said, “I have not found anyone in Israel with such great faith.”",
+      "ref": "Matt 8:10"
+    },
+    {
+      "id": "q2",
+      "prompt": "What was Jesus doing when the storm hit the boat?",
+      "choices": ["Rowing", "Fishing", "Sleeping", "Praying on the shore"],
+      "answer": 2,
+      "explanation": "A violent storm arose on the sea, but Jesus was sleeping.",
+      "ref": "Matt 8:24"
+    },
+    {
+      "id": "q3",
+      "prompt": "Where did the demons ask to be sent?",
+      "choices": [
+        "Into a herd of pigs",
+        "Into the sea",
+        "Into the wilderness",
+        "Into the tombs"
+      ],
+      "answer": 0,
+      "explanation": "“If You drive us out, send us into the herd of pigs.”",
+      "ref": "Matt 8:31"
+    }
+  ],
+  "status": "draft"
+}

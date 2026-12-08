@@ -1,0 +1,103 @@
+{
+  "id": "but-i-tell-you",
+  "book": "matthew",
+  "arc": "teaching-and-mighty-works",
+  "order": 2,
+  "title": "You have heard, but I tell you",
+  "body": [
+    "Seeing the crowds, Jesus went up on a mountain and sat down, and his disciples came to him. Then he began to teach. This is the Sermon on the Mount, which fills chapters 5 to 7. It opens with blessings on unlikely people: the poor in spirit, those who mourn, the meek, the hungry for righteousness, the merciful, the pure in heart, the peacemakers and the persecuted.",
+    "Jesus tells his followers they are the salt of the earth and the light of the world, a city on a hill that cannot be hidden. He has not come to abolish the Law or the Prophets but to fulfill them, and their righteousness must go beyond that of the scribes and Pharisees.",
+    "Then six times he says, in effect, “You have heard that it was said, but I tell you.” Do not murder reaches to anger. Do not commit adultery reaches to the lustful look. An eye for an eye gives way to turning the other cheek. Love your neighbor grows into **love your enemies**, and pray for those who persecute you, as your Father sends rain on the righteous and the unrighteous.",
+    "The sermon goes on to giving, prayer and fasting in secret, to not worrying about tomorrow, and to the golden rule: do to others as you would have them do to you. It ends with two builders, one on rock and one on sand, and crowds amazed that he taught as one who had authority."
+  ],
+  "heads": ["Salt and light", "But I tell you", "Rock or sand"],
+  "verses": ["Matt 5:1-12", "Matt 5:13-20", "Matt 5:21-48", "Matt 7:12-29"],
+  "deeper": [
+    "The name Sermon on the Mount goes back to Augustine, who wrote a Latin commentary on it. Many readers notice that Jesus teaches from a mountain much as the Law was given at Sinai. Joseph Ratzinger, later Pope Benedict XVI, read Jesus here as a new Moses.",
+    "Christians have lived the sermon in different ways. Medieval teaching often split it into commands for everyone and counsels for those called to a stricter life. Martin Luther spoke of two realms, one personal and one civic. Anabaptists took it literally, refusing oaths and violence. Leo Tolstoy built his teaching of nonviolence on it, and Gandhi was deeply moved by it.",
+    "The Jewish sage Hillel taught a negative form of the golden rule: what is hateful to you, do not do to your neighbor. The saying is recorded in the Talmud, in tractate Shabbat 31a."
+  ],
+  "quotes": [
+    {
+      "ref": "Matt 5:3",
+      "translation": "BSB",
+      "text": "“Blessed are the poor in spirit, for theirs is the kingdom of heaven."
+    },
+    {
+      "ref": "Matt 5:43-44",
+      "translation": "BSB",
+      "text": "You have heard that it was said, ‘Love your neighbor’ and ‘Hate your enemy.’ But I tell you, love your enemies and pray for those who persecute you,"
+    },
+    {
+      "ref": "Matt 5:17",
+      "translation": "BSB",
+      "text": "Do not think that I have come to abolish the Law or the Prophets. I have not come to abolish them, but to fulfill them."
+    }
+  ],
+  "whereToRead": ["Matt 5:1-7:29", "Luke 6:20-49"],
+  "claims": [
+    {
+      "text": "Jesus went up on a mountain, sat down, and taught his disciples.",
+      "certainty": "scripture",
+      "refs": ["Matt 5:1-2"]
+    },
+    {
+      "text": "Jesus said he had not come to abolish the Law or the Prophets but to fulfill them.",
+      "certainty": "scripture",
+      "refs": ["Matt 5:17"]
+    },
+    {
+      "text": "Jesus told his hearers to love their enemies and pray for those who persecute them.",
+      "certainty": "scripture",
+      "refs": ["Matt 5:43-44"]
+    },
+    {
+      "text": "The crowds were amazed because he taught as one who had authority.",
+      "certainty": "scripture",
+      "refs": ["Matt 7:28-29"]
+    },
+    {
+      "text": "The name Sermon on the Mount comes from the title of Augustine's Latin commentary.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-sermon-on-the-mount"]
+    },
+    {
+      "text": "How Christians should apply the sermon is debated.",
+      "certainty": "debated",
+      "sources": ["wikipedia-sermon-on-the-mount"],
+      "positions": [
+        {
+          "label": "Taken literally",
+          "text": "Anabaptists, and later Leo Tolstoy, read its commands about oaths and violence as binding on every believer.",
+          "sources": ["wikipedia-sermon-on-the-mount"]
+        },
+        {
+          "label": "Commands and counsels",
+          "text": "Much medieval teaching treated some of its sayings as counsels for those called to a stricter life.",
+          "sources": ["wikipedia-sermon-on-the-mount"]
+        },
+        {
+          "label": "Two realms",
+          "text": "Martin Luther distinguished a Christian's personal life from duties in the civic realm.",
+          "sources": ["wikipedia-sermon-on-the-mount"]
+        }
+      ]
+    },
+    {
+      "text": "Hillel taught a negative form of the golden rule, recorded in the Talmud at Shabbat 31a.",
+      "certainty": "tradition",
+      "sources": ["wikipedia-sermon-on-the-mount"]
+    }
+  ],
+  "tags": {
+    "passages": ["Matt 5:1-7:29"],
+    "people": ["jesus", "moses"],
+    "places": ["galilee"],
+    "themes": ["righteousness", "law", "love", "kingdom-of-god"]
+  },
+  "card": {
+    "summary": "On a mountain Jesus blesses the poor in spirit, says he came to fulfill the Law, and calls his followers to love even their enemies.",
+    "quote": 1
+  },
+  "status": "draft"
+}

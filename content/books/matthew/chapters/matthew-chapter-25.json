@@ -1,0 +1,47 @@
+{
+  "id": "matthew-chapter-25",
+  "book": "matthew",
+  "chapter": 25,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Why were five of the virgins called foolish?",
+      "choices": [
+        "They fell asleep",
+        "They came too early",
+        "They took no oil with their lamps",
+        "They forgot the bridegroom's name"
+      ],
+      "answer": 2,
+      "explanation": "The foolish ones took their lamps but did not take along any oil.",
+      "ref": "Matt 25:3"
+    },
+    {
+      "id": "q2",
+      "prompt": "What did the servant with one talent do with it?",
+      "choices": [
+        "Dug a hole and hid it in the ground",
+        "Traded with it",
+        "Gave it to the poor",
+        "Lent it to a friend"
+      ],
+      "answer": 0,
+      "explanation": "The servant who had received the one talent went off, dug a hole in the ground, and hid his master's money.",
+      "ref": "Matt 25:18"
+    },
+    {
+      "id": "q3",
+      "prompt": "What did the King say about those who fed the hungry and visited the prisoner?",
+      "choices": [
+        "They wasted their time",
+        "They earned land",
+        "They did it for the priests",
+        "They did it for Him"
+      ],
+      "answer": 3,
+      "explanation": "Whatever you did for one of the least of these brothers of Mine, you did for Me.",
+      "ref": "Matt 25:40"
+    }
+  ],
+  "status": "draft"
+}

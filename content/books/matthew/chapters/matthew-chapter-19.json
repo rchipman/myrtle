@@ -1,0 +1,47 @@
+{
+  "id": "matthew-chapter-19",
+  "book": "matthew",
+  "chapter": 19,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What did Jesus say when the disciples tried to keep children away?",
+      "choices": [
+        "Let the little children come to Me",
+        "Send them home",
+        "They are too young to understand",
+        "Bring them back later"
+      ],
+      "answer": 0,
+      "explanation": "Let the little children come to Me, and do not hinder them.",
+      "ref": "Matt 19:14"
+    },
+    {
+      "id": "q2",
+      "prompt": "What did Jesus tell the rich young man to do?",
+      "choices": [
+        "Build a synagogue",
+        "Become a priest",
+        "Sell his possessions and give to the poor",
+        "Fast for forty days"
+      ],
+      "answer": 2,
+      "explanation": "Go, sell your possessions and give to the poor, and you will have treasure in heaven.",
+      "ref": "Matt 19:21"
+    },
+    {
+      "id": "q3",
+      "prompt": "Jesus said it is easier for a camel to go through what?",
+      "choices": [
+        "A city gate",
+        "A narrow valley",
+        "The Jordan River",
+        "The eye of a needle"
+      ],
+      "answer": 3,
+      "explanation": "It is easier for a camel to pass through the eye of a needle than for a rich man to enter the kingdom of God.",
+      "ref": "Matt 19:24"
+    }
+  ],
+  "status": "draft"
+}

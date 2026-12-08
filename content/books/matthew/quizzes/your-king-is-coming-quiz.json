@@ -1,0 +1,64 @@
+{
+  "id": "your-king-is-coming-quiz",
+  "idea": "your-king-is-coming",
+  "book": "matthew",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What did Jesus send two disciples to bring?",
+      "choices": [
+        "A horse",
+        "A donkey and her colt",
+        "A chariot",
+        "A lamb for Passover"
+      ],
+      "answer": 1,
+      "explanation": "“You will find a donkey tied there, with her colt beside her. Untie them and bring them to Me.”",
+      "ref": "Matt 21:2",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What did the crowds shout?",
+      "choices": [
+        "“Crucify Him!”",
+        "“Long live Caesar!”",
+        "“Behold the Lamb of God!”",
+        "“Hosanna to the Son of David!”"
+      ],
+      "answer": 3,
+      "explanation": "The crowds were shouting, “Hosanna to the Son of David!”",
+      "ref": "Matt 21:9",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "What did Jesus say the temple had become?",
+      "choices": [
+        "A den of robbers",
+        "A house of mourning",
+        "A palace of kings",
+        "A field of graves"
+      ],
+      "answer": 0,
+      "explanation": "“My house will be called a house of prayer. But you are making it a den of robbers.”",
+      "ref": "Matt 21:13",
+      "page": 3
+    },
+    {
+      "id": "q4",
+      "prompt": "What does hosanna mean?",
+      "choices": [
+        "Glory to God",
+        "Peace be with you",
+        "Save us",
+        "Come quickly"
+      ],
+      "answer": 2,
+      "explanation": "Hosanna comes from Hebrew words meaning “save us.”",
+      "ref": "Matt 21:9",
+      "page": 5
+    }
+  ],
+  "status": "draft"
+}

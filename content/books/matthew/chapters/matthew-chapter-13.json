@@ -1,0 +1,47 @@
+{
+  "id": "matthew-chapter-13",
+  "book": "matthew",
+  "chapter": 13,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "In the parable of the sower, where did some seed fall and get eaten by birds?",
+      "choices": [
+        "Among thorns",
+        "On good soil",
+        "Along the path",
+        "In the river"
+      ],
+      "answer": 2,
+      "explanation": "Some seed fell along the path, and the birds came and devoured it.",
+      "ref": "Matt 13:4"
+    },
+    {
+      "id": "q2",
+      "prompt": "In the parable of the weeds, what did the owner tell his servants to do?",
+      "choices": [
+        "Let both grow together until the harvest",
+        "Pull the weeds at once",
+        "Burn the field",
+        "Sell the field"
+      ],
+      "answer": 0,
+      "explanation": "Let both grow together until the harvest.",
+      "ref": "Matt 13:30"
+    },
+    {
+      "id": "q3",
+      "prompt": "How did the people of his hometown respond to Jesus?",
+      "choices": [
+        "They made him their leader",
+        "They built him a house",
+        "They followed him to Jerusalem",
+        "They took offense at him"
+      ],
+      "answer": 3,
+      "explanation": "And they took offense at Him.",
+      "ref": "Matt 13:57"
+    }
+  ],
+  "status": "draft"
+}

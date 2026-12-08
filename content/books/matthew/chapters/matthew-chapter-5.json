@@ -1,0 +1,42 @@
+{
+  "id": "matthew-chapter-5",
+  "book": "matthew",
+  "chapter": 5,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Who will inherit the earth, according to the Beatitudes?",
+      "choices": ["The strong", "The wealthy", "The meek", "The wise"],
+      "answer": 2,
+      "explanation": "Blessed are the meek, for they will inherit the earth.",
+      "ref": "Matt 5:5"
+    },
+    {
+      "id": "q2",
+      "prompt": "Jesus said his followers are the salt of the earth and what else?",
+      "choices": [
+        "The light of the world",
+        "The rock of the ages",
+        "The bread of life",
+        "The wall of the city"
+      ],
+      "answer": 0,
+      "explanation": "You are the light of the world. A city on a hill cannot be hidden.",
+      "ref": "Matt 5:14"
+    },
+    {
+      "id": "q3",
+      "prompt": "What did Jesus say to do if someone slaps you on the right cheek?",
+      "choices": [
+        "Slap them back",
+        "Leave the town",
+        "Bring them before a judge",
+        "Turn the other cheek to them"
+      ],
+      "answer": 3,
+      "explanation": "If someone slaps you on your right cheek, turn the other to him as well.",
+      "ref": "Matt 5:39"
+    }
+  ],
+  "status": "draft"
+}

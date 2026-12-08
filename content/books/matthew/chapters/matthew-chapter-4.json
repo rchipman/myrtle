@@ -1,0 +1,42 @@
+{
+  "id": "matthew-chapter-4",
+  "book": "matthew",
+  "chapter": 4,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Where did the devil set Jesus for the second temptation?",
+      "choices": [
+        "On a fishing boat",
+        "On the pinnacle of the temple",
+        "At the Jordan River",
+        "At the gates of Rome"
+      ],
+      "answer": 1,
+      "explanation": "The devil took Him to the holy city and set Him on the pinnacle of the temple.",
+      "ref": "Matt 4:5"
+    },
+    {
+      "id": "q2",
+      "prompt": "After leaving Nazareth, where did Jesus go to live?",
+      "choices": ["Jerusalem", "Bethlehem", "Capernaum, by the sea", "Jericho"],
+      "answer": 2,
+      "explanation": "Leaving Nazareth, He went and lived in Capernaum, which is by the sea.",
+      "ref": "Matt 4:13"
+    },
+    {
+      "id": "q3",
+      "prompt": "What did Jesus say he would make Peter and Andrew?",
+      "choices": [
+        "Fishers of men",
+        "Kings of Israel",
+        "Priests of the temple",
+        "Shepherds of the flock"
+      ],
+      "answer": 0,
+      "explanation": "“Come, follow Me,” Jesus said, “and I will make you fishers of men.”",
+      "ref": "Matt 4:19"
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,59 @@
+{
+  "id": "truly-this-was-the-son-of-god-quiz",
+  "idea": "truly-this-was-the-son-of-god",
+  "book": "matthew",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What did Pilate do before the crowd?",
+      "choices": [
+        "Tore his robe",
+        "Washed his hands",
+        "Released Jesus",
+        "Fled the city"
+      ],
+      "answer": 1,
+      "explanation": "He took water and washed his hands before the crowd. “I am innocent of this man's blood,” he said.",
+      "ref": "Matt 27:24",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "Which psalm begins with the words Jesus cried from the cross?",
+      "choices": ["Psalm 1", "Psalm 23", "Psalm 51", "Psalm 22"],
+      "answer": 3,
+      "explanation": "“My God, My God, why have You forsaken Me?” is the first line of Psalm 22.",
+      "ref": "Matt 27:46",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "What happened to the veil of the temple?",
+      "choices": [
+        "It was torn in two from top to bottom",
+        "It caught fire",
+        "It was taken to Rome",
+        "Nothing"
+      ],
+      "answer": 0,
+      "explanation": "The veil of the temple was torn in two from top to bottom.",
+      "ref": "Matt 27:51",
+      "page": 3
+    },
+    {
+      "id": "q4",
+      "prompt": "What did the centurion and the guards say?",
+      "choices": [
+        "“He saved others”",
+        "“Let us see if Elijah comes”",
+        "“Truly this was the Son of God”",
+        "“This man is a prophet from Galilee”"
+      ],
+      "answer": 2,
+      "explanation": "They were terrified and said, “Truly this was the Son of God.”",
+      "ref": "Matt 27:54",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "matthew-chapter-7",
+  "book": "matthew",
+  "chapter": 7,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What should you remove before taking the speck out of your brother's eye?",
+      "choices": [
+        "The beam from your own eye",
+        "Your sandals",
+        "Your cloak",
+        "Your ring"
+      ],
+      "answer": 0,
+      "explanation": "First take the beam out of your own eye.",
+      "ref": "Matt 7:5"
+    },
+    {
+      "id": "q2",
+      "prompt": "Which gate did Jesus tell his hearers to enter?",
+      "choices": [
+        "The golden gate",
+        "The wide gate",
+        "The narrow gate",
+        "The east gate"
+      ],
+      "answer": 2,
+      "explanation": "Enter through the narrow gate.",
+      "ref": "Matt 7:13"
+    },
+    {
+      "id": "q3",
+      "prompt": "How did Jesus say false prophets would be recognized?",
+      "choices": [
+        "By their clothing",
+        "By their speech",
+        "By their age",
+        "By their fruit"
+      ],
+      "answer": 3,
+      "explanation": "By their fruit you will recognize them.",
+      "ref": "Matt 7:16"
+    }
+  ],
+  "status": "draft"
+}

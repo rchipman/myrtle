@@ -1,0 +1,59 @@
+{
+  "id": "blood-of-the-covenant-quiz",
+  "idea": "blood-of-the-covenant",
+  "book": "matthew",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "How much was Judas paid to hand Jesus over?",
+      "choices": [
+        "Ten gold coins",
+        "A field",
+        "Thirty pieces of silver",
+        "Fifty shekels"
+      ],
+      "answer": 2,
+      "explanation": "They set out for him thirty pieces of silver.",
+      "ref": "Matt 26:15",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What did Jesus say the cup was?",
+      "choices": [
+        "His blood of the covenant, poured out for many",
+        "A cup of blessing for the king",
+        "A memorial of the exodus only",
+        "Wine for the wedding feast"
+      ],
+      "answer": 0,
+      "explanation": "“This is My blood of the covenant, which is poured out for many for the forgiveness of sins.”",
+      "ref": "Matt 26:28",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "What did Jesus pray in Gethsemane?",
+      "choices": [
+        "“Destroy my enemies”",
+        "“Send twelve legions of angels”",
+        "“Let me go back to Galilee”",
+        "“Not as I will, but as You will”"
+      ],
+      "answer": 3,
+      "explanation": "“My Father, if it is possible, let this cup pass from Me. Yet not as I will, but as You will.”",
+      "ref": "Matt 26:39",
+      "page": 3
+    },
+    {
+      "id": "q4",
+      "prompt": "What were the disciples doing each time Jesus came back from praying?",
+      "choices": ["Keeping watch", "Sleeping", "Singing a hymn", "Arguing"],
+      "answer": 1,
+      "explanation": "He returned to the disciples and found them sleeping.",
+      "ref": "Matt 26:40",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

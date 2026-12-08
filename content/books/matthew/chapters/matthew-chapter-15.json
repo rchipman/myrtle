@@ -1,0 +1,42 @@
+{
+  "id": "matthew-chapter-15",
+  "book": "matthew",
+  "chapter": 15,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What did Jesus say defiles a person?",
+      "choices": [
+        "What comes out of the mouth",
+        "Eating with unwashed hands",
+        "Touching a leper",
+        "Walking on the Sabbath"
+      ],
+      "answer": 0,
+      "explanation": "A man is not defiled by what enters his mouth, but by what comes out of it.",
+      "ref": "Matt 15:11"
+    },
+    {
+      "id": "q2",
+      "prompt": "What did the Canaanite woman say about the dogs?",
+      "choices": [
+        "They should be driven away",
+        "They guard the house",
+        "Even the dogs eat the crumbs from their master's table",
+        "They belong outside the city"
+      ],
+      "answer": 2,
+      "explanation": "“Yes, Lord,” she said, “even the dogs eat the crumbs that fall from their master's table.”",
+      "ref": "Matt 15:27"
+    },
+    {
+      "id": "q3",
+      "prompt": "How many loaves did Jesus use to feed the four thousand?",
+      "choices": ["Five", "Three", "Twelve", "Seven"],
+      "answer": 3,
+      "explanation": "“Seven,” they replied, “and a few small fish.”",
+      "ref": "Matt 15:34"
+    }
+  ],
+  "status": "draft"
+}

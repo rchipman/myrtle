@@ -1,0 +1,37 @@
+{
+  "id": "matthew-chapter-11",
+  "book": "matthew",
+  "chapter": 11,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Who sent disciples to ask Jesus, “Are You the One who was to come?”",
+      "choices": ["John the Baptist", "Herod", "Nicodemus", "The high priest"],
+      "answer": 0,
+      "explanation": "When John heard in prison about the works of Christ, he sent his disciples to ask Him.",
+      "ref": "Matt 11:2-3"
+    },
+    {
+      "id": "q2",
+      "prompt": "Which towns did Jesus denounce for not repenting?",
+      "choices": [
+        "Tyre and Sidon",
+        "Jericho and Bethany",
+        "Chorazin and Bethsaida",
+        "Joppa and Caesarea"
+      ],
+      "answer": 2,
+      "explanation": "Woe to you, Chorazin! Woe to you, Bethsaida!",
+      "ref": "Matt 11:21"
+    },
+    {
+      "id": "q3",
+      "prompt": "What did Jesus promise to the weary and burdened who come to him?",
+      "choices": ["Gold", "A kingdom", "Long life", "Rest"],
+      "answer": 3,
+      "explanation": "Come to Me, all you who are weary and burdened, and I will give you rest.",
+      "ref": "Matt 11:28"
+    }
+  ],
+  "status": "draft"
+}

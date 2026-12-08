@@ -1,0 +1,47 @@
+{
+  "id": "matthew-chapter-3",
+  "book": "matthew",
+  "chapter": 3,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What did John the Baptist eat?",
+      "choices": [
+        "Locusts and wild honey",
+        "Bread and fish",
+        "Figs and dates",
+        "Manna"
+      ],
+      "answer": 0,
+      "explanation": "His food was locusts and wild honey.",
+      "ref": "Matt 3:4"
+    },
+    {
+      "id": "q2",
+      "prompt": "What did John call the Pharisees and Sadducees who came to his baptism?",
+      "choices": [
+        "Children of Abraham",
+        "Lost sheep",
+        "A brood of vipers",
+        "Friends of God"
+      ],
+      "answer": 2,
+      "explanation": "He said to them, “You brood of vipers, who warned you to flee from the coming wrath?”",
+      "ref": "Matt 3:7"
+    },
+    {
+      "id": "q3",
+      "prompt": "What came down on Jesus after his baptism?",
+      "choices": [
+        "Fire from heaven",
+        "A bright star",
+        "Rain",
+        "The Spirit of God like a dove"
+      ],
+      "answer": 3,
+      "explanation": "He saw the Spirit of God descending like a dove and resting on Him.",
+      "ref": "Matt 3:16"
+    }
+  ],
+  "status": "draft"
+}

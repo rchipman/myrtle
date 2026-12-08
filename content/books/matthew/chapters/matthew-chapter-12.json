@@ -1,0 +1,47 @@
+{
+  "id": "matthew-chapter-12",
+  "book": "matthew",
+  "chapter": 12,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What did the disciples do on the Sabbath that upset the Pharisees?",
+      "choices": [
+        "Lit a fire",
+        "Picked heads of grain and ate them",
+        "Carried a mat",
+        "Fished"
+      ],
+      "answer": 1,
+      "explanation": "His disciples were hungry and began to pick the heads of grain and eat them.",
+      "ref": "Matt 12:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "What sign did Jesus say this generation would be given?",
+      "choices": [
+        "The sign of Moses",
+        "A sign in the sky",
+        "The sign of the prophet Jonah",
+        "No sign at all"
+      ],
+      "answer": 2,
+      "explanation": "No sign will be given to it except the sign of the prophet Jonah.",
+      "ref": "Matt 12:39"
+    },
+    {
+      "id": "q3",
+      "prompt": "Who did Jesus say are his mother and brothers?",
+      "choices": [
+        "Whoever does the will of his Father in heaven",
+        "Only his family in Nazareth",
+        "The priests",
+        "The Twelve alone"
+      ],
+      "answer": 0,
+      "explanation": "Whoever does the will of My Father in heaven is My brother and sister and mother.",
+      "ref": "Matt 12:50"
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "matthew-chapter-16",
+  "book": "matthew",
+  "chapter": 16,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What did Jesus warn his disciples to beware of?",
+      "choices": [
+        "The soldiers of Rome",
+        "The leaven of the Pharisees and Sadducees",
+        "The tax collectors",
+        "The Samaritans"
+      ],
+      "answer": 1,
+      "explanation": "Watch out and beware of the leaven of the Pharisees and Sadducees.",
+      "ref": "Matt 16:6"
+    },
+    {
+      "id": "q2",
+      "prompt": "Who did some people say Jesus was?",
+      "choices": [
+        "Moses or Aaron",
+        "Abraham or David",
+        "John the Baptist, Elijah, or Jeremiah",
+        "Caesar or Herod"
+      ],
+      "answer": 2,
+      "explanation": "Some say John the Baptist; others say Elijah; and still others, Jeremiah or one of the prophets.",
+      "ref": "Matt 16:14"
+    },
+    {
+      "id": "q3",
+      "prompt": "What did Jesus say about saving one's life?",
+      "choices": [
+        "Whoever wants to save his life will lose it",
+        "Whoever saves it will gain the world",
+        "It is earned by sacrifice",
+        "It depends on the temple"
+      ],
+      "answer": 0,
+      "explanation": "Whoever wants to save his life will lose it, but whoever loses his life for My sake will find it.",
+      "ref": "Matt 16:25"
+    }
+  ],
+  "status": "draft"
+}

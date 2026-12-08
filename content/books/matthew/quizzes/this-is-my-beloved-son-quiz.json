@@ -1,0 +1,64 @@
+{
+  "id": "this-is-my-beloved-son-quiz",
+  "idea": "this-is-my-beloved-son",
+  "book": "matthew",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Why did John at first try to stop Jesus from being baptized?",
+      "choices": [
+        "He thought Jesus was too young",
+        "The river was too high",
+        "He said he needed to be baptized by Jesus",
+        "The Pharisees had forbidden it"
+      ],
+      "answer": 2,
+      "explanation": "John said, “I need to be baptized by You, and do You come to me?”",
+      "ref": "Matt 3:14",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What did Jesus see as he came up out of the water?",
+      "choices": [
+        "A pillar of fire",
+        "An angel holding a scroll",
+        "A bright star over the river",
+        "The Spirit of God descending like a dove"
+      ],
+      "answer": 3,
+      "explanation": "He saw the Spirit of God descending like a dove and resting on Him.",
+      "ref": "Matt 3:16",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "How did Jesus answer each of the devil's temptations?",
+      "choices": [
+        "With silence",
+        "By quoting Scripture: “It is written”",
+        "By calling on angels",
+        "By asking his disciples for help"
+      ],
+      "answer": 1,
+      "explanation": "Each time Jesus answered, “It is written,” quoting Deuteronomy.",
+      "ref": "Matt 4:4",
+      "page": 3
+    },
+    {
+      "id": "q4",
+      "prompt": "How long did Jesus fast in the wilderness?",
+      "choices": [
+        "Seven days",
+        "Twelve days",
+        "Forty days and forty nights",
+        "Three days and three nights"
+      ],
+      "answer": 2,
+      "explanation": "After fasting forty days and forty nights, He was hungry.",
+      "ref": "Matt 4:2",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

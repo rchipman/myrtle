@@ -1,0 +1,42 @@
+{
+  "id": "matthew-chapter-14",
+  "book": "matthew",
+  "chapter": 14,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Why had Herod arrested John the Baptist?",
+      "choices": [
+        "For refusing to pay taxes",
+        "Because of Herodias, his brother Philip's wife",
+        "For preaching in Rome",
+        "For stealing from the temple"
+      ],
+      "answer": 1,
+      "explanation": "Herod had arrested John because of Herodias, his brother Philip's wife.",
+      "ref": "Matt 14:3"
+    },
+    {
+      "id": "q2",
+      "prompt": "How many loaves and fish did the disciples have before Jesus fed the crowd?",
+      "choices": [
+        "Seven loaves and a few fish",
+        "Five loaves and two fish",
+        "Twelve loaves and five fish",
+        "Two loaves and one fish"
+      ],
+      "answer": 1,
+      "explanation": "“We have here only five loaves of bread and two fish,” they answered.",
+      "ref": "Matt 14:17"
+    },
+    {
+      "id": "q3",
+      "prompt": "How many baskets of broken pieces were left over?",
+      "choices": ["Seven", "Three", "Five", "Twelve"],
+      "answer": 3,
+      "explanation": "They picked up twelve basketfuls of broken pieces that were left over.",
+      "ref": "Matt 14:20"
+    }
+  ],
+  "status": "draft"
+}

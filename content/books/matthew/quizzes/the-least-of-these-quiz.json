@@ -1,0 +1,64 @@
+{
+  "id": "the-least-of-these-quiz",
+  "idea": "the-least-of-these",
+  "book": "matthew",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "How will the King separate the people?",
+      "choices": [
+        "As a shepherd separates sheep from goats",
+        "By their nations",
+        "By the size of their gifts",
+        "By lot"
+      ],
+      "answer": 0,
+      "explanation": "He will separate the people one from another, as a shepherd separates the sheep from the goats.",
+      "ref": "Matt 25:32",
+      "page": 2
+    },
+    {
+      "id": "q2",
+      "prompt": "Which of these is on the King's list?",
+      "choices": [
+        "I was rich and you praised Me",
+        "I was a king and you served Me",
+        "I was a stranger and you took Me in",
+        "I was a teacher and you learned from Me"
+      ],
+      "answer": 2,
+      "explanation": "“I was a stranger and you took Me in.”",
+      "ref": "Matt 25:35",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "Why were the righteous surprised?",
+      "choices": [
+        "They did not know the King",
+        "They expected to be punished",
+        "They had never heard of the nations",
+        "They did not remember seeing him hungry or in prison"
+      ],
+      "answer": 3,
+      "explanation": "They asked, “Lord, when did we see You hungry and feed You?”",
+      "ref": "Matt 25:37",
+      "page": 3
+    },
+    {
+      "id": "q4",
+      "prompt": "What did the King say about what they did for the least of these?",
+      "choices": [
+        "It did not count",
+        "They did it for Him",
+        "It earned them land",
+        "It was too little"
+      ],
+      "answer": 1,
+      "explanation": "“Whatever you did for one of the least of these brothers of Mine, you did for Me.”",
+      "ref": "Matt 25:40",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

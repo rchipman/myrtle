@@ -1,0 +1,64 @@
+{
+  "id": "our-father-quiz",
+  "idea": "our-father",
+  "book": "matthew",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Where did Jesus tell his listeners to go when they pray?",
+      "choices": [
+        "To the street corner",
+        "To the temple steps",
+        "Up on a high mountain",
+        "Into their inner room, with the door shut"
+      ],
+      "answer": 3,
+      "explanation": "Go into your inner room, shut your door, and pray to your Father, who is unseen.",
+      "ref": "Matt 6:6",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "Which line is part of the prayer Jesus taught?",
+      "choices": [
+        "Give us this day our daily bread",
+        "Make our enemies fall before us",
+        "Grant us long life in the land",
+        "Bless the work of our hands"
+      ],
+      "answer": 0,
+      "explanation": "“Give us this day our daily bread.”",
+      "ref": "Matt 6:11",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "What did Jesus say would happen if they did not forgive others?",
+      "choices": [
+        "Their prayers would be delayed",
+        "They would lose their daily bread",
+        "Their Father would not forgive them",
+        "Nothing; forgiveness is optional"
+      ],
+      "answer": 2,
+      "explanation": "If you do not forgive men their trespasses, neither will your Father forgive yours.",
+      "ref": "Matt 6:15",
+      "page": 3
+    },
+    {
+      "id": "q4",
+      "prompt": "The closing line “for yours is the kingdom and the power and the glory” is...",
+      "choices": [
+        "Missing from the earliest manuscripts of Matthew",
+        "In every ancient copy of Matthew",
+        "Only in Luke",
+        "Written by Augustine"
+      ],
+      "answer": 0,
+      "explanation": "The doxology is absent from the earliest manuscripts, so many modern translations put it in a note.",
+      "ref": "Matt 6:13",
+      "page": 5
+    }
+  ],
+  "status": "draft"
+}

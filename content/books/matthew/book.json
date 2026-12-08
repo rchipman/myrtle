@@ -46,6 +46,21 @@
           "sources": ["wikipedia-gospel-of-matthew"]
         }
       ]
+    },
+    "setting": {
+      "text": "The story moves from Bethlehem and Egypt to Galilee, where Jesus does most of his teaching, then to Jerusalem, where he is crucified under the Roman governor Pontius Pilate, and ends on a mountain in Galilee.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-gospel-of-matthew"]
+    },
+    "manuscripts": {
+      "text": "Among the earliest copies of Matthew are Papyrus 104, a scrap holding a few verses of chapter 21 from about the 2nd century, and Papyrus 64, the Magdalen papyrus in Oxford, with verses of chapter 26 and usually dated to about AD 200. The oldest complete copies are in Codex Sinaiticus and Codex Vaticanus, both from about the 4th century.",
+      "certainty": "consensus",
+      "sources": [
+        "wikipedia-papyrus-104",
+        "wikipedia-papyrus-64",
+        "wikipedia-codex-sinaiticus",
+        "wikipedia-codex-vaticanus"
+      ]
     }
   },
   "storyPlace": "jesus",
@@ -76,10 +91,38 @@
       "jesus",
       "joseph-of-nazareth",
       "mary-mother-of-jesus",
-      "herod-the-great"
+      "herod-the-great",
+      "john-the-baptist",
+      "peter",
+      "judas-iscariot",
+      "caiaphas",
+      "pontius-pilate",
+      "mary-magdalene"
     ],
-    "places": ["bethlehem", "egypt", "nazareth", "jerusalem", "galilee"],
-    "themes": ["messiah", "kingdom-of-god", "promise"]
+    "places": [
+      "bethlehem",
+      "egypt",
+      "nazareth",
+      "jerusalem",
+      "galilee",
+      "jordan-river",
+      "sea-of-galilee",
+      "caesarea-philippi",
+      "mount-of-olives",
+      "jerusalem-temple",
+      "gethsemane",
+      "golgotha"
+    ],
+    "themes": [
+      "messiah",
+      "kingdom-of-god",
+      "promise",
+      "righteousness",
+      "law",
+      "discipleship",
+      "nations",
+      "resurrection"
+    ]
   },
   "status": "draft"
 }

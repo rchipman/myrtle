@@ -1,0 +1,42 @@
+{
+  "id": "matthew-chapter-2",
+  "book": "matthew",
+  "chapter": 2,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What did the Magi ask when they arrived in Jerusalem?",
+      "choices": [
+        "Where the temple treasury was",
+        "Where the newborn King of the Jews was",
+        "Where the prophet Elijah was buried",
+        "Where Herod lived"
+      ],
+      "answer": 1,
+      "explanation": "They asked, “Where is the One who has been born King of the Jews?”",
+      "ref": "Matt 2:2"
+    },
+    {
+      "id": "q2",
+      "prompt": "What gifts did the Magi give the child?",
+      "choices": [
+        "Gold, silver and bronze",
+        "Gold, frankincense and myrrh",
+        "Bread, wine and oil",
+        "Linen, spices and a lamb"
+      ],
+      "answer": 1,
+      "explanation": "They presented Him with gifts of gold and frankincense and myrrh.",
+      "ref": "Matt 2:11"
+    },
+    {
+      "id": "q3",
+      "prompt": "Where did Joseph take Mary and the child to escape Herod?",
+      "choices": ["Babylon", "Damascus", "Tyre", "Egypt"],
+      "answer": 3,
+      "explanation": "Joseph took the Child and His mother by night and withdrew to Egypt.",
+      "ref": "Matt 2:14"
+    }
+  ],
+  "status": "draft"
+}

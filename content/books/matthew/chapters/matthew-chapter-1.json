@@ -1,0 +1,37 @@
+{
+  "id": "matthew-chapter-1",
+  "book": "matthew",
+  "chapter": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Matthew begins with the genealogy of Jesus, son of David and son of whom?",
+      "choices": ["Moses", "Adam", "Abraham", "Noah"],
+      "answer": 2,
+      "explanation": "This is the record of the genealogy of Jesus Christ, the son of David, the son of Abraham.",
+      "ref": "Matt 1:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "How many generations does Matthew count from Abraham to David?",
+      "choices": ["Fourteen", "Seven", "Ten", "Forty"],
+      "answer": 0,
+      "explanation": "There were fourteen generations in all from Abraham to David.",
+      "ref": "Matt 1:17"
+    },
+    {
+      "id": "q3",
+      "prompt": "What did Joseph plan to do before the angel appeared to him in a dream?",
+      "choices": [
+        "Move to Egypt",
+        "Take Mary to the temple",
+        "Go to Bethlehem for the census",
+        "Divorce Mary quietly"
+      ],
+      "answer": 3,
+      "explanation": "Because Joseph was a righteous man and unwilling to disgrace her, he resolved to divorce her quietly.",
+      "ref": "Matt 1:19"
+    }
+  ],
+  "status": "draft"
+}

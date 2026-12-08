@@ -1,0 +1,59 @@
+{
+  "id": "listen-to-him-quiz",
+  "idea": "listen-to-him",
+  "book": "matthew",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Which disciples went up the mountain with Jesus?",
+      "choices": [
+        "Andrew, Philip and Thomas",
+        "Matthew, Judas and Simon",
+        "Peter, James and John",
+        "All twelve"
+      ],
+      "answer": 2,
+      "explanation": "Jesus took with Him Peter, James, and John the brother of James.",
+      "ref": "Matt 17:1",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "Who appeared talking with Jesus?",
+      "choices": [
+        "Moses and Elijah",
+        "Abraham and David",
+        "Isaiah and Jeremiah",
+        "Two angels"
+      ],
+      "answer": 0,
+      "explanation": "Suddenly Moses and Elijah appeared before them, talking with Jesus.",
+      "ref": "Matt 17:3",
+      "page": 1
+    },
+    {
+      "id": "q3",
+      "prompt": "What did the voice from the cloud tell the disciples to do?",
+      "choices": [
+        "Build three shelters",
+        "Go down and preach",
+        "Keep silent forever",
+        "Listen to Him"
+      ],
+      "answer": 3,
+      "explanation": "“This is My beloved Son, in whom I am well pleased. Listen to Him!”",
+      "ref": "Matt 17:5",
+      "page": 2
+    },
+    {
+      "id": "q4",
+      "prompt": "Whom did Jesus mean when he said Elijah had already come?",
+      "choices": ["Moses", "John the Baptist", "Peter", "Himself"],
+      "answer": 1,
+      "explanation": "The disciples understood that He was speaking to them about John the Baptist.",
+      "ref": "Matt 17:13",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

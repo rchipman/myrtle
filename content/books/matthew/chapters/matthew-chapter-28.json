@@ -1,0 +1,42 @@
+{
+  "id": "matthew-chapter-28",
+  "book": "matthew",
+  "chapter": 28,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What did the angel look like?",
+      "choices": [
+        "Dark and shadowed",
+        "His appearance was like lightning, his clothes white as snow",
+        "Like an old man",
+        "Like a soldier in armor"
+      ],
+      "answer": 1,
+      "explanation": "His appearance was like lightning, and his clothes were as white as snow.",
+      "ref": "Matt 28:3"
+    },
+    {
+      "id": "q2",
+      "prompt": "Where did the angel say the disciples would see Jesus?",
+      "choices": ["In Jerusalem", "In Bethany", "In Galilee", "In Emmaus"],
+      "answer": 2,
+      "explanation": "He is going ahead of you into Galilee. There you will see Him.",
+      "ref": "Matt 28:7"
+    },
+    {
+      "id": "q3",
+      "prompt": "In whose name did Jesus tell the disciples to baptize?",
+      "choices": [
+        "Of the Father and of the Son and of the Holy Spirit",
+        "Of Moses",
+        "Of John the Baptist",
+        "Of Peter"
+      ],
+      "answer": 0,
+      "explanation": "Baptizing them in the name of the Father and of the Son and of the Holy Spirit.",
+      "ref": "Matt 28:19"
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "matthew-chapter-27",
+  "book": "matthew",
+  "chapter": 27,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What was bought with the thirty pieces of silver Judas returned?",
+      "choices": [
+        "The potter's field, as a burial place for foreigners",
+        "Oil for the temple",
+        "A new veil",
+        "A field for the poor in Galilee"
+      ],
+      "answer": 0,
+      "explanation": "They used the money to buy the potter's field as a burial place for foreigners.",
+      "ref": "Matt 27:7"
+    },
+    {
+      "id": "q2",
+      "prompt": "Who was forced to carry Jesus' cross?",
+      "choices": [
+        "Joseph of Arimathea",
+        "Peter",
+        "Simon of Cyrene",
+        "A Roman soldier"
+      ],
+      "answer": 2,
+      "explanation": "They found a man of Cyrene named Simon, and they forced him to carry the cross of Jesus.",
+      "ref": "Matt 27:32"
+    },
+    {
+      "id": "q3",
+      "prompt": "Who placed Jesus' body in his own new tomb?",
+      "choices": [
+        "Nicodemus",
+        "Mary Magdalene",
+        "The centurion",
+        "Joseph of Arimathea"
+      ],
+      "answer": 3,
+      "explanation": "Joseph took the body and placed it in his own new tomb.",
+      "ref": "Matt 27:59-60"
+    }
+  ],
+  "status": "draft"
+}

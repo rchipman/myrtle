@@ -1,0 +1,37 @@
+{
+  "id": "matthew-chapter-18",
+  "book": "matthew",
+  "chapter": 18,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Whom did Jesus set in the middle of the disciples to show who is greatest?",
+      "choices": ["A soldier", "A little child", "A priest", "A rich man"],
+      "answer": 1,
+      "explanation": "Jesus invited a little child to stand among them.",
+      "ref": "Matt 18:2"
+    },
+    {
+      "id": "q2",
+      "prompt": "How many times did Jesus tell Peter to forgive his brother?",
+      "choices": ["Seven times", "Seventy-seven times", "Three times", "Once"],
+      "answer": 1,
+      "explanation": "Jesus answered, “I tell you, not just seven times, but seventy-seven times!”",
+      "ref": "Matt 18:22"
+    },
+    {
+      "id": "q3",
+      "prompt": "In the parable, what did the forgiven servant do to a fellow servant who owed him a little?",
+      "choices": [
+        "Forgave him too",
+        "Gave him a gift",
+        "Took him to the king",
+        "Had him thrown into prison"
+      ],
+      "answer": 3,
+      "explanation": "He refused. Instead, he went and had the man thrown into prison.",
+      "ref": "Matt 18:30"
+    }
+  ],
+  "status": "draft"
+}

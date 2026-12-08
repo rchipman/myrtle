@@ -1,0 +1,59 @@
+{
+  "id": "but-i-tell-you-quiz",
+  "idea": "but-i-tell-you",
+  "book": "matthew",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Where did Jesus sit down to teach the Sermon on the Mount?",
+      "choices": [
+        "On a mountain",
+        "In the temple courts",
+        "In a boat on the lake",
+        "In a synagogue in Nazareth"
+      ],
+      "answer": 0,
+      "explanation": "Seeing the crowds, He went up on the mountain and sat down.",
+      "ref": "Matt 5:1",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What did Jesus say about the Law and the Prophets?",
+      "choices": [
+        "He came to abolish them",
+        "They were only for priests",
+        "They would pass away that year",
+        "He came to fulfill them"
+      ],
+      "answer": 3,
+      "explanation": "“I have not come to abolish them, but to fulfill them.”",
+      "ref": "Matt 5:17",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "“You have heard that it was said, Love your neighbor and hate your enemy.” What did Jesus say next?",
+      "choices": [
+        "Stay away from your enemies",
+        "Love your enemies and pray for those who persecute you",
+        "Forgive your neighbor seven times",
+        "Take an eye for an eye"
+      ],
+      "answer": 1,
+      "explanation": "“But I tell you, love your enemies and pray for those who persecute you.”",
+      "ref": "Matt 5:44",
+      "page": 3
+    },
+    {
+      "id": "q4",
+      "prompt": "What did the wise builder build his house on?",
+      "choices": ["Sand", "Rock", "A hill of clay", "Cedar beams"],
+      "answer": 1,
+      "explanation": "The wise man built his house on the rock, and it did not fall.",
+      "ref": "Matt 7:24-25",
+      "page": 4
+    }
+  ],
+  "status": "draft"
+}
