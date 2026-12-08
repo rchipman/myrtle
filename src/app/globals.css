@@ -1622,6 +1622,15 @@ html[data-ai-art="sketches"]
   > [data-ai-art-icon] {
   display: none !important;
 }
+/* A deck back's stand-ins (deck.tsx): the era sketch with "sketches", the
+   book's openly licensed painting with "off", over the hidden AI back. */
+[data-deck-standin] {
+  display: none;
+}
+html[data-ai-art="sketches"] [data-deck-standin="sketches"],
+html[data-ai-art="off"] [data-deck-standin="off"] {
+  display: block;
+}
 /* Where a blank slot would only be noise (the home hero), the block goes. */
 html[data-ai-art] [data-ai-art-hide] {
   display: none !important;

@@ -1,4 +1,4 @@
-import { bookArt } from "@/lib/book-art";
+import { bookArt, eraSketchSrc } from "@/lib/book-art";
 import { swapPart } from "@/components/myrtle/art-swap";
 import { displayFace } from "@/lib/card-faces";
 import { visiblePaths } from "@/lib/content/paths";
@@ -56,7 +56,17 @@ export function journeyProps() {
       visibleBooks().flatMap((b) => {
         const img = bookArt(b.id, "hero")?.image;
         return img
-          ? [[b.id, { src: img.src, focus: img.focus, ...swapPart(img) }]]
+          ? [
+              [
+                b.id,
+                {
+                  src: img.src,
+                  focus: img.focus,
+                  ...swapPart(img),
+                  sketch: eraSketchSrc(b.id),
+                },
+              ],
+            ]
           : [];
       }),
     ) as Record<string, BookCoverArt>,

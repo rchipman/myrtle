@@ -24,7 +24,7 @@ import { useEffect, useRef, useState, type ReactNode } from "react";
 import { Portrait, PortraitPlaceholder } from "@/components/myrtle/portrait";
 import { Bookmark } from "@/components/myrtle/bookmark";
 import { Carousel, SLIDE } from "@/components/myrtle/carousel";
-import { Deck } from "@/components/myrtle/deck";
+import { Deck, type DeckArt } from "@/components/myrtle/deck";
 import { Button, ButtonLink } from "@/components/myrtle/button";
 import {
   CollectionShelf,
@@ -181,7 +181,7 @@ export function JourneyView({
         </div>
       ) : section === "books" ? (
         <div className="mt-8 space-y-14 [&>section:first-child>h2:first-child]:sr-only">
-          <Bookmarks j={j} data={data} faces={faces} />
+          <Bookmarks j={j} data={data} faces={faces} covers={covers} />
           <Books j={j} />
         </div>
       ) : section === "marks" ? (
@@ -464,6 +464,8 @@ export type BookCoverArt = {
   /** An artwork with nudity, and the picture shown when the reader hides it. */
   nudity?: true;
   swap?: SwapFields;
+  /** The book's era sketch, for its deck back with AI art set to sketches. */
+  sketch?: string;
 };
 
 /** One card in an at-a-glance fan: earned ones in colour, the rest muted. */
@@ -1462,7 +1464,7 @@ type BookShelf = {
   deck?: Award;
   arcs: Award[];
   /** The deck's back, until each book has its own: see Deck. */
-  back?: { src: string; focus: number };
+  back?: DeckArt;
 };
 
 /**
@@ -1476,10 +1478,12 @@ function Bookmarks({
   j,
   data,
   faces,
+  covers,
 }: {
   j: Journey;
   data: JourneyData;
   faces: CardFaceDisplay[];
+  covers: Record<string, BookCoverArt>;
 }) {
   const marks = data.awards.filter(isBookmark);
   if (marks.length === 0) return null;
@@ -1491,13 +1495,25 @@ function Bookmarks({
     );
     const award = of.find((a) => a.rule.type === "bible-book");
     const card = faces.find((f) => f.book === id && f.image)?.image;
+    const art = award?.art ?? (card && { src: card.src, focus: 50 });
+    // With AI art set to sketches or off, the back shows the book's era
+    // sketch or its openly licensed painting instead (Rob, 2026-12-08).
+    const cover = covers[id];
+    const painting = cover?.swap?.src ?? cover?.src;
     return {
       info,
       book: j.bible.find((b) => b.id === id)!,
       award,
       deck: of.find((a) => a.rule.type === "book-complete"),
       arcs: of.filter((a) => a.rule.type === "bible-arc"),
-      back: award?.art ?? (card && { src: card.src, focus: 50 }),
+      back: art && {
+        ...art,
+        sketch: cover?.sketch,
+        cc:
+          painting && !painting.includes("/art/covers/")
+            ? { src: painting, focus: (cover.focus?.[0] ?? 0.5) * 100 }
+            : undefined,
+      },
     };
   }).filter((s) => s.award || s.arcs.length > 0);
   const got = (s: BookShelf) => !!s.award && earned.has(s.award.id);

@@ -3,6 +3,17 @@ import { cn } from "@/lib/cn";
 
 type Art = { src: string; focus: number };
 
+/** A deck back's painting, with what stands in for it when it is AI art. */
+export type DeckArt = Art & {
+  /** The book's era sketch, shown with AI art set to sketches. */
+  sketch?: string;
+  /** An openly licensed painting of the book, shown with AI art off. */
+  cc?: Art;
+};
+
+/** Where the site keeps AI art (globals.css, "AI art off"). */
+const AI_ART = /\/art\/(portraits|scenes|marks|covers)\/(?!sketch\/)/;
+
 /**
  * A book's award: its deck of key-idea cards, seen from the back, with a back
  * of the book's own. The cards come into colour one by one as the book's key
@@ -21,7 +32,7 @@ export function Deck({
   className,
 }: {
   name: string;
-  art?: Art;
+  art?: DeckArt;
   /** Share of the deck earned, 0–1; undefined while the book has no cards yet. */
   share?: number;
   /** Chapters read (0–1) and whether the bookmark is earned. */
@@ -66,9 +77,33 @@ export function Deck({
   );
 }
 
-function Back({ name, art, lit }: { name: string; art?: Art; lit: boolean }) {
+function Back({
+  name,
+  art,
+  lit,
+}: {
+  name: string;
+  art?: DeckArt;
+  lit: boolean;
+}) {
+  const ai = art && AI_ART.test(art.src);
+  const layer = (a: Art, mode: "sketches" | "off") => (
+    <span
+      data-deck-standin={mode}
+      className={cn(
+        "absolute inset-0 z-[1] bg-cover",
+        !lit && "opacity-45 grayscale",
+      )}
+      style={{
+        backgroundImage: `url(${a.src})`,
+        backgroundPosition: `${a.focus}% 50%`,
+      }}
+    />
+  );
   return (
     <span className="relative flex flex-1 items-center justify-center overflow-hidden rounded-sm border border-double border-rule-strong">
+      {ai && art.sketch && layer({ src: art.sketch, focus: 50 }, "sketches")}
+      {ai && art.cc && layer(art.cc, "off")}
       {art ? (
         <span
           className={cn(

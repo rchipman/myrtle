@@ -88,6 +88,9 @@ const ERA_OF = new Map(
   ),
 );
 
+/** The era sketch a book's deck back shows with AI art set to sketches. */
+export const eraSketchSrc = (book: string) => eraSketch(book)?.src;
+
 function eraSketch(book: string): BookArtImage | undefined {
   const era = ERA_OF.get(book);
   if (!era || !SHOW_DRAFTS) return undefined;
