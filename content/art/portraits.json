@@ -1230,6 +1230,22 @@
       "notes": "Stand-in sketch (Flash), unfinished on purpose and faceless. the open desert wilderness of the Sinai or the Negev, rolling sand and rock, a dry wadi bed, a few acacia trees and distant red mountains, only blocked in"
     },
     {
+      "id": "placeholder-place-camp",
+      "entity": "place:placeholder-place-camp",
+      "kind": "place",
+      "source": "docs/art/reference/placeholder-place-camp-v1.png",
+      "accent": "#D9A021",
+      "accentName": "saffron",
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "scale": 1.3,
+      "review": "pending",
+      "placeholder": true,
+      "notes": "Stand-in sketch (Flash), unfinished on purpose and faceless: a camp of low dark goat-hair tents in the wilderness, cooking smoke, camels and flocks, rocky hills behind. For campsites such as the stops on the way out of Egypt."
+    },
+    {
       "id": "placeholder-place-egyptian-large",
       "entity": "place:placeholder-place-egyptian-large",
       "kind": "place",

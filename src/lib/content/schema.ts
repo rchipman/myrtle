@@ -210,6 +210,7 @@ export const PLACEHOLDER_KINDS = [
   "place-river",
   "place-water",
   "place-desert",
+  "place-camp",
   "place-spring",
   "place-levant-small",
   "place-levant-medium",
