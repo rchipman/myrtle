@@ -1,3 +1,4 @@
+import { ArrowRight, BookOpen, Compass } from "lucide-react";
 import { Sprig } from "@/components/myrtle/ornament";
 import { ButtonLink } from "@/components/myrtle/button";
 import { bookArt } from "@/lib/book-art";
@@ -50,8 +51,23 @@ export function Hero({ as: Heading = "h1" }: { as?: "h1" | "h2" }) {
         </p>
         <div className="mt-(--space-6) flex flex-wrap gap-(--space-3)">
           {/* the welcome's two ways in, in the same words (Rob, 2026-12-08) */}
-          <ButtonLink href="#path">Start The Whole Story</ButtonLink>
-          <ButtonLink href="/read" variant="secondary">
+          <ButtonLink
+            href="#path"
+            className="group min-h-13 gap-2.5 px-7 text-base shadow-[0_6px_18px_-6px_rgb(0_0_0/0.45)] transition-[background-color,box-shadow,translate] hover:-translate-y-px hover:shadow-[0_10px_24px_-8px_rgb(0_0_0/0.5)]"
+          >
+            <BookOpen aria-hidden className="size-5" />
+            Start The Whole Story
+            <ArrowRight
+              aria-hidden
+              className="size-4 transition-transform group-hover:translate-x-0.5 motion-reduce:transition-none"
+            />
+          </ButtonLink>
+          <ButtonLink
+            href="/read"
+            variant="secondary"
+            className="min-h-13 gap-2.5 border-ink/40 bg-page/85 px-7 text-base backdrop-blur-sm hover:bg-page"
+          >
+            <Compass aria-hidden className="size-5" />
             Look around
           </ButtonLink>
         </div>
