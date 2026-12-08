@@ -1,0 +1,1076 @@
+[
+ {
+  "id": "babylon",
+  "name": "Babylon",
+  "areaHa": 900,
+  "areaPeriod": "Neo-Babylonian, c. 612-539 BCE (Wikipedia gives about 900 ha for the city and about 1,000 ha for the whole site)",
+  "populations": [
+   {
+    "period": "Neo-Babylonian, c. 600-540 BCE",
+    "low": 110000,
+    "high": 200000,
+    "source": "Wikipedia (Babylon): \"above 200,000 in an area of about 900 ha\"; low end is 450 ha walled area x 250/ha",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Babylon"
+   }
+  ],
+  "sizeClass": "great city",
+  "architecture": "mesopotamian",
+  "confidence": "sourced",
+  "note": "The walls enclosed about 450 ha, and the whole site covers about 1,000 ha. Wikipedia says it was perhaps the first city to pass 200,000 people, in about 900 ha. The low figure here is our own estimate for the walled area alone (450 ha at 250 per ha)."
+ },
+ {
+  "id": "nineveh",
+  "name": "Nineveh",
+  "areaHa": 750,
+  "areaPeriod": "Neo-Assyrian, Sennacherib to Ashurbanipal, c. 700-630 BCE (Wikipedia: 750 ha inside 12 km of walls; Britannica about 700 ha; Livius 720 ha)",
+  "populations": [
+   {
+    "period": "Sennacherib to Ashurbanipal, c. 700-630 BCE",
+    "low": 100000,
+    "high": 100000,
+    "source": "Livius (citing Mario Liverani 2013)",
+    "sourceUrl": "https://livius.org/articles/place/nineveh-mosul"
+   },
+   {
+    "period": "Same period, high estimate",
+    "low": 300000,
+    "high": 300000,
+    "source": "ESV Global Study Bible (no method given; weak)",
+    "sourceUrl": "https://www.esv.org/resources/esv-global-study-bible/facts-jonah-3"
+   }
+  ],
+  "sizeClass": "great city",
+  "architecture": "mesopotamian",
+  "confidence": "sourced",
+  "note": "Walls ran about 12 km around about 750 ha. Estimates vary a lot. Livius, citing Liverani (2013), says about 100,000. The ESV Study Bible says close to 300,000 but gives no evidence. Jonah 4:11 says 120,000 people who cannot tell right from left, which some read as children only."
+ },
+ {
+  "id": "calah",
+  "name": "Calah",
+  "areaHa": 360,
+  "areaPeriod": "Neo-Assyrian, 9th-8th c. BCE",
+  "populations": [
+   {
+    "period": "c. 800 BCE",
+    "low": 75000,
+    "high": 75000,
+    "source": "Wikipedia (Nimrud)",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Nimrud"
+   }
+  ],
+  "sizeClass": "great city",
+  "architecture": "mesopotamian",
+  "confidence": "sourced",
+  "note": "Today called Nimrud. The Assyrian capital before Nineveh. Wikipedia says about 75,000 people by 800 BCE, which fits about 360 ha at about 200 per ha."
+ },
+ {
+  "id": "carchemish",
+  "name": "Carchemish",
+  "areaHa": 90,
+  "areaPeriod": "Iron Age (Neo-Hittite and Neo-Assyrian), whole site",
+  "populations": [
+   {
+    "period": "Iron Age",
+    "low": 4000,
+    "high": 22500,
+    "source": "Inferred: area x 100 to 250 people per hectare (density range from Iron Age archaeology, cf. Broshi & Finkelstein 1992)",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Carchemish"
+   }
+  ],
+  "sizeClass": "city",
+  "architecture": "mesopotamian",
+  "confidence": "inferred",
+  "note": "Wikipedia gives 90 ha for the whole ruin field (55 ha in Turkey, 35 ha in Syria). The inhabited Iron Age city was probably smaller than the full site, so the range is wide. Neo-Hittite and Assyrian style rather than Babylonian, but mesopotamian is the closest of the four types."
+ },
+ {
+  "id": "susa",
+  "name": "Susa",
+  "populations": [],
+  "sizeClass": "city",
+  "architecture": "mesopotamian",
+  "confidence": "unknown",
+  "note": "Persian winter capital (Esther, Nehemiah, Daniel). Wikipedia gives areas for earlier phases (18 ha early on) and 400 ha or more for the Parthian and Sasanian city, but no figure for the Persian city, so none is given here. The Persian palace complex was large."
+ },
+ {
+  "id": "ur",
+  "name": "Ur",
+  "areaHa": 140,
+  "areaPeriod": "Isin-Larsa, c. 2000-1800 BCE",
+  "populations": [
+   {
+    "period": "Isin-Larsa, c. 2000-1800 BCE",
+    "low": 14000,
+    "high": 35000,
+    "source": "Inferred: area x 100 to 250 people per hectare (density range from Iron Age archaeology, cf. Broshi & Finkelstein 1992)",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ur"
+   }
+  ],
+  "sizeClass": "city",
+  "architecture": "mesopotamian",
+  "confidence": "inferred",
+  "note": "Abraham's Ur. Wikipedia says the occupied area grew from about 15 ha to 90 ha in the Early Dynastic period, 108 ha in the Ur III period and 140 ha in the Isin-Larsa period (about 2000-1800 BCE, the usual setting for Abraham). The population range is our own estimate from that area."
+ },
+ {
+  "id": "haran",
+  "name": "Haran",
+  "populations": [],
+  "sizeClass": "city",
+  "architecture": "mesopotamian",
+  "confidence": "unknown",
+  "note": "Harran in southeast Turkey. A major trade and moon-god city, and the Assyrian rump capital in 610 BCE. We found no area or population figure for the biblical-era city."
+ },
+ {
+  "id": "hamath",
+  "name": "Hamath",
+  "populations": [],
+  "sizeClass": "city",
+  "architecture": "levant",
+  "confidence": "unknown",
+  "note": "Hama in Syria, capital of an Aramean and Neo-Hittite kingdom. The ancient city lies under the modern town. We found no area or population figure for the Iron Age."
+ },
+ {
+  "id": "memphis",
+  "name": "Memphis",
+  "populations": [
+   {
+    "period": "New Kingdom to Third Intermediate, c. 1200-1000 BCE",
+    "low": 34000,
+    "high": 50000,
+    "source": "Seshat Global History Databank (Egypt polity entry)",
+    "sourceUrl": "https://seshat-db.com/core/polity/198"
+   },
+   {
+    "period": "Early peak (pre-biblical)",
+    "low": 30000,
+    "high": 30000,
+    "source": "Tertius Chandler, as cited on Wikipedia",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Memphis,_Egypt"
+   }
+  ],
+  "sizeClass": "great city",
+  "architecture": "egyptian",
+  "confidence": "sourced",
+  "note": "Estimates differ by period. Wikipedia reports Chandler at about 30,000 at its early peak and Bard at about 6,000 in the Old Kingdom. The Seshat database gives about 50,000 around 1200 BCE and about 34,000 around 1000 BCE. Ranges below cover the New Kingdom and later, which is when the Bible meets it."
+ },
+ {
+  "id": "thebes",
+  "name": "Thebes",
+  "areaHa": 250,
+  "areaPeriod": "New Kingdom, c. 1500-1000 BCE (Wikipedia: \"roughly 250 hectares\")",
+  "populations": [
+   {
+    "period": "New Kingdom, c. 1500-1000 BCE",
+    "low": 40000,
+    "high": 80000,
+    "source": "Polz 2001 (40,000-50,000); Ian Morris (about 75,000); Seshat (60,000-80,000)",
+    "sourceUrl": "https://archiv.ub.uni-heidelberg.de/propylaeumdok/2738/1/Polz_Thebes_2001.pdf"
+   }
+  ],
+  "sizeClass": "great city",
+  "architecture": "egyptian",
+  "confidence": "sourced",
+  "note": "Called No or No-Amon in the prophets. Wikipedia gives about 250 ha, and says Ian Morris put it at about 75,000 around 1500 BCE. Polz (2001) suggests 40,000 to 50,000. Seshat gives about 80,000 around 1360 BCE, falling to about 60,000 around 1000 BCE."
+ },
+ {
+  "id": "rome",
+  "name": "Rome",
+  "areaHa": 1370,
+  "areaPeriod": "Aurelian Walls circuit, c. 270 CE (a good guide to the built-up city)",
+  "populations": [
+   {
+    "period": "1st century CE, conventional",
+    "low": 750000,
+    "high": 1000000,
+    "source": "Conventional estimate (Wikipedia, Demography of the Roman Empire)",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Demography_of_the_Roman_Empire"
+   },
+   {
+    "period": "1st century CE, low",
+    "low": 450000,
+    "high": 450000,
+    "source": "Glenn Storey, Antiquity (1997)",
+    "sourceUrl": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/S0003598X00085859"
+   }
+  ],
+  "sizeClass": "great city",
+  "architecture": "greco-roman",
+  "confidence": "sourced",
+  "note": "The usual textbook figure is about one million in the 1st and 2nd centuries CE. Glenn Storey (Antiquity, 1997) argued for about 450,000 using house counts from Pompeii and Ostia. Area is the later Aurelian Wall circuit (about 1,370 ha, built about 270 CE, from memory of standard references, not re-checked here). The city was already huge in Paul's day."
+ },
+ {
+  "id": "antioch",
+  "name": "Antioch",
+  "areaHa": 90,
+  "areaPeriod": "Hellenistic walls (Wikipedia: about 90 ha, growing to about 500 ha by 540 CE)",
+  "populations": [
+   {
+    "period": "1st century CE, common ancient-history range",
+    "low": 150000,
+    "high": 250000,
+    "source": "Wikipedia (Antioch), citing Libanius (363 CE) and Chrysostom",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Antioch"
+   },
+   {
+    "period": "1st century CE, area-based cap",
+    "low": 22500,
+    "high": 125000,
+    "source": "Leiden study of Antioch (built-up area about 500 ha at most; 90 ha to 500 ha x 250/ha)",
+    "sourceUrl": "https://scholarlypublications.universiteitleiden.nl/access/item%3A3715827/view"
+   }
+  ],
+  "sizeClass": "great city",
+  "architecture": "greco-roman",
+  "confidence": "sourced",
+  "note": "Sharp disagreement. Wikipedia says the Hellenistic walls first enclosed about 90 ha, growing to about 500 ha by 540 CE. It gives population as over 500,000 at the peak, 200,000 to 250,000 as the common view, and 150,000 from Libanius in 363 CE. A Leiden study puts the built-up area at about 500 ha at most, which suggests much less (about 125,000 at 250 per ha, and only about 22,500 for the original 90 ha). Use 150,000 to 250,000 for Paul's day with care."
+ },
+ {
+  "id": "ephesus",
+  "name": "Ephesus",
+  "areaHa": 415,
+  "areaPeriod": "Hellenistic and Roman, inside the Lysimachus wall (not all built up)",
+  "populations": [
+   {
+    "period": "Roman period, low (Hanson)",
+    "low": 33600,
+    "high": 56000,
+    "source": "Hanson, as cited by Biblical Turkey",
+    "sourceUrl": "https://biblicalturkey.org/post/how-many-people-lived-in-ephesus-the-challenges-of-ancient-demography"
+   },
+   {
+    "period": "Roman period, high (Stark; Broughton)",
+    "low": 200000,
+    "high": 225000,
+    "source": "Rodney Stark (1996); Broughton (older)",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ephesus"
+   }
+  ],
+  "sizeClass": "great city",
+  "architecture": "greco-roman",
+  "confidence": "sourced",
+  "note": "Sharp disagreement. The Lysimachus wall enclosed about 415 ha, but not all of it was built up. Rodney Stark gives about 200,000, and Broughton gave up to 225,000, which Wikipedia says recent scholarship rejects. Hanson gives 33,600 to 56,000. An area-based view gives about 138,000 to 172,500 at 510 per ha, which is a very high density."
+ },
+ {
+  "id": "corinth",
+  "name": "Corinth",
+  "populations": [],
+  "sizeClass": "city",
+  "architecture": "greco-roman",
+  "confidence": "unknown",
+  "note": "A Roman colony refounded in 44 BCE and capital of Achaea. Wikipedia gives 90,000 for 400 BCE (classical Corinth), not Paul's day. We only found informal first-century figures (100,000 to 130,000 on an email list), so none is given. Scholars generally class it as a large city."
+ },
+ {
+  "id": "athens",
+  "name": "Athens",
+  "populations": [],
+  "sizeClass": "city",
+  "architecture": "greco-roman",
+  "confidence": "unknown",
+  "note": "Wikipedia gives 120,000 or more for classical Athens near 430 BCE. By Paul's visit it was a small, famous university town living on its past. We found no solid first-century figure, so none is given."
+ },
+ {
+  "id": "philippi",
+  "name": "Philippi",
+  "populations": [
+   {
+    "period": "1st century CE",
+    "low": 5000,
+    "high": 20000,
+    "source": "Peter Oakes (about 10,000 central), as summarised by Bible Study Tools",
+    "sourceUrl": "https://www.biblestudytools.com/blogs/matthew-s-harmon/the-city-of-philippi-in-the-bible.html"
+   }
+  ],
+  "sizeClass": "city",
+  "architecture": "greco-roman",
+  "confidence": "sourced",
+  "note": "A Roman colony. Peter Oakes estimated about 10,000 in Paul's time from the walled area and theatre size, within a published range of 5,000 to 20,000."
+ },
+ {
+  "id": "thessalonica",
+  "name": "Thessalonica",
+  "populations": [
+   {
+    "period": "1st century CE",
+    "low": 20000,
+    "high": 30000,
+    "source": "Summary of Pauline-studies estimates, via Bible Study Tools (Philippi page, used as comparison)",
+    "sourceUrl": "https://www.biblestudytools.com/blogs/matthew-s-harmon/the-city-of-philippi-in-the-bible.html"
+   }
+  ],
+  "sizeClass": "city",
+  "architecture": "greco-roman",
+  "confidence": "sourced",
+  "note": "Capital of Macedonia and its largest city in Strabo's time. One summary gives 20,000 to 30,000. An informal 1999 email-list calculation gave 40,000 to 50,000, which we treat as weak."
+ },
+ {
+  "id": "tarsus",
+  "name": "Tarsus",
+  "populations": [],
+  "sizeClass": "city",
+  "architecture": "greco-roman",
+  "confidence": "unknown",
+  "note": "Capital of Cilicia and a famed university city (Strabo). We found no reliable first-century population figure. Old guesses of 100,000 to 500,000 have no stated method."
+ },
+ {
+  "id": "caesarea",
+  "name": "Caesarea",
+  "areaHa": 66,
+  "areaPeriod": "Herodian city, c. 10 BCE (from memory of Holum, not re-checked)",
+  "populations": [
+   {
+    "period": "Herodian and Roman, 1st century CE",
+    "low": 6600,
+    "high": 16500,
+    "source": "Inferred: area x 100 to 250 people per hectare (density range from Iron Age archaeology, cf. Broshi & Finkelstein 1992)",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Caesarea_Maritima"
+   },
+   {
+    "period": "Wikipedia figure, unsourced",
+    "low": 125000,
+    "high": 125000,
+    "source": "Wikipedia (Caesarea Maritima), \"citation needed\"",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Caesarea_Maritima"
+   }
+  ],
+  "sizeClass": "city",
+  "architecture": "greco-roman",
+  "confidence": "inferred",
+  "note": "Disagreement. Wikipedia says about 125,000 people over 3.7 sq km, with no scholar named (flagged \"citation needed\"), which looks too high. From memory, Herod's walled city was about 66 ha (164 acres, after Holum), not re-checked here. At 100 to 250 per ha that is about 6,600 to 16,500."
+ },
+ {
+  "id": "tyre",
+  "name": "Tyre",
+  "populations": [
+   {
+    "period": "332 BCE, Alexander's siege",
+    "low": 30000,
+    "high": 40000,
+    "source": "Britannica (Tyre): 10,000 killed, 30,000 enslaved",
+    "sourceUrl": "https://www.britannica.com/place/Tyre"
+   }
+  ],
+  "sizeClass": "city",
+  "architecture": "levant",
+  "architectureByEra": {
+   "Iron Age and Persian": "levant",
+   "Hellenistic and Roman": "greco-roman"
+  },
+  "confidence": "sourced",
+  "note": "An island city about 500 to 700 m offshore. At Alexander's siege in 332 BCE sources say 10,000 were killed and 30,000 sold into slavery, so about 40,000 people were inside, boosted by refugees from the mainland. That is for the 4th century BCE, not the time of Hiram or Ezekiel. We found no hectare figure for the ancient island."
+ },
+ {
+  "id": "sidon",
+  "name": "Sidon",
+  "populations": [],
+  "sizeClass": "city",
+  "architecture": "levant",
+  "architectureByEra": {
+   "Iron Age and Persian": "levant",
+   "Hellenistic and Roman": "greco-roman"
+  },
+  "confidence": "unknown",
+  "note": "Major Phoenician port. The ancient city lies under the modern one. We found no area or population figure for the biblical era."
+ },
+ {
+  "id": "damascus",
+  "name": "Damascus",
+  "areaHa": 86,
+  "areaPeriod": "Roman-era walled city (the present Old City)",
+  "populations": [
+   {
+    "period": "Roman period, 1st century CE",
+    "low": 8600,
+    "high": 21500,
+    "source": "Inferred: area x 100 to 250 people per hectare (density range from Iron Age archaeology, cf. Broshi & Finkelstein 1992)",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Damascus"
+   }
+  ],
+  "sizeClass": "city",
+  "architecture": "levant",
+  "architectureByEra": {
+   "Iron Age (Aram-Damascus)": "levant",
+   "Hellenistic and Roman": "greco-roman"
+  },
+  "confidence": "inferred",
+  "note": "Capital of Aram-Damascus in the Iron Age, and a Roman city when Paul visited. Wikipedia gives about 86 ha for the walled Old City, which follows the Roman grid. The population range is our own estimate. The Iron Age city lies under the modern one, so its size is unknown."
+ },
+ {
+  "id": "gath",
+  "name": "Gath",
+  "areaHa": 40,
+  "areaPeriod": "Iron Age IIA, 10th-9th c. BCE (Maeir: over 40 ha; Wikipedia gives 34 ha for the Late Bronze Age)",
+  "populations": [
+   {
+    "period": "Iron Age IIA, 10th-9th c. BCE",
+    "low": 10000,
+    "high": 10000,
+    "source": "Bible History Daily (Maeir excavations)",
+    "sourceUrl": "https://www.biblicalarchaeology.org/daily/the-destruction-of-philistine-gath/"
+   }
+  ],
+  "sizeClass": "city",
+  "architecture": "levant",
+  "confidence": "sourced",
+  "note": "Tell es-Safi. Wikipedia gives 34 ha in the Late Bronze Age. Aren Maeir says it reached over 40 ha in the Iron Age IIA, among the largest cities of the Levant then. About 10,000 people at its height (Bible History Daily). Another source says 130 acres (about 52 ha). Hazael destroyed it about 830 BCE."
+ },
+ {
+  "id": "ekron",
+  "name": "Ekron",
+  "areaHa": 20,
+  "areaPeriod": "Late Bronze and 7th c. BCE (about 50 acres in all)",
+  "populations": [
+   {
+    "period": "7th c. BCE, Iron IIC",
+    "low": 2000,
+    "high": 5000,
+    "source": "Inferred: area x 100 to 250 people per hectare (density range from Iron Age archaeology, cf. Broshi & Finkelstein 1992)",
+    "sourceUrl": "https://library.biblicalarchaeology.org/book/the-new-encyclopedia-of-archaeological-excavations-in-the-holy-land/miqne-tel-ekron/"
+   }
+  ],
+  "sizeClass": "town",
+  "architecture": "levant",
+  "confidence": "inferred",
+  "note": "Tel Miqne. A BAS encyclopedia entry gives the Late Bronze lower city as about 40 acres plus a 10-acre acropolis, about 20 ha together, which matches the full 7th century city. In Iron II it shrank to the acropolis, then regrew in the 7th century with 100 or more olive presses. Population is our own estimate."
+ },
+ {
+  "id": "ashdod",
+  "name": "Ashdod",
+  "areaHa": 8,
+  "areaPeriod": "Middle Bronze IIC acropolis only (Iron Age lower city not confirmed)",
+  "populations": [
+   {
+    "period": "Iron Age, acropolis only",
+    "low": 800,
+    "high": 2000,
+    "source": "Inferred: area x 100 to 250 people per hectare (density range from Iron Age archaeology, cf. Broshi & Finkelstein 1992)",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Tel_Ashdod"
+   }
+  ],
+  "sizeClass": "city",
+  "architecture": "levant",
+  "confidence": "inferred",
+  "note": "Wikipedia gives about 8 ha for the acropolis in the Middle Bronze Age. The Iron Age city also had a lower city, which I could not confirm here, so real size was probably larger. Population is our own estimate from the 8 ha only."
+ },
+ {
+  "id": "ashkelon",
+  "name": "Ashkelon",
+  "areaHa": 60,
+  "areaPeriod": "Middle Bronze to Iron Age (from memory of Stager, not re-checked)",
+  "populations": [
+   {
+    "period": "Bronze and Iron Age",
+    "low": 6000,
+    "high": 15000,
+    "source": "Inferred: area x 100 to 250 people per hectare (density range from Iron Age archaeology, cf. Broshi & Finkelstein 1992)",
+    "sourceUrl": "https://www.journals.uchicago.edu/doi/10.2307/1356754"
+   }
+  ],
+  "sizeClass": "city",
+  "architecture": "levant",
+  "confidence": "inferred",
+  "note": "The biggest port of Canaan. From memory, the excavators (Stager) give about 60 ha (150 acres) inside the rampart. I could not confirm the figure in this session. Population is our own estimate from that area."
+ },
+ {
+  "id": "gaza",
+  "name": "Gaza",
+  "populations": [],
+  "sizeClass": "city",
+  "architecture": "levant",
+  "architectureByEra": {
+   "Iron Age": "levant",
+   "Hellenistic and Roman": "greco-roman"
+  },
+  "confidence": "unknown",
+  "note": "The ancient city lies under the modern city. We found no area or population figure for the biblical era."
+ },
+ {
+  "id": "jerusalem",
+  "name": "Jerusalem",
+  "areaHa": 60,
+  "areaPeriod": "Late Iron II, c. 700-586 BCE, with the Western Hill (disputed; Kenyon gave about 4.4 ha for the original City of David ridge)",
+  "populations": [
+   {
+    "period": "Davidic and Solomonic, c. 1000-900 BCE",
+    "low": 500,
+    "high": 2000,
+    "source": "Hillel Geva, Tel Aviv 41 (2014); BAS (\"fewer than 2,000\")",
+    "sourceUrl": "https://library.biblicalarchaeology.org/article/estimating-the-population-of-ancient-jerusalem/"
+   },
+   {
+    "period": "Late monarchy, c. 700-586 BCE",
+    "low": 8000,
+    "high": 25000,
+    "source": "Range in the literature (Broshi 1970s to later minimalists)",
+    "sourceUrl": "https://www.tandfonline.com/doi/abs/10.1179/0334435514Z.00000000041"
+   },
+   {
+    "period": "Persian period (Yehud), 5th-4th c. BCE",
+    "low": 1000,
+    "high": 4800,
+    "source": "Geva (about 1,000); Broshi (about 4,800); Wiley Blackwell Companion (1,500-2,750)",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Demographic_history_of_Jerusalem"
+   },
+   {
+    "period": "Herodian, low (minimalist), c. 70 CE",
+    "low": 20000,
+    "high": 20000,
+    "source": "Hillel Geva (2013-14)",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Demographic_history_of_Jerusalem"
+   },
+   {
+    "period": "Herodian, high, c. 70 CE",
+    "low": 60000,
+    "high": 80000,
+    "source": "Levine 2002 (60,000-70,000); Wilkinson 1974 (70,398); Broshi 1978 (80,000)",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Demographic_history_of_Jerusalem"
+   }
+  ],
+  "sizeClass": "city",
+  "architecture": "levant",
+  "architectureByEra": {
+   "Bronze and Iron Age": "levant",
+   "Persian": "levant",
+   "Herodian and Roman (1st c. BCE to 70 CE)": "greco-roman"
+  },
+  "confidence": "sourced",
+  "note": "Size is fiercely debated. The city grew from a small hilltop town, to a walled city of tens of hectares by 700 BCE, to a Herodian city of the Roman type. Estimates swing from the minimalist view of Hillel Geva (2014, \"at most 20,000\" for 70 CE) to Broshi (1978: 80,000). The 8,000 to 25,000 range for the late monarchy is a published spread from the literature, not checked against the primary papers. Area of about 60 ha for the late Iron Age is from Broshi's 600 dunams, from memory, and is disputed. The Herodian highs would count as a great city."
+ },
+ {
+  "id": "samaria",
+  "name": "Samaria",
+  "areaHa": 75,
+  "areaPeriod": "Herodian Sebaste (Netzer 2020), enclosed area",
+  "populations": [
+   {
+    "period": "Herodian Sebaste, 1st c. BCE",
+    "low": 6000,
+    "high": 18000,
+    "source": "Netzer 2020 (6,000 colonists, low) and area-based cap (75 ha x about 240/ha, high)",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Samaria_(ancient_city)"
+   }
+  ],
+  "sizeClass": "city",
+  "architecture": "levant",
+  "architectureByEra": {
+   "Iron Age II (Omrides)": "levant",
+   "Herodian (Sebaste)": "greco-roman"
+  },
+  "confidence": "inferred",
+  "note": "Omride capital of Israel (9th-8th c. BCE), later Herod's Sebaste. Netzer (2020) gives about 75 ha enclosed and 6,000 colonists settled by Herod. That wall enclosed more than was built on, so the population range is only a cap. No Iron II area or population was found."
+ },
+ {
+  "id": "hazor",
+  "name": "Hazor",
+  "areaHa": 80,
+  "areaPeriod": "Middle and Late Bronze Age, c. 1700-1250 BCE",
+  "populations": [
+   {
+    "period": "Late Bronze Age, c. 1400-1250 BCE",
+    "low": 10000,
+    "high": 15000,
+    "source": "Hebrew University Institute of Archaeology (Tel Hazor page)",
+    "sourceUrl": "https://archaeology.huji.ac.il/tel-hazor"
+   },
+   {
+    "period": "Iron Age IIA-B, 9th-8th c. BCE",
+    "low": 500,
+    "high": 1000,
+    "source": "William G. Dever, as reported on Wikipedia (check)",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Tel_Hazor"
+   }
+  ],
+  "sizeClass": "city",
+  "architecture": "levant",
+  "confidence": "sourced",
+  "note": "The largest Canaanite city in the south Levant: 12 ha on the upper tell plus more than 70 ha lower city, about 80 ha in the Middle and Late Bronze Ages. Hebrew University gives 10,000 to 15,000 people. In Iron Age II (9th-8th c.), Wikipedia reports Dever at 500 to 1,000, but the same sentence appears on another page, so check it."
+ },
+ {
+  "id": "megiddo",
+  "name": "Megiddo",
+  "areaHa": 20,
+  "areaPeriod": "Middle Bronze II (Golden 2004). Iron Age mound top about 5-6 ha",
+  "populations": [
+   {
+    "period": "Iron Age (Solomon to Josiah)",
+    "low": 500,
+    "high": 1500,
+    "source": "Inferred: area x 100 to 250 people per hectare (density range from Iron Age archaeology, cf. Broshi & Finkelstein 1992)",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Tel_Megiddo"
+   }
+  ],
+  "sizeClass": "town",
+  "architecture": "levant",
+  "confidence": "inferred",
+  "note": "Biggest in the Middle Bronze Age (over 20 ha with the lower city, Golden 2004). In the Iron Age the walled mound was only about 5 to 6 ha (from memory of the excavation reports, not re-checked), with palaces and stables. The population range is our own estimate from that smaller area."
+ },
+ {
+  "id": "lachish",
+  "name": "Lachish",
+  "areaHa": 8,
+  "areaPeriod": "Iron Age IIB, Level III, 8th c. BCE",
+  "populations": [
+   {
+    "period": "Iron Age IIB, c. 701 BCE",
+    "low": 750,
+    "high": 2000,
+    "source": "Inferred: area x 100 to 250 people per hectare (density range from Iron Age archaeology, cf. Broshi & Finkelstein 1992)",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Tel_Lachish"
+   }
+  ],
+  "sizeClass": "town",
+  "architecture": "levant",
+  "confidence": "inferred",
+  "note": "Second city of Judah. Wikipedia gives 8 ha for the Assyrian-period city, and the mound top is about 7.5 ha. Level III was destroyed by Sennacherib in 701 BCE (see the Assyrian relief). The population range is our own estimate. Level III was packed, so the high end is likely."
+ },
+ {
+  "id": "gezer",
+  "name": "Gezer",
+  "areaHa": 13,
+  "areaPeriod": "Whole mound (Wikipedia: 130 dunams)",
+  "populations": [
+   {
+    "period": "Iron Age IIA-B, 9th-8th c. BCE",
+    "low": 3000,
+    "high": 3000,
+    "source": "William G. Dever, as reported on Wikipedia (Gezer)",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Tel_Gezer"
+   }
+  ],
+  "sizeClass": "town",
+  "architecture": "levant",
+  "confidence": "sourced",
+  "note": "The site is about 130 dunams, 13 ha. Dever estimates about 3,000 people in the 9th and 8th centuries BCE."
+ },
+ {
+  "id": "dan",
+  "name": "Dan",
+  "populations": [
+   {
+    "period": "Iron Age IIA-B, 9th-8th c. BCE",
+    "low": 3000,
+    "high": 3000,
+    "source": "William G. Dever, Beyond the Texts (2017), as reported on Wikipedia",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Tel_Dan"
+   }
+  ],
+  "sizeClass": "town",
+  "architecture": "levant",
+  "confidence": "sourced",
+  "note": "Dever estimates about 3,000 people in the 9th and 8th centuries BCE. Area is not given on Wikipedia. Excavators often cite about 20 ha, which is not re-checked here, so none is stated."
+ },
+ {
+  "id": "beersheba",
+  "name": "Beersheba",
+  "populations": [
+   {
+    "period": "Iron Age II, 9th-8th c. BCE",
+    "low": 350,
+    "high": 350,
+    "source": "Ze'ev Herzog, Archaeology of the City (1997), as cited on Wikipedia",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Tel_Be%27er_Sheva"
+   },
+   {
+    "period": "Iron Age I, Stratum IX",
+    "low": 100,
+    "high": 140,
+    "source": "As reported on Wikipedia (no scholar named)",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Tel_Be%27er_Sheva"
+   }
+  ],
+  "sizeClass": "village",
+  "architecture": "levant",
+  "confidence": "sourced",
+  "note": "A small fort town, not a big city. Herzog (1997) gives about 350 people in the Iron Age II town. Wikipedia reports 100 to 140 people in the earlier Stratum IX settlement."
+ },
+ {
+  "id": "mizpah",
+  "name": "Mizpah",
+  "areaHa": 3.2,
+  "areaPeriod": "Iron Age II",
+  "populations": [
+   {
+    "period": "Iron Age II",
+    "low": 800,
+    "high": 1000,
+    "source": "Population estimation study for Tell en-Nasbeh (Cornell eCommons)",
+    "sourceUrl": "https://ecommons.cornell.edu/server/api/core/bitstreams/37d90bde-cf58-4939-8b0e-685cbee973e9/content"
+   }
+  ],
+  "sizeClass": "village",
+  "architecture": "levant",
+  "confidence": "sourced",
+  "note": "Taken here as Tell en-Nasbeh, a 3.2 ha walled town. Its excavation population study gives 800 to 1,000 in Iron II. Some scholars place Mizpah at Nebi Samwil instead."
+ },
+ {
+  "id": "shechem",
+  "name": "Shechem",
+  "areaHa": 6,
+  "areaPeriod": "Hellenistic (Wikipedia), similar to Middle Bronze",
+  "populations": [
+   {
+    "period": "Middle Bronze to Iron Age",
+    "low": 600,
+    "high": 1500,
+    "source": "Inferred: area x 100 to 250 people per hectare (density range from Iron Age archaeology, cf. Broshi & Finkelstein 1992)",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Tell_Balata"
+   }
+  ],
+  "sizeClass": "town",
+  "architecture": "levant",
+  "confidence": "inferred",
+  "note": "Tell Balata. Wikipedia gives about 6 ha for the Hellenistic city. The Bronze Age and Iron Age city was probably a similar size, though I did not confirm that. The population range is our own estimate."
+ },
+ {
+  "id": "bethel",
+  "name": "Bethel",
+  "populations": [],
+  "sizeClass": "town",
+  "architecture": "levant",
+  "confidence": "unknown",
+  "note": "A major shrine town under Jeroboam. The site (Beitin) lies under a modern village, so no reliable area or population figure was found."
+ },
+ {
+  "id": "hebron",
+  "name": "Hebron",
+  "areaHa": 3,
+  "areaPeriod": "Early Bronze fortified area (24-30 dunams), same hill used later",
+  "populations": [
+   {
+    "period": "Iron Age (assumed similar)",
+    "low": 240,
+    "high": 750,
+    "source": "Inferred: area x 100 to 250 people per hectare (density range from Iron Age archaeology, cf. Broshi & Finkelstein 1992)",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hebron"
+   }
+  ],
+  "sizeClass": "village",
+  "architecture": "levant",
+  "confidence": "inferred",
+  "note": "Wikipedia says the Early Bronze fortification on Tel Rumeida covered 24 to 30 dunams (about 2.4 to 3 ha). The Iron Age town on the same hill was probably similar. The population range is our own estimate."
+ },
+ {
+  "id": "jericho",
+  "name": "Jericho",
+  "populations": [],
+  "sizeClass": "village",
+  "architecture": "levant",
+  "confidence": "inferred",
+  "note": "Tell es-Sultan. The famous early town (about 4 ha, Wikipedia) is thousands of years before the Bible. In the Late Bronze and Iron Age only a small settlement remained. No usable figures found."
+ },
+ {
+  "id": "bethlehem",
+  "name": "Bethlehem",
+  "populations": [],
+  "sizeClass": "village",
+  "architecture": "levant",
+  "confidence": "inferred",
+  "note": "Micah 5:2 calls it small. Known as a small hill village in David's and Jesus' time. No usable figures found."
+ },
+ {
+  "id": "gibeon",
+  "name": "Gibeon",
+  "populations": [],
+  "sizeClass": "town",
+  "architecture": "levant",
+  "confidence": "unknown",
+  "note": "Joshua 10:2 calls it a great city. Archaeology found wine cellars and a big water system, but we found no area or population figure."
+ },
+ {
+  "id": "gibeah",
+  "name": "Gibeah",
+  "populations": [],
+  "sizeClass": "village",
+  "architecture": "levant",
+  "confidence": "inferred",
+  "note": "Tell el-Ful, a small hilltop fort and village. Saul's home base. No usable figures found, but the site is small."
+ },
+ {
+  "id": "ai",
+  "name": "Ai",
+  "areaHa": 11,
+  "areaPeriod": "Early Bronze Age, about 3100 BCE (long before the biblical story)",
+  "populations": [],
+  "sizeClass": "village",
+  "architecture": "levant",
+  "confidence": "inferred",
+  "note": "Usually et-Tell, a very large 11 ha walled town in the Early Bronze Age, about 3000 BCE (Wikipedia). It was long abandoned by the time of Joshua, with only a small village in Iron I. The 11 ha is not the Bible-era size."
+ },
+ {
+  "id": "shiloh",
+  "name": "Shiloh",
+  "populations": [],
+  "sizeClass": "village",
+  "architecture": "levant",
+  "confidence": "inferred",
+  "note": "A shrine site on a small mound, with an Iron I settlement. Probably only a village. No usable figures found."
+ },
+ {
+  "id": "beth-shemesh",
+  "name": "Beth-shemesh",
+  "areaHa": 3,
+  "areaPeriod": "Middle Bronze II (Iron Age similar or smaller)",
+  "populations": [
+   {
+    "period": "Iron Age (assumed similar)",
+    "low": 300,
+    "high": 750,
+    "source": "Inferred: area x 100 to 250 people per hectare (density range from Iron Age archaeology, cf. Broshi & Finkelstein 1992)",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Tel_Beit_Shemesh"
+   }
+  ],
+  "sizeClass": "village",
+  "architecture": "levant",
+  "confidence": "inferred",
+  "note": "Tel Beth Shemesh was about 3 ha in the Middle Bronze Age (Wikipedia). Iron Age was similar or smaller. The population range is our own estimate."
+ },
+ {
+  "id": "jezreel",
+  "name": "Jezreel",
+  "areaHa": 4.5,
+  "areaPeriod": "Iron Age IIA, 9th c. BCE (royal enclosure)",
+  "populations": [],
+  "sizeClass": "village",
+  "architecture": "levant",
+  "confidence": "inferred",
+  "note": "Ahab's royal compound: a walled fortress of about 4.5 ha (almost 11 acres, Wikipedia). This was a palace enclosure, not a normal town, so no population is estimated."
+ },
+ {
+  "id": "keilah",
+  "name": "Keilah",
+  "areaHa": 5,
+  "areaPeriod": "Iron Age (Wikipedia: about 50 dunams)",
+  "populations": [
+   {
+    "period": "Iron Age",
+    "low": 500,
+    "high": 1250,
+    "source": "Inferred: area x 100 to 250 people per hectare (density range from Iron Age archaeology, cf. Broshi & Finkelstein 1992)",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Keilah"
+   }
+  ],
+  "sizeClass": "village",
+  "architecture": "levant",
+  "confidence": "inferred",
+  "note": "Wikipedia gives about 50 dunams (about 5 ha). The population range is our own estimate and sits near the village line."
+ },
+ {
+  "id": "heshbon",
+  "name": "Heshbon",
+  "populations": [],
+  "sizeClass": "village",
+  "architecture": "levant",
+  "confidence": "unknown",
+  "note": "Tell Hesban, with only a small Iron Age settlement. The text calls it Sihon's royal city. We found no area or population figure."
+ },
+ {
+  "id": "ramoth",
+  "name": "Ramoth",
+  "populations": [],
+  "sizeClass": "town",
+  "architecture": "levant",
+  "confidence": "unknown",
+  "note": "Ramoth-gilead, a border fortress city. The site is debated (Tell Ramith or Tell el-Husn) and we found no figure."
+ },
+ {
+  "id": "kadesh",
+  "name": "Kadesh",
+  "populations": [],
+  "sizeClass": "village",
+  "architecture": "levant",
+  "confidence": "inferred",
+  "note": "Taken as Kadesh-barnea, an oasis. The Iron Age site is a small fort (from memory, not re-checked). The Israelites' camp was a desert gathering, not a town."
+ },
+ {
+  "id": "carmel",
+  "name": "Carmel",
+  "populations": [],
+  "sizeClass": "village",
+  "architecture": "levant",
+  "confidence": "unknown",
+  "note": "The Judean Carmel (home of Nabal), a hill village. Not Mount Carmel. No figures found."
+ },
+ {
+  "id": "anathoth",
+  "name": "Anathoth",
+  "populations": [],
+  "sizeClass": "village",
+  "architecture": "levant",
+  "confidence": "inferred",
+  "note": "Jeremiah's home, a small Benjamin town. No usable figures found."
+ },
+ {
+  "id": "geba",
+  "name": "Geba",
+  "populations": [],
+  "sizeClass": "village",
+  "architecture": "levant",
+  "confidence": "inferred",
+  "note": "A small fortified town in Benjamin. No usable figures found."
+ },
+ {
+  "id": "ramah",
+  "name": "Ramah",
+  "populations": [],
+  "sizeClass": "village",
+  "architecture": "levant",
+  "confidence": "inferred",
+  "note": "A small town in Benjamin (er-Ram). No usable figures found."
+ },
+ {
+  "id": "kiriath-jearim",
+  "name": "Kiriath-jearim",
+  "populations": [],
+  "sizeClass": "village",
+  "architecture": "levant",
+  "confidence": "unknown",
+  "note": "Home of the ark for twenty years. The site (Deir el-Azhar) was a modest hill town. No figures found."
+ },
+ {
+  "id": "libnah",
+  "name": "Libnah",
+  "populations": [],
+  "sizeClass": "village",
+  "architecture": "levant",
+  "confidence": "unknown",
+  "note": "The location is not settled and no figures were found."
+ },
+ {
+  "id": "gilgal",
+  "name": "Gilgal",
+  "populations": [],
+  "sizeClass": "village",
+  "architecture": "levant",
+  "confidence": "unknown",
+  "note": "A shrine site near Jericho whose exact location is not settled. No figures found."
+ },
+ {
+  "id": "jabesh",
+  "name": "Jabesh",
+  "populations": [],
+  "sizeClass": "village",
+  "architecture": "levant",
+  "confidence": "unknown",
+  "note": "Jabesh-gilead, a Transjordan town. The site is debated. No figures found."
+ },
+ {
+  "id": "sodom",
+  "name": "Sodom",
+  "populations": [],
+  "sizeClass": "town",
+  "architecture": "levant",
+  "confidence": "unknown",
+  "note": "The site is not agreed (candidates include Tall el-Hammam and Bab edh-Dhra). No firm figures found."
+ },
+ {
+  "id": "gomorrah",
+  "name": "Gomorrah",
+  "populations": [],
+  "sizeClass": "town",
+  "architecture": "levant",
+  "confidence": "unknown",
+  "note": "The site is not known. No figures found."
+ },
+ {
+  "id": "arad",
+  "name": "Arad",
+  "areaHa": 10.1,
+  "areaPeriod": "Early Bronze Age (about 2900 BCE), before the biblical story",
+  "populations": [],
+  "sizeClass": "village",
+  "architecture": "levant",
+  "confidence": "inferred",
+  "note": "Wikipedia gives 10.1 ha for the big Early Bronze town, which is well before the Bible. The Israelite Iron Age site was a small hill fortress, so the Bible-era place was small."
+ },
+ {
+  "id": "gerar",
+  "name": "Gerar",
+  "areaHa": 16,
+  "areaPeriod": "Middle Bronze II, 17th c. BCE",
+  "populations": [
+   {
+    "period": "Middle Bronze II",
+    "low": 1600,
+    "high": 4000,
+    "source": "Inferred: area x 100 to 250 people per hectare (density range from Iron Age archaeology, cf. Broshi & Finkelstein 1992)",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Tel_Haror"
+   }
+  ],
+  "sizeClass": "town",
+  "architecture": "levant",
+  "confidence": "inferred",
+  "note": "Tel Haror was about 40 acres (16 ha) in the Middle Bronze II, one of the largest sites of the area (Wikipedia). The patriarchal-era population is our own estimate."
+ },
+ {
+  "id": "bethany",
+  "name": "Bethany",
+  "populations": [],
+  "sizeClass": "village",
+  "architecture": "levant",
+  "confidence": "inferred",
+  "note": "A small village near Jerusalem. No usable figures found."
+ },
+ {
+  "id": "rabbah",
+  "name": "Rabbah",
+  "populations": [],
+  "sizeClass": "city",
+  "architecture": "levant",
+  "architectureByEra": {
+   "Iron Age (Ammonite)": "levant",
+   "Hellenistic and Roman (Philadelphia)": "greco-roman"
+  },
+  "confidence": "unknown",
+  "note": "Rabbah of the Ammonites (the Amman Citadel), later the Roman Philadelphia. The id here is not in entities.json (Ammon is listed only as a nation), so use the id below as a suggestion. We found no area or population figure."
+ },
+ {
+  "id": "dibon",
+  "name": "Dibon",
+  "populations": [],
+  "sizeClass": "town",
+  "architecture": "levant",
+  "confidence": "unknown",
+  "note": "Moabite capital where the Mesha Stele was found. The site (Dhiban) was a mid-sized walled town. No figures found."
+ },
+ {
+  "id": "bozrah",
+  "name": "Bozrah",
+  "populations": [],
+  "sizeClass": "town",
+  "architecture": "levant",
+  "confidence": "unknown",
+  "note": "Edomite capital, usually Buseirah. A walled hilltop town, but no reliable figures found."
+ },
+ {
+  "id": "nazareth",
+  "name": "Nazareth",
+  "populations": [
+   {
+    "period": "1st century CE",
+    "low": 400,
+    "high": 480,
+    "source": "James F. Strange (revised estimate), as reported on Wikipedia",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Nazareth"
+   }
+  ],
+  "sizeClass": "village",
+  "architecture": "levant",
+  "confidence": "sourced",
+  "note": "James Strange first said 1,600 to 2,000, then revised it to a maximum of about 480. Other sources say about 400. Treat it as a tiny farm village."
+ },
+ {
+  "id": "capernaum",
+  "name": "Capernaum",
+  "populations": [
+   {
+    "period": "1st century CE",
+    "low": 1000,
+    "high": 1500,
+    "source": "Jonathan L. Reed, Archaeology and the Galilean Jesus (2002), as cited on Wikipedia",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Capernaum"
+   }
+  ],
+  "sizeClass": "town",
+  "architecture": "levant",
+  "confidence": "sourced",
+  "note": "A fishing and farm town on the lake. Wikipedia gives about 1,500 in the 1st century CE, citing Jonathan Reed (2002). Many scholars say 1,000 to 1,500."
+ }
+]
