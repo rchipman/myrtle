@@ -1,67 +1,13 @@
-import {
-  Anchor,
-  Apple,
-  Compass,
-  Crown,
-  DoorOpen,
-  Footprints,
-  Gift,
-  Globe,
-  Heart,
-  HeartHandshake,
-  KeyRound,
-  Link2,
-  Mountain,
-  Rainbow,
-  Scale,
-  Scroll,
-  Sparkles,
-  Sprout,
-  Star,
-  Sun,
-  Sunrise,
-  Target,
-  UserRound,
-  Users,
-  type LucideIcon,
-} from "lucide-react";
+import type { LucideIcon } from "lucide-react";
+import { getPortrait } from "@/lib/art";
 import { cn } from "@/lib/cn";
-
-/**
- * Each theme's emblem: a plain sign of the idea, never a figure of God.
- * Sin is a target, for the Bible's word "missing the mark".
- */
-const EMBLEM: Record<string, LucideIcon> = {
-  blessing: Sparkles,
-  covenant: Rainbow,
-  creation: Sprout,
-  discipleship: Footprints,
-  faith: Mountain,
-  forgiveness: HeartHandshake,
-  grace: Gift,
-  hope: Anchor,
-  "image-of-god": UserRound,
-  "jews-and-gentiles": Users,
-  "kingdom-of-god": Crown,
-  law: Scroll,
-  love: Heart,
-  loyalty: Link2,
-  messiah: Star,
-  nations: Globe,
-  passover: DoorOpen,
-  promise: Sunrise,
-  providence: Compass,
-  redemption: KeyRound,
-  resurrection: Sun,
-  righteousness: Scale,
-  sin: Target,
-  "the-fall": Apple,
-};
+import { themeEmblem } from "@/lib/theme-emblems";
+import { Portrait } from "./portrait";
 
 /**
  * A theme's medallion, the size of a person's portrait beside it (Rob,
- * 2026-12-08): a gilt ring around the theme's emblem. Unknown themes get
- * the myrtle sparkle.
+ * 2026-12-08): its sketch (content/art/portraits.json placeholder-theme-*),
+ * or else a gilt ring around its emblem.
  */
 export function ThemeMedallion({
   id,
@@ -72,13 +18,18 @@ export function ThemeMedallion({
   size?: number;
   className?: string;
 }) {
-  return (
-    <Medallion
-      icon={EMBLEM[id] ?? Sparkles}
-      size={size}
-      className={className}
-    />
-  );
+  const sketch = `placeholder-theme-${id}`;
+  if (getPortrait(sketch))
+    return (
+      <Portrait
+        id={sketch}
+        size={size}
+        variant="medallion"
+        alt=""
+        className={className}
+      />
+    );
+  return <Medallion icon={themeEmblem(id)} size={size} className={className} />;
 }
 
 /** A gilt-ringed round emblem around any icon. */
