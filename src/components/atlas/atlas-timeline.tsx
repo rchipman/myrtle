@@ -18,6 +18,8 @@ import Image from "next/image";
 import { Route } from "lucide-react";
 import { useEffect, useRef, useState } from "react";
 import { portraitSrc } from "@/lib/art";
+import { bookArt } from "@/lib/book-art";
+import type { BookArtSlotKey } from "@/lib/content/schema";
 import { getScene, sceneSrc } from "@/lib/scenes";
 import { ERAS, type EraId } from "@/lib/story";
 import { cn } from "@/lib/cn";
@@ -45,8 +47,27 @@ const ERA_ART: Partial<
   "early-church": { portrait: "paul" },
 };
 
+/**
+ * Each era's openly licensed twin, from the opened books' pictures, shown in
+ * its place when the reader has AI art hidden (Rob, 2026-12-07).
+ */
+const ERA_PLAIN: Partial<Record<EraId, [string, BookArtSlotKey]>> = {
+  creation: ["genesis", "hero"], // Cole, The Garden of Eden
+  patriarchs: ["genesis", "setting"], // the Aamu at Beni Hasan
+  exodus: ["exodus", "author"], // Champaigne, Moses
+  "conquest-judges": ["ruth", "hero"], // Poussin, Summer
+  kingdom: ["1-chronicles", "hero"], // Honthorst, David with his harp
+  "divided-kingdom": ["2-kings", "hero"], // Angeli, Elijah taken up
+  exile: ["daniel", "setting"], // a lion from Babylon's Processional Way
+  return: ["nehemiah", "hero"], // Doré, Nehemiah views the walls
+  jesus: ["matthew", "hero"], // Claude, The Sermon on the Mount
+  "early-church": ["romans", "author"], // Rembrandt, The Apostle Paul
+};
+
 function EraArt({ era, on }: { era: EraId | null; on: boolean }) {
   const art = era ? ERA_ART[era] : null;
+  const at = era ? ERA_PLAIN[era] : undefined;
+  const plain = at ? bookArt(...at)?.image : undefined;
   const scene = art && "scene" in art ? getScene(art.scene) : undefined;
   const src = !art
     ? null
@@ -82,7 +103,23 @@ function EraArt({ era, on }: { era: EraId | null; on: boolean }) {
           }
           className="atlas-era-art block size-full rounded-full object-cover"
         />
-      ) : (
+      ) : null}
+      {src && plain && (
+        <Image
+          src={plain.src}
+          alt=""
+          width={36}
+          height={36}
+          sizes="40px"
+          data-on={on || undefined}
+          data-ai-art-alt
+          style={{
+            objectPosition: `${(plain.focus?.[0] ?? 0.5) * 100}% ${(plain.focus?.[1] ?? 0.5) * 100}%`,
+          }}
+          className="atlas-era-art absolute inset-[2px] block size-[calc(100%-4px)] rounded-full object-cover"
+        />
+      )}
+      {!src && (
         // "All": the whole story, a plain ring
         <span className="grid size-full place-items-center rounded-full bg-surface-sunken">
           <span
