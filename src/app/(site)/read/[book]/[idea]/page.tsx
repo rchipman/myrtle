@@ -9,12 +9,13 @@ import { QuoteBlock } from "@/components/myrtle/quote-block";
 import { PathBridge } from "@/components/path/path-bridge";
 import { IdeaStart } from "@/components/progress/idea-start";
 import { ViewRecorder } from "@/components/progress/reading";
-import { Breadcrumb } from "@/components/shell/breadcrumb";
+import { ArrowLeft } from "lucide-react";
+import { BookJump } from "@/components/myrtle/book-jump";
 import { verseHref } from "@/lib/bible/bible-href";
 import { formatRef, isValidRef } from "@/lib/bible/reference";
 import { quoteAlternate, quoteSegments } from "@/lib/bible/text-core";
 import { ideaCardArt } from "@/lib/card-art";
-import { neighbours } from "@/lib/content/read";
+import { arcsWithIdeas, neighbours } from "@/lib/content/read";
 import {
   factView,
   ideaQuiz,
@@ -30,7 +31,7 @@ import { stripEmphasis } from "@/lib/emphasis";
 import { ideaPageArt } from "@/lib/idea-art";
 import { IdeaNeighbour } from "@/components/myrtle/idea-neighbour";
 import { bookArt } from "@/lib/book-art";
-import { eraSketchSrc } from "@/components/myrtle/era-sketch";
+import { bookSketchSrc } from "@/components/myrtle/era-sketch";
 import type { EraId } from "@/lib/story";
 
 /** "In this idea", grouped as on the opened book's people-and-places page. */
@@ -116,8 +117,8 @@ export default async function Page({
   const entities = taggedEntities(idea.tags);
   const facts = factsForIdea(visibleFacts(), idea).map(factView);
 
-  // the backdrop: the sketch of the era this part of the book is set in,
-  // as on the era's front door (Rob, 2026-12-08)
+  // the backdrop: the book's own sketch, as on the book's page, else the
+  // sketch of the era this part of the book is set in
   const era = (arc?.era ?? book.storyPlace) as EraId;
 
   // its first picture; else one of its tiles; else the book's own painting,
@@ -130,20 +131,42 @@ export default async function Page({
 
   return (
     <div className="relative isolate pb-16">
-      {/* the era's sketch across the whole width from under the era bar,
-          faint, fading out before the highlights */}
+      {/* the book's sketch across the whole width from under the era bar,
+          faint, fading out before the highlights; gone with AI art off */}
       <div
         aria-hidden
-        className="pointer-events-none absolute top-0 left-1/2 -z-10 -mt-(--space-6) h-[30rem] w-screen -translate-x-1/2 bg-cover bg-[center_40%] opacity-25 mask-b-from-30% mask-b-to-100% lg:-mt-(--space-7) dark:opacity-15"
-        style={{ backgroundImage: `url(${eraSketchSrc(era)})` }}
+        className="pointer-events-none absolute top-0 left-1/2 -z-10 -mt-(--space-6) h-[30rem] w-screen -translate-x-1/2 bg-cover bg-[center_40%] opacity-30 mask-b-from-30% mask-b-to-100% lg:-mt-(--space-7) dark:opacity-15 [html[data-ai-art=off]_&]:hidden"
+        style={{ backgroundImage: `url(${bookSketchSrc(book.id, era)})` }}
       />
-      <Breadcrumb
-        items={[
-          { label: "Read", href: "/read" },
-          { label: book.title, href: base },
-          { label: idea.title },
-        ]}
-      />
+      {/* No breadcrumb, as on the book's page: one way back, to this idea's
+          place in the book, and the book's chapters and ideas to jump to */}
+      <div className="flex flex-wrap items-center justify-between gap-x-(--space-4) gap-y-(--space-2) pt-(--space-5)">
+        <Link
+          href={`${base}#idea-${idea.id}`}
+          className="group inline-flex items-center gap-1.5 font-sans text-sm text-ink-muted hover:text-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus"
+        >
+          <ArrowLeft
+            aria-hidden
+            className="size-4 transition-transform group-hover:-translate-x-0.5 motion-reduce:transition-none"
+          />
+          {book.title}
+        </Link>
+        <BookJump
+          book={book.id}
+          osis={book.osis}
+          name={book.title}
+          parts={arcsWithIdeas(book, ideas)
+            .filter((g) => g.ideas.length > 0)
+            .map((g) => ({
+              title: g.arc.title,
+              ideas: g.ideas.map((i) => ({
+                id: i.id,
+                title: i.title,
+                href: `${base}/${i.id}`,
+              })),
+            }))}
+        />
+      </div>
 
       <ViewRecorder
         kind="idea"

@@ -14,7 +14,7 @@ import { BORDER_YEARS } from "@/lib/borders";
 import { glossaryKey } from "@/lib/glossary";
 import { CertaintyBadge } from "@/components/myrtle/certainty-badge";
 import { DatedText } from "@/components/myrtle/date-chip";
-import { eraSketchSrc } from "@/components/myrtle/era-sketch";
+import { bookSketchSrc } from "@/components/myrtle/era-sketch";
 import { Flower } from "@/components/myrtle/brand";
 import { FocusStart } from "@/components/myrtle/focus-start";
 import { Portrait } from "@/components/myrtle/portrait";
@@ -144,14 +144,14 @@ export default async function BookOverviewPage({
         aria-hidden
         className="pointer-events-none absolute top-0 left-1/2 -z-10 -mt-(--space-6) h-[36rem] w-screen -translate-x-1/2 bg-cover bg-[center_35%] opacity-35 mask-b-from-40% mask-b-to-100% lg:-mt-(--space-7) dark:opacity-15 [html[data-ai-art=off]_&]:hidden"
         style={{
-          backgroundImage: `url(${bookSketchSrc(book.id, found.storyPlace as EraId)})`,
+          backgroundImage: `url(${bookSketchSrc(book.id, (found.storyPlace ?? "kingdom") as EraId)})`,
         }}
       />
       {/* The cover: the words on the left, centred on the painting framed
           on the right, its caption and the books either side under it (an
           era's door runs its sketch across the whole width instead). No
           breadcrumb: one way back to the shelf (Rob, 2026-12-08). */}
-      <header className="mt-(--space-5) grid lg:grid-cols-[minmax(0,1fr)_minmax(0,36rem)] lg:gap-x-(--space-7)">
+      <header className="grid pt-(--space-5) lg:grid-cols-[minmax(0,1fr)_minmax(0,36rem)] lg:gap-x-(--space-7)">
         <div className="order-1 self-center max-lg:mb-(--space-6) lg:col-start-1 lg:row-start-1">
           <div className="mb-(--space-5) flex flex-wrap items-center justify-between gap-x-(--space-4) gap-y-(--space-2)">
             <Link
@@ -393,7 +393,10 @@ export default async function BookOverviewPage({
       {catalog?.chapters?.length === chapters && (
         <BookTestPanel
           id="test"
-          sketch={bookSketchSrc(book.id, found.storyPlace as EraId)}
+          sketch={bookSketchSrc(
+            book.id,
+            (found.storyPlace ?? "kingdom") as EraId,
+          )}
           book={book.id}
           osis={book.osis}
           title={book.title}
@@ -405,13 +408,6 @@ export default async function BookOverviewPage({
       <BookCredits book={book} />
     </div>
   );
-}
-
-/** The book's own sketch (public/art/covers/sketch/books), else its era's. */
-const BOOK_SKETCHES = new Set(["1-kings"]);
-function bookSketchSrc(book: string, era?: EraId) {
-  if (BOOK_SKETCHES.has(book)) return `/art/covers/sketch/books/${book}.webp`;
-  return eraSketchSrc(era ?? "kingdom");
 }
 
 type Context = OpenBook["context"][number];
