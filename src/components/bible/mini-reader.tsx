@@ -346,6 +346,14 @@ export function MiniReader() {
     if (!onAtlas) eraSent.current = "";
   }, [ctxKey, onAtlas]);
 
+  // the open player covers the right side: the Atlas moves its card left
+  const shown = !!chapter && path !== chapter.href;
+  useEffect(() => {
+    const html = document.documentElement;
+    html.toggleAttribute("data-mini-open", open && shown);
+    return () => html.removeAttribute("data-mini-open");
+  }, [open, shown]);
+
   // the verse being read stays in view in the open panel
   useEffect(() => {
     const ol = list.current;

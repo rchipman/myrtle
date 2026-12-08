@@ -100,7 +100,7 @@ export function AtlasPops({
     <ol
       aria-live="polite"
       aria-label="Notes on the reading"
-      className="pointer-events-none fixed inset-x-3 top-16 z-30 flex flex-col gap-2 font-ui sm:inset-x-auto sm:left-5 sm:w-[21rem]"
+      className="pointer-events-none fixed inset-x-3 top-16 z-30 flex flex-col gap-2 font-ui sm:inset-x-auto sm:left-5 sm:w-[21rem] md:[html[data-mini-open]:has([data-dodge]:not([hidden]))_&]:left-[calc(23rem+1.75rem)]"
     >
       {shown.map((p) => (
         <li

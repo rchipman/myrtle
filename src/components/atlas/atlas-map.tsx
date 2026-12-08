@@ -1337,6 +1337,7 @@ export function AtlasMap({
 
       <Slide
         side="right"
+        dodge={!listOpen}
         open={detail}
         label={
           opened?.name ??
@@ -1429,6 +1430,7 @@ const wideNow = () =>
 function Slide({
   id,
   side,
+  dodge,
   open,
   label,
   onClose,
@@ -1436,6 +1438,8 @@ function Slide({
 }: {
   id?: string;
   side: "left" | "right";
+  /** Goes to the left while the mini player is open on the right. */
+  dodge?: boolean;
   open: boolean;
   label: string;
   onClose: () => void;
@@ -1451,7 +1455,11 @@ function Slide({
         "md:top-[4.25rem] md:bottom-[calc(var(--dock)+1.5rem)] md:z-30 md:max-h-none md:w-[23rem] md:rounded-xl md:border",
         side === "left" ? "md:right-auto md:left-3" : "md:right-3 md:left-auto",
         side === "left" ? "atlas-slide-left" : "atlas-slide-right",
+        // the mini player opened on the right: the card goes to the left
+        dodge &&
+          "md:[html[data-mini-open]_&]:right-auto md:[html[data-mini-open]_&]:left-3",
       )}
+      data-dodge={dodge || undefined}
     >
       <button
         type="button"
