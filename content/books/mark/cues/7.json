@@ -1,0 +1,93 @@
+{
+  "cues": [
+    {
+      "at": "11",
+      "to": "name:corban"
+    },
+    {
+      "at": "19",
+      "to": "thing",
+      "title": "All foods clean",
+      "text": "The words in brackets are Mark’s own comment, not part of what Jesus says. In Acts 10, Peter is slow to reach the same view."
+    },
+    {
+      "at": "24",
+      "to": "name:tyre"
+    },
+    {
+      "at": "31",
+      "to": "name:sidon"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-13",
+      "title": "Clean hands and Corban",
+      "place": "galilee",
+      "cast": ["jesus"],
+      "notes": [
+        {
+          "at": "3",
+          "text": "Mark stops to explain Jewish washing customs. Scholars take this as a sign that he wrote for readers who were not Jewish and would not have known them."
+        },
+        {
+          "at": "6",
+          "text": "The quotation is Isaiah 29:13."
+        },
+        {
+          "at": "10",
+          "text": "Jesus sets two lines of the law side by side: Exodus 20:12, one of the Ten Commandments, and Exodus 21:17."
+        }
+      ]
+    },
+    {
+      "at": "14-23",
+      "title": "What comes from the heart",
+      "cast": ["jesus"],
+      "notes": [
+        {
+          "at": "16",
+          "text": "Verse 16 is missing in most modern Bibles, so the numbers jump from 15 to 17."
+        },
+        {
+          "at": "21",
+          "text": "The list names thirteen evils. Every one of them starts inside a person, which is the point of the saying."
+        }
+      ]
+    },
+    {
+      "at": "24-30",
+      "title": "The Syrophoenician woman",
+      "place": "tyre",
+      "notes": [
+        {
+          "at": "26",
+          "text": "Matthew tells the same story and calls her a Canaanite (Matthew 15:22). Both writers want the reader to know she is not Jewish."
+        },
+        {
+          "at": "29",
+          "text": "In Mark this is the only healing done at a distance. The child is at home, and Jesus never sees her."
+        }
+      ]
+    },
+    {
+      "at": "31-37",
+      "title": "Ephphatha",
+      "place": "decapolis",
+      "notes": [
+        {
+          "at": "31",
+          "text": "Jesus is back in the Decapolis, where the man freed from Legion had been telling his story (5:20). This time people come to meet him."
+        },
+        {
+          "at": "34",
+          "text": "Ephphatha is another Aramaic word that Mark keeps and translates."
+        },
+        {
+          "at": "37",
+          "text": "The crowd’s praise echoes Isaiah 35:5-6, where the ears of the deaf are unstopped and “the mute tongue will shout for joy.”"
+        }
+      ]
+    }
+  ]
+}

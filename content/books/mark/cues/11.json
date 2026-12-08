@@ -1,0 +1,113 @@
+{
+  "cues": [
+    {
+      "at": "1-8",
+      "to": "idea:king-on-a-colt"
+    },
+    {
+      "at": "9-10",
+      "to": "word:hosanna"
+    },
+    {
+      "at": "12-14",
+      "to": "thing",
+      "title": "The fig tree",
+      "text": "Mark notes that it was not yet the season for figs, so the leaves promised more than the tree could give. Many readers take the cursed tree as an acted picture of the temple, whose story Mark sets between the curse and the withered tree."
+    },
+    {
+      "at": "15-19",
+      "to": "idea:house-of-prayer"
+    },
+    {
+      "at": "20-25",
+      "to": "name:peter"
+    },
+    {
+      "at": "27-33",
+      "to": "name:john"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-11",
+      "title": "Riding into Jerusalem",
+      "place": "mount-of-olives",
+      "notes": [
+        {
+          "at": "1",
+          "text": "Bethany was a little less than two miles from Jerusalem (John 11:18)."
+        },
+        {
+          "at": "2",
+          "text": "Zechariah 9:9 pictures Jerusalem’s king coming to her humble, riding “on a colt.”"
+        },
+        {
+          "at": "8",
+          "text": "When Jehu was proclaimed king, the men spread their cloaks under him on the steps (2 Kings 9:13)."
+        },
+        {
+          "at": "11",
+          "text": "Jesus only looks around and leaves. What he saw comes back the next morning."
+        }
+      ]
+    },
+    {
+      "at": "12-14",
+      "title": "A fig tree with only leaves",
+      "place": "bethany",
+      "cast": ["jesus"],
+      "notes": [
+        {
+          "at": "14",
+          "text": "Mark adds that the disciples heard what he said. It sets up what Peter notices the next morning."
+        }
+      ]
+    },
+    {
+      "at": "15-19",
+      "title": "Tables overturned",
+      "place": "jerusalem",
+      "notes": [
+        {
+          "at": "15",
+          "text": "Doves were the offering the law allowed for people who could not afford a lamb (Leviticus 12:8). Those were the seats Jesus turned over."
+        },
+        {
+          "at": "17",
+          "text": "Jesus joins two prophets, Isaiah 56:7 and Jeremiah 7:11. Matthew and Luke also tell this scene, but only Mark keeps the words “for all the nations.”"
+        }
+      ]
+    },
+    {
+      "at": "20-26",
+      "title": "The withered fig tree",
+      "cast": ["jesus"],
+      "notes": [
+        {
+          "at": "21",
+          "text": "Peter is the one who notices, and he calls Jesus Rabbi, as he did on the mountain (9:5)."
+        },
+        {
+          "at": "25",
+          "text": "Even while talking about faith that moves mountains, Jesus ends with forgiving other people."
+        }
+      ]
+    },
+    {
+      "at": "27-33",
+      "title": "By what authority?",
+      "place": "jerusalem",
+      "cast": ["jesus"],
+      "notes": [
+        {
+          "at": "27",
+          "text": "The chief priests, scribes and elders are the same three groups Jesus named in 8:31 as the ones who would reject him."
+        },
+        {
+          "at": "32",
+          "text": "Fear of the crowd keeps the leaders back again and again in these days (11:18; 12:12; 14:2)."
+        }
+      ]
+    }
+  ]
+}

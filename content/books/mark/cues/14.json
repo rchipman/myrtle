@@ -1,0 +1,223 @@
+{
+  "cues": [
+    {
+      "at": "1-2",
+      "to": "word:unleavened-bread"
+    },
+    {
+      "at": "3-9",
+      "to": "word:anoint"
+    },
+    {
+      "at": "10-11",
+      "to": "name:judas"
+    },
+    {
+      "at": "12-16",
+      "to": "name:passover"
+    },
+    {
+      "at": "17-26",
+      "to": "idea:the-last-supper"
+    },
+    {
+      "at": "27-31",
+      "to": "name:mount-of-olives"
+    },
+    {
+      "at": "36",
+      "to": "word:abba"
+    },
+    {
+      "at": "32-42",
+      "to": "idea:gethsemane"
+    },
+    {
+      "at": "43-52",
+      "to": "thing",
+      "title": "The young man who ran",
+      "text": "Only Mark tells of a young man who slips out of his linen cloth and runs away naked. Mark has just said that everyone deserted Jesus, and this young man shows how complete it was."
+    },
+    {
+      "at": "53-65",
+      "to": "word:high-priest"
+    },
+    {
+      "at": "66-72",
+      "to": "name:peter"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-2",
+      "title": "The plot",
+      "place": "jerusalem",
+      "notes": [
+        {
+          "at": "2",
+          "text": "The leaders want to wait until the feast is over, when the crowds of pilgrims would have gone. In the end it happens during the feast."
+        }
+      ]
+    },
+    {
+      "at": "3-9",
+      "title": "Perfume at Bethany",
+      "place": "bethany",
+      "cast": ["jesus"],
+      "notes": [
+        {
+          "at": "3",
+          "text": "Nard is an oil from a plant that grows high in the Himalayas, between about 9,800 and 16,400 feet (3,000 to 5,000 m) up. It came a long way, which helps explain the price."
+        },
+        {
+          "at": "5",
+          "text": "If a denarius was a day’s pay (Matthew 20:2), three hundred denarii was close to a year’s wages."
+        },
+        {
+          "at": "9",
+          "text": "John 12:3 tells of Mary pouring nard on Jesus’ feet at Bethany. Many readers take it to be the same event."
+        }
+      ]
+    },
+    {
+      "at": "10-11",
+      "title": "Judas goes to the priests",
+      "place": "jerusalem",
+      "notes": [
+        {
+          "at": "10",
+          "text": "Mark gives no reason for what Judas does. He sets it right after a woman spends a fortune on Jesus."
+        }
+      ]
+    },
+    {
+      "at": "12-16",
+      "title": "A room made ready",
+      "place": "jerusalem",
+      "notes": [
+        {
+          "at": "12",
+          "text": "The law said the Passover lamb was to be killed at twilight on the fourteenth day of the month (Exodus 12:6)."
+        },
+        {
+          "at": "16",
+          "text": "As with the colt (11:4), the disciples find everything as Jesus said it would be."
+        }
+      ]
+    },
+    {
+      "at": "17-21",
+      "title": "One of you",
+      "place": "jerusalem",
+      "cast": ["jesus"],
+      "notes": [
+        {
+          "at": "20",
+          "text": "Psalm 41:9 speaks of a close friend “who shared my bread” and then turned against him."
+        }
+      ]
+    },
+    {
+      "at": "22-26",
+      "title": "Bread and cup",
+      "place": "jerusalem",
+      "cast": ["jesus"],
+      "notes": [
+        {
+          "at": "24",
+          "text": "“Blood of the covenant” are the words Moses spoke at Sinai when he sealed the covenant with blood (Exodus 24:8)."
+        }
+      ]
+    },
+    {
+      "at": "27-31",
+      "title": "Peter’s promise",
+      "place": "mount-of-olives",
+      "cast": ["jesus"],
+      "notes": [
+        {
+          "at": "27",
+          "text": "The quotation is Zechariah 13:7: strike the shepherd, and the sheep will scatter."
+        },
+        {
+          "at": "28",
+          "text": "This promise to go ahead into Galilee comes back at the empty tomb (16:7)."
+        }
+      ]
+    },
+    {
+      "at": "32-42",
+      "title": "Gethsemane",
+      "place": "gethsemane",
+      "notes": [
+        {
+          "at": "32",
+          "text": "Gethsemane means “oil press,” which fits a slope of olive trees. Several sites at the foot of the Mount of Olives are shown as the place, but the exact spot is not known."
+        },
+        {
+          "at": "37",
+          "text": "He calls him Simon, the name he had before Jesus named him Peter (3:16)."
+        },
+        {
+          "at": "41",
+          "text": "Jesus finds them asleep three times. Before morning Peter will deny him three times."
+        }
+      ]
+    },
+    {
+      "at": "43-52",
+      "title": "The arrest",
+      "place": "gethsemane",
+      "cast": ["peter", "james", "john-matt-4-21"],
+      "notes": [
+        {
+          "at": "47",
+          "text": "Mark does not name the man with the sword. John 18:10 says it was Simon Peter, and that the servant’s name was Malchus."
+        },
+        {
+          "at": "52",
+          "text": "A linen cloth appears again in 15:46, when Joseph wraps the body of Jesus."
+        }
+      ]
+    },
+    {
+      "at": "53-65",
+      "title": "Before the high priest",
+      "place": "jerusalem",
+      "cast": ["caiaphas"],
+      "notes": [
+        {
+          "at": "53",
+          "text": "Mark does not name the high priest. Matthew 26:57 says it was Caiaphas."
+        },
+        {
+          "at": "58",
+          "text": "Passers-by will throw the same charge at him while he hangs on the cross (15:29)."
+        },
+        {
+          "at": "62",
+          "text": "This is the first time in Mark that Jesus says openly that he is the Christ."
+        }
+      ]
+    },
+    {
+      "at": "66-72",
+      "title": "Peter’s denial",
+      "place": "jerusalem",
+      "notes": [
+        {
+          "at": "68",
+          "text": "Only Mark has the rooster crow twice, as Jesus said it would in verse 30. In Matthew 26:34 it crows once."
+        },
+        {
+          "at": "70",
+          "text": "Matthew 26:73 says it was Peter’s accent that gave him away."
+        },
+        {
+          "at": "72",
+          "text": "Papias, writing early in the 100s, said Mark set down what Peter remembered. If so, this story of failure came from Peter himself."
+        }
+      ]
+    }
+  ]
+}

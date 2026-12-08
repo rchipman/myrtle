@@ -1,0 +1,148 @@
+{
+  "cues": [
+    {
+      "at": "1-5",
+      "to": "name:pilate"
+    },
+    {
+      "at": "6-15",
+      "to": "name:barabbas"
+    },
+    {
+      "at": "16-20",
+      "to": "idea:crucified"
+    },
+    {
+      "at": "21-24",
+      "to": "name:golgotha"
+    },
+    {
+      "at": "25",
+      "to": "word:third-hour"
+    },
+    {
+      "at": "26-32",
+      "to": "word:crucifixion"
+    },
+    {
+      "at": "33-38",
+      "to": "word:ninth-hour"
+    },
+    {
+      "at": "39-41",
+      "to": "word:centurion"
+    },
+    {
+      "at": "42-47",
+      "to": "name:joseph-matt-27-57"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-5",
+      "title": "Handed over to Pilate",
+      "place": "jerusalem",
+      "notes": [
+        {
+          "at": "1",
+          "text": "Pilate governed Judea for Rome. In 1961 a stone bearing his name, most likely calling him prefect of Judea, was found at Caesarea Maritima on the coast."
+        },
+        {
+          "at": "2",
+          "text": "“King of the Jews” is new in Mark. Pilate is the first to use it, and it comes back four more times in this chapter, the last in the charge written against him (verse 26)."
+        },
+        {
+          "at": "5",
+          "text": "Many readers hear Isaiah 53:7 in his silence: “He did not open His mouth.”"
+        }
+      ]
+    },
+    {
+      "at": "6-15",
+      "title": "Barabbas or Jesus",
+      "place": "jerusalem",
+      "notes": [
+        {
+          "at": "7",
+          "text": "Mark says only that Barabbas was held with rebels who had killed during an uprising. He tells nothing more of him."
+        },
+        {
+          "at": "15",
+          "text": "Matthew 27:24 adds that Pilate washed his hands in front of the crowd and said he was innocent of this man’s blood."
+        }
+      ]
+    },
+    {
+      "at": "16-20",
+      "title": "Mocked as a king",
+      "place": "jerusalem",
+      "cast": ["jesus"],
+      "notes": [
+        {
+          "at": "17",
+          "text": "The purple robe and the crown are a costume. The soldiers dress him as the king they think he is not."
+        },
+        {
+          "at": "19",
+          "text": "The spitting and the striking are what Jesus foretold on the road up to Jerusalem (10:34)."
+        }
+      ]
+    },
+    {
+      "at": "21-32",
+      "title": "Crucified at Golgotha",
+      "place": "golgotha",
+      "notes": [
+        {
+          "at": "21",
+          "text": "Mark names Simon’s sons, Alexander and Rufus, as if his readers knew them. Paul greets a Rufus in Rome (Romans 16:13); no one can say if he is the same man."
+        },
+        {
+          "at": "22",
+          "text": "Where Golgotha was is not settled. The Church of the Holy Sepulchre marks the old site, chosen by the empress Helena in about 325. In the 1800s some Protestants proposed a hill to the north, now called Gordon’s Calvary."
+        },
+        {
+          "at": "26",
+          "text": "John 19:20 says the sign was written in Hebrew, Latin and Greek."
+        }
+      ]
+    },
+    {
+      "at": "33-41",
+      "title": "Darkness and death",
+      "place": "golgotha",
+      "notes": [
+        {
+          "at": "33",
+          "text": "Amos 8:9 speaks of a day when God will make the sun go down at noon and darken the earth in daylight."
+        },
+        {
+          "at": "34",
+          "text": "Eloi, Eloi, lema sabachthani is the opening line of Psalm 22, in Aramaic. The same psalm speaks of mockers who shake their heads (22:7) and of dividing clothes by lot (22:18), as in verses 24 and 29."
+        },
+        {
+          "at": "38",
+          "text": "The veil hung between the Holy Place and the Most Holy Place (Exodus 26:33). Mark says it tore from top to bottom."
+        },
+        {
+          "at": "39",
+          "text": "Mark’s first line called Jesus the Son of God (1:1). Spirits had shouted it (3:11), but the first human being in the book to say it is a Roman soldier watching him die."
+        }
+      ]
+    },
+    {
+      "at": "42-47",
+      "title": "Laid in a tomb",
+      "notes": [
+        {
+          "at": "42",
+          "text": "The law said the body of an executed man must not be left hanging overnight, but buried that day (Deuteronomy 21:22-23)."
+        },
+        {
+          "at": "47",
+          "text": "Two of the women watch where he is laid, so they know where to come back to after the Sabbath."
+        }
+      ]
+    }
+  ]
+}

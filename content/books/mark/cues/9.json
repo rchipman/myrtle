@@ -1,0 +1,133 @@
+{
+  "cues": [
+    {
+      "at": "2-8",
+      "to": "idea:on-the-mountain"
+    },
+    {
+      "at": "11-13",
+      "to": "name:elijah"
+    },
+    {
+      "at": "14-29",
+      "to": "thing",
+      "title": "Help my unbelief",
+      "text": "A father brings the son the disciples could not help. His answer to Jesus, “I do believe; help my unbelief!”, holds trust and doubt in the same breath."
+    },
+    {
+      "at": "30-32",
+      "to": "word:son-of-man"
+    },
+    {
+      "at": "38-41",
+      "to": "name:john-matt-4-21"
+    },
+    {
+      "at": "49-50",
+      "to": "thing",
+      "title": "Salt",
+      "text": "Jesus ends with salt, which gives food its taste. The law called for salt on every grain offering, “the salt of the covenant” (Leviticus 2:13)."
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-8",
+      "title": "Changed on the mountain",
+      "notes": [
+        {
+          "at": "2",
+          "text": "Mark does not name the mountain. Since Origen in the 200s, tradition has pointed to Mount Tabor, about 1,886 feet (575 m) high. Others have suggested Mount Hermon, which is far taller."
+        },
+        {
+          "at": "2",
+          "text": "“After six days” recalls Sinai, where the cloud covered the mountain for six days before the LORD called to Moses from it (Exodus 24:16)."
+        },
+        {
+          "at": "7",
+          "text": "“Listen to Him” echoes Moses’ promise of a prophet like himself: “You must listen to him” (Deuteronomy 18:15)."
+        }
+      ]
+    },
+    {
+      "at": "9-13",
+      "title": "Elijah has come",
+      "cast": ["jesus", "peter", "james", "john-matt-4-21"],
+      "notes": [
+        {
+          "at": "11",
+          "text": "The scribes had good grounds. Malachi 4:5 promises that Elijah will be sent before the great Day of the LORD."
+        },
+        {
+          "at": "13",
+          "text": "Jesus does not say whom he means. Readers have long taken it to be John the Baptist, whose death Mark told in chapter 6."
+        }
+      ]
+    },
+    {
+      "at": "14-29",
+      "title": "The boy the disciples could not help",
+      "notes": [
+        {
+          "at": "14",
+          "text": "While three disciples were on the mountain, the other nine were left below, and they have failed."
+        },
+        {
+          "at": "27",
+          "text": "The boy lies as if dead until Jesus takes him by the hand, just as he took Jairus’s daughter by the hand (5:41)."
+        },
+        {
+          "at": "28",
+          "text": "As in 7:17, the disciples wait until they are in the house to ask their question in private."
+        }
+      ]
+    },
+    {
+      "at": "30-32",
+      "title": "Passing quietly through Galilee",
+      "place": "galilee",
+      "cast": ["jesus"],
+      "notes": [
+        {
+          "at": "31",
+          "text": "This time Jesus says only that he will be handed over “into the hands of men,” without saying who they are."
+        }
+      ]
+    },
+    {
+      "at": "33-41",
+      "title": "Who is the greatest?",
+      "place": "capernaum",
+      "cast": ["jesus"],
+      "notes": [
+        {
+          "at": "34",
+          "text": "The argument about who is greatest takes place on the road, right after Jesus has spoken of his death."
+        },
+        {
+          "at": "36",
+          "text": "Jesus does not only talk about a child; he takes one in his arms. He will do the same in 10:16."
+        },
+        {
+          "at": "41",
+          "text": "A cup of water is about the smallest kindness one person can show another, and still it is not forgotten."
+        }
+      ]
+    },
+    {
+      "at": "42-50",
+      "title": "Better to lose a hand",
+      "place": "capernaum",
+      "cast": ["jesus"],
+      "notes": [
+        {
+          "at": "44",
+          "text": "The King James Version prints the line about the worm and the fire three times, at verses 44, 46 and 48. Most modern Bibles, like the BSB, keep it only at verse 48."
+        },
+        {
+          "at": "48",
+          "text": "These are the last words of the book of Isaiah (66:24), spoken of those who rebelled against God."
+        }
+      ]
+    }
+  ]
+}

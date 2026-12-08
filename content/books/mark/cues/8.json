@@ -1,0 +1,104 @@
+{
+  "cues": [
+    {
+      "at": "10",
+      "to": "name:magadan"
+    },
+    {
+      "at": "11-15",
+      "to": "word:pharisee"
+    },
+    {
+      "at": "22",
+      "to": "name:bethsaida"
+    },
+    {
+      "at": "27-30",
+      "to": "idea:who-do-you-say"
+    },
+    {
+      "at": "31-38",
+      "to": "idea:suffering-messiah"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-10",
+      "title": "Four thousand fed",
+      "place": "decapolis",
+      "cast": ["jesus"],
+      "notes": [
+        {
+          "at": "1",
+          "text": "Mark has not said that Jesus left the Decapolis (7:31). So many readers take this crowd to be mostly Gentile, and the first crowd of five thousand to be mostly Jewish."
+        },
+        {
+          "at": "4",
+          "text": "The disciples ask the same kind of question they asked before the first feeding (6:37). Mark does not hide how slow they are to learn."
+        }
+      ]
+    },
+    {
+      "at": "11-21",
+      "title": "A sign and one loaf",
+      "place": "chinnereth",
+      "cast": ["jesus"],
+      "notes": [
+        {
+          "at": "15",
+          "text": "Leaven is the bit of old dough that makes a new batch rise. A little of it works through the whole lump, which makes it a picture for an influence that spreads."
+        },
+        {
+          "at": "18",
+          "text": "The words echo Jeremiah 5:21, spoken to people “who have eyes but do not see” and ears that do not hear."
+        }
+      ]
+    },
+    {
+      "at": "22-26",
+      "title": "A blind man sees in two steps",
+      "place": "bethsaida",
+      "cast": ["jesus"],
+      "notes": [
+        {
+          "at": "22",
+          "text": "John 1:44 says Bethsaida was the home town of Philip, Andrew and Peter. This healing is told only in Mark."
+        },
+        {
+          "at": "24",
+          "text": "The English monk Bede, writing about 1,300 years ago, read the two steps as a picture of how people come to see the truth by degrees. The story sits right before Peter’s half-seeing answer in verse 29."
+        }
+      ]
+    },
+    {
+      "at": "27-30",
+      "title": "You are the Christ",
+      "place": "caesarea-philippi",
+      "notes": [
+        {
+          "at": "27",
+          "text": "Caesarea Philippi lay at the foot of Mount Hermon, beside a spring that feeds the Jordan. It had a cave shrine to the Greek god Pan, and Herod the Great had built a temple to the emperor Augustus nearby."
+        },
+        {
+          "at": "29",
+          "text": "This is the first time since the opening line of the book that anyone calls Jesus the Christ."
+        }
+      ]
+    },
+    {
+      "at": "31-38",
+      "title": "The Son of Man must suffer",
+      "place": "caesarea-philippi",
+      "notes": [
+        {
+          "at": "31",
+          "text": "This is the first of three times Jesus tells the disciples what is coming. The others are in 9:31 and 10:33-34."
+        },
+        {
+          "at": "34",
+          "text": "This is the first time the word cross appears in Mark. Later a passer-by will be made to carry the cross of Jesus (15:21)."
+        }
+      ]
+    }
+  ]
+}

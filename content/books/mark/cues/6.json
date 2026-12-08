@@ -1,0 +1,135 @@
+{
+  "cues": [
+    {
+      "at": "3",
+      "to": "name:mary"
+    },
+    {
+      "at": "12",
+      "to": "word:repentance"
+    },
+    {
+      "at": "14-29",
+      "to": "name:herod"
+    },
+    {
+      "at": "37",
+      "to": "word:denarius"
+    },
+    {
+      "at": "48",
+      "to": "word:fourth-watch"
+    },
+    {
+      "at": "53",
+      "to": "name:chinnereth"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-6",
+      "title": "No honor in his hometown",
+      "place": "nazareth",
+      "notes": [
+        {
+          "at": "3",
+          "text": "In Mark the neighbors call Jesus himself “the carpenter.” In Matthew 13:55 they say “the carpenter’s son.”"
+        },
+        {
+          "at": "3",
+          "text": "Mark never mentions Joseph. Here the neighbors call Jesus “the son of Mary.”"
+        }
+      ]
+    },
+    {
+      "at": "7-13",
+      "title": "Sent out two by two",
+      "place": "galilee",
+      "cast": ["jesus"],
+      "notes": [
+        {
+          "at": "7",
+          "text": "Two by two fits the old rule that a matter is settled by two or three witnesses (Deuteronomy 19:15)."
+        },
+        {
+          "at": "13",
+          "text": "The practice lasted. The letter of James later tells church elders to pray for the sick and anoint them with oil (James 5:14)."
+        }
+      ]
+    },
+    {
+      "at": "14-29",
+      "title": "Herod and the death of John",
+      "cast": ["john", "herodias"],
+      "notes": [
+        {
+          "at": "14",
+          "text": "This is Herod Antipas, a son of Herod the Great. Mark calls him king, but Rome gave him only the lower title of tetrarch, which Matthew 14:1 uses. He ruled Galilee and Perea for more than forty years."
+        },
+        {
+          "at": "17",
+          "text": "The Jewish historian Josephus also tells of John’s death. He says John was held and killed at a fortress called Machaerus."
+        },
+        {
+          "at": "18",
+          "text": "The law John has in mind is Leviticus 20:21, which forbids a man to marry his brother’s wife."
+        },
+        {
+          "at": "22",
+          "text": "The Gospels never name the daughter. Josephus gives the name of Herodias’s daughter as Salome."
+        },
+        {
+          "at": "23",
+          "text": "“Up to half my kingdom” is what the Persian king promised Esther at a banquet (Esther 5:3)."
+        }
+      ]
+    },
+    {
+      "at": "30-44",
+      "title": "Five thousand fed",
+      "cast": ["jesus"],
+      "notes": [
+        {
+          "at": "34",
+          "text": "“Sheep without a shepherd” is what Moses feared Israel would become without a leader after him (Numbers 27:17)."
+        },
+        {
+          "at": "39",
+          "text": "John’s account also mentions the grass, and adds that Passover was near (John 6:4, 10). That puts the scene in spring."
+        },
+        {
+          "at": "43",
+          "text": "The prophet Elisha once fed a hundred men with twenty loaves, and there was food left over (2 Kings 4:42-44). Here there are five loaves and five thousand men."
+        }
+      ]
+    },
+    {
+      "at": "45-52",
+      "title": "Walking on the sea",
+      "place": "chinnereth",
+      "cast": ["jesus"],
+      "notes": [
+        {
+          "at": "48",
+          "text": "Job 9:8 says that God alone “treads on the waves of the sea.” Many readers hear that line behind this scene."
+        }
+      ]
+    },
+    {
+      "at": "53-56",
+      "title": "The sick in the marketplaces",
+      "place": "chinnereth",
+      "cast": ["jesus"],
+      "notes": [
+        {
+          "at": "53",
+          "text": "This stretch of shore gave the lake one of its other names, the Lake of Gennesaret."
+        },
+        {
+          "at": "56",
+          "text": "The fringe is most likely the tassels the law told Israelites to wear on the corners of their clothes (Numbers 15:38)."
+        }
+      ]
+    }
+  ]
+}

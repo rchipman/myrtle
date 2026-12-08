@@ -1,0 +1,91 @@
+{
+  "cues": [
+    {
+      "at": "1-8",
+      "to": "idea:empty-tomb"
+    },
+    {
+      "at": "9-11",
+      "to": "name:mary-magdalene"
+    },
+    {
+      "at": "12-18",
+      "to": "thing",
+      "title": "The longer ending",
+      "text": "Verses 9 to 20 are not in the two oldest Greek copies of Mark, Codex Sinaiticus and Codex Vaticanus, made in the 300s. Most other copies have them, Irenaeus quoted them in the 180s, and critical editions print them in brackets."
+    },
+    {
+      "at": "19-20",
+      "to": "god"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-8",
+      "title": "The stone rolled away",
+      "notes": [
+        {
+          "at": "1",
+          "text": "These are the same three women Mark named at the cross (15:40)."
+        },
+        {
+          "at": "5",
+          "text": "Mark calls him a young man in a white robe. Matthew 28:2 speaks of an angel of the Lord who rolled the stone away."
+        },
+        {
+          "at": "7",
+          "text": "The message names Peter on his own: “his disciples and Peter.” He is the one who had denied knowing Jesus."
+        },
+        {
+          "at": "8",
+          "text": "In the oldest copies the book ends here, with the women silent and afraid. Many recent scholars think this is where Mark meant to stop."
+        }
+      ]
+    },
+    {
+      "at": "9-11",
+      "title": "Mary Magdalene sees him",
+      "place": "jerusalem",
+      "notes": [
+        {
+          "at": "9",
+          "text": "Luke 8:2 also speaks of Mary called Magdalene, “from whom seven demons had gone out.”"
+        }
+      ]
+    },
+    {
+      "at": "12-13",
+      "title": "Two on a country road",
+      "notes": [
+        {
+          "at": "12",
+          "text": "Luke 24:13-35 tells this at length: two disciples walking to Emmaus, a village about seven miles from Jerusalem."
+        }
+      ]
+    },
+    {
+      "at": "14-18",
+      "title": "Into all the world",
+      "notes": [
+        {
+          "at": "17",
+          "text": "Acts tells of the disciples speaking in other tongues at Pentecost (Acts 2:4)."
+        },
+        {
+          "at": "18",
+          "text": "Acts 28:3-5 tells of a viper fastening onto Paul’s hand on Malta, and of Paul shaking it off unharmed."
+        }
+      ]
+    },
+    {
+      "at": "19-20",
+      "title": "Taken up",
+      "notes": [
+        {
+          "at": "19",
+          "text": "Acts 1:9 tells it more fully: he was taken up, and a cloud hid him from their sight."
+        }
+      ]
+    }
+  ]
+}

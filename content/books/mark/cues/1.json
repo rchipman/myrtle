@@ -1,0 +1,155 @@
+{
+  "cues": [
+    {
+      "at": "4-8",
+      "to": "name:john"
+    },
+    {
+      "at": "9-11",
+      "to": "idea:baptized-and-named"
+    },
+    {
+      "at": "13",
+      "to": "name:satan"
+    },
+    {
+      "at": "14-20",
+      "to": "idea:follow-me"
+    },
+    {
+      "at": "22",
+      "to": "word:scribe"
+    },
+    {
+      "at": "30-31",
+      "to": "name:motherinlaw-of-peter"
+    },
+    {
+      "at": "36",
+      "to": "name:peter"
+    },
+    {
+      "at": "44",
+      "to": "name:moses"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-8",
+      "title": "A voice in the wilderness",
+      "place": "jordan",
+      "notes": [
+        {
+          "at": "2",
+          "text": "Mark names Isaiah, but he joins two prophets. The first line is close to Malachi 3:1, and the second is Isaiah 40:3."
+        },
+        {
+          "at": "6",
+          "text": "The leather belt recalls Elijah, who is described the same way in 2 Kings 1:8. Locusts were on the list of insects Israel was allowed to eat (Leviticus 11:22)."
+        }
+      ]
+    },
+    {
+      "at": "9-11",
+      "title": "Jesus is baptized",
+      "place": "jordan",
+      "cast": ["john"],
+      "notes": [
+        {
+          "at": "9",
+          "text": "Mark tells no birth story. Jesus first appears as a grown man, walking down from Nazareth to the Jordan."
+        },
+        {
+          "at": "11",
+          "text": "Many readers hear two older lines in the voice: “You are My Son” from Psalm 2:7, and the servant “in whom My soul delights” from Isaiah 42:1."
+        }
+      ]
+    },
+    {
+      "at": "12-13",
+      "title": "Forty days in the wilderness",
+      "cast": ["jesus"],
+      "notes": [
+        {
+          "at": "13",
+          "text": "Forty is a number with a history. Moses spent forty days on Mount Sinai (Exodus 24:18), and Elijah walked forty days to the same mountain (1 Kings 19:8)."
+        }
+      ]
+    },
+    {
+      "at": "14-20",
+      "title": "Four fishermen follow",
+      "place": "chinnereth",
+      "notes": [
+        {
+          "at": "16",
+          "text": "The Sea of Galilee is a freshwater lake about 13 miles (21 km) long and 8 miles (13 km) wide. Its surface lies about 700 feet (210 m) below sea level."
+        },
+        {
+          "at": "20",
+          "text": "Zebedee has hired men as well as his sons. This was a family business with paid workers, and James and John walk away from it."
+        }
+      ]
+    },
+    {
+      "at": "21-28",
+      "title": "A new teaching in the synagogue",
+      "place": "capernaum",
+      "cast": ["peter", "andrew", "james", "john-matt-4-21"],
+      "notes": [
+        {
+          "at": "21",
+          "text": "Capernaum was a fishing town of about 1,500 people, built of the local black basalt. The white limestone synagogue visitors see today was built 300 to 400 years later, on top of an older basalt base."
+        },
+        {
+          "at": "24",
+          "text": "The first one in Mark to say out loud who Jesus is, apart from the voice at the Jordan, is an unclean spirit."
+        }
+      ]
+    },
+    {
+      "at": "29-34",
+      "title": "Simon’s house at sunset",
+      "place": "capernaum",
+      "cast": ["jesus", "james", "john-matt-4-21"],
+      "notes": [
+        {
+          "at": "29",
+          "text": "Diggers in Capernaum found a house from this period that was later turned into a meeting place, with an eight-sided church built over it about 400 years on. Tradition calls it Peter’s house; not everyone is convinced."
+        },
+        {
+          "at": "32",
+          "text": "It was the Sabbath (verse 21), and a Sabbath ran from evening to evening (Leviticus 23:32). Once the sun set, people were free to carry the sick through the streets."
+        }
+      ]
+    },
+    {
+      "at": "35-39",
+      "title": "Alone before dawn",
+      "place": "galilee",
+      "cast": ["jesus"],
+      "notes": [
+        {
+          "at": "35",
+          "text": "Mark shows Jesus going off alone to pray three times: here, after feeding the five thousand (6:46), and in Gethsemane (14:32)."
+        }
+      ]
+    },
+    {
+      "at": "40-45",
+      "title": "A leper made clean",
+      "place": "galilee",
+      "cast": ["jesus"],
+      "notes": [
+        {
+          "at": "41",
+          "text": "The law said a person with this kind of skin disease “must live alone in a place outside the camp” (Leviticus 13:46). Jesus reaches out and touches him."
+        },
+        {
+          "at": "44",
+          "text": "The offering Moses prescribed is laid out in Leviticus 14. It begins with two live birds, cedar wood, scarlet yarn and hyssop."
+        }
+      ]
+    }
+  ]
+}

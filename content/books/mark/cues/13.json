@@ -1,0 +1,147 @@
+{
+  "cues": [
+    {
+      "at": "1-2",
+      "to": "thing",
+      "title": "Herod’s temple",
+      "text": "Herod the Great began a great rebuilding of the temple in about 20 or 19 BC. Roman legions under Titus destroyed it around the year 70, during the war between the Jews and Rome."
+    },
+    {
+      "at": "3-8",
+      "to": "name:mount-of-olives"
+    },
+    {
+      "at": "9-13",
+      "to": "thing",
+      "title": "Before councils and kings",
+      "text": "Jesus warns of local councils, beatings in synagogues, and trials before governors and kings. The book of Acts tells of Peter and John questioned by the council (Acts 4:5-7), and of Paul speaking before a governor and King Agrippa (Acts 24 and 26)."
+    },
+    {
+      "at": "14-23",
+      "to": "name:daniel"
+    },
+    {
+      "at": "24-27",
+      "to": "word:son-of-man"
+    },
+    {
+      "at": "28-31",
+      "to": "thing",
+      "title": "The fig tree in leaf",
+      "text": "In chapter 11 a fig tree in leaf had nothing to give. Here the new leaves are a sign to read, as sure as summer coming."
+    },
+    {
+      "at": "32-37",
+      "to": "idea:keep-watch"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-2",
+      "title": "Not one stone on another",
+      "place": "jerusalem",
+      "cast": ["jesus"],
+      "notes": [
+        {
+          "at": "1",
+          "text": "Some of the stones of Herod’s retaining walls still stand. The largest, called the Western Stone, is about 45 feet (13.6 m) long."
+        }
+      ]
+    },
+    {
+      "at": "3-8",
+      "title": "Signs of the end",
+      "place": "mount-of-olives",
+      "notes": [
+        {
+          "at": "3",
+          "text": "Peter, James, John and Andrew are the first four Jesus called, beside the lake (1:16-20)."
+        },
+        {
+          "at": "8",
+          "text": "Birth pains are sharp but lead to new life. The picture says the trouble is a beginning, not the end."
+        }
+      ]
+    },
+    {
+      "at": "9-13",
+      "title": "Handed over",
+      "place": "mount-of-olives",
+      "cast": ["jesus", "peter", "james", "john-matt-4-21", "andrew"],
+      "notes": [
+        {
+          "at": "10",
+          "text": "Before any end, Jesus says, the good news has to reach every nation."
+        },
+        {
+          "at": "11",
+          "text": "This is one of the few times in Mark that Jesus speaks of the Holy Spirit."
+        }
+      ]
+    },
+    {
+      "at": "14-23",
+      "title": "Flee to the mountains",
+      "place": "mount-of-olives",
+      "cast": ["jesus"],
+      "notes": [
+        {
+          "at": "14",
+          "text": "“The abomination of desolation” comes from Daniel 11:31. “Let the reader understand” is Mark speaking straight to the person holding his book."
+        },
+        {
+          "at": "14",
+          "text": "Many readers link the warning to what Rome did to the temple around the year 70. Others look for a fulfillment still to come."
+        }
+      ]
+    },
+    {
+      "at": "24-27",
+      "title": "The Son of Man on the clouds",
+      "place": "mount-of-olives",
+      "cast": ["jesus"],
+      "notes": [
+        {
+          "at": "24",
+          "text": "The darkened sun and moon come from Isaiah 13:10, a prophecy against Babylon."
+        },
+        {
+          "at": "26",
+          "text": "Coming with the clouds is from Daniel 7:13, where one like a son of man comes before the Ancient of Days."
+        }
+      ]
+    },
+    {
+      "at": "28-31",
+      "title": "The lesson of the fig tree",
+      "place": "mount-of-olives",
+      "cast": ["jesus"],
+      "notes": [
+        {
+          "at": "30",
+          "text": "Readers have long debated what “this generation” and “all these things” take in."
+        }
+      ]
+    },
+    {
+      "at": "32-37",
+      "title": "No one knows the hour",
+      "place": "mount-of-olives",
+      "cast": ["jesus"],
+      "notes": [
+        {
+          "at": "32",
+          "text": "Christians have thought hard about this line, since it says plainly that the Son does not know the day."
+        },
+        {
+          "at": "35",
+          "text": "Evening, midnight, rooster crow and morning run through the night. Mark’s next chapters move through the same hours: the meal at evening (14:17), the rooster (14:72), and the morning (15:1)."
+        },
+        {
+          "at": "36",
+          "text": "“Find you sleeping” comes true within two days, in Gethsemane (14:37)."
+        }
+      ]
+    }
+  ]
+}

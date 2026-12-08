@@ -1,0 +1,83 @@
+{
+  "cues": [
+    {
+      "at": "1-9",
+      "to": "idea:stories-of-the-kingdom"
+    },
+    {
+      "at": "10-13",
+      "to": "word:parable"
+    },
+    {
+      "at": "30-32",
+      "to": "thing",
+      "title": "Mustard seed",
+      "text": "Jesus calls it the smallest seed a farmer sows. It grows into the largest plant in the garden, big enough for birds to nest in its shade."
+    },
+    {
+      "at": "35-36",
+      "to": "thing",
+      "title": "The other side",
+      "text": "The far shore of the lake was the Decapolis, a region of Greek cities. Chapter 5 opens there."
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-9",
+      "title": "The sower",
+      "place": "chinnereth",
+      "notes": [
+        {
+          "at": "1",
+          "text": "In 1986, when the lake was low, two brothers found a fishing boat from about this time in the mud. It is about 27 feet (8.2 m) long, with room for four rowers and a mast."
+        },
+        {
+          "at": "8",
+          "text": "The seed is scattered by hand, so some of it lands where nothing can grow. The story turns on the last soil, where one seed becomes thirty, sixty, or a hundred."
+        }
+      ]
+    },
+    {
+      "at": "10-20",
+      "title": "The sower explained",
+      "cast": ["jesus"],
+      "notes": [
+        {
+          "at": "12",
+          "text": "The words come from Isaiah 6:9-10, where Isaiah is sent to a people who will hear but not understand. Readers have long argued over how hard a saying this is."
+        }
+      ]
+    },
+    {
+      "at": "21-34",
+      "title": "A lamp, growing seed, a mustard seed",
+      "cast": ["jesus"],
+      "notes": [
+        {
+          "at": "29",
+          "text": "The sickle and the ripe harvest echo Joel 3:13."
+        },
+        {
+          "at": "32",
+          "text": "Birds nesting in the branches is an old picture of a great kingdom that shelters many peoples. Ezekiel 17:23 and Daniel 4:12 both use it."
+        }
+      ]
+    },
+    {
+      "at": "35-41",
+      "title": "A storm on the lake",
+      "place": "chinnereth",
+      "cast": ["jesus"],
+      "notes": [
+        {
+          "at": "39",
+          "text": "Psalm 107:29 says it is the LORD who “calmed the storm to a whisper” and hushed the waves. That is why the disciples’ question in verse 41 carries such weight."
+        },
+        {
+          "at": "40",
+          "text": "The disciples are more afraid after the storm than during it. Mark often shows them awed and confused at once."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "cues": [
+    {
+      "at": "9",
+      "to": "name:legion"
+    },
+    {
+      "at": "20",
+      "to": "name:decapolis"
+    },
+    {
+      "at": "22",
+      "to": "name:jairus"
+    },
+    {
+      "at": "25",
+      "to": "thing",
+      "title": "Twelve years",
+      "text": "The woman has been ill for twelve years. Jairus’s daughter, who is waiting at home, is twelve years old (verse 42)."
+    },
+    {
+      "at": "37",
+      "to": "name:peter"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-13",
+      "title": "Legion among the tombs",
+      "place": "gerasa",
+      "notes": [
+        {
+          "at": "1",
+          "text": "Old copies of the Gospels do not agree on the name here: Gerasenes, Gadarenes, or Gergesenes. The city of Gerasa itself lay far from the lake, so the name may point to the wider region."
+        },
+        {
+          "at": "9",
+          "text": "A Roman legion was a unit of about 5,000 soldiers. The man is saying that an army of spirits lives in him."
+        },
+        {
+          "at": "11",
+          "text": "Pigs were unclean animals to Jews. A herd of two thousand is a sign that this is Gentile country."
+        }
+      ]
+    },
+    {
+      "at": "14-20",
+      "title": "Clothed and in his right mind",
+      "place": "gerasa",
+      "cast": ["jesus"],
+      "notes": [
+        {
+          "at": "19",
+          "text": "Elsewhere Jesus tells people he has healed to say nothing (1:44). Here, outside Jewish territory, he sends the man home to tell everyone."
+        },
+        {
+          "at": "20",
+          "text": "Decapolis means “Ten Cities.” It was a group of Greek cities, almost all of them east of the Jordan."
+        }
+      ]
+    },
+    {
+      "at": "21-24",
+      "title": "Jairus begs for his daughter",
+      "place": "chinnereth",
+      "notes": [
+        {
+          "at": "22",
+          "text": "Jairus is a man of standing in his town, and he falls at Jesus’ feet in front of the crowd."
+        }
+      ]
+    },
+    {
+      "at": "25-34",
+      "title": "The woman who touched his cloak",
+      "cast": ["jesus", "jairus"],
+      "notes": [
+        {
+          "at": "25",
+          "text": "Under Leviticus 15:25 this kind of bleeding made a woman unclean for as long as it lasted. For twelve years she has been kept at a distance."
+        },
+        {
+          "at": "34",
+          "text": "She is the only person in Mark whom Jesus calls “Daughter.”"
+        }
+      ]
+    },
+    {
+      "at": "35-43",
+      "title": "Talitha koum",
+      "cast": ["jesus", "jairus"],
+      "notes": [
+        {
+          "at": "37",
+          "text": "Peter, James and John are taken aside as a group three times in Mark: here, on the mountain (9:2), and in Gethsemane (14:33)."
+        },
+        {
+          "at": "41",
+          "text": "Talitha koum is Aramaic, the everyday language Jesus most likely spoke. Mark keeps the sound of the words and then translates them for his readers."
+        },
+        {
+          "at": "43",
+          "text": "After the astonishing moment comes a practical one. The girl is hungry, and Jesus is the one who notices."
+        }
+      ]
+    }
+  ]
+}
