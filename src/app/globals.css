@@ -1550,6 +1550,30 @@ html[data-ai-art="off"]
     ),
     var(--surface-sunken) !important;
 }
+/* AI art drawn as a CSS background (the deck backs and the book award,
+   deck.tsx and bookmark.tsx) hides the same way: the hatched slot paints
+   over it (Rob, 2026-12-08: "this ai art is still showing with sketches
+   turned on"). !important beats the inline background-image. */
+html[data-ai-art]
+  [style*="background-image"]:is(
+    [style*="/art/portraits/"],
+    [style*="/art/scenes/"],
+    [style*="/art/marks/"],
+    [style*="/art/covers/"]
+  ):not([style*="/portraits/placeholder-"], [style*="/art/covers/sketch/"]),
+html[data-ai-art="off"]
+  [style*="background-image"]:is(
+    [style*="/portraits/placeholder-"],
+    [style*="/art/covers/sketch/"]
+  ) {
+  background:
+    repeating-linear-gradient(
+      135deg,
+      color-mix(in srgb, var(--rule) 70%, transparent) 0 1px,
+      transparent 1px 7px
+    ),
+    var(--surface-sunken) !important;
+}
 /* The kind icon, drawn under the picture: shown only when the picture hides. */
 [data-ai-art-icon] {
   display: none;
