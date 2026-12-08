@@ -732,6 +732,55 @@ html .tr-pair[data-pick="KJV"] [data-tr="BSB"] {
 .spine[data-sketch^="dark"] {
   color: #f3ead9;
 }
+/* Weight: each binding is rounded a little side to side, darkens where it
+   meets the board, and casts onto its neighbour; the board casts below. */
+.spine[data-sketch]::after {
+  content: "";
+  display: block;
+  position: absolute;
+  inset: 0;
+  height: auto;
+  z-index: 0;
+  pointer-events: none;
+  background:
+    linear-gradient(
+      to top,
+      rgb(0 0 0 / 0.42),
+      rgb(0 0 0 / 0.12) 7%,
+      transparent 16%
+    ),
+    linear-gradient(
+      to right,
+      rgb(0 0 0 / 0.28),
+      rgb(255 255 255 / 0.06) 22%,
+      transparent 55%,
+      rgb(0 0 0 / 0.32)
+    );
+}
+.spine[data-sketch] {
+  box-shadow: 2px 0 3px -1px rgb(0 0 0 / 0.35);
+}
+.spine-written[data-sketch].is-out {
+  box-shadow:
+    2px 0 3px -1px rgb(0 0 0 / 0.35),
+    var(--shadow-lift);
+}
+ul:has(> li > .spine[data-sketch]) {
+  border-bottom-width: 9px;
+  border-bottom-color: color-mix(in srgb, var(--rule-strong) 70%, #5a4632);
+  box-shadow:
+    inset 0 -9px 0 -8px rgb(255 255 255 / 0.25),
+    0 10px 12px -8px rgb(0 0 0 / 0.45);
+}
+html[data-ai-art="off"] .spine[data-sketch]::after {
+  display: none;
+}
+html[data-ai-art="off"] .spine[data-sketch] {
+  box-shadow: none;
+}
+html[data-ai-art="off"] ul:has(> li > .spine[data-sketch]) {
+  box-shadow: none;
+}
 /* The bindings carry their own ornaments: no drawn diamond. */
 .spine[data-sketch] .spine-mark {
   display: none;
