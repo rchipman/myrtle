@@ -65,9 +65,37 @@ export function MiniReader() {
   const pieces = chapter ? piecesOf(chapter) : [];
   const from = chapter?.audio.start ?? 0;
 
+  const verses = chapter?.audio.verses ?? [];
+  const vi = verses.findLastIndex((v) => v.start <= now + 1);
+  const verse = verses[Math.max(0, vi)];
+
+  // the music and the sound of the scene carry on under the reading, taken
+  // up from the chapter page without a break (sound-bed.ts keeps the tracks)
+  const beds = chapter?.beds ?? [];
+  const [mix] = useState(() =>
+    typeof window === "undefined"
+      ? { voice: 1, music: 0.7, sound: 1 }
+      : readMix(),
+  );
+  const music = useSoundBed({
+    kind: "music",
+    beds: beds.filter((b) => b.clip.kind === "music"),
+    verse: verse?.v ?? 0,
+    playing,
+    level: mix.music,
+  });
+  const sound = useSoundBed({
+    kind: "sound",
+    beds: beds.filter((b) => b.clip.kind === "sound"),
+    verse: verse?.v ?? 0,
+    playing,
+    level: mix.sound,
+  });
+
   /** Play chapter c from ms on its clock. */
-  function load(c: MiniChapter, at: number, rate = 1, play = true) {
+  function load(c: MiniChapter, at: number, speed?: number, play = true) {
     const a = (el.current ??= new Audio());
+    const rate = speed ?? (a.playbackRate || 1);
     const ps = piecesOf(c);
     const k = Math.max(
       0,
@@ -258,33 +286,6 @@ export function MiniReader() {
     };
   }, [open, chapter, text]);
 
-  const verses = chapter?.audio.verses ?? [];
-  const vi = verses.findLastIndex((v) => v.start <= now + 1);
-  const verse = verses[Math.max(0, vi)];
-
-  // the music and the sound of the scene carry on under the reading, taken
-  // up from the chapter page without a break (sound-bed.ts keeps the tracks)
-  const beds = chapter?.beds ?? [];
-  const [mix] = useState(() =>
-    typeof window === "undefined"
-      ? { voice: 1, music: 0.7, sound: 1 }
-      : readMix(),
-  );
-  const music = useSoundBed({
-    kind: "music",
-    beds: beds.filter((b) => b.clip.kind === "music"),
-    verse: verse?.v ?? 0,
-    playing,
-    level: mix.music,
-  });
-  const sound = useSoundBed({
-    kind: "sound",
-    beds: beds.filter((b) => b.clip.kind === "sound"),
-    verse: verse?.v ?? 0,
-    playing,
-    level: mix.sound,
-  });
-
   // the verse being read stays in view in the open panel
   useEffect(() => {
     const ol = list.current;
@@ -298,7 +299,13 @@ export function MiniReader() {
 
   function seek(ms: number) {
     if (!chapter) return;
-    load(chapter, ms, el.current?.playbackRate ?? 1, true);
+    load(chapter, ms);
+  }
+  /** A verse tapped in the open text: read from there. */
+  function pickVerse(e: React.MouseEvent) {
+    const start = (e.target as HTMLElement).closest<HTMLElement>("[data-start]")
+      ?.dataset.start;
+    if (start) seek(Number(start));
   }
   function step(by: 1 | -1) {
     const here = verses[vi];
@@ -337,6 +344,7 @@ export function MiniReader() {
         {open && (
           <ol
             ref={list}
+            onClick={pickVerse}
             className="relative max-h-[min(22rem,45dvh)] space-y-1 overflow-y-auto border-b border-rule px-4 py-3 font-reading text-[1.0625rem] leading-relaxed"
           >
             {!text && (
@@ -353,7 +361,7 @@ export function MiniReader() {
                   <li key={n} data-v={v}>
                     <button
                       type="button"
-                      onClick={() => at && seek(at.start)}
+                      data-start={at?.start}
                       aria-current={lit ? "true" : undefined}
                       className={cn(
                         "-mx-2 w-[calc(100%+1rem)] rounded-md px-2 py-0.5 text-left transition-colors duration-300",
