@@ -736,6 +736,14 @@ html .tr-pair[data-pick="KJV"] [data-tr="BSB"] {
 .spine[data-sketch] .spine-mark {
   display: none;
 }
+html[data-ai-art="off"] .spine[data-sketch] .spine-title > span {
+  padding: 0;
+  background: none;
+  box-shadow: none;
+}
+html[data-ai-art="off"] .spine[data-sketch][data-plate] .spine-title {
+  inset: auto;
+}
 html[data-ai-art="off"] .spine[data-sketch] .spine-mark {
   display: block;
 }
@@ -748,6 +756,23 @@ html[data-ai-art="off"] .spine[data-sketch] .spine-mark {
   place-items: center;
   overflow: visible;
   text-overflow: clip;
+}
+/* A name longer than the plain stretch: on a label, over the bands. */
+.spine[data-plate] .spine-title {
+  inset: 0;
+}
+.spine[data-sketch^="dark"][data-plate] .spine-title > span,
+.spine[data-sketch^="pale"][data-plate] .spine-title > span {
+  padding: 0.4rem 0.15rem;
+  border-radius: 2px;
+}
+.spine[data-sketch^="dark"][data-plate] .spine-title > span {
+  background: rgb(28 20 14 / 0.75);
+  box-shadow: 0 0 0 1px rgb(214 180 110 / 0.45);
+}
+.spine[data-sketch^="pale"][data-plate] .spine-title > span {
+  background: rgb(248 242 230 / 0.9);
+  box-shadow: 0 0 0 1px rgb(61 49 40 / 0.35);
 }
 .spine[data-sketch^="dark"] .spine-title {
   text-shadow: 0 1px 2px rgb(0 0 0 / 0.7);
@@ -785,33 +810,21 @@ html[data-ai-art="off"] .spine[data-sketch] .spine-mark {
 }
 .spine[data-sketch^="dark-1"] {
   --spine-art: url(/art/covers/sketch/spines/dark-1.webp);
-  --plain-from: 0.35;
-  --plain-to: 0.8;
 }
 .spine[data-sketch^="dark-2"] {
   --spine-art: url(/art/covers/sketch/spines/dark-2.webp);
-  --plain-from: 0.29;
-  --plain-to: 0.65;
 }
 .spine[data-sketch^="dark-3"] {
   --spine-art: url(/art/covers/sketch/spines/dark-3.webp);
-  --plain-from: 0.24;
-  --plain-to: 0.75;
 }
 .spine[data-sketch^="pale-1"] {
   --spine-art: url(/art/covers/sketch/spines/pale-1.webp);
-  --plain-from: 0.35;
-  --plain-to: 0.66;
 }
 .spine[data-sketch^="pale-2"] {
   --spine-art: url(/art/covers/sketch/spines/pale-2.webp);
-  --plain-from: 0.29;
-  --plain-to: 0.73;
 }
 .spine[data-sketch^="pale-3"] {
   --spine-art: url(/art/covers/sketch/spines/pale-3.webp);
-  --plain-from: 0.19;
-  --plain-to: 0.8;
 }
 .spine[data-sketch]:not([data-sketch$="-flip"]) {
   background-image: var(--spine-art);

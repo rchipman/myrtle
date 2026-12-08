@@ -12,7 +12,7 @@
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { ChevronLeft, ChevronRight } from "lucide-react";
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useRef, useState, type CSSProperties } from "react";
 import type { ShelfGroup } from "@/lib/content/shelf";
 import { bibleHref } from "@/lib/bible/bible-href";
 import { BOOKS } from "@/lib/bible/books";
@@ -27,9 +27,32 @@ const TONES = ["spine-tone-0", "spine-tone-1", "spine-tone-2"];
  * neighbours differ; globals.css draws it, mirrored on every other book.
  */
 const SKETCH_ORDER = [0, 2, 1, 2, 0, 1];
-function spineSketch(osis: string, written: boolean) {
+/** Each binding's plain stretch between its bands, as shares of its height. */
+const PLAIN: Record<string, [number, number]> = {
+  "dark-1": [0.35, 0.8],
+  "dark-2": [0.29, 0.65],
+  "dark-3": [0.24, 0.75],
+  "pale-1": [0.35, 0.66],
+  "pale-2": [0.29, 0.73],
+  "pale-3": [0.19, 0.8],
+};
+/** About how long a title runs at the spine's type size, in rem per letter. */
+const REM_PER_CHAR = 0.4;
+function spineSketch(
+  osis: string,
+  name: string,
+  height: number,
+  written: boolean,
+) {
   const i = BOOKS.findIndex((x) => x.osis === osis);
-  return `${written ? "dark" : "pale"}-${SKETCH_ORDER[i % 6] + 1}${i % 2 ? "-flip" : ""}`;
+  const art = `${written ? "dark" : "pale"}-${SKETCH_ORDER[i % 6] + 1}`;
+  const [from, to] = PLAIN[art];
+  return {
+    sketch: `${art}${i % 2 ? "-flip" : ""}`,
+    /** A name longer than the plain stretch sits on a label over the bands. */
+    plate: name.length * REM_PER_CHAR > (to - from) * height + 0.4,
+    style: { "--plain-from": from, "--plain-to": to } as CSSProperties,
+  };
 }
 /** How long the spine takes to slide up before the book opens (globals.css). */
 const PULL_MS = 340;
@@ -113,12 +136,18 @@ export function Bookshelf({ groups }: { groups: ShelfGroup[] }) {
               >
                 <ul className="flex items-end gap-0.5 border-b-[6px] border-rule-strong px-1">
                   {g.books.map((b) => {
+                    const art = spineSketch(
+                      b.osis,
+                      b.name,
+                      b.size.height,
+                      !!b.id,
+                    );
                     const style = {
                       height: `${b.size.height}rem`,
                       width: `${b.size.width}rem`,
+                      ...art.style,
                     };
                     const id = b.id;
-                    const sketch = spineSketch(b.osis, !!id);
                     if (!id)
                       return (
                         <li key={b.osis}>
@@ -126,10 +155,13 @@ export function Bookshelf({ groups }: { groups: ShelfGroup[] }) {
                             href={bibleHref(b.osis, 1)}
                             style={style}
                             title={`${b.name}: read the Bible text`}
-                            data-sketch={sketch}
+                            data-sketch={art.sketch}
+                            data-plate={art.plate || undefined}
                             className="spine spine-unwritten"
                           >
-                            <span className="spine-title">{b.name}</span>
+                            <span className="spine-title">
+                              <span>{b.name}</span>
+                            </span>
                             <span className="sr-only">
                               : no key ideas yet, read the Bible text
                             </span>
@@ -146,7 +178,8 @@ export function Bookshelf({ groups }: { groups: ShelfGroup[] }) {
                             else spines.current.delete(id);
                           }}
                           style={style}
-                          data-sketch={sketch}
+                          data-sketch={art.sketch}
+                          data-plate={art.plate || undefined}
                           onClick={(e) => take(e, id, href)}
                           className={cn(
                             "spine spine-written",
@@ -154,7 +187,9 @@ export function Bookshelf({ groups }: { groups: ShelfGroup[] }) {
                             pulled === id && "is-out",
                           )}
                         >
-                          <span className="spine-title">{b.name}</span>
+                          <span className="spine-title">
+                            <span>{b.name}</span>
+                          </span>
                           <span aria-hidden className="spine-mark" />
                         </Link>
                       </li>
