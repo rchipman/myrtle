@@ -6,6 +6,8 @@
 import { hoverFacts } from "./one-sheet-view";
 import type { EraId } from "@/lib/story";
 import "server-only";
+import { existsSync, readFileSync } from "node:fs";
+import { join } from "node:path";
 import { swapPart } from "@/components/myrtle/art-swap";
 import { cache } from "react";
 import { getPortrait } from "@/lib/art";
@@ -40,7 +42,30 @@ import type {
 } from "./schema";
 import { isWorkQuote } from "./schema";
 
-export const getContent = cache(() => loadContentOrThrow());
+export const getContent = cache(() => withClips(loadContentOrThrow()));
+
+/**
+ * Names the narrator says (Rob, 2026-12-08: "slice out pronunciations from
+ * the narration"): each person and place with a clip in data/names/clips.json
+ * gets it on its `say`, so every speaker button plays his voice and falls
+ * back to the browser's only where he never says the name.
+ */
+function withClips(c: ReturnType<typeof loadContentOrThrow>) {
+  const file = join(process.cwd(), "data/names/clips.json");
+  if (!existsSync(file)) return c;
+  const clips = JSON.parse(readFileSync(file, "utf8")) as Record<
+    string,
+    NonNullable<NonNullable<Entity["say"]>["heard"]>
+  >;
+  return {
+    ...c,
+    entities: c.entities.map((e) =>
+      e.say && clips[e.id] && (e.kind === "person" || e.kind === "place")
+        ? { ...e, say: { ...e.say, heard: clips[e.id] } }
+        : e,
+    ),
+  };
+}
 
 export function visibleBooks() {
   return canonicalOrder(getContent().books.filter(isVisible));

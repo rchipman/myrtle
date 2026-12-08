@@ -155,6 +155,19 @@ export type EntityKind = z.infer<typeof EntityKind>;
 export const Say = z.object({
   respell: z.string().min(1),
   speak: z.string().min(1).optional(),
+  /**
+   * The narrator saying it: a span of Bob Souer's public-domain BSB reading
+   * (milliseconds), filled in when the site loads from data/names/clips.json
+   * (scripts/audio/name-clips.ts), never written in content.
+   */
+  heard: z
+    .object({
+      src: z.string().url(),
+      start: z.number().int().nonnegative(),
+      end: z.number().int().positive(),
+      ref: z.string(),
+    })
+    .optional(),
 });
 export type Say = z.infer<typeof Say>;
 

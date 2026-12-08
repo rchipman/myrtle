@@ -414,6 +414,10 @@ export function validate(
           );
         prose(e.file, `sheet.sections.${key}`, paras);
       }
+      // every person and place sheet says how to say its name (Rob, 2026-12-08:
+      // "one sheets should always have pronunciation")
+      if ((e.kind === "person" || e.kind === "place") && !e.say)
+        err(e.file, "say", "people and places need a pronunciation (`say`)");
       if (
         Object.keys(e.sheet?.eras ?? {}).length > 0 &&
         !SHEETS[type].hover.some(([k]) => k === THEN)

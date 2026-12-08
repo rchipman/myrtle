@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { ArrowRight, ArrowUpRight } from "lucide-react";
+import { ArrowRight, ArrowUpRight, MapPin } from "lucide-react";
 import { ClaimLine } from "@/components/myrtle/claim-line";
 import { todayLinks } from "@/components/myrtle/mention-entry";
 import { PlaceMap } from "@/components/myrtle/place-map";
@@ -11,6 +11,7 @@ import { OriginalName, SayName } from "@/components/myrtle/say-name";
 import { SourcesList } from "@/components/myrtle/sources-list";
 import { Breadcrumb } from "@/components/shell/breadcrumb";
 import { getPortrait } from "@/lib/art";
+import { atlasPowers } from "@/lib/atlas";
 import { formatRef, isValidRef } from "@/lib/bible/reference";
 import { isVisible } from "@/lib/content/load";
 import { eraLines, sheetView } from "@/lib/content/one-sheet-view";
@@ -80,6 +81,24 @@ function connected(e: Entity) {
     .filter((g) => g.items.length > 0);
 }
 
+/**
+ * Where it is on the Atlas (Rob, 2026-12-08: "powers and locations should
+ * always have a link to that place on the map (if available)"): a place we
+ * can pin opens focused on it; a power opens with its realm shown.
+ */
+function atlasHref(e: Entity, type: string): string | undefined {
+  if (type === "power") {
+    const names = [e.name, ...e.aliases].map((n) => n.toLowerCase());
+    const power = Object.keys(atlasPowers()).find((n) =>
+      names.includes(n.toLowerCase()),
+    );
+    if (power) return `/atlas?power=${encodeURIComponent(power)}`;
+  }
+  if (e.kind === "place" && e.location && e.location.confidence !== "unknown")
+    return `/atlas?focus=${e.id}`;
+  return undefined;
+}
+
 /** The ideas that tag it, in book then reading order. */
 function readIn(e: Entity) {
   const tag = (
@@ -115,6 +134,7 @@ export default async function Page({ params }: PageProps<"/glossary/[key]">) {
   const rest = sheet.sections.filter((s) => s.key !== "short");
   const spot = e.kind === "place" ? e.location : undefined;
   const eras = eraLines(e);
+  const atlas = atlasHref(e, sheet.type);
 
   return (
     <div className="pb-16">
@@ -171,11 +191,34 @@ export default async function Page({ params }: PageProps<"/glossary/[key]">) {
             </div>
           </section>
 
+          {atlas && !spot && (
+            <p className="mt-6 font-sans text-sm">
+              <Link
+                href={atlas}
+                className={`${LINK} inline-flex items-center gap-1`}
+              >
+                <MapPin aria-hidden className="size-3.5" />
+                Open in the Atlas
+              </Link>
+            </p>
+          )}
+
           {spot && (
             <div className="mt-6">
               <div className="max-w-sm">
                 <PlaceMap id={`sheet-${e.id}`} name={e.name} spot={spot} />
               </div>
+              {atlas && (
+                <p className="mt-2 font-sans text-sm">
+                  <Link
+                    href={atlas}
+                    className={`${LINK} inline-flex items-center gap-1`}
+                  >
+                    <MapPin aria-hidden className="size-3.5" />
+                    Open in the Atlas
+                  </Link>
+                </p>
+              )}
               {(spot.confidence === "certain" ||
                 spot.confidence === "likely") && (
                 <p className="mt-2 flex flex-wrap items-baseline gap-x-4 gap-y-1.5 font-sans text-sm">

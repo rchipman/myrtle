@@ -3,9 +3,11 @@
  * How to say a name, and the name in the original language.
  *
  * `SayName`: the respelling ("AY-bruh-ham", stressed syllable in capitals)
- * and a speaker button that reads it aloud with the browser's own voice
- * (Web Speech API: free, no audio files, works offline on most devices). The
- * button only appears where the browser can speak.
+ * and a speaker button. Where the narrator says the name (`say.heard`), it
+ * plays that moment of Bob Souer's public-domain reading, streamed from
+ * openbible.com like the read-along; otherwise the browser's own voice reads
+ * it (Web Speech API), and the button only appears where the browser can
+ * speak.
  *
  * `OriginalName`: the Hebrew, Aramaic or Greek, with its transliteration and
  * meaning. Hebrew and Aramaic run right to left.
@@ -34,6 +36,33 @@ function speak(text: string) {
   synth.speak(u);
 }
 
+/** One player for every clip, so a second press stops the first. */
+let player: HTMLAudioElement | undefined;
+let stopAt: ReturnType<typeof setTimeout> | undefined;
+
+function playClip(h: NonNullable<Say["heard"]>, fallback: () => void) {
+  player ??= new Audio();
+  const a = player;
+  clearTimeout(stopAt);
+  a.pause();
+  if (a.src !== h.src) {
+    a.preload = "auto";
+    a.src = h.src;
+  }
+  const go = () => {
+    a.currentTime = h.start / 1000;
+    a.play().then(() => {
+      stopAt = setTimeout(() => a.pause(), h.end - h.start);
+    }, fallback);
+  };
+  if (a.readyState >= 1) go();
+  else {
+    a.addEventListener("loadedmetadata", go, { once: true });
+    a.addEventListener("error", fallback, { once: true });
+    a.load();
+  }
+}
+
 /** The speaker button alone, for a place where the respelling sits elsewhere
  * (inside a row that is itself a button). Renders nothing where the browser
  * cannot speak. */
@@ -47,13 +76,19 @@ export function SpeakButton({
   className?: string;
 }) {
   const speakable = useSyncExternalStore(noop, canSpeak, () => false);
-  if (!speakable) return null;
+  const heard = say.heard;
+  if (!speakable && !heard) return null;
+  const voice = () => {
+    if (canSpeak()) speak(say.speak ?? name);
+  };
   return (
     <button
       type="button"
+      title={heard ? `As the narrator says it (${heard.ref})` : undefined}
       onClick={(e) => {
         e.stopPropagation();
-        speak(say.speak ?? name);
+        if (heard) playClip(heard, voice);
+        else voice();
       }}
       className={cn(
         "inline-flex size-7 shrink-0 items-center justify-center rounded-full text-ink-muted hover:bg-surface-sunken hover:text-ink focus-visible:outline-2 focus-visible:outline-offset-1 focus-visible:outline-focus",

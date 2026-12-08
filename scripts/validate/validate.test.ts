@@ -68,6 +68,7 @@ const RUTH = {
   id: "ruth",
   name: "Ruth",
   placeholder: "woman",
+  say: { respell: "ROOTH" },
   summary: "A Moabite widow who stayed with Naomi.",
   status: "draft",
 };
