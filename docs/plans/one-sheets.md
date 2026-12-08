@@ -22,6 +22,24 @@ one-line summary and two or three facts. The one sheet shows everything below.
 - Each sheet opens with **In short**: three or four sentences a reader can stop
   after.
 
+## Depth
+
+Rob, 2026-12-08: "obviously some will be more fully defined than others - and
+some we will tap for the deep dives or 'world of' more immersive experiences".
+
+- **Most sheets stay short.** A minor king or a village mentioned once may
+  have only In short, Today and Where it shows up. That is a complete sheet.
+- **Major entries fill every section** they can source: Egypt, Babylon, Rome,
+  Jerusalem, David, Paul, Baal, Passover.
+- **The one sheet is the quarry, not the experience.** A deep dive
+  (content/deep-dives) or a "World of" journey (docs/plans/worlds.md) draws on
+  the sheet's sections and goes further: a Power's Culture, Government and
+  Religion sections are the raw material for "The World of" that power. The
+  sheet then links out to them ("Go deeper" / "Step into the world of ...").
+- Fill order follows the book run: an entry gets its sheet filled when the
+  book that leans on it is hydrated, deepest first for the entries the
+  deep dives and worlds will need.
+
 ## The types
 
 There are eleven sheets. Places split four ways, because a power, a land, a town
