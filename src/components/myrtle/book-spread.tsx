@@ -425,6 +425,7 @@ export function DiveInSpread({
           osis={book.osis}
           size="lg"
           summary
+          fit
           quizzes={catalog?.chapters}
           className="mt-(--space-5)"
         />

@@ -3,9 +3,13 @@
  * A book's chapters as a grid of numbers, each opening it in the reader, and
  * showing how far the reader has got: a chapter marked read is filled in, one
  * opened but not yet marked has a firmer outline, and the one opened last is
- * ringed. With `summary`, a line above counts them.
+ * ringed. With `summary`, a line above counts them. With `fit` (the opened
+ * book's page) it never makes the page scroll: it shows as many rows as fit,
+ * and when the chapters run past them the last place is a stack, "+N", that
+ * lays out the rest, as the deck of cards beside it does (Rob, 2026-12-07).
  */
 import Link from "next/link";
+import { useEffect, useRef, useState } from "react";
 import { ArrowRight, Check } from "lucide-react";
 import { BOOK_BY_OSIS, bookSlug } from "@/lib/bible/books";
 import { bibleHref } from "@/lib/bible/bible-href";
@@ -21,9 +25,12 @@ export function ChapterGrid({
   quizzes,
   current,
   onPick,
+  fit = false,
   className,
 }: {
   osis: string;
+  /** Show only the rows that fit on the book page, then a "+N" stack. */
+  fit?: boolean;
   /** The chapter being read, when the grid is in the reader. */
   current?: number;
   /** A chapter chosen. */
@@ -42,6 +49,11 @@ export function ChapterGrid({
     progress && quizzes?.length
       ? passedChapters(progress, quizzes)
       : new Map<number, number>();
+  const total = book?.chapters ?? 0;
+  const [fitRef, room] = useFit(fit ? total : 0);
+  const [all, setAll] = useState(false);
+  const cut = fit && !all && room !== null && room < total;
+  const shown = cut ? Math.max(1, room! - 1) : total;
   if (!book) return null;
   const started = read.size > 0 || opened.size > 0;
 
@@ -82,8 +94,12 @@ export function ChapterGrid({
           </div>
         </div>
       )}
-      <ol aria-label={`${book.name} chapters`} className="flex flex-wrap gap-1">
-        {Array.from({ length: book.chapters }, (_, i) => {
+      <ol
+        ref={fitRef}
+        aria-label={`${book.name} chapters`}
+        className="flex flex-wrap gap-1"
+      >
+        {Array.from({ length: shown }, (_, i) => {
           const n = i + 1;
           const state = read.has(n) ? "read" : opened.has(n) ? "opened" : "new";
           return (
@@ -140,6 +156,21 @@ export function ChapterGrid({
             </li>
           );
         })}
+        {cut && (
+          <li>
+            <button
+              type="button"
+              onClick={() => setAll(true)}
+              aria-label={`Show the other ${total - shown} chapters`}
+              className={cn(
+                "deck-stack inline-flex items-center justify-center rounded-sm border border-rule-strong bg-surface-raised font-sans text-ink tabular-nums transition-colors hover:border-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus",
+                size === "lg" ? "size-10 text-xs" : "size-7 text-[0.625rem]",
+              )}
+            >
+              +{total - shown}
+            </button>
+          </li>
+        )}
       </ol>
       {summary && started && (
         <p
@@ -213,4 +244,51 @@ function Key({ className, label }: { className: string; label: string }) {
       {label}
     </span>
   );
+}
+
+/**
+ * How many chapters fit between the grid's top and the foot of the book page
+ * it sits on, leaving room for what follows the grid on that page; null where
+ * the page grows instead (phones), or when not fitting at all (count 0).
+ */
+function useFit(count: number) {
+  const ref = useRef<HTMLOListElement>(null);
+  const [room, setRoom] = useState<number | null>(null);
+  useEffect(() => {
+    const ol = ref.current;
+    const page = ol?.closest<HTMLElement>(".book-page");
+    if (!count || !ol || !page) return;
+    const wide = matchMedia("(min-width: 48rem)");
+    const measure = () => {
+      const cell = ol.querySelector("li");
+      if (!wide.matches || !cell) return setRoom(null);
+      const gap = parseFloat(getComputedStyle(ol).rowGap) || 0;
+      const box = cell.getBoundingClientRect();
+      const olBox = ol.getBoundingClientRect();
+      const foot =
+        page.getBoundingClientRect().bottom -
+        parseFloat(getComputedStyle(page).paddingBottom);
+      // what sits below the grid on the page (its key, the book test link)
+      const end = page.lastElementChild?.getBoundingClientRect().bottom ?? 0;
+      const tail = Math.max(0, end - olBox.bottom);
+      const cols = Math.max(
+        1,
+        Math.floor((olBox.width + gap) / (box.width + gap)),
+      );
+      const rows = Math.max(
+        1,
+        Math.floor((foot - tail - olBox.top + gap) / (box.height + gap)),
+      );
+      setRoom(rows * cols);
+    };
+    measure();
+    const ro = new ResizeObserver(measure);
+    ro.observe(page);
+    wide.addEventListener("change", measure);
+    return () => {
+      ro.disconnect();
+      wide.removeEventListener("change", measure);
+    };
+  }, [count]);
+  return [ref, room] as const;
 }
