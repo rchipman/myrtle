@@ -794,9 +794,8 @@ html[data-ai-art="off"] .spine[data-sketch] {
 html[data-ai-art="off"] ul:has(> li > .spine[data-sketch]) {
   box-shadow: none;
 }
-/* The spine's quick facts card sits above it, centred (bookshelf.tsx). */
+/* The spine's quick facts card (bookshelf.tsx places it). */
 .spine-facts {
-  translate: -50% -100%;
   animation: spine-facts-in 160ms ease-out;
 }
 @keyframes spine-facts-in {

@@ -73,8 +73,8 @@ export type ShelfBook = {
   /** For the spine's hover card: who and what the book's ideas turn on. */
   people: string[];
   themes: string[];
-  /** The book's key idea ids, to count the cards the reader has read. */
-  ideas: string[];
+  /** The book's key ideas in order, to count the cards read and find the next. */
+  ideas: Array<{ id: string; title: string }>;
 };
 
 export type ShelfGroup = { genre: Genre; label: string; books: ShelfBook[] };
@@ -105,7 +105,7 @@ export function shelfGroups(): ShelfGroup[] {
             .map((p) => p.name)
         : [],
       themes: b ? topThemes(b, ideas) : [],
-      ideas: ideas.map((i) => i.id),
+      ideas: ideas.map((i) => ({ id: i.id, title: i.title })),
     };
   });
   return GENRES.map((genre) => ({

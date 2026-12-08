@@ -14,8 +14,17 @@
  */
 import Link from "next/link";
 import { useRouter } from "next/navigation";
-import { ChevronLeft, ChevronRight } from "lucide-react";
-import { useEffect, useRef, useState, type CSSProperties } from "react";
+import { ArrowRight, ChevronLeft, ChevronRight } from "lucide-react";
+import {
+  useCallback,
+  useEffect,
+  useLayoutEffect,
+  useRef,
+  useState,
+  type CSSProperties,
+  type ReactNode,
+} from "react";
+import { createPortal } from "react-dom";
 import type { ShelfBook, ShelfGroup } from "@/lib/content/shelf";
 import { useProgress } from "@/lib/progress/hooks";
 import { bookSide } from "@/lib/progress/model";
@@ -62,6 +71,8 @@ function spineSketch(
 }
 /** How long the spine takes to slide up before the book opens (globals.css). */
 const PULL_MS = 340;
+/** How long the facts card waits after the pointer leaves the spine. */
+const HIDE_AFTER = 150;
 
 export function Bookshelf({ groups }: { groups: ShelfGroup[] }) {
   const router = useRouter();
@@ -71,27 +82,41 @@ export function Bookshelf({ groups }: { groups: ShelfGroup[] }) {
   const [edges, setEdges] = useState({ start: true, end: false });
   const [tip, setTip] = useState<{
     book: ShelfBook;
-    x: number;
-    top: number;
+    anchor: HTMLElement;
   } | null>(null);
-  const showTip = (book: ShelfBook) => (e: { currentTarget: Element }) => {
-    const r = e.currentTarget.getBoundingClientRect();
-    const half = Math.min(150, window.innerWidth / 2 - 8);
-    setTip({
-      book,
-      x: Math.min(
-        Math.max(r.left + r.width / 2, half + 8),
-        window.innerWidth - half - 8,
-      ),
-      top: r.top,
-    });
-  };
-  const hideTip = () => setTip(null);
+  const hideTimer = useRef<number | undefined>(undefined);
+  const showTip =
+    (book: ShelfBook) => (e: { currentTarget: Element; type: string }) => {
+      const el = e.currentTarget as HTMLElement;
+      // a pointer that can hover, or keyboard focus; never a tap
+      if (e.type === "pointerenter" && !matchMedia("(hover: hover)").matches)
+        return;
+      if (e.type === "focus" && !el.matches(":focus-visible")) return;
+      window.clearTimeout(hideTimer.current);
+      setTip({ book, anchor: el });
+    };
+  const closeTip = useCallback(() => {
+    window.clearTimeout(hideTimer.current);
+    setTip(null);
+  }, []);
+  const keepTip = useCallback(() => window.clearTimeout(hideTimer.current), []);
+  // After a pause, so the pointer can cross the gap onto the card and use
+  // its links; unless it is back on the spine or on the card.
+  const hideTip = useCallback(() => {
+    window.clearTimeout(hideTimer.current);
+    hideTimer.current = window.setTimeout(() => {
+      if (document.querySelector(".spine:hover, #spine-facts:hover")) return;
+      setTip(null);
+    }, HIDE_AFTER);
+  }, []);
   const tipProps = (book: ShelfBook) => ({
     onPointerEnter: showTip(book),
     onFocus: showTip(book),
     onPointerLeave: hideTip,
-    onBlur: hideTip,
+    onBlur: (e: React.FocusEvent) => {
+      if (!document.getElementById("spine-facts")?.contains(e.relatedTarget))
+        hideTip();
+    },
     "aria-describedby":
       tip?.book.osis === book.osis ? "spine-facts" : undefined,
   });
@@ -121,13 +146,11 @@ export function Bookshelf({ groups }: { groups: ShelfGroup[] }) {
       });
     };
     update();
-    window.addEventListener("scroll", hideTip, { passive: true });
     el.addEventListener("scroll", update, { passive: true });
     window.addEventListener("resize", update);
     return () => {
       el.removeEventListener("scroll", update);
       window.removeEventListener("resize", update);
-      window.removeEventListener("scroll", hideTip);
     };
   }, []);
 
@@ -269,7 +292,14 @@ export function Bookshelf({ groups }: { groups: ShelfGroup[] }) {
           )}
         </div>
       </div>
-      {tip && !pulled && <SpineFacts {...tip} />}
+      {tip && !pulled && (
+        <SpineFacts
+          {...tip}
+          onClose={closeTip}
+          onEnter={keepTip}
+          onLeave={hideTip}
+        />
+      )}
       <p className="mt-(--space-5) type-ui-body text-ink-muted">
         The darker books have key ideas as well as the Bible text. The lighter
         ones open straight into the text.
@@ -278,35 +308,97 @@ export function Bookshelf({ groups }: { groups: ShelfGroup[] }) {
   );
 }
 
-/** The quick facts card over a spine, fixed to the viewport so the shelf's
- * scroller cannot clip it. */
+/** Gap between the spine and its card, and the least space kept from the screen's edge. */
+const GAP = 10;
+const EDGE = 8;
+
+/**
+ * The quick facts card over a spine. Portaled to <body>, so the shelf's
+ * scroller cannot clip it, and placed before paint: centred above the spine,
+ * below it when there is no room above, never past the screen's edges
+ * (as chip-hover-card.tsx). Escape closes it; scrolling closes it too.
+ */
 function SpineFacts({
   book: b,
-  x,
-  top,
+  anchor,
+  onClose,
+  onEnter,
+  onLeave,
 }: {
   book: ShelfBook;
-  x: number;
-  top: number;
+  anchor: HTMLElement;
+  onClose: () => void;
+  onEnter: () => void;
+  onLeave: () => void;
 }) {
+  const card = useRef<HTMLDivElement>(null);
+  const [at, setAt] = useState<{ left: number; top: number } | null>(null);
+  useLayoutEffect(() => {
+    const el = card.current;
+    if (!el) return;
+    const r = anchor.getBoundingClientRect();
+    const w = el.offsetWidth;
+    const h = el.offsetHeight;
+    const vw = document.documentElement.clientWidth;
+    const vh = window.innerHeight;
+    const above = r.top - GAP - h;
+    let top = above >= EDGE ? above : r.bottom + GAP;
+    top = Math.min(Math.max(top, EDGE), Math.max(EDGE, vh - EDGE - h));
+    const left = Math.min(
+      Math.max(r.left + r.width / 2 - w / 2, EDGE),
+      Math.max(EDGE, vw - EDGE - w),
+    );
+    setAt({ left, top });
+  }, [anchor, b]);
+  // Native listeners: React works enter and leave out over its own tree,
+  // which a portal does not match (chip-hover-card.tsx).
+  useEffect(() => {
+    const el = card.current;
+    if (!el) return;
+    el.addEventListener("pointerenter", onEnter);
+    el.addEventListener("pointerleave", onLeave);
+    return () => {
+      el.removeEventListener("pointerenter", onEnter);
+      el.removeEventListener("pointerleave", onLeave);
+    };
+  }, [onEnter, onLeave]);
+  useEffect(() => {
+    const key = (e: KeyboardEvent) => e.key === "Escape" && onClose();
+    document.addEventListener("keydown", key);
+    window.addEventListener("scroll", onClose, {
+      capture: true,
+      passive: true,
+    });
+    window.addEventListener("resize", onClose);
+    return () => {
+      document.removeEventListener("keydown", key);
+      window.removeEventListener("scroll", onClose, { capture: true });
+      window.removeEventListener("resize", onClose);
+    };
+  }, [onClose]);
   const progress = useProgress();
-  const chapters = progress
-    ? (chaptersRead(progress).get(b.slug)?.size ?? 0)
-    : 0;
-  const ideas = new Set(b.ideas);
-  const cards = progress
-    ? new Set(
-        bookSide(progress)
-          .reads.filter((r) => ideas.has(r.idea))
-          .map((r) => r.idea),
-      ).size
-    : 0;
-  return (
+  const done = (progress && chaptersRead(progress).get(b.slug)) || new Set();
+  const read = new Set(
+    progress ? bookSide(progress).reads.map((r) => r.idea) : [],
+  );
+  const chapters = done.size;
+  const cards = b.ideas.filter((i) => read.has(i.id)).length;
+  // Where to pick up, straight past the book's opening page: the first
+  // chapter (and card) not yet read after the furthest one read, else the
+  // first not yet read anywhere.
+  const chapterList = Array.from({ length: b.chapters }, (_, i) => i + 1);
+  const nextChapter = pickUp(chapterList, (c) => done.has(c));
+  const nextIdea = pickUp(b.ideas, (i) => read.has(i.id));
+  return createPortal(
     <div
+      ref={card}
       id="spine-facts"
-      role="tooltip"
-      className="spine-facts pointer-events-none fixed z-50 w-[min(18.75rem,calc(100vw-1rem))] rounded-lg border border-rule bg-surface-raised px-4 py-3 font-ui text-sm text-ink shadow-raised"
-      style={{ left: x, top: top - 10 }}
+      className="spine-facts fixed z-50 w-[min(18.75rem,calc(100vw-1rem))] rounded-lg border border-rule bg-surface-raised px-4 py-3 font-ui text-sm text-ink shadow-raised"
+      style={
+        at
+          ? { left: at.left, top: at.top }
+          : { left: 0, top: 0, visibility: "hidden" }
+      }
     >
       <p className="flex items-baseline justify-between gap-3">
         <span className="font-reading text-lg">{b.name}</span>
@@ -337,7 +429,23 @@ function SpineFacts({
           <Meter label="Cards read" n={cards} of={b.ideas.length} />
         )}
       </div>
-    </div>
+      {(nextChapter || nextIdea) && (
+        <div className="mt-2.5 space-y-1 border-t border-rule pt-2">
+          {nextIdea && b.id && (
+            <Jump href={`/read/${b.id}/open/${nextIdea.id}`}>
+              {cards ? "Next card" : "First card"}: {nextIdea.title}
+            </Jump>
+          )}
+          {nextChapter && (
+            <Jump href={bibleHref(b.osis, nextChapter)}>
+              {chapters ? "Next chapter" : "Start reading"}: {b.name}{" "}
+              {nextChapter}
+            </Jump>
+          )}
+        </div>
+      )}
+    </div>,
+    document.body,
   );
 }
 
@@ -360,5 +468,27 @@ function Meter({ label, n, of }: { label: string; n: number; of: number }) {
         />
       </span>
     </div>
+  );
+}
+
+function pickUp<T>(
+  list: readonly T[],
+  isRead: (x: T) => boolean,
+): T | undefined {
+  const last = list.findLastIndex(isRead);
+  return (
+    list.slice(last + 1).find((x) => !isRead(x)) ?? list.find((x) => !isRead(x))
+  );
+}
+
+function Jump({ href, children }: { href: string; children: ReactNode }) {
+  return (
+    <Link
+      href={href}
+      className="-mx-2 flex min-h-9 items-center gap-2 rounded-md px-2 text-ink hover:bg-surface-sunken focus-visible:outline-2 focus-visible:outline-focus"
+    >
+      <span className="min-w-0 flex-1 truncate">{children}</span>
+      <ArrowRight aria-hidden className="size-4 shrink-0 text-ink-muted" />
+    </Link>
   );
 }
