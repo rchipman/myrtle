@@ -206,6 +206,47 @@ export function ideaMentions(tags: {
   return { mentions, views };
 }
 
+/**
+ * The names to mark in an entry's one sheet (Rob, 2026-12-08: "highlight
+ * other glossary terms in these one sheets"): what it is tagged with, and any
+ * person, place or object in the glossary whose name (or other name) the
+ * prose says, written as a proper noun. Never the entry itself.
+ */
+export function sheetMentions(
+  e: Entity,
+  paragraphs: string[],
+): { mentions: Mention[]; views: Map<string, MentionView> } {
+  const text = paragraphs.join("\n");
+  const named = (x: Entity) =>
+    [x.name, ...x.aliases].some(
+      (n) =>
+        n.length >= 3 &&
+        new RegExp(
+          `(?<![\\p{L}\\p{N}-])${n.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}(?![\\p{L}\\p{N}])`,
+          "u",
+        ).test(text),
+    );
+  const said = (kind: Entity["kind"]) =>
+    getContent()
+      .entities.filter(isVisible)
+      .filter((x) => x.kind === kind && !(x.kind === e.kind && x.id === e.id))
+      .filter(named)
+      .map((x) => x.id);
+  const tags = {
+    people: [...new Set([...e.tags.people, ...said("person")])],
+    places: [...new Set([...e.tags.places, ...said("place")])],
+    objects: [...new Set([...e.tags.objects, ...said("object")])],
+    themes: e.tags.themes,
+  };
+  const out = ideaMentions(tags);
+  const self = `${e.kind}-${e.id}`;
+  out.views.delete(self);
+  return {
+    mentions: out.mentions.filter((m) => m.key !== self),
+    views: out.views,
+  };
+}
+
 /** Did-you-know cards that may be shown (drafts while SHOW_DRAFTS is on). */
 export function visibleFacts() {
   return getContent().facts.filter(isVisible);

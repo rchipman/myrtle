@@ -1,14 +1,18 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { ArrowRight, ArrowUpRight, MapPin } from "lucide-react";
+import { ArrowRight, MapPin } from "lucide-react";
 import { ClaimLine } from "@/components/myrtle/claim-line";
 import { todayLinks } from "@/components/myrtle/mention-entry";
-import { PlaceMap } from "@/components/myrtle/place-map";
+import { SheetAtlas } from "@/components/myrtle/sheet-atlas";
 import { Portrait } from "@/components/myrtle/portrait";
 import { ReadingSurface } from "@/components/myrtle/reading-surface";
 import { OriginalName, SayName } from "@/components/myrtle/say-name";
 import { SourcesList } from "@/components/myrtle/sources-list";
+import { Cited } from "@/components/myrtle/footnote";
+import { SheetCallout, SheetStats } from "@/components/myrtle/sheet-extras";
+import { OutsidePicture } from "@/components/myrtle/outside-picture";
+import { citedIds, numberNotes } from "@/lib/content/footnotes";
 import { Breadcrumb } from "@/components/shell/breadcrumb";
 import { getPortrait } from "@/lib/art";
 import { atlasPowers } from "@/lib/atlas";
@@ -23,7 +27,12 @@ import {
   sourcesById,
   visibleBooks,
   visibleIdeas,
+  sheetMentions,
+  thenNowViews,
+  visibleReference,
 } from "@/lib/content/site-content";
+import { chipParagraphs } from "@/lib/then-now";
+import { ProseText } from "@/components/myrtle/prose-text";
 import { glossaryKey } from "@/lib/glossary";
 
 /**
@@ -125,7 +134,6 @@ export default async function Page({ params }: PageProps<"/glossary/[key]">) {
   if (!e) notFound();
 
   const sheet = sheetView(e);
-  const sources = sourcesById(claimSourceIds(e.claims));
   const dive = diveFor(e.kind, e.id);
   const links = connected(e);
   const ideas = readIn(e);
@@ -135,6 +143,89 @@ export default async function Page({ params }: PageProps<"/glossary/[key]">) {
   const spot = e.kind === "place" ? e.location : undefined;
   const eras = eraLines(e);
   const atlas = atlasHref(e, sheet.type);
+  // the powers its map can name, each opening its sheet, else its card on
+  // the Atlas (Rob, 2026-12-08: "put the power for the era so the user can
+  // link to it")
+  const powerLinks = spot
+    ? Object.fromEntries(
+        Object.values(atlasPowers()).map((p) => {
+          const name = p.name.toLowerCase();
+          const own = visible().find((x) =>
+            [x.name, ...x.aliases].some((n) => n.toLowerCase() === name),
+          );
+          return [
+            p.name,
+            {
+              href: own
+                ? `/glossary/${glossaryKey(own.kind, own.id)}`
+                : `/atlas?power=${encodeURIComponent(p.name)}`,
+              when: p.when,
+            },
+          ];
+        }),
+      )
+    : {};
+  // the written places around it, marked on its map
+  const near = spot
+    ? visible().flatMap((x) =>
+        x.kind === "place" &&
+        x.id !== e.id &&
+        x.location &&
+        Math.abs(x.location.lat - spot.lat) < 0.5 &&
+        Math.abs(x.location.lon - spot.lon) < 0.5
+          ? [
+              {
+                name: x.name,
+                lat: x.location.lat,
+                lon: x.location.lon,
+                href: `/glossary/${glossaryKey("place", x.id)}`,
+              },
+            ]
+          : [],
+      )
+    : [];
+  // Footnotes: every source numbered where it is first cited, reading down
+  // the page (prose, then each section's facts, then the loose ones).
+  const cited = [
+    ...sheet.sections.flatMap((s) => [
+      ...s.stats.map((x) => x.source),
+      ...s.paragraphs.flatMap(citedIds),
+      ...citedIds(s.callout?.text ?? ""),
+      ...claimSourceIds(s.claims),
+    ]),
+    ...claimSourceIds(sheet.loose),
+    ...claimSourceIds(e.claims),
+  ];
+  const known = new Map(sourcesById(cited).map((s) => [s.id, s]));
+  const notes = numberNotes(cited, (id) => known.get(id));
+  const sources = sourcesById(Object.keys(notes));
+  // Glossary names and Then & Now terms in the prose get their underline and
+  // card, each at its first appearance on the page (Rob, 2026-12-08).
+  const shortParas = short?.paragraphs.length ? short.paragraphs : [e.summary];
+  const prose = [
+    ...shortParas,
+    ...rest.flatMap((s) => [
+      ...s.paragraphs,
+      ...(s.callout ? [s.callout.text] : []),
+    ]),
+  ];
+  const { mentions, views: mentionViews } = sheetMentions(e, prose);
+  const chipped = chipParagraphs(prose, visibleReference(), mentions);
+  const termViews = thenNowViews();
+  let at = 0;
+  const para = (key: string) => {
+    const i = at++;
+    return (
+      <ProseText
+        segments={chipped[i]}
+        views={termViews}
+        mentions={mentionViews}
+        idPrefix={`${key}-${i}`}
+        plain
+        text={(t, k) => <Cited key={k} text={t} notes={notes} />}
+      />
+    );
+  };
 
   return (
     <div className="pb-16">
@@ -183,11 +274,9 @@ export default async function Page({ params }: PageProps<"/glossary/[key]">) {
               In short
             </h2>
             <div className="prose-myrtle">
-              {(short?.paragraphs.length ? short.paragraphs : [e.summary]).map(
-                (p, i) => (
-                  <p key={i}>{p}</p>
-                ),
-              )}
+              {shortParas.map((_, i) => (
+                <p key={i}>{para("short")}</p>
+              ))}
             </div>
           </section>
 
@@ -204,44 +293,23 @@ export default async function Page({ params }: PageProps<"/glossary/[key]">) {
           )}
 
           {spot && (
-            <div className="mt-6">
-              <div className="max-w-sm">
-                <PlaceMap id={`sheet-${e.id}`} name={e.name} spot={spot} />
-              </div>
-              {atlas && (
-                <p className="mt-2 font-sans text-sm">
-                  <Link
-                    href={atlas}
-                    className={`${LINK} inline-flex items-center gap-1`}
-                  >
-                    <MapPin aria-hidden className="size-3.5" />
-                    Open in the Atlas
-                  </Link>
-                </p>
-              )}
-              {(spot.confidence === "certain" ||
-                spot.confidence === "likely") && (
-                <p className="mt-2 flex flex-wrap items-baseline gap-x-4 gap-y-1.5 font-sans text-sm">
-                  <span className="text-ink-muted">See it today:</span>
-                  {todayLinks(spot.lat, spot.lon).map((t) => (
-                    <a
-                      key={t.label}
-                      href={t.href}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className={`${LINK} inline-flex items-center gap-1`}
-                    >
-                      {t.label}
-                      <ArrowUpRight aria-hidden className="size-3.5" />
-                      <span className="sr-only"> (opens Google Maps)</span>
-                    </a>
-                  ))}
-                </p>
-              )}
-            </div>
+            <section aria-label={`${e.name} on the map`} className="mt-8">
+              <SheetAtlas
+                here={{ name: e.name, lat: spot.lat, lon: spot.lon }}
+                near={near}
+                eras={eras}
+                powers={powerLinks}
+                atlasHref={atlas}
+                today={
+                  spot.confidence === "certain" || spot.confidence === "likely"
+                    ? todayLinks(spot.lat, spot.lon)
+                    : []
+                }
+              />
+            </section>
           )}
 
-          {eras.length > 0 && (
+          {!spot && eras.length > 0 && (
             <section aria-labelledby="eras" className="mt-8">
               <h2 id="eras" className={HEADING}>
                 Through the story
@@ -266,19 +334,31 @@ export default async function Page({ params }: PageProps<"/glossary/[key]">) {
               <h2 id={`s-${s.key}`} className={HEADING}>
                 {s.title}
               </h2>
+              <SheetStats stats={s.stats} notes={notes} />
               {s.paragraphs.length > 0 && (
                 <div className="prose-myrtle">
-                  {s.paragraphs.map((p, i) => (
-                    <p key={i}>{p}</p>
+                  {s.paragraphs.map((_, i) => (
+                    <p key={i}>{para(s.key)}</p>
                   ))}
                 </div>
+              )}
+              {s.callout && (
+                <SheetCallout kind={s.callout.kind}>{para(s.key)}</SheetCallout>
               )}
               {s.claims.length > 0 && (
                 <div className="mt-3 space-y-4">
                   {s.claims.map((c) => (
-                    <ClaimLine key={c.text} claim={c} />
+                    <ClaimLine key={c.text} claim={c} notes={notes} />
                   ))}
                 </div>
+              )}
+              {s.figure && (
+                <OutsidePicture
+                  img={s.figure}
+                  sizes="(min-width: 768px) 42rem, 100vw"
+                  aspect="aspect-[16/9]"
+                  className="mt-6"
+                />
               )}
             </section>
           ))}
@@ -291,7 +371,7 @@ export default async function Page({ params }: PageProps<"/glossary/[key]">) {
             </h2>
             <div className="space-y-4">
               {sheet.loose.map((c) => (
-                <ClaimLine key={c.text} claim={c} />
+                <ClaimLine key={c.text} claim={c} notes={notes} />
               ))}
             </div>
           </section>
@@ -360,7 +440,7 @@ export default async function Page({ params }: PageProps<"/glossary/[key]">) {
 
         {sources.length > 0 && (
           <section className="mt-10 border-t border-rule pt-4">
-            <SourcesList sources={sources} />
+            <SourcesList sources={sources} numbered />
           </section>
         )}
       </article>

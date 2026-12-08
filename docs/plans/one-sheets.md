@@ -286,7 +286,7 @@ just its summary, as before.
 - The page is `/glossary/<kind>-<id>`. The glossary list, the side panel and
   the hover card all link to it. Facts not yet placed in a section show under
   "More we know". Terms keep `/reference/<id>` for now.
-- Shechem is the first filled sheet (Today, Size, What happened here).
+- Shechem is the first filled sheet and the model for the rest (below).
 
 ## Hover cards, condensed (2026-12-08)
 
@@ -308,3 +308,40 @@ the line for the era of the chapter being read (Shechem in Genesis 12: a walled
 Canaanite town; in 1 Kings 12: Jeroboam's first northern capital), else the
 earliest. "Today" says whether it still stands ("Ruins at Tell Balata, in
 Nablus"). The sheet page lists every era line under "Through the story".
+
+## The filled sheet, from the Shechem trial (2026-12-08)
+
+Rob tried the full treatment on Shechem first ("lets try it on one first
+before we commit"), then approved it ("this is looking really good") and asked
+for one example of every type. Every filled sheet now follows it:
+
+- **Two voices.** In short stays in the reader voice (grade 8 to 10, no em
+  dashes). Every other section is written as a short research paper: plain,
+  exact, measured, two or three paragraphs, names and dates given, estimates
+  called estimates, scholars named where they differ. Still no em dashes, no
+  gore, no padding.
+- **Footnotes, not claim lists.** Each sentence that states a fact ends with
+  `[^source-id]` (one or more), an id in content/sources. The page shows a
+  small blue superscript (`--cite`) with the source on hover and the full list
+  at the foot. `npm run validate` checks every id.
+- **Quick facts:** `sheet.stats.<section>`, two or three per section that has
+  numbers worth pulling out: `{ value, label, source }`, value at most 14
+  characters, label at most 48.
+- **Callouts:** `sheet.callouts.<section>`, at most one per section,
+  `{ kind, text }`, kind `did-you-know`, `in-dispute` or `look-closer`. The
+  text (20 to 420 characters) carries its own `[^source-id]`. Use the facts
+  that make a reader say "huh": a find, a number, a twist.
+- **Pictures:** `sheet.figures.<section>`, at most one per section, an
+  openly licensed Wikimedia Commons file saved as webp under
+  `public/art/sheets/<entry-id>/`, with alt, title, credit, sourceUrl, focus
+  and `status: "draft"`. No generated images. Nudity in historical art is
+  tagged `nudity: true` with a swap; AI art never shows God but as a hand.
+- **Names become chips by themselves.** Any glossary entry named in the
+  prose gets the dotted underline and its hover card, so write names as the
+  glossary spells them.
+- **The map.** A place with a location gets the live Atlas map beside its
+  eras ("Through the story", with the Atlas's era medallions). Choosing an era
+  draws that era's powers, says who held the place, and the legend names each
+  power with its hover card. Powers link to their own sheet when one exists,
+  so a power's sheet name should match its name on the borders ("Assyria",
+  "Kingdom of Israel"), or carry it as an alias.

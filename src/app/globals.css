@@ -246,6 +246,7 @@ html .tr-pair[data-pick="KJV"] [data-tr="BSB"] {
    it (map-style.ts mixes the same 10%). Pins and labels sit on it. */
 @theme inline {
   --color-map-land: var(--map-land, var(--page));
+  --color-cite: var(--cite);
 }
 .atlas-full {
   --map-land: var(--page);

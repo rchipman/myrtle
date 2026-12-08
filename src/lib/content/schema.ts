@@ -279,6 +279,50 @@ const entityBase = {
           z.string().min(3).max(36),
         )
         .default({}),
+      /**
+       * Quick facts per section, two or three, shown as a row of numbers above
+       * its prose for a reader who wants only the facts (Rob, 2026-12-08:
+       * "stat callouts for each section"). Each names its source.
+       */
+      stats: z
+        .record(
+          z.string(),
+          z
+            .array(
+              z.object({
+                /** The figure, short: "2.5 km", "1913", "about 1,200". */
+                value: z.string().trim().min(1).max(14),
+                /** What it counts: "east of old Nablus". */
+                label: z.string().trim().min(3).max(48),
+                source: Id,
+              }),
+            )
+            .min(1)
+            .max(3),
+        )
+        .default({}),
+      /**
+       * A boxed aside per section, written to make the reader want to read on,
+       * cited with [^source-id] like the prose.
+       */
+      callouts: z
+        .record(
+          z.string(),
+          z.object({
+            kind: z
+              .enum(["did-you-know", "in-dispute", "look-closer"])
+              .default("did-you-know"),
+            text: z.string().trim().min(20).max(420),
+          }),
+        )
+        .default({}),
+      /** An openly licensed picture per section, set after its prose to break up the page. */
+      figures: z
+        .record(
+          z.string(),
+          z.lazy(() => BookArtImage),
+        )
+        .default({}),
     })
     .optional(),
 };
@@ -1305,7 +1349,7 @@ const BookArtImageFields = {
   src: z
     .string()
     .regex(
-      /^\/art\/(?:books|chapters|paths|ideas|facts|world)\/[a-z0-9/_-]+\.(?:webp|png|jpe?g|avif)$/,
+      /^\/art\/(?:books|chapters|paths|ideas|facts|world|sheets)\/[a-z0-9/_-]+\.(?:webp|png|jpe?g|avif)$/,
       'src is a path under public/, like "/art/books/ruth/hero.webp"',
     ),
   alt: z.string().trim().min(1, "alt text must not be empty"),

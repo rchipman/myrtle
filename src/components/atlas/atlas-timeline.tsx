@@ -47,7 +47,7 @@ const ERA_ART: Partial<
   "early-church": { portrait: "paul" },
 };
 
-function EraArt({ era, on }: { era: EraId | null; on: boolean }) {
+export function EraArt({ era, on }: { era: EraId | null; on: boolean }) {
   const art = era ? ERA_ART[era] : null;
   const plain = era ? eraPlain(era) : undefined;
   const scene = art && "scene" in art ? getScene(art.scene) : undefined;

@@ -1,4 +1,5 @@
 import { ExternalLink } from "lucide-react";
+import { noteAnchor } from "@/lib/content/footnotes";
 import type { Source } from "@/lib/content/schema";
 
 const TYPE_LABEL: Record<Source["type"], string> = {
@@ -8,13 +9,19 @@ const TYPE_LABEL: Record<Source["type"], string> = {
   reference: "Reference work",
 };
 
-/** The Sources list that ends every page (and fills each "How do we know?" expander). */
+/**
+ * The Sources list that ends every page (and fills each "How do we know?"
+ * expander). `numbered` shows each row's footnote number and gives it an
+ * anchor, for a page whose text cites its sources by number.
+ */
 export function SourcesList({
   sources,
   heading = "Sources",
+  numbered = false,
 }: {
   sources: Source[];
   heading?: string | null;
+  numbered?: boolean;
 }) {
   if (sources.length === 0) return null;
   return (
@@ -25,11 +32,21 @@ export function SourcesList({
         </h3>
       )}
       <ol className="space-y-2">
-        {sources.map((s) => (
+        {sources.map((s, i) => (
           <li
             key={s.id}
-            className="grid grid-cols-[1fr_auto] gap-x-3 border-t border-rule pt-2 first:border-t-0 first:pt-0"
+            id={numbered ? noteAnchor(s.id) : undefined}
+            className={
+              numbered
+                ? "grid scroll-mt-24 grid-cols-[1.5rem_1fr_auto] gap-x-3 border-t border-rule pt-2 first:border-t-0 first:pt-0 target:bg-ink/5"
+                : "grid grid-cols-[1fr_auto] gap-x-3 border-t border-rule pt-2 first:border-t-0 first:pt-0"
+            }
           >
+            {numbered && (
+              <span className="text-right text-ink-muted tabular-nums">
+                {i + 1}.
+              </span>
+            )}
             <span>
               <a
                 href={s.url}

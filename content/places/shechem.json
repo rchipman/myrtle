@@ -53,10 +53,13 @@
   "sheet": {
     "sections": {
       "today": [
-        "Tell Balata, an excavated mound on the east edge of Nablus in the West Bank, about 49 km north of Jerusalem. The pass between Mount Ebal and Mount Gerizim runs right past it."
+        "Tell Balata is a mound of ruins about 2.5 km east of the old center of Nablus, in the West Bank.[^leiden-tell-balata] It lies in the pass between Mount Gerizim and Mount Ebal, where the main north to south and east to west routes through the hill country cross.[^leiden-tell-balata] The valley was a main road for merchants and travelers, which probably explains why a town stood here so early and mattered for so long.[^wikipedia-shechem]",
+        "The mound has been excavated several times. A German team led by Ernst Sellin began digging in 1913, and German work went on, with breaks, until 1934.[^wikipedia-tell-balata] An American expedition from Drew University and McCormick Theological Seminary, with the American Schools of Oriental Research, followed with eight seasons between 1956 and 1964.[^wikipedia-tell-balata]",
+        "More recently a joint Palestinian and Dutch team, led by Hamdan Taha and Gerrit van der Kooij, restudied the earlier finds, dug again in 2010 and 2011, and worked to open the site to visitors as an archaeological park.[^leiden-tell-balata][^wikipedia-tell-balata] Today the modern village of Balata covers about a third of the mound, so part of the ancient town may never be dug.[^wikipedia-tell-balata]"
       ],
       "size": [
-        "A walled town of about 6 hectares, or 15 acres, at its height. It probably held somewhere between 600 and 1,500 people. That is an estimate from its size, not a count."
+        "Measuring an ancient town is harder than it sounds, because only part of a mound is ever excavated. The ruins do show that Shechem was a fortified town for much of the Middle and Late Bronze Ages, from about 2000 to 1100 BC, with massive walls, two large gates and a fortress temple on the summit.[^leiden-tell-balata] The later Hellenistic city, founded in the late 300s BC, covered about 6 hectares, or roughly 15 acres.[^wikipedia-tell-balata]",
+        "For the number of people, the archaeologist William G. Dever estimated about 1,200 in the 800s and 700s BC.[^wikipedia-shechem] A figure like this is an estimate drawn from the size of the town, not a count, so it is best read as a rough guide."
       ]
     },
     "hover": {
@@ -69,6 +72,72 @@
       "divided-kingdom": "Jeroboam's first northern capital",
       "return": "Holy town of the Samaritans",
       "jesus": "Ruins; Sychar and the well nearby"
+    },
+    "stats": {
+      "today": [
+        {
+          "value": "2.5 km",
+          "label": "east of the old center of Nablus",
+          "source": "leiden-tell-balata"
+        },
+        {
+          "value": "1913",
+          "label": "first dig, led by Ernst Sellin",
+          "source": "wikipedia-tell-balata"
+        },
+        {
+          "value": "⅓",
+          "label": "of the mound lies under the village of Balata",
+          "source": "wikipedia-tell-balata"
+        }
+      ],
+      "size": [
+        {
+          "value": "6 ha",
+          "label": "the Hellenistic city, about 15 acres",
+          "source": "wikipedia-tell-balata"
+        },
+        {
+          "value": "~1,200",
+          "label": "people in the 800s and 700s BC (Dever)",
+          "source": "wikipedia-shechem"
+        },
+        {
+          "value": "2",
+          "label": "large city gates",
+          "source": "leiden-tell-balata"
+        }
+      ]
+    },
+    "callouts": {
+      "today": {
+        "kind": "did-you-know",
+        "text": "One of the oldest coins ever found in Palestine turned up at Tell Balata. It is a Greek coin of electrum, a natural mix of gold and silver, from about 500 BC.[^wikipedia-tell-balata]"
+      },
+      "size": {
+        "kind": "did-you-know",
+        "text": "The walls of Shechem's fortress temple were about 5 meters thick, strong enough to hold up a tower several stories tall.[^wikipedia-shechem]"
+      }
+    },
+    "figures": {
+      "today": {
+        "src": "/art/sheets/shechem/wide.webp",
+        "alt": "Seen from a hilltop, a green oval of excavated ruins sits in the middle of a crowded modern town of white apartment blocks.",
+        "title": "Tell Balata seen from the lookout above Joseph's Tomb, 2016",
+        "credit": "Photo: Avishai Teicher, CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tel_Shchem_viewed_from_Joseph_lookout_point.JPG",
+        "focus": [0.5, 0.5],
+        "status": "draft"
+      },
+      "size": {
+        "src": "/art/sheets/shechem/gate.webp",
+        "alt": "A long wall of huge rough stones runs across the excavated site, with the apartment buildings of Nablus climbing the hill behind it.",
+        "title": "The city wall and gate of Tell Balata, 2016",
+        "credit": "Photo: TrickyH, CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tell_Balata.jpg",
+        "focus": [0.5, 0.55],
+        "status": "draft"
+      }
     }
   }
 }

@@ -1,0 +1,68 @@
+import type { ReactNode } from "react";
+import { Lightbulb, Scale, ZoomIn } from "lucide-react";
+import type { Notes } from "@/lib/content/footnotes";
+import {
+  CALLOUT_TITLE,
+  type CalloutKind,
+  type SheetSectionView,
+} from "@/lib/content/one-sheet-view";
+import { Footnote } from "./footnote";
+
+/**
+ * A section's quick facts: two or three figures in a row above its prose,
+ * for the reader who wants only the facts (Rob, 2026-12-08). Each is cited.
+ */
+export function SheetStats({
+  stats,
+  notes,
+}: {
+  stats: SheetSectionView["stats"];
+  notes: Notes;
+}) {
+  if (stats.length === 0) return null;
+  return (
+    <dl className="mb-5 grid grid-cols-2 gap-3 sm:grid-cols-3">
+      {stats.map((s) => (
+        <div
+          key={s.label}
+          className="flex flex-col rounded-md border border-rule bg-surface-raised px-3 py-2.5"
+        >
+          <dt className="mt-1 font-sans text-xs leading-snug text-ink-muted">
+            {s.label}
+            <Footnote id={s.source} notes={notes} />
+          </dt>
+          <dd className="order-first font-read text-2xl leading-none font-medium text-ink">
+            {s.value}
+          </dd>
+        </div>
+      ))}
+    </dl>
+  );
+}
+
+const ICON: Record<CalloutKind, typeof Lightbulb> = {
+  "did-you-know": Lightbulb,
+  "in-dispute": Scale,
+  "look-closer": ZoomIn,
+};
+
+/** A boxed aside in a section: "Did you know?" and its kin. */
+export function SheetCallout({
+  kind,
+  children,
+}: {
+  kind: CalloutKind;
+  /** Its text, with its footnotes and marked names. */
+  children: ReactNode;
+}) {
+  const Icon = ICON[kind];
+  return (
+    <aside className="my-5 rounded-md border-l-4 border-gilt bg-surface-sunken px-4 py-3">
+      <p className="flex items-center gap-1.5 font-sans text-xs font-semibold tracking-[0.12em] text-ink-muted uppercase">
+        <Icon aria-hidden className="size-3.5" />
+        {CALLOUT_TITLE[kind]}
+      </p>
+      <p className="mt-1.5 font-read text-read-0 leading-read">{children}</p>
+    </aside>
+  );
+}

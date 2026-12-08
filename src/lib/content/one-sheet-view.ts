@@ -4,7 +4,8 @@
  * facts, and the two or three facts its hover card lifts. Sections with
  * nothing in them are left out.
  */
-import type { Claim, Entity } from "./schema";
+import type { BookArtImage, Claim, Entity } from "./schema";
+import { stripCites } from "./footnotes";
 import { SHEETS, THEN, sheetTypeOf, type SheetType } from "../one-sheet";
 import { ERAS, type EraId } from "../story";
 
@@ -13,6 +14,16 @@ export type SheetSectionView = {
   title: string;
   paragraphs: string[];
   claims: Claim[];
+  stats: { value: string; label: string; source: string }[];
+  callout?: { kind: CalloutKind; text: string };
+  figure?: BookArtImage;
+};
+
+export type CalloutKind = "did-you-know" | "in-dispute" | "look-closer";
+export const CALLOUT_TITLE: Record<CalloutKind, string> = {
+  "did-you-know": "Did you know?",
+  "in-dispute": "Scholars disagree",
+  "look-closer": "Look closer",
 };
 
 export type SheetView = {
@@ -35,6 +46,9 @@ export function sheetView(e: Entity): SheetView {
       title: s.title,
       paragraphs: written[s.key] ?? [],
       claims: e.claims.filter((c) => c.section === s.key),
+      stats: e.sheet?.stats[s.key] ?? [],
+      callout: e.sheet?.callouts[s.key],
+      figure: e.sheet?.figures[s.key],
     }))
     .filter((s) => s.paragraphs.length > 0 || s.claims.length > 0);
   return {
@@ -70,7 +84,8 @@ export function hoverFacts(e: Entity, era?: EraId): HoverFact[] {
       const short = e.sheet?.hover[key];
       const para = written[key]?.[0];
       const claim = e.claims.find((c) => c.section === key);
-      const text = short ?? (para ? firstSentence(para) : claim?.text);
+      const text =
+        short ?? (para ? firstSentence(stripCites(para)) : claim?.text);
       return text ? [{ label: title, text }] : [];
     })
     .slice(0, 3);

@@ -49,6 +49,7 @@ import { ERAS } from "../../src/lib/story";
 import { checkCues } from "./cues";
 import { checkPicture } from "./pictures";
 import { checkSpeech } from "./speech";
+import { citedIds, stripCites } from "../../src/lib/content/footnotes";
 
 export function validate(
   content: Content,
@@ -413,7 +414,52 @@ export function validate(
             `sheet.sections.${key}`,
             `"${key}" is not a section of the ${type} sheet`,
           );
-        prose(e.file, `sheet.sections.${key}`, paras);
+        prose(e.file, `sheet.sections.${key}`, paras.map(stripCites));
+        // footnotes cite real sources (src/lib/content/footnotes.ts)
+        paras.forEach((p, i) =>
+          citedIds(p).forEach((id) =>
+            source(e.file, `sheet.sections.${key}.${i}`, id),
+          ),
+        );
+      }
+      // quick facts and callouts: on a real section, sourced (Rob, 2026-12-08)
+      for (const [key, stats] of Object.entries(e.sheet?.stats ?? {})) {
+        if (!keys.has(key))
+          err(
+            e.file,
+            `sheet.stats.${key}`,
+            `"${key}" is not a section of the ${type} sheet`,
+          );
+        stats.forEach((x, i) =>
+          source(e.file, `sheet.stats.${key}.${i}`, x.source),
+        );
+      }
+      for (const [key, c] of Object.entries(e.sheet?.callouts ?? {})) {
+        if (!keys.has(key))
+          err(
+            e.file,
+            `sheet.callouts.${key}`,
+            `"${key}" is not a section of the ${type} sheet`,
+          );
+        prose(e.file, `sheet.callouts.${key}`, [stripCites(c.text)]);
+        if (citedIds(c.text).length === 0)
+          err(
+            e.file,
+            `sheet.callouts.${key}`,
+            "a callout cites its source with [^source-id]",
+          );
+        citedIds(c.text).forEach((id) =>
+          source(e.file, `sheet.callouts.${key}`, id),
+        );
+      }
+      for (const [key, img] of Object.entries(e.sheet?.figures ?? {})) {
+        picture(e.file, `sheet.figures.${key}`, img);
+        if (!keys.has(key))
+          err(
+            e.file,
+            `sheet.figures.${key}`,
+            `"${key}" is not a section of the ${type} sheet`,
+          );
       }
       // every person and place sheet says how to say its name (Rob, 2026-12-08:
       // "one sheets should always have pronunciation")

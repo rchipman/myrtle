@@ -70,7 +70,8 @@ export function ChipHoverCard({
   useEffect(() => {
     const els = [
       ...document.querySelectorAll<HTMLElement>(
-        `[popovertarget="${CSS.escape(popId)}"]`,
+        // or a link that opens no sheet, such as a footnote
+        `[popovertarget="${CSS.escape(popId)}"], [data-hover-card="${CSS.escape(popId)}"]`,
       ),
     ];
     if (!els.length) return;

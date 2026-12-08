@@ -16,20 +16,26 @@ export function ProseText({
   views,
   mentions,
   idPrefix = "",
+  plain = false,
+  text = (t) => t,
 }: {
   segments: Segment[] | string;
   views?: Map<string, ThenNowView>;
   mentions?: Map<string, MentionView>;
   idPrefix?: string;
+  /** No bold key phrase or dialogue: a one sheet's research prose. */
+  plain?: boolean;
+  /** How a plain run of text shows: a one sheet's turns its `[^id]` citations into footnotes. */
+  text?: (t: string, key: number) => ReactNode;
 }) {
-  const runs = markDialogue(
-    emphasise(typeof segments === "string" ? [segments] : segments),
-    (s) => s.text,
-  );
+  const list = typeof segments === "string" ? [segments] : segments;
+  const runs = plain
+    ? list.map((part) => ({ part, strong: false, dialogue: false }))
+    : markDialogue(emphasise(list), (s) => s.text);
   const kind = (r: (typeof runs)[number]) =>
     r.strong ? "key-phrase" : r.dialogue ? "dialogue" : "";
   const render = (s: Segment, key: number): ReactNode => {
-    if (typeof s === "string") return s;
+    if (typeof s === "string") return text(s, key);
     if (isDate(s.entry))
       return (
         <DateChip
