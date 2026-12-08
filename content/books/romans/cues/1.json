@@ -1,0 +1,78 @@
+{
+  "cues": [
+    {
+      "at": "1-7",
+      "to": "word:apostle"
+    },
+    {
+      "at": "8-15",
+      "to": "name:rome"
+    },
+    {
+      "at": "16-17",
+      "to": "idea:not-ashamed"
+    },
+    {
+      "at": "18-32",
+      "to": "idea:no-excuse"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-7",
+      "title": "Paul introduces himself",
+      "cast": ["paul"],
+      "notes": [
+        {
+          "at": "1",
+          "text": "Acts 13:9 shows that Paul was also known as Saul. In his letters he always uses the name Paul."
+        },
+        {
+          "at": "3",
+          "text": "Paul names Jesus as a descendant of David. Matthew and Luke both open their accounts with family lines that run through David."
+        }
+      ]
+    },
+    {
+      "at": "8-15",
+      "title": "Longing to see Rome",
+      "cast": ["paul"],
+      "notes": [
+        {
+          "at": "10",
+          "text": "Paul did reach Rome, but not as he planned. Acts 28:15-16 tells how believers walked out to meet him on the road when he arrived as a prisoner under guard."
+        },
+        {
+          "at": "13",
+          "text": "Paul says he was “prevented” from coming without saying how here. In 15:22 he gives one reason: he was busy preaching where no one had heard of Christ."
+        }
+      ]
+    },
+    {
+      "at": "16-17",
+      "title": "Not ashamed of the gospel",
+      "cast": ["paul"],
+      "notes": [
+        {
+          "at": "17",
+          "text": "Paul uses the same line from Habakkuk in Galatians 3:11, where he argues that no one is justified by the law."
+        }
+      ]
+    },
+    {
+      "at": "18-32",
+      "title": "Without excuse",
+      "cast": ["paul"],
+      "notes": [
+        {
+          "at": "20",
+          "text": "Paul points to creation as a witness that anyone can see. Psalm 19:1 says the same: “The heavens declare the glory of God.”"
+        },
+        {
+          "at": "29",
+          "text": "Paul lists more than twenty wrongs in a row. Galatians 5:19-21 has a similar list, which he calls “the acts of the flesh.”"
+        }
+      ]
+    }
+  ]
+}

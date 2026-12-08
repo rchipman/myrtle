@@ -1,0 +1,46 @@
+{
+  "cues": [
+    {
+      "at": "1-12",
+      "to": "idea:welcome-one-another"
+    },
+    {
+      "at": "13-23",
+      "to": "thing",
+      "title": "Clean and unclean",
+      "text": "Leviticus 11 sets out which animals Israel could eat. Paul is sure that “nothing is unclean in itself,” yet he asks the strong to give way to a brother’s conscience."
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-12",
+      "title": "The strong and the weak",
+      "cast": ["paul"],
+      "notes": [
+        {
+          "at": "2",
+          "text": "Some readers think the “weak” ate only vegetables to avoid meat offered to idols, or meat not prepared by Jewish law. Daniel did the same in Babylon (Daniel 1:8-12)."
+        },
+        {
+          "at": "5",
+          "text": "The special day may be the Sabbath or a Jewish feast. Colossians 2:16 names food, feasts, New Moons and Sabbaths together."
+        }
+      ]
+    },
+    {
+      "at": "13-23",
+      "title": "Do not make your brother stumble",
+      "cast": ["paul"],
+      "notes": [
+        {
+          "at": "14",
+          "text": "Mark 7:19 adds that by teaching what goes into a person cannot defile him, Jesus declared “all foods are clean.”"
+        },
+        {
+          "at": "21",
+          "text": "Paul makes the same point in 1 Corinthians 8:13: rather than make his brother stumble, he would never eat meat again."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "cues": [
+    {
+      "at": "1-11",
+      "to": "word:baptism"
+    },
+    {
+      "at": "12-14",
+      "to": "idea:dead-to-sin"
+    },
+    {
+      "at": "15-23",
+      "to": "thing",
+      "title": "Wages and a gift",
+      "text": "Paul ends by setting two words side by side. Sin pays out a wage that is earned, but eternal life comes as a gift that no one earns."
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-11",
+      "title": "Buried and raised",
+      "cast": ["paul"],
+      "notes": [
+        {
+          "at": "4",
+          "text": "Colossians 2:12 uses the same picture: “buried with Him in baptism” and “raised with Him through your faith.”"
+        },
+        {
+          "at": "6",
+          "text": "Paul says the same of himself in Galatians 2:20: “I have been crucified with Christ.”"
+        }
+      ]
+    },
+    {
+      "at": "12-14",
+      "title": "Not under law but under grace",
+      "cast": ["paul"]
+    },
+    {
+      "at": "15-23",
+      "title": "Slaves of righteousness",
+      "cast": ["paul"],
+      "notes": [
+        {
+          "at": "19",
+          "text": "Paul admits that his picture of slavery is only a human way of speaking, chosen because of “the weakness of your flesh.”"
+        }
+      ]
+    }
+  ]
+}

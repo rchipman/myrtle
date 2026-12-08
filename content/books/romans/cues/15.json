@@ -1,0 +1,93 @@
+{
+  "cues": [
+    {
+      "at": "1-6",
+      "to": "idea:welcome-one-another"
+    },
+    {
+      "at": "7-13",
+      "to": "name:jesse"
+    },
+    {
+      "at": "14-21",
+      "to": "name:illyricum"
+    },
+    {
+      "at": "22-29",
+      "to": "name:spain"
+    },
+    {
+      "at": "30-33",
+      "to": "name:jerusalem"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-6",
+      "title": "Bear with the weak",
+      "cast": ["paul"],
+      "notes": [
+        {
+          "at": "4",
+          "text": "Paul says the same in 1 Corinthians 10:11: the old stories “were written down as warnings for us.”"
+        }
+      ]
+    },
+    {
+      "at": "7-13",
+      "title": "Jews and Gentiles together",
+      "cast": ["paul"],
+      "notes": [
+        {
+          "at": "9",
+          "text": "Paul quotes from the Law, the Prophets and the Psalms. Jesus names the same three in Luke 24:44."
+        },
+        {
+          "at": "11",
+          "text": "This line comes from Psalm 117, which is only two verses long."
+        }
+      ]
+    },
+    {
+      "at": "14-21",
+      "title": "Paul’s work among the Gentiles",
+      "cast": ["paul"],
+      "notes": [
+        {
+          "at": "16",
+          "text": "Paul pictures himself as a priest whose offering is the Gentiles themselves."
+        },
+        {
+          "at": "21",
+          "text": "The quote comes from Isaiah 52:15, the lines just before the suffering servant of Isaiah 53."
+        }
+      ]
+    },
+    {
+      "at": "22-29",
+      "title": "On to Spain",
+      "cast": ["paul"],
+      "notes": [
+        {
+          "at": "24",
+          "text": "The New Testament never says whether Paul reached Spain. Acts ends with him in Rome, living two years in a rented house (Acts 28:30)."
+        },
+        {
+          "at": "26",
+          "text": "In 1 Corinthians 16:1-3 Paul tells the church to set aside money on the first day of every week for this gift."
+        }
+      ]
+    },
+    {
+      "at": "30-33",
+      "title": "Pray for me",
+      "cast": ["paul"],
+      "notes": [
+        {
+          "at": "31",
+          "text": "Paul’s fears came true. In Jerusalem a crowd seized him at the temple and a Roman commander arrested him (Acts 21:30-33)."
+        }
+      ]
+    }
+  ]
+}
