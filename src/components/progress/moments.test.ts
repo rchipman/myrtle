@@ -76,7 +76,7 @@ describe("nextMoment", () => {
     const m = nextMoment(first, { "card:a": 1 }, data)!;
     expect(m.keys).toEqual(["note:saving"]);
     expect(m.title).toBe("Saved in this browser");
-    expect(m.href).toBe("/journey#your-data");
+    expect(m.href).toBe("/journey/settings");
     expect(
       nextMoment(first, { "card:a": 1, "note:saving": 1 }, data),
     ).toBeNull();

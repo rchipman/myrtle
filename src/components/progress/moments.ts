@@ -126,7 +126,7 @@ export function savingMoment(saved: boolean): Moment {
       : "This browser isn't letting Myrtle save. Download your progress file to keep it.",
     icon: "device",
     placeholder: "Your progress",
-    href: "/journey#your-data",
+    href: "/journey/settings",
     linkLabel: "Download a copy",
   };
 }

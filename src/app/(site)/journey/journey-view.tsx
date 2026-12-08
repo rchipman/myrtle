@@ -1,7 +1,20 @@
 "use client";
 import Image from "next/image";
 import Link from "next/link";
-import { Check, ChevronLeft, ChevronRight, Flame } from "lucide-react";
+import {
+  Award as AwardIcon,
+  BookOpen,
+  Check,
+  ChevronLeft,
+  ChevronRight,
+  Flame,
+  Footprints,
+  Layers,
+  Map as MapIcon,
+  RotateCcw,
+  Settings2,
+  type LucideIcon,
+} from "lucide-react";
 import { useEffect, useRef, useState, type ReactNode } from "react";
 import { Portrait, PortraitPlaceholder } from "@/components/myrtle/portrait";
 import { Bookmark } from "@/components/myrtle/bookmark";
@@ -67,7 +80,8 @@ const quoteView = (q: NonNullable<Award["quote"]>) => ({
 });
 
 /** The parts of My Journey that have their own page (Rob, 2026-12-07). */
-export type JourneySection = "road" | "due" | "cards" | "books" | "awards";
+export type JourneySection =
+  "road" | "due" | "cards" | "books" | "awards" | "settings";
 
 const SECTION_TITLE: Record<JourneySection, string> = {
   road: "The road",
@@ -75,6 +89,7 @@ const SECTION_TITLE: Record<JourneySection, string> = {
   cards: "Cards",
   books: "Books of the Bible",
   awards: "Awards",
+  settings: "Settings",
 };
 
 /**
@@ -152,6 +167,11 @@ export function JourneyView({
         <div className="mt-8 space-y-14 [&>section:first-child>h2:first-child]:sr-only">
           <Bookmarks j={j} data={data} faces={faces} />
           <Books j={j} />
+        </div>
+      ) : section === "settings" ? (
+        <div className="mt-8 max-w-2xl space-y-14">
+          <PrefsRow />
+          <YourData data={data} />
         </div>
       ) : section === "awards" ? (
         <div className="mt-8 [&>section:first-child>h2:first-child]:sr-only">
@@ -313,6 +333,7 @@ function Hub({
         <ul className={cn(CARD, "divide-y divide-rule p-0")}>
           <HubRow
             href="/journey/road"
+            icon={MapIcon}
             title="The road"
             detail={`${s.place} · station ${s.order} of ${data.stations.length}`}
           >
@@ -330,6 +351,7 @@ function Hub({
           </HubRow>
           <HubRow
             href="/journey/due"
+            icon={RotateCcw}
             title="Review now"
             detail={
               due === 0
@@ -342,6 +364,7 @@ function Hub({
           />
           <HubRow
             href="/journey/cards"
+            icon={Layers}
             title="Cards"
             detail={`${j.collectedCount} of ${faces.length} collected`}
           >
@@ -353,17 +376,20 @@ function Hub({
           </HubRow>
           <HubRow
             href="/journey/books"
+            icon={BookOpen}
             title="Books of the Bible"
             detail={`${booksRead} of 66 read · ${ideasDone} ${ideasDone === 1 ? "deck" : "decks"} complete`}
           />
           <HubRow
             href="/journey/awards"
+            icon={AwardIcon}
             title="Awards"
             detail={`${awards.filter((a) => earned.has(a.id)).length} of ${awards.length} earned`}
           />
           {pathCount > 0 && (
             <HubRow
               href="/paths"
+              icon={Footprints}
               title="Paths"
               detail={`${pathCount} guided ${pathCount === 1 ? "path" : "paths"}, a few minutes a step`}
             />
@@ -371,12 +397,14 @@ function Hub({
         </ul>
       </nav>
 
-      <div className="mt-10 max-w-2xl">
-        <PrefsRow />
-      </div>
-      <div className="mt-10">
-        <YourData data={data} />
-      </div>
+      <ul className={cn(CARD, "mt-4 p-0")}>
+        <HubRow
+          href="/journey/settings"
+          icon={Settings2}
+          title="Settings"
+          detail="How you read, and your progress file"
+        />
+      </ul>
     </>
   );
 }
@@ -458,12 +486,14 @@ function CardFan({
 
 function HubRow({
   href,
+  icon: Icon,
   title,
   detail,
   badge,
   children,
 }: {
   href: string;
+  icon: LucideIcon;
   title: string;
   detail: string;
   badge?: number;
@@ -475,6 +505,12 @@ function HubRow({
         href={href}
         className="flex min-h-16 items-center gap-4 px-5 py-4 transition-colors hover:bg-surface-sunken focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-focus sm:px-6"
       >
+        <span
+          aria-hidden
+          className="flex size-11 shrink-0 items-center justify-center rounded-full border border-rule-strong bg-surface text-ink-muted shadow-[inset_0_0_0_3px_var(--color-surface-raised),inset_0_0_0_4px_var(--color-rule)]"
+        >
+          <Icon className="size-5" strokeWidth={1.5} />
+        </span>
         <span className="min-w-0 flex-1">
           <span className="flex items-center gap-2 font-reading text-xl leading-tight">
             {title}
