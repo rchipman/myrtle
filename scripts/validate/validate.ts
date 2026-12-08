@@ -36,7 +36,12 @@ import {
   type Tags,
 } from "../../src/lib/content/schema";
 import { lintProse } from "../../src/lib/content/style";
-import { sectionKeys, sheetTypeOf } from "../../src/lib/one-sheet";
+import {
+  SHEETS,
+  THEN,
+  sectionKeys,
+  sheetTypeOf,
+} from "../../src/lib/one-sheet";
 import { siteTarget } from "../../src/lib/content/targets";
 import { emphasisBalanced, emphasisPhrases } from "../../src/lib/emphasis";
 import { sessionStatus } from "../../src/lib/progress/path";
@@ -409,6 +414,24 @@ export function validate(
           );
         prose(e.file, `sheet.sections.${key}`, paras);
       }
+      if (
+        Object.keys(e.sheet?.eras ?? {}).length > 0 &&
+        !SHEETS[type].hover.some(([k]) => k === THEN)
+      )
+        err(
+          e.file,
+          "sheet.eras",
+          `the ${type} sheet has no "Then" line; era lines are for places, peoples and powers`,
+        );
+      for (const line of Object.values(e.sheet?.eras ?? {}))
+        prose(e.file, "sheet.eras", [line]);
+      for (const key of Object.keys(e.sheet?.hover ?? {}))
+        if (!SHEETS[type].hover.some(([k]) => k === key))
+          err(
+            e.file,
+            `sheet.hover.${key}`,
+            `"${key}" is not a hover section of the ${type} sheet (${SHEETS[type].hover.map(([k]) => k).join(", ")})`,
+          );
       e.claims.forEach((c, i) => {
         if (c.section && !keys.has(c.section))
           err(

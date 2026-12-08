@@ -5,7 +5,8 @@
  * nothing in them are left out.
  */
 import type { Claim, Entity } from "./schema";
-import { SHEETS, sheetTypeOf, type SheetType } from "../one-sheet";
+import { SHEETS, THEN, sheetTypeOf, type SheetType } from "../one-sheet";
+import { ERAS, type EraId } from "../story";
 
 export type SheetSectionView = {
   key: string;
@@ -52,18 +53,24 @@ const firstSentence = (p: string) => {
 
 /**
  * The hover card's facts: for each of the sheet's hover sections that is
- * filled, its first sentence (or its first fact), at most three.
+ * filled, its short hover line, else its first sentence (or first fact), at
+ * most three. The card shows each on one line. "Then" is the entry's line
+ * for `era` (the chapter being read), else its earliest one.
  */
-export function hoverFacts(e: Entity): HoverFact[] {
+export function hoverFacts(e: Entity, era?: EraId): HoverFact[] {
   const type = sheetTypeOf(e);
   const outline = SHEETS[type];
   const written = e.sheet?.sections ?? {};
   return outline.hover
-    .flatMap((key) => {
-      const title = outline.sections.find((s) => s.key === key)?.title ?? key;
+    .flatMap(([key, title]) => {
+      if (key === THEN) {
+        const line = thenLine(e, era);
+        return line ? [{ label: title, text: line }] : [];
+      }
+      const short = e.sheet?.hover[key];
       const para = written[key]?.[0];
       const claim = e.claims.find((c) => c.section === key);
-      const text = para ? firstSentence(para) : claim?.text;
+      const text = short ?? (para ? firstSentence(para) : claim?.text);
       return text ? [{ label: title, text }] : [];
     })
     .slice(0, 3);
@@ -72,3 +79,17 @@ export function hoverFacts(e: Entity): HoverFact[] {
 /** Whether a sheet has anything beyond the summary to show. */
 export const hasSheet = (e: Entity) =>
   (e.sheet && Object.keys(e.sheet.sections).length > 0) || e.claims.length > 0;
+
+/** Its line for an era, else (no era, or none written for it) its earliest. */
+export function thenLine(e: Entity, era?: EraId): string | undefined {
+  const eras = e.sheet?.eras ?? {};
+  if (era && eras[era]) return eras[era];
+  return ERAS.map((x) => eras[x.id]).find(Boolean);
+}
+
+/** Every era line it has, in story order, for the sheet page. */
+export const eraLines = (e: Entity) =>
+  ERAS.flatMap((x) => {
+    const text = e.sheet?.eras?.[x.id];
+    return text ? [{ era: x.id, label: x.label, text }] : [];
+  });

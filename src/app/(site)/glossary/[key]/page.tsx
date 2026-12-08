@@ -13,7 +13,7 @@ import { Breadcrumb } from "@/components/shell/breadcrumb";
 import { getPortrait } from "@/lib/art";
 import { formatRef, isValidRef } from "@/lib/bible/reference";
 import { isVisible } from "@/lib/content/load";
-import { sheetView } from "@/lib/content/one-sheet-view";
+import { eraLines, sheetView } from "@/lib/content/one-sheet-view";
 import { claimSourceIds } from "@/lib/content/read";
 import type { Entity } from "@/lib/content/schema";
 import {
@@ -114,6 +114,7 @@ export default async function Page({ params }: PageProps<"/glossary/[key]">) {
   const short = sheet.sections.find((s) => s.key === "short");
   const rest = sheet.sections.filter((s) => s.key !== "short");
   const spot = e.kind === "place" ? e.location : undefined;
+  const eras = eraLines(e);
 
   return (
     <div className="pb-16">
@@ -195,6 +196,22 @@ export default async function Page({ params }: PageProps<"/glossary/[key]">) {
                 </p>
               )}
             </div>
+          )}
+
+          {eras.length > 0 && (
+            <section aria-labelledby="eras" className="mt-8">
+              <h2 id="eras" className={HEADING}>
+                Through the story
+              </h2>
+              <dl className="space-y-1.5 font-sans text-sm">
+                {eras.map((x) => (
+                  <div key={x.era} className="flex gap-3">
+                    <dt className="w-36 shrink-0 text-ink-muted">{x.label}</dt>
+                    <dd>{x.text}</dd>
+                  </div>
+                ))}
+              </dl>
+            </section>
           )}
 
           {rest.map((s) => (

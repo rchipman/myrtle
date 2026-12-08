@@ -78,77 +78,89 @@ export function MentionCards({
   view: MentionView;
   popId: string;
 }) {
-  const card = (h?: string) => (
-    <>
-      <span className="flex items-start gap-3">
-        <Portrait
-          id={view.portrait ?? ""}
-          alt={view.portrait ? "" : view.name}
-          kind={view.kind}
-          size={48}
-          variant="bust"
-        />
-        <span className="min-w-0 flex-1">
-          <span className="flex items-center text-[0.6875rem] tracking-[0.12em] text-ink-muted uppercase">
-            {view.label ?? KIND_LABEL[view.kind]}
-            <SheetClose popId={popId} />
+  /**
+   * The hover card is the short form (Rob: "the hover cards will have to have
+   * a condensed view"): summary to two lines, each fact on one line, no map;
+   * the tapped sheet and the side panel keep everything.
+   */
+  const card = (h?: string) => {
+    const compact = !h && (view.facts?.length ?? 0) > 0;
+    return (
+      <>
+        <span className="flex items-start gap-3">
+          <Portrait
+            id={view.portrait ?? ""}
+            alt={view.portrait ? "" : view.name}
+            kind={view.kind}
+            size={48}
+            variant="bust"
+          />
+          <span className="min-w-0 flex-1">
+            <span className="flex items-center text-[0.6875rem] tracking-[0.12em] text-ink-muted uppercase">
+              {view.label ?? KIND_LABEL[view.kind]}
+              <SheetClose popId={popId} />
+            </span>
+            <span
+              id={h}
+              className="mt-0.5 block font-reading text-base leading-tight font-medium"
+            >
+              {view.name}
+            </span>
+            {view.say && (
+              <SayName name={view.name} say={view.say} className="mt-0.5" />
+            )}
           </span>
-          <span
-            id={h}
-            className="mt-0.5 block font-reading text-base leading-tight font-medium"
-          >
-            {view.name}
-          </span>
-          {view.say && (
-            <SayName name={view.name} say={view.say} className="mt-0.5" />
+        </span>
+        <span
+          className={`mt-2 leading-snug text-ink-muted ${compact ? "line-clamp-2" : "block"}`}
+        >
+          {view.summary}
+        </span>
+        <HoverFacts facts={view.facts} compact={compact} className="mt-2" />
+        {!compact && view.original && (
+          <OriginalName original={view.original} className="mt-2" />
+        )}
+        {!compact && view.map?.spot && (
+          <PlaceMap
+            id={`${popId}${h ? "-s" : ""}`}
+            name={view.name}
+            spot={view.map.spot}
+            className="mt-2.5"
+          />
+        )}
+        <span className="mt-2.5 flex flex-wrap items-center gap-x-4 gap-y-1.5">
+          {view.glossary !== false && (
+            <Link
+              href={`/glossary/${view.key}`}
+              className="inline-flex items-center gap-1 font-medium underline decoration-rule-strong underline-offset-2 hover:decoration-ink"
+            >
+              {compact ? "Full sheet" : "Read the full sheet"}
+              <ArrowRight aria-hidden className="size-3.5" />
+            </Link>
+          )}
+          {view.map && (
+            <MapLink
+              href={view.map.href}
+              focus={view.map.focus}
+              className="flex w-fit items-center gap-1 font-medium underline decoration-rule-strong underline-offset-2 hover:decoration-ink"
+            >
+              <MapPin aria-hidden className="size-3.5" />
+              {compact ? "Map" : "On the map"}
+            </MapLink>
+          )}
+          {view.dive && (
+            <Link
+              href={`/deep-dives/${view.dive}`}
+              className="flex w-fit items-center gap-1 font-medium underline decoration-rule-strong underline-offset-2 hover:decoration-ink"
+            >
+              {compact ? "Deep dive" : "Take the deep dive"}
+              <ArrowRight aria-hidden className="size-3.5" />
+            </Link>
           )}
         </span>
-      </span>
-      <span className="mt-2 block leading-snug text-ink-muted">
-        {view.summary}
-      </span>
-      <HoverFacts facts={view.facts} className="mt-2.5" />
-      {view.original && (
-        <OriginalName original={view.original} className="mt-2" />
-      )}
-      {view.map?.spot && (
-        <PlaceMap
-          id={`${popId}${h ? "-s" : ""}`}
-          name={view.name}
-          spot={view.map.spot}
-          className="mt-2.5"
-        />
-      )}
-      {view.glossary !== false && (
-        <Link
-          href={`/glossary/${view.key}`}
-          className="mt-3 inline-flex items-center gap-1 font-medium underline decoration-rule-strong underline-offset-2 hover:decoration-ink"
-        >
-          Read the full sheet
-          <ArrowRight aria-hidden className="size-3.5" />
-        </Link>
-      )}
-      {view.map && (
-        <MapLink
-          href={view.map.href}
-          focus={view.map.focus}
-          className="mt-1.5 flex w-fit items-center gap-1 font-medium underline decoration-rule-strong underline-offset-2 hover:decoration-ink"
-        >
-          <MapPin aria-hidden className="size-3.5" />
-          On the map
-        </MapLink>
-      )}
-      {view.dive && (
-        <Link
-          href={`/deep-dives/${view.dive}`}
-          className="mt-1.5 flex w-fit items-center gap-1 font-medium underline decoration-rule-strong underline-offset-2 hover:decoration-ink"
-        >
-          Take the deep dive
-          <ArrowRight aria-hidden className="size-3.5" />
-        </Link>
-      )}
-    </>
-  );
+      </>
+    );
+  };
   return (
     <>
       <ChipHoverCard popId={popId}>{card()}</ChipHoverCard>

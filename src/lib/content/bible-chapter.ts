@@ -25,6 +25,7 @@ import { atlasBookHref } from "@/lib/atlas-href";
 import { getContent, toEntityView } from "./site-content";
 import { nameStandInKind, standIn } from "@/lib/art";
 import { chapterEra, featuredIn, nameWhere } from "./name-reach";
+import type { EraId } from "@/lib/story";
 import {
   speechByVerse,
   type SpeechFile,
@@ -66,13 +67,13 @@ function viewFor(e: NameEntry, ours: Map<string, MentionView>): MentionView {
 }
 
 /** Our visible people and places, keyed by the index id they link to. */
-function ownViews(): Map<string, MentionView> {
+function ownViews(era?: EraId): Map<string, MentionView> {
   const links = nameLinks();
   const out = new Map<string, MentionView>();
   for (const e of getContent().entities) {
     if (!isVisible(e) || (e.kind !== "person" && e.kind !== "place")) continue;
     const to = links[e.id];
-    if (to) out.set(to, { ...toEntityView(e), key: `${e.kind}-${e.id}` });
+    if (to) out.set(to, { ...toEntityView(e, era), key: `${e.kind}-${e.id}` });
   }
   return out;
 }
@@ -143,11 +144,12 @@ export function chapterView(
   const data = getChapter(translation, book, chapter);
   const slug = bookSlug(BOOK_BY_OSIS.get(book)!);
   const names = chapterNames(book, chapter);
-  const ours = ownViews();
+  // the powers a place's little map shows (src/components/myrtle/place-map.tsx)
+  // and the "Then" line its card shows
+  const era = chapterEra(book, chapter);
+  const ours = ownViews(era);
   const speech = chapterSpeech(translation, book, chapter, data.verses);
   const views = new Map<string, MentionView>();
-  // the powers a place's little map shows (src/components/myrtle/place-map.tsx)
-  const era = chapterEra(book, chapter);
   const blocks: ChapterBlock[] = [];
   let current: ChapterVerse[] | null = null;
   let seen = new Set<string>();

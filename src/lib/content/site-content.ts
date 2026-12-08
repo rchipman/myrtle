@@ -4,6 +4,7 @@
  * SHOW_DRAFTS is on).
  */
 import { hoverFacts } from "./one-sheet-view";
+import type { EraId } from "@/lib/story";
 import "server-only";
 import { swapPart } from "@/components/myrtle/art-swap";
 import { cache } from "react";
@@ -85,8 +86,9 @@ export function sourcesById(ids: string[]): Source[] {
   return ids.flatMap((id) => all.get(id) ?? []);
 }
 
-export function toEntityView(e: Entity): EntityView {
-  const facts = hoverFacts(e);
+/** `era`: the chapter being read, which picks the card's "Then" line. */
+export function toEntityView(e: Entity, era?: EraId): EntityView {
+  const facts = hoverFacts(e, era);
   return {
     id: e.id,
     kind: e.kind,

@@ -7,12 +7,33 @@ import { cn } from "@/lib/cn";
 
 export function HoverFacts({
   facts,
+  compact = false,
   className,
 }: {
   facts?: { label: string; text: string }[];
+  /** One line per fact, label beside it: the hover card. */
+  compact?: boolean;
   className?: string;
 }) {
   if (!facts?.length) return null;
+  if (compact)
+    return (
+      <span className={cn("block space-y-1", className)}>
+        {facts.map((f) => (
+          <span
+            key={f.label}
+            className="flex items-baseline gap-2 leading-snug"
+          >
+            <span className="w-[4.5rem] shrink-0 text-[0.625rem] font-medium tracking-[0.1em] text-ink-muted uppercase">
+              {f.label}
+            </span>
+            <span className="line-clamp-2 min-w-0 flex-1 text-ink">
+              {f.text}
+            </span>
+          </span>
+        ))}
+      </span>
+    );
   return (
     <span className={cn("block space-y-1.5", className)}>
       {facts.map((f) => (

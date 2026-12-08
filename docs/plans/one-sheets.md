@@ -287,3 +287,24 @@ just its summary, as before.
   the hover card all link to it. Facts not yet placed in a section show under
   "More we know". Terms keep `/reference/<id>` for now.
 - Shechem is the first filled sheet (Today, Size, What happened here).
+
+## Hover cards, condensed (2026-12-08)
+
+Rob: "the hover cards will have to have a condensed view". The hover card
+keeps picture, type, name and say-it, then the summary cut to two lines, then
+the two or three facts as one line each, label beside the text, then the links
+in one row ("Full sheet", "Map", "Deep dive"). No map and no original name on
+hover; the tapped sheet and the side panel keep them. Each fact has a short
+form in `sheet.hover.<key>`, at most 36 characters; without one the card falls
+back to the first sentence of the section, clamped to two lines.
+
+## Then, by era (2026-12-08)
+
+Rob: "for places maybe we have it by biblical era as well and a today (if
+exists still)", then "people and powers as well". Places, lands, landmarks,
+peoples and powers carry `sheet.eras`, one phrase (36 characters at most) per
+era of the story (src/lib/story.ts). The hover card's first line, "Then", is
+the line for the era of the chapter being read (Shechem in Genesis 12: a walled
+Canaanite town; in 1 Kings 12: Jeroboam's first northern capital), else the
+earliest. "Today" says whether it still stands ("Ruins at Tell Balata, in
+Nablus"). The sheet page lists every era line under "Through the story".

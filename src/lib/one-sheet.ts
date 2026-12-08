@@ -13,6 +13,15 @@
  */
 import type { Entity } from "./content/schema";
 
+/**
+ * The hover key for the line about the entry in the reader's era (Rob,
+ * 2026-12-08: "for places maybe we have it by biblical era as well and a
+ * today (if exists still)", then "people and powers as well"). Not a section
+ * of the sheet: its lines live in `sheet.eras`, one per era of the story,
+ * and the sheet page lists them all under "Through the story".
+ */
+export const THEN = "then";
+
 export const SHEET_TYPES = [
   "person",
   "power",
@@ -33,8 +42,11 @@ export type SheetSection = { key: string; title: string };
 export type SheetOutline = {
   label: string;
   sections: SheetSection[];
-  /** The sections the hover card shows, in order, at most three. */
-  hover: string[];
+  /**
+   * The sections the hover card shows, in order, at most three, each with
+   * the short label the card uses (a word or two, so the card stays small).
+   */
+  hover: [key: string, label: string][];
 };
 
 const s = (key: string, title: string): SheetSection => ({ key, title });
@@ -60,7 +72,11 @@ export const SHEETS: Record<SheetType, SheetOutline> = {
       s("art", "In art and culture"),
       s("questions", "Questions people ask"),
     ],
-    hover: ["role", "when-where", "story"],
+    hover: [
+      ["role", "Role"],
+      ["when-where", "When"],
+      ["story", "Known for"],
+    ],
   },
   power: {
     label: "Kingdom or empire",
@@ -85,7 +101,11 @@ export const SHEETS: Record<SheetType, SheetOutline> = {
       s("survives", "What survives"),
       s("today", "Today"),
     ],
-    hover: ["period", "capital", "gifts"],
+    hover: [
+      [THEN, "Then"],
+      ["capital", "Capital"],
+      ["gifts", "Gave us"],
+    ],
   },
   land: {
     label: "Land",
@@ -101,7 +121,11 @@ export const SHEETS: Record<SheetType, SheetOutline> = {
       s("reputation", "Reputation"),
       s("living", "How people lived"),
     ],
-    hover: ["today", "landscape", "events"],
+    hover: [
+      [THEN, "Then"],
+      ["today", "Today"],
+      ["events", "Known for"],
+    ],
   },
   settlement: {
     label: "Place",
@@ -119,7 +143,11 @@ export const SHEETS: Record<SheetType, SheetOutline> = {
       s("archaeology", "Archaeology"),
       s("visiting", "Visiting today"),
     ],
-    hover: ["today", "size", "events"],
+    hover: [
+      [THEN, "Then"],
+      ["today", "Today"],
+      ["events", "Known for"],
+    ],
   },
   landmark: {
     label: "Landmark",
@@ -135,7 +163,11 @@ export const SHEETS: Record<SheetType, SheetOutline> = {
       s("route", "On the route"),
       s("visiting", "Visiting today"),
     ],
-    hover: ["today", "facts", "meaning"],
+    hover: [
+      [THEN, "Then"],
+      ["today", "Today"],
+      ["meaning", "Stands for"],
+    ],
   },
   "people-group": {
     label: "People",
@@ -154,7 +186,11 @@ export const SHEETS: Record<SheetType, SheetOutline> = {
       s("fate", "What became of them"),
       s("outside", "Outside the Bible"),
     ],
-    hover: ["where-when", "way-of-life", "fate"],
+    hover: [
+      [THEN, "Then"],
+      ["way-of-life", "Lived by"],
+      ["fate", "Became"],
+    ],
   },
   god: {
     label: "God",
@@ -166,7 +202,10 @@ export const SHEETS: Record<SheetType, SheetOutline> = {
       s("trinity", "Father, Son and Spirit"),
       s("art", "In art"),
     ],
-    hover: ["names", "known"],
+    hover: [
+      ["names", "Names"],
+      ["known", "Known by"],
+    ],
   },
   spirit: {
     label: "Spirit or angel",
@@ -178,7 +217,11 @@ export const SHEETS: Record<SheetType, SheetOutline> = {
       s("later-thought", "How it grew in later thought"),
       s("art", "In art and culture"),
     ],
-    hover: ["what", "role", "appearances"],
+    hover: [
+      ["what", "What"],
+      ["role", "Role"],
+      ["appearances", "Seen"],
+    ],
   },
   "other-god": {
     label: "God of the nations",
@@ -193,7 +236,11 @@ export const SHEETS: Record<SheetType, SheetOutline> = {
       s("outside", "Outside the Bible"),
       s("fate", "What became of it"),
     ],
-    hover: ["domain", "worshippers", "clashes"],
+    hover: [
+      ["domain", "God of"],
+      ["worshippers", "Followers"],
+      ["clashes", "Clashes"],
+    ],
   },
   term: {
     label: "Term",
@@ -210,7 +257,10 @@ export const SHEETS: Record<SheetType, SheetOutline> = {
       s("changed", "How it changed over time"),
       s("today", "Today"),
     ],
-    hover: ["today-terms", "why"],
+    hover: [
+      ["today-terms", "Today"],
+      ["why", "Matters"],
+    ],
   },
   theme: {
     label: "Theme",
@@ -225,7 +275,10 @@ export const SHEETS: Record<SheetType, SheetOutline> = {
       s("think", "To think about"),
       s("related", "Related themes"),
     ],
-    hover: ["words", "starts"],
+    hover: [
+      ["words", "Words"],
+      ["starts", "Starts"],
+    ],
   },
 };
 

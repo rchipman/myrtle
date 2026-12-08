@@ -6,6 +6,7 @@
  * quotes match the Bible text, references exist, tags and source ids resolve).
  */
 import { SHEET_TYPES } from "../one-sheet";
+import { ERAS, type EraId } from "../story";
 import { z } from "zod";
 import { SPEAKERS } from "../speech";
 
@@ -252,6 +253,19 @@ const entityBase = {
     .object({
       type: z.enum(SHEET_TYPES).optional(),
       sections: z.record(z.string(), z.array(z.string().min(1))).default({}),
+      /** A short line per hover section for the hover card: a phrase that fits one line (36 characters). */
+      hover: z.record(z.string(), z.string().min(3).max(36)).default({}),
+      /**
+       * What it was in each era of the story, a phrase per era ("Walled
+       * Canaanite town of about 1,000"); the reader's hover card shows the
+       * line for the chapter's era. Places, peoples and powers.
+       */
+      eras: z
+        .partialRecord(
+          z.enum(ERAS.map((x) => x.id) as [EraId, ...EraId[]]),
+          z.string().min(3).max(36),
+        )
+        .default({}),
     })
     .optional(),
 };
