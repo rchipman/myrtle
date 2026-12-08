@@ -6,6 +6,7 @@ import { pathIndex } from "@/lib/content/paths";
 import {
   cardTitles,
   journeyAwards,
+  journeyBookEras,
   journeyCatalog,
   journeyStations,
 } from "@/lib/content/site-content";
@@ -21,6 +22,7 @@ export default function FocusLayout({ children }: LayoutProps<"/">) {
     catalog: journeyCatalog(),
     stations: journeyStations(),
     awards: journeyAwards(),
+    bookEras: journeyBookEras(),
     cardTitles: cardTitles(),
   };
   return (

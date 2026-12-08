@@ -51,6 +51,8 @@ export type JourneyData = {
   awards: Award[];
   /** Card titles by idea id, for celebrations ("Card collected: …"). */
   cardTitles?: Record<string, string>;
+  /** Each book's era by id and lowercase OSIS, for the awards' sketches. */
+  bookEras?: Record<string, string>;
 };
 
 /**

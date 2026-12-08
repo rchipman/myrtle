@@ -53,6 +53,9 @@ import { MockMap } from "./mock-map";
 import { ReadingPreview } from "./reading-preview";
 import { Swatches } from "./swatches";
 import { UnlockDemo } from "./unlock-demo";
+import { ToastDemo } from "./toast-demo";
+import { bookArt } from "@/lib/book-art";
+import { journeyStations } from "@/lib/content/site-content";
 
 export const metadata: Metadata = {
   title: "Design system",
@@ -138,6 +141,7 @@ const SECTIONS = [
   ["quiz", "Quiz states"],
   ["map", "Map pins"],
   ["journey", "Journey & collection"],
+  ["toasts", "Welcome & award toasts"],
 ] as const;
 
 /** A real idea (and what its cards need) for the "Idea cards" specimens. */
@@ -591,8 +595,129 @@ export default function DesignPage() {
             </div>
           </Both>
         </Section>
+
+        <Section
+          id="toasts"
+          title="Welcome & award toasts"
+          note="Each button fires the real card in this page's corner, with its rise, timer and fade out. Pick an era to see the sketch an award earned there wears."
+        >
+          <ToastSpecimens />
+        </Section>
       </div>
     </main>
+  );
+}
+
+/** One of each kind of award toast, from real stations and art where there is some. */
+function ToastSpecimens() {
+  const station = journeyStations().find((s) => s.portrait);
+  const book = bookArt("genesis", "hero")?.image;
+  const base = { placeholder: "", href: "/journey" };
+  const moments = [
+    {
+      label: "Station",
+      moment: {
+        ...base,
+        keys: ["demo:station"],
+        overline: `Station ${station?.order ?? 2} reached`,
+        title: station?.place ?? "Canaan",
+        text: `${station?.headline ?? "Abram arrives in the land"}. You travel on as a ${station?.traveler ?? "pilgrim"}.`,
+        portrait: station?.portrait,
+      },
+    },
+    {
+      label: "Book award",
+      moment: {
+        ...base,
+        keys: ["demo:book"],
+        overline: "New award",
+        title: "Genesis",
+        text: "You read every chapter of Genesis.",
+        bookmark: {
+          art: book && { src: book.src, focus: (book.focus?.[0] ?? 0.5) * 100 },
+        },
+      },
+    },
+    {
+      label: "Badge",
+      moment: {
+        ...base,
+        keys: ["demo:badge"],
+        overline: "Badge, level 1 of 4",
+        title: "A first highlight",
+        greeting: "Well done, Rob.",
+        text: "A highlight says: this one mattered. Readers have long marked their Bibles by hand, underlining a verse to find it again.",
+        href: "/journey/awards",
+      },
+    },
+    {
+      label: "Card",
+      moment: {
+        ...base,
+        keys: ["demo:card"],
+        overline: "Card collected",
+        title: "A good world",
+        text: "It's in your collection now. Answer its questions again later to keep it strong.",
+        href: "/journey/cards",
+        linkLabel: "See your cards",
+      },
+    },
+    {
+      label: "Device note",
+      moment: {
+        ...base,
+        keys: ["demo:device"],
+        overline: "Your progress",
+        title: "Saved in this browser",
+        text: "Your progress lives here, on this device. Download a copy to move it to another.",
+        icon: "device" as const,
+        href: "/journey/settings",
+        linkLabel: "Download a copy",
+      },
+    },
+    {
+      label: "Explorer or Scholar",
+      moment: {
+        ...base,
+        keys: ["demo:choice"],
+        overline: "Your first award",
+        title: "How would you like to go on?",
+        text: "Explorer: read and listen freely, and answer questions when you like. Scholar: answer a chapter's questions to pass it. You can switch any time in the My Journey menu.",
+        choice: true as const,
+      },
+    },
+  ];
+  return (
+    <ToastDemo
+      moments={moments}
+      art={{
+        welcome: (
+          <Portrait
+            id="placeholder-theme-promise"
+            size={56}
+            variant="medallion"
+            alt=""
+            ring={false}
+          />
+        ),
+        path: (
+          <Portrait
+            id="placeholder-theme-discipleship"
+            size={44}
+            variant="medallion"
+            alt=""
+          />
+        ),
+        explore: (
+          <Portrait
+            id="placeholder-theme-nations"
+            size={44}
+            variant="medallion"
+            alt=""
+          />
+        ),
+      }}
+    />
   );
 }
 

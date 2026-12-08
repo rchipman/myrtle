@@ -12,11 +12,16 @@ import { usePathname } from "next/navigation";
 import { useEffect } from "react";
 import { usePrefs } from "@/lib/prefs";
 
+const FAMILIARITY_ASKED = false;
+
 export function DepthDefaults() {
   const pathname = usePathname();
   const familiarity = usePrefs()?.familiarity;
   useEffect(() => {
-    if (familiarity !== "new") return;
+    // off while familiarity has no question asking it (Rob, 2026-12-08:
+    // "remove familiarity until it does something meaningful"), so an old
+    // answer can't keep opening layers with no way to change it
+    if (!FAMILIARITY_ASKED || familiarity !== "new") return;
     for (const d of document.querySelectorAll<HTMLDetailsElement>(
       'details[data-depth="deeper"]',
     ))

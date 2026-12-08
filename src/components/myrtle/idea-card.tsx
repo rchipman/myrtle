@@ -6,7 +6,8 @@ import type { Claim, Source } from "@/lib/content/schema";
 import { DropCapParagraph, splitDropCap } from "./drop-cap";
 import { EntityChip, type EntityView } from "./entity-chip";
 import { Portrait } from "./portrait";
-import { ProseText } from "./prose-text";
+import { emphasise, markDialogue } from "@/lib/emphasis";
+import type { Segment } from "@/lib/then-now";
 import { QuoteBlock, type QuoteView } from "./quote-block";
 import { ClaimLine } from "./claim-line";
 import { SourcesList } from "./sources-list";
@@ -191,5 +192,25 @@ export function IdeaCard({
         )}
       </div>
     </article>
+  );
+}
+
+/**
+ * ProseText's bold key phrase and dialogue, as plain text. ProseText itself
+ * can draw a place's map (server only), and this card is a client component
+ * with no mentions to show.
+ */
+function ProseText({ segments }: { segments: Segment[] | string }) {
+  const list = typeof segments === "string" ? [segments] : segments;
+  const runs = markDialogue(emphasise(list), (s) => s.text);
+  const text = (s: Segment) => (typeof s === "string" ? s : s.text);
+  return runs.map((r, i) =>
+    r.strong || r.dialogue ? (
+      <strong key={i} className={r.strong ? "key-phrase" : "dialogue"}>
+        {text(r.part)}
+      </strong>
+    ) : (
+      text(r.part)
+    ),
   );
 }

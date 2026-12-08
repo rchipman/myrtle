@@ -400,6 +400,19 @@ export function diveFor(kind: string, id: string): DeepDive | undefined {
 /** The quiz id a deep dive's answers are recorded under (one per dive). */
 export const diveQuizId = (dive: string) => `deep-dive-${dive}`;
 
+/**
+ * Each visible book's era, by its id and its lowercase OSIS (the Bible
+ * pages' slug), so an award can wear the sketch of the era it was earned in.
+ */
+export function journeyBookEras(): Record<string, string> {
+  const out: Record<string, string> = {};
+  for (const b of visibleBooks()) {
+    out[b.id] = b.storyPlace;
+    out[b.osis.toLowerCase()] = b.storyPlace;
+  }
+  return out;
+}
+
 /** Ids of everything the progress rules count: visible books, their ideas and quiz questions. */
 export function journeyCatalog(): Catalog {
   const dives = visibleDives().map((d) => ({

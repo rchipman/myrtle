@@ -1,6 +1,7 @@
 "use client";
 import Link from "next/link";
-import { MonitorSmartphone, X } from "lucide-react";
+import { usePathname } from "next/navigation";
+import { Award, MonitorSmartphone, UserRound, X } from "lucide-react";
 import {
   useCallback,
   useEffect,
@@ -9,10 +10,16 @@ import {
   useState,
   type CSSProperties,
   type FocusEvent,
+  type ReactNode,
 } from "react";
 import { Button } from "@/components/myrtle/button";
 import { Bookmark } from "@/components/myrtle/bookmark";
-import { Portrait, PortraitPlaceholder } from "@/components/myrtle/portrait";
+import { Portrait } from "@/components/myrtle/portrait";
+import { Flower } from "@/components/myrtle/brand";
+import { Medallion } from "@/components/myrtle/theme-medallion";
+import { EraSketch } from "@/components/myrtle/era-sketch";
+import { usePath, usePathProgress } from "@/components/path/path-context";
+import { ERAS, type EraId } from "@/lib/story";
 import {
   useJourney,
   useProgress,
@@ -46,23 +53,87 @@ export function Celebrations({ data }: { data: JourneyData }) {
   const moment = j
     ? nextMoment(j, j.progress.seen, data, { saved: progressIsSaved(), name })
     : null;
+  const era = useHereEra(data.bookEras);
   return (
     <div
       aria-live="polite"
       className="pointer-events-none fixed inset-x-0 bottom-0 z-50 flex justify-center p-4 sm:justify-end sm:p-6"
     >
       {moment?.choice ? (
-        <ChoiceCard key={moment.keys.join()} moment={moment} />
+        <ChoiceCard key={moment.keys.join()} moment={moment} era={era} />
       ) : moment ? (
-        <MomentCard key={moment.keys.join()} moment={moment} />
+        <MomentCard key={moment.keys.join()} moment={moment} era={era} />
       ) : null}
     </div>
   );
 }
 
-function MomentCard({ moment }: { moment: Moment }) {
-  const t = useToast(moment.keys);
-  const dismiss = () => markSeen(moment.keys);
+/**
+ * The era of the page the reader is on, for the sketch behind an award (Rob,
+ * 2026-12-08: "pick the era based on where the achievement was earned"): an
+ * era front door, a book (its story place), a Path session; anywhere else,
+ * the reader's place on the Path, as the story ribbon shows it.
+ */
+function useHereEra(bookEras: Record<string, string> = {}): EraId {
+  const pathname = usePathname() ?? "";
+  const path = usePath();
+  const progress = usePathProgress();
+  const isEra = (e?: string): e is EraId => ERAS.some((x) => x.id === e);
+  const [, a, b, c] = pathname.split("/");
+  const fromPage =
+    a === "eras"
+      ? b
+      : a === "read" || a === "bible"
+        ? bookEras[b]
+        : a === "atlas" && b === "book"
+          ? bookEras[c]
+          : a === "path"
+            ? path?.sessions.find((s) => String(s.id) === b)?.era
+            : undefined;
+  if (isEra(fromPage)) return fromPage;
+  const sessions = path?.sessions ?? [];
+  const at = progress?.current
+    ? sessions[progress.current.n - 1]
+    : progress?.finished
+      ? sessions.at(-1)
+      : sessions[0];
+  return isEra(at?.era) ? at.era : ERAS[0].id;
+}
+
+/**
+ * One award toast on its own, for the design page: the same card, rise,
+ * timer and fade, but finishing calls `onGone` instead of marking anything
+ * seen, so it can be fired again and again.
+ */
+export function ToastPreview({
+  moment,
+  era,
+  onGone,
+}: {
+  moment: Moment;
+  era: EraId;
+  onGone: () => void;
+}) {
+  return moment.choice ? (
+    <ChoiceCard moment={moment} era={era} onGone={onGone} />
+  ) : (
+    <MomentCard moment={moment} era={era} onGone={onGone} />
+  );
+}
+
+function MomentCard({
+  moment,
+  era: here,
+  onGone,
+}: {
+  moment: Moment;
+  era: EraId;
+  onGone?: () => void;
+}) {
+  const t = useToast(moment.keys, onGone);
+  // the era where it was earned, kept if the reader moves on while it shows
+  const [era] = useState(here);
+  const dismiss = () => (onGone ? onGone() : markSeen(moment.keys));
 
   return (
     <section
@@ -75,31 +146,33 @@ function MomentCard({ moment }: { moment: Moment }) {
         t.shown ? "translate-y-0 opacity-100" : "translate-y-1.5 opacity-0",
       )}
     >
+      <EraSketch
+        era={era}
+        className="h-36 opacity-50 mask-b-from-30% dark:opacity-35"
+      />
       <ToastTimer paused={t.paused} onDone={t.leave} />
-      <span className="flex w-16 shrink-0 justify-center">
+      <span className="relative flex w-16 shrink-0 justify-center">
         {moment.icon === "device" ? (
-          <span className="flex size-16 items-center justify-center rounded-full border border-rule text-ink-muted">
-            <MonitorSmartphone
-              aria-hidden
-              className="size-7"
-              strokeWidth={1.5}
-            />
-          </span>
+          <Medallion icon={MonitorSmartphone} size={64} />
         ) : moment.bookmark ? (
           <Bookmark size="toast" label="" earned art={moment.bookmark.art} />
         ) : moment.portrait ? (
-          <Portrait
-            id={moment.portrait}
-            size={64}
-            variant="medallion"
-            locked={!t.shown}
-            alt=""
-          />
+          <MasterySeal shown={t.shown}>
+            <Portrait
+              id={moment.portrait}
+              size={64}
+              variant="medallion"
+              locked={!t.shown}
+              alt=""
+            />
+          </MasterySeal>
         ) : (
-          <PortraitPlaceholder size={64} variant="medallion" />
+          <MasterySeal shown={t.shown}>
+            <Medallion icon={Award} size={64} className="border-0" />
+          </MasterySeal>
         )}
       </span>
-      <span className="min-w-0">
+      <span className="relative min-w-0">
         <span className="block type-ui-overline text-ink-muted">
           {moment.overline}
         </span>
@@ -142,7 +215,39 @@ const OUT_MS = 200;
  * seen) when the timer runs out, on Dismiss or on Escape. Pointer over the
  * card or focus inside it pauses the timer.
  */
-function useToast(keys: string[]) {
+/**
+ * An earned medallion (Rob, 2026-12-08): the gold border, with the myrtle
+ * flower set on top of it for mastery. The flower blooms in just after the
+ * card rises.
+ */
+function MasterySeal({
+  shown,
+  children,
+}: {
+  shown: boolean;
+  children: ReactNode;
+}) {
+  return (
+    // burnished: a band of gilt turning light and dark around the circle,
+    // like polished metal catching the light from the top left
+    <span className="relative grid place-items-center rounded-full bg-[conic-gradient(from_210deg,color-mix(in_oklab,var(--gilt)_85%,black),var(--gilt)_25%,color-mix(in_oklab,var(--gilt)_78%,white)_45%,var(--gilt)_65%,color-mix(in_oklab,var(--gilt)_85%,black))] p-[2.5px] leading-none shadow-raised">
+      {children}
+      <svg
+        aria-hidden
+        viewBox="-27 -27 54 54"
+        className={cn(
+          "absolute -top-3 left-1/2 size-7 -translate-x-1/2 transition-[scale,rotate] delay-300 duration-500 ease-out motion-reduce:transition-none",
+          shown ? "scale-100 rotate-0" : "scale-0 -rotate-45",
+        )}
+      >
+        <circle r={25} fill="var(--surface-raised)" />
+        <Flower />
+      </svg>
+    </span>
+  );
+}
+
+function useToast(keys: string[], onGone?: () => void) {
   const [shown, setShown] = useState(false);
   const [hover, setHover] = useState(false);
   const [focus, setFocus] = useState(false);
@@ -151,8 +256,8 @@ function useToast(keys: string[]) {
     if (leaving.current) return;
     leaving.current = true;
     setShown(false);
-    setTimeout(() => markSeen(keys), OUT_MS);
-  }, [keys]);
+    setTimeout(() => (onGone ? onGone() : markSeen(keys)), OUT_MS);
+  }, [keys, onGone]);
   useEffect(() => {
     const raf = requestAnimationFrame(() =>
       requestAnimationFrame(() => setShown(true)),
@@ -207,15 +312,28 @@ function ToastTimer({
  * only on this device. Closing it without a name is fine; both can be changed
  * later in the My Journey menu.
  */
-function ChoiceCard({ moment }: { moment: Moment }) {
-  const t = useToast(moment.keys);
-  const j = useJourneyMode();
+function ChoiceCard({
+  moment,
+  era: here,
+  onGone,
+}: {
+  moment: Moment;
+  era: EraId;
+  onGone?: () => void;
+}) {
+  const t = useToast(moment.keys, onGone);
+  const [era] = useState(here);
+  const stored = useJourneyMode();
+  // a preview picks on the card alone, never in the reader's settings
+  const [tried, setTried] = useState<typeof stored | null>(null);
+  const j = tried ?? stored;
   const saved = useReaderName();
   const [name, setDraft] = useState(saved ?? "");
   const nameId = useId();
   const hintId = useId();
   const done = () => {
-    setName(name);
+    // a preview never stores the name
+    if (!onGone) setName(name);
     t.leave();
   };
 
@@ -230,14 +348,23 @@ function ChoiceCard({ moment }: { moment: Moment }) {
         t.shown ? "translate-y-0 opacity-100" : "translate-y-1.5 opacity-0",
       )}
     >
+      <EraSketch
+        era={era}
+        className="h-36 opacity-50 mask-b-from-30% dark:opacity-35"
+      />
       <ToastTimer paused={t.paused} onDone={t.leave} />
-      <span className="block type-ui-overline text-ink-muted">
-        {moment.overline}
-      </span>
-      <h2 className="mt-0.5 font-reading text-xl leading-tight">
-        {moment.title}
-      </h2>
-      <p className="mt-1 text-sm text-ink-muted">{moment.text}</p>
+      <div className="relative flex items-center gap-4">
+        <Medallion icon={UserRound} size={64} />
+        <div className="min-w-0">
+          <span className="block type-ui-overline text-ink-muted">
+            {moment.overline}
+          </span>
+          <h2 className="mt-0.5 font-reading text-xl leading-tight">
+            {moment.title}
+          </h2>
+        </div>
+      </div>
+      <p className="relative mt-2 text-sm text-ink-muted">{moment.text}</p>
       <div
         role="radiogroup"
         aria-label="Mode"
@@ -249,7 +376,7 @@ function ChoiceCard({ moment }: { moment: Moment }) {
             type="button"
             role="radio"
             aria-checked={j === m}
-            onClick={() => setMode(m)}
+            onClick={() => (onGone ? setTried(m) : setMode(m))}
             className={cn(
               "inline-flex min-h-11 items-center rounded-pill px-4 text-sm capitalize transition-colors focus-visible:outline-2 focus-visible:outline-focus",
               j === m
