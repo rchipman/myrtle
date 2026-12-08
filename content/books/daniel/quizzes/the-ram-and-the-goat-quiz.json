@@ -1,0 +1,59 @@
+{
+  "id": "the-ram-and-the-goat-quiz",
+  "idea": "the-ram-and-the-goat",
+  "book": "daniel",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What did the goat that came from the west do to the ram?",
+      "choices": [
+        "It ran away from the ram",
+        "It shared the land with the ram",
+        "It shattered the ram's horns and trampled it",
+        "It bowed down to the ram"
+      ],
+      "answer": 2,
+      "explanation": "The goat struck the ram, shattered his two horns, threw him to the ground and trampled him.",
+      "ref": "Dan 8:7",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What grew in place of the goat's large horn when it broke?",
+      "choices": [
+        "A little horn",
+        "Four prominent horns",
+        "Ten horns",
+        "Nothing"
+      ],
+      "answer": 1,
+      "explanation": "His large horn was broken off, and four prominent horns came up in its place.",
+      "ref": "Dan 8:8",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "Who was sent to explain the vision to Daniel?",
+      "choices": ["Gabriel", "Michael", "Arioch", "Ashpenaz"],
+      "answer": 0,
+      "explanation": "A voice called, Gabriel, explain the vision to this man.",
+      "ref": "Dan 8:16",
+      "page": 3
+    },
+    {
+      "id": "q4",
+      "prompt": "According to Gabriel, what did the two-horned ram stand for?",
+      "choices": [
+        "The king of Greece",
+        "The kings of Egypt",
+        "The kingdom of Babylon",
+        "The kings of Media and Persia"
+      ],
+      "answer": 3,
+      "explanation": "The two-horned ram that you saw represents the kings of Media and Persia.",
+      "ref": "Dan 8:20",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

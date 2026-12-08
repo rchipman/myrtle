@@ -1,0 +1,59 @@
+{
+  "id": "not-with-the-kings-food-quiz",
+  "idea": "not-with-the-kings-food",
+  "book": "daniel",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What did the king order the young men from Judah to study for three years?",
+      "choices": [
+        "The laws of the Medes and Persians",
+        "The language and literature of the Chaldeans",
+        "The art of war",
+        "The building of temples"
+      ],
+      "answer": 1,
+      "explanation": "They were to be taught the language and literature of the Chaldeans and trained for three years.",
+      "ref": "Dan 1:4-5",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What did Daniel ask to eat and drink during the ten-day test?",
+      "choices": [
+        "Bread and wine",
+        "Meat and milk",
+        "Vegetables and water",
+        "Fruit and honey"
+      ],
+      "answer": 2,
+      "explanation": "Daniel asked that they be given only vegetables to eat and water to drink.",
+      "ref": "Dan 1:12",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "How did the king rate the four young men against his own wise men?",
+      "choices": [
+        "Ten times better",
+        "About the same",
+        "Twice as good",
+        "Not as good"
+      ],
+      "answer": 0,
+      "explanation": "In every matter of wisdom the king found them ten times better than all his magicians and enchanters.",
+      "ref": "Dan 1:20",
+      "page": 3
+    },
+    {
+      "id": "q4",
+      "prompt": "What new name was Daniel given?",
+      "choices": ["Abednego", "Shadrach", "Meshach", "Belteshazzar"],
+      "answer": 3,
+      "explanation": "The chief official gave Daniel the name Belteshazzar.",
+      "ref": "Dan 1:7",
+      "page": 1
+    }
+  ],
+  "status": "draft"
+}

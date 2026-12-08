@@ -1,0 +1,42 @@
+{
+  "id": "daniel-chapter-1",
+  "book": "daniel",
+  "chapter": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Which king of Judah was ruling when Nebuchadnezzar besieged Jerusalem?",
+      "choices": ["Hezekiah", "Jehoiakim", "Josiah", "Zedekiah"],
+      "answer": 1,
+      "explanation": "It was in the third year of the reign of Jehoiakim king of Judah.",
+      "ref": "Dan 1:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "Why was the chief official afraid to change the young men's food?",
+      "choices": [
+        "The food was a gift from the gods",
+        "The king might see them looking thinner and blame him",
+        "There were no vegetables in Babylon",
+        "Daniel had insulted the king"
+      ],
+      "answer": 1,
+      "explanation": "He feared the king would see their faces looking thinner and that it would endanger his head.",
+      "ref": "Dan 1:10"
+    },
+    {
+      "id": "q3",
+      "prompt": "Until when did Daniel remain in royal service?",
+      "choices": [
+        "Until the first year of King Cyrus",
+        "Until Nebuchadnezzar died",
+        "Until he returned to Jerusalem",
+        "Until the temple was rebuilt"
+      ],
+      "answer": 0,
+      "explanation": "Daniel remained there until the first year of King Cyrus.",
+      "ref": "Dan 1:21"
+    }
+  ],
+  "status": "draft"
+}

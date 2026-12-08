@@ -1,0 +1,47 @@
+{
+  "id": "daniel-chapter-8",
+  "book": "daniel",
+  "chapter": 8,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Where did Daniel see himself in this vision?",
+      "choices": [
+        "In Jerusalem's temple",
+        "In the citadel of Susa, beside the Ulai Canal",
+        "By the Jordan River",
+        "On the roof of the palace in Babylon"
+      ],
+      "answer": 1,
+      "explanation": "He saw himself in the citadel of Susa, beside the Ulai Canal.",
+      "ref": "Dan 8:2"
+    },
+    {
+      "id": "q2",
+      "prompt": "How long did the holy one say until the sanctuary would be restored?",
+      "choices": [
+        "Seventy weeks",
+        "Three and a half years",
+        "1,290 days",
+        "2,300 evenings and mornings"
+      ],
+      "answer": 3,
+      "explanation": "It will take 2,300 evenings and mornings; then the sanctuary will be properly restored.",
+      "ref": "Dan 8:14"
+    },
+    {
+      "id": "q3",
+      "prompt": "How did Daniel feel after the vision?",
+      "choices": [
+        "Exhausted, and ill for days",
+        "Joyful and at peace",
+        "Angry at the king",
+        "Ready to return to Jerusalem"
+      ],
+      "answer": 0,
+      "explanation": "Daniel was exhausted and lay ill for days, and the vision was beyond understanding.",
+      "ref": "Dan 8:27"
+    }
+  ],
+  "status": "draft"
+}

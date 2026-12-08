@@ -1,0 +1,47 @@
+{
+  "id": "daniel-chapter-10",
+  "book": "daniel",
+  "chapter": 10,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What did Daniel not eat during his three weeks of mourning?",
+      "choices": [
+        "Bread and water",
+        "Fruit and nuts",
+        "Vegetables",
+        "Rich food, meat or wine"
+      ],
+      "answer": 3,
+      "explanation": "He ate no rich food, no meat or wine entered his mouth, and he did not anoint himself with oil.",
+      "ref": "Dan 10:3"
+    },
+    {
+      "id": "q2",
+      "prompt": "What did the man in linen's eyes look like?",
+      "choices": [
+        "Flaming torches",
+        "Polished bronze",
+        "Stars in the sky",
+        "Deep water"
+      ],
+      "answer": 0,
+      "explanation": "His eyes were like flaming torches and his face like the brilliance of lightning.",
+      "ref": "Dan 10:6"
+    },
+    {
+      "id": "q3",
+      "prompt": "Who did the messenger say would come after the prince of Persia?",
+      "choices": [
+        "The prince of Egypt",
+        "The king of Babylon",
+        "The prince of Greece",
+        "Gabriel"
+      ],
+      "answer": 2,
+      "explanation": "When he had gone forth, the prince of Greece would come.",
+      "ref": "Dan 10:20"
+    }
+  ],
+  "status": "draft"
+}

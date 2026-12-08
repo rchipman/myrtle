@@ -22,8 +22,18 @@
         }
       ]
     },
+    "setting": {
+      "text": "Daniel is set in Babylon and the Persian court, from the third year of Jehoiakim king of Judah, when Nebuchadnezzar besieged Jerusalem, to the third year of Cyrus king of Persia.",
+      "certainty": "scripture",
+      "refs": ["Dan 1:1-6", "Dan 10:1"]
+    },
     "date": {
       "text": "The book is set in the 6th century BC; mainstream scholars date its writing to the 2nd century BC.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-book-of-daniel"]
+    },
+    "manuscripts": {
+      "text": "Eight copies of Daniel were found among the Dead Sea Scrolls at Qumran. The oldest, 4QDanc, dates from about 125 BC, and a 2025 study placed another copy as early as about 230 to 160 BC. The Greek Septuagint version dates from about 100 BC, but nearly all Greek manuscripts carry the later version of Theodotion, from about the 2nd century AD.",
       "certainty": "consensus",
       "sources": ["wikipedia-book-of-daniel"]
     }
@@ -47,8 +57,15 @@
   "tags": {
     "passages": ["Dan 1-12"],
     "people": [],
-    "places": [],
-    "themes": ["kingdom-of-god", "faith", "hope"]
+    "places": ["jerusalem", "jerusalem-temple", "babel"],
+    "themes": [
+      "kingdom-of-god",
+      "faith",
+      "hope",
+      "providence",
+      "resurrection",
+      "messiah"
+    ]
   },
   "status": "draft"
 }

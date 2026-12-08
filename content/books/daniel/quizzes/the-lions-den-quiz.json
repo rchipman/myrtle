@@ -1,0 +1,59 @@
+{
+  "id": "the-lions-den-quiz",
+  "idea": "the-lions-den",
+  "book": "daniel",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "How long was the king's decree against prayer to last?",
+      "choices": ["Seven days", "Thirty days", "One year", "Forty days"],
+      "answer": 1,
+      "explanation": "The decree said that for thirty days anyone who petitioned any god or man except the king would be thrown into the den of lions.",
+      "ref": "Dan 6:7",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What did Daniel do after he learned the decree was signed?",
+      "choices": [
+        "He hid in the countryside",
+        "He asked the king to change it",
+        "He prayed in secret at night",
+        "He knelt and prayed three times a day, as before"
+      ],
+      "answer": 3,
+      "explanation": "Three times a day he got down on his knees, prayed and gave thanks to his God, just as he had done before.",
+      "ref": "Dan 6:10",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "How was the den of lions closed?",
+      "choices": [
+        "With an iron gate",
+        "With a stone sealed with the king's signet ring",
+        "With a wooden door guarded by soldiers",
+        "It was left open"
+      ],
+      "answer": 1,
+      "explanation": "A stone was placed over the mouth of the den, and the king sealed it with his own signet ring.",
+      "ref": "Dan 6:17",
+      "page": 2
+    },
+    {
+      "id": "q4",
+      "prompt": "How did Daniel explain why the lions had not hurt him?",
+      "choices": [
+        "God sent His angel and shut the lions' mouths",
+        "The lions had just been fed",
+        "The king's guards protected him",
+        "He stayed awake all night"
+      ],
+      "answer": 0,
+      "explanation": "Daniel said, My God sent His angel and shut the mouths of the lions.",
+      "ref": "Dan 6:22",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

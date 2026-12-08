@@ -1,0 +1,42 @@
+{
+  "id": "daniel-chapter-11",
+  "book": "daniel",
+  "chapter": 11,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "How many more kings did the messenger say would arise in Persia before a fourth?",
+      "choices": ["Seven", "Three", "Two", "Ten"],
+      "answer": 1,
+      "explanation": "Three more kings will arise in Persia, and then a fourth, far richer than the others.",
+      "ref": "Dan 11:2"
+    },
+    {
+      "id": "q2",
+      "prompt": "Who would go to the king of the North to seal an alliance?",
+      "choices": [
+        "The daughter of the king of the South",
+        "The prince of Persia",
+        "A prophet from Judah",
+        "The king's own son"
+      ],
+      "answer": 0,
+      "explanation": "The daughter of the king of the South will go to the king of the North to seal the agreement.",
+      "ref": "Dan 11:6"
+    },
+    {
+      "id": "q3",
+      "prompt": "What will come against the king of the North and make him lose heart?",
+      "choices": [
+        "A plague",
+        "An earthquake",
+        "A rebellion of his own army",
+        "Ships of Kittim"
+      ],
+      "answer": 3,
+      "explanation": "Ships of Kittim will come against him, and he will lose heart.",
+      "ref": "Dan 11:30"
+    }
+  ],
+  "status": "draft"
+}

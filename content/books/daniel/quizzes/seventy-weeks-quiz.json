@@ -1,0 +1,64 @@
+{
+  "id": "seventy-weeks-quiz",
+  "idea": "seventy-weeks",
+  "book": "daniel",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "When did Gabriel come to Daniel?",
+      "choices": [
+        "While Daniel was still praying",
+        "Three weeks after the prayer",
+        "At midnight in the palace",
+        "When Daniel was in the lions' den"
+      ],
+      "answer": 0,
+      "explanation": "While Daniel was still praying, Gabriel came in swift flight about the time of the evening sacrifice.",
+      "ref": "Dan 9:21",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "How many weeks did Gabriel say were decreed for Daniel's people and city?",
+      "choices": [
+        "Seven weeks",
+        "Seventy weeks",
+        "Forty weeks",
+        "Twelve weeks"
+      ],
+      "answer": 1,
+      "explanation": "Seventy weeks are decreed for your people and your holy city.",
+      "ref": "Dan 9:24",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "According to Gabriel, what would happen after the sixty-two weeks?",
+      "choices": [
+        "The temple would be rebuilt in gold",
+        "Daniel would return home",
+        "The Messiah would be cut off",
+        "Babylon would rise again"
+      ],
+      "answer": 2,
+      "explanation": "After the sixty-two weeks the Messiah will be cut off and will have nothing.",
+      "ref": "Dan 9:26",
+      "page": 2
+    },
+    {
+      "id": "q4",
+      "prompt": "How do most readers take the seventy weeks?",
+      "choices": [
+        "As seventy days",
+        "As seventy months",
+        "As a single year",
+        "As weeks of years, 490 years in all"
+      ],
+      "answer": 3,
+      "explanation": "The weeks are usually read as weeks of years, reworking Jeremiah's seventy years into 490.",
+      "ref": "Dan 9:24",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

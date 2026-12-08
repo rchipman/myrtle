@@ -1,0 +1,59 @@
+{
+  "id": "daniels-prayer-quiz",
+  "idea": "daniels-prayer",
+  "book": "daniel",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Which prophet's words did Daniel read about the seventy years?",
+      "choices": ["Isaiah", "Ezekiel", "Jeremiah", "Moses"],
+      "answer": 2,
+      "explanation": "Daniel understood from the word of the LORD to Jeremiah the prophet that the desolation would last seventy years.",
+      "ref": "Dan 9:2",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "How did Daniel prepare himself to pray?",
+      "choices": [
+        "With fasting, sackcloth and ashes",
+        "With a feast for the poor",
+        "By going up to Jerusalem",
+        "By offering a sacrifice at the river"
+      ],
+      "answer": 0,
+      "explanation": "He sought God by prayer and petition, with fasting, sackcloth and ashes.",
+      "ref": "Dan 9:3",
+      "page": 1
+    },
+    {
+      "id": "q3",
+      "prompt": "In his prayer, what does Daniel say the people have done?",
+      "choices": [
+        "Kept every command",
+        "Sinned and rebelled",
+        "Built a new temple",
+        "Defeated their enemies"
+      ],
+      "answer": 1,
+      "explanation": "We have sinned and done wrong. We have acted wickedly and rebelled.",
+      "ref": "Dan 9:5",
+      "page": 2
+    },
+    {
+      "id": "q4",
+      "prompt": "On what did Daniel base his request?",
+      "choices": [
+        "The people's righteous acts",
+        "The king's favor",
+        "His own wisdom",
+        "God's great compassion"
+      ],
+      "answer": 3,
+      "explanation": "We are not presenting our petitions because of our righteous acts, but because of Your great compassion.",
+      "ref": "Dan 9:18",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

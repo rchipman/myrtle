@@ -1,0 +1,166 @@
+{
+  "book": "daniel",
+  "status": "draft",
+  "intro": "Daniel tells of faithful exiles at a foreign court and of visions about empires and the end of days. Jews placed it among the Writings, and Christians among the Prophets. Readers have turned to it for timetables of the end, for courage under persecution and for the hope that the dead will rise.",
+  "entries": [
+    {
+      "id": "dead-sea-scrolls",
+      "era": "Second Temple",
+      "date": "about 125 BC to AD 50",
+      "who": "The Dead Sea Scrolls and the Greek Bible",
+      "tradition": "Jewish",
+      "text": "Eight copies of Daniel were found in three of the caves at Qumran. The oldest is usually dated to about 125 BC, and the youngest is from the first century AD. Daniel was also put into Greek in about 100 BC. The Greek book carries extra pieces: a prayer and a hymn from the fiery furnace, and the stories of Susanna and of Bel and the Dragon.",
+      "sources": ["wikipedia-book-of-daniel"]
+    },
+    {
+      "id": "jesus-and-the-new-testament",
+      "era": "Inside the Bible",
+      "date": "about AD 30 to 100",
+      "who": "Jesus and the New Testament",
+      "entity": "jesus",
+      "tradition": "Other",
+      "text": "Jesus took the title Son of Man from Daniel 7, and at his trial he spoke of the Son of Man coming with the clouds of heaven. In Mark and Matthew he warns of the abomination of desolation, and Matthew names the prophet Daniel. Hebrews remembers those who by faith shut the mouths of lions and quenched raging fire. Revelation's beast from the sea is like a leopard, a bear and a lion, the beasts of Daniel 7.",
+      "quote": {
+        "text": "So when you see standing in the holy place ‘the abomination of desolation,’ spoken of by the prophet Daniel (let the reader understand),",
+        "source": "bsb",
+        "where": "Matthew 24:15 (BSB)"
+      },
+      "sources": [
+        "wikipedia-son-of-man-christianity",
+        "wikipedia-abomination-of-desolation",
+        "bsb"
+      ]
+    },
+    {
+      "id": "josephus",
+      "era": "Roman era",
+      "date": "about AD 93 to 94",
+      "who": "Josephus",
+      "entity": "josephus",
+      "tradition": "Jewish",
+      "text": "The Jewish historian Josephus retold Daniel's stories in his Antiquities of the Jews. He called Daniel one of the greatest of the prophets, because he set times for what he foretold. He saw the sufferings under Antiochus Epiphanes in Daniel's visions and said Daniel also wrote of Roman rule. But he would not explain the stone of chapter 2, since his task was to describe the past, not the future.",
+      "quote": {
+        "text": "he did not only prophesy of future events, as did the other Prophets; but he also determined the time of their accomplishment.",
+        "source": "josephus-antiquities-10",
+        "where": "Antiquities of the Jews, Book 10 (tr. Whiston)"
+      },
+      "sources": ["josephus-antiquities-10", "wikipedia-josephus"]
+    },
+    {
+      "id": "hippolytus",
+      "era": "Church fathers",
+      "date": "about AD 200 to 235",
+      "who": "Hippolytus of Rome",
+      "tradition": "Other",
+      "text": "Hippolytus, a teacher in Rome, wrote a Commentary on Daniel. He read the four kingdoms of chapters 2 and 7 as Babylon, Persia, Greece and Rome, and took the seventy weeks as literal years. He reckoned that the world would last 6,000 years, with 500 still to run after Christ's birth. The same work holds the earliest known mention of December 25 as the day Jesus was born.",
+      "sources": ["wikipedia-hippolytus-of-rome"]
+    },
+    {
+      "id": "porphyry-and-jerome",
+      "era": "Church fathers",
+      "date": "about AD 234 to 420",
+      "who": "Porphyry and Jerome",
+      "tradition": "Other",
+      "text": "The philosopher Porphyry, in a long work against the Christians, argued that Daniel was written in the time of the Maccabees and described Antiochus IV after the events. His books were later burned by imperial order. Jerome wrote his own Commentary on Daniel to answer him. Jerome made Rome the fourth kingdom, read the little horn as an Antichrist still to come, and treated Antiochus as a pattern of him.",
+      "sources": ["wikipedia-porphyry", "wikipedia-jerome"]
+    },
+    {
+      "id": "the-talmud",
+      "era": "Rabbinic",
+      "date": "about 500 to 600",
+      "who": "The Babylonian Talmud",
+      "tradition": "Jewish",
+      "text": "The rabbis placed Daniel among the Writings rather than the Prophets, and Judaism does not count him a prophet. The Talmud says the men of the Great Assembly wrote the book down. It also warns against using Daniel's numbers to work out when the Messiah will come, and one rabbi there calls down a curse on those who calculate the end.",
+      "sources": [
+        "talmud-bava-batra-14b-15a",
+        "talmud-sanhedrin-97b",
+        "wikipedia-talmud-dating",
+        "wikipedia-book-of-daniel",
+        "wikipedia-daniel-biblical-figure"
+      ]
+    },
+    {
+      "id": "rashi-and-ibn-ezra",
+      "era": "Medieval",
+      "date": "about 1100 to 1160",
+      "who": "Saadia, Rashi and Ibn Ezra",
+      "tradition": "Jewish",
+      "text": "Medieval Jewish commentators read Daniel's visions as reaching past the Greeks. Saadia Gaon took the prince to come in chapter 9 as the Roman general Titus. Rashi, in France, explained the one like a son of man in chapter 7 as the King Messiah. Abraham ibn Ezra was later remembered for reading the fourth beast as the power of the Turks.",
+      "sources": [
+        "wikipedia-prophecy-of-seventy-weeks",
+        "rashi-daniel-7-13",
+        "wikipedia-rashi",
+        "wikipedia-abraham-ibn-ezra",
+        "calvin-daniel-dedication"
+      ]
+    },
+    {
+      "id": "calvin",
+      "era": "Reformation",
+      "date": "about 1561",
+      "who": "John Calvin",
+      "tradition": "Protestant",
+      "text": "John Calvin published his lectures on Daniel from Geneva in 1561 and dedicated them to the persecuted Protestants of France. Daniel, he told them, was a mirror of how God tests and steadies His people in hard times. Fifty years later the Jesuit Maldonatus attacked Protestants who saw the pope in the little horn, noting that even Calvin had rejected that reading.",
+      "quote": {
+        "text": "how God proves the faith of his people in these days by various trials",
+        "source": "calvin-daniel-dedication",
+        "where": "Dedication of the Lectures on Daniel, 1561 (tr. Myers)"
+      },
+      "sources": ["calvin-daniel-dedication"]
+    },
+    {
+      "id": "isaac-newton",
+      "era": "Early modern",
+      "date": "about 1733",
+      "who": "Isaac Newton",
+      "tradition": "Other",
+      "text": "Isaac Newton, famous for physics, also studied Daniel closely. His Observations upon the Prophecies of Daniel came out in 1733, after his death. He read the statue and the beasts as Babylon, Persia, Greece and Rome, and linked the little horn to the power of the popes. Daniel, he wrote, was the clearest of the old prophets and the key to the rest.",
+      "quote": {
+        "text": "to reject his Prophecies, is to reject the Christian religion.",
+        "source": "newton-observations-daniel",
+        "where": "Observations upon the Prophecies of Daniel (1733)"
+      },
+      "sources": [
+        "newton-observations-daniel",
+        "newton-project-observations",
+        "wikipedia-book-of-daniel"
+      ]
+    },
+    {
+      "id": "the-millerites",
+      "era": "Nineteenth century",
+      "date": "about 1843 to 1844",
+      "who": "William Miller and the Millerites",
+      "tradition": "Protestant",
+      "text": "William Miller, a Baptist lay preacher in the United States, read the 2,300 evenings and mornings of Daniel 8:14 as years counted from a decree of Artaxerxes in about 457 BC. He expected Christ's return around 1843 or 1844, and a follower, Samuel Snow, set the day at October 22, 1844. When it passed, it became known as the Great Disappointment. Adventists such as Hiram Edson later taught that the verse spoke of a sanctuary in heaven.",
+      "sources": ["wikipedia-great-disappointment"]
+    },
+    {
+      "id": "fisk-jubilee-singers",
+      "era": "Public life",
+      "date": "about 1871 to 1873",
+      "who": "The Fisk Jubilee Singers",
+      "tradition": "Other",
+      "text": "Daniel's rescue became the theme of the African American spiritual Didn't My Lord Deliver Daniel? The Fisk Jubilee Singers, a student choir formed at Fisk University in 1871, toured singing spirituals to raise money for their school. G. D. Pike's account of their first campaign, printed in 1873, lists the song and tells of the singers opening an evening gathering with it.",
+      "quote": {
+        "text": "Didn't my Lord deliver Daniel?",
+        "source": "pike-jubilee-singers-1873",
+        "where": "G. D. Pike, The Jubilee Singers (1873)"
+      },
+      "sources": ["wikipedia-fisk-jubilee-singers", "pike-jubilee-singers-1873"]
+    },
+    {
+      "id": "critical-scholarship",
+      "era": "Modern",
+      "date": "about 2025",
+      "who": "Critical scholarship today",
+      "tradition": "Critical",
+      "text": "Most modern scholars date the finished book to about 167 to 163 BC, in the crisis under Antiochus IV. They note that it knows his campaigns in Egypt but not his death, and they think its writers belonged to the wise, the maskilim, it praises. Many read the four kingdoms as Babylon, Media, Persia and Greece. In 2025 a radiocarbon study dated a Qumran copy of chapters 8 to 11 to about 230 to 160 BC.",
+      "sources": [
+        "wikipedia-book-of-daniel",
+        "wikipedia-daniel-11",
+        "wikipedia-daniel-12"
+      ]
+    }
+  ]
+}

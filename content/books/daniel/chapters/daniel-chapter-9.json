@@ -1,0 +1,42 @@
+{
+  "id": "daniel-chapter-9",
+  "book": "daniel",
+  "chapter": 9,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "In whose reign did Daniel pray this prayer?",
+      "choices": [
+        "Nebuchadnezzar",
+        "Belshazzar",
+        "Darius son of Xerxes",
+        "Cyrus"
+      ],
+      "answer": 2,
+      "explanation": "It was in the first year of Darius son of Xerxes, a Mede by descent.",
+      "ref": "Dan 9:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "Whose law does Daniel say contained the curse that had come on Israel?",
+      "choices": ["Moses", "Solomon", "Jeremiah", "Nebuchadnezzar"],
+      "answer": 0,
+      "explanation": "The oath and the curse written in the Law of Moses had been poured out on them.",
+      "ref": "Dan 9:11"
+    },
+    {
+      "id": "q3",
+      "prompt": "Why did Gabriel say he had come to Daniel?",
+      "choices": [
+        "Because Daniel had fasted forty days",
+        "Because Daniel was highly precious",
+        "Because the king had sent for him",
+        "Because the temple was rebuilt"
+      ],
+      "answer": 1,
+      "explanation": "An answer went out at the beginning of his petitions, and Gabriel came, for Daniel was highly precious.",
+      "ref": "Dan 9:23"
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "daniel-chapter-12",
+  "book": "daniel",
+  "chapter": 12,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What did Daniel ask the man dressed in linen?",
+      "choices": [
+        "What his name was",
+        "Where Michael had gone",
+        "What the outcome of these things would be",
+        "When he could go home"
+      ],
+      "answer": 2,
+      "explanation": "Daniel said, My lord, what will be the outcome of these things?",
+      "ref": "Dan 12:8"
+    },
+    {
+      "id": "q2",
+      "prompt": "How long did the man in linen say it would be until these things were completed?",
+      "choices": [
+        "A time, and times, and half a time",
+        "Seventy weeks",
+        "Forty years",
+        "Twelve months"
+      ],
+      "answer": 0,
+      "explanation": "He swore it will be for a time, and times, and half a time.",
+      "ref": "Dan 12:7"
+    },
+    {
+      "id": "q3",
+      "prompt": "Who is called blessed at the end of the book?",
+      "choices": [
+        "The one who seals the book",
+        "The one who waits and reaches the end of the 1,335 days",
+        "The king of the North",
+        "The one who counts the stars"
+      ],
+      "answer": 1,
+      "explanation": "Blessed is he who waits and reaches the end of the 1,335 days.",
+      "ref": "Dan 12:12"
+    }
+  ],
+  "status": "draft"
+}

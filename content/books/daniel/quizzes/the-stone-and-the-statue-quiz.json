@@ -1,0 +1,59 @@
+{
+  "id": "the-stone-and-the-statue-quiz",
+  "idea": "the-stone-and-the-statue",
+  "book": "daniel",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What did Nebuchadnezzar demand from his wise men?",
+      "choices": [
+        "Only the meaning of his dream",
+        "A cure for his sleeplessness",
+        "Both the dream itself and its meaning",
+        "A sign from the stars"
+      ],
+      "answer": 2,
+      "explanation": "The king said that if they did not tell him the dream and its interpretation, they would be cut into pieces.",
+      "ref": "Dan 2:5",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What was the head of the statue made of?",
+      "choices": ["Pure gold", "Silver", "Bronze", "Iron mixed with clay"],
+      "answer": 0,
+      "explanation": "The head of the statue was pure gold, its chest and arms silver.",
+      "ref": "Dan 2:32",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "What happened to the stone that struck the statue?",
+      "choices": [
+        "It crumbled to dust",
+        "It became a great mountain that filled the earth",
+        "It was placed in the king's palace",
+        "It was thrown into the river"
+      ],
+      "answer": 1,
+      "explanation": "The stone that struck the statue became a great mountain and filled the whole earth.",
+      "ref": "Dan 2:35",
+      "page": 2
+    },
+    {
+      "id": "q4",
+      "prompt": "What did Daniel say the God of heaven would set up?",
+      "choices": [
+        "A new temple",
+        "A golden throne",
+        "A great wall",
+        "A kingdom that will never be destroyed"
+      ],
+      "answer": 3,
+      "explanation": "In the days of those kings, the God of heaven will set up a kingdom that will never be destroyed.",
+      "ref": "Dan 2:44",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

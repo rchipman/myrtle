@@ -1,0 +1,47 @@
+{
+  "id": "daniel-chapter-2",
+  "book": "daniel",
+  "chapter": 2,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What did the astrologers say only the gods could do?",
+      "choices": [
+        "Build a statue that lasts forever",
+        "Tell the king his dream",
+        "Heal the king's sleeplessness",
+        "Read the stars"
+      ],
+      "answer": 1,
+      "explanation": "They said no one could tell the king's request except the gods, whose dwelling is not with mortals.",
+      "ref": "Dan 2:11"
+    },
+    {
+      "id": "q2",
+      "prompt": "Who was sent to execute the wise men of Babylon?",
+      "choices": [
+        "Ashpenaz",
+        "Belshazzar",
+        "Arioch, commander of the king's guard",
+        "Darius"
+      ],
+      "answer": 2,
+      "explanation": "Arioch, the commander of the king's guard, went out to execute the wise men of Babylon.",
+      "ref": "Dan 2:14"
+    },
+    {
+      "id": "q3",
+      "prompt": "What position did the king give Daniel after he explained the dream?",
+      "choices": [
+        "Ruler over the province of Babylon",
+        "Commander of the army",
+        "Keeper of the treasury",
+        "High priest of Babylon"
+      ],
+      "answer": 0,
+      "explanation": "He made him ruler over the entire province of Babylon and chief over all its wise men.",
+      "ref": "Dan 2:48"
+    }
+  ],
+  "status": "draft"
+}

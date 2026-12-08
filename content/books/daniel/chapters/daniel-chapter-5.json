@@ -1,0 +1,42 @@
+{
+  "id": "daniel-chapter-5",
+  "book": "daniel",
+  "chapter": 5,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "How many nobles were at Belshazzar's feast?",
+      "choices": ["A hundred", "Seventy", "Twelve", "A thousand"],
+      "answer": 3,
+      "explanation": "King Belshazzar held a great feast for a thousand of his nobles.",
+      "ref": "Dan 5:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "What did Belshazzar promise to whoever could read the writing?",
+      "choices": [
+        "Purple clothes, a gold chain and third place in the kingdom",
+        "His daughter in marriage",
+        "Freedom for the Jewish exiles",
+        "A city of his own"
+      ],
+      "answer": 0,
+      "explanation": "He would be clothed in purple, wear a gold chain and be made the third highest ruler in the kingdom.",
+      "ref": "Dan 5:7"
+    },
+    {
+      "id": "q3",
+      "prompt": "What did PERES mean, according to Daniel?",
+      "choices": [
+        "The king would live a long life",
+        "The kingdom was divided and given to the Medes and Persians",
+        "The temple would be rebuilt",
+        "The king must repent within a year"
+      ],
+      "answer": 1,
+      "explanation": "PERES means that your kingdom has been divided and given over to the Medes and Persians.",
+      "ref": "Dan 5:28"
+    }
+  ],
+  "status": "draft"
+}

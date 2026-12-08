@@ -1,0 +1,42 @@
+{
+  "id": "daniel-chapter-6",
+  "book": "daniel",
+  "chapter": 6,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "How many administrators did Darius set over the satraps?",
+      "choices": ["Twelve", "Seven", "Three, including Daniel", "Seventy"],
+      "answer": 2,
+      "explanation": "Darius set three administrators over the satraps, one of whom was Daniel.",
+      "ref": "Dan 6:2"
+    },
+    {
+      "id": "q2",
+      "prompt": "Why could the king's decree not be changed?",
+      "choices": [
+        "Daniel had signed it too",
+        "The priests forbade it",
+        "It was written in stone",
+        "It followed the law of the Medes and Persians, which cannot be repealed"
+      ],
+      "answer": 3,
+      "explanation": "The decree was signed in accordance with the law of the Medes and Persians, which cannot be repealed.",
+      "ref": "Dan 6:8"
+    },
+    {
+      "id": "q3",
+      "prompt": "What did the king do during the night Daniel spent with the lions?",
+      "choices": [
+        "He fasted and could not sleep",
+        "He held a feast",
+        "He prayed to his own gods",
+        "He went to the den with torches"
+      ],
+      "answer": 0,
+      "explanation": "He spent the night fasting; no entertainment was brought before him, and sleep fled from him.",
+      "ref": "Dan 6:18"
+    }
+  ],
+  "status": "draft"
+}

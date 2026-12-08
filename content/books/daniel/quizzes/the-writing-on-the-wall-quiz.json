@@ -1,0 +1,64 @@
+{
+  "id": "the-writing-on-the-wall-quiz",
+  "idea": "the-writing-on-the-wall",
+  "book": "daniel",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What did Belshazzar and his guests drink from at the feast?",
+      "choices": [
+        "Cups made from lion bones",
+        "Vessels taken from the temple in Jerusalem",
+        "The king's own silver goblets",
+        "Clay jars from Egypt"
+      ],
+      "answer": 1,
+      "explanation": "He ordered the gold and silver vessels taken from the temple in Jerusalem brought in so they could drink from them.",
+      "ref": "Dan 5:2-3",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "Who told the king about Daniel?",
+      "choices": [
+        "The queen",
+        "Darius the Mede",
+        "The chief of the guard",
+        "One of the magicians"
+      ],
+      "answer": 0,
+      "explanation": "The queen entered the banquet hall and told the king about a man with an extraordinary spirit, Daniel.",
+      "ref": "Dan 5:10-12",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "What did TEKEL mean?",
+      "choices": [
+        "Your kingdom will last forever",
+        "Your days are numbered",
+        "Your kingdom has been divided",
+        "You have been weighed on the scales and found deficient"
+      ],
+      "answer": 3,
+      "explanation": "TEKEL means that you have been weighed on the scales and found deficient.",
+      "ref": "Dan 5:27",
+      "page": 2
+    },
+    {
+      "id": "q4",
+      "prompt": "What happened to Belshazzar that very night?",
+      "choices": [
+        "He fled the city",
+        "He repented and was spared",
+        "He was slain",
+        "He made Daniel king"
+      ],
+      "answer": 2,
+      "explanation": "That very night Belshazzar king of the Chaldeans was slain.",
+      "ref": "Dan 5:30",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

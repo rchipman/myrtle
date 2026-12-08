@@ -1,0 +1,42 @@
+{
+  "id": "daniel-chapter-4",
+  "book": "daniel",
+  "chapter": 4,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Who came down from heaven in the king's dream?",
+      "choices": [
+        "A watcher, a holy one",
+        "A great eagle",
+        "A fiery chariot",
+        "A prophet from Judah"
+      ],
+      "answer": 0,
+      "explanation": "He saw a watcher, a holy one, coming down from heaven.",
+      "ref": "Dan 4:13"
+    },
+    {
+      "id": "q2",
+      "prompt": "What was left of the tree after it was cut down?",
+      "choices": [
+        "Nothing at all",
+        "Its tallest branch",
+        "A stump with its roots, bound with iron and bronze",
+        "Its fruit and leaves"
+      ],
+      "answer": 2,
+      "explanation": "The stump was left with its roots in the ground, with a band of iron and bronze around it.",
+      "ref": "Dan 4:15"
+    },
+    {
+      "id": "q3",
+      "prompt": "How long after the dream did the king boast on his palace roof?",
+      "choices": ["Seven days", "Twelve months", "Seven years", "Three weeks"],
+      "answer": 1,
+      "explanation": "Twelve months later he was walking on the roof of the royal palace of Babylon.",
+      "ref": "Dan 4:29"
+    }
+  ],
+  "status": "draft"
+}

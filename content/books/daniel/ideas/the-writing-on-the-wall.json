@@ -1,0 +1,84 @@
+{
+  "id": "the-writing-on-the-wall",
+  "book": "daniel",
+  "arc": "court-tales",
+  "order": 5,
+  "title": "The writing on the wall",
+  "body": [
+    "King Belshazzar throws a great feast for a thousand nobles. Drunk on wine, he sends for the gold and silver vessels taken from the temple in Jerusalem, and his guests drink from them while praising gods of gold, silver, bronze, iron, wood and stone. At that moment the fingers of a human hand appear and write on the plaster wall of the palace.",
+    "The king turns pale and his knees knock together, and none of his wise men can read the words. The queen remembers Daniel, who is brought in. Daniel reminds Belshazzar how God humbled Nebuchadnezzar, and says he has not humbled his own heart. Then he reads: MENE, MENE, TEKEL, PARSIN. God has numbered your days, he says, and you have been **weighed on the scales** and found deficient.",
+    "Belshazzar keeps his promise and has Daniel dressed in purple, with a gold chain around his neck. But that very night Belshazzar is killed, and Darius the Mede receives the kingdom. The empire that carried off Jerusalem's treasures falls in a single night."
+  ],
+  "heads": ["Weighed on the scales", "That very night"],
+  "verses": ["Dan 5:1-5", "Dan 5:22-28", "Dan 5:29-31"],
+  "deeper": [
+    "The three words are names of weights or coins: a mina, a shekel, and half-pieces. Daniel reads each one as a verb instead: numbered, weighed, divided. The saying \"the writing on the wall\" passed into English from this story.",
+    "Outside the Bible, Belshazzar was the son of Nabonidus, Babylon's last king, and ruled for him but never held the title of king. Babylon fell to the Persian king Cyrus in about 539 BC. A Darius the Mede is not known from any other ancient record."
+  ],
+  "quotes": [
+    {
+      "ref": "Dan 5:5",
+      "translation": "BSB",
+      "text": "At that moment the fingers of a human hand appeared and wrote on the plaster of the wall, near the lampstand in the royal palace. As the king watched the hand that was writing,"
+    },
+    {
+      "ref": "Dan 5:27",
+      "translation": "BSB",
+      "text": "TEKEL means that you have been weighed on the scales and found deficient."
+    },
+    {
+      "ref": "Dan 5:30-31",
+      "translation": "BSB",
+      "text": "That very night Belshazzar king of the Chaldeans was slain, and Darius the Mede received the kingdom at the age of sixty-two."
+    }
+  ],
+  "whereToRead": ["Dan 5:1-31"],
+  "claims": [
+    {
+      "text": "Belshazzar drank from the gold and silver vessels taken from the temple in Jerusalem while praising idols.",
+      "certainty": "scripture",
+      "refs": ["Dan 5:1-4"]
+    },
+    {
+      "text": "The fingers of a human hand wrote on the palace wall, and none of the king's wise men could read it.",
+      "certainty": "scripture",
+      "refs": ["Dan 5:5-8"]
+    },
+    {
+      "text": "Daniel read MENE, MENE, TEKEL, PARSIN and said the king had been weighed on the scales and found deficient.",
+      "certainty": "scripture",
+      "refs": ["Dan 5:25-28"]
+    },
+    {
+      "text": "That very night Belshazzar was slain and Darius the Mede received the kingdom.",
+      "certainty": "scripture",
+      "refs": ["Dan 5:30-31"]
+    },
+    {
+      "text": "Belshazzar was the son and deputy of Nabonidus and never became king himself; Cyrus took Babylon in about 539 BC.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-belshazzars-feast"]
+    },
+    {
+      "text": "Mene, tekel and parsin name units of weight or money: a mina, a shekel and half-pieces.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-belshazzars-feast"]
+    },
+    {
+      "text": "Darius the Mede is not known from history outside the book.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-book-of-daniel"]
+    }
+  ],
+  "tags": {
+    "passages": ["Dan 5:1-31"],
+    "people": [],
+    "places": ["babel", "jerusalem-temple"],
+    "themes": ["sin", "providence"]
+  },
+  "card": {
+    "summary": "At a drunken feast with vessels from God's temple, a hand writes on the wall. Daniel reads it: the king has been weighed and found wanting.",
+    "quote": 1
+  },
+  "status": "draft"
+}

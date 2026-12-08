@@ -1,0 +1,59 @@
+{
+  "id": "even-if-he-does-not-quiz",
+  "idea": "even-if-he-does-not",
+  "book": "daniel",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Where did Nebuchadnezzar set up his golden statue?",
+      "choices": [
+        "In the temple in Jerusalem",
+        "On the plain of Dura",
+        "On the palace roof",
+        "Beside the Tigris River"
+      ],
+      "answer": 1,
+      "explanation": "He set it up on the plain of Dura in the province of Babylon.",
+      "ref": "Dan 3:1",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What did the three friends say they would do even if God did not rescue them?",
+      "choices": [
+        "Leave Babylon at once",
+        "Bow once and then repent",
+        "Still refuse to serve the king's gods or worship the statue",
+        "Ask Daniel to plead for them"
+      ],
+      "answer": 2,
+      "explanation": "Even if He does not, they said, we will not serve your gods or worship the golden statue.",
+      "ref": "Dan 3:18",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "How many men did the king see walking in the fire?",
+      "choices": ["Four", "Three", "Two", "Seven"],
+      "answer": 0,
+      "explanation": "The king said he saw four men, unbound and unharmed, walking around in the fire.",
+      "ref": "Dan 3:25",
+      "page": 3
+    },
+    {
+      "id": "q4",
+      "prompt": "How much hotter did the king have the furnace heated?",
+      "choices": [
+        "Twice as hot",
+        "Three times hotter",
+        "Ten times hotter",
+        "Seven times hotter"
+      ],
+      "answer": 3,
+      "explanation": "He gave orders to heat the furnace seven times hotter than usual.",
+      "ref": "Dan 3:19",
+      "page": 2
+    }
+  ],
+  "status": "draft"
+}

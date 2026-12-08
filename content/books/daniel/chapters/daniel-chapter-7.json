@@ -1,0 +1,47 @@
+{
+  "id": "daniel-chapter-7",
+  "book": "daniel",
+  "chapter": 7,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What did the four winds of heaven stir up in Daniel's vision?",
+      "choices": [
+        "A great desert",
+        "The great sea",
+        "A forest fire",
+        "A mountain of clay"
+      ],
+      "answer": 1,
+      "explanation": "The four winds of heaven were churning up the great sea, and four great beasts came up out of it.",
+      "ref": "Dan 7:2-3"
+    },
+    {
+      "id": "q2",
+      "prompt": "What did the first beast look like?",
+      "choices": [
+        "A bear with three ribs in its mouth",
+        "A leopard with four heads",
+        "A lion with the wings of an eagle",
+        "A ram with two horns"
+      ],
+      "answer": 2,
+      "explanation": "The first beast was like a lion, and it had the wings of an eagle.",
+      "ref": "Dan 7:4"
+    },
+    {
+      "id": "q3",
+      "prompt": "To whom is the kingdom finally given?",
+      "choices": [
+        "The saints of the Most High",
+        "The fourth beast",
+        "The little horn",
+        "The kings of Persia"
+      ],
+      "answer": 0,
+      "explanation": "The kingdom will be given to the people, the saints of the Most High.",
+      "ref": "Dan 7:27"
+    }
+  ],
+  "status": "draft"
+}

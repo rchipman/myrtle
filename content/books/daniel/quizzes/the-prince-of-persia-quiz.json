@@ -1,0 +1,54 @@
+{
+  "id": "the-prince-of-persia-quiz",
+  "idea": "the-prince-of-persia",
+  "book": "daniel",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "How long did Daniel mourn before this vision?",
+      "choices": ["Seven days", "Forty days", "Three full weeks", "One year"],
+      "answer": 2,
+      "explanation": "In those days I, Daniel, was mourning for three full weeks.",
+      "ref": "Dan 10:2",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "Beside which river did Daniel see the man dressed in linen?",
+      "choices": ["The Tigris", "The Jordan", "The Nile", "The Euphrates"],
+      "answer": 0,
+      "explanation": "He was standing on the bank of the great river, the Tigris.",
+      "ref": "Dan 10:4",
+      "page": 1
+    },
+    {
+      "id": "q3",
+      "prompt": "Who opposed the messenger for twenty-one days?",
+      "choices": [
+        "Gabriel",
+        "The king of Babylon",
+        "The prince of Greece",
+        "The prince of the kingdom of Persia"
+      ],
+      "answer": 3,
+      "explanation": "The prince of the kingdom of Persia opposed me for twenty-one days.",
+      "ref": "Dan 10:13",
+      "page": 2
+    },
+    {
+      "id": "q4",
+      "prompt": "Who came to help the messenger?",
+      "choices": [
+        "Gabriel",
+        "Michael, one of the chief princes",
+        "Darius the Mede",
+        "The watcher"
+      ],
+      "answer": 1,
+      "explanation": "Michael, one of the chief princes, came to help me.",
+      "ref": "Dan 10:13",
+      "page": 2
+    }
+  ],
+  "status": "draft"
+}
