@@ -1,4 +1,6 @@
 import Image from "next/image";
+import { bookArt } from "@/lib/book-art";
+import type { BookArtSlotKey } from "@/lib/content/schema";
 import { getScene, sceneSrc } from "@/lib/scenes";
 
 /**
@@ -14,8 +16,64 @@ export const DOOR_SCENES: Record<string, string> = {
   "/beyond": "scene-paul-voyage",
 };
 
-export function ScenePreview({ scene }: { scene: string }) {
+/**
+ * Each door's openly licensed twin, from the opened books' pictures: what
+ * shows instead of the painted scene when the reader has AI art hidden
+ * (Rob, 2026-12-07), so the doors never stand blank.
+ */
+const DOOR_PLAIN: Record<string, [string, BookArtSlotKey]> = {
+  "/read": ["genesis", "date"], // Ezra the scribe at his book cupboard
+  "/atlas": ["zechariah", "setting"], // Lear, Jerusalem from the Mount of Olives
+  "/paths": ["numbers", "setting"], // the Zin Valley, the wilderness road
+  "/beyond": ["romans", "audience"], // Bellotto, Ruins of the Forum, Rome
+};
+
+export function doorPlain(href: string) {
+  const at = DOOR_PLAIN[href];
+  return at ? bookArt(...at)?.image : undefined;
+}
+
+export function ScenePreview({
+  scene,
+  href,
+}: {
+  scene: string;
+  href?: string;
+}) {
   const s = getScene(scene);
+  const plain = href ? doorPlain(href) : undefined;
+  return (
+    <>
+      <div data-ai-art-main={plain ? "" : undefined}>
+        <SceneFrame scene={s} />
+      </div>
+      {plain && (
+        <div data-ai-art-alt>
+          <div
+            aria-hidden
+            className="relative h-32 overflow-hidden rounded-sm border border-rule bg-surface-sunken"
+          >
+            <Image
+              src={plain.src}
+              alt=""
+              fill
+              sizes="(min-width: 64rem) 16rem, (min-width: 40rem) 50vw, 100vw"
+              style={{
+                objectPosition: `${(plain.focus?.[0] ?? 0.5) * 100}% ${(plain.focus?.[1] ?? 0.5) * 100}%`,
+              }}
+              className="object-cover"
+            />
+          </div>
+          <span className="mt-(--space-1) block type-ui-caption text-ink-muted">
+            {plain.title}
+          </span>
+        </div>
+      )}
+    </>
+  );
+}
+
+function SceneFrame({ scene: s }: { scene: ReturnType<typeof getScene> }) {
   return (
     <div
       aria-hidden

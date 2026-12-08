@@ -2,7 +2,12 @@ import Link from "next/link";
 import { NAV } from "@/lib/story";
 import { CARD_LINK } from "@/lib/ui";
 import { cn } from "@/lib/cn";
-import { DOOR_SCENES, ScenePreview, sceneNote } from "./door-previews";
+import {
+  DOOR_SCENES,
+  ScenePreview,
+  doorPlain,
+  sceneNote,
+} from "./door-previews";
 
 /** The four doors, each with a preview of what is behind it. */
 export function DoorCards() {
@@ -17,9 +22,12 @@ export function DoorCards() {
               href={n.href}
               className={cn(CARD_LINK, "group flex h-full flex-col")}
             >
-              {scene && <ScenePreview scene={scene} />}
+              {scene && <ScenePreview scene={scene} href={n.href} />}
               {note && (
-                <span className="mt-(--space-1) type-ui-caption text-ink-muted">
+                <span
+                  data-ai-art-main={doorPlain(n.href) ? "" : undefined}
+                  className="mt-(--space-1) type-ui-caption text-ink-muted"
+                >
                   {note}
                 </span>
               )}
