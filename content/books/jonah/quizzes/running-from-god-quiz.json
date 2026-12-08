@@ -1,0 +1,55 @@
+{
+  "id": "running-from-god-quiz",
+  "idea": "running-from-god",
+  "book": "jonah",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Where did Jonah board a ship to get away?",
+      "choices": ["Tyre", "Joppa", "Nineveh", "Gath-hepher"],
+      "answer": 1,
+      "explanation": "He went down to Joppa and found a ship bound for Tarshish.",
+      "ref": "Jonah 1:3"
+    },
+    {
+      "id": "q2",
+      "prompt": "What was Jonah doing while the storm raged?",
+      "choices": [
+        "Praying on deck",
+        "Rowing with the crew",
+        "Throwing cargo overboard",
+        "Sleeping in the lowest part of the ship"
+      ],
+      "answer": 3,
+      "explanation": "Jonah had gone down to the lowest part of the vessel, where he lay down and fell into a deep sleep.",
+      "ref": "Jonah 1:5"
+    },
+    {
+      "id": "q3",
+      "prompt": "How did Jonah describe the God he worshiped?",
+      "choices": [
+        "The LORD, the God of the heavens, who made the sea and the dry land",
+        "The God of the storm",
+        "The God of Nineveh",
+        "The God of his fathers in Tarshish"
+      ],
+      "answer": 0,
+      "explanation": "I worship the LORD, the God of the heavens, who made the sea and the dry land.",
+      "ref": "Jonah 1:9"
+    },
+    {
+      "id": "q4",
+      "prompt": "What did the sailors do once the sea grew calm?",
+      "choices": [
+        "Sailed on to Tarshish and forgot the matter",
+        "Went looking for Jonah",
+        "Feared the LORD, offered a sacrifice and made vows",
+        "Thanked their own gods"
+      ],
+      "answer": 2,
+      "explanation": "The men feared the LORD greatly, and they offered a sacrifice to the LORD and made vows to Him.",
+      "ref": "Jonah 1:16"
+    }
+  ],
+  "status": "draft"
+}

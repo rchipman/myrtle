@@ -1,0 +1,42 @@
+{
+  "id": "jonah-chapter-2",
+  "book": "jonah",
+  "chapter": 2,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "From where did Jonah pray to the LORD?",
+      "choices": [
+        "From the ship's hold",
+        "From the shore",
+        "From the gates of Nineveh",
+        "From inside the fish"
+      ],
+      "answer": 3,
+      "explanation": "From inside the fish, Jonah prayed to the LORD his God.",
+      "ref": "Jonah 2:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "What does Jonah say wrapped around his head?",
+      "choices": ["Seaweed", "A net", "A sailor's rope", "His cloak"],
+      "answer": 0,
+      "explanation": "The watery depths closed around me; the seaweed wrapped around my head.",
+      "ref": "Jonah 2:5"
+    },
+    {
+      "id": "q3",
+      "prompt": "What happened when the LORD commanded the fish?",
+      "choices": [
+        "It carried Jonah to Nineveh",
+        "It vomited Jonah onto dry land",
+        "It dived to the roots of the mountains",
+        "It swam back to the ship"
+      ],
+      "answer": 1,
+      "explanation": "The LORD commanded the fish, and it vomited Jonah onto dry land.",
+      "ref": "Jonah 2:10"
+    }
+  ],
+  "status": "draft"
+}

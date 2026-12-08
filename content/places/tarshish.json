@@ -1,0 +1,38 @@
+{
+  "kind": "place",
+  "id": "tarshish",
+  "name": "Tarshish",
+  "aliases": ["Tharshish"],
+  "say": {
+    "respell": "TAR-shish"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "תַּרְשִׁישׁ",
+    "translit": "Tarshish"
+  },
+  "placeholder": "place-israel",
+  "summary": "A far-off trading land across the sea, the opposite direction from Nineveh. Where it was is not known for certain.",
+  "claims": [
+    {
+      "text": "Jonah sailed for Tarshish to flee from the presence of the LORD.",
+      "certainty": "scripture",
+      "refs": ["Jonah 1:3"]
+    },
+    {
+      "text": "Tarshish traded silver, iron, tin and lead, and the ships of Tarshish brought Solomon gold and ivory.",
+      "certainty": "scripture",
+      "refs": ["Ezek 27:12", "1Kgs 10:22"]
+    },
+    {
+      "text": "Where Tarshish was is debated, and several places across the Mediterranean have been proposed.",
+      "certainty": "tradition",
+      "sources": ["wikipedia-tarshish"]
+    }
+  ],
+  "tags": {
+    "passages": ["Jonah 1:3", "Jonah 4:2", "Ezek 27:12", "1Kgs 10:22"],
+    "people": ["jonah"]
+  },
+  "status": "draft"
+}

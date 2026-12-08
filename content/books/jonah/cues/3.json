@@ -1,0 +1,89 @@
+{
+  "cues": [
+    {
+      "at": "1-3",
+      "to": "name:nineveh"
+    },
+    {
+      "at": "4-5",
+      "to": "idea:three-days-in-the-fish"
+    },
+    {
+      "at": "6-9",
+      "to": "thing",
+      "title": "Sackcloth and ashes",
+      "text": "Sackcloth was rough cloth worn to show grief. Jacob put it on when he thought his son Joseph was dead (Genesis 37:34). Sitting in ashes went with it."
+    },
+    {
+      "at": "10",
+      "to": "god"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-3",
+      "title": "The word comes a second time",
+      "cast": ["jonah"],
+      "notes": [
+        {
+          "at": "2",
+          "text": "God’s command is almost word for word what it was in chapter 1. Nothing is said about the ship or the fish."
+        },
+        {
+          "at": "3",
+          "text": "At its largest, about 700 BC, Nineveh had a wall about 12 km (7.5 miles) around and more than 100,000 people. Some think the “three-day journey” takes in the towns around it."
+        }
+      ]
+    },
+    {
+      "at": "4-5",
+      "title": "“Forty more days”",
+      "place": "nineveh",
+      "cast": ["jonah"],
+      "notes": [
+        {
+          "at": "4",
+          "text": "The sermon is one sentence. It does not name God, list the city’s wrongs or offer any way out."
+        },
+        {
+          "at": "5",
+          "text": "The people act before their king does. The fast starts in the streets and only then reaches the palace."
+        }
+      ]
+    },
+    {
+      "at": "6-9",
+      "title": "The king in ashes",
+      "place": "nineveh",
+      "notes": [
+        {
+          "at": "6",
+          "text": "The king is never named, and he is called “king of Nineveh,” not king of Assyria. He steps down from throne to ashes in one verse."
+        },
+        {
+          "at": "8",
+          "text": "Even the cows and sheep fast and wear sackcloth. The king also asks for more than a show: each person must turn from violence."
+        },
+        {
+          "at": "9",
+          "text": "“Who knows? God may turn and relent” is nearly the same hope the prophet Joel holds out to Israel in Joel 2:14."
+        }
+      ]
+    },
+    {
+      "at": "10",
+      "title": "God relents",
+      "place": "nineveh",
+      "notes": [
+        {
+          "at": "10",
+          "text": "On public fast days, the Mishnah says, an elder would remind the people of this verse: God saw what the Ninevites did, not their sackcloth and fasting."
+        },
+        {
+          "at": "10",
+          "text": "Jeremiah 18:7-8 states the rule behind this verse. If a nation that has been warned turns from its evil, God will relent of the disaster."
+        }
+      ]
+    }
+  ]
+}

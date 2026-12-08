@@ -1,0 +1,42 @@
+{
+  "id": "jonah-chapter-3",
+  "book": "jonah",
+  "chapter": 3,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "How large does the chapter say Nineveh was?",
+      "choices": [
+        "A walk of one hour",
+        "A city of seven hills",
+        "A city requiring a three-day journey",
+        "A city of twelve gates"
+      ],
+      "answer": 2,
+      "explanation": "Nineveh was an exceedingly great city, requiring a three-day journey.",
+      "ref": "Jonah 3:3"
+    },
+    {
+      "id": "q2",
+      "prompt": "How many days did Jonah say Nineveh had left?",
+      "choices": ["Forty", "Three", "Seven", "Seventy"],
+      "answer": 0,
+      "explanation": "Forty more days and Nineveh will be overturned!",
+      "ref": "Jonah 3:4"
+    },
+    {
+      "id": "q3",
+      "prompt": "Who had to fast and wear sackcloth under the king's decree?",
+      "choices": [
+        "Only the king and his nobles",
+        "Only the priests",
+        "Only the men of the city",
+        "Every person and animal"
+      ],
+      "answer": 3,
+      "explanation": "Let no man or beast, herd or flock, taste anything at all. Let both man and beast be covered with sackcloth.",
+      "ref": "Jonah 3:7-8"
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,85 @@
+{
+  "cues": [
+    {
+      "at": "1-2",
+      "to": "thing",
+      "title": "Sheol",
+      "text": "Sheol is the Hebrew Bible’s name for the world of the dead, a dark and silent place pictured far beneath the earth. Jonah says his cry reached God even from there."
+    },
+    {
+      "at": "3-6",
+      "to": "thing",
+      "title": "Your holy temple",
+      "text": "Jonah means the temple in Jerusalem. When Solomon dedicated it, he asked God to hear anyone in trouble who prayed toward that house (1 Kings 8:38-39)."
+    },
+    {
+      "at": "7-9",
+      "to": "word:sacrifice"
+    },
+    {
+      "at": "10",
+      "to": "idea:three-days-in-the-fish"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-2",
+      "title": "A prayer from inside the fish",
+      "place": "great-sea",
+      "cast": ["jonah"],
+      "notes": [
+        {
+          "at": "1",
+          "text": "A later Jewish retelling, Pirke de-Rabbi Eliezer, imagines the inside of the fish. Its eyes were like windows, and a pearl hung there that shone like the sun at noon."
+        },
+        {
+          "at": "2",
+          "text": "The prayer is a song of thanks, as if the rescue were over. Its first line is almost the same as Psalm 120:1."
+        }
+      ]
+    },
+    {
+      "at": "3-6",
+      "title": "Down to the roots of the mountains",
+      "place": "great-sea",
+      "cast": ["jonah"],
+      "notes": [
+        {
+          "at": "3",
+          "text": "The sailors threw Jonah overboard, but he says to God, “You cast me into the deep.” The line about breakers and waves also appears in Psalm 42:7."
+        },
+        {
+          "at": "6",
+          "text": "This is the bottom of Jonah’s long way down, and the turn of the prayer. In the same verse he says, “But You raised my life from the pit.”"
+        }
+      ]
+    },
+    {
+      "at": "7-9",
+      "title": "Thanks and a vow",
+      "place": "great-sea",
+      "cast": ["jonah"],
+      "notes": [
+        {
+          "at": "8",
+          "text": "Jonah speaks against people who cling to idols. Yet the idol-worshiping sailors of chapter 1 ended up making vows to the LORD, just as he does here."
+        },
+        {
+          "at": "9",
+          "text": "“Salvation is from the LORD” echoes Psalm 3:8. The prayer has no word of sorrow for running away, as readers have often noticed."
+        }
+      ]
+    },
+    {
+      "at": "10",
+      "title": "Back on dry land",
+      "cast": ["jonah"],
+      "notes": [
+        {
+          "at": "10",
+          "text": "The book does not say where Jonah came ashore. The Jewish historian Josephus, writing in the first century, placed it on the Black Sea."
+        }
+      ]
+    }
+  ]
+}

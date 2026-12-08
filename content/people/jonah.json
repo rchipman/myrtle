@@ -1,0 +1,37 @@
+{
+  "kind": "person",
+  "id": "jonah",
+  "name": "Jonah",
+  "say": {
+    "respell": "JOH-nuh"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "יוֹנָה",
+    "translit": "Yonah",
+    "meaning": "dove"
+  },
+  "placeholder": "man",
+  "summary": "A prophet from Gath-hepher in Galilee who ran from God's call to Nineveh, spent three days in a great fish, and sulked when the city was spared.",
+  "claims": [
+    {
+      "text": "Jonah son of Amittai was a prophet from Gath-hepher in the days of King Jeroboam of Israel.",
+      "certainty": "scripture",
+      "refs": ["2Kgs 14:25"]
+    },
+    {
+      "text": "Told to preach against Nineveh, Jonah fled toward Tarshish instead.",
+      "certainty": "scripture",
+      "refs": ["Jonah 1:1-3"]
+    },
+    {
+      "text": "Jesus called his coming death and rising the sign of Jonah, and said the men of Nineveh repented at Jonah's preaching.",
+      "certainty": "scripture",
+      "refs": ["Matt 12:39-41", "Luke 11:30"]
+    }
+  ],
+  "tags": {
+    "people": ["jesus"]
+  },
+  "status": "draft"
+}

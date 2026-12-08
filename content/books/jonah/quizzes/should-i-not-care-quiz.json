@@ -1,0 +1,55 @@
+{
+  "id": "should-i-not-care-quiz",
+  "idea": "should-i-not-care",
+  "book": "jonah",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Why does Jonah say he fled toward Tarshish in the first place?",
+      "choices": [
+        "He was afraid of the sea",
+        "He feared the king of Nineveh",
+        "He knew God is gracious and would relent",
+        "He did not believe the message"
+      ],
+      "answer": 2,
+      "explanation": "I knew that You are a gracious and compassionate God, slow to anger, abounding in loving devotion.",
+      "ref": "Jonah 4:2"
+    },
+    {
+      "id": "q2",
+      "prompt": "What did God appoint to shade Jonah's head?",
+      "choices": ["A cloud", "A plant", "A tent", "A great rock"],
+      "answer": 1,
+      "explanation": "The LORD God appointed a vine, and it grew up to provide shade over Jonah's head.",
+      "ref": "Jonah 4:6"
+    },
+    {
+      "id": "q3",
+      "prompt": "What happened to the plant?",
+      "choices": [
+        "A worm attacked it and it withered",
+        "Jonah cut it down",
+        "A flood washed it away",
+        "The people of Nineveh burned it"
+      ],
+      "answer": 0,
+      "explanation": "God appointed a worm that attacked the plant so that it withered.",
+      "ref": "Jonah 4:7"
+    },
+    {
+      "id": "q4",
+      "prompt": "How does the book of Jonah end?",
+      "choices": [
+        "With Jonah going home to Israel",
+        "With Nineveh destroyed",
+        "With Jonah's song of praise",
+        "With God's question about caring for Nineveh"
+      ],
+      "answer": 3,
+      "explanation": "So should I not care about the great city of Nineveh, which has more than 120,000 people?",
+      "ref": "Jonah 4:11"
+    }
+  ],
+  "status": "draft"
+}

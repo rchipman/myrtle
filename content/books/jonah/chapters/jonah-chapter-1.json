@@ -1,0 +1,42 @@
+{
+  "id": "jonah-chapter-1",
+  "book": "jonah",
+  "chapter": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Where did the LORD tell Jonah to go?",
+      "choices": ["Tarshish", "Nineveh", "Joppa", "Jerusalem"],
+      "answer": 1,
+      "explanation": "Go to the great city of Nineveh and preach against it.",
+      "ref": "Jonah 1:2"
+    },
+    {
+      "id": "q2",
+      "prompt": "How did the sailors find out who was to blame for the storm?",
+      "choices": [
+        "Jonah confessed as soon as it began",
+        "The captain had a dream",
+        "They cast lots, and the lot fell on Jonah",
+        "They questioned every passenger"
+      ],
+      "answer": 2,
+      "explanation": "So they cast lots, and the lot fell on Jonah.",
+      "ref": "Jonah 1:7"
+    },
+    {
+      "id": "q3",
+      "prompt": "What did the sailors try before throwing Jonah into the sea?",
+      "choices": [
+        "They rowed hard to get back to dry land",
+        "They tied him to the mast",
+        "They offered him to their gods",
+        "They turned back toward Joppa under sail"
+      ],
+      "answer": 0,
+      "explanation": "The men rowed hard to get back to dry land, but they could not.",
+      "ref": "Jonah 1:13"
+    }
+  ],
+  "status": "draft"
+}

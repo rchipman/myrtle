@@ -1,0 +1,106 @@
+{
+  "cues": [
+    {
+      "at": "1-3",
+      "to": "name:tarshish"
+    },
+    {
+      "at": "4-6",
+      "to": "god"
+    },
+    {
+      "at": "7-10",
+      "to": "thing",
+      "title": "Casting lots",
+      "text": "Casting lots was a way to let God, or the gods, settle a question no one could answer. Proverbs 16:33 says of the lot that “its every decision is from the LORD.”"
+    },
+    {
+      "at": "16",
+      "to": "word:sacrifice"
+    },
+    {
+      "at": "17",
+      "to": "idea:three-days-in-the-fish"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-3",
+      "title": "Jonah runs the other way",
+      "notes": [
+        {
+          "at": "1",
+          "text": "Jonah son of Amittai appears once more in the Bible. In 2 Kings 14:25 he is a prophet from Gath-hepher in the days of King Jeroboam of Israel."
+        },
+        {
+          "at": "2",
+          "text": "Nineveh stood on the east bank of the Tigris River, across from today’s city of Mosul in northern Iraq. It was a great city of Assyria."
+        },
+        {
+          "at": "3",
+          "text": "Joppa is today’s Jaffa, now part of Tel Aviv. No one is sure where Tarshish was. Spain, Sardinia and Tarsus in Turkey have all been suggested. The Bible puts it far across the sea to the west, and Nineveh lay inland to the east."
+        }
+      ]
+    },
+    {
+      "at": "4-6",
+      "title": "A storm at sea",
+      "place": "great-sea",
+      "cast": ["jonah"],
+      "notes": [
+        {
+          "at": "5",
+          "text": "Jonah keeps going down. He went down to Joppa, down into the ship, and now lies in its lowest part. In chapter 2 he will sink lower still."
+        },
+        {
+          "at": "6",
+          "text": "The captain’s “Get up and call” repeats the words God used in verse 2. A foreign sailor has to tell the prophet to pray."
+        }
+      ]
+    },
+    {
+      "at": "7-10",
+      "title": "The lot falls on Jonah",
+      "place": "great-sea",
+      "cast": ["jonah"],
+      "notes": [
+        {
+          "at": "9",
+          "text": "Jonah says his God “made the sea and the dry land.” He is saying it on a ship, in a storm, while trying to get away from that God by sea."
+        }
+      ]
+    },
+    {
+      "at": "11-16",
+      "title": "Thrown into the sea",
+      "place": "great-sea",
+      "cast": ["jonah"],
+      "notes": [
+        {
+          "at": "13",
+          "text": "The sailors do not take the easy way out. They row hard to save the man who brought the storm on them."
+        },
+        {
+          "at": "14",
+          "text": "Earlier each sailor cried to his own god. Now they pray to the LORD by name, before the prophet in this story has prayed at all."
+        },
+        {
+          "at": "16",
+          "text": "Follow the sailors’ fear. They were afraid of the storm, then “even more afraid,” and at the end they “feared the LORD greatly.”"
+        }
+      ]
+    },
+    {
+      "at": "17",
+      "title": "A great fish",
+      "place": "great-sea",
+      "cast": ["jonah"],
+      "notes": [
+        {
+          "at": "17",
+          "text": "The Hebrew says “great fish,” not whale. In English the whale comes from William Tyndale, who in 1534 used that word where Jesus speaks of Jonah in Matthew 12:40."
+        }
+      ]
+    }
+  ]
+}

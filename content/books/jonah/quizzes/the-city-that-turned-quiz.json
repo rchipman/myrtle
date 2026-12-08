@@ -1,0 +1,60 @@
+{
+  "id": "the-city-that-turned-quiz",
+  "idea": "the-city-that-turned",
+  "book": "jonah",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What was Jonah's message to Nineveh?",
+      "choices": [
+        "Forty more days and Nineveh will be overturned",
+        "The LORD will bless this city",
+        "Send tribute to Israel",
+        "Leave the city at once"
+      ],
+      "answer": 0,
+      "explanation": "Forty more days and Nineveh will be overturned!",
+      "ref": "Jonah 3:4"
+    },
+    {
+      "id": "q2",
+      "prompt": "How did the people of Nineveh respond?",
+      "choices": [
+        "They drove Jonah out",
+        "They laughed at him",
+        "They believed God, fasted and put on sackcloth",
+        "They armed the city walls"
+      ],
+      "answer": 2,
+      "explanation": "The Ninevites believed God. They proclaimed a fast and dressed in sackcloth, from the greatest of them to the least.",
+      "ref": "Jonah 3:5"
+    },
+    {
+      "id": "q3",
+      "prompt": "What did the king of Nineveh do when he heard?",
+      "choices": [
+        "He had Jonah arrested",
+        "He took off his robe, put on sackcloth and sat in ashes",
+        "He fled the city",
+        "He sent gifts to Jerusalem"
+      ],
+      "answer": 1,
+      "explanation": "He got up from his throne, took off his royal robe, covered himself with sackcloth, and sat in ashes.",
+      "ref": "Jonah 3:6"
+    },
+    {
+      "id": "q4",
+      "prompt": "What did God do when he saw that Nineveh had turned from its evil ways?",
+      "choices": [
+        "He sent a second prophet",
+        "He sent the storm again",
+        "He gave them forty more days",
+        "He relented from the disaster he had threatened"
+      ],
+      "answer": 3,
+      "explanation": "He relented from the disaster He had threatened to bring upon them.",
+      "ref": "Jonah 3:10"
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,60 @@
+{
+  "id": "a-prayer-from-the-deep-quiz",
+  "idea": "a-prayer-from-the-deep",
+  "book": "jonah",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Where was Jonah when he prayed this prayer?",
+      "choices": [
+        "On the deck of the ship",
+        "Inside the fish",
+        "On the road to Nineveh",
+        "In the temple"
+      ],
+      "answer": 1,
+      "explanation": "From inside the fish, Jonah prayed to the LORD his God.",
+      "ref": "Jonah 2:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "What does Jonah say the LORD did for him?",
+      "choices": [
+        "Raised his life from the pit",
+        "Calmed the storm for the sailors",
+        "Sent him a new ship",
+        "Showed him the way to Tarshish"
+      ],
+      "answer": 0,
+      "explanation": "But You raised my life from the pit, O LORD my God!",
+      "ref": "Jonah 2:6"
+    },
+    {
+      "id": "q3",
+      "prompt": "Which line ends Jonah's prayer?",
+      "choices": [
+        "The LORD is my shepherd",
+        "Forty more days",
+        "Have mercy on Nineveh",
+        "Salvation is from the LORD"
+      ],
+      "answer": 3,
+      "explanation": "I will fulfill what I have vowed. Salvation is from the LORD!",
+      "ref": "Jonah 2:9"
+    },
+    {
+      "id": "q4",
+      "prompt": "How did Jonah get back to dry land?",
+      "choices": [
+        "He swam to shore",
+        "The sailors pulled him out",
+        "The LORD commanded the fish, and it vomited him out",
+        "A wave carried him to Joppa"
+      ],
+      "answer": 2,
+      "explanation": "The LORD commanded the fish, and it vomited Jonah onto dry land.",
+      "ref": "Jonah 2:10"
+    }
+  ],
+  "status": "draft"
+}

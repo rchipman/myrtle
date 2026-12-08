@@ -10,6 +10,12 @@
       "certainty": "consensus",
       "sources": ["wikipedia-book-of-jonah"]
     },
+    "setting": {
+      "text": "The story is set in the days of the prophet Jonah son of Amittai, whom 2 Kings places in the reign of Jeroboam II of Israel, in about the 8th century BC. It moves from Israel to the port of Joppa, out to sea, and then to Nineveh, a great Assyrian city on the Tigris River in what is now northern Iraq.",
+      "certainty": "consensus",
+      "refs": ["2Kgs 14:25", "Jonah 1:1-3", "Jonah 3:3"],
+      "sources": ["wikipedia-book-of-jonah", "wikipedia-nineveh"]
+    },
     "date": {
       "text": "When Jonah was written is debated.",
       "certainty": "debated",
@@ -26,6 +32,11 @@
           "sources": ["wikipedia-book-of-jonah"]
         }
       ]
+    },
+    "manuscripts": {
+      "text": "Parts of Jonah survive among the Dead Sea Scrolls, in scrolls of the Twelve Prophets, the oldest copied in about the 2nd century BC. The great Greek codices Vaticanus and Sinaiticus, from about the 4th century AD, include it. The oldest complete Hebrew text is in the Leningrad Codex, copied in AD 1008.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-book-of-jonah", "wikipedia-leningrad-codex"]
     }
   },
   "storyPlace": "divided-kingdom",
@@ -42,7 +53,7 @@
     "passages": ["Jonah 1-4"],
     "people": [],
     "places": [],
-    "themes": ["nations", "grace"]
+    "themes": ["nations", "grace", "forgiveness"]
   },
   "status": "draft"
 }

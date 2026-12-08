@@ -1,0 +1,39 @@
+{
+  "kind": "place",
+  "id": "joppa",
+  "name": "Joppa",
+  "aliases": ["Japho", "Jaffa"],
+  "say": {
+    "respell": "JOP-uh"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "יָפוֹ",
+    "translit": "Yafo"
+  },
+  "placeholder": "place-israel",
+  "summary": "An old port on the coast of Israel, now Jaffa in Tel Aviv. Jonah boarded a ship there, and Peter stayed there before visiting Cornelius.",
+  "claims": [
+    {
+      "text": "Jonah went down to Joppa and found a ship bound for Tarshish.",
+      "certainty": "scripture",
+      "refs": ["Jonah 1:3"]
+    },
+    {
+      "text": "Peter raised Tabitha at Joppa and was staying there when Cornelius sent for him.",
+      "certainty": "scripture",
+      "refs": ["Acts 9:36-43", "Acts 10:5"]
+    }
+  ],
+  "tags": {
+    "passages": ["Jonah 1:3", "Acts 9:36-43", "Acts 10:5-23"],
+    "people": ["jonah", "peter"]
+  },
+  "location": {
+    "lat": 32.054481,
+    "lon": 34.753039,
+    "confidence": "certain",
+    "sources": ["openbible-geocoding"]
+  },
+  "status": "draft"
+}

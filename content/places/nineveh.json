@@ -1,0 +1,50 @@
+{
+  "kind": "place",
+  "id": "nineveh",
+  "name": "Nineveh",
+  "aliases": ["Ninevites"],
+  "say": {
+    "respell": "NIN-uh-vuh"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "נִינְוֵה",
+    "translit": "Nineveh"
+  },
+  "placeholder": "place-exile",
+  "summary": "A great city of Assyria on the Tigris, across the river from modern Mosul in Iraq. God sent Jonah to preach there.",
+  "claims": [
+    {
+      "text": "Genesis says Nineveh was built in Assyria.",
+      "certainty": "scripture",
+      "refs": ["Gen 10:11"]
+    },
+    {
+      "text": "Nineveh was an exceedingly great city, needing a three-day journey.",
+      "certainty": "scripture",
+      "refs": ["Jonah 3:3"]
+    },
+    {
+      "text": "Nineveh's ruins lie on the east bank of the Tigris, across from Mosul.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-nineveh"]
+    }
+  ],
+  "tags": {
+    "passages": [
+      "Jonah 1:2",
+      "Jonah 3:1-10",
+      "Jonah 4:11",
+      "Nah 1:1",
+      "Matt 12:41"
+    ],
+    "people": ["jonah", "jesus"]
+  },
+  "location": {
+    "lat": 36.3594,
+    "lon": 43.1528,
+    "confidence": "certain",
+    "sources": ["openbible-geocoding"]
+  },
+  "status": "draft"
+}
