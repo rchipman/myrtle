@@ -1,0 +1,215 @@
+# One sheets
+
+Locked 2026-12-08 (Rob: "lets define a one sheet for each type of hover card ...
+each should give a complete picture of the type of thing").
+
+A one sheet is the full page behind a hover card: what opens from the card's
+menu or from the glossary. The hover card shows the picture, the type line, the
+one-line summary and two or three facts. The one sheet shows everything below.
+
+## Rules for every sheet
+
+- **Sections are filled where known.** A section with nothing sourced is left
+  out, never padded. An unsure fact is hedged ("about", "probably", "scholars
+  differ") and carries its source, as every claim does.
+- **Same top on every sheet:** picture, name, how to say it, what the name means,
+  other names, the type line (for example "Empire · Mesopotamia · 900s to 609
+  BC"), the one-line summary, and the draft mark while it is a draft.
+- **Same bottom on every sheet:** Where it shows up (key passages, then a count
+  of every mention), Connected (people, places, groups, themes, with their
+  cards), Sources.
+- Reader copy as everywhere: grade 8 to 10, no em dashes, no gore.
+- Each sheet opens with **In short**: three or four sentences a reader can stop
+  after.
+
+## The types
+
+There are eleven sheets. Places split four ways, because a power, a land, a town
+and a mountain need different questions answered. Beings split three ways.
+
+| Sheet | Covers | Today's index |
+| --- | --- | --- |
+| Person | people | 3,054 people |
+| Power | kingdoms and empires | Egypt, Assyria, Babylon, Persia, Rome ... |
+| Land | regions and lands with no state of their own | Galilee, Gilead, Negev, Canaan ... |
+| Settlement | cities, towns, villages | Jerusalem, Ai, Anathoth ... |
+| Landmark | mountains, rivers, seas, springs, valleys, deserts, camps | Sinai, Jordan, Elim ... |
+| People group | peoples, tribes, parties | Jebusites, Pharisees ... (102) |
+| God | the God of Israel | LORD |
+| Spirit or angel | angels, Satan, spirits | Gabriel, Legion ... |
+| Other god | the gods of the nations | Baal, Dagon, Zeus ... |
+| Term | objects, customs, offices, measures, money, times, festivals | glossary, 100+ |
+| Theme | the big ideas | 24 themes |
+
+(Power and Land replace a plain "place" for those entries; Edom, Moab and Ammon
+are Powers in the eras they were kingdoms.)
+
+## Person
+
+1. **In short**
+2. **When and where:** era, rough dates, where they lived (map)
+3. **Family:** parents, tribe or people, spouse, children
+4. **Role:** king, prophet, priest, apostle, and so on
+5. **Their story:** four to six beats, each with its passage
+6. **In their own words:** one or two key lines they said
+7. **What they were like:** strengths and failings, as the text shows them
+8. **Allies and rivals**
+9. **How it ended:** death or last mention
+10. **Later in the Bible:** where later books look back to them
+11. **Outside the Bible:** inscriptions or records naming them, if any (for
+    example the Tel Dan stone and "the house of David")
+12. **In art and culture**
+13. **Questions people ask**
+
+## Power (kingdom or empire)
+
+1. **In short**
+2. **Time period:** rise, height, fall
+3. **At its height:** map of its extent, and its size
+4. **Capital and great cities**
+5. **Biblical places within it**
+6. **Great leaders**
+7. **Its rulers in the Bible story:** who met Israel, and when
+8. **Biblical figures from it**
+9. **Israel and this power:** ally, master, threat, rescuer, with the key events
+10. **Government and power structure:** king, nobles, governors, army
+11. **Religion:** gods, temples, priests, beliefs
+12. **Culture:** art, clothing, food, entertainment, architecture, language and
+    writing
+13. **Trade and wealth**
+14. **Army and war**
+15. **Gifts to the world:** for example writing from Sumer, the alphabet from
+    the Phoenicians, roads and law from Rome
+16. **The fall:** cause, and who took its place (if gone)
+17. **What survives:** famous finds and where to see them (for example the
+    Cyrus Cylinder, British Museum)
+18. **Today:** the modern countries on its land
+
+## Land (region)
+
+1. **In short**
+2. **Today:** the modern area and countries it covers, and distance from a city
+   the reader knows
+3. **Landscape:** land, climate, water, plants and animals
+4. **Borders:** what it touches
+5. **Who lived there:** its peoples
+6. **Who ruled it:** by era
+7. **Main towns**
+8. **What happened there:** the key events
+9. **Reputation:** how the Bible and the prophets speak of it
+10. **How people lived:** farming, herding, trade
+
+## Settlement (city, town, village)
+
+1. **In short**
+2. **Today:** the modern site and country, distance and direction from a city
+   the reader knows
+3. **Size:** population estimate and area, by its peak; village, town or city
+4. **Setting:** the landscape around it, water, roads
+5. **Who ruled it:** a short timeline by era
+6. **Its history:** founded, peak, destroyed or rebuilt
+7. **What happened here:** the events, each with its passage
+8. **People from here**
+9. **What stood there:** walls, gates, temple, palace, water system
+10. **Daily life:** what people did for a living
+11. **Archaeology:** digs and finds
+12. **Visiting today:** is the site open, is there anything to see
+
+## Landmark (mountain, river, sea, spring, valley, desert, camp)
+
+1. **In short**
+2. **Today:** modern name and country, distance from a city the reader knows
+3. **Facts:** height, length, depth, or area
+4. **Landscape:** climate, plants and animals
+5. **Its part in life:** border, crossing, water source, trade route, refuge
+6. **What happened here:** the events, each with its passage
+7. **What it came to mean:** the picture it becomes in the Bible (for example
+   crossing the Jordan, Zion as God's mountain)
+8. **People linked to it**
+9. **Visiting today**
+
+A camp adds **On the route:** the stop before and after, on the journey map.
+
+## People group
+
+1. **In short**
+2. **Where and when:** homeland (map) and era span
+3. **Family line:** where Genesis 10 or the text places them, if it does
+4. **Language**
+5. **Way of life:** herders, farmers, traders, sea raiders, city dwellers
+6. **Dress and look:** from art of the time where possible
+7. **Government:** city kings, chiefs, councils
+8. **Religion:** gods and practices
+9. **Israel and this people:** the relationship and key events
+10. **Key figures from them**
+11. **What became of them:** absorbed, destroyed, scattered, still here
+12. **Outside the Bible:** records and finds (for example the Amarna letters,
+    Egyptian reliefs)
+
+Parties of Jesus' day (Pharisees, Sadducees, Zealots) use the same sheet:
+"Family line" becomes **How they began**, and "Language" becomes **What they
+taught**.
+
+## God
+
+1. **In short**
+2. **Names of God:** each name, its meaning, and where it first appears
+3. **How God is described:** the words the Bible uses (holy, faithful, merciful)
+4. **How God made himself known:** the key moments (the burning bush, Sinai,
+   Elijah's quiet voice, Jesus)
+5. **Father, Son and Spirit:** how Christians came to speak of God, hedged as
+   belief and history, with other views named
+6. **In art:** how artists have shown God over time (historical art may show
+   God; Myrtle's own art shows only the hand)
+
+## Spirit or angel
+
+1. **In short**
+2. **What it is:** angel, spirit, accuser, and the meaning of its name
+3. **Appearances:** each time it shows up, with its passage
+4. **Its role:** messenger, guardian, tempter
+5. **How it grew in later thought:** later Jewish and Christian ideas, marked
+   as later
+6. **In art and culture**
+
+## Other god
+
+1. **In short**
+2. **Who worshipped it:** peoples and places (map)
+3. **What it was god of:** storm, harvest, war, the sea
+4. **Symbols and images:** how it was shown
+5. **Worship:** temples, high places, festivals, priests (described plainly, no
+   gore)
+6. **Clashes in the Bible:** the key stories (for example Elijah and the
+   prophets of Baal)
+7. **The Bible's verdict:** what the prophets said about it
+8. **Outside the Bible:** texts and finds (for example the Ugarit tablets)
+9. **What became of it**
+
+## Term (glossary)
+
+1. **In short**
+2. **Kind:** object, custom, office, measure, money, time of day, festival
+3. **How it worked or looked:** with a picture or diagram
+4. **In today's terms:** conversions for measures, a day's wage for money, the
+   clock time for hours
+5. **Why it matters here:** what the reader misses without it
+6. **Where it shows up**
+7. **How it changed over time**
+8. **Today:** still kept, still used, or gone
+
+A festival adds **When:** its Hebrew month and our calendar; **What it
+remembers;** **How it was kept then** and **how it is kept today;** and
+**Jesus and this festival.**
+
+## Theme
+
+1. **In short:** the big idea in one sentence, then two or three more
+2. **The words:** the Hebrew and Greek words behind it, and what they mean
+3. **Where it starts**
+4. **How it grows:** the beats across the story, Old Testament to New
+5. **Key passages**
+6. **People who show it**
+7. **Common mix-ups**
+8. **To think about:** two or three questions
+9. **Related themes**
