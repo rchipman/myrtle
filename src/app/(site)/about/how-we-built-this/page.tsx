@@ -201,10 +201,10 @@ export default function Page() {
             of fact carries one of five labels (Scripture, consensus, debated,
             tradition, reconstruction) and the sources it needs; see{" "}
             <Link
-              href="/about/sources"
+              href="/sources"
               className="text-ink underline decoration-rule-strong underline-offset-4 hover:decoration-ink"
             >
-              About our sources
+              Our sources
             </Link>
             . Where Christians disagree, the main views sit side by side.
           </li>

@@ -1,10 +1,23 @@
-import { Mic } from "lucide-react";
+import {
+  BookCopy,
+  BookOpenText,
+  Crown,
+  Ear,
+  Feather,
+  Languages,
+  Library,
+  Mic,
+  Printer,
+  Search,
+  type LucideIcon,
+} from "lucide-react";
 import type { Metadata } from "next";
 import Link from "next/link";
 import Image from "next/image";
 import { CoverFan } from "@/components/myrtle/cover-fan";
 import { Bookshelf } from "@/components/myrtle/bookshelf";
 import { Portrait, PortraitPlaceholder } from "@/components/myrtle/portrait";
+import { Medallion, ThemeMedallion } from "@/components/myrtle/theme-medallion";
 import { ReadingDesk } from "@/components/myrtle/reading-desk";
 import { RuledHeading } from "@/components/myrtle/ornament";
 import { PathChoiceCard, pathAward } from "@/components/path/path-choice-card";
@@ -60,6 +73,69 @@ const VERSIONS = [
         "A LibriVox volunteer who read the whole King James Bible. LibriVox readers record books that are free to everyone and give their readings away too, so the recording belongs to the public.",
       href: "https://librivox.org/",
     },
+  },
+];
+
+/** How the Bible came to be, step by step (draft, Rob 2026-12-08). */
+const CAME_TO_BE: Array<{
+  when: string;
+  title: string;
+  text: string;
+  icon: LucideIcon;
+}> = [
+  {
+    when: "Before writing",
+    title: "Told aloud",
+    text: "Many of the stories were likely passed on by word of mouth for generations, in families, at feasts and at shrines, before anyone wrote them down.",
+    icon: Ear,
+  },
+  {
+    when: "About 1000 BC to AD 100",
+    title: "Written down",
+    text: "Poets, prophets, priests, historians and apostles wrote over more than a thousand years. Scholars debate when the oldest parts took written form.",
+    icon: Feather,
+  },
+  {
+    when: "From the 200s BC",
+    title: "Put into Greek",
+    text: "Jews in Egypt translated their scriptures into Greek, the common language of the day. This Greek Bible, the Septuagint, is the one the first Christians often quoted.",
+    icon: Languages,
+  },
+  {
+    when: "AD 367",
+    title: "The 27 books listed",
+    text: "Bishop Athanasius of Alexandria listed the 27 books of the New Testament we know today. Christians had used most of them for centuries; councils soon agreed. The Jewish scriptures had settled into shape over the centuries before.",
+    icon: Library,
+  },
+  {
+    when: "About AD 600 to 1000",
+    title: "Copied with care",
+    text: "Jewish scribes called the Masoretes copied the Hebrew text letter by letter and added marks for its vowels. Their work stands behind every Old Testament today.",
+    icon: BookCopy,
+  },
+  {
+    when: "About 1455",
+    title: "Printed",
+    text: "Gutenberg's press printed a Latin Bible, and soon Bibles were being printed in the languages people spoke at home.",
+    icon: Printer,
+  },
+  {
+    when: "1611",
+    title: "The King James Version",
+    text: "Forty-seven scholars, working for King James I, made the English Bible whose phrases still fill English speech.",
+    icon: Crown,
+  },
+  {
+    when: "1947",
+    title: "The Dead Sea Scrolls found",
+    text: "Shepherds near the Dead Sea found jars of scrolls, some more than two thousand years old: Hebrew copies about a thousand years older than any known before.",
+    icon: Search,
+  },
+  {
+    when: "Today",
+    title: "Your translation",
+    text: "Translators work from the oldest copies scholars can find and compare them line by line. Catholic and Orthodox Bibles also keep a few books that Protestant Bibles leave out.",
+    icon: BookOpenText,
   },
 ];
 
@@ -224,7 +300,7 @@ export default function Page() {
         <p className="max-w-prose type-ui-caption text-ink-muted">
           Where a reading exists, you can follow along word by word as it plays.
           More on where the text comes from on{" "}
-          <Link href="/about/sources" className={LINK}>
+          <Link href="/sources" className={LINK}>
             our sources page
           </Link>
           .
@@ -236,34 +312,40 @@ export default function Page() {
           How the Bible came to be
           <Draft />
         </RuledHeading>
-        <div className="grid gap-(--space-5) md:grid-cols-[3fr_2fr] md:items-start">
-          <div className="max-w-prose space-y-(--space-3) font-ui leading-relaxed">
-            <p>
+        <div className="grid gap-(--space-6) lg:grid-cols-[3fr_2fr] lg:items-start">
+          <div className="max-w-prose">
+            <p className="font-ui leading-relaxed">
               The Bible is not one book but a library, written by many hands
               over more than a thousand years, in Hebrew, Aramaic and Greek.
-              Some of it was told aloud for generations before anyone wrote it
-              down.
+              Here is how it reached you.
             </p>
-            <p>
-              Scribes copied it by hand, again and again. Communities slowly
-              agreed on which writings belonged: the Jewish scriptures took
-              their settled shape over centuries, and Christians largely agreed
-              on the New Testament&rsquo;s 27 books by the late 300s AD.
-              Catholic and Orthodox Bibles also keep a few books that Protestant
-              Bibles leave out.
-            </p>
-            <p>
-              Today&rsquo;s translations are made from the oldest copies
-              scholars can find, some of them, like the Dead Sea Scrolls, more
-              than two thousand years old.
-            </p>
+            <ol className="relative mt-(--space-5) space-y-(--space-5) before:absolute before:top-2 before:bottom-2 before:left-[21px] before:w-0.5 before:bg-gilt/40">
+              {CAME_TO_BE.map((step) => (
+                <li key={step.title} className="relative flex gap-(--space-4)">
+                  <Medallion icon={step.icon} />
+                  <div className="min-w-0 pt-0.5 font-ui text-sm">
+                    <p className="type-ui-overline text-ink-muted">
+                      {step.when}
+                    </p>
+                    <h3 className="mt-0.5 font-reading text-lg font-medium">
+                      {step.title}
+                    </h3>
+                    <p className="mt-1 leading-relaxed text-ink-muted">
+                      {step.text}
+                    </p>
+                  </div>
+                </li>
+              ))}
+            </ol>
           </div>
           {path && (
-            <PathChoiceCard
-              path={path}
-              award={pathAward(journeyAwards(), path.id)}
-              headingLevel={3}
-            />
+            <div className="lg:sticky lg:top-24">
+              <PathChoiceCard
+                path={path}
+                award={pathAward(journeyAwards(), path.id)}
+                headingLevel={3}
+              />
+            </div>
           )}
         </div>
       </section>
@@ -290,12 +372,15 @@ function ThreadList({
             key={t.key}
             className="flex gap-(--space-3) py-(--space-2) font-ui text-sm"
           >
-            {portraits &&
-              (t.portrait ? (
+            {portraits ? (
+              t.portrait ? (
                 <Portrait id={t.portrait} size={44} />
               ) : (
                 <PortraitPlaceholder size={44} kind="person" />
-              ))}
+              )
+            ) : (
+              <ThemeMedallion id={t.key.replace(/^theme-/, "")} />
+            )}
             <div className="min-w-0 flex-1">
               <Link
                 href={`/glossary#${t.key}`}

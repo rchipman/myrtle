@@ -34,6 +34,15 @@ export function SourcesBrowser({
   const [kind, setKind] = useState<Source["type"] | null>(null);
   const q = fold(useDeferredValue(query).trim());
 
+  // A book's page links here filtered to it: /sources?in=Genesis#all.
+  useEffect(() => {
+    const pick = () => {
+      const at = new URLSearchParams(location.search).get("in");
+      if (at && wheres.includes(at)) setWhere(at);
+    };
+    pick();
+  }, [wheres]);
+
   useEffect(() => {
     const show = () => {
       const key = decodeURIComponent(location.hash.slice(1));

@@ -327,6 +327,15 @@ export default async function Page({ params }: PageProps<"/read/[book]">) {
               {sources.length > 0 && (
                 <SourcesList sources={sources} heading={null} />
               )}
+              <p className="font-ui text-sm text-ink-muted">
+                <Link
+                  href={`/sources?in=${encodeURIComponent(book.title)}#all`}
+                  className="text-ink underline decoration-rule-strong underline-offset-4 hover:decoration-ink"
+                >
+                  Every source behind {book.title}
+                </Link>
+                , and how we label what we know.
+              </p>
             </div>
           </Disclosure>
         )}

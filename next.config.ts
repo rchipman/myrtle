@@ -6,7 +6,11 @@ const nextConfig: NextConfig = {
   // Threads became Paths (Rob, 2026-12-06): one theme, person or place
   // through the Bible, walked step by step.
   redirects() {
-    return [{ source: "/threads", destination: "/paths", permanent: true }];
+    return [
+      { source: "/threads", destination: "/paths", permanent: true },
+      // One sources page (Rob, 2026-12-08).
+      { source: "/about/sources", destination: "/sources", permanent: true },
+    ];
   },
   partialPrefetching: true,
   images: {
