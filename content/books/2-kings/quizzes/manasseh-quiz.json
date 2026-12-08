@@ -1,0 +1,45 @@
+{
+  "id": "manasseh-quiz",
+  "idea": "manasseh",
+  "book": "2-kings",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "How long did Manasseh reign in Jerusalem?",
+      "choices": [
+        "Twelve years",
+        "Twenty-nine years",
+        "Forty years",
+        "Fifty-five years"
+      ],
+      "answer": 3,
+      "explanation": "he reigned in Jerusalem fifty-five years.",
+      "ref": "2Kgs 21:1",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "How did the LORD say he would wipe out Jerusalem?",
+      "choices": [
+        "As one wipes out a bowl",
+        "Like a field burned by fire",
+        "Like a wall knocked down",
+        "As one sweeps a floor"
+      ],
+      "answer": 0,
+      "explanation": "I will wipe out Jerusalem as one wipes out a bowl",
+      "ref": "2Kgs 21:13",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "Who did the people make king after Amon was killed?",
+      "choices": ["Hezekiah", "Josiah", "Jehoiakim", "Manasseh"],
+      "answer": 1,
+      "explanation": "they made his son Josiah king in his place.",
+      "ref": "2Kgs 21:24",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

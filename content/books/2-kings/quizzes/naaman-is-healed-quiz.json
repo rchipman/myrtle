@@ -1,0 +1,64 @@
+{
+  "id": "naaman-is-healed-quiz",
+  "idea": "naaman-is-healed",
+  "book": "2-kings",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Who told Naaman's wife about the prophet in Samaria?",
+      "choices": [
+        "A young girl captured from Israel",
+        "Her husband's servant",
+        "The king of Israel",
+        "A priest of Rimmon"
+      ],
+      "answer": 0,
+      "explanation": "If only my master would go to the prophet who is in Samaria, he would cure him of his leprosy.",
+      "ref": "2Kgs 5:3",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What did Elisha tell Naaman to do?",
+      "choices": [
+        "Offer a sacrifice at Bethel",
+        "Wash seven times in the Jordan",
+        "Fast for seven days",
+        "Bring silver to the temple"
+      ],
+      "answer": 1,
+      "explanation": "Go and wash yourself seven times in the Jordan, and your flesh will be restored",
+      "ref": "2Kgs 5:10",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "What did Naaman ask to take home with him?",
+      "choices": [
+        "Water from the Jordan",
+        "Elisha's cloak",
+        "Two mule loads of soil",
+        "A scroll of the law"
+      ],
+      "answer": 2,
+      "explanation": "please let me, your servant, be given as much soil as a pair of mules can carry.",
+      "ref": "2Kgs 5:17",
+      "page": 3
+    },
+    {
+      "id": "q4",
+      "prompt": "What happened to Gehazi after he took Naaman's gifts?",
+      "choices": [
+        "He became rich",
+        "He was made a prophet",
+        "He was sent to Damascus",
+        "Naaman's leprosy came on him"
+      ],
+      "answer": 3,
+      "explanation": "Therefore, the leprosy of Naaman will cling to you and your descendants forever!",
+      "ref": "2Kgs 5:27",
+      "page": 4
+    }
+  ],
+  "status": "draft"
+}

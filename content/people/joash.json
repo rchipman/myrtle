@@ -1,0 +1,54 @@
+{
+  "kind": "person",
+  "id": "joash",
+  "name": "Joash",
+  "say": {
+    "respell": "JOH-ash"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "יוֹאָשׁ",
+    "translit": "Yoʾash"
+  },
+  "aliases": ["Jehoash"],
+  "placeholder": "boy",
+  "summary": "King of Judah, saved as a baby from Athaliah and crowned at seven. Guided by the priest Jehoiada, he repaired the temple.",
+  "claims": [
+    {
+      "text": "His aunt Jehosheba hid him in the house of the LORD for six years.",
+      "certainty": "scripture",
+      "refs": ["2Kgs 11:2-3"]
+    },
+    {
+      "text": "Jehoiada brought him out, crowned him and proclaimed him king.",
+      "certainty": "scripture",
+      "refs": ["2Kgs 11:12"]
+    },
+    {
+      "text": "Joash did what was right all the days Jehoiada the priest instructed him.",
+      "certainty": "scripture",
+      "refs": ["2Kgs 12:2"]
+    },
+    {
+      "text": "Jehoiada set a chest with a hole in its lid beside the altar to collect money for the repairs.",
+      "certainty": "scripture",
+      "refs": ["2Kgs 12:9"]
+    },
+    {
+      "text": "His own servants killed him.",
+      "certainty": "scripture",
+      "refs": ["2Kgs 12:20-21"]
+    },
+    {
+      "text": "He is also called Jehoash. His reign is dated about 835 to 796 BC on Thiele's dating.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-jehoash-of-judah"]
+    }
+  ],
+  "tags": {
+    "passages": ["2Kgs 11-12"],
+    "people": ["jehoiada", "jehosheba", "athaliah", "hazael"],
+    "places": ["jerusalem", "jerusalem-temple"]
+  },
+  "status": "draft"
+}

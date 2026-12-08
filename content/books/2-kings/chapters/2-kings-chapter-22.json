@@ -1,0 +1,37 @@
+{
+  "id": "2-kings-chapter-22",
+  "book": "2-kings",
+  "chapter": 22,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "How old was Josiah when he became king?",
+      "choices": ["Twelve", "Eighteen", "Twenty-five", "Eight"],
+      "answer": 3,
+      "explanation": "Josiah was eight years old when he became king",
+      "ref": "2Kgs 22:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "Who read the Book of the Law to the king?",
+      "choices": ["Shaphan the scribe", "Hilkiah", "Huldah", "Jeremiah"],
+      "answer": 0,
+      "explanation": "And Shaphan read it in the presence of the king.",
+      "ref": "2Kgs 22:10"
+    },
+    {
+      "id": "q3",
+      "prompt": "Where did Huldah the prophetess live?",
+      "choices": [
+        "In Anathoth",
+        "In Jerusalem, in the Second District",
+        "In Bethel",
+        "In Mizpah"
+      ],
+      "answer": 1,
+      "explanation": "She lived in Jerusalem, in the Second District.",
+      "ref": "2Kgs 22:14"
+    }
+  ],
+  "status": "draft"
+}

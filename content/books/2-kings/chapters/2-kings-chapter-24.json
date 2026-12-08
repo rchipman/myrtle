@@ -1,0 +1,37 @@
+{
+  "id": "2-kings-chapter-24",
+  "book": "2-kings",
+  "chapter": 24,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What new name did the king of Babylon give Mattaniah?",
+      "choices": ["Jehoiakim", "Zedekiah", "Jehoiachin", "Gedaliah"],
+      "answer": 1,
+      "explanation": "changed his name to Zedekiah.",
+      "ref": "2Kgs 24:17"
+    },
+    {
+      "id": "q2",
+      "prompt": "How long did Jehoiachin reign in Jerusalem?",
+      "choices": ["Eleven years", "One year", "Three months", "Seven years"],
+      "answer": 2,
+      "explanation": "he reigned in Jerusalem three months.",
+      "ref": "2Kgs 24:8"
+    },
+    {
+      "id": "q3",
+      "prompt": "Who were left in the land after the first exile?",
+      "choices": [
+        "The priests",
+        "The king's family",
+        "The soldiers",
+        "Only the poorest people of the land"
+      ],
+      "answer": 3,
+      "explanation": "Only the poorest people of the land remained.",
+      "ref": "2Kgs 24:14"
+    }
+  ],
+  "status": "draft"
+}

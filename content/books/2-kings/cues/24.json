@@ -1,0 +1,58 @@
+{
+  "cues": [
+    {
+      "at": "1-7",
+      "to": "name:nebuchadnezzar"
+    },
+    {
+      "at": "8-16",
+      "to": "event:first-exile"
+    },
+    {
+      "at": "17-20",
+      "to": "name:zedekiah"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-7",
+      "title": "Babylon rises",
+      "place": "jerusalem",
+      "cast": ["jehoiakim", "nebuchadnezzar"],
+      "notes": [
+        {
+          "at": "7",
+          "text": "Egypt stays home now. Babylon holds everything from the Brook of Egypt to the Euphrates."
+        }
+      ]
+    },
+    {
+      "at": "8-17",
+      "title": "The first exile",
+      "place": "jerusalem",
+      "cast": ["jehoiachin", "nebuchadnezzar"],
+      "notes": [
+        {
+          "at": "12",
+          "text": "Babylon's own chronicle records taking Jerusalem in about 597 BC."
+        },
+        {
+          "at": "14",
+          "text": "The prophet Ezekiel dates his visions by the years of this exile (Ezekiel 1:2)."
+        }
+      ]
+    },
+    {
+      "at": "18-20",
+      "title": "Zedekiah",
+      "place": "jerusalem",
+      "cast": ["zedekiah"],
+      "notes": [
+        {
+          "at": "18",
+          "text": "Zedekiah's mother Hamutal was also Jehoahaz's mother, so he was a half brother of Jehoiakim."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,160 @@
+{
+  "book": "2-kings",
+  "chapter": 3,
+  "quotes": [
+    {
+      "id": "q1",
+      "from": [7, 52],
+      "to": [7, 138],
+      "text": "“The king of Moab has rebelled against me. Will you go with me to fight against Moab?”",
+      "checked": true,
+      "who": "joram"
+    },
+    {
+      "id": "q2",
+      "from": [7, 139],
+      "to": [7, 151],
+      "text": "“I will go,”",
+      "checked": true,
+      "who": "jehoshaphat"
+    },
+    {
+      "id": "q3",
+      "from": [7, 173],
+      "to": [7, 249],
+      "text": "“I am as you are, my people are your people, and my horses are your horses.”",
+      "checked": true,
+      "who": "jehoshaphat"
+    },
+    {
+      "id": "q4",
+      "from": [8, 15],
+      "to": [8, 42],
+      "text": "“Which way shall we go up?”",
+      "checked": true,
+      "who": "jehoshaphat"
+    },
+    {
+      "id": "q5",
+      "from": [8, 43],
+      "to": [8, 74],
+      "text": "“By way of the Desert of Edom,”",
+      "checked": true,
+      "who": "joram"
+    },
+    {
+      "id": "q6",
+      "from": [10, 0],
+      "to": [10, 7],
+      "text": "“Alas,”",
+      "checked": true,
+      "who": "joram"
+    },
+    {
+      "id": "q7",
+      "from": [10, 33],
+      "to": [10, 117],
+      "text": "“for the LORD has summoned these three kings to deliver them into the hand of Moab!”",
+      "checked": true,
+      "who": "joram"
+    },
+    {
+      "id": "q8",
+      "from": [11, 23],
+      "to": [11, 102],
+      "text": "“Is there no prophet of the LORD here? Let us inquire of the LORD through him.”",
+      "checked": true,
+      "who": "jehoshaphat"
+    },
+    {
+      "id": "q9",
+      "from": [11, 159],
+      "to": [11, 237],
+      "text": "“Elisha son of Shaphat is here. He used to pour water on the hands of Elijah.”",
+      "checked": true,
+      "label": "a servant of the king of Israel"
+    },
+    {
+      "id": "q10",
+      "from": [12, 22],
+      "to": [12, 57],
+      "text": "“The word of the LORD is with him.”",
+      "checked": true,
+      "who": "jehoshaphat"
+    },
+    {
+      "id": "q11",
+      "from": [13, 45],
+      "to": [13, 136],
+      "text": "“What have we to do with each other? Go to the prophets of your father and of your mother!”",
+      "checked": true,
+      "who": "elisha"
+    },
+    {
+      "id": "q12",
+      "from": [13, 137],
+      "to": [13, 142],
+      "text": "“No,”",
+      "checked": true,
+      "who": "joram"
+    },
+    {
+      "id": "q13",
+      "from": [13, 171],
+      "to": [13, 265],
+      "text": "“for it is the LORD who has summoned these three kings to deliver them into the hand of Moab.”",
+      "checked": true,
+      "who": "joram"
+    },
+    {
+      "id": "q14",
+      "from": [14, 18],
+      "to": [15, 29],
+      "text": "“As surely as the LORD of Hosts lives, before whom I stand, were it not for my regard for the presence of Jehoshaphat king of Judah, I would not look at you or acknowledge you. But now, bring me a harpist.”",
+      "checked": true,
+      "who": "elisha"
+    },
+    {
+      "id": "q15",
+      "from": [16, 13],
+      "to": [19, 169],
+      "text": "“This is what the LORD says: ‘Dig this valley full of ditches.’ For the LORD says, ‘You will not see wind or rain, but the valley will be filled with water, and you will drink—you and your cattle and your animals.’ This is a simple matter in the sight of the LORD, and He will also deliver the Moabites into your hand. And you shall attack every fortified city and every city of importance. You shall cut down every good tree, stop up every spring, and ruin every good field with stones.”",
+      "checked": true,
+      "who": "elisha"
+    },
+    {
+      "id": "q16",
+      "from": [16, 42],
+      "to": [16, 76],
+      "text": "‘Dig this valley full of ditches.’",
+      "checked": true,
+      "within": "q15",
+      "who": "lord"
+    },
+    {
+      "id": "q17",
+      "from": [17, 19],
+      "to": [17, 150],
+      "text": "‘You will not see wind or rain, but the valley will be filled with water, and you will drink—you and your cattle and your animals.’",
+      "checked": true,
+      "within": "q15",
+      "who": "lord"
+    },
+    {
+      "id": "q18",
+      "from": [23, 0],
+      "to": [23, 16],
+      "text": "“This is blood!”",
+      "checked": true,
+      "label": "the Moabites"
+    },
+    {
+      "id": "q19",
+      "from": [23, 33],
+      "to": [23, 119],
+      "text": "“The kings have clashed swords and slaughtered one another. Now to the plunder, Moab!”",
+      "checked": true,
+      "label": "the Moabites"
+    }
+  ]
+}

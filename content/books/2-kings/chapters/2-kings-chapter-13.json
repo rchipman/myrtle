@@ -1,0 +1,47 @@
+{
+  "id": "2-kings-chapter-13",
+  "book": "2-kings",
+  "chapter": 13,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What was left of Jehoahaz's army?",
+      "choices": [
+        "Fifty horsemen, ten chariots and ten thousand foot soldiers",
+        "Nothing at all",
+        "A thousand chariots",
+        "Three hundred men"
+      ],
+      "answer": 0,
+      "explanation": "Jehoahaz had no army left, except fifty horsemen, ten chariots, and ten thousand foot soldiers",
+      "ref": "2Kgs 13:7"
+    },
+    {
+      "id": "q2",
+      "prompt": "Which window did Elisha tell the king to open?",
+      "choices": [
+        "The west window",
+        "The east window",
+        "The north window",
+        "The upper window"
+      ],
+      "answer": 1,
+      "explanation": "Open the east window,",
+      "ref": "2Kgs 13:17"
+    },
+    {
+      "id": "q3",
+      "prompt": "Who used to raid the land every spring?",
+      "choices": [
+        "The Philistines",
+        "The Edomites",
+        "The Moabites",
+        "The Assyrians"
+      ],
+      "answer": 2,
+      "explanation": "the Moabite raiders used to come into the land every spring.",
+      "ref": "2Kgs 13:20"
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,37 @@
+{
+  "id": "2-kings-chapter-10",
+  "book": "2-kings",
+  "chapter": 10,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "How many sons did Ahab have in Samaria?",
+      "choices": ["Twelve", "Forty", "A hundred", "Seventy"],
+      "answer": 3,
+      "explanation": "Now Ahab had seventy sons in Samaria.",
+      "ref": "2Kgs 10:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "What was the temple of Baal turned into?",
+      "choices": ["A latrine", "A storehouse", "A stable", "A prison"],
+      "answer": 0,
+      "explanation": "made it into a latrine",
+      "ref": "2Kgs 10:27"
+    },
+    {
+      "id": "q3",
+      "prompt": "How long did Jehu reign over Israel?",
+      "choices": [
+        "Twelve years",
+        "Twenty-eight years",
+        "Forty years",
+        "Seven years"
+      ],
+      "answer": 1,
+      "explanation": "twenty-eight years.",
+      "ref": "2Kgs 10:36"
+    }
+  ],
+  "status": "draft"
+}

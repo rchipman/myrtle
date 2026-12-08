@@ -1,0 +1,63 @@
+{
+  "book": "2-kings",
+  "chapter": 23,
+  "quotes": [
+    {
+      "id": "q1",
+      "from": [17, 21],
+      "to": [17, 51],
+      "text": "“What is this monument I see?”",
+      "checked": true,
+      "who": "josiah"
+    },
+    {
+      "id": "q2",
+      "from": [17, 85],
+      "to": [17, 210],
+      "text": "“It is the tomb of the man of God who came from Judah and proclaimed these things that you have done to the altar of Bethel.”",
+      "checked": true,
+      "label": "the men of the city"
+    },
+    {
+      "id": "q3",
+      "from": [18, 0],
+      "to": [18, 15],
+      "text": "“Let him rest,”",
+      "checked": true,
+      "who": "josiah"
+    },
+    {
+      "id": "q4",
+      "from": [18, 29],
+      "to": [18, 67],
+      "text": "“Do not let anyone disturb his bones.”",
+      "checked": true,
+      "who": "josiah"
+    },
+    {
+      "id": "q5",
+      "from": [21, 35],
+      "to": [21, 123],
+      "text": "“Keep the Passover of the LORD your God, as it is written in this Book of the Covenant.”",
+      "checked": true,
+      "who": "josiah"
+    },
+    {
+      "id": "q6",
+      "from": [27, 23],
+      "to": [27, 193],
+      "text": "“I will remove Judah from My sight, just as I removed Israel. I will reject this city Jerusalem, which I chose, and the temple of which I said, ‘My Name shall be there.’”",
+      "checked": true,
+      "who": "lord"
+    },
+    {
+      "id": "q7",
+      "from": [27, 167],
+      "to": [27, 192],
+      "text": "‘My Name shall be there.’",
+      "checked": true,
+      "within": "q6",
+      "who": "lord"
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "id": "a-day-of-good-news-quiz",
+  "idea": "a-day-of-good-news",
+  "book": "2-kings",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What did the king's officer say when Elisha promised cheap flour?",
+      "choices": [
+        "Even if the LORD made windows in heaven, could this happen?",
+        "Then I will buy the first measure",
+        "Let us open the gates now",
+        "The prophet must be put in prison"
+      ],
+      "answer": 0,
+      "explanation": "Look, even if the LORD were to make windows in heaven, could this really happen?",
+      "ref": "2Kgs 7:2",
+      "page": 2
+    },
+    {
+      "id": "q2",
+      "prompt": "Why had the Aramean army fled?",
+      "choices": [
+        "They ran out of food",
+        "The LORD made them hear the sound of a great army",
+        "Their king had died",
+        "A plague struck the camp"
+      ],
+      "answer": 1,
+      "explanation": "For the Lord had caused the Arameans to hear the sound of chariots, horses, and a great army",
+      "ref": "2Kgs 7:6",
+      "page": 3
+    },
+    {
+      "id": "q3",
+      "prompt": "What did the four lepers decide after they had eaten?",
+      "choices": [
+        "To keep the treasure",
+        "To follow the Arameans",
+        "To tell the king's household the good news",
+        "To stay in the camp"
+      ],
+      "answer": 2,
+      "explanation": "Today is a day of good news.",
+      "ref": "2Kgs 7:9",
+      "page": 3
+    },
+    {
+      "id": "q4",
+      "prompt": "Why did Elisha weep when he looked at Hazael?",
+      "choices": [
+        "Ben-hadad had died",
+        "Hazael had insulted him",
+        "He missed Elijah",
+        "He knew the evil Hazael would do to Israel"
+      ],
+      "answer": 3,
+      "explanation": "Because I know the evil you will do to the Israelites",
+      "ref": "2Kgs 8:12",
+      "page": 4
+    }
+  ],
+  "status": "draft"
+}

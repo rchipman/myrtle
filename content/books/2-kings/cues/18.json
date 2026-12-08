@@ -1,0 +1,78 @@
+{
+  "cues": [
+    {
+      "at": "1-3",
+      "to": "name:hezekiah"
+    },
+    {
+      "at": "4-8",
+      "to": "name:nehushtan"
+    },
+    {
+      "at": "9-12",
+      "to": "event:samaria-falls"
+    },
+    {
+      "at": "13-16",
+      "to": "event:lachish-besieged"
+    },
+    {
+      "at": "17-37",
+      "to": "event:rabshakeh-at-the-wall"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-8",
+      "title": "Hezekiah's reform",
+      "place": "jerusalem",
+      "cast": ["hezekiah"],
+      "notes": [
+        {
+          "at": "4",
+          "text": "Nehushtan sounds like the Hebrew words for bronze and snake. It was Moses' bronze snake from Numbers 21."
+        }
+      ]
+    },
+    {
+      "at": "9-12",
+      "title": "Samaria remembered",
+      "place": "samaria",
+      "cast": ["shalmaneser", "hoshea"],
+      "notes": [
+        {
+          "at": "10",
+          "text": "The fall of Samaria is told again here, now dated by Hezekiah's reign, to set the scene for Judah."
+        }
+      ]
+    },
+    {
+      "at": "13-16",
+      "title": "Gold from the doors",
+      "place": "lachish",
+      "cast": ["hezekiah", "sennacherib"],
+      "notes": [
+        {
+          "at": "16",
+          "text": "Hezekiah strips off the gold he himself had put on the Temple doors."
+        }
+      ]
+    },
+    {
+      "at": "17-37",
+      "title": "The Rabshakeh speaks",
+      "place": "jerusalem",
+      "cast": ["rabshakeh", "eliakim", "shebna", "joah"],
+      "notes": [
+        {
+          "at": "17",
+          "text": "The upper pool is the same spot where Isaiah met Ahaz in Isaiah 7:3."
+        },
+        {
+          "at": "26",
+          "text": "Aramaic was the language of diplomats. Hebrew was the people's language, so the Rabshakeh uses it on purpose."
+        }
+      ]
+    }
+  ]
+}

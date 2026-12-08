@@ -1,0 +1,39 @@
+{
+  "kind": "person",
+  "id": "merodach-baladan",
+  "name": "Merodach-baladan",
+  "say": {
+    "respell": "MAIR-uh-dak BAL-uh-dan"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "מְרֹדַךְ בַּלְאֲדָן",
+    "translit": "Merodakh Balʾadan"
+  },
+  "aliases": [],
+  "placeholder": "babylonian",
+  "summary": "King of Babylon who sent envoys and a gift to Hezekiah when he was ill. Hezekiah showed them all his treasures.",
+  "claims": [
+    {
+      "text": "Merodach-baladan sent letters and a gift to Hezekiah.",
+      "certainty": "scripture",
+      "refs": ["2Kgs 20:12"]
+    },
+    {
+      "text": "Isaiah warned that everything Hezekiah showed them would one day be carried to Babylon.",
+      "certainty": "scripture",
+      "refs": ["2Kgs 20:17"]
+    },
+    {
+      "text": "Marduk-apla-iddina II twice seized the throne of Babylon in revolt against Assyria.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-marduk-apla-iddina-ii"]
+    }
+  ],
+  "tags": {
+    "passages": ["2Kgs 20:12-19"],
+    "people": ["hezekiah", "isaiah"],
+    "places": ["babylon"]
+  },
+  "status": "draft"
+}

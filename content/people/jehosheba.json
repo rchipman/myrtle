@@ -1,0 +1,29 @@
+{
+  "kind": "person",
+  "id": "jehosheba",
+  "name": "Jehosheba",
+  "say": {
+    "respell": "jih-HOSH-uh-buh"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "יְהוֹשֶׁבַע",
+    "translit": "Yehoshevaʿ"
+  },
+  "aliases": ["Jehoshabeath"],
+  "placeholder": "woman",
+  "summary": "Daughter of King Joram of Judah and sister of Ahaziah. She rescued her infant nephew Joash from Athaliah and hid him.",
+  "claims": [
+    {
+      "text": "Jehosheba stole Joash away from the king's sons who were being murdered and hid him with his nurse.",
+      "certainty": "scripture",
+      "refs": ["2Kgs 11:2"]
+    }
+  ],
+  "tags": {
+    "passages": ["2Kgs 11:2-3"],
+    "people": ["joash", "athaliah", "ahaziah"],
+    "places": ["jerusalem-temple"]
+  },
+  "status": "draft"
+}

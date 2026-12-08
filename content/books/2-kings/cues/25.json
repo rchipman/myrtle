@@ -1,0 +1,90 @@
+{
+  "cues": [
+    {
+      "at": "1-7",
+      "to": "event:zedekiah-at-riblah"
+    },
+    {
+      "at": "8-17",
+      "to": "event:jerusalem-burned"
+    },
+    {
+      "at": "18-21",
+      "to": "idea:jerusalem-falls"
+    },
+    {
+      "at": "22-26",
+      "to": "event:gedaliah-at-mizpah"
+    },
+    {
+      "at": "27-30",
+      "to": "event:jehoiachin-released"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-7",
+      "title": "The wall is broken",
+      "place": "jerusalem",
+      "cast": ["zedekiah", "nebuchadnezzar"],
+      "notes": [
+        {
+          "at": "1",
+          "text": "The siege began on the tenth day of the tenth month. Jews still mark the day with a fast, the Tenth of Tevet."
+        }
+      ]
+    },
+    {
+      "at": "8-17",
+      "title": "The house of the LORD burns",
+      "place": "jerusalem",
+      "cast": ["nebuzaradan"],
+      "notes": [
+        {
+          "at": "8",
+          "text": "Jewish tradition mourns the burning on Tisha B'Av, the ninth of the fifth month. 2 Kings gives the seventh day, and Jeremiah 52:12 the tenth."
+        },
+        {
+          "at": "13",
+          "text": "The bronze pillars and the bronze Sea from Solomon's day are broken up and carried off as metal."
+        }
+      ]
+    },
+    {
+      "at": "18-21",
+      "title": "Taken to Riblah",
+      "place": "riblah",
+      "cast": ["seraiah", "zephaniah", "nebuzaradan"],
+      "notes": [
+        {
+          "at": "21",
+          "text": "So Judah went into exile, the writer says, in words much like those for Israel in 17:23."
+        }
+      ]
+    },
+    {
+      "at": "22-26",
+      "title": "Gedaliah",
+      "place": "mizpah",
+      "cast": ["gedaliah", "ishmael-2kgs-25-23"],
+      "notes": [
+        {
+          "at": "25",
+          "text": "Jews mark Gedaliah's death with a fast on the day after Rosh Hashanah."
+        }
+      ]
+    },
+    {
+      "at": "27-30",
+      "title": "A seat at the king's table",
+      "place": "babylon",
+      "cast": ["jehoiachin", "evil-merodach"],
+      "notes": [
+        {
+          "at": "27",
+          "text": "Evil-merodach is the Babylonian Amel-Marduk, son of Nebuchadnezzar. The name has nothing to do with the English word evil."
+        }
+      ]
+    }
+  ]
+}

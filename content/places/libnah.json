@@ -1,0 +1,39 @@
+{
+  "kind": "place",
+  "id": "libnah",
+  "name": "Libnah",
+  "say": {
+    "respell": "LIB-nuh"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "לִבְנָה",
+    "translit": "Livnah"
+  },
+  "aliases": [],
+  "placeholder": "place-israel",
+  "summary": "A town in the lowlands of Judah. It revolted against King Jehoram, and Sennacherib fought against it after taking Lachish.",
+  "claims": [
+    {
+      "text": "Libnah revolted at the same time as Edom.",
+      "certainty": "scripture",
+      "refs": ["2Kgs 8:22"]
+    },
+    {
+      "text": "The Rabshakeh found the king of Assyria fighting against Libnah.",
+      "certainty": "scripture",
+      "refs": ["2Kgs 19:8"]
+    }
+  ],
+  "tags": {
+    "passages": ["2Kgs 8:22", "2Kgs 19:8", "2Kgs 23:31"],
+    "people": ["sennacherib", "rabshakeh"]
+  },
+  "location": {
+    "lat": 31.629897,
+    "lon": 34.873472,
+    "confidence": "uncertain",
+    "sources": ["openbible-geocoding"]
+  },
+  "status": "draft"
+}

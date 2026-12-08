@@ -1,0 +1,45 @@
+{
+  "id": "elishas-last-arrows-quiz",
+  "idea": "elishas-last-arrows",
+  "book": "2-kings",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What did King Jehoash cry over the dying Elisha?",
+      "choices": [
+        "My father, my father, the chariots and horsemen of Israel!",
+        "My lord, the man of God!",
+        "Who will lead us now?",
+        "Bless me before you die!"
+      ],
+      "answer": 0,
+      "explanation": "My father, my father, the chariots and horsemen of Israel!",
+      "ref": "2Kgs 13:14",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "How many times did Jehoash strike the ground with the arrows?",
+      "choices": ["Once", "Three times", "Five times", "Seven times"],
+      "answer": 1,
+      "explanation": "So he struck the ground three times and stopped.",
+      "ref": "2Kgs 13:18",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "What happened when a dead man's body touched Elisha's bones?",
+      "choices": [
+        "The tomb shook",
+        "Fire came from the tomb",
+        "The man came to life and stood up",
+        "The raiders fled in fear"
+      ],
+      "answer": 2,
+      "explanation": "the man was revived and stood up on his feet.",
+      "ref": "2Kgs 13:21",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

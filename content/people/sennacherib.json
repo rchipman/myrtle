@@ -1,0 +1,52 @@
+{
+  "kind": "person",
+  "id": "sennacherib",
+  "name": "Sennacherib",
+  "say": {
+    "respell": "seh-NAK-uh-rib"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "סַנְחֵרִיב",
+    "translit": "Sanḥerib"
+  },
+  "aliases": [],
+  "placeholder": "babylonian",
+  "summary": "King of Assyria who invaded Judah, took Lachish and besieged Jerusalem in Hezekiah's day. He was killed by his own sons in Nineveh.",
+  "claims": [
+    {
+      "text": "Sennacherib attacked and captured all the fortified cities of Judah.",
+      "certainty": "scripture",
+      "refs": ["2Kgs 18:13"]
+    },
+    {
+      "text": "He sent the Rabshakeh from Lachish to demand Jerusalem's surrender.",
+      "certainty": "scripture",
+      "refs": ["2Kgs 18:17"]
+    },
+    {
+      "text": "He went home to Nineveh, and two of his sons killed him while he worshiped.",
+      "certainty": "scripture",
+      "refs": ["2Kgs 19:36-37"]
+    },
+    {
+      "text": "Sennacherib ruled Assyria from about 705 to 681 BC. His campaign against Judah is dated to about 701 BC.",
+      "certainty": "consensus",
+      "sources": [
+        "wikipedia-sennacherib",
+        "wikipedia-sennacheribs-campaign-in-the-levant"
+      ]
+    },
+    {
+      "text": "His palace at Nineveh had carved stone panels showing the siege of Lachish, now in the British Museum.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-lachish-reliefs"]
+    }
+  ],
+  "tags": {
+    "passages": ["2Kgs 18:13-19:37"],
+    "people": ["hezekiah", "rabshakeh", "tirhakah", "isaiah"],
+    "places": ["nineveh", "lachish", "jerusalem", "libnah"]
+  },
+  "status": "draft"
+}

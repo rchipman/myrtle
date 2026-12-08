@@ -1,0 +1,70 @@
+{
+  "cues": [
+    {
+      "at": "1-3",
+      "to": "name:athaliah"
+    },
+    {
+      "at": "4-12",
+      "to": "event:joash-crowned"
+    },
+    {
+      "at": "13-16",
+      "to": "idea:athaliah-and-joash"
+    },
+    {
+      "at": "17-21",
+      "to": "name:jehoiada"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-3",
+      "title": "A hidden prince",
+      "place": "jerusalem",
+      "cast": ["athaliah", "jehosheba", "joash"],
+      "notes": [
+        {
+          "at": "3",
+          "text": "Chronicles adds that Jehosheba was the wife of Jehoiada the priest (2 Chronicles 22:11)."
+        }
+      ]
+    },
+    {
+      "at": "4-12",
+      "title": "The seventh year",
+      "place": "jerusalem",
+      "cast": ["jehoiada", "joash"],
+      "notes": [
+        {
+          "at": "10",
+          "text": "The guards are armed with King David's own spears and shields, kept in the Temple."
+        }
+      ]
+    },
+    {
+      "at": "13-16",
+      "title": "Treason!",
+      "place": "jerusalem",
+      "cast": ["athaliah", "jehoiada", "joash"],
+      "notes": [
+        {
+          "at": "14",
+          "text": "The boy stands by the pillar, the spot where kings stood by custom."
+        }
+      ]
+    },
+    {
+      "at": "17-21",
+      "title": "A covenant renewed",
+      "place": "jerusalem",
+      "cast": ["jehoiada", "joash", "mattan"],
+      "notes": [
+        {
+          "at": "17",
+          "text": "There are two covenants here: one with the LORD, and one between the king and the people."
+        }
+      ]
+    }
+  ]
+}

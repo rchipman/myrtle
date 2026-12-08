@@ -1,0 +1,39 @@
+{
+  "kind": "person",
+  "id": "evil-merodach",
+  "name": "Evil-merodach",
+  "say": {
+    "respell": "EE-vul MAIR-uh-dak"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "אֱוִיל מְרֹדַךְ",
+    "translit": "ʾEvil Merodakh"
+  },
+  "aliases": ["Amel-Marduk"],
+  "placeholder": "babylonian",
+  "summary": "King of Babylon after Nebuchadnezzar. In his first year he freed Jehoiachin from prison and gave him a seat at the king's table.",
+  "claims": [
+    {
+      "text": "In the year he became king, Evil-merodach released Jehoiachin from prison.",
+      "certainty": "scripture",
+      "refs": ["2Kgs 25:27"]
+    },
+    {
+      "text": "Jehoiachin ate at the king's table for the rest of his life.",
+      "certainty": "scripture",
+      "refs": ["2Kgs 25:29"]
+    },
+    {
+      "text": "Amel-Marduk ruled Babylon about 562 to 560 BC and was killed in a coup.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-amel-marduk"]
+    }
+  ],
+  "tags": {
+    "passages": ["2Kgs 25:27-30"],
+    "people": ["jehoiachin", "nebuchadnezzar"],
+    "places": ["babylon"]
+  },
+  "status": "draft"
+}

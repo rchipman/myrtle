@@ -1,0 +1,78 @@
+{
+  "cues": [
+    {
+      "at": "1-7",
+      "to": "name:amaziah"
+    },
+    {
+      "at": "8-14",
+      "to": "event:battle-of-beth-shemesh"
+    },
+    {
+      "at": "15-22",
+      "to": "name:uzziah"
+    },
+    {
+      "at": "23-29",
+      "to": "name:jeroboam-2kgs-13-13"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-7",
+      "title": "Amaziah of Judah",
+      "place": "jerusalem",
+      "cast": ["amaziah"],
+      "notes": [
+        {
+          "at": "6",
+          "text": "Amaziah spares the killers' children, following Deuteronomy 24:16."
+        }
+      ]
+    },
+    {
+      "at": "8-14",
+      "title": "The thistle and the cedar",
+      "place": "beth-shemesh",
+      "cast": ["amaziah", "joash-2kgs-13-9"],
+      "notes": [
+        {
+          "at": "9",
+          "text": "Jehoash answers with a little story: a thistle asks a cedar for its daughter, and a wild beast tramples the thistle."
+        },
+        {
+          "at": "13",
+          "text": "Four hundred cubits of wall is about 600 feet."
+        }
+      ]
+    },
+    {
+      "at": "15-22",
+      "title": "Amaziah's end",
+      "place": "lachish",
+      "cast": ["amaziah", "uzziah"],
+      "notes": [
+        {
+          "at": "22",
+          "text": "Elath, on the Gulf of Aqaba, gave Judah a port on the Red Sea again."
+        }
+      ]
+    },
+    {
+      "at": "23-29",
+      "title": "Jeroboam II",
+      "place": "samaria",
+      "cast": ["jeroboam-2kgs-13-13", "jonah"],
+      "notes": [
+        {
+          "at": "25",
+          "text": "This Jonah son of Amittai is the prophet of the Book of Jonah."
+        },
+        {
+          "at": "28",
+          "text": "The prophets Amos and Hosea also spoke in Jeroboam's long reign (Amos 1:1, Hosea 1:1)."
+        }
+      ]
+    }
+  ]
+}

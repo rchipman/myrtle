@@ -1,0 +1,69 @@
+{
+  "cues": [
+    {
+      "at": "1-11",
+      "to": "name:jehu"
+    },
+    {
+      "at": "12-17",
+      "to": "name:jonadab"
+    },
+    {
+      "at": "18-28",
+      "to": "event:temple-of-baal-torn-down"
+    },
+    {
+      "at": "29-36",
+      "to": "idea:jehus-purge"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-11",
+      "title": "Letters to Samaria",
+      "place": "jezreel",
+      "cast": ["jehu"],
+      "notes": [
+        {
+          "at": "5",
+          "text": "The palace men give in at once. They know they cannot stand against the man who killed two kings."
+        }
+      ]
+    },
+    {
+      "at": "12-17",
+      "title": "Jonadab in the chariot",
+      "cast": ["jehu", "jonadab"],
+      "notes": [
+        {
+          "at": "15",
+          "text": "Jonadab's family, the Rechabites, later refuse wine and live in tents. Jeremiah 35 praises them for keeping his rules."
+        }
+      ]
+    },
+    {
+      "at": "18-28",
+      "title": "A trap for Baal",
+      "place": "samaria",
+      "cast": ["jehu", "jonadab"],
+      "notes": [
+        {
+          "at": "19",
+          "text": "Jehu promises a great sacrifice to Baal. The sacrifice turns out to be Baal's own servants."
+        }
+      ]
+    },
+    {
+      "at": "29-36",
+      "title": "Jehu's last years",
+      "place": "samaria",
+      "cast": ["jehu", "hazael", "jehoahaz"],
+      "notes": [
+        {
+          "at": "33",
+          "text": "Hazael takes the land east of the Jordan, from the Arnon Valley up through Gilead to Bashan."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "kind": "person",
+  "id": "jehu",
+  "name": "Jehu",
+  "say": {
+    "respell": "JEE-hyoo"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "יֵהוּא",
+    "translit": "Yehuʾ"
+  },
+  "aliases": [],
+  "placeholder": "man",
+  "summary": "An army commander anointed king of Israel at Elisha's word. He killed Joram, Ahaziah and Jezebel, wiped out Ahab's family and destroyed Baal worship in Israel.",
+  "claims": [
+    {
+      "text": "A young prophet anointed Jehu king at Ramoth-gilead and told him to strike down the house of Ahab.",
+      "certainty": "scripture",
+      "refs": ["2Kgs 9:6-7"]
+    },
+    {
+      "text": "Jehu shot Joram between the shoulders with an arrow.",
+      "certainty": "scripture",
+      "refs": ["2Kgs 9:24"]
+    },
+    {
+      "text": "Jehu eradicated Baal from Israel but kept the golden calves at Bethel and Dan.",
+      "certainty": "scripture",
+      "refs": ["2Kgs 10:28-29"]
+    },
+    {
+      "text": "An Assyrian monument, the Black Obelisk of Shalmaneser III, shows a king named as Jehu (Yaua) bowing before the Assyrian king. It is thought to be the earliest surviving picture of a biblical figure, though some scholars read the name as Jehoram.",
+      "certainty": "consensus",
+      "sources": [
+        "wikipedia-black-obelisk-of-shalmaneser-iii",
+        "wikipedia-jehu"
+      ]
+    },
+    {
+      "text": "Jehu reigned about 841 to 814 BC, on Edwin Thiele's dating.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-jehu"]
+    }
+  ],
+  "tags": {
+    "passages": ["2Kgs 9-10"],
+    "people": ["elisha", "joram", "ahaziah", "jezebel", "jehonadab"],
+    "places": ["jezreel", "samaria"]
+  },
+  "status": "draft"
+}

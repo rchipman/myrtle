@@ -1,0 +1,47 @@
+{
+  "id": "2-kings-chapter-12",
+  "book": "2-kings",
+  "chapter": 12,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "How long did Joash reign in Jerusalem?",
+      "choices": [
+        "Seven years",
+        "Forty years",
+        "Twenty-three years",
+        "Fifty-two years"
+      ],
+      "answer": 1,
+      "explanation": "he reigned in Jerusalem forty years.",
+      "ref": "2Kgs 12:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "Where did Jehoiada set the chest for the money?",
+      "choices": [
+        "At the city gate",
+        "In the palace",
+        "Beside the altar",
+        "By the Kidron"
+      ],
+      "answer": 2,
+      "explanation": "set it beside the altar",
+      "ref": "2Kgs 12:9"
+    },
+    {
+      "id": "q3",
+      "prompt": "Whom did Joash send the temple gold to, so he would leave Jerusalem?",
+      "choices": [
+        "Jehu",
+        "The king of Egypt",
+        "Mesha of Moab",
+        "Hazael king of Aram"
+      ],
+      "answer": 3,
+      "explanation": "he sent them to Hazael king of Aram.",
+      "ref": "2Kgs 12:18"
+    }
+  ],
+  "status": "draft"
+}

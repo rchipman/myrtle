@@ -1,0 +1,56 @@
+{
+  "kind": "person",
+  "id": "shalmaneser",
+  "name": "Shalmaneser",
+  "say": {
+    "respell": "shal-muh-NEE-zer"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "שַׁלְמַנְאֶסֶר",
+    "translit": "Shalmanʾeser"
+  },
+  "aliases": [],
+  "placeholder": "babylonian",
+  "summary": "King of Assyria who made Hoshea his vassal, then besieged Samaria for three years.",
+  "claims": [
+    {
+      "text": "Shalmaneser came up against Hoshea, who became his servant and paid tribute.",
+      "certainty": "scripture",
+      "refs": ["2Kgs 17:3"]
+    },
+    {
+      "text": "He marched against Samaria and besieged it for three years.",
+      "certainty": "scripture",
+      "refs": ["2Kgs 18:9-10"]
+    },
+    {
+      "text": "Shalmaneser V ruled Assyria from about 727 to 722 BC.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-shalmaneser-v"]
+    },
+    {
+      "text": "Which Assyrian king took Samaria is debated.",
+      "certainty": "debated",
+      "sources": ["wikipedia-shalmaneser-v", "wikipedia-sargon-ii"],
+      "positions": [
+        {
+          "label": "Shalmaneser V",
+          "text": "Many historians credit the capture to Shalmaneser V, about 722 BC.",
+          "sources": ["wikipedia-shalmaneser-v"]
+        },
+        {
+          "label": "Sargon II",
+          "text": "His successor Sargon II claimed in his own inscriptions to have taken the city and deported its people.",
+          "sources": ["wikipedia-sargon-ii"]
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "passages": ["2Kgs 17:3-6", "2Kgs 18:9-11"],
+    "people": ["hoshea"],
+    "places": ["samaria"]
+  },
+  "status": "draft"
+}

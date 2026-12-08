@@ -1,0 +1,54 @@
+{
+  "cues": [
+    {
+      "at": "1-7",
+      "to": "name:josiah"
+    },
+    {
+      "at": "8-13",
+      "to": "event:book-of-the-law-found"
+    },
+    {
+      "at": "14-20",
+      "to": "name:huldah"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-7",
+      "title": "Repairs at the Temple",
+      "place": "jerusalem",
+      "cast": ["josiah", "shaphan", "hilkiah"],
+      "notes": [
+        {
+          "at": "2",
+          "text": "Not turning aside to the right or the left echoes the king's law in Deuteronomy 17:20."
+        }
+      ]
+    },
+    {
+      "at": "8-13",
+      "title": "A book is found",
+      "place": "jerusalem",
+      "cast": ["hilkiah", "shaphan", "josiah"],
+      "notes": [
+        {
+          "at": "11",
+          "text": "Tearing clothes was a sign of grief or shock. Josiah hears how far Judah has wandered."
+        }
+      ]
+    },
+    {
+      "at": "14-20",
+      "title": "Huldah",
+      "place": "jerusalem",
+      "cast": ["huldah", "hilkiah", "ahikam", "shaphan"],
+      "notes": [
+        {
+          "at": "14",
+          "text": "The Second District was probably a newer part of Jerusalem, on the western hill."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "id": "2-kings-chapter-18",
+  "book": "2-kings",
+  "chapter": 18,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "How old was Hezekiah when he became king?",
+      "choices": ["Eight", "Sixteen", "Forty", "Twenty-five"],
+      "answer": 3,
+      "explanation": "He was twenty-five years old when he became king",
+      "ref": "2Kgs 18:2"
+    },
+    {
+      "id": "q2",
+      "prompt": "In which language did Hezekiah's officials ask the Rabshakeh to speak?",
+      "choices": ["Aramaic", "Hebrew", "Egyptian", "Greek"],
+      "answer": 0,
+      "explanation": "Please speak to your servants in Aramaic, since we understand it.",
+      "ref": "2Kgs 18:26"
+    },
+    {
+      "id": "q3",
+      "prompt": "How did the people answer the Rabshakeh?",
+      "choices": [
+        "They shouted back",
+        "They remained silent",
+        "They threw stones",
+        "They opened the gates"
+      ],
+      "answer": 1,
+      "explanation": "But the people remained silent and did not answer a word",
+      "ref": "2Kgs 18:36"
+    }
+  ],
+  "status": "draft"
+}

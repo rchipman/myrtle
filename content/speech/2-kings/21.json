@@ -1,0 +1,39 @@
+{
+  "book": "2-kings",
+  "chapter": 21,
+  "quotes": [
+    {
+      "id": "q1",
+      "from": [4, 81],
+      "to": [4, 115],
+      "text": "“In Jerusalem I will put My Name.”",
+      "checked": true,
+      "who": "lord"
+    },
+    {
+      "id": "q2",
+      "from": [7, 141],
+      "to": [8, 215],
+      "text": "“In this temple and in Jerusalem, which I have chosen out of all the tribes of Israel, I will establish My Name forever. I will never again cause the feet of the Israelites to wander from the land that I gave to their fathers, if only they are careful to do all I have commanded them—the whole Law that My servant Moses commanded them.”",
+      "checked": true,
+      "who": "lord"
+    },
+    {
+      "id": "q3",
+      "from": [11, 0],
+      "to": [15, 132],
+      "text": "“Since Manasseh king of Judah has committed all these abominations, acting more wickedly than the Amorites who preceded him, and with his idols has caused Judah to sin, this is what the LORD, the God of Israel, says: ‘Behold, I am bringing such calamity upon Jerusalem and Judah that the news will reverberate in the ears of all who hear it. I will stretch out over Jerusalem the measuring line used against Samaria and the plumb line used against the house of Ahab, and I will wipe out Jerusalem as one wipes out a bowl—wiping it and turning it upside down. So I will forsake the remnant of My inheritance and deliver them into the hands of their enemies. And they will become plunder and spoil to all their enemies, because they have done evil in My sight and have provoked Me to anger from the day their fathers came out of Egypt until this day.’”",
+      "checked": true,
+      "who": "lord"
+    },
+    {
+      "id": "q4",
+      "from": [12, 48],
+      "to": [15, 131],
+      "text": "‘Behold, I am bringing such calamity upon Jerusalem and Judah that the news will reverberate in the ears of all who hear it. I will stretch out over Jerusalem the measuring line used against Samaria and the plumb line used against the house of Ahab, and I will wipe out Jerusalem as one wipes out a bowl—wiping it and turning it upside down. So I will forsake the remnant of My inheritance and deliver them into the hands of their enemies. And they will become plunder and spoil to all their enemies, because they have done evil in My sight and have provoked Me to anger from the day their fathers came out of Egypt until this day.’",
+      "checked": true,
+      "within": "q3",
+      "who": "lord"
+    }
+  ]
+}

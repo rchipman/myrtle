@@ -1,0 +1,59 @@
+{
+  "id": "the-shunammite-woman-quiz",
+  "idea": "the-shunammite-woman",
+  "book": "2-kings",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What did the widow have in her house?",
+      "choices": [
+        "A jar of oil",
+        "A bag of silver",
+        "A field of barley",
+        "Two goats"
+      ],
+      "answer": 0,
+      "explanation": "Your servant has nothing in the house but a jar of oil.",
+      "ref": "2Kgs 4:2",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What did the woman of Shunem make for Elisha?",
+      "choices": [
+        "A tent by the well",
+        "A small room upstairs",
+        "An altar of stones",
+        "A stable for his donkey"
+      ],
+      "answer": 1,
+      "explanation": "Please let us make a small room upstairs and put in it a bed, a table, a chair, and a lamp for him. Then when he comes to us, he can stay there.",
+      "ref": "2Kgs 4:10",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "When her son died, what did the Shunammite tell Gehazi?",
+      "choices": [
+        "Bring Elisha quickly",
+        "My son is dead",
+        "Everything is all right",
+        "I want to see the king"
+      ],
+      "answer": 2,
+      "explanation": "Everything is all right.",
+      "ref": "2Kgs 4:26",
+      "page": 3
+    },
+    {
+      "id": "q4",
+      "prompt": "How many men did twenty loaves feed?",
+      "choices": ["Fifty", "Five thousand", "Twelve", "A hundred"],
+      "answer": 3,
+      "explanation": "How am I to set twenty loaves before a hundred men?",
+      "ref": "2Kgs 4:43",
+      "page": 4
+    }
+  ],
+  "status": "draft"
+}

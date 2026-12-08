@@ -1,0 +1,66 @@
+{
+  "cues": [
+    {
+      "at": "1-3",
+      "to": "name:joram"
+    },
+    {
+      "at": "4-8",
+      "to": "name:mesha-2kgs-3-4"
+    },
+    {
+      "at": "9-19",
+      "to": "name:elisha"
+    },
+    {
+      "at": "20-25",
+      "to": "event:water-red-as-blood"
+    },
+    {
+      "at": "26-27",
+      "to": "idea:elisha-and-the-bears"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-8",
+      "title": "Moab breaks away",
+      "place": "samaria",
+      "cast": ["joram", "mesha-2kgs-3-4", "jehoshaphat"],
+      "notes": [
+        {
+          "at": "4",
+          "text": "A stone found at Dhiban in Jordan in 1868, the Mesha Stele, tells Mesha's own side of his war with Israel."
+        }
+      ]
+    },
+    {
+      "at": "9-19",
+      "title": "No water in the wilderness",
+      "place": "edom",
+      "cast": ["joram", "jehoshaphat", "elisha"],
+      "notes": [
+        {
+          "at": "15",
+          "text": "Music to stir a prophet goes back to Saul's day, when prophets came down a hill with harp and flute (1 Samuel 10:5)."
+        }
+      ]
+    },
+    {
+      "at": "20-27",
+      "title": "Red water and a wall",
+      "place": "moab",
+      "cast": ["mesha-2kgs-3-4"],
+      "notes": [
+        {
+          "at": "25",
+          "text": "Kir-haraseth was Moab's strong city. It is often linked with Kerak in Jordan."
+        },
+        {
+          "at": "27",
+          "text": "Readers differ on whose fury fell on Israel: Moab's god's, Israel's God's, or the horror of Israel's own soldiers."
+        }
+      ]
+    }
+  ]
+}

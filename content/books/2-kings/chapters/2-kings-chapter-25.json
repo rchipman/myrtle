@@ -1,0 +1,32 @@
+{
+  "id": "2-kings-chapter-25",
+  "book": "2-kings",
+  "chapter": 25,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "In which year of Zedekiah did Nebuchadnezzar march against Jerusalem?",
+      "choices": ["The ninth", "The first", "The eleventh", "The twentieth"],
+      "answer": 0,
+      "explanation": "So in the ninth year of Zedekiah's reign",
+      "ref": "2Kgs 25:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "Where was Zedekiah brought to the king of Babylon?",
+      "choices": ["Babylon", "Riblah", "Mizpah", "Damascus"],
+      "answer": 1,
+      "explanation": "brought him up to the king of Babylon at Riblah",
+      "ref": "2Kgs 25:6"
+    },
+    {
+      "id": "q3",
+      "prompt": "Whom did Nebuchadnezzar appoint over the people left in Judah?",
+      "choices": ["Ishmael", "Nebuzaradan", "Gedaliah", "Seraiah"],
+      "answer": 2,
+      "explanation": "Nebuchadnezzar king of Babylon appointed Gedaliah son of Ahikam",
+      "ref": "2Kgs 25:22"
+    }
+  ],
+  "status": "draft"
+}

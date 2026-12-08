@@ -1,0 +1,54 @@
+{
+  "id": "assyria-comes-west-quiz",
+  "idea": "assyria-comes-west",
+  "book": "2-kings",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Through which prophet did the LORD promise Jeroboam II's victories?",
+      "choices": ["Elisha", "Isaiah", "Micaiah", "Jonah son of Amittai"],
+      "answer": 3,
+      "explanation": "through His servant Jonah son of Amittai",
+      "ref": "2Kgs 14:25",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What did Menahem give Pul king of Assyria?",
+      "choices": [
+        "A thousand talents of silver",
+        "His daughter in marriage",
+        "The city of Samaria",
+        "Horses and chariots"
+      ],
+      "answer": 0,
+      "explanation": "Menahem gave Pul a thousand talents of silver",
+      "ref": "2Kgs 15:19",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "What did Ahaz call himself in his message to Tiglath-pileser?",
+      "choices": [
+        "Your brother and friend",
+        "Your servant and your son",
+        "King of all Israel",
+        "Servant of the LORD"
+      ],
+      "answer": 1,
+      "explanation": "I am your servant and your son.",
+      "ref": "2Kgs 16:7",
+      "page": 3
+    },
+    {
+      "id": "q4",
+      "prompt": "What did Ahaz copy after visiting Damascus?",
+      "choices": ["A palace", "A statue of Baal", "An altar", "A city wall"],
+      "answer": 2,
+      "explanation": "King Ahaz sent Uriah the priest a model of the altar",
+      "ref": "2Kgs 16:10",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

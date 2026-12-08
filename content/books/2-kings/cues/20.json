@@ -1,0 +1,54 @@
+{
+  "cues": [
+    {
+      "at": "1-11",
+      "to": "idea:fifteen-more-years"
+    },
+    {
+      "at": "12-19",
+      "to": "name:merodach-baladan"
+    },
+    {
+      "at": "20-21",
+      "to": "event:hezekiahs-tunnel"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-11",
+      "title": "The shadow goes back",
+      "place": "jerusalem",
+      "cast": ["hezekiah", "isaiah"],
+      "notes": [
+        {
+          "at": "11",
+          "text": "The stairway of Ahaz was probably a set of steps whose shadow marked the time of day."
+        }
+      ]
+    },
+    {
+      "at": "12-19",
+      "title": "Envoys from Babylon",
+      "place": "jerusalem",
+      "cast": ["hezekiah", "merodach-baladan", "isaiah"],
+      "notes": [
+        {
+          "at": "12",
+          "text": "Merodach-baladan was fighting to keep Babylon free of Assyria. Many readers think he wanted Hezekiah as an ally."
+        }
+      ]
+    },
+    {
+      "at": "20-21",
+      "title": "Hezekiah's end",
+      "place": "jerusalem",
+      "cast": ["hezekiah", "manasseh-2kgs-20-21"],
+      "notes": [
+        {
+          "at": "20",
+          "text": "The tunnel, about a third of a mile long, still carries water from the Gihon spring to the Pool of Siloam."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "id": "the-book-of-the-law",
+  "book": "2-kings",
+  "arc": "hezekiah-to-josiah",
+  "order": 16,
+  "title": "The book of the law",
+  "body": [
+    "Josiah becomes king at eight. In his eighteenth year he sends Shaphan the scribe to the temple to pay the workers who are repairing it. There the high priest Hilkiah says, I have found the **Book of the Law** in the house of the LORD! Shaphan reads it to the king, and Josiah tears his clothes. Great is the LORD's anger, he says, because our fathers have not obeyed this book.",
+    "He sends his officials to Huldah the prophetess. She says disaster will come on Jerusalem, as the book says. But because Josiah's heart was tender and he humbled himself and wept, it will not come in his days.",
+    "Josiah gathers all the people, reads the whole book aloud, and makes a covenant before the LORD. Then he cleans out the temple, tears down the high places and the altar at Bethel, removes the mediums and idols, and keeps a Passover like none since the judges. No king before or after him turned to the LORD with all his heart, soul and strength like him.",
+    "But it is not enough to turn away the LORD's anger over Manasseh. In 609 BC Pharaoh Neco marches north, Josiah goes out to meet him, and Neco kills him at Megiddo."
+  ],
+  "heads": ["Huldah speaks", "A king like no other", "Death at Megiddo"],
+  "verses": ["2Kgs 22:1-13", "2Kgs 22:14-20", "2Kgs 23:1-25", "2Kgs 23:26-30"],
+  "deeper": [
+    "Rashi, the medieval Jewish commentator, says the scroll had been hidden under stones in the days of Ahaz, when Ahaz tried to burn the Torah.",
+    "The Talmud calls Huldah a prophetess. It asks why she was consulted when Jeremiah was alive, and answers that she was his relative and he did not object (Megillah 14b).",
+    "Matthew Henry, an English Christian commentator, thinks the people had been living by short summaries of the law, so the full book had been forgotten until it was found.",
+    "In 1805 the German scholar Wilhelm de Wette argued that the book found was an early form of Deuteronomy, written not long before. This became the leading view for many scholars. Some date it to Hezekiah's time or later, and others think the story of the finding was mostly written later."
+  ],
+  "quotes": [
+    {
+      "ref": "2Kgs 22:8",
+      "translation": "BSB",
+      "text": "Then Hilkiah the high priest said to Shaphan the scribe, “I have found the Book of the Law in the house of the LORD!” And he gave it to Shaphan, who read it."
+    },
+    {
+      "ref": "2Kgs 23:25",
+      "translation": "BSB",
+      "text": "Neither before nor after Josiah was there any king like him, who turned to the LORD with all his heart and with all his soul and with all his strength, according to all the Law of Moses."
+    },
+    {
+      "ref": "2Kgs 23:3",
+      "translation": "BSB",
+      "text": "So the king stood by the pillar and made a covenant before the LORD to follow the LORD and to keep His commandments, decrees, and statutes with all his heart and all his soul, and to carry out the words of the covenant that were written in this book. And all the people entered into the covenant."
+    }
+  ],
+  "whereToRead": ["2Kgs 22:1-23:30", "2Chr 34:1-35:27", "Deut 17:18-20"],
+  "claims": [
+    {
+      "text": "Hilkiah the high priest found the Book of the Law in the house of the LORD.",
+      "certainty": "scripture",
+      "refs": ["2Kgs 22:8"]
+    },
+    {
+      "text": "Huldah the prophetess said the disaster would not come in Josiah's days.",
+      "certainty": "scripture",
+      "refs": ["2Kgs 22:14-20"]
+    },
+    {
+      "text": "Josiah read the Book of the Covenant to all the people and made a covenant before the LORD.",
+      "certainty": "scripture",
+      "refs": ["2Kgs 23:2-3"]
+    },
+    {
+      "text": "Pharaoh Neco killed Josiah at Megiddo.",
+      "certainty": "scripture",
+      "refs": ["2Kgs 23:29"]
+    },
+    {
+      "text": "Rashi says the scroll had been hidden under stones when Ahaz burned the Torah.",
+      "certainty": "tradition",
+      "sources": ["rashi-2-kings-22-8"]
+    },
+    {
+      "text": "The Talmud says Huldah was a relative of Jeremiah, so he did not object to her prophesying.",
+      "certainty": "tradition",
+      "sources": ["talmud-megillah-14b"]
+    },
+    {
+      "text": "What was the book found in the temple?",
+      "certainty": "debated",
+      "sources": [
+        "wikipedia-book-of-deuteronomy",
+        "wikipedia-josiah",
+        "wikipedia-wilhelm-de-wette",
+        "matthew-henry-2-kings-22"
+      ],
+      "positions": [
+        {
+          "label": "An old book of Moses, rediscovered",
+          "text": "Traditional Jewish and Christian readers take it as a copy of the law of Moses that had been lost or neglected. Matthew Henry thinks people had been using summaries instead.",
+          "sources": ["rashi-2-kings-22-8", "matthew-henry-2-kings-22"]
+        },
+        {
+          "label": "Early Deuteronomy, newly written",
+          "text": "Since de Wette in 1805, many scholars have held that it was an early form of Deuteronomy written in the 600s BC.",
+          "sources": [
+            "wikipedia-book-of-deuteronomy",
+            "wikipedia-wilhelm-de-wette"
+          ]
+        },
+        {
+          "label": "A story told later",
+          "text": "Some recent scholars think the account of the finding was mostly written later, during the long making of Deuteronomy, rather than as a record of the event.",
+          "sources": ["wikipedia-josiah"]
+        }
+      ]
+    },
+    {
+      "text": "Pharaoh Necho II marched north in 609 BC to help the collapsing Assyrian empire.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-josiah", "wikipedia-battle-of-megiddo-609-bc"]
+    }
+  ],
+  "tags": {
+    "passages": ["2Kgs 22:1-23:30"],
+    "people": ["josiah", "hilkiah", "shaphan", "huldah", "neco"],
+    "places": ["jerusalem", "bethel", "megiddo"],
+    "themes": ["law", "covenant", "passover"]
+  },
+  "card": {
+    "summary": "Workers fixing the temple find a lost book of the law. Young King Josiah hears it, tears his clothes and leads a sweeping reform.",
+    "quote": 0
+  },
+  "status": "draft"
+}

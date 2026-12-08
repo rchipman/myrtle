@@ -1,0 +1,58 @@
+{
+  "cues": [
+    {
+      "at": "1-4",
+      "to": "word:tribute"
+    },
+    {
+      "at": "5-6",
+      "to": "event:samaria-falls"
+    },
+    {
+      "at": "7-23",
+      "to": "idea:the-fall-of-samaria"
+    },
+    {
+      "at": "24-41",
+      "to": "thing",
+      "title": "New people in Samaria",
+      "text": "Assyria settles people from Babylon, Cuthah, Hamath and other cities in Israel's towns. They worship the LORD alongside their own gods."
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-6",
+      "title": "Hoshea's last years",
+      "place": "samaria",
+      "cast": ["hoshea", "shalmaneser"],
+      "notes": [
+        {
+          "at": "4",
+          "text": "No pharaoh named So is known. Some readers take it as the city of Sais in Egypt rather than a king."
+        }
+      ]
+    },
+    {
+      "at": "7-23",
+      "title": "Why it happened",
+      "place": "samaria",
+      "notes": [
+        {
+          "at": "16",
+          "text": "The list of sins reaches back to the golden calves Jeroboam made some two hundred years before."
+        }
+      ]
+    },
+    {
+      "at": "24-41",
+      "title": "A priest sent back",
+      "place": "bethel",
+      "notes": [
+        {
+          "at": "28",
+          "text": "A priest from the exiles is sent back to Bethel to teach the newcomers how to worship the LORD."
+        }
+      ]
+    }
+  ]
+}

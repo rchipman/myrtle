@@ -1,0 +1,60 @@
+{
+  "cues": [
+    {
+      "at": "1-4",
+      "to": "name:ahaz"
+    },
+    {
+      "at": "5-9",
+      "to": "event:damascus-falls"
+    },
+    {
+      "at": "10-18",
+      "to": "thing",
+      "title": "The altar from Damascus",
+      "text": "Ahaz sees an altar in Damascus and has Uriah the priest build a copy. The old bronze altar is moved aside for it."
+    },
+    {
+      "at": "19-20",
+      "to": "idea:assyria-comes-west"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-4",
+      "title": "Ahaz of Judah",
+      "place": "jerusalem",
+      "cast": ["ahaz"],
+      "notes": [
+        {
+          "at": "3",
+          "text": "Burning a child as an offering is what the law calls a practice of the nations (Deuteronomy 18:10)."
+        }
+      ]
+    },
+    {
+      "at": "5-9",
+      "title": "Help from Assyria",
+      "place": "jerusalem",
+      "cast": ["ahaz", "rezin", "pekah", "tiglath-pileser"],
+      "notes": [
+        {
+          "at": "7",
+          "text": "Ahaz calls himself the Assyrian king's servant and son, the language of a vassal."
+        }
+      ]
+    },
+    {
+      "at": "10-20",
+      "title": "A new altar",
+      "place": "jerusalem",
+      "cast": ["ahaz", "uriah-2kgs-16-10", "tiglath-pileser"],
+      "notes": [
+        {
+          "at": "18",
+          "text": "Ahaz removes the Sabbath canopy and the royal entryway because of Assyria. Readers are unsure what they were."
+        }
+      ]
+    }
+  ]
+}

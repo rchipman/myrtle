@@ -1,0 +1,49 @@
+{
+  "kind": "person",
+  "id": "joram",
+  "name": "Joram",
+  "say": {
+    "respell": "JOR-um"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "יוֹרָם",
+    "translit": "Yoram"
+  },
+  "aliases": ["Jehoram"],
+  "placeholder": "man",
+  "summary": "Son of Ahab and king of Israel, also called Jehoram. Elisha helped him against Moab and Aram. Jehu shot him at Jezreel.",
+  "claims": [
+    {
+      "text": "Jehoram son of Ahab became king over Israel in Samaria.",
+      "certainty": "scripture",
+      "refs": ["2Kgs 3:1"]
+    },
+    {
+      "text": "He marched with Judah and Edom against Moab.",
+      "certainty": "scripture",
+      "refs": ["2Kgs 3:6-9"]
+    },
+    {
+      "text": "He was wounded by the Arameans and went to Jezreel to recover.",
+      "certainty": "scripture",
+      "refs": ["2Kgs 8:29"]
+    },
+    {
+      "text": "Jehu shot him between the shoulders.",
+      "certainty": "scripture",
+      "refs": ["2Kgs 9:24"]
+    },
+    {
+      "text": "He reigned about 852 to 841 BC, on Edwin Thiele's dating.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-jehoram-of-israel"]
+    }
+  ],
+  "tags": {
+    "passages": ["2Kgs 3", "2Kgs 8:28-29", "2Kgs 9:14-26"],
+    "people": ["ahab", "jezebel", "jehu", "elisha"],
+    "places": ["samaria", "jezreel"]
+  },
+  "status": "draft"
+}

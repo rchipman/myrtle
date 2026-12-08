@@ -1,0 +1,394 @@
+{
+  "book": "2-kings",
+  "chapter": 4,
+  "quotes": [
+    {
+      "id": "q1",
+      "from": [1, 69],
+      "to": [1, 223],
+      "text": "“Your servant, my husband, is dead, and you know that your servant feared the LORD. And now his creditor is coming to take my two children as his slaves!”",
+      "checked": true,
+      "label": "a widow"
+    },
+    {
+      "id": "q2",
+      "from": [2, 0],
+      "to": [2, 21],
+      "text": "“How can I help you?”",
+      "checked": true,
+      "who": "elisha"
+    },
+    {
+      "id": "q3",
+      "from": [2, 36],
+      "to": [2, 77],
+      "text": "“Tell me, what do you have in the house?”",
+      "checked": true,
+      "who": "elisha"
+    },
+    {
+      "id": "q4",
+      "from": [2, 92],
+      "to": [2, 149],
+      "text": "“Your servant has nothing in the house but a jar of oil.”",
+      "checked": true,
+      "label": "the widow"
+    },
+    {
+      "id": "q5",
+      "from": [3, 0],
+      "to": [3, 5],
+      "text": "“Go,”",
+      "checked": true,
+      "who": "elisha"
+    },
+    {
+      "id": "q6",
+      "from": [3, 19],
+      "to": [4, 119],
+      "text": "“borrow empty jars from all your neighbors. Do not gather just a few. Then go inside, shut the door behind you and your sons, and pour oil into all these jars, setting the full ones aside.”",
+      "checked": true,
+      "who": "elisha"
+    },
+    {
+      "id": "q7",
+      "from": [6, 50],
+      "to": [6, 69],
+      "text": "“Bring me another.”",
+      "checked": true,
+      "label": "the widow"
+    },
+    {
+      "id": "q8",
+      "from": [6, 86],
+      "to": [6, 111],
+      "text": "“There are no more jars.”",
+      "checked": true,
+      "label": "her son"
+    },
+    {
+      "id": "q9",
+      "from": [7, 47],
+      "to": [7, 135],
+      "text": "“Go, sell the oil, and pay your debt. Then you and your sons can live on the remainder.”",
+      "checked": true,
+      "who": "elisha"
+    },
+    {
+      "id": "q10",
+      "from": [9, 36],
+      "to": [10, 145],
+      "text": "“Behold, now I know that the one who often comes our way is a holy man of God. Please let us make a small room upstairs and put in it a bed, a table, a chair, and a lamp for him. Then when he comes to us, he can stay there.”",
+      "checked": true,
+      "label": "the Shunammite woman"
+    },
+    {
+      "id": "q11",
+      "from": [12, 35],
+      "to": [12, 63],
+      "text": "“Call the Shunammite woman.”",
+      "checked": true,
+      "who": "elisha"
+    },
+    {
+      "id": "q12",
+      "from": [13, 27],
+      "to": [13, 186],
+      "text": "“Now tell her, ‘Look, you have gone to all this trouble for us. What can we do for you? Can we speak on your behalf to the king or the commander of the army?’”",
+      "checked": true,
+      "who": "elisha"
+    },
+    {
+      "id": "q13",
+      "from": [13, 42],
+      "to": [13, 185],
+      "text": "‘Look, you have gone to all this trouble for us. What can we do for you? Can we speak on your behalf to the king or the commander of the army?’",
+      "checked": true,
+      "within": "q12",
+      "who": "elisha"
+    },
+    {
+      "id": "q14",
+      "from": [13, 187],
+      "to": [13, 223],
+      "text": "“I have a home among my own people,”",
+      "checked": true,
+      "label": "the Shunammite woman"
+    },
+    {
+      "id": "q15",
+      "from": [14, 13],
+      "to": [14, 48],
+      "text": "“Then what should be done for her?”",
+      "checked": true,
+      "who": "elisha"
+    },
+    {
+      "id": "q16",
+      "from": [14, 49],
+      "to": [14, 72],
+      "text": "“Well, she has no son,”",
+      "checked": true,
+      "who": "gehazi"
+    },
+    {
+      "id": "q17",
+      "from": [14, 89],
+      "to": [14, 114],
+      "text": "“and her husband is old.”",
+      "checked": true,
+      "who": "gehazi"
+    },
+    {
+      "id": "q18",
+      "from": [15, 0],
+      "to": [15, 11],
+      "text": "“Call her,”",
+      "checked": true,
+      "who": "elisha"
+    },
+    {
+      "id": "q19",
+      "from": [16, 21],
+      "to": [16, 80],
+      "text": "“At this time next year, you will hold a son in your arms.”",
+      "checked": true,
+      "who": "elisha"
+    },
+    {
+      "id": "q20",
+      "from": [16, 81],
+      "to": [16, 95],
+      "text": "“No, my lord,”",
+      "checked": true,
+      "label": "the Shunammite woman"
+    },
+    {
+      "id": "q21",
+      "from": [16, 106],
+      "to": [16, 153],
+      "text": "“Do not lie to your maidservant, O man of God.”",
+      "checked": true,
+      "label": "the Shunammite woman"
+    },
+    {
+      "id": "q22",
+      "from": [19, 0],
+      "to": [19, 19],
+      "text": "“My head! My head!”",
+      "checked": true,
+      "label": "the boy"
+    },
+    {
+      "id": "q23",
+      "from": [19, 79],
+      "to": [19, 105],
+      "text": "“Carry him to his mother.”",
+      "checked": true,
+      "label": "the boy's father"
+    },
+    {
+      "id": "q24",
+      "from": [22, 43],
+      "to": [22, 155],
+      "text": "“Please send me one of the servants and one of the donkeys, that I may go quickly to the man of God and return.”",
+      "checked": true,
+      "label": "the Shunammite woman"
+    },
+    {
+      "id": "q25",
+      "from": [23, 0],
+      "to": [23, 32],
+      "text": "“Why would you go to him today?”",
+      "checked": true,
+      "label": "her husband"
+    },
+    {
+      "id": "q26",
+      "from": [23, 45],
+      "to": [23, 81],
+      "text": "“It is not a New Moon or a Sabbath.”",
+      "checked": true,
+      "label": "her husband"
+    },
+    {
+      "id": "q27",
+      "from": [23, 82],
+      "to": [23, 108],
+      "text": "“Everything is all right,”",
+      "checked": true,
+      "label": "the Shunammite woman"
+    },
+    {
+      "id": "q28",
+      "from": [24, 50],
+      "to": [24, 112],
+      "text": "“Drive onward; do not slow the pace for me unless I tell you.”",
+      "checked": true,
+      "label": "the Shunammite woman"
+    },
+    {
+      "id": "q29",
+      "from": [25, 133],
+      "to": [26, 113],
+      "text": "“Look, there is the Shunammite woman. Please run out now to meet her and ask, ‘Are you all right? Is your husband all right? Is your child all right?’”",
+      "checked": true,
+      "who": "elisha"
+    },
+    {
+      "id": "q30",
+      "from": [26, 40],
+      "to": [26, 112],
+      "text": "‘Are you all right? Is your husband all right? Is your child all right?’",
+      "checked": true,
+      "within": "q29",
+      "who": "elisha"
+    },
+    {
+      "id": "q31",
+      "from": [26, 132],
+      "to": [26, 158],
+      "text": "“Everything is all right.”",
+      "checked": true,
+      "label": "the Shunammite woman"
+    },
+    {
+      "id": "q32",
+      "from": [27, 132],
+      "to": [27, 240],
+      "text": "“Leave her alone, for her soul is in deep distress, and the LORD has hidden it from me and has not told me.”",
+      "checked": true,
+      "who": "elisha"
+    },
+    {
+      "id": "q33",
+      "from": [28, 15],
+      "to": [28, 85],
+      "text": "“Did I ask you for a son, my lord? Didn’t I say, ‘Do not deceive me?’”",
+      "checked": true,
+      "label": "the Shunammite woman"
+    },
+    {
+      "id": "q34",
+      "from": [28, 64],
+      "to": [28, 84],
+      "text": "‘Do not deceive me?’",
+      "checked": true,
+      "within": "q33",
+      "label": "the Shunammite woman"
+    },
+    {
+      "id": "q35",
+      "from": [29, 26],
+      "to": [29, 204],
+      "text": "“Tie up your garment, take my staff in your hand, and go! If you meet anyone, do not greet him, and if anyone greets you, do not answer him. Then lay my staff on the boy’s face.”",
+      "checked": true,
+      "who": "elisha"
+    },
+    {
+      "id": "q36",
+      "from": [30, 32],
+      "to": [30, 109],
+      "text": "“As surely as the LORD lives and as you yourself live, I will not leave you.”",
+      "checked": true,
+      "label": "the Shunammite woman"
+    },
+    {
+      "id": "q37",
+      "from": [31, 148],
+      "to": [31, 175],
+      "text": "“The boy has not awakened.”",
+      "checked": true,
+      "who": "gehazi"
+    },
+    {
+      "id": "q38",
+      "from": [36, 33],
+      "to": [36, 61],
+      "text": "“Call the Shunammite woman.”",
+      "checked": true,
+      "who": "elisha"
+    },
+    {
+      "id": "q39",
+      "from": [36, 111],
+      "to": [36, 130],
+      "text": "“Pick up your son.”",
+      "checked": true,
+      "who": "elisha"
+    },
+    {
+      "id": "q40",
+      "from": [38, 144],
+      "to": [38, 215],
+      "text": "“Put on the large pot and boil some stew for the sons of the prophets.”",
+      "checked": true,
+      "who": "elisha"
+    },
+    {
+      "id": "q41",
+      "from": [40, 89],
+      "to": [40, 131],
+      "text": "“There is death in the pot, O man of God!”",
+      "checked": true,
+      "label": "the sons of the prophets"
+    },
+    {
+      "id": "q42",
+      "from": [41, 18],
+      "to": [41, 35],
+      "text": "“Get some flour.”",
+      "checked": true,
+      "who": "elisha"
+    },
+    {
+      "id": "q43",
+      "from": [41, 71],
+      "to": [41, 107],
+      "text": "“Pour it out for the people to eat.”",
+      "checked": true,
+      "who": "elisha"
+    },
+    {
+      "id": "q44",
+      "from": [42, 125],
+      "to": [42, 156],
+      "text": "“Give it to the people to eat,”",
+      "checked": true,
+      "who": "elisha"
+    },
+    {
+      "id": "q45",
+      "from": [43, 23],
+      "to": [43, 76],
+      "text": "“How am I to set twenty loaves before a hundred men?”",
+      "checked": true,
+      "label": "his servant"
+    },
+    {
+      "id": "q46",
+      "from": [43, 77],
+      "to": [43, 108],
+      "text": "“Give it to the people to eat,”",
+      "checked": true,
+      "who": "elisha"
+    },
+    {
+      "id": "q47",
+      "from": [43, 122],
+      "to": [43, 196],
+      "text": "“for this is what the LORD says: ‘They will eat and have some left over.’”",
+      "checked": true,
+      "who": "elisha"
+    },
+    {
+      "id": "q48",
+      "from": [43, 155],
+      "to": [43, 195],
+      "text": "‘They will eat and have some left over.’",
+      "checked": true,
+      "within": "q47",
+      "who": "lord"
+    }
+  ]
+}

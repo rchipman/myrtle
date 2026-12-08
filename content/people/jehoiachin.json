@@ -1,0 +1,44 @@
+{
+  "kind": "person",
+  "id": "jehoiachin",
+  "name": "Jehoiachin",
+  "say": {
+    "respell": "jih-HOY-uh-kin"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "יְהוֹיָכִין",
+    "translit": "Yehoyakhin"
+  },
+  "aliases": ["Jeconiah", "Coniah"],
+  "placeholder": "man",
+  "summary": "King of Judah for three months before he surrendered to Nebuchadnezzar and was taken to Babylon. Thirty-seven years later he was set free.",
+  "claims": [
+    {
+      "text": "Jehoiachin was eighteen and reigned three months in Jerusalem.",
+      "certainty": "scripture",
+      "refs": ["2Kgs 24:8"]
+    },
+    {
+      "text": "He surrendered, and Nebuchadnezzar carried him off to Babylon.",
+      "certainty": "scripture",
+      "refs": ["2Kgs 24:12-15"]
+    },
+    {
+      "text": "In the thirty-seventh year of his exile, Evil-merodach released him and gave him a daily allowance.",
+      "certainty": "scripture",
+      "refs": ["2Kgs 25:27-30"]
+    },
+    {
+      "text": "Clay tablets from Babylon list oil rations for Jehoiachin, king of Judah, and his sons.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-jehoiachins-rations-tablets", "wikipedia-jeconiah"]
+    }
+  ],
+  "tags": {
+    "passages": ["2Kgs 24:6-17", "2Kgs 25:27-30"],
+    "people": ["nebuchadnezzar", "evil-merodach", "zedekiah"],
+    "places": ["jerusalem", "babylon"]
+  },
+  "status": "draft"
+}

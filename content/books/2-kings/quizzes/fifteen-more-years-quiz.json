@@ -1,0 +1,59 @@
+{
+  "id": "fifteen-more-years-quiz",
+  "idea": "fifteen-more-years",
+  "book": "2-kings",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "How many years did the LORD add to Hezekiah's life?",
+      "choices": ["Seven", "Ten", "Forty", "Fifteen"],
+      "answer": 3,
+      "explanation": "I will add fifteen years to your life.",
+      "ref": "2Kgs 20:6",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What sign did the LORD give Hezekiah?",
+      "choices": [
+        "The shadow went back ten steps",
+        "A rainbow",
+        "Fire on the altar",
+        "Rain in the dry season"
+      ],
+      "answer": 0,
+      "explanation": "He brought the shadow back the ten steps it had descended on the stairway of Ahaz.",
+      "ref": "2Kgs 20:11",
+      "page": 1
+    },
+    {
+      "id": "q3",
+      "prompt": "What did Hezekiah show the envoys from Babylon?",
+      "choices": [
+        "Only the temple",
+        "Everything in his palace",
+        "His army only",
+        "Nothing at all"
+      ],
+      "answer": 1,
+      "explanation": "There is nothing among my treasures that I did not show them.",
+      "ref": "2Kgs 20:15",
+      "page": 2
+    },
+    {
+      "id": "q4",
+      "prompt": "What did Hezekiah build to bring water into the city?",
+      "choices": [
+        "A well and a gate",
+        "A dam on the Jordan",
+        "The pool and the tunnel",
+        "A cistern in the temple"
+      ],
+      "answer": 2,
+      "explanation": "how he constructed the pool and the tunnel to bring water into the city",
+      "ref": "2Kgs 20:20",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

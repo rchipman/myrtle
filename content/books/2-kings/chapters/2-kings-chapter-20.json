@@ -1,0 +1,42 @@
+{
+  "id": "2-kings-chapter-20",
+  "book": "2-kings",
+  "chapter": 20,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What did Hezekiah do when Isaiah said he would die?",
+      "choices": [
+        "Called his sons",
+        "Turned his face to the wall and prayed",
+        "Went to the temple",
+        "Sent for doctors from Egypt"
+      ],
+      "answer": 1,
+      "explanation": "Then Hezekiah turned his face to the wall and prayed to the LORD",
+      "ref": "2Kgs 20:2"
+    },
+    {
+      "id": "q2",
+      "prompt": "What did Isaiah tell them to put on Hezekiah's boil?",
+      "choices": ["Oil", "Salt", "A poultice of figs", "Water from the Jordan"],
+      "answer": 2,
+      "explanation": "Prepare a poultice of figs.",
+      "ref": "2Kgs 20:7"
+    },
+    {
+      "id": "q3",
+      "prompt": "Who sent letters and a gift to Hezekiah?",
+      "choices": [
+        "Sennacherib",
+        "Pharaoh of Egypt",
+        "The king of Tyre",
+        "Merodach-baladan king of Babylon"
+      ],
+      "answer": 3,
+      "explanation": "At that time Merodach-baladan son of Baladan king of Babylon sent letters and a gift to Hezekiah",
+      "ref": "2Kgs 20:12"
+    }
+  ],
+  "status": "draft"
+}

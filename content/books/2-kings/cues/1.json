@@ -1,0 +1,57 @@
+{
+  "cues": [
+    {
+      "at": "1-8",
+      "to": "idea:is-there-no-god-in-israel"
+    },
+    {
+      "at": "9-16",
+      "to": "event:fire-on-the-captains"
+    },
+    {
+      "at": "17-18",
+      "to": "name:joram"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-8",
+      "title": "A king asks the wrong god",
+      "place": "samaria",
+      "cast": ["ahaziah-1kgs-22-40", "elijah"],
+      "notes": [
+        {
+          "at": "2",
+          "text": "Baal-zebub means lord of the flies. Some readers think the writer twisted a title like Baal-zebul, prince Baal, to mock it."
+        },
+        {
+          "at": "3",
+          "text": "Ekron was a Philistine city on the coastal plain, well outside Israel."
+        }
+      ]
+    },
+    {
+      "at": "9-16",
+      "title": "Three captains",
+      "cast": ["elijah"],
+      "notes": [
+        {
+          "at": "13",
+          "text": "Luke 9:54 recalls this scene when James and John want to call down fire, and Jesus turns and rebukes them."
+        }
+      ]
+    },
+    {
+      "at": "17-18",
+      "title": "Joram follows",
+      "place": "samaria",
+      "cast": ["joram"],
+      "notes": [
+        {
+          "at": "17",
+          "text": "For a while two kings named Joram, or Jehoram, rule at once: one in Israel and one in Judah."
+        }
+      ]
+    }
+  ]
+}

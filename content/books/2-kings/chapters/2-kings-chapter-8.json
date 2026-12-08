@@ -1,0 +1,32 @@
+{
+  "id": "2-kings-chapter-8",
+  "book": "2-kings",
+  "chapter": 8,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "How long a famine did Elisha warn the Shunammite woman about?",
+      "choices": ["Three years", "Seven years", "Ten years", "Forty days"],
+      "answer": 1,
+      "explanation": "a seven-year famine will come to the land.",
+      "ref": "2Kgs 8:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "Who was telling the king about Elisha when the Shunammite arrived?",
+      "choices": ["Naaman", "Jehu", "Gehazi", "Hazael"],
+      "answer": 2,
+      "explanation": "And Gehazi was telling the king how Elisha had brought the dead back to life.",
+      "ref": "2Kgs 8:5"
+    },
+    {
+      "id": "q3",
+      "prompt": "Which nation rebelled against Judah in the days of Jehoram?",
+      "choices": ["Moab", "Ammon", "Philistia", "Edom"],
+      "answer": 3,
+      "explanation": "In the days of Jehoram, Edom rebelled against the hand of Judah",
+      "ref": "2Kgs 8:20"
+    }
+  ],
+  "status": "draft"
+}

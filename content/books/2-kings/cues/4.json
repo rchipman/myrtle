@@ -1,0 +1,81 @@
+{
+  "cues": [
+    {
+      "at": "1-7",
+      "to": "idea:the-shunammite-woman"
+    },
+    {
+      "at": "8-17",
+      "to": "name:shunem"
+    },
+    {
+      "at": "18-37",
+      "to": "event:shunammites-son-raised"
+    },
+    {
+      "at": "38-41",
+      "to": "name:gilgal-2kgs-2-1"
+    },
+    {
+      "at": "42-44",
+      "to": "name:baal-shalishah"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-7",
+      "title": "A widow's oil",
+      "cast": ["elisha"],
+      "notes": [
+        {
+          "at": "1",
+          "text": "Israel's law let a creditor take a debtor's family as servants, but only for a set time (Leviticus 25:39-41)."
+        }
+      ]
+    },
+    {
+      "at": "8-17",
+      "title": "A room on the roof",
+      "place": "shunem",
+      "cast": ["elisha", "gehazi"],
+      "notes": [
+        {
+          "at": "13",
+          "text": "She needs no favors from the king. She has a home among her own people."
+        }
+      ]
+    },
+    {
+      "at": "18-37",
+      "title": "The boy on the bed",
+      "place": "shunem",
+      "cast": ["elisha", "gehazi"],
+      "notes": [
+        {
+          "at": "25",
+          "text": "Mount Carmel is about 20 miles from Shunem, a long ride for a grieving mother."
+        },
+        {
+          "at": "29",
+          "text": "Gehazi must not stop to greet anyone. Greetings on the road could be long and slow."
+        }
+      ]
+    },
+    {
+      "at": "38-44",
+      "title": "Food for the prophets",
+      "place": "gilgal-2kgs-2-1",
+      "cast": ["elisha"],
+      "notes": [
+        {
+          "at": "42",
+          "text": "Bread from the first ripe grain was usually given to the priests. Here it comes to the man of God."
+        },
+        {
+          "at": "43",
+          "text": "Many readers hear this story behind the Gospel accounts of Jesus feeding crowds with a few loaves."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "id": "open-his-eyes-quiz",
+  "idea": "open-his-eyes",
+  "book": "2-kings",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Why was the man upset when his axe head fell into the water?",
+      "choices": [
+        "It was borrowed",
+        "It was made of gold",
+        "It was a gift from Elisha",
+        "It belonged to the king"
+      ],
+      "answer": 0,
+      "explanation": "it was borrowed!",
+      "ref": "2Kgs 6:5",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "Where was Elisha when the Aramean army surrounded him?",
+      "choices": ["Jericho", "Dothan", "Bethel", "Samaria"],
+      "answer": 1,
+      "explanation": "Elisha is in Dothan",
+      "ref": "2Kgs 6:13",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "What did Elisha's servant see when his eyes were opened?",
+      "choices": [
+        "Angels with swords",
+        "The Aramean army fleeing",
+        "Hills full of horses and chariots of fire",
+        "A pillar of cloud"
+      ],
+      "answer": 2,
+      "explanation": "he saw that the hills were full of horses and chariots of fire all around Elisha.",
+      "ref": "2Kgs 6:17",
+      "page": 3
+    },
+    {
+      "id": "q4",
+      "prompt": "What did Elisha tell the king to do with the captured soldiers?",
+      "choices": [
+        "Kill them",
+        "Make them slaves",
+        "Keep them in prison",
+        "Give them food and water and send them home"
+      ],
+      "answer": 3,
+      "explanation": "Set food and water before them, that they may eat and drink and then return to their master.",
+      "ref": "2Kgs 6:22",
+      "page": 4
+    }
+  ],
+  "status": "draft"
+}

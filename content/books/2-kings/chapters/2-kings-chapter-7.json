@@ -1,0 +1,37 @@
+{
+  "id": "2-kings-chapter-7",
+  "book": "2-kings",
+  "chapter": 7,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "How many men with leprosy sat at the city gate?",
+      "choices": ["Two", "Seven", "Four", "Ten"],
+      "answer": 2,
+      "explanation": "there were four men with leprosy at the entrance of the city gate",
+      "ref": "2Kgs 7:3"
+    },
+    {
+      "id": "q2",
+      "prompt": "What did the Arameans think the noise was?",
+      "choices": [
+        "An earthquake",
+        "Thunder from heaven",
+        "Israel's reinforcements from Judah",
+        "Kings of the Hittites and Egyptians hired by Israel"
+      ],
+      "answer": 3,
+      "explanation": "the king of Israel must have hired the kings of the Hittites and Egyptians to attack us.",
+      "ref": "2Kgs 7:6"
+    },
+    {
+      "id": "q3",
+      "prompt": "What did a seah of fine flour sell for after the siege ended?",
+      "choices": ["A shekel", "A talent", "Eighty shekels", "Nothing"],
+      "answer": 0,
+      "explanation": "a seah of fine flour sold for a shekel",
+      "ref": "2Kgs 7:16"
+    }
+  ],
+  "status": "draft"
+}

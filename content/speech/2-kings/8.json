@@ -1,0 +1,153 @@
+{
+  "book": "2-kings",
+  "chapter": 8,
+  "quotes": [
+    {
+      "id": "q1",
+      "from": [1, 68],
+      "to": [1, 218],
+      "text": "“Arise, you and your household; go and live as a foreigner wherever you can. For the LORD has decreed that a seven-year famine will come to the land.”",
+      "checked": true,
+      "who": "elisha"
+    },
+    {
+      "id": "q2",
+      "from": [4, 81],
+      "to": [4, 140],
+      "text": "“Please relate to me all the great things Elisha has done.”",
+      "checked": true,
+      "label": "the king of Israel"
+    },
+    {
+      "id": "q3",
+      "from": [5, 198],
+      "to": [5, 281],
+      "text": "“My lord the king, this is the woman, and this is the son Elisha restored to life.”",
+      "checked": true,
+      "who": "gehazi"
+    },
+    {
+      "id": "q4",
+      "from": [6, 99],
+      "to": [6, 218],
+      "text": "“Restore all that was hers, along with all the proceeds of the field from the day that she left the country until now.”",
+      "checked": true,
+      "label": "the king of Israel"
+    },
+    {
+      "id": "q5",
+      "from": [7, 91],
+      "to": [7, 122],
+      "text": "“The man of God has come here.”",
+      "checked": true,
+      "label": "his servants"
+    },
+    {
+      "id": "q6",
+      "from": [8, 28],
+      "to": [8, 155],
+      "text": "“Take a gift in your hand, go to meet the man of God, and inquire of the LORD through him, ‘Will I recover from this illness?’”",
+      "checked": true,
+      "who": "ben-hadad-2kgs-6-24"
+    },
+    {
+      "id": "q7",
+      "from": [8, 119],
+      "to": [8, 154],
+      "text": "‘Will I recover from this illness?’",
+      "checked": true,
+      "within": "q6",
+      "who": "ben-hadad-2kgs-6-24"
+    },
+    {
+      "id": "q8",
+      "from": [9, 156],
+      "to": [9, 245],
+      "text": "“Your son Ben-hadad king of Aram has sent me to ask, ‘Will I recover from this illness?’”",
+      "checked": true,
+      "who": "hazael"
+    },
+    {
+      "id": "q9",
+      "from": [9, 209],
+      "to": [9, 244],
+      "text": "‘Will I recover from this illness?’",
+      "checked": true,
+      "within": "q8",
+      "who": "ben-hadad-2kgs-6-24"
+    },
+    {
+      "id": "q10",
+      "from": [10, 17],
+      "to": [10, 114],
+      "text": "“Go and tell him, ‘You will surely recover.’ But the LORD has shown me that in fact he will die.”",
+      "checked": true,
+      "who": "elisha"
+    },
+    {
+      "id": "q11",
+      "from": [10, 35],
+      "to": [10, 61],
+      "text": "‘You will surely recover.’",
+      "checked": true,
+      "within": "q10",
+      "who": "elisha"
+    },
+    {
+      "id": "q12",
+      "from": [12, 0],
+      "to": [12, 25],
+      "text": "“Why is my lord weeping?”",
+      "checked": true,
+      "who": "hazael"
+    },
+    {
+      "id": "q13",
+      "from": [12, 40],
+      "to": [12, 96],
+      "text": "“Because I know the evil you will do to the Israelites,”",
+      "checked": true,
+      "who": "elisha"
+    },
+    {
+      "id": "q14",
+      "from": [12, 113],
+      "to": [12, 259],
+      "text": "“You will set fire to their fortresses, kill their young men with the sword, dash their little ones to pieces, and rip open their pregnant women.”",
+      "checked": true,
+      "who": "elisha"
+    },
+    {
+      "id": "q15",
+      "from": [13, 0],
+      "to": [13, 68],
+      "text": "“But how could your servant, a mere dog, do such a monstrous thing?”",
+      "checked": true,
+      "who": "hazael"
+    },
+    {
+      "id": "q16",
+      "from": [13, 103],
+      "to": [13, 159],
+      "text": "“The LORD has shown me that you will be king over Aram.”",
+      "checked": true,
+      "who": "elisha"
+    },
+    {
+      "id": "q17",
+      "from": [14, 61],
+      "to": [14, 90],
+      "text": "“What did Elisha say to you?”",
+      "checked": true,
+      "who": "ben-hadad-2kgs-6-24"
+    },
+    {
+      "id": "q18",
+      "from": [14, 107],
+      "to": [14, 150],
+      "text": "“He told me that you would surely recover.”",
+      "checked": true,
+      "who": "hazael"
+    }
+  ]
+}

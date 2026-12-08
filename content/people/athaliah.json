@@ -1,0 +1,44 @@
+{
+  "kind": "person",
+  "id": "athaliah",
+  "name": "Athaliah",
+  "say": {
+    "respell": "ath-uh-LYE-uh"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "עֲתַלְיָהוּ",
+    "translit": "ʿAtalyahu"
+  },
+  "aliases": [],
+  "placeholder": "woman",
+  "summary": "Daughter of Ahab's house and mother of King Ahaziah of Judah. When her son died she killed the royal heirs and ruled Judah for six years.",
+  "claims": [
+    {
+      "text": "When her son Ahaziah died, Athaliah tried to wipe out the royal family.",
+      "certainty": "scripture",
+      "refs": ["2Kgs 11:1"]
+    },
+    {
+      "text": "Her grandson Joash was hidden from her for six years while she ruled the land.",
+      "certainty": "scripture",
+      "refs": ["2Kgs 11:2-3"]
+    },
+    {
+      "text": "When Joash was crowned, she cried, Treason! Treason! and was put to death.",
+      "certainty": "scripture",
+      "refs": ["2Kgs 11:14-16"]
+    },
+    {
+      "text": "Athaliah ruled Judah as queen in her own right, about 841 to 835 BC.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-athaliah"]
+    }
+  ],
+  "tags": {
+    "passages": ["2Kgs 8:26", "2Kgs 11:1-20"],
+    "people": ["ahaziah", "joash", "jehoiada", "jehosheba"],
+    "places": ["jerusalem"]
+  },
+  "status": "draft"
+}

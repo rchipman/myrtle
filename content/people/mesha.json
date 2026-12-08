@@ -1,0 +1,44 @@
+{
+  "kind": "person",
+  "id": "mesha",
+  "name": "Mesha",
+  "say": {
+    "respell": "MEE-shuh"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "מֵישַׁע",
+    "translit": "Mesha"
+  },
+  "aliases": [],
+  "placeholder": "man",
+  "summary": "King of Moab, a sheep breeder who paid tribute to Israel. After Ahab died he rebelled, and Israel, Judah and Edom marched against him.",
+  "claims": [
+    {
+      "text": "Mesha raised sheep and paid the king of Israel a tribute of lambs and wool.",
+      "certainty": "scripture",
+      "refs": ["2Kgs 3:4"]
+    },
+    {
+      "text": "He rebelled after Ahab died.",
+      "certainty": "scripture",
+      "refs": ["2Kgs 3:5"]
+    },
+    {
+      "text": "Besieged, he offered his firstborn son as a burnt offering on the wall.",
+      "certainty": "scripture",
+      "refs": ["2Kgs 3:27"]
+    },
+    {
+      "text": "Mesha's own victory stone, the Mesha Stele found at ancient Dibon in Jordan, says he freed Moab from Israel.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-mesha-stele", "wikipedia-mesha"]
+    }
+  ],
+  "tags": {
+    "passages": ["2Kgs 3:4-27"],
+    "people": ["joram", "elisha"],
+    "places": ["moab"]
+  },
+  "status": "draft"
+}

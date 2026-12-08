@@ -1,0 +1,101 @@
+{
+  "id": "elisha-and-the-bears",
+  "book": "2-kings",
+  "arc": "elisha-takes-up-the-mantle",
+  "order": 3,
+  "title": "Water, bears and a war with Moab",
+  "body": [
+    "Elisha's first acts as a prophet come quickly. At Jericho the water is bad and the land unfruitful. Elisha throws salt into the spring and says the LORD has healed it. The text adds that the water is still pure to this day.",
+    "On the road up to Bethel, a group of boys come out of the city and jeer at him: Go up, you baldhead! Elisha turns and curses them in the LORD's name, and two female bears come out of the woods and maul forty-two of them. It is one of the hardest stories in the Bible, and readers have long argued over what it means.",
+    "Then Moab's king, Mesha, stops paying Israel his tribute of lambs and wool. King Joram of Israel marches out with the kings of Judah and Edom, and in the desert they run out of water. Elisha has a harpist play, then says: dig this valley full of ditches. By morning the ditches fill with water. In the sunrise the Moabites think it is blood and attack, and they are routed.",
+    "Shut in his last city, Mesha offers his firstborn son as a burnt offering on the wall. There was great fury against Israel, the text says, and Israel goes home. What that fury was, the text does not explain."
+  ],
+  "heads": [
+    "Boys on the Bethel road",
+    "Ditches in the desert",
+    "A son on the wall"
+  ],
+  "verses": ["2Kgs 2:19-22", "2Kgs 2:23-25", "2Kgs 3:1-25", "2Kgs 3:26-27"],
+  "deeper": [
+    "Jewish tradition wrestled with the bears. Rashi, the medieval French commentator, explains that the boys were young men empty of good deeds, who had lost their trade carrying water when Elisha healed the spring. The Talmud still counts the curse as a wrong: it says Elisha fell ill as a punishment for it (Sotah 47a).",
+    "Matthew Henry, an English Protestant commentator, reads the boys' mocking as an insult to God's messenger, one of the sins that later brought Israel's ruin (2 Chr 36:16).",
+    "Mesha's own account survives. The Mesha Stele, found at ancient Dibon in 1868, has Mesha thank his god Chemosh for freeing Moab from Israel, the house of Omri."
+  ],
+  "quotes": [
+    {
+      "ref": "2Kgs 2:21",
+      "translation": "BSB",
+      "text": "and Elisha went out to the spring, cast the salt into it, and said, “This is what the LORD says: ‘I have healed this water. No longer will it cause death or unfruitfulness.’”"
+    },
+    {
+      "ref": "2Kgs 2:24",
+      "translation": "BSB",
+      "text": "Then he turned around, looked at them, and called down a curse on them in the name of the LORD. Suddenly two female bears came out of the woods and mauled forty-two of the boys."
+    },
+    {
+      "ref": "2Kgs 3:16",
+      "translation": "BSB",
+      "text": "and he said, “This is what the LORD says: ‘Dig this valley full of ditches.’"
+    }
+  ],
+  "whereToRead": ["2Kgs 2:19-25", "2Kgs 3:1-27"],
+  "claims": [
+    {
+      "text": "Elisha cast salt into the spring at Jericho and the water was healed.",
+      "certainty": "scripture",
+      "refs": ["2Kgs 2:21-22"]
+    },
+    {
+      "text": "Boys from Bethel jeered at Elisha, and two female bears mauled forty-two of them.",
+      "certainty": "scripture",
+      "refs": ["2Kgs 2:23-24"]
+    },
+    {
+      "text": "Mesha king of Moab rebelled against Israel after Ahab died.",
+      "certainty": "scripture",
+      "refs": ["2Kgs 3:4-5"]
+    },
+    {
+      "text": "Mesha offered his firstborn son as a burnt offering on the wall.",
+      "certainty": "scripture",
+      "refs": ["2Kgs 3:27"]
+    },
+    {
+      "text": "Who the boys were and whether Elisha was right are debated in tradition.",
+      "certainty": "debated",
+      "sources": [
+        "rashi-2-kings-2-23",
+        "talmud-sotah-47a",
+        "matthew-henry-2-kings-2"
+      ],
+      "positions": [
+        {
+          "label": "Elisha was too harsh",
+          "text": "The Talmud says Elisha was punished with illness for setting the bears on the boys, and Rashi too says he was punished.",
+          "sources": ["talmud-sotah-47a", "rashi-2-kings-2-23"]
+        },
+        {
+          "label": "An insult to God",
+          "text": "Matthew Henry reads the jeering as contempt for God's prophet, the kind of mocking that later brought judgment on Israel.",
+          "sources": ["matthew-henry-2-kings-2"]
+        }
+      ]
+    },
+    {
+      "text": "The Mesha Stele, found at Dibon in 1868, records Mesha's revolt against Israel.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-mesha-stele", "wikipedia-mesha"]
+    }
+  ],
+  "tags": {
+    "passages": ["2Kgs 2:19-25", "2Kgs 3:1-27"],
+    "people": ["elisha", "mesha", "joram"],
+    "places": ["jericho", "bethel", "moab"],
+    "themes": ["faith"]
+  },
+  "card": {
+    "summary": "Elisha heals a spring, curses jeering boys at Bethel, and fills a desert valley with water for three kings at war with Moab.",
+    "quote": 0
+  },
+  "status": "draft"
+}

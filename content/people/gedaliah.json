@@ -1,0 +1,39 @@
+{
+  "kind": "person",
+  "id": "gedaliah",
+  "name": "Gedaliah",
+  "say": {
+    "respell": "ged-uh-LYE-uh"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "גְּדַלְיָהוּ",
+    "translit": "Gedalyahu"
+  },
+  "aliases": [],
+  "placeholder": "man",
+  "summary": "Grandson of Shaphan, made governor of Judah by Babylon after Jerusalem fell. He was murdered at Mizpah by Ishmael.",
+  "claims": [
+    {
+      "text": "Nebuchadnezzar appointed Gedaliah over the people left in Judah.",
+      "certainty": "scripture",
+      "refs": ["2Kgs 25:22"]
+    },
+    {
+      "text": "Ishmael came with ten men and struck Gedaliah down at Mizpah.",
+      "certainty": "scripture",
+      "refs": ["2Kgs 25:25"]
+    },
+    {
+      "text": "Jews remember his death with a fast day, the Fast of Gedaliah, on 3 Tishrei.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-fast-of-gedaliah", "wikipedia-gedaliah"]
+    }
+  ],
+  "tags": {
+    "passages": ["2Kgs 25:22-26"],
+    "people": ["shaphan", "nebuchadnezzar"],
+    "places": ["mizpah"]
+  },
+  "status": "draft"
+}

@@ -1,0 +1,145 @@
+{
+  "book": "2-kings",
+  "chapter": 7,
+  "quotes": [
+    {
+      "id": "q1",
+      "from": [1, 18],
+      "to": [1, 218],
+      "text": "“Hear the word of the LORD! This is what the LORD says: ‘About this time tomorrow at the gate of Samaria, a seah of fine flour will sell for a shekel, and two seahs of barley will sell for a shekel.’”",
+      "checked": true,
+      "who": "elisha"
+    },
+    {
+      "id": "q2",
+      "from": [1, 74],
+      "to": [1, 217],
+      "text": "‘About this time tomorrow at the gate of Samaria, a seah of fine flour will sell for a shekel, and two seahs of barley will sell for a shekel.’",
+      "checked": true,
+      "within": "q1",
+      "who": "lord"
+    },
+    {
+      "id": "q3",
+      "from": [2, 70],
+      "to": [2, 152],
+      "text": "“Look, even if the LORD were to make windows in heaven, could this really happen?”",
+      "checked": true,
+      "label": "the king's officer"
+    },
+    {
+      "id": "q4",
+      "from": [2, 153],
+      "to": [2, 190],
+      "text": "“You will see it with your own eyes,”",
+      "checked": true,
+      "who": "elisha"
+    },
+    {
+      "id": "q5",
+      "from": [2, 207],
+      "to": [2, 240],
+      "text": "“but you will not eat any of it.”",
+      "checked": true,
+      "who": "elisha"
+    },
+    {
+      "id": "q6",
+      "from": [3, 101],
+      "to": [4, 245],
+      "text": "“Why just sit here until we die? If we say, ‘Let us go into the city,’ we will die there from the famine in the city; but if we sit here, we will also die. So come now, let us go over to the camp of the Arameans. If they let us live, we will live; if they kill us, we will die.”",
+      "checked": true,
+      "label": "the four men"
+    },
+    {
+      "id": "q7",
+      "from": [4, 11],
+      "to": [4, 37],
+      "text": "‘Let us go into the city,’",
+      "checked": true,
+      "within": "q6",
+      "label": "the four men"
+    },
+    {
+      "id": "q8",
+      "from": [6, 128],
+      "to": [6, 224],
+      "text": "“Look, the king of Israel must have hired the kings of the Hittites and Egyptians to attack us.”",
+      "checked": true,
+      "label": "the Arameans"
+    },
+    {
+      "id": "q9",
+      "from": [9, 35],
+      "to": [9, 227],
+      "text": "“We are not doing what is right. Today is a day of good news. If we are silent and wait until morning light, our sin will overtake us. Now, therefore, let us go and tell the king’s household.”",
+      "checked": true,
+      "label": "the four men"
+    },
+    {
+      "id": "q10",
+      "from": [10, 68],
+      "to": [10, 191],
+      "text": "“We went to the Aramean camp and no one was there—not a trace—only tethered horses and donkeys, and the tents were intact.”",
+      "checked": true,
+      "label": "the four men"
+    },
+    {
+      "id": "q11",
+      "from": [12, 58],
+      "to": [12, 274],
+      "text": "“Let me tell you what the Arameans have done to us. They know we are starving, so they have left the camp to hide in the field, thinking, ‘When they come out of the city, we will take them alive and enter the city.’”",
+      "checked": true,
+      "label": "the king of Israel"
+    },
+    {
+      "id": "q12",
+      "from": [12, 196],
+      "to": [12, 273],
+      "text": "‘When they come out of the city, we will take them alive and enter the city.’",
+      "checked": true,
+      "within": "q11",
+      "label": "the Arameans"
+    },
+    {
+      "id": "q13",
+      "from": [13, 33],
+      "to": [13, 263],
+      "text": "“Please, have scouts take five of the horses that remain in the city. Their plight will be no worse than all the Israelites who are left here. You can see that all the Israelites here are doomed. So let us send them and find out.”",
+      "checked": true,
+      "label": "one of his servants"
+    },
+    {
+      "id": "q14",
+      "from": [14, 102],
+      "to": [14, 115],
+      "text": "“Go and see.”",
+      "checked": true,
+      "label": "the king of Israel"
+    },
+    {
+      "id": "q15",
+      "from": [18, 54],
+      "to": [18, 197],
+      "text": "“About this time tomorrow at the gate of Samaria, two seahs of barley will sell for a shekel, and a seah of fine flour will sell for a shekel.”",
+      "checked": true,
+      "who": "elisha"
+    },
+    {
+      "id": "q16",
+      "from": [19, 45],
+      "to": [19, 127],
+      "text": "“Look, even if the LORD were to make windows in heaven, could this really happen?”",
+      "checked": true,
+      "label": "the king's officer"
+    },
+    {
+      "id": "q17",
+      "from": [19, 151],
+      "to": [19, 220],
+      "text": "“You will see it with your own eyes, but you will not eat any of it!”",
+      "checked": true,
+      "who": "elisha"
+    }
+  ]
+}

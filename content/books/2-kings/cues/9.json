@@ -1,0 +1,74 @@
+{
+  "cues": [
+    {
+      "at": "1-13",
+      "to": "event:jehu-anointed"
+    },
+    {
+      "at": "14-26",
+      "to": "event:jehu-rides-to-jezreel"
+    },
+    {
+      "at": "27-29",
+      "to": "name:ahaziah"
+    },
+    {
+      "at": "30-37",
+      "to": "idea:jehus-purge"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-13",
+      "title": "Oil in an inner room",
+      "place": "ramoth",
+      "cast": ["jehu"],
+      "notes": [
+        {
+          "at": "11",
+          "text": "The officers call the prophet a madman, a common jab at prophets who acted strangely."
+        }
+      ]
+    },
+    {
+      "at": "14-26",
+      "title": "Driving like a madman",
+      "place": "jezreel",
+      "cast": ["jehu", "joram", "ahaziah"],
+      "notes": [
+        {
+          "at": "20",
+          "text": "Jehu's driving is so wild that the watchman knows him from far away."
+        },
+        {
+          "at": "26",
+          "text": "Jehu says the arrow repays the blood of Naboth, the man Jezebel had killed for his vineyard."
+        }
+      ]
+    },
+    {
+      "at": "27-29",
+      "title": "Ahaziah flees",
+      "place": "megiddo",
+      "cast": ["ahaziah", "jehu"],
+      "notes": [
+        {
+          "at": "27",
+          "text": "Ahaziah is shot near Ibleam and reaches Megiddo, about 10 miles away, before he dies."
+        }
+      ]
+    },
+    {
+      "at": "30-37",
+      "title": "Jezebel at the window",
+      "place": "jezreel",
+      "cast": ["jezebel", "jehu"],
+      "notes": [
+        {
+          "at": "31",
+          "text": "Jezebel calls Jehu Zimri, after the officer who killed his king and lasted only seven days."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,201 @@
+{
+  "book": "2-kings",
+  "chapter": 5,
+  "quotes": [
+    {
+      "id": "q1",
+      "from": [3, 26],
+      "to": [3, 122],
+      "text": "“If only my master would go to the prophet who is in Samaria, he would cure him of his leprosy.”",
+      "checked": true,
+      "label": "the young girl from Israel"
+    },
+    {
+      "id": "q2",
+      "from": [5, 0],
+      "to": [5, 9],
+      "text": "“Go now,”",
+      "checked": true,
+      "label": "the king of Aram"
+    },
+    {
+      "id": "q3",
+      "from": [5, 33],
+      "to": [5, 91],
+      "text": "“and I will send you with a letter to the king of Israel.”",
+      "checked": true,
+      "label": "the king of Aram"
+    },
+    {
+      "id": "q4",
+      "from": [6, 58],
+      "to": [6, 149],
+      "text": "“With this letter I am sending my servant Naaman, so that you may cure him of his leprosy.”",
+      "checked": true,
+      "label": "the king of Aram"
+    },
+    {
+      "id": "q5",
+      "from": [7, 72],
+      "to": [7, 207],
+      "text": "“Am I God, killing and giving life, that this man expects me to cure a leper? Surely you can see that he is seeking a quarrel with me!”",
+      "checked": true,
+      "label": "the king of Israel"
+    },
+    {
+      "id": "q6",
+      "from": [8, 114],
+      "to": [8, 230],
+      "text": "“Why have you torn your clothes? Please let the man come to me, and he will know that there is a prophet in Israel.”",
+      "checked": true,
+      "who": "elisha"
+    },
+    {
+      "id": "q7",
+      "from": [10, 44],
+      "to": [10, 149],
+      "text": "“Go and wash yourself seven times in the Jordan, and your flesh will be restored, and you will be clean.”",
+      "checked": true,
+      "label": "Elisha's messenger"
+    },
+    {
+      "id": "q8",
+      "from": [11, 36],
+      "to": [12, 145],
+      "text": "“I thought that he would surely come out, stand and call on the name of the LORD his God, and wave his hand over the spot to cure my leprosy. Are not the Abanah and Pharpar, the rivers of Damascus, better than all the waters of Israel? Could I not have washed in them and been cleansed?”",
+      "checked": true,
+      "who": "naaman"
+    },
+    {
+      "id": "q9",
+      "from": [13, 53],
+      "to": [13, 209],
+      "text": "“My father, if the prophet had told you to do some great thing, would you not have done it? How much more, then, when he tells you, ‘Wash and be cleansed’?”",
+      "checked": true,
+      "label": "Naaman's servants"
+    },
+    {
+      "id": "q10",
+      "from": [13, 185],
+      "to": [13, 207],
+      "text": "‘Wash and be cleansed’",
+      "checked": true,
+      "within": "q9",
+      "who": "elisha"
+    },
+    {
+      "id": "q11",
+      "from": [15, 96],
+      "to": [15, 216],
+      "text": "“Now I know for sure that there is no God in all the earth except in Israel. So please accept a gift from your servant.”",
+      "checked": true,
+      "who": "naaman"
+    },
+    {
+      "id": "q12",
+      "from": [16, 20],
+      "to": [16, 93],
+      "text": "“As surely as the LORD lives, before whom I stand, I will not accept it.”",
+      "checked": true,
+      "who": "elisha"
+    },
+    {
+      "id": "q13",
+      "from": [17, 0],
+      "to": [17, 18],
+      "text": "“If you will not,”",
+      "checked": true,
+      "who": "naaman"
+    },
+    {
+      "id": "q14",
+      "from": [17, 32],
+      "to": [18, 232],
+      "text": "“please let me, your servant, be given as much soil as a pair of mules can carry. For your servant will never again make a burnt offering or a sacrifice to any other god but the LORD. Yet may the LORD forgive your servant this one thing: When my master goes into the temple of Rimmon to worship there, and he leans on my arm, and I bow down in the temple of Rimmon, may the LORD forgive your servant in this matter.”",
+      "checked": true,
+      "who": "naaman"
+    },
+    {
+      "id": "q15",
+      "from": [19, 0],
+      "to": [19, 14],
+      "text": "“Go in peace,”",
+      "checked": true,
+      "who": "elisha"
+    },
+    {
+      "id": "q16",
+      "from": [20, 52],
+      "to": [20, 214],
+      "text": "“Look, my master has spared this Aramean, Naaman, by not accepting what he brought. As surely as the LORD lives, I will run after him and get something from him.”",
+      "checked": true,
+      "who": "gehazi"
+    },
+    {
+      "id": "q17",
+      "from": [21, 122],
+      "to": [21, 148],
+      "text": "“Is everything all right?”",
+      "checked": true,
+      "who": "naaman"
+    },
+    {
+      "id": "q18",
+      "from": [22, 0],
+      "to": [22, 26],
+      "text": "“Everything is all right,”",
+      "checked": true,
+      "who": "gehazi"
+    },
+    {
+      "id": "q19",
+      "from": [22, 43],
+      "to": [22, 247],
+      "text": "“My master has sent me to say, ‘Look, two young men from the sons of the prophets have just now come to me from the hill country of Ephraim. Please give them a talent of silver and two sets of clothing.’”",
+      "checked": true,
+      "who": "gehazi"
+    },
+    {
+      "id": "q20",
+      "from": [22, 74],
+      "to": [22, 246],
+      "text": "‘Look, two young men from the sons of the prophets have just now come to me from the hill country of Ephraim. Please give them a talent of silver and two sets of clothing.’",
+      "checked": true,
+      "within": "q19",
+      "who": "gehazi",
+      "note": "Gehazi makes up this message from Elisha."
+    },
+    {
+      "id": "q21",
+      "from": [23, 21],
+      "to": [23, 48],
+      "text": "“Please, take two talents.”",
+      "checked": true,
+      "who": "naaman"
+    },
+    {
+      "id": "q22",
+      "from": [25, 67],
+      "to": [25, 97],
+      "text": "“Gehazi, where have you been?”",
+      "checked": true,
+      "who": "elisha"
+    },
+    {
+      "id": "q23",
+      "from": [25, 98],
+      "to": [25, 133],
+      "text": "“Your servant did not go anywhere,”",
+      "checked": true,
+      "who": "gehazi"
+    },
+    {
+      "id": "q24",
+      "from": [26, 27],
+      "to": [27, 81],
+      "text": "“Did not my spirit go with you when the man got down from his chariot to meet you? Is this the time to accept money and clothing, olive groves and vineyards, sheep and oxen, menservants and maidservants? Therefore, the leprosy of Naaman will cling to you and your descendants forever!”",
+      "checked": true,
+      "who": "elisha"
+    }
+  ]
+}

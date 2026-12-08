@@ -1,0 +1,81 @@
+{
+  "book": "2-kings",
+  "chapter": 22,
+  "quotes": [
+    {
+      "id": "q1",
+      "from": [4, 0],
+      "to": [7, 94],
+      "text": "“Go up to Hilkiah the high priest and have him count the money that has been brought into the house of the LORD, which the doorkeepers have collected from the people. And let them deliver it into the hands of the supervisors of those doing the work on the house of the LORD, who in turn are to give it to the workmen repairing the damages to the house of the LORD— to the carpenters, builders, and masons—to buy timber and dressed stone to repair the temple. But they need not account for the money put into their hands, since they work with integrity.”",
+      "checked": true,
+      "who": "josiah"
+    },
+    {
+      "id": "q2",
+      "from": [8, 57],
+      "to": [8, 117],
+      "text": "“I have found the Book of the Law in the house of the LORD!”",
+      "checked": true,
+      "who": "hilkiah"
+    },
+    {
+      "id": "q3",
+      "from": [9, 54],
+      "to": [9, 210],
+      "text": "“Your servants have paid out the money that was found in the temple and have put it into the hands of the workers and supervisors of the house of the LORD.”",
+      "checked": true,
+      "who": "shaphan"
+    },
+    {
+      "id": "q4",
+      "from": [10, 44],
+      "to": [10, 85],
+      "text": "“Hilkiah the priest has given me a book.”",
+      "checked": true,
+      "who": "shaphan"
+    },
+    {
+      "id": "q5",
+      "from": [13, 0],
+      "to": [13, 280],
+      "text": "“Go and inquire of the LORD for me, for the people, and for all Judah concerning the words in this book that has been found. For great is the wrath of the LORD that burns against us because our fathers have not obeyed the words of this book by doing all that is written about us.”",
+      "checked": true,
+      "who": "josiah"
+    },
+    {
+      "id": "q6",
+      "from": [15, 25],
+      "to": [20, 176],
+      "text": "“This is what the LORD, the God of Israel, says: ‘Tell the man who sent you that this is what the LORD says: I am about to bring calamity on this place and on its people, according to all the words of the book that the king of Judah has read, because they have forsaken Me and burned incense to other gods, that they might provoke Me to anger with all the works of their hands. My wrath will be kindled against this place and will not be quenched.’ But as for the king of Judah, who sent you to inquire of the LORD, tell him that this is what the LORD, the God of Israel, says: ‘As for the words that you heard, because your heart was tender and you humbled yourself before the LORD when you heard what I spoke against this place and against its people, that they would become a desolation and a curse, and because you have torn your clothes and wept before Me, I have heard you,’ declares the LORD. ‘Therefore I will indeed gather you to your fathers, and you will be gathered to your grave in peace. Your eyes will not see all the calamity that I will bring on this place.’”",
+      "checked": true,
+      "who": "huldah"
+    },
+    {
+      "id": "q7",
+      "from": [15, 74],
+      "to": [17, 205],
+      "text": "‘Tell the man who sent you that this is what the LORD says: I am about to bring calamity on this place and on its people, according to all the words of the book that the king of Judah has read, because they have forsaken Me and burned incense to other gods, that they might provoke Me to anger with all the works of their hands. My wrath will be kindled against this place and will not be quenched.’",
+      "checked": true,
+      "within": "q6",
+      "who": "lord"
+    },
+    {
+      "id": "q8",
+      "from": [18, 129],
+      "to": [19, 268],
+      "text": "‘As for the words that you heard, because your heart was tender and you humbled yourself before the LORD when you heard what I spoke against this place and against its people, that they would become a desolation and a curse, and because you have torn your clothes and wept before Me, I have heard you,’",
+      "checked": true,
+      "within": "q6",
+      "who": "lord"
+    },
+    {
+      "id": "q9",
+      "from": [20, 0],
+      "to": [20, 175],
+      "text": "‘Therefore I will indeed gather you to your fathers, and you will be gathered to your grave in peace. Your eyes will not see all the calamity that I will bring on this place.’",
+      "checked": true,
+      "within": "q6",
+      "who": "lord"
+    }
+  ]
+}

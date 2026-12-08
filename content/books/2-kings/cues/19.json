@@ -1,0 +1,74 @@
+{
+  "cues": [
+    {
+      "at": "1-7",
+      "to": "name:isaiah"
+    },
+    {
+      "at": "8-13",
+      "to": "name:tirhakah"
+    },
+    {
+      "at": "14-34",
+      "to": "idea:sennacherib-at-the-gates"
+    },
+    {
+      "at": "35-37",
+      "to": "event:assyrian-camp-struck"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-7",
+      "title": "Sackcloth and a message",
+      "place": "jerusalem",
+      "cast": ["hezekiah", "isaiah", "eliakim", "shebna"],
+      "notes": [
+        {
+          "at": "3",
+          "text": "Children at the point of birth with no strength to deliver them is a picture of a crisis with no way out."
+        }
+      ]
+    },
+    {
+      "at": "8-13",
+      "title": "A letter from Libnah",
+      "place": "libnah",
+      "cast": ["sennacherib", "tirhakah", "rabshakeh"],
+      "notes": [
+        {
+          "at": "9",
+          "text": "Tirhakah belonged to a line of pharaohs from Cush, in what is now Sudan."
+        }
+      ]
+    },
+    {
+      "at": "14-34",
+      "title": "Hezekiah's prayer",
+      "place": "jerusalem",
+      "cast": ["hezekiah", "isaiah"],
+      "notes": [
+        {
+          "at": "14",
+          "text": "Hezekiah spreads the letter out in the Temple, as if to let God read it."
+        },
+        {
+          "at": "29",
+          "text": "The sign takes three years: wild grain this year and next, then sowing and harvest again."
+        }
+      ]
+    },
+    {
+      "at": "35-37",
+      "title": "Home to Nineveh",
+      "place": "nineveh",
+      "cast": ["sennacherib", "adrammelech", "sharezer", "esarhaddon"],
+      "notes": [
+        {
+          "at": "37",
+          "text": "Babylonian records say Sennacherib was killed by a son in about 681 BC, some twenty years after his campaign in Judah."
+        }
+      ]
+    }
+  ]
+}

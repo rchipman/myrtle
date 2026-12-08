@@ -1,0 +1,44 @@
+{
+  "kind": "person",
+  "id": "tiglath-pileser",
+  "name": "Tiglath-pileser",
+  "say": {
+    "respell": "TIG-lath-pih-LEE-zer"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "תִּגְלַת פִּלְאֶסֶר",
+    "translit": "Tiglat Pilʾeser"
+  },
+  "aliases": ["Pul"],
+  "placeholder": "babylonian",
+  "summary": "King of Assyria, also called Pul. He took tribute from Israel, carried off people from Galilee, and was paid by Ahaz to attack Damascus.",
+  "claims": [
+    {
+      "text": "Pul king of Assyria invaded, and Menahem paid him a thousand talents of silver.",
+      "certainty": "scripture",
+      "refs": ["2Kgs 15:19"]
+    },
+    {
+      "text": "Tiglath-pileser took the land of Naphtali and carried the people to Assyria.",
+      "certainty": "scripture",
+      "refs": ["2Kgs 15:29"]
+    },
+    {
+      "text": "Ahaz sent to him, I am your servant and your son.",
+      "certainty": "scripture",
+      "refs": ["2Kgs 16:7"]
+    },
+    {
+      "text": "Tiglath-Pileser III ruled Assyria from about 745 to 727 BC and built it into a great empire.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-tiglath-pileser-iii"]
+    }
+  ],
+  "tags": {
+    "passages": ["2Kgs 15:19-29", "2Kgs 16:7-10"],
+    "people": ["ahaz"],
+    "places": ["damascus"]
+  },
+  "status": "draft"
+}

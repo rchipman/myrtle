@@ -1,0 +1,39 @@
+{
+  "kind": "place",
+  "id": "shunem",
+  "name": "Shunem",
+  "say": {
+    "respell": "SHOO-nem"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "שׁוּנֵם",
+    "translit": "Shunem"
+  },
+  "aliases": [],
+  "placeholder": "place-israel",
+  "summary": "A town in the Jezreel Valley in the land of Issachar, home of the woman who built a room for Elisha.",
+  "claims": [
+    {
+      "text": "Elisha went to Shunem, where a prominent woman urged him to eat.",
+      "certainty": "scripture",
+      "refs": ["2Kgs 4:8"]
+    },
+    {
+      "text": "Shunem was in the territory of Issachar and is usually placed at the village of Sulam.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-shunem"]
+    }
+  ],
+  "tags": {
+    "passages": ["2Kgs 4:8-37", "2Kgs 8:1-6"],
+    "people": ["elisha", "gehazi"]
+  },
+  "location": {
+    "lat": 32.605633,
+    "lon": 35.334306,
+    "confidence": "certain",
+    "sources": ["openbible-geocoding"]
+  },
+  "status": "draft"
+}

@@ -1,0 +1,54 @@
+{
+  "id": "jerusalem-falls-quiz",
+  "idea": "jerusalem-falls",
+  "book": "2-kings",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "How many captives did Nebuchadnezzar take with Jehoiachin?",
+      "choices": [
+        "One thousand",
+        "Forty thousand",
+        "Ten thousand",
+        "A hundred thousand"
+      ],
+      "answer": 2,
+      "explanation": "ten thousand captives in all.",
+      "ref": "2Kgs 24:14",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What new name did Nebuchadnezzar give Mattaniah?",
+      "choices": ["Jehoiakim", "Gedaliah", "Jehoahaz", "Zedekiah"],
+      "answer": 3,
+      "explanation": "changed his name to Zedekiah.",
+      "ref": "2Kgs 24:17",
+      "page": 1
+    },
+    {
+      "id": "q3",
+      "prompt": "Where was Gedaliah killed?",
+      "choices": ["Mizpah", "Jerusalem", "Riblah", "Babylon"],
+      "answer": 0,
+      "explanation": "with him at Mizpah.",
+      "ref": "2Kgs 25:25",
+      "page": 3
+    },
+    {
+      "id": "q4",
+      "prompt": "How does 2 Kings end for Jehoiachin?",
+      "choices": [
+        "He dies in prison",
+        "He eats at the king of Babylon's table",
+        "He returns to Jerusalem",
+        "He escapes to Egypt"
+      ],
+      "answer": 1,
+      "explanation": "he dined regularly at the king's table for the rest of his life.",
+      "ref": "2Kgs 25:29",
+      "page": 4
+    }
+  ],
+  "status": "draft"
+}

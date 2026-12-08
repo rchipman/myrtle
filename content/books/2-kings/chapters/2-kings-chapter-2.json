@@ -1,0 +1,32 @@
+{
+  "id": "2-kings-chapter-2",
+  "book": "2-kings",
+  "chapter": 2,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "How did Elijah go up into heaven?",
+      "choices": ["On a cloud", "Up a ladder", "On an eagle", "In a whirlwind"],
+      "answer": 3,
+      "explanation": "Elijah went up into heaven in a whirlwind.",
+      "ref": "2Kgs 2:11"
+    },
+    {
+      "id": "q2",
+      "prompt": "What did Elisha strike the Jordan with?",
+      "choices": ["The cloak of Elijah", "His staff", "A stone", "A branch"],
+      "answer": 0,
+      "explanation": "Then he took the cloak of Elijah that had fallen from him and struck the waters.",
+      "ref": "2Kgs 2:14"
+    },
+    {
+      "id": "q3",
+      "prompt": "What did Elisha throw into the spring at Jericho to heal it?",
+      "choices": ["Flour", "Salt", "A stick", "Oil"],
+      "answer": 1,
+      "explanation": "cast the salt into it",
+      "ref": "2Kgs 2:21"
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,37 @@
+{
+  "id": "2-kings-chapter-17",
+  "book": "2-kings",
+  "chapter": 17,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "How long did Hoshea reign in Samaria?",
+      "choices": ["Nine years", "Three years", "Twenty years", "Forty years"],
+      "answer": 0,
+      "explanation": "he reigned in Samaria nine years.",
+      "ref": "2Kgs 17:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "Where were the Israelites settled after Samaria fell?",
+      "choices": [
+        "In Egypt and Cush",
+        "In Halah, in Gozan and in the cities of the Medes",
+        "In Babylon and Ur",
+        "In Edom and Moab"
+      ],
+      "answer": 1,
+      "explanation": "where he settled them in Halah, in Gozan by the Habor River, and in the cities of the Medes.",
+      "ref": "2Kgs 17:6"
+    },
+    {
+      "id": "q3",
+      "prompt": "What did the LORD send among the new settlers who did not worship him?",
+      "choices": ["Locusts", "Bears", "Lions", "A plague of frogs"],
+      "answer": 2,
+      "explanation": "He sent lions among them",
+      "ref": "2Kgs 17:25"
+    }
+  ],
+  "status": "draft"
+}

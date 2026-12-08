@@ -1,0 +1,44 @@
+{
+  "kind": "place",
+  "id": "riblah",
+  "name": "Riblah",
+  "say": {
+    "respell": "RIB-luh"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "רִבְלָה",
+    "translit": "Rivlah"
+  },
+  "aliases": [],
+  "placeholder": "place-israel",
+  "summary": "A town on the Orontes River in Syria, used as a camp by Pharaoh Neco and later by Nebuchadnezzar, who judged Zedekiah there.",
+  "claims": [
+    {
+      "text": "Neco imprisoned Jehoahaz at Riblah in the land of Hamath.",
+      "certainty": "scripture",
+      "refs": ["2Kgs 23:33"]
+    },
+    {
+      "text": "Zedekiah was brought to the king of Babylon at Riblah and blinded.",
+      "certainty": "scripture",
+      "refs": ["2Kgs 25:6-7"]
+    },
+    {
+      "text": "Riblah lay on the Orontes River, in modern Syria.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-riblah"]
+    }
+  ],
+  "tags": {
+    "passages": ["2Kgs 23:33", "2Kgs 25:6-7", "2Kgs 25:20-21"],
+    "people": ["neco", "zedekiah", "nebuchadnezzar"]
+  },
+  "location": {
+    "lat": 34.459547,
+    "lon": 36.572623,
+    "confidence": "certain",
+    "sources": ["openbible-geocoding"]
+  },
+  "status": "draft"
+}

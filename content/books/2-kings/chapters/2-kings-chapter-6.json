@@ -1,0 +1,42 @@
+{
+  "id": "2-kings-chapter-6",
+  "book": "2-kings",
+  "chapter": 6,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What did Elisha pray would happen to the Aramean soldiers?",
+      "choices": [
+        "That they would sleep",
+        "That they would flee",
+        "That they would be turned to stone",
+        "That they would be struck with blindness"
+      ],
+      "answer": 3,
+      "explanation": "Please strike these people with blindness.",
+      "ref": "2Kgs 6:18"
+    },
+    {
+      "id": "q2",
+      "prompt": "Where did Elisha lead the blinded Aramean army?",
+      "choices": ["Samaria", "Dothan", "Jericho", "Damascus"],
+      "answer": 0,
+      "explanation": "When they had entered Samaria",
+      "ref": "2Kgs 6:20"
+    },
+    {
+      "id": "q3",
+      "prompt": "What did a donkey's head cost during the siege of Samaria?",
+      "choices": [
+        "Five shekels",
+        "Eighty shekels of silver",
+        "A talent of gold",
+        "Ten shekels"
+      ],
+      "answer": 1,
+      "explanation": "a donkey's head sold for eighty shekels of silver",
+      "ref": "2Kgs 6:25"
+    }
+  ],
+  "status": "draft"
+}

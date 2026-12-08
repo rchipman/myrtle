@@ -1,0 +1,153 @@
+{
+  "id": "2-kings",
+  "osis": "2Kgs",
+  "title": "2 Kings",
+  "genre": "history",
+  "bigIdea": "Elisha takes up Elijah's cloak, but kings in both Israel and Judah keep turning from God. Assyria sweeps Israel away, and in the end Babylon burns Jerusalem and takes Judah into exile.",
+  "context": {
+    "author": {
+      "text": "Who wrote the books of Kings is not known.",
+      "certainty": "debated",
+      "sources": ["wikipedia-books-of-kings"],
+      "positions": [
+        {
+          "label": "Jeremiah",
+          "text": "The Babylonian Talmud says that the prophet Jeremiah wrote his own book, the book of Kings, and Lamentations.",
+          "sources": ["talmud-bava-batra-14b-15a", "wikipedia-books-of-kings"]
+        },
+        {
+          "label": "Later historians",
+          "text": "Most modern scholars follow Martin Noth in reading Kings as the last part of a longer history, Joshua to Kings, shaped by the ideas of Deuteronomy. Many think it had a first edition in the late 600s BC and a final one in the mid 500s BC.",
+          "sources": ["wikipedia-books-of-kings", "wikipedia-deuteronomist"]
+        }
+      ]
+    },
+    "setting": {
+      "text": "2 Kings begins soon after King Ahab's death, as Elijah is taken up and Elisha takes his place. It follows the kings of Israel in the north until Assyria takes Samaria, then the kings of Judah until Babylon destroys Jerusalem, and it ends with Judah's king Jehoiachin set free in Babylon.",
+      "certainty": "scripture",
+      "refs": ["2Kgs 1:1", "2Kgs 2:11", "2Kgs 17:6", "2Kgs 25:9", "2Kgs 25:27"]
+    },
+    "date": {
+      "text": "Its story runs from about 850 to 560 BC. When it was written is debated. The book itself names older records it drew on, the chronicles of the kings of Israel and of Judah.",
+      "certainty": "debated",
+      "refs": ["2Kgs 10:34", "2Kgs 20:20"],
+      "sources": ["wikipedia-books-of-kings"],
+      "positions": [
+        {
+          "label": "During the exile",
+          "text": "Many scholars think the history was finished in the mid 500s BC, after Jerusalem fell to Babylon, since it ends with Jehoiachin released in Babylon in about 560 BC.",
+          "sources": ["wikipedia-books-of-kings"]
+        },
+        {
+          "label": "In layers",
+          "text": "Others see an earlier edition inside it from the time of King Josiah in the late 600s BC, later brought up to date after the fall of Jerusalem.",
+          "sources": ["wikipedia-books-of-kings", "wikipedia-deuteronomist"]
+        }
+      ]
+    },
+    "manuscripts": {
+      "text": "Small pieces of Kings survive among the Dead Sea Scrolls. The oldest complete Hebrew copy is in the Aleppo Codex, from the 10th century AD. The Greek Septuagint counted Samuel and Kings as four books of Kingdoms, so 2 Kings was once called 4 Kings.",
+      "certainty": "consensus",
+      "sources": [
+        "wikipedia-books-of-kings",
+        "wikipedia-dead-sea-scrolls",
+        "wikipedia-aleppo-codex",
+        "wikipedia-septuagint"
+      ]
+    }
+  },
+  "storyPlace": "kingdom",
+  "readingMinutes": 115,
+  "arcs": [
+    {
+      "id": "elisha-takes-up-the-mantle",
+      "title": "Elisha takes up the mantle",
+      "range": "2Kgs 1-8",
+      "summary": "After Ahab's death, Elijah is carried up in a whirlwind and Elisha takes up his cloak. Elisha heals, feeds and raises the dead, cures the Aramean general Naaman, and sees an army of fire around him at Dothan.",
+      "era": "divided-kingdom"
+    },
+    {
+      "id": "jehu-and-the-house-of-ahab",
+      "title": "Jehu and the house of Ahab",
+      "range": "2Kgs 9-13",
+      "summary": "Elisha has Jehu anointed, and Jehu wipes out Ahab's family, Jezebel and the worship of Baal in Israel. In Judah, Ahab's daughter Athaliah seizes the throne until the priest Jehoiada crowns the boy Joash.",
+      "era": "divided-kingdom"
+    },
+    {
+      "id": "israel-falls",
+      "title": "Israel falls",
+      "range": "2Kgs 14-17",
+      "summary": "Kings come and go quickly in Israel as Assyria grows strong in the east. Samaria falls after a three-year siege, Israel is carried off, and the book stops to explain why.",
+      "era": "divided-kingdom"
+    },
+    {
+      "id": "hezekiah-to-josiah",
+      "title": "Hezekiah to Josiah",
+      "range": "2Kgs 18-23",
+      "summary": "Hezekiah trusts God when Sennacherib's army surrounds Jerusalem, and the city is spared. His son Manasseh undoes his work, but Josiah finds the book of the law and leads Judah back to the covenant.",
+      "era": "divided-kingdom"
+    },
+    {
+      "id": "jerusalem-falls",
+      "title": "Jerusalem falls",
+      "range": "2Kgs 24-25",
+      "summary": "Babylon takes King Jehoiachin into exile, and when Zedekiah rebels, Nebuchadnezzar's army burns the Temple and Jerusalem. The book ends in Babylon, where Jehoiachin is let out of prison and eats at the king's table.",
+      "era": "exile"
+    }
+  ],
+  "tags": {
+    "passages": [
+      "2Kgs 2:11",
+      "2Kgs 5:14",
+      "2Kgs 6:17",
+      "2Kgs 17:7",
+      "2Kgs 19:19",
+      "2Kgs 22:8",
+      "2Kgs 25:9"
+    ],
+    "people": [
+      "elijah",
+      "elisha",
+      "naaman",
+      "jehu",
+      "jezebel",
+      "athaliah",
+      "joash",
+      "jehoiada",
+      "hezekiah",
+      "isaiah",
+      "sennacherib",
+      "king-manasseh",
+      "josiah",
+      "hilkiah",
+      "huldah",
+      "nebuchadnezzar",
+      "zedekiah",
+      "jehoiachin"
+    ],
+    "places": [
+      "samaria",
+      "jerusalem",
+      "jerusalem-temple",
+      "jordan-river",
+      "jericho",
+      "bethel",
+      "shunem",
+      "dothan",
+      "damascus",
+      "jezreel",
+      "lachish",
+      "nineveh",
+      "babylon"
+    ],
+    "themes": [
+      "kingdom-of-god",
+      "covenant",
+      "sin",
+      "faith",
+      "providence",
+      "hope"
+    ]
+  },
+  "status": "draft"
+}

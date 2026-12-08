@@ -1,0 +1,44 @@
+{
+  "kind": "person",
+  "id": "nebuzaradan",
+  "name": "Nebuzaradan",
+  "say": {
+    "respell": "neb-yoo-zar-AY-dun"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "נְבוּזַרְאֲדָן",
+    "translit": "Nevuzarʾadan"
+  },
+  "aliases": [],
+  "placeholder": "babylonian",
+  "summary": "Captain of Nebuchadnezzar's guard. He burned the temple and Jerusalem and carried the people into exile.",
+  "claims": [
+    {
+      "text": "Nebuzaradan burned the house of the LORD, the royal palace and every great house in Jerusalem.",
+      "certainty": "scripture",
+      "refs": ["2Kgs 25:8-9"]
+    },
+    {
+      "text": "He carried away the people left in the city.",
+      "certainty": "scripture",
+      "refs": ["2Kgs 25:11"]
+    },
+    {
+      "text": "He brought the chief priests to the king at Riblah.",
+      "certainty": "scripture",
+      "refs": ["2Kgs 25:18-20"]
+    },
+    {
+      "text": "In one Talmudic story, Nebuzaradan repents and becomes a convert.",
+      "certainty": "tradition",
+      "sources": ["talmud-gittin-57b"]
+    }
+  ],
+  "tags": {
+    "passages": ["2Kgs 25:8-21"],
+    "people": ["nebuchadnezzar"],
+    "places": ["jerusalem", "riblah"]
+  },
+  "status": "draft"
+}

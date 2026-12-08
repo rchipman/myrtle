@@ -1,0 +1,44 @@
+{
+  "kind": "person",
+  "id": "hoshea",
+  "name": "Hoshea",
+  "say": {
+    "respell": "hoh-SHEE-uh"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "הוֹשֵׁעַ",
+    "translit": "Hoshea"
+  },
+  "aliases": [],
+  "placeholder": "man",
+  "summary": "The last king of Israel. He stopped paying tribute to Assyria and sought help from Egypt, and Samaria fell in his ninth year.",
+  "claims": [
+    {
+      "text": "Hoshea conspired against Pekah, killed him and reigned in his place.",
+      "certainty": "scripture",
+      "refs": ["2Kgs 15:30"]
+    },
+    {
+      "text": "He sent envoys to King So of Egypt and stopped paying tribute, so Assyria imprisoned him.",
+      "certainty": "scripture",
+      "refs": ["2Kgs 17:4"]
+    },
+    {
+      "text": "In his ninth year, Samaria was captured and Israel carried into exile.",
+      "certainty": "scripture",
+      "refs": ["2Kgs 17:6"]
+    },
+    {
+      "text": "Assyrian records say Tiglath-Pileser III put Hoshea on the throne.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-hoshea"]
+    }
+  ],
+  "tags": {
+    "passages": ["2Kgs 15:30", "2Kgs 17:1-6"],
+    "people": ["shalmaneser"],
+    "places": ["samaria"]
+  },
+  "status": "draft"
+}

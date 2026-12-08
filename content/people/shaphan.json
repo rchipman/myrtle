@@ -1,0 +1,39 @@
+{
+  "kind": "person",
+  "id": "shaphan",
+  "name": "Shaphan",
+  "say": {
+    "respell": "SHAY-fan"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "שָׁפָן",
+    "translit": "Shafan"
+  },
+  "aliases": [],
+  "placeholder": "man",
+  "summary": "Josiah's secretary. Hilkiah gave him the book of the law found in the temple, and he read it aloud to the king.",
+  "claims": [
+    {
+      "text": "Hilkiah gave the book to Shaphan, who read it.",
+      "certainty": "scripture",
+      "refs": ["2Kgs 22:8"]
+    },
+    {
+      "text": "Shaphan read it in the presence of the king.",
+      "certainty": "scripture",
+      "refs": ["2Kgs 22:10"]
+    },
+    {
+      "text": "His grandson Gedaliah was later made governor of Judah.",
+      "certainty": "scripture",
+      "refs": ["2Kgs 25:22"]
+    }
+  ],
+  "tags": {
+    "passages": ["2Kgs 22:3-14"],
+    "people": ["josiah", "hilkiah", "huldah", "gedaliah"],
+    "places": ["jerusalem-temple"]
+  },
+  "status": "draft"
+}

@@ -1,0 +1,120 @@
+{
+  "id": "jerusalem-falls",
+  "book": "2-kings",
+  "arc": "jerusalem-falls",
+  "order": 17,
+  "title": "Jerusalem falls",
+  "body": [
+    "After Josiah, Judah has four kings in about twenty-two years. Egypt sets one up, then Babylon takes control. Nebuchadnezzar of Babylon makes Jehoiakim his vassal, and when he rebels, raiders come. In 597 BC young King Jehoiachin surrenders. Nebuchadnezzar carries him off to Babylon with the officials, soldiers and craftsmen, ten thousand captives. Only the poorest people are left.",
+    "Nebuchadnezzar makes Jehoiachin's uncle king and renames him Zedekiah. Zedekiah rebels too. The Babylonians surround Jerusalem until famine grips the city. Zedekiah flees by night but is caught near Jericho, taken to Nebuchadnezzar at Riblah, blinded and led away in chains. Nebuzaradan, commander of the guard, burns the house of the LORD, the palace and every large house, and breaks down the walls. **Judah goes into exile.**",
+    "Nebuchadnezzar puts Gedaliah, grandson of Shaphan, in charge of those left behind. Gedaliah urges them to serve Babylon and live. But a man of the royal family kills him at Mizpah, and the people flee to Egypt in fear.",
+    "The book ends in Babylon, thirty-seven years into the exile. The new king Evil-merodach lets Jehoiachin out of prison, speaks kindly to him, and gives him a seat at the king's table for the rest of his life. David's line is still alive."
+  ],
+  "heads": ["The temple burns", "Gedaliah at Mizpah", "A seat at the table"],
+  "verses": [
+    "2Kgs 23:31-24:17",
+    "2Kgs 24:18-25:21",
+    "2Kgs 25:22-26",
+    "2Kgs 25:27-30"
+  ],
+  "deeper": [
+    "Clay tablets from Nebuchadnezzar's royal archives in Babylon list oil rations for Ya'u-kinu, king of the land of Yahudu, and his five sons. They were dug up between 1899 and 1917, and most identify him as Jehoiachin.",
+    "Rashi notes that Jeremiah 52 gives a different day for the release and explains the gap with a story about Nebuchadnezzar's death. Matthew Henry and many Christian readers see the kindness to Jehoiachin as a small sign that God had not forgotten his promise to David.",
+    "The Jewish fast of Gedaliah, kept soon after Rosh Hashanah, remembers his murder. The fast of Tisha B'Av mourns the burning of the temple.",
+    "The story of the exile continues in Daniel, Ezekiel and Lamentations, and the return in Ezra and Nehemiah."
+  ],
+  "quotes": [
+    {
+      "ref": "2Kgs 25:27",
+      "translation": "BSB",
+      "text": "On the twenty-seventh day of the twelfth month of the thirty-seventh year of the exile of Judah’s King Jehoiachin, in the year Evil-merodach became king of Babylon, he released King Jehoiachin of Judah from prison."
+    },
+    {
+      "ref": "2Kgs 25:9",
+      "translation": "BSB",
+      "text": "He burned down the house of the LORD, the royal palace, and all the houses of Jerusalem—every significant building."
+    },
+    {
+      "ref": "2Kgs 25:29",
+      "translation": "BSB",
+      "text": "So Jehoiachin changed out of his prison clothes, and he dined regularly at the king’s table for the rest of his life."
+    }
+  ],
+  "whereToRead": ["2Kgs 23:31-25:30", "Jer 52:1-34", "2Chr 36:1-23"],
+  "claims": [
+    {
+      "text": "Nebuchadnezzar carried Jehoiachin and ten thousand captives into exile.",
+      "certainty": "scripture",
+      "refs": ["2Kgs 24:12-14"]
+    },
+    {
+      "text": "Nebuzaradan burned the house of the LORD, the royal palace and all the houses of Jerusalem.",
+      "certainty": "scripture",
+      "refs": ["2Kgs 25:8-9"]
+    },
+    {
+      "text": "Gedaliah was killed at Mizpah.",
+      "certainty": "scripture",
+      "refs": ["2Kgs 25:25"]
+    },
+    {
+      "text": "Evil-merodach released Jehoiachin from prison and gave him a place at the king's table.",
+      "certainty": "scripture",
+      "refs": ["2Kgs 25:27-29"]
+    },
+    {
+      "text": "When did Jerusalem fall to Babylon?",
+      "certainty": "debated",
+      "sources": ["wikipedia-siege-of-jerusalem-587-bc", "wikipedia-zedekiah"],
+      "positions": [
+        {
+          "label": "587 BC",
+          "text": "Many historians date the fall to the summer of 587 BC.",
+          "sources": ["wikipedia-siege-of-jerusalem-587-bc"]
+        },
+        {
+          "label": "586 BC",
+          "text": "Others date it to 586 BC.",
+          "sources": [
+            "wikipedia-siege-of-jerusalem-587-bc",
+            "wikipedia-zedekiah"
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Babylonian ration tablets list oil for Ya'u-kinu, king of Yahudu, and his five sons, usually identified as Jehoiachin.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-jehoiachins-rations-tablets"]
+    },
+    {
+      "text": "Evil-merodach is the Babylonian king Amel-Marduk, son of Nebuchadnezzar II.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-amel-marduk"]
+    },
+    {
+      "text": "Rashi explains the difference in the release date between 2 Kings and Jeremiah 52.",
+      "certainty": "tradition",
+      "sources": ["rashi-2-kings-25-27"]
+    }
+  ],
+  "tags": {
+    "passages": ["2Kgs 23:31-25:30"],
+    "people": [
+      "nebuchadnezzar",
+      "jehoiachin",
+      "zedekiah",
+      "nebuzaradan",
+      "gedaliah",
+      "evil-merodach",
+      "neco"
+    ],
+    "places": ["jerusalem", "babylon", "riblah", "mizpah", "egypt"],
+    "themes": ["sin", "hope", "promise"]
+  },
+  "card": {
+    "summary": "Babylon burns Jerusalem and the temple, and Judah goes into exile. The book ends with a captive king given a seat at the table.",
+    "quote": 0
+  },
+  "status": "draft"
+}

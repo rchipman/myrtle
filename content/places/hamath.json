@@ -1,0 +1,44 @@
+{
+  "kind": "place",
+  "id": "hamath",
+  "name": "Hamath",
+  "say": {
+    "respell": "HAY-math"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "חֲמָת",
+    "translit": "Ḥamat"
+  },
+  "aliases": ["Lebo-hamath"],
+  "placeholder": "place-israel",
+  "summary": "A city on the Orontes River in Syria. Assyria took it, and some of its people were moved to Samaria.",
+  "claims": [
+    {
+      "text": "Jeroboam II recovered Hamath for Israel.",
+      "certainty": "scripture",
+      "refs": ["2Kgs 14:28"]
+    },
+    {
+      "text": "The Rabshakeh asked, Where are the gods of Hamath and Arpad?",
+      "certainty": "scripture",
+      "refs": ["2Kgs 18:34"]
+    },
+    {
+      "text": "The king of Assyria settled people from Hamath in the towns of Samaria.",
+      "certainty": "scripture",
+      "refs": ["2Kgs 17:24"]
+    }
+  ],
+  "tags": {
+    "passages": ["2Kgs 14:25-28", "2Kgs 17:24-30", "2Kgs 18:34", "2Kgs 23:33"],
+    "people": ["jeroboam-ii"]
+  },
+  "location": {
+    "lat": 35.1365,
+    "lon": 36.75,
+    "confidence": "certain",
+    "sources": ["openbible-geocoding"]
+  },
+  "status": "draft"
+}

@@ -1,0 +1,49 @@
+{
+  "id": "the-fall-of-samaria-quiz",
+  "idea": "the-fall-of-samaria",
+  "book": "2-kings",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Where did Hoshea send messengers for help against Assyria?",
+      "choices": ["Babylon", "Judah", "Damascus", "Egypt"],
+      "answer": 3,
+      "explanation": "conspired to send envoys to King So of Egypt",
+      "ref": "2Kgs 17:4",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "How long did the king of Assyria besiege Samaria?",
+      "choices": ["Three years", "Forty days", "Seven years", "Ten years"],
+      "answer": 0,
+      "explanation": "besieged it for three years.",
+      "ref": "2Kgs 17:5",
+      "page": 1
+    },
+    {
+      "id": "q3",
+      "prompt": "Which tribe does the writer say was left after Israel was removed?",
+      "choices": ["Benjamin", "Judah", "Levi", "Ephraim"],
+      "answer": 1,
+      "explanation": "Only the tribe of Judah remained",
+      "ref": "2Kgs 17:18",
+      "page": 2
+    },
+    {
+      "id": "q4",
+      "prompt": "Why did the king of Assyria send a priest back to Samaria?",
+      "choices": [
+        "To rebuild Bethel",
+        "To anoint a new king",
+        "To teach the settlers how to worship the LORD",
+        "To collect taxes"
+      ],
+      "answer": 2,
+      "explanation": "teach the requirements of the God of the land.",
+      "ref": "2Kgs 17:27",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

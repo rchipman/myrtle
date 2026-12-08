@@ -1,0 +1,78 @@
+{
+  "cues": [
+    {
+      "at": "1-6",
+      "to": "name:gehazi"
+    },
+    {
+      "at": "7-15",
+      "to": "idea:a-day-of-good-news"
+    },
+    {
+      "at": "16-24",
+      "to": "name:jehoram"
+    },
+    {
+      "at": "25-29",
+      "to": "name:ahaziah"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-6",
+      "title": "The Shunammite's land",
+      "place": "samaria",
+      "cast": ["gehazi", "elisha"],
+      "notes": [
+        {
+          "at": "3",
+          "text": "After seven years away in Philistine country, she finds her house and field in other hands."
+        }
+      ]
+    },
+    {
+      "at": "7-15",
+      "title": "Elisha weeps for Israel",
+      "place": "damascus",
+      "cast": ["elisha", "ben-hadad-2kgs-6-24", "hazael"],
+      "notes": [
+        {
+          "at": "9",
+          "text": "Forty camel loads of gifts was a royal show for one question."
+        },
+        {
+          "at": "15",
+          "text": "An Assyrian inscription calls Hazael a son of nobody, meaning he was not of royal birth."
+        }
+      ]
+    },
+    {
+      "at": "16-24",
+      "title": "Jehoram of Judah",
+      "place": "jerusalem",
+      "cast": ["jehoram"],
+      "notes": [
+        {
+          "at": "18",
+          "text": "Jehoram married a daughter of Ahab. That marriage brings Ahab's ways into Judah."
+        },
+        {
+          "at": "22",
+          "text": "Libnah was a town in Judah's lowlands, near the Philistine border."
+        }
+      ]
+    },
+    {
+      "at": "25-29",
+      "title": "Ahaziah of Judah",
+      "place": "jerusalem",
+      "cast": ["ahaziah", "joram", "athaliah"],
+      "notes": [
+        {
+          "at": "29",
+          "text": "Ahaziah's mother Athaliah was Joram's sister, so the visit to Jezreel is to his uncle."
+        }
+      ]
+    }
+  ]
+}

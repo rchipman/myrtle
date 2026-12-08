@@ -1,0 +1,31 @@
+{
+  "id": "the-tunnel-diggers-wrote-it-down",
+  "title": "Hezekiah's tunnel diggers left a note in the rock",
+  "claim": {
+    "text": "In 1880 a teenage student exploring the tunnel under Jerusalem's City of David found writing on its wall. The six lines in old Hebrew letters tell how two teams cut toward each other, axe against axe, until they could hear each other's voices and broke through. Most link the tunnel to Hezekiah's work in 2 Kings 20:20. The stone is now in the Istanbul Archaeology Museum.",
+    "certainty": "consensus",
+    "sources": ["wikipedia-siloam-inscription", "wikipedia-siloam-tunnel"]
+  },
+  "tags": {
+    "passages": ["2Kgs 20:20"],
+    "people": ["hezekiah"],
+    "places": ["jerusalem"],
+    "time": {
+      "from": -701,
+      "to": -701,
+      "certainty": "debated",
+      "sources": ["wikipedia-siloam-tunnel"],
+      "note": "Usually dated to about the time of the Assyrian attack."
+    }
+  },
+  "image": {
+    "src": "/art/facts/siloam-inscription.webp",
+    "alt": "A flat piece of pale stone with six lines of old, closely spaced letters carved into it.",
+    "title": "The Siloam inscription, Istanbul Archaeology Museum",
+    "credit": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Siloam_Inscription.jpg",
+    "status": "draft"
+  },
+  "from": "/read/2-kings/fifteen-more-years",
+  "status": "draft"
+}

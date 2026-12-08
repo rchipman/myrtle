@@ -1,0 +1,31 @@
+{
+  "id": "oil-for-the-king-of-judah",
+  "title": "Babylon's records list oil for Jehoiachin and his sons",
+  "claim": {
+    "text": "Clay tablets dug up in Babylon between 1899 and 1917 list the oil given out to captives at the king's court. One names 'Ya'u-kinu, king of the land of Yahudu' and five royal sons. Most identify him with Jehoiachin, the king of Judah taken to Babylon in 2 Kings 24. The last verses of 2 Kings say he was fed at the king's table for the rest of his life.",
+    "certainty": "consensus",
+    "sources": ["wikipedia-jehoiachins-rations-tablets"]
+  },
+  "tags": {
+    "passages": ["2Kgs 25:27-30"],
+    "people": ["jehoiachin", "nebuchadnezzar"],
+    "places": ["babylon"],
+    "time": {
+      "from": -592,
+      "to": -560,
+      "certainty": "debated",
+      "sources": ["wikipedia-jehoiachins-rations-tablets"],
+      "note": "The tablets come from the 500s BC, in the years of the exile."
+    }
+  },
+  "image": {
+    "src": "/art/facts/jehoiachin-ration-tablet.webp",
+    "alt": "A small, worn clay tablet covered in tiny wedge-shaped writing, in a museum case.",
+    "title": "A Babylonian ration tablet naming Jehoiachin, Pergamon Museum, Berlin",
+    "credit": "CC BY-SA 4.0, Scallaham, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jehoiachin_Ration_Tablet.JPG",
+    "status": "draft"
+  },
+  "from": "/read/2-kings/jerusalem-falls",
+  "status": "draft"
+}

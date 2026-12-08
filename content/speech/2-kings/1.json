@@ -1,0 +1,173 @@
+{
+  "book": "2-kings",
+  "chapter": 1,
+  "quotes": [
+    {
+      "id": "q1",
+      "from": [2, 136],
+      "to": [2, 222],
+      "text": "“Go inquire of Baal-zebub, the god of Ekron, whether I will recover from this injury.”",
+      "checked": true,
+      "who": "ahaziah-1kgs-22-40"
+    },
+    {
+      "id": "q2",
+      "from": [3, 55],
+      "to": [4, 118],
+      "text": "“Go up to meet the messengers of the king of Samaria and ask them, ‘Is it because there is no God in Israel that you are on your way to inquire of Baal-zebub, the god of Ekron?’ Therefore this is what the LORD says: ‘You will not get up from the bed on which you are lying. You will surely die.’”",
+      "checked": true,
+      "label": "the angel of the LORD",
+      "note": "The angel of the LORD speaks; readings differ on who the angel is."
+    },
+    {
+      "id": "q3",
+      "from": [3, 122],
+      "to": [3, 232],
+      "text": "‘Is it because there is no God in Israel that you are on your way to inquire of Baal-zebub, the god of Ekron?’",
+      "checked": true,
+      "within": "q2",
+      "label": "the angel of the LORD"
+    },
+    {
+      "id": "q4",
+      "from": [4, 38],
+      "to": [4, 117],
+      "text": "‘You will not get up from the bed on which you are lying. You will surely die.’",
+      "checked": true,
+      "within": "q2",
+      "who": "lord"
+    },
+    {
+      "id": "q5",
+      "from": [5, 57],
+      "to": [5, 81],
+      "text": "“Why have you returned?”",
+      "checked": true,
+      "who": "ahaziah-1kgs-22-40"
+    },
+    {
+      "id": "q6",
+      "from": [6, 14],
+      "to": [6, 334],
+      "text": "“A man came up to meet us and said, ‘Go back to the king who sent you and tell him that this is what the LORD says: Is it because there is no God in Israel that you are sending these men to inquire of Baal-zebub, the god of Ekron? Therefore you will not get up from the bed on which you are lying. You will surely die.’”",
+      "checked": true,
+      "label": "the messengers"
+    },
+    {
+      "id": "q7",
+      "from": [6, 50],
+      "to": [6, 333],
+      "text": "‘Go back to the king who sent you and tell him that this is what the LORD says: Is it because there is no God in Israel that you are sending these men to inquire of Baal-zebub, the god of Ekron? Therefore you will not get up from the bed on which you are lying. You will surely die.’",
+      "checked": true,
+      "within": "q6",
+      "who": "elijah"
+    },
+    {
+      "id": "q8",
+      "from": [7, 21],
+      "to": [7, 89],
+      "text": "“What sort of man came up to meet you and spoke these words to you?”",
+      "checked": true,
+      "who": "ahaziah-1kgs-22-40"
+    },
+    {
+      "id": "q9",
+      "from": [8, 0],
+      "to": [8, 21],
+      "text": "“He was a hairy man,”",
+      "checked": true,
+      "label": "the messengers"
+    },
+    {
+      "id": "q10",
+      "from": [8, 37],
+      "to": [8, 76],
+      "text": "“with a leather belt around his waist.”",
+      "checked": true,
+      "label": "the messengers"
+    },
+    {
+      "id": "q11",
+      "from": [8, 77],
+      "to": [8, 106],
+      "text": "“It was Elijah the Tishbite,”",
+      "checked": true,
+      "who": "ahaziah-1kgs-22-40"
+    },
+    {
+      "id": "q12",
+      "from": [9, 159],
+      "to": [9, 204],
+      "text": "“Man of God, the king declares, ‘Come down!’”",
+      "checked": true,
+      "label": "the captain"
+    },
+    {
+      "id": "q13",
+      "from": [9, 191],
+      "to": [9, 203],
+      "text": "‘Come down!’",
+      "checked": true,
+      "within": "q12",
+      "who": "ahaziah-1kgs-22-40"
+    },
+    {
+      "id": "q14",
+      "from": [10, 29],
+      "to": [10, 119],
+      "text": "“If I am a man of God, may fire come down from heaven and consume you and your fifty men.”",
+      "checked": true,
+      "who": "elijah"
+    },
+    {
+      "id": "q15",
+      "from": [11, 95],
+      "to": [11, 148],
+      "text": "“Man of God, the king declares, ‘Come down at once!’”",
+      "checked": true,
+      "label": "the second captain"
+    },
+    {
+      "id": "q16",
+      "from": [11, 127],
+      "to": [11, 147],
+      "text": "‘Come down at once!’",
+      "checked": true,
+      "within": "q15",
+      "who": "ahaziah-1kgs-22-40"
+    },
+    {
+      "id": "q17",
+      "from": [12, 22],
+      "to": [12, 112],
+      "text": "“If I am a man of God, may fire come down from heaven and consume you and your fifty men.”",
+      "checked": true,
+      "who": "elijah"
+    },
+    {
+      "id": "q18",
+      "from": [13, 133],
+      "to": [14, 152],
+      "text": "“Man of God, may my life and the lives of these fifty servants of yours please be precious in your sight. Behold, fire has come down from heaven and consumed the first two captains of fifty, with all their men. But now may my life be precious in your sight.”",
+      "checked": true,
+      "label": "the third captain"
+    },
+    {
+      "id": "q19",
+      "from": [15, 43],
+      "to": [15, 87],
+      "text": "“Go down with him. Do not be afraid of him.”",
+      "checked": true,
+      "label": "the angel of the LORD",
+      "note": "The angel of the LORD speaks; readings differ on who the angel is."
+    },
+    {
+      "id": "q20",
+      "from": [16, 33],
+      "to": [16, 296],
+      "text": "“This is what the LORD says: Is there really no God in Israel for you to inquire of His word? Is that why you have sent messengers to inquire of Baal-zebub, the god of Ekron? Therefore you will not get up from the bed on which you are lying. You will surely die.”",
+      "checked": true,
+      "who": "elijah"
+    }
+  ]
+}

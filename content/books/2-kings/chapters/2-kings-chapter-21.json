@@ -1,0 +1,47 @@
+{
+  "id": "2-kings-chapter-21",
+  "book": "2-kings",
+  "chapter": 21,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What did Manasseh rebuild?",
+      "choices": [
+        "The high places Hezekiah had destroyed",
+        "The walls of Jerusalem",
+        "The temple gates",
+        "The tunnel"
+      ],
+      "answer": 0,
+      "explanation": "For he rebuilt the high places that his father Hezekiah had destroyed",
+      "ref": "2Kgs 21:3"
+    },
+    {
+      "id": "q2",
+      "prompt": "Where was Manasseh buried?",
+      "choices": [
+        "In the City of David",
+        "In the garden of Uzza",
+        "In Bethel",
+        "In Babylon"
+      ],
+      "answer": 1,
+      "explanation": "buried in his palace garden, the garden of Uzza.",
+      "ref": "2Kgs 21:18"
+    },
+    {
+      "id": "q3",
+      "prompt": "How long did Amon reign?",
+      "choices": [
+        "Twelve years",
+        "Fifty-five years",
+        "Two years",
+        "Three months"
+      ],
+      "answer": 2,
+      "explanation": "he reigned in Jerusalem two years.",
+      "ref": "2Kgs 21:19"
+    }
+  ],
+  "status": "draft"
+}

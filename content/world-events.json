@@ -3584,6 +3584,175 @@
         "src": "/art/world/ashurnasirpal-builds-kalhu.webp",
         "status": "draft"
       }
+    },
+    {
+      "id": "erebuni-fortress",
+      "title": "Urartu builds a fortress where Yerevan stands",
+      "year": {
+        "from": -782,
+        "to": -782,
+        "certainty": "consensus",
+        "sources": ["wikipedia-erebuni-fortress"]
+      },
+      "about": true,
+      "region": "Armenia",
+      "location": {
+        "place": "Erebuni (Yerevan)",
+        "lat": 40.14,
+        "lon": 44.535,
+        "confidence": "certain"
+      },
+      "claim": {
+        "text": "About 782 BC, King Argishti I of Urartu builds the fortress of Erebuni on a hill above the Aras valley. The name of Armenia's capital, Yerevan, comes from it.",
+        "certainty": "consensus",
+        "sources": ["wikipedia-erebuni-fortress"]
+      },
+      "detail": "Urartu was a mountain kingdom north of Assyria and often its rival. Argishti's own inscription, found on the hill in 1950, says he built the stronghold to make his enemies afraid. He settled it with thousands of prisoners taken in his wars. The site was never fully abandoned, and the city of Yerevan grew up around it.",
+      "status": "draft",
+      "realms": ["Kingdom of Urartu"],
+      "image": {
+        "alt": "A long wall of reddish stone blocks with a wooden roof edge, beside a path on a sunny hilltop.",
+        "title": "The rebuilt walls of Erebuni Fortress, Yerevan",
+        "credit": "Photo: Avetisyan Ani, CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Erebuni_Fortress,_Arin_Berd_01.jpg",
+        "src": "/art/world/erebuni-fortress.webp",
+        "status": "draft"
+      }
+    },
+    {
+      "id": "zhou-moves-east",
+      "title": "The Zhou kings move their capital east",
+      "year": {
+        "from": -770,
+        "to": -770,
+        "certainty": "debated",
+        "sources": ["wikipedia-eastern-zhou"]
+      },
+      "about": true,
+      "region": "China",
+      "location": {
+        "place": "Chengzhou (Luoyang)",
+        "lat": 34.62,
+        "lon": 112.45,
+        "confidence": "approximate"
+      },
+      "claim": {
+        "text": "Traditional Chinese histories say that in about 770 BC, after raiders sacked the old capital, the Zhou court moved east to Chengzhou, near modern Luoyang. A recently found manuscript tells it differently.",
+        "certainty": "consensus",
+        "sources": ["wikipedia-eastern-zhou"]
+      },
+      "detail": "The move starts the Eastern Zhou period, when the Zhou kings kept their title but lost most of their power to the states around them. Its first part is called the Spring and Autumn period, the age of Confucius. A bamboo manuscript called the Xinian says the move came some years later, and historians still argue over which account is right.",
+      "status": "draft",
+      "realms": ["Zhou Dynasty"],
+      "image": {
+        "alt": "A round bronze cooking pot on three short legs, with two upright handles and a band of patterns, in a museum case.",
+        "title": "A bronze ding of the Eastern Zhou, Luoyang",
+        "credit": "Photo: Gary Todd, CC0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eastern_Zhou_Bronze_Ding_-_Cast_for_Zhou_King.jpg",
+        "src": "/art/world/zhou-moves-east.webp",
+        "status": "draft"
+      }
+    },
+    {
+      "id": "carthage-founded",
+      "title": "Phoenicians from Tyre found Carthage",
+      "year": {
+        "from": -814,
+        "to": -814,
+        "certainty": "debated",
+        "sources": ["wikipedia-history-of-carthage"]
+      },
+      "about": true,
+      "region": "Tunisia",
+      "location": {
+        "place": "Carthage",
+        "lat": 36.853,
+        "lon": 10.323,
+        "confidence": "certain"
+      },
+      "claim": {
+        "text": "Ancient tradition says settlers from Tyre founded Carthage, on the coast of what is now Tunisia, in about 814 BC. Many modern historians accept that date, though the oldest remains found so far are somewhat later.",
+        "certainty": "consensus",
+        "sources": ["wikipedia-history-of-carthage"]
+      },
+      "detail": "Legend says Queen Elissa, also called Dido, fled Tyre and bought as much land as an oxhide could cover, then cut the hide into thin strips to mark out a whole hill. Jezebel's father, Ethbaal, was a king of Tyre and Sidon. Carthage grew into a great sea power and fought three long wars with Rome, which destroyed it in 146 BC.",
+      "status": "draft",
+      "realms": ["Phoenicia"],
+      "image": {
+        "alt": "A view from a green hill across rooftops and trees to two small round harbors and the sea beyond.",
+        "title": "The old Punic harbors seen from Byrsa Hill, Carthage",
+        "credit": "Photo: Verity Cridland, CC BY 2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Carthage,_Byrsa_hill_(13585102703).jpg",
+        "src": "/art/world/carthage-founded.webp",
+        "status": "draft"
+      }
+    },
+    {
+      "id": "psamtik-reunites-egypt",
+      "title": "Psamtik I makes Egypt one kingdom again",
+      "year": {
+        "from": -664,
+        "to": -656,
+        "certainty": "consensus",
+        "sources": ["wikipedia-psamtik-i"]
+      },
+      "about": true,
+      "region": "Egypt",
+      "location": {
+        "place": "Sais",
+        "lat": 30.965,
+        "lon": 30.768,
+        "confidence": "approximate"
+      },
+      "claim": {
+        "text": "In about 664 BC, Assyria makes Psamtik I a local ruler in Egypt. By about 656 BC he rules all of Egypt from his city of Sais.",
+        "certainty": "consensus",
+        "sources": ["wikipedia-psamtik-i"]
+      },
+      "detail": "He hired Greek and Carian soldiers, sent by the king of Lydia, to help him win. He ruled for over fifty years and began the Twenty-sixth Dynasty. His son was Neco II, the pharaoh who killed King Josiah at Megiddo and later put Jehoiakim on Judah's throne.",
+      "status": "draft",
+      "image": {
+        "alt": "A carved stone head of a pharaoh in a striped royal headcloth, with a calm face and a broken nose.",
+        "title": "Bust of Psamtik I, Metropolitan Museum of Art",
+        "credit": "Metropolitan Museum of Art, CC0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Psamtik_I_crop.jpg",
+        "src": "/art/world/psamtik-reunites-egypt.webp",
+        "status": "draft"
+      }
+    },
+    {
+      "id": "lydian-coins",
+      "title": "Lydia strikes some of the first coins",
+      "year": {
+        "from": -650,
+        "to": -600,
+        "certainty": "debated",
+        "sources": ["wikipedia-lydia"]
+      },
+      "about": true,
+      "region": "Turkey",
+      "location": {
+        "place": "Sardis",
+        "lat": 38.488,
+        "lon": 28.04,
+        "confidence": "approximate"
+      },
+      "claim": {
+        "text": "In the 600s BC, the kingdom of Lydia in western Turkey makes some of the oldest coins known. They are small lumps of electrum, a mix of gold and silver, stamped with a lion's head.",
+        "certainty": "consensus",
+        "sources": ["wikipedia-lydia"]
+      },
+      "detail": "The Greek historian Herodotus said the Lydians were the first to make coins of gold and silver, and his words are often cited. The exact date and who was first are still argued. Before coins, people weighed out silver for payment, as in 2 Kings 12. Lydia's capital was Sardis, later one of the seven churches in Revelation.",
+      "status": "draft",
+      "realms": ["Lydia"],
+      "image": {
+        "alt": "Both sides of a small gold-colored coin: a roaring lion's head on one, a rough square punch mark on the other.",
+        "title": "Electrum coin of King Alyattes of Lydia",
+        "credit": "Photo: Classical Numismatic Group, CC BY-SA 3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Electrum_trite,_Alyattes,_Lydia,_620-563_BC.jpg",
+        "src": "/art/world/lydian-coins.webp",
+        "status": "draft"
+      }
     }
   ]
 }

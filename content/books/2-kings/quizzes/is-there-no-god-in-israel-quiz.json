@@ -1,0 +1,59 @@
+{
+  "id": "is-there-no-god-in-israel-quiz",
+  "idea": "is-there-no-god-in-israel",
+  "book": "2-kings",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Whom did Ahaziah send messengers to ask about his injury?",
+      "choices": [
+        "Baal-zebub, the god of Ekron",
+        "Elisha the prophet",
+        "The priests at Bethel",
+        "The king of Judah"
+      ],
+      "answer": 0,
+      "explanation": "inquire of Baal-zebub, the god of Ekron, whether I will recover from this injury.",
+      "ref": "2Kgs 1:2",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What happened to the first two captains who came for Elijah?",
+      "choices": [
+        "They were struck blind",
+        "Fire came down and consumed them",
+        "They became his followers",
+        "They fled to Samaria"
+      ],
+      "answer": 1,
+      "explanation": "And fire came down from heaven and consumed the captain and his fifty men.",
+      "ref": "2Kgs 1:10",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "What did Elijah tell Ahaziah would happen to him?",
+      "choices": [
+        "He would recover in three days",
+        "He would lose his kingdom to Judah",
+        "He would not get up from his bed",
+        "He would be healed in the Jordan"
+      ],
+      "answer": 2,
+      "explanation": "Therefore you will not get up from the bed on which you are lying. You will surely die.",
+      "ref": "2Kgs 1:16",
+      "page": 2
+    },
+    {
+      "id": "q4",
+      "prompt": "Who became king after Ahaziah, since he had no son?",
+      "choices": ["Jehu", "Jehoshaphat", "Hazael", "Jehoram"],
+      "answer": 3,
+      "explanation": "So Ahaziah died according to the word of the LORD that Elijah had spoken. And since he had no son, Jehoram succeeded him in the second year of the reign of Jehoram son of Jehoshaphat over Judah.",
+      "ref": "2Kgs 1:17",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

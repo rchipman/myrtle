@@ -1,0 +1,44 @@
+{
+  "kind": "person",
+  "id": "hazael",
+  "name": "Hazael",
+  "say": {
+    "respell": "HAZ-ay-el"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "חֲזָהאֵל",
+    "translit": "Ḥazaʾel"
+  },
+  "aliases": [],
+  "placeholder": "man",
+  "summary": "An official of Ben-hadad who became king of Aram in Damascus. Elisha wept over the harm he would do to Israel.",
+  "claims": [
+    {
+      "text": "Elisha wept, telling Hazael of the evil he would do to the Israelites.",
+      "certainty": "scripture",
+      "refs": ["2Kgs 8:12"]
+    },
+    {
+      "text": "Hazael smothered Ben-hadad with a wet cloth and reigned in his place.",
+      "certainty": "scripture",
+      "refs": ["2Kgs 8:15"]
+    },
+    {
+      "text": "Hazael defeated Israel throughout its territory.",
+      "certainty": "scripture",
+      "refs": ["2Kgs 10:32"]
+    },
+    {
+      "text": "Many scholars think Hazael set up the Tel Dan stele, which claims a victory over the kings of Israel and of the house of David.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-hazael", "wikipedia-tel-dan-stele"]
+    }
+  ],
+  "tags": {
+    "passages": ["2Kgs 8:7-15", "2Kgs 10:32", "2Kgs 12:17-18", "2Kgs 13:3-24"],
+    "people": ["elisha", "ben-hadad", "jehu", "joash"],
+    "places": ["damascus"]
+  },
+  "status": "draft"
+}

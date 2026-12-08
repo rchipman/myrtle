@@ -1,0 +1,44 @@
+{
+  "kind": "person",
+  "id": "ahaziah",
+  "name": "Ahaziah",
+  "say": {
+    "respell": "ay-huh-ZYE-uh"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "אֲחַזְיָהוּ",
+    "translit": "ʾAḥazyahu"
+  },
+  "aliases": [],
+  "placeholder": "man",
+  "summary": "King of Judah, son of Athaliah, who reigned only one year. He was visiting Joram of Israel when Jehu rebelled, and Jehu's men killed him.",
+  "claims": [
+    {
+      "text": "Ahaziah was twenty-two and reigned one year in Jerusalem. His mother was Athaliah.",
+      "certainty": "scripture",
+      "refs": ["2Kgs 8:26"]
+    },
+    {
+      "text": "He went down to Jezreel to see Joram, who was wounded.",
+      "certainty": "scripture",
+      "refs": ["2Kgs 8:29"]
+    },
+    {
+      "text": "Jehu's men shot him, and he died at Megiddo.",
+      "certainty": "scripture",
+      "refs": ["2Kgs 9:27"]
+    },
+    {
+      "text": "He reigned for about a year, around 841 BC.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-ahaziah-of-judah"]
+    }
+  ],
+  "tags": {
+    "passages": ["2Kgs 8:24-29", "2Kgs 9:16-29"],
+    "people": ["athaliah", "joram", "jehu"],
+    "places": ["jezreel", "megiddo", "jerusalem"]
+  },
+  "status": "draft"
+}

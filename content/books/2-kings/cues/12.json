@@ -1,0 +1,60 @@
+{
+  "cues": [
+    {
+      "at": "1-3",
+      "to": "name:joash"
+    },
+    {
+      "at": "4-16",
+      "to": "thing",
+      "title": "The money chest",
+      "text": "Jehoiada bores a hole in the lid of a chest and sets it beside the altar. The silver dropped in goes to the workmen who repair the Temple."
+    },
+    {
+      "at": "17-18",
+      "to": "name:hazael"
+    },
+    {
+      "at": "19-21",
+      "to": "idea:athaliah-and-joash"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-3",
+      "title": "A boy king",
+      "place": "jerusalem",
+      "cast": ["joash", "jehoiada"],
+      "notes": [
+        {
+          "at": "2",
+          "text": "Joash does right while Jehoiada teaches him. Chronicles says he turned away after the priest died (2 Chronicles 24:17-22)."
+        }
+      ]
+    },
+    {
+      "at": "4-16",
+      "title": "Repairing the Temple",
+      "place": "jerusalem",
+      "cast": ["joash", "jehoiada"],
+      "notes": [
+        {
+          "at": "15",
+          "text": "The workmen were so honest that no one asked them for an account of the money."
+        }
+      ]
+    },
+    {
+      "at": "17-21",
+      "title": "Gold for Hazael",
+      "place": "jerusalem",
+      "cast": ["joash", "hazael"],
+      "notes": [
+        {
+          "at": "20",
+          "text": "His own servants kill Joash at Beth-millo. Chronicles links it to his killing of Jehoiada's son (2 Chronicles 24:25)."
+        }
+      ]
+    }
+  ]
+}

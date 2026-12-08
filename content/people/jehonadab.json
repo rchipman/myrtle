@@ -1,0 +1,39 @@
+{
+  "kind": "person",
+  "id": "jehonadab",
+  "name": "Jehonadab",
+  "say": {
+    "respell": "jih-HON-uh-dab"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "יְהוֹנָדָב",
+    "translit": "Yehonadav"
+  },
+  "aliases": ["Jonadab"],
+  "placeholder": "man",
+  "summary": "Son of Rechab, who rode with Jehu to see his zeal for the LORD. His descendants, the Rechabites, kept his rules for generations.",
+  "claims": [
+    {
+      "text": "Jehu took Jehonadab son of Rechab up into his chariot.",
+      "certainty": "scripture",
+      "refs": ["2Kgs 10:15-16"]
+    },
+    {
+      "text": "Jehonadab went with Jehu into the temple of Baal.",
+      "certainty": "scripture",
+      "refs": ["2Kgs 10:23"]
+    },
+    {
+      "text": "In Jeremiah, the Rechabites still refuse wine and live in tents because Jonadab their forefather commanded it.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-rechabites"]
+    }
+  ],
+  "tags": {
+    "passages": ["2Kgs 10:15-23"],
+    "people": ["jehu"],
+    "places": ["samaria"]
+  },
+  "status": "draft"
+}

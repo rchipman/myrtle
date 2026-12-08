@@ -1,0 +1,37 @@
+{
+  "id": "2-kings-chapter-3",
+  "book": "2-kings",
+  "chapter": 3,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What did Mesha king of Moab raise?",
+      "choices": ["Horses", "Camels", "Sheep", "Grapes"],
+      "answer": 2,
+      "explanation": "Now Mesha king of Moab was a sheep breeder",
+      "ref": "2Kgs 3:4"
+    },
+    {
+      "id": "q2",
+      "prompt": "Whom did Elisha ask to be brought before he prophesied?",
+      "choices": ["A priest", "A scribe", "A trumpeter", "A harpist"],
+      "answer": 3,
+      "explanation": "bring me a harpist.",
+      "ref": "2Kgs 3:15"
+    },
+    {
+      "id": "q3",
+      "prompt": "How did the water look to the Moabites in the morning?",
+      "choices": [
+        "As red as blood",
+        "Like gold",
+        "Like a mirror",
+        "As black as night"
+      ],
+      "answer": 0,
+      "explanation": "it looked as red as blood to the Moabites across the way.",
+      "ref": "2Kgs 3:22"
+    }
+  ],
+  "status": "draft"
+}

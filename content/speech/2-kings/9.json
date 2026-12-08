@@ -1,0 +1,367 @@
+{
+  "book": "2-kings",
+  "chapter": 9,
+  "quotes": [
+    {
+      "id": "q1",
+      "from": [1, 81],
+      "to": [3, 165],
+      "text": "“Tuck your cloak under your belt, take this flask of oil, and go to Ramoth-gilead. When you arrive, look for Jehu son of Jehoshaphat, the son of Nimshi. Go in, get him away from his companions, and take him to an inner room. Then take the flask of oil, pour it on his head, and declare, ‘This is what the LORD says: I anoint you king over Israel.’ Then open the door and run. Do not delay!”",
+      "checked": true,
+      "who": "elisha"
+    },
+    {
+      "id": "q2",
+      "from": [3, 62],
+      "to": [3, 122],
+      "text": "‘This is what the LORD says: I anoint you king over Israel.’",
+      "checked": true,
+      "within": "q1",
+      "who": "lord"
+    },
+    {
+      "id": "q3",
+      "from": [5, 61],
+      "to": [5, 99],
+      "text": "“I have a message for you, commander,”",
+      "checked": true,
+      "label": "the young prophet"
+    },
+    {
+      "id": "q4",
+      "from": [5, 109],
+      "to": [5, 127],
+      "text": "“For which of us?”",
+      "checked": true,
+      "who": "jehu"
+    },
+    {
+      "id": "q5",
+      "from": [5, 140],
+      "to": [5, 161],
+      "text": "“For you, commander,”",
+      "checked": true,
+      "label": "the young prophet"
+    },
+    {
+      "id": "q6",
+      "from": [6, 105],
+      "to": [10, 106],
+      "text": "“This is what the LORD, the God of Israel, says: ‘I anoint you king over the LORD’s people Israel. And you are to strike down the house of your master Ahab, so that I may avenge the blood of My servants the prophets and the blood of all the servants of the LORD shed by the hand of Jezebel. The whole house of Ahab will perish, and I will cut off from Ahab every male, both slave and free, in Israel. I will make the house of Ahab like the houses of Jeroboam son of Nebat and Baasha son of Ahijah. And on the plot of ground at Jezreel the dogs will devour Jezebel, and there will be no one to bury her.’”",
+      "checked": true,
+      "label": "the young prophet"
+    },
+    {
+      "id": "q7",
+      "from": [6, 154],
+      "to": [10, 105],
+      "text": "‘I anoint you king over the LORD’s people Israel. And you are to strike down the house of your master Ahab, so that I may avenge the blood of My servants the prophets and the blood of all the servants of the LORD shed by the hand of Jezebel. The whole house of Ahab will perish, and I will cut off from Ahab every male, both slave and free, in Israel. I will make the house of Ahab like the houses of Jeroboam son of Nebat and Baasha son of Ahijah. And on the plot of ground at Jezreel the dogs will devour Jezebel, and there will be no one to bury her.’",
+      "checked": true,
+      "within": "q6",
+      "who": "lord"
+    },
+    {
+      "id": "q8",
+      "from": [11, 62],
+      "to": [11, 121],
+      "text": "“Is everything all right? Why did this madman come to you?”",
+      "checked": true,
+      "label": "the other officers"
+    },
+    {
+      "id": "q9",
+      "from": [11, 122],
+      "to": [11, 159],
+      "text": "“You know his kind and their babble,”",
+      "checked": true,
+      "who": "jehu"
+    },
+    {
+      "id": "q10",
+      "from": [12, 0],
+      "to": [12, 16],
+      "text": "“That is a lie!”",
+      "checked": true,
+      "label": "the other officers"
+    },
+    {
+      "id": "q11",
+      "from": [12, 28],
+      "to": [12, 42],
+      "text": "“Tell us now!”",
+      "checked": true,
+      "label": "the other officers"
+    },
+    {
+      "id": "q12",
+      "from": [12, 61],
+      "to": [12, 168],
+      "text": "“He talked to me about this and that, saying, ‘This is what the LORD says: I anoint you king over Israel.’”",
+      "checked": true,
+      "who": "jehu"
+    },
+    {
+      "id": "q13",
+      "from": [12, 107],
+      "to": [12, 167],
+      "text": "‘This is what the LORD says: I anoint you king over Israel.’",
+      "checked": true,
+      "within": "q12",
+      "who": "lord"
+    },
+    {
+      "id": "q14",
+      "from": [13, 122],
+      "to": [13, 137],
+      "text": "“Jehu is king!”",
+      "checked": true,
+      "label": "the other officers"
+    },
+    {
+      "id": "q15",
+      "from": [15, 167],
+      "to": [15, 282],
+      "text": "“If you commanders wish to make me king, then do not let anyone escape from the city to go and tell it in Jezreel.”",
+      "checked": true,
+      "who": "jehu"
+    },
+    {
+      "id": "q16",
+      "from": [17, 100],
+      "to": [17, 128],
+      "text": "“I see a company of troops!”",
+      "checked": true,
+      "label": "the watchman"
+    },
+    {
+      "id": "q17",
+      "from": [17, 129],
+      "to": [17, 146],
+      "text": "“Choose a rider,”",
+      "checked": true,
+      "who": "joram"
+    },
+    {
+      "id": "q18",
+      "from": [17, 164],
+      "to": [17, 226],
+      "text": "“Send him out to meet them and ask, ‘Have you come in peace?’”",
+      "checked": true,
+      "who": "joram"
+    },
+    {
+      "id": "q19",
+      "from": [17, 200],
+      "to": [17, 225],
+      "text": "‘Have you come in peace?’",
+      "checked": true,
+      "within": "q18",
+      "who": "joram"
+    },
+    {
+      "id": "q20",
+      "from": [18, 46],
+      "to": [18, 101],
+      "text": "“This is what the king asks: ‘Have you come in peace?’”",
+      "checked": true,
+      "label": "the horseman"
+    },
+    {
+      "id": "q21",
+      "from": [18, 75],
+      "to": [18, 100],
+      "text": "‘Have you come in peace?’",
+      "checked": true,
+      "within": "q20",
+      "who": "joram"
+    },
+    {
+      "id": "q22",
+      "from": [18, 102],
+      "to": [18, 133],
+      "text": "“What do you know about peace?”",
+      "checked": true,
+      "who": "jehu"
+    },
+    {
+      "id": "q23",
+      "from": [18, 148],
+      "to": [18, 168],
+      "text": "“Fall in behind me.”",
+      "checked": true,
+      "who": "jehu"
+    },
+    {
+      "id": "q24",
+      "from": [18, 196],
+      "to": [18, 252],
+      "text": "“The messenger reached them, but he is not coming back.”",
+      "checked": true,
+      "label": "the watchman"
+    },
+    {
+      "id": "q25",
+      "from": [19, 67],
+      "to": [19, 122],
+      "text": "“This is what the king asks: ‘Have you come in peace?’”",
+      "checked": true,
+      "label": "the second horseman"
+    },
+    {
+      "id": "q26",
+      "from": [19, 96],
+      "to": [19, 121],
+      "text": "‘Have you come in peace?’",
+      "checked": true,
+      "within": "q25",
+      "who": "joram"
+    },
+    {
+      "id": "q27",
+      "from": [19, 123],
+      "to": [19, 154],
+      "text": "“What do you know about peace?”",
+      "checked": true,
+      "who": "jehu"
+    },
+    {
+      "id": "q28",
+      "from": [19, 169],
+      "to": [19, 189],
+      "text": "“Fall in behind me.”",
+      "checked": true,
+      "who": "jehu"
+    },
+    {
+      "id": "q29",
+      "from": [20, 29],
+      "to": [20, 157],
+      "text": "“He reached them, but he is not coming back. And the charioteer is driving like Jehu son of Nimshi—he is driving like a madman!”",
+      "checked": true,
+      "label": "the watchman"
+    },
+    {
+      "id": "q30",
+      "from": [21, 0],
+      "to": [21, 10],
+      "text": "“Harness!”",
+      "checked": true,
+      "who": "joram"
+    },
+    {
+      "id": "q31",
+      "from": [22, 31],
+      "to": [22, 62],
+      "text": "“Have you come in peace, Jehu?”",
+      "checked": true,
+      "who": "joram"
+    },
+    {
+      "id": "q32",
+      "from": [22, 63],
+      "to": [22, 88],
+      "text": "“How can there be peace,”",
+      "checked": true,
+      "who": "jehu"
+    },
+    {
+      "id": "q33",
+      "from": [22, 101],
+      "to": [22, 172],
+      "text": "“as long as the idolatry and witchcraft of your mother Jezebel abound?”",
+      "checked": true,
+      "who": "jehu"
+    },
+    {
+      "id": "q34",
+      "from": [23, 54],
+      "to": [23, 75],
+      "text": "“Treachery, Ahaziah!”",
+      "checked": true,
+      "who": "joram"
+    },
+    {
+      "id": "q35",
+      "from": [25, 37],
+      "to": [26, 254],
+      "text": "“Pick him up and throw him into the field of Naboth the Jezreelite. For remember that when you and I were riding together behind his father Ahab, the LORD lifted up this burden against him: ‘As surely as I saw the blood of Naboth and the blood of his sons yesterday, declares the LORD, so will I repay you on this plot of ground, declares the LORD.’ Now then, according to the word of the LORD, pick him up and throw him on the plot of ground.”",
+      "checked": true,
+      "who": "jehu"
+    },
+    {
+      "id": "q36",
+      "from": [26, 0],
+      "to": [26, 159],
+      "text": "‘As surely as I saw the blood of Naboth and the blood of his sons yesterday, declares the LORD, so will I repay you on this plot of ground, declares the LORD.’",
+      "checked": true,
+      "within": "q35",
+      "who": "lord",
+      "note": "Jehu recalls the word of the LORD against Ahab."
+    },
+    {
+      "id": "q37",
+      "from": [27, 109],
+      "to": [27, 125],
+      "text": "“Shoot him too!”",
+      "checked": true,
+      "who": "jehu"
+    },
+    {
+      "id": "q38",
+      "from": [31, 41],
+      "to": [31, 100],
+      "text": "“Have you come in peace, O Zimri, murderer of your master?”",
+      "checked": true,
+      "who": "jezebel"
+    },
+    {
+      "id": "q39",
+      "from": [32, 43],
+      "to": [32, 68],
+      "text": "“Who is on my side? Who?”",
+      "checked": true,
+      "who": "jehu"
+    },
+    {
+      "id": "q40",
+      "from": [33, 0],
+      "to": [33, 17],
+      "text": "“Throw her down!”",
+      "checked": true,
+      "who": "jehu"
+    },
+    {
+      "id": "q41",
+      "from": [34, 37],
+      "to": [34, 70],
+      "text": "“Take care of this cursed woman,”",
+      "checked": true,
+      "who": "jehu"
+    },
+    {
+      "id": "q42",
+      "from": [34, 80],
+      "to": [34, 131],
+      "text": "“and bury her, for she was the daughter of a king.”",
+      "checked": true,
+      "who": "jehu"
+    },
+    {
+      "id": "q43",
+      "from": [36, 46],
+      "to": [37, 127],
+      "text": "“This is the word of the LORD, which He spoke through His servant Elijah the Tishbite: ‘On the plot of ground at Jezreel the dogs will devour the flesh of Jezebel. And Jezebel’s body will lie like dung in the field on the plot of ground at Jezreel, so that no one can say: This is Jezebel.’”",
+      "checked": true,
+      "who": "jehu"
+    },
+    {
+      "id": "q44",
+      "from": [36, 133],
+      "to": [37, 126],
+      "text": "‘On the plot of ground at Jezreel the dogs will devour the flesh of Jezebel. And Jezebel’s body will lie like dung in the field on the plot of ground at Jezreel, so that no one can say: This is Jezebel.’",
+      "checked": true,
+      "within": "q43",
+      "who": "lord"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "id": "2-kings-chapter-1",
+  "book": "2-kings",
+  "chapter": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Who rebelled against Israel after Ahab died?",
+      "choices": ["Moab", "Edom", "Aram", "Philistia"],
+      "answer": 0,
+      "explanation": "After the death of Ahab, Moab rebelled against Israel.",
+      "ref": "2Kgs 1:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "How did the messengers describe the man who met them?",
+      "choices": [
+        "A tall man with a staff",
+        "A hairy man with a leather belt",
+        "A young man in white",
+        "An old man on a donkey"
+      ],
+      "answer": 1,
+      "explanation": "He was a hairy man,",
+      "ref": "2Kgs 1:8"
+    },
+    {
+      "id": "q3",
+      "prompt": "What did the third captain do when he reached Elijah?",
+      "choices": [
+        "Shot an arrow",
+        "Ran away",
+        "Fell on his knees and begged",
+        "Called down fire"
+      ],
+      "answer": 2,
+      "explanation": "fell on his knees before Elijah",
+      "ref": "2Kgs 1:13"
+    }
+  ],
+  "status": "draft"
+}

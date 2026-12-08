@@ -1,0 +1,39 @@
+{
+  "book": "2-kings",
+  "chapter": 14,
+  "quotes": [
+    {
+      "id": "q1",
+      "from": [6, 153],
+      "to": [6, 296],
+      "text": "“Fathers must not be put to death for their children, and children must not be put to death for their fathers; each is to die for his own sin.”",
+      "checked": true,
+      "who": "lord"
+    },
+    {
+      "id": "q2",
+      "from": [8, 93],
+      "to": [8, 126],
+      "text": "“Come, let us meet face to face,”",
+      "checked": true,
+      "who": "amaziah"
+    },
+    {
+      "id": "q3",
+      "from": [9, 61],
+      "to": [10, 168],
+      "text": "“A thistle in Lebanon sent a message to a cedar in Lebanon, saying, ‘Give your daughter to my son in marriage.’ Then a wild beast in Lebanon came along and trampled the thistle. You have indeed defeated Edom, and your heart has become proud. Glory in that and stay at home. Why should you stir up trouble so that you fall—you and Judah with you?”",
+      "checked": true,
+      "who": "joash-2kgs-13-9"
+    },
+    {
+      "id": "q4",
+      "from": [9, 129],
+      "to": [9, 172],
+      "text": "‘Give your daughter to my son in marriage.’",
+      "checked": true,
+      "within": "q3",
+      "label": "the thistle"
+    }
+  ]
+}

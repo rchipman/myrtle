@@ -1,0 +1,69 @@
+{
+  "cues": [
+    {
+      "at": "1-2",
+      "to": "word:seah"
+    },
+    {
+      "at": "3-8",
+      "to": "event:lepers-find-empty-camp"
+    },
+    {
+      "at": "9-15",
+      "to": "idea:a-day-of-good-news"
+    },
+    {
+      "at": "16-20",
+      "to": "name:samaria"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-2",
+      "title": "A price for tomorrow",
+      "place": "samaria",
+      "cast": ["elisha"],
+      "notes": [
+        {
+          "at": "2",
+          "text": "The officer scoffs that not even windows in heaven could bring such a change."
+        }
+      ]
+    },
+    {
+      "at": "3-8",
+      "title": "Four men at the gate",
+      "place": "samaria",
+      "notes": [
+        {
+          "at": "3",
+          "text": "People with skin disease had to live outside the town, as Leviticus 13:46 required."
+        }
+      ]
+    },
+    {
+      "at": "9-15",
+      "title": "Good news at night",
+      "place": "samaria",
+      "cast": ["joram"],
+      "notes": [
+        {
+          "at": "12",
+          "text": "The king fears a trap: an army hiding in the fields, waiting for the city to open its gates."
+        }
+      ]
+    },
+    {
+      "at": "16-20",
+      "title": "Crushed at the gate",
+      "place": "samaria",
+      "cast": ["elisha"],
+      "notes": [
+        {
+          "at": "17",
+          "text": "The officer who doubted is put in charge of the gate and dies in the rush, as Elisha had said."
+        }
+      ]
+    }
+  ]
+}

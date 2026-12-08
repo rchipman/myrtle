@@ -1,0 +1,31 @@
+{
+  "id": "tribute",
+  "kind": "word",
+  "placeholder": "artifact",
+  "term": "tribute",
+  "forms": [],
+  "summary": "Wealth a weaker king paid to a stronger one as a sign that he submitted. In 2 Kings, Israel and Judah pay it to Assyria, Egypt and Babylon.",
+  "body": [
+    "Tribute was not an ordinary tax. It was silver, gold, animals or goods that one ruler handed to another to show he was under him. Paying it bought peace. Stopping it was a way of saying you were free, and big empires treated that as rebellion.",
+    "Mesha of Moab paid Israel in lambs and wool (2 Kings 3:4). Menahem paid Assyria a thousand talents of silver (2 Kings 15:19). Hoshea stopped paying, and Samaria fell (2 Kings 17:4). Hezekiah paid three hundred talents of silver and thirty of gold (2 Kings 18:14). Today the word mostly means praise given to honor someone."
+  ],
+  "refs": ["2Kgs 3:4", "2Kgs 15:19", "2Kgs 17:3", "2Kgs 17:4", "2Kgs 18:14"],
+  "claims": [
+    {
+      "text": "Hoshea became Shalmaneser's vassal and paid him tribute, then stopped paying and sent envoys to Egypt.",
+      "certainty": "scripture",
+      "refs": ["2Kgs 17:3", "2Kgs 17:4"]
+    },
+    {
+      "text": "Hezekiah paid the king of Assyria three hundred talents of silver and thirty talents of gold.",
+      "certainty": "scripture",
+      "refs": ["2Kgs 18:14"]
+    },
+    {
+      "text": "Tribute differs from a tax: it was paid as a sign of submission or allegiance, not collected as a routine levy.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-tribute"]
+    }
+  ],
+  "status": "draft"
+}

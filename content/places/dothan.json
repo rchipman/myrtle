@@ -1,0 +1,39 @@
+{
+  "kind": "place",
+  "id": "dothan",
+  "name": "Dothan",
+  "say": {
+    "respell": "DOH-thun"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "דֹּתָן",
+    "translit": "Dotan"
+  },
+  "aliases": [],
+  "placeholder": "place-israel",
+  "summary": "A town north of Samaria. The Aramean army surrounded it to capture Elisha, and the prophet's servant saw the hills full of fire.",
+  "claims": [
+    {
+      "text": "The king of Aram sent horses, chariots and a great army to surround Dothan.",
+      "certainty": "scripture",
+      "refs": ["2Kgs 6:13-14"]
+    },
+    {
+      "text": "Dothan is identified with Tel Dothan, a large mound in the hills north of Samaria.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-dothan"]
+    }
+  ],
+  "tags": {
+    "passages": ["2Kgs 6:13-23", "Gen 37:17"],
+    "people": ["elisha"]
+  },
+  "location": {
+    "lat": 32.413528,
+    "lon": 35.239861,
+    "confidence": "likely",
+    "sources": ["openbible-geocoding"]
+  },
+  "status": "draft"
+}

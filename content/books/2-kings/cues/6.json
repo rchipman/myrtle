@@ -1,0 +1,76 @@
+{
+  "cues": [
+    {
+      "at": "1-7",
+      "to": "thing",
+      "title": "The floating axe head",
+      "text": "An iron axe head was costly, and this one was borrowed. Elisha throws a stick into the water, and the iron floats up."
+    },
+    {
+      "at": "8-14",
+      "to": "idea:open-his-eyes"
+    },
+    {
+      "at": "15-23",
+      "to": "event:chariots-of-fire-at-dothan"
+    },
+    {
+      "at": "24-33",
+      "to": "idea:a-day-of-good-news"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-7",
+      "title": "By the river",
+      "place": "jordan",
+      "cast": ["elisha"],
+      "notes": [
+        {
+          "at": "2",
+          "text": "Trees grew thick along the Jordan's banks, a good place to cut beams for a new house."
+        }
+      ]
+    },
+    {
+      "at": "8-14",
+      "title": "The king's secrets",
+      "place": "dothan",
+      "cast": ["elisha"],
+      "notes": [
+        {
+          "at": "12",
+          "text": "An officer says Elisha knows even the words the king speaks in his bedroom."
+        }
+      ]
+    },
+    {
+      "at": "15-23",
+      "title": "Blinded and fed",
+      "place": "dothan",
+      "cast": ["elisha"],
+      "notes": [
+        {
+          "at": "19",
+          "text": "Dothan to Samaria is about 10 miles, a long walk for an army that cannot see where it is going."
+        },
+        {
+          "at": "23",
+          "text": "Instead of killing the captives, the king gives them a feast, and the raids stop."
+        }
+      ]
+    },
+    {
+      "at": "24-33",
+      "title": "Famine in Samaria",
+      "place": "samaria",
+      "cast": ["ben-hadad-2kgs-6-24", "joram", "elisha"],
+      "notes": [
+        {
+          "at": "30",
+          "text": "The king wears sackcloth under his robes, a hidden sign of grief the crowd sees only when he tears his clothes."
+        }
+      ]
+    }
+  ]
+}

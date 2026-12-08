@@ -1,0 +1,62 @@
+{
+  "cues": [
+    {
+      "at": "1-9",
+      "to": "idea:manasseh"
+    },
+    {
+      "at": "10-15",
+      "to": "word:plumb-line"
+    },
+    {
+      "at": "16-18",
+      "to": "name:manasseh-2kgs-20-21"
+    },
+    {
+      "at": "19-26",
+      "to": "name:amon"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-9",
+      "title": "Manasseh undoes it all",
+      "place": "jerusalem",
+      "cast": ["manasseh-2kgs-20-21"],
+      "notes": [
+        {
+          "at": "6",
+          "text": "Manasseh's list includes sorcery, divination and mediums, the very things Deuteronomy 18:10-11 forbids."
+        }
+      ]
+    },
+    {
+      "at": "10-18",
+      "title": "Wiped like a bowl",
+      "place": "jerusalem",
+      "cast": ["manasseh-2kgs-20-21"],
+      "notes": [
+        {
+          "at": "13",
+          "text": "Wiping Jerusalem like a bowl and turning it upside down is a picture of clearing it out completely."
+        },
+        {
+          "at": "16",
+          "text": "Jewish tradition says Manasseh had Isaiah killed. Some readers hear an echo of it in Hebrews 11:37."
+        }
+      ]
+    },
+    {
+      "at": "19-26",
+      "title": "Amon",
+      "place": "jerusalem",
+      "cast": ["amon", "josiah"],
+      "notes": [
+        {
+          "at": "24",
+          "text": "The people of the land kill Amon's killers and make his young son Josiah king."
+        }
+      ]
+    }
+  ]
+}

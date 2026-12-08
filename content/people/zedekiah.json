@@ -1,0 +1,56 @@
+{
+  "kind": "person",
+  "id": "zedekiah",
+  "name": "Zedekiah",
+  "say": {
+    "respell": "zed-uh-KYE-uh"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "צִדְקִיָּהוּ",
+    "translit": "Tsidqiyyahu"
+  },
+  "aliases": ["Mattaniah"],
+  "placeholder": "man",
+  "summary": "The last king of Judah, set on the throne by Nebuchadnezzar. He rebelled, and after the siege he was captured, blinded and taken to Babylon.",
+  "claims": [
+    {
+      "text": "Nebuchadnezzar made Mattaniah king and changed his name to Zedekiah.",
+      "certainty": "scripture",
+      "refs": ["2Kgs 24:17"]
+    },
+    {
+      "text": "Zedekiah rebelled against the king of Babylon.",
+      "certainty": "scripture",
+      "refs": ["2Kgs 24:20"]
+    },
+    {
+      "text": "He was caught near Jericho, his sons were killed before him at Riblah, and his eyes were put out.",
+      "certainty": "scripture",
+      "refs": ["2Kgs 25:5-7"]
+    },
+    {
+      "text": "Jerusalem fell to Babylon in his eleventh year, about 587 or 586 BC.",
+      "certainty": "debated",
+      "sources": ["wikipedia-siege-of-jerusalem-587-bc"],
+      "positions": [
+        {
+          "label": "587 BC",
+          "text": "Some historians date the fall to the summer of 587 BC.",
+          "sources": ["wikipedia-siege-of-jerusalem-587-bc"]
+        },
+        {
+          "label": "586 BC",
+          "text": "Others date it to the summer of 586 BC.",
+          "sources": ["wikipedia-siege-of-jerusalem-587-bc"]
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "passages": ["2Kgs 24:17-25:7"],
+    "people": ["nebuchadnezzar", "jehoiachin"],
+    "places": ["jerusalem", "riblah", "babylon", "jericho"]
+  },
+  "status": "draft"
+}

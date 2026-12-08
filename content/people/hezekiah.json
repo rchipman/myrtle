@@ -1,0 +1,66 @@
+{
+  "kind": "person",
+  "id": "hezekiah",
+  "name": "Hezekiah",
+  "say": {
+    "respell": "hez-uh-KYE-uh"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "חִזְקִיָּהוּ",
+    "translit": "Ḥizqiyyahu"
+  },
+  "aliases": ["Jehezekiah"],
+  "placeholder": "man",
+  "summary": "King of Judah who trusted the LORD, broke up the bronze serpent and held out against Sennacherib of Assyria. Isaiah was his prophet.",
+  "claims": [
+    {
+      "text": "Hezekiah trusted in the LORD, the God of Israel.",
+      "certainty": "scripture",
+      "refs": ["2Kgs 18:5"]
+    },
+    {
+      "text": "He broke into pieces the bronze snake Moses had made, called Nehushtan.",
+      "certainty": "scripture",
+      "refs": ["2Kgs 18:4"]
+    },
+    {
+      "text": "He spread Sennacherib's letter before the LORD and prayed.",
+      "certainty": "scripture",
+      "refs": ["2Kgs 19:14-19"]
+    },
+    {
+      "text": "He made the pool and the tunnel that brought water into the city.",
+      "certainty": "scripture",
+      "refs": ["2Kgs 20:20"]
+    },
+    {
+      "text": "The LORD added fifteen years to his life.",
+      "certainty": "scripture",
+      "refs": ["2Kgs 20:6"]
+    },
+    {
+      "text": "Sennacherib's own annals say he shut Hezekiah up in Jerusalem like a bird in a cage, but do not claim to have taken the city.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-sennacheribs-annals", "wikipedia-hezekiah"]
+    },
+    {
+      "text": "Hezekiah ruled about 716 to 687 BC, though his dates are debated.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-hezekiah"]
+    }
+  ],
+  "tags": {
+    "passages": ["2Kgs 18-20"],
+    "people": [
+      "isaiah",
+      "sennacherib",
+      "rabshakeh",
+      "merodach-baladan",
+      "ahaz",
+      "king-manasseh"
+    ],
+    "places": ["jerusalem", "lachish", "gihon", "pool-of-siloam"]
+  },
+  "status": "draft"
+}

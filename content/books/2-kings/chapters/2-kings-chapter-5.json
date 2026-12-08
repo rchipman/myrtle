@@ -1,0 +1,42 @@
+{
+  "id": "2-kings-chapter-5",
+  "book": "2-kings",
+  "chapter": 5,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What was Naaman's position?",
+      "choices": [
+        "Commander of the army of Aram",
+        "Priest of Rimmon",
+        "King of Damascus",
+        "A merchant from Tyre"
+      ],
+      "answer": 0,
+      "explanation": "Now Naaman, the commander of the army of the king of Aram",
+      "ref": "2Kgs 5:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "Which rivers did Naaman think were better than the waters of Israel?",
+      "choices": [
+        "The Tigris and Euphrates",
+        "The Abanah and Pharpar",
+        "The Nile and Jordan",
+        "The Kishon and Jabbok"
+      ],
+      "answer": 1,
+      "explanation": "Are not the Abanah and Pharpar, the rivers of Damascus, better than all the waters of Israel?",
+      "ref": "2Kgs 5:12"
+    },
+    {
+      "id": "q3",
+      "prompt": "Who coaxed Naaman into washing in the Jordan?",
+      "choices": ["His wife", "The king of Israel", "His servants", "Gehazi"],
+      "answer": 2,
+      "explanation": "Naaman's servants, however, approached him",
+      "ref": "2Kgs 5:13"
+    }
+  ],
+  "status": "draft"
+}

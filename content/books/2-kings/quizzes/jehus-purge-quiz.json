@@ -1,0 +1,64 @@
+{
+  "id": "jehus-purge-quiz",
+  "idea": "jehus-purge",
+  "book": "2-kings",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What did the young prophet do after anointing Jehu?",
+      "choices": [
+        "Opened the door and ran",
+        "Stayed to crown him",
+        "Went to warn Joram",
+        "Returned to Elisha with Jehu"
+      ],
+      "answer": 0,
+      "explanation": "Then the young prophet opened the door and ran.",
+      "ref": "2Kgs 9:10",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "How did the watchman know Jehu was coming?",
+      "choices": [
+        "By his banner",
+        "He was driving like a madman",
+        "He was blowing a trumpet",
+        "He rode a white horse"
+      ],
+      "answer": 1,
+      "explanation": "he is driving like a madman!",
+      "ref": "2Kgs 9:20",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "What did Jehu invite Jehonadab to come and see?",
+      "choices": [
+        "His army",
+        "The temple of Baal",
+        "His zeal for the LORD",
+        "The palace in Samaria"
+      ],
+      "answer": 2,
+      "explanation": "Come with me and see my zeal for the LORD!",
+      "ref": "2Kgs 10:16",
+      "page": 3
+    },
+    {
+      "id": "q4",
+      "prompt": "Which sin of Jeroboam did Jehu not turn away from?",
+      "choices": [
+        "Baal worship",
+        "Taxing the people",
+        "Marrying foreign wives",
+        "The golden calves at Bethel and Dan"
+      ],
+      "answer": 3,
+      "explanation": "the worship of the golden calves at Bethel and Dan.",
+      "ref": "2Kgs 10:29",
+      "page": 4
+    }
+  ],
+  "status": "draft"
+}

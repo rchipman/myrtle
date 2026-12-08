@@ -1,0 +1,42 @@
+{
+  "id": "2-kings-chapter-15",
+  "book": "2-kings",
+  "chapter": 15,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "How long did Shallum reign in Samaria?",
+      "choices": ["One year", "Seven days", "One full month", "Ten years"],
+      "answer": 2,
+      "explanation": "he reigned in Samaria one full month.",
+      "ref": "2Kgs 15:13"
+    },
+    {
+      "id": "q2",
+      "prompt": "Why did Azariah live in a separate house?",
+      "choices": [
+        "He was in prison",
+        "He was too old to rule",
+        "He feared his son",
+        "The LORD afflicted him with leprosy"
+      ],
+      "answer": 3,
+      "explanation": "And the LORD afflicted the king with leprosy until the day he died",
+      "ref": "2Kgs 15:5"
+    },
+    {
+      "id": "q3",
+      "prompt": "Which gate of the house of the LORD did Jotham rebuild?",
+      "choices": [
+        "The Upper Gate",
+        "The Fish Gate",
+        "The Sheep Gate",
+        "The Water Gate"
+      ],
+      "answer": 0,
+      "explanation": "Jotham rebuilt the Upper Gate of the house of the LORD.",
+      "ref": "2Kgs 15:35"
+    }
+  ],
+  "status": "draft"
+}

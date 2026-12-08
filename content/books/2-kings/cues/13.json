@@ -1,0 +1,69 @@
+{
+  "cues": [
+    {
+      "at": "1-9",
+      "to": "name:jehoahaz"
+    },
+    {
+      "at": "10-13",
+      "to": "name:joash-2kgs-13-9"
+    },
+    {
+      "at": "14-19",
+      "to": "event:arrows-at-the-window"
+    },
+    {
+      "at": "20-25",
+      "to": "idea:elishas-last-arrows"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-9",
+      "title": "Jehoahaz under Aram",
+      "place": "samaria",
+      "cast": ["jehoahaz", "hazael"],
+      "notes": [
+        {
+          "at": "5",
+          "text": "The deliverer is not named. Some readers think of Assyria pressing Aram from the north, others of the next kings of Israel."
+        }
+      ]
+    },
+    {
+      "at": "10-13",
+      "title": "Jehoash of Israel",
+      "place": "samaria",
+      "cast": ["joash-2kgs-13-9"],
+      "notes": [
+        {
+          "at": "13",
+          "text": "This king is called both Jehoash and Joash, the same name as the king of Judah in his day."
+        }
+      ]
+    },
+    {
+      "at": "14-19",
+      "title": "The east window",
+      "place": "samaria",
+      "cast": ["elisha", "joash-2kgs-13-9"],
+      "notes": [
+        {
+          "at": "14",
+          "text": "The king weeps with the cry Elisha gave when Elijah was taken: My father, the chariots and horsemen of Israel!"
+        }
+      ]
+    },
+    {
+      "at": "20-25",
+      "title": "Elisha's grave",
+      "cast": ["joash-2kgs-13-9", "ben-hadad-2kgs-13-3"],
+      "notes": [
+        {
+          "at": "25",
+          "text": "Jehoash beats Aram three times, as many times as he struck the ground."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "id": "sennacherib-at-the-gates-quiz",
+  "idea": "sennacherib-at-the-gates",
+  "book": "2-kings",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What did Hezekiah destroy because people burned incense to it?",
+      "choices": [
+        "A golden calf",
+        "An altar from Damascus",
+        "A statue of Baal",
+        "The bronze snake Nehushtan"
+      ],
+      "answer": 3,
+      "explanation": "He also demolished the bronze snake called Nehushtan that Moses had made",
+      "ref": "2Kgs 18:4",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What did the Rabshakeh call Egypt?",
+      "choices": [
+        "A splintered reed of a staff",
+        "A sleeping lion",
+        "A broken wall",
+        "A dry river"
+      ],
+      "answer": 0,
+      "explanation": "that splintered reed of a staff",
+      "ref": "2Kgs 18:21",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "What did Hezekiah do with Sennacherib's letter?",
+      "choices": [
+        "Burned it",
+        "Spread it out before the LORD",
+        "Sent it to Egypt",
+        "Read it to the army"
+      ],
+      "answer": 1,
+      "explanation": "went up to the house of the LORD and spread it out before the LORD.",
+      "ref": "2Kgs 19:14",
+      "page": 3
+    },
+    {
+      "id": "q4",
+      "prompt": "Where did Sennacherib go after his army was struck?",
+      "choices": ["Babylon", "Lachish", "Nineveh", "Egypt"],
+      "answer": 2,
+      "explanation": "So Sennacherib king of Assyria broke camp and withdrew. He returned to Nineveh and stayed there.",
+      "ref": "2Kgs 19:36",
+      "page": 4
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,94 @@
+{
+  "cues": [
+    {
+      "at": "1-7",
+      "to": "name:uzziah"
+    },
+    {
+      "at": "8-12",
+      "to": "name:zechariah-2kgs-14-29"
+    },
+    {
+      "at": "13-18",
+      "to": "name:menahem"
+    },
+    {
+      "at": "19-22",
+      "to": "name:tiglath-pileser"
+    },
+    {
+      "at": "23-31",
+      "to": "name:pekah"
+    },
+    {
+      "at": "32-38",
+      "to": "idea:assyria-comes-west"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-7",
+      "title": "Azariah of Judah",
+      "place": "jerusalem",
+      "cast": ["uzziah", "jotham"],
+      "notes": [
+        {
+          "at": "1",
+          "text": "Azariah is called Uzziah in verse 13 and in Isaiah 6:1, which dates Isaiah's vision to the year he died."
+        }
+      ]
+    },
+    {
+      "at": "8-12",
+      "title": "Zechariah",
+      "place": "samaria",
+      "cast": ["zechariah-2kgs-14-29"],
+      "notes": [
+        {
+          "at": "12",
+          "text": "Zechariah is the fourth of Jehu's line to reign, as 10:30 had said."
+        }
+      ]
+    },
+    {
+      "at": "13-22",
+      "title": "Shallum and Menahem",
+      "place": "samaria",
+      "cast": ["shallum-2kgs-15-10", "menahem", "tiglath-pileser"],
+      "notes": [
+        {
+          "at": "19",
+          "text": "Pul is Tiglath-pileser III. Babylonian king lists call him Pulu."
+        },
+        {
+          "at": "20",
+          "text": "At fifty shekels a man, a thousand talents means taxing about 60,000 wealthy men."
+        }
+      ]
+    },
+    {
+      "at": "23-31",
+      "title": "Pekahiah and Pekah",
+      "place": "samaria",
+      "cast": ["pekahiah", "pekah", "hoshea"],
+      "notes": [
+        {
+          "at": "29",
+          "text": "The towns taken are in Galilee and Gilead. Their people are among the first Israelites carried off to Assyria."
+        }
+      ]
+    },
+    {
+      "at": "32-38",
+      "title": "Jotham of Judah",
+      "place": "jerusalem",
+      "cast": ["jotham", "rezin", "pekah"],
+      "notes": [
+        {
+          "at": "37",
+          "text": "The war Rezin and Pekah start here is the setting of Isaiah 7 and the sign of Immanuel."
+        }
+      ]
+    }
+  ]
+}

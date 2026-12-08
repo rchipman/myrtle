@@ -1,0 +1,59 @@
+{
+  "id": "elisha-and-the-bears-quiz",
+  "idea": "elisha-and-the-bears",
+  "book": "2-kings",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What did Elisha throw into the bad spring at Jericho?",
+      "choices": ["Salt", "Flour", "A stick", "Oil"],
+      "answer": 0,
+      "explanation": "cast the salt into it",
+      "ref": "2Kgs 2:21",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What did the boys from Bethel shout at Elisha?",
+      "choices": [
+        "Where is Elijah?",
+        "Go up, you baldhead!",
+        "Leave our city!",
+        "Show us a sign!"
+      ],
+      "answer": 1,
+      "explanation": "Go up, you baldhead! Go up, you baldhead!",
+      "ref": "2Kgs 2:23",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "What did Elisha tell the kings to do when their armies had no water?",
+      "choices": [
+        "Go back to Samaria",
+        "Pray at the altar",
+        "Dig the valley full of ditches",
+        "Strike a rock"
+      ],
+      "answer": 2,
+      "explanation": "Dig this valley full of ditches.",
+      "ref": "2Kgs 3:16",
+      "page": 3
+    },
+    {
+      "id": "q4",
+      "prompt": "Why did the Moabites attack the Israelite camp?",
+      "choices": [
+        "They heard a great army",
+        "Their king ordered a night raid",
+        "The camp was asleep",
+        "They saw the water look red as blood"
+      ],
+      "answer": 3,
+      "explanation": "the sun was shining on the water, and it looked as red as blood to the Moabites across the way.",
+      "ref": "2Kgs 3:22",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

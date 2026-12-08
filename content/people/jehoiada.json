@@ -1,0 +1,44 @@
+{
+  "kind": "person",
+  "id": "jehoiada",
+  "name": "Jehoiada",
+  "say": {
+    "respell": "jih-HOY-uh-duh"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "יְהוֹיָדָע",
+    "translit": "Yehoyadaʿ"
+  },
+  "aliases": [],
+  "placeholder": "man",
+  "summary": "The priest who hid young Joash, led the coup against Athaliah and made a covenant between the LORD, the king and the people.",
+  "claims": [
+    {
+      "text": "Jehoiada brought out the king's son, crowned him and anointed him.",
+      "certainty": "scripture",
+      "refs": ["2Kgs 11:12"]
+    },
+    {
+      "text": "He made a covenant that they would be the LORD's people.",
+      "certainty": "scripture",
+      "refs": ["2Kgs 11:17"]
+    },
+    {
+      "text": "He set up a chest to collect money for repairing the temple.",
+      "certainty": "scripture",
+      "refs": ["2Kgs 12:9"]
+    },
+    {
+      "text": "Chronicles adds that Jehoiada lived 130 years.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-jehoiada"]
+    }
+  ],
+  "tags": {
+    "passages": ["2Kgs 11:4-12:16"],
+    "people": ["joash", "athaliah", "jehosheba"],
+    "places": ["jerusalem-temple"]
+  },
+  "status": "draft"
+}

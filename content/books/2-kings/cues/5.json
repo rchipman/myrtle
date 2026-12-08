@@ -1,0 +1,78 @@
+{
+  "cues": [
+    {
+      "at": "1-7",
+      "to": "idea:naaman-is-healed"
+    },
+    {
+      "at": "8-14",
+      "to": "event:naaman-in-the-jordan"
+    },
+    {
+      "at": "15-19",
+      "to": "name:rimmon-2kgs-5-18"
+    },
+    {
+      "at": "20-27",
+      "to": "name:gehazi"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-7",
+      "title": "A girl from Israel",
+      "place": "damascus",
+      "cast": ["naaman"],
+      "notes": [
+        {
+          "at": "2",
+          "text": "The girl who points the way is a captive taken in a raid. She has no name, yet the story turns on her word."
+        },
+        {
+          "at": "7",
+          "text": "The king of Israel reads the letter as a trick to start a quarrel."
+        }
+      ]
+    },
+    {
+      "at": "8-14",
+      "title": "Seven times in the Jordan",
+      "place": "jordan",
+      "cast": ["elisha", "naaman"],
+      "notes": [
+        {
+          "at": "11",
+          "text": "Naaman expected a show: the prophet coming out, calling on his God and waving a hand over the spot."
+        }
+      ]
+    },
+    {
+      "at": "15-19",
+      "title": "Two mule loads of soil",
+      "place": "samaria",
+      "cast": ["naaman", "elisha"],
+      "notes": [
+        {
+          "at": "17",
+          "text": "Naaman takes Israel's soil home so he can worship Israel's God on it in a foreign land."
+        },
+        {
+          "at": "18",
+          "text": "Rimmon was the storm god of Damascus, also known as Hadad."
+        }
+      ]
+    },
+    {
+      "at": "20-27",
+      "title": "Gehazi runs after him",
+      "place": "samaria",
+      "cast": ["gehazi", "naaman", "elisha"],
+      "notes": [
+        {
+          "at": "22",
+          "text": "A talent of silver was a huge sum, many years of a worker's pay."
+        }
+      ]
+    }
+  ]
+}

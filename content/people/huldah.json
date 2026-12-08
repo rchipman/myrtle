@@ -1,0 +1,44 @@
+{
+  "kind": "person",
+  "id": "huldah",
+  "name": "Huldah",
+  "say": {
+    "respell": "HUL-duh"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "חֻלְדָּה",
+    "translit": "Ḥuldah"
+  },
+  "aliases": [],
+  "placeholder": "woman",
+  "summary": "A prophetess in Jerusalem in Josiah's day. When the book of the law was found, the king's men went to her to ask the LORD.",
+  "claims": [
+    {
+      "text": "Hilkiah, Shaphan and others went to Huldah the prophetess, who lived in the Second District of Jerusalem.",
+      "certainty": "scripture",
+      "refs": ["2Kgs 22:14"]
+    },
+    {
+      "text": "She said disaster would come, but Josiah would be gathered to his grave in peace.",
+      "certainty": "scripture",
+      "refs": ["2Kgs 22:16-20"]
+    },
+    {
+      "text": "In the Talmud, one teacher says Josiah sent to Huldah rather than Jeremiah because women are more compassionate.",
+      "certainty": "tradition",
+      "sources": ["talmud-megillah-14b"]
+    },
+    {
+      "text": "The Huldah Gates in the south wall of the Temple Mount are named after her.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-huldah"]
+    }
+  ],
+  "tags": {
+    "passages": ["2Kgs 22:14-20"],
+    "people": ["josiah", "hilkiah", "shaphan"],
+    "places": ["jerusalem"]
+  },
+  "status": "draft"
+}

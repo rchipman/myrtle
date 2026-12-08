@@ -1,0 +1,44 @@
+{
+  "id": "seah",
+  "kind": "volume",
+  "placeholder": "artifact-measure",
+  "term": "seah",
+  "forms": ["seahs"],
+  "summary": "A dry measure for flour and grain, a third of an ephah: about 7.3 litres (8 US dry quarts). Stricter rabbinic tables give about 14.3 litres.",
+  "body": [
+    "A seah was a common measure for flour and barley, one third of an ephah. If an ephah or bath held about 22 litres, as jars marked bath suggest, a seah held about 7.3 litres, close to a large mixing bowl of flour.",
+    "In the siege of Samaria, Elisha promised that by the next day a seah of fine flour would sell for a shekel at the city gate (2 Kings 7:1). After the Arameans ran, that is just what it sold for (2 Kings 7:16). Abraham's three seahs of flour for his guests (Genesis 18:6) were about 22 litres."
+  ],
+  "modern": {
+    "quantity": "volume",
+    "min": 7.3,
+    "max": 14.3,
+    "assumed": 7.3
+  },
+  "refs": ["2Kgs 7:1", "2Kgs 7:16", "Gen 18:6"],
+  "claims": [
+    {
+      "text": "A seah of fine flour sold for a shekel at the gate of Samaria, as Elisha had said.",
+      "certainty": "scripture",
+      "refs": ["2Kgs 7:16"]
+    },
+    {
+      "text": "Estimates of the seah's size differ.",
+      "certainty": "debated",
+      "sources": ["wikipedia-seah-unit"],
+      "positions": [
+        {
+          "label": "About 7.3 litres",
+          "text": "Taking a bath of about 22 litres from marked jars found at Tell Beit Mirsim, as Herbert G. May did, a seah of one third is about 7.3 litres.",
+          "sources": ["wikipedia-seah-unit"]
+        },
+        {
+          "label": "About 14.3 litres",
+          "text": "Some Orthodox rulings, following the Chazon Ish and the Vilna Gaon, hold that eggs were larger in the past and set the seah at about 14.3 litres.",
+          "sources": ["wikipedia-seah-unit"]
+        }
+      ]
+    }
+  ],
+  "status": "draft"
+}

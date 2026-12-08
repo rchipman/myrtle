@@ -1,0 +1,44 @@
+{
+  "kind": "person",
+  "id": "ahaziah-of-israel",
+  "name": "Ahaziah",
+  "say": {
+    "respell": "ay-huh-ZYE-uh"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "אֲחַזְיָהוּ",
+    "translit": "ʾAḥazyahu"
+  },
+  "aliases": [],
+  "placeholder": "man",
+  "summary": "Son of Ahab and king of Israel. Injured in a fall, he sent to ask Baal-zebub of Ekron if he would recover, and Elijah said he would die.",
+  "claims": [
+    {
+      "text": "Ahaziah fell through the lattice of his upper room in Samaria and was injured.",
+      "certainty": "scripture",
+      "refs": ["2Kgs 1:2"]
+    },
+    {
+      "text": "Elijah told him he would not get up from his bed.",
+      "certainty": "scripture",
+      "refs": ["2Kgs 1:16"]
+    },
+    {
+      "text": "He died, and since he had no son, Jehoram succeeded him.",
+      "certainty": "scripture",
+      "refs": ["2Kgs 1:17"]
+    },
+    {
+      "text": "He reigned briefly, about 853 to 852 BC, on Edwin Thiele's dating.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-ahaziah-of-israel"]
+    }
+  ],
+  "tags": {
+    "passages": ["1Kgs 22:51-53", "2Kgs 1"],
+    "people": ["ahab", "elijah", "joram"],
+    "places": ["samaria", "ekron"]
+  },
+  "status": "draft"
+}

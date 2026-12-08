@@ -1,0 +1,54 @@
+{
+  "id": "the-book-of-the-law-quiz",
+  "idea": "the-book-of-the-law",
+  "book": "2-kings",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What did Hilkiah find in the house of the LORD?",
+      "choices": [
+        "The ark of the covenant",
+        "Solomon's crown",
+        "The Book of the Law",
+        "A golden lampstand"
+      ],
+      "answer": 2,
+      "explanation": "I have found the Book of the Law in the house of the LORD!",
+      "ref": "2Kgs 22:8",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What did Josiah do when he heard the words of the book?",
+      "choices": [
+        "He laughed",
+        "He burned it",
+        "He hid it",
+        "He tore his clothes"
+      ],
+      "answer": 3,
+      "explanation": "he tore his clothes",
+      "ref": "2Kgs 22:11",
+      "page": 1
+    },
+    {
+      "id": "q3",
+      "prompt": "Which prophet did Josiah's officials consult?",
+      "choices": ["Huldah", "Isaiah", "Jeremiah", "Elisha"],
+      "answer": 0,
+      "explanation": "went and spoke to Huldah the prophetess",
+      "ref": "2Kgs 22:14",
+      "page": 2
+    },
+    {
+      "id": "q4",
+      "prompt": "Who killed Josiah at Megiddo?",
+      "choices": ["Nebuchadnezzar", "Pharaoh Neco", "Sennacherib", "Hazael"],
+      "answer": 1,
+      "explanation": "Neco faced him and killed him at Megiddo.",
+      "ref": "2Kgs 23:29",
+      "page": 4
+    }
+  ],
+  "status": "draft"
+}

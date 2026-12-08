@@ -1,0 +1,37 @@
+{
+  "id": "2-kings-chapter-11",
+  "book": "2-kings",
+  "chapter": 11,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Who hid the baby Joash from Athaliah?",
+      "choices": ["Jehoiada", "Huldah", "Jehosheba", "His mother"],
+      "answer": 2,
+      "explanation": "But Jehosheba daughter of King Joram, the sister of Ahaziah, took Joash son of Ahaziah",
+      "ref": "2Kgs 11:2"
+    },
+    {
+      "id": "q2",
+      "prompt": "What did Jehoiada put on Joash besides the crown?",
+      "choices": ["A sword", "A purple robe", "A ring", "The Testimony"],
+      "answer": 3,
+      "explanation": "put the crown on him, presented him with the Testimony",
+      "ref": "2Kgs 11:12"
+    },
+    {
+      "id": "q3",
+      "prompt": "Who was killed in front of the altars of Baal?",
+      "choices": [
+        "Mattan the priest of Baal",
+        "Jezebel",
+        "Ahaziah",
+        "Jehonadab"
+      ],
+      "answer": 0,
+      "explanation": "they killed Mattan the priest of Baal in front of the altars.",
+      "ref": "2Kgs 11:18"
+    }
+  ],
+  "status": "draft"
+}

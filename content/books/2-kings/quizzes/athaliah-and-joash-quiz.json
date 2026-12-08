@@ -1,0 +1,59 @@
+{
+  "id": "athaliah-and-joash-quiz",
+  "idea": "athaliah-and-joash",
+  "book": "2-kings",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Where was Joash hidden for six years?",
+      "choices": [
+        "In the house of the LORD",
+        "In Bethel",
+        "In the palace in Samaria",
+        "In a cave by the Jordan"
+      ],
+      "answer": 0,
+      "explanation": "Joash remained hidden with his nurse in the house of the LORD for six years",
+      "ref": "2Kgs 11:3",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What did the people shout when Joash was crowned?",
+      "choices": [
+        "Hosanna!",
+        "Long live the king!",
+        "The LORD is God!",
+        "Peace to Jerusalem!"
+      ],
+      "answer": 1,
+      "explanation": "Long live the king!",
+      "ref": "2Kgs 11:12",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "What did Athaliah cry when she saw the new king?",
+      "choices": [
+        "Help! Help!",
+        "Seize him!",
+        "Treason! Treason!",
+        "The LORD has struck me!"
+      ],
+      "answer": 2,
+      "explanation": "Treason! Treason!",
+      "ref": "2Kgs 11:14",
+      "page": 2
+    },
+    {
+      "id": "q4",
+      "prompt": "How old was Joash when he became king?",
+      "choices": ["Three", "Twelve", "Sixteen", "Seven"],
+      "answer": 3,
+      "explanation": "Joash was seven years old when he became king.",
+      "ref": "2Kgs 11:21",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

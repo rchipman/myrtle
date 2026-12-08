@@ -1,0 +1,39 @@
+{
+  "kind": "person",
+  "id": "rabshakeh",
+  "name": "Rabshakeh",
+  "say": {
+    "respell": "RAB-shuh-keh"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "רַבְשָׁקֵה",
+    "translit": "Rav-shaqeh"
+  },
+  "aliases": ["the Rabshakeh"],
+  "placeholder": "babylonian",
+  "summary": "A high Assyrian official sent by Sennacherib. He stood by Jerusalem's wall and mocked Hezekiah's trust in the LORD, speaking in Hebrew.",
+  "claims": [
+    {
+      "text": "The Rabshakeh asked what Hezekiah was trusting in.",
+      "certainty": "scripture",
+      "refs": ["2Kgs 18:19"]
+    },
+    {
+      "text": "Hezekiah's officials begged him to speak Aramaic, not Hebrew, so the people on the wall would not understand.",
+      "certainty": "scripture",
+      "refs": ["2Kgs 18:26"]
+    },
+    {
+      "text": "Rabshakeh is a title, not a personal name. It is usually taken to mean chief cupbearer or a similar high officer.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-rabshakeh"]
+    }
+  ],
+  "tags": {
+    "passages": ["2Kgs 18:17-19:8"],
+    "people": ["sennacherib", "hezekiah"],
+    "places": ["jerusalem", "lachish", "libnah"]
+  },
+  "status": "draft"
+}

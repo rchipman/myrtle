@@ -1,0 +1,39 @@
+{
+  "kind": "person",
+  "id": "jeroboam-ii",
+  "name": "Jeroboam II",
+  "say": {
+    "respell": "jair-uh-BOH-um the SEK-und"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "יָֽרָבְעָם",
+    "translit": "Yarovʿam"
+  },
+  "aliases": ["Jeroboam"],
+  "placeholder": "man",
+  "summary": "King of Israel, son of Jehoash. He restored Israel's borders as the prophet Jonah had foretold.",
+  "claims": [
+    {
+      "text": "Jeroboam reigned forty-one years in Samaria.",
+      "certainty": "scripture",
+      "refs": ["2Kgs 14:23"]
+    },
+    {
+      "text": "He restored Israel's border from Lebo-hamath to the Sea of the Arabah, as spoken through Jonah son of Amittai.",
+      "certainty": "scripture",
+      "refs": ["2Kgs 14:25"]
+    },
+    {
+      "text": "A seal found at Megiddo reads Shema, servant of Jeroboam, usually linked with this king.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-jeroboam-ii"]
+    }
+  ],
+  "tags": {
+    "passages": ["2Kgs 14:23-29"],
+    "people": ["jonah"],
+    "places": ["samaria", "hamath", "damascus"]
+  },
+  "status": "draft"
+}

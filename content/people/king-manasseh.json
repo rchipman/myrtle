@@ -1,0 +1,49 @@
+{
+  "kind": "person",
+  "id": "king-manasseh",
+  "name": "Manasseh",
+  "say": {
+    "respell": "muh-NASS-uh"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "מְנַשֶּׁה",
+    "translit": "Menashsheh"
+  },
+  "aliases": [],
+  "placeholder": "man",
+  "summary": "Hezekiah's son, who reigned fifty-five years in Jerusalem, the longest of any king of Judah. Kings blames him above all for the fall of Judah.",
+  "claims": [
+    {
+      "text": "Manasseh was twelve when he became king, and reigned fifty-five years.",
+      "certainty": "scripture",
+      "refs": ["2Kgs 21:1"]
+    },
+    {
+      "text": "He rebuilt the high places, set up altars to Baal and put a carved Asherah pole in the temple.",
+      "certainty": "scripture",
+      "refs": ["2Kgs 21:3-7"]
+    },
+    {
+      "text": "He shed so much innocent blood that he filled Jerusalem from end to end.",
+      "certainty": "scripture",
+      "refs": ["2Kgs 21:16"]
+    },
+    {
+      "text": "Assyrian records list Manasseh of Judah among the kings who paid tribute to Esarhaddon and Ashurbanipal.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-manasseh-of-judah"]
+    },
+    {
+      "text": "Chronicles adds that he was taken in chains to Babylon, humbled himself and was restored to his throne.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-manasseh-of-judah"]
+    }
+  ],
+  "tags": {
+    "passages": ["2Kgs 21:1-18", "2Kgs 23:26", "2Kgs 24:3"],
+    "people": ["hezekiah", "josiah"],
+    "places": ["jerusalem"]
+  },
+  "status": "draft"
+}

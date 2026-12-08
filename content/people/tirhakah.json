@@ -1,0 +1,34 @@
+{
+  "kind": "person",
+  "id": "tirhakah",
+  "name": "Tirhakah",
+  "say": {
+    "respell": "tur-HAY-kuh"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "תִּרְהָקָה",
+    "translit": "Tirhaqah"
+  },
+  "aliases": ["Taharqa"],
+  "placeholder": "egyptian",
+  "summary": "A king of Cush who marched out against Sennacherib while the Assyrians were besieging Judah's cities.",
+  "claims": [
+    {
+      "text": "Sennacherib heard that Tirhakah king of Cush had set out to fight him.",
+      "certainty": "scripture",
+      "refs": ["2Kgs 19:9"]
+    },
+    {
+      "text": "Taharqa was a Kushite pharaoh of Egypt. The Kushites came to help Judah during Sennacherib's campaign, about 701 BC.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-taharqa"]
+    }
+  ],
+  "tags": {
+    "passages": ["2Kgs 19:9"],
+    "people": ["sennacherib", "hezekiah"],
+    "places": ["egypt"]
+  },
+  "status": "draft"
+}
