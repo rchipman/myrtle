@@ -996,34 +996,12 @@ html[data-ai-art="off"] .spine[data-sketch^="pale"] {
   outline-offset: 2px;
 }
 
-/* The opened book is a fixed spread between the top bar and the bottom one
-   (Rob, 2026-12-06), never a scrolling page: on a wide screen each page
-   scrolls on its own when it holds more than fits; on a phone, where the
-   pages stack, the spread scrolls as one. */
-.book-spread {
-  display: grid;
-  flex: 1 1 0;
-  min-height: 0;
-  overflow-y: auto;
-  overscroll-behavior: contain;
-  border: 1px solid var(--rule);
-  border-radius: var(--radius-md);
-  background: var(--surface-raised);
-  box-shadow: var(--shadow-raised);
-  perspective: 1800px;
-}
+/* A page of the chapter grid's book-like card: scrolls on its own on a wide
+   screen when it holds more than fits. */
 .book-page {
   padding: var(--space-6) var(--space-5);
 }
-.book-page-right {
-  border-top: 1px solid var(--rule);
-}
 @media (min-width: 48rem) {
-  .book-spread {
-    grid-template-columns: 1fr 1fr;
-    grid-template-rows: minmax(0, 1fr) auto;
-    overflow: hidden;
-  }
   .book-page {
     padding: var(--space-6);
     min-height: 0;
@@ -1032,115 +1010,6 @@ html[data-ai-art="off"] .spine[data-sketch^="pale"] {
     scrollbar-width: thin;
     scrollbar-color: var(--rule-strong) transparent;
   }
-  /* The book as an object (Rob, 2026-12-06): under the open pages, the
-     block of leaves shows at the foot as fine lines, the cover board just
-     past them, then a shadow in three depths, tight where it touches the
-     desk and wide and soft further out. */
-  .book-stack,
-  .book-spread,
-  .book-cover {
-    --book-edge: var(--surface-raised);
-    --book-line: color-mix(in srgb, var(--ink) 14%, var(--surface-raised));
-    --book-board: color-mix(in srgb, var(--ink) 72%, #5a3a22);
-    --book-shade: 40 26 12;
-    box-shadow:
-      -1px 1px 0 var(--book-edge),
-      1px 1px 0 var(--book-edge),
-      -2px 2px 0 var(--book-line),
-      2px 2px 0 var(--book-line),
-      -3px 3px 0 var(--book-edge),
-      3px 3px 0 var(--book-edge),
-      -4px 4px 0 var(--book-line),
-      4px 4px 0 var(--book-line),
-      0 5px 0 2px var(--book-board),
-      0 10px 4px 2px rgb(var(--book-shade) / 0.25),
-      0 22px 28px -6px rgb(var(--book-shade) / 0.3),
-      0 48px 80px -20px rgb(var(--book-shade) / 0.4);
-  }
-  /* The frame only carries the colours down; the book casts the shadow. */
-  .book-stack {
-    box-shadow: none;
-  }
-  /* Closed, it is all board: the cover's own edge, and the spine's crease. */
-  .book-stack .book-cover {
-    box-shadow:
-      inset 0.5rem 0 0.75rem -0.5rem rgb(0 0 0 / 0.35),
-      inset 0 0 0 1px rgb(255 255 255 / 0.08),
-      0 2px 0 1px var(--book-board),
-      0 8px 0 2px var(--book-board),
-      0 12px 6px 0 rgb(var(--book-shade) / 0.22),
-      0 22px 28px -8px rgb(var(--book-shade) / 0.26),
-      0 44px 70px -24px rgb(var(--book-shade) / 0.34);
-  }
-  [data-theme="ink"] .book-stack,
-  [data-theme="ink"] .book-spread,
-  [data-theme="ink"] .book-cover {
-    --book-board: color-mix(in srgb, var(--page) 60%, #000);
-    --book-shade: 0 0 0;
-  }
-  /* The gutter: each page darkens a little toward the fold. Ink is the dark
-     on parchment, but light in ink mode, where the deeper page colour is the
-     shadow instead. */
-  .book-spread {
-    --fold: color-mix(in srgb, var(--ink) 7%, transparent);
-  }
-  [data-theme="ink"] .book-spread {
-    --fold: color-mix(in srgb, var(--page) 85%, transparent);
-  }
-  .book-page-left {
-    transform-origin: right center;
-    background:
-      linear-gradient(
-        to left,
-        rgb(var(--book-shade) / 0.2),
-        rgb(var(--book-shade) / 0.07) 1.25rem,
-        transparent 6rem
-      ),
-      linear-gradient(
-        to right,
-        rgb(var(--book-shade) / 0.07),
-        transparent 1.5rem
-      ),
-      linear-gradient(to left, var(--fold), transparent 3rem);
-  }
-  .book-page-right {
-    border-top: 0;
-    border-left: 1px solid rgb(var(--book-shade) / 0.28);
-    background:
-      linear-gradient(
-        to right,
-        rgb(var(--book-shade) / 0.2),
-        rgb(var(--book-shade) / 0.07) 1.25rem,
-        transparent 6rem
-      ),
-      linear-gradient(
-        to left,
-        rgb(var(--book-shade) / 0.07),
-        transparent 1.5rem
-      ),
-      linear-gradient(to right, var(--fold), transparent 3rem);
-  }
-  .book-spread {
-    border-color: transparent;
-  }
-  /* Where the spine meets the desk, the shadow pools deepest. */
-  .book-stack::before {
-    content: "";
-    position: absolute;
-    left: 15%;
-    right: 15%;
-    bottom: -1.25rem;
-    height: 2.5rem;
-    z-index: -1;
-    border-radius: 50%;
-    background: radial-gradient(
-      closest-side,
-      rgb(var(--book-shade) / 0.35),
-      transparent
-    );
-    filter: blur(6px);
-    pointer-events: none;
-  }
 }
 @keyframes book-page-in {
   from {
@@ -1148,213 +1017,8 @@ html[data-ai-art="off"] .spine[data-sketch^="pale"] {
   }
 }
 @media (prefers-reduced-motion: no-preference) {
-  .book-spread,
   .book-cover {
     animation: book-page-in 320ms ease-out both;
-  }
-}
-
-/* Turning a page (Rob, 2026-12-06: the content turns with the page). The
-   old spread stays on screen twice (BookPages): under the new one, showing
-   the page that stays put, and over it, showing the leaf that turns. The
-   leaf lifts at the fold carrying its own text and stands upright; the new
-   page carries on from there and lands, its text already on it. Forward the
-   right page turns over to the left; back the reverse. Opening and closing,
-   the cover swings on its spine. Phones (pages stacked) and reduced motion
-   just fade. */
-.book-leaving {
-  display: none;
-}
-.book-turn-forward .book-spread,
-.book-turn-back .book-spread {
-  animation: book-page-in 240ms ease-out both;
-}
-@media (prefers-reduced-motion: no-preference) and (min-width: 48rem) {
-  .book-leaving {
-    position: absolute;
-    inset: 0;
-    display: flex;
-    flex-direction: column;
-    pointer-events: none;
-    perspective: 2000px;
-  }
-  .book-leaving-under {
-    z-index: 0;
-  }
-  .book-leaving-over {
-    z-index: 2;
-  }
-  .book-leaving .book-spread,
-  .book-leaving .book-cover,
-  .book-turn-forward .book-spread,
-  .book-turn-back .book-spread,
-  .book-turn-back .book-cover {
-    animation: none;
-  }
-  /* Pages are paper, so a page in the air hides what is under it. */
-  .book-page-left,
-  .book-page-right {
-    background-color: var(--surface-raised);
-  }
-  .book-page-left,
-  .book-page-right {
-    backface-visibility: hidden;
-  }
-  /* Under: only the page that stays. */
-  .book-leaving-under.book-leaving-forward .book-page-right,
-  .book-leaving-under.book-leaving-back .book-page-left {
-    visibility: hidden;
-  }
-  /* The new spread lets the page that stays show until its own page lands. */
-  .book-stack:has(> .book-leaving-under) .book-turn-forward .book-spread,
-  .book-stack:has(> .book-leaving-under) .book-turn-back .book-spread {
-    background: transparent;
-    box-shadow: none;
-  }
-  .book-stack:has(> .book-leaving-under) .book-turn-forward .book-page-left,
-  .book-stack:has(> .book-leaving-under) .book-turn-back .book-page-right {
-    animation-name: book-land-forward;
-    animation-duration: 340ms;
-    animation-timing-function: cubic-bezier(0.2, 0.6, 0.3, 1);
-    animation-delay: 330ms;
-    animation-fill-mode: both;
-    transform-origin: right center;
-  }
-  .book-stack:has(> .book-leaving-under) .book-turn-back .book-page-right {
-    animation-name: book-land-back;
-    transform-origin: left center;
-  }
-  /* Over: only the leaf. */
-  .book-leaving-over .book-spread {
-    background: transparent;
-    border-color: transparent;
-    box-shadow: none;
-  }
-  .book-leaving-over.book-leaving-forward .book-page-left,
-  .book-leaving-over.book-leaving-back .book-page-right {
-    visibility: hidden;
-  }
-  .book-leaving-over.book-leaving-forward .book-page-right {
-    transform-origin: left center;
-    animation: book-lift-forward 330ms cubic-bezier(0.5, 0, 0.8, 0.4) both;
-  }
-  .book-leaving-over.book-leaving-back .book-page-left {
-    transform-origin: right center;
-    animation: book-lift-back 330ms cubic-bezier(0.5, 0, 0.8, 0.4) both;
-  }
-  /* Opening (Rob, 2026-12-06: the cover is half the size and opens like a
-     book, sliding over to the centre): the closed book sits centred, its
-     cover one page wide. The cover swings over on its spine while the whole
-     book slides right until the spine is at the centre; past upright the
-     first left page carries on down from the fold. */
-  .book-leaving-over .book-cover {
-    transform-origin: left center;
-    backface-visibility: hidden;
-    animation: book-cover-open 700ms cubic-bezier(0.45, 0, 0.4, 1) both;
-  }
-  /* The block of pages keeps its depth under the swinging cover; the left
-     side, shadow and all, unfolds out from the spine as its page lands. */
-  .book-opening .book-spread {
-    background: transparent;
-    border-color: transparent;
-    animation:
-      book-open-slide 700ms cubic-bezier(0.45, 0, 0.4, 1) both,
-      book-open-reveal 700ms linear both;
-  }
-  .book-opening .book-page-left {
-    transform-origin: right center;
-    animation: book-land-forward 330ms cubic-bezier(0.2, 0.6, 0.3, 1) 350ms both;
-  }
-  /* Closing, the same in reverse: the left page lifts at the fold and the
-     spread slides back to centre while the cover swings down over it. */
-  .book-closing {
-    z-index: 0;
-  }
-  .book-closing .book-spread {
-    background: transparent;
-    border-color: transparent;
-    animation:
-      book-close-slide 700ms cubic-bezier(0.45, 0, 0.4, 1) both,
-      book-close-reveal 700ms linear both;
-  }
-  .book-closing .book-page-left {
-    transform-origin: right center;
-    animation: book-lift-back 350ms cubic-bezier(0.5, 0, 0.8, 0.4) both;
-  }
-  .book-stack:has(> .book-closing) .book-cover {
-    transform-origin: left center;
-    backface-visibility: hidden;
-    animation: book-cover-close 700ms cubic-bezier(0.45, 0, 0.4, 1) both;
-  }
-}
-@keyframes book-lift-forward {
-  to {
-    transform: rotateY(-90deg);
-    filter: brightness(0.82);
-  }
-}
-@keyframes book-lift-back {
-  to {
-    transform: rotateY(90deg);
-    filter: brightness(0.82);
-  }
-}
-@keyframes book-land-forward {
-  from {
-    transform: rotateY(90deg);
-    filter: brightness(0.82);
-  }
-}
-@keyframes book-land-back {
-  from {
-    transform: rotateY(-90deg);
-    filter: brightness(0.82);
-  }
-}
-@keyframes book-cover-open {
-  to {
-    transform: translateX(50%) rotateY(-180deg);
-    filter: brightness(0.7);
-  }
-}
-@keyframes book-cover-close {
-  from {
-    transform: translateX(50%) rotateY(-180deg);
-    filter: brightness(0.7);
-  }
-}
-/* Clip the left half away, wide of the book so its shadow is kept. */
-@keyframes book-open-reveal {
-  0%,
-  50% {
-    clip-path: inset(-10rem -10rem -10rem 50%);
-    animation-timing-function: cubic-bezier(0.2, 0.6, 0.3, 1);
-  }
-  58%,
-  100% {
-    clip-path: inset(-10rem);
-  }
-}
-@keyframes book-close-reveal {
-  /* The leaf lifting toward the reader stays wider than its footprint. */
-  0%,
-  42% {
-    clip-path: inset(-10rem);
-    animation-timing-function: ease-in;
-  }
-  50%,
-  100% {
-    clip-path: inset(-10rem -10rem -10rem 50%);
-  }
-}
-@keyframes book-close-slide {
-  to {
-    transform: translateX(-25%);
-  }
-}
-@keyframes book-open-slide {
-  from {
-    transform: translateX(-25%);
   }
 }
 
@@ -1399,15 +1063,6 @@ html[data-ai-art="off"] .spine[data-sketch^="pale"] {
   padding: var(--space-4) var(--space-6);
   min-width: 16rem;
 }
-.book-cover-credit {
-  position: absolute;
-  left: var(--space-4);
-  bottom: var(--space-3);
-  font-family: var(--font-ui);
-  font-size: 0.75rem;
-  color: rgb(255 255 255 / 0.85);
-  text-shadow: 0 1px 3px rgb(0 0 0 / 0.6);
-}
 /* The stories down a rail: a fine rule with a ring at each stop. */
 .timeline {
   border-left: 1px solid var(--rule-strong);
@@ -1433,22 +1088,8 @@ html[data-ai-art="off"] .spine[data-sketch^="pale"] {
   background: var(--ink);
 }
 
-/* Where BookPages measures a flow's blocks (book-flow.tsx): unseen, the
-   size of the real spread. */
-.book-flow-measure {
-  position: absolute;
-  inset: 0;
-  visibility: hidden;
-  pointer-events: none;
-  z-index: -1;
-}
-.book-flow-measure > .book-spread {
-  position: absolute;
-  inset: 0;
-  animation: none;
-}
-/* The rest of a deck that doesn't fit (idea-deck.tsx): two cards' edges
-   showing under the top one. */
+/* The rest of a deck that doesn't fit: two cards' edges showing under the
+   top one. */
 .deck-stack {
   box-shadow:
     3px 3px 0 -1px var(--surface-raised),
@@ -1456,24 +1097,7 @@ html[data-ai-art="off"] .spine[data-sketch^="pale"] {
     6px 6px 0 -1px var(--surface-raised),
     6px 6px 0 0 var(--rule-strong);
 }
-/* The opened book's cover, blurred and faint behind everything
-   (BookBackdrop). Scaled past its edges so the blur has no rim. */
-.book-backdrop {
-  position: fixed;
-  inset: 0;
-  z-index: -1;
-  overflow: hidden;
-  pointer-events: none;
-}
-.book-backdrop img {
-  filter: blur(48px) saturate(0.8);
-  transform: scale(1.25);
-  opacity: 0.32;
-}
-[data-theme="ink"] .book-backdrop img {
-  opacity: 0.22;
-}
-/* The picture credits close the right page. */
+/* The picture credits, closing a book's page. */
 .book-credits {
   margin-top: var(--space-6);
   border-top: 1px solid var(--rule);
