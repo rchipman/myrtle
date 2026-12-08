@@ -2271,16 +2271,14 @@ html[data-ai-art] .hero-painted {
   padding-bottom: var(--space-6);
 }
 @media (min-width: 64rem) {
-  /* wide: the painting on the right, the page under the headline's column,
-     the wash reaching well past it before it lets the paint through */
+  /* wide: the painting across most of the band, a light wash toward the
+     headline's side; the soft pool under the words does the rest */
   .hero-wash {
     background: linear-gradient(
       to right,
-      var(--page) 0%,
-      color-mix(in srgb, var(--page) 95%, transparent) calc(50% - 2rem),
-      color-mix(in srgb, var(--page) 70%, transparent) calc(50% + 8rem),
-      color-mix(in srgb, var(--page) 30%, transparent) calc(50% + 18rem),
-      transparent calc(50% + 28rem)
+      color-mix(in srgb, var(--page) 80%, transparent) 0%,
+      color-mix(in srgb, var(--page) 55%, transparent) calc(50% - 12rem),
+      transparent calc(50% + 4rem)
     );
   }
   html[data-ai-art] .hero-painted {

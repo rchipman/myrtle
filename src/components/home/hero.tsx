@@ -39,7 +39,7 @@ export function Hero({ as: Heading = "h1" }: { as?: "h1" | "h2" }) {
         <div
           data-ai-art-alt
           aria-hidden
-          className="absolute -inset-x-10 -inset-y-8 -z-10 rounded-[3rem] bg-page/75 blur-2xl"
+          className="absolute -inset-x-10 -inset-y-8 -z-10 rounded-[3rem] bg-page/80 blur-2xl"
         />
         <Heading className="type-headline-l text-balance lg:type-headline-xl">
           The whole story of the Bible, in plain words.
