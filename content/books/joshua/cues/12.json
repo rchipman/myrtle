@@ -1,0 +1,32 @@
+{
+  "cues": [
+    {
+      "at": "1-6",
+      "to": "name:sihon"
+    },
+    {
+      "at": "7-24",
+      "to": "name:joshua"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-6",
+      "title": "Kings beaten east of the Jordan",
+      "place": "heshbon",
+      "cast": ["moses"]
+    },
+    {
+      "at": "7-24",
+      "title": "Thirty-one kings",
+      "place": "canaan",
+      "cast": ["joshua"],
+      "notes": [
+        {
+          "at": "24",
+          "text": "The list names cities, not just kings. Some, like Jerusalem and Gezer, are later said to stay in Canaanite hands."
+        }
+      ]
+    }
+  ]
+}

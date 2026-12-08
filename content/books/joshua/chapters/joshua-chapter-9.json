@@ -1,0 +1,42 @@
+{
+  "id": "joshua-chapter-9",
+  "book": "joshua",
+  "chapter": 9,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What did the Gibeonites bring to make their journey look long?",
+      "choices": [
+        "Fresh fruit",
+        "Dry, moldy bread and worn wineskins",
+        "Gold from Egypt",
+        "Letters from their king"
+      ],
+      "answer": 1,
+      "explanation": "They carried old wineskins, cracked and mended, and their whole supply of bread was dry and moldy.",
+      "ref": "Josh 9:4-5"
+    },
+    {
+      "id": "q2",
+      "prompt": "What did Israel fail to do before making the treaty?",
+      "choices": [
+        "Count the Gibeonites",
+        "Seek the counsel of the LORD",
+        "Send spies",
+        "Read the law aloud"
+      ],
+      "answer": 1,
+      "explanation": "The men of Israel sampled their provisions, but did not seek the counsel of the LORD.",
+      "ref": "Josh 9:14"
+    },
+    {
+      "id": "q3",
+      "prompt": "After how many days did Israel learn the Gibeonites were neighbors?",
+      "choices": ["One day", "Three days", "Seven days", "Forty days"],
+      "answer": 1,
+      "explanation": "Three days after making the treaty, they heard the Gibeonites were neighbors.",
+      "ref": "Josh 9:16"
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,42 @@
+{
+  "id": "joshua-chapter-17",
+  "book": "joshua",
+  "chapter": 17,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Whose five daughters received land in Manasseh?",
+      "choices": ["Zelophehad", "Caleb", "Machir", "Jair"],
+      "answer": 0,
+      "explanation": "Zelophehad had no sons, only daughters, and they received an inheritance.",
+      "ref": "Josh 17:3-4"
+    },
+    {
+      "id": "q2",
+      "prompt": "What did Joshua tell the people of Joseph to do if their land was too small?",
+      "choices": [
+        "Go up to the forest and clear land",
+        "Cross back over the Jordan",
+        "Take land from Judah",
+        "Cast lots again"
+      ],
+      "answer": 0,
+      "explanation": "If the hill country is too small for you, go to the forest and clear an area for yourself.",
+      "ref": "Josh 17:15"
+    },
+    {
+      "id": "q3",
+      "prompt": "What did the Canaanites of the valley have that made Joseph afraid?",
+      "choices": [
+        "Iron chariots",
+        "Giant warriors",
+        "High walls",
+        "Horses from Egypt"
+      ],
+      "answer": 0,
+      "explanation": "All the Canaanites who live in the valley have iron chariots.",
+      "ref": "Josh 17:16"
+    }
+  ],
+  "status": "draft"
+}

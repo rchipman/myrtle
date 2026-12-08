@@ -1,0 +1,110 @@
+{
+  "book": "joshua",
+  "chapter": 22,
+  "quotes": [
+    {
+      "id": "q1",
+      "from": [2, 15],
+      "to": [5, 264],
+      "text": "“You have done all that Moses the servant of the LORD commanded you, and you have obeyed my voice in all that I commanded you. All this time you have not deserted your brothers, up to this very day, but have kept the charge given you by the LORD your God. And now that the LORD your God has given your brothers rest as He promised them, you may return to your homes in the land that Moses the servant of the LORD gave you across the Jordan. But be very careful to observe the commandment and the law that Moses the servant of the LORD gave you: to love the LORD your God, to walk in all His ways, to keep His commandments, to hold fast to Him, and to serve Him with all your heart and with all your soul.”",
+      "checked": true,
+      "who": "joshua"
+    },
+    {
+      "id": "q2",
+      "from": [8, 8],
+      "to": [8, 196],
+      "text": "“Return to your homes with your great wealth, with immense herds of livestock, with silver, gold, bronze, iron, and very many clothes. Divide with your brothers the spoil of your enemies.”",
+      "checked": true,
+      "who": "joshua"
+    },
+    {
+      "id": "q3",
+      "from": [11, 41],
+      "to": [11, 218],
+      "text": "“Behold, the Reubenites, the Gadites, and the half-tribe of Manasseh have built an altar on the border of the land of Canaan, at Geliloth near the Jordan on the Israelite side.”",
+      "checked": true,
+      "who": "israel",
+      "label": "word among the Israelites"
+    },
+    {
+      "id": "q4",
+      "from": [16, 0],
+      "to": [20, 198],
+      "text": "“This is what the whole congregation of the LORD says: ‘What is this breach of faith you have committed today against the God of Israel by turning away from the LORD and building for yourselves an altar, that you might rebel against the LORD this day? Was not the sin of Peor enough for us, from which we have not cleansed ourselves to this day? It even brought a plague upon the congregation of the LORD. And now, would you turn away from the LORD? If you rebel today against the LORD, tomorrow He will be angry with the whole congregation of Israel. If indeed the land of your inheritance is unclean, then cross over to the land of the LORD’s possession, where the LORD’s tabernacle stands, and take possession of it among us. But do not rebel against the LORD or against us by building for yourselves an altar other than the altar of the LORD our God. Was not Achan son of Zerah unfaithful regarding what was set apart for destruction, bringing wrath upon the whole congregation of Israel? Yet it was not only Achan who perished because of his sin!’”",
+      "checked": true,
+      "who": "phinehas",
+      "label": "Phinehas and the leaders"
+    },
+    {
+      "id": "q5",
+      "from": [16, 55],
+      "to": [20, 197],
+      "text": "‘What is this breach of faith you have committed today against the God of Israel by turning away from the LORD and building for yourselves an altar, that you might rebel against the LORD this day? Was not the sin of Peor enough for us, from which we have not cleansed ourselves to this day? It even brought a plague upon the congregation of the LORD. And now, would you turn away from the LORD? If you rebel today against the LORD, tomorrow He will be angry with the whole congregation of Israel. If indeed the land of your inheritance is unclean, then cross over to the land of the LORD’s possession, where the LORD’s tabernacle stands, and take possession of it among us. But do not rebel against the LORD or against us by building for yourselves an altar other than the altar of the LORD our God. Was not Achan son of Zerah unfaithful regarding what was set apart for destruction, bringing wrath upon the whole congregation of Israel? Yet it was not only Achan who perished because of his sin!’",
+      "checked": true,
+      "within": "q4",
+      "who": "phinehas",
+      "label": "Phinehas and the leaders"
+    },
+    {
+      "id": "q6",
+      "from": [22, 0],
+      "to": [29, 225],
+      "text": "“The LORD, the Mighty One, is God! The LORD, the Mighty One, is God! He knows, and may Israel also know. If this was in rebellion or breach of faith against the LORD, do not spare us today. If we have built for ourselves an altar to turn away from Him and to offer burnt offerings and grain offerings on it, or to sacrifice peace offerings on it, may the LORD Himself hold us accountable. But in fact we have done this for fear that in the future your descendants might say to ours, ‘What have you to do with the LORD, the God of Israel? For the LORD has made the Jordan a border between us and you Reubenites and Gadites. You have no share in the LORD!’ So your descendants could cause ours to stop fearing the LORD. That is why we said, ‘Let us take action and build an altar for ourselves, but not for burnt offerings or sacrifices. Rather, let it be a witness between us and you and the generations to come, that we will worship the LORD in His presence with our burnt offerings, sacrifices, and peace offerings.’ Then in the future, your descendants cannot say to ours, ‘You have no share in the LORD!’ Therefore we said, ‘If they ever say this to us or to our descendants, we will answer: Look at the replica of the altar of the LORD that our fathers made, not for burnt offerings or sacrifices, but as a witness between us and you.’ Far be it from us to rebel against the LORD and turn away from Him today by building an altar for burnt offerings, grain offerings, or sacrifices, other than the altar of the LORD our God, which stands before His tabernacle.”",
+      "checked": true,
+      "label": "the eastern tribes"
+    },
+    {
+      "id": "q7",
+      "from": [24, 94],
+      "to": [25, 116],
+      "text": "‘What have you to do with the LORD, the God of Israel? For the LORD has made the Jordan a border between us and you Reubenites and Gadites. You have no share in the LORD!’",
+      "checked": true,
+      "within": "q6",
+      "label": "future descendants"
+    },
+    {
+      "id": "q8",
+      "from": [26, 21],
+      "to": [27, 181],
+      "text": "‘Let us take action and build an altar for ourselves, but not for burnt offerings or sacrifices. Rather, let it be a witness between us and you and the generations to come, that we will worship the LORD in His presence with our burnt offerings, sacrifices, and peace offerings.’",
+      "checked": true,
+      "within": "q6",
+      "label": "the eastern tribes"
+    },
+    {
+      "id": "q9",
+      "from": [27, 239],
+      "to": [27, 271],
+      "text": "‘You have no share in the LORD!’",
+      "checked": true,
+      "within": "q6",
+      "label": "future descendants"
+    },
+    {
+      "id": "q10",
+      "from": [28, 19],
+      "to": [28, 231],
+      "text": "‘If they ever say this to us or to our descendants, we will answer: Look at the replica of the altar of the LORD that our fathers made, not for burnt offerings or sacrifices, but as a witness between us and you.’",
+      "checked": true,
+      "within": "q6",
+      "label": "the eastern tribes"
+    },
+    {
+      "id": "q11",
+      "from": [31, 89],
+      "to": [31, 271],
+      "text": "“Today we know that the LORD is among us, because you have not committed this breach of faith against Him. Consequently, you have delivered the Israelites from the hand of the LORD.”",
+      "checked": true,
+      "who": "phinehas"
+    },
+    {
+      "id": "q12",
+      "from": [34, 70],
+      "to": [34, 120],
+      "text": "“It is a witness between us that the LORD is God.”",
+      "checked": true,
+      "label": "the eastern tribes"
+    }
+  ]
+}

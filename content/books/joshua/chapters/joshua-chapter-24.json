@@ -1,0 +1,42 @@
+{
+  "id": "joshua-chapter-24",
+  "book": "joshua",
+  "chapter": 24,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What did Joshua set up under the oak near the sanctuary?",
+      "choices": [
+        "A large stone",
+        "An altar of bronze",
+        "A golden calf",
+        "A tent"
+      ],
+      "answer": 0,
+      "explanation": "He took a large stone and set it up there under the oak.",
+      "ref": "Josh 24:26"
+    },
+    {
+      "id": "q2",
+      "prompt": "How old was Joshua when he died?",
+      "choices": [
+        "Eighty-five",
+        "One hundred",
+        "One hundred ten",
+        "One hundred twenty"
+      ],
+      "answer": 2,
+      "explanation": "Joshua son of Nun died at the age of 110.",
+      "ref": "Josh 24:29"
+    },
+    {
+      "id": "q3",
+      "prompt": "Where were Joseph's bones buried?",
+      "choices": ["At Shechem", "At Hebron", "At Shiloh", "At Gilgal"],
+      "answer": 0,
+      "explanation": "The bones of Joseph were buried at Shechem.",
+      "ref": "Josh 24:32"
+    }
+  ],
+  "status": "draft"
+}

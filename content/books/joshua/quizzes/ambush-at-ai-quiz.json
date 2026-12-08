@@ -1,0 +1,54 @@
+{
+  "id": "ambush-at-ai-quiz",
+  "idea": "ambush-at-ai",
+  "book": "joshua",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What did Joshua hold out toward Ai as a signal?",
+      "choices": ["A torch", "His battle lance", "The ark", "A scarlet cord"],
+      "answer": 1,
+      "explanation": "Hold out your battle lance toward Ai, for into your hand I will deliver the city.",
+      "ref": "Josh 8:18",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What does the name Ai mean?",
+      "choices": ["The ruin", "The fortress", "The spring", "The gate"],
+      "answer": 0,
+      "explanation": "Ai means the ruin, and Joshua made it a permanent heap of ruins.",
+      "ref": "Josh 8:28",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "What did Joshua build on Mount Ebal?",
+      "choices": [
+        "A palace",
+        "An altar of uncut stones",
+        "A wall",
+        "A tomb for Moses"
+      ],
+      "answer": 1,
+      "explanation": "An altar of uncut stones on which no iron tool has been used.",
+      "ref": "Josh 8:31",
+      "page": 3
+    },
+    {
+      "id": "q4",
+      "prompt": "Who heard Joshua read the law?",
+      "choices": [
+        "Only the priests",
+        "The whole assembly, including women, children and foreigners",
+        "Only the elders",
+        "Only the soldiers"
+      ],
+      "answer": 1,
+      "explanation": "Joshua read before the whole assembly of Israel, including the women, the little ones, and the foreigners.",
+      "ref": "Josh 8:35",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

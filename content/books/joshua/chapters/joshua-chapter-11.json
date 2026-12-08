@@ -1,0 +1,42 @@
+{
+  "id": "joshua-chapter-11",
+  "book": "joshua",
+  "chapter": 11,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Where did the northern kings gather to fight Israel?",
+      "choices": [
+        "At the waters of Merom",
+        "At the Jordan",
+        "At Gilgal",
+        "At the Dead Sea"
+      ],
+      "answer": 0,
+      "explanation": "They came and camped together at the waters of Merom to fight against Israel.",
+      "ref": "Josh 11:5"
+    },
+    {
+      "id": "q2",
+      "prompt": "What did God tell Joshua to do to the enemy's horses and chariots?",
+      "choices": [
+        "Keep them",
+        "Hamstring the horses and burn the chariots",
+        "Send them back to Egypt",
+        "Give them to the priests"
+      ],
+      "answer": 1,
+      "explanation": "You are to hamstring their horses and burn up their chariots.",
+      "ref": "Josh 11:6"
+    },
+    {
+      "id": "q3",
+      "prompt": "Which was the only city of the north that Joshua burned?",
+      "choices": ["Hazor", "Merom", "Dor", "Achshaph"],
+      "answer": 0,
+      "explanation": "Israel did not burn any cities built on their mounds, except Hazor, which Joshua burned.",
+      "ref": "Josh 11:13"
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,76 @@
+{
+  "cues": [
+    {
+      "at": "1-5",
+      "to": "god"
+    },
+    {
+      "at": "6-14",
+      "to": "word:rams-horn"
+    },
+    {
+      "at": "15-21",
+      "to": "event:fall-of-jericho"
+    },
+    {
+      "at": "22-25",
+      "to": "name:rahab"
+    },
+    {
+      "at": "26-27",
+      "to": "thing",
+      "title": "Joshua’s curse",
+      "text": "Joshua swore that whoever rebuilt Jericho would lose his firstborn son when he laid its foundation. First Kings says Hiel of Bethel rebuilt it and lost his sons Abiram and Segub."
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-5",
+      "title": "Orders for seven days",
+      "place": "jericho",
+      "cast": ["joshua"]
+    },
+    {
+      "at": "6-14",
+      "title": "Marching around the city",
+      "place": "jericho",
+      "cast": ["joshua"],
+      "notes": [
+        {
+          "at": "10",
+          "text": "For six days the army marched in silence. Only the horns sounded."
+        }
+      ]
+    },
+    {
+      "at": "15-21",
+      "title": "The seventh day",
+      "place": "jericho",
+      "cast": ["joshua"],
+      "notes": [
+        {
+          "at": "15",
+          "text": "On the seventh day they circled the city seven times, thirteen times in all."
+        }
+      ]
+    },
+    {
+      "at": "22-25",
+      "title": "Rahab is saved",
+      "place": "jericho",
+      "cast": ["rahab"],
+      "notes": [
+        {
+          "at": "25",
+          "text": "“She lives among the Israelites to this day” suggests the story was first told while Rahab’s family was still remembered."
+        }
+      ]
+    },
+    {
+      "at": "26-27",
+      "title": "A curse on Jericho",
+      "place": "jericho",
+      "cast": ["joshua"]
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "book": "joshua",
+  "chapter": 9,
+  "quotes": [
+    {
+      "id": "q1",
+      "from": [6, 81],
+      "to": [6, 146],
+      "text": "“We have come from a distant land; please make a treaty with us.”",
+      "checked": true,
+      "label": "the Gibeonites"
+    },
+    {
+      "id": "q2",
+      "from": [7, 43],
+      "to": [7, 106],
+      "text": "“Perhaps you dwell near us. How can we make a treaty with you?”",
+      "checked": true,
+      "who": "israel",
+      "label": "the men of Israel"
+    },
+    {
+      "id": "q3",
+      "from": [8, 0],
+      "to": [8, 23],
+      "text": "“We are your servants,”",
+      "checked": true,
+      "label": "the Gibeonites"
+    },
+    {
+      "id": "q4",
+      "from": [8, 69],
+      "to": [8, 112],
+      "text": "“Who are you and where have you come from?”",
+      "checked": true,
+      "who": "joshua"
+    },
+    {
+      "id": "q5",
+      "from": [9, 0],
+      "to": [9, 51],
+      "text": "“Your servants have come from a very distant land,”",
+      "checked": true,
+      "label": "the Gibeonites"
+    },
+    {
+      "id": "q6",
+      "from": [9, 66],
+      "to": [13, 145],
+      "text": "“because of the fame of the LORD your God. For we have heard the reports about Him: all that He did in Egypt, and all that He did to the two kings of the Amorites beyond the Jordan—Sihon king of Heshbon and Og king of Bashan, who reigned in Ashtaroth. So the elders and inhabitants of our land told us, ‘Take provisions for your journey; go to meet them and say to them: We are your servants. Please make a treaty with us.’ This bread of ours was warm when we packed it at home on the day we left to come to you. But look, it is now dry and moldy. These wineskins were new when we filled them, but look, they are cracked. And these clothes and sandals are worn out from our very long journey.”",
+      "checked": true,
+      "label": "the Gibeonites"
+    },
+    {
+      "id": "q7",
+      "from": [11, 51],
+      "to": [11, 171],
+      "text": "‘Take provisions for your journey; go to meet them and say to them: We are your servants. Please make a treaty with us.’",
+      "checked": true,
+      "within": "q6",
+      "label": "the Gibeonite elders"
+    },
+    {
+      "id": "q8",
+      "from": [19, 26],
+      "to": [20, 126],
+      "text": "“We have sworn an oath to them by the LORD, the God of Israel, and now we cannot touch them. This is how we will treat them: We will let them live, so that no wrath will fall on us because of the oath we swore to them.”",
+      "checked": true,
+      "who": "israel",
+      "label": "the leaders"
+    },
+    {
+      "id": "q9",
+      "from": [21, 16],
+      "to": [21, 107],
+      "text": "“Let them live, but let them be woodcutters and water carriers for the whole congregation.”",
+      "checked": true,
+      "who": "israel",
+      "label": "the leaders"
+    },
+    {
+      "id": "q10",
+      "from": [22, 46],
+      "to": [23, 122],
+      "text": "“Why did you deceive us by telling us you live far away from us, when in fact you live among us? Now therefore you are under a curse and will perpetually serve as woodcutters and water carriers for the house of my God.”",
+      "checked": true,
+      "who": "joshua"
+    },
+    {
+      "id": "q11",
+      "from": [24, 25],
+      "to": [25, 73],
+      "text": "“Your servants were told clearly that the LORD your God had commanded His servant Moses to give you all the land and wipe out all its inhabitants before you. So we greatly feared for our lives because of you, and that is why we have done this. Now we are in your hands. Do to us whatever seems good and right to you.”",
+      "checked": true,
+      "label": "the Gibeonites"
+    }
+  ]
+}

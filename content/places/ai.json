@@ -1,0 +1,56 @@
+{
+  "kind": "place",
+  "id": "ai",
+  "name": "Ai",
+  "say": {
+    "respell": "AY-eye"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "עַי",
+    "translit": "ʿAi"
+  },
+  "aliases": [],
+  "placeholder": "place-israel",
+  "summary": "A town near Bethel whose name means the ruin. Israel lost its first attack there and took it by ambush on the second.",
+  "claims": [
+    {
+      "text": "Abraham pitched his tent between Bethel and Ai.",
+      "certainty": "scripture",
+      "refs": ["Gen 12:8"]
+    },
+    {
+      "text": "Israel was routed at Ai, then took and burned it.",
+      "certainty": "scripture",
+      "refs": ["Josh 7:2-5", "Josh 8:18-28"]
+    },
+    {
+      "text": "Most scholars place Ai at et-Tell, a town abandoned from about 2400 BC until a small village after about 1200 BC; others place it at nearby Khirbet el-Maqatir.",
+      "certainty": "debated",
+      "sources": ["wikipedia-ai-canaan", "wikipedia-khirbet-el-maqatir"],
+      "positions": [
+        {
+          "label": "Et-Tell",
+          "text": "Most scholars identify Ai with et-Tell, whose Arabic name also means the mound or ruin.",
+          "sources": ["wikipedia-ai-canaan"]
+        },
+        {
+          "label": "Khirbet el-Maqatir",
+          "text": "Bryant Wood identifies it with Khirbet el-Maqatir, where a small fortress stood until about 1400 BC.",
+          "sources": ["wikipedia-khirbet-el-maqatir"]
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "passages": ["Gen 12:8", "Josh 7:2-8:29"],
+    "people": ["joshua", "achan"]
+  },
+  "location": {
+    "lat": 31.916944,
+    "lon": 35.261111,
+    "confidence": "likely",
+    "sources": ["openbible-geocoding"]
+  },
+  "status": "draft"
+}

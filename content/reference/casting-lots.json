@@ -1,0 +1,31 @@
+{
+  "id": "casting-lots",
+  "kind": "custom",
+  "placeholder": "artifact",
+  "term": "cast lots",
+  "forms": ["by lot", "casting lots", "the lot"],
+  "summary": "Choosing by marked stones or sticks shaken out of a container, trusting God to decide. Joshua uses lots to find Achan and to divide the land.",
+  "body": [
+    "Casting lots meant letting marked objects decide a question, a little like drawing straws. In the Bible it was not seen as luck: Proverbs says every decision of the lot comes from the LORD. Casting lots is mentioned about 47 times.",
+    "In Joshua lots do two jobs. They pick out Achan, tribe by tribe and family by family, and at Shiloh they divide the land among the tribes. Sailors cast lots to find Jonah, and the apostles cast lots to choose Matthias. What the lots looked like is not described; some scholars connect them with the priest’s Urim and Thummim."
+  ],
+  "refs": ["Josh 7:14-18", "Josh 18:6-10", "Prov 16:33", "Acts 1:26"],
+  "claims": [
+    {
+      "text": "The lot is cast into the lap, but its every decision is from the LORD.",
+      "certainty": "scripture",
+      "refs": ["Prov 16:33"]
+    },
+    {
+      "text": "Joshua cast lots for the seven remaining tribes at Shiloh in the presence of the LORD.",
+      "certainty": "scripture",
+      "refs": ["Josh 18:10"]
+    },
+    {
+      "text": "Casting of lots is mentioned 47 times in the Bible.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-cleromancy"]
+    }
+  ],
+  "status": "draft"
+}

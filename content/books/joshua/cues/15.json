@@ -1,0 +1,54 @@
+{
+  "cues": [
+    {
+      "at": "1-12",
+      "to": "name:judah"
+    },
+    {
+      "at": "13-19",
+      "to": "name:achsah"
+    },
+    {
+      "at": "20-63",
+      "to": "name:jerusalem"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-12",
+      "title": "Judah’s borders",
+      "notes": [
+        {
+          "at": "2",
+          "text": "The southern border starts at the tip of the Salt Sea, today called the Dead Sea."
+        }
+      ]
+    },
+    {
+      "at": "13-19",
+      "title": "Achsah asks for springs",
+      "place": "hebron",
+      "cast": ["caleb", "othniel", "achsah"],
+      "notes": [
+        {
+          "at": "18",
+          "text": "In the dry Negev, land without springs was not much use. Achsah gets the upper and lower springs."
+        }
+      ]
+    },
+    {
+      "at": "20-63",
+      "title": "The towns of Judah",
+      "notes": [
+        {
+          "at": "21",
+          "text": "The text’s own counts add up to 112 towns, grouped in districts: the Negev, the foothills, the hill country and the wilderness."
+        },
+        {
+          "at": "63",
+          "text": "Jerusalem stayed a Jebusite city until David captured it (2 Samuel 5:6-9)."
+        }
+      ]
+    }
+  ]
+}

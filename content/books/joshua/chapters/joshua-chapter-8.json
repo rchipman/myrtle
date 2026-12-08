@@ -1,0 +1,37 @@
+{
+  "id": "joshua-chapter-8",
+  "book": "joshua",
+  "chapter": 8,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What did Joshua hold out toward Ai as the signal?",
+      "choices": ["A torch", "His battle lance", "The ark", "A banner"],
+      "answer": 1,
+      "explanation": "Hold out your battle lance toward Ai, for into your hand I will deliver the city.",
+      "ref": "Josh 8:18"
+    },
+    {
+      "id": "q2",
+      "prompt": "What could Israel keep from Ai that they could not keep from Jericho?",
+      "choices": [
+        "Nothing at all",
+        "The cattle and plunder",
+        "Only the gold",
+        "Only the captives"
+      ],
+      "answer": 1,
+      "explanation": "Israel took for themselves only the cattle and plunder of that city, as the LORD had commanded.",
+      "ref": "Josh 8:27"
+    },
+    {
+      "id": "q3",
+      "prompt": "On what mountain did Joshua build an altar after Ai?",
+      "choices": ["Mount Gerizim", "Mount Ebal", "Mount Nebo", "Mount Carmel"],
+      "answer": 1,
+      "explanation": "Joshua built an altar to the LORD, the God of Israel, on Mount Ebal.",
+      "ref": "Josh 8:30"
+    }
+  ],
+  "status": "draft"
+}

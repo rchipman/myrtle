@@ -1,0 +1,63 @@
+{
+  "book": "joshua",
+  "chapter": 3,
+  "quotes": [
+    {
+      "id": "q1",
+      "from": [3, 26],
+      "to": [4, 182],
+      "text": "“When you see the ark of the covenant of the LORD your God being carried by the Levitical priests, you are to set out from your positions and follow it. But keep a distance of about two thousand cubits between yourselves and the ark. Do not go near it, so that you can see the way to go, since you have never traveled this way before.”",
+      "checked": true,
+      "label": "the officers"
+    },
+    {
+      "id": "q2",
+      "from": [5, 29],
+      "to": [5, 102],
+      "text": "“Consecrate yourselves, for tomorrow the LORD will do wonders among you.”",
+      "checked": true,
+      "who": "joshua"
+    },
+    {
+      "id": "q3",
+      "from": [6, 28],
+      "to": [6, 89],
+      "text": "“Take the ark of the covenant and go on ahead of the people.”",
+      "checked": true,
+      "who": "joshua"
+    },
+    {
+      "id": "q4",
+      "from": [7, 29],
+      "to": [8, 116],
+      "text": "“Today I will begin to exalt you in the sight of all Israel, so they may know that I am with you just as I was with Moses. Command the priests carrying the ark of the covenant: ‘When you reach the edge of the waters, stand in the Jordan.’”",
+      "checked": true,
+      "who": "lord"
+    },
+    {
+      "id": "q5",
+      "from": [8, 54],
+      "to": [8, 115],
+      "text": "‘When you reach the edge of the waters, stand in the Jordan.’",
+      "checked": true,
+      "within": "q4",
+      "who": "lord"
+    },
+    {
+      "id": "q6",
+      "from": [9, 31],
+      "to": [9, 88],
+      "text": "“Come here and listen to the words of the LORD your God.”",
+      "checked": true,
+      "who": "joshua"
+    },
+    {
+      "id": "q7",
+      "from": [10, 14],
+      "to": [13, 189],
+      "text": "“This is how you will know that the living God is among you and that He will surely drive out before you the Canaanites, Hittites, Hivites, Perizzites, Girgashites, Amorites, and Jebusites. Behold, the ark of the covenant of the Lord of all the earth will go ahead of you into the Jordan. Now choose twelve men from the tribes of Israel, one from each tribe. When the feet of the priests who carry the ark of the LORD—the Lord of all the earth—touch down in the waters of the Jordan, its flowing waters will be cut off and will stand up in a heap.”",
+      "checked": true,
+      "who": "joshua"
+    }
+  ]
+}

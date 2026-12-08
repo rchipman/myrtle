@@ -1,0 +1,47 @@
+{
+  "id": "joshua-chapter-15",
+  "book": "joshua",
+  "chapter": 15,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Whom did Caleb drive out of Hebron?",
+      "choices": [
+        "The three sons of Anak",
+        "The Jebusites",
+        "The Philistines",
+        "The Gibeonites"
+      ],
+      "answer": 0,
+      "explanation": "Caleb drove out from there the three sons of Anak.",
+      "ref": "Josh 15:14"
+    },
+    {
+      "id": "q2",
+      "prompt": "What did Acsah ask her father for?",
+      "choices": [
+        "A house in Hebron",
+        "Springs of water",
+        "A field of grain",
+        "A servant"
+      ],
+      "answer": 1,
+      "explanation": "Give me springs of water as well. So Caleb gave her both the upper and lower springs.",
+      "ref": "Josh 15:19"
+    },
+    {
+      "id": "q3",
+      "prompt": "Which people could Judah not drive out of Jerusalem?",
+      "choices": [
+        "The Jebusites",
+        "The Hittites",
+        "The Amalekites",
+        "The Moabites"
+      ],
+      "answer": 0,
+      "explanation": "The descendants of Judah could not drive out the Jebusites who lived in Jerusalem.",
+      "ref": "Josh 15:63"
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "joshua-chapter-14",
+  "book": "joshua",
+  "chapter": 14,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "How old was Caleb when Moses sent him to spy out the land?",
+      "choices": ["Twenty", "Forty", "Sixty", "Eighty-five"],
+      "answer": 1,
+      "explanation": "I was forty years old when Moses sent me from Kadesh-barnea to spy out the land.",
+      "ref": "Josh 14:7"
+    },
+    {
+      "id": "q2",
+      "prompt": "How old was Caleb when he asked for his hill country?",
+      "choices": ["Forty", "Sixty-five", "Eighty-five", "One hundred ten"],
+      "answer": 2,
+      "explanation": "Here I am today, eighty-five years old.",
+      "ref": "Josh 14:10"
+    },
+    {
+      "id": "q3",
+      "prompt": "What city did Joshua give Caleb?",
+      "choices": ["Hebron", "Jerusalem", "Shechem", "Debir"],
+      "answer": 0,
+      "explanation": "Joshua blessed Caleb and gave him Hebron as an inheritance.",
+      "ref": "Josh 14:13"
+    }
+  ],
+  "status": "draft"
+}

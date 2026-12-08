@@ -2805,6 +2805,242 @@
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gold_Mask_(%E9%BB%84%E9%87%91%E9%9D%A2%E7%BD%A9).jpg",
         "status": "draft"
       }
+    },
+    {
+      "id": "tollense-valley-battle",
+      "title": "Warriors clash in the Tollense valley in Germany",
+      "year": {
+        "from": -1300,
+        "to": -1200,
+        "certainty": "consensus",
+        "sources": ["wikipedia-tollense-valley-battlefield"]
+      },
+      "about": true,
+      "region": "Germany",
+      "location": {
+        "place": "Tollense valley, Mecklenburg",
+        "lat": 53.66,
+        "lon": 13.35,
+        "confidence": "approximate"
+      },
+      "claim": {
+        "text": "In the Tollense valley of northern Germany, perhaps 4,000 warriors from Central and Northern Europe fight a battle on a river crossing, sometime between about 1300 and 1200 BC.",
+        "certainty": "consensus",
+        "sources": ["wikipedia-tollense-valley-battlefield"]
+      },
+      "detail": "A volunteer found an arm bone with a flint arrowhead in it on the riverbank in 1996. Digs since then have turned up thousands of bones, wooden clubs and arrowheads, and in one spot 1,478 bones packed close together. The wounds show no healing, so the dead fell in one fight. It is the largest Bronze Age battlefield yet excavated anywhere.",
+      "status": "draft",
+      "image": {
+        "src": "/art/world/tollense-valley-battle.webp",
+        "alt": "A display of brown, broken human bones and skulls from the Tollense battlefield in a museum case.",
+        "title": "Bones from the Tollense battlefield, about 1300 to 1200 BC",
+        "credit": "CC0, Gary Todd from Xinzheng, China, via Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Oldest_Battlefield_in_Europe,_c._1300_BC_(28650719592).jpg",
+        "status": "draft"
+      }
+    },
+    {
+      "id": "fu-hao-tomb",
+      "title": "A Shang queen and general is buried at Anyang",
+      "year": {
+        "from": -1250,
+        "to": -1200,
+        "certainty": "consensus",
+        "sources": ["wikipedia-tomb-of-fu-hao", "wikipedia-fu-hao"]
+      },
+      "about": true,
+      "region": "China",
+      "location": {
+        "place": "Yinxu, Anyang, Henan",
+        "lat": 36.126,
+        "lon": 114.31,
+        "confidence": "certain"
+      },
+      "claim": {
+        "text": "Fu Hao, a wife of King Wu Ding of the Shang, a general and a priestess, is buried at the Shang capital near Anyang about 1200 BC.",
+        "certainty": "consensus",
+        "sources": ["wikipedia-tomb-of-fu-hao", "wikipedia-fu-hao"]
+      },
+      "detail": "Oracle bones name Fu Hao leading armies against the Shang's enemies, and great battle-axes lay in her tomb. Found in 1976, it is the only Shang royal tomb dug up by archaeologists with its contents still in place. It held 468 bronze objects, among them more than 200 ritual vessels and 130 weapons, and 755 pieces of jade, some already antiques when she collected them.",
+      "status": "draft",
+      "realms": ["Shang Dynasty"],
+      "image": {
+        "src": "/art/world/fu-hao-tomb.webp",
+        "alt": "An excavated burial pit with copies of bronze vessels set out on its earth floor beside brick walls.",
+        "title": "The tomb of Fu Hao at Yinxu, Anyang, about 1200 BC",
+        "credit": "CC0, Gary Todd, via Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fu_Hao_Tomb,_c._1200_BC,_Reign_of_King_Wu_Ding,_Shang_Dynasty_1.jpg",
+        "status": "draft"
+      }
+    },
+    {
+      "id": "deir-el-medina-strike",
+      "title": "Egypt's royal tomb builders lay down their tools",
+      "year": {
+        "from": -1170,
+        "to": -1170,
+        "certainty": "consensus",
+        "sources": ["wikipedia-deir-el-medina"]
+      },
+      "about": true,
+      "region": "Egypt",
+      "location": {
+        "place": "Deir el-Medina, Thebes",
+        "lat": 25.728,
+        "lon": 32.601,
+        "confidence": "certain"
+      },
+      "claim": {
+        "text": "About 1170 BC, in the 29th year of Ramesses III, the workmen who cut the royal tombs at Deir el-Medina stop work because their grain rations are late.",
+        "certainty": "consensus",
+        "sources": ["wikipedia-deir-el-medina"]
+      },
+      "detail": "Deir el-Medina was the village of the artisans who carved and painted the tombs in the Valley of the Kings. When their wheat rations did not come, they walked off the job and wrote to the vizier to complain, in what may be the first recorded strike. More strikes followed as supplies grew less certain, and the village was abandoned about 1100 BC.",
+      "status": "draft",
+      "realms": ["New Kingdom of Egypt"],
+      "image": {
+        "src": "/art/world/deir-el-medina-strike.webp",
+        "alt": "Low stone walls of a village of small houses in a desert valley under a pale sky.",
+        "title": "The workmen's village of Deir el-Medina, near Luxor",
+        "credit": "CC BY-SA 4.0, Holger Uwe Schmitt, via Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:%2BDeir_el-Medina_-_Das_Dorf_der_K%C3%BCnstler_und_Handwerker._01.jpg",
+        "status": "draft"
+      }
+    },
+    {
+      "id": "elam-carries-off-the-stelae",
+      "title": "An Elamite king carries off Babylon's monuments",
+      "year": {
+        "from": -1158,
+        "to": -1158,
+        "certainty": "consensus",
+        "sources": ["wikipedia-shutruk-nakhunte", "wikipedia-code-of-hammurabi"]
+      },
+      "about": true,
+      "region": "Iran (Elam)",
+      "location": {
+        "place": "Susa, Khuzestan",
+        "lat": 32.19,
+        "lon": 48.257,
+        "confidence": "certain"
+      },
+      "claim": {
+        "text": "About 1158 BC Shutruk-Nakhunte, king of Elam, invades Babylonia and carries famous monuments, among them the victory stele of Naram-Sin, home to Susa.",
+        "certainty": "consensus",
+        "sources": ["wikipedia-shutruk-nakhunte", "wikipedia-code-of-hammurabi"]
+      },
+      "detail": "Shutruk-Nakhunte took monuments from Babylon, Sippar and Eshnunna and set them up at Susa as offerings to his god Inshushinak, carving his own inscription on Naram-Sin's stele. Hammurabi's law code was also carried to Susa as plunder; French archaeologists dug it up there in 1901, and it is now in the Louvre.",
+      "status": "draft",
+      "realms": ["Elam", "Babylonia"],
+      "image": {
+        "src": "/art/world/elam-carries-off-the-stelae.webp",
+        "alt": "A tall stone slab carved with a king in a horned helmet climbing a mountain above his soldiers.",
+        "title": "The victory stele of Naram-Sin, carried to Susa about 1158 BC",
+        "credit": "CC BY 2.0, Fred Romero from Paris, France, via Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Victory_stele_of_Naram-Suen_(31064823690)_(cropped).jpg",
+        "status": "draft"
+      }
+    },
+    {
+      "id": "tiglath-pileser-reaches-the-sea",
+      "title": "An Assyrian king sails on the Mediterranean",
+      "year": {
+        "from": -1114,
+        "to": -1076,
+        "certainty": "consensus",
+        "sources": ["wikipedia-tiglath-pileser-i"]
+      },
+      "about": true,
+      "region": "Lebanon and Syria",
+      "location": {
+        "place": "Arvad, Syria",
+        "lat": 34.856,
+        "lon": 35.858,
+        "confidence": "certain"
+      },
+      "claim": {
+        "text": "Tiglath-Pileser I of Assyria, who reigns about 1114 to 1076 BC, marches west to Byblos, Sidon and Arvad, and sails out on the Mediterranean.",
+        "certainty": "consensus",
+        "sources": ["wikipedia-tiglath-pileser-i"]
+      },
+      "detail": "His records boast of 42 lands conquered. At Arvad he went out in a ship and killed a nahiru, a sea creature some have read as a narwhal. Late in his reign Aramean tribes pressed on Assyria, and he had to hold back.",
+      "status": "draft",
+      "realms": ["Assyria"],
+      "image": {
+        "src": "/art/world/tiglath-pileser-reaches-the-sea.webp",
+        "alt": "A pale eight-sided clay prism covered in fine lines of wedge-shaped writing.",
+        "title": "Clay prism of Tiglath-Pileser I from Assur, about 1110 BC",
+        "credit": "CC BY-SA 4.0, Osama Shukir Muhammed Amin FRCP(Glasg), via Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Terracotta_octagon_of_Tiglath-pileser_I,_1110_BCE,_from_Assur,_Iraq._British_Museum.jpg",
+        "status": "draft"
+      }
+    },
+    {
+      "id": "story-of-wenamun",
+      "title": "An Egyptian envoy haggles for cedar at Byblos",
+      "year": {
+        "from": -1080,
+        "to": -1060,
+        "certainty": "consensus",
+        "sources": ["wikipedia-story-of-wenamun"]
+      },
+      "about": true,
+      "region": "Lebanon (Phoenicia)",
+      "location": {
+        "place": "Byblos",
+        "lat": 34.119,
+        "lon": 35.646,
+        "confidence": "certain"
+      },
+      "claim": {
+        "text": "The Story of Wenamun, set about 1075 BC, tells of a priest of Amun sent to Byblos for cedar, whose king makes him pay for it.",
+        "certainty": "consensus",
+        "sources": ["wikipedia-story-of-wenamun"]
+      },
+      "detail": "Wenamun is robbed on the way and waits almost a year in Byblos for his logs. Its king, Zakar-Baal, will not give the wood as a gift as in the old days. Whether it is a true report or a tale is still argued, but it is valued for what it shows of Egypt as the New Kingdom ended. Its one copy is a papyrus in Moscow.",
+      "status": "draft",
+      "realms": ["New Kingdom of Egypt", "Phoenicia"],
+      "image": {
+        "src": "/art/world/story-of-wenamun.webp",
+        "alt": "Lines of Egyptian cursive writing in black on a pale page, with a torn edge.",
+        "title": "The papyrus of the Story of Wenamun, Pushkin Museum, Moscow",
+        "credit": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wenamun-papyrus.png",
+        "status": "draft"
+      }
+    },
+    {
+      "id": "urnfield-culture",
+      "title": "Central Europeans begin burying ashes in urn fields",
+      "year": {
+        "from": -1300,
+        "to": -750,
+        "certainty": "consensus",
+        "sources": ["wikipedia-urnfield-culture"]
+      },
+      "about": true,
+      "region": "Central Europe",
+      "location": {
+        "place": "Kelheim, Bavaria",
+        "lat": 48.917,
+        "lon": 11.886,
+        "confidence": "approximate"
+      },
+      "claim": {
+        "text": "From about 1300 BC people across Central Europe cremate their dead and bury the ashes in urns in large cemeteries, the custom that gives the Urnfield culture its name.",
+        "certainty": "consensus",
+        "sources": ["wikipedia-urnfield-culture"]
+      },
+      "detail": "The Urnfield culture followed the Tumulus culture and gave way to the Hallstatt culture. By about 1000 BC it reached Italy and the Pyrenees. Its warriors could wear bronze helmets, body armor and shields, and fortified hilltop towns spread in its time.",
+      "status": "draft",
+      "image": {
+        "src": "/art/world/urnfield-culture.webp",
+        "alt": "A dark clay urn seen from above, its wide rim ringed with grooves.",
+        "title": "Urn from an Urnfield cemetery, Archaeological Museum, Kelheim",
+        "credit": "CC BY-SA 4.0, Wolfgang Sauber, via Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:AMK_-_Urnenfelderzeit_Rennweg_Urne.jpg",
+        "status": "draft"
+      }
     }
   ]
 }

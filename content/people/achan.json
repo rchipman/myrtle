@@ -1,0 +1,49 @@
+{
+  "kind": "person",
+  "id": "achan",
+  "name": "Achan",
+  "aliases": [],
+  "say": {
+    "respell": "AY-kan"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "עָכָן",
+    "translit": "ʿAkhan"
+  },
+  "placeholder": "man-patriarchs",
+  "summary": "A man of Judah who took treasure from Jericho that was devoted to God. Israel lost at Ai, and he was stoned in the Valley of Achor.",
+  "claims": [
+    {
+      "text": "Achan son of Carmi took some of what was devoted to destruction.",
+      "certainty": "scripture",
+      "refs": ["Josh 7:1"]
+    },
+    {
+      "text": "He confessed to taking a cloak from Shinar, silver and a bar of gold.",
+      "certainty": "scripture",
+      "refs": ["Josh 7:20-21"]
+    },
+    {
+      "text": "All Israel stoned him in the Valley of Achor.",
+      "certainty": "scripture",
+      "refs": ["Josh 7:24-26"]
+    },
+    {
+      "text": "Chronicles calls him Achar, the one who brought trouble on Israel.",
+      "certainty": "scripture",
+      "refs": ["1Chr 2:7"]
+    },
+    {
+      "text": "His story explains the name of the Valley of Achor, which means trouble.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-achan"]
+    }
+  ],
+  "tags": {
+    "passages": ["Josh 7:1-26", "Josh 22:20"],
+    "people": ["joshua"],
+    "places": ["ai", "achor-valley", "jericho"]
+  },
+  "status": "draft"
+}

@@ -1,0 +1,61 @@
+{
+  "kind": "place",
+  "id": "gilgal",
+  "name": "Gilgal",
+  "say": {
+    "respell": "GIL-gal"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "גִּלְגָּל",
+    "translit": "Gilgal"
+  },
+  "aliases": [],
+  "placeholder": "place-israel",
+  "summary": "Israel's first camp west of the Jordan, near Jericho, where twelve stones were set up and the Passover was kept.",
+  "claims": [
+    {
+      "text": "Israel camped at Gilgal on the eastern border of Jericho and set up the twelve stones there.",
+      "certainty": "scripture",
+      "refs": ["Josh 4:19-20"]
+    },
+    {
+      "text": "God said he had rolled away the reproach of Egypt, and the place was called Gilgal.",
+      "certainty": "scripture",
+      "refs": ["Josh 5:9"]
+    },
+    {
+      "text": "Samuel later led Israel at Gilgal, and Saul was made king there.",
+      "certainty": "scripture",
+      "refs": ["1Sam 11:14-15"]
+    },
+    {
+      "text": "Its exact site is not known; gilgal means a circle of stones, and more than one place may have had the name.",
+      "certainty": "debated",
+      "sources": ["wikipedia-gilgal"],
+      "positions": [
+        {
+          "label": "Several places",
+          "text": "Many think more than one place in the Bible was called Gilgal.",
+          "sources": ["wikipedia-gilgal"]
+        },
+        {
+          "label": "One place",
+          "text": "Nadav Na'aman argues every reference points to one unidentified holy site east of Jericho.",
+          "sources": ["wikipedia-gilgal"]
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "passages": ["Josh 4:19-5:12", "Josh 9:6", "Josh 10:6-15"],
+    "people": ["joshua"]
+  },
+  "location": {
+    "lat": 31.881883,
+    "lon": 35.459969,
+    "confidence": "likely",
+    "sources": ["openbible-geocoding"]
+  },
+  "status": "draft"
+}

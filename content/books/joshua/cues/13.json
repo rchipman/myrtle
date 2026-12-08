@@ -1,0 +1,65 @@
+{
+  "cues": [
+    {
+      "at": "1-7",
+      "to": "god"
+    },
+    {
+      "at": "8-14",
+      "to": "name:levi"
+    },
+    {
+      "at": "15-23",
+      "to": "name:balaam"
+    },
+    {
+      "at": "24-33",
+      "to": "name:gad"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-7",
+      "title": "Much land remains",
+      "cast": ["joshua"],
+      "notes": [
+        {
+          "at": "2",
+          "text": "The five Philistine cities named here, Gaza, Ashdod, Ashkelon, Gath and Ekron, are still not taken when Joshua dies."
+        }
+      ]
+    },
+    {
+      "at": "8-14",
+      "title": "What Moses gave in the east",
+      "cast": ["moses"],
+      "notes": [
+        {
+          "at": "14",
+          "text": "Levi received no land. Its share was the offerings to the LORD."
+        }
+      ]
+    },
+    {
+      "at": "15-23",
+      "title": "Reuben’s land",
+      "place": "heshbon",
+      "notes": [
+        {
+          "at": "22",
+          "text": "Balaam, who blessed Israel when he was hired to curse it, died in the war with Midian."
+        }
+      ]
+    },
+    {
+      "at": "24-28",
+      "title": "Gad’s land",
+      "place": "gilead"
+    },
+    {
+      "at": "29-33",
+      "title": "Half of Manasseh in the east",
+      "place": "bashan"
+    }
+  ]
+}

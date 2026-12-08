@@ -1,0 +1,41 @@
+{
+  "cues": [
+    {
+      "at": "1-10",
+      "to": "idea:lots-at-shiloh"
+    },
+    {
+      "at": "11-28",
+      "to": "name:benjamin"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-10",
+      "title": "Survey the land",
+      "place": "shiloh",
+      "cast": ["joshua"],
+      "notes": [
+        {
+          "at": "1",
+          "text": "The tent of meeting stayed at Shiloh until the days of Eli and Samuel. Jeremiah later pointed to Shiloh’s ruin as a warning (Jeremiah 7:12)."
+        },
+        {
+          "at": "9",
+          "text": "Three men from each tribe walked the land and wrote it down town by town in a scroll."
+        }
+      ]
+    },
+    {
+      "at": "11-28",
+      "title": "Benjamin’s land",
+      "place": "shiloh",
+      "notes": [
+        {
+          "at": "28",
+          "text": "Benjamin’s small strip, between Judah and Ephraim, held both Jerusalem and Gibeon."
+        }
+      ]
+    }
+  ]
+}

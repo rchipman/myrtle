@@ -1,0 +1,29 @@
+{
+  "cues": [
+    {
+      "at": "1-4",
+      "to": "name:joseph"
+    },
+    {
+      "at": "5-10",
+      "to": "name:gezer"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-4",
+      "title": "The lot for Joseph’s sons",
+      "place": "bethel"
+    },
+    {
+      "at": "5-10",
+      "title": "Ephraim’s borders",
+      "notes": [
+        {
+          "at": "10",
+          "text": "Gezer stayed Canaanite until a pharaoh captured it and gave it as a dowry to his daughter, Solomon’s wife (1 Kings 9:16)."
+        }
+      ]
+    }
+  ]
+}

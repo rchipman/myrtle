@@ -1,0 +1,54 @@
+{
+  "id": "lots-at-shiloh-quiz",
+  "idea": "lots-at-shiloh",
+  "book": "joshua",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Where did Israel set up the Tent of Meeting?",
+      "choices": ["Gilgal", "Shiloh", "Jericho", "Hebron"],
+      "answer": 1,
+      "explanation": "The whole congregation of Israel assembled at Shiloh and set up the Tent of Meeting there.",
+      "ref": "Josh 18:1",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "How many men did each tribe send to map the land?",
+      "choices": ["One", "Two", "Three", "Twelve"],
+      "answer": 2,
+      "explanation": "Appoint three men from each tribe, and I will send them out to survey the land.",
+      "ref": "Josh 18:4",
+      "page": 1
+    },
+    {
+      "id": "q3",
+      "prompt": "How did Joshua divide the land among the seven tribes?",
+      "choices": [
+        "By casting lots before the LORD",
+        "By a race",
+        "By size of army",
+        "By asking Egypt"
+      ],
+      "answer": 0,
+      "explanation": "Joshua cast lots for them in the presence of the LORD at Shiloh.",
+      "ref": "Josh 18:10",
+      "page": 2
+    },
+    {
+      "id": "q4",
+      "prompt": "Why did the daughters of Zelophehad ask for land?",
+      "choices": [
+        "Their father had no sons",
+        "They were Levites",
+        "They were from Jericho",
+        "They won a battle"
+      ],
+      "answer": 0,
+      "explanation": "Zelophehad had no sons but only daughters, and the LORD commanded Moses to give them an inheritance.",
+      "ref": "Josh 17:3-4",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

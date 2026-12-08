@@ -1,0 +1,71 @@
+{
+  "cues": [
+    {
+      "at": "1-9",
+      "to": "name:simeon"
+    },
+    {
+      "at": "10-39",
+      "to": "name:zebulun"
+    },
+    {
+      "at": "40-48",
+      "to": "name:dan"
+    },
+    {
+      "at": "49-51",
+      "to": "name:timnath-heres"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-9",
+      "title": "Simeon inside Judah",
+      "place": "shiloh",
+      "notes": [
+        {
+          "at": "9",
+          "text": "Judah’s share was more than it needed, so Simeon was given towns inside it, among them Beersheba."
+        }
+      ]
+    },
+    {
+      "at": "10-16",
+      "title": "Zebulun"
+    },
+    {
+      "at": "17-23",
+      "title": "Issachar"
+    },
+    {
+      "at": "24-31",
+      "title": "Asher"
+    },
+    {
+      "at": "32-39",
+      "title": "Naphtali"
+    },
+    {
+      "at": "40-48",
+      "title": "Dan",
+      "notes": [
+        {
+          "at": "47",
+          "text": "Dan could not hold its land by the coast. It moved north and took Leshem, renaming it Dan (Judges 18)."
+        }
+      ]
+    },
+    {
+      "at": "49-51",
+      "title": "Joshua gets the last share",
+      "place": "shiloh",
+      "cast": ["joshua", "eleazar"],
+      "notes": [
+        {
+          "at": "50",
+          "text": "Joshua takes his own land last, after every tribe has its share."
+        }
+      ]
+    }
+  ]
+}

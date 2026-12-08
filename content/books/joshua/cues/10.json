@@ -1,0 +1,74 @@
+{
+  "cues": [
+    {
+      "at": "1-5",
+      "to": "name:adoni-zedek"
+    },
+    {
+      "at": "6-14",
+      "to": "idea:the-sun-stood-still"
+    },
+    {
+      "at": "15-27",
+      "to": "event:five-kings-at-makkedah"
+    },
+    {
+      "at": "28-43",
+      "to": "idea:devoted-to-destruction"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-5",
+      "title": "Five kings against Gibeon",
+      "place": "jerusalem",
+      "cast": ["adoni-zedek"]
+    },
+    {
+      "at": "6-11",
+      "title": "All night from Gilgal",
+      "place": "gibeon",
+      "cast": ["joshua"],
+      "notes": [
+        {
+          "at": "9",
+          "text": "The march from Gilgal up to Gibeon climbs about a thousand meters through the hills."
+        },
+        {
+          "at": "11",
+          "text": "The hailstones killed more of the enemy than the soldiers did."
+        }
+      ]
+    },
+    {
+      "at": "12-15",
+      "title": "Sun, stand still",
+      "place": "gibeon",
+      "cast": ["joshua"],
+      "notes": [
+        {
+          "at": "13",
+          "text": "The Book of Jashar is lost. Second Samuel quotes it again for David’s lament over Saul and Jonathan (2 Samuel 1:18)."
+        }
+      ]
+    },
+    {
+      "at": "16-27",
+      "title": "The cave at Makkedah",
+      "place": "makkedah",
+      "cast": ["joshua"]
+    },
+    {
+      "at": "28-43",
+      "title": "The southern cities",
+      "place": "makkedah",
+      "cast": ["joshua"],
+      "notes": [
+        {
+          "at": "33",
+          "text": "Horam king of Gezer came to help Lachish and was defeated, but Gezer itself is not said to fall."
+        }
+      ]
+    }
+  ]
+}

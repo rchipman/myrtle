@@ -1,0 +1,31 @@
+{
+  "id": "rams-horn",
+  "kind": "custom",
+  "placeholder": "artifact",
+  "term": "ram's horn",
+  "forms": ["ram’s horn", "rams' horns", "rams’ horns"],
+  "summary": "The shofar: a ram’s horn blown like a trumpet. Its blast called people to war and to worship, and it is still blown in synagogues today.",
+  "body": [
+    "The Hebrew word is shofar. It is a hollowed ram’s horn with no finger holes, so the player changes the note with the lips alone. In the Bible it sounds at Mount Sinai, announces the Year of Jubilee, and calls men to battle. At Jericho seven priests blow seven rams’ horns in front of the ark, and at the long blast the people shout.",
+    "The shofar is still in use. It is blown in synagogues on Rosh Hashanah, at the end of Yom Kippur, and on weekday mornings in the month before Rosh Hashanah. The Bible’s silver \"trumpets\" in Numbers 10 are a different instrument with a different Hebrew name."
+  ],
+  "refs": ["Exod 19:16", "Lev 25:9", "Josh 6:4-5"],
+  "claims": [
+    {
+      "text": "At Jericho seven priests carried seven rams’ horns in front of the ark and blew them.",
+      "certainty": "scripture",
+      "refs": ["Josh 6:4"]
+    },
+    {
+      "text": "A very loud blast of the ram’s horn sounded at Mount Sinai and the people trembled.",
+      "certainty": "scripture",
+      "refs": ["Exod 19:16"]
+    },
+    {
+      "text": "The shofar is blown in synagogue services on Rosh Hashanah and at the end of Yom Kippur.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-shofar"]
+    }
+  ],
+  "status": "draft"
+}

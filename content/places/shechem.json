@@ -1,0 +1,49 @@
+{
+  "kind": "place",
+  "id": "shechem",
+  "name": "Shechem",
+  "say": {
+    "respell": "SHEK-um"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "שְׁכֶם",
+    "translit": "Shekhem"
+  },
+  "aliases": [],
+  "placeholder": "place-israel",
+  "summary": "A town between Mount Ebal and Mount Gerizim. Abraham built an altar there, and Joshua renewed the covenant there before he died.",
+  "claims": [
+    {
+      "text": "The LORD appeared to Abraham at Shechem, and he built an altar.",
+      "certainty": "scripture",
+      "refs": ["Gen 12:6-7"]
+    },
+    {
+      "text": "Joshua gathered the tribes at Shechem and made a covenant.",
+      "certainty": "scripture",
+      "refs": ["Josh 24:1", "Josh 24:25"]
+    },
+    {
+      "text": "Joseph's bones were buried at Shechem.",
+      "certainty": "scripture",
+      "refs": ["Josh 24:32"]
+    },
+    {
+      "text": "Shechem is identified with Tell Balata, near Nablus.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-shechem", "wikipedia-tell-balata"]
+    }
+  ],
+  "tags": {
+    "passages": ["Gen 12:6-7", "Gen 33:18-20", "Josh 24:1-32"],
+    "people": ["joshua", "joseph", "jacob"]
+  },
+  "location": {
+    "lat": 32.213611,
+    "lon": 35.281944,
+    "confidence": "certain",
+    "sources": ["openbible-geocoding"]
+  },
+  "status": "draft"
+}

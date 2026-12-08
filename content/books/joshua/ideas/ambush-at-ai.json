@@ -1,0 +1,110 @@
+{
+  "id": "ambush-at-ai",
+  "book": "joshua",
+  "arc": "taking-the-land",
+  "order": 4,
+  "title": "Ambush at Ai and the altar on Ebal",
+  "body": [
+    "Do not be afraid, God tells Joshua, and this time sets a plan. One group hides behind Ai at night. The main army comes from the north and pretends to flee. The men of Ai chase them out, leaving the city open. Joshua holds out his battle lance, the ambush rushes in, and the city burns.",
+    "**Ai** means the ruin. At et-Tell, the site most scholars link with Ai, digs found a large town that was destroyed about 2400 BC and stood empty until a small village grew up after 1200 BC. Bryant Wood proposes Khirbet el-Maqatir nearby, where a small fortress stood until about 1400 BC.",
+    "Then Joshua leads Israel north to Shechem, as Moses had ordered. He builds an altar of uncut stones on Mount Ebal and copies the law on stones. Half the people stand before Gerizim and half before Ebal while he reads every word, to women, children and foreigners too."
+  ],
+  "heads": ["A place called the ruin", "The law read on Mount Ebal"],
+  "verses": ["Josh 8:1-19", "Josh 8:24-29", "Josh 8:30-35"],
+  "deeper": [
+    "This time God lets Israel keep the livestock and plunder of Ai, unlike Jericho (Josh 8:2, 27).",
+    "In 1980 Adam Zertal found a stone structure on Mount Ebal with burnt bones of animals that the law allowed for sacrifice. He identified it as Joshua's altar. Aharon Kempinski argued it was a watchtower, and the question is still argued.",
+    "The reading on Ebal and Gerizim carries out Moses' orders in Deuteronomy 27, where the blessings are spoken from Gerizim and the curses from Ebal."
+  ],
+  "quotes": [
+    {
+      "ref": "Josh 8:1",
+      "translation": "BSB",
+      "text": "Then the LORD said to Joshua, “Do not be afraid or discouraged. Take the whole army with you, and go up and attack Ai. See, I have delivered into your hand the king of Ai, his people, his city, and his land.",
+      "speech": [
+        {
+          "who": "god",
+          "text": "Do not be afraid or discouraged. Take the whole army with you, and go up and attack Ai. See, I have delivered into your hand the king of Ai, his people, his city, and his land."
+        }
+      ]
+    },
+    {
+      "ref": "Josh 8:28",
+      "translation": "BSB",
+      "text": "So Joshua burned Ai and made it a permanent heap of ruins, a desolation to this day."
+    },
+    {
+      "ref": "Josh 8:35",
+      "translation": "BSB",
+      "text": "There was not a word of all that Moses had commanded that Joshua failed to read before the whole assembly of Israel, including the women, the little ones, and the foreigners who lived among them."
+    }
+  ],
+  "whereToRead": ["Josh 8:1-35", "Deut 27:1-13"],
+  "claims": [
+    {
+      "text": "Joshua set an ambush behind Ai and drew its army out by pretending to flee.",
+      "certainty": "scripture",
+      "refs": ["Josh 8:3-17"]
+    },
+    {
+      "text": "At God's word Joshua held out his battle lance toward Ai, and the ambush took the city.",
+      "certainty": "scripture",
+      "refs": ["Josh 8:18-19"]
+    },
+    {
+      "text": "Joshua burned Ai and made it a permanent heap of ruins.",
+      "certainty": "scripture",
+      "refs": ["Josh 8:28"]
+    },
+    {
+      "text": "Joshua built an altar on Mount Ebal and read the whole law to all Israel, with half the people before Gerizim and half before Ebal.",
+      "certainty": "scripture",
+      "refs": ["Josh 8:30-35"]
+    },
+    {
+      "text": "Where Ai stood, and whether a city was there in Joshua's time, is debated.",
+      "certainty": "debated",
+      "sources": ["wikipedia-ai-canaan", "wikipedia-khirbet-el-maqatir"],
+      "positions": [
+        {
+          "label": "Et-Tell, empty in Joshua's time",
+          "text": "Most scholars identify Ai with et-Tell, a town destroyed about 2400 BC and empty until a small village after about 1200 BC. On this view the story explains the name, the ruin.",
+          "sources": ["wikipedia-ai-canaan"]
+        },
+        {
+          "label": "Khirbet el-Maqatir",
+          "text": "Bryant Wood and others identify Ai with Khirbet el-Maqatir, about a kilometre away, where a small fortress stood until about 1400 BC.",
+          "sources": ["wikipedia-khirbet-el-maqatir", "wikipedia-bryant-wood"]
+        }
+      ]
+    },
+    {
+      "text": "Adam Zertal identified a structure he found on Mount Ebal in 1980 as Joshua's altar; others read it as a watchtower.",
+      "certainty": "debated",
+      "sources": ["wikipedia-mount-ebal-site"],
+      "positions": [
+        {
+          "label": "Joshua's altar",
+          "text": "Zertal pointed to the burnt bones of kosher animals and the shape of the structure as signs of an Israelite altar.",
+          "sources": ["wikipedia-mount-ebal-site"]
+        },
+        {
+          "label": "A watchtower",
+          "text": "Aharon Kempinski argued it was an Iron Age watchtower in a small village, which Zertal mistook for an altar.",
+          "sources": ["wikipedia-mount-ebal-site"]
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "passages": ["Josh 8:1-35"],
+    "people": ["joshua"],
+    "places": ["ai", "bethel", "mount-ebal", "mount-gerizim", "shechem"],
+    "themes": ["law", "covenant", "faith"]
+  },
+  "card": {
+    "summary": "Israel takes Ai by ambush, then gathers between two mountains to hear Joshua read every word of the law.",
+    "quote": 2
+  },
+  "status": "draft"
+}

@@ -1,0 +1,58 @@
+{
+  "cues": [
+    {
+      "at": "1-9",
+      "to": "name:reuben"
+    },
+    {
+      "at": "10-20",
+      "to": "event:altar-by-the-jordan"
+    },
+    {
+      "at": "21-29",
+      "to": "idea:the-altar-of-witness"
+    },
+    {
+      "at": "30-34",
+      "to": "name:phinehas"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-9",
+      "title": "The eastern soldiers go home",
+      "place": "shiloh",
+      "cast": ["joshua"],
+      "notes": [
+        {
+          "at": "8",
+          "text": "They go home rich, and are told to share the plunder with those who stayed behind."
+        }
+      ]
+    },
+    {
+      "at": "10-20",
+      "title": "An altar by the Jordan",
+      "place": "shiloh",
+      "cast": ["phinehas"],
+      "notes": [
+        {
+          "at": "17",
+          "text": "Peor was where Israel worshipped Baal on the plains of Moab. Phinehas had ended the plague there (Numbers 25)."
+        }
+      ]
+    },
+    {
+      "at": "21-29",
+      "title": "“A witness between us”",
+      "place": "jordan",
+      "cast": ["phinehas"]
+    },
+    {
+      "at": "30-34",
+      "title": "War is avoided",
+      "place": "shiloh",
+      "cast": ["phinehas"]
+    }
+  ]
+}

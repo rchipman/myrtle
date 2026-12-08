@@ -1,0 +1,37 @@
+{
+  "id": "joshua-chapter-12",
+  "book": "joshua",
+  "chapter": 12,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "How many kings does the list of conquered kings west of the Jordan add up to?",
+      "choices": ["Twelve", "Twenty-four", "Thirty-one", "Forty"],
+      "answer": 2,
+      "explanation": "The list ends: thirty-one kings in all.",
+      "ref": "Josh 12:24"
+    },
+    {
+      "id": "q2",
+      "prompt": "Which two kings east of the Jordan did Moses defeat?",
+      "choices": [
+        "Sihon and Og",
+        "Jabin and Sisera",
+        "Balak and Balaam",
+        "Adoni-zedek and Hoham"
+      ],
+      "answer": 0,
+      "explanation": "Moses and Israel struck down Sihon king of the Amorites and Og king of Bashan.",
+      "ref": "Josh 12:1-6"
+    },
+    {
+      "id": "q3",
+      "prompt": "Which city in the list of kings is named first?",
+      "choices": ["Jericho", "Jerusalem", "Hazor", "Ai"],
+      "answer": 0,
+      "explanation": "The list begins with the king of Jericho, then the king of Ai.",
+      "ref": "Josh 12:9"
+    }
+  ],
+  "status": "draft"
+}

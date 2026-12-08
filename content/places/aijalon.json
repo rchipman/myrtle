@@ -1,0 +1,39 @@
+{
+  "kind": "place",
+  "id": "aijalon",
+  "name": "Aijalon",
+  "say": {
+    "respell": "AY-juh-lon"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "אַיָּלוֹן",
+    "translit": "Ayyalon"
+  },
+  "aliases": [],
+  "placeholder": "place-israel",
+  "summary": "A valley and town west of Jerusalem. Joshua asked the moon to stand still over the Valley of Aijalon.",
+  "claims": [
+    {
+      "text": "Joshua said, O moon, over the Valley of Aijalon.",
+      "certainty": "scripture",
+      "refs": ["Josh 10:12"]
+    },
+    {
+      "text": "Aijalon was given to the Levites.",
+      "certainty": "scripture",
+      "refs": ["Josh 21:24"]
+    }
+  ],
+  "tags": {
+    "passages": ["Josh 10:12", "Josh 19:42", "Josh 21:24"],
+    "people": ["joshua"]
+  },
+  "location": {
+    "lat": 31.8675,
+    "lon": 34.959444,
+    "confidence": "certain",
+    "sources": ["openbible-geocoding"]
+  },
+  "status": "draft"
+}

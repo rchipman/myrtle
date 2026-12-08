@@ -1,0 +1,44 @@
+{
+  "kind": "person",
+  "id": "eleazar",
+  "name": "Eleazar",
+  "aliases": [],
+  "say": {
+    "respell": "el-ee-AY-zer"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "אֶלְעָזָר",
+    "translit": "Elʿazar"
+  },
+  "placeholder": "man-patriarchs",
+  "summary": "Aaron's son and the high priest after him. With Joshua he divided the land among the tribes by lot.",
+  "claims": [
+    {
+      "text": "Eleazar became high priest when Aaron died on Mount Hor.",
+      "certainty": "scripture",
+      "refs": ["Num 20:25-28"]
+    },
+    {
+      "text": "Eleazar and Joshua distributed the land to the tribes.",
+      "certainty": "scripture",
+      "refs": ["Josh 14:1", "Josh 19:51"]
+    },
+    {
+      "text": "Eleazar died and was buried at Gibeah, the town of his son Phinehas.",
+      "certainty": "scripture",
+      "refs": ["Josh 24:33"]
+    },
+    {
+      "text": "Jewish tradition says Eleazar and Phinehas added the last verses of the book of Joshua.",
+      "certainty": "tradition",
+      "sources": ["wikipedia-eleazar", "wikipedia-joshua-24"]
+    }
+  ],
+  "tags": {
+    "passages": ["Num 20:25-28", "Josh 14:1", "Josh 24:33"],
+    "people": ["phinehas", "joshua", "moses"],
+    "places": ["shiloh"]
+  },
+  "status": "draft"
+}

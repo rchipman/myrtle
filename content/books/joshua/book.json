@@ -1,0 +1,107 @@
+{
+  "id": "joshua",
+  "osis": "Josh",
+  "title": "Joshua",
+  "genre": "history",
+  "bigIdea": "Joshua leads Israel across the Jordan into the promised land, and God keeps every promise he made to their fathers.",
+  "context": {
+    "author": {
+      "text": "The Book of Joshua is anonymous. Jewish tradition credits Joshua; most modern scholars see it as part of a larger history written centuries later.",
+      "certainty": "debated",
+      "sources": ["wikipedia-book-of-joshua"],
+      "positions": [
+        {
+          "label": "Joshua",
+          "text": "The Babylonian Talmud, written in the 3rd to 5th centuries AD, says Joshua wrote the book, with the last verses added after his death by Eleazar and Phinehas.",
+          "sources": [
+            "wikipedia-book-of-joshua",
+            "wikipedia-joshua-24",
+            "talmud-bava-batra-14b-15a"
+          ]
+        },
+        {
+          "label": "The Deuteronomistic history",
+          "text": "Most modern scholars see it as part of a history running from Deuteronomy to Kings, with an early form from the reign of King Josiah (640 to 609 BC).",
+          "sources": ["wikipedia-book-of-joshua", "wikipedia-deuteronomist"]
+        }
+      ]
+    },
+    "setting": {
+      "text": "Joshua is set in the land of Canaan after the death of Moses. It tells of the crossing of the Jordan, the wars for the land, its division among the tribes and Joshua's farewell at Shechem.",
+      "certainty": "scripture",
+      "refs": ["Josh 1:1-2", "Josh 24:1"]
+    },
+    "date": {
+      "text": "Most modern scholars think an early form was written late in Josiah's reign, about 620 BC, and that the book was finished after the fall of Jerusalem in 586 BC.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-book-of-joshua"]
+    },
+    "manuscripts": {
+      "text": "Fragments of Joshua from the Hasmonean period, about the 2nd to 1st centuries BC, were found in Qumran Cave 4 among the Dead Sea Scrolls. The Greek Washington Manuscript I is from the 5th century AD. The earliest complete Hebrew copy is in the Aleppo Codex, written in Tiberias about AD 920.",
+      "certainty": "consensus",
+      "sources": [
+        "wikipedia-book-of-joshua",
+        "wikipedia-dead-sea-scrolls",
+        "wikipedia-aleppo-codex"
+      ]
+    }
+  },
+  "storyPlace": "conquest-judges",
+  "readingMinutes": 95,
+  "arcs": [
+    {
+      "id": "into-the-land",
+      "title": "Into the land",
+      "range": "Josh 1-5",
+      "summary": "Rahab hides the spies, the Jordan stops, and Israel camps at Gilgal."
+    },
+    {
+      "id": "taking-the-land",
+      "title": "Taking the land",
+      "range": "Josh 6-12",
+      "summary": "Jericho's walls fall, Achan sins, the sun stands still and Hazor burns."
+    },
+    {
+      "id": "dividing-the-land",
+      "title": "Dividing the land",
+      "range": "Josh 13-21",
+      "summary": "The tribes receive their land by lot, with cities of refuge and towns for the Levites."
+    },
+    {
+      "id": "farewell",
+      "title": "Joshua's farewell",
+      "range": "Josh 22-24",
+      "summary": "An altar of witness, and a covenant at Shechem: choose this day whom you will serve."
+    }
+  ],
+  "tags": {
+    "passages": ["Josh 1-24"],
+    "people": [
+      "joshua",
+      "rahab",
+      "achan",
+      "caleb",
+      "eleazar",
+      "phinehas",
+      "adoni-zedek",
+      "achsah",
+      "othniel",
+      "jabin-josh-11-1"
+    ],
+    "places": [
+      "jordan-river",
+      "jericho",
+      "gilgal",
+      "ai",
+      "gibeon",
+      "hazor",
+      "shiloh",
+      "shechem",
+      "hebron",
+      "mount-ebal",
+      "timnath-heres"
+    ],
+    "themes": ["promise", "faith", "covenant", "law"]
+  },
+  "status": "draft"
+}

@@ -1,0 +1,52 @@
+{
+  "cues": [
+    {
+      "at": "1-10",
+      "to": "idea:stones-from-the-jordan"
+    },
+    {
+      "at": "11-18",
+      "to": "name:reuben"
+    },
+    {
+      "at": "19-24",
+      "to": "event:twelve-stones-at-gilgal"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-10",
+      "title": "Twelve stones from the riverbed",
+      "place": "jordan",
+      "cast": ["joshua"]
+    },
+    {
+      "at": "11-18",
+      "title": "The priests come up",
+      "place": "jordan",
+      "cast": ["joshua"],
+      "notes": [
+        {
+          "at": "13",
+          "text": "About forty thousand armed men from the eastern tribes crossed. Their families and herds stayed behind east of the river."
+        },
+        {
+          "at": "18",
+          "text": "As soon as the priests’ feet touched the bank, the Jordan flowed again."
+        }
+      ]
+    },
+    {
+      "at": "19-24",
+      "title": "A memorial at Gilgal",
+      "place": "gilgal",
+      "cast": ["joshua"],
+      "notes": [
+        {
+          "at": "19",
+          "text": "The tenth day of the first month was the day each family chose its Passover lamb (Exodus 12:3). Four days later they kept the Passover in the land."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "cues": [
+    {
+      "at": "1-6",
+      "to": "name:zelophehad"
+    },
+    {
+      "at": "7-13",
+      "to": "name:manasseh"
+    },
+    {
+      "at": "14-18",
+      "to": "name:joseph"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-6",
+      "title": "The daughters of Zelophehad",
+      "place": "shiloh",
+      "cast": ["eleazar", "joshua"],
+      "notes": [
+        {
+          "at": "3",
+          "text": "Mahlah, Noah, Hoglah, Milcah and Tirzah are named here for the third time, after Numbers 27 and 36."
+        }
+      ]
+    },
+    {
+      "at": "7-13",
+      "title": "Manasseh’s borders"
+    },
+    {
+      "at": "14-18",
+      "title": "Clear the forest",
+      "place": "shiloh",
+      "cast": ["joshua"],
+      "notes": [
+        {
+          "at": "15",
+          "text": "Much of the hill country was still wooded. Clearing it was hard work, and Joshua tells them to do it."
+        },
+        {
+          "at": "16",
+          "text": "Iron chariots belonged to the cities of the plains, such as Beth-shean and the Jezreel Valley."
+        }
+      ]
+    }
+  ]
+}

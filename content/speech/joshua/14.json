@@ -1,0 +1,23 @@
+{
+  "book": "joshua",
+  "chapter": 14,
+  "quotes": [
+    {
+      "id": "q1",
+      "from": [6, 106],
+      "to": [12, 244],
+      "text": "“You know what the LORD said to Moses the man of God at Kadesh-barnea about you and me. I was forty years old when Moses the servant of the LORD sent me from Kadesh-barnea to spy out the land, and I brought back to him an honest report. Although my brothers who went with me made the hearts of the people melt with fear, I remained loyal to the LORD my God. On that day Moses swore to me, saying, ‘Surely the land on which you have set foot will be an inheritance to you and your children forever, because you have wholly followed the LORD my God.’ Now behold, as the LORD promised, He has kept me alive these forty-five years since He spoke this word to Moses, while Israel wandered in the wilderness. So here I am today, eighty-five years old, still as strong today as I was the day Moses sent me out. As my strength was then, so it is now for war, for going out, and for coming in. Now therefore give me this hill country that the LORD promised me on that day, for you yourself heard then that the Anakim were there, with great and fortified cities. Perhaps with the LORD’s help I will drive them out, as the LORD has spoken.”",
+      "checked": true,
+      "who": "caleb"
+    },
+    {
+      "id": "q2",
+      "from": [9, 39],
+      "to": [9, 190],
+      "text": "‘Surely the land on which you have set foot will be an inheritance to you and your children forever, because you have wholly followed the LORD my God.’",
+      "checked": true,
+      "within": "q1",
+      "who": "moses"
+    }
+  ]
+}

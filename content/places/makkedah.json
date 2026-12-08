@@ -1,0 +1,39 @@
+{
+  "kind": "place",
+  "id": "makkedah",
+  "name": "Makkedah",
+  "say": {
+    "respell": "muh-KEE-duh"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "מַקֵּדָה",
+    "translit": "Maqqedah"
+  },
+  "aliases": [],
+  "placeholder": "place-israel",
+  "summary": "A town in the lowlands of Judah where the five Amorite kings hid in a cave and were caught.",
+  "claims": [
+    {
+      "text": "The five kings hid in the cave at Makkedah.",
+      "certainty": "scripture",
+      "refs": ["Josh 10:16-17"]
+    },
+    {
+      "text": "Joshua captured Makkedah the same day.",
+      "certainty": "scripture",
+      "refs": ["Josh 10:28"]
+    }
+  ],
+  "tags": {
+    "passages": ["Josh 10:10-28"],
+    "people": ["joshua", "adoni-zedek"]
+  },
+  "location": {
+    "lat": 31.534716,
+    "lon": 34.966564,
+    "confidence": "uncertain",
+    "sources": ["openbible-geocoding"]
+  },
+  "status": "draft"
+}

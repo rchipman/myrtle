@@ -1,0 +1,44 @@
+{
+  "kind": "person",
+  "id": "zelophehad",
+  "name": "Zelophehad",
+  "aliases": [],
+  "say": {
+    "respell": "zuh-LOH-fuh-had"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "צְלׇפְחָד",
+    "translit": "Tselofḥad"
+  },
+  "placeholder": "man-patriarchs",
+  "summary": "A man of Manasseh who died with no sons. His five daughters asked for his land, and the law was changed so daughters could inherit.",
+  "claims": [
+    {
+      "text": "Zelophehad had five daughters: Mahlah, Noah, Hoglah, Milcah and Tirzah.",
+      "certainty": "scripture",
+      "refs": ["Num 27:1", "Josh 17:3"]
+    },
+    {
+      "text": "God said the daughters were right and should inherit their father's land.",
+      "certainty": "scripture",
+      "refs": ["Num 27:5-8"]
+    },
+    {
+      "text": "Joshua gave them land among their father's brothers.",
+      "certainty": "scripture",
+      "refs": ["Josh 17:4"]
+    },
+    {
+      "text": "The daughters raised the case of a woman's right to inherit when there was no male heir.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-daughters-of-zelophehad"]
+    }
+  ],
+  "tags": {
+    "passages": ["Num 27:1-11", "Num 36:1-12", "Josh 17:3-6"],
+    "people": ["moses", "eleazar", "joshua"],
+    "places": []
+  },
+  "status": "draft"
+}

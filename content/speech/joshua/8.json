@@ -1,0 +1,48 @@
+{
+  "book": "joshua",
+  "chapter": 8,
+  "quotes": [
+    {
+      "id": "q1",
+      "from": [1, 30],
+      "to": [2, 180],
+      "text": "“Do not be afraid or discouraged. Take the whole army with you, and go up and attack Ai. See, I have delivered into your hand the king of Ai, his people, his city, and his land. And you shall do to Ai and its king as you did to Jericho and its king, except that you may carry off their plunder and livestock for yourselves. Set up an ambush behind the city.”",
+      "checked": true,
+      "who": "lord"
+    },
+    {
+      "id": "q2",
+      "from": [4, 19],
+      "to": [8, 110],
+      "text": "“Pay attention. You are to lie in ambush behind the city, not too far from it. All of you must be ready. Then I and all the troops with me will advance on the city. When they come out against us as they did the first time, we will flee from them. They will pursue us until we have drawn them away from the city, for they will say, ‘The Israelites are running away from us as they did before.’ So as we flee from them, you are to rise from the ambush and seize the city, for the LORD your God will deliver it into your hand. And when you have taken the city, set it on fire. Do as the LORD has commanded! See, I have given you orders.”",
+      "checked": true,
+      "who": "joshua"
+    },
+    {
+      "id": "q3",
+      "from": [6, 84],
+      "to": [6, 145],
+      "text": "‘The Israelites are running away from us as they did before.’",
+      "checked": true,
+      "within": "q2",
+      "label": "the men of Ai"
+    },
+    {
+      "id": "q4",
+      "from": [18, 30],
+      "to": [18, 113],
+      "text": "“Hold out your battle lance toward Ai, for into your hand I will deliver the city.”",
+      "checked": true,
+      "who": "lord"
+    },
+    {
+      "id": "q5",
+      "from": [31, 142],
+      "to": [31, 205],
+      "text": "“an altar of uncut stones on which no iron tool has been used.”",
+      "checked": true,
+      "who": "moses",
+      "label": "the Law of Moses"
+    }
+  ]
+}

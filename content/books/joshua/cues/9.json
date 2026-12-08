@@ -1,0 +1,46 @@
+{
+  "cues": [
+    {
+      "at": "1-2",
+      "to": "name:hivites"
+    },
+    {
+      "at": "3-15",
+      "to": "idea:the-gibeonite-ruse"
+    },
+    {
+      "at": "16-27",
+      "to": "event:treaty-with-gibeon"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-2",
+      "title": "Kings join forces"
+    },
+    {
+      "at": "3-15",
+      "title": "Worn-out sandals and moldy bread",
+      "place": "gilgal",
+      "cast": ["joshua"],
+      "notes": [
+        {
+          "at": "14",
+          "text": "The leaders tasted the bread but “did not seek the counsel of the LORD.” The narrator counts this as the mistake."
+        }
+      ]
+    },
+    {
+      "at": "16-27",
+      "title": "Three days later",
+      "place": "gibeon",
+      "cast": ["joshua"],
+      "notes": [
+        {
+          "at": "19",
+          "text": "The oath held for centuries. Second Samuel says a famine came because Saul had killed Gibeonites in spite of it (2 Samuel 21:1-6)."
+        }
+      ]
+    }
+  ]
+}

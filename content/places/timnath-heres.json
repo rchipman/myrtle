@@ -1,0 +1,61 @@
+{
+  "kind": "place",
+  "id": "timnath-heres",
+  "name": "Timnath-serah",
+  "say": {
+    "respell": "TIM-nath-SEER-uh"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "תִּמְנַת סֶרַח",
+    "translit": "Timnat Seraḥ"
+  },
+  "aliases": ["Timnath-heres"],
+  "placeholder": "place-israel",
+  "summary": "Joshua's own town in the hill country of Ephraim, which he asked for and rebuilt, and where he was buried.",
+  "claims": [
+    {
+      "text": "Israel gave Joshua Timnath-serah, and he rebuilt it.",
+      "certainty": "scripture",
+      "refs": ["Josh 19:49-50"]
+    },
+    {
+      "text": "Joshua was buried at Timnath-serah, north of Mount Gaash.",
+      "certainty": "scripture",
+      "refs": ["Josh 24:30"]
+    },
+    {
+      "text": "Judges calls the place Timnath-heres.",
+      "certainty": "scripture",
+      "refs": ["Judg 2:9"]
+    },
+    {
+      "text": "It has been identified with two sites, Kifl Haris and Khirbet Tibnah.",
+      "certainty": "debated",
+      "sources": ["wikipedia-timnath-heres"],
+      "positions": [
+        {
+          "label": "Kifl Haris",
+          "text": "A village in the hill country of Ephraim, where Jewish tradition places the tomb of Joshua and also of Caleb.",
+          "sources": ["wikipedia-timnath-heres"]
+        },
+        {
+          "label": "Khirbet Tibnah",
+          "text": "A hilltop ruin commonly identified as Timnath, where excavations began in 2022.",
+          "sources": ["wikipedia-timnath-heres"]
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "passages": ["Josh 19:49-50", "Josh 24:30", "Judg 2:9"],
+    "people": ["joshua"]
+  },
+  "location": {
+    "lat": 32.00806,
+    "lon": 35.10729,
+    "confidence": "likely",
+    "sources": ["openbible-geocoding"]
+  },
+  "status": "draft"
+}

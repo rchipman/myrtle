@@ -1,0 +1,91 @@
+{
+  "book": "joshua",
+  "chapter": 4,
+  "quotes": [
+    {
+      "id": "q1",
+      "from": [2, 0],
+      "to": [3, 199],
+      "text": "“Choose twelve men from among the people, one from each tribe, and command them: ‘Take up for yourselves twelve stones from the middle of the Jordan where the priests were standing, carry them with you, and set them down in the place where you spend the night.’”",
+      "checked": true,
+      "who": "lord"
+    },
+    {
+      "id": "q2",
+      "from": [3, 18],
+      "to": [3, 198],
+      "text": "‘Take up for yourselves twelve stones from the middle of the Jordan where the priests were standing, carry them with you, and set them down in the place where you spend the night.’",
+      "checked": true,
+      "within": "q1",
+      "who": "lord"
+    },
+    {
+      "id": "q3",
+      "from": [5, 18],
+      "to": [7, 228],
+      "text": "“Cross over before the ark of the LORD your God into the middle of the Jordan. Each of you is to take a stone upon his shoulder, according to the number of the tribes of Israel, to serve as a sign among you. In the future, when your children ask, ‘What do these stones mean to you?’ you are to tell them, ‘The waters of the Jordan were cut off before the ark of the covenant of the LORD. When it crossed the Jordan, the waters were cut off.’ Therefore these stones will be a memorial to the Israelites forever.”",
+      "checked": true,
+      "who": "joshua"
+    },
+    {
+      "id": "q4",
+      "from": [6, 69],
+      "to": [6, 104],
+      "text": "‘What do these stones mean to you?’",
+      "checked": true,
+      "within": "q3",
+      "label": "your children"
+    },
+    {
+      "id": "q5",
+      "from": [7, 22],
+      "to": [7, 158],
+      "text": "‘The waters of the Jordan were cut off before the ark of the covenant of the LORD. When it crossed the Jordan, the waters were cut off.’",
+      "checked": true,
+      "within": "q3",
+      "who": "joshua"
+    },
+    {
+      "id": "q6",
+      "from": [16, 0],
+      "to": [16, 84],
+      "text": "“Command the priests who carry the ark of the Testimony to come up from the Jordan.”",
+      "checked": true,
+      "who": "lord"
+    },
+    {
+      "id": "q7",
+      "from": [17, 33],
+      "to": [17, 59],
+      "text": "“Come up from the Jordan.”",
+      "checked": true,
+      "who": "joshua"
+    },
+    {
+      "id": "q8",
+      "from": [21, 36],
+      "to": [24, 146],
+      "text": "“In the future, when your children ask their fathers, ‘What is the meaning of these stones?’ you are to tell them, ‘Israel crossed the Jordan on dry ground.’ For the LORD your God dried up the waters of the Jordan before you until you had crossed over, just as He did to the Red Sea, which He dried up before us until we had crossed over. He did this so that all the peoples of the earth may know that the hand of the LORD is mighty, and so that you may always fear the LORD your God.”",
+      "checked": true,
+      "who": "joshua"
+    },
+    {
+      "id": "q9",
+      "from": [21, 90],
+      "to": [21, 128],
+      "text": "‘What is the meaning of these stones?’",
+      "checked": true,
+      "within": "q8",
+      "label": "your children"
+    },
+    {
+      "id": "q10",
+      "from": [22, 22],
+      "to": [22, 64],
+      "text": "‘Israel crossed the Jordan on dry ground.’",
+      "checked": true,
+      "within": "q8",
+      "who": "joshua"
+    }
+  ]
+}

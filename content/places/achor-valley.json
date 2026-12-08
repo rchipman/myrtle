@@ -1,0 +1,56 @@
+{
+  "kind": "place",
+  "id": "achor-valley",
+  "name": "Valley of Achor",
+  "say": {
+    "respell": "AY-kor"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "עֵמֶק עָכוֹר",
+    "translit": "ʿEmeq ʿAkhor"
+  },
+  "aliases": ["Achor"],
+  "placeholder": "place-israel",
+  "summary": "A valley near Jericho where Achan was stoned. Its name means trouble, and Hosea promised it would become a door of hope.",
+  "claims": [
+    {
+      "text": "Achan was stoned in the Valley of Achor, and the place was named for the trouble.",
+      "certainty": "scripture",
+      "refs": ["Josh 7:24-26"]
+    },
+    {
+      "text": "Hosea said God would make the Valley of Achor a door of hope.",
+      "certainty": "scripture",
+      "refs": ["Hos 2:15"]
+    },
+    {
+      "text": "The valley lay near Jericho. Eusebius placed it north of the city, and some 19th century writers chose the Wadi Qelt to the south.",
+      "certainty": "debated",
+      "sources": ["wikipedia-achor"],
+      "positions": [
+        {
+          "label": "North of Jericho",
+          "text": "Eusebius and Jerome placed it in a valley north of Jericho.",
+          "sources": ["wikipedia-achor"]
+        },
+        {
+          "label": "Wadi Qelt",
+          "text": "Some 19th century writers identified it with the Wadi Qelt, a ravine south of Jericho.",
+          "sources": ["wikipedia-achor"]
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "passages": ["Josh 7:24-26", "Josh 15:7", "Hos 2:15"],
+    "people": ["achan"]
+  },
+  "location": {
+    "lat": 31.71667,
+    "lon": 35.38333,
+    "confidence": "likely",
+    "sources": ["openbible-geocoding"]
+  },
+  "status": "draft"
+}

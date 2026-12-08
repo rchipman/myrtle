@@ -1,0 +1,114 @@
+{
+  "id": "the-walls-of-jericho",
+  "book": "joshua",
+  "arc": "taking-the-land",
+  "order": 1,
+  "title": "The walls of Jericho",
+  "body": [
+    "Jericho is shut up tight. God gives Joshua a strange plan. For six days the army marches once around the city in silence. Seven priests carry seven **rams' horns** ahead of the ark. On the seventh day they circle seven times, the horns sound, and the people give a great shout. The wall collapses, and they charge straight in.",
+    "Did it happen like this? At Tell es-Sultan, the mound of ancient Jericho, John Garstang dug in the 1930s. He found fallen walls and dated them to about 1400 BC. In the 1950s Kathleen Kenyon dated the same destruction to the end of the Middle Bronze Age, about 1550 BC, and found little from Joshua's time.",
+    "The debate goes on. Bryant Wood has argued for Garstang's date. Lorenzo Nigro's team has found a small Late Bronze town whose upper layers were later cut away, but he warns against looking for the Bible story in the ground. Many scholars read the account as theology, not a battle report."
+  ],
+  "heads": ["What the ground says", "A debate still open"],
+  "verses": ["Josh 6:1-20", "Josh 6:20-21", "Josh 6:26-27"],
+  "deeper": [
+    "After Jericho falls, Joshua lays a curse on anyone who rebuilds it: it will cost him his firstborn and his youngest son. In the days of King Ahab, a man named Hiel rebuilds it and loses both (Josh 6:26; 1Kgs 16:34).",
+    "Jericho is one of the oldest towns in the world. Its first stone wall and tower were built in the Neolithic period, thousands of years before Joshua, according to Kenyon's dig.",
+    "Hebrews draws the lesson of faith: by faith the walls of Jericho fell, after the people had marched around them for seven days (Heb 11:30). The African American spiritual Joshua Fit the Battle of Jericho turned it into a song of hope."
+  ],
+  "quotes": [
+    {
+      "ref": "Josh 6:20",
+      "translation": "BSB",
+      "text": "So when the rams’ horns sounded, the people shouted. When they heard the blast of the horn, the people gave a great shout, and the wall collapsed. Then all the people charged straight into the city and captured it."
+    },
+    {
+      "ref": "Josh 6:16",
+      "translation": "BSB",
+      "text": "After the seventh time around, the priests blew the horns, and Joshua commanded the people, “Shout! For the LORD has given you the city!"
+    },
+    {
+      "ref": "Josh 6:2",
+      "translation": "BSB",
+      "text": "And the LORD said to Joshua, “Behold, I have delivered Jericho into your hand, along with its king and its mighty men of valor.",
+      "speech": [
+        {
+          "who": "god",
+          "text": "Behold, I have delivered Jericho into your hand, along with its king and its mighty men of valor."
+        }
+      ]
+    }
+  ],
+  "whereToRead": ["Josh 6:1-27", "Heb 11:30"],
+  "claims": [
+    {
+      "text": "Israel marched around Jericho once a day for six days and seven times on the seventh day.",
+      "certainty": "scripture",
+      "refs": ["Josh 6:3-4", "Josh 6:15"]
+    },
+    {
+      "text": "When the horns sounded and the people shouted, the wall collapsed.",
+      "certainty": "scripture",
+      "refs": ["Josh 6:20"]
+    },
+    {
+      "text": "Joshua cursed anyone who would rebuild Jericho, and Hiel later rebuilt it at the cost of his sons.",
+      "certainty": "scripture",
+      "refs": ["Josh 6:26", "1Kgs 16:34"]
+    },
+    {
+      "text": "When the walls of Jericho fell, and whether the story matches what is in the ground, is debated.",
+      "certainty": "debated",
+      "sources": ["wikipedia-tell-es-sultan", "wikipedia-fall-of-jericho"],
+      "positions": [
+        {
+          "label": "About 1400 BC",
+          "text": "John Garstang, digging in 1930 to 1936, dated fallen walls to about 1400 BC. Bryant Wood has defended a date near that.",
+          "sources": [
+            "wikipedia-john-garstang",
+            "wikipedia-bryant-wood",
+            "wikipedia-fall-of-jericho"
+          ]
+        },
+        {
+          "label": "Much earlier",
+          "text": "Kathleen Kenyon, digging in 1952 to 1958, dated the destruction to the end of the Middle Bronze Age; radiocarbon dates for it fall about 1617 to 1530 BC.",
+          "sources": ["wikipedia-kathleen-kenyon", "wikipedia-tell-es-sultan"]
+        },
+        {
+          "label": "A small later town",
+          "text": "Lorenzo Nigro's team reports a Late Bronze settlement whose top layers were cut away in the Iron Age, but he says the Bible account should not be expected to match the ground literally.",
+          "sources": ["wikipedia-fall-of-jericho"]
+        }
+      ]
+    },
+    {
+      "text": "Most scholars read the Jericho story mainly as theology written long after the events, though a minority treat it as history.",
+      "certainty": "debated",
+      "sources": ["wikipedia-fall-of-jericho"],
+      "positions": [
+        {
+          "label": "Theology first",
+          "text": "Many scholars think the book was written centuries later to teach obedience to the covenant, and hold that it has little value as history.",
+          "sources": ["wikipedia-fall-of-jericho"]
+        },
+        {
+          "label": "A real conquest",
+          "text": "A minority of scholars hold that an Israelite conquest of Jericho may have taken place, often dated to the 13th century BC.",
+          "sources": ["wikipedia-fall-of-jericho"]
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "passages": ["Josh 6:1-27"],
+    "people": ["joshua", "rahab"],
+    "places": ["jericho"],
+    "themes": ["faith", "promise"]
+  },
+  "card": {
+    "summary": "Israel marches around Jericho for seven days, the horns sound, the people shout and the wall falls. Archaeologists still debate when.",
+    "quote": 0
+  },
+  "status": "draft"
+}

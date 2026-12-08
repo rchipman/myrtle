@@ -1,0 +1,44 @@
+{
+  "kind": "place",
+  "id": "debir",
+  "name": "Debir",
+  "say": {
+    "respell": "DEE-bur"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "דְּבִיר",
+    "translit": "Devir"
+  },
+  "aliases": ["Kiriath-sepher"],
+  "placeholder": "place-israel",
+  "summary": "A town in the hill country of Judah, once called Kiriath-sepher. Othniel captured it and won Acsah as his wife.",
+  "claims": [
+    {
+      "text": "Debir was formerly called Kiriath-sepher.",
+      "certainty": "scripture",
+      "refs": ["Josh 15:15"]
+    },
+    {
+      "text": "Othniel captured Debir and married Caleb's daughter Acsah.",
+      "certainty": "scripture",
+      "refs": ["Josh 15:16-17"]
+    },
+    {
+      "text": "Joshua took Debir in the southern campaign.",
+      "certainty": "scripture",
+      "refs": ["Josh 10:38-39"]
+    }
+  ],
+  "tags": {
+    "passages": ["Josh 10:38-39", "Josh 15:15-17"],
+    "people": ["othniel", "achsah", "caleb"]
+  },
+  "location": {
+    "lat": 31.43209,
+    "lon": 35.01485,
+    "confidence": "likely",
+    "sources": ["openbible-geocoding"]
+  },
+  "status": "draft"
+}

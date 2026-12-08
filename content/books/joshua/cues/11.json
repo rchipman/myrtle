@@ -1,0 +1,69 @@
+{
+  "cues": [
+    {
+      "at": "1-9",
+      "to": "event:battle-of-merom"
+    },
+    {
+      "at": "10-15",
+      "to": "event:hazor-burned"
+    },
+    {
+      "at": "16-23",
+      "to": "name:anak"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-5",
+      "title": "The northern kings gather",
+      "place": "hazor",
+      "cast": ["jabin-josh-11-1"],
+      "notes": [
+        {
+          "at": "4",
+          "text": "“As numerous as the sand on the seashore” is the same picture God used in His promise to Abraham."
+        }
+      ]
+    },
+    {
+      "at": "6-9",
+      "title": "At the waters of Merom",
+      "place": "merom",
+      "cast": ["joshua"],
+      "notes": [
+        {
+          "at": "6",
+          "text": "Hamstringing cut a tendon in a horse’s leg so it could no longer be used in war. Deuteronomy warns Israel’s kings not to pile up horses (Deuteronomy 17:16)."
+        }
+      ]
+    },
+    {
+      "at": "10-15",
+      "title": "Hazor is burned",
+      "place": "hazor",
+      "cast": ["joshua"],
+      "notes": [
+        {
+          "at": "10",
+          "text": "For centuries Hazor was the largest walled city in the region. Its ruins are the largest dig site in northern Israel."
+        }
+      ]
+    },
+    {
+      "at": "16-23",
+      "title": "A long war",
+      "cast": ["joshua"],
+      "notes": [
+        {
+          "at": "18",
+          "text": "“Joshua waged war against all these kings for a long time.” Caleb’s age in chapter 14 suggests about seven years."
+        },
+        {
+          "at": "22",
+          "text": "The Anakim survived only in Gaza, Gath and Ashdod. Goliath came from Gath (1 Samuel 17:4)."
+        }
+      ]
+    }
+  ]
+}

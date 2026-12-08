@@ -1,0 +1,54 @@
+{
+  "id": "stones-from-the-jordan-quiz",
+  "idea": "stones-from-the-jordan",
+  "book": "joshua",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What happened when the priests' feet touched the Jordan?",
+      "choices": [
+        "A storm began",
+        "The water stopped and piled up upstream",
+        "The ark floated",
+        "The river turned red"
+      ],
+      "answer": 1,
+      "explanation": "The flowing water stood still. It backed up as far upstream as Adam.",
+      "ref": "Josh 3:16",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "How many stones were carried out of the river?",
+      "choices": ["Seven", "Ten", "Twelve", "Forty"],
+      "answer": 2,
+      "explanation": "Take up for yourselves twelve stones from the middle of the Jordan.",
+      "ref": "Josh 4:3",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "Who were the stones mainly for?",
+      "choices": [
+        "The kings of Canaan",
+        "Future children who would ask what they meant",
+        "The priests only",
+        "Moses' grave"
+      ],
+      "answer": 1,
+      "explanation": "When your children ask, What do these stones mean to you? you are to tell them the waters were cut off.",
+      "ref": "Josh 4:6-7",
+      "page": 2
+    },
+    {
+      "id": "q4",
+      "prompt": "Where did Joshua set up the twelve stones?",
+      "choices": ["Jericho", "Gilgal", "Shiloh", "Mount Nebo"],
+      "answer": 1,
+      "explanation": "And there at Gilgal Joshua set up the twelve stones they had taken from the Jordan.",
+      "ref": "Josh 4:20",
+      "page": 2
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,42 @@
+{
+  "id": "joshua-chapter-20",
+  "book": "joshua",
+  "chapter": 20,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What were the cities of refuge for?",
+      "choices": [
+        "Anyone who killed someone unintentionally",
+        "Foreigners in the land",
+        "The priests' families",
+        "Storing the harvest"
+      ],
+      "answer": 0,
+      "explanation": "Anyone who kills another unintentionally or accidentally may flee there.",
+      "ref": "Josh 20:3"
+    },
+    {
+      "id": "q2",
+      "prompt": "Until whose death did the manslayer stay in the city?",
+      "choices": ["The high priest", "The king", "The avenger", "Joshua"],
+      "answer": 0,
+      "explanation": "He stays in that city until the death of the high priest serving at that time.",
+      "ref": "Josh 20:6"
+    },
+    {
+      "id": "q3",
+      "prompt": "Where did the manslayer state his case?",
+      "choices": [
+        "At the entrance of the city gate, to the elders",
+        "Before the ark",
+        "At the Jordan",
+        "Before Joshua at Shiloh"
+      ],
+      "answer": 0,
+      "explanation": "He is to stand at the entrance of the city gate and state his case before the elders.",
+      "ref": "Josh 20:4"
+    }
+  ],
+  "status": "draft"
+}

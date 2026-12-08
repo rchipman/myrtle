@@ -1,0 +1,44 @@
+{
+  "kind": "person",
+  "id": "rahab",
+  "name": "Rahab",
+  "aliases": [],
+  "say": {
+    "respell": "RAY-hab"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "רָחָב",
+    "translit": "Raḥav"
+  },
+  "placeholder": "woman-patriarchs",
+  "summary": "A woman of Jericho who hid Joshua's spies and confessed the LORD as God. Her family was spared, and Matthew lists her among Jesus' ancestors.",
+  "claims": [
+    {
+      "text": "Rahab hid the two spies and let them down from her window by a rope.",
+      "certainty": "scripture",
+      "refs": ["Josh 2:1-15"]
+    },
+    {
+      "text": "She tied a scarlet cord in her window, and her family was spared when Jericho fell.",
+      "certainty": "scripture",
+      "refs": ["Josh 2:21", "Josh 6:22-25"]
+    },
+    {
+      "text": "The New Testament names her among the ancestors of Jesus and as an example of faith.",
+      "certainty": "scripture",
+      "refs": ["Matt 1:5", "Heb 11:31", "Jas 2:25"]
+    },
+    {
+      "text": "The Hebrew calls her a prostitute; some rabbinic sources, following the Targum, call her an innkeeper, and the Talmud says she later married Joshua.",
+      "certainty": "tradition",
+      "sources": ["wikipedia-rahab", "talmud-megillah-14b"]
+    }
+  ],
+  "tags": {
+    "passages": ["Josh 2:1-24", "Josh 6:17-25"],
+    "people": ["joshua"],
+    "places": ["jericho"]
+  },
+  "status": "draft"
+}

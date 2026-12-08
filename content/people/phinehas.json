@@ -1,0 +1,39 @@
+{
+  "kind": "person",
+  "id": "phinehas",
+  "name": "Phinehas",
+  "aliases": [],
+  "say": {
+    "respell": "FIN-ee-us"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "פִּינְחָס",
+    "translit": "Pinḥas"
+  },
+  "placeholder": "man-patriarchs",
+  "summary": "Eleazar's son, a priest known for his zeal. In Joshua he leads the delegation that stops a war over the altar by the Jordan.",
+  "claims": [
+    {
+      "text": "Phinehas stopped the plague at Peor and was promised a lasting priesthood.",
+      "certainty": "scripture",
+      "refs": ["Num 25:7-13"]
+    },
+    {
+      "text": "Phinehas led the leaders who questioned the eastern tribes about their altar, and he accepted their answer.",
+      "certainty": "scripture",
+      "refs": ["Josh 22:13-31"]
+    },
+    {
+      "text": "Phinehas was a priest, the grandson of Aaron.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-phinehas"]
+    }
+  ],
+  "tags": {
+    "passages": ["Num 25:6-13", "Josh 22:13-34"],
+    "people": ["eleazar"],
+    "places": ["shiloh"]
+  },
+  "status": "draft"
+}

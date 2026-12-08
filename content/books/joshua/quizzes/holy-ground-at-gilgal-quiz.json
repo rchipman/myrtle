@@ -1,0 +1,59 @@
+{
+  "id": "holy-ground-at-gilgal-quiz",
+  "idea": "holy-ground-at-gilgal",
+  "book": "joshua",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What did God say he had rolled away at Gilgal?",
+      "choices": [
+        "The stone of a tomb",
+        "The reproach of Egypt",
+        "The walls of Jericho",
+        "The clouds"
+      ],
+      "answer": 1,
+      "explanation": "Today I have rolled away the reproach of Egypt from you. So that place has been called Gilgal.",
+      "ref": "Josh 5:9",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What happened the day after Israel ate the produce of the land?",
+      "choices": [
+        "The manna stopped",
+        "The ark was captured",
+        "The Jordan flooded",
+        "Moses returned"
+      ],
+      "answer": 0,
+      "explanation": "The day after they had eaten from the produce of the land, the manna ceased.",
+      "ref": "Josh 5:12",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "How did the Commander answer: are you for us or for our enemies?",
+      "choices": ["For you", "For your enemies", "Neither", "He said nothing"],
+      "answer": 2,
+      "explanation": "Neither, He replied. I have now come as Commander of the LORD's army.",
+      "ref": "Josh 5:14",
+      "page": 3
+    },
+    {
+      "id": "q4",
+      "prompt": "What was Joshua told to do on holy ground?",
+      "choices": [
+        "Build an altar",
+        "Take off his sandals",
+        "Blow a trumpet",
+        "Wash his hands"
+      ],
+      "answer": 1,
+      "explanation": "Take off your sandals, for the place where you are standing is holy.",
+      "ref": "Josh 5:15",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

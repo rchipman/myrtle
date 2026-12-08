@@ -1,0 +1,45 @@
+{
+  "cues": [
+    {
+      "at": "1-8",
+      "to": "name:levi"
+    },
+    {
+      "at": "9-42",
+      "to": "name:aaron"
+    },
+    {
+      "at": "43-45",
+      "to": "idea:not-one-promise-failed"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-8",
+      "title": "The Levites claim their towns",
+      "place": "shiloh",
+      "cast": ["eleazar", "joshua"],
+      "notes": [
+        {
+          "at": "3",
+          "text": "Jacob had said Levi would be scattered in Israel (Genesis 49:7). Here the scattering becomes a gift: Levites live in towns across every tribe."
+        }
+      ]
+    },
+    {
+      "at": "9-42",
+      "title": "Forty-eight towns",
+      "place": "shiloh",
+      "notes": [
+        {
+          "at": "19",
+          "text": "Aaron’s descendants, the priests, received thirteen towns, all in Judah, Simeon and Benjamin, near where the temple would later stand."
+        }
+      ]
+    },
+    {
+      "at": "43-45",
+      "title": "Not one promise failed"
+    }
+  ]
+}

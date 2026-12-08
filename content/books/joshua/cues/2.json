@@ -1,0 +1,68 @@
+{
+  "cues": [
+    {
+      "at": "1-7",
+      "to": "event:spies-at-rahabs-house"
+    },
+    {
+      "at": "8-14",
+      "to": "name:rahab"
+    },
+    {
+      "at": "15-21",
+      "to": "idea:rahab-and-the-scarlet-cord"
+    },
+    {
+      "at": "22-24",
+      "to": "name:joshua"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-7",
+      "title": "Spies in Rahab’s house",
+      "place": "jericho",
+      "cast": ["rahab"],
+      "notes": [
+        {
+          "at": "6",
+          "text": "Stalks of flax were laid on flat roofs to dry in the sun. The fiber was later spun into linen."
+        }
+      ]
+    },
+    {
+      "at": "8-14",
+      "title": "What Rahab had heard",
+      "place": "jericho",
+      "cast": ["rahab"],
+      "notes": [
+        {
+          "at": "10",
+          "text": "The news Rahab repeats was forty years old: the crossing of the Red Sea, and the recent defeat of Sihon and Og east of the Jordan."
+        }
+      ]
+    },
+    {
+      "at": "15-21",
+      "title": "Down the wall by a rope",
+      "place": "jericho",
+      "cast": ["rahab"],
+      "notes": [
+        {
+          "at": "15",
+          "text": "Her house was built into the city wall, so a window opened to the outside."
+        },
+        {
+          "at": "21",
+          "text": "Matthew’s Gospel names Rahab as the mother of Boaz, and so an ancestor of King David and of Jesus (Matthew 1:5)."
+        }
+      ]
+    },
+    {
+      "at": "22-24",
+      "title": "The spies report back",
+      "place": "shittim",
+      "cast": ["joshua"]
+    }
+  ]
+}

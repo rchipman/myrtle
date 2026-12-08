@@ -1,0 +1,47 @@
+{
+  "id": "joshua-chapter-2",
+  "book": "joshua",
+  "chapter": 2,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Where did Rahab hide the two spies?",
+      "choices": [
+        "In a cave in the hills",
+        "Among stalks of flax on her roof",
+        "In the city gate",
+        "In a well"
+      ],
+      "answer": 1,
+      "explanation": "She had taken them up to the roof and hidden them among the stalks of flax.",
+      "ref": "Josh 2:6"
+    },
+    {
+      "id": "q2",
+      "prompt": "How long did Rahab tell the spies to hide in the hill country?",
+      "choices": [
+        "One night",
+        "Three days",
+        "Seven days",
+        "Until the next new moon"
+      ],
+      "answer": 1,
+      "explanation": "She told them to hide in the hill country for three days until the pursuers returned.",
+      "ref": "Josh 2:16"
+    },
+    {
+      "id": "q3",
+      "prompt": "What sign was Rahab to tie in her window?",
+      "choices": [
+        "A white cloth",
+        "A scarlet cord",
+        "A lamp",
+        "A branch of palm"
+      ],
+      "answer": 1,
+      "explanation": "She was to tie this scarlet cord in the window through which she let them down.",
+      "ref": "Josh 2:18"
+    }
+  ],
+  "status": "draft"
+}

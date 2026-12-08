@@ -1,0 +1,39 @@
+{
+  "kind": "person",
+  "id": "othniel",
+  "name": "Othniel",
+  "aliases": [],
+  "say": {
+    "respell": "OTH-nee-ul"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "עׇתְנִיאֵל",
+    "translit": "ʿOtniʾel"
+  },
+  "placeholder": "man-patriarchs",
+  "summary": "Caleb's nephew, who captured Debir and married Acsah. He later became the first of the judges of Israel.",
+  "claims": [
+    {
+      "text": "Othniel son of Kenaz captured Debir and married Caleb's daughter Acsah.",
+      "certainty": "scripture",
+      "refs": ["Josh 15:17"]
+    },
+    {
+      "text": "The Spirit of the LORD came on Othniel, and he rescued Israel from the king of Aram.",
+      "certainty": "scripture",
+      "refs": ["Judg 3:9-11"]
+    },
+    {
+      "text": "Othniel is presented as the first judge of Israel.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-othniel"]
+    }
+  ],
+  "tags": {
+    "passages": ["Josh 15:15-19", "Judg 3:7-11"],
+    "people": ["caleb", "achsah"],
+    "places": ["debir"]
+  },
+  "status": "draft"
+}

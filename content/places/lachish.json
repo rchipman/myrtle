@@ -1,0 +1,44 @@
+{
+  "kind": "place",
+  "id": "lachish",
+  "name": "Lachish",
+  "say": {
+    "respell": "LAY-kish"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "לָכִישׁ",
+    "translit": "Lakhish"
+  },
+  "aliases": [],
+  "placeholder": "place-israel",
+  "summary": "A fortified city in the lowlands of Judah. Its king joined the five kings against Gibeon, and Joshua took it on the second day.",
+  "claims": [
+    {
+      "text": "The king of Lachish joined Adoni-zedek against Gibeon.",
+      "certainty": "scripture",
+      "refs": ["Josh 10:3-5"]
+    },
+    {
+      "text": "Joshua captured Lachish on the second day of the siege.",
+      "certainty": "scripture",
+      "refs": ["Josh 10:31-32"]
+    },
+    {
+      "text": "Lachish is identified with Tel Lachish. It appears as Lakisha, a Canaanite city-state, in the Amarna letters of the 14th century BC.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-tel-lachish"]
+    }
+  ],
+  "tags": {
+    "passages": ["Josh 10:3-5", "Josh 10:31-35"],
+    "people": ["joshua", "adoni-zedek"]
+  },
+  "location": {
+    "lat": 31.565278,
+    "lon": 34.849167,
+    "confidence": "certain",
+    "sources": ["openbible-geocoding"]
+  },
+  "status": "draft"
+}

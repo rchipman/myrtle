@@ -1,0 +1,59 @@
+{
+  "id": "the-walls-of-jericho-quiz",
+  "idea": "the-walls-of-jericho",
+  "book": "joshua",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "How many times did Israel march around Jericho on the seventh day?",
+      "choices": ["Once", "Three times", "Seven times", "Twelve times"],
+      "answer": 2,
+      "explanation": "On the seventh day they marched around the city seven times in the same manner.",
+      "ref": "Josh 6:15",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What did the priests carry in front of the ark?",
+      "choices": [
+        "Seven rams' horns",
+        "Twelve stones",
+        "Burning torches",
+        "Swords"
+      ],
+      "answer": 0,
+      "explanation": "Have seven priests carry seven rams' horns in front of the ark.",
+      "ref": "Josh 6:4",
+      "page": 1
+    },
+    {
+      "id": "q3",
+      "prompt": "Kathleen Kenyon dated the destruction of Jericho's walls to about when?",
+      "choices": [
+        "About 1400 BC",
+        "About 1550 BC, at the end of the Middle Bronze Age",
+        "About 600 BC",
+        "About AD 70"
+      ],
+      "answer": 1,
+      "explanation": "Kenyon dated the destruction to the end of the Middle Bronze Age, earlier than Joshua's time.",
+      "ref": "Josh 6:20",
+      "page": 2
+    },
+    {
+      "id": "q4",
+      "prompt": "What did Joshua say would happen to anyone who rebuilt Jericho?",
+      "choices": [
+        "He would become king",
+        "It would cost him his firstborn and his youngest",
+        "He would be rich",
+        "Nothing"
+      ],
+      "answer": 1,
+      "explanation": "At the cost of his firstborn he will lay its foundations; at the cost of his youngest he will set up its gates.",
+      "ref": "Josh 6:26",
+      "page": 4
+    }
+  ],
+  "status": "draft"
+}

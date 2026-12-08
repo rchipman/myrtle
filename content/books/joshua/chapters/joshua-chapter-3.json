@@ -1,0 +1,42 @@
+{
+  "id": "joshua-chapter-3",
+  "book": "joshua",
+  "chapter": 3,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "How far from the ark were the people told to keep?",
+      "choices": [
+        "About two hundred cubits",
+        "About two thousand cubits",
+        "About a mile",
+        "A day's walk"
+      ],
+      "answer": 1,
+      "explanation": "Keep a distance of about two thousand cubits between yourselves and the ark, so you can see the way to go.",
+      "ref": "Josh 3:4"
+    },
+    {
+      "id": "q2",
+      "prompt": "What season was it when Israel crossed the Jordan?",
+      "choices": [
+        "Winter, when the river was frozen",
+        "Harvest, when the river was at flood stage",
+        "The dry summer, when the river was low",
+        "The festival of booths"
+      ],
+      "answer": 1,
+      "explanation": "The Jordan overflows all its banks during the harvest season.",
+      "ref": "Josh 3:15"
+    },
+    {
+      "id": "q3",
+      "prompt": "How many men were chosen, one from each tribe?",
+      "choices": ["Seven", "Ten", "Twelve", "Seventy"],
+      "answer": 2,
+      "explanation": "Joshua told them to choose twelve men from the tribes of Israel, one from each tribe.",
+      "ref": "Josh 3:12"
+    }
+  ],
+  "status": "draft"
+}

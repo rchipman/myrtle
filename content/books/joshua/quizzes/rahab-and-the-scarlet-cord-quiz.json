@@ -1,0 +1,59 @@
+{
+  "id": "rahab-and-the-scarlet-cord-quiz",
+  "idea": "rahab-and-the-scarlet-cord",
+  "book": "joshua",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Where did Rahab hide the two spies?",
+      "choices": [
+        "In a cave outside the city",
+        "Under stalks of flax on her roof",
+        "In the king's storeroom",
+        "In a well"
+      ],
+      "answer": 1,
+      "explanation": "Rahab had taken them up to the roof and hidden them among the stalks of flax.",
+      "ref": "Josh 2:6",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What did Rahab say about the LORD?",
+      "choices": [
+        "He is the god of the desert only",
+        "He is God in the heavens above and on the earth below",
+        "He is weaker than the gods of Jericho",
+        "She had never heard of him"
+      ],
+      "answer": 1,
+      "explanation": "The LORD your God is God in the heavens above and on the earth below.",
+      "ref": "Josh 2:11",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "What was Rahab to tie in her window?",
+      "choices": ["A white flag", "A scarlet cord", "A ram's horn", "A lamp"],
+      "answer": 1,
+      "explanation": "Tie this scarlet cord in the window through which you let us down.",
+      "ref": "Josh 2:18",
+      "page": 3
+    },
+    {
+      "id": "q4",
+      "prompt": "How did the spies get out of Jericho?",
+      "choices": [
+        "Through the main gate at noon",
+        "Rahab let them down by a rope through her window",
+        "They dug a tunnel",
+        "They swam across a moat"
+      ],
+      "answer": 1,
+      "explanation": "Rahab let them down by a rope through the window, since her house was built into the city wall.",
+      "ref": "Josh 2:15",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

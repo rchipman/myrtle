@@ -1,0 +1,42 @@
+{
+  "id": "joshua-chapter-1",
+  "book": "joshua",
+  "chapter": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "How many days did Joshua tell the officers the people had before crossing the Jordan?",
+      "choices": ["Three days", "Seven days", "Forty days", "One day"],
+      "answer": 0,
+      "explanation": "Within three days they would cross the Jordan to take possession of the land.",
+      "ref": "Josh 1:11"
+    },
+    {
+      "id": "q2",
+      "prompt": "Which tribes did Joshua remind of their promise to cross over armed with their brothers?",
+      "choices": [
+        "Judah and Benjamin",
+        "Reuben, Gad and half of Manasseh",
+        "Ephraim and Manasseh",
+        "Levi and Simeon"
+      ],
+      "answer": 1,
+      "explanation": "Joshua spoke to the Reubenites, the Gadites and the half-tribe of Manasseh, who had land east of the Jordan.",
+      "ref": "Josh 1:12-14"
+    },
+    {
+      "id": "q3",
+      "prompt": "What did God tell Joshua not to let depart from his mouth?",
+      "choices": [
+        "The names of the tribes",
+        "This Book of the Law",
+        "The song of Moses",
+        "The words of the spies"
+      ],
+      "answer": 1,
+      "explanation": "This Book of the Law must not depart from your mouth; meditate on it day and night.",
+      "ref": "Josh 1:8"
+    }
+  ],
+  "status": "draft"
+}

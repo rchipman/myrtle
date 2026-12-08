@@ -1,0 +1,58 @@
+{
+  "cues": [
+    {
+      "at": "1-9",
+      "to": "word:circumcision"
+    },
+    {
+      "at": "10-12",
+      "to": "word:passover"
+    },
+    {
+      "at": "13-15",
+      "to": "idea:holy-ground-at-gilgal"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1",
+      "title": "Fear spreads west of the Jordan"
+    },
+    {
+      "at": "2-9",
+      "title": "A new generation circumcised",
+      "place": "gilgal",
+      "cast": ["joshua"],
+      "notes": [
+        {
+          "at": "9",
+          "text": "Gilgal sounds like the Hebrew verb for “roll,” as in “I have rolled away the reproach of Egypt.”"
+        }
+      ]
+    },
+    {
+      "at": "10-12",
+      "title": "The first Passover in the land",
+      "place": "gilgal",
+      "cast": ["israel"],
+      "notes": [
+        {
+          "at": "12",
+          "text": "After forty years, the manna stopped the day after the people ate the grain of Canaan."
+        }
+      ]
+    },
+    {
+      "at": "13-15",
+      "title": "The Commander of the LORD’s army",
+      "place": "jericho",
+      "cast": ["joshua"],
+      "notes": [
+        {
+          "at": "15",
+          "text": "Moses heard almost the same words at the burning bush: take off your sandals, for the ground is holy (Exodus 3:5)."
+        }
+      ]
+    }
+  ]
+}

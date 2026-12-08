@@ -1,0 +1,36 @@
+{
+  "cues": [
+    {
+      "at": "1-5",
+      "to": "word:casting-lots"
+    },
+    {
+      "at": "6-15",
+      "to": "idea:calebs-mountain"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-5",
+      "title": "Land by lot",
+      "place": "gilgal",
+      "cast": ["joshua", "eleazar"]
+    },
+    {
+      "at": "6-15",
+      "title": "Caleb asks for his mountain",
+      "place": "gilgal",
+      "cast": ["caleb", "joshua"],
+      "notes": [
+        {
+          "at": "10",
+          "text": "Caleb was forty at Kadesh and is now eighty-five, so about forty-five years have passed since the spies went out."
+        },
+        {
+          "at": "15",
+          "text": "Hebron’s older name, Kiriath-arba, means “town of Arba.”"
+        }
+      ]
+    }
+  ]
+}

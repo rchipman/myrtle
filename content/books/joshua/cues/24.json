@@ -1,0 +1,70 @@
+{
+  "cues": [
+    {
+      "at": "1-13",
+      "to": "name:terah"
+    },
+    {
+      "at": "14-28",
+      "to": "idea:as-for-me-and-my-house"
+    },
+    {
+      "at": "29-31",
+      "to": "event:joshua-dies"
+    },
+    {
+      "at": "32-33",
+      "to": "name:joseph"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-13",
+      "title": "The story told again",
+      "place": "shechem",
+      "cast": ["joshua"],
+      "notes": [
+        {
+          "at": "2",
+          "text": "Joshua says Abraham’s father Terah served other gods beyond the Euphrates. Genesis does not say this."
+        }
+      ]
+    },
+    {
+      "at": "14-28",
+      "title": "Choose this day",
+      "place": "shechem",
+      "cast": ["joshua", "israel"],
+      "notes": [
+        {
+          "at": "26",
+          "text": "Shechem is where Abraham built his first altar in Canaan (Genesis 12:6-7), so the book ends where the promise began."
+        }
+      ]
+    },
+    {
+      "at": "29-31",
+      "title": "Joshua dies",
+      "place": "timnath-heres",
+      "cast": ["joshua"],
+      "notes": [
+        {
+          "at": "29",
+          "text": "Joshua dies at 110, the same age as Joseph (Genesis 50:26)."
+        }
+      ]
+    },
+    {
+      "at": "32-33",
+      "title": "Joseph’s bones",
+      "place": "shechem",
+      "cast": ["eleazar"],
+      "notes": [
+        {
+          "at": "32",
+          "text": "Joseph had asked for his bones to be carried out of Egypt (Genesis 50:25). They are buried at last on land Jacob bought at Shechem."
+        }
+      ]
+    }
+  ]
+}

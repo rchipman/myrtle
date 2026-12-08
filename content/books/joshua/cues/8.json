@@ -1,0 +1,74 @@
+{
+  "cues": [
+    {
+      "at": "1-2",
+      "to": "god"
+    },
+    {
+      "at": "3-23",
+      "to": "idea:ambush-at-ai"
+    },
+    {
+      "at": "24-29",
+      "to": "event:ambush-at-ai"
+    },
+    {
+      "at": "30-35",
+      "to": "event:altar-on-mount-ebal"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-2",
+      "title": "Try again",
+      "place": "gilgal",
+      "cast": ["joshua"],
+      "notes": [
+        {
+          "at": "2",
+          "text": "This time the people may keep the plunder and cattle of Ai. Only at Jericho was everything devoted."
+        }
+      ]
+    },
+    {
+      "at": "3-13",
+      "title": "The ambush is set",
+      "place": "ai",
+      "cast": ["joshua"]
+    },
+    {
+      "at": "14-23",
+      "title": "The trap is sprung",
+      "place": "ai",
+      "cast": ["joshua"],
+      "notes": [
+        {
+          "at": "18",
+          "text": "The battle lance held out is like Moses’ raised hands at the battle with Amalek: Joshua does not lower it until the fight is won (verse 26)."
+        }
+      ]
+    },
+    {
+      "at": "24-29",
+      "title": "Ai is burned",
+      "place": "ai",
+      "cast": ["joshua"]
+    },
+    {
+      "at": "30-35",
+      "title": "The Law read at Mount Ebal",
+      "place": "mount-ebal",
+      "cast": ["joshua"],
+      "notes": [
+        {
+          "at": "30",
+          "text": "In 1980 Adam Zertal found a stone building on Mount Ebal and said it was Joshua’s altar. Many experts think it was an early Israelite place of worship. Whether it is this altar is disputed."
+        },
+        {
+          "at": "35",
+          "text": "Women, children and foreigners heard the Law read alongside everyone else."
+        }
+      ]
+    }
+  ]
+}

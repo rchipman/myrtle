@@ -1,0 +1,44 @@
+{
+  "id": "calebs-mountain-quiz",
+  "idea": "calebs-mountain",
+  "book": "joshua",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "How old was Caleb when he asked for his hill country?",
+      "choices": ["Forty", "Sixty", "Eighty-five", "A hundred and ten"],
+      "answer": 2,
+      "explanation": "Here I am today, eighty-five years old, still as strong today as I was the day Moses sent me out.",
+      "ref": "Josh 14:10-11",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "Which city did Joshua give to Caleb?",
+      "choices": ["Jericho", "Hebron", "Shiloh", "Gibeon"],
+      "answer": 1,
+      "explanation": "Joshua blessed Caleb son of Jephunneh and gave him Hebron as his inheritance.",
+      "ref": "Josh 14:13",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "Who captured Debir and married Acsah?",
+      "choices": ["Joshua", "Othniel", "Phinehas", "Achan"],
+      "answer": 1,
+      "explanation": "Othniel son of Caleb's brother Kenaz captured the city, and Caleb gave his daughter Acsah to him.",
+      "ref": "Josh 15:17",
+      "page": 3
+    },
+    {
+      "id": "q4",
+      "prompt": "What did Acsah ask her father for?",
+      "choices": ["Gold", "Springs of water", "A chariot", "A city"],
+      "answer": 1,
+      "explanation": "Since you have given me land in the Negev, give me springs of water as well.",
+      "ref": "Josh 15:19",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

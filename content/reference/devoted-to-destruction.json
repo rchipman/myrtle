@@ -1,0 +1,61 @@
+{
+  "id": "devoted-to-destruction",
+  "kind": "custom",
+  "placeholder": "artifact-altar",
+  "term": "devoted to destruction",
+  "forms": [
+    "devoted to the LORD for destruction",
+    "devote them to complete destruction",
+    "devoted things",
+    "devoted it to destruction",
+    "devoted them to destruction"
+  ],
+  "summary": "Herem in Hebrew: something given over wholly to God, which no one may keep. In war it meant a city and its people were destroyed, not taken.",
+  "body": [
+    "The Hebrew word is herem. At root it means something set apart for God that can never be bought back: in Leviticus a devoted field or animal is \"most holy to the LORD.\" In Joshua the word is used of whole cities. At Jericho the people and animals were to be killed and the silver, gold, bronze and iron went to the LORD’s treasury; no one could keep any plunder, which is why Achan’s theft brought disaster.",
+    "Israel was not the only people to speak this way. About 840 BC King Mesha of Moab wrote on a stone that he took the town of Nebo and killed its people, \"for I had devoted them to destruction\" for his god.",
+    "Jewish readers have long wrestled with it. The Talmud says the Canaanites were first given the chance to leave the land. Maimonides taught that Joshua offered them three choices: to flee, to make peace, or to fight. Rabbi Joshua ben Hananiah, near the end of the first century, ruled that the seven nations could no longer be identified, so the command could not be applied again.",
+    "Christian readers have also differed. According to Christian Hofreiter, Augustine, Thomas Aquinas and John Calvin read these passages as real events that God commanded, while Origen put the spiritual reading first: the enemies to be destroyed were sins. Some modern scholars, among them Kenneth Kitchen, point out that ancient war reports often used sweeping language that was not meant to be taken literally."
+  ],
+  "refs": ["Lev 27:28", "Deut 20:17", "Josh 6:17-19", "Josh 7:1"],
+  "claims": [
+    {
+      "text": "Everything devoted to the LORD was most holy and could not be sold or redeemed.",
+      "certainty": "scripture",
+      "refs": ["Lev 27:28"]
+    },
+    {
+      "text": "Jericho and everything in it was to be devoted to the LORD for destruction, except Rahab and those in her house.",
+      "certainty": "scripture",
+      "refs": ["Josh 6:17"]
+    },
+    {
+      "text": "King Mesha of Moab used the same idea on his stele, saying he killed the people of Nebo because he had devoted them to destruction for his god.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-herem", "wikipedia-mesha-stele"]
+    },
+    {
+      "text": "How readers should understand the destruction commanded in Joshua is debated.",
+      "certainty": "debated",
+      "sources": ["wikipedia-herem"],
+      "positions": [
+        {
+          "label": "Not absolute",
+          "text": "Maimonides taught that Joshua offered the Canaanites three choices: to flee, to make peace, or to fight; the Talmud says they were first given a chance to leave.",
+          "sources": ["wikipedia-herem"]
+        },
+        {
+          "label": "Real events, commanded",
+          "text": "According to Christian Hofreiter, Augustine, Aquinas and Calvin defended reading these passages as real events God commanded.",
+          "sources": ["wikipedia-herem"]
+        },
+        {
+          "label": "War rhetoric",
+          "text": "Kenneth Kitchen argued that sweeping language of total destruction was a regular feature of ancient war reports.",
+          "sources": ["wikipedia-herem"]
+        }
+      ]
+    }
+  ],
+  "status": "draft"
+}

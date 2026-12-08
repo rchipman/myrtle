@@ -1,0 +1,39 @@
+{
+  "kind": "person",
+  "id": "achsah",
+  "name": "Acsah",
+  "aliases": ["Achsah"],
+  "say": {
+    "respell": "AK-suh"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "עַכְסָה",
+    "translit": "ʿAkhsah"
+  },
+  "placeholder": "woman-patriarchs",
+  "summary": "Caleb's daughter, given in marriage to Othniel. She asked her father for springs of water to go with her dry land, and got them.",
+  "claims": [
+    {
+      "text": "Caleb gave his daughter Acsah to Othniel, who captured Debir.",
+      "certainty": "scripture",
+      "refs": ["Josh 15:16-17"]
+    },
+    {
+      "text": "Acsah asked Caleb for springs, and he gave her the upper and lower springs.",
+      "certainty": "scripture",
+      "refs": ["Josh 15:18-19", "Judg 1:12-15"]
+    },
+    {
+      "text": "Her name comes from the Hebrew word for an anklet.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-achsah"]
+    }
+  ],
+  "tags": {
+    "passages": ["Josh 15:16-19", "Judg 1:12-15"],
+    "people": ["caleb", "othniel"],
+    "places": ["debir"]
+  },
+  "status": "draft"
+}

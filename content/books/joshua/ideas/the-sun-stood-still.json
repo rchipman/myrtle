@@ -1,0 +1,107 @@
+{
+  "id": "the-sun-stood-still",
+  "book": "joshua",
+  "arc": "taking-the-land",
+  "order": 6,
+  "title": "The sun stood still",
+  "body": [
+    "Joshua catches the five kings' armies at Gibeon and chases them down the pass of Beth-horon. The LORD throws down huge hailstones, and more die from hail than from swords. Then Joshua speaks before all Israel: O sun, stand still over Gibeon, O moon, over the Valley of Aijalon.",
+    "The sun stops in the middle of the sky for about a full day. The book quotes an older source, the **Book of Jashar**, now lost. There has been no day like it, it says, when the LORD listened to the voice of a man. The five kings hide in a cave at Makkedah and are caught and killed.",
+    "Readers have long asked what happened. Josephus said the day was lengthened. Galileo used the verse to argue that the Bible speaks in everyday language. In 2017 two Cambridge scientists suggested an eclipse, which they dated to 1207 BC, reading the Hebrew as the sun stopped shining."
+  ],
+  "heads": ["The Book of Jashar", "How readers explain it"],
+  "verses": ["Josh 10:6-11", "Josh 10:12-15", "Josh 10:12-14"],
+  "deeper": [
+    "The Book of Jashar, or the Upright, is also quoted in 2 Samuel for David's lament over Saul and Jonathan (2Sam 1:18). Rashi said the name points to the Torah, the book of the upright.",
+    "After the battle Joshua's commanders put their feet on the necks of the five kings, a common way of showing victory in the ancient world, before they were killed (Josh 10:24-26).",
+    "Chapter 10 ends with a sweeping summary of the southern campaign: Makkedah, Libnah, Lachish, Eglon, Hebron and Debir, all taken in one campaign because the LORD fought for Israel (Josh 10:28-42)."
+  ],
+  "quotes": [
+    {
+      "ref": "Josh 10:12-13",
+      "translation": "BSB",
+      "text": "“O sun, stand still over Gibeon, O moon, over the Valley of Aijalon.” So the sun stood still and the moon stopped until the nation took vengeance upon its enemies."
+    },
+    {
+      "ref": "Josh 10:11",
+      "translation": "BSB",
+      "text": "As they fled before Israel along the descent from Beth-horon to Azekah, the LORD cast down on them large hailstones from the sky, and more of them were killed by the hailstones than by the swords of the Israelites."
+    },
+    {
+      "ref": "Josh 10:42",
+      "translation": "BSB",
+      "text": "And because the LORD, the God of Israel, fought for Israel, Joshua captured all these kings and their land in one campaign."
+    }
+  ],
+  "whereToRead": ["Josh 10:1-43", "2Sam 1:17-18"],
+  "claims": [
+    {
+      "text": "The LORD threw down hailstones on the fleeing army, killing more than the swords did.",
+      "certainty": "scripture",
+      "refs": ["Josh 10:11"]
+    },
+    {
+      "text": "Joshua asked the sun to stand still over Gibeon and the moon over the Valley of Aijalon.",
+      "certainty": "scripture",
+      "refs": ["Josh 10:12"]
+    },
+    {
+      "text": "The book quotes the Book of Jashar for the sun stopping about a full day.",
+      "certainty": "scripture",
+      "refs": ["Josh 10:13"]
+    },
+    {
+      "text": "The five kings hid in the cave at Makkedah and were put to death.",
+      "certainty": "scripture",
+      "refs": ["Josh 10:16-27"]
+    },
+    {
+      "text": "Readers explain the long day in different ways.",
+      "certainty": "debated",
+      "sources": ["wikipedia-joshua-10"],
+      "positions": [
+        {
+          "label": "A lengthened day",
+          "text": "Josephus wrote that the day was lengthened and that this was recorded in the books kept in the temple.",
+          "sources": ["wikisource-whiston-antiquities-5", "wikipedia-joshua-10"]
+        },
+        {
+          "label": "Everyday language",
+          "text": "Galileo argued in his Letter to the Grand Duchess Christina (1615) that the Bible speaks in common language about the sun, not as a science textbook.",
+          "sources": [
+            "wikipedia-letter-to-christina",
+            "wikipedia-galileo-affair"
+          ]
+        },
+        {
+          "label": "An eclipse",
+          "text": "Colin Humphreys and Graeme Waddington proposed in 2017 that the text describes an annular eclipse on 30 October 1207 BC, reading the verb as stopped shining.",
+          "sources": ["cambridge-eclipse-1207", "wikipedia-joshua-10"]
+        },
+        {
+          "label": "Poetry",
+          "text": "Many scholars read the lines from the Book of Jashar as a war poem, using the language of the heavens fighting for Israel.",
+          "sources": ["wikipedia-book-of-jasher", "wikipedia-joshua-10"]
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "passages": ["Josh 10:1-43"],
+    "people": ["joshua", "adoni-zedek"],
+    "places": [
+      "gibeon",
+      "aijalon",
+      "makkedah",
+      "jerusalem",
+      "lachish",
+      "hebron"
+    ],
+    "themes": ["faith", "providence"]
+  },
+  "card": {
+    "summary": "At Gibeon Joshua asks the sun to stand still, and the day lasts until the battle is won. Readers still argue what happened.",
+    "quote": 0
+  },
+  "status": "draft"
+}

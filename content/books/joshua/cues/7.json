@@ -1,0 +1,81 @@
+{
+  "cues": [
+    {
+      "at": "1",
+      "to": "word:devoted-to-destruction"
+    },
+    {
+      "at": "2-9",
+      "to": "name:ai"
+    },
+    {
+      "at": "10-21",
+      "to": "word:casting-lots"
+    },
+    {
+      "at": "22-26",
+      "to": "event:achan-stoned"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1",
+      "title": "Someone has taken what was devoted",
+      "place": "jericho",
+      "cast": ["achan"]
+    },
+    {
+      "at": "2-5",
+      "title": "Defeat at Ai",
+      "place": "ai",
+      "notes": [
+        {
+          "at": "2",
+          "text": "Ai means “the ruin” in Hebrew. Many archaeologists have placed it at et-Tell, near Bethel, though some argue for other sites."
+        }
+      ]
+    },
+    {
+      "at": "6-9",
+      "title": "Joshua tears his clothes",
+      "place": "gilgal",
+      "cast": ["joshua"],
+      "notes": [
+        {
+          "at": "6",
+          "text": "Tearing clothes and throwing dust on the head were ways of showing grief in public."
+        }
+      ]
+    },
+    {
+      "at": "10-15",
+      "title": "The LORD answers",
+      "place": "gilgal",
+      "cast": ["joshua"]
+    },
+    {
+      "at": "16-21",
+      "title": "Achan is found",
+      "place": "gilgal",
+      "cast": ["achan", "joshua"],
+      "notes": [
+        {
+          "at": "21",
+          "text": "A cloak from Shinar was one made in Babylonia. Fifty shekels of gold weighed a little over half a kilogram."
+        }
+      ]
+    },
+    {
+      "at": "22-26",
+      "title": "The Valley of Achor",
+      "place": "achor-valley",
+      "cast": ["achan"],
+      "notes": [
+        {
+          "at": "26",
+          "text": "Achor means “trouble.” Hosea later promised the valley would become “a door of hope” (Hosea 2:15)."
+        }
+      ]
+    }
+  ]
+}

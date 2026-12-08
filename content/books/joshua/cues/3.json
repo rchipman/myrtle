@@ -1,0 +1,52 @@
+{
+  "cues": [
+    {
+      "at": "1-6",
+      "to": "word:cubit"
+    },
+    {
+      "at": "7-13",
+      "to": "god"
+    },
+    {
+      "at": "14-17",
+      "to": "event:crossing-the-jordan"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-6",
+      "title": "Follow the ark",
+      "place": "jordan",
+      "cast": ["joshua"],
+      "notes": [
+        {
+          "at": "4",
+          "text": "Two thousand cubits is a little under a kilometer. The gap kept the people back from the holy ark, and let everyone see it."
+        }
+      ]
+    },
+    {
+      "at": "7-13",
+      "title": "The LORD speaks to Joshua",
+      "place": "jordan",
+      "cast": ["joshua"]
+    },
+    {
+      "at": "14-17",
+      "title": "The river stops",
+      "place": "jordan",
+      "cast": ["joshua"],
+      "notes": [
+        {
+          "at": "15",
+          "text": "The crossing happened at harvest, when the Jordan was in flood and over its banks."
+        },
+        {
+          "at": "16",
+          "text": "The water piled up far upstream at a town called Adam. The people crossed downstream, near Jericho."
+        }
+      ]
+    }
+  ]
+}

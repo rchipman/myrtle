@@ -1,0 +1,42 @@
+{
+  "id": "joshua-chapter-7",
+  "book": "joshua",
+  "chapter": 7,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "About how many men did Israel first send against Ai?",
+      "choices": ["About 300", "About 3,000", "About 30,000", "About 300,000"],
+      "answer": 1,
+      "explanation": "About three thousand men went up, but they fled before the men of Ai.",
+      "ref": "Josh 7:4"
+    },
+    {
+      "id": "q2",
+      "prompt": "Where did Achan hide what he had taken?",
+      "choices": [
+        "In a cave",
+        "In the ground inside his tent",
+        "Among the baggage",
+        "In the ark"
+      ],
+      "answer": 1,
+      "explanation": "They are hidden in the ground inside my tent, with the silver underneath.",
+      "ref": "Josh 7:21"
+    },
+    {
+      "id": "q3",
+      "prompt": "What did Joshua and the elders do after the defeat at Ai?",
+      "choices": [
+        "They marched on Ai at once",
+        "They tore their clothes and fell facedown before the ark",
+        "They sent spies to Bethel",
+        "They went back across the Jordan"
+      ],
+      "answer": 1,
+      "explanation": "Joshua tore his clothes and fell facedown before the ark of the LORD until evening, as did the elders.",
+      "ref": "Josh 7:6"
+    }
+  ],
+  "status": "draft"
+}

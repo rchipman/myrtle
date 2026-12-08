@@ -1,0 +1,39 @@
+{
+  "kind": "person",
+  "id": "adoni-zedek",
+  "name": "Adoni-zedek",
+  "aliases": [],
+  "say": {
+    "respell": "uh-DOH-nye-ZEE-dek"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "אֲדֹנִי־צֶדֶק",
+    "translit": "Adoni-tsedeq"
+  },
+  "placeholder": "man",
+  "summary": "King of Jerusalem who led five Amorite kings against Gibeon. Joshua defeated them, and the kings were caught in a cave at Makkedah.",
+  "claims": [
+    {
+      "text": "Adoni-zedek called four kings to attack Gibeon for making peace with Israel.",
+      "certainty": "scripture",
+      "refs": ["Josh 10:1-5"]
+    },
+    {
+      "text": "The five kings hid in a cave at Makkedah and were put to death.",
+      "certainty": "scripture",
+      "refs": ["Josh 10:16-27"]
+    },
+    {
+      "text": "His name may first have meant Zedek is lord, later read as my lord is righteous.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-adonizedek"]
+    }
+  ],
+  "tags": {
+    "passages": ["Josh 10:1-27"],
+    "people": ["joshua"],
+    "places": ["jerusalem", "gibeon", "makkedah"]
+  },
+  "status": "draft"
+}

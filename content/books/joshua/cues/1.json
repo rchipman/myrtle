@@ -1,0 +1,52 @@
+{
+  "cues": [
+    {
+      "at": "1-9",
+      "to": "idea:strong-and-courageous"
+    },
+    {
+      "at": "10-11",
+      "to": "name:joshua"
+    },
+    {
+      "at": "12-18",
+      "to": "name:reuben"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-9",
+      "title": "The LORD speaks to Joshua",
+      "place": "shittim",
+      "cast": ["joshua"],
+      "notes": [
+        {
+          "at": "1",
+          "text": "Joshua has served Moses since the Exodus. He led the battle against Amalek and was one of only two spies who trusted God at Kadesh."
+        },
+        {
+          "at": "8",
+          "text": "Joshua is not told to be a great general but to keep reading the Book of the Law, day and night."
+        }
+      ]
+    },
+    {
+      "at": "10-11",
+      "title": "Three days to get ready",
+      "place": "shittim",
+      "cast": ["joshua"]
+    },
+    {
+      "at": "12-18",
+      "title": "The eastern tribes keep their word",
+      "place": "shittim",
+      "cast": ["joshua"],
+      "notes": [
+        {
+          "at": "12",
+          "text": "Reuben, Gad and half of Manasseh asked Moses for the grass land east of the Jordan. In return, their men swore to cross and fight (Numbers 32)."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "id": "strong-and-courageous-quiz",
+  "idea": "strong-and-courageous",
+  "book": "joshua",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Whose assistant was Joshua before he led Israel?",
+      "choices": ["Aaron", "Moses", "Caleb", "Eleazar"],
+      "answer": 1,
+      "explanation": "The LORD spoke to Joshua son of Nun, Moses' assistant.",
+      "ref": "Josh 1:1",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What does God tell Joshua to meditate on day and night?",
+      "choices": [
+        "The stars of heaven",
+        "The Book of the Law",
+        "The map of the land",
+        "The names of the tribes"
+      ],
+      "answer": 1,
+      "explanation": "This Book of the Law must not depart from your mouth; meditate on it day and night.",
+      "ref": "Josh 1:8",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "What does God promise Joshua?",
+      "choices": [
+        "A long life with no enemies",
+        "That he will never leave him nor forsake him",
+        "A crown and a palace",
+        "That Moses will return"
+      ],
+      "answer": 1,
+      "explanation": "As I was with Moses, so will I be with you; I will never leave you nor forsake you.",
+      "ref": "Josh 1:5",
+      "page": 1
+    },
+    {
+      "id": "q4",
+      "prompt": "Which tribes already had land east of the Jordan?",
+      "choices": [
+        "Judah and Benjamin",
+        "Reuben, Gad and half of Manasseh",
+        "Dan and Naphtali",
+        "Levi and Simeon"
+      ],
+      "answer": 1,
+      "explanation": "To the Reubenites, the Gadites, and the half-tribe of Manasseh, Joshua said, remember what Moses commanded.",
+      "ref": "Josh 1:12-13",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

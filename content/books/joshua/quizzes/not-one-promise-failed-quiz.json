@@ -1,0 +1,59 @@
+{
+  "id": "not-one-promise-failed-quiz",
+  "idea": "not-one-promise-failed",
+  "book": "joshua",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Who could flee to a city of refuge?",
+      "choices": [
+        "Anyone who killed another by accident",
+        "Any thief",
+        "Only priests",
+        "Foreign kings"
+      ],
+      "answer": 0,
+      "explanation": "Anyone who kills another unintentionally or accidentally may flee there.",
+      "ref": "Josh 20:3",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "When could the refugee go home?",
+      "choices": [
+        "After a year",
+        "After the death of the high priest",
+        "Never",
+        "After paying gold"
+      ],
+      "answer": 1,
+      "explanation": "He is to stay in that city until the death of the high priest serving at that time.",
+      "ref": "Josh 20:6",
+      "page": 1
+    },
+    {
+      "id": "q3",
+      "prompt": "How many cities did the Levites receive?",
+      "choices": ["Twelve", "Twenty-four", "Forty-eight", "Seventy"],
+      "answer": 2,
+      "explanation": "For the Levites there were forty-eight cities in all, together with their pasturelands.",
+      "ref": "Josh 21:41",
+      "page": 2
+    },
+    {
+      "id": "q4",
+      "prompt": "What does Joshua 21:45 say about the LORD's promises?",
+      "choices": [
+        "Most of them failed",
+        "Not one failed; everything was fulfilled",
+        "They were cancelled",
+        "They were for later"
+      ],
+      "answer": 1,
+      "explanation": "Not one of all the LORD's good promises to the house of Israel had failed; everything was fulfilled.",
+      "ref": "Josh 21:45",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,42 @@
+{
+  "id": "joshua-chapter-6",
+  "book": "joshua",
+  "chapter": 6,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "How many times did Israel march around Jericho on the seventh day?",
+      "choices": ["Once", "Three times", "Seven times", "Twelve times"],
+      "answer": 2,
+      "explanation": "On the seventh day they marched around the city seven times in the same way.",
+      "ref": "Josh 6:15"
+    },
+    {
+      "id": "q2",
+      "prompt": "Where were the silver, gold, bronze and iron to go?",
+      "choices": [
+        "To the soldiers",
+        "Into the treasury of the LORD",
+        "Into the river",
+        "To Rahab's family"
+      ],
+      "answer": 1,
+      "explanation": "All the silver and gold and articles of bronze and iron are holy to the LORD; they must go into His treasury.",
+      "ref": "Josh 6:19"
+    },
+    {
+      "id": "q3",
+      "prompt": "What curse did Joshua pronounce?",
+      "choices": [
+        "On whoever rebuilds Jericho",
+        "On whoever touches the ark",
+        "On whoever leaves the camp",
+        "On whoever worships Baal"
+      ],
+      "answer": 0,
+      "explanation": "Cursed before the LORD is the man who rises up and rebuilds this city, Jericho.",
+      "ref": "Josh 6:26"
+    }
+  ],
+  "status": "draft"
+}

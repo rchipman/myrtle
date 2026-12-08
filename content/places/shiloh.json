@@ -1,0 +1,49 @@
+{
+  "kind": "place",
+  "id": "shiloh",
+  "name": "Shiloh",
+  "say": {
+    "respell": "SHY-loh"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "שִׁלֹה",
+    "translit": "Shiloh"
+  },
+  "aliases": [],
+  "placeholder": "place-israel",
+  "summary": "A town in Ephraim where Israel set up the Tent of Meeting and cast lots for the land. It was Israel's center of worship until Samuel's day.",
+  "claims": [
+    {
+      "text": "The congregation set up the Tent of Meeting at Shiloh.",
+      "certainty": "scripture",
+      "refs": ["Josh 18:1"]
+    },
+    {
+      "text": "Joshua cast lots for the land at Shiloh.",
+      "certainty": "scripture",
+      "refs": ["Josh 18:10"]
+    },
+    {
+      "text": "Hannah prayed for a son at the house of the LORD in Shiloh.",
+      "certainty": "scripture",
+      "refs": ["1Sam 1:9-11"]
+    },
+    {
+      "text": "Shiloh is identified with Khirbet Seilun, north of Bethel.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-shiloh"]
+    }
+  ],
+  "tags": {
+    "passages": ["Josh 18:1-10", "Josh 22:9-12", "1Sam 1:1-4:22"],
+    "people": ["joshua", "eleazar"]
+  },
+  "location": {
+    "lat": 32.055703,
+    "lon": 35.289536,
+    "confidence": "certain",
+    "sources": ["openbible-geocoding"]
+  },
+  "status": "draft"
+}

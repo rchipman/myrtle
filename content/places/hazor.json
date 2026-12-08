@@ -1,0 +1,44 @@
+{
+  "kind": "place",
+  "id": "hazor",
+  "name": "Hazor",
+  "say": {
+    "respell": "HAY-zor"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "חָצוֹר",
+    "translit": "Ḥatsor"
+  },
+  "aliases": [],
+  "placeholder": "place-israel",
+  "summary": "The great Canaanite city north of the Sea of Galilee, head of the northern kingdoms. Joshua burned it, and archaeologists found it burned.",
+  "claims": [
+    {
+      "text": "Hazor was the head of all the northern kingdoms, and Joshua burned it.",
+      "certainty": "scripture",
+      "refs": ["Josh 11:10-13"]
+    },
+    {
+      "text": "Solomon later rebuilt Hazor along with Megiddo and Gezer.",
+      "certainty": "scripture",
+      "refs": ["1Kgs 9:15"]
+    },
+    {
+      "text": "From about 1750 BC to the 9th century BC Hazor was the largest fortified city in the region; its 13th century BC palace was destroyed by fire.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-tel-hazor"]
+    }
+  ],
+  "tags": {
+    "passages": ["Josh 11:1-13", "Judg 4:2", "1Kgs 9:15"],
+    "people": ["joshua", "jabin-josh-11-1"]
+  },
+  "location": {
+    "lat": 33.018333,
+    "lon": 35.569167,
+    "confidence": "certain",
+    "sources": ["openbible-geocoding"]
+  },
+  "status": "draft"
+}

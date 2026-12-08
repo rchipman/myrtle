@@ -85,6 +85,12 @@ today.
 | Caleb | The Exodus path stop 12 (spotlight); person page | Spy from Judah, the grapes of Eshcol; at 85 still strong (Josh 14:10-11) |
 | Korah | The Exodus path stop 13 (spotlight); person page | Levite with a bronze censer, defiant; no gore in the earth opening |
 | Balaam | The Exodus path stop 14 (spotlight); person page | Seer from the Euphrates on a donkey; foreign dress. **Commons**: Rembrandt, *Balaam and the Ass* (now on Num "Balaam's donkey") |
+| Rahab | Joshua, "Rahab and the scarlet cord"; person page | Woman of Jericho at a window in the city wall, a scarlet cord tied there (Josh 2:15-21). Modest dress. **Commons** in place: Tissot, *The Harlot of Jericho and the Two Spies* |
+| Achan | Joshua, "Achan's hidden treasure"; person page | Man of Judah, guilty and afraid; a fine cloak from Shinar hidden in his tent (Josh 7:21). No stoning shown |
+| Eleazar, Phinehas | Joshua, "Lots at Shiloh" and "The altar of witness"; person pages | Eleazar the high priest beside Joshua at the lots; Phinehas his son, a priest, as a peacemaker at the Jordan (Josh 22) |
+| Othniel, Achsah | Joshua, "Caleb's mountain"; person pages | Achsah on a donkey asking her father for springs (Josh 15:18-19); Othniel, young warrior, later the first judge |
+| Adoni-zedek, Jabin | Joshua, "The Gibeonite trick" and "Hazor"; person pages | Canaanite kings of Jerusalem and Hazor, Late Bronze Age dress; no gore |
+| Daughters of Zelophehad | Joshua, "Lots at Shiloh"; person page (zelophehad) | Five sisters standing together before Eleazar and Joshua (Josh 17:3-6) |
 | Pontius Pilate | Whole Story stop 16; person page | Roman equestrian prefect, toga, AD 30 |
 | Judas Iscariot | person page | No caricature; plain, troubled |
 | Mary Magdalene | person page | First witness at the tomb (John 20) |
@@ -107,6 +113,12 @@ today.
 | Forty years | Numbers, "Forty years" | Bare wilderness of Zin, a line of graves and a line of children |
 | A star out of Jacob | Numbers, "A star out of Jacob" | Balaam on a height over Israel's tents at night, one star rising |
 | A city of refuge | Numbers, "Cities of refuge" | A walled hill town with its gate open, a road leading up to it |
+| Caleb's mountain | Joshua, "Caleb's mountain" | Caleb at 85, still strong, pointing to the hill country of Hebron (Josh 14:10-12) |
+| Holy ground at Gilgal | Joshua, "Holy ground at Gilgal" | Joshua barefoot, kneeling before the Commander of the LORD's army with a drawn sword (Josh 5:13-15). Readings differ on who the Commander is; never God as a figure. Tissot's *The Angel and Joshua before Jericho* exists on Commons but was left out for that reason |
+| Lots at Shiloh | Joshua, "Lots at Shiloh" | The tent of meeting on the hill at Shiloh, Joshua casting lots, the tribes watching (Josh 18:10) |
+| The altar of witness | Joshua, "The altar of witness" | A great stone altar by the Jordan; Phinehas and the eastern tribes talking, not fighting (Josh 22) |
+| As for me and my house | Joshua, "As for me and my house" | Old Joshua at Shechem, a standing stone under an oak, the tribes gathered (Josh 24:26) |
+| Not one promise failed | Joshua, "Not one promise failed" | A city of refuge with its gate open; villages at peace (Josh 20 to 21) |
 | Zechariah in the temple | Christmas stop 3 | Incense altar, smoke, the angel at its right side (Luke 1:11) |
 
 The Commons paintings are drafts, cited where they show; a Myrtle painting can still replace any of them. A stop's `picture` heads its session and fills its medallion unless the spotlight has a real portrait (a stand-in gives way to the painting).
