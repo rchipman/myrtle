@@ -359,7 +359,7 @@ export function ReviewPip({
     <span
       aria-hidden
       className={cn(
-        "grid place-items-center rounded-full bg-gilt text-surface-raised shadow-sm ring-2 ring-surface-raised",
+        "grid place-items-center rounded-full bg-gilt text-surface-raised shadow-[0_1px_3px_rgb(40_25_10_/_0.45)] ring-2 ring-surface-raised",
         { sm: "size-3.5", md: "size-5", lg: "size-6" }[size],
         className,
       )}

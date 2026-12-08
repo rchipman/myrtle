@@ -456,3 +456,4 @@ Rob asked for bold to reinforce key points, and for the words of God and Jesus t
 - 2026-12-07: Hub card fan (Rob): always five cards; the newest collected in colour on top, the rest filled with cards still to collect, muted (grey, faded), so one card never sits alone.
 - 2026-12-07: Review ready (Rob): a gold circle with a plus, the RPG "something to spend" mark, sits on the My Journey badge medallion and leads the menu row; the row subtitle is shortened so it no longer cuts off.
 - 2026-12-07: The review plus also sits on the My Journey page medallion, as a link to the review; both plus marks made a size smaller (Rob).
+- 2026-12-07: Review plus: a soft drop shadow, and on the top-bar badge it sits inside the pill so the nav strip (which scrolls on phones and so clips) no longer cuts it off (Rob).
