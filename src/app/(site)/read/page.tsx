@@ -11,6 +11,7 @@ import {
   Search,
   type LucideIcon,
 } from "lucide-react";
+import { glossed } from "@/components/myrtle/glossed";
 import { ArtSwap } from "@/components/myrtle/art-swap";
 import type { Metadata } from "next";
 import Link from "next/link";
@@ -159,6 +160,11 @@ export default function Page() {
   const arc = storyArc();
   const { themes, people } = threads(8);
   const path = visiblePath("how-we-got-the-bible");
+  // names and words marked, once each down the page (Rob, 2026-12-08)
+  const say = glossed(
+    [...VERSIONS.map((v) => v.text), ...CAME_TO_BE.map((s) => s.text)],
+    "read",
+  );
   return (
     <div className="space-y-(--space-7) pb-16">
       <h1 className="sr-only">Read</h1>
@@ -284,7 +290,9 @@ export default function Page() {
               <h3 className="mt-1 font-reading text-xl font-medium">
                 {v.name}
               </h3>
-              <p className="mt-(--space-2) leading-relaxed">{v.text}</p>
+              <p className="mt-(--space-2) leading-relaxed">
+                {say[VERSIONS.indexOf(v)]}
+              </p>
               <div className="mt-(--space-4) flex gap-(--space-3) border-t border-rule pt-(--space-4)">
                 <span
                   aria-hidden
@@ -338,7 +346,7 @@ export default function Page() {
               Here is how it reached you.
             </p>
             <ol className="relative mt-(--space-5) space-y-(--space-5) before:absolute before:top-2 before:bottom-2 before:left-[27px] before:w-0.5 before:bg-gilt/40">
-              {CAME_TO_BE.map((step) => (
+              {CAME_TO_BE.map((step, i) => (
                 <li key={step.title} className="relative flex gap-(--space-4)">
                   <StepMedallion step={step} />
                   <div className="min-w-0 pt-0.5 font-ui text-sm">
@@ -349,7 +357,7 @@ export default function Page() {
                       {step.title}
                     </h3>
                     <p className="mt-1 leading-relaxed text-ink-muted">
-                      {step.text}
+                      {say[VERSIONS.length + i]}
                     </p>
                   </div>
                 </li>

@@ -3,6 +3,7 @@ import type { ChapterBlock, ChapterVerse } from "@/lib/content/bible-chapter";
 import { DropCapInitial, splitDropCap } from "./drop-cap";
 import { MentionCards, type MentionView } from "./mention-chip";
 import { MentionButton, MentionEntries } from "./mention-button";
+import { GlossChip } from "./gloss-chip";
 import { MentionEntry } from "./mention-entry";
 
 type Said = NonNullable<ChapterVerse["speech"]>[number];
@@ -79,14 +80,16 @@ function Verse({
     const view = views.get(p.id);
     if (!view) return plain(text, from, verse.speech, `${i}`);
     const chip = (
-      <MentionButton
-        key={i}
-        popId={mentionPop(scope, p.id)}
-        mention={view.key}
-        map={view.map?.focus}
-      >
-        {text}
-      </MentionButton>
+      <GlossChip key={i} text={text}>
+        <MentionButton
+          popId={mentionPop(scope, p.id)}
+          mention={view.key}
+          map={view.map?.focus}
+          mark={view.mark}
+        >
+          {text}
+        </MentionButton>
+      </GlossChip>
     );
     const said = saidAt(verse.speech, from, at);
     return said ? (

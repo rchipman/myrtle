@@ -1,5 +1,7 @@
 "use client";
 
+import type { MarkKind } from "@/lib/marks";
+import { MarkGlyph } from "./mark-glyph";
 import { createContext, use, type ReactNode } from "react";
 import { panelIsColumn, useReaderPanel } from "@/components/bible/reader-shell";
 
@@ -28,6 +30,7 @@ export function MentionButton({
   mention,
   entry,
   map,
+  mark,
   children,
 }: {
   popId: string;
@@ -37,6 +40,8 @@ export function MentionButton({
   entry?: ReactNode;
   /** The place's index id, when it can go on the chapter's map. */
   map?: string;
+  /** Its glyph after the words (lib/marks.ts). */
+  mark?: MarkKind;
   children: ReactNode;
 }) {
   const panel = useReaderPanel();
@@ -57,6 +62,7 @@ export function MentionButton({
       }}
     >
       {children}
+      <MarkGlyph mark={mark} />
     </button>
   );
 }

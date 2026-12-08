@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { GlossChip } from "./gloss-chip";
 import {
   Clock,
   Coins,
@@ -161,12 +162,13 @@ export function ChippedText({
     const view = views.get(s.entry);
     if (!view) return s.text;
     return (
-      <ThenNowChip
-        key={i}
-        text={s.text}
-        view={view}
-        popId={`${idPrefix}-tn-${s.entry}`}
-      />
+      <GlossChip key={i} text={s.text}>
+        <ThenNowChip
+          text={s.text}
+          view={view}
+          popId={`${idPrefix}-tn-${s.entry}`}
+        />
+      </GlossChip>
     );
   });
 }

@@ -391,6 +391,14 @@ html .tr-pair[data-pick="KJV"] [data-tr="BSB"] {
   background: var(--surface-sunken);
   text-decoration-color: var(--ink);
 }
+.mention-glyph {
+  display: inline-block;
+  width: 0.62em;
+  height: 0.62em;
+  margin-left: 0.12em;
+  vertical-align: 0.5em;
+  color: var(--ink-muted);
+}
 @media (prefers-reduced-motion: reduce) {
   .mention-chip {
     transition: none;
@@ -1655,6 +1663,44 @@ html[data-nudity="hide"] [data-art-nude] {
 }
 html:not([data-nudity="hide"]) [data-art-swap] {
   display: none !important;
+}
+
+/* ---------- Toast timer ----------
+ * The bar along a toast's top running down its time (celebration.tsx,
+ * ToastTimer); the card leaves when it ends. Paused while the reader hovers
+ * or is inside the card. It keeps running under reduced motion: it is the
+ * clock, and it moves slowly and in place. */
+@keyframes toast-time {
+  from {
+    transform: scaleX(1);
+  }
+  to {
+    transform: scaleX(0);
+  }
+}
+.toast-timer {
+  transform-origin: left;
+  animation: toast-time var(--toast-ms, 6s) linear forwards;
+}
+.toast-timer[data-paused] {
+  animation-play-state: paused;
+}
+
+/* ---------- Marked words ----------
+ * Rob, 2026-12-08: glossary names and Then & Now words are marked everywhere,
+ * and the reader picks how: "none, underline, underline + icons" (lib/prefs.ts,
+ * marks; icons is the default and needs no attribute). Underline drops the
+ * glyphs (Then & Now words' and names', lib/marks.ts). For none, <html data-marks="none"> (lib/ai-art.ts,
+ * glossBootScript) makes the chips read as plain text before hydration; after
+ * it, GlossChip renders the plain text itself. */
+html[data-marks="none"] .mention-chip,
+html[data-marks="none"] .then-now-chip {
+  all: unset;
+  pointer-events: none;
+}
+html[data-marks] .then-now-glyph,
+html[data-marks] .mention-glyph {
+  display: none;
 }
 
 /* Back from focus mode (/read/genesis#idea-…): the idea you were reading. */

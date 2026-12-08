@@ -1,0 +1,37 @@
+{
+  "id": "septuagint",
+  "kind": "word",
+  "placeholder": "artifact-scroll",
+  "term": "Septuagint",
+  "forms": ["the Septuagint", "LXX"],
+  "summary": "The Jewish scriptures put into Greek, starting in Egypt in the 200s BC. The first Christians often quoted it.",
+  "body": [
+    "Jews living in Egypt spoke Greek, the common language of the day, so the scriptures were put into Greek for them, the books of Moses first, from about the 200s BC. A Jewish writing called the Letter of Aristeas tells of seventy-two elders sent to translate them for the library in Alexandria. Many scholars doubt the story, but it gave the translation its name: the Septuagint, from the Latin for seventy, often written LXX.",
+    "When the New Testament quotes the Old, it often follows the Greek. The Septuagint also holds some books that are not in the Hebrew Bible, such as Tobit and 1 and 2 Maccabees. Catholic and Orthodox Bibles keep them today; Protestant Bibles follow the Hebrew list."
+  ],
+  "refs": ["Acts 8:30-33", "Isa 53:7-8"],
+  "claims": [
+    {
+      "text": "The Septuagint is the earliest Greek translation of the Hebrew scriptures, begun with the books of Moses in Egypt in the 200s BC.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-septuagint"]
+    },
+    {
+      "text": "The Letter of Aristeas tells of seventy-two elders translating the Law for the library at Alexandria; many scholars doubt the story, but it gave the translation its name.",
+      "certainty": "tradition",
+      "sources": ["wikipedia-letter-of-aristeas"]
+    },
+    {
+      "text": "The Ethiopian official Philip met on the road was reading Isaiah aloud, and the words Acts gives follow the Greek of Isaiah 53.",
+      "certainty": "consensus",
+      "refs": ["Acts 8:30-33", "Isa 53:7-8"],
+      "sources": ["wikipedia-septuagint"]
+    },
+    {
+      "text": "The Septuagint includes books not in the Hebrew Bible, which Catholic and Orthodox Bibles keep and Protestant Bibles leave out.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-septuagint"]
+    }
+  ],
+  "status": "draft"
+}

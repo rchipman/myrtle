@@ -18,3 +18,10 @@ export const aiArtBootScript = `(()=>{try{var p=JSON.parse(localStorage.getItem(
  * flashes before its swap (see globals.css, "Hide artworks with nudity").
  */
 export const nudityBootScript = `(()=>{try{var p=JSON.parse(localStorage.getItem("${PREFS_KEY}")||"{}");if(p&&p.hideNudity===true)document.documentElement.dataset.nudity="hide";}catch(e){}})();`;
+
+/**
+ * Marked words (lib/prefs.ts, marks): sets <html data-marks="none|underline">
+ * before first paint, so a reader who turned marks down never sees them flash
+ * (see globals.css, "Marked words").
+ */
+export const glossBootScript = `(()=>{try{var p=JSON.parse(localStorage.getItem("${PREFS_KEY}")||"{}");if(p&&(p.marks==="none"||p.marks==="underline"))document.documentElement.dataset.marks=p.marks;}catch(e){}})();`;

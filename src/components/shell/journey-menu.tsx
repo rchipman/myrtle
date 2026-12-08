@@ -33,9 +33,11 @@ import {
   NAME_MAX,
   setAiArt,
   setHideNudity,
+  setMarks,
   setName,
   useAiArt,
   useHideNudity,
+  useMarks,
   useReaderName,
 } from "@/lib/prefs";
 import { cn } from "@/lib/cn";
@@ -122,6 +124,9 @@ export function JourneyMenuPanel({
           <AiArtToggle />
         </Setting>
         <NuditySwitch />
+        <Setting label="Glossary words">
+          <MarksToggle />
+        </Setting>
         <NameSetting />
         <button
           type="button"
@@ -276,14 +281,37 @@ function NameSetting() {
  */
 function NuditySwitch() {
   const hide = useHideNudity();
+  return (
+    <PrefSwitch
+      label="Hide artworks with nudity"
+      note="Shows another picture in place of paintings and statues with nudity."
+      on={hide}
+      set={setHideNudity}
+    />
+  );
+}
+
+/** A labelled on/off switch for one pref. */
+function PrefSwitch({
+  label: text,
+  note: noteText,
+  on,
+  set,
+}: {
+  label: string;
+  note: string;
+  on: boolean;
+  set: (v: boolean) => void;
+}) {
+  const hide = on;
   const label = useId();
   const note = useId();
   return (
     <div className="flex min-h-11 items-center justify-between gap-3 px-2 py-1">
       <span className="flex min-w-0 flex-col">
-        <span id={label}>Hide artworks with nudity</span>
+        <span id={label}>{text}</span>
         <span id={note} className="text-xs text-ink-muted">
-          Shows another picture in place of paintings and statues with nudity.
+          {noteText}
         </span>
       </span>
       <button
@@ -292,7 +320,7 @@ function NuditySwitch() {
         aria-checked={hide}
         aria-labelledby={label}
         aria-describedby={note}
-        onClick={() => setHideNudity(!hide)}
+        onClick={() => set(!hide)}
         className={cn(
           "inline-flex h-8 w-14 shrink-0 items-center rounded-pill border border-rule bg-surface-raised p-0.5 transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus",
           hide && "border-ink",
@@ -342,6 +370,53 @@ function AiArtToggle() {
                 : "Only openly licensed art: paintings, photos and manuscripts"
           }
           onClick={() => setAiArt(v)}
+          className={cn(
+            "inline-flex h-8 items-center rounded-pill px-3 font-ui text-xs transition-colors",
+            on === v
+              ? "bg-surface-sunken text-ink"
+              : "text-ink-muted hover:text-ink",
+          )}
+        >
+          {label}
+        </button>
+      ))}
+    </div>
+  );
+}
+
+/**
+ * How names and old words with a card are marked in the text (prefs.ts marks;
+ * Rob, 2026-12-08: "none, underline, underline + icons").
+ */
+function MarksToggle() {
+  const on = useMarks();
+  return (
+    <div
+      role="radiogroup"
+      aria-label="Glossary words"
+      className="inline-flex rounded-pill border border-rule bg-surface-raised p-0.5"
+    >
+      {(
+        [
+          ["none", "None"],
+          ["underline", "Underline"],
+          ["icons", "+ Icons"],
+        ] as const
+      ).map(([v, label]) => (
+        <button
+          key={v}
+          type="button"
+          role="radio"
+          aria-checked={on === v}
+          aria-label={v === "icons" ? "Underline and icons" : label}
+          title={
+            v === "none"
+              ? "Plain text: no marks, no cards"
+              : v === "underline"
+                ? "Underline people, places and old words that have a card"
+                : "Underline them, each with a small icon for what it is: a person, a town, an empire, an old measure"
+          }
+          onClick={() => setMarks(v)}
           className={cn(
             "inline-flex h-8 items-center rounded-pill px-3 font-ui text-xs transition-colors",
             on === v

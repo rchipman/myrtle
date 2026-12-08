@@ -51,6 +51,7 @@ describe("parsePrefs", () => {
       name: null,
       aiArt: "all",
       hideNudity: false,
+      marks: "icons",
     });
     expect(parsePrefs(JSON.stringify({ chosenAt: -1 })).chosenAt).toBeNull();
     expect(parsePrefs(JSON.stringify({ aiArt: false })).aiArt).toBe("off");
@@ -58,6 +59,13 @@ describe("parsePrefs", () => {
       "sketches",
     );
     expect(parsePrefs(JSON.stringify({ aiArt: "no" })).aiArt).toBe("all");
+  });
+  it("marks glossary words with icons unless told none or underline", () => {
+    expect(DEFAULT_PREFS.marks).toBe("icons");
+    for (const v of ["none", "underline", "icons"] as const)
+      expect(parsePrefs(JSON.stringify({ marks: v })).marks).toBe(v);
+    for (const v of [false, "off", 1, null])
+      expect(parsePrefs(JSON.stringify({ marks: v })).marks).toBe("icons");
   });
   it("hides nudity only when hideNudity is exactly true", () => {
     expect(DEFAULT_PREFS.hideNudity).toBe(false);
@@ -115,6 +123,7 @@ describe("prefs store", () => {
       name: null,
       aiArt: "all",
       hideNudity: false,
+      marks: "icons",
     });
     expect(JSON.parse(data.get(PREFS_KEY)!).mode).toBe("explore");
   });

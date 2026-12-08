@@ -1,4 +1,8 @@
-import { aiArtBootScript, nudityBootScript } from "@/lib/ai-art";
+import {
+  aiArtBootScript,
+  glossBootScript,
+  nudityBootScript,
+} from "@/lib/ai-art";
 import { translationBootScript } from "@/lib/translation";
 import type { Metadata, Viewport } from "next";
 import { fontVariables } from "@/lib/fonts";
@@ -42,7 +46,8 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
               readingBootScript +
               translationBootScript +
               aiArtBootScript +
-              nudityBootScript,
+              nudityBootScript +
+              glossBootScript,
           }}
         />
       </head>

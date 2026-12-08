@@ -4,6 +4,7 @@
  * each opens. Names come from the index (data/names/); where we have written
  * our own entry for someone, its card is ours (portrait, glossary, deep dive).
  */
+import { markOfName } from "@/lib/marks";
 import "server-only";
 import { existsSync, readFileSync } from "node:fs";
 import { join } from "node:path";
@@ -61,6 +62,7 @@ function viewFor(e: NameEntry, ours: Map<string, MentionView>): MentionView {
     name: e.name,
     summary: e.brief ?? e.about ?? "",
     glossary: false,
+    mark: markOfName(e),
     // no art of its own: the stand-in for its kind and time, never a letter
     portrait: standIn(nameStandInKind(e)),
   };

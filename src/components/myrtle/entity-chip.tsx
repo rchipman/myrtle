@@ -1,5 +1,6 @@
 "use client";
 
+import type { MarkKind } from "@/lib/marks";
 import { useId } from "react";
 import { Amphora, MapPin, User, Waypoints } from "lucide-react";
 import { Portrait } from "./portrait";
@@ -30,6 +31,8 @@ export type EntityView = {
   dive?: string;
   /** Two or three facts from its one sheet, for the hover card. */
   facts?: { label: string; text: string }[];
+  /** Its glyph when marked in the text (lib/marks.ts); none for God. */
+  mark?: MarkKind;
 };
 
 const KIND_ICON = {

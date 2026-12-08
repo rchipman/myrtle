@@ -3,6 +3,8 @@
  * per request (React `cache`), and applies the draft rule (`isVisible`: drafts show while
  * SHOW_DRAFTS is on).
  */
+import { markOfSheet } from "@/lib/marks";
+import { sheetTypeOf } from "@/lib/one-sheet";
 import { hoverFacts } from "./one-sheet-view";
 import type { EraId } from "@/lib/story";
 import "server-only";
@@ -125,6 +127,7 @@ export function toEntityView(e: Entity, era?: EraId): EntityView {
     portrait: getPortrait(e.portrait) ? e.portrait : undefined,
     dive: diveFor(e.kind, e.id)?.id,
     ...(facts.length > 0 && { facts }),
+    mark: markOfSheet(sheetTypeOf(e)),
   };
 }
 
@@ -216,6 +219,20 @@ export function sheetMentions(
   e: Entity,
   paragraphs: string[],
 ): { mentions: Mention[]; views: Map<string, MentionView> } {
+  return textMentions(paragraphs, e.tags, `${e.kind}-${e.id}`);
+}
+
+/**
+ * The glossary names any run of prose says (Rob, 2026-12-08: glossary terms
+ * marked "everywhere maybe, as a rule"): every person, place or object whose
+ * name (or other name) appears as a proper noun, plus any tags given. `self`
+ * is an entry never to mark, its own page.
+ */
+export function textMentions(
+  paragraphs: string[],
+  tags: Partial<Entity["tags"]> = {},
+  self?: string,
+): { mentions: Mention[]; views: Map<string, MentionView> } {
   const text = paragraphs.join("\n");
   const named = (x: Entity) =>
     [x.name, ...x.aliases].some(
@@ -226,21 +243,19 @@ export function sheetMentions(
           "u",
         ).test(text),
     );
+  const visible = getContent().entities.filter(isVisible);
   const said = (kind: Entity["kind"]) =>
-    getContent()
-      .entities.filter(isVisible)
-      .filter((x) => x.kind === kind && !(x.kind === e.kind && x.id === e.id))
+    visible
+      .filter((x) => x.kind === kind && `${x.kind}-${x.id}` !== self)
       .filter(named)
       .map((x) => x.id);
-  const tags = {
-    people: [...new Set([...e.tags.people, ...said("person")])],
-    places: [...new Set([...e.tags.places, ...said("place")])],
-    objects: [...new Set([...e.tags.objects, ...said("object")])],
-    themes: e.tags.themes,
-  };
-  const out = ideaMentions(tags);
-  const self = `${e.kind}-${e.id}`;
-  out.views.delete(self);
+  const out = ideaMentions({
+    people: [...new Set([...(tags.people ?? []), ...said("person")])],
+    places: [...new Set([...(tags.places ?? []), ...said("place")])],
+    objects: [...new Set([...(tags.objects ?? []), ...said("object")])],
+    themes: tags.themes ?? [],
+  });
+  if (self) out.views.delete(self);
   return {
     mentions: out.mentions.filter((m) => m.key !== self),
     views: out.views,

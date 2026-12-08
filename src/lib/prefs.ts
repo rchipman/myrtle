@@ -24,6 +24,9 @@ export const FAMILIARITY = ["new", "basics", "well"] as const;
 export type Mode = (typeof MODES)[number];
 export type Familiarity = (typeof FAMILIARITY)[number];
 
+/** Marked words: plain text, underlined, or underlined with their glyphs. */
+export type Marks = "none" | "underline" | "icons";
+
 export type Prefs = {
   mode: Mode | null;
   familiarity: Familiarity | null;
@@ -47,6 +50,12 @@ export type Prefs = {
    * swapped for its `swap` (usually a crop of the same work). Off by default.
    */
   hideNudity: boolean;
+  /**
+   * How glossary names and Then & Now words are marked in the text, each with
+   * its card (Rob, 2026-12-08: everywhere "as a rule", and "the decorations
+   * setting should be, none, underline, underline + icons"). Icons by default.
+   */
+  marks: Marks;
 };
 
 export const AI_ART = ["all", "sketches", "off"] as const;
@@ -60,6 +69,7 @@ export const DEFAULT_PREFS: Prefs = Object.freeze({
   name: null,
   aiArt: "all",
   hideNudity: false,
+  marks: "icons",
 }) as Prefs;
 
 /** Longest name kept; anything longer is cut. */
@@ -110,6 +120,10 @@ export function parsePrefs(raw: string | null | undefined): Prefs {
     // false is the old two-way "off"
     aiArt: o.aiArt === false ? "off" : (pick(AI_ART, o.aiArt) ?? "all"),
     hideNudity: o.hideNudity === true,
+    marks:
+      o.marks === "none" || o.marks === "underline" || o.marks === "icons"
+        ? o.marks
+        : "icons",
   };
 }
 
@@ -204,11 +218,25 @@ function applyHideNudity(v: boolean) {
   else delete document.documentElement.dataset.nudity;
 }
 
+/** Changes how glossary words are marked, at once, on every page. */
+export function setMarks(v: Marks) {
+  write({ ...getPrefs(), marks: v });
+  applyMarks(v);
+}
+
+/** The root attribute the CSS keys on (see globals.css, "Marked words"). */
+function applyMarks(v: Marks) {
+  if (typeof document === "undefined") return;
+  if (v === "icons") delete document.documentElement.dataset.marks;
+  else document.documentElement.dataset.marks = v;
+}
+
 export function subscribePrefs(onChange: () => void) {
   const onStorage = (e: StorageEvent) => {
     if (e.key === null || e.key === PREFS_KEY) {
       applyAiArt(getPrefs().aiArt);
       applyHideNudity(getPrefs().hideNudity);
+      applyMarks(getPrefs().marks);
       onChange();
     }
   };
@@ -233,6 +261,11 @@ export function useAiArt(): AiArt {
 /** Whether artworks with nudity are swapped (false on the server and before hydration). */
 export function useHideNudity(): boolean {
   return usePrefs()?.hideNudity ?? false;
+}
+
+/** How glossary words are marked ("icons" on the server and before hydration). */
+export function useMarks(): Marks {
+  return usePrefs()?.marks ?? "icons";
 }
 
 /** The reader's name, or null if not given (and on the server). */

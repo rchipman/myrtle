@@ -58,6 +58,7 @@ export function MentionChip({
         mention={view.key}
         entry={<MentionEntry view={view} />}
         map={view.map?.focus}
+        mark={view.mark}
       >
         {text}
       </MentionButton>

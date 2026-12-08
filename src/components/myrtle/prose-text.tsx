@@ -2,6 +2,7 @@ import type { ReactNode } from "react";
 import { emphasise, markDialogue } from "@/lib/emphasis";
 import { isDate, isMention, mentionKey, type Segment } from "@/lib/then-now";
 import { DateChip } from "./date-chip";
+import { GlossChip } from "./gloss-chip";
 import { MentionChip, type MentionView } from "./mention-chip";
 import { ThenNowChip, type ThenNowView } from "./then-now-chip";
 
@@ -49,23 +50,21 @@ export function ProseText({
       const m = mentions?.get(key);
       if (!m) return s.text;
       return (
-        <MentionChip
-          key={key}
-          text={s.text}
-          view={m}
-          popId={`${idPrefix}-m-${key}`}
-        />
+        <GlossChip key={key} text={s.text}>
+          <MentionChip text={s.text} view={m} popId={`${idPrefix}-m-${key}`} />
+        </GlossChip>
       );
     }
     const view = views?.get(s.entry);
     if (!view) return s.text;
     return (
-      <ThenNowChip
-        key={key}
-        text={s.text}
-        view={view}
-        popId={`${idPrefix}-tn-${s.entry}`}
-      />
+      <GlossChip key={key} text={s.text}>
+        <ThenNowChip
+          text={s.text}
+          view={view}
+          popId={`${idPrefix}-tn-${s.entry}`}
+        />
+      </GlossChip>
     );
   };
   // Group neighbouring runs of the same kind, so a bold run is one <strong>.
