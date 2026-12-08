@@ -10,6 +10,7 @@ import { readingBootScript } from "@/lib/reading-settings";
 import { themeBootScript } from "@/lib/theme";
 import "./globals.css";
 import { CameFromRecorder } from "@/components/shell/came-from";
+import { MiniReader } from "@/components/bible/mini-reader";
 
 export const metadata: Metadata = {
   title: { default: "Myrtle", template: "%s · Myrtle" },
@@ -54,6 +55,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       <body className="min-h-dvh">
         <CameFromRecorder />
         {children}
+        <MiniReader />
       </body>
     </html>
   );

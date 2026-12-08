@@ -15,7 +15,7 @@
  * Safari on iPhone ignores an audio element's volume; where Web Audio is
  * missing they fall back to the element's own volume.
  */
-import { useEffect } from "react";
+import { useEffect, useRef } from "react";
 
 export type BedKind = "music" | "sound";
 export type BedClip = { id: string; src: string; gain: number; kind: BedKind };
@@ -52,6 +52,10 @@ const tracks = new Map<string, Track>();
 const lastClip: Partial<Record<BedKind, string>> = {};
 /** Until when a layer waits for the next chapter to take it up. */
 const handing: Partial<Record<BedKind, number>> = {};
+/** Which player last played each layer: the chapter page or the mini
+ * reader (mini-reader.tsx). A player that has stopped leaves a layer
+ * another has since taken up alone. */
+const owner: Partial<Record<BedKind, symbol>> = {};
 /** How long the next chapter has to start before the bed fades out. */
 const HANDOFF_MS = 9000;
 
@@ -150,10 +154,17 @@ export function useSoundBed({
     if (lastClip[kind]) handing[kind] = Date.now() + HANDOFF_MS;
   }
 
+  const me = useRef<symbol>(null);
+  me.current ??= Symbol(kind);
+
   useEffect(() => {
+    const self = me.current!;
     // the next chapter's reading has begun: this page has the bed now
-    if (playing) handing[kind] = undefined;
-    else if ((handing[kind] ?? 0) > Date.now()) return;
+    if (playing) {
+      handing[kind] = undefined;
+      owner[kind] = self;
+    } else if ((handing[kind] ?? 0) > Date.now()) return;
+    else if (owner[kind] && owner[kind] !== self) return;
     if (want) {
       audioContext();
       track(want);
@@ -174,6 +185,8 @@ export function useSoundBed({
 
   useEffect(
     () => () => {
+      // another player has the layer now: leave it be
+      if (owner[kind] && owner[kind] !== me.current) return;
       const until = handing[kind] ?? 0;
       if (until <= Date.now()) return hush(kind);
       // the next chapter takes it up, or it fades

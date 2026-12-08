@@ -44,6 +44,7 @@ import type { Speaker } from "@/lib/content/bible-chapter";
 import type { VerseSpeech } from "@/lib/speech-tags";
 import { readTranslation, subscribeTranslation } from "@/lib/translation";
 import { sendNowVerse } from "@/lib/now-verse";
+import { claimFromMini, handToMini, stopMini } from "@/lib/mini-reader";
 import { PLAY_FROM } from "./verse-menu";
 import { useSoundBed, type Bed, type BedKind } from "./sound-bed";
 import { SoundMix, readMix, saveMix, type Mix } from "./sound-mix";
@@ -637,6 +638,71 @@ export function ReadAlong({
   });
   useEffect(() => subscribeTranslation(() => switched()), []);
 
+  /** Leaving the page while it reads hands the reading to the mini reader
+   * (src/lib/mini-reader.ts); coming back takes it back from the same word. */
+  const here = useRef({ href: "", label: "" });
+  /** The reading is the mini reader's now: this page's audio is played from
+   * there (the page is kept, hidden, for going back), so its own handlers
+   * stand aside until it is taken back. */
+  const handed = useRef(false);
+  const takeBack = useEffectEvent(() => {
+    here.current = {
+      href: location.pathname,
+      label: document.title.split(" · ")[0],
+    };
+    const was = handed.current;
+    handed.current = false;
+    if (readTranslation() !== version) return;
+    const at = claimFromMini(here.current.href, version);
+    if (at === undefined) return;
+    setOpen(true);
+    setFailed(false);
+    const el = player.current;
+    // still reading from this page's own audio: carry on, without a break
+    if (was && el && !el.paused) {
+      setPlaying(true);
+      shown.current.word = -2;
+      return;
+    }
+    seek(at);
+  });
+  const handOn = useEffectEvent(() => {
+    const el = player.current;
+    if (!el || el.paused || left !== null) return;
+    if (readTranslation() !== version) return;
+    const [, , book, ch] = here.current.href.split("/");
+    handed.current = true;
+    // the music and the sound of the scene go on under the mini reader
+    music.handOff();
+    sound.handOff();
+    // the same audio plays on: no pause, no new download
+    handToMini({
+      version: version as "BSB" | "KJV",
+      book,
+      chapter: Number(ch),
+      label: here.current.label,
+      href: here.current.href,
+      audio,
+      next,
+      beds,
+      at: clockOf(el),
+      rate: el.playbackRate,
+      el,
+      part: part.current,
+    });
+    setOpen(false);
+    setPlaying(false);
+    setVoice(undefined);
+    lit("read-word");
+    lit("read-verse");
+    follow(-1);
+    shown.current = { word: -2, verse: -1, cue: "" };
+  });
+  useEffect(() => {
+    takeBack();
+    return () => handOn();
+  }, []);
+
   // leave the page as it was
   const tidy = useEffectEvent(() => {
     lit("read-word");
@@ -656,8 +722,12 @@ export function ReadAlong({
     heardAt.current = -1;
     handsOff.current = 0;
     shown.current.word = -2;
-    // playing, the next frame shows it
-    if (el.paused) void el.play().catch(() => setFailed(true));
+    // playing, the next frame shows it; a play cut short by the seek's
+    // own load is not a failure
+    if (el.paused)
+      void el.play().catch((e: unknown) => {
+        if ((e as Error)?.name !== "AbortError") setFailed(true);
+      });
   }
 
   function start() {
@@ -764,18 +834,25 @@ export function ReadAlong({
       {pieces.map((p, i) => {
         // only the piece playing speaks for the player
         const mine = (e: { currentTarget: HTMLAudioElement }) =>
-          e.currentTarget === player.current;
+          e.currentTarget === player.current && !handed.current;
         return (
           <audio
             key={i}
             ref={(el) => {
+              // a page kept for going back drops its refs while hidden; the
+              // reading is handed on from the element (handOn), so keep it
+              if (!el) return;
               els.current[i] = el;
               if (i === part.current) player.current = el;
             }}
             // a windowed file starts at the chapter, past its spoken intro
             src={p.start ? `${p.src}#t=${p.start / 1000}` : p.src}
             preload="none"
-            onPlay={(e) => mine(e) && setPlaying(true)}
+            onPlay={(e) => {
+              if (!mine(e)) return;
+              setPlaying(true);
+              stopMini();
+            }}
             onPause={(e) => mine(e) && setPlaying(false)}
             onTimeUpdate={(e) => mine(e) && hear()}
             onEnded={(e) => mine(e) && onward()}

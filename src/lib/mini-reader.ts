@@ -1,0 +1,67 @@
+/**
+ * The mini reader (Rob, 2026-12-08: "a mini reader that could read the bible
+ * while you explore the site if you dont want to be stuck in the text"):
+ * leaving a chapter while it is read aloud hands the reading to a small
+ * player docked at the bottom of every page (components/bible/mini-reader.tsx),
+ * and coming back to the chapter takes it back, from the same word.
+ */
+import type { ChapterAudio } from "@/lib/content/chapter-audio";
+import type { Bed } from "@/components/bible/sound-bed";
+
+/** A chapter the mini reader can play. */
+export type MiniChapter = {
+  version: "BSB" | "KJV";
+  /** The book's reader slug ("jonah") and the chapter. */
+  book: string;
+  chapter: number;
+  label: string;
+  href: string;
+  audio: ChapterAudio;
+  next?: { href: string; label: string };
+  /** The music and the sound of the scene under it, by stretch of verses. */
+  beds?: Bed[];
+};
+
+/** The reading handed over: where it had got to on the chapter's clock. */
+export type MiniHandoff = MiniChapter & {
+  at: number;
+  rate: number;
+  /** The page's own audio, still playing, and which of the chapter's files
+   * it is: the mini reader plays on from it, so there is no break. */
+  el?: HTMLAudioElement;
+  part?: number;
+};
+
+/** A chapter page handing its reading to the mini reader. */
+export const MINI_HANDOFF = "myrtle:mini-handoff";
+/** A chapter page asking for its reading back: the mini reader, if it is
+ * reading that chapter, fills in `at` and stops. */
+export const MINI_CLAIM = "myrtle:mini-claim";
+/** A player on the page started: the mini reader stops. */
+export const MINI_STOP = "myrtle:mini-stop";
+/** Start a chapter in the mini reader from anywhere ("Listen"). */
+export const MINI_START = "myrtle:mini-start";
+
+export type MiniClaim = { href: string; version: string; at?: number };
+
+export function handToMini(h: MiniHandoff) {
+  window.dispatchEvent(new CustomEvent(MINI_HANDOFF, { detail: h }));
+}
+
+/** Where the mini reader was in this chapter, if it was reading it; it stops. */
+export function claimFromMini(href: string, version: string) {
+  const claim: MiniClaim = { href, version };
+  window.dispatchEvent(new CustomEvent(MINI_CLAIM, { detail: claim }));
+  return claim.at;
+}
+
+export function stopMini() {
+  window.dispatchEvent(new Event(MINI_STOP));
+}
+
+/** Start reading a chapter aloud in the mini reader. */
+export function listenTo(book: string, chapter: number) {
+  window.dispatchEvent(
+    new CustomEvent(MINI_START, { detail: { book, chapter } }),
+  );
+}

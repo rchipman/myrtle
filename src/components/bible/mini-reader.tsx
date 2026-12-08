@@ -1,0 +1,462 @@
+"use client";
+/**
+ * The mini reader (src/lib/mini-reader.ts): the Bible read aloud while you
+ * look around the rest of the site. Leaving a chapter while it is read hands
+ * the reading here; it carries on from the same word, docked at the bottom
+ * of the page, and opens into the chapter's text with the verse being read
+ * lit. Coming back to the chapter takes the reading back. With autoplay on
+ * it goes on to the next chapter, as the chapter page does.
+ */
+import Link from "next/link";
+import { usePathname } from "next/navigation";
+import { useEffect, useEffectEvent, useRef, useState } from "react";
+import {
+  BookOpenText,
+  ChevronDown,
+  Pause,
+  Play,
+  SkipBack,
+  SkipForward,
+  X,
+} from "lucide-react";
+import { cn } from "@/lib/cn";
+import { autoplayOn } from "@/lib/chapter-finish";
+import {
+  MINI_CLAIM,
+  MINI_HANDOFF,
+  MINI_START,
+  MINI_STOP,
+  type MiniChapter,
+  type MiniClaim,
+  type MiniHandoff,
+} from "@/lib/mini-reader";
+import { readTranslation } from "@/lib/translation";
+import { readMix } from "./sound-mix";
+import { useSoundBed } from "./sound-bed";
+
+type Piece = { src: string; start: number; end: number; at: number };
+
+function piecesOf(c: MiniChapter): Piece[] {
+  const a = c.audio;
+  const from = a.start ?? 0;
+  const to = a.end ?? a.duration;
+  return a.pieces ?? [{ src: a.src, start: from, end: to, at: from }];
+}
+
+async function fetchChapter(version: string, href: string) {
+  const r = await fetch(
+    `/api/listen/${version.toLowerCase()}${href.replace(/^\/bible/, "")}`,
+  );
+  return r.ok ? ((await r.json()) as MiniChapter) : undefined;
+}
+
+export function MiniReader() {
+  const path = usePathname();
+  const el = useRef<HTMLAudioElement | null>(null);
+  const part = useRef(0);
+  const [chapter, setChapter] = useState<MiniChapter>();
+  const [playing, setPlaying] = useState(false);
+  const [now, setNow] = useState(0);
+  const [open, setOpen] = useState(false);
+  const [text, setText] = useState<Record<string, string>>();
+  const [failed, setFailed] = useState(false);
+  const list = useRef<HTMLOListElement>(null);
+
+  const pieces = chapter ? piecesOf(chapter) : [];
+  const from = chapter?.audio.start ?? 0;
+
+  /** Play chapter c from ms on its clock. */
+  function load(c: MiniChapter, at: number, rate = 1, play = true) {
+    const a = (el.current ??= new Audio());
+    const ps = piecesOf(c);
+    const k = Math.max(
+      0,
+      ps.findLastIndex((p) => p.at <= at),
+    );
+    part.current = k;
+    const src = new URL(ps[k].src, location.href).href;
+    if (a.src !== src) a.src = src;
+    a.volume = readMix().voice;
+    a.playbackRate = rate;
+    const go = () => {
+      a.currentTime = (ps[k].start + at - ps[k].at) / 1000;
+      a.playbackRate = rate;
+      if (play)
+        void a.play().catch(() => {
+          setPlaying(false);
+        });
+    };
+    if (a.readyState >= 1) go();
+    else a.addEventListener("loadedmetadata", go, { once: true });
+    setChapter(c);
+    setNow(at);
+    setFailed(false);
+  }
+
+  /** The chapter page's own audio, played on from here: it goes back to the
+   * page, never on to another chapter. */
+  const adopted = useRef<HTMLAudioElement | null>(null);
+  function letGo() {
+    if (el.current && el.current === adopted.current) el.current = null;
+    adopted.current = null;
+  }
+
+  /** Stop; `giveBack` leaves the page's own audio playing for the page. */
+  function stop(giveBack = false) {
+    if (!(giveBack && el.current === adopted.current)) el.current?.pause();
+    letGo();
+    setPlaying(false);
+    setChapter(undefined);
+    setOpen(false);
+    setText(undefined);
+  }
+
+  const onHandoff = useEffectEvent((e: Event) => {
+    const { el: own, part: k, ...h } = (e as CustomEvent<MiniHandoff>).detail;
+    if (!own) return load(h, h.at, h.rate);
+    el.current?.pause();
+    el.current = own;
+    adopted.current = own;
+    part.current = k ?? 0;
+    setChapter(h);
+    setNow(h.at);
+    setFailed(false);
+    // a page taken down for good stops its audio: start it again
+    if (own.paused) void own.play().catch(() => setPlaying(false));
+  });
+  const onClaim = useEffectEvent((e: Event) => {
+    const claim = (e as CustomEvent<MiniClaim>).detail;
+    if (!chapter || chapter.href !== claim.href) return;
+    if (chapter.version !== claim.version) return;
+    claim.at = now;
+    // the chapter page takes up the music and the sound of the scene
+    music.handOff();
+    sound.handOff();
+    stop(true);
+  });
+  const onStop = useEffectEvent(() => {
+    if (chapter) stop();
+  });
+  const onStart = useEffectEvent(async (e: Event) => {
+    const { book, chapter: n } = (
+      e as CustomEvent<{ book: string; chapter: number }>
+    ).detail;
+    const c = await fetchChapter(readTranslation(), `/bible/${book}/${n}`);
+    if (c) load(c, c.audio.verses[0]?.start ?? c.audio.start ?? 0);
+  });
+  useEffect(() => {
+    const h = (e: Event) => onHandoff(e);
+    const c = (e: Event) => onClaim(e);
+    const s = () => onStop();
+    const st = (e: Event) => void onStart(e);
+    window.addEventListener(MINI_HANDOFF, h);
+    window.addEventListener(MINI_CLAIM, c);
+    window.addEventListener(MINI_STOP, s);
+    window.addEventListener(MINI_START, st);
+    return () => {
+      window.removeEventListener(MINI_HANDOFF, h);
+      window.removeEventListener(MINI_CLAIM, c);
+      window.removeEventListener(MINI_STOP, s);
+      window.removeEventListener(MINI_START, st);
+    };
+  }, []);
+
+  /** The chapter's reading is over: the next, with autoplay on. */
+  const ended = useEffectEvent(async () => {
+    const k = part.current + 1;
+    if (chapter && k < pieces.length) {
+      letGo();
+      load(chapter, pieces[k].at, el.current?.playbackRate);
+      return;
+    }
+    const next = chapter?.next;
+    if (chapter && next && autoplayOn()) {
+      music.handOff();
+      sound.handOff();
+      const c = await fetchChapter(chapter.version, next.href);
+      if (c) {
+        // the next chapter plays on an audio of its own
+        letGo();
+        setText(undefined);
+        load(
+          c,
+          c.audio.verses[0]?.start ?? c.audio.start ?? 0,
+          el.current?.playbackRate,
+        );
+        return;
+      }
+    }
+    el.current?.pause();
+    setPlaying(false);
+  });
+  const tick = useEffectEvent(() => {
+    const a = el.current;
+    if (!a || !chapter) return;
+    const p = pieces[part.current];
+    const inFile = a.currentTime * 1000;
+    if (inFile >= p.end && !a.paused) {
+      void ended();
+      return;
+    }
+    setNow(p.at + inFile - p.start);
+  });
+  useEffect(() => {
+    if (!chapter) return;
+    const a = el.current;
+    if (!a) return;
+    const t = () => tick();
+    const on = () => setPlaying(true);
+    const off = () => setPlaying(false);
+    const end = () => void ended();
+    const err = () => setFailed(true);
+    a.addEventListener("timeupdate", t);
+    a.addEventListener("play", on);
+    a.addEventListener("pause", off);
+    a.addEventListener("ended", end);
+    a.addEventListener("error", err);
+    setPlaying(!a.paused);
+    return () => {
+      a.removeEventListener("timeupdate", t);
+      a.removeEventListener("play", on);
+      a.removeEventListener("pause", off);
+      a.removeEventListener("ended", end);
+      a.removeEventListener("error", err);
+    };
+  }, [chapter]);
+
+  // the lock screen and headphones
+  useEffect(() => {
+    if (!chapter || !("mediaSession" in navigator)) return;
+    const s = navigator.mediaSession;
+    s.metadata = new MediaMetadata({
+      title: chapter.label,
+      artist: chapter.audio.narrator,
+      album:
+        chapter.version === "KJV"
+          ? "King James Version"
+          : "Berean Standard Bible",
+    });
+    s.setActionHandler("play", () => void el.current?.play());
+    s.setActionHandler("pause", () => el.current?.pause());
+    return () => {
+      s.setActionHandler("play", null);
+      s.setActionHandler("pause", null);
+    };
+  }, [chapter]);
+
+  // the chapter's words, when opened
+  useEffect(() => {
+    if (!open || !chapter || text) return;
+    let gone = false;
+    void fetch(
+      `/api/verses/${chapter.version.toLowerCase()}/${chapter.book}/${chapter.chapter}`,
+    )
+      .then((r) => (r.ok ? r.json() : undefined))
+      .then((t) => !gone && t && setText(t));
+    return () => {
+      gone = true;
+    };
+  }, [open, chapter, text]);
+
+  const verses = chapter?.audio.verses ?? [];
+  const vi = verses.findLastIndex((v) => v.start <= now + 1);
+  const verse = verses[Math.max(0, vi)];
+
+  // the music and the sound of the scene carry on under the reading, taken
+  // up from the chapter page without a break (sound-bed.ts keeps the tracks)
+  const beds = chapter?.beds ?? [];
+  const [mix] = useState(() =>
+    typeof window === "undefined"
+      ? { voice: 1, music: 0.7, sound: 1 }
+      : readMix(),
+  );
+  const music = useSoundBed({
+    kind: "music",
+    beds: beds.filter((b) => b.clip.kind === "music"),
+    verse: verse?.v ?? 0,
+    playing,
+    level: mix.music,
+  });
+  const sound = useSoundBed({
+    kind: "sound",
+    beds: beds.filter((b) => b.clip.kind === "sound"),
+    verse: verse?.v ?? 0,
+    playing,
+    level: mix.sound,
+  });
+
+  // the verse being read stays in view in the open panel
+  useEffect(() => {
+    const ol = list.current;
+    const li = ol?.querySelector<HTMLElement>(`[data-v="${verse?.v}"]`);
+    if (!ol || !li) return;
+    ol.scrollTo({
+      top: li.offsetTop - ol.clientHeight / 3,
+      behavior: "smooth",
+    });
+  }, [verse?.v, open, text]);
+
+  function seek(ms: number) {
+    if (!chapter) return;
+    load(chapter, ms, el.current?.playbackRate ?? 1, true);
+  }
+  function step(by: 1 | -1) {
+    const here = verses[vi];
+    const to =
+      by === 1
+        ? verses[vi + 1]
+        : here && now - here.start > 2000
+          ? here
+          : verses[Math.max(0, vi - 1)];
+    if (to) seek(to.start);
+  }
+  function toggle() {
+    const a = el.current;
+    if (!a) return;
+    if (a.paused) void a.play().catch(() => setFailed(true));
+    else a.pause();
+  }
+
+  // on its own chapter's page the page's player has it
+  if (!chapter || path === chapter.href) return null;
+
+  const duration = chapter.audio.duration;
+  const progress = Math.min(1, Math.max(0, (now - from) / duration));
+
+  return (
+    <div
+      role="region"
+      aria-label={`Reading aloud: ${chapter.label}`}
+      className={cn(
+        "fixed inset-x-3 bottom-3 z-40 font-ui transition-[opacity,translate] duration-300 sm:inset-x-auto sm:right-5 sm:bottom-5 sm:w-[24rem] starting:translate-y-2 starting:opacity-0",
+        // the Atlas keeps its era timeline along the bottom
+        path.startsWith("/atlas") && "bottom-32 sm:bottom-28",
+      )}
+    >
+      <div className="overflow-hidden rounded-2xl border border-rule bg-surface-raised/95 shadow-raised backdrop-blur-sm">
+        {open && (
+          <ol
+            ref={list}
+            className="relative max-h-[min(22rem,45dvh)] space-y-1 overflow-y-auto border-b border-rule px-4 py-3 font-reading text-[1.0625rem] leading-relaxed"
+          >
+            {!text && (
+              <li className="py-6 text-center font-ui text-sm text-ink-muted">
+                Opening the chapter…
+              </li>
+            )}
+            {text &&
+              Object.entries(text).map(([n, words]) => {
+                const v = Number(n);
+                const at = verses.find((x) => x.v === v);
+                const lit = v === verse?.v;
+                return (
+                  <li key={n} data-v={v}>
+                    <button
+                      type="button"
+                      onClick={() => at && seek(at.start)}
+                      aria-current={lit ? "true" : undefined}
+                      className={cn(
+                        "-mx-2 w-[calc(100%+1rem)] rounded-md px-2 py-0.5 text-left transition-colors duration-300",
+                        lit
+                          ? "bg-surface-sunken text-ink"
+                          : "text-ink-muted hover:text-ink",
+                      )}
+                    >
+                      <sup className="mr-1 font-ui text-[0.65rem] text-ink-muted">
+                        {v}
+                      </sup>
+                      {words}
+                    </button>
+                  </li>
+                );
+              })}
+          </ol>
+        )}
+        <div className="flex items-center gap-2 p-2">
+          <button
+            type="button"
+            onClick={toggle}
+            aria-label={playing ? "Pause the reading" : "Play the reading"}
+            className="grid size-11 shrink-0 place-items-center rounded-full bg-ink text-on-ink hover:bg-ink/90 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus"
+          >
+            {playing ? (
+              <Pause aria-hidden className="size-4.5" />
+            ) : (
+              <Play aria-hidden className="size-4.5 translate-x-px" />
+            )}
+          </button>
+          <button
+            type="button"
+            onClick={() => setOpen((o) => !o)}
+            aria-expanded={open}
+            className="min-w-0 flex-1 rounded-lg px-1.5 py-1 text-left hover:bg-ink/5 focus-visible:outline-2 focus-visible:outline-focus"
+          >
+            <span className="flex items-center gap-1 text-sm font-medium text-ink">
+              <span className="truncate">{chapter.label}</span>
+              <ChevronDown
+                aria-hidden
+                className={cn(
+                  "size-3.5 shrink-0 text-ink-muted transition-transform",
+                  !open && "rotate-180",
+                )}
+              />
+            </span>
+            <span className="block truncate text-xs text-ink-muted">
+              {failed
+                ? "The reading wouldn’t play"
+                : `Verse ${verse?.v ?? 1} · ${chapter.audio.narrator}`}
+            </span>
+            <span
+              aria-hidden
+              className="mt-1 block h-0.5 overflow-hidden rounded-full bg-rule"
+            >
+              <span
+                className="block h-full bg-ink transition-[width] duration-300 ease-linear"
+                style={{ width: `${progress * 100}%` }}
+              />
+            </span>
+          </button>
+          <MiniButton label="The verse before" onClick={() => step(-1)}>
+            <SkipBack aria-hidden className="size-4" />
+          </MiniButton>
+          <MiniButton label="The next verse" onClick={() => step(1)}>
+            <SkipForward aria-hidden className="size-4" />
+          </MiniButton>
+          <Link
+            href={`${chapter.href}#${chapter.version.toLowerCase()}-v${verse?.v ?? 1}`}
+            aria-label="Open in the reader"
+            title="Open in the reader"
+            className="grid size-9 shrink-0 place-items-center rounded-full text-ink-muted hover:bg-ink/5 hover:text-ink focus-visible:outline-2 focus-visible:outline-focus"
+          >
+            <BookOpenText aria-hidden className="size-4" />
+          </Link>
+          <MiniButton label="Stop the reading" onClick={() => stop()}>
+            <X aria-hidden className="size-4" />
+          </MiniButton>
+        </div>
+      </div>
+    </div>
+  );
+}
+
+function MiniButton({
+  label,
+  onClick,
+  children,
+}: {
+  label: string;
+  onClick: () => void;
+  children: React.ReactNode;
+}) {
+  return (
+    <button
+      type="button"
+      onClick={onClick}
+      aria-label={label}
+      title={label}
+      className="grid size-9 shrink-0 place-items-center rounded-full text-ink-muted hover:bg-ink/5 hover:text-ink focus-visible:outline-2 focus-visible:outline-focus"
+    >
+      {children}
+    </button>
+  );
+}
