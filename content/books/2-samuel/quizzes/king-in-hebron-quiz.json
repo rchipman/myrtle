@@ -1,0 +1,56 @@
+{
+  "id": "king-in-hebron-quiz",
+  "idea": "king-in-hebron",
+  "book": "2-samuel",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Where was David first anointed king?",
+      "choices": ["Jerusalem", "Bethlehem", "Hebron", "Gibeah"],
+      "answer": 2,
+      "explanation": "The men of Judah came to Hebron, and there they anointed David king over the house of Judah.",
+      "ref": "2Sam 2:4"
+    },
+    {
+      "id": "q2",
+      "prompt": "Who was made king over the northern tribes after Saul died?",
+      "choices": [
+        "Ish-bosheth, Saul's son",
+        "Abner, Saul's general",
+        "Jonathan's son"
+      ],
+      "answer": 0,
+      "explanation": "Abner took Saul's son Ish-bosheth and made him king over all Israel.",
+      "ref": "2Sam 2:8-9",
+      "page": 1
+    },
+    {
+      "id": "q3",
+      "prompt": "What did the tribes say the LORD had told David?",
+      "choices": [
+        "You will build My house",
+        "You will shepherd My people Israel",
+        "You will defeat the Philistines"
+      ],
+      "answer": 1,
+      "explanation": "To you the LORD said, 'You will shepherd My people Israel, and you will be ruler over them.'",
+      "ref": "2Sam 5:2",
+      "page": 2
+    },
+    {
+      "id": "q4",
+      "prompt": "How long did David reign in all?",
+      "choices": [
+        "Seven years",
+        "Twenty years",
+        "Thirty-three years",
+        "Forty years"
+      ],
+      "answer": 3,
+      "explanation": "David was thirty years old when he became king, and he reigned forty years.",
+      "ref": "2Sam 5:4",
+      "page": 2
+    }
+  ],
+  "status": "draft"
+}

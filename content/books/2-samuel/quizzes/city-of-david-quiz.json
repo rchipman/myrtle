@@ -1,0 +1,56 @@
+{
+  "id": "city-of-david-quiz",
+  "idea": "city-of-david",
+  "book": "2-samuel",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Who held Jerusalem before David took it?",
+      "choices": [
+        "The Philistines",
+        "The Jebusites",
+        "The Ammonites",
+        "The Amalekites"
+      ],
+      "answer": 1,
+      "explanation": "The king and his men marched to Jerusalem against the Jebusites who inhabited the land.",
+      "ref": "2Sam 5:6"
+    },
+    {
+      "id": "q2",
+      "prompt": "What did David call the fortress after he moved in?",
+      "choices": [
+        "The City of David",
+        "The House of the LORD",
+        "The City of Peace"
+      ],
+      "answer": 0,
+      "explanation": "David took up residence in the fortress and called it the City of David.",
+      "ref": "2Sam 5:9",
+      "page": 1
+    },
+    {
+      "id": "q3",
+      "prompt": "Who sent cedar logs and builders for David's palace?",
+      "choices": ["The king of Egypt", "Abner", "Hiram king of Tyre"],
+      "answer": 2,
+      "explanation": "Hiram king of Tyre sent envoys to David, along with cedar logs, carpenters and stonemasons.",
+      "ref": "2Sam 5:11",
+      "page": 2
+    },
+    {
+      "id": "q4",
+      "prompt": "Why, according to the writer, did David become greater and greater?",
+      "choices": [
+        "His army was the largest",
+        "The LORD God of Hosts was with him",
+        "He made peace with every neighbor"
+      ],
+      "answer": 1,
+      "explanation": "David became greater and greater, for the LORD God of Hosts was with him.",
+      "ref": "2Sam 5:10",
+      "page": 2
+    }
+  ],
+  "status": "draft"
+}

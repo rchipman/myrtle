@@ -1,0 +1,108 @@
+{
+  "id": "the-threshing-floor",
+  "book": "2-samuel",
+  "arc": "davids-troubles",
+  "order": 9,
+  "title": "The threshing floor of Araunah",
+  "body": [
+    "The book's last story begins with a count. David orders Joab to number the fighting men from Dan to Beersheba, the whole length of the land. Even Joab asks why the king wants such a thing. The count takes more than nine months. When the totals come in, David's conscience strikes him. I have sinned greatly, he prays.",
+    "The prophet Gad brings three choices: famine, flight from enemies, or plague. David chooses to fall into the hand of the LORD, because his mercies are great. A plague kills seventy thousand. As the destroying angel reaches Jerusalem, God says, Enough! David pleads: I am the shepherd, and I have sinned. These sheep, what have they done?",
+    "The angel had stopped by the threshing floor of Araunah, a Jebusite. Gad tells David to build an altar there. Araunah offers the floor, the oxen and the wood as a gift. David insists on paying. I will not offer to the LORD, he says, burnt offerings **that cost me nothing**. He builds the altar, the plague stops, and there the book ends."
+  ],
+  "heads": ["Three choices", "What costs me nothing"],
+  "verses": ["2Sam 24:10", "2Sam 24:14-17", "2Sam 24:24-25"],
+  "deeper": [
+    "Chronicles says Solomon built the temple on this very threshing floor, and calls the place Mount Moriah (2 Chr 3:1). So the book that began with David's rise ends at the spot where the temple will stand.",
+    "Jewish tradition has linked Moriah with the mountain where Abraham bound Isaac since at least the 1st century AD, though many modern scholars treat them as separate places. The site, the Temple Mount, is the holiest place in Judaism. The Dome of the Rock, completed in the late 7th century AD, stands there today, and the site is the third holiest in Islam.",
+    "Samuel says the LORD's anger stirred David to take the census. Chronicles, telling the same story, says Satan incited him (1 Chr 21:1). Samuel's price is fifty shekels of silver for the floor and oxen; Chronicles gives six hundred shekels of gold for the site."
+  ],
+  "quotes": [
+    {
+      "ref": "2Sam 24:24",
+      "translation": "BSB",
+      "text": "“No,” replied the king, “I insist on paying a price, for I will not offer to the LORD my God burnt offerings that cost me nothing.” So David bought the threshing floor and the oxen for fifty shekels of silver."
+    },
+    {
+      "ref": "2Sam 24:17",
+      "translation": "BSB",
+      "text": "When David saw the angel striking down the people, he said to the LORD, “Surely I, the shepherd, have sinned and acted wickedly. But these sheep, what have they done? Please, let Your hand fall upon me and my father’s house.”"
+    },
+    {
+      "ref": "2Sam 24:16",
+      "translation": "BSB",
+      "text": "But when the angel stretched out his hand to destroy Jerusalem, the LORD relented from the calamity and said to the angel who was destroying the people, “Enough! Withdraw your hand now!” At that time the angel of the LORD was by the threshing floor of Araunah the Jebusite.",
+      "speech": [
+        {
+          "who": "god",
+          "text": "Enough! Withdraw your hand now!"
+        }
+      ]
+    }
+  ],
+  "whereToRead": ["2Sam 24:1-25", "1Chr 21:1-30", "2Chr 3:1"],
+  "claims": [
+    {
+      "text": "David ordered a census of the fighting men, and afterward his conscience was stricken.",
+      "certainty": "scripture",
+      "refs": ["2Sam 24:1-2", "2Sam 24:10"]
+    },
+    {
+      "text": "Offered famine, flight or plague, David chose to fall into the hand of the LORD.",
+      "certainty": "scripture",
+      "refs": ["2Sam 24:13-14"]
+    },
+    {
+      "text": "Seventy thousand died, and the LORD stopped the angel at the threshing floor of Araunah.",
+      "certainty": "scripture",
+      "refs": ["2Sam 24:15-16"]
+    },
+    {
+      "text": "David refused to offer what cost him nothing, bought the threshing floor and built an altar, and the plague was halted.",
+      "certainty": "scripture",
+      "refs": ["2Sam 24:24-25"]
+    },
+    {
+      "text": "Solomon built the temple on Mount Moriah, on the threshing floor of Ornan the Jebusite.",
+      "certainty": "scripture",
+      "refs": ["2Chr 3:1"]
+    },
+    {
+      "text": "Chronicles says Satan incited David to take the census, and gives the price of the site as six hundred shekels of gold.",
+      "certainty": "scripture",
+      "refs": ["1Chr 21:1", "1Chr 21:25"]
+    },
+    {
+      "text": "Mount Moriah of Chronicles is the same place as the Moriah where Abraham bound Isaac.",
+      "certainty": "debated",
+      "sources": ["wikipedia-temple-mount"],
+      "positions": [
+        {
+          "label": "One place",
+          "text": "Jewish tradition has identified the two since at least the 1st century AD.",
+          "sources": ["wikipedia-temple-mount"]
+        },
+        {
+          "label": "Two places",
+          "text": "Modern scholarship generally treats them as distinct.",
+          "sources": ["wikipedia-temple-mount"]
+        }
+      ]
+    },
+    {
+      "text": "The Temple Mount is the holiest site in Judaism and the third holiest in Islam. The Dome of the Rock there was completed in 692.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-temple-mount"]
+    }
+  ],
+  "tags": {
+    "passages": ["2Sam 24:1-25", "2Chr 3:1"],
+    "people": ["david"],
+    "places": ["jerusalem", "jerusalem-temple", "moriah"],
+    "themes": ["sin", "grace"]
+  },
+  "card": {
+    "summary": "David's census brings a plague. It stops at a threshing floor in Jerusalem, where he buys the land and builds an altar.",
+    "quote": 0
+  },
+  "status": "draft"
+}

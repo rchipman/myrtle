@@ -1,0 +1,60 @@
+{
+  "id": "david-and-bathsheba-quiz",
+  "idea": "david-and-bathsheba",
+  "book": "2-samuel",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Where was David when he first saw Bathsheba?",
+      "choices": [
+        "On the roof of the palace",
+        "At the city gate",
+        "In the army camp"
+      ],
+      "answer": 0,
+      "explanation": "David got up from his bed and strolled around on the roof of the palace, and from the roof he saw a woman bathing.",
+      "ref": "2Sam 11:2"
+    },
+    {
+      "id": "q2",
+      "prompt": "Why did Uriah refuse to go home?",
+      "choices": [
+        "He was angry with David",
+        "The ark and the army were camped in the field",
+        "His house had been sold",
+        "He was too ill to walk"
+      ],
+      "answer": 1,
+      "explanation": "The ark and Israel and Judah are dwelling in tents. How can I go to my house to eat and drink?",
+      "ref": "2Sam 11:11",
+      "page": 1
+    },
+    {
+      "id": "q3",
+      "prompt": "What did David's letter tell Joab to do?",
+      "choices": [
+        "Send Uriah home with honor",
+        "Make Uriah a commander",
+        "Put Uriah at the front and then withdraw"
+      ],
+      "answer": 2,
+      "explanation": "Put Uriah at the front of the fiercest battle; then withdraw from him, so that he may be struck down and killed.",
+      "ref": "2Sam 11:15",
+      "page": 2
+    },
+    {
+      "id": "q4",
+      "prompt": "How does the chapter sum up what David had done?",
+      "choices": [
+        "It was wise in the eyes of Israel",
+        "It was hidden from everyone",
+        "It was evil in the sight of the LORD"
+      ],
+      "answer": 2,
+      "explanation": "The thing that David had done was evil in the sight of the LORD.",
+      "ref": "2Sam 11:27",
+      "page": 2
+    }
+  ],
+  "status": "draft"
+}

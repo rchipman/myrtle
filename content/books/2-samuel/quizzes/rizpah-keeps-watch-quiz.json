@@ -1,0 +1,60 @@
+{
+  "id": "rizpah-keeps-watch-quiz",
+  "idea": "rizpah-keeps-watch",
+  "book": "2-samuel",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What reason did God give for the famine?",
+      "choices": [
+        "David had counted the people",
+        "Saul had killed the Gibeonites",
+        "The ark was in a tent",
+        "The people had worshiped idols"
+      ],
+      "answer": 1,
+      "explanation": "It is because of the blood shed by Saul and his family, because he killed the Gibeonites.",
+      "ref": "2Sam 21:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "Whom did David spare, and why?",
+      "choices": [
+        "Mephibosheth, because of his oath to Jonathan",
+        "Rizpah's sons, because of her grief",
+        "Ziba, because of his service"
+      ],
+      "answer": 0,
+      "explanation": "The king spared Mephibosheth son of Jonathan because of the oath before the LORD between David and Jonathan.",
+      "ref": "2Sam 21:7",
+      "page": 1
+    },
+    {
+      "id": "q3",
+      "prompt": "What did Rizpah do on the rock?",
+      "choices": [
+        "She prayed for rain",
+        "She built an altar",
+        "She kept the birds and wild animals from the bodies"
+      ],
+      "answer": 2,
+      "explanation": "She did not allow the birds of the air to rest on them by day, nor the beasts of the field by night.",
+      "ref": "2Sam 21:10",
+      "page": 2
+    },
+    {
+      "id": "q4",
+      "prompt": "What did David do when he was told about Rizpah?",
+      "choices": [
+        "He sent her away",
+        "He gathered the bones and buried them",
+        "He gave her silver and gold"
+      ],
+      "answer": 1,
+      "explanation": "David had the bones of Saul and Jonathan brought, gathered the bones of those who had been hanged, and buried them.",
+      "ref": "2Sam 21:12-14",
+      "page": 2
+    }
+  ],
+  "status": "draft"
+}

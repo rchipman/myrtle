@@ -1,0 +1,57 @@
+{
+  "id": "water-from-bethlehem-quiz",
+  "idea": "water-from-bethlehem",
+  "book": "2-samuel",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What did David long for while the Philistines held Bethlehem?",
+      "choices": [
+        "Bread from his father's house",
+        "Water from the well near the gate",
+        "Grapes from its vineyards"
+      ],
+      "answer": 1,
+      "explanation": "Oh, that someone would get me a drink of water from the well near the gate of Bethlehem!",
+      "ref": "2Sam 23:15",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What did David do with the water?",
+      "choices": [
+        "He poured it out to the LORD",
+        "He shared it with the three",
+        "He drank it and gave thanks",
+        "He saved it for the wounded"
+      ],
+      "answer": 0,
+      "explanation": "He refused to drink it; instead, he poured it out to the LORD.",
+      "ref": "2Sam 23:16",
+      "page": 1
+    },
+    {
+      "id": "q3",
+      "prompt": "Whose name ends the list of mighty men?",
+      "choices": ["Joab", "Abishai", "Uriah the Hittite"],
+      "answer": 2,
+      "explanation": "And Uriah the Hittite. There were thirty-seven in all.",
+      "ref": "2Sam 23:39",
+      "page": 2
+    },
+    {
+      "id": "q4",
+      "prompt": "In David's last words, what is a just ruler like?",
+      "choices": [
+        "A wall around a city",
+        "A lion among the flocks",
+        "The light of morning at sunrise"
+      ],
+      "answer": 2,
+      "explanation": "He who rules the people with justice is like the light of the morning at sunrise of a cloudless dawn.",
+      "ref": "2Sam 23:3-4",
+      "page": 2
+    }
+  ],
+  "status": "draft"
+}

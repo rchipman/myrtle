@@ -1,0 +1,56 @@
+{
+  "id": "absaloms-revolt-quiz",
+  "idea": "absaloms-revolt",
+  "book": "2-samuel",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "How did Absalom win the people's support?",
+      "choices": [
+        "He gave them silver from the treasury",
+        "He told those seeking justice that he would hear them if he were judge",
+        "He defeated the Philistines",
+        "He promised to lower their taxes"
+      ],
+      "answer": 1,
+      "explanation": "If only someone would appoint me judge in the land, then everyone with a grievance could come to me, and I would give him justice.",
+      "ref": "2Sam 15:4"
+    },
+    {
+      "id": "q2",
+      "prompt": "How did David go up the Mount of Olives?",
+      "choices": [
+        "Weeping, barefoot, with his head covered",
+        "On a mule, with trumpets",
+        "At night, in disguise"
+      ],
+      "answer": 0,
+      "explanation": "David continued up the Mount of Olives, weeping as he went up. His head was covered, and he was walking barefoot.",
+      "ref": "2Sam 15:30",
+      "page": 1
+    },
+    {
+      "id": "q3",
+      "prompt": "What did David do with the ark when the priests brought it out?",
+      "choices": [
+        "He hid it in a cave",
+        "He carried it into the wilderness",
+        "He sent it back to the city"
+      ],
+      "answer": 2,
+      "explanation": "Then the king said to Zadok, 'Return the ark of God to the city.'",
+      "ref": "2Sam 15:25",
+      "page": 1
+    },
+    {
+      "id": "q4",
+      "prompt": "Whose advice did Absalom follow?",
+      "choices": ["Ahithophel's", "Joab's", "Hushai's"],
+      "answer": 2,
+      "explanation": "Absalom and all the men of Israel said, 'The advice of Hushai the Archite is better than that of Ahithophel.'",
+      "ref": "2Sam 17:14",
+      "page": 2
+    }
+  ],
+  "status": "draft"
+}

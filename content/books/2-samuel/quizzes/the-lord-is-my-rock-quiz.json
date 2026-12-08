@@ -1,0 +1,54 @@
+{
+  "id": "the-lord-is-my-rock-quiz",
+  "idea": "the-lord-is-my-rock",
+  "book": "2-samuel",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "When did David sing this song?",
+      "choices": [
+        "On the day he was first anointed",
+        "When the LORD had delivered him from all his enemies and from Saul",
+        "When the ark reached Jerusalem"
+      ],
+      "answer": 1,
+      "explanation": "David sang this song to the LORD on the day the LORD had delivered him from the hand of all his enemies and from the hand of Saul.",
+      "ref": "2Sam 22:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "Which of these does the song call the LORD?",
+      "choices": ["My rock", "My river", "My vineyard", "My crown"],
+      "answer": 0,
+      "explanation": "The LORD is my rock, my fortress, and my deliverer.",
+      "ref": "2Sam 22:2"
+    },
+    {
+      "id": "q3",
+      "prompt": "Why, according to the song, did God rescue David?",
+      "choices": [
+        "Because David was the strongest",
+        "Because Israel needed a king",
+        "Because He delighted in him"
+      ],
+      "answer": 2,
+      "explanation": "He brought me out into the open; He rescued me because He delighted in me.",
+      "ref": "2Sam 22:20",
+      "page": 1
+    },
+    {
+      "id": "q4",
+      "prompt": "To whom does the song say God shows loving devotion forever?",
+      "choices": [
+        "To the priests of Israel",
+        "To David and his descendants",
+        "To the house of Saul"
+      ],
+      "answer": 1,
+      "explanation": "He shows loving devotion to His anointed, to David and his descendants forever.",
+      "ref": "2Sam 22:51",
+      "page": 2
+    }
+  ],
+  "status": "draft"
+}

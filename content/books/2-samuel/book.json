@@ -22,8 +22,18 @@
         }
       ]
     },
+    "setting": {
+      "text": "2 Samuel begins just after Saul's death in battle and follows David's forty-year reign, first in Hebron over Judah and then in Jerusalem over all Israel.",
+      "certainty": "scripture",
+      "refs": ["2Sam 1:1", "2Sam 5:4-5"]
+    },
     "date": {
       "text": "1 and 2 Samuel were one book until the Greek translation divided it in two.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-books-of-samuel"]
+    },
+    "manuscripts": {
+      "text": "Parts of Samuel survive in four Dead Sea Scrolls from the 2nd and 1st centuries BC, three of them from Cave 4 at Qumran. The first Greek translation was made from a Hebrew text that differed considerably from the one Jews use today. The oldest complete Hebrew copy of Samuel is in the Aleppo Codex, from the 10th century AD.",
       "certainty": "consensus",
       "sources": ["wikipedia-books-of-samuel"]
     }
@@ -47,8 +57,15 @@
   "tags": {
     "passages": ["2Sam 1-24"],
     "people": ["david"],
-    "places": ["jerusalem"],
-    "themes": ["covenant", "kingdom-of-god", "messiah"]
+    "places": ["jerusalem", "bethlehem"],
+    "themes": [
+      "covenant",
+      "kingdom-of-god",
+      "messiah",
+      "sin",
+      "forgiveness",
+      "loyalty"
+    ]
   },
   "status": "draft"
 }

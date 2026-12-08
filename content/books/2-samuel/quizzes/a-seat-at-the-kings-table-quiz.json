@@ -1,0 +1,60 @@
+{
+  "id": "a-seat-at-the-kings-table-quiz",
+  "idea": "a-seat-at-the-kings-table",
+  "book": "2-samuel",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Why did David want to show kindness to someone from Saul's family?",
+      "choices": [
+        "To win over the northern tribes",
+        "For the sake of Jonathan",
+        "Because Samuel told him to"
+      ],
+      "answer": 1,
+      "explanation": "Is there anyone left from the house of Saul to whom I can show kindness for the sake of Jonathan?",
+      "ref": "2Sam 9:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "How had Mephibosheth become lame?",
+      "choices": [
+        "He was wounded in battle",
+        "He was born that way",
+        "He fell when his nurse fled with him"
+      ],
+      "answer": 2,
+      "explanation": "His nurse picked him up and fled, but as she was hurrying to escape, he fell and became lame.",
+      "ref": "2Sam 4:4",
+      "page": 1
+    },
+    {
+      "id": "q3",
+      "prompt": "What did David give back to Mephibosheth?",
+      "choices": [
+        "All the land of his grandfather Saul",
+        "Saul's crown",
+        "Command of the army",
+        "The city of Gibeah"
+      ],
+      "answer": 0,
+      "explanation": "I will restore to you all the land of your grandfather Saul, and you will always eat at my table.",
+      "ref": "2Sam 9:7",
+      "page": 2
+    },
+    {
+      "id": "q4",
+      "prompt": "Where did Mephibosheth eat from then on?",
+      "choices": [
+        "With the servants of Ziba",
+        "At the city gate",
+        "At the king's table"
+      ],
+      "answer": 2,
+      "explanation": "Mephibosheth ate at David's table like one of the king's own sons.",
+      "ref": "2Sam 9:11",
+      "page": 2
+    }
+  ],
+  "status": "draft"
+}

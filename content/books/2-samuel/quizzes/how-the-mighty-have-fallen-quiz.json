@@ -1,0 +1,56 @@
+{
+  "id": "how-the-mighty-have-fallen-quiz",
+  "idea": "how-the-mighty-have-fallen",
+  "book": "2-samuel",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "How did David react to the news that Saul was dead?",
+      "choices": [
+        "He held a feast",
+        "He tore his clothes, wept and fasted",
+        "He marched at once on Saul's city"
+      ],
+      "answer": 1,
+      "explanation": "David and his men tore their clothes and mourned, wept and fasted until evening.",
+      "ref": "2Sam 1:11-12"
+    },
+    {
+      "id": "q2",
+      "prompt": "What line does David's lament repeat three times?",
+      "choices": [
+        "The LORD is my shepherd",
+        "Tell it not in Gath",
+        "How the mighty have fallen"
+      ],
+      "answer": 2,
+      "explanation": "Your glory, O Israel, lies slain on your heights. How the mighty have fallen!",
+      "ref": "2Sam 1:19",
+      "page": 1
+    },
+    {
+      "id": "q3",
+      "prompt": "What does the lament compare Saul and Jonathan to?",
+      "choices": [
+        "Eagles and lions",
+        "Cedars and oaks",
+        "Stars and the sun",
+        "Wolves and bears"
+      ],
+      "answer": 0,
+      "explanation": "They were swifter than eagles; they were stronger than lions.",
+      "ref": "2Sam 1:23",
+      "page": 1
+    },
+    {
+      "id": "q4",
+      "prompt": "What does David call Jonathan in the song?",
+      "choices": ["My king", "My rival", "My brother"],
+      "answer": 2,
+      "explanation": "I grieve for you, Jonathan, my brother.",
+      "ref": "2Sam 1:26",
+      "page": 2
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,56 @@
+{
+  "id": "the-sword-in-davids-house-quiz",
+  "idea": "the-sword-in-davids-house",
+  "book": "2-samuel",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What did Tamar say to Amnon?",
+      "choices": [
+        "Such a thing should never be done in Israel",
+        "The king has sent me to you",
+        "I will tell no one"
+      ],
+      "answer": 0,
+      "explanation": "Do not violate me, for such a thing should never be done in Israel.",
+      "ref": "2Sam 13:12"
+    },
+    {
+      "id": "q2",
+      "prompt": "How did King David respond when he heard what Amnon had done?",
+      "choices": [
+        "He sent Amnon away from Jerusalem",
+        "He was furious",
+        "He did not believe it",
+        "He blamed Absalom"
+      ],
+      "answer": 1,
+      "explanation": "When King David heard all this, he was furious.",
+      "ref": "2Sam 13:21",
+      "page": 1
+    },
+    {
+      "id": "q3",
+      "prompt": "How long did Absalom wait before he had Amnon killed?",
+      "choices": ["Seven days", "Three months", "Two years"],
+      "answer": 2,
+      "explanation": "Two years later, Absalom invited all the sons of the king to his sheep-shearing.",
+      "ref": "2Sam 13:23",
+      "page": 1
+    },
+    {
+      "id": "q4",
+      "prompt": "What happened when David finally saw Absalom again?",
+      "choices": [
+        "He sent him back to Geshur",
+        "He put him in prison",
+        "The king kissed Absalom"
+      ],
+      "answer": 2,
+      "explanation": "Absalom came to him and bowed facedown before him. Then the king kissed Absalom.",
+      "ref": "2Sam 14:33",
+      "page": 2
+    }
+  ],
+  "status": "draft"
+}

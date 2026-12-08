@@ -1,0 +1,56 @@
+{
+  "id": "the-ark-comes-home-quiz",
+  "idea": "the-ark-comes-home",
+  "book": "2-samuel",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What was the ark carried on during the first attempt?",
+      "choices": ["A new cart", "The shoulders of priests", "A royal chariot"],
+      "answer": 0,
+      "explanation": "They set the ark of God on a new cart and brought it from the house of Abinadab.",
+      "ref": "2Sam 6:3"
+    },
+    {
+      "id": "q2",
+      "prompt": "What happened when the oxen stumbled?",
+      "choices": [
+        "The ark fell and broke",
+        "The cart turned back",
+        "Uzzah took hold of the ark and died"
+      ],
+      "answer": 2,
+      "explanation": "Uzzah reached out and took hold of the ark of God, and he died there beside it.",
+      "ref": "2Sam 6:6-7",
+      "page": 1
+    },
+    {
+      "id": "q3",
+      "prompt": "Where did the ark stay for three months?",
+      "choices": [
+        "In Saul's old palace",
+        "In the house of Obed-edom",
+        "In a cave near Hebron",
+        "In the tabernacle at Shiloh"
+      ],
+      "answer": 1,
+      "explanation": "The ark of the LORD remained in the house of Obed-edom the Gittite for three months.",
+      "ref": "2Sam 6:11",
+      "page": 1
+    },
+    {
+      "id": "q4",
+      "prompt": "Who despised David for dancing?",
+      "choices": [
+        "Nathan the prophet",
+        "Joab his general",
+        "Michal, Saul's daughter"
+      ],
+      "answer": 2,
+      "explanation": "Michal looked down from a window, saw King David leaping and dancing, and despised him in her heart.",
+      "ref": "2Sam 6:16",
+      "page": 2
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,60 @@
+{
+  "id": "o-my-son-absalom-quiz",
+  "idea": "o-my-son-absalom",
+  "book": "2-samuel",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What order did David give his commanders about Absalom?",
+      "choices": [
+        "Bring him back in chains",
+        "Treat him gently for my sake",
+        "Do not let him escape",
+        "Kill him quickly"
+      ],
+      "answer": 1,
+      "explanation": "Treat the young man Absalom gently for my sake.",
+      "ref": "2Sam 18:5"
+    },
+    {
+      "id": "q2",
+      "prompt": "How was Absalom caught?",
+      "choices": [
+        "His head was caught in an oak tree",
+        "His chariot broke a wheel",
+        "His own men handed him over"
+      ],
+      "answer": 0,
+      "explanation": "As the mule went under the thick branches of a large oak, Absalom's head was caught fast in the tree.",
+      "ref": "2Sam 18:9",
+      "page": 1
+    },
+    {
+      "id": "q3",
+      "prompt": "Who killed Absalom?",
+      "choices": [
+        "David",
+        "The soldier who found him",
+        "Joab and his armor-bearers"
+      ],
+      "answer": 2,
+      "explanation": "Joab thrust three spears through the heart of Absalom, and ten young men who carried Joab's armor struck him and killed him.",
+      "ref": "2Sam 18:14-15",
+      "page": 1
+    },
+    {
+      "id": "q4",
+      "prompt": "What did David cry out when he heard the news?",
+      "choices": [
+        "The LORD has avenged me",
+        "Blessed be the LORD",
+        "If only I had died instead of you"
+      ],
+      "answer": 2,
+      "explanation": "O my son Absalom! My son, my son Absalom! If only I had died instead of you, O Absalom, my son, my son!",
+      "ref": "2Sam 18:33",
+      "page": 2
+    }
+  ],
+  "status": "draft"
+}
