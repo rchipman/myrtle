@@ -1,0 +1,104 @@
+{
+  "cues": [
+    {
+      "at": "1-2",
+      "to": "thing",
+      "title": "Herod’s Temple",
+      "text": "Herod the Great began rebuilding the temple in about 20 BC and doubled the size of its great platform. Roman troops under Titus destroyed it in the year 70, and it was never rebuilt."
+    },
+    {
+      "at": "3-14",
+      "to": "name:mount-of-olives"
+    },
+    {
+      "at": "15-25",
+      "to": "name:daniel"
+    },
+    {
+      "at": "26-35",
+      "to": "word:son-of-man"
+    },
+    {
+      "at": "36-51",
+      "to": "name:noah"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-2",
+      "title": "Not one stone left",
+      "place": "jerusalem",
+      "cast": ["jesus"],
+      "notes": [
+        {
+          "at": "1",
+          "text": "In Mark’s telling a disciple says, “Teacher, look at the magnificent stones and buildings!” (Mark 13:1)."
+        }
+      ]
+    },
+    {
+      "at": "3-14",
+      "title": "Birth pains",
+      "place": "mount-of-olives",
+      "cast": ["jesus"],
+      "notes": [
+        {
+          "at": "3",
+          "text": "This is the fifth and last of Matthew’s long teachings, running through chapter 25. Mark says they sat on the Mount of Olives “opposite the temple” (Mark 13:3)."
+        },
+        {
+          "at": "3",
+          "text": "The disciples ask two things: when the temple will fall, and what will signal the end. Christians have read the answer in different ways, as about the fall of Jerusalem, the end of the age, or both."
+        }
+      ]
+    },
+    {
+      "at": "15-25",
+      "title": "Flee to the mountains",
+      "place": "mount-of-olives",
+      "cast": ["jesus"],
+      "notes": [
+        {
+          "at": "15",
+          "text": "Daniel speaks of an “abomination of desolation” set up where the daily sacrifice is stopped (Daniel 11:31, 12:11). “Let the reader understand” is a nudge to the reader of Matthew."
+        },
+        {
+          "at": "15",
+          "text": "Luke words the same warning more plainly: “when you see Jerusalem surrounded by armies” (Luke 21:20)."
+        }
+      ]
+    },
+    {
+      "at": "26-35",
+      "title": "The coming of the Son of Man",
+      "place": "mount-of-olives",
+      "cast": ["jesus"],
+      "notes": [
+        {
+          "at": "29",
+          "text": "Darkened sun and moon are borrowed from the prophets’ pictures of God’s judgment, as in Isaiah 13:10."
+        },
+        {
+          "at": "30",
+          "text": "Coming on the clouds of heaven is from Daniel 7:13, where one like a son of man approaches the Ancient of Days."
+        }
+      ]
+    },
+    {
+      "at": "36-51",
+      "title": "Keep watch",
+      "place": "mount-of-olives",
+      "cast": ["jesus"],
+      "notes": [
+        {
+          "at": "36",
+          "text": "Jesus says that not even the Son knows the day or hour, only the Father. The point of the stories that follow is to be ready, not to work out when."
+        },
+        {
+          "at": "41",
+          "text": "Grinding grain at a hand mill was daily work. The two women are side by side at the same task, yet one is taken and one is left."
+        }
+      ]
+    }
+  ]
+}

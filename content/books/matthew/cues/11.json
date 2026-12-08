@@ -1,0 +1,79 @@
+{
+  "cues": [
+    { "at": "1-6", "to": "name:john" },
+    { "at": "7-19", "to": "name:elijah" },
+    { "at": "20-24", "to": "name:chorazin" },
+    {
+      "at": "25-30",
+      "to": "thing",
+      "title": "An easy yoke",
+      "text": "A yoke was the wooden bar that joined two oxen so they could pull together. Jesus offers his yoke to the weary, and says it is easy and its load is light."
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-6",
+      "title": "John’s question from prison",
+      "place": "galilee",
+      "cast": ["jesus"],
+      "notes": [
+        {
+          "at": "2",
+          "text": "Matthew waits until chapter 14 to explain why John is in prison: he had told Herod Antipas that his marriage to Herodias was against the Law."
+        },
+        {
+          "at": "5",
+          "text": "Jesus answers with a list that echoes Isaiah 35:5, where the eyes of the blind are opened and the ears of the deaf unstopped."
+        }
+      ]
+    },
+    {
+      "at": "7-19",
+      "title": "More than a prophet",
+      "place": "galilee",
+      "cast": ["jesus"],
+      "notes": [
+        {
+          "at": "10",
+          "text": "The quote is Malachi 3:1, about a messenger sent to prepare the way."
+        },
+        {
+          "at": "14",
+          "text": "The last book of the prophets ends with a promise to send Elijah before the great Day of the LORD (Malachi 4:5). Jesus says John is that Elijah."
+        },
+        {
+          "at": "17",
+          "text": "Jesus pictures children playing weddings and funerals in the market, sulking when the others won’t join in. John was too stern for his critics, and Jesus too joyful."
+        }
+      ]
+    },
+    {
+      "at": "20-24",
+      "title": "Woe to the lake towns",
+      "place": "chinnereth",
+      "cast": ["jesus"],
+      "notes": [
+        {
+          "at": "21",
+          "text": "Tyre and Sidon were old Phoenician port cities on the coast to the north. Tyre lies about 80 km south of modern Beirut."
+        },
+        {
+          "at": "23",
+          "text": "The words about being lifted up and brought down echo Isaiah 14:13-15, a taunt against the proud king of Babylon."
+        }
+      ]
+    },
+    {
+      "at": "25-30",
+      "title": "Rest for the weary",
+      "place": "galilee",
+      "cast": ["jesus"],
+      "notes": [
+        {
+          "at": "29",
+          "text": "“You will find rest for your souls” comes from Jeremiah 6:16, where God tells the people to ask for the good way and walk in it."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "cues": [
+    {
+      "at": "1-8",
+      "to": "name:herod-matt-2-1"
+    },
+    {
+      "at": "9-12",
+      "to": "idea:wise-men-and-a-star"
+    },
+    {
+      "at": "13-15",
+      "to": "idea:out-of-egypt"
+    },
+    {
+      "at": "16-18",
+      "to": "name:ramah"
+    },
+    {
+      "at": "19-23",
+      "to": "name:archelaus"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-8",
+      "title": "Magi come to Jerusalem",
+      "place": "jerusalem",
+      "cast": ["herod-matt-2-1"],
+      "notes": [
+        {
+          "at": "1",
+          "text": "Magi were star-watchers from the east. The word comes from Persia, where it named a class of priests. Matthew does not say how many came, and he never calls them kings."
+        },
+        {
+          "at": "6",
+          "text": "The priests quote Micah 5:2. Bethlehem was also the home town of David, the shepherd who became king (1 Samuel 16:1)."
+        }
+      ]
+    },
+    {
+      "at": "9-12",
+      "title": "Gifts for the Child",
+      "place": "bethlehem",
+      "cast": ["mary", "jesus"],
+      "notes": [
+        {
+          "at": "11",
+          "text": "Later tradition counted three Magi because there are three gifts. The names Caspar, Melchior and Balthazar first appear in a Latin text from about the 700s."
+        }
+      ]
+    },
+    {
+      "at": "13-15",
+      "title": "The flight to Egypt",
+      "place": "egypt",
+      "cast": ["joseph-matt-1-16", "mary", "jesus"],
+      "notes": [
+        {
+          "at": "15",
+          "text": "The line is Hosea 11:1, where “My son” means the people of Israel coming out of Egypt. Matthew sees the story of Israel lived again in Jesus."
+        }
+      ]
+    },
+    {
+      "at": "16-18",
+      "title": "Herod’s rage",
+      "place": "bethlehem",
+      "cast": ["herod-matt-2-1"],
+      "notes": [
+        {
+          "at": "18",
+          "text": "This is Jeremiah 31:15. Rachel, the wife of Jacob, was buried near Bethlehem (Genesis 35:19). Jeremiah pictured her weeping as her children were led away into exile."
+        }
+      ]
+    },
+    {
+      "at": "19-23",
+      "title": "Home to Nazareth",
+      "place": "nazareth",
+      "cast": ["joseph-matt-1-16", "mary", "jesus"],
+      "notes": [
+        {
+          "at": "22",
+          "text": "Archelaus ruled Judea for about ten years after his father. The Jewish writer Josephus says his soldiers killed about 3,000 people at the temple early in his rule. Rome later removed him."
+        },
+        {
+          "at": "23",
+          "text": "No verse in the Old Testament has these exact words. Notice that Matthew says “the prophets” here, not one prophet."
+        }
+      ]
+    }
+  ]
+}

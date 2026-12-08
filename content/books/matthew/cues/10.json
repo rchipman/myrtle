@@ -1,0 +1,88 @@
+{
+  "cues": [
+    { "at": "1-4", "to": "word:apostle" },
+    { "at": "5-15", "to": "name:samaria" },
+    { "at": "16-25", "to": "name:satan" },
+    {
+      "at": "26-33",
+      "to": "thing",
+      "title": "Worth more than sparrows",
+      "text": "Sparrows were among the cheapest things sold in the market. Jesus says not one falls without the Father, and his followers are worth far more."
+    },
+    { "at": "34-42", "to": "word:prophet" }
+  ],
+  "scenes": [
+    {
+      "at": "1-4",
+      "title": "The Twelve are named",
+      "place": "galilee",
+      "cast": ["jesus"],
+      "notes": [
+        {
+          "at": "2",
+          "text": "The New Testament lists the Twelve four times: here, in Mark 3, in Luke 6 and in Acts 1:13. Peter always comes first."
+        },
+        {
+          "at": "3",
+          "text": "Matthew calls himself “the tax collector,” a label the other lists leave off. Where Matthew has Thaddaeus, Luke has “Judas son of James” (Luke 6:16)."
+        }
+      ]
+    },
+    {
+      "at": "5-15",
+      "title": "Sent to the lost sheep of Israel",
+      "place": "galilee",
+      "cast": ["jesus"],
+      "notes": [
+        {
+          "at": "5",
+          "text": "This first mission is to Israel only. At the very end of the book the risen Jesus sends the eleven to “all nations” (28:19)."
+        },
+        {
+          "at": "14",
+          "text": "Paul and Barnabas later do just this, shaking the dust off their feet as they leave a city that drove them out (Acts 13:51)."
+        }
+      ]
+    },
+    {
+      "at": "16-25",
+      "title": "Sheep among wolves",
+      "place": "galilee",
+      "cast": ["jesus"],
+      "notes": [
+        {
+          "at": "25",
+          "text": "Beelzebul is a form of Baal-zebub, “the god of Ekron,” whom King Ahaziah sent to ask about his injury (2 Kings 1:2). In 12:24 the Pharisees call Beelzebul “the prince of demons.”"
+        }
+      ]
+    },
+    {
+      "at": "26-33",
+      "title": "Do not be afraid",
+      "place": "galilee",
+      "cast": ["jesus"],
+      "notes": [
+        {
+          "at": "29",
+          "text": "Luke has the same saying with different prices: five sparrows for two pennies (Luke 12:6)."
+        }
+      ]
+    },
+    {
+      "at": "34-42",
+      "title": "Not peace but a sword",
+      "place": "galilee",
+      "cast": ["jesus"],
+      "notes": [
+        {
+          "at": "35",
+          "text": "Jesus borrows these lines from Micah 7:6, where the prophet mourns a time when families turn on each other."
+        },
+        {
+          "at": "38",
+          "text": "This is the first time the cross is mentioned in Matthew, before Jesus has said anything about how he will die."
+        }
+      ]
+    }
+  ]
+}

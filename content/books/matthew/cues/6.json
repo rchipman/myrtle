@@ -1,0 +1,92 @@
+{
+  "cues": [
+    {
+      "at": "1-4",
+      "to": "thing",
+      "title": "Giving in secret",
+      "text": "Giving to the poor, prayer and fasting were three common acts of devotion. Jesus takes each in turn and asks the same question: who is it done for, the watching crowd or the Father who sees in secret?"
+    },
+    {
+      "at": "5-15",
+      "to": "thing",
+      "title": "The Lord’s Prayer",
+      "text": "Jesus gives his followers a short pattern for prayer. Christians of nearly every church still pray it, often every day."
+    },
+    {
+      "at": "16-18",
+      "to": "word:anoint"
+    },
+    {
+      "at": "19-24",
+      "to": "thing",
+      "title": "Two masters",
+      "text": "A slave could not belong to two owners and serve both well. Jesus uses that picture for God and money: the heart follows whatever it treasures."
+    },
+    {
+      "at": "25-34",
+      "to": "name:solomon"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-4",
+      "title": "Giving to the needy",
+      "place": "galilee",
+      "cast": ["jesus"],
+      "notes": [
+        {
+          "at": "3",
+          "text": "The left hand not knowing what the right is doing is a picture of giving so quietly that you hardly notice it yourself."
+        }
+      ]
+    },
+    {
+      "at": "5-15",
+      "title": "How to pray",
+      "place": "galilee",
+      "cast": ["jesus"],
+      "notes": [
+        {
+          "at": "9",
+          "text": "Luke gives a shorter form of the prayer, which begins simply, “Father, hallowed be Your name” (Luke 11:2)."
+        },
+        {
+          "at": "11",
+          "text": "The Greek word translated “daily” is very rare. It is found nowhere else in ancient Greek writing outside this prayer, so its exact sense is still discussed."
+        },
+        {
+          "at": "13",
+          "text": "Many churches end the prayer with “For Yours is the kingdom, and the power, and the glory.” That line is missing from the oldest copies of Matthew, so the BSB leaves it out."
+        }
+      ]
+    },
+    {
+      "at": "16-18",
+      "title": "Fasting",
+      "place": "galilee",
+      "cast": ["jesus"]
+    },
+    {
+      "at": "19-24",
+      "title": "Treasure in heaven",
+      "place": "galilee",
+      "cast": ["jesus"]
+    },
+    {
+      "at": "25-34",
+      "title": "Do not worry",
+      "place": "galilee",
+      "cast": ["jesus"],
+      "notes": [
+        {
+          "at": "29",
+          "text": "Solomon’s splendor was famous. When the queen of Sheba saw his palace, his table and his servants, “it took her breath away” (1 Kings 10:5)."
+        },
+        {
+          "at": "33",
+          "text": "Here Matthew says “kingdom of God,” one of the few places he does not say “kingdom of heaven.”"
+        }
+      ]
+    }
+  ]
+}

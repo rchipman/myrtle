@@ -1,0 +1,96 @@
+{
+  "cues": [
+    {
+      "at": "1-6",
+      "to": "thing",
+      "title": "Speck and beam",
+      "text": "A speck is a tiny splinter or bit of dust; a beam is a heavy timber. Jesus pictures a man with a plank in his own eye trying to pick dust out of his brother’s."
+    },
+    {
+      "at": "7-12",
+      "to": "thing",
+      "title": "The Golden Rule",
+      "text": "“Do to others as you would have them do to you” has been called the Golden Rule in English since the early 1600s. Jesus says it sums up the Law and the Prophets."
+    },
+    {
+      "at": "13-14",
+      "to": "thing",
+      "title": "Two gates, two roads",
+      "text": "Jesus sets two ways side by side: a wide gate and an easy road that many take, and a small gate and a narrow road that few find."
+    },
+    { "at": "15-23", "to": "word:prophet" },
+    {
+      "at": "24-27",
+      "to": "thing",
+      "title": "Rock and sand",
+      "text": "The sermon ends with a story of two builders. Both hear Jesus’ words; only one acts on them, and only his house stands when the storm comes."
+    },
+    { "at": "28-29", "to": "word:scribe" }
+  ],
+  "scenes": [
+    {
+      "at": "1-6",
+      "title": "Do not judge",
+      "place": "galilee",
+      "cast": ["jesus"]
+    },
+    {
+      "at": "7-12",
+      "title": "Ask, seek, knock",
+      "place": "galilee",
+      "cast": ["jesus"],
+      "notes": [
+        {
+          "at": "12",
+          "text": "The Jewish teacher Hillel put the rule the other way round. The Talmud remembers him saying that what is hateful to you, you should not do to your fellow, and that this is the whole Torah."
+        }
+      ]
+    },
+    {
+      "at": "13-14",
+      "title": "The narrow gate",
+      "place": "galilee",
+      "cast": ["jesus"],
+      "notes": [
+        {
+          "at": "13",
+          "text": "Luke has the same warning as a narrow door that many will try to enter and fail (Luke 13:24)."
+        }
+      ]
+    },
+    {
+      "at": "15-23",
+      "title": "Known by their fruit",
+      "place": "galilee",
+      "cast": ["jesus"],
+      "notes": [
+        {
+          "at": "16",
+          "text": "Jesus uses the same test again in 12:33: “a tree is known by its fruit.”"
+        },
+        {
+          "at": "23",
+          "text": "“Depart from Me” echoes Psalm 6:8, “Depart from me, all you workers of iniquity.”"
+        }
+      ]
+    },
+    {
+      "at": "24-27",
+      "title": "The wise and foolish builders",
+      "place": "galilee",
+      "cast": ["jesus"]
+    },
+    {
+      "at": "28-29",
+      "title": "The crowds are amazed",
+      "place": "galilee",
+      "cast": ["jesus"],
+      "notes": [
+        {
+          "at": "28",
+          "text": "“When Jesus had finished” closes each of the five long teachings in Matthew (7:28, 11:1, 13:53, 19:1 and 26:1). Readers often divide the book around these five teachings."
+        }
+      ]
+    }
+  ]
+}

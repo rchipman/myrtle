@@ -1,0 +1,92 @@
+{
+  "cues": [
+    {
+      "at": "1-8",
+      "to": "name:moses"
+    },
+    {
+      "at": "9-13",
+      "to": "name:elijah"
+    },
+    {
+      "at": "14-21",
+      "to": "thing",
+      "title": "Faith like a mustard seed",
+      "text": "The disciples fail to heal a boy, and Jesus says their faith is too small. Yet faith the size of the tiniest seed, he says, could move a mountain."
+    },
+    {
+      "at": "22-23",
+      "to": "word:son-of-man"
+    },
+    {
+      "at": "24-27",
+      "to": "thing",
+      "title": "The temple tax",
+      "text": "Every Jewish man paid a yearly tax for the temple, two drachmas or half a shekel. The four-drachma coin from the fish pays it for two: Jesus and Peter."
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-8",
+      "title": "The Transfiguration",
+      "cast": ["jesus", "peter", "james", "john-matt-4-21"],
+      "notes": [
+        {
+          "at": "1",
+          "text": "The mountain is not named. Mount Tabor (575 m) has been the traditional site since Origen in the 200s. Others suggest Mount Hermon (2,814 m), which stands above Caesarea Philippi."
+        },
+        {
+          "at": "2",
+          "text": "Moses’ face also shone when he came down from Sinai after speaking with the LORD (Exodus 34:29)."
+        },
+        {
+          "at": "5",
+          "text": "The voice repeats the words from Jesus’ baptism and adds “Listen to Him!” Moses had promised a prophet like himself and told Israel, “You must listen to him” (Deuteronomy 18:15)."
+        }
+      ]
+    },
+    {
+      "at": "9-13",
+      "title": "Elijah has come",
+      "cast": ["jesus", "peter", "james", "john-matt-4-21"]
+    },
+    {
+      "at": "14-21",
+      "title": "A boy set free",
+      "place": "galilee",
+      "cast": ["jesus"],
+      "notes": [
+        {
+          "at": "20",
+          "text": "The mustard seed, the smallest seed in the parable of chapter 13, now becomes a measure of faith."
+        },
+        {
+          "at": "21",
+          "text": "The BSB has no verse 21. The King James Version has a line here: this kind goes out only by prayer and fasting. Modern translations like the BSB leave it out."
+        }
+      ]
+    },
+    {
+      "at": "22-23",
+      "title": "Death foretold again",
+      "place": "galilee",
+      "cast": ["jesus"]
+    },
+    {
+      "at": "24-27",
+      "title": "A coin in a fish",
+      "place": "capernaum",
+      "cast": ["jesus", "peter"],
+      "notes": [
+        {
+          "at": "24",
+          "text": "The tax goes back to the half shekel each man gave as an offering to the LORD when Israel was counted (Exodus 30:13)."
+        },
+        {
+          "at": "27",
+          "text": "The coin is usually thought to be a Tyrian shekel, about 14 grams of nearly pure silver. The temple priests asked for this coin for the tax, though it bore the image of a god of Tyre."
+        }
+      ]
+    }
+  ]
+}

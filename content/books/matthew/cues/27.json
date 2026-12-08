@@ -1,0 +1,190 @@
+{
+  "cues": [
+    {
+      "at": "1-2",
+      "to": "name:pilate"
+    },
+    {
+      "at": "3-10",
+      "to": "name:akeldama"
+    },
+    {
+      "at": "11-23",
+      "to": "name:barabbas"
+    },
+    {
+      "at": "24-26",
+      "to": "thing",
+      "title": "Washing his hands",
+      "text": "Pilate washes his hands in front of the crowd to show he takes no blame for Jesus’ death. Only Matthew tells of this washing."
+    },
+    {
+      "at": "27-31",
+      "to": "thing",
+      "title": "A crown of thorns",
+      "text": "The soldiers dress Jesus as a mock king, with a scarlet robe, a staff for a scepter and a crown twisted from thorns. They kneel, then beat him."
+    },
+    {
+      "at": "32-44",
+      "to": "word:crucifixion"
+    },
+    {
+      "at": "45-56",
+      "to": "word:ninth-hour"
+    },
+    {
+      "at": "57-61",
+      "to": "name:joseph-matt-27-57"
+    },
+    {
+      "at": "62-66",
+      "to": "name:pharisee"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-2",
+      "title": "Handed to Pilate",
+      "place": "jerusalem",
+      "cast": ["jesus", "pilate"],
+      "notes": [
+        {
+          "at": "2",
+          "text": "Pontius Pilate was the Roman prefect of Judea from about 26 to 36, based at Caesarea on the coast. A stone with his name and title was found at Caesarea in 1961."
+        }
+      ]
+    },
+    {
+      "at": "3-10",
+      "title": "The Field of Blood",
+      "place": "akeldama",
+      "cast": ["judas"],
+      "notes": [
+        {
+          "at": "7",
+          "text": "A potter’s field was land dug for clay and no good for farming, so it could serve as a graveyard for strangers. Acts tells Judas’ end differently and also calls the field Akeldama, “Field of Blood” (Acts 1:18-19)."
+        },
+        {
+          "at": "9",
+          "text": "Matthew names Jeremiah, but the thirty pieces of silver thrown to the potter are in Zechariah 11:13. Jeremiah buys a field in Jeremiah 32, and many readers think Matthew blends the two."
+        }
+      ]
+    },
+    {
+      "at": "11-23",
+      "title": "Barabbas or Jesus?",
+      "place": "jerusalem",
+      "cast": ["jesus", "pilate", "barabbas"],
+      "notes": [
+        {
+          "at": "15",
+          "text": "No source outside the gospels mentions this custom of freeing a prisoner at the feast."
+        },
+        {
+          "at": "16",
+          "text": "Barabbas means “son of the father.” Some old copies of Matthew call him “Jesus Barabbas,” which makes Pilate’s question a choice between two men named Jesus."
+        },
+        {
+          "at": "19",
+          "text": "Only Matthew tells of the warning from Pilate’s wife. Dreams guide events at the start of this gospel too, in chapters 1 and 2."
+        }
+      ]
+    },
+    {
+      "at": "24-26",
+      "title": "“His blood be on us”",
+      "place": "jerusalem",
+      "cast": ["jesus", "pilate", "barabbas"],
+      "notes": [
+        {
+          "at": "24",
+          "text": "The Law had elders wash their hands over a sacrifice to clear their town of an unsolved killing (Deuteronomy 21:6-7)."
+        },
+        {
+          "at": "25",
+          "text": "This cry is only in Matthew, and for centuries it was used to blame all Jews for Jesus’ death. In 1965 the Catholic Church’s Nostra Aetate rejected that charge against the Jews of Jesus’ day and of today."
+        }
+      ]
+    },
+    {
+      "at": "27-31",
+      "title": "The soldiers mock him",
+      "place": "jerusalem",
+      "cast": ["jesus"],
+      "notes": [
+        {
+          "at": "27",
+          "text": "The Praetorium was the governor’s headquarters in the city. A full company of soldiers gathers for the mockery."
+        }
+      ]
+    },
+    {
+      "at": "32-44",
+      "title": "Golgotha",
+      "place": "golgotha",
+      "cast": ["jesus", "simon-matt-27-32"],
+      "notes": [
+        {
+          "at": "32",
+          "text": "Cyrene was a city in North Africa. Mark adds that Simon was the father of Alexander and Rufus, as if readers knew them (Mark 15:21)."
+        },
+        {
+          "at": "33",
+          "text": "Golgotha and the Latin Calvary both mean “skull.” John says the place was near the city (John 19:20). Since the 300s the Church of the Holy Sepulchre has marked the site; some Protestants prefer the Garden Tomb area known as Gordon’s Calvary."
+        },
+        {
+          "at": "35",
+          "text": "In Psalm 22:18 the sufferer’s enemies cast lots for his clothing. The mockers’ words in verse 43 echo the same psalm (22:8)."
+        },
+        {
+          "at": "37",
+          "text": "Only Gentiles call Jesus “King of the Jews” in Matthew: the Magi at the start, and Pilate and his soldiers here. The priests mock him as “King of Israel.”"
+        }
+      ]
+    },
+    {
+      "at": "45-56",
+      "title": "The death of Jesus",
+      "place": "golgotha",
+      "cast": ["jesus", "mary-magdalene"],
+      "notes": [
+        {
+          "at": "46",
+          "text": "Jesus cries out the first line of Psalm 22, in Aramaic. The psalm begins in despair and ends in praise."
+        },
+        {
+          "at": "51",
+          "text": "The veil hung inside the temple between the Holy Place and the Most Holy Place (Exodus 26:33). Christians have read its tearing as a sign that the way to God is now open."
+        },
+        {
+          "at": "54",
+          "text": "A Roman officer says what the high priest would not: “Truly this was the Son of God.” Of the gospels, only Matthew adds the earthquake and the tombs opening."
+        }
+      ]
+    },
+    {
+      "at": "57-61",
+      "title": "A rich man’s tomb",
+      "place": "golgotha",
+      "cast": ["joseph-matt-27-57", "mary-magdalene", "mary-matt-27-56"],
+      "notes": [
+        {
+          "at": "57",
+          "text": "Isaiah’s servant song says he was “with a rich man in His death” (Isaiah 53:9). Of the four gospels, only Matthew calls Joseph rich."
+        }
+      ]
+    },
+    {
+      "at": "62-66",
+      "title": "The guard at the tomb",
+      "place": "jerusalem",
+      "cast": ["pilate"],
+      "notes": [
+        {
+          "at": "64",
+          "text": "Only Matthew tells of the guard. The story answers a rumor his readers knew: that the disciples stole the body (28:15)."
+        }
+      ]
+    }
+  ]
+}

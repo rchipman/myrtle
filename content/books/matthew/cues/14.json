@@ -1,0 +1,79 @@
+{
+  "cues": [
+    { "at": "1-12", "to": "name:herodias" },
+    {
+      "at": "13-21",
+      "to": "thing",
+      "title": "Five loaves and two fish",
+      "text": "The feeding of the five thousand is told in all four gospels (Mark 6, Luke 9 and John 6). Five loaves and two fish feed the crowd, and twelve baskets of pieces are left over."
+    },
+    { "at": "22-33", "to": "word:fourth-watch" },
+    { "at": "34-36", "to": "name:chinnereth" }
+  ],
+  "scenes": [
+    {
+      "at": "1-12",
+      "title": "John is beheaded",
+      "cast": ["herod", "herodias"],
+      "notes": [
+        {
+          "at": "1",
+          "text": "This is Herod Antipas, a son of Herod the Great. A tetrarch ruled a part of his father’s land; Antipas held Galilee and Perea from about 4 BC until the year 39, and built the lakeside city of Tiberias."
+        },
+        {
+          "at": "3",
+          "text": "To marry Herodias, Antipas divorced his first wife, the daughter of Aretas IV, king of the Nabateans."
+        },
+        {
+          "at": "10",
+          "text": "The Jewish historian Josephus also tells of John’s death. He says John was held and killed at Machaerus, a hilltop fortress east of the Dead Sea in today’s Jordan."
+        }
+      ]
+    },
+    {
+      "at": "13-21",
+      "title": "Five thousand fed",
+      "cast": ["jesus", "peter"],
+      "notes": [
+        {
+          "at": "19",
+          "text": "Jesus looks up, blesses, breaks and gives. The same four actions come again at the Last Supper (26:26)."
+        },
+        {
+          "at": "20",
+          "text": "The prophet Elisha once fed a hundred men with twenty loaves, and they had some left over (2 Kings 4:42-44)."
+        },
+        {
+          "at": "21",
+          "text": "Mark counts five thousand men (Mark 6:44). Only Matthew adds “besides women and children,” so the crowd was larger still."
+        }
+      ]
+    },
+    {
+      "at": "22-33",
+      "title": "Walking on the sea",
+      "place": "chinnereth",
+      "cast": ["jesus", "peter"],
+      "notes": [
+        {
+          "at": "25",
+          "text": "Job 9:8 says God alone “treads on the waves of the sea.”"
+        },
+        {
+          "at": "28",
+          "text": "Only Matthew tells of Peter stepping out of the boat. Mark ends the scene with the disciples astounded and their hearts hardened (Mark 6:52)."
+        },
+        {
+          "at": "33",
+          "text": "This is the first time the disciples themselves call Jesus “the Son of God.”"
+        }
+      ]
+    },
+    {
+      "at": "34-36",
+      "title": "Healing at Gennesaret",
+      "place": "chinnereth",
+      "cast": ["jesus"]
+    }
+  ]
+}

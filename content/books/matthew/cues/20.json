@@ -1,0 +1,64 @@
+{
+  "cues": [
+    { "at": "1-16", "to": "word:denarius" },
+    { "at": "17-19", "to": "word:crucifixion" },
+    { "at": "20-28", "to": "word:ransom" },
+    { "at": "29-34", "to": "name:jericho" }
+  ],
+  "scenes": [
+    {
+      "at": "1-16",
+      "title": "Workers in the vineyard",
+      "place": "judea",
+      "cast": ["jesus"],
+      "notes": [
+        {
+          "at": "3",
+          "text": "The landowner goes out at the third, sixth, ninth and eleventh hours. The last group works only about one hour before evening."
+        },
+        {
+          "at": "16",
+          "text": "The story ends with the same saying that closed chapter 19, turned around: the last first and the first last."
+        }
+      ]
+    },
+    {
+      "at": "17-19",
+      "title": "Death foretold a third time",
+      "cast": ["jesus"],
+      "notes": [
+        {
+          "at": "19",
+          "text": "This third prediction is the most detailed. For the first time Jesus says he will be handed to the Gentiles and crucified."
+        }
+      ]
+    },
+    {
+      "at": "20-28",
+      "title": "A mother’s request",
+      "cast": ["jesus", "james", "john-matt-4-21"],
+      "notes": [
+        {
+          "at": "20",
+          "text": "In Mark’s telling, James and John ask for the seats themselves (Mark 10:35). Matthew has their mother ask. She appears again watching at the cross (27:56)."
+        },
+        {
+          "at": "22",
+          "text": "The “cup” comes back in Gethsemane, when Jesus prays, “let this cup pass from Me” (26:39)."
+        }
+      ]
+    },
+    {
+      "at": "29-34",
+      "title": "Two blind men see",
+      "place": "jericho",
+      "cast": ["jesus"],
+      "notes": [
+        {
+          "at": "30",
+          "text": "Mark names one blind beggar, Bartimaeus (Mark 10:46). As with the men among the tombs in chapter 8, Matthew has two."
+        }
+      ]
+    }
+  ]
+}

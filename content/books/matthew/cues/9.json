@@ -1,0 +1,100 @@
+{
+  "cues": [
+    { "at": "1-8", "to": "word:scribe" },
+    { "at": "9-13", "to": "name:matthew" },
+    { "at": "14-17", "to": "name:john" },
+    { "at": "18-26", "to": "word:tassels" },
+    { "at": "27-34", "to": "name:david" },
+    { "at": "35-38", "to": "word:disciple" }
+  ],
+  "scenes": [
+    {
+      "at": "1-8",
+      "title": "A paralyzed man forgiven",
+      "place": "capernaum",
+      "cast": ["jesus"],
+      "notes": [
+        {
+          "at": "1",
+          "text": "“His own town” is Capernaum, where Jesus had made his home (4:13)."
+        },
+        {
+          "at": "3",
+          "text": "The scribes call it blasphemy because, as Mark’s telling puts it, only God can forgive sins. Jesus answers by healing the man in front of them."
+        }
+      ]
+    },
+    {
+      "at": "9-13",
+      "title": "Matthew leaves the tax booth",
+      "place": "capernaum",
+      "cast": ["jesus", "matthew"],
+      "notes": [
+        {
+          "at": "9",
+          "text": "Mark and Luke tell the same call but name the man Levi, son of Alphaeus (Mark 2:14). Only this gospel calls him Matthew, and early Christians named the book after him."
+        },
+        {
+          "at": "13",
+          "text": "“I desire mercy, not sacrifice” is Hosea 6:6. Jesus quotes it again in 12:7, when the Pharisees blame his disciples for picking grain on the Sabbath."
+        }
+      ]
+    },
+    {
+      "at": "14-17",
+      "title": "New wine, new wineskins",
+      "place": "capernaum",
+      "cast": ["jesus"],
+      "notes": [
+        {
+          "at": "15",
+          "text": "The prophets pictured God as a bridegroom rejoicing over his bride (Isaiah 62:5). Jesus calls himself the bridegroom, and hints that he will be “taken” away."
+        }
+      ]
+    },
+    {
+      "at": "18-26",
+      "title": "A girl and a woman healed",
+      "place": "capernaum",
+      "cast": ["jesus"],
+      "notes": [
+        {
+          "at": "18",
+          "text": "Mark gives the synagogue leader’s name: Jairus (Mark 5:22). Matthew tells the story more briefly."
+        },
+        {
+          "at": "20",
+          "text": "Under Leviticus 15:25, a woman with a long flow of blood was unclean for as long as it lasted. For twelve years she had lived with that."
+        }
+      ]
+    },
+    {
+      "at": "27-34",
+      "title": "Eyes opened, a tongue set free",
+      "place": "capernaum",
+      "cast": ["jesus"],
+      "notes": [
+        {
+          "at": "27",
+          "text": "“Son of David” is a royal title, the name for the king the prophets promised from David’s line. In Matthew it is often the sick and the outsiders who use it."
+        },
+        {
+          "at": "34",
+          "text": "The charge that Jesus works by the prince of demons comes back in full in chapter 12."
+        }
+      ]
+    },
+    {
+      "at": "35-38",
+      "title": "Sheep without a shepherd",
+      "place": "galilee",
+      "cast": ["jesus"],
+      "notes": [
+        {
+          "at": "36",
+          "text": "The phrase goes back to Moses, who asked God for a leader so the people would not be “like sheep without a shepherd” (Numbers 27:17)."
+        }
+      ]
+    }
+  ]
+}

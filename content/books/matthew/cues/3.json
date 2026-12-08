@@ -1,0 +1,46 @@
+{
+  "cues": [
+    {
+      "at": "6",
+      "to": "word:baptism"
+    },
+    {
+      "at": "17",
+      "to": "god"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-12",
+      "title": "John in the wilderness",
+      "place": "jordan",
+      "cast": ["john"],
+      "notes": [
+        {
+          "at": "2",
+          "text": "“Kingdom of heaven” is Matthew’s own phrase. Mark, Luke and John say “kingdom of God” instead."
+        },
+        {
+          "at": "4",
+          "text": "The clothes are a clue. 2 Kings 1:8 describes the prophet Elijah the same way, with a leather belt around his waist."
+        },
+        {
+          "at": "12",
+          "text": "After threshing, a farmer tossed the grain into the wind with a fork. The heavy grain fell back down, and the light husks, called chaff, blew away."
+        }
+      ]
+    },
+    {
+      "at": "13-17",
+      "title": "Jesus is baptized",
+      "place": "jordan",
+      "cast": ["jesus", "john"],
+      "notes": [
+        {
+          "at": "17",
+          "text": "The words echo two older lines: Psalm 2:7, “You are My Son,” and Isaiah 42:1, “in whom My soul delights.”"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "cues": [
+    {
+      "at": "1-14",
+      "to": "thing",
+      "title": "The wedding banquet",
+      "text": "A king’s son is getting married, and the invited guests refuse to come. So the king fills the hall with anyone his servants can find on the roads, both bad and good."
+    },
+    {
+      "at": "15-22",
+      "to": "name:tiberius"
+    },
+    {
+      "at": "23-33",
+      "to": "name:sadducee"
+    },
+    {
+      "at": "34-40",
+      "to": "name:pharisee"
+    },
+    {
+      "at": "41-46",
+      "to": "name:david"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-14",
+      "title": "The wedding banquet",
+      "place": "jerusalem",
+      "cast": ["jesus"],
+      "notes": [
+        {
+          "at": "2",
+          "text": "Luke tells a similar story about a man who gives a great banquet (Luke 14:16-24). Only Matthew makes him a king and adds the guest without wedding clothes."
+        },
+        {
+          "at": "7",
+          "text": "Many readers hear in the burned city an echo of Jerusalem, which Roman troops destroyed in the year 70."
+        }
+      ]
+    },
+    {
+      "at": "15-22",
+      "title": "Caesar’s coin",
+      "place": "jerusalem",
+      "cast": ["jesus"],
+      "notes": [
+        {
+          "at": "16",
+          "text": "The Herodians took their name from Herod’s family. Pharisees and Herodians had plotted together once before, in Galilee (Mark 3:6)."
+        },
+        {
+          "at": "20",
+          "text": "The coin bore Caesar’s image. Genesis says people are made in God’s image, and many readers take Jesus’ answer that way: give the coin to Caesar, and yourself to God."
+        }
+      ]
+    },
+    {
+      "at": "23-33",
+      "title": "Seven brothers, one wife",
+      "place": "jerusalem",
+      "cast": ["jesus"],
+      "notes": [
+        {
+          "at": "24",
+          "text": "The Sadducees cite the law that a dead man’s brother should marry the widow (Deuteronomy 25:5)."
+        },
+        {
+          "at": "32",
+          "text": "Jesus quotes God’s words to Moses at the burning bush (Exodus 3:6). God speaks of Abraham, Isaac and Jacob as people he is still God of, long after they died."
+        }
+      ]
+    },
+    {
+      "at": "34-40",
+      "title": "The greatest commandment",
+      "place": "jerusalem",
+      "cast": ["jesus"],
+      "notes": [
+        {
+          "at": "37",
+          "text": "The first command is Deuteronomy 6:5, right after “Hear, O Israel” (6:4). The second is Leviticus 19:18. Matthew has “mind” where Deuteronomy has “strength.”"
+        }
+      ]
+    },
+    {
+      "at": "41-46",
+      "title": "David’s son and Lord",
+      "place": "jerusalem",
+      "cast": ["jesus"],
+      "notes": [
+        {
+          "at": "44",
+          "text": "The verse is Psalm 110:1, a psalm headed “A Psalm of David.” Peter quotes the same verse at Pentecost (Acts 2:34-35)."
+        }
+      ]
+    }
+  ]
+}

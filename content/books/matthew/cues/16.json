@@ -1,0 +1,81 @@
+{
+  "cues": [
+    { "at": "1-4", "to": "name:sadducee" },
+    { "at": "5-12", "to": "name:pharisee" },
+    { "at": "13-20", "to": "name:caesarea-philippi" },
+    { "at": "21-23", "to": "name:jerusalem" },
+    { "at": "24-28", "to": "word:son-of-man" }
+  ],
+  "scenes": [
+    {
+      "at": "1-4",
+      "title": "Signs in the sky",
+      "place": "magadan",
+      "cast": ["jesus"],
+      "notes": [
+        {
+          "at": "1",
+          "text": "Pharisees and Sadducees seldom stood together. The Sadducees, tied to the priests and the temple, accepted only the written Law and denied the resurrection, which the Pharisees believed in (Acts 23:8)."
+        },
+        {
+          "at": "2",
+          "text": "Jesus quotes weather lore his hearers knew: a red sky at evening means fair weather, a red sky at morning means a storm."
+        }
+      ]
+    },
+    {
+      "at": "5-12",
+      "title": "Beware the leaven",
+      "place": "chinnereth",
+      "cast": ["jesus"],
+      "notes": [
+        {
+          "at": "6",
+          "text": "In 13:33 leaven stood for the kingdom spreading. Here the same picture warns of teaching that spreads quietly through a whole community."
+        }
+      ]
+    },
+    {
+      "at": "13-20",
+      "title": "“You are the Christ”",
+      "place": "caesarea-philippi",
+      "cast": ["jesus", "peter"],
+      "notes": [
+        {
+          "at": "13",
+          "text": "Caesarea Philippi lay at the foot of Mount Hermon, by a spring that once flowed from a cave sacred to the god Pan. Herod’s son Philip made it his capital in about 3 BC."
+        },
+        {
+          "at": "18",
+          "text": "In Greek, “Peter” is Petros and “rock” is petra, a play on words. Catholics read the rock as Peter and the root of the pope’s office; many Protestants read it as Peter’s confession or Christ himself; Orthodox writers often say both Peter and his confession."
+        },
+        {
+          "at": "19",
+          "text": "Isaiah 22:22 speaks of a steward given “the key to the house of David,” who opens and shuts. In 18:18 Jesus gives the power to bind and loose to all the disciples."
+        }
+      ]
+    },
+    {
+      "at": "21-23",
+      "title": "Jesus foretells his death",
+      "place": "caesarea-philippi",
+      "cast": ["jesus", "peter"],
+      "notes": [
+        {
+          "at": "21",
+          "text": "“From that time on” marks a turn in the book, like the same words in 4:17. From here Jesus faces toward Jerusalem."
+        },
+        {
+          "at": "23",
+          "text": "Jesus spoke almost the same words to the devil in the wilderness (4:10). Peter, the rock a moment ago, is now a stumbling stone."
+        }
+      ]
+    },
+    {
+      "at": "24-28",
+      "title": "Take up your cross",
+      "place": "caesarea-philippi",
+      "cast": ["jesus", "peter"]
+    }
+  ]
+}

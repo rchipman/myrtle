@@ -1,0 +1,86 @@
+{
+  "cues": [
+    {
+      "at": "1-9",
+      "to": "thing",
+      "title": "The tradition of the elders",
+      "text": "Alongside the written Law, the Pharisees kept rules handed down by earlier teachers, such as washing hands before meals. Jesus asks what happens when such a rule is used to get around a command of God."
+    },
+    {
+      "at": "10-20",
+      "to": "name:peter"
+    },
+    {
+      "at": "21-28",
+      "to": "name:canaan"
+    },
+    {
+      "at": "29-39",
+      "to": "word:disciple"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-9",
+      "title": "Unwashed hands",
+      "place": "galilee",
+      "cast": ["jesus"],
+      "notes": [
+        {
+          "at": "2",
+          "text": "Mark explains the custom for readers who did not know it: the Pharisees would not eat until they had washed their hands ceremonially (Mark 7:3)."
+        },
+        {
+          "at": "5",
+          "text": "Mark gives the Hebrew word for such a gift: Corban (Mark 7:11). Declaring money “devoted to God” could keep it from going to one’s parents."
+        },
+        {
+          "at": "8",
+          "text": "Jesus quotes Isaiah 29:13, where the LORD says the people honor him with their lips while their hearts are far away."
+        }
+      ]
+    },
+    {
+      "at": "10-20",
+      "title": "What makes a person unclean",
+      "place": "galilee",
+      "cast": ["jesus", "peter"]
+    },
+    {
+      "at": "21-28",
+      "title": "The Canaanite woman",
+      "place": "tyre",
+      "cast": ["jesus"],
+      "notes": [
+        {
+          "at": "21",
+          "text": "Tyre was famous for its purple dye, made from sea snails. In one test in 1908, about 12,000 snails gave only 1.4 grams of dye."
+        },
+        {
+          "at": "22",
+          "text": "Mark calls her a Greek woman of Syrophoenician origin (Mark 7:26). Matthew uses the old name from Israel’s history: a Canaanite."
+        },
+        {
+          "at": "24",
+          "text": "Jesus uses the same words he gave the Twelve when he sent them out (10:6). The woman’s answer wins him over."
+        }
+      ]
+    },
+    {
+      "at": "29-39",
+      "title": "Four thousand fed",
+      "place": "chinnereth",
+      "cast": ["jesus"],
+      "notes": [
+        {
+          "at": "37",
+          "text": "This time seven loaves feed four thousand, and seven baskets are left over. Jesus reminds the disciples of both meals in 16:9-10."
+        },
+        {
+          "at": "39",
+          "text": "Mark says the boat went to Dalmanutha (Mark 8:10), a place named nowhere else in the Bible."
+        }
+      ]
+    }
+  ]
+}

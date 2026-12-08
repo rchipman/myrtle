@@ -1,0 +1,156 @@
+{
+  "cues": [
+    {
+      "at": "1-2",
+      "to": "word:disciple"
+    },
+    {
+      "at": "3-12",
+      "to": "thing",
+      "title": "The Beatitudes",
+      "text": "The sermon opens with a string of sayings that each begin “Blessed are.” Each one names people the world overlooks, the poor in spirit, the mourners, the meek, and then gives the reason they are blessed."
+    },
+    {
+      "at": "13-16",
+      "to": "word:prophet"
+    },
+    {
+      "at": "17-20",
+      "to": "name:pharisee"
+    },
+    {
+      "at": "21-26",
+      "to": "word:altar"
+    },
+    {
+      "at": "27-32",
+      "to": "thing",
+      "title": "“But I tell you”",
+      "text": "Six times in this chapter Jesus quotes what was said before and then adds “But I tell you.” Each time he takes the command further, from the act to the heart behind it."
+    },
+    {
+      "at": "33-37",
+      "to": "name:jerusalem"
+    },
+    {
+      "at": "38-48",
+      "to": "word:tax-collector"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-2",
+      "title": "Jesus sits down to teach",
+      "place": "galilee",
+      "cast": ["jesus"],
+      "notes": [
+        {
+          "at": "1",
+          "text": "Chapters 5 to 7 are known as the Sermon on the Mount. The name goes back to Augustine, who wrote a book on it called De sermone Domini in monte."
+        },
+        {
+          "at": "2",
+          "text": "Luke has a shorter version of this teaching. There Jesus comes down and stands “on a level place” (Luke 6:17), so it is often called the Sermon on the Plain."
+        }
+      ]
+    },
+    {
+      "at": "3-12",
+      "title": "Who is blessed",
+      "place": "galilee",
+      "cast": ["jesus"],
+      "notes": [
+        {
+          "at": "3",
+          "text": "Luke’s version says simply, “Blessed are you who are poor” (Luke 6:20), and follows its blessings with four woes."
+        },
+        {
+          "at": "5",
+          "text": "This line echoes Psalm 37:11: “the meek will inherit the land.”"
+        },
+        {
+          "at": "11",
+          "text": "Here the sayings turn from “those who” to “you.” Jesus speaks straight to his listeners and warns that they will be insulted for following him."
+        }
+      ]
+    },
+    {
+      "at": "13-16",
+      "title": "Salt and light",
+      "place": "galilee",
+      "cast": ["jesus"]
+    },
+    {
+      "at": "17-20",
+      "title": "Not one stroke of the Law",
+      "place": "galilee",
+      "cast": ["jesus"],
+      "notes": [
+        {
+          "at": "18",
+          "text": "The “jot” is the Hebrew letter yod, the smallest letter of the alphabet. Not even that, Jesus says, will drop out of the Law."
+        }
+      ]
+    },
+    {
+      "at": "21-26",
+      "title": "Anger and making peace",
+      "place": "galilee",
+      "cast": ["jesus"],
+      "notes": [
+        {
+          "at": "21",
+          "text": "“Do not murder” is the sixth of the Ten Commandments (Exodus 20:13)."
+        },
+        {
+          "at": "22",
+          "text": "“Raca” is an Aramaic word, an insult left untranslated in the Greek of Matthew. The Sanhedrin was the high council of Jewish leaders in Jerusalem."
+        },
+        {
+          "at": "24",
+          "text": "Making peace comes even before worship: Jesus tells the worshiper to leave the gift at the altar, unfinished, and go."
+        }
+      ]
+    },
+    {
+      "at": "27-32",
+      "title": "Faithful in heart",
+      "place": "galilee",
+      "cast": ["jesus"],
+      "notes": [
+        {
+          "at": "31",
+          "text": "The certificate of divorce comes from Deuteronomy 24:1. Jesus comes back to this question in chapter 19."
+        }
+      ]
+    },
+    {
+      "at": "33-37",
+      "title": "Let your yes be yes",
+      "place": "galilee",
+      "cast": ["jesus"],
+      "notes": [
+        {
+          "at": "35",
+          "text": "Jesus draws on older lines here. Isaiah 66:1 calls heaven God’s throne and the earth his footstool, and Psalm 48:2 calls Zion “the city of the great King.”"
+        }
+      ]
+    },
+    {
+      "at": "38-48",
+      "title": "Love your enemies",
+      "place": "galilee",
+      "cast": ["jesus"],
+      "notes": [
+        {
+          "at": "38",
+          "text": "“Eye for eye” is from the Law (Exodus 21:24). Many readers see it as a limit, so that a punishment could be no greater than the harm done."
+        },
+        {
+          "at": "43",
+          "text": "Leviticus 19:18 says to love your neighbor. No verse in the Law says to hate your enemy, so many readers take that half as a common saying of the day."
+        }
+      ]
+    }
+  ]
+}

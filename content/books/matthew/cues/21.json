@@ -1,0 +1,104 @@
+{
+  "cues": [
+    {
+      "at": "1-11",
+      "to": "word:hosanna"
+    },
+    {
+      "at": "12-17",
+      "to": "thing",
+      "title": "Money changers",
+      "text": "Pilgrims came with coins from many lands, and the temple tax had to be paid in one kind of silver coin. Money changers swapped coins for a fee, and dove sellers supplied birds for offerings."
+    },
+    {
+      "at": "18-22",
+      "to": "thing",
+      "title": "The fig tree",
+      "text": "A fig tree in leaf promised fruit, but this one had nothing to give. Jesus curses it, and it withers at once while the disciples watch."
+    },
+    {
+      "at": "23-32",
+      "to": "word:tax-collector"
+    },
+    {
+      "at": "33-46",
+      "to": "word:parable"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-11",
+      "title": "The King rides in",
+      "place": "bethphage",
+      "cast": ["jesus"],
+      "notes": [
+        {
+          "at": "1",
+          "text": "Bethphage means “house of unripe figs.” The fig tree comes up again the next morning."
+        },
+        {
+          "at": "5",
+          "text": "The prophecy is Zechariah 9:9. Matthew leaves out the prophet’s words “righteous and victorious” and keeps “gentle.” Only Matthew has two animals, a donkey and her colt, as Zechariah’s lines name both."
+        },
+        {
+          "at": "9",
+          "text": "The crowds borrow from Psalm 118, which cries, “O LORD, save us” (118:25) and blesses the one who comes in the name of the LORD."
+        }
+      ]
+    },
+    {
+      "at": "12-17",
+      "title": "Trouble in the temple",
+      "place": "jerusalem",
+      "cast": ["jesus"],
+      "notes": [
+        {
+          "at": "13",
+          "text": "Jesus joins two prophets. Isaiah 56:7 calls the temple a house of prayer “for all the nations.” Jeremiah 7:11 asks if it has become “a den of robbers.”"
+        },
+        {
+          "at": "16",
+          "text": "Jesus answers with Psalm 8:2, about praise from the mouths of children."
+        },
+        {
+          "at": "17",
+          "text": "Jesus spends his nights outside the city in Bethany, today the town of al-Eizariya. John’s gospel puts it less than two miles from Jerusalem (John 11:18)."
+        }
+      ]
+    },
+    {
+      "at": "18-22",
+      "title": "The fig tree withers",
+      "place": "mount-of-olives",
+      "cast": ["jesus"],
+      "notes": [
+        {
+          "at": "19",
+          "text": "Mark tells this story in two parts, around the scene in the temple, and adds that it was not the season for figs (Mark 11:13). Many readers see the barren tree as a picture of the temple."
+        }
+      ]
+    },
+    {
+      "at": "23-32",
+      "title": "By what authority?",
+      "place": "jerusalem",
+      "cast": ["jesus"]
+    },
+    {
+      "at": "33-46",
+      "title": "The tenants who kill the son",
+      "place": "jerusalem",
+      "cast": ["jesus"],
+      "notes": [
+        {
+          "at": "33",
+          "text": "The vineyard with a wall, a winepress and a tower comes from Isaiah’s song of the vineyard (Isaiah 5:1-2). There the vineyard is Israel."
+        },
+        {
+          "at": "42",
+          "text": "The rejected stone is from Psalm 118:22, the same psalm the crowds sang on the road into the city."
+        }
+      ]
+    }
+  ]
+}

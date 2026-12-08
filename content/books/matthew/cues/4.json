@@ -1,0 +1,81 @@
+{
+  "cues": [
+    {
+      "at": "1-11",
+      "to": "name:satan"
+    },
+    {
+      "at": "12-17",
+      "to": "name:capernaum"
+    },
+    {
+      "at": "18-22",
+      "to": "name:peter"
+    },
+    {
+      "at": "23-25",
+      "to": "name:decapolis"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-11",
+      "title": "Tested in the wilderness",
+      "cast": ["jesus", "satan"],
+      "notes": [
+        {
+          "at": "2",
+          "text": "Forty is a number with a history. Moses fasted forty days on Sinai (Exodus 34:28), and Elijah walked forty days to Horeb (1 Kings 19:8). Israel spent forty years in the wilderness."
+        },
+        {
+          "at": "4",
+          "text": "All three of Jesus’ answers come from Deuteronomy (8:3, 6:16 and 6:13). Those chapters are Moses’ speeches about Israel’s wilderness years."
+        },
+        {
+          "at": "6",
+          "text": "The devil can quote Scripture too. His lines are from Psalm 91:11-12."
+        }
+      ]
+    },
+    {
+      "at": "12-17",
+      "title": "A light in Galilee",
+      "place": "capernaum",
+      "cast": ["jesus"],
+      "notes": [
+        {
+          "at": "13",
+          "text": "Capernaum was a fishing town on the north shore of the Sea of Galilee, with about 1,500 people. From here on it is Jesus’ base."
+        },
+        {
+          "at": "15",
+          "text": "The quote is Isaiah 9:1-2. Zebulun and Naphtali were two tribes of Israel whose old lands lay around the lake."
+        }
+      ]
+    },
+    {
+      "at": "18-22",
+      "title": "Four fishermen follow",
+      "place": "chinnereth",
+      "cast": ["jesus", "peter", "andrew", "james", "john-matt-4-21"],
+      "notes": [
+        {
+          "at": "18",
+          "text": "The Sea of Galilee is a freshwater lake about 21 km long and 13 km wide. Its surface lies about 210 metres below sea level."
+        }
+      ]
+    },
+    {
+      "at": "23-25",
+      "title": "Crowds from everywhere",
+      "place": "galilee",
+      "cast": ["jesus"],
+      "notes": [
+        {
+          "at": "25",
+          "text": "The Decapolis was a group of ten Greek-style cities, most of them east of the Jordan. The name is Greek for “ten cities.”"
+        }
+      ]
+    }
+  ]
+}

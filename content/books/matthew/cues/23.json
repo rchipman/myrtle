@@ -1,0 +1,108 @@
+{
+  "cues": [
+    {
+      "at": "1-12",
+      "to": "word:tefillin"
+    },
+    {
+      "at": "13-22",
+      "to": "word:altar"
+    },
+    {
+      "at": "23-28",
+      "to": "word:tithe"
+    },
+    {
+      "at": "29-36",
+      "to": "name:abel"
+    },
+    {
+      "at": "37-39",
+      "to": "thing",
+      "title": "A hen and her chicks",
+      "text": "Jesus pictures himself as a mother hen trying to gather her chicks under her wings. The city would not come."
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-12",
+      "title": "Moses’ seat",
+      "place": "jerusalem",
+      "cast": ["jesus"],
+      "notes": [
+        {
+          "at": "2",
+          "text": "Sitting in Moses’ seat means teaching the Law with his authority. Jesus tells the crowds to keep what these teachers say, but not to copy how they live."
+        },
+        {
+          "at": "5",
+          "text": "Tefillin and tassels were both commanded in the Law. Jesus’ charge is not that they wear them, but that they make them bigger to be seen."
+        },
+        {
+          "at": "7",
+          "text": "John’s gospel explains that “Rabbi” means “Teacher” (John 1:38). In Matthew the only person who calls Jesus Rabbi is Judas (26:25, 26:49)."
+        }
+      ]
+    },
+    {
+      "at": "13-22",
+      "title": "Woe to blind guides",
+      "place": "jerusalem",
+      "cast": ["jesus"],
+      "notes": [
+        {
+          "at": "14",
+          "text": "The BSB has no verse 14. The King James Version has a woe here about devouring widows’ houses, a line found in Mark 12:40."
+        },
+        {
+          "at": "16",
+          "text": "Jesus made the same point in the Sermon on the Mount (5:34-37): every oath touches God, so let your yes be yes."
+        }
+      ]
+    },
+    {
+      "at": "23-28",
+      "title": "Gnats and camels",
+      "place": "jerusalem",
+      "cast": ["jesus"],
+      "notes": [
+        {
+          "at": "23",
+          "text": "The Law said a tithe of seed and fruit belonged to the LORD (Leviticus 27:30). Jesus does not say stop tithing herbs; he says, “without neglecting the former.”"
+        },
+        {
+          "at": "24",
+          "text": "Both creatures were unclean to eat; Leviticus 11:4 names the camel. The picture is of someone careful about the smallest thing who swallows the biggest one whole."
+        }
+      ]
+    },
+    {
+      "at": "29-36",
+      "title": "The blood of the prophets",
+      "place": "jerusalem",
+      "cast": ["jesus"],
+      "notes": [
+        {
+          "at": "35",
+          "text": "Abel is the first murder in the Bible (Genesis 4:8). A Zechariah son of Jehoiada was stoned in the temple courtyard (2 Chronicles 24:20-21), while the prophet Zechariah is “son of Berechiah” (Zechariah 1:1)."
+        }
+      ]
+    },
+    {
+      "at": "37-39",
+      "title": "O Jerusalem",
+      "place": "jerusalem",
+      "cast": ["jesus"],
+      "notes": [
+        {
+          "at": "38",
+          "text": "“Your house” can mean the temple. In the next verse Jesus walks out of it for the last time."
+        },
+        {
+          "at": "39",
+          "text": "The words are Psalm 118:26, the same line the crowds shouted when he rode into the city."
+        }
+      ]
+    }
+  ]
+}

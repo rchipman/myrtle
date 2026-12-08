@@ -1,0 +1,118 @@
+{
+  "cues": [
+    {
+      "at": "1-4",
+      "to": "word:skin-disease"
+    },
+    {
+      "at": "5-13",
+      "to": "word:centurion"
+    },
+    {
+      "at": "14-17",
+      "to": "name:peter"
+    },
+    {
+      "at": "18-22",
+      "to": "word:son-of-man"
+    },
+    {
+      "at": "23-27",
+      "to": "thing",
+      "title": "Wind and waves obey",
+      "text": "In the Psalms it is God who calms the storm and hushes the waves (Psalm 107:29). That is why the disciples ask what kind of man this is."
+    },
+    {
+      "at": "28-34",
+      "to": "name:gerasa"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-4",
+      "title": "A leper is made clean",
+      "place": "galilee",
+      "cast": ["jesus"],
+      "notes": [
+        {
+          "at": "3",
+          "text": "Jesus touches the man before he heals him. Under the Law, touching someone with a skin disease made a person unclean, yet here the cleanness flows the other way."
+        },
+        {
+          "at": "4",
+          "text": "Leviticus 14 sets out what a healed person offered on the day the priest declared him clean. Jesus sends the man to do just that."
+        }
+      ]
+    },
+    {
+      "at": "5-13",
+      "title": "The centurion’s faith",
+      "place": "capernaum",
+      "cast": ["jesus"],
+      "notes": [
+        {
+          "at": "8",
+          "text": "The centurion was a Gentile. In Acts 10:28 Peter says it was unlawful for a Jew to visit a foreigner’s home. The centurion spares Jesus the visit and trusts a word from a distance."
+        },
+        {
+          "at": "11",
+          "text": "Many readers take the guests “from the east and the west” as Gentiles, welcomed into the feast of God’s kingdom."
+        }
+      ]
+    },
+    {
+      "at": "14-17",
+      "title": "At Peter’s house",
+      "place": "capernaum",
+      "cast": ["jesus", "peter"],
+      "notes": [
+        {
+          "at": "14",
+          "text": "Peter had a wife. Paul mentions years later that Cephas, which is Peter, took a believing wife along on his travels (1 Corinthians 9:5)."
+        },
+        {
+          "at": "17",
+          "text": "The quote is Isaiah 53:4, from the song of the suffering servant. Matthew applies it to healing the sick."
+        }
+      ]
+    },
+    {
+      "at": "18-22",
+      "title": "The cost of following",
+      "place": "chinnereth",
+      "cast": ["jesus"]
+    },
+    {
+      "at": "23-27",
+      "title": "Jesus calms the storm",
+      "place": "chinnereth",
+      "cast": ["jesus", "peter"],
+      "notes": [
+        {
+          "at": "24",
+          "text": "Like Jonah, Jesus sleeps in a boat in a violent storm while the crew fear for their lives (Jonah 1:4-6). Unlike Jonah, he is the one who stills it."
+        }
+      ]
+    },
+    {
+      "at": "28-34",
+      "title": "Two men among the tombs",
+      "place": "gerasa",
+      "cast": ["jesus"],
+      "notes": [
+        {
+          "at": "28",
+          "text": "Mark and Luke tell this story of one man, in “the region of the Gerasenes” (Mark 5:1-2). Matthew has two men and names the Gadarenes."
+        },
+        {
+          "at": "28",
+          "text": "Gadara, today Umm Qais in Jordan, was one of the Decapolis cities, about 10 km southeast of the lake. Mark’s telling says the herd was about two thousand pigs."
+        },
+        {
+          "at": "30",
+          "text": "The Law counted pigs unclean (Leviticus 11:7). A large herd shows this was Gentile country across the lake."
+        }
+      ]
+    }
+  ]
+}

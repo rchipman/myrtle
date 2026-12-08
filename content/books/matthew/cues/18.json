@@ -1,0 +1,91 @@
+{
+  "cues": [
+    { "at": "1-5", "to": "word:disciple" },
+    {
+      "at": "6-9",
+      "to": "thing",
+      "title": "A millstone",
+      "text": "A millstone was a heavy round stone for grinding grain into flour. Jesus says it would be better to sink with one tied to your neck than to lead a little one into sin."
+    },
+    {
+      "at": "10-14",
+      "to": "thing",
+      "title": "The lost sheep",
+      "text": "A shepherd leaves ninety-nine sheep to search for one that has wandered off, and rejoices when he finds it. So the Father does not want even one little one lost."
+    },
+    { "at": "15-20", "to": "word:tax-collector" },
+    { "at": "21-35", "to": "word:talent" }
+  ],
+  "scenes": [
+    {
+      "at": "1-5",
+      "title": "Who is the greatest?",
+      "place": "capernaum",
+      "cast": ["jesus"],
+      "notes": [
+        {
+          "at": "2",
+          "text": "This begins the fourth of Matthew’s five long teachings, about life together among Jesus’ followers. It ends at 19:1."
+        }
+      ]
+    },
+    {
+      "at": "6-9",
+      "title": "Stumbling blocks",
+      "place": "capernaum",
+      "cast": ["jesus"]
+    },
+    {
+      "at": "10-14",
+      "title": "The one that wanders",
+      "place": "capernaum",
+      "cast": ["jesus"],
+      "notes": [
+        {
+          "at": "11",
+          "text": "The BSB has no verse 11. The King James Version has a line here, much like Luke 19:10: the Son of Man came to save the lost."
+        },
+        {
+          "at": "12",
+          "text": "Luke tells this story to answer Pharisees who complained that Jesus ate with sinners (Luke 15:2-4). In Matthew it is about caring for the “little ones” in the church."
+        }
+      ]
+    },
+    {
+      "at": "15-20",
+      "title": "When a brother sins",
+      "place": "capernaum",
+      "cast": ["jesus"],
+      "notes": [
+        {
+          "at": "16",
+          "text": "The rule of two or three witnesses comes from Deuteronomy 19:15."
+        },
+        {
+          "at": "17",
+          "text": "Of the four gospels, only Matthew uses the word “church,” here and in 16:18."
+        }
+      ]
+    },
+    {
+      "at": "21-35",
+      "title": "The servant who would not forgive",
+      "place": "capernaum",
+      "cast": ["jesus", "peter"],
+      "notes": [
+        {
+          "at": "22",
+          "text": "Seventy-seven echoes Lamech’s boast in Genesis 4:24 that he would be avenged seventy-sevenfold. Many readers see Jesus turning revenge without limit into forgiveness without limit."
+        },
+        {
+          "at": "24",
+          "text": "Ten thousand talents is about sixty million denarii, some 200,000 years of a laborer’s wages. Judea, Samaria and Idumea together paid only about 600 talents a year in tribute."
+        },
+        {
+          "at": "28",
+          "text": "A hundred denarii was about a hundred days of work: a real debt, but tiny beside the one he had just been forgiven."
+        }
+      ]
+    }
+  ]
+}

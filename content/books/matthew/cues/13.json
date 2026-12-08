@@ -1,0 +1,127 @@
+{
+  "cues": [
+    { "at": "1-9", "to": "word:parable" },
+    { "at": "10-17", "to": "name:isaiah" },
+    {
+      "at": "18-23",
+      "to": "thing",
+      "title": "Four kinds of ground",
+      "text": "Jesus explains his own story: the seed is the message of the kingdom, and the ground is the hearer. The path, the rocks, the thorns and the good soil are four ways of hearing."
+    },
+    {
+      "at": "24-30",
+      "to": "thing",
+      "title": "Weeds among the wheat",
+      "text": "An enemy sows weeds in a wheat field, and the owner lets both grow until harvest rather than risk the good crop. The sorting waits for the end."
+    },
+    {
+      "at": "31-35",
+      "to": "thing",
+      "title": "Mustard seed and leaven",
+      "text": "Two small things that grow far beyond their size: a seed that becomes a tree for birds, and a bit of yeast that works through a whole batch of dough."
+    },
+    { "at": "36-43", "to": "word:son-of-man" },
+    { "at": "44-52", "to": "word:scribe" },
+    { "at": "53-58", "to": "name:mary" }
+  ],
+  "scenes": [
+    {
+      "at": "1-9",
+      "title": "Teaching from a boat",
+      "place": "chinnereth",
+      "cast": ["jesus"],
+      "notes": [
+        {
+          "at": "2",
+          "text": "The boat made a pulpit. Jesus sits just off the shore while the whole crowd stands along the water’s edge to listen."
+        },
+        {
+          "at": "8",
+          "text": "A hundredfold was a rich harvest. Genesis 26:12 says Isaac reaped a hundredfold in one year because the LORD blessed him."
+        }
+      ]
+    },
+    {
+      "at": "10-17",
+      "title": "Why parables?",
+      "place": "chinnereth",
+      "cast": ["jesus"],
+      "notes": [
+        {
+          "at": "14",
+          "text": "The words come from Isaiah 6:9-10, spoken when Isaiah was first sent to preach. He was told the people would hear but not understand."
+        }
+      ]
+    },
+    {
+      "at": "18-23",
+      "title": "The sower explained",
+      "place": "chinnereth",
+      "cast": ["jesus"]
+    },
+    {
+      "at": "24-30",
+      "title": "The weeds",
+      "place": "chinnereth",
+      "cast": ["jesus"]
+    },
+    {
+      "at": "31-35",
+      "title": "Small beginnings",
+      "place": "chinnereth",
+      "cast": ["jesus"],
+      "notes": [
+        {
+          "at": "32",
+          "text": "The plant is usually taken to be black mustard, which grows to about 2.7 metres. Birds nesting in its branches echo the great tree of Daniel 4:12."
+        },
+        {
+          "at": "33",
+          "text": "Three measures of flour makes a great deal of dough. It is the same amount Sarah baked for Abraham’s three visitors (Genesis 18:6)."
+        },
+        {
+          "at": "35",
+          "text": "The quote is Psalm 78:2, a psalm of Asaph. Matthew calls its writer a prophet."
+        }
+      ]
+    },
+    {
+      "at": "36-43",
+      "title": "The weeds explained",
+      "place": "capernaum",
+      "cast": ["jesus"]
+    },
+    {
+      "at": "44-52",
+      "title": "Treasure, a pearl and a net",
+      "place": "capernaum",
+      "cast": ["jesus"],
+      "notes": [
+        {
+          "at": "44",
+          "text": "In both the treasure and the pearl, the finder sells everything to have it. The man with the treasure does so “in his joy.”"
+        },
+        {
+          "at": "47",
+          "text": "The Law let Israel eat only fish with fins and scales (Leviticus 11:9-10). Sorting the catch was part of a fisherman’s day."
+        }
+      ]
+    },
+    {
+      "at": "53-58",
+      "title": "No honor at home",
+      "place": "nazareth",
+      "cast": ["jesus"],
+      "notes": [
+        {
+          "at": "55",
+          "text": "Mark’s telling calls Jesus himself “the carpenter” (Mark 6:3). Matthew has the townspeople call him the carpenter’s son."
+        },
+        {
+          "at": "58",
+          "text": "Mark says Jesus “could not” do miracles there, except heal a few (Mark 6:5). Matthew says he “did not do many.”"
+        }
+      ]
+    }
+  ]
+}

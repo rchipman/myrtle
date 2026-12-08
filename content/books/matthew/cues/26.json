@@ -1,0 +1,156 @@
+{
+  "cues": [
+    { "at": "1-5", "to": "name:caiaphas" },
+    { "at": "6-13", "to": "word:anoint" },
+    {
+      "at": "14-16",
+      "to": "thing",
+      "title": "Thirty pieces of silver",
+      "text": "The chief priests pay Judas thirty silver coins to hand Jesus over. In the Law of Moses, thirty shekels was the price paid when an ox killed a slave."
+    },
+    { "at": "17-19", "to": "word:unleavened-bread" },
+    {
+      "at": "20-30",
+      "to": "thing",
+      "title": "The Last Supper",
+      "text": "At the Passover meal Jesus gives bread as his body and the cup as his blood of the covenant. Christians still repeat this meal, calling it Communion, the Eucharist or the Lord’s Supper."
+    },
+    { "at": "31-35", "to": "name:peter" },
+    { "at": "36-46", "to": "name:gethsemane" },
+    { "at": "47-56", "to": "name:judas" },
+    { "at": "57-68", "to": "word:high-priest" },
+    { "at": "69-75", "to": "name:galilee" }
+  ],
+  "scenes": [
+    {
+      "at": "1-5",
+      "title": "The plot",
+      "place": "jerusalem",
+      "cast": ["jesus", "caiaphas"],
+      "notes": [
+        {
+          "at": "3",
+          "text": "Caiaphas was high priest from about the year 18 to 36, and was son-in-law of Annas, an earlier high priest. A burial box inscribed “Joseph son of Caiaphas” was found in Jerusalem in 1990."
+        }
+      ]
+    },
+    {
+      "at": "6-13",
+      "title": "Perfume at Bethany",
+      "place": "bethany",
+      "cast": ["jesus", "simon"],
+      "notes": [
+        {
+          "at": "7",
+          "text": "Matthew does not name the woman. John tells a similar scene at Bethany in which Mary anoints Jesus’ feet with nard (John 12:3)."
+        }
+      ]
+    },
+    {
+      "at": "14-16",
+      "title": "Judas strikes a deal",
+      "place": "jerusalem",
+      "cast": ["judas"],
+      "notes": [
+        {
+          "at": "15",
+          "text": "Only Matthew names the sum. It echoes Zechariah 11:12, where the prophet’s wages are weighed out as thirty pieces of silver, and Exodus 21:32, the price of a slave."
+        }
+      ]
+    },
+    {
+      "at": "17-19",
+      "title": "Getting the Passover ready",
+      "place": "jerusalem",
+      "cast": ["jesus"]
+    },
+    {
+      "at": "20-30",
+      "title": "Bread and cup",
+      "place": "jerusalem",
+      "cast": ["jesus", "judas"],
+      "notes": [
+        {
+          "at": "28",
+          "text": "“Blood of the covenant” is what Moses said at Sinai as he sprinkled the people (Exodus 24:8). Jeremiah had promised a new covenant (Jeremiah 31:31). Only Matthew adds “for the forgiveness of sins.”"
+        }
+      ]
+    },
+    {
+      "at": "31-35",
+      "title": "“I never will”",
+      "place": "mount-of-olives",
+      "cast": ["jesus", "peter"],
+      "notes": [
+        {
+          "at": "31",
+          "text": "The verse is Zechariah 13:7: strike the shepherd and the sheep will be scattered."
+        }
+      ]
+    },
+    {
+      "at": "36-46",
+      "title": "Gethsemane",
+      "place": "gethsemane",
+      "cast": ["jesus", "peter", "james", "john-matt-4-21"],
+      "notes": [
+        {
+          "at": "36",
+          "text": "Gethsemane means “oil press.” Olive trees in the garden today have been carbon-dated to between 1092 and 1198, so they are old, but not as old as the gospels."
+        },
+        {
+          "at": "37",
+          "text": "The same three who saw Jesus shining on the mountain in chapter 17 now see him in anguish."
+        }
+      ]
+    },
+    {
+      "at": "47-56",
+      "title": "Betrayed with a kiss",
+      "place": "gethsemane",
+      "cast": ["jesus", "judas", "peter"],
+      "notes": [
+        {
+          "at": "51",
+          "text": "Matthew does not say who drew the sword. John names him as Simon Peter, and the servant as Malchus (John 18:10)."
+        },
+        {
+          "at": "56",
+          "text": "In the next verses Peter follows at a distance. All the rest have gone."
+        }
+      ]
+    },
+    {
+      "at": "57-68",
+      "title": "Before the high priest",
+      "place": "jerusalem",
+      "cast": ["jesus", "caiaphas"],
+      "notes": [
+        {
+          "at": "59",
+          "text": "The Sanhedrin was the high council in Jerusalem. Its Greek name means “sitting together,” and later Jewish sources say the great council had 71 members."
+        },
+        {
+          "at": "64",
+          "text": "Jesus joins Psalm 110:1 (sitting at the right hand) with Daniel 7:13 (coming on the clouds). The high priest hears it as a claim to share God’s throne."
+        }
+      ]
+    },
+    {
+      "at": "69-75",
+      "title": "Peter denies him",
+      "place": "jerusalem",
+      "cast": ["peter"],
+      "notes": [
+        {
+          "at": "73",
+          "text": "Peter was a Galilean, and his northern way of speaking marked him out in Jerusalem."
+        },
+        {
+          "at": "75",
+          "text": "Only hours before, Peter had said he would die rather than deny Jesus (verse 35)."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "cues": [
+    { "at": "1-8", "to": "word:sabbath" },
+    { "at": "9-14", "to": "name:pharisee" },
+    { "at": "15-21", "to": "name:isaiah" },
+    { "at": "22-37", "to": "name:satan" },
+    { "at": "38-45", "to": "name:jonah" },
+    {
+      "at": "46-50",
+      "to": "thing",
+      "title": "A new family",
+      "text": "Family ties meant almost everything in Jesus’ world. Here he points to his disciples and says that whoever does his Father’s will is his brother, sister and mother."
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-8",
+      "title": "Grain picked on the Sabbath",
+      "place": "galilee",
+      "cast": ["jesus"],
+      "notes": [
+        {
+          "at": "1",
+          "text": "Picking a few heads of grain from someone else’s field was allowed (Deuteronomy 23:25). The complaint is about doing it on the Sabbath."
+        },
+        {
+          "at": "4",
+          "text": "The story is in 1 Samuel 21:6. The priest gave David and his men the holy bread that had been set before the LORD."
+        },
+        {
+          "at": "5",
+          "text": "On the Sabbath the priests worked hard at the temple, offering extra lambs as the Law required (Numbers 28:9)."
+        }
+      ]
+    },
+    {
+      "at": "9-14",
+      "title": "A withered hand restored",
+      "place": "galilee",
+      "cast": ["jesus"],
+      "notes": [
+        {
+          "at": "14",
+          "text": "This is the first time Matthew says that Jesus’ enemies plan to kill him."
+        }
+      ]
+    },
+    {
+      "at": "15-21",
+      "title": "The gentle servant",
+      "place": "galilee",
+      "cast": ["jesus"],
+      "notes": [
+        {
+          "at": "20",
+          "text": "A bruised reed and a smoking lamp wick are pictures of people who are nearly broken. The servant Isaiah describes will not snuff them out."
+        },
+        {
+          "at": "21",
+          "text": "Isaiah 42:4 says that “the islands will put their hope” in his law. Matthew’s form speaks of the nations, a hint of the mission to the Gentiles to come."
+        }
+      ]
+    },
+    {
+      "at": "22-37",
+      "title": "A house divided",
+      "place": "galilee",
+      "cast": ["jesus"],
+      "notes": [
+        {
+          "at": "28",
+          "text": "Luke words this saying “by the finger of God” (Luke 11:20). It is one of the few places where Matthew says “kingdom of God.”"
+        },
+        {
+          "at": "29",
+          "text": "Many readers take the strong man to be Satan. Each demon driven out shows that someone stronger has already bound him."
+        }
+      ]
+    },
+    {
+      "at": "38-45",
+      "title": "The sign of Jonah",
+      "place": "galilee",
+      "cast": ["jesus"],
+      "notes": [
+        {
+          "at": "40",
+          "text": "Jonah spent three days and three nights in the belly of the fish (Jonah 1:17). Jesus makes it a sign of his own burial."
+        },
+        {
+          "at": "41",
+          "text": "Nineveh, the Assyrian capital, stood on the east bank of the Tigris, in what is now Mosul in Iraq. When Jonah preached there, the whole city fasted and put on sackcloth (Jonah 3:5)."
+        },
+        {
+          "at": "42",
+          "text": "The Queen of the South is the queen of Sheba, who came to test Solomon with hard questions (1 Kings 10:1). Historians link Sheba to a kingdom in South Arabia, in today’s Yemen."
+        }
+      ]
+    },
+    {
+      "at": "46-50",
+      "title": "His mother and brothers",
+      "place": "galilee",
+      "cast": ["jesus", "mary"],
+      "notes": [
+        {
+          "at": "46",
+          "text": "The next chapter names the brothers: James, Joseph, Simon and Judas (13:55)."
+        }
+      ]
+    }
+  ]
+}
