@@ -1,0 +1,50 @@
+{
+  "kind": "place",
+  "id": "kidron-valley",
+  "name": "Kidron Valley",
+  "say": {
+    "respell": "KID-run VAL-ee"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "קִדְרוֹן",
+    "translit": "Qidron"
+  },
+  "aliases": ["Kidron", "Brook Kidron"],
+  "placeholder": "place-israel",
+  "summary": "The valley on Jerusalem's east side, between the city and the Mount of Olives. David crossed it fleeing Absalom, and Jesus crossed it the night he was arrested.",
+  "claims": [
+    {
+      "text": "King David crossed the Kidron Valley as he fled from Absalom.",
+      "certainty": "scripture",
+      "refs": ["2Sam 15:23"]
+    },
+    {
+      "text": "King Josiah burned the objects made for Baal and Asherah in the fields of Kidron.",
+      "certainty": "scripture",
+      "refs": ["2Kgs 23:4"]
+    },
+    {
+      "text": "Jesus went out with his disciples across the Kidron Valley to a garden.",
+      "certainty": "scripture",
+      "refs": ["John 18:1"]
+    },
+    {
+      "text": "The valley separates the Temple Mount from the Mount of Olives and runs southeast through the Judean Desert to the Dead Sea. The monument called the Tomb of Absalom stands in it.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-kidron-valley"]
+    }
+  ],
+  "tags": {
+    "passages": ["2Sam 15:23", "1Kgs 2:37", "2Kgs 23:4-6", "John 18:1"],
+    "people": ["david", "josiah", "jesus"],
+    "places": ["jerusalem", "mount-of-olives", "gethsemane"]
+  },
+  "location": {
+    "lat": 31.780278,
+    "lon": 35.24,
+    "confidence": "certain",
+    "sources": ["openbible-geocoding"]
+  },
+  "status": "draft"
+}

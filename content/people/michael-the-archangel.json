@@ -1,0 +1,43 @@
+{
+  "kind": "person",
+  "id": "michael-the-archangel",
+  "name": "Michael",
+  "say": {
+    "respell": "MY-kul"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "מִיכָאֵל",
+    "translit": "Mikhaʾel"
+  },
+  "aliases": ["Michael the archangel"],
+  "placeholder": "man",
+  "summary": "An angel named in Daniel as a great prince who stands guard over Daniel's people. Jude calls him the archangel, and Revelation shows him fighting the dragon.",
+  "claims": [
+    {
+      "text": "Michael, one of the chief princes, came to help the messenger whom the prince of Persia opposed.",
+      "certainty": "scripture",
+      "refs": ["Dan 10:13"]
+    },
+    {
+      "text": "Michael is the great prince who stands watch over Daniel's people and will rise up in a time of distress.",
+      "certainty": "scripture",
+      "refs": ["Dan 12:1"]
+    },
+    {
+      "text": "Jude calls him the archangel Michael.",
+      "certainty": "scripture",
+      "refs": ["Jude 1:9"]
+    },
+    {
+      "text": "In Revelation, Michael and his angels fight the dragon.",
+      "certainty": "scripture",
+      "refs": ["Rev 12:7"]
+    }
+  ],
+  "tags": {
+    "passages": ["Dan 10:13", "Dan 10:21", "Dan 12:1", "Jude 1:9", "Rev 12:7"],
+    "people": ["daniel", "gabriel"]
+  },
+  "status": "draft"
+}

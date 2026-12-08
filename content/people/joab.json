@@ -1,0 +1,48 @@
+{
+  "kind": "person",
+  "id": "joab",
+  "name": "Joab",
+  "say": {
+    "respell": "JOH-ab"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "יוֹאָב",
+    "translit": "Yoʾav"
+  },
+  "aliases": [],
+  "placeholder": "man",
+  "summary": "David's nephew and the commander of his army. He killed Abner and Absalom, and carried out David's order to have Uriah killed.",
+  "claims": [
+    {
+      "text": "Joab was a son of Zeruiah, David's sister.",
+      "certainty": "scripture",
+      "refs": ["1Chr 2:16"]
+    },
+    {
+      "text": "Joab son of Zeruiah was over David's army.",
+      "certainty": "scripture",
+      "refs": ["2Sam 8:16"]
+    },
+    {
+      "text": "Joab stabbed Abner at the gate of Hebron to avenge his brother Asahel.",
+      "certainty": "scripture",
+      "refs": ["2Sam 3:27"]
+    },
+    {
+      "text": "Joab placed Uriah where the fighting was fiercest, as David had written to him.",
+      "certainty": "scripture",
+      "refs": ["2Sam 11:14-17"]
+    },
+    {
+      "text": "Though David asked his commanders to treat Absalom gently, Joab killed him.",
+      "certainty": "scripture",
+      "refs": ["2Sam 18:5", "2Sam 18:14"]
+    }
+  ],
+  "tags": {
+    "passages": ["2Sam 2-3", "2Sam 11", "2Sam 18"],
+    "people": ["david", "abner", "absalom", "uriah"]
+  },
+  "status": "draft"
+}

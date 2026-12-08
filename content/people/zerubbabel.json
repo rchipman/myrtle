@@ -1,0 +1,49 @@
+{
+  "kind": "person",
+  "id": "zerubbabel",
+  "name": "Zerubbabel",
+  "say": {
+    "respell": "zuh-RUB-uh-bul"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "זְרֻבָּבֶל",
+    "translit": "Zerubbavel"
+  },
+  "aliases": [],
+  "placeholder": "man",
+  "summary": "Governor of Judah after the exile and a descendant of King David's line. He led the work of rebuilding the temple with the high priest Joshua.",
+  "claims": [
+    {
+      "text": "Zerubbabel son of Shealtiel was governor of Judah.",
+      "certainty": "scripture",
+      "refs": ["Hag 1:1"]
+    },
+    {
+      "text": "Zerubbabel and Jeshua began the work on the house of the LORD.",
+      "certainty": "scripture",
+      "refs": ["Ezra 3:8"]
+    },
+    {
+      "text": "Zechariah brought him the word, not by might nor by power, but by the LORD's Spirit; his hands had laid the temple's foundation and would finish it.",
+      "certainty": "scripture",
+      "refs": ["Zech 4:6-9"]
+    },
+    {
+      "text": "Matthew lists Zerubbabel in the line from David to Jesus.",
+      "certainty": "scripture",
+      "refs": ["Matt 1:12"]
+    }
+  ],
+  "tags": {
+    "passages": ["Ezra 3", "Hag 1-2", "Zech 4"],
+    "people": [
+      "joshua-the-high-priest",
+      "haggai",
+      "zechariah-the-prophet",
+      "cyrus"
+    ],
+    "places": ["jerusalem", "jerusalem-temple"]
+  },
+  "status": "draft"
+}

@@ -1,0 +1,39 @@
+{
+  "kind": "person",
+  "id": "martha",
+  "name": "Martha",
+  "say": {
+    "respell": "MAR-thuh"
+  },
+  "original": {
+    "lang": "greek",
+    "text": "Μάρθα",
+    "translit": "Martha"
+  },
+  "aliases": [],
+  "placeholder": "woman-first-century",
+  "summary": "A woman of Bethany, sister of Mary and Lazarus, who welcomed Jesus into her home. At her brother's death she said she believed Jesus was the Christ.",
+  "claims": [
+    {
+      "text": "Martha welcomed Jesus into her home, and was busy with serving while her sister sat listening.",
+      "certainty": "scripture",
+      "refs": ["Luke 10:38-42"]
+    },
+    {
+      "text": "When Lazarus died, Martha went out to meet Jesus and said she believed he was the Christ, the Son of God.",
+      "certainty": "scripture",
+      "refs": ["John 11:20-27"]
+    },
+    {
+      "text": "At a dinner for Jesus in Bethany, Martha served.",
+      "certainty": "scripture",
+      "refs": ["John 12:2"]
+    }
+  ],
+  "tags": {
+    "passages": ["Luke 10:38-42", "John 11", "John 12:1-2"],
+    "people": ["jesus", "mary-of-bethany", "lazarus"],
+    "places": ["bethany"]
+  },
+  "status": "draft"
+}

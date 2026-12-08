@@ -1,0 +1,49 @@
+{
+  "kind": "person",
+  "id": "bathsheba",
+  "name": "Bathsheba",
+  "say": {
+    "respell": "bath-SHEE-buh"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "בַּת־שֶׁבַע",
+    "translit": "Bat-shevaʿ"
+  },
+  "aliases": [],
+  "placeholder": "woman",
+  "summary": "The wife of Uriah the Hittite. David took her and had Uriah killed. She became David's wife and the mother of King Solomon.",
+  "claims": [
+    {
+      "text": "Bathsheba was the daughter of Eliam and the wife of Uriah the Hittite.",
+      "certainty": "scripture",
+      "refs": ["2Sam 11:3"]
+    },
+    {
+      "text": "David slept with her, arranged Uriah's death, and then married her, and the LORD saw it as evil.",
+      "certainty": "scripture",
+      "refs": ["2Sam 11:4", "2Sam 11:14-17", "2Sam 11:27"]
+    },
+    {
+      "text": "Bathsheba gave birth to Solomon.",
+      "certainty": "scripture",
+      "refs": ["2Sam 12:24"]
+    },
+    {
+      "text": "With the prophet Nathan, she reminded the old King David of his promise that Solomon would reign.",
+      "certainty": "scripture",
+      "refs": ["1Kgs 1:11-31"]
+    },
+    {
+      "text": "Matthew's genealogy of Jesus names her as Uriah's wife, the mother of Solomon.",
+      "certainty": "scripture",
+      "refs": ["Matt 1:6"]
+    }
+  ],
+  "tags": {
+    "passages": ["2Sam 11-12", "1Kgs 1-2"],
+    "people": ["david", "uriah", "nathan", "solomon"],
+    "places": ["jerusalem"]
+  },
+  "status": "draft"
+}

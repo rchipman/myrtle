@@ -1,0 +1,43 @@
+{
+  "kind": "person",
+  "id": "michal",
+  "name": "Michal",
+  "say": {
+    "respell": "MY-kul"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "מִיכַל",
+    "translit": "Mikhal"
+  },
+  "aliases": [],
+  "placeholder": "woman",
+  "summary": "Saul's daughter and David's first wife. She saved his life, was given to another man, was taken back, and later despised David's dancing.",
+  "claims": [
+    {
+      "text": "Saul's daughter Michal loved David.",
+      "certainty": "scripture",
+      "refs": ["1Sam 18:20"]
+    },
+    {
+      "text": "Michal warned David of her father's plot and let him down through a window.",
+      "certainty": "scripture",
+      "refs": ["1Sam 19:11-12"]
+    },
+    {
+      "text": "David demanded her back, and she was taken from her husband Paltiel, who followed her weeping.",
+      "certainty": "scripture",
+      "refs": ["2Sam 3:13-16"]
+    },
+    {
+      "text": "Michal despised David when she saw him dancing before the ark, and she had no children to the day of her death.",
+      "certainty": "scripture",
+      "refs": ["2Sam 6:16", "2Sam 6:20-23"]
+    }
+  ],
+  "tags": {
+    "passages": ["1Sam 18:20-28", "1Sam 19:11-17", "2Sam 6:16-23"],
+    "people": ["saul", "david"]
+  },
+  "status": "draft"
+}

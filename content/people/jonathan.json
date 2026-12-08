@@ -1,0 +1,43 @@
+{
+  "kind": "person",
+  "id": "jonathan",
+  "name": "Jonathan",
+  "say": {
+    "respell": "JON-uh-thun"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "יוֹנָתָן",
+    "translit": "Yehonatan"
+  },
+  "aliases": ["Jehonathan"],
+  "placeholder": "man",
+  "summary": "Saul's eldest son and David's closest friend. He died beside his father in battle, and David later cared for his son Mephibosheth.",
+  "claims": [
+    {
+      "text": "Jonathan loved David as himself and made a covenant with him.",
+      "certainty": "scripture",
+      "refs": ["1Sam 18:1-3"]
+    },
+    {
+      "text": "Jonathan died with Saul in the battle on Mount Gilboa.",
+      "certainty": "scripture",
+      "refs": ["1Sam 31:2"]
+    },
+    {
+      "text": "In his lament David called Jonathan's love for him extraordinary.",
+      "certainty": "scripture",
+      "refs": ["2Sam 1:26"]
+    },
+    {
+      "text": "David showed kindness to Jonathan's son Mephibosheth for his father's sake.",
+      "certainty": "scripture",
+      "refs": ["2Sam 9:1-7"]
+    }
+  ],
+  "tags": {
+    "passages": ["1Sam 18:1-4", "1Sam 20", "2Sam 1:17-27"],
+    "people": ["saul", "david", "mephibosheth"]
+  },
+  "status": "draft"
+}

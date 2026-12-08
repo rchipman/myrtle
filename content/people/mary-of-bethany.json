@@ -1,0 +1,39 @@
+{
+  "kind": "person",
+  "id": "mary-of-bethany",
+  "name": "Mary of Bethany",
+  "say": {
+    "respell": "MAIR-ee of BETH-uh-nee"
+  },
+  "original": {
+    "lang": "greek",
+    "text": "Μαρία",
+    "translit": "Maria"
+  },
+  "aliases": [],
+  "placeholder": "woman-first-century",
+  "summary": "A woman of Bethany, sister of Martha and Lazarus. She sat at Jesus' feet to listen, and later anointed his feet with costly perfume.",
+  "claims": [
+    {
+      "text": "Mary sat at the Lord's feet listening to his message, and Jesus said she had chosen the good portion.",
+      "certainty": "scripture",
+      "refs": ["Luke 10:39-42"]
+    },
+    {
+      "text": "Mary was the sister of Lazarus, whom Jesus raised.",
+      "certainty": "scripture",
+      "refs": ["John 11:1-2"]
+    },
+    {
+      "text": "She anointed Jesus' feet with about a pint of costly nard and wiped them with her hair.",
+      "certainty": "scripture",
+      "refs": ["John 12:3"]
+    }
+  ],
+  "tags": {
+    "passages": ["Luke 10:38-42", "John 11", "John 12:1-8"],
+    "people": ["jesus", "martha", "lazarus"],
+    "places": ["bethany"]
+  },
+  "status": "draft"
+}

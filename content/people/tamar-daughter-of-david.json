@@ -1,0 +1,43 @@
+{
+  "kind": "person",
+  "id": "tamar-daughter-of-david",
+  "name": "Tamar",
+  "say": {
+    "respell": "TAY-mar"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "תָּמָר",
+    "translit": "Tamar"
+  },
+  "aliases": [],
+  "placeholder": "woman",
+  "summary": "David's daughter and Absalom's full sister. Her half-brother Amnon raped her, and she lived on, desolate, in Absalom's house.",
+  "claims": [
+    {
+      "text": "Tamar was the beautiful sister of David's son Absalom.",
+      "certainty": "scripture",
+      "refs": ["2Sam 13:1"]
+    },
+    {
+      "text": "Amnon raped her and then sent her away.",
+      "certainty": "scripture",
+      "refs": ["2Sam 13:14-17"]
+    },
+    {
+      "text": "Tamar lived as a desolate woman in her brother Absalom's house.",
+      "certainty": "scripture",
+      "refs": ["2Sam 13:20"]
+    },
+    {
+      "text": "Absalom later named his own daughter Tamar.",
+      "certainty": "scripture",
+      "refs": ["2Sam 14:27"]
+    }
+  ],
+  "tags": {
+    "passages": ["2Sam 13"],
+    "people": ["david", "amnon", "absalom"]
+  },
+  "status": "draft"
+}

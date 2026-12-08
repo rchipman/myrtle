@@ -1,0 +1,39 @@
+{
+  "kind": "person",
+  "id": "haggai",
+  "name": "Haggai",
+  "say": {
+    "respell": "HAG-eye"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "חַגַּי",
+    "translit": "Ḥaggai"
+  },
+  "aliases": [],
+  "placeholder": "man",
+  "summary": "A prophet to the Jews who came home from Babylon. He told them to stop building their own houses and rebuild the temple.",
+  "claims": [
+    {
+      "text": "The word of the LORD came through Haggai in the second year of Darius, to Zerubbabel and Joshua.",
+      "certainty": "scripture",
+      "refs": ["Hag 1:1"]
+    },
+    {
+      "text": "Haggai asked whether it was time for the people to live in paneled houses while God's house lay in ruins.",
+      "certainty": "scripture",
+      "refs": ["Hag 1:4"]
+    },
+    {
+      "text": "Haggai and Zechariah prophesied together, and the temple was finished through their prophesying.",
+      "certainty": "scripture",
+      "refs": ["Ezra 5:1", "Ezra 6:14"]
+    }
+  ],
+  "tags": {
+    "passages": ["Hag 1-2", "Ezra 5:1", "Ezra 6:14"],
+    "people": ["zechariah-the-prophet", "zerubbabel", "joshua-the-high-priest"],
+    "places": ["jerusalem", "jerusalem-temple"]
+  },
+  "status": "draft"
+}

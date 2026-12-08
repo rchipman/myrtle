@@ -1,0 +1,52 @@
+{
+  "kind": "person",
+  "id": "daniel",
+  "name": "Daniel",
+  "say": {
+    "respell": "DAN-yul"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "דָּנִיֵּאל",
+    "translit": "Daniyyeʾl"
+  },
+  "aliases": ["Belteshazzar"],
+  "placeholder": "man",
+  "summary": "A young man of Judah taken to Babylon, renamed Belteshazzar. He served its kings, read dreams and the writing on the wall, and survived the lions' den.",
+  "claims": [
+    {
+      "text": "Daniel was among the young men of Judah brought to serve in the Babylonian court, where he was given the name Belteshazzar.",
+      "certainty": "scripture",
+      "refs": ["Dan 1:1-7"]
+    },
+    {
+      "text": "After Daniel explained the king's dream, Nebuchadnezzar made him ruler over the province of Babylon.",
+      "certainty": "scripture",
+      "refs": ["Dan 2:48"]
+    },
+    {
+      "text": "Daniel kept praying three times a day toward Jerusalem against the king's decree, was thrown to the lions, and was unharmed.",
+      "certainty": "scripture",
+      "refs": ["Dan 6:10", "Dan 6:16", "Dan 6:22"]
+    },
+    {
+      "text": "A tomb said to be Daniel's stands at Shush, the site of ancient Susa in Iran.",
+      "certainty": "tradition",
+      "sources": ["wikipedia-susa"]
+    }
+  ],
+  "tags": {
+    "passages": ["Dan 1-12"],
+    "people": [
+      "nebuchadnezzar",
+      "shadrach",
+      "meshach",
+      "abednego",
+      "belshazzar",
+      "darius-the-mede",
+      "gabriel"
+    ],
+    "places": ["babylon", "susa", "jerusalem"]
+  },
+  "status": "draft"
+}

@@ -1,0 +1,38 @@
+{
+  "kind": "person",
+  "id": "amnon",
+  "name": "Amnon",
+  "say": {
+    "respell": "AM-non"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "אַמְנוֹן",
+    "translit": "ʾAmnon"
+  },
+  "aliases": [],
+  "placeholder": "man",
+  "summary": "David's firstborn son. He raped his half-sister Tamar, and two years later her brother Absalom had him killed.",
+  "claims": [
+    {
+      "text": "Amnon was David's firstborn, by Ahinoam of Jezreel.",
+      "certainty": "scripture",
+      "refs": ["2Sam 3:2"]
+    },
+    {
+      "text": "Amnon raped Tamar and then hated her.",
+      "certainty": "scripture",
+      "refs": ["2Sam 13:14-15"]
+    },
+    {
+      "text": "Absalom's young men killed Amnon at a feast on Absalom's orders.",
+      "certainty": "scripture",
+      "refs": ["2Sam 13:28-29"]
+    }
+  ],
+  "tags": {
+    "passages": ["2Sam 13"],
+    "people": ["david", "tamar-daughter-of-david", "absalom"]
+  },
+  "status": "draft"
+}

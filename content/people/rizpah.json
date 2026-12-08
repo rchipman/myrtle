@@ -1,0 +1,44 @@
+{
+  "kind": "person",
+  "id": "rizpah",
+  "name": "Rizpah",
+  "say": {
+    "respell": "RIZ-puh"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "רִצְפָּה",
+    "translit": "Ritspah"
+  },
+  "aliases": [],
+  "placeholder": "woman",
+  "summary": "A concubine of King Saul. When her two sons were put to death, she guarded their bodies from birds and beasts until the rain came.",
+  "claims": [
+    {
+      "text": "Rizpah daughter of Aiah was Saul's concubine.",
+      "certainty": "scripture",
+      "refs": ["2Sam 3:7"]
+    },
+    {
+      "text": "Her two sons were among seven of Saul's descendants handed over to the Gibeonites and hanged.",
+      "certainty": "scripture",
+      "refs": ["2Sam 21:8-9"]
+    },
+    {
+      "text": "Rizpah spread sackcloth on a rock and kept birds and beasts away from the bodies from harvest until the rain.",
+      "certainty": "scripture",
+      "refs": ["2Sam 21:10"]
+    },
+    {
+      "text": "When David heard what she had done, he gave Saul and Jonathan an honored burial.",
+      "certainty": "scripture",
+      "refs": ["2Sam 21:11-14"]
+    }
+  ],
+  "tags": {
+    "passages": ["2Sam 3:7", "2Sam 21:1-14"],
+    "people": ["saul", "david"],
+    "places": ["gibeon"]
+  },
+  "status": "draft"
+}

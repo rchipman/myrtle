@@ -1,0 +1,38 @@
+{
+  "kind": "person",
+  "id": "saul",
+  "name": "Saul",
+  "say": {
+    "respell": "SAWL"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "שָׁאוּל",
+    "translit": "Shaʾul"
+  },
+  "aliases": [],
+  "placeholder": "man",
+  "summary": "Israel's first king, from the tribe of Benjamin. He turned against David and died in battle on Mount Gilboa, and David mourned him.",
+  "claims": [
+    {
+      "text": "Samuel poured oil on Saul's head and anointed him ruler over the LORD's people.",
+      "certainty": "scripture",
+      "refs": ["1Sam 10:1"]
+    },
+    {
+      "text": "Saul and three of his sons, Jonathan among them, died fighting the Philistines on Mount Gilboa.",
+      "certainty": "scripture",
+      "refs": ["1Sam 31:1-6"]
+    },
+    {
+      "text": "David sang a lament for Saul and Jonathan.",
+      "certainty": "scripture",
+      "refs": ["2Sam 1:17-27"]
+    }
+  ],
+  "tags": {
+    "passages": ["1Sam 9-31", "2Sam 1"],
+    "people": ["david", "jonathan", "michal", "abner"]
+  },
+  "status": "draft"
+}

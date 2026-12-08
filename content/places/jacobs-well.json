@@ -1,0 +1,50 @@
+{
+  "kind": "place",
+  "id": "jacobs-well",
+  "name": "Jacob's well",
+  "say": {
+    "respell": "JAY-kubz WELL"
+  },
+  "original": {
+    "lang": "greek",
+    "text": "πηγὴ τοῦ Ἰακώβ",
+    "translit": "pēgē tou Iakōb"
+  },
+  "aliases": [],
+  "placeholder": "place-roman",
+  "summary": "A well near the town of Sychar in Samaria, on land Jacob gave to Joseph. Jesus sat by it and talked with a Samaritan woman about living water.",
+  "claims": [
+    {
+      "text": "Jacob bought a plot of ground near Shechem and camped there.",
+      "certainty": "scripture",
+      "refs": ["Gen 33:18-19"]
+    },
+    {
+      "text": "Jesus, tired from his journey, sat by Jacob's well near Sychar.",
+      "certainty": "scripture",
+      "refs": ["John 4:5-6"]
+    },
+    {
+      "text": "The Samaritan woman said Jacob gave them the well and drank from it himself.",
+      "certainty": "scripture",
+      "refs": ["John 4:12"]
+    },
+    {
+      "text": "The well shown to visitors today is in Balata, by Nablus in the West Bank, in the crypt of a Greek Orthodox church. It is about 41 meters deep.",
+      "certainty": "tradition",
+      "sources": ["wikipedia-jacobs-well"]
+    }
+  ],
+  "tags": {
+    "passages": ["John 4:5-42"],
+    "people": ["jesus", "jacob", "joseph"],
+    "places": ["samaria"]
+  },
+  "location": {
+    "lat": 32.209461,
+    "lon": 35.285331,
+    "confidence": "likely",
+    "sources": ["wikipedia-jacobs-well"]
+  },
+  "status": "draft"
+}

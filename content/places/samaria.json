@@ -1,0 +1,50 @@
+{
+  "kind": "place",
+  "id": "samaria",
+  "name": "Samaria",
+  "say": {
+    "respell": "suh-MAIR-ee-uh"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "שֹׁמְרוֹן",
+    "translit": "Shomron"
+  },
+  "aliases": ["Sebaste"],
+  "placeholder": "place-israel",
+  "summary": "The capital of the northern kingdom of Israel, and later the name of the hill country around it. In John, Jesus meets a Samaritan woman there.",
+  "claims": [
+    {
+      "text": "King Omri bought the hill of Samaria and built a city there.",
+      "certainty": "scripture",
+      "refs": ["1Kgs 16:24"]
+    },
+    {
+      "text": "The king of Assyria besieged Samaria for three years, captured it, and carried the Israelites away.",
+      "certainty": "scripture",
+      "refs": ["2Kgs 17:5-6"]
+    },
+    {
+      "text": "Jesus passed through Samaria and spoke with a Samaritan woman at Jacob's well.",
+      "certainty": "scripture",
+      "refs": ["John 4:4-9"]
+    },
+    {
+      "text": "Samaria was captured by Assyria toward the end of the 8th century BC, possibly in 722 BC. Herod refounded it as Sebaste, and the village of Sebastia in the West Bank stands on the site.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-samaria-ancient-city"]
+    }
+  ],
+  "tags": {
+    "passages": ["1Kgs 16:24", "2Kgs 17:5-6", "John 4:1-42"],
+    "people": ["jesus"],
+    "places": ["jacobs-well"]
+  },
+  "location": {
+    "lat": 32.276111,
+    "lon": 35.195,
+    "confidence": "certain",
+    "sources": ["openbible-geocoding"]
+  },
+  "status": "draft"
+}

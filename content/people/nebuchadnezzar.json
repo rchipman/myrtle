@@ -1,0 +1,49 @@
+{
+  "kind": "person",
+  "id": "nebuchadnezzar",
+  "name": "Nebuchadnezzar",
+  "say": {
+    "respell": "neb-yoo-kud-NEZ-er"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "נְבוּכַדְרֶאצַּר",
+    "translit": "Nevukhadnetsar"
+  },
+  "aliases": [],
+  "placeholder": "babylonian",
+  "summary": "The king of Babylon who took Jerusalem, burned the temple and carried Judah into exile. In Daniel he dreams, rages, is humbled and praises God.",
+  "claims": [
+    {
+      "text": "Nebuchadnezzar king of Babylon besieged Jerusalem and carried off articles from the house of God.",
+      "certainty": "scripture",
+      "refs": ["Dan 1:1-2"]
+    },
+    {
+      "text": "In the nineteenth year of his reign his captain of the guard burned the house of the LORD in Jerusalem.",
+      "certainty": "scripture",
+      "refs": ["2Kgs 25:8-9"]
+    },
+    {
+      "text": "He set up a golden statue on the plain of Dura.",
+      "certainty": "scripture",
+      "refs": ["Dan 3:1"]
+    },
+    {
+      "text": "Driven from people until his sanity returned, he praised the Most High.",
+      "certainty": "scripture",
+      "refs": ["Dan 4:33-34"]
+    },
+    {
+      "text": "He ruled Babylon from about 605 to 562 BC and destroyed Jerusalem in about 587 BC. His builders restored the Ishtar Gate with blue glazed bricks.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-nebuchadnezzar-ii"]
+    }
+  ],
+  "tags": {
+    "passages": ["2Kgs 24-25", "Dan 1-4"],
+    "people": ["daniel", "shadrach", "meshach", "abednego"],
+    "places": ["babylon", "jerusalem", "jerusalem-temple"]
+  },
+  "status": "draft"
+}

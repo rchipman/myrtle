@@ -1,0 +1,43 @@
+{
+  "kind": "person",
+  "id": "ahithophel",
+  "name": "Ahithophel",
+  "say": {
+    "respell": "uh-HITH-oh-fel"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "אֲחִיתֹפֶל",
+    "translit": "ʾAḥitofel"
+  },
+  "aliases": [],
+  "placeholder": "man",
+  "summary": "David's counselor from Giloh, whose advice was prized like a word from God. He joined Absalom's revolt and hanged himself when his advice was ignored.",
+  "claims": [
+    {
+      "text": "Ahithophel the Gilonite, David's counselor, joined Absalom's conspiracy.",
+      "certainty": "scripture",
+      "refs": ["2Sam 15:12"]
+    },
+    {
+      "text": "David prayed that the LORD would turn Ahithophel's counsel into foolishness.",
+      "certainty": "scripture",
+      "refs": ["2Sam 15:31"]
+    },
+    {
+      "text": "His advice was regarded like the word of God by both David and Absalom.",
+      "certainty": "scripture",
+      "refs": ["2Sam 16:23"]
+    },
+    {
+      "text": "When his advice was not followed, he went home, put his affairs in order and hanged himself.",
+      "certainty": "scripture",
+      "refs": ["2Sam 17:23"]
+    }
+  ],
+  "tags": {
+    "passages": ["2Sam 15-17"],
+    "people": ["absalom", "david", "hushai"]
+  },
+  "status": "draft"
+}

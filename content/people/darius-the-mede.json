@@ -1,0 +1,56 @@
+{
+  "kind": "person",
+  "id": "darius-the-mede",
+  "name": "Darius the Mede",
+  "say": {
+    "respell": "duh-RY-us the MEED"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "דָּֽרְיָוֶשׁ",
+    "translit": "Daryavesh"
+  },
+  "aliases": ["Darius"],
+  "placeholder": "man",
+  "summary": "The king who receives Babylon in Daniel 5 and 6. He is tricked into a decree that sends Daniel to the lions, then honors Daniel's God.",
+  "claims": [
+    {
+      "text": "Darius the Mede received the kingdom at the age of sixty-two.",
+      "certainty": "scripture",
+      "refs": ["Dan 5:31"]
+    },
+    {
+      "text": "He appointed 120 satraps and three administrators over them, Daniel among them.",
+      "certainty": "scripture",
+      "refs": ["Dan 6:1-3"]
+    },
+    {
+      "text": "After Daniel was rescued from the lions, Darius decreed that his people should fear the God of Daniel.",
+      "certainty": "scripture",
+      "refs": ["Dan 6:25-27"]
+    },
+    {
+      "text": "No king called Darius the Mede is known from records outside the Bible, and who he was is debated.",
+      "certainty": "debated",
+      "sources": ["wikipedia-darius-the-mede"],
+      "positions": [
+        {
+          "label": "A known ruler under another name",
+          "text": "Some readers identify him with a figure known from other sources, such as Cyaxares II, the governor Gubaru, or Cyrus himself.",
+          "sources": ["wikipedia-darius-the-mede"]
+        },
+        {
+          "label": "A literary figure",
+          "text": "Many critical scholars read him as a literary figure, perhaps drawn from the Persian king Darius I and prophecies that the Medes would conquer Babylon.",
+          "sources": ["wikipedia-darius-the-mede"]
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "passages": ["Dan 5:31", "Dan 6", "Dan 9:1", "Dan 11:1"],
+    "people": ["daniel"],
+    "places": ["babylon"]
+  },
+  "status": "draft"
+}

@@ -1,0 +1,49 @@
+{
+  "kind": "place",
+  "id": "susa",
+  "name": "Susa",
+  "say": {
+    "respell": "SOO-suh"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "שׁוּשַׁן",
+    "translit": "Shushan"
+  },
+  "aliases": ["Shushan"],
+  "placeholder": "place-exile",
+  "summary": "A royal city of Persia, in what is now southwest Iran. Daniel sees a vision there, and the stories of Nehemiah and Esther take place there.",
+  "claims": [
+    {
+      "text": "Daniel saw himself in a vision in the citadel of Susa, in the province of Elam.",
+      "certainty": "scripture",
+      "refs": ["Dan 8:2"]
+    },
+    {
+      "text": "Nehemiah was in the citadel of Susa when he heard about Jerusalem.",
+      "certainty": "scripture",
+      "refs": ["Neh 1:1"]
+    },
+    {
+      "text": "King Xerxes sat on his royal throne in the citadel of Susa.",
+      "certainty": "scripture",
+      "refs": ["Esth 1:2"]
+    },
+    {
+      "text": "Susa was the winter capital of the Achaemenid Persian Empire, where Darius the Great built a palace. Its ruins lie by the town of Shush and became a UNESCO World Heritage Site in 2015.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-susa"]
+    }
+  ],
+  "tags": {
+    "passages": ["Dan 8:2", "Neh 1:1", "Esth 1:2"],
+    "people": ["daniel"]
+  },
+  "location": {
+    "lat": 32.18922,
+    "lon": 48.25778,
+    "confidence": "certain",
+    "sources": ["openbible-geocoding"]
+  },
+  "status": "draft"
+}

@@ -1,0 +1,50 @@
+{
+  "kind": "person",
+  "id": "cyrus",
+  "name": "Cyrus",
+  "say": {
+    "respell": "SY-rus"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "כּוֹרֶשׁ",
+    "translit": "Koresh"
+  },
+  "aliases": ["Cyrus the Great"],
+  "placeholder": "man",
+  "summary": "The Persian king who took Babylon and let the exiles of Judah go home to rebuild the temple. Isaiah calls him the LORD's anointed.",
+  "claims": [
+    {
+      "text": "Daniel stayed in the king's service until the first year of King Cyrus.",
+      "certainty": "scripture",
+      "refs": ["Dan 1:21"]
+    },
+    {
+      "text": "In his first year Cyrus king of Persia proclaimed that the house of the LORD should be rebuilt in Jerusalem.",
+      "certainty": "scripture",
+      "refs": ["Ezra 1:1-3"]
+    },
+    {
+      "text": "Isaiah speaks of Cyrus as the LORD's anointed.",
+      "certainty": "scripture",
+      "refs": ["Isa 45:1"]
+    },
+    {
+      "text": "Cyrus the Great founded the Achaemenid Persian Empire and entered Babylon in 539 BC. The Cyrus Cylinder, a clay inscription from his reign, records his account of the conquest.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-cyrus-the-great"]
+    }
+  ],
+  "tags": {
+    "passages": [
+      "Dan 1:21",
+      "Dan 6:28",
+      "Dan 10:1",
+      "Ezra 1:1-4",
+      "Isa 44:28-45:4"
+    ],
+    "people": ["daniel", "zerubbabel"],
+    "places": ["babylon", "jerusalem"]
+  },
+  "status": "draft"
+}

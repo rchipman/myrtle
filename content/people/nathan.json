@@ -1,0 +1,38 @@
+{
+  "kind": "person",
+  "id": "nathan",
+  "name": "Nathan",
+  "say": {
+    "respell": "NAY-thun"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "נָתָן",
+    "translit": "Natan"
+  },
+  "aliases": [],
+  "placeholder": "man",
+  "summary": "A prophet in King David's court. He brought God's promise of a lasting house to David, then confronted him over Bathsheba and Uriah.",
+  "claims": [
+    {
+      "text": "Nathan brought David God's promise that his house, kingdom and throne would endure forever.",
+      "certainty": "scripture",
+      "refs": ["2Sam 7:1-17"]
+    },
+    {
+      "text": "Nathan told David a story about a rich man who stole a poor man's lamb, then said, \"You are that man!\"",
+      "certainty": "scripture",
+      "refs": ["2Sam 12:1-7"]
+    },
+    {
+      "text": "Nathan helped make Solomon king, and he and Zadok were told to anoint him.",
+      "certainty": "scripture",
+      "refs": ["1Kgs 1:11-14", "1Kgs 1:34"]
+    }
+  ],
+  "tags": {
+    "passages": ["2Sam 7:1-17", "2Sam 12:1-25", "1Kgs 1"],
+    "people": ["david", "bathsheba", "solomon", "zadok"]
+  },
+  "status": "draft"
+}

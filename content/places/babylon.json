@@ -1,0 +1,50 @@
+{
+  "kind": "place",
+  "id": "babylon",
+  "name": "Babylon",
+  "say": {
+    "respell": "BAB-uh-lun"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "בָּבֶל",
+    "translit": "Bavel"
+  },
+  "aliases": [],
+  "placeholder": "place-exile",
+  "summary": "The great city on the Euphrates where Judah's exiles were taken. In Daniel it is Nebuchadnezzar's capital, and Belshazzar's feast is held there.",
+  "claims": [
+    {
+      "text": "Nebuchadnezzar king of Babylon besieged Jerusalem.",
+      "certainty": "scripture",
+      "refs": ["Dan 1:1"]
+    },
+    {
+      "text": "Nebuchadnezzar boasted of Babylon the Great as the city he had built.",
+      "certainty": "scripture",
+      "refs": ["Dan 4:30"]
+    },
+    {
+      "text": "By the rivers of Babylon the exiles sat and wept when they remembered Zion.",
+      "certainty": "scripture",
+      "refs": ["Ps 137:1"]
+    },
+    {
+      "text": "Its ruins lie on the Euphrates at Hillah, about 85 km south of Baghdad in Iraq. Babylon was rebuilt on a grand scale under Nebuchadnezzar II and became a UNESCO World Heritage Site in 2019.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-babylon"]
+    }
+  ],
+  "tags": {
+    "passages": ["2Kgs 24-25", "Ps 137", "Dan 1-5"],
+    "people": ["nebuchadnezzar", "daniel", "belshazzar", "cyrus"],
+    "places": ["babel", "jerusalem"]
+  },
+  "location": {
+    "lat": 32.543333,
+    "lon": 44.422222,
+    "confidence": "certain",
+    "sources": ["openbible-geocoding"]
+  },
+  "status": "draft"
+}

@@ -1,0 +1,49 @@
+{
+  "kind": "place",
+  "id": "ziklag",
+  "name": "Ziklag",
+  "say": {
+    "respell": "ZIK-lag"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "צִקְלַג",
+    "translit": "Tsiqlag"
+  },
+  "aliases": [],
+  "placeholder": "place-israel",
+  "summary": "A town in the south that the Philistine king Achish gave to David. David was living there when news came that Saul was dead.",
+  "claims": [
+    {
+      "text": "Achish gave Ziklag to David.",
+      "certainty": "scripture",
+      "refs": ["1Sam 27:6"]
+    },
+    {
+      "text": "The Amalekites raided Ziklag and burned it.",
+      "certainty": "scripture",
+      "refs": ["1Sam 30:1"]
+    },
+    {
+      "text": "After Saul's death David stayed in Ziklag, where a messenger brought the news.",
+      "certainty": "scripture",
+      "refs": ["2Sam 1:1-4"]
+    },
+    {
+      "text": "Its location has not been identified with certainty, and at least 14 sites have been proposed, among them Tel Sera and Khirbet al-Ra'i.",
+      "certainty": "speculative",
+      "sources": ["wikipedia-ziklag"]
+    }
+  ],
+  "tags": {
+    "passages": ["1Sam 27:6", "1Sam 30", "2Sam 1:1", "2Sam 4:10"],
+    "people": ["david", "saul"]
+  },
+  "location": {
+    "lat": 31.3912,
+    "lon": 34.6816,
+    "confidence": "uncertain",
+    "sources": ["openbible-geocoding"]
+  },
+  "status": "draft"
+}

@@ -1,0 +1,49 @@
+{
+  "kind": "place",
+  "id": "mahanaim",
+  "name": "Mahanaim",
+  "say": {
+    "respell": "may-huh-NAY-im"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "מַחֲנַיִם",
+    "translit": "Maḥanayim"
+  },
+  "aliases": [],
+  "placeholder": "place-israel",
+  "summary": "A town east of the Jordan where Jacob met angels. Saul's son Ish-bosheth ruled from it, and David took refuge there when Absalom rebelled.",
+  "claims": [
+    {
+      "text": "Jacob named the place Mahanaim when he saw the angels of God there.",
+      "certainty": "scripture",
+      "refs": ["Gen 32:1-2"]
+    },
+    {
+      "text": "Abner made Saul's son Ish-bosheth king at Mahanaim.",
+      "certainty": "scripture",
+      "refs": ["2Sam 2:8-9"]
+    },
+    {
+      "text": "David went to Mahanaim while fleeing Absalom, and friends brought him supplies there.",
+      "certainty": "scripture",
+      "refs": ["2Sam 17:24", "2Sam 17:27-29"]
+    },
+    {
+      "text": "Its exact site is uncertain. It was near the Jabbok River, and one proposal is Tell edh-Dhahab el-Gharbi in Jordan.",
+      "certainty": "speculative",
+      "sources": ["wikipedia-mahanaim"]
+    }
+  ],
+  "tags": {
+    "passages": ["Gen 32:1-2", "2Sam 2:8-12", "2Sam 17:24-29", "2Sam 19:32"],
+    "people": ["jacob", "abner", "david"]
+  },
+  "location": {
+    "lat": 32.18575,
+    "lon": 35.68667,
+    "confidence": "uncertain",
+    "sources": ["openbible-geocoding"]
+  },
+  "status": "draft"
+}

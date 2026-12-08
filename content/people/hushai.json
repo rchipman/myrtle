@@ -1,0 +1,34 @@
+{
+  "kind": "person",
+  "id": "hushai",
+  "name": "Hushai",
+  "say": {
+    "respell": "HOO-shy"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "חוּשַׁי",
+    "translit": "Ḥushai"
+  },
+  "aliases": [],
+  "placeholder": "man",
+  "summary": "Hushai the Archite, David's friend. At David's request he pretended to serve Absalom and talked him out of Ahithophel's plan.",
+  "claims": [
+    {
+      "text": "Hushai met David on the Mount of Olives, and David sent him back to the city to thwart Ahithophel's advice.",
+      "certainty": "scripture",
+      "refs": ["2Sam 15:32-34"]
+    },
+    {
+      "text": "Absalom and his men judged Hushai's advice better than Ahithophel's, and the text says the LORD had planned it so.",
+      "certainty": "scripture",
+      "refs": ["2Sam 17:14"]
+    }
+  ],
+  "tags": {
+    "passages": ["2Sam 15:32-37", "2Sam 16:15-19", "2Sam 17:5-16"],
+    "people": ["david", "absalom", "ahithophel"],
+    "places": ["mount-of-olives"]
+  },
+  "status": "draft"
+}

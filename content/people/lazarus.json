@@ -1,0 +1,44 @@
+{
+  "kind": "person",
+  "id": "lazarus",
+  "name": "Lazarus",
+  "say": {
+    "respell": "LAZ-uh-rus"
+  },
+  "original": {
+    "lang": "greek",
+    "text": "Λάζαρος",
+    "translit": "Lazaros"
+  },
+  "aliases": [],
+  "placeholder": "man-first-century",
+  "summary": "A man of Bethany, brother of Martha and Mary, whom Jesus loved. Jesus called him out of his tomb four days after he died.",
+  "claims": [
+    {
+      "text": "Lazarus lived in Bethany, the village of his sisters Mary and Martha.",
+      "certainty": "scripture",
+      "refs": ["John 11:1-2"]
+    },
+    {
+      "text": "Jesus called, \"Lazarus, come out!\" and the dead man came out, still bound in linen.",
+      "certainty": "scripture",
+      "refs": ["John 11:43-44"]
+    },
+    {
+      "text": "Lazarus was at the table at a dinner for Jesus in Bethany, and the chief priests planned to kill him too.",
+      "certainty": "scripture",
+      "refs": ["John 12:1-2", "John 12:10"]
+    },
+    {
+      "text": "Orthodox tradition holds that he later served as bishop of Kition in Cyprus. A medieval Western story says he became the first bishop of Marseille.",
+      "certainty": "tradition",
+      "sources": ["wikipedia-lazarus-of-bethany"]
+    }
+  ],
+  "tags": {
+    "passages": ["John 11:1-44", "John 12:1-11"],
+    "people": ["jesus", "martha", "mary-of-bethany"],
+    "places": ["bethany"]
+  },
+  "status": "draft"
+}

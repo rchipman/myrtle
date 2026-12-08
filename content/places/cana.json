@@ -1,0 +1,67 @@
+{
+  "kind": "place",
+  "id": "cana",
+  "name": "Cana",
+  "say": {
+    "respell": "KAY-nuh"
+  },
+  "original": {
+    "lang": "greek",
+    "text": "Κανά",
+    "translit": "Kana"
+  },
+  "aliases": [],
+  "placeholder": "place-roman",
+  "summary": "A village in Galilee where Jesus turned water into wine at a wedding, the first of his signs in John's Gospel. Nathanael came from there.",
+  "claims": [
+    {
+      "text": "At a wedding in Cana, Jesus performed the first of his signs.",
+      "certainty": "scripture",
+      "refs": ["John 2:1-11"]
+    },
+    {
+      "text": "Jesus came again to Cana, and healed a royal official's son who lay sick in Capernaum.",
+      "certainty": "scripture",
+      "refs": ["John 4:46-54"]
+    },
+    {
+      "text": "Nathanael was from Cana in Galilee.",
+      "certainty": "scripture",
+      "refs": ["John 21:2"]
+    },
+    {
+      "text": "Where Cana stood is debated.",
+      "certainty": "debated",
+      "sources": ["wikipedia-cana"],
+      "positions": [
+        {
+          "label": "Khirbet Qana",
+          "text": "Recent excavations have made this ruin north of Nazareth the most likely site to many researchers. The map shows it here.",
+          "sources": ["wikipedia-khirbet-qana"]
+        },
+        {
+          "label": "Kafr Kanna",
+          "text": "A church tradition going back to about the 8th century places Cana at this town, about 7 km northeast of Nazareth.",
+          "sources": ["wikipedia-cana"]
+        },
+        {
+          "label": "Qana in Lebanon",
+          "text": "Another tradition, which the source calls the one most Christians have held, places Cana at Qana, near Tyre in Lebanon.",
+          "sources": ["wikipedia-cana"]
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "passages": ["John 2:1-11", "John 4:46-54", "John 21:2"],
+    "people": ["jesus", "nathanael", "mary-mother-of-jesus"],
+    "places": ["galilee", "capernaum"]
+  },
+  "location": {
+    "lat": 32.821367,
+    "lon": 35.303278,
+    "confidence": "uncertain",
+    "sources": ["wikipedia-khirbet-qana"]
+  },
+  "status": "draft"
+}

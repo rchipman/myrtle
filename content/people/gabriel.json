@@ -1,0 +1,43 @@
+{
+  "kind": "person",
+  "id": "gabriel",
+  "name": "Gabriel",
+  "say": {
+    "respell": "GAY-bree-ul"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "גַּבְרִיאֵל",
+    "translit": "Gavriʾel"
+  },
+  "aliases": [],
+  "placeholder": "man",
+  "summary": "An angel who explains Daniel's visions and later announces the births of John the Baptist and Jesus. He appears in the form of a man.",
+  "claims": [
+    {
+      "text": "A voice told Gabriel to explain the vision to Daniel; he stood before Daniel with the appearance of a man.",
+      "certainty": "scripture",
+      "refs": ["Dan 8:15-16"]
+    },
+    {
+      "text": "Gabriel came to Daniel in swift flight while he was praying, to give him understanding.",
+      "certainty": "scripture",
+      "refs": ["Dan 9:21-22"]
+    },
+    {
+      "text": "Gabriel told Zechariah that he stands in the presence of God, and was sent to Mary in Nazareth.",
+      "certainty": "scripture",
+      "refs": ["Luke 1:19", "Luke 1:26-27"]
+    },
+    {
+      "text": "The Bible never calls Gabriel an archangel; the title comes from later Jewish writings and Christian tradition. In Islam, as Jibril, he is the angel who brought the Quran to Muhammad.",
+      "certainty": "tradition",
+      "sources": ["wikipedia-gabriel"]
+    }
+  ],
+  "tags": {
+    "passages": ["Dan 8:15-27", "Dan 9:20-27", "Luke 1:11-38"],
+    "people": ["daniel", "mary-mother-of-jesus", "zechariah-father-of-john"]
+  },
+  "status": "draft"
+}

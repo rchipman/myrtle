@@ -1,0 +1,39 @@
+{
+  "kind": "person",
+  "id": "nicodemus",
+  "name": "Nicodemus",
+  "say": {
+    "respell": "nik-oh-DEE-mus"
+  },
+  "original": {
+    "lang": "greek",
+    "text": "Νικόδημος",
+    "translit": "Nikodēmos"
+  },
+  "aliases": [],
+  "placeholder": "man-first-century",
+  "summary": "A Pharisee and leader of the Jews who came to Jesus at night. He later spoke up for Jesus and helped bury him.",
+  "claims": [
+    {
+      "text": "Nicodemus, a Pharisee and leader of the Jews, came to Jesus at night.",
+      "certainty": "scripture",
+      "refs": ["John 3:1-2"]
+    },
+    {
+      "text": "He asked the council whether the law condemns a man without first hearing him.",
+      "certainty": "scripture",
+      "refs": ["John 7:50-51"]
+    },
+    {
+      "text": "He brought about seventy-five pounds of myrrh and aloes for Jesus' burial.",
+      "certainty": "scripture",
+      "refs": ["John 19:39"]
+    }
+  ],
+  "tags": {
+    "passages": ["John 3:1-21", "John 7:50-52", "John 19:38-42"],
+    "people": ["jesus", "joseph-of-arimathea"],
+    "places": ["jerusalem"]
+  },
+  "status": "draft"
+}

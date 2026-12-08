@@ -1,0 +1,39 @@
+{
+  "kind": "person",
+  "id": "zechariah-the-prophet",
+  "name": "Zechariah",
+  "say": {
+    "respell": "zek-uh-RY-uh"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "זְכַרְיָהוּ",
+    "translit": "Zekharyah"
+  },
+  "aliases": [],
+  "placeholder": "man",
+  "summary": "A prophet to the Jews who came home from Babylon. Alongside Haggai he urged them to finish rebuilding the temple, and his book is full of night visions.",
+  "claims": [
+    {
+      "text": "The word of the LORD came to Zechariah son of Berechiah, son of Iddo, in the second year of Darius.",
+      "certainty": "scripture",
+      "refs": ["Zech 1:1"]
+    },
+    {
+      "text": "Zechariah and Haggai prophesied to the Jews in Judah and Jerusalem.",
+      "certainty": "scripture",
+      "refs": ["Ezra 5:1"]
+    },
+    {
+      "text": "The elders finished the temple, prospering through the prophesying of Haggai and Zechariah.",
+      "certainty": "scripture",
+      "refs": ["Ezra 6:14"]
+    }
+  ],
+  "tags": {
+    "passages": ["Zech 1-14", "Ezra 5:1", "Ezra 6:14"],
+    "people": ["haggai", "zerubbabel", "joshua-the-high-priest"],
+    "places": ["jerusalem", "jerusalem-temple"]
+  },
+  "status": "draft"
+}

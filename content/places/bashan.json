@@ -1,0 +1,50 @@
+{
+  "kind": "place",
+  "id": "bashan",
+  "name": "Bashan",
+  "say": {
+    "respell": "BAY-shun"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "בָּשָׁן",
+    "translit": "Bashan"
+  },
+  "aliases": [],
+  "placeholder": "place-patriarchs",
+  "summary": "A fertile land east of the Jordan and the Sea of Galilee, famous for its cattle and oaks. Israel defeated its king Og on the way to Canaan.",
+  "claims": [
+    {
+      "text": "Og king of Bashan came out to fight Israel at Edrei and was defeated.",
+      "certainty": "scripture",
+      "refs": ["Num 21:33-35", "Deut 3:1"]
+    },
+    {
+      "text": "Og was the last of the Rephaim, and his iron bed was nine cubits long.",
+      "certainty": "scripture",
+      "refs": ["Deut 3:11"]
+    },
+    {
+      "text": "Psalm 22 speaks of strong bulls of Bashan, and Amos calls the rich women of Samaria cows of Bashan.",
+      "certainty": "scripture",
+      "refs": ["Ps 22:12", "Amos 4:1"]
+    },
+    {
+      "text": "Bashan lay in what is now Jordan and Syria; its western part is the Golan Heights.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-bashan"]
+    }
+  ],
+  "tags": {
+    "passages": ["Num 21:33-35", "Deut 3:1-13", "Ps 22:12", "Amos 4:1"],
+    "people": ["moses"],
+    "places": ["jordan-river", "sea-of-galilee"]
+  },
+  "location": {
+    "lat": 32.781111,
+    "lon": 35.934722,
+    "confidence": "likely",
+    "sources": ["openbible-geocoding"]
+  },
+  "status": "draft"
+}

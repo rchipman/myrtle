@@ -1,0 +1,38 @@
+{
+  "kind": "person",
+  "id": "mephibosheth",
+  "name": "Mephibosheth",
+  "say": {
+    "respell": "meh-FIB-oh-sheth"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "מְפִיבֹשֶׁת",
+    "translit": "Mefiboshet"
+  },
+  "aliases": ["Merib-baal"],
+  "placeholder": "man",
+  "summary": "Jonathan's son, lame in both feet since a fall at age five. For Jonathan's sake David gave him Saul's land and a seat at the king's table.",
+  "claims": [
+    {
+      "text": "He became lame at five, when his nurse fled with him at news of Saul's and Jonathan's deaths.",
+      "certainty": "scripture",
+      "refs": ["2Sam 4:4"]
+    },
+    {
+      "text": "David restored Saul's land to him and said he would always eat at the king's table.",
+      "certainty": "scripture",
+      "refs": ["2Sam 9:6-7", "2Sam 9:13"]
+    },
+    {
+      "text": "When David returned after Absalom's revolt, Mephibosheth said his servant Ziba had deceived and slandered him.",
+      "certainty": "scripture",
+      "refs": ["2Sam 19:24-30"]
+    }
+  ],
+  "tags": {
+    "passages": ["2Sam 4:4", "2Sam 9", "2Sam 16:1-4", "2Sam 19:24-30"],
+    "people": ["jonathan", "saul", "david"]
+  },
+  "status": "draft"
+}

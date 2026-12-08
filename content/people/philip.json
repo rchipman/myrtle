@@ -1,0 +1,43 @@
+{
+  "kind": "person",
+  "id": "philip",
+  "name": "Philip",
+  "say": {
+    "respell": "FIL-ip"
+  },
+  "original": {
+    "lang": "greek",
+    "text": "Φίλιππος",
+    "translit": "Philippos"
+  },
+  "aliases": ["Philip the apostle"],
+  "placeholder": "man-first-century",
+  "summary": "One of the Twelve, from Bethsaida in Galilee. He brought Nathanael to Jesus with the words \"Come and see.\"",
+  "claims": [
+    {
+      "text": "Jesus found Philip and said, \"Follow Me.\" Philip was from Bethsaida, the town of Andrew and Peter.",
+      "certainty": "scripture",
+      "refs": ["John 1:43-44"]
+    },
+    {
+      "text": "Philip told Nathanael they had found the one Moses wrote about, and said, \"Come and see.\"",
+      "certainty": "scripture",
+      "refs": ["John 1:45-46"]
+    },
+    {
+      "text": "Jesus tested Philip by asking where they could buy bread for the crowd.",
+      "certainty": "scripture",
+      "refs": ["John 6:5-7"]
+    },
+    {
+      "text": "Philip asked Jesus to show them the Father.",
+      "certainty": "scripture",
+      "refs": ["John 14:8-9"]
+    }
+  ],
+  "tags": {
+    "passages": ["John 1:43-51", "John 6:5-7", "John 12:20-22", "John 14:8-11"],
+    "people": ["jesus", "nathanael", "andrew"]
+  },
+  "status": "draft"
+}

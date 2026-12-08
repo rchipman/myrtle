@@ -1,0 +1,44 @@
+{
+  "kind": "person",
+  "id": "abednego",
+  "name": "Abednego",
+  "say": {
+    "respell": "uh-BED-nee-goh"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "עֲזַרְיָה",
+    "translit": "ʿAzaryah"
+  },
+  "aliases": ["Azariah"],
+  "placeholder": "man",
+  "summary": "The Babylonian name of Azariah, one of Daniel's three friends from Judah. He refused to bow to the king's golden statue and walked unharmed in the furnace.",
+  "claims": [
+    {
+      "text": "Azariah was one of the young men of Judah taken to Babylon, and the chief official named him Abednego.",
+      "certainty": "scripture",
+      "refs": ["Dan 1:6-7"]
+    },
+    {
+      "text": "At Daniel's request, the king put Shadrach, Meshach and Abednego in charge of the province of Babylon.",
+      "certainty": "scripture",
+      "refs": ["Dan 2:49"]
+    },
+    {
+      "text": "The three told the king their God was able to deliver them, but even if he did not, they would not worship the statue.",
+      "certainty": "scripture",
+      "refs": ["Dan 3:16-18"]
+    },
+    {
+      "text": "Thrown into the blazing furnace, they came out unharmed, and the king saw a fourth figure walking with them.",
+      "certainty": "scripture",
+      "refs": ["Dan 3:25-26"]
+    }
+  ],
+  "tags": {
+    "passages": ["Dan 1", "Dan 3"],
+    "people": ["daniel", "nebuchadnezzar", "shadrach", "meshach"],
+    "places": ["babylon"]
+  },
+  "status": "draft"
+}

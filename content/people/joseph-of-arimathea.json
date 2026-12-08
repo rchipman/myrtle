@@ -1,0 +1,44 @@
+{
+  "kind": "person",
+  "id": "joseph-of-arimathea",
+  "name": "Joseph of Arimathea",
+  "say": {
+    "respell": "JOH-sef of air-uh-muh-THEE-uh"
+  },
+  "original": {
+    "lang": "greek",
+    "text": "Ἰωσήφ",
+    "translit": "Iōsēph"
+  },
+  "aliases": [],
+  "placeholder": "man-first-century",
+  "summary": "A rich council member and secret disciple of Jesus. He asked Pilate for Jesus' body and laid it in his own new tomb.",
+  "claims": [
+    {
+      "text": "Joseph of Arimathea, a prominent council member waiting for the kingdom of God, boldly asked Pilate for the body of Jesus.",
+      "certainty": "scripture",
+      "refs": ["Mark 15:43"]
+    },
+    {
+      "text": "John says he was a disciple, but secretly, for fear of the Jewish leaders.",
+      "certainty": "scripture",
+      "refs": ["John 19:38"]
+    },
+    {
+      "text": "Matthew says he was rich and laid Jesus in his own new tomb cut in the rock.",
+      "certainty": "scripture",
+      "refs": ["Matt 27:57-60"]
+    }
+  ],
+  "tags": {
+    "passages": [
+      "Matt 27:57-60",
+      "Mark 15:42-46",
+      "Luke 23:50-53",
+      "John 19:38-42"
+    ],
+    "people": ["jesus", "pontius-pilate", "nicodemus"],
+    "places": ["jerusalem", "golgotha"]
+  },
+  "status": "draft"
+}

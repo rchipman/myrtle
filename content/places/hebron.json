@@ -1,0 +1,49 @@
+{
+  "kind": "place",
+  "id": "hebron",
+  "name": "Hebron",
+  "say": {
+    "respell": "HEE-brun"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "חֶבְרוֹן",
+    "translit": "Ḥevron"
+  },
+  "aliases": ["Kiriath-arba"],
+  "placeholder": "place-israel",
+  "summary": "A town in the hills of Judah where Abraham buried Sarah. David was first anointed king there and ruled from it for seven and a half years.",
+  "claims": [
+    {
+      "text": "Abraham buried Sarah in the cave at Machpelah near Mamre, that is, Hebron.",
+      "certainty": "scripture",
+      "refs": ["Gen 23:2", "Gen 23:19"]
+    },
+    {
+      "text": "The men of Judah anointed David king at Hebron.",
+      "certainty": "scripture",
+      "refs": ["2Sam 2:1-4"]
+    },
+    {
+      "text": "All Israel's elders anointed David king at Hebron, where he reigned over Judah seven years and six months.",
+      "certainty": "scripture",
+      "refs": ["2Sam 5:3-5"]
+    },
+    {
+      "text": "Absalom launched his revolt from Hebron.",
+      "certainty": "scripture",
+      "refs": ["2Sam 15:10"]
+    }
+  ],
+  "tags": {
+    "passages": ["Gen 23", "2Sam 2:1-4", "2Sam 5:1-5", "2Sam 15:7-10"],
+    "people": ["abraham", "sarah", "david", "absalom", "abner"]
+  },
+  "location": {
+    "lat": 31.525087,
+    "lon": 35.10222,
+    "confidence": "certain",
+    "sources": ["openbible-geocoding"]
+  },
+  "status": "draft"
+}

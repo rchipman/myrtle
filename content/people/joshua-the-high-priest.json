@@ -1,0 +1,44 @@
+{
+  "kind": "person",
+  "id": "joshua-the-high-priest",
+  "name": "Joshua the high priest",
+  "say": {
+    "respell": "JOSH-oo-uh"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "יְהוֹשׁוּעַ",
+    "translit": "Yehoshuaʿ"
+  },
+  "aliases": ["Jeshua"],
+  "placeholder": "man",
+  "summary": "The high priest when the exiles came home, called Jeshua in Ezra. In Zechariah's vision his filthy clothes are replaced with clean robes.",
+  "claims": [
+    {
+      "text": "Joshua son of Jehozadak was high priest in the second year of Darius.",
+      "certainty": "scripture",
+      "refs": ["Hag 1:1"]
+    },
+    {
+      "text": "Jeshua son of Jozadak and Zerubbabel began building the altar of the God of Israel.",
+      "certainty": "scripture",
+      "refs": ["Ezra 3:2"]
+    },
+    {
+      "text": "In a vision Joshua stood before the angel of the LORD with Satan accusing him; his filthy garments were removed and a clean turban put on his head.",
+      "certainty": "scripture",
+      "refs": ["Zech 3:1-5"]
+    },
+    {
+      "text": "Zechariah was told to set a crown on Joshua's head.",
+      "certainty": "scripture",
+      "refs": ["Zech 6:11"]
+    }
+  ],
+  "tags": {
+    "passages": ["Ezra 3", "Hag 1-2", "Zech 3", "Zech 6:9-15"],
+    "people": ["zerubbabel", "zechariah-the-prophet", "haggai"],
+    "places": ["jerusalem", "jerusalem-temple"]
+  },
+  "status": "draft"
+}

@@ -1,0 +1,45 @@
+{
+  "kind": "place",
+  "id": "pool-of-bethesda",
+  "name": "Pool of Bethesda",
+  "say": {
+    "respell": "POOL of beh-THEZ-duh"
+  },
+  "original": {
+    "lang": "greek",
+    "text": "Βηθεσδά",
+    "translit": "Bēthesda"
+  },
+  "aliases": ["Bethesda", "Bethzatha"],
+  "placeholder": "place-roman",
+  "summary": "A pool near the Sheep Gate in Jerusalem, with five covered walkways. There Jesus healed a man who had been ill for thirty-eight years.",
+  "claims": [
+    {
+      "text": "Near the Sheep Gate was a pool called Bethesda, with five covered colonnades where many sick people lay.",
+      "certainty": "scripture",
+      "refs": ["John 5:2-3"]
+    },
+    {
+      "text": "Jesus told a man there to pick up his mat and walk, and he was made well on the Sabbath.",
+      "certainty": "scripture",
+      "refs": ["John 5:8-9"]
+    },
+    {
+      "text": "Its remains are in the Muslim Quarter of Jerusalem's Old City, near the Church of St. Anne. Digs in the 19th century found the site, which had two large pools.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-pool-of-bethesda"]
+    }
+  ],
+  "tags": {
+    "passages": ["John 5:1-15"],
+    "people": ["jesus"],
+    "places": ["jerusalem"]
+  },
+  "location": {
+    "lat": 31.781389,
+    "lon": 35.235833,
+    "confidence": "certain",
+    "sources": ["openbible-geocoding"]
+  },
+  "status": "draft"
+}

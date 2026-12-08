@@ -1,0 +1,51 @@
+{
+  "kind": "person",
+  "id": "absalom",
+  "name": "Absalom",
+  "say": {
+    "respell": "AB-suh-lum"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "אַבְשָׁלוֹם",
+    "translit": "ʾAvshalom"
+  },
+  "aliases": ["Abishalom"],
+  "placeholder": "man",
+  "summary": "David's handsome third son, who killed his brother Amnon and later led a revolt against his father. He died caught in an oak tree.",
+  "claims": [
+    {
+      "text": "Absalom was David's third son, born to Maacah daughter of King Talmai of Geshur.",
+      "certainty": "scripture",
+      "refs": ["2Sam 3:3"]
+    },
+    {
+      "text": "Absalom had his men kill Amnon, who had raped his sister Tamar.",
+      "certainty": "scripture",
+      "refs": ["2Sam 13:28-29"]
+    },
+    {
+      "text": "Absalom won the hearts of the people of Israel and had himself declared king in Hebron.",
+      "certainty": "scripture",
+      "refs": ["2Sam 15:6", "2Sam 15:10"]
+    },
+    {
+      "text": "His head caught in an oak, and Joab killed him there against David's orders. David wept for him.",
+      "certainty": "scripture",
+      "refs": ["2Sam 18:5", "2Sam 18:9", "2Sam 18:14", "2Sam 18:33"]
+    }
+  ],
+  "tags": {
+    "passages": ["2Sam 13-19"],
+    "people": [
+      "david",
+      "amnon",
+      "tamar-daughter-of-david",
+      "joab",
+      "ahithophel",
+      "hushai"
+    ],
+    "places": ["hebron", "jerusalem", "mahanaim"]
+  },
+  "status": "draft"
+}

@@ -1,0 +1,44 @@
+{
+  "kind": "person",
+  "id": "caiaphas",
+  "name": "Caiaphas",
+  "say": {
+    "respell": "KY-uh-fus"
+  },
+  "original": {
+    "lang": "greek",
+    "text": "Καϊάφας",
+    "translit": "Kaiaphas"
+  },
+  "aliases": [],
+  "placeholder": "man-first-century",
+  "summary": "The high priest in the year Jesus died, son-in-law of Annas. He advised that it was better for one man to die for the people.",
+  "claims": [
+    {
+      "text": "Caiaphas told the council it was better that one man die for the people than that the whole nation perish.",
+      "certainty": "scripture",
+      "refs": ["John 11:49-50"]
+    },
+    {
+      "text": "Jesus was taken first to Annas, the father-in-law of Caiaphas, and then to Caiaphas.",
+      "certainty": "scripture",
+      "refs": ["John 18:13-14", "John 18:24"]
+    },
+    {
+      "text": "Jesus was led to the house of Caiaphas, where the scribes and elders had gathered.",
+      "certainty": "scripture",
+      "refs": ["Matt 26:57"]
+    },
+    {
+      "text": "Caiaphas was high priest from about AD 18 to 36, appointed by the Roman prefect Valerius Gratus.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-caiaphas"]
+    }
+  ],
+  "tags": {
+    "passages": ["John 11:47-53", "John 18:13-28", "Matt 26:57-68"],
+    "people": ["jesus", "pontius-pilate"],
+    "places": ["jerusalem"]
+  },
+  "status": "draft"
+}

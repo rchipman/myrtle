@@ -1,0 +1,51 @@
+{
+  "kind": "place",
+  "id": "pool-of-siloam",
+  "name": "Pool of Siloam",
+  "say": {
+    "respell": "POOL of sy-LOH-um"
+  },
+  "original": {
+    "lang": "greek",
+    "text": "κολυμβήθρα τοῦ Σιλωάμ",
+    "translit": "kolymbēthra tou Silōam",
+    "meaning": "Sent (John 9:7)"
+  },
+  "aliases": ["Siloam", "Shiloah"],
+  "placeholder": "place-roman",
+  "summary": "A pool at the south end of ancient Jerusalem, fed by a tunnel from the Gihon spring. Jesus sent a man born blind to wash in it, and he came back seeing.",
+  "claims": [
+    {
+      "text": "Jesus told the man born blind to wash in the Pool of Siloam, and he came back seeing.",
+      "certainty": "scripture",
+      "refs": ["John 9:7"]
+    },
+    {
+      "text": "Isaiah speaks of the gently flowing waters of Shiloah.",
+      "certainty": "scripture",
+      "refs": ["Isa 8:6"]
+    },
+    {
+      "text": "Jesus spoke of eighteen people killed when the tower in Siloam fell.",
+      "certainty": "scripture",
+      "refs": ["Luke 13:4"]
+    },
+    {
+      "text": "The pool of Jesus' day was found during sewer work in 2004. The Siloam tunnel carried water to it from the Gihon spring.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-pool-of-siloam"]
+    }
+  ],
+  "tags": {
+    "passages": ["John 9:1-11", "Isa 8:6", "Neh 3:15", "Luke 13:4"],
+    "people": ["jesus"],
+    "places": ["jerusalem"]
+  },
+  "location": {
+    "lat": 31.77056,
+    "lon": 35.235,
+    "confidence": "certain",
+    "sources": ["wikipedia-pool-of-siloam"]
+  },
+  "status": "draft"
+}

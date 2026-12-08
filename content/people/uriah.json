@@ -1,0 +1,43 @@
+{
+  "kind": "person",
+  "id": "uriah",
+  "name": "Uriah",
+  "say": {
+    "respell": "yoo-RY-uh"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "אוּרִיָּה",
+    "translit": "ʾUriyyah"
+  },
+  "aliases": ["Uriah the Hittite"],
+  "placeholder": "man",
+  "summary": "Uriah the Hittite, one of David's mighty warriors and Bathsheba's husband. David had him killed in battle to hide his own sin.",
+  "claims": [
+    {
+      "text": "Uriah the Hittite was Bathsheba's husband.",
+      "certainty": "scripture",
+      "refs": ["2Sam 11:3"]
+    },
+    {
+      "text": "He refused to go home to his wife while the ark and the army were in tents.",
+      "certainty": "scripture",
+      "refs": ["2Sam 11:11"]
+    },
+    {
+      "text": "David sent a letter by Uriah's own hand telling Joab to put him where he would be killed.",
+      "certainty": "scripture",
+      "refs": ["2Sam 11:14-17"]
+    },
+    {
+      "text": "Uriah the Hittite is listed among David's mighty men.",
+      "certainty": "scripture",
+      "refs": ["2Sam 23:39"]
+    }
+  ],
+  "tags": {
+    "passages": ["2Sam 11", "2Sam 12:9"],
+    "people": ["bathsheba", "david", "joab"]
+  },
+  "status": "draft"
+}

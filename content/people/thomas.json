@@ -1,0 +1,43 @@
+{
+  "kind": "person",
+  "id": "thomas",
+  "name": "Thomas",
+  "say": {
+    "respell": "TOM-us"
+  },
+  "original": {
+    "lang": "greek",
+    "text": "Θωμᾶς",
+    "translit": "Thōmas"
+  },
+  "aliases": ["Didymus"],
+  "placeholder": "man-first-century",
+  "summary": "One of the Twelve, also called Didymus, the Twin. He would not believe Jesus had risen until he saw him, then said, \"My Lord and my God!\"",
+  "claims": [
+    {
+      "text": "When Jesus set out for Bethany, Thomas said, \"Let us also go, so that we may die with Him.\"",
+      "certainty": "scripture",
+      "refs": ["John 11:16"]
+    },
+    {
+      "text": "Thomas told Jesus the disciples did not know the way.",
+      "certainty": "scripture",
+      "refs": ["John 14:5"]
+    },
+    {
+      "text": "Thomas said he would not believe unless he saw the nail marks; eight days later he saw Jesus and said, \"My Lord and my God!\"",
+      "certainty": "scripture",
+      "refs": ["John 20:24-28"]
+    },
+    {
+      "text": "Tradition holds that Thomas preached in southern India, and the Saint Thomas Christians of Kerala trace their church to him. Historians still debate the visit.",
+      "certainty": "tradition",
+      "sources": ["wikipedia-thomas-the-apostle"]
+    }
+  ],
+  "tags": {
+    "passages": ["John 11:16", "John 14:5", "John 20:24-29", "John 21:2"],
+    "people": ["jesus"]
+  },
+  "status": "draft"
+}

@@ -1,0 +1,44 @@
+{
+  "kind": "person",
+  "id": "andrew",
+  "name": "Andrew",
+  "say": {
+    "respell": "AN-droo"
+  },
+  "original": {
+    "lang": "greek",
+    "text": "Ἀνδρέας",
+    "translit": "Andreas"
+  },
+  "aliases": [],
+  "placeholder": "man-first-century",
+  "summary": "A fisherman from Bethsaida, brother of Simon Peter and one of the Twelve. In John he is the first to bring someone to Jesus: his brother.",
+  "claims": [
+    {
+      "text": "Andrew and his brother Simon were fishermen casting nets in the Sea of Galilee when Jesus saw them.",
+      "certainty": "scripture",
+      "refs": ["Mark 1:16"]
+    },
+    {
+      "text": "Andrew followed Jesus after hearing John's testimony, then found his brother Simon and brought him to Jesus.",
+      "certainty": "scripture",
+      "refs": ["John 1:40-42"]
+    },
+    {
+      "text": "Andrew pointed out the boy with five barley loaves and two fish.",
+      "certainty": "scripture",
+      "refs": ["John 6:8-9"]
+    },
+    {
+      "text": "Tradition holds that Andrew was crucified at Patras in Greece, later said to be on an X-shaped cross. He is the patron saint of Scotland.",
+      "certainty": "tradition",
+      "sources": ["wikipedia-andrew-the-apostle"]
+    }
+  ],
+  "tags": {
+    "passages": ["John 1:35-42", "John 6:8-9", "John 12:20-22", "Mark 1:16-18"],
+    "people": ["peter", "jesus", "philip"],
+    "places": ["sea-of-galilee"]
+  },
+  "status": "draft"
+}

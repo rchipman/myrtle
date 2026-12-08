@@ -1,0 +1,39 @@
+{
+  "kind": "person",
+  "id": "nathanael",
+  "name": "Nathanael",
+  "say": {
+    "respell": "nuh-THAN-yul"
+  },
+  "original": {
+    "lang": "greek",
+    "text": "Ναθαναήλ",
+    "translit": "Nathanaēl"
+  },
+  "aliases": [],
+  "placeholder": "man-first-century",
+  "summary": "A disciple from Cana in Galilee. He doubted anything good could come from Nazareth, then called Jesus the Son of God.",
+  "claims": [
+    {
+      "text": "When Philip told him about Jesus of Nazareth, Nathanael asked, \"Can anything good come from Nazareth?\"",
+      "certainty": "scripture",
+      "refs": ["John 1:45-46"]
+    },
+    {
+      "text": "Jesus called him a true Israelite in whom there is no deceit, and Nathanael answered, \"You are the Son of God!\"",
+      "certainty": "scripture",
+      "refs": ["John 1:47-49"]
+    },
+    {
+      "text": "Nathanael was from Cana in Galilee.",
+      "certainty": "scripture",
+      "refs": ["John 21:2"]
+    }
+  ],
+  "tags": {
+    "passages": ["John 1:45-51", "John 21:2"],
+    "people": ["jesus", "philip"],
+    "places": ["cana", "nazareth"]
+  },
+  "status": "draft"
+}

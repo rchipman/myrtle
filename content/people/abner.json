@@ -1,0 +1,39 @@
+{
+  "kind": "person",
+  "id": "abner",
+  "name": "Abner",
+  "say": {
+    "respell": "AB-ner"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "אֲבִינֵר",
+    "translit": "ʾAvner"
+  },
+  "aliases": [],
+  "placeholder": "man",
+  "summary": "Saul's cousin and the commander of his army. He made Saul's son Ish-bosheth king, then went over to David and was killed by Joab.",
+  "claims": [
+    {
+      "text": "Abner son of Ner, the son of Saul's uncle, commanded Saul's army.",
+      "certainty": "scripture",
+      "refs": ["1Sam 14:50"]
+    },
+    {
+      "text": "After Saul died, Abner made Saul's son Ish-bosheth king at Mahanaim.",
+      "certainty": "scripture",
+      "refs": ["2Sam 2:8-9"]
+    },
+    {
+      "text": "Joab killed Abner at Hebron, and David wept aloud at his tomb.",
+      "certainty": "scripture",
+      "refs": ["2Sam 3:27", "2Sam 3:32"]
+    }
+  ],
+  "tags": {
+    "passages": ["2Sam 2-3"],
+    "people": ["saul", "joab", "david"],
+    "places": ["mahanaim", "hebron", "gibeon"]
+  },
+  "status": "draft"
+}

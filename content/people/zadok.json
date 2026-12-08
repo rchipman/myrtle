@@ -1,0 +1,38 @@
+{
+  "kind": "person",
+  "id": "zadok",
+  "name": "Zadok",
+  "say": {
+    "respell": "ZAY-dok"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "צָדוֹק",
+    "translit": "Tsadoq"
+  },
+  "aliases": [],
+  "placeholder": "man",
+  "summary": "A priest under King David. He carried the ark out with David when Absalom rebelled, then sent it back, and later anointed Solomon king.",
+  "claims": [
+    {
+      "text": "Zadok son of Ahitub was one of David's priests.",
+      "certainty": "scripture",
+      "refs": ["2Sam 8:17"]
+    },
+    {
+      "text": "When David fled from Absalom, Zadok and the Levites carried the ark, and David sent it back to the city with him.",
+      "certainty": "scripture",
+      "refs": ["2Sam 15:24-29"]
+    },
+    {
+      "text": "Zadok the priest anointed Solomon king.",
+      "certainty": "scripture",
+      "refs": ["1Kgs 1:39"]
+    }
+  ],
+  "tags": {
+    "passages": ["2Sam 15:24-29", "1Kgs 1:32-40"],
+    "people": ["david", "solomon", "nathan"]
+  },
+  "status": "draft"
+}

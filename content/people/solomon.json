@@ -1,0 +1,49 @@
+{
+  "kind": "person",
+  "id": "solomon",
+  "name": "Solomon",
+  "say": {
+    "respell": "SOL-uh-mun"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "שְׁלֹמֹה",
+    "translit": "Shelomoh"
+  },
+  "aliases": ["Jedidiah"],
+  "placeholder": "man",
+  "summary": "Son of David and Bathsheba and the third king of Israel. He asked God for wisdom and built the temple in Jerusalem.",
+  "claims": [
+    {
+      "text": "Solomon was born to David and Bathsheba, and the LORD sent word through Nathan to name him Jedidiah, because the LORD loved him.",
+      "certainty": "scripture",
+      "refs": ["2Sam 12:24-25"]
+    },
+    {
+      "text": "Zadok the priest anointed Solomon king.",
+      "certainty": "scripture",
+      "refs": ["1Kgs 1:39"]
+    },
+    {
+      "text": "Solomon asked God for an understanding heart to judge the people, and God gave him a wise and discerning heart.",
+      "certainty": "scripture",
+      "refs": ["1Kgs 3:9-12"]
+    },
+    {
+      "text": "Solomon built the temple.",
+      "certainty": "scripture",
+      "refs": ["1Kgs 6:14"]
+    },
+    {
+      "text": "Jesus said that one greater than Solomon was here.",
+      "certainty": "scripture",
+      "refs": ["Matt 12:42"]
+    }
+  ],
+  "tags": {
+    "passages": ["2Sam 12:24-25", "1Kgs 1-11"],
+    "people": ["david", "bathsheba", "nathan", "zadok"],
+    "places": ["jerusalem", "gibeon"]
+  },
+  "status": "draft"
+}

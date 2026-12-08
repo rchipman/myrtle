@@ -1,0 +1,59 @@
+{
+  "kind": "place",
+  "id": "mount-of-olives",
+  "name": "Mount of Olives",
+  "say": {
+    "respell": "MOUNT of OL-ivz"
+  },
+  "original": {
+    "lang": "greek",
+    "text": "Ὄρος τῶν Ἐλαιῶν",
+    "translit": "Oros tōn Elaiōn"
+  },
+  "aliases": ["Olivet"],
+  "placeholder": "place-roman",
+  "summary": "The ridge just east of Jerusalem, across the Kidron Valley. David climbed it weeping, and Jesus often went there in his last days.",
+  "claims": [
+    {
+      "text": "David went up the Mount of Olives weeping as he fled from Absalom.",
+      "certainty": "scripture",
+      "refs": ["2Sam 15:30"]
+    },
+    {
+      "text": "Zechariah says that on the day of the LORD the Mount of Olives will split in two.",
+      "certainty": "scripture",
+      "refs": ["Zech 14:4"]
+    },
+    {
+      "text": "Jesus sat on the Mount of Olives opposite the temple and spoke about what was to come.",
+      "certainty": "scripture",
+      "refs": ["Mark 13:3"]
+    },
+    {
+      "text": "After the Last Supper, Jesus and his disciples sang a hymn and went out to the Mount of Olives.",
+      "certainty": "scripture",
+      "refs": ["Matt 26:30"]
+    }
+  ],
+  "tags": {
+    "passages": [
+      "2Sam 15:30",
+      "Zech 14:4",
+      "Matt 24:3",
+      "Mark 11:1",
+      "Mark 13:3",
+      "Matt 26:30",
+      "Luke 22:39",
+      "John 8:1"
+    ],
+    "people": ["david", "jesus"],
+    "places": ["jerusalem", "kidron-valley", "bethany", "gethsemane"]
+  },
+  "location": {
+    "lat": 31.777946,
+    "lon": 35.245686,
+    "confidence": "certain",
+    "sources": ["openbible-geocoding"]
+  },
+  "status": "draft"
+}

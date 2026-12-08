@@ -1,0 +1,39 @@
+{
+  "kind": "person",
+  "id": "hilkiah",
+  "name": "Hilkiah",
+  "say": {
+    "respell": "hil-KY-uh"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "חִלְקִיָּהוּ",
+    "translit": "Ḥilqiyyahu"
+  },
+  "aliases": [],
+  "placeholder": "man",
+  "summary": "The high priest under King Josiah who found the Book of the Law in the temple during repairs, which set off Josiah's reform.",
+  "claims": [
+    {
+      "text": "Hilkiah the high priest found the Book of the Law in the house of the LORD and gave it to Shaphan the scribe.",
+      "certainty": "scripture",
+      "refs": ["2Kgs 22:8"]
+    },
+    {
+      "text": "Hilkiah was among those sent to ask the prophetess Huldah about the book.",
+      "certainty": "scripture",
+      "refs": ["2Kgs 22:14"]
+    },
+    {
+      "text": "Josiah ordered Hilkiah to remove from the temple everything made for Baal and Asherah.",
+      "certainty": "scripture",
+      "refs": ["2Kgs 23:4"]
+    }
+  ],
+  "tags": {
+    "passages": ["2Kgs 22-23", "2Chr 34"],
+    "people": ["josiah"],
+    "places": ["jerusalem-temple"]
+  },
+  "status": "draft"
+}
