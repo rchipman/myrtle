@@ -3,6 +3,7 @@ import { ArrowRight, ArrowUpRight, MapPin } from "lucide-react";
 import { MapLink } from "@/components/bible/map-link";
 import { KIND_LABEL } from "@/lib/entity-kind";
 import type { MentionView } from "./mention-chip";
+import { HoverFacts } from "./hover-facts";
 import { PlaceMap } from "./place-map";
 import { Portrait } from "./portrait";
 import { OriginalName, SayName } from "./say-name";
@@ -21,7 +22,7 @@ const link =
  * with Google's public URL scheme, no key and nothing sent until the reader
  * clicks; only where the spot is certain or likely, never for a guess.
  */
-const todayLinks = (lat: number, lon: number) => {
+export const todayLinks = (lat: number, lon: number) => {
   const at = `${lat.toFixed(5)},${lon.toFixed(5)}`;
   return [
     {
@@ -87,6 +88,7 @@ export function MentionEntry({ view }: { view: MentionView }) {
       {view.original && (
         <OriginalName original={view.original} className="mt-2" />
       )}
+      <HoverFacts facts={view.facts} className="mt-3" />
       {view.map?.spot && (
         <PlaceMap
           id={`entry-${view.key}`}
@@ -99,10 +101,10 @@ export function MentionEntry({ view }: { view: MentionView }) {
         <p className="mt-3 flex flex-wrap gap-x-4 gap-y-1.5">
           {view.glossary !== false && (
             <Link
-              href={`/glossary#${view.key}`}
+              href={`/glossary/${view.key}`}
               className={`${link} inline-flex items-center gap-1`}
             >
-              In the glossary
+              Read the full sheet
               <ArrowRight aria-hidden className="size-3.5" />
             </Link>
           )}

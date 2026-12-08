@@ -3,6 +3,7 @@
  * per request (React `cache`), and applies the draft rule (`isVisible`: drafts show while
  * SHOW_DRAFTS is on).
  */
+import { hoverFacts } from "./one-sheet-view";
 import "server-only";
 import { swapPart } from "@/components/myrtle/art-swap";
 import { cache } from "react";
@@ -85,6 +86,7 @@ export function sourcesById(ids: string[]): Source[] {
 }
 
 export function toEntityView(e: Entity): EntityView {
+  const facts = hoverFacts(e);
   return {
     id: e.id,
     kind: e.kind,
@@ -95,6 +97,7 @@ export function toEntityView(e: Entity): EntityView {
     // only pass a portrait id that exists in the art manifest
     portrait: getPortrait(e.portrait) ? e.portrait : undefined,
     dive: diveFor(e.kind, e.id)?.id,
+    ...(facts.length > 0 && { facts }),
   };
 }
 

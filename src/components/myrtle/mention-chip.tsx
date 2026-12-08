@@ -9,6 +9,7 @@ import { KIND_LABEL } from "@/lib/entity-kind";
 import { ChipHoverCard } from "./chip-hover-card";
 import { MentionButton } from "./mention-button";
 import { MentionEntry } from "./mention-entry";
+import { HoverFacts } from "./hover-facts";
 import { PlaceMap, type PlaceMapSpot } from "./place-map";
 import type { FeatureLink, NameWhere } from "@/lib/content/name-reach";
 
@@ -106,6 +107,7 @@ export function MentionCards({
       <span className="mt-2 block leading-snug text-ink-muted">
         {view.summary}
       </span>
+      <HoverFacts facts={view.facts} className="mt-2.5" />
       {view.original && (
         <OriginalName original={view.original} className="mt-2" />
       )}
@@ -119,10 +121,10 @@ export function MentionCards({
       )}
       {view.glossary !== false && (
         <Link
-          href={`/glossary#${view.key}`}
+          href={`/glossary/${view.key}`}
           className="mt-3 inline-flex items-center gap-1 font-medium underline decoration-rule-strong underline-offset-2 hover:decoration-ink"
         >
-          In the glossary
+          Read the full sheet
           <ArrowRight aria-hidden className="size-3.5" />
         </Link>
       )}

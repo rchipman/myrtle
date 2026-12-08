@@ -5,6 +5,7 @@
  * Evidence rules are enforced here (structural) and in scripts/validate (cross-file:
  * quotes match the Bible text, references exist, tags and source ids resolve).
  */
+import { SHEET_TYPES } from "../one-sheet";
 import { z } from "zod";
 import { SPEAKERS } from "../speech";
 
@@ -70,6 +71,8 @@ export const Claim = z
     refs: z.array(Ref).default([]),
     sources: z.array(Id).default([]),
     positions: z.array(Position).default([]),
+    /** The one-sheet section this fact belongs to (src/lib/one-sheet.ts). */
+    section: z.string().optional(),
   })
   .superRefine((c, ctx) => {
     if (c.certainty === "scripture" && c.refs.length === 0)
@@ -240,6 +243,17 @@ const entityBase = {
   claims: z.array(Claim).default([]),
   tags: Tags.default(Tags.parse({})),
   status: Status,
+  /**
+   * Its one sheet (docs/plans/one-sheets.md): which outline it is written to,
+   * when not its kind's own, and the prose for each section, a paragraph per
+   * string. Sourced facts join a section by their claim's `section`.
+   */
+  sheet: z
+    .object({
+      type: z.enum(SHEET_TYPES).optional(),
+      sections: z.record(z.string(), z.array(z.string().min(1))).default({}),
+    })
+    .optional(),
 };
 
 export const Person = z.object({ ...entityBase, kind: z.literal("person") });

@@ -28,6 +28,8 @@ export type EntityView = {
   original?: Original;
   /** Its deep dive's id, if it has one. */
   dive?: string;
+  /** Two or three facts from its one sheet, for the hover card. */
+  facts?: { label: string; text: string }[];
 };
 
 const KIND_ICON = {

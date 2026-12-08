@@ -36,6 +36,7 @@ import {
   type Tags,
 } from "../../src/lib/content/schema";
 import { lintProse } from "../../src/lib/content/style";
+import { sectionKeys, sheetTypeOf } from "../../src/lib/one-sheet";
 import { siteTarget } from "../../src/lib/content/targets";
 import { emphasisBalanced, emphasisPhrases } from "../../src/lib/emphasis";
 import { sessionStatus } from "../../src/lib/progress/path";
@@ -395,6 +396,28 @@ export function validate(
       err(e.file, "portrait", `unknown portrait "${e.portrait}"`);
     e.claims.forEach((c, i) => claim(e.file, `claims.${i}`, c));
     tags(e.file, e.tags);
+    // its one sheet: sections and claims name sections of its outline
+    {
+      const type = sheetTypeOf(e);
+      const keys = sectionKeys(type);
+      for (const [key, paras] of Object.entries(e.sheet?.sections ?? {})) {
+        if (!keys.has(key))
+          err(
+            e.file,
+            `sheet.sections.${key}`,
+            `"${key}" is not a section of the ${type} sheet`,
+          );
+        prose(e.file, `sheet.sections.${key}`, paras);
+      }
+      e.claims.forEach((c, i) => {
+        if (c.section && !keys.has(c.section))
+          err(
+            e.file,
+            `claims.${i}.section`,
+            `"${c.section}" is not a section of the ${type} sheet`,
+          );
+      });
+    }
     if (e.kind === "place")
       e.location?.sources.forEach((s, i) =>
         source(e.file, `location.sources.${i}`, s),

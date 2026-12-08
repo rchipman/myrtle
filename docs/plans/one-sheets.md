@@ -248,3 +248,42 @@ remembers;** **How it was kept then** and **how it is kept today;** and
 7. **Common mix-ups**
 8. **To think about:** two or three questions
 9. **Related themes**
+
+## Hover cards
+
+Rob, 2026-12-08: "what do you think is the most useful 2-3 pieces of
+information for each sheet we can pull into the hover card to entice the user
+to learn more".
+
+The card keeps its picture, type line and summary, then lifts **two or three
+sections from the sheet**, the first sentence of each, and ends with **Read the
+full sheet**. The picks follow one pattern: ground it (where or when), connect
+it to today, and give one hook that makes the reader want the rest. A section
+that is not filled is skipped, never padded; a card with nothing filled shows
+just its summary, as before.
+
+| Sheet | Hover facts, in order |
+| --- | --- |
+| Person | Role · When and where · Their story |
+| Power | Time period · Capital and great cities · Gifts to the world |
+| Land | Today · Landscape · What happened there |
+| Settlement | Today · Size · What happened here |
+| Landmark | Today · Facts · What it came to mean |
+| People group | Where and when · Way of life · What became of them |
+| God | Names of God · How God made himself known |
+| Spirit or angel | What it is · Its role · Appearances |
+| Other god | What it was god of · Who worshipped it · Clashes in the Bible |
+| Term | In today's terms · Why it matters here |
+| Theme | The words · Where it starts |
+
+## How it is built
+
+- The outlines and hover picks live in `src/lib/one-sheet.ts` (`SHEETS`).
+- An entry writes prose for a section in `sheet.sections.<key>` (a paragraph
+  per string) and places a sourced claim in a section with `section: <key>`.
+  Places that are powers, lands or landmarks set `sheet.type`.
+- `npm run validate` checks every section key against the entry's outline.
+- The page is `/glossary/<kind>-<id>`. The glossary list, the side panel and
+  the hover card all link to it. Facts not yet placed in a section show under
+  "More we know". Terms keep `/reference/<id>` for now.
+- Shechem is the first filled sheet (Today, Size, What happened here).

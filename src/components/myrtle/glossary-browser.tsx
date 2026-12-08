@@ -255,7 +255,9 @@ function Entry({ entry: e }: { entry: GlossaryEntry }) {
             href={e.more}
             className="mt-1.5 inline-flex items-center gap-1 type-ui-caption text-ink underline decoration-rule-strong underline-offset-4 hover:decoration-ink"
           >
-            Then and now
+            {e.more.startsWith("/reference/")
+              ? "Then and now"
+              : "Read the full sheet"}
             <ArrowRight aria-hidden className="size-3.5" />
           </Link>
         )}

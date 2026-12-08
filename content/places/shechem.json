@@ -17,22 +17,26 @@
     {
       "text": "The LORD appeared to Abraham at Shechem, and he built an altar.",
       "certainty": "scripture",
-      "refs": ["Gen 12:6-7"]
+      "refs": ["Gen 12:6-7"],
+      "section": "events"
     },
     {
       "text": "Joshua gathered the tribes at Shechem and made a covenant.",
       "certainty": "scripture",
-      "refs": ["Josh 24:1", "Josh 24:25"]
+      "refs": ["Josh 24:1", "Josh 24:25"],
+      "section": "events"
     },
     {
       "text": "Joseph's bones were buried at Shechem.",
       "certainty": "scripture",
-      "refs": ["Josh 24:32"]
+      "refs": ["Josh 24:32"],
+      "section": "events"
     },
     {
       "text": "Shechem is identified with Tell Balata, near Nablus.",
       "certainty": "consensus",
-      "sources": ["wikipedia-shechem", "wikipedia-tell-balata"]
+      "sources": ["wikipedia-shechem", "wikipedia-tell-balata"],
+      "section": "today"
     }
   ],
   "tags": {
@@ -45,5 +49,15 @@
     "confidence": "certain",
     "sources": ["openbible-geocoding"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "sections": {
+      "today": [
+        "Tell Balata, an excavated mound on the east edge of Nablus in the West Bank, about 49 km north of Jerusalem. The pass between Mount Ebal and Mount Gerizim runs right past it."
+      ],
+      "size": [
+        "A walled town of about 6 hectares, or 15 acres, at its height. It probably held somewhere between 600 and 1,500 people. That is an estimate from its size, not a count."
+      ]
+    }
+  }
 }

@@ -85,6 +85,7 @@ export function glossaryEntries(): GlossaryEntry[] {
       return {
         ...(dive ? { dive: `/deep-dives/${dive.id}` } : {}),
         key: glossaryKey(e.kind, e.id),
+        more: `/glossary/${glossaryKey(e.kind, e.id)}`,
         group: k.group,
         label: k.label,
         name: e.name,
