@@ -17,33 +17,201 @@
     {
       "text": "Joshua led Israel in battle against the Amalekites while Moses held up his hands.",
       "certainty": "scripture",
-      "refs": ["Exod 17:9-13"]
+      "refs": ["Exod 17:9-13"],
+      "section": "role"
     },
     {
       "text": "Moses gave Hoshea son of Nun the name Joshua.",
       "certainty": "scripture",
-      "refs": ["Num 13:16"]
+      "refs": ["Num 13:16"],
+      "section": "family"
     },
     {
       "text": "Joshua and Caleb were the only two of the adult generation allowed to enter the land.",
       "certainty": "scripture",
-      "refs": ["Num 14:30"]
+      "refs": ["Num 14:30"],
+      "section": "role"
     },
     {
       "text": "Moses laid his hands on Joshua before Eleazar and the people to commission him as leader.",
       "certainty": "scripture",
-      "refs": ["Num 27:18-23"]
+      "refs": ["Num 27:18-23"],
+      "section": "role"
     },
     {
       "text": "The name Yehoshua is usually read as the LORD is salvation. The names Joshua and Jesus come from the same Hebrew name.",
       "certainty": "consensus",
-      "sources": ["wikipedia-joshua"]
+      "sources": ["wikipedia-joshua"],
+      "section": "family"
     }
   ],
   "tags": {
-    "passages": ["Exod 17:8-16", "Num 13:1-14:38", "Num 27:12-23"],
-    "people": ["moses", "caleb"],
-    "places": ["jordan-river", "canaan"]
+    "passages": [
+      "Exod 17:8-16",
+      "Num 13:1-14:38",
+      "Num 27:12-23",
+      "Josh 1:1-9",
+      "Josh 24:1-31"
+    ],
+    "people": ["moses", "caleb", "rahab", "eleazar"],
+    "places": [
+      "jordan-river",
+      "canaan",
+      "jericho",
+      "ai",
+      "gibeon",
+      "hazor",
+      "shechem"
+    ]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "sections": {
+      "short": [
+        "Joshua was Moses' helper, and after Moses died he became Israel's leader. He was one of the twelve spies sent into Canaan, and one of only two who trusted that God would give Israel the land. He led the people across the Jordan River, and the Bible tells how the walls of Jericho fell. Later he divided the land among the tribes and urged the people to serve the LORD alone."
+      ],
+      "when-where": [
+        "Joshua son of Nun belongs to the tribe of Ephraim.[^wikipedia-joshua] He first appears as Moses' assistant in the books of Exodus and Numbers, during Israel's years in the wilderness after leaving Egypt.[^wikipedia-joshua] The book that bears his name then follows him from the plains east of the Jordan into the hill country of Canaan (Joshua 1:1-2).",
+        "The story's apparent setting is the 13th century BC, near the end of the Late Bronze Age.[^wikipedia-joshua] Many historians date the writing of the book much later, to the court of King Josiah in the late 600s BC, with further revision in the 500s BC.[^wikipedia-israelite-conquest-of-canaan] So the time of the events and the time of the telling may lie several centuries apart."
+      ],
+      "family": [
+        "The Bible names Joshua's father as Nun and counts him in the tribe of Ephraim, one of the two tribes descended from Joseph (Numbers 13:8; 1 Chronicles 7:27).[^wikipedia-joshua] His first name was Hoshea, and Moses renamed him Joshua (Numbers 13:16). The Hebrew name, Yehoshua, is usually read as \"the LORD is salvation\".[^wikipedia-joshua]",
+        "The Bible never mentions a wife or children for Joshua. Later Jewish tradition filled the gap: one rabbinic account says that Rahab of Jericho became his wife and that many prophets descended from them.[^jewish-encyclopedia-joshua] This is a teaching of the rabbis, not a statement of the Bible."
+      ],
+      "role": [
+        "Joshua served first as Moses' assistant, a role that begins with the battle against the Amalekites (Exodus 17:9-13; Exodus 24:13).[^wikipedia-joshua] He was one of the twelve men sent to scout Canaan, and with Caleb he urged the people to trust God and go in (Numbers 14:6-9).",
+        "Before Moses died, he laid his hands on Joshua in front of the priest Eleazar and all the people, naming him the next leader (Numbers 27:18-23). In the book of Joshua he is a military commander, the leader who divides the land among the tribes, and the one who renews the covenant at Shechem.[^wikipedia-book-of-joshua]"
+      ],
+      "story": [
+        "The book of Joshua opens with the crossing of the Jordan River. The priests carried the ark of the covenant into the river, the water stopped, and the people crossed on dry ground, a scene the book shapes to echo the crossing of the Red Sea.[^wikipedia-book-of-joshua] Once across, the people kept the Passover in the land (Joshua 5:10).[^wikipedia-book-of-joshua]",
+        "Then came a series of wars. The Bible tells how the walls of Jericho fell after the people marched around the city for seven days, and how Ai, Hazor and other cities were taken (Joshua 6; 8; 11). These chapters describe the herem, a command to destroy defeated towns completely, which goes back to Deuteronomy 20:17.[^wikipedia-book-of-joshua] During a battle near Gibeon, the book says, the sun and moon stood still (Joshua 10:12-14).[^wikipedia-book-of-joshua]",
+        "In the second half of the book, Joshua divides the land among the tribes (Joshua 13-22).[^wikipedia-book-of-joshua] Twice the book says that the land had rest from war (Joshua 11:23; 14:15).[^wikipedia-book-of-joshua]"
+      ],
+      "words": [
+        "Joshua's best-known words come from his farewell at Shechem, where he gathered the tribes and set up a large stone under the oak as a witness (Joshua 24:26).[^wikipedia-book-of-joshua] He told the people to choose whom they would serve and added, \"as for me and my house, we will serve the LORD\" (Joshua 24:15).",
+        "God's words to Joshua at the start of the book set its tone: \"Be strong and of good courage\" (Joshua 1:6). The same charge comes again and again in the opening chapter (Joshua 1:6-9)."
+      ],
+      "character": [
+        "The Bible pictures Joshua as loyal and steady. As a young man he stays at the tent of meeting when Moses leaves it (Exodus 33:11), and with Caleb he stands against the fearful report of the other spies (Numbers 14:6-9).",
+        "Rabbinic writers praised him as faithful, humble, deserving and wise.[^wikipedia-joshua] One saying compares the two leaders: the face of Moses was like the sun, and the face of Joshua like the moon.[^jewish-encyclopedia-joshua] Another says he was always at the front of the army.[^jewish-encyclopedia-joshua]"
+      ],
+      "end": [
+        "Joshua died at the age of 110 and was buried in his own land at Timnath-serah, in the hill country of Ephraim (Joshua 24:29-30).[^wikipedia-joshua] The book of Judges spells the place Timnath-heres (Judges 2:9).",
+        "Where it lay is not certain. Jewish tradition places the tombs of Joshua, of Caleb and of Joshua's father Nun at the village of Kifl Haris, about 18 km south of Nablus in the West Bank.[^wikipedia-kifl-haris] Muslims call the shrine the Maqam of Yusha' ibn Nun, and thousands of Jewish pilgrims visit it on 26 Nisan.[^wikipedia-kifl-haris]"
+      ],
+      "later": [
+        "After Joshua's death, Judges says the people served the LORD all the days of Joshua and of the elders who outlived him (Judges 2:7). Centuries later, Nehemiah notes that Israel had not kept the Feast of Booths in that way since the days of Joshua son of Nun (Nehemiah 8:17).",
+        "In the New Testament, the letter to the Hebrews points past Joshua: if he had given the people rest, God would not have spoken of another day (Hebrews 4:8-10).[^wikipedia-joshua] The two names are one in Greek, since Jesus is the English form of the Greek spelling of Yehoshua.[^wikipedia-joshua] Early Church writers read Joshua as a type, or foreshadowing, of Jesus Christ.[^wikipedia-joshua]"
+      ],
+      "outside": [
+        "No ancient text outside the Bible names Joshua. The oldest outside mention of Israel itself is on the Merneptah Stele, a black granite slab from Egypt dated to about 1208 BC.[^wikipedia-merneptah-stele] It boasts that Israel is laid waste and its seed is no more, and the sign written with the name marks a people rather than a city or a land.[^wikipedia-merneptah-stele]",
+        "Whether the conquest happened as the book describes is one of the most debated questions in biblical archaeology. Kathleen Kenyon concluded that Jericho was destroyed at the end of the Middle Bronze Age, and that Jericho and Ai were not lived in during the Late Bronze Age, when the story seems to be set.[^wikipedia-israelite-conquest-of-canaan] William Dever wrote in 2023 that no mainstream biblical scholar or archaeologist still holds the conquest model.[^wikipedia-israelite-conquest-of-canaan]",
+        "Others weigh the evidence differently. Amnon Ben-Tor, who leads the dig at Hazor, argues that the burning of a 13th-century palace there fits the biblical account.[^wikipedia-israelite-conquest-of-canaan] Following Albrecht Alt and Martin Noth, many historians instead picture a slower and mostly peaceful settlement, with Israel's culture growing up in the central hill country.[^wikipedia-israelite-conquest-of-canaan]"
+      ],
+      "art": [
+        "One of the oldest pictures of Joshua's story is the Joshua Roll, a Byzantine scroll probably made in Constantinople in the 900s.[^wikipedia-joshua-roll] It is about 31 cm high and around 10 m long, painted in shades of grey in a classical style, and it covers chapters 2 to 10 of the book. It is kept in the Vatican Library.[^wikipedia-joshua-roll]",
+        "In the Middle Ages Joshua was counted among the Nine Worthies, nine heroes held up as models of chivalry, first grouped by Jacques de Longuyon in 1312.[^wikipedia-nine-worthies] He stood with David and Judas Maccabeus as the three Jewish worthies.[^wikipedia-nine-worthies] Handel wrote an oratorio about him, Joshua, in 1747.[^wikipedia-joshua]",
+        "The spiritual \"Joshua Fit the Battle of Jericho\" was probably made by enslaved African Americans in the first half of the 1800s and was first published in 1882.[^wikipedia-joshua-fit-the-battle] Paul Robeson, Mahalia Jackson and Elvis Presley are among the many singers who recorded it.[^wikipedia-joshua-fit-the-battle]"
+      ],
+      "questions": [
+        "Did the sun really stand still? The book says its words come from the Book of Jashar, an older collection (Joshua 10:13). Rabbinic tradition took the scene literally and said the sun and moon stood still for thirty-six hours.[^jewish-encyclopedia-joshua] The historian Nadav Na'aman has suggested that the battle story in Joshua 10 may be a variant of one told in 2 Samuel 5.[^wikipedia-joshua]",
+        "How should readers take the commands to destroy whole towns? Many readers find these chapters troubling. The scholar Patrick D. Miller wrote that there is no real way to make such reports palatable, while others argue that the modern word genocide does not fit an ancient text.[^wikipedia-book-of-joshua]",
+        "Is Joshua known in Islam? Islamic tradition calls him Yusha' bin Nun and identifies him as the attendant who travels with Moses in the story of Khidr.[^wikipedia-joshua]"
+      ]
+    },
+    "hover": {
+      "role": "Moses' aide, then Israel's leader",
+      "when-where": "Exodus to conquest; tribe of Ephraim",
+      "story": "Crossed the Jordan; Jericho fell"
+    },
+    "stats": {
+      "end": [
+        {
+          "value": "110",
+          "label": "years, his age at death (Joshua 24:29)",
+          "source": "wikipedia-joshua"
+        }
+      ],
+      "outside": [
+        {
+          "value": "~1208 BC",
+          "label": "Merneptah Stele, first outside mention of Israel",
+          "source": "wikipedia-merneptah-stele"
+        },
+        {
+          "value": "1896",
+          "label": "stele found by Flinders Petrie at Thebes",
+          "source": "wikipedia-merneptah-stele"
+        }
+      ],
+      "art": [
+        {
+          "value": "~10 m",
+          "label": "length of the Joshua Roll",
+          "source": "wikipedia-joshua-roll"
+        },
+        {
+          "value": "1312",
+          "label": "Joshua first listed among the Nine Worthies",
+          "source": "wikipedia-nine-worthies"
+        }
+      ]
+    },
+    "callouts": {
+      "story": {
+        "kind": "look-closer",
+        "text": "The Jordan crossing is told to echo the Red Sea: the water stops, the people cross on dry ground, and the Passover follows soon after.[^wikipedia-book-of-joshua]"
+      },
+      "character": {
+        "kind": "did-you-know",
+        "text": "A rabbinic saying gave Joshua's light as reflected light: Moses' face was like the sun, Joshua's like the moon.[^jewish-encyclopedia-joshua]"
+      },
+      "outside": {
+        "kind": "in-dispute",
+        "text": "Was there a conquest? Amnon Ben-Tor sees Israelite fire in Hazor's burned palace. Sharon Zuckerman suggests fighting inside the city, and Israel Finkelstein names civil strife, the Sea Peoples or the wider collapse of the age. Kathleen Kenyon found no Late Bronze town at Jericho to conquer.[^wikipedia-tel-hazor][^wikipedia-israelite-conquest-of-canaan]"
+      },
+      "end": {
+        "kind": "did-you-know",
+        "text": "Jews, Samaritans and Muslims have all honored a tomb of Joshua at Kifl Haris. The Samaritan tradition was recorded in 1877.[^wikipedia-kifl-haris]"
+      }
+    },
+    "figures": {
+      "story": {
+        "src": "/art/sheets/joshua/gibeon.webp",
+        "alt": "A huge storm breaks over a valley and a hilltop city, while armies stream past below and a small figure on a rock raises his arm.",
+        "title": "Joshua Commanding the Sun to Stand Still upon Gibeon, John Martin, 1816",
+        "credit": "John Martin, National Gallery of Art, Washington. Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Joshua_Commanding_the_Sun_to_Stand_Still_upon_Gibeon_(1816)_John_Martin_-_NGA_2004.64.1.jpg",
+        "focus": [0.5, 0.45],
+        "status": "draft"
+      },
+      "outside": {
+        "src": "/art/sheets/joshua/stele.webp",
+        "alt": "Close view of rows of Egyptian hieroglyphs cut into dark granite, behind museum glass.",
+        "title": "The Merneptah Stele, with the name Israel, about 1208 BC, Egyptian Museum, Cairo",
+        "credit": "Photo: Darer101, CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Closeup_of_the_Merenptah_Stele,_mentioning_ysr%E1%BB%89%EA%9C%A3r_(%22Israel%22).jpg",
+        "focus": [0.5, 0.5],
+        "status": "draft"
+      },
+      "art": {
+        "src": "/art/sheets/joshua/roll.webp",
+        "alt": "A painted scroll scene in pale colors: men bow low before Joshua, seated with a halo, with soldiers and a walled town nearby.",
+        "title": "The Gibeonites before Joshua, from the Joshua Roll, 10th century, Vatican Library",
+        "credit": "Joshua Roll, Vatican Library (The Yorck Project). Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Meister_der_Rolle_des_Josua_001.jpg",
+        "focus": [0.5, 0.5],
+        "status": "draft"
+      },
+      "end": {
+        "src": "/art/sheets/joshua/tomb.webp",
+        "alt": "Men in prayer shawls pray beside a small whitewashed shrine with a dome, its walls covered in painted Arabic writing.",
+        "title": "Joshua's Tomb at Kifl Haris, 2007",
+        "credit": "Photo: Shuki, CC BY 2.5",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Joshua%27s_Tomb_at_Kifl_Hares.jpg",
+        "focus": [0.5, 0.5],
+        "status": "draft"
+      }
+    }
+  }
 }

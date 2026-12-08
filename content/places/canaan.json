@@ -17,18 +17,30 @@
     {
       "text": "Abram and his household traveled into the land of Canaan.",
       "certainty": "scripture",
-      "refs": ["Gen 12:5"]
+      "refs": ["Gen 12:5"],
+      "section": "events"
     },
     {
       "text": "God said he would give the land to Abram's offspring.",
       "certainty": "scripture",
-      "refs": ["Gen 12:7"]
+      "refs": ["Gen 12:7"],
+      "section": "events"
     }
   ],
   "tags": {
-    "passages": ["Gen 12:5-9"],
-    "people": ["abraham"],
-    "themes": ["promise"]
+    "passages": ["Gen 10:15-19", "Gen 12:5-9", "Num 34:1-12", "Josh 11:10"],
+    "people": ["abraham", "joshua"],
+    "themes": ["promise"],
+    "places": [
+      "jericho",
+      "hazor",
+      "megiddo",
+      "shechem",
+      "sidon",
+      "gaza",
+      "jerusalem",
+      "jordan-river"
+    ]
   },
   "location": {
     "lat": 32.766667,
@@ -36,5 +48,151 @@
     "confidence": "certain",
     "sources": ["openbible-geocoding"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "type": "land",
+    "sections": {
+      "short": [
+        "Canaan is the Bible's name for the land between the Jordan River and the Mediterranean Sea. God promised it to Abraham's family, and Joshua led Israel into it. It was never one kingdom. It was a land of small walled towns, farms, vineyards and busy trade roads, and its people gave the world one of the first alphabets. Today the same ground is shared by Israel, the Palestinian territories, Lebanon and parts of Jordan and Syria."
+      ],
+      "today": [
+        "Canaan is an ancient name, not a modern country. The region roughly covered present-day Israel and the Palestinian territories, western Jordan, southern and coastal Syria, and Lebanon.[^wikipedia-canaan]",
+        "Many of its old towns survive as tells, mounds built up from layer on layer of ruins. Hazor, Megiddo and Beersheba were listed together as a UNESCO World Heritage site, the Biblical Tels, in 2005.[^wikipedia-tel-hazor]"
+      ],
+      "landscape": [
+        "The land is small. Modern Israel, which covers much of it, runs about 424 km from north to south and is at most about 114 km wide.[^wikipedia-geography-of-israel] Within that space lie four very different strips of country: the coastal plain, the central hills, the Jordan Rift Valley and the Negev desert in the south.[^wikipedia-geography-of-israel]",
+        "The climate is Mediterranean, with long, hot, dry summers and short, rainy winters.[^wikipedia-geography-of-israel] Rain falls unevenly: more than 900 mm a year in the north but only about 30 mm in the far south, and more than 70 percent of it between November and March.[^wikipedia-geography-of-israel] The Dead Sea, deep in the Jordan valley, is the lowest point on earth.[^wikipedia-geography-of-israel]"
+      ],
+      "borders": [
+        "In the Hebrew Bible, Canaan lies west of the Jordan River.[^wikipedia-canaan] Genesis traces its border from Sidon toward Gaza and inland toward Sodom and Gomorrah (Genesis 10:19).[^bible-gateway-canaan] Numbers 34:3-12 gives a fuller border, and the land it outlines is small by ancient standards.[^wikipedia-canaan]",
+        "Texts outside the Bible use the name too. It appears as Kinahnum in a letter from Mari, on the statue of Idrimi from the 1500s BC, and as Kinahhi or Kinahni in the Amarna letters.[^wikipedia-canaan] What the name means is uncertain. It may mean lowlands, or, as E. A. Speiser proposed, it may come from a Hurrian word for purple.[^wikipedia-canaan]"
+      ],
+      "peoples": [
+        "Genesis counts the peoples of the land as the family of Canaan, son of Ham: Canaan is the father of Sidon, his firstborn, and of the Hittites, Jebusites, Amorites and others (Genesis 10:15-18).[^wikipedia-canaan]",
+        "In history the name covers several peoples of the region. The people the Greeks called Phoenicians, on the coast of Lebanon, called themselves Canaanites.[^wikipedia-canaan] Ugarit, on the Syrian coast, shared much of the same culture, though its language is not counted as Canaanite proper.[^wikipedia-canaan]",
+        "Israel grew up among them. The scholar Mark S. Smith writes that Israelite culture largely overlapped with and came from Canaanite culture, and the archaeologist Ann Killebrew goes further, saying the ancient Israelites were largely Canaanites themselves.[^wikipedia-canaan]"
+      ],
+      "rulers": [
+        "Canaan was never one kingdom. It was a patchwork of small city-states, each with its own king, and the most important was probably Hazor.[^wikipedia-canaan] The Bible calls Hazor \"the head of all those kingdoms\" (Joshua 11:10).[^wikipedia-tel-hazor]",
+        "For much of the Late Bronze Age these kings answered to Egypt, which made Canaan pay tribute under Thutmose III.[^wikipedia-canaan] The Amarna letters, clay tablets from about 1360 to 1330 BC found in Egypt in 1887, include letters from Canaanite rulers to the pharaoh, among them Abdi-Heba of Jerusalem.[^wikipedia-amarna-letters][^wikipedia-canaan] They also speak of the 'Apiru, a fighting force some kings made use of.[^wikipedia-amarna-letters]"
+      ],
+      "towns": [
+        "The oldest towns in the land carry Canaanite names, among them Megiddo, Beth-shean and Jericho.[^bible-gateway-canaan] Other important towns were Gezer, Lachish, Shechem and Hazor, with Byblos and Ugarit farther north.[^bible-gateway-canaan]",
+        "Hazor was the largest fortified city of the region from the Middle Bronze Age on. Its whole site covers about 80 hectares: an upper city of about 12 hectares and a lower city of more than 70.[^wikipedia-tel-hazor] Letters from Mari, written between 1775 and 1761 BC, already mention it on a trade route linking Hazor, Qatna and Mari.[^wikipedia-tel-hazor]"
+      ],
+      "events": [
+        "Canaan is the land of the promise. Abram traveled there, and God told him, \"To your offspring I will give this land\" (Genesis 12:5-7). Abraham, Isaac and Jacob lived there as wanderers, and Jacob's family later went down to Egypt (Genesis 46:5-7).",
+        "The book of Joshua tells of Israel's return and conquest, but the ground tells a more mixed story. Little evidence has been found of widespread destruction at the end of the Late Bronze Age, about 1200 BC.[^wikipedia-canaan] Hazor did burn in the 1200s BC, and archaeologists still argue over who set the fire.[^wikipedia-tel-hazor]",
+        "The archaeologist Volkmar Fritz argues that the Israelites became self-sufficient in the highlands while keeping much of the shared Canaanite way of life.[^wikipedia-canaan]"
+      ],
+      "reputation": [
+        "In the Bible, Canaan is \"a land flowing with milk and honey\" (Exodus 3:8). It is also a warning, since Israel is told not to copy the ways of the land's peoples (Leviticus 18:3). The prophets drew hard lines between the worship of Baal and the worship of the LORD.[^bible-gateway-canaan]",
+        "In a few Old Testament passages, such as Isaiah 23:8 and Hosea 12:7, the word Canaanite means trader or merchant.[^bible-gateway-canaan] Trade, above all in purple dye, was the most typical Canaanite work.[^bible-gateway-canaan]"
+      ],
+      "living": [
+        "The economy rested on farming.[^bible-gateway-canaan] Farmers grew wheat and barley on a large scale, and grew olives, grapes for wine and pistachios to sell.[^wikipedia-canaan] On the coast, murex shellfish gave a purple dye that was a key export.[^wikipedia-canaan] Canaanite traders profited from standing between the great civilizations around them.[^wikipedia-canaan]",
+        "The Canaanite gods were headed by El and his consort Asherah, with Baal, Anat and Astarte among the others.[^wikipedia-canaanite-religion] Shrines often stood on hilltops, the high places, with standing stones and sacred poles.[^wikipedia-canaanite-religion] Mark S. Smith argues that Israel's God took on the name and many roles of El, a process he calls convergence.[^wikipedia-canaanite-religion] Much of what we know comes from tablets found at Ugarit since 1928.[^wikipedia-canaanite-religion]",
+        "Canaan also helped give the world the alphabet. The common theory is that the Proto-Sinaitic script was made by Canaanite speakers working at Egyptian turquoise mines in Sinai, who turned Egyptian picture signs into letters.[^wikipedia-proto-sinaitic-script] The picture of a house stood for the sound b, from the word for house, baytu.[^wikipedia-proto-sinaitic-script] Through the Phoenician alphabet, it led on to Greek, Latin, Hebrew and Arabic letters.[^wikipedia-proto-sinaitic-script]"
+      ]
+    },
+    "hover": {
+      "today": "Israel, Palestine, Lebanon and more",
+      "events": "Promised to Abraham's family"
+    },
+    "eras": {
+      "patriarchs": "City-states where Abraham wandered",
+      "exodus": "Small kings under Egypt's rule",
+      "conquest-judges": "Israel settling the hill country"
+    },
+    "stats": {
+      "landscape": [
+        {
+          "value": "424 km",
+          "label": "north to south across modern Israel",
+          "source": "wikipedia-geography-of-israel"
+        },
+        {
+          "value": "900+ mm",
+          "label": "of rain a year in the north",
+          "source": "wikipedia-geography-of-israel"
+        },
+        {
+          "value": "~30 mm",
+          "label": "of rain a year in the far south",
+          "source": "wikipedia-geography-of-israel"
+        }
+      ],
+      "rulers": [
+        {
+          "value": "382",
+          "label": "Amarna tablets identified",
+          "source": "wikipedia-amarna-letters"
+        },
+        {
+          "value": "1887",
+          "label": "Amarna letters found in Egypt",
+          "source": "wikipedia-amarna-letters"
+        }
+      ],
+      "towns": [
+        {
+          "value": "80 ha",
+          "label": "the site of Hazor, about 200 acres",
+          "source": "wikipedia-tel-hazor"
+        }
+      ]
+    },
+    "callouts": {
+      "events": {
+        "kind": "in-dispute",
+        "text": "Conquest or slow growth? Amnon Ben-Tor reads Hazor's burned palace as support for Joshua's account. Sharon Zuckerman suggests fighting inside the city, and Israel Finkelstein names civil strife, the Sea Peoples or the wider collapse of the age. Many historians picture Israel growing slowly in the hill country.[^wikipedia-tel-hazor][^wikipedia-israelite-conquest-of-canaan]"
+      },
+      "reputation": {
+        "kind": "look-closer",
+        "text": "In a few verses, Canaanite simply means merchant, because trade, especially in purple dye, was what Canaanites were known for.[^bible-gateway-canaan]"
+      },
+      "living": {
+        "kind": "did-you-know",
+        "text": "The letter B may go back to Canaanite miners in Sinai, who used the Egyptian sign for a house to write b, from baytu, house.[^wikipedia-proto-sinaitic-script]"
+      }
+    },
+    "figures": {
+      "landscape": {
+        "src": "/art/sheets/canaan/jezreel.webp",
+        "alt": "Wide brown and green fields stretch across a flat valley to a single rounded mountain on the horizon.",
+        "title": "The Jezreel Valley and Mount Tabor, seen from Megiddo",
+        "credit": "Photo: Joe Freeman, CC BY-SA 2.5",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:JPF-Jezreel_Valley_and_Mount_Tabor.JPG",
+        "focus": [0.5, 0.5],
+        "status": "draft"
+      },
+      "rulers": {
+        "src": "/art/sheets/canaan/amarna.webp",
+        "alt": "A clay tablet, broken in two and joined, covered with small wedge-shaped cuneiform writing.",
+        "title": "A letter from Abdi-Heba of Jerusalem to the pharaoh, 1300s BC, Vorderasiatisches Museum, Berlin",
+        "credit": "Photo: Osama Shukir Muhammed Amin FRCP(Glasg), CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:One_of_the_Amarna_letters._A_letter_from_Abdi-Heba_of_Jerusalem_to_the_Egyptian_Pharaoh_Amenhotep_III._1st_half_of_the_14th_century_BCE._From_Tell_el-Amarna,_Egypt._Vorderasiatisches_Museum,_Berlin.jpg",
+        "focus": [0.5, 0.4],
+        "status": "draft"
+      },
+      "towns": {
+        "src": "/art/sheets/canaan/hazor.webp",
+        "alt": "Excavated ruins of a building at Tel Hazor: large dressed stone blocks along the base of mudbrick walls, under a shade roof.",
+        "title": "Ruins at Tel Hazor, 2022",
+        "credit": "Photo: Bukvoed, CC BY 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tel-Hazor-1905.jpg",
+        "focus": [0.5, 0.5],
+        "status": "draft"
+      },
+      "living": {
+        "src": "/art/sheets/canaan/altar.webp",
+        "alt": "A large round platform of piled stones sits among excavated walls at Megiddo.",
+        "title": "The round Canaanite altar at Megiddo",
+        "credit": "Photo: Avishai Teicher. Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rounded_altar_in_megiddo_temple.jpg",
+        "focus": [0.5, 0.5],
+        "status": "draft"
+      }
+    }
+  }
 }

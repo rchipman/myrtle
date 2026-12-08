@@ -17,27 +17,149 @@
     {
       "text": "A voice told Gabriel to explain the vision to Daniel; he stood before Daniel with the appearance of a man.",
       "certainty": "scripture",
-      "refs": ["Dan 8:15-16"]
+      "refs": ["Dan 8:15-16"],
+      "section": "appearances"
     },
     {
       "text": "Gabriel came to Daniel in swift flight while he was praying, to give him understanding.",
       "certainty": "scripture",
-      "refs": ["Dan 9:21-22"]
+      "refs": ["Dan 9:21-22"],
+      "section": "appearances"
     },
     {
       "text": "Gabriel told Zechariah that he stands in the presence of God, and was sent to Mary in Nazareth.",
       "certainty": "scripture",
-      "refs": ["Luke 1:19", "Luke 1:26-27"]
+      "refs": ["Luke 1:19", "Luke 1:26-27"],
+      "section": "appearances"
     },
     {
       "text": "The Bible never calls Gabriel an archangel; the title comes from later Jewish writings and Christian tradition. In Islam, as Jibril, he is the angel who brought the Quran to Muhammad.",
       "certainty": "tradition",
-      "sources": ["wikipedia-gabriel"]
+      "sources": ["wikipedia-gabriel"],
+      "section": "later-thought"
     }
   ],
   "tags": {
     "passages": ["Dan 8:15-27", "Dan 9:20-27", "Luke 1:11-38"],
     "people": ["daniel", "mary-mother-of-jesus", "zechariah-father-of-john"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "type": "spirit",
+    "sections": {
+      "short": [
+        "Gabriel is one of the very few angels the Bible calls by name. In the book of Daniel he comes to explain Daniel's strange visions. In the Gospel of Luke he brings two pieces of good news: to the old priest Zechariah, that he will have a son, John, and to a young woman named Mary, that she will be the mother of Jesus. Each time he looks like a man, and each time he starts by calming fear."
+      ],
+      "what": [
+        "Gabriel is an angel, a messenger sent from God. His name is usually explained as \"God is my strength\" or \"strength of God.\"[^wikipedia-gabriel] The Protestant Bible gives names to just two angels, Michael and Gabriel.[^wikipedia-archangel]",
+        "The Bible never calls him an archangel. That title first appears for him in Jewish writings from between the Old and New Testaments.[^wikipedia-gabriel] In Luke he describes himself simply: \"I am Gabriel, who stands in the presence of God\" (Luke 1:19).",
+        "He never appears in a fearsome shape. Daniel sees one \"having the appearance of a man\" (Daniel 8:15), and Daniel later calls him \"the man Gabriel\" (Daniel 9:21).[^jewish-encyclopedia-gabriel]"
+      ],
+      "appearances": [
+        "Gabriel first appears in Daniel 8, where a voice tells him to explain Daniel's vision of a ram and a goat. He tells Daniel that the ram stands for the kings of Media and Persia (Daniel 8:15-20).[^wikipedia-book-of-daniel] In Daniel 9, he comes \"in swift flight\" while Daniel is praying and gives the prophecy of the seventy weeks (Daniel 9:21-27).",
+        "In Luke he appears twice. In the temple he tells Zechariah that his wife Elizabeth will bear a son, John, and Zechariah is left unable to speak until the child is born (Luke 1:11-20). Six months later he is sent to Nazareth to tell Mary that she will bear a son and call him Jesus (Luke 1:26-38).[^wikipedia-gabriel]"
+      ],
+      "role": [
+        "In Daniel, Gabriel's main work is to reveal and explain. Later traditions keep this picture of him as an interpreter of visions.[^wikipedia-gabriel] In Luke he is a herald of good news, the one who announces the births of John and Jesus.[^wikipedia-gabriel]",
+        "His greeting to Mary, \"Hail, thou that art highly favoured, the Lord is with thee\" (Luke 1:28), forms the first part of the prayer called the Hail Mary, or Ave Maria.[^wikipedia-annunciation]",
+        "In Jewish tradition, Michael is Israel's guardian in heaven, while Gabriel is the messenger who carries out God's will on earth.[^jewish-encyclopedia-gabriel]"
+      ],
+      "later-thought": [
+        "Books written outside the Bible gave Gabriel a larger place. The book of 1 Enoch counts him among seven holy angels who watch, and among four who stand on the four sides of God.[^wikipedia-gabriel] The rabbis placed Michael at God's right hand and Gabriel at the left.[^wikipedia-gabriel]",
+        "The rabbis linked Gabriel with fire and gold, and Michael with snow and silver: \"Michael is snow, Gabriel is fire.\"[^jewish-encyclopedia-gabriel] The Talmud says he was the angel who went to destroy Sodom and save Lot (Bava Metzia 86b), and it reads the unnamed man clothed in linen in Ezekiel as Gabriel (Yoma 77a).[^jewish-encyclopedia-gabriel]",
+        "In Islam, Gabriel is Jibril, the Angel of Revelation. Muslims believe the first five verses of the 96th chapter of the Quran were the first words he brought to Muhammad.[^wikipedia-gabriel] The Church of Jesus Christ of Latter-day Saints teaches that Gabriel lived on earth as Noah.[^wikipedia-gabriel]",
+        "Catholics kept a feast for Gabriel on 24 March from 1921, and in 1969 it moved to 29 September, shared with Michael and Raphael.[^wikipedia-gabriel] Orthodox Christians honor him on 26 March and 13 July.[^wikipedia-gabriel]"
+      ],
+      "art": [
+        "Gabriel is painted most often in scenes of the Annunciation, his visit to Mary, which is one of the most frequent subjects of Christian art.[^wikipedia-annunciation] The oldest known fresco of it, in the Catacomb of Priscilla in Rome, dates from the 300s.[^wikipedia-annunciation] He often holds a white lily, a sign of Mary's purity.[^wikipedia-annunciation]",
+        "Famous versions include a fresco by Fra Angelico at the top of the stairs in the convent of San Marco in Florence, painted about 1440 to 1445.[^wikipedia-annunciation-fra-angelico] Leonardo da Vinci's Annunciation, from about 1472 to 1476, has hung in the Uffizi in Florence since 1867.[^wikipedia-annunciation-leonardo]",
+        "Many people picture Gabriel blowing a trumpet at the end of time, but the Bible never says so. The earliest known example is a hymn credited to the Armenian church leader Nerses IV, and the idea later spread through Milton's Paradise Lost and African American spirituals.[^wikipedia-gabriel] The carol Gabriel's Message comes from a Basque song collected by Charles Bordes in 1897, put into English by Sabine Baring-Gould in 1922.[^wikipedia-gabriels-message]"
+      ]
+    },
+    "hover": {
+      "what": "An angel, God's messenger",
+      "role": "Explains visions; brings good news",
+      "appearances": "To Daniel, Zechariah and Mary"
+    },
+    "stats": {
+      "what": [
+        {
+          "value": "2",
+          "label": "angels named in the Protestant Bible",
+          "source": "wikipedia-archangel"
+        }
+      ],
+      "appearances": [
+        {
+          "value": "4",
+          "label": "visits in the Bible: two in Daniel, two in Luke",
+          "source": "wikipedia-gabriel"
+        }
+      ],
+      "art": [
+        {
+          "value": "300s",
+          "label": "oldest known Annunciation fresco",
+          "source": "wikipedia-annunciation"
+        },
+        {
+          "value": "1867",
+          "label": "Leonardo's Annunciation reaches the Uffizi",
+          "source": "wikipedia-annunciation-leonardo"
+        }
+      ]
+    },
+    "callouts": {
+      "appearances": {
+        "kind": "in-dispute",
+        "text": "When did Gabriel first appear in writing? Daniel is set in the 500s BC, but most modern scholars date the book to 167 to 163 BC, because its forecasts match history up to the Greek king Antiochus IV but not his death. The pagan writer Porphyry argued for a late date as early as the 200s AD. The book presents itself as the work of Daniel himself.[^wikipedia-book-of-daniel]"
+      },
+      "role": {
+        "kind": "look-closer",
+        "text": "Fra Angelico's Annunciation at San Marco carries a Latin line reminding the friars who passed it to say an Ave, a daily nudge to pray.[^wikipedia-annunciation-fra-angelico]"
+      },
+      "art": {
+        "kind": "did-you-know",
+        "text": "Leonardo seems to have modeled the angel's wings on a bird's, but another artist later made them much longer.[^wikipedia-annunciation-leonardo]"
+      }
+    },
+    "figures": {
+      "what": {
+        "src": "/art/sheets/gabriel/golden.webp",
+        "alt": "A worn icon of an angel's face with large dark eyes and golden curling hair, painted on an old wooden panel.",
+        "title": "The Angel with the Golden Hair, an icon from about 1200",
+        "credit": "Unknown icon painter. Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Unknow_-_The_Angel_with_Golden_Hair_-_Google_Art_Project.jpg",
+        "focus": [0.5, 0.4],
+        "status": "draft"
+      },
+      "appearances": {
+        "src": "/art/sheets/gabriel/daniel.webp",
+        "alt": "In a dark landscape, a winged angel in white gently holds a kneeling young man and points toward a ram on a rocky bank.",
+        "title": "The Vision of Daniel, about 1650",
+        "credit": "Willem Drost, after Rembrandt. Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Willem_Drost_The_Vision_of_Daniel_1650.jpg",
+        "focus": [0.3, 0.5],
+        "status": "draft"
+      },
+      "role": {
+        "src": "/art/sheets/gabriel/angelico.webp",
+        "alt": "Under a row of arches, an angel with rainbow-colored wings bows before Mary, who sits on a stool with her arms crossed.",
+        "title": "Fra Angelico, Annunciation, about 1440 to 1445, San Marco, Florence",
+        "credit": "Fra Angelico. Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Angelico_-_Annunciation_-_San_Marco_north_corridor.jpg",
+        "focus": [0.5, 0.5],
+        "status": "draft"
+      },
+      "art": {
+        "src": "/art/sheets/gabriel/leonardo.webp",
+        "alt": "In a garden, a kneeling angel holding a lily raises a hand toward Mary, who sits at a stone reading stand.",
+        "title": "Leonardo da Vinci, Annunciation, about 1472 to 1476, Uffizi, Florence",
+        "credit": "Leonardo da Vinci. Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Leonardo_da_Vinci_-_Annunciazione_-_Google_Art_Project.jpg",
+        "focus": [0.3, 0.5],
+        "status": "draft"
+      }
+    }
+  }
 }

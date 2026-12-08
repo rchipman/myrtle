@@ -17,32 +17,48 @@
     {
       "text": "Ephraim went to Assyria, but the great king could not cure him.",
       "certainty": "scripture",
-      "refs": ["Hos 5:13"]
+      "refs": ["Hos 5:13"],
+      "section": "israel"
     },
     {
       "text": "In the ninth year of Hoshea, the king of Assyria captured Samaria and carried Israel away to Assyria.",
       "certainty": "scripture",
-      "refs": ["2Kgs 17:6"]
+      "refs": ["2Kgs 17:6"],
+      "section": "israel"
     },
     {
       "text": "Assyria will not save us.",
       "certainty": "scripture",
-      "refs": ["Hos 14:3"]
+      "refs": ["Hos 14:3"],
+      "section": "israel"
     },
     {
       "text": "Assyria was a Mesopotamian civilization that lasted from about the 21st to the 7th century BC. Its Neo-Assyrian empire, from 911 to 609 BC, is called the first true military superpower.",
       "certainty": "consensus",
-      "sources": ["wikipedia-assyria"]
+      "sources": ["wikipedia-assyria"],
+      "section": "period"
     },
     {
       "text": "Samaria fell in about 722 BC after a three-year siege, and the Assyrians deported many of the Israelites.",
       "certainty": "consensus",
-      "sources": ["wikipedia-hoshea"]
+      "sources": ["wikipedia-hoshea"],
+      "section": "israel"
     }
   ],
   "tags": {
     "passages": ["Hos 5:13", "Hos 11:5", "2Kgs 15:19-20", "2Kgs 17:1-6"],
-    "people": ["hosea", "hoshea", "tiglath-pileser", "shalmaneser"]
+    "people": [
+      "hosea",
+      "hoshea",
+      "tiglath-pileser",
+      "shalmaneser",
+      "sennacherib",
+      "hezekiah",
+      "jehu",
+      "jonah",
+      "isaiah"
+    ],
+    "places": ["nineveh", "samaria", "damascus", "lachish", "babylon"]
   },
   "location": {
     "lat": 35.456667,
@@ -50,5 +66,180 @@
     "confidence": "certain",
     "sources": ["openbible-geocoding"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "type": "power",
+    "sections": {
+      "short": [
+        "Assyria was a powerful kingdom on the Tigris River, in what is now northern Iraq. For about three hundred years it built the biggest empire the world had seen, with a huge army, fast roads and great cities like Nineveh. In about 722 BC its armies captured Samaria and carried many people of the northern kingdom of Israel away into exile. Judah survived, and in the year 612 BC Nineveh itself fell to the Babylonians and the Medes."
+      ],
+      "period": [
+        "Assyria began as the city of Assur on the upper Tigris River, in what is now northern Iraq. The city was founded early in the third millennium BC, and the city and its chief god shared one name, Ashur.[^wikipedia-assyria]",
+        "Historians divide its long story into periods: an early period from about 2600 BC, the Old Assyrian period from about 2025 BC, the Middle Assyrian period from about 1363 BC and the Neo-Assyrian Empire from 911 to 609 BC.[^wikipedia-assyria] In the Old Assyrian period, merchants of Assur ran a trade network into Anatolia, with a trading colony at Kültepe.[^wikipedia-assyria] Under Ashur-uballit I, in the early 1300s BC, Assyria became a great military power.[^wikipedia-assyria]",
+        "The Assyria of the Bible is the Neo-Assyrian Empire. Its kings took tribute from Israel, conquered the northern kingdom and invaded Judah (2 Kings 15:19-20; 17:6; 18:13)."
+      ],
+      "height": [
+        "The Neo-Assyrian Empire began with King Adad-nirari II, who came to the throne in the year 911 BC.[^wikipedia-neo-assyrian-empire] At its height, in about 670 BC, it covered about 1.4 million square kilometers, the largest empire the world had yet seen.[^wikipedia-neo-assyrian-empire] It ruled Mesopotamia, the Levant and Egypt, with parts of Anatolia, Arabia, Iran and Armenia.[^wikipedia-neo-assyrian-empire]",
+        "Tiglath-Pileser III, who reigned from 745 to 727 BC, divided the empire into smaller provinces run by royal governors.[^wikipedia-neo-assyrian-empire][^wikipedia-tiglath-pileser-iii] Roads and relay stations carried royal messages fast: a letter from Que, about 700 km away, could arrive in under five days.[^wikipedia-neo-assyrian-empire]",
+        "At its height the army was likely several hundred thousand strong, and it used cavalry, skilled siege methods and iron weapons.[^wikipedia-neo-assyrian-empire] The empire also moved conquered peoples on a vast scale, with estimates running from 1.5 to 4.5 million people resettled.[^wikipedia-neo-assyrian-empire]"
+      ],
+      "capital": [
+        "Assyria's capital moved several times. Assur was the capital until 879 BC, then Nimrud under Ashurnasirpal II, then for a short time Dur-Sharrukin, the new city of Sargon II, and from 705 BC Nineveh.[^wikipedia-neo-assyrian-empire] After Nineveh fell, the last king held out at Harran until 609 BC.[^wikipedia-neo-assyrian-empire]",
+        "Nineveh lay on the east bank of the Tigris, across the river from modern Mosul. It covered about 750 hectares inside a wall about 12 km long with 15 gates.[^wikipedia-nineveh] Sennacherib called his palace there the palace without a rival. With more than 100,000 people, perhaps 150,000, Nineveh may have been the largest city in the world for about fifty years.[^wikipedia-nineveh]",
+        "Sennacherib brought water to his capital through canals that ran for more than 150 km.[^wikipedia-neo-assyrian-empire] At Jerwan his engineers built an aqueduct from more than 2 million dressed stones, which some consider the oldest aqueduct in the world.[^wikipedia-jerwan]"
+      ],
+      "rulers": [
+        "Several Assyrian kings appear by name in the Bible. Tiglath-Pileser III, called Pul in 2 Kings, took tribute from King Menahem of Israel (2 Kings 15:19-20).[^wikipedia-tiglath-pileser-iii] He also captured Damascus, in the year 732 BC.[^wikipedia-tiglath-pileser-iii]",
+        "Shalmaneser V besieged Samaria, and the city fell after three years (2 Kings 17:5-6). His successor Sargon II, who reigned from 722 to 705 BC, claimed to have carried off 27,280 Israelites, though Shalmaneser more likely took the city.[^wikipedia-sargon-ii] The Bible names Sargon only once (Isaiah 20:1).[^wikipedia-sargon-ii]",
+        "Sennacherib invaded Judah in the days of King Hezekiah (2 Kings 18:13). His own annals say he took 46 walled towns and shut Hezekiah up in Jerusalem \"like a caged bird\", but they never claim that Jerusalem fell.[^wikipedia-sennacheribs-annals]"
+      ],
+      "israel": [
+        "The Black Obelisk of Shalmaneser III, carved between 827 and 824 BC, shows a king of Israel, or his envoy, bowing low before the Assyrian king.[^wikipedia-black-obelisk-of-shalmaneser-iii] It is the only known picture of a king of Israel or Judah. The label is usually read as Jehu, though some scholars, such as P. Kyle McCarter and Edwin Thiele, have proposed Jehoram instead.[^wikipedia-black-obelisk-of-shalmaneser-iii]",
+        "In the next century Israel paid tribute, rebelled and was finally conquered. Samaria fell in about 722 BC after a three-year siege, and many Israelites were deported.[^wikipedia-hoshea] The Bible says they were settled in Halah, on the Habor River and in the cities of the Medes (2 Kings 17:6).",
+        "Judah survived. The Lachish reliefs, carved for Sennacherib's palace at Nineveh, show his siege of the Judean city of Lachish, in the year 701 BC.[^wikipedia-lachish-reliefs] The prophets read these events as God's judgment, calling Assyria the rod of his anger (Isaiah 10:5), while the book of Jonah tells of mercy shown to Nineveh (Jonah 3:10)."
+      ],
+      "religion": [
+        "The national god was Ashur, called the king of the gods.[^wikipedia-ashur-god] The scholar W. G. Lambert suggested that Ashur began as the hill of the city itself, treated as divine.[^wikipedia-ashur-god] His temple at Assur was called Esharra.[^wikipedia-ashur-god]",
+        "The king was not a god himself. He ruled as the appointed representative of Ashur and served as his chief priest.[^wikipedia-neo-assyrian-empire][^wikipedia-ashur-god] At a king's crowning, the cry went up: \"Ashur is king!\"[^wikipedia-ashur-god]",
+        "Other gods had their own cities, such as Ninurta at Nimrud and Ishtar at Arbela.[^wikipedia-assyria] Experts looked for signs of the gods' will in the stars and in the insides of sacrificed animals.[^wikipedia-assyria] Great winged bulls with human heads, called lamassu, guarded palace gates.[^wikipedia-assyria]"
+      ],
+      "language": [
+        "Assyrians spoke and wrote a form of Akkadian, a Semitic language written in cuneiform, wedge-shaped signs pressed into clay.[^wikipedia-assyria] From the 800s BC, Aramaic spread across the empire as the common language, and it kept that role in the region until the 1300s AD.[^wikipedia-neo-assyrian-empire] Akkadian was probably no longer spoken by about 500 BC.[^wikipedia-assyria]",
+        "The Bible shows Aramaic as the language of diplomacy. When an Assyrian officer called out to Jerusalem, Hezekiah's officials asked him to speak in Aramaic rather than in the language of Judah, so the people on the wall would not understand (2 Kings 18:26)."
+      ],
+      "gifts": [
+        "King Ashurbanipal, who reigned from 668 to 627 BC, gathered a library at Nineveh of more than 30,000 clay tablets and fragments.[^wikipedia-library-of-ashurbanipal] Austen Henry Layard's team found it in 1849, and most of it is now in the British Museum. It holds copies of the Epic of Gilgamesh and the Enuma Elish.[^wikipedia-library-of-ashurbanipal]",
+        "Assyria has been called the first world empire. Its system of provinces, roads and royal messengers became a model for the empires that came after it.[^wikipedia-neo-assyrian-empire]"
+      ],
+      "fall": [
+        "In 612 BC an alliance of Medes under Cyaxares and Babylonians under Nabopolassar took Nineveh after a siege of about two months, and King Sinsharishkun died.[^wikipedia-neo-assyrian-empire] The prophet Nahum had foretold the city's fall: \"Nineveh is laid waste\" (Nahum 3:7).",
+        "The last king, Ashur-uballit II, held out at Harran until 609 BC, and with him the empire came to an end.[^wikipedia-neo-assyrian-empire]"
+      ],
+      "today": [
+        "The Assyrian people did not vanish. Some 3 to 5 million Assyrians live today, in a homeland spread across Iraq, Syria, Turkey and Iran and in a diaspora that includes the United States, Sweden and Germany.[^wikipedia-assyrian-people] Many speak forms of Neo-Aramaic and belong to Syriac churches.[^wikipedia-assyrian-people] Assyrians were among the first peoples to accept Christianity, in the 1st century AD.[^wikipedia-assyria]",
+        "Of the old Assyrian cities, only Erbil has been lived in without a break since those days.[^wikipedia-neo-assyrian-empire] The ruins have suffered in recent wars. The Islamic State group destroyed the shrine of Nebi Yunus at Nineveh in 2014 and demolished city gates there, and in 2015 it wrecked the Northwest Palace at Nimrud.[^wikipedia-nineveh][^wikipedia-assyria]",
+        "Many great Assyrian works survive in museums. The British Museum holds the Black Obelisk, the Lachish reliefs and most of Ashurbanipal's library.[^wikipedia-black-obelisk-of-shalmaneser-iii][^wikipedia-lachish-reliefs][^wikipedia-library-of-ashurbanipal]"
+      ]
+    },
+    "hover": {
+      "capital": "Assur, Nimrud, then Nineveh",
+      "gifts": "A great library; roads and relays"
+    },
+    "eras": {
+      "patriarchs": "Merchant city of Assur",
+      "conquest-judges": "Middle Assyrian kingdom",
+      "divided-kingdom": "Empire that took Israel captive",
+      "exile": "Fallen to Babylon and the Medes",
+      "after-the-bible": "Assyrian Christians, still here"
+    },
+    "stats": {
+      "height": [
+        {
+          "value": "1.4M km²",
+          "label": "at its height, in about 670 BC",
+          "source": "wikipedia-neo-assyrian-empire"
+        },
+        {
+          "value": "911–609 BC",
+          "label": "the Neo-Assyrian Empire",
+          "source": "wikipedia-neo-assyrian-empire"
+        },
+        {
+          "value": "<5 days",
+          "label": "for a royal message to travel about 700 km",
+          "source": "wikipedia-neo-assyrian-empire"
+        }
+      ],
+      "capital": [
+        {
+          "value": "750 ha",
+          "label": "inside the walls of Nineveh",
+          "source": "wikipedia-nineveh"
+        },
+        {
+          "value": "12 km",
+          "label": "of city wall, with 15 gates",
+          "source": "wikipedia-nineveh"
+        },
+        {
+          "value": "100,000+",
+          "label": "people in Nineveh at its peak",
+          "source": "wikipedia-nineveh"
+        }
+      ],
+      "rulers": [
+        {
+          "value": "27,280",
+          "label": "Israelites Sargon II claimed to deport",
+          "source": "wikipedia-sargon-ii"
+        }
+      ],
+      "gifts": [
+        {
+          "value": "30,000+",
+          "label": "tablets and fragments in Ashurbanipal's library",
+          "source": "wikipedia-library-of-ashurbanipal"
+        }
+      ],
+      "today": [
+        {
+          "value": "3–5 million",
+          "label": "Assyrians living today",
+          "source": "wikipedia-assyrian-people"
+        }
+      ]
+    },
+    "callouts": {
+      "rulers": {
+        "kind": "in-dispute",
+        "text": "Who took Samaria? The Bible says the king of Assyria took it after a three-year siege. Sargon II later claimed the victory and 27,280 captives, but many historians think his predecessor Shalmaneser V more likely captured the city.[^wikipedia-sargon-ii]"
+      },
+      "capital": {
+        "kind": "did-you-know",
+        "text": "Sennacherib's aqueduct at Jerwan was built some five centuries before the first Roman aqueducts.[^wikipedia-jerwan]"
+      },
+      "israel": {
+        "kind": "look-closer",
+        "text": "On the Black Obelisk, the bowing figure is the only known picture of a king of Israel or Judah. Most read the label as Jehu.[^wikipedia-black-obelisk-of-shalmaneser-iii]"
+      }
+    },
+    "figures": {
+      "israel": {
+        "src": "/art/sheets/assyria/obelisk.webp",
+        "alt": "A dark stone pillar carved with rows of small figures; in one panel a man kneels with his face to the ground before a standing king.",
+        "title": "The Black Obelisk of Shalmaneser III, 827 to 824 BC, British Museum",
+        "credit": "Photo: Osama Shukir Muhammed Amin FRCP(Glasg), CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Black_Obelisk,_Jehu_and_Sua_prostrate_before_Shalmaneser_III,_9th_century_BC,_from_Nimrud,_Iraq,_now_in_the_British_Museum.jpg",
+        "focus": [0.6, 0.6],
+        "status": "draft"
+      },
+      "capital": {
+        "src": "/art/sheets/assyria/mashki.webp",
+        "alt": "A black and white photo of tall square brick towers and a long battlemented wall, with a palm tree in front.",
+        "title": "The Mashki Gate of Nineveh as rebuilt, 2014, before it was bulldozed",
+        "credit": "Photo: Omar Siddeeq Yousif, CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nineveh_-_Mashki_Gate.jpg",
+        "focus": [0.6, 0.5],
+        "status": "draft"
+      },
+      "religion": {
+        "src": "/art/sheets/assyria/lamassu.webp",
+        "alt": "Two giant stone guardians with bearded human heads, wings and bulls' bodies stand on either side of a museum doorway.",
+        "title": "Lamassu from Nimrud, reign of Ashurnasirpal II, 883 to 859 BC, Metropolitan Museum of Art",
+        "credit": "Photo: rosemanios, CC BY 2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Gate_of_Nimrud_(Metropolitan_Museum).jpg",
+        "focus": [0.5, 0.4],
+        "status": "draft"
+      },
+      "gifts": {
+        "src": "/art/sheets/assyria/flood.webp",
+        "alt": "A broken clay tablet covered with tiny rows of wedge-shaped writing, on a blue stand.",
+        "title": "The Flood Tablet, Tablet XI of the Epic of Gilgamesh, 600s BC, British Museum",
+        "credit": "Photo: Osama Shukir Muhammed Amin FRCP(Glasg), CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Flood_Tablet_or_Tablet_XI_of_the_Epic_of_Gilgamesh,_currently_housed_in_the_British_Museum_in_London.jpg",
+        "focus": [0.55, 0.5],
+        "status": "draft"
+      }
+    }
+  }
 }
