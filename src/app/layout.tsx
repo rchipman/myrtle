@@ -1,3 +1,4 @@
+import { aiArtBootScript } from "@/lib/ai-art";
 import { translationBootScript } from "@/lib/translation";
 import type { Metadata, Viewport } from "next";
 import { fontVariables } from "@/lib/fonts";
@@ -35,7 +36,11 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       <head>
         <script
           dangerouslySetInnerHTML={{
-            __html: themeBootScript + readingBootScript + translationBootScript,
+            __html:
+              themeBootScript +
+              readingBootScript +
+              translationBootScript +
+              aiArtBootScript,
           }}
         />
       </head>

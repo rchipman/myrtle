@@ -13,6 +13,7 @@ import {
   choosePrefs,
   dismissFirstVisit,
   hasAnswered,
+  setAiArt,
   usePrefs,
   type Familiarity,
   type Mode,
@@ -161,6 +162,16 @@ export function PrefsRow() {
         Object.entries(FAMILIARITY_LABEL),
         prefs.familiarity,
         (v) => choosePrefs({ familiarity: v as Familiarity }),
+      )}
+      {group(
+        "Pictures",
+        "ai-art",
+        [
+          ["on", "All art"],
+          ["off", "No AI art"],
+        ],
+        prefs.aiArt ? "on" : "off",
+        (v) => setAiArt(v === "on"),
       )}
     </div>
   );

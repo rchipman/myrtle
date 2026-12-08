@@ -29,7 +29,13 @@ import {
   useTranslation,
 } from "@/components/myrtle/translation-switch";
 import { applyTranslation } from "@/lib/translation";
-import { NAME_MAX, setName, useReaderName } from "@/lib/prefs";
+import {
+  NAME_MAX,
+  setAiArt,
+  setName,
+  useAiArt,
+  useReaderName,
+} from "@/lib/prefs";
 import { cn } from "@/lib/cn";
 
 type Journey = ReturnType<typeof useJourney>;
@@ -112,6 +118,9 @@ export function JourneyMenuPanel({
         </Setting>
         <Setting label="Mode">
           <ModeToggle />
+        </Setting>
+        <Setting label="AI art">
+          <AiArtToggle />
         </Setting>
         <NameSetting />
         <button
@@ -262,6 +271,46 @@ function NameSetting() {
 }
 
 /** Explorer (questions optional) or Scholar (questions pass a chapter). */
+/** Show or hide AI-assisted art (prefs.ts aiArt; also in Settings). */
+function AiArtToggle() {
+  const on = useAiArt();
+  return (
+    <div
+      role="radiogroup"
+      aria-label="AI art"
+      className="inline-flex rounded-pill border border-rule bg-surface-raised p-0.5"
+    >
+      {(
+        [
+          [true, "Show"],
+          [false, "Hide"],
+        ] as const
+      ).map(([v, label]) => (
+        <button
+          key={label}
+          type="button"
+          role="radio"
+          aria-checked={on === v}
+          title={
+            v
+              ? "Show every picture, AI-assisted illustrations included"
+              : "Only openly licensed art: paintings, photos and manuscripts"
+          }
+          onClick={() => setAiArt(v)}
+          className={cn(
+            "inline-flex h-8 items-center rounded-pill px-3 font-ui text-xs transition-colors",
+            on === v
+              ? "bg-surface-sunken text-ink"
+              : "text-ink-muted hover:text-ink",
+          )}
+        >
+          {label}
+        </button>
+      ))}
+    </div>
+  );
+}
+
 function ModeToggle() {
   const progress = useProgress();
   const mode = progress ? readerMode(progress) : "explorer";

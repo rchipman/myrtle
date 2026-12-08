@@ -1226,6 +1226,57 @@ html .tr-pair[data-pick="KJV"] [data-tr="BSB"] {
   box-shadow: inset 0 0 0 1px var(--rule);
 }
 
+/* ---------- AI art off ----------
+   The reader turned AI-assisted art off (Settings; lib/ai-art.ts sets the
+   attribute before first paint). Every AI image is hidden by where it lives,
+   whichever component drew it, and the frame it sat in shows the hatched
+   "picture to come" slot instead. Openly licensed art is untouched. */
+html[data-ai-art="off"]
+  img:is(
+    [src*="/art/portraits/"],
+    [src*="art%2Fportraits%2F"],
+    [src*="/art/scenes/"],
+    [src*="art%2Fscenes%2F"],
+    [src*="/art/marks/"],
+    [src*="art%2Fmarks%2F"],
+    [src*="/art/covers/ai/"],
+    [src*="art%2Fcovers%2Fai%2F"]
+  ) {
+  visibility: hidden;
+}
+html[data-ai-art="off"]
+  :has(
+    > img:is(
+        [src*="/art/portraits/"],
+        [src*="art%2Fportraits%2F"],
+        [src*="/art/scenes/"],
+        [src*="art%2Fscenes%2F"],
+        [src*="/art/marks/"],
+        [src*="art%2Fmarks%2F"],
+        [src*="/art/covers/ai/"],
+        [src*="art%2Fcovers%2Fai%2F"]
+      )
+  ) {
+  background:
+    repeating-linear-gradient(
+      135deg,
+      color-mix(in srgb, var(--rule) 70%, transparent) 0 1px,
+      transparent 1px 7px
+    ),
+    var(--surface-sunken) !important;
+}
+/* Where a blank slot would only be noise (the home hero), the block goes. */
+html[data-ai-art="off"] [data-ai-art-hide] {
+  display: none !important;
+}
+/* AI-only content that has an openly licensed twin: one shows at a time. */
+html:not([data-ai-art="off"]) [data-ai-art-alt] {
+  display: none !important;
+}
+html[data-ai-art="off"] [data-ai-art-main] {
+  display: none !important;
+}
+
 /* Back from focus mode (/read/genesis#idea-…): the idea you were reading. */
 [data-here] > .idea-row,
 :target > .idea-row {

@@ -10,6 +10,7 @@ import {
   getPrefs,
   hasAnswered,
   parsePrefs,
+  setAiArt,
   setName,
 } from "./prefs";
 
@@ -46,8 +47,11 @@ describe("parsePrefs", () => {
       chosenAt: 5,
       dismissedAt: null,
       name: null,
+      aiArt: true,
     });
     expect(parsePrefs(JSON.stringify({ chosenAt: -1 })).chosenAt).toBeNull();
+    expect(parsePrefs(JSON.stringify({ aiArt: false })).aiArt).toBe(false);
+    expect(parsePrefs(JSON.stringify({ aiArt: "no" })).aiArt).toBe(true);
   });
 });
 
@@ -93,8 +97,17 @@ describe("prefs store", () => {
       chosenAt: 200,
       dismissedAt: null,
       name: null,
+      aiArt: true,
     });
     expect(JSON.parse(data.get(PREFS_KEY)!).mode).toBe("explore");
+  });
+  it("turns AI art off and back on, keeping the rest", () => {
+    setName("Rob");
+    setAiArt(false);
+    expect(getPrefs().aiArt).toBe(false);
+    expect(getPrefs().name).toBe("Rob");
+    setAiArt(true);
+    expect(getPrefs().aiArt).toBe(true);
   });
   it("remembers a dismissal without a choice", () => {
     dismissFirstVisit(300);

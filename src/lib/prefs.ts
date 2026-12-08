@@ -15,7 +15,9 @@
  */
 import { useSyncExternalStore } from "react";
 
-export const PREFS_KEY = "myrtle-prefs";
+import { PREFS_KEY } from "./ai-art";
+
+export { PREFS_KEY };
 
 export const MODES = ["path", "explore"] as const;
 export const FAMILIARITY = ["new", "basics", "well"] as const;
@@ -31,6 +33,12 @@ export type Prefs = {
   dismissedAt: number | null;
   /** What to call the reader, or null if they'd rather not say. */
   name: string | null;
+  /**
+   * Show AI-assisted illustrations (portraits, hero scenes, God's mark).
+   * Off, only openly licensed art shows and AI slots fall back to a
+   * placeholder or a Commons stand-in (Rob's family, 2026-12-07).
+   */
+  aiArt: boolean;
 };
 
 export const DEFAULT_PREFS: Prefs = Object.freeze({
@@ -39,6 +47,7 @@ export const DEFAULT_PREFS: Prefs = Object.freeze({
   chosenAt: null,
   dismissedAt: null,
   name: null,
+  aiArt: true,
 }) as Prefs;
 
 /** Longest name kept; anything longer is cut. */
@@ -86,6 +95,7 @@ export function parsePrefs(raw: string | null | undefined): Prefs {
     chosenAt: time(o.chosenAt),
     dismissedAt: time(o.dismissedAt),
     name: cleanName(o.name),
+    aiArt: o.aiArt !== false,
   };
 }
 
@@ -154,9 +164,25 @@ export function setName(name: string | null) {
   write({ ...getPrefs(), name: cleanName(name) });
 }
 
+/** Shows or hides AI-assisted art, at once, on every page. */
+export function setAiArt(on: boolean) {
+  write({ ...getPrefs(), aiArt: on });
+  applyAiArt(on);
+}
+
+/** The root attribute the CSS keys on (see globals.css, "AI art off"). */
+function applyAiArt(on: boolean) {
+  if (typeof document === "undefined") return;
+  if (on) delete document.documentElement.dataset.aiArt;
+  else document.documentElement.dataset.aiArt = "off";
+}
+
 export function subscribePrefs(onChange: () => void) {
   const onStorage = (e: StorageEvent) => {
-    if (e.key === null || e.key === PREFS_KEY) onChange();
+    if (e.key === null || e.key === PREFS_KEY) {
+      applyAiArt(getPrefs().aiArt);
+      onChange();
+    }
   };
   window.addEventListener(CHANGE_EVENT, onChange);
   window.addEventListener("storage", onStorage);
@@ -169,6 +195,11 @@ export function subscribePrefs(onChange: () => void) {
 /** The reader's prefs, or null on the server and during hydration. */
 export function usePrefs(): Prefs | null {
   return useSyncExternalStore(subscribePrefs, getPrefs, () => null);
+}
+
+/** Whether AI-assisted art shows (true on the server and before hydration). */
+export function useAiArt(): boolean {
+  return usePrefs()?.aiArt ?? true;
 }
 
 /** The reader's name, or null if not given (and on the server). */
