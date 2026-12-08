@@ -12,10 +12,14 @@ peaks under TARGET_TP, then encodes it as the beds are kept (96k mp3,
 Run it on the original download, not on a file already levelled: each pass
 through mp3 loses a little. The per-clip "gain" in data/audio/beds.json is
 then a matter of taste (a storm a touch louder), no longer a repair.
+
+It also says whether the clip sounds like music or a field recording, by
+measure, so a mislabelled clip is caught before it goes on the wrong layer.
 """
 
 import json
 import re
+import statistics
 import subprocess
 import sys
 
@@ -23,6 +27,33 @@ TARGET_I = -16.0  # LUFS, the same for music and the sound of the scene
 TARGET_LRA = 7.0  # LU: a loop with wide swings is gently compressed
 TARGET_TP = -1.5  # dBTP
 FADE = 2.0  # seconds, at each end when cut
+
+
+def character(path: str) -> str:
+    """Music or a field recording, measured rather than heard: music has a
+    few strong pitches (a high spectral crest, low entropy); surf, rain and
+    crowds spread their energy evenly (a low crest). Check it against the
+    clip's "kind" (Rob, 2026-12-08: a "sea" clip that was in fact music)."""
+    stats = subprocess.run(
+        ["ffmpeg", "-hide_banner", "-nostats", "-t", "120", "-i", path, "-af",
+         "aformat=channel_layouts=mono,"
+         "aspectralstats=win_size=4096:measure=entropy+crest,"
+         "ametadata=print:file=-", "-f", "null", "-"],
+        capture_output=True, text=True, check=True,
+    ).stdout
+    got: dict[str, list[float]] = {"entropy": [], "crest": []}
+    for k, v in re.findall(r"aspectralstats\.1\.(entropy|crest)=(\S+)", stats):
+        if v != "nan":
+            got[k].append(float(v))
+    crest = statistics.median(got["crest"])
+    entropy = statistics.median(got["entropy"])
+    if crest >= 80 and entropy < 0.45:
+        guess = "tonal: sounds like MUSIC"
+    elif crest < 60:
+        guess = "noise-like: sounds like a FIELD RECORDING"
+    else:
+        guess = "unclear: listen before choosing its kind"
+    return f"crest {crest:.0f}, entropy {entropy:.2f} ({guess})"
 
 
 def main() -> None:
@@ -60,7 +91,7 @@ def main() -> None:
          "-map_metadata", "-1", out],
         check=True,
     )
-    print(f"{out}: {m['input_i']} LUFS -> {TARGET_I}")
+    print(f"{out}: {m['input_i']} LUFS -> {TARGET_I}; {character(out)}")
 
 
 if __name__ == "__main__":
