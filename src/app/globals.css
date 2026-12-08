@@ -1227,11 +1227,14 @@ html .tr-pair[data-pick="KJV"] [data-tr="BSB"] {
 }
 
 /* ---------- AI art off ----------
-   The reader turned AI-assisted art off (Settings; lib/ai-art.ts sets the
-   attribute before first paint). Every AI image is hidden by where it lives,
-   whichever component drew it, and the frame it sat in shows the hatched
-   "picture to come" slot instead. Openly licensed art is untouched. */
-html[data-ai-art="off"]
+   The reader chose which AI-assisted art shows (Settings; lib/ai-art.ts sets
+   the attribute before first paint). "sketches" hides the finished AI art
+   but keeps the unfinished, faceless stand-ins (placeholder portraits, the
+   era covers in /art/covers/sketch/); "off" hides those too. A hidden image
+   is hidden by where it lives, whichever component drew it, and its frame
+   shows the hatched "picture to come" slot, or its kind icon where the
+   component gives one ([data-ai-art-icon]). Openly licensed art is untouched. */
+html[data-ai-art]
   img:is(
     [src*="/art/portraits/"],
     [src*="art%2Fportraits%2F"],
@@ -1239,12 +1242,24 @@ html[data-ai-art="off"]
     [src*="art%2Fscenes%2F"],
     [src*="/art/marks/"],
     [src*="art%2Fmarks%2F"],
-    [src*="/art/covers/ai/"],
-    [src*="art%2Fcovers%2Fai%2F"]
+    [src*="/art/covers/"],
+    [src*="art%2Fcovers%2F"]
+  ):not(
+    [src*="/portraits/placeholder-"],
+    [src*="portraits%2Fplaceholder-"],
+    [src*="/art/covers/sketch/"],
+    [src*="art%2Fcovers%2Fsketch%2F"]
+  ),
+html[data-ai-art="off"]
+  img:is(
+    [src*="/portraits/placeholder-"],
+    [src*="portraits%2Fplaceholder-"],
+    [src*="/art/covers/sketch/"],
+    [src*="art%2Fcovers%2Fsketch%2F"]
   ) {
   visibility: hidden;
 }
-html[data-ai-art="off"]
+html[data-ai-art]
   :has(
     > img:is(
         [src*="/art/portraits/"],
@@ -1253,8 +1268,22 @@ html[data-ai-art="off"]
         [src*="art%2Fscenes%2F"],
         [src*="/art/marks/"],
         [src*="art%2Fmarks%2F"],
-        [src*="/art/covers/ai/"],
-        [src*="art%2Fcovers%2Fai%2F"]
+        [src*="/art/covers/"],
+        [src*="art%2Fcovers%2F"]
+      ):not(
+        [src*="/portraits/placeholder-"],
+        [src*="portraits%2Fplaceholder-"],
+        [src*="/art/covers/sketch/"],
+        [src*="art%2Fcovers%2Fsketch%2F"]
+      )
+  ),
+html[data-ai-art="off"]
+  :has(
+    > img:is(
+        [src*="/portraits/placeholder-"],
+        [src*="portraits%2Fplaceholder-"],
+        [src*="/art/covers/sketch/"],
+        [src*="art%2Fcovers%2Fsketch%2F"]
       )
   ) {
   background:
@@ -1265,15 +1294,63 @@ html[data-ai-art="off"]
     ),
     var(--surface-sunken) !important;
 }
+/* The kind icon, drawn under the picture: shown only when the picture hides. */
+[data-ai-art-icon] {
+  display: none;
+}
+html[data-ai-art]
+  :has(
+    > img:is(
+        [src*="/art/portraits/"],
+        [src*="art%2Fportraits%2F"],
+        [src*="/art/scenes/"],
+        [src*="art%2Fscenes%2F"],
+        [src*="/art/marks/"],
+        [src*="art%2Fmarks%2F"],
+        [src*="/art/covers/"],
+        [src*="art%2Fcovers%2F"]
+      ):not(
+        [src*="/portraits/placeholder-"],
+        [src*="portraits%2Fplaceholder-"],
+        [src*="/art/covers/sketch/"],
+        [src*="art%2Fcovers%2Fsketch%2F"]
+      )
+  )
+  > [data-ai-art-icon],
+html[data-ai-art="off"]
+  :has(
+    > img:is(
+        [src*="/portraits/placeholder-"],
+        [src*="portraits%2Fplaceholder-"],
+        [src*="/art/covers/sketch/"],
+        [src*="art%2Fcovers%2Fsketch%2F"]
+      )
+  )
+  > [data-ai-art-icon] {
+  display: flex;
+}
+/* A finished AI portrait's stand-in sketch (portrait.tsx): only for
+   "sketches", where it covers the hidden painting and its icon. */
+[data-ai-art-standin] {
+  display: none;
+}
+html[data-ai-art="sketches"] [data-ai-art-standin] {
+  display: block;
+}
+html[data-ai-art="sketches"]
+  :has(> [data-ai-art-standin])
+  > [data-ai-art-icon] {
+  display: none !important;
+}
 /* Where a blank slot would only be noise (the home hero), the block goes. */
-html[data-ai-art="off"] [data-ai-art-hide] {
+html[data-ai-art] [data-ai-art-hide] {
   display: none !important;
 }
 /* AI-only content that has an openly licensed twin: one shows at a time. */
-html:not([data-ai-art="off"]) [data-ai-art-alt] {
+html:not([data-ai-art]) [data-ai-art-alt] {
   display: none !important;
 }
-html[data-ai-art="off"] [data-ai-art-main] {
+html[data-ai-art] [data-ai-art-main] {
   display: none !important;
 }
 

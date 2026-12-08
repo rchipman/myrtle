@@ -323,6 +323,86 @@
       "subject": "The Hand of God, as early Jewish and Christian art showed God without showing a face (the Dura-Europos synagogue, early church mosaics): a single strong hand reaching out of swirling clouds from the upper left toward the lower right, index finger extended as if about to give life, in the spirit of the reaching hand of Michelangelo's Creation of Adam but with no figure and no second hand. Golden light gathers at the fingertip. Sky behind in warm cream and pale gold.",
       "accent": "burnished gold",
       "style": "markStyle"
+    },
+    "cover-standin-hill-town": {
+      "accent": "olive green",
+      "aspect": "2:3",
+      "style": "coverStandInStyle",
+      "refs": [
+        "docs/art/candidates/placeholder-place-israel-1796576370512-1.png",
+        "docs/art/candidates/placeholder-place-roman-1796576397263-1.png"
+      ],
+      "subject": "A period stand-in cover for the books of early Israel (the time of the judges): a small stone village of flat-roofed houses on a terraced hilltop in the hill country of Canaan, olive trees and a threshing floor on the slope below, a winding path, wide sky."
+    },
+    "cover-standin-letters": {
+      "accent": "deep red",
+      "aspect": "2:3",
+      "style": "coverStandInStyle",
+      "refs": [
+        "docs/art/candidates/placeholder-place-israel-1796576370512-1.png",
+        "docs/art/candidates/placeholder-place-roman-1796576397263-1.png"
+      ],
+      "subject": "A period stand-in cover for the New Testament letters: a first-century writing table seen close, with a half-unrolled letter on papyrus, a reed pen, an inkpot and a small clay oil lamp, and through an open window behind it a Roman road running over hills toward a distant town. No people."
+    },
+    "cover-standin-wilderness": {
+      "accent": "desert ochre",
+      "aspect": "2:3",
+      "style": "coverStandInStyle",
+      "refs": [
+        "docs/art/candidates/placeholder-place-israel-1796576370512-1.png",
+        "docs/art/candidates/placeholder-place-roman-1796576397263-1.png"
+      ],
+      "subject": "A period stand-in cover for the books of Moses: a camp of dark goat-hair tents pitched in a wide desert valley at the foot of a tall rocky mountain, a few camels and sheep, a well, low evening sun."
+    },
+    "cover-standin-kingdom": {
+      "accent": "royal blue",
+      "aspect": "2:3",
+      "style": "coverStandInStyle",
+      "refs": [
+        "docs/art/candidates/placeholder-place-israel-1796576370512-1.png",
+        "docs/art/candidates/placeholder-place-roman-1796576397263-1.png"
+      ],
+      "subject": "A period stand-in cover for the books of the kings: the walled city of Jerusalem on its hill, the stone temple with its tall entrance porch at the top, terraced slopes and a valley below, olive trees, clear sky. No people."
+    },
+    "cover-standin-wisdom": {
+      "accent": "vine green",
+      "aspect": "2:3",
+      "style": "coverStandInStyle",
+      "refs": [
+        "docs/art/candidates/placeholder-place-israel-1796576370512-1.png",
+        "docs/art/candidates/placeholder-place-roman-1796576397263-1.png"
+      ],
+      "subject": "A period stand-in cover for the books of wisdom and song: a low stone wall with a grapevine and lilies in the foreground, a clay oil lamp and a rolled scroll resting on the wall, and beyond it a vineyard on terraced hills at sunrise. No people."
+    },
+    "cover-standin-prophets": {
+      "accent": "storm grey",
+      "aspect": "2:3",
+      "style": "coverStandInStyle",
+      "refs": [
+        "docs/art/candidates/placeholder-place-israel-1796576370512-1.png",
+        "docs/art/candidates/placeholder-place-roman-1796576397263-1.png"
+      ],
+      "subject": "A period stand-in cover for the prophets: one small robed figure, seen from far behind, standing on a rocky hilltop looking out over a walled city in the valley below, heavy clouds parting with a shaft of light."
+    },
+    "cover-standin-exile": {
+      "accent": "lapis blue",
+      "aspect": "2:3",
+      "style": "coverStandInStyle",
+      "refs": [
+        "docs/art/candidates/placeholder-place-israel-1796576370512-1.png",
+        "docs/art/candidates/placeholder-place-roman-1796576397263-1.png"
+      ],
+      "subject": "A period stand-in cover for the exile and return: in the far distance the stepped tower and walls of Babylon by a wide river with palm trees, and in the foreground a half-rebuilt stone city wall with scaffolding of poles, piles of cut stones and a few tiny workers seen from far away."
+    },
+    "cover-standin-galilee": {
+      "accent": "lake blue",
+      "aspect": "2:3",
+      "style": "coverStandInStyle",
+      "refs": [
+        "docs/art/candidates/placeholder-place-israel-1796576370512-1.png",
+        "docs/art/candidates/placeholder-place-roman-1796576397263-1.png"
+      ],
+      "subject": "A period stand-in cover for the gospels: the shore of the Sea of Galilee in the morning, two small wooden fishing boats drawn up on the stones with nets drying, gentle hills and a small lakeside town across the water. No people."
     }
   },
   "sceneStyleSuffix": "Style: hand-painted illustration matching the attached reference portraits exactly — simplified, slightly stylized figures built from bold flat-to-soft painted planes with only 3–4 tone steps per color, no photographic detail; strong clean silhouettes; rich warm saturated palette of ochre, terracotta, olive and gold with {ACCENT} as the focal accent; soft directional light. Composition: a wide cinematic scene with the key action centered and generous calm space around it (so it can be slowly panned and zoomed, and the center cropped), loosely painted inside a wide rectangular vignette whose brushed, painterly edges fade into a plain off-white canvas on all four sides. Characters who appear in the attached reference portraits must keep the same face, hair, clothing and accent color as in those references. Dignified, reverent, not cartoonish; historically grounded ancient Near Eastern settings, clothing and architecture. No halos, no text, no frame, no logo. Never depict God the Father as a figure.",
@@ -485,5 +565,6 @@
   "placeholderStyleSuffix": "Style: the SAME hand-painted medallion style as the attached references (flat-to-soft painted planes, rich warm ochre, terracotta, olive and gold palette, soft light from the left, round medallion with a brushed edge fading into plain off-white canvas, subject contained inside the circle), but this painting is UNFINISHED, as if the painter is still at work on it: loose blocked-in underpainting in warm sepia and ochre, visible charcoal drawing lines and construction marks, broad flat masses not yet refined, some areas of bare primed canvas left showing, edges sketchy. Muted, with {ACCENT} only as a faint first wash. No face details at all: where a face would be, only a smooth blank softly shaded oval with no eyes, no nose, no mouth, no eyebrows. Generic and anonymous, not any particular person. Dignified and calm, never eerie or creepy. No halo, no text, no frame, no logo. Square image.",
   "editSuffix": "Keep everything else in the attached image exactly the same: composition, brushwork, colours, hair, clothing, background. Square image.",
   "markStyle": "Style: hand-painted illustration built from bold flat-to-soft painted planes with only 3–4 tone steps per color; strong clean silhouette with softened edges; rich warm palette of ochre, cream and gold with {ACCENT} as the single accent; soft light. Centered inside a round circular medallion whose brushed edge fades into a plain off-white canvas, everything contained inside the circle. Reverent, quiet, not cartoonish. No person, no face, no body: only a hand. No halo, no text, no frame, no logo. Square image.\nMatch the painting style, palette, brushwork, medallion shape and framing of the attached reference images exactly. References are for style only.",
-  "coverStyle": "Style: a hand-painted book cover illustration matching the attached reference portraits exactly: simplified, slightly stylized forms built from bold flat-to-soft painted planes with only 3-4 tone steps per color, no photographic detail; strong clean silhouettes; rich warm saturated palette of ochre, terracotta, olive and gold with {ACCENT} as the single dominant accent; soft directional light. Composition: a tall portrait-format cover. One clear, iconic image of the book fills the whole frame, with every part of the main subject (figures, animals, boats, tails, buildings) kept in the upper 70 percent; the lower 30 percent continues the scene as simple ground, water or field, because a title plate will cover it later. Full bleed to all four edges, no border, no vignette. Any people are small in the scene, seen from a distance or from behind, historically grounded in the ancient Near East. Dignified, reverent, not cartoonish. Never show God as a figure: only light, cloud or symbols. No halo, no text, no letters, no title, no logo, no frame. Portrait 2:3 image.\nMatch the painting style, palette and brushwork of the attached reference images. References are for style only: do not copy their people or composition."
+  "coverStyle": "Style: a hand-painted book cover illustration matching the attached reference portraits exactly: simplified, slightly stylized forms built from bold flat-to-soft painted planes with only 3-4 tone steps per color, no photographic detail; strong clean silhouettes; rich warm saturated palette of ochre, terracotta, olive and gold with {ACCENT} as the single dominant accent; soft directional light. Composition: a tall portrait-format cover. One clear, iconic image of the book fills the whole frame, with every part of the main subject (figures, animals, boats, tails, buildings) kept in the upper 70 percent; the lower 30 percent continues the scene as simple ground, water or field, because a title plate will cover it later. Full bleed to all four edges, no border, no vignette. Any people are small in the scene, seen from a distance or from behind, historically grounded in the ancient Near East. Dignified, reverent, not cartoonish. Never show God as a figure: only light, cloud or symbols. No halo, no text, no letters, no title, no logo, no frame. Portrait 2:3 image.\nMatch the painting style, palette and brushwork of the attached reference images. References are for style only: do not copy their people or composition.",
+  "coverStandInStyle": "Style: the SAME hand-painted style as the attached references, and like them UNFINISHED, as if the painter is still at work on it: loose blocked-in underpainting in warm sepia and ochre, visible charcoal drawing lines and construction marks, broad flat masses not yet refined, some areas of bare primed canvas left showing, edges sketchy. Muted, with {ACCENT} only as a faint first wash. Composition: a tall portrait-format book cover, full bleed to all four edges (no round medallion, no circle, no border, no vignette). One calm, generic scene of the period fills the frame, kept in the upper 70 percent; the lower 30 percent continues as simple ground, because a title plate will cover it later. Generic and anonymous: no particular person or event. Any people are very small, seen from a distance or from behind, with no face details. Never show God as a figure. No halo, no text, no letters, no title, no logo, no frame. Portrait 2:3 image.\nReferences are for style only: do not copy their composition."
 }

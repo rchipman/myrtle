@@ -268,7 +268,7 @@ function NameSetting() {
 }
 
 /** Explorer (questions optional) or Scholar (questions pass a chapter). */
-/** Show or hide AI-assisted art (prefs.ts aiArt; also in Settings). */
+/** Which AI-assisted art shows (prefs.ts aiArt; also in Settings). */
 function AiArtToggle() {
   const on = useAiArt();
   return (
@@ -279,8 +279,9 @@ function AiArtToggle() {
     >
       {(
         [
-          [true, "Show"],
-          [false, "Hide"],
+          ["all", "All"],
+          ["sketches", "Sketches"],
+          ["off", "Off"],
         ] as const
       ).map(([v, label]) => (
         <button
@@ -289,9 +290,11 @@ function AiArtToggle() {
           role="radio"
           aria-checked={on === v}
           title={
-            v
+            v === "all"
               ? "Show every picture, AI-assisted illustrations included"
-              : "Only openly licensed art: paintings, photos and manuscripts"
+              : v === "sketches"
+                ? "Only the unfinished sketches that stand in for missing pictures, plus openly licensed art"
+                : "Only openly licensed art: paintings, photos and manuscripts"
           }
           onClick={() => setAiArt(v)}
           className={cn(

@@ -14,6 +14,7 @@ import {
   dismissFirstVisit,
   hasAnswered,
   setAiArt,
+  type AiArt,
   usePrefs,
   type Familiarity,
   type Mode,
@@ -167,11 +168,12 @@ export function PrefsRow() {
         "Pictures",
         "ai-art",
         [
-          ["on", "All art"],
+          ["all", "All art"],
+          ["sketches", "AI sketches only"],
           ["off", "No AI art"],
         ],
-        prefs.aiArt ? "on" : "off",
-        (v) => setAiArt(v === "on"),
+        prefs.aiArt,
+        (v) => setAiArt(v as AiArt),
       )}
     </div>
   );

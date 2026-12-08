@@ -34,12 +34,17 @@ export type Prefs = {
   /** What to call the reader, or null if they'd rather not say. */
   name: string | null;
   /**
-   * Show AI-assisted illustrations (portraits, hero scenes, God's mark).
-   * Off, only openly licensed art shows and AI slots fall back to a
-   * placeholder or a Commons stand-in (Rob's family, 2026-12-07).
+   * Which AI-assisted illustrations show (Rob's family, 2026-12-07; three
+   * ways, Rob, 2026-12-07): "all"; "sketches", only the unfinished faceless
+   * stand-ins (placeholder portraits, era covers), so the finished portraits,
+   * scenes and marks hide; or "off", openly licensed art only, with AI slots
+   * falling back to a kind icon, the hatched slot or a Commons twin.
    */
-  aiArt: boolean;
+  aiArt: AiArt;
 };
+
+export const AI_ART = ["all", "sketches", "off"] as const;
+export type AiArt = (typeof AI_ART)[number];
 
 export const DEFAULT_PREFS: Prefs = Object.freeze({
   mode: null,
@@ -47,7 +52,7 @@ export const DEFAULT_PREFS: Prefs = Object.freeze({
   chosenAt: null,
   dismissedAt: null,
   name: null,
-  aiArt: true,
+  aiArt: "all",
 }) as Prefs;
 
 /** Longest name kept; anything longer is cut. */
@@ -95,7 +100,8 @@ export function parsePrefs(raw: string | null | undefined): Prefs {
     chosenAt: time(o.chosenAt),
     dismissedAt: time(o.dismissedAt),
     name: cleanName(o.name),
-    aiArt: o.aiArt !== false,
+    // false is the old two-way "off"
+    aiArt: o.aiArt === false ? "off" : (pick(AI_ART, o.aiArt) ?? "all"),
   };
 }
 
@@ -164,17 +170,17 @@ export function setName(name: string | null) {
   write({ ...getPrefs(), name: cleanName(name) });
 }
 
-/** Shows or hides AI-assisted art, at once, on every page. */
-export function setAiArt(on: boolean) {
-  write({ ...getPrefs(), aiArt: on });
-  applyAiArt(on);
+/** Sets which AI-assisted art shows, at once, on every page. */
+export function setAiArt(v: AiArt) {
+  write({ ...getPrefs(), aiArt: v });
+  applyAiArt(v);
 }
 
 /** The root attribute the CSS keys on (see globals.css, "AI art off"). */
-function applyAiArt(on: boolean) {
+function applyAiArt(v: AiArt) {
   if (typeof document === "undefined") return;
-  if (on) delete document.documentElement.dataset.aiArt;
-  else document.documentElement.dataset.aiArt = "off";
+  if (v === "all") delete document.documentElement.dataset.aiArt;
+  else document.documentElement.dataset.aiArt = v;
 }
 
 export function subscribePrefs(onChange: () => void) {
@@ -197,9 +203,9 @@ export function usePrefs(): Prefs | null {
   return useSyncExternalStore(subscribePrefs, getPrefs, () => null);
 }
 
-/** Whether AI-assisted art shows (true on the server and before hydration). */
-export function useAiArt(): boolean {
-  return usePrefs()?.aiArt ?? true;
+/** Which AI-assisted art shows ("all" on the server and before hydration). */
+export function useAiArt(): AiArt {
+  return usePrefs()?.aiArt ?? "all";
 }
 
 /** The reader's name, or null if not given (and on the server). */

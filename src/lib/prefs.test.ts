@@ -47,11 +47,14 @@ describe("parsePrefs", () => {
       chosenAt: 5,
       dismissedAt: null,
       name: null,
-      aiArt: true,
+      aiArt: "all",
     });
     expect(parsePrefs(JSON.stringify({ chosenAt: -1 })).chosenAt).toBeNull();
-    expect(parsePrefs(JSON.stringify({ aiArt: false })).aiArt).toBe(false);
-    expect(parsePrefs(JSON.stringify({ aiArt: "no" })).aiArt).toBe(true);
+    expect(parsePrefs(JSON.stringify({ aiArt: false })).aiArt).toBe("off");
+    expect(parsePrefs(JSON.stringify({ aiArt: "sketches" })).aiArt).toBe(
+      "sketches",
+    );
+    expect(parsePrefs(JSON.stringify({ aiArt: "no" })).aiArt).toBe("all");
   });
 });
 
@@ -97,17 +100,17 @@ describe("prefs store", () => {
       chosenAt: 200,
       dismissedAt: null,
       name: null,
-      aiArt: true,
+      aiArt: "all",
     });
     expect(JSON.parse(data.get(PREFS_KEY)!).mode).toBe("explore");
   });
   it("turns AI art off and back on, keeping the rest", () => {
     setName("Rob");
-    setAiArt(false);
-    expect(getPrefs().aiArt).toBe(false);
+    setAiArt("off");
+    expect(getPrefs().aiArt).toBe("off");
     expect(getPrefs().name).toBe("Rob");
-    setAiArt(true);
-    expect(getPrefs().aiArt).toBe(true);
+    setAiArt("all");
+    expect(getPrefs().aiArt).toBe("all");
   });
   it("remembers a dismissal without a choice", () => {
     dismissFirstVisit(300);

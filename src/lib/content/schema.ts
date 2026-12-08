@@ -473,6 +473,11 @@ export const PortraitAsset = z.object({
   id: Id,
   entity: z.string().regex(/^(person|place|object|theme):[a-z0-9-]+$/),
   kind: EntityKind,
+  /**
+   * The stand-in medallion that replaces this painting when the reader keeps
+   * only the AI sketches (its entity's `placeholder`; Rob, 2026-12-07).
+   */
+  standIn: z.enum(PLACEHOLDER_KINDS).optional(),
   source: z.string(),
   accent: z.string().regex(/^#[0-9a-fA-F]{6}$/),
   accentName: z.string(),
