@@ -1,0 +1,26 @@
+{
+  "id": "courier",
+  "kind": "role",
+  "placeholder": "man",
+  "term": "courier",
+  "forms": ["couriers"],
+  "summary": "A royal messenger. Persia's couriers rode in relays along royal roads, changing horses at stations, and could cross the empire in days.",
+  "body": [
+    "Haman's decree and then Mordecai's went out by couriers to every province (Esther 3:13-15; 8:10, 14). The second time they rode swift horses bred from the royal mares, hurried on by the king's command.",
+    "The Persian royal post had stations about a day's ride apart, each with fresh horses and riders. On the Royal Road from Sardis to Susa, a message could travel about 2,700 kilometers in about nine days. Herodotus praised these riders, and his words are carved on a New York post office."
+  ],
+  "refs": ["Esth 3:13-15", "Esth 8:10", "Esth 8:14"],
+  "claims": [
+    {
+      "text": "Couriers carried the king's decrees to all the provinces, the second time on swift royal horses.",
+      "certainty": "scripture",
+      "refs": ["Esth 3:13", "Esth 8:10", "Esth 8:14"]
+    },
+    {
+      "text": "The Persian royal relay service had stations about a day's ride apart along the Royal Road, about 2,700 km from Sardis to Susa, which messages crossed in about nine days.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-angarium"]
+    }
+  ],
+  "status": "draft"
+}

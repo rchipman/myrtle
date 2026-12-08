@@ -1,0 +1,54 @@
+{
+  "id": "the-queen-who-said-no-quiz",
+  "idea": "the-queen-who-said-no",
+  "book": "esther",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "How long did the king display the riches of his kingdom?",
+      "choices": ["7 days", "40 days", "180 days", "3 years"],
+      "answer": 2,
+      "explanation": "for a full 180 days",
+      "ref": "Esth 1:4",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What did Queen Vashti do when the king sent for her?",
+      "choices": [
+        "She came at once",
+        "She refused to come",
+        "She sent her maids instead",
+        "She fled the city"
+      ],
+      "answer": 1,
+      "explanation": "Queen Vashti, however, refused to come",
+      "ref": "Esth 1:12",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "Who advised the king to remove Vashti?",
+      "choices": ["Haman", "Mordecai", "Memucan", "Hegai"],
+      "answer": 2,
+      "explanation": "the king did as Memucan advised",
+      "ref": "Esth 1:21",
+      "page": 3
+    },
+    {
+      "id": "q4",
+      "prompt": "In what language were the king's letters sent?",
+      "choices": [
+        "Only in Persian",
+        "Only in Aramaic",
+        "In Greek",
+        "Each people in their own language"
+      ],
+      "answer": 3,
+      "explanation": "to each people in their own language",
+      "ref": "Esth 1:22",
+      "page": 4
+    }
+  ],
+  "status": "draft"
+}

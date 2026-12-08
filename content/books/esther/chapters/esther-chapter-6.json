@@ -1,0 +1,47 @@
+{
+  "id": "esther-chapter-6",
+  "book": "esther",
+  "chapter": 6,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What had been done for Mordecai for saving the king?",
+      "choices": [
+        "He was given gold",
+        "Nothing had been done",
+        "He was made a prince",
+        "He was given a house"
+      ],
+      "answer": 1,
+      "explanation": "Nothing has been done for him",
+      "ref": "Esth 6:3"
+    },
+    {
+      "id": "q2",
+      "prompt": "What did Haman suggest the honored man should wear?",
+      "choices": [
+        "A royal robe the king has worn",
+        "A suit of armor",
+        "A crown of olive",
+        "White linen"
+      ],
+      "answer": 0,
+      "explanation": "have them bring a royal robe that the king himself has worn",
+      "ref": "Esth 6:8"
+    },
+    {
+      "id": "q3",
+      "prompt": "How did Haman go home after honoring Mordecai?",
+      "choices": [
+        "Riding in triumph",
+        "Rushing, with his head covered in grief",
+        "With his sons",
+        "Singing"
+      ],
+      "answer": 1,
+      "explanation": "Haman rushed home, with his head covered in grief",
+      "ref": "Esth 6:12"
+    }
+  ],
+  "status": "draft"
+}

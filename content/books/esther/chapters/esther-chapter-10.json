@@ -1,0 +1,42 @@
+{
+  "id": "esther-chapter-10",
+  "book": "esther",
+  "chapter": 10,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What did King Xerxes impose on the land?",
+      "choices": ["A new law of the Medes", "Tribute", "A fast", "A census"],
+      "answer": 1,
+      "explanation": "imposed tribute",
+      "ref": "Esth 10:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "Where were Mordecai's deeds recorded?",
+      "choices": [
+        "In the Book of the Chronicles of the Kings of Media and Persia",
+        "On the walls of Susa",
+        "In the Law of Moses",
+        "Nowhere"
+      ],
+      "answer": 0,
+      "explanation": "Book of the Chronicles of the Kings of Media and Persia",
+      "ref": "Esth 10:2"
+    },
+    {
+      "id": "q3",
+      "prompt": "How did Mordecai stand among the Jews?",
+      "choices": [
+        "He was feared and avoided",
+        "He was preeminent and highly favored",
+        "He was forgotten",
+        "He was rejected"
+      ],
+      "answer": 1,
+      "explanation": "preeminent among the Jews and highly favored by his many kinsmen",
+      "ref": "Esth 10:3"
+    }
+  ],
+  "status": "draft"
+}

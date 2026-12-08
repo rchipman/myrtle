@@ -1,0 +1,54 @@
+{
+  "id": "esther-names-her-enemy-quiz",
+  "idea": "esther-names-her-enemy",
+  "book": "esther",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What did Esther ask the king for at the second banquet?",
+      "choices": [
+        "Haman's estate",
+        "Her life and the lives of her people",
+        "Half the kingdom",
+        "A new palace"
+      ],
+      "answer": 1,
+      "explanation": "grant me my life as my petition, and the lives of my people as my request",
+      "ref": "Esth 7:3",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "Whom did Esther name as the enemy?",
+      "choices": ["Memucan", "Harbonah", "Haman", "Bigthan"],
+      "answer": 2,
+      "explanation": "The adversary and enemy is this wicked man",
+      "ref": "Esth 7:6",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "Where did the king go in his fury?",
+      "choices": [
+        "To the palace garden",
+        "To the throne room",
+        "To the king's gate",
+        "To the treasury"
+      ],
+      "answer": 0,
+      "explanation": "went to the palace garden",
+      "ref": "Esth 7:7",
+      "page": 3
+    },
+    {
+      "id": "q4",
+      "prompt": "Who told the king about the gallows at Haman's house?",
+      "choices": ["Esther", "Mordecai", "Harbonah", "Zeresh"],
+      "answer": 2,
+      "explanation": "Then Harbonah, one of the eunuchs attending the king, said",
+      "ref": "Esth 7:9",
+      "page": 4
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,30 @@
+{
+  "cues": [
+    {
+      "at": "1",
+      "to": "word:tribute"
+    },
+    {
+      "at": "2-3",
+      "to": "name:mordecai"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-3",
+      "title": "Mordecai the great",
+      "place": "susa",
+      "cast": ["ahasuerus"],
+      "notes": [
+        {
+          "at": "2",
+          "text": "No book called the Chronicles of the Kings of Media and Persia has survived, though Persian scribes kept many records."
+        },
+        {
+          "at": "3",
+          "text": "The book ends not with Esther but with Mordecai, a Jew in high office who seeks his people's good, like Joseph and Daniel before him."
+        }
+      ]
+    }
+  ]
+}

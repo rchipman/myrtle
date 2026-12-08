@@ -1,0 +1,79 @@
+{
+  "kind": "person",
+  "id": "esther",
+  "name": "Esther",
+  "say": {
+    "respell": "ES-ter"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "אֶסְתֵּר",
+    "translit": "Ester",
+    "meaning": "probably from Ishtar, or a Persian word for star"
+  },
+  "aliases": ["Hadassah", "Queen Esther"],
+  "placeholder": "woman",
+  "summary": "A Jewish orphan raised by her cousin Mordecai in Susa who became queen of Persia. She risked her life to go to the king unsummoned and saved her people from Haman's decree.",
+  "claims": [
+    {
+      "text": "Esther, also called Hadassah, was an orphan raised by her cousin Mordecai as his own daughter.",
+      "certainty": "scripture",
+      "refs": ["Esth 2:7"]
+    },
+    {
+      "text": "Chosen as queen in place of Vashti, she kept her Jewish family secret on Mordecai's advice.",
+      "certainty": "scripture",
+      "refs": ["Esth 2:10", "Esth 2:17"]
+    },
+    {
+      "text": "She went to the king unsummoned, saying if I perish, I perish, and at her second banquet named Haman as her people's enemy.",
+      "certainty": "scripture",
+      "refs": ["Esth 4:16", "Esth 7:3-6"]
+    },
+    {
+      "text": "With Mordecai she wrote with full authority to confirm the days of Purim.",
+      "certainty": "scripture",
+      "refs": ["Esth 9:29-32"]
+    },
+    {
+      "text": "Hadassah is Hebrew for myrtle. A shrine in Hamadan, Iran, is honored as the tomb of Esther and Mordecai, and Iran's Jews have been called Esther's children.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-esther", "wikipedia-tomb-of-esther-and-mordechai"]
+    },
+    {
+      "text": "Was Esther a historical queen?",
+      "certainty": "debated",
+      "sources": ["wikipedia-esther", "wikipedia-book-of-esther"],
+      "positions": [
+        {
+          "label": "A real queen",
+          "text": "Tremper Longman, Raymond Dillard and Karen Jobes think the book's historical problems can be answered, and Joyce Baldwin reads it as accurate history.",
+          "sources": ["wikipedia-book-of-esther"]
+        },
+        {
+          "label": "A figure of story",
+          "text": "Many historians note that Persian kings married within seven noble families, that Herodotus names Xerxes' queen as Amestris, and that no Persian record mentions Esther.",
+          "sources": ["wikipedia-esther", "wikipedia-book-of-esther"]
+        }
+      ]
+    },
+    {
+      "text": "The Eastern Orthodox Church honors Esther as a saint on the Sunday before Christmas.",
+      "certainty": "tradition",
+      "sources": ["wikipedia-esther"]
+    }
+  ],
+  "tags": {
+    "passages": [
+      "Esth 2:7-18",
+      "Esth 4:1-17",
+      "Esth 5:1-8",
+      "Esth 7:1-10",
+      "Esth 9:29-32"
+    ],
+    "people": ["mordecai", "ahasuerus", "haman", "vashti"],
+    "places": ["susa", "persia"],
+    "themes": ["providence", "loyalty", "hope"]
+  },
+  "status": "draft"
+}

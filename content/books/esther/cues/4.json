@@ -1,0 +1,65 @@
+{
+  "cues": [
+    {
+      "at": "1-3",
+      "to": "word:sackcloth"
+    },
+    {
+      "at": "4-12",
+      "to": "name:hathach"
+    },
+    {
+      "at": "13-14",
+      "to": "idea:for-such-a-time-as-this"
+    },
+    {
+      "at": "15-17",
+      "to": "event:esther-fasts"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-3",
+      "title": "Mourning in Susa",
+      "place": "susa",
+      "notes": [
+        {
+          "at": "3",
+          "text": "The decree took weeks to reach the farthest provinces. Each community heard it on its own day and began to mourn."
+        }
+      ]
+    },
+    {
+      "at": "4-12",
+      "title": "Messages through Hathach",
+      "place": "susa",
+      "cast": ["esther", "mordecai"],
+      "notes": [
+        {
+          "at": "4",
+          "text": "Esther's maids and eunuchs knew of her bond with Mordecai, though no one at court yet knew she was a Jew."
+        },
+        {
+          "at": "11",
+          "text": "Greek writers describe the same rule. Herodotus says no one could go in to the Persian king without being announced."
+        }
+      ]
+    },
+    {
+      "at": "13-17",
+      "title": "If I perish, I perish",
+      "place": "susa",
+      "cast": ["esther", "mordecai"],
+      "notes": [
+        {
+          "at": "16",
+          "text": "Esther's three days of fasting run into the Passover season, since the decree was sent on 13 Nisan."
+        },
+        {
+          "at": "17",
+          "text": "This verse turns the story. Until now Esther obeyed Mordecai. From here on he does what she commands."
+        }
+      ]
+    }
+  ]
+}

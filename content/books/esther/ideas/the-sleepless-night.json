@@ -1,0 +1,87 @@
+{
+  "id": "the-sleepless-night",
+  "book": "esther",
+  "arc": "the-banquets",
+  "order": 8,
+  "title": "The king cannot sleep",
+  "body": [
+    "That night the king could not sleep, so he had the royal chronicles brought and read to him. There it was: Mordecai had exposed the two eunuchs who plotted to kill the king. What honor had Mordecai received for this, the king asked. Nothing at all, said his attendants.",
+    "Just then Haman walked into the outer court, come to ask for Mordecai's hanging. The king asked him what should be done for the man the king delighted to honor. Sure the king meant him, Haman described a royal robe, a horse the king had ridden with a royal crest on its head, and a noble prince to lead him through the city square.",
+    "“Hurry,” said the king, “and do just as you proposed” for Mordecai the Jew. So Haman dressed his enemy in the royal robe and led him on the horse through the square, calling out the king's words of honor before him.",
+    "Haman hurried home with his head covered in grief. His advisers and his wife Zeresh told him that if Mordecai was Jewish, Haman would not win against him but would surely fall. While they were still speaking, the king's eunuchs came to rush him to Esther's banquet."
+  ],
+  "heads": [
+    "The man the king delights to honor",
+    "Haman leads the horse",
+    "The fall has begun"
+  ],
+  "verses": ["Esth 6:1-3", "Esth 6:4-9", "Esth 6:10-11", "Esth 6:12-14"],
+  "deeper": [
+    "The book never says why the king could not sleep. In the Talmud (Megillah 15b), Rabbi Tanhum reads the verse as also speaking of another king, saying the sleep of the King of the universe was disturbed. Rava answers that it means just what it says, King Ahasuerus.",
+    "This chapter is the hinge of the story. Its honors echo Joseph's, whom Pharaoh dressed in fine robes and paraded in a chariot with men calling out before him (Genesis 41:42-43).",
+    "The line in the chronicles from chapter 2 pays off here, on the very night before Haman meant to ask for Mordecai's death. The book does not explain the timing. It only tells it."
+  ],
+  "quotes": [
+    {
+      "ref": "Esth 6:1",
+      "translation": "BSB",
+      "text": "That night sleep escaped the king; so he ordered the Book of Records, the Chronicles, to be brought in and read to him."
+    },
+    {
+      "ref": "Esth 6:6",
+      "translation": "BSB",
+      "text": "What should be done for the man whom the king is delighted to honor?” Now Haman thought to himself, “Whom would the king be delighted to honor more than me?"
+    },
+    {
+      "ref": "Esth 6:11",
+      "translation": "BSB",
+      "text": "So Haman took the robe and the horse, arrayed Mordecai, and paraded him through the city square, crying out before him, “This is what is done for the man whom the king is delighted to honor!"
+    }
+  ],
+  "whereToRead": ["Esth 6:1-14", "Gen 41:41-43", "Esth 2:21-23"],
+  "claims": [
+    {
+      "text": "Sleepless, the king had the chronicles read and learned Mordecai had never been honored for exposing the plot.",
+      "certainty": "scripture",
+      "refs": ["Esth 6:1-3"]
+    },
+    {
+      "text": "Thinking the king meant him, Haman proposed a royal robe and horse, and was ordered to honor Mordecai that way.",
+      "certainty": "scripture",
+      "refs": ["Esth 6:6-11"]
+    },
+    {
+      "text": "Haman's wife Zeresh and his advisers told him he would surely fall before Mordecai.",
+      "certainty": "scripture",
+      "refs": ["Esth 6:13"]
+    },
+    {
+      "text": "Who could not sleep?",
+      "certainty": "debated",
+      "sources": ["talmud-megillah-15b"],
+      "positions": [
+        {
+          "label": "The King of the universe",
+          "text": "Rabbi Tanhum in the Talmud says the verse hints that God's sleep was disturbed, and others there say the angels and the Jewish people could not sleep.",
+          "sources": ["talmud-megillah-15b"]
+        },
+        {
+          "label": "King Ahasuerus",
+          "text": "Rava in the same passage says the verse means the king's sleep, just as it reads.",
+          "sources": ["talmud-megillah-15b"]
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "passages": ["Esth 6:1-14"],
+    "people": ["ahasuerus", "haman", "mordecai", "zeresh", "joseph"],
+    "places": ["susa"],
+    "themes": ["providence"]
+  },
+  "card": {
+    "summary": "On a sleepless night the king learns Mordecai was never rewarded. By morning Haman must lead his enemy through the square in royal robes.",
+    "quote": 2
+  },
+  "status": "draft"
+}

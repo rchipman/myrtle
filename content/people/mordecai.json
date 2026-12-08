@@ -1,0 +1,90 @@
+{
+  "kind": "person",
+  "id": "mordecai",
+  "name": "Mordecai",
+  "say": {
+    "respell": "MOR-duh-ky"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "מׇרְדֳּכַי",
+    "translit": "Mordekhai",
+    "meaning": "probably from the Babylonian god Marduk"
+  },
+  "aliases": ["Mordecai the Jew"],
+  "placeholder": "man",
+  "summary": "A Jew of the tribe of Benjamin at Susa who raised his cousin Esther. He would not bow to Haman, urged Esther to plead for her people, and rose to be second only to the king.",
+  "claims": [
+    {
+      "text": "Mordecai son of Jair, a Benjamite descended from Kish, lived in the citadel of Susa and raised his cousin Esther.",
+      "certainty": "scripture",
+      "refs": ["Esth 2:5-7"]
+    },
+    {
+      "text": "He exposed a plot to kill the king, and the deed was written in the royal chronicles.",
+      "certainty": "scripture",
+      "refs": ["Esth 2:21-23"]
+    },
+    {
+      "text": "He would not bow down to Haman, and he urged Esther to go to the king for such a time as this.",
+      "certainty": "scripture",
+      "refs": ["Esth 3:2", "Esth 4:13-14"]
+    },
+    {
+      "text": "He received the king's signet ring, wrote the decree that let the Jews defend themselves, and sent the letters founding Purim.",
+      "certainty": "scripture",
+      "refs": ["Esth 8:2", "Esth 8:9-10", "Esth 9:20-22"]
+    },
+    {
+      "text": "Is Mordecai the Marduka of the Persepolis tablets?",
+      "certainty": "debated",
+      "sources": ["wikipedia-mordecai"],
+      "positions": [
+        {
+          "label": "Perhaps",
+          "text": "Some scholars link him to an official named Marduka, a name that appears in about 30 tablets from the time of Darius and Xerxes.",
+          "sources": [
+            "wikipedia-mordecai",
+            "wikipedia-persepolis-administrative-archives"
+          ]
+        },
+        {
+          "label": "Only the name",
+          "text": "Others say the name was common and the link cannot be shown.",
+          "sources": ["wikipedia-mordecai"]
+        }
+      ]
+    },
+    {
+      "text": "Was Mordecai, or his great-grandfather, carried off with Jeconiah?",
+      "certainty": "debated",
+      "sources": ["wikipedia-book-of-esther"],
+      "positions": [
+        {
+          "label": "Mordecai",
+          "text": "Read plainly, Esther 2:6 says Mordecai himself was taken in 597 BC, which would make him very old under Xerxes, as Michael Coogan notes.",
+          "sources": ["wikipedia-book-of-esther"]
+        },
+        {
+          "label": "Kish",
+          "text": "Others read the verse as speaking of his ancestor Kish, which removes the problem.",
+          "sources": ["wikipedia-book-of-esther"]
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "passages": [
+      "Esth 2:5-7",
+      "Esth 2:19-23",
+      "Esth 3:2-6",
+      "Esth 4:1-17",
+      "Esth 6:10-11",
+      "Esth 10:1-3"
+    ],
+    "people": ["esther", "haman", "ahasuerus", "saul", "jehoiachin"],
+    "places": ["susa", "jerusalem"],
+    "themes": ["providence", "loyalty"]
+  },
+  "status": "draft"
+}

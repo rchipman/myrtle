@@ -1,0 +1,73 @@
+{
+  "cues": [
+    {
+      "at": "1-2",
+      "to": "name:ahasuerus"
+    },
+    {
+      "at": "3-9",
+      "to": "event:the-kings-feast"
+    },
+    {
+      "at": "10-12",
+      "to": "idea:the-queen-who-said-no"
+    },
+    {
+      "at": "13-20",
+      "to": "name:memucan"
+    },
+    {
+      "at": "21-22",
+      "to": "event:vashti-refuses"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-9",
+      "title": "The king's great feast",
+      "place": "susa",
+      "notes": [
+        {
+          "at": "1",
+          "text": "Xerxes is the Greek form of the king's Persian name. The Hebrew Ahasuerus comes from the same name, Xšayārša."
+        },
+        {
+          "at": "2",
+          "text": "Susa had been a royal city of Elam long before the Persians. Darius I built a great palace there, and Xerxes carried on the work."
+        },
+        {
+          "at": "6",
+          "text": "The colors here, white, blue and purple, were royal colors. Glazed brick panels from the palace at Susa still show the king's guards in bright robes."
+        }
+      ]
+    },
+    {
+      "at": "10-12",
+      "title": "Vashti refuses",
+      "place": "susa",
+      "cast": ["vashti"],
+      "notes": [
+        {
+          "at": "10",
+          "text": "The seven eunuchs are named one by one, as are the seven wise men in verse 14. The book loves lists of Persian names and numbers."
+        }
+      ]
+    },
+    {
+      "at": "13-22",
+      "title": "A law for every household",
+      "place": "susa",
+      "cast": ["memucan"],
+      "notes": [
+        {
+          "at": "14",
+          "text": "The seven princes who saw the king's face may echo a real Persian custom. Greek writers say seven noble families stood closest to the Persian throne."
+        },
+        {
+          "at": "19",
+          "text": "A law of Persia and Media that cannot be repealed comes back twice: here, and when Haman's decree must be answered rather than undone."
+        }
+      ]
+    }
+  ]
+}

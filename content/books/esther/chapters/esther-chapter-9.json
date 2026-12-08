@@ -1,0 +1,42 @@
+{
+  "id": "esther-chapter-9",
+  "book": "esther",
+  "chapter": 9,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "On which day of Adar did the fighting take place in the provinces?",
+      "choices": [
+        "The first",
+        "The thirteenth",
+        "The twentieth",
+        "The thirtieth"
+      ],
+      "answer": 1,
+      "explanation": "On the thirteenth day of the twelfth month",
+      "ref": "Esth 9:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "Why did the officials help the Jews?",
+      "choices": [
+        "They were paid",
+        "The fear of Mordecai had fallen on them",
+        "Haman ordered it",
+        "They were Jews themselves"
+      ],
+      "answer": 1,
+      "explanation": "because the fear of Mordecai had fallen upon them",
+      "ref": "Esth 9:3"
+    },
+    {
+      "id": "q3",
+      "prompt": "What was the name given to these days?",
+      "choices": ["Passover", "Purim", "Booths", "Hanukkah"],
+      "answer": 1,
+      "explanation": "these days are called Purim",
+      "ref": "Esth 9:26"
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,59 @@
+{
+  "id": "an-orphan-becomes-queen-quiz",
+  "idea": "an-orphan-becomes-queen",
+  "book": "esther",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What was Esther's Hebrew name?",
+      "choices": ["Hannah", "Hadassah", "Huldah", "Hagar"],
+      "answer": 1,
+      "explanation": "Hadassah (that is, Esther)",
+      "ref": "Esth 2:7",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "How was Mordecai related to Esther?",
+      "choices": [
+        "He was her father",
+        "He was her uncle",
+        "She was his uncle's daughter",
+        "He was her husband"
+      ],
+      "answer": 2,
+      "explanation": "the daughter of his uncle",
+      "ref": "Esth 2:7",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "What did Mordecai tell Esther not to reveal?",
+      "choices": [
+        "Her people and her lineage",
+        "Her age",
+        "Her beauty treatments",
+        "Her plans to leave"
+      ],
+      "answer": 0,
+      "explanation": "Esther did not reveal her people or her lineage",
+      "ref": "Esth 2:10",
+      "page": 3
+    },
+    {
+      "id": "q4",
+      "prompt": "What did the king do for Esther?",
+      "choices": [
+        "Sent her home",
+        "Placed the royal crown on her head",
+        "Gave her a province",
+        "Made her his scribe"
+      ],
+      "answer": 1,
+      "explanation": "So he placed the royal crown upon her head",
+      "ref": "Esth 2:17",
+      "page": 4
+    }
+  ],
+  "status": "draft"
+}

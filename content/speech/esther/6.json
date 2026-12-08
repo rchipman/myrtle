@@ -1,0 +1,112 @@
+{
+  "book": "esther",
+  "chapter": 6,
+  "quotes": [
+    {
+      "id": "q1",
+      "from": [3, 19],
+      "to": [3, 86],
+      "text": "“What honor or dignity has been bestowed on Mordecai for this act?”",
+      "checked": true,
+      "who": "ahasuerus"
+    },
+    {
+      "id": "q2",
+      "from": [3, 87],
+      "to": [3, 119],
+      "text": "“Nothing has been done for him,”",
+      "checked": true,
+      "label": "the king's attendants"
+    },
+    {
+      "id": "q3",
+      "from": [4, 0],
+      "to": [4, 22],
+      "text": "“Who is in the court?”",
+      "checked": true,
+      "who": "ahasuerus"
+    },
+    {
+      "id": "q4",
+      "from": [5, 39],
+      "to": [5, 79],
+      "text": "“Haman is there, standing in the court.”",
+      "checked": true,
+      "label": "the king's attendants"
+    },
+    {
+      "id": "q5",
+      "from": [5, 80],
+      "to": [5, 95],
+      "text": "“Bring him in,”",
+      "checked": true,
+      "who": "ahasuerus"
+    },
+    {
+      "id": "q6",
+      "from": [6, 39],
+      "to": [6, 109],
+      "text": "“What should be done for the man whom the king is delighted to honor?”",
+      "checked": true,
+      "who": "ahasuerus"
+    },
+    {
+      "id": "q7",
+      "from": [6, 140],
+      "to": [6, 197],
+      "text": "“Whom would the king be delighted to honor more than me?”",
+      "checked": true,
+      "who": "haman",
+      "note": "Haman's thought, not spoken aloud."
+    },
+    {
+      "id": "q8",
+      "from": [7, 25],
+      "to": [9, 277],
+      "text": "“For the man whom the king is delighted to honor, have them bring a royal robe that the king himself has worn and a horse on which the king himself has ridden—one with a royal crest placed on its head. Let the robe and the horse be entrusted to one of the king’s most noble princes. Let them array the man the king wants to honor and parade him on the horse through the city square, proclaiming before him, ‘This is what is done for the man whom the king is delighted to honor!’”",
+      "checked": true,
+      "who": "haman"
+    },
+    {
+      "id": "q9",
+      "from": [9, 205],
+      "to": [9, 276],
+      "text": "‘This is what is done for the man whom the king is delighted to honor!’",
+      "checked": true,
+      "within": "q8",
+      "label": "the herald Haman proposes"
+    },
+    {
+      "id": "q10",
+      "from": [10, 0],
+      "to": [10, 8],
+      "text": "“Hurry,”",
+      "checked": true,
+      "who": "ahasuerus"
+    },
+    {
+      "id": "q11",
+      "from": [10, 33],
+      "to": [10, 196],
+      "text": "“and do just as you proposed. Take the robe and the horse to Mordecai the Jew, who is sitting at the king’s gate. Do not neglect anything that you have suggested.”",
+      "checked": true,
+      "who": "ahasuerus"
+    },
+    {
+      "id": "q12",
+      "from": [11, 120],
+      "to": [11, 191],
+      "text": "“This is what is done for the man whom the king is delighted to honor!”",
+      "checked": true,
+      "who": "haman"
+    },
+    {
+      "id": "q13",
+      "from": [13, 123],
+      "to": [13, 258],
+      "text": "“Since Mordecai, before whom your downfall has begun, is Jewish, you will not prevail against him—for surely you will fall before him.”",
+      "checked": true,
+      "label": "Zeresh and Haman's advisers"
+    }
+  ]
+}

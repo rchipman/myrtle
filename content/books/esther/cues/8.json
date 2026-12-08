@@ -1,0 +1,62 @@
+{
+  "cues": [
+    {
+      "at": "1-2",
+      "to": "word:signet-ring"
+    },
+    {
+      "at": "3-6",
+      "to": "idea:the-day-turned-around"
+    },
+    {
+      "at": "7-14",
+      "to": "word:courier"
+    },
+    {
+      "at": "15-17",
+      "to": "event:mordecai-in-royal-robes"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-6",
+      "title": "Esther pleads again",
+      "place": "susa",
+      "cast": ["esther", "mordecai", "ahasuerus"],
+      "notes": [
+        {
+          "at": "1",
+          "text": "Haman's estate meant his house and all his goods. The book does not say what became of Zeresh."
+        }
+      ]
+    },
+    {
+      "at": "7-14",
+      "title": "A second decree",
+      "place": "susa",
+      "cast": ["mordecai"],
+      "notes": [
+        {
+          "at": "9",
+          "text": "Sivan falls in May and June, about two months after Haman's letters. The Jews had about nine months to prepare."
+        },
+        {
+          "at": "11",
+          "text": "The second decree copies the first one's wording, almost word for word, but turns it the other way."
+        }
+      ]
+    },
+    {
+      "at": "15-17",
+      "title": "Light and gladness",
+      "place": "susa",
+      "cast": ["mordecai"],
+      "notes": [
+        {
+          "at": "17",
+          "text": "Became Jews may mean they joined the Jewish people, or only that they sided with them. Readers take it both ways."
+        }
+      ]
+    }
+  ]
+}

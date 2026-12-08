@@ -1,0 +1,76 @@
+{
+  "id": "the-lot-is-cast",
+  "book": "esther",
+  "arc": "hamans-plot",
+  "order": 5,
+  "title": "The lot is cast",
+  "body": [
+    "In the first month, Nisan, of the king's twelfth year, the pur, which means the lot, was cast before Haman to choose a day and a month. The lot fell on the twelfth month, Adar, almost a year away.",
+    "Haman went to the king without naming the people. A certain people, he said, was scattered through every province. Their laws were different, and they did not keep the king's laws, so it did not pay to tolerate them. He offered ten thousand talents of silver to pay for their destruction.",
+    "The king took the signet ring from his finger and gave it to Haman, the enemy of the Jews. “Keep your money,” he said. The royal scribes wrote out Haman's orders in every script and language, sealed with the ring: on the thirteenth of Adar, all the Jews, young and old, were to be destroyed and their goods taken.",
+    "Couriers rode out in haste to every province. Then the king and Haman sat down to drink, while the city of Susa was thrown into confusion."
+  ],
+  "heads": ["A certain people", "The signet ring", "Drinking in the palace"],
+  "verses": ["Esth 3:7", "Esth 3:8-9", "Esth 3:10-12", "Esth 3:15"],
+  "deeper": [
+    "Pur comes from the Akkadian word puru, a lot. A clay lot from Assyria, made for Yahalu, a treasurer of King Shalmaneser III in the 800s BC, was used to choose the official whose name a year would bear.",
+    "A signet ring was carved with its owner's seal and pressed into clay or wax to sign a document. Handing it over gave Haman the power to sign in the king's name, as Pharaoh once gave Joseph his ring (Genesis 41:42).",
+    "Persia's royal road and relay stations let a message cross the empire fast. Riders changed horses at stations about a day's ride apart, so news could travel from Susa to Sardis, some 2,700 kilometers, in about nine days."
+  ],
+  "quotes": [
+    {
+      "ref": "Esth 3:7",
+      "translation": "BSB",
+      "text": "the Pur (that is, the lot) was cast before Haman to determine a day and month. And the lot fell on the twelfth month, the month of Adar."
+    },
+    {
+      "ref": "Esth 3:8",
+      "translation": "BSB",
+      "text": "There is a certain people scattered and dispersed among the peoples of every province of your kingdom. Their laws are different from everyone else’s, and they do not obey the king’s laws."
+    },
+    {
+      "ref": "Esth 3:15",
+      "translation": "BSB",
+      "text": "Then the king and Haman sat down to drink, but the city of Susa was in confusion."
+    }
+  ],
+  "whereToRead": ["Esth 3:7-15", "Gen 41:42"],
+  "claims": [
+    {
+      "text": "The Pur, that is the lot, was cast before Haman, and it fell on the twelfth month, Adar.",
+      "certainty": "scripture",
+      "refs": ["Esth 3:7"]
+    },
+    {
+      "text": "Haman told the king that a certain people did not obey his laws and offered ten thousand talents of silver for their destruction.",
+      "certainty": "scripture",
+      "refs": ["Esth 3:8-9"]
+    },
+    {
+      "text": "The decree, sealed with the king's signet ring, ordered the Jews destroyed on the thirteenth day of Adar.",
+      "certainty": "scripture",
+      "refs": ["Esth 3:12-13"]
+    },
+    {
+      "text": "Purim is the plural of pur, a lot, a word borrowed from Akkadian puru.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-purim", "cojs-yahalu-lot"]
+    },
+    {
+      "text": "Persian royal couriers changed horses at stations about a day apart along the Royal Road from Susa to Sardis.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-angarium"]
+    }
+  ],
+  "tags": {
+    "passages": ["Esth 3:7-15"],
+    "people": ["haman", "ahasuerus", "joseph"],
+    "places": ["susa", "persia"],
+    "themes": ["nations"]
+  },
+  "card": {
+    "summary": "Haman casts the lot for a day to destroy the Jews. The king hands over his signet ring, and the decree goes out to every province.",
+    "quote": 0
+  },
+  "status": "draft"
+}

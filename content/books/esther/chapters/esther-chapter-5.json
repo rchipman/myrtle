@@ -1,0 +1,47 @@
+{
+  "id": "esther-chapter-5",
+  "book": "esther",
+  "chapter": 5,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What did Esther wear when she went to the king?",
+      "choices": [
+        "Sackcloth",
+        "Her royal robes",
+        "A veil",
+        "A soldier's cloak"
+      ],
+      "answer": 1,
+      "explanation": "Esther put on her royal robes",
+      "ref": "Esth 5:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "Of what did Haman boast to his friends?",
+      "choices": [
+        "His great wealth, his many sons and his honors",
+        "His victories in battle",
+        "His learning",
+        "His friendship with Mordecai"
+      ],
+      "answer": 0,
+      "explanation": "Haman recounted to them his glorious wealth, his many sons",
+      "ref": "Esth 5:11"
+    },
+    {
+      "id": "q3",
+      "prompt": "How high was the gallows Haman had built?",
+      "choices": [
+        "Ten cubits",
+        "Twenty cubits",
+        "Fifty cubits",
+        "One hundred cubits"
+      ],
+      "answer": 2,
+      "explanation": "fifty cubits high",
+      "ref": "Esth 5:14"
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,58 @@
+{
+  "cues": [
+    {
+      "at": "1-3",
+      "to": "idea:the-sleepless-night"
+    },
+    {
+      "at": "4-11",
+      "to": "event:mordecai-honored"
+    },
+    {
+      "at": "12-14",
+      "to": "name:zeresh"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-3",
+      "title": "A sleepless night",
+      "place": "susa",
+      "cast": ["ahasuerus"],
+      "notes": [
+        {
+          "at": "1",
+          "text": "Persian kings kept records of men who served them well. Herodotus says such benefactors were written down and rewarded."
+        }
+      ]
+    },
+    {
+      "at": "4-11",
+      "title": "The man the king delights to honor",
+      "place": "susa",
+      "cast": ["haman", "mordecai"],
+      "notes": [
+        {
+          "at": "4",
+          "text": "Haman arrives at dawn to ask for Mordecai's death, at the very moment the king is thinking how to honor him."
+        },
+        {
+          "at": "8",
+          "text": "Riding a horse the king himself had ridden was a rare honor. Haman asks for everything short of the crown itself."
+        }
+      ]
+    },
+    {
+      "at": "12-14",
+      "title": "The fall begins",
+      "place": "susa",
+      "cast": ["haman", "zeresh"],
+      "notes": [
+        {
+          "at": "12",
+          "text": "Covering the head was a sign of grief or shame, as when David fled from Absalom in 2 Samuel 15:30."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "id": "for-such-a-time-as-this-quiz",
+  "idea": "for-such-a-time-as-this",
+  "book": "esther",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What did Mordecai wear when he heard of the decree?",
+      "choices": [
+        "Royal robes",
+        "Sackcloth and ashes",
+        "Armor",
+        "His best clothes"
+      ],
+      "answer": 1,
+      "explanation": "put on sackcloth and ashes",
+      "ref": "Esth 4:1",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "Why was Esther afraid to go to the king?",
+      "choices": [
+        "He was away at war",
+        "Anyone who came unsummoned could be put to death",
+        "Haman guarded the door",
+        "She was ill"
+      ],
+      "answer": 1,
+      "explanation": "Only if the king extends the gold scepter may that person live.",
+      "ref": "Esth 4:11",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "According to Mordecai, what would happen if Esther stayed silent?",
+      "choices": [
+        "The Jews would surely all die",
+        "Relief would come from another place",
+        "The king would find out anyway",
+        "Haman would change his mind"
+      ],
+      "answer": 1,
+      "explanation": "relief and deliverance for the Jews will arise from another place",
+      "ref": "Esth 4:14",
+      "page": 3
+    },
+    {
+      "id": "q4",
+      "prompt": "For how many days did Esther ask the Jews to fast?",
+      "choices": ["One", "Three", "Seven", "Forty"],
+      "answer": 1,
+      "explanation": "Do not eat or drink for three days",
+      "ref": "Esth 4:16",
+      "page": 4
+    }
+  ],
+  "status": "draft"
+}

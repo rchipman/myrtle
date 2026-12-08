@@ -1,0 +1,42 @@
+{
+  "id": "esther-chapter-7",
+  "book": "esther",
+  "chapter": 7,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "On which day of the banquet did the king ask Esther again?",
+      "choices": ["The first", "The second", "The seventh", "The tenth"],
+      "answer": 1,
+      "explanation": "on that second day",
+      "ref": "Esth 7:2"
+    },
+    {
+      "id": "q2",
+      "prompt": "What did Esther say she would have done if they were sold as slaves?",
+      "choices": [
+        "She would have kept quiet",
+        "She would have fled",
+        "She would have paid for them",
+        "She would have fasted"
+      ],
+      "answer": 0,
+      "explanation": "I would have remained silent",
+      "ref": "Esth 7:4"
+    },
+    {
+      "id": "q3",
+      "prompt": "What did they do to Haman's face?",
+      "choices": [
+        "They struck it",
+        "They covered it",
+        "They painted it",
+        "They washed it"
+      ],
+      "answer": 1,
+      "explanation": "they covered Haman’s face",
+      "ref": "Esth 7:8"
+    }
+  ],
+  "status": "draft"
+}

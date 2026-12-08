@@ -1,0 +1,50 @@
+{
+  "kind": "person",
+  "id": "haman",
+  "name": "Haman",
+  "say": {
+    "respell": "HAY-mun"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "הָמָן",
+    "translit": "Haman"
+  },
+  "aliases": ["Haman the Agagite", "Haman son of Hammedatha"],
+  "placeholder": "man",
+  "summary": "The Agagite official whom Xerxes raised above all his princes. Angered that Mordecai would not bow, he plotted to destroy all the Jews and fell by his own plan.",
+  "claims": [
+    {
+      "text": "Haman son of Hammedatha, the Agagite, was raised above all the king's princes, and the royal servants bowed to him.",
+      "certainty": "scripture",
+      "refs": ["Esth 3:1-2"]
+    },
+    {
+      "text": "Enraged at Mordecai, he cast the Pur and won the king's decree to destroy the Jews on 13 Adar.",
+      "certainty": "scripture",
+      "refs": ["Esth 3:5-13"]
+    },
+    {
+      "text": "Esther named him as her people's enemy, and he was hanged on the gallows he had built for Mordecai.",
+      "certainty": "scripture",
+      "refs": ["Esth 7:6", "Esth 7:10"]
+    },
+    {
+      "text": "Agagite links him to Agag, king of Amalek, whom Saul spared. In the Greek Additions he is called a Macedonian.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-haman", "wikipedia-agag"]
+    },
+    {
+      "text": "At Purim his name is drowned out with noisemakers each time the scroll says it, and three-cornered pastries called hamantaschen are named for him.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-haman", "wikipedia-purim"]
+    }
+  ],
+  "tags": {
+    "passages": ["Esth 3:1-15", "Esth 5:9-14", "Esth 6:6-12", "Esth 7:1-10"],
+    "people": ["mordecai", "esther", "ahasuerus", "zeresh", "agag"],
+    "places": ["susa"],
+    "themes": ["nations"]
+  },
+  "status": "draft"
+}

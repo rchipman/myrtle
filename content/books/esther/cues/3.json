@@ -1,0 +1,77 @@
+{
+  "cues": [
+    {
+      "at": "1-2",
+      "to": "name:haman"
+    },
+    {
+      "at": "3-6",
+      "to": "idea:mordecai-will-not-bow"
+    },
+    {
+      "at": "7",
+      "to": "word:casting-lots"
+    },
+    {
+      "at": "8-9",
+      "to": "word:talent"
+    },
+    {
+      "at": "10-11",
+      "to": "word:signet-ring"
+    },
+    {
+      "at": "12-15",
+      "to": "event:hamans-decree-goes-out"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-6",
+      "title": "Mordecai will not bow",
+      "place": "susa",
+      "cast": ["mordecai", "haman"],
+      "notes": [
+        {
+          "at": "1",
+          "text": "Agagite points back to Agag, king of the Amalekites, whom King Saul spared against God's command in 1 Samuel 15."
+        },
+        {
+          "at": "2",
+          "text": "Persians greeted a superior by bowing, sometimes all the way to the ground. Greek writers called it proskynesis."
+        }
+      ]
+    },
+    {
+      "at": "7-11",
+      "title": "The lot and the ring",
+      "place": "susa",
+      "cast": ["ahasuerus", "haman"],
+      "notes": [
+        {
+          "at": "7",
+          "text": "Haman's lot fell on a day eleven months away. The long delay gives time for everything that follows."
+        },
+        {
+          "at": "9",
+          "text": "Ten thousand talents was an enormous sum, several hundred tons of silver. Herodotus puts the whole yearly tribute of the empire at about 14,560 talents."
+        }
+      ]
+    },
+    {
+      "at": "12-15",
+      "title": "Letters to every province",
+      "place": "susa",
+      "notes": [
+        {
+          "at": "12",
+          "text": "The thirteenth of Nisan was the day before Passover, the feast of rescue from Egypt."
+        },
+        {
+          "at": "15",
+          "text": "Many readers take the city's confusion to mean that even people who were not Jews were shaken by so harsh an order."
+        }
+      ]
+    }
+  ]
+}

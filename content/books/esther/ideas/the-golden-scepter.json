@@ -1,0 +1,96 @@
+{
+  "id": "the-golden-scepter",
+  "book": "esther",
+  "arc": "the-banquets",
+  "order": 7,
+  "title": "The golden scepter",
+  "body": [
+    "On the third day Esther put on her royal robes and stood in the inner court, facing the king on his throne. When he saw her, she won his favor. He held out the gold scepter in his hand, and she came near and touched its tip.",
+    "“What is your request?” the king asked. “Even up to half the kingdom, it will be given to you.” Esther asked only that the king and Haman come to a banquet she had prepared. Over the wine he asked again, and again she held back: come tomorrow to a second banquet, and then I will answer.",
+    "Haman went out full of joy, until he saw Mordecai at the gate, who neither rose nor trembled before him. At home he boasted to his friends and his wife Zeresh of his wealth, his many sons and his honors. Yet none of it satisfied him, he said, while Mordecai the Jew sat at the king's gate.",
+    "Zeresh and his friends had an answer: build a gallows fifty cubits high, and in the morning ask the king to have Mordecai hanged on it. The idea pleased Haman, and he had it built."
+  ],
+  "heads": ["Up to half the kingdom", "Haman's joy", "A gallows by morning"],
+  "verses": ["Esth 5:1-2", "Esth 5:3-8", "Esth 5:9-13", "Esth 5:14"],
+  "deeper": [
+    "Why two banquets? The book does not say. The Talmud (Megillah 15b) lists a dozen rabbis' reasons, from setting a trap to making the king jealous of Haman, and then tells how the prophet Elijah said she had all of them in mind.",
+    "The Greek Additions make this scene a drama. Esther turns pale and faints, and God changes the king's spirit, so he leaps from his throne and takes her in his arms. Painters such as Artemisia Gentileschi and Tintoretto painted that fainting queen.",
+    "Fifty cubits is roughly 22 to 26 meters, about the height of a seven-story building. The Hebrew word means a tree or a pole."
+  ],
+  "quotes": [
+    {
+      "ref": "Esth 5:2",
+      "translation": "BSB",
+      "text": "The king extended the gold scepter in his hand toward Esther, and she approached and touched the tip of the scepter."
+    },
+    {
+      "ref": "Esth 5:3",
+      "translation": "BSB",
+      "text": "What is it, Queen Esther?” the king inquired. “What is your request? Even up to half the kingdom, it will be given to you."
+    },
+    {
+      "ref": "Esth 5:13",
+      "translation": "BSB",
+      "text": "Yet none of this satisfies me as long as I see Mordecai the Jew sitting at the king’s gate."
+    }
+  ],
+  "whereToRead": ["Esth 5:1-14"],
+  "claims": [
+    {
+      "text": "The king extended the gold scepter to Esther and offered her up to half the kingdom.",
+      "certainty": "scripture",
+      "refs": ["Esth 5:2-3"]
+    },
+    {
+      "text": "Esther invited the king and Haman to two banquets before stating her request.",
+      "certainty": "scripture",
+      "refs": ["Esth 5:4-8"]
+    },
+    {
+      "text": "At Zeresh's advice, Haman had a gallows fifty cubits high built for Mordecai.",
+      "certainty": "scripture",
+      "refs": ["Esth 5:14"]
+    },
+    {
+      "text": "Why did Esther invite Haman, and wait for a second banquet?",
+      "certainty": "debated",
+      "sources": ["talmud-megillah-15b"],
+      "positions": [
+        {
+          "label": "A trap",
+          "text": "Rabbi Elazar in the Talmud says she hid a snare for him, and others say she meant to make the king jealous of Haman or to let pride lead to his fall.",
+          "sources": ["talmud-megillah-15b"]
+        },
+        {
+          "label": "To keep her people praying",
+          "text": "Rabbi Nehemya says she did it so the Jews would not think they had a sister in the palace and stop praying for mercy.",
+          "sources": ["talmud-megillah-15b"]
+        },
+        {
+          "label": "All of these",
+          "text": "In the Talmud's story, the prophet Elijah says she was moved by all the reasons the rabbis gave.",
+          "sources": ["talmud-megillah-15b"]
+        }
+      ]
+    },
+    {
+      "text": "In the Greek Additions, Esther faints before the king and God changes his spirit into mildness.",
+      "certainty": "tradition",
+      "sources": [
+        "wikisource-kjv-additions-to-esther",
+        "wikipedia-additions-to-esther"
+      ]
+    }
+  ],
+  "tags": {
+    "passages": ["Esth 5:1-14"],
+    "people": ["esther", "ahasuerus", "haman", "zeresh", "mordecai"],
+    "places": ["susa"],
+    "themes": ["providence", "hope"]
+  },
+  "card": {
+    "summary": "Esther goes to the king unsummoned, and he holds out his gold scepter. She invites him and Haman to a banquet, then to a second.",
+    "quote": 0
+  },
+  "status": "draft"
+}

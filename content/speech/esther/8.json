@@ -1,0 +1,30 @@
+{
+  "book": "esther",
+  "chapter": 8,
+  "quotes": [
+    {
+      "id": "q1",
+      "from": [5, 0],
+      "to": [5, 25],
+      "text": "“If it pleases the king,”",
+      "checked": true,
+      "who": "esther"
+    },
+    {
+      "id": "q2",
+      "from": [5, 36],
+      "to": [6, 125],
+      "text": "“and if I have found favor in his sight, and the matter seems proper to the king, and I am pleasing in his sight, may an order be written to revoke the letters that the scheming Haman son of Hammedatha, the Agagite, wrote to destroy the Jews in all the king’s provinces. For how could I bear to see the disaster that would befall my people? How could I bear to see the destruction of my kindred?”",
+      "checked": true,
+      "who": "esther"
+    },
+    {
+      "id": "q3",
+      "from": [7, 62],
+      "to": [8, 221],
+      "text": "“Behold, I have given Haman’s estate to Esther, and he was hanged on the gallows because he attacked the Jews. Now you may write in the king’s name as you please regarding the Jews, and seal it with the royal signet ring. For a decree that is written in the name of the king and sealed with the royal signet ring cannot be revoked.”",
+      "checked": true,
+      "who": "ahasuerus"
+    }
+  ]
+}

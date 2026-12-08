@@ -1,0 +1,48 @@
+{
+  "cues": [
+    {
+      "at": "1-4",
+      "to": "idea:esther-names-her-enemy"
+    },
+    {
+      "at": "5-6",
+      "to": "event:esther-names-haman"
+    },
+    {
+      "at": "7-8",
+      "to": "thing",
+      "title": "Reclining at table",
+      "text": "At ancient feasts, Persians and Greeks often ate lying on couches. So Esther was reclining on a couch when Haman fell before her."
+    },
+    {
+      "at": "9-10",
+      "to": "name:harbona"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-6",
+      "title": "The second banquet",
+      "place": "susa",
+      "cast": ["esther", "ahasuerus", "haman"],
+      "notes": [
+        {
+          "at": "4",
+          "text": "Esther's words destruction, death and annihilation repeat the exact words of Haman's decree in 3:13."
+        }
+      ]
+    },
+    {
+      "at": "7-10",
+      "title": "The king's fury",
+      "place": "susa",
+      "cast": ["ahasuerus", "haman", "harbona"],
+      "notes": [
+        {
+          "at": "7",
+          "text": "Haman was left alone with the queen, which broke strict rules. Men were not to come near the king's women."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "id": "sorrow-turned-to-joy-quiz",
+  "idea": "sorrow-turned-to-joy",
+  "book": "esther",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "On which day did the Jews in Susa rest and feast?",
+      "choices": [
+        "The thirteenth",
+        "The fourteenth",
+        "The fifteenth",
+        "The first"
+      ],
+      "answer": 2,
+      "explanation": "So they rested on the fifteenth day",
+      "ref": "Esth 9:18",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "Besides feasting, what were the days of Purim for?",
+      "choices": [
+        "Fasting and silence",
+        "Sending gifts to one another and to the poor",
+        "Building new houses",
+        "Traveling to Jerusalem"
+      ],
+      "answer": 1,
+      "explanation": "of sending gifts to one another and to the poor",
+      "ref": "Esth 9:22",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "Where does the name Purim come from?",
+      "choices": [
+        "The name of a king",
+        "The word Pur, the lot",
+        "A Persian city",
+        "The month of Adar"
+      ],
+      "answer": 1,
+      "explanation": "Therefore these days are called Purim, from the word Pur.",
+      "ref": "Esth 9:26",
+      "page": 3
+    },
+    {
+      "id": "q4",
+      "prompt": "What rank did Mordecai hold at the end of the book?",
+      "choices": [
+        "Governor of Judah",
+        "Second only to King Xerxes",
+        "Keeper of the gate",
+        "High priest"
+      ],
+      "answer": 1,
+      "explanation": "For Mordecai the Jew was second only to King Xerxes",
+      "ref": "Esth 10:3",
+      "page": 4
+    }
+  ],
+  "status": "draft"
+}

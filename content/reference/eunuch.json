@@ -1,0 +1,26 @@
+{
+  "id": "eunuch",
+  "kind": "role",
+  "placeholder": "man",
+  "term": "eunuch",
+  "forms": ["eunuchs"],
+  "summary": "A man, often castrated, who served at a royal court. Eunuchs guarded the women's quarters and could rise to high office.",
+  "body": [
+    "The book of Esther is full of the king's eunuchs. Seven serve the king at his feast (Esther 1:10), Hegai keeps the young women and Shaashgaz the concubines (Esther 2:3, 14), and Hathach carries Esther's messages (Esther 4:5).",
+    "Ancient kings used eunuchs because they could not found families of their own to rival the king, so they could be trusted near the throne and the royal women. The Hebrew word saris can also mean simply an official, and older English Bibles such as the King James Version often say chamberlain."
+  ],
+  "refs": ["Esth 1:10", "Esth 2:3", "Esth 2:14", "Esth 4:5"],
+  "claims": [
+    {
+      "text": "Hegai, the king's eunuch, was in charge of the women gathered for the king, and Shaashgaz of the concubines.",
+      "certainty": "scripture",
+      "refs": ["Esth 2:3", "Esth 2:14"]
+    },
+    {
+      "text": "Eunuchs served at many ancient courts, including Persia's, guarding royal women and holding offices of trust. The Hebrew saris is sometimes translated chamberlain or officer.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-eunuch"]
+    }
+  ],
+  "status": "draft"
+}

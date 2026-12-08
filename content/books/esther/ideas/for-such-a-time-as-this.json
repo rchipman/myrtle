@@ -1,0 +1,88 @@
+{
+  "id": "for-such-a-time-as-this",
+  "book": "esther",
+  "arc": "hamans-plot",
+  "order": 6,
+  "title": "For such a time as this",
+  "body": [
+    "When Mordecai learned what had been done, he tore his clothes, put on sackcloth and ashes, and went through the city wailing loudly and bitterly. In every province the decree reached, the Jews mourned, fasting and weeping.",
+    "Esther sent her servant Hathach to find out what was wrong. Mordecai sent back a copy of the decree and urged her to plead with the king. Esther answered that anyone who went to the king in the inner court without being called would be put to death, unless he held out his gold scepter. And she had not been called for thirty days.",
+    "Mordecai's answer was blunt. She should not imagine the palace would save her. If she kept silent, relief for the Jews would come from another place, but she and her father's house would perish. And who knew? Perhaps she had become queen for just such a time as this.",
+    "Esther took charge. She told Mordecai to gather the Jews of Susa to fast for her for three days, night and day, as she and her maids would. Then she would go to the king, against the law. “And if I perish, I perish!” Mordecai went and did all she told him."
+  ],
+  "heads": ["Thirty days unsummoned", "Who knows?", "If I perish"],
+  "verses": ["Esth 4:1-3", "Esth 4:5-11", "Esth 4:13-14", "Esth 4:15-17"],
+  "deeper": [
+    "Many Jewish readers hear God in the words another place, though the book never names him. The Talmud (Chullin 139b) even finds Esther hinted at in the Torah, in God's words I will hide My face (Deuteronomy 31:18), as if her story is where God's face is hidden.",
+    "Fasting in the Bible usually comes with prayer, but no prayer is mentioned here. The Greek version adds long prayers by Mordecai and Esther at this point.",
+    "Jews still keep the Fast of Esther on the thirteenth of Adar, the day before Purim, in memory of this fast."
+  ],
+  "quotes": [
+    {
+      "ref": "Esth 4:14",
+      "translation": "BSB",
+      "text": "relief and deliverance for the Jews will arise from another place, but you and your father’s house will perish. And who knows if perhaps you have come to the kingdom for such a time as this?"
+    },
+    {
+      "ref": "Esth 4:16",
+      "translation": "BSB",
+      "text": "After that, I will go to the king, even though it is against the law. And if I perish, I perish!"
+    }
+  ],
+  "whereToRead": ["Esth 4:1-17", "Deut 31:18"],
+  "claims": [
+    {
+      "text": "Mordecai put on sackcloth and ashes, and the Jews in every province fasted and mourned.",
+      "certainty": "scripture",
+      "refs": ["Esth 4:1-3"]
+    },
+    {
+      "text": "Esther said anyone who approached the king unsummoned would be put to death unless he extended the gold scepter.",
+      "certainty": "scripture",
+      "refs": ["Esth 4:11"]
+    },
+    {
+      "text": "Mordecai told Esther that if she kept silent, relief would arise from another place, and asked whether she had come to the kingdom for such a time as this.",
+      "certainty": "scripture",
+      "refs": ["Esth 4:13-14"]
+    },
+    {
+      "text": "Esther asked the Jews of Susa to fast for three days and resolved to go to the king, saying, if I perish, I perish.",
+      "certainty": "scripture",
+      "refs": ["Esth 4:15-16"]
+    },
+    {
+      "text": "What is the 'other place' relief would come from?",
+      "certainty": "debated",
+      "sources": ["talmud-chullin-139b", "wikipedia-book-of-esther"],
+      "positions": [
+        {
+          "label": "A hidden God",
+          "text": "Many Jewish and Christian readers take it as a quiet pointer to God. The Talmud links Esther's name to God's words I will hide My face (Chullin 139b), and the Greek Additions name God openly.",
+          "sources": ["talmud-chullin-139b", "wikipedia-additions-to-esther"]
+        },
+        {
+          "label": "Human action",
+          "text": "Others note that the book never names God and solves the crisis through what people do. Christine Hayes contrasts it with Daniel, where God steps in.",
+          "sources": ["wikipedia-book-of-esther"]
+        }
+      ]
+    },
+    {
+      "text": "The Fast of Esther is kept on the 13th of Adar.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-purim"]
+    }
+  ],
+  "tags": {
+    "passages": ["Esth 4:1-17"],
+    "people": ["esther", "mordecai"],
+    "places": ["susa"],
+    "themes": ["providence", "hope"]
+  },
+  "card": {
+    "summary": "Mordecai urges Esther to plead for her people: perhaps she became queen for such a time as this. She fasts, and resolves to go.",
+    "quote": 0
+  },
+  "status": "draft"
+}

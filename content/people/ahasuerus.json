@@ -1,0 +1,73 @@
+{
+  "kind": "person",
+  "id": "ahasuerus",
+  "name": "Xerxes",
+  "say": {
+    "respell": "ZERK-seez"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "אֲחַשְׁוֵרוֹשׁ",
+    "translit": "Aḥashverosh",
+    "meaning": "from Old Persian Xšayārša, ruling over heroes"
+  },
+  "aliases": ["Ahasuerus", "Xerxes I"],
+  "placeholder": "man",
+  "summary": "The Persian king of the book of Esther, called Ahasuerus in Hebrew. Most take him to be Xerxes I, who ruled from 486 to 465 BC and invaded Greece.",
+  "claims": [
+    {
+      "text": "He reigned over 127 provinces from India to Cush, from his throne in the citadel of Susa.",
+      "certainty": "scripture",
+      "refs": ["Esth 1:1-2"]
+    },
+    {
+      "text": "He deposed Queen Vashti and made Esther queen, gave Haman his signet ring, and later gave it to Mordecai.",
+      "certainty": "scripture",
+      "refs": ["Esth 1:19", "Esth 2:17", "Esth 3:10", "Esth 8:2"]
+    },
+    {
+      "text": "Xerxes I, son of Darius I, ruled Persia from October 486 to August 465 BC. He put down revolts in Egypt and Babylon, invaded Greece in 480 BC, and was murdered by Artabanus.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-xerxes-i"]
+    },
+    {
+      "text": "He built on a grand scale at Persepolis, including the Gate of All Nations, and completed work at Susa.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-xerxes-i"]
+    },
+    {
+      "text": "Which Persian king is Ahasuerus?",
+      "certainty": "debated",
+      "sources": ["wikipedia-book-of-esther", "wikipedia-xerxes-i"],
+      "positions": [
+        {
+          "label": "Xerxes I",
+          "text": "Most scholars identify him with Xerxes I, since the Hebrew name matches the Persian Xšayārša.",
+          "sources": ["wikipedia-xerxes-i", "wikipedia-book-of-esther"]
+        },
+        {
+          "label": "Artaxerxes",
+          "text": "The Greek Septuagint and Josephus call the king Artaxerxes.",
+          "sources": [
+            "wikipedia-book-of-esther",
+            "wikipedia-antiquities-of-the-jews"
+          ]
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "passages": [
+      "Esth 1:1-22",
+      "Esth 2:16-18",
+      "Esth 3:10-11",
+      "Esth 6:1-11",
+      "Esth 10:1-3",
+      "Ezra 4:6"
+    ],
+    "people": ["esther", "vashti", "haman", "mordecai", "darius", "artaxerxes"],
+    "places": ["susa", "persia", "media"],
+    "themes": ["nations"]
+  },
+  "status": "draft"
+}

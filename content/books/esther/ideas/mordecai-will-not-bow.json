@@ -1,0 +1,82 @@
+{
+  "id": "mordecai-will-not-bow",
+  "book": "esther",
+  "arc": "hamans-plot",
+  "order": 4,
+  "title": "Mordecai will not bow",
+  "body": [
+    "Some time later King Xerxes raised Haman son of Hammedatha, the Agagite, above all his princes. The king ordered all the royal servants at the gate to bow down and pay homage to Haman. They all did, except Mordecai.",
+    "The servants asked Mordecai why he disobeyed the king's command, and they warned him day after day. He would not give in. He had told them he was a Jew, so they reported him to Haman, to see whether that would be allowed.",
+    "Haman was filled with rage. But punishing Mordecai alone was not enough for him. When he learned who Mordecai's people were, he set out to destroy all the Jews throughout the kingdom of Xerxes."
+  ],
+  "heads": ["Day after day", "One man's rage"],
+  "verses": ["Esth 3:1-2", "Esth 3:3-4", "Esth 3:5-6"],
+  "deeper": [
+    "Haman is called an Agagite, a descendant of Agag, the king of Amalek whom Saul spared (1 Samuel 15). Mordecai is a Benjamite, a descendant of Kish, the name of Saul's father, and the Talmud treats him as of Saul's family. Many readers see an old feud between Israel and Amalek played out again (Exodus 17:14-16).",
+    "The Hebrew text never says why Mordecai would not bow. In the Greek Additions he prays that he did it not out of pride but so as not to put the glory of man above the glory of God.",
+    "The Greek Bible calls Haman a Macedonian in places rather than an Agagite, a sign that later readers retold his story for their own day."
+  ],
+  "quotes": [
+    {
+      "ref": "Esth 3:2",
+      "translation": "BSB",
+      "text": "All the royal servants at the king’s gate bowed down and paid homage to Haman, because the king had commanded that this be done for him. But Mordecai would not bow down or pay homage."
+    },
+    {
+      "ref": "Esth 3:6",
+      "translation": "BSB",
+      "text": "Instead, he sought to destroy all of Mordecai’s people, the Jews, throughout the kingdom of Xerxes."
+    }
+  ],
+  "whereToRead": ["Esth 3:1-6", "1Sam 15:7-9", "Exod 17:14-16"],
+  "claims": [
+    {
+      "text": "The king ordered the royal servants to bow to Haman, but Mordecai would not bow down or pay homage.",
+      "certainty": "scripture",
+      "refs": ["Esth 3:2"]
+    },
+    {
+      "text": "When Haman learned Mordecai was a Jew, he sought to destroy all the Jews in the kingdom.",
+      "certainty": "scripture",
+      "refs": ["Esth 3:4-6"]
+    },
+    {
+      "text": "'Agagite' marks Haman as a descendant of Agag, king of the Amalekites.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-haman", "wikipedia-agag"]
+    },
+    {
+      "text": "Why would Mordecai not bow?",
+      "certainty": "debated",
+      "sources": ["wikipedia-haman", "wikisource-kjv-additions-to-esther"],
+      "positions": [
+        {
+          "label": "Loyalty to God",
+          "text": "In the Greek Additions, Mordecai prays that he refused so as not to put the glory of man above the glory of God.",
+          "sources": ["wikisource-kjv-additions-to-esther"]
+        },
+        {
+          "label": "An old feud",
+          "text": "Because Haman is an Agagite and Mordecai a man of Benjamin descended from Kish, many readers hear the old war between Saul's people and Amalek.",
+          "sources": ["wikipedia-haman", "wikipedia-mordecai"]
+        },
+        {
+          "label": "Left unsaid",
+          "text": "The Hebrew book gives no reason beyond the fact that Mordecai was a Jew.",
+          "sources": ["wikipedia-book-of-esther"]
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "passages": ["Esth 3:1-6"],
+    "people": ["mordecai", "haman", "ahasuerus", "agag", "saul"],
+    "places": ["susa"],
+    "themes": ["loyalty", "nations"]
+  },
+  "card": {
+    "summary": "Everyone at the king's gate bows to Haman except Mordecai. Haman's rage at one man grows into a plan to destroy all his people.",
+    "quote": 0
+  },
+  "status": "draft"
+}

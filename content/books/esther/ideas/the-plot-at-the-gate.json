@@ -1,0 +1,80 @@
+{
+  "id": "the-plot-at-the-gate",
+  "book": "esther",
+  "arc": "a-new-queen",
+  "order": 3,
+  "title": "A plot at the king's gate",
+  "body": [
+    "Mordecai took his seat at the king's gate, where officials sat and the king's business was done. Esther, now queen, still kept her people a secret, obeying Mordecai as she had when she was a girl in his care.",
+    "Two of the king's eunuchs who guarded the entrance, Bigthan and Teresh, grew angry and plotted to kill King Xerxes. Mordecai learned of it and told Queen Esther, and she told the king, giving Mordecai the credit.",
+    "The report was checked and found true, and the two plotters were put to death. It was all written down in the Book of the Chronicles in the king's presence. Mordecai got no reward. The story moves on, but that line in the record is waiting."
+  ],
+  "heads": ["A plot overheard", "Written in the record"],
+  "verses": ["Esth 2:19-20", "Esth 2:21-22", "Esth 2:23"],
+  "deeper": [
+    "Plots at court were real. In August 465 BC Xerxes himself was murdered by Artabanus, the commander of his bodyguard, with the help of a eunuch named Aspamitres.",
+    "Persian kings kept careful records. Tens of thousands of clay tablets found at Persepolis in the 1930s record rations, travel and payments from about 509 to 457 BC, many of them sealed by the officials involved.",
+    "A city or palace gate was where officials sat and business was done, so sitting at the king's gate may mean Mordecai held a post at court. The name Marduka appears for several officials in the Persepolis tablets, though whether any of them is Mordecai is debated."
+  ],
+  "quotes": [
+    {
+      "ref": "Esth 2:22",
+      "translation": "BSB",
+      "text": "When Mordecai learned of the plot, he reported it to Queen Esther, and she informed the king on Mordecai’s behalf."
+    },
+    {
+      "ref": "Esth 2:23",
+      "translation": "BSB",
+      "text": "And all this was recorded in the Book of the Chronicles in the presence of the king."
+    }
+  ],
+  "whereToRead": ["Esth 2:19-23", "Esth 6:1-3"],
+  "claims": [
+    {
+      "text": "Bigthan and Teresh, two of the king's eunuchs, plotted to assassinate the king, and Mordecai reported it through Queen Esther.",
+      "certainty": "scripture",
+      "refs": ["Esth 2:21-22"]
+    },
+    {
+      "text": "The plot was verified, and the matter was recorded in the Book of the Chronicles.",
+      "certainty": "scripture",
+      "refs": ["Esth 2:23"]
+    },
+    {
+      "text": "Xerxes I was assassinated in August 465 BC by Artabanus, commander of the royal bodyguard.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-xerxes-i"]
+    },
+    {
+      "text": "Is the Marduka of the Persepolis tablets the Mordecai of Esther?",
+      "certainty": "debated",
+      "sources": ["wikipedia-mordecai"],
+      "positions": [
+        {
+          "label": "Perhaps",
+          "text": "Some scholars support a link because the name and the office as a court official match.",
+          "sources": ["wikipedia-mordecai"]
+        },
+        {
+          "label": "Only the name",
+          "text": "Others reject the link. Even so, the tablets show the name was in use at the Persian court in the time of Darius and Xerxes.",
+          "sources": [
+            "wikipedia-mordecai",
+            "wikipedia-persepolis-administrative-archives"
+          ]
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "passages": ["Esth 2:19-23"],
+    "people": ["mordecai", "esther", "ahasuerus"],
+    "places": ["susa"],
+    "themes": ["providence", "loyalty"]
+  },
+  "card": {
+    "summary": "Mordecai uncovers a plot to kill the king and saves his life through Esther. It goes into the royal record, and he is not rewarded.",
+    "quote": 0
+  },
+  "status": "draft"
+}

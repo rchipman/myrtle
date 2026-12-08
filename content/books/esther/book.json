@@ -1,0 +1,110 @@
+{
+  "id": "esther",
+  "osis": "Esth",
+  "title": "Esther",
+  "genre": "history",
+  "bigIdea": "A young Jewish woman becomes queen of Persia, and when a royal official plots to destroy her people, she risks her life to save them. Their sorrow turns to joy, and the feast of Purim remembers it.",
+  "context": {
+    "author": {
+      "text": "The book does not name its writer. The Talmud says the men of the Great Assembly wrote it, and one tradition says they edited a first account by Mordecai. Modern scholars think an unknown Jewish writer living under Persian or Greek rule told the story, perhaps in the 300s BC.",
+      "certainty": "debated",
+      "refs": ["Esth 9:20", "Esth 9:32", "Esth 10:2"],
+      "sources": ["wikipedia-book-of-esther", "talmud-bava-batra-14b-15a"],
+      "positions": [
+        {
+          "label": "The Great Assembly",
+          "text": "The Talmud credits the men of the Great Assembly with writing Esther, and the Book of Esther page notes a tradition that they shaped an original text by Mordecai, who the book says recorded these events.",
+          "sources": ["talmud-bava-batra-14b-15a", "wikipedia-book-of-esther"]
+        },
+        {
+          "label": "An unknown writer of the dispersion",
+          "text": "Most modern scholars think a Jewish writer living far from Judah wrote the book, usually dated to the 300s BC, to tell how Purim began.",
+          "sources": ["wikipedia-book-of-esther"]
+        }
+      ]
+    },
+    "setting": {
+      "text": "The whole story takes place in Susa, the Persian royal city in what is now southwest Iran, under a king the Hebrew calls Ahasuerus and the BSB calls Xerxes. The Jews in it are exiles and their children, scattered across an empire of 127 provinces from India to Cush.",
+      "certainty": "scripture",
+      "refs": ["Esth 1:1-2", "Esth 2:5-6", "Esth 3:8"]
+    },
+    "date": {
+      "text": "Most take the king to be Xerxes I, who ruled Persia from 486 to 465 BC, which would put the story from about 483 to 473 BC. Josephus and the Greek Bible named him Artaxerxes instead. Whether the events happened as told is debated.",
+      "certainty": "debated",
+      "refs": ["Esth 1:3", "Esth 2:16", "Esth 3:7"],
+      "sources": ["wikipedia-book-of-esther", "wikipedia-xerxes-i"],
+      "positions": [
+        {
+          "label": "A true account",
+          "text": "Scholars such as Tremper Longman, Raymond Dillard and Joyce Baldwin read Esther as historical narrative and think its difficulties, such as Mordecai's age in 2:6, can be answered.",
+          "sources": ["wikipedia-book-of-esther", "wikipedia-mordecai"]
+        },
+        {
+          "label": "A historical novella",
+          "text": "Many scholars, among them John Barton, Jon Levenson and Lloyd Llewellyn-Jones, read it as a novella set in a real court. They point to the large numbers, the neat reversals, and the fact that Herodotus names Xerxes' queen as Amestris, not Vashti or Esther.",
+          "sources": ["wikipedia-book-of-esther", "wikipedia-vashti"]
+        }
+      ]
+    },
+    "manuscripts": {
+      "text": "Esther is the only book of the Hebrew Bible not yet found among the Dead Sea Scrolls. A Greek version from about 100 BC adds six passages, with prayers that name God, and Jerome moved them to the end of his Latin Bible. The Greek survives in Codex Vaticanus from the 300s, and the Hebrew in the Leningrad Codex of 1008.",
+      "certainty": "consensus",
+      "sources": [
+        "wikipedia-dead-sea-scrolls",
+        "wikipedia-additions-to-esther",
+        "wikipedia-book-of-esther",
+        "wikipedia-codex-vaticanus",
+        "wikipedia-leningrad-codex"
+      ]
+    }
+  },
+  "storyPlace": "return",
+  "readingMinutes": 35,
+  "arcs": [
+    {
+      "id": "a-new-queen",
+      "title": "A new queen in Susa",
+      "range": "Esth 1-2",
+      "summary": "At a great feast, Queen Vashti refuses the king's summons and loses her crown. Esther, an orphan raised by her cousin Mordecai, is chosen as queen without telling anyone she is a Jew, and Mordecai saves the king from a plot.",
+      "era": "return"
+    },
+    {
+      "id": "hamans-plot",
+      "title": "Haman's plot",
+      "range": "Esth 3-4",
+      "summary": "Mordecai will not bow to the king's favorite, Haman, so Haman casts lots and wins a decree to destroy all the Jews. Mordecai urges Esther to plead with the king, and she asks her people to fast before she risks her life.",
+      "era": "return"
+    },
+    {
+      "id": "the-banquets",
+      "title": "The queen's banquets",
+      "range": "Esth 5-7",
+      "summary": "The king holds out his scepter, and Esther invites him and Haman to dinner, twice. In between, a sleepless night turns Haman's plan upside down, and at the second banquet Esther names her enemy.",
+      "era": "return"
+    },
+    {
+      "id": "sorrow-turned-to-joy",
+      "title": "Sorrow turned to joy",
+      "range": "Esth 8-10",
+      "summary": "A second decree lets the Jews defend themselves on the day set for their destruction, and they overcome their enemies. Mordecai and Esther write to set up Purim, a yearly feast of joy and gifts to the poor.",
+      "era": "return"
+    }
+  ],
+  "tags": {
+    "passages": [
+      "Esth 1:10-22",
+      "Esth 2:5-18",
+      "Esth 3:1-15",
+      "Esth 4:12-17",
+      "Esth 5:1-8",
+      "Esth 6:1-13",
+      "Esth 7:1-10",
+      "Esth 8:3-17",
+      "Esth 9:20-32"
+    ],
+    "people": ["esther", "mordecai", "ahasuerus", "haman", "vashti", "zeresh"],
+    "places": ["susa", "persia", "media", "jerusalem"],
+    "themes": ["providence", "nations", "loyalty", "hope"]
+  },
+  "status": "draft"
+}

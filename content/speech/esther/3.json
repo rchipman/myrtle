@@ -1,0 +1,38 @@
+{
+  "book": "esther",
+  "chapter": 3,
+  "quotes": [
+    {
+      "id": "q1",
+      "from": [3, 59],
+      "to": [3, 104],
+      "text": "“Why do you disobey the command of the king?”",
+      "checked": true,
+      "label": "the royal servants"
+    },
+    {
+      "id": "q2",
+      "from": [8, 33],
+      "to": [9, 169],
+      "text": "“There is a certain people scattered and dispersed among the peoples of every province of your kingdom. Their laws are different from everyone else’s, and they do not obey the king’s laws. So it is not in the king’s best interest to tolerate them. If it pleases the king, let a decree be issued to destroy them, and I will deposit ten thousand talents of silver into the royal treasury to pay those who carry it out.”",
+      "checked": true,
+      "who": "haman"
+    },
+    {
+      "id": "q3",
+      "from": [11, 0],
+      "to": [11, 18],
+      "text": "“Keep your money,”",
+      "checked": true,
+      "who": "ahasuerus"
+    },
+    {
+      "id": "q4",
+      "from": [11, 43],
+      "to": [11, 105],
+      "text": "“These people are given to you to do with them as you please.”",
+      "checked": true,
+      "who": "ahasuerus"
+    }
+  ]
+}

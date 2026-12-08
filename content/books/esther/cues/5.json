@@ -1,0 +1,54 @@
+{
+  "cues": [
+    {
+      "at": "1-2",
+      "to": "idea:the-golden-scepter"
+    },
+    {
+      "at": "3-8",
+      "to": "event:esther-before-the-king"
+    },
+    {
+      "at": "9-13",
+      "to": "name:haman"
+    },
+    {
+      "at": "14",
+      "to": "word:cubit"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-8",
+      "title": "Esther before the throne",
+      "place": "susa",
+      "cast": ["esther", "ahasuerus"],
+      "notes": [
+        {
+          "at": "1",
+          "text": "A relief from Persepolis shows a Persian king on his throne holding a long scepter, with an official bowing before him."
+        },
+        {
+          "at": "3",
+          "text": "Up to half the kingdom was a courtly way of speaking. Herod says the same to his stepdaughter in Mark 6:23."
+        }
+      ]
+    },
+    {
+      "at": "9-14",
+      "title": "Haman's pride",
+      "place": "susa",
+      "cast": ["haman", "zeresh"],
+      "notes": [
+        {
+          "at": "10",
+          "text": "Haman controls himself in public, then pours out his pride at home. The book often shows what people feel in private."
+        },
+        {
+          "at": "11",
+          "text": "Persians prized many sons. Herodotus says that after courage in battle, a man was most praised for having many sons."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "id": "the-plot-at-the-gate-quiz",
+  "idea": "the-plot-at-the-gate",
+  "book": "esther",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Where was Mordecai sitting when he learned of the plot?",
+      "choices": [
+        "In the temple",
+        "At the king's gate",
+        "In the harem court",
+        "In the market"
+      ],
+      "answer": 1,
+      "explanation": "while Mordecai was sitting at the king’s gate",
+      "ref": "Esth 2:21",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What did Bigthan and Teresh plan to do?",
+      "choices": [
+        "Steal the king's treasure",
+        "Free Vashti",
+        "Assassinate King Xerxes",
+        "Burn the palace"
+      ],
+      "answer": 2,
+      "explanation": "conspired to assassinate King Xerxes",
+      "ref": "Esth 2:21",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "Where was the matter written down?",
+      "choices": [
+        "On the palace wall",
+        "In the Book of the Chronicles",
+        "In a letter to Jerusalem",
+        "It was never written down"
+      ],
+      "answer": 1,
+      "explanation": "recorded in the Book of the Chronicles",
+      "ref": "Esth 2:23",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

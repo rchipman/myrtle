@@ -1,0 +1,26 @@
+{
+  "id": "the-lot-of-yahalu",
+  "title": "A real Assyrian lot, older than Esther",
+  "claim": {
+    "text": "A small inscribed lot from Assyria names its owner, Yahalu, a chief treasurer of King Shalmaneser III, around 833 to 821 BC. Lots like it were cast to choose which official would give his name to the coming year. The Akkadian word for a lot, puru, is where the Hebrew pur comes from, and Purim means lots.",
+    "certainty": "consensus",
+    "sources": ["cojs-yahalu-lot", "wikipedia-purim"]
+  },
+  "tags": {
+    "passages": ["Esth 3:7", "Esth 9:24-26"],
+    "people": ["haman"],
+    "places": []
+  },
+  "reference": "casting-lots",
+  "image": {
+    "src": "/art/facts/yahalu-lot.webp",
+    "alt": "A pale stone slab pierced with rows of narrow slots, set on a stand in a museum case.",
+    "title": "A kleroterion, a stone machine the Athenians used to choose officials by lot. Ancient Agora Museum, Athens",
+    "credit": "Photo: Zde, CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kleroterion,_AGMA,_225287.jpg",
+    "focus": [0.5, 0.5],
+    "status": "draft"
+  },
+  "from": "/read/esther/the-lot-is-cast",
+  "status": "draft"
+}

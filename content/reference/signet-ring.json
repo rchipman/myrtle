@@ -1,0 +1,29 @@
+{
+  "id": "signet-ring",
+  "kind": "custom",
+  "placeholder": "artifact",
+  "term": "signet ring",
+  "forms": ["signet rings"],
+  "summary": "A ring carved with its owner's seal, pressed into clay or wax to sign and seal a document. Whoever held the king's ring could act in his name.",
+  "body": [
+    "When King Xerxes took off his signet ring and gave it to Haman, he gave him power to write orders in the king's name (Esther 3:10-12). Later he gave the same ring to Mordecai (Esther 8:2, 8-10). Pharaoh did the same for Joseph (Genesis 41:42).",
+    "A seal pressed into soft clay or wax left the owner's mark, so it worked like a signature and showed that a letter had not been opened. Today the nearest thing might be a signature, a company stamp or a password that lets someone act for you."
+  ],
+  "refs": ["Esth 3:10-12", "Esth 8:2", "Esth 8:8-10", "Gen 41:42"],
+  "claims": [
+    {
+      "text": "The king gave his signet ring first to Haman and later to Mordecai, and decrees sealed with it could not be revoked.",
+      "certainty": "scripture",
+      "refs": ["Esth 3:10", "Esth 8:2", "Esth 8:8"]
+    },
+    {
+      "text": "Seals, including seal rings, were pressed into clay or wax to authenticate documents in the ancient Near East. Thousands of seal impressions survive on the Persepolis tablets.",
+      "certainty": "consensus",
+      "sources": [
+        "wikipedia-seal-emblem",
+        "wikipedia-persepolis-administrative-archives"
+      ]
+    }
+  ],
+  "status": "draft"
+}

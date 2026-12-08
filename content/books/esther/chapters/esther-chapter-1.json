@@ -1,0 +1,37 @@
+{
+  "id": "esther-chapter-1",
+  "book": "esther",
+  "chapter": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Where was the king's citadel?",
+      "choices": ["Babylon", "Susa", "Ecbatana", "Persepolis"],
+      "answer": 1,
+      "explanation": "sat on his royal throne in the citadel of Susa",
+      "ref": "Esth 1:2"
+    },
+    {
+      "id": "q2",
+      "prompt": "How were drinks served at the king's feast?",
+      "choices": [
+        "In golden goblets of all kinds",
+        "In clay cups",
+        "In silver bowls only",
+        "In horns"
+      ],
+      "answer": 0,
+      "explanation": "Beverages were served in an array of goblets of gold",
+      "ref": "Esth 1:7"
+    },
+    {
+      "id": "q3",
+      "prompt": "How many eunuchs did the king send to bring Vashti?",
+      "choices": ["Two", "Five", "Seven", "Twelve"],
+      "answer": 2,
+      "explanation": "he ordered the seven eunuchs who served him",
+      "ref": "Esth 1:10"
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,51 @@
+{
+  "kind": "person",
+  "id": "zeresh",
+  "name": "Zeresh",
+  "say": {
+    "respell": "ZEER-esh"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "זֶ֫רֶשׁ",
+    "translit": "Zeresh"
+  },
+  "aliases": [],
+  "placeholder": "woman",
+  "summary": "The wife of Haman. She and his friends urged him to build a gallows for Mordecai, then warned him that he would surely fall before the Jew.",
+  "claims": [
+    {
+      "text": "Zeresh and Haman's friends told him to build a gallows fifty cubits high and ask the king to hang Mordecai on it.",
+      "certainty": "scripture",
+      "refs": ["Esth 5:14"]
+    },
+    {
+      "text": "After Mordecai was honored, Zeresh and Haman's advisers said that if Mordecai was Jewish, Haman would surely fall before him.",
+      "certainty": "scripture",
+      "refs": ["Esth 6:13"]
+    },
+    {
+      "text": "Where does the name Zeresh come from?",
+      "certainty": "debated",
+      "sources": ["wikipedia-zeresh"],
+      "positions": [
+        {
+          "label": "Persian",
+          "text": "Some scholars suggest it comes from an Avestan word meaning blonde.",
+          "sources": ["wikipedia-zeresh"]
+        },
+        {
+          "label": "Elamite",
+          "text": "Others connect it to Kiriša, a deity of Elam, the old kingdom around Susa.",
+          "sources": ["wikipedia-zeresh"]
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "passages": ["Esth 5:10-14", "Esth 6:13"],
+    "people": ["haman", "mordecai"],
+    "places": ["susa"]
+  },
+  "status": "draft"
+}

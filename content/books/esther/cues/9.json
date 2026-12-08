@@ -1,0 +1,66 @@
+{
+  "cues": [
+    {
+      "at": "1-5",
+      "to": "idea:the-day-turned-around"
+    },
+    {
+      "at": "6-16",
+      "to": "event:the-thirteenth-of-adar"
+    },
+    {
+      "at": "17-19",
+      "to": "event:the-first-purim"
+    },
+    {
+      "at": "20-28",
+      "to": "idea:sorrow-turned-to-joy"
+    },
+    {
+      "at": "29-32",
+      "to": "event:purim-letters"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-16",
+      "title": "The thirteenth of Adar",
+      "notes": [
+        {
+          "at": "1",
+          "text": "Adar falls in February and March. The day Haman chose by lot became the day his plan failed."
+        },
+        {
+          "at": "10",
+          "text": "No plunder is said three times in this chapter (verses 10, 15 and 16), though the king's decree allowed it. Saul's men in 1 Samuel 15 kept the plunder of Amalek."
+        }
+      ]
+    },
+    {
+      "at": "17-19",
+      "title": "Days of feasting",
+      "notes": [
+        {
+          "at": "19",
+          "text": "Jews today still keep Purim on 14 Adar, and in Jerusalem on 15 Adar, called Shushan Purim after Susa."
+        }
+      ]
+    },
+    {
+      "at": "20-32",
+      "title": "Letters for every generation",
+      "place": "susa",
+      "cast": ["mordecai", "esther"],
+      "notes": [
+        {
+          "at": "22",
+          "text": "Giving to the poor is one of Purim's four duties to this day, along with hearing the scroll, sending food gifts and a festive meal."
+        },
+        {
+          "at": "31",
+          "text": "The fasts and lamentations here are remembered in the Fast of Esther, kept on 13 Adar."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "id": "the-sleepless-night-quiz",
+  "idea": "the-sleepless-night",
+  "book": "esther",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What did the king do when he could not sleep?",
+      "choices": [
+        "Walked in the garden",
+        "Had the chronicles read to him",
+        "Called for Esther",
+        "Drank more wine"
+      ],
+      "answer": 1,
+      "explanation": "he ordered the Book of Records, the Chronicles, to be brought in and read to him",
+      "ref": "Esth 6:1",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "Why had Haman come to the palace that night?",
+      "choices": [
+        "To ask for Mordecai to be hanged",
+        "To bring more silver",
+        "To warn the king of a plot",
+        "To see the queen"
+      ],
+      "answer": 0,
+      "explanation": "to ask the king to hang Mordecai on the gallows",
+      "ref": "Esth 6:4",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "Whom did Haman think the king wanted to honor?",
+      "choices": ["Mordecai", "Memucan", "Himself", "Esther"],
+      "answer": 2,
+      "explanation": "Whom would the king be delighted to honor more than me?",
+      "ref": "Esth 6:6",
+      "page": 2
+    },
+    {
+      "id": "q4",
+      "prompt": "What did Zeresh and the advisers say would happen?",
+      "choices": [
+        "Haman would win",
+        "Haman would surely fall before Mordecai",
+        "The king would forget",
+        "Esther would be punished"
+      ],
+      "answer": 1,
+      "explanation": "for surely you will fall before him",
+      "ref": "Esth 6:13",
+      "page": 4
+    }
+  ],
+  "status": "draft"
+}

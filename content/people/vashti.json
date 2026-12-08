@@ -1,0 +1,57 @@
+{
+  "kind": "person",
+  "id": "vashti",
+  "name": "Vashti",
+  "say": {
+    "respell": "VASH-ty"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "וַשְׁתִּי",
+    "translit": "Vashti"
+  },
+  "aliases": ["Queen Vashti"],
+  "placeholder": "woman",
+  "summary": "The queen of Xerxes who refused to come and be shown to his guests at a feast. By Memucan's advice she was removed, and Esther later took her place.",
+  "claims": [
+    {
+      "text": "Queen Vashti gave a banquet for the women in the royal palace while the king feasted.",
+      "certainty": "scripture",
+      "refs": ["Esth 1:9"]
+    },
+    {
+      "text": "She refused to come at the king's command, and a royal decree said she would never again enter his presence.",
+      "certainty": "scripture",
+      "refs": ["Esth 1:12", "Esth 1:19"]
+    },
+    {
+      "text": "Who was Vashti, and why did she refuse?",
+      "certainty": "debated",
+      "sources": ["wikipedia-vashti"],
+      "positions": [
+        {
+          "label": "The rabbis",
+          "text": "The Talmud and midrash portray her as wicked and vain. They say she refused because of a sudden skin disease, and some make her a great-granddaughter of Nebuchadnezzar.",
+          "sources": ["wikipedia-vashti"]
+        },
+        {
+          "label": "A woman of dignity",
+          "text": "Harriet Beecher Stowe, Elizabeth Cady Stanton and later feminist readers praised her for refusing to be put on show.",
+          "sources": ["wikipedia-vashti"]
+        },
+        {
+          "label": "Amestris?",
+          "text": "Some have identified her with Amestris, Xerxes' queen in Herodotus, though others think the match does not work.",
+          "sources": ["wikipedia-vashti"]
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "passages": ["Esth 1:9-22", "Esth 2:1-4"],
+    "people": ["ahasuerus", "esther"],
+    "places": ["susa"],
+    "themes": ["nations"]
+  },
+  "status": "draft"
+}

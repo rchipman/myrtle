@@ -5641,6 +5641,278 @@
         "src": "/art/world/herodotus-histories.webp",
         "status": "draft"
       }
+    },
+    {
+      "id": "battle-of-thermopylae",
+      "title": "A small Greek force holds the pass at Thermopylae",
+      "year": {
+        "from": -480,
+        "to": -480,
+        "certainty": "consensus",
+        "sources": ["wikipedia-battle-of-thermopylae"]
+      },
+      "about": false,
+      "region": "Greece",
+      "location": {
+        "place": "Thermopylae, central Greece",
+        "lat": 38.8,
+        "lon": 22.54,
+        "confidence": "approximate"
+      },
+      "claim": {
+        "text": "In 480 BC a Greek force led by King Leonidas of Sparta held the narrow pass at Thermopylae against the army of Xerxes. When the Persians found a path around the pass, Leonidas stayed behind with the Spartans and Thespians to cover the retreat, and the Persians won the day.",
+        "certainty": "consensus",
+        "sources": ["wikipedia-battle-of-thermopylae"]
+      },
+      "detail": "The Greeks held the narrowest point of the pass, where the Phocians had built a wall, for three days of fighting. Ancient writers say the Greeks numbered about 7,000, with some 300 Spartans and 700 Thespians. Historians still argue over the exact numbers, and even over the month, since sources give July, August or September. The bulk of the Greek army got away, and the Greek navy pulled back from Artemisium. The battle is famous more for its example than for its effect on the war.",
+      "status": "draft",
+      "realms": ["Greek City-States", "Achaemenid Empire"],
+      "image": {
+        "alt": "A white marble bust of a helmeted warrior with a tall curved crest, a ram's-horn cheek guard and a damaged face, set against a pale wall.",
+        "title": "Marble bust of a Spartan warrior, traditionally called Leonidas, about 480 BC (plaster cast of the original in the Archaeological Museum of Sparta)",
+        "credit": "Photo: Pimpinellus, CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Leonidas_Statue.jpg",
+        "src": "/art/world/battle-of-thermopylae.webp",
+        "status": "draft"
+      }
+    },
+    {
+      "id": "battle-of-salamis",
+      "title": "The Greek fleet beats the Persians at Salamis",
+      "year": {
+        "from": -480,
+        "to": -480,
+        "certainty": "consensus",
+        "sources": ["wikipedia-battle-of-salamis"]
+      },
+      "about": false,
+      "region": "Greece",
+      "location": {
+        "place": "Straits of Salamis, near Athens",
+        "lat": 37.93,
+        "lon": 23.52,
+        "confidence": "approximate"
+      },
+      "claim": {
+        "text": "In September 480 BC the Greek fleet, led in practice by the Athenian Themistocles, beat Xerxes' much larger fleet in the narrow straits off the island of Salamis. Xerxes then went back to Asia with much of his army.",
+        "certainty": "consensus",
+        "sources": ["wikipedia-battle-of-salamis"]
+      },
+      "detail": "Themistocles sent a servant to Xerxes with a false message that the Greek fleet was divided and about to run. Xerxes sent his ships into the cramped straits, where they could not use their numbers and fell into disorder. Herodotus counts 378 Greek ships and over 1,200 Persian ones, but modern guesses for the Persians are 400 to 800. Xerxes left his general Mardonius in Greece, and Mardonius was beaten at Plataea in 479 BC. The Persians never again tried to conquer mainland Greece.",
+      "status": "draft",
+      "realms": ["Greek City-States", "Achaemenid Empire"],
+      "image": {
+        "alt": "The front of a wooden warship being rebuilt, with a pointed ram at the waterline and a large blue and white eye painted on the bow.",
+        "title": "The reconstructed Athenian trireme Olympias, in dry dock at Piraeus",
+        "credit": "Photo: Michael J. Taylor, CC BY-SA 3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Trireme_Olympias.jpg",
+        "src": "/art/world/battle-of-salamis.webp",
+        "status": "draft"
+      }
+    },
+    {
+      "id": "battle-of-himera",
+      "title": "Greek cities of Sicily beat Carthage at Himera",
+      "year": {
+        "from": -480,
+        "to": -480,
+        "certainty": "consensus",
+        "sources": ["wikipedia-battle-of-himera-480-bc"]
+      },
+      "about": false,
+      "region": "Italy (Sicily)",
+      "location": {
+        "place": "Himera, northern Sicily",
+        "lat": 37.97,
+        "lon": 13.83,
+        "confidence": "approximate"
+      },
+      "claim": {
+        "text": "In 480 BC Gelon of Syracuse and Theron of Akragas beat a Carthaginian army at Himera in Sicily. Carthage paid a large fine and looked to Africa for about 70 years.",
+        "certainty": "consensus",
+        "sources": ["wikipedia-battle-of-himera-480-bc"]
+      },
+      "detail": "Carthage had come to put an exiled tyrant back in power at Himera. Herodotus says the battle fell on the very day of Salamis, and Diodorus says it was the same time as Thermopylae, but modern scholars reject the idea of a joint plan by Carthage and Persia. Carthage paid 2,000 talents of silver but lost no land. The winners used spoils and captives to build public works, among them the Temple of Victory at Himera. The ancient army sizes are thought to be far too high.",
+      "status": "draft",
+      "realms": ["Carthage", "Greek City-States"],
+      "image": {
+        "alt": "A bird's-eye view of the low stone foundations and broken column drums of a Greek temple in a green field, with a road and railway line below it.",
+        "title": "The Temple of Victory at Himera, Sicily, seen from the museum",
+        "credit": "Photo: Clemensfranz, CC BY 2.5",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Himera_Viktoriatempel.jpg",
+        "src": "/art/world/battle-of-himera.webp",
+        "status": "draft"
+      }
+    },
+    {
+      "id": "aeschylus-the-persians",
+      "title": "Aeschylus stages \"The Persians\" in Athens",
+      "year": {
+        "from": -472,
+        "to": -472,
+        "certainty": "consensus",
+        "sources": ["wikipedia-the-persians"]
+      },
+      "about": false,
+      "region": "Greece",
+      "location": {
+        "place": "Theatre of Dionysus, Athens",
+        "lat": 37.97,
+        "lon": 23.73,
+        "confidence": "approximate"
+      },
+      "claim": {
+        "text": "In 472 BC the Athenian playwright Aeschylus staged The Persians at the City Dionysia festival, with Pericles paying for the chorus. It won first prize and is the oldest Greek tragedy that survives.",
+        "certainty": "consensus",
+        "sources": ["wikipedia-the-persians"]
+      },
+      "detail": "The play is set at Susa, one of the Persian capitals, and tells of Salamis from the Persian side, only eight years after the battle. Queen Atossa has a troubling dream, a messenger brings news of the defeat, and the ghost of King Darius blames his son Xerxes for his pride. Xerxes comes home in torn robes and joins the elders in a song of grief. Scholars disagree over whether the play pities the Persians or celebrates the Greek win.",
+      "status": "draft",
+      "realms": ["Greek City-States", "Achaemenid Empire"],
+      "image": {
+        "alt": "A marble bust of a bearded man with thick curly hair and a heavy brow, set against a grey wall.",
+        "title": "Herm of Aeschylus, Roman copy of a Greek bronze of about 340 to 320 BC, in the National Archaeological Museum, Naples",
+        "credit": "Photo: Zde, CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Herma_of_Aeschylus,_Klas08.jpg",
+        "src": "/art/world/aeschylus-the-persians.webp",
+        "status": "draft"
+      }
+    },
+    {
+      "id": "plebeians-secede-to-mons-sacer",
+      "title": "Rome's common people walk out and win their own officials",
+      "year": {
+        "from": -494,
+        "to": -494,
+        "certainty": "tradition",
+        "sources": ["wikipedia-conflict-of-the-orders"]
+      },
+      "about": true,
+      "region": "Italy (Rome)",
+      "location": {
+        "place": "Mons Sacer, near Rome",
+        "lat": 41.97,
+        "lon": 12.55,
+        "confidence": "approximate"
+      },
+      "claim": {
+        "text": "Roman tradition says that about 494 BC the common people of Rome refused to go to war. They left the city for the Sacred Mount until they won officials of their own, called tribunes.",
+        "certainty": "tradition",
+        "sources": ["wikipedia-conflict-of-the-orders"]
+      },
+      "detail": "The plebeians complained of farms left to ruin while they served in the army, and of debts that left many open to abuse and slavery. The settlement made the tribunes, whose persons were sacrosanct and who could veto acts of the Senate and magistrates. Later laws gave the plebeian council the power to make law for all citizens. No writer of that time survives, and some scholars doubt the old story or argue there was no real conflict at all.",
+      "status": "draft",
+      "realms": ["Roman Republic"],
+      "image": {
+        "alt": "A black and white engraving of a crowd of Roman soldiers with spears gathered below hills, as men in togas speak with a soldier in a crested helmet in the foreground.",
+        "title": "The Secession of the People to the Mons Sacer, engraved by B. Barloccini, 1849",
+        "credit": "Engraving: B. Barloccini, 1849, public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Secessio_plebis.JPG",
+        "src": "/art/world/plebeians-secede-to-mons-sacer.webp",
+        "status": "draft"
+      }
+    },
+    {
+      "id": "inaros-revolts-against-persia",
+      "title": "Inaros leads Egypt in revolt against Persia",
+      "year": {
+        "from": -460,
+        "to": -454,
+        "certainty": "debated",
+        "sources": ["wikipedia-inaros-ii"]
+      },
+      "about": true,
+      "region": "Egypt",
+      "location": {
+        "place": "Memphis, Egypt",
+        "lat": 29.85,
+        "lon": 31.25,
+        "confidence": "approximate"
+      },
+      "claim": {
+        "text": "Around 460 BC an Egyptian prince named Inaros rose against Persian rule, helped by more than 200 ships from Athens. The Persians crushed the revolt by about 454 BC.",
+        "certainty": "consensus",
+        "sources": ["wikipedia-inaros-ii"]
+      },
+      "detail": "The revolt began after Xerxes was killed and his son Artaxerxes I took the throne. The rebels beat a Persian army at Papremis, then besieged the Persians in the White Castle at Memphis for years. The Persian general Megabyzus broke the siege and trapped the Athenians on the island of Prosopitis, and only a few escaped to Cyrene. Inaros was taken to Susa. Thucydides and Diodorus differ on details, and the dates are not certain.",
+      "status": "draft",
+      "realms": ["Achaemenid Empire", "Greek City-States"],
+      "image": {
+        "alt": "A weathered block of marble carved in shallow relief with a long Athenian warship, its rows of oarsmen shown above the banks of oars.",
+        "title": "Votive relief of the Athenian state trireme Paralos, late 5th century BC, Acropolis Museum, Athens",
+        "credit": "Photo: Ad Meskens, CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Athens_Acropolis_museum_dedication_trireme.jpg",
+        "src": "/art/world/inaros-revolts-against-persia.webp",
+        "status": "draft"
+      }
+    },
+    {
+      "id": "yue-conquers-wu",
+      "title": "Goujian of Yue wins the war against the state of Wu",
+      "year": {
+        "from": -473,
+        "to": -473,
+        "certainty": "debated",
+        "sources": ["wikipedia-goujian", "wikipedia-wu-state"]
+      },
+      "about": false,
+      "region": "China",
+      "location": {
+        "place": "Wu and Yue, lower Yangtze",
+        "lat": 31.2,
+        "lon": 120.5,
+        "confidence": "approximate"
+      },
+      "claim": {
+        "text": "In 473 BC the southern Chinese state of Yue, led by King Goujian, took over its old rival, the state of Wu.",
+        "certainty": "consensus",
+        "sources": ["wikipedia-goujian", "wikipedia-wu-state"]
+      },
+      "detail": "Wu had beaten Yue and held Goujian as a servant for three years. After he went home he named wise advisers, rebuilt Yue and waited about ten years. Then he struck while the king of Wu, Fuchai, was away fighting the state of Qi. A well known saying about sleeping on firewood and tasting bile to remember his shame first appears in a writer of the Song period, not in the early histories. In 1965 diggers in Hubei found a bronze sword with gold lettering that names a king of Yue, and it is thought to be Goujian's.",
+      "status": "draft",
+      "realms": ["Yue"],
+      "image": {
+        "alt": "A close view of the flat of an old bronze sword blade patterned with a diamond lattice, with eight gold-inlaid characters in two columns near the hilt.",
+        "title": "The sword of Goujian, inlaid with gold characters, Hubei Provincial Museum",
+        "credit": "Photo: Siyuwj, CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sword_of_Goujian,_2019-06-15_02.jpg",
+        "src": "/art/world/yue-conquers-wu.webp",
+        "status": "draft"
+      }
+    },
+    {
+      "id": "sataspes-sails-for-africa",
+      "title": "A Persian noble is sent to sail around Africa",
+      "year": {
+        "from": -486,
+        "to": -465,
+        "certainty": "tradition",
+        "sources": ["wikipedia-sataspes"]
+      },
+      "about": true,
+      "region": "Africa (Atlantic coast)",
+      "location": {
+        "place": "Strait of Gibraltar",
+        "lat": 35.96,
+        "lon": -5.5,
+        "confidence": "approximate"
+      },
+      "claim": {
+        "text": "Herodotus tells that Sataspes, a cousin of King Xerxes, was sent to sail around Africa and turned back before he finished.",
+        "certainty": "tradition",
+        "sources": ["wikipedia-sataspes"]
+      },
+      "detail": "Sataspes sailed through the Pillars of Hercules, the Strait of Gibraltar, in an Egyptian ship with an Egyptian crew. He came home and said that at his farthest point he met small people dressed in palm leaves, and that his ship could go no further. Xerxes did not accept this excuse. The whole story comes from Herodotus, and no year is given, only that it fell in the reign of Xerxes.",
+      "status": "draft",
+      "realms": ["Achaemenid Empire"],
+      "image": {
+        "alt": "A satellite photograph of the Strait of Gibraltar, with Spain at the top left, Morocco on the right and deep blue water between them.",
+        "title": "The Strait of Gibraltar from the International Space Station, 2015",
+        "credit": "Photo: NASA / Scott Kelly, public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:ISS-44_Strait_of_Gibraltar.jpg",
+        "src": "/art/world/sataspes-sails-for-africa.webp",
+        "status": "draft"
+      }
     }
   ]
 }

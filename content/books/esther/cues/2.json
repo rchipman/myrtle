@@ -1,0 +1,81 @@
+{
+  "cues": [
+    {
+      "at": "1-4",
+      "to": "idea:an-orphan-becomes-queen"
+    },
+    {
+      "at": "5-7",
+      "to": "name:mordecai"
+    },
+    {
+      "at": "8-14",
+      "to": "name:hegai"
+    },
+    {
+      "at": "15-18",
+      "to": "event:esther-made-queen"
+    },
+    {
+      "at": "19-23",
+      "to": "idea:the-plot-at-the-gate"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-4",
+      "title": "A search for a queen",
+      "place": "susa",
+      "cast": ["ahasuerus"],
+      "notes": [
+        {
+          "at": "3",
+          "text": "The young women were gathered from every province, so many families across the empire lost a daughter to the palace."
+        }
+      ]
+    },
+    {
+      "at": "5-7",
+      "title": "Mordecai and Hadassah",
+      "place": "susa",
+      "notes": [
+        {
+          "at": "5",
+          "text": "Mordecai's line runs back to Kish, the name of King Saul's father. Saul was also a Benjamite."
+        },
+        {
+          "at": "7",
+          "text": "Hadassah means myrtle, a sweet-smelling evergreen shrub. Isaiah 55:13 says the myrtle will grow in place of the brier."
+        }
+      ]
+    },
+    {
+      "at": "8-18",
+      "title": "Twelve months in the harem",
+      "place": "susa",
+      "cast": ["hegai"],
+      "notes": [
+        {
+          "at": "12",
+          "text": "Myrrh was a costly resin from Arabia and East Africa, used for perfume and in anointing oil."
+        },
+        {
+          "at": "16",
+          "text": "Tebeth falls in December and January. Esther came to the king four years after Vashti was put away."
+        }
+      ]
+    },
+    {
+      "at": "19-23",
+      "title": "A plot at the king's gate",
+      "place": "susa",
+      "cast": ["mordecai"],
+      "notes": [
+        {
+          "at": "23",
+          "text": "Hanging here likely means the bodies were put on a stake or pole, a Persian way of punishing traitors. Darius boasted of impaling rebels in his Behistun inscription."
+        }
+      ]
+    }
+  ]
+}
