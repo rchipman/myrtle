@@ -45,6 +45,7 @@ import {
   markSeen,
   replaceProgress,
 } from "@/lib/progress/store";
+import { useReaderName } from "@/lib/prefs";
 import { CARD } from "@/lib/ui";
 import { cn } from "@/lib/cn";
 
@@ -76,6 +77,7 @@ export function JourneyView({
   paths?: ReactNode;
 }) {
   const j = useJourney(data);
+  const name = useReaderName();
   const ready = j !== null;
 
   // The sections render after hydration, so a link to "#cards" lands here
@@ -88,7 +90,9 @@ export function JourneyView({
   return (
     <div className="pb-16">
       <header className="max-w-2xl">
-        <h1 className="type-headline-l">My Journey</h1>
+        <h1 className="type-headline-l">
+          {name ? `${name}’s journey` : "My Journey"}
+        </h1>
         <p className="mt-2 type-lead text-ink-muted">
           From Eden to the ends of the earth, one idea at a time. Your progress
           is kept in this browser.
