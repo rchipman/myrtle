@@ -1,0 +1,97 @@
+{
+  "id": "god-came-from-teman",
+  "book": "habakkuk",
+  "arc": "the-prayer",
+  "order": 6,
+  "title": "God came from Teman",
+  "body": [
+    "Chapter 3 is a prayer set to music. Its heading, **Shigionoth**, is a word no one fully understands, and the word Selah appears three times. Habakkuk has heard what God did long ago. Do it again in our years, he prays. In your anger, remember mercy.",
+    "Then he sees God marching up from the south, from Teman and Mount Paran, the desert lands of Edom and Sinai. God's glory covers the sky. The old mountains crumble, and the tents of Cushan and Midian shake. Moses' blessing and Deborah's song also picture God coming from those southern hills.",
+    "The poem paints God as a warrior riding horses and chariots of salvation, with bow and shining spear. Rivers and sea seem to be his targets, and sun and moon stand still. Many readers hear the parting of the sea and Joshua's long day, retold as a great storm. God goes out to save his people."
+  ],
+  "heads": ["Out of the south", "Storm over the sea"],
+  "verses": ["Hab 3:1-2", "Hab 3:3-7", "Hab 3:8-15"],
+  "deeper": [
+    "Teman means south. It was a clan and district of Edom, south and east of Judah.",
+    "Inscriptions from about 800 BC at Kuntillet Ajrud in Sinai also link the God of Israel with Teman.",
+    "The Dead Sea Scrolls commentary on Habakkuk stops at the end of chapter 2. Some think chapter 3 was a separate psalm; others think the commentary simply chose to skip it."
+  ],
+  "quotes": [
+    {
+      "ref": "Hab 3:3",
+      "translation": "BSB",
+      "text": "God came from Teman, and the Holy One from Mount Paran. Selah His glory covered the heavens, and His praise filled the earth."
+    },
+    {
+      "ref": "Hab 3:2",
+      "translation": "BSB",
+      "text": "O LORD, I have heard the report of You; I stand in awe, O LORD, of Your deeds. Revive them in these years; make them known in these years. In Your wrath, remember mercy!"
+    },
+    {
+      "ref": "Hab 3:7",
+      "translation": "BSB",
+      "text": "I saw the tents of Cushan in distress; the curtains of Midian were trembling."
+    }
+  ],
+  "whereToRead": ["Hab 3:1-15", "Deut 33:2", "Judg 5:4-5", "Ps 77:16-20"],
+  "claims": [
+    {
+      "text": "Habakkuk's prayer is set according to Shigionoth and uses the word Selah three times.",
+      "certainty": "scripture",
+      "refs": ["Hab 3:1", "Hab 3:3", "Hab 3:9", "Hab 3:13"]
+    },
+    {
+      "text": "God comes from Teman and Mount Paran, and the tents of Cushan and Midian tremble.",
+      "certainty": "scripture",
+      "refs": ["Hab 3:3", "Hab 3:7"]
+    },
+    {
+      "text": "Moses' blessing and Deborah's song also picture the LORD coming from Seir, Edom and Paran.",
+      "certainty": "scripture",
+      "refs": ["Deut 33:2", "Judg 5:4"]
+    },
+    {
+      "text": "Inscriptions at Kuntillet Ajrud in Sinai, from about 800 BC, use Teman as a place name with the God of Israel.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-teman-edom"]
+    },
+    {
+      "text": "Whether chapter 3 first belonged to Habakkuk's book is debated.",
+      "certainty": "debated",
+      "sources": [
+        "wikipedia-book-of-habakkuk",
+        "wikipedia-pesher-habakkuk",
+        "eb1911-habakkuk"
+      ],
+      "positions": [
+        {
+          "label": "A later psalm",
+          "text": "Some scholars think chapter 3 was a separate hymn added later, partly because the Qumran commentary leaves it out.",
+          "sources": ["wikipedia-book-of-habakkuk", "eb1911-habakkuk"]
+        },
+        {
+          "label": "Part of the book",
+          "text": "Chapter 3 is in every copy of the Greek Septuagint, and the Qumran writer may have skipped it on purpose because it did not fit his topic.",
+          "sources": ["wikipedia-book-of-habakkuk", "wikipedia-pesher-habakkuk"]
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "passages": [
+      "Hab 3:1-15",
+      "Deut 33:2",
+      "Judg 5:4",
+      "Exod 15:1-10",
+      "Josh 10:12-13"
+    ],
+    "people": ["habakkuk", "moses", "deborah"],
+    "places": ["teman-jer-49-7", "mount-paran", "cushan", "midian", "red-sea"],
+    "themes": ["redemption", "hope", "providence"]
+  },
+  "card": {
+    "summary": "Habakkuk's song sees God marching from the southern desert like a storm, coming to save his people again.",
+    "quote": 0
+  },
+  "status": "draft"
+}

@@ -1,0 +1,44 @@
+{
+  "id": "the-righteous-will-live-by-faith-quiz",
+  "idea": "the-righteous-will-live-by-faith",
+  "book": "habakkuk",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "According to Habakkuk 2:4, how will the righteous live?",
+      "choices": ["By strength", "By faith", "By wisdom", "By the sword"],
+      "answer": 1,
+      "explanation": "but the righteous will live by faith",
+      "ref": "Hab 2:4",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What does the proud man enlarge his appetite like?",
+      "choices": ["The sea", "A lion", "Sheol", "Fire"],
+      "answer": 2,
+      "explanation": "He enlarges his appetite like Sheol",
+      "ref": "Hab 2:5",
+      "page": 1
+    },
+    {
+      "id": "q3",
+      "prompt": "Which New Testament book quotes this line along with Galatians and Hebrews?",
+      "choices": ["Romans", "Acts", "James", "Revelation"],
+      "answer": 0,
+      "explanation": "just as it is written: “The righteous will live by faith.”",
+      "ref": "Rom 1:17",
+      "page": 3
+    },
+    {
+      "id": "q4",
+      "prompt": "Which word best fits the Hebrew emunah besides faith?",
+      "choices": ["Faithfulness", "Wisdom", "Strength", "Silence"],
+      "answer": 0,
+      "explanation": "the righteous will live by faith",
+      "ref": "Hab 2:4",
+      "page": 2
+    }
+  ],
+  "status": "draft"
+}

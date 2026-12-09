@@ -1,0 +1,47 @@
+{
+  "id": "habakkuk-chapter-1",
+  "book": "habakkuk",
+  "chapter": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What does Habakkuk ask God first?",
+      "choices": [
+        "Where are you?",
+        "How long?",
+        "Who are you?",
+        "What should I do?"
+      ],
+      "answer": 1,
+      "explanation": "How long, O LORD, must I call for help",
+      "ref": "Hab 1:2"
+    },
+    {
+      "id": "q2",
+      "prompt": "What are the Chaldeans' horses fiercer than?",
+      "choices": [
+        "Lions in the thicket",
+        "Wolves of the night",
+        "Bears in the woods",
+        "Bulls of Bashan"
+      ],
+      "answer": 1,
+      "explanation": "fiercer than wolves of the night",
+      "ref": "Hab 1:8"
+    },
+    {
+      "id": "q3",
+      "prompt": "What does Habakkuk compare people to?",
+      "choices": [
+        "Sheep without a shepherd",
+        "Fish of the sea",
+        "Grass of the field",
+        "Birds in a snare"
+      ],
+      "answer": 1,
+      "explanation": "You have made men like the fish of the sea",
+      "ref": "Hab 1:14"
+    }
+  ],
+  "status": "draft"
+}

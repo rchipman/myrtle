@@ -1,0 +1,37 @@
+{
+  "id": "shigionoth",
+  "kind": "word",
+  "term": "Shigionoth",
+  "forms": ["Shiggaion"],
+  "summary": "A musical word in the heading of Habakkuk's prayer. No one knows for sure what it means.",
+  "body": [
+    "Habakkuk 3 is headed a prayer of Habakkuk the prophet, according to Shigionoth. A related word, Shiggaion, heads Psalm 7. Like Selah, it seems to be a note for the singers or musicians, and later readers lost the key to it.",
+    "Guesses differ. Some think it named a tune or musical setting. The Jerusalem Bible suggested it meant sung in the tone of a lament. Others think it marked a song full of strong feeling. Many Bibles simply leave the word in Hebrew."
+  ],
+  "refs": ["Hab 3:1", "Ps 7:1"],
+  "claims": [
+    {
+      "text": "Habakkuk's prayer is set according to Shigionoth, and Psalm 7 is called a Shiggaion of David.",
+      "certainty": "scripture",
+      "refs": ["Hab 3:1", "Ps 7:1"]
+    },
+    {
+      "text": "The meaning of Shigionoth is uncertain.",
+      "certainty": "debated",
+      "sources": ["wikipedia-book-of-habakkuk", "wikipedia-psalm-7"],
+      "positions": [
+        {
+          "label": "A musical setting",
+          "text": "The New Living Translation notes that the word probably marks the prayer's musical setting, and the Jerusalem Bible suggested the tone of a dirge.",
+          "sources": ["wikipedia-book-of-habakkuk"]
+        },
+        {
+          "label": "An emotional song",
+          "text": "The related word shiggaion in Psalm 7 may mean a song of strong feeling.",
+          "sources": ["wikipedia-psalm-7"]
+        }
+      ]
+    }
+  ],
+  "status": "draft"
+}

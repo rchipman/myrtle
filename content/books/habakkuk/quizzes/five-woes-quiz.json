@@ -1,0 +1,49 @@
+{
+  "id": "five-woes-quiz",
+  "idea": "five-woes",
+  "book": "habakkuk",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "How many times does the taunt song say woe?",
+      "choices": ["Three", "Five", "Seven", "Ten"],
+      "answer": 1,
+      "explanation": "Woe to him who amasses what is not his",
+      "ref": "Hab 2:6",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What will cry out from the wall?",
+      "choices": ["The watchmen", "The stones", "The birds", "The children"],
+      "answer": 1,
+      "explanation": "For the stones will cry out from the wall",
+      "ref": "Hab 2:11",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "The earth will be filled with the knowledge of the glory of the LORD as what?",
+      "choices": [
+        "The stars fill the sky",
+        "The waters cover the sea",
+        "The sun lights the day",
+        "Grass covers the hills"
+      ],
+      "answer": 1,
+      "explanation": "as the waters cover the sea",
+      "ref": "Hab 2:14",
+      "page": 3
+    },
+    {
+      "id": "q4",
+      "prompt": "What should all the earth do before the LORD in his holy temple?",
+      "choices": ["Sing", "Be silent", "Bow down", "Rejoice"],
+      "answer": 1,
+      "explanation": "let all the earth be silent before Him",
+      "ref": "Hab 2:20",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

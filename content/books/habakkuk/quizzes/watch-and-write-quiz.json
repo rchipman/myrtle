@@ -1,0 +1,54 @@
+{
+  "id": "watch-and-write-quiz",
+  "idea": "watch-and-write",
+  "book": "habakkuk",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What does Habakkuk say God's eyes are too pure to do?",
+      "choices": ["Weep", "Look upon evil", "Sleep", "Close"],
+      "answer": 1,
+      "explanation": "Your eyes are too pure to look upon evil",
+      "ref": "Hab 1:13",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What does the foe burn incense to?",
+      "choices": ["His sword", "His fishing net", "His chariot", "His king"],
+      "answer": 1,
+      "explanation": "burns incense to his fishing net",
+      "ref": "Hab 1:16",
+      "page": 1
+    },
+    {
+      "id": "q3",
+      "prompt": "Where does Habakkuk station himself to wait?",
+      "choices": [
+        "In the temple",
+        "By the river",
+        "On the ramparts",
+        "In the desert"
+      ],
+      "answer": 2,
+      "explanation": "station myself on the ramparts",
+      "ref": "Hab 2:1",
+      "page": 2
+    },
+    {
+      "id": "q4",
+      "prompt": "What does God tell Habakkuk to do with the vision?",
+      "choices": [
+        "Keep it secret",
+        "Write it on tablets",
+        "Sing it in the temple",
+        "Tell only the king"
+      ],
+      "answer": 1,
+      "explanation": "Write down this vision and clearly inscribe it on tablets",
+      "ref": "Hab 2:2",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

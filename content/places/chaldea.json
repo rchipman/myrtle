@@ -1,0 +1,45 @@
+{
+  "kind": "place",
+  "id": "chaldea",
+  "name": "Chaldea",
+  "say": {
+    "respell": "kal-DEE-uh"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "כַּשְׂדִּים",
+    "translit": "Kasdim"
+  },
+  "aliases": ["Chaldeans", "Chaldees", "Kasdim", "Leb-kamai"],
+  "placeholder": "place-mesopotamian-large",
+  "summary": "The marshy land of far southern Mesopotamia, home of the Chaldean tribes. In the Bible the Chaldeans often means the Babylonians, the empire that took Jerusalem.",
+  "claims": [
+    {
+      "text": "God tells Habakkuk he is raising up the Chaldeans, a ruthless nation that seizes homes not its own.",
+      "certainty": "scripture",
+      "refs": ["Hab 1:6"]
+    },
+    {
+      "text": "Abram's family set out from Ur of the Chaldeans.",
+      "certainty": "scripture",
+      "refs": ["Gen 11:31"]
+    },
+    {
+      "text": "Chaldean tribes settled in the far south of Babylonia between about 1000 and 800 BC. Later, the Hebrew Bible used the name for all of Babylonia and its people.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-chaldea"]
+    }
+  ],
+  "tags": {
+    "passages": ["Hab 1:6", "Gen 11:31", "Jer 25:12"],
+    "people": ["nebuchadnezzar", "habakkuk"],
+    "places": ["babylon"]
+  },
+  "location": {
+    "lat": 30.962222,
+    "lon": 46.104444,
+    "confidence": "likely",
+    "sources": ["openbible-geocoding"]
+  },
+  "status": "draft"
+}

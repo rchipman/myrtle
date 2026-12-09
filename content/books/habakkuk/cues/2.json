@@ -1,0 +1,85 @@
+{
+  "cues": [
+    {
+      "at": "1",
+      "to": "event:the-watchman-on-the-ramparts"
+    },
+    {
+      "at": "2-3",
+      "to": "idea:watch-and-write"
+    },
+    {
+      "at": "4-5",
+      "to": "idea:the-righteous-will-live-by-faith"
+    },
+    {
+      "at": "6-10",
+      "to": "idea:five-woes"
+    },
+    {
+      "at": "11",
+      "to": "thing",
+      "title": "Stones and rafters",
+      "text": "Houses in Judah had stone walls with wooden beams laid across for the roof. Habakkuk imagines both parts of a house built by theft calling out what they saw."
+    },
+    {
+      "at": "12-14",
+      "to": "thing",
+      "title": "A city built with blood",
+      "text": "Kings boasted in their inscriptions about the cities they built with captured workers. Habakkuk says such work only feeds the fire."
+    },
+    {
+      "at": "15-17",
+      "to": "name:lebanon"
+    },
+    {
+      "at": "18-19",
+      "to": "thing",
+      "title": "Idols with no breath",
+      "text": "Idols were carved from wood or stone, then often covered with thin sheets of gold or silver. Habakkuk mocks the maker who asks his own handiwork for guidance."
+    },
+    {
+      "at": "20",
+      "to": "god"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-3",
+      "title": "On the watchtower",
+      "place": "jerusalem",
+      "notes": [
+        {
+          "at": "2",
+          "text": "Translators read the runner two ways: a messenger who carries the vision far, or anyone who can read it at a glance as they hurry past."
+        }
+      ]
+    },
+    {
+      "at": "4-5",
+      "title": "The proud and the righteous",
+      "place": "jerusalem",
+      "notes": [
+        {
+          "at": "5",
+          "text": "Sheol is the Hebrew name for the place of the dead, pictured as a mouth that is never full."
+        }
+      ]
+    },
+    {
+      "at": "6-20",
+      "title": "Five woes",
+      "place": "babylon",
+      "notes": [
+        {
+          "at": "16",
+          "text": "The cup in the LORD's right hand is a picture Jeremiah uses too: a cup of judgment each proud nation must drink in turn."
+        },
+        {
+          "at": "17",
+          "text": "Nebuchadnezzar left inscriptions in the mountains of Lebanon boasting that he cut its cedars for Babylon."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "kind": "place",
+  "id": "cushan",
+  "name": "Cushan",
+  "say": {
+    "respell": "KOO-shan"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "כּוּשָׁן",
+    "translit": "Kushan"
+  },
+  "aliases": [],
+  "placeholder": "place-desert",
+  "summary": "A people of the southern desert named once in the Bible, beside Midian, whose tents shake when God comes.",
+  "claims": [
+    {
+      "text": "Habakkuk sees the tents of Cushan in distress and the curtains of Midian trembling.",
+      "certainty": "scripture",
+      "refs": ["Hab 3:7"]
+    },
+    {
+      "text": "Who Cushan was is not known.",
+      "certainty": "debated",
+      "sources": ["wikipedia-cushan-rishathaim", "augustine-city-of-god-18"],
+      "positions": [
+        {
+          "label": "Near Midian",
+          "text": "Because the line pairs it with Midian, many readers take Cushan as a desert tribe near Midian, east of the Gulf of Aqaba.",
+          "sources": ["openbible-geocoding"]
+        },
+        {
+          "label": "Linked to Cush",
+          "text": "The name may point to Cushite roots, like the name of King Cushan-rishathaim in Judges. The old Latin Augustine read has the tents of Ethiopia.",
+          "sources": ["wikipedia-cushan-rishathaim", "augustine-city-of-god-18"]
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "passages": ["Hab 3:7", "Judg 3:8"],
+    "people": [],
+    "places": ["midian", "cush"]
+  },
+  "location": {
+    "lat": 28.4947,
+    "lon": 35.0122,
+    "confidence": "uncertain",
+    "sources": ["openbible-geocoding"]
+  },
+  "status": "draft"
+}

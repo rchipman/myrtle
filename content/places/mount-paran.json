@@ -1,0 +1,62 @@
+{
+  "kind": "place",
+  "id": "mount-paran",
+  "name": "Mount Paran",
+  "say": {
+    "respell": "PAIR-un"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "פָּארָן",
+    "translit": "Paran"
+  },
+  "aliases": ["Paran"],
+  "placeholder": "place-mountain",
+  "summary": "A mountain in the southern wilderness, named in two old songs where God comes like the dawn from the desert to meet his people.",
+  "claims": [
+    {
+      "text": "Moses' blessing says the LORD shone forth from Mount Paran.",
+      "certainty": "scripture",
+      "refs": ["Deut 33:2"]
+    },
+    {
+      "text": "Habakkuk sings that the Holy One came from Mount Paran.",
+      "certainty": "scripture",
+      "refs": ["Hab 3:3"]
+    },
+    {
+      "text": "The Wilderness of Paran is where Israel camped during its desert years and where Ishmael grew up, but where it and its mountain lay is debated.",
+      "certainty": "debated",
+      "sources": ["wikipedia-desert-of-paran"],
+      "positions": [
+        {
+          "label": "In Sinai",
+          "text": "Some place Paran in the Sinai Peninsula, at Wadi Feiran, close to Egypt.",
+          "sources": ["wikipedia-desert-of-paran"]
+        },
+        {
+          "label": "East of the Gulf of Aqaba",
+          "text": "Eusebius, writing in the 300s AD, put Pharan three days' journey east of Aila, near modern Eilat and Aqaba.",
+          "sources": ["wikipedia-desert-of-paran"]
+        },
+        {
+          "label": "In Arabia",
+          "text": "Islamic tradition has often placed Paran in the Hejaz, near Mecca.",
+          "sources": ["wikipedia-desert-of-paran"]
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "passages": ["Hab 3:3", "Deut 33:2", "Num 10:12"],
+    "people": ["moses"],
+    "places": ["mount-sinai", "teman-jer-49-7"]
+  },
+  "location": {
+    "lat": 28.539722,
+    "lon": 33.973333,
+    "confidence": "uncertain",
+    "sources": ["openbible-geocoding"]
+  },
+  "status": "draft"
+}

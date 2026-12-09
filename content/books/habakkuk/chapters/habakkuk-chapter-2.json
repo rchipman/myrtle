@@ -1,0 +1,42 @@
+{
+  "id": "habakkuk-chapter-2",
+  "book": "habakkuk",
+  "chapter": 2,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Why should Habakkuk wait for the vision even if it lingers?",
+      "choices": [
+        "It will surely come",
+        "It is only a dream",
+        "It is for another prophet",
+        "It has been canceled"
+      ],
+      "answer": 0,
+      "explanation": "since it will surely come and will not delay",
+      "ref": "Hab 2:3"
+    },
+    {
+      "id": "q2",
+      "prompt": "Who builds his house by unjust gain?",
+      "choices": [
+        "The one who is warned with a woe",
+        "The righteous one",
+        "The prophet",
+        "The herald"
+      ],
+      "answer": 0,
+      "explanation": "Woe to him who builds his house by unjust gain",
+      "ref": "Hab 2:9"
+    },
+    {
+      "id": "q3",
+      "prompt": "What does the idol have none of?",
+      "choices": ["Gold", "Breath", "Wood", "Silver"],
+      "answer": 1,
+      "explanation": "yet there is no breath in it at all",
+      "ref": "Hab 2:19"
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,114 @@
+{
+  "id": "habakkuk",
+  "osis": "Hab",
+  "title": "Habakkuk",
+  "genre": "prophets",
+  "bigIdea": "Habakkuk argues with God about why evil wins, waits on the watchtower for an answer, and learns to trust God even when the fig tree has no fruit.",
+  "context": {
+    "author": {
+      "text": "The book names Habakkuk the prophet twice and tells nothing else about him. Later stories made him a Levite singer, the boy Elisha raised to life, or the man who carried food to Daniel in the lions' den.",
+      "certainty": "tradition",
+      "refs": ["Hab 1:1", "Hab 3:1"],
+      "sources": [
+        "wikipedia-book-of-habakkuk",
+        "jewish-encyclopedia-habakkuk",
+        "eb1911-habakkuk"
+      ]
+    },
+    "audience": {
+      "text": "Most of the book is a conversation between the prophet and God. It was kept for Judah, which watched violence at home and a cruel new empire rising abroad.",
+      "certainty": "scripture",
+      "refs": ["Hab 1:2-6", "Hab 2:2-3"]
+    },
+    "setting": {
+      "text": "God says he is raising up the Chaldeans, the Babylonians, a fast and fearsome nation that takes lands not its own. Judah's own courts are failing, and the prophet cannot see why God is silent.",
+      "certainty": "scripture",
+      "refs": ["Hab 1:4", "Hab 1:6-11", "Hab 1:13"]
+    },
+    "date": {
+      "text": "Habakkuk names no king. The rise of the Babylonians points to the late 600s BC, but how late is debated.",
+      "certainty": "debated",
+      "sources": [
+        "wikipedia-book-of-habakkuk",
+        "eb1911-habakkuk",
+        "jewish-encyclopedia-habakkuk"
+      ],
+      "positions": [
+        {
+          "label": "Under Jehoiakim",
+          "text": "Many place the book in the reign of Jehoiakim, about 609 to 598 BC, around the time Babylon beat Egypt at Carchemish in about 605 BC.",
+          "sources": ["wikipedia-book-of-habakkuk", "eb1911-habakkuk"]
+        },
+        {
+          "label": "Under Josiah",
+          "text": "Karl Budde read the oppressor of chapter 1 as Assyria, with Babylon as God's tool against it, which puts the book between about 621 and 609 BC.",
+          "sources": ["eb1911-habakkuk", "jewish-encyclopedia-habakkuk-book"]
+        },
+        {
+          "label": "Earlier or in layers",
+          "text": "Some Jewish commentators placed Habakkuk under King Manasseh. Some critics around 1900 split the book into parts written as late as the 500s BC.",
+          "sources": ["jewish-encyclopedia-habakkuk", "eb1911-habakkuk"]
+        }
+      ]
+    },
+    "manuscripts": {
+      "text": "Habakkuk was copied as one of the Twelve Prophets. A commentary on chapters 1 and 2 was among the first Dead Sea Scrolls found in 1947, and the oldest complete Hebrew copy is in the Leningrad Codex of AD 1008.",
+      "certainty": "consensus",
+      "sources": [
+        "wikipedia-pesher-habakkuk",
+        "wikipedia-book-of-habakkuk",
+        "wikipedia-leningrad-codex"
+      ]
+    }
+  },
+  "storyPlace": "divided-kingdom",
+  "readingMinutes": 7,
+  "arcs": [
+    {
+      "id": "complaints",
+      "title": "How long, O LORD?",
+      "range": "Hab 1:1-2:1",
+      "summary": "Habakkuk asks why God lets violence win in Judah, and God answers that he is raising up the Babylonians. That answer makes the prophet ask again, and he climbs his watchtower to wait."
+    },
+    {
+      "id": "the-vision",
+      "title": "The vision and the five woes",
+      "range": "Hab 2:2-20",
+      "summary": "God tells him to write the vision plainly and wait for it, because the righteous will live by faith. Five woes follow on the greedy, the violent and the idol makers."
+    },
+    {
+      "id": "the-prayer",
+      "title": "Habakkuk's prayer",
+      "range": "Hab 3:1-19",
+      "summary": "A song remembers God coming from the south in storm and light to save his people. It ends with a promise to rejoice in God even when the crops and flocks fail."
+    }
+  ],
+  "tags": {
+    "passages": [
+      "Hab 1:2",
+      "Hab 1:6",
+      "Hab 2:2-3",
+      "Hab 2:4",
+      "Hab 2:14",
+      "Hab 2:20",
+      "Hab 3:2",
+      "Hab 3:17-19",
+      "Rom 1:17",
+      "Gal 3:11",
+      "Heb 10:38"
+    ],
+    "people": ["habakkuk", "jehoiakim", "nebuchadnezzar"],
+    "places": [
+      "chaldea",
+      "babylon",
+      "jerusalem",
+      "teman-jer-49-7",
+      "mount-paran",
+      "cushan",
+      "midian",
+      "lebanon"
+    ],
+    "themes": ["faith", "hope", "righteousness", "nations", "providence"]
+  },
+  "status": "draft"
+}

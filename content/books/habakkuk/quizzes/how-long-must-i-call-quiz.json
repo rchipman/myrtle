@@ -1,0 +1,49 @@
+{
+  "id": "how-long-must-i-call-quiz",
+  "idea": "how-long-must-i-call",
+  "book": "habakkuk",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What does Habakkuk call his message in the first verse?",
+      "choices": ["A song", "A burden", "A riddle", "A letter"],
+      "answer": 1,
+      "explanation": "This is the burden that Habakkuk the prophet received in a vision",
+      "ref": "Hab 1:1",
+      "page": 3
+    },
+    {
+      "id": "q2",
+      "prompt": "What word does Habakkuk cry out to God?",
+      "choices": ["“Help!”", "“Mercy!”", "“Violence!”", "“Justice!”"],
+      "answer": 2,
+      "explanation": "cry out to You, “Violence!” but You do not save?",
+      "ref": "Hab 1:2",
+      "page": 1
+    },
+    {
+      "id": "q3",
+      "prompt": "What does Habakkuk say has happened to the law?",
+      "choices": [
+        "It is lost",
+        "It is paralyzed",
+        "It is rewritten",
+        "It is forgotten"
+      ],
+      "answer": 1,
+      "explanation": "Therefore the law is paralyzed, and justice never goes forth.",
+      "ref": "Hab 1:4",
+      "page": 2
+    },
+    {
+      "id": "q4",
+      "prompt": "Who hem in the righteous?",
+      "choices": ["The priests", "The Egyptians", "The wicked", "The prophets"],
+      "answer": 2,
+      "explanation": "For the wicked hem in the righteous",
+      "ref": "Hab 1:4",
+      "page": 2
+    }
+  ],
+  "status": "draft"
+}

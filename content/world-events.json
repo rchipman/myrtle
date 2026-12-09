@@ -8173,6 +8173,180 @@
         "status": "draft"
       },
       "realms": ["Greek City-States"]
+    },
+    {
+      "id": "harran-falls",
+      "title": "Babylon and the Medes take Harran",
+      "year": {
+        "from": -610,
+        "to": -609,
+        "certainty": "consensus",
+        "sources": ["wikipedia-fall-of-harran"]
+      },
+      "about": true,
+      "region": "Upper Mesopotamia (Turkey)",
+      "location": {
+        "place": "Harran",
+        "lat": 36.87,
+        "lon": 39.03,
+        "confidence": "certain"
+      },
+      "claim": {
+        "text": "In about 610 BC the armies of Babylon and the Medes captured Harran, where the last Assyrian king, Ashur-uballit II, had set up his court after Nineveh fell. A try to win it back with Egyptian help failed the next year.",
+        "certainty": "consensus",
+        "sources": ["wikipedia-fall-of-harran", "wikipedia-harran"]
+      },
+      "detail": "Harran was the town where Abram's family stopped on the way to Canaan. Its fall ended the Assyrian Empire, leaving Babylon to face Egypt, which Habakkuk's Chaldeans soon did at Carchemish.",
+      "status": "draft",
+      "image": {
+        "src": "/art/world/harran-falls.webp",
+        "alt": "A long stretch of ruined stone city wall running across dry, flat ground under a pale sky.",
+        "title": "The city walls of Harran, Şanlıurfa Province, Turkey",
+        "credit": "Photo: Clemens Schmillen, CC BY-SA 4.0, via Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Harran_city_walls.jpg",
+        "status": "draft"
+      },
+      "realms": [
+        "Neo-Babylonian Empire",
+        "Median Kingdom",
+        "Neo-Assyrian Empire"
+      ]
+    },
+    {
+      "id": "diolkos",
+      "title": "The Diolkos: ships dragged across Greece",
+      "year": {
+        "from": -600,
+        "to": -600,
+        "certainty": "consensus",
+        "sources": ["wikipedia-diolkos"]
+      },
+      "about": true,
+      "region": "Isthmus of Corinth (Greece)",
+      "location": {
+        "place": "Diolkos, Isthmus of Corinth",
+        "lat": 37.95,
+        "lon": 22.96,
+        "confidence": "approximate"
+      },
+      "claim": {
+        "text": "In about 600 BC the Corinthians built the Diolkos, a paved trackway about 6 to 8.5 km long across the narrow Isthmus of Corinth. Ships and cargo were hauled over it on wheeled carts instead of sailing all the way around southern Greece.",
+        "certainty": "consensus",
+        "sources": ["wikipedia-diolkos"]
+      },
+      "detail": "It stayed in use until the first century AD. Paul later lived in Corinth, a city made rich by its two harbors and this shortcut between them.",
+      "status": "draft",
+      "image": {
+        "src": "/art/world/diolkos.webp",
+        "alt": "Worn stone paving with two grooves cut into it, running beside the water of a narrow canal.",
+        "title": "The Diolkos paved trackway beside the Corinth Canal, Greece",
+        "credit": "Photo: Davide Mauro, CC BY-SA 4.0, via Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Diolkos_02.jpg",
+        "status": "draft"
+      },
+      "realms": ["Greek City-States"]
+    },
+    {
+      "id": "naukratis",
+      "title": "Greek traders settle at Naukratis in Egypt",
+      "year": {
+        "from": -625,
+        "to": -625,
+        "certainty": "consensus",
+        "sources": ["wikipedia-naukratis"]
+      },
+      "about": true,
+      "region": "Nile Delta (Egypt)",
+      "location": {
+        "place": "Naukratis",
+        "lat": 30.9,
+        "lon": 30.59,
+        "confidence": "certain"
+      },
+      "claim": {
+        "text": "In the late 600s BC Greek traders settled at Naukratis on the Canopic branch of the Nile, the first lasting Greek settlement in Egypt. The pharaohs of the 26th Dynasty let Greeks trade there.",
+        "certainty": "consensus",
+        "sources": ["wikipedia-naukratis"]
+      },
+      "detail": "Greek silver, wine and oil came in, and Egyptian grain and linen went out. The same pharaohs hired Greek soldiers, and Judah's kings looked to Egypt for help against Babylon.",
+      "status": "draft",
+      "image": {
+        "src": "/art/world/naukratis.webp",
+        "alt": "A painted pottery plate showing a winged sphinx with a curled tail, surrounded by bands of flowers.",
+        "title": "Plate with a sphinx, East Greek, 600s to 500s BC, found at Naukratis. British Museum",
+        "credit": "Public domain, via Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Plate_sphinx_BM_GR1965.9-30.705.jpg",
+        "status": "draft"
+      },
+      "realms": ["Twenty-sixth Dynasty of Egypt", "Greek City-States"]
+    },
+    {
+      "id": "tarquinius-priscus",
+      "title": "Tarquinius Priscus, Rome's first Etruscan king",
+      "year": {
+        "from": -616,
+        "to": -578,
+        "certainty": "tradition",
+        "sources": ["wikipedia-lucius-tarquinius-priscus"]
+      },
+      "about": true,
+      "region": "Latium (Italy)",
+      "location": {
+        "place": "Rome",
+        "lat": 41.89,
+        "lon": 12.48,
+        "confidence": "certain"
+      },
+      "claim": {
+        "text": "Roman tradition says Lucius Tarquinius Priscus, from an Etruscan family, ruled Rome as its fifth king from about 616 to 578 BC. He is said to have begun the Circus Maximus and the great Cloaca Maxima drain.",
+        "certainty": "tradition",
+        "sources": ["wikipedia-lucius-tarquinius-priscus"]
+      },
+      "detail": "How much of the story of Rome's early kings is history is debated. Rome was still a small city, not yet an empire.",
+      "status": "draft",
+      "image": {
+        "src": "/art/world/tarquinius-priscus.webp",
+        "alt": "A stone arch in a riverside wall, the outlet of an ancient drain, opening onto the Tiber River.",
+        "title": "The outlet of the Cloaca Maxima in the Tiber embankment wall, Rome",
+        "credit": "Photo: Penelope Davies, CC BY-SA 4.0, via Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tiber_Embarkment_Wall_around_an_outlet_of_the_Cloaca_Maxima.png",
+        "status": "draft"
+      },
+      "realms": ["Roman Kingdom", "Etruscans"]
+    },
+    {
+      "id": "battle-of-bi",
+      "title": "Chu defeats Jin at the Battle of Bi",
+      "year": {
+        "from": -597,
+        "to": -597,
+        "certainty": "consensus",
+        "sources": ["wikipedia-battle-of-bi"]
+      },
+      "about": true,
+      "region": "Central China (Henan)",
+      "location": {
+        "place": "Near Xingyang, Henan",
+        "lat": 34.79,
+        "lon": 113.38,
+        "confidence": "approximate"
+      },
+      "claim": {
+        "text": "In 597 BC the southern Chinese state of Chu defeated the northern state of Jin at the Battle of Bi, near the Yellow River. Victory made King Zhuang of Chu one of the Five Hegemons, the leading lords of the Zhou world.",
+        "certainty": "consensus",
+        "sources": ["wikipedia-battle-of-bi", "wikipedia-king-zhuang-of-chu"]
+      },
+      "detail": "The same year, Nebuchadnezzar took Jerusalem the first time and carried King Jehoiachin to Babylon.",
+      "status": "draft",
+      "image": {
+        "src": "/art/world/battle-of-bi.webp",
+        "alt": "A bronze cooking vessel on three legs with two upright handles and a lid, green with age.",
+        "title": "Bronze ding, State of Chu, Spring and Autumn period. Henan Provincial Museum",
+        "credit": "Photo: Gary Todd, CC0, via Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Spring_%26_Autumn_Bronze_Ding%2C_State_of_Chu.jpg",
+        "status": "draft"
+      },
+      "realms": ["Chu", "Eastern Zhou"]
     }
   ]
 }

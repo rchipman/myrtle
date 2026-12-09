@@ -1,0 +1,81 @@
+{
+  "kind": "person",
+  "id": "habakkuk",
+  "name": "Habakkuk",
+  "say": {
+    "respell": "huh-BAK-uk"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "חֲבַקּוּק",
+    "translit": "Ḥavaqquq"
+  },
+  "aliases": ["Habacuc", "Abacuc", "Ambakoum"],
+  "placeholder": "man",
+  "summary": "The prophet who asked God how long evil would win, waited on his watchtower for the answer, and ended his book with a song of trust. Nothing else is known about his life for certain.",
+  "claims": [
+    {
+      "text": "Habakkuk is called the prophet, and his name heads both his visions and his prayer.",
+      "certainty": "scripture",
+      "refs": ["Hab 1:1", "Hab 3:1"]
+    },
+    {
+      "text": "What his name means is not clear.",
+      "certainty": "debated",
+      "sources": [
+        "wikipedia-habakkuk",
+        "eb1911-habakkuk",
+        "jewish-encyclopedia-habakkuk"
+      ],
+      "positions": [
+        {
+          "label": "Embrace",
+          "text": "It may come from the Hebrew root chavaq, to embrace.",
+          "sources": ["wikipedia-habakkuk", "eb1911-habakkuk"]
+        },
+        {
+          "label": "A garden plant",
+          "text": "It may be a borrowed Assyrian word, hambaququ, the name of a fragrant garden plant.",
+          "sources": ["jewish-encyclopedia-habakkuk", "eb1911-habakkuk"]
+        }
+      ]
+    },
+    {
+      "text": "Legends filled in his life: that he was a Levite singer in the temple, the son of the Shunammite woman whom Elisha raised, and the man an angel carried to Daniel in the lions' den.",
+      "certainty": "tradition",
+      "sources": [
+        "jewish-encyclopedia-habakkuk",
+        "wikipedia-habakkuk",
+        "wikipedia-bel-and-the-dragon"
+      ]
+    },
+    {
+      "text": "Two places claim his grave.",
+      "certainty": "debated",
+      "sources": ["wikipedia-habakkuk"],
+      "positions": [
+        {
+          "label": "Upper Galilee",
+          "text": "Jewish tradition from at least the 1100s shows his tomb on a hillside near Kadarim and Hukok in northern Israel. It may also be the grave of a local sheikh.",
+          "sources": ["wikipedia-habakkuk"]
+        },
+        {
+          "label": "Tuyserkan, Iran",
+          "text": "A shrine in western Iran, perhaps from the 1000s or 1100s, is visited by both Muslims and Jews as his grave.",
+          "sources": ["wikipedia-habakkuk"]
+        }
+      ]
+    },
+    {
+      "text": "Eastern Orthodox churches keep his feast on December 2.",
+      "certainty": "tradition",
+      "sources": ["wikipedia-habakkuk"]
+    }
+  ],
+  "tags": {
+    "passages": ["Hab 1:1", "Hab 2:1", "Hab 3:1"],
+    "people": ["daniel", "elisha", "jeremiah"],
+    "places": ["chaldea", "jerusalem"]
+  },
+  "status": "draft"
+}
