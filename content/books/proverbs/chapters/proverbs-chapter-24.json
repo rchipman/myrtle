@@ -1,0 +1,32 @@
+{
+  "id": "proverbs-chapter-24",
+  "book": "proverbs",
+  "chapter": 24,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "By what is a house built?",
+      "choices": ["By wisdom", "By gold", "By kings", "By slaves"],
+      "answer": 0,
+      "explanation": "By wisdom a house is built",
+      "ref": "Prov 24:3"
+    },
+    {
+      "id": "q2",
+      "prompt": "How many times may a righteous man fall and still rise?",
+      "choices": ["Seven", "Two", "Three", "Ten"],
+      "answer": 0,
+      "explanation": "though a righteous man may fall seven times",
+      "ref": "Prov 24:16"
+    },
+    {
+      "id": "q3",
+      "prompt": "What had grown up in the slacker’s field?",
+      "choices": ["Thorns", "Flowers", "Wheat", "Trees"],
+      "answer": 0,
+      "explanation": "Thorns had grown up everywhere",
+      "ref": "Prov 24:31"
+    }
+  ],
+  "status": "draft"
+}

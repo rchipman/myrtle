@@ -1,0 +1,37 @@
+{
+  "id": "proverbs-chapter-27",
+  "book": "proverbs",
+  "chapter": 27,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What should you not boast about?",
+      "choices": ["Tomorrow", "Your father", "Your food", "Your house"],
+      "answer": 0,
+      "explanation": "Do not boast about tomorrow",
+      "ref": "Prov 27:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "What sharpens one man?",
+      "choices": ["Another man", "A stone", "A book", "A king"],
+      "answer": 0,
+      "explanation": "so one man sharpens another",
+      "ref": "Prov 27:17"
+    },
+    {
+      "id": "q3",
+      "prompt": "What should you be sure to know?",
+      "choices": [
+        "The state of your flocks",
+        "The king’s secrets",
+        "Your neighbor’s money",
+        "The weather"
+      ],
+      "answer": 0,
+      "explanation": "Be sure to know the state of your flocks",
+      "ref": "Prov 27:23"
+    }
+  ],
+  "status": "draft"
+}

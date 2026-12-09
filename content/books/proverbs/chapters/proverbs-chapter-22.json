@@ -1,0 +1,42 @@
+{
+  "id": "proverbs-chapter-22",
+  "book": "proverbs",
+  "chapter": 22,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What is more desirable than great riches?",
+      "choices": [
+        "A good name",
+        "A big house",
+        "A strong horse",
+        "A royal seal"
+      ],
+      "answer": 0,
+      "explanation": "A good name is more desirable than great riches",
+      "ref": "Prov 22:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "Who is slave to the lender?",
+      "choices": ["The borrower", "The king", "The priest", "The farmer"],
+      "answer": 0,
+      "explanation": "the borrower is slave to the lender",
+      "ref": "Prov 22:7"
+    },
+    {
+      "id": "q3",
+      "prompt": "What should you not move?",
+      "choices": [
+        "An ancient boundary stone",
+        "Your father’s tent",
+        "A well",
+        "The city gate"
+      ],
+      "answer": 0,
+      "explanation": "Do not move an ancient boundary stone",
+      "ref": "Prov 22:28"
+    }
+  ],
+  "status": "draft"
+}

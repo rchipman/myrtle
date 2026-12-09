@@ -1,0 +1,42 @@
+{
+  "id": "proverbs-chapter-16",
+  "book": "proverbs",
+  "chapter": 16,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What should you commit to the LORD?",
+      "choices": ["Your works", "Your sheep", "Your sword", "Your secrets"],
+      "answer": 0,
+      "explanation": "Commit your works to the LORD",
+      "ref": "Prov 16:3"
+    },
+    {
+      "id": "q2",
+      "prompt": "What goes before a fall?",
+      "choices": [
+        "A haughty spirit",
+        "A full table",
+        "A long journey",
+        "A great storm"
+      ],
+      "answer": 0,
+      "explanation": "a haughty spirit before a fall",
+      "ref": "Prov 16:18"
+    },
+    {
+      "id": "q3",
+      "prompt": "Who is better than a warrior?",
+      "choices": [
+        "He who is slow to anger",
+        "He who is rich",
+        "He who is tall",
+        "He who sings"
+      ],
+      "answer": 0,
+      "explanation": "He who is slow to anger is better than a warrior",
+      "ref": "Prov 16:32"
+    }
+  ],
+  "status": "draft"
+}

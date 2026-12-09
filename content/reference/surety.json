@@ -1,0 +1,50 @@
+{
+  "id": "surety",
+  "kind": "custom",
+  "placeholder": "artifact-coins",
+  "term": "surety",
+  "forms": [
+    "put up security",
+    "puts up security",
+    "posts security",
+    "struck hands in pledge",
+    "strikes hands in pledge",
+    "gives pledges"
+  ],
+  "summary": "Promising to pay someone else's debt if they could not. A handshake sealed the promise, and the one who made it could lose his own goods.",
+  "body": [
+    "When a man borrowed, the lender often wanted someone to stand behind the loan. That person put up security, and the deal was sealed by striking hands, a handshake in front of witnesses. If the borrower failed, the one who stood surety had to pay, and could lose his cloak, his land or even his freedom.",
+    "Proverbs warns against it again and again, above all for strangers. Get yourself free, the father says, before sleep. The practice was old: the laws of Hammurabi already deal with sureties, and the ancient Hebrews knew it well."
+  ],
+  "refs": [
+    "Prov 6:1-5",
+    "Prov 11:15",
+    "Prov 17:18",
+    "Prov 20:16",
+    "Prov 22:26-27",
+    "Gen 43:9"
+  ],
+  "claims": [
+    {
+      "text": "Proverbs tells a son who has put up security for his neighbor to free himself quickly.",
+      "certainty": "scripture",
+      "refs": ["Prov 6:1-5"]
+    },
+    {
+      "text": "Proverbs says a man lacking judgment strikes hands in pledge and puts up security for his neighbor.",
+      "certainty": "scripture",
+      "refs": ["Prov 17:18"]
+    },
+    {
+      "text": "Surety arrangements are found in the Code of Hammurabi and among the ancient Hebrews.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-surety"]
+    },
+    {
+      "text": "Striking hands in Proverbs refers to a handshake that guaranteed a pledge, and the one who gave it risked poverty or even slavery.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-proverbs-6"]
+    }
+  ],
+  "status": "draft"
+}

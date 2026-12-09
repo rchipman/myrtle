@@ -1,0 +1,73 @@
+{
+  "cues": [
+    {
+      "at": "1",
+      "to": "name:hezekiah"
+    },
+    {
+      "at": "2-5",
+      "to": "idea:answer-a-fool"
+    },
+    {
+      "at": "6-7",
+      "to": "idea:pride-goes-before-destruction"
+    },
+    {
+      "at": "8-10",
+      "to": "idea:iron-sharpens-iron"
+    },
+    {
+      "at": "11",
+      "to": "idea:a-gentle-answer"
+    },
+    {
+      "at": "12-20",
+      "to": "idea:iron-sharpens-iron"
+    },
+    {
+      "at": "21-22",
+      "to": "idea:iron-sharpens-iron"
+    },
+    {
+      "at": "23-28",
+      "to": "idea:iron-sharpens-iron"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-7",
+      "title": "Copied by Hezekiah’s men",
+      "cast": ["hezekiah", "solomon"],
+      "notes": [
+        {
+          "at": "1",
+          "text": "Hezekiah ruled Judah from about 716 to 687 BC, more than two centuries after Solomon. His scribes gathered these sayings."
+        }
+      ]
+    },
+    {
+      "at": "8-20",
+      "title": "Apples of gold",
+      "notes": [
+        {
+          "at": "13",
+          "text": "Cold snow at harvest would refresh reapers in the heat. A faithful messenger is just as welcome."
+        }
+      ]
+    },
+    {
+      "at": "21-28",
+      "title": "Burning coals",
+      "notes": [
+        {
+          "at": "22",
+          "text": "Paul quotes these two verses in Romans 12:20."
+        },
+        {
+          "at": "28",
+          "text": "A city with broken walls had no defense. So is a man without self-control."
+        }
+      ]
+    }
+  ]
+}

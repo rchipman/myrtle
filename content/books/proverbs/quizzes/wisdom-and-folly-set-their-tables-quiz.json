@@ -1,0 +1,54 @@
+{
+  "id": "wisdom-and-folly-set-their-tables-quiz",
+  "idea": "wisdom-and-folly-set-their-tables",
+  "book": "proverbs",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "How many pillars has Wisdom carved for her house?",
+      "choices": ["Three", "Five", "Seven", "Twelve"],
+      "answer": 2,
+      "explanation": "she has carved out her seven pillars",
+      "ref": "Prov 9:1",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What does Folly say is sweet?",
+      "choices": ["Honey", "Stolen water", "New wine", "Ripe figs"],
+      "answer": 1,
+      "explanation": "Stolen water is sweet",
+      "ref": "Prov 9:17",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "Where are Folly’s guests?",
+      "choices": [
+        "At the city gate",
+        "In the depths of Sheol",
+        "In the king’s palace",
+        "In the fields"
+      ],
+      "answer": 1,
+      "explanation": "her guests are in the depths of Sheol",
+      "ref": "Prov 9:18",
+      "page": 2
+    },
+    {
+      "id": "q4",
+      "prompt": "What does Rashi say the seven pillars may be?",
+      "choices": [
+        "The seven days of Creation",
+        "Seven kings",
+        "Seven cities",
+        "Seven stars"
+      ],
+      "answer": 0,
+      "explanation": "Wisdom has built her house",
+      "ref": "Prov 9:1",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

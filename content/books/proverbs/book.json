@@ -1,0 +1,123 @@
+{
+  "id": "proverbs",
+  "osis": "Prov",
+  "title": "Proverbs",
+  "genre": "wisdom",
+  "bigIdea": "The fear of the LORD is where knowing begins. A father, a mother and Wisdom herself teach the young how to live well with God, with others, with words, with money and at home.",
+  "context": {
+    "author": {
+      "text": "The book names several writers: Solomon, “the wise,” Hezekiah’s men who copied more of Solomon’s proverbs, Agur son of Jakeh and King Lemuel, whose mother taught him. Readers differ on how much of it goes back to Solomon himself.",
+      "certainty": "debated",
+      "refs": [
+        "Prov 1:1",
+        "Prov 10:1",
+        "Prov 22:17",
+        "Prov 25:1",
+        "Prov 30:1",
+        "Prov 31:1"
+      ],
+      "sources": ["wikipedia-book-of-proverbs", "talmud-bava-batra-14b-15a"],
+      "positions": [
+        {
+          "label": "Solomon and his circle",
+          "text": "The book opens with “the proverbs of Solomon,” and 1 Kings says he spoke 3,000 proverbs. Jewish and Christian tradition ascribed the book to Solomon, and a teaching in the Talmud (Bava Batra 15a) says Hezekiah and his colleagues wrote it down.",
+          "sources": ["talmud-bava-batra-14b-15a", "wikipedia-book-of-proverbs"]
+        },
+        {
+          "label": "A collection of collections",
+          "text": "Wikipedia’s summary of modern scholarship calls Proverbs a collection of collections from many hands and times. The headings name Solomon for some parts, but Agur, Lemuel and “the wise” for others.",
+          "sources": ["wikipedia-book-of-proverbs"]
+        }
+      ]
+    },
+    "setting": {
+      "text": "Proverbs tells no story. Its world is the town and the household of ancient Israel: the city gate where elders sat, the street where Wisdom calls out, the field, the vineyard, the market and the king’s court. A father and mother teach a son who is about to make his own way.",
+      "certainty": "scripture",
+      "refs": ["Prov 1:8", "Prov 1:20-21", "Prov 24:30-31", "Prov 31:23"]
+    },
+    "date": {
+      "text": "The book was gathered over a long time. A heading puts one collection in the days of Hezekiah, about 716 to 687 BC.",
+      "certainty": "debated",
+      "refs": ["Prov 25:1"],
+      "sources": ["wikipedia-book-of-proverbs", "wikipedia-hezekiah"],
+      "positions": [
+        {
+          "label": "Solomon’s time, edited under Hezekiah",
+          "text": "On the traditional view, most of the sayings come from Solomon, about 970 to 930 BC, and Hezekiah’s scribes copied and arranged more of them about two centuries later.",
+          "sources": ["talmud-bava-batra-14b-15a", "wikipedia-solomon"]
+        },
+        {
+          "label": "Gathered into the Persian period",
+          "text": "Many modern scholars think some sayings may be old, but that chapters 1 to 9 were composed last, in the Persian or early Greek period, as an introduction to the older collections.",
+          "sources": ["wikipedia-book-of-proverbs"]
+        }
+      ]
+    },
+    "manuscripts": {
+      "text": "Pieces of Proverbs survive in Dead Sea Scrolls from Cave 4, such as 4Q102, copied about 30 BC to AD 30. The Greek Septuagint, kept in great codices of the 300s and 400s AD, splits Agur’s sayings into two parts. The full Hebrew is in the Aleppo Codex and the Leningrad Codex of 1008.",
+      "certainty": "consensus",
+      "sources": [
+        "wikipedia-proverbs-1",
+        "wikipedia-proverbs-6",
+        "wikipedia-proverbs-30",
+        "wikipedia-aleppo-codex",
+        "wikipedia-leningrad-codex"
+      ]
+    }
+  },
+  "storyPlace": "kingdom",
+  "readingMinutes": 65,
+  "arcs": [
+    {
+      "id": "a-fathers-lessons",
+      "title": "A father’s lessons",
+      "range": "Prov 1:1-9:18",
+      "summary": "A father and mother urge their son to choose wisdom over gangs of sinners and the forbidden woman. Wisdom herself calls out in the streets, tells how she was with the LORD at creation, and sets a feast against Folly’s.",
+      "era": "kingdom"
+    },
+    {
+      "id": "the-proverbs-of-solomon",
+      "title": "The proverbs of Solomon",
+      "range": "Prov 10:1-22:16",
+      "summary": "Hundreds of two-line sayings set the wise beside the fool, the diligent beside the slacker and the generous beside the greedy. They cover speech, money, pride, friendship, family and the LORD who weighs the heart.",
+      "era": "kingdom"
+    },
+    {
+      "id": "the-words-of-the-wise",
+      "title": "The words of the wise",
+      "range": "Prov 22:17-24:34",
+      "summary": "A teacher offers thirty sayings about counsel and knowledge, many close to an Egyptian book of advice. They warn against moving boundary stones, overeating at a ruler’s table, drunkenness and envy of the wicked.",
+      "era": "kingdom"
+    },
+    {
+      "id": "hezekiahs-collection",
+      "title": "Hezekiah’s collection",
+      "range": "Prov 25:1-29:27",
+      "summary": "The men of King Hezekiah copy out more proverbs of Solomon. They picture fools, slackers, gossips and quarrelsome people, and praise the friend who tells the truth.",
+      "era": "divided-kingdom"
+    },
+    {
+      "id": "agur-and-lemuel",
+      "title": "Agur, Lemuel and the woman of strength",
+      "range": "Prov 30:1-31:31",
+      "summary": "Agur confesses how little he knows and asks for neither poverty nor riches. King Lemuel passes on his mother’s teaching, and the book ends with an alphabet poem in praise of a woman of strength.",
+      "era": "divided-kingdom"
+    }
+  ],
+  "tags": {
+    "passages": [
+      "Prov 1:7",
+      "Prov 3:5-6",
+      "Prov 8:22-31",
+      "Prov 15:1",
+      "Prov 16:18",
+      "Prov 22:6",
+      "Prov 27:17",
+      "Prov 31:10-31"
+    ],
+    "people": ["solomon", "hezekiah", "agur", "lemuel"],
+    "places": ["jerusalem"],
+    "themes": ["faith", "righteousness", "creation", "love", "sin"]
+  },
+  "status": "draft"
+}

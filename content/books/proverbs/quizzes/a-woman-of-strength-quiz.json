@@ -1,0 +1,54 @@
+{
+  "id": "a-woman-of-strength-quiz",
+  "idea": "a-woman-of-strength",
+  "book": "proverbs",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Who taught King Lemuel these words?",
+      "choices": ["His father", "His mother", "A prophet", "A priest"],
+      "answer": 1,
+      "explanation": "the burden that his mother taught him",
+      "ref": "Prov 31:1",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "Whom should a king open his mouth for?",
+      "choices": [
+        "Those with no voice",
+        "The rich merchants",
+        "Foreign kings",
+        "His soldiers"
+      ],
+      "answer": 0,
+      "explanation": "Open your mouth for those with no voice",
+      "ref": "Prov 31:8",
+      "page": 1
+    },
+    {
+      "id": "q3",
+      "prompt": "What is the wife of noble character more precious than?",
+      "choices": ["Gold", "Rubies", "Land", "Horses"],
+      "answer": 1,
+      "explanation": "She is far more precious than rubies",
+      "ref": "Prov 31:10",
+      "page": 2
+    },
+    {
+      "id": "q4",
+      "prompt": "What kind of woman is to be praised?",
+      "choices": [
+        "One who is beautiful",
+        "One who fears the LORD",
+        "One who is rich",
+        "One who is charming"
+      ],
+      "answer": 1,
+      "explanation": "a woman who fears the LORD is to be praised",
+      "ref": "Prov 31:30",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

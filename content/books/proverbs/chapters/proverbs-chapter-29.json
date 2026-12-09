@@ -1,0 +1,42 @@
+{
+  "id": "proverbs-chapter-29",
+  "book": "proverbs",
+  "chapter": 29,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What happens where there is no vision?",
+      "choices": [
+        "The people cast off restraint",
+        "The king grows rich",
+        "The rain stops",
+        "The city grows"
+      ],
+      "answer": 0,
+      "explanation": "Where there is no vision, the people cast off restraint",
+      "ref": "Prov 29:18"
+    },
+    {
+      "id": "q2",
+      "prompt": "What will a man’s pride do?",
+      "choices": [
+        "Bring him low",
+        "Lift him up",
+        "Make him rich",
+        "Keep him safe"
+      ],
+      "answer": 0,
+      "explanation": "A man’s pride will bring him low",
+      "ref": "Prov 29:23"
+    },
+    {
+      "id": "q3",
+      "prompt": "What is the fear of man?",
+      "choices": ["A snare", "A shield", "A crown", "A tower"],
+      "answer": 0,
+      "explanation": "The fear of man is a snare",
+      "ref": "Prov 29:25"
+    }
+  ],
+  "status": "draft"
+}

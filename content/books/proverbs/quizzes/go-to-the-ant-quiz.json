@@ -1,0 +1,54 @@
+{
+  "id": "go-to-the-ant-quiz",
+  "idea": "go-to-the-ant",
+  "book": "proverbs",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Who is told to observe the ant?",
+      "choices": ["The king", "The slacker", "The farmer", "The priest"],
+      "answer": 1,
+      "explanation": "Walk in the manner of the ant, O slacker",
+      "ref": "Prov 6:6",
+      "page": 2
+    },
+    {
+      "id": "q2",
+      "prompt": "When does the ant prepare its provisions?",
+      "choices": ["In winter", "In summer", "At night", "On feast days"],
+      "answer": 1,
+      "explanation": "it prepares its provisions in summer",
+      "ref": "Prov 6:8",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "What excuse does the slacker give?",
+      "choices": [
+        "It is raining",
+        "A lion is in the road",
+        "He is sick",
+        "The gate is shut"
+      ],
+      "answer": 1,
+      "explanation": "A lion is in the road!",
+      "ref": "Prov 26:13",
+      "page": 1
+    },
+    {
+      "id": "q4",
+      "prompt": "What had happened to the slacker’s stone wall?",
+      "choices": [
+        "It was painted",
+        "It was broken down",
+        "It was made higher",
+        "It was sold"
+      ],
+      "answer": 1,
+      "explanation": "the stone wall was broken down",
+      "ref": "Prov 24:31",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

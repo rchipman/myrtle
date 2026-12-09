@@ -1,0 +1,49 @@
+{
+  "id": "the-forbidden-woman-quiz",
+  "idea": "the-forbidden-woman",
+  "book": "proverbs",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What is the forbidden woman’s speech smoother than?",
+      "choices": ["Silk", "Oil", "Water", "Glass"],
+      "answer": 1,
+      "explanation": "her speech is smoother than oil",
+      "ref": "Prov 5:3",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "Where does the father tell his son to drink water from?",
+      "choices": [
+        "The city well",
+        "His own cistern",
+        "The river",
+        "The king’s spring"
+      ],
+      "answer": 1,
+      "explanation": "Drink water from your own cistern",
+      "ref": "Prov 5:15",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "At what time of day does the young man walk toward her house?",
+      "choices": ["At dawn", "At noon", "At twilight", "At midnight"],
+      "answer": 2,
+      "explanation": "at twilight",
+      "ref": "Prov 7:9",
+      "page": 3
+    },
+    {
+      "id": "q4",
+      "prompt": "What does the father tell his son to call wisdom?",
+      "choices": ["His sister", "His queen", "His teacher", "His friend"],
+      "answer": 0,
+      "explanation": "“You are my sister,”",
+      "ref": "Prov 7:4",
+      "page": 4
+    }
+  ],
+  "status": "draft"
+}

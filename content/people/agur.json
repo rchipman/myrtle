@@ -1,0 +1,56 @@
+{
+  "kind": "person",
+  "id": "agur",
+  "name": "Agur son of Jakeh",
+  "aliases": ["Agur"],
+  "say": {
+    "respell": "AY-gur"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "אָגוּר",
+    "translit": "Agur"
+  },
+  "placeholder": "man",
+  "summary": "The wise man whose sayings fill Proverbs 30. He begins by confessing how little he knows of the Holy One, asks God for neither poverty nor riches, and teaches through lists of three and four things.",
+  "claims": [
+    {
+      "text": "Proverbs 30 opens with “the words of Agur son of Jakeh,” spoken to Ithiel.",
+      "certainty": "scripture",
+      "refs": ["Prov 30:1"]
+    },
+    {
+      "text": "Agur asks God to give him neither poverty nor riches.",
+      "certainty": "scripture",
+      "refs": ["Prov 30:8"]
+    },
+    {
+      "text": "Who Agur was is debated.",
+      "certainty": "debated",
+      "refs": ["Prov 30:1"],
+      "sources": [
+        "wikipedia-agur",
+        "wikipedia-proverbs-30",
+        "rashi-on-proverbs-30-1"
+      ],
+      "positions": [
+        {
+          "label": "A sage from Massa",
+          "text": "The Hebrew word for “burden” in verse 1 may be the name Massa, a tribe of Ishmael’s line in northern Arabia. Some readers think Agur was a wise man from outside Israel.",
+          "sources": ["wikipedia-agur", "wikipedia-proverbs-30"]
+        },
+        {
+          "label": "A name for Solomon",
+          "text": "The rabbis read Agur as a name for Solomon, “the one who gathered” wisdom. Rashi follows them and reads the whole of verse 1 as Solomon speaking about himself.",
+          "sources": ["wikipedia-agur", "rashi-on-proverbs-30-1"]
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "passages": ["Prov 30:1-33"],
+    "people": ["solomon"],
+    "places": []
+  },
+  "status": "draft"
+}

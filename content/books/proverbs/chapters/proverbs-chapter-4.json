@@ -1,0 +1,42 @@
+{
+  "id": "proverbs-chapter-4",
+  "book": "proverbs",
+  "chapter": 4,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Who taught the speaker when he was young?",
+      "choices": ["His father", "A prophet", "The king", "His brother"],
+      "answer": 0,
+      "explanation": "he taught me and said",
+      "ref": "Prov 4:4"
+    },
+    {
+      "id": "q2",
+      "prompt": "What is the path of the righteous like?",
+      "choices": [
+        "A dark night",
+        "The first gleam of dawn",
+        "A stormy sea",
+        "A dry desert"
+      ],
+      "answer": 1,
+      "explanation": "like the first gleam of dawn",
+      "ref": "Prov 4:18"
+    },
+    {
+      "id": "q3",
+      "prompt": "Why should you guard your heart?",
+      "choices": [
+        "From it flow springs of life",
+        "It is weak",
+        "It belongs to the king",
+        "It is made of gold"
+      ],
+      "answer": 0,
+      "explanation": "for from it flow springs of life",
+      "ref": "Prov 4:23"
+    }
+  ],
+  "status": "draft"
+}

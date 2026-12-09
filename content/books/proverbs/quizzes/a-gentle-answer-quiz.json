@@ -1,0 +1,59 @@
+{
+  "id": "a-gentle-answer-quiz",
+  "idea": "a-gentle-answer",
+  "book": "proverbs",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What does a gentle answer turn away?",
+      "choices": ["Friends", "Wrath", "Wealth", "Sleep"],
+      "answer": 1,
+      "explanation": "A gentle answer turns away wrath",
+      "ref": "Prov 15:1",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What is in the power of the tongue?",
+      "choices": [
+        "Gold and silver",
+        "Life and death",
+        "Wind and rain",
+        "War and peace"
+      ],
+      "answer": 1,
+      "explanation": "Life and death are in the power of the tongue",
+      "ref": "Prov 18:21",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "What is a word fitly spoken like?",
+      "choices": [
+        "Apples of gold in settings of silver",
+        "A tree by the river",
+        "A lamp in the dark",
+        "A strong tower"
+      ],
+      "answer": 0,
+      "explanation": "apples of gold in settings of silver",
+      "ref": "Prov 25:11",
+      "page": 2
+    },
+    {
+      "id": "q4",
+      "prompt": "When is a fool considered wise?",
+      "choices": [
+        "When he is rich",
+        "When he keeps silent",
+        "When he is old",
+        "When he travels"
+      ],
+      "answer": 1,
+      "explanation": "Even a fool is considered wise if he keeps silent",
+      "ref": "Prov 17:28",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

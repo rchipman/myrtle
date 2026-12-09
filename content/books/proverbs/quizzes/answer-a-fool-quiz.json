@@ -1,0 +1,59 @@
+{
+  "id": "answer-a-fool-quiz",
+  "idea": "answer-a-fool",
+  "book": "proverbs",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Who copied out the additional proverbs of Solomon?",
+      "choices": [
+        "The men of Hezekiah",
+        "The priests of Shiloh",
+        "The sons of Korah",
+        "Ezra the scribe"
+      ],
+      "answer": 0,
+      "explanation": "copied by the men of Hezekiah king of Judah",
+      "ref": "Prov 25:1",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "Why should you not answer a fool according to his folly?",
+      "choices": [
+        "He will get angry",
+        "You yourself will be like him",
+        "He cannot hear",
+        "It is the Sabbath"
+      ],
+      "answer": 1,
+      "explanation": "or you yourself will be like him",
+      "ref": "Prov 26:4",
+      "page": 1
+    },
+    {
+      "id": "q3",
+      "prompt": "Why should you answer a fool according to his folly?",
+      "choices": [
+        "Lest he become wise in his own eyes",
+        "To win money",
+        "To please the king",
+        "To end the day"
+      ],
+      "answer": 0,
+      "explanation": "lest he become wise in his own eyes",
+      "ref": "Prov 26:5",
+      "page": 2
+    },
+    {
+      "id": "q4",
+      "prompt": "What does a dog return to, like a fool to his folly?",
+      "choices": ["Its master", "Its vomit", "Its bed", "Its bone"],
+      "answer": 1,
+      "explanation": "As a dog returns to its vomit",
+      "ref": "Prov 26:11",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

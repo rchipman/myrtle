@@ -1,0 +1,42 @@
+{
+  "id": "proverbs-chapter-7",
+  "book": "proverbs",
+  "chapter": 7,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What should you call wisdom?",
+      "choices": ["Your sister", "Your servant", "Your queen", "Your guest"],
+      "answer": 0,
+      "explanation": "“You are my sister,”",
+      "ref": "Prov 7:4"
+    },
+    {
+      "id": "q2",
+      "prompt": "Where did the father look from?",
+      "choices": [
+        "The window of his house",
+        "The city wall",
+        "The temple court",
+        "A hilltop"
+      ],
+      "answer": 0,
+      "explanation": "at the window of my house",
+      "ref": "Prov 7:6"
+    },
+    {
+      "id": "q3",
+      "prompt": "What is the young man like as he follows her?",
+      "choices": [
+        "An ox going to the slaughter",
+        "A lion hunting",
+        "A bird singing",
+        "A horse racing"
+      ],
+      "answer": 0,
+      "explanation": "like an ox going to the slaughter",
+      "ref": "Prov 7:22"
+    }
+  ],
+  "status": "draft"
+}

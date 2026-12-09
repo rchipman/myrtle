@@ -1,0 +1,42 @@
+{
+  "id": "proverbs-chapter-8",
+  "book": "proverbs",
+  "chapter": 8,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What does Wisdom say is better than silver?",
+      "choices": [
+        "Her instruction",
+        "A strong horse",
+        "Good land",
+        "A large army"
+      ],
+      "answer": 0,
+      "explanation": "Receive my instruction instead of silver",
+      "ref": "Prov 8:10"
+    },
+    {
+      "id": "q2",
+      "prompt": "By whom do kings reign?",
+      "choices": [
+        "By Wisdom",
+        "By their armies",
+        "By their fathers",
+        "By the priests"
+      ],
+      "answer": 0,
+      "explanation": "By me kings reign",
+      "ref": "Prov 8:15"
+    },
+    {
+      "id": "q3",
+      "prompt": "What does whoever finds Wisdom find?",
+      "choices": ["Life", "Gold", "Rest", "A kingdom"],
+      "answer": 0,
+      "explanation": "For whoever finds me finds life",
+      "ref": "Prov 8:35"
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,42 @@
+{
+  "id": "proverbs-chapter-18",
+  "book": "proverbs",
+  "chapter": 18,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What is the name of the LORD?",
+      "choices": [
+        "A strong tower",
+        "A deep well",
+        "A high hill",
+        "A bright star"
+      ],
+      "answer": 0,
+      "explanation": "The name of the LORD is a strong tower",
+      "ref": "Prov 18:10"
+    },
+    {
+      "id": "q2",
+      "prompt": "What is it to answer a matter before you hear it?",
+      "choices": ["Folly and disgrace", "Wisdom", "Kindness", "Courage"],
+      "answer": 0,
+      "explanation": "this is folly and disgrace to him",
+      "ref": "Prov 18:13"
+    },
+    {
+      "id": "q3",
+      "prompt": "What does he who finds a wife find?",
+      "choices": [
+        "A good thing",
+        "A heavy burden",
+        "A long road",
+        "A new house"
+      ],
+      "answer": 0,
+      "explanation": "He who finds a wife finds a good thing",
+      "ref": "Prov 18:22"
+    }
+  ],
+  "status": "draft"
+}

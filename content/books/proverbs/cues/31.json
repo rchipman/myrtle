@@ -1,0 +1,55 @@
+{
+  "cues": [
+    {
+      "at": "1",
+      "to": "name:lemuel"
+    },
+    {
+      "at": "2-18",
+      "to": "idea:a-woman-of-strength"
+    },
+    {
+      "at": "19",
+      "to": "word:distaff"
+    },
+    {
+      "at": "20-31",
+      "to": "idea:a-woman-of-strength"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-9",
+      "title": "A mother’s advice to a king",
+      "cast": ["lemuel"],
+      "notes": [
+        {
+          "at": "1",
+          "text": "This is the only passage in Proverbs given in a woman’s voice, the mother of King Lemuel."
+        },
+        {
+          "at": "8",
+          "text": "A king was the last court of appeal. Lemuel is told to speak for those who cannot speak for themselves."
+        }
+      ]
+    },
+    {
+      "at": "10-31",
+      "title": "A woman of strength",
+      "notes": [
+        {
+          "at": "10",
+          "text": "Each of the 22 verses in this poem starts with the next letter of the Hebrew alphabet."
+        },
+        {
+          "at": "14",
+          "text": "She is like a merchant ship, bringing goods from far away."
+        },
+        {
+          "at": "23",
+          "text": "The city gate was where the elders sat to judge. Her husband is respected there, partly because of her."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "kind": "person",
+  "id": "lemuel",
+  "name": "King Lemuel",
+  "aliases": ["Lemuel"],
+  "say": {
+    "respell": "LEM-yoo-el"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "לְמוּאֵל",
+    "translit": "Lemuel"
+  },
+  "placeholder": "man",
+  "summary": "A king known only from Proverbs 31. His mother taught him to keep away from wine and from women who ruin kings. She told him to speak up for those who have no voice.",
+  "claims": [
+    {
+      "text": "Proverbs 31 gives the words of King Lemuel, which his mother taught him.",
+      "certainty": "scripture",
+      "refs": ["Prov 31:1"]
+    },
+    {
+      "text": "His mother tells him to open his mouth for those with no voice and defend the poor and needy.",
+      "certainty": "scripture",
+      "refs": ["Prov 31:8-9"]
+    },
+    {
+      "text": "Who Lemuel was is debated.",
+      "certainty": "debated",
+      "refs": ["Prov 31:1"],
+      "sources": [
+        "wikipedia-proverbs-31",
+        "wikipedia-proverbs-30",
+        "rashi-on-proverbs-31-1"
+      ],
+      "positions": [
+        {
+          "label": "A king outside Israel",
+          "text": "No king named Lemuel ruled Israel or Judah. Some readers take the word “burden” in verse 1 as Massa, a tribe in northern Arabia, as in Agur’s heading, and make Lemuel its king.",
+          "sources": ["wikipedia-proverbs-31", "wikipedia-proverbs-30"]
+        },
+        {
+          "label": "A name for Solomon",
+          "text": "Rashi, following the rabbis, reads Lemuel as Solomon and the chapter as Bathsheba scolding her son on the night he married Pharaoh’s daughter.",
+          "sources": ["rashi-on-proverbs-31-1"]
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "passages": ["Prov 31:1-9"],
+    "people": ["solomon"],
+    "places": []
+  },
+  "status": "draft"
+}

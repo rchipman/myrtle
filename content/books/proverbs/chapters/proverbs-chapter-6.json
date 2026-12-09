@@ -1,0 +1,32 @@
+{
+  "id": "proverbs-chapter-6",
+  "book": "proverbs",
+  "chapter": 6,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What creature is the slacker told to watch?",
+      "choices": ["The ant", "The bee", "The lion", "The eagle"],
+      "answer": 0,
+      "explanation": "Walk in the manner of the ant, O slacker",
+      "ref": "Prov 6:6"
+    },
+    {
+      "id": "q2",
+      "prompt": "How many things does the LORD hate in this list?",
+      "choices": ["Three", "Six", "Ten", "Twelve"],
+      "answer": 1,
+      "explanation": "There are six things that the LORD hates",
+      "ref": "Prov 6:16"
+    },
+    {
+      "id": "q3",
+      "prompt": "What is a commandment like?",
+      "choices": ["A lamp", "A sword", "A rock", "A cloud"],
+      "answer": 0,
+      "explanation": "For this commandment is a lamp",
+      "ref": "Prov 6:23"
+    }
+  ],
+  "status": "draft"
+}

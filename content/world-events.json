@@ -7122,6 +7122,176 @@
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:Itazuke_Ruins.jpg",
         "status": "draft"
       }
+    },
+    {
+      "id": "instruction-of-amenemope",
+      "title": "The Instruction of Amenemope is written in Egypt",
+      "year": {
+        "from": -1300,
+        "to": -1075,
+        "certainty": "debated",
+        "sources": ["wikipedia-instruction-of-amenemope"]
+      },
+      "about": true,
+      "region": "Egypt",
+      "location": {
+        "place": "Thebes",
+        "lat": 25.7,
+        "lon": 32.64,
+        "confidence": "approximate"
+      },
+      "claim": {
+        "text": "The Instruction of Amenemope, an Egyptian scribe's teaching for his son in thirty chapters, was probably written in the Ramesside period, about 1300 to 1075 BC.",
+        "certainty": "consensus",
+        "sources": ["wikipedia-instruction-of-amenemope"]
+      },
+      "detail": "Amenemope was a scribe who wrote down advice for his son about honesty, self-control and care for the poor. The best copy, on a papyrus in the British Museum, was published in 1923. Scholars soon saw how closely parts of Proverbs 22:17 to 24:22 match it, and most think the Hebrew writer knew the Egyptian book.",
+      "status": "draft",
+      "image": {
+        "src": "/art/world/instruction-of-amenemope.webp",
+        "alt": "A sheet of brown papyrus covered in columns of Egyptian hieratic writing.",
+        "title": "Papyrus with the Instruction of Amenemope. British Museum, EA 10474",
+        "credit": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Papyrus_with_the_Instruction_of_Amenemope.jpg",
+        "status": "draft"
+      },
+      "realms": ["New Kingdom of Egypt"]
+    },
+    {
+      "id": "words-of-ahiqar",
+      "title": "The Words of Ahiqar",
+      "year": {
+        "from": -700,
+        "to": -500,
+        "certainty": "debated",
+        "sources": ["wikipedia-story-of-ahikar"]
+      },
+      "about": true,
+      "region": "Assyria and Egypt",
+      "location": {
+        "place": "Elephantine",
+        "lat": 24.09,
+        "lon": 32.89,
+        "confidence": "approximate"
+      },
+      "claim": {
+        "text": "Ahiqar was a wise adviser to the kings of Assyria in the story told about him. His story and sayings are known from an old papyrus found in Egypt. It was copied in the 5th century BC.",
+        "certainty": "consensus",
+        "sources": ["wikipedia-story-of-ahikar"]
+      },
+      "detail": "Ahiqar is betrayed by the nephew he raised and later saved, and his sayings are a lot like the two-line proverbs of the Bible. The oldest copy was found among the papers of a Jewish garrison on the island of Elephantine on the Nile. The story spread widely, and the book of Tobit names Ahiqar as Tobit's nephew.",
+      "status": "draft",
+      "image": {
+        "src": "/art/world/words-of-ahiqar.webp",
+        "alt": "A fragment of papyrus with lines of Aramaic writing in black ink.",
+        "title": "Papyrus with the story of Ahiqar, Aramaic, 5th century BC, from Elephantine. Neues Museum, Berlin",
+        "credit": "Photo: Osama Shukir Muhammed Amin, CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Papyrus_narrating_the_story_of_the_wise_chancellor_Ahiqar._Aramaic_script._5th_century_BCE._From_Elephantine,_Egypt._Neues_Museum.jpg",
+        "status": "draft"
+      },
+      "realms": ["Neo-Assyrian Empire"]
+    },
+    {
+      "id": "tartessos",
+      "title": "Tartessos trades metal in southern Spain",
+      "year": {
+        "from": -900,
+        "to": -550,
+        "certainty": "debated",
+        "sources": ["wikipedia-tartessos"]
+      },
+      "about": true,
+      "region": "Iberia",
+      "location": {
+        "place": "Lower Guadalquivir valley",
+        "lat": 37.2,
+        "lon": -6.1,
+        "confidence": "approximate"
+      },
+      "claim": {
+        "text": "Tartessos was a rich culture in southwest Spain from about the 9th century BC, trading silver and other metals with Phoenician merchants. Many scholars link it with the Tarshish of the Bible, though others doubt it.",
+        "certainty": "consensus",
+        "sources": ["wikipedia-tartessos"]
+      },
+      "detail": "Greek writers knew Tartessos as a far-off land of silver beyond the Pillars of Heracles, and Herodotus names its long-lived king Arganthonios. Gold jewelry like the El Carambolo treasure shows its wealth. Whether it was the Tarshish of the ships in Kings, Jonah and the Psalms is still argued.",
+      "status": "draft",
+      "image": {
+        "src": "/art/world/tartessos.webp",
+        "alt": "Gold jewelry on display: a necklace with hanging seals, flat plaques and bracelets.",
+        "title": "El Carambolo treasure, 7th to 6th century BC. Archaeological Museum of Seville",
+        "credit": "Photo: José Luiz, CC BY-SA 3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:El_Carambolo_Treasury_-_7th-5th_cent._b.C._-_Seville_-_Museo_Arqueológico_de_Sevilla.jpg",
+        "status": "draft"
+      },
+      "realms": ["Phoenicia"]
+    },
+    {
+      "id": "zhou-yi",
+      "title": "The Zhou yi, China's book of changes",
+      "year": {
+        "from": -1000,
+        "to": -750,
+        "certainty": "debated",
+        "sources": ["wikipedia-i-ching"]
+      },
+      "about": true,
+      "region": "China",
+      "location": {
+        "place": "Zhou royal domain",
+        "lat": 34.6,
+        "lon": 112.45,
+        "confidence": "approximate"
+      },
+      "claim": {
+        "text": "The Zhou yi is the core of the I Ching. It was put together in China in about 1000 to 750 BC. Scholars differ on the exact date.",
+        "certainty": "consensus",
+        "sources": ["wikipedia-i-ching"]
+      },
+      "detail": "The Zhou yi is a book of 64 figures, each made of six broken or unbroken lines, with short sayings used for divination. Later it gathered commentaries and became one of the Five Classics that Chinese scholars learned by heart, read as a book of wisdom about how life changes.",
+      "status": "draft",
+      "image": {
+        "src": "/art/world/zhou-yi.webp",
+        "alt": "A page of a printed Chinese book with columns of characters.",
+        "title": "A page of the I Ching, Song dynasty print, 960 to 1279",
+        "credit": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:I_Ching_Song_Dynasty_print.jpg",
+        "status": "draft"
+      },
+      "realms": ["Zhou Dynasty"]
+    },
+    {
+      "id": "aesop",
+      "title": "Aesop tells his animal stories",
+      "year": {
+        "from": -620,
+        "to": -564,
+        "certainty": "debated",
+        "sources": ["wikipedia-aesop"]
+      },
+      "about": true,
+      "region": "Greece",
+      "location": {
+        "place": "Samos",
+        "lat": 37.75,
+        "lon": 26.98,
+        "confidence": "approximate"
+      },
+      "claim": {
+        "text": "Aesop was a Greek storyteller, said to have been an enslaved man on the island of Samos, who lived about 620 to 564 BC. Short animal tales with a lesson are credited to him, though some doubt he was a real person.",
+        "certainty": "consensus",
+        "sources": ["wikipedia-aesop"]
+      },
+      "detail": "Almost nothing about Aesop's life is certain, and the stories told about him come from much later. The tales under his name, like the ant and the grasshopper, were gathered and retold for centuries. Like Proverbs 6, that tale uses the ant to teach the value of work.",
+      "status": "draft",
+      "image": {
+        "src": "/art/world/aesop.webp",
+        "alt": "A painted portrait of a rough, tired-looking man in a worn brown coat holding a book.",
+        "title": "Diego Velázquez, Aesop, about 1638. Museo del Prado, Madrid",
+        "credit": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Diego_Velázquez_-_Aesop_-_WGA24425.jpg",
+        "status": "draft"
+      },
+      "realms": ["Greek City-States"]
     }
   ]
 }

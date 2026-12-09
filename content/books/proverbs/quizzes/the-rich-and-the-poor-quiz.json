@@ -1,0 +1,59 @@
+{
+  "id": "the-rich-and-the-poor-quiz",
+  "idea": "the-rich-and-the-poor",
+  "book": "proverbs",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What does whoever oppresses the poor do to their Maker?",
+      "choices": ["Honors Him", "Taunts Him", "Pays Him", "Forgets Him"],
+      "answer": 1,
+      "explanation": "Whoever oppresses the poor taunts their Maker",
+      "ref": "Prov 14:31",
+      "page": 2
+    },
+    {
+      "id": "q2",
+      "prompt": "What do the rich and the poor have in common?",
+      "choices": [
+        "The same city",
+        "The LORD is Maker of them all",
+        "The same work",
+        "The same family"
+      ],
+      "answer": 1,
+      "explanation": "The LORD is Maker of them all",
+      "ref": "Prov 22:2",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "What is kindness to the poor called?",
+      "choices": [
+        "A loan to the LORD",
+        "A waste of money",
+        "A tax",
+        "A debt to the king"
+      ],
+      "answer": 0,
+      "explanation": "Kindness to the poor is a loan to the LORD",
+      "ref": "Prov 19:17",
+      "page": 3
+    },
+    {
+      "id": "q4",
+      "prompt": "What is better than great treasure with turmoil?",
+      "choices": [
+        "A little with the fear of the LORD",
+        "A big house",
+        "Many servants",
+        "A strong army"
+      ],
+      "answer": 0,
+      "explanation": "Better a little with the fear of the LORD",
+      "ref": "Prov 15:16",
+      "page": 1
+    }
+  ],
+  "status": "draft"
+}

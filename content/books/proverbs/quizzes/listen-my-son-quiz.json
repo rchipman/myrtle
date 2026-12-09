@@ -1,0 +1,64 @@
+{
+  "id": "listen-my-son-quiz",
+  "idea": "listen-my-son",
+  "book": "proverbs",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Whose teaching does the son also hear besides his father’s?",
+      "choices": [
+        "His teacher’s",
+        "His mother’s",
+        "The king’s",
+        "His brother’s"
+      ],
+      "answer": 1,
+      "explanation": "do not forsake the teaching of your mother",
+      "ref": "Prov 1:8",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What do the sinners on the road plan?",
+      "choices": [
+        "To build a house",
+        "To ambush the innocent",
+        "To leave the city",
+        "To start a farm"
+      ],
+      "answer": 1,
+      "explanation": "let us ambush the innocent without cause",
+      "ref": "Prov 1:11",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "What should you not lean on, according to Proverbs 3:5?",
+      "choices": [
+        "Your friends",
+        "Your own understanding",
+        "Your money",
+        "Your strength"
+      ],
+      "answer": 1,
+      "explanation": "lean not on your own understanding",
+      "ref": "Prov 3:5",
+      "page": 3
+    },
+    {
+      "id": "q4",
+      "prompt": "Whom does the LORD discipline?",
+      "choices": [
+        "The one He loves",
+        "Only the wicked",
+        "Only kings",
+        "No one"
+      ],
+      "answer": 0,
+      "explanation": "the LORD disciplines the one He loves",
+      "ref": "Prov 3:12",
+      "page": 4
+    }
+  ],
+  "status": "draft"
+}

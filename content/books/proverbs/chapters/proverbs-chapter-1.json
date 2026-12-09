@@ -1,0 +1,47 @@
+{
+  "id": "proverbs-chapter-1",
+  "book": "proverbs",
+  "chapter": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What is the beginning of knowledge?",
+      "choices": [
+        "The fear of the LORD",
+        "A good king",
+        "Hard work",
+        "Old age"
+      ],
+      "answer": 0,
+      "explanation": "The fear of the LORD is the beginning of knowledge",
+      "ref": "Prov 1:7"
+    },
+    {
+      "id": "q2",
+      "prompt": "What does the father say to do if sinners entice you?",
+      "choices": [
+        "Join them once",
+        "Do not yield to them",
+        "Tell the king",
+        "Run to the temple"
+      ],
+      "answer": 1,
+      "explanation": "do not yield to them",
+      "ref": "Prov 1:10"
+    },
+    {
+      "id": "q3",
+      "prompt": "Where does Wisdom call out?",
+      "choices": [
+        "In the street",
+        "In a cave",
+        "On a mountain",
+        "In the desert"
+      ],
+      "answer": 0,
+      "explanation": "Wisdom calls out in the street",
+      "ref": "Prov 1:20"
+    }
+  ],
+  "status": "draft"
+}

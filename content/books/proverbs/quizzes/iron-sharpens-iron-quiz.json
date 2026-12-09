@@ -1,0 +1,49 @@
+{
+  "id": "iron-sharpens-iron-quiz",
+  "idea": "iron-sharpens-iron",
+  "book": "proverbs",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What sharpens iron?",
+      "choices": ["Stone", "Iron", "Fire", "Water"],
+      "answer": 1,
+      "explanation": "As iron sharpens iron",
+      "ref": "Prov 27:17",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What are the wounds of a friend?",
+      "choices": ["Deadly", "Faithful", "Shameful", "Hidden"],
+      "answer": 1,
+      "explanation": "The wounds of a friend are faithful",
+      "ref": "Prov 27:6",
+      "page": 1
+    },
+    {
+      "id": "q3",
+      "prompt": "When does a friend love?",
+      "choices": [
+        "At all times",
+        "Only in good times",
+        "Only at feasts",
+        "Only when paid"
+      ],
+      "answer": 0,
+      "explanation": "A friend loves at all times",
+      "ref": "Prov 17:17",
+      "page": 2
+    },
+    {
+      "id": "q4",
+      "prompt": "What should you give your enemy if he is hungry?",
+      "choices": ["Nothing", "Food to eat", "A warning", "A gift of silver"],
+      "answer": 1,
+      "explanation": "give him food to eat",
+      "ref": "Prov 25:21",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

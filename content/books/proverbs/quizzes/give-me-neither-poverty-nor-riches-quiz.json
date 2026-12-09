@@ -1,0 +1,49 @@
+{
+  "id": "give-me-neither-poverty-nor-riches-quiz",
+  "idea": "give-me-neither-poverty-nor-riches",
+  "book": "proverbs",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Whose son is Agur?",
+      "choices": ["Jakeh", "David", "Lemuel", "Hezekiah"],
+      "answer": 0,
+      "explanation": "Agur son of Jakeh",
+      "ref": "Prov 30:1",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What does Agur ask God not to give him?",
+      "choices": [
+        "Children or land",
+        "Poverty or riches",
+        "Sickness or health",
+        "War or peace"
+      ],
+      "answer": 1,
+      "explanation": "Give me neither poverty nor riches",
+      "ref": "Prov 30:8",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "What might Agur do if he became poor?",
+      "choices": ["Steal", "Travel", "Sing", "Fast"],
+      "answer": 0,
+      "explanation": "Or I may become poor and steal",
+      "ref": "Prov 30:9",
+      "page": 2
+    },
+    {
+      "id": "q4",
+      "prompt": "Which small creatures make their homes in the rocks?",
+      "choices": ["Ants", "Locusts", "Rock badgers", "Lizards"],
+      "answer": 2,
+      "explanation": "the rock badgers are creatures of little power, yet they make their homes in the rocks",
+      "ref": "Prov 30:26",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

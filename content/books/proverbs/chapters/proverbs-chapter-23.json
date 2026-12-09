@@ -1,0 +1,37 @@
+{
+  "id": "proverbs-chapter-23",
+  "book": "proverbs",
+  "chapter": 23,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What does wealth make for itself?",
+      "choices": ["Wings", "A house", "A road", "A grave"],
+      "answer": 0,
+      "explanation": "it makes wings for itself",
+      "ref": "Prov 23:5"
+    },
+    {
+      "id": "q2",
+      "prompt": "What does the father ask his son to give him?",
+      "choices": ["His heart", "His money", "His sword", "His land"],
+      "answer": 0,
+      "explanation": "My son, give me your heart",
+      "ref": "Prov 23:26"
+    },
+    {
+      "id": "q3",
+      "prompt": "What does wine do in the end?",
+      "choices": [
+        "Bites like a snake",
+        "Sings like a bird",
+        "Shines like the sun",
+        "Sleeps like a child"
+      ],
+      "answer": 0,
+      "explanation": "In the end it bites like a snake",
+      "ref": "Prov 23:32"
+    }
+  ],
+  "status": "draft"
+}

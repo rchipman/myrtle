@@ -1,0 +1,44 @@
+{
+  "id": "pride-goes-before-destruction-quiz",
+  "idea": "pride-goes-before-destruction",
+  "book": "proverbs",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What goes before destruction?",
+      "choices": ["Pride", "Sleep", "Wine", "War"],
+      "answer": 0,
+      "explanation": "Pride goes before destruction",
+      "ref": "Prov 16:18",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "Who determines a man’s steps?",
+      "choices": ["The king", "The LORD", "His father", "His friends"],
+      "answer": 1,
+      "explanation": "the LORD determines his steps",
+      "ref": "Prov 16:9",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "From whom is every decision of the lot?",
+      "choices": ["The priest", "The LORD", "The elders", "Chance"],
+      "answer": 1,
+      "explanation": "its every decision is from the LORD",
+      "ref": "Prov 16:33",
+      "page": 2
+    },
+    {
+      "id": "q4",
+      "prompt": "To whom does the LORD give grace?",
+      "choices": ["The humble", "The mockers", "The rich", "The strong"],
+      "answer": 0,
+      "explanation": "gives grace to the humble",
+      "ref": "Prov 3:34",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

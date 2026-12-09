@@ -1,0 +1,32 @@
+{
+  "id": "proverbs-chapter-2",
+  "book": "proverbs",
+  "chapter": 2,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "How should you seek wisdom?",
+      "choices": ["Like silver", "Like bread", "Like water", "Like a friend"],
+      "answer": 0,
+      "explanation": "seek it like silver",
+      "ref": "Prov 2:4"
+    },
+    {
+      "id": "q2",
+      "prompt": "Who gives wisdom?",
+      "choices": ["The king", "The LORD", "The elders", "The priests"],
+      "answer": 1,
+      "explanation": "For the LORD gives wisdom",
+      "ref": "Prov 2:6"
+    },
+    {
+      "id": "q3",
+      "prompt": "Who will inhabit the land?",
+      "choices": ["The upright", "The strong", "The rich", "The foreign"],
+      "answer": 0,
+      "explanation": "For the upright will inhabit the land",
+      "ref": "Prov 2:21"
+    }
+  ],
+  "status": "draft"
+}

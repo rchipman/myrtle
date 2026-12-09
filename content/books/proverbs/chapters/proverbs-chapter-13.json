@@ -1,0 +1,37 @@
+{
+  "id": "proverbs-chapter-13",
+  "book": "proverbs",
+  "chapter": 13,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What does hope deferred do?",
+      "choices": [
+        "Makes the heart sick",
+        "Makes a man rich",
+        "Brings sleep",
+        "Builds a house"
+      ],
+      "answer": 0,
+      "explanation": "Hope deferred makes the heart sick",
+      "ref": "Prov 13:12"
+    },
+    {
+      "id": "q2",
+      "prompt": "What will he who walks with the wise become?",
+      "choices": ["Wise", "Rich", "Old", "Famous"],
+      "answer": 0,
+      "explanation": "He who walks with the wise will become wise",
+      "ref": "Prov 13:20"
+    },
+    {
+      "id": "q3",
+      "prompt": "What does a good man leave to his children’s children?",
+      "choices": ["An inheritance", "A debt", "A curse", "A war"],
+      "answer": 0,
+      "explanation": "A good man leaves an inheritance to his children’s children",
+      "ref": "Prov 13:22"
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,69 @@
+{
+  "cues": [
+    {
+      "at": "1",
+      "to": "name:solomon"
+    },
+    {
+      "at": "2-3",
+      "to": "idea:the-rich-and-the-poor"
+    },
+    {
+      "at": "4-5",
+      "to": "idea:go-to-the-ant"
+    },
+    {
+      "at": "6-18",
+      "to": "idea:a-gentle-answer"
+    },
+    {
+      "at": "19-21",
+      "to": "idea:a-gentle-answer"
+    },
+    {
+      "at": "22",
+      "to": "idea:the-rich-and-the-poor"
+    },
+    {
+      "at": "23-32",
+      "to": "idea:a-gentle-answer"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-12",
+      "title": "The proverbs of Solomon begin",
+      "cast": ["solomon"],
+      "notes": [
+        {
+          "at": "1",
+          "text": "From here to 22:16 the book is mostly two-line sayings. Many set a wise person against a fool."
+        },
+        {
+          "at": "12",
+          "text": "Peter quotes the idea that love covers sins in 1 Peter 4:8."
+        }
+      ]
+    },
+    {
+      "at": "13-21",
+      "title": "Lips and tongues",
+      "notes": [
+        {
+          "at": "20",
+          "text": "Silver is a picture for speech that is worth something."
+        }
+      ]
+    },
+    {
+      "at": "22-32",
+      "title": "The righteous stand firm",
+      "notes": [
+        {
+          "at": "26",
+          "text": "A slacker sent on an errand is as annoying as vinegar on teeth and smoke in the eyes."
+        }
+      ]
+    }
+  ]
+}

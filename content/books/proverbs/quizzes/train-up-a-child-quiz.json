@@ -1,0 +1,59 @@
+{
+  "id": "train-up-a-child-quiz",
+  "idea": "train-up-a-child",
+  "book": "proverbs",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What will a trained child do when he is old?",
+      "choices": [
+        "Leave home",
+        "Not depart from the way",
+        "Become a king",
+        "Forget his parents"
+      ],
+      "answer": 1,
+      "explanation": "when he is old he will not depart from it",
+      "ref": "Prov 22:6",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "Whom does a foolish son bring grief to?",
+      "choices": ["His mother", "His king", "His brother", "His teacher"],
+      "answer": 0,
+      "explanation": "a foolish son grief to his mother",
+      "ref": "Prov 10:1",
+      "page": 1
+    },
+    {
+      "id": "q3",
+      "prompt": "What does Rashi say a child will keep when he grows old?",
+      "choices": [
+        "Only what is good",
+        "What he was trained in, good or bad",
+        "Nothing at all",
+        "His father’s money"
+      ],
+      "answer": 1,
+      "explanation": "Train up a child in the way he should go",
+      "ref": "Prov 22:6",
+      "page": 2
+    },
+    {
+      "id": "q4",
+      "prompt": "According to Proverbs 13:24, what does he who spares the rod do?",
+      "choices": [
+        "Loves his son",
+        "Hates his son",
+        "Teaches his son",
+        "Frees his son"
+      ],
+      "answer": 1,
+      "explanation": "He who spares the rod hates his son",
+      "ref": "Prov 13:24",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}
