@@ -238,7 +238,7 @@ function Standing({ s }: { s: BookTestStanding }) {
         </strong>
       </p>
       <p className="mt-1">
-        Bookmark:{" "}
+        Seal:{" "}
         <strong>{s.tier ? `${TIER_LABEL[s.tier]}` : "not yet earned"}</strong>
       </p>
       <p className="mt-2 text-ink-muted">

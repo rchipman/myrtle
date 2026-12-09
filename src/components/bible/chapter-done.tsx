@@ -161,7 +161,7 @@ export function ChapterDone({ arcs = [], test, ...p }: ChapterDoneProps) {
         <MarkCard
           overline={
             notes.has(arcKey)
-              ? "Bookmark earned"
+              ? "Stamp earned"
               : `${p.name} ${arc.from}–${arc.to} read`
           }
           title={arc.title}
@@ -171,14 +171,14 @@ export function ChapterDone({ arcs = [], test, ...p }: ChapterDoneProps) {
           session={arcKey}
           reflect={arc.reflect}
           done={`You've read ${p.name} ${arc.from}–${arc.to}.`}
-          todo="Write a short reflection to keep this bookmark."
+          todo="Write a short reflection to earn this stamp."
         />
       )}
       {showBook && p.mark && standing && (
         <MarkCard
           overline={
             standing.tier && notes.has(bookKey)
-              ? `${TIER_LABEL[standing.tier]} bookmark earned`
+              ? `${TIER_LABEL[standing.tier]} seal earned`
               : `Finishing ${p.name}`
           }
           title={p.mark.title}
@@ -197,12 +197,12 @@ export function ChapterDone({ arcs = [], test, ...p }: ChapterDoneProps) {
             standing.tier ? (
               <>
                 {TIER_LABEL[standing.tier]} earned. A closing reflection
-                finishes the bookmark.
+                finishes the seal.
               </>
             ) : (
               <>
                 Get four in five of the chapter questions right and score 80% or
-                more on the {p.name} test to earn the bookmark: bronze at 80%,
+                more on the {p.name} test to earn the seal: bronze at 80%,
                 silver at 90%, gold at 100%.{" "}
                 <TestLink book={p.book} name={p.name} />
               </>
@@ -212,9 +212,7 @@ export function ChapterDone({ arcs = [], test, ...p }: ChapterDoneProps) {
       )}
       {all && p.mark && !standing && (
         <MarkCard
-          overline={
-            notes.has(bookKey) ? "Bookmark earned" : `Finishing ${p.name}`
-          }
+          overline={notes.has(bookKey) ? "Stamp earned" : `Finishing ${p.name}`}
           title={p.mark.title}
           art={p.mark.art}
           label={p.name}
@@ -226,7 +224,7 @@ export function ChapterDone({ arcs = [], test, ...p }: ChapterDoneProps) {
             p.chapters === 1
               ? "Its chapter is read."
               : `All ${p.chapters} chapters are read.`
-          } A closing reflection finishes the bookmark.`}
+          } A closing reflection earns the stamp.`}
         />
       )}
     </section>
@@ -261,7 +259,7 @@ function MarkCard(c: {
             <>
               {c.done}{" "}
               <Link href="/journey/books" className={LINK}>
-                See your bookmarks
+                See your stamps and seals
               </Link>
               .
             </>

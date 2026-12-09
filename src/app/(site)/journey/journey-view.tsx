@@ -1319,7 +1319,7 @@ const AWARD_KIND: Record<Award["kind"], string> = {
   book: "Book",
   "deep-dive": "Deep dive",
   path: "Path",
-  bookmark: "Bookmark",
+  bookmark: "Stamp",
   marks: "Your Bible",
 };
 
@@ -1592,9 +1592,10 @@ function Bookmarks({
       <RuledHeading id="bookmarks">Books of the Bible</RuledHeading>
       <p className="mt-4 max-w-prose font-ui text-sm text-ink-muted">
         Each book has a deck of key-idea cards to collect. Read the whole book
-        in the Bible reader and write a short closing reflection, and its
-        bookmark joins the deck. Long books have bookmarks for their arcs along
-        the way. {done > 0 && `${done} of ${shelf.length} books read.`}
+        in the Bible reader and write a short closing reflection, and its stamp
+        joins the deck. In Scholar mode the book test earns a bronze, silver or
+        gold seal. Long books have stamps for their arcs along the way.{" "}
+        {done > 0 && `${done} of ${shelf.length} books read.`}
       </p>
       <div className="mt-6 space-y-8">
         {sections.map((g) => (
@@ -1697,7 +1698,7 @@ function BookAwardCard({
           }
         />
         <Step
-          label="Bookmark"
+          label="Stamp"
           got={gotMark}
           text={gotMark ? "the whole book read" : stretchSteps(book)}
         />

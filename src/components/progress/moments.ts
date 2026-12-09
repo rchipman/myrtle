@@ -236,7 +236,7 @@ export function nextMoment(
       };
     return {
       keys: [`award:${a.id}`],
-      overline: a.kind === "bookmark" ? "New bookmark" : "New award",
+      overline: a.kind === "bookmark" ? "New stamp" : "New award",
       bookmark: a.kind === "bookmark" ? { art: a.art } : undefined,
       title: a.title,
       text: a.summary,
