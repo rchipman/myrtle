@@ -1077,6 +1077,24 @@ export const Session = z.object({
    * and fills the stop's medallion when there is no spotlight portrait.
    */
   picture: z.lazy(() => BookArtImage).optional(),
+  /**
+   * Optional: the stop's AI sketch (Flash, the sketch style). Every stop
+   * should end up with both this and an openly licensed `picture`, so the
+   * reader's art setting can swap between them (Rob, 2026-12-09). Not shown
+   * yet.
+   */
+  sketch: z
+    .object({
+      src: z
+        .string()
+        .regex(
+          /^\/art\/paths\/[a-z0-9/_-]+\.(?:webp|png|jpe?g|avif)$/,
+          'src is a path under public/art/paths/, like "/art/paths/whole-story/creation.webp"',
+        ),
+      alt: z.string().trim().min(1),
+      status: Status,
+    })
+    .optional(),
   /** "Check": quiz ids. Spaced review from earlier sessions is added at runtime. */
   quizzes: z.array(Id).default([]),
   /** "Reflect": one optional question; the answer stays in the browser. */

@@ -56,6 +56,7 @@ const GOAL_LINK: Record<string, string> = {
   glossary: "type=glossary",
   sheets: "has=full+sheet",
   paths: "type=path",
+  "path-pictures": "type=path",
   beyond: "type=beyond",
   "deep-dives": "type=dive",
 };

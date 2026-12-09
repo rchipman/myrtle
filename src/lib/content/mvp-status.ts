@@ -427,7 +427,11 @@ export type Goal = {
 };
 
 export function mvpGoals(rows: BookRow[]): Goal[] {
-  const paths = folder<{ kind?: string; title?: string }>("paths");
+  const paths = folder<{
+    kind?: string;
+    title?: string;
+    sessions?: { picture?: unknown; sketch?: unknown }[];
+  }>("paths");
   const entityKinds = ["person", "place", "concept", "artifact"];
   const places = folder<{ location?: unknown }>("places");
   type Entry = { summary?: string; say?: unknown; claims?: unknown[] };
@@ -519,6 +523,19 @@ export function mvpGoals(rows: BookRow[]): Goal[] {
         .map((p) => p.title)
         .join(", "),
     },
+    (() => {
+      const stops = paths.flatMap((p) => p.sessions ?? []);
+      const cc = stops.filter((s) => s.picture).length;
+      const sketched = stops.filter((s) => s.sketch).length;
+      return {
+        id: "path-pictures",
+        title: "Paths: a sketch and CC art at every stop",
+        done: "Part of the paths goal: each path stop has one AI sketch and an openly licensed artwork to swap with it.",
+        n: stops.filter((s) => s.picture && s.sketch).length,
+        of: stops.length,
+        detail: `${cc} stops with CC art, ${sketched} with a sketch, across ${paths.length} paths`,
+      };
+    })(),
     {
       id: "beyond",
       title: "Beyond: 5 to 8 more paths",
