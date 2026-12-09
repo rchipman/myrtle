@@ -1,0 +1,177 @@
+{
+  "book": "philemon",
+  "status": "draft",
+  "intro": "Philemon is the shortest of Paul's letters, and some early Christians wondered why it was in the Bible at all. Later it became a test case: readers used it to teach humility, to defend slavery and to attack it. Here is how it has been read.",
+  "entries": [
+    {
+      "id": "ignatius-and-onesimus",
+      "era": "Second century",
+      "date": "about 110",
+      "who": "Ignatius of Antioch",
+      "tradition": "Other",
+      "text": "On his way to die in Rome, Ignatius wrote to the church at Ephesus and praised its bishop, Onesimus, as a man of great love. Whether this is the Onesimus of Paul's letter is still debated.",
+      "sources": ["ignatius-to-the-ephesians", "wikipedia-onesimus"]
+    },
+    {
+      "id": "marcion-keeps-philemon",
+      "era": "Second century",
+      "date": "about 140",
+      "who": "Marcion",
+      "tradition": "Other",
+      "text": "Marcion's list of Paul's letters, the first known, left out 1 and 2 Timothy and Titus but kept Philemon. Tertullian later remarked that its shortness alone saved it from Marcion's editing.",
+      "quote": {
+        "text": "To this epistle alone did its brevity avail to protect it against the falsifying hands of Marcion.",
+        "source": "tertullian-against-marcion-5",
+        "where": "Against Marcion, book 5, chapter 21"
+      },
+      "sources": ["tertullian-against-marcion-5", "wikipedia-marcion-of-sinope"]
+    },
+    {
+      "id": "papyrus-87",
+      "era": "Early church",
+      "date": "about 250",
+      "who": "Papyrus 87",
+      "tradition": "Other",
+      "text": "A small scrap of papyrus, now at the University of Cologne, holds verses 13 to 15 and 24 to 25. It is the oldest surviving copy of the letter.",
+      "sources": ["wikipedia-papyrus-87"]
+    },
+    {
+      "id": "defending-a-small-letter",
+      "era": "Church fathers",
+      "date": "about 390",
+      "who": "Jerome and Theodore of Mopsuestia",
+      "tradition": "Other",
+      "text": "In the 300s some Christians said the letter was too small and ordinary to come from Paul, or had nothing to teach. Jerome and Theodore of Mopsuestia wrote to defend it, and showed what it teaches about humility and love.",
+      "sources": ["williams-onesimus-our-brother-ch1", "wikipedia-jerome"]
+    },
+    {
+      "id": "chrysostom-on-philemon",
+      "era": "Church fathers",
+      "date": "about 400",
+      "who": "John Chrysostom",
+      "tradition": "Orthodox",
+      "text": "Chrysostom preached three sermons on Philemon. He told the story as the return of a runaway thief, praised Paul's humility, and drew the lesson that slaves should not be taken from their masters. His reading shaped the next thousand years.",
+      "quote": {
+        "text": "This Onesimus, having stolen something from his master, had run away.",
+        "source": "chrysostom-argument-philemon",
+        "where": "Homilies on Philemon, Argument"
+      },
+      "sources": [
+        "chrysostom-argument-philemon",
+        "williams-onesimus-our-brother-ch1"
+      ]
+    },
+    {
+      "id": "luther-all-onesimi",
+      "era": "Reformation",
+      "date": "about 1522",
+      "who": "Martin Luther",
+      "tradition": "Protestant",
+      "text": "In the preface to Philemon in his German New Testament, Luther read the letter as a picture of the gospel. Paul takes up Onesimus's cause and debt as Christ takes up ours before God. “We are all his Onesimi,” he wrote, “if we believe it.”",
+      "sources": ["williams-onesimus-our-brother-ch1"]
+    },
+    {
+      "id": "calvin-on-philemon",
+      "era": "Reformation",
+      "date": "about 1549",
+      "who": "John Calvin",
+      "tradition": "Protestant",
+      "text": "Calvin admired Paul's gentleness, but noted that Paul sent Onesimus back to his master even though he wanted to keep him. He took this as a sign that the gospel does not overturn the social order.",
+      "sources": [
+        "williams-onesimus-our-brother-ch1",
+        "calvin-commentary-timothy"
+      ]
+    },
+    {
+      "id": "grotius-and-pliny",
+      "era": "Early modern",
+      "date": "about 1640",
+      "who": "Hugo Grotius",
+      "tradition": "Protestant",
+      "text": "The Dutch scholar Hugo Grotius set Philemon beside a letter by Pliny the Younger, who pleaded with a friend to forgive a freedman. He suggested Onesimus had gone to Paul as his master's friend, an idea later scholars took up.",
+      "sources": [
+        "tolmie-amicus-domini-litnet",
+        "pliny-letters-melmoth-gutenberg"
+      ]
+    },
+    {
+      "id": "fugitive-slave-act",
+      "era": "Nineteenth century",
+      "date": "about 1850",
+      "who": "N. S. Wheaton and others",
+      "tradition": "Protestant",
+      "text": "After the Fugitive Slave Act of 1850, which required Northerners to help return people who escaped slavery, some American preachers used Philemon to argue that Christians must obey it. N. S. Wheaton preached on the letter in Hartford that December.",
+      "sources": [
+        "wheaton-1850-philemon-discourse",
+        "wikipedia-fugitive-slave-act-of-1850",
+        "williams-onesimus-our-brother-ch1"
+      ]
+    },
+    {
+      "id": "abolitionist-readings",
+      "era": "Nineteenth century",
+      "date": "about 1830 to 1865",
+      "who": "Abolitionists",
+      "tradition": "Protestant",
+      "text": "Opponents of slavery answered from the same letter. They stressed verse 16, “no longer as a slave,” and argued that Paul wanted Onesimus free. Some said Onesimus and Philemon were brothers by birth.",
+      "sources": [
+        "williams-onesimus-our-brother-ch1",
+        "wikipedia-christian-views-on-slavery"
+      ]
+    },
+    {
+      "id": "lightfoot-colossians-philemon",
+      "era": "Nineteenth century",
+      "date": "about 1875",
+      "who": "J. B. Lightfoot",
+      "tradition": "Protestant",
+      "text": "Lightfoot's commentary on Colossians and Philemon became a standard work in English. He kept the runaway reading, but held that the spirit of the letter, and of the New Testament, pointed toward the end of slavery.",
+      "sources": [
+        "lightfoot-colossians-1875",
+        "williams-onesimus-our-brother-ch1"
+      ]
+    },
+    {
+      "id": "knox-archippus",
+      "era": "Twentieth century",
+      "date": "about 1935",
+      "who": "John Knox",
+      "tradition": "Protestant",
+      "text": "The American scholar John Knox argued that Onesimus belonged to Archippus and that Paul was asking for his release. He also suggested that Philemon was the “letter from Laodicea” of Colossians 4:16. Few followed him, but he reopened old questions.",
+      "sources": [
+        "williams-onesimus-our-brother-ch1",
+        "wikipedia-epistle-to-philemon"
+      ]
+    },
+    {
+      "id": "lampe-amicus-domini",
+      "era": "Twentieth century",
+      "date": "about 1985",
+      "who": "Peter Lampe",
+      "tradition": "Critical",
+      "text": "Peter Lampe argued from Roman law that a slave who went to his master's friend for help was not a runaway, and that Onesimus did just that. His view is now one of the main options.",
+      "sources": ["tolmie-amicus-domini-litnet"]
+    },
+    {
+      "id": "callahan-brothers",
+      "era": "Twentieth century",
+      "date": "about 1993",
+      "who": "Allen Dwight Callahan",
+      "tradition": "Critical",
+      "text": "Callahan read the letter from the African American church. He argued that Onesimus and Philemon were brothers who had fallen out, and that the idea of a runaway slave came later, with Chrysostom. Other scholars, such as Margaret Mitchell, said the history does not fit.",
+      "sources": [
+        "wikipedia-epistle-to-philemon",
+        "williams-onesimus-our-brother-ch1"
+      ]
+    },
+    {
+      "id": "spe-salvi",
+      "era": "Modern",
+      "date": "about 2007",
+      "who": "Pope Benedict XVI",
+      "tradition": "Catholic",
+      "text": "In his letter Spe salvi, Pope Benedict XVI wrote that the first Christians did not fight slavery as a system. But when masters and slaves met as brothers and sisters in the church, society began to change from the inside.",
+      "sources": ["wikipedia-epistle-to-philemon"]
+    }
+  ]
+}

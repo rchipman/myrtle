@@ -1,0 +1,31 @@
+{
+  "id": "house-church",
+  "kind": "custom",
+  "term": "church that meets at your house",
+  "forms": [
+    "church that meets at their house",
+    "church that meets at her house",
+    "house church",
+    "house churches"
+  ],
+  "summary": "A church that gathered in someone's home. The first Christians had no church buildings, so believers met in houses lent by members like Philemon.",
+  "body": [
+    "For about two hundred years Christians had no buildings made for worship. They met in the homes of members who had room, often wealthier believers. A house might hold a few dozen people, so a city could have several such churches.",
+    "Paul greets churches in the homes of Priscilla and Aquila, Nympha and Philemon. The host was not the leader by right, but he opened his doors, and his household was at the center of the church's life. The oldest known building set apart for Christian worship, at Dura-Europos in Syria, was itself a house that had been remade for the church in the 200s.",
+    "Think of a small group that meets in someone's living room, but with the meal, the prayers and the whole church together."
+  ],
+  "refs": ["Phlm 1:2", "Rom 16:3-5", "1Cor 16:19", "Col 4:15"],
+  "claims": [
+    {
+      "text": "Paul greets the church that meets at Philemon's house, and other churches that met in the homes of Priscilla and Aquila and of Nympha.",
+      "certainty": "scripture",
+      "refs": ["Phlm 1:2", "Rom 16:3-5", "1Cor 16:19", "Col 4:15"]
+    },
+    {
+      "text": "The church at Dura-Europos in Syria, a private house remade for Christian worship in the 200s, is the earliest identified Christian house church.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-dura-europos-church"]
+    }
+  ],
+  "status": "draft"
+}

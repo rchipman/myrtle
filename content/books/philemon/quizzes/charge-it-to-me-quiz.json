@@ -1,0 +1,50 @@
+{
+  "id": "charge-it-to-me-quiz",
+  "idea": "charge-it-to-me",
+  "book": "philemon",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What should Philemon do with anything Onesimus owes him?",
+      "choices": [
+        "Forget it and never mention it",
+        "Charge it to Paul's account",
+        "Take it out of Onesimus's wages",
+        "Ask the church to pay it"
+      ],
+      "answer": 1,
+      "explanation": "“charge it to my account”",
+      "ref": "Phlm 1:18",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "How does Paul make his promise to repay?",
+      "choices": [
+        "He seals it with his ring",
+        "He has Timothy sign for him",
+        "He writes it with his own hand",
+        "He asks a guard to witness it"
+      ],
+      "answer": 2,
+      "explanation": "“I, Paul, write this with my own hand. I will repay it”",
+      "ref": "Phlm 1:19",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "What does Paul ask Philemon to prepare for him?",
+      "choices": [
+        "A feast for the church",
+        "A ship to Rome",
+        "A gift for the guards",
+        "A guest room"
+      ],
+      "answer": 3,
+      "explanation": "“prepare a guest room for me”",
+      "ref": "Phlm 1:22",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

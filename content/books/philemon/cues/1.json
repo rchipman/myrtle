@@ -1,0 +1,165 @@
+{
+  "cues": [
+    {
+      "at": "1",
+      "to": "name:paul"
+    },
+    {
+      "at": "1",
+      "to": "name:timothy"
+    },
+    {
+      "at": "1",
+      "to": "name:philemon"
+    },
+    {
+      "at": "2",
+      "to": "name:apphia"
+    },
+    {
+      "at": "2",
+      "to": "name:archippus"
+    },
+    {
+      "at": "2",
+      "to": "word:house-church"
+    },
+    {
+      "at": "2",
+      "to": "event:the-church-in-philemons-house"
+    },
+    {
+      "at": "1-7",
+      "to": "idea:you-refresh-the-hearts-of-the-saints"
+    },
+    {
+      "at": "7",
+      "to": "word:very-heart"
+    },
+    {
+      "at": "8-14",
+      "to": "idea:i-appeal-on-the-basis-of-love"
+    },
+    {
+      "at": "10",
+      "to": "name:onesimus"
+    },
+    {
+      "at": "10",
+      "to": "event:onesimus-becomes-a-believer"
+    },
+    {
+      "at": "11",
+      "to": "thing",
+      "title": "A play on a name",
+      "text": "Onesimus means “useful” or “profitable” in Greek. It was a common name for slaves. Paul jokes that the man named Useful was once useless, but now lives up to his name."
+    },
+    {
+      "at": "12",
+      "to": "event:onesimus-sent-home"
+    },
+    {
+      "at": "15-16",
+      "to": "idea:no-longer-as-a-slave"
+    },
+    {
+      "at": "16",
+      "to": "thing",
+      "title": "Slavery in the Roman world",
+      "text": "Many households in the Roman world included enslaved people, who might work as cooks, clerks, teachers or field hands. Some were later freed. A slave was the legal property of the master."
+    },
+    {
+      "at": "17-25",
+      "to": "idea:charge-it-to-me"
+    },
+    {
+      "at": "19",
+      "to": "word:record-of-debt"
+    },
+    {
+      "at": "22",
+      "to": "word:guest-room"
+    },
+    {
+      "at": "22",
+      "to": "event:a-guest-room-for-paul"
+    },
+    {
+      "at": "23",
+      "to": "name:epaphras"
+    },
+    {
+      "at": "24",
+      "to": "name:aristarchus"
+    },
+    {
+      "at": "24",
+      "to": "name:demas"
+    },
+    {
+      "at": "24",
+      "to": "name:luke"
+    },
+    {
+      "at": "23-24",
+      "to": "thing",
+      "title": "The same friends in Colossians",
+      "text": "Colossians 4:7-17 names the same people: Epaphras, Mark, Aristarchus, Demas and Luke send greetings, Archippus gets a message, and Onesimus comes home with Tychicus."
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-3",
+      "title": "To the church in your house",
+      "summary": "Paul, a prisoner, writes with Timothy to his friend Philemon. He also greets Apphia, Archippus and the church that meets in Philemon's house, most likely in Colossae.",
+      "place": "colossae",
+      "cast": ["paul", "timothy", "philemon", "apphia", "archippus"],
+      "notes": [
+        {
+          "at": "2",
+          "text": "Early readers such as John Chrysostom took Apphia to be Philemon's wife, but the letter does not say so."
+        }
+      ]
+    },
+    {
+      "at": "4-7",
+      "title": "You refresh the saints",
+      "summary": "Paul thanks God for Philemon's faith and for his love for all the believers. Philemon's kindness has refreshed their hearts, and it fills Paul with joy.",
+      "place": "colossae",
+      "cast": ["paul", "philemon"]
+    },
+    {
+      "at": "8-14",
+      "title": "My child Onesimus",
+      "summary": "Paul could give an order, but he appeals out of love. He asks for Onesimus, who became a believer through Paul in prison. Paul would like to keep him, but sends him home and leaves the choice to Philemon.",
+      "place": "rome",
+      "cast": ["paul", "onesimus"],
+      "notes": [
+        {
+          "at": "10",
+          "text": "The letter does not say how Onesimus came to Paul. Older readers said he ran away; some scholars now think he came to ask Paul for help."
+        }
+      ]
+    },
+    {
+      "at": "15-21",
+      "title": "No longer as a slave",
+      "summary": "Paul asks Philemon to take Onesimus back as a beloved brother, not as a slave. If Onesimus owes him anything, Paul will pay it, and he signs that promise in his own hand.",
+      "place": "rome",
+      "cast": ["paul", "onesimus"],
+      "notes": [
+        {
+          "at": "16",
+          "text": "Readers still argue over whether Paul was asking Philemon to set Onesimus free."
+        }
+      ]
+    },
+    {
+      "at": "22-25",
+      "title": "Prepare a guest room",
+      "summary": "Paul hopes to be released soon and asks Philemon to get a room ready for him. He sends greetings from Epaphras, Mark, Aristarchus, Demas and Luke, and closes with a blessing of grace.",
+      "place": "rome",
+      "cast": ["paul", "epaphras", "mark", "aristarchus", "demas", "luke"]
+    }
+  ]
+}

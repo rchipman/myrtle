@@ -1,0 +1,106 @@
+{
+  "id": "philemon",
+  "osis": "Phlm",
+  "title": "Philemon",
+  "bigIdea": "Paul writes a short, warm letter to a friend about Onesimus, who had been his slave. He asks Philemon to welcome him back as a beloved brother, and offers to pay anything he owes.",
+  "genre": "letters",
+  "context": {
+    "author": {
+      "text": "The letter names Paul, a prisoner, as its writer, with Timothy. Almost all scholars agree that Paul wrote it. It is one of the seven letters whose authorship is not seriously disputed. In the 1800s F. C. Baur doubted it, but that view has not lasted.",
+      "certainty": "consensus",
+      "refs": ["Phlm 1:1", "Phlm 1:19"],
+      "sources": ["wikipedia-epistle-to-philemon"]
+    },
+    "audience": {
+      "text": "Philemon, a believer whose house was a meeting place for the church, along with Apphia, Archippus and the whole church that met there. Most scholars place them in Colossae, because Onesimus and Archippus are linked with that town in Colossians.",
+      "certainty": "consensus",
+      "refs": ["Phlm 1:1-2", "Col 4:9", "Col 4:17"],
+      "sources": [
+        "wikipedia-epistle-to-philemon",
+        "wikipedia-philemon-biblical-figure"
+      ]
+    },
+    "setting": {
+      "text": "Paul is in prison. Onesimus, who had been Philemon's slave, has come to him and become a believer. Paul is sending him back to Philemon with this letter, and he hopes to visit soon.",
+      "certainty": "scripture",
+      "refs": ["Phlm 1:9-12", "Phlm 1:22"],
+      "sources": ["wikipedia-epistle-to-philemon"]
+    },
+    "date": {
+      "text": "Paul wrote it from prison, but the letter does not say which prison. Many scholars think he wrote it at the same time as Colossians, which is sent with Tychicus and Onesimus.",
+      "certainty": "debated",
+      "refs": ["Phlm 1:9", "Col 4:7-9"],
+      "sources": [
+        "wikipedia-epistle-to-philemon",
+        "wikipedia-epistle-to-the-colossians"
+      ],
+      "positions": [
+        {
+          "label": "Rome, about 60 to 62",
+          "text": "The traditional view places it during Paul's house arrest in Rome, described at the end of Acts. A runaway could easily get lost in the crowds of the capital.",
+          "sources": [
+            "wikipedia-epistle-to-philemon",
+            "wikipedia-epistle-to-the-colossians"
+          ]
+        },
+        {
+          "label": "Caesarea, about 57 to 59",
+          "text": "Others suggest Paul's two years in custody at Caesarea, on the coast of Judea, described in Acts 23 to 26.",
+          "sources": ["wikipedia-epistle-to-philemon"]
+        },
+        {
+          "label": "Ephesus, about 54 to 55",
+          "text": "Some scholars propose an imprisonment at Ephesus that Acts does not mention. Ephesus is much closer to Colossae than Rome or Caesarea, which would make Paul's plan to visit soon easier to explain.",
+          "sources": [
+            "wikipedia-epistle-to-philemon",
+            "wikipedia-epistle-to-the-colossians"
+          ]
+        }
+      ]
+    },
+    "manuscripts": {
+      "text": "The oldest copy is Papyrus 87, a scrap from about 250 now in Cologne, Germany. It holds verses 13 to 15 and 24 to 25. The oldest complete copies are in Codex Sinaiticus, from the 300s, and Codex Alexandrinus, from the 400s.",
+      "certainty": "consensus",
+      "sources": [
+        "wikipedia-papyrus-87",
+        "wikipedia-epistle-to-philemon",
+        "wikipedia-codex-sinaiticus"
+      ]
+    }
+  },
+  "storyPlace": "early-church",
+  "readingMinutes": 3,
+  "arcs": [
+    {
+      "id": "a-brother-sent-home",
+      "title": "A brother sent home",
+      "range": "Phlm 1:1-25",
+      "summary": "Paul thanks Philemon for the love that refreshes the saints. Then he appeals to him on the basis of love: take Onesimus back, no longer as a slave but as a beloved brother, and charge anything he owes to Paul."
+    }
+  ],
+  "tags": {
+    "passages": ["Phlm 1:1-25"],
+    "people": [
+      "paul",
+      "timothy",
+      "philemon",
+      "apphia",
+      "archippus",
+      "onesimus",
+      "epaphras",
+      "aristarchus",
+      "demas",
+      "luke"
+    ],
+    "places": ["colossae", "rome"],
+    "themes": ["love", "forgiveness", "faith"],
+    "time": {
+      "from": 54,
+      "to": 62,
+      "certainty": "debated",
+      "sources": ["wikipedia-epistle-to-philemon"],
+      "note": "About 60 to 62 if from Rome; about 57 to 59 from Caesarea; about 54 to 55 if from Ephesus."
+    }
+  },
+  "status": "draft"
+}

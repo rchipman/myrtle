@@ -1,0 +1,37 @@
+{
+  "id": "philemon-chapter-1",
+  "book": "philemon",
+  "chapter": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Whom does Paul call “our fellow soldier”?",
+      "choices": ["Archippus", "Philemon", "Timothy", "Epaphras"],
+      "answer": 0,
+      "explanation": "“to Archippus our fellow soldier”",
+      "ref": "Phlm 1:2"
+    },
+    {
+      "id": "q2",
+      "prompt": "What does Paul say Onesimus was to Philemon in the past?",
+      "choices": [
+        "A trusted teacher",
+        "Useless",
+        "A business partner",
+        "A soldier"
+      ],
+      "answer": 1,
+      "explanation": "“Formerly he was useless to you”",
+      "ref": "Phlm 1:11"
+    },
+    {
+      "id": "q3",
+      "prompt": "Who is Paul's “fellow prisoner” in verse 23?",
+      "choices": ["Mark", "Luke", "Epaphras", "Demas"],
+      "answer": 2,
+      "explanation": "“Epaphras, my fellow prisoner in Christ Jesus, sends you greetings”",
+      "ref": "Phlm 1:23"
+    }
+  ],
+  "status": "draft"
+}

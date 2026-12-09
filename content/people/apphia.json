@@ -1,0 +1,38 @@
+{
+  "kind": "person",
+  "id": "apphia",
+  "name": "Apphia",
+  "say": {
+    "respell": "AF-ee-uh"
+  },
+  "original": {
+    "lang": "greek",
+    "text": "Ἀπφία",
+    "translit": "Apphia"
+  },
+  "placeholder": "woman-first-century",
+  "summary": "A believer whom Paul greets as “our sister” in his letter to Philemon. She was part of the church that met in Philemon's house, and early readers took her to be his wife.",
+  "claims": [
+    {
+      "text": "Paul greets “Apphia our sister” together with Philemon, Archippus and the church that meets at Philemon's house.",
+      "certainty": "scripture",
+      "refs": ["Phlm 1:2"]
+    },
+    {
+      "text": "John Chrysostom and many later readers took Apphia to be Philemon's wife, though the letter does not say so.",
+      "certainty": "tradition",
+      "sources": ["wikipedia-apphia"]
+    },
+    {
+      "text": "Orthodox tradition says she died as a martyr at Colossae under Nero, and remembers her with Philemon on 22 November.",
+      "certainty": "tradition",
+      "sources": ["wikipedia-apphia", "wikipedia-philemon-biblical-figure"]
+    }
+  ],
+  "tags": {
+    "passages": ["Phlm 1:2"],
+    "people": ["philemon", "archippus", "paul"],
+    "places": ["colossae"]
+  },
+  "status": "draft"
+}

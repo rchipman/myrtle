@@ -1,0 +1,50 @@
+{
+  "id": "you-refresh-the-hearts-of-the-saints-quiz",
+  "idea": "you-refresh-the-hearts-of-the-saints",
+  "book": "philemon",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Where did the church that Paul greets meet?",
+      "choices": [
+        "At Philemon's house",
+        "In the synagogue at Colossae",
+        "In a rented hall in Ephesus",
+        "In the market of Laodicea"
+      ],
+      "answer": 0,
+      "explanation": "“and to the church that meets at your house”",
+      "ref": "Phlm 1:2",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What has Paul heard about Philemon?",
+      "choices": [
+        "His great wealth and many servants",
+        "His faith in the Lord Jesus and his love for all the saints",
+        "His skill as a public speaker",
+        "His journeys to Jerusalem"
+      ],
+      "answer": 1,
+      "explanation": "“because I hear about your faith in the Lord Jesus and your love for all the saints”",
+      "ref": "Phlm 1:5",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "What does Paul say Philemon has done for the saints?",
+      "choices": [
+        "Built them a meeting hall",
+        "Paid their taxes",
+        "Refreshed their hearts",
+        "Sent them to Rome"
+      ],
+      "answer": 2,
+      "explanation": "“you, brother, have refreshed the hearts of the saints”",
+      "ref": "Phlm 1:7",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

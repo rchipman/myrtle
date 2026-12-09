@@ -1,0 +1,53 @@
+{
+  "kind": "person",
+  "id": "philemon",
+  "name": "Philemon",
+  "say": {
+    "respell": "fy-LEE-muhn"
+  },
+  "original": {
+    "lang": "greek",
+    "text": "Φιλήμων",
+    "translit": "Philēmōn"
+  },
+  "placeholder": "man-first-century",
+  "summary": "A believer in Colossae, probably well off, whose house was a meeting place for the church. Paul's shortest letter is written to him about Onesimus, who had been his slave.",
+  "claims": [
+    {
+      "text": "Paul writes to Philemon as “our beloved fellow worker,” and greets the church that meets at his house.",
+      "certainty": "scripture",
+      "refs": ["Phlm 1:1-2"]
+    },
+    {
+      "text": "Paul says Philemon has refreshed the hearts of the saints, and asks him to welcome Onesimus back no longer as a slave but as a beloved brother.",
+      "certainty": "scripture",
+      "refs": ["Phlm 1:7", "Phlm 1:15-17"]
+    },
+    {
+      "text": "Paul hints that Philemon owes him his very self, which most readers take to mean that Philemon came to faith through Paul.",
+      "certainty": "consensus",
+      "refs": ["Phlm 1:19"],
+      "sources": ["wikipedia-philemon-biblical-figure"]
+    },
+    {
+      "text": "Because Onesimus and Archippus are linked with Colossae in Colossians, most scholars place Philemon's house there.",
+      "certainty": "consensus",
+      "refs": ["Col 4:9", "Col 4:17"],
+      "sources": [
+        "wikipedia-epistle-to-philemon",
+        "wikipedia-philemon-biblical-figure"
+      ]
+    },
+    {
+      "text": "Later tradition makes Philemon a bishop, and the Orthodox calendar remembers him, with Apphia, Archippus and Onesimus, as martyrs at Colossae under Nero.",
+      "certainty": "tradition",
+      "sources": ["wikipedia-philemon-biblical-figure"]
+    }
+  ],
+  "tags": {
+    "passages": ["Phlm 1:1-25"],
+    "people": ["paul", "onesimus", "apphia", "archippus"],
+    "places": ["colossae"]
+  },
+  "status": "draft"
+}
