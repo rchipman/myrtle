@@ -23,8 +23,10 @@ export type LibraryClip = {
   mood?: string;
   license: string;
   sourceUrl: string;
-  /** Where it plays; a draft chapter's sounds are not yet listened to in place. */
-  chapters: Array<{ label: string; href: string; draft?: boolean }>;
+  /** Where it plays. */
+  chapters: Array<{ label: string; href: string }>;
+  /** Rob has heard it in place and kept it (approved in data/audio/beds.json). */
+  selected: boolean;
 };
 
 /** The clips are levelled loud enough to sit under a voice; alone, a touch softer. */
@@ -185,86 +187,131 @@ function Shelf({
         {title}
       </h2>
       <p className="mt-2 font-ui text-sm text-ink-muted">{blurb}</p>
-      <ul className="mt-5 divide-y divide-rule border-y border-rule">
-        {clips.map((c) => {
-          const current = now === c.id;
-          const on = current && !paused;
-          return (
-            <li key={c.id} className="flex items-start gap-4 py-4">
-              <button
-                type="button"
-                onClick={() => onToggle(c)}
-                aria-pressed={on}
-                aria-label={`${on ? "Pause" : "Play"} ${c.title}`}
-                className={cn(
-                  "mt-0.5 grid size-10 shrink-0 place-items-center rounded-full border focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus",
-                  on
-                    ? "border-ink bg-ink text-on-ink"
-                    : "border-rule-strong text-ink hover:bg-ink/5",
-                )}
-              >
-                {on ? (
-                  <Pause aria-hidden className="size-4" />
-                ) : (
-                  <Play aria-hidden className="size-4 translate-x-px" />
-                )}
-              </button>
-              <div className="min-w-0 flex-1 font-ui">
-                <p className="font-reading text-lg leading-snug">{c.title}</p>
-                {c.mood ? (
-                  <p className="text-xs tracking-wide text-ink-muted uppercase">
-                    {c.mood}
-                  </p>
-                ) : null}
-                <p className="text-sm text-ink-muted">
-                  {c.credit}
-                  {c.year ? `, ${c.year}` : ""} ·{" "}
-                  <a
-                    href={c.sourceUrl}
-                    target="_blank"
-                    rel="noreferrer"
-                    className="underline decoration-rule-strong underline-offset-2 hover:text-ink"
-                  >
-                    {c.license}
-                  </a>
-                </p>
-                {c.chapters.length > 0 && (
-                  <p className="mt-1 text-sm text-ink-muted">
-                    Heard in{" "}
-                    {c.chapters.map((ch, i) => (
-                      <span key={ch.href}>
-                        {i > 0 && ", "}
-                        <Link
-                          href={ch.href}
-                          className="text-ink underline decoration-rule-strong underline-offset-2 hover:decoration-ink"
-                        >
-                          {ch.label}
-                        </Link>
-                        {ch.draft && (
-                          <span className="ml-1 rounded-sm border border-dashed border-ink-muted px-1 text-xs">
-                            draft
-                          </span>
-                        )}
-                      </span>
-                    ))}
-                  </p>
-                )}
-                {current && (
-                  <div
-                    aria-hidden
-                    className="mt-2 h-0.5 overflow-hidden rounded-full bg-rule"
-                  >
-                    <div
-                      className="h-full bg-ink transition-[width] duration-300 ease-linear"
-                      style={{ width: `${progress * 100}%` }}
-                    />
-                  </div>
-                )}
-              </div>
-            </li>
-          );
-        })}
-      </ul>
+      {GROUPS.map((g) => {
+        const group = clips.filter((c) => c.selected === g.selected);
+        if (!group.length) return null;
+        return (
+          <div key={g.title} className="mt-6">
+            <h3 className="font-ui text-xs font-medium tracking-wide text-ink-muted uppercase">
+              {g.title} <span className="font-normal">· {group.length}</span>
+            </h3>
+            <p className="mt-1 font-ui text-sm text-ink-muted">{g.blurb}</p>
+            <ClipList
+              clips={group}
+              now={now}
+              paused={paused}
+              progress={progress}
+              onToggle={onToggle}
+            />
+          </div>
+        );
+      })}
     </section>
+  );
+}
+
+/** Kept clips first; drafts are still waiting to be heard in place. */
+const GROUPS = [
+  {
+    selected: true,
+    title: "Selected",
+    blurb: "Heard in place and kept.",
+  },
+  {
+    selected: false,
+    title: "Draft",
+    blurb: "Chosen to fit the chapter, not yet heard in place.",
+  },
+];
+
+function ClipList({
+  clips,
+  now,
+  paused,
+  progress,
+  onToggle,
+}: {
+  clips: LibraryClip[];
+  now?: string;
+  paused: boolean;
+  progress: number;
+  onToggle: (c: LibraryClip) => void;
+}) {
+  return (
+    <ul className="mt-3 divide-y divide-rule border-y border-rule">
+      {clips.map((c) => {
+        const current = now === c.id;
+        const on = current && !paused;
+        return (
+          <li key={c.id} className="flex items-start gap-4 py-4">
+            <button
+              type="button"
+              onClick={() => onToggle(c)}
+              aria-pressed={on}
+              aria-label={`${on ? "Pause" : "Play"} ${c.title}`}
+              className={cn(
+                "mt-0.5 grid size-10 shrink-0 place-items-center rounded-full border focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus",
+                on
+                  ? "border-ink bg-ink text-on-ink"
+                  : "border-rule-strong text-ink hover:bg-ink/5",
+              )}
+            >
+              {on ? (
+                <Pause aria-hidden className="size-4" />
+              ) : (
+                <Play aria-hidden className="size-4 translate-x-px" />
+              )}
+            </button>
+            <div className="min-w-0 flex-1 font-ui">
+              <p className="font-reading text-lg leading-snug">{c.title}</p>
+              {c.mood ? (
+                <p className="text-xs tracking-wide text-ink-muted uppercase">
+                  {c.mood}
+                </p>
+              ) : null}
+              <p className="text-sm text-ink-muted">
+                {c.credit}
+                {c.year ? `, ${c.year}` : ""} ·{" "}
+                <a
+                  href={c.sourceUrl}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="underline decoration-rule-strong underline-offset-2 hover:text-ink"
+                >
+                  {c.license}
+                </a>
+              </p>
+              {c.chapters.length > 0 && (
+                <p className="mt-1 text-sm text-ink-muted">
+                  Heard in{" "}
+                  {c.chapters.map((ch, i) => (
+                    <span key={ch.href}>
+                      {i > 0 && ", "}
+                      <Link
+                        href={ch.href}
+                        className="text-ink underline decoration-rule-strong underline-offset-2 hover:decoration-ink"
+                      >
+                        {ch.label}
+                      </Link>
+                    </span>
+                  ))}
+                </p>
+              )}
+              {current && (
+                <div
+                  aria-hidden
+                  className="mt-2 h-0.5 overflow-hidden rounded-full bg-rule"
+                >
+                  <div
+                    className="h-full bg-ink transition-[width] duration-300 ease-linear"
+                    style={{ width: `${progress * 100}%` }}
+                  />
+                </div>
+              )}
+            </div>
+          </li>
+        );
+      })}
+    </ul>
   );
 }

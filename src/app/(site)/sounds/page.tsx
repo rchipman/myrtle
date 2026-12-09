@@ -30,7 +30,8 @@ export default function Page() {
     mood: c.mood,
     license: c.license,
     sourceUrl: c.sourceUrl,
-    chapters: c.chapters.flatMap(({ key, status }) => {
+    selected: c.chapters.some(({ status }) => status === "approved"),
+    chapters: c.chapters.flatMap(({ key }) => {
       const at = key.lastIndexOf(" ");
       const book = BOOK_BY_OSIS.get(key.slice(0, at));
       const n = key.slice(at + 1);
@@ -39,7 +40,6 @@ export default function Page() {
             {
               label: `${book.name} ${n}`,
               href: `/bible/${bookSlug(book)}/${n}`,
-              draft: status === "draft",
             },
           ]
         : [];
