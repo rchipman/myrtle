@@ -6,8 +6,8 @@
     {
       "id": "q1",
       "prompt": "What color are the shields of the mighty men?",
-      "choices": ["Gold", "Black", "Red", "White"],
-      "answer": 2,
+      "choices": ["Red", "Black", "Gold", "White"],
+      "answer": 0,
       "explanation": "The shields of his mighty men are red",
       "ref": "Nah 2:3",
       "page": 1
@@ -17,11 +17,11 @@
       "prompt": "What are thrown open?",
       "choices": [
         "The temple doors",
-        "The river gates",
         "The prison cells",
+        "The river gates",
         "The treasure rooms"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "The river gates are thrown open",
       "ref": "Nah 2:6",
       "page": 2
@@ -30,12 +30,12 @@
       "id": "q3",
       "prompt": "What has Nineveh been like throughout her days?",
       "choices": [
-        "A pool of water",
+        "A full storehouse",
         "A tall cedar",
         "A walled garden",
-        "A full storehouse"
+        "A pool of water"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "Nineveh has been like a pool of water throughout her days",
       "ref": "Nah 2:8",
       "page": 2

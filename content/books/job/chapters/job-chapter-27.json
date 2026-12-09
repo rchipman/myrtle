@@ -19,16 +19,16 @@
     {
       "id": "q2",
       "prompt": "Who will wear what the wicked man lays up?",
-      "choices": ["The poor", "The righteous", "His sons", "His enemies"],
-      "answer": 1,
+      "choices": ["The poor", "His sons", "The righteous", "His enemies"],
+      "answer": 2,
       "explanation": "what he lays up, the righteous will wear",
       "ref": "Job 27:17"
     },
     {
       "id": "q3",
       "prompt": "What carries the wicked man away?",
-      "choices": ["The east wind", "A river", "An army", "A lion"],
-      "answer": 0,
+      "choices": ["A lion", "A river", "An army", "The east wind"],
+      "answer": 3,
       "explanation": "The east wind carries him away",
       "ref": "Job 27:21"
     }

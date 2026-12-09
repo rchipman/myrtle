@@ -14,8 +14,8 @@
     {
       "id": "q2",
       "prompt": "What does Elihu say is far from God?",
-      "choices": ["To do wrong", "To listen", "To speak", "To judge"],
-      "answer": 0,
+      "choices": ["To speak", "To listen", "To do wrong", "To judge"],
+      "answer": 2,
       "explanation": "Far be it from God to do wrong",
       "ref": "Job 34:10"
     },
@@ -24,11 +24,11 @@
       "prompt": "What does Elihu say about Job’s words?",
       "choices": [
         "They are wise",
-        "They lack insight",
+        "They are true",
         "They are poetry",
-        "They are true"
+        "They lack insight"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "his words lack insight",
       "ref": "Job 34:35"
     }

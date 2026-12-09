@@ -6,8 +6,8 @@
     {
       "id": "q1",
       "prompt": "What does a gentle answer turn away?",
-      "choices": ["Friends", "Wrath", "Wealth", "Sleep"],
-      "answer": 1,
+      "choices": ["Wrath", "Friends", "Wealth", "Sleep"],
+      "answer": 0,
       "explanation": "A gentle answer turns away wrath",
       "ref": "Prov 15:1",
       "page": 1
@@ -17,11 +17,11 @@
       "prompt": "What is in the power of the tongue?",
       "choices": [
         "Gold and silver",
-        "Life and death",
         "Wind and rain",
+        "Life and death",
         "War and peace"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "Life and death are in the power of the tongue",
       "ref": "Prov 18:21",
       "page": 2
@@ -30,12 +30,12 @@
       "id": "q3",
       "prompt": "What is a word fitly spoken like?",
       "choices": [
-        "Apples of gold in settings of silver",
+        "A strong tower",
         "A tree by the river",
         "A lamp in the dark",
-        "A strong tower"
+        "Apples of gold in settings of silver"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "apples of gold in settings of silver",
       "ref": "Prov 25:11",
       "page": 2

@@ -7,12 +7,12 @@
       "id": "q1",
       "prompt": "According to Proverbs, what is the beginning of knowledge?",
       "choices": [
-        "A good teacher",
         "The fear of the LORD",
+        "A good teacher",
         "Long life",
         "Many books"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "The fear of the LORD is the beginning of knowledge",
       "ref": "Prov 1:7",
       "page": 2
@@ -21,12 +21,12 @@
       "id": "q2",
       "prompt": "What do fools despise?",
       "choices": [
-        "Wisdom and discipline",
-        "Food and drink",
         "Kings and rulers",
+        "Food and drink",
+        "Wisdom and discipline",
         "Gold and silver"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "fools despise wisdom and discipline",
       "ref": "Prov 1:7",
       "page": 2
@@ -34,8 +34,8 @@
     {
       "id": "q3",
       "prompt": "Who does Proverbs say it gives prudence to?",
-      "choices": ["The rich", "The simple", "The priests", "The old"],
-      "answer": 1,
+      "choices": ["The rich", "The old", "The priests", "The simple"],
+      "answer": 3,
       "explanation": "To impart prudence to the simple",
       "ref": "Prov 1:4",
       "page": 1
@@ -43,8 +43,8 @@
     {
       "id": "q4",
       "prompt": "What does Proverbs 9:10 say knowledge of the Holy One is?",
-      "choices": ["Understanding", "Riches", "Strength", "Rest"],
-      "answer": 0,
+      "choices": ["Riches", "Understanding", "Strength", "Rest"],
+      "answer": 1,
       "explanation": "knowledge of the Holy One is understanding",
       "ref": "Prov 9:10",
       "page": 3

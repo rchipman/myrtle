@@ -7,12 +7,12 @@
       "id": "q1",
       "prompt": "What does Wisdom say is better than silver?",
       "choices": [
-        "Her instruction",
+        "A large army",
         "A strong horse",
         "Good land",
-        "A large army"
+        "Her instruction"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "Receive my instruction instead of silver",
       "ref": "Prov 8:10"
     },
@@ -20,12 +20,12 @@
       "id": "q2",
       "prompt": "By whom do kings reign?",
       "choices": [
-        "By Wisdom",
         "By their armies",
+        "By Wisdom",
         "By their fathers",
         "By the priests"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "By me kings reign",
       "ref": "Prov 8:15"
     },

@@ -8,11 +8,11 @@
       "prompt": "How did Job's children die?",
       "choices": [
         "Raiders attacked them",
-        "A great wind struck the house",
         "Fire fell on them",
+        "A great wind struck the house",
         "A flood"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "a mighty wind swept in from the desert and struck the four corners of the house",
       "ref": "Job 1:19",
       "page": 1
@@ -23,10 +23,10 @@
       "choices": [
         "Ran away",
         "Cursed God",
-        "Fell to the ground and worshiped",
-        "Blamed his servants"
+        "Blamed his servants",
+        "Fell to the ground and worshiped"
       ],
-      "answer": 2,
+      "answer": 3,
       "explanation": "He fell to the ground and worshiped",
       "ref": "Job 1:20",
       "page": 2
@@ -34,8 +34,8 @@
     {
       "id": "q3",
       "prompt": "What did Job use to scrape his sores?",
-      "choices": ["A knife", "A stone", "A piece of broken pottery", "A stick"],
-      "answer": 2,
+      "choices": ["A knife", "A piece of broken pottery", "A stone", "A stick"],
+      "answer": 1,
       "explanation": "Job took a piece of broken pottery to scrape himself",
       "ref": "Job 2:8",
       "page": 3
@@ -44,12 +44,12 @@
       "id": "q4",
       "prompt": "What did Job's wife tell him to do?",
       "choices": [
-        "Pray harder",
         "Curse God and die",
+        "Pray harder",
         "Leave the land",
         "Go to his friends"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "Curse God and die!",
       "ref": "Job 2:9",
       "page": 3

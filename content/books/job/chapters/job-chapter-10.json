@@ -8,19 +8,19 @@
       "prompt": "What does Job ask God to tell him?",
       "choices": [
         "When he will die",
-        "Why You prosecute me",
+        "How to be rich again",
         "Where his friends live",
-        "How to be rich again"
+        "Why You prosecute me"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "Let me know why You prosecute me.",
       "ref": "Job 10:2"
     },
     {
       "id": "q2",
       "prompt": "Job says God molded him like what?",
-      "choices": ["Clay", "Iron", "Wax", "Wood"],
-      "answer": 0,
+      "choices": ["Iron", "Clay", "Wax", "Wood"],
+      "answer": 1,
       "explanation": "You molded me like clay",
       "ref": "Job 10:9"
     },
@@ -28,12 +28,12 @@
       "id": "q3",
       "prompt": "How does Job describe the land he will go to?",
       "choices": [
-        "A land of gold",
         "A land of darkness and gloom",
+        "A land of gold",
         "A land of rivers",
         "A land of song"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "a land of darkness and gloom",
       "ref": "Job 10:21"
     }

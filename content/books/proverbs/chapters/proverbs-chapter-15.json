@@ -7,12 +7,12 @@
       "id": "q1",
       "prompt": "What does a harsh word do?",
       "choices": [
-        "Stirs up anger",
-        "Brings peace",
         "Heals the sick",
+        "Brings peace",
+        "Stirs up anger",
         "Makes friends"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "a harsh word stirs up anger",
       "ref": "Prov 15:1"
     },
@@ -20,12 +20,12 @@
       "id": "q2",
       "prompt": "What is better than a fattened ox with hatred?",
       "choices": [
-        "A dish of vegetables with love",
+        "A bowl of soup",
         "A cup of wine",
         "A loaf of bread",
-        "A bowl of soup"
+        "A dish of vegetables with love"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "Better a dish of vegetables where there is love",
       "ref": "Prov 15:17"
     },
@@ -33,12 +33,12 @@
       "id": "q3",
       "prompt": "What makes plans succeed?",
       "choices": [
-        "Many advisers",
         "Much money",
+        "Many advisers",
         "A strong army",
         "Hard work alone"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "with many advisers they succeed",
       "ref": "Prov 15:22"
     }

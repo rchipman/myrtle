@@ -8,27 +8,27 @@
       "prompt": "What does Eliphaz accuse Job of?",
       "choices": [
         "Stealing gold",
-        "Sending widows away empty-handed",
         "Breaking the Sabbath",
+        "Sending widows away empty-handed",
         "Worshiping idols"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "You sent widows away empty-handed",
       "ref": "Job 22:9"
     },
     {
       "id": "q2",
       "prompt": "What does Eliphaz say the Almighty will be to Job?",
-      "choices": ["His shield", "His gold", "His bread", "His tent"],
-      "answer": 1,
+      "choices": ["His shield", "His tent", "His bread", "His gold"],
+      "answer": 3,
       "explanation": "then the Almighty will be your gold",
       "ref": "Job 22:25"
     },
     {
       "id": "q3",
       "prompt": "What does Eliphaz tell Job to lay up in his heart?",
-      "choices": ["God’s words", "His gold", "His grief", "His anger"],
-      "answer": 0,
+      "choices": ["His gold", "God’s words", "His grief", "His anger"],
+      "answer": 1,
       "explanation": "lay up His words in your heart",
       "ref": "Job 22:22"
     }

@@ -8,11 +8,11 @@
       "prompt": "Where does Thebes stand?",
       "choices": [
         "By the Euphrates",
-        "By the Nile",
+        "By the Jordan",
         "By the Great Sea",
-        "By the Jordan"
+        "By the Nile"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "stationed by the Nile",
       "ref": "Nah 3:8"
     },
@@ -20,20 +20,20 @@
       "id": "q2",
       "prompt": "Who were Thebes' allies?",
       "choices": [
-        "Put and Libya",
         "Tyre and Sidon",
+        "Put and Libya",
         "Moab and Ammon",
         "Elam and Media"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "Put and Libya were her allies",
       "ref": "Nah 3:9"
     },
     {
       "id": "q3",
       "prompt": "Nineveh's scribes are like clouds of what?",
-      "choices": ["Dust", "Smoke", "Locusts", "Birds"],
-      "answer": 2,
+      "choices": ["Locusts", "Smoke", "Dust", "Birds"],
+      "answer": 0,
       "explanation": "and your scribes like clouds of locusts",
       "ref": "Nah 3:17"
     }

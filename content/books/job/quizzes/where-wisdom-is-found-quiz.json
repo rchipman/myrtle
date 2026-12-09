@@ -8,11 +8,11 @@
       "prompt": "What do the people at the start of chapter 28 do?",
       "choices": [
         "Fish",
-        "Mine for silver and gold",
         "Build towers",
+        "Mine for silver and gold",
         "Sail ships"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "Surely there is a mine for silver and a place where gold is refined.",
       "ref": "Job 28:1",
       "page": 1
@@ -20,8 +20,8 @@
     {
       "id": "q2",
       "prompt": "Who understands the way to wisdom?",
-      "choices": ["The deep sea", "God", "Death", "The miners"],
-      "answer": 1,
+      "choices": ["The deep sea", "The miners", "Death", "God"],
+      "answer": 3,
       "explanation": "But God understands its way, and He knows its place.",
       "ref": "Job 28:23",
       "page": 2

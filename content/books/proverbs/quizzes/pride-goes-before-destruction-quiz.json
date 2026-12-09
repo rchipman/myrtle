@@ -15,8 +15,8 @@
     {
       "id": "q2",
       "prompt": "Who determines a man’s steps?",
-      "choices": ["The king", "The LORD", "His father", "His friends"],
-      "answer": 1,
+      "choices": ["The king", "His father", "The LORD", "His friends"],
+      "answer": 2,
       "explanation": "the LORD determines his steps",
       "ref": "Prov 16:9",
       "page": 2
@@ -24,8 +24,8 @@
     {
       "id": "q3",
       "prompt": "From whom is every decision of the lot?",
-      "choices": ["The priest", "The LORD", "The elders", "Chance"],
-      "answer": 1,
+      "choices": ["The priest", "Chance", "The elders", "The LORD"],
+      "answer": 3,
       "explanation": "its every decision is from the LORD",
       "ref": "Prov 16:33",
       "page": 2
@@ -33,8 +33,8 @@
     {
       "id": "q4",
       "prompt": "To whom does the LORD give grace?",
-      "choices": ["The humble", "The mockers", "The rich", "The strong"],
-      "answer": 0,
+      "choices": ["The mockers", "The humble", "The rich", "The strong"],
+      "answer": 1,
       "explanation": "gives grace to the humble",
       "ref": "Prov 3:34",
       "page": 3

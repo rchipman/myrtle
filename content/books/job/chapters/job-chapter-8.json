@@ -19,8 +19,8 @@
     {
       "id": "q2",
       "prompt": "Whom does Bildad tell Job to ask?",
-      "choices": ["The priests", "Past generations", "The king", "The stars"],
-      "answer": 1,
+      "choices": ["Past generations", "The priests", "The king", "The stars"],
+      "answer": 0,
       "explanation": "Please inquire of past generations",
       "ref": "Job 8:8"
     },
@@ -29,11 +29,11 @@
       "prompt": "The godless man’s security is like what?",
       "choices": [
         "A stone wall",
-        "A spider’s web",
         "A tall cedar",
+        "A spider’s web",
         "A deep well"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "his security is in a spider’s web",
       "ref": "Job 8:14"
     }

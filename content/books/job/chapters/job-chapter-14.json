@@ -8,19 +8,19 @@
       "prompt": "How does Job describe man, born of woman?",
       "choices": [
         "Strong and wise",
-        "Short of days and full of trouble",
+        "Free from care",
         "Long-lived",
-        "Free from care"
+        "Short of days and full of trouble"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "is short of days and full of trouble",
       "ref": "Job 14:1"
     },
     {
       "id": "q2",
       "prompt": "What does Job say there is hope for?",
-      "choices": ["A tree", "A stone", "A river", "A cloud"],
-      "answer": 0,
+      "choices": ["A stone", "A tree", "A river", "A cloud"],
+      "answer": 1,
       "explanation": "For there is hope for a tree",
       "ref": "Job 14:7"
     },

@@ -7,12 +7,12 @@
       "id": "q1",
       "prompt": "What is the beginning of knowledge?",
       "choices": [
-        "The fear of the LORD",
         "A good king",
+        "The fear of the LORD",
         "Hard work",
         "Old age"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "The fear of the LORD is the beginning of knowledge",
       "ref": "Prov 1:7"
     },
@@ -20,12 +20,12 @@
       "id": "q2",
       "prompt": "What does the father say to do if sinners entice you?",
       "choices": [
-        "Join them once",
         "Do not yield to them",
+        "Join them once",
         "Tell the king",
         "Run to the temple"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "do not yield to them",
       "ref": "Prov 1:10"
     },
@@ -33,12 +33,12 @@
       "id": "q3",
       "prompt": "Where does Wisdom call out?",
       "choices": [
-        "In the street",
-        "In a cave",
         "On a mountain",
+        "In a cave",
+        "In the street",
         "In the desert"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "Wisdom calls out in the street",
       "ref": "Prov 1:20"
     }

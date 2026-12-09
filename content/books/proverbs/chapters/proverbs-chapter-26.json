@@ -7,28 +7,28 @@
       "id": "q1",
       "prompt": "What happens if you answer a fool according to his folly?",
       "choices": [
-        "You will be like him",
-        "You will be rich",
         "He will thank you",
+        "You will be rich",
+        "You will be like him",
         "Nothing at all"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "or you yourself will be like him",
       "ref": "Prov 26:4"
     },
     {
       "id": "q2",
       "prompt": "What does the slacker say is in the road?",
-      "choices": ["A lion", "A robber", "A flood", "A soldier"],
-      "answer": 0,
+      "choices": ["A soldier", "A robber", "A flood", "A lion"],
+      "answer": 3,
       "explanation": "A lion is in the road!",
       "ref": "Prov 26:13"
     },
     {
       "id": "q3",
       "prompt": "What happens to a fire without wood?",
-      "choices": ["It goes out", "It spreads", "It smokes", "It grows"],
-      "answer": 0,
+      "choices": ["It spreads", "It goes out", "It smokes", "It grows"],
+      "answer": 1,
       "explanation": "Without wood, a fire goes out",
       "ref": "Prov 26:20"
     }

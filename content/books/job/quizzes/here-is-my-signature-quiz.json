@@ -6,8 +6,8 @@
     {
       "id": "q1",
       "prompt": "What did Job say he had been to the blind and the lame?",
-      "choices": ["A judge", "Eyes and feet", "A king", "A doctor"],
-      "answer": 1,
+      "choices": ["A judge", "A doctor", "A king", "Eyes and feet"],
+      "answer": 3,
       "explanation": "I served as eyes to the blind and as feet to the lame.",
       "ref": "Job 29:15",
       "page": 1
@@ -30,12 +30,12 @@
       "id": "q3",
       "prompt": "How does Job end his defense?",
       "choices": [
-        "With a song",
         "By signing it and asking God to answer",
+        "With a song",
         "By leaving Uz",
         "By offering a sacrifice"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "Here is my signature. Let the Almighty answer me",
       "ref": "Job 31:35",
       "page": 3

@@ -7,12 +7,12 @@
       "id": "q1",
       "prompt": "What will a trained child do when he is old?",
       "choices": [
-        "Leave home",
         "Not depart from the way",
+        "Leave home",
         "Become a king",
         "Forget his parents"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "when he is old he will not depart from it",
       "ref": "Prov 22:6",
       "page": 1
@@ -20,8 +20,8 @@
     {
       "id": "q2",
       "prompt": "Whom does a foolish son bring grief to?",
-      "choices": ["His mother", "His king", "His brother", "His teacher"],
-      "answer": 0,
+      "choices": ["His brother", "His king", "His mother", "His teacher"],
+      "answer": 2,
       "explanation": "a foolish son grief to his mother",
       "ref": "Prov 10:1",
       "page": 1
@@ -31,11 +31,11 @@
       "prompt": "What does Rashi say a child will keep when he grows old?",
       "choices": [
         "Only what is good",
-        "What he was trained in, good or bad",
+        "His father’s money",
         "Nothing at all",
-        "His father’s money"
+        "What he was trained in, good or bad"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "Train up a child in the way he should go",
       "ref": "Prov 22:6",
       "page": 2

@@ -7,12 +7,12 @@
       "id": "q1",
       "prompt": "What does she call herself in 2:1?",
       "choices": [
-        "A rose of Sharon",
+        "A fig of Judah",
         "A cedar of Lebanon",
         "A dove of the valley",
-        "A fig of Judah"
+        "A rose of Sharon"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "I am a rose of Sharon",
       "ref": "Song 2:1"
     },
@@ -32,8 +32,8 @@
     {
       "id": "q3",
       "prompt": "What is past, so that the flowers appear?",
-      "choices": ["The war", "The winter", "The famine", "The night"],
-      "answer": 1,
+      "choices": ["The winter", "The war", "The famine", "The night"],
+      "answer": 0,
       "explanation": "For now the winter is past",
       "ref": "Song 2:11"
     }

@@ -7,12 +7,12 @@
       "id": "q1",
       "prompt": "What did Satan say a man will give up for his life?",
       "choices": [
-        "Half of what he owns",
         "All he owns",
+        "Half of what he owns",
         "His friends",
         "His good name"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "A man will give up all he owns in exchange for his life.",
       "ref": "Job 2:4"
     },
@@ -21,11 +21,11 @@
       "prompt": "What did Job use to scrape himself?",
       "choices": [
         "A knife",
-        "A piece of broken pottery",
         "A flat stone",
+        "A piece of broken pottery",
         "A stick"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "a piece of broken pottery to scrape himself",
       "ref": "Job 2:8"
     },
@@ -35,10 +35,10 @@
       "choices": [
         "Three days",
         "Forty days",
-        "Seven days and seven nights",
-        "One night"
+        "One night",
+        "Seven days and seven nights"
       ],
-      "answer": 2,
+      "answer": 3,
       "explanation": "seven days and seven nights",
       "ref": "Job 2:13"
     }

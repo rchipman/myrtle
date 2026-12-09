@@ -14,8 +14,8 @@
     {
       "id": "q2",
       "prompt": "What does the father ask his son to give him?",
-      "choices": ["His heart", "His money", "His sword", "His land"],
-      "answer": 0,
+      "choices": ["His sword", "His money", "His heart", "His land"],
+      "answer": 2,
       "explanation": "My son, give me your heart",
       "ref": "Prov 23:26"
     },
@@ -23,12 +23,12 @@
       "id": "q3",
       "prompt": "What does wine do in the end?",
       "choices": [
-        "Bites like a snake",
+        "Sleeps like a child",
         "Sings like a bird",
         "Shines like the sun",
-        "Sleeps like a child"
+        "Bites like a snake"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "In the end it bites like a snake",
       "ref": "Prov 23:32"
     }

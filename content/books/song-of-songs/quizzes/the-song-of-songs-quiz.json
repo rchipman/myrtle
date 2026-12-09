@@ -20,8 +20,8 @@
     {
       "id": "q2",
       "prompt": "In the opening lines, what does the woman say his love is better than?",
-      "choices": ["Gold", "Honey", "Wine", "Silver"],
-      "answer": 2,
+      "choices": ["Wine", "Honey", "Gold", "Silver"],
+      "answer": 0,
       "explanation": "For your love is more delightful than wine.",
       "ref": "Song 1:2",
       "page": 1
@@ -31,11 +31,11 @@
       "prompt": "Who answers the lovers like a chorus?",
       "choices": [
         "The priests",
-        "The daughters of Jerusalem",
         "The prophets",
+        "The daughters of Jerusalem",
         "The elders at the gate"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "O daughters of Jerusalem",
       "ref": "Song 1:5",
       "page": 2
@@ -43,8 +43,8 @@
     {
       "id": "q4",
       "prompt": "Which rabbi called the Song the holy of holies?",
-      "choices": ["Rashi", "Hillel", "Akiva", "Maimonides"],
-      "answer": 2,
+      "choices": ["Rashi", "Hillel", "Maimonides", "Akiva"],
+      "answer": 3,
       "explanation": "This is Solomon’s Song of Songs.",
       "ref": "Song 1:1",
       "page": 4

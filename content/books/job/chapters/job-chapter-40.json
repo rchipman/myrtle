@@ -7,20 +7,20 @@
       "id": "q1",
       "prompt": "Where does Job place his hand?",
       "choices": [
-        "Over his mouth",
-        "On his head",
         "On his heart",
+        "On his head",
+        "Over his mouth",
         "On the ground"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "I place my hand over my mouth",
       "ref": "Job 40:4"
     },
     {
       "id": "q2",
       "prompt": "What does Behemoth feed on?",
-      "choices": ["Fish", "Grass", "Meat", "Honey"],
-      "answer": 1,
+      "choices": ["Fish", "Honey", "Meat", "Grass"],
+      "answer": 3,
       "explanation": "He feeds on grass like an ox.",
       "ref": "Job 40:15"
     },

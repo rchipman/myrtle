@@ -6,8 +6,8 @@
     {
       "id": "q1",
       "prompt": "Where does he ask his bride to come from?",
-      "choices": ["Egypt", "Lebanon", "Babylon", "Sheba"],
-      "answer": 1,
+      "choices": ["Lebanon", "Egypt", "Babylon", "Sheba"],
+      "answer": 0,
       "explanation": "Come with me from Lebanon, my bride",
       "ref": "Song 4:8",
       "page": 1
@@ -17,11 +17,11 @@
       "prompt": "What does he call her in 4:12?",
       "choices": [
         "A tower of ivory",
-        "A garden locked up",
         "A lily among thorns",
+        "A garden locked up",
         "A dove in the rock"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "you are a garden locked up",
       "ref": "Song 4:12",
       "page": 2
@@ -31,11 +31,11 @@
       "prompt": "Which winds does she call to blow on her garden?",
       "choices": [
         "The east and west winds",
-        "The north and south winds",
+        "The sea breeze",
         "The desert wind",
-        "The sea breeze"
+        "The north and south winds"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "Awake, O north wind, and come, O south wind.",
       "ref": "Song 4:16",
       "page": 3
@@ -44,12 +44,12 @@
       "id": "q4",
       "prompt": "What does he say in 5:1?",
       "choices": [
-        "I have come to my garden",
         "I have sold my garden",
+        "I have come to my garden",
         "I have left my garden",
         "I have planted my garden"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "I have come to my garden, my sister, my bride",
       "ref": "Song 5:1",
       "page": 3

@@ -7,12 +7,12 @@
       "id": "q1",
       "prompt": "Finish the line: “I belong to my beloved, and…”",
       "choices": [
-        "…his desire is for me",
-        "…he is my king",
         "…he is far away",
+        "…he is my king",
+        "…his desire is for me",
         "…my brothers agree"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "I belong to my beloved, and his desire is for me.",
       "ref": "Song 7:10"
     },
@@ -21,11 +21,11 @@
       "prompt": "Where does she invite him to go?",
       "choices": [
         "To the city",
-        "To the countryside",
+        "To the sea",
         "To the temple",
-        "To the sea"
+        "To the countryside"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "let us go to the countryside",
       "ref": "Song 7:11"
     },

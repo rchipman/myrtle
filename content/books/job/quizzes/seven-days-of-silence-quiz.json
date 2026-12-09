@@ -21,12 +21,12 @@
       "id": "q2",
       "prompt": "How long did they sit with Job in silence?",
       "choices": [
-        "One night",
-        "Three days",
         "Seven days and seven nights",
+        "Three days",
+        "One night",
         "Forty days"
       ],
-      "answer": 2,
+      "answer": 0,
       "explanation": "they sat on the ground with him for seven days and seven nights",
       "ref": "Job 2:13",
       "page": 2
@@ -36,11 +36,11 @@
       "prompt": "Why did no one speak?",
       "choices": [
         "They were angry",
-        "They saw how intense his suffering was",
         "They were afraid of Satan",
+        "They saw how intense his suffering was",
         "They had nothing to eat"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "because they saw how intense his suffering was",
       "ref": "Job 2:13",
       "page": 2

@@ -22,11 +22,11 @@
       "prompt": "Nineveh's merchants are more than what?",
       "choices": [
         "The sand of the sea",
-        "The stars of the sky",
         "The leaves of the forest",
+        "The stars of the sky",
         "The fish of the river"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "You have multiplied your merchants more than the stars of the sky",
       "ref": "Nah 3:16",
       "page": 1
@@ -34,8 +34,8 @@
     {
       "id": "q3",
       "prompt": "What are the king of Assyria's shepherds doing?",
-      "choices": ["Fighting", "Fleeing", "Slumbering", "Feasting"],
-      "answer": 2,
+      "choices": ["Fighting", "Fleeing", "Feasting", "Slumbering"],
+      "answer": 3,
       "explanation": "O king of Assyria, your shepherds slumber",
       "ref": "Nah 3:18",
       "page": 2

@@ -19,16 +19,16 @@
     {
       "id": "q2",
       "prompt": "What are the spears made of?",
-      "choices": ["Cedar", "Oak", "Cypress", "Bronze"],
-      "answer": 2,
+      "choices": ["Cypress", "Oak", "Cedar", "Bronze"],
+      "answer": 0,
       "explanation": "the spears of cypress have been brandished",
       "ref": "Nah 2:3"
     },
     {
       "id": "q3",
       "prompt": "How do the maidservants moan?",
-      "choices": ["Like doves", "Like lions", "Like the wind", "Like owls"],
-      "answer": 0,
+      "choices": ["Like the wind", "Like lions", "Like doves", "Like owls"],
+      "answer": 2,
       "explanation": "her maidservants moan like doves",
       "ref": "Nah 2:7"
     }

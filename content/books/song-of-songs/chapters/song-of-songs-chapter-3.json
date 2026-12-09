@@ -8,19 +8,19 @@
       "prompt": "Whom did she meet on their rounds of the city?",
       "choices": [
         "The priests",
-        "The watchmen",
         "The merchants",
+        "The watchmen",
         "The shepherds"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "I encountered the watchmen on their rounds of the city",
       "ref": "Song 3:3"
     },
     {
       "id": "q2",
       "prompt": "Whose carriage is it that comes up from the wilderness?",
-      "choices": ["Pharaoh’s", "Solomon’s", "David’s", "The queen’s"],
-      "answer": 1,
+      "choices": ["Pharaoh’s", "The queen’s", "David’s", "Solomon’s"],
+      "answer": 3,
       "explanation": "Behold, it is Solomon’s carriage",
       "ref": "Song 3:7"
     },

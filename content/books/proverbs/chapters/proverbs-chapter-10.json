@@ -6,8 +6,8 @@
     {
       "id": "q1",
       "prompt": "What does a wise son bring to his father?",
-      "choices": ["Joy", "Money", "Shame", "Grief"],
-      "answer": 0,
+      "choices": ["Grief", "Money", "Shame", "Joy"],
+      "answer": 3,
       "explanation": "A wise son brings joy to his father",
       "ref": "Prov 10:1"
     },
@@ -15,12 +15,12 @@
       "id": "q2",
       "prompt": "What does love cover?",
       "choices": [
-        "All transgressions",
         "The whole city",
+        "All transgressions",
         "Every table",
         "All the fields"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "love covers all transgressions",
       "ref": "Prov 10:12"
     },

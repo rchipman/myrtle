@@ -6,8 +6,8 @@
     {
       "id": "q1",
       "prompt": "Whose heart is like a waterway in the LORD’s hand?",
-      "choices": ["The king’s", "The slacker’s", "The fool’s", "The priest’s"],
-      "answer": 0,
+      "choices": ["The priest’s", "The slacker’s", "The fool’s", "The king’s"],
+      "answer": 3,
       "explanation": "The king’s heart is a waterway in the hand of the LORD",
       "ref": "Prov 21:1"
     },
@@ -15,12 +15,12 @@
       "id": "q2",
       "prompt": "What is more desirable to the LORD than sacrifice?",
       "choices": [
-        "Righteousness and justice",
         "Gold and silver",
+        "Righteousness and justice",
         "Wine and oil",
         "Songs and dances"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "To do righteousness and justice",
       "ref": "Prov 21:3"
     },

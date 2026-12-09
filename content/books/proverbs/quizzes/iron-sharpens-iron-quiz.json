@@ -6,8 +6,8 @@
     {
       "id": "q1",
       "prompt": "What sharpens iron?",
-      "choices": ["Stone", "Iron", "Fire", "Water"],
-      "answer": 1,
+      "choices": ["Iron", "Stone", "Fire", "Water"],
+      "answer": 0,
       "explanation": "As iron sharpens iron",
       "ref": "Prov 27:17",
       "page": 1
@@ -15,8 +15,8 @@
     {
       "id": "q2",
       "prompt": "What are the wounds of a friend?",
-      "choices": ["Deadly", "Faithful", "Shameful", "Hidden"],
-      "answer": 1,
+      "choices": ["Deadly", "Shameful", "Faithful", "Hidden"],
+      "answer": 2,
       "explanation": "The wounds of a friend are faithful",
       "ref": "Prov 27:6",
       "page": 1
@@ -25,12 +25,12 @@
       "id": "q3",
       "prompt": "When does a friend love?",
       "choices": [
-        "At all times",
+        "Only when paid",
         "Only in good times",
         "Only at feasts",
-        "Only when paid"
+        "At all times"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "A friend loves at all times",
       "ref": "Prov 17:17",
       "page": 2

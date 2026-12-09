@@ -8,27 +8,27 @@
       "prompt": "What does Zophar say God asks of Job?",
       "choices": [
         "More than he deserves",
-        "Less than his sin deserves",
         "Exactly what is fair",
+        "Less than his sin deserves",
         "Nothing at all"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "God exacts from you less than your iniquity deserves",
       "ref": "Job 11:6"
     },
     {
       "id": "q2",
       "prompt": "Zophar says the deep things of God are deeper than what?",
-      "choices": ["The sea", "Sheol", "A well", "The Jordan"],
-      "answer": 1,
+      "choices": ["The sea", "The Jordan", "A well", "Sheol"],
+      "answer": 3,
       "explanation": "They are deeper than Sheol",
       "ref": "Job 11:8"
     },
     {
       "id": "q3",
       "prompt": "If Job turns, what will his life be brighter than?",
-      "choices": ["Noonday", "A lamp", "Gold", "The stars"],
-      "answer": 0,
+      "choices": ["A lamp", "Noonday", "Gold", "The stars"],
+      "answer": 1,
       "explanation": "Your life will be brighter than noonday",
       "ref": "Job 11:17"
     }

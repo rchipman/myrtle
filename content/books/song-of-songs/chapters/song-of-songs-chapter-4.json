@@ -19,8 +19,8 @@
     {
       "id": "q2",
       "prompt": "Where does he ask her to come with him from?",
-      "choices": ["Egypt", "Lebanon", "Edom", "Gilead"],
-      "answer": 1,
+      "choices": ["Egypt", "Edom", "Lebanon", "Gilead"],
+      "answer": 2,
       "explanation": "Come with me from Lebanon, my bride",
       "ref": "Song 4:8"
     },
@@ -28,12 +28,12 @@
       "id": "q3",
       "prompt": "Which winds does she ask to breathe on her garden?",
       "choices": [
-        "North and south",
+        "The four winds",
         "East and west",
         "Only the east",
-        "The four winds"
+        "North and south"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "Awake, O north wind, and come, O south wind.",
       "ref": "Song 4:16"
     }

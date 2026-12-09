@@ -8,19 +8,19 @@
       "prompt": "What does Bildad say happens to the lamp of the wicked?",
       "choices": [
         "It shines brighter",
-        "It is put out",
+        "It is moved",
         "It is stolen",
-        "It is moved"
+        "It is put out"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "the lamp of the wicked is extinguished",
       "ref": "Job 18:5"
     },
     {
       "id": "q2",
       "prompt": "Where is the wicked man marched off to?",
-      "choices": ["The king of terrors", "The city gate", "The sea", "Egypt"],
-      "answer": 0,
+      "choices": ["The city gate", "The king of terrors", "The sea", "Egypt"],
+      "answer": 1,
       "explanation": "is marched off to the king of terrors",
       "ref": "Job 18:14"
     },
@@ -28,12 +28,12 @@
       "id": "q3",
       "prompt": "What happens to the memory of the wicked?",
       "choices": [
-        "It lasts forever",
         "It perishes from the earth",
+        "It lasts forever",
         "It is written down",
         "It becomes a song"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "The memory of him perishes from the earth",
       "ref": "Job 18:17"
     }

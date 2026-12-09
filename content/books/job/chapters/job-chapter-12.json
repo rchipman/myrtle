@@ -16,19 +16,19 @@
       "prompt": "Whom does Job tell his friends to ask?",
       "choices": [
         "The priests",
-        "The animals and the birds",
         "The kings",
+        "The animals and the birds",
         "The elders of Uz"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "But ask the animals, and they will instruct you",
       "ref": "Job 12:7"
     },
     {
       "id": "q3",
       "prompt": "To whom does Job say wisdom and strength belong?",
-      "choices": ["To kings", "To the old", "To God", "To the young"],
-      "answer": 2,
+      "choices": ["To kings", "To the old", "To the young", "To God"],
+      "answer": 3,
       "explanation": "Wisdom and strength belong to God",
       "ref": "Job 12:13"
     }

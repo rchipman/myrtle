@@ -7,12 +7,12 @@
       "id": "q1",
       "prompt": "How does she finish the line “My beloved is mine…”?",
       "choices": [
-        "…and I am his",
         "…and he is my king",
+        "…and I am his",
         "…for a season",
         "…and my brothers’"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "My beloved is mine and I am his",
       "ref": "Song 2:16",
       "page": 1
@@ -20,8 +20,8 @@
     {
       "id": "q2",
       "prompt": "Among what does he pasture his flock?",
-      "choices": ["The thorns", "The lilies", "The rocks", "The cedars"],
-      "answer": 1,
+      "choices": ["The lilies", "The thorns", "The rocks", "The cedars"],
+      "answer": 0,
       "explanation": "he pastures his flock among the lilies",
       "ref": "Song 6:3",
       "page": 1
@@ -40,11 +40,11 @@
       "prompt": "What do the friends call her when they ask her to come back?",
       "choices": [
         "Daughter of Zion",
-        "The Shulammite",
+        "Rose of Sharon",
         "Queen of Sheba",
-        "Rose of Sharon"
+        "The Shulammite"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "Come back, come back, O Shulammite!",
       "ref": "Song 6:13",
       "page": 3

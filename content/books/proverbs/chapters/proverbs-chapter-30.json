@@ -15,20 +15,20 @@
       "id": "q2",
       "prompt": "What two things does Agur ask God for?",
       "choices": [
-        "Keep lies far away and give neither poverty nor riches",
-        "Long life and riches",
         "Wisdom and a crown",
+        "Long life and riches",
+        "Keep lies far away and give neither poverty nor riches",
         "Many sons and much land"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "Give me neither poverty nor riches",
       "ref": "Prov 30:8"
     },
     {
       "id": "q3",
       "prompt": "Which creatures have no king, yet advance in ranks?",
-      "choices": ["The locusts", "The ants", "The lions", "The eagles"],
-      "answer": 0,
+      "choices": ["The eagles", "The ants", "The lions", "The locusts"],
+      "answer": 3,
       "explanation": "the locusts have no king",
       "ref": "Prov 30:27"
     }

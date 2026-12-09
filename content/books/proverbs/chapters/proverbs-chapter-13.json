@@ -7,12 +7,12 @@
       "id": "q1",
       "prompt": "What does hope deferred do?",
       "choices": [
-        "Makes the heart sick",
         "Makes a man rich",
+        "Makes the heart sick",
         "Brings sleep",
         "Builds a house"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "Hope deferred makes the heart sick",
       "ref": "Prov 13:12"
     },
@@ -27,8 +27,8 @@
     {
       "id": "q3",
       "prompt": "What does a good man leave to his children’s children?",
-      "choices": ["An inheritance", "A debt", "A curse", "A war"],
-      "answer": 0,
+      "choices": ["A curse", "A debt", "An inheritance", "A war"],
+      "answer": 2,
       "explanation": "A good man leaves an inheritance to his children’s children",
       "ref": "Prov 13:22"
     }

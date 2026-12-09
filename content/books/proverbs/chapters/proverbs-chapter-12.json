@@ -15,20 +15,20 @@
       "id": "q2",
       "prompt": "What is speaking rashly like?",
       "choices": [
-        "A piercing sword",
-        "A gentle rain",
         "A warm fire",
+        "A gentle rain",
+        "A piercing sword",
         "A deep well"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "Speaking rashly is like a piercing sword",
       "ref": "Prov 12:18"
     },
     {
       "id": "q3",
       "prompt": "What will the hand of the diligent do?",
-      "choices": ["Rule", "Beg", "Sleep", "Steal"],
-      "answer": 0,
+      "choices": ["Steal", "Beg", "Sleep", "Rule"],
+      "answer": 3,
       "explanation": "The hand of the diligent will rule",
       "ref": "Prov 12:24"
     }

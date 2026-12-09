@@ -6,8 +6,8 @@
     {
       "id": "q1",
       "prompt": "From what does Elihu say he was formed?",
-      "choices": ["Dust", "Clay", "Stone", "Water"],
-      "answer": 1,
+      "choices": ["Dust", "Stone", "Clay", "Water"],
+      "answer": 2,
       "explanation": "I was also formed from clay",
       "ref": "Job 33:6"
     },
@@ -16,19 +16,19 @@
       "prompt": "In what ways does Elihu say God speaks?",
       "choices": [
         "Only through prophets",
-        "In dreams and visions in the night",
+        "Never",
         "Only in the temple",
-        "Never"
+        "In dreams and visions in the night"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "In a dream, in a vision in the night",
       "ref": "Job 33:15"
     },
     {
       "id": "q3",
       "prompt": "What does the messenger say he has found?",
-      "choices": ["A ransom", "A lost sheep", "Gold", "A road"],
-      "answer": 0,
+      "choices": ["A lost sheep", "A ransom", "Gold", "A road"],
+      "answer": 1,
       "explanation": "I have found his ransom",
       "ref": "Job 33:24"
     }

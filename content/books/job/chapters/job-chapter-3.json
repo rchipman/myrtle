@@ -16,11 +16,11 @@
       "prompt": "In Job’s picture of death, who finds rest?",
       "choices": [
         "Only kings",
-        "The weary",
+        "No one at all",
         "Only the righteous",
-        "No one at all"
+        "The weary"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "there the weary find rest",
       "ref": "Job 3:17"
     },
@@ -28,12 +28,12 @@
       "id": "q3",
       "prompt": "What does Job say has happened to him?",
       "choices": [
-        "The thing I feared has overtaken me",
         "I have found peace",
+        "The thing I feared has overtaken me",
         "My friends have healed me",
         "I have been richly blessed"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "For the thing I feared has overtaken me",
       "ref": "Job 3:25"
     }

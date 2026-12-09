@@ -6,8 +6,8 @@
     {
       "id": "q1",
       "prompt": "Who is told to observe the ant?",
-      "choices": ["The king", "The slacker", "The farmer", "The priest"],
-      "answer": 1,
+      "choices": ["The slacker", "The king", "The farmer", "The priest"],
+      "answer": 0,
       "explanation": "Walk in the manner of the ant, O slacker",
       "ref": "Prov 6:6",
       "page": 2
@@ -15,8 +15,8 @@
     {
       "id": "q2",
       "prompt": "When does the ant prepare its provisions?",
-      "choices": ["In winter", "In summer", "At night", "On feast days"],
-      "answer": 1,
+      "choices": ["In winter", "At night", "In summer", "On feast days"],
+      "answer": 2,
       "explanation": "it prepares its provisions in summer",
       "ref": "Prov 6:8",
       "page": 2
@@ -26,11 +26,11 @@
       "prompt": "What excuse does the slacker give?",
       "choices": [
         "It is raining",
-        "A lion is in the road",
+        "The gate is shut",
         "He is sick",
-        "The gate is shut"
+        "A lion is in the road"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "A lion is in the road!",
       "ref": "Prov 26:13",
       "page": 1

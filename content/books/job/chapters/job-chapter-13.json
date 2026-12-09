@@ -19,16 +19,16 @@
     {
       "id": "q2",
       "prompt": "Job says that though He slay me, I will what?",
-      "choices": ["Run from Him", "Hope in Him", "Curse Him", "Forget Him"],
-      "answer": 1,
+      "choices": ["Hope in Him", "Run from Him", "Curse Him", "Forget Him"],
+      "answer": 0,
       "explanation": "Though He slay me, I will hope in Him.",
       "ref": "Job 13:15"
     },
     {
       "id": "q3",
       "prompt": "Job says his friends’ sayings are proverbs of what?",
-      "choices": ["Gold", "Ashes", "Honey", "Iron"],
-      "answer": 1,
+      "choices": ["Gold", "Honey", "Ashes", "Iron"],
+      "answer": 2,
       "explanation": "Your maxims are proverbs of ashes",
       "ref": "Job 13:12"
     }

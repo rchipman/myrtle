@@ -7,12 +7,12 @@
       "id": "q1",
       "prompt": "What does Bildad ask about a man?",
       "choices": [
-        "How can a man be just before God?",
+        "When does a man die?",
         "Why is a man poor?",
         "Where is a man from?",
-        "When does a man die?"
+        "How can a man be just before God?"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "How then can a man be just before God?",
       "ref": "Job 25:4"
     },
@@ -32,8 +32,8 @@
     {
       "id": "q3",
       "prompt": "What does Bildad call man?",
-      "choices": ["A king", "A maggot", "A lion", "A tree"],
-      "answer": 1,
+      "choices": ["A maggot", "A king", "A lion", "A tree"],
+      "answer": 0,
       "explanation": "who is but a maggot",
       "ref": "Job 25:6"
     }

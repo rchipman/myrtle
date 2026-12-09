@@ -6,8 +6,8 @@
     {
       "id": "q1",
       "prompt": "By what is a house built?",
-      "choices": ["By wisdom", "By gold", "By kings", "By slaves"],
-      "answer": 0,
+      "choices": ["By gold", "By wisdom", "By kings", "By slaves"],
+      "answer": 1,
       "explanation": "By wisdom a house is built",
       "ref": "Prov 24:3"
     },
@@ -22,8 +22,8 @@
     {
       "id": "q3",
       "prompt": "What had grown up in the slacker’s field?",
-      "choices": ["Thorns", "Flowers", "Wheat", "Trees"],
-      "answer": 0,
+      "choices": ["Wheat", "Flowers", "Thorns", "Trees"],
+      "answer": 2,
       "explanation": "Thorns had grown up everywhere",
       "ref": "Prov 24:31"
     }

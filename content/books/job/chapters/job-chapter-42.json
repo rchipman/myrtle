@@ -7,12 +7,12 @@
       "id": "q1",
       "prompt": "What does Job say his eyes have done now?",
       "choices": [
-        "Have seen God",
         "Have wept",
+        "Have seen God",
         "Have closed",
         "Have grown dim"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "but now my eyes have seen You",
       "ref": "Job 42:5"
     },
@@ -32,8 +32,8 @@
     {
       "id": "q3",
       "prompt": "What did Job name his first daughter?",
-      "choices": ["Keziah", "Jemimah", "Keren-happuch", "Dinah"],
-      "answer": 1,
+      "choices": ["Keziah", "Keren-happuch", "Jemimah", "Dinah"],
+      "answer": 2,
       "explanation": "He named his first daughter Jemimah",
       "ref": "Job 42:14"
     }

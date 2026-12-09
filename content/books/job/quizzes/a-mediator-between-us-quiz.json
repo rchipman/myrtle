@@ -6,8 +6,8 @@
     {
       "id": "q1",
       "prompt": "What did Job wish he had between himself and God?",
-      "choices": ["A wall", "A mediator", "A king", "A priest"],
-      "answer": 1,
+      "choices": ["A mediator", "A wall", "A king", "A priest"],
+      "answer": 0,
       "explanation": "Nor is there a mediator between us, to lay his hand upon us both.",
       "ref": "Job 9:33",
       "page": 1
@@ -15,8 +15,8 @@
     {
       "id": "q2",
       "prompt": "What did Job say he would do, even if God slew him?",
-      "choices": ["Run away", "Hope in Him", "Curse Him", "Stay silent"],
-      "answer": 1,
+      "choices": ["Run away", "Curse Him", "Hope in Him", "Stay silent"],
+      "answer": 2,
       "explanation": "Though He slay me, I will hope in Him.",
       "ref": "Job 13:15",
       "page": 2
@@ -24,8 +24,8 @@
     {
       "id": "q3",
       "prompt": "Where did Job say his witness was?",
-      "choices": ["In Uz", "In the city gate", "In heaven", "In the grave"],
-      "answer": 2,
+      "choices": ["In Uz", "In the city gate", "In the grave", "In heaven"],
+      "answer": 3,
       "explanation": "Even now my witness is in heaven, and my advocate is on high.",
       "ref": "Job 16:19",
       "page": 2

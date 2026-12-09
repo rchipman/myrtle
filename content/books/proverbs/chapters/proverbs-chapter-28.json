@@ -7,12 +7,12 @@
       "id": "q1",
       "prompt": "Who flee when no one pursues?",
       "choices": [
-        "The wicked",
         "The righteous",
+        "The wicked",
         "The soldiers",
         "The children"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "The wicked flee when no one pursues",
       "ref": "Prov 28:1"
     },
@@ -33,12 +33,12 @@
       "id": "q3",
       "prompt": "Who will not be in need?",
       "choices": [
-        "Whoever gives to the poor",
-        "Whoever saves everything",
         "Whoever sleeps late",
+        "Whoever saves everything",
+        "Whoever gives to the poor",
         "Whoever borrows"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "Whoever gives to the poor will not be in need",
       "ref": "Prov 28:27"
     }

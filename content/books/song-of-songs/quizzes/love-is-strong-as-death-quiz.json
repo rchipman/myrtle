@@ -20,8 +20,8 @@
     {
       "id": "q2",
       "prompt": "Love is as strong as what?",
-      "choices": ["A lion", "Death", "The sea", "A mountain"],
-      "answer": 1,
+      "choices": ["Death", "A lion", "The sea", "A mountain"],
+      "answer": 0,
       "explanation": "For love is as strong as death",
       "ref": "Song 8:6",
       "page": 2
@@ -29,8 +29,8 @@
     {
       "id": "q3",
       "prompt": "What cannot quench love?",
-      "choices": ["Mighty waters", "Time", "Gold", "Distance"],
-      "answer": 0,
+      "choices": ["Gold", "Time", "Mighty waters", "Distance"],
+      "answer": 2,
       "explanation": "Mighty waters cannot quench love",
       "ref": "Song 8:7",
       "page": 2
@@ -40,11 +40,11 @@
       "prompt": "What does she say about her own vineyard?",
       "choices": [
         "It was sold",
-        "It is mine to give",
+        "Her brothers own it",
         "It was burned",
-        "Her brothers own it"
+        "It is mine to give"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "But my own vineyard is mine to give",
       "ref": "Song 8:12",
       "page": 3

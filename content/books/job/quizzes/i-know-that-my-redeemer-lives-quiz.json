@@ -8,11 +8,11 @@
       "prompt": "Where did Job wish his words could be carved?",
       "choices": [
         "On a tree",
-        "In stone forever",
         "On the temple",
+        "In stone forever",
         "On a scroll of gold"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "by an iron stylus on lead, or chiseled in stone forever.",
       "ref": "Job 19:24",
       "page": 1
@@ -22,11 +22,11 @@
       "prompt": "What did Job say he knew?",
       "choices": [
         "That his friends were right",
-        "That his Redeemer lives",
+        "That he had sinned",
         "That he would die soon",
-        "That he had sinned"
+        "That his Redeemer lives"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "But I know that my Redeemer lives",
       "ref": "Job 19:25",
       "page": 2
@@ -48,8 +48,8 @@
     {
       "id": "q4",
       "prompt": "What did Job say he would see in his flesh?",
-      "choices": ["His children", "God", "His land", "His friends"],
-      "answer": 1,
+      "choices": ["God", "His children", "His land", "His friends"],
+      "answer": 0,
       "explanation": "yet in my flesh I will see God.",
       "ref": "Job 19:26",
       "page": 3

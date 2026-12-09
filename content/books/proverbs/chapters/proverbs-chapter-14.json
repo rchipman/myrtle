@@ -7,20 +7,20 @@
       "id": "q1",
       "prompt": "What does every wise woman do?",
       "choices": [
-        "Builds her house",
+        "Tears down walls",
         "Leaves her home",
         "Sells her land",
-        "Tears down walls"
+        "Builds her house"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "Every wise woman builds her house",
       "ref": "Prov 14:1"
     },
     {
       "id": "q2",
       "prompt": "Where does a way that seems right to a man end?",
-      "choices": ["In death", "In a palace", "In riches", "In peace"],
-      "answer": 0,
+      "choices": ["In a palace", "In death", "In riches", "In peace"],
+      "answer": 1,
       "explanation": "its end is the way of death",
       "ref": "Prov 14:12"
     },

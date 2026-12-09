@@ -6,8 +6,8 @@
     {
       "id": "q1",
       "prompt": "What does the poem say is smelted from ore?",
-      "choices": ["Copper", "Glass", "Salt", "Clay"],
-      "answer": 0,
+      "choices": ["Glass", "Copper", "Salt", "Clay"],
+      "answer": 1,
       "explanation": "copper is smelted from ore",
       "ref": "Job 28:2"
     },
@@ -23,12 +23,12 @@
       "id": "q3",
       "prompt": "What does God tell man is wisdom?",
       "choices": [
-        "The fear of the Lord",
-        "A long life",
         "Great riches",
+        "A long life",
+        "The fear of the Lord",
         "Many sons"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "the fear of the Lord, that is wisdom",
       "ref": "Job 28:28"
     }

@@ -7,12 +7,12 @@
       "id": "q1",
       "prompt": "What happens where there is no vision?",
       "choices": [
-        "The people cast off restraint",
+        "The city grows",
         "The king grows rich",
         "The rain stops",
-        "The city grows"
+        "The people cast off restraint"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "Where there is no vision, the people cast off restraint",
       "ref": "Prov 29:18"
     },
@@ -20,12 +20,12 @@
       "id": "q2",
       "prompt": "What will a man’s pride do?",
       "choices": [
-        "Bring him low",
         "Lift him up",
+        "Bring him low",
         "Make him rich",
         "Keep him safe"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "A man’s pride will bring him low",
       "ref": "Prov 29:23"
     },

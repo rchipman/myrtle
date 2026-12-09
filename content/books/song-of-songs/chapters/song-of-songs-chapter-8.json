@@ -6,8 +6,8 @@
     {
       "id": "q1",
       "prompt": "Love is as strong as what?",
-      "choices": ["Iron", "Death", "A river", "A king"],
-      "answer": 1,
+      "choices": ["Death", "Iron", "A river", "A king"],
+      "answer": 0,
       "explanation": "For love is as strong as death",
       "ref": "Song 8:6"
     },
@@ -15,20 +15,20 @@
       "id": "q2",
       "prompt": "What can mighty waters not do?",
       "choices": [
-        "Quench love",
-        "Wash the city",
         "Fill the sea",
+        "Wash the city",
+        "Quench love",
         "Reach the hills"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "Mighty waters cannot quench love",
       "ref": "Song 8:7"
     },
     {
       "id": "q3",
       "prompt": "Where did Solomon have a vineyard?",
-      "choices": ["En-gedi", "Baal-hamon", "Lebanon", "Bethlehem"],
-      "answer": 1,
+      "choices": ["En-gedi", "Bethlehem", "Lebanon", "Baal-hamon"],
+      "answer": 3,
       "explanation": "Solomon had a vineyard in Baal-hamon.",
       "ref": "Song 8:11"
     }

@@ -6,8 +6,8 @@
     {
       "id": "q1",
       "prompt": "Who taught King Lemuel?",
-      "choices": ["His mother", "His father", "A prophet", "A scribe"],
-      "answer": 0,
+      "choices": ["His father", "His mother", "A prophet", "A scribe"],
+      "answer": 1,
       "explanation": "his mother taught him",
       "ref": "Prov 31:1"
     },
@@ -23,12 +23,12 @@
       "id": "q3",
       "prompt": "What is a woman who fears the LORD?",
       "choices": [
-        "To be praised",
-        "To be pitied",
         "To be hidden",
+        "To be pitied",
+        "To be praised",
         "To be feared"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "a woman who fears the LORD is to be praised",
       "ref": "Prov 31:30"
     }

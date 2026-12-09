@@ -7,12 +7,12 @@
       "id": "q1",
       "prompt": "From where did the LORD answer Job?",
       "choices": [
-        "A burning bush",
         "The whirlwind",
+        "A burning bush",
         "A cloud on a mountain",
         "The temple"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "the LORD answered Job out of the whirlwind",
       "ref": "Job 38:1"
     },
@@ -21,11 +21,11 @@
       "prompt": "What does God ask Job about the earth?",
       "choices": [
         "Why did you curse your birthday?",
-        "Where were you when I laid its foundations?",
         "Who are your friends?",
+        "Where were you when I laid its foundations?",
         "What have you done wrong?"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "Where were you when I laid the foundations of the earth?",
       "ref": "Job 38:4"
     },
@@ -33,12 +33,12 @@
       "id": "q3",
       "prompt": "What did the morning stars do at creation?",
       "choices": [
-        "Sang together",
+        "Fought each other",
         "Fell from the sky",
         "Hid their light",
-        "Fought each other"
+        "Sang together"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "while the morning stars sang together",
       "ref": "Job 38:7"
     }

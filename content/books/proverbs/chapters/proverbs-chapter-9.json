@@ -6,8 +6,8 @@
     {
       "id": "q1",
       "prompt": "How many pillars does Wisdom’s house have?",
-      "choices": ["Seven", "Three", "Ten", "Twelve"],
-      "answer": 0,
+      "choices": ["Ten", "Three", "Seven", "Twelve"],
+      "answer": 2,
       "explanation": "she has carved out her seven pillars",
       "ref": "Prov 9:1"
     },
@@ -15,20 +15,20 @@
       "id": "q2",
       "prompt": "What happens if you rebuke a wise man?",
       "choices": [
-        "He will love you",
+        "He will laugh",
         "He will hate you",
         "He will leave",
-        "He will laugh"
+        "He will love you"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "rebuke a wise man, and he will love you",
       "ref": "Prov 9:8"
     },
     {
       "id": "q3",
       "prompt": "What does Folly say about stolen water?",
-      "choices": ["It is sweet", "It is bitter", "It is cold", "It is dirty"],
-      "answer": 0,
+      "choices": ["It is bitter", "It is sweet", "It is cold", "It is dirty"],
+      "answer": 1,
       "explanation": "Stolen water is sweet",
       "ref": "Prov 9:17"
     }

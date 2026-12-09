@@ -19,8 +19,8 @@
     {
       "id": "q2",
       "prompt": "Job says that when God has tested him, he will come forth as what?",
-      "choices": ["Silver", "Gold", "Bronze", "Iron"],
-      "answer": 1,
+      "choices": ["Silver", "Bronze", "Gold", "Iron"],
+      "answer": 2,
       "explanation": "I will come forth as gold",
       "ref": "Job 23:10"
     },
@@ -28,12 +28,12 @@
       "id": "q3",
       "prompt": "What did Job treasure more than his daily bread?",
       "choices": [
-        "The words of God’s mouth",
+        "His land",
         "His flocks",
         "His children",
-        "His land"
+        "The words of God’s mouth"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "the words of His mouth more than my daily bread",
       "ref": "Job 23:12"
     }

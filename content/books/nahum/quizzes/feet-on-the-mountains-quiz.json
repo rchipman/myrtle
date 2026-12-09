@@ -6,8 +6,8 @@
     {
       "id": "q1",
       "prompt": "Where does a plotter of evil come from?",
-      "choices": ["Egypt", "Nineveh", "Edom", "Samaria"],
-      "answer": 1,
+      "choices": ["Nineveh", "Egypt", "Edom", "Samaria"],
+      "answer": 0,
       "explanation": "From you, O Nineveh, comes forth a plotter of evil against the LORD",
       "ref": "Nah 1:11",
       "page": 1
@@ -15,8 +15,8 @@
     {
       "id": "q2",
       "prompt": "What will God break from Judah's neck?",
-      "choices": ["A chain of gold", "Their yoke", "A heavy stone", "A rope"],
-      "answer": 1,
+      "choices": ["A chain of gold", "A heavy stone", "Their yoke", "A rope"],
+      "answer": 2,
       "explanation": "For I will now break their yoke from your neck",
       "ref": "Nah 1:13",
       "page": 2
@@ -24,8 +24,8 @@
     {
       "id": "q3",
       "prompt": "What does the one on the mountains bring?",
-      "choices": ["Good news", "A warning", "An army", "Rain"],
-      "answer": 0,
+      "choices": ["Rain", "A warning", "An army", "Good news"],
+      "answer": 3,
       "explanation": "the feet of one who brings good news, who proclaims peace",
       "ref": "Nah 1:15",
       "page": 3

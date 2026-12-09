@@ -6,8 +6,8 @@
     {
       "id": "q1",
       "prompt": "Which city is Nahum's burden against?",
-      "choices": ["Babylon", "Damascus", "Nineveh", "Tyre"],
-      "answer": 2,
+      "choices": ["Nineveh", "Damascus", "Babylon", "Tyre"],
+      "answer": 0,
       "explanation": "This is the burden against Nineveh",
       "ref": "Nah 1:1",
       "page": 1
@@ -15,8 +15,8 @@
     {
       "id": "q2",
       "prompt": "The LORD is slow to anger and great in what?",
-      "choices": ["Mercy", "Power", "Wisdom", "Glory"],
-      "answer": 1,
+      "choices": ["Mercy", "Wisdom", "Power", "Glory"],
+      "answer": 2,
       "explanation": "The LORD is slow to anger and great in power",
       "ref": "Nah 1:3",
       "page": 2
@@ -24,8 +24,8 @@
     {
       "id": "q3",
       "prompt": "What are the dust beneath God's feet?",
-      "choices": ["The stars", "The clouds", "The mountains", "The nations"],
-      "answer": 1,
+      "choices": ["The stars", "The nations", "The mountains", "The clouds"],
+      "answer": 3,
       "explanation": "clouds are the dust beneath His feet",
       "ref": "Nah 1:3",
       "page": 3
@@ -33,8 +33,8 @@
     {
       "id": "q4",
       "prompt": "What is the LORD in the day of distress?",
-      "choices": ["A stronghold", "A judge", "A shepherd", "A storm"],
-      "answer": 0,
+      "choices": ["A judge", "A stronghold", "A shepherd", "A storm"],
+      "answer": 1,
       "explanation": "The LORD is good, a stronghold in the day of distress",
       "ref": "Nah 1:7",
       "page": 3

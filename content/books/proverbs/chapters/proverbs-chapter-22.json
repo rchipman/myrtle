@@ -7,20 +7,20 @@
       "id": "q1",
       "prompt": "What is more desirable than great riches?",
       "choices": [
-        "A good name",
-        "A big house",
         "A strong horse",
+        "A big house",
+        "A good name",
         "A royal seal"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "A good name is more desirable than great riches",
       "ref": "Prov 22:1"
     },
     {
       "id": "q2",
       "prompt": "Who is slave to the lender?",
-      "choices": ["The borrower", "The king", "The priest", "The farmer"],
-      "answer": 0,
+      "choices": ["The farmer", "The king", "The priest", "The borrower"],
+      "answer": 3,
       "explanation": "the borrower is slave to the lender",
       "ref": "Prov 22:7"
     },
@@ -28,12 +28,12 @@
       "id": "q3",
       "prompt": "What should you not move?",
       "choices": [
-        "An ancient boundary stone",
         "Your father’s tent",
+        "An ancient boundary stone",
         "A well",
         "The city gate"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "Do not move an ancient boundary stone",
       "ref": "Prov 22:28"
     }

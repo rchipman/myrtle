@@ -7,12 +7,12 @@
       "id": "q1",
       "prompt": "How does her beloved come to her?",
       "choices": [
-        "Riding a horse",
         "Leaping across the mountains",
+        "Riding a horse",
         "Sailing across the sea",
         "Walking slowly by the river"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "leaping across the mountains",
       "ref": "Song 2:8",
       "page": 1
@@ -29,8 +29,8 @@
     {
       "id": "q3",
       "prompt": "Which birds are heard cooing in the land?",
-      "choices": ["Ravens", "Turtledoves", "Eagles", "Sparrows"],
-      "answer": 1,
+      "choices": ["Ravens", "Sparrows", "Eagles", "Turtledoves"],
+      "answer": 3,
       "explanation": "the cooing of turtledoves is heard in our land",
       "ref": "Song 2:12",
       "page": 2
@@ -38,8 +38,8 @@
     {
       "id": "q4",
       "prompt": "What ruins the vineyards?",
-      "choices": ["Locusts", "Hail", "The little foxes", "Thieves"],
-      "answer": 2,
+      "choices": ["Locusts", "The little foxes", "Hail", "Thieves"],
+      "answer": 1,
       "explanation": "the little foxes that ruin the vineyards",
       "ref": "Song 2:15",
       "page": 3

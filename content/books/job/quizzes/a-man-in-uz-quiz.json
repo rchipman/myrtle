@@ -6,8 +6,8 @@
     {
       "id": "q1",
       "prompt": "Where did Job live?",
-      "choices": ["Egypt", "The land of Uz", "Jerusalem", "Babylon"],
-      "answer": 1,
+      "choices": ["The land of Uz", "Egypt", "Jerusalem", "Babylon"],
+      "answer": 0,
       "explanation": "There was a man in the land of Uz whose name was Job.",
       "ref": "Job 1:1",
       "page": 1
@@ -43,8 +43,8 @@
     {
       "id": "q4",
       "prompt": "Which prophet names Job with Noah and Daniel?",
-      "choices": ["Ezekiel", "Isaiah", "Jonah", "Amos"],
-      "answer": 0,
+      "choices": ["Isaiah", "Ezekiel", "Jonah", "Amos"],
+      "answer": 1,
       "explanation": "even if these three men—Noah, Daniel, and Job—were in it",
       "ref": "Ezek 14:14",
       "page": 3

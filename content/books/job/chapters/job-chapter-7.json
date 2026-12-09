@@ -6,8 +6,8 @@
     {
       "id": "q1",
       "prompt": "Job says his days are swifter than what?",
-      "choices": ["An eagle", "A weaver’s shuttle", "A runner", "The wind"],
-      "answer": 1,
+      "choices": ["A weaver’s shuttle", "An eagle", "A runner", "The wind"],
+      "answer": 0,
       "explanation": "My days are swifter than a weaver’s shuttle",
       "ref": "Job 7:6"
     },
@@ -16,11 +16,11 @@
       "prompt": "What does Job say about the one who goes down to Sheol?",
       "choices": [
         "He rises in the morning",
-        "He does not come back up",
         "He becomes a king",
+        "He does not come back up",
         "He forgets his name"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "so he who goes down to Sheol does not come back up",
       "ref": "Job 7:9"
     },
@@ -28,12 +28,12 @@
       "id": "q3",
       "prompt": "What does Job call God in verse 20?",
       "choices": [
-        "Watcher of mankind",
+        "Shepherd of Israel",
         "Friend of the poor",
         "King of the earth",
-        "Shepherd of Israel"
+        "Watcher of mankind"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "O watcher of mankind",
       "ref": "Job 7:20"
     }

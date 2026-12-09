@@ -20,20 +20,20 @@
       "id": "q2",
       "prompt": "What does Job say happens when he cries out to God?",
       "choices": [
-        "You do not answer",
-        "You send rain",
         "You heal me",
+        "You send rain",
+        "You do not answer",
         "You send an angel"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "I cry out to You for help, but You do not answer",
       "ref": "Job 30:20"
     },
     {
       "id": "q3",
       "prompt": "To what is Job’s harp tuned?",
-      "choices": ["Joy", "Mourning", "War", "Dancing"],
-      "answer": 1,
+      "choices": ["Joy", "Dancing", "War", "Mourning"],
+      "answer": 3,
       "explanation": "My harp is tuned to mourning",
       "ref": "Job 30:31"
     }

@@ -7,12 +7,12 @@
       "id": "q1",
       "prompt": "What did the LORD say about Job's three friends?",
       "choices": [
-        "They spoke well",
         "They did not speak accurately about Him",
+        "They spoke well",
         "They must leave Uz",
         "They were wise"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "you have not spoken about Me accurately, as My servant Job has",
       "ref": "Job 42:7",
       "page": 1
@@ -21,12 +21,12 @@
       "id": "q2",
       "prompt": "When did the LORD restore Job's prosperity?",
       "choices": [
-        "After Job prayed for his friends",
-        "After Job built an altar",
         "After Elihu spoke",
+        "After Job built an altar",
+        "After Job prayed for his friends",
         "After a year"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "After Job had prayed for his friends, the LORD restored his prosperity",
       "ref": "Job 42:10",
       "page": 2
@@ -36,11 +36,11 @@
       "prompt": "What did Job give his daughters?",
       "choices": [
         "Nothing",
-        "An inheritance among their brothers",
+        "A flock of sheep each",
         "A house in Edom",
-        "A flock of sheep each"
+        "An inheritance among their brothers"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "their father granted them an inheritance among their brothers.",
       "ref": "Job 42:15",
       "page": 2

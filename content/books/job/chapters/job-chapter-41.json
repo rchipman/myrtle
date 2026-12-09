@@ -14,16 +14,16 @@
     {
       "id": "q2",
       "prompt": "What streams from Leviathan’s mouth?",
-      "choices": ["Water", "Firebrands", "Honey", "Songs"],
-      "answer": 1,
+      "choices": ["Water", "Honey", "Firebrands", "Songs"],
+      "answer": 2,
       "explanation": "Firebrands stream from his mouth",
       "ref": "Job 41:19"
     },
     {
       "id": "q3",
       "prompt": "What is Leviathan king over?",
-      "choices": ["All the proud", "The fish", "The birds", "The rivers"],
-      "answer": 0,
+      "choices": ["The rivers", "The fish", "The birds", "All the proud"],
+      "answer": 3,
       "explanation": "he is king over all the proud",
       "ref": "Job 41:34"
     }

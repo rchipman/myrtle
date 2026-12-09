@@ -8,11 +8,11 @@
       "prompt": "What did Job say his grief would outweigh?",
       "choices": [
         "The mountains",
-        "The sand of the seas",
         "The gold of Ophir",
+        "The sand of the seas",
         "All the stars"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "it would outweigh the sand of the seas",
       "ref": "Job 6:3"
     },
@@ -20,12 +20,12 @@
       "id": "q2",
       "prompt": "Job compares his friends to what?",
       "choices": [
-        "Streams that dry up",
+        "Lions",
         "Strong towers",
         "Good shepherds",
-        "Lions"
+        "Streams that dry up"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "my brothers are as faithless as wadis",
       "ref": "Job 6:15"
     },
@@ -34,11 +34,11 @@
       "prompt": "What does Job ask his friends to help him understand?",
       "choices": [
         "How to pray",
-        "How to get rich again",
         "How I have erred",
+        "How to get rich again",
         "How to build a house"
       ],
-      "answer": 2,
+      "answer": 1,
       "explanation": "Help me understand how I have erred.",
       "ref": "Job 6:24"
     }

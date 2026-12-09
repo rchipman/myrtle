@@ -6,16 +6,16 @@
     {
       "id": "q1",
       "prompt": "What do the lips of the forbidden woman drip?",
-      "choices": ["Honey", "Oil", "Wine", "Water"],
-      "answer": 0,
+      "choices": ["Wine", "Oil", "Honey", "Water"],
+      "answer": 2,
       "explanation": "drip honey",
       "ref": "Prov 5:3"
     },
     {
       "id": "q2",
       "prompt": "What is she bitter as in the end?",
-      "choices": ["Wormwood", "Salt", "Vinegar", "Ashes"],
-      "answer": 0,
+      "choices": ["Ashes", "Salt", "Vinegar", "Wormwood"],
+      "answer": 3,
       "explanation": "bitter as wormwood",
       "ref": "Prov 5:4"
     },
@@ -23,12 +23,12 @@
       "id": "q3",
       "prompt": "Whom should a man rejoice in?",
       "choices": [
-        "The wife of his youth",
         "His neighbor’s wife",
+        "The wife of his youth",
         "A stranger",
         "The king’s daughter"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "rejoice in the wife of your youth",
       "ref": "Prov 5:18"
     }

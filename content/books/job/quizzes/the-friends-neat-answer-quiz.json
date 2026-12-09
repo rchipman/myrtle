@@ -8,11 +8,11 @@
       "prompt": "What did Eliphaz ask Job?",
       "choices": [
         "Where are your children?",
-        "Who, being innocent, has ever perished?",
+        "Will you curse God?",
         "Why are you here?",
-        "Will you curse God?"
+        "Who, being innocent, has ever perished?"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "Who, being innocent, has ever perished?",
       "ref": "Job 4:7",
       "page": 1
@@ -35,12 +35,12 @@
       "id": "q3",
       "prompt": "What did Job call his friends?",
       "choices": [
-        "Wise teachers",
-        "Brave men",
         "Miserable comforters",
+        "Brave men",
+        "Wise teachers",
         "Good doctors"
       ],
-      "answer": 2,
+      "answer": 0,
       "explanation": "miserable comforters are you all.",
       "ref": "Job 16:2",
       "page": 3

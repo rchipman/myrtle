@@ -6,8 +6,8 @@
     {
       "id": "q1",
       "prompt": "What is wine?",
-      "choices": ["A mocker", "A friend", "A medicine", "A treasure"],
-      "answer": 0,
+      "choices": ["A friend", "A mocker", "A medicine", "A treasure"],
+      "answer": 1,
       "explanation": "Wine is a mocker",
       "ref": "Prov 20:1"
     },
@@ -23,12 +23,12 @@
       "id": "q3",
       "prompt": "What is the glory of young men?",
       "choices": [
-        "Their strength",
-        "Their gray hair",
         "Their money",
+        "Their gray hair",
+        "Their strength",
         "Their houses"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "The glory of young men is their strength",
       "ref": "Prov 20:29"
     }

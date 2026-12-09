@@ -6,8 +6,8 @@
     {
       "id": "q1",
       "prompt": "How many times does the woman give the charge not to stir up love?",
-      "choices": ["Once", "Twice", "Three times", "Seven times"],
-      "answer": 2,
+      "choices": ["Three times", "Twice", "Once", "Seven times"],
+      "answer": 0,
       "explanation": "Do not arouse or awaken love until the time is right.",
       "ref": "Song 8:4",
       "page": 1
@@ -17,11 +17,11 @@
       "prompt": "By what animals does she make her friends promise?",
       "choices": [
         "Lions and leopards",
-        "Gazelles and does of the field",
         "Doves and sparrows",
+        "Gazelles and does of the field",
         "Sheep and goats"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "I adjure you by the gazelles and does of the field",
       "ref": "Song 2:7",
       "page": 2
@@ -32,10 +32,10 @@
       "choices": [
         "At sunrise",
         "At the harvest",
-        "Until the time is right",
-        "Never"
+        "Never",
+        "Until the time is right"
       ],
-      "answer": 2,
+      "answer": 3,
       "explanation": "Do not arouse or awaken love until the time is right.",
       "ref": "Song 2:7",
       "page": 3

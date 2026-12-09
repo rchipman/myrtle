@@ -14,16 +14,16 @@
     {
       "id": "q2",
       "prompt": "Who gives wisdom?",
-      "choices": ["The king", "The LORD", "The elders", "The priests"],
-      "answer": 1,
+      "choices": ["The king", "The elders", "The LORD", "The priests"],
+      "answer": 2,
       "explanation": "For the LORD gives wisdom",
       "ref": "Prov 2:6"
     },
     {
       "id": "q3",
       "prompt": "Who will inhabit the land?",
-      "choices": ["The upright", "The strong", "The rich", "The foreign"],
-      "answer": 0,
+      "choices": ["The foreign", "The strong", "The rich", "The upright"],
+      "answer": 3,
       "explanation": "For the upright will inhabit the land",
       "ref": "Prov 2:21"
     }

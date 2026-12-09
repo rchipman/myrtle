@@ -6,8 +6,8 @@
     {
       "id": "q1",
       "prompt": "How many sayings does the teacher say he has written?",
-      "choices": ["Ten", "Twelve", "Thirty", "Forty"],
-      "answer": 2,
+      "choices": ["Thirty", "Twelve", "Ten", "Forty"],
+      "answer": 0,
       "explanation": "thirty sayings about counsel and knowledge",
       "ref": "Prov 22:20",
       "page": 1
@@ -17,11 +17,11 @@
       "prompt": "What should you not move?",
       "choices": [
         "Your father’s tent",
-        "An ancient boundary stone",
         "The city gate",
+        "An ancient boundary stone",
         "The temple altar"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "Do not move an ancient boundary stone",
       "ref": "Prov 22:28",
       "page": 1
@@ -29,8 +29,8 @@
     {
       "id": "q3",
       "prompt": "What does wealth make for itself?",
-      "choices": ["A house", "Wings", "Friends", "Walls"],
-      "answer": 1,
+      "choices": ["A house", "Walls", "Friends", "Wings"],
+      "answer": 3,
       "explanation": "it makes wings for itself",
       "ref": "Prov 23:5",
       "page": 1
@@ -39,12 +39,12 @@
       "id": "q4",
       "prompt": "Why does the teacher say he instructs the reader?",
       "choices": [
-        "So your trust may be in the LORD",
         "So you may become rich",
+        "So your trust may be in the LORD",
         "So you may rule a city",
         "So you may travel"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "So that your trust may be in the LORD",
       "ref": "Prov 22:19",
       "page": 3

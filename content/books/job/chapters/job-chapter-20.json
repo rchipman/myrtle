@@ -14,16 +14,16 @@
     {
       "id": "q2",
       "prompt": "Zophar says the wicked man will fly away like what?",
-      "choices": ["A bird", "A dream", "An arrow", "Smoke"],
-      "answer": 1,
+      "choices": ["A dream", "A bird", "An arrow", "Smoke"],
+      "answer": 0,
       "explanation": "He will fly away like a dream",
       "ref": "Job 20:8"
     },
     {
       "id": "q3",
       "prompt": "What does the wicked man’s food turn into?",
-      "choices": ["Gold", "The venom of cobras", "Ashes", "Stone"],
-      "answer": 1,
+      "choices": ["Gold", "Ashes", "The venom of cobras", "Stone"],
+      "answer": 2,
       "explanation": "into the venom of cobras within him",
       "ref": "Job 20:14"
     }

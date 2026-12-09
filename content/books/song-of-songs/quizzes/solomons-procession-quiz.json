@@ -20,8 +20,8 @@
     {
       "id": "q2",
       "prompt": "How many mighty men escort Solomon’s carriage?",
-      "choices": ["Twelve", "Forty", "Sixty", "A thousand"],
-      "answer": 2,
+      "choices": ["Sixty", "Forty", "Twelve", "A thousand"],
+      "answer": 0,
       "explanation": "escorted by sixty of the mightiest men of Israel",
       "ref": "Song 3:7",
       "page": 1
@@ -29,8 +29,8 @@
     {
       "id": "q3",
       "prompt": "Where did the timber for the carriage come from?",
-      "choices": ["Egypt", "Lebanon", "Ophir", "Bashan"],
-      "answer": 1,
+      "choices": ["Egypt", "Ophir", "Lebanon", "Bashan"],
+      "answer": 2,
       "explanation": "out of the timber of Lebanon",
       "ref": "Song 3:9",
       "page": 2
@@ -41,10 +41,10 @@
       "choices": [
         "The high priest",
         "The prophet Nathan",
-        "His mother",
-        "The daughters of Zion"
+        "The daughters of Zion",
+        "His mother"
       ],
-      "answer": 2,
+      "answer": 3,
       "explanation": "wearing the crown with which his mother crowned him",
       "ref": "Song 3:11",
       "page": 2

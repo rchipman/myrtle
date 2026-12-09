@@ -8,11 +8,11 @@
       "prompt": "How often does Job say a man could answer God?",
       "choices": [
         "Once in seven times",
-        "Not one time out of a thousand",
+        "Once a year",
         "Every time he asks",
-        "Once a year"
+        "Not one time out of a thousand"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "he could not answer Him one time out of a thousand",
       "ref": "Job 9:3"
     },
@@ -20,20 +20,20 @@
       "id": "q2",
       "prompt": "Which stars does Job say God made?",
       "choices": [
-        "The Bear, Orion and the Pleiades",
         "Only the sun and moon",
+        "The Bear, Orion and the Pleiades",
         "The morning star alone",
         "None of them"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "He is the Maker of the Bear and Orion, of the Pleiades",
       "ref": "Job 9:9"
     },
     {
       "id": "q3",
       "prompt": "What does Job wish there were between him and God?",
-      "choices": ["A wall", "A mediator", "A river", "A temple"],
-      "answer": 1,
+      "choices": ["A mediator", "A wall", "A river", "A temple"],
+      "answer": 0,
       "explanation": "Nor is there a mediator between us, to lay his hand upon us both.",
       "ref": "Job 9:33"
     }

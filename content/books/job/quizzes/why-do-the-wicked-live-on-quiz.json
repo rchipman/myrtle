@@ -7,12 +7,12 @@
       "id": "q1",
       "prompt": "What did Job ask about the wicked?",
       "choices": [
-        "Why they are poor",
         "Why they live on and grow in power",
+        "Why they are poor",
         "Why they pray",
         "Why they have no children"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "Why do the wicked live on, growing old and increasing in power?",
       "ref": "Job 21:7",
       "page": 1
@@ -22,11 +22,11 @@
       "prompt": "What did Job say about the groans of the wounded?",
       "choices": [
         "God always answers at once",
-        "God charges no one with wrongdoing",
         "They are lying",
+        "God charges no one with wrongdoing",
         "They should be quiet"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "yet God charges no one with wrongdoing.",
       "ref": "Job 24:12",
       "page": 2
@@ -35,12 +35,12 @@
       "id": "q3",
       "prompt": "How long is Bildad's third speech?",
       "choices": [
-        "Six verses",
+        "He does not speak",
         "Two chapters",
         "One chapter of 30 verses",
-        "He does not speak"
+        "Six verses"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "Bildad's last speech runs from Job 25:1 to 25:6.",
       "ref": "Job 25:1-6",
       "page": 3

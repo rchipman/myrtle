@@ -7,12 +7,12 @@
       "id": "q1",
       "prompt": "What is better than a house full of feasting with strife?",
       "choices": [
-        "A dry morsel in quietness",
         "A cup of wine",
+        "A dry morsel in quietness",
         "A golden crown",
         "A field of grain"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "Better a dry morsel in quietness",
       "ref": "Prov 17:1"
     },
@@ -32,8 +32,8 @@
     {
       "id": "q3",
       "prompt": "What is a joyful heart?",
-      "choices": ["Good medicine", "A heavy load", "A secret", "A trap"],
-      "answer": 0,
+      "choices": ["A secret", "A heavy load", "Good medicine", "A trap"],
+      "answer": 2,
       "explanation": "A joyful heart is good medicine",
       "ref": "Prov 17:22"
     }

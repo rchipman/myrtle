@@ -6,24 +6,24 @@
     {
       "id": "q1",
       "prompt": "What is kindness to the poor?",
-      "choices": ["A loan to the LORD", "A waste", "A tax", "A trap"],
-      "answer": 0,
+      "choices": ["A tax", "A waste", "A loan to the LORD", "A trap"],
+      "answer": 2,
       "explanation": "Kindness to the poor is a loan to the LORD",
       "ref": "Prov 19:17"
     },
     {
       "id": "q2",
       "prompt": "Whose purpose will prevail?",
-      "choices": ["The LORD’s", "The king’s", "The rich man’s", "The army’s"],
-      "answer": 0,
+      "choices": ["The army’s", "The king’s", "The rich man’s", "The LORD’s"],
+      "answer": 3,
       "explanation": "the purpose of the LORD will prevail",
       "ref": "Prov 19:21"
     },
     {
       "id": "q3",
       "prompt": "What does the slacker bury in the dish?",
-      "choices": ["His hand", "His coin", "His face", "His bread"],
-      "answer": 0,
+      "choices": ["His coin", "His hand", "His face", "His bread"],
+      "answer": 1,
       "explanation": "The slacker buries his hand in the dish",
       "ref": "Prov 19:24"
     }

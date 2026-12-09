@@ -7,20 +7,20 @@
       "id": "q1",
       "prompt": "What should you not lean on?",
       "choices": [
-        "Your own understanding",
-        "Your neighbor",
         "Your wealth",
+        "Your neighbor",
+        "Your own understanding",
         "Your sword"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "lean not on your own understanding",
       "ref": "Prov 3:5"
     },
     {
       "id": "q2",
       "prompt": "Whom does the LORD discipline?",
-      "choices": ["Only fools", "The one He loves", "Strangers", "Kings"],
-      "answer": 1,
+      "choices": ["Only fools", "Kings", "Strangers", "The one He loves"],
+      "answer": 3,
       "explanation": "the LORD disciplines the one He loves",
       "ref": "Prov 3:12"
     },
@@ -28,12 +28,12 @@
       "id": "q3",
       "prompt": "What is wisdom to those who embrace her?",
       "choices": [
-        "A tree of life",
         "A heavy load",
+        "A tree of life",
         "A strong tower",
         "A bright lamp"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "She is a tree of life to those who embrace her",
       "ref": "Prov 3:18"
     }

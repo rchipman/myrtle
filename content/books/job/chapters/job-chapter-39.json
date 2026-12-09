@@ -14,16 +14,16 @@
     {
       "id": "q2",
       "prompt": "Where does the ostrich leave her eggs?",
-      "choices": ["In a tree", "On the ground", "In a cave", "On a rock"],
-      "answer": 1,
+      "choices": ["On the ground", "In a tree", "In a cave", "On a rock"],
+      "answer": 0,
       "explanation": "she leaves her eggs on the ground",
       "ref": "Job 39:14"
     },
     {
       "id": "q3",
       "prompt": "Where does the eagle make his nest?",
-      "choices": ["On high", "In the reeds", "On the ground", "By the river"],
-      "answer": 0,
+      "choices": ["On the ground", "In the reeds", "On high", "By the river"],
+      "answer": 2,
       "explanation": "make his nest on high",
       "ref": "Job 39:27"
     }

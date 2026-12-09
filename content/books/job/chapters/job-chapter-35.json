@@ -7,12 +7,12 @@
       "id": "q1",
       "prompt": "Where does Elihu tell Job to look?",
       "choices": [
-        "To the heavens",
         "To the sea",
+        "To the heavens",
         "To his friends",
         "To the ground"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "Look to the heavens and see",
       "ref": "Job 35:5"
     },
@@ -27,8 +27,8 @@
     {
       "id": "q3",
       "prompt": "What does Elihu say Job multiplies?",
-      "choices": ["Words without knowledge", "Sheep", "Prayers", "Friends"],
-      "answer": 0,
+      "choices": ["Prayers", "Sheep", "Words without knowledge", "Friends"],
+      "answer": 2,
       "explanation": "multiplies words without knowledge",
       "ref": "Job 35:16"
     }

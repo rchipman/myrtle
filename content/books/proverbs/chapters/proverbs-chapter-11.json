@@ -6,16 +6,16 @@
     {
       "id": "q1",
       "prompt": "What are dishonest scales to the LORD?",
-      "choices": ["An abomination", "A small thing", "A gift", "A joke"],
-      "answer": 0,
+      "choices": ["A gift", "A small thing", "An abomination", "A joke"],
+      "answer": 2,
       "explanation": "Dishonest scales are an abomination",
       "ref": "Prov 11:1"
     },
     {
       "id": "q2",
       "prompt": "What follows when pride comes?",
-      "choices": ["Disgrace", "Honor", "Riches", "Peace"],
-      "answer": 0,
+      "choices": ["Peace", "Honor", "Riches", "Disgrace"],
+      "answer": 3,
       "explanation": "When pride comes, disgrace follows",
       "ref": "Prov 11:2"
     },
@@ -23,12 +23,12 @@
       "id": "q3",
       "prompt": "What will happen to a generous soul?",
       "choices": [
-        "He will prosper",
         "He will be poor",
+        "He will prosper",
         "He will be forgotten",
         "He will be sad"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "A generous soul will prosper",
       "ref": "Prov 11:25"
     }

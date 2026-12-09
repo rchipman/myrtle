@@ -6,8 +6,8 @@
     {
       "id": "q1",
       "prompt": "What does Eliphaz say condemns Job?",
-      "choices": ["His own mouth", "His wife", "His friends", "His servants"],
-      "answer": 0,
+      "choices": ["His friends", "His wife", "His own mouth", "His servants"],
+      "answer": 2,
       "explanation": "Your own mouth, not mine, condemns you",
       "ref": "Job 15:6"
     },
@@ -16,11 +16,11 @@
       "prompt": "Who does Eliphaz say is on the friends’ side?",
       "choices": [
         "The young",
-        "The gray-haired and the aged",
+        "The angels",
         "The kings",
-        "The angels"
+        "The gray-haired and the aged"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "Both the gray-haired and the aged are on our side",
       "ref": "Job 15:10"
     },

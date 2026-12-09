@@ -8,11 +8,11 @@
       "prompt": "What had Job done for others before his trouble?",
       "choices": [
         "Built them houses",
-        "Strengthened their feeble hands",
+        "Taught them to farm",
         "Lent them money",
-        "Taught them to farm"
+        "Strengthened their feeble hands"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "have strengthened their feeble hands",
       "ref": "Job 4:3"
     },
@@ -33,12 +33,12 @@
       "id": "q3",
       "prompt": "How did a secret word come to Eliphaz?",
       "choices": [
-        "From a prophet",
-        "In a letter",
         "In visions in the night",
+        "In a letter",
+        "From a prophet",
         "From his father"
       ],
-      "answer": 2,
+      "answer": 0,
       "explanation": "In disquieting visions in the night",
       "ref": "Job 4:13"
     }

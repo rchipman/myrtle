@@ -7,12 +7,12 @@
       "id": "q1",
       "prompt": "What does the woman compare herself to?",
       "choices": [
-        "The cedars of Lebanon",
         "The tents of Kedar",
+        "The cedars of Lebanon",
         "The towers of Jerusalem",
         "The stars of heaven"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "like the tents of Kedar, like the curtains of Solomon",
       "ref": "Song 1:5",
       "page": 1
@@ -22,11 +22,11 @@
       "prompt": "Why is her skin dark?",
       "choices": [
         "She was born far away",
-        "The sun has gazed upon her",
         "She was in mourning",
+        "The sun has gazed upon her",
         "She works with dye"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "for the sun has gazed upon me",
       "ref": "Song 1:6",
       "page": 2
@@ -35,12 +35,12 @@
       "id": "q3",
       "prompt": "What job did her brothers give her?",
       "choices": [
-        "Keeper of the vineyards",
+        "Shepherd of camels",
         "Water carrier",
         "Weaver",
-        "Shepherd of camels"
+        "Keeper of the vineyards"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "they made me a keeper of the vineyards",
       "ref": "Song 1:6",
       "page": 2

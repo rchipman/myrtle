@@ -6,8 +6,8 @@
     {
       "id": "q1",
       "prompt": "Where did Job live?",
-      "choices": ["Uz", "Ur", "Ophir", "Goshen"],
-      "answer": 0,
+      "choices": ["Ur", "Uz", "Ophir", "Goshen"],
+      "answer": 1,
       "explanation": "There was a man in the land of Uz whose name was Job.",
       "ref": "Job 1:1"
     },
@@ -15,12 +15,12 @@
       "id": "q2",
       "prompt": "What question did Satan ask the LORD about Job?",
       "choices": [
-        "Is Job truly rich?",
         "Does Job fear God for nothing?",
+        "Is Job truly rich?",
         "Where is Job’s wife?",
         "Who are Job’s friends?"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "Does Job fear God for nothing?",
       "ref": "Job 1:9"
     },

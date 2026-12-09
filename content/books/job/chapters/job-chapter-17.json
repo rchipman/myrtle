@@ -14,8 +14,8 @@
     {
       "id": "q2",
       "prompt": "What has God made Job among the people?",
-      "choices": ["A king", "A byword", "A judge", "A teacher"],
-      "answer": 1,
+      "choices": ["A byword", "A king", "A judge", "A teacher"],
+      "answer": 0,
       "explanation": "He has made me a byword among the people",
       "ref": "Job 17:6"
     },
@@ -23,12 +23,12 @@
       "id": "q3",
       "prompt": "Where does Job say he will spread out his bed?",
       "choices": [
-        "In darkness",
-        "In the field",
         "At the city gate",
+        "In the field",
+        "In darkness",
         "On the roof"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "if I spread out my bed in darkness",
       "ref": "Job 17:13"
     }

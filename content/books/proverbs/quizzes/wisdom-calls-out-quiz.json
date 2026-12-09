@@ -6,8 +6,8 @@
     {
       "id": "q1",
       "prompt": "Where does Wisdom call out in chapter 1?",
-      "choices": ["In a cave", "In the street", "On a ship", "In a palace"],
-      "answer": 1,
+      "choices": ["In the street", "In a cave", "On a ship", "In a palace"],
+      "answer": 0,
       "explanation": "Wisdom calls out in the street",
       "ref": "Prov 1:20",
       "page": 1
@@ -15,8 +15,8 @@
     {
       "id": "q2",
       "prompt": "What does Wisdom say kings do by her?",
-      "choices": ["Reign", "Fight", "Travel", "Build ships"],
-      "answer": 0,
+      "choices": ["Travel", "Fight", "Reign", "Build ships"],
+      "answer": 2,
       "explanation": "By me kings reign",
       "ref": "Prov 8:15",
       "page": 2
@@ -26,11 +26,11 @@
       "prompt": "What does Wisdom call herself at the LORD’s side?",
       "choices": [
         "A servant girl",
-        "A skilled craftsman",
+        "A singer",
         "A shepherd",
-        "A singer"
+        "A skilled craftsman"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "a skilled craftsman at His side",
       "ref": "Prov 8:30",
       "page": 3
