@@ -30,12 +30,23 @@ export type LandView = {
 
 const keyOf = (v: LandView | null) => v?.band ?? v?.sketch ?? "";
 
-function Sketch({ view, gone }: { view: LandView; gone?: boolean }) {
+function Sketch({
+  view,
+  gone,
+  rise,
+}: {
+  view: LandView;
+  gone?: boolean;
+  rise?: boolean;
+}) {
+  // fixed when it comes in, so the old scene leaving does not restart it
+  const [rising] = useState(rise);
   return (
     <figure
       className="atlas-sketch"
       data-look="bottom"
       data-gone={gone || undefined}
+      data-rise={rising || undefined}
       data-band={view.band || undefined}
     >
       {/* the path lib/art.ts portraitSrc gives; not imported, so the
@@ -93,7 +104,11 @@ export function MapLand({ view }: { view: LandView | null }) {
   return (
     <div ref={box} aria-hidden className="atlas-sketches" data-look="bottom">
       {keyOf(gone) && <Sketch key={`gone ${keyOf(gone)}`} view={gone!} gone />}
-      {keyOf(now) && <Sketch key={keyOf(now)} view={now!} />}
+      {/* where there was none, it slides up from the foot (Rob,
+          2026-12-08: "vingette shoulod slide up afte rthe light come sin") */}
+      {keyOf(now) && (
+        <Sketch key={keyOf(now)} view={now!} rise={!keyOf(gone)} />
+      )}
     </div>
   );
 }

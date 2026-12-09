@@ -28,7 +28,7 @@ import {
 export type SceneRun = { from: number; band: string };
 
 /** The stretches of the chapter set indoors (data/atlas/interiors.json). */
-function inside(osis: string, chapter: number) {
+export function inside(osis: string, chapter: number) {
   const runs =
     (interiors.chapters as Record<string, { at: string; scene: string }[]>)[
       `${osis} ${chapter}`

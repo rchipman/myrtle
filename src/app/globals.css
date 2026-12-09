@@ -1788,6 +1788,21 @@ html[data-atlas-cinema] .cinema-show {
 .atlas-sketch[data-gone] {
   opacity: 0;
 }
+/* a scene where there was none slides up from the foot (map-land.tsx) */
+.atlas-sketch[data-rise] {
+  animation: atlas-sketch-rise 2.6s 0.8s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+}
+@keyframes atlas-sketch-rise {
+  from {
+    opacity: 0;
+    transform: translateY(45%);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .atlas-sketch[data-rise] {
+    animation-name: atlas-sketch-fade;
+  }
+}
 .atlas-sketch img {
   display: block;
   width: 100%;

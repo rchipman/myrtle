@@ -71,6 +71,9 @@ export type MiniContext = {
   people: MiniName[];
   dives: MiniLink[];
   journeys: MiniLink[];
+  /** Stretches set in a room or on a day of creation
+   * (data/atlas/interiors.json): its painted scene, under the Atlas too. */
+  rooms?: { from: number; to: number; band: string }[];
 };
 
 /** The reading handed over: where it had got to on the chapter's clock. */
@@ -129,6 +132,9 @@ export type MiniScene = {
    * made (Rob, 2026-12-08: "starting dark and then becoming light when god
    * says let there be light would be cool"). See DARK_UNTIL. */
   dark?: boolean;
+  /** The verse is in a room or on a day of creation: its painted scene
+   * (public/art/atlas/band-{room}.webp), in place of the place's. */
+  room?: string;
   /** The verse being read, for the Atlas's watch mode to show as a
    * subtitle (Rob, 2026-12-08: "a subtitles like verse at the top of the
    * atlas in that mode - very cinematic"). */

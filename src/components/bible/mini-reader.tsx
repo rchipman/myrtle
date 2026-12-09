@@ -479,6 +479,9 @@ export function MiniReader() {
       places: chapterPlaces ? chapterPlaces.split(" ") : [],
       placeless: onAtlas && follow && !!ctx && !chapterPlaces,
       dark: sceneOn && !!ctxKey && v < (DARK_UNTIL[ctxKey] ?? 0),
+      room: sceneOn
+        ? ctx?.rooms?.find((r) => r.from <= v && v <= r.to)?.band
+        : undefined,
       line: line
         ? {
             v,

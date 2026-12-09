@@ -66,6 +66,19 @@ export const INTERIORS = [
   "interior-prison",
 ] as const;
 
+/** The six days of Genesis 1, each painted once (Rob, 2026-12-08: "we
+ * can generate genesis 1 scenes because they will be the front door for
+ * most folks and set the stage"): set by the verse, as the rooms are. */
+export const CREATION = [
+  "creation-light",
+  "creation-sky",
+  "creation-land",
+  "creation-lights",
+  "creation-creatures",
+  "creation-animals",
+] as const;
+const ONCE = new Set<string>(CREATION);
+
 /** The kinds with a wide scene painted for the foot of the screen
  * (scripts/art/prompts.json, "atlas-band-*"): every kind of place, the
  * seas and the interiors (Rob, 2026-12-08: "do it"). */
@@ -80,6 +93,7 @@ export const SCENE_BANDS = new Set<string>([
   "sea-storm",
   "sea-deep",
   ...INTERIORS,
+  ...CREATION,
 ]);
 
 /** Each scene is painted three times, for variety (Rob: "or all 3 i
@@ -87,6 +101,7 @@ export const SCENE_BANDS = new Set<string>([
  * so a chapter keeps its painting and the next may show another. */
 export const BAND_VERSIONS = 3;
 export function bandOf(kind: string, seed: string) {
+  if (ONCE.has(kind)) return `${kind}-1`;
   let h = 0;
   for (const c of seed + kind) h = (h * 31 + c.charCodeAt(0)) | 0;
   return `${kind}-${1 + (Math.abs(h) % BAND_VERSIONS)}`;

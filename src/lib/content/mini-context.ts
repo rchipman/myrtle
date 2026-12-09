@@ -17,7 +17,9 @@ import {
   type CastMember,
   type ChapterLinks,
 } from "./chapter-links";
+import { inside } from "./chapter-scenes";
 import { chapterEra } from "./name-reach";
+import { SCENE_BANDS, bandOf } from "@/lib/scene-kind";
 
 function named(c: CastMember): MiniName {
   const dive = c.links.find((l) => l.href.startsWith("/deep-dives/"));
@@ -116,6 +118,13 @@ export async function miniContext(
   return {
     ...(era && { eraId: era }),
     pops: popsOf(links),
+    rooms: inside(osis, chapter)
+      .filter((r) => SCENE_BANDS.has(r.scene))
+      .map(({ from, to, scene }) => ({
+        from,
+        to,
+        band: bandOf(scene, `${osis} ${chapter}`),
+      })),
     ...(era && label && { era: { href: `/eras/${era}`, title: label } }),
     ...(links.book && {
       book: { href: links.book.href, title: links.book.title },

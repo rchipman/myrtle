@@ -1165,23 +1165,30 @@ export function AtlasMap({
   const atSea = SEA_SOUNDS.has(scene.clip ?? "");
   const kindOf = (place: AtlasPlace | null) => sceneKind(place, era);
   const landView: LandView | null =
-    // a chapter naming no place (Genesis 1) has no scene below it (Rob,
-    // 2026-12-08: "probably no vingette at first")
-    !scene.on || !look.scenes || scene.placeless || (!atSea && !chosen)
-      ? null
-      : (() => {
-          const ground: Landscape = atSea ? "sea" : (chosen?.land ?? "hills");
-          const kind = atSea ? seaKind(scene.clip) : kindOf(chosen);
-          return {
-            land: ground,
-            sketch: sketches[kind],
-            name: chosen?.name,
-            // the place's own of the three paintings, steady per place
-            band: SCENE_BANDS.has(kind)
-              ? bandOf(kind, chosen?.id ?? "sea")
-              : undefined,
-          };
-        })();
+    // a room, or a day of creation (data/atlas/interiors.json): its scene
+    scene.on && look.scenes && scene.room
+      ? { land: "plain", band: scene.room }
+      : // a chapter naming no place (Genesis 1) has no scene below it (Rob,
+        // 2026-12-08: "probably no vingette at first")
+        !scene.on ||
+          !look.scenes ||
+          scene.placeless ||
+          scene.dark ||
+          (!atSea && !chosen)
+        ? null
+        : (() => {
+            const ground: Landscape = atSea ? "sea" : (chosen?.land ?? "hills");
+            const kind = atSea ? seaKind(scene.clip) : kindOf(chosen);
+            return {
+              land: ground,
+              sketch: sketches[kind],
+              name: chosen?.name,
+              // the place's own of the three paintings, steady per place
+              band: SCENE_BANDS.has(kind)
+                ? bandOf(kind, chosen?.id ?? "sea")
+                : undefined,
+            };
+          })();
   // what covers the map changes (Watch mode in or out, the scene up or
   // down): the places shown, the verse's own medallions, centred again in
   // what is left open
