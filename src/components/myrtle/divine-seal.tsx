@@ -4,7 +4,7 @@ import { Flower } from "@/components/myrtle/brand";
  * The marks of God and of Jesus on their medallions, wherever those are
  * drawn (Rob, 2026-12-08: "gods medallion should have the gold border and
  * myrtle flower, always, same with jesus"): a ring in the gold of their
- * words, and the gilt myrtle flower set on its lower right.
+ * words, and the gilt myrtle flower set at its top centre, on the ring.
  */
 export const DIVINE_IDS = new Set(["jesus"]);
 
@@ -23,8 +23,10 @@ export function DivineSeal({ size }: { size: number }) {
       style={{
         width: s,
         height: s,
-        right: -s * 0.12,
-        bottom: -s * 0.12,
+        // top centre, sitting on the ring (Rob, 2026-12-08)
+        left: "50%",
+        top: -s * 0.45,
+        translate: "-50% 0",
         filter: "drop-shadow(0 1px 1.5px oklch(0 0 0 / 0.35))",
       }}
     >
