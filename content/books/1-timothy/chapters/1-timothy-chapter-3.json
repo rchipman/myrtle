@@ -1,0 +1,42 @@
+{
+  "id": "1-timothy-chapter-3",
+  "book": "1-timothy",
+  "chapter": 3,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What must an overseer be free of?",
+      "choices": ["Gentleness", "Teaching", "The love of money", "Peace"],
+      "answer": 2,
+      "explanation": "“free of the love of money”",
+      "ref": "1Tim 3:3"
+    },
+    {
+      "id": "q2",
+      "prompt": "Why must an overseer not be a recent convert?",
+      "choices": [
+        "He will not know the songs",
+        "He will be too poor",
+        "He will not be trusted by Rome",
+        "He may become conceited and fall into the devil's condemnation"
+      ],
+      "answer": 3,
+      "explanation": "“He must not be a recent convert, or he may become conceited and fall under the same condemnation as the devil.”",
+      "ref": "1Tim 3:6"
+    },
+    {
+      "id": "q3",
+      "prompt": "Where does verse 16 say Christ was taken up?",
+      "choices": [
+        "In glory",
+        "Into the sea",
+        "To Ephesus",
+        "Into the wilderness"
+      ],
+      "answer": 0,
+      "explanation": "“was taken up in glory”",
+      "ref": "1Tim 3:16"
+    }
+  ],
+  "status": "draft"
+}

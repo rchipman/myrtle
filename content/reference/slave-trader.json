@@ -1,0 +1,33 @@
+{
+  "id": "slave-trader",
+  "kind": "word",
+  "term": "slave trader",
+  "forms": ["slave traders", "menstealers", "kidnappers"],
+  "summary": "Someone who seized free people and sold them as slaves. Paul lists slave traders among those the law condemns.",
+  "body": [
+    "The Greek word in 1 Timothy 1:10 is andrapodistēs, from andrapodon, a person captured and sold. It meant a slave dealer or kidnapper. The King James Version says “menstealers,” and some newer versions say “kidnappers.”",
+    "The Law of Moses set death as the penalty for anyone who kidnapped a person to sell or keep (Exodus 21:16). The same letter also tells slaves to honor their masters (6:1-2). In the 1700s and 1800s, people on both sides of the slavery debate quoted these verses."
+  ],
+  "refs": ["1Tim 1:10", "Exod 21:16", "Deut 24:7"],
+  "claims": [
+    {
+      "text": "Paul lists slave traders among those for whom the law is laid down.",
+      "certainty": "scripture",
+      "refs": ["1Tim 1:9-10"]
+    },
+    {
+      "text": "The Greek word andrapodistēs means a slave dealer, kidnapper or man-stealer; the KJV renders it “menstealers.”",
+      "certainty": "consensus",
+      "sources": ["biblehub-strongs-405"]
+    },
+    {
+      "text": "1 Timothy was quoted on both sides of Christian debates over slavery.",
+      "certainty": "consensus",
+      "sources": [
+        "wikipedia-the-bible-and-slavery",
+        "wikipedia-christian-views-on-slavery"
+      ]
+    }
+  ],
+  "status": "draft"
+}

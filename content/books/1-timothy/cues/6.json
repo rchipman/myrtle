@@ -1,0 +1,74 @@
+{
+  "cues": [
+    {
+      "at": "1",
+      "to": "word:household-code"
+    },
+    {
+      "at": "1-21",
+      "to": "idea:the-love-of-money"
+    },
+    {
+      "at": "10",
+      "to": "thing",
+      "title": "Love of money",
+      "text": "Ephesus was a rich port and trading city. Its temple of Artemis also served as a bank, where kings and cities stored their wealth."
+    },
+    {
+      "at": "13",
+      "to": "name:pilate"
+    },
+    {
+      "at": "13",
+      "to": "event:the-good-confession-before-pilate"
+    },
+    {
+      "at": "16",
+      "to": "thing",
+      "title": "Unapproachable light",
+      "text": "Paul echoes the Old Testament, where no one can see God's face and live, and God dwells in thick darkness or blazing light."
+    },
+    {
+      "at": "20",
+      "to": "thing",
+      "title": "So-called knowledge",
+      "text": "The Greek word is gnosis. Later teachers called Gnostics claimed a secret knowledge of God, and Irenaeus named his book against them from this verse."
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-2",
+      "title": "Slaves and masters",
+      "summary": "Paul tells Timothy how believing slaves in Ephesus should treat their masters, so that God's name and teaching are not spoken against.",
+      "place": "ephesus",
+      "cast": ["paul", "timothy"]
+    },
+    {
+      "at": "3-10",
+      "title": "Godliness with contentment",
+      "summary": "Some teachers in Ephesus treat faith as a way to make money. Paul tells Timothy that godliness with contentment is the true gain, and that the love of money leads people astray.",
+      "place": "ephesus",
+      "cast": ["paul", "timothy"]
+    },
+    {
+      "at": "11-16",
+      "title": "Man of God",
+      "summary": "Paul charges Timothy to run from greed and fight the good fight of faith in Ephesus. He reminds him that Jesus himself made the good confession before Pontius Pilate.",
+      "place": "ephesus",
+      "cast": ["paul", "timothy", "jesus", "pilate"]
+    },
+    {
+      "at": "17-21",
+      "title": "Guard the deposit",
+      "summary": "Paul ends his letter with a word for the rich in Ephesus: be generous and rich in good works. Then he tells Timothy to guard what was trusted to him and avoid empty talk.",
+      "place": "ephesus",
+      "cast": ["paul", "timothy"],
+      "notes": [
+        {
+          "at": "21",
+          "text": "The last line, “Grace be with you all,” uses a plural you, so the letter was meant for the whole church as well."
+        }
+      ]
+    }
+  ]
+}

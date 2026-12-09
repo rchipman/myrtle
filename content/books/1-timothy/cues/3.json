@@ -1,0 +1,69 @@
+{
+  "cues": [
+    {
+      "at": "1",
+      "to": "word:overseer"
+    },
+    {
+      "at": "1-13",
+      "to": "idea:overseers-and-deacons"
+    },
+    {
+      "at": "2",
+      "to": "thing",
+      "title": "Husband of one wife",
+      "text": "Some Greeks and Romans divorced and remarried freely, and some Jewish men still had more than one wife. A leader who kept one marriage stood out."
+    },
+    {
+      "at": "9",
+      "to": "word:mystery"
+    },
+    {
+      "at": "11",
+      "to": "name:phoebe"
+    },
+    {
+      "at": "14",
+      "to": "event:paul-hopes-to-come"
+    },
+    {
+      "at": "14-16",
+      "to": "idea:train-yourself-for-godliness"
+    },
+    {
+      "at": "15",
+      "to": "thing",
+      "title": "Pillar and foundation",
+      "text": "Ephesus was famous for the great temple of Artemis, held up by more than a hundred tall columns. Paul uses a building picture for the church, God's own household."
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-7",
+      "title": "Overseers",
+      "summary": "Paul tells Timothy what to look for in a church leader at Ephesus. An overseer must be above reproach, faithful in marriage and able to teach, because he will care for God's church.",
+      "place": "ephesus",
+      "cast": ["paul", "timothy"],
+      "notes": [
+        {
+          "at": "6",
+          "text": "A new convert might grow proud too quickly, Paul says, and fall the way the devil did."
+        }
+      ]
+    },
+    {
+      "at": "8-13",
+      "title": "Deacons",
+      "summary": "Next Paul lists what Timothy should look for in the church's helpers, the deacons. They must be honest and tested first, because those who serve well gain confidence in their faith.",
+      "place": "ephesus",
+      "cast": ["paul", "timothy"]
+    },
+    {
+      "at": "14-16",
+      "title": "The mystery of godliness",
+      "summary": "Paul hopes to reach Ephesus soon but writes in case he is held up, so Timothy will know how God's household should act. He sums up the faith in a short hymn about Christ.",
+      "place": "ephesus",
+      "cast": ["paul", "timothy", "jesus"]
+    }
+  ]
+}

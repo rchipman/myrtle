@@ -1,0 +1,45 @@
+{
+  "id": "widows-and-elders-quiz",
+  "idea": "widows-and-elders",
+  "book": "1-timothy",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "How should Timothy treat an older man?",
+      "choices": [
+        "Rebuke him in front of everyone",
+        "Ignore him",
+        "Send him to the elders",
+        "Appeal to him as to a father"
+      ],
+      "answer": 3,
+      "explanation": "“Do not rebuke an older man, but appeal to him as to a father.”",
+      "ref": "1Tim 5:1",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "At what age could a widow be enrolled?",
+      "choices": [
+        "At least sixty",
+        "At least forty",
+        "Any age",
+        "At least seventy"
+      ],
+      "answer": 0,
+      "explanation": "“A widow should be enrolled if she is at least sixty years old”",
+      "ref": "1Tim 5:9",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "What does Paul say a worker is worthy of?",
+      "choices": ["A house", "His wages", "A seat of honor", "A crown"],
+      "answer": 1,
+      "explanation": "“The worker is worthy of his wages.”",
+      "ref": "1Tim 5:18",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

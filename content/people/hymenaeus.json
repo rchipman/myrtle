@@ -1,0 +1,51 @@
+{
+  "kind": "person",
+  "id": "hymenaeus",
+  "name": "Hymenaeus",
+  "say": {
+    "respell": "hy-muh-NEE-us"
+  },
+  "original": {
+    "lang": "greek",
+    "text": "Ὑμέναιος",
+    "translit": "Hymenaios",
+    "meaning": "of Hymen, the Greek god of weddings"
+  },
+  "placeholder": "man-first-century",
+  "summary": "A member of the church at Ephesus who, Paul says, wrecked his faith. With Alexander he was handed over to Satan, and later, with Philetus, he taught that the resurrection had already happened.",
+  "claims": [
+    {
+      "text": "Paul names Hymenaeus and Alexander among those who shipwrecked their faith, and says he handed them over to Satan to be taught not to blaspheme.",
+      "certainty": "scripture",
+      "refs": ["1Tim 1:19-20"]
+    },
+    {
+      "text": "Hymenaeus and Philetus said the resurrection had already taken place and upset the faith of some.",
+      "certainty": "scripture",
+      "refs": ["2Tim 2:17-18"]
+    },
+    {
+      "text": "Readers differ on what being handed over to Satan meant: being put out of the church, suffering in the body, or both, as in 1 Corinthians 5:5.",
+      "certainty": "debated",
+      "sources": ["wikipedia-hymenaeus"],
+      "positions": [
+        {
+          "label": "Put out of the church",
+          "text": "Many read it as excommunication: the man was sent back into the world, outside the church's care, in the hope he would learn and return.",
+          "sources": ["wikipedia-hymenaeus"]
+        },
+        {
+          "label": "Bodily suffering",
+          "text": "Others read it as handing him over to illness or other suffering, sent as a discipline, comparing the punishment in 1 Corinthians 5:5.",
+          "sources": ["wikipedia-hymenaeus"]
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "passages": ["1Tim 1:19-20", "2Tim 2:17-18"],
+    "people": ["paul", "timothy"],
+    "places": ["ephesus"]
+  },
+  "status": "draft"
+}

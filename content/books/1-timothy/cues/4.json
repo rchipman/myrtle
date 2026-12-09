@@ -1,0 +1,73 @@
+{
+  "cues": [
+    {
+      "at": "1",
+      "to": "thing",
+      "title": "Later times",
+      "text": "Many early Christians believed they were already living in the last days. Paul says the Spirit has warned that in these times some will leave the faith."
+    },
+    {
+      "at": "3",
+      "to": "thing",
+      "title": "Forbidding marriage",
+      "text": "Some groups taught that the body and its pleasures were bad, so the holy should not marry or eat certain foods. Paul answers with Genesis: God made all things good."
+    },
+    {
+      "at": "6-16",
+      "to": "idea:train-yourself-for-godliness"
+    },
+    {
+      "at": "8",
+      "to": "thing",
+      "title": "Physical training",
+      "text": "Every Greek city had a gymnasium where young men exercised and learned. Ephesus had several large ones, and athletes trained hard for the games."
+    },
+    {
+      "at": "12",
+      "to": "name:timothy"
+    },
+    {
+      "at": "14",
+      "to": "word:laying-on-of-hands"
+    },
+    {
+      "at": "14",
+      "to": "event:elders-lay-hands-on-timothy"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-5",
+      "title": "Every good gift",
+      "summary": "Paul warns Timothy that some in Ephesus will turn from the faith and forbid marriage and certain foods. He answers that everything God made is good when it is received with thanks.",
+      "place": "ephesus",
+      "cast": ["paul", "timothy"]
+    },
+    {
+      "at": "6-10",
+      "title": "Train for godliness",
+      "summary": "Paul tells Timothy how to be a good servant of Christ in Ephesus. Instead of chasing empty stories, he should train for godliness, which helps in this life and the next.",
+      "place": "ephesus",
+      "cast": ["paul", "timothy"],
+      "notes": [
+        {
+          "at": "10",
+          "text": "Paul calls God the Savior of all people, especially of those who believe."
+        }
+      ]
+    },
+    {
+      "at": "11-16",
+      "title": "Set an example",
+      "summary": "Timothy is young to be leading the church in Ephesus. Paul tells him not to let anyone look down on him, but to read Scripture aloud, teach well and use the gift he was given.",
+      "place": "ephesus",
+      "cast": ["paul", "timothy"],
+      "notes": [
+        {
+          "at": "13",
+          "text": "Public reading mattered when few people owned a copy of Scripture."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "id": "one-mediator-quiz",
+  "idea": "one-mediator",
+  "book": "1-timothy",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Besides everyone in general, whom does Paul name for prayer?",
+      "choices": [
+        "Only the elders",
+        "Only fellow believers",
+        "The priests of Artemis",
+        "Kings and all those in authority"
+      ],
+      "answer": 3,
+      "explanation": "“for kings and all those in authority”",
+      "ref": "1Tim 2:2",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What does Paul say God wants?",
+      "choices": [
+        "Everyone to be saved and come to the knowledge of the truth",
+        "Only the Jews to be saved",
+        "The church to stay hidden",
+        "Believers to rule the city"
+      ],
+      "answer": 0,
+      "explanation": "“who wants everyone to be saved and to come to the knowledge of the truth”",
+      "ref": "1Tim 2:4",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "Whom does Paul call the one mediator between God and men?",
+      "choices": [
+        "Moses",
+        "The man Christ Jesus",
+        "The high priest",
+        "The angels"
+      ],
+      "answer": 1,
+      "explanation": "“one mediator between God and men, the man Christ Jesus”",
+      "ref": "1Tim 2:5",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,50 @@
+{
+  "id": "the-worst-of-sinners-quiz",
+  "idea": "the-worst-of-sinners",
+  "book": "1-timothy",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "How does Paul describe who he was before?",
+      "choices": [
+        "A blasphemer, a persecutor and a violent man",
+        "A tax collector and a thief",
+        "A priest in the temple",
+        "A soldier in Rome's army"
+      ],
+      "answer": 0,
+      "explanation": "“I was formerly a blasphemer, a persecutor, and a violent man”",
+      "ref": "1Tim 1:13",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "According to the trustworthy saying, why did Christ Jesus come into the world?",
+      "choices": [
+        "To rebuild the temple",
+        "To save sinners",
+        "To defeat Rome",
+        "To give a new law to Moses"
+      ],
+      "answer": 1,
+      "explanation": "“Christ Jesus came into the world to save sinners”",
+      "ref": "1Tim 1:15",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "Which two men does Paul say he handed over to Satan?",
+      "choices": [
+        "Demas and Crescens",
+        "Aquila and Apollos",
+        "Hymenaeus and Alexander",
+        "Silas and Titus"
+      ],
+      "answer": 2,
+      "explanation": "“Among them are Hymenaeus and Alexander”",
+      "ref": "1Tim 1:20",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

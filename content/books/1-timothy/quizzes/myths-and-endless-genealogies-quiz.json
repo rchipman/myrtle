@@ -1,0 +1,45 @@
+{
+  "id": "myths-and-endless-genealogies-quiz",
+  "idea": "myths-and-endless-genealogies",
+  "book": "1-timothy",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Where does Paul ask Timothy to stay on?",
+      "choices": ["Corinth", "Ephesus", "Jerusalem", "Antioch"],
+      "answer": 1,
+      "explanation": "“you should stay on at Ephesus”",
+      "ref": "1Tim 1:3",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What does Paul say is the goal of his instruction?",
+      "choices": [
+        "Winning every argument about the law",
+        "Knowing every family line by heart",
+        "Love from a pure heart, a clear conscience and a sincere faith",
+        "Keeping the church small and pure"
+      ],
+      "answer": 2,
+      "explanation": "“The goal of our instruction is the love that comes from a pure heart, a clear conscience, and a sincere faith.”",
+      "ref": "1Tim 1:5",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "When is the law good, according to Paul?",
+      "choices": [
+        "Only when it is read aloud",
+        "Never, now that Christ has come",
+        "Only for Jewish believers",
+        "When one uses it legitimately"
+      ],
+      "answer": 3,
+      "explanation": "“Now we know that the law is good, if one uses it legitimately.”",
+      "ref": "1Tim 1:8",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

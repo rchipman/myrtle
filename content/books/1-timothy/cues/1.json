@@ -1,0 +1,114 @@
+{
+  "cues": [
+    {
+      "at": "1",
+      "to": "word:apostle"
+    },
+    {
+      "at": "2",
+      "to": "name:timothy"
+    },
+    {
+      "at": "3",
+      "to": "name:macedonia"
+    },
+    {
+      "at": "3",
+      "to": "name:ephesus"
+    },
+    {
+      "at": "3",
+      "to": "event:paul-leaves-for-macedonia"
+    },
+    {
+      "at": "3",
+      "to": "event:timothy-stays-at-ephesus"
+    },
+    {
+      "at": "1-11",
+      "to": "idea:myths-and-endless-genealogies"
+    },
+    {
+      "at": "4",
+      "to": "thing",
+      "title": "Endless genealogies",
+      "text": "Family trees mattered in the ancient world. Jewish teachers traced lines back to the patriarchs, and Greek writers traced heroes and cities back to the gods."
+    },
+    {
+      "at": "10",
+      "to": "word:slave-trader"
+    },
+    {
+      "at": "13",
+      "to": "event:paul-the-persecutor"
+    },
+    {
+      "at": "12-20",
+      "to": "idea:the-worst-of-sinners"
+    },
+    {
+      "at": "15",
+      "to": "thing",
+      "title": "A trustworthy saying",
+      "text": "This phrase opens or closes five sayings in the letters to Timothy and Titus, and nowhere else in the Bible. They may be sayings the first churches repeated."
+    },
+    {
+      "at": "17",
+      "to": "god"
+    },
+    {
+      "at": "20",
+      "to": "name:hymenaeus"
+    },
+    {
+      "at": "20",
+      "to": "name:alexander"
+    },
+    {
+      "at": "20",
+      "to": "event:handed-over-to-satan"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-2",
+      "title": "To my true child",
+      "summary": "Late in his ministry, Paul writes to Timothy, a younger co-worker who has stayed behind in Ephesus. He calls him his true child in the faith and greets him with grace, mercy and peace.",
+      "place": "ephesus",
+      "cast": ["paul", "timothy", "jesus"]
+    },
+    {
+      "at": "3-11",
+      "title": "Stay on at Ephesus",
+      "summary": "Paul has gone on to Macedonia and left Timothy in Ephesus, where some teachers are lost in stories and family trees. Paul tells Timothy to stop them, because the goal of teaching is love.",
+      "place": "ephesus",
+      "cast": ["paul", "timothy"],
+      "notes": [
+        {
+          "at": "8",
+          "text": "Paul does not set the law aside. He says it is good, but only when it is used for what it was given to do."
+        }
+      ]
+    },
+    {
+      "at": "12-17",
+      "title": "Mercy for the worst",
+      "summary": "Paul, writing to Timothy in Ephesus, remembers how he once persecuted the church. He says Christ showed him mercy so that everyone can see how patient Christ is with sinners.",
+      "place": "ephesus",
+      "cast": ["paul", "jesus"],
+      "notes": [
+        {
+          "at": "13",
+          "text": "Paul says he acted in ignorance and unbelief, which is why he was shown mercy."
+        }
+      ]
+    },
+    {
+      "at": "18-20",
+      "title": "Fight the battle well",
+      "summary": "Paul reminds Timothy in Ephesus of the prophecies once spoken over him and urges him to keep his faith and conscience. Two men, Hymenaeus and Alexander, have already wrecked theirs.",
+      "place": "ephesus",
+      "cast": ["paul", "timothy", "hymenaeus", "alexander", "satan"]
+    }
+  ]
+}

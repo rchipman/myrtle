@@ -1,0 +1,37 @@
+{
+  "id": "1-timothy-chapter-1",
+  "book": "1-timothy",
+  "chapter": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Who does Paul call his true child in the faith?",
+      "choices": ["Timothy", "Titus", "Mark", "Luke"],
+      "answer": 0,
+      "explanation": "“To Timothy, my true child in the faith”",
+      "ref": "1Tim 1:2"
+    },
+    {
+      "id": "q2",
+      "prompt": "What does Paul say the law is not made for?",
+      "choices": ["The lawless", "The righteous", "Liars", "Murderers"],
+      "answer": 1,
+      "explanation": "“law is not enacted for the righteous”",
+      "ref": "1Tim 1:9"
+    },
+    {
+      "id": "q3",
+      "prompt": "To whom does Paul give honor and glory forever in verse 17?",
+      "choices": [
+        "The emperor in Rome",
+        "The elders at Ephesus",
+        "The King eternal, immortal, and invisible",
+        "Moses the lawgiver"
+      ],
+      "answer": 2,
+      "explanation": "“Now to the King eternal, immortal, and invisible”",
+      "ref": "1Tim 1:17"
+    }
+  ],
+  "status": "draft"
+}

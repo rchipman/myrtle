@@ -1,0 +1,50 @@
+{
+  "id": "overseers-and-deacons-quiz",
+  "idea": "overseers-and-deacons",
+  "book": "1-timothy",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What does Paul say about anyone who aspires to be an overseer?",
+      "choices": [
+        "He must first be rich",
+        "He desires a noble task",
+        "He should be young and strong",
+        "He must be a Levite"
+      ],
+      "answer": 1,
+      "explanation": "“If anyone aspires to be an overseer, he desires a noble task.”",
+      "ref": "1Tim 3:1",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "Why must an overseer manage his own household well?",
+      "choices": [
+        "So he can pay the church's debts",
+        "Because Roman law required it",
+        "If he cannot, how can he care for the church of God?",
+        "So he will have time to travel"
+      ],
+      "answer": 2,
+      "explanation": "“For if someone does not know how to manage his own household, how can he care for the church of God?”",
+      "ref": "1Tim 3:5",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "What must happen before deacons serve?",
+      "choices": [
+        "They must fast forty days",
+        "They must be over fifty",
+        "They must visit Jerusalem",
+        "They must first be tested"
+      ],
+      "answer": 3,
+      "explanation": "“they must first be tested”",
+      "ref": "1Tim 3:10",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

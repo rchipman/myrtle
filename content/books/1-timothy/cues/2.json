@@ -1,0 +1,72 @@
+{
+  "cues": [
+    {
+      "at": "1-7",
+      "to": "idea:one-mediator"
+    },
+    {
+      "at": "2",
+      "to": "thing",
+      "title": "Kings and all in authority",
+      "text": "When Paul wrote, Rome's emperor was Nero, and local rulers answered to him. Jews would not worship the emperor, but they offered sacrifices for him in the temple in Jerusalem."
+    },
+    {
+      "at": "5",
+      "to": "name:jesus"
+    },
+    {
+      "at": "6",
+      "to": "word:ransom"
+    },
+    {
+      "at": "7",
+      "to": "word:apostle"
+    },
+    {
+      "at": "8-15",
+      "to": "idea:women-in-worship"
+    },
+    {
+      "at": "9",
+      "to": "thing",
+      "title": "Braided hair and gold",
+      "text": "Rich women in Roman cities wore their hair in tall, braided styles held with gold pins, a fashion seen on statues and coins. Such displays showed off a family's wealth."
+    },
+    {
+      "at": "13",
+      "to": "name:adam"
+    },
+    {
+      "at": "13",
+      "to": "name:eve"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-7",
+      "title": "Pray for everyone",
+      "summary": "Paul tells Timothy how the church in Ephesus should pray. Because God wants everyone saved and Christ gave himself for all, believers should pray for all people, even for the rulers over them.",
+      "place": "ephesus",
+      "cast": ["paul", "jesus"],
+      "notes": [
+        {
+          "at": "7",
+          "text": "Paul insists he is telling the truth, as though some in Ephesus doubted that he was sent to the Gentiles."
+        }
+      ]
+    },
+    {
+      "at": "8-15",
+      "title": "Men and women at prayer",
+      "summary": "Paul gives Timothy rules for when the church in Ephesus meets. Men should pray without quarrels, and women should dress modestly and learn quietly. He points back to Adam and Eve to explain.",
+      "place": "ephesus",
+      "cast": ["paul", "adam", "eve"],
+      "notes": [
+        {
+          "at": "15",
+          "text": "Readers have never agreed on what “saved through childbearing” means."
+        }
+      ]
+    }
+  ]
+}

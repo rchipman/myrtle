@@ -1,0 +1,42 @@
+{
+  "id": "1-timothy-chapter-4",
+  "book": "1-timothy",
+  "chapter": 4,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What does Paul say about physical exercise?",
+      "choices": [
+        "It is worthless",
+        "It is of limited value",
+        "It is the most important thing",
+        "It is forbidden"
+      ],
+      "answer": 1,
+      "explanation": "“physical exercise is of limited value”",
+      "ref": "1Tim 4:8"
+    },
+    {
+      "id": "q2",
+      "prompt": "Which of these does Paul NOT list as an area where Timothy should set an example?",
+      "choices": ["Speech", "Love", "Wealth", "Purity"],
+      "answer": 2,
+      "explanation": "“set an example for the believers in speech, in conduct, in love, in faith, in purity”",
+      "ref": "1Tim 4:12"
+    },
+    {
+      "id": "q3",
+      "prompt": "What should Timothy devote himself to until Paul comes?",
+      "choices": [
+        "Building a new church",
+        "Writing letters to Rome",
+        "Traveling to Jerusalem",
+        "The public reading of Scripture, exhortation and teaching"
+      ],
+      "answer": 3,
+      "explanation": "“devote yourself to the public reading of Scripture, to exhortation, and to teaching”",
+      "ref": "1Tim 4:13"
+    }
+  ],
+  "status": "draft"
+}

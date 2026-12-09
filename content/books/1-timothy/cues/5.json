@@ -1,0 +1,73 @@
+{
+  "cues": [
+    {
+      "at": "1-25",
+      "to": "idea:widows-and-elders"
+    },
+    {
+      "at": "9",
+      "to": "word:enrolled-widow"
+    },
+    {
+      "at": "3",
+      "to": "thing",
+      "title": "Widows",
+      "text": "In the Roman world a widow often had no income unless her family or her dowry supported her. The Law of Moses told Israel to care for widows, orphans and foreigners."
+    },
+    {
+      "at": "17",
+      "to": "word:elder"
+    },
+    {
+      "at": "18",
+      "to": "thing",
+      "title": "Do not muzzle an ox",
+      "text": "Farmers drove oxen over cut grain to break the seeds loose. Deuteronomy says to let the ox eat while it works, and Paul applies that to those who teach."
+    },
+    {
+      "at": "22",
+      "to": "word:laying-on-of-hands"
+    },
+    {
+      "at": "23",
+      "to": "thing",
+      "title": "A little wine",
+      "text": "Water in ancient towns was often unsafe, and doctors of the time used wine as a medicine for the stomach."
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-2",
+      "title": "A family",
+      "summary": "Paul tells Timothy how to treat the people of the church in Ephesus: older men like fathers, younger men like brothers, older women like mothers and younger women like sisters.",
+      "place": "ephesus",
+      "cast": ["paul", "timothy"]
+    },
+    {
+      "at": "3-16",
+      "title": "True widows",
+      "summary": "Paul gives Timothy rules for the widows in the Ephesian church. Families should care for their own, and the church should support widows who are truly alone and known for good deeds.",
+      "place": "ephesus",
+      "cast": ["paul", "timothy"],
+      "notes": [
+        {
+          "at": "15",
+          "text": "Paul says some younger widows have already turned away to follow Satan."
+        }
+      ]
+    },
+    {
+      "at": "17-25",
+      "title": "Honor for elders",
+      "summary": "Paul turns to the church's elders in Ephesus. Those who lead well deserve double honor and pay, and no one should accept a charge against an elder without two or three witnesses.",
+      "place": "ephesus",
+      "cast": ["paul", "timothy"],
+      "notes": [
+        {
+          "at": "21",
+          "text": "Paul charges Timothy before God, Christ and the chosen angels to act without favoritism."
+        }
+      ]
+    }
+  ]
+}

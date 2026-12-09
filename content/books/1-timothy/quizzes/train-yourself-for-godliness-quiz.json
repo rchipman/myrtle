@@ -1,0 +1,45 @@
+{
+  "id": "train-yourself-for-godliness-quiz",
+  "idea": "train-yourself-for-godliness",
+  "book": "1-timothy",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What does Paul call the church in this passage?",
+      "choices": [
+        "The pillar and foundation of the truth",
+        "The new temple of Artemis",
+        "A school for philosophers",
+        "A gathering of Jews only"
+      ],
+      "answer": 0,
+      "explanation": "“the pillar and foundation of the truth”",
+      "ref": "1Tim 3:15",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What does Paul say about everything God created?",
+      "choices": [
+        "Some foods must always be avoided",
+        "It is good, and nothing received with thanks should be rejected",
+        "Marriage should be forbidden",
+        "Only what grows in Israel is clean"
+      ],
+      "answer": 1,
+      "explanation": "“For every creation of God is good, and nothing that is received with thanksgiving should be rejected”",
+      "ref": "1Tim 4:4",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "What should Timothy not let anyone despise?",
+      "choices": ["His accent", "His family", "His youth", "His poverty"],
+      "answer": 2,
+      "explanation": "“Let no one despise your youth”",
+      "ref": "1Tim 4:12",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

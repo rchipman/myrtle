@@ -1,0 +1,42 @@
+{
+  "id": "1-timothy-chapter-6",
+  "book": "1-timothy",
+  "chapter": 6,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What does Paul say we brought into the world?",
+      "choices": [
+        "A soul and a name",
+        "Our parents' wealth",
+        "A promise",
+        "Nothing"
+      ],
+      "answer": 3,
+      "explanation": "“For we brought nothing into the world”",
+      "ref": "1Tim 6:7"
+    },
+    {
+      "id": "q2",
+      "prompt": "Before whom did Christ Jesus make the good confession?",
+      "choices": ["Pontius Pilate", "Herod Antipas", "Caiaphas", "Caesar"],
+      "answer": 0,
+      "explanation": "“who made the good confession in His testimony before Pontius Pilate”",
+      "ref": "1Tim 6:13"
+    },
+    {
+      "id": "q3",
+      "prompt": "What does Paul tell Timothy to guard?",
+      "choices": [
+        "The temple treasury",
+        "What has been entrusted to you",
+        "The scrolls of the law",
+        "The church's money"
+      ],
+      "answer": 1,
+      "explanation": "“guard what has been entrusted to you”",
+      "ref": "1Tim 6:20"
+    }
+  ],
+  "status": "draft"
+}

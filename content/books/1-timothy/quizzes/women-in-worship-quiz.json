@@ -1,0 +1,45 @@
+{
+  "id": "women-in-worship-quiz",
+  "idea": "women-in-worship",
+  "book": "1-timothy",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "How does Paul want the men to pray?",
+      "choices": [
+        "Kneeling in silence in the back",
+        "Only in the synagogue",
+        "Lifting up holy hands, without anger or dissension",
+        "Facing toward Jerusalem"
+      ],
+      "answer": 2,
+      "explanation": "“lifting up holy hands, without anger or dissension”",
+      "ref": "1Tim 2:8",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What does Paul want women to adorn themselves with instead of gold and pearls?",
+      "choices": ["Fine linen", "Oil and perfume", "Long veils", "Good deeds"],
+      "answer": 3,
+      "explanation": "“but with good deeds”",
+      "ref": "1Tim 2:10",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "What reason does Paul give from Genesis?",
+      "choices": [
+        "Adam was formed first, and then Eve",
+        "Eve named the animals",
+        "Adam and Eve were made on different days",
+        "Eve was made from dust"
+      ],
+      "answer": 0,
+      "explanation": "“For Adam was formed first, and then Eve.”",
+      "ref": "1Tim 2:13",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

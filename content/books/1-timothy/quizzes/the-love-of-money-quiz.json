@@ -1,0 +1,45 @@
+{
+  "id": "the-love-of-money-quiz",
+  "idea": "the-love-of-money",
+  "book": "1-timothy",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What does Paul call great gain?",
+      "choices": [
+        "A large house in Ephesus",
+        "Wisdom in debate",
+        "Godliness with contentment",
+        "A long life"
+      ],
+      "answer": 2,
+      "explanation": "“godliness with contentment is great gain”",
+      "ref": "1Tim 6:6",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What does Paul say is the root of all kinds of evil?",
+      "choices": [
+        "Hunger",
+        "False teachers",
+        "Pride in learning",
+        "The love of money"
+      ],
+      "answer": 3,
+      "explanation": "“For the love of money is the root of all kinds of evil.”",
+      "ref": "1Tim 6:10",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "What should the rich be rich in?",
+      "choices": ["Good works", "Land", "Friends", "Knowledge"],
+      "answer": 0,
+      "explanation": "“to be rich in good works”",
+      "ref": "1Tim 6:18",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

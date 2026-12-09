@@ -1,0 +1,42 @@
+{
+  "id": "1-timothy-chapter-2",
+  "book": "1-timothy",
+  "chapter": 2,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Why does Paul want prayers for those in authority?",
+      "choices": [
+        "So that taxes will be lowered",
+        "So that rulers will join the church",
+        "So that the temple will be rebuilt",
+        "So that we may lead tranquil and quiet lives"
+      ],
+      "answer": 3,
+      "explanation": "“so that we may lead tranquil and quiet lives in all godliness and dignity”",
+      "ref": "1Tim 2:2"
+    },
+    {
+      "id": "q2",
+      "prompt": "What was Paul appointed as, according to verse 7?",
+      "choices": [
+        "A preacher, an apostle and a teacher of the Gentiles",
+        "A priest of the temple",
+        "A ruler of the synagogue",
+        "A judge in Israel"
+      ],
+      "answer": 0,
+      "explanation": "“I was appointed as a preacher, an apostle, and a faithful and true teacher of the Gentiles”",
+      "ref": "1Tim 2:7"
+    },
+    {
+      "id": "q3",
+      "prompt": "Who does Paul say was deceived and fell into transgression?",
+      "choices": ["The serpent", "The woman", "Adam", "Cain"],
+      "answer": 1,
+      "explanation": "“the woman who was deceived and fell into transgression”",
+      "ref": "1Tim 2:14"
+    }
+  ],
+  "status": "draft"
+}

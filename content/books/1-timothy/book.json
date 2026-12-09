@@ -1,0 +1,132 @@
+{
+  "id": "1-timothy",
+  "osis": "1Tim",
+  "title": "1 Timothy",
+  "bigIdea": "Paul leaves young Timothy in Ephesus to set a troubled church in order: stop false teaching, choose good leaders, flee the love of money and fight the good fight.",
+  "genre": "letters",
+  "context": {
+    "author": {
+      "text": "The letter names Paul as its writer and Timothy as the one who receives it. It was accepted as Paul's from the late 100s on, but since the 1800s many scholars have argued that a follower wrote it in his name. Others still hold that Paul wrote it, perhaps with a secretary.",
+      "certainty": "debated",
+      "refs": ["1Tim 1:1-2"],
+      "sources": [
+        "wikipedia-first-epistle-to-timothy",
+        "wikipedia-pastoral-epistles",
+        "wikipedia-authorship-of-the-pauline-epistles"
+      ],
+      "positions": [
+        {
+          "label": "Paul wrote it",
+          "text": "The letter says it is from Paul, and Irenaeus, about 180, names Paul as its author. Defenders such as Stanley Porter and Ray Van Neste argue that the new words fit a new subject and new readers: close co-workers rather than young churches. They place it after a release from Paul's first Roman imprisonment, in a later stage of his work that Acts does not cover.",
+          "sources": [
+            "wikipedia-first-epistle-to-timothy",
+            "wikipedia-authorship-of-the-pauline-epistles",
+            "wikipedia-pastoral-epistles"
+          ]
+        },
+        {
+          "label": "A follower wrote it after Paul's death",
+          "text": "Since Friedrich Schleiermacher in 1807, critics have pointed to some 306 words Paul does not use in his undisputed letters, to church offices that look later than Paul's day, and to journeys that do not fit Acts. P. N. Harrison argued this in 1921. Many scholars now date it from the late first century to the middle of the second.",
+          "sources": [
+            "wikipedia-first-epistle-to-timothy",
+            "wikipedia-pastoral-epistles",
+            "wikipedia-authorship-of-the-pauline-epistles"
+          ]
+        },
+        {
+          "label": "Paul through a secretary or a close follower",
+          "text": "Some take a middle view: Paul's own notes or instructions were shaped into this letter by a trusted helper, which could explain both the Pauline voice and the unusual vocabulary. Paul is known to have used secretaries for his letters.",
+          "sources": [
+            "wikipedia-authorship-of-the-pauline-epistles",
+            "wikipedia-pastoral-epistles"
+          ]
+        }
+      ]
+    },
+    "audience": {
+      "text": "Timothy, Paul's younger helper, whom Paul calls his true child in the faith. Through him the letter also speaks to the church in Ephesus, a great port city in the Roman province of Asia and home of the famous temple of Artemis.",
+      "certainty": "scripture",
+      "refs": ["1Tim 1:2-3", "1Tim 4:12"],
+      "sources": ["wikipedia-ephesus", "wikipedia-temple-of-artemis"]
+    },
+    "setting": {
+      "text": "Paul has gone on to Macedonia and left Timothy behind in Ephesus. Some teachers there have turned to myths, endless family trees and arguments about the law. Paul writes so Timothy will know how people should behave in God's household until Paul comes.",
+      "certainty": "scripture",
+      "refs": ["1Tim 1:3-7", "1Tim 3:14-15"],
+      "sources": ["wikipedia-first-epistle-to-timothy"]
+    },
+    "date": {
+      "text": "If Paul wrote it, it likely comes from the last years of his life, about 62 to 64, after a release from prison in Rome. Scholars who think a follower wrote it usually place it between the late first century and about 140.",
+      "certainty": "debated",
+      "refs": ["1Tim 1:3"],
+      "sources": [
+        "wikipedia-first-epistle-to-timothy",
+        "wikipedia-pastoral-epistles"
+      ],
+      "positions": [
+        {
+          "label": "About 62 to 64",
+          "text": "Those who hold that Paul wrote it place it between a first and a second imprisonment in Rome, when he traveled again in the eastern Mediterranean.",
+          "sources": [
+            "wikipedia-first-epistle-to-timothy",
+            "wikipedia-authorship-of-the-pauline-epistles"
+          ]
+        },
+        {
+          "label": "Late first to middle second century",
+          "text": "Many critical scholars date it between about 90 and 140. Hans von Campenhausen and others even suggested that Polycarp of Smyrna wrote it, about 140.",
+          "sources": ["wikipedia-first-epistle-to-timothy"]
+        }
+      ]
+    },
+    "manuscripts": {
+      "text": "Papyrus 46, from about 200, holds most of Paul's letters but not 1 and 2 Timothy or Titus. A papyrus fragment from Oxyrhynchus (Papyrus 133) and Codex Sinaiticus, both from the 300s, are among the oldest copies, followed by Codex Alexandrinus in the 400s.",
+      "certainty": "consensus",
+      "sources": [
+        "wikipedia-first-epistle-to-timothy",
+        "wikipedia-pastoral-epistles",
+        "wikipedia-papyrus-46",
+        "wikipedia-codex-sinaiticus"
+      ]
+    }
+  },
+  "storyPlace": "early-church",
+  "readingMinutes": 15,
+  "arcs": [
+    {
+      "id": "stay-on-at-ephesus",
+      "title": "Stay on at Ephesus",
+      "range": "1Tim 1",
+      "summary": "Paul tells Timothy to stay in Ephesus and stop teachers who chase myths and family trees. He remembers his own past as the worst of sinners, shown mercy, and charges Timothy to fight the good fight."
+    },
+    {
+      "id": "gods-household",
+      "title": "God's household",
+      "range": "1Tim 2-3",
+      "summary": "Paul sets out how the church should pray and worship, and what kind of people should lead it as overseers and deacons. He ends with a short hymn about the mystery of godliness."
+    },
+    {
+      "id": "a-good-servant",
+      "title": "A good servant",
+      "range": "1Tim 4-6",
+      "summary": "Paul tells Timothy to train himself for godliness and not let anyone look down on his youth. He gives rules for widows, elders and slaves, warns that the love of money is a root of all kinds of evil, and charges Timothy to guard what was entrusted to him."
+    }
+  ],
+  "tags": {
+    "passages": ["1Tim 1-6"],
+    "people": ["paul", "timothy", "jesus", "adam", "eve", "hymenaeus", "satan"],
+    "places": ["ephesus", "macedonia"],
+    "themes": ["faith", "discipleship", "love", "law", "grace"],
+    "time": {
+      "from": 62,
+      "to": 140,
+      "certainty": "debated",
+      "sources": [
+        "wikipedia-first-epistle-to-timothy",
+        "wikipedia-pastoral-epistles"
+      ],
+      "note": "About 62 to 64 if Paul wrote it; between the late first century and about 140 if a follower did."
+    }
+  },
+  "status": "draft"
+}

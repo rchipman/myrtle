@@ -1,0 +1,25 @@
+{
+  "id": "enrolled-widow",
+  "kind": "custom",
+  "term": "list of widows",
+  "forms": ["enrolled widow", "enrolled widows"],
+  "summary": "The church in Ephesus kept a list of widows it supported. To be enrolled, a widow had to be at least sixty and known for good deeds.",
+  "body": [
+    "Widows in the Roman world often had no income of their own. From its first days the church shared food with widows (Acts 6:1). In 1 Timothy, Paul says a widow could be enrolled if she was at least sixty, had been faithful to her husband and was known for good deeds.",
+    "Younger widows, Paul says, should marry again and run their homes. John Chrysostom noticed that age alone was not enough: “It is not her own doing that she is threescore years old.” In later centuries, an order of widows served in some churches."
+  ],
+  "refs": ["1Tim 5:3-16", "Acts 6:1", "Acts 9:39"],
+  "claims": [
+    {
+      "text": "Paul says a widow should be enrolled if she is at least sixty years old, the wife of one husband and well known for good deeds.",
+      "certainty": "scripture",
+      "refs": ["1Tim 5:9-10"]
+    },
+    {
+      "text": "Chrysostom observed that being sixty was no merit in itself, so Paul also looked at a widow's good works.",
+      "certainty": "consensus",
+      "sources": ["chrysostom-homily-14-1-timothy"]
+    }
+  ],
+  "status": "draft"
+}
