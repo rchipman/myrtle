@@ -1,0 +1,50 @@
+{
+  "id": "michael-and-enoch-quiz",
+  "idea": "michael-and-enoch",
+  "book": "jude",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What did Michael dispute with the devil about?",
+      "choices": [
+        "The throne of David",
+        "The ark of the covenant",
+        "The tablets of the law",
+        "The body of Moses"
+      ],
+      "answer": 3,
+      "explanation": "“when he disputed with the devil over the body of Moses”",
+      "ref": "Jude 1:9",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What did Michael say to the devil?",
+      "choices": [
+        "Get behind me!",
+        "The Lord rebuke you!",
+        "Depart from here!",
+        "You are already judged!"
+      ],
+      "answer": 1,
+      "explanation": "“but said, “The Lord rebuke you!””",
+      "ref": "Jude 1:9",
+      "page": 1
+    },
+    {
+      "id": "q3",
+      "prompt": "How does Jude describe Enoch?",
+      "choices": [
+        "The seventh from Adam",
+        "The father of Noah",
+        "The first prophet",
+        "The brother of Seth"
+      ],
+      "answer": 0,
+      "explanation": "“Enoch, the seventh from Adam, also prophesied about them”",
+      "ref": "Jude 1:14",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

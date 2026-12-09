@@ -1,0 +1,61 @@
+{
+  "kind": "person",
+  "id": "jude",
+  "name": "Jude",
+  "say": {
+    "respell": "JOOD"
+  },
+  "original": {
+    "lang": "greek",
+    "text": "Ἰούδας",
+    "translit": "Ioudas"
+  },
+  "aliases": ["Judas, the Lord's brother"],
+  "placeholder": "man-first-century",
+  "summary": "The writer of the short letter of Jude, who calls himself a servant of Jesus Christ and a brother of James. Most readers take him to be Judas, one of the brothers of Jesus named in the Gospels.",
+  "claims": [
+    {
+      "text": "The letter's writer calls himself Jude, a servant of Jesus Christ and a brother of James.",
+      "certainty": "scripture",
+      "refs": ["Jude 1:1"]
+    },
+    {
+      "text": "The people of Nazareth named James, Joses, Judas and Simon as Jesus' brothers.",
+      "certainty": "scripture",
+      "refs": ["Mark 6:3", "Matt 13:55"]
+    },
+    {
+      "text": "Hegesippus, as quoted by Eusebius, said that two grandsons of Jude, the Lord's brother, were brought before the emperor Domitian. They showed him their work-hardened hands, and he let them go.",
+      "certainty": "tradition",
+      "sources": ["eusebius-church-history-3-20"]
+    },
+    {
+      "text": "Which Jude wrote the letter is debated.",
+      "certainty": "debated",
+      "sources": ["wikipedia-epistle-of-jude"],
+      "positions": [
+        {
+          "label": "The brother of Jesus",
+          "text": "Most readers take the writer to be Judas, brother of James and of Jesus (Mark 6:3), as Richard Bauckham has argued.",
+          "sources": ["wikipedia-epistle-of-jude"]
+        },
+        {
+          "label": "The apostle Jude",
+          "text": "Older Catholic tradition identified him with the apostle “Judas son of James” (Luke 6:16), also called Thaddeus.",
+          "sources": ["wikipedia-epistle-of-jude", "jerome-lives-4-jude"]
+        },
+        {
+          "label": "A later writer",
+          "text": "Some scholars think the letter was written later in his name.",
+          "sources": ["wikipedia-epistle-of-jude"]
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "passages": ["Jude 1:1", "Mark 6:3"],
+    "people": ["james-brother-of-jesus", "jesus"],
+    "places": ["nazareth"]
+  },
+  "status": "draft"
+}

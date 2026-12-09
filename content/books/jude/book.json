@@ -1,0 +1,99 @@
+{
+  "id": "jude",
+  "osis": "Jude",
+  "title": "Jude",
+  "bigIdea": "Ungodly men have slipped into the church, Jude warns. Remember how God judged in the past. Fight for the faith, keep yourselves in God's love, and trust the One who keeps you from stumbling.",
+  "genre": "letters",
+  "context": {
+    "author": {
+      "text": "The writer calls himself “Jude, a servant of Jesus Christ and a brother of James.” Jude is the English form of Judas, a very common name. Which Jude this is has been argued since the early church.",
+      "certainty": "debated",
+      "refs": ["Jude 1:1", "Mark 6:3"],
+      "sources": ["wikipedia-epistle-of-jude"],
+      "positions": [
+        {
+          "label": "Jude, the brother of Jesus",
+          "text": "The Gospels name Judas among Jesus' brothers, with James (Mark 6:3). Most readers take “brother of James” to mean this Jude, who was too humble to call himself the Lord's brother. Richard Bauckham has argued this is likely.",
+          "sources": ["wikipedia-epistle-of-jude"]
+        },
+        {
+          "label": "Jude the apostle",
+          "text": "Luke lists an apostle called “Judas son of James,” or “brother of James” in older versions (Luke 6:16). Catholic tradition long identified the writer with this apostle, also called Thaddeus, and Jerome counted Jesus' brothers as his cousins.",
+          "sources": ["wikipedia-epistle-of-jude", "jerome-lives-4-jude"]
+        },
+        {
+          "label": "A later writer using his name",
+          "text": "Some scholars think a later Christian wrote in Jude's name, since the letter looks back on the apostles as figures of the past (verse 17) and its Greek is polished.",
+          "sources": ["wikipedia-epistle-of-jude"]
+        }
+      ]
+    },
+    "audience": {
+      "text": "The letter names no church or city. It is written to “those who are called, loved by God the Father, and kept in Jesus Christ.” Its use of Jewish stories and of the Book of Enoch suggests Jewish believers who knew those writings well.",
+      "certainty": "consensus",
+      "refs": ["Jude 1:1"],
+      "sources": ["wikipedia-epistle-of-jude"]
+    },
+    "setting": {
+      "text": "Certain men have slipped in among the believers unnoticed. They share the church's love feasts, but they turn God's grace into an excuse for immorality and reject authority. Jude urges his readers to fight for the faith and to keep themselves in God's love.",
+      "certainty": "scripture",
+      "refs": ["Jude 1:3-4", "Jude 1:12", "Jude 1:20-21"],
+      "sources": ["wikipedia-epistle-of-jude"]
+    },
+    "date": {
+      "text": "The letter gives no date, and estimates range from the 50s to the middle of the 100s.",
+      "certainty": "debated",
+      "sources": ["wikipedia-epistle-of-jude"],
+      "positions": [
+        {
+          "label": "Before about 70",
+          "text": "If Jude, the brother of Jesus, wrote it, it may come from about 50 to 70, before the temple fell.",
+          "sources": ["wikipedia-epistle-of-jude"]
+        },
+        {
+          "label": "About 90 to 110",
+          "text": "Many scholars, Bart Ehrman among them, place it near the end of the first century, since it looks back on the apostles and uses terms like those of the later letters.",
+          "sources": ["wikipedia-epistle-of-jude"]
+        },
+        {
+          "label": "About 150",
+          "text": "Those who read it as an attack on the Gnostics date it later still, though Bauckham replies that it would be a poor attack on them.",
+          "sources": ["wikipedia-epistle-of-jude"]
+        }
+      ]
+    },
+    "manuscripts": {
+      "text": "The oldest copy is in Papyrus 72, from about 300, bound together with 1 and 2 Peter. The letter was widely read by about 200, but Eusebius, about 325, still listed it among the disputed books, and the early Syriac Bible left it out.",
+      "certainty": "consensus",
+      "sources": [
+        "wikipedia-papyrus-72",
+        "wikipedia-epistle-of-jude",
+        "eusebius-church-history-2-23"
+      ]
+    }
+  },
+  "storyPlace": "early-church",
+  "readingMinutes": 4,
+  "arcs": [
+    {
+      "id": "contend-for-the-faith",
+      "title": "Contend for the faith",
+      "range": "Jude 1:1-25",
+      "summary": "Jude warns that ungodly men have crept into the church. He reminds his readers of God's judgments in the past and of the prophecies against such men. Then he urges them to build up their faith, keep themselves in God's love, show mercy, and praise the God who can keep them from stumbling."
+    }
+  ],
+  "tags": {
+    "passages": ["Jude 1:1-25"],
+    "people": ["jude", "james-brother-of-jesus", "jesus"],
+    "places": [],
+    "themes": ["faith", "love", "grace", "sin"],
+    "time": {
+      "from": 65,
+      "to": 110,
+      "certainty": "debated",
+      "sources": ["wikipedia-epistle-of-jude"],
+      "note": "The letter gives no date; estimates run from the 50s to about 150, with most near the end of the first century."
+    }
+  },
+  "status": "draft"
+}

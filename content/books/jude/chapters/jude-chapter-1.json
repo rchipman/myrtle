@@ -1,0 +1,42 @@
+{
+  "id": "jude-chapter-1",
+  "book": "jude",
+  "chapter": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "How did certain men get in among the believers?",
+      "choices": [
+        "They were sent by the apostles",
+        "They were elected as elders",
+        "They crept in unnoticed",
+        "They came with letters"
+      ],
+      "answer": 2,
+      "explanation": "“certain men have crept in among you unnoticed”",
+      "ref": "Jude 1:4"
+    },
+    {
+      "id": "q2",
+      "prompt": "Into whose error did the intruders rush for profit?",
+      "choices": ["Korah's", "Balaam's", "Cain's", "Judas's"],
+      "answer": 1,
+      "explanation": "“they have rushed for profit into the error of Balaam”",
+      "ref": "Jude 1:11"
+    },
+    {
+      "id": "q3",
+      "prompt": "What did the apostles say would come in the last times?",
+      "choices": [
+        "False messiahs",
+        "A great famine",
+        "A new temple",
+        "Scoffers"
+      ],
+      "answer": 3,
+      "explanation": "“In the last times there will be scoffers”",
+      "ref": "Jude 1:18"
+    }
+  ],
+  "status": "draft"
+}

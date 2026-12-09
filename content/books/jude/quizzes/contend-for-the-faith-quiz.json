@@ -1,0 +1,45 @@
+{
+  "id": "contend-for-the-faith-quiz",
+  "idea": "contend-for-the-faith",
+  "book": "jude",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Whose brother does Jude call himself?",
+      "choices": ["James", "Peter", "John", "Paul"],
+      "answer": 0,
+      "explanation": "“Jude, a servant of Jesus Christ and a brother of James”",
+      "ref": "Jude 1:1",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What does Jude urge his readers to contend for?",
+      "choices": [
+        "The land promised to Abraham",
+        "The leadership of the church",
+        "The faith entrusted once for all to the saints",
+        "The temple in Jerusalem"
+      ],
+      "answer": 2,
+      "explanation": "“contend earnestly for the faith entrusted once for all to the saints”",
+      "ref": "Jude 1:3",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "What do the men who crept in turn God's grace into?",
+      "choices": [
+        "A heavy burden",
+        "A new law",
+        "A secret teaching",
+        "A license for immorality"
+      ],
+      "answer": 3,
+      "explanation": "“They turn the grace of our God into a license for immorality”",
+      "ref": "Jude 1:4",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

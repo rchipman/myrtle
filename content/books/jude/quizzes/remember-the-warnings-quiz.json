@@ -1,0 +1,45 @@
+{
+  "id": "remember-the-warnings-quiz",
+  "idea": "remember-the-warnings",
+  "book": "jude",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Which cities does Jude hold up as an example of eternal fire?",
+      "choices": [
+        "Babylon and Nineveh",
+        "Sodom and Gomorrah",
+        "Tyre and Sidon",
+        "Jericho and Ai"
+      ],
+      "answer": 1,
+      "explanation": "“Sodom and Gomorrah and the cities around them”",
+      "ref": "Jude 1:7",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "Whose path have the intruders traveled, according to Jude?",
+      "choices": ["Cain's", "Abel's", "Noah's", "Enoch's"],
+      "answer": 0,
+      "explanation": "“They have traveled the path of Cain”",
+      "ref": "Jude 1:11",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "What does Jude call the intruders at the love feasts?",
+      "choices": [
+        "Lost sheep",
+        "Broken cisterns",
+        "Hidden reefs",
+        "Hungry wolves"
+      ],
+      "answer": 2,
+      "explanation": "“These men are hidden reefs in your love feasts”",
+      "ref": "Jude 1:12",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,115 @@
+{
+  "book": "jude",
+  "status": "draft",
+  "intro": "Jude was read in many churches by about 200, yet it stayed on the edge of the canon for two centuries, mostly because it quotes the Book of Enoch. Its closing doxology became one of the best-loved blessings in Christian worship.",
+  "entries": [
+    {
+      "id": "tertullian-enoch",
+      "era": "Church fathers",
+      "date": "about 200",
+      "who": "Tertullian",
+      "tradition": "Other",
+      "text": "Tertullian, a North African writer, treated Jude as an apostle's letter. He even used it to defend the Book of Enoch, which some rejected, because Jude quotes it.",
+      "quote": {
+        "text": "Enoch possesses a testimony in the Apostle Jude.",
+        "source": "tertullian-apparel-of-women-1",
+        "where": "On the Apparel of Women, book 1, chapter 3"
+      },
+      "sources": ["tertullian-apparel-of-women-1"]
+    },
+    {
+      "id": "muratorian-jude",
+      "era": "Church fathers",
+      "date": "about 200",
+      "who": "The Muratorian fragment",
+      "tradition": "Other",
+      "text": "This early list of books read in the churches includes the letter of Jude, along with two letters of John, while leaving out others such as Hebrews and James. Its date is debated.",
+      "sources": ["wikipedia-muratorian-fragment", "wikipedia-epistle-of-jude"]
+    },
+    {
+      "id": "origen-doubts",
+      "era": "Church fathers",
+      "date": "about 230",
+      "who": "Origen",
+      "tradition": "Other",
+      "text": "Origen of Alexandria used Jude with respect. He is also the first to say that some people doubted it. Those doubts would follow the letter for two hundred years.",
+      "sources": ["wikipedia-epistle-of-jude", "wikipedia-origen"]
+    },
+    {
+      "id": "eusebius-disputed-jude",
+      "era": "Church fathers",
+      "date": "about 325",
+      "who": "Eusebius of Caesarea",
+      "tradition": "Other",
+      "text": "Eusebius put Jude among the disputed books. Not many of the ancients mention it, he said, yet it was read publicly in very many churches. He also preserved the story of Jude's grandsons before the emperor Domitian.",
+      "quote": {
+        "text": "not many of the ancients have mentioned it, as is the case likewise with the epistle that bears the name of Jude",
+        "source": "eusebius-church-history-2-23",
+        "where": "Church History, book 2, chapter 23"
+      },
+      "sources": [
+        "eusebius-church-history-2-23",
+        "eusebius-church-history-3-20"
+      ]
+    },
+    {
+      "id": "athanasius-jude",
+      "era": "Church fathers",
+      "date": "about 367",
+      "who": "Athanasius of Alexandria",
+      "tradition": "Orthodox",
+      "text": "In his Easter letter of 367, Athanasius listed the 27 books of today's New Testament, with Jude among the seven general letters.",
+      "sources": ["athanasius-festal-letter-39"]
+    },
+    {
+      "id": "jerome-rejected-by-many",
+      "era": "Late antiquity",
+      "date": "about 392",
+      "who": "Jerome",
+      "tradition": "Catholic",
+      "text": "Jerome said many had rejected Jude because it quotes the Book of Enoch. But he judged that the letter had earned its place by long use, and he kept it in his Latin Bible.",
+      "quote": {
+        "text": "because in it he quotes from the apocryphal Book of Enoch it is rejected by many",
+        "source": "jerome-lives-4-jude",
+        "where": "Lives of Illustrious Men, chapter 4"
+      },
+      "sources": ["jerome-lives-4-jude"]
+    },
+    {
+      "id": "peshitta-leaves-out",
+      "era": "Late antiquity",
+      "date": "about 400 to 500",
+      "who": "The Syriac Peshitta",
+      "tradition": "Orthodox",
+      "text": "The oldest copies of the Syriac Bible, used by churches across the East, do not include Jude, nor 2 Peter, 2 and 3 John or Revelation. Those books were added to Syriac Bibles later.",
+      "sources": ["wikipedia-epistle-of-jude"]
+    },
+    {
+      "id": "ethiopian-enoch",
+      "era": "Middle Ages",
+      "date": "about 500 onward",
+      "who": "The Ethiopian Orthodox church",
+      "tradition": "Orthodox",
+      "text": "The church of Ethiopia kept 1 Enoch in its Bible, and the book survives whole only in Ge'ez, the church's old language. For these readers, Jude quotes a book of their own Scripture.",
+      "sources": ["wikipedia-book-of-enoch"]
+    },
+    {
+      "id": "luther-disputed",
+      "era": "Reformation",
+      "date": "about 1522",
+      "who": "Martin Luther",
+      "tradition": "Protestant",
+      "text": "Luther counted Hebrews, James, Jude and Revelation as disputed books. He kept them in his German New Testament of 1522 but placed them together at the end, to be read in the light of the others.",
+      "sources": ["wikipedia-luthers-canon"]
+    },
+    {
+      "id": "bauckham-relatives",
+      "era": "Modern",
+      "date": "about 1990",
+      "who": "Richard Bauckham",
+      "tradition": "Protestant",
+      "text": "The British scholar Richard Bauckham argued that Jude, the brother of Jesus, could well have written it. He read it as an early, skillful letter from Jewish believers, not an attack on later Gnostics.",
+      "sources": ["wikipedia-epistle-of-jude"]
+    }
+  ]
+}
