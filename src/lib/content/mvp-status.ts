@@ -660,6 +660,12 @@ export const AUDIT: readonly {
     summary:
       "Every page carried the whole journey catalog (about 460 KB) for the header badge; it now loads once per visit from /api/journey, so a page like /beyond fell from 643 KB to 141 KB. The art page no longer downloads all 164 full-size scene images up front (16 MB); each loads when opened. Small medallions use a new 192px file instead of the 640px one (1.7 MB for all 217, against 12 MB). Production builds read the content once instead of once per page. My Journey loads its review questions and card faces only on the sections that use them: /journey fell from 2.9 MB to 156 KB.",
   },
+  {
+    date: "2026-12-09",
+    title: "Atlas panels from the one sheets",
+    summary:
+      "A place's panel on the Atlas now shows the same short lines as its glossary hover card (Then, Today, Known for) and links to its glossary page, so the facts are written once. Powers will work the same way: each empire gets a glossary sheet of type power (Assyria has one) instead of the separate powers file planned on 2026-12-07.",
+  },
 ];
 
 export const NEEDS_ROB = [

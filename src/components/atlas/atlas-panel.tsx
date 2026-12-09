@@ -6,6 +6,7 @@
  * stops in order to step through; or a moment of an era's own timeline, its
  * recap and places. On phones either one is a sheet over the lower map.
  */
+import { HoverFacts } from "@/components/myrtle/hover-facts";
 import { ArtSwap } from "@/components/myrtle/art-swap";
 import Link from "next/link";
 import {
@@ -422,6 +423,7 @@ export function PlaceDetail({
       <p className="mt-(--space-3) font-reading text-[1.0625rem] leading-relaxed text-ink">
         {p.summary}
       </p>
+      <HoverFacts facts={p.facts} className="mt-(--space-3) type-ui-body" />
       {p.original && <OriginalName original={p.original} className="mt-2" />}
       {ruled && <RuledBy {...ruled} onPower={onPower} />}
       {p.appears.length > 0 && (
@@ -448,10 +450,10 @@ export function PlaceDetail({
         </>
       )}
       <Link
-        href={`/glossary#place-${p.id}`}
+        href={p.sheet.href}
         className="mt-(--space-4) inline-flex items-center gap-1 type-ui-caption text-ink underline decoration-rule-strong underline-offset-4 hover:decoration-ink"
       >
-        In the glossary
+        {p.sheet.full ? "Read the full sheet" : "In the glossary"}
         <ArrowRight aria-hidden className="size-3.5" />
       </Link>
     </>

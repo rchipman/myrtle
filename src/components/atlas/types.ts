@@ -27,6 +27,8 @@ export type AtlasPlace = EntityView & {
   /** Absent when no one knows where it was (Eden). */
   at?: { lat: number; lon: number; confidence: LocationConfidence };
   appears: { href: string; title: string; book: string; era: EraId }[];
+  /** Its glossary page; `full` when the one sheet has more than the summary. */
+  sheet: { href: string; full: boolean };
 };
 
 export const CONFIDENCE_LABEL: Record<LocationConfidence, string> = {

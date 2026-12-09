@@ -5,6 +5,8 @@
  * only; the page hands it to the map.
  */
 import "server-only";
+import { glossaryKey } from "./glossary";
+import { hasSheet, hoverFacts } from "./content/one-sheet-view";
 import landscapes from "../../data/atlas/landscapes.json";
 
 /** The land around a place and what stands there (data/atlas/landscapes.json). */
@@ -68,6 +70,13 @@ export function atlasPlaces(): AtlasPlace[] {
     .entities.filter(isVisible)
     .flatMap((e) => (e.kind === "place" ? [e as Place] : []))
     .map((p) => ({
+      // the one sheet's short lines, as the hover cards show them, so the
+      // panel and the glossary say the same thing (Rob, 2026-12-09)
+      ...((f) => (f.length > 0 ? { facts: f } : {}))(hoverFacts(p)),
+      sheet: {
+        href: `/glossary/${glossaryKey("place", p.id)}`,
+        full: hasSheet(p),
+      },
       id: p.id,
       kind: "place" as const,
       ...land(p.id),
