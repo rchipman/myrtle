@@ -6,8 +6,8 @@
     {
       "id": "q1",
       "prompt": "What is the prayer of Habakkuk set according to?",
-      "choices": ["Selah", "Shigionoth", "Gittith", "Alamoth"],
-      "answer": 1,
+      "choices": ["Selah", "Alamoth", "Gittith", "Shigionoth"],
+      "answer": 3,
       "explanation": "according to Shigionoth",
       "ref": "Hab 3:1"
     },
@@ -22,8 +22,8 @@
     {
       "id": "q3",
       "prompt": "What does God make Habakkuk walk upon?",
-      "choices": ["The waters", "The heights", "The road", "The ramparts"],
-      "answer": 1,
+      "choices": ["The heights", "The waters", "The road", "The ramparts"],
+      "answer": 0,
       "explanation": "He makes me walk upon the heights",
       "ref": "Hab 3:19"
     }

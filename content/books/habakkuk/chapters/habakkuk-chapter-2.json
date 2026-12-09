@@ -7,12 +7,12 @@
       "id": "q1",
       "prompt": "Why should Habakkuk wait for the vision even if it lingers?",
       "choices": [
-        "It will surely come",
         "It is only a dream",
+        "It will surely come",
         "It is for another prophet",
         "It has been canceled"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "since it will surely come and will not delay",
       "ref": "Hab 2:3"
     },
@@ -32,8 +32,8 @@
     {
       "id": "q3",
       "prompt": "What does the idol have none of?",
-      "choices": ["Gold", "Breath", "Wood", "Silver"],
-      "answer": 1,
+      "choices": ["Gold", "Wood", "Breath", "Silver"],
+      "answer": 2,
       "explanation": "yet there is no breath in it at all",
       "ref": "Hab 2:19"
     }

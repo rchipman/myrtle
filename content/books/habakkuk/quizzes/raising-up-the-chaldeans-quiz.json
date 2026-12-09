@@ -7,12 +7,12 @@
       "id": "q1",
       "prompt": "Which nation does God say he is raising up?",
       "choices": [
-        "The Assyrians",
-        "The Egyptians",
         "The Chaldeans",
+        "The Egyptians",
+        "The Assyrians",
         "The Medes"
       ],
-      "answer": 2,
+      "answer": 0,
       "explanation": "For behold, I am raising up the Chaldeans",
       "ref": "Hab 1:6",
       "page": 1
@@ -20,8 +20,8 @@
     {
       "id": "q2",
       "prompt": "What are their horses swifter than?",
-      "choices": ["Eagles", "Leopards", "Lions", "Gazelles"],
-      "answer": 1,
+      "choices": ["Eagles", "Lions", "Leopards", "Gazelles"],
+      "answer": 2,
       "explanation": "Their horses are swifter than leopards",
       "ref": "Hab 1:8",
       "page": 2
@@ -30,12 +30,12 @@
       "id": "q3",
       "prompt": "What do the Chaldeans do at every fortress?",
       "choices": [
-        "They laugh at it",
+        "They burn it",
         "They flee from it",
         "They bow to it",
-        "They burn it"
+        "They laugh at it"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "They laugh at every fortress",
       "ref": "Hab 1:10",
       "page": 2
@@ -43,8 +43,8 @@
     {
       "id": "q4",
       "prompt": "Who later quoted God's words from Habakkuk 1:5?",
-      "choices": ["Peter", "Stephen", "Paul", "James"],
-      "answer": 2,
+      "choices": ["Peter", "Paul", "Stephen", "James"],
+      "answer": 1,
       "explanation": "For I am doing a work in your days that you would never believe, even if someone told you.",
       "ref": "Acts 13:41",
       "page": 3

@@ -6,8 +6,8 @@
     {
       "id": "q1",
       "prompt": "What does Habakkuk say God's eyes are too pure to do?",
-      "choices": ["Weep", "Look upon evil", "Sleep", "Close"],
-      "answer": 1,
+      "choices": ["Look upon evil", "Weep", "Sleep", "Close"],
+      "answer": 0,
       "explanation": "Your eyes are too pure to look upon evil",
       "ref": "Hab 1:13",
       "page": 1
@@ -15,8 +15,8 @@
     {
       "id": "q2",
       "prompt": "What does the foe burn incense to?",
-      "choices": ["His sword", "His fishing net", "His chariot", "His king"],
-      "answer": 1,
+      "choices": ["His sword", "His chariot", "His fishing net", "His king"],
+      "answer": 2,
       "explanation": "burns incense to his fishing net",
       "ref": "Hab 1:16",
       "page": 1
@@ -27,10 +27,10 @@
       "choices": [
         "In the temple",
         "By the river",
-        "On the ramparts",
-        "In the desert"
+        "In the desert",
+        "On the ramparts"
       ],
-      "answer": 2,
+      "answer": 3,
       "explanation": "station myself on the ramparts",
       "ref": "Hab 2:1",
       "page": 2

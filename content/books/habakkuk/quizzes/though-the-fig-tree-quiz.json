@@ -7,12 +7,12 @@
       "id": "q1",
       "prompt": "What does Habakkuk say he must wait patiently for?",
       "choices": [
-        "The harvest",
         "The day of distress",
+        "The harvest",
         "The king's return",
         "A sign from heaven"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "Yet I must wait patiently for the day of distress",
       "ref": "Hab 3:16",
       "page": 1
@@ -31,11 +31,11 @@
       "prompt": "What will Habakkuk do even if everything fails?",
       "choices": [
         "Move away",
-        "Exult in the LORD",
+        "Rebuild the farm",
         "Fast and mourn",
-        "Rebuild the farm"
+        "Exult in the LORD"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "yet I will exult in the LORD",
       "ref": "Hab 3:18",
       "page": 2

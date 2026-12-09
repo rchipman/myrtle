@@ -6,8 +6,8 @@
     {
       "id": "q1",
       "prompt": "How many times does the taunt song say woe?",
-      "choices": ["Three", "Five", "Seven", "Ten"],
-      "answer": 1,
+      "choices": ["Five", "Three", "Seven", "Ten"],
+      "answer": 0,
       "explanation": "Woe to him who amasses what is not his",
       "ref": "Hab 2:6",
       "page": 1
@@ -15,8 +15,8 @@
     {
       "id": "q2",
       "prompt": "What will cry out from the wall?",
-      "choices": ["The watchmen", "The stones", "The birds", "The children"],
-      "answer": 1,
+      "choices": ["The watchmen", "The birds", "The stones", "The children"],
+      "answer": 2,
       "explanation": "For the stones will cry out from the wall",
       "ref": "Hab 2:11",
       "page": 2
@@ -26,11 +26,11 @@
       "prompt": "The earth will be filled with the knowledge of the glory of the LORD as what?",
       "choices": [
         "The stars fill the sky",
-        "The waters cover the sea",
+        "Grass covers the hills",
         "The sun lights the day",
-        "Grass covers the hills"
+        "The waters cover the sea"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "as the waters cover the sea",
       "ref": "Hab 2:14",
       "page": 3

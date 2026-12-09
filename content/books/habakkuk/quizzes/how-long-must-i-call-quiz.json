@@ -6,8 +6,8 @@
     {
       "id": "q1",
       "prompt": "What does Habakkuk call his message in the first verse?",
-      "choices": ["A song", "A burden", "A riddle", "A letter"],
-      "answer": 1,
+      "choices": ["A burden", "A song", "A riddle", "A letter"],
+      "answer": 0,
       "explanation": "This is the burden that Habakkuk the prophet received in a vision",
       "ref": "Hab 1:1",
       "page": 3
@@ -26,11 +26,11 @@
       "prompt": "What does Habakkuk say has happened to the law?",
       "choices": [
         "It is lost",
-        "It is paralyzed",
+        "It is forgotten",
         "It is rewritten",
-        "It is forgotten"
+        "It is paralyzed"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "Therefore the law is paralyzed, and justice never goes forth.",
       "ref": "Hab 1:4",
       "page": 2
@@ -38,8 +38,8 @@
     {
       "id": "q4",
       "prompt": "Who hem in the righteous?",
-      "choices": ["The priests", "The Egyptians", "The wicked", "The prophets"],
-      "answer": 2,
+      "choices": ["The priests", "The wicked", "The Egyptians", "The prophets"],
+      "answer": 1,
       "explanation": "For the wicked hem in the righteous",
       "ref": "Hab 1:4",
       "page": 2

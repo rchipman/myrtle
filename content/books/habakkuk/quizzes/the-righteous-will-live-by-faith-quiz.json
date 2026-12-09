@@ -6,8 +6,8 @@
     {
       "id": "q1",
       "prompt": "According to Habakkuk 2:4, how will the righteous live?",
-      "choices": ["By strength", "By faith", "By wisdom", "By the sword"],
-      "answer": 1,
+      "choices": ["By faith", "By strength", "By wisdom", "By the sword"],
+      "answer": 0,
       "explanation": "but the righteous will live by faith",
       "ref": "Hab 2:4",
       "page": 1
@@ -24,8 +24,8 @@
     {
       "id": "q3",
       "prompt": "Which New Testament book quotes this line along with Galatians and Hebrews?",
-      "choices": ["Romans", "Acts", "James", "Revelation"],
-      "answer": 0,
+      "choices": ["Revelation", "Acts", "James", "Romans"],
+      "answer": 3,
       "explanation": "just as it is written: “The righteous will live by faith.”",
       "ref": "Rom 1:17",
       "page": 3
@@ -33,8 +33,8 @@
     {
       "id": "q4",
       "prompt": "Which word best fits the Hebrew emunah besides faith?",
-      "choices": ["Faithfulness", "Wisdom", "Strength", "Silence"],
-      "answer": 0,
+      "choices": ["Wisdom", "Faithfulness", "Strength", "Silence"],
+      "answer": 1,
       "explanation": "the righteous will live by faith",
       "ref": "Hab 2:4",
       "page": 2

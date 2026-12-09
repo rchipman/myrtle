@@ -6,8 +6,8 @@
     {
       "id": "q1",
       "prompt": "What does Habakkuk ask God to remember in his wrath?",
-      "choices": ["His promise", "Mercy", "Jerusalem", "The temple"],
-      "answer": 1,
+      "choices": ["Mercy", "His promise", "Jerusalem", "The temple"],
+      "answer": 0,
       "explanation": "In Your wrath, remember mercy!",
       "ref": "Hab 3:2",
       "page": 1
@@ -15,8 +15,8 @@
     {
       "id": "q2",
       "prompt": "Where does the Holy One come from?",
-      "choices": ["Mount Zion", "Mount Paran", "Mount Carmel", "Mount Hermon"],
-      "answer": 1,
+      "choices": ["Mount Zion", "Mount Carmel", "Mount Paran", "Mount Hermon"],
+      "answer": 2,
       "explanation": "and the Holy One from Mount Paran",
       "ref": "Hab 3:3",
       "page": 2
@@ -24,8 +24,8 @@
     {
       "id": "q3",
       "prompt": "Whose curtains were trembling?",
-      "choices": ["Moab's", "Midian's", "Egypt's", "Assyria's"],
-      "answer": 1,
+      "choices": ["Moab's", "Assyria's", "Egypt's", "Midian's"],
+      "answer": 3,
       "explanation": "the curtains of Midian were trembling",
       "ref": "Hab 3:7",
       "page": 2
@@ -33,8 +33,8 @@
     {
       "id": "q4",
       "prompt": "What stood still at the flash of God's arrows?",
-      "choices": ["The rivers", "The armies", "Sun and moon", "The mountains"],
-      "answer": 2,
+      "choices": ["The rivers", "Sun and moon", "The armies", "The mountains"],
+      "answer": 1,
       "explanation": "Sun and moon stood still in their places",
       "ref": "Hab 3:11",
       "page": 3
