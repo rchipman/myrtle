@@ -339,6 +339,64 @@
       "sourceUrl": "https://archive.org/details/freepd",
       "year": 2020,
       "note": "three-minute excerpt, faded at the ends; levelled to -16 LUFS"
+    },
+    "wandering": {
+      "kind": "music",
+      "src": "/audio/beds/music-cold-journey.mp3",
+      "title": "Cold Journey",
+      "credit": "Alexander Nakarada",
+      "license": "CC0",
+      "sourceUrl": "https://archive.org/details/freepd",
+      "year": 2017,
+      "note": "three-minute excerpt, faded at the ends; levelled to -16 LUFS"
+    },
+    "revolt": {
+      "kind": "music",
+      "src": "/audio/beds/music-desert-conflict.mp3",
+      "title": "Desert Conflict",
+      "credit": "FreePD.com",
+      "license": "CC0",
+      "sourceUrl": "https://archive.org/details/freepd",
+      "note": "levelled to -16 LUFS"
+    },
+    "balaam": {
+      "kind": "music",
+      "src": "/audio/beds/music-ancient-winds.mp3",
+      "title": "Ancient Winds",
+      "credit": "Kevin MacLeod",
+      "license": "CC0",
+      "sourceUrl": "https://archive.org/details/freepd",
+      "year": 2019,
+      "note": "three-minute excerpt, faded at the ends; levelled to -16 LUFS"
+    },
+    "hor": {
+      "kind": "music",
+      "src": "/audio/beds/music-lonely-mountain.mp3",
+      "title": "Lonely Mountain",
+      "credit": "FreePD.com",
+      "license": "CC0",
+      "sourceUrl": "https://archive.org/details/freepd",
+      "note": "three-minute excerpt, faded at the ends; levelled to -16 LUFS"
+    },
+    "secret": {
+      "kind": "music",
+      "src": "/audio/beds/music-hidden-truth.mp3",
+      "title": "Hidden Truth",
+      "credit": "Rafael Krux",
+      "license": "CC0",
+      "sourceUrl": "https://archive.org/details/freepd",
+      "year": 2018,
+      "note": "levelled to -16 LUFS"
+    },
+    "wind": {
+      "kind": "sound",
+      "src": "/audio/beds/sound-howling-wind.mp3",
+      "title": "Howling wind",
+      "credit": "Tvabutzku1234",
+      "license": "CC0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Howling_wind.ogg",
+      "gain": 0.7,
+      "note": "levelled to -16 LUFS"
     }
   },
   "chapters": {
@@ -1802,6 +1860,562 @@
       {
         "at": "30-34",
         "clip": "rite"
+      }
+    ],
+    "Num 1": [
+      {
+        "at": "1-46",
+        "clip": "gentle"
+      },
+      {
+        "at": "47-54",
+        "clip": "consecrated"
+      }
+    ],
+    "Num 2": [
+      {
+        "at": "1-34",
+        "clip": "nomadic"
+      }
+    ],
+    "Num 3": [
+      {
+        "at": "1-39",
+        "clip": "consecrated"
+      },
+      {
+        "at": "40-51",
+        "clip": "marked"
+      }
+    ],
+    "Num 4": [
+      {
+        "at": "1-49",
+        "clip": "peace"
+      }
+    ],
+    "Num 5": [
+      {
+        "at": "1-4",
+        "clip": "cleansing"
+      },
+      {
+        "at": "5-10",
+        "clip": "mercy"
+      },
+      {
+        "at": "11-31",
+        "clip": "secret"
+      }
+    ],
+    "Num 6": [
+      {
+        "at": "1-21",
+        "clip": "gentle"
+      },
+      {
+        "at": "22-27",
+        "clip": "promise"
+      }
+    ],
+    "Num 7": [
+      {
+        "at": "1-11",
+        "clip": "consecrated"
+      },
+      {
+        "at": "12-88",
+        "clip": "feast"
+      },
+      {
+        "at": "89",
+        "clip": "glory"
+      }
+    ],
+    "Num 8": [
+      {
+        "at": "1-4",
+        "clip": "glory"
+      },
+      {
+        "at": "5-26",
+        "clip": "cleansing"
+      }
+    ],
+    "Num 9": [
+      {
+        "at": "1-14",
+        "clip": "marked"
+      },
+      {
+        "at": "15-23",
+        "clip": "glory"
+      },
+      {
+        "at": "15-16",
+        "clip": "fire"
+      }
+    ],
+    "Num 10": [
+      {
+        "at": "1-10",
+        "clip": "rite"
+      },
+      {
+        "at": "11-28",
+        "clip": "journey"
+      },
+      {
+        "at": "29-32",
+        "clip": "promise"
+      },
+      {
+        "at": "33-36",
+        "clip": "wandering"
+      },
+      {
+        "at": "14-28",
+        "clip": "crowd"
+      }
+    ],
+    "Num 11": [
+      {
+        "at": "1-3",
+        "clip": "conflict"
+      },
+      {
+        "at": "4-9",
+        "clip": "revolt"
+      },
+      {
+        "at": "10-15",
+        "clip": "mourning"
+      },
+      {
+        "at": "16-30",
+        "clip": "glory"
+      },
+      {
+        "at": "31-35",
+        "clip": "plague"
+      },
+      {
+        "at": "1-3",
+        "clip": "fire"
+      },
+      {
+        "at": "4-9",
+        "clip": "crowd"
+      },
+      {
+        "at": "31-32",
+        "clip": "wind"
+      }
+    ],
+    "Num 12": [
+      {
+        "at": "1-9",
+        "clip": "conflict"
+      },
+      {
+        "at": "10-16",
+        "clip": "mercy"
+      }
+    ],
+    "Num 13": [
+      {
+        "at": "1-25",
+        "clip": "secret"
+      },
+      {
+        "at": "26-29",
+        "clip": "promise"
+      },
+      {
+        "at": "30-33",
+        "clip": "revolt"
+      }
+    ],
+    "Num 14": [
+      {
+        "at": "1-10",
+        "clip": "revolt"
+      },
+      {
+        "at": "11-19",
+        "clip": "vigil"
+      },
+      {
+        "at": "20-25",
+        "clip": "mercy"
+      },
+      {
+        "at": "26-38",
+        "clip": "wandering"
+      },
+      {
+        "at": "39-45",
+        "clip": "revolt"
+      },
+      {
+        "at": "1-10",
+        "clip": "crowd"
+      }
+    ],
+    "Num 15": [
+      {
+        "at": "1-31",
+        "clip": "peace"
+      },
+      {
+        "at": "32-36",
+        "clip": "conflict"
+      },
+      {
+        "at": "37-41",
+        "clip": "gentle"
+      },
+      {
+        "at": "35-36",
+        "clip": "crowd"
+      }
+    ],
+    "Num 16": [
+      {
+        "at": "1-19",
+        "clip": "revolt"
+      },
+      {
+        "at": "20-35",
+        "clip": "plague"
+      },
+      {
+        "at": "36-40",
+        "clip": "consecrated"
+      },
+      {
+        "at": "41-45",
+        "clip": "plague"
+      },
+      {
+        "at": "46-50",
+        "clip": "mercy"
+      },
+      {
+        "at": "1-3",
+        "clip": "crowd"
+      },
+      {
+        "at": "35",
+        "clip": "fire"
+      },
+      {
+        "at": "41-42",
+        "clip": "crowd"
+      }
+    ],
+    "Num 17": [
+      {
+        "at": "1-7",
+        "clip": "rite"
+      },
+      {
+        "at": "8-13",
+        "clip": "wonder"
+      }
+    ],
+    "Num 18": [
+      {
+        "at": "1-7",
+        "clip": "consecrated"
+      },
+      {
+        "at": "8-32",
+        "clip": "peace"
+      }
+    ],
+    "Num 19": [
+      {
+        "at": "1-10",
+        "clip": "rite"
+      },
+      {
+        "at": "11-22",
+        "clip": "cleansing"
+      },
+      {
+        "at": "5-6",
+        "clip": "fire"
+      }
+    ],
+    "Num 20": [
+      {
+        "at": "1",
+        "clip": "mourning"
+      },
+      {
+        "at": "2-5",
+        "clip": "revolt"
+      },
+      {
+        "at": "6-8",
+        "clip": "vigil"
+      },
+      {
+        "at": "9-13",
+        "clip": "wonder"
+      },
+      {
+        "at": "14-21",
+        "clip": "conflict"
+      },
+      {
+        "at": "22-29",
+        "clip": "hor"
+      },
+      {
+        "at": "2-5",
+        "clip": "crowd"
+      },
+      {
+        "at": "8-11",
+        "clip": "stream"
+      }
+    ],
+    "Num 21": [
+      {
+        "at": "1-3",
+        "clip": "conflict"
+      },
+      {
+        "at": "4-5",
+        "clip": "revolt"
+      },
+      {
+        "at": "6-7",
+        "clip": "plague"
+      },
+      {
+        "at": "8-9",
+        "clip": "mercy"
+      },
+      {
+        "at": "10-15",
+        "clip": "wandering"
+      },
+      {
+        "at": "16-20",
+        "clip": "nomadic"
+      },
+      {
+        "at": "21-35",
+        "clip": "conflict"
+      },
+      {
+        "at": "16-18",
+        "clip": "stream"
+      }
+    ],
+    "Num 22": [
+      {
+        "at": "1-6",
+        "clip": "conflict"
+      },
+      {
+        "at": "7-41",
+        "clip": "balaam"
+      }
+    ],
+    "Num 23": [
+      {
+        "at": "1-17",
+        "clip": "balaam"
+      },
+      {
+        "at": "18-24",
+        "clip": "promise"
+      },
+      {
+        "at": "25-30",
+        "clip": "balaam"
+      }
+    ],
+    "Num 24": [
+      {
+        "at": "1-9",
+        "clip": "wonder"
+      },
+      {
+        "at": "10-14",
+        "clip": "conflict"
+      },
+      {
+        "at": "15-19",
+        "clip": "glory"
+      },
+      {
+        "at": "20-25",
+        "clip": "balaam"
+      }
+    ],
+    "Num 25": [
+      {
+        "at": "1-9",
+        "clip": "plague"
+      },
+      {
+        "at": "10-13",
+        "clip": "peace"
+      },
+      {
+        "at": "14-18",
+        "clip": "conflict"
+      }
+    ],
+    "Num 26": [
+      {
+        "at": "1-51",
+        "clip": "gentle"
+      },
+      {
+        "at": "52-56",
+        "clip": "promise"
+      },
+      {
+        "at": "57-62",
+        "clip": "consecrated"
+      },
+      {
+        "at": "63-65",
+        "clip": "mourning"
+      }
+    ],
+    "Num 27": [
+      {
+        "at": "1-11",
+        "clip": "gentle"
+      },
+      {
+        "at": "12-14",
+        "clip": "hor"
+      },
+      {
+        "at": "15-23",
+        "clip": "consecrated"
+      }
+    ],
+    "Num 28": [
+      {
+        "at": "1-15",
+        "clip": "peace"
+      },
+      {
+        "at": "16-31",
+        "clip": "feast"
+      }
+    ],
+    "Num 29": [
+      {
+        "at": "1-6",
+        "clip": "feast"
+      },
+      {
+        "at": "7-11",
+        "clip": "consecrated"
+      },
+      {
+        "at": "12-40",
+        "clip": "feast"
+      }
+    ],
+    "Num 30": [
+      {
+        "at": "1-16",
+        "clip": "peace"
+      }
+    ],
+    "Num 31": [
+      {
+        "at": "1-24",
+        "clip": "revolt"
+      },
+      {
+        "at": "25-47",
+        "clip": "peace"
+      },
+      {
+        "at": "48-54",
+        "clip": "consecrated"
+      },
+      {
+        "at": "22-23",
+        "clip": "fire"
+      }
+    ],
+    "Num 32": [
+      {
+        "at": "1-5",
+        "clip": "gentle"
+      },
+      {
+        "at": "6-15",
+        "clip": "conflict"
+      },
+      {
+        "at": "16-42",
+        "clip": "nomadic"
+      }
+    ],
+    "Num 33": [
+      {
+        "at": "1-4",
+        "clip": "marked"
+      },
+      {
+        "at": "5-37",
+        "clip": "wandering"
+      },
+      {
+        "at": "38-39",
+        "clip": "hor"
+      },
+      {
+        "at": "40-49",
+        "clip": "wandering"
+      },
+      {
+        "at": "50-56",
+        "clip": "vigil"
+      },
+      {
+        "at": "9-36",
+        "clip": "wind"
+      }
+    ],
+    "Num 34": [
+      {
+        "at": "1-15",
+        "clip": "promise"
+      },
+      {
+        "at": "16-29",
+        "clip": "gentle"
+      }
+    ],
+    "Num 35": [
+      {
+        "at": "1-8",
+        "clip": "consecrated"
+      },
+      {
+        "at": "9-34",
+        "clip": "mercy"
+      }
+    ],
+    "Num 36": [
+      {
+        "at": "1-13",
+        "clip": "promise"
       }
     ]
   }
