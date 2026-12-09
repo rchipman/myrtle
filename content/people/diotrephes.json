@@ -1,0 +1,55 @@
+{
+  "kind": "person",
+  "id": "diotrephes",
+  "name": "Diotrephes",
+  "say": {
+    "respell": "dy-OT-ruh-feez"
+  },
+  "original": {
+    "lang": "greek",
+    "text": "Διοτρεφής",
+    "translit": "Diotrephēs"
+  },
+  "placeholder": "man-first-century",
+  "summary": "A church leader in 3 John who “loves to be first.” He would not accept the elder's letter, refused to host the travelling brothers and put out of the church those who did.",
+  "claims": [
+    {
+      "text": "The elder says Diotrephes loves to be first, will not accept his instruction, slanders him, refuses to welcome the brothers and puts out of the church those who want to.",
+      "certainty": "scripture",
+      "refs": ["3John 1:9-10"]
+    },
+    {
+      "text": "His name means “nourished by Zeus,” and it was not a common name.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-diotrephes"]
+    },
+    {
+      "text": "Scholars disagree about what Diotrephes was and why he resisted the elder.",
+      "certainty": "debated",
+      "sources": ["van-der-watt-hospitality-3-john", "wikipedia-diotrephes"],
+      "positions": [
+        {
+          "label": "An early local bishop",
+          "text": "Adolf von Harnack, in 1897, saw a clash between travelling missionaries and leaders rooted in one church, and called Diotrephes the first local bishop whose name we know.",
+          "sources": ["van-der-watt-hospitality-3-john", "wikipedia-diotrephes"]
+        },
+        {
+          "label": "A fight over teaching",
+          "text": "Walter Bauer saw Diotrephes as a heretic. Ernst Käsemann, in 1951, turned it around: Diotrephes was the traditional believer who put the elder out.",
+          "sources": ["van-der-watt-hospitality-3-john"]
+        },
+        {
+          "label": "A host's power play",
+          "text": "Abraham Malherbe, in 1977, argued that Diotrephes need not have been a bishop at all. As host of the house church, he could shut his door on the elder's people and press others to do the same.",
+          "sources": ["van-der-watt-hospitality-3-john"]
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "passages": ["3John 1:9-10"],
+    "people": ["gaius-3john-1-1", "john-son-of-zebedee"],
+    "places": []
+  },
+  "status": "draft"
+}

@@ -1,0 +1,45 @@
+{
+  "id": "diotrephes-who-loves-to-be-first-quiz",
+  "idea": "diotrephes-who-loves-to-be-first",
+  "book": "3-john",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What does the elder say Diotrephes loves?",
+      "choices": ["Money", "To be first", "Long prayers", "The law of Moses"],
+      "answer": 1,
+      "explanation": "“Diotrephes, who loves to be first”",
+      "ref": "3John 1:9",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What does Diotrephes do to those who want to welcome the brothers?",
+      "choices": [
+        "Gives them a reward",
+        "Sends them to the elder",
+        "Writes them a letter",
+        "Puts them out of the church"
+      ],
+      "answer": 3,
+      "explanation": "“even putting them out of the church”",
+      "ref": "3John 1:10",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "What does the elder tell Gaius to imitate?",
+      "choices": [
+        "What is good",
+        "What Diotrephes does",
+        "What the Gentiles do",
+        "What the elders of old did"
+      ],
+      "answer": 0,
+      "explanation": "“do not imitate what is evil, but what is good”",
+      "ref": "3John 1:11",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

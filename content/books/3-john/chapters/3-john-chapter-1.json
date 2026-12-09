@@ -1,0 +1,42 @@
+{
+  "id": "3-john-chapter-1",
+  "book": "3-john",
+  "chapter": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What is the elder's greatest joy?",
+      "choices": [
+        "Hearing that his children walk in the truth",
+        "Seeing new churches built",
+        "Getting letters from friends",
+        "Visiting Gaius"
+      ],
+      "answer": 0,
+      "explanation": "“I have no greater joy than to hear that my children are walking in the truth”",
+      "ref": "3John 1:4"
+    },
+    {
+      "id": "q2",
+      "prompt": "On whose behalf did the brothers go out?",
+      "choices": ["Diotrephes", "The Name", "The Gentiles", "The emperor"],
+      "answer": 1,
+      "explanation": "“For they went out on behalf of the Name”",
+      "ref": "3John 1:7"
+    },
+    {
+      "id": "q3",
+      "prompt": "What does the elder hope to do soon?",
+      "choices": [
+        "Send Demetrius away",
+        "Write a longer letter",
+        "See Gaius and speak face to face",
+        "Go to Rome"
+      ],
+      "answer": 2,
+      "explanation": "“I hope to see you soon and speak with you face to face”",
+      "ref": "3John 1:14"
+    }
+  ],
+  "status": "draft"
+}

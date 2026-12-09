@@ -1,0 +1,107 @@
+{
+  "id": "3-john",
+  "osis": "3John",
+  "title": "3 John",
+  "bigIdea": "The elder writes to his friend Gaius. Keep welcoming the travelling teachers, he says. Diotrephes shuts them out, but Demetrius has a good name. Copy what is good.",
+  "genre": "letters",
+  "context": {
+    "author": {
+      "text": "The writer calls himself only “the elder.” His words and ideas are very close to 1 John, and most scholars think one person wrote all three letters of John. Christian tradition named him John the apostle, but early readers already disagreed about which John he was.",
+      "certainty": "debated",
+      "refs": ["3John 1:1", "2John 1:1"],
+      "sources": [
+        "wikipedia-third-epistle-of-john",
+        "wikipedia-johannine-epistles",
+        "jerome-lives-of-illustrious-men"
+      ],
+      "positions": [
+        {
+          "label": "John the apostle",
+          "text": "Christian tradition from the late 100s on credited the letters of John to the apostle, and by about 400 the churches accepted all three as his. If he wrote it, some ask why a church leader like Diotrephes would dare to defy him.",
+          "sources": [
+            "wikipedia-third-epistle-of-john",
+            "wikipedia-johannine-epistles"
+          ]
+        },
+        {
+          "label": "John the elder",
+          "text": "Eusebius, about 325, listed 2 and 3 John as disputed and wondered whether they were by the evangelist or another man of the same name. Jerome wrote that many credited them to John the presbyter, whose tomb was shown at Ephesus.",
+          "sources": [
+            "eusebius-church-history-3",
+            "jerome-lives-of-illustrious-men"
+          ]
+        },
+        {
+          "label": "A leader in John's circle",
+          "text": "Many modern scholars think “the elder” was a respected leader of a group of churches that looked back to John, writing near the end of the first century. Who he was is not settled.",
+          "sources": [
+            "wikipedia-second-epistle-of-john",
+            "wikipedia-johannine-epistles"
+          ]
+        }
+      ]
+    },
+    "audience": {
+      "text": "The letter goes to one man, “the beloved Gaius,” whom the elder may have brought to faith, since he counts him among his children. Gaius seems to have had a house large enough to host travellers. Nothing else is known of him for sure.",
+      "certainty": "scripture",
+      "refs": ["3John 1:1", "3John 1:4-5"],
+      "sources": ["wikipedia-third-epistle-of-john"]
+    },
+    "setting": {
+      "text": "Teachers sent out by the elder travel from church to church and depend on hosts. Gaius has welcomed them, but a leader named Diotrephes refuses them, ignores the elder's letter and puts out of the church those who take them in.",
+      "certainty": "scripture",
+      "refs": ["3John 1:5-10"],
+      "sources": ["wikipedia-third-epistle-of-john"]
+    },
+    "date": {
+      "text": "The letter gives no date. Most place it with the other letters of John, near the end of the first century.",
+      "certainty": "debated",
+      "sources": ["wikipedia-third-epistle-of-john"],
+      "positions": [
+        {
+          "label": "Near the end of the first century",
+          "text": "C. H. Dodd argued for about 96 to 110, after the Gospel of John. Most scholars put all three letters within a few years of each other.",
+          "sources": ["wikipedia-third-epistle-of-john"]
+        },
+        {
+          "label": "Earlier",
+          "text": "John A. T. Robinson dated 3 John to about 60 to 65, and I. Howard Marshall allowed any time from the 60s to the 90s.",
+          "sources": ["wikipedia-third-epistle-of-john"]
+        }
+      ]
+    },
+    "manuscripts": {
+      "text": "The oldest complete copies are in Codex Vaticanus and Codex Sinaiticus, from the 300s, and the text has few variants. No early writer clearly quotes it before the middle of the 200s, and Eusebius, about 325, still listed it among the disputed books.",
+      "certainty": "consensus",
+      "sources": [
+        "wikipedia-third-epistle-of-john",
+        "eusebius-church-history-3",
+        "wikipedia-codex-vaticanus"
+      ]
+    }
+  },
+  "storyPlace": "early-church",
+  "readingMinutes": 2,
+  "arcs": [
+    {
+      "id": "open-doors",
+      "title": "Open doors and a closed one",
+      "range": "3John 1:1-14",
+      "summary": "The elder thanks Gaius for welcoming travelling brothers and asks him to keep helping them. He warns about Diotrephes, who loves to be first and shuts them out, then vouches for Demetrius and hopes to visit soon."
+    }
+  ],
+  "tags": {
+    "passages": ["3John 1:1-14"],
+    "people": ["john-son-of-zebedee", "gaius-3john-1-1", "diotrephes"],
+    "places": ["ephesus"],
+    "themes": ["love", "faith", "discipleship"],
+    "time": {
+      "from": 95,
+      "to": 110,
+      "certainty": "debated",
+      "sources": ["wikipedia-third-epistle-of-john"],
+      "note": "The letter gives no date; it is usually placed with 1 and 2 John, near the end of the first century."
+    }
+  },
+  "status": "draft"
+}

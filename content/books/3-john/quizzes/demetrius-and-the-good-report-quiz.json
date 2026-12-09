@@ -1,0 +1,45 @@
+{
+  "id": "demetrius-and-the-good-report-quiz",
+  "idea": "demetrius-and-the-good-report",
+  "book": "3-john",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Who has received a good testimony from everyone?",
+      "choices": ["Diotrephes", "Gaius", "Demetrius", "Tychicus"],
+      "answer": 2,
+      "explanation": "“Demetrius has received a good testimony from everyone”",
+      "ref": "3John 1:12",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What would the elder prefer not to write with?",
+      "choices": [
+        "A reed on clay",
+        "Pen and ink",
+        "A stylus on wax",
+        "Paint on stone"
+      ],
+      "answer": 1,
+      "explanation": "“I would prefer not to do so with pen and ink”",
+      "ref": "3John 1:13",
+      "page": 3
+    },
+    {
+      "id": "q3",
+      "prompt": "How does the elder ask Gaius to greet the friends there?",
+      "choices": [
+        "With a holy kiss",
+        "All together at once",
+        "Through Demetrius",
+        "Each by name"
+      ],
+      "answer": 3,
+      "explanation": "“Greet each of our friends there by name”",
+      "ref": "3John 1:14",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,50 @@
+{
+  "id": "gaius-and-the-travelling-brothers-quiz",
+  "idea": "gaius-and-the-travelling-brothers",
+  "book": "3-john",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "To whom does the elder write this letter?",
+      "choices": [
+        "The chosen lady",
+        "Diotrephes",
+        "The beloved Gaius",
+        "Timothy, his true son"
+      ],
+      "answer": 2,
+      "explanation": "“To the beloved Gaius”",
+      "ref": "3John 1:1",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What made Gaius' care for the brothers stand out?",
+      "choices": [
+        "They were strangers to him",
+        "They were his own sons",
+        "They had paid him well",
+        "They were sick"
+      ],
+      "answer": 0,
+      "explanation": "“especially since they are strangers to you”",
+      "ref": "3John 1:5",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "What did the brothers accept from the Gentiles?",
+      "choices": [
+        "Food and lodging",
+        "Letters of protection",
+        "Money for the road",
+        "Nothing"
+      ],
+      "answer": 3,
+      "explanation": "“accepting nothing from the Gentiles”",
+      "ref": "3John 1:7",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

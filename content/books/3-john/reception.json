@@ -1,0 +1,126 @@
+{
+  "book": "3-john",
+  "status": "draft",
+  "intro": "3 John is the shortest book in the Bible by word count, and no early writer clearly quotes it until the 200s. Once accepted, it has been read as a portrait of hospitality and as a mirror for quarrels over church power.",
+  "entries": [
+    {
+      "id": "origen-not-all-agree",
+      "era": "Church fathers",
+      "date": "about 230",
+      "who": "Origen",
+      "tradition": "Other",
+      "text": "Origen, as Eusebius reports him, accepted 1 John but was unsure of the two short letters. Not everyone, he said, thought them genuine. 3 John is not clearly quoted by any writer before this time.",
+      "quote": {
+        "text": "He has left also an epistle of very few lines; perhaps also a second and third; but not all consider them genuine",
+        "source": "eusebius-church-history-6",
+        "where": "Eusebius, Church History, book 6, chapter 25"
+      },
+      "sources": [
+        "eusebius-church-history-6",
+        "wikipedia-third-epistle-of-john"
+      ]
+    },
+    {
+      "id": "eusebius-disputed",
+      "era": "Church fathers",
+      "date": "about 325",
+      "who": "Eusebius of Caesarea",
+      "tradition": "Other",
+      "text": "Eusebius listed 2 and 3 John among the disputed books, known to most but not accepted by all, and left open which John wrote them.",
+      "quote": {
+        "text": "those that are called the second and third of John, whether they belong to the evangelist or to another person of the same name",
+        "source": "eusebius-church-history-3",
+        "where": "Church History, book 3, chapter 25"
+      },
+      "sources": ["eusebius-church-history-3"]
+    },
+    {
+      "id": "athanasius-three-of-john",
+      "era": "Church fathers",
+      "date": "about 367",
+      "who": "Athanasius of Alexandria",
+      "tradition": "Orthodox",
+      "text": "In his Easter letter of 367, Athanasius listed the books of the New Testament as the 27 we know today, three letters of John among them. It is the oldest list that matches the modern New Testament exactly.",
+      "sources": ["athanasius-festal-letter-39"]
+    },
+    {
+      "id": "constitutions-bishops",
+      "era": "Late antiquity",
+      "date": "about 375 to 380",
+      "who": "The Apostolic Constitutions",
+      "tradition": "Other",
+      "text": "This church order from Syria gives a list of bishops said to be ordained by the apostles. It names Gaius as bishop of Pergamum and Demetrius as bishop of Philadelphia, ordained by John. No earlier writer confirms it.",
+      "quote": {
+        "text": "Of Pergamus, Gaius. Of Philadelphia, Demetrius, by me.",
+        "source": "apostolic-constitutions-7",
+        "where": "Apostolic Constitutions, book 7, chapter 46"
+      },
+      "sources": [
+        "apostolic-constitutions-7",
+        "wikipedia-apostolic-constitutions"
+      ]
+    },
+    {
+      "id": "jerome-two-tombs",
+      "era": "Late antiquity",
+      "date": "about 392",
+      "who": "Jerome",
+      "tradition": "Catholic",
+      "text": "Jerome reported that 2 and 3 John were said to be by John the presbyter, whose tomb was shown at Ephesus beside the evangelist's.",
+      "quote": {
+        "text": "are said to be the work of John the presbyter to the memory of whom another sepulchre is shown at Ephesus",
+        "source": "jerome-lives-of-illustrious-men",
+        "where": "Lives of Illustrious Men, chapter 9"
+      },
+      "sources": ["jerome-lives-of-illustrious-men"]
+    },
+    {
+      "id": "udall-diotrephes",
+      "era": "Reformation",
+      "date": "about 1588",
+      "who": "John Udall",
+      "tradition": "Protestant",
+      "text": "The Puritan John Udall wrote an anonymous dialogue against the English bishops. Its proud bishop is named Diotrephes, and it is still known by that name. Udall used the man who loved to be first as a picture of church leaders who grasp at power.",
+      "sources": ["wikipedia-diotrephes"]
+    },
+    {
+      "id": "harnack-first-bishop",
+      "era": "Modern",
+      "date": "about 1897",
+      "who": "Adolf von Harnack",
+      "tradition": "Critical",
+      "text": "The German historian Adolf von Harnack read 3 John as a clash between the old system of travelling missionaries and the rise of leaders rooted in one church. He called Diotrephes the first local bishop whose name we know.",
+      "sources": ["van-der-watt-hospitality-3-john", "wikipedia-diotrephes"]
+    },
+    {
+      "id": "kasemann-elder-put-out",
+      "era": "Modern",
+      "date": "about 1951",
+      "who": "Ernst Käsemann",
+      "tradition": "Critical",
+      "text": "Ernst Käsemann turned the usual reading around. He argued that Diotrephes was the traditional believer, and that he had put the elder himself out of the church as a suspect teacher.",
+      "sources": ["van-der-watt-hospitality-3-john"]
+    },
+    {
+      "id": "prosperity-verse-two",
+      "era": "Modern",
+      "date": "about 1950 onward",
+      "who": "Prosperity teachers",
+      "tradition": "Protestant",
+      "text": "Preachers of the prosperity gospel have often quoted the King James wording of verse 2, “that thou mayest prosper and be in health,” as a sign that God wants believers rich and well. Critics answer that it is a common letter greeting.",
+      "sources": [
+        "wikipedia-prosperity-theology",
+        "wikipedia-third-epistle-of-john"
+      ]
+    },
+    {
+      "id": "malherbe-hospitality",
+      "era": "Modern",
+      "date": "about 1977",
+      "who": "Abraham Malherbe",
+      "tradition": "Critical",
+      "text": "Abraham Malherbe read the letter through ancient customs of hospitality. Diotrephes, he argued, need not have been a bishop. As host of the house church he could close his door to the elder's people. Raymond Brown largely agreed, and Bruce Malina pushed back.",
+      "sources": ["van-der-watt-hospitality-3-john"]
+    }
+  ]
+}

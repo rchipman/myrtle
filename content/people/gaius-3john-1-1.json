@@ -1,0 +1,42 @@
+{
+  "kind": "person",
+  "id": "gaius-3john-1-1",
+  "name": "Gaius",
+  "say": {
+    "respell": "GAY-us"
+  },
+  "original": {
+    "lang": "greek",
+    "text": "Γάϊος",
+    "translit": "Gaios"
+  },
+  "placeholder": "man-first-century",
+  "summary": "The friend the elder writes to in 3 John. He welcomed travelling believers into his home, even strangers, and the elder praises him for walking in the truth.",
+  "claims": [
+    {
+      "text": "The elder writes to “the beloved Gaius” and praises him for his faithful care of the travelling brothers, even though they were strangers to him.",
+      "certainty": "scripture",
+      "refs": ["3John 1:1", "3John 1:5-6"]
+    },
+    {
+      "text": "Gaius was a very common Roman name. Four other men called Gaius appear in the New Testament, but there is no good reason to think any of them is this Gaius.",
+      "certainty": "consensus",
+      "refs": ["Acts 19:29", "Acts 20:4", "1Cor 1:14", "Rom 16:23"],
+      "sources": ["wikipedia-third-epistle-of-john"]
+    },
+    {
+      "text": "The Apostolic Constitutions, from about 375 to 380, name a Gaius as bishop of Pergamum, but no earlier writer says so.",
+      "certainty": "tradition",
+      "sources": [
+        "apostolic-constitutions-7",
+        "wikipedia-third-epistle-of-john"
+      ]
+    }
+  ],
+  "tags": {
+    "passages": ["3John 1:1-8"],
+    "people": ["diotrephes", "john-son-of-zebedee"],
+    "places": []
+  },
+  "status": "draft"
+}
