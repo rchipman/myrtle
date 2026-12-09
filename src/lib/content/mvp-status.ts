@@ -616,6 +616,30 @@ export const BUILT = [
   "Listen on Bible quotes",
 ];
 
+/**
+ * The site audit (Rob, 2026-12-09: "add the audit reports and fixes to the
+ * status page as you conduct them (summaries not individual commits)"): one
+ * line per pass or batch of fixes, newest last.
+ */
+export const AUDIT: readonly {
+  date: string;
+  title: string;
+  summary: string;
+}[] = [
+  {
+    date: "2026-12-09",
+    title: "Pro paintings retired",
+    summary:
+      "The 11 painted Pro portraits and 13 Pro scenes are gone; portraits show their sketch, scenes their public-domain painting, and AI art is one on/off switch. The home hero is the paintings band alone; its photo credit reads on phones.",
+  },
+  {
+    date: "2026-12-09",
+    title: "Missing files",
+    summary:
+      "Every image and audio path the content names has its file (1,504 checked; the 6 without one are examples in code comments and tests).",
+  },
+];
+
 export const NEEDS_ROB = [
   "Vercel project and DNS for myrtle.tinyforestlabs.com",
   "Check the myrtle-feedback@tinyforestlabs.com mailbox exists",

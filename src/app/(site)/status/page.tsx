@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import {
+  AUDIT,
   BUILT,
   COLUMNS,
   NEEDS_ROB,
@@ -154,6 +155,23 @@ export default function Page() {
       <section className="grid gap-(--space-5) sm:grid-cols-2">
         <List title="Built" items={BUILT} />
         <List title="Needs Rob" items={NEEDS_ROB} />
+      </section>
+
+      <section className="max-w-3xl space-y-3">
+        <h2 className="text-sm font-semibold tracking-wide text-ink-muted uppercase">
+          Site audit
+        </h2>
+        <ol className="space-y-3 text-sm">
+          {AUDIT.map((a) => (
+            <li key={a.title} className="space-y-1">
+              <p className="font-medium">
+                {a.title}{" "}
+                <span className="font-normal text-ink-muted">{a.date}</span>
+              </p>
+              <p className="text-ink-muted">{a.summary}</p>
+            </li>
+          ))}
+        </ol>
       </section>
 
       <section className="space-y-3">
