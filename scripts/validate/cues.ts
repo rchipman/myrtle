@@ -68,6 +68,13 @@ export function checkCues(root = process.cwd()): Issue[] {
           );
         next = verses.at(-1)! + 1;
         if (!s.title.trim()) bad("a scene needs a title");
+        if (
+          s.summary !== undefined &&
+          (s.summary.trim().length < 40 || s.summary.length > 280)
+        )
+          bad(
+            `a scene summary is a tweet: 40 to 280 characters (this one is ${s.summary.length})`,
+          );
         for (const id of [...(s.place ? [s.place] : []), ...(s.cast ?? [])])
           if (!names.has(id)) bad(`"${id}" is not in the index of names`);
         s.notes?.forEach((n, j) => {

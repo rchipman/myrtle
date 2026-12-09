@@ -23,6 +23,13 @@ export type CueFile = {
     at: string;
     /** A few words: "Abram leaves Haran". */
     title: string;
+    /**
+     * The scene's context in a tweet (Rob, 2026-12-09: "give me a short tweet
+     * of the context of the scene"): who, where, and what led here, 40 to
+     * 280 characters, reader voice. Shown on quote tooltips and the sound
+     * review.
+     */
+    summary?: string;
     /** Where it happens: a place in the index of names. */
     place?: string;
     /** Who is there though the verses don't name them (index ids). */
