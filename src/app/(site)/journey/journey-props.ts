@@ -5,10 +5,6 @@ import { displayFace } from "@/lib/card-faces";
 import { visiblePaths } from "@/lib/content/paths";
 import {
   cardFaces,
-  cardTitles,
-  journeyAwards,
-  journeyCatalog,
-  journeyStations,
   quizView,
   visibleBooks,
   visibleIdeas,
@@ -22,11 +18,11 @@ import type {
 } from "./journey-view";
 
 /**
- * What every My Journey page is given. The pages are static: every reader
- * gets the same content (stations, awards, the questions that could come up
- * for review) and the browser fills in their own progress from localStorage.
+ * Every question that could come up for review, by question key. Served by
+ * /api/journey/review and fetched only by the sections that use it (about
+ * 1.5 MB; the site audit, 2026-12-09).
  */
-export function journeyProps() {
+export function reviewQuestions(): Record<string, ReviewQuestion> {
   const review: Record<string, ReviewQuestion> = {};
   for (const book of visibleBooks()) {
     const ideas = new Map(visibleIdeas(book.id).map((i) => [i.id, i.title]));
@@ -47,15 +43,23 @@ export function journeyProps() {
         };
     }
   }
+  return review;
+}
+
+/** Every card's face, for /api/journey/faces (about 0.5 MB). */
+export function journeyFaces() {
+  return cardFaces().map(displayFace);
+}
+
+/**
+ * What every My Journey page is given. The pages are static: every reader
+ * gets the same content and the browser fills in their own progress from
+ * localStorage. The journey data, the review questions and the card faces
+ * come from /api/journey routes, fetched once per tab, so each page carries
+ * only the small parts (the site audit: /journey was 2.9 MB).
+ */
+export function journeyProps() {
   return {
-    data: {
-      catalog: journeyCatalog(),
-      stations: journeyStations(),
-      awards: journeyAwards(),
-      cardTitles: cardTitles(),
-    },
-    review,
-    faces: cardFaces().map(displayFace),
     // each book's painting, for the hub's Books fan (Rob, 2026-12-07)
     covers: Object.fromEntries(
       visibleBooks().flatMap((b) => {

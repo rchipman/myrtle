@@ -82,6 +82,46 @@ function loadJourneyData() {
  * need it to draw at all), or else fetched once for the badge and the
  * celebrations. Null until it arrives, as progress is null until hydration.
  */
+/** Static JSON fetched once per tab and shared (the My Journey extras). */
+const fetchedJson = new Map<
+  string,
+  { data: unknown; load: Promise<void> | null; waiting: Set<() => void> }
+>();
+
+function jsonEntry(url: string) {
+  let e = fetchedJson.get(url);
+  if (!e)
+    fetchedJson.set(url, (e = { data: null, load: null, waiting: new Set() }));
+  return e;
+}
+
+/**
+ * JSON from a static route, fetched once per tab when first asked for, or
+ * null until it arrives. A null url asks for nothing (a section that does not
+ * need it).
+ */
+export function useFetchedJson<T>(url: string | null): T | null {
+  return useSyncExternalStore(
+    (f) => {
+      if (!url) return () => {};
+      const e = jsonEntry(url);
+      e.waiting.add(f);
+      e.load ??= fetch(url)
+        .then((r) => (r.ok ? r.json() : null))
+        .then((d) => {
+          e.data = d;
+          e.waiting.forEach((w) => w());
+        })
+        .catch(() => {
+          e.load = null;
+        });
+      return () => e.waiting.delete(f);
+    },
+    () => (url ? (jsonEntry(url).data as T | null) : null),
+    () => null,
+  );
+}
+
 export function useJourneyData(given?: JourneyData): JourneyData | null {
   const fetched = useSyncExternalStore(
     (f) => {

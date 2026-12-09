@@ -49,7 +49,12 @@ import type { Award } from "@/lib/content/schema";
 import { addDays, localDay, type Day } from "@/lib/progress/dates";
 import { CollectibleCard } from "@/components/progress/collectible-card";
 import type { CardFaceDisplay } from "@/lib/card-faces";
-import { useJourney, type JourneyData } from "@/lib/progress/hooks";
+import {
+  useFetchedJson,
+  useJourney,
+  useJourneyData,
+  type JourneyData,
+} from "@/lib/progress/hooks";
 import { journeySummary } from "@/lib/progress/milestones";
 import {
   liveMarks,
@@ -111,17 +116,11 @@ const SECTION_TITLE: Record<JourneySection, string> = {
  * own page (Rob, 2026-12-07, after Deepstash's profile).
  */
 export function JourneyView({
-  data,
-  review,
-  faces,
   covers = {},
   backs = {},
   section,
   pathCount = 0,
 }: {
-  data: JourneyData;
-  review: Record<string, ReviewQuestion>;
-  faces: CardFaceDisplay[];
   /** Each book's painting, by slug (the hub's Books fan). */
   covers?: Record<string, BookCoverArt>;
   /** Each book's deck-back stand-ins, by slug. */
@@ -130,7 +129,21 @@ export function JourneyView({
   /** How many paths there are to walk (the hub's Paths row). */
   pathCount?: number;
 }) {
-  const j = useJourney(data);
+  // fetched once per tab (/api/journey/…), each only where it is used
+  const data = useJourneyData();
+  const review = useFetchedJson<Record<string, ReviewQuestion>>(
+    !section || section === "due" ? "/api/journey/review" : null,
+  );
+  const faces = useFetchedJson<CardFaceDisplay[]>(
+    !section || section === "cards" || section === "books"
+      ? "/api/journey/faces"
+      : null,
+  );
+  const journey = useJourney(data);
+  const extrasIn =
+    (review || !(!section || section === "due")) &&
+    (faces || !(!section || section === "cards" || section === "books"));
+  const j = extrasIn ? journey : null;
   const name = useReaderName();
   const ready = !!j;
 
@@ -162,7 +175,7 @@ export function JourneyView({
         {(section || !j) && <h1 className="type-headline-l">{title}</h1>}
       </header>
 
-      {data.stations.length === 0 ? (
+      {data?.stations.length === 0 ? (
         <p className="mt-10 font-ui text-ink-muted">The journey opens soon.</p>
       ) : !j ? (
         <p className="mt-10 font-ui text-ink-muted" aria-busy="true">
@@ -171,19 +184,19 @@ export function JourneyView({
       ) : section === "road" ? (
         <div className="mt-8 space-y-14">
           <Where j={j} />
-          <Road j={j} data={data} />
+          <Road j={j} data={data!} />
         </div>
       ) : section === "due" ? (
         <div className="mt-8 [&>section:first-child>h2:first-child]:sr-only">
-          <ReviewNow j={j} review={review} />
+          <ReviewNow j={j} review={review!} />
         </div>
       ) : section === "cards" ? (
         <div className="mt-8 [&>section:first-child>h2:first-child]:sr-only">
-          <Cards j={j} faces={faces} />
+          <Cards j={j} faces={faces!} />
         </div>
       ) : section === "books" ? (
         <div className="mt-8 space-y-14 [&>section:first-child>h2:first-child]:sr-only">
-          <Bookmarks j={j} data={data} faces={faces} backs={backs} />
+          <Bookmarks j={j} data={data!} faces={faces!} backs={backs} />
           <Books j={j} />
         </div>
       ) : section === "marks" ? (
@@ -193,19 +206,19 @@ export function JourneyView({
       ) : section === "settings" ? (
         <div className="mt-8 max-w-2xl space-y-14">
           <PrefsRow />
-          <YourData data={data} />
+          <YourData data={data!} />
         </div>
       ) : section === "awards" ? (
         <div className="mt-8 [&>section:first-child>h2:first-child]:sr-only">
-          <Awards j={j} data={data} />
+          <Awards j={j} data={data!} />
         </div>
       ) : (
         <Hub
           j={j}
-          data={data}
-          faces={faces}
+          data={data!}
+          faces={faces!}
           covers={covers}
-          review={review}
+          review={review!}
           title={title}
           pathCount={pathCount}
         />

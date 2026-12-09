@@ -154,7 +154,7 @@ export const COLUMNS = [
     id: "cardBack",
     group: "Pictures",
     label: "Card back",
-    hint: "The deck's back: the book's scene and its cast medallions, no new art; uncollected cards show it face down (Rob, 2026-12-09)",
+    hint: "The deck's own back (card-back.webp): the book's scene and its cast medallions, no new art; uncollected cards show it face down (Rob, 2026-12-09). Until then a stand-in shows: the era sketch or the book's painting",
   },
   {
     id: "ideaArt",
@@ -658,7 +658,7 @@ export const AUDIT: readonly {
     date: "2026-12-09",
     title: "Lighter pages",
     summary:
-      "Every page carried the whole journey catalog (about 460 KB) for the header badge; it now loads once per visit from /api/journey, so a page like /beyond fell from 643 KB to 141 KB. The art page no longer downloads all 164 full-size scene images up front (16 MB); each loads when opened. Small medallions use a new 192px file instead of the 640px one (1.7 MB for all 217, against 12 MB). Production builds read the content once instead of once per page.",
+      "Every page carried the whole journey catalog (about 460 KB) for the header badge; it now loads once per visit from /api/journey, so a page like /beyond fell from 643 KB to 141 KB. The art page no longer downloads all 164 full-size scene images up front (16 MB); each loads when opened. Small medallions use a new 192px file instead of the 640px one (1.7 MB for all 217, against 12 MB). Production builds read the content once instead of once per page. My Journey loads its review questions and card faces only on the sections that use them: /journey fell from 2.9 MB to 156 KB.",
   },
 ];
 
