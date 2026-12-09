@@ -1314,7 +1314,7 @@ export function AtlasMap({
       at: 0,
       kind: "power",
       title: card?.name ?? name,
-      text: `${chosen.name} lay within its borders, ${year}.${card ? ` The empire: ${card.when}.` : ""}`,
+      text: `${chosen.name} lay within its borders, ${year}.${card?.when ? ` The empire: ${card.when}.` : ""}`,
     };
     window.dispatchEvent(new CustomEvent(MINI_POP, { detail }));
   }, [chosen, ruledKey, ruledYear, powers]);
@@ -1461,7 +1461,7 @@ export function AtlasMap({
             />
             {power.name}
           </p>
-          {powers[power.name] && (
+          {powers[power.name]?.when && (
             <p className="mt-0.5 type-ui-caption text-ink">
               {powers[power.name].when}
             </p>

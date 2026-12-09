@@ -664,7 +664,7 @@ export const AUDIT: readonly {
     date: "2026-12-09",
     title: "Atlas panels from the one sheets",
     summary:
-      "A place's panel on the Atlas now shows the same short lines as its glossary hover card (Then, Today, Known for) and links to its glossary page, so the facts are written once. Powers will work the same way: each empire gets a glossary sheet of type power (Assyria has one) instead of the separate powers file planned on 2026-12-07.",
+      "A place's panel on the Atlas now shows the same short lines as its glossary hover card (Then, Today, Known for) and links to its glossary page, so the facts are written once. Powers work the same way: a border whose empire has a glossary sheet of type power opens a card from that sheet (Assyria is the first, for the Neo-Assyrian Empire), instead of the separate powers file planned on 2026-12-07. The other powers need their sheets written.",
   },
 ];
 

@@ -124,6 +124,9 @@ export type AtlasPower = {
   story?: string;
   /** Every source its lines cite, once each. */
   sources: { title: string; url: string }[];
+  /** From its glossary sheet: the short lines, and the sheet's page. */
+  facts?: { label: string; text: string }[];
+  sheet?: string;
 };
 
 /** A book in the Atlas's "Follow a book" chooser. */

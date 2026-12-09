@@ -7,6 +7,7 @@
 import "server-only";
 import { glossaryKey } from "./glossary";
 import { hasSheet, hoverFacts } from "./content/one-sheet-view";
+import { sheetTypeOf } from "./one-sheet";
 import landscapes from "../../data/atlas/landscapes.json";
 
 /** The land around a place and what stands there (data/atlas/landscapes.json). */
@@ -230,5 +231,32 @@ export function atlasPowers(): Record<string, AtlasPower> {
       }),
     };
   }
+  // A power with a glossary sheet of type power: its card is the sheet's
+  // summary and short lines, so the facts are written once (Rob, 2026-12-09).
+  // A hand-written card above wins while both exist.
+  for (const e of content.entities.filter(
+    (x) => isVisible(x) && sheetTypeOf(x) === "power",
+  )) {
+    const names = [
+      e.name,
+      ...Object.keys(BORDER_SHEET).filter((n) => BORDER_SHEET[n] === e.id),
+    ];
+    const facts = hoverFacts(e);
+    for (const name of names)
+      out[name] ??= {
+        name,
+        when: "",
+        lasted: e.summary,
+        events: [],
+        sources: [],
+        ...(facts.length > 0 && { facts }),
+        sheet: `/glossary/${glossaryKey(e.kind, e.id)}`,
+      };
+  }
   return out;
 }
+
+/** Border names (Cliopatria) that differ from their glossary entry's name. */
+const BORDER_SHEET: Record<string, string> = {
+  "Neo-Assyrian Empire": "assyria",
+};

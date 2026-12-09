@@ -563,10 +563,22 @@ export function PowerDetail({
       >
         {p.name}
       </h2>
-      <p className="mt-1 type-ui-caption text-ink-muted">{p.when}</p>
+      {p.when && (
+        <p className="mt-1 type-ui-caption text-ink-muted">{p.when}</p>
+      )}
       <p className="mt-(--space-2) font-reading text-[1.0625rem] leading-relaxed text-ink">
         {p.lasted}
       </p>
+      <HoverFacts facts={p.facts} className="mt-(--space-3) type-ui-body" />
+      {p.sheet && (
+        <Link
+          href={p.sheet}
+          className="mt-(--space-3) inline-flex items-center gap-1 type-ui-caption text-ink underline decoration-rule-strong underline-offset-4 hover:decoration-ink"
+        >
+          Read the full sheet
+          <ArrowRight aria-hidden className="size-3.5" />
+        </Link>
+      )}
       {part("Best-known ruler", p.ruler)}
       {part("Key places", p.places)}
       {p.events.length > 0 && (
