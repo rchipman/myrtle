@@ -1,0 +1,161 @@
+{
+  "id": "hebrews",
+  "osis": "Heb",
+  "title": "Hebrews",
+  "bigIdea": "A sermon sent as a letter to tired believers. It shows Jesus as greater than angels, Moses and the old priests, and calls readers to hold on by faith.",
+  "genre": "letters",
+  "context": {
+    "author": {
+      "text": "Hebrews never names its writer. The early church in the East counted it among Paul's letters, while many in the West doubted it for a long time. Origen said only God knows who wrote it. Most modern scholars do not think Paul wrote it, and many other names have been proposed.",
+      "certainty": "debated",
+      "refs": ["Heb 13:22-25", "Heb 2:3"],
+      "sources": [
+        "wikipedia-authorship-of-hebrews",
+        "wikipedia-epistle-to-the-hebrews",
+        "eusebius-church-history-6"
+      ],
+      "positions": [
+        {
+          "label": "Paul wrote it",
+          "text": "Early copies such as Papyrus 46 place Hebrews among Paul's letters, and the Eastern churches read it as his. Clement of Alexandria thought Paul wrote it in Hebrew and Luke put it into Greek, while Jerome, Augustine and Thomas Aquinas defended Paul as the author. Timothy's name in 13:23 is often taken as a link to Paul's circle.",
+          "sources": [
+            "wikipedia-authorship-of-hebrews",
+            "eusebius-church-history-6",
+            "aquinas-commentary-hebrews"
+          ]
+        },
+        {
+          "label": "Someone in Paul's circle",
+          "text": "Many readers, ancient and modern, think the polished Greek and the way the writer heard the gospel second hand (2:3) do not fit Paul. Tertullian named Barnabas. Martin Luther suggested Apollos, a learned man. Others have proposed Luke or Clement of Rome, and in 1900 Adolf von Harnack suggested Priscilla.",
+          "sources": [
+            "wikipedia-authorship-of-hebrews",
+            "calvin-hebrews-argument"
+          ]
+        },
+        {
+          "label": "Only God knows",
+          "text": "Origen, writing about 240, said the thoughts were Paul's but the style was not, and that who really wrote it, God knows. Many modern scholars leave the question open in the same way.",
+          "sources": [
+            "eusebius-church-history-6",
+            "wikipedia-epistle-to-the-hebrews"
+          ]
+        }
+      ]
+    },
+    "audience": {
+      "text": "Believers who had suffered for their faith in earlier days and were now tired and tempted to drift away. The title “To the Hebrews” was added later, and its long use of the Old Testament priesthood suggests readers who knew it well, most likely Jewish believers. Where they lived is debated, with Rome and Jerusalem the most common answers.",
+      "certainty": "debated",
+      "refs": ["Heb 10:32-34", "Heb 5:11-12", "Heb 13:24"],
+      "sources": ["wikipedia-epistle-to-the-hebrews"],
+      "positions": [
+        {
+          "label": "Believers in Rome",
+          "text": "The greeting from “those from Italy” (13:24) may be Italians abroad sending news home. The first known use of Hebrews is in 1 Clement, written from Rome, and Adolf Jülicher was one of many who placed the readers there.",
+          "sources": [
+            "wikipedia-epistle-to-the-hebrews",
+            "wikipedia-first-epistle-of-clement"
+          ]
+        },
+        {
+          "label": "Believers in or near Jerusalem",
+          "text": "Others point to the letter's close interest in priests and sacrifices, and think of Jewish believers in Judea who were tempted to go back to the temple's worship.",
+          "sources": ["wikipedia-epistle-to-the-hebrews"]
+        }
+      ]
+    },
+    "setting": {
+      "text": "The writer calls it a “word of exhortation” (13:22), which many read as a sermon sent with a short letter's ending. The readers had once been mocked, jailed and robbed for their faith. Now some had stopped meeting together. The writer hopes to visit soon with Timothy, who has just been released.",
+      "certainty": "scripture",
+      "refs": ["Heb 13:22-23", "Heb 10:25", "Heb 10:32-34"],
+      "sources": ["wikipedia-epistle-to-the-hebrews"]
+    },
+    "date": {
+      "text": "Hebrews was known to Clement of Rome by about 96, so it was written before then. Whether it came before or after the Romans destroyed the temple in AD 70 is debated, so dates run from about 60 to about 95.",
+      "certainty": "debated",
+      "refs": ["Heb 8:13", "Heb 10:1-2", "Heb 13:23"],
+      "sources": [
+        "wikipedia-epistle-to-the-hebrews",
+        "wikipedia-first-epistle-of-clement",
+        "wikipedia-siege-of-jerusalem-70-ce"
+      ],
+      "positions": [
+        {
+          "label": "Before AD 70",
+          "text": "The writer speaks of priests who still offer sacrifices (10:1-2, 10:11) and says the old covenant will soon disappear (8:13). Many read this as a sign the temple was still standing. The old Catholic Encyclopedia gave a date of about 63 to 64.",
+          "sources": ["wikipedia-epistle-to-the-hebrews"]
+        },
+        {
+          "label": "After AD 70",
+          "text": "Others note that Hebrews talks about the tabernacle in the wilderness, never the temple, so its present tense may describe Scripture, not current events. Scholars such as Harold Attridge and Ellen Aitken place it between about 70 and 100.",
+          "sources": ["wikipedia-epistle-to-the-hebrews"]
+        }
+      ]
+    },
+    "manuscripts": {
+      "text": "Papyrus 46, from about 175 to 225, holds most of Hebrews and places it right after Romans among Paul's letters. Papyrus 13, from about 225 to 250, was copied on the back of a scroll of the Roman historian Livy. The great codices Sinaiticus and Vaticanus, from the 300s, also include it.",
+      "certainty": "consensus",
+      "sources": [
+        "wikipedia-papyrus-46",
+        "wikipedia-papyrus-13",
+        "wikipedia-codex-sinaiticus",
+        "wikipedia-codex-vaticanus"
+      ]
+    }
+  },
+  "storyPlace": "early-church",
+  "readingMinutes": 45,
+  "arcs": [
+    {
+      "id": "the-son-who-speaks",
+      "title": "The Son who speaks",
+      "range": "Heb 1-4",
+      "summary": "God has spoken at last through his Son, who is greater than the angels and greater than Moses. The Son became human to free his brothers and sisters, so the readers must not drift away but enter God's rest today."
+    },
+    {
+      "id": "a-priest-forever",
+      "title": "A priest forever",
+      "range": "Heb 5-7",
+      "summary": "Jesus is a high priest who knows human weakness from the inside. The writer warns slow listeners not to fall away, points to the sure hope of God's oath, and shows Jesus as a priest like Melchizedek, who lives forever."
+    },
+    {
+      "id": "a-better-covenant",
+      "title": "A better covenant",
+      "range": "Heb 8-10",
+      "summary": "Jesus serves in the true sanctuary in heaven and brings the new covenant Jeremiah promised. His one offering of himself does what yearly sacrifices could not, so believers can draw near to God with confidence and hold fast together."
+    },
+    {
+      "id": "run-the-race",
+      "title": "Run the race",
+      "range": "Heb 11-13",
+      "summary": "A long roll of men and women lived by faith before the promise came. Now the readers must run their race with their eyes on Jesus, come to the heavenly Mount Zion and live in love, because Jesus Christ is the same forever."
+    }
+  ],
+  "tags": {
+    "passages": ["Heb 1-13"],
+    "people": [
+      "jesus",
+      "moses",
+      "aaron",
+      "melchizedek",
+      "abraham",
+      "abel",
+      "enoch",
+      "noah",
+      "rahab",
+      "timothy"
+    ],
+    "places": ["jerusalem", "mount-sinai", "zion"],
+    "themes": ["covenant", "faith", "hope", "redemption", "promise"],
+    "time": {
+      "from": 60,
+      "to": 95,
+      "certainty": "debated",
+      "sources": [
+        "wikipedia-epistle-to-the-hebrews",
+        "wikipedia-first-epistle-of-clement"
+      ],
+      "note": "Before the temple fell in AD 70 on some views, after it on others; 1 Clement shows it was known by about 96."
+    }
+  },
+  "status": "draft"
+}

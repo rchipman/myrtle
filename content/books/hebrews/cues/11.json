@@ -1,0 +1,104 @@
+{
+  "cues": [
+    {
+      "at": "1-40",
+      "to": "idea:by-faith"
+    },
+    {
+      "at": "4",
+      "to": "name:abel"
+    },
+    {
+      "at": "5",
+      "to": "name:enoch"
+    },
+    {
+      "at": "7",
+      "to": "name:noah"
+    },
+    {
+      "at": "8-9",
+      "to": "event:abraham-goes-out"
+    },
+    {
+      "at": "11",
+      "to": "name:sarah"
+    },
+    {
+      "at": "17-19",
+      "to": "event:isaac-offered"
+    },
+    {
+      "at": "20",
+      "to": "name:isaac"
+    },
+    {
+      "at": "21",
+      "to": "name:jacob"
+    },
+    {
+      "at": "22",
+      "to": "name:joseph"
+    },
+    {
+      "at": "24-27",
+      "to": "event:moses-leaves-egypt"
+    },
+    {
+      "at": "29",
+      "to": "event:through-the-red-sea"
+    },
+    {
+      "at": "30-31",
+      "to": "event:walls-of-jericho"
+    },
+    {
+      "at": "31",
+      "to": "name:rahab"
+    },
+    {
+      "at": "37",
+      "to": "thing",
+      "title": "Sawed in two",
+      "text": "A Jewish tradition says the prophet Isaiah was killed this way under King Manasseh. Hebrews names no one."
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-7",
+      "title": "Faith before the flood",
+      "summary": "Faith is the assurance of what we hope for. By faith Abel offered a better sacrifice, Enoch was taken up without dying and Noah built an ark when the danger was not yet seen.",
+      "cast": ["abel", "enoch", "noah", "cain"]
+    },
+    {
+      "at": "8-22",
+      "title": "Strangers on the earth",
+      "summary": "Abraham went out not knowing where, and lived in tents. Sarah received power to have a child. They all died still looking for a better, heavenly country. Isaac, Jacob and Joseph looked ahead too.",
+      "cast": ["abraham", "sarah", "isaac", "jacob", "joseph", "esau"],
+      "notes": [
+        {
+          "at": "10",
+          "text": "“The city with foundations” stands against the tents Abraham lived in. His home was never in the land he walked."
+        }
+      ]
+    },
+    {
+      "at": "23-31",
+      "title": "From Egypt to Jericho",
+      "summary": "Moses' parents hid him. Moses chose to suffer with God's people rather than enjoy Egypt's riches. By faith Israel crossed the Red Sea, Jericho's walls fell and Rahab was spared.",
+      "cast": ["moses", "pharaoh", "rahab"]
+    },
+    {
+      "at": "32-40",
+      "title": "Time would fail me",
+      "summary": "The writer runs out of time to tell of Gideon, Barak, Samson, Jephthah, David, Samuel and the prophets. Some won great victories, others suffered and died. None of them received what was promised, yet.",
+      "cast": ["gideon", "barak", "samson", "jephthah", "david", "samuel"],
+      "notes": [
+        {
+          "at": "40",
+          "text": "The chapter ends on “us.” The heroes of faith will not reach the finish without the readers."
+        }
+      ]
+    }
+  ]
+}

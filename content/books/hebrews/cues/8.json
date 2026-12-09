@@ -1,0 +1,46 @@
+{
+  "cues": [
+    {
+      "at": "1-6",
+      "to": "idea:a-better-covenant"
+    },
+    {
+      "at": "2",
+      "to": "word:tabernacle"
+    },
+    {
+      "at": "5",
+      "to": "thing",
+      "title": "Copy and shadow",
+      "text": "Moses was told to build the tabernacle by the pattern he saw on the mountain. Hebrews reads that as a sign the earthly tent was a model of something greater."
+    },
+    {
+      "at": "7-13",
+      "to": "idea:a-better-covenant"
+    },
+    {
+      "at": "8",
+      "to": "name:jeremiah"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-6",
+      "title": "A minister in the true tent",
+      "summary": "Our high priest sits at God's right hand and serves in the true tabernacle set up by the Lord. The earthly priests serve a copy and shadow, while Jesus has a better ministry.",
+      "cast": ["jesus", "moses"]
+    },
+    {
+      "at": "7-13",
+      "title": "A new covenant",
+      "summary": "God promised through Jeremiah a new covenant, with his laws written on hearts and sins remembered no more. By calling it new, he made the first one old and ready to disappear.",
+      "cast": ["jeremiah"],
+      "notes": [
+        {
+          "at": "8",
+          "text": "This is the longest Old Testament quotation in the New Testament: Jeremiah 31:31-34, given in full."
+        }
+      ]
+    }
+  ]
+}

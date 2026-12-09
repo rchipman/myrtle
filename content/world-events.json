@@ -10805,6 +10805,183 @@
         "status": "draft"
       },
       "about": true
+    },
+    {
+      "id": "arch-of-titus-is-built",
+      "title": "The Arch of Titus is built in Rome",
+      "year": {
+        "from": 81,
+        "to": 85,
+        "certainty": "consensus",
+        "sources": ["wikipedia-arch-of-titus"],
+        "note": "Built by Domitian soon after his brother Titus died in 81; the exact year it was finished is not known."
+      },
+      "region": "Italy",
+      "location": {
+        "place": "Rome",
+        "lat": 41.8907,
+        "lon": 12.4886,
+        "confidence": "certain"
+      },
+      "claim": {
+        "text": "The emperor Domitian built an arch in Rome to honor his brother Titus. One carved panel shows Roman soldiers carrying the temple's lampstand, trumpets and table away from Jerusalem.",
+        "certainty": "consensus",
+        "sources": ["wikipedia-arch-of-titus"]
+      },
+      "detail": "Titus had captured Jerusalem and burned the temple in the year 70. Hebrews talks about the tabernacle, its lampstand and its table (Hebrews 9:2), and says the old way of worship was close to vanishing (Hebrews 8:13). Scholars still argue whether Hebrews was written before or after the temple fell. The lampstand on this arch later became the model for the emblem of the modern State of Israel.",
+      "status": "draft",
+      "image": {
+        "alt": "A worn marble carving of Roman soldiers in a procession, lifting a large seven-branched lampstand on their shoulders.",
+        "title": "Panel on the Arch of Titus showing the lampstand carried from the temple in Jerusalem, Forum Romanum, Rome",
+        "credit": "Laurel Lodged, public domain, via Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Carrying_off_the_Menorah_from_the_Temple_in_Jerusalem_depicted_on_a_frieze_on_the_Arch_of_Titus_in_the_Forum_Romanum.JPG",
+        "src": "/art/world/arch-of-titus-is-built.webp",
+        "status": "draft"
+      },
+      "about": true
+    },
+    {
+      "id": "yohanan-ben-zakkai-at-yavne",
+      "title": "Yohanan ben Zakkai gathers sages at Yavne",
+      "year": {
+        "from": 68,
+        "to": 80,
+        "certainty": "debated",
+        "sources": ["wikipedia-yohanan-ben-zakkai"],
+        "note": "The story comes from rabbinic writings set down centuries later; the dates are traditional."
+      },
+      "region": "Judea",
+      "location": {
+        "place": "Yavne",
+        "lat": 31.877,
+        "lon": 34.739,
+        "confidence": "approximate"
+      },
+      "claim": {
+        "text": "Jewish tradition says the teacher Yohanan ben Zakkai left Jerusalem during the Roman siege and asked to set up a school at Yavne. After the temple fell, Yavne became a center of Jewish learning.",
+        "certainty": "debated",
+        "sources": ["wikipedia-yohanan-ben-zakkai"],
+        "positions": [
+          {
+            "label": "The story as told",
+            "text": "The Talmud and other rabbinic books tell how he escaped the siege, met Vespasian and won Yavne and its sages as a gift.",
+            "sources": ["wikipedia-yohanan-ben-zakkai"]
+          },
+          {
+            "label": "A later legend",
+            "text": "Many historians read the escape story as legend written down long afterward, and think Yavne grew into a center more slowly.",
+            "sources": ["wikipedia-yohanan-ben-zakkai"]
+          }
+        ]
+      },
+      "detail": "One story in the Talmud (Gittin 56a) says his students carried him out of the city in a coffin. Without a temple there could be no sacrifices, and Yohanan taught that acts of kindness could take their place, quoting Hosea 6:6, “I desire mercy, not sacrifice.” Hebrews and the rabbis both faced a world without the temple, and they answered it in different ways.",
+      "status": "draft",
+      "about": true
+    },
+    {
+      "id": "quintilian-writes-on-training-speakers",
+      "title": "Quintilian writes on training speakers",
+      "year": {
+        "from": 90,
+        "to": 96,
+        "certainty": "consensus",
+        "sources": ["wikipedia-quintilian"],
+        "note": "Usually dated to about 95, near the end of Domitian's reign."
+      },
+      "region": "Italy",
+      "location": {
+        "place": "Rome",
+        "lat": 41.89,
+        "lon": 12.49,
+        "confidence": "approximate"
+      },
+      "claim": {
+        "text": "The Roman teacher Quintilian wrote a twelve-book guide on how to train a public speaker, from childhood lessons to the finished orator.",
+        "certainty": "consensus",
+        "sources": ["wikipedia-quintilian"]
+      },
+      "detail": "Quintilian was born in Spain and became Rome's leading teacher of speech, paid by the emperor Vespasian. Hebrews is one of the most carefully crafted pieces of Greek in the New Testament, written as a spoken sermon. Its author was trained in the same kind of rhetoric that Quintilian taught. Much later, readers like Petrarch and Martin Luther admired Quintilian's book.",
+      "status": "draft",
+      "image": {
+        "alt": "An old engraving of a man with a laurel wreath on his head, shown inside an oval frame.",
+        "title": "Quintilian, engraving by Étienne-Jehandier Desrochers, 1700s",
+        "credit": "Étienne-Jehandier Desrochers, public domain, via Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Marcus_Fabius_Quintilianus_(par_Jehandier_Desrochers)_(cropped).jpg",
+        "src": "/art/world/quintilian-writes-on-training-speakers.webp",
+        "status": "draft"
+      },
+      "about": true
+    },
+    {
+      "id": "julius-maternus-reaches-agisymba",
+      "title": "Julius Maternus travels deep into Africa",
+      "year": {
+        "from": 80,
+        "to": 100,
+        "certainty": "debated",
+        "sources": ["wikipedia-julius-maternus"],
+        "note": "Known only from a mention by Ptolemy, who wrote in the 100s; the date is a guess."
+      },
+      "region": "North Africa",
+      "location": {
+        "place": "Garama, in today's Libya",
+        "lat": 26.55,
+        "lon": 13.1,
+        "confidence": "approximate"
+      },
+      "claim": {
+        "text": "A Roman named Julius Maternus traveled four months south from the Garamantes people with their king to a land called Agisymba, where he saw rhinoceroses.",
+        "certainty": "debated",
+        "sources": ["wikipedia-julius-maternus"],
+        "positions": [
+          {
+            "label": "Near Lake Chad",
+            "text": "Some think Agisymba lay in the Sahel, around Lake Chad, a long march south of the Garamantes.",
+            "sources": ["wikipedia-julius-maternus"]
+          },
+          {
+            "label": "Farther south",
+            "text": "Others place it farther south, near today's Central African Republic, where rhinoceroses lived.",
+            "sources": ["wikipedia-julius-maternus"]
+          }
+        ]
+      },
+      "detail": "Nobody knows exactly where Agisymba was. Some place it near Lake Chad or in today's Central African Republic. A two-horned rhinoceros shown in Rome's Colosseum may have come from this trip. Hebrews 11 praises people who went out not knowing where they were going (Hebrews 11:8).",
+      "status": "draft",
+      "about": true
+    },
+    {
+      "id": "white-tiger-hall-council",
+      "title": "Scholars meet in the White Tiger Hall",
+      "year": {
+        "from": 79,
+        "to": 79,
+        "certainty": "consensus",
+        "sources": ["wikipedia-bai-hu-tong"]
+      },
+      "region": "China",
+      "location": {
+        "place": "Luoyang",
+        "lat": 34.68,
+        "lon": 112.45,
+        "confidence": "approximate"
+      },
+      "claim": {
+        "text": "Emperor Zhang of the Han dynasty called scholars to the White Tiger Hall in his capital to agree on the true meaning of the old Chinese classics.",
+        "certainty": "consensus",
+        "sources": ["wikipedia-bai-hu-tong"]
+      },
+      "detail": "Tradition says the historian Ban Gu wrote up their answers in a book called the Bai Hu Tong. Some scholars think parts of the book were added as late as the 200s. Like Hebrews, it is a careful reading of old, honored texts to show what they mean for a new day.",
+      "status": "draft",
+      "image": {
+        "alt": "A painting on clay tiles of Chinese men and women in long robes and tall hats, turning to speak to each other.",
+        "title": "Gentlemen in conversation, painted tomb tiles from Han dynasty China. Museum of Fine Arts, Boston",
+        "credit": "Unknown artist, public domain, via Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gentlemen_in_conversation,_Eastern_Han_Dynasty.jpg",
+        "src": "/art/world/white-tiger-hall-council.webp",
+        "status": "draft"
+      },
+      "about": true
     }
   ]
 }

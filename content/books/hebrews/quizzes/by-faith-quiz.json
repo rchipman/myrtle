@@ -1,0 +1,59 @@
+{
+  "id": "by-faith-quiz",
+  "idea": "by-faith",
+  "book": "hebrews",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "How does Hebrews describe faith in 11:1?",
+      "choices": [
+        "The assurance of what we hope for",
+        "A feeling that comes and goes",
+        "A reward for good works",
+        "A secret kept by priests"
+      ],
+      "answer": 0,
+      "explanation": "“Now faith is the assurance of what we hope for”",
+      "ref": "Heb 11:1",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What did Abraham not know when he obeyed and went?",
+      "choices": [
+        "Who had called him",
+        "Where he was going",
+        "How to build a tent",
+        "The name of his father"
+      ],
+      "answer": 1,
+      "explanation": "“obeyed and went, without knowing where he was going”",
+      "ref": "Heb 11:8",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "What were the people of faith longing for?",
+      "choices": [
+        "A return to Egypt",
+        "A kingdom by the sea",
+        "A better country, a heavenly one",
+        "A palace in Babylon"
+      ],
+      "answer": 2,
+      "explanation": "“they were longing for a better country, a heavenly one”",
+      "ref": "Heb 11:16",
+      "page": 2
+    },
+    {
+      "id": "q4",
+      "prompt": "Which woman of Jericho is named in the chapter?",
+      "choices": ["Ruth", "Deborah", "Miriam", "Rahab"],
+      "answer": 3,
+      "explanation": "“By faith the prostitute Rahab ... did not perish”",
+      "ref": "Heb 11:31",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

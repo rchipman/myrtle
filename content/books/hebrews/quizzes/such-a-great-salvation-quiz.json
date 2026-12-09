@@ -1,0 +1,59 @@
+{
+  "id": "such-a-great-salvation-quiz",
+  "idea": "such-a-great-salvation",
+  "book": "hebrews",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What danger does the writer warn about in 2:1?",
+      "choices": [
+        "Drifting away from what they heard",
+        "Losing their homes",
+        "Forgetting the Ten Commandments",
+        "Arguing about food laws"
+      ],
+      "answer": 0,
+      "explanation": "“so that we do not drift away”",
+      "ref": "Heb 2:1",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "For how long was Jesus made a little lower than the angels?",
+      "choices": [
+        "Forever",
+        "For a while, before being crowned with glory",
+        "Only at his baptism",
+        "Only on the day of the cross"
+      ],
+      "answer": 1,
+      "explanation": "“we see Jesus, who was made a little lower than the angels, now crowned with glory and honor”",
+      "ref": "Heb 2:9",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "Why did the Son share in flesh and blood?",
+      "choices": [
+        "To become king of Israel",
+        "To teach the angels",
+        "To destroy the devil's power over death and free people from fear",
+        "To rebuild the temple"
+      ],
+      "answer": 2,
+      "explanation": "“so that by His death He might destroy him who holds the power of death”",
+      "ref": "Heb 2:14-15",
+      "page": 3
+    },
+    {
+      "id": "q4",
+      "prompt": "Which word in the Greek of 2:10 can also mean pioneer, one who goes first?",
+      "choices": ["Brother", "Shepherd", "Servant", "Author"],
+      "answer": 3,
+      "explanation": "“to make the author of their salvation perfect through suffering”",
+      "ref": "Heb 2:10",
+      "page": 4
+    }
+  ],
+  "status": "draft"
+}

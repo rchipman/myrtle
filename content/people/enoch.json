@@ -1,0 +1,43 @@
+{
+  "kind": "person",
+  "id": "enoch",
+  "name": "Enoch",
+  "say": {
+    "respell": "EE-nuhk"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "חֲנוֹךְ",
+    "translit": "Ḥanokh"
+  },
+  "placeholder": "man-patriarchs",
+  "summary": "A man in the line from Adam to Noah who walked with God and then was no more, because God took him. Hebrews says he was taken up so that he did not see death.",
+  "claims": [
+    {
+      "text": "Enoch, the son of Jared and father of Methuselah, walked with God; then he was no more, because God took him.",
+      "certainty": "scripture",
+      "refs": ["Gen 5:18-24"]
+    },
+    {
+      "text": "Hebrews says that by faith Enoch was taken up so that he did not see death, because he pleased God.",
+      "certainty": "scripture",
+      "refs": ["Heb 11:5"]
+    },
+    {
+      "text": "The letter of Jude quotes a prophecy of Enoch. It matches a passage in 1 Enoch, a book outside most Bibles that the Ethiopian Orthodox Church counts as Scripture.",
+      "certainty": "consensus",
+      "refs": ["Jude 14-15"],
+      "sources": ["wikipedia-enoch"]
+    },
+    {
+      "text": "Many Muslims identify Enoch with the prophet Idris, and Latter-day Saints remember him as the founder of a city called Zion.",
+      "certainty": "tradition",
+      "sources": ["wikipedia-enoch"]
+    }
+  ],
+  "tags": {
+    "passages": ["Gen 5:18-24", "Heb 11:5", "Jude 14-15"],
+    "people": ["noah"]
+  },
+  "status": "draft"
+}

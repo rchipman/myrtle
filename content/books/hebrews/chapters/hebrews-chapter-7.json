@@ -1,0 +1,42 @@
+{
+  "id": "hebrews-chapter-7",
+  "book": "hebrews",
+  "chapter": 7,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What was Abraham returning from when Melchizedek met him?",
+      "choices": [
+        "A trip to Egypt",
+        "The binding of Isaac",
+        "The slaughter of the kings",
+        "A visit to Haran"
+      ],
+      "answer": 2,
+      "explanation": "“He met Abraham returning from the slaughter of the kings”",
+      "ref": "Heb 7:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "What did the law make perfect?",
+      "choices": ["The priests", "The sacrifices", "The tabernacle", "Nothing"],
+      "answer": 3,
+      "explanation": "“(for the law made nothing perfect)”",
+      "ref": "Heb 7:19"
+    },
+    {
+      "id": "q3",
+      "prompt": "Of what has Jesus become the guarantee?",
+      "choices": [
+        "A better covenant",
+        "A longer life",
+        "A new temple",
+        "A larger land"
+      ],
+      "answer": 0,
+      "explanation": "“Jesus has become the guarantee of a better covenant”",
+      "ref": "Heb 7:22"
+    }
+  ],
+  "status": "draft"
+}

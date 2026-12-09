@@ -1,0 +1,42 @@
+{
+  "id": "hebrews-chapter-1",
+  "book": "hebrews",
+  "chapter": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Through whom did God speak to the fathers in the past?",
+      "choices": ["The prophets", "The angels", "The kings", "The priests"],
+      "answer": 0,
+      "explanation": "“God spoke to our fathers through the prophets”",
+      "ref": "Heb 1:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "What does God say the Son's throne will do?",
+      "choices": [
+        "Pass to the angels",
+        "Endure forever and ever",
+        "Fall in a day",
+        "Stand only in Jerusalem"
+      ],
+      "answer": 1,
+      "explanation": "“Your throne, O God, endures forever and ever”",
+      "ref": "Heb 1:8"
+    },
+    {
+      "id": "q3",
+      "prompt": "What are the angels, according to 1:14?",
+      "choices": [
+        "Rulers of the world to come",
+        "Judges of the nations",
+        "Ministering spirits sent to serve",
+        "Priests of the heavenly temple"
+      ],
+      "answer": 2,
+      "explanation": "“Are not the angels ministering spirits sent to serve”",
+      "ref": "Heb 1:14"
+    }
+  ],
+  "status": "draft"
+}

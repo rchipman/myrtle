@@ -1,0 +1,34 @@
+{
+  "book": "hebrews",
+  "chapter": 8,
+  "quotes": [
+    {
+      "id": "q1",
+      "from": [5, 142],
+      "to": [5, 230],
+      "text": "“See to it that you make everything according to the pattern shown you on the mountain.”",
+      "checked": true,
+      "who": "lord",
+      "note": "Exodus 25:40, God to Moses."
+    },
+    {
+      "id": "q2",
+      "from": [8, 46],
+      "to": [12, 74],
+      "text": "“Behold, the days are coming, declares the Lord, when I will make a new covenant with the house of Israel and with the house of Judah. It will not be like the covenant I made with their fathers when I took them by the hand to lead them out of the land of Egypt, because they did not abide by My covenant, and I disregarded them, declares the Lord. For this is the covenant I will make with the house of Israel after those days, declares the Lord. I will put My laws in their minds and inscribe them on their hearts. And I will be their God, and they will be My people. No longer will each one teach his neighbor or his brother, saying, ‘Know the Lord,’ because they will all know Me, from the least of them to the greatest. For I will forgive their iniquities and will remember their sins no more.”",
+      "checked": true,
+      "who": "lord",
+      "note": "Jeremiah 31:31–34, the new covenant."
+    },
+    {
+      "id": "q3",
+      "from": [11, 67],
+      "to": [11, 83],
+      "text": "‘Know the Lord,’",
+      "checked": true,
+      "within": "q2",
+      "label": "neighbors",
+      "note": "What people will no longer need to tell each other."
+    }
+  ]
+}

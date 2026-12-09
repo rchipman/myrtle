@@ -1,0 +1,78 @@
+{
+  "cues": [
+    {
+      "at": "1-13",
+      "to": "idea:run-the-race"
+    },
+    {
+      "at": "1",
+      "to": "thing",
+      "title": "A great cloud of witnesses",
+      "text": "The heroes of chapter 11 are pictured like a crowd in a stadium. The Greek word for witness also gave English the word martyr."
+    },
+    {
+      "at": "2",
+      "to": "name:jesus"
+    },
+    {
+      "at": "16",
+      "to": "name:esau"
+    },
+    {
+      "at": "16",
+      "to": "word:birthright"
+    },
+    {
+      "at": "14-29",
+      "to": "idea:mount-zion-and-the-city-to-come"
+    },
+    {
+      "at": "18-21",
+      "to": "event:covenant-at-sinai"
+    },
+    {
+      "at": "24",
+      "to": "name:abel"
+    },
+    {
+      "at": "26",
+      "to": "name:haggai"
+    },
+    {
+      "at": "29",
+      "to": "god"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-3",
+      "title": "Run the race",
+      "summary": "With so many witnesses around, believers should throw off what slows them down and run with endurance, eyes fixed on Jesus, who endured the cross for the joy ahead.",
+      "cast": ["jesus"]
+    },
+    {
+      "at": "4-13",
+      "title": "The Lord disciplines his children",
+      "summary": "Hardship is part of God's training, as a father trains a son. It hurts for now but later yields peace. So strengthen weak knees and make straight paths.",
+      "cast": [],
+      "notes": [
+        {
+          "at": "11",
+          "text": "Greek runners and wrestlers trained hard for months. The writer uses words from the gymnasium, the training ground."
+        }
+      ]
+    },
+    {
+      "at": "14-17",
+      "title": "Don't be like Esau",
+      "summary": "Pursue peace and holiness. Watch that no bitter root grows up, and that no one is like Esau, who sold his birthright for one meal and later could not get the blessing back.",
+      "cast": ["esau"]
+    },
+    {
+      "at": "18-29",
+      "title": "Mount Zion",
+      "summary": "Believers have not come to a burning mountain like Sinai, but to Mount Zion, the city of the living God, to angels and to Jesus. They receive a kingdom that cannot be shaken, so they worship with awe.",
+      "cast": ["moses", "jesus", "abel"]
+    }
+  ]
+}

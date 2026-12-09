@@ -1,0 +1,59 @@
+{
+  "id": "a-priest-like-melchizedek-quiz",
+  "idea": "a-priest-like-melchizedek",
+  "book": "hebrews",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What does the name Melchizedek mean, according to Hebrews?",
+      "choices": [
+        "King of righteousness",
+        "Servant of God",
+        "Priest of peace",
+        "Son of the morning"
+      ],
+      "answer": 0,
+      "explanation": "His name means “king of righteousness.”",
+      "ref": "Heb 7:2",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What did Abraham give Melchizedek?",
+      "choices": [
+        "His son Isaac",
+        "A tenth of everything",
+        "A golden crown",
+        "A flock of sheep"
+      ],
+      "answer": 1,
+      "explanation": "“and Abraham apportioned to him a tenth of everything”",
+      "ref": "Heb 7:2",
+      "page": 1
+    },
+    {
+      "id": "q3",
+      "prompt": "From which tribe did Jesus descend?",
+      "choices": ["Levi", "Benjamin", "Judah", "Ephraim"],
+      "answer": 2,
+      "explanation": "“For it is clear that our Lord descended from Judah”",
+      "ref": "Heb 7:14",
+      "page": 3
+    },
+    {
+      "id": "q4",
+      "prompt": "What scroll from Qumran pictures Melchizedek as a heavenly leader?",
+      "choices": [
+        "The Isaiah Scroll",
+        "The Copper Scroll",
+        "The War Scroll",
+        "11Q13"
+      ],
+      "answer": 3,
+      "explanation": "A scroll from Qumran Cave 11 pictures Melchizedek as a heavenly leader of God's angels.",
+      "ref": "Heb 7:3",
+      "page": 5
+    }
+  ],
+  "status": "draft"
+}

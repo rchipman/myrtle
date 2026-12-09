@@ -1,0 +1,56 @@
+{
+  "cues": [
+    {
+      "at": "1-6",
+      "to": "idea:today-if-you-hear-his-voice"
+    },
+    {
+      "at": "1",
+      "to": "word:apostle"
+    },
+    {
+      "at": "2",
+      "to": "name:moses"
+    },
+    {
+      "at": "7-19",
+      "to": "idea:today-if-you-hear-his-voice"
+    },
+    {
+      "at": "16-19",
+      "to": "event:rebellion-in-the-wilderness"
+    },
+    {
+      "at": "7",
+      "to": "thing",
+      "title": "Psalm 95",
+      "text": "Synagogues and later churches sang Psalm 95 as a call to worship. Hebrews takes its warning seriously: the word “Today” is still open."
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-6",
+      "title": "Greater than Moses",
+      "summary": "Moses was faithful as a servant in God's house. Jesus is faithful as the Son over that house, and believers are his house if they hold firmly to their hope.",
+      "cast": ["jesus", "moses"],
+      "notes": [
+        {
+          "at": "5",
+          "text": "Numbers 12:7 is the source of the praise of Moses as faithful in all God's house."
+        }
+      ]
+    },
+    {
+      "at": "7-19",
+      "title": "Today, if you hear his voice",
+      "summary": "Psalm 95 recalls the wilderness, where the people tested God for forty years and could not enter his rest. Believers should encourage one another daily so no one is hardened by sin.",
+      "cast": ["moses"],
+      "notes": [
+        {
+          "at": "13",
+          "text": "“Daily” is the point. The writer pictures a church that meets and checks on one another, not one that meets once in a while."
+        }
+      ]
+    }
+  ]
+}

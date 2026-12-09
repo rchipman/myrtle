@@ -1,0 +1,59 @@
+{
+  "id": "run-the-race-quiz",
+  "idea": "run-the-race",
+  "book": "hebrews",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What surrounds the runners in 12:1?",
+      "choices": [
+        "A great cloud of witnesses",
+        "A wall of fire",
+        "A crowd of soldiers",
+        "A choir of angels"
+      ],
+      "answer": 0,
+      "explanation": "“since we are surrounded by such a great cloud of witnesses”",
+      "ref": "Heb 12:1",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "Whom does the Lord discipline?",
+      "choices": [
+        "Only the wicked",
+        "The one He loves",
+        "Only the priests",
+        "No one at all"
+      ],
+      "answer": 1,
+      "explanation": "“For the Lord disciplines the one He loves”",
+      "ref": "Heb 12:6",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "What did Esau sell for a single meal?",
+      "choices": [
+        "His sword",
+        "His father's flocks",
+        "His birthright",
+        "His coat"
+      ],
+      "answer": 2,
+      "explanation": "“Esau, who for a single meal sold his birthright”",
+      "ref": "Heb 12:16",
+      "page": 3
+    },
+    {
+      "id": "q4",
+      "prompt": "Which English word comes from the Greek word for witness?",
+      "choices": ["Marathon", "Mystery", "Monument", "Martyr"],
+      "answer": 3,
+      "explanation": "The Greek word for witness, martys, gave English the word martyr.",
+      "ref": "Heb 12:1",
+      "page": 4
+    }
+  ],
+  "status": "draft"
+}

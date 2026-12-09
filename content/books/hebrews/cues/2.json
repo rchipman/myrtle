@@ -1,0 +1,60 @@
+{
+  "cues": [
+    {
+      "at": "1-4",
+      "to": "idea:such-a-great-salvation"
+    },
+    {
+      "at": "1",
+      "to": "thing",
+      "title": "Drifting",
+      "text": "The verb pictures a boat slipping past its harbor because no one is watching the current. The danger is not rebellion but slow neglect."
+    },
+    {
+      "at": "5-18",
+      "to": "idea:such-a-great-salvation"
+    },
+    {
+      "at": "9",
+      "to": "name:jesus"
+    },
+    {
+      "at": "10",
+      "to": "word:forerunner"
+    },
+    {
+      "at": "16",
+      "to": "name:abraham"
+    },
+    {
+      "at": "17",
+      "to": "word:high-priest"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-4",
+      "title": "Don't drift away",
+      "summary": "If the message given through angels at Sinai had to be obeyed, how much more the salvation first spoken by the Lord and confirmed by signs and miracles.",
+      "cast": ["jesus"]
+    },
+    {
+      "at": "5-9",
+      "title": "Crowned with glory",
+      "summary": "Psalm 8 says God put all things under humanity's feet. We don't see that yet, but we see Jesus, made lower than the angels for a while, now crowned because he tasted death for everyone.",
+      "cast": ["jesus", "david"]
+    },
+    {
+      "at": "10-18",
+      "title": "Made like his brothers",
+      "summary": "Jesus shares our flesh and blood, calls his people brothers and breaks the devil's power over death. He was made like them so he could be a merciful high priest who helps those being tested.",
+      "cast": ["jesus", "abraham"],
+      "notes": [
+        {
+          "at": "12",
+          "text": "Hebrews puts Psalm 22, the psalm Jesus quoted from the cross, back in his mouth, this time as a song of praise among his brothers."
+        }
+      ]
+    }
+  ]
+}

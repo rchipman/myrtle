@@ -1,0 +1,59 @@
+{
+  "id": "a-better-covenant-quiz",
+  "idea": "a-better-covenant",
+  "book": "hebrews",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What does the writer call the earthly place of worship?",
+      "choices": [
+        "A copy and shadow of what is in heaven",
+        "The house of the angels",
+        "The gate of heaven",
+        "The true tabernacle"
+      ],
+      "answer": 0,
+      "explanation": "“The place where they serve is a copy and shadow of what is in heaven.”",
+      "ref": "Heb 8:5",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "Which prophet's words about a new covenant are quoted in chapter 8?",
+      "choices": ["Isaiah", "Jeremiah", "Jonah", "Malachi"],
+      "answer": 1,
+      "explanation": "“Behold, the days are coming, declares the Lord, when I will make a new covenant”",
+      "ref": "Heb 8:8",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "Where will God write his laws in the new covenant?",
+      "choices": [
+        "On tablets of stone",
+        "On the temple walls",
+        "On their hearts",
+        "On a scroll in the ark"
+      ],
+      "answer": 2,
+      "explanation": "“I will put My laws in their minds and inscribe them on their hearts.”",
+      "ref": "Heb 8:10",
+      "page": 2
+    },
+    {
+      "id": "q4",
+      "prompt": "What did the Catholic Church teach in 1965 about the Jewish people?",
+      "choices": [
+        "They must keep the temple sacrifices",
+        "They should all move to Rome",
+        "They wrote the letter to the Hebrews",
+        "They should not be presented as rejected or accursed"
+      ],
+      "answer": 3,
+      "explanation": "Nostra aetate taught that Jews should not be presented as rejected or accursed.",
+      "ref": "Heb 8:13",
+      "page": 5
+    }
+  ],
+  "status": "draft"
+}

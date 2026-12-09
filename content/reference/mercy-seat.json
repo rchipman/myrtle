@@ -1,0 +1,31 @@
+{
+  "id": "mercy-seat",
+  "kind": "custom",
+  "term": "mercy seat",
+  "forms": ["mercy seats"],
+  "summary": "The gold lid on top of the ark of the covenant, with two cherubim over it. On the Day of Atonement the high priest sprinkled blood on it.",
+  "body": [
+    "The mercy seat was a slab of pure gold that covered the ark of the covenant. Two gold cherubim stood at its ends, their wings spread over it. God told Moses he would meet with him there, above the lid and between the cherubim.",
+    "Once a year, on the Day of Atonement, the high priest went behind the veil and sprinkled blood on the mercy seat for his own sins and the people's. The Hebrew word is kapporet, linked to the verb for making atonement. The Greek Old Testament calls it hilastērion, the word Paul uses in Romans 3:25.",
+    "The English name comes from William Tyndale in the 1530s, who followed Martin Luther's German Gnadenstuhl, “seat of grace.” Hebrews mentions it once, then says there is no time to talk about it in detail."
+  ],
+  "refs": ["Exod 25:17-22", "Lev 16:14-15", "Heb 9:5", "Rom 3:25"],
+  "claims": [
+    {
+      "text": "God told Moses to make a gold mercy seat with two cherubim and set it on top of the ark, where he would meet with him.",
+      "certainty": "scripture",
+      "refs": ["Exod 25:17-22"]
+    },
+    {
+      "text": "On the Day of Atonement the high priest sprinkled blood on the mercy seat.",
+      "certainty": "scripture",
+      "refs": ["Lev 16:14-15"]
+    },
+    {
+      "text": "The English term “mercy seat” was coined by William Tyndale, following Luther's Gnadenstuhl, to render the Hebrew kapporet.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-mercy-seat"]
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,58 @@
+{
+  "cues": [
+    {
+      "at": "1-4",
+      "to": "idea:god-has-spoken-by-his-son"
+    },
+    {
+      "at": "2",
+      "to": "name:jesus"
+    },
+    {
+      "at": "1",
+      "to": "thing",
+      "title": "A letter with no greeting",
+      "text": "Most letters of the time opened with the writer's name and a greeting. Hebrews has neither. It starts like a sermon and only reads like a letter at the very end."
+    },
+    {
+      "at": "5-14",
+      "to": "word:septuagint"
+    },
+    {
+      "at": "5-13",
+      "to": "thing",
+      "title": "Seven Scripture quotes",
+      "text": "Chapter 1 strings together seven quotations, mostly from the Psalms, to show that the Son is greater than the angels."
+    },
+    {
+      "at": "13",
+      "to": "god"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-4",
+      "title": "God has spoken by his Son",
+      "summary": "God once spoke in many ways through the prophets. Now he has spoken by his Son, who made the world, shows God's glory, cleansed sins and sat down at God's right hand.",
+      "cast": ["jesus"],
+      "notes": [
+        {
+          "at": "3",
+          "text": "The word “radiance” pictures light shining out from a source, like rays from the sun. Early church writers used this verse to say the Son shares God's own nature."
+        }
+      ]
+    },
+    {
+      "at": "5-14",
+      "title": "Greater than the angels",
+      "summary": "A chain of psalms and prophecies shows that God calls Jesus his Son, has the angels worship him and seats him at his right hand. Angels are servants sent to help.",
+      "cast": ["jesus", "david"],
+      "notes": [
+        {
+          "at": "6",
+          "text": "This line follows the Greek Old Testament of Deuteronomy 32:43. The standard Hebrew text of that verse is shorter and lacks it."
+        }
+      ]
+    }
+  ]
+}

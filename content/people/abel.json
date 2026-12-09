@@ -1,0 +1,42 @@
+{
+  "kind": "person",
+  "id": "abel",
+  "name": "Abel",
+  "say": {
+    "respell": "AY-buhl"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "הֶבֶל",
+    "translit": "Hevel"
+  },
+  "placeholder": "man-patriarchs",
+  "summary": "The second son of Adam and Eve, a shepherd whose offering God accepted. His brother Cain killed him in anger. Hebrews names him first in its roll of faith.",
+  "claims": [
+    {
+      "text": "Abel kept flocks and brought an offering from the firstborn of his flock, and the LORD looked with favor on it. Cain then rose up against him and killed him.",
+      "certainty": "scripture",
+      "refs": ["Gen 4:2-8"]
+    },
+    {
+      "text": "Hebrews says that by faith Abel offered a better sacrifice than Cain and still speaks, though he is dead. It adds that the blood of Jesus speaks a better word than the blood of Abel.",
+      "certainty": "scripture",
+      "refs": ["Heb 11:4", "Heb 12:24"]
+    },
+    {
+      "text": "Jesus spoke of the blood of righteous Abel as the first of the innocent blood shed in Scripture.",
+      "certainty": "scripture",
+      "refs": ["Matt 23:35", "Luke 11:51"]
+    },
+    {
+      "text": "His Hebrew name, hevel, means breath or vapor, a word many readers link to his short life. Christians have long called him the first martyr.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-cain-and-abel"]
+    }
+  ],
+  "tags": {
+    "passages": ["Gen 4:1-16", "Heb 11:4", "Heb 12:24"],
+    "people": ["cain", "adam", "eve"]
+  },
+  "status": "draft"
+}

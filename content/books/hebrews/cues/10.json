@@ -1,0 +1,66 @@
+{
+  "cues": [
+    {
+      "at": "1-18",
+      "to": "idea:once-for-all"
+    },
+    {
+      "at": "1",
+      "to": "word:sacrifice"
+    },
+    {
+      "at": "5",
+      "to": "thing",
+      "title": "A body you prepared",
+      "text": "The Hebrew text of Psalm 40:6 says “my ears you have opened.” Hebrews follows the Greek Old Testament, which reads “a body you prepared for me.”"
+    },
+    {
+      "at": "19-39",
+      "to": "idea:draw-near-and-hold-fast"
+    },
+    {
+      "at": "20",
+      "to": "word:veil-of-the-temple"
+    },
+    {
+      "at": "26-31",
+      "to": "idea:draw-near-and-hold-fast"
+    },
+    {
+      "at": "38",
+      "to": "name:habakkuk"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-18",
+      "title": "One sacrifice",
+      "summary": "The law's sacrifices are repeated every year and cannot take away sins. Christ came to do God's will and offered one sacrifice for all time. Then he sat down, for where sins are forgiven no offering remains.",
+      "cast": ["jesus", "david"]
+    },
+    {
+      "at": "19-25",
+      "title": "Draw near",
+      "summary": "Since Jesus has opened a new and living way through the curtain, let us draw near with true hearts, hold fast our hope and stir one another to love, not giving up meeting together.",
+      "cast": ["jesus"]
+    },
+    {
+      "at": "26-31",
+      "title": "A fearful warning",
+      "summary": "There is no sacrifice left for those who go on sinning on purpose after knowing the truth. If rejecting Moses' law brought death, how much worse to trample the Son of God.",
+      "cast": ["moses"]
+    },
+    {
+      "at": "32-39",
+      "title": "Remember the early days",
+      "summary": "The readers once stood firm under insult and the loss of their property, and cared for those in prison. They must not throw away their confidence now. The righteous will live by faith.",
+      "cast": ["habakkuk"],
+      "notes": [
+        {
+          "at": "34",
+          "text": "This is one of the few clues to who the readers were. Some link it to the expulsion of Jews from Rome under Claudius in 49."
+        }
+      ]
+    }
+  ]
+}

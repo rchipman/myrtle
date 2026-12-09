@@ -1,0 +1,46 @@
+{
+  "cues": [
+    {
+      "at": "1-10",
+      "to": "idea:a-high-priest-who-sympathizes"
+    },
+    {
+      "at": "4",
+      "to": "name:aaron"
+    },
+    {
+      "at": "6",
+      "to": "name:melchizedek"
+    },
+    {
+      "at": "7",
+      "to": "thing",
+      "title": "Loud cries and tears",
+      "text": "Many readers hear an echo of Jesus praying in Gethsemane, though Hebrews does not name the place."
+    },
+    {
+      "at": "11-14",
+      "to": "idea:an-anchor-for-the-soul"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-10",
+      "title": "Called like Aaron",
+      "summary": "Every high priest is chosen from among people and shares their weakness. Christ did not take the honor himself. God called him a priest forever, and he learned obedience through what he suffered.",
+      "cast": ["jesus", "aaron", "melchizedek"]
+    },
+    {
+      "at": "11-14",
+      "title": "Milk, not solid food",
+      "summary": "The writer has much more to say but the readers have grown slow to listen. By now they should be teachers, yet they still need milk. Solid food is for the mature.",
+      "cast": [],
+      "notes": [
+        {
+          "at": "12",
+          "text": "The “elementary truths” are the ABCs, the basic letters a child learns first."
+        }
+      ]
+    }
+  ]
+}

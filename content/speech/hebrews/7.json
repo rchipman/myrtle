@@ -1,0 +1,61 @@
+{
+  "book": "hebrews",
+  "chapter": 7,
+  "quotes": [
+    {
+      "id": "q1",
+      "from": [2, 76],
+      "to": [2, 100],
+      "text": "“king of righteousness.”",
+      "checked": true,
+      "label": "the name’s meaning",
+      "note": "What the name Melchizedek means."
+    },
+    {
+      "id": "q2",
+      "from": [2, 112],
+      "to": [2, 127],
+      "text": "“king of Salem”",
+      "checked": true,
+      "label": "the title",
+      "note": "Melchizedek’s title in Genesis 14:18."
+    },
+    {
+      "id": "q3",
+      "from": [2, 134],
+      "to": [2, 150],
+      "text": "“king of peace.”",
+      "checked": true,
+      "label": "the title’s meaning",
+      "note": "What “king of Salem” means."
+    },
+    {
+      "id": "q4",
+      "from": [17, 21],
+      "to": [17, 76],
+      "text": "“You are a priest forever in the order of Melchizedek.”",
+      "checked": true,
+      "who": "lord",
+      "note": "Psalm 110:4."
+    },
+    {
+      "id": "q5",
+      "from": [21, 67],
+      "to": [21, 145],
+      "text": "“The Lord has sworn and will not change His mind: ‘You are a priest forever.’”",
+      "checked": true,
+      "who": "lord",
+      "note": "Psalm 110:4, God’s oath."
+    },
+    {
+      "id": "q6",
+      "from": [21, 117],
+      "to": [21, 144],
+      "text": "‘You are a priest forever.’",
+      "checked": true,
+      "within": "q5",
+      "who": "lord",
+      "note": "God’s oath to the priest-king."
+    }
+  ]
+}

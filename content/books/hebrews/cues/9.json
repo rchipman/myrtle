@@ -1,0 +1,74 @@
+{
+  "cues": [
+    {
+      "at": "1-10",
+      "to": "idea:once-for-all"
+    },
+    {
+      "at": "2",
+      "to": "word:lampstand"
+    },
+    {
+      "at": "2",
+      "to": "word:bread-of-the-presence"
+    },
+    {
+      "at": "3",
+      "to": "word:veil-of-the-temple"
+    },
+    {
+      "at": "4",
+      "to": "word:manna"
+    },
+    {
+      "at": "5",
+      "to": "word:mercy-seat"
+    },
+    {
+      "at": "7",
+      "to": "word:high-priest"
+    },
+    {
+      "at": "11-28",
+      "to": "idea:once-for-all"
+    },
+    {
+      "at": "13",
+      "to": "word:red-heifer"
+    },
+    {
+      "at": "18-20",
+      "to": "event:covenant-at-sinai"
+    },
+    {
+      "at": "19",
+      "to": "word:hyssop"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-10",
+      "title": "The earthly sanctuary",
+      "summary": "The first covenant had a tent with a holy place and a Most Holy Place. Only the high priest went into the inner room, once a year, with blood. This was a sign the way in was not yet open.",
+      "cast": ["aaron", "moses"],
+      "notes": [
+        {
+          "at": "4",
+          "text": "Hebrews places the altar of incense with the Most Holy Place. Readers have long asked why, since Exodus puts it in front of the curtain."
+        }
+      ]
+    },
+    {
+      "at": "11-22",
+      "title": "By his own blood",
+      "summary": "Christ entered the true Most Holy Place once for all by his own blood. If animal blood made the body clean, how much more will his blood cleanse the conscience. A will takes effect only after a death.",
+      "cast": ["jesus", "moses"]
+    },
+    {
+      "at": "23-28",
+      "title": "Once for all",
+      "summary": "Christ did not enter a man-made sanctuary to offer himself again and again. He appeared once at the end of the ages to put away sin, and will appear a second time to bring salvation.",
+      "cast": ["jesus"]
+    }
+  ]
+}

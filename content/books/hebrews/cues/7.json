@@ -1,0 +1,68 @@
+{
+  "cues": [
+    {
+      "at": "1-10",
+      "to": "idea:a-priest-like-melchizedek"
+    },
+    {
+      "at": "1",
+      "to": "name:melchizedek"
+    },
+    {
+      "at": "1-2",
+      "to": "event:melchizedek-meets-abraham"
+    },
+    {
+      "at": "2",
+      "to": "word:tithe"
+    },
+    {
+      "at": "3",
+      "to": "thing",
+      "title": "Without father or mother",
+      "text": "Genesis names no parents for Melchizedek and tells of no birth or death. Hebrews treats that silence as a picture of the Son, who has no end."
+    },
+    {
+      "at": "5",
+      "to": "word:levite"
+    },
+    {
+      "at": "11-28",
+      "to": "idea:a-priest-like-melchizedek"
+    },
+    {
+      "at": "14",
+      "to": "name:judah"
+    },
+    {
+      "at": "22",
+      "to": "word:surety"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-10",
+      "title": "King of righteousness",
+      "summary": "Melchizedek, king of Salem and priest of God Most High, blessed Abraham and received a tenth from him. Even Levi, still in Abraham's body, paid the tenth to him.",
+      "cast": ["melchizedek", "abraham", "levi"],
+      "notes": [
+        {
+          "at": "1",
+          "text": "Melchizedek appears only twice in the Old Testament: Genesis 14 and Psalm 110."
+        }
+      ]
+    },
+    {
+      "at": "11-28",
+      "title": "A priest forever",
+      "summary": "If the Levitical priests could make people perfect, no new priest would be needed. Jesus, from Judah, is a priest by God's oath and by an indestructible life. He always lives to plead for his people.",
+      "cast": ["jesus", "melchizedek", "aaron"],
+      "notes": [
+        {
+          "at": "25",
+          "text": "“To the uttermost” is how older English Bibles put it. The Greek can mean completely or forever, and both fit."
+        }
+      ]
+    }
+  ]
+}

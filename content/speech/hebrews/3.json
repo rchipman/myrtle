@@ -1,0 +1,44 @@
+{
+  "book": "hebrews",
+  "chapter": 3,
+  "quotes": [
+    {
+      "id": "q1",
+      "from": [7, 36],
+      "to": [11, 66],
+      "text": "“Today, if you hear His voice, do not harden your hearts, as you did in the rebellion, in the day of testing in the wilderness, where your fathers tested and tried Me, and for forty years saw My works. Therefore I was angry with that generation, and I said, ‘Their hearts are always going astray, and they have not known My ways.’ So I swore on oath in My anger, ‘They shall never enter My rest.’”",
+      "checked": true,
+      "who": "lord",
+      "note": "Psalm 95:7–11. Hebrews says the Holy Spirit speaks these words."
+    },
+    {
+      "id": "q2",
+      "from": [10, 56],
+      "to": [10, 128],
+      "text": "‘Their hearts are always going astray, and they have not known My ways.’",
+      "checked": true,
+      "within": "q1",
+      "who": "lord",
+      "note": "God’s words about the wilderness generation (Psalm 95:10)."
+    },
+    {
+      "id": "q3",
+      "from": [11, 32],
+      "to": [11, 65],
+      "text": "‘They shall never enter My rest.’",
+      "checked": true,
+      "within": "q1",
+      "who": "lord",
+      "note": "God’s oath in Psalm 95:11."
+    },
+    {
+      "id": "q4",
+      "from": [15, 21],
+      "to": [15, 108],
+      "text": "“Today, if you hear His voice, do not harden your hearts, as you did in the rebellion.”",
+      "checked": true,
+      "who": "lord",
+      "note": "Psalm 95:7–8 again."
+    }
+  ]
+}

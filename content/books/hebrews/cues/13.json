@@ -1,0 +1,67 @@
+{
+  "cues": [
+    {
+      "at": "1-25",
+      "to": "idea:mount-zion-and-the-city-to-come"
+    },
+    {
+      "at": "2",
+      "to": "thing",
+      "title": "Angels unawares",
+      "text": "Many readers hear Abraham in this verse. He welcomed three visitors at his tent and found that one was the LORD."
+    },
+    {
+      "at": "8",
+      "to": "name:jesus"
+    },
+    {
+      "at": "10",
+      "to": "word:altar"
+    },
+    {
+      "at": "12",
+      "to": "event:outside-the-city-gate"
+    },
+    {
+      "at": "23",
+      "to": "name:timothy"
+    },
+    {
+      "at": "24",
+      "to": "event:greetings-from-italy"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-6",
+      "title": "Keep on loving",
+      "summary": "Keep loving one another. Welcome strangers, remember prisoners, honor marriage and stay free from the love of money, because God has said he will never leave you.",
+      "cast": [],
+      "notes": [
+        {
+          "at": "3",
+          "text": "Visiting prisoners was costly. Roman prisons gave little food, and friends had to bring it, which could mark them as friends of a criminal."
+        }
+      ]
+    },
+    {
+      "at": "7-19",
+      "title": "Outside the camp",
+      "summary": "Remember your leaders and copy their faith. Jesus is the same forever. He suffered outside the gate, so go out to him, bearing his disgrace, for here we have no lasting city.",
+      "cast": ["jesus"]
+    },
+    {
+      "at": "20-25",
+      "title": "Grace be with you",
+      "summary": "The writer prays that the God of peace will equip them to do his will. He adds a short note: Timothy is free, and those from Italy send greetings.",
+      "place": "italy",
+      "cast": ["timothy", "jesus"],
+      "notes": [
+        {
+          "at": "22",
+          "text": "The writer calls this long sermon a “brief” letter. Read aloud, it takes under an hour."
+        }
+      ]
+    }
+  ]
+}

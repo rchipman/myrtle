@@ -1,0 +1,54 @@
+{
+  "kind": "person",
+  "id": "cain",
+  "name": "Cain",
+  "say": {
+    "respell": "KAYN"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "קַיִן",
+    "translit": "Qayin"
+  },
+  "placeholder": "man-patriarchs",
+  "summary": "The first son of Adam and Eve, a farmer. When God did not accept his offering, he grew angry and killed his brother Abel, and God sent him away as a wanderer.",
+  "claims": [
+    {
+      "text": "Cain worked the soil and brought an offering of its fruit. When God looked with favor on Abel's offering and not on his, he killed Abel in the field.",
+      "certainty": "scripture",
+      "refs": ["Gen 4:2-8"]
+    },
+    {
+      "text": "God put a mark on Cain so that no one who found him would kill him, and he settled in the land of Nod, east of Eden.",
+      "certainty": "scripture",
+      "refs": ["Gen 4:15-16"]
+    },
+    {
+      "text": "The New Testament holds Cain up as a warning. Hebrews says Abel offered a better sacrifice than Cain, and 1 John says Cain belonged to the evil one.",
+      "certainty": "scripture",
+      "refs": ["Heb 11:4", "1John 3:12", "Jude 11"]
+    },
+    {
+      "text": "Readers have long asked why God preferred Abel's offering, and the Bible does not say plainly. Some point to the heart of the giver, as Hebrews does, and others to the kind of gift.",
+      "certainty": "debated",
+      "sources": ["wikipedia-cain-and-abel"],
+      "positions": [
+        {
+          "label": "The giver's faith",
+          "text": "Hebrews 11:4 says Abel offered his gift by faith, and many readers take the difference to lie in the two brothers' hearts.",
+          "sources": ["wikipedia-cain-and-abel"]
+        },
+        {
+          "label": "The gift itself",
+          "text": "Others note that Abel brought the firstborn and their fat portions, while Cain brought only some of his crop.",
+          "sources": ["wikipedia-cain-and-abel"]
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "passages": ["Gen 4:1-17", "Heb 11:4"],
+    "people": ["abel", "adam", "eve"]
+  },
+  "status": "draft"
+}

@@ -1,0 +1,37 @@
+{
+  "id": "hebrews-chapter-11",
+  "book": "hebrews",
+  "chapter": 11,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Who built an ark to save his family?",
+      "choices": ["Enoch", "Abraham", "Noah", "Joseph"],
+      "answer": 2,
+      "explanation": "“By faith Noah ... built an ark to save his family”",
+      "ref": "Heb 11:7"
+    },
+    {
+      "id": "q2",
+      "prompt": "What did Joseph give instructions about when his end was near?",
+      "choices": [
+        "His coat",
+        "His brothers' land",
+        "His tomb in Egypt",
+        "His bones"
+      ],
+      "answer": 3,
+      "explanation": "“and gave instructions about his bones”",
+      "ref": "Heb 11:22"
+    },
+    {
+      "id": "q3",
+      "prompt": "How long did the people march around Jericho before its walls fell?",
+      "choices": ["Seven days", "Three days", "Forty days", "One day"],
+      "answer": 0,
+      "explanation": "“after the people had marched around them for seven days”",
+      "ref": "Heb 11:30"
+    }
+  ],
+  "status": "draft"
+}

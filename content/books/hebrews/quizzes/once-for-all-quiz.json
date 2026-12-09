@@ -1,0 +1,59 @@
+{
+  "id": "once-for-all-quiz",
+  "idea": "once-for-all",
+  "book": "hebrews",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "How often did the high priest enter the Most Holy Place?",
+      "choices": [
+        "Only once a year",
+        "Every morning",
+        "Every Sabbath",
+        "Never"
+      ],
+      "answer": 0,
+      "explanation": "“only the high priest entered the second room, and then only once a year”",
+      "ref": "Heb 9:7",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "By whose blood did Christ enter the Most Holy Place?",
+      "choices": [
+        "The blood of goats and calves",
+        "His own",
+        "The blood of a red heifer",
+        "The blood of a Passover lamb"
+      ],
+      "answer": 1,
+      "explanation": "“He entered the Most Holy Place once for all by His own blood”",
+      "ref": "Heb 9:12",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "What did Christ do after offering one sacrifice for sins?",
+      "choices": [
+        "He stood to offer it again",
+        "He returned to the temple",
+        "He sat down at the right hand of God",
+        "He went to Mount Sinai"
+      ],
+      "answer": 2,
+      "explanation": "“He sat down at the right hand of God.”",
+      "ref": "Heb 10:12",
+      "page": 3
+    },
+    {
+      "id": "q4",
+      "prompt": "What can the Greek word diathēkē mean besides covenant?",
+      "choices": ["A temple", "A sacrifice", "A curtain", "A will"],
+      "answer": 3,
+      "explanation": "“In the case of a will, it is necessary to establish the death of the one who made it”",
+      "ref": "Heb 9:16",
+      "page": 4
+    }
+  ],
+  "status": "draft"
+}

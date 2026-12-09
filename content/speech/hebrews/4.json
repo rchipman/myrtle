@@ -1,0 +1,61 @@
+{
+  "book": "hebrews",
+  "chapter": 4,
+  "quotes": [
+    {
+      "id": "q1",
+      "from": [3, 89],
+      "to": [3, 156],
+      "text": "“So I swore on oath in My anger, ‘They shall never enter My rest.’”",
+      "checked": true,
+      "who": "lord",
+      "note": "Psalm 95:11."
+    },
+    {
+      "id": "q2",
+      "from": [3, 122],
+      "to": [3, 155],
+      "text": "‘They shall never enter My rest.’",
+      "checked": true,
+      "within": "q1",
+      "who": "lord",
+      "note": "God’s oath in Psalm 95:11."
+    },
+    {
+      "id": "q3",
+      "from": [4, 66],
+      "to": [4, 121],
+      "text": "“And on the seventh day God rested from all His works.”",
+      "checked": true,
+      "label": "Scripture",
+      "note": "Genesis 2:2."
+    },
+    {
+      "id": "q4",
+      "from": [5, 44],
+      "to": [5, 77],
+      "text": "“They shall never enter My rest.”",
+      "checked": true,
+      "who": "lord",
+      "note": "Psalm 95:11."
+    },
+    {
+      "id": "q5",
+      "from": [7, 38],
+      "to": [7, 46],
+      "text": "“Today,”",
+      "checked": true,
+      "label": "Scripture",
+      "note": "The word “Today” from Psalm 95:7."
+    },
+    {
+      "id": "q6",
+      "from": [7, 113],
+      "to": [7, 171],
+      "text": "“Today, if you hear His voice, do not harden your hearts.”",
+      "checked": true,
+      "who": "lord",
+      "note": "Psalm 95:7–8, spoken through David."
+    }
+  ]
+}
