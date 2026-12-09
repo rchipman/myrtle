@@ -3,10 +3,14 @@ import { SceneManifest, type SceneAsset } from "./content/schema";
 import type { EraId } from "./story";
 
 const parsed = SceneManifest.parse(manifest);
-/** Only reviewed scenes are ever shown. */
+/**
+ * Only reviewed scenes are ever shown, and none retired: since 2026-12-09
+ * that is all of them (the Pro paintings went; Rob: one sketch style). Each
+ * place that drew a scene shows its openly licensed twin instead.
+ */
 const scenes = new Map(
   parsed.scenes
-    .filter((s) => s.review === "approved")
+    .filter((s) => s.review === "approved" && !s.retired)
     .map((s) => [s.id, s] as const),
 );
 
@@ -35,7 +39,9 @@ const ERA_LEAD: Partial<Record<string, string>> = {
   jesus: "scene-sermon-mount",
 };
 export function eraSceneId(era: string): string | undefined {
-  return ERA_LEAD[era] ?? allScenes().find((s) => s.era === era)?.id;
+  const lead = ERA_LEAD[era];
+  if (lead && scenes.has(lead)) return lead;
+  return allScenes().find((s) => s.era === era)?.id;
 }
 
 export function sceneSrc(id: string, variant: "full" | "band" = "full") {

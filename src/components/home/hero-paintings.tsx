@@ -114,7 +114,10 @@ export function HeroPaintings({
       <div aria-hidden className="hero-canvas absolute inset-0" />
       {/* the paper wash, so the headline and buttons read over any painting */}
       <div aria-hidden className="hero-wash absolute inset-0" />
-      <div className="absolute right-(--space-4) bottom-(--space-3) left-(--space-4) flex items-center justify-end gap-2 font-ui text-xs text-white [text-shadow:0_1px_3px_rgb(0_0_0/0.7)]">
+      {/* the credit: on phones the wash has turned to paper by the band's
+          foot, so it is set in ink there; on wide screens it sits on the
+          painting, in white (Rob, 2026-12-09: not legible on mobile) */}
+      <div className="absolute right-(--space-4) bottom-(--space-3) left-(--space-4) flex items-center justify-end gap-2 font-ui text-xs text-ink-muted lg:text-white lg:[text-shadow:0_1px_3px_rgb(0_0_0/0.7)]">
         <p className="min-w-0 truncate">
           {shown.title} · {shown.credit}
         </p>
@@ -123,7 +126,7 @@ export function HeroPaintings({
             type="button"
             onClick={() => setPaused((p) => !p)}
             aria-label={paused ? "Play the paintings" : "Pause the paintings"}
-            className="grid size-7 shrink-0 place-items-center rounded-full bg-black/35 text-white hover:bg-black/55 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus"
+            className="grid size-7 shrink-0 place-items-center rounded-full bg-ink/10 text-ink hover:bg-ink/20 lg:bg-black/35 lg:text-white lg:hover:bg-black/55 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus"
           >
             {paused ? (
               <Play aria-hidden className="size-3.5 translate-x-px" />

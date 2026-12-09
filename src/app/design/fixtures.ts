@@ -214,12 +214,12 @@ export const SHELF = [
  */
 export const CARD_TILES: CardImage[] = [
   {
-    src: "/art/portraits/david-medallion.webp",
+    src: "/art/portraits/sketch-david-medallion.webp",
     alt: "Placeholder tile: painted portrait of David.",
     kind: "tile",
   },
   {
-    src: "/art/portraits/ruth-medallion.webp",
+    src: "/art/portraits/sketch-ruth-medallion.webp",
     alt: "Placeholder tile: painted portrait of Ruth.",
     kind: "tile",
   },

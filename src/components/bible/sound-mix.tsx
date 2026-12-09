@@ -198,7 +198,7 @@ export function SoundMix({
                       Hidden by your art setting.{" "}
                       <button
                         type="button"
-                        onClick={() => setAiArt("sketches")}
+                        onClick={() => setAiArt("on")}
                         className="underline underline-offset-2 hover:text-ink"
                       >
                         Show the sketches

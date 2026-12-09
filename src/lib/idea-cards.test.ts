@@ -83,10 +83,9 @@ const tile = (n: number): CardImage => ({
   kind: "tile",
 });
 const portrait: CardImage = {
-  src: "/art/portraits/ruth-medallion.webp",
-  alt: "Painted portrait of Ruth",
+  src: "/art/portraits/sketch-ruth-medallion.webp",
+  alt: "Sketch of Ruth",
   kind: "portrait",
-  painted: "/art/portraits/ruth-painted.webp",
 };
 const srcs = (images: Array<CardImage | undefined>) =>
   images.map((i) => i?.src.split("/").pop() ?? null);
@@ -100,7 +99,7 @@ describe("assignCardImages", () => {
     ).toEqual([
       "where-you-go-1.webp",
       "where-you-go-2.webp",
-      "ruth-medallion.webp",
+      "sketch-ruth-medallion.webp",
       null,
       null,
       null,
@@ -117,14 +116,14 @@ describe("assignCardImages", () => {
       "where-you-go-2.webp",
       "where-you-go-3.webp",
       "where-you-go-4.webp",
-      "ruth-medallion.webp",
+      "sketch-ruth-medallion.webp",
       null,
     ]);
   });
 
   it("falls back to the portrait, or to no image at all", () => {
     expect(srcs(assignCardImages(cards, { tiles: [], portrait }))).toEqual([
-      "ruth-medallion.webp",
+      "sketch-ruth-medallion.webp",
       null,
       null,
       null,
@@ -144,7 +143,7 @@ describe("assignCardImages", () => {
       portrait,
     });
     expect(srcs(images)).toEqual([
-      "ruth-medallion.webp",
+      "sketch-ruth-medallion.webp",
       "where-you-go-2.webp",
       null,
       null,
@@ -201,7 +200,7 @@ describe("card art", () => {
         { kind: "person", name: "Nobody", portrait: "not-drawn" },
         { kind: "place", name: "Jerusalem", portrait: "jerusalem" },
       ])?.src,
-    ).toBe("/art/portraits/jerusalem-medallion.webp");
+    ).toBe("/art/portraits/sketch-jerusalem-medallion.webp");
     expect(fallbackPortrait([{ kind: "person", name: "Naomi" }])).toBe(
       undefined,
     );

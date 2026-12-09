@@ -25,7 +25,8 @@ describe("chapterLinks", { timeout: 30_000 }, () => {
   });
 
   it("brings the chapter's painting, portraits and a chart", () => {
-    expect(chapterLinks("Gen", 15).scene).toBe("scene-abraham");
+    // the painted scenes were retired with the Pro art (Rob, 2026-12-09)
+    expect(chapterLinks("Gen", 15).scene).toBeUndefined();
     const g22 = chapterLinks("Gen", 22);
     expect(g22.scene).toBeUndefined();
     expect(g22.people[0].portrait).toBe("abraham");
@@ -46,8 +47,6 @@ describe("chapterLinks", { timeout: 30_000 }, () => {
     expect(g22.media?.src).toBe("/art/chapters/gen-22.webp");
     expect(g22.media?.credit).toBeTruthy();
     expect(g22.media?.sourceUrl).toMatch(/^https:\/\//);
-    // A painted scene comes first: no outside picture beside it.
-    expect(chapterLinks("Gen", 15).media).toBeUndefined();
     expect(chapterLinks("Gen", 23).media).toBeUndefined();
   });
 

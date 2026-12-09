@@ -29,6 +29,7 @@
       "calm": "none",
       "model": "pro",
       "review": "approved",
+      "retired": true,
       "notes": "v2 rejected: houses in Eden."
     },
     {
@@ -47,7 +48,8 @@
       ],
       "calm": "none",
       "model": "pro",
-      "review": "approved"
+      "review": "approved",
+      "retired": true
     },
     {
       "id": "scene-abraham",
@@ -64,7 +66,8 @@
       ],
       "calm": "top-left",
       "model": "pro",
-      "review": "approved"
+      "review": "approved",
+      "retired": true
     },
     {
       "id": "scene-red-sea",
@@ -82,6 +85,7 @@
       "calm": "none",
       "model": "pro",
       "review": "approved",
+      "retired": true,
       "notes": "Strong centre; good for narrow crops."
     },
     {
@@ -100,6 +104,7 @@
       "calm": "none",
       "model": "pro",
       "review": "approved",
+      "retired": true,
       "notes": "The sky above David is too small for overlaid text. Goliath's armour is generic Bronze Age; fine for v1 (see the guide's open notes)."
     },
     {
@@ -117,7 +122,8 @@
       ],
       "calm": "top-right",
       "model": "pro",
-      "review": "approved"
+      "review": "approved",
+      "retired": true
     },
     {
       "id": "scene-nativity",
@@ -136,6 +142,7 @@
       "calm": "none",
       "model": "pro",
       "review": "approved",
+      "retired": true,
       "notes": "v1 rejected: conflated Matthew's star with Luke's shepherds."
     },
     {
@@ -153,7 +160,8 @@
       ],
       "calm": "top-left",
       "model": "pro",
-      "review": "approved"
+      "review": "approved",
+      "retired": true
     },
     {
       "id": "scene-empty-tomb",
@@ -171,7 +179,8 @@
       ],
       "calm": "none",
       "model": "pro",
-      "review": "approved"
+      "review": "approved",
+      "retired": true
     },
     {
       "id": "scene-paul-voyage",
@@ -189,6 +198,7 @@
       "calm": "top-right",
       "model": "pro",
       "review": "approved",
+      "retired": true,
       "notes": "v2 rejected: included Peter, who wasn't on the voyage."
     },
     {
@@ -204,6 +214,7 @@
       "calm": "none",
       "model": "pro",
       "review": "approved",
+      "retired": true,
       "notes": "Home page Read door (Rob, 2026-12-07). No era."
     },
     {
@@ -219,6 +230,7 @@
       "calm": "none",
       "model": "pro",
       "review": "approved",
+      "retired": true,
       "notes": "Home page Atlas door (Rob, 2026-12-07). No era. Earlier tries wrote place names on the map; this one is pictures only."
     },
     {
@@ -234,6 +246,7 @@
       "calm": "none",
       "model": "pro",
       "review": "approved",
+      "retired": true,
       "notes": "Home page Paths door (Rob, 2026-12-07). No era."
     }
   ]

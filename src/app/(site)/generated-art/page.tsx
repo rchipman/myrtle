@@ -200,14 +200,16 @@ export default async function Page() {
 
   // the hero scenes (content/art/scenes.json)
   const heroWhere = heroSceneUses();
-  const heroes = getContent().scenes.map((s) => ({
-    id: s.id,
-    name: s.title,
-    src: `/art/scenes/${s.id}.webp`,
-    model: s.model,
-    draft: s.review !== "approved",
-    uses: heroWhere.get(s.id) ?? [],
-  }));
+  const heroes = getContent()
+    .scenes.filter((s) => !s.retired)
+    .map((s) => ({
+      id: s.id,
+      name: s.title,
+      src: `/art/scenes/${s.id}.webp`,
+      model: s.model,
+      draft: s.review !== "approved",
+      uses: heroWhere.get(s.id) ?? [],
+    }));
   const sketches = coverSketches();
 
   const heroGroup = (model: ImageModel) =>

@@ -1,7 +1,14 @@
 "use client";
 
-import { useId, useRef, useState, useSyncExternalStore, type Ref } from "react";
-import { Minus, Plus, X } from "lucide-react";
+import {
+  useId,
+  useRef,
+  useState,
+  useSyncExternalStore,
+  type ReactNode,
+  type Ref,
+} from "react";
+import { ChevronLeft, Minus, Plus, X } from "lucide-react";
 import { cn } from "@/lib/cn";
 import {
   SIZES,
@@ -16,44 +23,76 @@ import {
   type ThemePreference,
 } from "@/lib/theme";
 import { useReadingSettings } from "@/lib/use-reading-settings";
+import { applyTranslation, type BibleTranslation } from "@/lib/translation";
+import { DEFAULT_PREFS, setMarks, useMarks, type Marks } from "@/lib/prefs";
+import { useTranslation } from "./translation-switch";
 import { ReadingSurface } from "./reading-surface";
 
 type Option<T> = { value: T; label: string; style?: React.CSSProperties };
 
-/** A labelled group of native radios: arrow keys, checked state and grouping come from the browser. */
-function Segmented<T extends string>({
+/**
+ * The settings controls share the My Journey menu's look (Rob, 2026-12-08:
+ * "should look more like the main journey popover"): a plain label on the
+ * left, a small pill control on the right, a muted note underneath.
+ */
+function Row({
+  id,
+  label,
+  hint,
+  children,
+}: {
+  id: string;
+  label: string;
+  hint?: string;
+  children: ReactNode;
+}) {
+  return (
+    <div className="py-1.5">
+      <div className="flex min-h-11 items-center justify-between gap-3">
+        <span id={`${id}-l`} className="min-w-0">
+          {label}
+        </span>
+        {children}
+      </div>
+      {hint && (
+        <p
+          id={`${id}-h`}
+          className="-mt-0.5 pb-1 text-xs leading-snug text-pretty text-ink-muted"
+        >
+          {hint}
+        </p>
+      )}
+    </div>
+  );
+}
+
+/** A labelled group of native radios as a pill: arrow keys, checked state and grouping come from the browser. Shared by every settings sheet. */
+export function Segmented<T extends string>({
   label,
   hint,
   value,
-  valueLabel,
   options,
   onChange,
 }: {
   label: string;
   hint?: string;
   value: T;
-  valueLabel: string;
+  /** Kept for callers; the pill itself shows the choice. */
+  valueLabel?: string;
   options: Array<Option<T>>;
   onChange: (v: T) => void;
 }) {
   const id = useId();
   return (
-    <div
-      role="radiogroup"
-      aria-labelledby={`${id}-l`}
-      aria-describedby={hint ? `${id}-h` : undefined}
-    >
-      <div className="mb-1.5 flex items-baseline justify-between gap-3">
-        <span id={`${id}-l`} className="text-sm font-semibold">
-          {label}
-        </span>
-        <span aria-hidden className="text-xs text-ink-muted">
-          {valueLabel}
-        </span>
-      </div>
-      <div className="flex rounded-xl border border-rule p-0.5">
+    <Row id={id} label={label} hint={hint}>
+      <div
+        role="radiogroup"
+        aria-labelledby={`${id}-l`}
+        aria-describedby={hint ? `${id}-h` : undefined}
+        className="inline-flex shrink-0 rounded-pill border border-rule bg-surface-raised p-0.5"
+      >
         {options.map((o) => (
-          <label key={o.value} className="relative flex-1">
+          <label key={o.value} className="relative">
             <input
               type="radio"
               name={id}
@@ -64,23 +103,19 @@ function Segmented<T extends string>({
             />
             <span
               style={o.style}
-              className="flex min-h-11 cursor-pointer items-center justify-center rounded-[0.6rem] px-2 text-center text-sm text-ink-muted transition-colors peer-checked:bg-ink peer-checked:font-semibold peer-checked:text-on-ink peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-fg hover:text-fg peer-checked:hover:text-on-ink"
+              className="inline-flex h-8 cursor-pointer items-center rounded-pill px-3 text-xs text-ink-muted transition-colors peer-checked:bg-surface-sunken peer-checked:text-ink peer-focus-visible:outline-2 peer-focus-visible:outline-offset-1 peer-focus-visible:outline-focus hover:text-ink"
             >
               {o.label}
             </span>
           </label>
         ))}
       </div>
-      {hint && (
-        <p id={`${id}-h`} className="mt-1.5 text-xs text-ink-muted">
-          {hint}
-        </p>
-      )}
-    </div>
+    </Row>
   );
 }
 
-function Switch({
+/** A labelled on/off switch, the menu's pill switch. Shared by every settings sheet. */
+export function Switch({
   label,
   hint,
   checked,
@@ -93,7 +128,7 @@ function Switch({
 }) {
   const id = useId();
   return (
-    <div>
+    <Row id={id} label={label} hint={hint}>
       <button
         type="button"
         role="switch"
@@ -101,35 +136,22 @@ function Switch({
         aria-labelledby={`${id}-l`}
         aria-describedby={hint ? `${id}-h` : undefined}
         onClick={() => onChange(!checked)}
-        className="flex min-h-11 w-full items-center justify-between gap-3 rounded-xl border border-rule px-3 text-left"
+        className={cn(
+          "inline-flex h-8 w-14 shrink-0 items-center rounded-pill border border-rule bg-surface-raised p-0.5 transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus",
+          checked && "border-ink",
+        )}
       >
-        <span id={`${id}-l`} className="text-sm font-semibold">
-          {label}
-        </span>
-        <span className="flex items-center gap-2 text-xs text-ink-muted">
-          {checked ? "On" : "Off"}
-          <span
-            aria-hidden
-            className={cn(
-              "relative h-6 w-10 rounded-full border transition-colors",
-              checked ? "border-ink bg-ink" : "border-rule-strong bg-surface",
-            )}
-          >
-            <span
-              className={cn(
-                "absolute top-0.5 size-4.5 rounded-full transition-[left]",
-                checked ? "left-[1.1rem] bg-on-ink" : "left-0.5 bg-ink-muted",
-              )}
-            />
-          </span>
-        </span>
+        <span
+          aria-hidden
+          className={cn(
+            "size-6 rounded-full transition-transform motion-reduce:transition-none",
+            checked
+              ? "translate-x-6 bg-ink"
+              : "bg-surface-sunken shadow-[0_0_0_1px_var(--rule-strong)]",
+          )}
+        />
       </button>
-      {hint && (
-        <p id={`${id}-h`} className="mt-1.5 text-xs text-ink-muted">
-          {hint}
-        </p>
-      )}
-    </div>
+    </Row>
   );
 }
 
@@ -146,18 +168,14 @@ function SizeControl({
   const step = (d: number) =>
     onChange(Math.min(max, Math.max(min, size + d)) as ReadingSettings["size"]);
   const btn =
-    "inline-flex size-11 shrink-0 items-center justify-center rounded-xl border border-rule disabled:cursor-not-allowed disabled:opacity-40 enabled:hover:border-ink-muted";
+    "inline-flex size-8 shrink-0 items-center justify-center rounded-full text-ink-muted hover:bg-surface-sunken hover:text-ink disabled:cursor-not-allowed disabled:opacity-40 disabled:hover:bg-transparent focus-visible:outline-2 focus-visible:outline-focus";
   return (
-    <div role="group" aria-labelledby={`${id}-l`}>
-      <div className="mb-1.5 flex items-baseline justify-between gap-3">
-        <span id={`${id}-l`} className="text-sm font-semibold">
-          Text size
-        </span>
-        <span aria-live="polite" className="text-xs text-ink-muted">
-          {size} of {max}
-        </span>
-      </div>
-      <div className="flex items-center gap-3">
+    <Row id={id} label="Text size">
+      <div
+        role="group"
+        aria-labelledby={`${id}-l`}
+        className="inline-flex shrink-0 items-center gap-1.5 rounded-pill border border-rule bg-surface-raised p-0.5"
+      >
         <button
           type="button"
           className={btn}
@@ -167,21 +185,24 @@ function SizeControl({
         >
           <Minus aria-hidden className="size-4" />
         </button>
-        <div aria-hidden className="flex flex-1 items-center justify-between">
+        <span aria-hidden className="flex items-center gap-1.5">
           {SIZES.map((n) => (
             <span
               key={n}
               className={cn(
                 "rounded-full",
                 n === size
-                  ? "size-3 bg-ink"
+                  ? "size-2.5 bg-ink"
                   : n < size
-                    ? "size-2 bg-ink-muted"
-                    : "size-2 bg-rule-strong",
+                    ? "size-1.5 bg-ink-muted"
+                    : "size-1.5 bg-rule-strong",
               )}
             />
           ))}
-        </div>
+        </span>
+        <span aria-live="polite" className="sr-only">
+          {size} of {max}
+        </span>
         <button
           type="button"
           className={btn}
@@ -192,7 +213,7 @@ function SizeControl({
           <Plus aria-hidden className="size-4" />
         </button>
       </div>
-    </div>
+    </Row>
   );
 }
 
@@ -210,9 +231,11 @@ function useThemePreference(): ThemePreference {
 export function ReadingSettingsControls() {
   const s = useReadingSettings();
   const theme = useThemePreference();
+  const bible = useTranslation();
+  const marks = useMarks();
   const set = updateSettings;
   return (
-    <div className="space-y-5">
+    <div className="divide-y divide-rule/60">
       <Segmented<ThemePreference>
         label="Theme"
         value={theme}
@@ -228,6 +251,18 @@ export function ReadingSettingsControls() {
         label="High contrast"
         checked={s.contrast}
         onChange={(contrast) => set({ contrast })}
+      />
+      {/* moved here from the My Journey menu with Glossary words (Rob,
+          2026-12-08) */}
+      <Segmented<BibleTranslation>
+        label="Bible text"
+        hint="The Berean Standard Bible, or the King James Version of 1611."
+        value={bible}
+        onChange={applyTranslation}
+        options={[
+          { value: "BSB", label: "BSB" },
+          { value: "KJV", label: "KJV" },
+        ]}
       />
       <Segmented
         label="Typeface"
@@ -300,6 +335,17 @@ export function ReadingSettingsControls() {
           { value: "italic", label: "Italic" },
         ]}
       />
+      <Segmented<Marks>
+        label="Glossary words"
+        hint="How people, places and old words with a card are marked: not at all, underlined, or underlined with a small icon for what each is."
+        value={marks}
+        onChange={setMarks}
+        options={[
+          { value: "none", label: "None" },
+          { value: "underline", label: "Underline" },
+          { value: "icons", label: "+ Icons" },
+        ]}
+      />
       <Switch
         label="Drop caps"
         checked={s.dropcaps}
@@ -334,6 +380,8 @@ export function ReadingSettingsControls() {
 function resetAll() {
   resetSettings();
   applyPreference("system");
+  applyTranslation("BSB");
+  setMarks(DEFAULT_PREFS.marks);
 }
 
 /** Live sample in the current settings, so changes are visible even when the sheet covers the page. */
@@ -368,18 +416,57 @@ export function showReadingSheet(dlg: HTMLDialogElement, anchor: DOMRect) {
   dlg.style.setProperty("--aa-left", `${Math.round(left)}px`);
 }
 
-/**
- * The reading settings panel: a native modal <dialog>. Focus is trapped and
- * returned to whatever opened it, Escape closes, and the page behind is inert.
- * The backdrop is transparent on desktop so changes show on the page behind
- * while you adjust them. Opened with showReadingSheet.
- */
+/** The reading settings panel, in the shared SettingsSheet frame. */
 export function ReadingSettingsSheet({
   ref,
   onClose,
+  onBack,
 }: {
   ref: Ref<HTMLDialogElement>;
   onClose?: () => void;
+  /** Back to the menu that opened it, when there is one. */
+  onBack?: () => void;
+}) {
+  return (
+    <SettingsSheet
+      ref={ref}
+      onClose={onClose}
+      onBack={onBack}
+      title="Reading settings"
+      onReset={resetAll}
+      top={<Preview />}
+    >
+      <ReadingSettingsControls />
+    </SettingsSheet>
+  );
+}
+
+/**
+ * The frame every settings drill-down shares (reading, art; Rob,
+ * 2026-12-08: "align the styles across all the drill downs"): a native modal
+ * <dialog> with a title, an optional Reset, a close button and an optional
+ * fixed strip (the reading preview) above the scrolling controls. Focus is
+ * trapped and returned, Escape closes, the page behind is inert. The
+ * backdrop is transparent on desktop so changes show on the page behind.
+ * Opened with showReadingSheet.
+ */
+export function SettingsSheet({
+  ref,
+  onClose,
+  title,
+  onBack,
+  onReset,
+  top,
+  children,
+}: {
+  ref: Ref<HTMLDialogElement>;
+  onClose?: () => void;
+  title: string;
+  /** A "Menu" back link at the top, to the menu that opened it. */
+  onBack?: () => void;
+  onReset?: () => void;
+  top?: ReactNode;
+  children: ReactNode;
 }) {
   const titleId = useId();
   return (
@@ -392,37 +479,52 @@ export function ReadingSettingsSheet({
         if (e.target === e.currentTarget) e.currentTarget.close();
       }}
       className={cn(
-        "fixed inset-x-0 top-auto bottom-0 m-0 max-h-[88dvh] w-full max-w-none flex-col overflow-hidden rounded-t-2xl border border-rule bg-surface-raised p-0 font-sans text-fg shadow-card open:flex backdrop:bg-black/20",
+        "fixed inset-x-0 top-auto bottom-0 m-0 max-h-[88dvh] whitespace-normal w-full max-w-none flex-col overflow-hidden rounded-t-2xl border border-rule bg-surface-raised p-0 font-ui text-sm text-ink shadow-card open:flex backdrop:bg-black/20",
         "sm:inset-auto sm:top-(--aa-top) sm:left-(--aa-left) sm:max-h-[calc(100dvh-var(--aa-top)-1rem)] sm:w-[26rem] sm:max-w-[calc(100vw-1rem)] sm:rounded-2xl sm:backdrop:bg-transparent",
       )}
     >
-      <div className="shrink-0 space-y-3 border-b border-rule px-4 pt-3 pb-3 sm:px-5">
+      <div className="shrink-0 space-y-2 border-b border-rule px-4 pt-2 pb-3">
+        {onBack && (
+          <button
+            type="button"
+            onClick={(e) => {
+              e.currentTarget.closest("dialog")?.close();
+              onBack();
+            }}
+            className="-ml-2 inline-flex min-h-9 items-center gap-1 rounded-lg pr-2 pl-1 text-ink-muted hover:bg-surface-sunken hover:text-ink focus-visible:outline-2 focus-visible:outline-focus"
+          >
+            <ChevronLeft aria-hidden className="size-4" />
+            Menu
+          </button>
+        )}
         <div className="flex items-center justify-between gap-2">
-          <h2 id={titleId} className="text-base font-semibold">
-            Reading settings
+          <h2 id={titleId} className="text-base font-medium">
+            {title}
           </h2>
           <div className="flex items-center gap-1">
-            <button
-              type="button"
-              onClick={resetAll}
-              className="inline-flex min-h-11 items-center rounded-lg px-3 text-sm underline underline-offset-4 hover:text-ink-muted"
-            >
-              Reset
-            </button>
+            {onReset && (
+              <button
+                type="button"
+                onClick={onReset}
+                className="inline-flex min-h-11 items-center rounded-lg px-2 text-ink-muted underline decoration-rule-strong underline-offset-4 hover:text-ink hover:decoration-ink"
+              >
+                Reset
+              </button>
+            )}
             <button
               type="button"
               onClick={(e) => e.currentTarget.closest("dialog")?.close()}
-              aria-label="Close reading settings"
-              className="inline-flex size-11 items-center justify-center rounded-lg hover:bg-surface-sunken"
+              aria-label={`Close ${title.toLowerCase()}`}
+              className="inline-flex size-11 items-center justify-center rounded-full text-ink-muted hover:bg-surface-sunken hover:text-ink"
             >
               <X aria-hidden className="size-5" />
             </button>
           </div>
         </div>
-        <Preview />
+        {top}
       </div>
-      <div className="overflow-y-auto overscroll-contain px-4 py-4 sm:px-5">
-        <ReadingSettingsControls />
+      <div className="overflow-y-auto overscroll-contain px-4 py-1">
+        {children}
       </div>
     </dialog>
   );

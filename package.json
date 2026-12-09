@@ -11,8 +11,6 @@
     "art:stand-ins": "tsx --conditions=react-server scripts/art/assign-stand-ins.ts",
     "art:painted": "tsx scripts/assets/painted-portraits.ts",
     "art:scenes": "tsx scripts/assets/process-scenes.ts",
-    "art:chart": "tsx scripts/assets/chart-flourish.ts",
-    "art:ground": "tsx scripts/assets/opening-ground.ts",
     "tokens": "tsx scripts/design/gen-tokens.ts",
     "tokens:check": "tsx scripts/design/gen-tokens.ts --check",
     "typecheck": "next typegen && tsc --noEmit",

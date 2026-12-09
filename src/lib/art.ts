@@ -9,19 +9,41 @@ const portraits = new Map(
   }),
 );
 
-export function getPortrait(id: string | undefined): PortraitAsset | undefined {
-  return id ? portraits.get(id) : undefined;
+/**
+ * The finished Pro paintings were retired (Rob, 2026-12-09: one sketch
+ * style). Their ids still work everywhere ("moses", "jesus"): each gives its
+ * own sketch, or its stand-in. Jesus's stand-in is his own sketch.
+ */
+let retired: Map<string, string> | undefined;
+
+/** The portrait an id draws: itself, or a retired painting's sketch. */
+function live(id: string): string {
+  if (!retired) {
+    retired = new Map();
+    for (const p of portraits.values())
+      if (p.retired) {
+        const to = namedSketch(p.sketch) ?? standIn(p.standIn);
+        if (to) retired.set(p.id, to);
+      }
+  }
+  return retired.get(id) ?? id;
 }
 
+export function getPortrait(id: string | undefined): PortraitAsset | undefined {
+  const p = id ? portraits.get(live(id)) : undefined;
+  return p?.retired ? undefined : p;
+}
+
+/** Every portrait on the site: the retired paintings left out. */
 export function allPortraits(): PortraitAsset[] {
-  return [...portraits.values()];
+  return [...portraits.values()].filter((p) => !p.retired);
 }
 
 export function portraitSrc(
   id: string,
   variant: "medallion" | "bust" | "face" | "painted",
 ) {
-  return `/art/portraits/${id}-${variant}.webp`;
+  return `/art/portraits/${live(id)}-${variant}.webp`;
 }
 
 /**

@@ -50,16 +50,17 @@ describe("parsePrefs", () => {
       chosenAt: 5,
       dismissedAt: null,
       name: null,
-      aiArt: "all",
+      aiArt: "on",
       hideNudity: false,
       marks: "icons",
     });
     expect(parsePrefs(JSON.stringify({ chosenAt: -1 })).chosenAt).toBeNull();
     expect(parsePrefs(JSON.stringify({ aiArt: false })).aiArt).toBe("off");
-    expect(parsePrefs(JSON.stringify({ aiArt: "sketches" })).aiArt).toBe(
-      "sketches",
-    );
-    expect(parsePrefs(JSON.stringify({ aiArt: "no" })).aiArt).toBe("all");
+    expect(parsePrefs(JSON.stringify({ aiArt: "off" })).aiArt).toBe("off");
+    // the retired three-way setting's "all" and "sketches" are both "on"
+    expect(parsePrefs(JSON.stringify({ aiArt: "sketches" })).aiArt).toBe("on");
+    expect(parsePrefs(JSON.stringify({ aiArt: "all" })).aiArt).toBe("on");
+    expect(parsePrefs(JSON.stringify({ aiArt: "no" })).aiArt).toBe("on");
   });
   it("marks glossary words with icons unless told none or underline", () => {
     expect(DEFAULT_PREFS.marks).toBe("icons");
@@ -133,8 +134,8 @@ describe("prefs store", () => {
     setAiArt("off");
     expect(getPrefs().aiArt).toBe("off");
     expect(getPrefs().name).toBe("Rob");
-    setAiArt("all");
-    expect(getPrefs().aiArt).toBe("all");
+    setAiArt("on");
+    expect(getPrefs().aiArt).toBe("on");
   });
   it("hides artworks with nudity and shows them again, keeping the rest", () => {
     const root = { dataset: {} as Record<string, string> };

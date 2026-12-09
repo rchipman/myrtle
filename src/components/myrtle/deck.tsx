@@ -5,7 +5,7 @@ type Art = { src: string; focus: number };
 
 /** A deck back's painting, with what stands in for it when it is AI art. */
 export type DeckArt = Art & {
-  /** The book's era sketch, shown with AI art set to sketches. */
+  /** The book's era sketch, shown over an AI back while the sketches show. */
   sketch?: string;
   /** An openly licensed painting of the book, shown with AI art off. */
   cc?: Art;
@@ -87,7 +87,7 @@ function Back({
   lit: boolean;
 }) {
   const ai = art && AI_ART.test(art.src);
-  const layer = (a: Art, mode: "sketches" | "off") => (
+  const layer = (a: Art, mode: "on" | "off") => (
     <span
       data-deck-standin={mode}
       className={cn(
@@ -102,7 +102,7 @@ function Back({
   );
   return (
     <span className="relative flex flex-1 items-center justify-center overflow-hidden rounded-sm border border-double border-rule-strong">
-      {ai && art.sketch && layer({ src: art.sketch, focus: 50 }, "sketches")}
+      {ai && art.sketch && layer({ src: art.sketch, focus: 50 }, "on")}
       {ai && art.cc && layer(art.cc, "off")}
       {art ? (
         <span

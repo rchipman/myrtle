@@ -47,7 +47,16 @@ const ERA_ART: Partial<
   "early-church": { portrait: "paul" },
 };
 
-export function EraArt({ era, on }: { era: EraId | null; on: boolean }) {
+export function EraArt({
+  era,
+  on,
+  px = 36,
+}: {
+  era: EraId | null;
+  on: boolean;
+  /** Its width in pixels; 36 on the Atlas's strip. */
+  px?: number;
+}) {
   const art = era ? ERA_ART[era] : null;
   const plain = era ? eraPlain(era) : undefined;
   const scene = art && "scene" in art ? getScene(art.scene) : undefined;
@@ -58,23 +67,27 @@ export function EraArt({ era, on }: { era: EraId | null; on: boolean }) {
       : scene
         ? sceneSrc(scene.id)
         : null;
+  // an era whose scene was retired (Rob, 2026-12-09) shows its openly
+  // licensed twin as its only picture
+  const twinOnly = !!art && !src && !!plain;
   return (
     <span
       aria-hidden
       className={cn(
-        "relative block size-9 shrink-0 rounded-full bg-[var(--medallion-canvas)] p-[2px] transition-shadow",
+        "relative block shrink-0 rounded-full bg-[var(--medallion-canvas)] p-[2px] transition-shadow",
         on
           ? "shadow-[0_0_0_2px_var(--surface-raised),0_0_0_4px_var(--ink)]"
           : "shadow-[0_0_0_1px_var(--rule-strong)]",
       )}
+      style={{ width: px, height: px }}
     >
       {src ? (
         <Image
           src={src}
           alt=""
-          width={36}
-          height={36}
-          sizes="40px"
+          width={px}
+          height={px}
+          sizes={`${px + 4}px`}
           data-on={on || undefined}
           style={
             scene
@@ -86,18 +99,18 @@ export function EraArt({ era, on }: { era: EraId | null; on: boolean }) {
           className="atlas-era-art block size-full rounded-full object-cover"
         />
       ) : null}
-      {src && plain && (
+      {plain && (src || twinOnly) && (
         <ArtSwap img={plain}>
           {(pic, paired) => (
             <Image
               src={pic.src}
               alt=""
-              width={36}
-              height={36}
-              sizes="40px"
+              width={px}
+              height={px}
+              sizes={`${px + 4}px`}
               loading={paired ? "lazy" : undefined}
               data-on={on || undefined}
-              data-ai-art-alt
+              data-ai-art-alt={twinOnly ? undefined : ""}
               style={{
                 objectPosition: `${(pic.focus?.[0] ?? 0.5) * 100}% ${(pic.focus?.[1] ?? 0.5) * 100}%`,
               }}
@@ -106,7 +119,7 @@ export function EraArt({ era, on }: { era: EraId | null; on: boolean }) {
           )}
         </ArtSwap>
       )}
-      {!src && (
+      {!src && !twinOnly && (
         // "All": the whole story, a plain ring
         <span className="grid size-full place-items-center rounded-full bg-surface-sunken">
           <span

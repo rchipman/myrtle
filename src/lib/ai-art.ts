@@ -1,16 +1,17 @@
 /**
  * The reader can turn AI-assisted art off (Rob's family, 2026-12-07: some
  * people don't like it). The choice lives in the prefs (lib/prefs.ts, aiArt);
- * this inline script copies it to <html data-ai-art="off"> (or "sketches",
- * stand-ins only) before first paint, so AI art never flashes. Kept apart from prefs.ts so the root layout (a
+ * this inline script sets <html data-ai-art="off"> before first paint, so
+ * AI art never flashes. (The old false, and the old three-way setting's
+ * "off", both mean off; its "all" and "sketches" mean on.) Kept apart from prefs.ts so the root layout (a
  * server component) can import it without React hooks.
  *
- * What counts as AI art: everything under /art/portraits/, /art/scenes/,
- * /art/marks/ and /art/covers/ai/ (see globals.css, "AI art off").
+ * What counts as AI art: everything under /art/portraits/, /art/marks/ and
+ * /art/covers/sketch/ (see globals.css, "AI art off").
  */
 export const PREFS_KEY = "myrtle-prefs";
 
-export const aiArtBootScript = `(()=>{try{var p=JSON.parse(localStorage.getItem("${PREFS_KEY}")||"{}");var v=p&&p.aiArt===false?"off":p&&p.aiArt;if(v==="off"||v==="sketches")document.documentElement.dataset.aiArt=v;}catch(e){}})();`;
+export const aiArtBootScript = `(()=>{try{var p=JSON.parse(localStorage.getItem("${PREFS_KEY}")||"{}");if(p&&(p.aiArt===false||p.aiArt==="off"))document.documentElement.dataset.aiArt="off";}catch(e){}})();`;
 
 /**
  * Hide artworks with nudity (Rob, 2026-12-08; lib/prefs.ts, hideNudity): sets

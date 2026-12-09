@@ -41,11 +41,13 @@ export type Prefs = {
   /** What to call the reader, or null if they'd rather not say. */
   name: string | null;
   /**
-   * Which AI-assisted illustrations show (Rob's family, 2026-12-07; three
-   * ways, Rob, 2026-12-07): "all"; "sketches", only the unfinished faceless
-   * stand-ins (placeholder portraits, era covers), so the finished portraits,
-   * scenes and marks hide; or "off", openly licensed art only, with AI slots
-   * falling back to a kind icon, the hatched slot or a Commons twin.
+   * Whether the AI-assisted sketches show (Rob's family, 2026-12-07: some
+   * people don't like AI art). "on", the default, or "off": openly licensed
+   * art only, with AI slots falling back to a kind icon, the hatched slot or
+   * a Commons twin. Two ways since 2026-12-09, when the finished Pro
+   * paintings were retired and only the sketches were left (Rob: "remove
+   * the pro ai ... and toggling work"); the old "all" and "sketches" read
+   * as "on".
    */
   aiArt: AiArt;
   /**
@@ -62,7 +64,7 @@ export type Prefs = {
   marks: Marks;
 };
 
-export const AI_ART = ["all", "sketches", "off"] as const;
+export const AI_ART = ["on", "off"] as const;
 export type AiArt = (typeof AI_ART)[number];
 
 export const DEFAULT_PREFS: Prefs = Object.freeze({
@@ -71,7 +73,7 @@ export const DEFAULT_PREFS: Prefs = Object.freeze({
   chosenAt: null,
   dismissedAt: null,
   name: null,
-  aiArt: "all",
+  aiArt: "on",
   hideNudity: false,
   marks: "icons",
 }) as Prefs;
@@ -124,8 +126,9 @@ export function parsePrefs(raw: string | null | undefined): Prefs {
     chosenAt: time(o.chosenAt),
     dismissedAt: time(o.dismissedAt),
     name: cleanName(o.name),
-    // false is the old two-way "off"
-    aiArt: o.aiArt === false ? "off" : (pick(AI_ART, o.aiArt) ?? "all"),
+    // false is the first two-way "off"; "all" and "sketches" were the
+    // three-way setting's, both "on" now
+    aiArt: o.aiArt === false || o.aiArt === "off" ? "off" : "on",
     hideNudity: o.hideNudity === true,
     marks:
       o.marks === "none" || o.marks === "underline" || o.marks === "icons"
@@ -217,8 +220,8 @@ export function setAiArt(v: AiArt) {
 /** The root attribute the CSS keys on (see globals.css, "AI art off"). */
 function applyAiArt(v: AiArt) {
   if (typeof document === "undefined") return;
-  if (v === "all") delete document.documentElement.dataset.aiArt;
-  else document.documentElement.dataset.aiArt = v;
+  if (v === "off") document.documentElement.dataset.aiArt = "off";
+  else delete document.documentElement.dataset.aiArt;
 }
 
 /** Hides or shows artworks with nudity, at once, on every page. */
@@ -269,9 +272,9 @@ export function usePrefs(): Prefs | null {
   return useSyncExternalStore(subscribePrefs, getPrefs, () => null);
 }
 
-/** Which AI-assisted art shows ("all" on the server and before hydration). */
+/** Whether the AI sketches show ("on" on the server and before hydration). */
 export function useAiArt(): AiArt {
-  return usePrefs()?.aiArt ?? "all";
+  return usePrefs()?.aiArt ?? "on";
 }
 
 /** Whether artworks with nudity are swapped (false on the server and before hydration). */

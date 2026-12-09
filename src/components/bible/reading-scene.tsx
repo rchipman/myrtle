@@ -205,7 +205,7 @@ function ScenesInvite({ band }: { band?: string }) {
         <button
           type="button"
           onClick={() => {
-            setAiArt("sketches");
+            setAiArt("on");
             markInvited(true);
           }}
           className="rounded-full bg-ink px-3 py-1 text-xs font-medium text-on-ink hover:bg-ink/90 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus"

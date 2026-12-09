@@ -3,6 +3,7 @@ import { DidYouKnowCard } from "@/components/home/did-you-know-card";
 import { DoorCards } from "@/components/home/door-cards";
 import { Hero } from "@/components/home/hero";
 import { PathCard } from "@/components/home/path-card";
+import { pathPlain } from "@/lib/path-art";
 import { Bookshelf } from "@/components/myrtle/bookshelf";
 import { DropCapParagraph } from "@/components/myrtle/drop-cap";
 import { FirstVisit } from "@/components/path/first-visit";
@@ -57,7 +58,7 @@ export default function Home() {
         <Hero />
 
         <div className={cn("grid gap-(--space-5)", card && "lg:grid-cols-2")}>
-          <PathCard />
+          <PathCard painting={pathPlain("whole-story")} />
           {card && <DidYouKnowCard facts={facts} verses={verses} />}
         </div>
 

@@ -12,6 +12,8 @@ import {
   BookOpen,
   ChevronRight,
   Footprints,
+  Headphones,
+  Image as ImageIcon,
   ScrollText,
   Plus,
 } from "lucide-react";
@@ -19,27 +21,13 @@ import { Portrait, PortraitPlaceholder } from "@/components/myrtle/portrait";
 import { ThemeToggle } from "@/components/myrtle/theme-toggle";
 import { usePath, usePathProgress } from "@/components/path/path-context";
 import { useLastChapter } from "@/lib/last-chapter";
+import { listenTo } from "@/lib/mini-reader";
 import { useProgress, type useJourney } from "@/lib/progress/hooks";
 import { readerMode } from "@/lib/progress/rules";
 import { setMode } from "@/lib/progress/store";
 import { READER_MODES } from "@/lib/progress/model";
 import { JOURNEY } from "@/lib/story";
-import {
-  TranslationSwitch,
-  useTranslation,
-} from "@/components/myrtle/translation-switch";
-import { applyTranslation } from "@/lib/translation";
-import {
-  NAME_MAX,
-  setAiArt,
-  setHideNudity,
-  setMarks,
-  setName,
-  useAiArt,
-  useHideNudity,
-  useMarks,
-  useReaderName,
-} from "@/lib/prefs";
+import { NAME_MAX, setName, useReaderName } from "@/lib/prefs";
 import { cn } from "@/lib/cn";
 
 type Journey = ReturnType<typeof useJourney>;
@@ -51,11 +39,13 @@ export function JourneyMenuPanel({
   journey: j,
   onNavigate,
   onReadingSettings,
+  onArtSettings,
 }: {
   journey: Journey;
   /** Closes the menu when a link inside is followed. */
   onNavigate: () => void;
   onReadingSettings: () => void;
+  onArtSettings: () => void;
 }) {
   const s = j?.station?.current;
   const next = j?.station?.next;
@@ -114,44 +104,62 @@ export function JourneyMenuPanel({
         <Setting label="Theme">
           <ThemeToggle />
         </Setting>
-        <Setting label="Bible text">
-          <TranslationToggle />
-        </Setting>
         <Setting label="Mode">
           <ModeToggle />
         </Setting>
-        <Setting label="AI art">
-          <AiArtToggle />
-        </Setting>
-        <NuditySwitch />
-        <Setting label="Glossary words">
-          <MarksToggle />
-        </Setting>
         <NameSetting />
-        <button
-          type="button"
+        <Drill
+          label="Reading settings"
+          icon={
+            <span className="font-serif text-lg leading-none">
+              A<span className="text-xs">a</span>
+            </span>
+          }
           onClick={onReadingSettings}
-          aria-haspopup="dialog"
-          className={cn(ROW, "w-full")}
-        >
-          <span
-            aria-hidden
-            className="w-6 text-center font-serif text-lg leading-none"
-          >
-            A<span className="text-xs">a</span>
-          </span>
-          <span className="flex-1">Reading settings</span>
-          <ChevronRight aria-hidden className="size-4 text-ink-muted" />
-        </button>
+        />
+        <Drill
+          label="Art settings"
+          icon={<ImageIcon className="size-4.5" strokeWidth={1.75} />}
+          onClick={onArtSettings}
+        />
       </div>
     </div>
+  );
+}
+
+/** A row that opens a settings sheet: icon, label, chevron. */
+function Drill({
+  label,
+  icon,
+  onClick,
+}: {
+  label: string;
+  icon: ReactNode;
+  onClick: () => void;
+}) {
+  return (
+    <button
+      type="button"
+      onClick={onClick}
+      aria-haspopup="dialog"
+      className={cn(ROW, "w-full")}
+    >
+      <span
+        aria-hidden
+        className="grid w-6 shrink-0 place-items-center text-ink"
+      >
+        {icon}
+      </span>
+      <span className="flex-1">{label}</span>
+      <ChevronRight aria-hidden className="size-4 text-ink-muted" />
+    </button>
   );
 }
 
 function Setting({ label, children }: { label: string; children: ReactNode }) {
   return (
     <div className="flex min-h-11 items-center justify-between gap-3 px-2">
-      <span>{label}</span>
+      <span className="min-w-0">{label}</span>
       {children}
     </div>
   );
@@ -174,6 +182,8 @@ function PickUp({ onNavigate }: { onNavigate: () => void }) {
     title: string;
     href: string;
     icon: ReactNode;
+    /** A Bible chapter: it can be read aloud in the mini player from here. */
+    listen?: { book: string; n: number };
   }> = [];
   const session =
     along?.started && along.current
@@ -194,13 +204,16 @@ function PickUp({ onNavigate }: { onNavigate: () => void }) {
       href: last.href,
       icon: <ScrollText aria-hidden className="size-4" />,
     });
-  if (chapter)
+  if (chapter) {
+    const m = /^\/bible\/([^/#?]+)\/(\d+)/.exec(chapter.href);
     rows.push({
       kind: "Bible",
       title: chapter.title,
       href: chapter.href,
       icon: <BookOpen aria-hidden className="size-4" />,
+      ...(m ? { listen: { book: m[1], n: Number(m[2]) } } : {}),
     });
+  }
   const shown = rows.filter((r) => r.href !== here);
   if (!shown.length) return null;
 
@@ -214,8 +227,12 @@ function PickUp({ onNavigate }: { onNavigate: () => void }) {
       </p>
       <ul>
         {shown.map((r) => (
-          <li key={r.href}>
-            <Link href={r.href} onClick={onNavigate} className={ROW}>
+          <li key={r.href} className="flex items-center gap-1">
+            <Link
+              href={r.href}
+              onClick={onNavigate}
+              className={cn(ROW, "min-w-0 flex-1")}
+            >
               <span className="grid size-6 shrink-0 place-items-center text-ink-muted">
                 {r.icon}
               </span>
@@ -228,6 +245,22 @@ function PickUp({ onNavigate }: { onNavigate: () => void }) {
                 className="size-4 shrink-0 text-ink-muted"
               />
             </Link>
+            {r.listen && (
+              // Rob, 2026-12-08: "have the mini player be triggerable from
+              // the journey badge"
+              <button
+                type="button"
+                onClick={() => {
+                  listenTo(r.listen!.book, r.listen!.n);
+                  onNavigate();
+                }}
+                aria-label={`Listen to ${r.title}`}
+                title="Listen in the mini player"
+                className="grid size-9 shrink-0 place-items-center rounded-full text-ink-muted hover:bg-ink/5 hover:text-ink focus-visible:outline-2 focus-visible:outline-focus"
+              >
+                <Headphones aria-hidden className="size-4" />
+              </button>
+            )}
           </li>
         ))}
       </ul>
@@ -236,12 +269,6 @@ function PickUp({ onNavigate }: { onNavigate: () => void }) {
 }
 
 /** BSB or KJV for every Bible text that has both (src/lib/translation.ts). */
-function TranslationToggle() {
-  return (
-    <TranslationSwitch value={useTranslation()} onChange={applyTranslation} />
-  );
-}
-
 /**
  * What Myrtle calls the reader (optional, kept on this device; prefs.ts).
  * Saved when the field loses focus or on Enter; empty clears it.
@@ -275,161 +302,7 @@ function NameSetting() {
   );
 }
 
-/**
- * Hide artworks with nudity (prefs.ts hideNudity; also in Settings). Off by
- * default (Rob, 2026-12-08); on, each tagged artwork shows its swap.
- */
-function NuditySwitch() {
-  const hide = useHideNudity();
-  return (
-    <PrefSwitch
-      label="Hide artworks with nudity"
-      note="Shows another picture in place of paintings and statues with nudity."
-      on={hide}
-      set={setHideNudity}
-    />
-  );
-}
-
-/** A labelled on/off switch for one pref. */
-function PrefSwitch({
-  label: text,
-  note: noteText,
-  on,
-  set,
-}: {
-  label: string;
-  note: string;
-  on: boolean;
-  set: (v: boolean) => void;
-}) {
-  const hide = on;
-  const label = useId();
-  const note = useId();
-  return (
-    <div className="flex min-h-11 items-center justify-between gap-3 px-2 py-1">
-      <span className="flex min-w-0 flex-col">
-        <span id={label}>{text}</span>
-        <span id={note} className="text-xs text-ink-muted">
-          {noteText}
-        </span>
-      </span>
-      <button
-        type="button"
-        role="switch"
-        aria-checked={hide}
-        aria-labelledby={label}
-        aria-describedby={note}
-        onClick={() => set(!hide)}
-        className={cn(
-          "inline-flex h-8 w-14 shrink-0 items-center rounded-pill border border-rule bg-surface-raised p-0.5 transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus",
-          hide && "border-ink",
-        )}
-      >
-        <span
-          aria-hidden
-          className={cn(
-            "size-6 rounded-full transition-transform motion-reduce:transition-none",
-            hide
-              ? "translate-x-6 bg-ink"
-              : "bg-surface-sunken shadow-[0_0_0_1px_var(--rule-strong)]",
-          )}
-        />
-      </button>
-    </div>
-  );
-}
-
 /** Explorer (questions optional) or Scholar (questions pass a chapter). */
-/** Which AI-assisted art shows (prefs.ts aiArt; also in Settings). */
-function AiArtToggle() {
-  const on = useAiArt();
-  return (
-    <div
-      role="radiogroup"
-      aria-label="AI art"
-      className="inline-flex rounded-pill border border-rule bg-surface-raised p-0.5"
-    >
-      {(
-        [
-          ["all", "All"],
-          ["sketches", "Sketches"],
-          ["off", "Off"],
-        ] as const
-      ).map(([v, label]) => (
-        <button
-          key={label}
-          type="button"
-          role="radio"
-          aria-checked={on === v}
-          title={
-            v === "all"
-              ? "Show every picture, AI-assisted illustrations included"
-              : v === "sketches"
-                ? "Only the unfinished sketches that stand in for missing pictures, plus openly licensed art"
-                : "Only openly licensed art: paintings, photos and manuscripts"
-          }
-          onClick={() => setAiArt(v)}
-          className={cn(
-            "inline-flex h-8 items-center rounded-pill px-3 font-ui text-xs transition-colors",
-            on === v
-              ? "bg-surface-sunken text-ink"
-              : "text-ink-muted hover:text-ink",
-          )}
-        >
-          {label}
-        </button>
-      ))}
-    </div>
-  );
-}
-
-/**
- * How names and old words with a card are marked in the text (prefs.ts marks;
- * Rob, 2026-12-08: "none, underline, underline + icons").
- */
-function MarksToggle() {
-  const on = useMarks();
-  return (
-    <div
-      role="radiogroup"
-      aria-label="Glossary words"
-      className="inline-flex rounded-pill border border-rule bg-surface-raised p-0.5"
-    >
-      {(
-        [
-          ["none", "None"],
-          ["underline", "Underline"],
-          ["icons", "+ Icons"],
-        ] as const
-      ).map(([v, label]) => (
-        <button
-          key={v}
-          type="button"
-          role="radio"
-          aria-checked={on === v}
-          aria-label={v === "icons" ? "Underline and icons" : label}
-          title={
-            v === "none"
-              ? "Plain text: no marks, no cards"
-              : v === "underline"
-                ? "Underline people, places and old words that have a card"
-                : "Underline them, each with a small icon for what it is: a person, a town, an empire, an old measure"
-          }
-          onClick={() => setMarks(v)}
-          className={cn(
-            "inline-flex h-8 items-center rounded-pill px-3 font-ui text-xs transition-colors",
-            on === v
-              ? "bg-surface-sunken text-ink"
-              : "text-ink-muted hover:text-ink",
-          )}
-        >
-          {label}
-        </button>
-      ))}
-    </div>
-  );
-}
 
 function ModeToggle() {
   const progress = useProgress();

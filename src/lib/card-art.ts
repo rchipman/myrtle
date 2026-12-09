@@ -28,12 +28,11 @@ export function fallbackPortrait(
   for (const e of entities) {
     if (e.kind !== "person" && e.kind !== "place") continue;
     const asset = getPortrait(e.portrait);
-    if (asset?.review !== "approved") continue;
+    if (!asset || !(asset.review === "approved" || SHOW_DRAFTS)) continue;
     return {
       src: portraitSrc(asset.id, "medallion"),
-      alt: `Painted portrait of ${e.name}`,
+      alt: `Sketch of ${e.name}`,
       kind: "portrait",
-      painted: portraitSrc(asset.id, "painted"),
     };
   }
   return undefined;

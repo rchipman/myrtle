@@ -1102,7 +1102,7 @@ describe("content validator", () => {
     const pub = mkdtempSync(join(tmpdir(), "myrtle-public-"));
     mkdirSync(join(pub, "art/cards/ruth"), { recursive: true });
     copyFileSync(
-      join(process.cwd(), "public/art/portraits/ruth-bust.webp"),
+      join(process.cwd(), "public/art/portraits/sketch-ruth-bust.webp"),
       join(pub, "art/cards/ruth/loyal-1.webp"),
     );
     // The fixture book's own sketch, which every book needs.

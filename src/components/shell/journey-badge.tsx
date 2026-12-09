@@ -4,6 +4,7 @@ import {
   createContext,
   useContext,
   useId,
+  useMemo,
   useRef,
   useState,
   type ReactNode,
@@ -14,8 +15,13 @@ import {
   ReadingSettingsSheet,
   showReadingSheet,
 } from "@/components/myrtle/reading-settings";
+import { ArtSettingsSheet } from "@/components/myrtle/art-settings";
 import { JourneyMenuPanel, ReviewPip } from "./journey-menu";
-import { useJourney, type JourneyData } from "@/lib/progress/hooks";
+import {
+  useJourney,
+  useJourneyData,
+  type JourneyData,
+} from "@/lib/progress/hooks";
 import { JOURNEY } from "@/lib/story";
 import { useReaderName } from "@/lib/prefs";
 import { cn } from "@/lib/cn";
@@ -33,18 +39,20 @@ export function JourneyBadge({
   compact = false,
   className,
 }: {
-  data: JourneyData;
+  /** Left out, it is fetched once (useJourneyData). */
+  data?: JourneyData;
   /** Phones: the medallion alone, in the header's top row. */
   compact?: boolean;
   className?: string;
 }) {
   const path = usePathname();
-  const j = useJourney(data);
+  const j = useJourney(useJourneyData(data));
   const name = useReaderName();
   const menuId = useId();
   const buttonRef = useRef<HTMLButtonElement>(null);
   const menuRef = useRef<HTMLDivElement>(null);
   const sheetRef = useRef<HTMLDialogElement>(null);
+  const artRef = useRef<HTMLDialogElement>(null);
   const [open, setOpen] = useState(false);
   const here = path === JOURNEY.href || path.startsWith(`${JOURNEY.href}/`);
   const s = j?.station?.current;
@@ -66,10 +74,24 @@ export function JourneyBadge({
     if (!btn || !menu) return;
     const r = btn.getBoundingClientRect();
     const vw = document.documentElement.clientWidth;
-    const w = Math.min(320, vw - 16);
+    // 23rem, so it grows with a larger text size rather than clipping
+    const rem = parseFloat(getComputedStyle(document.documentElement).fontSize);
+    const w = Math.min(23 * rem, vw - 16);
     menu.style.width = `${w}px`;
     menu.style.top = `${Math.round(r.bottom + 8)}px`;
     menu.style.left = `${Math.round(Math.min(Math.max(8, r.right - w), vw - w - 8))}px`;
+  }
+
+  // A settings sheet opens in the menu's place; its "Menu" link brings the
+  // menu back (Rob, 2026-12-08)
+  function drill(sheet: HTMLDialogElement | null) {
+    menuRef.current?.hidePopover();
+    const btn = buttonRef.current;
+    if (sheet && btn) showReadingSheet(sheet, btn.getBoundingClientRect());
+  }
+  function backToMenu() {
+    place();
+    menuRef.current?.showPopover();
   }
 
   return (
@@ -142,20 +164,17 @@ export function JourneyBadge({
         id={menuId}
         popover="auto"
         onToggle={(e) => setOpen(e.newState === "open")}
-        className="fixed inset-auto m-0 max-h-[calc(100dvh-5rem)] overflow-y-auto rounded-2xl border border-rule bg-surface-raised p-0 text-ink shadow-card"
+        className="fixed inset-auto m-0 max-h-[calc(100dvh-5rem)] overflow-y-auto whitespace-normal rounded-2xl border border-rule bg-surface-raised p-0 text-ink shadow-card"
       >
         <JourneyMenuPanel
           journey={j}
           onNavigate={() => menuRef.current?.hidePopover()}
-          onReadingSettings={() => {
-            menuRef.current?.hidePopover();
-            const btn = buttonRef.current;
-            if (sheetRef.current && btn)
-              showReadingSheet(sheetRef.current, btn.getBoundingClientRect());
-          }}
+          onReadingSettings={() => drill(sheetRef.current)}
+          onArtSettings={() => drill(artRef.current)}
         />
       </div>
-      <ReadingSettingsSheet ref={sheetRef} />
+      <ReadingSettingsSheet ref={sheetRef} onBack={backToMenu} />
+      <ArtSettingsSheet ref={artRef} onBack={backToMenu} />
     </>
   );
 }
@@ -208,18 +227,20 @@ function XpRing({
   );
 }
 
-const JourneyDataContext = createContext<JourneyData | null>(null);
+const JourneyDataContext = createContext<{ data?: JourneyData } | null>(null);
 
-/** Focus mode's layout hands the badge its data once, for every top bar. */
+/** Focus mode's layout lets its top bars show the badge; the data, left
+ * out, is fetched once (useJourneyData). */
 export function JourneyDataProvider({
   data,
   children,
 }: {
-  data: JourneyData;
+  data?: JourneyData;
   children: ReactNode;
 }) {
+  const value = useMemo(() => ({ data }), [data]);
   return (
-    <JourneyDataContext.Provider value={data}>
+    <JourneyDataContext.Provider value={value}>
       {children}
     </JourneyDataContext.Provider>
   );
@@ -231,8 +252,9 @@ export function JourneyDataProvider({
  * the pill from tablet up, the ringed medallion on phones.
  */
 export function FocusJourneyBadge({ className }: { className?: string }) {
-  const data = useContext(JourneyDataContext);
-  if (!data) return null;
+  const here = useContext(JourneyDataContext);
+  if (!here) return null;
+  const data = here.data;
   return (
     <>
       <JourneyBadge

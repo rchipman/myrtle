@@ -1,6 +1,6 @@
 import Image from "next/image";
 import { createElement } from "react";
-import { getPortrait, namedSketch, portraitSrc, standIn } from "@/lib/art";
+import { getPortrait, portraitSrc, standIn } from "@/lib/art";
 import { PLACEHOLDER_KINDS, type PlaceholderKind } from "@/lib/content/schema";
 import { cn } from "@/lib/cn";
 import {
@@ -106,50 +106,9 @@ export function Portrait({
         className="reveal block size-full rounded-full object-cover"
         sizes={`${readingScale ? Math.round(size * 1.5) : size}px`}
       />
-      <SketchTwin asset={asset} size={size} locked={locked} inset={ringWidth} />
       <KindIcon id={id} kind={kind ?? asset.kind} size={size} />
       {divine && <DivineSeal size={size} />}
     </span>
-  );
-}
-
-/**
- * The painting's stand-in sketch, drawn on top of it and shown only when the
- * reader keeps the sketches but not the finished AI art (globals.css). Lazy,
- * so it is never fetched while hidden.
- */
-function SketchTwin({
-  asset,
-  size,
-  locked,
-  inset,
-}: {
-  asset: NonNullable<ReturnType<typeof getPortrait>>;
-  size: number;
-  locked: boolean;
-  inset: number;
-}) {
-  const sketch =
-    !asset.placeholder && (namedSketch(asset.sketch) ?? standIn(asset.standIn));
-  if (!sketch) return null;
-  return (
-    <Image
-      src={portraitSrc(sketch, size <= 40 ? "face" : "medallion")}
-      alt=""
-      aria-hidden
-      width={size}
-      height={size}
-      loading="lazy"
-      data-locked={locked}
-      data-ai-art-standin
-      className="reveal absolute rounded-full object-cover"
-      style={{
-        inset,
-        width: `calc(100% - ${inset * 2}px)`,
-        height: `calc(100% - ${inset * 2}px)`,
-      }}
-      sizes={`${size}px`}
-    />
   );
 }
 

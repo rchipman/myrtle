@@ -286,8 +286,7 @@ export function PrefsRow() {
         "Pictures",
         "ai-art",
         [
-          ["all", "All art"],
-          ["sketches", "AI sketches only"],
+          ["on", "With AI sketches"],
           ["off", "No AI art"],
         ],
         prefs.aiArt,

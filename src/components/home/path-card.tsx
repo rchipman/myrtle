@@ -1,9 +1,12 @@
 "use client";
 
+import Image from "next/image";
 import Link from "next/link";
+import { ArtSwap } from "@/components/myrtle/art-swap";
 import { ButtonLink } from "@/components/myrtle/button";
-import { SceneVignette } from "@/components/myrtle/scene";
+
 import { usePath, usePathProgress } from "@/components/path/path-context";
+import type { BookArtImage } from "@/lib/content/schema";
 import { CARD } from "@/lib/ui";
 import { cn } from "@/lib/cn";
 
@@ -12,7 +15,7 @@ import { cn } from "@/lib/cn";
  * their reading and collected cards (so exploring counts too). Before the
  * browser's progress is in, it shows the start.
  */
-export function PathCard() {
+export function PathCard({ painting }: { painting?: BookArtImage }) {
   const path = usePath();
   const p = usePathProgress();
   const sessions = path?.sessions ?? [];
@@ -53,12 +56,32 @@ export function PathCard() {
       aria-labelledby="path-title"
       className={cn(CARD, "flex scroll-mt-6 flex-col")}
     >
-      <SceneVignette
-        id="scene-creation"
-        variant="band"
-        sizes="(min-width: 64rem) 36rem, 100vw"
-        className="-mx-2 -mt-2"
-      />
+      {/* the Whole Story's own painting, openly licensed (the painted scene
+          went with the Pro art, Rob 2026-12-09) */}
+      {painting && (
+        <figure className="-mx-2 -mt-2">
+          <div className="scene-band relative aspect-[3/1] w-full overflow-hidden">
+            <ArtSwap img={painting}>
+              {(pic, paired) => (
+                <Image
+                  src={pic.src}
+                  alt={pic.alt}
+                  fill
+                  sizes="(min-width: 64rem) 36rem, 100vw"
+                  loading={paired ? "lazy" : undefined}
+                  className="object-cover"
+                  style={{
+                    objectPosition: `${(pic.focus?.[0] ?? 0.5) * 100}% ${(pic.focus?.[1] ?? 0.5) * 100}%`,
+                  }}
+                />
+              )}
+            </ArtSwap>
+          </div>
+          <figcaption className="mx-2 mt-(--space-1) truncate type-ui-caption text-ink-muted">
+            <ArtSwap img={painting}>{(pic) => pic.title}</ArtSwap>
+          </figcaption>
+        </figure>
+      )}
       <p className="mt-(--space-3) type-ui-overline text-ink-muted">
         {overline}
       </p>

@@ -667,6 +667,13 @@ export const PortraitAsset = z.object({
   /** A stand-in medallion, not anyone's portrait (see PLACEHOLDER_KINDS). */
   placeholder: z.boolean().optional(),
   /**
+   * A finished Pro painting taken off the site (Rob, 2026-12-09: one sketch
+   * style; "take out the high fidelity hero images and medallions"). Kept
+   * for the record; its image files are gone. Its id still works and gives its `sketch`, or
+   * its `standIn` (src/lib/art.ts).
+   */
+  retired: z.literal(true).optional(),
+  /**
    * A life-stage portrait: the passages (OSIS book, [chapter, verse] from and
    * to) where the reader sees this one in place of the entity's own (Rob,
    * 2026-12-09). See stagePortrait in src/lib/art.ts.
@@ -708,6 +715,13 @@ export const SceneAsset = z.object({
   /** The image model that made it. */
   model: ImageModel,
   review: z.enum(["pending", "approved", "rejected"]),
+  /**
+   * A finished Pro painting taken off the site (Rob, 2026-12-09: one sketch
+   * style; "take out the high fidelity hero images and medallions"). Kept
+   * for the record; its image files are gone. Never shown; each place that drew one shows its
+   * openly licensed twin.
+   */
+  retired: z.literal(true).optional(),
   notes: z.string().optional(),
 });
 export type SceneAsset = z.infer<typeof SceneAsset>;
