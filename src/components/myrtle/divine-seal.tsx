@@ -13,6 +13,11 @@ export function divineRing(size: number) {
   return Math.max(2, Math.round(size * 0.045));
 }
 
+/** Below the flower's heart, in its own units (brand.tsx Flower, 46
+ * across): where the middle petals (72° and 288°) part from the bottom ones
+ * (144° and 216°), about a third of the way out along the petals. */
+const GAP = 4.5;
+
 export function DivineSeal({ size }: { size: number }) {
   const s = Math.max(12, Math.round(size * 0.36));
   return (
@@ -23,9 +28,13 @@ export function DivineSeal({ size }: { size: number }) {
       style={{
         width: s,
         height: s,
-        // top centre, sitting on the ring (Rob, 2026-12-08)
+        // top centre, the ring running through the gap between the two
+        // middle petals and the two bottom ones (Rob, 2026-12-08: "up a
+        // bit more so the border flows between the two bottom petals and
+        // the middle two petals"): the flower's heart sits GAP above the
+        // ring's middle line
         left: "50%",
-        top: -s * 0.45,
+        top: -divineRing(size) / 2 - (GAP * s) / 46 - s / 2,
         translate: "-50% 0",
         filter: "drop-shadow(0 1px 1.5px oklch(0 0 0 / 0.35))",
       }}
