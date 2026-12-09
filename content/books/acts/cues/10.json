@@ -1,11 +1,29 @@
 {
   "cues": [
-    { "at": "1-8", "to": "word:centurion" },
-    { "at": "9-16", "to": "word:clean-and-unclean" },
-    { "at": "17-23", "to": "name:simon-acts-9-43" },
-    { "at": "24-33", "to": "name:cornelius" },
-    { "at": "34-43", "to": "idea:peter-and-cornelius" },
-    { "at": "44-48", "to": "word:gentile" }
+    {
+      "at": "1-8",
+      "to": "word:centurion"
+    },
+    {
+      "at": "9-16",
+      "to": "word:clean-and-unclean"
+    },
+    {
+      "at": "17-23",
+      "to": "name:simon-acts-9-43"
+    },
+    {
+      "at": "24-33",
+      "to": "name:cornelius"
+    },
+    {
+      "at": "34-43",
+      "to": "idea:peter-and-cornelius"
+    },
+    {
+      "at": "44-48",
+      "to": "event:cornelius-baptized"
+    }
   ],
   "scenes": [
     {

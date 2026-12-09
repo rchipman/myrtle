@@ -1,0 +1,116 @@
+{
+  "book": "acts",
+  "chapter": 13,
+  "quotes": [
+    {
+      "id": "q1",
+      "from": [2, 71],
+      "to": [2, 149],
+      "text": "“Set apart for Me Barnabas and Saul for the work to which I have called them.”",
+      "checked": true,
+      "who": "lord",
+      "label": "the Holy Spirit"
+    },
+    {
+      "id": "q2",
+      "from": [10, 10],
+      "to": [11, 120],
+      "text": "“O child of the devil and enemy of all righteousness, you are full of all kinds of deceit and trickery! Will you never stop perverting the straight ways of the Lord? Now look, the hand of the Lord is against you, and for a time you will be blind and unable to see the light of the sun.”",
+      "checked": true,
+      "who": "paul"
+    },
+    {
+      "id": "q3",
+      "from": [15, 90],
+      "to": [15, 167],
+      "text": "“Brothers, if you have a word of encouragement for the people, please speak.”",
+      "checked": true,
+      "label": "the synagogue leaders"
+    },
+    {
+      "id": "q4",
+      "from": [16, 59],
+      "to": [41, 132],
+      "text": "“Men of Israel and you Gentiles who fear God, listen to me! The God of the people of Israel chose our fathers. He made them into a great people during their stay in Egypt, and with an uplifted arm He led them out of that land. He endured their conduct for about forty years in the wilderness. And having vanquished seven nations in Canaan, He gave their land to His people as an inheritance. All this took about 450 years. After this, God gave them judges until the time of Samuel the prophet. Then the people asked for a king, and God gave them Saul son of Kish, from the tribe of Benjamin, who ruled forty years. After removing Saul, He raised up David as their king and testified about him: ‘I have found David son of Jesse a man after My own heart; he will carry out My will in its entirety.’ From the descendants of this man, God has brought to Israel the Savior Jesus, as He promised. Before the arrival of Jesus, John preached a baptism of repentance to all the people of Israel. As John was completing his course, he said, ‘Who do you suppose I am? I am not that One. But there is One coming after me whose sandals I am not worthy to untie.’ Brothers, children of Abraham, and you Gentiles who fear God, it is to us that this message of salvation has been sent. The people of Jerusalem and their rulers did not recognize Jesus, yet in condemning Him they fulfilled the words of the prophets that are read every Sabbath. And though they found no ground for a death sentence, they asked Pilate to have Him executed. When they had carried out all that was written about Him, they took Him down from the tree and laid Him in a tomb. But God raised Him from the dead, and for many days He was seen by those who had accompanied Him from Galilee to Jerusalem. They are now His witnesses to our people. And now we proclaim to you the good news: What God promised our fathers He has fulfilled for us, their children, by raising up Jesus. As it is written in the second Psalm: ‘You are My Son; today I have become Your Father.’ In fact, God raised Him from the dead, never to see decay. As He has said: ‘I will give you the holy and sure blessings promised to David.’ So also, He says in another Psalm: ‘You will not let Your Holy One see decay.’ For when David had served God’s purpose in his own generation, he fell asleep. His body was buried with his fathers and saw decay. But the One whom God raised from the dead did not see decay. Therefore let it be known to you, brothers, that through Jesus the forgiveness of sins is proclaimed to you. Through Him everyone who believes is justified from everything from which you could not be justified by the law of Moses. Watch out, then, that what was spoken by the prophets does not happen to you: ‘Look, you scoffers, wonder and perish! For I am doing a work in your days that you would never believe, even if someone told you.’”",
+      "checked": true,
+      "who": "paul"
+    },
+    {
+      "id": "q5",
+      "from": [22, 79],
+      "to": [22, 181],
+      "text": "‘I have found David son of Jesse a man after My own heart; he will carry out My will in its entirety.’",
+      "within": "q4",
+      "checked": true,
+      "who": "lord"
+    },
+    {
+      "id": "q6",
+      "from": [25, 44],
+      "to": [25, 162],
+      "text": "‘Who do you suppose I am? I am not that One. But there is One coming after me whose sandals I am not worthy to untie.’",
+      "within": "q4",
+      "checked": true,
+      "who": "john"
+    },
+    {
+      "id": "q7",
+      "from": [33, 100],
+      "to": [33, 150],
+      "text": "‘You are My Son; today I have become Your Father.’",
+      "within": "q4",
+      "checked": true,
+      "who": "lord",
+      "label": "God, in the second Psalm"
+    },
+    {
+      "id": "q8",
+      "from": [34, 75],
+      "to": [34, 139],
+      "text": "‘I will give you the holy and sure blessings promised to David.’",
+      "within": "q4",
+      "checked": true,
+      "who": "lord",
+      "label": "God, through Isaiah"
+    },
+    {
+      "id": "q9",
+      "from": [35, 35],
+      "to": [35, 78],
+      "text": "‘You will not let Your Holy One see decay.’",
+      "within": "q4",
+      "checked": true,
+      "who": "lord",
+      "label": "God, in a Psalm"
+    },
+    {
+      "id": "q10",
+      "from": [41, 0],
+      "to": [41, 131],
+      "text": "‘Look, you scoffers, wonder and perish! For I am doing a work in your days that you would never believe, even if someone told you.’",
+      "within": "q4",
+      "checked": true,
+      "who": "lord",
+      "label": "God, through Habakkuk"
+    },
+    {
+      "id": "q11",
+      "from": [46, 45],
+      "to": [47, 133],
+      "text": "“It was necessary to speak the word of God to you first. But since you reject it and do not consider yourselves worthy of eternal life, we now turn to the Gentiles. For this is what the Lord has commanded us: ‘I have made you a light for the Gentiles, to bring salvation to the ends of the earth.’”",
+      "checked": true,
+      "who": "paul",
+      "label": "Paul and Barnabas"
+    },
+    {
+      "id": "q12",
+      "from": [47, 44],
+      "to": [47, 132],
+      "text": "‘I have made you a light for the Gentiles, to bring salvation to the ends of the earth.’",
+      "within": "q11",
+      "checked": true,
+      "who": "lord",
+      "label": "God, through Isaiah"
+    }
+  ]
+}

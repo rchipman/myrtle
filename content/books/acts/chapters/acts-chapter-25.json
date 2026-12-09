@@ -1,0 +1,42 @@
+{
+  "id": "acts-chapter-25",
+  "book": "acts",
+  "chapter": 25,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "How soon after arriving did Festus go up to Jerusalem?",
+      "choices": ["Three days", "Two years", "Forty days", "Three months"],
+      "answer": 0,
+      "explanation": "Three days after his arrival in the province, Festus went up from Caesarea to Jerusalem",
+      "ref": "Acts 25:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "Who came to Caesarea to pay respects to Festus?",
+      "choices": [
+        "Ananias and Tertullus",
+        "Priscilla and Aquila",
+        "King Agrippa and Bernice",
+        "Felix and Drusilla"
+      ],
+      "answer": 2,
+      "explanation": "King Agrippa and Bernice came down to Caesarea",
+      "ref": "Acts 25:13"
+    },
+    {
+      "id": "q3",
+      "prompt": "What did Paul affirm about Jesus, according to Festus?",
+      "choices": [
+        "That he was a prophet like Moses",
+        "That he had never died",
+        "That he was a king of Rome",
+        "That he was alive"
+      ],
+      "answer": 3,
+      "explanation": "a certain Jesus who had died, but whom Paul affirmed to be alive",
+      "ref": "Acts 25:19"
+    }
+  ],
+  "status": "draft"
+}

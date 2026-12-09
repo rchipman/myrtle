@@ -1,0 +1,59 @@
+{
+  "id": "songs-at-midnight-quiz",
+  "idea": "songs-at-midnight",
+  "book": "acts",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What did the man in Paul's vision at Troas ask?",
+      "choices": [
+        "Do not go to Rome",
+        "Send Silas to Egypt",
+        "Come over to Macedonia and help us",
+        "Go back to Jerusalem"
+      ],
+      "answer": 2,
+      "explanation": "Come over to Macedonia and help us",
+      "ref": "Acts 16:9",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What did Lydia trade in?",
+      "choices": ["Olive oil", "Silver shrines", "Purple cloth", "Tents"],
+      "answer": 2,
+      "explanation": "a dealer in purple cloth from the city of Thyatira",
+      "ref": "Acts 16:14",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "What were Paul and Silas doing in prison about midnight?",
+      "choices": [
+        "Sleeping in chains",
+        "Writing letters",
+        "Digging a tunnel",
+        "Praying and singing hymns"
+      ],
+      "answer": 3,
+      "explanation": "About midnight Paul and Silas were praying and singing hymns to God",
+      "ref": "Acts 16:25",
+      "page": 3
+    },
+    {
+      "id": "q4",
+      "prompt": "What did Paul and Silas tell the jailer to do to be saved?",
+      "choices": [
+        "Offer a sacrifice",
+        "Release all the prisoners",
+        "Believe in the Lord Jesus",
+        "Leave the city at once"
+      ],
+      "answer": 2,
+      "explanation": "Believe in the Lord Jesus and you will be saved",
+      "ref": "Acts 16:31",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

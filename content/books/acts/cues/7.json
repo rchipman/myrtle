@@ -1,18 +1,39 @@
 {
   "cues": [
-    { "at": "1-8", "to": "name:abraham" },
-    { "at": "9-16", "to": "name:joseph" },
-    { "at": "17-29", "to": "name:moses" },
-    { "at": "30-38", "to": "name:sinai" },
+    {
+      "at": "1-8",
+      "to": "name:abraham"
+    },
+    {
+      "at": "9-16",
+      "to": "name:joseph"
+    },
+    {
+      "at": "17-29",
+      "to": "name:moses"
+    },
+    {
+      "at": "30-38",
+      "to": "name:sinai"
+    },
     {
       "at": "39-43",
       "to": "thing",
       "title": "The golden calf",
       "text": "While Moses was on Mount Sinai, the people asked Aaron to make them a god, and he made a calf of gold. Stephen points to it as the start of a long habit of turning away."
     },
-    { "at": "44-53", "to": "word:tabernacle" },
-    { "at": "54-56", "to": "word:son-of-man" },
-    { "at": "57-60", "to": "idea:stephen-full-of-grace" }
+    {
+      "at": "44-53",
+      "to": "word:tabernacle"
+    },
+    {
+      "at": "54-56",
+      "to": "event:stephen-stoned"
+    },
+    {
+      "at": "57-60",
+      "to": "idea:stephen-full-of-grace"
+    }
   ],
   "scenes": [
     {

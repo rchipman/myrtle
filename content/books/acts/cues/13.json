@@ -1,0 +1,80 @@
+{
+  "cues": [
+    { "at": "1-3", "to": "name:antioch" },
+    { "at": "4-5", "to": "name:salamis" },
+    { "at": "6-12", "to": "event:the-proconsul-believes" },
+    { "at": "13", "to": "name:perga" },
+    { "at": "14-41", "to": "idea:a-light-for-the-gentiles" },
+    { "at": "42-52", "to": "name:antioch-acts-13-14" }
+  ],
+  "scenes": [
+    {
+      "at": "1-3",
+      "title": "Sent out from Antioch",
+      "place": "antioch",
+      "cast": ["barnabas", "paul", "manaen"],
+      "notes": [
+        {
+          "at": "1",
+          "text": "The leaders at Antioch came from many places: Barnabas from Cyprus, Lucius from North Africa, Manaen who grew up with Herod Antipas, and Saul from Tarsus."
+        },
+        {
+          "at": "3",
+          "text": "Laying on hands here does not make them apostles. It shows that the church stands behind them and sends them with prayer."
+        }
+      ]
+    },
+    {
+      "at": "4-12",
+      "title": "Cyprus and the sorcerer",
+      "place": "paphos",
+      "cast": ["barnabas", "paul", "sergius-paulus", "bar-jesus"],
+      "notes": [
+        {
+          "at": "4",
+          "text": "Cyprus was Barnabas's home island, a natural first stop."
+        },
+        {
+          "at": "9",
+          "text": "From this verse on, Luke calls him Paul, and soon he is named before Barnabas, as the leader of the team."
+        }
+      ]
+    },
+    {
+      "at": "13-41",
+      "title": "Sermon in Pisidian Antioch",
+      "place": "antioch-acts-13-14",
+      "cast": ["paul", "barnabas"],
+      "notes": [
+        {
+          "at": "13",
+          "text": "From Perga the road climbs over the Taurus Mountains to a high plateau more than 3,500 feet up."
+        },
+        {
+          "at": "15",
+          "text": "Synagogue services read from the Law and then the Prophets. Visiting teachers were often invited to speak afterward."
+        },
+        {
+          "at": "38",
+          "text": "Paul's first recorded sermon ends on forgiveness and being made right with God, themes that fill his later letters."
+        }
+      ]
+    },
+    {
+      "at": "42-52",
+      "title": "Turning to the Gentiles",
+      "place": "antioch-acts-13-14",
+      "cast": ["paul", "barnabas"],
+      "notes": [
+        {
+          "at": "50",
+          "text": "God-fearing women of high standing could sway the city's leading men, so opponents worked through them."
+        },
+        {
+          "at": "51",
+          "text": "Shaking the dust off their feet was a sign Jesus had taught: we leave you responsible for your choice."
+        }
+      ]
+    }
+  ]
+}

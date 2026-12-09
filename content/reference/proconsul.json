@@ -1,0 +1,26 @@
+{
+  "id": "proconsul",
+  "kind": "role",
+  "term": "proconsul",
+  "forms": ["proconsuls"],
+  "summary": "The Roman governor of a peaceful province run by the Senate, such as Cyprus, Achaia or Asia. Roughly a governor appointed for a single year.",
+  "body": [
+    "A proconsul governed a Roman province on behalf of the Senate. In Acts, Paul meets two of them: Sergius Paulus on Cyprus, who believes (Acts 13:7-12), and Gallio in Achaia, who refuses to judge a quarrel about Jewish law (Acts 18:12-17).",
+    "Provinces with an army, like Judea and Syria, were run by the emperor's own men, called prefects, procurators or legates. Quiet provinces went to proconsuls, who usually served for one year. Luke gets these titles right, a detail scholars often point to.",
+    "Today the nearest match would be a governor appointed by a national government, rather than one elected by the people."
+  ],
+  "refs": ["Acts 13:7", "Acts 18:12", "Acts 19:38"],
+  "claims": [
+    {
+      "text": "Acts names Sergius Paulus as proconsul of Cyprus and Gallio as proconsul of Achaia.",
+      "certainty": "scripture",
+      "refs": ["Acts 13:7", "Acts 18:12"]
+    },
+    {
+      "text": "Senatorial provinces were governed by proconsuls who normally held office for one year.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-proconsul"]
+    }
+  ],
+  "status": "draft"
+}

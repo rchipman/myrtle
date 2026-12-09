@@ -1,0 +1,59 @@
+{
+  "id": "to-an-unknown-god-quiz",
+  "idea": "to-an-unknown-god",
+  "book": "acts",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What did the Bereans do every day with Paul's message?",
+      "choices": [
+        "Argued against it in the market",
+        "Wrote it down on scrolls",
+        "Reported it to the governor",
+        "Examined the Scriptures to see if it was true"
+      ],
+      "answer": 3,
+      "explanation": "examined the Scriptures every day to see if these teachings were true",
+      "ref": "Acts 17:11",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What was written on the altar Paul found in Athens?",
+      "choices": [
+        "To the god of the sea",
+        "To Zeus the savior",
+        "To the gods of Rome",
+        "To an unknown God"
+      ],
+      "answer": 3,
+      "explanation": "TO AN UNKNOWN GOD",
+      "ref": "Acts 17:23",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "What made some of Paul's listeners in Athens mock him?",
+      "choices": [
+        "His poor clothes",
+        "His claim to be a Roman",
+        "The resurrection of the dead",
+        "His accent"
+      ],
+      "answer": 2,
+      "explanation": "When they heard about the resurrection of the dead, some began to mock him",
+      "ref": "Acts 17:32",
+      "page": 3
+    },
+    {
+      "id": "q4",
+      "prompt": "What trade did Paul share with Priscilla and Aquila?",
+      "choices": ["Leather tanning", "Fishing", "Silversmithing", "Tentmaking"],
+      "answer": 3,
+      "explanation": "they were tentmakers by trade, just as he was",
+      "ref": "Acts 18:3",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

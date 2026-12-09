@@ -1,0 +1,42 @@
+{
+  "id": "acts-chapter-14",
+  "book": "acts",
+  "chapter": 14,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What happened when Paul and Barnabas spoke in the synagogue at Iconium?",
+      "choices": [
+        "A great number of Jews and Greeks believed",
+        "No one would listen",
+        "A fire broke out",
+        "They were thrown out at once"
+      ],
+      "answer": 0,
+      "explanation": "a great number of Jews and Greeks believed",
+      "ref": "Acts 14:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "What did Paul call out to the man in Lystra who had never walked?",
+      "choices": [
+        "Your sins are forgiven!",
+        "Go and wash!",
+        "Stand up on your feet!",
+        "Take up your mat!"
+      ],
+      "answer": 2,
+      "explanation": "Stand up on your feet!",
+      "ref": "Acts 14:10"
+    },
+    {
+      "id": "q3",
+      "prompt": "Where did Paul go the day after he was stoned at Lystra?",
+      "choices": ["Derbe", "Tarsus", "Jerusalem", "Rome"],
+      "answer": 0,
+      "explanation": "the next day he left with Barnabas for Derbe",
+      "ref": "Acts 14:20"
+    }
+  ],
+  "status": "draft"
+}

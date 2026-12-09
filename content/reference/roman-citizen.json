@@ -1,0 +1,26 @@
+{
+  "id": "roman-citizen",
+  "kind": "custom",
+  "term": "Roman citizen",
+  "forms": ["Roman citizens", "Roman citizenship", "citizenship"],
+  "summary": "A legal status that protected its holder under Roman law, with the right to a trial and to appeal to the emperor.",
+  "body": [
+    "Paul was born a Roman citizen (Acts 22:28). Twice he uses that status. At Philippi he makes the officials apologize for beating him without a trial (Acts 16:37-39). In Jerusalem he stops a flogging by asking whether it is lawful to whip a citizen who has not been condemned (Acts 22:25).",
+    "In Paul's day only a minority of people in the empire were citizens. Citizenship could be inherited, granted for service or, as with the commander Lysias, bought for a high price. A citizen could not be beaten or crucified without trial and could appeal to Caesar, which is how Paul's case went to Rome (Acts 25:11).",
+    "Today it is a little like holding a passport that brings legal rights with it, though Roman citizenship was far rarer and set people apart more sharply."
+  ],
+  "refs": ["Acts 16:37", "Acts 22:25-29", "Acts 25:11"],
+  "claims": [
+    {
+      "text": "Paul says he was born a citizen, while the commander bought his citizenship.",
+      "certainty": "scripture",
+      "refs": ["Acts 22:28"]
+    },
+    {
+      "text": "Roman citizens had legal protections, including a right of appeal and freedom from flogging without trial.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-roman-citizenship"]
+    }
+  ],
+  "status": "draft"
+}

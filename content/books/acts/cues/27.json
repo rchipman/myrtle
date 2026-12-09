@@ -1,0 +1,84 @@
+{
+  "cues": [
+    { "at": "1-8", "to": "name:julius" },
+    { "at": "9-12", "to": "name:fair-havens" },
+    { "at": "13-20", "to": "name:cauda" },
+    { "at": "21-26", "to": "idea:without-hindrance" },
+    { "at": "27-38", "to": "name:adriatic-sea" },
+    { "at": "39-44", "to": "event:shipwreck-on-malta" }
+  ],
+  "scenes": [
+    {
+      "at": "1-8",
+      "title": "Setting sail",
+      "place": "caesarea",
+      "cast": ["paul", "julius", "aristarchus"],
+      "notes": [
+        {
+          "at": "2",
+          "text": "Luke uses we again, so he and Aristarchus seem to sail with Paul."
+        },
+        {
+          "at": "6",
+          "text": "Egypt fed Rome with grain, and big Alexandrian ships carried it across the sea."
+        }
+      ]
+    },
+    {
+      "at": "9-20",
+      "title": "Into the storm",
+      "place": "cauda",
+      "cast": ["paul", "julius"],
+      "notes": [
+        {
+          "at": "9",
+          "text": "The Fast is the Day of Atonement, in late September or October. Sailing grew dangerous after mid-September and mostly stopped by November."
+        },
+        {
+          "at": "17",
+          "text": "The Syrtis were dreaded sandbanks off the coast of North Africa, in today's Libya."
+        },
+        {
+          "at": "20",
+          "text": "With no sun or stars, sailors had no way to find their position."
+        }
+      ]
+    },
+    {
+      "at": "21-26",
+      "title": "Take courage",
+      "place": "cauda",
+      "cast": ["paul"],
+      "notes": [
+        {
+          "at": "21",
+          "text": "Paul starts with I told you so, but quickly turns to hope."
+        }
+      ]
+    },
+    {
+      "at": "27-44",
+      "title": "Run aground",
+      "place": "malta",
+      "cast": ["paul", "julius"],
+      "notes": [
+        {
+          "at": "27",
+          "text": "The Adriatic Sea then meant the whole central Mediterranean between Greece, Italy and Africa, not just today's Adriatic."
+        },
+        {
+          "at": "28",
+          "text": "Twenty fathoms is about 120 feet, and fifteen about 90. The water was getting shallow fast."
+        },
+        {
+          "at": "35",
+          "text": "Paul takes bread, gives thanks and breaks it in front of everyone, words that echo the Last Supper."
+        },
+        {
+          "at": "42",
+          "text": "Soldiers who let prisoners escape could pay with their own lives, so they plan to kill them. Julius stops them to save Paul."
+        }
+      ]
+    }
+  ]
+}

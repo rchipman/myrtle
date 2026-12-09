@@ -1,0 +1,47 @@
+{
+  "book": "acts",
+  "chapter": 27,
+  "quotes": [
+    {
+      "id": "q1",
+      "from": [10, 0],
+      "to": [10, 135],
+      "text": "“Men, I can see that our voyage will be filled with disaster and great loss, not only to ship and cargo, but to our own lives as well.”",
+      "checked": true,
+      "who": "paul"
+    },
+    {
+      "id": "q2",
+      "from": [21, 84],
+      "to": [26, 45],
+      "text": "“Men, you should have followed my advice not to sail from Crete. Then you would have averted this disaster and loss. But now I urge you to keep up your courage, because you will not experience any loss of life, but only of the ship. For just last night an angel of the God to whom I belong and whom I serve stood beside me and said, ‘Do not be afraid, Paul; you must stand before Caesar. And look, God has granted you the lives of all who sail with you.’ So take courage, men, for I believe God that it will happen just as He told me. However, we must run aground on some island.”",
+      "checked": true,
+      "who": "paul"
+    },
+    {
+      "id": "q3",
+      "from": [24, 10],
+      "to": [24, 131],
+      "text": "‘Do not be afraid, Paul; you must stand before Caesar. And look, God has granted you the lives of all who sail with you.’",
+      "within": "q2",
+      "checked": true,
+      "label": "an angel of God"
+    },
+    {
+      "id": "q4",
+      "from": [31, 49],
+      "to": [31, 110],
+      "text": "“Unless these men remain with the ship, you cannot be saved.”",
+      "checked": true,
+      "who": "paul"
+    },
+    {
+      "id": "q5",
+      "from": [33, 56],
+      "to": [34, 112],
+      "text": "“Today is your fourteenth day in constant suspense, without taking any food. So for your own preservation, I urge you to eat something, because not a single hair of your head will be lost.”",
+      "checked": true,
+      "who": "paul"
+    }
+  ]
+}

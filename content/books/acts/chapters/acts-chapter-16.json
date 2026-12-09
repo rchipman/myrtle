@@ -1,0 +1,42 @@
+{
+  "id": "acts-chapter-16",
+  "book": "acts",
+  "chapter": 16,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Which young disciple joined Paul at Lystra?",
+      "choices": ["Apollos", "Mark", "Titus", "Timothy"],
+      "answer": 3,
+      "explanation": "he found a disciple named Timothy",
+      "ref": "Acts 16:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "How does Acts describe Philippi?",
+      "choices": [
+        "A Roman colony, the leading city of its district",
+        "The capital of Achaia",
+        "A city with no Romans in it",
+        "A small fishing village"
+      ],
+      "answer": 0,
+      "explanation": "the Roman colony of Philippi, the leading city of that district of Macedonia",
+      "ref": "Acts 16:12"
+    },
+    {
+      "id": "q3",
+      "prompt": "How did the slave girl earn money for her masters?",
+      "choices": [
+        "By selling purple cloth",
+        "By singing in the market",
+        "By weaving tents",
+        "By fortune-telling"
+      ],
+      "answer": 3,
+      "explanation": "earned a large income for her masters by fortune-telling",
+      "ref": "Acts 16:16"
+    }
+  ],
+  "status": "draft"
+}

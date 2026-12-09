@@ -1,0 +1,75 @@
+{
+  "cues": [
+    { "at": "1-5", "to": "word:circumcision" },
+    { "at": "6-11", "to": "name:peter" },
+    { "at": "12-21", "to": "name:james-matt-13-55" },
+    { "at": "22-35", "to": "event:the-council-at-jerusalem" },
+    { "at": "36-41", "to": "name:silas" }
+  ],
+  "scenes": [
+    {
+      "at": "1-5",
+      "title": "No small dispute",
+      "place": "antioch",
+      "cast": ["paul", "barnabas"],
+      "notes": [
+        {
+          "at": "3",
+          "text": "On the way through Phoenicia and Samaria, the news of Gentiles turning to God brings great joy."
+        },
+        {
+          "at": "5",
+          "text": "Some Pharisees had become believers. They still expected Gentiles to become full Jews to belong."
+        }
+      ]
+    },
+    {
+      "at": "6-21",
+      "title": "The apostles and elders meet",
+      "place": "jerusalem",
+      "cast": ["peter", "paul", "barnabas", "james-matt-13-55"],
+      "notes": [
+        {
+          "at": "7",
+          "text": "This is Peter's last appearance in Acts. From here on the story belongs to Paul."
+        },
+        {
+          "at": "16",
+          "text": "James quotes Amos 9 in the Greek version, which speaks of the rest of mankind seeking the Lord."
+        }
+      ]
+    },
+    {
+      "at": "22-35",
+      "title": "A letter to Antioch",
+      "place": "antioch",
+      "cast": ["silas", "judas-acts-15-22", "paul", "barnabas"],
+      "notes": [
+        {
+          "at": "23",
+          "text": "The letter goes to Gentile believers in Antioch, Syria and Cilicia, the region where the dispute began."
+        },
+        {
+          "at": "34",
+          "text": "The BSB leaves this verse blank. Some later copies add that Silas decided to stay in Antioch."
+        }
+      ]
+    },
+    {
+      "at": "36-41",
+      "title": "Paul and Barnabas part",
+      "place": "antioch",
+      "cast": ["paul", "barnabas", "silas", "mark"],
+      "notes": [
+        {
+          "at": "39",
+          "text": "The sharp quarrel ends with two missions instead of one. Barnabas takes Mark to Cyprus, and Paul takes Silas north."
+        },
+        {
+          "at": "40",
+          "text": "Silas was a leader in Jerusalem and, like Paul, a Roman citizen."
+        }
+      ]
+    }
+  ]
+}

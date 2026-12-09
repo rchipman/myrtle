@@ -1,0 +1,72 @@
+{
+  "cues": [
+    { "at": "1-6", "to": "name:malta" },
+    { "at": "7-10", "to": "name:publius" },
+    { "at": "11-15", "to": "name:forum-of-appius" },
+    { "at": "16-22", "to": "event:paul-in-rome" },
+    { "at": "23-28", "to": "name:isaiah" },
+    { "at": "29-31", "to": "idea:without-hindrance" }
+  ],
+  "scenes": [
+    {
+      "at": "1-10",
+      "title": "Winter on Malta",
+      "place": "malta",
+      "cast": ["paul", "publius"],
+      "notes": [
+        {
+          "at": "2",
+          "text": "Islanders is literally barbarians, a Greek word for anyone who did not speak Greek. It is not an insult here."
+        },
+        {
+          "at": "4",
+          "text": "Justice was a Greek goddess, Dike. The islanders think she has caught a murderer after all."
+        },
+        {
+          "at": "7",
+          "text": "Chief official is the exact title found on inscriptions from Malta, another detail Luke gets right."
+        }
+      ]
+    },
+    {
+      "at": "11-15",
+      "title": "Up the Appian Way",
+      "place": "puteoli",
+      "cast": ["paul"],
+      "notes": [
+        {
+          "at": "11",
+          "text": "The Twin Brothers, Castor and Pollux, were the gods sailors called on for protection."
+        },
+        {
+          "at": "15",
+          "text": "The Forum of Appius was about 40 miles from Rome, and the Three Taverns about 30."
+        }
+      ]
+    },
+    {
+      "at": "16-31",
+      "title": "Two years in Rome",
+      "place": "rome",
+      "cast": ["paul"],
+      "notes": [
+        {
+          "at": "16",
+          "text": "Paul is chained to a soldier but lives in his own rented quarters, a light form of custody."
+        },
+        {
+          "at": "26",
+          "text": "Paul quotes Isaiah 6, the same passage Jesus used about those who hear but do not understand."
+        },
+        {
+          "at": "29",
+          "text": "The BSB leaves this verse blank. Some later copies add that the Jews left, arguing among themselves."
+        },
+        {
+          "at": "31",
+          "text": "The last word of Acts in Greek is akolytos, unhindered."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "cues": [
+    { "at": "1-6", "to": "name:tyre" },
+    { "at": "7-9", "to": "name:philip" },
+    { "at": "10-14", "to": "name:agabus" },
+    { "at": "15-26", "to": "word:nazirite" },
+    { "at": "27-36", "to": "event:seized-in-the-temple" },
+    { "at": "37-40", "to": "idea:i-appeal-to-caesar" }
+  ],
+  "scenes": [
+    {
+      "at": "1-6",
+      "title": "Prayer on the beach at Tyre",
+      "place": "tyre",
+      "cast": ["paul"],
+      "notes": [
+        {
+          "at": "3",
+          "text": "The ship stops at Tyre to unload cargo, giving Paul a week with the believers there."
+        },
+        {
+          "at": "4",
+          "text": "The believers urge Paul through the Spirit not to go. The Spirit shows what awaits him, and Paul still chooses to go."
+        }
+      ]
+    },
+    {
+      "at": "7-14",
+      "title": "At Philip's house in Caesarea",
+      "place": "caesarea",
+      "cast": ["paul", "philip", "agabus"],
+      "notes": [
+        {
+          "at": "8",
+          "text": "Philip was one of the Seven chosen in Acts 6. He had lived at Caesarea for many years."
+        },
+        {
+          "at": "11",
+          "text": "Agabus acts out his message, as old prophets like Jeremiah and Ezekiel did."
+        }
+      ]
+    },
+    {
+      "at": "15-26",
+      "title": "Meeting James and the elders",
+      "place": "jerusalem",
+      "cast": ["paul", "james-matt-13-55", "mnason"],
+      "notes": [
+        {
+          "at": "21",
+          "text": "Paul's own letters say Gentiles need not keep the law. They never tell Jewish believers to stop circumcising their children."
+        },
+        {
+          "at": "24",
+          "text": "Paying for the offerings of men ending a vow was seen as a generous, devout act."
+        }
+      ]
+    },
+    {
+      "at": "27-36",
+      "title": "Seized in the temple",
+      "place": "jerusalem",
+      "cast": ["paul", "trophimus", "lysias"],
+      "notes": [
+        {
+          "at": "29",
+          "text": "Trophimus, a Gentile from Ephesus, had been seen with Paul in the city, and the crowd assumed the rest."
+        },
+        {
+          "at": "31",
+          "text": "Roman troops watched the temple courts from the Antonia Fortress, which stood at the temple's northwest corner."
+        }
+      ]
+    },
+    {
+      "at": "37-40",
+      "title": "On the barracks steps",
+      "place": "jerusalem",
+      "cast": ["paul", "lysias"],
+      "notes": [
+        {
+          "at": "38",
+          "text": "Josephus tells of an Egyptian false prophet who led a crowd to the Mount of Olives, promising Jerusalem's walls would fall. Felix's troops scattered them, and the Egyptian escaped."
+        },
+        {
+          "at": "40",
+          "text": "Hebrew here likely means Aramaic, the everyday language of Jews in the land."
+        }
+      ]
+    }
+  ]
+}

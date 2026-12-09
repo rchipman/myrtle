@@ -1,0 +1,54 @@
+{
+  "id": "without-hindrance-quiz",
+  "idea": "without-hindrance",
+  "book": "acts",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What was the storm that struck Paul's ship called?",
+      "choices": [
+        "The Northeaster",
+        "The West Wind",
+        "The Great Gale",
+        "The Sirocco"
+      ],
+      "answer": 0,
+      "explanation": "a cyclone called the Northeaster",
+      "ref": "Acts 27:14",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "How many people were on board the ship?",
+      "choices": ["70", "3,000", "120", "276"],
+      "answer": 3,
+      "explanation": "In all, there were 276 of us on board.",
+      "ref": "Acts 27:37",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "What fastened itself to Paul's hand on Malta?",
+      "choices": ["A scorpion", "A crab", "A chain", "A viper"],
+      "answer": 3,
+      "explanation": "a viper, driven out by the heat, fastened itself to his hand",
+      "ref": "Acts 28:3",
+      "page": 2
+    },
+    {
+      "id": "q4",
+      "prompt": "How long did Paul stay in his rented house in Rome?",
+      "choices": [
+        "Two full years",
+        "Forty days",
+        "Three months",
+        "Seven years"
+      ],
+      "answer": 0,
+      "explanation": "Paul stayed there two full years in his own rented house",
+      "ref": "Acts 28:30",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

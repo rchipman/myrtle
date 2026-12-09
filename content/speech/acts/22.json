@@ -1,0 +1,205 @@
+{
+  "book": "acts",
+  "chapter": 22,
+  "quotes": [
+    {
+      "id": "q1",
+      "from": [1, 0],
+      "to": [1, 60],
+      "text": "“Brothers and fathers, listen now to my defense before you.”",
+      "checked": true,
+      "who": "paul"
+    },
+    {
+      "id": "q2",
+      "from": [3, 0],
+      "to": [21, 68],
+      "text": "“I am a Jew, born in Tarsus of Cilicia, but raised in this city. I was educated at the feet of Gamaliel in strict conformity to the law of our fathers. I was just as zealous for God as any of you are today. I persecuted this Way even to the death, detaining both men and women and throwing them into prison, as the high priest and the whole Council can testify about me. I even obtained letters from them to their brothers in Damascus, and I was on my way to apprehend these people and bring them to Jerusalem to be punished. About noon as I was approaching Damascus, suddenly a bright light from heaven flashed around me. I fell to the ground and heard a voice say to me, ‘Saul, Saul, why do you persecute Me?’ ‘Who are You, Lord?’ I asked. ‘I am Jesus of Nazareth, whom you are persecuting,’ He replied. My companions saw the light, but they could not understand the voice of the One speaking to me. Then I asked, ‘What should I do, Lord?’ ‘Get up and go into Damascus,’ He told me. ‘There you will be told all that you have been appointed to do.’ Because the brilliance of the light had blinded me, my companions led me by the hand into Damascus. There a man named Ananias, a devout observer of the law who was highly regarded by all the Jews living there, came and stood beside me. ‘Brother Saul,’ he said, ‘receive your sight.’ And at that moment I could see him. Then he said, ‘The God of our fathers has appointed you to know His will and to see the Righteous One and to hear His voice. You will be His witness to everyone of what you have seen and heard. And now what are you waiting for? Get up, be baptized, and wash your sins away, calling on His name.’ Later, when I had returned to Jerusalem and was praying at the temple, I fell into a trance and saw the Lord saying to me, ‘Hurry! Leave Jerusalem quickly, because the people here will not accept your testimony about Me.’ ‘Lord,’ I answered, ‘they know very well that in one synagogue after another I imprisoned and beat those who believed in You. And when the blood of Your witness Stephen was shed, I stood there giving my approval and watching over the garments of those who killed him.’ Then He said to me, ‘Go! I will send you far away to the Gentiles.’”",
+      "checked": true,
+      "who": "paul"
+    },
+    {
+      "id": "q3",
+      "from": [7, 50],
+      "to": [7, 88],
+      "text": "‘Saul, Saul, why do you persecute Me?’",
+      "within": "q2",
+      "checked": true,
+      "who": "jesus"
+    },
+    {
+      "id": "q4",
+      "from": [8, 0],
+      "to": [8, 20],
+      "text": "‘Who are You, Lord?’",
+      "within": "q2",
+      "checked": true,
+      "who": "paul"
+    },
+    {
+      "id": "q5",
+      "from": [8, 30],
+      "to": [8, 81],
+      "text": "‘I am Jesus of Nazareth, whom you are persecuting,’",
+      "within": "q2",
+      "checked": true,
+      "who": "jesus"
+    },
+    {
+      "id": "q6",
+      "from": [10, 14],
+      "to": [10, 39],
+      "text": "‘What should I do, Lord?’",
+      "within": "q2",
+      "checked": true,
+      "who": "paul"
+    },
+    {
+      "id": "q7",
+      "from": [10, 40],
+      "to": [10, 70],
+      "text": "‘Get up and go into Damascus,’",
+      "within": "q2",
+      "checked": true,
+      "who": "jesus"
+    },
+    {
+      "id": "q8",
+      "from": [10, 83],
+      "to": [10, 147],
+      "text": "‘There you will be told all that you have been appointed to do.’",
+      "within": "q2",
+      "checked": true,
+      "who": "jesus"
+    },
+    {
+      "id": "q9",
+      "from": [13, 26],
+      "to": [13, 41],
+      "text": "‘Brother Saul,’",
+      "within": "q2",
+      "checked": true,
+      "who": "ananias"
+    },
+    {
+      "id": "q10",
+      "from": [13, 51],
+      "to": [13, 72],
+      "text": "‘receive your sight.’",
+      "within": "q2",
+      "checked": true,
+      "who": "ananias"
+    },
+    {
+      "id": "q11",
+      "from": [14, 14],
+      "to": [16, 101],
+      "text": "‘The God of our fathers has appointed you to know His will and to see the Righteous One and to hear His voice. You will be His witness to everyone of what you have seen and heard. And now what are you waiting for? Get up, be baptized, and wash your sins away, calling on His name.’",
+      "within": "q2",
+      "checked": true,
+      "who": "ananias"
+    },
+    {
+      "id": "q12",
+      "from": [18, 31],
+      "to": [18, 129],
+      "text": "‘Hurry! Leave Jerusalem quickly, because the people here will not accept your testimony about Me.’",
+      "within": "q2",
+      "checked": true,
+      "who": "jesus"
+    },
+    {
+      "id": "q13",
+      "from": [19, 0],
+      "to": [19, 7],
+      "text": "‘Lord,’",
+      "within": "q2",
+      "checked": true,
+      "who": "paul"
+    },
+    {
+      "id": "q14",
+      "from": [19, 20],
+      "to": [20, 142],
+      "text": "‘they know very well that in one synagogue after another I imprisoned and beat those who believed in You. And when the blood of Your witness Stephen was shed, I stood there giving my approval and watching over the garments of those who killed him.’",
+      "within": "q2",
+      "checked": true,
+      "who": "paul"
+    },
+    {
+      "id": "q15",
+      "from": [21, 20],
+      "to": [21, 67],
+      "text": "‘Go! I will send you far away to the Gentiles.’",
+      "within": "q2",
+      "checked": true,
+      "who": "jesus"
+    },
+    {
+      "id": "q16",
+      "from": [22, 103],
+      "to": [22, 149],
+      "text": "“Rid the earth of him! He is not fit to live!”",
+      "checked": true,
+      "label": "the crowd"
+    },
+    {
+      "id": "q17",
+      "from": [25, 92],
+      "to": [25, 155],
+      "text": "“Is it lawful for you to flog a Roman citizen without a trial?”",
+      "checked": true,
+      "who": "paul"
+    },
+    {
+      "id": "q18",
+      "from": [26, 70],
+      "to": [26, 97],
+      "text": "“What are you going to do?”",
+      "checked": true,
+      "label": "the centurion"
+    },
+    {
+      "id": "q19",
+      "from": [26, 107],
+      "to": [26, 137],
+      "text": "“This man is a Roman citizen.”",
+      "checked": true,
+      "label": "the centurion"
+    },
+    {
+      "id": "q20",
+      "from": [27, 38],
+      "to": [27, 73],
+      "text": "“Tell me, are you a Roman citizen?”",
+      "checked": true,
+      "who": "lysias",
+      "label": "the commander"
+    },
+    {
+      "id": "q21",
+      "from": [27, 74],
+      "to": [27, 80],
+      "text": "“Yes,”",
+      "checked": true,
+      "who": "paul"
+    },
+    {
+      "id": "q22",
+      "from": [28, 0],
+      "to": [28, 41],
+      "text": "“I paid a high price for my citizenship,”",
+      "checked": true,
+      "who": "lysias",
+      "label": "the commander"
+    },
+    {
+      "id": "q23",
+      "from": [28, 62],
+      "to": [28, 89],
+      "text": "“But I was born a citizen,”",
+      "checked": true,
+      "who": "paul"
+    }
+  ]
+}

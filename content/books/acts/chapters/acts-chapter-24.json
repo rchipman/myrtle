@@ -1,0 +1,47 @@
+{
+  "id": "acts-chapter-24",
+  "book": "acts",
+  "chapter": 24,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Who presented the case against Paul before Felix?",
+      "choices": [
+        "A lawyer named Tertullus",
+        "Gamaliel",
+        "Alexander the coppersmith",
+        "The city clerk"
+      ],
+      "answer": 0,
+      "explanation": "a lawyer named Tertullus",
+      "ref": "Acts 24:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "What did Tertullus call Paul a ringleader of?",
+      "choices": [
+        "The Zealots",
+        "The sect of the Nazarenes",
+        "A band of robbers",
+        "The Sadducees"
+      ],
+      "answer": 1,
+      "explanation": "He is a ringleader of the sect of the Nazarenes",
+      "ref": "Acts 24:5"
+    },
+    {
+      "id": "q3",
+      "prompt": "Who succeeded Felix as governor?",
+      "choices": [
+        "Sergius Paulus",
+        "Pontius Pilate",
+        "Claudius Lysias",
+        "Porcius Festus"
+      ],
+      "answer": 3,
+      "explanation": "Felix was succeeded by Porcius Festus",
+      "ref": "Acts 24:27"
+    }
+  ],
+  "status": "draft"
+}

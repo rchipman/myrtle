@@ -1,0 +1,37 @@
+{
+  "id": "acts-chapter-28",
+  "book": "acts",
+  "chapter": 28,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "How did the people of Malta treat the shipwrecked travelers?",
+      "choices": [
+        "As enemies",
+        "With suspicion",
+        "With extraordinary kindness",
+        "As slaves"
+      ],
+      "answer": 2,
+      "explanation": "The islanders showed us extraordinary kindness",
+      "ref": "Acts 28:2"
+    },
+    {
+      "id": "q2",
+      "prompt": "What figurehead did the Alexandrian ship to Italy have?",
+      "choices": ["An eagle", "The Twin Brothers", "Artemis", "A lion"],
+      "answer": 1,
+      "explanation": "It had the Twin Brothers as a figurehead",
+      "ref": "Acts 28:11"
+    },
+    {
+      "id": "q3",
+      "prompt": "At which port did Paul land in Italy?",
+      "choices": ["Puteoli", "Ostia", "Neapolis", "Brundisium"],
+      "answer": 0,
+      "explanation": "on the second day we arrived at Puteoli",
+      "ref": "Acts 28:13"
+    }
+  ],
+  "status": "draft"
+}

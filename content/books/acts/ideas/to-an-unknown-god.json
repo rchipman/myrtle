@@ -1,0 +1,74 @@
+{
+  "id": "to-an-unknown-god",
+  "book": "acts",
+  "arc": "pauls-journeys",
+  "order": 14,
+  "title": "To an unknown God",
+  "body": [
+    "At Thessalonica, a crowd drags believers before the city officials, shouting that these men have turned the world upside down. Paul moves on to Berea, where the Jews eagerly check the Scriptures every day to see if his message is true. Then he comes alone to Athens, the old center of Greek learning.",
+    "The city is full of idols, and Paul is troubled. Philosophers bring him to the Areopagus, the city's council. Paul starts with an altar he has seen, marked To an unknown God. The God they do not know, he says, made the world and does not live in temples. He quotes their own poets: in him we live and move, and we are his offspring. Now God calls everyone to repent, because he has raised a man from the dead to judge the world.",
+    "At the word resurrection, some laugh. Others want to hear more, and a few believe, among them Dionysius, a member of the council, and a woman named Damaris. Paul goes on to Corinth, where he makes tents with Priscilla and Aquila and stays a year and a half."
+  ],
+  "heads": ["Paul at the Areopagus", "On to Corinth"],
+  "verses": ["Acts 17:1-15", "Acts 17:16-31", "Acts 17:32-18:22"],
+  "deeper": [
+    "The first poet line is often traced to Epimenides of Crete. The second, we are his offspring, comes from the poem Phaenomena by Aratus, who was from Cilicia like Paul.",
+    "At Corinth, Paul is brought before Gallio, the Roman proconsul. An inscription found at Delphi names Gallio as proconsul and dates his term to about the years 51 and 52. It is one of the firmest dates for fixing the timeline of Paul's life.",
+    "Acts calls the leaders at Thessalonica politarchs. The title was once thought to be an error, until inscriptions with the same word turned up in Thessalonica itself."
+  ],
+  "quotes": [
+    {
+      "ref": "Acts 17:23",
+      "translation": "BSB",
+      "text": "For as I walked around and examined your objects of worship, I even found an altar with this inscription: TO AN UNKNOWN GOD. Therefore what you worship as something unknown, I now proclaim to you."
+    },
+    {
+      "ref": "Acts 17:27-28",
+      "translation": "BSB",
+      "text": "God intended that they would seek Him and perhaps reach out for Him and find Him, though He is not far from each one of us. ‘For in Him we live and move and have our being.’ As some of your own poets have said, ‘We are His offspring.’"
+    },
+    {
+      "ref": "Acts 17:32",
+      "translation": "BSB",
+      "text": "When they heard about the resurrection of the dead, some began to mock him, but others said, “We want to hear you again on this topic.”"
+    }
+  ],
+  "whereToRead": ["Acts 17:1-18:22", "Rom 1:19-20"],
+  "claims": [
+    {
+      "text": "Paul spoke at the Areopagus about an altar to an unknown god.",
+      "certainty": "scripture",
+      "refs": ["Acts 17:22-23"]
+    },
+    {
+      "text": "Some mocked at the mention of resurrection, but Dionysius and Damaris believed.",
+      "certainty": "scripture",
+      "refs": ["Acts 17:32-34"]
+    },
+    {
+      "text": "An inscription at Delphi places Gallio's term as proconsul of Achaia about AD 51 to 52.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-gallio-inscription", "wikipedia-gallio"]
+    },
+    {
+      "text": "Paul quotes Greek poets: the line we are his offspring comes from Aratus, and the other line is often linked to Epimenides.",
+      "certainty": "consensus",
+      "sources": [
+        "wikipedia-areopagus-sermon",
+        "wikipedia-aratus",
+        "wikipedia-epimenides"
+      ]
+    }
+  ],
+  "tags": {
+    "passages": ["Acts 17:1-18:22", "Rom 1:19-20"],
+    "people": ["paul", "silas", "timothy", "priscilla", "aquila"],
+    "places": ["thessalonica", "berea", "athens", "corinth"],
+    "themes": ["creation", "nations", "resurrection"]
+  },
+  "card": {
+    "summary": "In Athens, Paul tells the philosophers about the God they worship without knowing.",
+    "quote": 0
+  },
+  "status": "draft"
+}

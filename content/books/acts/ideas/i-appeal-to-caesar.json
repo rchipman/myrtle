@@ -1,0 +1,76 @@
+{
+  "id": "i-appeal-to-caesar",
+  "book": "acts",
+  "arc": "the-road-to-rome",
+  "order": 16,
+  "title": "I appeal to Caesar",
+  "body": [
+    "Paul goes to Jerusalem, though a prophet named Agabus warns he will be bound there. In the temple, men from Asia claim he has brought a Gentile inside, and a mob drags him out and starts beating him. Roman soldiers rescue him. From the barracks steps, Paul tells the crowd in their own language how Jesus met him on the Damascus road. When he says God sent him to the Gentiles, the shouting starts again.",
+    "The commander is about to have Paul flogged when Paul asks if it is legal to whip a Roman citizen without a trial. That night the Lord stands by him and says he must testify in Rome too. When more than forty men swear not to eat until they have killed Paul, his nephew warns the commander, who sends Paul to Governor Felix at Caesarea under heavy guard.",
+    "Felix keeps Paul in custody for two years, hoping for a bribe. The next governor, Festus, wants to send him back to Jerusalem for trial. Paul uses his right as a citizen: I appeal to Caesar. Before he goes, he tells his story to King Agrippa, who says, Do you think you can persuade me to become a Christian so quickly?"
+  ],
+  "heads": ["Born a citizen", "Before governors and a king"],
+  "verses": ["Acts 21:1-22:21", "Acts 22:22-23:35", "Acts 24:1-26:32"],
+  "deeper": [
+    "Stone signs on the temple's inner wall warned Gentiles not to go further, on pain of death. Two of these warning inscriptions have been found, one in 1871 and one in 1935.",
+    "Antonius Felix had been a slave. The Roman historian Tacitus said that he used the power of a king with the mind of a slave. His wife Drusilla was the sister of King Agrippa II.",
+    "A Roman citizen could appeal to the emperor himself, which moved the case to Rome. Festus could not refuse, though Agrippa says Paul might have gone free otherwise."
+  ],
+  "quotes": [
+    {
+      "ref": "Acts 21:13",
+      "translation": "BSB",
+      "text": "Then Paul answered, “Why are you weeping and breaking my heart? I am ready not only to be bound, but also to die in Jerusalem for the name of the Lord Jesus.”"
+    },
+    {
+      "ref": "Acts 23:11",
+      "translation": "BSB",
+      "text": "The following night the Lord stood near Paul and said, “Take courage! As you have testified about Me in Jerusalem, so also you must testify in Rome.”",
+      "speech": [
+        {
+          "who": "jesus",
+          "text": "Take courage! As you have testified about Me in Jerusalem, so also you must testify in Rome."
+        }
+      ]
+    },
+    {
+      "ref": "Acts 26:28-29",
+      "translation": "BSB",
+      "text": "Then Agrippa said to Paul, “Can you persuade me in such a short time to become a Christian?” “Short time or long,” Paul replied, “I wish to God that not only you but all who hear me this day may become what I am, except for these chains.”"
+    }
+  ],
+  "whereToRead": ["Acts 21:1-26:32", "Phil 1:12-14"],
+  "claims": [
+    {
+      "text": "Paul was seized in the temple and rescued by Roman soldiers.",
+      "certainty": "scripture",
+      "refs": ["Acts 21:27-36"]
+    },
+    {
+      "text": "Paul claimed his rights as a Roman citizen and appealed to Caesar before Festus.",
+      "certainty": "scripture",
+      "refs": ["Acts 22:25-29", "Acts 25:10-12"]
+    },
+    {
+      "text": "Paul told his story to King Agrippa II at Caesarea.",
+      "certainty": "scripture",
+      "refs": ["Acts 26:1-29"]
+    },
+    {
+      "text": "Warning inscriptions from the temple, barring Gentiles from the inner courts on pain of death, have been found.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-temple-warning-inscription"]
+    }
+  ],
+  "tags": {
+    "passages": ["Acts 21:1-26:32", "Phil 1:12-14"],
+    "people": ["paul", "antonius-felix", "porcius-festus", "herod-agrippa-ii"],
+    "places": ["jerusalem", "jerusalem-temple", "caesarea"],
+    "themes": ["providence", "faith", "jews-and-gentiles"]
+  },
+  "card": {
+    "summary": "Arrested in Jerusalem, Paul stands before governors and a king, and appeals to the emperor.",
+    "quote": 1
+  },
+  "status": "draft"
+}

@@ -1,0 +1,26 @@
+{
+  "id": "drachma",
+  "kind": "money",
+  "term": "drachma",
+  "forms": ["drachmas"],
+  "summary": "A Greek silver coin worth about the same as a Roman denarius, roughly one day's pay for a labourer.",
+  "body": [
+    "At Ephesus, people who had practiced magic burned their scrolls in public. The books were valued at fifty thousand drachmas (Acts 19:19).",
+    "The drachma was the main silver coin of the Greek world. By Paul's time it was treated as roughly equal to the Roman denarius, about a day's wage. So the scrolls were worth around fifty thousand days of work.",
+    "Modern Greece used a coin called the drachma until the euro replaced it in 2002."
+  ],
+  "refs": ["Acts 19:19", "Luke 15:8"],
+  "claims": [
+    {
+      "text": "The burned scrolls at Ephesus were worth fifty thousand drachmas.",
+      "certainty": "scripture",
+      "refs": ["Acts 19:19"]
+    },
+    {
+      "text": "The drachma was roughly equal in value to the Roman denarius.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-ancient-drachma"]
+    }
+  ],
+  "status": "draft"
+}

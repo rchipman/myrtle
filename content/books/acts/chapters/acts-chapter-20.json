@@ -1,0 +1,47 @@
+{
+  "id": "acts-chapter-20",
+  "book": "acts",
+  "chapter": 20,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "On which day did the believers at Troas come together to break bread?",
+      "choices": [
+        "The Sabbath",
+        "The day of Pentecost",
+        "The day of Passover",
+        "The first day of the week"
+      ],
+      "answer": 3,
+      "explanation": "On the first day of the week we came together to break bread",
+      "ref": "Acts 20:7"
+    },
+    {
+      "id": "q2",
+      "prompt": "What happened to Eutychus as Paul talked on and on?",
+      "choices": [
+        "He stood up to argue",
+        "He ran out to warn the guards",
+        "He fell asleep and fell from a window",
+        "He left to fetch more lamps"
+      ],
+      "answer": 2,
+      "explanation": "he fell from the third story",
+      "ref": "Acts 20:9"
+    },
+    {
+      "id": "q3",
+      "prompt": "Why did Paul sail past Ephesus?",
+      "choices": [
+        "The harbor was closed",
+        "He hoped to reach Jerusalem by Pentecost",
+        "He was sick with fever",
+        "He was afraid of the silversmiths"
+      ],
+      "answer": 1,
+      "explanation": "he was in a hurry to reach Jerusalem, if possible, by the day of Pentecost",
+      "ref": "Acts 20:16"
+    }
+  ],
+  "status": "draft"
+}

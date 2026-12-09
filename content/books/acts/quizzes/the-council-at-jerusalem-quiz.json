@@ -1,0 +1,59 @@
+{
+  "id": "the-council-at-jerusalem-quiz",
+  "idea": "the-council-at-jerusalem",
+  "book": "acts",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What were men from Judea teaching the believers in Antioch?",
+      "choices": [
+        "That they must be circumcised to be saved",
+        "That they must move to Jerusalem",
+        "That they must not eat with Jews",
+        "That they must sell their land"
+      ],
+      "answer": 0,
+      "explanation": "Unless you are circumcised according to the custom of Moses, you cannot be saved",
+      "ref": "Acts 15:1",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "According to Peter, how are both Jews and Gentiles saved?",
+      "choices": [
+        "Through the grace of the Lord Jesus",
+        "By being baptized in Jerusalem",
+        "By keeping the whole law",
+        "By giving to the poor"
+      ],
+      "answer": 0,
+      "explanation": "it is through the grace of the Lord Jesus that we are saved",
+      "ref": "Acts 15:11",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "Which of these did the council ask Gentiles to avoid?",
+      "choices": ["Wine", "Working on the Sabbath", "Blood", "Pork"],
+      "answer": 2,
+      "explanation": "You must abstain from food sacrificed to idols, from blood",
+      "ref": "Acts 15:29",
+      "page": 3
+    },
+    {
+      "id": "q4",
+      "prompt": "Why did Paul and Barnabas part company after the council?",
+      "choices": [
+        "They disagreed about taking Mark",
+        "Paul fell ill in Antioch",
+        "They argued about circumcision",
+        "Barnabas was arrested"
+      ],
+      "answer": 0,
+      "explanation": "Their disagreement was so sharp that they parted company. Barnabas took Mark",
+      "ref": "Acts 15:39",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

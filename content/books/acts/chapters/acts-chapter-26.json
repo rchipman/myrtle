@@ -1,0 +1,47 @@
+{
+  "id": "acts-chapter-26",
+  "book": "acts",
+  "chapter": 26,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "How did Paul begin his defense before Agrippa?",
+      "choices": [
+        "He showed his chains",
+        "He stretched out his hand",
+        "He knelt down",
+        "He wept"
+      ],
+      "answer": 1,
+      "explanation": "Then Paul stretched out his hand and began his defense",
+      "ref": "Acts 26:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "What did the voice on the Damascus road say was hard for Paul?",
+      "choices": [
+        "To walk in darkness",
+        "To keep the law",
+        "To leave his home",
+        "To kick against the goads"
+      ],
+      "answer": 3,
+      "explanation": "It is hard for you to kick against the goads",
+      "ref": "Acts 26:14"
+    },
+    {
+      "id": "q3",
+      "prompt": "What did Festus shout during Paul's defense?",
+      "choices": [
+        "Seize him!",
+        "You speak the truth!",
+        "You are insane, Paul!",
+        "Take him to Rome tonight!"
+      ],
+      "answer": 2,
+      "explanation": "You are insane, Paul!",
+      "ref": "Acts 26:24"
+    }
+  ],
+  "status": "draft"
+}

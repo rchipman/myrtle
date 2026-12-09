@@ -1,0 +1,64 @@
+{
+  "id": "i-appeal-to-caesar-quiz",
+  "idea": "i-appeal-to-caesar",
+  "book": "acts",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What did Agabus do with Paul's belt?",
+      "choices": [
+        "Burned it",
+        "Bound his own feet and hands",
+        "Gave it to the elders",
+        "Tied it to the gate"
+      ],
+      "answer": 1,
+      "explanation": "he took Paul’s belt, bound his own feet and hands",
+      "ref": "Acts 21:11",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What did the crowd claim Paul had done in the temple?",
+      "choices": [
+        "Broken its altar",
+        "Brought Greeks into it",
+        "Struck the high priest",
+        "Stolen its treasure"
+      ],
+      "answer": 1,
+      "explanation": "he has brought Greeks into the temple and defiled this holy place",
+      "ref": "Acts 21:28",
+      "page": 1
+    },
+    {
+      "id": "q3",
+      "prompt": "What question stopped the soldiers from flogging Paul?",
+      "choices": [
+        "Is it lawful to flog a Roman citizen without a trial?",
+        "Will you answer to God for this?",
+        "Do you know who my father is?",
+        "Has the governor approved this?"
+      ],
+      "answer": 0,
+      "explanation": "Is it lawful for you to flog a Roman citizen without a trial?",
+      "ref": "Acts 22:25",
+      "page": 2
+    },
+    {
+      "id": "q4",
+      "prompt": "What was Felix hoping to get from Paul?",
+      "choices": [
+        "A bribe",
+        "A confession",
+        "A list of names",
+        "A letter from Rome"
+      ],
+      "answer": 0,
+      "explanation": "he was hoping that Paul would offer him a bribe",
+      "ref": "Acts 24:26",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,40 @@
+{
+  "book": "acts",
+  "chapter": 14,
+  "quotes": [
+    {
+      "id": "q1",
+      "from": [10, 33],
+      "to": [10, 57],
+      "text": "“Stand up on your feet!”",
+      "checked": true,
+      "who": "paul"
+    },
+    {
+      "id": "q2",
+      "from": [11, 95],
+      "to": [11, 141],
+      "text": "“The gods have come down to us in human form!”",
+      "checked": true,
+      "label": "the crowd at Lystra"
+    },
+    {
+      "id": "q3",
+      "from": [15, 0],
+      "to": [17, 159],
+      "text": "“Men, why are you doing this? We too are only men, human like you. We are bringing you good news that you should turn from these worthless things to the living God, who made heaven and earth and sea and everything in them. In past generations, He let all nations go their own way. Yet He has not left Himself without testimony to His goodness: He gives you rain from heaven and fruitful seasons, filling your hearts with food and gladness.”",
+      "checked": true,
+      "who": "paul",
+      "label": "Barnabas and Paul"
+    },
+    {
+      "id": "q4",
+      "from": [22, 88],
+      "to": [22, 148],
+      "text": "“We must endure many hardships to enter the kingdom of God,”",
+      "checked": true,
+      "who": "paul",
+      "label": "Paul and Barnabas"
+    }
+  ]
+}

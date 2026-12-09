@@ -1,0 +1,32 @@
+{
+  "id": "acts-chapter-13",
+  "book": "acts",
+  "chapter": 13,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "From which port did Barnabas and Saul sail to Cyprus?",
+      "choices": ["Caesarea", "Tyre", "Seleucia", "Joppa"],
+      "answer": 2,
+      "explanation": "went down to Seleucia and sailed from there to Cyprus",
+      "ref": "Acts 13:4"
+    },
+    {
+      "id": "q2",
+      "prompt": "What was the name of the proconsul of Cyprus?",
+      "choices": ["Felix", "Sergius Paulus", "Gallio", "Publius"],
+      "answer": 1,
+      "explanation": "an attendant of the proconsul, Sergius Paulus",
+      "ref": "Acts 13:7"
+    },
+    {
+      "id": "q3",
+      "prompt": "Whom did Paul quote God calling a man after his own heart?",
+      "choices": ["David", "Samuel", "Moses", "Abraham"],
+      "answer": 0,
+      "explanation": "I have found David son of Jesse a man after My own heart",
+      "ref": "Acts 13:22"
+    }
+  ],
+  "status": "draft"
+}

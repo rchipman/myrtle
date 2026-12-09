@@ -1,16 +1,31 @@
 {
   "cues": [
-    { "at": "1-4", "to": "name:herod-acts-12-1" },
-    { "at": "5-11", "to": "idea:the-angel-and-the-king" },
-    { "at": "12-17", "to": "name:rhoda" },
+    {
+      "at": "1-4",
+      "to": "name:herod-acts-12-1"
+    },
+    {
+      "at": "5-11",
+      "to": "idea:the-angel-and-the-king"
+    },
+    {
+      "at": "12-17",
+      "to": "name:rhoda"
+    },
     {
       "at": "18-19",
       "to": "thing",
       "title": "Guards who lost a prisoner",
       "text": "In Roman practice a guard who let a prisoner escape could face the punishment the prisoner would have received. Herod follows that harsh rule."
     },
-    { "at": "20-23", "to": "name:blastus" },
-    { "at": "24-25", "to": "name:mark" }
+    {
+      "at": "20-23",
+      "to": "event:herod-struck-down"
+    },
+    {
+      "at": "24-25",
+      "to": "name:mark"
+    }
   ],
   "scenes": [
     {

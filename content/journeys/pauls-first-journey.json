@@ -1,0 +1,65 @@
+{
+  "id": "pauls-first-journey",
+  "title": "Paul's first journey",
+  "people": ["paul", "barnabas", "john-mark"],
+  "era": "early-church",
+  "summary": "Sent out from Antioch, Barnabas and Paul cross Cyprus, then climb into the hills of Asia Minor and plant churches in four cities before sailing home.",
+  "stops": [
+    {
+      "place": "antioch",
+      "ref": "Acts 13:1-3",
+      "note": "The church at Antioch fasts, prays and sends Barnabas and Saul off."
+    },
+    {
+      "place": "seleucia",
+      "ref": "Acts 13:4",
+      "note": "They go down to Antioch's port and sail for Cyprus."
+    },
+    {
+      "place": "salamis",
+      "ref": "Acts 13:5",
+      "note": "They preach in the synagogues of Salamis, with John Mark as their helper."
+    },
+    {
+      "place": "paphos",
+      "ref": "Acts 13:6-12",
+      "note": "The sorcerer Elymas is struck blind, and the governor Sergius Paulus believes."
+    },
+    {
+      "place": "perga",
+      "ref": "Acts 13:13",
+      "note": "John Mark leaves them and goes home to Jerusalem."
+    },
+    {
+      "place": "antioch-of-pisidia",
+      "ref": "Acts 13:14-50",
+      "note": "Paul preaches in the synagogue, and the team turns to the Gentiles."
+    },
+    {
+      "place": "iconium",
+      "ref": "Acts 14:1-6",
+      "note": "Many Jews and Greeks believe, but a plot to stone them drives them on."
+    },
+    {
+      "place": "lystra",
+      "ref": "Acts 14:8-20",
+      "note": "Hailed as gods after a healing, then Paul is stoned and left for dead."
+    },
+    {
+      "place": "derbe",
+      "ref": "Acts 14:20-21",
+      "note": "They make many disciples, then turn back to strengthen the churches."
+    },
+    {
+      "place": "attalia",
+      "ref": "Acts 14:25-26",
+      "note": "From the coast they sail home."
+    },
+    {
+      "place": "antioch",
+      "ref": "Acts 14:27-28",
+      "note": "They report how God opened a door of faith to the Gentiles."
+    }
+  ],
+  "status": "draft"
+}

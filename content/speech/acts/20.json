@@ -1,0 +1,39 @@
+{
+  "book": "acts",
+  "chapter": 20,
+  "quotes": [
+    {
+      "id": "q1",
+      "from": [10, 70],
+      "to": [10, 90],
+      "text": "“Do not be alarmed!”",
+      "checked": true,
+      "who": "paul"
+    },
+    {
+      "id": "q2",
+      "from": [10, 100],
+      "to": [10, 120],
+      "text": "“He is still alive!”",
+      "checked": true,
+      "who": "paul"
+    },
+    {
+      "id": "q3",
+      "from": [18, 32],
+      "to": [35, 177],
+      "text": "“You know how I lived the whole time I was with you, from the first day I arrived in the province of Asia. I served the Lord with great humility and with tears, especially in the trials that came upon me through the plots of the Jews. I did not shrink back from declaring anything that was helpful to you as I taught you publicly and from house to house, testifying to Jews and Greeks alike about repentance to God and faith in our Lord Jesus Christ. And now, compelled by the Spirit, I am going to Jerusalem, not knowing what will happen to me there. I only know that in town after town the Holy Spirit warns me that chains and afflictions await me. But I consider my life of no value to me, if only I may finish my course and complete the ministry I have received from the Lord Jesus—the ministry of testifying to the good news of God’s grace. Now I know that none of you among whom I have preached the kingdom will see my face again. Therefore I testify to you this day that I am innocent of the blood of all men. For I did not shrink back from declaring to you the whole will of God. Keep watch over yourselves and the entire flock of which the Holy Spirit has made you overseers. Be shepherds of the church of God, which He purchased with His own blood. I know that after my departure, savage wolves will come in among you and will not spare the flock. Even from your own number, men will rise up and distort the truth to draw away disciples after them. Therefore be alert and remember that for three years I never stopped warning each of you night and day with tears. And now I commit you to God and to the word of His grace, which can build you up and give you an inheritance among all who are sanctified. I have not coveted anyone’s silver or gold or clothing. You yourselves know that these hands of mine have ministered to my own needs and those of my companions. In everything, I showed you that by this kind of hard work we must help the weak, remembering the words of the Lord Jesus Himself: ‘It is more blessed to give than to receive.’”",
+      "checked": true,
+      "who": "paul"
+    },
+    {
+      "id": "q4",
+      "from": [35, 131],
+      "to": [35, 176],
+      "text": "‘It is more blessed to give than to receive.’",
+      "within": "q3",
+      "checked": true,
+      "who": "jesus"
+    }
+  ]
+}

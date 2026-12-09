@@ -1,0 +1,83 @@
+{
+  "cues": [
+    { "at": "1-6", "to": "word:unleavened-bread" },
+    { "at": "7-12", "to": "event:eutychus" },
+    { "at": "13-16", "to": "name:assos" },
+    { "at": "17-27", "to": "event:farewell-at-miletus" },
+    { "at": "28-38", "to": "idea:great-is-artemis" }
+  ],
+  "scenes": [
+    {
+      "at": "1-6",
+      "title": "Through Macedonia and Greece",
+      "place": "philippi",
+      "cast": [
+        "paul",
+        "timothy",
+        "tychicus",
+        "trophimus",
+        "aristarchus",
+        "sopater",
+        "secundus"
+      ],
+      "notes": [
+        {
+          "at": "3",
+          "text": "Paul spends three months in Greece, likely in Corinth, where many think he wrote his letter to the Romans."
+        },
+        {
+          "at": "4",
+          "text": "These men probably represented the churches carrying a collection for the poor believers in Jerusalem."
+        }
+      ]
+    },
+    {
+      "at": "7-12",
+      "title": "Eutychus at Troas",
+      "place": "troas",
+      "cast": ["paul", "eutychus"],
+      "notes": [
+        {
+          "at": "7",
+          "text": "This is one of the earliest mentions of Christians meeting on the first day of the week, Sunday."
+        },
+        {
+          "at": "8",
+          "text": "Many oil lamps in a crowded upstairs room would make the air hot and stuffy."
+        }
+      ]
+    },
+    {
+      "at": "13-16",
+      "title": "Down the coast",
+      "place": "miletus",
+      "cast": ["paul"],
+      "notes": [
+        {
+          "at": "13",
+          "text": "Assos was about twenty miles from Troas by road. Paul chooses to walk it alone."
+        }
+      ]
+    },
+    {
+      "at": "17-38",
+      "title": "Farewell to the Ephesian elders",
+      "place": "miletus",
+      "cast": ["paul"],
+      "notes": [
+        {
+          "at": "28",
+          "text": "Paul calls the same leaders elders and overseers, showing the two words named one role."
+        },
+        {
+          "at": "35",
+          "text": "These words of Jesus are not in any of the four Gospels. Paul had learned them some other way."
+        },
+        {
+          "at": "37",
+          "text": "Kissing was a normal greeting and farewell among family and close friends."
+        }
+      ]
+    }
+  ]
+}

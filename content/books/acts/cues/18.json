@@ -1,0 +1,83 @@
+{
+  "cues": [
+    { "at": "1-4", "to": "word:tentmaker" },
+    { "at": "5-11", "to": "name:crispus" },
+    { "at": "12-17", "to": "event:before-gallio" },
+    { "at": "18-23", "to": "name:cenchreae" },
+    { "at": "24-28", "to": "name:apollos" }
+  ],
+  "scenes": [
+    {
+      "at": "1-11",
+      "title": "A year and a half in Corinth",
+      "place": "corinth",
+      "cast": ["paul", "aquila", "priscilla", "silas", "timothy"],
+      "notes": [
+        {
+          "at": "2",
+          "text": "The Roman writer Suetonius says Claudius expelled the Jews from Rome because of riots stirred up by one Chrestus, perhaps a garbled form of Christ."
+        },
+        {
+          "at": "5",
+          "text": "When Silas and Timothy arrive, probably bringing gifts from Macedonia, Paul can stop making tents and preach full time."
+        },
+        {
+          "at": "7",
+          "text": "Paul moves next door to the synagogue, into the house of a God-fearing Gentile named Titius Justus."
+        }
+      ]
+    },
+    {
+      "at": "12-17",
+      "title": "Before Gallio",
+      "place": "corinth",
+      "cast": ["paul", "gallio", "sosthenes"],
+      "notes": [
+        {
+          "at": "12",
+          "text": "A large stone speaking platform, the bema, still stands in the forum of ancient Corinth. It may be where this hearing took place."
+        },
+        {
+          "at": "14",
+          "text": "Gallio was the brother of the famous philosopher Seneca, tutor to the future emperor Nero."
+        },
+        {
+          "at": "17",
+          "text": "A Sosthenes later joins Paul in writing 1 Corinthians. He may be this same synagogue leader, now a believer."
+        }
+      ]
+    },
+    {
+      "at": "18-23",
+      "title": "Back to Antioch",
+      "place": "cenchreae",
+      "cast": ["paul", "priscilla", "aquila"],
+      "notes": [
+        {
+          "at": "18",
+          "text": "Cutting his hair marks the end of a vow, perhaps a vow like the Nazirite's, though Luke does not say which."
+        },
+        {
+          "at": "22",
+          "text": "Going up and greeting the church most likely means a visit to Jerusalem."
+        }
+      ]
+    },
+    {
+      "at": "24-28",
+      "title": "Apollos",
+      "place": "ephesus",
+      "cast": ["apollos", "priscilla", "aquila"],
+      "notes": [
+        {
+          "at": "24",
+          "text": "Alexandria in Egypt had the largest Jewish community outside Judea and was a great center of learning."
+        },
+        {
+          "at": "26",
+          "text": "Priscilla is often named before her husband, perhaps because she was the more prominent teacher."
+        }
+      ]
+    }
+  ]
+}

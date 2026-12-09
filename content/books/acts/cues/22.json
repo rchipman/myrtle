@@ -1,0 +1,76 @@
+{
+  "cues": [
+    { "at": "1-5", "to": "name:gamaliel-acts-5-34" },
+    { "at": "6-11", "to": "event:the-damascus-road" },
+    { "at": "12-16", "to": "name:ananias" },
+    { "at": "17-21", "to": "name:stephen" },
+    { "at": "22-29", "to": "word:roman-citizen" },
+    { "at": "30", "to": "idea:i-appeal-to-caesar" }
+  ],
+  "scenes": [
+    {
+      "at": "1-5",
+      "title": "Paul's defense",
+      "place": "jerusalem",
+      "cast": ["paul"],
+      "notes": [
+        {
+          "at": "2",
+          "text": "Hearing their own language, the crowd grows even quieter."
+        },
+        {
+          "at": "3",
+          "text": "Students sat on the floor at the feet of their teacher, so this phrase means Paul was Gamaliel's pupil."
+        }
+      ]
+    },
+    {
+      "at": "6-16",
+      "title": "The light at noon",
+      "place": "jerusalem",
+      "cast": ["paul"],
+      "notes": [
+        {
+          "at": "6",
+          "text": "This is the second of three tellings of Paul's conversion in Acts. Each adds a few details the others leave out."
+        },
+        {
+          "at": "14",
+          "text": "The Righteous One was a title for the Messiah that Stephen also used before he died."
+        }
+      ]
+    },
+    {
+      "at": "17-21",
+      "title": "A vision in the temple",
+      "place": "jerusalem",
+      "cast": ["paul"],
+      "notes": [
+        {
+          "at": "20",
+          "text": "Paul still remembers holding the cloaks at Stephen's death, the start of his own story in Acts."
+        }
+      ]
+    },
+    {
+      "at": "22-30",
+      "title": "Born a citizen",
+      "place": "jerusalem",
+      "cast": ["paul", "lysias"],
+      "notes": [
+        {
+          "at": "23",
+          "text": "Throwing dust into the air was a sign of rage and protest."
+        },
+        {
+          "at": "24",
+          "text": "Flogging with the scourge, a whip with bits of metal or bone, was used to force a confession. It could cripple or kill."
+        },
+        {
+          "at": "28",
+          "text": "Lysias's full name, Claudius Lysias, suggests he bought citizenship under the emperor Claudius and took his name."
+        }
+      ]
+    }
+  ]
+}

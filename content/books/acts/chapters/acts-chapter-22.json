@@ -1,0 +1,42 @@
+{
+  "id": "acts-chapter-22",
+  "book": "acts",
+  "chapter": 22,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Who was Paul's teacher in Jerusalem?",
+      "choices": ["Gamaliel", "Annas", "Caiaphas", "Nicodemus"],
+      "answer": 0,
+      "explanation": "I was educated at the feet of Gamaliel",
+      "ref": "Acts 22:3"
+    },
+    {
+      "id": "q2",
+      "prompt": "What did the crowd shout after Paul spoke of being sent to the Gentiles?",
+      "choices": [
+        "Crucify him!",
+        "Rid the earth of him!",
+        "Long live Caesar!",
+        "Great is Artemis!"
+      ],
+      "answer": 1,
+      "explanation": "Rid the earth of him! He is not fit to live!",
+      "ref": "Acts 22:22"
+    },
+    {
+      "id": "q3",
+      "prompt": "Before whom did the commander bring Paul the next day?",
+      "choices": [
+        "The chief priests and the Sanhedrin",
+        "King Agrippa",
+        "Governor Felix",
+        "The emperor's officers"
+      ],
+      "answer": 0,
+      "explanation": "ordered the chief priests and the whole Sanhedrin to assemble",
+      "ref": "Acts 22:30"
+    }
+  ],
+  "status": "draft"
+}

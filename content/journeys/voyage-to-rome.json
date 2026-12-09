@@ -1,0 +1,75 @@
+{
+  "id": "voyage-to-rome",
+  "title": "The voyage to Rome",
+  "people": ["paul"],
+  "era": "early-church",
+  "summary": "A prisoner bound for the emperor's court, Paul sails from Caesarea, survives a two-week storm and a shipwreck on Malta, and reaches Rome.",
+  "stops": [
+    {
+      "place": "caesarea",
+      "ref": "Acts 27:1-2",
+      "note": "Paul and other prisoners are handed to a centurion named Julius."
+    },
+    {
+      "place": "sidon",
+      "ref": "Acts 27:3",
+      "note": "Julius kindly lets Paul visit his friends."
+    },
+    {
+      "place": "myra",
+      "ref": "Acts 27:5-6",
+      "note": "They change to an Alexandrian ship sailing for Italy."
+    },
+    {
+      "place": "cnidus",
+      "ref": "Acts 27:7",
+      "note": "Strong winds slow them down."
+    },
+    {
+      "place": "fair-havens",
+      "ref": "Acts 27:8-12",
+      "note": "Paul warns of disaster, but they sail on, hoping to winter at Phoenix."
+    },
+    {
+      "place": "cauda",
+      "ref": "Acts 27:16-17",
+      "note": "In the lee of a small island, the crew secures the lifeboat and binds the ship with ropes."
+    },
+    {
+      "place": "malta",
+      "ref": "Acts 27:39-28:10",
+      "note": "The ship breaks up, everyone reaches shore, and the islanders welcome them."
+    },
+    {
+      "place": "syracuse",
+      "ref": "Acts 28:12",
+      "note": "After three months on Malta, they stay three days in Sicily."
+    },
+    {
+      "place": "rhegium",
+      "ref": "Acts 28:13",
+      "note": "They wait at the toe of Italy for a south wind."
+    },
+    {
+      "place": "puteoli",
+      "ref": "Acts 28:13-14",
+      "note": "They land in Italy and spend a week with believers."
+    },
+    {
+      "place": "forum-of-appius",
+      "ref": "Acts 28:15",
+      "note": "Believers from Rome walk out to meet Paul."
+    },
+    {
+      "place": "three-taverns",
+      "ref": "Acts 28:15",
+      "note": "More come out, and Paul thanks God and takes courage."
+    },
+    {
+      "place": "rome",
+      "ref": "Acts 28:16-31",
+      "note": "Paul lives under guard for two years, preaching to all who come."
+    }
+  ],
+  "status": "draft"
+}

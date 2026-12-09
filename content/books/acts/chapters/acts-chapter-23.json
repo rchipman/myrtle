@@ -1,0 +1,47 @@
+{
+  "id": "acts-chapter-23",
+  "book": "acts",
+  "chapter": 23,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What did Paul call the high priest Ananias?",
+      "choices": [
+        "A brood of vipers",
+        "A blind guide",
+        "A false shepherd",
+        "A whitewashed wall"
+      ],
+      "answer": 3,
+      "explanation": "God will strike you, you whitewashed wall!",
+      "ref": "Acts 23:3"
+    },
+    {
+      "id": "q2",
+      "prompt": "Who warned Paul about the plot to kill him?",
+      "choices": [
+        "The son of Paul's sister",
+        "A Roman centurion",
+        "An angel",
+        "Barnabas"
+      ],
+      "answer": 0,
+      "explanation": "the son of Paul’s sister heard about the plot",
+      "ref": "Acts 23:16"
+    },
+    {
+      "id": "q3",
+      "prompt": "How many soldiers did the commander send with Paul to Caesarea?",
+      "choices": [
+        "Ten",
+        "Two hundred, with horsemen and spearmen",
+        "Forty",
+        "Twelve"
+      ],
+      "answer": 1,
+      "explanation": "Prepare two hundred soldiers, seventy horsemen, and two hundred spearmen",
+      "ref": "Acts 23:23"
+    }
+  ],
+  "status": "draft"
+}

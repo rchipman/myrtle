@@ -1,0 +1,37 @@
+{
+  "id": "acts-chapter-21",
+  "book": "acts",
+  "chapter": 21,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Whose home did Paul stay in at Caesarea?",
+      "choices": [
+        "Cornelius",
+        "Simon the tanner",
+        "Herod Agrippa",
+        "Philip the evangelist"
+      ],
+      "answer": 3,
+      "explanation": "stayed at the home of Philip the evangelist",
+      "ref": "Acts 21:8"
+    },
+    {
+      "id": "q2",
+      "prompt": "How many of Philip's daughters prophesied?",
+      "choices": ["Two", "Seven", "Four", "Twelve"],
+      "answer": 2,
+      "explanation": "He had four unmarried daughters who prophesied",
+      "ref": "Acts 21:9"
+    },
+    {
+      "id": "q3",
+      "prompt": "In what language did Paul address the crowd from the barracks steps?",
+      "choices": ["Hebrew", "Greek", "Latin", "Egyptian"],
+      "answer": 0,
+      "explanation": "he addressed them in Hebrew",
+      "ref": "Acts 21:40"
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,62 @@
+{
+  "cues": [
+    { "at": "1-5", "to": "name:festus" },
+    { "at": "6-12", "to": "event:appeal-to-caesar" },
+    { "at": "13-22", "to": "name:agrippa" },
+    { "at": "23-27", "to": "name:bernice" }
+  ],
+  "scenes": [
+    {
+      "at": "1-12",
+      "title": "I appeal to Caesar",
+      "place": "caesarea",
+      "cast": ["festus", "paul"],
+      "notes": [
+        {
+          "at": "1",
+          "text": "Porcius Festus governed Judea for only about two years before he died in office."
+        },
+        {
+          "at": "3",
+          "text": "Two years later, Paul's enemies still hope to ambush him on the road."
+        },
+        {
+          "at": "11",
+          "text": "The Caesar in Paul's day was Nero, still early in his reign and not yet known for cruelty."
+        }
+      ]
+    },
+    {
+      "at": "13-22",
+      "title": "A royal visit",
+      "place": "caesarea",
+      "cast": ["agrippa", "bernice", "festus"],
+      "notes": [
+        {
+          "at": "13",
+          "text": "Agrippa II was the last of the Herods to rule. He was a great-grandson of Herod the Great and knew Jewish customs well."
+        },
+        {
+          "at": "19",
+          "text": "To a Roman, the whole case comes down to one strange question: is a dead man named Jesus alive?"
+        }
+      ]
+    },
+    {
+      "at": "23-27",
+      "title": "Pomp in the audience hall",
+      "place": "caesarea",
+      "cast": ["agrippa", "bernice", "festus", "paul"],
+      "notes": [
+        {
+          "at": "23",
+          "text": "Great pomp is the Greek word phantasia, a grand show. Luke contrasts the parade of power with a prisoner in chains."
+        },
+        {
+          "at": "26",
+          "text": "Festus calls the emperor my lord, a title that earlier emperors like Augustus had refused."
+        }
+      ]
+    }
+  ]
+}

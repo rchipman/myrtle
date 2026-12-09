@@ -8517,6 +8517,244 @@
         "status": "draft"
       },
       "realms": ["Greek colonies"]
+    },
+    {
+      "id": "claudius-invades-britain",
+      "title": "Rome invades Britain",
+      "year": {
+        "from": 43,
+        "to": 43,
+        "certainty": "consensus",
+        "sources": ["wikipedia-roman-conquest-of-britain"]
+      },
+      "about": true,
+      "region": "Britain",
+      "location": {
+        "place": "Richborough, Kent",
+        "lat": 51.293,
+        "lon": 1.332,
+        "confidence": "approximate"
+      },
+      "claim": {
+        "text": "In the year 43 the emperor Claudius sent an army across the sea to Britain. Eleven British tribes gave up, and Claudius came himself to enter their chief town, Camulodunum, now Colchester.",
+        "certainty": "consensus",
+        "sources": ["wikipedia-roman-conquest-of-britain"]
+      },
+      "detail": "This is the same Claudius who later ordered the Jews out of Rome, which brought Priscilla and Aquila to Corinth (Acts 18:2). Rome built an arch to celebrate the British victory. The conquest of southern Britain took more than forty years.",
+      "status": "draft",
+      "image": {
+        "alt": "An old engraving of a gold coin showing an arch topped by a horseman between two trophies, with the words DE BRITANN on the arch.",
+        "title": "Gold coin of Claudius celebrating his British victory, engraved by John Speed, 1611",
+        "credit": "Engraving: John Speed, public domain, via Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aureus_of_Claudius.jpg",
+        "src": "/art/world/claudius-invades-britain.webp",
+        "status": "draft"
+      },
+      "realms": ["Roman Empire"]
+    },
+    {
+      "id": "gondophares-at-takht-i-bahi",
+      "title": "Gondophares rules from Gandhara",
+      "year": {
+        "from": 19,
+        "to": 46,
+        "certainty": "debated",
+        "sources": ["wikipedia-gondophares"]
+      },
+      "about": true,
+      "region": "South Asia",
+      "location": {
+        "place": "Takht-i-Bahi, Pakistan",
+        "lat": 34.286,
+        "lon": 71.946,
+        "confidence": "approximate"
+      },
+      "claim": {
+        "text": "Gondophares founded the Indo-Parthian kingdom and ruled from about 19 to 46, reaching from eastern Iran into Gandhara. A rock inscription at Takht-i-Bahi in today's Pakistan dates his reign.",
+        "certainty": "consensus",
+        "sources": ["wikipedia-gondophares", "wikipedia-takht-i-bahi"]
+      },
+      "detail": "A later Christian writing, the Acts of Thomas, tells of the apostle Thomas visiting an Indian king named Gundaphar. Many scholars link that name to Gondophares, though some think a later king with the same title is meant. He is known mostly from his coins.",
+      "status": "draft",
+      "image": {
+        "alt": "A worn bronze coin showing a king seated on a throne, raising one hand, with Greek letters around the edge.",
+        "title": "Coin of Gondophares, about 20 to 46",
+        "credit": "Photo: Classical Numismatic Group (CNG Coins), CC BY-SA 3.0, via Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gondophares-Sases_Circa_AD_20-46_King_enthroned.jpg",
+        "src": "/art/world/gondophares-at-takht-i-bahi.webp",
+        "status": "draft"
+      },
+      "realms": ["Parthian Empire"]
+    },
+    {
+      "id": "kujula-kadphises-unites-the-kushans",
+      "title": "Kujula Kadphises founds the Kushan Empire",
+      "year": {
+        "from": 30,
+        "to": 80,
+        "certainty": "debated",
+        "sources": ["wikipedia-kujula-kadphises"]
+      },
+      "about": true,
+      "region": "Central Asia",
+      "location": {
+        "place": "Bactria, northern Afghanistan",
+        "lat": 36.75,
+        "lon": 66.9,
+        "confidence": "approximate"
+      },
+      "claim": {
+        "text": "Kujula Kadphises united the Yuezhi peoples of Bactria in the first century and became the first Kushan emperor. His reign is dated anywhere from about 25 to 90, as the Kushan dates are uncertain.",
+        "certainty": "consensus",
+        "sources": ["wikipedia-kujula-kadphises"]
+      },
+      "detail": "Some of his coins copy the portraits on Roman coins of Augustus and Tiberius, a sign of how far Roman money traveled. His great-grandson Kanishka ruled one of the great empires of Asia.",
+      "status": "draft",
+      "image": {
+        "alt": "A dark bronze coin with a laurel-crowned head in profile, copied from the style of a Roman emperor's portrait.",
+        "title": "Coin of Kujula Kadphises in the style of a Roman emperor, about 30 to 80",
+        "credit": "Photo: Classical Numismatic Group (CNG Coins), CC BY-SA 3.0, via Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kujula_Kadphises._Laureate_Julio-Claudian_style.jpg",
+        "src": "/art/world/kujula-kadphises-unites-the-kushans.webp",
+        "status": "draft"
+      },
+      "realms": ["Kushan Empire"]
+    },
+    {
+      "id": "white-horse-temple",
+      "title": "The White Horse Temple in Luoyang",
+      "year": {
+        "from": 68,
+        "to": 68,
+        "certainty": "debated",
+        "sources": ["wikipedia-white-horse-temple"]
+      },
+      "about": true,
+      "region": "China",
+      "location": {
+        "place": "Luoyang, Henan",
+        "lat": 34.723,
+        "lon": 112.6,
+        "confidence": "approximate"
+      },
+      "claim": {
+        "text": "Tradition says Emperor Ming of the Eastern Han founded the White Horse Temple near Luoyang in 68, for two Indian monks who brought Buddhist scriptures on white horses. It is called the first Buddhist temple in China.",
+        "certainty": "consensus",
+        "sources": ["wikipedia-white-horse-temple"]
+      },
+      "detail": "The story begins with the emperor's dream of a golden figure. The monks are said to have translated the Sutra of Forty-two Chapters there. The present buildings are much later, mostly from the Ming and Qing dynasties.",
+      "status": "draft",
+      "image": {
+        "alt": "A Chinese temple hall with a curved tiled roof, red pillars and lattice doors, with visitors walking out into a paved courtyard.",
+        "title": "A hall of the White Horse Temple, Luoyang",
+        "credit": "Photo: xiquinhosilva, CC BY 2.0, via Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:27495-Luoyang,_White_Horse_Temple.jpg",
+        "src": "/art/world/white-horse-temple.webp",
+        "status": "draft"
+      },
+      "realms": ["Han Dynasty"]
+    },
+    {
+      "id": "natakamani-and-amanitore",
+      "title": "Natakamani and Amanitore rule Kush",
+      "year": {
+        "from": 20,
+        "to": 60,
+        "certainty": "debated",
+        "sources": ["wikipedia-natakamani"]
+      },
+      "about": true,
+      "region": "Northeast Africa",
+      "location": {
+        "place": "Naqa, Sudan",
+        "lat": 16.27,
+        "lon": 33.276,
+        "confidence": "approximate"
+      },
+      "claim": {
+        "text": "King Natakamani ruled Kush from the city of Meroë around the middle of the first century. He ruled with Queen Amanitore, most likely his mother. Together they built and repaired many temples, such as the Lion Temple at Naqa.",
+        "certainty": "consensus",
+        "sources": ["wikipedia-natakamani"]
+      },
+      "detail": "Amanitore held the title kandake, the royal title the Greeks wrote as Candace. Acts 8 tells of an official of a Candace queen of the Ethiopians, so she or a near successor may be the queen meant. Their reign was a prosperous time for Kush.",
+      "status": "draft",
+      "image": {
+        "alt": "A small sandstone temple standing alone in a flat desert, its front gate carved with large figures.",
+        "title": "The Lion Temple of Apedemak at Naqa, Sudan",
+        "credit": "Photo: Hans Birger Nilsen, CC BY-SA 2.0, via Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Temple_of_Apedemak_(1)_(34029265721).jpg",
+        "src": "/art/world/natakamani-and-amanitore.webp",
+        "status": "draft"
+      },
+      "realms": ["Kingdom of Kush"]
+    },
+    {
+      "id": "hero-of-alexandria",
+      "title": "Hero of Alexandria describes a steam engine",
+      "year": {
+        "from": 50,
+        "to": 70,
+        "certainty": "debated",
+        "sources": ["wikipedia-hero-of-alexandria"]
+      },
+      "about": true,
+      "region": "Egypt",
+      "location": {
+        "place": "Alexandria",
+        "lat": 31.2,
+        "lon": 29.92,
+        "confidence": "approximate"
+      },
+      "claim": {
+        "text": "The engineer Hero of Alexandria described the aeolipile, a hollow ball that spins when steam jets out of it. It is the first recorded steam turbine, though it was never used as a practical source of power.",
+        "certainty": "consensus",
+        "sources": ["wikipedia-aeolipile", "wikipedia-hero-of-alexandria"]
+      },
+      "detail": "Hero's dates are uncertain, but an eclipse he mentions best matches one in the year 62. He also wrote about mirrors, measuring land, and machines for temples, including doors that opened on their own.",
+      "status": "draft",
+      "image": {
+        "alt": "An old engraving of a metal ball on two pipes above a pot of boiling water, with steam puffing from a spout as the ball turns.",
+        "title": "Hero's aeolipile, from The Science-History of the Universe, 1910",
+        "credit": "Illustration: Francis Rolt-Wheeler (ed.), 1910, public domain, via Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Heron%27s_Eolipile.jpg",
+        "src": "/art/world/hero-of-alexandria.webp",
+        "status": "draft"
+      },
+      "realms": ["Roman Empire"]
+    },
+    {
+      "id": "periplus-of-the-erythraean-sea",
+      "title": "A sailor's guide to the Indian Ocean",
+      "year": {
+        "from": 40,
+        "to": 70,
+        "certainty": "debated",
+        "sources": ["wikipedia-periplus-of-the-erythraean-sea"]
+      },
+      "about": true,
+      "region": "Red Sea and Indian Ocean",
+      "location": {
+        "place": "Adulis, on the Red Sea coast of Eritrea",
+        "lat": 15.26,
+        "lon": 39.66,
+        "confidence": "approximate"
+      },
+      "claim": {
+        "text": "The Periplus of the Erythraean Sea is a Greek handbook for traders, most often dated to the middle of the first century. It describes the ports from Roman Egypt down the Red Sea, along the Horn of Africa and across to India.",
+        "certainty": "consensus",
+        "sources": ["wikipedia-periplus-of-the-erythraean-sea"]
+      },
+      "detail": "It names Zoskales, ruler at Aksum, and his port of Adulis, a market for ivory. It also describes the pepper trade of southern India at ports like Muziris. Its author was probably an Egyptian Greek merchant sailor.",
+      "status": "draft",
+      "image": {
+        "alt": "A printed map of Europe, Africa and Asia with red lines tracing trade routes by land and sea from Rome to India and China.",
+        "title": "Map to illustrate the Periplus, from Wilfred Schoff's translation, 1912",
+        "credit": "Map: Wilfred H. Schoff, 1912, public domain, via Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Periplus_Maris_Erythraei_World_Map_b29353051_0335.jpg",
+        "src": "/art/world/periplus-of-the-erythraean-sea.webp",
+        "status": "draft"
+      },
+      "realms": ["Kingdom of Aksum"]
     }
   ]
 }

@@ -1,0 +1,108 @@
+{
+  "cues": [
+    { "at": "1-5", "to": "name:timothy" },
+    { "at": "6-10", "to": "name:troas" },
+    { "at": "11-15", "to": "name:lydia" },
+    { "at": "16-24", "to": "idea:songs-at-midnight" },
+    { "at": "25-34", "to": "event:earthquake-at-philippi" },
+    { "at": "35-40", "to": "word:roman-citizen" }
+  ],
+  "scenes": [
+    {
+      "at": "1-5",
+      "title": "Timothy joins the team",
+      "place": "lystra",
+      "cast": ["paul", "silas", "timothy"],
+      "notes": [
+        {
+          "at": "1",
+          "text": "Timothy's mother Eunice and grandmother Lois had taught him the Scriptures, as 2 Timothy 1:5 says."
+        },
+        {
+          "at": "3",
+          "text": "Timothy had a Jewish mother, so Paul has him circumcised to avoid offending Jews, even after the council's ruling for Gentiles."
+        }
+      ]
+    },
+    {
+      "at": "6-10",
+      "title": "The call to Macedonia",
+      "place": "troas",
+      "cast": ["paul", "silas", "timothy"],
+      "notes": [
+        {
+          "at": "7",
+          "text": "The Spirit of Jesus closes doors twice before the right one opens."
+        },
+        {
+          "at": "10",
+          "text": "Here the story switches from they to we. Many readers take this as the moment Luke joins Paul."
+        }
+      ]
+    },
+    {
+      "at": "11-15",
+      "title": "Lydia by the river",
+      "place": "philippi",
+      "cast": ["paul", "lydia"],
+      "notes": [
+        {
+          "at": "13",
+          "text": "A synagogue needed ten Jewish men. With fewer, the faithful met in the open, often by water."
+        },
+        {
+          "at": "14",
+          "text": "Purple dye was costly, made from sea snails. Thyatira was famous for it, so Lydia was likely a woman of means."
+        }
+      ]
+    },
+    {
+      "at": "16-24",
+      "title": "The slave girl and her owners",
+      "place": "philippi",
+      "cast": ["paul", "silas"],
+      "notes": [
+        {
+          "at": "16",
+          "text": "The Greek calls it a python spirit, after the serpent linked with Apollo's oracle at Delphi."
+        },
+        {
+          "at": "22",
+          "text": "Roman officials called lictors carried bundles of rods for beatings like this one."
+        }
+      ]
+    },
+    {
+      "at": "25-34",
+      "title": "Midnight in the prison",
+      "place": "philippi",
+      "cast": ["paul", "silas"],
+      "notes": [
+        {
+          "at": "27",
+          "text": "A guard who lost his prisoners could face their punishment. The jailer would rather die by his own hand."
+        },
+        {
+          "at": "33",
+          "text": "The jailer washes the wounds he may have helped cause, and then is washed in baptism."
+        }
+      ]
+    },
+    {
+      "at": "35-40",
+      "title": "An apology from the officials",
+      "place": "philippi",
+      "cast": ["paul", "silas", "lydia"],
+      "notes": [
+        {
+          "at": "38",
+          "text": "Beating a Roman citizen without trial could cost officials their posts, so they are alarmed."
+        },
+        {
+          "at": "40",
+          "text": "Before leaving, Paul and Silas return to Lydia's house, now home to the first church in Europe."
+        }
+      ]
+    }
+  ]
+}

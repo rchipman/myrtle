@@ -1,11 +1,29 @@
 {
   "cues": [
-    { "at": "1-9", "to": "idea:the-damascus-road" },
-    { "at": "10-19", "to": "name:ananias" },
-    { "at": "20-25", "to": "name:damascus" },
-    { "at": "26-31", "to": "name:barnabas" },
-    { "at": "32-35", "to": "name:aeneas" },
-    { "at": "36-43", "to": "name:tabitha" }
+    {
+      "at": "1-9",
+      "to": "idea:the-damascus-road"
+    },
+    {
+      "at": "10-19",
+      "to": "name:ananias"
+    },
+    {
+      "at": "20-25",
+      "to": "name:damascus"
+    },
+    {
+      "at": "26-31",
+      "to": "name:barnabas"
+    },
+    {
+      "at": "32-35",
+      "to": "name:aeneas"
+    },
+    {
+      "at": "36-43",
+      "to": "event:tabitha-raised"
+    }
   ],
   "scenes": [
     {

@@ -1,13 +1,37 @@
 {
   "cues": [
-    { "at": "1-3", "to": "name:paul" },
-    { "at": "4-8", "to": "idea:philip-on-the-desert-road" },
-    { "at": "9-13", "to": "name:simon-acts-8-9" },
-    { "at": "14-25", "to": "name:samaria" },
-    { "at": "26-29", "to": "word:eunuch" },
-    { "at": "30-35", "to": "name:isaiah" },
-    { "at": "36-39", "to": "word:baptism" },
-    { "at": "40", "to": "name:ashdod" }
+    {
+      "at": "1-3",
+      "to": "name:paul"
+    },
+    {
+      "at": "4-8",
+      "to": "idea:philip-on-the-desert-road"
+    },
+    {
+      "at": "9-13",
+      "to": "name:simon-acts-8-9"
+    },
+    {
+      "at": "14-25",
+      "to": "name:samaria"
+    },
+    {
+      "at": "26-29",
+      "to": "event:the-ethiopian-baptized"
+    },
+    {
+      "at": "30-35",
+      "to": "name:isaiah"
+    },
+    {
+      "at": "36-39",
+      "to": "word:baptism"
+    },
+    {
+      "at": "40",
+      "to": "name:ashdod"
+    }
   ],
   "scenes": [
     {

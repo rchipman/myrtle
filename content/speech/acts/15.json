@@ -1,0 +1,56 @@
+{
+  "book": "acts",
+  "chapter": 15,
+  "quotes": [
+    {
+      "id": "q1",
+      "from": [1, 67],
+      "to": [1, 150],
+      "text": "“Unless you are circumcised according to the custom of Moses, you cannot be saved.”",
+      "checked": true,
+      "label": "men from Judea"
+    },
+    {
+      "id": "q2",
+      "from": [5, 74],
+      "to": [5, 147],
+      "text": "“The Gentiles must be circumcised and required to obey the law of Moses.”",
+      "checked": true,
+      "label": "believers who were Pharisees"
+    },
+    {
+      "id": "q3",
+      "from": [7, 54],
+      "to": [11, 107],
+      "text": "“Brothers, you know that in the early days God made a choice among you that the Gentiles would hear from my lips the message of the gospel and believe. And God, who knows the heart, showed His approval by giving the Holy Spirit to them, just as He did to us. He made no distinction between us and them, for He cleansed their hearts by faith. Now then, why do you test God by placing on the necks of the disciples a yoke that neither we nor our fathers have been able to bear? On the contrary, we believe it is through the grace of the Lord Jesus that we are saved, just as they are.”",
+      "checked": true,
+      "who": "peter"
+    },
+    {
+      "id": "q4",
+      "from": [13, 49],
+      "to": [21, 111],
+      "text": "“Brothers, listen to me! Simon has told us how God first visited the Gentiles to take from them a people to be His own. The words of the prophets agree with this, as it is written: ‘After this I will return and rebuild the fallen tent of David. Its ruins I will rebuild, and I will restore it, so that the remnant of men may seek the Lord, and all the Gentiles who are called by My name, says the Lord who does these things that have been known for ages.’ It is my judgment, therefore, that we should not cause trouble for the Gentiles who are turning to God. Instead, we should write and tell them to abstain from food polluted by idols, from sexual immorality, from the meat of strangled animals, and from blood. For Moses has been proclaimed in every city from ancient times and is read in the synagogues on every Sabbath.”",
+      "checked": true,
+      "who": "james-matt-13-55"
+    },
+    {
+      "id": "q5",
+      "from": [16, 0],
+      "to": [18, 31],
+      "text": "‘After this I will return and rebuild the fallen tent of David. Its ruins I will rebuild, and I will restore it, so that the remnant of men may seek the Lord, and all the Gentiles who are called by My name, says the Lord who does these things that have been known for ages.’",
+      "within": "q4",
+      "checked": true,
+      "who": "lord",
+      "label": "God, through Amos"
+    },
+    {
+      "id": "q6",
+      "from": [36, 39],
+      "to": [36, 161],
+      "text": "“Let us go back and visit the brothers in every town where we proclaimed the word of the Lord, to see how they are doing.”",
+      "checked": true,
+      "who": "paul"
+    }
+  ]
+}

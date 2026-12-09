@@ -1,0 +1,58 @@
+{
+  "book": "acts",
+  "chapter": 28,
+  "quotes": [
+    {
+      "id": "q1",
+      "from": [4, 85],
+      "to": [4, 190],
+      "text": "“Surely this man is a murderer. Although he was saved from the sea, Justice has not allowed him to live.”",
+      "checked": true,
+      "label": "the islanders"
+    },
+    {
+      "id": "q2",
+      "from": [17, 103],
+      "to": [20, 133],
+      "text": "“Brothers, although I have done nothing against our people or the customs of our fathers, I was taken prisoner in Jerusalem and handed over to the Romans. They examined me and wanted to release me, because there was no basis for a death sentence against me. But when the Jews objected, I was compelled to appeal to Caesar, even though I have no charge to bring against my nation. So for this reason I have called to see you and speak with you. It is because of the hope of Israel that I am bound with this chain.”",
+      "checked": true,
+      "who": "paul"
+    },
+    {
+      "id": "q3",
+      "from": [21, 21],
+      "to": [22, 113],
+      "text": "“We have not received any letters about you from Judea, nor have any of the brothers from there reported or even mentioned anything bad about you. But we consider your views worth hearing, because we know that people everywhere are speaking against this sect.”",
+      "checked": true,
+      "label": "the Jewish leaders"
+    },
+    {
+      "id": "q4",
+      "from": [25, 93],
+      "to": [28, 97],
+      "text": "“The Holy Spirit was right when He spoke to your fathers through Isaiah the prophet: ‘Go to this people and say, “You will be ever hearing but never understanding; you will be ever seeing but never perceiving.” For this people’s heart has grown callous; they hardly hear with their ears, and they have closed their eyes. Otherwise they might see with their eyes, hear with their ears, understand with their hearts, and turn, and I would heal them.’ Be advised, therefore, that God’s salvation has been sent to the Gentiles, and they will listen!”",
+      "checked": true,
+      "who": "paul"
+    },
+    {
+      "id": "q5",
+      "from": [26, 0],
+      "to": [27, 237],
+      "text": "‘Go to this people and say, “You will be ever hearing but never understanding; you will be ever seeing but never perceiving.” For this people’s heart has grown callous; they hardly hear with their ears, and they have closed their eyes. Otherwise they might see with their eyes, hear with their ears, understand with their hearts, and turn, and I would heal them.’",
+      "within": "q4",
+      "checked": true,
+      "who": "lord",
+      "label": "God, through Isaiah"
+    },
+    {
+      "id": "q6",
+      "from": [26, 28],
+      "to": [26, 125],
+      "text": "“You will be ever hearing but never understanding; you will be ever seeing but never perceiving.”",
+      "within": "q5",
+      "checked": true,
+      "who": "lord",
+      "label": "God, through Isaiah"
+    }
+  ]
+}

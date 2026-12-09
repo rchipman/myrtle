@@ -1,0 +1,42 @@
+{
+  "id": "acts-chapter-27",
+  "book": "acts",
+  "chapter": 27,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "To whom was Paul handed over for the voyage to Italy?",
+      "choices": [
+        "A centurion named Julius",
+        "A tribune named Lysias",
+        "A sailor named Aristarchus",
+        "A captain named Publius"
+      ],
+      "answer": 0,
+      "explanation": "a centurion named Julius",
+      "ref": "Acts 27:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "How many anchors did the crew drop from the stern?",
+      "choices": ["Seven", "Twelve", "One", "Four"],
+      "answer": 3,
+      "explanation": "they dropped four anchors from the stern",
+      "ref": "Acts 27:29"
+    },
+    {
+      "id": "q3",
+      "prompt": "What did the sailors try to do in the night?",
+      "choices": [
+        "Steal the grain",
+        "Mutiny against the centurion",
+        "Escape in the lifeboat",
+        "Throw Paul overboard"
+      ],
+      "answer": 2,
+      "explanation": "the sailors attempted to escape from the ship",
+      "ref": "Acts 27:30"
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,113 @@
+{
+  "id": "the-council-at-jerusalem",
+  "book": "acts",
+  "arc": "pauls-journeys",
+  "order": 12,
+  "title": "The council at Jerusalem",
+  "body": [
+    "Some men come from Judea to Antioch and teach that Gentile believers must be circumcised and keep the law of Moses to be saved. Paul and Barnabas argue hard against them, and the church sends them to Jerusalem to settle the question with the apostles and elders.",
+    "At the meeting, Peter reminds everyone how God gave the Holy Spirit to Cornelius's household without asking anything more. Why put a yoke on the Gentiles that their own fathers could not carry? Paul and Barnabas tell of the signs God did among the Gentiles. Then James, the Lord's brother, quotes the prophet Amos: God always meant for the nations to seek him.",
+    "James proposes a ruling, and the whole church agrees. Gentiles will not be made to keep the law of Moses. They are asked only to keep away from food offered to idols, from blood and strangled meat, and from sexual immorality. A letter goes back to Antioch, and the believers there are glad. Soon after, Paul and Barnabas disagree about taking Mark along and go separate ways."
+  ],
+  "heads": ["Peter and James speak", "The letter to the Gentiles"],
+  "verses": ["Acts 15:1-5", "Acts 15:6-21", "Acts 15:22-41"],
+  "deeper": [
+    "The four rules match what the law of Moses asked of foreigners living among Israel in Leviticus 17 and 18. They let Jewish and Gentile believers share meals without offending one another.",
+    "In Codex Bezae and other copies of the Western text, the decree reads differently. Strangled meat is missing, and a form of the Golden Rule is added: do not do to others what you would not want done to you. The list then reads as rules for living, not for food.",
+    "The quarrel over Mark did not last forever. Years later Paul writes that Mark is useful to him in his ministry."
+  ],
+  "quotes": [
+    {
+      "ref": "Acts 15:11",
+      "translation": "BSB",
+      "text": "On the contrary, we believe it is through the grace of the Lord Jesus that we are saved, just as they are.”"
+    },
+    {
+      "ref": "Acts 15:19-20",
+      "translation": "BSB",
+      "text": "It is my judgment, therefore, that we should not cause trouble for the Gentiles who are turning to God. Instead, we should write and tell them to abstain from food polluted by idols, from sexual immorality, from the meat of strangled animals, and from blood."
+    },
+    {
+      "ref": "Acts 15:28",
+      "translation": "BSB",
+      "text": "It seemed good to the Holy Spirit and to us not to burden you with anything beyond these essential requirements:"
+    }
+  ],
+  "whereToRead": ["Acts 15:1-41", "Gal 2:1-14", "Amos 9:11-12"],
+  "claims": [
+    {
+      "text": "The apostles and elders met in Jerusalem to decide whether Gentile believers must be circumcised.",
+      "certainty": "scripture",
+      "refs": ["Acts 15:1-6"]
+    },
+    {
+      "text": "The council asked Gentiles to avoid food offered to idols, blood, strangled meat and sexual immorality.",
+      "certainty": "scripture",
+      "refs": ["Acts 15:19-29"]
+    },
+    {
+      "text": "How the council in Acts 15 fits Paul's own account in Galatians 2 is debated.",
+      "certainty": "debated",
+      "sources": [
+        "wikipedia-council-of-jerusalem",
+        "wikipedia-apostolic-decree",
+        "wikipedia-galatians-2"
+      ],
+      "positions": [
+        {
+          "label": "The same meeting",
+          "text": "Many scholars think Galatians 2 and Acts 15 describe the same visit, told from two angles. Some note a tension: Paul says the leaders added nothing to him except to remember the poor, and he never mentions the decree.",
+          "sources": ["wikipedia-council-of-jerusalem", "wikipedia-galatians-2"]
+        },
+        {
+          "label": "An earlier visit",
+          "text": "Others, such as William Ramsay and F. F. Bruce, match Galatians 2 with the famine visit in Acts 11:30. On this view Paul wrote Galatians before the council took place, which explains why he does not cite its ruling.",
+          "sources": [
+            "wikipedia-galatians-2",
+            "wikipedia-epistle-to-the-galatians"
+          ]
+        },
+        {
+          "label": "A later ruling",
+          "text": "Some critical scholars think the decree came from a later meeting that Paul was not part of, and that Luke placed it here. They point to Acts 21:25, where James tells Paul about the decree as if it were news.",
+          "sources": [
+            "wikipedia-apostolic-decree",
+            "wikipedia-council-of-jerusalem"
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Which wording of Acts is closer to what Luke wrote, the shorter text or the longer Western text of Codex Bezae, is debated.",
+      "certainty": "debated",
+      "sources": [
+        "wikipedia-western-text-type",
+        "wikipedia-codex-bezae",
+        "wikipedia-apostolic-decree"
+      ],
+      "positions": [
+        {
+          "label": "The shorter text",
+          "text": "Most textual scholars follow the shorter text found in the oldest papyri and in Sinaiticus and Vaticanus. They see the Western additions, about 8 percent more, as later explanations by copyists.",
+          "sources": ["wikipedia-western-text-type", "wikipedia-codex-bezae"]
+        },
+        {
+          "label": "Two editions",
+          "text": "A few scholars, from Friedrich Blass in the 1890s onward, have argued that Luke himself may have produced two versions of Acts, and that some Western readings are early.",
+          "sources": ["wikipedia-western-text-type"]
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "passages": ["Acts 15:1-41", "Gal 2:1-14", "Amos 9:11-12", "Lev 17:10-14"],
+    "people": ["peter", "paul", "barnabas", "silas", "john-mark"],
+    "places": ["jerusalem", "antioch"],
+    "themes": ["jews-and-gentiles", "grace", "law"]
+  },
+  "card": {
+    "summary": "The apostles and elders rule that Gentiles can follow Jesus without becoming Jews first.",
+    "quote": 0
+  },
+  "status": "draft"
+}

@@ -1,12 +1,33 @@
 {
   "cues": [
-    { "at": "1-4", "to": "word:pentecost" },
-    { "at": "5-13", "to": "idea:the-day-of-pentecost" },
-    { "at": "14-15", "to": "word:third-hour" },
-    { "at": "16-21", "to": "name:joel-joel-1-1" },
-    { "at": "22-36", "to": "name:david" },
-    { "at": "37-41", "to": "word:baptism" },
-    { "at": "42-47", "to": "idea:everything-in-common" }
+    {
+      "at": "1-4",
+      "to": "event:pentecost"
+    },
+    {
+      "at": "5-13",
+      "to": "idea:the-day-of-pentecost"
+    },
+    {
+      "at": "14-15",
+      "to": "word:third-hour"
+    },
+    {
+      "at": "16-21",
+      "to": "name:joel-joel-1-1"
+    },
+    {
+      "at": "22-36",
+      "to": "name:david"
+    },
+    {
+      "at": "37-41",
+      "to": "word:baptism"
+    },
+    {
+      "at": "42-47",
+      "to": "idea:everything-in-common"
+    }
   ],
   "scenes": [
     {

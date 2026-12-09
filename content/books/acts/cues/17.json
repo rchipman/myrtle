@@ -1,0 +1,83 @@
+{
+  "cues": [
+    { "at": "1-9", "to": "name:thessalonica" },
+    { "at": "10-15", "to": "name:berea" },
+    { "at": "16-21", "to": "name:stoic" },
+    { "at": "22-31", "to": "event:the-areopagus" },
+    { "at": "32-34", "to": "idea:to-an-unknown-god" }
+  ],
+  "scenes": [
+    {
+      "at": "1-9",
+      "title": "Uproar in Thessalonica",
+      "place": "thessalonica",
+      "cast": ["paul", "silas", "jason"],
+      "notes": [
+        {
+          "at": "1",
+          "text": "The great Roman road called the Via Egnatia ran through Amphipolis, Apollonia and Thessalonica."
+        },
+        {
+          "at": "7",
+          "text": "Calling Jesus a king was a dangerous charge. It made the believers sound like rebels against Caesar."
+        },
+        {
+          "at": "9",
+          "text": "Jason pays a bond, a promise that the visitors will cause no more trouble. So Paul has to leave."
+        }
+      ]
+    },
+    {
+      "at": "10-15",
+      "title": "The noble Bereans",
+      "place": "berea",
+      "cast": ["paul", "silas", "timothy"],
+      "notes": [
+        {
+          "at": "11",
+          "text": "Churches and groups still take the name Berean for people who study the Bible to check what they hear."
+        }
+      ]
+    },
+    {
+      "at": "16-21",
+      "title": "A city full of idols",
+      "place": "athens",
+      "cast": ["paul"],
+      "notes": [
+        {
+          "at": "18",
+          "text": "Epicureans taught that the gods were far off and the good life was calm pleasure. Stoics taught that reason runs through all things and a wise person accepts fate."
+        },
+        {
+          "at": "18",
+          "text": "Babbler is literally seed-picker, a bird pecking up scraps, a mocking word for someone with borrowed scraps of ideas."
+        },
+        {
+          "at": "21",
+          "text": "Athens was famous for loving news and new ideas, though its glory days were centuries in the past."
+        }
+      ]
+    },
+    {
+      "at": "22-34",
+      "title": "Before the Areopagus",
+      "place": "areopagus",
+      "cast": ["paul", "dionysius", "damaris"],
+      "notes": [
+        {
+          "at": "24",
+          "text": "From the Areopagus, the Parthenon and other great temples would have been in plain view as Paul said God does not live in temples."
+        },
+        {
+          "at": "31",
+          "text": "Paul never names Jesus in this speech. He speaks of the man God appointed and raised from the dead."
+        },
+        {
+          "at": "34",
+          "text": "Later tradition made Dionysius the first bishop of Athens."
+        }
+      ]
+    }
+  ]
+}

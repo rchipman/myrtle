@@ -1,0 +1,59 @@
+{
+  "id": "great-is-artemis-quiz",
+  "idea": "great-is-artemis",
+  "book": "acts",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "How did the evil spirit answer the Jewish exorcists at Ephesus?",
+      "choices": [
+        "Who sent you to this city?",
+        "Leave me alone, sons of Abraham",
+        "I will go out at once",
+        "Jesus I know, and I know about Paul, but who are you?"
+      ],
+      "answer": 3,
+      "explanation": "Jesus I know, and I know about Paul, but who are you?",
+      "ref": "Acts 19:15",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What did Demetrius make?",
+      "choices": [
+        "Bronze armor",
+        "Silver shrines of Artemis",
+        "Purple cloth",
+        "Clay lamps"
+      ],
+      "answer": 1,
+      "explanation": "a silversmith named Demetrius who made silver shrines of Artemis",
+      "ref": "Acts 19:24",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "For about how long did the crowd shout in the theater?",
+      "choices": ["Two days", "Two hours", "A few minutes", "All night"],
+      "answer": 1,
+      "explanation": "they all shouted in unison for about two hours",
+      "ref": "Acts 19:34",
+      "page": 2
+    },
+    {
+      "id": "q4",
+      "prompt": "What saying of Jesus did Paul remind the Ephesian elders of?",
+      "choices": [
+        "Love your enemies",
+        "The last will be first",
+        "It is more blessed to give than to receive",
+        "Seek and you will find"
+      ],
+      "answer": 2,
+      "explanation": "It is more blessed to give than to receive",
+      "ref": "Acts 20:35",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

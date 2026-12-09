@@ -1,0 +1,147 @@
+{
+  "book": "acts",
+  "chapter": 23,
+  "quotes": [
+    {
+      "id": "q1",
+      "from": [1, 48],
+      "to": [1, 130],
+      "text": "“Brothers, I have conducted myself before God in all good conscience to this day.”",
+      "checked": true,
+      "who": "paul"
+    },
+    {
+      "id": "q2",
+      "from": [3, 23],
+      "to": [3, 179],
+      "text": "“God will strike you, you whitewashed wall! You sit here to judge me according to the law, yet you yourself violate the law by commanding that I be struck.”",
+      "checked": true,
+      "who": "paul"
+    },
+    {
+      "id": "q3",
+      "from": [4, 32],
+      "to": [4, 77],
+      "text": "“How dare you insult the high priest of God!”",
+      "checked": true,
+      "label": "bystanders"
+    },
+    {
+      "id": "q4",
+      "from": [5, 0],
+      "to": [5, 11],
+      "text": "“Brothers,”",
+      "checked": true,
+      "who": "paul"
+    },
+    {
+      "id": "q5",
+      "from": [5, 26],
+      "to": [5, 143],
+      "text": "“I was not aware that he was the high priest, for it is written: ‘Do not speak evil about the ruler of your people.’”",
+      "checked": true,
+      "who": "paul"
+    },
+    {
+      "id": "q6",
+      "from": [5, 91],
+      "to": [5, 142],
+      "text": "‘Do not speak evil about the ruler of your people.’",
+      "within": "q5",
+      "checked": true,
+      "who": "lord",
+      "label": "the law of Moses"
+    },
+    {
+      "id": "q7",
+      "from": [6, 107],
+      "to": [6, 235],
+      "text": "“Brothers, I am a Pharisee, the son of a Pharisee. It is because of my hope in the resurrection of the dead that I am on trial.”",
+      "checked": true,
+      "who": "paul"
+    },
+    {
+      "id": "q8",
+      "from": [9, 101],
+      "to": [9, 187],
+      "text": "“We find nothing wrong with this man. What if a spirit or an angel has spoken to him?”",
+      "checked": true,
+      "label": "scribes who were Pharisees"
+    },
+    {
+      "id": "q9",
+      "from": [11, 55],
+      "to": [11, 149],
+      "text": "“Take courage! As you have testified about Me in Jerusalem, so also you must testify in Rome.”",
+      "checked": true,
+      "who": "jesus"
+    },
+    {
+      "id": "q10",
+      "from": [14, 52],
+      "to": [15, 170],
+      "text": "“We have bound ourselves with a solemn oath not to eat anything until we have killed Paul. Now then, you and the Sanhedrin petition the commander to bring him down to you on the pretext of examining his case more carefully. We are ready to kill him on the way.”",
+      "checked": true,
+      "label": "the plotters"
+    },
+    {
+      "id": "q11",
+      "from": [17, 49],
+      "to": [17, 118],
+      "text": "“Take this young man to the commander; he has something to tell him.”",
+      "checked": true,
+      "who": "paul"
+    },
+    {
+      "id": "q12",
+      "from": [18, 53],
+      "to": [18, 152],
+      "text": "“Paul the prisoner sent and asked me to bring this young man to you. He has something to tell you.”",
+      "checked": true,
+      "label": "the centurion"
+    },
+    {
+      "id": "q13",
+      "from": [19, 73],
+      "to": [19, 103],
+      "text": "“What do you need to tell me?”",
+      "checked": true,
+      "who": "lysias",
+      "label": "the commander"
+    },
+    {
+      "id": "q14",
+      "from": [20, 13],
+      "to": [21, 216],
+      "text": "“The Jews have agreed to ask you to bring Paul to the Sanhedrin tomorrow on the pretext of acquiring more information about him. Do not let them persuade you, because more than forty men are waiting to ambush him. They have bound themselves with an oath not to eat or drink until they have killed him; they are ready now, awaiting your consent.”",
+      "checked": true,
+      "label": "Paul's nephew"
+    },
+    {
+      "id": "q15",
+      "from": [22, 61],
+      "to": [22, 116],
+      "text": "“Do not tell anyone that you have reported this to me.”",
+      "checked": true,
+      "who": "lysias",
+      "label": "the commander"
+    },
+    {
+      "id": "q16",
+      "from": [23, 47],
+      "to": [24, 62],
+      "text": "“Prepare two hundred soldiers, seventy horsemen, and two hundred spearmen to go to Caesarea in the third hour of the night. Provide mounts for Paul to take him safely to Governor Felix.”",
+      "checked": true,
+      "who": "lysias",
+      "label": "the commander"
+    },
+    {
+      "id": "q17",
+      "from": [35, 9],
+      "to": [35, 59],
+      "text": "“I will hear your case when your accusers arrive.”",
+      "checked": true,
+      "who": "felix"
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "cues": [
+    { "at": "1-7", "to": "name:iconium" },
+    { "at": "8-13", "to": "name:zeus" },
+    { "at": "14-18", "to": "idea:a-light-for-the-gentiles" },
+    { "at": "19-20", "to": "event:paul-stoned-at-lystra" },
+    { "at": "21-28", "to": "name:derbe" }
+  ],
+  "scenes": [
+    {
+      "at": "1-7",
+      "title": "Divided Iconium",
+      "place": "iconium",
+      "cast": ["paul", "barnabas"],
+      "notes": [
+        {
+          "at": "4",
+          "text": "This is one of only two places where Luke calls Barnabas and Paul apostles, in the sense of messengers sent out by a church."
+        },
+        {
+          "at": "6",
+          "text": "Lystra and Derbe lay in Lycaonia, a rural district with its own language."
+        }
+      ]
+    },
+    {
+      "at": "8-18",
+      "title": "Gods in human form",
+      "place": "lystra",
+      "cast": ["paul", "barnabas"],
+      "notes": [
+        {
+          "at": "12",
+          "text": "Hermes was the messenger of the gods. Paul did most of the talking, so the crowd gave him that name."
+        },
+        {
+          "at": "14",
+          "text": "Tearing their clothes was a Jewish sign of horror at blasphemy."
+        },
+        {
+          "at": "17",
+          "text": "With people who did not know the Scriptures, Paul starts from rain, harvests and food, gifts everyone could see."
+        }
+      ]
+    },
+    {
+      "at": "19-20",
+      "title": "Stoned and left for dead",
+      "place": "lystra",
+      "cast": ["paul", "barnabas"],
+      "notes": [
+        {
+          "at": "19",
+          "text": "Paul later lists being stoned once among his sufferings for Christ, in 2 Corinthians 11:25."
+        }
+      ]
+    },
+    {
+      "at": "21-28",
+      "title": "Back the way they came",
+      "place": "antioch",
+      "cast": ["paul", "barnabas"],
+      "notes": [
+        {
+          "at": "22",
+          "text": "Paul and Barnabas bravely return to the very cities that drove them out, to strengthen the new believers."
+        },
+        {
+          "at": "23",
+          "text": "The word for appointed suggests raising hands, perhaps a vote, perhaps a gesture of blessing."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "cues": [
+    {
+      "at": "1-5",
+      "to": "name:ananias-acts-23-2"
+    },
+    {
+      "at": "6-10",
+      "to": "word:sadducee"
+    },
+    {
+      "at": "11",
+      "to": "idea:i-appeal-to-caesar"
+    },
+    {
+      "at": "12-22",
+      "to": "thing",
+      "title": "Forty men under an oath",
+      "text": "More than forty men swear not to eat or drink until Paul is dead. Paul's nephew overhears the plot and warns the Roman commander in time."
+    },
+    {
+      "at": "23-35",
+      "to": "name:felix"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-10",
+      "title": "Before the Sanhedrin",
+      "place": "jerusalem",
+      "cast": ["paul", "ananias-acts-23-2", "lysias"],
+      "notes": [
+        {
+          "at": "2",
+          "text": "Josephus describes this Ananias as greedy and violent. He was later killed by Jewish rebels at the start of the war with Rome."
+        },
+        {
+          "at": "3",
+          "text": "A whitewashed wall looks clean outside but may be crumbling underneath. Jesus used a similar picture of whitewashed tombs."
+        },
+        {
+          "at": "8",
+          "text": "The Sadducees, mostly from the powerful priestly families, denied the resurrection. The Pharisees believed in it, so Paul's words split the council."
+        }
+      ]
+    },
+    {
+      "at": "11",
+      "title": "The Lord stands near",
+      "place": "jerusalem",
+      "cast": ["paul"],
+      "notes": [
+        {
+          "at": "11",
+          "text": "Paul had long wanted to see Rome. Now the Lord promises he will."
+        }
+      ]
+    },
+    {
+      "at": "12-22",
+      "title": "The plot uncovered",
+      "place": "jerusalem",
+      "cast": ["paul", "lysias"],
+      "notes": [
+        {
+          "at": "16",
+          "text": "Acts says nothing else about Paul's sister or her son. How the young man heard of the plot is not told."
+        }
+      ]
+    },
+    {
+      "at": "23-35",
+      "title": "By night to Caesarea",
+      "place": "caesarea",
+      "cast": ["paul", "felix", "lysias"],
+      "notes": [
+        {
+          "at": "23",
+          "text": "About 470 troops guard a single prisoner. The commander takes no chances with a Roman citizen."
+        },
+        {
+          "at": "26",
+          "text": "This is the only letter quoted in Acts besides the council's letter in chapter 15."
+        },
+        {
+          "at": "35",
+          "text": "Herod's Praetorium was the palace Herod the Great built at Caesarea, now the governor's headquarters."
+        }
+      ]
+    }
+  ]
+}

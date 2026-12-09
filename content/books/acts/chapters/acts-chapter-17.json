@@ -1,0 +1,42 @@
+{
+  "id": "acts-chapter-17",
+  "book": "acts",
+  "chapter": 17,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "On how many Sabbaths did Paul reason in the synagogue at Thessalonica?",
+      "choices": ["One", "Three", "Forty", "Seven"],
+      "answer": 1,
+      "explanation": "on three Sabbaths he reasoned with them from the Scriptures",
+      "ref": "Acts 17:2"
+    },
+    {
+      "id": "q2",
+      "prompt": "What did the mob at Thessalonica say Paul's team had done?",
+      "choices": [
+        "Robbed the treasury",
+        "Turned the world upside down",
+        "Burned down the temple",
+        "Insulted the emperor's statue"
+      ],
+      "answer": 1,
+      "explanation": "These men who have turned the world upside down",
+      "ref": "Acts 17:6"
+    },
+    {
+      "id": "q3",
+      "prompt": "Why was Paul deeply disturbed in Athens?",
+      "choices": [
+        "He had run out of money",
+        "Silas had been arrested",
+        "No one would speak to him",
+        "The city was full of idols"
+      ],
+      "answer": 3,
+      "explanation": "the city was full of idols",
+      "ref": "Acts 17:16"
+    }
+  ],
+  "status": "draft"
+}

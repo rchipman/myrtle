@@ -1,10 +1,25 @@
 {
   "cues": [
-    { "at": "1-5", "to": "name:theophilus" },
-    { "at": "6-11", "to": "idea:you-will-be-my-witnesses" },
-    { "at": "12-14", "to": "name:mount-of-olives" },
-    { "at": "15-20", "to": "name:akeldama" },
-    { "at": "21-26", "to": "word:casting-lots" }
+    {
+      "at": "1-5",
+      "to": "name:theophilus"
+    },
+    {
+      "at": "6-11",
+      "to": "idea:you-will-be-my-witnesses"
+    },
+    {
+      "at": "12-14",
+      "to": "event:the-ascension"
+    },
+    {
+      "at": "15-20",
+      "to": "name:akeldama"
+    },
+    {
+      "at": "21-26",
+      "to": "word:casting-lots"
+    }
   ],
   "scenes": [
     {

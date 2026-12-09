@@ -1,0 +1,71 @@
+{
+  "cues": [
+    { "at": "1-8", "to": "name:agrippa" },
+    { "at": "9-11", "to": "name:pharisee" },
+    { "at": "12-18", "to": "event:the-damascus-road" },
+    { "at": "19-23", "to": "idea:i-appeal-to-caesar" },
+    { "at": "24-32", "to": "name:festus" }
+  ],
+  "scenes": [
+    {
+      "at": "1-11",
+      "title": "Before King Agrippa",
+      "place": "caesarea",
+      "cast": ["paul", "agrippa", "festus", "bernice"],
+      "notes": [
+        {
+          "at": "1",
+          "text": "Stretching out the hand was the gesture of an orator beginning a speech."
+        },
+        {
+          "at": "10",
+          "text": "Cast my vote may mean Paul sat on a council, or simply that he agreed with the death sentences."
+        }
+      ]
+    },
+    {
+      "at": "12-18",
+      "title": "The third telling",
+      "place": "caesarea",
+      "cast": ["paul", "agrippa"],
+      "notes": [
+        {
+          "at": "14",
+          "text": "Kick against the goads was a Greek saying about an ox hurting itself by kicking the sharp stick that drives it."
+        },
+        {
+          "at": "18",
+          "text": "Paul's commission echoes Isaiah's servant, sent to open blind eyes and bring people from darkness to light."
+        }
+      ]
+    },
+    {
+      "at": "19-23",
+      "title": "Not disobedient",
+      "place": "caesarea",
+      "cast": ["paul", "agrippa"],
+      "notes": [
+        {
+          "at": "22",
+          "text": "Paul insists he says nothing beyond what Moses and the prophets foretold."
+        }
+      ]
+    },
+    {
+      "at": "24-32",
+      "title": "Almost persuaded",
+      "place": "caesarea",
+      "cast": ["paul", "agrippa", "festus", "bernice"],
+      "notes": [
+        {
+          "at": "26",
+          "text": "Not done in a corner was a Greek saying for something public, not secret."
+        },
+        {
+          "at": "28",
+          "text": "Christian appears only three times in the New Testament. Here it may carry a note of scorn on Agrippa's lips."
+        }
+      ]
+    }
+  ]
+}

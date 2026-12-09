@@ -1,0 +1,96 @@
+{
+  "cues": [
+    { "at": "1-7", "to": "word:baptism" },
+    { "at": "8-12", "to": "name:tyrannus" },
+    { "at": "13-20", "to": "name:sceva" },
+    { "at": "21-22", "to": "name:macedonia" },
+    { "at": "23-34", "to": "event:riot-at-ephesus" },
+    { "at": "35-41", "to": "idea:great-is-artemis" }
+  ],
+  "scenes": [
+    {
+      "at": "1-7",
+      "title": "Disciples of John",
+      "place": "ephesus",
+      "cast": ["paul"],
+      "notes": [
+        {
+          "at": "3",
+          "text": "Followers of John the Baptist were still found as far away as Ephesus, more than twenty years after his death."
+        },
+        {
+          "at": "6",
+          "text": "This is the third time Acts shows the Spirit coming with tongues: in Jerusalem, at Caesarea and now at Ephesus."
+        }
+      ]
+    },
+    {
+      "at": "8-12",
+      "title": "The hall of Tyrannus",
+      "place": "ephesus",
+      "cast": ["paul"],
+      "notes": [
+        {
+          "at": "9",
+          "text": "One old copy adds that Paul taught from about 11 in the morning to 4 in the afternoon, during the midday rest."
+        },
+        {
+          "at": "10",
+          "text": "Churches likely founded in this period include Colossae, Laodicea and Hierapolis, which Paul never visited himself."
+        }
+      ]
+    },
+    {
+      "at": "13-20",
+      "title": "The sons of Sceva",
+      "place": "ephesus",
+      "notes": [
+        {
+          "at": "14",
+          "text": "No Jewish high priest named Sceva is known. He may have claimed the title, or come from a high priestly family."
+        },
+        {
+          "at": "19",
+          "text": "Ephesus was famous for magic. Written spells were even called Ephesian letters."
+        }
+      ]
+    },
+    {
+      "at": "21-22",
+      "title": "Paul's plans",
+      "place": "ephesus",
+      "cast": ["paul", "timothy", "erastus"],
+      "notes": [
+        {
+          "at": "21",
+          "text": "Rome is now the goal. From here on, Acts moves steadily toward the capital."
+        }
+      ]
+    },
+    {
+      "at": "23-41",
+      "title": "The riot of the silversmiths",
+      "place": "ephesus",
+      "cast": [
+        "demetrius",
+        "gaius-acts-19-29",
+        "aristarchus",
+        "alexander-acts-19-33"
+      ],
+      "notes": [
+        {
+          "at": "29",
+          "text": "The theater was the city's largest meeting place, and the citizen assembly also met there."
+        },
+        {
+          "at": "35",
+          "text": "The image that fell from heaven may have been a meteorite kept as a sacred object of Artemis."
+        },
+        {
+          "at": "40",
+          "text": "The clerk worries that Rome could punish the city for an unlawful riot."
+        }
+      ]
+    }
+  ]
+}

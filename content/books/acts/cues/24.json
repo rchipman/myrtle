@@ -1,0 +1,58 @@
+{
+  "cues": [
+    { "at": "1-9", "to": "name:tertullus" },
+    { "at": "10-21", "to": "idea:i-appeal-to-caesar" },
+    { "at": "22-23", "to": "name:lysias" },
+    { "at": "24-27", "to": "name:drusilla" }
+  ],
+  "scenes": [
+    {
+      "at": "1-9",
+      "title": "The lawyer's charges",
+      "place": "caesarea",
+      "cast": ["tertullus", "ananias-acts-23-2", "felix", "paul"],
+      "notes": [
+        {
+          "at": "3",
+          "text": "Tertullus opens with flattery, a normal start for a speech in court. In fact, Felix's rule was harsh and full of unrest."
+        },
+        {
+          "at": "5",
+          "text": "Nazarenes, after Jesus of Nazareth, is still the word for Christians in Hebrew and Arabic today."
+        }
+      ]
+    },
+    {
+      "at": "10-21",
+      "title": "Paul answers",
+      "place": "caesarea",
+      "cast": ["paul", "felix"],
+      "notes": [
+        {
+          "at": "14",
+          "text": "The Way was an early name for the Jesus movement, used several times in Acts."
+        },
+        {
+          "at": "17",
+          "text": "This is the only mention in Acts of the collection for the poor that fills so much of Paul's letters."
+        }
+      ]
+    },
+    {
+      "at": "22-27",
+      "title": "Two years of waiting",
+      "place": "caesarea",
+      "cast": ["felix", "drusilla", "paul"],
+      "notes": [
+        {
+          "at": "24",
+          "text": "Drusilla, daughter of Herod Agrippa I, had left her first husband to marry Felix."
+        },
+        {
+          "at": "25",
+          "text": "Righteousness, self-control and judgment were pointed topics for a governor who took bribes and another man's wife."
+        }
+      ]
+    }
+  ]
+}

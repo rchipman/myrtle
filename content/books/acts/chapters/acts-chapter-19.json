@@ -1,0 +1,42 @@
+{
+  "id": "acts-chapter-19",
+  "book": "acts",
+  "chapter": 19,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What had the disciples Paul met at Ephesus not heard of?",
+      "choices": ["Moses", "The Holy Spirit", "John the Baptist", "The temple"],
+      "answer": 1,
+      "explanation": "we have not even heard that there is a Holy Spirit",
+      "ref": "Acts 19:2"
+    },
+    {
+      "id": "q2",
+      "prompt": "Where did Paul hold daily discussions after leaving the synagogue?",
+      "choices": [
+        "The house of Lydia",
+        "The lecture hall of Tyrannus",
+        "The temple of Artemis",
+        "The city gate"
+      ],
+      "answer": 1,
+      "explanation": "the lecture hall of Tyrannus",
+      "ref": "Acts 19:9"
+    },
+    {
+      "id": "q3",
+      "prompt": "What was taken from Paul to the sick in Ephesus?",
+      "choices": [
+        "Scrolls and letters",
+        "Bread and wine",
+        "Handkerchiefs and aprons",
+        "Oil and water"
+      ],
+      "answer": 2,
+      "explanation": "handkerchiefs and aprons that had touched him were taken to the sick",
+      "ref": "Acts 19:12"
+    }
+  ],
+  "status": "draft"
+}

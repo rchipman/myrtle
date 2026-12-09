@@ -1,0 +1,81 @@
+{
+  "book": "acts",
+  "chapter": 17,
+  "quotes": [
+    {
+      "id": "q1",
+      "from": [3, 77],
+      "to": [3, 128],
+      "text": "“This Jesus I am proclaiming to you is the Christ,”",
+      "checked": true,
+      "who": "paul"
+    },
+    {
+      "id": "q2",
+      "from": [6, 115],
+      "to": [7, 130],
+      "text": "“These men who have turned the world upside down have now come here, and Jason has welcomed them into his home. They are all defying Caesar’s decrees, saying that there is another king, named Jesus!”",
+      "checked": true,
+      "label": "the mob"
+    },
+    {
+      "id": "q3",
+      "from": [18, 89],
+      "to": [18, 126],
+      "text": "“What is this babbler trying to say?”",
+      "checked": true,
+      "label": "some philosophers"
+    },
+    {
+      "id": "q4",
+      "from": [18, 140],
+      "to": [18, 181],
+      "text": "“He seems to be advocating foreign gods.”",
+      "checked": true,
+      "label": "other philosophers"
+    },
+    {
+      "id": "q5",
+      "from": [19, 74],
+      "to": [20, 91],
+      "text": "“May we know what this new teaching is that you are presenting? For you are bringing some strange notions to our ears, and we want to know what they mean.”",
+      "checked": true,
+      "label": "the Athenians"
+    },
+    {
+      "id": "q6",
+      "from": [22, 61],
+      "to": [31, 161],
+      "text": "“Men of Athens, I see that in every way you are very religious. For as I walked around and examined your objects of worship, I even found an altar with this inscription: TO AN UNKNOWN GOD. Therefore what you worship as something unknown, I now proclaim to you. The God who made the world and everything in it is the Lord of heaven and earth and does not live in temples made by human hands. Nor is He served by human hands, as if He needed anything, because He Himself gives everyone life and breath and everything else. From one man He made every nation of men, that they should inhabit the whole earth; and He determined their appointed times and the boundaries of their lands. God intended that they would seek Him and perhaps reach out for Him and find Him, though He is not far from each one of us. ‘For in Him we live and move and have our being.’ As some of your own poets have said, ‘We are His offspring.’ Therefore, being offspring of God, we should not think that the Divine Being is like gold or silver or stone, an image formed by man’s skill and imagination. Although God overlooked the ignorance of earlier times, He now commands all people everywhere to repent. For He has set a day when He will judge the world with justice by the Man He has appointed. He has given proof of this to everyone by raising Him from the dead.”",
+      "checked": true,
+      "who": "paul"
+    },
+    {
+      "id": "q7",
+      "from": [28, 0],
+      "to": [28, 49],
+      "text": "‘For in Him we live and move and have our being.’",
+      "within": "q6",
+      "checked": true,
+      "label": "a Greek poet",
+      "note": "Often traced to the Cretan poet Epimenides."
+    },
+    {
+      "id": "q8",
+      "from": [28, 87],
+      "to": [28, 110],
+      "text": "‘We are His offspring.’",
+      "within": "q6",
+      "checked": true,
+      "label": "the poet Aratus"
+    },
+    {
+      "id": "q9",
+      "from": [32, 93],
+      "to": [32, 135],
+      "text": "“We want to hear you again on this topic.”",
+      "checked": true,
+      "label": "some listeners"
+    }
+  ]
+}
