@@ -37,8 +37,9 @@ export default function SiteLayout({ children }: LayoutProps<"/">) {
         {/* Sticky, not fixed (Rob, 2026-12-08): it floats at the foot of the
             screen and comes to rest in its own gutter between the page's last
             line and the footer, covering neither (Rob, 2026-12-09). With no
-            pill the rail is empty and its margin folds into the footer's. */}
-        <div className="sticky bottom-(--space-4) z-40 mt-(--space-6) px-(--space-4) print:hidden">
+            pill the rail is empty and its margin folds into the footer's. The rail
+            spans the page, so only the pill takes clicks. */}
+        <div className="pointer-events-none sticky bottom-(--space-4) z-40 mt-(--space-6) px-(--space-4) print:hidden *:pointer-events-auto">
           <ContinuePill />
         </div>
         <SiteFooter />

@@ -796,12 +796,19 @@ function Side({ book, side }: { book: Near; side: "before" | "after" }) {
       href={book.href}
       aria-label={`${side === "before" ? "Previous" : "Next"} book: ${book.title}`}
       className={cn(
-        "group flex min-w-0 items-center gap-2 rounded-full p-1 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus",
-        side === "before" && "flex-row-reverse",
+        "group flex min-w-0 items-center gap-2 rounded-full p-1 transition-transform focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus motion-safe:duration-200",
+        side === "before"
+          ? "flex-row-reverse motion-safe:hover:-translate-x-1"
+          : "motion-safe:hover:translate-x-1",
       )}
     >
-      <Thumb src={book.src} label={book.title} size={34} />
-      <span className="truncate font-sans text-xs text-ink-muted group-hover:text-ink">
+      <Thumb
+        src={book.src}
+        label={book.title}
+        size={34}
+        className="transition-[transform,box-shadow] group-hover:shadow-lift motion-safe:duration-200 motion-safe:group-hover:scale-110"
+      />
+      <span className="truncate font-sans text-xs text-ink-muted underline-offset-4 group-hover:text-ink group-hover:underline">
         {book.title}
       </span>
     </Link>
@@ -812,15 +819,20 @@ function Thumb({
   src,
   label,
   size,
+  className,
 }: {
   src?: string;
   label: string;
   size: number;
+  className?: string;
 }) {
   return (
     <span
       aria-hidden
-      className="relative grid shrink-0 place-items-center overflow-hidden rounded-full border-2 border-gilt bg-surface-sunken font-read text-ink-muted"
+      className={cn(
+        "relative grid shrink-0 place-items-center overflow-hidden rounded-full border-2 border-gilt bg-surface-sunken font-read text-ink-muted",
+        className,
+      )}
       style={{ width: size, height: size }}
     >
       {src ? (
