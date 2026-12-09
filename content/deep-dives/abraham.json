@@ -4,7 +4,16 @@
   "dek": "A man from Mesopotamia who left home on a promise. Three faiths trace themselves back to him, and his story runs from Genesis to the letters of the New Testament.",
   "hero": {
     "scene": "scene-abraham",
-    "brief": "Abraham outside his tents at night, one hand raised toward a sky full of stars."
+    "brief": "Abraham outside his tents at night, one hand raised toward a sky full of stars.",
+    "image": {
+      "src": "/art/ideas/genesis/pynas-three-visitors.webp",
+      "alt": "A rocky southern landscape under a wide sky; on the road below a hillside house, Abraham greets three travellers.",
+      "title": "Jacob Pynas, Abraham and the Three Angels, 1618",
+      "credit": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pynas,_Jacob_-_Abraham_and_the_three_Angels.jpg",
+      "focus": [0.6, 0.6],
+      "status": "draft"
+    }
   },
   "tags": {
     "passages": ["Gen 11:27-25:18"],
@@ -80,7 +89,16 @@
         }
       ],
       "art": {
-        "brief": "A small caravan leaving the walls of Haran at dawn: Abram, Sarai and Lot with donkeys and flocks, heading southwest toward Canaan."
+        "brief": "A small caravan leaving the walls of Haran at dawn: Abram, Sarai and Lot with donkeys and flocks, heading southwest toward Canaan.",
+        "image": {
+          "src": "/art/ideas/genesis/molnar-abraham.webp",
+          "alt": "Abraham, white-bearded and pointing ahead, walks beside a camel carrying Sarah, with his household and flocks behind.",
+          "title": "József Molnár, Abraham's Journey from Ur to Canaan, 1850. Hungarian National Gallery, Budapest",
+          "credit": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Moln%C3%A1r_%C3%81brah%C3%A1m_kik%C3%B6lt%C3%B6z%C3%A9se_1850.jpg",
+          "focus": [0.5, 0.5],
+          "status": "draft"
+        }
       }
     },
     {
@@ -206,7 +224,19 @@
           "explanation": "Genesis 17:5 explains it as father of many nations. Some scholars think the older meaning was 'father is exalted'. 'He laughs' is the meaning of Isaac.",
           "ref": "Gen 17:5"
         }
-      ]
+      ],
+      "art": {
+        "brief": "Abraham at the door of his tent at night, looking up as he is told to count the stars.",
+        "image": {
+          "src": "/art/ideas/genesis/schnorr-abraham-stars.webp",
+          "alt": "A woodcut: Abraham kneels at the door of his tent at night while God, in a blaze of light, points him to the stars.",
+          "title": "Julius Schnorr von Carolsfeld, woodcut for Die Bibel in Bildern, 1860",
+          "credit": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schnorr_von_Carolsfeld_Bibel_in_Bildern_1860_024.png",
+          "focus": [0.5, 0.45],
+          "status": "draft"
+        }
+      }
     },
     {
       "id": "two-sons",
@@ -264,7 +294,18 @@
           "explanation": "Sarah said: God has made me laugh, and everyone who hears of this will laugh with me (Genesis 21:6).",
           "ref": "Gen 21:6"
         }
-      ]
+      ],
+      "art": {
+        "brief": "Abraham sending Hagar and her son Ishmael away from the tents.",
+        "image": {
+          "src": "/art/ideas/galatians/kauffman-abraham-banishing-hagar.webp",
+          "alt": "A painting of old Abraham in a gold robe pointing away, as Hagar in a red dress leads her weeping son Ishmael out of the house.",
+          "title": "Abraham Banishing Hagar, Angelica Kauffman, 1792, Cincinnati Art Museum",
+          "credit": "Painting: Angelica Kauffman, CC0, via Wikimedia Commons",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Abraham_Banishing_Hagar_by_Angelica_Kauffman,_1792,_Cincinnati_Art_Museum.jpg",
+          "status": "draft"
+        }
+      }
     },
     {
       "id": "moriah",
@@ -335,7 +376,16 @@
         }
       ],
       "art": {
-        "brief": "Abraham and Isaac seen from behind, climbing a rocky hillside: the boy carries the wood, the father the fire. Quiet, not violent."
+        "brief": "Abraham and Isaac seen from behind, climbing a rocky hillside: the boy carries the wood, the father the fire. Quiet, not violent.",
+        "image": {
+          "src": "/art/chapters/gen-22.webp",
+          "alt": "An angel seizes Abraham's wrist from above; the knife falls from his hand as Isaac lies bound beneath him.",
+          "title": "Rembrandt, The Sacrifice of Isaac, 1635. Hermitage Museum, St Petersburg",
+          "credit": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rembrandt_-_Sacrifice_of_Isaac_-_WGA19096.jpg",
+          "focus": [0.5, 0.3],
+          "status": "draft"
+        }
       }
     },
     {

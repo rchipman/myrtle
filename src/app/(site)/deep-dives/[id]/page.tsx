@@ -24,7 +24,7 @@ import { Disclosure } from "@/components/myrtle/disclosure";
 import { PassageReader } from "@/components/myrtle/passage-reader";
 import { Portrait } from "@/components/myrtle/portrait";
 import { ProseText } from "@/components/myrtle/prose-text";
-import { QuoteBlock } from "@/components/myrtle/quote-block";
+import { QuoteStack } from "@/components/myrtle/quote-block";
 import { ReadingSurface } from "@/components/myrtle/reading-surface";
 import { OriginalName, SayName } from "@/components/myrtle/say-name";
 import { SourcesList } from "@/components/myrtle/sources-list";
@@ -385,16 +385,18 @@ function DiveSection({
 
         {s.quotes.length > 0 && (
           <div className="mt-6 space-y-4">
-            {s.quotes.map((q, i) => (
-              <QuoteBlock
+            {/* Bible passages in a row read as one stack (Rob, 2026-12-09);
+                anything else keeps its own block */}
+            {quoteRuns(s.quotes).map((run, i) => (
+              <QuoteStack
                 key={i}
                 className="max-w-(--read-measure)"
-                quote={{
+                quotes={run.map((q) => ({
                   ref: isValidRef(q.ref) ? formatRef(q.ref) : q.ref,
                   translation: q.translation,
                   text: q.text,
                   ...quoteExtras(q),
-                }}
+                }))}
               />
             ))}
           </div>
@@ -483,4 +485,15 @@ function DiveSection({
       </div>
     </section>
   );
+}
+
+/** Quotes split into runs: Bible passages side by side join; others stand alone. */
+function quoteRuns<Q extends { ref: string }>(quotes: Q[]): Q[][] {
+  const runs: Q[][] = [];
+  for (const q of quotes) {
+    const last = runs.at(-1);
+    if (last && isValidRef(q.ref) && isValidRef(last[0].ref)) last.push(q);
+    else runs.push([q]);
+  }
+  return runs;
 }

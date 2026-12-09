@@ -1151,6 +1151,14 @@ export type DeepDiveLens = z.infer<typeof DeepDiveLens>;
 export const DiveArt = z.object({
   brief: z.string().trim().min(10),
   scene: Id.optional(),
+  /**
+   * An openly licensed picture (a painting, engraving or photo), credited
+   * under it. With a scene it is the scene's twin, shown when the reader
+   * turns AI art to sketches or off; alone it is the picture.
+   */
+  get image() {
+    return BookArtImage.optional();
+  },
 });
 export type DiveArt = z.infer<typeof DiveArt>;
 

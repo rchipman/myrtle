@@ -3,7 +3,7 @@ import { SectionNav } from "@/components/myrtle/section-nav";
 import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { ArrowLeft, ScrollText } from "lucide-react";
+import { ArrowLeft, ArrowRight, ScrollText } from "lucide-react";
 import { BookTestPanel } from "@/components/bible/book-test-panel";
 import { ArtSwap } from "@/components/myrtle/art-swap";
 import { BookCredits } from "@/components/myrtle/book-credits";
@@ -22,13 +22,16 @@ import { FocusStart } from "@/components/myrtle/focus-start";
 import { Portrait } from "@/components/myrtle/portrait";
 import { BookProgressLine, IdeaStatus } from "@/components/progress/reading";
 import { BOOK_BY_OSIS } from "@/lib/bible/books";
+import { getPortrait } from "@/lib/art";
 import { bookArt } from "@/lib/book-art";
 import { cn } from "@/lib/cn";
 import { teaser } from "@/lib/content/read";
 import { openBook, type CastMember, type OpenBook } from "@/lib/content/shelf";
 import {
+  getContent,
   journeyCatalog,
   visibleBook,
+  visibleDives,
   visibleBooks,
   visibleIdeas,
   visibleQuizzes,
@@ -100,6 +103,7 @@ export default async function BookOverviewPage({
   const ideaHref = (id: string) => `/read/${book.id}/${id}`;
   const img = book.hero?.image;
   let n = 0;
+  const divesIn = diveFinder();
   // The books either side on the shelf, as an era's door shows its
   // neighbours (Rob, 2026-12-08: "the current book and next and previous").
   const shelf = visibleBooks();
@@ -346,6 +350,11 @@ export default async function BookOverviewPage({
                       );
                     })}
                   </ol>
+                  {divesIn(part.stories.map((s) => `${book.id}/${s.id}`)).map(
+                    (d) => (
+                      <GoDeeper key={d.dive.id} {...d} />
+                    ),
+                  )}
                 </div>
               ))}
             </div>
@@ -596,6 +605,66 @@ function SectionHead({ id, title }: { id: string; title: string }) {
 }
 
 /** A story's medallion: its card picture in a gilt ring, else its number. */
+/**
+ * The deep dives that grow out of a book's stories, each shown once, under
+ * the first part whose stories one of its sections reads from (Rob,
+ * 2026-12-09: a dive lives in Read as a sub-section, not in the footer).
+ */
+function diveFinder() {
+  const entities = getContent().entities;
+  const shown = new Set<string>();
+  return (stories: string[]) =>
+    visibleDives().flatMap((dive) => {
+      if (shown.has(dive.id)) return [];
+      if (!dive.sections.some((s) => s.ideas.some((i) => stories.includes(i))))
+        return [];
+      const [kind, id] = dive.entity.split(":");
+      const subject = entities.find((e) => e.kind === kind && e.id === id);
+      if (!subject) return [];
+      shown.add(dive.id);
+      return [{ dive, name: subject.name, portrait: subject.portrait }];
+    });
+}
+
+/** A deep dive, as a sub-section of the part it grows out of. */
+function GoDeeper({
+  dive,
+  name,
+  portrait,
+}: {
+  dive: { id: string; dek: string; sections: { questions: unknown[] }[] };
+  name: string;
+  portrait?: string;
+}) {
+  const questions = dive.sections.reduce((n, s) => n + s.questions.length, 0);
+  return (
+    <Link
+      href={`/deep-dives/${dive.id}`}
+      className="group mt-(--space-5) ml-16 flex items-center gap-(--space-4) rounded-xl border border-rule bg-surface p-(--space-4) transition-colors hover:border-ink-muted focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus"
+    >
+      {portrait && getPortrait(portrait) && (
+        <Portrait id={portrait} size={56} />
+      )}
+      <span className="min-w-0 flex-1">
+        <span className={OVERLINE}>Go deeper · Deep dive</span>
+        <span className="mt-0.5 block font-read text-read-0 leading-read-tight font-medium">
+          {name}
+        </span>
+        <span className="mt-1 block font-read text-read--1 leading-snug text-ink-muted">
+          {dive.dek}
+        </span>
+        <span className="mt-1 block type-ui-caption text-ink-muted">
+          {dive.sections.length} sections · {questions} questions
+        </span>
+      </span>
+      <ArrowRight
+        aria-hidden
+        className="size-5 shrink-0 text-ink-muted transition-transform group-hover:translate-x-0.5"
+      />
+    </Link>
+  );
+}
+
 function RoundPic({
   src,
   focus,

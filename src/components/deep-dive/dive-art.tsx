@@ -1,14 +1,36 @@
 import Image from "next/image";
 import { ImageIcon } from "lucide-react";
-import type { DiveArt } from "@/lib/content/schema";
+import type { BookArtImage, DiveArt } from "@/lib/content/schema";
 import { getScene, sceneSrc } from "@/lib/scenes";
 import { cn } from "@/lib/cn";
 import { PictureLightbox } from "@/components/myrtle/picture-lightbox";
+import { OutsidePicture } from "@/components/myrtle/outside-picture";
+import { ArtSwap } from "@/components/myrtle/art-swap";
+
+type Shape = "hero" | "banner" | "card";
+
+const ASPECT: Record<Shape, string> = {
+  hero: "aspect-[16/9] md:aspect-[12/5]",
+  banner: "aspect-[16/9] md:aspect-[2/1]",
+  card: "aspect-[2/1]",
+};
+const ROUND: Record<Shape, string> = {
+  hero: "rounded-lg",
+  banner: "rounded-lg",
+  card: "rounded-t-[calc(var(--radius-xl)-1px)]",
+};
+const SIZES = (shape: Shape) =>
+  shape === "hero"
+    ? "(min-width: 1024px) 1024px, 100vw"
+    : "(min-width: 768px) 720px, 100vw";
 
 /**
  * A picture on a deep dive: the wide hero across the top, or a banner inside
- * a section. It shows the named scene once that scene is approved; until then
- * a hatched placeholder says what the picture will show.
+ * a section. It shows the named scene once that scene is approved, or an
+ * openly licensed painting or photo, credited under it. With both, the
+ * painting stands in for the scene when the reader turns AI art to sketches
+ * or off (Rob, 2026-12-09: the dive was all hatched boxes in sketches mode).
+ * With neither, a hatched placeholder says what the picture will show.
  */
 export function DiveArtFigure({
   art,
@@ -18,21 +40,18 @@ export function DiveArtFigure({
 }: {
   art: DiveArt;
   /** hero: across the top; banner: inside a section; card: the top of an index card (no caption). */
-  shape: "hero" | "banner" | "card";
+  shape: Shape;
   preload?: boolean;
   className?: string;
 }) {
   const scene = art.scene ? getScene(art.scene) : undefined;
   const frame = cn(
     "relative w-full overflow-hidden",
-    {
-      hero: "aspect-[16/9] rounded-lg md:aspect-[12/5]",
-      banner: "aspect-[16/9] rounded-lg md:aspect-[2/1]",
-      card: "aspect-[2/1] rounded-t-[calc(var(--radius-xl)-1px)]",
-    }[shape],
+    ASPECT[shape],
+    ROUND[shape],
   );
 
-  if (!scene)
+  if (!scene && !art.image)
     return (
       <figure className={className}>
         <div
@@ -49,19 +68,24 @@ export function DiveArtFigure({
       </figure>
     );
 
+  const painting = art.image && (
+    <Painting img={art.image} shape={shape} frame={frame} preload={preload} />
+  );
+  // the hero's credit sits to the right, clear of the portrait that rises
+  // into the picture's foot
+  if (shape === "hero")
+    className = cn(className, "[&_figcaption]:pl-40 [&_figcaption]:text-right");
+  if (!scene) return <div className={className}>{painting}</div>;
+
   const [fx, fy] = scene.focus ?? [0.5, 0.5];
-  return (
-    <figure className={className}>
+  const sceneFigure = (
+    <figure>
       <div className={frame}>
         <Image
           src={sceneSrc(scene.id)}
           alt={scene.alt}
           fill
-          sizes={
-            shape === "hero"
-              ? "(min-width: 1024px) 1024px, 100vw"
-              : "(min-width: 768px) 720px, 100vw"
-          }
+          sizes={SIZES(shape)}
           preload={preload}
           style={{ objectPosition: `${fx * 100}% ${fy * 100}%` }}
           className="object-cover"
@@ -72,5 +96,55 @@ export function DiveArtFigure({
         )}
       </div>
     </figure>
+  );
+  if (!painting) return <div className={className}>{sceneFigure}</div>;
+  return (
+    <div className={className}>
+      <div data-ai-art-main>{sceneFigure}</div>
+      <div data-ai-art-alt>{painting}</div>
+    </div>
+  );
+}
+
+/** The openly licensed picture: credited under it, except on a card. */
+function Painting({
+  img,
+  shape,
+  frame,
+  preload,
+}: {
+  img: BookArtImage;
+  shape: Shape;
+  frame: string;
+  preload?: boolean;
+}) {
+  if (shape !== "card")
+    return (
+      <OutsidePicture
+        img={img}
+        sizes={SIZES(shape)}
+        aspect={cn(ASPECT[shape], "rounded-lg")}
+        preload={preload}
+      />
+    );
+  return (
+    <div className={frame}>
+      <ArtSwap img={img}>
+        {(pic, paired) => {
+          const [fx, fy] = pic.focus ?? [0.5, 0.5];
+          return (
+            <Image
+              src={pic.src}
+              alt={pic.alt}
+              fill
+              sizes={SIZES(shape)}
+              loading={paired ? "lazy" : undefined}
+              style={{ objectPosition: `${fx * 100}% ${fy * 100}%` }}
+              className="object-cover"
+            />
+          );
+        }}
+      </ArtSwap>
+    </div>
   );
 }
