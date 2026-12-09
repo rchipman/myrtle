@@ -1,0 +1,97 @@
+{
+  "cues": [
+    {
+      "at": "1",
+      "to": "thing",
+      "title": "Rulers and authorities",
+      "text": "Crete was part of a Roman province governed from Gortyn. Paul asks believers to obey its rulers and be ready for good work, as he also does in Romans 13."
+    },
+    {
+      "at": "1-8",
+      "to": "idea:the-washing-of-new-birth"
+    },
+    {
+      "at": "5",
+      "to": "word:new-birth"
+    },
+    {
+      "at": "8-11",
+      "to": "idea:devote-yourselves-to-good-works"
+    },
+    {
+      "at": "12",
+      "to": "name:artemas"
+    },
+    {
+      "at": "12",
+      "to": "name:tychicus"
+    },
+    {
+      "at": "12",
+      "to": "event:artemas-or-tychicus-sent"
+    },
+    {
+      "at": "12",
+      "to": "name:nicopolis"
+    },
+    {
+      "at": "12",
+      "to": "event:paul-winters-at-nicopolis"
+    },
+    {
+      "at": "13",
+      "to": "name:zenas"
+    },
+    {
+      "at": "13",
+      "to": "word:lawyer"
+    },
+    {
+      "at": "13",
+      "to": "name:apollos"
+    },
+    {
+      "at": "13",
+      "to": "event:zenas-and-apollos-sent-on"
+    },
+    {
+      "at": "14",
+      "to": "idea:devote-yourselves-to-good-works"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-8",
+      "title": "Saved by his mercy",
+      "summary": "Paul tells Titus to remind the believers in Crete to be gentle and ready for good work. Once they were lost too, but God saved them by his mercy, through the washing of new birth by the Spirit.",
+      "place": "caphtor",
+      "cast": ["paul", "titus", "jesus"],
+      "notes": [
+        {
+          "at": "5",
+          "text": "Martin Luther's Small Catechism quotes this verse to explain what baptism gives."
+        }
+      ]
+    },
+    {
+      "at": "9-11",
+      "title": "Avoid foolish quarrels",
+      "summary": "Paul warns Titus away from pointless arguments about genealogies and the law. A person who keeps causing division in the church gets two warnings, and then Titus should have nothing more to do with him.",
+      "place": "caphtor",
+      "cast": ["paul", "titus"]
+    },
+    {
+      "at": "12-15",
+      "title": "Come to Nicopolis",
+      "summary": "Paul closes with plans. Artemas or Tychicus will come to replace Titus in Crete, and Titus should hurry to Nicopolis, where Paul will winter. He should also help Zenas and Apollos on their way.",
+      "place": "nicopolis",
+      "cast": ["paul", "titus", "artemas", "tychicus", "zenas", "apollos"],
+      "notes": [
+        {
+          "at": "12",
+          "text": "Octavian founded Nicopolis, “City of Victory,” after he defeated Antony and Cleopatra in the sea battle at Actium in 31 BC."
+        }
+      ]
+    }
+  ]
+}

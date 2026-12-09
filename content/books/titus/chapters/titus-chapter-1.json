@@ -1,0 +1,47 @@
+{
+  "id": "titus-chapter-1",
+  "book": "titus",
+  "chapter": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "How does Paul describe Titus in his greeting?",
+      "choices": [
+        "My brother from Tarsus",
+        "My fellow prisoner in Rome",
+        "My true child in our common faith",
+        "My teacher in the law"
+      ],
+      "answer": 2,
+      "explanation": "“To Titus, my true child in our common faith”",
+      "ref": "Titus 1:4"
+    },
+    {
+      "id": "q2",
+      "prompt": "What must an elder's children be like?",
+      "choices": [
+        "Old enough to lead the church",
+        "Trained as priests in Jerusalem",
+        "Married with children of their own",
+        "Believers, not open to charges of being wild or unruly"
+      ],
+      "answer": 3,
+      "explanation": "“having children who are believers and who are not open to accusation of indiscretion or insubordination”",
+      "ref": "Titus 1:6"
+    },
+    {
+      "id": "q3",
+      "prompt": "What do the people in 1:16 profess, though their actions deny it?",
+      "choices": [
+        "To know God",
+        "To be Roman citizens",
+        "To be from Crete",
+        "To have seen Jesus"
+      ],
+      "answer": 0,
+      "explanation": "“They profess to know God, but by their actions they deny Him”",
+      "ref": "Titus 1:16"
+    }
+  ],
+  "status": "draft"
+}

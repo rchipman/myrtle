@@ -1,0 +1,49 @@
+{
+  "kind": "place",
+  "id": "crete",
+  "name": "Crete",
+  "say": {
+    "respell": "KREET"
+  },
+  "original": {
+    "lang": "greek",
+    "text": "Κρήτη",
+    "translit": "Krētē"
+  },
+  "aliases": ["Cretans"],
+  "placeholder": "place-roman",
+  "summary": "A long, mountainous Greek island in the Mediterranean Sea. Rome conquered it in 66 BC. Paul sailed along its coast as a prisoner, and he left Titus there to lead its churches.",
+  "claims": [
+    {
+      "text": "Paul says he left Titus in Crete to set in order what was unfinished and to appoint elders in every town.",
+      "certainty": "scripture",
+      "refs": ["Titus 1:5"]
+    },
+    {
+      "text": "Cretans were among the crowd in Jerusalem who heard the apostles speak at Pentecost.",
+      "certainty": "scripture",
+      "refs": ["Acts 2:11"]
+    },
+    {
+      "text": "The ship carrying Paul to Rome sailed in the shelter of Crete and put in at Fair Havens before a storm drove it away.",
+      "certainty": "scripture",
+      "refs": ["Acts 27:7-15"]
+    },
+    {
+      "text": "Quintus Caecilius Metellus conquered Crete for Rome in 66 BC after a three-year campaign, and it was joined with Cyrenaica in North Africa as one province with its capital at Gortyn.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-crete-and-cyrenaica", "wikipedia-gortyn"]
+    }
+  ],
+  "tags": {
+    "passages": ["Titus 1:5", "Titus 1:12", "Acts 27:7-13"],
+    "people": ["titus", "paul"]
+  },
+  "location": {
+    "lat": 35.24,
+    "lon": 24.81,
+    "confidence": "certain",
+    "sources": ["openbible-geocoding"]
+  },
+  "status": "draft"
+}

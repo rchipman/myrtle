@@ -1,0 +1,132 @@
+{
+  "id": "titus",
+  "osis": "Titus",
+  "title": "Titus",
+  "bigIdea": "Paul left Titus in Crete to put its new churches in order. He tells him what leaders to choose, how every household should live, and why: the grace of God has appeared.",
+  "genre": "letters",
+  "context": {
+    "author": {
+      "text": "The letter names Paul as its writer and Titus, a Greek co-worker, as the one who receives it. It belongs with 1 and 2 Timothy, the Pastoral Letters, and the same debate covers all three. It was read as Paul's from early times, but since the 1800s many scholars have argued that a follower wrote it in his name. Others hold that Paul wrote it, perhaps with a secretary.",
+      "certainty": "debated",
+      "refs": ["Titus 1:1-4"],
+      "sources": [
+        "wikipedia-epistle-to-titus",
+        "wikipedia-pastoral-epistles",
+        "wikipedia-authorship-of-the-pauline-epistles"
+      ],
+      "positions": [
+        {
+          "label": "Paul wrote it",
+          "text": "The letter says it is from Paul and is full of plans and names. Those who hold it is his place it after a release from his first Roman imprisonment, when he worked in Crete and planned to winter at Nicopolis, a stage of his life that Acts does not cover. The arguments are the same as for 1 Timothy.",
+          "sources": [
+            "wikipedia-epistle-to-titus",
+            "wikipedia-authorship-of-the-pauline-epistles"
+          ]
+        },
+        {
+          "label": "A follower wrote it after Paul's death",
+          "text": "Many critical scholars group Titus with 1 and 2 Timothy and point to unusual words, church offices that look later than Paul and travels that do not fit Acts. Raymond Brown wrote that most scholars date it between about 80 and 100. Bart Ehrman calls the Pastoral Letters forgeries.",
+          "sources": [
+            "wikipedia-epistle-to-titus",
+            "wikipedia-pastoral-epistles"
+          ]
+        },
+        {
+          "label": "Paul through a secretary",
+          "text": "Some take a middle view: a secretary shaped Paul's instructions into the letter, which could explain both his voice and the new vocabulary. Some have suggested Luke as that secretary.",
+          "sources": ["wikipedia-epistle-to-titus", "wikipedia-amanuensis"]
+        }
+      ]
+    },
+    "audience": {
+      "text": "Titus, Paul's true child in the faith, a Greek believer who had worked with Paul in Jerusalem and Corinth. Paul left him in Crete to appoint elders in every town and to deal with false teachers.",
+      "certainty": "scripture",
+      "refs": ["Titus 1:4-5", "Gal 2:1-3", "2Cor 7:6-7"],
+      "sources": ["wikipedia-saint-titus"]
+    },
+    "setting": {
+      "text": "Paul is free and on the move. He has left Titus behind in Crete, a large Greek island ruled by Rome, with new churches in many towns. Paul plans to spend the winter at Nicopolis, on the west coast of Greece, and asks Titus to join him there.",
+      "certainty": "scripture",
+      "refs": ["Titus 1:5", "Titus 3:12-13"],
+      "sources": ["wikipedia-epistle-to-titus", "wikipedia-nicopolis"]
+    },
+    "date": {
+      "text": "If Paul wrote it, it comes from the years after his first Roman imprisonment, about 63 to 66. Scholars who think a follower wrote it usually place it between about 80 and 140.",
+      "certainty": "debated",
+      "refs": ["Titus 3:12"],
+      "sources": [
+        "wikipedia-epistle-to-titus",
+        "wikipedia-pastoral-epistles",
+        "wikipedia-nicopolis"
+      ],
+      "positions": [
+        {
+          "label": "About 63 to 66",
+          "text": "Those who hold that Paul wrote it place it between his release from his first imprisonment in Rome and his last arrest. One reckoning puts his winter at Nicopolis in 65 to 66.",
+          "sources": ["wikipedia-nicopolis", "wikipedia-epistle-to-titus"]
+        },
+        {
+          "label": "About 80 to 140",
+          "text": "Many critical scholars date it, with 1 and 2 Timothy, between the end of the first century and the middle of the second. Raymond Brown reported that most date it from about 80 to 100.",
+          "sources": [
+            "wikipedia-epistle-to-titus",
+            "wikipedia-pastoral-epistles"
+          ]
+        }
+      ]
+    },
+    "manuscripts": {
+      "text": "Papyrus 32, from about 200, holds a few verses of Titus 1 and 2 and is the oldest copy of any of the Pastoral Letters. The oldest full copies are in Codex Sinaiticus, from the 300s, and Codex Alexandrinus in the 400s.",
+      "certainty": "consensus",
+      "sources": [
+        "wikipedia-epistle-to-titus",
+        "wikipedia-codex-sinaiticus",
+        "wikipedia-pastoral-epistles"
+      ]
+    }
+  },
+  "storyPlace": "early-church",
+  "readingMinutes": 6,
+  "arcs": [
+    {
+      "id": "set-in-order",
+      "title": "Set in order",
+      "range": "Titus 1",
+      "summary": "Paul left Titus in Crete to appoint elders in every town, men of good character who hold to sound teaching. Some teachers there are upsetting whole households, and Paul quotes a Cretan poet against them."
+    },
+    {
+      "id": "sound-teaching",
+      "title": "Sound teaching",
+      "range": "Titus 2",
+      "summary": "Titus is to teach every part of the household how to live: older men and women, young women and men, and slaves. The reason is that the grace of God has appeared and trains people to live well while they wait for Christ."
+    },
+    {
+      "id": "ready-for-good-work",
+      "title": "Ready for every good work",
+      "range": "Titus 3",
+      "summary": "God saved us by his mercy, through the washing of new birth and renewal by the Holy Spirit. So believers should be gentle, avoid pointless quarrels and devote themselves to good works, and Titus should come to Paul at Nicopolis."
+    }
+  ],
+  "tags": {
+    "passages": ["Titus 1-3"],
+    "people": [
+      "paul",
+      "titus",
+      "jesus",
+      "artemas",
+      "tychicus",
+      "zenas",
+      "apollos"
+    ],
+    "places": ["crete", "nicopolis"],
+    "themes": ["grace", "hope", "discipleship", "faith"],
+    "time": {
+      "from": 63,
+      "to": 140,
+      "certainty": "debated",
+      "sources": ["wikipedia-epistle-to-titus", "wikipedia-pastoral-epistles"],
+      "note": "About 63 to 66 if Paul wrote it; between about 80 and 140 if a follower did."
+    }
+  },
+  "status": "draft"
+}

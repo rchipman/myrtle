@@ -1,0 +1,38 @@
+{
+  "kind": "place",
+  "id": "nicopolis",
+  "name": "Nicopolis",
+  "say": {
+    "respell": "nih-KOP-uh-liss"
+  },
+  "original": {
+    "lang": "greek",
+    "text": "Νικόπολις",
+    "translit": "Nikopolis"
+  },
+  "placeholder": "place-roman",
+  "summary": "“City of Victory,” a Roman city on the west coast of Greece, founded by Octavian after his win at Actium. Paul planned to spend a winter there and asked Titus to meet him.",
+  "claims": [
+    {
+      "text": "Paul asks Titus to make every effort to come to him at Nicopolis, where he has decided to spend the winter.",
+      "certainty": "scripture",
+      "refs": ["Titus 3:12"]
+    },
+    {
+      "text": "Octavian founded Nicopolis in 29 BC to celebrate his victory over Antony and Cleopatra at Actium in 31 BC; the philosopher Epictetus later taught there.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-nicopolis"]
+    }
+  ],
+  "tags": {
+    "passages": ["Titus 3:12"],
+    "people": ["paul", "titus"]
+  },
+  "location": {
+    "lat": 39.0235,
+    "lon": 20.7374,
+    "confidence": "likely",
+    "sources": ["openbible-geocoding"]
+  },
+  "status": "draft"
+}

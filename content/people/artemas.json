@@ -1,0 +1,33 @@
+{
+  "kind": "person",
+  "id": "artemas",
+  "name": "Artemas",
+  "say": {
+    "respell": "AR-tih-muhs"
+  },
+  "original": {
+    "lang": "greek",
+    "text": "Ἀρτεμᾶς",
+    "translit": "Artemas"
+  },
+  "placeholder": "man-first-century",
+  "summary": "A co-worker of Paul. Paul planned to send either Artemas or Tychicus to Crete so that Titus could leave and join him. He is named only once in the Bible.",
+  "claims": [
+    {
+      "text": "Paul tells Titus that he will send Artemas or Tychicus to him, and then Titus should come to Nicopolis.",
+      "certainty": "scripture",
+      "refs": ["Titus 3:12"]
+    },
+    {
+      "text": "Later tradition counts Artemas among the Seventy disciples and makes him bishop of Lystra.",
+      "certainty": "tradition",
+      "sources": ["wikipedia-artemas-of-lystra"]
+    }
+  ],
+  "tags": {
+    "passages": ["Titus 3:12"],
+    "people": ["tychicus", "titus", "paul"],
+    "places": ["nicopolis"]
+  },
+  "status": "draft"
+}

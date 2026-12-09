@@ -1,0 +1,103 @@
+{
+  "cues": [
+    {
+      "at": "1",
+      "to": "name:paul"
+    },
+    {
+      "at": "1",
+      "to": "word:apostle"
+    },
+    {
+      "at": "4",
+      "to": "name:titus"
+    },
+    {
+      "at": "5",
+      "to": "name:caphtor"
+    },
+    {
+      "at": "5",
+      "to": "event:titus-left-in-crete"
+    },
+    {
+      "at": "5",
+      "to": "event:elders-in-every-town"
+    },
+    {
+      "at": "5-9",
+      "to": "idea:appoint-elders-in-every-town"
+    },
+    {
+      "at": "5",
+      "to": "word:elder"
+    },
+    {
+      "at": "7",
+      "to": "word:overseer"
+    },
+    {
+      "at": "7",
+      "to": "word:steward"
+    },
+    {
+      "at": "10",
+      "to": "word:circumcision"
+    },
+    {
+      "at": "11",
+      "to": "event:false-teachers-in-crete"
+    },
+    {
+      "at": "10-16",
+      "to": "idea:cretans-are-always-liars"
+    },
+    {
+      "at": "12",
+      "to": "thing",
+      "title": "Epimenides",
+      "text": "Early Christian writers named the Cretan prophet as Epimenides, a seer from Knossos who lived about six centuries before Paul. Paul may quote him again in Athens, in Acts 17:28."
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-4",
+      "title": "To my true child",
+      "summary": "Paul, a servant of God and an apostle of Jesus Christ, greets Titus, his true child in the faith. He writes to his co-worker on Crete about the hope of eternal life God promised long ago.",
+      "place": "caphtor",
+      "cast": ["paul", "titus"],
+      "notes": [
+        {
+          "at": "4",
+          "text": "Titus is never named in Acts. We know him from Paul's letters, especially Galatians 2 and 2 Corinthians 7 and 8."
+        }
+      ]
+    },
+    {
+      "at": "5-9",
+      "title": "Elders in every town",
+      "summary": "Paul reminds Titus that he left him in Crete to finish organizing the churches. Titus must appoint elders in every town, leaders of good character who hold firmly to sound teaching.",
+      "place": "caphtor",
+      "cast": ["paul", "titus"],
+      "notes": [
+        {
+          "at": "5",
+          "text": "Crete is about 160 miles long, and the Greek poet Homer called it the island of a hundred cities."
+        }
+      ]
+    },
+    {
+      "at": "10-16",
+      "title": "Rebuke them sternly",
+      "summary": "In Crete, false teachers are upsetting whole households for money. Paul quotes a Cretan prophet who called his own people liars, and tells Titus to correct them so they will be sound in the faith.",
+      "place": "caphtor",
+      "cast": ["paul", "titus"],
+      "notes": [
+        {
+          "at": "12",
+          "text": "A Cretan calling all Cretans liars became a famous puzzle in logic, known as the Epimenides paradox."
+        }
+      ]
+    }
+  ]
+}

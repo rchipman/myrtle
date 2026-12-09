@@ -1,0 +1,58 @@
+{
+  "cues": [
+    {
+      "at": "1-10",
+      "to": "idea:sound-teaching-for-every-household"
+    },
+    {
+      "at": "2-10",
+      "to": "word:household-code"
+    },
+    {
+      "at": "9",
+      "to": "thing",
+      "title": "Slaves in Roman homes",
+      "text": "Many households in the Roman world included enslaved people, who might work as cooks, teachers, managers or field hands. Paul's words to them were later quoted on both sides of the debate over slavery."
+    },
+    {
+      "at": "11-15",
+      "to": "idea:the-grace-of-god-has-appeared"
+    },
+    {
+      "at": "13",
+      "to": "name:jesus"
+    },
+    {
+      "at": "15",
+      "to": "name:titus"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-10",
+      "title": "Sound teaching at home",
+      "summary": "Paul tells Titus what to teach each part of the household in Crete: older men and women, young women, young men and slaves. Each should live well so that outsiders think well of the message.",
+      "place": "caphtor",
+      "cast": ["paul", "titus"],
+      "notes": [
+        {
+          "at": "3",
+          "text": "Older women are not told to be silent here. Paul calls them “teachers of good,” who train the younger women."
+        }
+      ]
+    },
+    {
+      "at": "11-15",
+      "title": "Grace has appeared",
+      "summary": "Paul gives Titus the reason behind it all. God's grace has appeared in Christ, teaching believers to live upright lives while they wait for his glorious return. Titus must teach this boldly.",
+      "place": "caphtor",
+      "cast": ["paul", "titus", "jesus"],
+      "notes": [
+        {
+          "at": "13",
+          "text": "Granville Sharp, a campaigner against slavery, argued in 1798 that the Greek grammar of this verse calls Jesus God."
+        }
+      ]
+    }
+  ]
+}
