@@ -5,9 +5,9 @@ import { useProgress } from "@/lib/progress/hooks";
 import { FOCUS_PRIMARY } from "@/lib/ui";
 
 /**
- * The way back into focus mode from a book's overview: "Start reading" at the
- * first idea, or "Continue" at the first idea not yet read once the reader
- * has begun. Every idea read: start again from the top.
+ * The way back into focus mode from a book's overview: the first idea, or
+ * the next idea not yet read once the reader has begun. Every idea read:
+ * start again from the top.
  */
 export function FocusStart({
   book,
@@ -24,11 +24,13 @@ export function FocusStart({
   const begun = ideas.some((i) => read.has(i.id));
   const next = ideas.find((i) => !read.has(i.id));
   const target = next ?? ideas[0];
+  // Named for the idea it opens, so it reads as distinct from the Bible
+  // text beside it (Rob, 2026-12-09).
   const label = !begun
-    ? "Start reading"
+    ? `First idea: ${target.title}`
     : next
-      ? `Continue: ${next.title}`
-      : "Read it again";
+      ? `Next idea: ${next.title}`
+      : `From the start: ${target.title}`;
 
   return (
     <Link
