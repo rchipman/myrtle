@@ -77,6 +77,44 @@ book and deep-dive:
     Where a life overlaps another path (Abraham and The Whole Story), the
     stops share key ideas, so reading one counts on the other.
 
+## Research status (9 December 2026)
+
+Rob: write all the paths once the books are done, The Whole Story first,
+except those that need Beyond research not yet done. The book runs already
+gathered a lot of history (652 reception entries, 308 world events, Then &
+Now and Did you know), but mostly as how people read a verse, not the story
+of what happened. Counts below are content files that mention the topic.
+
+**Ready from the books** (write after the book run):
+
+- The Whole Story, Jesus in the Old Testament, God's promises, Israel's
+  feasts, Women of the Bible, Suffering and doubt, the parables and the
+  miracles, Exile and return, the end times (the readings are in the
+  Daniel and Revelation reception), Heavenly armies, and Lives, in order.
+
+**Mostly ready, small gaps:**
+
+- **What's been found**: well covered (Dead Sea Scrolls 89, Siloam 18, Tel
+  Dan 13, Cyrus Cylinder 8, Merneptah 5). Thin: the Pilate Stone (1). Needs
+  the Atlas discoveries layer tied in.
+- **How we got the Bible**: already a path (Beyond has 11 ideas). Jerome (65)
+  and the Dead Sea Scrolls are rich; Wycliffe (3) and Tyndale (8) are thin
+  for a King James stop.
+
+**Needs Beyond research first** (plan with Rob before writing):
+
+- **The spread of the church**: Acts is done, but after it there is little:
+  Nicaea 6, Constantine 3, Thomas in India 4, Patrick 0, and Ethiopia (30)
+  is mostly the eunuch of Acts 8, not the Ethiopian church.
+- **The Reformation**: Luther (90) and Calvin (121) appear almost only as
+  readers of verses; their lives and the events are missing. Hus 0,
+  Wycliffe 3, Anabaptists 5, Trent 12 (as readings).
+- **Faith and power**: thin throughout. Crusades 2, Henry VIII 1,
+  Bonhoeffer 1, Wilberforce 1, Martin Luther King 10 (mostly quotes).
+- **How we got our holidays, and our calendar**: Dionysius Exiguus 3, the
+  Gregorian calendar 0, Anno Domini 0. The outline below is written; the
+  research is not.
+
 ## Every path needs the same machinery first
 
 Built (6 December 2026): session ids are unique across every path, so sessions
