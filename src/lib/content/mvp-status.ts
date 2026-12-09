@@ -11,6 +11,7 @@ import "server-only";
 import { existsSync, readdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import { BOOKS, bookSlug, type BookInfo } from "@/lib/bible/books";
+import { SHEET_TYPES, sheetTypeOf, type SheetType } from "@/lib/one-sheet";
 
 const ROOT = process.cwd();
 const at = (...p: string[]) => join(ROOT, ...p);
@@ -175,6 +176,12 @@ export const COLUMNS = [
     hint: "Glossary sheets that tag this book",
   },
   {
+    id: "sheets",
+    group: "Context",
+    label: "One sheets",
+    hint: "Entries named in this book's key ideas that need a full sheet, and how many have one",
+  },
+  {
     id: "thenNow",
     group: "Context",
     label: "Then & Now",
@@ -200,7 +207,104 @@ type Scene = { summary?: string };
 type CueFile = { scenes?: Scene[] };
 type Status = { status?: string };
 
+/** A glossary entry as the one-sheet tally sees it. */
+type SheetEntry = {
+  id: string;
+  kind: string;
+  name: string;
+  type: SheetType;
+  /** Key ideas that name it, or for a theme, tag it. */
+  ideas: number;
+  /** Named in a deep dive, path or journey. */
+  quarried: boolean;
+  /** Needs the full treatment (docs/plans/one-sheets.md, Depth). */
+  needsFull: boolean;
+  /** Has a sheet with at least three sections written. */
+  filled: boolean;
+  books: Set<string>;
+};
+
+/** Named in this many key ideas, an entry needs a full sheet. */
+export const FULL_SHEET_IDEAS = 10;
+
+type RawEntry = {
+  id: string;
+  kind: string;
+  name?: string;
+  term?: string;
+  aliases?: string[];
+  forms?: string[];
+  claims?: { section?: string }[];
+  sheet?: { type?: SheetType; sections?: Record<string, unknown> };
+};
+
+let sheetCache: SheetEntry[] | undefined;
+
+/**
+ * Which glossary entries need a full one sheet, and which have one. The rule
+ * (Rob, 2026-12-09, "how are we making that determination?"): named in at
+ * least FULL_SHEET_IDEAS key ideas, or drawn on by a deep dive, a path or a
+ * journey. The rest keep the short sheet (In short, Today, In the Bible).
+ */
+export function sheetEntries(): SheetEntry[] {
+  if (sheetCache) return sheetCache;
+  const ideas = BOOKS.flatMap((b) => {
+    const slug = bookSlug(b);
+    return files("content/books", slug, "ideas").map((f) => ({
+      osis: b.osis,
+      text: readFileSync(at("content/books", slug, "ideas", f), "utf8"),
+    }));
+  });
+  const quarry = ["deep-dives", "paths", "journeys"]
+    .flatMap((d) =>
+      files("content", d).map((f) => readFileSync(at("content", d, f), "utf8")),
+    )
+    .join("\n");
+  const entries = [
+    "people",
+    "places",
+    "reference",
+    "themes",
+    "groups",
+    "beings",
+  ].flatMap((d) => folder<RawEntry>(d));
+  sheetCache = entries.map((e) => {
+    const name = e.name ?? e.term ?? e.id;
+    const names = [name, ...(e.aliases ?? e.forms ?? [])].filter(
+      (a) => typeof a === "string" && a.length > 3,
+    );
+    const esc = names.map((n) => n.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"));
+    const rx = esc.length ? new RegExp(`\\b(${esc.join("|")})\\b`) : undefined;
+    const themeTag = `"${e.id}"`;
+    const hits = ideas.filter((i) =>
+      e.kind === "theme"
+        ? /"themes"\s*:\s*\[[^\]]*/.exec(i.text)?.[0].includes(themeTag)
+        : rx?.test(i.text),
+    );
+    const sections = new Set([
+      ...Object.keys(e.sheet?.sections ?? {}),
+      ...(e.claims ?? []).flatMap((c) => (c.section ? [c.section] : [])),
+    ]);
+    const kind = ["person", "place", "theme"].includes(e.kind)
+      ? e.kind
+      : "object";
+    return {
+      id: e.id,
+      kind: e.kind,
+      name,
+      type: sheetTypeOf({ kind: kind as never, sheet: e.sheet }),
+      ideas: hits.length,
+      quarried: !!rx?.test(quarry),
+      needsFull: hits.length >= FULL_SHEET_IDEAS || !!rx?.test(quarry),
+      filled: !!e.sheet && sections.size >= 3,
+      books: new Set(hits.map((h) => h.osis)),
+    };
+  });
+  return sheetCache;
+}
+
 export function bookMatrix(): BookRow[] {
+  const sheets = sheetEntries().filter((e) => e.needsFull);
   const people = [...folder<Tagged>("people"), ...folder<Tagged>("places")];
   const reference = folder<Tagged>("reference");
   const facts = folder<Tagged>("did-you-know");
@@ -286,6 +390,13 @@ export function bookMatrix(): BookRow[] {
       map: { n: existsSync(at(...dir, "map.json")) ? 1 : 0, of: 1 },
       reception: { n: existsSync(at(...dir, "reception.json")) ? 1 : 0, of: 1 },
       people: { n: people.filter((e) => touches(e, b.osis)).length },
+      sheets: (() => {
+        const here = sheets.filter((e) => e.books.has(b.osis));
+        return {
+          n: here.filter((e) => e.filled).length,
+          of: here.length || undefined,
+        };
+      })(),
       thenNow: { n: reference.filter((e) => touches(e, b.osis)).length },
       facts: { n: facts.filter((e) => touches(e, b.osis)).length },
       gathered: {
@@ -383,6 +494,20 @@ export function mvpGoals(rows: BookRow[]): Goal[] {
       of: glossary.length,
       detail: `${folder("people").length} people, ${places.length} places, ${folder("reference").length} words; whole means a summary and a sourced claim`,
     },
+    (() => {
+      const all = sheetEntries();
+      const need = all.filter((e) => e.needsFull);
+      const types = new Set(all.filter((e) => e.filled).map((e) => e.type));
+      const missing = SHEET_TYPES.filter((t) => !types.has(t));
+      return {
+        id: "sheets",
+        title: "Full one sheets for the entries that need them",
+        done: `Every entry named in ${FULL_SHEET_IDEAS} or more key ideas, or used by a deep dive, path or journey, has a full sheet.`,
+        n: need.filter((e) => e.filled).length,
+        of: need.length,
+        detail: `Templates: ${types.size} of ${SHEET_TYPES.length} types${missing.length ? ` (still to do: ${missing.join(", ")})` : ""}. The other ${all.length - need.length} entries keep a short sheet.`,
+      };
+    })(),
     {
       id: "paths",
       title: "10 to 15 paths",
