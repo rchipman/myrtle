@@ -1,0 +1,66 @@
+{
+  "cues": [
+    {
+      "at": "1-6",
+      "to": "word:paradise"
+    },
+    {
+      "at": "7-10",
+      "to": "idea:my-grace-is-sufficient"
+    },
+    {
+      "at": "11-13",
+      "to": "thing",
+      "title": "The signs of an apostle",
+      "text": "Paul says the marks of a true apostle were done among the Corinthians: signs, wonders and miracles. Acts 18 tells of his long stay in Corinth but describes no miracles there."
+    },
+    {
+      "at": "14-21",
+      "to": "event:third-visit-coming"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-6",
+      "title": "Caught up to the third heaven",
+      "place": "corinth",
+      "cast": ["paul"],
+      "notes": [
+        {
+          "at": "2",
+          "text": "Fourteen years before this letter would place the vision in the early 40s, before the journeys of Acts 13."
+        }
+      ]
+    },
+    {
+      "at": "7-10",
+      "title": "A thorn in the flesh",
+      "place": "corinth",
+      "cast": ["paul", "jesus", "satan"],
+      "notes": [
+        {
+          "at": "8",
+          "text": "Jesus also prayed three times in Gethsemane that the cup might pass from Him (Mark 14:32-41)."
+        }
+      ]
+    },
+    {
+      "at": "11-13",
+      "title": "Not inferior to the super-apostles",
+      "place": "corinth",
+      "cast": ["paul"]
+    },
+    {
+      "at": "14-21",
+      "title": "Ready to come a third time",
+      "place": "corinth",
+      "cast": ["paul", "titus"],
+      "notes": [
+        {
+          "at": "18",
+          "text": "This may be the earlier trip when Titus began the collection, which 8:6 mentions."
+        }
+      ]
+    }
+  ]
+}

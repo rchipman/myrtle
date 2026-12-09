@@ -1,0 +1,50 @@
+{
+  "cues": [
+    {
+      "at": "1-6",
+      "to": "idea:super-apostles"
+    },
+    {
+      "at": "7-11",
+      "to": "thing",
+      "title": "Weighty letters, weak presence",
+      "text": "Some in Corinth said Paul’s letters were strong, but in person he was unimpressive and his speaking poor. Paul answers that what he writes while away, he will do when he comes."
+    },
+    {
+      "at": "12-18",
+      "to": "god"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-6",
+      "title": "Weapons that tear down strongholds",
+      "place": "corinth",
+      "cast": ["paul"],
+      "notes": [
+        {
+          "at": "1",
+          "text": "In Matthew 11:29 Jesus calls Himself “gentle and humble in heart.”"
+        }
+      ]
+    },
+    {
+      "at": "7-11",
+      "title": "Strong letters, a weak presence",
+      "place": "corinth",
+      "cast": ["paul"]
+    },
+    {
+      "at": "12-18",
+      "title": "Boast in the Lord",
+      "place": "corinth",
+      "cast": ["paul"],
+      "notes": [
+        {
+          "at": "17",
+          "text": "Paul quoted the same line from Jeremiah 9:24 in 1 Corinthians 1:31."
+        }
+      ]
+    }
+  ]
+}

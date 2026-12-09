@@ -1,0 +1,54 @@
+{
+  "id": "aroma-of-christ-quiz",
+  "idea": "aroma-of-christ",
+  "book": "2-corinthians",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What Roman picture does Paul use in 2:14?",
+      "choices": [
+        "A chariot race",
+        "A gladiator fight",
+        "A meeting of the Senate",
+        "A victory parade with captives"
+      ],
+      "answer": 3,
+      "explanation": "God “always leads us triumphantly as captives in Christ,” like a general in a triumph.",
+      "ref": "2Cor 2:14",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What does the fragrance bring to those who are being saved?",
+      "choices": ["Wealth", "Life", "Sleep", "Fear"],
+      "answer": 1,
+      "explanation": "“To the one we are an odor that brings death, to the other a fragrance that brings life.”",
+      "ref": "2Cor 2:16",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "What does Paul call the Corinthians in 3:2?",
+      "choices": ["Our crown", "Our field", "Our letter", "Our temple"],
+      "answer": 2,
+      "explanation": "“You yourselves are our letter, inscribed on our hearts.”",
+      "ref": "2Cor 3:2",
+      "page": 3
+    },
+    {
+      "id": "q4",
+      "prompt": "Which promise does “tablets of human hearts” echo?",
+      "choices": [
+        "God writing on hearts in Jeremiah and Ezekiel",
+        "Jonah preaching in Nineveh",
+        "Elijah's fire on Mount Carmel",
+        "The writing on the wall in Daniel"
+      ],
+      "answer": 0,
+      "explanation": "Ezekiel 36:26 promises a new heart, and Jeremiah 31:33 says God will write his law on hearts.",
+      "ref": "2Cor 3:3",
+      "page": 5
+    }
+  ],
+  "status": "draft"
+}

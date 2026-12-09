@@ -1,0 +1,74 @@
+{
+  "cues": [
+    {
+      "at": "1-2",
+      "to": "name:timothy"
+    },
+    {
+      "at": "3-7",
+      "to": "idea:god-of-all-comfort"
+    },
+    {
+      "at": "8-11",
+      "to": "event:hardship-in-asia"
+    },
+    {
+      "at": "12-24",
+      "to": "idea:yes-in-christ"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-2",
+      "title": "Paul and Timothy write to Corinth",
+      "place": "corinth",
+      "cast": ["paul", "timothy"],
+      "notes": [
+        {
+          "at": "1",
+          "text": "Achaia was the Roman province of southern Greece, and Corinth was its capital."
+        }
+      ]
+    },
+    {
+      "at": "3-7",
+      "title": "The God of all comfort",
+      "place": "corinth",
+      "cast": ["paul"],
+      "notes": [
+        {
+          "at": "4",
+          "text": "In the Berean Standard Bible, forms of the word “comfort” come nine times in verses 3-7."
+        }
+      ]
+    },
+    {
+      "at": "8-11",
+      "title": "Despairing of life in Asia",
+      "place": "asia",
+      "cast": ["paul"],
+      "notes": [
+        {
+          "at": "8",
+          "text": "Acts 19:23-41 tells of a riot against Paul in Ephesus, the chief city of Asia, but Paul does not say what happened here."
+        }
+      ]
+    },
+    {
+      "at": "12-24",
+      "title": "Why Paul changed his plans",
+      "place": "corinth",
+      "cast": ["paul", "timothy", "silas"],
+      "notes": [
+        {
+          "at": "19",
+          "text": "Silvanus is the longer, Latin form of Silas, who came from Macedonia to join Paul in Corinth (Acts 18:5)."
+        },
+        {
+          "at": "22",
+          "text": "The word for “pledge” was used in trade for a down payment that promised the rest would follow."
+        }
+      ]
+    }
+  ]
+}

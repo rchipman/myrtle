@@ -1,0 +1,54 @@
+{
+  "cues": [
+    {
+      "at": "1-6",
+      "to": "god"
+    },
+    {
+      "at": "7-12",
+      "to": "word:jars-of-clay"
+    },
+    {
+      "at": "13-18",
+      "to": "idea:jars-of-clay"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-6",
+      "title": "Light out of darkness",
+      "place": "corinth",
+      "cast": ["paul"],
+      "notes": [
+        {
+          "at": "6",
+          "text": "God’s first words in the Bible are “Let there be light” (Genesis 1:3)."
+        }
+      ]
+    },
+    {
+      "at": "7-12",
+      "title": "Treasure in jars of clay",
+      "place": "corinth",
+      "cast": ["paul"],
+      "notes": [
+        {
+          "at": "8",
+          "text": "Paul lists his hardships again in 6:4-10, 11:23-29 and 12:10."
+        }
+      ]
+    },
+    {
+      "at": "13-18",
+      "title": "What is unseen is eternal",
+      "place": "corinth",
+      "cast": ["paul"],
+      "notes": [
+        {
+          "at": "13",
+          "text": "“I believed, therefore I have spoken” is Psalm 116:10 as the Greek Septuagint reads it."
+        }
+      ]
+    }
+  ]
+}

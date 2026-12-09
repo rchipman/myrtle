@@ -1,0 +1,42 @@
+{
+  "cues": [
+    {
+      "at": "1-10",
+      "to": "idea:the-earthly-tent"
+    },
+    {
+      "at": "11-21",
+      "to": "idea:ambassadors-for-christ"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-10",
+      "title": "Our earthly tent",
+      "place": "corinth",
+      "cast": ["paul"],
+      "notes": [
+        {
+          "at": "1",
+          "text": "Paul made tents for a living, working beside Priscilla and Aquila in Corinth (Acts 18:3)."
+        },
+        {
+          "at": "10",
+          "text": "Paul himself had stood before Gallio at the judgment seat in Corinth (Acts 18:12)."
+        }
+      ]
+    },
+    {
+      "at": "11-21",
+      "title": "Ambassadors for Christ",
+      "place": "corinth",
+      "cast": ["paul"],
+      "notes": [
+        {
+          "at": "17",
+          "text": "Isaiah 65:17 promised new heavens and a new earth, where the former things would not be remembered."
+        }
+      ]
+    }
+  ]
+}

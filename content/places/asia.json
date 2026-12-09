@@ -1,0 +1,32 @@
+{
+  "kind": "place",
+  "id": "asia",
+  "name": "Asia",
+  "say": {
+    "respell": "AY-zhuh"
+  },
+  "original": {
+    "lang": "greek",
+    "text": "Ἀσία",
+    "translit": "Asia"
+  },
+  "placeholder": "place-roman",
+  "summary": "The Roman province of Asia, on the west coast of today's Turkey, with Ephesus as its leading city. In the New Testament “Asia” means this province, not the continent.",
+  "claims": [
+    {
+      "text": "Paul tells the Corinthians that in the province of Asia he was under a burden so heavy that he despaired even of life.",
+      "certainty": "scripture",
+      "refs": ["2Cor 1:8-9"]
+    },
+    {
+      "text": "Paul taught in Ephesus for two years, so that everyone who lived in Asia heard the word of the Lord.",
+      "certainty": "scripture",
+      "refs": ["Acts 19:10"]
+    }
+  ],
+  "tags": {
+    "passages": ["Acts 19:10", "2Cor 1:8"],
+    "places": ["ephesus"]
+  },
+  "status": "draft"
+}

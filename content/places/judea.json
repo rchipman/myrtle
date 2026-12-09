@@ -1,0 +1,38 @@
+{
+  "kind": "place",
+  "id": "judea",
+  "name": "Judea",
+  "say": {
+    "respell": "joo-DEE-uh"
+  },
+  "original": {
+    "lang": "greek",
+    "text": "Ἰουδαία",
+    "translit": "Ioudaia"
+  },
+  "placeholder": "place-roman",
+  "summary": "The land around Jerusalem in the south of Israel, the old territory of the tribe of Judah. In Paul's day it was ruled by Rome, and its churches were poor.",
+  "claims": [
+    {
+      "text": "Paul planned to be sent on his way to Judea by the Corinthians after visiting them twice.",
+      "certainty": "scripture",
+      "refs": ["2Cor 1:16"]
+    },
+    {
+      "text": "Paul prayed to be rescued from the unbelievers in Judea and that his service in Jerusalem would be welcomed by the saints there.",
+      "certainty": "scripture",
+      "refs": ["Rom 15:31"]
+    }
+  ],
+  "tags": {
+    "passages": ["2Cor 1:16", "Rom 15:31"],
+    "places": ["jerusalem"]
+  },
+  "location": {
+    "lat": 31.776667,
+    "lon": 35.234167,
+    "confidence": "certain",
+    "sources": ["openbible-geocoding"]
+  },
+  "status": "draft"
+}

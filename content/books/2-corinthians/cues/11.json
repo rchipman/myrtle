@@ -1,0 +1,86 @@
+{
+  "cues": [
+    {
+      "at": "1-6",
+      "to": "name:eve"
+    },
+    {
+      "at": "7-15",
+      "to": "idea:super-apostles"
+    },
+    {
+      "at": "16-21",
+      "to": "thing",
+      "title": "Speaking as a fool",
+      "text": "Paul takes up the part of a fool to answer rivals who boast. He says boasting is foolish, then does it to show what real service looks like."
+    },
+    {
+      "at": "22-29",
+      "to": "word:forty-lashes-minus-one"
+    },
+    {
+      "at": "30-33",
+      "to": "event:basket-escape-damascus"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-6",
+      "title": "A pure bride for Christ",
+      "place": "corinth",
+      "cast": ["paul", "eve"],
+      "notes": [
+        {
+          "at": "3",
+          "text": "In Genesis 3:13 Eve gives her own account: the serpent deceived her, and she ate."
+        }
+      ]
+    },
+    {
+      "at": "7-15",
+      "title": "Preaching free of charge",
+      "place": "corinth",
+      "cast": ["paul", "satan"],
+      "notes": [
+        {
+          "at": "9",
+          "text": "Philippians 4:15-16 says the church at Philippi sent Paul help more than once."
+        }
+      ]
+    },
+    {
+      "at": "16-21",
+      "title": "A fool’s boast",
+      "place": "corinth",
+      "cast": ["paul"]
+    },
+    {
+      "at": "22-29",
+      "title": "Hebrews, Israelites, sons of Abraham",
+      "place": "corinth",
+      "cast": ["paul"],
+      "notes": [
+        {
+          "at": "25",
+          "text": "Acts 14:19 tells how Paul was stoned at Lystra and left for dead."
+        },
+        {
+          "at": "25",
+          "text": "The shipwreck at Malta in Acts 27 came years later, so it is not one of these three."
+        }
+      ]
+    },
+    {
+      "at": "30-33",
+      "title": "Escape from Damascus",
+      "place": "damascus",
+      "cast": ["paul", "aretas"],
+      "notes": [
+        {
+          "at": "32",
+          "text": "Acts 9:23-25 tells the same escape, but says the plot came from Jews in the city."
+        }
+      ]
+    }
+  ]
+}

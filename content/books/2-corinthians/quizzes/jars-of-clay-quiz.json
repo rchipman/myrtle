@@ -1,0 +1,64 @@
+{
+  "id": "jars-of-clay-quiz",
+  "idea": "jars-of-clay",
+  "book": "2-corinthians",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Which words from creation does Paul quote in 4:6?",
+      "choices": [
+        "“Let light shine out of darkness”",
+        "“Let the earth bring forth grass”",
+        "“It is not good for the man to be alone”",
+        "“Be fruitful and multiply”"
+      ],
+      "answer": 0,
+      "explanation": "“For God, who said, ‘Let light shine out of darkness,’ made His light shine in our hearts.”",
+      "ref": "2Cor 4:6",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What does Paul say the treasure is kept in?",
+      "choices": [
+        "Boxes of cedar",
+        "Chests of gold",
+        "Jars of clay",
+        "Leather bags"
+      ],
+      "answer": 2,
+      "explanation": "“Now we have this treasure in jars of clay.”",
+      "ref": "2Cor 4:7",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "How does Paul describe his troubles, compared with the glory to come?",
+      "choices": [
+        "Heavy and endless",
+        "Light and momentary",
+        "Deserved and fair",
+        "Secret and shameful"
+      ],
+      "answer": 1,
+      "explanation": "“For our light and momentary affliction is producing for us an eternal weight of glory.”",
+      "ref": "2Cor 4:17",
+      "page": 3
+    },
+    {
+      "id": "q4",
+      "prompt": "Which story did John Gill connect with the jars of clay?",
+      "choices": [
+        "Elijah filling jars with water",
+        "The widow's jar of oil",
+        "The water jars at Cana",
+        "Gideon's men breaking jars to show their torches"
+      ],
+      "answer": 3,
+      "explanation": "Gideon's men hid torches in jars and broke them in Judges 7.",
+      "ref": "2Cor 4:7",
+      "page": 5
+    }
+  ],
+  "status": "draft"
+}

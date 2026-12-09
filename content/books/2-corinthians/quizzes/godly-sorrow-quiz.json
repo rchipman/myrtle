@@ -1,0 +1,54 @@
+{
+  "id": "godly-sorrow-quiz",
+  "idea": "godly-sorrow",
+  "book": "2-corinthians",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Who comforted Paul by arriving in Macedonia?",
+      "choices": ["Timothy", "Apollos", "Barnabas", "Titus"],
+      "answer": 3,
+      "explanation": "“God, who comforts the downcast, comforted us by the arrival of Titus.”",
+      "ref": "2Cor 7:6",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "According to Paul, what does godly sorrow bring?",
+      "choices": [
+        "Death",
+        "Shame that never ends",
+        "Repentance that leads to salvation",
+        "Anger at others"
+      ],
+      "answer": 2,
+      "explanation": "“Godly sorrow brings repentance that leads to salvation without regret.”",
+      "ref": "2Cor 7:10",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "How does Paul end chapter 7?",
+      "choices": [
+        "He has complete confidence in them",
+        "He will never visit again",
+        "He regrets ever meeting them",
+        "He hands them over to Titus for judgment"
+      ],
+      "answer": 0,
+      "explanation": "“I rejoice that I can have complete confidence in you.”",
+      "ref": "2Cor 7:16",
+      "page": 3
+    },
+    {
+      "id": "q4",
+      "prompt": "Which city does Easton's Bible Dictionary suggest Paul wrote from?",
+      "choices": ["Rome", "Philippi", "Antioch", "Jerusalem"],
+      "answer": 1,
+      "explanation": "Easton suggests Philippi, or perhaps Thessalonica, both in Macedonia.",
+      "ref": "2Cor 7:5",
+      "page": 4
+    }
+  ],
+  "status": "draft"
+}

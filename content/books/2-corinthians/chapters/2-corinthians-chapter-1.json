@@ -1,0 +1,37 @@
+{
+  "id": "2-corinthians-chapter-1",
+  "book": "2-corinthians",
+  "chapter": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Who sends this letter along with Paul?",
+      "choices": ["Timothy", "Silas", "Apollos", "Sosthenes"],
+      "answer": 0,
+      "explanation": "“Paul, an apostle of Christ Jesus by the will of God, and Timothy our brother.”",
+      "ref": "2Cor 1:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "Where did Paul face hardships so heavy that he despaired of life?",
+      "choices": [
+        "The island of Cyprus",
+        "The city of Rome",
+        "The province of Asia",
+        "The region of Galatia"
+      ],
+      "answer": 2,
+      "explanation": "“The hardships we encountered in the province of Asia.”",
+      "ref": "2Cor 1:8"
+    },
+    {
+      "id": "q3",
+      "prompt": "What does Paul say God put in believers' hearts as a pledge of what is to come?",
+      "choices": ["His law", "His Spirit", "A new name", "A golden seal"],
+      "answer": 1,
+      "explanation": "He “put His Spirit in our hearts as a pledge of what is to come.”",
+      "ref": "2Cor 1:22"
+    }
+  ],
+  "status": "draft"
+}

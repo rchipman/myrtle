@@ -1,0 +1,59 @@
+{
+  "id": "the-earthly-tent-quiz",
+  "idea": "the-earthly-tent",
+  "book": "2-corinthians",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What does Paul call the human body in 5:1?",
+      "choices": [
+        "A temple of stone",
+        "A ship on the sea",
+        "The earthly tent we live in",
+        "A garment of skins"
+      ],
+      "answer": 2,
+      "explanation": "“For we know that if the earthly tent we live in is dismantled, we have a building from God.”",
+      "ref": "2Cor 5:1",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "Complete Paul's saying: “For we walk by faith, not by…”",
+      "choices": ["law", "works", "fear", "sight"],
+      "answer": 3,
+      "explanation": "“For we walk by faith, not by sight.”",
+      "ref": "2Cor 5:7",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "Before what must everyone appear, according to 5:10?",
+      "choices": [
+        "The judgment seat of Christ",
+        "The council in Jerusalem",
+        "The throne of Caesar",
+        "The gate of Corinth"
+      ],
+      "answer": 0,
+      "explanation": "“For we must all appear before the judgment seat of Christ.”",
+      "ref": "2Cor 5:10",
+      "page": 3
+    },
+    {
+      "id": "q4",
+      "prompt": "Which church teaches that the dead sleep without awareness until the resurrection?",
+      "choices": [
+        "The Catholic Church",
+        "The Seventh-day Adventist Church",
+        "The Eastern Orthodox Church",
+        "Most Reformed churches"
+      ],
+      "answer": 1,
+      "explanation": "Adventists call death an unconscious state until the resurrection.",
+      "ref": "2Cor 5:6-8",
+      "page": 4
+    }
+  ],
+  "status": "draft"
+}

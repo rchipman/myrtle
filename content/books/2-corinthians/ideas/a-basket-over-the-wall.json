@@ -1,0 +1,81 @@
+{
+  "id": "a-basket-over-the-wall",
+  "book": "2-corinthians",
+  "arc": "pauls-defence",
+  "order": 12,
+  "title": "A basket over the wall",
+  "body": [
+    "Paul hates boasting, but the Corinthians have been impressed by rivals who boast. So he plays the fool for a moment. If they boast of being Hebrews, Israelites and descendants of Abraham, “So am I,” he says three times. If they claim to be servants of Christ, he can claim more, and he tells what being a servant has cost him.",
+    "Five times he received thirty-nine lashes from synagogue courts, one less than the forty the law of Moses allowed. Three times he was beaten with rods, a Roman punishment. Once he was stoned, and three times he was shipwrecked, once spending a night and a day in the open sea. He faced danger from rivers and robbers, hunger, cold and sleepless nights, and every day the weight of caring for all the churches.",
+    "At the high point of his boast, Paul tells a story that makes him look anything but heroic. In Damascus, the governor under King Aretas guarded the city to arrest him, and Paul was “lowered in a basket through a window in the wall.” He boasts of the things that show his weakness. Acts 9:25 tells the same escape, though there it is Jewish opponents who watch the city gates."
+  ],
+  "heads": ["What it cost", "Down the wall"],
+  "verses": ["2Cor 11:16-23", "2Cor 11:24-29", "2Cor 11:30-33"],
+  "deeper": [
+    "Only a few of these hardships appear in Acts. Acts tells of a stoning at Lystra (14:19), a beating with rods at Philippi (16:22-23), and some imprisonments. It never mentions the five floggings, and the famous shipwreck on Malta (Acts 27) came after this letter. The historian Paula Fredriksen notes that Paul's troubles came from many sides: Jewish, Gentile, Roman, and even “false brothers.”",
+    "Aretas IV ruled the Nabataean kingdom from Petra from about 9 BC until about the year 40. Why his officer had power in Damascus is unclear. Some think Aretas held the city for a short time; others think the officer was simply the leader of the Nabataean community there. In Damascus today, Christians point to Bab Kisan, an old city gate, as the place of the escape. A chapel to Saint Paul was built into it in 1939."
+  ],
+  "quotes": [
+    {
+      "ref": "2Cor 11:24-25",
+      "translation": "BSB",
+      "text": "Five times I received from the Jews the forty lashes minus one. Three times I was beaten with rods, once I was stoned, three times I was shipwrecked. I spent a night and a day in the open sea."
+    },
+    {
+      "ref": "2Cor 11:30",
+      "translation": "BSB",
+      "text": "If I must boast, I will boast of the things that show my weakness."
+    },
+    {
+      "ref": "2Cor 11:32-33",
+      "translation": "BSB",
+      "text": "In Damascus, the governor under King Aretas secured the city of the Damascenes in order to arrest me. But I was lowered in a basket through a window in the wall and escaped his grasp."
+    }
+  ],
+  "whereToRead": ["2Cor 11:16-33", "Acts 9:23-25", "Deut 25:1-3"],
+  "claims": [
+    {
+      "text": "Paul says he received the forty lashes minus one five times.",
+      "certainty": "scripture",
+      "refs": ["2Cor 11:24", "Deut 25:3"]
+    },
+    {
+      "text": "Why an officer of King Aretas controlled Damascus is debated.",
+      "certainty": "debated",
+      "sources": ["wikipedia-aretas-iv"],
+      "positions": [
+        {
+          "label": "Aretas held Damascus",
+          "text": "Aretas IV may have controlled Damascus for a time near the end of his reign.",
+          "sources": ["wikipedia-aretas-iv"]
+        },
+        {
+          "label": "A leader of the Nabataeans in the city",
+          "text": "The “governor” may have been the head of the Nabataean community in Damascus, not its ruler.",
+          "sources": ["wikipedia-aretas-iv", "wikipedia-nabataean-kingdom"]
+        }
+      ]
+    },
+    {
+      "text": "Tradition places Paul's escape at Bab Kisan, a gate of Damascus, where the Chapel of Saint Paul now stands.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-bab-kisan", "wikipedia-chapel-of-saint-paul"]
+    },
+    {
+      "text": "Paula Fredriksen argues that Paul's list of sufferings shows his troubles came from varied sources.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-2-corinthians-11"]
+    }
+  ],
+  "tags": {
+    "passages": ["2Cor 11:16-33", "Acts 9:23-25"],
+    "people": ["paul", "aretas", "abraham"],
+    "places": ["damascus"],
+    "themes": ["faith"]
+  },
+  "card": {
+    "summary": "Pressed to boast, Paul lists his beatings, shipwrecks and dangers, then ends with being let down a city wall in a basket.",
+    "quote": 1
+  },
+  "status": "draft"
+}

@@ -1,0 +1,64 @@
+{
+  "id": "super-apostles-quiz",
+  "idea": "super-apostles",
+  "book": "2-corinthians",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What does Paul say he takes captive to obey Christ?",
+      "choices": [
+        "Every thought",
+        "Every city",
+        "Every enemy soldier",
+        "Every false teacher"
+      ],
+      "answer": 0,
+      "explanation": "Paul says “we take captive every thought to make it obedient to Christ.”",
+      "ref": "2Cor 10:5",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What did some say about Paul's letters?",
+      "choices": [
+        "They were too short",
+        "They were written by Timothy",
+        "They were weighty and forceful",
+        "They were full of jokes"
+      ],
+      "answer": 2,
+      "explanation": "“His letters are weighty and forceful, but his physical presence is unimpressive.”",
+      "ref": "2Cor 10:10",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "What does Paul say Satan masquerades as?",
+      "choices": [
+        "A roaring lion",
+        "A good shepherd",
+        "A king of Babylon",
+        "An angel of light"
+      ],
+      "answer": 3,
+      "explanation": "“And no wonder, for Satan himself masquerades as an angel of light.”",
+      "ref": "2Cor 11:14",
+      "page": 3
+    },
+    {
+      "id": "q4",
+      "prompt": "Whom did Chrysostom think Paul meant by the “super-apostles”?",
+      "choices": [
+        "Roman officials in Corinth",
+        "Leading apostles such as Peter, James and John",
+        "Greek philosophers",
+        "Followers of John the Baptist"
+      ],
+      "answer": 1,
+      "explanation": "Chrysostom and many older readers took them to be the chief apostles.",
+      "ref": "2Cor 11:5",
+      "page": 4
+    }
+  ],
+  "status": "draft"
+}

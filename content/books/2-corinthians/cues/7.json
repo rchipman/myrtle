@@ -1,0 +1,64 @@
+{
+  "cues": [
+    {
+      "at": "1",
+      "to": "idea:do-not-be-yoked"
+    },
+    {
+      "at": "2-4",
+      "to": "thing",
+      "title": "Wronged no one",
+      "text": "Paul says he has wronged no one, corrupted no one and exploited no one. He seems to answer a charge, perhaps over money, that comes up again in 12:16-18."
+    },
+    {
+      "at": "5-7",
+      "to": "event:titus-arrives-in-macedonia"
+    },
+    {
+      "at": "8-12",
+      "to": "idea:godly-sorrow"
+    },
+    {
+      "at": "13-16",
+      "to": "name:titus"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-4",
+      "title": "Make room for us",
+      "place": "corinth",
+      "cast": ["paul"]
+    },
+    {
+      "at": "5-7",
+      "title": "Comfort in Macedonia",
+      "place": "macedonia",
+      "cast": ["paul", "titus"],
+      "notes": [
+        {
+          "at": "5",
+          "text": "Paul had been beaten and jailed in Philippi, a city of Macedonia, on his first visit (Acts 16:19-24)."
+        }
+      ]
+    },
+    {
+      "at": "8-12",
+      "title": "Sorrow that leads to repentance",
+      "place": "corinth",
+      "cast": ["paul"]
+    },
+    {
+      "at": "13-16",
+      "title": "The joy of Titus",
+      "place": "corinth",
+      "cast": ["paul", "titus"],
+      "notes": [
+        {
+          "at": "15",
+          "text": "Paul used the same words, “fear and trembling,” of his own first arrival in Corinth (1 Corinthians 2:3)."
+        }
+      ]
+    }
+  ]
+}

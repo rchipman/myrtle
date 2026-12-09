@@ -1,0 +1,66 @@
+{
+  "cues": [
+    {
+      "at": "1-4",
+      "to": "event:painful-visit"
+    },
+    {
+      "at": "5-11",
+      "to": "thing",
+      "title": "Forgive and comfort him",
+      "text": "Paul asks the church to forgive the man who caused grief, since the punishment the majority gave him is enough. He never names the man, and readers have long asked whether he is the man of 1 Corinthians 5."
+    },
+    {
+      "at": "12-13",
+      "to": "event:no-titus-at-troas"
+    },
+    {
+      "at": "14-17",
+      "to": "word:triumph"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-4",
+      "title": "A letter written in tears",
+      "place": "corinth",
+      "cast": ["paul"],
+      "notes": [
+        {
+          "at": "4",
+          "text": "The letter Paul wrote “with many tears” is lost, unless part of it survives in chapters 10-13."
+        }
+      ]
+    },
+    {
+      "at": "5-11",
+      "title": "Reaffirm your love",
+      "place": "corinth",
+      "cast": ["paul", "satan"]
+    },
+    {
+      "at": "12-13",
+      "title": "No peace in Troas",
+      "place": "troas",
+      "cast": ["paul", "titus"],
+      "notes": [
+        {
+          "at": "12",
+          "text": "Troas was the port where Paul once saw a vision of a man of Macedonia begging for help (Acts 16:8-10)."
+        }
+      ]
+    },
+    {
+      "at": "14-17",
+      "title": "The fragrance of Christ",
+      "place": "corinth",
+      "cast": ["paul"],
+      "notes": [
+        {
+          "at": "16",
+          "text": "Paul answers his own question, “Who is equal to such a task?”, in 3:5: his ability comes from God."
+        }
+      ]
+    }
+  ]
+}

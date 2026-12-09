@@ -1,0 +1,56 @@
+{
+  "cues": [
+    {
+      "at": "1-7",
+      "to": "idea:the-cheerful-giver"
+    },
+    {
+      "at": "8-15",
+      "to": "thing",
+      "title": "Manna in the wilderness",
+      "text": "In verse 15 Paul quotes Exodus 16:18, about Israel gathering manna in the desert. Whoever gathered much had nothing left over, and whoever gathered little had enough."
+    },
+    {
+      "at": "16-24",
+      "to": "event:titus-sent-to-corinth"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-7",
+      "title": "Generous in deep poverty",
+      "place": "macedonia",
+      "cast": ["paul"],
+      "notes": [
+        {
+          "at": "1",
+          "text": "The churches of Macedonia included Philippi, Thessalonica and Berea (Acts 16-17)."
+        }
+      ]
+    },
+    {
+      "at": "8-15",
+      "title": "He became poor",
+      "place": "corinth",
+      "cast": ["paul", "jesus"],
+      "notes": [
+        {
+          "at": "9",
+          "text": "Philippians 2:6-8 tells the same story of Christ, who emptied Himself and took the nature of a servant."
+        }
+      ]
+    },
+    {
+      "at": "16-24",
+      "title": "Titus and the brothers",
+      "place": "corinth",
+      "cast": ["paul", "titus"],
+      "notes": [
+        {
+          "at": "18",
+          "text": "Some early writers guessed this brother was Luke, but Paul never gives his name."
+        }
+      ]
+    }
+  ]
+}

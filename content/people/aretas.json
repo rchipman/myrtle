@@ -1,0 +1,50 @@
+{
+  "kind": "person",
+  "id": "aretas",
+  "name": "Aretas",
+  "say": {
+    "respell": "AIR-uh-tus"
+  },
+  "original": {
+    "lang": "greek",
+    "text": "Ἀρέτας",
+    "translit": "Haretas"
+  },
+  "placeholder": "man-first-century",
+  "summary": "Aretas IV, king of the Nabataeans, the Arab kingdom whose capital was Petra. Paul says the governor under King Aretas tried to arrest him in Damascus, and he escaped in a basket.",
+  "claims": [
+    {
+      "text": "In Damascus, the governor under King Aretas guarded the city to arrest Paul, but Paul was let down in a basket through a window in the wall.",
+      "certainty": "scripture",
+      "refs": ["2Cor 11:32-33"]
+    },
+    {
+      "text": "Aretas IV ruled the Nabataeans from about 9 BC to AD 40, from his capital at Petra. His daughter was the first wife of Herod Antipas, who divorced her, and Aretas later defeated Herod's army.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-aretas-iv", "wikipedia-nabataean-kingdom"]
+    },
+    {
+      "text": "How Aretas's officer came to hold power in Damascus is debated.",
+      "certainty": "debated",
+      "sources": ["wikipedia-aretas-iv"],
+      "positions": [
+        {
+          "label": "Aretas held the city",
+          "text": "Several historians propose that Aretas briefly took control of Damascus after AD 37, so his governor ran the city.",
+          "sources": ["wikipedia-aretas-iv"]
+        },
+        {
+          "label": "A leader of the Nabataeans in town",
+          "text": "Others think the officer led the Nabataean community living in Damascus, not the whole city, and watched the gates from outside.",
+          "sources": ["wikipedia-aretas-iv"]
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "passages": ["2Cor 11:32-33"],
+    "people": ["paul", "herod-antipas"],
+    "places": ["damascus"]
+  },
+  "status": "draft"
+}

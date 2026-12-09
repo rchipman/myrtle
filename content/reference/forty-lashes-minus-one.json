@@ -1,0 +1,25 @@
+{
+  "id": "forty-lashes-minus-one",
+  "kind": "custom",
+  "term": "forty lashes minus one",
+  "forms": ["forty lashes"],
+  "summary": "A synagogue punishment of thirty-nine strokes. The law set forty as the most, so judges stopped one short.",
+  "body": [
+    "The law of Moses allowed a judge to have a guilty man beaten, but never more than forty strokes, so that he would not be shamed (Deuteronomy 25:3). Later Jewish law set the count at thirty-nine, one less than the limit, so no one would go over it by mistake.",
+    "Paul says that five times he received “the forty lashes minus one” from Jewish courts (2 Corinthians 11:24). It shows he kept going to synagogues and accepting their discipline, even while they punished him for preaching about Jesus. Courts today do not whip people in most countries."
+  ],
+  "refs": ["2 Cor 11:24", "Deut 25:3"],
+  "claims": [
+    {
+      "text": "Deuteronomy limits a court beating to forty strokes.",
+      "certainty": "scripture",
+      "refs": ["Deut 25:3"]
+    },
+    {
+      "text": "The Mishnah sets the number of lashes at forty less one, reading Deuteronomy 25:2-3 together.",
+      "certainty": "consensus",
+      "sources": ["mishnah-makkot-3-10"]
+    }
+  ],
+  "status": "draft"
+}

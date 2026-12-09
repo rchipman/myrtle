@@ -1,0 +1,62 @@
+{
+  "cues": [
+    {
+      "at": "1-2",
+      "to": "god"
+    },
+    {
+      "at": "3-13",
+      "to": "idea:ambassadors-for-christ"
+    },
+    {
+      "at": "14-16",
+      "to": "word:unequally-yoked"
+    },
+    {
+      "at": "17-18",
+      "to": "idea:do-not-be-yoked"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-2",
+      "title": "Now is the day of salvation",
+      "place": "corinth",
+      "cast": ["paul"],
+      "notes": [
+        {
+          "at": "2",
+          "text": "Paul quotes Isaiah 49:8, a promise God makes to His servant."
+        }
+      ]
+    },
+    {
+      "at": "3-13",
+      "title": "Servants of God in every way",
+      "place": "corinth",
+      "cast": ["paul"],
+      "notes": [
+        {
+          "at": "5",
+          "text": "Acts 16:22-24 tells how Paul and Silas were beaten and put in the stocks at Philippi."
+        }
+      ]
+    },
+    {
+      "at": "14-18",
+      "title": "Do not be unequally yoked",
+      "place": "corinth",
+      "cast": ["paul"],
+      "notes": [
+        {
+          "at": "15",
+          "text": "Belial, a Hebrew word for worthlessness, was used as a name for Satan in Jewish writings of the time, such as the Dead Sea Scrolls."
+        },
+        {
+          "at": "16",
+          "text": "Paul joins God’s promises in Leviticus 26:12 and Ezekiel 37:27: I will be their God, and they will be My people."
+        }
+      ]
+    }
+  ]
+}

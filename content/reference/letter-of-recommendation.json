@@ -1,0 +1,25 @@
+{
+  "id": "letter-of-recommendation",
+  "kind": "custom",
+  "term": "letter of recommendation",
+  "forms": ["letters of recommendation"],
+  "summary": "A letter a traveler carried to show a church who he was and that someone they trusted vouched for him.",
+  "body": [
+    "With no ID cards or phones, a traveler carried a letter from people the host already knew. The believers in Ephesus wrote to the church in Achaia to welcome Apollos (Acts 18:27), and Paul commends Phoebe to the church in Rome (Romans 16:1-2).",
+    "Paul's rivals in Corinth came with such letters. Paul says he needs none: the Corinthians themselves are his letter, written on hearts by the Spirit (2 Corinthians 3:1-3). Job seekers and students still ask for letters of recommendation today."
+  ],
+  "refs": ["2 Cor 3:1", "Acts 18:27", "Rom 16:1-2"],
+  "claims": [
+    {
+      "text": "The believers in Ephesus wrote to welcome Apollos in Achaia, and Paul commends Phoebe to the Romans.",
+      "certainty": "scripture",
+      "refs": ["Acts 18:27", "Rom 16:1-2"]
+    },
+    {
+      "text": "Paul says the Corinthians themselves are his letter of recommendation.",
+      "certainty": "scripture",
+      "refs": ["2 Cor 3:1-3"]
+    }
+  ],
+  "status": "draft"
+}

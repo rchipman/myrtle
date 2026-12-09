@@ -1,0 +1,59 @@
+{
+  "id": "the-cheerful-giver-quiz",
+  "idea": "the-cheerful-giver",
+  "book": "2-corinthians",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Which churches does Paul hold up as an example of generous giving?",
+      "choices": [
+        "The churches of Macedonia",
+        "The churches of Galatia",
+        "The church in Rome",
+        "The church in Antioch"
+      ],
+      "answer": 0,
+      "explanation": "Paul wants them to know “about the grace that God has given the churches of Macedonia.”",
+      "ref": "2Cor 8:1-2",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "Which wilderness story does Paul use to explain equality?",
+      "choices": [
+        "The golden calf",
+        "Water from the rock",
+        "The bronze serpent",
+        "The gathering of manna"
+      ],
+      "answer": 3,
+      "explanation": "“He who gathered much had no excess, and he who gathered little had no shortfall.”",
+      "ref": "2Cor 8:15",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "What kind of giver does God love?",
+      "choices": [
+        "A secret giver",
+        "A cheerful giver",
+        "A wealthy giver",
+        "A regular giver"
+      ],
+      "answer": 1,
+      "explanation": "“For God loves a cheerful giver.”",
+      "ref": "2Cor 9:7",
+      "page": 3
+    },
+    {
+      "id": "q4",
+      "prompt": "Whom did Chrysostom and Jerome think “the brother” of 8:18 was?",
+      "choices": ["Peter", "Mark", "Luke", "Apollos"],
+      "answer": 2,
+      "explanation": "Several early writers guessed Luke, though Paul does not name him.",
+      "ref": "2Cor 8:18",
+      "page": 5
+    }
+  ],
+  "status": "draft"
+}

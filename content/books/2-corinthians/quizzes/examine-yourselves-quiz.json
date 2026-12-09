@@ -1,0 +1,59 @@
+{
+  "id": "examine-yourselves-quiz",
+  "idea": "examine-yourselves",
+  "book": "2-corinthians",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Why does Paul say he will not be a burden to the Corinthians?",
+      "choices": [
+        "He wants them, not their possessions",
+        "He has become rich",
+        "Titus will pay his costs",
+        "The law forbids it"
+      ],
+      "answer": 0,
+      "explanation": "“I am not seeking your possessions, but you.”",
+      "ref": "2Cor 12:14",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What does Paul tell the Corinthians to examine?",
+      "choices": [
+        "Their leaders",
+        "The other churches",
+        "The super-apostles",
+        "Themselves"
+      ],
+      "answer": 3,
+      "explanation": "“Examine yourselves to see whether you are in the faith.”",
+      "ref": "2Cor 13:5",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "How does Paul ask them to greet one another?",
+      "choices": [
+        "With a bow",
+        "With a holy kiss",
+        "With a raised hand",
+        "With a shout of Amen"
+      ],
+      "answer": 1,
+      "explanation": "“Greet one another with a holy kiss.”",
+      "ref": "2Cor 13:12",
+      "page": 3
+    },
+    {
+      "id": "q4",
+      "prompt": "What is 2 Corinthians 13:14 often called?",
+      "choices": ["The Gloria", "The Shema", "The Grace", "The Creed"],
+      "answer": 2,
+      "explanation": "It is known as the Grace and closes many services.",
+      "ref": "2Cor 13:14",
+      "page": 4
+    }
+  ],
+  "status": "draft"
+}

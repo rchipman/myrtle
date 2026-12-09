@@ -1,0 +1,113 @@
+{
+  "id": "2-corinthians",
+  "osis": "2Cor",
+  "title": "2 Corinthians",
+  "bigIdea": "Paul writes to a church that has hurt him. He opens his heart about suffering and comfort, asks for a generous gift, and boasts only in his weakness, where God's power shows.",
+  "genre": "letters",
+  "context": {
+    "author": {
+      "text": "Paul wrote 2 Corinthians, naming Timothy as his co-sender. Few scholars doubt that Paul wrote it, though they debate whether it was first one letter or several.",
+      "certainty": "consensus",
+      "refs": ["2Cor 1:1", "2Cor 10:1"],
+      "sources": ["wikipedia-second-epistle-to-the-corinthians"]
+    },
+    "audience": {
+      "text": "Paul writes “to the church of God in Corinth, together with all the saints throughout Achaia”, the church he had founded and visited since.",
+      "certainty": "scripture",
+      "refs": ["2Cor 1:1", "2Cor 10:14"]
+    },
+    "setting": {
+      "text": "Paul had left Asia after a crushing hardship, failed to find Titus at Troas, and crossed to Macedonia. There Titus met him with good news from Corinth, and Paul wrote this letter before his third visit.",
+      "certainty": "scripture",
+      "refs": ["2Cor 1:8", "2Cor 2:12-13", "2Cor 7:5-7", "2Cor 13:1"]
+    },
+    "date": {
+      "text": "The letter is usually dated to about AD 55 to 57, written in Macedonia, perhaps at Philippi or Thessalonica, after Paul left Ephesus.",
+      "certainty": "consensus",
+      "sources": [
+        "wikipedia-second-epistle-to-the-corinthians",
+        "wikipedia-2-corinthians-1"
+      ]
+    },
+    "manuscripts": {
+      "text": "The oldest surviving copy of 2 Corinthians is in Papyrus 46, a book of Paul's letters dated to about AD 200. The oldest complete copies are in Codex Vaticanus and Codex Sinaiticus, from the fourth century.",
+      "certainty": "consensus",
+      "sources": [
+        "wikipedia-2-corinthians-1",
+        "wikipedia-papyrus-46",
+        "wikipedia-codex-sinaiticus",
+        "wikipedia-codex-vaticanus"
+      ]
+    }
+  },
+  "storyPlace": "early-church",
+  "readingMinutes": 28,
+  "arcs": [
+    {
+      "id": "comfort-and-changed-plans",
+      "title": "Comfort and changed plans",
+      "range": "2Cor 1:1-2:13",
+      "summary": "Paul has nearly died in Asia and has hurt the Corinthians with a hard letter. He praises the God of all comfort, explains why he did not come, and asks them to forgive the man who wronged them."
+    },
+    {
+      "id": "new-covenant-ministry",
+      "title": "Treasure in jars of clay",
+      "range": "2Cor 2:14-7:16",
+      "summary": "Paul describes his work as a minister of a new covenant: open-faced, worn down, never crushed. He begs the church to be reconciled to God and to him, and rejoices when Titus brings good news."
+    },
+    {
+      "id": "the-collection",
+      "title": "The gift for Jerusalem",
+      "range": "2Cor 8-9",
+      "summary": "The poor churches of Macedonia have given more than they could. Paul urges Corinth to finish its gift for the believers in Jerusalem, because God loves a cheerful giver."
+    },
+    {
+      "id": "pauls-defence",
+      "title": "Strong in weakness",
+      "range": "2Cor 10-13",
+      "summary": "Rival teachers have charmed the church. Paul answers them as a fool would, boasting of beatings, shipwrecks and a basket over a wall, and of a thorn God would not take away."
+    }
+  ],
+  "tags": {
+    "passages": ["2Cor 1-13"],
+    "people": [
+      "paul",
+      "timothy",
+      "titus",
+      "silas",
+      "moses",
+      "eve",
+      "abraham",
+      "satan",
+      "aretas",
+      "jesus"
+    ],
+    "places": [
+      "corinth",
+      "achaia",
+      "macedonia",
+      "asia",
+      "troas",
+      "damascus",
+      "judea"
+    ],
+    "themes": [
+      "grace",
+      "forgiveness",
+      "covenant",
+      "hope",
+      "resurrection",
+      "love",
+      "faith",
+      "redemption"
+    ],
+    "time": {
+      "from": 55,
+      "to": 57,
+      "certainty": "consensus",
+      "sources": ["wikipedia-second-epistle-to-the-corinthians"],
+      "note": "The mid-50s AD, written in Macedonia."
+    }
+  },
+  "status": "draft"
+}

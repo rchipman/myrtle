@@ -1,0 +1,58 @@
+{
+  "cues": [
+    {
+      "at": "1-3",
+      "to": "word:letter-of-recommendation"
+    },
+    {
+      "at": "4-6",
+      "to": "idea:aroma-of-christ"
+    },
+    {
+      "at": "7-18",
+      "to": "idea:the-veil-removed"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-3",
+      "title": "A letter written on hearts",
+      "place": "corinth",
+      "cast": ["paul"],
+      "notes": [
+        {
+          "at": "3",
+          "text": "Tablets of stone recall the Ten Commandments, and a heart of flesh recalls the promise of Ezekiel 36:26."
+        }
+      ]
+    },
+    {
+      "at": "4-6",
+      "title": "Servants of a new covenant",
+      "place": "corinth",
+      "cast": ["paul"],
+      "notes": [
+        {
+          "at": "6",
+          "text": "Jeremiah 31:31-34 promised a new covenant, with God’s law written on the heart."
+        }
+      ]
+    },
+    {
+      "at": "7-18",
+      "title": "The veil over Moses’ face",
+      "place": "corinth",
+      "cast": ["paul", "moses"],
+      "notes": [
+        {
+          "at": "7",
+          "text": "Exodus 34:29-35 tells how Moses’ face shone after he spoke with God, so he covered it with a veil."
+        },
+        {
+          "at": "16",
+          "text": "Paul echoes Exodus 34:34, where Moses took off the veil whenever he went in to speak with the LORD."
+        }
+      ]
+    }
+  ]
+}

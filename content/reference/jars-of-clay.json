@@ -1,0 +1,25 @@
+{
+  "id": "jars-of-clay",
+  "kind": "custom",
+  "term": "jars of clay",
+  "forms": ["jar of clay"],
+  "summary": "Cheap, everyday pottery, easy to crack. Paul says the treasure of the gospel is kept in jars like these.",
+  "body": [
+    "Clay jars were the plastic tubs of the ancient world. People stored grain, oil, wine and even papers in them, and threw them away when they cracked. Jeremiah put two deeds in a clay jar so they would last a long time (Jeremiah 32:14).",
+    "The Dead Sea Scrolls survived for about 2,000 years in clay jars in caves near Qumran. Paul uses the plain jar as a picture of himself: “We have this treasure in jars of clay” (2 Corinthians 4:7). The worth is in what is inside, not in the container."
+  ],
+  "refs": ["2 Cor 4:7", "Jer 32:14"],
+  "claims": [
+    {
+      "text": "Jeremiah stores the deeds of a field in a clay jar so they will last.",
+      "certainty": "scripture",
+      "refs": ["Jer 32:14"]
+    },
+    {
+      "text": "Many of the Dead Sea Scrolls were found stored in clay jars in caves near Qumran.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-dead-sea-scrolls"]
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,70 @@
+{
+  "kind": "person",
+  "id": "titus",
+  "name": "Titus",
+  "say": {
+    "respell": "TY-tus"
+  },
+  "original": {
+    "lang": "greek",
+    "text": "Τίτος",
+    "translit": "Titos"
+  },
+  "placeholder": "man-first-century",
+  "summary": "A Greek believer and one of Paul's most trusted helpers. He carried Paul's hard words to Corinth, brought back good news, and led the collection for Jerusalem. Paul's letter to Titus is addressed to him.",
+  "claims": [
+    {
+      "text": "Titus was a Greek who went up to Jerusalem with Paul and Barnabas, and he was not made to be circumcised.",
+      "certainty": "scripture",
+      "refs": ["Gal 2:1-3"]
+    },
+    {
+      "text": "Paul looked for Titus at Troas and did not find him; Titus later reached Paul in Macedonia with news that comforted him.",
+      "certainty": "scripture",
+      "refs": ["2Cor 2:12-13", "2Cor 7:5-7"]
+    },
+    {
+      "text": "Paul calls Titus “my partner and fellow worker” and sends him to Corinth to finish the collection.",
+      "certainty": "scripture",
+      "refs": ["2Cor 8:6", "2Cor 8:16-23"]
+    },
+    {
+      "text": "Jerome said that Titus wrote down 2 Corinthians for Paul, and later tradition made him the first bishop of Crete, where he died at Gortyna.",
+      "certainty": "consensus",
+      "sources": [
+        "wikipedia-saint-titus",
+        "wikipedia-second-epistle-to-the-corinthians"
+      ]
+    },
+    {
+      "text": "Whether Titus and Timothy were two different men is debated by a few scholars.",
+      "certainty": "debated",
+      "sources": ["wikipedia-saint-titus"],
+      "positions": [
+        {
+          "label": "Two companions",
+          "text": "The usual reading takes Titus and Timothy as two different helpers of Paul, each named in his own letters.",
+          "sources": ["wikipedia-saint-titus"]
+        },
+        {
+          "label": "One man, two names",
+          "text": "Some have argued that Titus was an informal name for Timothy, since the two never appear together in 2 Corinthians or Galatians and seem to make the same journeys.",
+          "sources": ["wikipedia-saint-titus"]
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "passages": [
+      "2Cor 2:13",
+      "2Cor 7:6",
+      "2Cor 8:16-23",
+      "2Cor 12:18",
+      "Gal 2:1-3",
+      "Titus 1:4-5"
+    ],
+    "people": ["paul", "timothy"],
+    "places": ["corinth", "macedonia", "troas"]
+  },
+  "status": "draft"
+}

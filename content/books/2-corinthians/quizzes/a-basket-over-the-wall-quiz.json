@@ -1,0 +1,59 @@
+{
+  "id": "a-basket-over-the-wall-quiz",
+  "idea": "a-basket-over-the-wall",
+  "book": "2-corinthians",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Which question does Paul answer with “So am I”?",
+      "choices": [
+        "“Are they Hebrews?”",
+        "“Are they Romans?”",
+        "“Are they rich?”",
+        "“Are they from Corinth?”"
+      ],
+      "answer": 0,
+      "explanation": "“Are they Hebrews? So am I. Are they Israelites? So am I.”",
+      "ref": "2Cor 11:22",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "How many times does Paul say he was shipwrecked?",
+      "choices": ["Once", "Seven", "Never", "Three"],
+      "answer": 3,
+      "explanation": "Paul says “three times I was shipwrecked.”",
+      "ref": "2Cor 11:25",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "How did Paul escape from Damascus?",
+      "choices": [
+        "He hid on a ship",
+        "He was lowered in a basket through a window in the wall",
+        "He climbed out over a roof",
+        "He bribed the governor"
+      ],
+      "answer": 1,
+      "explanation": "“I was lowered in a basket through a window in the wall and escaped his grasp.”",
+      "ref": "2Cor 11:33",
+      "page": 3
+    },
+    {
+      "id": "q4",
+      "prompt": "What is Bab Kisan?",
+      "choices": [
+        "A harbor in Corinth",
+        "A synagogue in Ephesus",
+        "A gate of Damascus linked to Paul's escape",
+        "A prison in Philippi"
+      ],
+      "answer": 2,
+      "explanation": "Tradition places the basket escape at this old city gate, now a chapel.",
+      "ref": "2Cor 11:33",
+      "page": 5
+    }
+  ],
+  "status": "draft"
+}

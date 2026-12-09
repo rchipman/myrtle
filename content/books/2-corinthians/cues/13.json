@@ -1,0 +1,44 @@
+{
+  "cues": [
+    {
+      "at": "1-4",
+      "to": "thing",
+      "title": "Two or three witnesses",
+      "text": "Paul quotes Deuteronomy 19:15, the rule that a charge stands only on the word of two or three witnesses. Jesus used the same rule for settling a wrong between believers (Matthew 18:16)."
+    },
+    {
+      "at": "5-10",
+      "to": "idea:examine-yourselves"
+    },
+    {
+      "at": "11-14",
+      "to": "word:holy-kiss"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-4",
+      "title": "A third warning",
+      "place": "corinth",
+      "cast": ["paul"]
+    },
+    {
+      "at": "5-10",
+      "title": "Examine yourselves",
+      "place": "corinth",
+      "cast": ["paul"]
+    },
+    {
+      "at": "11-14",
+      "title": "Grace, love and fellowship",
+      "place": "corinth",
+      "cast": ["paul"],
+      "notes": [
+        {
+          "at": "14",
+          "text": "The verse names the Lord Jesus Christ, God and the Holy Spirit together, and many churches still say it as a blessing called the Grace."
+        }
+      ]
+    }
+  ]
+}

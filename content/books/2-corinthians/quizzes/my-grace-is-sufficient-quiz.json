@@ -1,0 +1,59 @@
+{
+  "id": "my-grace-is-sufficient-quiz",
+  "idea": "my-grace-is-sufficient",
+  "book": "2-corinthians",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Where was the “man in Christ” caught up to?",
+      "choices": [
+        "Mount Sinai",
+        "The temple in Jerusalem",
+        "The third heaven",
+        "The top of Mount Olympus"
+      ],
+      "answer": 2,
+      "explanation": "He “was caught up to the third heaven.”",
+      "ref": "2Cor 12:2",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "How many times did Paul ask the Lord to take the thorn away?",
+      "choices": ["Once", "Three", "Seven", "Forty"],
+      "answer": 1,
+      "explanation": "“Three times I pleaded with the Lord to take it away from me.”",
+      "ref": "2Cor 12:8",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "What did the Lord answer Paul?",
+      "choices": [
+        "“My grace is sufficient for you”",
+        "“Your faith has healed you”",
+        "“Go in peace and sin no more”",
+        "“Wait until the third day”"
+      ],
+      "answer": 0,
+      "explanation": "“My grace is sufficient for you, for My power is perfected in weakness.”",
+      "ref": "2Cor 12:9",
+      "page": 3
+    },
+    {
+      "id": "q4",
+      "prompt": "What did John Chrysostom think the thorn was?",
+      "choices": [
+        "Poor eyesight",
+        "Fear of the sea",
+        "Headaches",
+        "Opponents who fought Paul's work"
+      ],
+      "answer": 3,
+      "explanation": "Chrysostom took it to mean adversaries, and he rejected the idea of headaches.",
+      "ref": "2Cor 12:7",
+      "page": 5
+    }
+  ],
+  "status": "draft"
+}

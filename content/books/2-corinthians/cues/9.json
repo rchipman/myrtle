@@ -1,0 +1,42 @@
+{
+  "cues": [
+    {
+      "at": "1-5",
+      "to": "name:achaia"
+    },
+    {
+      "at": "6-15",
+      "to": "idea:the-cheerful-giver"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-5",
+      "title": "Ready since last year",
+      "place": "corinth",
+      "cast": ["paul"],
+      "notes": [
+        {
+          "at": "1",
+          "text": "The gift was for the poor among the believers in Jerusalem (Romans 15:25-26)."
+        }
+      ]
+    },
+    {
+      "at": "6-15",
+      "title": "God loves a cheerful giver",
+      "place": "corinth",
+      "cast": ["paul"],
+      "notes": [
+        {
+          "at": "7",
+          "text": "The saying echoes a line in Proverbs 22:8 found in the Greek Septuagint."
+        },
+        {
+          "at": "9",
+          "text": "Paul quotes Psalm 112:9, about a righteous man who gives freely to the poor."
+        }
+      ]
+    }
+  ]
+}

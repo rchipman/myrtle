@@ -1,0 +1,37 @@
+{
+  "id": "2-corinthians-chapter-13",
+  "book": "2-corinthians",
+  "chapter": 13,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "How many witnesses must establish every matter, according to 13:1?",
+      "choices": ["One", "Two or three", "Seven", "Twelve"],
+      "answer": 1,
+      "explanation": "“Every matter must be established by the testimony of two or three witnesses.”",
+      "ref": "2Cor 13:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "How does Paul say Christ was crucified?",
+      "choices": ["In weakness", "In secret", "In anger", "In Rome"],
+      "answer": 0,
+      "explanation": "“For He was indeed crucified in weakness, yet He lives by God’s power.”",
+      "ref": "2Cor 13:4"
+    },
+    {
+      "id": "q3",
+      "prompt": "Who does Paul say will be with them if they live in peace?",
+      "choices": [
+        "The angel of the church",
+        "Titus and the brothers",
+        "The God of love and peace",
+        "The elders of Jerusalem"
+      ],
+      "answer": 2,
+      "explanation": "“And the God of love and peace will be with you.”",
+      "ref": "2Cor 13:11"
+    }
+  ],
+  "status": "draft"
+}
