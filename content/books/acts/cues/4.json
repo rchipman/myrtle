@@ -1,0 +1,69 @@
+{
+  "cues": [
+    { "at": "1-4", "to": "word:sadducee" },
+    { "at": "5-12", "to": "name:caiaphas" },
+    { "at": "13-22", "to": "idea:silver-or-gold" },
+    { "at": "23-31", "to": "name:david" },
+    { "at": "32-37", "to": "name:barnabas" }
+  ],
+  "scenes": [
+    {
+      "at": "1-4",
+      "title": "Arrested at the temple",
+      "place": "solomon-s-portico",
+      "cast": ["peter", "john-matt-4-21"],
+      "notes": [
+        {
+          "at": "1",
+          "text": "The captain of the temple guard was a priest, second only to the high priest, who kept order in the temple."
+        }
+      ]
+    },
+    {
+      "at": "5-22",
+      "title": "Before the council",
+      "place": "jerusalem",
+      "cast": ["peter", "john-matt-4-21"],
+      "notes": [
+        {
+          "at": "6",
+          "text": "Annas had been high priest years before. His son-in-law Caiaphas held the office now, but Annas kept great influence."
+        },
+        {
+          "at": "11",
+          "text": "Peter quotes Psalm 118, the same verse Jesus used about himself in the temple."
+        },
+        {
+          "at": "13",
+          "text": "Unschooled means they had not trained under a rabbi, not that they could not read."
+        }
+      ]
+    },
+    {
+      "at": "23-31",
+      "title": "The believers pray",
+      "place": "jerusalem",
+      "notes": [
+        {
+          "at": "25",
+          "text": "They pray Psalm 2, a psalm about the kings of the earth plotting against God's anointed king."
+        }
+      ]
+    },
+    {
+      "at": "32-37",
+      "title": "No needy ones among them",
+      "place": "jerusalem",
+      "notes": [
+        {
+          "at": "34",
+          "text": "Deuteronomy 15 hoped there would be no poor among God's people. Luke's words here echo it."
+        },
+        {
+          "at": "36",
+          "text": "Levites served at the temple and were not given tribal land in the law, but by this time some owned property."
+        }
+      ]
+    }
+  ]
+}

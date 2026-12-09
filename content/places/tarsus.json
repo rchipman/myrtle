@@ -1,0 +1,38 @@
+{
+  "kind": "place",
+  "id": "tarsus",
+  "name": "Tarsus",
+  "say": {
+    "respell": "TAR-sus"
+  },
+  "original": {
+    "lang": "greek",
+    "text": "Ταρσός",
+    "translit": "Tarsos"
+  },
+  "placeholder": "place-roman",
+  "summary": "A city of Cilicia in southern Turkey, Paul's hometown, which he called no ordinary city.",
+  "claims": [
+    {
+      "text": "Paul said, I am a Jew from Tarsus in Cilicia, a citizen of no ordinary city.",
+      "certainty": "scripture",
+      "refs": ["Acts 21:39"]
+    },
+    {
+      "text": "The believers sent Saul off to Tarsus, and Barnabas later went there to look for him.",
+      "certainty": "scripture",
+      "refs": ["Acts 9:30", "Acts 11:25"]
+    }
+  ],
+  "tags": {
+    "passages": ["Acts 21:39", "Acts 9:30", "Acts 11:25"],
+    "people": ["paul", "barnabas"]
+  },
+  "location": {
+    "lat": 36.913028,
+    "lon": 34.892056,
+    "confidence": "certain",
+    "sources": ["openbible-geocoding"]
+  },
+  "status": "draft"
+}

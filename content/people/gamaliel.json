@@ -1,0 +1,39 @@
+{
+  "kind": "person",
+  "id": "gamaliel",
+  "name": "Gamaliel",
+  "say": {
+    "respell": "guh-MAY-lee-ul"
+  },
+  "original": {
+    "lang": "greek",
+    "text": "Γαμαλιήλ",
+    "translit": "Gamaliēl",
+    "meaning": "reward of God"
+  },
+  "placeholder": "man-first-century",
+  "summary": "A Pharisee and teacher of the law, honored by all the people, who told the council to leave the apostles alone. Paul says he was trained at Gamaliel's feet.",
+  "claims": [
+    {
+      "text": "Gamaliel told the council that if this work was from God, they would not be able to stop it.",
+      "certainty": "scripture",
+      "refs": ["Acts 5:34-39"]
+    },
+    {
+      "text": "Paul says he was educated at the feet of Gamaliel.",
+      "certainty": "scripture",
+      "refs": ["Acts 22:3"]
+    },
+    {
+      "text": "Jewish tradition remembers him as Rabban Gamaliel the Elder, a leading teacher of the Sanhedrin.",
+      "certainty": "tradition",
+      "sources": ["wikipedia-gamaliel"]
+    }
+  ],
+  "tags": {
+    "passages": ["Acts 5:34-39", "Acts 22:3"],
+    "people": ["paul"],
+    "places": ["jerusalem"]
+  },
+  "status": "draft"
+}

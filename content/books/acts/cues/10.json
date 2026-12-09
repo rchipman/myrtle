@@ -1,0 +1,100 @@
+{
+  "cues": [
+    { "at": "1-8", "to": "word:centurion" },
+    { "at": "9-16", "to": "word:clean-and-unclean" },
+    { "at": "17-23", "to": "name:simon-acts-9-43" },
+    { "at": "24-33", "to": "name:cornelius" },
+    { "at": "34-43", "to": "idea:peter-and-cornelius" },
+    { "at": "44-48", "to": "word:gentile" }
+  ],
+  "scenes": [
+    {
+      "at": "1-8",
+      "title": "Cornelius sees an angel",
+      "place": "caesarea",
+      "cast": ["cornelius"],
+      "notes": [
+        {
+          "at": "1",
+          "text": "Caesarea was the Roman capital of Judea, a port city Herod the Great built and named for Caesar Augustus."
+        },
+        {
+          "at": "2",
+          "text": "God-fearing was a term for Gentiles who worshiped Israel's God and kept some Jewish customs without becoming full converts."
+        },
+        {
+          "at": "3",
+          "text": "The ninth hour, about 3 in the afternoon, was the time of the evening sacrifice and prayer at the temple."
+        }
+      ]
+    },
+    {
+      "at": "9-16",
+      "title": "The sheet from heaven",
+      "place": "joppa",
+      "cast": ["peter"],
+      "notes": [
+        {
+          "at": "9",
+          "text": "Flat roofs were used as outdoor rooms. They were a quiet place to pray, sleep or dry crops."
+        },
+        {
+          "at": "14",
+          "text": "Peter's answer echoes the prophet Ezekiel, who also protested that he had never eaten anything unclean."
+        }
+      ]
+    },
+    {
+      "at": "17-23",
+      "title": "Men at the gate",
+      "place": "joppa",
+      "cast": ["peter"],
+      "notes": [
+        {
+          "at": "23",
+          "text": "Peter invites Gentiles in as guests and gives them lodging. The change has already begun."
+        }
+      ]
+    },
+    {
+      "at": "24-33",
+      "title": "Peter enters a Gentile house",
+      "place": "caesarea",
+      "cast": ["peter", "cornelius"],
+      "notes": [
+        {
+          "at": "24",
+          "text": "Joppa to Caesarea is about 30 miles up the coast, a journey of more than a day on foot."
+        },
+        {
+          "at": "28",
+          "text": "No law of Moses forbids visiting Gentiles, but many Jews avoided their homes and meals to stay clean."
+        }
+      ]
+    },
+    {
+      "at": "34-43",
+      "title": "God shows no favoritism",
+      "place": "caesarea",
+      "cast": ["peter", "cornelius"],
+      "notes": [
+        {
+          "at": "37",
+          "text": "Peter's short sermon follows the same order as the Gospel of Mark: John's baptism, Galilee, healings, the cross and the rising."
+        }
+      ]
+    },
+    {
+      "at": "44-48",
+      "title": "The Spirit falls on Gentiles",
+      "place": "caesarea",
+      "cast": ["peter", "cornelius"],
+      "notes": [
+        {
+          "at": "46",
+          "text": "Some readers call this the Gentile Pentecost, since the Spirit comes with tongues as it did in Jerusalem."
+        }
+      ]
+    }
+  ]
+}

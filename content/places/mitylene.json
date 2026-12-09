@@ -1,0 +1,32 @@
+{
+  "kind": "place",
+  "id": "mitylene",
+  "name": "Mitylene",
+  "say": {
+    "respell": "mit-uh-LEE-nee"
+  },
+  "original": {
+    "lang": "greek",
+    "text": "Μιτυλήνη",
+    "translit": "Mitylēnē"
+  },
+  "placeholder": "place-roman",
+  "summary": "The main city of the island of Lesbos, a stop on Paul's last voyage to Jerusalem.",
+  "claims": [
+    {
+      "text": "After Assos they came to Mitylene.",
+      "certainty": "scripture",
+      "refs": ["Acts 20:14"]
+    }
+  ],
+  "tags": {
+    "passages": ["Acts 20:14"]
+  },
+  "location": {
+    "lat": 39.110475,
+    "lon": 26.547048,
+    "confidence": "certain",
+    "sources": ["openbible-geocoding"]
+  },
+  "status": "draft"
+}

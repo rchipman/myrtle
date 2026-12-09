@@ -1,0 +1,33 @@
+{
+  "kind": "person",
+  "id": "cornelius",
+  "name": "Cornelius",
+  "say": {
+    "respell": "kor-NEEL-yus"
+  },
+  "original": {
+    "lang": "greek",
+    "text": "Κορνήλιος",
+    "translit": "Kornēlios"
+  },
+  "placeholder": "roman",
+  "summary": "A Roman centurion in Caesarea who feared God, gave to the poor and prayed. Peter's visit to his house, and the Spirit falling on his Gentile household, opened the church to the nations.",
+  "claims": [
+    {
+      "text": "Cornelius was a centurion of the Italian Regiment, devout and God-fearing with all his household.",
+      "certainty": "scripture",
+      "refs": ["Acts 10:1-2"]
+    },
+    {
+      "text": "While Peter preached at his house, the Holy Spirit fell on all who heard, and they were baptized.",
+      "certainty": "scripture",
+      "refs": ["Acts 10:44-48"]
+    }
+  ],
+  "tags": {
+    "passages": ["Acts 10:1-2", "Acts 10:44-48"],
+    "people": ["peter"],
+    "places": ["caesarea"]
+  },
+  "status": "draft"
+}

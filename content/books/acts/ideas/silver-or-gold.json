@@ -1,0 +1,93 @@
+{
+  "id": "silver-or-gold",
+  "book": "acts",
+  "arc": "in-jerusalem",
+  "order": 3,
+  "title": "Silver or gold I do not have",
+  "body": [
+    "At three in the afternoon, Peter and John go up to the temple to pray. At the gate called Beautiful sits a man who has been lame from birth, begging. Peter looks at him and says he has no silver or gold, but in the name of Jesus Christ of Nazareth, get up and walk! The man jumps up and goes into the temple courts walking, leaping and praising God.",
+    "A crowd runs to see. Peter tells them it was not his own power that healed the man, but the name of Jesus, the one they rejected and God raised. The temple leaders arrest Peter and John. Before the council, Peter says that there is no other name under heaven by which people must be saved.",
+    "The council sees that these are unschooled, ordinary men, and marvels at their boldness. They order them to stop speaking about Jesus. Peter and John answer that they cannot stop speaking about what they have seen and heard. When the apostles are arrested again, Peter puts it even more plainly: we must obey God rather than men.",
+    "This time the council wants them dead. Gamaliel, a respected teacher of the law, stands up with careful advice. If this movement is only human, it will fail on its own. If it is from God, you cannot stop it, and you may find yourselves fighting against God. The apostles are flogged and let go, rejoicing that they were counted worthy to suffer for the Name."
+  ],
+  "heads": ["No other name", "We cannot stop speaking", "Gamaliel's advice"],
+  "verses": ["Acts 3:1-10", "Acts 4:1-12", "Acts 4:13-20", "Acts 5:33-42"],
+  "deeper": [
+    "The ninth hour, about three in the afternoon, was the time of the evening offering in the temple, when many came to pray. A beggar at the gate would meet the most people then.",
+    "Peter quotes Psalm 118, the stone the builders rejected, which Jesus had used about himself in the Gospels.",
+    "Gamaliel was the grandson of the famous teacher Hillel, and the Mishnah remembers him as one of the greatest teachers of the law. Later in Acts, Paul says he studied at Gamaliel's feet."
+  ],
+  "quotes": [
+    {
+      "ref": "Acts 3:6",
+      "translation": "BSB",
+      "text": "But Peter said, “Silver or gold I do not have, but what I have I give you: In the name of Jesus Christ of Nazareth, get up and walk!”"
+    },
+    {
+      "ref": "Acts 4:12",
+      "translation": "BSB",
+      "text": "Salvation exists in no one else, for there is no other name under heaven given to men by which we must be saved.”"
+    },
+    {
+      "ref": "Acts 5:38-39",
+      "translation": "BSB",
+      "text": "So in the present case I advise you: Leave these men alone. Let them go! For if their purpose or endeavor is of human origin, it will fail. But if it is from God, you will not be able to stop them. You may even find yourselves fighting against God.”"
+    }
+  ],
+  "whereToRead": ["Acts 3:1-4:31", "Acts 5:12-42", "Ps 118:22"],
+  "claims": [
+    {
+      "text": "Peter healed a man lame from birth at the temple gate called Beautiful in the name of Jesus.",
+      "certainty": "scripture",
+      "refs": ["Acts 3:1-8"]
+    },
+    {
+      "text": "Peter and John told the council they could not stop speaking about what they had seen and heard.",
+      "certainty": "scripture",
+      "refs": ["Acts 4:18-20"]
+    },
+    {
+      "text": "Peter and the apostles said, We must obey God rather than men.",
+      "certainty": "scripture",
+      "refs": ["Acts 5:29"]
+    },
+    {
+      "text": "Gamaliel advised the council to leave the apostles alone, since a movement from God could not be stopped.",
+      "certainty": "scripture",
+      "refs": ["Acts 5:34-39"]
+    },
+    {
+      "text": "Gamaliel's speech names Theudas before Judas the Galilean, while Josephus places Judas about the year 6 and Theudas about forty years later. How to explain this is debated.",
+      "certainty": "debated",
+      "sources": ["wikipedia-historical-reliability-of-acts"],
+      "positions": [
+        {
+          "label": "A different Theudas",
+          "text": "Theudas was a common name, and Gamaliel may mean an earlier rebel whom Josephus does not mention, so Acts and Josephus need not clash.",
+          "sources": ["wikipedia-historical-reliability-of-acts"]
+        },
+        {
+          "label": "A slip in Acts",
+          "text": "Others think one of the two writers mixed up the dates. Some blame Acts, and some think it is Josephus who has them confused.",
+          "sources": ["wikipedia-historical-reliability-of-acts"]
+        }
+      ]
+    },
+    {
+      "text": "Gamaliel was a grandson of Hillel the Elder and a leading teacher in the Sanhedrin, honored in the Mishnah.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-gamaliel"]
+    }
+  ],
+  "tags": {
+    "passages": ["Acts 3:1-26", "Acts 4:1-31", "Acts 5:17-42"],
+    "people": ["peter", "john-son-of-zebedee", "gamaliel", "caiaphas"],
+    "places": ["jerusalem", "jerusalem-temple"],
+    "themes": ["faith", "resurrection"]
+  },
+  "card": {
+    "summary": "Peter has no money to give a lame beggar, only the name of Jesus. The man walks, and the apostles will not stop speaking.",
+    "quote": 0
+  },
+  "status": "draft"
+}

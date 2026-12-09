@@ -1,0 +1,81 @@
+{
+  "book": "acts",
+  "chapter": 4,
+  "quotes": [
+    {
+      "id": "q1",
+      "from": [7, 63],
+      "to": [7, 108],
+      "text": "“By what power or what name did you do this?”",
+      "checked": true,
+      "label": "the council"
+    },
+    {
+      "id": "q2",
+      "from": [8, 55],
+      "to": [12, 113],
+      "text": "“Rulers and elders of the people! If we are being examined today about a kind service to a man who was lame, to determine how he was healed, then let this be known to all of you and to all the people of Israel: It is by the name of Jesus Christ of Nazareth, whom you crucified but whom God raised from the dead, that this man stands before you healed. This Jesus is ‘the stone you builders rejected, which has become the cornerstone.’ Salvation exists in no one else, for there is no other name under heaven given to men by which we must be saved.”",
+      "checked": true,
+      "who": "peter"
+    },
+    {
+      "id": "q3",
+      "from": [11, 14],
+      "to": [11, 82],
+      "text": "‘the stone you builders rejected, which has become the cornerstone.’",
+      "within": "q2",
+      "checked": true,
+      "label": "the psalmist"
+    },
+    {
+      "id": "q4",
+      "from": [16, 0],
+      "to": [16, 34],
+      "text": "“What shall we do with these men?”",
+      "checked": true,
+      "label": "the council"
+    },
+    {
+      "id": "q5",
+      "from": [16, 47],
+      "to": [17, 125],
+      "text": "“It is clear to everyone living in Jerusalem that a remarkable miracle has occurred through them, and we cannot deny it. But to keep this message from spreading any further among the people, we must warn them not to speak to anyone in this name.”",
+      "checked": true,
+      "label": "the council"
+    },
+    {
+      "id": "q6",
+      "from": [19, 28],
+      "to": [20, 63],
+      "text": "“Judge for yourselves whether it is right in God’s sight to listen to you rather than God. For we cannot stop speaking about what we have seen and heard.”",
+      "checked": true,
+      "who": "peter",
+      "label": "Peter and John"
+    },
+    {
+      "id": "q7",
+      "from": [24, 83],
+      "to": [24, 100],
+      "text": "“Sovereign Lord,”",
+      "checked": true,
+      "label": "the believers"
+    },
+    {
+      "id": "q8",
+      "from": [24, 112],
+      "to": [30, 112],
+      "text": "“You made the heaven and the earth and the sea and everything in them. You spoke by the Holy Spirit through the mouth of Your servant, our father David: ‘Why do the nations rage and the peoples plot in vain? The kings of the earth take their stand and the rulers gather together against the Lord and against His Anointed One.’ In fact, this is the very city where Herod and Pontius Pilate conspired with the Gentiles and the people of Israel against Your holy servant Jesus, whom You anointed. They carried out what Your hand and will had decided beforehand would happen. And now, Lord, consider their threats, and enable Your servants to speak Your word with complete boldness, as You stretch out Your hand to heal and perform signs and wonders through the name of Your holy servant Jesus.”",
+      "checked": true,
+      "label": "the believers"
+    },
+    {
+      "id": "q9",
+      "from": [25, 82],
+      "to": [26, 118],
+      "text": "‘Why do the nations rage and the peoples plot in vain? The kings of the earth take their stand and the rulers gather together against the Lord and against His Anointed One.’",
+      "within": "q8",
+      "checked": true,
+      "who": "david"
+    }
+  ]
+}

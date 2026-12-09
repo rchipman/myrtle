@@ -1,0 +1,178 @@
+{
+  "id": "acts",
+  "osis": "Acts",
+  "title": "Acts",
+  "genre": "gospels-acts",
+  "bigIdea": "The risen Jesus sends his Spirit, and his followers carry the good news from Jerusalem to Judea, Samaria and on to Rome, as Jews and Gentiles become one people.",
+  "context": {
+    "author": {
+      "text": "Acts does not name its author, but it opens by pointing back to a first book written to Theophilus, the Gospel of Luke. Tradition from the 2nd century names Luke, a doctor who travelled with Paul.",
+      "certainty": "debated",
+      "refs": ["Acts 1:1-2", "Luke 1:1-4", "Col 4:14"],
+      "sources": [
+        "wikipedia-acts-of-the-apostles",
+        "wikipedia-authorship-of-luke-acts",
+        "irenaeus-against-heresies-3-1"
+      ],
+      "positions": [
+        {
+          "label": "Traditional",
+          "text": "Irenaeus, writing about AD 180, names Luke, Paul's companion, as the author. The passages where the story suddenly says \"we\" are then Luke's own travels with Paul.",
+          "sources": [
+            "irenaeus-against-heresies-3-1",
+            "wikipedia-authorship-of-luke-acts"
+          ]
+        },
+        {
+          "label": "A companion, maybe not Luke",
+          "text": "Many scholars think the writer of Luke and Acts did travel with Paul for a time, but say the name Luke cannot be proved.",
+          "sources": ["wikipedia-acts-of-the-apostles"]
+        },
+        {
+          "label": "A later writer",
+          "text": "Others point to differences between Acts and Paul's own letters. They hold that the writer did not know Paul, and that the \"we\" passages are a style or come from an older travel source.",
+          "sources": [
+            "wikipedia-acts-of-the-apostles",
+            "wikipedia-authorship-of-luke-acts"
+          ]
+        }
+      ]
+    },
+    "audience": {
+      "text": "Like the Gospel, Acts is addressed to Theophilus, whose name means friend of God. Luke tells him what Jesus went on to do through his followers.",
+      "certainty": "scripture",
+      "refs": ["Acts 1:1-2", "Luke 1:3-4"]
+    },
+    "setting": {
+      "text": "The story runs from Jesus' ascension, about AD 30 or 33, to Paul's two years under guard in Rome, about AD 60 to 62. It moves across the Roman Empire under the emperors Tiberius, Caligula, Claudius and Nero.",
+      "certainty": "consensus",
+      "refs": ["Acts 1:9", "Acts 11:28", "Acts 18:2", "Acts 28:30"],
+      "sources": ["wikipedia-acts-of-the-apostles", "suetonius-claudius"]
+    },
+    "date": {
+      "text": "When Acts was written is debated. It must come after the Gospel of Luke, and before the late 2nd century, when Irenaeus quotes it.",
+      "certainty": "debated",
+      "sources": [
+        "wikipedia-acts-of-the-apostles",
+        "wikipedia-authorship-of-luke-acts"
+      ],
+      "positions": [
+        {
+          "label": "About AD 80 to 90",
+          "text": "Most scholars date it here, because Luke's Gospel uses Mark and seems to look back on the fall of Jerusalem in AD 70.",
+          "sources": [
+            "wikipedia-acts-of-the-apostles",
+            "wikipedia-authorship-of-luke-acts"
+          ]
+        },
+        {
+          "label": "The early 60s",
+          "text": "Some date it about AD 62, because the book ends with Paul alive in Rome and never mentions his trial, the fire of Rome in 64 or the fall of Jerusalem.",
+          "sources": ["wikipedia-acts-of-the-apostles"]
+        },
+        {
+          "label": "The early 2nd century",
+          "text": "Others say that if the writer knew Paul's letters and the histories of Josephus, a date early in the 2nd century, after AD 100, is more likely.",
+          "sources": ["wikipedia-dating-the-bible"]
+        }
+      ]
+    },
+    "manuscripts": {
+      "text": "Acts came down in two forms. The shorter one is in Papyrus 45, from the early 3rd century, and in the great 4th century codices Sinaiticus and Vaticanus. The longer \"Western\" form, about 6 to 8 percent longer, is best known from Codex Bezae, a Greek and Latin copy from about AD 400.",
+      "certainty": "consensus",
+      "sources": [
+        "wikipedia-papyrus-45",
+        "wikipedia-codex-sinaiticus",
+        "wikipedia-codex-vaticanus",
+        "wikipedia-codex-bezae",
+        "wikipedia-western-text-type",
+        "wikipedia-acts-of-the-apostles"
+      ]
+    }
+  },
+  "storyPlace": "early-church",
+  "readingMinutes": 125,
+  "arcs": [
+    {
+      "id": "in-jerusalem",
+      "title": "Witnesses in Jerusalem",
+      "range": "Acts 1:1-8:3",
+      "summary": "Jesus goes up to heaven and the Spirit comes at Pentecost. The first believers share everything, face the council and lose Stephen, the first to die for Jesus."
+    },
+    {
+      "id": "judea-and-samaria",
+      "title": "Judea, Samaria and beyond",
+      "range": "Acts 8:4-12:25",
+      "summary": "Scattered by persecution, the believers carry the message to Samaria, an Ethiopian official and a Roman officer. Saul the persecutor meets Jesus, and at Antioch the disciples are first called Christians."
+    },
+    {
+      "id": "pauls-journeys",
+      "title": "Paul's journeys",
+      "range": "Acts 13:1-21:16",
+      "summary": "Paul and his partners plant churches across Cyprus, Asia Minor and Greece. A council in Jerusalem rules that Gentiles need not keep the law of Moses to belong."
+    },
+    {
+      "id": "the-road-to-rome",
+      "title": "Prisoner on the road to Rome",
+      "range": "Acts 21:17-28:31",
+      "summary": "Paul is seized in the temple and speaks for himself before crowds, councils, governors and a king. After a shipwreck he reaches Rome, where he preaches without hindrance."
+    }
+  ],
+  "tags": {
+    "passages": [
+      "Acts 1:8",
+      "Acts 2:4",
+      "Acts 2:38",
+      "Acts 2:42",
+      "Acts 4:12",
+      "Acts 7:59-60",
+      "Acts 9:3-6",
+      "Acts 10:34-35",
+      "Acts 11:26",
+      "Acts 15:11",
+      "Acts 16:9",
+      "Acts 17:23",
+      "Acts 20:35",
+      "Acts 26:28",
+      "Acts 28:31",
+      "Joel 2:28-32",
+      "Luke 24:49"
+    ],
+    "people": [
+      "paul",
+      "peter",
+      "barnabas",
+      "stephen",
+      "philip-the-evangelist",
+      "cornelius",
+      "john-son-of-zebedee",
+      "james-son-of-zebedee",
+      "silas",
+      "priscilla",
+      "aquila",
+      "john-mark"
+    ],
+    "places": [
+      "jerusalem",
+      "samaria",
+      "damascus",
+      "antioch",
+      "caesarea",
+      "ephesus",
+      "athens",
+      "corinth",
+      "philippi",
+      "malta",
+      "rome"
+    ],
+    "themes": [
+      "kingdom-of-god",
+      "jews-and-gentiles",
+      "resurrection",
+      "nations",
+      "grace",
+      "faith"
+    ]
+  },
+  "status": "draft"
+}

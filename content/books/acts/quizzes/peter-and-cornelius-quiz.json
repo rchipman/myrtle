@@ -1,0 +1,64 @@
+{
+  "id": "peter-and-cornelius-quiz",
+  "idea": "peter-and-cornelius",
+  "book": "acts",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What does Peter say to Tabitha after he prays?",
+      "choices": [
+        "Tabitha, do not be afraid",
+        "Tabitha, get up!",
+        "Tabitha, your faith has healed you",
+        "Tabitha, sleep in peace"
+      ],
+      "answer": 1,
+      "explanation": "Tabitha, get up!",
+      "ref": "Acts 9:40",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What was let down from heaven in Peter's vision?",
+      "choices": [
+        "A basket of bread",
+        "A golden ladder",
+        "A scroll of the law",
+        "Something like a large sheet"
+      ],
+      "answer": 3,
+      "explanation": "something like a large sheet being let down to earth by its four corners",
+      "ref": "Acts 10:11",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "What did the voice tell Peter not to call impure?",
+      "choices": [
+        "Anything that God has made clean",
+        "The Roman soldiers",
+        "The food of the temple",
+        "The people of Samaria"
+      ],
+      "answer": 0,
+      "explanation": "Do not call anything impure that God has made clean.",
+      "ref": "Acts 10:15",
+      "page": 2
+    },
+    {
+      "id": "q4",
+      "prompt": "What did Peter say he now truly understood?",
+      "choices": [
+        "The law must be kept by all",
+        "Rome will soon fall",
+        "God does not show favoritism",
+        "Jerusalem is the only holy city"
+      ],
+      "answer": 2,
+      "explanation": "God does not show favoritism",
+      "ref": "Acts 10:34",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,59 @@
+{
+  "id": "everything-in-common-quiz",
+  "idea": "everything-in-common",
+  "book": "acts",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What did the first believers do with their possessions and goods?",
+      "choices": [
+        "Gave them all to the temple",
+        "Sold them and shared with anyone in need",
+        "Buried them until Jesus returned",
+        "Kept them but paid a tithe"
+      ],
+      "answer": 1,
+      "explanation": "Selling their possessions and goods, they shared with anyone who was in need.",
+      "ref": "Acts 2:45",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What does the name Barnabas mean?",
+      "choices": [
+        "Son of Encouragement",
+        "Gift of God",
+        "Man of Peace",
+        "Son of Thunder"
+      ],
+      "answer": 0,
+      "explanation": "Barnabas (meaning Son of Encouragement)",
+      "ref": "Acts 4:36",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "What did Ananias do with part of the money from the land he sold?",
+      "choices": [
+        "Paid off a debt",
+        "Kept it back for himself",
+        "Gave it to the poor",
+        "Bought another field"
+      ],
+      "answer": 1,
+      "explanation": "he kept back some of the proceeds for himself",
+      "ref": "Acts 5:2",
+      "page": 3
+    },
+    {
+      "id": "q4",
+      "prompt": "Whom did Peter say Ananias had lied to?",
+      "choices": ["To God", "To his wife", "To the elders", "To the apostles"],
+      "answer": 0,
+      "explanation": "You have not lied to men, but to God!",
+      "ref": "Acts 5:4",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

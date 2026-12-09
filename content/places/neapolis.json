@@ -1,0 +1,34 @@
+{
+  "kind": "place",
+  "id": "neapolis",
+  "name": "Neapolis",
+  "say": {
+    "respell": "nee-AP-oh-lis"
+  },
+  "original": {
+    "lang": "greek",
+    "text": "Νεάπολις",
+    "translit": "Neapolis",
+    "meaning": "new city"
+  },
+  "aliases": ["Kavala"],
+  "placeholder": "place-roman",
+  "summary": "The port of Philippi in Macedonia, now Kavala in Greece. Paul first set foot in Europe here.",
+  "claims": [
+    {
+      "text": "After Samothrace they sailed to Neapolis.",
+      "certainty": "scripture",
+      "refs": ["Acts 16:11"]
+    }
+  ],
+  "tags": {
+    "passages": ["Acts 16:11"]
+  },
+  "location": {
+    "lat": 40.935,
+    "lon": 24.415,
+    "confidence": "certain",
+    "sources": ["openbible-geocoding"]
+  },
+  "status": "draft"
+}

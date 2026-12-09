@@ -1,0 +1,100 @@
+{
+  "cues": [
+    { "at": "1-9", "to": "idea:the-damascus-road" },
+    { "at": "10-19", "to": "name:ananias" },
+    { "at": "20-25", "to": "name:damascus" },
+    { "at": "26-31", "to": "name:barnabas" },
+    { "at": "32-35", "to": "name:aeneas" },
+    { "at": "36-43", "to": "name:tabitha" }
+  ],
+  "scenes": [
+    {
+      "at": "1-9",
+      "title": "A light on the road",
+      "place": "damascus",
+      "cast": ["paul"],
+      "notes": [
+        {
+          "at": "2",
+          "text": "Damascus lay about 135 miles north of Jerusalem, about a week's journey on foot."
+        },
+        {
+          "at": "5",
+          "text": "Jesus does not say, why do you persecute my followers. He says me. To harm the church is to harm him."
+        }
+      ]
+    },
+    {
+      "at": "10-19",
+      "title": "Ananias and Brother Saul",
+      "place": "straight",
+      "cast": ["ananias", "paul"],
+      "notes": [
+        {
+          "at": "11",
+          "text": "Straight Street still runs east to west through the old city of Damascus, following the main Roman road."
+        },
+        {
+          "at": "15",
+          "text": "Instrument can also be translated vessel, a container chosen to carry something precious."
+        }
+      ]
+    },
+    {
+      "at": "20-25",
+      "title": "Escape over the wall",
+      "place": "damascus",
+      "cast": ["paul"],
+      "notes": [
+        {
+          "at": "22",
+          "text": "In Galatians, Paul says that after his conversion he went away to Arabia and returned to Damascus. Luke's many days may cover that time."
+        }
+      ]
+    },
+    {
+      "at": "26-31",
+      "title": "Saul in Jerusalem",
+      "place": "jerusalem",
+      "cast": ["paul", "barnabas"],
+      "notes": [
+        {
+          "at": "29",
+          "text": "Saul argues with the same Greek-speaking Jews who had argued with Stephen, and they try to kill him too."
+        },
+        {
+          "at": "30",
+          "text": "Tarsus, in what is now southern Turkey, was a busy city famous for its schools. Saul probably stays there for several years before Acts finds him again."
+        }
+      ]
+    },
+    {
+      "at": "32-35",
+      "title": "Aeneas healed at Lydda",
+      "place": "lod",
+      "cast": ["peter"],
+      "notes": [
+        {
+          "at": "32",
+          "text": "Lydda is the modern town of Lod, near Israel's main airport."
+        }
+      ]
+    },
+    {
+      "at": "36-43",
+      "title": "Tabitha raised at Joppa",
+      "place": "joppa",
+      "cast": ["peter"],
+      "notes": [
+        {
+          "at": "37",
+          "text": "Washing the body was the first step of a Jewish burial, usually done by women."
+        },
+        {
+          "at": "40",
+          "text": "Peter sends everyone out, kneels and speaks almost the same words Jesus spoke to a dead girl: Talitha, get up."
+        }
+      ]
+    }
+  ]
+}

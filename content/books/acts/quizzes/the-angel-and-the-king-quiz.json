@@ -1,0 +1,59 @@
+{
+  "id": "the-angel-and-the-king-quiz",
+  "idea": "the-angel-and-the-king",
+  "book": "acts",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "How did Herod have James the brother of John killed?",
+      "choices": ["On a cross", "In the arena", "By stoning", "With the sword"],
+      "answer": 3,
+      "explanation": "He had James, the brother of John, put to death with the sword.",
+      "ref": "Acts 12:2",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What was the church doing while Peter was in prison?",
+      "choices": [
+        "Writing to the emperor",
+        "Fervently praying to God for him",
+        "Hiding outside the city",
+        "Planning to break him out"
+      ],
+      "answer": 1,
+      "explanation": "the church was fervently praying to God for him",
+      "ref": "Acts 12:5",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "Why did Rhoda not open the gate for Peter?",
+      "choices": [
+        "It was locked from outside",
+        "She thought he was a soldier",
+        "She was told to keep it shut",
+        "She was so overjoyed that she forgot"
+      ],
+      "answer": 3,
+      "explanation": "she was so overjoyed that she forgot to open the gate",
+      "ref": "Acts 12:14",
+      "page": 2
+    },
+    {
+      "id": "q4",
+      "prompt": "Why did an angel strike Herod down?",
+      "choices": [
+        "He did not give glory to God",
+        "He arrested Peter again",
+        "He broke a treaty with Tyre",
+        "He tried to burn the temple"
+      ],
+      "answer": 0,
+      "explanation": "because Herod did not give glory to God",
+      "ref": "Acts 12:23",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

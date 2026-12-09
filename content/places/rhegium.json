@@ -1,0 +1,33 @@
+{
+  "kind": "place",
+  "id": "rhegium",
+  "name": "Rhegium",
+  "say": {
+    "respell": "REE-jee-um"
+  },
+  "original": {
+    "lang": "greek",
+    "text": "Ῥήγιον",
+    "translit": "Rhēgion"
+  },
+  "aliases": ["Reggio Calabria"],
+  "placeholder": "place-roman",
+  "summary": "A port at the toe of Italy, across the strait from Sicily, where Paul's ship waited for a south wind.",
+  "claims": [
+    {
+      "text": "From Syracuse they sailed around and arrived at Rhegium.",
+      "certainty": "scripture",
+      "refs": ["Acts 28:13"]
+    }
+  ],
+  "tags": {
+    "passages": ["Acts 28:13"]
+  },
+  "location": {
+    "lat": 38.1088,
+    "lon": 15.64412,
+    "confidence": "certain",
+    "sources": ["openbible-geocoding"]
+  },
+  "status": "draft"
+}

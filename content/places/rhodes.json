@@ -1,0 +1,32 @@
+{
+  "kind": "place",
+  "id": "rhodes",
+  "name": "Rhodes",
+  "say": {
+    "respell": "ROHDZ"
+  },
+  "original": {
+    "lang": "greek",
+    "text": "Ῥόδος",
+    "translit": "Rhodos"
+  },
+  "placeholder": "place-roman",
+  "summary": "A large island and trading city in the southeast Aegean, a stop on Paul's voyage to Jerusalem.",
+  "claims": [
+    {
+      "text": "Paul's ship sailed from Cos to Rhodes and then to Patara.",
+      "certainty": "scripture",
+      "refs": ["Acts 21:1"]
+    }
+  ],
+  "tags": {
+    "passages": ["Acts 21:1"]
+  },
+  "location": {
+    "lat": 36.4402,
+    "lon": 28.2109,
+    "confidence": "uncertain",
+    "sources": ["openbible-geocoding"]
+  },
+  "status": "draft"
+}

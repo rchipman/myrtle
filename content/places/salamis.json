@@ -1,0 +1,32 @@
+{
+  "kind": "place",
+  "id": "salamis",
+  "name": "Salamis",
+  "say": {
+    "respell": "SAL-uh-mis"
+  },
+  "original": {
+    "lang": "greek",
+    "text": "Σαλαμίς",
+    "translit": "Salamis"
+  },
+  "placeholder": "place-roman",
+  "summary": "The main port on the east coast of Cyprus, where Paul and Barnabas first preached in the synagogues of the island.",
+  "claims": [
+    {
+      "text": "At Salamis they proclaimed the word of God in the synagogues of the Jews.",
+      "certainty": "scripture",
+      "refs": ["Acts 13:5"]
+    }
+  ],
+  "tags": {
+    "passages": ["Acts 13:5"]
+  },
+  "location": {
+    "lat": 35.184944,
+    "lon": 33.901944,
+    "confidence": "certain",
+    "sources": ["openbible-geocoding"]
+  },
+  "status": "draft"
+}

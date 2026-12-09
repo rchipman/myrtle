@@ -1,0 +1,78 @@
+{
+  "book": "acts",
+  "chapter": 12,
+  "quotes": [
+    {
+      "id": "q1",
+      "from": [7, 123],
+      "to": [7, 140],
+      "text": "“Get up quickly.”",
+      "checked": true,
+      "label": "an angel of the Lord"
+    },
+    {
+      "id": "q2",
+      "from": [8, 0],
+      "to": [8, 38],
+      "text": "“Get dressed and put on your sandals,”",
+      "checked": true,
+      "label": "an angel of the Lord"
+    },
+    {
+      "id": "q3",
+      "from": [8, 93],
+      "to": [8, 136],
+      "text": "“Wrap your cloak around you and follow me.”",
+      "checked": true,
+      "label": "an angel of the Lord"
+    },
+    {
+      "id": "q4",
+      "from": [11, 37],
+      "to": [11, 182],
+      "text": "“Now I know for sure that the Lord has sent His angel and rescued me from Herod’s grasp and from everything the Jewish people were anticipating.”",
+      "checked": true,
+      "who": "peter"
+    },
+    {
+      "id": "q5",
+      "from": [14, 120],
+      "to": [14, 152],
+      "text": "“Peter is standing at the gate!”",
+      "checked": true,
+      "who": "rhoda"
+    },
+    {
+      "id": "q6",
+      "from": [15, 0],
+      "to": [15, 27],
+      "text": "“You are out of your mind,”",
+      "checked": true,
+      "label": "the believers"
+    },
+    {
+      "id": "q7",
+      "from": [15, 93],
+      "to": [15, 116],
+      "text": "“It must be his angel.”",
+      "checked": true,
+      "label": "the believers"
+    },
+    {
+      "id": "q8",
+      "from": [17, 107],
+      "to": [17, 148],
+      "text": "“Send word to James and to the brothers,”",
+      "checked": true,
+      "who": "peter"
+    },
+    {
+      "id": "q9",
+      "from": [22, 25],
+      "to": [22, 65],
+      "text": "“This is the voice of a god, not a man!”",
+      "checked": true,
+      "label": "the crowd"
+    }
+  ]
+}

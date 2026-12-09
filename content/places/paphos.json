@@ -1,0 +1,32 @@
+{
+  "kind": "place",
+  "id": "paphos",
+  "name": "Paphos",
+  "say": {
+    "respell": "PAY-fos"
+  },
+  "original": {
+    "lang": "greek",
+    "text": "Πάφος",
+    "translit": "Paphos"
+  },
+  "placeholder": "place-roman",
+  "summary": "The Roman capital of Cyprus, on its west coast. There the governor Sergius Paulus believed, and the sorcerer Elymas was struck blind.",
+  "claims": [
+    {
+      "text": "At Paphos the proconsul Sergius Paulus believed after the sorcerer Elymas was struck blind.",
+      "certainty": "scripture",
+      "refs": ["Acts 13:6-12"]
+    }
+  ],
+  "tags": {
+    "passages": ["Acts 13:6-12"]
+  },
+  "location": {
+    "lat": 34.755667,
+    "lon": 32.404167,
+    "confidence": "certain",
+    "sources": ["openbible-geocoding"]
+  },
+  "status": "draft"
+}

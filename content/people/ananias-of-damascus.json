@@ -1,0 +1,35 @@
+{
+  "kind": "person",
+  "id": "ananias-of-damascus",
+  "name": "Ananias of Damascus",
+  "say": {
+    "respell": "an-uh-NY-us"
+  },
+  "original": {
+    "lang": "greek",
+    "text": "Ἁνανίας",
+    "translit": "Hananias",
+    "meaning": "the LORD has been gracious"
+  },
+  "aliases": ["Ananias"],
+  "placeholder": "man-first-century",
+  "summary": "A disciple in Damascus whom the Lord sent, against his fears, to lay hands on Saul. Saul's sight came back and he was baptized.",
+  "claims": [
+    {
+      "text": "The Lord told Ananias in a vision to go to Straight Street and find Saul of Tarsus.",
+      "certainty": "scripture",
+      "refs": ["Acts 9:10-12"]
+    },
+    {
+      "text": "Ananias laid his hands on Saul, something like scales fell from his eyes, and he was baptized.",
+      "certainty": "scripture",
+      "refs": ["Acts 9:17-18", "Acts 22:12-16"]
+    }
+  ],
+  "tags": {
+    "passages": ["Acts 9:10-12", "Acts 9:17-18", "Acts 22:12-16"],
+    "people": ["paul"],
+    "places": ["damascus"]
+  },
+  "status": "draft"
+}

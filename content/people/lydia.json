@@ -1,0 +1,33 @@
+{
+  "kind": "person",
+  "id": "lydia",
+  "name": "Lydia",
+  "say": {
+    "respell": "LID-ee-uh"
+  },
+  "original": {
+    "lang": "greek",
+    "text": "Λυδία",
+    "translit": "Lydia"
+  },
+  "placeholder": "woman-first-century",
+  "summary": "A seller of purple cloth from Thyatira who worshiped God and met with other women by the river at Philippi. She was the first person in Europe that Acts names as believing Paul's message.",
+  "claims": [
+    {
+      "text": "Lydia, a dealer in purple cloth from Thyatira, listened to Paul by the river, and the Lord opened her heart.",
+      "certainty": "scripture",
+      "refs": ["Acts 16:14"]
+    },
+    {
+      "text": "She and her household were baptized, and she urged Paul and his friends to stay at her house.",
+      "certainty": "scripture",
+      "refs": ["Acts 16:15", "Acts 16:40"]
+    }
+  ],
+  "tags": {
+    "passages": ["Acts 16:14", "Acts 16:15", "Acts 16:40"],
+    "people": ["paul"],
+    "places": ["philippi"]
+  },
+  "status": "draft"
+}

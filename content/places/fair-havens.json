@@ -1,0 +1,38 @@
+{
+  "kind": "place",
+  "id": "fair-havens",
+  "name": "Fair Havens",
+  "say": {
+    "respell": "FAIR HAY-vunz"
+  },
+  "original": {
+    "lang": "greek",
+    "text": "Καλοὶ Λιμένες",
+    "translit": "Kaloi Limenes",
+    "meaning": "fair harbors"
+  },
+  "placeholder": "place-roman",
+  "summary": "A small bay on the south coast of Crete. Paul warned the crew not to sail on from here, but they did.",
+  "claims": [
+    {
+      "text": "They came to a place called Fair Havens, near the town of Lasea.",
+      "certainty": "scripture",
+      "refs": ["Acts 27:8"]
+    },
+    {
+      "text": "Paul warned that the voyage would bring disaster, but the centurion followed the pilot and the owner.",
+      "certainty": "scripture",
+      "refs": ["Acts 27:10-11"]
+    }
+  ],
+  "tags": {
+    "passages": ["Acts 27:8", "Acts 27:10-11"]
+  },
+  "location": {
+    "lat": 34.929694,
+    "lon": 24.800306,
+    "confidence": "certain",
+    "sources": ["openbible-geocoding"]
+  },
+  "status": "draft"
+}

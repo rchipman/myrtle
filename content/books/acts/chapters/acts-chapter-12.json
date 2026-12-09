@@ -1,0 +1,42 @@
+{
+  "id": "acts-chapter-12",
+  "book": "acts",
+  "chapter": 12,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "During what feast did Herod seize Peter?",
+      "choices": [
+        "Pentecost",
+        "The Feast of Unleavened Bread",
+        "The Feast of Tabernacles",
+        "Hanukkah"
+      ],
+      "answer": 1,
+      "explanation": "during the Feast of Unleavened Bread",
+      "ref": "Acts 12:3"
+    },
+    {
+      "id": "q2",
+      "prompt": "What did the believers say when Rhoda insisted Peter was at the gate?",
+      "choices": [
+        "It must be a dream",
+        "It must be his angel",
+        "It must be his brother",
+        "It must be a soldier"
+      ],
+      "answer": 1,
+      "explanation": "It must be his angel.",
+      "ref": "Acts 12:15"
+    },
+    {
+      "id": "q3",
+      "prompt": "Whom did Barnabas and Saul bring back with them from Jerusalem?",
+      "choices": ["Silas", "Timothy", "John, also called Mark", "James"],
+      "answer": 2,
+      "explanation": "bringing with them John, also called Mark",
+      "ref": "Acts 12:25"
+    }
+  ],
+  "status": "draft"
+}

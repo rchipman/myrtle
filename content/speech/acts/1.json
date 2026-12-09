@@ -1,0 +1,91 @@
+{
+  "book": "acts",
+  "chapter": 1,
+  "quotes": [
+    {
+      "id": "q1",
+      "from": [4, 58],
+      "to": [5, 91],
+      "text": "“Do not leave Jerusalem, but wait for the gift the Father promised, which you have heard Me discuss. For John baptized with water, but in a few days you will be baptized with the Holy Spirit.”",
+      "checked": true,
+      "who": "jesus"
+    },
+    {
+      "id": "q2",
+      "from": [6, 44],
+      "to": [6, 104],
+      "text": "“Lord, will You at this time restore the kingdom to Israel?”",
+      "checked": true,
+      "label": "the apostles"
+    },
+    {
+      "id": "q3",
+      "from": [7, 15],
+      "to": [8, 167],
+      "text": "“It is not for you to know times or seasons that the Father has fixed by His own authority. But you will receive power when the Holy Spirit comes upon you, and you will be My witnesses in Jerusalem, and in all Judea and Samaria, and to the ends of the earth.”",
+      "checked": true,
+      "who": "jesus"
+    },
+    {
+      "id": "q4",
+      "from": [11, 0],
+      "to": [11, 17],
+      "text": "“Men of Galilee,”",
+      "checked": true,
+      "label": "two men in white"
+    },
+    {
+      "id": "q5",
+      "from": [11, 29],
+      "to": [11, 197],
+      "text": "“why do you stand here looking into the sky? This same Jesus, who has been taken from you into heaven, will come back in the same way you have seen Him go into heaven.”",
+      "checked": true,
+      "label": "two men in white",
+      "note": "Luke calls them two men dressed in white; readers usually take them to be angels."
+    },
+    {
+      "id": "q6",
+      "from": [16, 0],
+      "to": [17, 54],
+      "text": "“Brothers, the Scripture had to be fulfilled that the Holy Spirit foretold through the mouth of David concerning Judas, who became a guide for those who arrested Jesus. He was one of our number and shared in this ministry.”",
+      "checked": true,
+      "who": "peter"
+    },
+    {
+      "id": "q7",
+      "from": [20, 0],
+      "to": [22, 140],
+      "text": "“For it is written in the book of Psalms: ‘May his place be deserted; let there be no one to dwell in it,’ and, ‘May another take his position.’ Therefore it is necessary to choose one of the men who have accompanied us the whole time the Lord Jesus went in and out among us, beginning from John’s baptism until the day Jesus was taken up from us. For one of these must become a witness with us of His resurrection.”",
+      "checked": true,
+      "who": "peter"
+    },
+    {
+      "id": "q8",
+      "from": [20, 42],
+      "to": [20, 106],
+      "text": "‘May his place be deserted; let there be no one to dwell in it,’",
+      "within": "q7",
+      "checked": true,
+      "who": "david",
+      "label": "the psalmist"
+    },
+    {
+      "id": "q9",
+      "from": [20, 112],
+      "to": [20, 144],
+      "text": "‘May another take his position.’",
+      "within": "q7",
+      "checked": true,
+      "who": "david",
+      "label": "the psalmist"
+    },
+    {
+      "id": "q10",
+      "from": [24, 17],
+      "to": [25, 93],
+      "text": "“Lord, You know everyone’s heart. Show us which of these two You have chosen to take up this ministry and apostleship, which Judas abandoned to go to his rightful place.”",
+      "checked": true,
+      "label": "the believers"
+    }
+  ]
+}

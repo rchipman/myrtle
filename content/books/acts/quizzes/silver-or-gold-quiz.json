@@ -1,0 +1,59 @@
+{
+  "id": "silver-or-gold-quiz",
+  "idea": "silver-or-gold",
+  "book": "acts",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What did Peter say he did not have to give the lame man?",
+      "choices": [
+        "Silver or gold",
+        "Bread or water",
+        "A coat or sandals",
+        "A home or a field"
+      ],
+      "answer": 0,
+      "explanation": "Silver or gold I do not have",
+      "ref": "Acts 3:6",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What was the name of the temple gate where the lame man begged?",
+      "choices": ["Eastern", "Sheep", "Beautiful", "Golden"],
+      "answer": 2,
+      "explanation": "the temple gate called Beautiful",
+      "ref": "Acts 3:2",
+      "page": 1
+    },
+    {
+      "id": "q3",
+      "prompt": "What did Peter tell the council about salvation?",
+      "choices": [
+        "It belongs only to Israel",
+        "There is no other name by which we must be saved",
+        "It comes through keeping the law",
+        "It can be bought at the temple"
+      ],
+      "answer": 1,
+      "explanation": "there is no other name under heaven given to men by which we must be saved",
+      "ref": "Acts 4:12",
+      "page": 2
+    },
+    {
+      "id": "q4",
+      "prompt": "What did Gamaliel say would happen if the apostles' work was from God?",
+      "choices": [
+        "It will last only a short time",
+        "It will fail on its own",
+        "Rome will crush it",
+        "You will not be able to stop them"
+      ],
+      "answer": 3,
+      "explanation": "But if it is from God, you will not be able to stop them.",
+      "ref": "Acts 5:39",
+      "page": 4
+    }
+  ],
+  "status": "draft"
+}

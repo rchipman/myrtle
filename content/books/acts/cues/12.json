@@ -1,0 +1,83 @@
+{
+  "cues": [
+    { "at": "1-4", "to": "name:herod-acts-12-1" },
+    { "at": "5-11", "to": "idea:the-angel-and-the-king" },
+    { "at": "12-17", "to": "name:rhoda" },
+    {
+      "at": "18-19",
+      "to": "thing",
+      "title": "Guards who lost a prisoner",
+      "text": "In Roman practice a guard who let a prisoner escape could face the punishment the prisoner would have received. Herod follows that harsh rule."
+    },
+    { "at": "20-23", "to": "name:blastus" },
+    { "at": "24-25", "to": "name:mark" }
+  ],
+  "scenes": [
+    {
+      "at": "1-4",
+      "title": "James killed, Peter seized",
+      "place": "jerusalem",
+      "notes": [
+        {
+          "at": "1",
+          "text": "This Herod is Herod Agrippa I, grandson of Herod the Great. The emperor Claudius had given him rule over all Judea."
+        },
+        {
+          "at": "4",
+          "text": "Four squads of four soldiers each took turns through the four watches of the night."
+        }
+      ]
+    },
+    {
+      "at": "5-11",
+      "title": "An angel in the cell",
+      "place": "jerusalem",
+      "cast": ["peter"],
+      "notes": [
+        {
+          "at": "6",
+          "text": "Peter sleeps soundly on the night before his trial, chained to a soldier on each side."
+        },
+        {
+          "at": "10",
+          "text": "The iron gate led out to the city, which suggests the prison may have been in the Antonia Fortress beside the temple."
+        }
+      ]
+    },
+    {
+      "at": "12-19",
+      "title": "Knocking at Mary's gate",
+      "place": "jerusalem",
+      "cast": ["peter"],
+      "notes": [
+        {
+          "at": "12",
+          "text": "Mary's house had an outer gate and a servant, and was big enough for many to gather. Some think it was where the upper room stood."
+        },
+        {
+          "at": "15",
+          "text": "Some Jews believed each person had a guardian angel who could look like them, so the believers guess it is Peter's angel."
+        },
+        {
+          "at": "17",
+          "text": "This James is the brother of Jesus. From now on he leads the church in Jerusalem."
+        }
+      ]
+    },
+    {
+      "at": "20-25",
+      "title": "Herod at Caesarea",
+      "place": "caesarea",
+      "notes": [
+        {
+          "at": "20",
+          "text": "Tyre and Sidon, port cities to the north, bought much of their grain from the farms of Galilee."
+        },
+        {
+          "at": "25",
+          "text": "John Mark's journey with Barnabas and Saul sets up the travels that fill the rest of Acts."
+        }
+      ]
+    }
+  ]
+}

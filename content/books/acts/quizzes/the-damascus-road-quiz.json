@@ -1,0 +1,64 @@
+{
+  "id": "the-damascus-road-quiz",
+  "idea": "the-damascus-road",
+  "book": "acts",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What did Saul ask the high priest for?",
+      "choices": [
+        "Money for the journey",
+        "Letters to the synagogues in Damascus",
+        "A seat on the council",
+        "Soldiers from the temple guard"
+      ],
+      "answer": 1,
+      "explanation": "requested letters to the synagogues in Damascus",
+      "ref": "Acts 9:2",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What did the voice say to Saul on the road?",
+      "choices": [
+        "Saul, go to the temple",
+        "Saul, you will be king",
+        "Saul, Saul, why do you persecute Me?",
+        "Saul, return to Tarsus"
+      ],
+      "answer": 2,
+      "explanation": "Saul, Saul, why do you persecute Me?",
+      "ref": "Acts 9:4",
+      "page": 1
+    },
+    {
+      "id": "q3",
+      "prompt": "What fell from Saul's eyes when Ananias laid hands on him?",
+      "choices": [
+        "Drops of blood",
+        "Dust from the road",
+        "Tears of joy",
+        "Something like scales"
+      ],
+      "answer": 3,
+      "explanation": "something like scales fell from Saul’s eyes",
+      "ref": "Acts 9:18",
+      "page": 2
+    },
+    {
+      "id": "q4",
+      "prompt": "How did Saul escape from Damascus?",
+      "choices": [
+        "He hid in a cart of grain",
+        "He was lowered in a basket through a window in the wall",
+        "He disguised himself as a soldier",
+        "He slipped out with a caravan"
+      ],
+      "answer": 1,
+      "explanation": "lowered him in a basket through a window in the wall",
+      "ref": "Acts 9:25",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

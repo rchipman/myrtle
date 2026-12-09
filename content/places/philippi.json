@@ -1,0 +1,38 @@
+{
+  "kind": "place",
+  "id": "philippi",
+  "name": "Philippi",
+  "say": {
+    "respell": "FIL-ih-pie"
+  },
+  "original": {
+    "lang": "greek",
+    "text": "Φίλιπποι",
+    "translit": "Philippoi"
+  },
+  "placeholder": "place-roman",
+  "summary": "A Roman colony in Macedonia, named for Philip, father of Alexander the Great. Lydia believed here, and Paul and Silas sang in its jail.",
+  "claims": [
+    {
+      "text": "Philippi was a leading city of that district of Macedonia and a Roman colony.",
+      "certainty": "scripture",
+      "refs": ["Acts 16:12"]
+    },
+    {
+      "text": "Paul and Silas were beaten and jailed at Philippi, and the jailer and his household believed.",
+      "certainty": "scripture",
+      "refs": ["Acts 16:22-34"]
+    }
+  ],
+  "tags": {
+    "passages": ["Acts 16:12", "Acts 16:22-34"],
+    "people": ["lydia", "silas", "paul"]
+  },
+  "location": {
+    "lat": 41.012072,
+    "lon": 24.284576,
+    "confidence": "certain",
+    "sources": ["openbible-geocoding"]
+  },
+  "status": "draft"
+}

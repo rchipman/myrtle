@@ -1,0 +1,66 @@
+{
+  "cues": [
+    { "at": "1-3", "to": "word:circumcision" },
+    { "at": "4-18", "to": "idea:peter-and-cornelius" },
+    { "at": "19-21", "to": "name:phoenicia" },
+    { "at": "22-26", "to": "idea:first-called-christians" },
+    { "at": "27-30", "to": "name:agabus" }
+  ],
+  "scenes": [
+    {
+      "at": "1-18",
+      "title": "Peter explains himself",
+      "place": "jerusalem",
+      "cast": ["peter"],
+      "notes": [
+        {
+          "at": "3",
+          "text": "Eating together was a sign of full fellowship. This is the charge, more than the preaching."
+        },
+        {
+          "at": "12",
+          "text": "Six brothers plus Peter made seven witnesses, more than the two or three the law required."
+        },
+        {
+          "at": "16",
+          "text": "Peter remembers the promise Jesus made in Acts 1:5 and sees it kept again."
+        }
+      ]
+    },
+    {
+      "at": "19-26",
+      "title": "The church at Antioch",
+      "place": "antioch",
+      "cast": ["barnabas", "paul"],
+      "notes": [
+        {
+          "at": "19",
+          "text": "Antioch in Syria was the third city of the Roman Empire after Rome and Alexandria, with perhaps a quarter of a million people."
+        },
+        {
+          "at": "20",
+          "text": "Cyrene was a Greek city on the coast of North Africa, in today's Libya. Simon, who carried Jesus' cross, came from there."
+        },
+        {
+          "at": "25",
+          "text": "Tarsus was about 150 miles from Antioch by land, or a short sail along the coast."
+        }
+      ]
+    },
+    {
+      "at": "27-30",
+      "title": "Famine relief",
+      "place": "antioch",
+      "notes": [
+        {
+          "at": "28",
+          "text": "Roman writers record food shortages in several parts of the empire under Claudius. Josephus tells of a severe famine in Judea in the 40s."
+        },
+        {
+          "at": "30",
+          "text": "This is the first time Acts mentions elders leading the church in Jerusalem."
+        }
+      ]
+    }
+  ]
+}

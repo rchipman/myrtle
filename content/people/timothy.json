@@ -1,0 +1,34 @@
+{
+  "kind": "person",
+  "id": "timothy",
+  "name": "Timothy",
+  "say": {
+    "respell": "TIM-uh-thee"
+  },
+  "original": {
+    "lang": "greek",
+    "text": "Τιμόθεος",
+    "translit": "Timotheos",
+    "meaning": "honoring God"
+  },
+  "placeholder": "man-first-century",
+  "summary": "A young believer from Lystra, son of a Jewish mother and a Greek father, who joined Paul on his second journey and became one of his closest helpers.",
+  "claims": [
+    {
+      "text": "At Lystra Paul met Timothy, whose mother was a Jewish believer and whose father was Greek, and took him along.",
+      "certainty": "scripture",
+      "refs": ["Acts 16:1-3"]
+    },
+    {
+      "text": "Two letters of the New Testament are addressed to Timothy.",
+      "certainty": "scripture",
+      "refs": ["1Tim 1:2", "2Tim 1:2"]
+    }
+  ],
+  "tags": {
+    "passages": ["Acts 16:1-3", "1Tim 1:2", "2Tim 1:2"],
+    "people": ["paul", "silas"],
+    "places": ["lystra"]
+  },
+  "status": "draft"
+}

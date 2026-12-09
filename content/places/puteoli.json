@@ -1,0 +1,33 @@
+{
+  "kind": "place",
+  "id": "puteoli",
+  "name": "Puteoli",
+  "say": {
+    "respell": "pyoo-TEE-oh-lie"
+  },
+  "original": {
+    "lang": "greek",
+    "text": "Ποτίολοι",
+    "translit": "Potioloi"
+  },
+  "aliases": ["Pozzuoli"],
+  "placeholder": "place-roman",
+  "summary": "A busy harbor on the Bay of Naples where grain ships from Egypt unloaded. Paul found believers here and stayed a week.",
+  "claims": [
+    {
+      "text": "At Puteoli they found some brothers who invited them to stay seven days.",
+      "certainty": "scripture",
+      "refs": ["Acts 28:13-14"]
+    }
+  ],
+  "tags": {
+    "passages": ["Acts 28:13-14"]
+  },
+  "location": {
+    "lat": 40.826111,
+    "lon": 14.120556,
+    "confidence": "certain",
+    "sources": ["openbible-geocoding"]
+  },
+  "status": "draft"
+}

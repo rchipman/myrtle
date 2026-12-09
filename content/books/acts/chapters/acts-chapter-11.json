@@ -1,0 +1,42 @@
+{
+  "id": "acts-chapter-11",
+  "book": "acts",
+  "chapter": 11,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What did the circumcised believers in Jerusalem object to?",
+      "choices": [
+        "Peter visited uncircumcised men and ate with them",
+        "Peter took money from a Roman",
+        "Peter left Jerusalem without asking",
+        "Peter healed on the Sabbath"
+      ],
+      "answer": 0,
+      "explanation": "You visited uncircumcised men and ate with them.",
+      "ref": "Acts 11:3"
+    },
+    {
+      "id": "q2",
+      "prompt": "How many brothers went with Peter into Cornelius's home?",
+      "choices": ["Seventy", "Two", "Twelve", "Six"],
+      "answer": 3,
+      "explanation": "These six brothers also went with me",
+      "ref": "Acts 11:12"
+    },
+    {
+      "id": "q3",
+      "prompt": "How did the disciples decide what to send to the believers in Judea?",
+      "choices": [
+        "A tenth of what each owned",
+        "Whatever the apostles demanded",
+        "An equal amount from each",
+        "Each according to his ability"
+      ],
+      "answer": 3,
+      "explanation": "each according to his ability",
+      "ref": "Acts 11:29"
+    }
+  ],
+  "status": "draft"
+}

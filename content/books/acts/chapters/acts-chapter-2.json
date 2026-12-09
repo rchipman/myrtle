@@ -1,0 +1,47 @@
+{
+  "id": "acts-chapter-2",
+  "book": "acts",
+  "chapter": 2,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What sound filled the house on the day of Pentecost?",
+      "choices": [
+        "The sound of trumpets",
+        "A sound like a mighty rushing wind",
+        "Thunder from a clear sky",
+        "The singing of angels"
+      ],
+      "answer": 1,
+      "explanation": "a sound like a mighty rushing wind came from heaven",
+      "ref": "Acts 2:2"
+    },
+    {
+      "id": "q2",
+      "prompt": "What time of day did Peter say it was, to show the believers were not drunk?",
+      "choices": [
+        "The sixth hour",
+        "The ninth hour",
+        "Midnight",
+        "The third hour"
+      ],
+      "answer": 3,
+      "explanation": "It is only the third hour of the day!",
+      "ref": "Acts 2:15"
+    },
+    {
+      "id": "q3",
+      "prompt": "To what four things did the new believers devote themselves?",
+      "choices": [
+        "The law, the temple, the Sabbath and sacrifice",
+        "Fasting, giving, singing and travel",
+        "The apostles' teaching, fellowship, breaking of bread and prayer",
+        "Healing, preaching, baptizing and building"
+      ],
+      "answer": 2,
+      "explanation": "They devoted themselves to the apostles’ teaching and to the fellowship, to the breaking of bread and to prayer.",
+      "ref": "Acts 2:42"
+    }
+  ],
+  "status": "draft"
+}

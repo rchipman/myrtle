@@ -1,0 +1,47 @@
+{
+  "cues": [
+    { "at": "1", "to": "word:ninth-hour" },
+    { "at": "2-10", "to": "idea:silver-or-gold" },
+    { "at": "11-16", "to": "name:solomon-s-portico" },
+    { "at": "17-21", "to": "word:repentance" },
+    { "at": "22-26", "to": "name:moses" }
+  ],
+  "scenes": [
+    {
+      "at": "1-10",
+      "title": "A lame man walks",
+      "place": "beautiful-gate",
+      "cast": ["peter", "john-matt-4-21"],
+      "notes": [
+        {
+          "at": "2",
+          "text": "Begging at a temple gate made sense: worshipers on their way to pray were expected to give to the poor."
+        },
+        {
+          "at": "8",
+          "text": "Isaiah 35 promised that in God's time the lame would leap like a deer."
+        }
+      ]
+    },
+    {
+      "at": "11-26",
+      "title": "Peter speaks in the colonnade",
+      "place": "solomon-s-portico",
+      "cast": ["peter", "john-matt-4-21"],
+      "notes": [
+        {
+          "at": "11",
+          "text": "Solomon's Colonnade was a long roofed walkway of columns along the east side of the temple courts. Jesus had walked and taught there."
+        },
+        {
+          "at": "15",
+          "text": "Author of life can also be read as Prince or Pioneer of life, the one who leads the way."
+        },
+        {
+          "at": "25",
+          "text": "Peter ends with God's promise to Abraham that all families of the earth would be blessed, the promise Acts will follow to the nations."
+        }
+      ]
+    }
+  ]
+}

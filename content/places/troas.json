@@ -1,0 +1,37 @@
+{
+  "kind": "place",
+  "id": "troas",
+  "name": "Troas",
+  "say": {
+    "respell": "TROH-az"
+  },
+  "original": {
+    "lang": "greek",
+    "text": "Τρῳάς",
+    "translit": "Trōas"
+  },
+  "placeholder": "place-roman",
+  "summary": "A port on the northwest coast of Turkey near old Troy. Paul saw the vision of the man of Macedonia here, and later Eutychus fell from a window during his long talk.",
+  "claims": [
+    {
+      "text": "In a vision at Troas a man of Macedonia begged Paul, Come over to Macedonia and help us.",
+      "certainty": "scripture",
+      "refs": ["Acts 16:8-9"]
+    },
+    {
+      "text": "At Troas Eutychus fell from a third-story window and was brought back alive.",
+      "certainty": "scripture",
+      "refs": ["Acts 20:6-12"]
+    }
+  ],
+  "tags": {
+    "passages": ["Acts 16:8-9", "Acts 20:6-12"]
+  },
+  "location": {
+    "lat": 39.751944,
+    "lon": 26.158611,
+    "confidence": "certain",
+    "sources": ["openbible-geocoding"]
+  },
+  "status": "draft"
+}

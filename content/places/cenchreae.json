@@ -1,0 +1,38 @@
+{
+  "kind": "place",
+  "id": "cenchreae",
+  "name": "Cenchreae",
+  "say": {
+    "respell": "SENG-kree-ee"
+  },
+  "original": {
+    "lang": "greek",
+    "text": "Κεγχρεαί",
+    "translit": "Kenchreai"
+  },
+  "placeholder": "place-roman",
+  "summary": "Corinth's eastern harbor. Paul cut his hair here because of a vow, and the church there was served by Phoebe.",
+  "claims": [
+    {
+      "text": "At Cenchreae Paul had his hair cut because of a vow.",
+      "certainty": "scripture",
+      "refs": ["Acts 18:18"]
+    },
+    {
+      "text": "Phoebe served the church at Cenchreae.",
+      "certainty": "scripture",
+      "refs": ["Rom 16:1"]
+    }
+  ],
+  "tags": {
+    "passages": ["Acts 18:18", "Rom 16:1"],
+    "people": ["paul", "phoebe"]
+  },
+  "location": {
+    "lat": 37.884335,
+    "lon": 22.996816,
+    "confidence": "certain",
+    "sources": ["openbible-geocoding"]
+  },
+  "status": "draft"
+}

@@ -1,0 +1,34 @@
+{
+  "kind": "person",
+  "id": "porcius-festus",
+  "name": "Festus",
+  "say": {
+    "respell": "FES-tus"
+  },
+  "original": {
+    "lang": "greek",
+    "text": "Φῆστος",
+    "translit": "Phēstos"
+  },
+  "aliases": ["Porcius Festus"],
+  "placeholder": "roman",
+  "summary": "The Roman governor who took over from Felix in about the year 60. When Festus wanted a trial in Jerusalem, Paul appealed to Caesar, so Festus sent him to Rome.",
+  "claims": [
+    {
+      "text": "Porcius Festus succeeded Felix as governor.",
+      "certainty": "scripture",
+      "refs": ["Acts 24:27"]
+    },
+    {
+      "text": "When Paul said, I appeal to Caesar, Festus answered, To Caesar you will go.",
+      "certainty": "scripture",
+      "refs": ["Acts 25:11-12"]
+    }
+  ],
+  "tags": {
+    "passages": ["Acts 24:27", "Acts 25:11-12"],
+    "people": ["paul", "antonius-felix", "herod-agrippa-ii"],
+    "places": ["caesarea"]
+  },
+  "status": "draft"
+}

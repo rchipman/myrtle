@@ -1,0 +1,47 @@
+{
+  "id": "acts-chapter-9",
+  "book": "acts",
+  "chapter": 9,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "On what street was the house where Saul stayed in Damascus?",
+      "choices": [
+        "Straight Street",
+        "Temple Street",
+        "the Street of Gold",
+        "Market Street"
+      ],
+      "answer": 0,
+      "explanation": "Go to the house of Judas on Straight Street",
+      "ref": "Acts 9:11"
+    },
+    {
+      "id": "q2",
+      "prompt": "For how long had Aeneas been paralyzed?",
+      "choices": [
+        "Three years",
+        "Twelve years",
+        "Eight years",
+        "Thirty-eight years"
+      ],
+      "answer": 2,
+      "explanation": "paralyzed and bedridden for eight years",
+      "ref": "Acts 9:33"
+    },
+    {
+      "id": "q3",
+      "prompt": "With whom did Peter stay in Joppa?",
+      "choices": [
+        "Mary the mother of Mark",
+        "Cornelius the centurion",
+        "A fisherman named Andrew",
+        "A tanner named Simon"
+      ],
+      "answer": 3,
+      "explanation": "Peter stayed for several days in Joppa with a tanner named Simon",
+      "ref": "Acts 9:43"
+    }
+  ],
+  "status": "draft"
+}

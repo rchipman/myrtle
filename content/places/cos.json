@@ -1,0 +1,33 @@
+{
+  "kind": "place",
+  "id": "cos",
+  "name": "Cos",
+  "say": {
+    "respell": "KOS"
+  },
+  "original": {
+    "lang": "greek",
+    "text": "Κῶς",
+    "translit": "Kōs"
+  },
+  "aliases": ["Kos"],
+  "placeholder": "place-roman",
+  "summary": "An island off southwest Turkey, home of the old medical school of Hippocrates, where Paul's ship stopped on the way to Jerusalem.",
+  "claims": [
+    {
+      "text": "They sailed straight to Cos, and the next day to Rhodes.",
+      "certainty": "scripture",
+      "refs": ["Acts 21:1"]
+    }
+  ],
+  "tags": {
+    "passages": ["Acts 21:1"]
+  },
+  "location": {
+    "lat": 36.815278,
+    "lon": 27.110278,
+    "confidence": "certain",
+    "sources": ["openbible-geocoding"]
+  },
+  "status": "draft"
+}

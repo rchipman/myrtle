@@ -1,0 +1,35 @@
+{
+  "kind": "person",
+  "id": "tabitha",
+  "name": "Tabitha",
+  "say": {
+    "respell": "TAB-ih-thuh"
+  },
+  "original": {
+    "lang": "greek",
+    "text": "Ταβιθά",
+    "translit": "Tabitha",
+    "meaning": "gazelle"
+  },
+  "aliases": ["Dorcas"],
+  "placeholder": "woman-first-century",
+  "summary": "A disciple at Joppa, also called Dorcas, known for her good works and the clothes she made for widows. Peter raised her from the dead.",
+  "claims": [
+    {
+      "text": "Tabitha, called Dorcas in Greek, was always doing good and helping the poor.",
+      "certainty": "scripture",
+      "refs": ["Acts 9:36"]
+    },
+    {
+      "text": "Peter knelt, prayed and said, Tabitha, get up, and she sat up.",
+      "certainty": "scripture",
+      "refs": ["Acts 9:40-41"]
+    }
+  ],
+  "tags": {
+    "passages": ["Acts 9:36", "Acts 9:40-41"],
+    "people": ["peter"],
+    "places": ["joppa"]
+  },
+  "status": "draft"
+}

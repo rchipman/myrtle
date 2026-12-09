@@ -1,0 +1,59 @@
+{
+  "id": "the-day-of-pentecost-quiz",
+  "idea": "the-day-of-pentecost",
+  "book": "acts",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What did the believers see resting on each of them at Pentecost?",
+      "choices": [
+        "A white dove",
+        "Drops of oil",
+        "Tongues like flames of fire",
+        "A bright cloud"
+      ],
+      "answer": 2,
+      "explanation": "They saw tongues like flames of fire",
+      "ref": "Acts 2:3",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What did some in the crowd say about the believers?",
+      "choices": [
+        "They are out of their minds with grief",
+        "They are drunk on new wine",
+        "They are Roman spies",
+        "They are prophets of Baal"
+      ],
+      "answer": 1,
+      "explanation": "They are drunk on new wine",
+      "ref": "Acts 2:13",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "Which prophet did Peter quote to explain what was happening?",
+      "choices": ["Isaiah", "Jeremiah", "Joel", "Micah"],
+      "answer": 2,
+      "explanation": "this is what was spoken by the prophet Joel",
+      "ref": "Acts 2:16",
+      "page": 2
+    },
+    {
+      "id": "q4",
+      "prompt": "About how many were added to the believers that day?",
+      "choices": [
+        "Ten thousand",
+        "Five hundred",
+        "Three thousand",
+        "One hundred twenty"
+      ],
+      "answer": 2,
+      "explanation": "about three thousand were added to the believers that day",
+      "ref": "Acts 2:41",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

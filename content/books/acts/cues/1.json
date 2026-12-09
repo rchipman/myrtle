@@ -1,0 +1,72 @@
+{
+  "cues": [
+    { "at": "1-5", "to": "name:theophilus" },
+    { "at": "6-11", "to": "idea:you-will-be-my-witnesses" },
+    { "at": "12-14", "to": "name:mount-of-olives" },
+    { "at": "15-20", "to": "name:akeldama" },
+    { "at": "21-26", "to": "word:casting-lots" }
+  ],
+  "scenes": [
+    {
+      "at": "1-5",
+      "title": "Forty days with the risen Jesus",
+      "place": "jerusalem",
+      "notes": [
+        {
+          "at": "1",
+          "text": "The first book is the Gospel of Luke, which is also addressed to Theophilus. The name means friend of God."
+        },
+        {
+          "at": "3",
+          "text": "Forty days echoes other times of waiting and preparing in Scripture, such as Moses on the mountain and Jesus in the desert."
+        }
+      ]
+    },
+    {
+      "at": "6-11",
+      "title": "Taken up into the sky",
+      "place": "mount-of-olives",
+      "cast": ["peter", "john-matt-4-21"],
+      "notes": [
+        {
+          "at": "6",
+          "text": "Many Jews hoped the Messiah would free Israel from Rome and restore David's kingdom. The disciples still ask about it."
+        }
+      ]
+    },
+    {
+      "at": "12-14",
+      "title": "Waiting in the upper room",
+      "place": "jerusalem",
+      "notes": [
+        {
+          "at": "12",
+          "text": "A Sabbath day's journey was the distance the rabbis allowed for walking on the Sabbath, about two thirds of a mile."
+        },
+        {
+          "at": "14",
+          "text": "Jesus' brothers did not believe in him during his ministry, according to John 7:5. Now they are among those praying."
+        }
+      ]
+    },
+    {
+      "at": "15-26",
+      "title": "Matthias replaces Judas",
+      "place": "jerusalem",
+      "notes": [
+        {
+          "at": "15",
+          "text": "A hundred and twenty may matter: in later Jewish law, a town needed about that many men to have its own council."
+        },
+        {
+          "at": "18",
+          "text": "Matthew 27 says the priests bought the field with the money Judas returned. Both accounts link the field and its name to Judas's death."
+        },
+        {
+          "at": "20",
+          "text": "Peter quotes two psalms, 69 and 109, which are prayers against a betrayer."
+        }
+      ]
+    }
+  ]
+}

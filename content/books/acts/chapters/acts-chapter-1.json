@@ -1,0 +1,42 @@
+{
+  "id": "acts-chapter-1",
+  "book": "acts",
+  "chapter": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "To whom is the book of Acts addressed?",
+      "choices": ["Luke", "Theophilus", "Timothy", "Titus"],
+      "answer": 1,
+      "explanation": "In my first book, O Theophilus",
+      "ref": "Acts 1:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "Who stood beside the apostles as they looked into the sky?",
+      "choices": [
+        "Moses and Elijah",
+        "Two men dressed in white",
+        "Mary and Martha",
+        "Two Roman soldiers"
+      ],
+      "answer": 1,
+      "explanation": "two men dressed in white stood beside them",
+      "ref": "Acts 1:10"
+    },
+    {
+      "id": "q3",
+      "prompt": "Which two men were proposed to replace Judas?",
+      "choices": [
+        "Stephen and Philip",
+        "Joseph called Barsabbas and Matthias",
+        "Barnabas and Silas",
+        "Mark and Luke"
+      ],
+      "answer": 1,
+      "explanation": "Joseph called Barsabbas (also known as Justus) and Matthias",
+      "ref": "Acts 1:23"
+    }
+  ],
+  "status": "draft"
+}

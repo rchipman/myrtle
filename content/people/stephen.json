@@ -1,0 +1,39 @@
+{
+  "kind": "person",
+  "id": "stephen",
+  "name": "Stephen",
+  "say": {
+    "respell": "STEE-vun"
+  },
+  "original": {
+    "lang": "greek",
+    "text": "Στέφανος",
+    "translit": "Stephanos",
+    "meaning": "crown"
+  },
+  "placeholder": "man-first-century",
+  "summary": "One of the seven men chosen to serve the Greek-speaking widows in Jerusalem. Full of grace and power, he gave the longest speech in Acts and was stoned, the first follower of Jesus to die for him.",
+  "claims": [
+    {
+      "text": "Stephen was one of seven men full of the Spirit and wisdom chosen to serve the daily food.",
+      "certainty": "scripture",
+      "refs": ["Acts 6:3-5"]
+    },
+    {
+      "text": "Stephen was stoned outside Jerusalem, praying for those who killed him, while Saul watched their cloaks.",
+      "certainty": "scripture",
+      "refs": ["Acts 7:58-60"]
+    },
+    {
+      "text": "Stephen is honored as the first Christian martyr, his feast kept on December 26 in the West and December 27 in the East.",
+      "certainty": "tradition",
+      "sources": ["wikipedia-saint-stephen"]
+    }
+  ],
+  "tags": {
+    "passages": ["Acts 6:3-5", "Acts 7:58-60"],
+    "people": ["paul"],
+    "places": ["jerusalem"]
+  },
+  "status": "draft"
+}

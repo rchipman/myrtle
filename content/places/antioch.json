@@ -1,0 +1,39 @@
+{
+  "kind": "place",
+  "id": "antioch",
+  "name": "Antioch",
+  "say": {
+    "respell": "AN-tee-ok"
+  },
+  "original": {
+    "lang": "greek",
+    "text": "Ἀντιόχεια",
+    "translit": "Antiocheia"
+  },
+  "aliases": ["Antioch in Syria", "Syrian Antioch", "Antakya"],
+  "placeholder": "place-roman",
+  "summary": "A great city of Roman Syria on the Orontes River, now Antakya in Turkey. Its church sent out Paul and Barnabas, and there the disciples were first called Christians.",
+  "claims": [
+    {
+      "text": "The disciples were first called Christians at Antioch.",
+      "certainty": "scripture",
+      "refs": ["Acts 11:26"]
+    },
+    {
+      "text": "The church at Antioch sent Barnabas and Saul on their first journey.",
+      "certainty": "scripture",
+      "refs": ["Acts 13:1-3"]
+    }
+  ],
+  "tags": {
+    "passages": ["Acts 11:26", "Acts 13:1-3"],
+    "people": ["barnabas", "paul"]
+  },
+  "location": {
+    "lat": 36.226691,
+    "lon": 36.171743,
+    "confidence": "certain",
+    "sources": ["openbible-geocoding"]
+  },
+  "status": "draft"
+}

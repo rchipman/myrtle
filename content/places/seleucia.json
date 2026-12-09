@@ -1,0 +1,33 @@
+{
+  "kind": "place",
+  "id": "seleucia",
+  "name": "Seleucia",
+  "say": {
+    "respell": "sih-LOO-shuh"
+  },
+  "original": {
+    "lang": "greek",
+    "text": "Σελεύκεια",
+    "translit": "Seleukeia"
+  },
+  "placeholder": "place-roman",
+  "summary": "The seaport of Antioch, where the Orontes meets the Mediterranean. Paul and Barnabas sailed from here to Cyprus.",
+  "claims": [
+    {
+      "text": "Barnabas and Saul went down to Seleucia and sailed from there to Cyprus.",
+      "certainty": "scripture",
+      "refs": ["Acts 13:4"]
+    }
+  ],
+  "tags": {
+    "passages": ["Acts 13:4"],
+    "people": ["barnabas", "paul"]
+  },
+  "location": {
+    "lat": 36.124,
+    "lon": 35.922,
+    "confidence": "certain",
+    "sources": ["openbible-geocoding"]
+  },
+  "status": "draft"
+}

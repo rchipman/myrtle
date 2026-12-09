@@ -1,0 +1,59 @@
+{
+  "id": "philip-on-the-desert-road-quiz",
+  "idea": "philip-on-the-desert-road",
+  "book": "acts",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What did the scattered believers do wherever they went?",
+      "choices": [
+        "Hid in caves",
+        "Built synagogues",
+        "Kept silent",
+        "Preached the word"
+      ],
+      "answer": 3,
+      "explanation": "Those who had been scattered preached the word wherever they went.",
+      "ref": "Acts 8:4",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What did Simon offer Peter and John?",
+      "choices": [
+        "His magic books",
+        "Money",
+        "His house",
+        "A place on his council"
+      ],
+      "answer": 1,
+      "explanation": "he offered them money",
+      "ref": "Acts 8:18",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "Which prophet was the Ethiopian reading in his chariot?",
+      "choices": ["Jeremiah", "Ezekiel", "Isaiah", "Daniel"],
+      "answer": 2,
+      "explanation": "sitting in his chariot reading Isaiah the prophet",
+      "ref": "Acts 8:28",
+      "page": 3
+    },
+    {
+      "id": "q4",
+      "prompt": "What did the Ethiopian ask when they came to some water?",
+      "choices": [
+        "What is there to prevent me from being baptized?",
+        "Where is the city of Gaza?",
+        "May I drink from it?",
+        "Is this the Jordan River?"
+      ],
+      "answer": 0,
+      "explanation": "What is there to prevent me from being baptized?",
+      "ref": "Acts 8:36",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

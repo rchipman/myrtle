@@ -1,0 +1,37 @@
+{
+  "kind": "place",
+  "id": "miletus",
+  "name": "Miletus",
+  "say": {
+    "respell": "my-LEE-tus"
+  },
+  "original": {
+    "lang": "greek",
+    "text": "Μίλητος",
+    "translit": "Milētos"
+  },
+  "placeholder": "place-roman",
+  "summary": "An old Greek port south of Ephesus. Paul called the Ephesian elders here and said a tearful goodbye.",
+  "claims": [
+    {
+      "text": "From Miletus Paul sent to Ephesus for the elders of the church.",
+      "certainty": "scripture",
+      "refs": ["Acts 20:17"]
+    },
+    {
+      "text": "They all wept and kissed him, grieving that they would not see his face again.",
+      "certainty": "scripture",
+      "refs": ["Acts 20:37-38"]
+    }
+  ],
+  "tags": {
+    "passages": ["Acts 20:17", "Acts 20:37-38"]
+  },
+  "location": {
+    "lat": 37.531111,
+    "lon": 27.275556,
+    "confidence": "certain",
+    "sources": ["openbible-geocoding"]
+  },
+  "status": "draft"
+}

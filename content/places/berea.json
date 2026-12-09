@@ -1,0 +1,33 @@
+{
+  "kind": "place",
+  "id": "berea",
+  "name": "Berea",
+  "say": {
+    "respell": "buh-REE-uh"
+  },
+  "original": {
+    "lang": "greek",
+    "text": "Βέροια",
+    "translit": "Beroia"
+  },
+  "aliases": ["Beroea", "Veria"],
+  "placeholder": "place-roman",
+  "summary": "A town in Macedonia, now Veria. Its Jews were called more noble-minded because they checked the Scriptures every day to see if Paul's message was true.",
+  "claims": [
+    {
+      "text": "The Bereans received the message eagerly and examined the Scriptures every day.",
+      "certainty": "scripture",
+      "refs": ["Acts 17:10-11"]
+    }
+  ],
+  "tags": {
+    "passages": ["Acts 17:10-11"]
+  },
+  "location": {
+    "lat": 40.518333,
+    "lon": 22.2,
+    "confidence": "certain",
+    "sources": ["openbible-geocoding"]
+  },
+  "status": "draft"
+}

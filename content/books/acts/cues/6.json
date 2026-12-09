@@ -1,0 +1,48 @@
+{
+  "cues": [
+    { "at": "1-7", "to": "idea:stephen-full-of-grace" },
+    { "at": "8-10", "to": "name:freedmen" },
+    { "at": "11-15", "to": "name:stephen" }
+  ],
+  "scenes": [
+    {
+      "at": "1-7",
+      "title": "Seven chosen to serve",
+      "place": "jerusalem",
+      "notes": [
+        {
+          "at": "1",
+          "text": "Grecian Jews had grown up abroad and spoke Greek. Hebraic Jews were local and spoke Aramaic."
+        },
+        {
+          "at": "6",
+          "text": "Laying on hands was an old sign of handing on a task, as when Moses laid his hands on Joshua."
+        },
+        {
+          "at": "7",
+          "text": "Thousands of priests served the temple in turns, most of them far from the powerful high priestly families."
+        }
+      ]
+    },
+    {
+      "at": "8-15",
+      "title": "Stephen arrested",
+      "place": "jerusalem",
+      "cast": ["stephen"],
+      "notes": [
+        {
+          "at": "9",
+          "text": "Freedmen were former slaves or their children. Many Jews taken to Rome as captives were later freed."
+        },
+        {
+          "at": "9",
+          "text": "Cilicia was the province of Tarsus, Saul's hometown, so Saul may have known this synagogue."
+        },
+        {
+          "at": "14",
+          "text": "The charge echoes one brought against Jesus at his trial: that he would destroy the temple."
+        }
+      ]
+    }
+  ]
+}

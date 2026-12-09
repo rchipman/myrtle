@@ -1,0 +1,34 @@
+{
+  "kind": "person",
+  "id": "herod-agrippa-ii",
+  "name": "Herod Agrippa II",
+  "say": {
+    "respell": "uh-GRIP-uh"
+  },
+  "original": {
+    "lang": "greek",
+    "text": "Ἀγρίππας",
+    "translit": "Agrippas"
+  },
+  "aliases": ["Agrippa", "King Agrippa"],
+  "placeholder": "roman",
+  "summary": "Son of Herod Agrippa I and the last king of Herod's family. With his sister Bernice he heard Paul's defense at Caesarea and said Paul could have been set free.",
+  "claims": [
+    {
+      "text": "King Agrippa and Bernice came to Caesarea to greet Festus and heard Paul speak.",
+      "certainty": "scripture",
+      "refs": ["Acts 25:13", "Acts 25:23"]
+    },
+    {
+      "text": "Agrippa said to Festus that Paul could have been released if he had not appealed to Caesar.",
+      "certainty": "scripture",
+      "refs": ["Acts 26:32"]
+    }
+  ],
+  "tags": {
+    "passages": ["Acts 25:13", "Acts 25:23", "Acts 26:32"],
+    "people": ["herod-agrippa-i", "paul", "porcius-festus"],
+    "places": ["caesarea"]
+  },
+  "status": "draft"
+}

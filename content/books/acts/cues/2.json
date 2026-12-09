@@ -1,0 +1,82 @@
+{
+  "cues": [
+    { "at": "1-4", "to": "word:pentecost" },
+    { "at": "5-13", "to": "idea:the-day-of-pentecost" },
+    { "at": "14-15", "to": "word:third-hour" },
+    { "at": "16-21", "to": "name:joel-joel-1-1" },
+    { "at": "22-36", "to": "name:david" },
+    { "at": "37-41", "to": "word:baptism" },
+    { "at": "42-47", "to": "idea:everything-in-common" }
+  ],
+  "scenes": [
+    {
+      "at": "1-4",
+      "title": "Wind and fire",
+      "place": "jerusalem",
+      "notes": [
+        {
+          "at": "2",
+          "text": "In both Hebrew and Greek, the same word can mean wind, breath and spirit."
+        }
+      ]
+    },
+    {
+      "at": "5-13",
+      "title": "Every one in his own language",
+      "place": "jerusalem",
+      "notes": [
+        {
+          "at": "9",
+          "text": "The list runs roughly from east to west, from Parthia beyond the Euphrates to Rome, the edges of the Jewish world of the time."
+        },
+        {
+          "at": "11",
+          "text": "Converts to Judaism were Gentiles who had taken on the law of Moses in full."
+        }
+      ]
+    },
+    {
+      "at": "14-36",
+      "title": "Peter's sermon",
+      "place": "jerusalem",
+      "cast": ["peter"],
+      "notes": [
+        {
+          "at": "25",
+          "text": "Peter quotes Psalm 16. He argues that David could not have meant himself, since David's body did decay."
+        },
+        {
+          "at": "29",
+          "text": "A tomb said to be David's was shown in Jerusalem in this time. Josephus says Herod the Great once raided it for treasure."
+        },
+        {
+          "at": "34",
+          "text": "Psalm 110 is often said to be the Old Testament passage the New Testament quotes most often."
+        }
+      ]
+    },
+    {
+      "at": "37-41",
+      "title": "Three thousand baptized",
+      "place": "jerusalem",
+      "cast": ["peter"],
+      "notes": [
+        {
+          "at": "41",
+          "text": "Archaeologists have found many stepped pools for ritual washing near the temple's southern steps, where large crowds could have been baptized."
+        }
+      ]
+    },
+    {
+      "at": "42-47",
+      "title": "The first believers",
+      "place": "jerusalem",
+      "notes": [
+        {
+          "at": "46",
+          "text": "The believers still meet in the temple courts. They do not yet see themselves as leaving Judaism."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "id": "first-called-christians-quiz",
+  "idea": "first-called-christians",
+  "book": "acts",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "To whom did men from Cyprus and Cyrene begin speaking in Antioch?",
+      "choices": [
+        "The priests",
+        "The Roman soldiers",
+        "The Greeks",
+        "Only the Jews"
+      ],
+      "answer": 2,
+      "explanation": "began speaking to the Greeks as well",
+      "ref": "Acts 11:20",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "Where did Barnabas go to look for Saul?",
+      "choices": ["Cyprus", "Damascus", "Jerusalem", "Tarsus"],
+      "answer": 3,
+      "explanation": "Barnabas went to Tarsus to look for Saul",
+      "ref": "Acts 11:25",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "Where were the disciples first called Christians?",
+      "choices": ["Antioch", "Damascus", "Rome", "Jerusalem"],
+      "answer": 0,
+      "explanation": "The disciples were first called Christians at Antioch.",
+      "ref": "Acts 11:26",
+      "page": 2
+    },
+    {
+      "id": "q4",
+      "prompt": "What did Agabus predict?",
+      "choices": [
+        "A great famine",
+        "An earthquake",
+        "A war with Rome",
+        "The fall of the temple"
+      ],
+      "answer": 0,
+      "explanation": "a great famine would sweep across the whole world",
+      "ref": "Acts 11:28",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

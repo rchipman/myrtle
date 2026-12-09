@@ -1,0 +1,42 @@
+{
+  "id": "acts-chapter-10",
+  "book": "acts",
+  "chapter": 10,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "In what unit was Cornelius a centurion?",
+      "choices": [
+        "The Italian Regiment",
+        "The Tenth Legion",
+        "The Imperial Guard",
+        "The Syrian Cavalry"
+      ],
+      "answer": 0,
+      "explanation": "a centurion in what was called the Italian Regiment",
+      "ref": "Acts 10:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "How many times did Peter's vision of the sheet happen?",
+      "choices": ["Twice", "Once", "Seven times", "Three times"],
+      "answer": 3,
+      "explanation": "This happened three times",
+      "ref": "Acts 10:16"
+    },
+    {
+      "id": "q3",
+      "prompt": "What did Cornelius do when Peter arrived?",
+      "choices": [
+        "Fell at his feet to worship him",
+        "Asked him to wait outside",
+        "Ordered him arrested",
+        "Offered him a sacrifice"
+      ],
+      "answer": 0,
+      "explanation": "fell at his feet to worship him",
+      "ref": "Acts 10:25"
+    }
+  ],
+  "status": "draft"
+}

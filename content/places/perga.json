@@ -1,0 +1,38 @@
+{
+  "kind": "place",
+  "id": "perga",
+  "name": "Perga",
+  "say": {
+    "respell": "PUR-guh"
+  },
+  "original": {
+    "lang": "greek",
+    "text": "Πέργη",
+    "translit": "Pergē"
+  },
+  "placeholder": "place-roman",
+  "summary": "A city in Pamphylia, in southern Turkey, a few miles inland. John Mark left Paul and Barnabas here and went home to Jerusalem.",
+  "claims": [
+    {
+      "text": "At Perga John left them and returned to Jerusalem.",
+      "certainty": "scripture",
+      "refs": ["Acts 13:13"]
+    },
+    {
+      "text": "On the way back they preached the word in Perga.",
+      "certainty": "scripture",
+      "refs": ["Acts 14:25"]
+    }
+  ],
+  "tags": {
+    "passages": ["Acts 13:13", "Acts 14:25"],
+    "people": ["john-mark"]
+  },
+  "location": {
+    "lat": 36.960353,
+    "lon": 30.853686,
+    "confidence": "certain",
+    "sources": ["openbible-geocoding"]
+  },
+  "status": "draft"
+}

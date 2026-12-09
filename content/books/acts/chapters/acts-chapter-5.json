@@ -1,0 +1,42 @@
+{
+  "id": "acts-chapter-5",
+  "book": "acts",
+  "chapter": 5,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "How long after Ananias did his wife Sapphira come in?",
+      "choices": [
+        "About three hours",
+        "About a week",
+        "About three days",
+        "About an hour"
+      ],
+      "answer": 0,
+      "explanation": "About three hours later his wife also came in",
+      "ref": "Acts 5:7"
+    },
+    {
+      "id": "q2",
+      "prompt": "What did people hope would fall on the sick as Peter passed by?",
+      "choices": ["His hand", "His cloak", "His words", "His shadow"],
+      "answer": 3,
+      "explanation": "at least Peter’s shadow might fall on some of them",
+      "ref": "Acts 5:15"
+    },
+    {
+      "id": "q3",
+      "prompt": "Who opened the doors of the jail and brought the apostles out?",
+      "choices": [
+        "A friendly guard",
+        "An angel of the Lord",
+        "An earthquake",
+        "Gamaliel"
+      ],
+      "answer": 1,
+      "explanation": "an angel of the Lord opened the doors of the jail",
+      "ref": "Acts 5:19"
+    }
+  ],
+  "status": "draft"
+}

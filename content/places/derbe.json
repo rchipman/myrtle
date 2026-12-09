@@ -1,0 +1,32 @@
+{
+  "kind": "place",
+  "id": "derbe",
+  "name": "Derbe",
+  "say": {
+    "respell": "DUR-bee"
+  },
+  "original": {
+    "lang": "greek",
+    "text": "Δέρβη",
+    "translit": "Derbē"
+  },
+  "placeholder": "place-roman",
+  "summary": "A town of Lycaonia, the farthest point of Paul's first journey. Its exact site is not certain.",
+  "claims": [
+    {
+      "text": "At Derbe Paul and Barnabas preached the gospel and made many disciples.",
+      "certainty": "scripture",
+      "refs": ["Acts 14:20-21"]
+    }
+  ],
+  "tags": {
+    "passages": ["Acts 14:20-21"]
+  },
+  "location": {
+    "lat": 37.348569,
+    "lon": 33.361453,
+    "confidence": "likely",
+    "sources": ["openbible-geocoding"]
+  },
+  "status": "draft"
+}

@@ -1,0 +1,99 @@
+{
+  "book": "acts",
+  "chapter": 2,
+  "quotes": [
+    {
+      "id": "q1",
+      "from": [7, 34],
+      "to": [11, 115],
+      "text": "“Are not all these who are speaking Galileans? How is it then that each of us hears them in his own native language? Parthians, Medes, and Elamites; residents of Mesopotamia, Judea and Cappadocia, Pontus and Asia, Phrygia and Pamphylia, Egypt and the parts of Libya near Cyrene; visitors from Rome, both Jews and converts to Judaism; Cretans and Arabs—we hear them declaring the wonders of God in our own tongues!”",
+      "checked": true,
+      "label": "the crowd"
+    },
+    {
+      "id": "q2",
+      "from": [12, 49],
+      "to": [12, 71],
+      "text": "“What does this mean?”",
+      "checked": true,
+      "label": "the crowd"
+    },
+    {
+      "id": "q3",
+      "from": [13, 33],
+      "to": [13, 62],
+      "text": "“They are drunk on new wine!”",
+      "checked": true,
+      "label": "mockers"
+    },
+    {
+      "id": "q4",
+      "from": [14, 83],
+      "to": [36, 117],
+      "text": "“Men of Judea and all who dwell in Jerusalem, let this be known to you, and listen carefully to my words. These men are not drunk, as you suppose. It is only the third hour of the day! No, this is what was spoken by the prophet Joel: ‘In the last days, God says, I will pour out My Spirit on all people. Your sons and daughters will prophesy, your young men will see visions, your old men will dream dreams. Even on My menservants and maidservants I will pour out My Spirit in those days, and they will prophesy. I will show wonders in the heavens above and signs on the earth below, blood and fire and billows of smoke. The sun will be turned to darkness, and the moon to blood, before the coming of the great and glorious Day of the Lord. And everyone who calls on the name of the Lord will be saved.’ Men of Israel, listen to this message: Jesus of Nazareth was a man certified by God to you by miracles, wonders, and signs, which God did among you through Him, as you yourselves know. He was delivered up by God’s set plan and foreknowledge, and you, by the hands of the lawless, put Him to death by nailing Him to the cross. But God raised Him from the dead, releasing Him from the agony of death, because it was impossible for death to keep Him in its grip. David says about Him: ‘I saw the Lord always before me; because He is at my right hand, I will not be shaken. Therefore my heart is glad and my tongue rejoices; my body also will dwell in hope, because You will not abandon my soul to Hades, nor will You let Your Holy One see decay. You have made known to me the paths of life; You will fill me with joy in Your presence.’ Brothers, I can tell you with confidence that the patriarch David died and was buried, and his tomb is with us to this day. But he was a prophet and knew that God had promised him on oath that He would place one of his descendants on his throne. Foreseeing this, David spoke about the resurrection of the Christ, that He was not abandoned to Hades, nor did His body see decay. God has raised this Jesus to life, to which we are all witnesses. Exalted, then, to the right hand of God, He has received from the Father the promised Holy Spirit and has poured out what you now see and hear. For David did not ascend into heaven, but he himself says: ‘The Lord said to my Lord, “Sit at My right hand until I make Your enemies a footstool for Your feet.”’ Therefore let all Israel know with certainty that God has made this Jesus, whom you crucified, both Lord and Christ!”",
+      "checked": true,
+      "who": "peter"
+    },
+    {
+      "id": "q5",
+      "from": [17, 0],
+      "to": [21, 62],
+      "text": "‘In the last days, God says, I will pour out My Spirit on all people. Your sons and daughters will prophesy, your young men will see visions, your old men will dream dreams. Even on My menservants and maidservants I will pour out My Spirit in those days, and they will prophesy. I will show wonders in the heavens above and signs on the earth below, blood and fire and billows of smoke. The sun will be turned to darkness, and the moon to blood, before the coming of the great and glorious Day of the Lord. And everyone who calls on the name of the Lord will be saved.’",
+      "within": "q4",
+      "checked": true,
+      "who": "lord",
+      "label": "God, through Joel"
+    },
+    {
+      "id": "q6",
+      "from": [25, 22],
+      "to": [28, 89],
+      "text": "‘I saw the Lord always before me; because He is at my right hand, I will not be shaken. Therefore my heart is glad and my tongue rejoices; my body also will dwell in hope, because You will not abandon my soul to Hades, nor will You let Your Holy One see decay. You have made known to me the paths of life; You will fill me with joy in Your presence.’",
+      "within": "q4",
+      "checked": true,
+      "who": "david"
+    },
+    {
+      "id": "q7",
+      "from": [34, 59],
+      "to": [35, 54],
+      "text": "‘The Lord said to my Lord, “Sit at My right hand until I make Your enemies a footstool for Your feet.”’",
+      "within": "q4",
+      "checked": true,
+      "who": "david"
+    },
+    {
+      "id": "q8",
+      "from": [34, 86],
+      "to": [35, 53],
+      "text": "“Sit at My right hand until I make Your enemies a footstool for Your feet.”",
+      "within": "q7",
+      "checked": true,
+      "who": "lord"
+    },
+    {
+      "id": "q9",
+      "from": [37, 95],
+      "to": [37, 124],
+      "text": "“Brothers, what shall we do?”",
+      "checked": true,
+      "label": "the crowd"
+    },
+    {
+      "id": "q10",
+      "from": [38, 15],
+      "to": [39, 124],
+      "text": "“Repent and be baptized, every one of you, in the name of Jesus Christ for the forgiveness of your sins, and you will receive the gift of the Holy Spirit. This promise belongs to you and your children and to all who are far off—to all whom the Lord our God will call to Himself.”",
+      "checked": true,
+      "who": "peter"
+    },
+    {
+      "id": "q11",
+      "from": [40, 55],
+      "to": [40, 95],
+      "text": "“Be saved from this corrupt generation.”",
+      "checked": true,
+      "who": "peter"
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "cues": [
+    { "at": "1-11", "to": "idea:everything-in-common" },
+    { "at": "12-16", "to": "name:solomon-s-portico" },
+    { "at": "17-26", "to": "word:sadducee" },
+    { "at": "27-32", "to": "word:high-priest" },
+    { "at": "33-42", "to": "word:pharisee" }
+  ],
+  "scenes": [
+    {
+      "at": "1-11",
+      "title": "Ananias and Sapphira",
+      "place": "jerusalem",
+      "cast": ["peter"],
+      "notes": [
+        {
+          "at": "2",
+          "text": "Kept back translates a rare Greek word used in the Greek Old Testament for Achan, who secretly kept some of the plunder at Jericho."
+        },
+        {
+          "at": "11",
+          "text": "This is the first time Acts uses the word church, from a Greek word for an assembly of people called together."
+        }
+      ]
+    },
+    {
+      "at": "12-16",
+      "title": "Signs in the colonnade",
+      "place": "solomon-s-portico",
+      "notes": [
+        {
+          "at": "15",
+          "text": "The hope that a shadow could heal shows how widely the apostles' reputation had spread."
+        }
+      ]
+    },
+    {
+      "at": "17-26",
+      "title": "Arrested and freed",
+      "place": "jerusalem",
+      "notes": [
+        {
+          "at": "17",
+          "text": "The Sadducees did not believe in resurrection, so preaching a risen Jesus troubled them twice over."
+        },
+        {
+          "at": "26",
+          "text": "The officers handle the apostles gently. The leaders fear the crowd more than the crowd fears them."
+        }
+      ]
+    },
+    {
+      "at": "27-32",
+      "title": "We must obey God",
+      "place": "jerusalem",
+      "cast": ["peter"],
+      "notes": [
+        {
+          "at": "30",
+          "text": "Hanging on a tree recalls Deuteronomy 21, which calls anyone hung on a tree cursed. Peter turns the shame of the cross on its head."
+        }
+      ]
+    },
+    {
+      "at": "33-42",
+      "title": "Gamaliel's advice",
+      "place": "jerusalem",
+      "notes": [
+        {
+          "at": "34",
+          "text": "Gamaliel was the grandson of the great teacher Hillel, by tradition. Paul later says he studied at Gamaliel's feet."
+        },
+        {
+          "at": "40",
+          "text": "Flogging under Jewish law was limited to forty lashes, and in practice thirty-nine, to be sure not to go over."
+        }
+      ]
+    }
+  ]
+}

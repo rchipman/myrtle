@@ -1,0 +1,32 @@
+{
+  "kind": "place",
+  "id": "samothrace",
+  "name": "Samothrace",
+  "say": {
+    "respell": "SAM-oh-thrays"
+  },
+  "original": {
+    "lang": "greek",
+    "text": "Σαμοθρᾴκη",
+    "translit": "Samothrakē"
+  },
+  "placeholder": "place-roman",
+  "summary": "A mountainous island in the northern Aegean where Paul's ship stopped for the night on the way from Troas to Macedonia.",
+  "claims": [
+    {
+      "text": "Sailing from Troas, they ran a straight course to Samothrace.",
+      "certainty": "scripture",
+      "refs": ["Acts 16:11"]
+    }
+  ],
+  "tags": {
+    "passages": ["Acts 16:11"]
+  },
+  "location": {
+    "lat": 40.45,
+    "lon": 25.583333,
+    "confidence": "certain",
+    "sources": ["openbible-geocoding"]
+  },
+  "status": "draft"
+}

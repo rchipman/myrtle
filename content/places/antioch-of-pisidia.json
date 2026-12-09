@@ -1,0 +1,39 @@
+{
+  "kind": "place",
+  "id": "antioch-of-pisidia",
+  "name": "Antioch of Pisidia",
+  "say": {
+    "respell": "AN-tee-ok of pih-SID-ee-uh"
+  },
+  "original": {
+    "lang": "greek",
+    "text": "Ἀντιόχεια ἡ Πισιδία",
+    "translit": "Antiocheia hē Pisidia"
+  },
+  "aliases": ["Pisidian Antioch"],
+  "placeholder": "place-roman",
+  "summary": "A Roman colony in the hills of central Turkey, not the same as Antioch in Syria. Paul's first long sermon in Acts was given in its synagogue.",
+  "claims": [
+    {
+      "text": "In the synagogue at Pisidian Antioch Paul told Israel's story from Egypt to David and Jesus.",
+      "certainty": "scripture",
+      "refs": ["Acts 13:14-41"]
+    },
+    {
+      "text": "There Paul and Barnabas said they were turning to the Gentiles.",
+      "certainty": "scripture",
+      "refs": ["Acts 13:46-48"]
+    }
+  ],
+  "tags": {
+    "passages": ["Acts 13:14-41", "Acts 13:46-48"],
+    "people": ["paul", "barnabas"]
+  },
+  "location": {
+    "lat": 38.306111,
+    "lon": 31.189167,
+    "confidence": "certain",
+    "sources": ["openbible-geocoding"]
+  },
+  "status": "draft"
+}

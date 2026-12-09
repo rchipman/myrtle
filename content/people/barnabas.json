@@ -1,0 +1,40 @@
+{
+  "kind": "person",
+  "id": "barnabas",
+  "name": "Barnabas",
+  "say": {
+    "respell": "BAR-nuh-bus"
+  },
+  "original": {
+    "lang": "greek",
+    "text": "Βαρναβᾶς",
+    "translit": "Barnabas",
+    "meaning": "son of encouragement (Acts 4:36)"
+  },
+  "aliases": ["Joseph", "Joses"],
+  "placeholder": "man-first-century",
+  "summary": "A Levite from Cyprus named Joseph, nicknamed Barnabas, son of encouragement. He sold a field for the poor, vouched for Saul in Jerusalem and led the church at Antioch with him.",
+  "claims": [
+    {
+      "text": "Joseph, a Levite from Cyprus whom the apostles called Barnabas, sold a field and laid the money at the apostles' feet.",
+      "certainty": "scripture",
+      "refs": ["Acts 4:36-37"]
+    },
+    {
+      "text": "Barnabas brought Saul to the apostles in Jerusalem and later fetched him from Tarsus to Antioch.",
+      "certainty": "scripture",
+      "refs": ["Acts 9:27", "Acts 11:25-26"]
+    },
+    {
+      "text": "Barnabas and Paul parted ways over whether to take John Mark on their second journey.",
+      "certainty": "scripture",
+      "refs": ["Acts 15:36-39"]
+    }
+  ],
+  "tags": {
+    "passages": ["Acts 4:36-37", "Acts 9:27", "Acts 11:25-26", "Acts 15:36-39"],
+    "people": ["paul", "john-mark"],
+    "places": ["cyprus", "antioch"]
+  },
+  "status": "draft"
+}

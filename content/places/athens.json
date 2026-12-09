@@ -1,0 +1,38 @@
+{
+  "kind": "place",
+  "id": "athens",
+  "name": "Athens",
+  "say": {
+    "respell": "ATH-unz"
+  },
+  "original": {
+    "lang": "greek",
+    "text": "Ἀθῆναι",
+    "translit": "Athēnai"
+  },
+  "placeholder": "place-roman",
+  "summary": "The old center of Greek learning, full of temples and statues in Paul's day. Paul spoke to its council on the Areopagus about an altar to an unknown god.",
+  "claims": [
+    {
+      "text": "Paul was troubled to see the city full of idols.",
+      "certainty": "scripture",
+      "refs": ["Acts 17:16"]
+    },
+    {
+      "text": "Standing in the meeting of the Areopagus, Paul spoke about an altar to an unknown god.",
+      "certainty": "scripture",
+      "refs": ["Acts 17:22-23"]
+    }
+  ],
+  "tags": {
+    "passages": ["Acts 17:16", "Acts 17:22-23"],
+    "people": ["paul"]
+  },
+  "location": {
+    "lat": 37.971851,
+    "lon": 23.726738,
+    "confidence": "certain",
+    "sources": ["openbible-geocoding"]
+  },
+  "status": "draft"
+}

@@ -1,0 +1,32 @@
+{
+  "kind": "place",
+  "id": "assos",
+  "name": "Assos",
+  "say": {
+    "respell": "AS-os"
+  },
+  "original": {
+    "lang": "greek",
+    "text": "Ἄσσος",
+    "translit": "Assos"
+  },
+  "placeholder": "place-roman",
+  "summary": "A hilltop port on the northwest coast of Turkey. Paul walked here from Troas while his friends sailed, and then joined them on board.",
+  "claims": [
+    {
+      "text": "Paul planned to go on foot to Assos, where the others took him aboard.",
+      "certainty": "scripture",
+      "refs": ["Acts 20:13-14"]
+    }
+  ],
+  "tags": {
+    "passages": ["Acts 20:13-14"]
+  },
+  "location": {
+    "lat": 39.490556,
+    "lon": 26.336667,
+    "confidence": "certain",
+    "sources": ["openbible-geocoding"]
+  },
+  "status": "draft"
+}

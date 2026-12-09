@@ -1,0 +1,38 @@
+{
+  "kind": "place",
+  "id": "ephesus",
+  "name": "Ephesus",
+  "say": {
+    "respell": "EF-uh-sus"
+  },
+  "original": {
+    "lang": "greek",
+    "text": "Ἔφεσος",
+    "translit": "Ephesos"
+  },
+  "placeholder": "place-roman",
+  "summary": "A great port of the Roman province of Asia, on the west coast of Turkey, famous for its temple of Artemis. Paul taught there for over two years.",
+  "claims": [
+    {
+      "text": "Paul taught daily in the lecture hall of Tyrannus for two years, so that all who lived in Asia heard the word.",
+      "certainty": "scripture",
+      "refs": ["Acts 19:9-10"]
+    },
+    {
+      "text": "The silversmiths of Ephesus started a riot, shouting, Great is Artemis of the Ephesians.",
+      "certainty": "scripture",
+      "refs": ["Acts 19:23-34"]
+    }
+  ],
+  "tags": {
+    "passages": ["Acts 19:9-10", "Acts 19:23-34"],
+    "people": ["paul", "priscilla", "aquila"]
+  },
+  "location": {
+    "lat": 37.939125,
+    "lon": 27.3407,
+    "confidence": "certain",
+    "sources": ["openbible-geocoding"]
+  },
+  "status": "draft"
+}

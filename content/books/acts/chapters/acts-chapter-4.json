@@ -1,0 +1,47 @@
+{
+  "id": "acts-chapter-4",
+  "book": "acts",
+  "chapter": 4,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "About how many men believed after Peter and John spoke at the temple?",
+      "choices": [
+        "About twelve hundred",
+        "About three hundred",
+        "About five thousand",
+        "About fifty"
+      ],
+      "answer": 2,
+      "explanation": "the number of men grew to about five thousand",
+      "ref": "Acts 4:4"
+    },
+    {
+      "id": "q2",
+      "prompt": "What did the council notice about Peter and John?",
+      "choices": [
+        "They were unschooled, ordinary men",
+        "They were rich landowners",
+        "They were Roman citizens",
+        "They were trained priests"
+      ],
+      "answer": 0,
+      "explanation": "they were unschooled, ordinary men",
+      "ref": "Acts 4:13"
+    },
+    {
+      "id": "q3",
+      "prompt": "What happened after the believers prayed for boldness?",
+      "choices": [
+        "It began to rain",
+        "A light filled the sky",
+        "Their meeting place was shaken",
+        "The temple doors opened"
+      ],
+      "answer": 2,
+      "explanation": "their meeting place was shaken",
+      "ref": "Acts 4:31"
+    }
+  ],
+  "status": "draft"
+}

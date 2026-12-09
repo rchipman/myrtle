@@ -1,0 +1,39 @@
+{
+  "kind": "place",
+  "id": "caesarea",
+  "name": "Caesarea",
+  "say": {
+    "respell": "see-zuh-REE-uh"
+  },
+  "original": {
+    "lang": "greek",
+    "text": "Καισάρεια",
+    "translit": "Kaisareia"
+  },
+  "aliases": ["Caesarea Maritima"],
+  "placeholder": "place-roman",
+  "summary": "Herod the Great's harbor city on the coast of Israel, the seat of Rome's governors. Cornelius lived here, Philip settled here and Paul was held here for two years.",
+  "claims": [
+    {
+      "text": "Cornelius, a centurion, lived at Caesarea.",
+      "certainty": "scripture",
+      "refs": ["Acts 10:1"]
+    },
+    {
+      "text": "Paul was kept under guard at Caesarea for two years under Felix.",
+      "certainty": "scripture",
+      "refs": ["Acts 23:33-35", "Acts 24:27"]
+    }
+  ],
+  "tags": {
+    "passages": ["Acts 10:1", "Acts 23:33-35", "Acts 24:27"],
+    "people": ["cornelius", "philip-the-evangelist", "paul", "herod-the-great"]
+  },
+  "location": {
+    "lat": 32.5,
+    "lon": 34.891667,
+    "confidence": "certain",
+    "sources": ["openbible-geocoding"]
+  },
+  "status": "draft"
+}

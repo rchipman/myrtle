@@ -1,0 +1,38 @@
+{
+  "kind": "place",
+  "id": "cyprus",
+  "name": "Cyprus",
+  "say": {
+    "respell": "SY-prus"
+  },
+  "original": {
+    "lang": "greek",
+    "text": "Κύπρος",
+    "translit": "Kypros"
+  },
+  "placeholder": "place-roman",
+  "summary": "A large island in the eastern Mediterranean, home of Barnabas. Paul and Barnabas crossed it from Salamis to Paphos on their first journey.",
+  "claims": [
+    {
+      "text": "Barnabas was a Levite from Cyprus.",
+      "certainty": "scripture",
+      "refs": ["Acts 4:36"]
+    },
+    {
+      "text": "Barnabas and Saul preached across the island from Salamis to Paphos.",
+      "certainty": "scripture",
+      "refs": ["Acts 13:4-6"]
+    }
+  ],
+  "tags": {
+    "passages": ["Acts 4:36", "Acts 13:4-6"],
+    "people": ["barnabas"]
+  },
+  "location": {
+    "lat": 35,
+    "lon": 33,
+    "confidence": "certain",
+    "sources": ["openbible-geocoding"]
+  },
+  "status": "draft"
+}

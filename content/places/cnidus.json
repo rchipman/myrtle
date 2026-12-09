@@ -1,0 +1,32 @@
+{
+  "kind": "place",
+  "id": "cnidus",
+  "name": "Cnidus",
+  "say": {
+    "respell": "NY-dus"
+  },
+  "original": {
+    "lang": "greek",
+    "text": "Κνίδος",
+    "translit": "Knidos"
+  },
+  "placeholder": "place-roman",
+  "summary": "A port at the tip of a long peninsula in southwest Turkey. Strong winds kept Paul's ship from going on past it.",
+  "claims": [
+    {
+      "text": "They sailed slowly for many days and arrived with difficulty off Cnidus.",
+      "certainty": "scripture",
+      "refs": ["Acts 27:7"]
+    }
+  ],
+  "tags": {
+    "passages": ["Acts 27:7"]
+  },
+  "location": {
+    "lat": 36.685833,
+    "lon": 27.375,
+    "confidence": "certain",
+    "sources": ["openbible-geocoding"]
+  },
+  "status": "draft"
+}

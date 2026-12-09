@@ -1,0 +1,33 @@
+{
+  "kind": "place",
+  "id": "ptolemais",
+  "name": "Ptolemais",
+  "say": {
+    "respell": "tol-uh-MAY-is"
+  },
+  "original": {
+    "lang": "greek",
+    "text": "Πτολεμαΐς",
+    "translit": "Ptolemais"
+  },
+  "aliases": ["Acco", "Acre"],
+  "placeholder": "place-roman",
+  "summary": "The Greek name of old Acco, a port north of Mount Carmel. Paul greeted the believers there for a day on his way to Caesarea.",
+  "claims": [
+    {
+      "text": "From Tyre they came to Ptolemais, greeted the brothers and stayed with them one day.",
+      "certainty": "scripture",
+      "refs": ["Acts 21:7"]
+    }
+  ],
+  "tags": {
+    "passages": ["Acts 21:7"]
+  },
+  "location": {
+    "lat": 32.921111,
+    "lon": 35.088333,
+    "confidence": "certain",
+    "sources": ["openbible-geocoding"]
+  },
+  "status": "draft"
+}

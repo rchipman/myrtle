@@ -1,0 +1,39 @@
+{
+  "kind": "person",
+  "id": "philip-the-evangelist",
+  "name": "Philip the evangelist",
+  "say": {
+    "respell": "FIL-ip"
+  },
+  "original": {
+    "lang": "greek",
+    "text": "Φίλιππος",
+    "translit": "Philippos",
+    "meaning": "lover of horses"
+  },
+  "aliases": ["Philip"],
+  "placeholder": "man-first-century",
+  "summary": "One of the seven chosen to serve in Jerusalem, not the apostle Philip. He preached in Samaria and told an Ethiopian official about Jesus. Later he lived in Caesarea with four daughters who prophesied.",
+  "claims": [
+    {
+      "text": "Philip was the second of the seven chosen to serve the widows.",
+      "certainty": "scripture",
+      "refs": ["Acts 6:5"]
+    },
+    {
+      "text": "Philip preached Christ in Samaria and baptized an Ethiopian official on the desert road to Gaza.",
+      "certainty": "scripture",
+      "refs": ["Acts 8:5-6", "Acts 8:35-38"]
+    },
+    {
+      "text": "Paul stayed at Philip's house in Caesarea; he had four unmarried daughters who prophesied.",
+      "certainty": "scripture",
+      "refs": ["Acts 21:8-9"]
+    }
+  ],
+  "tags": {
+    "passages": ["Acts 6:5", "Acts 8:5-6", "Acts 8:35-38", "Acts 21:8-9"],
+    "places": ["samaria", "caesarea", "gaza"]
+  },
+  "status": "draft"
+}

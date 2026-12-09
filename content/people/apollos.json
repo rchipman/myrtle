@@ -1,0 +1,33 @@
+{
+  "kind": "person",
+  "id": "apollos",
+  "name": "Apollos",
+  "say": {
+    "respell": "uh-POL-us"
+  },
+  "original": {
+    "lang": "greek",
+    "text": "Ἀπολλῶς",
+    "translit": "Apollōs"
+  },
+  "placeholder": "man-first-century",
+  "summary": "A Jew from Alexandria, learned and skilled in the Scriptures, who taught about Jesus in Ephesus. Priscilla and Aquila explained the way of God to him more accurately.",
+  "claims": [
+    {
+      "text": "Apollos, a native of Alexandria, was an eloquent man well versed in the Scriptures.",
+      "certainty": "scripture",
+      "refs": ["Acts 18:24-25"]
+    },
+    {
+      "text": "Priscilla and Aquila took him aside and explained the way of God more accurately.",
+      "certainty": "scripture",
+      "refs": ["Acts 18:26"]
+    }
+  ],
+  "tags": {
+    "passages": ["Acts 18:24-25", "Acts 18:26"],
+    "people": ["priscilla", "aquila"],
+    "places": ["ephesus", "corinth"]
+  },
+  "status": "draft"
+}

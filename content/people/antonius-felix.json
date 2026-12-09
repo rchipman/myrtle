@@ -1,0 +1,35 @@
+{
+  "kind": "person",
+  "id": "antonius-felix",
+  "name": "Felix",
+  "say": {
+    "respell": "FEE-liks"
+  },
+  "original": {
+    "lang": "greek",
+    "text": "Φῆλιξ",
+    "translit": "Phēlix",
+    "meaning": "happy, lucky"
+  },
+  "aliases": ["Antonius Felix"],
+  "placeholder": "roman",
+  "summary": "The Roman governor of Judea in Paul's day. He heard Paul's case at Caesarea, put off his ruling and kept Paul in custody for two years, hoping for a bribe.",
+  "claims": [
+    {
+      "text": "Felix heard Paul's accusers and Paul's defense, then adjourned the hearing.",
+      "certainty": "scripture",
+      "refs": ["Acts 24:1-22"]
+    },
+    {
+      "text": "Felix hoped Paul would give him money, and he left Paul in prison for two years.",
+      "certainty": "scripture",
+      "refs": ["Acts 24:26-27"]
+    }
+  ],
+  "tags": {
+    "passages": ["Acts 24:1-22", "Acts 24:26-27"],
+    "people": ["paul"],
+    "places": ["caesarea"]
+  },
+  "status": "draft"
+}

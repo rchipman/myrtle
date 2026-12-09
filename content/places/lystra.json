@@ -1,0 +1,43 @@
+{
+  "kind": "place",
+  "id": "lystra",
+  "name": "Lystra",
+  "say": {
+    "respell": "LIS-truh"
+  },
+  "original": {
+    "lang": "greek",
+    "text": "Λύστρα",
+    "translit": "Lystra"
+  },
+  "placeholder": "place-roman",
+  "summary": "A small Roman colony in Lycaonia, home of Timothy. The crowd there took Paul and Barnabas for the gods Hermes and Zeus, then later stoned Paul.",
+  "claims": [
+    {
+      "text": "After Paul healed a lame man, the crowd at Lystra called Barnabas Zeus and Paul Hermes.",
+      "certainty": "scripture",
+      "refs": ["Acts 14:8-12"]
+    },
+    {
+      "text": "Paul was stoned at Lystra and dragged out of the city, but he got up and went back in.",
+      "certainty": "scripture",
+      "refs": ["Acts 14:19-20"]
+    },
+    {
+      "text": "Timothy came from Lystra.",
+      "certainty": "scripture",
+      "refs": ["Acts 16:1"]
+    }
+  ],
+  "tags": {
+    "passages": ["Acts 14:8-12", "Acts 14:19-20", "Acts 16:1"],
+    "people": ["timothy", "paul", "barnabas"]
+  },
+  "location": {
+    "lat": 37.6017,
+    "lon": 32.3384,
+    "confidence": "certain",
+    "sources": ["openbible-geocoding"]
+  },
+  "status": "draft"
+}

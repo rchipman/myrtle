@@ -1,0 +1,27 @@
+{
+  "kind": "person",
+  "id": "matthias",
+  "name": "Matthias",
+  "say": {
+    "respell": "muh-THY-us"
+  },
+  "original": {
+    "lang": "greek",
+    "text": "Μαθθίας",
+    "translit": "Maththias"
+  },
+  "placeholder": "man-first-century",
+  "summary": "The disciple chosen by lot to take Judas's place among the twelve apostles. He had followed Jesus from John's baptism to the ascension.",
+  "claims": [
+    {
+      "text": "Two men were put forward, Joseph called Barsabbas and Matthias. The lot fell to Matthias, and he was added to the eleven.",
+      "certainty": "scripture",
+      "refs": ["Acts 1:23-26"]
+    }
+  ],
+  "tags": {
+    "passages": ["Acts 1:23-26"],
+    "places": ["jerusalem"]
+  },
+  "status": "draft"
+}

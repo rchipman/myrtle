@@ -1,0 +1,32 @@
+{
+  "kind": "place",
+  "id": "patara",
+  "name": "Patara",
+  "say": {
+    "respell": "PAT-uh-ruh"
+  },
+  "original": {
+    "lang": "greek",
+    "text": "Πάταρα",
+    "translit": "Patara"
+  },
+  "placeholder": "place-roman",
+  "summary": "A port on the southwest coast of Turkey where Paul changed to a ship bound for Phoenicia.",
+  "claims": [
+    {
+      "text": "At Patara they found a ship crossing over to Phoenicia.",
+      "certainty": "scripture",
+      "refs": ["Acts 21:1-2"]
+    }
+  ],
+  "tags": {
+    "passages": ["Acts 21:1-2"]
+  },
+  "location": {
+    "lat": 36.260278,
+    "lon": 29.314167,
+    "confidence": "certain",
+    "sources": ["openbible-geocoding"]
+  },
+  "status": "draft"
+}

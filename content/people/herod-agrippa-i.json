@@ -1,0 +1,39 @@
+{
+  "kind": "person",
+  "id": "herod-agrippa-i",
+  "name": "Herod Agrippa I",
+  "say": {
+    "respell": "HAIR-ud uh-GRIP-uh"
+  },
+  "original": {
+    "lang": "greek",
+    "text": "Ἡρῴδης Ἀγρίππας",
+    "translit": "Hērōdēs Agrippas"
+  },
+  "aliases": ["Herod", "King Herod", "Agrippa I"],
+  "placeholder": "roman",
+  "summary": "A grandson of Herod the Great who ruled Judea as king for about three years. Acts calls him King Herod. He had James killed and Peter jailed, and died suddenly at Caesarea in about the year 44.",
+  "claims": [
+    {
+      "text": "King Herod had James the brother of John put to death with the sword and arrested Peter.",
+      "certainty": "scripture",
+      "refs": ["Acts 12:1-3"]
+    },
+    {
+      "text": "At Caesarea the people hailed him as a god, and an angel of the Lord struck him down.",
+      "certainty": "scripture",
+      "refs": ["Acts 12:21-23"]
+    },
+    {
+      "text": "Josephus also tells of Agrippa's sudden death at Caesarea in AD 44, after he was hailed as a god at a festival.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-herod-agrippa"]
+    }
+  ],
+  "tags": {
+    "passages": ["Acts 12:1-3", "Acts 12:21-23"],
+    "people": ["herod-the-great", "james-son-of-zebedee", "peter"],
+    "places": ["caesarea", "jerusalem"]
+  },
+  "status": "draft"
+}

@@ -1,0 +1,33 @@
+{
+  "kind": "place",
+  "id": "cauda",
+  "name": "Cauda",
+  "say": {
+    "respell": "KAW-duh"
+  },
+  "original": {
+    "lang": "greek",
+    "text": "Καῦδα",
+    "translit": "Kauda"
+  },
+  "aliases": ["Gavdos"],
+  "placeholder": "place-roman",
+  "summary": "A small island south of Crete, now Gavdos. In its shelter the sailors hauled in the ship's boat and bound ropes around the hull.",
+  "claims": [
+    {
+      "text": "Passing to the lee of Cauda, they barely secured the lifeboat.",
+      "certainty": "scripture",
+      "refs": ["Acts 27:16-17"]
+    }
+  ],
+  "tags": {
+    "passages": ["Acts 27:16-17"]
+  },
+  "location": {
+    "lat": 34.833333,
+    "lon": 24.083333,
+    "confidence": "certain",
+    "sources": ["openbible-geocoding"]
+  },
+  "status": "draft"
+}

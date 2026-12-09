@@ -1,0 +1,78 @@
+{
+  "cues": [
+    { "at": "1-3", "to": "name:paul" },
+    { "at": "4-8", "to": "idea:philip-on-the-desert-road" },
+    { "at": "9-13", "to": "name:simon-acts-8-9" },
+    { "at": "14-25", "to": "name:samaria" },
+    { "at": "26-29", "to": "word:eunuch" },
+    { "at": "30-35", "to": "name:isaiah" },
+    { "at": "36-39", "to": "word:baptism" },
+    { "at": "40", "to": "name:ashdod" }
+  ],
+  "scenes": [
+    {
+      "at": "1-3",
+      "title": "Persecution in Jerusalem",
+      "place": "jerusalem",
+      "cast": ["paul"],
+      "notes": [
+        {
+          "at": "2",
+          "text": "Mourning deeply for someone condemned was risky. Those who buried Stephen showed courage."
+        }
+      ]
+    },
+    {
+      "at": "4-25",
+      "title": "Philip in Samaria",
+      "place": "samaria",
+      "cast": ["philip"],
+      "notes": [
+        {
+          "at": "5",
+          "text": "Samaritans also expected a coming one, whom they called the Taheb, the one who returns, a prophet like Moses."
+        },
+        {
+          "at": "14",
+          "text": "John had once wanted to call down fire on a Samaritan village. Now he comes to pray for Samaritans."
+        },
+        {
+          "at": "23",
+          "text": "Poisoned by bitterness echoes Deuteronomy 29, which warns of a root among God's people that bears poison."
+        }
+      ]
+    },
+    {
+      "at": "26-39",
+      "title": "The Ethiopian's chariot",
+      "place": "gaza",
+      "cast": ["philip"],
+      "notes": [
+        {
+          "at": "27",
+          "text": "Under the law of Moses a eunuch could not enter the assembly. Isaiah 56 promised that one day eunuchs would have a place in God's house."
+        },
+        {
+          "at": "28",
+          "text": "People in the ancient world usually read aloud, even when alone. That is how Philip could hear which book it was."
+        },
+        {
+          "at": "32",
+          "text": "The man is reading Isaiah 53 in Greek, the passage about the servant who suffers in silence."
+        }
+      ]
+    },
+    {
+      "at": "40",
+      "title": "Up the coast to Caesarea",
+      "place": "caesarea",
+      "cast": ["philip"],
+      "notes": [
+        {
+          "at": "40",
+          "text": "Philip seems to settle in Caesarea. About twenty years later Paul stays in his house there."
+        }
+      ]
+    }
+  ]
+}

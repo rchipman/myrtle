@@ -1,0 +1,103 @@
+{
+  "cues": [
+    { "at": "1-8", "to": "name:abraham" },
+    { "at": "9-16", "to": "name:joseph" },
+    { "at": "17-29", "to": "name:moses" },
+    { "at": "30-38", "to": "name:sinai" },
+    {
+      "at": "39-43",
+      "to": "thing",
+      "title": "The golden calf",
+      "text": "While Moses was on Mount Sinai, the people asked Aaron to make them a god, and he made a calf of gold. Stephen points to it as the start of a long habit of turning away."
+    },
+    { "at": "44-53", "to": "word:tabernacle" },
+    { "at": "54-56", "to": "word:son-of-man" },
+    { "at": "57-60", "to": "idea:stephen-full-of-grace" }
+  ],
+  "scenes": [
+    {
+      "at": "1-8",
+      "title": "Abraham's call",
+      "place": "jerusalem",
+      "cast": ["stephen", "caiaphas"],
+      "notes": [
+        {
+          "at": "2",
+          "text": "Stephen starts his story far from the temple: God first appeared to Abraham in a foreign land."
+        },
+        {
+          "at": "5",
+          "text": "Not even a foot of ground: the only land Abraham owned in Canaan was a burial cave he bought."
+        }
+      ]
+    },
+    {
+      "at": "9-16",
+      "title": "Joseph in Egypt",
+      "place": "jerusalem",
+      "cast": ["stephen"],
+      "notes": [
+        {
+          "at": "9",
+          "text": "Stephen's pattern begins: the brothers rejected the one God chose, and God raised him up anyway."
+        },
+        {
+          "at": "14",
+          "text": "Seventy-five follows the Greek Old Testament. The Hebrew text of Genesis counts seventy."
+        }
+      ]
+    },
+    {
+      "at": "17-43",
+      "title": "Moses, rejected and sent",
+      "place": "jerusalem",
+      "cast": ["stephen"],
+      "notes": [
+        {
+          "at": "22",
+          "text": "That Moses learned all the wisdom of Egypt is not in Exodus. It was a common Jewish tradition by Stephen's time."
+        },
+        {
+          "at": "23",
+          "text": "Stephen splits Moses' life into three forties: forty years in Egypt, forty in Midian, forty in the wilderness."
+        },
+        {
+          "at": "35",
+          "text": "Who made you ruler and judge? Stephen repeats the question to show that the man Israel pushed away was the one God sent."
+        }
+      ]
+    },
+    {
+      "at": "44-53",
+      "title": "Not in houses made by hands",
+      "place": "jerusalem",
+      "cast": ["stephen"],
+      "notes": [
+        {
+          "at": "49",
+          "text": "Stephen quotes Isaiah 66. Even the prophets said no building could hold God."
+        },
+        {
+          "at": "51",
+          "text": "Stiff-necked is God's own word for Israel after the golden calf, an ox that will not bend to the yoke."
+        }
+      ]
+    },
+    {
+      "at": "54-60",
+      "title": "The stoning of Stephen",
+      "place": "jerusalem",
+      "cast": ["stephen", "paul"],
+      "notes": [
+        {
+          "at": "58",
+          "text": "Under the law, the witnesses threw the first stones. They took off their outer cloaks to do it."
+        },
+        {
+          "at": "60",
+          "text": "Fell asleep is a gentle way the early Christians spoke of believers' deaths, expecting them to wake again."
+        }
+      ]
+    }
+  ]
+}

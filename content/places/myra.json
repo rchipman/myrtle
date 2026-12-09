@@ -1,0 +1,32 @@
+{
+  "kind": "place",
+  "id": "myra",
+  "name": "Myra",
+  "say": {
+    "respell": "MY-ruh"
+  },
+  "original": {
+    "lang": "greek",
+    "text": "Μύρα",
+    "translit": "Myra"
+  },
+  "placeholder": "place-roman",
+  "summary": "A port of Lycia in southern Turkey. Here Paul was moved to a grain ship from Alexandria bound for Italy.",
+  "claims": [
+    {
+      "text": "At Myra the centurion found an Alexandrian ship sailing for Italy.",
+      "certainty": "scripture",
+      "refs": ["Acts 27:5-6"]
+    }
+  ],
+  "tags": {
+    "passages": ["Acts 27:5-6"]
+  },
+  "location": {
+    "lat": 36.259167,
+    "lon": 29.985278,
+    "confidence": "certain",
+    "sources": ["openbible-geocoding"]
+  },
+  "status": "draft"
+}

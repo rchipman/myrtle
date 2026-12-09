@@ -1,0 +1,32 @@
+{
+  "kind": "place",
+  "id": "forum-of-appius",
+  "name": "Forum of Appius",
+  "say": {
+    "respell": "FOR-um of AP-ee-us"
+  },
+  "original": {
+    "lang": "greek",
+    "text": "Ἀππίου Φόρον",
+    "translit": "Appiou Phoron"
+  },
+  "placeholder": "place-roman",
+  "summary": "A market town on the Appian Way, about 40 miles south of Rome, where believers from Rome came out to meet Paul.",
+  "claims": [
+    {
+      "text": "The brothers from Rome travelled as far as the Forum of Appius and the Three Taverns to meet them.",
+      "certainty": "scripture",
+      "refs": ["Acts 28:15"]
+    }
+  ],
+  "tags": {
+    "passages": ["Acts 28:15"]
+  },
+  "location": {
+    "lat": 41.46639,
+    "lon": 12.9975,
+    "confidence": "certain",
+    "sources": ["openbible-geocoding"]
+  },
+  "status": "draft"
+}

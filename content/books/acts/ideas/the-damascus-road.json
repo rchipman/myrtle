@@ -1,0 +1,90 @@
+{
+  "id": "the-damascus-road",
+  "book": "acts",
+  "arc": "judea-and-samaria",
+  "order": 7,
+  "title": "The Damascus road",
+  "body": [
+    "Saul is still breathing threats against the Lord's disciples. He gets letters from the high priest to arrest any followers of the Way he finds in Damascus and bring them back to Jerusalem in chains. Near the city, a light from heaven flashes around him. He falls to the ground and hears a voice: Saul, Saul, why do you persecute me? It is Jesus.",
+    "Saul gets up blind and is led by the hand into Damascus. For three days he neither eats nor drinks. The Lord tells a disciple named Ananias to go to him. Ananias is afraid, since he knows what Saul has done. But the Lord calls Saul his chosen instrument to carry his name to Gentiles, kings and Israel. Ananias calls him Brother Saul, something like scales fall from his eyes, and he is baptized.",
+    "At once Saul preaches in the synagogues that Jesus is the Son of God. Now he is the one in danger. His friends lower him over the city wall in a basket. In Jerusalem the disciples are afraid of him until Barnabas brings him to the apostles. Then the church throughout Judea, Galilee and Samaria has a time of peace and keeps growing."
+  ],
+  "heads": ["Brother Saul", "Over the wall"],
+  "verses": ["Acts 9:1-6", "Acts 9:8-19", "Acts 9:20-31"],
+  "deeper": [
+    "Acts tells this story three times: here, in Paul's speech to a Jerusalem crowd in chapter 22, and before King Agrippa in chapter 26. Each telling adds or leaves out details, as a speaker would for a different audience.",
+    "The followers of Jesus are called the Way here, a name Acts uses several times. Christians came later, first at Antioch.",
+    "Paul himself mentions the basket escape in 2 Corinthians 11, where he says King Aretas's governor in Damascus was guarding the city to arrest him."
+  ],
+  "quotes": [
+    {
+      "ref": "Acts 9:3-5",
+      "translation": "BSB",
+      "text": "As Saul drew near to Damascus on his journey, suddenly a light from heaven flashed around him. He fell to the ground and heard a voice say to him, “Saul, Saul, why do you persecute Me?” “Who are You, Lord?” Saul asked. “I am Jesus, whom you are persecuting,” He replied."
+    },
+    {
+      "ref": "Acts 9:18",
+      "translation": "BSB",
+      "text": "At that instant, something like scales fell from Saul’s eyes, and his sight was restored. He got up and was baptized,"
+    },
+    {
+      "ref": "Acts 9:31",
+      "translation": "BSB",
+      "text": "Then the church throughout Judea, Galilee, and Samaria experienced a time of peace. It grew in strength and numbers, living in the fear of the Lord and the encouragement of the Holy Spirit."
+    }
+  ],
+  "whereToRead": ["Acts 9:1-31", "Acts 22:3-16", "Acts 26:9-18", "Gal 1:13-24"],
+  "claims": [
+    {
+      "text": "Saul set out for Damascus with letters from the high priest to arrest followers of the Way.",
+      "certainty": "scripture",
+      "refs": ["Acts 9:1-2"]
+    },
+    {
+      "text": "On the road a light from heaven flashed around Saul and Jesus spoke to him.",
+      "certainty": "scripture",
+      "refs": ["Acts 9:3-6"]
+    },
+    {
+      "text": "Ananias laid hands on Saul, his sight returned, and he was baptized.",
+      "certainty": "scripture",
+      "refs": ["Acts 9:17-18"]
+    },
+    {
+      "text": "Saul escaped Damascus by being lowered through the wall in a basket.",
+      "certainty": "scripture",
+      "refs": ["Acts 9:23-25", "2 Cor 11:32-33"]
+    },
+    {
+      "text": "How well Acts fits Paul's own account in Galatians 1 is debated.",
+      "certainty": "debated",
+      "sources": ["wikipedia-conversion-of-paul", "wikipedia-pauline-epistles"],
+      "positions": [
+        {
+          "label": "The accounts fit",
+          "text": "Many readers fit the two together: Paul went to Arabia and back to Damascus, as Galatians says, in the many days Acts 9:23 passes over, then visited Jerusalem briefly.",
+          "sources": ["wikipedia-conversion-of-paul"]
+        },
+        {
+          "label": "The accounts differ",
+          "text": "Other scholars note that Galatians insists Paul consulted no one and was unknown by face to the churches of Judea, while Acts has Barnabas bring him to the apostles. They trust Paul's letter where the two differ.",
+          "sources": [
+            "wikipedia-conversion-of-paul",
+            "wikipedia-pauline-epistles"
+          ]
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "passages": ["Acts 9:1-31", "Acts 22:3-16", "Acts 26:9-18", "Gal 1:13-24"],
+    "people": ["paul", "jesus", "ananias-of-damascus", "barnabas"],
+    "places": ["damascus", "jerusalem", "tarsus"],
+    "themes": ["grace", "discipleship", "forgiveness"]
+  },
+  "card": {
+    "summary": "On the way to arrest believers in Damascus, Saul is stopped by a light from heaven and the voice of Jesus.",
+    "quote": 1
+  },
+  "status": "draft"
+}

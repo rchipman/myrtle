@@ -1,0 +1,33 @@
+{
+  "kind": "place",
+  "id": "attalia",
+  "name": "Attalia",
+  "say": {
+    "respell": "at-uh-LY-uh"
+  },
+  "original": {
+    "lang": "greek",
+    "text": "Ἀττάλεια",
+    "translit": "Attaleia"
+  },
+  "aliases": ["Antalya"],
+  "placeholder": "place-roman",
+  "summary": "A harbor on the south coast of Turkey, now Antalya. Paul and Barnabas sailed from here back to Antioch at the end of their first journey.",
+  "claims": [
+    {
+      "text": "They went down to Attalia and sailed from there to Antioch.",
+      "certainty": "scripture",
+      "refs": ["Acts 14:25-26"]
+    }
+  ],
+  "tags": {
+    "passages": ["Acts 14:25-26"]
+  },
+  "location": {
+    "lat": 36.881272,
+    "lon": 30.703614,
+    "confidence": "certain",
+    "sources": ["openbible-geocoding"]
+  },
+  "status": "draft"
+}

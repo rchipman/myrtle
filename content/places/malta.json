@@ -1,0 +1,37 @@
+{
+  "kind": "place",
+  "id": "malta",
+  "name": "Malta",
+  "say": {
+    "respell": "MAWL-tuh"
+  },
+  "original": {
+    "lang": "greek",
+    "text": "Μελίτη",
+    "translit": "Melitē"
+  },
+  "placeholder": "place-roman",
+  "summary": "An island south of Sicily where Paul's ship ran aground. The islanders were kind, and Paul spent three months there healing the sick.",
+  "claims": [
+    {
+      "text": "Once safely ashore, they learned that the island was called Malta.",
+      "certainty": "scripture",
+      "refs": ["Acts 28:1"]
+    },
+    {
+      "text": "Paul healed the father of Publius and many others on the island.",
+      "certainty": "scripture",
+      "refs": ["Acts 28:8-9"]
+    }
+  ],
+  "tags": {
+    "passages": ["Acts 28:1", "Acts 28:8-9"]
+  },
+  "location": {
+    "lat": 35.933464,
+    "lon": 14.411732,
+    "confidence": "certain",
+    "sources": ["openbible-geocoding"]
+  },
+  "status": "draft"
+}

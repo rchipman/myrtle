@@ -1,0 +1,47 @@
+{
+  "id": "acts-chapter-3",
+  "book": "acts",
+  "chapter": 3,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "At what hour were Peter and John going up to the temple to pray?",
+      "choices": [
+        "The ninth hour",
+        "The twelfth hour",
+        "The first hour",
+        "The third hour"
+      ],
+      "answer": 0,
+      "explanation": "at the hour of prayer, the ninth hour",
+      "ref": "Acts 3:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "What did the healed man do as he went into the temple courts?",
+      "choices": [
+        "Sat quietly at the gate",
+        "Walked and leaped and praised God",
+        "Ran home to his family",
+        "Offered a sacrifice"
+      ],
+      "answer": 1,
+      "explanation": "walking and leaping and praising God",
+      "ref": "Acts 3:8"
+    },
+    {
+      "id": "q3",
+      "prompt": "Where did the astonished people run to meet Peter and John?",
+      "choices": [
+        "The Court of the Gentiles",
+        "Solomon's Colonnade",
+        "The Pool of Siloam",
+        "The Mount of Olives"
+      ],
+      "answer": 1,
+      "explanation": "the walkway called Solomon’s Colonnade",
+      "ref": "Acts 3:11"
+    }
+  ],
+  "status": "draft"
+}

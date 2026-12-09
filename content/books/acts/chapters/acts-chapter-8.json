@@ -1,0 +1,42 @@
+{
+  "id": "acts-chapter-8",
+  "book": "acts",
+  "chapter": 8,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Who did not scatter when persecution broke out?",
+      "choices": [
+        "The priests who believed",
+        "The widows",
+        "The seven",
+        "The apostles"
+      ],
+      "answer": 3,
+      "explanation": "all except the apostles were scattered",
+      "ref": "Acts 8:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "What did the people of Samaria call Simon before Philip came?",
+      "choices": [
+        "The Great Power",
+        "The Son of David",
+        "The Holy One",
+        "The Prophet"
+      ],
+      "answer": 0,
+      "explanation": "the divine power called the Great Power",
+      "ref": "Acts 8:10"
+    },
+    {
+      "id": "q3",
+      "prompt": "Where did Philip appear after the Spirit carried him away?",
+      "choices": ["Damascus", "Jericho", "Azotus", "Joppa"],
+      "answer": 2,
+      "explanation": "But Philip appeared at Azotus",
+      "ref": "Acts 8:40"
+    }
+  ],
+  "status": "draft"
+}

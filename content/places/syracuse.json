@@ -1,0 +1,32 @@
+{
+  "kind": "place",
+  "id": "syracuse",
+  "name": "Syracuse",
+  "say": {
+    "respell": "SEER-uh-kyooss"
+  },
+  "original": {
+    "lang": "greek",
+    "text": "Συράκουσαι",
+    "translit": "Syrakousai"
+  },
+  "placeholder": "place-roman",
+  "summary": "The chief city of Sicily, where Paul's ship stayed three days on the way to Italy.",
+  "claims": [
+    {
+      "text": "Putting in at Syracuse, they stayed there three days.",
+      "certainty": "scripture",
+      "refs": ["Acts 28:12"]
+    }
+  ],
+  "tags": {
+    "passages": ["Acts 28:12"]
+  },
+  "location": {
+    "lat": 37.063889,
+    "lon": 15.293056,
+    "confidence": "certain",
+    "sources": ["openbible-geocoding"]
+  },
+  "status": "draft"
+}
