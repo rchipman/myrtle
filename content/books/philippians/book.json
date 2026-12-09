@@ -1,0 +1,146 @@
+{
+  "id": "philippians",
+  "osis": "Phil",
+  "title": "Philippians",
+  "bigIdea": "Writing from chains, Paul thanks his oldest partners and tells them to rejoice. Christ emptied himself, so they should be humble, press on and find contentment in him.",
+  "genre": "letters",
+  "context": {
+    "author": {
+      "text": "The letter is from Paul and Timothy, and almost all scholars, ancient and modern, accept that Paul wrote it. What is argued over is whether it was written as one letter or put together from two or three of Paul's notes to the same church.",
+      "certainty": "debated",
+      "refs": ["Phil 1:1", "Phil 3:1", "Phil 4:10"],
+      "sources": ["wikipedia-epistle-to-the-philippians"],
+      "positions": [
+        {
+          "label": "One letter",
+          "text": "The traditional view is that Paul wrote Philippians as one letter, as it stands. Those who hold it see the shifts in tone as natural in a warm, personal letter written over some time. A. Boyd Luter and Michelle Lee have argued that a mirrored pattern across the whole letter shows it was written as one.",
+          "sources": [
+            "wikipedia-epistle-to-the-philippians",
+            "luter-lee-philippians-chiasmus"
+          ]
+        },
+        {
+          "label": "Two or three letters joined",
+          "text": "From the 1960s many scholars came to think it joins pieces of separate letters. Philip Sellew, for example, sees a thank-you note (4:10-20), a letter from prison (1:1-3:1) and a sharp warning (3:2-4:1). G. Walter Hansen wrote that the one-letter view “can no longer claim widespread support.”",
+          "sources": ["wikipedia-epistle-to-the-philippians"]
+        }
+      ]
+    },
+    "audience": {
+      "text": "The church in Philippi, a Roman colony in Macedonia, was the first church Paul started in Europe. Acts tells how Lydia, a seller of purple cloth, and a jailer and his household were its first believers. The letter also greets the church's overseers and deacons.",
+      "certainty": "scripture",
+      "refs": ["Phil 1:1", "Acts 16:12-15", "Acts 16:25-34"],
+      "sources": ["wikipedia-philippi"]
+    },
+    "setting": {
+      "text": "Paul is in chains and may soon be put to death or set free. The church has sent Epaphroditus with a gift, and Epaphroditus nearly died of illness while with him. Paul writes to thank them and sends Epaphroditus home. Where Paul was held is debated.",
+      "certainty": "debated",
+      "refs": [
+        "Phil 1:12-14",
+        "Phil 1:19-26",
+        "Phil 2:25-30",
+        "Phil 4:18",
+        "Phil 4:22"
+      ],
+      "sources": [
+        "wikipedia-epistle-to-the-philippians",
+        "wikipedia-praetorian-guard"
+      ],
+      "positions": [
+        {
+          "label": "Rome",
+          "text": "The church has long held that Paul wrote from house arrest in Rome, as at the end of Acts. The “palace guard” and “the household of Caesar” fit Rome well, and many still think it most likely.",
+          "sources": ["wikipedia-epistle-to-the-philippians"]
+        },
+        {
+          "label": "Ephesus",
+          "text": "Some scholars think Paul was jailed in Ephesus, about 52 to 55. Ephesus was much closer to Philippi, which would make the many trips the letter mentions easier.",
+          "sources": ["wikipedia-epistle-to-the-philippians"]
+        },
+        {
+          "label": "Caesarea",
+          "text": "Others point to Paul's two years in custody at Caesarea, about 57 to 59, where Acts says he was held in Herod's praetorium.",
+          "sources": [
+            "wikipedia-epistle-to-the-philippians",
+            "wikipedia-praetorium"
+          ]
+        }
+      ]
+    },
+    "date": {
+      "text": "The date depends on where Paul was held: about 52 to 55 if Ephesus, about 57 to 59 if Caesarea, and about 60 to 62 if Rome. Scholars agree the material comes from the 50s or early 60s.",
+      "certainty": "debated",
+      "sources": ["wikipedia-epistle-to-the-philippians"],
+      "positions": [
+        {
+          "label": "About 60 to 62, from Rome",
+          "text": "The traditional view, still the most widely held, places the letter late in Paul's life, about ten years after he first came to Philippi.",
+          "sources": ["wikipedia-epistle-to-the-philippians"]
+        },
+        {
+          "label": "The mid-50s, from Ephesus",
+          "text": "Scholars who favor an Ephesian prison date it about 52 to 55, close in time to 1 and 2 Corinthians.",
+          "sources": ["wikipedia-epistle-to-the-philippians"]
+        }
+      ]
+    },
+    "manuscripts": {
+      "text": "The oldest copy of Philippians is in Papyrus 46, a book of Paul's letters from about AD 200. Papyrus 16, from the 200s or 300s, holds parts of chapters 3 and 4. The oldest complete copies are in Codex Vaticanus and Codex Sinaiticus, from the fourth century.",
+      "certainty": "consensus",
+      "sources": [
+        "wikipedia-epistle-to-the-philippians",
+        "wikipedia-papyrus-46",
+        "wikipedia-papyrus-16",
+        "wikipedia-codex-sinaiticus",
+        "wikipedia-codex-vaticanus"
+      ]
+    }
+  },
+  "storyPlace": "early-church",
+  "readingMinutes": 15,
+  "arcs": [
+    {
+      "id": "joy-in-chains",
+      "title": "Joy in chains",
+      "range": "Phil 1-2",
+      "summary": "Paul thanks God for his partners in Philippi and tells them his chains have spread the gospel. To live is Christ and to die is gain. He sets before them Christ, who emptied himself, and sends Timothy and Epaphroditus."
+    },
+    {
+      "id": "pressing-on",
+      "title": "Pressing on",
+      "range": "Phil 3-4",
+      "summary": "Paul counts his old gains as loss for the sake of knowing Christ and presses on toward the prize. He urges two women to agree, tells the church to rejoice and not be anxious, and thanks them for their gift."
+    }
+  ],
+  "tags": {
+    "passages": ["Phil 1-4"],
+    "people": [
+      "paul",
+      "timothy",
+      "epaphroditus",
+      "euodia",
+      "syntyche",
+      "jesus",
+      "lydia"
+    ],
+    "places": ["philippi", "macedonia", "thessalonica", "rome"],
+    "themes": [
+      "faith",
+      "grace",
+      "righteousness",
+      "resurrection",
+      "hope",
+      "love",
+      "discipleship",
+      "messiah"
+    ],
+    "time": {
+      "from": 52,
+      "to": 62,
+      "certainty": "debated",
+      "sources": ["wikipedia-epistle-to-the-philippians"],
+      "note": "About 60 to 62 if Paul wrote from Rome; earlier if from Ephesus or Caesarea."
+    }
+  },
+  "status": "draft"
+}

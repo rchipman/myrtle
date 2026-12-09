@@ -1,0 +1,72 @@
+{
+  "cues": [
+    {
+      "at": "1-4",
+      "to": "thing",
+      "title": "One mind",
+      "text": "Paul asks the church to be like-minded, with the same love and purpose. Later he names two women who need to agree, in 4:2."
+    },
+    {
+      "at": "5-11",
+      "to": "idea:he-emptied-himself"
+    },
+    {
+      "at": "7",
+      "to": "word:kenosis"
+    },
+    {
+      "at": "10-11",
+      "to": "thing",
+      "title": "Every knee shall bow",
+      "text": "These lines echo Isaiah 45:23, where the Lord says, To Me every knee will bow, every tongue will confess. Paul applies them to Jesus."
+    },
+    {
+      "at": "12-16",
+      "to": "idea:shine-like-stars"
+    },
+    {
+      "at": "17",
+      "to": "word:drink-offering"
+    },
+    {
+      "at": "19-24",
+      "to": "idea:timothy-and-epaphroditus"
+    },
+    {
+      "at": "25-30",
+      "to": "event:epaphroditus-goes-home"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-11",
+      "title": "The mind of Christ",
+      "place": "philippi",
+      "cast": ["paul", "jesus"],
+      "notes": [
+        {
+          "at": "8",
+          "text": "Crucifixion was the Roman punishment for slaves and rebels, and Roman citizens were usually spared it. In a Roman colony that shame was well known."
+        }
+      ]
+    },
+    {
+      "at": "12-18",
+      "title": "Lights in the world",
+      "place": "philippi",
+      "cast": ["paul"],
+      "notes": [
+        {
+          "at": "15",
+          "text": "Daniel 12:3 says the wise will shine like the brightness of the heavens, and those who lead many to righteousness like the stars."
+        }
+      ]
+    },
+    {
+      "at": "19-30",
+      "title": "Two faithful friends",
+      "place": "rome",
+      "cast": ["paul", "timothy", "epaphroditus"]
+    }
+  ]
+}

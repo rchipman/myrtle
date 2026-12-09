@@ -1,0 +1,66 @@
+{
+  "cues": [
+    {
+      "at": "2-3",
+      "to": "name:euodia"
+    },
+    {
+      "at": "3",
+      "to": "word:book-of-life"
+    },
+    {
+      "at": "4-9",
+      "to": "idea:rejoice-in-the-lord-always"
+    },
+    {
+      "at": "10-13",
+      "to": "idea:i-have-learned-to-be-content"
+    },
+    {
+      "at": "15-16",
+      "to": "event:help-sent-to-thessalonica"
+    },
+    {
+      "at": "18",
+      "to": "event:epaphroditus-brings-the-gift"
+    },
+    {
+      "at": "22",
+      "to": "thing",
+      "title": "Caesar's household",
+      "text": "Caesar's household meant the many slaves and freed slaves who ran the emperor's affairs, not his family. Some of them had become believers."
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-9",
+      "title": "Rejoice in the Lord",
+      "place": "philippi",
+      "cast": ["paul", "euodia", "syntyche", "clement"],
+      "notes": [
+        {
+          "at": "3",
+          "text": "No one knows who the true yokefellow was. Silas, Timothy, Epaphroditus and even the whole church have been suggested."
+        }
+      ]
+    },
+    {
+      "at": "10-20",
+      "title": "A gift received",
+      "place": "rome",
+      "cast": ["paul", "epaphroditus"],
+      "notes": [
+        {
+          "at": "11",
+          "text": "Content is the Stoic word autarkes, needing nothing outside yourself, which Paul fills with new meaning."
+        }
+      ]
+    },
+    {
+      "at": "21-23",
+      "title": "Greetings",
+      "place": "rome",
+      "cast": ["paul"]
+    }
+  ]
+}

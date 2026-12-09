@@ -1,0 +1,25 @@
+{
+  "id": "roman-colony",
+  "kind": "custom",
+  "term": "Roman colony",
+  "forms": ["colony", "colonia"],
+  "summary": "A town settled by Roman citizens, often army veterans, and run under Roman law like a small copy of Rome.",
+  "body": [
+    "Rome planted colonies across its empire, often to give land to soldiers who had finished their service. After the battle of Philippi in 42 BC, Philippi was refounded this way and filled with veterans. It was run under the law of Rome by two officers sent from Rome, and its many Latin inscriptions show how Roman it was. Historians call it a “miniature Rome.”",
+    "Acts calls Philippi “a Roman colony,” and its leaders were proud of Roman customs. So when Paul writes to them that “our citizenship is in heaven,” he is speaking to people who knew exactly what it meant to belong to a capital far away."
+  ],
+  "refs": ["Acts 16:12", "Acts 16:20-21", "Phil 3:20"],
+  "claims": [
+    {
+      "text": "Acts calls Philippi a leading city of the district of Macedonia and a Roman colony.",
+      "certainty": "scripture",
+      "refs": ["Acts 16:12"]
+    },
+    {
+      "text": "After the battle of Philippi in 42 BC, the city was refounded as a Roman colony and settled with veterans, and later renamed Colonia Augusta Iulia Philippensis.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-philippi", "wikipedia-battle-of-philippi"]
+    }
+  ],
+  "status": "draft"
+}

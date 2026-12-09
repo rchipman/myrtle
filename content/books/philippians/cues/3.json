@@ -1,0 +1,58 @@
+{
+  "cues": [
+    {
+      "at": "2-3",
+      "to": "word:circumcision"
+    },
+    {
+      "at": "4-11",
+      "to": "idea:i-press-on"
+    },
+    {
+      "at": "5",
+      "to": "word:pharisee"
+    },
+    {
+      "at": "8",
+      "to": "thing",
+      "title": "Rubbish",
+      "text": "The Greek word skybala means refuse, the scraps thrown out to dogs, or even dung, as the King James Version has it. It is a strong word on purpose."
+    },
+    {
+      "at": "13-14",
+      "to": "thing",
+      "title": "The prize",
+      "text": "Paul pictures a runner in a race who does not look back. In the Greek games the winner received a wreath, and Paul uses the same picture in 1 Corinthians 9:24-27."
+    },
+    {
+      "at": "20",
+      "to": "word:roman-colony"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-11",
+      "title": "Gain counted as loss",
+      "place": "philippi",
+      "cast": ["paul"],
+      "notes": [
+        {
+          "at": "5",
+          "text": "Paul's tribe, Benjamin, was the tribe of King Saul, the king whose name Paul first bore."
+        }
+      ]
+    },
+    {
+      "at": "12-21",
+      "title": "Pressing on",
+      "place": "philippi",
+      "cast": ["paul", "jesus"],
+      "notes": [
+        {
+          "at": "20",
+          "text": "Philippi was a Roman colony full of veterans and their families, who prized being citizens of a capital far away."
+        }
+      ]
+    }
+  ]
+}

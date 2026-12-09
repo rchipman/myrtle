@@ -1,0 +1,25 @@
+{
+  "id": "overseer",
+  "kind": "role",
+  "term": "overseer",
+  "forms": ["overseers", "bishop", "bishops", "deacon", "deacons"],
+  "summary": "A leader who watched over a local church. Overseers and deacons, or helpers, are named in Philippians 1:1.",
+  "body": [
+    "The Greek word episkopos means one who looks over or watches over. It gives us the word bishop. Diakonos means a servant or helper, and gives us deacon. Philippians opens by greeting the church's overseers and deacons along with all the saints.",
+    "Their work in Paul's day was not yet what it later became. In time one bishop led the church of each city, with deacons serving under him. Churches still differ over how these first offices should shape church leadership today."
+  ],
+  "refs": ["Phil 1:1", "Acts 20:28", "1Tim 3:1-13"],
+  "claims": [
+    {
+      "text": "Paul greets the saints in Philippi together with the overseers and deacons.",
+      "certainty": "scripture",
+      "refs": ["Phil 1:1"]
+    },
+    {
+      "text": "The words in Philippians 1:1 could be translated “overseers” and “helpers,” and their functions were not the same as they would later become.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-epistle-to-the-philippians"]
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "i-have-learned-to-be-content-quiz",
+  "idea": "i-have-learned-to-be-content",
+  "book": "philippians",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What has Paul learned to be, regardless of his circumstances?",
+      "choices": ["Silent", "Rich", "Afraid", "Content"],
+      "answer": 3,
+      "explanation": "“I have learned to be content regardless of my circumstances.”",
+      "ref": "Phil 4:11",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "Through whom does Paul say he can do all things?",
+      "choices": [
+        "Through Christ who gives him strength",
+        "Through the church's gifts",
+        "Through his own hard work",
+        "Through Caesar's favor"
+      ],
+      "answer": 0,
+      "explanation": "“I can do all things through Christ who gives me strength.”",
+      "ref": "Phil 4:13",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "Whose household sends special greetings at the end of the letter?",
+      "choices": ["Caesar's", "Lydia's", "Herod's", "Philemon's"],
+      "answer": 0,
+      "explanation": "“All the saints send you greetings, especially those from the household of Caesar.”",
+      "ref": "Phil 4:22",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

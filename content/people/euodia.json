@@ -1,0 +1,55 @@
+{
+  "kind": "person",
+  "id": "euodia",
+  "name": "Euodia",
+  "say": {
+    "respell": "yoo-OH-dee-uh"
+  },
+  "original": {
+    "lang": "greek",
+    "text": "Εὐοδία",
+    "translit": "Euodia"
+  },
+  "placeholder": "woman-first-century",
+  "summary": "A woman of the church in Philippi who had worked beside Paul for the gospel. Paul urges her and Syntyche to agree with each other in the Lord.",
+  "claims": [
+    {
+      "text": "Paul urges Euodia and Syntyche to agree with each other in the Lord, and asks his “true yokefellow” to help these women who contended at his side for the gospel.",
+      "certainty": "scripture",
+      "refs": ["Phil 4:2-3"]
+    },
+    {
+      "text": "The King James Version spelled her name Euodias, a man's name, but the Greek says “these women,” so modern Bibles name her Euodia.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-euodia-and-syntyche"]
+    },
+    {
+      "text": "An old theory made “Euodias” the Philippian jailer of Acts 16 and Syntyche his wife. Modern scholars reject it, since the Greek makes both of them women.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-euodia-and-syntyche"]
+    },
+    {
+      "text": "How much of a leading role Euodia and Syntyche had in the church is not said, and readers differ.",
+      "certainty": "debated",
+      "sources": ["wikipedia-euodia-and-syntyche"],
+      "positions": [
+        {
+          "label": "Church leaders",
+          "text": "Commentators such as William Barclay and Peter Toon see two women playing a leading part in the church, since Paul names them, says they worked beside him for the gospel and treats their quarrel as a matter for the whole church.",
+          "sources": ["wikipedia-euodia-and-syntyche"]
+        },
+        {
+          "label": "Fellow workers, role unclear",
+          "text": "Others note that the text gives them no title. Some have suggested they held an ordained ministry, but no biblical source says so, and they may simply have been active helpers.",
+          "sources": ["wikipedia-euodia-and-syntyche"]
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "passages": ["Phil 4:2-3"],
+    "people": ["paul", "syntyche"],
+    "places": ["philippi"]
+  },
+  "status": "draft"
+}

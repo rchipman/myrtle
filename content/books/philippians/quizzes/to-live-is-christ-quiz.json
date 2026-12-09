@@ -1,0 +1,45 @@
+{
+  "id": "to-live-is-christ-quiz",
+  "idea": "to-live-is-christ",
+  "book": "philippians",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What does Paul say his circumstances, his chains, have actually done?",
+      "choices": [
+        "Ended his preaching",
+        "Scattered the church",
+        "Advanced the gospel",
+        "Turned the guards against him"
+      ],
+      "answer": 2,
+      "explanation": "“My circumstances have actually served to advance the gospel.”",
+      "ref": "Phil 1:12",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "Finish Paul's words: “For to me, to live is Christ, and to die is ...”",
+      "choices": ["loss", "rest", "gain", "sleep"],
+      "answer": 2,
+      "explanation": "“For to me, to live is Christ, and to die is gain.”",
+      "ref": "Phil 1:21",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "Why does Paul expect to stay alive, though departing would be better?",
+      "choices": [
+        "He fears death",
+        "The church still needs him",
+        "The guards will free him",
+        "He wants to visit Spain"
+      ],
+      "answer": 1,
+      "explanation": "“It is more necessary for you that I remain in the body.”",
+      "ref": "Phil 1:24-25",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

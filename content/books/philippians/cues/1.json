@@ -1,0 +1,68 @@
+{
+  "cues": [
+    {
+      "at": "1",
+      "to": "word:overseer"
+    },
+    {
+      "at": "3-11",
+      "to": "idea:partners-in-the-gospel"
+    },
+    {
+      "at": "12-14",
+      "to": "event:chains-and-the-palace-guard"
+    },
+    {
+      "at": "13",
+      "to": "word:praetorium"
+    },
+    {
+      "at": "19-26",
+      "to": "idea:to-live-is-christ"
+    },
+    {
+      "at": "27-30",
+      "to": "thing",
+      "title": "Stand firm as one",
+      "text": "Paul uses the word for living as a citizen: conduct yourselves as citizens worthy of the gospel. It fits a city whose people were proud to be citizens of Rome."
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-11",
+      "title": "Thanks for old partners",
+      "place": "philippi",
+      "cast": ["paul", "timothy"],
+      "notes": [
+        {
+          "at": "5",
+          "text": "Acts 16 tells how the church began about ten years earlier, with Lydia by the river and a jailer after an earthquake."
+        }
+      ]
+    },
+    {
+      "at": "12-26",
+      "title": "In chains for Christ",
+      "place": "rome",
+      "cast": ["paul"],
+      "notes": [
+        {
+          "at": "13",
+          "text": "The praetorium could be the emperor's guard in Rome or a governor's headquarters in a province, which is why the place of writing is debated."
+        }
+      ]
+    },
+    {
+      "at": "27-30",
+      "title": "Worthy of the gospel",
+      "place": "philippi",
+      "cast": ["paul"],
+      "notes": [
+        {
+          "at": "30",
+          "text": "Acts 16:22-24 says Paul and Silas were beaten with rods and put in stocks in Philippi. The church had seen his struggle firsthand."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "id": "shine-like-stars-quiz",
+  "idea": "shine-like-stars",
+  "book": "philippians",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Who does Paul say works in them “to will and to act”?",
+      "choices": ["Paul", "The elders", "The law", "God"],
+      "answer": 3,
+      "explanation": "“For it is God who works in you to will and to act on behalf of His good purpose.”",
+      "ref": "Phil 2:13",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "How should they do everything, so they will shine as lights in the world?",
+      "choices": [
+        "Quickly and quietly",
+        "Without complaining or arguing",
+        "With great wealth",
+        "In secret"
+      ],
+      "answer": 1,
+      "explanation": "“Do everything without complaining or arguing.”",
+      "ref": "Phil 2:14-15",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "What does Paul say he may be poured out like?",
+      "choices": [
+        "Water on sand",
+        "Oil on a lamp",
+        "A drink offering",
+        "Rain on a field"
+      ],
+      "answer": 2,
+      "explanation": "“Even if I am being poured out like a drink offering on the sacrifice and service of your faith, I am glad.”",
+      "ref": "Phil 2:17",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

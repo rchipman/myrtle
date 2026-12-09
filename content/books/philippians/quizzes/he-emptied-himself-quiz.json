@@ -1,0 +1,40 @@
+{
+  "id": "he-emptied-himself-quiz",
+  "idea": "he-emptied-himself",
+  "book": "philippians",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Whose mind does Paul tell the church to have in them?",
+      "choices": ["Moses", "Timothy", "Abraham", "Christ Jesus"],
+      "answer": 3,
+      "explanation": "“Let this mind be in you which was also in Christ Jesus.”",
+      "ref": "Phil 2:5",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "Christ emptied himself, taking the form of what?",
+      "choices": ["A servant", "An angel", "A king", "A priest"],
+      "answer": 0,
+      "explanation": "“But emptied Himself, taking the form of a servant, being made in human likeness.”",
+      "ref": "Phil 2:7",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "At the name of Jesus, what will every tongue confess?",
+      "choices": [
+        "That Jesus Christ is Lord",
+        "That God is one",
+        "That the law is holy",
+        "That Rome has fallen"
+      ],
+      "answer": 0,
+      "explanation": "“Every tongue confess that Jesus Christ is Lord, to the glory of God the Father.”",
+      "ref": "Phil 2:11",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

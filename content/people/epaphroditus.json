@@ -1,0 +1,46 @@
+{
+  "kind": "person",
+  "id": "epaphroditus",
+  "name": "Epaphroditus",
+  "say": { "respell": "ih-PAF-roh-DY-tus" },
+  "original": {
+    "lang": "greek",
+    "text": "Ἐπαφρόδιτος",
+    "translit": "Epaphroditos"
+  },
+  "placeholder": "man-first-century",
+  "summary": "A believer from Philippi who carried the church's gift to Paul in prison. He fell ill and nearly died, and Paul sent him home with the letter to the Philippians, praising him as a brother and fellow soldier.",
+  "claims": [
+    {
+      "text": "Paul calls Epaphroditus his brother, fellow worker and fellow soldier, and the Philippians' messenger who served his needs.",
+      "certainty": "scripture",
+      "refs": ["Phil 2:25"]
+    },
+    {
+      "text": "Epaphroditus was so sick that he nearly died for the work of Christ, but God had mercy on him, and Paul sent him back to Philippi.",
+      "certainty": "scripture",
+      "refs": ["Phil 2:26-30"]
+    },
+    {
+      "text": "Paul says he received the Philippians' gifts from Epaphroditus, a fragrant offering pleasing to God.",
+      "certainty": "scripture",
+      "refs": ["Phil 4:18"]
+    },
+    {
+      "text": "His name comes from Aphrodite, the Greek goddess of love, and was common at the time. The word Paul uses for his service, leitourgos, was used of people who served the public at their own cost.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-epaphroditus"]
+    },
+    {
+      "text": "Later tradition made Epaphroditus the first bishop of Philippi. Some have thought he was the same man as Epaphras of Colossae, a short form of the name, but most think they were two different people.",
+      "certainty": "tradition",
+      "sources": ["wikipedia-epaphroditus"]
+    }
+  ],
+  "tags": {
+    "passages": ["Phil 2:25-30", "Phil 4:18"],
+    "people": ["paul"],
+    "places": ["philippi"]
+  },
+  "status": "draft"
+}

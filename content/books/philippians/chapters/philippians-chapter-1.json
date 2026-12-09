@@ -1,0 +1,42 @@
+{
+  "id": "philippians-chapter-1",
+  "book": "philippians",
+  "chapter": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Who does Paul name with himself at the start of the letter?",
+      "choices": ["Silas", "Barnabas", "Luke", "Timothy"],
+      "answer": 3,
+      "explanation": "“Paul and Timothy, servants of Christ Jesus.”",
+      "ref": "Phil 1:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "Throughout what group has it become clear that Paul is in chains for Christ?",
+      "choices": [
+        "The Jewish council",
+        "The whole palace guard",
+        "The city of Philippi",
+        "The sailors of the ship"
+      ],
+      "answer": 1,
+      "explanation": "“It has become clear throughout the whole palace guard and to everyone else that I am in chains for Christ.”",
+      "ref": "Phil 1:13"
+    },
+    {
+      "id": "q3",
+      "prompt": "What does Paul say has been granted to them on behalf of Christ, besides believing?",
+      "choices": [
+        "To rule with him",
+        "To see him",
+        "To suffer for him",
+        "To heal in his name"
+      ],
+      "answer": 2,
+      "explanation": "“Not only to believe in Him, but also to suffer for Him.”",
+      "ref": "Phil 1:29"
+    }
+  ],
+  "status": "draft"
+}

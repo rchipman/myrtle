@@ -1,0 +1,49 @@
+{
+  "id": "i-press-on-quiz",
+  "idea": "i-press-on",
+  "book": "philippians",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Which tribe of Israel does Paul say he comes from?",
+      "choices": ["Benjamin", "Judah", "Levi", "Ephraim"],
+      "answer": 0,
+      "explanation": "“Of the people of Israel, of the tribe of Benjamin; a Hebrew of Hebrews.”",
+      "ref": "Phil 3:5",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What does Paul count his old gains as, for the sake of Christ?",
+      "choices": ["Loss", "Treasure", "A crown", "A sacrifice"],
+      "answer": 0,
+      "explanation": "“Whatever was gain to me I count as loss for the sake of Christ.”",
+      "ref": "Phil 3:7",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "Where does Paul say believers' citizenship is?",
+      "choices": ["In Rome", "In Jerusalem", "In Philippi", "In heaven"],
+      "answer": 3,
+      "explanation": "“But our citizenship is in heaven, and we eagerly await a Savior from there.”",
+      "ref": "Phil 3:20",
+      "page": 3
+    },
+    {
+      "id": "q4",
+      "prompt": "What image does Paul use for pressing on toward the goal?",
+      "choices": [
+        "A builder laying stones",
+        "A runner straining for a prize",
+        "A farmer sowing seed",
+        "A sailor in a storm"
+      ],
+      "answer": 1,
+      "explanation": "“Straining toward what is ahead, I press on toward the goal to win the prize.”",
+      "ref": "Phil 3:13-14",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

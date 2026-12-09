@@ -1,0 +1,37 @@
+{
+  "id": "philippians-chapter-3",
+  "book": "philippians",
+  "chapter": 3,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "On what day does Paul say he was circumcised?",
+      "choices": [
+        "The eighth day",
+        "The first day",
+        "The seventh day",
+        "The fortieth day"
+      ],
+      "answer": 0,
+      "explanation": "“Circumcised on the eighth day, of the people of Israel.”",
+      "ref": "Phil 3:5"
+    },
+    {
+      "id": "q2",
+      "prompt": "What does Paul consider all things, compared with gaining Christ?",
+      "choices": ["Rubbish", "Treasure", "Small gifts", "Old letters"],
+      "answer": 0,
+      "explanation": "“I consider them rubbish, that I may gain Christ.”",
+      "ref": "Phil 3:8"
+    },
+    {
+      "id": "q3",
+      "prompt": "Of the enemies of the cross, what does Paul say their god is?",
+      "choices": ["Their money", "Their emperor", "Their law", "Their belly"],
+      "answer": 3,
+      "explanation": "“Their end is destruction, their god is their belly, and their glory is in their shame.”",
+      "ref": "Phil 3:19"
+    }
+  ],
+  "status": "draft"
+}

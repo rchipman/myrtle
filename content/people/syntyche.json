@@ -1,0 +1,33 @@
+{
+  "kind": "person",
+  "id": "syntyche",
+  "name": "Syntyche",
+  "say": {
+    "respell": "SIN-tih-kee"
+  },
+  "original": {
+    "lang": "greek",
+    "text": "Συντύχη",
+    "translit": "Syntychē"
+  },
+  "placeholder": "woman-first-century",
+  "summary": "A woman of the church in Philippi who had worked beside Paul for the gospel. Paul urges her and Euodia to agree with each other in the Lord.",
+  "claims": [
+    {
+      "text": "Paul urges Euodia and Syntyche to agree with each other in the Lord and says they contended at his side for the gospel, along with Clement and his other fellow workers.",
+      "certainty": "scripture",
+      "refs": ["Phil 4:2-3"]
+    },
+    {
+      "text": "Her name means “fortunate,” or literally “with fate.” What the two women disagreed about is not said, and no source tells how it ended.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-euodia-and-syntyche"]
+    }
+  ],
+  "tags": {
+    "passages": ["Phil 4:2-3"],
+    "people": ["paul", "euodia"],
+    "places": ["philippi"]
+  },
+  "status": "draft"
+}
