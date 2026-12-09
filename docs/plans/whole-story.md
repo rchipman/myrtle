@@ -53,7 +53,7 @@ written down:
   narration plays the exact verses.
 - **Pictures**: what the painting or image shows, who made it and when, and
   one line of its history.
-- **Quiz**: an introduction ("Let's see what stuck"), and after each answer a
+- **Quiz** (Scholar; Explorer hears a recap instead, see below): an introduction ("Let's see what stuck"), and after each answer a
   short reinforcement of why the right answer is right, for right and wrong
   choices alike.
 - **Reflect**: the question read aloud, then a pause.
@@ -78,6 +78,22 @@ no gore, drafts marked draft.
   line only revoices that clip.
 - **Ambience**: the session's sound bed under the voice, lowered while
   anyone speaks.
+
+## Explorer and Scholar in Watch mode
+
+Rob (9 December 2026): the reader's Explorer or Scholar choice shapes how
+the path plays.
+
+- **Explorer**: plays straight through with no stops. Where the quiz would
+  be, the narrator gives a brief recap of the main points instead (short,
+  and worded so it doesn't just repeat the session). The quiz is skipped.
+- **Scholar**: the narrator introduces the quiz and reads each question and
+  its answers aloud, then the player pauses for the reader to choose. After
+  each choice the narrator says why the right answer is right, then carries
+  on.
+- So each session's script needs both a recap (Explorer) and the quiz lines
+  (Scholar): an introduction, each question with its answers, and a line of
+  reinforcement per question.
 
 ## The Atlas inside the path
 

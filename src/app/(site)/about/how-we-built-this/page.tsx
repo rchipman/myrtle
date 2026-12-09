@@ -1,20 +1,20 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import type { ReactNode } from "react";
-import { SourcesList } from "@/components/myrtle/sources-list";
-import { Source } from "@/lib/content/schema";
-import allSources from "../../../../../content/sources.json";
+import {
+  SOURCE_KINDS,
+  SOURCE_KIND_LABEL,
+  sourceEntries,
+} from "@/lib/sources-index";
 
 export const metadata: Metadata = {
   title: "How we built this",
   description:
-    "How Myrtle is made: who does what, the AI models that help and how hard they were asked to think, how every page is checked, and every source we use.",
+    "How Myrtle is made: who does what, the AI models that help and how hard they were asked to think, how every page is checked, and where the texts, art, sound and sources come from.",
 };
 
-const SOURCES = Source.array().parse(allSources);
-
 /** Updated by hand when the numbers move; the date says how fresh they are. */
-const AS_OF = "6 December 2026";
+const AS_OF = "9 December 2026";
 
 const MODELS: Array<{
   name: string;
@@ -46,9 +46,23 @@ const MODELS: Array<{
   {
     name: "Gemini 3 Pro Image (Nano Banana Pro)",
     maker: "Google",
-    did: "The portraits, scenes and book pictures, generated from written briefs in one engraved, monochrome style.",
+    did: "The finished portraits and scenes, generated from written briefs in one engraved, monochrome style.",
     effort:
       "Several candidates per picture; each is looked at and checked against the illustration guide (style, clothing, objects and settings true to the period) before one is kept. Most are discarded.",
+  },
+  {
+    name: "Gemini 3.1 Flash Image",
+    maker: "Google",
+    did: "Quicker, cheaper sketches: first drafts, and stand-ins that hold a place until a finished picture is made. Every generated picture, and which model made it, is listed on Generated art.",
+    effort:
+      "Drafts are judged the same way as finished pictures; a stand-in is replaced, not polished.",
+  },
+  {
+    name: "MMS forced alignment",
+    maker: "Meta",
+    did: "Lines up the recorded Bible readings with the text, word by word, so the reader can play a single verse and highlight each word as it is read.",
+    effort:
+      "Runs once per chapter. The text is known in advance, so the model only decides when each word is spoken.",
   },
 ];
 
@@ -77,6 +91,30 @@ const DATA: Array<{ what: string; who: string; licence: string; use: string }> =
       who: "OpenBible.info",
       licence: "CC BY 4.0",
       use: "Coordinates for ancient places, and how confident they are.",
+    },
+    {
+      what: "Berean Standard Bible audio",
+      who: "Bob Souer, OpenBible.com",
+      licence: "Public domain",
+      use: "The reading you hear in the reader and the Bible quotes.",
+    },
+    {
+      what: "King James Version audio",
+      who: "Michael Armenta, LibriVox",
+      licence: "Public domain",
+      use: "The reading for the King James text.",
+    },
+    {
+      what: "Paintings, engravings, photographs",
+      who: "Wikimedia Commons and museum open-access collections",
+      licence: "Public domain, CC0 or CC BY and BY-SA",
+      use: "The historical art on books, ideas, people and events, each credited beside the picture.",
+    },
+    {
+      what: "Music and natural sound",
+      who: "Internet Archive and Wikimedia Commons",
+      licence: "CC0, CC BY or CC BY-SA",
+      use: "The sound beds under chapters, each credited on Sounds and music.",
     },
     {
       what: "Cross-references",
@@ -125,6 +163,7 @@ const P = "max-w-prose font-ui text-ink-muted";
  * its drafts showing (lib/drafts.ts), and this page says so plainly.
  */
 export default function Page() {
+  const { entries } = sourceEntries();
   return (
     <article className="max-w-3xl space-y-14 py-6">
       <header>
@@ -181,10 +220,15 @@ export default function Page() {
         </dl>
         <p className={`${P} text-sm`}>
           Every change to Myrtle&rsquo;s code and writing is recorded with the
-          model that helped make it. As of {AS_OF}, of 133 recorded changes, 124
-          were made with Claude Opus 5.5 and 7 with Claude Sonnet 5.5. Pictures
-          are labelled &ldquo;illustration&rdquo; wherever they appear, and are
-          never presented as likenesses: no one knows what Abraham looked like.
+          model that helped make it. As of {AS_OF}, of 591 recorded changes, 582
+          were made with Claude Opus 5.5 and 7 with Claude Sonnet 5.5. Generated
+          pictures are labelled &ldquo;illustration&rdquo; wherever they appear,
+          and are never presented as likenesses: no one knows what Abraham
+          looked like. Each one, with the model that made it, is on{" "}
+          <Link href="/generated-art" className="underline underline-offset-4">
+            Generated art
+          </Link>
+          . Historical art is credited to its artist and collection.
         </p>
       </Section>
 
@@ -293,15 +337,26 @@ export default function Page() {
 
       <Section id="cited" title="Works cited in our writing">
         <p className={P}>
-          Every source behind our writing, with the pages that cite it, is
-          listed on{" "}
+          Our writing cites {entries.length.toLocaleString("en-US")} sources.
+          Every one is listed on{" "}
           <Link href="/sources" className="underline underline-offset-4">
-            Sources
+            Our sources
           </Link>
-          , where you can search it or pick a book. The ones used across the
-          whole site are these:
+          , with the pages that cite it, where you can search them or pick a
+          book:
         </p>
-        <SourcesList sources={SOURCES} heading={null} />
+        <ul className={`${P} list-disc space-y-1 pl-5 text-sm`}>
+          {SOURCE_KINDS.filter((k) => entries.some((e) => e.type === k)).map(
+            (k) => (
+              <li key={k}>
+                <span className="text-ink">{SOURCE_KIND_LABEL[k]}</span>:{" "}
+                {entries
+                  .filter((e) => e.type === k)
+                  .length.toLocaleString("en-US")}
+              </li>
+            ),
+          )}
+        </ul>
       </Section>
 
       <Section id="open" title="Open by design">
