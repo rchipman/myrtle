@@ -206,30 +206,37 @@ export default async function BookOverviewPage({
             {book.ideas.length === 1 ? "idea" : "ideas"} · {chapters}{" "}
             {chapters === 1 ? "chapter" : "chapters"}
           </p>
-          <div className="mt-(--space-4) flex flex-wrap items-center gap-(--space-2)">
+          {/* The way in on its own line, the two ways to the Bible text
+              paired under it, so a long "Continue" title never pushes one
+              of them onto a line of its own (Rob, 2026-12-09). */}
+          <div className="mt-(--space-4) flex flex-col items-start gap-(--space-2)">
             <FocusStart book={book.id} ideas={book.ideas} />
-            {/* opens the Chapters sheet at the top */}
-            <button
-              type="button"
-              popoverTarget="book-chapters"
-              className={FOCUS_QUIET}
-            >
-              <ScrollText aria-hidden className="size-4" />
-              Read the Bible text
-            </button>
-            <ChapterListen
-              osis={book.osis}
-              narrated={narratedChapters(book.osis)}
-              className={FOCUS_QUIET}
-            />
+            <div className="flex flex-wrap items-center gap-(--space-2)">
+              {/* opens the Chapters sheet at the top */}
+              <button
+                type="button"
+                popoverTarget="book-chapters"
+                className={FOCUS_QUIET}
+              >
+                <ScrollText aria-hidden className="size-4" />
+                Read the Bible text
+              </button>
+              <ChapterListen
+                osis={book.osis}
+                narrated={narratedChapters(book.osis)}
+                className={FOCUS_QUIET}
+              />
+            </div>
           </div>
           {catalog && (
             <BookProgressLine book={catalog} className="mt-(--space-4)" />
           )}
         </div>
         {img ? (
-          <figure className="contents">
-            <div className="relative order-2 aspect-[4/3] overflow-hidden rounded-md border border-rule shadow-raised lg:col-start-2 lg:row-start-1">
+          // One block, so the caption stays under the painting however
+          // tall the words beside it run (Rob, 2026-12-09).
+          <figure className="order-2 self-center lg:col-start-2 lg:row-start-1">
+            <div className="relative aspect-[4/3] overflow-hidden rounded-md border border-rule shadow-raised">
               <ArtSwap img={img}>
                 {(pic, paired) => {
                   const [fx, fy] = pic.focus ?? [0.5, 0.4];
@@ -248,19 +255,19 @@ export default async function BookOverviewPage({
                 }}
               </ArtSwap>
             </div>
-            <figcaption className="order-3 mt-(--space-2) type-ui-caption text-ink-muted lg:col-start-2 lg:row-start-2">
+            <figcaption className="mt-(--space-2) type-ui-caption text-ink-muted">
               <ArtSwap img={img}>{(pic) => pic.title}</ArtSwap>
             </figcaption>
           </figure>
         ) : (
-          <div className="art-placeholder order-2 aspect-[4/3] rounded-md lg:col-start-2 lg:row-start-1" />
+          <div className="art-placeholder order-2 aspect-[4/3] self-center rounded-md lg:col-start-2 lg:row-start-1" />
         )}
         <BookNeighbours
           title={book.title}
           src={img?.src}
           prev={near(shelf[at - 1])}
           next={near(shelf[at + 1])}
-          className="order-4 mt-(--space-4) lg:col-start-2 lg:row-start-3"
+          className="order-4 mt-(--space-4) lg:col-start-2 lg:row-start-2"
         />
       </header>
 
