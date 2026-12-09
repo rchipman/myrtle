@@ -1,0 +1,44 @@
+{
+  "id": "the-kingdom-will-be-the-lords-quiz",
+  "idea": "the-kingdom-will-be-the-lords",
+  "book": "obadiah",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Where will there be deliverance?",
+      "choices": ["In Bozrah", "On Mount Zion", "In Egypt", "On Mount Carmel"],
+      "answer": 1,
+      "explanation": "But on Mount Zion there will be deliverance",
+      "ref": "Obad 1:17",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What will the house of Esau be?",
+      "choices": ["Stubble", "A blazing fire", "A fortress", "A vineyard"],
+      "answer": 0,
+      "explanation": "but the house of Esau will be stubble",
+      "ref": "Obad 1:18",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "Where are the exiles from Jerusalem who will possess the cities of the Negev?",
+      "choices": ["In Sepharad", "In Tarshish", "In Nineveh", "In Ophir"],
+      "answer": 0,
+      "explanation": "and the exiles from Jerusalem who are in Sepharad will possess the cities of the Negev",
+      "ref": "Obad 1:20",
+      "page": 3
+    },
+    {
+      "id": "q4",
+      "prompt": "To whom will the kingdom belong?",
+      "choices": ["To Edom", "To the deliverers", "To the LORD", "To Babylon"],
+      "answer": 2,
+      "explanation": "And the kingdom will belong to the LORD.",
+      "ref": "Obad 1:21",
+      "page": 4
+    }
+  ],
+  "status": "draft"
+}

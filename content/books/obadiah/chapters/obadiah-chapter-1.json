@@ -1,0 +1,32 @@
+{
+  "id": "obadiah-chapter-1",
+  "book": "obadiah",
+  "chapter": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Which nation's wise men will God destroy?",
+      "choices": ["Egypt's", "Edom's", "Babylon's", "Moab's"],
+      "answer": 1,
+      "explanation": "will I not destroy the wise men of Edom",
+      "ref": "Obad 1:8"
+    },
+    {
+      "id": "q2",
+      "prompt": "What will the house of Joseph be?",
+      "choices": ["A burning flame", "A strong tower", "A shepherd", "Stubble"],
+      "answer": 0,
+      "explanation": "and the house of Joseph a burning flame",
+      "ref": "Obad 1:18"
+    },
+    {
+      "id": "q3",
+      "prompt": "Who will possess Gilead?",
+      "choices": ["Ephraim", "Judah", "Benjamin", "Manasseh"],
+      "answer": 2,
+      "explanation": "and Benjamin will possess Gilead",
+      "ref": "Obad 1:19"
+    }
+  ],
+  "status": "draft"
+}

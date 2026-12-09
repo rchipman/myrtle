@@ -1,0 +1,120 @@
+{
+  "id": "obadiah",
+  "osis": "Obad",
+  "title": "Obadiah",
+  "genre": "prophets",
+  "bigIdea": "Edom cheered when its brother Jerusalem fell. Obadiah warns that pride high in the rocks will come down, what you do comes back on you, and the kingdom will be the LORD's.",
+  "context": {
+    "author": {
+      "text": "The book calls itself the vision of Obadiah. His name means servant of the LORD, and nothing else is told about him.",
+      "certainty": "tradition",
+      "refs": ["Obad 1:1"],
+      "sources": ["wikipedia-book-of-obadiah", "talmud-sanhedrin-39b"],
+      "positions": [
+        {
+          "label": "An unknown prophet",
+          "text": "Most readers take Obadiah as a prophet we know only from this book. Several other men in the Bible carry the same name.",
+          "sources": ["wikipedia-book-of-obadiah", "wikipedia-obadiah"]
+        },
+        {
+          "label": "Ahab's steward",
+          "text": "The Talmud says he was the Obadiah who hid a hundred prophets from Jezebel (1 Kings 18:3-4), and that he was an Edomite who joined Israel.",
+          "sources": ["talmud-sanhedrin-39b"]
+        }
+      ]
+    },
+    "audience": {
+      "text": "The words are spoken to Edom, but they were kept and read by the people of Judah, who had seen Jerusalem fall and needed to know that God had not forgotten them.",
+      "certainty": "scripture",
+      "refs": ["Obad 1:1-2", "Obad 1:10-12", "Obad 1:17"]
+    },
+    "setting": {
+      "text": "Foreigners have entered Jerusalem's gates and cast lots for the city, and Edom stood by and joined in. Edom lives high in the rocky mountains south and east of the Dead Sea, and some of Judah's people are scattered as far as Zarephath and Sepharad.",
+      "certainty": "scripture",
+      "refs": ["Obad 1:3", "Obad 1:11-14", "Obad 1:20"]
+    },
+    "date": {
+      "text": "Obadiah gives no date. The day he describes, when foreigners entered Jerusalem and Edom looked on, has been matched with two different disasters.",
+      "certainty": "debated",
+      "sources": [
+        "wikipedia-book-of-obadiah",
+        "jewish-encyclopedia-obadiah",
+        "wikipedia-twelve-minor-prophets"
+      ],
+      "positions": [
+        {
+          "label": "Just after 586 BC",
+          "text": "Most scholars think verses 11 to 14 describe the Babylonian capture of Jerusalem in 587 or 586 BC, which Psalm 137:7 and Lamentations 4:21-22 also blame on Edom. That puts Obadiah in Jeremiah's time or soon after.",
+          "sources": [
+            "wikipedia-book-of-obadiah",
+            "jewish-encyclopedia-obadiah"
+          ]
+        },
+        {
+          "label": "The 800s BC",
+          "text": "Others point to the raid on Jerusalem by Philistines and Arabs under King Jehoram, when Edom had just rebelled (2 Kings 8:20-22; 2 Chronicles 21:16-17). The Hebrew Bible places Obadiah among the early prophets, between Amos and Jonah.",
+          "sources": [
+            "wikipedia-book-of-obadiah",
+            "wikipedia-twelve-minor-prophets"
+          ]
+        },
+        {
+          "label": "Built in layers",
+          "text": "Some older critics thought the book grew over time: an old oracle in verses 1 to 6 that Jeremiah also used, words added after the exile, and a closing section added much later.",
+          "sources": ["jewish-encyclopedia-obadiah"]
+        }
+      ]
+    },
+    "manuscripts": {
+      "text": "Obadiah was copied as one of the Twelve Prophets, which were gathered on a single scroll. Scrolls of the Twelve survive among the Dead Sea Scrolls, and the oldest complete Hebrew copy is in the Leningrad Codex of AD 1008.",
+      "certainty": "consensus",
+      "sources": [
+        "wikipedia-twelve-minor-prophets",
+        "wikipedia-dead-sea-scrolls",
+        "wikipedia-leningrad-codex"
+      ]
+    }
+  },
+  "storyPlace": "exile",
+  "readingMinutes": 4,
+  "arcs": [
+    {
+      "id": "edom-brought-low",
+      "title": "Edom brought low",
+      "range": "Obad 1:1-14",
+      "summary": "Edom trusts its high rock fortresses, but God will bring it down and its allies will turn on it. The reason is what Edom did to its brother Jacob on the day Jerusalem fell."
+    },
+    {
+      "id": "the-day-of-the-lord",
+      "title": "The Day of the LORD",
+      "range": "Obad 1:15-21",
+      "summary": "The Day of the LORD is near for all nations: what you have done will be done to you. On Mount Zion there will be deliverance, the exiles come home, and the kingdom will belong to the LORD."
+    }
+  ],
+  "tags": {
+    "passages": [
+      "Obad 1:3-4",
+      "Obad 1:10-12",
+      "Obad 1:15",
+      "Obad 1:17",
+      "Obad 1:21",
+      "Ps 137:7",
+      "Jer 49:7-22"
+    ],
+    "people": ["obadiah-obad-1-1", "esau", "jacob"],
+    "places": [
+      "edom",
+      "mount-esau",
+      "sela",
+      "teman-jer-49-7",
+      "jerusalem",
+      "zion",
+      "sepharad",
+      "zarephath",
+      "samaria",
+      "gilead"
+    ],
+    "themes": ["nations", "sin", "righteousness", "hope"]
+  },
+  "status": "draft"
+}

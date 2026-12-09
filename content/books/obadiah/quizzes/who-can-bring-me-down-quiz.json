@@ -1,0 +1,59 @@
+{
+  "id": "who-can-bring-me-down-quiz",
+  "idea": "who-can-bring-me-down",
+  "book": "obadiah",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What nation is Obadiah's vision about?",
+      "choices": ["Moab", "Edom", "Assyria", "Philistia"],
+      "answer": 1,
+      "explanation": "This is what the Lord GOD says about Edom",
+      "ref": "Obad 1:1",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "Where did Edom's people live?",
+      "choices": [
+        "By the rivers of Babylon",
+        "On the shore of the Great Sea",
+        "In the clefts of the rocks",
+        "In the cities of the plain"
+      ],
+      "answer": 2,
+      "explanation": "O dwellers in the clefts of the rocks whose habitation is the heights",
+      "ref": "Obad 1:3",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "What had deceived Edom?",
+      "choices": [
+        "The pride of its heart",
+        "Its false prophets",
+        "The wine of its feasts",
+        "The gods of Egypt"
+      ],
+      "answer": 0,
+      "explanation": "The pride of your heart has deceived you",
+      "ref": "Obad 1:3",
+      "page": 2
+    },
+    {
+      "id": "q4",
+      "prompt": "Even if Edom made its nest where, God would bring it down?",
+      "choices": [
+        "On Mount Sinai",
+        "Among the stars",
+        "In the cedars of Lebanon",
+        "On the walls of Babylon"
+      ],
+      "answer": 1,
+      "explanation": "Though you soar like the eagle and make your nest among the stars, even from there I will bring you down",
+      "ref": "Obad 1:4",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

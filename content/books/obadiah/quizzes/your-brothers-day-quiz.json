@@ -1,0 +1,59 @@
+{
+  "id": "your-brothers-day-quiz",
+  "idea": "your-brothers-day",
+  "book": "obadiah",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What brother did Edom do violence against?",
+      "choices": ["Ishmael", "Jacob", "Lot", "Laban"],
+      "answer": 1,
+      "explanation": "Because of the violence against your brother Jacob",
+      "ref": "Obad 1:10",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What did foreigners cast lots for?",
+      "choices": [
+        "The temple treasures",
+        "Jerusalem",
+        "The king's robes",
+        "The fields of Judah"
+      ],
+      "answer": 1,
+      "explanation": "foreigners entered his gate and cast lots for Jerusalem",
+      "ref": "Obad 1:11",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "Where should Edom not have stood to cut off fugitives?",
+      "choices": [
+        "At the city gate",
+        "At the riverbank",
+        "At the crossroads",
+        "On the mountain pass"
+      ],
+      "answer": 2,
+      "explanation": "Nor should you stand at the crossroads to cut off their fugitives",
+      "ref": "Obad 1:14",
+      "page": 3
+    },
+    {
+      "id": "q4",
+      "prompt": "What did the sons of Edom shout on the day Jerusalem fell?",
+      "choices": [
+        "Tear it down to its foundations!",
+        "Save the king!",
+        "Let us flee!",
+        "Spare the temple!"
+      ],
+      "answer": 0,
+      "explanation": "tear it down to its foundations!",
+      "ref": "Ps 137:7",
+      "page": 4
+    }
+  ],
+  "status": "draft"
+}

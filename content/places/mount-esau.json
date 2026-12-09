@@ -1,0 +1,45 @@
+{
+  "kind": "place",
+  "id": "mount-esau",
+  "name": "Mount Esau",
+  "say": {
+    "respell": "MOWNT EE-saw"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "הַר עֵשָׂו",
+    "translit": "Har Esav"
+  },
+  "aliases": ["the mountains of Esau", "Mount Seir"],
+  "placeholder": "place-mountain",
+  "summary": "Obadiah's name for the high, rocky country of Edom, south and east of the Dead Sea, where Esau's people lived.",
+  "claims": [
+    {
+      "text": "Obadiah names the mountains of Esau as Edom's home, and ends with deliverers from Mount Zion ruling over them.",
+      "certainty": "scripture",
+      "refs": ["Obad 1:8-9", "Obad 1:19", "Obad 1:21"]
+    },
+    {
+      "text": "Esau, that is, Edom, settled in the hill country of Seir.",
+      "certainty": "scripture",
+      "refs": ["Gen 36:8"]
+    },
+    {
+      "text": "In the Iron Age the Petra area was occupied by the Edomites, and its mountains held water that made it a stop for traders.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-petra"]
+    }
+  ],
+  "tags": {
+    "passages": ["Obad 1:8", "Obad 1:19-21", "Gen 36:8"],
+    "people": ["esau"],
+    "places": ["edom", "zion"]
+  },
+  "location": {
+    "lat": 30.1843,
+    "lon": 35.3166,
+    "confidence": "likely",
+    "sources": ["openbible-geocoding"]
+  },
+  "status": "draft"
+}

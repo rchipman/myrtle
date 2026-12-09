@@ -1,0 +1,62 @@
+{
+  "kind": "place",
+  "id": "sela",
+  "name": "Sela",
+  "say": {
+    "respell": "SEE-luh"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "סֶלַע",
+    "translit": "Sela"
+  },
+  "aliases": ["Joktheel", "the rock", "es-Sela"],
+  "placeholder": "place-mountain",
+  "summary": "An Edomite stronghold whose name means rock. Many link it with the rock plateau of es-Sela in southern Jordan, and Obadiah speaks of Edom living in the clefts of the rock.",
+  "claims": [
+    {
+      "text": "King Amaziah of Judah took Sela in battle and named it Joktheel.",
+      "certainty": "scripture",
+      "refs": ["2Kgs 14:7"]
+    },
+    {
+      "text": "Obadiah speaks to Edom as dwellers in the clefts of the rocks, using the same Hebrew word.",
+      "certainty": "scripture",
+      "refs": ["Obad 1:3"]
+    },
+    {
+      "text": "Sela is widely identified with the site of es-Sela near Tafilah in Jordan, not far from Bozrah. A rock carving there is named for Nabonidus, the last king of Babylon.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-sela-edom"]
+    },
+    {
+      "text": "The Greek and Latin word for Sela is petra, so some older writers linked it with the later city of Petra. Today most place it at es-Sela instead.",
+      "certainty": "debated",
+      "sources": ["wikipedia-sela-edom", "wikipedia-petra"],
+      "positions": [
+        {
+          "label": "es-Sela",
+          "text": "The rock plateau of es-Sela, near Tafilah and Bozrah, is the site most often named.",
+          "sources": ["wikipedia-sela-edom"]
+        },
+        {
+          "label": "Petra",
+          "text": "Petra was also known as Sela in old records, and Edomites lived in the Petra area in the Iron Age.",
+          "sources": ["wikipedia-petra"]
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "passages": ["2Kgs 14:7", "Obad 1:3", "Isa 16:1"],
+    "people": ["amaziah"],
+    "places": ["edom"]
+  },
+  "location": {
+    "lat": 30.78087,
+    "lon": 35.574455,
+    "confidence": "uncertain",
+    "sources": ["openbible-geocoding"]
+  },
+  "status": "draft"
+}

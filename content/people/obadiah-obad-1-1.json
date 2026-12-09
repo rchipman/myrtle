@@ -1,0 +1,66 @@
+{
+  "kind": "person",
+  "id": "obadiah-obad-1-1",
+  "name": "Obadiah",
+  "say": {
+    "respell": "oh-buh-DY-uh"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "עֹבַדְיָה",
+    "translit": "Ovadyah"
+  },
+  "aliases": ["Obadiah the prophet", "Ovadiah", "Abdias"],
+  "placeholder": "man",
+  "summary": "The prophet whose vision against Edom is the shortest book in the Hebrew Bible. His name means servant of the LORD, and the book tells nothing else about him.",
+  "claims": [
+    {
+      "text": "The book is called the vision of Obadiah, and it is about Edom.",
+      "certainty": "scripture",
+      "refs": ["Obad 1:1"]
+    },
+    {
+      "text": "Obadiah's book has 21 verses in a single chapter, the shortest book in the Hebrew Bible.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-book-of-obadiah"]
+    },
+    {
+      "text": "When Obadiah lived is debated.",
+      "certainty": "debated",
+      "sources": ["wikipedia-book-of-obadiah", "jewish-encyclopedia-obadiah"],
+      "positions": [
+        {
+          "label": "After 586 BC",
+          "text": "Most scholars place him just after the Babylonians took Jerusalem in 587 or 586 BC, because verses 11 to 14 seem to describe that day.",
+          "sources": ["wikipedia-book-of-obadiah"]
+        },
+        {
+          "label": "Earlier",
+          "text": "Others place him in the 800s BC, when Philistines and Arabs raided Jerusalem in the days of King Jehoram (2 Chronicles 21:16-17). That would make him a younger neighbor of Elijah.",
+          "sources": ["wikipedia-book-of-obadiah"]
+        },
+        {
+          "label": "Unknown",
+          "text": "John Calvin wrote that the time when Obadiah prophesied does not appear, and Augustine noted that the chronicles of his day gave no date for him.",
+          "sources": ["calvin-joel-amos-obadiah", "augustine-city-of-god-18"]
+        }
+      ]
+    },
+    {
+      "text": "The Talmud tells that Obadiah was an Edomite who joined Israel, and that he was the same Obadiah who hid a hundred prophets from Jezebel in the days of Ahab.",
+      "certainty": "tradition",
+      "sources": ["talmud-sanhedrin-39b", "wikipedia-obadiah"]
+    },
+    {
+      "text": "Augustine called Obadiah, so far as his writings go, the briefest of all the prophets.",
+      "certainty": "tradition",
+      "sources": ["augustine-city-of-god-18"]
+    }
+  ],
+  "tags": {
+    "passages": ["Obad 1:1", "1Kgs 18:3-4"],
+    "people": ["obadiah", "esau"],
+    "places": ["edom", "jerusalem"]
+  },
+  "status": "draft"
+}

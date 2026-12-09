@@ -1,0 +1,66 @@
+{
+  "kind": "place",
+  "id": "sepharad",
+  "name": "Sepharad",
+  "say": {
+    "respell": "SEF-uh-rad"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "סְפָרַד",
+    "translit": "Sefarad"
+  },
+  "aliases": ["Sefarad", "Sfarad"],
+  "placeholder": "place-exile",
+  "summary": "A far place where exiles from Jerusalem lived, named once in the Bible, in Obadiah 20. Where it was is unknown. Later Jewish tradition took it as Spain, and Sephardic Jews take their name from it.",
+  "claims": [
+    {
+      "text": "Obadiah says the exiles from Jerusalem who are in Sepharad will possess the cities of the Negev.",
+      "certainty": "scripture",
+      "refs": ["Obad 1:20"]
+    },
+    {
+      "text": "Where the Sepharad of Obadiah was is debated.",
+      "certainty": "debated",
+      "sources": ["wikipedia-sepharad", "jewish-encyclopedia-obadiah"],
+      "positions": [
+        {
+          "label": "Spain",
+          "text": "Targum Jonathan, the old Aramaic translation, renders Sepharad as Ispamia, Spain, and Rashi follows it. By the 800s AD Jews used Sepharad as the name for Spain and Portugal.",
+          "sources": [
+            "wikipedia-sepharad",
+            "targum-jonathan-obadiah-1-20",
+            "rashi-obadiah-1-20"
+          ]
+        },
+        {
+          "label": "Sardis",
+          "text": "Many modern scholars think of Sardis in western Turkey, the capital of Lydia, whose old name was close to Sepharad. The map shows this site.",
+          "sources": ["openbible-geocoding"]
+        },
+        {
+          "label": "Unknown",
+          "text": "Other readers have suggested a land in Media, and the Latin Vulgate has Bosphorus. The Jerusalem Bible notes simply that Sepharad is unknown.",
+          "sources": ["wikipedia-sepharad", "jewish-encyclopedia-obadiah"]
+        }
+      ]
+    },
+    {
+      "text": "Sephardic Jews, whose families lived in Spain and Portugal until the expulsions that began in 1492, are named after Sepharad.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-sepharad"]
+    }
+  ],
+  "tags": {
+    "passages": ["Obad 1:20"],
+    "people": [],
+    "places": ["jerusalem"]
+  },
+  "location": {
+    "lat": 38.488333,
+    "lon": 28.040278,
+    "confidence": "uncertain",
+    "sources": ["openbible-geocoding"]
+  },
+  "status": "draft"
+}

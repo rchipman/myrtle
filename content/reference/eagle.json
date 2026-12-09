@@ -1,0 +1,30 @@
+{
+  "id": "eagle",
+  "kind": "word",
+  "term": "eagle",
+  "forms": ["eagles", "eagle's"],
+  "summary": "A large bird of prey that soars high and builds its nest on cliffs. The Bible uses it for speed, strength and pride set high out of reach.",
+  "body": [
+    "Golden eagles still live in the deserts of Israel and Jordan, on rocky slopes and in wide dry valleys. They build big nests on cliffs and high places and return to them year after year. Soaring, they cruise at about 30 miles an hour, and in a dive they can pass 150.",
+    "Edom's cities sat high in red rock, so Obadiah reaches for the eagle: even if you nest among the stars, I will bring you down (Obadiah 4; Jeremiah 49:16). Elsewhere the eagle stands for God's care and new strength: he carried Israel on eagles' wings, and those who wait on the LORD will soar like eagles (Exodus 19:4; Isaiah 40:31)."
+  ],
+  "refs": ["Obad 1:4", "Jer 49:16", "Exod 19:4", "Isa 40:31", "Deut 32:11"],
+  "claims": [
+    {
+      "text": "Obadiah and Jeremiah picture Edom nesting high like an eagle, and God bringing it down.",
+      "certainty": "scripture",
+      "refs": ["Obad 1:4", "Jer 49:16"]
+    },
+    {
+      "text": "Golden eagles build large nests in cliffs and high places and return to them for several years. In Israel they live mainly on rocky slopes and in wide wadis.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-golden-eagle"]
+    },
+    {
+      "text": "Golden eagles soar at about 45 to 52 km an hour and can dive at 240 km an hour or more.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-golden-eagle"]
+    }
+  ],
+  "status": "draft"
+}

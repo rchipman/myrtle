@@ -1,0 +1,59 @@
+{
+  "id": "not-even-gleanings-quiz",
+  "idea": "not-even-gleanings",
+  "book": "obadiah",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What would grape gatherers leave behind?",
+      "choices": [
+        "Their baskets",
+        "Some gleanings",
+        "The best wine",
+        "Nothing at all"
+      ],
+      "answer": 1,
+      "explanation": "If grape gatherers came to you, would they not leave some gleanings?",
+      "ref": "Obad 1:5",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What will be sought out in Esau?",
+      "choices": [
+        "His hidden treasures",
+        "His lost sons",
+        "His stolen sheep",
+        "His idols"
+      ],
+      "answer": 0,
+      "explanation": "his hidden treasures sought out",
+      "ref": "Obad 1:6",
+      "page": 1
+    },
+    {
+      "id": "q3",
+      "prompt": "Who will set a trap for Edom?",
+      "choices": [
+        "The Babylonians",
+        "Those who eat its bread",
+        "Its own kings",
+        "The people of Judah"
+      ],
+      "answer": 1,
+      "explanation": "Those who eat your bread will set a trap for you",
+      "ref": "Obad 1:7",
+      "page": 2
+    },
+    {
+      "id": "q4",
+      "prompt": "Whose mighty men will be terrified?",
+      "choices": ["Teman's", "Bozrah's", "Tyre's", "Damascus's"],
+      "answer": 0,
+      "explanation": "Then your mighty men, O Teman, will be terrified",
+      "ref": "Obad 1:9",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}
