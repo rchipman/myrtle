@@ -1,0 +1,212 @@
+{
+  "kind": "person",
+  "id": "philistines",
+  "name": "Philistines",
+  "say": {
+    "respell": "FIL-ih-steenz"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "פְּלִשְׁתִּים",
+    "translit": "Pelishtim"
+  },
+  "aliases": ["Philistine"],
+  "placeholder": "group-sea-peoples",
+  "summary": "A people who settled the southern coast of Canaan about 1175 BC, probably from the Aegean, and ruled five cities there. In the Bible they are Israel's great rival from Samson to David.",
+  "claims": [
+    {
+      "text": "The Philistines were ruled by five lords, of Gaza, Ashdod, Ashkelon, Gath and Ekron.",
+      "certainty": "scripture",
+      "refs": ["Josh 13:3", "1Sam 6:17"],
+      "section": "government"
+    },
+    {
+      "text": "No smith was found in Israel, so the Israelites went down to the Philistines to sharpen their farm tools.",
+      "certainty": "scripture",
+      "refs": ["1Sam 13:19-21"],
+      "section": "israel"
+    },
+    {
+      "text": "Amos says God brought the Philistines from Caphtor, just as he brought Israel out of Egypt.",
+      "certainty": "scripture",
+      "refs": ["Amos 9:7"],
+      "section": "family-line"
+    },
+    {
+      "text": "The captured ark was set beside Dagon in his temple at Ashdod, and the image was found fallen on its face before it.",
+      "certainty": "scripture",
+      "refs": ["1Sam 5:1-5"],
+      "section": "religion"
+    },
+    {
+      "text": "Archaeology at Ashdod, Ekron, Ashkelon and Gath shows that the first Philistines brought a culture with Aegean roots, and ancient DNA from Ashkelon shows newcomers with southern European ancestry in the 1100s BC.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-philistines"],
+      "section": "where-when"
+    }
+  ],
+  "tags": {
+    "passages": [
+      "Judg 16:23-30",
+      "1Sam 4:1-11",
+      "1Sam 5:1-5",
+      "1Sam 13:19-22",
+      "1Sam 17:1-54",
+      "2Sam 5:17-25",
+      "Amos 9:7",
+      "Neh 13:23-24"
+    ],
+    "people": [
+      "samson",
+      "delilah",
+      "saul",
+      "david",
+      "goliath",
+      "achish",
+      "hezekiah",
+      "sennacherib",
+      "nebuchadnezzar"
+    ],
+    "places": ["philistia", "gaza", "ashdod", "ashkelon", "ekron", "gath"]
+  },
+  "status": "draft",
+  "sheet": {
+    "type": "people-group",
+    "sections": {
+      "short": [
+        "The Philistines were newcomers to Canaan. They sailed in from the Greek islands and the lands around them about 1175 BC and settled on the southern coast. They built five strong cities, Gaza, Ashdod, Ashkelon, Gath and Ekron. In the Bible they are Israel's toughest neighbor, the people of Delilah and Goliath. Over time they mixed with the people around them, and after Babylon conquered them they faded away. Their name lives on in the word Palestine."
+      ],
+      "where-when": [
+        "The Philistines settled the southern coastal plain of Canaan about 1175 BC, in the years when the great powers of the Late Bronze Age were collapsing.[^wikipedia-philistines] Their land, Philistia, ran from Wadi Gaza in the south to the Yarqon River in the north, with no fixed border to the east.[^wikipedia-philistines]",
+        "Most scholars think the first Philistines came from the Aegean world, the Greek islands and coasts. Their earliest pottery, buildings and burials follow Aegean patterns, and DNA from a cemetery at Ashkelon shows newcomers with southern European ancestry arriving in the 1100s BC.[^wikipedia-philistines] They kept a separate identity for about six centuries, until the Babylonians conquered them in 604 BC.[^wikipedia-philistines]"
+      ],
+      "family-line": [
+        "Genesis 10, the Table of Nations, lists the Philistines among the descendants of Mizraim, or Egypt, and says they \"came forth\" from the Casluhim (Genesis 10:13-14). Interpreters disagree whether the verse means they came from the Casluhim or from the Caphtorim named beside them.[^wikipedia-philistines]",
+        "Two prophets point to Caphtor instead. Amos says God brought the Philistines from Caphtor, just as he brought Israel out of Egypt (Amos 9:7), and Jeremiah calls them \"the remnant of the country of Caphtor\" (Jeremiah 47:4).[^wikipedia-philistines] Caphtor is often taken to be Crete, which fits the Aegean link that archaeology has found.[^wikipedia-philistines]"
+      ],
+      "language": [
+        "Almost nothing survives of the language the first Philistines spoke. A few words and names in the Bible look foreign. Their word for their rulers, seren, may be related to the Greek tyrannos, and names like Goliath, Achish and Phicol seem not to be Semitic.[^wikipedia-philistines] A potsherd found at Gath and dated to the 900s BC is scratched with two names, ALWT and WLT, that are related to the name Goliath.[^wikipedia-goliath]",
+        "By the 600s BC the Philistines wrote in a Semitic language. The first connected text identified as Philistine, a stone from a temple at Ekron, is written in a dialect close to Phoenician, so close that its finders called it \"something of an enigma.\"[^wikipedia-ekron-royal-dedicatory-inscription] It begins: \"The temple built by Achish, son of Padi.\"[^wikipedia-ekron-royal-dedicatory-inscription] No one speaks any form of Philistine today."
+      ],
+      "way-of-life": [
+        "The Philistines were city people. Their towns were carefully planned, with zones set aside for industry.[^wikipedia-philistines] Ekron alone had about 200 olive oil installations, and diggers have found breweries, wineries and shops that sold beer and wine.[^wikipedia-philistines]",
+        "Their diet set them apart from their neighbors. Bones from Ashkelon, Ekron and Gath show that they ate pigs and even dogs.[^wikipedia-philistines] The whole Philistine population was probably about 25,000 in the 1100s BC, rising to about 30,000 in the 1000s BC.[^wikipedia-philistines]"
+      ],
+      "dress": [
+        "The best pictures of early Philistines are Egyptian. On the walls of Ramesses III's temple at Medinet Habu, the Peleset, whom historians identify with the Philistines, wear tall headdresses that look like feathers but were probably leather strips.[^wikipedia-peleset] The warriors wore breastplates and short kilts.[^wikipedia-philistines]",
+        "Another carving there, labeled as a captive Peleset chief, shows a bearded man without a headdress.[^wikipedia-philistines]"
+      ],
+      "culture": [
+        "The first Philistine pottery copied Mycenaean Greek ware made on the spot. It grew into Philistine Bichrome ware, painted in black and red on a white coat.[^wikipedia-philistines] Beer mugs and wine mixing bowls are among the commonest finds.[^wikipedia-philistines]",
+        "Their buildings show the same roots. A large hall at Ekron has a round hearth paved with pebbles in the floor, as in the great halls of Mycenaean Greece, and loom weights like those of Mycenaean sites in Greece have been found too.[^wikipedia-philistines]"
+      ],
+      "government": [
+        "Each of the five cities had its own ruler. The Bible calls them the \"lords of the Philistines\", using the word seren (Joshua 13:3), and they act together in its stories.[^wikipedia-philistines] Achish of Gath is called a king (1 Samuel 21:10).",
+        "Later rulers are known by name from Assyrian records and from their own stones. The Ekron inscription names five of Ekron's rulers, including Padi and his son Ikausu, or Achish. Assyrian annals mention Padi in 701 BC and Ikausu around 673 and 667 BC.[^wikipedia-ekron-royal-dedicatory-inscription]"
+      ],
+      "religion": [
+        "The Bible names Dagon as the Philistines' chief god, with temples at Gaza (Judges 16:23) and Ashdod (1 Samuel 5:2), but no evidence outside the Bible confirms this.[^wikipedia-dagon] The Bible also names Baal-zebub as the god of Ekron (2 Kings 1:2).[^wikipedia-beelzebub]",
+        "What the ground shows is different. The commonest religious objects at Philistine sites are small clay figures of a goddess seated on a chair, sometimes called Ashdoda.[^wikipedia-philistines] The Ekron inscription is dedicated to a goddess whose name is partly broken, PT[-]YH; some scholars read it as Potnia, a title of a Mycenaean goddess.[^wikipedia-philistines]"
+      ],
+      "israel": [
+        "The Philistines appear more than 250 times in the Bible, most often in the books from Joshua to Kings. There they are among Israel's chief enemies, a serious and recurring threat until David subdues them.[^wikipedia-philistines]",
+        "Samson fights them alone (Judges 13-16). They capture the ark at Aphek (1 Samuel 4), kill Saul and his sons on Mount Gilboa (1 Samuel 31), and are beaten back by David (2 Samuel 5:17-25). At times the two peoples were neighbors more than enemies: David served Achish of Gath while he hid from Saul (1 Samuel 27), and Israelites took their tools to Philistine smiths (1 Samuel 13:19-21).[^wikipedia-philistines]",
+        "Under Persian rule, Nehemiah complained that children of Jewish men and women from Ashdod could speak only \"the language of Ashdod\" (Nehemiah 13:24). By then it may have been a form of Aramaic.[^wikipedia-philistines]"
+      ],
+      "figures": [
+        "Goliath of Gath is the most famous Philistine (1 Samuel 17). The scholarly consensus holds that 2 Samuel 21:19, where a man named Elhanan kills Goliath, is the older of the two accounts.[^wikipedia-goliath] Achish of Gath sheltered David, and the Ekron stone names a later king of Ekron also called Achish.[^wikipedia-ekron-royal-dedicatory-inscription]",
+        "Delilah, who betrayed Samson, worked for the lords of the Philistines, though the Bible never says she was one herself (Judges 16:4-5)."
+      ],
+      "fate": [
+        "In the 700s BC the Philistine cities fell under Assyria. After a revolt at Ashdod in 712 BC, Sargon II invaded Philistia, which in effect became part of his empire, and his son Sennacherib crushed a later revolt by Ashkelon and Ekron.[^wikipedia-philistines] In 604 BC, after another revolt, Nebuchadnezzar II of Babylon destroyed Ashkelon, Gaza, Aphek and Ekron.[^wikipedia-philistines]",
+        "The exiles kept calling themselves \"men of Gaza\" or of Ashkelon for about 150 years, then lost their separate identity. By the late 400s BC the Philistines had disappeared as a people.[^wikipedia-philistines] Their DNA had long since blended with their neighbors': within two centuries of their arrival, the southern European markers were swamped by local ones.[^wikipedia-philistines]"
+      ],
+      "outside": [
+        "Egyptian records name the Peleset among the Sea Peoples whom Ramesses III defeated about 1175 BC.[^wikipedia-philistines] His temple at Medinet Habu shows them as warriors and captives,[^wikipedia-peleset] and an Egyptian text of his reign boasts that the Peleset were \"reduced to ashes.\"[^wikipedia-philistines]",
+        "Excavations have told the rest. A cemetery at Ashkelon, with more than 150 burials from the 1000s to the 700s BC, was announced in 2016, and DNA from Ashkelon was published in 2019.[^wikipedia-philistines] The Ekron inscription, found in 1996, confirmed which ruin was ancient Ekron.[^wikipedia-ekron-royal-dedicatory-inscription]"
+      ]
+    },
+    "hover": {
+      "way-of-life": "City folk: olive oil, beer, wine",
+      "fate": "Vanished after Babylon, by 400 BC"
+    },
+    "eras": {
+      "conquest-judges": "Newcomers on the southern coast",
+      "kingdom": "Israel's chief rival, five cities",
+      "divided-kingdom": "City-states under Assyria",
+      "exile": "Conquered by Babylon in 604 BC",
+      "return": "Fading into their neighbors"
+    },
+    "stats": {
+      "where-when": [
+        {
+          "value": "5",
+          "label": "cities: Gaza, Ashdod, Ashkelon, Gath, Ekron",
+          "source": "wikipedia-philistines"
+        }
+      ],
+      "way-of-life": [
+        {
+          "value": "200",
+          "label": "olive oil installations at Ekron alone",
+          "source": "wikipedia-philistines"
+        },
+        {
+          "value": "30,000",
+          "label": "people at their peak, in the 1000s BC",
+          "source": "wikipedia-philistines"
+        }
+      ],
+      "israel": [
+        {
+          "value": "250+",
+          "label": "times they are named in the Bible",
+          "source": "wikipedia-philistines"
+        }
+      ]
+    },
+    "callouts": {
+      "where-when": {
+        "kind": "in-dispute",
+        "text": "How foreign were the Philistines? DNA from Ashkelon shows most of their ancestry was local, with a southern European share. The archaeologist Aren Maeir sees them as an entangled people from several origins who mixed with locals from the start. Robert Drews argues that in the Samson to David stories, Philistines simply means non-Israelites of the land.[^wikipedia-philistines]"
+      },
+      "culture": {
+        "kind": "look-closer",
+        "text": "The round pebble hearth in the hall at Ekron is a feature of Mycenaean Greek halls. Allen Jones even traced the name Philistine to a Greek phrase meaning tribe of the hearth, though other scholars doubt it.[^wikipedia-philistines]"
+      },
+      "outside": {
+        "kind": "did-you-know",
+        "text": "The Ashkelon cemetery held more than 150 people. Most lay in oval graves, a few in stone chamber tombs, and four had been cremated. Those customs were common in the Aegean world but not in Canaan.[^wikipedia-philistines]"
+      }
+    },
+    "figures": {
+      "dress": {
+        "src": "/art/sheets/philistines/relief.webp",
+        "alt": "A line drawing from an Egyptian temple wall: a captive with a tall banded headdress and a short kilt, arms bound, led by an Egyptian soldier with a bow.",
+        "title": "A Peleset captive led away, from the temple of Ramesses III at Medinet Habu",
+        "credit": "Drawing of the relief photographed by Oltau. CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:02010_Sea_People,_Medinet_Habu_Ramses_III._Tempel_Nordostwand_cropped.jpg",
+        "focus": [0.5, 0.3],
+        "status": "draft"
+      },
+      "culture": {
+        "src": "/art/sheets/philistines/bichrome.webp",
+        "alt": "A small cream-colored two-handled bowl painted with red and black spirals and bands, in front of a larger painted jar.",
+        "title": "Philistine Bichrome pottery",
+        "credit": "Photo by Peter Hagyo-Kovacs. CC BY-SA 3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bichrome_pottery.jpg",
+        "focus": [0.4, 0.55],
+        "status": "draft"
+      },
+      "language": {
+        "src": "/art/sheets/philistines/ekron.webp",
+        "alt": "A worn limestone block carved with five lines of small letters, on a museum stand.",
+        "title": "The Ekron inscription, 600s BC, Israel Museum",
+        "credit": "Photo by Gary Todd. CC0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dedicatory_Stone_Inscription,_Ekron,_7th_Century_BC_(43167220572).jpg",
+        "focus": [0.5, 0.35],
+        "status": "draft"
+      }
+    }
+  }
+}

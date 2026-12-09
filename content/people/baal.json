@@ -1,0 +1,166 @@
+{
+  "kind": "person",
+  "id": "baal",
+  "name": "Baal",
+  "say": {
+    "respell": "BAY-ul"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "בַּעַל",
+    "translit": "Baʿal"
+  },
+  "aliases": ["Baals"],
+  "placeholder": "artifact-altar",
+  "summary": "The storm and rain god of the Canaanites and Phoenicians, whose name means lord or owner. The prophets fought his worship in Israel, most famously Elijah on Mount Carmel.",
+  "claims": [
+    {
+      "text": "Ahab married Jezebel, daughter of the king of the Sidonians, served Baal, and built a house and altar for Baal in Samaria.",
+      "certainty": "scripture",
+      "refs": ["1Kgs 16:31-33"],
+      "section": "clashes"
+    },
+    {
+      "text": "On Mount Carmel the prophets of Baal called on him from morning to noon with no answer, and fire from the LORD fell on Elijah's offering.",
+      "certainty": "scripture",
+      "refs": ["1Kgs 18:20-39"],
+      "section": "clashes"
+    },
+    {
+      "text": "Gideon tore down his father's altar to Baal and was named Jerubbaal, \"let Baal contend against him.\"",
+      "certainty": "scripture",
+      "refs": ["Judg 6:25-32"],
+      "section": "clashes"
+    },
+    {
+      "text": "Jehu gathered the worshippers of Baal into his temple in Samaria, killed them, and destroyed the temple.",
+      "certainty": "scripture",
+      "refs": ["2Kgs 10:18-28"],
+      "section": "clashes"
+    },
+    {
+      "text": "Hosea says Israel will no longer call God \"my Baal\" but \"my husband,\" and the names of the Baals will be removed from her mouth.",
+      "certainty": "scripture",
+      "refs": ["Hos 2:16-17"],
+      "section": "verdict"
+    },
+    {
+      "text": "Texts from Ugarit show Baal as a weather god with power over lightning, wind, rain and fertility.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-baal"],
+      "section": "domain"
+    }
+  ],
+  "tags": {
+    "passages": [
+      "Judg 6:25-32",
+      "1Kgs 16:29-33",
+      "1Kgs 18:17-40",
+      "2Kgs 1:2-17",
+      "2Kgs 10:18-28",
+      "Hos 2:16-17"
+    ],
+    "people": [
+      "elijah",
+      "ahab",
+      "jezebel",
+      "gideon",
+      "jehu",
+      "ahaziah-of-israel",
+      "hosea"
+    ],
+    "places": ["mount-carmel", "samaria", "tyre", "sidon", "shechem"]
+  },
+  "status": "draft",
+  "sheet": {
+    "type": "other-god",
+    "sections": {
+      "short": [
+        "Baal was the storm god of Israel's neighbors. His name simply means lord or owner. People in a dry land prayed to him for rain and good harvests. Queen Jezebel brought his worship to Israel's capital, and the prophet Elijah faced his prophets on Mount Carmel. The prophets saw Baal as Israel's great temptation. Old clay tablets from the city of Ugarit tell his stories in his worshippers' own words."
+      ],
+      "worshippers": [
+        "Baal was worshipped across the Levant, the lands along the eastern Mediterranean. The Phoenicians carried him to Egypt and around the Mediterranean, and in Carthage he became Baal Hammon.[^wikipedia-baal] The Lebanese city of Baalbek is named after him.[^wikipedia-baal]",
+        "By the first millennium BC, Hadad was the storm god of the Arameans and Baal the god of the Phoenicians and other Canaanites.[^wikipedia-baal] In Israel his worship reached the royal court when Ahab married Jezebel, a princess of Sidon, and built a temple to Baal in Samaria (1 Kings 16:31-32)."
+      ],
+      "domain": [
+        "Baal began as a title, the Semitic word for owner or lord, and was used for many gods. Inscriptions show that the name belonged above all to the storm and fertility god Hadad.[^wikipedia-baal] At Ugarit he ruled lightning, wind and rain, and so the harvest.[^wikipedia-baal]",
+        "That mattered in Canaan, where farms depended on rain, not on great rivers like the Nile or the Euphrates. The dry summer was explained as Baal's time in the underworld, and his return in autumn brought the storms that woke the land.[^wikipedia-baal] He was also called on in battle, and sailors honored him as the god who had beaten the sea.[^wikipedia-baal]"
+      ],
+      "symbols": [
+        "Baal was linked with the bull, a sign of strength and fertility.[^wikipedia-baal] His titles included \"rider of the clouds,\" a phrase the Bible also uses of God in Psalm 68:4.[^wikipedia-baal]",
+        "The best-known image of him is a white limestone stele from Ugarit, about 142 centimeters tall, now in the Louvre. He wears a horned helmet, raises a club over his head, and holds a thunderbolt shaped like a spear whose shaft is a plant. A smaller man, probably the king of Ugarit, stands praying on an altar before him.[^wikipedia-baal-with-thunderbolt]"
+      ],
+      "worship": [
+        "Baal had temples in many cities. At Ugarit his temple stood on the acropolis, the city's high point, and the famous Baal stele was found in 1932 about 20 meters from it.[^wikipedia-baal-with-thunderbolt] The Bible mentions a house of Baal-berith, \"lord of the covenant,\" at Shechem, which gave Abimelech 70 shekels of silver (Judges 9:4).[^wikipedia-baal]",
+        "His worship in Israel had priests and prophets, altars and sacred poles. Elijah faced 450 prophets of Baal on Mount Carmel, who danced around their altar and called on Baal from morning until noon (1 Kings 18:19-29). From the 700s to the 500s BC, the prophets condemned the worship of Baal along with sun worship and worship on the \"high places,\" hilltop shrines.[^wikipedia-baal]"
+      ],
+      "clashes": [
+        "The great clash is on Mount Carmel. Elijah challenged the prophets of Baal to a contest: each side would prepare a bull, and the god who answered by fire was God. Baal sent no answer, while fire from the LORD burned up Elijah's soaked offering. The prophets of Baal were killed, and then the rain came, a sign that the LORD, not Baal, ruled the weather (1 Kings 18).[^wikipedia-baal]",
+        "There were others. Gideon pulled down his father's altar to Baal (Judges 6:25-32). King Ahaziah sent to ask Baal-zebub, the god of Ekron, whether he would recover from a fall, and Elijah told him he would die (2 Kings 1).[^wikipedia-baal] Jehu later destroyed Baal's temple in Samaria (2 Kings 10:18-28)."
+      ],
+      "verdict": [
+        "The prophets treated Baal as a rival who drew Israel away from the LORD. Hosea pictures Israel as an unfaithful wife and promises a day when she will call God \"my husband\" and no longer \"my Baal\" (Hosea 2:16). Brad E. Kelle suggests that Hosea 2 reflects a real situation, in which Israelites were giving up the LORD for Baal or blending the two.[^wikipedia-baal]",
+        "The name itself became shameful. As the struggle went on, names built with Baal were rewritten with bosheth, \"shame\": Saul's son Eshbaal became Ish-bosheth, and Jonathan's son Meribaal became Mephibosheth.[^wikipedia-baal]"
+      ],
+      "outside": [
+        "Baal's own stories survive on clay tablets found at Ugarit, on the coast of Syria, beginning in 1928.[^wikipedia-ugaritic-texts] The Baal Cycle, written about 1300 to 1100 BC on six tablets, tells how Baal defeats Yam, the sea, wins a palace from the gods, is killed by Mot, death, and returns to rule again.[^wikipedia-baal-cycle]",
+        "These texts changed how scholars read the Bible. Lotan, the twisting serpent Baal fights, is the Bible's Leviathan, and his battle with the sea is seen as a model for the vision in Daniel 7.[^wikipedia-baal]"
+      ],
+      "fate": [
+        "Baal's worship faded with the peoples who kept it. In Carthage, Baal Hammon was the supreme god.[^wikipedia-baal] Christians and Muslims remembered Baal as a false god. Baal-zebub of Ekron became Beelzebub, a prince of demons, and the Quran tells how Elijah warned his people against Baal.[^wikipedia-baal]",
+        "During the Reformation, Protestant writers used the name for things they rejected in the Catholic Church, from images of saints to church organs.[^wikipedia-baal] The word itself lives on: ba'al is still the everyday Modern Hebrew word for husband.[^wikipedia-baal]"
+      ]
+    },
+    "hover": {
+      "domain": "Storm, rain and the harvest",
+      "worshippers": "Canaanites and Phoenicians",
+      "clashes": "Elijah on Mount Carmel"
+    },
+    "stats": {
+      "symbols": [
+        {
+          "value": "142 cm",
+          "label": "tall, the Baal stele in the Louvre",
+          "source": "wikipedia-baal-with-thunderbolt"
+        }
+      ],
+      "outside": [
+        {
+          "value": "1928",
+          "label": "the Ugarit tablets are found",
+          "source": "wikipedia-ugaritic-texts"
+        },
+        {
+          "value": "6",
+          "label": "tablets of the Baal Cycle",
+          "source": "wikipedia-baal-cycle"
+        }
+      ]
+    },
+    "callouts": {
+      "worshippers": {
+        "kind": "in-dispute",
+        "text": "Which Baal did Jezebel bring to Samaria? Many scholars think it was Melqart, the Baal of her home city Tyre; the Jewish historian Josephus says she built a temple to the god of the Tyrians. John Day argues instead that she brought Baal Shamem, the lord of the heavens.[^wikipedia-baal]"
+      },
+      "symbols": {
+        "kind": "look-closer",
+        "text": "On the Ugarit stele, the shaft of Baal's lightning spear is a growing plant. It has been read as Baal thrusting a spear of plants into the ground from the sky: the storm that a later harvest needs.[^wikipedia-baal-with-thunderbolt]"
+      },
+      "fate": {
+        "kind": "did-you-know",
+        "text": "In Levantine Arabic, land watered only by rain, with no irrigation, is still called ard ba'al, Baal's land.[^wikipedia-baal]"
+      }
+    },
+    "figures": {
+      "symbols": {
+        "src": "/art/sheets/baal/stele.webp",
+        "alt": "A tall pale limestone slab carved with a striding god in a pointed helmet and short kilt, one arm raised with a club, the other holding a spear that ends in a plant.",
+        "title": "Baal with Thunderbolt, a stele from Ugarit, Louvre",
+        "credit": "Photo by Jastrow. Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Baal_thunderbolt_Louvre_AO15775.jpg",
+        "focus": [0.5, 0.35],
+        "status": "draft"
+      }
+    }
+  }
+}

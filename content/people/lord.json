@@ -1,0 +1,174 @@
+{
+  "kind": "person",
+  "id": "lord",
+  "name": "The LORD",
+  "say": {
+    "respell": "thuh LORD",
+    "speak": "the Lord"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "יהוה",
+    "translit": "YHWH"
+  },
+  "aliases": ["Yahweh", "YHWH"],
+  "placeholder": "concept",
+  "summary": "The God of Israel, whose personal name YHWH most English Bibles print as \"the LORD.\" Jews and Christians worship him as the one God, maker of heaven and earth.",
+  "claims": [
+    {
+      "text": "From the burning bush, God told Moses his name: \"I AM THAT I AM.\"",
+      "certainty": "scripture",
+      "refs": ["Exod 3:13-15"],
+      "section": "names"
+    },
+    {
+      "text": "God told Moses he had appeared to Abraham, Isaac and Jacob as God Almighty, El Shaddai, but had not made himself known to them by the name YHWH.",
+      "certainty": "scripture",
+      "refs": ["Exod 6:2-3"],
+      "section": "names"
+    },
+    {
+      "text": "Passing before Moses, the LORD proclaimed himself merciful and gracious, slow to anger, and abundant in goodness and truth.",
+      "certainty": "scripture",
+      "refs": ["Exod 34:6-7"],
+      "section": "described"
+    },
+    {
+      "text": "On Mount Horeb the LORD was not in the wind, the earthquake or the fire, but came to Elijah after them in a still small voice.",
+      "certainty": "scripture",
+      "refs": ["1Kgs 19:11-13"],
+      "section": "known"
+    },
+    {
+      "text": "The doctrine of the Trinity, one God in three persons, was set out by the councils of Nicaea in 325 and Constantinople in 381.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-trinity"],
+      "section": "trinity"
+    }
+  ],
+  "tags": {
+    "passages": [
+      "Exod 3:1-15",
+      "Exod 6:2-3",
+      "Exod 19:16-20:17",
+      "Exod 34:5-7",
+      "Deut 6:4-5",
+      "1Kgs 19:9-13",
+      "Isa 6:1-5",
+      "John 1:18",
+      "Matt 28:19"
+    ],
+    "people": ["moses", "abraham", "elijah", "jesus"],
+    "places": ["mount-sinai"]
+  },
+  "status": "draft",
+  "sheet": {
+    "type": "god",
+    "sections": {
+      "short": [
+        "The Bible is the story of one God and the people he chose. His own name in Hebrew is four letters, YHWH. Out of respect, Jews do not say it aloud, and most English Bibles print it as \"the LORD.\" The Bible says he made the world, freed Israel from Egypt, and speaks to people. It calls him holy, faithful and merciful. Christians believe he showed himself most fully in Jesus."
+      ],
+      "names": [
+        "God's personal name in the Hebrew Bible is YHWH, four Hebrew letters known as the Tetragrammaton. It may come from a verb meaning \"to be\" or \"to come to pass,\" though scholars do not agree.[^wikipedia-tetragrammaton] When Moses asks God's name at the burning bush, the answer is \"I AM THAT I AM\" (Exodus 3:14), which can also mean \"I will be what I will be.\"[^wikipedia-i-am-that-i-am] Scholars now almost all write it Yahweh,[^wikipedia-tetragrammaton] but the original sound was forgotten after Jerusalem was destroyed in AD 70.[^wikipedia-yahweh]",
+        "Jews who keep the old tradition do not say the name. In prayer they read Adonai, \"my Lord,\" in its place, and in ordinary speech they say HaShem, \"the Name.\"[^wikipedia-tetragrammaton] Most English Bibles follow the same custom and print \"the LORD\" in capital letters wherever the Hebrew has YHWH.[^wikipedia-names-of-god-in-judaism]",
+        "The Bible uses other names too. Elohim, the common Hebrew word for God, is plural in form but is used for the one God. El Shaddai, usually translated \"God Almighty,\" is the name God uses with Abraham (Genesis 17:1); its meaning is still debated, and some scholars link it to a word for mountain.[^wikipedia-el-shaddai] Tzevaot, \"of hosts,\" gives the title \"the LORD of hosts.\"[^wikipedia-names-of-god-in-judaism]"
+      ],
+      "described": [
+        "The Bible describes God most often by what he does. When God passes before Moses on Mount Sinai, he names himself: \"The LORD God, merciful and gracious\" (Exodus 34:6). Jewish tradition counts thirteen attributes of mercy in these verses.[^wikipedia-thirteen-attributes-of-mercy] Parts of the same words come back in Numbers, Joel, Jonah, Micah, Nahum, Nehemiah and the Psalms.[^wikipedia-thirteen-attributes-of-mercy]",
+        "He is also holy. In Isaiah's vision the seraphim call to one another, \"Holy, holy, holy, is the LORD of hosts\" (Isaiah 6:3). And he is one: \"The LORD our God is one LORD\" (Deuteronomy 6:4). In the New Testament, the First Letter of John says simply, \"God is love\" (1 John 4:8).",
+        "The medieval Jewish thinker Maimonides taught that the thirteen attributes are not parts of God's nature but the ways in which he acts, as people see them.[^wikipedia-thirteen-attributes-of-mercy]"
+      ],
+      "known": [
+        "In the Bible, God makes himself known at turning points. He speaks to Moses from a bush that burns without burning up (Exodus 3). He comes down on Mount Sinai in fire, cloud and thunder and gives the Ten Commandments (Exodus 19-20). To Elijah, hiding on the same mountain, he comes not in wind, earthquake or fire, but as \"a still small voice\" (1 Kings 19:12).[^wikipedia-elijah]",
+        "Christians believe God made himself known most fully in Jesus. John's Gospel says that no one has ever seen God, but the only Son \"hath declared him\" (John 1:18). Jews and Muslims, who also worship the God of Abraham, do not share this belief."
+      ],
+      "trinity": [
+        "Christians speak of one God in three persons: the Father, the Son (Jesus Christ) and the Holy Spirit. This teaching is called the Trinity. The word is not in the Bible, but the New Testament names the three together in places such as Matthew 28:19, where Jesus tells his followers to baptize in the name of the Father, the Son and the Holy Spirit.[^wikipedia-trinity]",
+        "The idea took words over several centuries. Theophilus of Antioch is the first church writer known to use the word Trinity, in the late 100s, and Tertullian gave the first defense of the doctrine soon after.[^wikipedia-trinity] The councils of Nicaea in 325 and Constantinople in 381 firmly established it and made it part of the creed.[^wikipedia-trinity]",
+        "Christians who reject the doctrine, such as Unitarians, are called nontrinitarians.[^wikipedia-trinity]"
+      ],
+      "art": [
+        "For about a thousand years, Christian artists avoided picturing God the Father, because of verses like \"there shall no man see me, and live\" (Exodus 33:20). At first they showed only a hand, often reaching out of a cloud.[^wikipedia-god-the-father-in-western-art] The Hand of God appears in five scenes in the synagogue at Dura-Europos in Syria, painted in the 200s, and was probably taken into Christian art from Jewish art.[^wikipedia-hand-of-god-art]",
+        "Little by little, Western artists painted God's head and then his whole figure, and by the Renaissance pictures of God the Father were common in the Western church.[^wikipedia-god-the-father-in-western-art] Eastern Orthodox and Jewish art did not follow.[^wikipedia-hand-of-god-art] The Russian Orthodox Church ruled against picturing the Father in 1667, and Protestants have generally disapproved of it too.[^wikipedia-god-the-father-in-western-art]",
+        "Some artists showed the Trinity another way. Andrei Rublev's famous Russian icon, from the early 1400s, paints the three angels who visited Abraham at Mamre (Genesis 18) and is read as an image of the Trinity.[^wikipedia-trinity-rublev]"
+      ]
+    },
+    "hover": {
+      "names": "YHWH, Elohim, El Shaddai, Adonai",
+      "known": "Burning bush, Sinai, and in Jesus"
+    },
+    "stats": {
+      "names": [
+        {
+          "value": "6,828",
+          "label": "times YHWH appears in the Hebrew Bible",
+          "source": "wikipedia-names-of-god-in-judaism"
+        }
+      ],
+      "described": [
+        {
+          "value": "13",
+          "label": "attributes of mercy, from Exodus 34:6-7",
+          "source": "wikipedia-thirteen-attributes-of-mercy"
+        }
+      ],
+      "trinity": [
+        {
+          "value": "325",
+          "label": "the Council of Nicaea and its creed",
+          "source": "wikipedia-trinity"
+        }
+      ],
+      "art": [
+        {
+          "value": "1,000",
+          "label": "years artists avoided picturing the Father",
+          "source": "wikipedia-god-the-father-in-western-art"
+        }
+      ]
+    },
+    "callouts": {
+      "names": {
+        "kind": "did-you-know",
+        "text": "Rabbinic sources suggest that by the Second Temple period, God's name was spoken aloud only once a year, by the high priest on the Day of Atonement. After the temple was destroyed in AD 70, its sound was forgotten.[^wikipedia-yahweh]"
+      },
+      "known": {
+        "kind": "in-dispute",
+        "text": "How did Israel come to worship one God alone? Many scholars think early Israelites also honored other gods. Mark S. Smith argues that Israel's religion grew out of Canaanite religion and once included gods such as El, Asherah and Baal. Other scholars argue that worship of Yahweh as the only true God was widespread from early on.[^wikipedia-yahweh]"
+      },
+      "art": {
+        "kind": "look-closer",
+        "text": "In the Dura-Europos synagogue the hand of God appears ten times, in five of its twenty-nine Bible paintings, among them the binding of Isaac and Moses at the burning bush. It stands for God stepping in, not for a body anyone saw.[^wikipedia-hand-of-god-art]"
+      }
+    },
+    "figures": {
+      "known": {
+        "src": "/art/sheets/lord/bush.webp",
+        "alt": "An ancient wall painting of a bearded man in a pale robe, barefoot, reaching toward a slender green bush; a small hand reaches down from the top corner.",
+        "title": "Moses at the burning bush, Dura-Europos synagogue, 200s AD",
+        "credit": "Unknown painter. Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Moses_and_Burning_Bush_Dura_Europos.jpg",
+        "focus": [0.5, 0.3],
+        "status": "draft"
+      },
+      "trinity": {
+        "src": "/art/sheets/lord/rublev.webp",
+        "alt": "An icon of three winged figures in blue, red and green robes seated around a table with a cup, with a house, a tree and a hill behind them.",
+        "title": "The Trinity, an icon by Andrei Rublev, early 1400s",
+        "credit": "Andrei Rublev. Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Andrey_Rublev_-_%D0%A1%D0%B2._%D0%A2%D1%80%D0%BE%D0%B8%D1%86%D0%B0_-_Google_Art_Project.jpg",
+        "focus": [0.5, 0.45],
+        "status": "draft"
+      },
+      "art": {
+        "src": "/art/sheets/lord/hand.webp",
+        "alt": "A church mosaic: a jeweled gold cross on a starry blue disc, with a small hand reaching down from golden clouds above it.",
+        "title": "The Hand of God above the cross, Sant'Apollinare in Classe, Ravenna, 500s",
+        "credit": "Photo by José Luiz. CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cross_and_Hand_of_God_-_Sant%27Apollinare_in_Classe_-_Ravenna_2016.jpg",
+        "focus": [0.5, 0.15],
+        "status": "draft"
+      }
+    }
+  }
+}

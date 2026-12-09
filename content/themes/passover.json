@@ -2,23 +2,174 @@
   "kind": "theme",
   "id": "passover",
   "name": "Passover",
-  "aliases": [],
+  "aliases": ["Pesach"],
   "summary": "The spring festival that remembers Israel's escape from Egypt. Mark places Jesus' last meal with his disciples at Passover.",
   "claims": [
     {
       "text": "Mark says the disciples prepared the Passover meal on the first day of the Feast of Unleavened Bread.",
       "certainty": "scripture",
-      "refs": ["Mark 14:12-16"]
+      "refs": ["Mark 14:12-16"],
+      "section": "jesus"
     },
     {
       "text": "The Passover and the festival of unleavened bread commemorate the exodus from Egypt.",
       "certainty": "scripture",
-      "refs": ["Exod 12:1-14"]
+      "refs": ["Exod 12:1-14"],
+      "section": "remembers"
+    },
+    {
+      "text": "The LORD's passover falls on the fourteenth day of the first month, at evening, and the feast of unleavened bread begins on the fifteenth and lasts seven days.",
+      "certainty": "scripture",
+      "refs": ["Lev 23:5-6"],
+      "section": "when"
+    },
+    {
+      "text": "King Josiah commanded all the people to keep the Passover as written in the book of the covenant, and no such Passover had been kept since the days of the judges.",
+      "certainty": "scripture",
+      "refs": ["2Kgs 23:21-23"],
+      "section": "changed"
+    },
+    {
+      "text": "Most Jews no longer offer the Passover sacrifice, but it remains part of Samaritan, Karaite and Beta Israel practice.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-passover-sacrifice"],
+      "section": "today"
     }
   ],
   "tags": {
-    "passages": ["Mark 14:12-26", "Exod 12:1-14"],
-    "people": ["jesus", "moses"]
+    "passages": [
+      "Exod 12:1-51",
+      "Exod 13:3-10",
+      "Lev 23:5-8",
+      "Deut 16:1-8",
+      "2Kgs 23:21-23",
+      "Ezra 6:19-22",
+      "Mark 14:12-26",
+      "Luke 22:7-20",
+      "John 19:31-37",
+      "1Cor 5:7"
+    ],
+    "people": ["moses", "aaron", "josiah", "jesus"],
+    "places": ["egypt", "jerusalem"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "type": "term",
+    "sections": {
+      "short": [
+        "Passover is the spring festival when Jews remember how God freed Israel from slavery in Egypt. The name comes from the night the plague passed over the Israelites' homes. Families eat a special meal called a seder, with flat bread, bitter herbs and four cups of wine, and they retell the story. For a week they eat no bread made with yeast. Jesus' last supper with his friends took place at Passover time."
+      ],
+      "kind": [
+        "Passover is a spring festival and a pilgrimage festival, one of the feasts when Israelites traveled to the temple in Jerusalem.[^wikipedia-passover] Its Hebrew name is Pesach. It joins two things the Bible names separately: the Passover sacrifice on the evening of the fourteenth day of the first month, and the seven-day Feast of Unleavened Bread that follows (Leviticus 23:5-6).[^wikipedia-passover]",
+        "The English word Passover is first recorded in William Tyndale's Bible translation of the 1500s, and the King James Version kept it.[^wikipedia-passover] It follows the reading that God \"passed over\" the houses marked with blood (Exodus 12:13). Some ancient Jewish translations, such as Targum Onkelos, read the Hebrew verb as \"had pity\" or \"spared\" instead.[^wikipedia-passover]"
+      ],
+      "how": [
+        "In Exodus, each household took a lamb or young goat without blemish and killed it at evening on the fourteenth day of the month. They put its blood on the doorposts, roasted the whole animal and ate it that night with unleavened bread and bitter herbs, dressed to travel (Exodus 12:3-11). No bone of it was to be broken (Exodus 12:46).[^wikipedia-passover-sacrifice]",
+        "While the temple stood, the lambs were sacrificed there on the afternoon of 14 Nisan and eaten that night in family groups in Jerusalem.[^wikipedia-passover-sacrifice] After the temple was destroyed, the meal became the seder, Hebrew for \"order,\" which follows a fixed set of steps read from a book called the Haggadah.[^wikipedia-passover-seder]"
+      ],
+      "today-terms": [
+        "Passover begins at sundown on the 14th of Nisan, the first spring month of the Hebrew calendar, so it falls in late March or April on today's calendar.[^wikipedia-passover] In 2027 it begins on the evening of April 21.[^wikipedia-passover]",
+        "In today's terms it is a family holiday dinner with a script: the guests read the story aloud, ask questions, sing and eat foods that stand for parts of the story.[^wikipedia-passover-seder]"
+      ],
+      "why": [
+        "Passover is the Bible's founding story of rescue. It marks the night Israel went from slavery to freedom, and later books keep looking back to it. Moses tells the people, \"Remember this day\" (Exodus 13:3).[^wikipedia-passover]",
+        "It matters for the New Testament too. The gospels set Jesus' last supper and death at Passover, and Paul writes that \"Christ our passover is sacrificed for us\" (1 Corinthians 5:7).[^wikipedia-passover-sacrifice]"
+      ],
+      "when": [
+        "Passover begins on 15 Nisan, after the lamb was killed on the afternoon of the 14th. It lasts seven days in Israel and eight days for most Jews outside it.[^wikipedia-passover] Nisan was once called Aviv, the month when barley ripens; the name Nisan came back with the exiles from Babylon.[^wikipedia-nisan]"
+      ],
+      "remembers": [
+        "Passover remembers the tenth plague in Egypt, when the firstborn of Egypt died but the Israelite homes marked with lamb's blood were spared, and the hurried escape that followed (Exodus 12). The unleavened bread recalls that the people left before their dough could rise (Exodus 12:39).[^wikipedia-matzah]",
+        "Exodus calls the day \"a memorial\" to keep forever (Exodus 12:14). Deuteronomy ties it to the memory of slavery: \"thou wast a bondman in Egypt\" (Deuteronomy 16:12).[^wikipedia-passover]"
+      ],
+      "kept": [
+        "In the Bible, Passover was first kept at home in Egypt. King Josiah later restored it in Jerusalem to a standard not seen since the judges (2 Kings 23:21-23), and the returned exiles kept it when the second temple was finished (Ezra 6:19-21).[^wikipedia-passover] The festival is mentioned outside the Bible too: a letter from 419 BC, found at Elephantine in Egypt, appears to tell the Jews there how to keep the Feast of Unleavened Bread.[^wikipedia-elephantine-papyri]",
+        "Today most Jews keep Passover with a seder on the first night, and outside Israel on the second night too. The table holds a seder plate with six symbolic foods, among them bitter herbs, a roasted bone and a sweet paste called charoset.[^wikipedia-seder-plate] Families drink four cups of wine, the youngest child asks four questions, and everyone eats matzah, flat unleavened bread.[^wikipedia-passover-seder] All leavened food is cleared out of the house for the week.[^wikipedia-passover]"
+      ],
+      "jesus": [
+        "Matthew, Mark and Luke describe Jesus' last supper as a Passover meal (Mark 14:12-16). At it he gave bread and wine new meaning as his body and blood.[^wikipedia-last-supper] John's Gospel instead places Jesus' death on the day of preparation, when the Passover lambs were being killed (John 19:14).[^wikipedia-last-supper]",
+        "Scholars still debate how to fit the two accounts together. Stéphane Saulnier argues that the first three gospels disagree with John here, while Brant Pitre argues that the gospels can be reconciled.[^wikipedia-last-supper] Christians came to see Jesus as the Passover lamb, and John notes that, as with the lamb, none of his bones was broken (John 19:36).[^wikipedia-passover-sacrifice]"
+      ],
+      "changed": [
+        "Many scholars think Passover began as two separate spring rites, a herders' sacrifice of a lamb and a farmers' festival of unleavened bread at the barley harvest, which were later joined and tied to the Exodus story. Bernard Levinson is one who holds this view; John Van Seters, Judah Segal and Tamara Prošić have each argued differently.[^wikipedia-passover]",
+        "The biggest change came when the temple fell in AD 70. With no sacrifice possible, the home meal and its retelling took the center.[^wikipedia-passover-sacrifice] The oldest complete Haggadah manuscript dates from the 900s, and the first printed one appeared in 1486.[^wikipedia-haggadah]",
+        "Christians took a different path. Early on, some churches kept their feast on 14 Nisan, whatever the weekday, a practice linked with Polycarp of Smyrna.[^wikipedia-quartodecimanism] The Council of Nicaea in 325 moved the whole church to a Sunday, and Easter became the Christian Passover, still called Pascha in many languages.[^wikipedia-easter]"
+      ],
+      "today": [
+        "Most Jews today no longer offer a Passover lamb, but the sacrifice is still part of Samaritan, Karaite and Beta Israel practice.[^wikipedia-passover-sacrifice] The Samaritans and Karaites also keep their own calendars, so their Passover can fall on a different date.[^wikipedia-passover]",
+        "The story has reached far beyond Judaism. Its message that slaves can go free has inspired sermons, prayers and songs, among them the spirituals of African American churches.[^wikipedia-passover] Since the 1980s some families have added an orange to the seder plate, a sign of welcome for Jews who have felt left out.[^wikipedia-seder-plate]"
+      ]
+    },
+    "hover": {
+      "today-terms": "Spring, late March or April",
+      "why": "Israel's founding rescue story"
+    },
+    "stats": {
+      "when": [
+        {
+          "value": "15 Nisan",
+          "label": "the first day of the feast",
+          "source": "wikipedia-passover"
+        },
+        {
+          "value": "7 or 8",
+          "label": "days, in Israel and outside it",
+          "source": "wikipedia-passover"
+        }
+      ],
+      "kept": [
+        {
+          "value": "4",
+          "label": "cups of wine at the seder",
+          "source": "wikipedia-passover-seder"
+        },
+        {
+          "value": "6",
+          "label": "symbolic foods on the seder plate",
+          "source": "wikipedia-seder-plate"
+        }
+      ],
+      "changed": [
+        {
+          "value": "1486",
+          "label": "the first printed Haggadah",
+          "source": "wikipedia-haggadah"
+        }
+      ]
+    },
+    "callouts": {
+      "jesus": {
+        "kind": "in-dispute",
+        "text": "Was the Last Supper a Passover meal? Matthew, Mark and Luke say so. John has Jesus die as the lambs were being killed, before the meal. Stéphane Saulnier argues the accounts disagree; Brant Pitre argues they can be reconciled.[^wikipedia-last-supper]"
+      },
+      "changed": {
+        "kind": "look-closer",
+        "text": "The Sarajevo Haggadah, made in Barcelona around 1350, opens with 34 pages of pictures from creation to the death of Moses. Its pages carry wine stains from many seders, and during World War II a museum librarian, Derviš Korkut, hid it from the Nazis.[^wikipedia-sarajevo-haggadah]"
+      },
+      "kind": {
+        "kind": "did-you-know",
+        "text": "The English word Passover first appears in William Tyndale's Bible translation of the 1500s. It is a word-for-word rendering of the Hebrew, and the King James Version kept it.[^wikipedia-passover]"
+      }
+    },
+    "figures": {
+      "kept": {
+        "src": "/art/sheets/passover/seder.webp",
+        "alt": "A round seder plate with small portions of symbolic foods, beside a stack of matzah and a glass of red wine.",
+        "title": "A seder plate with wine and matzah",
+        "credit": "Photo by Mikael Häggström. CC0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Passover_Seder_plate_with_wine_and_matzot.jpg",
+        "focus": [0.5, 0.5],
+        "status": "draft"
+      },
+      "changed": {
+        "src": "/art/sheets/passover/haggadah.webp",
+        "alt": "A page of a medieval Hebrew manuscript, with lines of square Hebrew letters and a gold decorated word at the top.",
+        "title": "The Four Questions in the Sarajevo Haggadah, Barcelona, about 1350",
+        "credit": "Unknown illuminator. Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sarajevo_Haggadah_Ma_Nishtana.jpg",
+        "focus": [0.5, 0.4],
+        "status": "draft"
+      }
+    }
+  }
 }
