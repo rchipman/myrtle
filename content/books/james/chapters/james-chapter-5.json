@@ -1,0 +1,47 @@
+{
+  "id": "james-chapter-5",
+  "book": "james",
+  "chapter": 5,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What has happened to the rich men's gold and silver?",
+      "choices": [
+        "It is stolen",
+        "It is buried",
+        "It is corroded",
+        "It is given away"
+      ],
+      "answer": 2,
+      "explanation": "“Your gold and silver are corroded.”",
+      "ref": "Jas 5:3"
+    },
+    {
+      "id": "q2",
+      "prompt": "Where does James say the Judge is standing?",
+      "choices": [
+        "On the mountain",
+        "In the temple",
+        "At the door",
+        "By the sea"
+      ],
+      "answer": 2,
+      "explanation": "“Look, the Judge is standing at the door!”",
+      "ref": "Jas 5:9"
+    },
+    {
+      "id": "q3",
+      "prompt": "What does James tell his readers to do instead of swearing oaths?",
+      "choices": [
+        "Swear only by heaven",
+        "Let their yes be yes and their no be no",
+        "Write their promises down",
+        "Ask the elders to swear for them"
+      ],
+      "answer": 1,
+      "explanation": "“Simply let your ‘Yes’ be yes, and your ‘No,’ no.”",
+      "ref": "Jas 5:12"
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,59 @@
+{
+  "id": "taming-the-tongue-quiz",
+  "idea": "taming-the-tongue",
+  "book": "james",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Why should not many become teachers?",
+      "choices": [
+        "Teachers will be judged more strictly",
+        "Teachers are paid too little",
+        "Only priests may teach",
+        "Teachers must travel far"
+      ],
+      "answer": 0,
+      "explanation": "“We who teach will be judged more strictly.”",
+      "ref": "Jas 3:1",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What steers a large ship, as James describes it?",
+      "choices": [
+        "A very small rudder",
+        "A strong anchor",
+        "A great sail",
+        "Many oarsmen"
+      ],
+      "answer": 0,
+      "explanation": "“They are steered by a very small rudder wherever the pilot is inclined.”",
+      "ref": "Jas 3:4",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "What does James say no man can tame?",
+      "choices": ["The sea", "The lion", "The wind", "The tongue"],
+      "answer": 3,
+      "explanation": "“But no man can tame the tongue.”",
+      "ref": "Jas 3:8",
+      "page": 3
+    },
+    {
+      "id": "q4",
+      "prompt": "Which question does James ask about springs?",
+      "choices": [
+        "Can a spring run dry in winter?",
+        "Can fresh and salt water flow from the same spring?",
+        "Can a spring be moved?",
+        "Can a spring heal the sick?"
+      ],
+      "answer": 1,
+      "explanation": "“Can both fresh water and salt water flow from the same spring?”",
+      "ref": "Jas 3:11",
+      "page": 4
+    }
+  ],
+  "status": "draft"
+}

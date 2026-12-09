@@ -1,0 +1,152 @@
+{
+  "id": "james",
+  "osis": "Jas",
+  "title": "James",
+  "bigIdea": "A short, blunt letter of practical wisdom. Real faith shows itself in how you treat the poor, how you use your tongue and how you wait and pray when life is hard.",
+  "genre": "letters",
+  "context": {
+    "author": {
+      "text": "The writer calls himself only “James, a servant of God and of the Lord Jesus Christ.” Tradition says he was James the Lord's brother, who led the church in Jerusalem. Even in the early church some doubted it, and many modern scholars think a later writer used his name.",
+      "certainty": "debated",
+      "refs": ["Jas 1:1", "Gal 1:19", "Acts 15:13"],
+      "sources": [
+        "wikipedia-epistle-of-james",
+        "wikipedia-james-brother-of-jesus",
+        "eusebius-church-history-2",
+        "jerome-lives-of-illustrious-men"
+      ],
+      "positions": [
+        {
+          "label": "James, the Lord's brother",
+          "text": "The church has long read the letter as the work of James the Just, leader of the church in Jerusalem. Origen may be the first to name him as the writer. Many who hold this view say he could have written good Greek himself, and some think he used a secretary or that his sayings were later gathered and edited.",
+          "sources": [
+            "wikipedia-epistle-of-james",
+            "wikipedia-james-brother-of-jesus"
+          ]
+        },
+        {
+          "label": "Another James",
+          "text": "John Calvin said the writer was surely not James the son of Zebedee, who was killed early (Acts 12:2). He thought the James whom Paul calls a pillar was probably James the son of Alphaeus, one of the Twelve, but said that which James wrote the letter “it is not for me to say.”",
+          "sources": ["calvin-commentary-james"]
+        },
+        {
+          "label": "A later writer in James's name",
+          "text": "Eusebius, about 325, said the letter was disputed and few early writers mention it, and Jerome reported that some thought someone else published it under James's name. Many modern scholars point to its polished Greek and its slow acceptance, and date it after James died.",
+          "sources": [
+            "eusebius-church-history-2",
+            "jerome-lives-of-illustrious-men",
+            "wikipedia-epistle-of-james"
+          ]
+        }
+      ]
+    },
+    "audience": {
+      "text": "James writes “to the twelve tribes of the Dispersion,” the name for Jews living outside the land of Israel. Most readers take it to mean believers in Jesus, many of them Jewish, scattered across the Roman world. Some take “twelve tribes” as a picture of the whole church as God's new people.",
+      "certainty": "debated",
+      "refs": ["Jas 1:1", "Jas 2:2"],
+      "sources": ["wikipedia-epistle-of-james", "wikipedia-diaspora"],
+      "positions": [
+        {
+          "label": "Jewish believers abroad",
+          "text": "The letter reads like a Jewish letter to the scattered people. It speaks of the law, of Abraham as “our father” and of believers meeting in a “synagogue” (the Greek word in 2:2). Dale Allison and others place its readers close to the synagogue world.",
+          "sources": ["wikipedia-epistle-of-james"]
+        },
+        {
+          "label": "The whole church",
+          "text": "Others read “the twelve tribes” as a title for all Christians, Jewish and Gentile, living as strangers in the world, much as 1 Peter calls its readers exiles.",
+          "sources": ["wikipedia-epistle-of-james"]
+        }
+      ]
+    },
+    "setting": {
+      "text": "The readers are poor and pushed around. Rich men drag them into court, and farm workers go unpaid. In their meetings some flatter the rich and shame the poor, and quarrels and harsh words divide them. James writes as a teacher, mostly in short commands, often echoing the sayings of Jesus.",
+      "certainty": "scripture",
+      "refs": ["Jas 2:6", "Jas 5:4", "Jas 2:2-4", "Jas 4:1", "Jas 3:1"],
+      "sources": ["wikipedia-epistle-of-james"]
+    },
+    "date": {
+      "text": "If James the Lord's brother wrote it, it comes before his death in 62, the date Josephus gives, and some put it quite early. If a later writer used his name, it may come from the late first century or the first half of the second.",
+      "certainty": "debated",
+      "refs": ["Jas 2:14-26"],
+      "sources": [
+        "wikipedia-epistle-of-james",
+        "wikipedia-james-brother-of-jesus"
+      ],
+      "positions": [
+        {
+          "label": "Early, from James himself",
+          "text": "Readers who hold that James wrote it date it before his death in 62. The Wikipedia summary notes that the debate today leans toward an early date, though without firm proof.",
+          "sources": ["wikipedia-epistle-of-james"]
+        },
+        {
+          "label": "Later, after James",
+          "text": "Readers who think it was written in his name often date it between about 80 and 150, and some see 2:14-26 as a reply to people who misread Paul's teaching.",
+          "sources": ["wikipedia-epistle-of-james"]
+        }
+      ]
+    },
+    "manuscripts": {
+      "text": "Papyrus 20 and Papyrus 23, from the 200s, hold parts of James. The great codices Vaticanus and Sinaiticus, from the 300s, include the whole letter. James is missing from the Muratorian list, and Origen, in the 200s, is the first writer known to quote it by name.",
+      "certainty": "consensus",
+      "sources": [
+        "wikipedia-epistle-of-james",
+        "wikipedia-codex-sinaiticus",
+        "wikipedia-codex-vaticanus",
+        "wikipedia-muratorian-fragment"
+      ]
+    }
+  },
+  "storyPlace": "early-church",
+  "readingMinutes": 15,
+  "arcs": [
+    {
+      "id": "trials-and-the-word",
+      "title": "Trials and the word",
+      "range": "Jas 1:1-27",
+      "summary": "Trials test faith and grow patience, and God gives wisdom to anyone who asks. Every good gift comes from him, so hear his word and do it."
+    },
+    {
+      "id": "faith-that-works",
+      "title": "Faith that works",
+      "range": "Jas 2:1-26",
+      "summary": "Do not honor the rich and shame the poor, because the royal law is to love your neighbor. Faith that never acts is dead, as Abraham and Rahab show."
+    },
+    {
+      "id": "words-and-wisdom",
+      "title": "Words and wisdom",
+      "range": "Jas 3:1-4:12",
+      "summary": "The tongue is small but sets whole forests on fire. True wisdom from above is peaceful and gentle, so stop fighting, humble yourselves and draw near to God."
+    },
+    {
+      "id": "patience-and-prayer",
+      "title": "Patience and prayer",
+      "range": "Jas 4:13-5:20",
+      "summary": "Life is a mist, so say “If the Lord is willing.” The rich who cheat their workers will weep, but believers wait patiently and pray, like Job and Elijah."
+    }
+  ],
+  "tags": {
+    "passages": ["Jas 1-5"],
+    "people": [
+      "james-brother-of-jesus",
+      "jesus",
+      "abraham",
+      "isaac",
+      "rahab",
+      "job",
+      "elijah"
+    ],
+    "places": [],
+    "themes": ["faith", "discipleship", "love", "law", "righteousness"],
+    "time": {
+      "from": 45,
+      "to": 150,
+      "certainty": "debated",
+      "sources": [
+        "wikipedia-epistle-of-james",
+        "wikipedia-james-brother-of-jesus"
+      ],
+      "note": "Before James's death in 62 if he wrote it; late first or early second century on the view that a later writer used his name."
+    }
+  },
+  "status": "draft"
+}

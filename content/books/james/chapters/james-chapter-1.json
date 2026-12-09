@@ -1,0 +1,42 @@
+{
+  "id": "james-chapter-1",
+  "book": "james",
+  "chapter": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "To whom does James address his letter?",
+      "choices": [
+        "The twelve tribes of the Dispersion",
+        "The church in Rome",
+        "The elders in Jerusalem",
+        "The believers in Galatia"
+      ],
+      "answer": 0,
+      "explanation": "“To the twelve tribes of the Dispersion: Greetings.”",
+      "ref": "Jas 1:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "What will the one who perseveres under trial receive?",
+      "choices": [
+        "The crown of life",
+        "A seat in the temple",
+        "A field and a house",
+        "A new name"
+      ],
+      "answer": 0,
+      "explanation": "“He will receive the crown of life that God has promised to those who love Him.”",
+      "ref": "Jas 1:12"
+    },
+    {
+      "id": "q3",
+      "prompt": "Who does James say tempts no one?",
+      "choices": ["The elders", "The angels", "The prophets", "God"],
+      "answer": 3,
+      "explanation": "“For God cannot be tempted by evil, nor does He tempt anyone.”",
+      "ref": "Jas 1:13"
+    }
+  ],
+  "status": "draft"
+}

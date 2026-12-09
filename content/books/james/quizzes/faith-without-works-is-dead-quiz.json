@@ -1,0 +1,54 @@
+{
+  "id": "faith-without-works-is-dead-quiz",
+  "idea": "faith-without-works-is-dead",
+  "book": "james",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What does James say about faith that does not result in action?",
+      "choices": ["It is enough", "It is hidden", "It is dead", "It is young"],
+      "answer": 2,
+      "explanation": "“So too, faith by itself, if it does not result in action, is dead.”",
+      "ref": "Jas 2:17",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "Who, James says, believe that God is one and shudder?",
+      "choices": ["The angels", "The Pharisees", "The demons", "The Romans"],
+      "answer": 2,
+      "explanation": "“Even the demons believe that.”",
+      "ref": "Jas 2:19",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "What did Abraham do that James says showed his faith working with his actions?",
+      "choices": [
+        "Built the ark",
+        "Offered Isaac on the altar",
+        "Left Egypt",
+        "Wrestled with God"
+      ],
+      "answer": 1,
+      "explanation": "“When he offered his son Isaac on the altar.”",
+      "ref": "Jas 2:21",
+      "page": 3
+    },
+    {
+      "id": "q4",
+      "prompt": "What did Rahab do that James points to?",
+      "choices": [
+        "Gave all her money to the poor",
+        "Prayed for rain",
+        "Fasted for forty days",
+        "Welcomed the spies and sent them off another way"
+      ],
+      "answer": 3,
+      "explanation": "“When she welcomed the spies and sent them off on another route.”",
+      "ref": "Jas 2:25",
+      "page": 4
+    }
+  ],
+  "status": "draft"
+}

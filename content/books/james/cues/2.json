@@ -1,0 +1,64 @@
+{
+  "cues": [
+    {
+      "at": "8",
+      "to": "thing",
+      "title": "The royal law",
+      "text": "James calls “Love your neighbor as yourself” the royal law. It comes from Leviticus 19:18, and Jesus called it the second great command."
+    },
+    {
+      "at": "1-13",
+      "to": "idea:no-favoritism"
+    },
+    {
+      "at": "21-23",
+      "to": "name:abraham"
+    },
+    {
+      "at": "25",
+      "to": "name:rahab"
+    },
+    {
+      "at": "14-26",
+      "to": "idea:faith-without-works-is-dead"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-7",
+      "title": "A seat for the rich man",
+      "summary": "In the church's meetings some believers fuss over a rich visitor and push a poor one aside. James reminds them that God chose the poor and the rich oppress them.",
+      "cast": ["james-matt-13-55"],
+      "notes": [
+        {
+          "at": "2",
+          "text": "A gold ring marked a man of rank in the Roman world. Members of the equestrian order, the class just below the senators, had the right to wear one."
+        }
+      ]
+    },
+    {
+      "at": "8-13",
+      "title": "The royal law",
+      "summary": "James tells favoritism-minded believers that loving your neighbor is the law of the King, and that breaking one command breaks the law as a whole.",
+      "cast": ["james-matt-13-55"]
+    },
+    {
+      "at": "14-20",
+      "title": "Faith with no deeds",
+      "summary": "James answers people who say they have faith but do nothing for a hungry brother or sister. Faith that never acts, he says, is dead.",
+      "cast": ["james-matt-13-55"],
+      "notes": [
+        {
+          "at": "19",
+          "text": "“God is one” echoes the Shema from Deuteronomy 6:4, the creed that faithful Jews said twice a day. James's readers would have known it by heart."
+        }
+      ]
+    },
+    {
+      "at": "21-26",
+      "title": "Abraham and Rahab",
+      "summary": "James points to two people from Israel's past, Abraham the father of the nation and Rahab the outsider from Jericho, who showed their faith by what they did.",
+      "cast": ["james-matt-13-55", "abraham", "isaac", "rahab"]
+    }
+  ]
+}

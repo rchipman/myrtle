@@ -49,6 +49,43 @@
           "sources": ["wikipedia-galatians-1"]
         }
       ]
+    },
+    {
+      "text": "Christians have long named him as the author of the letter of James, though scholars still debate who wrote it.",
+      "certainty": "debated",
+      "sources": ["wikipedia-epistle-of-james"],
+      "positions": [
+        {
+          "label": "James wrote it",
+          "text": "Many hold that the Lord's brother wrote it from Jerusalem before his death, which fits its Jewish tone and its closeness to the sayings of Jesus.",
+          "sources": ["wikipedia-epistle-of-james"]
+        },
+        {
+          "label": "Written in his name",
+          "text": "A common view among scholars is that a later writer used James's name, pointing to the letter's polished Greek and its late acceptance.",
+          "sources": ["wikipedia-epistle-of-james"]
+        }
+      ]
+    },
+    {
+      "text": "James died as a martyr, but the sources disagree on when and how. Josephus says the high priest Ananus had him stoned in 62. Hegesippus, a later Christian writer, dates his death to 69.",
+      "certainty": "debated",
+      "sources": ["wikipedia-james-brother-of-jesus"],
+      "positions": [
+        {
+          "label": "Josephus",
+          "text": "The Jewish historian Josephus says the high priest Ananus had James stoned in 62, while Rome had no governor in Judea.",
+          "sources": ["wikipedia-james-brother-of-jesus"]
+        },
+        {
+          "label": "Hegesippus",
+          "text": "Hegesippus, quoted by Eusebius, says James was thrown from the temple and then killed, and places it just before the Roman siege.",
+          "sources": [
+            "wikipedia-james-brother-of-jesus",
+            "eusebius-church-history-2"
+          ]
+        }
+      ]
     }
   ],
   "tags": {
@@ -58,7 +95,8 @@
       "Gal 2:12",
       "Acts 15:13",
       "Acts 21:18",
-      "1Cor 15:7"
+      "1Cor 15:7",
+      "Jas 1:1"
     ],
     "people": ["peter", "john-son-of-zebedee", "paul", "jesus"],
     "places": ["jerusalem"]

@@ -1,0 +1,48 @@
+{
+  "cues": [
+    {
+      "at": "4",
+      "to": "word:rudder"
+    },
+    {
+      "at": "6",
+      "to": "thing",
+      "title": "Gehenna",
+      "text": "“Hell” here is Gehenna, the Valley of Hinnom just outside Jerusalem. Jeremiah cursed it for the children burned there, and its name came to mean the place of judgment."
+    },
+    {
+      "at": "1-12",
+      "to": "idea:taming-the-tongue"
+    },
+    {
+      "at": "13-18",
+      "to": "idea:wisdom-from-above"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-5",
+      "title": "Bits and rudders",
+      "summary": "James warns would-be teachers in the church that words carry great weight. A tongue is small, he says, like a bit in a horse's mouth or a ship's rudder.",
+      "cast": ["james-matt-13-55"]
+    },
+    {
+      "at": "6-12",
+      "title": "No one can tame it",
+      "summary": "James describes the tongue as a fire that no one can tame, and asks how believers can praise God and curse people with the same mouth.",
+      "cast": ["james-matt-13-55"],
+      "notes": [
+        {
+          "at": "7",
+          "text": "Romans loved tamed wild animals. Bears, lions and elephants were trained for shows in the arena, so taming “all kinds of animals” was a familiar boast."
+        }
+      ]
+    },
+    {
+      "at": "13-18",
+      "title": "Wisdom from above",
+      "summary": "James asks who in the church is truly wise. Jealous ambition is false wisdom, he says, while the wisdom from God is pure, peaceful and gentle.",
+      "cast": ["james-matt-13-55"]
+    }
+  ]
+}

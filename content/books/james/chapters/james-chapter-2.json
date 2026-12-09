@@ -1,0 +1,47 @@
+{
+  "id": "james-chapter-2",
+  "book": "james",
+  "chapter": 2,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What is the rich man in James's example wearing?",
+      "choices": [
+        "A purple robe and a crown",
+        "A gold ring and fine clothes",
+        "A priest's linen",
+        "A soldier's armor"
+      ],
+      "answer": 1,
+      "explanation": "“Suppose a man comes into your meeting wearing a gold ring and fine clothes.”",
+      "ref": "Jas 2:2"
+    },
+    {
+      "id": "q2",
+      "prompt": "Which two commands does James use to show the law is one whole?",
+      "choices": [
+        "Do not steal and do not lie",
+        "Keep the Sabbath and honor your parents",
+        "Do not commit adultery and do not murder",
+        "Do not covet and do not swear"
+      ],
+      "answer": 2,
+      "explanation": "“For He who said, ‘Do not commit adultery,’ also said, ‘Do not murder.’”",
+      "ref": "Jas 2:11"
+    },
+    {
+      "id": "q3",
+      "prompt": "What was Abraham called, according to James?",
+      "choices": [
+        "A servant of kings",
+        "A prophet of the nations",
+        "A friend of God",
+        "A son of the covenant"
+      ],
+      "answer": 2,
+      "explanation": "“And he was called a friend of God.”",
+      "ref": "Jas 2:23"
+    }
+  ],
+  "status": "draft"
+}

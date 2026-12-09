@@ -1,0 +1,42 @@
+{
+  "id": "james-chapter-4",
+  "book": "james",
+  "chapter": 4,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What does James say friendship with the world is?",
+      "choices": [
+        "Hostility toward God",
+        "Wisdom for daily life",
+        "A gift from God",
+        "The royal law"
+      ],
+      "answer": 0,
+      "explanation": "“Friendship with the world is hostility toward God.”",
+      "ref": "Jas 4:4"
+    },
+    {
+      "id": "q2",
+      "prompt": "What happens if you resist the devil?",
+      "choices": [
+        "He will grow stronger",
+        "He will tempt you more",
+        "He will hide",
+        "He will flee from you"
+      ],
+      "answer": 3,
+      "explanation": "“Resist the devil, and he will flee from you.”",
+      "ref": "Jas 4:7"
+    },
+    {
+      "id": "q3",
+      "prompt": "How many Lawgivers and Judges does James say there are?",
+      "choices": ["Twelve", "Only one", "Seven", "Two"],
+      "answer": 1,
+      "explanation": "“There is only one Lawgiver and Judge.”",
+      "ref": "Jas 4:12"
+    }
+  ],
+  "status": "draft"
+}

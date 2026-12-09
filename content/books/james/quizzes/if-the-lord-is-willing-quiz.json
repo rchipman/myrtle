@@ -1,0 +1,59 @@
+{
+  "id": "if-the-lord-is-willing-quiz",
+  "idea": "if-the-lord-is-willing",
+  "book": "james",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What does James compare a human life to?",
+      "choices": ["A mist", "A rock", "A river", "A tower"],
+      "answer": 0,
+      "explanation": "“You are a mist that appears for a little while and then vanishes.”",
+      "ref": "Jas 4:14",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What should the traders say instead of boasting about their plans?",
+      "choices": [
+        "“If the Lord is willing”",
+        "“If the market is good”",
+        "“If the roads are safe”",
+        "“If the emperor allows”"
+      ],
+      "answer": 0,
+      "explanation": "“Instead, you ought to say, ‘If the Lord is willing, we will live and do this or that.’”",
+      "ref": "Jas 4:15",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "What does James say has happened to the rich men's clothes?",
+      "choices": [
+        "Fire has burned them",
+        "Thieves have stolen them",
+        "The rain has ruined them",
+        "Moths have eaten them"
+      ],
+      "answer": 3,
+      "explanation": "“Your riches have rotted and moths have eaten your clothes.”",
+      "ref": "Jas 5:2",
+      "page": 3
+    },
+    {
+      "id": "q4",
+      "prompt": "What cries out against the rich, James says?",
+      "choices": [
+        "The blood of Abel",
+        "The wages they withheld from their workers",
+        "The stones of the temple",
+        "The tears of the widows"
+      ],
+      "answer": 1,
+      "explanation": "“The wages you withheld from the workmen who mowed your fields are crying out against you.”",
+      "ref": "Jas 5:4",
+      "page": 4
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,59 @@
+{
+  "id": "no-favoritism-quiz",
+  "idea": "no-favoritism",
+  "book": "james",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "In James's example, what is the poor man told?",
+      "choices": [
+        "“You must stand” or “Sit at my feet”",
+        "“Here is a seat of honor”",
+        "“Go home and change”",
+        "“Wait outside the door”"
+      ],
+      "answer": 0,
+      "explanation": "“But say to the poor man, ‘You must stand’ or ‘Sit at my feet.’”",
+      "ref": "Jas 2:3",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "Whom has God chosen to be rich in faith?",
+      "choices": [
+        "The poor of this world",
+        "The rulers of this world",
+        "The teachers of the law",
+        "The rich who give much"
+      ],
+      "answer": 0,
+      "explanation": "“Has not God chosen the poor of this world to be rich in faith”",
+      "ref": "Jas 2:5",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "What does James call the command “Love your neighbor as yourself”?",
+      "choices": [
+        "The first law",
+        "The law of Rome",
+        "The new law",
+        "The royal law"
+      ],
+      "answer": 3,
+      "explanation": "“If you really fulfill the royal law stated in Scripture, ‘Love your neighbor as yourself,’ you are doing well.”",
+      "ref": "Jas 2:8",
+      "page": 3
+    },
+    {
+      "id": "q4",
+      "prompt": "What does James say triumphs over judgment?",
+      "choices": ["Wealth", "Mercy", "Sacrifice", "Knowledge"],
+      "answer": 1,
+      "explanation": "“Mercy triumphs over judgment.”",
+      "ref": "Jas 2:13",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

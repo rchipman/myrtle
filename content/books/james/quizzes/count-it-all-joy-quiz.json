@@ -1,0 +1,59 @@
+{
+  "id": "count-it-all-joy-quiz",
+  "idea": "count-it-all-joy",
+  "book": "james",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What does James say the testing of faith develops?",
+      "choices": ["Perseverance", "Wealth", "Fear", "Pride"],
+      "answer": 0,
+      "explanation": "“The testing of your faith develops perseverance.”",
+      "ref": "Jas 1:3",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What does James compare a person who doubts to?",
+      "choices": [
+        "A tree planted by water",
+        "A lamp on a stand",
+        "A house built on rock",
+        "A wave of the sea blown by the wind"
+      ],
+      "answer": 3,
+      "explanation": "“He who doubts is like a wave of the sea, blown and tossed by the wind.”",
+      "ref": "Jas 1:6",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "Why should the rich man be glad of his low position?",
+      "choices": [
+        "God will double his wealth",
+        "Riches fade like a flower in the sun",
+        "The poor will serve him",
+        "He can buy wisdom"
+      ],
+      "answer": 1,
+      "explanation": "“He will pass away like a flower of the field.”",
+      "ref": "Jas 1:10",
+      "page": 3
+    },
+    {
+      "id": "q4",
+      "prompt": "Where does James say every good and perfect gift comes from?",
+      "choices": [
+        "From hard work",
+        "From the law of Moses",
+        "From above, from the Father",
+        "From the elders of the church"
+      ],
+      "answer": 2,
+      "explanation": "“Every good and perfect gift is from above, coming down from the Father of the heavenly lights.”",
+      "ref": "Jas 1:17",
+      "page": 4
+    }
+  ],
+  "status": "draft"
+}

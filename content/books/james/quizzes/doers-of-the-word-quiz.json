@@ -1,0 +1,45 @@
+{
+  "id": "doers-of-the-word-quiz",
+  "idea": "doers-of-the-word",
+  "book": "james",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What should everyone be quick to do?",
+      "choices": ["Speak", "Judge", "Listen", "Teach"],
+      "answer": 2,
+      "explanation": "“Everyone should be quick to listen, slow to speak, and slow to anger.”",
+      "ref": "Jas 1:19",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "A hearer who does not act is like a man who does what?",
+      "choices": [
+        "Builds his house on sand",
+        "Forgets his face after looking in a mirror",
+        "Hides his lamp under a basket",
+        "Buries his money in the ground"
+      ],
+      "answer": 1,
+      "explanation": "“Like a man who looks at his face in a mirror, and after observing himself goes away and immediately forgets what he looks like.”",
+      "ref": "Jas 1:23-24",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "Pure and undefiled religion includes caring for whom?",
+      "choices": [
+        "Priests and Levites",
+        "Kings and rulers",
+        "Merchants and travelers",
+        "Orphans and widows"
+      ],
+      "answer": 3,
+      "explanation": "“To care for orphans and widows in their distress.”",
+      "ref": "Jas 1:27",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,82 @@
+{
+  "book": "james",
+  "chapter": 2,
+  "quotes": [
+    {
+      "id": "q1",
+      "from": [3, 60],
+      "to": [3, 86],
+      "text": "“Here is a seat of honor,”",
+      "checked": true,
+      "label": "the church members"
+    },
+    {
+      "id": "q2",
+      "from": [3, 112],
+      "to": [3, 128],
+      "text": "“You must stand”",
+      "checked": true,
+      "label": "the church members"
+    },
+    {
+      "id": "q3",
+      "from": [3, 132],
+      "to": [3, 149],
+      "text": "“Sit at my feet,”",
+      "checked": true,
+      "label": "the church members"
+    },
+    {
+      "id": "q4",
+      "from": [8, 57],
+      "to": [8, 90],
+      "text": "“Love your neighbor as yourself,”",
+      "checked": true,
+      "who": "lord",
+      "note": "Leviticus 19:18, which James calls the royal law."
+    },
+    {
+      "id": "q5",
+      "from": [11, 17],
+      "to": [11, 42],
+      "text": "“Do not commit adultery,”",
+      "checked": true,
+      "who": "lord",
+      "note": "Exodus 20:14, from the Ten Commandments."
+    },
+    {
+      "id": "q6",
+      "from": [11, 54],
+      "to": [11, 70],
+      "text": "“Do not murder.”",
+      "checked": true,
+      "who": "lord",
+      "note": "Exodus 20:13, from the Ten Commandments."
+    },
+    {
+      "id": "q7",
+      "from": [16, 25],
+      "to": [16, 63],
+      "text": "“Go in peace; stay warm and well fed,”",
+      "checked": true,
+      "label": "a believer who does nothing"
+    },
+    {
+      "id": "q8",
+      "from": [18, 22],
+      "to": [18, 56],
+      "text": "“You have faith and I have deeds.”",
+      "checked": true,
+      "label": "the objector"
+    },
+    {
+      "id": "q9",
+      "from": [23, 43],
+      "to": [23, 111],
+      "text": "“Abraham believed God, and it was credited to him as righteousness,”",
+      "checked": true,
+      "label": "Scripture",
+      "note": "Genesis 15:6."
+    }
+  ]
+}

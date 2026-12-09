@@ -1,0 +1,31 @@
+{
+  "book": "james",
+  "chapter": 4,
+  "quotes": [
+    {
+      "id": "q1",
+      "from": [6, 49],
+      "to": [6, 104],
+      "text": "“God opposes the proud, but gives grace to the humble.”",
+      "checked": true,
+      "label": "Scripture",
+      "note": "Proverbs 3:34 in the Greek Old Testament."
+    },
+    {
+      "id": "q2",
+      "from": [13, 23],
+      "to": [13, 133],
+      "text": "“Today or tomorrow we will go to this or that city, spend a year there, carry on business, and make a profit.”",
+      "checked": true,
+      "label": "the traders"
+    },
+    {
+      "id": "q3",
+      "from": [15, 27],
+      "to": [15, 86],
+      "text": "“If the Lord is willing, we will live and do this or that.”",
+      "checked": true,
+      "label": "the believer"
+    }
+  ]
+}

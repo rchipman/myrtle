@@ -1,0 +1,160 @@
+{
+  "book": "james",
+  "status": "draft",
+  "intro": "James was slow to be accepted. Early writers rarely quoted it, Luther called it straw, and Calvin defended it. Its plain call to do good has shaped prayer, preaching and even the start of a new church. Here is how it has been read.",
+  "entries": [
+    {
+      "id": "origen-names-james",
+      "era": "Early church",
+      "date": "about 230 to 250",
+      "who": "Origen",
+      "tradition": "Other",
+      "text": "Origen of Alexandria is the first writer known to quote James as Scripture and to name its author. In the Latin translation of his work by Rufinus, he links the letter to James the brother of the Lord.",
+      "sources": ["wikipedia-epistle-of-james", "wikipedia-origen"]
+    },
+    {
+      "id": "eusebius-disputed",
+      "era": "Church fathers",
+      "date": "about 325",
+      "who": "Eusebius of Caesarea",
+      "tradition": "Other",
+      "text": "Eusebius, the first church historian, listed James among the disputed books that many churches read but some doubted. He noted that few early writers had quoted it.",
+      "quote": {
+        "text": "But it is to be observed that it is disputed; at least, not many of the ancients have mentioned it.",
+        "source": "eusebius-church-history-2",
+        "where": "Church History, book 2, chapter 23"
+      },
+      "sources": ["eusebius-church-history-2", "wikipedia-antilegomena"]
+    },
+    {
+      "id": "hegesippus-camels-knees",
+      "era": "Church fathers",
+      "date": "about 325",
+      "who": "Hegesippus, quoted by Eusebius",
+      "tradition": "Other",
+      "text": "Eusebius copied an older account by Hegesippus, a second-century writer, of James the Just. It says James prayed so often in the temple that his knees grew hard like a camel's. The story shaped how later readers pictured the author of this letter.",
+      "quote": {
+        "text": "His knees became hard like those of a camel, in consequence of his constantly bending them in his worship of God.",
+        "source": "eusebius-church-history-2",
+        "where": "Church History, book 2, chapter 23"
+      },
+      "sources": [
+        "eusebius-church-history-2",
+        "wikipedia-james-brother-of-jesus"
+      ]
+    },
+    {
+      "id": "jerome-gained-authority",
+      "era": "Church fathers",
+      "date": "about 392",
+      "who": "Jerome",
+      "tradition": "Catholic",
+      "text": "Jerome said the letter was by James the Lord's brother, but he reported that some thought another person had written it under his name. It won acceptance only slowly, he said. His Latin Bible, the Vulgate, kept it in the canon.",
+      "quote": {
+        "text": "It is claimed by some to have been published by some one else under his name, and gradually, as time went on, to have gained authority.",
+        "source": "jerome-lives-of-illustrious-men",
+        "where": "Lives of Illustrious Men, chapter 2"
+      },
+      "sources": [
+        "jerome-lives-of-illustrious-men",
+        "wikipedia-epistle-of-james"
+      ]
+    },
+    {
+      "id": "augustine-faith-and-works",
+      "era": "Church fathers",
+      "date": "about 413",
+      "who": "Augustine of Hippo",
+      "tradition": "Catholic",
+      "text": "Augustine wrote that Paul and James do not clash. Paul says works do not come before being made right with God; James says good works must follow from real faith.",
+      "quote": {
+        "text": "For they follow after one who is justified, not go before one who shall be justified.",
+        "source": "augustine-on-faith-and-works",
+        "where": "On Faith and Works, chapter 14"
+      },
+      "sources": ["augustine-on-faith-and-works"]
+    },
+    {
+      "id": "bede-catholic-epistles",
+      "era": "Medieval",
+      "date": "about 710",
+      "who": "Bede",
+      "tradition": "Catholic",
+      "text": "The English monk Bede wrote a commentary on the seven Catholic Epistles, starting with James. It became one of the standard guides to the letter in medieval monasteries.",
+      "sources": ["wikipedia-bede", "wikipedia-catholic-epistles"]
+    },
+    {
+      "id": "luther-epistle-of-straw",
+      "era": "Reformation",
+      "date": "about 1522",
+      "who": "Martin Luther",
+      "tradition": "Protestant",
+      "text": "In the preface to his German New Testament, Luther called James an epistle of straw compared with the books that show Christ most clearly. He moved it near the back of his Bible, with Hebrews, Jude and Revelation, though he kept it and praised its teaching on God's law.",
+      "sources": ["wikipedia-luthers-canon", "wikipedia-sola-fide"]
+    },
+    {
+      "id": "trent-on-james",
+      "era": "Reformation",
+      "date": "about 1547 to 1551",
+      "who": "Council of Trent",
+      "tradition": "Catholic",
+      "text": "The Catholic Council of Trent quoted James 2:24 in its decree on justification. In 1551 it taught that the anointing of the sick in James 5:14 is a sacrament.",
+      "quote": {
+        "text": "Recommended and promulgated to the faithful by James the Apostle, and brother of the Lord.",
+        "source": "trent-session-14",
+        "where": "Session 14, on Extreme Unction, chapter 1"
+      },
+      "sources": ["council-of-trent-session-6", "trent-session-14"]
+    },
+    {
+      "id": "calvin-receives-james",
+      "era": "Reformation",
+      "date": "about 1551",
+      "who": "John Calvin",
+      "tradition": "Protestant",
+      "text": "Calvin disagreed with Luther's low view of the letter. He accepted James as Scripture and argued that its second chapter fits Paul's teaching once each writer's meaning of “justify” is understood.",
+      "quote": {
+        "text": "I, however, am inclined to receive it without controversy, because I see no just cause for rejecting it.",
+        "source": "calvin-commentary-james",
+        "where": "Commentary on James, the argument"
+      },
+      "sources": ["calvin-commentary-james"]
+    },
+    {
+      "id": "joseph-smith-first-vision",
+      "era": "Modern",
+      "date": "about 1820",
+      "who": "Joseph Smith",
+      "tradition": "Other",
+      "text": "Joseph Smith, founder of the Latter Day Saint movement, said that reading James 1:5 led him to pray in a grove near his home in New York. Latter Day Saints call what followed the First Vision.",
+      "sources": ["wikipedia-first-vision"]
+    },
+    {
+      "id": "kierkegaard-perfect-gift",
+      "era": "Modern",
+      "date": "about 1843",
+      "who": "Søren Kierkegaard",
+      "tradition": "Protestant",
+      "text": "The Danish thinker Søren Kierkegaard built a talk on James 1:17, “Every Good and Every Perfect Gift is From Above.” It appeared in his Two Upbuilding Discourses of 1843, which sold only 200 copies at first.",
+      "sources": ["wikipedia-two-upbuilding-discourses-1843"]
+    },
+    {
+      "id": "joint-declaration",
+      "era": "Modern",
+      "date": "about 1999",
+      "who": "Lutherans and Catholics",
+      "tradition": "Other",
+      "text": "In 1999 Lutheran and Catholic leaders signed a joint statement on how God makes people right. It lists James 2:14-26 beside Paul as one of many New Testament ways of speaking about this. The two churches said the old condemnations no longer applied to each other's teaching.",
+      "sources": ["jddj-1999"]
+    },
+    {
+      "id": "modern-authorship",
+      "era": "Modern scholarship",
+      "date": "about 1900 to today",
+      "who": "Modern scholars",
+      "tradition": "Critical",
+      "text": "Scholars still divide over the author. Many think a later writer used the name of James the Lord's brother; others defend James himself, noting the letter's Jewish tone and closeness to the sayings of Jesus.",
+      "sources": ["wikipedia-epistle-of-james"]
+    }
+  ]
+}
