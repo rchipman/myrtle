@@ -1,0 +1,42 @@
+{
+  "id": "colossians-chapter-2",
+  "book": "colossians",
+  "chapter": 2,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Paul says he is struggling for Colossae and for which other city?",
+      "choices": ["Rome", "Antioch", "Laodicea", "Athens"],
+      "answer": 2,
+      "explanation": "“How much I am struggling for you and for those at Laodicea.”",
+      "ref": "Col 2:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "In Christ are hidden all the treasures of what?",
+      "choices": [
+        "Gold and silver",
+        "Kings and queens",
+        "Wisdom and knowledge",
+        "Land and cattle"
+      ],
+      "answer": 2,
+      "explanation": "“In whom are hidden all the treasures of wisdom and knowledge.”",
+      "ref": "Col 2:3"
+    },
+    {
+      "id": "q3",
+      "prompt": "What kind of circumcision does Colossians say they received in Christ?",
+      "choices": [
+        "One done by the priests",
+        "One not performed by human hands",
+        "One done at birth",
+        "One done in Jerusalem"
+      ],
+      "answer": 1,
+      "explanation": "“With the circumcision performed by Christ and not by human hands.”",
+      "ref": "Col 2:11"
+    }
+  ],
+  "status": "draft"
+}

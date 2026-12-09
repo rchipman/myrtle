@@ -1,0 +1,37 @@
+{
+  "id": "colossians-chapter-1",
+  "book": "colossians",
+  "chapter": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "To which town is the letter written?",
+      "choices": ["Colossae", "Corinth", "Philippi", "Thessalonica"],
+      "answer": 0,
+      "explanation": "“To the saints and faithful brothers in Christ at Colossae.”",
+      "ref": "Col 1:2"
+    },
+    {
+      "id": "q2",
+      "prompt": "From what has God rescued us?",
+      "choices": [
+        "The land of Egypt",
+        "The Roman army",
+        "The great flood",
+        "The dominion of darkness"
+      ],
+      "answer": 3,
+      "explanation": "“He has rescued us from the dominion of darkness.”",
+      "ref": "Col 1:13"
+    },
+    {
+      "id": "q3",
+      "prompt": "Colossians calls the Son the firstborn from among whom?",
+      "choices": ["The prophets", "The dead", "The angels", "The kings"],
+      "answer": 1,
+      "explanation": "“He is the beginning and firstborn from among the dead.”",
+      "ref": "Col 1:18"
+    }
+  ],
+  "status": "draft"
+}

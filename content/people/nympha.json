@@ -1,0 +1,28 @@
+{
+  "kind": "person",
+  "id": "nympha",
+  "name": "Nympha",
+  "say": {
+    "respell": "NIM-fuh"
+  },
+  "original": {
+    "lang": "greek",
+    "text": "Νυμφᾶς",
+    "translit": "Nymphas"
+  },
+  "placeholder": "woman-first-century",
+  "summary": "A believer near Colossae, likely in Laodicea, who hosted a church in her house. Paul sends her greetings.",
+  "claims": [
+    {
+      "text": "Paul asks the Colossians to greet the brothers in Laodicea, as well as Nympha and the church that meets at her house.",
+      "certainty": "scripture",
+      "refs": ["Col 4:15"]
+    }
+  ],
+  "tags": {
+    "passages": ["Col 4:15"],
+    "people": ["paul"],
+    "places": ["laodicea"]
+  },
+  "status": "draft"
+}

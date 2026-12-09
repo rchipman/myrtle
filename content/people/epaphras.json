@@ -1,0 +1,48 @@
+{
+  "kind": "person",
+  "id": "epaphras",
+  "name": "Epaphras",
+  "say": {
+    "respell": "EP-uh-fras"
+  },
+  "original": {
+    "lang": "greek",
+    "text": "Ἐπαφρᾶς",
+    "translit": "Epaphras"
+  },
+  "placeholder": "man-first-century",
+  "summary": "A believer from Colossae who brought the gospel to his hometown and worked for the churches of the Lycus valley. He was with Paul when Colossians and Philemon were written and is called Paul's fellow prisoner.",
+  "claims": [
+    {
+      "text": "Colossians says the church learned the gospel from Epaphras, Paul's beloved fellow servant and a faithful minister of Christ, who told Paul of their love.",
+      "certainty": "scripture",
+      "refs": ["Col 1:7-8"]
+    },
+    {
+      "text": "Epaphras, “one of you,” sends greetings, wrestles in prayer for the Colossians, and works hard for the believers in Laodicea and Hierapolis.",
+      "certainty": "scripture",
+      "refs": ["Col 4:12-13"]
+    },
+    {
+      "text": "In Philemon, Paul calls Epaphras his fellow prisoner in Christ Jesus.",
+      "certainty": "scripture",
+      "refs": ["Phlm 23"]
+    },
+    {
+      "text": "The scholar Douglas Moo infers that Epaphras was a native of Colossae, perhaps brought to faith by Paul during his years in Ephesus.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-epaphras"]
+    },
+    {
+      "text": "His name is a short form of Epaphroditus, but most think he was not the Epaphroditus of Philippians.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-epaphroditus"]
+    }
+  ],
+  "tags": {
+    "passages": ["Col 1:7-8", "Col 4:12-13", "Phlm 23"],
+    "people": ["paul"],
+    "places": ["colossae", "laodicea", "hierapolis", "ephesus"]
+  },
+  "status": "draft"
+}

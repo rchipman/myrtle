@@ -1,0 +1,86 @@
+{
+  "cues": [
+    {
+      "at": "1",
+      "to": "idea:the-household-code"
+    },
+    {
+      "at": "3",
+      "to": "event:paul-writes-in-chains"
+    },
+    {
+      "at": "6",
+      "to": "thing",
+      "title": "Seasoned with salt",
+      "text": "Salt kept food from going bad and gave it flavor. Greek writers also used salt for speech that was witty and sharp."
+    },
+    {
+      "at": "7-9",
+      "to": "event:tychicus-and-onesimus-set-out"
+    },
+    {
+      "at": "7-18",
+      "to": "idea:greetings-from-prison"
+    },
+    {
+      "at": "10",
+      "to": "name:aristarchus"
+    },
+    {
+      "at": "12-13",
+      "to": "name:epaphras"
+    },
+    {
+      "at": "14",
+      "to": "name:luke"
+    },
+    {
+      "at": "15",
+      "to": "event:nympha-hosts-a-church"
+    },
+    {
+      "at": "16",
+      "to": "event:letters-swapped-with-laodicea"
+    },
+    {
+      "at": "17",
+      "to": "event:archippus-is-charged"
+    },
+    {
+      "at": "18",
+      "to": "word:secretary"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-6",
+      "title": "Pray for us",
+      "place": "rome",
+      "cast": ["paul"]
+    },
+    {
+      "at": "7-9",
+      "title": "Two messengers",
+      "place": "colossae",
+      "cast": ["tychicus", "onesimus"],
+      "notes": [
+        {
+          "at": "9",
+          "text": "Onesimus is called “one of you.” He was going home to the town he had run from, carrying a letter from Paul to his master too."
+        }
+      ]
+    },
+    {
+      "at": "10-18",
+      "title": "Greetings from prison",
+      "place": "rome",
+      "cast": ["paul", "aristarchus", "mark", "epaphras", "luke", "demas"],
+      "notes": [
+        {
+          "at": "18",
+          "text": "Paul signs the letter himself. The rest was likely written down by a secretary."
+        }
+      ]
+    }
+  ]
+}

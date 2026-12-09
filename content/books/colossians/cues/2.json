@@ -1,0 +1,86 @@
+{
+  "cues": [
+    {
+      "at": "1",
+      "to": "event:lycus-valley-churches"
+    },
+    {
+      "at": "8",
+      "to": "idea:hollow-and-deceptive-philosophy"
+    },
+    {
+      "at": "8",
+      "to": "word:elemental-spirits"
+    },
+    {
+      "at": "9",
+      "to": "word:fullness"
+    },
+    {
+      "at": "11",
+      "to": "word:circumcision"
+    },
+    {
+      "at": "12",
+      "to": "word:baptism"
+    },
+    {
+      "at": "13-15",
+      "to": "idea:nailed-to-the-cross"
+    },
+    {
+      "at": "14",
+      "to": "word:record-of-debt"
+    },
+    {
+      "at": "15",
+      "to": "thing",
+      "title": "A triumph",
+      "text": "A Roman general who won a great war rode through Rome in a triumph, with his captives marched behind him for all to see. Paul uses this picture for Christ's victory over the powers."
+    },
+    {
+      "at": "16-23",
+      "to": "idea:a-shadow-of-things-to-come"
+    },
+    {
+      "at": "16",
+      "to": "word:sabbath"
+    },
+    {
+      "at": "16",
+      "to": "word:new-moon"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-7",
+      "title": "Struggling for them",
+      "place": "rome",
+      "cast": ["paul"],
+      "notes": [
+        {
+          "at": "1",
+          "text": "Laodicea was about 16 kilometers from Colossae, and Hierapolis just across the valley from Laodicea."
+        }
+      ]
+    },
+    {
+      "at": "8-15",
+      "title": "Alive with Christ",
+      "place": "colossae",
+      "cast": ["jesus"]
+    },
+    {
+      "at": "16-23",
+      "title": "Rules that cannot help",
+      "place": "colossae",
+      "cast": ["paul"],
+      "notes": [
+        {
+          "at": "18",
+          "text": "Later Christians in this region honored the archangel Michael at Colossae. A church council at nearby Laodicea warned against calling on angels."
+        }
+      ]
+    }
+  ]
+}

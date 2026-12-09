@@ -1,0 +1,48 @@
+{
+  "kind": "person",
+  "id": "onesimus",
+  "name": "Onesimus",
+  "say": {
+    "respell": "oh-NES-ih-mus"
+  },
+  "original": {
+    "lang": "greek",
+    "text": "Ὀνήσιμος",
+    "translit": "Onēsimos"
+  },
+  "placeholder": "man-first-century",
+  "summary": "A slave from Colossae who came to faith through Paul while Paul was in prison. Paul sent him home to his master Philemon as “a beloved brother,” and Colossians says he traveled with Tychicus.",
+  "claims": [
+    {
+      "text": "Colossians says Paul sent Onesimus, “our faithful and beloved brother, who is one of you,” with Tychicus to tell the church all the news.",
+      "certainty": "scripture",
+      "refs": ["Col 4:9"]
+    },
+    {
+      "text": "In Philemon, Paul calls Onesimus his child, whose father he became in his chains, and sends him back to Philemon no longer as a slave but as a beloved brother.",
+      "certainty": "scripture",
+      "refs": ["Phlm 10-16"]
+    },
+    {
+      "text": "Paul makes a play on his name, which means “useful”: once he was useless to Philemon, but now he is useful to them both.",
+      "certainty": "scripture",
+      "refs": ["Phlm 11"]
+    },
+    {
+      "text": "Onesimus may be the same man whom Ignatius of Antioch, writing in the early 100s, named as bishop of Ephesus, but this cannot be proven.",
+      "certainty": "tradition",
+      "sources": ["wikipedia-onesimus"]
+    },
+    {
+      "text": "The letter to Philemon about Onesimus was used both by defenders of slavery and by abolitionists.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-christian-views-on-slavery"]
+    }
+  ],
+  "tags": {
+    "passages": ["Col 4:9", "Phlm 8-21"],
+    "people": ["paul", "tychicus"],
+    "places": ["colossae"]
+  },
+  "status": "draft"
+}

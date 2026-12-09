@@ -1,0 +1,43 @@
+{
+  "kind": "person",
+  "id": "demas",
+  "name": "Demas",
+  "say": {
+    "respell": "DEE-mus"
+  },
+  "original": {
+    "lang": "greek",
+    "text": "Δημᾶς",
+    "translit": "Dēmas"
+  },
+  "placeholder": "man-first-century",
+  "summary": "A fellow worker of Paul who sends greetings in Colossians and Philemon. Second Timothy later says he deserted Paul because he loved this world.",
+  "claims": [
+    {
+      "text": "Demas sends greetings to the Colossians along with Luke.",
+      "certainty": "scripture",
+      "refs": ["Col 4:14"]
+    },
+    {
+      "text": "Paul calls Demas a fellow worker in Philemon.",
+      "certainty": "scripture",
+      "refs": ["Phlm 24"]
+    },
+    {
+      "text": "Second Timothy says Demas deserted Paul “because he loved this world” and went to Thessalonica.",
+      "certainty": "scripture",
+      "refs": ["2Tim 4:10"]
+    },
+    {
+      "text": "His name is probably a short form of Demetrios. In John Bunyan's The Pilgrim's Progress, Demas calls pilgrims to a silver mine at the Hill Lucre.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-demas"]
+    }
+  ],
+  "tags": {
+    "passages": ["Col 4:14", "Phlm 24", "2Tim 4:10"],
+    "people": ["paul", "luke"],
+    "places": ["thessalonica"]
+  },
+  "status": "draft"
+}

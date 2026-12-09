@@ -1,0 +1,38 @@
+{
+  "kind": "person",
+  "id": "archippus",
+  "name": "Archippus",
+  "say": {
+    "respell": "ar-KIP-us"
+  },
+  "original": {
+    "lang": "greek",
+    "text": "Ἄρχιππος",
+    "translit": "Archippos"
+  },
+  "placeholder": "man-first-century",
+  "summary": "A believer in the Colossae area whom Paul calls a fellow soldier. Colossians tells him to finish the ministry he received in the Lord.",
+  "claims": [
+    {
+      "text": "Colossians tells the church to say to Archippus: “See to it that you complete the ministry you have received in the Lord.”",
+      "certainty": "scripture",
+      "refs": ["Col 4:17"]
+    },
+    {
+      "text": "Philemon greets Archippus, “our fellow soldier,” along with Philemon, Apphia and the church in Philemon's house.",
+      "certainty": "scripture",
+      "refs": ["Phlm 2"]
+    },
+    {
+      "text": "His name means “master of the horse.” The Apostolic Constitutions, from the 300s, name him the first bishop of Laodicea.",
+      "certainty": "tradition",
+      "sources": ["wikipedia-archippus"]
+    }
+  ],
+  "tags": {
+    "passages": ["Col 4:17", "Phlm 2"],
+    "people": ["paul"],
+    "places": ["colossae", "laodicea"]
+  },
+  "status": "draft"
+}

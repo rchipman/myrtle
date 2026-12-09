@@ -1,0 +1,43 @@
+{
+  "kind": "person",
+  "id": "luke",
+  "name": "Luke",
+  "say": {
+    "respell": "LOOK"
+  },
+  "original": {
+    "lang": "greek",
+    "text": "Λουκᾶς",
+    "translit": "Loukas"
+  },
+  "placeholder": "man-first-century",
+  "summary": "A doctor and companion of Paul, called “the beloved physician” in Colossians. Church tradition holds that he wrote the Gospel of Luke and the Book of Acts.",
+  "claims": [
+    {
+      "text": "Colossians sends greetings from Luke, the beloved physician.",
+      "certainty": "scripture",
+      "refs": ["Col 4:14"]
+    },
+    {
+      "text": "Philemon names Luke among Paul's fellow workers, and 2 Timothy says only Luke is still with Paul.",
+      "certainty": "scripture",
+      "refs": ["Phlm 24", "2Tim 4:11"]
+    },
+    {
+      "text": "From the second century, Christian tradition has named Luke, Paul's companion, as the author of the Gospel of Luke and Acts. Scholars today are divided on whether that is right.",
+      "certainty": "tradition",
+      "sources": ["wikipedia-luke-the-evangelist"]
+    },
+    {
+      "text": "Colossians 4:10-14 seems to set Luke apart from the fellow workers who were Jews, so many readers take him to be a Gentile.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-luke-the-evangelist"]
+    }
+  ],
+  "tags": {
+    "passages": ["Col 4:14", "Phlm 24", "2Tim 4:11"],
+    "people": ["paul"],
+    "places": ["rome"]
+  },
+  "status": "draft"
+}

@@ -1,0 +1,66 @@
+{
+  "cues": [
+    {
+      "at": "7-8",
+      "to": "event:epaphras-brings-the-gospel"
+    },
+    {
+      "at": "13",
+      "to": "thing",
+      "title": "Two kingdoms",
+      "text": "Paul pictures salvation as a transfer from one kingdom to another, like a people moved by a conqueror. God rescued us from darkness and brought us into the kingdom of his beloved Son."
+    },
+    {
+      "at": "15-20",
+      "to": "idea:the-image-of-the-invisible-god"
+    },
+    {
+      "at": "15",
+      "to": "word:firstborn"
+    },
+    {
+      "at": "19",
+      "to": "word:fullness"
+    },
+    {
+      "at": "24-29",
+      "to": "idea:filling-up-what-is-lacking"
+    },
+    {
+      "at": "26-27",
+      "to": "word:mystery"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-14",
+      "title": "Thanks for a church he never saw",
+      "place": "colossae",
+      "cast": ["paul", "timothy", "epaphras"],
+      "notes": [
+        {
+          "at": "7",
+          "text": "Paul had not visited Colossae. He knew the church through Epaphras, who came from there."
+        }
+      ]
+    },
+    {
+      "at": "15-23",
+      "title": "The hymn to Christ",
+      "place": "colossae",
+      "cast": ["jesus"],
+      "notes": [
+        {
+          "at": "16",
+          "text": "Thrones, dominions, rulers and authorities were names for ranks of heavenly powers. Paul says all of them were made through Christ and for him."
+        }
+      ]
+    },
+    {
+      "at": "24-29",
+      "title": "Paul's labor",
+      "place": "rome",
+      "cast": ["paul"]
+    }
+  ]
+}

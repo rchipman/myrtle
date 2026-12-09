@@ -1,0 +1,62 @@
+{
+  "cues": [
+    {
+      "at": "1-17",
+      "to": "idea:set-your-minds-on-things-above"
+    },
+    {
+      "at": "5",
+      "to": "thing",
+      "title": "Put to death",
+      "text": "The list of sins comes in two sets of five, one in 3:5 and one in 3:8. Lists like these, of vices and virtues, were common in Greek and Jewish teaching of the time."
+    },
+    {
+      "at": "11",
+      "to": "word:scythian"
+    },
+    {
+      "at": "11",
+      "to": "word:circumcision"
+    },
+    {
+      "at": "16",
+      "to": "thing",
+      "title": "Psalms, hymns and songs",
+      "text": "Early Christians sang when they met. Colossians 1:15-20 may itself be one of their hymns."
+    },
+    {
+      "at": "18-25",
+      "to": "idea:the-household-code"
+    },
+    {
+      "at": "18",
+      "to": "word:household-code"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-17",
+      "title": "The new self",
+      "place": "colossae",
+      "cast": ["jesus"],
+      "notes": [
+        {
+          "at": "11",
+          "text": "The list breaks down the walls of the ancient world: nation, religion, culture and the line between slave and free."
+        }
+      ]
+    },
+    {
+      "at": "18-25",
+      "title": "A Christian household",
+      "place": "colossae",
+      "cast": ["onesimus"],
+      "notes": [
+        {
+          "at": "22",
+          "text": "Onesimus, a slave from this town, was sent home with this letter. Slave owners in the church would hear these words with him in the room."
+        }
+      ]
+    }
+  ]
+}

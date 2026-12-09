@@ -1,0 +1,43 @@
+{
+  "kind": "person",
+  "id": "aristarchus",
+  "name": "Aristarchus",
+  "say": {
+    "respell": "AIR-iss-TAR-kus"
+  },
+  "original": {
+    "lang": "greek",
+    "text": "Ἀρίσταρχος",
+    "translit": "Aristarchos"
+  },
+  "placeholder": "man-first-century",
+  "summary": "A Macedonian from Thessalonica who traveled with Paul. He was dragged into the theater in the riot at Ephesus, sailed with Paul toward Rome, and is called Paul's fellow prisoner in Colossians.",
+  "claims": [
+    {
+      "text": "During the riot in Ephesus, the crowd seized Gaius and Aristarchus, Macedonians who traveled with Paul, and rushed them into the theater.",
+      "certainty": "scripture",
+      "refs": ["Acts 19:29"]
+    },
+    {
+      "text": "Aristarchus, a Macedonian from Thessalonica, was with Paul when he set sail from Caesarea for Rome.",
+      "certainty": "scripture",
+      "refs": ["Acts 27:2"]
+    },
+    {
+      "text": "Colossians calls him Paul's fellow prisoner, and Philemon calls him a fellow worker.",
+      "certainty": "scripture",
+      "refs": ["Col 4:10", "Phlm 24"]
+    },
+    {
+      "text": "Eastern tradition counts Aristarchus among the Seventy and makes him a bishop of Apamea in Syria.",
+      "certainty": "tradition",
+      "sources": ["wikipedia-aristarchus-of-thessalonica"]
+    }
+  ],
+  "tags": {
+    "passages": ["Acts 19:29", "Acts 20:4", "Acts 27:2", "Col 4:10"],
+    "people": ["paul"],
+    "places": ["ephesus", "thessalonica", "rome"]
+  },
+  "status": "draft"
+}

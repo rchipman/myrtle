@@ -1,0 +1,130 @@
+{
+  "id": "colossians",
+  "osis": "Col",
+  "title": "Colossians",
+  "bigIdea": "To a young church tempted by rules, visions and angels, Paul says Christ is enough. He made all things, holds them together and nailed our debt to the cross. So live as new people.",
+  "genre": "letters",
+  "context": {
+    "author": {
+      "text": "The letter is from Paul and Timothy, and the early church accepted it as Paul's. Since the 1800s many scholars have doubted that Paul wrote it, because its style and some of its ideas differ from his other letters. Others still defend it, and the question is open.",
+      "certainty": "debated",
+      "refs": ["Col 1:1", "Col 4:18"],
+      "sources": [
+        "wikipedia-epistle-to-the-colossians",
+        "wikipedia-authorship-of-the-pauline-epistles"
+      ],
+      "positions": [
+        {
+          "label": "Paul, perhaps with a secretary",
+          "text": "Irenaeus, Clement of Alexandria, Tertullian, Origen and Eusebius all took it as Paul's. Defenders point to the many names it shares with Philemon, a letter almost all accept. Paul likely used a secretary, perhaps Timothy, and signed the end himself. A 2011 poll of 109 British scholars found 56 for Paul, 17 against and 36 unsure.",
+          "sources": ["wikipedia-epistle-to-the-colossians"]
+        },
+        {
+          "label": "A follower writing in Paul's name",
+          "text": "Others think a follower of Paul wrote it after his death. It uses 48 words found nowhere else in Paul, has long hymn-like sentences, and speaks of Christ, the church and the future in ways his undisputed letters do not. Doubts began in Germany with F. C. Baur and others in the 1800s.",
+          "sources": [
+            "wikipedia-epistle-to-the-colossians",
+            "wikipedia-authorship-of-the-pauline-epistles"
+          ]
+        }
+      ]
+    },
+    "audience": {
+      "text": "The church at Colossae, a small town in the Lycus valley of the province of Asia, near Laodicea and Hierapolis. Paul had never visited. Epaphras, a man from the town, had brought them the gospel. Most of the believers seem to have been Gentiles.",
+      "certainty": "scripture",
+      "refs": ["Col 1:2", "Col 1:7", "Col 2:1", "Col 4:12-13"],
+      "sources": ["wikipedia-colossae"]
+    },
+    "setting": {
+      "text": "Paul is in chains. Epaphras has come with news of the church, both good and worrying: someone is teaching rules about food and holy days and talking of angels and visions. Paul sends Tychicus with this letter and Onesimus with him. The same people appear in Philemon.",
+      "certainty": "scripture",
+      "refs": [
+        "Col 1:7-8",
+        "Col 2:16-18",
+        "Col 4:3",
+        "Col 4:7-9",
+        "Phlm 10-12"
+      ],
+      "sources": ["wikipedia-epistle-to-the-colossians", "wikipedia-tychicus"]
+    },
+    "date": {
+      "text": "If Paul wrote it, it likely comes from his prison years, around the same time as Philemon and Ephesians. If a follower wrote it, it may come from later in the first century.",
+      "certainty": "debated",
+      "sources": ["wikipedia-epistle-to-the-colossians"],
+      "positions": [
+        {
+          "label": "About 62, from Rome",
+          "text": "If Paul is the author, the usual view places it during his house arrest in Rome, about 62, sent with Tychicus along with Philemon and Ephesians. Some suggest Caesarea or Ephesus instead.",
+          "sources": ["wikipedia-epistle-to-the-colossians"]
+        },
+        {
+          "label": "Later, perhaps as late as 90",
+          "text": "Scholars who think a follower wrote it date it after Paul's death, in the later first century, possibly as late as about 90.",
+          "sources": ["wikipedia-epistle-to-the-colossians"]
+        }
+      ]
+    },
+    "manuscripts": {
+      "text": "The oldest copy of Colossians is in Papyrus 46, a book of Paul's letters from about 200. The oldest complete copies are in Codex Vaticanus and Codex Sinaiticus, from the fourth century, followed by Codex Alexandrinus in the fifth.",
+      "certainty": "consensus",
+      "sources": [
+        "wikipedia-epistle-to-the-colossians",
+        "wikipedia-papyrus-46",
+        "wikipedia-codex-sinaiticus",
+        "wikipedia-codex-vaticanus"
+      ]
+    }
+  },
+  "storyPlace": "early-church",
+  "readingMinutes": 15,
+  "arcs": [
+    {
+      "id": "christ-above-all",
+      "title": "Christ above all",
+      "range": "Col 1-2",
+      "summary": "Paul thanks God for a church he has never seen and sings of Christ, the image of the invisible God, in whom all things hold together. He warns them not to be taken captive by empty philosophy, rules and angel worship, since Christ nailed their debt to the cross."
+    },
+    {
+      "id": "the-new-self",
+      "title": "The new self",
+      "range": "Col 3-4",
+      "summary": "Raised with Christ, they are to set their minds above, take off the old self and put on love. Paul gives rules for the household, asks for prayer and sends greetings from Onesimus, Luke, Mark and others."
+    }
+  ],
+  "tags": {
+    "passages": ["Col 1-4"],
+    "people": [
+      "paul",
+      "timothy",
+      "epaphras",
+      "tychicus",
+      "onesimus",
+      "aristarchus",
+      "john-mark",
+      "luke",
+      "demas",
+      "archippus",
+      "nympha",
+      "jesus"
+    ],
+    "places": ["colossae", "laodicea", "hierapolis", "rome", "asia"],
+    "themes": [
+      "creation",
+      "redemption",
+      "forgiveness",
+      "messiah",
+      "image-of-god",
+      "law",
+      "hope",
+      "love"
+    ],
+    "time": {
+      "from": 60,
+      "to": 90,
+      "certainty": "debated",
+      "sources": ["wikipedia-epistle-to-the-colossians"],
+      "note": "About 62 if Paul wrote it from Rome; later in the first century if a follower wrote it."
+    }
+  },
+  "status": "draft"
+}

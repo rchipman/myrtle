@@ -1,0 +1,50 @@
+{
+  "id": "filling-up-what-is-lacking-quiz",
+  "idea": "filling-up-what-is-lacking",
+  "book": "colossians",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What does Paul say he rejoices in?",
+      "choices": [
+        "His freedom",
+        "His wealth",
+        "His sufferings for them",
+        "His many visits to them"
+      ],
+      "answer": 2,
+      "explanation": "“Now I rejoice in my sufferings for you.”",
+      "ref": "Col 1:24",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What is the mystery now made known among the Gentiles?",
+      "choices": [
+        "A secret password",
+        "The date of the end",
+        "Christ in you, the hope of glory",
+        "The name of an angel"
+      ],
+      "answer": 2,
+      "explanation": "“Which is Christ in you, the hope of glory.”",
+      "ref": "Col 1:27",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "Whose energy does Paul say he works with?",
+      "choices": [
+        "His own, and no one else's",
+        "God's, working powerfully within him",
+        "The church's money",
+        "The emperor's"
+      ],
+      "answer": 1,
+      "explanation": "“Striving with all His energy working powerfully within me.”",
+      "ref": "Col 1:29",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

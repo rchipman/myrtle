@@ -1,0 +1,45 @@
+{
+  "id": "greetings-from-prison-quiz",
+  "idea": "greetings-from-prison",
+  "book": "colossians",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Who traveled with Tychicus to Colossae?",
+      "choices": ["Timothy", "Onesimus", "Luke", "Barnabas"],
+      "answer": 1,
+      "explanation": "“With him I am sending Onesimus, our faithful and beloved brother, who is one of you.”",
+      "ref": "Col 4:9",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "How does Paul describe Luke?",
+      "choices": [
+        "The tentmaker",
+        "The fisherman",
+        "The tax collector",
+        "The beloved physician"
+      ],
+      "answer": 3,
+      "explanation": "“Luke, the beloved physician, and Demas send you greetings.”",
+      "ref": "Col 4:14",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "Which other church's letter should the Colossians read?",
+      "choices": [
+        "The letter from Laodicea",
+        "The letter from Corinth",
+        "The letter from Jerusalem",
+        "The letter from Antioch"
+      ],
+      "answer": 0,
+      "explanation": "“And that you in turn read the letter from Laodicea.”",
+      "ref": "Col 4:16",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

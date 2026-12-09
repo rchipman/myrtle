@@ -1,0 +1,45 @@
+{
+  "id": "the-household-code-quiz",
+  "idea": "the-household-code",
+  "book": "colossians",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What does Colossians tell husbands?",
+      "choices": [
+        "Rule your wives with a strong hand",
+        "Love your wives and do not be harsh with them",
+        "Leave your wives at home",
+        "Pray for your wives once a year"
+      ],
+      "answer": 1,
+      "explanation": "“Husbands, love your wives and do not be harsh with them.”",
+      "ref": "Col 3:19",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "Slaves are told to work at everything as if for whom?",
+      "choices": ["The emperor", "The church", "The Lord", "Themselves"],
+      "answer": 2,
+      "explanation": "“Whatever you do, work at it with your whole being, as for the Lord and not for men.”",
+      "ref": "Col 3:23",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "Why must masters treat slaves rightly and fairly?",
+      "choices": [
+        "The law of Rome demands it",
+        "It makes slaves work harder",
+        "They also have a Master in heaven",
+        "Paul will visit them soon"
+      ],
+      "answer": 2,
+      "explanation": "“Since you know that you also have a Master in heaven.”",
+      "ref": "Col 4:1",
+      "page": 2
+    }
+  ],
+  "status": "draft"
+}
