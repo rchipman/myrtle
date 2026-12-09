@@ -178,7 +178,9 @@ export function JourneyView({
       {data?.stations.length === 0 ? (
         <p className="mt-10 font-ui text-ink-muted">The journey opens soon.</p>
       ) : !j ? (
-        <p className="mt-10 font-ui text-ink-muted" aria-busy="true">
+        // a screen tall, so the footer doesn't jump when the journey draws
+        // (the audit: CLS 0.77 on /journey)
+        <p className="mt-10 min-h-dvh font-ui text-ink-muted" aria-busy="true">
           Loading your journey…
         </p>
       ) : section === "road" ? (
