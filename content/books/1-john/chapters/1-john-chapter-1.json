@@ -1,0 +1,47 @@
+{
+  "id": "1-john-chapter-1",
+  "book": "1-john",
+  "chapter": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What did the writer do with his own hands?",
+      "choices": [
+        "Built an altar",
+        "Wrote on stone tablets",
+        "Broke bread with the twelve",
+        "Touched the Word of life"
+      ],
+      "answer": 3,
+      "explanation": "“touched with our own hands—this is the Word of life.”",
+      "ref": "1John 1:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "What is in God, according to the message?",
+      "choices": [
+        "A little darkness",
+        "Both light and darkness",
+        "No darkness at all",
+        "Only judgment"
+      ],
+      "answer": 2,
+      "explanation": "“in Him there is no darkness at all.”",
+      "ref": "1John 1:5"
+    },
+    {
+      "id": "q3",
+      "prompt": "What happens if we say we have no sin?",
+      "choices": [
+        "We deceive ourselves",
+        "We are made righteous",
+        "We become prophets",
+        "We are forgiven"
+      ],
+      "answer": 0,
+      "explanation": "“If we say we have no sin, we deceive ourselves”",
+      "ref": "1John 1:8"
+    }
+  ],
+  "status": "draft"
+}

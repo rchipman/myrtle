@@ -1,0 +1,50 @@
+{
+  "id": "what-we-have-seen-quiz",
+  "idea": "what-we-have-seen",
+  "book": "1-john",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What does the writer call the thing he heard, saw and touched?",
+      "choices": [
+        "The light of the world",
+        "The bread of heaven",
+        "The Word of life",
+        "The new covenant"
+      ],
+      "answer": 2,
+      "explanation": "“this is the Word of life”",
+      "ref": "1John 1:1",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "Why does the writer proclaim what he has seen?",
+      "choices": [
+        "So his readers may have fellowship with him",
+        "So the world will fear God",
+        "So the elders will choose a leader",
+        "So the temple will be rebuilt"
+      ],
+      "answer": 0,
+      "explanation": "“so that you also may have fellowship with us”",
+      "ref": "1John 1:3",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "What reason does the writer give for writing, at the end of the opening?",
+      "choices": [
+        "So that the law may be kept",
+        "So that the church may grow",
+        "So that our names may be remembered",
+        "So that our joy may be complete"
+      ],
+      "answer": 3,
+      "explanation": "“We write these things so that our joy may be complete.”",
+      "ref": "1John 1:4",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

@@ -25,11 +25,47 @@
       "text": "With Peter and James, John was present at the Transfiguration and in Gethsemane.",
       "certainty": "scripture",
       "refs": ["Mark 9:2", "Mark 14:33"]
+    },
+    {
+      "text": "Early Christian writers credit John with the letter now called 1 John, which names no author. Whether he really wrote it is debated.",
+      "certainty": "debated",
+      "sources": [
+        "eusebius-church-history-3",
+        "wikisource-mcgiffert-eusebius-3-39",
+        "wikipedia-johannine-authorship"
+      ],
+      "positions": [
+        {
+          "label": "John the apostle",
+          "text": "Eusebius, about 325, says the first letter was accepted without dispute, and Jerome credited it to the apostle, the author of the Gospel. In the 1800s Ernest Burton saw “no reasonable doubt” that the Gospel and the letter share one author.",
+          "sources": [
+            "wikipedia-first-epistle-of-john",
+            "eusebius-church-history-3",
+            "jerome-lives-of-illustrious-men"
+          ]
+        },
+        {
+          "label": "John the elder",
+          "text": "Papias, as Eusebius quotes him, spoke of a second John, “the presbyter,” a disciple of the Lord in Asia. Richard Bauckham and Martin Hengel argue that this John the Elder wrote the Gospel and the letters.",
+          "sources": [
+            "wikisource-mcgiffert-eusebius-3-39",
+            "wikipedia-johannine-authorship"
+          ]
+        },
+        {
+          "label": "A later writer in John's circle",
+          "text": "Most critical scholars hold that the apostle wrote none of the works that bear John's name. Some, like C. H. Dodd in 1937, thought the letter's author was not the Gospel's author, though most think one person wrote all three letters.",
+          "sources": [
+            "wikipedia-first-epistle-of-john",
+            "wikipedia-johannine-authorship"
+          ]
+        }
+      ]
     }
   ],
   "tags": {
     "people": ["james-son-of-zebedee", "peter"],
-    "passages": ["2Pet 1:18"]
+    "passages": ["2Pet 1:18", "1John 1:1-4"]
   },
   "status": "draft"
 }

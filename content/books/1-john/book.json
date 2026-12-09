@@ -1,0 +1,122 @@
+{
+  "id": "1-john",
+  "osis": "1John",
+  "title": "1 John",
+  "bigIdea": "A church has split. The writer says what they saw and touched is real. God is light and God is love. His children walk in the light, trust that Jesus came in the flesh, and love one another.",
+  "genre": "letters",
+  "context": {
+    "author": {
+      "text": "The letter names no author. The writer speaks for a “we” who heard, saw and touched the Word of life, and calls his readers “little children.” Christian tradition gave it to John the apostle, writing at Ephesus in old age. Its style and ideas are very close to the Gospel of John.",
+      "certainty": "debated",
+      "refs": ["1John 1:1-3", "1John 2:1"],
+      "sources": [
+        "wikipedia-first-epistle-of-john",
+        "wikipedia-johannine-authorship",
+        "jerome-lives-of-illustrious-men",
+        "wikisource-mcgiffert-eusebius-3-39"
+      ],
+      "positions": [
+        {
+          "label": "John the apostle",
+          "text": "Eusebius, about 325, says the first letter was accepted without dispute, and Jerome credited it to the apostle, the author of the Gospel. In the 1800s Ernest Burton saw “no reasonable doubt” that the Gospel and the letter share one author.",
+          "sources": [
+            "wikipedia-first-epistle-of-john",
+            "eusebius-church-history-3",
+            "jerome-lives-of-illustrious-men"
+          ]
+        },
+        {
+          "label": "John the elder",
+          "text": "Papias, as Eusebius quotes him, spoke of a second John, “the presbyter,” a disciple of the Lord in Asia. Richard Bauckham and Martin Hengel argue that this John the Elder wrote the Gospel and the letters.",
+          "sources": [
+            "wikisource-mcgiffert-eusebius-3-39",
+            "wikipedia-johannine-authorship"
+          ]
+        },
+        {
+          "label": "A later writer in John's circle",
+          "text": "Most critical scholars hold that the apostle wrote none of the works that bear John's name. Some, like C. H. Dodd in 1937, thought the letter's author was not the Gospel's author, though most think one person wrote all three letters.",
+          "sources": [
+            "wikipedia-first-epistle-of-john",
+            "wikipedia-johannine-authorship"
+          ]
+        }
+      ]
+    },
+    "audience": {
+      "text": "The letter names no church or city. It is written to believers the writer calls “little children,” “fathers” and “young men,” who have heard the message “from the beginning.” Tradition places them in the churches around Ephesus.",
+      "certainty": "scripture",
+      "refs": ["1John 2:12-14", "1John 2:24"],
+      "sources": ["wikipedia-first-epistle-of-john"]
+    },
+    "setting": {
+      "text": "A group has left the church. The writer says, “They went out from us,” and calls those who deny that Jesus is the Christ, come in the flesh, antichrists. He writes so that those who stayed may know they have eternal life.",
+      "certainty": "scripture",
+      "refs": ["1John 2:18-19", "1John 4:2-3", "1John 5:13"],
+      "sources": ["wikipedia-first-epistle-of-john"]
+    },
+    "date": {
+      "text": "Most scholars date it near the end of the first century, about 95 to 110, after the Gospel of John. The letter itself gives no date.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-first-epistle-of-john"]
+    },
+    "manuscripts": {
+      "text": "Codex Vaticanus and Codex Sinaiticus, from the 300s, hold the whole letter. Papyrus 9, from the 200s, has a few verses of chapter 4. The famous extra words about the Father, the Word and the Spirit in 5:7 are in no Greek copy before the late Middle Ages.",
+      "certainty": "consensus",
+      "sources": [
+        "wikipedia-first-epistle-of-john",
+        "wikipedia-johannine-comma",
+        "wikipedia-codex-sinaiticus",
+        "wikipedia-codex-vaticanus"
+      ]
+    }
+  },
+  "storyPlace": "early-church",
+  "readingMinutes": 15,
+  "arcs": [
+    {
+      "id": "the-word-of-life",
+      "title": "The Word of life",
+      "range": "1John 1:1-2:11",
+      "summary": "The writer saw, heard and touched the Word of life, and he writes so his readers may share that fellowship. God is light, so those who walk with him confess their sins and love their brothers."
+    },
+    {
+      "id": "the-last-hour",
+      "title": "The last hour",
+      "range": "1John 2:12-27",
+      "summary": "The world is passing away. Some have left the church and deny that Jesus is the Christ; the writer calls them antichrists and tells the rest to remain in what they heard from the beginning."
+    },
+    {
+      "id": "children-of-god",
+      "title": "Children of God",
+      "range": "1John 2:28-3:24",
+      "summary": "The Father's love makes believers his children, and his children do what is right. The old message holds: love one another, not like Cain, but as Jesus laid down his life."
+    },
+    {
+      "id": "god-is-love",
+      "title": "God is love",
+      "range": "1John 4:1-21",
+      "summary": "Test the spirits: the true one confesses that Jesus came in the flesh. Love comes from God, because God is love, and perfect love drives out fear."
+    },
+    {
+      "id": "the-testimony",
+      "title": "The testimony",
+      "range": "1John 5:1-21",
+      "summary": "Faith overcomes the world. The Spirit, the water and the blood agree in their witness to the Son, and whoever has the Son has life."
+    }
+  ],
+  "tags": {
+    "passages": ["1John 1-5"],
+    "people": ["john-son-of-zebedee", "jesus", "cain", "satan"],
+    "places": ["ephesus"],
+    "themes": ["love", "sin", "forgiveness", "faith", "righteousness"],
+    "time": {
+      "from": 95,
+      "to": 110,
+      "certainty": "consensus",
+      "sources": ["wikipedia-first-epistle-of-john"],
+      "note": "Near the end of the first century, after the Gospel of John; the letter gives no date."
+    }
+  },
+  "status": "draft"
+}

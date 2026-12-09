@@ -1,0 +1,54 @@
+{
+  "cues": [
+    { "at": "1", "to": "word:advocate" },
+    { "at": "2", "to": "word:atoning-sacrifice" },
+    { "at": "3-11", "to": "idea:god-is-light" },
+    {
+      "at": "12-14",
+      "to": "thing",
+      "title": "Little children, fathers, young men",
+      "text": "The writer addresses his readers in three groups, twice over. Some readers take these as ages in the church; others think all three names apply to every believer."
+    },
+    { "at": "15-17", "to": "idea:many-antichrists" },
+    { "at": "18", "to": "word:antichrist" },
+    { "at": "19", "to": "event:the-church-splits" },
+    { "at": "20-21", "to": "word:anoint" },
+    { "at": "22-27", "to": "idea:many-antichrists" },
+    { "at": "28-29", "to": "idea:children-of-god" }
+  ],
+  "scenes": [
+    {
+      "at": "1-11",
+      "title": "An advocate and a command",
+      "summary": "Right after saying that no one is free of sin, the writer calls his readers his little children. Jesus speaks for them when they sin, and those who know God keep his old and new command to love.",
+      "cast": ["jesus"],
+      "notes": [
+        {
+          "at": "7",
+          "text": "Many readers take the old command to be Jesus' own words in John 13:34, “Love one another.”"
+        }
+      ]
+    },
+    {
+      "at": "12-17",
+      "title": "Do not love the world",
+      "summary": "The writer reminds every age group in the church that they are forgiven and strong. Then he warns them not to love the world, its desires and its pride, because it is passing away."
+    },
+    {
+      "at": "18-27",
+      "title": "The last hour",
+      "summary": "Some have left the church and now deny that Jesus is the Christ. The writer calls them antichrists, a sign of the last hour, and tells those who stayed to remain in what they heard at first.",
+      "notes": [
+        {
+          "at": "27",
+          "text": "In these ten verses the word “remain” comes back again and again, the writer's answer to those who left."
+        }
+      ]
+    },
+    {
+      "at": "28-29",
+      "title": "Remain in Christ",
+      "summary": "Ending his warning about those who left, the writer urges his little children to stay in Christ so they can meet him without shame when he comes, and points to doing right as the mark of God's children."
+    }
+  ]
+}

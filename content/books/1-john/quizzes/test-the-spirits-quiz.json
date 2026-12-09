@@ -1,0 +1,50 @@
+{
+  "id": "test-the-spirits-quiz",
+  "idea": "test-the-spirits",
+  "book": "1-john",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What should believers do with every spirit?",
+      "choices": [
+        "Obey it at once",
+        "Test it to see whether it is from God",
+        "Ignore it completely",
+        "Write down what it says"
+      ],
+      "answer": 1,
+      "explanation": "“test the spirits to see whether they are from God”",
+      "ref": "1John 4:1",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What does a spirit from God confess?",
+      "choices": [
+        "That the temple will fall",
+        "That Moses wrote the law",
+        "That Jesus Christ has come in the flesh",
+        "That the end is a year away"
+      ],
+      "answer": 2,
+      "explanation": "“Every spirit that confesses that Jesus Christ has come in the flesh is from God,”",
+      "ref": "1John 4:2",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "Who is greater than he who is in the world?",
+      "choices": [
+        "He who is in you",
+        "The emperor in Rome",
+        "The angels of the nations",
+        "The false prophets"
+      ],
+      "answer": 0,
+      "explanation": "“greater is He who is in you than he who is in the world.”",
+      "ref": "1John 4:4",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

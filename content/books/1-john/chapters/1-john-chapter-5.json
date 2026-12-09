@@ -1,0 +1,42 @@
+{
+  "id": "1-john-chapter-5",
+  "book": "1-john",
+  "chapter": 5,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "How does the writer describe God's commandments?",
+      "choices": [
+        "Too hard for anyone",
+        "Written on stone",
+        "Only for priests",
+        "Not burdensome"
+      ],
+      "answer": 3,
+      "explanation": "“And His commandments are not burdensome”",
+      "ref": "1John 5:3"
+    },
+    {
+      "id": "q2",
+      "prompt": "Why has the writer written these things?",
+      "choices": [
+        "So you may know you have eternal life",
+        "So you may leave the city",
+        "So you may choose new elders",
+        "So you may build a church"
+      ],
+      "answer": 0,
+      "explanation": "“so that you may know that you have eternal life.”",
+      "ref": "1John 5:13"
+    },
+    {
+      "id": "q3",
+      "prompt": "What are the last words of the letter about?",
+      "choices": ["Money", "Marriage", "Idols", "Fasting"],
+      "answer": 2,
+      "explanation": "“Little children, keep yourselves from idols.”",
+      "ref": "1John 5:21"
+    }
+  ],
+  "status": "draft"
+}

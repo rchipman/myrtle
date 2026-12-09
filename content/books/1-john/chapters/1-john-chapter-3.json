@@ -1,0 +1,37 @@
+{
+  "id": "1-john-chapter-3",
+  "book": "1-john",
+  "chapter": 3,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Why did the Son of God appear, says chapter 3?",
+      "choices": [
+        "To destroy the works of the devil",
+        "To rebuild Jerusalem",
+        "To choose a new king",
+        "To end the Roman empire"
+      ],
+      "answer": 0,
+      "explanation": "“This is why the Son of God was revealed, to destroy the works of the devil.”",
+      "ref": "1John 3:8"
+    },
+    {
+      "id": "q2",
+      "prompt": "What does the writer call everyone who hates his brother?",
+      "choices": ["A thief", "A murderer", "A fool", "A stranger"],
+      "answer": 1,
+      "explanation": "“Everyone who hates his brother is a murderer”",
+      "ref": "1John 3:15"
+    },
+    {
+      "id": "q3",
+      "prompt": "Who is greater than our hearts?",
+      "choices": ["The elders", "The apostles", "The law", "God"],
+      "answer": 3,
+      "explanation": "“God is greater than our hearts”",
+      "ref": "1John 3:20"
+    }
+  ],
+  "status": "draft"
+}

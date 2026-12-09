@@ -1,0 +1,39 @@
+{
+  "cues": [
+    { "at": "1-6", "to": "idea:test-the-spirits" },
+    { "at": "3", "to": "word:antichrist" },
+    { "at": "7-9", "to": "idea:god-is-love" },
+    { "at": "10", "to": "word:atoning-sacrifice" },
+    { "at": "11-21", "to": "idea:god-is-love" }
+  ],
+  "scenes": [
+    {
+      "at": "1-6",
+      "title": "Test the spirits",
+      "summary": "With teachers who left the church still speaking in the Spirit's name, the writer gives a test: the spirit from God confesses that Jesus Christ came in the flesh, a real human body.",
+      "cast": ["jesus"],
+      "notes": [
+        {
+          "at": "1",
+          "text": "Early churches heard prophets who spoke for God, many of them travelling from town to town."
+        }
+      ]
+    },
+    {
+      "at": "7-21",
+      "title": "God is love",
+      "summary": "After the warning about false spirits, the writer returns to love. God is love, he showed it by sending his Son, and his love in us drives out fear and shows in how we treat each other.",
+      "cast": ["jesus"],
+      "notes": [
+        {
+          "at": "12",
+          "text": "John's Gospel opens with the same words: “No one has ever seen God” (John 1:18)."
+        },
+        {
+          "at": "20",
+          "text": "The writer argues from the easier case to the harder: the brother is seen, God is not."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "cues": [
+    { "at": "1-6", "to": "idea:the-water-and-the-blood" },
+    {
+      "at": "7-8",
+      "to": "thing",
+      "title": "The Johannine Comma",
+      "text": "The King James Version adds words here about three witnesses in heaven, the Father, the Word and the Holy Ghost. They are in no Greek copy before the late Middle Ages, and most modern Bibles leave them out."
+    },
+    { "at": "9-17", "to": "idea:the-water-and-the-blood" },
+    { "at": "20", "to": "name:jesus" },
+    {
+      "at": "21",
+      "to": "thing",
+      "title": "Keep yourselves from idols",
+      "text": "Cities like Ephesus were full of temples and statues of gods. The letter ends with this short warning and no greeting or blessing."
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-12",
+      "title": "Three witnesses",
+      "summary": "Having said that love for God shows in love for others, the writer ties both to faith. Jesus came by water and blood, the Spirit agrees, and whoever has the Son has life.",
+      "cast": ["jesus"],
+      "notes": [
+        {
+          "at": "6",
+          "text": "John's Gospel tells how blood and water flowed from Jesus' side on the cross (John 19:34)."
+        }
+      ]
+    },
+    {
+      "at": "13-21",
+      "title": "So that you may know",
+      "summary": "Near the end, the writer says why he wrote: so his readers may know they have eternal life. He urges them to pray for one another, warns of a sin that leads to death and closes abruptly.",
+      "cast": ["jesus"],
+      "notes": [
+        {
+          "at": "16",
+          "text": "The writer never says what the sin that leads to death is, and readers have argued about it ever since."
+        }
+      ]
+    }
+  ]
+}

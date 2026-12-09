@@ -1,0 +1,50 @@
+{
+  "id": "god-is-love-quiz",
+  "idea": "god-is-love",
+  "book": "1-john",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Why does the one who does not love not know God?",
+      "choices": [
+        "Because God is far away",
+        "Because God is hidden in the temple",
+        "Because God speaks only to prophets",
+        "Because God is love"
+      ],
+      "answer": 3,
+      "explanation": "“Whoever does not love does not know God, because God is love.”",
+      "ref": "1John 4:8",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What does perfect love do to fear?",
+      "choices": [
+        "Makes it stronger",
+        "Drives it out",
+        "Hides it",
+        "Turns it into anger"
+      ],
+      "answer": 1,
+      "explanation": "“perfect love drives out fear”",
+      "ref": "1John 4:18",
+      "page": 4
+    },
+    {
+      "id": "q3",
+      "prompt": "Why do we love, the writer says?",
+      "choices": [
+        "Because he first loved us",
+        "Because the law commands it",
+        "Because it brings a reward",
+        "Because the world expects it"
+      ],
+      "answer": 0,
+      "explanation": "“We love because He first loved us.”",
+      "ref": "1John 4:19",
+      "page": 4
+    }
+  ],
+  "status": "draft"
+}

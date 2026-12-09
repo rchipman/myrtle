@@ -1,0 +1,191 @@
+{
+  "book": "1-john",
+  "status": "draft",
+  "intro": "1 John was quoted almost as soon as it was written and was never seriously doubted. Readers have fought over its opponents, its “sin that leads to death” and one famous verse that is not in the oldest copies, and loved it for three words: God is love.",
+  "entries": [
+    {
+      "id": "polycarp-in-the-flesh",
+      "era": "Apostolic fathers",
+      "date": "about 110 to 140",
+      "who": "Polycarp of Smyrna",
+      "tradition": "Other",
+      "text": "Polycarp, a bishop in Asia whom later writers called a disciple of John, wrote to the church at Philippi. Without naming the letter, he repeats 1 John's test almost word for word. It is among the earliest echoes of the letter anywhere.",
+      "quote": {
+        "text": "For whosoever does not confess that Jesus Christ has come in the flesh, is antichrist;",
+        "source": "polycarp-to-the-philippians",
+        "where": "Letter to the Philippians, chapter 7"
+      },
+      "sources": [
+        "polycarp-to-the-philippians",
+        "wikipedia-first-epistle-of-john"
+      ]
+    },
+    {
+      "id": "papias-uses-first-john",
+      "era": "Apostolic fathers",
+      "date": "about 100 to 130",
+      "who": "Papias of Hierapolis",
+      "tradition": "Other",
+      "text": "Papias, another bishop in Asia, used 1 John, Eusebius says. Papias also spoke of a “presbyter John” as well as John the apostle. Eusebius took this to mean there were two Johns in Asia. Scholars still use this clue when they ask who wrote the letters.",
+      "quote": {
+        "text": "And the same writer uses testimonies from the first Epistle of John and from that of Peter likewise.",
+        "source": "wikisource-mcgiffert-eusebius-3-39",
+        "where": "Eusebius, Church History, book 3, chapter 39"
+      },
+      "sources": [
+        "wikisource-mcgiffert-eusebius-3-39",
+        "wikipedia-first-epistle-of-john"
+      ]
+    },
+    {
+      "id": "irenaeus-and-cerinthus",
+      "era": "Church fathers",
+      "date": "about 180",
+      "who": "Irenaeus of Lyon",
+      "tradition": "Other",
+      "text": "Irenaeus, who knew Polycarp as a boy, describes Cerinthus, who taught that the Christ came on Jesus at his baptism and left before the cross. He passes on Polycarp's story of John fleeing a bath-house in Ephesus when he saw Cerinthus inside. Many readers have taken Cerinthus as the kind of teacher 1 John opposes.",
+      "quote": {
+        "text": "Let us fly, lest even the bath-house fall down, because Cerinthus, the enemy of the truth, is within.",
+        "source": "irenaeus-against-heresies-3-3",
+        "where": "Against Heresies, book 3, chapter 3"
+      },
+      "sources": ["irenaeus-against-heresies-3-3", "wikipedia-cerinthus"]
+    },
+    {
+      "id": "muratorian-fragment",
+      "era": "Church fathers",
+      "date": "about 170 to 200",
+      "who": "The Muratorian fragment",
+      "tradition": "Other",
+      "text": "This early Latin list of the books read in church, dated by most to the late 100s and by some to the 300s, quotes the opening of 1 John when it describes John's Gospel. It also accepts two letters bearing John's name.",
+      "quote": {
+        "text": "What we have seen with our eyes and heard with our ears, and our hands have handled that have we written",
+        "source": "wikipedia-muratorian-fragment",
+        "where": "Muratorian fragment"
+      },
+      "sources": ["wikipedia-muratorian-fragment"]
+    },
+    {
+      "id": "eusebius-undisputed",
+      "era": "Church fathers",
+      "date": "about 325",
+      "who": "Eusebius of Caesarea",
+      "tradition": "Other",
+      "text": "In his history of the church, Eusebius sorted the books Christians read. He put 1 John among those accepted by everyone, while 2 and 3 John were still disputed in his day.",
+      "quote": {
+        "text": "But the other two are disputed.",
+        "source": "eusebius-church-history-3",
+        "where": "Church History, book 3, chapter 24"
+      },
+      "sources": ["eusebius-church-history-3"]
+    },
+    {
+      "id": "jerome-little-children",
+      "era": "Church fathers",
+      "date": "about 387",
+      "who": "Jerome",
+      "tradition": "Catholic",
+      "text": "In his commentary on Galatians, Jerome tells a story of John in extreme old age at Ephesus. Carried into church, he said only, “My little children, love one another.” When his hearers grew tired of it, he answered that it was the Lord's command, and enough if this alone was done.",
+      "quote": {
+        "text": "It is the commandment of the Lord, and if this only be done, it is enough.",
+        "source": "jerome-galatians-love-one-another",
+        "where": "Commentary on Galatians, on 6:10"
+      },
+      "sources": ["jerome-galatians-love-one-another"]
+    },
+    {
+      "id": "augustine-love-and-do",
+      "era": "Church fathers",
+      "date": "about 407 to 415",
+      "who": "Augustine of Hippo",
+      "tradition": "Catholic",
+      "text": "Augustine preached ten homilies on 1 John, a letter he called a book about love. In the seventh, on chapter 4, he gave a rule that has been quoted, and misquoted, ever since: let love be the root, and everything that grows from it will be good.",
+      "quote": {
+        "text": "Once for all, then, a short precept is given you: Love, and do what you will",
+        "source": "augustine-homilies-first-john-7",
+        "where": "Homilies on 1 John, homily 7, section 8"
+      },
+      "sources": ["augustine-homilies-first-john-7"]
+    },
+    {
+      "id": "the-comma-in-latin",
+      "era": "Late antiquity",
+      "date": "about 380 to 1200",
+      "who": "Latin Bibles and the Johannine Comma",
+      "tradition": "Catholic",
+      "text": "Some Latin Bibles add words to 5:7 about three witnesses in heaven. The first sure quote of them comes from Priscillian, a Spanish writer, in about 380. They began as a note in Latin and spread into Latin Bibles in the Middle Ages. Old Latin copies like Codex Fuldensis do not have them.",
+      "sources": ["wikipedia-johannine-comma"]
+    },
+    {
+      "id": "erasmus-and-the-kjv",
+      "era": "Reformation",
+      "date": "about 1516 to 1611",
+      "who": "Erasmus and the King James Version",
+      "tradition": "Protestant",
+      "text": "Erasmus left the Comma out of his first printed Greek New Testaments because he found it in no Greek copy. He added it in 1522 after one was produced, while still voicing doubts. From his text it passed into the Geneva Bible and the King James Version of 1611. Luther left it out.",
+      "sources": ["wikipedia-johannine-comma"]
+    },
+    {
+      "id": "calvin-sin-unto-death",
+      "era": "Reformation",
+      "date": "about 1551",
+      "who": "John Calvin",
+      "tradition": "Protestant",
+      "text": "In his commentary, Calvin read the sin that leads to death as apostasy, a turning away from God with no hope of pardon left. He rejected the medieval line between mortal and venial sins, holding that every sin is mortal by nature.",
+      "quote": {
+        "text": "whatever is contrary to God's law is sin, and in its nature mortal",
+        "source": "calvin-commentary-1-john-5",
+        "where": "Commentary on 1 John 5:16"
+      },
+      "sources": ["calvin-commentary-1-john-5"]
+    },
+    {
+      "id": "newton-and-the-comma",
+      "era": "Enlightenment",
+      "date": "about 1690",
+      "who": "Isaac Newton",
+      "tradition": "Other",
+      "text": "Newton wrote letters to John Locke arguing that the Comma was a later corruption of the text. They were published in 1754, after his death, as An Historical Account of Two Notable Corruptions of Scripture.",
+      "sources": ["wikipedia-johannine-comma"]
+    },
+    {
+      "id": "wesley-perfect-love",
+      "era": "Revival",
+      "date": "about 1760",
+      "who": "John Wesley",
+      "tradition": "Protestant",
+      "text": "Wesley drew on 1 John 3:9 and its talk of perfect love for his teaching of Christian perfection, a heart wholly ruled by love for God and neighbor in this life. He avoided the phrase “sinless perfection.” Lutheran and Reformed teachers rejected the idea.",
+      "sources": ["wikipedia-christian-perfection"]
+    },
+    {
+      "id": "holy-office-1897",
+      "era": "Modern",
+      "date": "about 1897 to 1927",
+      "who": "The Catholic Holy Office",
+      "tradition": "Catholic",
+      "text": "In 1897 the Holy Office ruled that Catholic theologians could not safely deny that the Comma was authentic. In 1927 it declared the question open to scholars, and the 1986 Nova Vulgata, the Church's official Latin Bible, leaves the words out.",
+      "sources": ["wikipedia-johannine-comma"]
+    },
+    {
+      "id": "johannine-community",
+      "era": "Modern",
+      "date": "about 1979 to 2020",
+      "who": "Raymond Brown and his critics",
+      "tradition": "Critical",
+      "text": "Raymond Brown traced the letters to a Johannine community that split over who Jesus was. The idea shaped a generation of study, but critics such as Adele Reinhartz and Hugo Méndez question whether such a community can be recovered. Richard Bauckham argues that John the Elder wrote the Gospel and letters.",
+      "sources": [
+        "wikipedia-johannine-community",
+        "wikipedia-johannine-authorship"
+      ]
+    },
+    {
+      "id": "mountain-goats",
+      "era": "Modern",
+      "date": "about 2009",
+      "who": "The Mountain Goats",
+      "tradition": "Other",
+      "text": "John Darnielle's band titled every song on its album The Life of the World to Come after a Bible verse. One is “1 John 4:16,” the verse that says God is love.",
+      "sources": ["wikipedia-first-epistle-of-john"]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "cues": [
+    { "at": "1-4", "to": "idea:what-we-have-seen" },
+    { "at": "3", "to": "name:jesus" },
+    { "at": "5-10", "to": "idea:god-is-light" }
+  ],
+  "scenes": [
+    {
+      "at": "1-4",
+      "title": "The Word of life",
+      "summary": "A church leader, whom tradition names John, writes to believers shaken by a split. With no greeting, he opens with what he and others heard, saw and touched: the Word of life, made known in Jesus.",
+      "cast": ["jesus"],
+      "notes": [
+        {
+          "at": "1",
+          "text": "The first words echo the start of John's Gospel and of Genesis: “In the beginning.”"
+        }
+      ]
+    },
+    {
+      "at": "5-10",
+      "title": "Walking in the light",
+      "summary": "Having said why he writes, the writer gives the message itself: God is light. Those who claim to know God must walk in the light, admit their sins and trust God to forgive them.",
+      "notes": [
+        {
+          "at": "8",
+          "text": "Three times the writer quotes a boast that begins “If we say,” then answers it."
+        }
+      ]
+    }
+  ]
+}

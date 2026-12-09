@@ -1,0 +1,45 @@
+{
+  "id": "love-one-another-quiz",
+  "idea": "love-one-another",
+  "book": "1-john",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Who does the writer give as an example not to follow?",
+      "choices": ["Esau", "Saul", "Absalom", "Cain"],
+      "answer": 3,
+      "explanation": "“Do not be like Cain, who belonged to the evil one and murdered his brother.”",
+      "ref": "1John 3:12",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "How does the writer say we know what love is?",
+      "choices": [
+        "Jesus laid down his life for us",
+        "The prophets wrote it on scrolls",
+        "Moses gave it on the mountain",
+        "The angels sang it at night"
+      ],
+      "answer": 0,
+      "explanation": "“By this we know what love is: Jesus laid down His life for us”",
+      "ref": "1John 3:16",
+      "page": 3
+    },
+    {
+      "id": "q3",
+      "prompt": "How should we love, the writer says?",
+      "choices": [
+        "In word and speech",
+        "In secret and silence",
+        "In action and truth",
+        "In songs and psalms"
+      ],
+      "answer": 2,
+      "explanation": "“let us love not in word and speech, but in action and truth.”",
+      "ref": "1John 3:18",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,37 @@
+{
+  "id": "1-john-chapter-4",
+  "book": "1-john",
+  "chapter": 4,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Many of whom have gone out into the world?",
+      "choices": ["Apostles", "Angels", "False prophets", "Kings"],
+      "answer": 2,
+      "explanation": "“For many false prophets have gone out into the world.”",
+      "ref": "1John 4:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "Who has ever seen God, says chapter 4?",
+      "choices": ["Moses", "No one", "The apostles", "The angels"],
+      "answer": 1,
+      "explanation": "“No one has ever seen God”",
+      "ref": "1John 4:12"
+    },
+    {
+      "id": "q3",
+      "prompt": "What is someone who says “I love God” but hates his brother?",
+      "choices": [
+        "A liar",
+        "A hypocrite in the temple",
+        "A fool",
+        "A false prophet"
+      ],
+      "answer": 0,
+      "explanation": "“but hates his brother, he is a liar.”",
+      "ref": "1John 4:20"
+    }
+  ],
+  "status": "draft"
+}

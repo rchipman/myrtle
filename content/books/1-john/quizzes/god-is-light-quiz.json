@@ -1,0 +1,45 @@
+{
+  "id": "god-is-light-quiz",
+  "idea": "god-is-light",
+  "book": "1-john",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What does the message say God is?",
+      "choices": ["Fire", "Light", "A rock", "A shepherd"],
+      "answer": 1,
+      "explanation": "“God is light, and in Him there is no darkness at all.”",
+      "ref": "1John 1:5",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What is God faithful and just to do if we confess our sins?",
+      "choices": [
+        "Remember them on the day of judgment",
+        "Make us pay for them",
+        "Forgive us and cleanse us",
+        "Write them in a book"
+      ],
+      "answer": 2,
+      "explanation": "“He is faithful and just to forgive us our sins and to cleanse us from all unrighteousness.”",
+      "ref": "1John 1:9",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "What does the writer call Jesus for those who sin?",
+      "choices": [
+        "An advocate before the Father",
+        "A judge on a throne",
+        "A watchman on the wall",
+        "A stranger at the gate"
+      ],
+      "answer": 0,
+      "explanation": "“we have an advocate before the Father—Jesus Christ, the Righteous One.”",
+      "ref": "1John 2:1",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

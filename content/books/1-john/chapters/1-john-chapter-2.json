@@ -1,0 +1,37 @@
+{
+  "id": "1-john-chapter-2",
+  "book": "1-john",
+  "chapter": 2,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What does the writer say is passing away?",
+      "choices": [
+        "The law of Moses",
+        "The world and its desires",
+        "The temple in Jerusalem",
+        "The church in Ephesus"
+      ],
+      "answer": 1,
+      "explanation": "“The world is passing away, along with its desires”",
+      "ref": "1John 2:17"
+    },
+    {
+      "id": "q2",
+      "prompt": "Whoever hates his brother is in what?",
+      "choices": ["The wilderness", "Prison", "Exile", "The darkness"],
+      "answer": 3,
+      "explanation": "“But whoever hates his brother is in the darkness”",
+      "ref": "1John 2:11"
+    },
+    {
+      "id": "q3",
+      "prompt": "What have the readers received from the Holy One?",
+      "choices": ["A crown", "A sword", "An anointing", "A scroll"],
+      "answer": 2,
+      "explanation": "“You, however, have an anointing from the Holy One”",
+      "ref": "1John 2:20"
+    }
+  ],
+  "status": "draft"
+}

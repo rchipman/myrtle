@@ -11399,6 +11399,72 @@
         "src": "/art/world/ptolemy-writes-the-almagest.webp",
         "status": "draft"
       }
+    },
+    {
+      "id": "the-library-of-celsus",
+      "title": "A library for Ephesus",
+      "year": {
+        "from": 110,
+        "to": 135,
+        "certainty": "consensus",
+        "sources": ["wikipedia-library-of-celsus"]
+      },
+      "about": true,
+      "region": "Turkey",
+      "location": {
+        "place": "Ephesus, near Selçuk, Turkey",
+        "lat": 37.94,
+        "lon": 27.34,
+        "confidence": "approximate"
+      },
+      "claim": {
+        "text": "In the 110s, a Roman consul began a great library at Ephesus to honor his father Celsus, once governor of Asia. It was finished under Hadrian and held about 12,000 scrolls. Celsus was buried in a stone coffin under its floor.",
+        "certainty": "consensus",
+        "sources": ["wikipedia-library-of-celsus"]
+      },
+      "detail": "Christian tradition places John's last years in Ephesus, in the same years this library was going up. A fire gutted it in 262, and an earthquake later brought down the front. Archaeologists stood the front back up in the 1970s.",
+      "status": "draft",
+      "image": {
+        "alt": "The two-story marble front of a Roman library, with columns, statues in niches and steps leading up to three doorways.",
+        "title": "The rebuilt front of the Library of Celsus, Ephesus",
+        "credit": "Photo: Benh Lieu Song, CC BY-SA 3.0, via Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ephesus_Celsus_Library_Fa%C3%A7ade.jpg",
+        "src": "/art/world/the-library-of-celsus.webp",
+        "status": "draft"
+      }
+    },
+    {
+      "id": "trajans-column-is-dedicated",
+      "title": "Trajan's Column",
+      "year": {
+        "from": 113,
+        "to": 113,
+        "certainty": "consensus",
+        "sources": ["wikipedia-trajans-column"]
+      },
+      "about": false,
+      "region": "Rome",
+      "location": {
+        "place": "Trajan's Forum, Rome, Italy",
+        "lat": 41.8958,
+        "lon": 12.4843,
+        "confidence": "certain"
+      },
+      "claim": {
+        "text": "In 113, Rome dedicated a column about 30 meters tall to the emperor Trajan. A carved band winds around it 23 times, showing his wars in Dacia with more than 2,600 figures. Trajan's ashes were later placed in its base.",
+        "certainty": "consensus",
+        "sources": ["wikipedia-trajans-column"]
+      },
+      "detail": "Trajan ruled when, by Irenaeus' account, John was still living at Ephesus. Since 1587 a bronze statue of Saint Peter has stood on top, where Trajan's own statue once stood.",
+      "status": "draft",
+      "image": {
+        "alt": "A tall marble column covered in a spiral band of carved scenes, with a bronze statue on top, against a blue sky.",
+        "title": "Trajan's Column in Rome, dedicated in 113",
+        "credit": "Photo: Alvesgaspar, CC BY-SA 4.0, via Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Trajan_column_(Rome)_September_2015-1.jpg",
+        "src": "/art/world/trajans-column-is-dedicated.webp",
+        "status": "draft"
+      }
     }
   ]
 }

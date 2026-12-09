@@ -1,0 +1,40 @@
+{
+  "id": "the-water-and-the-blood-quiz",
+  "idea": "the-water-and-the-blood",
+  "book": "1-john",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What is the victory that has overcome the world?",
+      "choices": ["Our strength", "Our numbers", "Our faith", "Our wisdom"],
+      "answer": 2,
+      "explanation": "“And this is the victory that has overcome the world: our faith.”",
+      "ref": "1John 5:4",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "Which three testify, in the Bible's oldest copies of 1 John 5?",
+      "choices": [
+        "The prophets, the apostles and the elders",
+        "Moses, Elijah and John",
+        "Heaven, earth and sea",
+        "The Spirit, the water and the blood"
+      ],
+      "answer": 3,
+      "explanation": "“the Spirit, the water, and the blood”",
+      "ref": "1John 5:8",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "What does the writer say whoever has the Son has?",
+      "choices": ["Riches", "Life", "A long name", "Land"],
+      "answer": 1,
+      "explanation": "“Whoever has the Son has life”",
+      "ref": "1John 5:12",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}
