@@ -1105,6 +1105,12 @@ describe("content validator", () => {
       join(process.cwd(), "public/art/portraits/ruth-bust.webp"),
       join(pub, "art/cards/ruth/loyal-1.webp"),
     );
+    // The fixture book's own sketch, which every book needs.
+    mkdirSync(join(pub, "art/covers/sketch/books"), { recursive: true });
+    copyFileSync(
+      join(process.cwd(), "public/art/covers/sketch/books/ruth.webp"),
+      join(pub, "art/covers/sketch/books/ruth.webp"),
+    );
     const tile = (n: number, over: object = {}) => ({
       src: `/art/cards/ruth/loyal-${n}.webp`,
       alt: "Ruth gathering barley at the edge of a field.",
