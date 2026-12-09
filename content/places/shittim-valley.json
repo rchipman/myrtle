@@ -1,0 +1,44 @@
+{
+  "kind": "place",
+  "id": "shittim-valley",
+  "name": "Valley of Acacias",
+  "say": {
+    "respell": "VAL-ee uv uh-KAY-shuz"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "נַחַל הַשִּׁטִּים",
+    "translit": "Nahal ha-Shittim"
+  },
+  "aliases": ["Valley of Shittim", "Shittim Valley"],
+  "placeholder": "place-plain",
+  "summary": "A dry valley named in Joel's last vision, where a spring from the house of the LORD will flow and bring water. Acacias grow in dry wadis.",
+  "claims": [
+    {
+      "text": "A spring will flow from the house of the LORD to water the Valley of Acacias.",
+      "certainty": "scripture",
+      "refs": ["Joel 3:18"]
+    },
+    {
+      "text": "Ezekiel also sees water flowing out from the temple down toward the Dead Sea, making the salt water fresh.",
+      "certainty": "scripture",
+      "refs": ["Ezek 47:1-8"]
+    },
+    {
+      "text": "Where the valley was is not known for certain; the map shows one proposed site in the dry country between Jerusalem and the Dead Sea.",
+      "certainty": "tradition",
+      "sources": ["openbible-geocoding"]
+    }
+  ],
+  "tags": {
+    "passages": ["Joel 3:18", "Ezek 47:1-12"],
+    "people": []
+  },
+  "location": {
+    "lat": 31.66715,
+    "lon": 35.44856,
+    "confidence": "uncertain",
+    "sources": ["openbible-geocoding"]
+  },
+  "status": "draft"
+}

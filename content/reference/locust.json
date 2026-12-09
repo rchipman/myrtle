@@ -1,0 +1,32 @@
+{
+  "id": "locust",
+  "kind": "word",
+  "placeholder": "artifact-harvest",
+  "term": "locust",
+  "forms": ["locusts", "swarming locust", "devouring locust"],
+  "summary": "A kind of grasshopper that can change its ways, gather in huge swarms and strip the land of every green thing.",
+  "body": [
+    "Most of the time a desert locust lives alone, like any grasshopper. After rain in the desert, when numbers grow and the insects crowd together, they change color and behavior. Young wingless hoppers march together in bands, and the winged adults rise in swarms that ride the wind 60 to 120 miles in a day. Each one eats about its own weight in green plants every day.",
+    "Locusts were the eighth plague on Egypt (Exodus 10:12-15). Amos saw God forming a swarm (Amos 7:1), and Joel's whole book begins with one. The Law allowed locusts as food, and John the Baptist ate locusts and wild honey (Leviticus 11:22; Matthew 3:4).",
+    "Swarms still come. In 1915 locusts stripped Palestine and Syria, and from 2019 to 2021 huge swarms spread from Arabia into East Africa and South Asia. Today a United Nations agency watches the deserts every day to warn farmers early."
+  ],
+  "refs": ["Joel 1:4", "Exod 10:12-15", "Amos 7:1", "Lev 11:22", "Matt 3:4"],
+  "claims": [
+    {
+      "text": "Locusts were a plague on Egypt, a vision of Amos and the opening disaster of Joel, and the Law allowed them as food.",
+      "certainty": "scripture",
+      "refs": ["Exod 10:12-15", "Amos 7:1", "Joel 1:4", "Lev 11:22"]
+    },
+    {
+      "text": "Desert locusts change from a solitary to a swarming form when crowded, eat about their own weight a day, and swarms can travel 100 to 200 km in a day. The FAO monitors them daily.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-desert-locust"]
+    },
+    {
+      "text": "Locust swarms stripped Palestine, Mount Lebanon and Syria in 1915, and a major upsurge ran from 2019 to 2021.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-desert-locust", "wikipedia-1915-locust-plague"]
+    }
+  ],
+  "status": "draft"
+}

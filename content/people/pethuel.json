@@ -1,0 +1,34 @@
+{
+  "kind": "person",
+  "id": "pethuel",
+  "name": "Pethuel",
+  "say": {
+    "respell": "pih-THOO-ul"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "פְּתוּאֵל",
+    "translit": "Petu'el"
+  },
+  "aliases": [],
+  "placeholder": "man",
+  "summary": "The father of the prophet Joel, named once in the Bible, in the first verse of Joel's book.",
+  "claims": [
+    {
+      "text": "The word of the LORD came to Joel son of Pethuel.",
+      "certainty": "scripture",
+      "refs": ["Joel 1:1"]
+    },
+    {
+      "text": "Pethuel is named only once, as the father of the prophet Joel.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-joel-prophet"]
+    }
+  ],
+  "tags": {
+    "passages": ["Joel 1:1"],
+    "people": ["joel-joel-1-1"],
+    "places": []
+  },
+  "status": "draft"
+}

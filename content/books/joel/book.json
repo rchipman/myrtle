@@ -1,0 +1,121 @@
+{
+  "id": "joel",
+  "osis": "Joel",
+  "title": "Joel",
+  "genre": "prophets",
+  "bigIdea": "Locusts strip the land bare, and Joel calls everyone to the temple to fast and turn back to God. God answers with rain, grain and a promise: I will pour out my Spirit on all people.",
+  "context": {
+    "author": {
+      "text": "The book names Joel son of Pethuel as the one who received the word of the LORD. Nothing else is known of him, and how much of the book he wrote is debated.",
+      "certainty": "debated",
+      "refs": ["Joel 1:1"],
+      "sources": [
+        "wikipedia-book-of-joel",
+        "wikipedia-joel-prophet",
+        "jewish-encyclopedia-joel"
+      ],
+      "positions": [
+        {
+          "label": "One prophet, one book",
+          "text": "From the middle of the 1900s many scholars have defended the unity of the book. They argue that one prophet could speak about a real plague in his own day and about the last days too.",
+          "sources": ["wikipedia-book-of-joel"]
+        },
+        {
+          "label": "Joel and a later writer",
+          "text": "In the late 1800s and early 1900s some scholars split the book. Joel wrote 1:1 to 2:27 about a plague in his time, and a later writer added 2:28 to 3:21 about the end of days. A few think 3:4-8 was added later still.",
+          "sources": ["wikipedia-book-of-joel"]
+        }
+      ]
+    },
+    "audience": {
+      "text": "Joel speaks to the elders, the priests and everyone who lives in Judah and Jerusalem, at a time when the temple stands and its offerings have been cut off.",
+      "certainty": "scripture",
+      "refs": ["Joel 1:2", "Joel 1:9", "Joel 1:13-14", "Joel 2:15-17"]
+    },
+    "setting": {
+      "text": "The book names no king. Elders and priests lead the people, the temple in Jerusalem is the center of life, and the enemies named are Tyre, Sidon, Philistia, Egypt and Edom.",
+      "certainty": "scripture",
+      "refs": ["Joel 1:13-14", "Joel 3:4", "Joel 3:19"]
+    },
+    "date": {
+      "text": "Joel gives no date, so his time is one of the most debated of all the prophets. Proposals run from the 800s BC to about 350 BC.",
+      "certainty": "debated",
+      "sources": ["wikipedia-book-of-joel", "calvin-joel-amos-obadiah"],
+      "positions": [
+        {
+          "label": "Early, about 835 to 800 BC",
+          "text": "Popular in the 1800s: Joel prophesied while the boy king Joash was young and the priests led Judah. The enemies he names fit that time, and he never mentions Assyria or Babylon. The Hebrew Bible places him between Hosea and Amos.",
+          "sources": ["wikipedia-book-of-joel"]
+        },
+        {
+          "label": "Late, about 400 BC",
+          "text": "Joel seems to look back on the fall of Jerusalem in 587 BC (3:1-2, 3:17). He names the Greeks as slave buyers (3:6) and borrows lines from other prophets. Many modern scholars date him in the Persian period, about 400 or 350 BC.",
+          "sources": ["wikipedia-book-of-joel"]
+        },
+        {
+          "label": "Other dates, or no need to know",
+          "text": "Others suggest the time of Uzziah, the last years before the exile, or about 520 BC. John Calvin thought the date was uncertain and of no great importance.",
+          "sources": ["wikipedia-book-of-joel", "calvin-joel-amos-obadiah"]
+        }
+      ]
+    },
+    "manuscripts": {
+      "text": "Pieces of Joel survive in two Dead Sea Scrolls, one copied about 75 to 50 BC. The scroll of the Twelve Prophets from Wadi Murabba'at, copied about AD 75 to 100, holds the promise of the Spirit. The oldest complete Hebrew copy is in the Leningrad Codex of AD 1008.",
+      "certainty": "consensus",
+      "sources": [
+        "wikipedia-book-of-joel",
+        "wikipedia-dead-sea-scrolls",
+        "wikipedia-wadi-murabbaat",
+        "wikipedia-leningrad-codex"
+      ]
+    }
+  },
+  "storyPlace": "return",
+  "readingMinutes": 10,
+  "arcs": [
+    {
+      "id": "locusts-and-lament",
+      "title": "Locusts and lament",
+      "range": "Joel 1:1-2:17",
+      "summary": "A plague of locusts strips the vines and fields, and the temple goes quiet. Joel calls a fast and sees the Day of the LORD coming like an army. Even now, God says, return to me."
+    },
+    {
+      "id": "rain-and-spirit",
+      "title": "Rain and the Spirit",
+      "range": "Joel 2:18-32",
+      "summary": "God answers. He drives the locusts away, sends the rain and repays the years they ate. Afterward he will pour out his Spirit on all people."
+    },
+    {
+      "id": "the-valley-of-decision",
+      "title": "The valley of decision",
+      "range": "Joel 3",
+      "summary": "God gathers the nations to the Valley of Jehoshaphat to judge them for how they treated his people. Then a spring flows from the temple, and the LORD dwells in Zion."
+    }
+  ],
+  "tags": {
+    "passages": [
+      "Joel 1:4",
+      "Joel 1:14",
+      "Joel 2:1",
+      "Joel 2:13",
+      "Joel 2:25",
+      "Joel 2:28",
+      "Joel 2:32",
+      "Joel 3:10",
+      "Joel 3:14"
+    ],
+    "people": ["joel-joel-1-1", "pethuel", "peter"],
+    "places": [
+      "jerusalem",
+      "zion",
+      "kidron-valley",
+      "tyre",
+      "sidon",
+      "egypt",
+      "edom",
+      "shittim-valley"
+    ],
+    "themes": ["hope", "nations", "sin", "forgiveness", "righteousness"]
+  },
+  "status": "draft"
+}

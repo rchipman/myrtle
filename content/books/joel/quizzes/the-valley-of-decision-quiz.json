@@ -1,0 +1,54 @@
+{
+  "id": "the-valley-of-decision-quiz",
+  "idea": "the-valley-of-decision",
+  "book": "joel",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Where will God gather all the nations?",
+      "choices": [
+        "The Valley of Jehoshaphat",
+        "The Jordan Valley",
+        "The plain of Shinar",
+        "The Valley of Elah"
+      ],
+      "answer": 0,
+      "explanation": "I will gather all the nations and bring them down to the Valley of Jehoshaphat.",
+      "ref": "Joel 3:2",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "To whom did Tyre and Sidon sell the people of Judah?",
+      "choices": ["The Egyptians", "The Greeks", "The Romans", "The Persians"],
+      "answer": 1,
+      "explanation": "You sold the people of Judah and Jerusalem to the Greeks, to send them far from their homeland.",
+      "ref": "Joel 3:6",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "What does Joel call the valley where the multitudes gather?",
+      "choices": [
+        "The valley of tears",
+        "The valley of dry bones",
+        "The valley of decision",
+        "The valley of salt"
+      ],
+      "answer": 2,
+      "explanation": "Multitudes, multitudes in the valley of decision!",
+      "ref": "Joel 3:14",
+      "page": 3
+    },
+    {
+      "id": "q4",
+      "prompt": "What will the LORD be for his people?",
+      "choices": ["A stranger", "A refuge", "A judge only", "A memory"],
+      "answer": 1,
+      "explanation": "But the LORD will be a refuge for His people, a stronghold for the people of Israel.",
+      "ref": "Joel 3:16",
+      "page": 4
+    }
+  ],
+  "status": "draft"
+}

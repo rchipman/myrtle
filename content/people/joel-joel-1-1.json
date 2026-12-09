@@ -1,0 +1,71 @@
+{
+  "kind": "person",
+  "id": "joel-joel-1-1",
+  "name": "Joel",
+  "say": {
+    "respell": "JOH-ul"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "יוֹאֵל",
+    "translit": "Yo'el"
+  },
+  "aliases": ["Joel son of Pethuel", "Yoel"],
+  "placeholder": "man",
+  "summary": "A prophet, the son of Pethuel. His book tells of a great plague of locusts and a call to turn back to God. It ends with God's promise to pour out his Spirit on all people.",
+  "claims": [
+    {
+      "text": "The word of the LORD came to Joel son of Pethuel.",
+      "certainty": "scripture",
+      "refs": ["Joel 1:1"]
+    },
+    {
+      "text": "On the day of Pentecost Peter quoted the prophet Joel to explain what the crowd was seeing.",
+      "certainty": "scripture",
+      "refs": ["Acts 2:16-21"]
+    },
+    {
+      "text": "Joel's name means the LORD is God, and the Bible tells nothing about him beyond his father's name.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-joel-prophet"]
+    },
+    {
+      "text": "When Joel lived is debated, with dates from the 800s BC to about 400 BC.",
+      "certainty": "debated",
+      "sources": ["wikipedia-book-of-joel"],
+      "positions": [
+        {
+          "label": "Early",
+          "text": "Some place him in the 800s BC, while Joash was a boy king, because he names no king and no Assyria or Babylon.",
+          "sources": ["wikipedia-book-of-joel"]
+        },
+        {
+          "label": "Late",
+          "text": "Many modern scholars place him about 400 BC, after the exile, because he seems to look back on the fall of Jerusalem and names the Greeks.",
+          "sources": ["wikipedia-book-of-joel"]
+        }
+      ]
+    },
+    {
+      "text": "Some think Joel was a priest or a Levite because he speaks so much about the temple and its offerings, but the book never says so.",
+      "certainty": "tradition",
+      "sources": ["jewish-encyclopedia-joel"]
+    },
+    {
+      "text": "Later tradition placed Joel's tomb at Gush Halav in Galilee, and an early Christian writing says he came from the tribe of Reuben. The Jewish Encyclopedia counts such stories as legend.",
+      "certainty": "tradition",
+      "sources": ["wikipedia-joel-prophet", "jewish-encyclopedia-joel"]
+    },
+    {
+      "text": "The Orthodox Church remembers Joel on October 19, and Michelangelo painted him on the Sistine Chapel ceiling.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-joel-prophet"]
+    }
+  ],
+  "tags": {
+    "passages": ["Joel 1:1", "Acts 2:16-21"],
+    "people": ["pethuel", "peter"],
+    "places": ["jerusalem", "zion"]
+  },
+  "status": "draft"
+}

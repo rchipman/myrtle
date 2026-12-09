@@ -1,0 +1,37 @@
+{
+  "id": "joel-chapter-3",
+  "book": "joel",
+  "chapter": 3,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "To whom will the people of Judah sell the sons and daughters of Tyre and Sidon?",
+      "choices": ["The Greeks", "The Egyptians", "The Sabeans", "The Edomites"],
+      "answer": 2,
+      "explanation": "and they will sell them to the Sabeans—to a distant nation.",
+      "ref": "Joel 3:8"
+    },
+    {
+      "id": "q2",
+      "prompt": "What will the mountains drip with?",
+      "choices": ["Honey", "Sweet wine", "Oil", "Snow"],
+      "answer": 1,
+      "explanation": "And in that day the mountains will drip with sweet wine, and the hills will flow with milk.",
+      "ref": "Joel 3:18"
+    },
+    {
+      "id": "q3",
+      "prompt": "Which two lands will become desolate?",
+      "choices": [
+        "Egypt and Edom",
+        "Moab and Ammon",
+        "Assyria and Babylon",
+        "Aram and Philistia"
+      ],
+      "answer": 0,
+      "explanation": "Egypt will become desolate, and Edom a desert wasteland",
+      "ref": "Joel 3:19"
+    }
+  ],
+  "status": "draft"
+}

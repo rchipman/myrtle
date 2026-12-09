@@ -1,0 +1,59 @@
+{
+  "id": "a-plague-like-no-other-quiz",
+  "idea": "a-plague-like-no-other",
+  "book": "joel",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Who does Joel call on first to hear his words?",
+      "choices": ["The kings", "The elders", "The soldiers", "The merchants"],
+      "answer": 1,
+      "explanation": "Hear this, O elders; and give ear, all who dwell in the land.",
+      "ref": "Joel 1:2",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What does Joel tell the people to do with the story of the plague?",
+      "choices": [
+        "Write it on the temple wall",
+        "Keep it secret",
+        "Tell it to their children",
+        "Send it to Egypt"
+      ],
+      "answer": 2,
+      "explanation": "Tell it to your children; let your children tell it to their children, and their children to the next generation.",
+      "ref": "Joel 1:3",
+      "page": 1
+    },
+    {
+      "id": "q3",
+      "prompt": "What happened to the branches of the fig trees?",
+      "choices": [
+        "They turned white",
+        "They burst into flower",
+        "They were cut for firewood",
+        "They grew taller"
+      ],
+      "answer": 0,
+      "explanation": "It has stripped off the bark and thrown it away; the branches have turned white.",
+      "ref": "Joel 1:7",
+      "page": 3
+    },
+    {
+      "id": "q4",
+      "prompt": "What was cut off from the house of the LORD?",
+      "choices": [
+        "The water supply",
+        "The singers",
+        "The grain and drink offerings",
+        "The gold"
+      ],
+      "answer": 2,
+      "explanation": "Grain and drink offerings have been cut off from the house of the LORD; the priests are in mourning",
+      "ref": "Joel 1:9",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

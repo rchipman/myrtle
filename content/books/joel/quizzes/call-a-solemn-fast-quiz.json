@@ -1,0 +1,59 @@
+{
+  "id": "call-a-solemn-fast-quiz",
+  "idea": "call-a-solemn-fast",
+  "book": "joel",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What does Joel tell the priests to wear through the night?",
+      "choices": ["White linen", "Sackcloth", "Armor", "Their finest robes"],
+      "answer": 1,
+      "explanation": "Come, spend the night in sackcloth, O ministers of my God",
+      "ref": "Joel 1:13",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "Where are the elders and people to gather?",
+      "choices": [
+        "At the city gate",
+        "By the Jordan River",
+        "At the house of the LORD",
+        "On Mount Carmel"
+      ],
+      "answer": 2,
+      "explanation": "Gather the elders and all the residents of the land to the house of the LORD your God, and cry out to the LORD.",
+      "ref": "Joel 1:14",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "What does Joel say is near?",
+      "choices": [
+        "The Day of the LORD",
+        "The harvest",
+        "The king's army",
+        "The rainy season"
+      ],
+      "answer": 0,
+      "explanation": "Alas for the day! For the Day of the LORD is near",
+      "ref": "Joel 1:15",
+      "page": 3
+    },
+    {
+      "id": "q4",
+      "prompt": "Why do the wild animals pant for God?",
+      "choices": [
+        "They are being hunted",
+        "The streams have dried up",
+        "The locusts are chasing them",
+        "The winter is too cold"
+      ],
+      "answer": 1,
+      "explanation": "Even the beasts of the field pant for You, for the streams of water have dried up",
+      "ref": "Joel 1:20",
+      "page": 4
+    }
+  ],
+  "status": "draft"
+}

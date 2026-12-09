@@ -1,0 +1,35 @@
+{
+  "id": "plowshare",
+  "kind": "word",
+  "placeholder": "artifact-harvest",
+  "term": "plowshare",
+  "forms": ["plowshares", "ploughshare", "pruning hook", "pruning hooks"],
+  "summary": "The metal blade of a plow, which cuts the soil. With the pruning hook for trimming vines, it stands for farming and peace.",
+  "body": [
+    "An ancient plow was mostly wood, pulled by oxen. Its point, the plowshare, was often iron, and it cut a furrow through the soil. A pruning hook was a curved knife on a handle, used to trim grapevines so they would bear more fruit. In Saul's day the Israelites had to go to the Philistines to have their plowshares sharpened (1 Samuel 13:20).",
+    "Isaiah and Micah saw nations beating swords into plowshares and spears into pruning hooks (Isaiah 2:4; Micah 4:3). Joel turned the line around and called the nations to beat their plowshares into swords (Joel 3:10).",
+    "Both lines are still used today. Isaiah's words are carved on a wall across from the United Nations, and a bronze statue of a man beating a sword into a plowshare stands in the UN garden in New York."
+  ],
+  "refs": ["Isa 2:4", "Mic 4:3", "Joel 3:10", "1Sam 13:20"],
+  "claims": [
+    {
+      "text": "Isaiah and Micah speak of beating swords into plowshares, and Joel reverses the line.",
+      "certainty": "scripture",
+      "refs": ["Isa 2:4", "Mic 4:3", "Joel 3:10"]
+    },
+    {
+      "text": "The Israelites went down to the Philistines to sharpen their plowshares.",
+      "certainty": "scripture",
+      "refs": ["1Sam 13:20"]
+    },
+    {
+      "text": "Isaiah's words appear on a wall across from the United Nations, and a statue of a man beating a sword into a plowshare stands in the UN garden.",
+      "certainty": "consensus",
+      "sources": [
+        "wikipedia-swords-to-ploughshares",
+        "wikipedia-ralph-bunche-park"
+      ]
+    }
+  ],
+  "status": "draft"
+}

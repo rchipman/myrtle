@@ -1,0 +1,65 @@
+{
+  "cues": [
+    {
+      "at": "1",
+      "to": "name:joel-joel-1-1"
+    },
+    {
+      "at": "2-3",
+      "to": "idea:a-plague-like-no-other"
+    },
+    {
+      "at": "4",
+      "to": "word:locust"
+    },
+    {
+      "at": "13",
+      "to": "word:sackcloth"
+    },
+    {
+      "at": "14",
+      "to": "event:fast-at-the-temple"
+    },
+    {
+      "at": "15-20",
+      "to": "idea:call-a-solemn-fast"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-12",
+      "title": "The locusts",
+      "cast": ["joel-joel-1-1"],
+      "notes": [
+        {
+          "at": "5",
+          "text": "Joel speaks first to the wine drinkers, then to farmers, vinedressers and priests. Each group has lost the thing it lived for."
+        },
+        {
+          "at": "8",
+          "text": "The Latin for wail like a virgin, plange quasi virgo, opens a chant sung in the Catholic service of Holy Saturday."
+        },
+        {
+          "at": "10",
+          "text": "Grain, new wine and oil were the three main crops of the land. God promises all three back in 2:19."
+        }
+      ]
+    },
+    {
+      "at": "13-20",
+      "title": "A fast at the temple",
+      "place": "jerusalem",
+      "cast": ["joel-joel-1-1"],
+      "notes": [
+        {
+          "at": "13",
+          "text": "The grain and drink offerings were part of the daily worship at the temple. When they stop, the farms' failure reaches God's house."
+        },
+        {
+          "at": "19",
+          "text": "Here Joel prays himself: To You, O LORD, I call. A prophet usually speaks for God to the people. Now he speaks for the people to God."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "id": "pour-out-my-spirit-quiz",
+  "idea": "pour-out-my-spirit",
+  "book": "joel",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "On whom will God pour out his Spirit?",
+      "choices": [
+        "Only on kings",
+        "Only on priests",
+        "On all people",
+        "Only on the old"
+      ],
+      "answer": 2,
+      "explanation": "And afterward, I will pour out My Spirit on all people.",
+      "ref": "Joel 2:28",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What will the old men do?",
+      "choices": [
+        "See visions",
+        "Dream dreams",
+        "Build towers",
+        "Count the stars"
+      ],
+      "answer": 1,
+      "explanation": "your old men will dream dreams, your young men will see visions.",
+      "ref": "Joel 2:28",
+      "page": 1
+    },
+    {
+      "id": "q3",
+      "prompt": "Who will be saved, according to Joel?",
+      "choices": [
+        "Everyone who calls on the name of the LORD",
+        "Only the priests",
+        "Only those born in Zion",
+        "No one"
+      ],
+      "answer": 0,
+      "explanation": "And everyone who calls on the name of the LORD will be saved",
+      "ref": "Joel 2:32",
+      "page": 3
+    },
+    {
+      "id": "q4",
+      "prompt": "Who quoted Joel at Pentecost?",
+      "choices": ["Paul", "Moses", "Peter", "John the Baptist"],
+      "answer": 2,
+      "explanation": "No, this is what was spoken by the prophet Joel",
+      "ref": "Acts 2:16",
+      "page": 4
+    }
+  ],
+  "status": "draft"
+}

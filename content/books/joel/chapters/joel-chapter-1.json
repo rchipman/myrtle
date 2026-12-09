@@ -1,0 +1,42 @@
+{
+  "id": "joel-chapter-1",
+  "book": "joel",
+  "chapter": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Whose son was Joel?",
+      "choices": ["Amoz", "Beeri", "Pethuel", "Hilkiah"],
+      "answer": 2,
+      "explanation": "This is the word of the LORD that came to Joel son of Pethuel",
+      "ref": "Joel 1:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "What are the teeth of the invading nation like?",
+      "choices": [
+        "The teeth of a lion",
+        "The teeth of a wolf",
+        "The teeth of a bear",
+        "The teeth of a horse"
+      ],
+      "answer": 0,
+      "explanation": "its teeth are the teeth of a lion, and its fangs are the fangs of a lioness.",
+      "ref": "Joel 1:6"
+    },
+    {
+      "id": "q3",
+      "prompt": "Who is told to wake up and weep first?",
+      "choices": [
+        "The kings",
+        "The drunkards",
+        "The soldiers",
+        "The shepherds"
+      ],
+      "answer": 1,
+      "explanation": "Wake up, you drunkards, and weep; wail, all you drinkers of wine",
+      "ref": "Joel 1:5"
+    }
+  ],
+  "status": "draft"
+}

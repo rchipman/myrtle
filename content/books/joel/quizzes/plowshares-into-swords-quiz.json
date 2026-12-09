@@ -1,0 +1,49 @@
+{
+  "id": "plowshares-into-swords-quiz",
+  "idea": "plowshares-into-swords",
+  "book": "joel",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What does Joel tell the nations to beat their plowshares into?",
+      "choices": ["Bells", "Swords", "Spears", "Sickles"],
+      "answer": 1,
+      "explanation": "Beat your plowshares into swords and your pruning hooks into spears.",
+      "ref": "Joel 3:10",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "In Isaiah, what will the nations beat their swords into?",
+      "choices": ["Plowshares", "Crowns", "Shields", "Chains"],
+      "answer": 0,
+      "explanation": "They will beat their swords into plowshares and their spears into pruning hooks.",
+      "ref": "Isa 2:4",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "What will flow from the house of the LORD?",
+      "choices": ["Oil", "A spring", "Fire", "Honey"],
+      "answer": 1,
+      "explanation": "a spring will flow from the house of the LORD to water the Valley of Acacias.",
+      "ref": "Joel 3:18",
+      "page": 3
+    },
+    {
+      "id": "q4",
+      "prompt": "What are the last words of the book?",
+      "choices": [
+        "For the LORD dwells in Zion",
+        "Amen and amen",
+        "The end has come",
+        "Peace be with you"
+      ],
+      "answer": 0,
+      "explanation": "For I will avenge their blood, which I have not yet avenged.” For the LORD dwells in Zion.",
+      "ref": "Joel 3:21",
+      "page": 4
+    }
+  ],
+  "status": "draft"
+}

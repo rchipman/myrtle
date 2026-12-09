@@ -1,0 +1,54 @@
+{
+  "id": "an-army-like-the-dawn-quiz",
+  "idea": "an-army-like-the-dawn",
+  "book": "joel",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Where is the ram's horn to be blown?",
+      "choices": ["In Zion", "In Bethel", "In Samaria", "In Egypt"],
+      "answer": 0,
+      "explanation": "Blow the ram’s horn in Zion; sound the alarm on My holy mountain!",
+      "ref": "Joel 2:1",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What is the land like before and behind the army?",
+      "choices": [
+        "A city before, ruins behind",
+        "Eden before, a desert behind",
+        "A sea before, a shore behind",
+        "Snow before, fire behind"
+      ],
+      "answer": 1,
+      "explanation": "The land before them is like the Garden of Eden, but behind them, it is like a desert wasteland",
+      "ref": "Joel 2:3",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "How does the army enter the houses?",
+      "choices": [
+        "Through the roofs",
+        "By breaking the doors",
+        "Through the windows like thieves",
+        "Under the floors"
+      ],
+      "answer": 2,
+      "explanation": "they climb into houses, entering through windows like thieves.",
+      "ref": "Joel 2:9",
+      "page": 3
+    },
+    {
+      "id": "q4",
+      "prompt": "Whose army is it, according to Joel?",
+      "choices": ["Assyria's", "Egypt's", "The LORD's", "Nobody's"],
+      "answer": 2,
+      "explanation": "The LORD raises His voice in the presence of His army.",
+      "ref": "Joel 2:11",
+      "page": 4
+    }
+  ],
+  "status": "draft"
+}
