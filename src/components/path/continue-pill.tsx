@@ -47,7 +47,7 @@ function hideForThisTab() {
 }
 
 const PILL =
-  "absolute bottom-0 left-(--space-4) flex max-w-[calc(100vw-2*var(--space-4))] items-center rounded-pill border border-rule-strong bg-surface-raised shadow-lift print:hidden";
+  "flex w-fit max-w-[calc(100vw-2*var(--space-4))] items-center rounded-pill border border-rule-strong bg-surface-raised shadow-lift print:hidden";
 const LINK =
   "flex min-h-11 min-w-0 items-center gap-2 rounded-pill py-2 pr-2 pl-4 type-ui-label text-ink hover:bg-ink/5 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus";
 const CLOSE =
