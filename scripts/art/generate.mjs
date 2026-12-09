@@ -2,7 +2,9 @@
 // Generate Myrtle portrait candidates with the Gemini API (build-time only).
 // Usage: node --env-file=.env scripts/art/generate.mjs <figure-or-scene> [count] [model]
 //   figure: a key in scripts/art/prompts.json (e.g. peter), count: candidates (default 2)
-//   model:  default gemini-3-pro-image-preview (Nano Banana Pro); cheaper drafts: gemini-3.1-flash-image-preview
+//   model:  default gemini-3.1-flash-image-preview. Pro image models are refused (Rob, 2026-12-09:
+//           Flash is much cheaper and good enough; no prompt goes out to Pro).
+//   Prefer scripts/art/batch.mjs: the same prompts at half price.
 // Outputs: docs/art/candidates/<figure>-<n>.png  — review, then copy keepers to docs/art/reference/.
 import { readFile, writeFile, mkdir } from "node:fs/promises";
 import path from "node:path";
@@ -23,7 +25,13 @@ if (!fig) {
   process.exit(1);
 }
 const count = Number(countArg || 2);
-const model = modelArg || "gemini-3-pro-image-preview";
+const model = modelArg || "gemini-3.1-flash-image-preview";
+if (/pro/i.test(model)) {
+  console.error(
+    `Refusing ${model}: Myrtle uses Flash only (no Pro image model).`,
+  );
+  process.exit(1);
+}
 const suffix =
   (fig.style && cfg[fig.style]) ||
   (isScene ? cfg.sceneStyleSuffix : cfg.styleSuffix);

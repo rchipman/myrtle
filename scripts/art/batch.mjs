@@ -38,6 +38,10 @@ async function submit() {
   const cfg = JSON.parse(await readFile("scripts/art/prompts.json", "utf8"));
   const count = Number(countArg || 2);
   const model = modelArg || "gemini-3.1-flash-image-preview";
+  if (/pro/i.test(model))
+    throw new Error(
+      `Refusing ${model}: Myrtle uses Flash only (no Pro image model).`,
+    );
   const tmp = await mkdtemp(path.join(os.tmpdir(), "myrtle-refs-"));
   const requests = [];
   for (const k of (arg || "").split(",").filter(Boolean)) {
