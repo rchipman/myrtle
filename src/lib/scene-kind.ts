@@ -76,8 +76,43 @@ export const CREATION = [
   "creation-lights",
   "creation-creatures",
   "creation-animals",
+  "creation-people",
+  "creation-hand",
 ] as const;
-const ONCE = new Set<string>(CREATION);
+/** Great moments with a painting of their own (Rob, 2026-12-08: "do it"),
+ * set by the verse in data/atlas/interiors.json, as the rooms are. */
+export const STORIES = [
+  "story-eden",
+  "story-flood",
+  "story-ark-rest",
+  "story-babel",
+  "story-moriah",
+  "story-ladder",
+  "story-well",
+  "story-bush",
+  "story-passover",
+  "story-red-sea",
+  "story-sinai",
+  "story-jericho",
+  "story-elah",
+  "story-carmel",
+  "story-furnace",
+  "story-lions",
+  "story-pasture",
+  "story-bethlehem",
+  "story-jordan",
+  "story-galilee",
+  "story-mount",
+  "story-entry",
+  "story-gethsemane",
+  "story-golgotha",
+  "story-tomb",
+  "story-pentecost",
+  "story-damascus",
+  "story-shipwreck",
+  "story-new-jerusalem",
+] as const;
+const ONCE = new Set<string>([...CREATION, ...STORIES]);
 
 /** The kinds with a wide scene painted for the foot of the screen
  * (scripts/art/prompts.json, "atlas-band-*"): every kind of place, the
@@ -94,6 +129,7 @@ export const SCENE_BANDS = new Set<string>([
   "sea-deep",
   ...INTERIORS,
   ...CREATION,
+  ...STORIES,
 ]);
 
 /** Each scene is painted three times, for variety (Rob: "or all 3 i

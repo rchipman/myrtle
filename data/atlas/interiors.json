@@ -1,27 +1,460 @@
 {
-  "$comment": "Stretches of verses set indoors, for the painted scene at the foot of the chapter page (lib/content/chapter-scenes.ts): in place of the place named, the room or court (lib/scene-kind.ts INTERIORS), or the day of creation in Genesis 1 (CREATION). Shown on the Atlas too, while the reading plays. Chapter as \"Jonah 1\" (OSIS book), at as \"4-16\". Draft: each book run adds its own as it goes, next to its sounds in data/audio/beds.json.",
+  "$comment": "Stretches of verses set indoors, for the painted scene at the foot of the chapter page (lib/content/chapter-scenes.ts): in place of the place named, the room or court (lib/scene-kind.ts INTERIORS), the day of creation in Genesis 1 (CREATION), or a great moment with its own painting (STORIES). Shown on the Atlas too, while the reading plays. Chapter as \"Jonah 1\" (OSIS book), at as \"4-16\". Draft: each book run adds its own as it goes, next to its sounds in data/audio/beds.json.",
   "status": "draft",
   "chapters": {
     "Gen 1": [
-      { "at": "3-5", "scene": "creation-light" },
-      { "at": "6-8", "scene": "creation-sky" },
-      { "at": "9-13", "scene": "creation-land" },
-      { "at": "14-19", "scene": "creation-lights" },
-      { "at": "20-23", "scene": "creation-creatures" },
-      { "at": "24-31", "scene": "creation-animals" }
+      {
+        "at": "3-5",
+        "scene": "creation-light"
+      },
+      {
+        "at": "6-8",
+        "scene": "creation-sky"
+      },
+      {
+        "at": "9-13",
+        "scene": "creation-land"
+      },
+      {
+        "at": "14-19",
+        "scene": "creation-lights"
+      },
+      {
+        "at": "20-23",
+        "scene": "creation-creatures"
+      },
+      {
+        "at": "24-25",
+        "scene": "creation-animals"
+      },
+      {
+        "at": "26-31",
+        "scene": "creation-people"
+      }
     ],
-    "Gen 18": [{ "at": "1-15", "scene": "interior-tent" }],
-    "Gen 41": [{ "at": "14-45", "scene": "interior-egyptian-court" }],
-    "Exod 40": [{ "at": "17-38", "scene": "interior-tabernacle" }],
-    "Josh 2": [{ "at": "1-21", "scene": "interior-house" }],
-    "1Kgs 8": [{ "at": "1-66", "scene": "interior-temple-solomon" }],
-    "Jer 38": [{ "at": "6-13", "scene": "interior-prison" }],
-    "Esth 5": [{ "at": "1-8", "scene": "interior-palace" }],
-    "Dan 5": [{ "at": "1-30", "scene": "interior-palace" }],
-    "Mark 14": [{ "at": "17-26", "scene": "interior-upper-room" }],
-    "Luke 2": [{ "at": "41-51", "scene": "interior-temple-herod" }],
-    "Luke 4": [{ "at": "16-28", "scene": "interior-synagogue" }],
-    "Acts 2": [{ "at": "1-4", "scene": "interior-upper-room" }],
-    "Acts 16": [{ "at": "23-30", "scene": "interior-prison" }]
+    "Gen 18": [
+      {
+        "at": "1-15",
+        "scene": "interior-tent"
+      }
+    ],
+    "Gen 41": [
+      {
+        "at": "14-45",
+        "scene": "interior-egyptian-court"
+      }
+    ],
+    "Exod 40": [
+      {
+        "at": "17-38",
+        "scene": "interior-tabernacle"
+      }
+    ],
+    "Josh 2": [
+      {
+        "at": "1-21",
+        "scene": "interior-house"
+      }
+    ],
+    "1Kgs 8": [
+      {
+        "at": "1-66",
+        "scene": "interior-temple-solomon"
+      }
+    ],
+    "Jer 38": [
+      {
+        "at": "6-13",
+        "scene": "interior-prison"
+      }
+    ],
+    "Esth 5": [
+      {
+        "at": "1-8",
+        "scene": "interior-palace"
+      }
+    ],
+    "Dan 5": [
+      {
+        "at": "1-30",
+        "scene": "interior-palace"
+      }
+    ],
+    "Mark 14": [
+      {
+        "at": "17-26",
+        "scene": "interior-upper-room"
+      },
+      {
+        "at": "32-52",
+        "scene": "story-gethsemane"
+      }
+    ],
+    "Luke 2": [
+      {
+        "at": "8-20",
+        "scene": "story-bethlehem"
+      },
+      {
+        "at": "41-51",
+        "scene": "interior-temple-herod"
+      }
+    ],
+    "Luke 4": [
+      {
+        "at": "16-28",
+        "scene": "interior-synagogue"
+      }
+    ],
+    "Acts 2": [
+      {
+        "at": "1-4",
+        "scene": "interior-upper-room"
+      },
+      {
+        "at": "5-41",
+        "scene": "story-pentecost"
+      }
+    ],
+    "Acts 16": [
+      {
+        "at": "23-30",
+        "scene": "interior-prison"
+      }
+    ],
+    "Gen 2": [
+      {
+        "at": "4-6",
+        "scene": "creation-land"
+      },
+      {
+        "at": "7",
+        "scene": "creation-hand"
+      },
+      {
+        "at": "8-25",
+        "scene": "story-eden"
+      }
+    ],
+    "Gen 3": [
+      {
+        "at": "1-24",
+        "scene": "story-eden"
+      }
+    ],
+    "Gen 7": [
+      {
+        "at": "1-24",
+        "scene": "story-flood"
+      }
+    ],
+    "Gen 8": [
+      {
+        "at": "1-14",
+        "scene": "story-flood"
+      },
+      {
+        "at": "15-22",
+        "scene": "story-ark-rest"
+      }
+    ],
+    "Gen 9": [
+      {
+        "at": "8-17",
+        "scene": "story-ark-rest"
+      }
+    ],
+    "Gen 11": [
+      {
+        "at": "1-9",
+        "scene": "story-babel"
+      }
+    ],
+    "Gen 22": [
+      {
+        "at": "1-19",
+        "scene": "story-moriah"
+      }
+    ],
+    "Gen 24": [
+      {
+        "at": "10-27",
+        "scene": "story-well"
+      }
+    ],
+    "Gen 28": [
+      {
+        "at": "10-22",
+        "scene": "story-ladder"
+      }
+    ],
+    "Gen 29": [
+      {
+        "at": "1-14",
+        "scene": "story-well"
+      }
+    ],
+    "Exod 3": [
+      {
+        "at": "1-22",
+        "scene": "story-bush"
+      }
+    ],
+    "Exod 4": [
+      {
+        "at": "1-17",
+        "scene": "story-bush"
+      }
+    ],
+    "Exod 12": [
+      {
+        "at": "1-30",
+        "scene": "story-passover"
+      }
+    ],
+    "Exod 14": [
+      {
+        "at": "15-31",
+        "scene": "story-red-sea"
+      }
+    ],
+    "Exod 19": [
+      {
+        "at": "16-25",
+        "scene": "story-sinai"
+      }
+    ],
+    "Exod 20": [
+      {
+        "at": "18-21",
+        "scene": "story-sinai"
+      }
+    ],
+    "Exod 24": [
+      {
+        "at": "15-18",
+        "scene": "story-sinai"
+      }
+    ],
+    "Josh 6": [
+      {
+        "at": "1-27",
+        "scene": "story-jericho"
+      }
+    ],
+    "1Sam 17": [
+      {
+        "at": "1-54",
+        "scene": "story-elah"
+      }
+    ],
+    "1Kgs 18": [
+      {
+        "at": "20-46",
+        "scene": "story-carmel"
+      }
+    ],
+    "Dan 3": [
+      {
+        "at": "8-30",
+        "scene": "story-furnace"
+      }
+    ],
+    "Dan 6": [
+      {
+        "at": "16-24",
+        "scene": "story-lions"
+      }
+    ],
+    "Ps 23": [
+      {
+        "at": "1-6",
+        "scene": "story-pasture"
+      }
+    ],
+    "Matt 3": [
+      {
+        "at": "13-17",
+        "scene": "story-jordan"
+      }
+    ],
+    "Mark 1": [
+      {
+        "at": "9-11",
+        "scene": "story-jordan"
+      },
+      {
+        "at": "16-20",
+        "scene": "story-galilee"
+      }
+    ],
+    "Luke 3": [
+      {
+        "at": "21-22",
+        "scene": "story-jordan"
+      }
+    ],
+    "Matt 4": [
+      {
+        "at": "18-22",
+        "scene": "story-galilee"
+      }
+    ],
+    "Luke 5": [
+      {
+        "at": "1-11",
+        "scene": "story-galilee"
+      }
+    ],
+    "John 21": [
+      {
+        "at": "1-14",
+        "scene": "story-galilee"
+      }
+    ],
+    "Matt 5": [
+      {
+        "at": "1-48",
+        "scene": "story-mount"
+      }
+    ],
+    "Matt 6": [
+      {
+        "at": "1-34",
+        "scene": "story-mount"
+      }
+    ],
+    "Matt 7": [
+      {
+        "at": "1-29",
+        "scene": "story-mount"
+      }
+    ],
+    "Matt 21": [
+      {
+        "at": "1-11",
+        "scene": "story-entry"
+      }
+    ],
+    "Mark 11": [
+      {
+        "at": "1-11",
+        "scene": "story-entry"
+      }
+    ],
+    "Luke 19": [
+      {
+        "at": "28-40",
+        "scene": "story-entry"
+      }
+    ],
+    "John 12": [
+      {
+        "at": "12-19",
+        "scene": "story-entry"
+      }
+    ],
+    "Matt 26": [
+      {
+        "at": "36-56",
+        "scene": "story-gethsemane"
+      }
+    ],
+    "Luke 22": [
+      {
+        "at": "39-53",
+        "scene": "story-gethsemane"
+      }
+    ],
+    "John 18": [
+      {
+        "at": "1-11",
+        "scene": "story-gethsemane"
+      }
+    ],
+    "Matt 27": [
+      {
+        "at": "33-56",
+        "scene": "story-golgotha"
+      }
+    ],
+    "Mark 15": [
+      {
+        "at": "22-41",
+        "scene": "story-golgotha"
+      }
+    ],
+    "Luke 23": [
+      {
+        "at": "33-49",
+        "scene": "story-golgotha"
+      }
+    ],
+    "John 19": [
+      {
+        "at": "17-37",
+        "scene": "story-golgotha"
+      }
+    ],
+    "Matt 28": [
+      {
+        "at": "1-10",
+        "scene": "story-tomb"
+      }
+    ],
+    "Mark 16": [
+      {
+        "at": "1-8",
+        "scene": "story-tomb"
+      }
+    ],
+    "Luke 24": [
+      {
+        "at": "1-12",
+        "scene": "story-tomb"
+      }
+    ],
+    "John 20": [
+      {
+        "at": "1-18",
+        "scene": "story-tomb"
+      }
+    ],
+    "Acts 9": [
+      {
+        "at": "1-9",
+        "scene": "story-damascus"
+      }
+    ],
+    "Acts 22": [
+      {
+        "at": "6-11",
+        "scene": "story-damascus"
+      }
+    ],
+    "Acts 26": [
+      {
+        "at": "12-18",
+        "scene": "story-damascus"
+      }
+    ],
+    "Acts 27": [
+      {
+        "at": "27-44",
+        "scene": "story-shipwreck"
+      }
+    ],
+    "Rev 21": [
+      {
+        "at": "1-27",
+        "scene": "story-new-jerusalem"
+      }
+    ],
+    "Rev 22": [
+      {
+        "at": "1-5",
+        "scene": "story-new-jerusalem"
+      }
+    ]
   }
 }
