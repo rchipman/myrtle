@@ -1,0 +1,76 @@
+{
+  "cues": [
+    {
+      "at": "1",
+      "to": "word:dispersion"
+    },
+    {
+      "at": "1",
+      "to": "name:peter"
+    },
+    {
+      "at": "1-2",
+      "to": "idea:exiles-and-strangers"
+    },
+    {
+      "at": "3",
+      "to": "word:new-birth"
+    },
+    {
+      "at": "7",
+      "to": "word:refiner"
+    },
+    {
+      "at": "3-12",
+      "to": "idea:a-living-hope"
+    },
+    {
+      "at": "16",
+      "to": "thing",
+      "title": "Be holy",
+      "text": "Peter quotes a command God gives Israel several times in Leviticus (11:44 and 19:2). Peter applies it to a mostly Gentile church."
+    },
+    {
+      "at": "17",
+      "to": "word:foreigner"
+    },
+    {
+      "at": "13-21",
+      "to": "idea:exiles-and-strangers"
+    },
+    {
+      "at": "23",
+      "to": "word:new-birth"
+    },
+    {
+      "at": "22-25",
+      "to": "idea:a-living-hope"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-2",
+      "title": "Peter greets the scattered",
+      "summary": "Peter writes to believers scattered across five regions of Asia Minor, in today's Turkey. He calls them God's chosen exiles, to remind them they belong to God even where they live as strangers.",
+      "cast": ["peter", "jesus"]
+    },
+    {
+      "at": "3-12",
+      "title": "Born again to a living hope",
+      "summary": "Peter praises God for giving the readers new birth through Jesus' resurrection. Their trials are real, but they test faith as fire tests gold, and the old prophets longed to see what they now have.",
+      "cast": ["peter", "jesus"]
+    },
+    {
+      "at": "13-25",
+      "title": "Be holy",
+      "summary": "Peter tells the readers to live holy lives during their short stay as foreigners, since Christ's blood bought them out of empty ways. They must love one another deeply, because God's word lasts forever.",
+      "cast": ["peter", "jesus"],
+      "notes": [
+        {
+          "at": "19",
+          "text": "Peter calls Christ a lamb without blemish, the kind of animal Israel offered in sacrifice and at Passover."
+        }
+      ]
+    }
+  ]
+}

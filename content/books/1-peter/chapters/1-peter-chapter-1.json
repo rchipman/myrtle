@@ -1,0 +1,37 @@
+{
+  "id": "1-peter-chapter-1",
+  "book": "1-peter",
+  "chapter": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "How does Peter say his readers' inheritance is described?",
+      "choices": [
+        "Imperishable, undefiled and unfading",
+        "Hidden, buried and lost",
+        "Large, golden and shining",
+        "Earned, saved and stored"
+      ],
+      "answer": 0,
+      "explanation": "“Into an inheritance that is imperishable, undefiled, and unfading.”",
+      "ref": "1Pet 1:4"
+    },
+    {
+      "id": "q2",
+      "prompt": "Though they have not seen Jesus, what do the readers do?",
+      "choices": ["Love him", "Doubt him", "Forget him", "Fear him"],
+      "answer": 0,
+      "explanation": "“Though you have not seen Him, you love Him.”",
+      "ref": "1Pet 1:8"
+    },
+    {
+      "id": "q3",
+      "prompt": "What does Peter compare all flesh to?",
+      "choices": ["Dust", "Smoke", "Stone", "Grass"],
+      "answer": 3,
+      "explanation": "“All flesh is like grass.”",
+      "ref": "1Pet 1:24"
+    }
+  ],
+  "status": "draft"
+}

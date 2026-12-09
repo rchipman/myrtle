@@ -1,0 +1,46 @@
+{
+  "kind": "place",
+  "id": "bithynia",
+  "name": "Bithynia",
+  "say": {
+    "respell": "bih-THIN-ee-uh"
+  },
+  "original": {
+    "lang": "greek",
+    "text": "Βιθυνία",
+    "translit": "Bithynia"
+  },
+  "placeholder": "place-roman",
+  "summary": "A region on the northwest coast of Asia Minor, by the Black Sea, in today's Turkey. The Spirit kept Paul from going there, but 1 Peter is addressed to believers there.",
+  "claims": [
+    {
+      "text": "Paul and his companions tried to enter Bithynia, but the Spirit of Jesus did not permit them.",
+      "certainty": "scripture",
+      "refs": ["Acts 16:7"]
+    },
+    {
+      "text": "1 Peter is addressed to exiles scattered throughout Pontus, Galatia, Cappadocia, Asia and Bithynia.",
+      "certainty": "scripture",
+      "refs": ["1Pet 1:1"]
+    },
+    {
+      "text": "King Nicomedes IV left Bithynia to Rome in his will in 74 BC. About 112, its governor Pliny the Younger wrote to the emperor Trajan asking how to deal with Christians there.",
+      "certainty": "consensus",
+      "sources": [
+        "wikipedia-bithynia-and-pontus",
+        "wikipedia-pliny-the-younger-on-christians"
+      ]
+    }
+  ],
+  "tags": {
+    "passages": ["Acts 16:7", "1Pet 1:1"],
+    "people": ["paul", "peter"]
+  },
+  "location": {
+    "lat": 40.5,
+    "lon": 31.0,
+    "confidence": "certain",
+    "sources": ["openbible-geocoding"]
+  },
+  "status": "draft"
+}

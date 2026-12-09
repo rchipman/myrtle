@@ -1,0 +1,64 @@
+{
+  "cues": [
+    {
+      "at": "1",
+      "to": "word:elder"
+    },
+    {
+      "at": "4",
+      "to": "word:crown-of-righteousness"
+    },
+    {
+      "at": "8",
+      "to": "thing",
+      "title": "Adversary",
+      "text": "The Greek word antidikos means an opponent in a lawsuit. Peter pictures the devil as an accuser and a hunting lion."
+    },
+    {
+      "at": "12",
+      "to": "name:silas"
+    },
+    {
+      "at": "12",
+      "to": "word:secretary"
+    },
+    {
+      "at": "13",
+      "to": "name:mark"
+    },
+    {
+      "at": "14",
+      "to": "word:holy-kiss"
+    },
+    {
+      "at": "1-14",
+      "to": "idea:clothed-in-humility"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-4",
+      "title": "Shepherd the flock",
+      "summary": "Writing as a fellow elder and witness of Christ's sufferings, Peter tells the church leaders to care for God's people willingly and humbly, as shepherds under Christ, the Chief Shepherd.",
+      "cast": ["peter", "jesus"]
+    },
+    {
+      "at": "5-11",
+      "title": "The roaring lion",
+      "summary": "Peter tells everyone to put on humility and cast their worries on God. He warns that the devil prowls like a roaring lion, and promises that God will restore them after a little while.",
+      "cast": ["peter"]
+    },
+    {
+      "at": "12-14",
+      "title": "Greetings from Babylon",
+      "summary": "Peter closes by naming Silvanus, through whom he wrote, and sends greetings from the church in Babylon, which most read as Rome, and from Mark, whom he calls his son.",
+      "cast": ["peter", "silas", "mark"],
+      "notes": [
+        {
+          "at": "13",
+          "text": "Eusebius, about 325, passed on a report that Peter wrote from Rome and called it Babylon “by a figure.”"
+        }
+      ]
+    }
+  ]
+}

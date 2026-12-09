@@ -1,0 +1,24 @@
+{
+  "book": "1-peter",
+  "chapter": 3,
+  "quotes": [
+    {
+      "id": "q1",
+      "from": [10, 5],
+      "to": [12, 145],
+      "text": "“Whoever would love life and see good days must keep his tongue from evil and his lips from deceitful speech. He must turn from evil and do good; he must seek peace and pursue it. For the eyes of the Lord are on the righteous, and His ears are inclined to their prayer. But the face of the Lord is against those who do evil.”",
+      "checked": true,
+      "label": "Scripture",
+      "note": "Psalm 34:12-16."
+    },
+    {
+      "id": "q2",
+      "from": [14, 66],
+      "to": [14, 113],
+      "text": "“Do not fear what they fear; do not be shaken.”",
+      "checked": true,
+      "who": "lord",
+      "note": "Isaiah 8:12, the Lord's words to Isaiah."
+    }
+  ]
+}

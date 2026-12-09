@@ -30,11 +30,30 @@
       "text": "Papias, quoted by Eusebius, says Mark was Peter's interpreter and wrote down what he remembered.",
       "certainty": "tradition",
       "sources": ["eusebius-church-history-3"]
+    },
+    {
+      "text": "A letter that opens “Peter, an apostle of Jesus Christ” calls its writer a fellow elder and a witness of Christ's sufferings, and sends greetings from “Babylon.” Whether the apostle wrote it himself is debated.",
+      "certainty": "debated",
+      "refs": ["1Pet 1:1", "1Pet 5:1", "1Pet 5:13"],
+      "sources": ["wikipedia-first-epistle-of-peter"],
+      "positions": [
+        {
+          "label": "Peter wrote it",
+          "text": "The letter names Peter, early writers accepted it as his, and some scholars, such as Karen Jobes, lean toward Peter as the author, perhaps helped by Silvanus.",
+          "sources": ["wikipedia-first-epistle-of-peter"]
+        },
+        {
+          "label": "Written in Peter's name",
+          "text": "Most scholars think it comes from Christians at Rome who carried on Peter's teaching after his death, pointing to its polished Greek.",
+          "sources": ["wikipedia-first-epistle-of-peter"]
+        }
+      ]
     }
   ],
   "tags": {
-    "passages": ["Mark 1:16-18", "Mark 8:27-33"],
-    "people": ["jesus", "john-mark"]
+    "passages": ["Mark 1:16-18", "Mark 8:27-33", "1Pet 1:1", "1Pet 5:1"],
+    "people": ["jesus", "john-mark", "silas"],
+    "places": ["babylon", "rome"]
   },
   "status": "draft"
 }

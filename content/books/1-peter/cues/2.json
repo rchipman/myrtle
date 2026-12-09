@@ -1,0 +1,58 @@
+{
+  "cues": [
+    {
+      "at": "6-7",
+      "to": "word:cornerstone"
+    },
+    {
+      "at": "1-10",
+      "to": "idea:living-stones"
+    },
+    {
+      "at": "11",
+      "to": "word:foreigner"
+    },
+    {
+      "at": "11-12",
+      "to": "idea:exiles-and-strangers"
+    },
+    {
+      "at": "13-20",
+      "to": "idea:doing-good-among-outsiders"
+    },
+    {
+      "at": "25",
+      "to": "word:overseer"
+    },
+    {
+      "at": "21-25",
+      "to": "idea:suffering-like-christ"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-10",
+      "title": "Living stones",
+      "summary": "Peter tells the readers to grow like newborns on spiritual milk. Jesus is the living stone that people rejected and God chose, and believers are being built on him into God's house, a royal priesthood.",
+      "cast": ["peter", "jesus"]
+    },
+    {
+      "at": "11-17",
+      "title": "Honor the king",
+      "summary": "Peter urges the readers, as foreigners and exiles, to live so well that neighbors who slander them see their good deeds. They are to respect the emperor and his governors, fearing God and honoring the king.",
+      "cast": ["peter"]
+    },
+    {
+      "at": "18-25",
+      "title": "In his steps",
+      "summary": "Peter tells household slaves to bear even unjust suffering. He points them to Christ, who suffered without sin or threats and bore our sins on the cross, in words taken from Isaiah's suffering servant.",
+      "cast": ["peter", "jesus"],
+      "notes": [
+        {
+          "at": "24",
+          "text": "“The tree” is an old way of naming the cross, used also in Acts 5:30 and Galatians 3:13."
+        }
+      ]
+    }
+  ]
+}

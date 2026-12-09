@@ -1,0 +1,24 @@
+{
+  "book": "1-peter",
+  "chapter": 1,
+  "quotes": [
+    {
+      "id": "q1",
+      "from": [16, 19],
+      "to": [16, 48],
+      "text": "“Be holy, because I am holy.”",
+      "checked": true,
+      "who": "lord",
+      "note": "Leviticus 11:44 and 19:2."
+    },
+    {
+      "id": "q2",
+      "from": [24, 5],
+      "to": [25, 41],
+      "text": "“All flesh is like grass, and all its glory like the flowers of the field; the grass withers and the flowers fall, but the word of the Lord stands forever.”",
+      "checked": true,
+      "label": "Scripture",
+      "note": "Isaiah 40:6-8."
+    }
+  ]
+}

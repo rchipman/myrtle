@@ -11147,6 +11147,150 @@
         "src": "/art/world/pomponius-mela-describes-the-world.webp",
         "status": "draft"
       }
+    },
+    {
+      "id": "nero-makes-pontus-a-province",
+      "title": "Pontus becomes a Roman province",
+      "year": {
+        "from": 62,
+        "to": 62,
+        "certainty": "consensus",
+        "sources": ["wikipedia-polemon-ii-of-pontus", "wikipedia-pontus-region"]
+      },
+      "about": false,
+      "region": "Asia Minor",
+      "location": {
+        "place": "Pontus, northern Turkey",
+        "lat": 40.68,
+        "lon": 37.83,
+        "confidence": "approximate"
+      },
+      "claim": {
+        "text": "In 62, Nero persuaded Polemon II, the last king of Pontus, to give up his throne, and his kingdom on the Black Sea became part of a Roman province.",
+        "certainty": "consensus",
+        "sources": ["wikipedia-polemon-ii-of-pontus", "wikipedia-pontus-region"]
+      },
+      "detail": "Pontus is the first region named in 1 Peter. By the time the letter was read there, the old kingdom had become just another corner of Rome's empire, run by Roman officials. Believers there lived under the same governors Peter tells them to respect.",
+      "status": "draft",
+      "image": {
+        "alt": "A small silver coin showing the head of a king with a diadem.",
+        "title": "Coin of Polemon II, king of Pontus",
+        "credit": "Classical Numismatic Group, CC BY-SA 2.5, via Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Coin_of_Polemon_II.png",
+        "src": "/art/world/nero-makes-pontus-a-province.webp",
+        "status": "draft"
+      }
+    },
+    {
+      "id": "musonius-rufus-is-exiled-to-gyaros",
+      "title": "A philosopher on a bare island",
+      "year": {
+        "from": 65,
+        "to": 65,
+        "certainty": "consensus",
+        "sources": ["wikipedia-musonius-rufus", "wikipedia-gyaros"]
+      },
+      "about": false,
+      "region": "Greece",
+      "location": {
+        "place": "Gyaros, Cyclades, Greece",
+        "lat": 37.61,
+        "lon": 24.72,
+        "confidence": "approximate"
+      },
+      "claim": {
+        "text": "In 65, after a plot against Nero failed, the Stoic teacher Musonius Rufus was exiled to Gyaros, a barren island in the Aegean Sea.",
+        "certainty": "consensus",
+        "sources": ["wikipedia-musonius-rufus", "wikipedia-gyaros"]
+      },
+      "detail": "Musonius taught that women as well as men should study philosophy, and he honored marriage as the root of family and city life. His talks give a window into how Romans argued about marriage in the same years that 1 Peter and other letters gave their household rules.",
+      "status": "draft",
+      "image": {
+        "alt": "An aerial photo of a rocky, bare island in a blue sea.",
+        "title": "Aerial view of Gyaros, 2012",
+        "credit": "Olaf Tausch, CC BY 3.0, via Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gyaros_Luftbild_01.jpg",
+        "src": "/art/world/musonius-rufus-is-exiled-to-gyaros.webp",
+        "status": "draft"
+      }
+    },
+    {
+      "id": "dio-chrysostom-wanders-in-exile",
+      "title": "Dio of Prusa is banished",
+      "year": {
+        "from": 82,
+        "to": 96,
+        "certainty": "consensus",
+        "sources": ["wikipedia-dio-chrysostom"]
+      },
+      "about": false,
+      "region": "Asia Minor",
+      "location": {
+        "place": "Bursa (ancient Prusa), Turkey",
+        "lat": 40.18,
+        "lon": 29.06,
+        "confidence": "approximate"
+      },
+      "claim": {
+        "text": "Dio, a famous speaker from Prusa in Bithynia, was banished by the emperor Domitian in 82 from Rome, Italy and his home province. He wandered as a poor traveler until Domitian died in 96.",
+        "certainty": "consensus",
+        "sources": ["wikipedia-dio-chrysostom"]
+      },
+      "detail": "Dio came from Bithynia, one of the regions 1 Peter addresses. He said he put on a beggar's clothes and wandered. Under the next emperor he came home to Prusa, and he was later nicknamed Chrysostom, golden mouth.",
+      "status": "draft",
+      "image": {
+        "alt": "A small old woodcut of a bearded man in a robe and hat, labeled with a name.",
+        "title": "Imagined portrait of Dio, from the Nuremberg Chronicle, 1493",
+        "credit": "Metropolitan Museum of Art, CC0, via Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dio_Chrysostomus.jpg",
+        "src": "/art/world/dio-chrysostom-wanders-in-exile.webp",
+        "status": "draft"
+      }
+    },
+    {
+      "id": "domitian-called-lord-and-god",
+      "title": "“Lord and god”",
+      "year": {
+        "from": 81,
+        "to": 96,
+        "certainty": "consensus",
+        "sources": ["wikipedia-domitian"]
+      },
+      "about": false,
+      "region": "Italy",
+      "location": {
+        "place": "Rome, Italy",
+        "lat": 41.89,
+        "lon": 12.49,
+        "confidence": "approximate"
+      },
+      "claim": {
+        "text": "Domitian ruled as emperor from 81 to 96. Roman writers after his death, Suetonius and Cassius Dio, said he demanded to be called “lord and god,” but some historians think flatterers used the title and that he never adopted it.",
+        "certainty": "debated",
+        "sources": ["wikipedia-domitian"],
+        "positions": [
+          {
+            "label": "He demanded it",
+            "text": "Suetonius and Cassius Dio, writing after his death, say Domitian officially took the title “lord and god.”",
+            "sources": ["wikipedia-domitian"]
+          },
+          {
+            "label": "Flatterers used it",
+            "text": "Historians such as Brian Jones note that he issued no documents or coins with the title, and think courtiers used it to flatter him.",
+            "sources": ["wikipedia-domitian"]
+          }
+        ]
+      },
+      "detail": "Some scholars date 1 Peter to Domitian's reign and link its talk of a “fiery trial” to him. Others see no sign of an official campaign against Christians in those years. His title is still debated, and no coin of his uses it.",
+      "status": "draft",
+      "image": {
+        "alt": "A marble bust of a Roman emperor with curly hair.",
+        "title": "Bust of Domitian, Capitoline Museums, Rome",
+        "credit": "Photo by Jastrow, public domain, via Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bust_Domitian_Musei_Capitolini_MC1156.jpg",
+        "src": "/art/world/domitian-called-lord-and-god.webp",
+        "status": "draft"
+      }
     }
   ]
 }

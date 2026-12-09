@@ -1,0 +1,148 @@
+{
+  "book": "1-peter",
+  "status": "draft",
+  "intro": "1 Peter was quoted early and accepted almost everywhere. One short passage, about Christ preaching to the spirits in prison, has shaped creeds, icons and long debates. Here is how the letter has been read.",
+  "entries": [
+    {
+      "id": "polycarp-echoes-peter",
+      "era": "Apostolic fathers",
+      "date": "about 110 to 140",
+      "who": "Polycarp of Smyrna",
+      "tradition": "Other",
+      "text": "Polycarp, bishop of Smyrna, wrote to the church at Philippi in the early 100s. He describes Christ in words taken from 1 Peter 2:22 and 2:24, one of the earliest signs that the letter was being read.",
+      "quote": {
+        "text": "Jesus Christ, who bore our sins in His own body on the tree, who did no sin, neither was guile found in His mouth",
+        "source": "polycarp-to-the-philippians",
+        "where": "Letter to the Philippians, chapter 8"
+      },
+      "sources": [
+        "polycarp-to-the-philippians",
+        "wikipedia-first-epistle-of-peter"
+      ]
+    },
+    {
+      "id": "melito-descent",
+      "era": "Church fathers",
+      "date": "about 160 to 180",
+      "who": "Melito of Sardis",
+      "tradition": "Other",
+      "text": "Melito, bishop of Sardis in Asia, one of the regions 1 Peter addresses, preached on Christ's descent to the dead in his sermons for Passover and Holy Saturday. He was among the first of many early teachers who wrote of the harrowing of hell.",
+      "sources": ["wikipedia-harrowing-of-hell"]
+    },
+    {
+      "id": "eusebius-babylon-is-rome",
+      "era": "Church fathers",
+      "date": "about 325",
+      "who": "Eusebius of Caesarea",
+      "tradition": "Other",
+      "text": "Eusebius passed on a report from Clement of Alexandria and Papias that Peter wrote this letter in Rome and called the city Babylon. Most readers since have followed him.",
+      "quote": {
+        "text": "Peter makes mention of Mark in his first epistle which they say that he wrote in Rome itself, as is indicated by him, when he calls the city, by a figure, Babylon",
+        "source": "eusebius-church-history-2",
+        "where": "Church History, book 2, chapter 15"
+      },
+      "sources": ["eusebius-church-history-2", "wikipedia-saint-peter"]
+    },
+    {
+      "id": "eusebius-accepted",
+      "era": "Church fathers",
+      "date": "about 325",
+      "who": "Eusebius of Caesarea",
+      "tradition": "Other",
+      "text": "When Eusebius sorted the books that churches read, he set 1 Peter among those accepted by all. He treated 2 Peter very differently, as a disputed letter.",
+      "quote": {
+        "text": "One epistle of Peter, that called the first, is acknowledged as genuine. And this the ancient elders used freely in their own writings as an undisputed work.",
+        "source": "eusebius-church-history-3",
+        "where": "Church History, book 3, chapter 3"
+      },
+      "sources": ["eusebius-church-history-3", "wikipedia-antilegomena"]
+    },
+    {
+      "id": "rufinus-descent-in-the-creed",
+      "era": "Church fathers",
+      "date": "about 400",
+      "who": "Rufinus of Aquileia",
+      "tradition": "Catholic",
+      "text": "The words “he descended into hell” first appear in the creed of Aquileia, recorded by Rufinus, who died in 411. The line later became part of the Apostles' Creed, still said in many churches. Readers link it to 1 Peter 3:19 and 4:6.",
+      "sources": ["wikipedia-apostles-creed", "wikipedia-harrowing-of-hell"]
+    },
+    {
+      "id": "augustine-preaching-through-noah",
+      "era": "Church fathers",
+      "date": "about 414",
+      "who": "Augustine of Hippo",
+      "tradition": "Catholic",
+      "text": "Augustine admitted the passage troubled him. In a long letter to Evodius he argued that Christ, in the Spirit, preached through Noah to the unbelievers of Noah's own day. Thomas Aquinas later followed this reading.",
+      "quote": {
+        "text": "the building of the ark was itself in a certain sense a preaching of mercy",
+        "source": "augustine-letter-164",
+        "where": "Letter 164, to Evodius"
+      },
+      "sources": ["augustine-letter-164", "wikipedia-spirits-in-prison"]
+    },
+    {
+      "id": "anastasis-icon",
+      "era": "Byzantine",
+      "date": "about 700 onward",
+      "who": "Eastern Christian artists",
+      "tradition": "Orthodox",
+      "text": "Byzantine artists pictured Christ's descent as the Anastasis, Greek for resurrection: Christ breaking the gates of the dead and raising Adam and Eve. It is still the icon of Holy Saturday in Orthodox churches.",
+      "sources": ["wikipedia-harrowing-of-hell"]
+    },
+    {
+      "id": "luther-the-true-kernel",
+      "era": "Reformation",
+      "date": "about 1522",
+      "who": "Martin Luther",
+      "tradition": "Protestant",
+      "text": "Luther wrote a short preface for his German New Testament. In it he named the books he saw as its heart: John's Gospel, Paul's letters and 1 Peter. He said every Christian should read these first.",
+      "quote": {
+        "text": "these are the books which show to thee Christ, and teach everything that is necessary and blessed for thee to know",
+        "source": "wikipedia-luthers-canon",
+        "where": "Preface to the New Testament, 1522"
+      },
+      "sources": ["wikipedia-luthers-canon"]
+    },
+    {
+      "id": "calvin-the-descent",
+      "era": "Reformation",
+      "date": "about 1559",
+      "who": "John Calvin",
+      "tradition": "Protestant",
+      "text": "Calvin kept the creed's line about the descent but read it as part of Christ's suffering for us. He rejected the idea that Christ went to free prisoners from the realm of the dead.",
+      "quote": {
+        "text": "if it is left out, much of the benefit of Christ’s death will be lost",
+        "source": "wikipedia-harrowing-of-hell",
+        "where": "Institutes of the Christian Religion, book 2"
+      },
+      "sources": ["wikipedia-harrowing-of-hell", "wikipedia-john-calvin"]
+    },
+    {
+      "id": "bellarmine-release",
+      "era": "Counter-Reformation",
+      "date": "about 1586",
+      "who": "Robert Bellarmine",
+      "tradition": "Catholic",
+      "text": "The Jesuit scholar Robert Bellarmine read the spirits in prison as people who repented just before the flood. On his view, Christ released them from purgatory into heaven. Some later Catholic commentators followed him.",
+      "sources": ["wikipedia-spirits-in-prison"]
+    },
+    {
+      "id": "selwyn-fallen-angels",
+      "era": "Twentieth century",
+      "date": "about 1946",
+      "who": "Edward Selwyn",
+      "tradition": "Other",
+      "text": "Friedrich Spitta had suggested in 1890 that the spirits were the fallen angels of Genesis 6, known from the Book of Enoch. Edward Selwyn's commentary of 1946 made this reading widely accepted among scholars.",
+      "sources": ["wikipedia-spirits-in-prison", "wikipedia-book-of-enoch"]
+    },
+    {
+      "id": "elliott-strangers",
+      "era": "Modern scholarship",
+      "date": "about 2000",
+      "who": "John H. Elliott",
+      "tradition": "Critical",
+      "text": "John Elliott read the letter's suffering as social and verbal, the slander of neighbors rather than Roman law. He also argued that “through Silvanus” names the letter's carrier, not its writer.",
+      "sources": ["wikipedia-first-epistle-of-peter"]
+    }
+  ]
+}

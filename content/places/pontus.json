@@ -1,0 +1,47 @@
+{
+  "kind": "place",
+  "id": "pontus",
+  "name": "Pontus",
+  "say": {
+    "respell": "PON-tus"
+  },
+  "original": {
+    "lang": "greek",
+    "text": "Πόντος",
+    "translit": "Pontus"
+  },
+  "placeholder": "place-roman",
+  "summary": "A region on the southern shore of the Black Sea, in today's northern Turkey. Jews from Pontus heard Peter at Pentecost, and 1 Peter is addressed to believers there.",
+  "claims": [
+    {
+      "text": "Visitors from Pontus were in Jerusalem at Pentecost, and Aquila, Paul's fellow tentmaker, was a native of Pontus.",
+      "certainty": "scripture",
+      "refs": ["Acts 2:9", "Acts 18:2"]
+    },
+    {
+      "text": "1 Peter is addressed to God's elect, exiles scattered throughout Pontus, Galatia, Cappadocia, Asia and Bithynia.",
+      "certainty": "scripture",
+      "refs": ["1Pet 1:1"]
+    },
+    {
+      "text": "Pontus takes its name from the Greek word for sea. Its western part was joined to Bithynia as one Roman province, and in 62 Nero made the eastern kingdom of Pontus a Roman province too.",
+      "certainty": "consensus",
+      "sources": [
+        "wikipedia-pontus-region",
+        "wikipedia-bithynia-and-pontus",
+        "wikipedia-polemon-ii-of-pontus"
+      ]
+    }
+  ],
+  "tags": {
+    "passages": ["Acts 2:9", "Acts 18:2", "1Pet 1:1"],
+    "people": ["peter"]
+  },
+  "location": {
+    "lat": 40.68,
+    "lon": 37.83,
+    "confidence": "certain",
+    "sources": ["openbible-geocoding"]
+  },
+  "status": "draft"
+}

@@ -1,0 +1,54 @@
+{
+  "id": "a-living-hope-quiz",
+  "idea": "a-living-hope",
+  "book": "1-peter",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Through what has God given believers new birth into a living hope?",
+      "choices": [
+        "The resurrection of Jesus Christ",
+        "The law of Moses",
+        "The temple in Jerusalem",
+        "The gift of tongues"
+      ],
+      "answer": 0,
+      "explanation": "“He has given us new birth into a living hope through the resurrection of Jesus Christ from the dead.”",
+      "ref": "1Pet 1:3",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What does Peter say is refined by fire, though it perishes?",
+      "choices": ["Silver", "Bronze", "Clay", "Gold"],
+      "answer": 3,
+      "explanation": "“More precious than gold, which perishes even though refined by fire.”",
+      "ref": "1Pet 1:7",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "Who, Peter says, long to look into these things?",
+      "choices": ["Kings", "Angels", "Priests", "Philosophers"],
+      "answer": 1,
+      "explanation": "“Even angels long to look into these things.”",
+      "ref": "1Pet 1:12",
+      "page": 3
+    },
+    {
+      "id": "q4",
+      "prompt": "What does Peter say stands forever?",
+      "choices": [
+        "The temple",
+        "The grass of the field",
+        "The word of the Lord",
+        "The city of Rome"
+      ],
+      "answer": 2,
+      "explanation": "“But the word of the Lord stands forever.”",
+      "ref": "1Pet 1:25",
+      "page": 4
+    }
+  ],
+  "status": "draft"
+}

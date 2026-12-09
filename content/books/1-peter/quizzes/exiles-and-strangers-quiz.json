@@ -1,0 +1,59 @@
+{
+  "id": "exiles-and-strangers-quiz",
+  "idea": "exiles-and-strangers",
+  "book": "1-peter",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Which of these regions is NOT named in the letter's opening?",
+      "choices": ["Pontus", "Cappadocia", "Egypt", "Bithynia"],
+      "answer": 2,
+      "explanation": "“Throughout Pontus, Galatia, Cappadocia, Asia, and Bithynia.”",
+      "ref": "1Pet 1:1",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What command does Peter quote from the law?",
+      "choices": [
+        "“Honor your father and mother.”",
+        "“Be holy, because I am holy.”",
+        "“Remember the Sabbath.”",
+        "“Do not covet.”"
+      ],
+      "answer": 1,
+      "explanation": "“For it is written: ‘Be holy, because I am holy.’”",
+      "ref": "1Pet 1:16",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "With what were the readers redeemed?",
+      "choices": [
+        "Silver and gold",
+        "The blood of bulls",
+        "Their own good works",
+        "The precious blood of Christ"
+      ],
+      "answer": 3,
+      "explanation": "“But with the precious blood of Christ, a lamb without blemish or spot.”",
+      "ref": "1Pet 1:19",
+      "page": 3
+    },
+    {
+      "id": "q4",
+      "prompt": "Why should believers live honorably among the Gentiles?",
+      "choices": [
+        "So they may see their good deeds and glorify God",
+        "So they will be rich",
+        "So they can rule over them",
+        "So they will avoid paying taxes"
+      ],
+      "answer": 0,
+      "explanation": "“They may see your good deeds and glorify God on the day He visits us.”",
+      "ref": "1Pet 2:12",
+      "page": 4
+    }
+  ],
+  "status": "draft"
+}

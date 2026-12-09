@@ -1,0 +1,42 @@
+{
+  "id": "1-peter-chapter-3",
+  "book": "1-peter",
+  "chapter": 3,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Where should a wife's beauty come from?",
+      "choices": [
+        "Braided hair",
+        "The inner disposition of her heart",
+        "Gold jewelry",
+        "Fine clothes"
+      ],
+      "answer": 1,
+      "explanation": "“But from the inner disposition of your heart.”",
+      "ref": "1Pet 3:4"
+    },
+    {
+      "id": "q2",
+      "prompt": "What should believers repay evil and insult with?",
+      "choices": ["Silence", "Anger", "Gifts", "Blessing"],
+      "answer": 3,
+      "explanation": "“Do not repay evil with evil or insult with insult, but with blessing.”",
+      "ref": "1Pet 3:9"
+    },
+    {
+      "id": "q3",
+      "prompt": "Where is Christ now, according to Peter?",
+      "choices": [
+        "At the right hand of God",
+        "In the tomb",
+        "In Galilee",
+        "In the temple"
+      ],
+      "answer": 0,
+      "explanation": "“Who has gone into heaven and is at the right hand of God.”",
+      "ref": "1Pet 3:22"
+    }
+  ],
+  "status": "draft"
+}

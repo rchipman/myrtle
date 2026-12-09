@@ -1,0 +1,160 @@
+{
+  "id": "1-peter",
+  "osis": "1Pet",
+  "title": "1 Peter",
+  "bigIdea": "A letter to believers who feel like strangers where they live. Born again to a living hope, they can do good, bear unfair suffering as Christ did, and stand firm.",
+  "genre": "letters",
+  "context": {
+    "author": {
+      "text": "The letter opens “Peter, an apostle of Jesus Christ,” and the writer calls himself a fellow elder and a witness of Christ's sufferings. He says he wrote “through Silvanus.” Early Christians accepted it as Peter's, but many modern scholars think it was written in his name after his death.",
+      "certainty": "debated",
+      "refs": ["1Pet 1:1", "1Pet 5:1", "1Pet 5:12"],
+      "sources": [
+        "wikipedia-first-epistle-of-peter",
+        "eusebius-church-history-3"
+      ],
+      "positions": [
+        {
+          "label": "Peter, with Silvanus's help",
+          "text": "Eusebius, about 325, said the first letter of Peter was accepted as genuine and used freely by the ancient elders. Scholars such as Karen Jobes lean toward Peter as the author. Some suggest he dictated it and Silvanus wrote it out in good Greek.",
+          "sources": [
+            "wikipedia-first-epistle-of-peter",
+            "eusebius-church-history-3"
+          ]
+        },
+        {
+          "label": "Silvanus carried it",
+          "text": "John Elliott argues that “through Silvanus” names the man who carried the letter, not a secretary who shaped its words.",
+          "sources": ["wikipedia-first-epistle-of-peter"]
+        },
+        {
+          "label": "Written in Peter's name",
+          "text": "Most scholars see the letter as coming from Christians at Rome who carried on Peter's teaching. They point to its educated Greek and its likeness to Paul's letters, and Bart Ehrman holds that Peter did not write it.",
+          "sources": ["wikipedia-first-epistle-of-peter"]
+        }
+      ]
+    },
+    "audience": {
+      "text": "The letter goes to “God's elect, exiles of the Dispersion” in five regions of Asia Minor: Pontus, Galatia, Cappadocia, Asia and Bithynia. Most of them seem to be Gentiles who once lived in “empty ways” handed down from their fathers. Now their neighbors find them strange.",
+      "certainty": "scripture",
+      "refs": ["1Pet 1:1", "1Pet 1:18", "1Pet 4:3-4"],
+      "sources": ["wikipedia-first-epistle-of-peter"]
+    },
+    "setting": {
+      "text": "The readers are mocked and accused as wrongdoers, and the writer expects a “fiery trial.” Scholars debate whether this means insults and social pressure from neighbors or official action by Roman authorities.",
+      "certainty": "debated",
+      "refs": ["1Pet 2:12", "1Pet 4:12-16"],
+      "sources": ["wikipedia-first-epistle-of-peter"],
+      "positions": [
+        {
+          "label": "Pressure from neighbors",
+          "text": "John Elliott reads the suffering as social: people speak against the believers and slander them. The letter tells readers to honor the emperor, which would be odd if the empire were hunting them.",
+          "sources": ["wikipedia-first-epistle-of-peter"]
+        },
+        {
+          "label": "Trouble with the authorities",
+          "text": "Others link it to Roman action. John Knox saw a point of contact between suffering “as a Christian” in 4:14-16 and Pliny's letter of about 112 asking whether to punish Christians for the name alone. Some point instead to the reign of Domitian.",
+          "sources": [
+            "wikipedia-first-epistle-of-peter",
+            "wikipedia-pliny-the-younger-on-christians"
+          ]
+        }
+      ]
+    },
+    "date": {
+      "text": "If Peter wrote it, it comes from the early 60s, before his death under Nero. If it was written in his name, most date it between about 70 and 100. The name “Babylon” for Rome seems to have come into use after Rome destroyed the temple in 70.",
+      "certainty": "debated",
+      "refs": ["1Pet 5:13"],
+      "sources": ["wikipedia-first-epistle-of-peter"],
+      "positions": [
+        {
+          "label": "Early 60s",
+          "text": "Readers who hold that Peter wrote it date it shortly before his death at Rome, often put in the mid-60s under Nero.",
+          "sources": [
+            "wikipedia-first-epistle-of-peter",
+            "wikipedia-saint-peter"
+          ]
+        },
+        {
+          "label": "Late first century",
+          "text": "Others date it to about 70 to 100, after the temple's fall, and some to the reign of Domitian, from 81 to 96.",
+          "sources": ["wikipedia-first-epistle-of-peter"]
+        }
+      ]
+    },
+    "manuscripts": {
+      "text": "Papyrus 72, from the 200s or 300s, holds the whole letter, and so does the Crosby–Schøyen Codex, a Coptic book from the 200s. Codex Sinaiticus and Codex Vaticanus, from the 300s, include it too. Polycarp of Smyrna was already quoting it in the early 100s.",
+      "certainty": "consensus",
+      "sources": [
+        "wikipedia-first-epistle-of-peter",
+        "wikipedia-codex-sinaiticus",
+        "wikipedia-codex-vaticanus",
+        "polycarp-to-the-philippians"
+      ]
+    }
+  },
+  "storyPlace": "early-church",
+  "readingMinutes": 15,
+  "arcs": [
+    {
+      "id": "a-living-hope",
+      "title": "A living hope",
+      "range": "1Pet 1:1-2:10",
+      "summary": "God has given the scattered believers new birth into a living hope. So they are to be holy, love one another and grow as living stones in God's house."
+    },
+    {
+      "id": "good-lives-among-outsiders",
+      "title": "Good lives among outsiders",
+      "range": "1Pet 2:11-3:12",
+      "summary": "As strangers in the world, believers are to live so well that their accusers see it. Peter speaks to citizens, slaves, wives and husbands, and to everyone."
+    },
+    {
+      "id": "suffering-and-glory",
+      "title": "Suffering and glory",
+      "range": "1Pet 3:13-4:19",
+      "summary": "Christ suffered for sins once for all and was raised. Those who suffer for doing good share in his sufferings, so they should not be surprised by the fiery trial."
+    },
+    {
+      "id": "the-chief-shepherd",
+      "title": "The chief shepherd",
+      "range": "1Pet 5:1-14",
+      "summary": "Elders are to shepherd God's flock willingly. Everyone is to be clothed in humility, cast their cares on God and stand firm against the devil, who prowls like a lion."
+    }
+  ],
+  "tags": {
+    "passages": ["1Pet 1-5"],
+    "people": [
+      "peter",
+      "jesus",
+      "silas",
+      "john-mark",
+      "sarah",
+      "abraham",
+      "noah"
+    ],
+    "places": [
+      "pontus",
+      "galatia",
+      "cappadocia",
+      "asia",
+      "bithynia",
+      "babylon",
+      "rome"
+    ],
+    "themes": [
+      "hope",
+      "righteousness",
+      "discipleship",
+      "faith",
+      "resurrection"
+    ],
+    "time": {
+      "from": 60,
+      "to": 100,
+      "certainty": "debated",
+      "sources": ["wikipedia-first-epistle-of-peter"],
+      "note": "The early 60s if Peter wrote it before his death; about 70 to 100 on the view that it was written in his name."
+    }
+  },
+  "status": "draft"
+}

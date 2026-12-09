@@ -1,0 +1,59 @@
+{
+  "id": "the-spirits-in-prison-quiz",
+  "idea": "the-spirits-in-prison",
+  "book": "1-peter",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "To whom did Christ go and preach, in the Spirit?",
+      "choices": [
+        "The priests in the temple",
+        "The elders of Babylon",
+        "The spirits in prison",
+        "The guards at the tomb"
+      ],
+      "answer": 2,
+      "explanation": "“In whom He also went and preached to the spirits in prison.”",
+      "ref": "1Pet 3:19",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "How many people were saved through water in the ark?",
+      "choices": ["Two", "Eight", "Seven", "Twelve"],
+      "answer": 1,
+      "explanation": "“In the ark a few people, only eight souls, were saved through water.”",
+      "ref": "1Pet 3:20",
+      "page": 1
+    },
+    {
+      "id": "q3",
+      "prompt": "What does Peter say the water of the flood symbolizes?",
+      "choices": [
+        "The Red Sea",
+        "The Jordan River",
+        "The cup of wine",
+        "Baptism"
+      ],
+      "answer": 3,
+      "explanation": "“And this water symbolizes the baptism that now saves you also.”",
+      "ref": "1Pet 3:21",
+      "page": 2
+    },
+    {
+      "id": "q4",
+      "prompt": "Why does Peter say the gospel was preached even to the dead?",
+      "choices": [
+        "So they might live according to God in the spirit",
+        "So they would rise at once",
+        "So they could warn the living",
+        "So they would leave their graves"
+      ],
+      "answer": 0,
+      "explanation": "“But live according to God in the spirit.”",
+      "ref": "1Pet 4:6",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

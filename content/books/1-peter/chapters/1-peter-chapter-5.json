@@ -1,0 +1,37 @@
+{
+  "id": "1-peter-chapter-5",
+  "book": "1-peter",
+  "chapter": 5,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Elders should watch over the flock not out of greed but out of what?",
+      "choices": ["Fear", "Duty to Rome", "Eagerness", "Habit"],
+      "answer": 2,
+      "explanation": "“Not out of greed, but out of eagerness.”",
+      "ref": "1Pet 5:2"
+    },
+    {
+      "id": "q2",
+      "prompt": "Whom does Peter call his son?",
+      "choices": ["Silvanus", "Timothy", "Mark", "John"],
+      "answer": 2,
+      "explanation": "“The church in Babylon, chosen together with you, sends you greetings, as does my son Mark.”",
+      "ref": "1Pet 5:13"
+    },
+    {
+      "id": "q3",
+      "prompt": "With what kind of kiss should believers greet one another?",
+      "choices": [
+        "A kiss of peace",
+        "A kiss of love",
+        "A kiss of honor",
+        "A kiss of farewell"
+      ],
+      "answer": 1,
+      "explanation": "“Greet one another with a kiss of love.”",
+      "ref": "1Pet 5:14"
+    }
+  ],
+  "status": "draft"
+}

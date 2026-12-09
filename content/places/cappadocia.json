@@ -1,0 +1,43 @@
+{
+  "kind": "place",
+  "id": "cappadocia",
+  "name": "Cappadocia",
+  "say": {
+    "respell": "kap-uh-DOH-shuh"
+  },
+  "original": {
+    "lang": "greek",
+    "text": "Καππαδοκία",
+    "translit": "Cappadocia"
+  },
+  "placeholder": "place-roman",
+  "summary": "A high inland region of central Asia Minor, in today's Turkey. People from Cappadocia were in Jerusalem at Pentecost, and 1 Peter is addressed to believers there.",
+  "claims": [
+    {
+      "text": "Visitors from Cappadocia were in Jerusalem at Pentecost and heard the apostles in their own languages.",
+      "certainty": "scripture",
+      "refs": ["Acts 2:9"]
+    },
+    {
+      "text": "1 Peter is addressed to exiles scattered throughout Pontus, Galatia, Cappadocia, Asia and Bithynia.",
+      "certainty": "scripture",
+      "refs": ["1Pet 1:1"]
+    },
+    {
+      "text": "Cappadocia became a Roman province in AD 17 under the emperor Tiberius, after the death of its last king, Archelaus. Its capital was Caesarea.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-cappadocia-roman-province"]
+    }
+  ],
+  "tags": {
+    "passages": ["Acts 2:9", "1Pet 1:1"],
+    "people": ["peter"]
+  },
+  "location": {
+    "lat": 38.670556,
+    "lon": 34.839167,
+    "confidence": "certain",
+    "sources": ["openbible-geocoding"]
+  },
+  "status": "draft"
+}
