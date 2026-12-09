@@ -1,0 +1,47 @@
+{
+  "id": "zephaniah-chapter-2",
+  "book": "zephaniah",
+  "chapter": 2,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What will the seacoast become?",
+      "choices": [
+        "A desert",
+        "A great city",
+        "A battlefield",
+        "A land of pastures"
+      ],
+      "answer": 3,
+      "explanation": "the seacoast will become a land of pastures",
+      "ref": "Zeph 2:6"
+    },
+    {
+      "id": "q2",
+      "prompt": "Which birds will roost atop Nineveh's pillars?",
+      "choices": [
+        "Eagles and hawks",
+        "Ravens and crows",
+        "The desert owl and screech owl",
+        "Doves and sparrows"
+      ],
+      "answer": 2,
+      "explanation": "Both the desert owl and screech owl will roost atop her pillars",
+      "ref": "Zeph 2:14"
+    },
+    {
+      "id": "q3",
+      "prompt": "What will passers-by do at Nineveh's ruin?",
+      "choices": [
+        "Weep and mourn",
+        "Hiss and shake their fists",
+        "Build it again",
+        "Bow down"
+      ],
+      "answer": 1,
+      "explanation": "Everyone who passes by her hisses and shakes his fist",
+      "ref": "Zeph 2:15"
+    }
+  ],
+  "status": "draft"
+}

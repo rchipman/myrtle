@@ -1,0 +1,39 @@
+{
+  "id": "the-second-quarter",
+  "title": "Jerusalem's Second Quarter can still be seen",
+  "claim": {
+    "text": "Zephaniah hears a wail from the Second Quarter, the part of Jerusalem where the prophetess Huldah lived. In the 1970s the archaeologist Nahman Avigad dug up a stone wall about 23 feet thick on the western hill. It showed that the city had spread far beyond its old ridge, likely into this new quarter. The wall can still be seen in the Jewish Quarter of the Old City. Who built it is debated.",
+    "certainty": "debated",
+    "sources": [
+      "wikipedia-broad-wall",
+      "wikipedia-jerusalem-during-the-iron-age"
+    ],
+    "positions": [
+      {
+        "label": "Built by Hezekiah",
+        "text": "For decades it was dated to King Hezekiah, who may have built it in a hurry in about 701 BC when Assyria's army came.",
+        "sources": ["wikipedia-broad-wall"]
+      },
+      {
+        "label": "Built by Uzziah",
+        "text": "A carbon dating study in 2024 placed it earlier, under King Uzziah, who may have built it as he rebuilt the city after an earthquake.",
+        "sources": ["wikipedia-broad-wall"]
+      }
+    ]
+  },
+  "tags": {
+    "passages": ["Zeph 1:10", "2 Kgs 22:14", "Neh 3:8"],
+    "people": ["huldah", "hezekiah", "uzziah"],
+    "places": ["jerusalem", "second-quarter"]
+  },
+  "from": "/read/zephaniah/a-day-of-wrath",
+  "status": "draft",
+  "image": {
+    "src": "/art/facts/hezekiah-broad-wall.webp",
+    "alt": "The thick base of an ancient stone wall below modern street level, surrounded by stone houses in Jerusalem's Old City.",
+    "title": "The Broad Wall in the Jewish Quarter of Jerusalem",
+    "credit": "Photo by Ian Scott, CC BY-SA 2.0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hezekiah%27s_Broad_Wall_%283622125215%29.jpg",
+    "status": "draft"
+  }
+}

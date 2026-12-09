@@ -1,0 +1,54 @@
+{
+  "id": "pure-lips-for-the-peoples-quiz",
+  "idea": "pure-lips-for-the-peoples",
+  "book": "zephaniah",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What will God restore to the peoples?",
+      "choices": ["Pure lips", "Their land", "Their kings", "Their gold"],
+      "answer": 0,
+      "explanation": "I will restore pure lips to the peoples",
+      "ref": "Zeph 3:9",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "How will the peoples serve the LORD?",
+      "choices": ["Alone", "Shoulder to shoulder", "In secret", "With swords"],
+      "answer": 1,
+      "explanation": "serve Him shoulder to shoulder",
+      "ref": "Zeph 3:9",
+      "page": 1
+    },
+    {
+      "id": "q3",
+      "prompt": "From beyond which rivers will worshipers bring an offering?",
+      "choices": [
+        "The rivers of Babylon",
+        "The rivers of Damascus",
+        "The rivers of Cush",
+        "The rivers of Egypt"
+      ],
+      "answer": 2,
+      "explanation": "From beyond the rivers of Cush My worshipers",
+      "ref": "Zeph 3:10",
+      "page": 2
+    },
+    {
+      "id": "q4",
+      "prompt": "What kind of people will God leave in Jerusalem?",
+      "choices": [
+        "A rich and mighty people",
+        "A warlike people",
+        "A proud people",
+        "A meek and humble people"
+      ],
+      "answer": 3,
+      "explanation": "I will leave within you a meek and humble people",
+      "ref": "Zeph 3:12",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,93 @@
+{
+  "kind": "person",
+  "id": "zephaniah-zeph-1-1",
+  "name": "Zephaniah",
+  "say": {
+    "respell": "zef-uh-NY-uh"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "צְפַנְיָהוּ",
+    "translit": "Tsefanyahu"
+  },
+  "aliases": ["Sophonias", "Sofonias", "Safanyah"],
+  "placeholder": "man",
+  "summary": "The prophet who warned Judah of the great Day of the LORD in the days of King Josiah, called the humble to seek God, and ended with God singing over his people. He may have come from Judah's royal family.",
+  "claims": [
+    {
+      "text": "Zephaniah was the son of Cushi, and his family line is traced back four generations to Hezekiah. He spoke in the days of Josiah king of Judah.",
+      "certainty": "scripture",
+      "refs": ["Zeph 1:1"]
+    },
+    {
+      "text": "His name means something like the LORD hides, protects or treasures.",
+      "certainty": "consensus",
+      "sources": ["eb1911-zephaniah", "catholic-encyclopedia-sophonias"]
+    },
+    {
+      "text": "Whether the Hezekiah in his family line is the famous king is debated.",
+      "certainty": "debated",
+      "sources": [
+        "jewish-encyclopedia-zephaniah",
+        "eb1911-zephaniah",
+        "catholic-encyclopedia-sophonias",
+        "ibn-ezra-zephaniah",
+        "calvin-haggai"
+      ],
+      "positions": [
+        {
+          "label": "King Hezekiah",
+          "text": "Abraham ibn Ezra in the 1100s, and the Jewish Encyclopedia in 1906, took him to be King Hezekiah. Why else trace the line back four generations, unless the last name was someone famous?",
+          "sources": [
+            "ibn-ezra-zephaniah",
+            "jewish-encyclopedia-zephaniah",
+            "eb1911-zephaniah"
+          ]
+        },
+        {
+          "label": "Another Hezekiah",
+          "text": "The Catholic Encyclopedia of 1912 argued that a king would have been called King of Judah, as Josiah is in the same verse. Hezekiah was a common name.",
+          "sources": ["catholic-encyclopedia-sophonias"]
+        },
+        {
+          "label": "We cannot tell",
+          "text": "John Calvin thought the list could not be settled and called it a matter of no great moment. What mattered was that the message came from God.",
+          "sources": ["calvin-haggai"]
+        }
+      ]
+    },
+    {
+      "text": "What the name of his father, Cushi, tells us is debated.",
+      "certainty": "debated",
+      "sources": ["wikipedia-book-of-zephaniah"],
+      "positions": [
+        {
+          "label": "A Cushite family",
+          "text": "Cushi means the Cushite, someone from Cush in Africa, south of Egypt. Some conclude that Zephaniah had African ancestry.",
+          "sources": ["wikipedia-book-of-zephaniah"]
+        },
+        {
+          "label": "Just a name",
+          "text": "The scholar Ehud Ben Zvi reads Cushi as an ordinary personal name that says nothing about where the family came from.",
+          "sources": ["wikipedia-book-of-zephaniah"]
+        }
+      ]
+    },
+    {
+      "text": "Eastern Orthodox churches and the Roman Martyrology remember him on December 3, and the Armenian church on July 31. In Islamic tradition he is known as Safanyah.",
+      "certainty": "tradition",
+      "sources": ["wikipedia-zephaniah"]
+    },
+    {
+      "text": "A separate book, the Apocalypse of Zephaniah, written perhaps in the first or second century AD, tells of an angel showing him what happens to people after death. Only fragments survive.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-apocalypse-of-zephaniah"]
+    }
+  ],
+  "tags": {
+    "passages": ["Zeph 1:1", "Zeph 2:3", "Zeph 3:17"],
+    "people": ["josiah", "hezekiah", "jeremiah"],
+    "places": ["jerusalem"]
+  },
+  "status": "draft"
+}

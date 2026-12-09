@@ -1,0 +1,59 @@
+{
+  "id": "the-city-that-would-not-listen-quiz",
+  "idea": "the-city-that-would-not-listen",
+  "book": "zephaniah",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What did the city refuse to accept?",
+      "choices": ["Gold", "Correction", "Visitors", "Tribute"],
+      "answer": 1,
+      "explanation": "she accepted no correction",
+      "ref": "Zeph 3:2",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What are the city's judges compared to?",
+      "choices": [
+        "Evening wolves",
+        "Roaring lions",
+        "Hungry bears",
+        "Wild dogs"
+      ],
+      "answer": 0,
+      "explanation": "her judges are evening wolves",
+      "ref": "Zeph 3:3",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "What do the city's princes resemble?",
+      "choices": [
+        "Sleeping sheep",
+        "Swift eagles",
+        "Roaring lions",
+        "Quiet doves"
+      ],
+      "answer": 2,
+      "explanation": "Her princes are roaring lions",
+      "ref": "Zeph 3:3",
+      "page": 2
+    },
+    {
+      "id": "q4",
+      "prompt": "How often does the LORD apply his justice?",
+      "choices": [
+        "Once a year",
+        "Every sabbath",
+        "Only in war",
+        "Morning by morning"
+      ],
+      "answer": 3,
+      "explanation": "He applies His justice morning by morning",
+      "ref": "Zeph 3:5",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,54 @@
+{
+  "id": "seek-humility-quiz",
+  "idea": "seek-humility",
+  "book": "zephaniah",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Before what does Zephaniah tell the nation to gather together?",
+      "choices": [
+        "Before the harvest",
+        "Before the king returns",
+        "Before the decree takes effect",
+        "Before the temple is built"
+      ],
+      "answer": 2,
+      "explanation": "before the decree takes effect and the day passes like chaff",
+      "ref": "Zeph 2:2",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "How will the day pass, according to Zephaniah?",
+      "choices": ["Like chaff", "Like a flood", "Like a dream", "Like smoke"],
+      "answer": 0,
+      "explanation": "the day passes like chaff",
+      "ref": "Zeph 2:2",
+      "page": 1
+    },
+    {
+      "id": "q3",
+      "prompt": "Whom does Zephaniah call to seek the LORD?",
+      "choices": [
+        "The kings of the earth",
+        "All you humble of the earth",
+        "The priests only",
+        "The armies of Judah"
+      ],
+      "answer": 1,
+      "explanation": "Seek the LORD, all you humble of the earth",
+      "ref": "Zeph 2:3",
+      "page": 2
+    },
+    {
+      "id": "q4",
+      "prompt": "What word does Zephaniah use to describe being sheltered on the day of anger?",
+      "choices": ["Surely", "Never", "Always", "Perhaps"],
+      "answer": 3,
+      "explanation": "Perhaps you will be sheltered on the day of the LORD’s anger",
+      "ref": "Zeph 2:3",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

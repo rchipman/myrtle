@@ -1,0 +1,124 @@
+{
+  "id": "zephaniah",
+  "osis": "Zeph",
+  "title": "Zephaniah",
+  "genre": "prophets",
+  "bigIdea": "The great Day of the LORD is coming for Judah and the nations. Zephaniah calls the humble to seek God. He ends with God singing over the people he has saved.",
+  "context": {
+    "author": {
+      "text": "The book names Zephaniah son of Cushi and traces his family back four generations to a man named Hezekiah. Nothing else is told about his life, but he clearly knew the streets and markets of Jerusalem well.",
+      "certainty": "scripture",
+      "refs": ["Zeph 1:1", "Zeph 1:10-11"],
+      "sources": [
+        "wikipedia-book-of-zephaniah",
+        "jewish-encyclopedia-zephaniah",
+        "eb1911-zephaniah"
+      ]
+    },
+    "audience": {
+      "text": "Zephaniah speaks to Judah and Jerusalem, where people bowed to Baal and the stars on their rooftops and some said the LORD would do nothing at all. He also speaks over the nations around them.",
+      "certainty": "scripture",
+      "refs": ["Zeph 1:4-6", "Zeph 1:12", "Zeph 2:4-15"]
+    },
+    "setting": {
+      "text": "He spoke in the days of King Josiah, who reigned from about 640 to 609 BC. Assyria was weakening, Nineveh had not yet fallen, and Judah still carried the idols set up under Josiah's grandfather Manasseh.",
+      "certainty": "scripture",
+      "refs": ["Zeph 1:1", "Zeph 2:13", "2 Kgs 21:1-9"],
+      "sources": ["wikipedia-josiah", "wikipedia-book-of-zephaniah"]
+    },
+    "date": {
+      "text": "The book says Josiah was king, which puts it between about 640 and 609 BC. Whether it comes before or after Josiah's great reform of about 622 BC is debated.",
+      "certainty": "debated",
+      "sources": [
+        "wikipedia-book-of-zephaniah",
+        "eb1911-zephaniah",
+        "jewish-encyclopedia-zephaniah",
+        "catholic-encyclopedia-sophonias"
+      ],
+      "positions": [
+        {
+          "label": "Before the reform",
+          "text": "Most readers since about 1900 place Zephaniah in Josiah's early years, about 640 to 622 BC. Baal and star worship are still open, the young king himself is not blamed, and Nineveh still stands.",
+          "sources": [
+            "jewish-encyclopedia-zephaniah",
+            "catholic-encyclopedia-sophonias",
+            "wikipedia-book-of-zephaniah"
+          ]
+        },
+        {
+          "label": "After the reform",
+          "text": "Others note that \"every remnant of Baal\" sounds like the leftovers after a cleanup. On this view Zephaniah spoke late in Josiah's reign, when the reform had not changed people's hearts.",
+          "sources": ["eb1911-zephaniah", "calvin-haggai"]
+        },
+        {
+          "label": "In layers",
+          "text": "Some critics hold that Zephaniah's own sayings from Josiah's day were later added to, so parts of the book, especially its hopeful ending, come from after the exile of 586 BC.",
+          "sources": ["eb1911-zephaniah", "wikipedia-book-of-zephaniah"]
+        }
+      ]
+    },
+    "manuscripts": {
+      "text": "Zephaniah was copied as one of the Twelve Prophets. Pieces of it survive in Dead Sea Scrolls from about 150 BC and in a scroll of the Twelve from Wadi Murabba'at. The oldest complete Hebrew copy is in the Leningrad Codex of AD 1008.",
+      "certainty": "consensus",
+      "sources": [
+        "wikipedia-book-of-zephaniah",
+        "wikipedia-dead-sea-scrolls",
+        "wikipedia-leningrad-codex"
+      ]
+    }
+  },
+  "storyPlace": "divided-kingdom",
+  "readingMinutes": 7,
+  "arcs": [
+    {
+      "id": "the-day-is-near",
+      "title": "The great Day of the LORD",
+      "range": "Zeph 1:1-2:3",
+      "summary": "God says he will sweep away everything from the earth, and then turns to Judah's idols and its comfortable doubters. The day will be dark and bitter, but there is still time for the humble to seek the LORD."
+    },
+    {
+      "id": "the-nations",
+      "title": "From Gaza to Nineveh",
+      "range": "Zeph 2:4-15",
+      "summary": "The judgment reaches out in every direction: the Philistine coast to the west, Moab and Ammon to the east, Cush to the south and proud Nineveh to the north."
+    },
+    {
+      "id": "the-city-and-the-remnant",
+      "title": "The city and the remnant",
+      "range": "Zeph 3:1-20",
+      "summary": "Jerusalem itself would not listen. Yet God promises pure lips for the peoples and a humble remnant, and the book ends with a song: the LORD is among you, and he rejoices over you with singing."
+    }
+  ],
+  "tags": {
+    "passages": [
+      "Zeph 1:1",
+      "Zeph 1:7",
+      "Zeph 1:12",
+      "Zeph 1:14-16",
+      "Zeph 2:3",
+      "Zeph 2:13",
+      "Zeph 3:9",
+      "Zeph 3:12",
+      "Zeph 3:14",
+      "Zeph 3:17",
+      "Rev 6:17"
+    ],
+    "people": ["zephaniah-zeph-1-1", "josiah", "amon", "hezekiah"],
+    "places": [
+      "jerusalem",
+      "philistia",
+      "gaza",
+      "ashkelon",
+      "ashdod",
+      "ekron",
+      "moab",
+      "ammon",
+      "cush",
+      "assyria",
+      "nineveh",
+      "zion"
+    ],
+    "themes": ["sin", "righteousness", "nations", "hope", "love"]
+  },
+  "status": "draft"
+}

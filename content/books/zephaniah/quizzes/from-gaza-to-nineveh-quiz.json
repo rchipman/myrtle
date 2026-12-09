@@ -1,0 +1,59 @@
+{
+  "id": "from-gaza-to-nineveh-quiz",
+  "idea": "from-gaza-to-nineveh",
+  "book": "zephaniah",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Which city will be left in ruins?",
+      "choices": ["Ashkelon", "Damascus", "Tyre", "Babylon"],
+      "answer": 0,
+      "explanation": "and Ashkelon left in ruins",
+      "ref": "Zeph 2:4",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "Moab and Ammon will become like which two cities?",
+      "choices": [
+        "Tyre and Sidon",
+        "Sodom and Gomorrah",
+        "Samaria and Bethel",
+        "Babylon and Nineveh"
+      ],
+      "answer": 1,
+      "explanation": "Moab will be like Sodom and the Ammonites like Gomorrah",
+      "ref": "Zeph 2:9",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "What will the remnant of Judah do among the houses of Ashkelon?",
+      "choices": [
+        "Build a temple",
+        "Fight a battle",
+        "Lie down in the evening",
+        "Sell their goods"
+      ],
+      "answer": 2,
+      "explanation": "They will lie down in the evening among the houses of Ashkelon",
+      "ref": "Zeph 2:7",
+      "page": 2
+    },
+    {
+      "id": "q4",
+      "prompt": "What does Nineveh say to herself?",
+      "choices": [
+        "I am weak",
+        "I will repent",
+        "I am forgotten",
+        "I am it, and there is none besides me"
+      ],
+      "answer": 3,
+      "explanation": "I am it, and there is none besides me",
+      "ref": "Zeph 2:15",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

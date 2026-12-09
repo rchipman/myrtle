@@ -1,0 +1,50 @@
+{
+  "kind": "place",
+  "id": "fish-gate",
+  "name": "Fish Gate",
+  "say": {
+    "respell": "FISH gayt"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "שַׁעַר הַדָּגִים",
+    "translit": "Sha'ar haDagim"
+  },
+  "aliases": ["Gate of the Fishes"],
+  "placeholder": "place-israel",
+  "summary": "A gate on the north side of Jerusalem, probably named for the fish that traders brought to sell there. Zephaniah hears a cry rising from it on the Day of the LORD.",
+  "claims": [
+    {
+      "text": "On the Day of the LORD a cry will go up from the Fish Gate.",
+      "certainty": "scripture",
+      "refs": ["Zeph 1:10"]
+    },
+    {
+      "text": "King Manasseh built an outer wall for the City of David as far as the Fish Gate.",
+      "certainty": "scripture",
+      "refs": ["2 Chr 33:14"]
+    },
+    {
+      "text": "After the exile, the sons of Hassenaah rebuilt the Fish Gate, with its beams, doors, bolts and bars.",
+      "certainty": "scripture",
+      "refs": ["Neh 3:3"]
+    },
+    {
+      "text": "Nehemiah says men of Tyre in Jerusalem sold fish there on the Sabbath, which may explain the gate's name.",
+      "certainty": "scripture",
+      "refs": ["Neh 13:16"]
+    }
+  ],
+  "tags": {
+    "passages": ["Zeph 1:10", "2 Chr 33:14", "Neh 3:3", "Neh 12:39"],
+    "people": ["king-manasseh", "nehemiah"],
+    "places": ["jerusalem"]
+  },
+  "location": {
+    "lat": 31.776667,
+    "lon": 35.234167,
+    "confidence": "uncertain",
+    "sources": ["openbible-geocoding"]
+  },
+  "status": "draft"
+}

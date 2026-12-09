@@ -1,0 +1,59 @@
+{
+  "id": "a-day-of-wrath-quiz",
+  "idea": "a-day-of-wrath",
+  "book": "zephaniah",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What does God say he will sweep away in Zephaniah's opening words?",
+      "choices": [
+        "Only the idols",
+        "Only Jerusalem",
+        "Everything from the face of the earth",
+        "Only the Philistines"
+      ],
+      "answer": 2,
+      "explanation": "I will completely sweep away everything from the face of the earth",
+      "ref": "Zeph 1:2",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "Where did some people bow to worship the host of heaven?",
+      "choices": [
+        "On the rooftops",
+        "In the valley",
+        "At the river",
+        "On the city wall"
+      ],
+      "answer": 0,
+      "explanation": "those who bow on the rooftops to worship the host of heaven",
+      "ref": "Zeph 1:5",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "What will God search Jerusalem with?",
+      "choices": ["Soldiers", "Lamps", "Dogs", "Scrolls"],
+      "answer": 1,
+      "explanation": "I will search Jerusalem with lamps",
+      "ref": "Zeph 1:12",
+      "page": 2
+    },
+    {
+      "id": "q4",
+      "prompt": "What will not be able to deliver people on the Day of the LORD's wrath?",
+      "choices": [
+        "Their prayers",
+        "Their walls",
+        "Their horses",
+        "Their silver and gold"
+      ],
+      "answer": 3,
+      "explanation": "Neither their silver nor their gold will be able to deliver them",
+      "ref": "Zeph 1:18",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

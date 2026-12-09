@@ -1,0 +1,53 @@
+{
+  "kind": "place",
+  "id": "second-quarter",
+  "name": "Second Quarter",
+  "say": {
+    "respell": "MISH-neh"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "מִשְׁנֶה",
+    "translit": "Mishneh"
+  },
+  "aliases": ["Mishneh", "Second District", "New Quarter"],
+  "placeholder": "place-israel",
+  "summary": "A newer part of Jerusalem where the prophetess Huldah lived. It was probably the suburb that grew up on the western hill in the 700s BC and was later walled in.",
+  "claims": [
+    {
+      "text": "Zephaniah hears a wail from the Second Quarter on the Day of the LORD.",
+      "certainty": "scripture",
+      "refs": ["Zeph 1:10"]
+    },
+    {
+      "text": "Huldah the prophetess lived in the Second Quarter of Jerusalem when Josiah's officials came to her.",
+      "certainty": "scripture",
+      "refs": ["2 Kgs 22:14"]
+    },
+    {
+      "text": "Jerusalem spread onto its southwestern hill in the 700s BC, possibly the Second Quarter, and the new area was protected by the Broad Wall.",
+      "certainty": "consensus",
+      "sources": [
+        "wikipedia-jerusalem-during-the-iron-age",
+        "wikipedia-broad-wall"
+      ]
+    },
+    {
+      "text": "Old translations read the Hebrew word differently. John Calvin noted that many understood it as the school, a place of learning.",
+      "certainty": "tradition",
+      "sources": ["calvin-haggai"]
+    }
+  ],
+  "tags": {
+    "passages": ["Zeph 1:10", "2 Kgs 22:14", "2 Chr 34:22"],
+    "people": ["huldah", "josiah"],
+    "places": ["jerusalem", "fish-gate"]
+  },
+  "location": {
+    "lat": 31.776667,
+    "lon": 35.234167,
+    "confidence": "uncertain",
+    "sources": ["openbible-geocoding"]
+  },
+  "status": "draft"
+}

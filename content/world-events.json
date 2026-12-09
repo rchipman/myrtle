@@ -8347,6 +8347,176 @@
         "status": "draft"
       },
       "realms": ["Chu", "Eastern Zhou"]
+    },
+    {
+      "id": "scythians-raid-the-levant",
+      "title": "Scythian horsemen raid the Levant",
+      "year": {
+        "from": -626,
+        "to": -616,
+        "certainty": "debated",
+        "sources": ["wikipedia-scythians", "wikipedia-herodotus"]
+      },
+      "about": true,
+      "region": "Western Asia and the Levant",
+      "location": {
+        "place": "Philistine coast, near Ashkelon",
+        "lat": 31.66,
+        "lon": 34.55,
+        "confidence": "approximate"
+      },
+      "claim": {
+        "text": "Scythian horsemen from the steppes north of the Black Sea raided the Levant sometime between about 626 and 616 BC. They rode as far south as Palestine but did not touch the kingdom of Judah. Pharaoh Psamtik I turned them back from Egypt with gifts, and on their way home they sacked several cities in Palestine.",
+        "certainty": "consensus",
+        "sources": ["wikipedia-scythians", "wikipedia-psamtik-i"]
+      },
+      "detail": "Some readers think a raid like this lies behind Zephaniah's warnings to the Philistine coast, though the Bible never names the Scythians. Herodotus tells the story of the raid.",
+      "status": "draft",
+      "image": {
+        "alt": "A gold plaque shaped like a lying stag, its legs folded under it and its antlers swept back along its body.",
+        "title": "Gold stag from the Kostromskaya burial mound, Scythian, 600s BC. Hermitage Museum",
+        "credit": "Photo: Joanbanjo, CC BY-SA 3.0, via Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Placa_en_forma_de_c%C3%A9rvol_tombat,_trobada_al_t%C3%BAmul_de_Kostromskoy_a_Kuban,_segle_VII_aC.JPG",
+        "src": "/art/world/scythians-raid-the-levant.webp",
+        "status": "draft"
+      },
+      "realms": ["Scythians"]
+    },
+    {
+      "id": "cylon-of-athens",
+      "title": "Cylon tries to seize Athens",
+      "year": {
+        "from": -632,
+        "to": -632,
+        "certainty": "debated",
+        "sources": ["wikipedia-cylon-of-athens"]
+      },
+      "about": true,
+      "region": "Greece",
+      "location": {
+        "place": "Acropolis, Athens",
+        "lat": 37.9715,
+        "lon": 23.7257,
+        "confidence": "approximate"
+      },
+      "claim": {
+        "text": "In about 632 BC an Olympic champion named Cylon tried to make himself sole ruler of Athens by seizing the Acropolis. The coup failed. His followers took shelter at the altar of Athena, and were killed after being promised their lives, a crime that haunted the Alcmaeonid family for generations.",
+        "certainty": "consensus",
+        "sources": ["wikipedia-cylon-of-athens"]
+      },
+      "detail": "This happened in Zephaniah's lifetime. Some ancient writers place it a few years earlier, in about 636 BC.",
+      "status": "draft",
+      "image": {
+        "alt": "An old black and white photograph looking down on low stone foundations on the Acropolis of Athens, with the columns of a temple porch beyond.",
+        "title": "Foundations of the old temple of Athena on the Acropolis, photograph published 1909",
+        "credit": "Public domain, via Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Foundations_of_the_Old_Athena_Temple_(foreground).jpg",
+        "src": "/art/world/cylon-of-athens.webp",
+        "status": "draft"
+      },
+      "realms": ["Athens"]
+    },
+    {
+      "id": "battle-of-chengpu",
+      "title": "Jin defeats Chu at Chengpu",
+      "year": {
+        "from": -632,
+        "to": -632,
+        "certainty": "consensus",
+        "sources": ["wikipedia-battle-of-chengpu"]
+      },
+      "about": true,
+      "region": "Northern China (Henan)",
+      "location": {
+        "place": "Chengpu, in today's Henan",
+        "lat": 34.6711,
+        "lon": 114.529,
+        "confidence": "approximate"
+      },
+      "claim": {
+        "text": "In 632 BC the northern Chinese state of Jin, led by Duke Wen, beat the southern state of Chu and its allies at the Battle of Chengpu. The victory made Duke Wen the leading lord of the Zhou world and checked Chu's push to the north for a time.",
+        "certainty": "consensus",
+        "sources": ["wikipedia-battle-of-chengpu"]
+      },
+      "detail": "Duke Wen had spent nineteen years in exile before he came home to rule Jin, a story later painters loved to tell.",
+      "status": "draft",
+      "image": {
+        "alt": "Detail of a pale Chinese hand scroll: a lord sits in an open pavilion while robed attendants stand around him.",
+        "title": "Attributed to Li Tang, Duke Wen of Jin Recovering His State, 1100s (detail). Metropolitan Museum of Art",
+        "credit": "CC0, via Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E5%8D%97%E5%AE%8B_%E5%82%B3%E6%9D%8E%E5%94%90_%E6%99%89%E6%96%87%E5%85%AC%E5%BE%A9%E5%9C%8B%E5%9C%96_%E5%8D%B7-Duke_Wen_of_Jin_Recovering_His_State_MET_DP152403.jpg",
+        "src": "/art/world/battle-of-chengpu.webp",
+        "status": "draft"
+      },
+      "realms": ["Jin", "Chu", "Eastern Zhou"]
+    },
+    {
+      "id": "cyaxares-king-of-the-medes",
+      "title": "Cyaxares becomes king of the Medes",
+      "year": {
+        "from": -625,
+        "to": -625,
+        "certainty": "debated",
+        "sources": ["wikipedia-cyaxares", "wikipedia-herodotus"]
+      },
+      "about": true,
+      "region": "Iran",
+      "location": {
+        "place": "Ecbatana (Hamadan)",
+        "lat": 34.8065,
+        "lon": 48.5146,
+        "confidence": "approximate"
+      },
+      "claim": {
+        "text": "Cyaxares became king of the Medes in about 625 BC, ruling from Ecbatana in western Iran. He built the Medes into a great power, and in about 612 BC he joined Babylon to destroy Nineveh, the city Zephaniah had said would become a desert.",
+        "certainty": "consensus",
+        "sources": ["wikipedia-cyaxares", "wikipedia-medes"]
+      },
+      "detail": "Herodotus is the main source for these dates, and some historians question how much of his story is exact.",
+      "status": "draft",
+      "image": {
+        "alt": "An excavated hilltop in Hamadan, Iran, with mud brick walls and trenches under a large protective roof.",
+        "title": "The Hegmataneh hill, site of ancient Ecbatana, Hamadan",
+        "credit": "Photo: Behzad39, CC BY-SA 4.0, via Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hegmataneh.jpg",
+        "src": "/art/world/cyaxares-king-of-the-medes.webp",
+        "status": "draft"
+      },
+      "realms": ["Medes"]
+    },
+    {
+      "id": "selinus-founded",
+      "title": "Greeks found Selinus in Sicily",
+      "year": {
+        "from": -628,
+        "to": -628,
+        "certainty": "debated",
+        "sources": ["wikipedia-selinunte"]
+      },
+      "about": true,
+      "region": "Sicily",
+      "location": {
+        "place": "Selinunte, Sicily",
+        "lat": 37.5837,
+        "lon": 12.8247,
+        "confidence": "approximate"
+      },
+      "claim": {
+        "text": "Greek settlers from Megara Hyblaea founded the city of Selinus on the southwest coast of Sicily in about 628 BC, the date that follows from Thucydides. Diodorus gives an earlier date, about 650 BC. Selinus grew rich and filled its acropolis with great stone temples.",
+        "certainty": "consensus",
+        "sources": ["wikipedia-selinunte"]
+      },
+      "detail": "At its peak the city may have held 30,000 people. Its earliest great temples date from about 550 BC.",
+      "status": "draft",
+      "image": {
+        "alt": "An aerial view of a ruined Greek temple on a hill by the sea, with one row of tall columns standing and blocks scattered around.",
+        "title": "Temple C on the acropolis of Selinunte, Sicily",
+        "credit": "Photo: Jochen Reinhard (Jorre), CC BY 3.0, via Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Selinunte_Temple_C_aerial_view.jpg",
+        "src": "/art/world/selinus-founded.webp",
+        "status": "draft"
+      },
+      "realms": ["Greek colonies"]
     }
   ]
 }

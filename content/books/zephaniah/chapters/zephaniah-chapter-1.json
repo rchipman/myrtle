@@ -1,0 +1,37 @@
+{
+  "id": "zephaniah-chapter-1",
+  "book": "zephaniah",
+  "chapter": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Who was king of Judah when the word came to Zephaniah?",
+      "choices": ["Hezekiah", "Manasseh", "Josiah", "Zedekiah"],
+      "answer": 2,
+      "explanation": "in the days of Josiah son of Amon king of Judah",
+      "ref": "Zeph 1:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "From which gate will a cry go up on that day?",
+      "choices": [
+        "The Fish Gate",
+        "The Sheep Gate",
+        "The Water Gate",
+        "The Valley Gate"
+      ],
+      "answer": 0,
+      "explanation": "a cry will go up from the Fish Gate",
+      "ref": "Zeph 1:10"
+    },
+    {
+      "id": "q3",
+      "prompt": "What will the complacent build but never live in?",
+      "choices": ["Towers", "Houses", "Altars", "Ships"],
+      "answer": 1,
+      "explanation": "They will build houses but not inhabit them",
+      "ref": "Zeph 1:13"
+    }
+  ],
+  "status": "draft"
+}

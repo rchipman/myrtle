@@ -1,0 +1,50 @@
+{
+  "kind": "place",
+  "id": "philistia",
+  "name": "Philistia",
+  "say": {
+    "respell": "fih-LIS-tee-uh"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "פְּלֶשֶׁת",
+    "translit": "Peleshet"
+  },
+  "aliases": ["Land of the Philistines", "Philistines", "Cherethites"],
+  "placeholder": "place-water",
+  "summary": "The strip of coast in the southwest of Canaan where the Philistines lived, in the five cities of Gaza, Ashkelon, Ashdod, Ekron and Gath. Israel's old rivals, they fade from history after Babylon conquered them.",
+  "claims": [
+    {
+      "text": "Zephaniah warns the Philistine coast, naming Gaza, Ashkelon, Ashdod and Ekron and calling its people Cherethites.",
+      "certainty": "scripture",
+      "refs": ["Zeph 2:4-5"]
+    },
+    {
+      "text": "Philistia was made up of five city-states: Gaza, Ashkelon, Ashdod, Ekron and Gath.",
+      "certainty": "scripture",
+      "refs": ["Josh 13:3", "1 Sam 6:17"]
+    },
+    {
+      "text": "Babylon's army under Nebuchadnezzar took Philistia in 604 BC and destroyed Ashkelon and Ekron. After that, the Philistines disappear from written records.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-philistia"]
+    },
+    {
+      "text": "The Greek Bible translated Cherethites as Cretans, which matches an old tradition that the Philistines came from Crete.",
+      "certainty": "tradition",
+      "sources": ["wikipedia-cherethites"]
+    }
+  ],
+  "tags": {
+    "passages": ["Zeph 2:4-7", "Josh 13:3", "Amos 1:6-8"],
+    "people": ["zephaniah-zeph-1-1", "nebuchadnezzar"],
+    "places": ["gaza", "ashkelon", "ashdod", "ekron", "canaan"]
+  },
+  "location": {
+    "lat": 31.663889,
+    "lon": 34.545833,
+    "confidence": "likely",
+    "sources": ["openbible-geocoding"]
+  },
+  "status": "draft"
+}
